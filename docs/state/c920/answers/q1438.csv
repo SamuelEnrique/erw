@@ -1,0 +1,119 @@
+# Chain 920, q1438: In how many of EIA's 13 regions was electricity demand from 1 to 14 December 2026 higher than in the same days of 2025, and of 2019?
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:54Z
+# Careful: EIA-930's daily demand of each of its 13 regions and the lower 48, MWh, EIA's Eastern days 1 to 14 December; a year counts only with all 14 days. December's demand moves with the cold: a mild or a cold fortnight decides most of the change, not a trend.
+# eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia930_daily_demand: Retrieved: 20261216T090300Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (332 rows pulled this run and merged; the earlier days as the earlier runs wrote them)
+# eia930_daily_demand: Source: eia930:daily_demand U.S. Energy Information Administration, Form EIA-930, daily demand by balancing authority (API route electricity/rto/daily-region-data, type D), https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_daily_demand,eia930:CAL,demand_mwh,2019-12-01T00:00:00Z,9884988.0,California: demand 1 to 14 December 2019 (MWh),CAL 2019
+eia930_daily_demand,eia930:CAL,demand_mwh,2020-12-01T00:00:00Z,9800426.0,California: demand 1 to 14 December 2020 (MWh),CAL 2020
+eia930_daily_demand,eia930:CAL,demand_mwh,2021-12-01T00:00:00Z,10010354.0,California: demand 1 to 14 December 2021 (MWh),CAL 2021
+eia930_daily_demand,eia930:CAL,demand_mwh,2022-12-01T00:00:00Z,10062570.0,California: demand 1 to 14 December 2022 (MWh),CAL 2022
+eia930_daily_demand,eia930:CAL,demand_mwh,2023-12-01T00:00:00Z,9802366.0,California: demand 1 to 14 December 2023 (MWh),CAL 2023
+eia930_daily_demand,eia930:CAL,demand_mwh,2024-12-01T00:00:00Z,10019521.0,California: demand 1 to 14 December 2024 (MWh),CAL 2024
+eia930_daily_demand,eia930:CAL,demand_mwh,2025-12-01T00:00:00Z,10397659.0,California: demand 1 to 14 December 2025 (MWh),CAL 2025
+eia930_daily_demand,eia930:CAL,demand_mwh,2026-12-01T00:00:00Z,10320603.0,California: demand 1 to 14 December 2026 (MWh),CAL 2026
+eia930_daily_demand,eia930:CAR,demand_mwh,2019-12-01T00:00:00Z,8352797.0,the Carolinas: demand 1 to 14 December 2019 (MWh),CAR 2019
+eia930_daily_demand,eia930:CAR,demand_mwh,2020-12-01T00:00:00Z,8602818.0,the Carolinas: demand 1 to 14 December 2020 (MWh),CAR 2020
+eia930_daily_demand,eia930:CAR,demand_mwh,2021-12-01T00:00:00Z,8102644.0,the Carolinas: demand 1 to 14 December 2021 (MWh),CAR 2021
+eia930_daily_demand,eia930:CAR,demand_mwh,2022-12-01T00:00:00Z,8333590.0,the Carolinas: demand 1 to 14 December 2022 (MWh),CAR 2022
+eia930_daily_demand,eia930:CAR,demand_mwh,2023-12-01T00:00:00Z,8554363.0,the Carolinas: demand 1 to 14 December 2023 (MWh),CAR 2023
+eia930_daily_demand,eia930:CAR,demand_mwh,2024-12-01T00:00:00Z,9639616.0,the Carolinas: demand 1 to 14 December 2024 (MWh),CAR 2024
+eia930_daily_demand,eia930:CAR,demand_mwh,2025-12-01T00:00:00Z,9182360.0,the Carolinas: demand 1 to 14 December 2025 (MWh),CAR 2025
+eia930_daily_demand,eia930:CAR,demand_mwh,2026-12-01T00:00:00Z,8289554.0,the Carolinas: demand 1 to 14 December 2026 (MWh),CAR 2026
+eia930_daily_demand,eia930:CENT,demand_mwh,2019-12-01T00:00:00Z,9994429.0,the Central plains: demand 1 to 14 December 2019 (MWh),CENT 2019
+eia930_daily_demand,eia930:CENT,demand_mwh,2020-12-01T00:00:00Z,10003262.0,the Central plains: demand 1 to 14 December 2020 (MWh),CENT 2020
+eia930_daily_demand,eia930:CENT,demand_mwh,2021-12-01T00:00:00Z,9657071.0,the Central plains: demand 1 to 14 December 2021 (MWh),CENT 2021
+eia930_daily_demand,eia930:CENT,demand_mwh,2022-12-01T00:00:00Z,10247873.0,the Central plains: demand 1 to 14 December 2022 (MWh),CENT 2022
+eia930_daily_demand,eia930:CENT,demand_mwh,2023-12-01T00:00:00Z,10456404.0,the Central plains: demand 1 to 14 December 2023 (MWh),CENT 2023
+eia930_daily_demand,eia930:CENT,demand_mwh,2024-12-01T00:00:00Z,11222037.0,the Central plains: demand 1 to 14 December 2024 (MWh),CENT 2024
+eia930_daily_demand,eia930:CENT,demand_mwh,2025-12-01T00:00:00Z,12179558.0,the Central plains: demand 1 to 14 December 2025 (MWh),CENT 2025
+eia930_daily_demand,eia930:CENT,demand_mwh,2026-12-01T00:00:00Z,11104292.0,the Central plains: demand 1 to 14 December 2026 (MWh),CENT 2026
+eia930_daily_demand,eia930:FLA,demand_mwh,2019-12-01T00:00:00Z,7692545.0,Florida: demand 1 to 14 December 2019 (MWh),FLA 2019
+eia930_daily_demand,eia930:FLA,demand_mwh,2020-12-01T00:00:00Z,7925512.0,Florida: demand 1 to 14 December 2020 (MWh),FLA 2020
+eia930_daily_demand,eia930:FLA,demand_mwh,2021-12-01T00:00:00Z,8075054.0,Florida: demand 1 to 14 December 2021 (MWh),FLA 2021
+eia930_daily_demand,eia930:FLA,demand_mwh,2022-12-01T00:00:00Z,8434419.0,Florida: demand 1 to 14 December 2022 (MWh),FLA 2022
+eia930_daily_demand,eia930:FLA,demand_mwh,2023-12-01T00:00:00Z,8435699.0,Florida: demand 1 to 14 December 2023 (MWh),FLA 2023
+eia930_daily_demand,eia930:FLA,demand_mwh,2024-12-01T00:00:00Z,8466656.0,Florida: demand 1 to 14 December 2024 (MWh),FLA 2024
+eia930_daily_demand,eia930:FLA,demand_mwh,2025-12-01T00:00:00Z,8631113.0,Florida: demand 1 to 14 December 2025 (MWh),FLA 2025
+eia930_daily_demand,eia930:FLA,demand_mwh,2026-12-01T00:00:00Z,9471261.0,Florida: demand 1 to 14 December 2026 (MWh),FLA 2026
+eia930_daily_demand,eia930:MIDA,demand_mwh,2019-12-01T00:00:00Z,31383434.0,the Mid-Atlantic: demand 1 to 14 December 2019 (MWh),MIDA 2019
+eia930_daily_demand,eia930:MIDA,demand_mwh,2020-12-01T00:00:00Z,30670231.0,the Mid-Atlantic: demand 1 to 14 December 2020 (MWh),MIDA 2020
+eia930_daily_demand,eia930:MIDA,demand_mwh,2021-12-01T00:00:00Z,30356933.0,the Mid-Atlantic: demand 1 to 14 December 2021 (MWh),MIDA 2021
+eia930_daily_demand,eia930:MIDA,demand_mwh,2022-12-01T00:00:00Z,31193723.0,the Mid-Atlantic: demand 1 to 14 December 2022 (MWh),MIDA 2022
+eia930_daily_demand,eia930:MIDA,demand_mwh,2023-12-01T00:00:00Z,31188289.0,the Mid-Atlantic: demand 1 to 14 December 2023 (MWh),MIDA 2023
+eia930_daily_demand,eia930:MIDA,demand_mwh,2024-12-01T00:00:00Z,34146096.0,the Mid-Atlantic: demand 1 to 14 December 2024 (MWh),MIDA 2024
+eia930_daily_demand,eia930:MIDA,demand_mwh,2025-12-01T00:00:00Z,36435243.0,the Mid-Atlantic: demand 1 to 14 December 2025 (MWh),MIDA 2025
+eia930_daily_demand,eia930:MIDA,demand_mwh,2026-12-01T00:00:00Z,32241520.0,the Mid-Atlantic: demand 1 to 14 December 2026 (MWh),MIDA 2026
+eia930_daily_demand,eia930:MIDW,demand_mwh,2019-12-01T00:00:00Z,26961883.0,the Midwest: demand 1 to 14 December 2019 (MWh),MIDW 2019
+eia930_daily_demand,eia930:MIDW,demand_mwh,2020-12-01T00:00:00Z,26477813.0,the Midwest: demand 1 to 14 December 2020 (MWh),MIDW 2020
+eia930_daily_demand,eia930:MIDW,demand_mwh,2021-12-01T00:00:00Z,26032041.0,the Midwest: demand 1 to 14 December 2021 (MWh),MIDW 2021
+eia930_daily_demand,eia930:MIDW,demand_mwh,2022-12-01T00:00:00Z,26552761.0,the Midwest: demand 1 to 14 December 2022 (MWh),MIDW 2022
+eia930_daily_demand,eia930:MIDW,demand_mwh,2023-12-01T00:00:00Z,26423267.0,the Midwest: demand 1 to 14 December 2023 (MWh),MIDW 2023
+eia930_daily_demand,eia930:MIDW,demand_mwh,2024-12-01T00:00:00Z,28553892.0,the Midwest: demand 1 to 14 December 2024 (MWh),MIDW 2024
+eia930_daily_demand,eia930:MIDW,demand_mwh,2025-12-01T00:00:00Z,30266200.0,the Midwest: demand 1 to 14 December 2025 (MWh),MIDW 2025
+eia930_daily_demand,eia930:MIDW,demand_mwh,2026-12-01T00:00:00Z,27076187.0,the Midwest: demand 1 to 14 December 2026 (MWh),MIDW 2026
+eia930_daily_demand,eia930:NE,demand_mwh,2019-12-01T00:00:00Z,4842357.0,New England: demand 1 to 14 December 2019 (MWh),NE 2019
+eia930_daily_demand,eia930:NE,demand_mwh,2020-12-01T00:00:00Z,4580512.0,New England: demand 1 to 14 December 2020 (MWh),NE 2020
+eia930_daily_demand,eia930:NE,demand_mwh,2021-12-01T00:00:00Z,4600019.0,New England: demand 1 to 14 December 2021 (MWh),NE 2021
+eia930_daily_demand,eia930:NE,demand_mwh,2022-12-01T00:00:00Z,4591821.0,New England: demand 1 to 14 December 2022 (MWh),NE 2022
+eia930_daily_demand,eia930:NE,demand_mwh,2023-12-01T00:00:00Z,4542371.0,New England: demand 1 to 14 December 2023 (MWh),NE 2023
+eia930_daily_demand,eia930:NE,demand_mwh,2024-12-01T00:00:00Z,4801191.0,New England: demand 1 to 14 December 2024 (MWh),NE 2024
+eia930_daily_demand,eia930:NE,demand_mwh,2025-12-01T00:00:00Z,5104767.0,New England: demand 1 to 14 December 2025 (MWh),NE 2025
+eia930_daily_demand,eia930:NE,demand_mwh,2026-12-01T00:00:00Z,4428872.0,New England: demand 1 to 14 December 2026 (MWh),NE 2026
+eia930_daily_demand,eia930:NW,demand_mwh,2019-12-01T00:00:00Z,14049357.0,the Northwest: demand 1 to 14 December 2019 (MWh),NW 2019
+eia930_daily_demand,eia930:NW,demand_mwh,2020-12-01T00:00:00Z,12726756.0,the Northwest: demand 1 to 14 December 2020 (MWh),NW 2020
+eia930_daily_demand,eia930:NW,demand_mwh,2021-12-01T00:00:00Z,13821771.0,the Northwest: demand 1 to 14 December 2021 (MWh),NW 2021
+eia930_daily_demand,eia930:NW,demand_mwh,2022-12-01T00:00:00Z,15153437.0,the Northwest: demand 1 to 14 December 2022 (MWh),NW 2022
+eia930_daily_demand,eia930:NW,demand_mwh,2023-12-01T00:00:00Z,14464775.0,the Northwest: demand 1 to 14 December 2023 (MWh),NW 2023
+eia930_daily_demand,eia930:NW,demand_mwh,2024-12-01T00:00:00Z,15224087.0,the Northwest: demand 1 to 14 December 2024 (MWh),NW 2024
+eia930_daily_demand,eia930:NW,demand_mwh,2025-12-01T00:00:00Z,14230687.0,the Northwest: demand 1 to 14 December 2025 (MWh),NW 2025
+eia930_daily_demand,eia930:NW,demand_mwh,2026-12-01T00:00:00Z,14912923.0,the Northwest: demand 1 to 14 December 2026 (MWh),NW 2026
+eia930_daily_demand,eia930:NY,demand_mwh,2019-12-01T00:00:00Z,6038205.0,New York: demand 1 to 14 December 2019 (MWh),NY 2019
+eia930_daily_demand,eia930:NY,demand_mwh,2020-12-01T00:00:00Z,5696052.0,New York: demand 1 to 14 December 2020 (MWh),NY 2020
+eia930_daily_demand,eia930:NY,demand_mwh,2021-12-01T00:00:00Z,5719932.0,New York: demand 1 to 14 December 2021 (MWh),NY 2021
+eia930_daily_demand,eia930:NY,demand_mwh,2022-12-01T00:00:00Z,5770846.0,New York: demand 1 to 14 December 2022 (MWh),NY 2022
+eia930_daily_demand,eia930:NY,demand_mwh,2023-12-01T00:00:00Z,5719344.0,New York: demand 1 to 14 December 2023 (MWh),NY 2023
+eia930_daily_demand,eia930:NY,demand_mwh,2024-12-01T00:00:00Z,6042377.0,New York: demand 1 to 14 December 2024 (MWh),NY 2024
+eia930_daily_demand,eia930:NY,demand_mwh,2025-12-01T00:00:00Z,6295274.0,New York: demand 1 to 14 December 2025 (MWh),NY 2025
+eia930_daily_demand,eia930:NY,demand_mwh,2026-12-01T00:00:00Z,5450794.0,New York: demand 1 to 14 December 2026 (MWh),NY 2026
+eia930_daily_demand,eia930:SE,demand_mwh,2019-12-01T00:00:00Z,8852210.0,the Southeast: demand 1 to 14 December 2019 (MWh),SE 2019
+eia930_daily_demand,eia930:SE,demand_mwh,2020-12-01T00:00:00Z,9163634.0,the Southeast: demand 1 to 14 December 2020 (MWh),SE 2020
+eia930_daily_demand,eia930:SE,demand_mwh,2021-12-01T00:00:00Z,8542918.0,the Southeast: demand 1 to 14 December 2021 (MWh),SE 2021
+eia930_daily_demand,eia930:SE,demand_mwh,2022-12-01T00:00:00Z,7973202.0,the Southeast: demand 1 to 14 December 2022 (MWh),SE 2022
+eia930_daily_demand,eia930:SE,demand_mwh,2023-12-01T00:00:00Z,8744778.0,the Southeast: demand 1 to 14 December 2023 (MWh),SE 2023
+eia930_daily_demand,eia930:SE,demand_mwh,2024-12-01T00:00:00Z,9635965.0,the Southeast: demand 1 to 14 December 2024 (MWh),SE 2024
+eia930_daily_demand,eia930:SE,demand_mwh,2025-12-01T00:00:00Z,9439891.0,the Southeast: demand 1 to 14 December 2025 (MWh),SE 2025
+eia930_daily_demand,eia930:SE,demand_mwh,2026-12-01T00:00:00Z,8313012.0,the Southeast: demand 1 to 14 December 2026 (MWh),SE 2026
+eia930_daily_demand,eia930:SW,demand_mwh,2019-12-01T00:00:00Z,3399775.0,the Southwest: demand 1 to 14 December 2019 (MWh),SW 2019
+eia930_daily_demand,eia930:SW,demand_mwh,2020-12-01T00:00:00Z,3488450.0,the Southwest: demand 1 to 14 December 2020 (MWh),SW 2020
+eia930_daily_demand,eia930:SW,demand_mwh,2021-12-01T00:00:00Z,3454621.0,the Southwest: demand 1 to 14 December 2021 (MWh),SW 2021
+eia930_daily_demand,eia930:SW,demand_mwh,2022-12-01T00:00:00Z,3671638.0,the Southwest: demand 1 to 14 December 2022 (MWh),SW 2022
+eia930_daily_demand,eia930:SW,demand_mwh,2023-12-01T00:00:00Z,3696881.0,the Southwest: demand 1 to 14 December 2023 (MWh),SW 2023
+eia930_daily_demand,eia930:SW,demand_mwh,2024-12-01T00:00:00Z,3770427.0,the Southwest: demand 1 to 14 December 2024 (MWh),SW 2024
+eia930_daily_demand,eia930:SW,demand_mwh,2025-12-01T00:00:00Z,4070529.0,the Southwest: demand 1 to 14 December 2025 (MWh),SW 2025
+eia930_daily_demand,eia930:SW,demand_mwh,2026-12-01T00:00:00Z,4198364.0,the Southwest: demand 1 to 14 December 2026 (MWh),SW 2026
+eia930_daily_demand,eia930:TEN,demand_mwh,2019-12-01T00:00:00Z,6061586.0,Tennessee: demand 1 to 14 December 2019 (MWh),TEN 2019
+eia930_daily_demand,eia930:TEN,demand_mwh,2020-12-01T00:00:00Z,6376546.0,Tennessee: demand 1 to 14 December 2020 (MWh),TEN 2020
+eia930_daily_demand,eia930:TEN,demand_mwh,2021-12-01T00:00:00Z,5941930.0,Tennessee: demand 1 to 14 December 2021 (MWh),TEN 2021
+eia930_daily_demand,eia930:TEN,demand_mwh,2022-12-01T00:00:00Z,5857214.0,Tennessee: demand 1 to 14 December 2022 (MWh),TEN 2022
+eia930_daily_demand,eia930:TEN,demand_mwh,2023-12-01T00:00:00Z,6167028.0,Tennessee: demand 1 to 14 December 2023 (MWh),TEN 2023
+eia930_daily_demand,eia930:TEN,demand_mwh,2024-12-01T00:00:00Z,7013810.0,Tennessee: demand 1 to 14 December 2024 (MWh),TEN 2024
+eia930_daily_demand,eia930:TEN,demand_mwh,2025-12-01T00:00:00Z,7164106.0,Tennessee: demand 1 to 14 December 2025 (MWh),TEN 2025
+eia930_daily_demand,eia930:TEN,demand_mwh,2026-12-01T00:00:00Z,6255786.0,Tennessee: demand 1 to 14 December 2026 (MWh),TEN 2026
+eia930_daily_demand,eia930:TEX,demand_mwh,2019-12-01T00:00:00Z,13043857.0,Texas: demand 1 to 14 December 2019 (MWh),TEX 2019
+eia930_daily_demand,eia930:TEX,demand_mwh,2020-12-01T00:00:00Z,13723809.0,Texas: demand 1 to 14 December 2020 (MWh),TEX 2020
+eia930_daily_demand,eia930:TEX,demand_mwh,2021-12-01T00:00:00Z,13645170.0,Texas: demand 1 to 14 December 2021 (MWh),TEX 2021
+eia930_daily_demand,eia930:TEX,demand_mwh,2022-12-01T00:00:00Z,14195673.0,Texas: demand 1 to 14 December 2022 (MWh),TEX 2022
+eia930_daily_demand,eia930:TEX,demand_mwh,2023-12-01T00:00:00Z,14991725.0,Texas: demand 1 to 14 December 2023 (MWh),TEX 2023
+eia930_daily_demand,eia930:TEX,demand_mwh,2024-12-01T00:00:00Z,16145437.0,Texas: demand 1 to 14 December 2024 (MWh),TEX 2024
+eia930_daily_demand,eia930:TEX,demand_mwh,2025-12-01T00:00:00Z,17313616.0,Texas: demand 1 to 14 December 2025 (MWh),TEX 2025
+eia930_daily_demand,eia930:TEX,demand_mwh,2026-12-01T00:00:00Z,17382553.0,Texas: demand 1 to 14 December 2026 (MWh),TEX 2026
+eia930_daily_demand,eia930:US48,demand_mwh,2019-12-01T00:00:00Z,150557423.0,the lower 48: demand 1 to 14 December 2019 (MWh),US48 2019
+eia930_daily_demand,eia930:US48,demand_mwh,2020-12-01T00:00:00Z,149235821.0,the lower 48: demand 1 to 14 December 2020 (MWh),US48 2020
+eia930_daily_demand,eia930:US48,demand_mwh,2021-12-01T00:00:00Z,147960458.0,the lower 48: demand 1 to 14 December 2021 (MWh),US48 2021
+eia930_daily_demand,eia930:US48,demand_mwh,2022-12-01T00:00:00Z,152038770.0,the lower 48: demand 1 to 14 December 2022 (MWh),US48 2022
+eia930_daily_demand,eia930:US48,demand_mwh,2023-12-01T00:00:00Z,153187290.0,the lower 48: demand 1 to 14 December 2023 (MWh),US48 2023
+eia930_daily_demand,eia930:US48,demand_mwh,2024-12-01T00:00:00Z,164681112.0,the lower 48: demand 1 to 14 December 2024 (MWh),US48 2024
+eia930_daily_demand,eia930:US48,demand_mwh,2025-12-01T00:00:00Z,170711003.0,the lower 48: demand 1 to 14 December 2025 (MWh),US48 2025
+eia930_daily_demand,eia930:US48,demand_mwh,2026-12-01T00:00:00Z,159445722.0,the lower 48: demand 1 to 14 December 2026 (MWh),US48 2026

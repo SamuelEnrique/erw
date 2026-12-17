@@ -1,0 +1,1037 @@
+# Chain 920, q1431: Into how many states could more natural gas flow by pipeline from other states in 2025 than in 2015?
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:54Z
+# Careful: EIA's state-to-state capacity of natural gas pipelines, each pipeline's capacity where it crosses a state border, billion cubic feet a day, summed by the receiving state; borders between two US states (DC among them) only, Canada, Mexico and the Gulf left out. Capacity is what the pipes can carry, not what flowed; gas passing through a state is counted at each border it crosses, so the total over all borders is not the country's capacity.
+# eia_state_to_state_capacity: Retrieved: 20261023T212419Z (UTC) by warehouse/connectors/eia_state_to_state.py
+# eia_state_to_state_capacity: Source: eia:state_to_state_capacity EIA, Natural Gas Data, Pipelines, https://www.eia.gov/naturalgas/data.php
+# eia_state_to_state_capacity: File holds 19311 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:connecticut:fairfield:new_york:putnam:1,capacity,2015-01-01T00:00:00Z,0.275,"Connecticut to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:connecticut:fairfield:new_york:putnam:1,capacity,2025-01-01T00:00:00Z,0.275,"Connecticut to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:connecticut:windham:rhode_island:providence:1,capacity,2015-01-01T00:00:00Z,0.76,"Connecticut to Rhode Island, 2015 (bcf/d)",RI 2015
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:connecticut:windham:rhode_island:providence:1,capacity,2025-01-01T00:00:00Z,1.235,"Connecticut to Rhode Island, 2025 (bcf/d)",RI 2025
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:massachusetts:worcester:rhode_island:providence:1,capacity,2015-01-01T00:00:00Z,0.275,"Massachusetts to Rhode Island, 2015 (bcf/d)",RI 2015
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:massachusetts:worcester:rhode_island:providence:1,capacity,2025-01-01T00:00:00Z,0.275,"Massachusetts to Rhode Island, 2025 (bcf/d)",RI 2025
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:new_jersey:bergen:new_york:rockland:1,capacity,2015-01-01T00:00:00Z,1.15,"New Jersey to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:new_jersey:bergen:new_york:rockland:1,capacity,2025-01-01T00:00:00Z,1.625,"New Jersey to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:new_york:putnam:connecticut:fairfield:1,capacity,2015-01-01T00:00:00Z,1.355,"New York to Connecticut, 2015 (bcf/d)",CT 2015
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:new_york:putnam:connecticut:fairfield:1,capacity,2025-01-01T00:00:00Z,1.83,"New York to Connecticut, 2025 (bcf/d)",CT 2025
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:new_york:rockland:new_jersey:bergen:1,capacity,2015-01-01T00:00:00Z,0.275,"New York to New Jersey, 2015 (bcf/d)",NJ 2015
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:new_york:rockland:new_jersey:bergen:1,capacity,2025-01-01T00:00:00Z,0.275,"New York to New Jersey, 2025 (bcf/d)",NJ 2025
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:rhode_island:providence:connecticut:windham:1,capacity,2015-01-01T00:00:00Z,0.275,"Rhode Island to Connecticut, 2015 (bcf/d)",CT 2015
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:rhode_island:providence:connecticut:windham:1,capacity,2025-01-01T00:00:00Z,0.275,"Rhode Island to Connecticut, 2025 (bcf/d)",CT 2025
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:rhode_island:providence:massachusetts:worcester:1,capacity,2015-01-01T00:00:00Z,0.705,"Rhode Island to Massachusetts, 2015 (bcf/d)",MA 2015
+eia_state_to_state_capacity,eia_s2s:algonquin_gas_trans_co:rhode_island:providence:massachusetts:worcester:1,capacity,2025-01-01T00:00:00Z,1.18,"Rhode Island to Massachusetts, 2025 (bcf/d)",MA 2025
+eia_state_to_state_capacity,eia_s2s:alliance_pipeline_co:iowa:scott:illinois:rock_island:1,capacity,2015-01-01T00:00:00Z,1.875,"Iowa to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:alliance_pipeline_co:iowa:scott:illinois:rock_island:1,capacity,2025-01-01T00:00:00Z,1.875,"Iowa to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:alliance_pipeline_co:minnesota:mower:iowa:mitchell:1,capacity,2015-01-01T00:00:00Z,1.875,"Minnesota to Iowa, 2015 (bcf/d)",IA 2015
+eia_state_to_state_capacity,eia_s2s:alliance_pipeline_co:minnesota:mower:iowa:mitchell:1,capacity,2025-01-01T00:00:00Z,1.875,"Minnesota to Iowa, 2025 (bcf/d)",IA 2025
+eia_state_to_state_capacity,eia_s2s:alliance_pipeline_co:north_dakota:roberts:minnesota:traverse:1,capacity,2015-01-01T00:00:00Z,1.875,"North Dakota to Minnesota, 2015 (bcf/d)",MN 2015
+eia_state_to_state_capacity,eia_s2s:alliance_pipeline_co:north_dakota:roberts:minnesota:traverse:1,capacity,2025-01-01T00:00:00Z,1.875,"North Dakota to Minnesota, 2025 (bcf/d)",MN 2025
+eia_state_to_state_capacity,eia_s2s:american_midstream_alatenn_llc:mississippi:alcorn:tennessee:mcnairy:1,capacity,2015-01-01T00:00:00Z,0.091,"Mississippi to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:american_midstream_alatenn_llc:mississippi:alcorn:tennessee:mcnairy:1,capacity,2025-01-01T00:00:00Z,0.091,"Mississippi to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:american_midstream_alatenn_llc:mississippi:tishomingo:alabama:colbert:1,capacity,2015-01-01T00:00:00Z,0.035,"Mississippi to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:american_midstream_alatenn_llc:mississippi:tishomingo:alabama:colbert:1,capacity,2025-01-01T00:00:00Z,0.035,"Mississippi to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:american_midstream_midla:louisiana:concordia:mississippi:adams:1,capacity,2015-01-01T00:00:00Z,0.07,"Louisiana to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:american_midstream_midla:louisiana:concordia:mississippi:adams:1,capacity,2025-01-01T00:00:00Z,0.07,"Louisiana to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:american_midstream_midla:mississippi:wilkinson:louisiana:west_feliciana:1,capacity,2015-01-01T00:00:00Z,0.07,"Mississippi to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:american_midstream_midla:mississippi:wilkinson:louisiana:west_feliciana:1,capacity,2025-01-01T00:00:00Z,0.07,"Mississippi to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:arkansas:chicot:louisiana:west_carroll:1,capacity,2015-01-01T00:00:00Z,0.75,"Arkansas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:arkansas:chicot:louisiana:west_carroll:1,capacity,2025-01-01T00:00:00Z,1.315,"Arkansas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:arkansas:chicot:mississippi:washington:1,capacity,2015-01-01T00:00:00Z,1.43,"Arkansas to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:arkansas:chicot:mississippi:washington:1,capacity,2025-01-01T00:00:00Z,1.43,"Arkansas to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:illinois:cook:indiana:lake:1,capacity,2015-01-01T00:00:00Z,1.384,"Illinois to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:illinois:cook:indiana:lake:1,capacity,2025-01-01T00:00:00Z,1.384,"Illinois to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:illinois:mc_herny:wisconsin:walworth:1,capacity,2015-01-01T00:00:00Z,1.61,"Illinois to Wisconsin, 2015 (bcf/d)",WI 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:illinois:mc_herny:wisconsin:walworth:1,capacity,2025-01-01T00:00:00Z,1.892,"Illinois to Wisconsin, 2025 (bcf/d)",WI 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:indiana:elkhart:michigan:cass:1,capacity,2015-01-01T00:00:00Z,1.52,"Indiana to Michigan, 2015 (bcf/d)",MI 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:indiana:elkhart:michigan:cass:1,capacity,2025-01-01T00:00:00Z,1.52,"Indiana to Michigan, 2025 (bcf/d)",MI 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:indiana:lake:illinois:cook:1,capacity,2015-01-01T00:00:00Z,1.384,"Indiana to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:indiana:lake:illinois:cook:1,capacity,2025-01-01T00:00:00Z,1.384,"Indiana to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:indiana:spencer:kentucky:daviees:1,capacity,2015-01-01T00:00:00Z,0.75,"Indiana to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:indiana:spencer:kentucky:daviees:1,capacity,2025-01-01T00:00:00Z,0.915,"Indiana to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:indiana:steuben:ohio:williams:1,capacity,2015-01-01T00:00:00Z,1.748,"Indiana to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:indiana:steuben:ohio:williams:1,capacity,2025-01-01T00:00:00Z,1.748,"Indiana to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:iowa:louisa:illinois:mercer:1,capacity,2015-01-01T00:00:00Z,0.653,"Iowa to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:iowa:louisa:illinois:mercer:1,capacity,2025-01-01T00:00:00Z,0.653,"Iowa to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:kansas:brown:nebraska:richardson:1,capacity,2015-01-01T00:00:00Z,0.693,"Kansas to Nebraska, 2015 (bcf/d)",NE 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:kansas:brown:nebraska:richardson:1,capacity,2025-01-01T00:00:00Z,0.693,"Kansas to Nebraska, 2025 (bcf/d)",NE 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:kentucky:calloway:tennessee:henry:1,capacity,2015-01-01T00:00:00Z,0.75,"Kentucky to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:kentucky:calloway:tennessee:henry:1,capacity,2025-01-01T00:00:00Z,0.915,"Kentucky to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:kentucky:daviees:indiana:spencer:1,capacity,2015-01-01T00:00:00Z,1.386,"Kentucky to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:kentucky:daviees:indiana:spencer:1,capacity,2025-01-01T00:00:00Z,1.386,"Kentucky to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:louisiana:west_carroll:arkansas:chicot:1,capacity,2015-01-01T00:00:00Z,1.43,"Louisiana to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:louisiana:west_carroll:arkansas:chicot:1,capacity,2025-01-01T00:00:00Z,1.43,"Louisiana to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:michigan:cass:indiana:elkhart:1,capacity,2015-01-01T00:00:00Z,1.567,"Michigan to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:michigan:cass:indiana:elkhart:1,capacity,2025-01-01T00:00:00Z,1.567,"Michigan to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:michigan:iron:wisconsin:florence:1,capacity,2015-01-01T00:00:00Z,0.86,"Michigan to Wisconsin, 2015 (bcf/d)",WI 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:michigan:iron:wisconsin:florence:1,capacity,2025-01-01T00:00:00Z,0.86,"Michigan to Wisconsin, 2025 (bcf/d)",WI 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:michigan:lawnee:ohio:fulton:1,capacity,2015-01-01T00:00:00Z,0.1,"Michigan to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:michigan:lawnee:ohio:fulton:1,capacity,2025-01-01T00:00:00Z,0.1,"Michigan to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:mississippi:marshall:tennessee:fayette:1,capacity,2015-01-01T00:00:00Z,1.753,"Mississippi to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:mississippi:marshall:tennessee:fayette:1,capacity,2025-01-01T00:00:00Z,1.753,"Mississippi to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:mississippi:washington:arkansas:chicot:1,capacity,2015-01-01T00:00:00Z,0.75,"Mississippi to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:mississippi:washington:arkansas:chicot:1,capacity,2025-01-01T00:00:00Z,1.315,"Mississippi to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:missouri:harrison:iowa:decatur:1,capacity,2015-01-01T00:00:00Z,0.68,"Missouri to Iowa, 2015 (bcf/d)",IA 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:missouri:harrison:iowa:decatur:1,capacity,2025-01-01T00:00:00Z,0.68,"Missouri to Iowa, 2025 (bcf/d)",IA 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:nebraska:richardson:missouri:holt:1,capacity,2015-01-01T00:00:00Z,0.693,"Nebraska to Missouri, 2015 (bcf/d)",MO 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:nebraska:richardson:missouri:holt:1,capacity,2025-01-01T00:00:00Z,0.693,"Nebraska to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:ohio:fulton:michigan:lawnee:1,capacity,2015-01-01T00:00:00Z,0.932,"Ohio to Michigan, 2015 (bcf/d)",MI 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:ohio:fulton:michigan:lawnee:1,capacity,2025-01-01T00:00:00Z,0.932,"Ohio to Michigan, 2025 (bcf/d)",MI 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:ohio:williams:indiana:steuben:1,capacity,2015-01-01T00:00:00Z,0.452,"Ohio to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:ohio:williams:indiana:steuben:1,capacity,2025-01-01T00:00:00Z,0.617,"Ohio to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:oklahoma:beaver:kansas:meade:1,capacity,2015-01-01T00:00:00Z,0.853,"Oklahoma to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:oklahoma:beaver:kansas:meade:1,capacity,2025-01-01T00:00:00Z,0.853,"Oklahoma to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:oklahoma:beckham:texas:wheeler:1,capacity,2015-01-01T00:00:00Z,0.18,"Oklahoma to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:oklahoma:beckham:texas:wheeler:1,capacity,2025-01-01T00:00:00Z,0.18,"Oklahoma to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:tennessee:fayette:mississippi:marshall:1,capacity,2015-01-01T00:00:00Z,0.75,"Tennessee to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:tennessee:fayette:mississippi:marshall:1,capacity,2025-01-01T00:00:00Z,1.54,"Tennessee to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:tennessee:henry:kentucky:calloway:1,capacity,2015-01-01T00:00:00Z,1.398,"Tennessee to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:tennessee:henry:kentucky:calloway:1,capacity,2025-01-01T00:00:00Z,1.398,"Tennessee to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:texas:wheeler:oklahoma:roger_mills:1,capacity,2015-01-01T00:00:00Z,0.58,"Texas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:texas:wheeler:oklahoma:roger_mills:1,capacity,2025-01-01T00:00:00Z,0.58,"Texas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:wisconsin:marinette:michigan:menominee:1,capacity,2015-01-01T00:00:00Z,0.148,"Wisconsin to Michigan, 2015 (bcf/d)",MI 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:wisconsin:marinette:michigan:menominee:1,capacity,2025-01-01T00:00:00Z,0.148,"Wisconsin to Michigan, 2025 (bcf/d)",MI 2025
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:wisconsin:walworth:illinois:mc_herny:1,capacity,2015-01-01T00:00:00Z,0.7,"Wisconsin to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:anr_pipeline_co:wisconsin:walworth:illinois:mc_herny:1,capacity,2025-01-01T00:00:00Z,0.7,"Wisconsin to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:arkansas_oklahoma_gas_corp:arkansas:le_flore:oklahoma:sebastian:1,capacity,2015-01-01T00:00:00Z,0.02,"Arkansas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:arkansas_oklahoma_gas_corp:arkansas:le_flore:oklahoma:sebastian:1,capacity,2025-01-01T00:00:00Z,0.02,"Arkansas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:arkansas_oklahoma_gas_corp:oklahoma:sequoyah:arkansas:sebastian:1,capacity,2015-01-01T00:00:00Z,0.018,"Oklahoma to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:arkansas_oklahoma_gas_corp:oklahoma:sequoyah:arkansas:sebastian:1,capacity,2025-01-01T00:00:00Z,0.018,"Oklahoma to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:b_r_pipeline_co:tennessee:marion:alabama:jackson:1,capacity,2015-01-01T00:00:00Z,0.021,"Tennessee to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:b_r_pipeline_co:tennessee:marion:alabama:jackson:1,capacity,2025-01-01T00:00:00Z,0.021,"Tennessee to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:bison_pipeline_llc:montana:fallon:north_dakota:bowman:1,capacity,2015-01-01T00:00:00Z,0.477,"Montana to North Dakota, 2015 (bcf/d)",ND 2015
+eia_state_to_state_capacity,eia_s2s:bison_pipeline_llc:montana:fallon:north_dakota:bowman:1,capacity,2025-01-01T00:00:00Z,0.477,"Montana to North Dakota, 2025 (bcf/d)",ND 2025
+eia_state_to_state_capacity,eia_s2s:bison_pipeline_llc:wyoming:campbell:montana:powder_river:1,capacity,2015-01-01T00:00:00Z,0.477,"Wyoming to Montana, 2015 (bcf/d)",MT 2015
+eia_state_to_state_capacity,eia_s2s:bison_pipeline_llc:wyoming:campbell:montana:powder_river:1,capacity,2025-01-01T00:00:00Z,0.477,"Wyoming to Montana, 2025 (bcf/d)",MT 2025
+eia_state_to_state_capacity,eia_s2s:bluefield_gas_co:west_virginia:mercer:virginia:tazwell:1,capacity,2015-01-01T00:00:00Z,0.012,"West Virginia to Virginia, 2015 (bcf/d)",VA 2015
+eia_state_to_state_capacity,eia_s2s:bluefield_gas_co:west_virginia:mercer:virginia:tazwell:1,capacity,2025-01-01T00:00:00Z,0.012,"West Virginia to Virginia, 2025 (bcf/d)",VA 2025
+eia_state_to_state_capacity,eia_s2s:central_new_york_oil_and_gas_company:new_york:tioga:pennsylvania:bradford:1,capacity,2015-01-01T00:00:00Z,0.812,"New York to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:central_new_york_oil_and_gas_company:new_york:tioga:pennsylvania:bradford:1,capacity,2025-01-01T00:00:00Z,0.812,"New York to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:central_new_york_oil_and_gas_company:pennsylvania:bradford:new_york:tioga:1,capacity,2015-01-01T00:00:00Z,0.812,"Pennsylvania to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:central_new_york_oil_and_gas_company:pennsylvania:bradford:new_york:tioga:1,capacity,2025-01-01T00:00:00Z,0.812,"Pennsylvania to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:cheyenne_plains_pipeline:colorado:kit_carson:kansas:sherman:1,capacity,2015-01-01T00:00:00Z,0.82,"Colorado to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:cheyenne_plains_pipeline:colorado:kit_carson:kansas:sherman:1,capacity,2025-01-01T00:00:00Z,0.82,"Colorado to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:colorado:baca:kansas:morton:1,capacity,2015-01-01T00:00:00Z,0.463,"Colorado to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:colorado:baca:kansas:morton:1,capacity,2025-01-01T00:00:00Z,0.463,"Colorado to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:colorado:baca:oklahoma:cimarron:1,capacity,2015-01-01T00:00:00Z,0.514,"Colorado to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:colorado:baca:oklahoma:cimarron:1,capacity,2025-01-01T00:00:00Z,0.514,"Colorado to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:colorado:moffat:wyoming:sweetwater:1,capacity,2015-01-01T00:00:00Z,0.18,"Colorado to Wyoming, 2015 (bcf/d)",WY 2015
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:colorado:moffat:wyoming:sweetwater:1,capacity,2025-01-01T00:00:00Z,0.18,"Colorado to Wyoming, 2025 (bcf/d)",WY 2025
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:kansas:baca:oklahoma:cimarron:1,capacity,2015-01-01T00:00:00Z,0.323,"Kansas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:kansas:baca:oklahoma:cimarron:1,capacity,2025-01-01T00:00:00Z,0.323,"Kansas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:kansas:morton:colorado:baca:1,capacity,2015-01-01T00:00:00Z,0.34,"Kansas to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:kansas:morton:colorado:baca:1,capacity,2025-01-01T00:00:00Z,0.34,"Kansas to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:oklahoma:cimarron:colorado:baca:1,capacity,2015-01-01T00:00:00Z,0.2,"Oklahoma to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:oklahoma:cimarron:colorado:baca:1,capacity,2025-01-01T00:00:00Z,0.2,"Oklahoma to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:oklahoma:cimarron:texas:sherman:1,capacity,2015-01-01T00:00:00Z,0.284,"Oklahoma to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:oklahoma:cimarron:texas:sherman:1,capacity,2025-01-01T00:00:00Z,0.284,"Oklahoma to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:texas:sherman:oklahoma:cimarron:1,capacity,2015-01-01T00:00:00Z,0.2,"Texas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:texas:sherman:oklahoma:cimarron:1,capacity,2025-01-01T00:00:00Z,0.2,"Texas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:utah:uintah:colorado:rio_blanco:1,capacity,2015-01-01T00:00:00Z,0.165,"Utah to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:utah:uintah:colorado:rio_blanco:1,capacity,2025-01-01T00:00:00Z,0.165,"Utah to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:wyoming:laramie:colorado:weld:1,capacity,2015-01-01T00:00:00Z,0.625,"Wyoming to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:wyoming:laramie:colorado:weld:1,capacity,2025-01-01T00:00:00Z,0.625,"Wyoming to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:wyoming:park:montana:carbon:1,capacity,2015-01-01T00:00:00Z,0.06,"Wyoming to Montana, 2015 (bcf/d)",MT 2015
+eia_state_to_state_capacity,eia_s2s:colorado_interstate_gas:wyoming:park:montana:carbon:1,capacity,2025-01-01T00:00:00Z,0.06,"Wyoming to Montana, 2025 (bcf/d)",MT 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:delaware:new_castle:new_jersey:gloucester:1,capacity,2015-01-01T00:00:00Z,0.141,"Delaware to New Jersey, 2015 (bcf/d)",NJ 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:delaware:new_castle:new_jersey:gloucester:1,capacity,2025-01-01T00:00:00Z,0.141,"Delaware to New Jersey, 2025 (bcf/d)",NJ 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:kentucky:boyd:west_virginia:wayne:1,capacity,2015-01-01T00:00:00Z,2.162,"Kentucky to West Virginia, 2015 (bcf/d)",WV 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:kentucky:boyd:west_virginia:wayne:1,capacity,2025-01-01T00:00:00Z,2.162,"Kentucky to West Virginia, 2025 (bcf/d)",WV 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:kentucky:mason:ohio:adams:1,capacity,2015-01-01T00:00:00Z,0.057,"Kentucky to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:kentucky:mason:ohio:adams:1,capacity,2025-01-01T00:00:00Z,0.057,"Kentucky to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:maryland:allegany:west_virginia:mineral:1,capacity,2015-01-01T00:00:00Z,0.005,"Maryland to West Virginia, 2015 (bcf/d)",WV 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:maryland:allegany:west_virginia:mineral:1,capacity,2025-01-01T00:00:00Z,0.052,"Maryland to West Virginia, 2025 (bcf/d)",WV 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:maryland:cecil:pennsylvania:lancaster:1,capacity,2015-01-01T00:00:00Z,0.206,"Maryland to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:maryland:cecil:pennsylvania:lancaster:1,capacity,2025-01-01T00:00:00Z,0.206,"Maryland to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:ohio:columbiana:pennsylvania:beaver:1,capacity,2015-01-01T00:00:00Z,0.007,"Ohio to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:ohio:columbiana:pennsylvania:beaver:1,capacity,2025-01-01T00:00:00Z,0.007,"Ohio to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:ohio:gallia:west_virginia:mason:1,capacity,2015-01-01T00:00:00Z,0.015,"Ohio to West Virginia, 2015 (bcf/d)",WV 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:ohio:gallia:west_virginia:mason:1,capacity,2025-01-01T00:00:00Z,0.015,"Ohio to West Virginia, 2025 (bcf/d)",WV 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:ohio:lawrence:west_virginia:wayne:1,capacity,2025-01-01T00:00:00Z,1.5,"Ohio to West Virginia, 2025 (bcf/d)",WV 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:delaware:delaware:new_castle:1,capacity,2015-01-01T00:00:00Z,0.174,"Pennsylvania to Delaware, 2015 (bcf/d)",DE 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:delaware:delaware:new_castle:1,capacity,2025-01-01T00:00:00Z,0.174,"Pennsylvania to Delaware, 2025 (bcf/d)",DE 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:fayette:west_virginia:monongalia:1,capacity,2015-01-01T00:00:00Z,1.285,"Pennsylvania to West Virginia, 2015 (bcf/d)",WV 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:fayette:west_virginia:monongalia:1,capacity,2025-01-01T00:00:00Z,1.285,"Pennsylvania to West Virginia, 2025 (bcf/d)",WV 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:fulton:maryland:washington:1,capacity,2015-01-01T00:00:00Z,0.057,"Pennsylvania to Maryland, 2015 (bcf/d)",MD 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:fulton:maryland:washington:1,capacity,2025-01-01T00:00:00Z,0.104,"Pennsylvania to Maryland, 2025 (bcf/d)",MD 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:greene:west_virginia:marshall:1,capacity,2025-01-01T00:00:00Z,1.5,"Pennsylvania to West Virginia, 2025 (bcf/d)",WV 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:northampton:new_jersey:warren:1,capacity,2015-01-01T00:00:00Z,0.423,"Pennsylvania to New Jersey, 2015 (bcf/d)",NJ 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:northampton:new_jersey:warren:1,capacity,2025-01-01T00:00:00Z,0.423,"Pennsylvania to New Jersey, 2025 (bcf/d)",NJ 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:pike:new_york:orange:1,capacity,2015-01-01T00:00:00Z,0.281,"Pennsylvania to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:pike:new_york:orange:1,capacity,2025-01-01T00:00:00Z,0.281,"Pennsylvania to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:washington:west_virginia:brooke:1,capacity,2015-01-01T00:00:00Z,1.095,"Pennsylvania to West Virginia, 2015 (bcf/d)",WV 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:pennsylvania:washington:west_virginia:brooke:1,capacity,2025-01-01T00:00:00Z,1.095,"Pennsylvania to West Virginia, 2025 (bcf/d)",WV 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:virginia:fairfax:maryland:montgomery:1,capacity,2015-01-01T00:00:00Z,1.18,"Virginia to Maryland, 2015 (bcf/d)",MD 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:virginia:fairfax:maryland:montgomery:1,capacity,2025-01-01T00:00:00Z,1.68,"Virginia to Maryland, 2025 (bcf/d)",MD 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:virginia:greenville:north_carolina:northampton:1,capacity,2015-01-01T00:00:00Z,0.037,"Virginia to North Carolina, 2015 (bcf/d)",NC 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:virginia:greenville:north_carolina:northampton:1,capacity,2025-01-01T00:00:00Z,0.037,"Virginia to North Carolina, 2025 (bcf/d)",NC 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:hardy:virginia:shenandoah:1,capacity,2015-01-01T00:00:00Z,2.144,"West Virginia to Virginia, 2015 (bcf/d)",VA 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:hardy:virginia:shenandoah:1,capacity,2025-01-01T00:00:00Z,2.644,"West Virginia to Virginia, 2025 (bcf/d)",VA 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:marshall:ohio:monroe:1,capacity,2025-01-01T00:00:00Z,2.23,"West Virginia to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:mason:ohio:gallia:1,capacity,2015-01-01T00:00:00Z,0.896,"West Virginia to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:mason:ohio:gallia:1,capacity,2025-01-01T00:00:00Z,0.896,"West Virginia to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:mineral:maryland:garret:1,capacity,2015-01-01T00:00:00Z,0.004,"West Virginia to Maryland, 2015 (bcf/d)",MD 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:mineral:maryland:garret:1,capacity,2025-01-01T00:00:00Z,0.004,"West Virginia to Maryland, 2025 (bcf/d)",MD 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:mingo:kentucky:martin:1,capacity,2015-01-01T00:00:00Z,0.076,"West Virginia to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:mingo:kentucky:martin:1,capacity,2025-01-01T00:00:00Z,0.076,"West Virginia to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:monongalia:pennsylvania:fayette:1,capacity,2015-01-01T00:00:00Z,1.275,"West Virginia to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:monongalia:pennsylvania:fayette:1,capacity,2025-01-01T00:00:00Z,1.275,"West Virginia to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:wayne:kentucky:boyd:1,capacity,2015-01-01T00:00:00Z,1.285,"West Virginia to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gas_trans_corp:west_virginia:wayne:kentucky:boyd:1,capacity,2025-01-01T00:00:00Z,3.05,"West Virginia to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:kentucky:macon:tennessee:monroe:1,capacity,2015-01-01T00:00:00Z,0.908,"Kentucky to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:kentucky:macon:tennessee:monroe:1,capacity,2025-01-01T00:00:00Z,2.545,"Kentucky to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:louisiana:richland:mississippi:warren:1,capacity,2015-01-01T00:00:00Z,2.576,"Louisiana to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:louisiana:richland:mississippi:warren:1,capacity,2025-01-01T00:00:00Z,2.576,"Louisiana to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:mississippi:tishomingo:tennessee:hardin:1,capacity,2015-01-01T00:00:00Z,2.268,"Mississippi to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:mississippi:tishomingo:tennessee:hardin:1,capacity,2025-01-01T00:00:00Z,2.268,"Mississippi to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:mississippi:warren:louisiana:richland:1,capacity,2015-01-01T00:00:00Z,0.908,"Mississippi to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:mississippi:warren:louisiana:richland:1,capacity,2025-01-01T00:00:00Z,2.823,"Mississippi to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:tennessee:monroe:kentucky:macon:1,capacity,2015-01-01T00:00:00Z,2.317,"Tennessee to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:tennessee:monroe:kentucky:macon:1,capacity,2025-01-01T00:00:00Z,2.317,"Tennessee to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:tennessee:monroe:mississippi:corinth:1,capacity,2015-01-01T00:00:00Z,0.908,"Tennessee to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:columbia_gulf_trans_co:tennessee:monroe:mississippi:corinth:1,capacity,2025-01-01T00:00:00Z,2.591,"Tennessee to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:crossroads_pipeline_co:indiana:de_kalb:ohio:defiance:1,capacity,2015-01-01T00:00:00Z,0.25,"Indiana to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:crossroads_pipeline_co:indiana:de_kalb:ohio:defiance:1,capacity,2025-01-01T00:00:00Z,0.25,"Indiana to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:delta_natural_gas_co:kentucky:whitley:tennessee:campbell:1,capacity,2015-01-01T00:00:00Z,0.005,"Kentucky to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:delta_natural_gas_co:kentucky:whitley:tennessee:campbell:1,capacity,2025-01-01T00:00:00Z,0.005,"Kentucky to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:dominion_carolina_gas_transmission:georgia:effingham:south_carolina:jasper:1,capacity,2015-01-01T00:00:00Z,0.19,"Georgia to South Carolina, 2015 (bcf/d)",SC 2015
+eia_state_to_state_capacity,eia_s2s:dominion_carolina_gas_transmission:georgia:effingham:south_carolina:jasper:1,capacity,2025-01-01T00:00:00Z,0.19,"Georgia to South Carolina, 2025 (bcf/d)",SC 2025
+eia_state_to_state_capacity,eia_s2s:dominion_carolina_gas_transmission:south_carolina:jasper:georgia:chatham:1,capacity,2015-01-01T00:00:00Z,0.19,"South Carolina to Georgia, 2015 (bcf/d)",GA 2015
+eia_state_to_state_capacity,eia_s2s:dominion_carolina_gas_transmission:south_carolina:jasper:georgia:chatham:1,capacity,2025-01-01T00:00:00Z,0.19,"South Carolina to Georgia, 2025 (bcf/d)",GA 2025
+eia_state_to_state_capacity,eia_s2s:dominion_cove_point_lng_lp:maryland:charles:virginia:fairfax:1,capacity,2015-01-01T00:00:00Z,1.385,"Maryland to Virginia, 2015 (bcf/d)",VA 2015
+eia_state_to_state_capacity,eia_s2s:dominion_cove_point_lng_lp:maryland:charles:virginia:fairfax:1,capacity,2025-01-01T00:00:00Z,1.535,"Maryland to Virginia, 2025 (bcf/d)",VA 2025
+eia_state_to_state_capacity,eia_s2s:dominion_cove_point_lng_lp:virginia:fairfax:maryland:charles:1,capacity,2015-01-01T00:00:00Z,1.018,"Virginia to Maryland, 2015 (bcf/d)",MD 2015
+eia_state_to_state_capacity,eia_s2s:dominion_cove_point_lng_lp:virginia:fairfax:maryland:charles:1,capacity,2025-01-01T00:00:00Z,1.257,"Virginia to Maryland, 2025 (bcf/d)",MD 2025
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:maryland:frederick:virginia:loudoun:1,capacity,2015-01-01T00:00:00Z,0.467,"Maryland to Virginia, 2015 (bcf/d)",VA 2015
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:maryland:frederick:virginia:loudoun:1,capacity,2025-01-01T00:00:00Z,0.622,"Maryland to Virginia, 2025 (bcf/d)",VA 2025
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:maryland:washington:pennsylvania:franklin:1,capacity,2015-01-01T00:00:00Z,0.7,"Maryland to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:maryland:washington:pennsylvania:franklin:1,capacity,2025-01-01T00:00:00Z,0.7,"Maryland to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:new_york:allegany:pennsylvania:potter:1,capacity,2015-01-01T00:00:00Z,0.15,"New York to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:new_york:allegany:pennsylvania:potter:1,capacity,2025-01-01T00:00:00Z,0.15,"New York to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:ohio:columbiana:pennsylvania:beaver:1,capacity,2015-01-01T00:00:00Z,0.56,"Ohio to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:ohio:columbiana:pennsylvania:beaver:1,capacity,2025-01-01T00:00:00Z,0.56,"Ohio to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:beaver:ohio:columbiana:1,capacity,2025-01-01T00:00:00Z,0.15,"Pennsylvania to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:buchanan:west_virginia:mcdowell:1,capacity,2015-01-01T00:00:00Z,0.245,"Pennsylvania to West Virginia, 2015 (bcf/d)",WV 2015
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:buchanan:west_virginia:mcdowell:1,capacity,2025-01-01T00:00:00Z,0.245,"Pennsylvania to West Virginia, 2025 (bcf/d)",WV 2025
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:crawford:ohio:ashtabula:1,capacity,2015-01-01T00:00:00Z,0.465,"Pennsylvania to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:crawford:ohio:ashtabula:1,capacity,2025-01-01T00:00:00Z,0.595,"Pennsylvania to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:franklin:maryland:washington:1,capacity,2015-01-01T00:00:00Z,0.769,"Pennsylvania to Maryland, 2015 (bcf/d)",MD 2015
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:franklin:maryland:washington:1,capacity,2025-01-01T00:00:00Z,0.924,"Pennsylvania to Maryland, 2025 (bcf/d)",MD 2025
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:potter:new_york:allegany:1,capacity,2015-01-01T00:00:00Z,0.125,"Pennsylvania to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:potter:new_york:allegany:1,capacity,2025-01-01T00:00:00Z,0.125,"Pennsylvania to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:tioga:new_york:steuben:1,capacity,2015-01-01T00:00:00Z,0.876,"Pennsylvania to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:pennsylvania:tioga:new_york:steuben:1,capacity,2025-01-01T00:00:00Z,0.998,"Pennsylvania to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:virginia:loudoun:maryland:montgomery:1,capacity,2015-01-01T00:00:00Z,0.7,"Virginia to Maryland, 2015 (bcf/d)",MD 2015
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:virginia:loudoun:maryland:montgomery:1,capacity,2025-01-01T00:00:00Z,0.7,"Virginia to Maryland, 2025 (bcf/d)",MD 2025
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:west_virginia:marshall:pennsylvania:greene:1,capacity,2015-01-01T00:00:00Z,0.185,"West Virginia to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:west_virginia:marshall:pennsylvania:greene:1,capacity,2025-01-01T00:00:00Z,0.185,"West Virginia to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:west_virginia:monongalia:pennsylvania:greene:1,capacity,2015-01-01T00:00:00Z,1.284,"West Virginia to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:west_virginia:monongalia:pennsylvania:greene:1,capacity,2025-01-01T00:00:00Z,1.284,"West Virginia to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:west_virginia:wetzel:ohio:monroe:1,capacity,2015-01-01T00:00:00Z,0.709,"West Virginia to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:dominion_transmission_co:west_virginia:wetzel:ohio:monroe:1,capacity,2025-01-01T00:00:00Z,0.959,"West Virginia to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:double_e_pipeline:new_mexico:eddy:texas:loving:1,capacity,2025-01-01T00:00:00Z,1.35,"New Mexico to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:east_tennessee_nat_gas_co:tennessee:hamilton:georgia:catoosa:1,capacity,2015-01-01T00:00:00Z,0.222,"Tennessee to Georgia, 2015 (bcf/d)",GA 2015
+eia_state_to_state_capacity,eia_s2s:east_tennessee_nat_gas_co:tennessee:hamilton:georgia:catoosa:1,capacity,2025-01-01T00:00:00Z,0.222,"Tennessee to Georgia, 2025 (bcf/d)",GA 2025
+eia_state_to_state_capacity,eia_s2s:east_tennessee_nat_gas_co:tennessee:washington:virginia:sullivan:1,capacity,2015-01-01T00:00:00Z,0.07,"Tennessee to Virginia, 2015 (bcf/d)",VA 2015
+eia_state_to_state_capacity,eia_s2s:east_tennessee_nat_gas_co:tennessee:washington:virginia:sullivan:1,capacity,2025-01-01T00:00:00Z,0.07,"Tennessee to Virginia, 2025 (bcf/d)",VA 2025
+eia_state_to_state_capacity,eia_s2s:east_tennessee_nat_gas_co:virginia:henry:north_carolina:rockingham:1,capacity,2015-01-01T00:00:00Z,0.57,"Virginia to North Carolina, 2015 (bcf/d)",NC 2015
+eia_state_to_state_capacity,eia_s2s:east_tennessee_nat_gas_co:virginia:henry:north_carolina:rockingham:1,capacity,2025-01-01T00:00:00Z,0.57,"Virginia to North Carolina, 2025 (bcf/d)",NC 2025
+eia_state_to_state_capacity,eia_s2s:east_tennessee_nat_gas_co:virginia:sullivan:tennessee:washington:1,capacity,2015-01-01T00:00:00Z,0.22,"Virginia to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:east_tennessee_nat_gas_co:virginia:sullivan:tennessee:washington:1,capacity,2025-01-01T00:00:00Z,0.22,"Virginia to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:eastern_shore_nat_gas_co:delaware:sussex:maryland:dorchester:1,capacity,2015-01-01T00:00:00Z,0.022,"Delaware to Maryland, 2015 (bcf/d)",MD 2015
+eia_state_to_state_capacity,eia_s2s:eastern_shore_nat_gas_co:delaware:sussex:maryland:dorchester:1,capacity,2025-01-01T00:00:00Z,0.022,"Delaware to Maryland, 2025 (bcf/d)",MD 2025
+eia_state_to_state_capacity,eia_s2s:eastern_shore_nat_gas_co:delaware:sussex:maryland:wicomico:1,capacity,2025-01-01T00:00:00Z,0.014,"Delaware to Maryland, 2025 (bcf/d)",MD 2025
+eia_state_to_state_capacity,eia_s2s:eastern_shore_nat_gas_co:maryland:cecil:delaware:new_castle:1,capacity,2015-01-01T00:00:00Z,0.145,"Maryland to Delaware, 2015 (bcf/d)",DE 2015
+eia_state_to_state_capacity,eia_s2s:eastern_shore_nat_gas_co:maryland:cecil:delaware:new_castle:1,capacity,2025-01-01T00:00:00Z,0.206,"Maryland to Delaware, 2025 (bcf/d)",DE 2025
+eia_state_to_state_capacity,eia_s2s:eastern_shore_nat_gas_co:pennsylvania:chester:delaware:new_castle:1,capacity,2015-01-01T00:00:00Z,0.08,"Pennsylvania to Delaware, 2015 (bcf/d)",DE 2015
+eia_state_to_state_capacity,eia_s2s:eastern_shore_nat_gas_co:pennsylvania:chester:delaware:new_castle:1,capacity,2025-01-01T00:00:00Z,0.08,"Pennsylvania to Delaware, 2025 (bcf/d)",DE 2025
+eia_state_to_state_capacity,eia_s2s:eastern_shore_nat_gas_co:pennsylvania:chester:maryland:cecil:1,capacity,2015-01-01T00:00:00Z,0.145,"Pennsylvania to Maryland, 2015 (bcf/d)",MD 2015
+eia_state_to_state_capacity,eia_s2s:eastern_shore_nat_gas_co:pennsylvania:chester:maryland:cecil:1,capacity,2025-01-01T00:00:00Z,0.206,"Pennsylvania to Maryland, 2025 (bcf/d)",MD 2025
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:arizona:lapaz:california:riverside:1,capacity,2015-01-01T00:00:00Z,1.912,"Arizona to California, 2015 (bcf/d)",CA 2015
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:arizona:lapaz:california:riverside:1,capacity,2025-01-01T00:00:00Z,2.424,"Arizona to California, 2025 (bcf/d)",CA 2025
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:arizona:mohave:california:san_bernardino:1,capacity,2015-01-01T00:00:00Z,2.08,"Arizona to California, 2015 (bcf/d)",CA 2015
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:arizona:mohave:california:san_bernardino:1,capacity,2025-01-01T00:00:00Z,2.08,"Arizona to California, 2025 (bcf/d)",CA 2025
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:colorado:laplata:new_mexico:san_juan:1,capacity,2015-01-01T00:00:00Z,0.79,"Colorado to New Mexico, 2015 (bcf/d)",NM 2015
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:colorado:laplata:new_mexico:san_juan:1,capacity,2025-01-01T00:00:00Z,0.79,"Colorado to New Mexico, 2025 (bcf/d)",NM 2025
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:new_mexico:eddy:texas:winkler:1,capacity,2025-01-01T00:00:00Z,0.159,"New Mexico to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:new_mexico:hidalgo:arizona:cochise:1,capacity,2015-01-01T00:00:00Z,2.25,"New Mexico to Arizona, 2015 (bcf/d)",AZ 2015
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:new_mexico:hidalgo:arizona:cochise:1,capacity,2025-01-01T00:00:00Z,2.672,"New Mexico to Arizona, 2025 (bcf/d)",AZ 2025
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:new_mexico:lea:texas:yoakum:1,capacity,2015-01-01T00:00:00Z,0.7,"New Mexico to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:new_mexico:lea:texas:yoakum:1,capacity,2025-01-01T00:00:00Z,0.7,"New Mexico to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:new_mexico:mckinley:arizona:apache:1,capacity,2015-01-01T00:00:00Z,2.247,"New Mexico to Arizona, 2015 (bcf/d)",AZ 2015
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:new_mexico:mckinley:arizona:apache:1,capacity,2025-01-01T00:00:00Z,2.247,"New Mexico to Arizona, 2025 (bcf/d)",AZ 2025
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:oklahoma:beckham:texas:wheeler:1,capacity,2015-01-01T00:00:00Z,0.25,"Oklahoma to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:oklahoma:beckham:texas:wheeler:1,capacity,2025-01-01T00:00:00Z,0.25,"Oklahoma to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:texas:el_paso:new_mexico:dona_ana:1,capacity,2015-01-01T00:00:00Z,2.37,"Texas to New Mexico, 2015 (bcf/d)",NM 2015
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:texas:el_paso:new_mexico:dona_ana:1,capacity,2025-01-01T00:00:00Z,2.822,"Texas to New Mexico, 2025 (bcf/d)",NM 2025
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:texas:wheeler:oklahoma:roger_mills:1,capacity,2015-01-01T00:00:00Z,0.152,"Texas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:texas:wheeler:oklahoma:roger_mills:1,capacity,2025-01-01T00:00:00Z,0.152,"Texas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:texas:yoakum:new_mexico:lea:1,capacity,2015-01-01T00:00:00Z,0.7,"Texas to New Mexico, 2015 (bcf/d)",NM 2015
+eia_state_to_state_capacity,eia_s2s:el_paso_nat_gas_co:texas:yoakum:new_mexico:lea:1,capacity,2025-01-01T00:00:00Z,0.7,"Texas to New Mexico, 2025 (bcf/d)",NM 2025
+eia_state_to_state_capacity,eia_s2s:empire_pipeline_inc:pennsylvania:tioga:new_york:steuben:1,capacity,2015-01-01T00:00:00Z,0.35,"Pennsylvania to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:empire_pipeline_inc:pennsylvania:tioga:new_york:steuben:1,capacity,2025-01-01T00:00:00Z,0.65,"Pennsylvania to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:arkansas:benton:missouri:mc_donald:1,capacity,2015-01-01T00:00:00Z,0.1,"Arkansas to Missouri, 2015 (bcf/d)",MO 2015
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:arkansas:benton:missouri:mc_donald:1,capacity,2025-01-01T00:00:00Z,0.1,"Arkansas to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:arkansas:columbia:louisiana:webster:1,capacity,2015-01-01T00:00:00Z,0.156,"Arkansas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:arkansas:columbia:louisiana:webster:1,capacity,2025-01-01T00:00:00Z,0.156,"Arkansas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:arkansas:miller:texas:bowie:1,capacity,2015-01-01T00:00:00Z,0.15,"Arkansas to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:arkansas:miller:texas:bowie:1,capacity,2025-01-01T00:00:00Z,0.15,"Arkansas to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:louisiana:caddo:texas:harrison:1,capacity,2015-01-01T00:00:00Z,0.025,"Louisiana to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:louisiana:caddo:texas:harrison:1,capacity,2025-01-01T00:00:00Z,0.025,"Louisiana to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:louisiana:webster:arkansas:columbia:1,capacity,2015-01-01T00:00:00Z,0.135,"Louisiana to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:louisiana:webster:arkansas:columbia:1,capacity,2025-01-01T00:00:00Z,0.135,"Louisiana to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:mississippi:de_soto:tennessee:shelby:1,capacity,2015-01-01T00:00:00Z,0.025,"Mississippi to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:mississippi:de_soto:tennessee:shelby:1,capacity,2025-01-01T00:00:00Z,0.025,"Mississippi to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:missouri:mc_donald:arkansas:benton:1,capacity,2015-01-01T00:00:00Z,0.025,"Missouri to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:missouri:mc_donald:arkansas:benton:1,capacity,2025-01-01T00:00:00Z,0.025,"Missouri to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:oklahoma:kay:kansas:sumner:1,capacity,2015-01-01T00:00:00Z,0.04,"Oklahoma to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:oklahoma:kay:kansas:sumner:1,capacity,2025-01-01T00:00:00Z,0.04,"Oklahoma to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:oklahoma:le_flore:arkansas:sebastian:1,capacity,2015-01-01T00:00:00Z,1.786,"Oklahoma to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:oklahoma:le_flore:arkansas:sebastian:1,capacity,2025-01-01T00:00:00Z,1.786,"Oklahoma to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:oklahoma:roger_mills:texas:hemphill:1,capacity,2015-01-01T00:00:00Z,0.112,"Oklahoma to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:oklahoma:roger_mills:texas:hemphill:1,capacity,2025-01-01T00:00:00Z,0.512,"Oklahoma to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:tennessee:shelby:arkansas:crittenden:1,capacity,2015-01-01T00:00:00Z,0.025,"Tennessee to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:tennessee:shelby:arkansas:crittenden:1,capacity,2025-01-01T00:00:00Z,0.025,"Tennessee to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:texas:panola:louisiana:caddo:1,capacity,2015-01-01T00:00:00Z,2.087,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:texas:panola:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,2.087,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:texas:wheeler:oklahoma:beckham:1,capacity,2015-01-01T00:00:00Z,0.1,"Texas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:enable_gas_transmission_llc:texas:wheeler:oklahoma:beckham:1,capacity,2025-01-01T00:00:00Z,0.1,"Texas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:arkansas:ashley:louisiana:morehouse:1,capacity,2015-01-01T00:00:00Z,0.55,"Arkansas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:arkansas:ashley:louisiana:morehouse:1,capacity,2025-01-01T00:00:00Z,0.55,"Arkansas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:arkansas:clay:missouri:ripley:1,capacity,2015-01-01T00:00:00Z,0.73,"Arkansas to Missouri, 2015 (bcf/d)",MO 2015
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:arkansas:clay:missouri:ripley:1,capacity,2025-01-01T00:00:00Z,0.73,"Arkansas to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:illinois:st_clair:missouri:st_louis:1,capacity,2015-01-01T00:00:00Z,0.87,"Illinois to Missouri, 2015 (bcf/d)",MO 2015
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:illinois:st_clair:missouri:st_louis:1,capacity,2025-01-01T00:00:00Z,0.87,"Illinois to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:louisiana:morehouse:arkansas:ashley:1,capacity,2015-01-01T00:00:00Z,0.73,"Louisiana to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:louisiana:morehouse:arkansas:ashley:1,capacity,2025-01-01T00:00:00Z,0.73,"Louisiana to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:missouri:st_louis:illinois:st_clair:1,capacity,2015-01-01T00:00:00Z,0.715,"Missouri to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:missouri:st_louis:illinois:st_clair:1,capacity,2025-01-01T00:00:00Z,0.715,"Missouri to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:texas:harrison:louisiana:caddo:1,capacity,2015-01-01T00:00:00Z,0.085,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:enable_mississippi_river_transmission_llc:texas:harrison:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,0.085,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:equitrans_inc:pennsylvania:greene:west_virginia:monongalia:1,capacity,2015-01-01T00:00:00Z,0.07,"Pennsylvania to West Virginia, 2015 (bcf/d)",WV 2015
+eia_state_to_state_capacity,eia_s2s:equitrans_inc:pennsylvania:greene:west_virginia:monongalia:1,capacity,2025-01-01T00:00:00Z,0.67,"Pennsylvania to West Virginia, 2025 (bcf/d)",WV 2025
+eia_state_to_state_capacity,eia_s2s:equitrans_inc:west_virginia:monongalia:pennsylvania:greene:1,capacity,2015-01-01T00:00:00Z,0.334,"West Virginia to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:equitrans_inc:west_virginia:monongalia:pennsylvania:greene:1,capacity,2025-01-01T00:00:00Z,0.334,"West Virginia to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:equitrans_inc:west_virginia:wetzel:ohio:monroe:1,capacity,2025-01-01T00:00:00Z,1.15,"West Virginia to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:equitrans_inc:west_virginia:wetzel:pennsylvania:greene:1,capacity,2015-01-01T00:00:00Z,0.6,"West Virginia to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:equitrans_inc:west_virginia:wetzel:pennsylvania:greene:1,capacity,2025-01-01T00:00:00Z,0.6,"West Virginia to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:etc_tiger_pipeline_llc:texas:panola:louisiana:caddo:1,capacity,2015-01-01T00:00:00Z,1.0,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:etc_tiger_pipeline_llc:texas:panola:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,1.0,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:fayetteville_express_pipeline:arkansas:phillips:mississippi:coahoma:1,capacity,2015-01-01T00:00:00Z,2.0,"Arkansas to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:fayetteville_express_pipeline:arkansas:phillips:mississippi:coahoma:1,capacity,2025-01-01T00:00:00Z,2.0,"Arkansas to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:alabama:escambia:florida:santa_rosa:1,capacity,2015-01-01T00:00:00Z,3.175,"Alabama to Florida, 2015 (bcf/d)",FL 2015
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:alabama:escambia:florida:santa_rosa:1,capacity,2025-01-01T00:00:00Z,3.235,"Alabama to Florida, 2025 (bcf/d)",FL 2025
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:alabama:mobile:mississippi:greene:1,capacity,2025-01-01T00:00:00Z,0.075,"Alabama to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:louisiana:calcasieu:texas:orange:1,capacity,2025-01-01T00:00:00Z,0.275,"Louisiana to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:louisiana:washington:mississippi:pearl_river:1,capacity,2015-01-01T00:00:00Z,1.3,"Louisiana to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:louisiana:washington:mississippi:pearl_river:1,capacity,2025-01-01T00:00:00Z,1.3,"Louisiana to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:mississippi:greene:alabama:mobile:1,capacity,2015-01-01T00:00:00Z,1.883,"Mississippi to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:mississippi:greene:alabama:mobile:1,capacity,2025-01-01T00:00:00Z,2.127,"Mississippi to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:mississippi:pearl_river:louisiana:washington:1,capacity,2025-01-01T00:00:00Z,0.075,"Mississippi to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:texas:orange:louisiana:calcasieu:1,capacity,2015-01-01T00:00:00Z,0.32,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:florida_gas_trans_co:texas:orange:louisiana:calcasieu:1,capacity,2025-01-01T00:00:00Z,0.32,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:gas_transmission_northwest:idaho:kootenai:washington:spokane:1,capacity,2015-01-01T00:00:00Z,2.561,"Idaho to Washington, 2015 (bcf/d)",WA 2015
+eia_state_to_state_capacity,eia_s2s:gas_transmission_northwest:idaho:kootenai:washington:spokane:1,capacity,2025-01-01T00:00:00Z,2.711,"Idaho to Washington, 2025 (bcf/d)",WA 2025
+eia_state_to_state_capacity,eia_s2s:gas_transmission_northwest:oregon:klamath:california:modoc:1,capacity,2015-01-01T00:00:00Z,2.071,"Oregon to California, 2015 (bcf/d)",CA 2015
+eia_state_to_state_capacity,eia_s2s:gas_transmission_northwest:oregon:klamath:california:modoc:1,capacity,2025-01-01T00:00:00Z,2.071,"Oregon to California, 2025 (bcf/d)",CA 2025
+eia_state_to_state_capacity,eia_s2s:gas_transmission_northwest:washington:walla_walla:oregon:umatilla:1,capacity,2015-01-01T00:00:00Z,2.131,"Washington to Oregon, 2015 (bcf/d)",OR 2015
+eia_state_to_state_capacity,eia_s2s:gas_transmission_northwest:washington:walla_walla:oregon:umatilla:1,capacity,2025-01-01T00:00:00Z,2.281,"Washington to Oregon, 2025 (bcf/d)",OR 2025
+eia_state_to_state_capacity,eia_s2s:gas_transport_inc:west_virginia:wood:ohio:washington:1,capacity,2015-01-01T00:00:00Z,0.03,"West Virginia to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:gas_transport_inc:west_virginia:wood:ohio:washington:1,capacity,2025-01-01T00:00:00Z,0.03,"West Virginia to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:golden_pass_pipeline:texas:orange:louisiana:calcasieu:1,capacity,2015-01-01T00:00:00Z,2.5,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:golden_pass_pipeline:texas:orange:louisiana:calcasieu:1,capacity,2025-01-01T00:00:00Z,2.5,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:granite_state_gas_trans_inc:maine:york:new_hampshire:rockingham:1,capacity,2015-01-01T00:00:00Z,0.031,"Maine to New Hampshire, 2015 (bcf/d)",NH 2015
+eia_state_to_state_capacity,eia_s2s:granite_state_gas_trans_inc:maine:york:new_hampshire:rockingham:1,capacity,2025-01-01T00:00:00Z,0.031,"Maine to New Hampshire, 2025 (bcf/d)",NH 2025
+eia_state_to_state_capacity,eia_s2s:granite_state_gas_trans_inc:massachusetts:essex:new_hampshire:rockingham:1,capacity,2015-01-01T00:00:00Z,0.031,"Massachusetts to New Hampshire, 2015 (bcf/d)",NH 2015
+eia_state_to_state_capacity,eia_s2s:granite_state_gas_trans_inc:massachusetts:essex:new_hampshire:rockingham:1,capacity,2025-01-01T00:00:00Z,0.031,"Massachusetts to New Hampshire, 2025 (bcf/d)",NH 2025
+eia_state_to_state_capacity,eia_s2s:granite_state_gas_trans_inc:new_hampshire:rockingham:maine:york:1,capacity,2015-01-01T00:00:00Z,0.031,"New Hampshire to Maine, 2015 (bcf/d)",ME 2015
+eia_state_to_state_capacity,eia_s2s:granite_state_gas_trans_inc:new_hampshire:rockingham:maine:york:1,capacity,2025-01-01T00:00:00Z,0.031,"New Hampshire to Maine, 2025 (bcf/d)",ME 2025
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:michigan:gogebic:wisconsin:iron:1,capacity,2015-01-01T00:00:00Z,2.226,"Michigan to Wisconsin, 2015 (bcf/d)",WI 2015
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:michigan:gogebic:wisconsin:iron:1,capacity,2025-01-01T00:00:00Z,2.226,"Michigan to Wisconsin, 2025 (bcf/d)",WI 2025
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:minnesota:st_louis:wisconsin:douglas:1,capacity,2015-01-01T00:00:00Z,2.226,"Minnesota to Wisconsin, 2015 (bcf/d)",WI 2015
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:minnesota:st_louis:wisconsin:douglas:1,capacity,2025-01-01T00:00:00Z,2.226,"Minnesota to Wisconsin, 2025 (bcf/d)",WI 2025
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:wisconsin:douglas:minnesota:st_louis:1,capacity,2015-01-01T00:00:00Z,2.226,"Wisconsin to Minnesota, 2015 (bcf/d)",MN 2015
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:wisconsin:douglas:minnesota:st_louis:1,capacity,2025-01-01T00:00:00Z,2.226,"Wisconsin to Minnesota, 2025 (bcf/d)",MN 2025
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:wisconsin:iron:michigan:gogebic:1,capacity,2015-01-01T00:00:00Z,2.226,"Wisconsin to Michigan, 2015 (bcf/d)",MI 2015
+eia_state_to_state_capacity,eia_s2s:great_lakes_gas_trans_ltd:wisconsin:iron:michigan:gogebic:1,capacity,2025-01-01T00:00:00Z,2.226,"Wisconsin to Michigan, 2025 (bcf/d)",MI 2025
+eia_state_to_state_capacity,eia_s2s:guardian_pipeline_co:illinois:mchenry:wisconsin:walworth:1,capacity,2015-01-01T00:00:00Z,1.287,"Illinois to Wisconsin, 2015 (bcf/d)",WI 2015
+eia_state_to_state_capacity,eia_s2s:guardian_pipeline_co:illinois:mchenry:wisconsin:walworth:1,capacity,2025-01-01T00:00:00Z,1.287,"Illinois to Wisconsin, 2025 (bcf/d)",WI 2025
+eia_state_to_state_capacity,eia_s2s:gulf_crossing_pipeline:oklahoma:bryan:texas:lamar:1,capacity,2015-01-01T00:00:00Z,1.726,"Oklahoma to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:gulf_crossing_pipeline:oklahoma:bryan:texas:lamar:1,capacity,2025-01-01T00:00:00Z,1.726,"Oklahoma to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:gulf_crossing_pipeline:texas:cass:louisiana:caddo:1,capacity,2015-01-01T00:00:00Z,1.726,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:gulf_crossing_pipeline:texas:cass:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,1.726,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:alabama:baldwin:florida:escambia:1,capacity,2015-01-01T00:00:00Z,0.19,"Alabama to Florida, 2015 (bcf/d)",FL 2015
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:alabama:baldwin:florida:escambia:1,capacity,2025-01-01T00:00:00Z,0.19,"Alabama to Florida, 2025 (bcf/d)",FL 2025
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:alabama:mobile:mississippi:george:1,capacity,2015-01-01T00:00:00Z,0.2,"Alabama to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:alabama:mobile:mississippi:george:1,capacity,2025-01-01T00:00:00Z,0.2,"Alabama to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:louisiana:caddo:texas:harrison:1,capacity,2015-01-01T00:00:00Z,0.02,"Louisiana to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:louisiana:caddo:texas:harrison:1,capacity,2025-01-01T00:00:00Z,0.02,"Louisiana to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:louisiana:madison:mississippi:warren:1,capacity,2015-01-01T00:00:00Z,2.346,"Louisiana to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:louisiana:madison:mississippi:warren:1,capacity,2025-01-01T00:00:00Z,2.346,"Louisiana to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:louisiana:sabine:texas:sabine:1,capacity,2025-01-01T00:00:00Z,0.575,"Louisiana to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:louisiana:st_tammany:mississippi:hancock:1,capacity,2015-01-01T00:00:00Z,0.95,"Louisiana to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:louisiana:st_tammany:mississippi:hancock:1,capacity,2025-01-01T00:00:00Z,0.95,"Louisiana to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:mississippi:clarke:alabama:choctaw:1,capacity,2015-01-01T00:00:00Z,1.272,"Mississippi to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:mississippi:clarke:alabama:choctaw:1,capacity,2025-01-01T00:00:00Z,1.272,"Mississippi to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:mississippi:george:alabama:mobile:1,capacity,2015-01-01T00:00:00Z,0.511,"Mississippi to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:mississippi:george:alabama:mobile:1,capacity,2025-01-01T00:00:00Z,0.611,"Mississippi to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:mississippi:hancock:louisiana:st_tammany:1,capacity,2015-01-01T00:00:00Z,0.31,"Mississippi to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:mississippi:hancock:louisiana:st_tammany:1,capacity,2025-01-01T00:00:00Z,0.31,"Mississippi to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:mississippi:jackson:alabama:mobile:1,capacity,2015-01-01T00:00:00Z,1.2,"Mississippi to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:mississippi:jackson:alabama:mobile:1,capacity,2025-01-01T00:00:00Z,1.2,"Mississippi to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:texas:panola:louisiana:de_soto:1,capacity,2015-01-01T00:00:00Z,3.203,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:gulf_south_pipeline_co:texas:panola:louisiana:de_soto:1,capacity,2025-01-01T00:00:00Z,3.203,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:gulf_states_transmission_corp:texas:harrison:louisiana:caddo:1,capacity,2015-01-01T00:00:00Z,0.155,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:gulf_states_transmission_corp:texas:harrison:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,0.155,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:gulfstream_natural_gas_system_via_the_gulf_of_america:alabama:mobile:florida:manatee:1,capacity,2015-01-01T00:00:00Z,1.4,"Alabama to Florida, 2015 (bcf/d)",FL 2015
+eia_state_to_state_capacity,eia_s2s:gulfstream_natural_gas_system_via_the_gulf_of_america:alabama:mobile:florida:manatee:1,capacity,2025-01-01T00:00:00Z,1.435,"Alabama to Florida, 2025 (bcf/d)",FL 2025
+eia_state_to_state_capacity,eia_s2s:international_paper_pipeline:louisiana:concorde:mississippi:adams:1,capacity,2015-01-01T00:00:00Z,0.015,"Louisiana to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:international_paper_pipeline:louisiana:concorde:mississippi:adams:1,capacity,2025-01-01T00:00:00Z,0.015,"Louisiana to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:interstate_power_co:illinois:carroll:iowa:clinton:1,capacity,2015-01-01T00:00:00Z,0.075,"Illinois to Iowa, 2015 (bcf/d)",IA 2015
+eia_state_to_state_capacity,eia_s2s:interstate_power_co:illinois:carroll:iowa:clinton:1,capacity,2025-01-01T00:00:00Z,0.075,"Illinois to Iowa, 2025 (bcf/d)",IA 2025
+eia_state_to_state_capacity,eia_s2s:interstate_power_co:iowa:clinton:illinois:carroll:1,capacity,2015-01-01T00:00:00Z,0.075,"Iowa to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:interstate_power_co:iowa:clinton:illinois:carroll:1,capacity,2025-01-01T00:00:00Z,0.075,"Iowa to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:iroquois_pipeline_co:connecticut:new_haven:new_york:suffolk:1,capacity,2015-01-01T00:00:00Z,0.62,"Connecticut to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:iroquois_pipeline_co:connecticut:new_haven:new_york:suffolk:1,capacity,2025-01-01T00:00:00Z,0.62,"Connecticut to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:iroquois_pipeline_co:new_york:dutchess:connecticut:litchfield:1,capacity,2015-01-01T00:00:00Z,0.866,"New York to Connecticut, 2015 (bcf/d)",CT 2015
+eia_state_to_state_capacity,eia_s2s:iroquois_pipeline_co:new_york:dutchess:connecticut:litchfield:1,capacity,2025-01-01T00:00:00Z,0.866,"New York to Connecticut, 2025 (bcf/d)",CT 2025
+eia_state_to_state_capacity,eia_s2s:kelso_beaver_pipeline_co:washington:cowlitz:oregon:columbia:1,capacity,2015-01-01T00:00:00Z,0.2,"Washington to Oregon, 2015 (bcf/d)",OR 2015
+eia_state_to_state_capacity,eia_s2s:kelso_beaver_pipeline_co:washington:cowlitz:oregon:columbia:1,capacity,2025-01-01T00:00:00Z,0.2,"Washington to Oregon, 2025 (bcf/d)",OR 2025
+eia_state_to_state_capacity,eia_s2s:kern_river_gas_trans_co:nevada:clark:california:san_bernardino:1,capacity,2015-01-01T00:00:00Z,2.146,"Nevada to California, 2015 (bcf/d)",CA 2015
+eia_state_to_state_capacity,eia_s2s:kern_river_gas_trans_co:nevada:clark:california:san_bernardino:1,capacity,2025-01-01T00:00:00Z,2.146,"Nevada to California, 2025 (bcf/d)",CA 2025
+eia_state_to_state_capacity,eia_s2s:kern_river_gas_trans_co:utah:washington:nevada:lincoln:1,capacity,2015-01-01T00:00:00Z,2.445,"Utah to Nevada, 2015 (bcf/d)",NV 2015
+eia_state_to_state_capacity,eia_s2s:kern_river_gas_trans_co:utah:washington:nevada:lincoln:1,capacity,2025-01-01T00:00:00Z,2.445,"Utah to Nevada, 2025 (bcf/d)",NV 2025
+eia_state_to_state_capacity,eia_s2s:kern_river_gas_trans_co:wyoming:uinta:utah:summit:1,capacity,2015-01-01T00:00:00Z,2.276,"Wyoming to Utah, 2015 (bcf/d)",UT 2015
+eia_state_to_state_capacity,eia_s2s:kern_river_gas_trans_co:wyoming:uinta:utah:summit:1,capacity,2025-01-01T00:00:00Z,2.276,"Wyoming to Utah, 2025 (bcf/d)",UT 2025
+eia_state_to_state_capacity,eia_s2s:ko_transmission_co:kentucky:campbell:ohio:hamilton:1,capacity,2015-01-01T00:00:00Z,0.219,"Kentucky to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:ko_transmission_co:kentucky:campbell:ohio:hamilton:1,capacity,2025-01-01T00:00:00Z,0.219,"Kentucky to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:ko_transmission_co:ohio:hamilton:kentucky:campbell:1,capacity,2015-01-01T00:00:00Z,0.219,"Ohio to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:ko_transmission_co:ohio:hamilton:kentucky:campbell:1,capacity,2025-01-01T00:00:00Z,0.219,"Ohio to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:kpc_pipeline_llc:kansas:wyandotte:missouri:jackson:1,capacity,2015-01-01T00:00:00Z,0.05,"Kansas to Missouri, 2015 (bcf/d)",MO 2015
+eia_state_to_state_capacity,eia_s2s:kpc_pipeline_llc:kansas:wyandotte:missouri:jackson:1,capacity,2025-01-01T00:00:00Z,0.05,"Kansas to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:kpc_pipeline_llc:oklahoma:osage:kansas:cowley:1,capacity,2015-01-01T00:00:00Z,0.05,"Oklahoma to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:kpc_pipeline_llc:oklahoma:osage:kansas:cowley:1,capacity,2025-01-01T00:00:00Z,0.05,"Oklahoma to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:marion_natural_gas_system_co:tennessee:marion:alabama:jackson:1,capacity,2015-01-01T00:00:00Z,0.01,"Tennessee to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:marion_natural_gas_system_co:tennessee:marion:alabama:jackson:1,capacity,2025-01-01T00:00:00Z,0.01,"Tennessee to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:maritimes_northeast_pl_co:maine:york:new_hampshire:rockingham:1,capacity,2015-01-01T00:00:00Z,0.833,"Maine to New Hampshire, 2015 (bcf/d)",NH 2015
+eia_state_to_state_capacity,eia_s2s:maritimes_northeast_pl_co:maine:york:new_hampshire:rockingham:1,capacity,2025-01-01T00:00:00Z,0.896,"Maine to New Hampshire, 2025 (bcf/d)",NH 2025
+eia_state_to_state_capacity,eia_s2s:maritimes_northeast_pl_co:massachusetts:essex:new_hampshire:rockingham:1,capacity,2025-01-01T00:00:00Z,0.846,"Massachusetts to New Hampshire, 2025 (bcf/d)",NH 2025
+eia_state_to_state_capacity,eia_s2s:maritimes_northeast_pl_co:new_hampshire:rockingham:maine:york:1,capacity,2025-01-01T00:00:00Z,0.896,"New Hampshire to Maine, 2025 (bcf/d)",ME 2025
+eia_state_to_state_capacity,eia_s2s:maritimes_northeast_pl_co:new_hampshire:rockingham:massachusetts:essex:1,capacity,2015-01-01T00:00:00Z,0.833,"New Hampshire to Massachusetts, 2015 (bcf/d)",MA 2015
+eia_state_to_state_capacity,eia_s2s:maritimes_northeast_pl_co:new_hampshire:rockingham:massachusetts:essex:1,capacity,2025-01-01T00:00:00Z,0.846,"New Hampshire to Massachusetts, 2025 (bcf/d)",MA 2025
+eia_state_to_state_capacity,eia_s2s:midcontinent_express_pipeline_llc:louisiana:madison:mississippi:warren:1,capacity,2015-01-01T00:00:00Z,1.533,"Louisiana to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:midcontinent_express_pipeline_llc:louisiana:madison:mississippi:warren:1,capacity,2025-01-01T00:00:00Z,1.533,"Louisiana to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:midcontinent_express_pipeline_llc:mississippi:clarke:alabama:choctaw:1,capacity,2015-01-01T00:00:00Z,1.533,"Mississippi to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:midcontinent_express_pipeline_llc:mississippi:clarke:alabama:choctaw:1,capacity,2025-01-01T00:00:00Z,1.533,"Mississippi to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:midcontinent_express_pipeline_llc:oklahoma:bryan:texas:fannin:1,capacity,2015-01-01T00:00:00Z,1.833,"Oklahoma to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:midcontinent_express_pipeline_llc:oklahoma:bryan:texas:fannin:1,capacity,2025-01-01T00:00:00Z,1.833,"Oklahoma to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:midcontinent_express_pipeline_llc:texas:cass:louisiana:caddo:1,capacity,2015-01-01T00:00:00Z,1.833,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:midcontinent_express_pipeline_llc:texas:cass:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,1.833,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:illinois:clark:indiana:vigo:1,capacity,2015-01-01T00:00:00Z,0.715,"Illinois to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:illinois:clark:indiana:vigo:1,capacity,2025-01-01T00:00:00Z,0.715,"Illinois to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:indiana:spencer:kentucky:davees:1,capacity,2015-01-01T00:00:00Z,0.35,"Indiana to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:indiana:spencer:kentucky:davees:1,capacity,2025-01-01T00:00:00Z,0.35,"Indiana to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:indiana:vigo:illinois:clark:1,capacity,2015-01-01T00:00:00Z,0.5,"Indiana to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:indiana:vigo:illinois:clark:1,capacity,2025-01-01T00:00:00Z,0.5,"Indiana to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:kentucky:davees:indiana:spencer:1,capacity,2015-01-01T00:00:00Z,0.664,"Kentucky to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:kentucky:davees:indiana:spencer:1,capacity,2025-01-01T00:00:00Z,0.664,"Kentucky to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:kentucky:simpson:tennessee:sumner:1,capacity,2015-01-01T00:00:00Z,0.35,"Kentucky to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:kentucky:simpson:tennessee:sumner:1,capacity,2025-01-01T00:00:00Z,0.35,"Kentucky to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:tennessee:sumner:kentucky:simpson:1,capacity,2015-01-01T00:00:00Z,0.665,"Tennessee to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:midwestern_gas_trans_co:tennessee:sumner:kentucky:simpson:1,capacity,2025-01-01T00:00:00Z,0.665,"Tennessee to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:missouri_interstate_pipeline_co:illinois:madison:missouri:st_charles:1,capacity,2015-01-01T00:00:00Z,0.02,"Illinois to Missouri, 2015 (bcf/d)",MO 2015
+eia_state_to_state_capacity,eia_s2s:missouri_interstate_pipeline_co:illinois:madison:missouri:st_charles:1,capacity,2025-01-01T00:00:00Z,0.02,"Illinois to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:mohave_pipeline_co:arizona:mohave:california:san_bernardino:1,capacity,2015-01-01T00:00:00Z,0.4,"Arizona to California, 2015 (bcf/d)",CA 2015
+eia_state_to_state_capacity,eia_s2s:mohave_pipeline_co:arizona:mohave:california:san_bernardino:1,capacity,2025-01-01T00:00:00Z,0.4,"Arizona to California, 2025 (bcf/d)",CA 2025
+eia_state_to_state_capacity,eia_s2s:mountain_valley_pipeline:west_virginia:wetzel:virginia:pittsylvania:1,capacity,2025-01-01T00:00:00Z,2.0,"West Virginia to Virginia, 2025 (bcf/d)",VA 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:arkansas:clay:missouri:butler:1,capacity,2015-01-01T00:00:00Z,1.574,"Arkansas to Missouri, 2015 (bcf/d)",MO 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:arkansas:clay:missouri:butler:1,capacity,2025-01-01T00:00:00Z,1.574,"Arkansas to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:arkansas:miller:texas:cass:1,capacity,2015-01-01T00:00:00Z,0.6,"Arkansas to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:arkansas:miller:texas:cass:1,capacity,2025-01-01T00:00:00Z,0.76,"Arkansas to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:arkansas:miller:texas:cass:2,capacity,2025-01-01T00:00:00Z,0.6,"Arkansas to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:illinois:cook:indiana:lake:1,capacity,2015-01-01T00:00:00Z,0.71,"Illinois to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:illinois:cook:indiana:lake:1,capacity,2025-01-01T00:00:00Z,0.71,"Illinois to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:illinois:jackson:missouri:perry:1,capacity,2025-01-01T00:00:00Z,0.76,"Illinois to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:illinois:mchenry:wisconsin:kenosha:1,capacity,2015-01-01T00:00:00Z,0.055,"Illinois to Wisconsin, 2015 (bcf/d)",WI 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:illinois:mchenry:wisconsin:kenosha:1,capacity,2025-01-01T00:00:00Z,0.055,"Illinois to Wisconsin, 2025 (bcf/d)",WI 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:iowa:muscatine:illinois:rock_island:1,capacity,2015-01-01T00:00:00Z,1.777,"Iowa to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:iowa:muscatine:illinois:rock_island:1,capacity,2025-01-01T00:00:00Z,1.777,"Iowa to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:kansas:meade:oklahoma:beaver:1,capacity,2015-01-01T00:00:00Z,0.3,"Kansas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:kansas:meade:oklahoma:beaver:1,capacity,2025-01-01T00:00:00Z,0.3,"Kansas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:kansas:washington:nebraska:jefferson:1,capacity,2015-01-01T00:00:00Z,1.224,"Kansas to Nebraska, 2015 (bcf/d)",NE 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:kansas:washington:nebraska:jefferson:1,capacity,2025-01-01T00:00:00Z,1.224,"Kansas to Nebraska, 2025 (bcf/d)",NE 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:louisiana:cameron:texas:jefferson:1,capacity,2015-01-01T00:00:00Z,0.14,"Louisiana to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:louisiana:cameron:texas:jefferson:1,capacity,2025-01-01T00:00:00Z,0.14,"Louisiana to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:missouri:butler:arkansas:clay:1,capacity,2025-01-01T00:00:00Z,0.76,"Missouri to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:missouri:perry:illinois:jackson:1,capacity,2015-01-01T00:00:00Z,1.65,"Missouri to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:missouri:perry:illinois:jackson:1,capacity,2025-01-01T00:00:00Z,1.65,"Missouri to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:nebraska:cass:iowa:mills:1,capacity,2015-01-01T00:00:00Z,1.389,"Nebraska to Iowa, 2015 (bcf/d)",IA 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:nebraska:cass:iowa:mills:1,capacity,2025-01-01T00:00:00Z,1.389,"Nebraska to Iowa, 2025 (bcf/d)",IA 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:new_mexico:roosevelt:texas:cochran:1,capacity,2015-01-01T00:00:00Z,0.656,"New Mexico to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:new_mexico:roosevelt:texas:cochran:1,capacity,2025-01-01T00:00:00Z,0.656,"New Mexico to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:oklahoma:beaver:kansas:meade:1,capacity,2015-01-01T00:00:00Z,1.202,"Oklahoma to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:oklahoma:beaver:kansas:meade:1,capacity,2025-01-01T00:00:00Z,1.202,"Oklahoma to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:oklahoma:beaver:texas:ochiltree:1,capacity,2015-01-01T00:00:00Z,1.39,"Oklahoma to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:oklahoma:beaver:texas:ochiltree:1,capacity,2025-01-01T00:00:00Z,1.39,"Oklahoma to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:texas:cass:arkansas:miller:1,capacity,2015-01-01T00:00:00Z,1.805,"Texas to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:texas:cass:arkansas:miller:1,capacity,2025-01-01T00:00:00Z,1.805,"Texas to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:texas:cochran:new_mexico:roosevelt:1,capacity,2015-01-01T00:00:00Z,0.55,"Texas to New Mexico, 2015 (bcf/d)",NM 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:texas:cochran:new_mexico:roosevelt:1,capacity,2025-01-01T00:00:00Z,0.55,"Texas to New Mexico, 2025 (bcf/d)",NM 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:texas:jefferson:louisiana:cameron:1,capacity,2015-01-01T00:00:00Z,0.996,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:texas:jefferson:louisiana:cameron:1,capacity,2025-01-01T00:00:00Z,0.996,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:texas:wheeler:oklahoma:beckham:1,capacity,2015-01-01T00:00:00Z,1.433,"Texas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:nat_gas_p_l_co_of_america:texas:wheeler:oklahoma:beckham:1,capacity,2025-01-01T00:00:00Z,1.433,"Texas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:national_fuel_gas_supply_co:new_york:allegany:pennsylvania:potter:1,capacity,2015-01-01T00:00:00Z,0.368,"New York to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:national_fuel_gas_supply_co:new_york:allegany:pennsylvania:potter:1,capacity,2025-01-01T00:00:00Z,0.368,"New York to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:national_fuel_gas_supply_co:new_york:steuben:pennsylvania:potter:1,capacity,2015-01-01T00:00:00Z,0.116,"New York to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:national_fuel_gas_supply_co:new_york:steuben:pennsylvania:potter:1,capacity,2025-01-01T00:00:00Z,0.116,"New York to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:national_fuel_gas_supply_co:pennsylvania:mckean:new_york:cattaraugus:1,capacity,2025-01-01T00:00:00Z,0.05,"Pennsylvania to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:national_fuel_gas_supply_co:pennsylvania:potter:new_york:allegany:1,capacity,2015-01-01T00:00:00Z,0.641,"Pennsylvania to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:national_fuel_gas_supply_co:pennsylvania:potter:new_york:allegany:1,capacity,2025-01-01T00:00:00Z,0.621,"Pennsylvania to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:national_fuel_gas_supply_co:pennsylvania:potter:new_york:steuben:1,capacity,2015-01-01T00:00:00Z,0.116,"Pennsylvania to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:national_fuel_gas_supply_co:pennsylvania:potter:new_york:steuben:1,capacity,2025-01-01T00:00:00Z,0.116,"Pennsylvania to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:nexus_pipeline:ohio:fulton:michigan:lenawee:1,capacity,2025-01-01T00:00:00Z,1.5,"Ohio to Michigan, 2025 (bcf/d)",MI 2025
+eia_state_to_state_capacity,eia_s2s:noark_pipeline_system:arkansas:clay:missouri:dunklin:1,capacity,2015-01-01T00:00:00Z,0.033,"Arkansas to Missouri, 2015 (bcf/d)",MO 2015
+eia_state_to_state_capacity,eia_s2s:noark_pipeline_system:arkansas:clay:missouri:dunklin:1,capacity,2025-01-01T00:00:00Z,0.033,"Arkansas to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:nora_transmission_co:kentucky:pike:virginia:wise:1,capacity,2015-01-01T00:00:00Z,0.05,"Kentucky to Virginia, 2015 (bcf/d)",VA 2015
+eia_state_to_state_capacity,eia_s2s:nora_transmission_co:kentucky:pike:virginia:wise:1,capacity,2025-01-01T00:00:00Z,0.05,"Kentucky to Virginia, 2025 (bcf/d)",VA 2025
+eia_state_to_state_capacity,eia_s2s:norse_pipeline_co:new_york:chautauqua:pennsylvania:warren:1,capacity,2015-01-01T00:00:00Z,0.002,"New York to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:norse_pipeline_co:new_york:chautauqua:pennsylvania:warren:1,capacity,2025-01-01T00:00:00Z,0.002,"New York to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:norse_pipeline_co:pennsylvania:warren:new_york:chautauqua:1,capacity,2015-01-01T00:00:00Z,0.01,"Pennsylvania to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:norse_pipeline_co:pennsylvania:warren:new_york:chautauqua:1,capacity,2025-01-01T00:00:00Z,0.01,"Pennsylvania to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:north_baja_pipeline_co:arizona:la_paz:california:riverside:1,capacity,2015-01-01T00:00:00Z,0.5,"Arizona to California, 2015 (bcf/d)",CA 2015
+eia_state_to_state_capacity,eia_s2s:north_baja_pipeline_co:arizona:la_paz:california:riverside:1,capacity,2025-01-01T00:00:00Z,0.995,"Arizona to California, 2025 (bcf/d)",CA 2025
+eia_state_to_state_capacity,eia_s2s:north_baja_pipeline_co:california:none:arizona:la_paz:1,capacity,2015-01-01T00:00:00Z,0.081,"California to Arizona, 2015 (bcf/d)",AZ 2015
+eia_state_to_state_capacity,eia_s2s:north_baja_pipeline_co:california:none:arizona:la_paz:1,capacity,2025-01-01T00:00:00Z,0.081,"California to Arizona, 2025 (bcf/d)",AZ 2025
+eia_state_to_state_capacity,eia_s2s:north_baja_pipeline_co:california:riverside:arizona:la_paz:1,capacity,2015-01-01T00:00:00Z,0.614,"California to Arizona, 2015 (bcf/d)",AZ 2015
+eia_state_to_state_capacity,eia_s2s:north_baja_pipeline_co:california:riverside:arizona:la_paz:1,capacity,2025-01-01T00:00:00Z,0.614,"California to Arizona, 2025 (bcf/d)",AZ 2025
+eia_state_to_state_capacity,eia_s2s:north_shore_gas_co:illinois:lake:wisconsin:kenosha:1,capacity,2015-01-01T00:00:00Z,0.04,"Illinois to Wisconsin, 2015 (bcf/d)",WI 2015
+eia_state_to_state_capacity,eia_s2s:north_shore_gas_co:illinois:lake:wisconsin:kenosha:1,capacity,2025-01-01T00:00:00Z,0.04,"Illinois to Wisconsin, 2025 (bcf/d)",WI 2025
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:illinois:will:indiana:lake:1,capacity,2015-01-01T00:00:00Z,0.917,"Illinois to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:illinois:will:indiana:lake:1,capacity,2025-01-01T00:00:00Z,0.917,"Illinois to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:iowa:scott:illinois:rock_island:1,capacity,2015-01-01T00:00:00Z,0.988,"Iowa to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:iowa:scott:illinois:rock_island:1,capacity,2025-01-01T00:00:00Z,0.988,"Iowa to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:minnesota:martin:iowa:kossuth:1,capacity,2015-01-01T00:00:00Z,2.25,"Minnesota to Iowa, 2015 (bcf/d)",IA 2015
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:minnesota:martin:iowa:kossuth:1,capacity,2025-01-01T00:00:00Z,2.25,"Minnesota to Iowa, 2025 (bcf/d)",IA 2025
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:montana:roosevelt:north_dakota:williams:1,capacity,2015-01-01T00:00:00Z,2.18,"Montana to North Dakota, 2015 (bcf/d)",ND 2015
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:montana:roosevelt:north_dakota:williams:1,capacity,2025-01-01T00:00:00Z,2.18,"Montana to North Dakota, 2025 (bcf/d)",ND 2025
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:north_dakota:mcintosh:south_dakota:mcpherson:1,capacity,2015-01-01T00:00:00Z,2.375,"North Dakota to South Dakota, 2015 (bcf/d)",SD 2015
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:north_dakota:mcintosh:south_dakota:mcpherson:1,capacity,2025-01-01T00:00:00Z,2.375,"North Dakota to South Dakota, 2025 (bcf/d)",SD 2025
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:south_dakota:deuel:minnesota:lincoln:1,capacity,2015-01-01T00:00:00Z,2.355,"South Dakota to Minnesota, 2015 (bcf/d)",MN 2015
+eia_state_to_state_capacity,eia_s2s:northern_border_pipeline_co:south_dakota:deuel:minnesota:lincoln:1,capacity,2025-01-01T00:00:00Z,2.355,"South Dakota to Minnesota, 2025 (bcf/d)",MN 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:illinois:jo_daviess:wisconsin:lafayette:1,capacity,2015-01-01T00:00:00Z,0.335,"Illinois to Wisconsin, 2015 (bcf/d)",WI 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:illinois:jo_daviess:wisconsin:lafayette:1,capacity,2025-01-01T00:00:00Z,0.335,"Illinois to Wisconsin, 2025 (bcf/d)",WI 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:iowa:dubuque:illinois:jo_daviess:1,capacity,2015-01-01T00:00:00Z,0.575,"Iowa to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:iowa:dubuque:illinois:jo_daviess:1,capacity,2025-01-01T00:00:00Z,0.575,"Iowa to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:iowa:lyon:south_dakota:lincoln:1,capacity,2015-01-01T00:00:00Z,0.094,"Iowa to South Dakota, 2015 (bcf/d)",SD 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:iowa:lyon:south_dakota:lincoln:1,capacity,2025-01-01T00:00:00Z,0.094,"Iowa to South Dakota, 2025 (bcf/d)",SD 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:iowa:worth:minnesota:freeborn:1,capacity,2015-01-01T00:00:00Z,1.93,"Iowa to Minnesota, 2015 (bcf/d)",MN 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:iowa:worth:minnesota:freeborn:1,capacity,2025-01-01T00:00:00Z,1.93,"Iowa to Minnesota, 2025 (bcf/d)",MN 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:kansas:washington:nebraska:jefferson:1,capacity,2015-01-01T00:00:00Z,2.172,"Kansas to Nebraska, 2015 (bcf/d)",NE 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:kansas:washington:nebraska:jefferson:1,capacity,2025-01-01T00:00:00Z,2.172,"Kansas to Nebraska, 2025 (bcf/d)",NE 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:minnesota:chisago:wisconsin:burnett:1,capacity,2015-01-01T00:00:00Z,0.213,"Minnesota to Wisconsin, 2015 (bcf/d)",WI 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:minnesota:chisago:wisconsin:burnett:1,capacity,2025-01-01T00:00:00Z,0.31,"Minnesota to Wisconsin, 2025 (bcf/d)",WI 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:nebraska:dakota:iowa:woodbury:1,capacity,2015-01-01T00:00:00Z,1.913,"Nebraska to Iowa, 2015 (bcf/d)",IA 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:nebraska:dakota:iowa:woodbury:1,capacity,2025-01-01T00:00:00Z,1.913,"Nebraska to Iowa, 2025 (bcf/d)",IA 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:nebraska:dakota:south_dakota:union:1,capacity,2015-01-01T00:00:00Z,0.125,"Nebraska to South Dakota, 2015 (bcf/d)",SD 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:nebraska:dakota:south_dakota:union:1,capacity,2025-01-01T00:00:00Z,0.125,"Nebraska to South Dakota, 2025 (bcf/d)",SD 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:new_mexico:lea:texas:winkler:1,capacity,2015-01-01T00:00:00Z,0.245,"New Mexico to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:new_mexico:lea:texas:winkler:1,capacity,2025-01-01T00:00:00Z,0.245,"New Mexico to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:oklahoma:harper:kansas:clark:1,capacity,2015-01-01T00:00:00Z,1.566,"Oklahoma to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:oklahoma:harper:kansas:clark:1,capacity,2025-01-01T00:00:00Z,1.566,"Oklahoma to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:oklahoma:roger_mills:texas:hemphill:1,capacity,2015-01-01T00:00:00Z,0.913,"Oklahoma to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:oklahoma:roger_mills:texas:hemphill:1,capacity,2025-01-01T00:00:00Z,0.913,"Oklahoma to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:south_dakota:lincoln:iowa:lyon:1,capacity,2015-01-01T00:00:00Z,0.02,"South Dakota to Iowa, 2015 (bcf/d)",IA 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:south_dakota:lincoln:iowa:lyon:1,capacity,2025-01-01T00:00:00Z,0.02,"South Dakota to Iowa, 2025 (bcf/d)",IA 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:south_dakota:moody:minnesota:pipestone:1,capacity,2015-01-01T00:00:00Z,0.02,"South Dakota to Minnesota, 2015 (bcf/d)",MN 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:south_dakota:moody:minnesota:pipestone:1,capacity,2025-01-01T00:00:00Z,0.02,"South Dakota to Minnesota, 2025 (bcf/d)",MN 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:south_dakota:union:nebraska:dakota:1,capacity,2015-01-01T00:00:00Z,0.125,"South Dakota to Nebraska, 2015 (bcf/d)",NE 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:south_dakota:union:nebraska:dakota:1,capacity,2025-01-01T00:00:00Z,0.125,"South Dakota to Nebraska, 2025 (bcf/d)",NE 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:texas:hemphill:oklahoma:roger_mills:1,capacity,2015-01-01T00:00:00Z,1.23,"Texas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:texas:hemphill:oklahoma:roger_mills:1,capacity,2025-01-01T00:00:00Z,1.23,"Texas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:wisconsin:iron:michigan:gogebic:1,capacity,2015-01-01T00:00:00Z,0.082,"Wisconsin to Michigan, 2015 (bcf/d)",MI 2015
+eia_state_to_state_capacity,eia_s2s:northern_natural_gas_co:wisconsin:iron:michigan:gogebic:1,capacity,2025-01-01T00:00:00Z,0.082,"Wisconsin to Michigan, 2025 (bcf/d)",MI 2025
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:colorado:rio_blanco:utah:uintah:1,capacity,2015-01-01T00:00:00Z,0.308,"Colorado to Utah, 2015 (bcf/d)",UT 2015
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:colorado:rio_blanco:utah:uintah:1,capacity,2025-01-01T00:00:00Z,0.308,"Colorado to Utah, 2025 (bcf/d)",UT 2025
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:idaho:bear_lake:utah:rich:1,capacity,2015-01-01T00:00:00Z,0.298,"Idaho to Utah, 2015 (bcf/d)",UT 2015
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:idaho:bear_lake:utah:rich:1,capacity,2025-01-01T00:00:00Z,0.298,"Idaho to Utah, 2025 (bcf/d)",UT 2025
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:idaho:owyhee:nevada:elko:1,capacity,2015-01-01T00:00:00Z,0.158,"Idaho to Nevada, 2015 (bcf/d)",NV 2015
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:idaho:owyhee:nevada:elko:1,capacity,2025-01-01T00:00:00Z,0.158,"Idaho to Nevada, 2025 (bcf/d)",NV 2025
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:idaho:payette:oregon:malheur:1,capacity,2015-01-01T00:00:00Z,0.429,"Idaho to Oregon, 2015 (bcf/d)",OR 2015
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:idaho:payette:oregon:malheur:1,capacity,2025-01-01T00:00:00Z,0.429,"Idaho to Oregon, 2025 (bcf/d)",OR 2025
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:oregon:columbia:washington:cowlitz:1,capacity,2015-01-01T00:00:00Z,0.883,"Oregon to Washington, 2015 (bcf/d)",WA 2015
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:oregon:columbia:washington:cowlitz:1,capacity,2025-01-01T00:00:00Z,0.883,"Oregon to Washington, 2025 (bcf/d)",WA 2025
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:oregon:malheur:idaho:payette:1,capacity,2015-01-01T00:00:00Z,0.481,"Oregon to Idaho, 2015 (bcf/d)",ID 2015
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:oregon:malheur:idaho:payette:1,capacity,2025-01-01T00:00:00Z,0.561,"Oregon to Idaho, 2025 (bcf/d)",ID 2025
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:utah:rich:idaho:bear_lake:1,capacity,2015-01-01T00:00:00Z,0.675,"Utah to Idaho, 2015 (bcf/d)",ID 2015
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:utah:rich:idaho:bear_lake:1,capacity,2025-01-01T00:00:00Z,0.68,"Utah to Idaho, 2025 (bcf/d)",ID 2025
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:utah:rich:wyoming:lincoln:1,capacity,2015-01-01T00:00:00Z,0.51,"Utah to Wyoming, 2015 (bcf/d)",WY 2015
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:utah:rich:wyoming:lincoln:1,capacity,2025-01-01T00:00:00Z,0.51,"Utah to Wyoming, 2025 (bcf/d)",WY 2025
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:utah:san_juan:colorado:san_miguel:1,capacity,2015-01-01T00:00:00Z,0.337,"Utah to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:utah:san_juan:colorado:san_miguel:1,capacity,2025-01-01T00:00:00Z,0.337,"Utah to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:washington:cowlitz:oregon:columbia:1,capacity,2015-01-01T00:00:00Z,1.289,"Washington to Oregon, 2015 (bcf/d)",OR 2015
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:washington:cowlitz:oregon:columbia:1,capacity,2025-01-01T00:00:00Z,1.289,"Washington to Oregon, 2025 (bcf/d)",OR 2025
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:washington:whitman:idaho:kootena:1,capacity,2015-01-01T00:00:00Z,0.059,"Washington to Idaho, 2015 (bcf/d)",ID 2015
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:washington:whitman:idaho:kootena:1,capacity,2025-01-01T00:00:00Z,0.059,"Washington to Idaho, 2025 (bcf/d)",ID 2025
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:wyoming:lincoln:utah:rich:1,capacity,2015-01-01T00:00:00Z,0.675,"Wyoming to Utah, 2015 (bcf/d)",UT 2015
+eia_state_to_state_capacity,eia_s2s:northwest_pipeline_corp:wyoming:lincoln:utah:rich:1,capacity,2025-01-01T00:00:00Z,0.625,"Wyoming to Utah, 2025 (bcf/d)",UT 2025
+eia_state_to_state_capacity,eia_s2s:northwestern_energy_co:wyoming:park:montana:carbon:1,capacity,2015-01-01T00:00:00Z,0.002,"Wyoming to Montana, 2015 (bcf/d)",MT 2015
+eia_state_to_state_capacity,eia_s2s:northwestern_energy_co:wyoming:park:montana:carbon:1,capacity,2025-01-01T00:00:00Z,0.002,"Wyoming to Montana, 2025 (bcf/d)",MT 2025
+eia_state_to_state_capacity,eia_s2s:ozark_gas_tranmission_llc:oklahoma:le_flore:arkansas:sebastian:1,capacity,2015-01-01T00:00:00Z,0.355,"Oklahoma to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:ozark_gas_tranmission_llc:oklahoma:le_flore:arkansas:sebastian:1,capacity,2025-01-01T00:00:00Z,0.355,"Oklahoma to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:paiute_pipeline_co:nevada:douglas:california:el_dorado:1,capacity,2015-01-01T00:00:00Z,0.043,"Nevada to California, 2015 (bcf/d)",CA 2015
+eia_state_to_state_capacity,eia_s2s:paiute_pipeline_co:nevada:douglas:california:el_dorado:1,capacity,2025-01-01T00:00:00Z,0.043,"Nevada to California, 2025 (bcf/d)",CA 2025
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:illinois:edgar:indiana:vermillion:1,capacity,2015-01-01T00:00:00Z,1.573,"Illinois to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:illinois:edgar:indiana:vermillion:1,capacity,2025-01-01T00:00:00Z,1.573,"Illinois to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:indiana:randolph:ohio:darke:1,capacity,2015-01-01T00:00:00Z,1.314,"Indiana to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:indiana:randolph:ohio:darke:1,capacity,2025-01-01T00:00:00Z,1.314,"Indiana to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:indiana:vermillion:illinois:edgar:1,capacity,2025-01-01T00:00:00Z,1.1,"Indiana to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:kansas:miami:missouri:cass:1,capacity,2015-01-01T00:00:00Z,1.559,"Kansas to Missouri, 2015 (bcf/d)",MO 2015
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:kansas:miami:missouri:cass:1,capacity,2025-01-01T00:00:00Z,1.559,"Kansas to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:kansas:morton:colorado:baca:1,capacity,2015-01-01T00:00:00Z,0.045,"Kansas to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:kansas:morton:colorado:baca:1,capacity,2025-01-01T00:00:00Z,0.045,"Kansas to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:missouri:pike:illinois:pike:1,capacity,2015-01-01T00:00:00Z,1.422,"Missouri to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:missouri:pike:illinois:pike:1,capacity,2025-01-01T00:00:00Z,1.422,"Missouri to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:ohio:darke:indiana:randolph:1,capacity,2025-01-01T00:00:00Z,1.1,"Ohio to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:ohio:fulton:michigan:lenawee:1,capacity,2015-01-01T00:00:00Z,0.96,"Ohio to Michigan, 2015 (bcf/d)",MI 2015
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:ohio:fulton:michigan:lenawee:1,capacity,2025-01-01T00:00:00Z,0.96,"Ohio to Michigan, 2025 (bcf/d)",MI 2025
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:ohio:preble:indiana:wayne:1,capacity,2015-01-01T00:00:00Z,0.15,"Ohio to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:ohio:preble:indiana:wayne:1,capacity,2025-01-01T00:00:00Z,0.15,"Ohio to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:oklahoma:texas:kansas:morton:1,capacity,2015-01-01T00:00:00Z,1.395,"Oklahoma to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:oklahoma:texas:kansas:morton:1,capacity,2025-01-01T00:00:00Z,1.395,"Oklahoma to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:texas:hansford:oklahoma:texas:1,capacity,2015-01-01T00:00:00Z,0.445,"Texas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:panhandle_eastern_p_l_co:texas:hansford:oklahoma:texas:1,capacity,2025-01-01T00:00:00Z,0.445,"Texas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:penn_jersey_pipeline_co:pennsylvania:northhampton:new_jersey:warren:1,capacity,2015-01-01T00:00:00Z,0.01,"Pennsylvania to New Jersey, 2015 (bcf/d)",NJ 2015
+eia_state_to_state_capacity,eia_s2s:penn_jersey_pipeline_co:pennsylvania:northhampton:new_jersey:warren:1,capacity,2025-01-01T00:00:00Z,0.01,"Pennsylvania to New Jersey, 2025 (bcf/d)",NJ 2025
+eia_state_to_state_capacity,eia_s2s:penn_york_energy_corp:new_york:allegany:pennsylvania:potter:1,capacity,2015-01-01T00:00:00Z,0.06,"New York to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:penn_york_energy_corp:new_york:allegany:pennsylvania:potter:1,capacity,2025-01-01T00:00:00Z,0.06,"New York to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:penn_york_energy_corp:pennsylvania:potter:new_york:allegany:1,capacity,2015-01-01T00:00:00Z,0.095,"Pennsylvania to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:penn_york_energy_corp:pennsylvania:potter:new_york:allegany:1,capacity,2025-01-01T00:00:00Z,0.095,"Pennsylvania to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:portland_gas_trans_co:maine:oxford:new_hampshire:coos:1,capacity,2015-01-01T00:00:00Z,0.216,"Maine to New Hampshire, 2015 (bcf/d)",NH 2015
+eia_state_to_state_capacity,eia_s2s:portland_gas_trans_co:maine:oxford:new_hampshire:coos:1,capacity,2025-01-01T00:00:00Z,0.251,"Maine to New Hampshire, 2025 (bcf/d)",NH 2025
+eia_state_to_state_capacity,eia_s2s:portland_gas_trans_co:new_hampshire:coos:maine:oxford:1,capacity,2015-01-01T00:00:00Z,0.216,"New Hampshire to Maine, 2015 (bcf/d)",ME 2015
+eia_state_to_state_capacity,eia_s2s:portland_gas_trans_co:new_hampshire:coos:maine:oxford:1,capacity,2025-01-01T00:00:00Z,0.432,"New Hampshire to Maine, 2025 (bcf/d)",ME 2025
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:colorado:moffat:wyoming:sweetwater:1,capacity,2015-01-01T00:00:00Z,0.165,"Colorado to Wyoming, 2015 (bcf/d)",WY 2015
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:colorado:moffat:wyoming:sweetwater:1,capacity,2025-01-01T00:00:00Z,0.165,"Colorado to Wyoming, 2025 (bcf/d)",WY 2025
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:colorado:rio_blanco:utah:uintah:1,capacity,2015-01-01T00:00:00Z,0.255,"Colorado to Utah, 2015 (bcf/d)",UT 2015
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:colorado:rio_blanco:utah:uintah:1,capacity,2025-01-01T00:00:00Z,0.255,"Colorado to Utah, 2025 (bcf/d)",UT 2025
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:utah:daggett:wyoming:sweetwater:1,capacity,2015-01-01T00:00:00Z,0.354,"Utah to Wyoming, 2015 (bcf/d)",WY 2015
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:utah:daggett:wyoming:sweetwater:1,capacity,2025-01-01T00:00:00Z,0.354,"Utah to Wyoming, 2025 (bcf/d)",WY 2025
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:utah:uintah:colorado:rio_blanco:1,capacity,2015-01-01T00:00:00Z,0.221,"Utah to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:utah:uintah:colorado:rio_blanco:1,capacity,2025-01-01T00:00:00Z,0.221,"Utah to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:wyoming:summit:utah:uinta:1,capacity,2015-01-01T00:00:00Z,1.423,"Wyoming to Utah, 2015 (bcf/d)",UT 2015
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:wyoming:summit:utah:uinta:1,capacity,2025-01-01T00:00:00Z,1.423,"Wyoming to Utah, 2025 (bcf/d)",UT 2025
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:wyoming:sweetwater:colorado:moffat:1,capacity,2015-01-01T00:00:00Z,0.145,"Wyoming to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:questar_p_l_co:wyoming:sweetwater:colorado:moffat:1,capacity,2025-01-01T00:00:00Z,0.145,"Wyoming to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:questar_southern_trails_pipeline_co:arizona:mohave:california:san_bernardino:1,capacity,2015-01-01T00:00:00Z,0.08,"Arizona to California, 2015 (bcf/d)",CA 2015
+eia_state_to_state_capacity,eia_s2s:questar_southern_trails_pipeline_co:arizona:mohave:california:san_bernardino:1,capacity,2025-01-01T00:00:00Z,0.08,"Arizona to California, 2025 (bcf/d)",CA 2025
+eia_state_to_state_capacity,eia_s2s:questar_southern_trails_pipeline_co:new_mexico:san_juan:arizona:apache:1,capacity,2015-01-01T00:00:00Z,0.087,"New Mexico to Arizona, 2015 (bcf/d)",AZ 2015
+eia_state_to_state_capacity,eia_s2s:questar_southern_trails_pipeline_co:new_mexico:san_juan:arizona:apache:1,capacity,2025-01-01T00:00:00Z,0.087,"New Mexico to Arizona, 2025 (bcf/d)",AZ 2025
+eia_state_to_state_capacity,eia_s2s:raton_gas_transmission_co:colorado:las_animas:new_mexico:colfax:1,capacity,2015-01-01T00:00:00Z,0.01,"Colorado to New Mexico, 2015 (bcf/d)",NM 2015
+eia_state_to_state_capacity,eia_s2s:raton_gas_transmission_co:colorado:las_animas:new_mexico:colfax:1,capacity,2025-01-01T00:00:00Z,0.01,"Colorado to New Mexico, 2025 (bcf/d)",NM 2025
+eia_state_to_state_capacity,eia_s2s:risberg_line:pennsylvania:crawford:ohio:ashtabula:1,capacity,2025-01-01T00:00:00Z,0.055,"Pennsylvania to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:colorado:moffat:wyoming:sweetwater:1,capacity,2015-01-01T00:00:00Z,1.4,"Colorado to Wyoming, 2015 (bcf/d)",WY 2015
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:colorado:moffat:wyoming:sweetwater:1,capacity,2025-01-01T00:00:00Z,1.4,"Colorado to Wyoming, 2025 (bcf/d)",WY 2025
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:colorado:sedgwick:nebraska:perkins:1,capacity,2015-01-01T00:00:00Z,1.8,"Colorado to Nebraska, 2015 (bcf/d)",NE 2015
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:colorado:sedgwick:nebraska:perkins:1,capacity,2025-01-01T00:00:00Z,1.8,"Colorado to Nebraska, 2025 (bcf/d)",NE 2025
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:colorado:weld:wyoming:larimie:1,capacity,2015-01-01T00:00:00Z,1.8,"Colorado to Wyoming, 2015 (bcf/d)",WY 2015
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:colorado:weld:wyoming:larimie:1,capacity,2025-01-01T00:00:00Z,1.8,"Colorado to Wyoming, 2025 (bcf/d)",WY 2025
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:illinois:edgar:indiana:vermillion:1,capacity,2015-01-01T00:00:00Z,1.8,"Illinois to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:illinois:edgar:indiana:vermillion:1,capacity,2025-01-01T00:00:00Z,1.8,"Illinois to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:illinois:pike:missouri:pike:1,capacity,2025-01-01T00:00:00Z,2.0,"Illinois to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:indiana:franklin:illinois:edgar:1,capacity,2015-01-01T00:00:00Z,1.2,"Indiana to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:indiana:franklin:illinois:vermillion:1,capacity,2015-01-01T00:00:00Z,1.2,"Indiana to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:indiana:franklin:ohio:butler:1,capacity,2015-01-01T00:00:00Z,1.8,"Indiana to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:indiana:franklin:ohio:butler:1,capacity,2025-01-01T00:00:00Z,1.8,"Indiana to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:indiana:vermillion:illinois:edgar:1,capacity,2025-01-01T00:00:00Z,2.0,"Indiana to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:kansas:doniphan:missouri:buchanan:1,capacity,2015-01-01T00:00:00Z,1.8,"Kansas to Missouri, 2015 (bcf/d)",MO 2015
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:kansas:doniphan:missouri:buchanan:1,capacity,2025-01-01T00:00:00Z,1.8,"Kansas to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:missouri:pike:illinois:pike:1,capacity,2015-01-01T00:00:00Z,1.8,"Missouri to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:missouri:pike:illinois:pike:1,capacity,2025-01-01T00:00:00Z,1.8,"Missouri to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:nebraska:gage:kansas:marshall:1,capacity,2015-01-01T00:00:00Z,1.8,"Nebraska to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:nebraska:gage:kansas:marshall:1,capacity,2025-01-01T00:00:00Z,1.8,"Nebraska to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:nebraska:kimball:colorado:logon:1,capacity,2015-01-01T00:00:00Z,1.8,"Nebraska to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:nebraska:kimball:colorado:logon:1,capacity,2025-01-01T00:00:00Z,1.8,"Nebraska to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:ohio:butler:indiana:franklin:1,capacity,2015-01-01T00:00:00Z,1.2,"Ohio to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:ohio:butler:indiana:franklin:1,capacity,2025-01-01T00:00:00Z,2.0,"Ohio to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:wyoming:laramie:colorado:weld:1,capacity,2015-01-01T00:00:00Z,1.8,"Wyoming to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:wyoming:laramie:colorado:weld:1,capacity,2025-01-01T00:00:00Z,1.8,"Wyoming to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:wyoming:laramie:nebraska:kimball:1,capacity,2015-01-01T00:00:00Z,1.8,"Wyoming to Nebraska, 2015 (bcf/d)",NE 2015
+eia_state_to_state_capacity,eia_s2s:rockies_express_pipeline:wyoming:laramie:nebraska:kimball:1,capacity,2025-01-01T00:00:00Z,1.8,"Wyoming to Nebraska, 2025 (bcf/d)",NE 2025
+eia_state_to_state_capacity,eia_s2s:rover_pipeline:ohio:fulton:michigan:lenawee:1,capacity,2025-01-01T00:00:00Z,1.62,"Ohio to Michigan, 2025 (bcf/d)",MI 2025
+eia_state_to_state_capacity,eia_s2s:rover_pipeline:pennsylvania:washington:west_virginia:hancock:1,capacity,2025-01-01T00:00:00Z,0.4,"Pennsylvania to West Virginia, 2025 (bcf/d)",WV 2025
+eia_state_to_state_capacity,eia_s2s:rover_pipeline:west_virginia:hancock:ohio:jefferson:1,capacity,2025-01-01T00:00:00Z,0.4,"West Virginia to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:rover_pipeline:west_virginia:marshall:ohio:belmont:1,capacity,2025-01-01T00:00:00Z,0.4,"West Virginia to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:rover_pipeline:west_virginia:wetzel:ohio:monroe:1,capacity,2025-01-01T00:00:00Z,0.8,"West Virginia to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:ruby_pipeline_llc:nevada:washoe:oregon:lake:1,capacity,2015-01-01T00:00:00Z,1.5,"Nevada to Oregon, 2015 (bcf/d)",OR 2015
+eia_state_to_state_capacity,eia_s2s:ruby_pipeline_llc:nevada:washoe:oregon:lake:1,capacity,2025-01-01T00:00:00Z,1.5,"Nevada to Oregon, 2025 (bcf/d)",OR 2025
+eia_state_to_state_capacity,eia_s2s:ruby_pipeline_llc:utah:box_elder:nevada:elko:1,capacity,2015-01-01T00:00:00Z,1.5,"Utah to Nevada, 2015 (bcf/d)",NV 2015
+eia_state_to_state_capacity,eia_s2s:ruby_pipeline_llc:utah:box_elder:nevada:elko:1,capacity,2025-01-01T00:00:00Z,1.5,"Utah to Nevada, 2025 (bcf/d)",NV 2025
+eia_state_to_state_capacity,eia_s2s:ruby_pipeline_llc:wyoming:uinta:utah:rich:1,capacity,2015-01-01T00:00:00Z,1.5,"Wyoming to Utah, 2015 (bcf/d)",UT 2015
+eia_state_to_state_capacity,eia_s2s:ruby_pipeline_llc:wyoming:uinta:utah:rich:1,capacity,2025-01-01T00:00:00Z,1.5,"Wyoming to Utah, 2025 (bcf/d)",UT 2025
+eia_state_to_state_capacity,eia_s2s:sabal_trail:alabama:russell:georgia:stewart:1,capacity,2025-01-01T00:00:00Z,1.052,"Alabama to Georgia, 2025 (bcf/d)",GA 2025
+eia_state_to_state_capacity,eia_s2s:sabal_trail:georgia:lowndes:florida:hamilton:1,capacity,2025-01-01T00:00:00Z,1.052,"Georgia to Florida, 2025 (bcf/d)",FL 2025
+eia_state_to_state_capacity,eia_s2s:sabine_llc:louisiana:cameron:texas:orange:1,capacity,2015-01-01T00:00:00Z,0.14,"Louisiana to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:sabine_llc:louisiana:cameron:texas:orange:1,capacity,2025-01-01T00:00:00Z,0.14,"Louisiana to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:sabine_llc:texas:orange:louisiana:cameron:1,capacity,2015-01-01T00:00:00Z,0.18,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:sabine_llc:texas:orange:louisiana:cameron:1,capacity,2025-01-01T00:00:00Z,0.18,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:sendero_carlsbad_gateway:new_mexico:eddy:texas:culberson:1,capacity,2025-01-01T00:00:00Z,0.4,"New Mexico to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:shoshone_pipeline_co:wyoming:park:montana:carbon:1,capacity,2015-01-01T00:00:00Z,0.014,"Wyoming to Montana, 2015 (bcf/d)",MT 2015
+eia_state_to_state_capacity,eia_s2s:shoshone_pipeline_co:wyoming:park:montana:carbon:1,capacity,2025-01-01T00:00:00Z,0.014,"Wyoming to Montana, 2025 (bcf/d)",MT 2025
+eia_state_to_state_capacity,eia_s2s:southeast_supply_header_pipeline:louisiana:madison:mississippi:warren:1,capacity,2015-01-01T00:00:00Z,1.545,"Louisiana to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:southeast_supply_header_pipeline:louisiana:madison:mississippi:warren:1,capacity,2025-01-01T00:00:00Z,1.545,"Louisiana to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:southeast_supply_header_pipeline:mississippi:jackson:alabama:mobile:1,capacity,2015-01-01T00:00:00Z,1.07,"Mississippi to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:southeast_supply_header_pipeline:mississippi:jackson:alabama:mobile:1,capacity,2025-01-01T00:00:00Z,1.07,"Mississippi to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:alabama:russell:georgia:muscogee:1,capacity,2015-01-01T00:00:00Z,2.76,"Alabama to Georgia, 2015 (bcf/d)",GA 2015
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:alabama:russell:georgia:muscogee:1,capacity,2025-01-01T00:00:00Z,2.76,"Alabama to Georgia, 2025 (bcf/d)",GA 2025
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:georgia:catoosa:tennessee:hamilton:1,capacity,2015-01-01T00:00:00Z,0.151,"Georgia to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:georgia:catoosa:tennessee:hamilton:1,capacity,2025-01-01T00:00:00Z,0.151,"Georgia to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:georgia:decatur:florida:gadsden:1,capacity,2015-01-01T00:00:00Z,0.411,"Georgia to Florida, 2015 (bcf/d)",FL 2015
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:georgia:decatur:florida:gadsden:1,capacity,2025-01-01T00:00:00Z,0.646,"Georgia to Florida, 2025 (bcf/d)",FL 2025
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:georgia:richmond:south_carolina:aiken:1,capacity,2015-01-01T00:00:00Z,0.454,"Georgia to South Carolina, 2015 (bcf/d)",SC 2015
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:georgia:richmond:south_carolina:aiken:1,capacity,2025-01-01T00:00:00Z,0.454,"Georgia to South Carolina, 2025 (bcf/d)",SC 2025
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:louisiana:east_carroll:mississippi:issaquena:1,capacity,2015-01-01T00:00:00Z,1.853,"Louisiana to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:louisiana:east_carroll:mississippi:issaquena:1,capacity,2025-01-01T00:00:00Z,1.853,"Louisiana to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:mississippi:clarke:louisiana:plaquemines:1,capacity,2025-01-01T00:00:00Z,1.1,"Mississippi to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:mississippi:lauderdale:alabama:choctaw:1,capacity,2015-01-01T00:00:00Z,3.126,"Mississippi to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:mississippi:lauderdale:alabama:choctaw:1,capacity,2025-01-01T00:00:00Z,3.126,"Mississippi to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:texas:shelby:louisiana:de_soto:1,capacity,2015-01-01T00:00:00Z,0.11,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:southern_natural_gas_co:texas:shelby:louisiana:de_soto:1,capacity,2025-01-01T00:00:00Z,0.11,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:southern_pines_energy_center:mississippi:greene:alabama:mobile:1,capacity,2015-01-01T00:00:00Z,1.0,"Mississippi to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:southern_pines_energy_center:mississippi:greene:alabama:mobile:1,capacity,2025-01-01T00:00:00Z,1.0,"Mississippi to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:colorado:yuma:kansas:cheyenne:1,capacity,2015-01-01T00:00:00Z,0.216,"Colorado to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:colorado:yuma:kansas:cheyenne:1,capacity,2025-01-01T00:00:00Z,0.216,"Colorado to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:kansas:barber:oklahoma:woods:1,capacity,2015-01-01T00:00:00Z,0.259,"Kansas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:kansas:barber:oklahoma:woods:1,capacity,2025-01-01T00:00:00Z,0.259,"Kansas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:kansas:brown:nebraska:richardson:1,capacity,2015-01-01T00:00:00Z,0.006,"Kansas to Nebraska, 2015 (bcf/d)",NE 2015
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:kansas:brown:nebraska:richardson:1,capacity,2025-01-01T00:00:00Z,0.006,"Kansas to Nebraska, 2025 (bcf/d)",NE 2025
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:kansas:leavenworth:missouri:platte:1,capacity,2015-01-01T00:00:00Z,1.27,"Kansas to Missouri, 2015 (bcf/d)",MO 2015
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:kansas:leavenworth:missouri:platte:1,capacity,2025-01-01T00:00:00Z,1.27,"Kansas to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:oklahoma:osage:kansas:cowley:1,capacity,2015-01-01T00:00:00Z,0.401,"Oklahoma to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:oklahoma:osage:kansas:cowley:1,capacity,2025-01-01T00:00:00Z,0.401,"Oklahoma to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:oklahoma:ottawa:missouri:newton:1,capacity,2015-01-01T00:00:00Z,0.08,"Oklahoma to Missouri, 2015 (bcf/d)",MO 2015
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:oklahoma:ottawa:missouri:newton:1,capacity,2025-01-01T00:00:00Z,0.08,"Oklahoma to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:oklahoma:washington:kansas:montgomery:1,capacity,2015-01-01T00:00:00Z,0.496,"Oklahoma to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:oklahoma:washington:kansas:montgomery:1,capacity,2025-01-01T00:00:00Z,0.496,"Oklahoma to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:texas:hemphill:oklahoma:ellis:1,capacity,2015-01-01T00:00:00Z,0.145,"Texas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:texas:hemphill:oklahoma:ellis:1,capacity,2025-01-01T00:00:00Z,0.145,"Texas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:wyoming:laramie:colorado:larimer:1,capacity,2015-01-01T00:00:00Z,0.208,"Wyoming to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:southern_star_central_gas_pl_co:wyoming:laramie:colorado:larimer:1,capacity,2025-01-01T00:00:00Z,0.208,"Wyoming to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:southwest_gas_transmission_co:arizona:mohave:nevada:clark:1,capacity,2015-01-01T00:00:00Z,0.165,"Arizona to Nevada, 2015 (bcf/d)",NV 2015
+eia_state_to_state_capacity,eia_s2s:southwest_gas_transmission_co:arizona:mohave:nevada:clark:1,capacity,2025-01-01T00:00:00Z,0.165,"Arizona to Nevada, 2025 (bcf/d)",NV 2025
+eia_state_to_state_capacity,eia_s2s:spire_st_louis_pipeline:illinois:jersey:missouri:st_charles:1,capacity,2025-01-01T00:00:00Z,0.4,"Illinois to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:colorado:logan:nebraska:cheyenne:1,capacity,2015-01-01T00:00:00Z,0.222,"Colorado to Nebraska, 2015 (bcf/d)",NE 2015
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:colorado:logan:nebraska:cheyenne:1,capacity,2025-01-01T00:00:00Z,0.222,"Colorado to Nebraska, 2025 (bcf/d)",NE 2025
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:colorado:yuma:kansas:cheyenne:1,capacity,2015-01-01T00:00:00Z,0.02,"Colorado to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:colorado:yuma:kansas:cheyenne:1,capacity,2025-01-01T00:00:00Z,0.02,"Colorado to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:kansas:decatur:nebraska:red_wallow:1,capacity,2015-01-01T00:00:00Z,0.21,"Kansas to Nebraska, 2015 (bcf/d)",NE 2015
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:kansas:decatur:nebraska:red_wallow:1,capacity,2025-01-01T00:00:00Z,0.21,"Kansas to Nebraska, 2025 (bcf/d)",NE 2025
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:kansas:miami:missouri:cass:1,capacity,2015-01-01T00:00:00Z,0.255,"Kansas to Missouri, 2015 (bcf/d)",MO 2015
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:kansas:miami:missouri:cass:1,capacity,2025-01-01T00:00:00Z,0.255,"Kansas to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:kansas:seward:oklahoma:texas:1,capacity,2015-01-01T00:00:00Z,0.005,"Kansas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:kansas:seward:oklahoma:texas:1,capacity,2025-01-01T00:00:00Z,0.005,"Kansas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:nebraska:cheyenne:colorado:logan:1,capacity,2015-01-01T00:00:00Z,0.097,"Nebraska to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:nebraska:cheyenne:colorado:logan:1,capacity,2025-01-01T00:00:00Z,0.097,"Nebraska to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:nebraska:dundy:kansas:rawlins:1,capacity,2015-01-01T00:00:00Z,0.04,"Nebraska to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:nebraska:dundy:kansas:rawlins:1,capacity,2025-01-01T00:00:00Z,0.04,"Nebraska to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:oklahoma:roger_mills:texas:hemphill:1,capacity,2015-01-01T00:00:00Z,0.035,"Oklahoma to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:oklahoma:roger_mills:texas:hemphill:1,capacity,2025-01-01T00:00:00Z,0.035,"Oklahoma to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:texas:hemphill:oklahoma:roger_mills:1,capacity,2015-01-01T00:00:00Z,0.135,"Texas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:texas:hemphill:oklahoma:roger_mills:1,capacity,2025-01-01T00:00:00Z,0.135,"Texas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:wyoming:goshen:nebraska:banner:1,capacity,2015-01-01T00:00:00Z,0.12,"Wyoming to Nebraska, 2015 (bcf/d)",NE 2015
+eia_state_to_state_capacity,eia_s2s:tallgrass_interstate_gas_transmission:wyoming:goshen:nebraska:banner:1,capacity,2025-01-01T00:00:00Z,0.12,"Wyoming to Nebraska, 2025 (bcf/d)",NE 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:alabama:lamar:mississippi:lowndes:1,capacity,2015-01-01T00:00:00Z,1.45,"Alabama to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:alabama:lamar:mississippi:lowndes:1,capacity,2025-01-01T00:00:00Z,1.45,"Alabama to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:alabama:lauderdale:tennessee:wayne:1,capacity,2015-01-01T00:00:00Z,1.832,"Alabama to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:alabama:lauderdale:tennessee:wayne:1,capacity,2025-01-01T00:00:00Z,1.832,"Alabama to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:arkansas:ashley:louisiana:morehouse:1,capacity,2025-01-01T00:00:00Z,1.707,"Arkansas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:arkansas:chicot:mississippi:washington:1,capacity,2015-01-01T00:00:00Z,1.573,"Arkansas to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:arkansas:chicot:mississippi:washington:1,capacity,2025-01-01T00:00:00Z,1.573,"Arkansas to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:connecticut:hartford:massachusetts:hampden:1,capacity,2015-01-01T00:00:00Z,0.08,"Connecticut to Massachusetts, 2015 (bcf/d)",MA 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:connecticut:hartford:massachusetts:hampden:1,capacity,2025-01-01T00:00:00Z,0.125,"Connecticut to Massachusetts, 2025 (bcf/d)",MA 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:kentucky:boyd:west_virginia:wayne:1,capacity,2015-01-01T00:00:00Z,0.681,"Kentucky to West Virginia, 2015 (bcf/d)",WV 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:kentucky:boyd:west_virginia:wayne:1,capacity,2025-01-01T00:00:00Z,0.681,"Kentucky to West Virginia, 2025 (bcf/d)",WV 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:kentucky:greenup:ohio:scioto:1,capacity,2015-01-01T00:00:00Z,1.777,"Kentucky to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:kentucky:greenup:ohio:scioto:1,capacity,2025-01-01T00:00:00Z,1.777,"Kentucky to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:kentucky:simpson:tennessee:sumner:1,capacity,2015-01-01T00:00:00Z,1.35,"Kentucky to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:kentucky:simpson:tennessee:sumner:1,capacity,2025-01-01T00:00:00Z,2.636,"Kentucky to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:louisiana:morehouse:arkansas:ashley:1,capacity,2015-01-01T00:00:00Z,1.581,"Louisiana to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:louisiana:morehouse:arkansas:ashley:1,capacity,2025-01-01T00:00:00Z,1.581,"Louisiana to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:louisiana:sabine:texas:sabine:1,capacity,2025-01-01T00:00:00Z,1.317,"Louisiana to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:louisiana:st_bernard:mississippi:hancock:1,capacity,2015-01-01T00:00:00Z,2.52,"Louisiana to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:louisiana:st_bernard:mississippi:hancock:1,capacity,2025-01-01T00:00:00Z,2.52,"Louisiana to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:massachusetts:essex:new_hampshire:rockingham:1,capacity,2015-01-01T00:00:00Z,0.201,"Massachusetts to New Hampshire, 2015 (bcf/d)",NH 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:massachusetts:essex:new_hampshire:rockingham:1,capacity,2025-01-01T00:00:00Z,0.201,"Massachusetts to New Hampshire, 2025 (bcf/d)",NH 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:massachusetts:hampden:connecticut:hartford:1,capacity,2015-01-01T00:00:00Z,0.164,"Massachusetts to Connecticut, 2015 (bcf/d)",CT 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:massachusetts:hampden:connecticut:hartford:1,capacity,2025-01-01T00:00:00Z,0.164,"Massachusetts to Connecticut, 2025 (bcf/d)",CT 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:massachusetts:norfolk:rhode_island:providence:1,capacity,2015-01-01T00:00:00Z,0.173,"Massachusetts to Rhode Island, 2015 (bcf/d)",RI 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:massachusetts:norfolk:rhode_island:providence:1,capacity,2025-01-01T00:00:00Z,0.173,"Massachusetts to Rhode Island, 2025 (bcf/d)",RI 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:mississippi:alcorn:tennessee:mcnairy:1,capacity,2015-01-01T00:00:00Z,2.332,"Mississippi to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:mississippi:alcorn:tennessee:mcnairy:1,capacity,2025-01-01T00:00:00Z,2.332,"Mississippi to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:mississippi:lowndes:alabama:lamar:1,capacity,2015-01-01T00:00:00Z,1.899,"Mississippi to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:mississippi:lowndes:alabama:lamar:1,capacity,2025-01-01T00:00:00Z,1.899,"Mississippi to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:mississippi:washington:arkansas:chicot:1,capacity,2025-01-01T00:00:00Z,1.707,"Mississippi to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:new_jersey:bergen:new_york:rockland:1,capacity,2015-01-01T00:00:00Z,0.377,"New Jersey to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:new_jersey:bergen:new_york:rockland:1,capacity,2025-01-01T00:00:00Z,0.377,"New Jersey to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:new_york:columbia:massachusetts:berkshire:1,capacity,2015-01-01T00:00:00Z,1.169,"New York to Massachusetts, 2015 (bcf/d)",MA 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:new_york:columbia:massachusetts:berkshire:1,capacity,2025-01-01T00:00:00Z,1.169,"New York to Massachusetts, 2025 (bcf/d)",MA 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:new_york:tioga:pennsylvania:bradford:1,capacity,2015-01-01T00:00:00Z,0.0,"New York to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:new_york:tioga:pennsylvania:bradford:1,capacity,2025-01-01T00:00:00Z,0.0,"New York to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:new_york:westchester:connecticut:fairfield:1,capacity,2015-01-01T00:00:00Z,0.15,"New York to Connecticut, 2015 (bcf/d)",CT 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:new_york:westchester:connecticut:fairfield:1,capacity,2025-01-01T00:00:00Z,0.222,"New York to Connecticut, 2025 (bcf/d)",CT 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:ohio:mahoning:pennsylvania:lawrence:1,capacity,2015-01-01T00:00:00Z,1.575,"Ohio to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:ohio:mahoning:pennsylvania:lawrence:1,capacity,2025-01-01T00:00:00Z,1.575,"Ohio to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:ohio:scioto:kentucky:greenup:1,capacity,2015-01-01T00:00:00Z,1.777,"Ohio to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:ohio:scioto:kentucky:greenup:1,capacity,2025-01-01T00:00:00Z,1.777,"Ohio to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:bradford:new_york:tioga:1,capacity,2015-01-01T00:00:00Z,0.0,"Pennsylvania to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:bradford:new_york:tioga:1,capacity,2025-01-01T00:00:00Z,0.0,"Pennsylvania to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:erie:new_york:chautauqua:1,capacity,2015-01-01T00:00:00Z,0.575,"Pennsylvania to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:erie:new_york:chautauqua:1,capacity,2025-01-01T00:00:00Z,0.575,"Pennsylvania to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:lawrence:ohio:mahoning:1,capacity,2015-01-01T00:00:00Z,1.575,"Pennsylvania to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:lawrence:ohio:mahoning:1,capacity,2025-01-01T00:00:00Z,1.575,"Pennsylvania to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:pike:new_jersey:sussex:1,capacity,2015-01-01T00:00:00Z,1.586,"Pennsylvania to New Jersey, 2015 (bcf/d)",NJ 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:pike:new_jersey:sussex:1,capacity,2025-01-01T00:00:00Z,1.586,"Pennsylvania to New Jersey, 2025 (bcf/d)",NJ 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:potter:new_york:steuben:1,capacity,2015-01-01T00:00:00Z,0.655,"Pennsylvania to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:potter:new_york:steuben:1,capacity,2025-01-01T00:00:00Z,0.655,"Pennsylvania to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:pennsylvania:susquehanna:new_jersey:passaic:1,capacity,2025-01-01T00:00:00Z,0.115,"Pennsylvania to New Jersey, 2025 (bcf/d)",NJ 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:tennessee:mcnairy:mississippi:alcorn:1,capacity,2025-01-01T00:00:00Z,1.5,"Tennessee to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:tennessee:sumner:kentucky:simpson:1,capacity,2015-01-01T00:00:00Z,2.771,"Tennessee to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:tennessee:sumner:kentucky:simpson:1,capacity,2025-01-01T00:00:00Z,2.771,"Tennessee to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:tennessee:wayne:alabama:lauderdale:1,capacity,2015-01-01T00:00:00Z,1.45,"Tennessee to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:tennessee:wayne:alabama:lauderdale:1,capacity,2025-01-01T00:00:00Z,1.753,"Tennessee to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:texas:sabine:louisiana:sabine:1,capacity,2015-01-01T00:00:00Z,1.407,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:texas:sabine:louisiana:sabine:1,capacity,2025-01-01T00:00:00Z,1.407,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:west_virginia:wayne:kentucky:boyd:1,capacity,2015-01-01T00:00:00Z,0.59,"West Virginia to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:tennessee_gas_pipeline_co:west_virginia:wayne:kentucky:boyd:1,capacity,2025-01-01T00:00:00Z,0.902,"West Virginia to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:alabama:franklin:mississippi:itawamba:1,capacity,2015-01-01T00:00:00Z,0.975,"Alabama to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:alabama:franklin:mississippi:itawamba:1,capacity,2025-01-01T00:00:00Z,1.82,"Alabama to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:alabama:lauderdale:tennessee:lawrence:1,capacity,2015-01-01T00:00:00Z,2.308,"Alabama to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:alabama:lauderdale:tennessee:lawrence:1,capacity,2025-01-01T00:00:00Z,2.308,"Alabama to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:arkansas:clay:missouri:butler:1,capacity,2015-01-01T00:00:00Z,0.324,"Arkansas to Missouri, 2015 (bcf/d)",MO 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:arkansas:clay:missouri:butler:1,capacity,2025-01-01T00:00:00Z,0.324,"Arkansas to Missouri, 2025 (bcf/d)",MO 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:illinois:white:indiana:posey:1,capacity,2015-01-01T00:00:00Z,0.4,"Illinois to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:illinois:white:indiana:posey:1,capacity,2025-01-01T00:00:00Z,0.4,"Illinois to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:indiana:randolph:ohio:darke:1,capacity,2015-01-01T00:00:00Z,0.976,"Indiana to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:indiana:randolph:ohio:darke:1,capacity,2025-01-01T00:00:00Z,0.976,"Indiana to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:kentucky:greenup:ohio:scioto:1,capacity,2015-01-01T00:00:00Z,2.066,"Kentucky to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:kentucky:greenup:ohio:scioto:1,capacity,2025-01-01T00:00:00Z,2.066,"Kentucky to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:kentucky:monroe:tennessee:macon:1,capacity,2015-01-01T00:00:00Z,1.15,"Kentucky to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:kentucky:monroe:tennessee:macon:1,capacity,2025-01-01T00:00:00Z,1.92,"Kentucky to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:louisiana:calcasieu:texas:orange:1,capacity,2015-01-01T00:00:00Z,0.746,"Louisiana to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:louisiana:calcasieu:texas:orange:1,capacity,2025-01-01T00:00:00Z,1.04,"Louisiana to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:louisiana:de_soto:texas:shelby:1,capacity,2015-01-01T00:00:00Z,0.199,"Louisiana to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:louisiana:de_soto:texas:shelby:1,capacity,2025-01-01T00:00:00Z,0.433,"Louisiana to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:louisiana:east_carroll:mississippi:issaquena:1,capacity,2015-01-01T00:00:00Z,2.202,"Louisiana to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:louisiana:east_carroll:mississippi:issaquena:1,capacity,2025-01-01T00:00:00Z,2.202,"Louisiana to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:maryland:garrett:pennsylvania:fayette:1,capacity,2015-01-01T00:00:00Z,0.3,"Maryland to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:maryland:garrett:pennsylvania:fayette:1,capacity,2025-01-01T00:00:00Z,0.3,"Maryland to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:mississippi:issaquena:louisiana:east_carroll:1,capacity,2015-01-01T00:00:00Z,0.991,"Mississippi to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:mississippi:issaquena:louisiana:east_carroll:1,capacity,2025-01-01T00:00:00Z,1.386,"Mississippi to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:mississippi:itawamba:alabama:franklin:1,capacity,2015-01-01T00:00:00Z,2.222,"Mississippi to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:mississippi:itawamba:alabama:franklin:1,capacity,2025-01-01T00:00:00Z,2.222,"Mississippi to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:missouri:scott:illinois:alexander:1,capacity,2015-01-01T00:00:00Z,0.3,"Missouri to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:missouri:scott:illinois:alexander:1,capacity,2025-01-01T00:00:00Z,0.3,"Missouri to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:new_jersey:hudson:new_york:richmond:1,capacity,2015-01-01T00:00:00Z,0.7,"New Jersey to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:new_jersey:hudson:new_york:richmond:1,capacity,2025-01-01T00:00:00Z,0.7,"New Jersey to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:new_jersey:linden:new_york:manhattan:1,capacity,2015-01-01T00:00:00Z,0.8,"New Jersey to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:new_jersey:linden:new_york:manhattan:1,capacity,2025-01-01T00:00:00Z,0.8,"New Jersey to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:ohio:darke:indiana:randolph:1,capacity,2015-01-01T00:00:00Z,0.425,"Ohio to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:ohio:darke:indiana:randolph:1,capacity,2025-01-01T00:00:00Z,0.716,"Ohio to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:ohio:monroe:west_virginia:marshall:1,capacity,2015-01-01T00:00:00Z,3.34,"Ohio to West Virginia, 2015 (bcf/d)",WV 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:ohio:monroe:west_virginia:marshall:1,capacity,2025-01-01T00:00:00Z,3.34,"Ohio to West Virginia, 2025 (bcf/d)",WV 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:ohio:scioto:kentucky:greenup:1,capacity,2015-01-01T00:00:00Z,0.55,"Ohio to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:ohio:scioto:kentucky:greenup:1,capacity,2025-01-01T00:00:00Z,2.247,"Ohio to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:ohio:scioto:kentucky:greenup:2,capacity,2015-01-01T00:00:00Z,0.675,"Ohio to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:pennsylvania:delaware:delaware:new_castle:1,capacity,2015-01-01T00:00:00Z,0.295,"Pennsylvania to Delaware, 2015 (bcf/d)",DE 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:pennsylvania:delaware:delaware:new_castle:1,capacity,2025-01-01T00:00:00Z,0.295,"Pennsylvania to Delaware, 2025 (bcf/d)",DE 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:pennsylvania:delaware:new_jersey:gloucester:1,capacity,2015-01-01T00:00:00Z,3.85,"Pennsylvania to New Jersey, 2015 (bcf/d)",NJ 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:pennsylvania:delaware:new_jersey:gloucester:1,capacity,2025-01-01T00:00:00Z,3.85,"Pennsylvania to New Jersey, 2025 (bcf/d)",NJ 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:pennsylvania:fayette:maryland:garrett:1,capacity,2015-01-01T00:00:00Z,0.3,"Pennsylvania to Maryland, 2015 (bcf/d)",MD 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:pennsylvania:fayette:maryland:garrett:1,capacity,2025-01-01T00:00:00Z,0.3,"Pennsylvania to Maryland, 2025 (bcf/d)",MD 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:pennsylvania:greene:west_virginia:marshall:1,capacity,2015-01-01T00:00:00Z,1.92,"Pennsylvania to West Virginia, 2015 (bcf/d)",WV 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:pennsylvania:greene:west_virginia:marshall:1,capacity,2025-01-01T00:00:00Z,2.921,"Pennsylvania to West Virginia, 2025 (bcf/d)",WV 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:tennessee:lawrence:alabama:lauderdale:1,capacity,2015-01-01T00:00:00Z,0.975,"Tennessee to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:tennessee:lawrence:alabama:lauderdale:1,capacity,2025-01-01T00:00:00Z,1.82,"Tennessee to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:tennessee:macon:kentucky:monroe:1,capacity,2015-01-01T00:00:00Z,2.2,"Tennessee to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:tennessee:macon:kentucky:monroe:1,capacity,2025-01-01T00:00:00Z,2.2,"Tennessee to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:texas:cass:arkansas:miller:1,capacity,2015-01-01T00:00:00Z,0.379,"Texas to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:texas:cass:arkansas:miller:1,capacity,2025-01-01T00:00:00Z,0.379,"Texas to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:texas:orange:louisiana:calcasieu:1,capacity,2015-01-01T00:00:00Z,0.746,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:texas:orange:louisiana:calcasieu:1,capacity,2025-01-01T00:00:00Z,0.746,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:texas:shelby:louisiana:de_soto:1,capacity,2015-01-01T00:00:00Z,0.199,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:texas:shelby:louisiana:de_soto:1,capacity,2025-01-01T00:00:00Z,0.199,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:west_virginia:marshall:ohio:monroe:1,capacity,2015-01-01T00:00:00Z,1.92,"West Virginia to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:west_virginia:marshall:ohio:monroe:1,capacity,2025-01-01T00:00:00Z,2.92,"West Virginia to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:west_virginia:marshall:pennsylvania:greene:1,capacity,2015-01-01T00:00:00Z,3.225,"West Virginia to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:texas_eastern_trans_corp:west_virginia:marshall:pennsylvania:greene:1,capacity,2025-01-01T00:00:00Z,3.225,"West Virginia to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:arkansas:ashley:louisiana:morehouse:1,capacity,2025-01-01T00:00:00Z,1.042,"Arkansas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:arkansas:phillips:mississippi:de_soto:1,capacity,2015-01-01T00:00:00Z,4.81,"Arkansas to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:arkansas:phillips:mississippi:de_soto:1,capacity,2025-01-01T00:00:00Z,4.81,"Arkansas to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:indiana:dearborn:ohio:hamilton:1,capacity,2015-01-01T00:00:00Z,1.007,"Indiana to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:indiana:dearborn:ohio:hamilton:1,capacity,2025-01-01T00:00:00Z,1.007,"Indiana to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:indiana:jefferson:kentucky:trimble:1,capacity,2025-01-01T00:00:00Z,1.042,"Indiana to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:indiana:knox:illinois:crawford:1,capacity,2015-01-01T00:00:00Z,0.044,"Indiana to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:indiana:knox:illinois:crawford:1,capacity,2025-01-01T00:00:00Z,0.044,"Indiana to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:kentucky:graves:tennessee:weakley:1,capacity,2025-01-01T00:00:00Z,1.042,"Kentucky to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:kentucky:hancock:indiana:perry:1,capacity,2015-01-01T00:00:00Z,1.51,"Kentucky to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:kentucky:hancock:indiana:perry:1,capacity,2025-01-01T00:00:00Z,1.51,"Kentucky to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:kentucky:henderson:indiana:posey:1,capacity,2025-01-01T00:00:00Z,0.274,"Kentucky to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:kentucky:simpson:tennessee:sumner:1,capacity,2015-01-01T00:00:00Z,0.025,"Kentucky to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:kentucky:simpson:tennessee:sumner:1,capacity,2025-01-01T00:00:00Z,0.025,"Kentucky to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:louisiana:morehouse:arkansas:ashley:1,capacity,2015-01-01T00:00:00Z,2.002,"Louisiana to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:louisiana:morehouse:arkansas:ashley:1,capacity,2025-01-01T00:00:00Z,2.002,"Louisiana to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:mississippi:de_soto:tennessee:shelby:1,capacity,2015-01-01T00:00:00Z,1.98,"Mississippi to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:mississippi:de_soto:tennessee:shelby:1,capacity,2025-01-01T00:00:00Z,1.98,"Mississippi to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:mississippi:washington:arkansas:chicot:1,capacity,2025-01-01T00:00:00Z,1.042,"Mississippi to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:ohio:hamilton:indiana:dearborn:1,capacity,2025-01-01T00:00:00Z,1.042,"Ohio to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:tennessee:shelby:mississippi:de_soto:1,capacity,2025-01-01T00:00:00Z,1.042,"Tennessee to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:tennessee:weakley:kentucky:graves:1,capacity,2015-01-01T00:00:00Z,1.675,"Tennessee to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:tennessee:weakley:kentucky:graves:1,capacity,2025-01-01T00:00:00Z,1.675,"Tennessee to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:texas:panola:louisiana:caddo:1,capacity,2015-01-01T00:00:00Z,0.26,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:texas_gas_transmission_co:texas:panola:louisiana:caddo:1,capacity,2025-01-01T00:00:00Z,0.26,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:trailblazer_pipeline_co:colorado:sedgwick:nebraska:perkins:1,capacity,2015-01-01T00:00:00Z,0.816,"Colorado to Nebraska, 2015 (bcf/d)",NE 2015
+eia_state_to_state_capacity,eia_s2s:trailblazer_pipeline_co:colorado:sedgwick:nebraska:perkins:1,capacity,2025-01-01T00:00:00Z,0.816,"Colorado to Nebraska, 2025 (bcf/d)",NE 2025
+eia_state_to_state_capacity,eia_s2s:trailblazer_pipeline_co:colorado:weld:wyoming:laramie:1,capacity,2015-01-01T00:00:00Z,0.816,"Colorado to Wyoming, 2015 (bcf/d)",WY 2015
+eia_state_to_state_capacity,eia_s2s:trailblazer_pipeline_co:colorado:weld:wyoming:laramie:1,capacity,2025-01-01T00:00:00Z,0.816,"Colorado to Wyoming, 2025 (bcf/d)",WY 2025
+eia_state_to_state_capacity,eia_s2s:trailblazer_pipeline_co:nebraska:kimball:colorado:logan:1,capacity,2015-01-01T00:00:00Z,0.816,"Nebraska to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:trailblazer_pipeline_co:nebraska:kimball:colorado:logan:1,capacity,2025-01-01T00:00:00Z,0.816,"Nebraska to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:trailblazer_pipeline_co:wyoming:laramie:nebraska:kimball:1,capacity,2015-01-01T00:00:00Z,0.816,"Wyoming to Nebraska, 2015 (bcf/d)",NE 2015
+eia_state_to_state_capacity,eia_s2s:trailblazer_pipeline_co:wyoming:laramie:nebraska:kimball:1,capacity,2025-01-01T00:00:00Z,0.816,"Wyoming to Nebraska, 2025 (bcf/d)",NE 2025
+eia_state_to_state_capacity,eia_s2s:trans_union_pipeline_co:louisiana:union:arkansas:clairborne:1,capacity,2015-01-01T00:00:00Z,0.427,"Louisiana to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:trans_union_pipeline_co:louisiana:union:arkansas:clairborne:1,capacity,2025-01-01T00:00:00Z,0.427,"Louisiana to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:transcolorado_gas_trans_co:colorado:laplata:new_mexico:san_juan:1,capacity,2015-01-01T00:00:00Z,0.692,"Colorado to New Mexico, 2015 (bcf/d)",NM 2015
+eia_state_to_state_capacity,eia_s2s:transcolorado_gas_trans_co:colorado:laplata:new_mexico:san_juan:1,capacity,2025-01-01T00:00:00Z,0.692,"Colorado to New Mexico, 2025 (bcf/d)",NM 2025
+eia_state_to_state_capacity,eia_s2s:transcolorado_gas_trans_co:new_mexico:san_juan:colorado:la_plata:1,capacity,2015-01-01T00:00:00Z,0.25,"New Mexico to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:transcolorado_gas_trans_co:new_mexico:san_juan:colorado:la_plata:1,capacity,2025-01-01T00:00:00Z,0.25,"New Mexico to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:alabama:randolph:georgia:heard:1,capacity,2015-01-01T00:00:00Z,4.758,"Alabama to Georgia, 2015 (bcf/d)",GA 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:alabama:randolph:georgia:heard:1,capacity,2025-01-01T00:00:00Z,5.118,"Alabama to Georgia, 2025 (bcf/d)",GA 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:georgia:hart:south_carolina:anderson:1,capacity,2015-01-01T00:00:00Z,4.199,"Georgia to South Carolina, 2015 (bcf/d)",SC 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:georgia:hart:south_carolina:anderson:1,capacity,2025-01-01T00:00:00Z,4.495,"Georgia to South Carolina, 2025 (bcf/d)",SC 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:georgia:heard:alabama:randolph:1,capacity,2015-01-01T00:00:00Z,0.525,"Georgia to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:georgia:heard:alabama:randolph:1,capacity,2025-01-01T00:00:00Z,1.996,"Georgia to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:louisiana:calcasieu:texas:orange:1,capacity,2025-01-01T00:00:00Z,0.475,"Louisiana to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:louisiana:st_helena:mississippi:amite:1,capacity,2015-01-01T00:00:00Z,3.756,"Louisiana to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:louisiana:st_helena:mississippi:amite:1,capacity,2025-01-01T00:00:00Z,4.052,"Louisiana to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:maryland:harford:pennsylvania:york:1,capacity,2015-01-01T00:00:00Z,2.1,"Maryland to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:maryland:harford:pennsylvania:york:1,capacity,2025-01-01T00:00:00Z,2.1,"Maryland to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:maryland:montgomery:virginia:fairfax:1,capacity,2015-01-01T00:00:00Z,0.851,"Maryland to Virginia, 2015 (bcf/d)",VA 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:maryland:montgomery:virginia:fairfax:1,capacity,2025-01-01T00:00:00Z,2.251,"Maryland to Virginia, 2025 (bcf/d)",VA 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:mississippi:amite:louisiana:st_helena:1,capacity,2025-01-01T00:00:00Z,1.971,"Mississippi to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:mississippi:clarke:alabama:choctaw:1,capacity,2015-01-01T00:00:00Z,4.047,"Mississippi to Alabama, 2015 (bcf/d)",AL 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:mississippi:clarke:alabama:choctaw:1,capacity,2025-01-01T00:00:00Z,4.343,"Mississippi to Alabama, 2025 (bcf/d)",AL 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:new_jersey:bergen:new_york:new_york:1,capacity,2015-01-01T00:00:00Z,1.581,"New Jersey to New York, 2015 (bcf/d)",NY 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:new_jersey:bergen:new_york:new_york:1,capacity,2025-01-01T00:00:00Z,1.696,"New Jersey to New York, 2025 (bcf/d)",NY 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:new_jersey:burlington:pennsylvania:philadelphia:1,capacity,2015-01-01T00:00:00Z,1.921,"New Jersey to Pennsylvania, 2015 (bcf/d)",PA 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:new_jersey:burlington:pennsylvania:philadelphia:1,capacity,2025-01-01T00:00:00Z,1.921,"New Jersey to Pennsylvania, 2025 (bcf/d)",PA 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:north_carolina:cleveland:south_carolina:cherokee:1,capacity,2015-01-01T00:00:00Z,0.525,"North Carolina to South Carolina, 2015 (bcf/d)",SC 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:north_carolina:cleveland:south_carolina:cherokee:1,capacity,2025-01-01T00:00:00Z,1.996,"North Carolina to South Carolina, 2025 (bcf/d)",SC 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:north_carolina:rockingham:virginia:pittsylvania:1,capacity,2015-01-01T00:00:00Z,3.035,"North Carolina to Virginia, 2015 (bcf/d)",VA 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:north_carolina:rockingham:virginia:pittsylvania:1,capacity,2025-01-01T00:00:00Z,3.754,"North Carolina to Virginia, 2025 (bcf/d)",VA 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:bucks:new_jersey:mercer:1,capacity,2015-01-01T00:00:00Z,1.902,"Pennsylvania to New Jersey, 2015 (bcf/d)",NJ 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:bucks:new_jersey:mercer:1,capacity,2025-01-01T00:00:00Z,2.017,"Pennsylvania to New Jersey, 2025 (bcf/d)",NJ 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:chester:delaware:new_castle:1,capacity,2015-01-01T00:00:00Z,0.18,"Pennsylvania to Delaware, 2015 (bcf/d)",DE 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:chester:delaware:new_castle:1,capacity,2025-01-01T00:00:00Z,0.18,"Pennsylvania to Delaware, 2025 (bcf/d)",DE 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:lancaster:maryland:cecil:1,capacity,2025-01-01T00:00:00Z,0.192,"Pennsylvania to Maryland, 2025 (bcf/d)",MD 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:luzerne:new_jersey:middlesex:1,capacity,2025-01-01T00:00:00Z,0.829,"Pennsylvania to New Jersey, 2025 (bcf/d)",NJ 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:northhampton:new_jersey:warren:1,capacity,2015-01-01T00:00:00Z,2.795,"Pennsylvania to New Jersey, 2015 (bcf/d)",NJ 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:northhampton:new_jersey:warren:1,capacity,2025-01-01T00:00:00Z,2.795,"Pennsylvania to New Jersey, 2025 (bcf/d)",NJ 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:york:maryland:harford:1,capacity,2015-01-01T00:00:00Z,0.851,"Pennsylvania to Maryland, 2015 (bcf/d)",MD 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:pennsylvania:york:maryland:harford:1,capacity,2025-01-01T00:00:00Z,2.551,"Pennsylvania to Maryland, 2025 (bcf/d)",MD 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:south_carolina:anderson:georgia:hart:1,capacity,2015-01-01T00:00:00Z,0.525,"South Carolina to Georgia, 2015 (bcf/d)",GA 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:south_carolina:anderson:georgia:hart:1,capacity,2025-01-01T00:00:00Z,1.996,"South Carolina to Georgia, 2025 (bcf/d)",GA 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:south_carolina:cherokee:north_carolina:cleveland:1,capacity,2015-01-01T00:00:00Z,4.006,"South Carolina to North Carolina, 2015 (bcf/d)",NC 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:south_carolina:cherokee:north_carolina:cleveland:1,capacity,2025-01-01T00:00:00Z,4.302,"South Carolina to North Carolina, 2025 (bcf/d)",NC 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:texas:orange:louisiana:calcasieu:1,capacity,2015-01-01T00:00:00Z,0.81,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:texas:orange:louisiana:calcasieu:1,capacity,2025-01-01T00:00:00Z,1.174,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:virginia:fairfax:maryland:montgomery:1,capacity,2015-01-01T00:00:00Z,2.265,"Virginia to Maryland, 2015 (bcf/d)",MD 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:virginia:fairfax:maryland:montgomery:1,capacity,2025-01-01T00:00:00Z,2.265,"Virginia to Maryland, 2025 (bcf/d)",MD 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:virginia:mecklenburg:north_carolina:warren:1,capacity,2015-01-01T00:00:00Z,0.69,"Virginia to North Carolina, 2015 (bcf/d)",NC 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:virginia:mecklenburg:north_carolina:warren:1,capacity,2025-01-01T00:00:00Z,0.69,"Virginia to North Carolina, 2025 (bcf/d)",NC 2025
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:virginia:pittsylvania:north_carolina:rockingham:1,capacity,2015-01-01T00:00:00Z,0.8,"Virginia to North Carolina, 2015 (bcf/d)",NC 2015
+eia_state_to_state_capacity,eia_s2s:transcontinental_gas_p_l_co:virginia:pittsylvania:north_carolina:rockingham:1,capacity,2025-01-01T00:00:00Z,2.119,"Virginia to North Carolina, 2025 (bcf/d)",NC 2025
+eia_state_to_state_capacity,eia_s2s:transok_inc:oklahoma:roger_mills:texas:wheeler:1,capacity,2015-01-01T00:00:00Z,0.05,"Oklahoma to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:transok_inc:oklahoma:roger_mills:texas:wheeler:1,capacity,2025-01-01T00:00:00Z,0.05,"Oklahoma to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:transok_inc:texas:hemphill:oklahoma:roger_mills:1,capacity,2015-01-01T00:00:00Z,0.03,"Texas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:transok_inc:texas:hemphill:oklahoma:roger_mills:1,capacity,2025-01-01T00:00:00Z,0.03,"Texas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:arizona:mohave:california:san_bernardino:1,capacity,2015-01-01T00:00:00Z,1.285,"Arizona to California, 2015 (bcf/d)",CA 2015
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:arizona:mohave:california:san_bernardino:1,capacity,2025-01-01T00:00:00Z,1.285,"Arizona to California, 2025 (bcf/d)",CA 2025
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:colorado:la_plata:new_mexico:san_juan:1,capacity,2015-01-01T00:00:00Z,0.5,"Colorado to New Mexico, 2015 (bcf/d)",NM 2015
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:colorado:la_plata:new_mexico:san_juan:1,capacity,2025-01-01T00:00:00Z,0.5,"Colorado to New Mexico, 2025 (bcf/d)",NM 2025
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:new_mexico:curry:texas:parmer:1,capacity,2015-01-01T00:00:00Z,0.795,"New Mexico to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:new_mexico:curry:texas:parmer:1,capacity,2025-01-01T00:00:00Z,0.795,"New Mexico to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:new_mexico:mckinlely:arizona:apache:1,capacity,2015-01-01T00:00:00Z,1.226,"New Mexico to Arizona, 2015 (bcf/d)",AZ 2015
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:new_mexico:mckinlely:arizona:apache:1,capacity,2025-01-01T00:00:00Z,1.226,"New Mexico to Arizona, 2025 (bcf/d)",AZ 2025
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:new_mexico:san_juan:colorado:la_plata:1,capacity,2015-01-01T00:00:00Z,0.0,"New Mexico to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:new_mexico:san_juan:colorado:la_plata:1,capacity,2025-01-01T00:00:00Z,0.0,"New Mexico to Colorado, 2025 (bcf/d)",CO 2025
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:oklahoma:harper:kansas:clark:1,capacity,2015-01-01T00:00:00Z,0.005,"Oklahoma to Kansas, 2015 (bcf/d)",KS 2015
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:oklahoma:harper:kansas:clark:1,capacity,2025-01-01T00:00:00Z,0.005,"Oklahoma to Kansas, 2025 (bcf/d)",KS 2025
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:oklahoma:texas:texas:sherman:1,capacity,2015-01-01T00:00:00Z,0.115,"Oklahoma to Texas, 2015 (bcf/d)",TX 2015
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:oklahoma:texas:texas:sherman:1,capacity,2025-01-01T00:00:00Z,0.115,"Oklahoma to Texas, 2025 (bcf/d)",TX 2025
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:texas:loving:new_mexico:lea:1,capacity,2015-01-01T00:00:00Z,0.95,"Texas to New Mexico, 2015 (bcf/d)",NM 2015
+eia_state_to_state_capacity,eia_s2s:transwestern_pipeline_co:texas:loving:new_mexico:lea:1,capacity,2025-01-01T00:00:00Z,0.95,"Texas to New Mexico, 2025 (bcf/d)",NM 2025
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:arkansas:chicot:mississippi:washington:1,capacity,2015-01-01T00:00:00Z,1.598,"Arkansas to Mississippi, 2015 (bcf/d)",MS 2015
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:arkansas:chicot:mississippi:washington:1,capacity,2025-01-01T00:00:00Z,1.598,"Arkansas to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:illinois:vermillion:indiana:benton:1,capacity,2015-01-01T00:00:00Z,0.745,"Illinois to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:illinois:vermillion:indiana:benton:1,capacity,2025-01-01T00:00:00Z,0.745,"Illinois to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:illinois:vermillion:kentucky:mccracken:1,capacity,2025-01-01T00:00:00Z,0.75,"Illinois to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:indiana:elkhart:michigan:st_joseph:1,capacity,2015-01-01T00:00:00Z,0.739,"Indiana to Michigan, 2015 (bcf/d)",MI 2015
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:indiana:elkhart:michigan:st_joseph:1,capacity,2025-01-01T00:00:00Z,0.739,"Indiana to Michigan, 2025 (bcf/d)",MI 2025
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:kentucky:fulton:tennessee:obion:1,capacity,2025-01-01T00:00:00Z,0.75,"Kentucky to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:kentucky:mccracken:illinois:massac:1,capacity,2015-01-01T00:00:00Z,1.544,"Kentucky to Illinois, 2015 (bcf/d)",IL 2015
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:kentucky:mccracken:illinois:massac:1,capacity,2025-01-01T00:00:00Z,1.544,"Kentucky to Illinois, 2025 (bcf/d)",IL 2025
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:louisiana:west_carroll:arkansas:chicot:1,capacity,2015-01-01T00:00:00Z,1.598,"Louisiana to Arkansas, 2015 (bcf/d)",AR 2015
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:louisiana:west_carroll:arkansas:chicot:1,capacity,2025-01-01T00:00:00Z,1.598,"Louisiana to Arkansas, 2025 (bcf/d)",AR 2025
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:mississippi:marshall:tennessee:shelby:1,capacity,2015-01-01T00:00:00Z,1.58,"Mississippi to Tennessee, 2015 (bcf/d)",TN 2015
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:mississippi:marshall:tennessee:shelby:1,capacity,2025-01-01T00:00:00Z,1.58,"Mississippi to Tennessee, 2025 (bcf/d)",TN 2025
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:tennessee:obion:kentucky:fulton:1,capacity,2015-01-01T00:00:00Z,1.57,"Tennessee to Kentucky, 2015 (bcf/d)",KY 2015
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:tennessee:obion:kentucky:fulton:1,capacity,2025-01-01T00:00:00Z,1.57,"Tennessee to Kentucky, 2025 (bcf/d)",KY 2025
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:tennessee:shelby:mississippi:marshall:1,capacity,2025-01-01T00:00:00Z,0.75,"Tennessee to Mississippi, 2025 (bcf/d)",MS 2025
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:texas:newton:louisiana:beauregard:1,capacity,2015-01-01T00:00:00Z,0.96,"Texas to Louisiana, 2015 (bcf/d)",LA 2015
+eia_state_to_state_capacity,eia_s2s:trunkline_gas_co:texas:newton:louisiana:beauregard:1,capacity,2025-01-01T00:00:00Z,0.96,"Texas to Louisiana, 2025 (bcf/d)",LA 2025
+eia_state_to_state_capacity,eia_s2s:tuscarora_pipeline_co:california:sierra:nevada:washoe:1,capacity,2015-01-01T00:00:00Z,0.162,"California to Nevada, 2015 (bcf/d)",NV 2015
+eia_state_to_state_capacity,eia_s2s:tuscarora_pipeline_co:california:sierra:nevada:washoe:1,capacity,2025-01-01T00:00:00Z,0.177,"California to Nevada, 2025 (bcf/d)",NV 2025
+eia_state_to_state_capacity,eia_s2s:tuscarora_pipeline_co:oregon:klamath:california:modoc:1,capacity,2015-01-01T00:00:00Z,0.184,"Oregon to California, 2015 (bcf/d)",CA 2015
+eia_state_to_state_capacity,eia_s2s:tuscarora_pipeline_co:oregon:klamath:california:modoc:1,capacity,2025-01-01T00:00:00Z,0.199,"Oregon to California, 2025 (bcf/d)",CA 2025
+eia_state_to_state_capacity,eia_s2s:union_light_heat_power:kentucky:kenton:ohio:hamilton:1,capacity,2015-01-01T00:00:00Z,0.045,"Kentucky to Ohio, 2015 (bcf/d)",OH 2015
+eia_state_to_state_capacity,eia_s2s:union_light_heat_power:kentucky:kenton:ohio:hamilton:1,capacity,2025-01-01T00:00:00Z,0.045,"Kentucky to Ohio, 2025 (bcf/d)",OH 2025
+eia_state_to_state_capacity,eia_s2s:vector_pipeline_co:illinois:will:indiana:lake:1,capacity,2015-01-01T00:00:00Z,1.35,"Illinois to Indiana, 2015 (bcf/d)",IN 2015
+eia_state_to_state_capacity,eia_s2s:vector_pipeline_co:illinois:will:indiana:lake:1,capacity,2025-01-01T00:00:00Z,1.35,"Illinois to Indiana, 2025 (bcf/d)",IN 2025
+eia_state_to_state_capacity,eia_s2s:vector_pipeline_co:indiana:st_joseph:michigan:berrien:1,capacity,2015-01-01T00:00:00Z,1.35,"Indiana to Michigan, 2015 (bcf/d)",MI 2015
+eia_state_to_state_capacity,eia_s2s:vector_pipeline_co:indiana:st_joseph:michigan:berrien:1,capacity,2025-01-01T00:00:00Z,1.35,"Indiana to Michigan, 2025 (bcf/d)",MI 2025
+eia_state_to_state_capacity,eia_s2s:viking_gas_transmission_co:minnesota:chisago:wisconsin:polk:1,capacity,2015-01-01T00:00:00Z,0.437,"Minnesota to Wisconsin, 2015 (bcf/d)",WI 2015
+eia_state_to_state_capacity,eia_s2s:viking_gas_transmission_co:minnesota:chisago:wisconsin:polk:1,capacity,2025-01-01T00:00:00Z,0.437,"Minnesota to Wisconsin, 2025 (bcf/d)",WI 2025
+eia_state_to_state_capacity,eia_s2s:viking_gas_transmission_co:minnesota:polk:north_dakota:grand_forks:1,capacity,2015-01-01T00:00:00Z,0.101,"Minnesota to North Dakota, 2015 (bcf/d)",ND 2015
+eia_state_to_state_capacity,eia_s2s:viking_gas_transmission_co:minnesota:polk:north_dakota:grand_forks:1,capacity,2025-01-01T00:00:00Z,0.101,"Minnesota to North Dakota, 2025 (bcf/d)",ND 2025
+eia_state_to_state_capacity,eia_s2s:washington_gas_light_co:maryland:montgomery:district_of_columbia:district_columbia:1,capacity,2015-01-01T00:00:00Z,0.08,"Maryland to District of Columbia, 2015 (bcf/d)",DC 2015
+eia_state_to_state_capacity,eia_s2s:washington_gas_light_co:maryland:montgomery:district_of_columbia:district_columbia:1,capacity,2025-01-01T00:00:00Z,0.08,"Maryland to District of Columbia, 2025 (bcf/d)",DC 2025
+eia_state_to_state_capacity,eia_s2s:washington_gas_light_co:virginia:arlington:district_of_columbia:district_columbia:1,capacity,2015-01-01T00:00:00Z,0.18,"Virginia to District of Columbia, 2015 (bcf/d)",DC 2015
+eia_state_to_state_capacity,eia_s2s:washington_gas_light_co:virginia:arlington:district_of_columbia:district_columbia:1,capacity,2025-01-01T00:00:00Z,0.18,"Virginia to District of Columbia, 2025 (bcf/d)",DC 2025
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:minnesota:clay:north_dakota:cass:1,capacity,2025-01-01T00:00:00Z,0.033,"Minnesota to North Dakota, 2025 (bcf/d)",ND 2025
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:montana:carbon:wyoming:park:1,capacity,2015-01-01T00:00:00Z,0.275,"Montana to Wyoming, 2015 (bcf/d)",WY 2015
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:montana:carbon:wyoming:park:1,capacity,2025-01-01T00:00:00Z,0.275,"Montana to Wyoming, 2025 (bcf/d)",WY 2025
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:montana:fallon:wyoming:sheridan:1,capacity,2025-01-01T00:00:00Z,0.094,"Montana to Wyoming, 2025 (bcf/d)",WY 2025
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:montana:wibaux:north_dakota:golden_valley:1,capacity,2015-01-01T00:00:00Z,0.542,"Montana to North Dakota, 2015 (bcf/d)",ND 2015
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:montana:wibaux:north_dakota:golden_valley:1,capacity,2025-01-01T00:00:00Z,0.542,"Montana to North Dakota, 2025 (bcf/d)",ND 2025
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:north_dakota:bowman:montana:fallon:1,capacity,2015-01-01T00:00:00Z,0.268,"North Dakota to Montana, 2015 (bcf/d)",MT 2015
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:north_dakota:bowman:montana:fallon:1,capacity,2025-01-01T00:00:00Z,0.268,"North Dakota to Montana, 2025 (bcf/d)",MT 2025
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:north_dakota:bowman:south_dakota:harding:1,capacity,2015-01-01T00:00:00Z,0.054,"North Dakota to South Dakota, 2015 (bcf/d)",SD 2015
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:north_dakota:bowman:south_dakota:harding:1,capacity,2025-01-01T00:00:00Z,0.054,"North Dakota to South Dakota, 2025 (bcf/d)",SD 2025
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:north_dakota:dunn:montana:fallon:1,capacity,2025-01-01T00:00:00Z,0.094,"North Dakota to Montana, 2025 (bcf/d)",MT 2025
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:south_dakota:butte:wyoming:crook:1,capacity,2015-01-01T00:00:00Z,0.085,"South Dakota to Wyoming, 2015 (bcf/d)",WY 2015
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:south_dakota:butte:wyoming:crook:1,capacity,2025-01-01T00:00:00Z,0.085,"South Dakota to Wyoming, 2025 (bcf/d)",WY 2025
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:south_dakota:harding:north_dakota:bowman:1,capacity,2015-01-01T00:00:00Z,0.053,"South Dakota to North Dakota, 2015 (bcf/d)",ND 2015
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:south_dakota:harding:north_dakota:bowman:1,capacity,2025-01-01T00:00:00Z,0.053,"South Dakota to North Dakota, 2025 (bcf/d)",ND 2025
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:wyoming:crook:south_dakota:butte:1,capacity,2015-01-01T00:00:00Z,0.027,"Wyoming to South Dakota, 2015 (bcf/d)",SD 2015
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:wyoming:crook:south_dakota:butte:1,capacity,2025-01-01T00:00:00Z,0.027,"Wyoming to South Dakota, 2025 (bcf/d)",SD 2025
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:wyoming:park:montana:carbon:1,capacity,2015-01-01T00:00:00Z,0.421,"Wyoming to Montana, 2015 (bcf/d)",MT 2015
+eia_state_to_state_capacity,eia_s2s:wbi_energy_transmission:wyoming:park:montana:carbon:1,capacity,2025-01-01T00:00:00Z,0.421,"Wyoming to Montana, 2025 (bcf/d)",MT 2025
+eia_state_to_state_capacity,eia_s2s:western_gas_interstate_co:texas:sherman:oklahoma:texas:1,capacity,2015-01-01T00:00:00Z,0.091,"Texas to Oklahoma, 2015 (bcf/d)",OK 2015
+eia_state_to_state_capacity,eia_s2s:western_gas_interstate_co:texas:sherman:oklahoma:texas:1,capacity,2025-01-01T00:00:00Z,0.091,"Texas to Oklahoma, 2025 (bcf/d)",OK 2025
+eia_state_to_state_capacity,eia_s2s:westgas_interstate_gas:colorado:larimer:wyoming:laramie:1,capacity,2015-01-01T00:00:00Z,0.013,"Colorado to Wyoming, 2015 (bcf/d)",WY 2015
+eia_state_to_state_capacity,eia_s2s:westgas_interstate_gas:colorado:larimer:wyoming:laramie:1,capacity,2025-01-01T00:00:00Z,0.013,"Colorado to Wyoming, 2025 (bcf/d)",WY 2025
+eia_state_to_state_capacity,eia_s2s:wyoming_interstate_co:colorado:moffet:wyoming:sweetwater:1,capacity,2015-01-01T00:00:00Z,0.341,"Colorado to Wyoming, 2015 (bcf/d)",WY 2015
+eia_state_to_state_capacity,eia_s2s:wyoming_interstate_co:colorado:moffet:wyoming:sweetwater:1,capacity,2025-01-01T00:00:00Z,0.341,"Colorado to Wyoming, 2025 (bcf/d)",WY 2025
+eia_state_to_state_capacity,eia_s2s:wyoming_interstate_co:utah:daggett:wyoming:sweetwater:1,capacity,2015-01-01T00:00:00Z,0.586,"Utah to Wyoming, 2015 (bcf/d)",WY 2015
+eia_state_to_state_capacity,eia_s2s:wyoming_interstate_co:utah:daggett:wyoming:sweetwater:1,capacity,2025-01-01T00:00:00Z,0.586,"Utah to Wyoming, 2025 (bcf/d)",WY 2025
+eia_state_to_state_capacity,eia_s2s:wyoming_interstate_co:wyoming:laramine:colorado:weld:1,capacity,2015-01-01T00:00:00Z,2.255,"Wyoming to Colorado, 2015 (bcf/d)",CO 2015
+eia_state_to_state_capacity,eia_s2s:wyoming_interstate_co:wyoming:laramine:colorado:weld:1,capacity,2025-01-01T00:00:00Z,2.477,"Wyoming to Colorado, 2025 (bcf/d)",CO 2025

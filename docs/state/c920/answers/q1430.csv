@@ -1,0 +1,429 @@
+# Chain 920, q1430: In how many coal-producing states was coal's average sales price higher in 2024 than in 2014?
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:53Z
+# Careful: EIA's average sales price of coal at the mine, by producing state, open market and captive sales together (TOT), dollars a short ton, nominal; states with a price in both 2014 and 2024 (EIA withholds some). A state's price moves with the kinds of coal it mines and how it sells them, not only with the market.
+# eia_coal_prices_annual: Retrieved: 20261021T202108Z (UTC) by warehouse/connectors/eia_coal_prices.py; 0 requests of 6
+# eia_coal_prices_annual: Source: eia:coal/market-sales-price U.S. Energy Information Administration, Annual Coal Report, average sales price (API v2, route coal/market-sales-price), https://www.eia.gov/coal/annual/
+# eia_coal_prices_annual: File holds 2781 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_coal_prices_annual,eia_coal_price:AK:TOT,price,2012-01-01T00:00:00Z,48.57,"Alaska: coal's average sales price, 2012 (USD a short ton)",AK 2012
+eia_coal_prices_annual,eia_coal_price:AK:TOT,price,2013-01-01T00:00:00Z,45.75,"Alaska: coal's average sales price, 2013 (USD a short ton)",AK 2013
+eia_coal_prices_annual,eia_coal_price:AK:TOT,price,2014-01-01T00:00:00Z,46.37,"Alaska: coal's average sales price, 2014 (USD a short ton)",AK 2014
+eia_coal_prices_annual,eia_coal_price:AK:TOT,price,2015-01-01T00:00:00Z,53.21,"Alaska: coal's average sales price, 2015 (USD a short ton)",AK 2015
+eia_coal_prices_annual,eia_coal_price:AK:TOT,price,2016-01-01T00:00:00Z,55.13,"Alaska: coal's average sales price, 2016 (USD a short ton)",AK 2016
+eia_coal_prices_annual,eia_coal_price:AK:TOT,price,2017-01-01T00:00:00Z,58.84,"Alaska: coal's average sales price, 2017 (USD a short ton)",AK 2017
+eia_coal_prices_annual,eia_coal_price:AK:TOT,price,2018-01-01T00:00:00Z,58.56,"Alaska: coal's average sales price, 2018 (USD a short ton)",AK 2018
+eia_coal_prices_annual,eia_coal_price:AK:TOT,price,2019-01-01T00:00:00Z,58.57,"Alaska: coal's average sales price, 2019 (USD a short ton)",AK 2019
+eia_coal_prices_annual,eia_coal_price:AK:TOT,price,2020-01-01T00:00:00Z,58.32,"Alaska: coal's average sales price, 2020 (USD a short ton)",AK 2020
+eia_coal_prices_annual,eia_coal_price:AK:TOT,price,2021-01-01T00:00:00Z,60.32,"Alaska: coal's average sales price, 2021 (USD a short ton)",AK 2021
+eia_coal_prices_annual,eia_coal_price:AK:TOT,price,2022-01-01T00:00:00Z,67.08,"Alaska: coal's average sales price, 2022 (USD a short ton)",AK 2022
+eia_coal_prices_annual,eia_coal_price:AK:TOT,price,2023-01-01T00:00:00Z,68.74,"Alaska: coal's average sales price, 2023 (USD a short ton)",AK 2023
+eia_coal_prices_annual,eia_coal_price:AK:TOT,price,2024-01-01T00:00:00Z,69.49,"Alaska: coal's average sales price, 2024 (USD a short ton)",AK 2024
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2003-01-01T00:00:00Z,33.75,"Alabama: coal's average sales price, 2003 (USD a short ton)",AL 2003
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2004-01-01T00:00:00Z,41.73,"Alabama: coal's average sales price, 2004 (USD a short ton)",AL 2004
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2005-01-01T00:00:00Z,53.63,"Alabama: coal's average sales price, 2005 (USD a short ton)",AL 2005
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2006-01-01T00:00:00Z,48.39,"Alabama: coal's average sales price, 2006 (USD a short ton)",AL 2006
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2007-01-01T00:00:00Z,55.56,"Alabama: coal's average sales price, 2007 (USD a short ton)",AL 2007
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2008-01-01T00:00:00Z,71.31,"Alabama: coal's average sales price, 2008 (USD a short ton)",AL 2008
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2011-01-01T00:00:00Z,77.51,"Alabama: coal's average sales price, 2011 (USD a short ton)",AL 2011
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2012-01-01T00:00:00Z,85.06,"Alabama: coal's average sales price, 2012 (USD a short ton)",AL 2012
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2013-01-01T00:00:00Z,88.2,"Alabama: coal's average sales price, 2013 (USD a short ton)",AL 2013
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2014-01-01T00:00:00Z,87.17,"Alabama: coal's average sales price, 2014 (USD a short ton)",AL 2014
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2015-01-01T00:00:00Z,84.05,"Alabama: coal's average sales price, 2015 (USD a short ton)",AL 2015
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2016-01-01T00:00:00Z,91.86,"Alabama: coal's average sales price, 2016 (USD a short ton)",AL 2016
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2017-01-01T00:00:00Z,146.2,"Alabama: coal's average sales price, 2017 (USD a short ton)",AL 2017
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2018-01-01T00:00:00Z,154.35,"Alabama: coal's average sales price, 2018 (USD a short ton)",AL 2018
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2019-01-01T00:00:00Z,137.26,"Alabama: coal's average sales price, 2019 (USD a short ton)",AL 2019
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2020-01-01T00:00:00Z,98.01,"Alabama: coal's average sales price, 2020 (USD a short ton)",AL 2020
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2021-01-01T00:00:00Z,150.54,"Alabama: coal's average sales price, 2021 (USD a short ton)",AL 2021
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2022-01-01T00:00:00Z,269.0,"Alabama: coal's average sales price, 2022 (USD a short ton)",AL 2022
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2023-01-01T00:00:00Z,201.95,"Alabama: coal's average sales price, 2023 (USD a short ton)",AL 2023
+eia_coal_prices_annual,eia_coal_price:AL:TOT,price,2024-01-01T00:00:00Z,180.91,"Alabama: coal's average sales price, 2024 (USD a short ton)",AL 2024
+eia_coal_prices_annual,eia_coal_price:AR:TOT,price,2012-01-01T00:00:00Z,53.11,"Arkansas: coal's average sales price, 2012 (USD a short ton)",AR 2012
+eia_coal_prices_annual,eia_coal_price:AR:TOT,price,2013-01-01T00:00:00Z,109.72,"Arkansas: coal's average sales price, 2013 (USD a short ton)",AR 2013
+eia_coal_prices_annual,eia_coal_price:AR:TOT,price,2014-01-01T00:00:00Z,42.27,"Arkansas: coal's average sales price, 2014 (USD a short ton)",AR 2014
+eia_coal_prices_annual,eia_coal_price:AR:TOT,price,2015-01-01T00:00:00Z,36.39,"Arkansas: coal's average sales price, 2015 (USD a short ton)",AR 2015
+eia_coal_prices_annual,eia_coal_price:AR:TOT,price,2016-01-01T00:00:00Z,36.39,"Arkansas: coal's average sales price, 2016 (USD a short ton)",AR 2016
+eia_coal_prices_annual,eia_coal_price:AZ:TOT,price,2012-01-01T00:00:00Z,43.19,"Arizona: coal's average sales price, 2012 (USD a short ton)",AZ 2012
+eia_coal_prices_annual,eia_coal_price:AZ:TOT,price,2013-01-01T00:00:00Z,44.03,"Arizona: coal's average sales price, 2013 (USD a short ton)",AZ 2013
+eia_coal_prices_annual,eia_coal_price:AZ:TOT,price,2014-01-01T00:00:00Z,42.9,"Arizona: coal's average sales price, 2014 (USD a short ton)",AZ 2014
+eia_coal_prices_annual,eia_coal_price:AZ:TOT,price,2015-01-01T00:00:00Z,43.06,"Arizona: coal's average sales price, 2015 (USD a short ton)",AZ 2015
+eia_coal_prices_annual,eia_coal_price:AZ:TOT,price,2016-01-01T00:00:00Z,43.13,"Arizona: coal's average sales price, 2016 (USD a short ton)",AZ 2016
+eia_coal_prices_annual,eia_coal_price:AZ:TOT,price,2017-01-01T00:00:00Z,43.39,"Arizona: coal's average sales price, 2017 (USD a short ton)",AZ 2017
+eia_coal_prices_annual,eia_coal_price:AZ:TOT,price,2018-01-01T00:00:00Z,45.37,"Arizona: coal's average sales price, 2018 (USD a short ton)",AZ 2018
+eia_coal_prices_annual,eia_coal_price:AZ:TOT,price,2019-01-01T00:00:00Z,96.38,"Arizona: coal's average sales price, 2019 (USD a short ton)",AZ 2019
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2008-01-01T00:00:00Z,32.67,"Colorado: coal's average sales price, 2008 (USD a short ton)",CO 2008
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2009-01-01T00:00:00Z,36.71,"Colorado: coal's average sales price, 2009 (USD a short ton)",CO 2009
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2010-01-01T00:00:00Z,40.0,"Colorado: coal's average sales price, 2010 (USD a short ton)",CO 2010
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2011-01-01T00:00:00Z,40.03,"Colorado: coal's average sales price, 2011 (USD a short ton)",CO 2011
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2012-01-01T00:00:00Z,39.35,"Colorado: coal's average sales price, 2012 (USD a short ton)",CO 2012
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2013-01-01T00:00:00Z,37.58,"Colorado: coal's average sales price, 2013 (USD a short ton)",CO 2013
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2014-01-01T00:00:00Z,38.64,"Colorado: coal's average sales price, 2014 (USD a short ton)",CO 2014
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2015-01-01T00:00:00Z,36.12,"Colorado: coal's average sales price, 2015 (USD a short ton)",CO 2015
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2016-01-01T00:00:00Z,42.54,"Colorado: coal's average sales price, 2016 (USD a short ton)",CO 2016
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2017-01-01T00:00:00Z,42.52,"Colorado: coal's average sales price, 2017 (USD a short ton)",CO 2017
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2018-01-01T00:00:00Z,43.3,"Colorado: coal's average sales price, 2018 (USD a short ton)",CO 2018
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2019-01-01T00:00:00Z,44.21,"Colorado: coal's average sales price, 2019 (USD a short ton)",CO 2019
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2020-01-01T00:00:00Z,41.45,"Colorado: coal's average sales price, 2020 (USD a short ton)",CO 2020
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2021-01-01T00:00:00Z,46.02,"Colorado: coal's average sales price, 2021 (USD a short ton)",CO 2021
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2022-01-01T00:00:00Z,65.0,"Colorado: coal's average sales price, 2022 (USD a short ton)",CO 2022
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2023-01-01T00:00:00Z,59.12,"Colorado: coal's average sales price, 2023 (USD a short ton)",CO 2023
+eia_coal_prices_annual,eia_coal_price:CO:TOT,price,2024-01-01T00:00:00Z,64.37,"Colorado: coal's average sales price, 2024 (USD a short ton)",CO 2024
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2001-01-01T00:00:00Z,23.52,"Illinois: coal's average sales price, 2001 (USD a short ton)",IL 2001
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2004-01-01T00:00:00Z,25.72,"Illinois: coal's average sales price, 2004 (USD a short ton)",IL 2004
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2005-01-01T00:00:00Z,28.97,"Illinois: coal's average sales price, 2005 (USD a short ton)",IL 2005
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2006-01-01T00:00:00Z,31.64,"Illinois: coal's average sales price, 2006 (USD a short ton)",IL 2006
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2008-01-01T00:00:00Z,40.3,"Illinois: coal's average sales price, 2008 (USD a short ton)",IL 2008
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2012-01-01T00:00:00Z,49.88,"Illinois: coal's average sales price, 2012 (USD a short ton)",IL 2012
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2013-01-01T00:00:00Z,47.82,"Illinois: coal's average sales price, 2013 (USD a short ton)",IL 2013
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2014-01-01T00:00:00Z,47.11,"Illinois: coal's average sales price, 2014 (USD a short ton)",IL 2014
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2015-01-01T00:00:00Z,40.77,"Illinois: coal's average sales price, 2015 (USD a short ton)",IL 2015
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2016-01-01T00:00:00Z,39.2,"Illinois: coal's average sales price, 2016 (USD a short ton)",IL 2016
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2017-01-01T00:00:00Z,37.93,"Illinois: coal's average sales price, 2017 (USD a short ton)",IL 2017
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2018-01-01T00:00:00Z,39.29,"Illinois: coal's average sales price, 2018 (USD a short ton)",IL 2018
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2019-01-01T00:00:00Z,36.84,"Illinois: coal's average sales price, 2019 (USD a short ton)",IL 2019
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2020-01-01T00:00:00Z,23.86,"Illinois: coal's average sales price, 2020 (USD a short ton)",IL 2020
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2021-01-01T00:00:00Z,31.15,"Illinois: coal's average sales price, 2021 (USD a short ton)",IL 2021
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2022-01-01T00:00:00Z,35.96,"Illinois: coal's average sales price, 2022 (USD a short ton)",IL 2022
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2023-01-01T00:00:00Z,48.06,"Illinois: coal's average sales price, 2023 (USD a short ton)",IL 2023
+eia_coal_prices_annual,eia_coal_price:IL:TOT,price,2024-01-01T00:00:00Z,41.08,"Illinois: coal's average sales price, 2024 (USD a short ton)",IL 2024
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2003-01-01T00:00:00Z,22.35,"Indiana: coal's average sales price, 2003 (USD a short ton)",IN 2003
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2004-01-01T00:00:00Z,23.24,"Indiana: coal's average sales price, 2004 (USD a short ton)",IN 2004
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2005-01-01T00:00:00Z,25.56,"Indiana: coal's average sales price, 2005 (USD a short ton)",IN 2005
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2006-01-01T00:00:00Z,29.12,"Indiana: coal's average sales price, 2006 (USD a short ton)",IN 2006
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2007-01-01T00:00:00Z,29.81,"Indiana: coal's average sales price, 2007 (USD a short ton)",IN 2007
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2008-01-01T00:00:00Z,34.95,"Indiana: coal's average sales price, 2008 (USD a short ton)",IN 2008
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2009-01-01T00:00:00Z,38.7,"Indiana: coal's average sales price, 2009 (USD a short ton)",IN 2009
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2010-01-01T00:00:00Z,43.03,"Indiana: coal's average sales price, 2010 (USD a short ton)",IN 2010
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2011-01-01T00:00:00Z,47.92,"Indiana: coal's average sales price, 2011 (USD a short ton)",IN 2011
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2012-01-01T00:00:00Z,51.93,"Indiana: coal's average sales price, 2012 (USD a short ton)",IN 2012
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2013-01-01T00:00:00Z,50.44,"Indiana: coal's average sales price, 2013 (USD a short ton)",IN 2013
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2014-01-01T00:00:00Z,48.41,"Indiana: coal's average sales price, 2014 (USD a short ton)",IN 2014
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2015-01-01T00:00:00Z,46.12,"Indiana: coal's average sales price, 2015 (USD a short ton)",IN 2015
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2016-01-01T00:00:00Z,44.55,"Indiana: coal's average sales price, 2016 (USD a short ton)",IN 2016
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2017-01-01T00:00:00Z,42.23,"Indiana: coal's average sales price, 2017 (USD a short ton)",IN 2017
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2018-01-01T00:00:00Z,40.85,"Indiana: coal's average sales price, 2018 (USD a short ton)",IN 2018
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2019-01-01T00:00:00Z,40.8,"Indiana: coal's average sales price, 2019 (USD a short ton)",IN 2019
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2020-01-01T00:00:00Z,40.49,"Indiana: coal's average sales price, 2020 (USD a short ton)",IN 2020
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2021-01-01T00:00:00Z,43.52,"Indiana: coal's average sales price, 2021 (USD a short ton)",IN 2021
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2022-01-01T00:00:00Z,56.67,"Indiana: coal's average sales price, 2022 (USD a short ton)",IN 2022
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2023-01-01T00:00:00Z,59.51,"Indiana: coal's average sales price, 2023 (USD a short ton)",IN 2023
+eia_coal_prices_annual,eia_coal_price:IN:TOT,price,2024-01-01T00:00:00Z,60.96,"Indiana: coal's average sales price, 2024 (USD a short ton)",IN 2024
+eia_coal_prices_annual,eia_coal_price:KS:TOT,price,2014-01-01T00:00:00Z,52.0,"Kansas: coal's average sales price, 2014 (USD a short ton)",KS 2014
+eia_coal_prices_annual,eia_coal_price:KS:TOT,price,2015-01-01T00:00:00Z,52.0,"Kansas: coal's average sales price, 2015 (USD a short ton)",KS 2015
+eia_coal_prices_annual,eia_coal_price:KS:TOT,price,2016-01-01T00:00:00Z,52.0,"Kansas: coal's average sales price, 2016 (USD a short ton)",KS 2016
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2001-01-01T00:00:00Z,26.78,"Kentucky: coal's average sales price, 2001 (USD a short ton)",KY 2001
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2002-01-01T00:00:00Z,27.71,"Kentucky: coal's average sales price, 2002 (USD a short ton)",KY 2002
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2003-01-01T00:00:00Z,28.12,"Kentucky: coal's average sales price, 2003 (USD a short ton)",KY 2003
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2004-01-01T00:00:00Z,32.59,"Kentucky: coal's average sales price, 2004 (USD a short ton)",KY 2004
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2005-01-01T00:00:00Z,39.6,"Kentucky: coal's average sales price, 2005 (USD a short ton)",KY 2005
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2006-01-01T00:00:00Z,42.78,"Kentucky: coal's average sales price, 2006 (USD a short ton)",KY 2006
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2007-01-01T00:00:00Z,43.6,"Kentucky: coal's average sales price, 2007 (USD a short ton)",KY 2007
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2008-01-01T00:00:00Z,51.32,"Kentucky: coal's average sales price, 2008 (USD a short ton)",KY 2008
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2009-01-01T00:00:00Z,58.54,"Kentucky: coal's average sales price, 2009 (USD a short ton)",KY 2009
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2010-01-01T00:00:00Z,60.84,"Kentucky: coal's average sales price, 2010 (USD a short ton)",KY 2010
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2011-01-01T00:00:00Z,63.1,"Kentucky: coal's average sales price, 2011 (USD a short ton)",KY 2011
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2012-01-01T00:00:00Z,62.78,"Kentucky: coal's average sales price, 2012 (USD a short ton)",KY 2012
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2013-01-01T00:00:00Z,59.58,"Kentucky: coal's average sales price, 2013 (USD a short ton)",KY 2013
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2014-01-01T00:00:00Z,57.62,"Kentucky: coal's average sales price, 2014 (USD a short ton)",KY 2014
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2015-01-01T00:00:00Z,55.01,"Kentucky: coal's average sales price, 2015 (USD a short ton)",KY 2015
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2016-01-01T00:00:00Z,50.79,"Kentucky: coal's average sales price, 2016 (USD a short ton)",KY 2016
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2017-01-01T00:00:00Z,51.77,"Kentucky: coal's average sales price, 2017 (USD a short ton)",KY 2017
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2018-01-01T00:00:00Z,55.95,"Kentucky: coal's average sales price, 2018 (USD a short ton)",KY 2018
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2019-01-01T00:00:00Z,51.89,"Kentucky: coal's average sales price, 2019 (USD a short ton)",KY 2019
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2020-01-01T00:00:00Z,49.04,"Kentucky: coal's average sales price, 2020 (USD a short ton)",KY 2020
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2021-01-01T00:00:00Z,55.28,"Kentucky: coal's average sales price, 2021 (USD a short ton)",KY 2021
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2022-01-01T00:00:00Z,78.22,"Kentucky: coal's average sales price, 2022 (USD a short ton)",KY 2022
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2023-01-01T00:00:00Z,76.87,"Kentucky: coal's average sales price, 2023 (USD a short ton)",KY 2023
+eia_coal_prices_annual,eia_coal_price:KY:TOT,price,2024-01-01T00:00:00Z,74.0,"Kentucky: coal's average sales price, 2024 (USD a short ton)",KY 2024
+eia_coal_prices_annual,eia_coal_price:LA:TOT,price,2012-01-01T00:00:00Z,36.1,"Louisiana: coal's average sales price, 2012 (USD a short ton)",LA 2012
+eia_coal_prices_annual,eia_coal_price:LA:TOT,price,2013-01-01T00:00:00Z,43.79,"Louisiana: coal's average sales price, 2013 (USD a short ton)",LA 2013
+eia_coal_prices_annual,eia_coal_price:LA:TOT,price,2014-01-01T00:00:00Z,49.61,"Louisiana: coal's average sales price, 2014 (USD a short ton)",LA 2014
+eia_coal_prices_annual,eia_coal_price:LA:TOT,price,2015-01-01T00:00:00Z,52.39,"Louisiana: coal's average sales price, 2015 (USD a short ton)",LA 2015
+eia_coal_prices_annual,eia_coal_price:LA:TOT,price,2016-01-01T00:00:00Z,47.13,"Louisiana: coal's average sales price, 2016 (USD a short ton)",LA 2016
+eia_coal_prices_annual,eia_coal_price:LA:TOT,price,2017-01-01T00:00:00Z,62.86,"Louisiana: coal's average sales price, 2017 (USD a short ton)",LA 2017
+eia_coal_prices_annual,eia_coal_price:LA:TOT,price,2018-01-01T00:00:00Z,93.15,"Louisiana: coal's average sales price, 2018 (USD a short ton)",LA 2018
+eia_coal_prices_annual,eia_coal_price:LA:TOT,price,2019-01-01T00:00:00Z,84.59,"Louisiana: coal's average sales price, 2019 (USD a short ton)",LA 2019
+eia_coal_prices_annual,eia_coal_price:LA:TOT,price,2020-01-01T00:00:00Z,254.45,"Louisiana: coal's average sales price, 2020 (USD a short ton)",LA 2020
+eia_coal_prices_annual,eia_coal_price:LA:TOT,price,2021-01-01T00:00:00Z,26.26,"Louisiana: coal's average sales price, 2021 (USD a short ton)",LA 2021
+eia_coal_prices_annual,eia_coal_price:LA:TOT,price,2022-01-01T00:00:00Z,30.3,"Louisiana: coal's average sales price, 2022 (USD a short ton)",LA 2022
+eia_coal_prices_annual,eia_coal_price:LA:TOT,price,2023-01-01T00:00:00Z,33.73,"Louisiana: coal's average sales price, 2023 (USD a short ton)",LA 2023
+eia_coal_prices_annual,eia_coal_price:LA:TOT,price,2024-01-01T00:00:00Z,35.19,"Louisiana: coal's average sales price, 2024 (USD a short ton)",LA 2024
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2002-01-01T00:00:00Z,22.87,"Maryland: coal's average sales price, 2002 (USD a short ton)",MD 2002
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2006-01-01T00:00:00Z,30.63,"Maryland: coal's average sales price, 2006 (USD a short ton)",MD 2006
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2007-01-01T00:00:00Z,33.02,"Maryland: coal's average sales price, 2007 (USD a short ton)",MD 2007
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2008-01-01T00:00:00Z,42.19,"Maryland: coal's average sales price, 2008 (USD a short ton)",MD 2008
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2009-01-01T00:00:00Z,37.65,"Maryland: coal's average sales price, 2009 (USD a short ton)",MD 2009
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2010-01-01T00:00:00Z,47.54,"Maryland: coal's average sales price, 2010 (USD a short ton)",MD 2010
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2011-01-01T00:00:00Z,43.0,"Maryland: coal's average sales price, 2011 (USD a short ton)",MD 2011
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2012-01-01T00:00:00Z,47.83,"Maryland: coal's average sales price, 2012 (USD a short ton)",MD 2012
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2013-01-01T00:00:00Z,51.75,"Maryland: coal's average sales price, 2013 (USD a short ton)",MD 2013
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2014-01-01T00:00:00Z,50.62,"Maryland: coal's average sales price, 2014 (USD a short ton)",MD 2014
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2015-01-01T00:00:00Z,53.01,"Maryland: coal's average sales price, 2015 (USD a short ton)",MD 2015
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2016-01-01T00:00:00Z,57.8,"Maryland: coal's average sales price, 2016 (USD a short ton)",MD 2016
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2017-01-01T00:00:00Z,72.68,"Maryland: coal's average sales price, 2017 (USD a short ton)",MD 2017
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2018-01-01T00:00:00Z,68.17,"Maryland: coal's average sales price, 2018 (USD a short ton)",MD 2018
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2019-01-01T00:00:00Z,77.28,"Maryland: coal's average sales price, 2019 (USD a short ton)",MD 2019
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2020-01-01T00:00:00Z,62.4,"Maryland: coal's average sales price, 2020 (USD a short ton)",MD 2020
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2021-01-01T00:00:00Z,59.12,"Maryland: coal's average sales price, 2021 (USD a short ton)",MD 2021
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2022-01-01T00:00:00Z,75.71,"Maryland: coal's average sales price, 2022 (USD a short ton)",MD 2022
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2023-01-01T00:00:00Z,101.89,"Maryland: coal's average sales price, 2023 (USD a short ton)",MD 2023
+eia_coal_prices_annual,eia_coal_price:MD:TOT,price,2024-01-01T00:00:00Z,101.06,"Maryland: coal's average sales price, 2024 (USD a short ton)",MD 2024
+eia_coal_prices_annual,eia_coal_price:MO:TOT,price,2012-01-01T00:00:00Z,51.5,"Missouri: coal's average sales price, 2012 (USD a short ton)",MO 2012
+eia_coal_prices_annual,eia_coal_price:MO:TOT,price,2013-01-01T00:00:00Z,52.0,"Missouri: coal's average sales price, 2013 (USD a short ton)",MO 2013
+eia_coal_prices_annual,eia_coal_price:MO:TOT,price,2014-01-01T00:00:00Z,52.0,"Missouri: coal's average sales price, 2014 (USD a short ton)",MO 2014
+eia_coal_prices_annual,eia_coal_price:MO:TOT,price,2015-01-01T00:00:00Z,52.0,"Missouri: coal's average sales price, 2015 (USD a short ton)",MO 2015
+eia_coal_prices_annual,eia_coal_price:MO:TOT,price,2016-01-01T00:00:00Z,53.0,"Missouri: coal's average sales price, 2016 (USD a short ton)",MO 2016
+eia_coal_prices_annual,eia_coal_price:MO:TOT,price,2017-01-01T00:00:00Z,53.0,"Missouri: coal's average sales price, 2017 (USD a short ton)",MO 2017
+eia_coal_prices_annual,eia_coal_price:MO:TOT,price,2018-01-01T00:00:00Z,53.0,"Missouri: coal's average sales price, 2018 (USD a short ton)",MO 2018
+eia_coal_prices_annual,eia_coal_price:MO:TOT,price,2019-01-01T00:00:00Z,53.0,"Missouri: coal's average sales price, 2019 (USD a short ton)",MO 2019
+eia_coal_prices_annual,eia_coal_price:MO:TOT,price,2020-01-01T00:00:00Z,53.0,"Missouri: coal's average sales price, 2020 (USD a short ton)",MO 2020
+eia_coal_prices_annual,eia_coal_price:MO:TOT,price,2021-01-01T00:00:00Z,53.0,"Missouri: coal's average sales price, 2021 (USD a short ton)",MO 2021
+eia_coal_prices_annual,eia_coal_price:MO:TOT,price,2022-01-01T00:00:00Z,64.0,"Missouri: coal's average sales price, 2022 (USD a short ton)",MO 2022
+eia_coal_prices_annual,eia_coal_price:MO:TOT,price,2023-01-01T00:00:00Z,66.0,"Missouri: coal's average sales price, 2023 (USD a short ton)",MO 2023
+eia_coal_prices_annual,eia_coal_price:MO:TOT,price,2024-01-01T00:00:00Z,66.0,"Missouri: coal's average sales price, 2024 (USD a short ton)",MO 2024
+eia_coal_prices_annual,eia_coal_price:MS:TOT,price,2012-01-01T00:00:00Z,23.49,"Mississippi: coal's average sales price, 2012 (USD a short ton)",MS 2012
+eia_coal_prices_annual,eia_coal_price:MS:TOT,price,2013-01-01T00:00:00Z,24.79,"Mississippi: coal's average sales price, 2013 (USD a short ton)",MS 2013
+eia_coal_prices_annual,eia_coal_price:MS:TOT,price,2014-01-01T00:00:00Z,25.91,"Mississippi: coal's average sales price, 2014 (USD a short ton)",MS 2014
+eia_coal_prices_annual,eia_coal_price:MS:TOT,price,2015-01-01T00:00:00Z,26.43,"Mississippi: coal's average sales price, 2015 (USD a short ton)",MS 2015
+eia_coal_prices_annual,eia_coal_price:MS:TOT,price,2016-01-01T00:00:00Z,22.87,"Mississippi: coal's average sales price, 2016 (USD a short ton)",MS 2016
+eia_coal_prices_annual,eia_coal_price:MS:TOT,price,2017-01-01T00:00:00Z,21.9,"Mississippi: coal's average sales price, 2017 (USD a short ton)",MS 2017
+eia_coal_prices_annual,eia_coal_price:MS:TOT,price,2018-01-01T00:00:00Z,27.0,"Mississippi: coal's average sales price, 2018 (USD a short ton)",MS 2018
+eia_coal_prices_annual,eia_coal_price:MS:TOT,price,2019-01-01T00:00:00Z,24.5,"Mississippi: coal's average sales price, 2019 (USD a short ton)",MS 2019
+eia_coal_prices_annual,eia_coal_price:MS:TOT,price,2020-01-01T00:00:00Z,27.61,"Mississippi: coal's average sales price, 2020 (USD a short ton)",MS 2020
+eia_coal_prices_annual,eia_coal_price:MS:TOT,price,2021-01-01T00:00:00Z,27.32,"Mississippi: coal's average sales price, 2021 (USD a short ton)",MS 2021
+eia_coal_prices_annual,eia_coal_price:MS:TOT,price,2022-01-01T00:00:00Z,29.52,"Mississippi: coal's average sales price, 2022 (USD a short ton)",MS 2022
+eia_coal_prices_annual,eia_coal_price:MS:TOT,price,2023-01-01T00:00:00Z,29.14,"Mississippi: coal's average sales price, 2023 (USD a short ton)",MS 2023
+eia_coal_prices_annual,eia_coal_price:MS:TOT,price,2024-01-01T00:00:00Z,29.99,"Mississippi: coal's average sales price, 2024 (USD a short ton)",MS 2024
+eia_coal_prices_annual,eia_coal_price:MT:TOT,price,2012-01-01T00:00:00Z,18.11,"Montana: coal's average sales price, 2012 (USD a short ton)",MT 2012
+eia_coal_prices_annual,eia_coal_price:MT:TOT,price,2013-01-01T00:00:00Z,17.26,"Montana: coal's average sales price, 2013 (USD a short ton)",MT 2013
+eia_coal_prices_annual,eia_coal_price:MT:TOT,price,2014-01-01T00:00:00Z,17.22,"Montana: coal's average sales price, 2014 (USD a short ton)",MT 2014
+eia_coal_prices_annual,eia_coal_price:MT:TOT,price,2015-01-01T00:00:00Z,17.44,"Montana: coal's average sales price, 2015 (USD a short ton)",MT 2015
+eia_coal_prices_annual,eia_coal_price:MT:TOT,price,2016-01-01T00:00:00Z,18.84,"Montana: coal's average sales price, 2016 (USD a short ton)",MT 2016
+eia_coal_prices_annual,eia_coal_price:MT:TOT,price,2017-01-01T00:00:00Z,19.31,"Montana: coal's average sales price, 2017 (USD a short ton)",MT 2017
+eia_coal_prices_annual,eia_coal_price:MT:TOT,price,2018-01-01T00:00:00Z,20.15,"Montana: coal's average sales price, 2018 (USD a short ton)",MT 2018
+eia_coal_prices_annual,eia_coal_price:MT:TOT,price,2019-01-01T00:00:00Z,21.66,"Montana: coal's average sales price, 2019 (USD a short ton)",MT 2019
+eia_coal_prices_annual,eia_coal_price:MT:TOT,price,2020-01-01T00:00:00Z,20.27,"Montana: coal's average sales price, 2020 (USD a short ton)",MT 2020
+eia_coal_prices_annual,eia_coal_price:MT:TOT,price,2021-01-01T00:00:00Z,22.66,"Montana: coal's average sales price, 2021 (USD a short ton)",MT 2021
+eia_coal_prices_annual,eia_coal_price:MT:TOT,price,2022-01-01T00:00:00Z,43.29,"Montana: coal's average sales price, 2022 (USD a short ton)",MT 2022
+eia_coal_prices_annual,eia_coal_price:MT:TOT,price,2023-01-01T00:00:00Z,46.56,"Montana: coal's average sales price, 2023 (USD a short ton)",MT 2023
+eia_coal_prices_annual,eia_coal_price:MT:TOT,price,2024-01-01T00:00:00Z,34.35,"Montana: coal's average sales price, 2024 (USD a short ton)",MT 2024
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2002-01-01T00:00:00Z,8.46,"North Dakota: coal's average sales price, 2002 (USD a short ton)",ND 2002
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2003-01-01T00:00:00Z,8.76,"North Dakota: coal's average sales price, 2003 (USD a short ton)",ND 2003
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2004-01-01T00:00:00Z,9.37,"North Dakota: coal's average sales price, 2004 (USD a short ton)",ND 2004
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2012-01-01T00:00:00Z,17.4,"North Dakota: coal's average sales price, 2012 (USD a short ton)",ND 2012
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2013-01-01T00:00:00Z,17.93,"North Dakota: coal's average sales price, 2013 (USD a short ton)",ND 2013
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2014-01-01T00:00:00Z,17.99,"North Dakota: coal's average sales price, 2014 (USD a short ton)",ND 2014
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2015-01-01T00:00:00Z,17.71,"North Dakota: coal's average sales price, 2015 (USD a short ton)",ND 2015
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2016-01-01T00:00:00Z,17.95,"North Dakota: coal's average sales price, 2016 (USD a short ton)",ND 2016
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2017-01-01T00:00:00Z,17.82,"North Dakota: coal's average sales price, 2017 (USD a short ton)",ND 2017
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2018-01-01T00:00:00Z,17.47,"North Dakota: coal's average sales price, 2018 (USD a short ton)",ND 2018
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2019-01-01T00:00:00Z,18.93,"North Dakota: coal's average sales price, 2019 (USD a short ton)",ND 2019
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2020-01-01T00:00:00Z,19.48,"North Dakota: coal's average sales price, 2020 (USD a short ton)",ND 2020
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2021-01-01T00:00:00Z,19.0,"North Dakota: coal's average sales price, 2021 (USD a short ton)",ND 2021
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2022-01-01T00:00:00Z,20.61,"North Dakota: coal's average sales price, 2022 (USD a short ton)",ND 2022
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2023-01-01T00:00:00Z,23.33,"North Dakota: coal's average sales price, 2023 (USD a short ton)",ND 2023
+eia_coal_prices_annual,eia_coal_price:ND:TOT,price,2024-01-01T00:00:00Z,23.7,"North Dakota: coal's average sales price, 2024 (USD a short ton)",ND 2024
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2001-01-01T00:00:00Z,22.02,"New Mexico: coal's average sales price, 2001 (USD a short ton)",NM 2001
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2002-01-01T00:00:00Z,22.47,"New Mexico: coal's average sales price, 2002 (USD a short ton)",NM 2002
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2003-01-01T00:00:00Z,23.18,"New Mexico: coal's average sales price, 2003 (USD a short ton)",NM 2003
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2004-01-01T00:00:00Z,24.09,"New Mexico: coal's average sales price, 2004 (USD a short ton)",NM 2004
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2005-01-01T00:00:00Z,25.82,"New Mexico: coal's average sales price, 2005 (USD a short ton)",NM 2005
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2010-01-01T00:00:00Z,30.67,"New Mexico: coal's average sales price, 2010 (USD a short ton)",NM 2010
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2011-01-01T00:00:00Z,34.22,"New Mexico: coal's average sales price, 2011 (USD a short ton)",NM 2011
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2012-01-01T00:00:00Z,36.74,"New Mexico: coal's average sales price, 2012 (USD a short ton)",NM 2012
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2013-01-01T00:00:00Z,37.32,"New Mexico: coal's average sales price, 2013 (USD a short ton)",NM 2013
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2014-01-01T00:00:00Z,40.28,"New Mexico: coal's average sales price, 2014 (USD a short ton)",NM 2014
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2015-01-01T00:00:00Z,37.43,"New Mexico: coal's average sales price, 2015 (USD a short ton)",NM 2015
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2016-01-01T00:00:00Z,33.24,"New Mexico: coal's average sales price, 2016 (USD a short ton)",NM 2016
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2017-01-01T00:00:00Z,34.72,"New Mexico: coal's average sales price, 2017 (USD a short ton)",NM 2017
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2018-01-01T00:00:00Z,39.78,"New Mexico: coal's average sales price, 2018 (USD a short ton)",NM 2018
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2019-01-01T00:00:00Z,39.71,"New Mexico: coal's average sales price, 2019 (USD a short ton)",NM 2019
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2020-01-01T00:00:00Z,40.62,"New Mexico: coal's average sales price, 2020 (USD a short ton)",NM 2020
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2021-01-01T00:00:00Z,41.98,"New Mexico: coal's average sales price, 2021 (USD a short ton)",NM 2021
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2022-01-01T00:00:00Z,44.07,"New Mexico: coal's average sales price, 2022 (USD a short ton)",NM 2022
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2023-01-01T00:00:00Z,48.68,"New Mexico: coal's average sales price, 2023 (USD a short ton)",NM 2023
+eia_coal_prices_annual,eia_coal_price:NM:TOT,price,2024-01-01T00:00:00Z,58.09,"New Mexico: coal's average sales price, 2024 (USD a short ton)",NM 2024
+eia_coal_prices_annual,eia_coal_price:OH:TOT,price,2001-01-01T00:00:00Z,29.75,"Ohio: coal's average sales price, 2001 (USD a short ton)",OH 2001
+eia_coal_prices_annual,eia_coal_price:OH:TOT,price,2012-01-01T00:00:00Z,47.8,"Ohio: coal's average sales price, 2012 (USD a short ton)",OH 2012
+eia_coal_prices_annual,eia_coal_price:OH:TOT,price,2013-01-01T00:00:00Z,48.64,"Ohio: coal's average sales price, 2013 (USD a short ton)",OH 2013
+eia_coal_prices_annual,eia_coal_price:OH:TOT,price,2014-01-01T00:00:00Z,49.54,"Ohio: coal's average sales price, 2014 (USD a short ton)",OH 2014
+eia_coal_prices_annual,eia_coal_price:OH:TOT,price,2015-01-01T00:00:00Z,47.84,"Ohio: coal's average sales price, 2015 (USD a short ton)",OH 2015
+eia_coal_prices_annual,eia_coal_price:OH:TOT,price,2016-01-01T00:00:00Z,44.68,"Ohio: coal's average sales price, 2016 (USD a short ton)",OH 2016
+eia_coal_prices_annual,eia_coal_price:OH:TOT,price,2017-01-01T00:00:00Z,42.28,"Ohio: coal's average sales price, 2017 (USD a short ton)",OH 2017
+eia_coal_prices_annual,eia_coal_price:OH:TOT,price,2018-01-01T00:00:00Z,42.21,"Ohio: coal's average sales price, 2018 (USD a short ton)",OH 2018
+eia_coal_prices_annual,eia_coal_price:OH:TOT,price,2019-01-01T00:00:00Z,39.88,"Ohio: coal's average sales price, 2019 (USD a short ton)",OH 2019
+eia_coal_prices_annual,eia_coal_price:OH:TOT,price,2020-01-01T00:00:00Z,38.49,"Ohio: coal's average sales price, 2020 (USD a short ton)",OH 2020
+eia_coal_prices_annual,eia_coal_price:OH:TOT,price,2021-01-01T00:00:00Z,38.08,"Ohio: coal's average sales price, 2021 (USD a short ton)",OH 2021
+eia_coal_prices_annual,eia_coal_price:OH:TOT,price,2022-01-01T00:00:00Z,52.95,"Ohio: coal's average sales price, 2022 (USD a short ton)",OH 2022
+eia_coal_prices_annual,eia_coal_price:OH:TOT,price,2023-01-01T00:00:00Z,66.0,"Ohio: coal's average sales price, 2023 (USD a short ton)",OH 2023
+eia_coal_prices_annual,eia_coal_price:OH:TOT,price,2024-01-01T00:00:00Z,64.79,"Ohio: coal's average sales price, 2024 (USD a short ton)",OH 2024
+eia_coal_prices_annual,eia_coal_price:OK:TOT,price,2003-01-01T00:00:00Z,28.32,"Oklahoma: coal's average sales price, 2003 (USD a short ton)",OK 2003
+eia_coal_prices_annual,eia_coal_price:OK:TOT,price,2004-01-01T00:00:00Z,28.36,"Oklahoma: coal's average sales price, 2004 (USD a short ton)",OK 2004
+eia_coal_prices_annual,eia_coal_price:OK:TOT,price,2005-01-01T00:00:00Z,28.24,"Oklahoma: coal's average sales price, 2005 (USD a short ton)",OK 2005
+eia_coal_prices_annual,eia_coal_price:OK:TOT,price,2008-01-01T00:00:00Z,47.72,"Oklahoma: coal's average sales price, 2008 (USD a short ton)",OK 2008
+eia_coal_prices_annual,eia_coal_price:OK:TOT,price,2009-01-01T00:00:00Z,56.45,"Oklahoma: coal's average sales price, 2009 (USD a short ton)",OK 2009
+eia_coal_prices_annual,eia_coal_price:OK:TOT,price,2011-01-01T00:00:00Z,70.39,"Oklahoma: coal's average sales price, 2011 (USD a short ton)",OK 2011
+eia_coal_prices_annual,eia_coal_price:OK:TOT,price,2012-01-01T00:00:00Z,59.63,"Oklahoma: coal's average sales price, 2012 (USD a short ton)",OK 2012
+eia_coal_prices_annual,eia_coal_price:OK:TOT,price,2013-01-01T00:00:00Z,58.74,"Oklahoma: coal's average sales price, 2013 (USD a short ton)",OK 2013
+eia_coal_prices_annual,eia_coal_price:OK:TOT,price,2014-01-01T00:00:00Z,44.98,"Oklahoma: coal's average sales price, 2014 (USD a short ton)",OK 2014
+eia_coal_prices_annual,eia_coal_price:OK:TOT,price,2015-01-01T00:00:00Z,43.46,"Oklahoma: coal's average sales price, 2015 (USD a short ton)",OK 2015
+eia_coal_prices_annual,eia_coal_price:OK:TOT,price,2016-01-01T00:00:00Z,53.18,"Oklahoma: coal's average sales price, 2016 (USD a short ton)",OK 2016
+eia_coal_prices_annual,eia_coal_price:OK:TOT,price,2017-01-01T00:00:00Z,52.78,"Oklahoma: coal's average sales price, 2017 (USD a short ton)",OK 2017
+eia_coal_prices_annual,eia_coal_price:OK:TOT,price,2018-01-01T00:00:00Z,49.88,"Oklahoma: coal's average sales price, 2018 (USD a short ton)",OK 2018
+eia_coal_prices_annual,eia_coal_price:OK:TOT,price,2019-01-01T00:00:00Z,67.2,"Oklahoma: coal's average sales price, 2019 (USD a short ton)",OK 2019
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2001-01-01T00:00:00Z,25.04,"Pennsylvania: coal's average sales price, 2001 (USD a short ton)",PA 2001
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2002-01-01T00:00:00Z,25.82,"Pennsylvania: coal's average sales price, 2002 (USD a short ton)",PA 2002
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2004-01-01T00:00:00Z,30.75,"Pennsylvania: coal's average sales price, 2004 (USD a short ton)",PA 2004
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2006-01-01T00:00:00Z,38.1,"Pennsylvania: coal's average sales price, 2006 (USD a short ton)",PA 2006
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2012-01-01T00:00:00Z,68.26,"Pennsylvania: coal's average sales price, 2012 (USD a short ton)",PA 2012
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2013-01-01T00:00:00Z,68.13,"Pennsylvania: coal's average sales price, 2013 (USD a short ton)",PA 2013
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2014-01-01T00:00:00Z,61.82,"Pennsylvania: coal's average sales price, 2014 (USD a short ton)",PA 2014
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2015-01-01T00:00:00Z,57.73,"Pennsylvania: coal's average sales price, 2015 (USD a short ton)",PA 2015
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2016-01-01T00:00:00Z,47.98,"Pennsylvania: coal's average sales price, 2016 (USD a short ton)",PA 2016
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2017-01-01T00:00:00Z,54.08,"Pennsylvania: coal's average sales price, 2017 (USD a short ton)",PA 2017
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2018-01-01T00:00:00Z,57.91,"Pennsylvania: coal's average sales price, 2018 (USD a short ton)",PA 2018
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2019-01-01T00:00:00Z,57.11,"Pennsylvania: coal's average sales price, 2019 (USD a short ton)",PA 2019
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2020-01-01T00:00:00Z,52.11,"Pennsylvania: coal's average sales price, 2020 (USD a short ton)",PA 2020
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2021-01-01T00:00:00Z,57.63,"Pennsylvania: coal's average sales price, 2021 (USD a short ton)",PA 2021
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2022-01-01T00:00:00Z,94.69,"Pennsylvania: coal's average sales price, 2022 (USD a short ton)",PA 2022
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2023-01-01T00:00:00Z,91.71,"Pennsylvania: coal's average sales price, 2023 (USD a short ton)",PA 2023
+eia_coal_prices_annual,eia_coal_price:PA:TOT,price,2024-01-01T00:00:00Z,85.48,"Pennsylvania: coal's average sales price, 2024 (USD a short ton)",PA 2024
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2002-01-01T00:00:00Z,29.56,"Tennessee: coal's average sales price, 2002 (USD a short ton)",TN 2002
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2003-01-01T00:00:00Z,29.09,"Tennessee: coal's average sales price, 2003 (USD a short ton)",TN 2003
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2005-01-01T00:00:00Z,42.5,"Tennessee: coal's average sales price, 2005 (USD a short ton)",TN 2005
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2006-01-01T00:00:00Z,41.37,"Tennessee: coal's average sales price, 2006 (USD a short ton)",TN 2006
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2007-01-01T00:00:00Z,42.53,"Tennessee: coal's average sales price, 2007 (USD a short ton)",TN 2007
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2008-01-01T00:00:00Z,48.94,"Tennessee: coal's average sales price, 2008 (USD a short ton)",TN 2008
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2012-01-01T00:00:00Z,73.51,"Tennessee: coal's average sales price, 2012 (USD a short ton)",TN 2012
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2013-01-01T00:00:00Z,73.29,"Tennessee: coal's average sales price, 2013 (USD a short ton)",TN 2013
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2014-01-01T00:00:00Z,67.96,"Tennessee: coal's average sales price, 2014 (USD a short ton)",TN 2014
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2015-01-01T00:00:00Z,66.18,"Tennessee: coal's average sales price, 2015 (USD a short ton)",TN 2015
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2016-01-01T00:00:00Z,60.37,"Tennessee: coal's average sales price, 2016 (USD a short ton)",TN 2016
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2017-01-01T00:00:00Z,65.96,"Tennessee: coal's average sales price, 2017 (USD a short ton)",TN 2017
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2018-01-01T00:00:00Z,90.97,"Tennessee: coal's average sales price, 2018 (USD a short ton)",TN 2018
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2019-01-01T00:00:00Z,66.42,"Tennessee: coal's average sales price, 2019 (USD a short ton)",TN 2019
+eia_coal_prices_annual,eia_coal_price:TN:TOT,price,2020-01-01T00:00:00Z,61.43,"Tennessee: coal's average sales price, 2020 (USD a short ton)",TN 2020
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2003-01-01T00:00:00Z,13.78,"Texas: coal's average sales price, 2003 (USD a short ton)",TX 2003
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2004-01-01T00:00:00Z,13.87,"Texas: coal's average sales price, 2004 (USD a short ton)",TX 2004
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2011-01-01T00:00:00Z,19.32,"Texas: coal's average sales price, 2011 (USD a short ton)",TX 2011
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2012-01-01T00:00:00Z,19.09,"Texas: coal's average sales price, 2012 (USD a short ton)",TX 2012
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2013-01-01T00:00:00Z,19.31,"Texas: coal's average sales price, 2013 (USD a short ton)",TX 2013
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2014-01-01T00:00:00Z,18.2,"Texas: coal's average sales price, 2014 (USD a short ton)",TX 2014
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2015-01-01T00:00:00Z,22.69,"Texas: coal's average sales price, 2015 (USD a short ton)",TX 2015
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2016-01-01T00:00:00Z,19.17,"Texas: coal's average sales price, 2016 (USD a short ton)",TX 2016
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2017-01-01T00:00:00Z,18.2,"Texas: coal's average sales price, 2017 (USD a short ton)",TX 2017
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2018-01-01T00:00:00Z,19.03,"Texas: coal's average sales price, 2018 (USD a short ton)",TX 2018
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2019-01-01T00:00:00Z,16.9,"Texas: coal's average sales price, 2019 (USD a short ton)",TX 2019
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2020-01-01T00:00:00Z,17.98,"Texas: coal's average sales price, 2020 (USD a short ton)",TX 2020
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2021-01-01T00:00:00Z,20.4,"Texas: coal's average sales price, 2021 (USD a short ton)",TX 2021
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2022-01-01T00:00:00Z,22.01,"Texas: coal's average sales price, 2022 (USD a short ton)",TX 2022
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2023-01-01T00:00:00Z,18.76,"Texas: coal's average sales price, 2023 (USD a short ton)",TX 2023
+eia_coal_prices_annual,eia_coal_price:TX:TOT,price,2024-01-01T00:00:00Z,19.61,"Texas: coal's average sales price, 2024 (USD a short ton)",TX 2024
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2001-01-01T00:00:00Z,17.58,"the US: coal's average sales price, 2001 (USD a short ton)",US 2001
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2002-01-01T00:00:00Z,17.89,"the US: coal's average sales price, 2002 (USD a short ton)",US 2002
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2003-01-01T00:00:00Z,17.92,"the US: coal's average sales price, 2003 (USD a short ton)",US 2003
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2004-01-01T00:00:00Z,20.07,"the US: coal's average sales price, 2004 (USD a short ton)",US 2004
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2005-01-01T00:00:00Z,23.34,"the US: coal's average sales price, 2005 (USD a short ton)",US 2005
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2006-01-01T00:00:00Z,24.63,"the US: coal's average sales price, 2006 (USD a short ton)",US 2006
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2007-01-01T00:00:00Z,25.82,"the US: coal's average sales price, 2007 (USD a short ton)",US 2007
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2008-01-01T00:00:00Z,31.25,"the US: coal's average sales price, 2008 (USD a short ton)",US 2008
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2009-01-01T00:00:00Z,33.24,"the US: coal's average sales price, 2009 (USD a short ton)",US 2009
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2010-01-01T00:00:00Z,35.61,"the US: coal's average sales price, 2010 (USD a short ton)",US 2010
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2011-01-01T00:00:00Z,35.09,"the US: coal's average sales price, 2011 (USD a short ton)",US 2011
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2012-01-01T00:00:00Z,35.4,"the US: coal's average sales price, 2012 (USD a short ton)",US 2012
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2013-01-01T00:00:00Z,37.24,"the US: coal's average sales price, 2013 (USD a short ton)",US 2013
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2014-01-01T00:00:00Z,34.83,"the US: coal's average sales price, 2014 (USD a short ton)",US 2014
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2015-01-01T00:00:00Z,31.83,"the US: coal's average sales price, 2015 (USD a short ton)",US 2015
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2016-01-01T00:00:00Z,30.57,"the US: coal's average sales price, 2016 (USD a short ton)",US 2016
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2017-01-01T00:00:00Z,33.72,"the US: coal's average sales price, 2017 (USD a short ton)",US 2017
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2018-01-01T00:00:00Z,35.99,"the US: coal's average sales price, 2018 (USD a short ton)",US 2018
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2019-01-01T00:00:00Z,36.07,"the US: coal's average sales price, 2019 (USD a short ton)",US 2019
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2020-01-01T00:00:00Z,31.41,"the US: coal's average sales price, 2020 (USD a short ton)",US 2020
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2021-01-01T00:00:00Z,36.45,"the US: coal's average sales price, 2021 (USD a short ton)",US 2021
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2022-01-01T00:00:00Z,54.46,"the US: coal's average sales price, 2022 (USD a short ton)",US 2022
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2023-01-01T00:00:00Z,54.04,"the US: coal's average sales price, 2023 (USD a short ton)",US 2023
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2024-01-01T00:00:00Z,52.47,"the US: coal's average sales price, 2024 (USD a short ton)",US 2024
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2001-01-01T00:00:00Z,19.18,"Utah: coal's average sales price, 2001 (USD a short ton)",UT 2001
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2005-01-01T00:00:00Z,19.95,"Utah: coal's average sales price, 2005 (USD a short ton)",UT 2005
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2006-01-01T00:00:00Z,23.49,"Utah: coal's average sales price, 2006 (USD a short ton)",UT 2006
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2012-01-01T00:00:00Z,34.69,"Utah: coal's average sales price, 2012 (USD a short ton)",UT 2012
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2013-01-01T00:00:00Z,35.52,"Utah: coal's average sales price, 2013 (USD a short ton)",UT 2013
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2014-01-01T00:00:00Z,35.59,"Utah: coal's average sales price, 2014 (USD a short ton)",UT 2014
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2015-01-01T00:00:00Z,34.53,"Utah: coal's average sales price, 2015 (USD a short ton)",UT 2015
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2016-01-01T00:00:00Z,36.4,"Utah: coal's average sales price, 2016 (USD a short ton)",UT 2016
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2017-01-01T00:00:00Z,35.28,"Utah: coal's average sales price, 2017 (USD a short ton)",UT 2017
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2018-01-01T00:00:00Z,36.31,"Utah: coal's average sales price, 2018 (USD a short ton)",UT 2018
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2019-01-01T00:00:00Z,37.95,"Utah: coal's average sales price, 2019 (USD a short ton)",UT 2019
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2020-01-01T00:00:00Z,37.22,"Utah: coal's average sales price, 2020 (USD a short ton)",UT 2020
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2021-01-01T00:00:00Z,38.41,"Utah: coal's average sales price, 2021 (USD a short ton)",UT 2021
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2022-01-01T00:00:00Z,47.85,"Utah: coal's average sales price, 2022 (USD a short ton)",UT 2022
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2023-01-01T00:00:00Z,45.01,"Utah: coal's average sales price, 2023 (USD a short ton)",UT 2023
+eia_coal_prices_annual,eia_coal_price:UT:TOT,price,2024-01-01T00:00:00Z,79.7,"Utah: coal's average sales price, 2024 (USD a short ton)",UT 2024
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2003-01-01T00:00:00Z,30.59,"Virginia: coal's average sales price, 2003 (USD a short ton)",VA 2003
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2004-01-01T00:00:00Z,39.45,"Virginia: coal's average sales price, 2004 (USD a short ton)",VA 2004
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2005-01-01T00:00:00Z,49.43,"Virginia: coal's average sales price, 2005 (USD a short ton)",VA 2005
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2006-01-01T00:00:00Z,54.38,"Virginia: coal's average sales price, 2006 (USD a short ton)",VA 2006
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2007-01-01T00:00:00Z,55.36,"Virginia: coal's average sales price, 2007 (USD a short ton)",VA 2007
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2008-01-01T00:00:00Z,84.57,"Virginia: coal's average sales price, 2008 (USD a short ton)",VA 2008
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2009-01-01T00:00:00Z,77.09,"Virginia: coal's average sales price, 2009 (USD a short ton)",VA 2009
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2010-01-01T00:00:00Z,98.46,"Virginia: coal's average sales price, 2010 (USD a short ton)",VA 2010
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2012-01-01T00:00:00Z,107.17,"Virginia: coal's average sales price, 2012 (USD a short ton)",VA 2012
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2013-01-01T00:00:00Z,93.4,"Virginia: coal's average sales price, 2013 (USD a short ton)",VA 2013
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2014-01-01T00:00:00Z,78.44,"Virginia: coal's average sales price, 2014 (USD a short ton)",VA 2014
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2015-01-01T00:00:00Z,63.04,"Virginia: coal's average sales price, 2015 (USD a short ton)",VA 2015
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2016-01-01T00:00:00Z,60.96,"Virginia: coal's average sales price, 2016 (USD a short ton)",VA 2016
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2017-01-01T00:00:00Z,92.84,"Virginia: coal's average sales price, 2017 (USD a short ton)",VA 2017
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2018-01-01T00:00:00Z,103.77,"Virginia: coal's average sales price, 2018 (USD a short ton)",VA 2018
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2019-01-01T00:00:00Z,98.06,"Virginia: coal's average sales price, 2019 (USD a short ton)",VA 2019
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2020-01-01T00:00:00Z,72.76,"Virginia: coal's average sales price, 2020 (USD a short ton)",VA 2020
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2021-01-01T00:00:00Z,120.5,"Virginia: coal's average sales price, 2021 (USD a short ton)",VA 2021
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2022-01-01T00:00:00Z,211.57,"Virginia: coal's average sales price, 2022 (USD a short ton)",VA 2022
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2023-01-01T00:00:00Z,171.62,"Virginia: coal's average sales price, 2023 (USD a short ton)",VA 2023
+eia_coal_prices_annual,eia_coal_price:VA:TOT,price,2024-01-01T00:00:00Z,137.66,"Virginia: coal's average sales price, 2024 (USD a short ton)",VA 2024
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2001-01-01T00:00:00Z,27.14,"West Virginia: coal's average sales price, 2001 (USD a short ton)",WV 2001
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2002-01-01T00:00:00Z,29.76,"West Virginia: coal's average sales price, 2002 (USD a short ton)",WV 2002
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2003-01-01T00:00:00Z,30.04,"West Virginia: coal's average sales price, 2003 (USD a short ton)",WV 2003
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2004-01-01T00:00:00Z,35.63,"West Virginia: coal's average sales price, 2004 (USD a short ton)",WV 2004
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2005-01-01T00:00:00Z,42.71,"West Virginia: coal's average sales price, 2005 (USD a short ton)",WV 2005
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2006-01-01T00:00:00Z,46.69,"West Virginia: coal's average sales price, 2006 (USD a short ton)",WV 2006
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2007-01-01T00:00:00Z,48.12,"West Virginia: coal's average sales price, 2007 (USD a short ton)",WV 2007
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2008-01-01T00:00:00Z,60.16,"West Virginia: coal's average sales price, 2008 (USD a short ton)",WV 2008
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2009-01-01T00:00:00Z,63.83,"West Virginia: coal's average sales price, 2009 (USD a short ton)",WV 2009
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2010-01-01T00:00:00Z,70.07,"West Virginia: coal's average sales price, 2010 (USD a short ton)",WV 2010
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2012-01-01T00:00:00Z,76.1,"West Virginia: coal's average sales price, 2012 (USD a short ton)",WV 2012
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2013-01-01T00:00:00Z,75.56,"West Virginia: coal's average sales price, 2013 (USD a short ton)",WV 2013
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2014-01-01T00:00:00Z,65.67,"West Virginia: coal's average sales price, 2014 (USD a short ton)",WV 2014
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2015-01-01T00:00:00Z,60.31,"West Virginia: coal's average sales price, 2015 (USD a short ton)",WV 2015
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2016-01-01T00:00:00Z,56.2,"West Virginia: coal's average sales price, 2016 (USD a short ton)",WV 2016
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2017-01-01T00:00:00Z,67.75,"West Virginia: coal's average sales price, 2017 (USD a short ton)",WV 2017
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2018-01-01T00:00:00Z,72.51,"West Virginia: coal's average sales price, 2018 (USD a short ton)",WV 2018
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2019-01-01T00:00:00Z,72.7,"West Virginia: coal's average sales price, 2019 (USD a short ton)",WV 2019
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2020-01-01T00:00:00Z,60.8,"West Virginia: coal's average sales price, 2020 (USD a short ton)",WV 2020
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2021-01-01T00:00:00Z,77.12,"West Virginia: coal's average sales price, 2021 (USD a short ton)",WV 2021
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2022-01-01T00:00:00Z,127.52,"West Virginia: coal's average sales price, 2022 (USD a short ton)",WV 2022
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2023-01-01T00:00:00Z,120.08,"West Virginia: coal's average sales price, 2023 (USD a short ton)",WV 2023
+eia_coal_prices_annual,eia_coal_price:WV:TOT,price,2024-01-01T00:00:00Z,101.22,"West Virginia: coal's average sales price, 2024 (USD a short ton)",WV 2024
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2001-01-01T00:00:00Z,5.8,"Wyoming: coal's average sales price, 2001 (USD a short ton)",WY 2001
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2002-01-01T00:00:00Z,6.51,"Wyoming: coal's average sales price, 2002 (USD a short ton)",WY 2002
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2003-01-01T00:00:00Z,6.99,"Wyoming: coal's average sales price, 2003 (USD a short ton)",WY 2003
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2004-01-01T00:00:00Z,7.35,"Wyoming: coal's average sales price, 2004 (USD a short ton)",WY 2004
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2005-01-01T00:00:00Z,7.93,"Wyoming: coal's average sales price, 2005 (USD a short ton)",WY 2005
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2006-01-01T00:00:00Z,9.21,"Wyoming: coal's average sales price, 2006 (USD a short ton)",WY 2006
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2007-01-01T00:00:00Z,10.33,"Wyoming: coal's average sales price, 2007 (USD a short ton)",WY 2007
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2008-01-01T00:00:00Z,11.39,"Wyoming: coal's average sales price, 2008 (USD a short ton)",WY 2008
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2009-01-01T00:00:00Z,12.41,"Wyoming: coal's average sales price, 2009 (USD a short ton)",WY 2009
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2010-01-01T00:00:00Z,12.75,"Wyoming: coal's average sales price, 2010 (USD a short ton)",WY 2010
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2011-01-01T00:00:00Z,13.56,"Wyoming: coal's average sales price, 2011 (USD a short ton)",WY 2011
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2012-01-01T00:00:00Z,14.24,"Wyoming: coal's average sales price, 2012 (USD a short ton)",WY 2012
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2013-01-01T00:00:00Z,14.02,"Wyoming: coal's average sales price, 2013 (USD a short ton)",WY 2013
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2014-01-01T00:00:00Z,14.05,"Wyoming: coal's average sales price, 2014 (USD a short ton)",WY 2014
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2015-01-01T00:00:00Z,13.92,"Wyoming: coal's average sales price, 2015 (USD a short ton)",WY 2015
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2016-01-01T00:00:00Z,13.74,"Wyoming: coal's average sales price, 2016 (USD a short ton)",WY 2016
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2017-01-01T00:00:00Z,13.3,"Wyoming: coal's average sales price, 2017 (USD a short ton)",WY 2017
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2018-01-01T00:00:00Z,12.68,"Wyoming: coal's average sales price, 2018 (USD a short ton)",WY 2018
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2019-01-01T00:00:00Z,12.63,"Wyoming: coal's average sales price, 2019 (USD a short ton)",WY 2019
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2020-01-01T00:00:00Z,13.04,"Wyoming: coal's average sales price, 2020 (USD a short ton)",WY 2020
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2021-01-01T00:00:00Z,12.76,"Wyoming: coal's average sales price, 2021 (USD a short ton)",WY 2021
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2022-01-01T00:00:00Z,14.84,"Wyoming: coal's average sales price, 2022 (USD a short ton)",WY 2022
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2023-01-01T00:00:00Z,15.24,"Wyoming: coal's average sales price, 2023 (USD a short ton)",WY 2023
+eia_coal_prices_annual,eia_coal_price:WY:TOT,price,2024-01-01T00:00:00Z,15.23,"Wyoming: coal's average sales price, 2024 (USD a short ton)",WY 2024

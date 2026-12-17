@@ -1,0 +1,328 @@
+# Chain 920, q1439: In how many of EIA's 13 regions did the day-ahead demand forecast miss by 5% or more on at least one day from 1 to 14 December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:54Z
+# Careful: The ERW's measure of each EIA region's day-ahead demand forecast (EIA-930's forecast against the demand that came): the mean over the day's hours of the absolute miss over the demand, percent, local days 1 to 14 December. A region counts with any day at 5% or more. The balancing authorities make the forecasts; a region's figure sums theirs.
+# eia930_forecast_error_daily: Source: erw:forecast_error ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/forecast_error.md
+# eia930_forecast_error_daily: File holds 197508 rows, one build; rebuilt whole by each run.
+table,entity,variable,ts_utc,value,role,label
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2025-12-01T00:00:00Z,8.156,"California: day-ahead forecast's mean absolute miss, 2025-12-01 (percent)",CAL 2025-12-01
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2025-12-02T00:00:00Z,6.306,"California: day-ahead forecast's mean absolute miss, 2025-12-02 (percent)",CAL 2025-12-02
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2025-12-03T00:00:00Z,6.823,"California: day-ahead forecast's mean absolute miss, 2025-12-03 (percent)",CAL 2025-12-03
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2025-12-04T00:00:00Z,8.282,"California: day-ahead forecast's mean absolute miss, 2025-12-04 (percent)",CAL 2025-12-04
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2025-12-05T00:00:00Z,7.513,"California: day-ahead forecast's mean absolute miss, 2025-12-05 (percent)",CAL 2025-12-05
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2025-12-07T00:00:00Z,10.507,"California: day-ahead forecast's mean absolute miss, 2025-12-07 (percent)",CAL 2025-12-07
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2025-12-08T00:00:00Z,7.56,"California: day-ahead forecast's mean absolute miss, 2025-12-08 (percent)",CAL 2025-12-08
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2025-12-09T00:00:00Z,7.172,"California: day-ahead forecast's mean absolute miss, 2025-12-09 (percent)",CAL 2025-12-09
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2025-12-10T00:00:00Z,7.308,"California: day-ahead forecast's mean absolute miss, 2025-12-10 (percent)",CAL 2025-12-10
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2025-12-11T00:00:00Z,7.744,"California: day-ahead forecast's mean absolute miss, 2025-12-11 (percent)",CAL 2025-12-11
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2025-12-12T00:00:00Z,5.656,"California: day-ahead forecast's mean absolute miss, 2025-12-12 (percent)",CAL 2025-12-12
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2025-12-13T00:00:00Z,7.75,"California: day-ahead forecast's mean absolute miss, 2025-12-13 (percent)",CAL 2025-12-13
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2025-12-14T00:00:00Z,8.911,"California: day-ahead forecast's mean absolute miss, 2025-12-14 (percent)",CAL 2025-12-14
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2026-12-01T00:00:00Z,5.449,"California: day-ahead forecast's mean absolute miss, 2026-12-01 (percent)",CAL 2026-12-01
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2026-12-02T00:00:00Z,7.634,"California: day-ahead forecast's mean absolute miss, 2026-12-02 (percent)",CAL 2026-12-02
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2026-12-03T00:00:00Z,6.801,"California: day-ahead forecast's mean absolute miss, 2026-12-03 (percent)",CAL 2026-12-03
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2026-12-04T00:00:00Z,8.749,"California: day-ahead forecast's mean absolute miss, 2026-12-04 (percent)",CAL 2026-12-04
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2026-12-05T00:00:00Z,9.735,"California: day-ahead forecast's mean absolute miss, 2026-12-05 (percent)",CAL 2026-12-05
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2026-12-06T00:00:00Z,8.965,"California: day-ahead forecast's mean absolute miss, 2026-12-06 (percent)",CAL 2026-12-06
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2026-12-07T00:00:00Z,7.105,"California: day-ahead forecast's mean absolute miss, 2026-12-07 (percent)",CAL 2026-12-07
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2026-12-08T00:00:00Z,7.875,"California: day-ahead forecast's mean absolute miss, 2026-12-08 (percent)",CAL 2026-12-08
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2026-12-09T00:00:00Z,9.387,"California: day-ahead forecast's mean absolute miss, 2026-12-09 (percent)",CAL 2026-12-09
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2026-12-10T00:00:00Z,9.21,"California: day-ahead forecast's mean absolute miss, 2026-12-10 (percent)",CAL 2026-12-10
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2026-12-11T00:00:00Z,9.127,"California: day-ahead forecast's mean absolute miss, 2026-12-11 (percent)",CAL 2026-12-11
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2026-12-13T00:00:00Z,8.479,"California: day-ahead forecast's mean absolute miss, 2026-12-13 (percent)",CAL 2026-12-13
+eia930_forecast_error_daily,eia930:CAL,demand_forecast_ape_pct,2026-12-14T00:00:00Z,7.795,"California: day-ahead forecast's mean absolute miss, 2026-12-14 (percent)",CAL 2026-12-14
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2025-12-01T00:00:00Z,4.385,"the Carolinas: day-ahead forecast's mean absolute miss, 2025-12-01 (percent)",CAR 2025-12-01
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2025-12-02T00:00:00Z,3.551,"the Carolinas: day-ahead forecast's mean absolute miss, 2025-12-02 (percent)",CAR 2025-12-02
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2025-12-03T00:00:00Z,2.677,"the Carolinas: day-ahead forecast's mean absolute miss, 2025-12-03 (percent)",CAR 2025-12-03
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2025-12-04T00:00:00Z,2.64,"the Carolinas: day-ahead forecast's mean absolute miss, 2025-12-04 (percent)",CAR 2025-12-04
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2025-12-05T00:00:00Z,4.7,"the Carolinas: day-ahead forecast's mean absolute miss, 2025-12-05 (percent)",CAR 2025-12-05
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2025-12-06T00:00:00Z,2.64,"the Carolinas: day-ahead forecast's mean absolute miss, 2025-12-06 (percent)",CAR 2025-12-06
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2025-12-07T00:00:00Z,4.835,"the Carolinas: day-ahead forecast's mean absolute miss, 2025-12-07 (percent)",CAR 2025-12-07
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2025-12-08T00:00:00Z,2.648,"the Carolinas: day-ahead forecast's mean absolute miss, 2025-12-08 (percent)",CAR 2025-12-08
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2025-12-09T00:00:00Z,4.039,"the Carolinas: day-ahead forecast's mean absolute miss, 2025-12-09 (percent)",CAR 2025-12-09
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2025-12-10T00:00:00Z,2.838,"the Carolinas: day-ahead forecast's mean absolute miss, 2025-12-10 (percent)",CAR 2025-12-10
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2025-12-11T00:00:00Z,2.896,"the Carolinas: day-ahead forecast's mean absolute miss, 2025-12-11 (percent)",CAR 2025-12-11
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2025-12-12T00:00:00Z,3.138,"the Carolinas: day-ahead forecast's mean absolute miss, 2025-12-12 (percent)",CAR 2025-12-12
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2025-12-13T00:00:00Z,6.238,"the Carolinas: day-ahead forecast's mean absolute miss, 2025-12-13 (percent)",CAR 2025-12-13
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2025-12-14T00:00:00Z,4.098,"the Carolinas: day-ahead forecast's mean absolute miss, 2025-12-14 (percent)",CAR 2025-12-14
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2026-12-01T00:00:00Z,3.198,"the Carolinas: day-ahead forecast's mean absolute miss, 2026-12-01 (percent)",CAR 2026-12-01
+eia930_forecast_error_daily,eia930:CAR,demand_forecast_ape_pct,2026-12-03T00:00:00Z,1.134,"the Carolinas: day-ahead forecast's mean absolute miss, 2026-12-03 (percent)",CAR 2026-12-03
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2025-12-06T00:00:00Z,13.369,"the Central plains: day-ahead forecast's mean absolute miss, 2025-12-06 (percent)",CENT 2025-12-06
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2025-12-07T00:00:00Z,14.687,"the Central plains: day-ahead forecast's mean absolute miss, 2025-12-07 (percent)",CENT 2025-12-07
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2025-12-08T00:00:00Z,13.103,"the Central plains: day-ahead forecast's mean absolute miss, 2025-12-08 (percent)",CENT 2025-12-08
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2025-12-09T00:00:00Z,10.708,"the Central plains: day-ahead forecast's mean absolute miss, 2025-12-09 (percent)",CENT 2025-12-09
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2025-12-10T00:00:00Z,10.45,"the Central plains: day-ahead forecast's mean absolute miss, 2025-12-10 (percent)",CENT 2025-12-10
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2025-12-11T00:00:00Z,10.039,"the Central plains: day-ahead forecast's mean absolute miss, 2025-12-11 (percent)",CENT 2025-12-11
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2025-12-12T00:00:00Z,12.565,"the Central plains: day-ahead forecast's mean absolute miss, 2025-12-12 (percent)",CENT 2025-12-12
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2025-12-13T00:00:00Z,13.351,"the Central plains: day-ahead forecast's mean absolute miss, 2025-12-13 (percent)",CENT 2025-12-13
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2025-12-14T00:00:00Z,17.247,"the Central plains: day-ahead forecast's mean absolute miss, 2025-12-14 (percent)",CENT 2025-12-14
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2026-12-02T00:00:00Z,1.262,"the Central plains: day-ahead forecast's mean absolute miss, 2026-12-02 (percent)",CENT 2026-12-02
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2026-12-03T00:00:00Z,0.622,"the Central plains: day-ahead forecast's mean absolute miss, 2026-12-03 (percent)",CENT 2026-12-03
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2026-12-04T00:00:00Z,1.405,"the Central plains: day-ahead forecast's mean absolute miss, 2026-12-04 (percent)",CENT 2026-12-04
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2026-12-05T00:00:00Z,10.554,"the Central plains: day-ahead forecast's mean absolute miss, 2026-12-05 (percent)",CENT 2026-12-05
+eia930_forecast_error_daily,eia930:CENT,demand_forecast_ape_pct,2026-12-06T00:00:00Z,9.714,"the Central plains: day-ahead forecast's mean absolute miss, 2026-12-06 (percent)",CENT 2026-12-06
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2025-12-04T00:00:00Z,6.63,"Florida: day-ahead forecast's mean absolute miss, 2025-12-04 (percent)",FLA 2025-12-04
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2025-12-05T00:00:00Z,6.365,"Florida: day-ahead forecast's mean absolute miss, 2025-12-05 (percent)",FLA 2025-12-05
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2025-12-06T00:00:00Z,7.476,"Florida: day-ahead forecast's mean absolute miss, 2025-12-06 (percent)",FLA 2025-12-06
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2025-12-07T00:00:00Z,4.837,"Florida: day-ahead forecast's mean absolute miss, 2025-12-07 (percent)",FLA 2025-12-07
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2025-12-08T00:00:00Z,5.756,"Florida: day-ahead forecast's mean absolute miss, 2025-12-08 (percent)",FLA 2025-12-08
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2025-12-09T00:00:00Z,5.179,"Florida: day-ahead forecast's mean absolute miss, 2025-12-09 (percent)",FLA 2025-12-09
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2025-12-10T00:00:00Z,6.555,"Florida: day-ahead forecast's mean absolute miss, 2025-12-10 (percent)",FLA 2025-12-10
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2025-12-11T00:00:00Z,4.923,"Florida: day-ahead forecast's mean absolute miss, 2025-12-11 (percent)",FLA 2025-12-11
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2025-12-12T00:00:00Z,6.051,"Florida: day-ahead forecast's mean absolute miss, 2025-12-12 (percent)",FLA 2025-12-12
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2025-12-13T00:00:00Z,5.026,"Florida: day-ahead forecast's mean absolute miss, 2025-12-13 (percent)",FLA 2025-12-13
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2025-12-14T00:00:00Z,7.459,"Florida: day-ahead forecast's mean absolute miss, 2025-12-14 (percent)",FLA 2025-12-14
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2026-12-01T00:00:00Z,7.155,"Florida: day-ahead forecast's mean absolute miss, 2026-12-01 (percent)",FLA 2026-12-01
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2026-12-02T00:00:00Z,5.432,"Florida: day-ahead forecast's mean absolute miss, 2026-12-02 (percent)",FLA 2026-12-02
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2026-12-03T00:00:00Z,5.796,"Florida: day-ahead forecast's mean absolute miss, 2026-12-03 (percent)",FLA 2026-12-03
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2026-12-04T00:00:00Z,5.959,"Florida: day-ahead forecast's mean absolute miss, 2026-12-04 (percent)",FLA 2026-12-04
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2026-12-05T00:00:00Z,7.066,"Florida: day-ahead forecast's mean absolute miss, 2026-12-05 (percent)",FLA 2026-12-05
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2026-12-06T00:00:00Z,6.003,"Florida: day-ahead forecast's mean absolute miss, 2026-12-06 (percent)",FLA 2026-12-06
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2026-12-07T00:00:00Z,6.26,"Florida: day-ahead forecast's mean absolute miss, 2026-12-07 (percent)",FLA 2026-12-07
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2026-12-08T00:00:00Z,6.208,"Florida: day-ahead forecast's mean absolute miss, 2026-12-08 (percent)",FLA 2026-12-08
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2026-12-10T00:00:00Z,3.824,"Florida: day-ahead forecast's mean absolute miss, 2026-12-10 (percent)",FLA 2026-12-10
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2026-12-11T00:00:00Z,3.098,"Florida: day-ahead forecast's mean absolute miss, 2026-12-11 (percent)",FLA 2026-12-11
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2026-12-12T00:00:00Z,4.084,"Florida: day-ahead forecast's mean absolute miss, 2026-12-12 (percent)",FLA 2026-12-12
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2026-12-13T00:00:00Z,4.976,"Florida: day-ahead forecast's mean absolute miss, 2026-12-13 (percent)",FLA 2026-12-13
+eia930_forecast_error_daily,eia930:FLA,demand_forecast_ape_pct,2026-12-14T00:00:00Z,3.92,"Florida: day-ahead forecast's mean absolute miss, 2026-12-14 (percent)",FLA 2026-12-14
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2025-12-01T00:00:00Z,2.598,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2025-12-01 (percent)",MIDA 2025-12-01
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2025-12-02T00:00:00Z,3.913,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2025-12-02 (percent)",MIDA 2025-12-02
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2025-12-03T00:00:00Z,3.313,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2025-12-03 (percent)",MIDA 2025-12-03
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2025-12-04T00:00:00Z,2.596,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2025-12-04 (percent)",MIDA 2025-12-04
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2025-12-05T00:00:00Z,3.659,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2025-12-05 (percent)",MIDA 2025-12-05
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2025-12-06T00:00:00Z,2.866,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2025-12-06 (percent)",MIDA 2025-12-06
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2025-12-07T00:00:00Z,3.276,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2025-12-07 (percent)",MIDA 2025-12-07
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2025-12-08T00:00:00Z,3.424,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2025-12-08 (percent)",MIDA 2025-12-08
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2025-12-09T00:00:00Z,4.278,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2025-12-09 (percent)",MIDA 2025-12-09
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2025-12-10T00:00:00Z,3.97,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2025-12-10 (percent)",MIDA 2025-12-10
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2025-12-11T00:00:00Z,2.76,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2025-12-11 (percent)",MIDA 2025-12-11
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2025-12-12T00:00:00Z,2.845,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2025-12-12 (percent)",MIDA 2025-12-12
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2025-12-13T00:00:00Z,3.718,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2025-12-13 (percent)",MIDA 2025-12-13
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2025-12-14T00:00:00Z,3.348,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2025-12-14 (percent)",MIDA 2025-12-14
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2026-12-01T00:00:00Z,2.84,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2026-12-01 (percent)",MIDA 2026-12-01
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2026-12-02T00:00:00Z,2.915,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2026-12-02 (percent)",MIDA 2026-12-02
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2026-12-03T00:00:00Z,3.19,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2026-12-03 (percent)",MIDA 2026-12-03
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2026-12-04T00:00:00Z,3.668,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2026-12-04 (percent)",MIDA 2026-12-04
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2026-12-05T00:00:00Z,3.635,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2026-12-05 (percent)",MIDA 2026-12-05
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2026-12-06T00:00:00Z,5.454,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2026-12-06 (percent)",MIDA 2026-12-06
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2026-12-07T00:00:00Z,3.96,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2026-12-07 (percent)",MIDA 2026-12-07
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2026-12-08T00:00:00Z,3.675,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2026-12-08 (percent)",MIDA 2026-12-08
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2026-12-09T00:00:00Z,2.844,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2026-12-09 (percent)",MIDA 2026-12-09
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2026-12-10T00:00:00Z,2.46,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2026-12-10 (percent)",MIDA 2026-12-10
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2026-12-11T00:00:00Z,2.652,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2026-12-11 (percent)",MIDA 2026-12-11
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2026-12-12T00:00:00Z,2.65,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2026-12-12 (percent)",MIDA 2026-12-12
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2026-12-13T00:00:00Z,2.358,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2026-12-13 (percent)",MIDA 2026-12-13
+eia930_forecast_error_daily,eia930:MIDA,demand_forecast_ape_pct,2026-12-14T00:00:00Z,3.568,"the Mid-Atlantic: day-ahead forecast's mean absolute miss, 2026-12-14 (percent)",MIDA 2026-12-14
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2025-12-01T00:00:00Z,0.96,"the Midwest: day-ahead forecast's mean absolute miss, 2025-12-01 (percent)",MIDW 2025-12-01
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2025-12-02T00:00:00Z,1.054,"the Midwest: day-ahead forecast's mean absolute miss, 2025-12-02 (percent)",MIDW 2025-12-02
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2025-12-03T00:00:00Z,1.76,"the Midwest: day-ahead forecast's mean absolute miss, 2025-12-03 (percent)",MIDW 2025-12-03
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2025-12-04T00:00:00Z,1.844,"the Midwest: day-ahead forecast's mean absolute miss, 2025-12-04 (percent)",MIDW 2025-12-04
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2025-12-05T00:00:00Z,1.639,"the Midwest: day-ahead forecast's mean absolute miss, 2025-12-05 (percent)",MIDW 2025-12-05
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2025-12-06T00:00:00Z,2.773,"the Midwest: day-ahead forecast's mean absolute miss, 2025-12-06 (percent)",MIDW 2025-12-06
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2025-12-07T00:00:00Z,1.395,"the Midwest: day-ahead forecast's mean absolute miss, 2025-12-07 (percent)",MIDW 2025-12-07
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2025-12-08T00:00:00Z,1.981,"the Midwest: day-ahead forecast's mean absolute miss, 2025-12-08 (percent)",MIDW 2025-12-08
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2025-12-09T00:00:00Z,1.279,"the Midwest: day-ahead forecast's mean absolute miss, 2025-12-09 (percent)",MIDW 2025-12-09
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2025-12-10T00:00:00Z,2.804,"the Midwest: day-ahead forecast's mean absolute miss, 2025-12-10 (percent)",MIDW 2025-12-10
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2025-12-11T00:00:00Z,2.409,"the Midwest: day-ahead forecast's mean absolute miss, 2025-12-11 (percent)",MIDW 2025-12-11
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2025-12-12T00:00:00Z,1.63,"the Midwest: day-ahead forecast's mean absolute miss, 2025-12-12 (percent)",MIDW 2025-12-12
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2025-12-13T00:00:00Z,1.164,"the Midwest: day-ahead forecast's mean absolute miss, 2025-12-13 (percent)",MIDW 2025-12-13
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2025-12-14T00:00:00Z,2.349,"the Midwest: day-ahead forecast's mean absolute miss, 2025-12-14 (percent)",MIDW 2025-12-14
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2026-12-01T00:00:00Z,1.919,"the Midwest: day-ahead forecast's mean absolute miss, 2026-12-01 (percent)",MIDW 2026-12-01
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2026-12-02T00:00:00Z,2.497,"the Midwest: day-ahead forecast's mean absolute miss, 2026-12-02 (percent)",MIDW 2026-12-02
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2026-12-03T00:00:00Z,3.618,"the Midwest: day-ahead forecast's mean absolute miss, 2026-12-03 (percent)",MIDW 2026-12-03
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2026-12-04T00:00:00Z,2.168,"the Midwest: day-ahead forecast's mean absolute miss, 2026-12-04 (percent)",MIDW 2026-12-04
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2026-12-05T00:00:00Z,1.722,"the Midwest: day-ahead forecast's mean absolute miss, 2026-12-05 (percent)",MIDW 2026-12-05
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2026-12-06T00:00:00Z,1.918,"the Midwest: day-ahead forecast's mean absolute miss, 2026-12-06 (percent)",MIDW 2026-12-06
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2026-12-07T00:00:00Z,2.381,"the Midwest: day-ahead forecast's mean absolute miss, 2026-12-07 (percent)",MIDW 2026-12-07
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2026-12-08T00:00:00Z,2.484,"the Midwest: day-ahead forecast's mean absolute miss, 2026-12-08 (percent)",MIDW 2026-12-08
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2026-12-09T00:00:00Z,2.241,"the Midwest: day-ahead forecast's mean absolute miss, 2026-12-09 (percent)",MIDW 2026-12-09
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2026-12-10T00:00:00Z,2.545,"the Midwest: day-ahead forecast's mean absolute miss, 2026-12-10 (percent)",MIDW 2026-12-10
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2026-12-11T00:00:00Z,2.119,"the Midwest: day-ahead forecast's mean absolute miss, 2026-12-11 (percent)",MIDW 2026-12-11
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2026-12-12T00:00:00Z,1.991,"the Midwest: day-ahead forecast's mean absolute miss, 2026-12-12 (percent)",MIDW 2026-12-12
+eia930_forecast_error_daily,eia930:MIDW,demand_forecast_ape_pct,2026-12-13T00:00:00Z,2.75,"the Midwest: day-ahead forecast's mean absolute miss, 2026-12-13 (percent)",MIDW 2026-12-13
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2025-12-01T00:00:00Z,4.029,"New England: day-ahead forecast's mean absolute miss, 2025-12-01 (percent)",NE 2025-12-01
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2025-12-02T00:00:00Z,2.287,"New England: day-ahead forecast's mean absolute miss, 2025-12-02 (percent)",NE 2025-12-02
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2025-12-03T00:00:00Z,3.115,"New England: day-ahead forecast's mean absolute miss, 2025-12-03 (percent)",NE 2025-12-03
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2025-12-04T00:00:00Z,1.525,"New England: day-ahead forecast's mean absolute miss, 2025-12-04 (percent)",NE 2025-12-04
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2025-12-05T00:00:00Z,1.796,"New England: day-ahead forecast's mean absolute miss, 2025-12-05 (percent)",NE 2025-12-05
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2025-12-06T00:00:00Z,1.526,"New England: day-ahead forecast's mean absolute miss, 2025-12-06 (percent)",NE 2025-12-06
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2025-12-07T00:00:00Z,3.185,"New England: day-ahead forecast's mean absolute miss, 2025-12-07 (percent)",NE 2025-12-07
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2025-12-08T00:00:00Z,2.165,"New England: day-ahead forecast's mean absolute miss, 2025-12-08 (percent)",NE 2025-12-08
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2025-12-09T00:00:00Z,1.486,"New England: day-ahead forecast's mean absolute miss, 2025-12-09 (percent)",NE 2025-12-09
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2025-12-10T00:00:00Z,2.9,"New England: day-ahead forecast's mean absolute miss, 2025-12-10 (percent)",NE 2025-12-10
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2025-12-11T00:00:00Z,2.928,"New England: day-ahead forecast's mean absolute miss, 2025-12-11 (percent)",NE 2025-12-11
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2025-12-12T00:00:00Z,2.464,"New England: day-ahead forecast's mean absolute miss, 2025-12-12 (percent)",NE 2025-12-12
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2025-12-13T00:00:00Z,2.425,"New England: day-ahead forecast's mean absolute miss, 2025-12-13 (percent)",NE 2025-12-13
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2025-12-14T00:00:00Z,1.701,"New England: day-ahead forecast's mean absolute miss, 2025-12-14 (percent)",NE 2025-12-14
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2026-12-01T00:00:00Z,1.883,"New England: day-ahead forecast's mean absolute miss, 2026-12-01 (percent)",NE 2026-12-01
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2026-12-02T00:00:00Z,2.55,"New England: day-ahead forecast's mean absolute miss, 2026-12-02 (percent)",NE 2026-12-02
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2026-12-03T00:00:00Z,3.15,"New England: day-ahead forecast's mean absolute miss, 2026-12-03 (percent)",NE 2026-12-03
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2026-12-04T00:00:00Z,2.951,"New England: day-ahead forecast's mean absolute miss, 2026-12-04 (percent)",NE 2026-12-04
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2026-12-05T00:00:00Z,3.351,"New England: day-ahead forecast's mean absolute miss, 2026-12-05 (percent)",NE 2026-12-05
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2026-12-06T00:00:00Z,2.014,"New England: day-ahead forecast's mean absolute miss, 2026-12-06 (percent)",NE 2026-12-06
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2026-12-07T00:00:00Z,2.625,"New England: day-ahead forecast's mean absolute miss, 2026-12-07 (percent)",NE 2026-12-07
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2026-12-08T00:00:00Z,3.432,"New England: day-ahead forecast's mean absolute miss, 2026-12-08 (percent)",NE 2026-12-08
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2026-12-09T00:00:00Z,2.372,"New England: day-ahead forecast's mean absolute miss, 2026-12-09 (percent)",NE 2026-12-09
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2026-12-10T00:00:00Z,3.247,"New England: day-ahead forecast's mean absolute miss, 2026-12-10 (percent)",NE 2026-12-10
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2026-12-11T00:00:00Z,2.213,"New England: day-ahead forecast's mean absolute miss, 2026-12-11 (percent)",NE 2026-12-11
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2026-12-12T00:00:00Z,3.101,"New England: day-ahead forecast's mean absolute miss, 2026-12-12 (percent)",NE 2026-12-12
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2026-12-13T00:00:00Z,2.098,"New England: day-ahead forecast's mean absolute miss, 2026-12-13 (percent)",NE 2026-12-13
+eia930_forecast_error_daily,eia930:NE,demand_forecast_ape_pct,2026-12-14T00:00:00Z,1.83,"New England: day-ahead forecast's mean absolute miss, 2026-12-14 (percent)",NE 2026-12-14
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2025-12-01T00:00:00Z,4.765,"the Northwest: day-ahead forecast's mean absolute miss, 2025-12-01 (percent)",NW 2025-12-01
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2025-12-02T00:00:00Z,4.325,"the Northwest: day-ahead forecast's mean absolute miss, 2025-12-02 (percent)",NW 2025-12-02
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2025-12-03T00:00:00Z,4.094,"the Northwest: day-ahead forecast's mean absolute miss, 2025-12-03 (percent)",NW 2025-12-03
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2025-12-04T00:00:00Z,5.789,"the Northwest: day-ahead forecast's mean absolute miss, 2025-12-04 (percent)",NW 2025-12-04
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2025-12-05T00:00:00Z,5.119,"the Northwest: day-ahead forecast's mean absolute miss, 2025-12-05 (percent)",NW 2025-12-05
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2025-12-06T00:00:00Z,5.822,"the Northwest: day-ahead forecast's mean absolute miss, 2025-12-06 (percent)",NW 2025-12-06
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2025-12-07T00:00:00Z,4.64,"the Northwest: day-ahead forecast's mean absolute miss, 2025-12-07 (percent)",NW 2025-12-07
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2025-12-08T00:00:00Z,4.861,"the Northwest: day-ahead forecast's mean absolute miss, 2025-12-08 (percent)",NW 2025-12-08
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2025-12-09T00:00:00Z,4.604,"the Northwest: day-ahead forecast's mean absolute miss, 2025-12-09 (percent)",NW 2025-12-09
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2025-12-10T00:00:00Z,4.556,"the Northwest: day-ahead forecast's mean absolute miss, 2025-12-10 (percent)",NW 2025-12-10
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2025-12-11T00:00:00Z,4.541,"the Northwest: day-ahead forecast's mean absolute miss, 2025-12-11 (percent)",NW 2025-12-11
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2025-12-12T00:00:00Z,4.583,"the Northwest: day-ahead forecast's mean absolute miss, 2025-12-12 (percent)",NW 2025-12-12
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2025-12-13T00:00:00Z,5.302,"the Northwest: day-ahead forecast's mean absolute miss, 2025-12-13 (percent)",NW 2025-12-13
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2025-12-14T00:00:00Z,5.824,"the Northwest: day-ahead forecast's mean absolute miss, 2025-12-14 (percent)",NW 2025-12-14
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2026-12-01T00:00:00Z,5.314,"the Northwest: day-ahead forecast's mean absolute miss, 2026-12-01 (percent)",NW 2026-12-01
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2026-12-02T00:00:00Z,4.514,"the Northwest: day-ahead forecast's mean absolute miss, 2026-12-02 (percent)",NW 2026-12-02
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2026-12-03T00:00:00Z,5.73,"the Northwest: day-ahead forecast's mean absolute miss, 2026-12-03 (percent)",NW 2026-12-03
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2026-12-04T00:00:00Z,4.738,"the Northwest: day-ahead forecast's mean absolute miss, 2026-12-04 (percent)",NW 2026-12-04
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2026-12-05T00:00:00Z,4.271,"the Northwest: day-ahead forecast's mean absolute miss, 2026-12-05 (percent)",NW 2026-12-05
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2026-12-06T00:00:00Z,4.602,"the Northwest: day-ahead forecast's mean absolute miss, 2026-12-06 (percent)",NW 2026-12-06
+eia930_forecast_error_daily,eia930:NW,demand_forecast_ape_pct,2026-12-07T00:00:00Z,3.997,"the Northwest: day-ahead forecast's mean absolute miss, 2026-12-07 (percent)",NW 2026-12-07
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2025-12-01T00:00:00Z,2.723,"New York: day-ahead forecast's mean absolute miss, 2025-12-01 (percent)",NY 2025-12-01
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2025-12-02T00:00:00Z,2.513,"New York: day-ahead forecast's mean absolute miss, 2025-12-02 (percent)",NY 2025-12-02
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2025-12-03T00:00:00Z,1.773,"New York: day-ahead forecast's mean absolute miss, 2025-12-03 (percent)",NY 2025-12-03
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2025-12-04T00:00:00Z,1.903,"New York: day-ahead forecast's mean absolute miss, 2025-12-04 (percent)",NY 2025-12-04
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2025-12-05T00:00:00Z,4.052,"New York: day-ahead forecast's mean absolute miss, 2025-12-05 (percent)",NY 2025-12-05
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2025-12-06T00:00:00Z,1.735,"New York: day-ahead forecast's mean absolute miss, 2025-12-06 (percent)",NY 2025-12-06
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2025-12-07T00:00:00Z,1.099,"New York: day-ahead forecast's mean absolute miss, 2025-12-07 (percent)",NY 2025-12-07
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2025-12-08T00:00:00Z,4.649,"New York: day-ahead forecast's mean absolute miss, 2025-12-08 (percent)",NY 2025-12-08
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2025-12-09T00:00:00Z,4.855,"New York: day-ahead forecast's mean absolute miss, 2025-12-09 (percent)",NY 2025-12-09
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2025-12-10T00:00:00Z,2.545,"New York: day-ahead forecast's mean absolute miss, 2025-12-10 (percent)",NY 2025-12-10
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2025-12-11T00:00:00Z,3.209,"New York: day-ahead forecast's mean absolute miss, 2025-12-11 (percent)",NY 2025-12-11
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2025-12-12T00:00:00Z,4.416,"New York: day-ahead forecast's mean absolute miss, 2025-12-12 (percent)",NY 2025-12-12
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2025-12-13T00:00:00Z,3.257,"New York: day-ahead forecast's mean absolute miss, 2025-12-13 (percent)",NY 2025-12-13
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2025-12-14T00:00:00Z,4.802,"New York: day-ahead forecast's mean absolute miss, 2025-12-14 (percent)",NY 2025-12-14
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2026-12-01T00:00:00Z,2.055,"New York: day-ahead forecast's mean absolute miss, 2026-12-01 (percent)",NY 2026-12-01
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2026-12-02T00:00:00Z,1.631,"New York: day-ahead forecast's mean absolute miss, 2026-12-02 (percent)",NY 2026-12-02
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2026-12-03T00:00:00Z,1.808,"New York: day-ahead forecast's mean absolute miss, 2026-12-03 (percent)",NY 2026-12-03
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2026-12-04T00:00:00Z,1.769,"New York: day-ahead forecast's mean absolute miss, 2026-12-04 (percent)",NY 2026-12-04
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2026-12-05T00:00:00Z,2.603,"New York: day-ahead forecast's mean absolute miss, 2026-12-05 (percent)",NY 2026-12-05
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2026-12-06T00:00:00Z,2.982,"New York: day-ahead forecast's mean absolute miss, 2026-12-06 (percent)",NY 2026-12-06
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2026-12-07T00:00:00Z,2.529,"New York: day-ahead forecast's mean absolute miss, 2026-12-07 (percent)",NY 2026-12-07
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2026-12-08T00:00:00Z,1.724,"New York: day-ahead forecast's mean absolute miss, 2026-12-08 (percent)",NY 2026-12-08
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2026-12-09T00:00:00Z,2.249,"New York: day-ahead forecast's mean absolute miss, 2026-12-09 (percent)",NY 2026-12-09
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2026-12-10T00:00:00Z,2.366,"New York: day-ahead forecast's mean absolute miss, 2026-12-10 (percent)",NY 2026-12-10
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2026-12-11T00:00:00Z,1.346,"New York: day-ahead forecast's mean absolute miss, 2026-12-11 (percent)",NY 2026-12-11
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2026-12-12T00:00:00Z,1.865,"New York: day-ahead forecast's mean absolute miss, 2026-12-12 (percent)",NY 2026-12-12
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2026-12-13T00:00:00Z,3.73,"New York: day-ahead forecast's mean absolute miss, 2026-12-13 (percent)",NY 2026-12-13
+eia930_forecast_error_daily,eia930:NY,demand_forecast_ape_pct,2026-12-14T00:00:00Z,3.473,"New York: day-ahead forecast's mean absolute miss, 2026-12-14 (percent)",NY 2026-12-14
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2025-12-01T00:00:00Z,2.72,"the Southeast: day-ahead forecast's mean absolute miss, 2025-12-01 (percent)",SE 2025-12-01
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2025-12-02T00:00:00Z,3.172,"the Southeast: day-ahead forecast's mean absolute miss, 2025-12-02 (percent)",SE 2025-12-02
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2025-12-03T00:00:00Z,3.29,"the Southeast: day-ahead forecast's mean absolute miss, 2025-12-03 (percent)",SE 2025-12-03
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2025-12-04T00:00:00Z,2.963,"the Southeast: day-ahead forecast's mean absolute miss, 2025-12-04 (percent)",SE 2025-12-04
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2025-12-05T00:00:00Z,3.084,"the Southeast: day-ahead forecast's mean absolute miss, 2025-12-05 (percent)",SE 2025-12-05
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2025-12-06T00:00:00Z,2.947,"the Southeast: day-ahead forecast's mean absolute miss, 2025-12-06 (percent)",SE 2025-12-06
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2025-12-07T00:00:00Z,2.934,"the Southeast: day-ahead forecast's mean absolute miss, 2025-12-07 (percent)",SE 2025-12-07
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2025-12-08T00:00:00Z,2.757,"the Southeast: day-ahead forecast's mean absolute miss, 2025-12-08 (percent)",SE 2025-12-08
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2025-12-09T00:00:00Z,3.246,"the Southeast: day-ahead forecast's mean absolute miss, 2025-12-09 (percent)",SE 2025-12-09
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2025-12-10T00:00:00Z,2.44,"the Southeast: day-ahead forecast's mean absolute miss, 2025-12-10 (percent)",SE 2025-12-10
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2025-12-11T00:00:00Z,3.149,"the Southeast: day-ahead forecast's mean absolute miss, 2025-12-11 (percent)",SE 2025-12-11
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2025-12-12T00:00:00Z,2.964,"the Southeast: day-ahead forecast's mean absolute miss, 2025-12-12 (percent)",SE 2025-12-12
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2025-12-13T00:00:00Z,2.728,"the Southeast: day-ahead forecast's mean absolute miss, 2025-12-13 (percent)",SE 2025-12-13
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2025-12-14T00:00:00Z,3.102,"the Southeast: day-ahead forecast's mean absolute miss, 2025-12-14 (percent)",SE 2025-12-14
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2026-12-01T00:00:00Z,1.151,"the Southeast: day-ahead forecast's mean absolute miss, 2026-12-01 (percent)",SE 2026-12-01
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2026-12-02T00:00:00Z,0.964,"the Southeast: day-ahead forecast's mean absolute miss, 2026-12-02 (percent)",SE 2026-12-02
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2026-12-03T00:00:00Z,0.461,"the Southeast: day-ahead forecast's mean absolute miss, 2026-12-03 (percent)",SE 2026-12-03
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2026-12-04T00:00:00Z,1.178,"the Southeast: day-ahead forecast's mean absolute miss, 2026-12-04 (percent)",SE 2026-12-04
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2026-12-05T00:00:00Z,1.383,"the Southeast: day-ahead forecast's mean absolute miss, 2026-12-05 (percent)",SE 2026-12-05
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2026-12-06T00:00:00Z,1.028,"the Southeast: day-ahead forecast's mean absolute miss, 2026-12-06 (percent)",SE 2026-12-06
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2026-12-07T00:00:00Z,1.243,"the Southeast: day-ahead forecast's mean absolute miss, 2026-12-07 (percent)",SE 2026-12-07
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2026-12-08T00:00:00Z,3.983,"the Southeast: day-ahead forecast's mean absolute miss, 2026-12-08 (percent)",SE 2026-12-08
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2026-12-09T00:00:00Z,1.89,"the Southeast: day-ahead forecast's mean absolute miss, 2026-12-09 (percent)",SE 2026-12-09
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2026-12-10T00:00:00Z,5.007,"the Southeast: day-ahead forecast's mean absolute miss, 2026-12-10 (percent)",SE 2026-12-10
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2026-12-11T00:00:00Z,5.693,"the Southeast: day-ahead forecast's mean absolute miss, 2026-12-11 (percent)",SE 2026-12-11
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2026-12-12T00:00:00Z,1.74,"the Southeast: day-ahead forecast's mean absolute miss, 2026-12-12 (percent)",SE 2026-12-12
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2026-12-13T00:00:00Z,1.4,"the Southeast: day-ahead forecast's mean absolute miss, 2026-12-13 (percent)",SE 2026-12-13
+eia930_forecast_error_daily,eia930:SE,demand_forecast_ape_pct,2026-12-14T00:00:00Z,2.445,"the Southeast: day-ahead forecast's mean absolute miss, 2026-12-14 (percent)",SE 2026-12-14
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2025-12-01T00:00:00Z,5.361,"the Southwest: day-ahead forecast's mean absolute miss, 2025-12-01 (percent)",SW 2025-12-01
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2025-12-02T00:00:00Z,5.689,"the Southwest: day-ahead forecast's mean absolute miss, 2025-12-02 (percent)",SW 2025-12-02
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2025-12-03T00:00:00Z,5.624,"the Southwest: day-ahead forecast's mean absolute miss, 2025-12-03 (percent)",SW 2025-12-03
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2025-12-04T00:00:00Z,5.84,"the Southwest: day-ahead forecast's mean absolute miss, 2025-12-04 (percent)",SW 2025-12-04
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2025-12-05T00:00:00Z,5.672,"the Southwest: day-ahead forecast's mean absolute miss, 2025-12-05 (percent)",SW 2025-12-05
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2025-12-06T00:00:00Z,5.102,"the Southwest: day-ahead forecast's mean absolute miss, 2025-12-06 (percent)",SW 2025-12-06
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2025-12-07T00:00:00Z,5.198,"the Southwest: day-ahead forecast's mean absolute miss, 2025-12-07 (percent)",SW 2025-12-07
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2025-12-08T00:00:00Z,6.408,"the Southwest: day-ahead forecast's mean absolute miss, 2025-12-08 (percent)",SW 2025-12-08
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2025-12-09T00:00:00Z,6.362,"the Southwest: day-ahead forecast's mean absolute miss, 2025-12-09 (percent)",SW 2025-12-09
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2025-12-10T00:00:00Z,5.494,"the Southwest: day-ahead forecast's mean absolute miss, 2025-12-10 (percent)",SW 2025-12-10
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2025-12-11T00:00:00Z,5.022,"the Southwest: day-ahead forecast's mean absolute miss, 2025-12-11 (percent)",SW 2025-12-11
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2025-12-12T00:00:00Z,5.416,"the Southwest: day-ahead forecast's mean absolute miss, 2025-12-12 (percent)",SW 2025-12-12
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2025-12-13T00:00:00Z,7.09,"the Southwest: day-ahead forecast's mean absolute miss, 2025-12-13 (percent)",SW 2025-12-13
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2025-12-14T00:00:00Z,6.538,"the Southwest: day-ahead forecast's mean absolute miss, 2025-12-14 (percent)",SW 2025-12-14
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2026-12-01T00:00:00Z,5.753,"the Southwest: day-ahead forecast's mean absolute miss, 2026-12-01 (percent)",SW 2026-12-01
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2026-12-02T00:00:00Z,4.375,"the Southwest: day-ahead forecast's mean absolute miss, 2026-12-02 (percent)",SW 2026-12-02
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2026-12-03T00:00:00Z,12.724,"the Southwest: day-ahead forecast's mean absolute miss, 2026-12-03 (percent)",SW 2026-12-03
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2026-12-04T00:00:00Z,7.081,"the Southwest: day-ahead forecast's mean absolute miss, 2026-12-04 (percent)",SW 2026-12-04
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2026-12-05T00:00:00Z,8.174,"the Southwest: day-ahead forecast's mean absolute miss, 2026-12-05 (percent)",SW 2026-12-05
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2026-12-06T00:00:00Z,3.095,"the Southwest: day-ahead forecast's mean absolute miss, 2026-12-06 (percent)",SW 2026-12-06
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2026-12-07T00:00:00Z,5.218,"the Southwest: day-ahead forecast's mean absolute miss, 2026-12-07 (percent)",SW 2026-12-07
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2026-12-08T00:00:00Z,4.365,"the Southwest: day-ahead forecast's mean absolute miss, 2026-12-08 (percent)",SW 2026-12-08
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2026-12-09T00:00:00Z,9.077,"the Southwest: day-ahead forecast's mean absolute miss, 2026-12-09 (percent)",SW 2026-12-09
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2026-12-10T00:00:00Z,8.279,"the Southwest: day-ahead forecast's mean absolute miss, 2026-12-10 (percent)",SW 2026-12-10
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2026-12-11T00:00:00Z,9.237,"the Southwest: day-ahead forecast's mean absolute miss, 2026-12-11 (percent)",SW 2026-12-11
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2026-12-12T00:00:00Z,9.67,"the Southwest: day-ahead forecast's mean absolute miss, 2026-12-12 (percent)",SW 2026-12-12
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2026-12-13T00:00:00Z,3.174,"the Southwest: day-ahead forecast's mean absolute miss, 2026-12-13 (percent)",SW 2026-12-13
+eia930_forecast_error_daily,eia930:SW,demand_forecast_ape_pct,2026-12-14T00:00:00Z,4.29,"the Southwest: day-ahead forecast's mean absolute miss, 2026-12-14 (percent)",SW 2026-12-14
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2025-12-01T00:00:00Z,1.937,"Tennessee: day-ahead forecast's mean absolute miss, 2025-12-01 (percent)",TEN 2025-12-01
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2025-12-02T00:00:00Z,2.116,"Tennessee: day-ahead forecast's mean absolute miss, 2025-12-02 (percent)",TEN 2025-12-02
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2025-12-03T00:00:00Z,4.048,"Tennessee: day-ahead forecast's mean absolute miss, 2025-12-03 (percent)",TEN 2025-12-03
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2025-12-04T00:00:00Z,2.934,"Tennessee: day-ahead forecast's mean absolute miss, 2025-12-04 (percent)",TEN 2025-12-04
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2025-12-05T00:00:00Z,1.239,"Tennessee: day-ahead forecast's mean absolute miss, 2025-12-05 (percent)",TEN 2025-12-05
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2025-12-06T00:00:00Z,2.642,"Tennessee: day-ahead forecast's mean absolute miss, 2025-12-06 (percent)",TEN 2025-12-06
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2025-12-07T00:00:00Z,2.902,"Tennessee: day-ahead forecast's mean absolute miss, 2025-12-07 (percent)",TEN 2025-12-07
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2025-12-08T00:00:00Z,1.411,"Tennessee: day-ahead forecast's mean absolute miss, 2025-12-08 (percent)",TEN 2025-12-08
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2025-12-09T00:00:00Z,1.799,"Tennessee: day-ahead forecast's mean absolute miss, 2025-12-09 (percent)",TEN 2025-12-09
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2025-12-10T00:00:00Z,1.251,"Tennessee: day-ahead forecast's mean absolute miss, 2025-12-10 (percent)",TEN 2025-12-10
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2025-12-11T00:00:00Z,4.059,"Tennessee: day-ahead forecast's mean absolute miss, 2025-12-11 (percent)",TEN 2025-12-11
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2025-12-12T00:00:00Z,1.233,"Tennessee: day-ahead forecast's mean absolute miss, 2025-12-12 (percent)",TEN 2025-12-12
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2025-12-13T00:00:00Z,2.207,"Tennessee: day-ahead forecast's mean absolute miss, 2025-12-13 (percent)",TEN 2025-12-13
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2025-12-14T00:00:00Z,3.228,"Tennessee: day-ahead forecast's mean absolute miss, 2025-12-14 (percent)",TEN 2025-12-14
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2026-12-01T00:00:00Z,2.518,"Tennessee: day-ahead forecast's mean absolute miss, 2026-12-01 (percent)",TEN 2026-12-01
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2026-12-02T00:00:00Z,1.495,"Tennessee: day-ahead forecast's mean absolute miss, 2026-12-02 (percent)",TEN 2026-12-02
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2026-12-03T00:00:00Z,1.665,"Tennessee: day-ahead forecast's mean absolute miss, 2026-12-03 (percent)",TEN 2026-12-03
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2026-12-04T00:00:00Z,2.027,"Tennessee: day-ahead forecast's mean absolute miss, 2026-12-04 (percent)",TEN 2026-12-04
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2026-12-05T00:00:00Z,2.563,"Tennessee: day-ahead forecast's mean absolute miss, 2026-12-05 (percent)",TEN 2026-12-05
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2026-12-06T00:00:00Z,2.244,"Tennessee: day-ahead forecast's mean absolute miss, 2026-12-06 (percent)",TEN 2026-12-06
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2026-12-07T00:00:00Z,2.294,"Tennessee: day-ahead forecast's mean absolute miss, 2026-12-07 (percent)",TEN 2026-12-07
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2026-12-08T00:00:00Z,3.412,"Tennessee: day-ahead forecast's mean absolute miss, 2026-12-08 (percent)",TEN 2026-12-08
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2026-12-09T00:00:00Z,3.793,"Tennessee: day-ahead forecast's mean absolute miss, 2026-12-09 (percent)",TEN 2026-12-09
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2026-12-10T00:00:00Z,1.91,"Tennessee: day-ahead forecast's mean absolute miss, 2026-12-10 (percent)",TEN 2026-12-10
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2026-12-11T00:00:00Z,2.133,"Tennessee: day-ahead forecast's mean absolute miss, 2026-12-11 (percent)",TEN 2026-12-11
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2026-12-12T00:00:00Z,1.157,"Tennessee: day-ahead forecast's mean absolute miss, 2026-12-12 (percent)",TEN 2026-12-12
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2026-12-13T00:00:00Z,2.689,"Tennessee: day-ahead forecast's mean absolute miss, 2026-12-13 (percent)",TEN 2026-12-13
+eia930_forecast_error_daily,eia930:TEN,demand_forecast_ape_pct,2026-12-14T00:00:00Z,2.63,"Tennessee: day-ahead forecast's mean absolute miss, 2026-12-14 (percent)",TEN 2026-12-14
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2025-12-01T00:00:00Z,8.359,"Texas: day-ahead forecast's mean absolute miss, 2025-12-01 (percent)",TEX 2025-12-01
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2025-12-02T00:00:00Z,9.858,"Texas: day-ahead forecast's mean absolute miss, 2025-12-02 (percent)",TEX 2025-12-02
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2025-12-03T00:00:00Z,2.963,"Texas: day-ahead forecast's mean absolute miss, 2025-12-03 (percent)",TEX 2025-12-03
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2025-12-04T00:00:00Z,0.0,"Texas: day-ahead forecast's mean absolute miss, 2025-12-04 (percent)",TEX 2025-12-04
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2025-12-07T00:00:00Z,3.155,"Texas: day-ahead forecast's mean absolute miss, 2025-12-07 (percent)",TEX 2025-12-07
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2025-12-08T00:00:00Z,5.027,"Texas: day-ahead forecast's mean absolute miss, 2025-12-08 (percent)",TEX 2025-12-08
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2025-12-09T00:00:00Z,3.083,"Texas: day-ahead forecast's mean absolute miss, 2025-12-09 (percent)",TEX 2025-12-09
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2025-12-10T00:00:00Z,2.318,"Texas: day-ahead forecast's mean absolute miss, 2025-12-10 (percent)",TEX 2025-12-10
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2025-12-11T00:00:00Z,3.365,"Texas: day-ahead forecast's mean absolute miss, 2025-12-11 (percent)",TEX 2025-12-11
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2025-12-12T00:00:00Z,4.075,"Texas: day-ahead forecast's mean absolute miss, 2025-12-12 (percent)",TEX 2025-12-12
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2025-12-13T00:00:00Z,2.967,"Texas: day-ahead forecast's mean absolute miss, 2025-12-13 (percent)",TEX 2025-12-13
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2025-12-14T00:00:00Z,1.12,"Texas: day-ahead forecast's mean absolute miss, 2025-12-14 (percent)",TEX 2025-12-14
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2026-12-01T00:00:00Z,1.84,"Texas: day-ahead forecast's mean absolute miss, 2026-12-01 (percent)",TEX 2026-12-01
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2026-12-02T00:00:00Z,0.842,"Texas: day-ahead forecast's mean absolute miss, 2026-12-02 (percent)",TEX 2026-12-02
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2026-12-03T00:00:00Z,0.795,"Texas: day-ahead forecast's mean absolute miss, 2026-12-03 (percent)",TEX 2026-12-03
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2026-12-04T00:00:00Z,0.735,"Texas: day-ahead forecast's mean absolute miss, 2026-12-04 (percent)",TEX 2026-12-04
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2026-12-05T00:00:00Z,0.667,"Texas: day-ahead forecast's mean absolute miss, 2026-12-05 (percent)",TEX 2026-12-05
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2026-12-06T00:00:00Z,1.441,"Texas: day-ahead forecast's mean absolute miss, 2026-12-06 (percent)",TEX 2026-12-06
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2026-12-07T00:00:00Z,2.041,"Texas: day-ahead forecast's mean absolute miss, 2026-12-07 (percent)",TEX 2026-12-07
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2026-12-08T00:00:00Z,1.016,"Texas: day-ahead forecast's mean absolute miss, 2026-12-08 (percent)",TEX 2026-12-08
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2026-12-09T00:00:00Z,1.348,"Texas: day-ahead forecast's mean absolute miss, 2026-12-09 (percent)",TEX 2026-12-09
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2026-12-10T00:00:00Z,0.748,"Texas: day-ahead forecast's mean absolute miss, 2026-12-10 (percent)",TEX 2026-12-10
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2026-12-11T00:00:00Z,0.789,"Texas: day-ahead forecast's mean absolute miss, 2026-12-11 (percent)",TEX 2026-12-11
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2026-12-12T00:00:00Z,0.621,"Texas: day-ahead forecast's mean absolute miss, 2026-12-12 (percent)",TEX 2026-12-12
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2026-12-13T00:00:00Z,1.016,"Texas: day-ahead forecast's mean absolute miss, 2026-12-13 (percent)",TEX 2026-12-13
+eia930_forecast_error_daily,eia930:TEX,demand_forecast_ape_pct,2026-12-14T00:00:00Z,0.632,"Texas: day-ahead forecast's mean absolute miss, 2026-12-14 (percent)",TEX 2026-12-14

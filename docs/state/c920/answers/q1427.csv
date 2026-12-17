@@ -1,0 +1,44 @@
+# Chain 920, q1427: In how many European Union countries did industry use less electricity in 2024 than in 2019?
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:53Z
+# Careful: Eurostat's energy consumption in industry by activity (nrg_d_indq_n), electricity, all activities (TOTAL), MWh; countries reporting both 2019 and 2024. Only 11 of the 27 report both, and the table holds no EU total for this line, so the 11 are summed; the count says nothing of the EU as a whole. The 11: Bulgaria, Czechia, Estonia, Croatia, Ireland, Latvia, Malta, the Netherlands, Poland, Portugal and Slovenia.
+# eurostat_industry_electricity_annual: Retrieved: 20261026T053156Z (UTC) by warehouse/connectors/eurostat_industry_electricity.py; the file retrieved 2026-10-26T05:28:27Z
+# eurostat_industry_electricity_annual: Source: eurostat:nrg_d_indq_n Eurostat, Energy consumption in industry by NACE Rev. 2 activity, quantities (nrg_d_indq_n), https://ec.europa.eu/eurostat/databrowser/view/nrg_d_indq_n/default/table
+# eurostat_industry_electricity_annual: File holds 8307 rows, 2017-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 8307 rows: 8307 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_industry_electricity_annual,eurostat_industry_electricity:AT:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,24755296.0,"Austria: industry's electricity consumption, 2024 (MWh)",AT 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:BE:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,34977790.0,"Belgium: industry's electricity consumption, 2024 (MWh)",BE 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:BG:TOTAL,electricity_consumption,2019-01-01T00:00:00Z,9830298.0,"Bulgaria: industry's electricity consumption, 2019 (MWh)",BG 2019
+eurostat_industry_electricity_annual,eurostat_industry_electricity:BG:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,9063236.0,"Bulgaria: industry's electricity consumption, 2024 (MWh)",BG 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:CY:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,618660.0,"Cyprus: industry's electricity consumption, 2024 (MWh)",CY 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:CZ:TOTAL,electricity_consumption,2019-01-01T00:00:00Z,24276997.0,"Czechia: industry's electricity consumption, 2019 (MWh)",CZ 2019
+eurostat_industry_electricity_annual,eurostat_industry_electricity:CZ:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,22118424.0,"Czechia: industry's electricity consumption, 2024 (MWh)",CZ 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DE:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,190603000.0,"Germany: industry's electricity consumption, 2024 (MWh)",DE 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:DK:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,8620979.0,"Denmark: industry's electricity consumption, 2024 (MWh)",DK 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:EE:TOTAL,electricity_consumption,2019-01-01T00:00:00Z,1917280.0,"Estonia: industry's electricity consumption, 2019 (MWh)",EE 2019
+eurostat_industry_electricity_annual,eurostat_industry_electricity:EE:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,1760114.0,"Estonia: industry's electricity consumption, 2024 (MWh)",EE 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:EL:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,11594323.0,"Greece: industry's electricity consumption, 2024 (MWh)",EL 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:ES:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,68151104.0,"Spain: industry's electricity consumption, 2024 (MWh)",ES 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:FI:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,32431000.0,"Finland: industry's electricity consumption, 2024 (MWh)",FI 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:FR:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,100033105.0,"France: industry's electricity consumption, 2024 (MWh)",FR 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:HR:TOTAL,electricity_consumption,2019-01-01T00:00:00Z,3530930.0,"Croatia: industry's electricity consumption, 2019 (MWh)",HR 2019
+eurostat_industry_electricity_annual,eurostat_industry_electricity:HR:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,3470981.0,"Croatia: industry's electricity consumption, 2024 (MWh)",HR 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:HU:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,18675999.0,"Hungary: industry's electricity consumption, 2024 (MWh)",HU 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:IE:TOTAL,electricity_consumption,2019-01-01T00:00:00Z,6558899.0,"Ireland: industry's electricity consumption, 2019 (MWh)",IE 2019
+eurostat_industry_electricity_annual,eurostat_industry_electricity:IE:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,6932918.0,"Ireland: industry's electricity consumption, 2024 (MWh)",IE 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:IT:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,106632852.0,"Italy: industry's electricity consumption, 2024 (MWh)",IT 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:LT:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,3548200.0,"Lithuania: industry's electricity consumption, 2024 (MWh)",LT 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:LV:TOTAL,electricity_consumption,2019-01-01T00:00:00Z,1753884.0,"Latvia: industry's electricity consumption, 2019 (MWh)",LV 2019
+eurostat_industry_electricity_annual,eurostat_industry_electricity:LV:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,1781051.0,"Latvia: industry's electricity consumption, 2024 (MWh)",LV 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:MT:TOTAL,electricity_consumption,2019-01-01T00:00:00Z,470317.0,"Malta: industry's electricity consumption, 2019 (MWh)",MT 2019
+eurostat_industry_electricity_annual,eurostat_industry_electricity:MT:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,497035.0,"Malta: industry's electricity consumption, 2024 (MWh)",MT 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:NL:TOTAL,electricity_consumption,2019-01-01T00:00:00Z,32891183.0,"the Netherlands: industry's electricity consumption, 2019 (MWh)",NL 2019
+eurostat_industry_electricity_annual,eurostat_industry_electricity:NL:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,30464756.0,"the Netherlands: industry's electricity consumption, 2024 (MWh)",NL 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:PL:TOTAL,electricity_consumption,2019-01-01T00:00:00Z,55329785.0,"Poland: industry's electricity consumption, 2019 (MWh)",PL 2019
+eurostat_industry_electricity_annual,eurostat_industry_electricity:PL:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,53352316.0,"Poland: industry's electricity consumption, 2024 (MWh)",PL 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:PT:TOTAL,electricity_consumption,2019-01-01T00:00:00Z,16150032.0,"Portugal: industry's electricity consumption, 2019 (MWh)",PT 2019
+eurostat_industry_electricity_annual,eurostat_industry_electricity:PT:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,16972410.0,"Portugal: industry's electricity consumption, 2024 (MWh)",PT 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:RO:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,17070291.0,"Romania: industry's electricity consumption, 2024 (MWh)",RO 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:SE:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,44457753.0,"Sweden: industry's electricity consumption, 2024 (MWh)",SE 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:SI:TOTAL,electricity_consumption,2019-01-01T00:00:00Z,6417431.0,"Slovenia: industry's electricity consumption, 2019 (MWh)",SI 2019
+eurostat_industry_electricity_annual,eurostat_industry_electricity:SI:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,4838248.0,"Slovenia: industry's electricity consumption, 2024 (MWh)",SI 2024
+eurostat_industry_electricity_annual,eurostat_industry_electricity:SK:TOTAL,electricity_consumption,2024-01-01T00:00:00Z,9153000.0,"Slovakia: industry's electricity consumption, 2024 (MWh)",SK 2024

@@ -1,0 +1,163 @@
+# Chain 920, q1429: In how many states did industry pay more for its energy, per million Btu, in 2024 than in 2014, and than in 2022?
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:53Z
+# Careful: EIA's State Energy Data System, the industrial sector's average price of all the energy it buys (TEICD), dollars a million Btu, nominal, not adjusted for inflation. A state's average moves with its mix of fuels (gas, electricity, oil, coal) as well as their prices.
+# eia_seds_industrial_annual: Retrieved: 20261119T115233Z (UTC) by warehouse/connectors/eia_seds_industrial.py; 0 requests of 12
+# eia_seds_industrial_annual: Source: eia:seds_industrial U.S. Energy Information Administration, State Energy Data System (API v2, route seds), https://www.eia.gov/state/seds/
+# eia_seds_industrial_annual: File holds 30940 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_seds_industrial_annual,eia_seds_ind:TEICD:AK,price,2014-01-01T00:00:00Z,27.24,"Alaska: industry's average price of energy, 2014 (USD a million Btu)",AK 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:AK,price,2022-01-01T00:00:00Z,15.95,"Alaska: industry's average price of energy, 2022 (USD a million Btu)",AK 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:AK,price,2024-01-01T00:00:00Z,13.42,"Alaska: industry's average price of energy, 2024 (USD a million Btu)",AK 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:AL,price,2014-01-01T00:00:00Z,8.7,"Alabama: industry's average price of energy, 2014 (USD a million Btu)",AL 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:AL,price,2022-01-01T00:00:00Z,11.29,"Alabama: industry's average price of energy, 2022 (USD a million Btu)",AL 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:AL,price,2024-01-01T00:00:00Z,8.95,"Alabama: industry's average price of energy, 2024 (USD a million Btu)",AL 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:AR,price,2014-01-01T00:00:00Z,11.41,"Arkansas: industry's average price of energy, 2014 (USD a million Btu)",AR 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:AR,price,2022-01-01T00:00:00Z,14.77,"Arkansas: industry's average price of energy, 2022 (USD a million Btu)",AR 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:AR,price,2024-01-01T00:00:00Z,12.14,"Arkansas: industry's average price of energy, 2024 (USD a million Btu)",AR 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:AZ,price,2014-01-01T00:00:00Z,17.92,"Arizona: industry's average price of energy, 2014 (USD a million Btu)",AZ 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:AZ,price,2022-01-01T00:00:00Z,22.29,"Arizona: industry's average price of energy, 2022 (USD a million Btu)",AZ 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:AZ,price,2024-01-01T00:00:00Z,18.65,"Arizona: industry's average price of energy, 2024 (USD a million Btu)",AZ 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:CA,price,2014-01-01T00:00:00Z,15.32,"California: industry's average price of energy, 2014 (USD a million Btu)",CA 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:CA,price,2022-01-01T00:00:00Z,23.13,"California: industry's average price of energy, 2022 (USD a million Btu)",CA 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:CA,price,2024-01-01T00:00:00Z,23.47,"California: industry's average price of energy, 2024 (USD a million Btu)",CA 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:CO,price,2014-01-01T00:00:00Z,15.48,"Colorado: industry's average price of energy, 2014 (USD a million Btu)",CO 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:CO,price,2022-01-01T00:00:00Z,18.96,"Colorado: industry's average price of energy, 2022 (USD a million Btu)",CO 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:CO,price,2024-01-01T00:00:00Z,15.93,"Colorado: industry's average price of energy, 2024 (USD a million Btu)",CO 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:CT,price,2014-01-01T00:00:00Z,18.71,"Connecticut: industry's average price of energy, 2014 (USD a million Btu)",CT 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:CT,price,2022-01-01T00:00:00Z,22.2,"Connecticut: industry's average price of energy, 2022 (USD a million Btu)",CT 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:CT,price,2024-01-01T00:00:00Z,19.86,"Connecticut: industry's average price of energy, 2024 (USD a million Btu)",CT 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:DC,price,2014-01-01T00:00:00Z,18.67,"the District of Columbia: industry's average price of energy, 2014 (USD a million Btu)",DC 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:DC,price,2022-01-01T00:00:00Z,21.05,"the District of Columbia: industry's average price of energy, 2022 (USD a million Btu)",DC 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:DC,price,2024-01-01T00:00:00Z,20.5,"the District of Columbia: industry's average price of energy, 2024 (USD a million Btu)",DC 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:DE,price,2014-01-01T00:00:00Z,15.18,"Delaware: industry's average price of energy, 2014 (USD a million Btu)",DE 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:DE,price,2022-01-01T00:00:00Z,16.91,"Delaware: industry's average price of energy, 2022 (USD a million Btu)",DE 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:DE,price,2024-01-01T00:00:00Z,14.94,"Delaware: industry's average price of energy, 2024 (USD a million Btu)",DE 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:FL,price,2014-01-01T00:00:00Z,12.16,"Florida: industry's average price of energy, 2014 (USD a million Btu)",FL 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:FL,price,2022-01-01T00:00:00Z,15.56,"Florida: industry's average price of energy, 2022 (USD a million Btu)",FL 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:FL,price,2024-01-01T00:00:00Z,13.22,"Florida: industry's average price of energy, 2024 (USD a million Btu)",FL 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:GA,price,2014-01-01T00:00:00Z,10.02,"Georgia: industry's average price of energy, 2014 (USD a million Btu)",GA 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:GA,price,2022-01-01T00:00:00Z,13.43,"Georgia: industry's average price of energy, 2022 (USD a million Btu)",GA 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:GA,price,2024-01-01T00:00:00Z,10.57,"Georgia: industry's average price of energy, 2024 (USD a million Btu)",GA 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:HI,price,2014-01-01T00:00:00Z,51.95,"Hawaii: industry's average price of energy, 2014 (USD a million Btu)",HI 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:HI,price,2022-01-01T00:00:00Z,73.84,"Hawaii: industry's average price of energy, 2022 (USD a million Btu)",HI 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:HI,price,2024-01-01T00:00:00Z,69.49,"Hawaii: industry's average price of energy, 2024 (USD a million Btu)",HI 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:IA,price,2014-01-01T00:00:00Z,11.0,"Iowa: industry's average price of energy, 2014 (USD a million Btu)",IA 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:IA,price,2022-01-01T00:00:00Z,12.88,"Iowa: industry's average price of energy, 2022 (USD a million Btu)",IA 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:IA,price,2024-01-01T00:00:00Z,10.24,"Iowa: industry's average price of energy, 2024 (USD a million Btu)",IA 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:ID,price,2014-01-01T00:00:00Z,13.06,"Idaho: industry's average price of energy, 2014 (USD a million Btu)",ID 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:ID,price,2022-01-01T00:00:00Z,13.63,"Idaho: industry's average price of energy, 2022 (USD a million Btu)",ID 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:ID,price,2024-01-01T00:00:00Z,13.44,"Idaho: industry's average price of energy, 2024 (USD a million Btu)",ID 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:IL,price,2014-01-01T00:00:00Z,12.39,"Illinois: industry's average price of energy, 2014 (USD a million Btu)",IL 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:IL,price,2022-01-01T00:00:00Z,15.98,"Illinois: industry's average price of energy, 2022 (USD a million Btu)",IL 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:IL,price,2024-01-01T00:00:00Z,14.01,"Illinois: industry's average price of energy, 2024 (USD a million Btu)",IL 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:IN,price,2014-01-01T00:00:00Z,10.71,"Indiana: industry's average price of energy, 2014 (USD a million Btu)",IN 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:IN,price,2022-01-01T00:00:00Z,13.13,"Indiana: industry's average price of energy, 2022 (USD a million Btu)",IN 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:IN,price,2024-01-01T00:00:00Z,10.54,"Indiana: industry's average price of energy, 2024 (USD a million Btu)",IN 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:KS,price,2014-01-01T00:00:00Z,12.97,"Kansas: industry's average price of energy, 2014 (USD a million Btu)",KS 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:KS,price,2022-01-01T00:00:00Z,15.3,"Kansas: industry's average price of energy, 2022 (USD a million Btu)",KS 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:KS,price,2024-01-01T00:00:00Z,11.23,"Kansas: industry's average price of energy, 2024 (USD a million Btu)",KS 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:KY,price,2014-01-01T00:00:00Z,11.85,"Kentucky: industry's average price of energy, 2014 (USD a million Btu)",KY 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:KY,price,2022-01-01T00:00:00Z,14.31,"Kentucky: industry's average price of energy, 2022 (USD a million Btu)",KY 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:KY,price,2024-01-01T00:00:00Z,10.65,"Kentucky: industry's average price of energy, 2024 (USD a million Btu)",KY 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:LA,price,2014-01-01T00:00:00Z,11.52,"Louisiana: industry's average price of energy, 2014 (USD a million Btu)",LA 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:LA,price,2022-01-01T00:00:00Z,11.25,"Louisiana: industry's average price of energy, 2022 (USD a million Btu)",LA 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:LA,price,2024-01-01T00:00:00Z,7.39,"Louisiana: industry's average price of energy, 2024 (USD a million Btu)",LA 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MA,price,2014-01-01T00:00:00Z,21.58,"Massachusetts: industry's average price of energy, 2014 (USD a million Btu)",MA 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MA,price,2022-01-01T00:00:00Z,26.07,"Massachusetts: industry's average price of energy, 2022 (USD a million Btu)",MA 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MA,price,2024-01-01T00:00:00Z,24.57,"Massachusetts: industry's average price of energy, 2024 (USD a million Btu)",MA 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MD,price,2014-01-01T00:00:00Z,15.59,"Maryland: industry's average price of energy, 2014 (USD a million Btu)",MD 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MD,price,2022-01-01T00:00:00Z,20.26,"Maryland: industry's average price of energy, 2022 (USD a million Btu)",MD 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MD,price,2024-01-01T00:00:00Z,18.64,"Maryland: industry's average price of energy, 2024 (USD a million Btu)",MD 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:ME,price,2014-01-01T00:00:00Z,10.14,"Maine: industry's average price of energy, 2014 (USD a million Btu)",ME 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:ME,price,2022-01-01T00:00:00Z,13.73,"Maine: industry's average price of energy, 2022 (USD a million Btu)",ME 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:ME,price,2024-01-01T00:00:00Z,11.76,"Maine: industry's average price of energy, 2024 (USD a million Btu)",ME 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MI,price,2014-01-01T00:00:00Z,12.86,"Michigan: industry's average price of energy, 2014 (USD a million Btu)",MI 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MI,price,2022-01-01T00:00:00Z,14.47,"Michigan: industry's average price of energy, 2022 (USD a million Btu)",MI 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MI,price,2024-01-01T00:00:00Z,13.21,"Michigan: industry's average price of energy, 2024 (USD a million Btu)",MI 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MN,price,2014-01-01T00:00:00Z,12.8,"Minnesota: industry's average price of energy, 2014 (USD a million Btu)",MN 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MN,price,2022-01-01T00:00:00Z,16.02,"Minnesota: industry's average price of energy, 2022 (USD a million Btu)",MN 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MN,price,2024-01-01T00:00:00Z,13.18,"Minnesota: industry's average price of energy, 2024 (USD a million Btu)",MN 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MO,price,2014-01-01T00:00:00Z,13.74,"Missouri: industry's average price of energy, 2014 (USD a million Btu)",MO 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MO,price,2022-01-01T00:00:00Z,17.22,"Missouri: industry's average price of energy, 2022 (USD a million Btu)",MO 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MO,price,2024-01-01T00:00:00Z,14.93,"Missouri: industry's average price of energy, 2024 (USD a million Btu)",MO 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MS,price,2014-01-01T00:00:00Z,10.89,"Mississippi: industry's average price of energy, 2014 (USD a million Btu)",MS 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MS,price,2022-01-01T00:00:00Z,11.96,"Mississippi: industry's average price of energy, 2022 (USD a million Btu)",MS 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MS,price,2024-01-01T00:00:00Z,9.35,"Mississippi: industry's average price of energy, 2024 (USD a million Btu)",MS 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MT,price,2014-01-01T00:00:00Z,14.75,"Montana: industry's average price of energy, 2014 (USD a million Btu)",MT 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MT,price,2022-01-01T00:00:00Z,16.97,"Montana: industry's average price of energy, 2022 (USD a million Btu)",MT 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:MT,price,2024-01-01T00:00:00Z,14.68,"Montana: industry's average price of energy, 2024 (USD a million Btu)",MT 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NC,price,2014-01-01T00:00:00Z,13.08,"North Carolina: industry's average price of energy, 2014 (USD a million Btu)",NC 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NC,price,2022-01-01T00:00:00Z,14.25,"North Carolina: industry's average price of energy, 2022 (USD a million Btu)",NC 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NC,price,2024-01-01T00:00:00Z,13.29,"North Carolina: industry's average price of energy, 2024 (USD a million Btu)",NC 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:ND,price,2014-01-01T00:00:00Z,12.48,"North Dakota: industry's average price of energy, 2014 (USD a million Btu)",ND 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:ND,price,2022-01-01T00:00:00Z,12.87,"North Dakota: industry's average price of energy, 2022 (USD a million Btu)",ND 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:ND,price,2024-01-01T00:00:00Z,10.51,"North Dakota: industry's average price of energy, 2024 (USD a million Btu)",ND 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NE,price,2014-01-01T00:00:00Z,12.01,"Nebraska: industry's average price of energy, 2014 (USD a million Btu)",NE 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NE,price,2022-01-01T00:00:00Z,14.27,"Nebraska: industry's average price of energy, 2022 (USD a million Btu)",NE 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NE,price,2024-01-01T00:00:00Z,11.13,"Nebraska: industry's average price of energy, 2024 (USD a million Btu)",NE 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NH,price,2014-01-01T00:00:00Z,19.66,"New Hampshire: industry's average price of energy, 2014 (USD a million Btu)",NH 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NH,price,2022-01-01T00:00:00Z,24.87,"New Hampshire: industry's average price of energy, 2022 (USD a million Btu)",NH 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NH,price,2024-01-01T00:00:00Z,22.84,"New Hampshire: industry's average price of energy, 2024 (USD a million Btu)",NH 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NJ,price,2014-01-01T00:00:00Z,23.22,"New Jersey: industry's average price of energy, 2014 (USD a million Btu)",NJ 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NJ,price,2022-01-01T00:00:00Z,22.36,"New Jersey: industry's average price of energy, 2022 (USD a million Btu)",NJ 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NJ,price,2024-01-01T00:00:00Z,20.43,"New Jersey: industry's average price of energy, 2024 (USD a million Btu)",NJ 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NM,price,2014-01-01T00:00:00Z,18.38,"New Mexico: industry's average price of energy, 2014 (USD a million Btu)",NM 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NM,price,2022-01-01T00:00:00Z,21.52,"New Mexico: industry's average price of energy, 2022 (USD a million Btu)",NM 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NM,price,2024-01-01T00:00:00Z,16.97,"New Mexico: industry's average price of energy, 2024 (USD a million Btu)",NM 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NV,price,2014-01-01T00:00:00Z,18.23,"Nevada: industry's average price of energy, 2014 (USD a million Btu)",NV 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NV,price,2022-01-01T00:00:00Z,21.85,"Nevada: industry's average price of energy, 2022 (USD a million Btu)",NV 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NV,price,2024-01-01T00:00:00Z,20.29,"Nevada: industry's average price of energy, 2024 (USD a million Btu)",NV 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NY,price,2014-01-01T00:00:00Z,14.5,"New York: industry's average price of energy, 2014 (USD a million Btu)",NY 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NY,price,2022-01-01T00:00:00Z,18.18,"New York: industry's average price of energy, 2022 (USD a million Btu)",NY 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:NY,price,2024-01-01T00:00:00Z,17.73,"New York: industry's average price of energy, 2024 (USD a million Btu)",NY 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:OH,price,2014-01-01T00:00:00Z,11.81,"Ohio: industry's average price of energy, 2014 (USD a million Btu)",OH 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:OH,price,2022-01-01T00:00:00Z,15.06,"Ohio: industry's average price of energy, 2022 (USD a million Btu)",OH 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:OH,price,2024-01-01T00:00:00Z,12.52,"Ohio: industry's average price of energy, 2024 (USD a million Btu)",OH 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:OK,price,2014-01-01T00:00:00Z,12.06,"Oklahoma: industry's average price of energy, 2014 (USD a million Btu)",OK 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:OK,price,2022-01-01T00:00:00Z,12.86,"Oklahoma: industry's average price of energy, 2022 (USD a million Btu)",OK 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:OK,price,2024-01-01T00:00:00Z,8.61,"Oklahoma: industry's average price of energy, 2024 (USD a million Btu)",OK 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:OR,price,2014-01-01T00:00:00Z,11.97,"Oregon: industry's average price of energy, 2014 (USD a million Btu)",OR 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:OR,price,2022-01-01T00:00:00Z,14.25,"Oregon: industry's average price of energy, 2022 (USD a million Btu)",OR 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:OR,price,2024-01-01T00:00:00Z,14.2,"Oregon: industry's average price of energy, 2024 (USD a million Btu)",OR 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:PA,price,2014-01-01T00:00:00Z,13.14,"Pennsylvania: industry's average price of energy, 2014 (USD a million Btu)",PA 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:PA,price,2022-01-01T00:00:00Z,15.0,"Pennsylvania: industry's average price of energy, 2022 (USD a million Btu)",PA 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:PA,price,2024-01-01T00:00:00Z,12.52,"Pennsylvania: industry's average price of energy, 2024 (USD a million Btu)",PA 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:RI,price,2014-01-01T00:00:00Z,18.9,"Rhode Island: industry's average price of energy, 2014 (USD a million Btu)",RI 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:RI,price,2022-01-01T00:00:00Z,21.29,"Rhode Island: industry's average price of energy, 2022 (USD a million Btu)",RI 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:RI,price,2024-01-01T00:00:00Z,21.52,"Rhode Island: industry's average price of energy, 2024 (USD a million Btu)",RI 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:SC,price,2014-01-01T00:00:00Z,11.34,"South Carolina: industry's average price of energy, 2014 (USD a million Btu)",SC 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:SC,price,2022-01-01T00:00:00Z,13.3,"South Carolina: industry's average price of energy, 2022 (USD a million Btu)",SC 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:SC,price,2024-01-01T00:00:00Z,10.86,"South Carolina: industry's average price of energy, 2024 (USD a million Btu)",SC 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:SD,price,2014-01-01T00:00:00Z,12.25,"South Dakota: industry's average price of energy, 2014 (USD a million Btu)",SD 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:SD,price,2022-01-01T00:00:00Z,13.89,"South Dakota: industry's average price of energy, 2022 (USD a million Btu)",SD 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:SD,price,2024-01-01T00:00:00Z,10.78,"South Dakota: industry's average price of energy, 2024 (USD a million Btu)",SD 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:TN,price,2014-01-01T00:00:00Z,11.62,"Tennessee: industry's average price of energy, 2014 (USD a million Btu)",TN 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:TN,price,2022-01-01T00:00:00Z,12.82,"Tennessee: industry's average price of energy, 2022 (USD a million Btu)",TN 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:TN,price,2024-01-01T00:00:00Z,9.75,"Tennessee: industry's average price of energy, 2024 (USD a million Btu)",TN 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:TX,price,2014-01-01T00:00:00Z,12.96,"Texas: industry's average price of energy, 2014 (USD a million Btu)",TX 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:TX,price,2022-01-01T00:00:00Z,13.19,"Texas: industry's average price of energy, 2022 (USD a million Btu)",TX 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:TX,price,2024-01-01T00:00:00Z,9.11,"Texas: industry's average price of energy, 2024 (USD a million Btu)",TX 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:US,price,2014-01-01T00:00:00Z,12.72,"the US: industry's average price of energy, 2014 (USD a million Btu)",US 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:US,price,2022-01-01T00:00:00Z,14.53,"the US: industry's average price of energy, 2022 (USD a million Btu)",US 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:US,price,2024-01-01T00:00:00Z,11.53,"the US: industry's average price of energy, 2024 (USD a million Btu)",US 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:UT,price,2014-01-01T00:00:00Z,14.21,"Utah: industry's average price of energy, 2014 (USD a million Btu)",UT 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:UT,price,2022-01-01T00:00:00Z,17.51,"Utah: industry's average price of energy, 2022 (USD a million Btu)",UT 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:UT,price,2024-01-01T00:00:00Z,16.66,"Utah: industry's average price of energy, 2024 (USD a million Btu)",UT 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:VA,price,2014-01-01T00:00:00Z,11.04,"Virginia: industry's average price of energy, 2014 (USD a million Btu)",VA 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:VA,price,2022-01-01T00:00:00Z,12.78,"Virginia: industry's average price of energy, 2022 (USD a million Btu)",VA 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:VA,price,2024-01-01T00:00:00Z,10.92,"Virginia: industry's average price of energy, 2024 (USD a million Btu)",VA 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:VT,price,2014-01-01T00:00:00Z,22.0,"Vermont: industry's average price of energy, 2014 (USD a million Btu)",VT 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:VT,price,2022-01-01T00:00:00Z,25.18,"Vermont: industry's average price of energy, 2022 (USD a million Btu)",VT 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:VT,price,2024-01-01T00:00:00Z,22.06,"Vermont: industry's average price of energy, 2024 (USD a million Btu)",VT 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:WA,price,2014-01-01T00:00:00Z,10.57,"Washington: industry's average price of energy, 2014 (USD a million Btu)",WA 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:WA,price,2022-01-01T00:00:00Z,14.6,"Washington: industry's average price of energy, 2022 (USD a million Btu)",WA 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:WA,price,2024-01-01T00:00:00Z,14.18,"Washington: industry's average price of energy, 2024 (USD a million Btu)",WA 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:WI,price,2014-01-01T00:00:00Z,13.19,"Wisconsin: industry's average price of energy, 2014 (USD a million Btu)",WI 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:WI,price,2022-01-01T00:00:00Z,15.66,"Wisconsin: industry's average price of energy, 2022 (USD a million Btu)",WI 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:WI,price,2024-01-01T00:00:00Z,13.5,"Wisconsin: industry's average price of energy, 2024 (USD a million Btu)",WI 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:WV,price,2014-01-01T00:00:00Z,14.35,"West Virginia: industry's average price of energy, 2014 (USD a million Btu)",WV 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:WV,price,2022-01-01T00:00:00Z,16.73,"West Virginia: industry's average price of energy, 2022 (USD a million Btu)",WV 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:WV,price,2024-01-01T00:00:00Z,15.72,"West Virginia: industry's average price of energy, 2024 (USD a million Btu)",WV 2024
+eia_seds_industrial_annual,eia_seds_ind:TEICD:WY,price,2014-01-01T00:00:00Z,13.12,"Wyoming: industry's average price of energy, 2014 (USD a million Btu)",WY 2014
+eia_seds_industrial_annual,eia_seds_ind:TEICD:WY,price,2022-01-01T00:00:00Z,14.39,"Wyoming: industry's average price of energy, 2022 (USD a million Btu)",WY 2022
+eia_seds_industrial_annual,eia_seds_ind:TEICD:WY,price,2024-01-01T00:00:00Z,11.37,"Wyoming: industry's average price of energy, 2024 (USD a million Btu)",WY 2024

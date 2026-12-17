@@ -1,0 +1,96 @@
+# Chain 920, q1437: In how many of EIA's 13 regions was October 2026 warmer than every October from 2018 to 2025?
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:54Z
+# Careful: The ERW's hourly temperature of each EIA region, its weather stations weighted by county population, October by UTC hour; an hour is written only when every station of the region reports, so a region's October is held only with 90% of its 744 hours or more. October 2026 is held for only 5 of the 13 regions; the other 8 are not counted either way.
+# region_weather_hourly: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# region_weather_hourly: Source: erw:region_weather_hourly the ERW's weighted means of noaa_region_station_hourly_<year>, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/region_weather.md
+# region_weather_hourly: File holds 879553 rows, one snapshot; the previous file held 825005 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+region_weather_hourly,eia930:CAL,temperature_f,2018-10-01T00:00:00Z,67.00681451612903,"California: mean temperature over October's held hours, 2018 (F)",CAL 2018
+region_weather_hourly,eia930:CAL,temperature_f,2019-10-01T00:00:00Z,67.29872968980797,"California: mean temperature over October's held hours, 2019 (F)",CAL 2019
+region_weather_hourly,eia930:CAL,temperature_f,2020-10-01T00:00:00Z,70.25081267217631,"California: mean temperature over October's held hours, 2020 (F)",CAL 2020
+region_weather_hourly,eia930:CAL,temperature_f,2021-10-01T00:00:00Z,65.06288043478261,"California: mean temperature over October's held hours, 2021 (F)",CAL 2021
+region_weather_hourly,eia930:CAL,temperature_f,2022-10-01T00:00:00Z,67.32209064327485,"California: mean temperature over October's held hours, 2022 (F)",CAL 2022
+region_weather_hourly,eia930:CAL,temperature_f,2023-10-01T00:00:00Z,67.65779569892473,"California: mean temperature over October's held hours, 2023 (F)",CAL 2023
+region_weather_hourly,eia930:CAL,temperature_f,2024-10-01T00:00:00Z,67.48322580645161,"California: mean temperature over October's held hours, 2024 (F)",CAL 2024
+region_weather_hourly,eia930:CAL,temperature_f,2025-10-01T00:00:00Z,65.4425476839237,"California: mean temperature over October's held hours, 2025 (F)",CAL 2025
+region_weather_hourly,eia930:CAL,temperature_f,2026-10-01T00:00:00Z,70.72428763440861,"California: mean temperature over October's held hours, 2026 (F)",CAL 2026
+region_weather_hourly,eia930:CAR,temperature_f,2021-10-01T00:00:00Z,66.61119533527696,"the Carolinas: mean temperature over October's held hours, 2021 (F)",CAR 2021
+region_weather_hourly,eia930:CAR,temperature_f,2023-10-01T00:00:00Z,63.20414464534075,"the Carolinas: mean temperature over October's held hours, 2023 (F)",CAR 2023
+region_weather_hourly,eia930:CAR,temperature_f,2024-10-01T00:00:00Z,63.497818930041156,"the Carolinas: mean temperature over October's held hours, 2024 (F)",CAR 2024
+region_weather_hourly,eia930:CENT,temperature_f,2018-10-01T00:00:00Z,57.814274193548385,"the Central plains: mean temperature over October's held hours, 2018 (F)",CENT 2018
+region_weather_hourly,eia930:CENT,temperature_f,2019-10-01T00:00:00Z,55.30911111111111,"the Central plains: mean temperature over October's held hours, 2019 (F)",CENT 2019
+region_weather_hourly,eia930:CENT,temperature_f,2020-10-01T00:00:00Z,56.4496,"the Central plains: mean temperature over October's held hours, 2020 (F)",CENT 2020
+region_weather_hourly,eia930:CENT,temperature_f,2021-10-01T00:00:00Z,61.94227536231884,"the Central plains: mean temperature over October's held hours, 2021 (F)",CENT 2021
+region_weather_hourly,eia930:CENT,temperature_f,2022-10-01T00:00:00Z,59.823447332421345,"the Central plains: mean temperature over October's held hours, 2022 (F)",CENT 2022
+region_weather_hourly,eia930:CENT,temperature_f,2023-10-01T00:00:00Z,60.36452449567724,"the Central plains: mean temperature over October's held hours, 2023 (F)",CENT 2023
+region_weather_hourly,eia930:CENT,temperature_f,2024-10-01T00:00:00Z,66.25094133697135,"the Central plains: mean temperature over October's held hours, 2024 (F)",CENT 2024
+region_weather_hourly,eia930:FLA,temperature_f,2018-10-01T00:00:00Z,78.89075675675676,"Florida: mean temperature over October's held hours, 2018 (F)",FLA 2018
+region_weather_hourly,eia930:FLA,temperature_f,2019-10-01T00:00:00Z,80.26487804878049,"Florida: mean temperature over October's held hours, 2019 (F)",FLA 2019
+region_weather_hourly,eia930:FLA,temperature_f,2020-10-01T00:00:00Z,79.31045392022008,"Florida: mean temperature over October's held hours, 2020 (F)",FLA 2020
+region_weather_hourly,eia930:FLA,temperature_f,2021-10-01T00:00:00Z,78.57041948579162,"Florida: mean temperature over October's held hours, 2021 (F)",FLA 2021
+region_weather_hourly,eia930:FLA,temperature_f,2023-10-01T00:00:00Z,77.11668956043955,"Florida: mean temperature over October's held hours, 2023 (F)",FLA 2023
+region_weather_hourly,eia930:FLA,temperature_f,2024-10-01T00:00:00Z,77.24867418899859,"Florida: mean temperature over October's held hours, 2024 (F)",FLA 2024
+region_weather_hourly,eia930:FLA,temperature_f,2025-10-01T00:00:00Z,76.80783197831978,"Florida: mean temperature over October's held hours, 2025 (F)",FLA 2025
+region_weather_hourly,eia930:MIDA,temperature_f,2018-10-01T00:00:00Z,56.153351955307265,"the Mid-Atlantic: mean temperature over October's held hours, 2018 (F)",MIDA 2018
+region_weather_hourly,eia930:MIDA,temperature_f,2019-10-01T00:00:00Z,58.14028806584362,"the Mid-Atlantic: mean temperature over October's held hours, 2019 (F)",MIDA 2019
+region_weather_hourly,eia930:MIDA,temperature_f,2020-10-01T00:00:00Z,55.61689189189189,"the Mid-Atlantic: mean temperature over October's held hours, 2020 (F)",MIDA 2020
+region_weather_hourly,eia930:MIDA,temperature_f,2021-10-01T00:00:00Z,61.51619047619048,"the Mid-Atlantic: mean temperature over October's held hours, 2021 (F)",MIDA 2021
+region_weather_hourly,eia930:MIDA,temperature_f,2022-10-01T00:00:00Z,55.0383584131327,"the Mid-Atlantic: mean temperature over October's held hours, 2022 (F)",MIDA 2022
+region_weather_hourly,eia930:MIDA,temperature_f,2023-10-01T00:00:00Z,58.641152777777776,"the Mid-Atlantic: mean temperature over October's held hours, 2023 (F)",MIDA 2023
+region_weather_hourly,eia930:MIDA,temperature_f,2024-10-01T00:00:00Z,59.80980281690141,"the Mid-Atlantic: mean temperature over October's held hours, 2024 (F)",MIDA 2024
+region_weather_hourly,eia930:MIDW,temperature_f,2018-10-01T00:00:00Z,53.77436827956989,"the Midwest: mean temperature over October's held hours, 2018 (F)",MIDW 2018
+region_weather_hourly,eia930:MIDW,temperature_f,2019-10-01T00:00:00Z,54.06131614654003,"the Midwest: mean temperature over October's held hours, 2019 (F)",MIDW 2019
+region_weather_hourly,eia930:MIDW,temperature_f,2021-10-01T00:00:00Z,60.20076612903226,"the Midwest: mean temperature over October's held hours, 2021 (F)",MIDW 2021
+region_weather_hourly,eia930:MIDW,temperature_f,2022-10-01T00:00:00Z,54.5966847090663,"the Midwest: mean temperature over October's held hours, 2022 (F)",MIDW 2022
+region_weather_hourly,eia930:MIDW,temperature_f,2023-10-01T00:00:00Z,56.805658602150544,"the Midwest: mean temperature over October's held hours, 2023 (F)",MIDW 2023
+region_weather_hourly,eia930:NE,temperature_f,2018-10-01T00:00:00Z,51.34024193548387,"New England: mean temperature over October's held hours, 2018 (F)",NE 2018
+region_weather_hourly,eia930:NE,temperature_f,2020-10-01T00:00:00Z,52.82601156069364,"New England: mean temperature over October's held hours, 2020 (F)",NE 2020
+region_weather_hourly,eia930:NE,temperature_f,2021-10-01T00:00:00Z,58.048250728862975,"New England: mean temperature over October's held hours, 2021 (F)",NE 2021
+region_weather_hourly,eia930:NE,temperature_f,2022-10-01T00:00:00Z,53.611616438356165,"New England: mean temperature over October's held hours, 2022 (F)",NE 2022
+region_weather_hourly,eia930:NE,temperature_f,2024-10-01T00:00:00Z,53.70618364418938,"New England: mean temperature over October's held hours, 2024 (F)",NE 2024
+region_weather_hourly,eia930:NE,temperature_f,2025-10-01T00:00:00Z,53.49966850828729,"New England: mean temperature over October's held hours, 2025 (F)",NE 2025
+region_weather_hourly,eia930:NW,temperature_f,2018-10-01T00:00:00Z,53.58404401650619,"the Northwest: mean temperature over October's held hours, 2018 (F)",NW 2018
+region_weather_hourly,eia930:NW,temperature_f,2020-10-01T00:00:00Z,55.328454301075276,"the Northwest: mean temperature over October's held hours, 2020 (F)",NW 2020
+region_weather_hourly,eia930:NW,temperature_f,2021-10-01T00:00:00Z,54.26688768606225,"the Northwest: mean temperature over October's held hours, 2021 (F)",NW 2021
+region_weather_hourly,eia930:NW,temperature_f,2022-10-01T00:00:00Z,57.37170337738619,"the Northwest: mean temperature over October's held hours, 2022 (F)",NW 2022
+region_weather_hourly,eia930:NW,temperature_f,2023-10-01T00:00:00Z,55.627273972602744,"the Northwest: mean temperature over October's held hours, 2023 (F)",NW 2023
+region_weather_hourly,eia930:NW,temperature_f,2024-10-01T00:00:00Z,59.2005027173913,"the Northwest: mean temperature over October's held hours, 2024 (F)",NW 2024
+region_weather_hourly,eia930:NW,temperature_f,2025-10-01T00:00:00Z,55.386723163841815,"the Northwest: mean temperature over October's held hours, 2025 (F)",NW 2025
+region_weather_hourly,eia930:NY,temperature_f,2018-10-01T00:00:00Z,56.22211021505376,"New York: mean temperature over October's held hours, 2018 (F)",NY 2018
+region_weather_hourly,eia930:NY,temperature_f,2019-10-01T00:00:00Z,58.148118279569886,"New York: mean temperature over October's held hours, 2019 (F)",NY 2019
+region_weather_hourly,eia930:NY,temperature_f,2020-10-01T00:00:00Z,56.725785123966936,"New York: mean temperature over October's held hours, 2020 (F)",NY 2020
+region_weather_hourly,eia930:NY,temperature_f,2021-10-01T00:00:00Z,61.717346101231186,"New York: mean temperature over October's held hours, 2021 (F)",NY 2021
+region_weather_hourly,eia930:NY,temperature_f,2022-10-01T00:00:00Z,56.00678571428572,"New York: mean temperature over October's held hours, 2022 (F)",NY 2022
+region_weather_hourly,eia930:NY,temperature_f,2023-10-01T00:00:00Z,59.38486559139785,"New York: mean temperature over October's held hours, 2023 (F)",NY 2023
+region_weather_hourly,eia930:NY,temperature_f,2024-10-01T00:00:00Z,58.575301542777005,"New York: mean temperature over October's held hours, 2024 (F)",NY 2024
+region_weather_hourly,eia930:NY,temperature_f,2025-10-01T00:00:00Z,57.465537634408605,"New York: mean temperature over October's held hours, 2025 (F)",NY 2025
+region_weather_hourly,eia930:NY,temperature_f,2026-10-01T00:00:00Z,57.88057182705719,"New York: mean temperature over October's held hours, 2026 (F)",NY 2026
+region_weather_hourly,eia930:SE,temperature_f,2018-10-01T00:00:00Z,66.94156472261736,"the Southeast: mean temperature over October's held hours, 2018 (F)",SE 2018
+region_weather_hourly,eia930:SE,temperature_f,2019-10-01T00:00:00Z,67.85322972972973,"the Southeast: mean temperature over October's held hours, 2019 (F)",SE 2019
+region_weather_hourly,eia930:SE,temperature_f,2020-10-01T00:00:00Z,66.59294871794872,"the Southeast: mean temperature over October's held hours, 2020 (F)",SE 2020
+region_weather_hourly,eia930:SE,temperature_f,2021-10-01T00:00:00Z,66.03441340782123,"the Southeast: mean temperature over October's held hours, 2021 (F)",SE 2021
+region_weather_hourly,eia930:SE,temperature_f,2022-10-01T00:00:00Z,60.47852819807428,"the Southeast: mean temperature over October's held hours, 2022 (F)",SE 2022
+region_weather_hourly,eia930:SE,temperature_f,2023-10-01T00:00:00Z,64.22675786593707,"the Southeast: mean temperature over October's held hours, 2023 (F)",SE 2023
+region_weather_hourly,eia930:SE,temperature_f,2024-10-01T00:00:00Z,65.5935294117647,"the Southeast: mean temperature over October's held hours, 2024 (F)",SE 2024
+region_weather_hourly,eia930:SE,temperature_f,2026-10-01T00:00:00Z,66.76751814223512,"the Southeast: mean temperature over October's held hours, 2026 (F)",SE 2026
+region_weather_hourly,eia930:SW,temperature_f,2018-10-01T00:00:00Z,70.05499999999999,"the Southwest: mean temperature over October's held hours, 2018 (F)",SW 2018
+region_weather_hourly,eia930:SW,temperature_f,2019-10-01T00:00:00Z,71.87114247311828,"the Southwest: mean temperature over October's held hours, 2019 (F)",SW 2019
+region_weather_hourly,eia930:SW,temperature_f,2020-10-01T00:00:00Z,76.21102150537635,"the Southwest: mean temperature over October's held hours, 2020 (F)",SW 2020
+region_weather_hourly,eia930:SW,temperature_f,2021-10-01T00:00:00Z,71.60474462365592,"the Southwest: mean temperature over October's held hours, 2021 (F)",SW 2021
+region_weather_hourly,eia930:SW,temperature_f,2022-10-01T00:00:00Z,72.50763440860216,"the Southwest: mean temperature over October's held hours, 2022 (F)",SW 2022
+region_weather_hourly,eia930:SW,temperature_f,2023-10-01T00:00:00Z,77.43380376344086,"the Southwest: mean temperature over October's held hours, 2023 (F)",SW 2023
+region_weather_hourly,eia930:SW,temperature_f,2024-10-01T00:00:00Z,80.15701612903226,"the Southwest: mean temperature over October's held hours, 2024 (F)",SW 2024
+region_weather_hourly,eia930:SW,temperature_f,2025-10-01T00:00:00Z,74.83022849462365,"the Southwest: mean temperature over October's held hours, 2025 (F)",SW 2025
+region_weather_hourly,eia930:SW,temperature_f,2026-10-01T00:00:00Z,74.92639784946236,"the Southwest: mean temperature over October's held hours, 2026 (F)",SW 2026
+region_weather_hourly,eia930:TEN,temperature_f,2018-10-01T00:00:00Z,63.324599708879184,"Tennessee: mean temperature over October's held hours, 2018 (F)",TEN 2018
+region_weather_hourly,eia930:TEN,temperature_f,2019-10-01T00:00:00Z,63.73657593123209,"Tennessee: mean temperature over October's held hours, 2019 (F)",TEN 2019
+region_weather_hourly,eia930:TEN,temperature_f,2020-10-01T00:00:00Z,61.98844086021506,"Tennessee: mean temperature over October's held hours, 2020 (F)",TEN 2020
+region_weather_hourly,eia930:TEN,temperature_f,2021-10-01T00:00:00Z,64.12262150220913,"Tennessee: mean temperature over October's held hours, 2021 (F)",TEN 2021
+region_weather_hourly,eia930:TEN,temperature_f,2023-10-01T00:00:00Z,63.27404569892473,"Tennessee: mean temperature over October's held hours, 2023 (F)",TEN 2023
+region_weather_hourly,eia930:TEN,temperature_f,2024-10-01T00:00:00Z,63.9375841874085,"Tennessee: mean temperature over October's held hours, 2024 (F)",TEN 2024
+region_weather_hourly,eia930:TEN,temperature_f,2026-10-01T00:00:00Z,65.25062246278755,"Tennessee: mean temperature over October's held hours, 2026 (F)",TEN 2026
+region_weather_hourly,eia930:TEX,temperature_f,2018-10-01T00:00:00Z,68.9393213296399,"Texas: mean temperature over October's held hours, 2018 (F)",TEX 2018
+region_weather_hourly,eia930:TEX,temperature_f,2019-10-01T00:00:00Z,69.45345303867404,"Texas: mean temperature over October's held hours, 2019 (F)",TEX 2019
+region_weather_hourly,eia930:TEX,temperature_f,2020-10-01T00:00:00Z,69.2903804347826,"Texas: mean temperature over October's held hours, 2020 (F)",TEX 2020
+region_weather_hourly,eia930:TEX,temperature_f,2022-10-01T00:00:00Z,69.93300970873786,"Texas: mean temperature over October's held hours, 2022 (F)",TEX 2022
+region_weather_hourly,eia930:TEX,temperature_f,2023-10-01T00:00:00Z,70.78955801104972,"Texas: mean temperature over October's held hours, 2023 (F)",TEX 2023
