@@ -29,3 +29,7 @@ for d in csv.DictReader(open(os.path.join(eye, "dropped_60_sample.csv"), encodin
         print("    ", f, "->", "; ".join(sorted(why.get((d["doc_url"], f)) or why.get((d["doc_url"], norm(f)), {"(no reason recorded)"}))))
     m = FIG.search(s); j = m.start() if m else 0
     print("   W:", s[max(0, j - 220):j + 200])
+    # C940-381: a window round each later figure too; the first figure's window had cut off ConEd's "growing from 6 to 50 MW"
+    for m2 in list(FIG.finditer(s))[1:8]:
+        if m2.start() > j + 200 - len(m2.group(0)):
+            print("   w:", s[max(0, m2.start() - 160):m2.end() + 60])
