@@ -1,0 +1,192 @@
+{
+ "id": "pipefuel_share_run",
+ "kind": "run",
+ "title": "The share of America's gas production used to move gas, 2001 to 2025",
+ "titleLines": 2,
+ "source": "Pipeline and distribution use: the gas burned in compressors to push gas along pipelines and used in distribution, as EIA counts and partly estimates it. Source: EIA, natural gas consumption by end use and supply and disposition, the US, 2001 to 2025, via ERW (eia_gas_other_uses_state_annual, eia_gas_balance_annual). Dry production from EIA's supply and disposition table.",
+ "x": [
+  "2001",
+  "2002",
+  "2003",
+  "2004",
+  "2005",
+  "2006",
+  "2007",
+  "2008",
+  "2009",
+  "2010",
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2001"
+  },
+  {
+   "i": 4,
+   "label": "2005"
+  },
+  {
+   "i": 8,
+   "label": "2009"
+  },
+  {
+   "i": 12,
+   "label": "2013"
+  },
+  {
+   "i": 16,
+   "label": "2017"
+  },
+  {
+   "i": 20,
+   "label": "2021"
+  },
+  {
+   "i": 24,
+   "label": "2025"
+  }
+ ],
+ "yMax": 4,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 1,
+   "label": "1"
+  },
+  {
+   "v": 2,
+   "label": "2"
+  },
+  {
+   "v": 3,
+   "label": "3"
+  },
+  {
+   "v": 4,
+   "label": "4%"
+  }
+ ],
+ "series": [
+  {
+   "name": "of the gas produced",
+   "tone": "cardinal",
+   "values": [
+    3.1859,
+    3.5235,
+    3.0971,
+    3.0455,
+    3.2355,
+    3.1573,
+    3.2252,
+    3.2143,
+    3.2495,
+    3.1626,
+    3.0032,
+    3.0407,
+    3.4416,
+    2.7044,
+    2.5057,
+    2.5825,
+    2.6409,
+    2.8483,
+    3.0033,
+    3.0178,
+    3.2768,
+    3.4542,
+    3.3156,
+    3.3869,
+    3.2974
+   ],
+   "nameI": 6
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "%",
+  "series": 0,
+  "words": "of the gas produced, used to move gas,"
+ },
+ "notes": [
+  {
+   "i": 14,
+   "dx": 0,
+   "dy": 14,
+   "tone": "mark",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "2015: 2.5%, the low"
+   ]
+  },
+  {
+   "i": 24,
+   "dx": -8,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "2025: 3.3%"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3
+  }
+ },
+ "facts": {
+  "question": "q1195",
+  "share_of_production_pct": {
+   "2001": 3.1859405165425856,
+   "2002": 3.5234967762741216,
+   "2003": 3.0970528433999993,
+   "2004": 3.045507609075864,
+   "2005": 3.2354939154924396,
+   "2006": 3.157292862661087,
+   "2007": 3.225179909961712,
+   "2008": 3.2142903560475076,
+   "2009": 3.2495090393871098,
+   "2010": 3.1625989473297538,
+   "2011": 3.0031771628869404,
+   "2012": 3.040743609295549,
+   "2013": 3.4416153701781202,
+   "2014": 2.704367254734091,
+   "2015": 2.50571392468482,
+   "2016": 2.5824647644611947,
+   "2017": 2.6409422213125446,
+   "2018": 2.848271903993576,
+   "2019": 3.0033168214503894,
+   "2020": 3.017822918601742,
+   "2021": 3.2768483185109356,
+   "2022": 3.4541552983314663,
+   "2023": 3.315575474820515,
+   "2024": 3.386911430003676,
+   "2025": 3.297436240860121
+  }
+ },
+ "frames": 300
+}

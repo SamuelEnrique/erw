@@ -3368,3 +3368,113 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y59.md`. The round is 
   - q1163 and q1166 (kept already);
   - q1173, q1178, q1179 and q1180 (answered in part);
   - q1162, q1164, q1169, q1171 and q1175 (weak).
+
+## Part BJ: the 20 answers (q1181 to q1200)
+
+- **Answers:** questions in `questions_bj.md`, written before any table was opened; each names its span. Four groups: winter and the plants; homes, bills and supply; fuel, mines and plants; abroad. Answers in `answers/q1181` to `q1200` (CSV, Python and Stata) and `answersBJ.json`, built by `build_bj.py`.
+- **Route 2:** `count_csv_bj.py`, written and committed before route 1's code: 1,219 figures, 0 differ (q1185's batteries and q1195's dry production added to both routes after the first count of 1,160).
+- **Refused by name:** q1194 (Berkeley Lab's operation and maintenance cost points are not in the table).
+- **Answered from a second table:** q1182 (the named table holds heat rates by fuel only; the prime movers' tested heat rates are EIA's Table 8.2, in `eia_power_costs_annual`).
+- **Answered in part, each by name:**
+  - q1189: the delivery-only companies held are Texas's only.
+  - q1191: uranium production is held from the second quarter of 2025 only.
+  - q1192: gas processed and liquids extracted are held to 2024.
+  - q1196: no population and no world figure are held.
+  - q1199: Oman's tables hold no split by customer.
+- **Scored for round Y60:** q1186, q1181, q1185, q1195, q1196, q1183, q1184, q1197 and q1190.
+- **Kept already or dead already, not sent:** q1191 (uranium by quarter: q456, dead) and q1200 (France's power to Britain: Y7, q508).
+
+## Round Y60: three kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y60.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- No candidate survives R0: the outsider of draw 1 stopped for T1 and T7, and no professional of draw 1 for either.
+- T4 (Britain's batteries), T6 (the gas used to move gas) and T10 (running nuclear and gas turbine plants) meet the trade rule.
+- Each is kept after the faults the readers named were checked:
+  - T4 gives pumped storage's low year and its 2015 to 2024 mean, which the batteries also passed, and both capacities.
+  - T6 gives the share of the gas produced, not of the gas delivered, and its history: 2025's share is no record.
+  - T10 uses EIA's group name, "gas turbine and small scale", and says running costs only, of the investor-owned utilities, in dollars as paid.
+
+### Y57 (q1185): Britain's grid batteries against its pumped storage
+
+- **The one sentence:** In 2025 Britain's grid batteries gave back more electricity than its pumped storage hydro for the first time.
+- **The one number:** 2.27 TWh (pumped storage: 1.44 TWh).
+- **The numbers:**
+  - Electricity given back by pumped storage, TWh: 2015 2.74, 2016 2.96, 2017 2.87, 2018 2.50, 2019 1.84, 2020 1.57, 2021 1.89, 2022 1.99, 2023 1.82, 2024 2.06, 2025 1.44, its least of the 30 years held (1996 to 2025); its 2015 to 2024 mean, 2.22.
+  - By grid batteries, TWh: zero to 2016; 2018 0.04, 2019 0.08, 2020 0.11, 2021 0.09, 2022 0.19, 2023 0.77, 2024 1.46, 2025 2.27.
+  - The batteries' 2.27 TWh is above pumped storage's output in every year from 2019 and above its 2015 to 2024 mean; below its 2015 to 2018 years.
+  - Capacity, 2025: grid batteries 7.5 GW, pumped storage 2.7 GW (the same in every year since 2015).
+  - Each gave back, of what it took in 2025: pumped storage 81%, batteries 85%.
+- **What the readers got right:**
+  - Pumped storage's weakest year flatters the crossover; the table holds no reason for it.
+  - Energy given back is not capacity, and the batteries' output is zero for most of the 30 years.
+- **Why now:** the year's end; 2025 is the newest year DESNZ has counted, and the first in which the newer store passed the older.
+- **Source line:** "Source: DESNZ, Digest of UK Energy Statistics 2026, table 5.16, electricity into and out of storage, 1996 to 2025, grid-scale batteries only; via ERW (desnz_uk_storage_annual)."
+- **Be careful about:**
+  - Part of the crossover is pumped storage's low year (35% below its mean); no reason is held.
+  - Batteries behind the meter are not counted.
+  - Energy given back, not capacity or hours of storage.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bj.py`):
+  - `gbstorage_run`: pumped storage and grid batteries, TWh given back, each year 2015 to 2025; two lines; the axis from 0.
+  - `gbstorage_bars`: 2025, pumped storage against grid batteries, with a line at pumped storage's 2015 to 2024 mean; the axis from 0.
+  - No map: the table holds Great Britain as one.
+
+### Y58 (q1195): the gas used to move gas
+
+- **The one sentence:** America used 1.30 trillion cubic feet of natural gas in 2025 just to move gas, the most of the 25 years held.
+- **The one number:** 1.30 trillion cubic feet (2015: 0.68; +91%, while dry production rose 45%).
+- **The numbers:**
+  - Pipeline and distribution use, trillion cubic feet: 2015 0.68, 2016 0.69, 2017 0.72, 2018 0.88, 2019 1.02, 2020 1.02, 2021 1.13, 2022 1.25, 2023 1.25, 2024 1.28, 2025 1.30.
+  - As a share of US dry production: 3.2% in 2001, 3.5% in 2002, 3.4% in 2013, 2.5% in 2015 (the low of the 25 years), 3.5% in 2022, 3.3% in 2025.
+  - As a share of the gas delivered to consumers (exports left out): 2.7% in 2015, 4.3% in 2025.
+- **What the readers got right:**
+  - "Delivered to consumers" leaves out exports, which the same pipelines move.
+  - EIA partly estimates this use; the jump of 2017 to 2019 (+41% in two years, production +24%) may hold some of that.
+- **Why now:** 2025 is EIA's newest annual figure, and the most held; the gas burned to move gas is a demand few count.
+- **Source line:** "Source: EIA, natural gas consumption by end use (pipeline and distribution use) and supply and disposition (dry production), the US, 2001 to 2025; via ERW (eia_gas_other_uses_state_annual, eia_gas_balance_annual)."
+- **Be careful about:**
+  - The volume is the record; the share of production is not (it returned to the 2000s' level).
+  - No cause is held (no LNG, no haul length).
+  - EIA estimates part of it.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bj.py`):
+  - `pipefuel_bars`: the gas used to move gas, each year 2015 to 2025, trillion cubic feet; the axis from 0.
+  - `pipefuel_share_run`: its share of US dry production, each year 2001 to 2025; one line; the axis from 0.
+  - No map: the finding is national.
+
+### Y59 (q1184): running a nuclear plant against a gas turbine plant
+
+- **The one sentence:** In 2025 the big utilities' nuclear plants cost $23.89 a MWh to run, fuel included, against $28.22 for their gas turbine plants, as in every year held.
+- **The one number:** $23.89 a MWh (gas turbine and small scale: $28.22).
+- **The numbers:**
+  - Running cost a MWh, fuel included, dollars as paid: nuclear 2015 26.54, 2016 25.23, 2017 24.47, 2018 23.87, 2019 24.81, 2020 22.77, 2021 22.77, 2022 22.64, 2023 23.02, 2024 22.83, 2025 23.89.
+  - EIA's "gas turbine and small scale": 2015 33.33, 2016 30.18, 2017 31.75, 2018 32.41, 2019 28.37, 2020 24.54, 2021 30.19, 2022 43.30, 2023 26.46, 2024 22.94, 2025 28.22.
+  - Nuclear ran cheaper in every one of the 11 years; in 2024 by 11 cents.
+  - Fuel apart (operation and maintenance): nuclear $17.24, 8% less than in 2015 ($18.84); gas turbine and small scale $3.60. Fuel: nuclear $6.64, gas $24.61.
+  - 2025, fuel included: hydro $16.43, nuclear $23.89, gas turbine and small scale $28.22, fossil steam $42.12.
+- **What the readers got right:**
+  - "Gas turbine" is EIA's group "gas turbine and small scale"; the table does not list its plants.
+  - Capital is left out; investor-owned utilities only; dollars as paid.
+  - A plant that runs few hours carries its costs over few MWh.
+- **Why now:** the year's end, when utilities set next year's plans; this is what the plants already running cost to run.
+- **Source line:** "Source: EIA, Electric Power Annual, table 8.4, average power plant operating expenses of the major investor-owned utilities, 2015 to 2025, dollars as paid; via ERW (eia_power_costs_annual)."
+- **Be careful about:**
+  - Running costs only, no capital, no decommissioning.
+  - The major investor-owned utilities' plants only; plants of other owners are not here.
+  - The gas group's cost follows the price of gas (2022: $43.30).
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bj.py`, 158 checks over the three findings, 0 differ):
+  - `plantcost_run`: nuclear against gas turbine and small scale, running cost a MWh fuel included, each year 2015 to 2025; two lines; the axis from 0.
+  - `plantcost_bars`: the four groups in 2025, running cost a MWh fuel included; the axis from 0.
+  - No map: the table holds the nation only.
+
+### Dead in Part BJ
+
+- **Failed the panel:**
+  - q1186 (the outsider stopped every draw, no one passed it on; California's standard meters are mostly one utility's);
+  - q1181 (no stops);
+  - q1196 (the outsider stopped every draw, no one passed it on; Afghanistan's series jumps);
+  - q1183 (every investor stopped, one pass-on; the fleet shrank 3.5%);
+  - q1197 and q1190 (no stops).
+- **Not sent to the panel:**
+  - q1191 (dead already) and q1200 (kept already);
+  - q1182 (barely moved in ten years);
+  - q1189, q1192 and q1199 (answered in part);
+  - q1187, q1188, q1193 and q1198 (weak); q1194 (refused).
