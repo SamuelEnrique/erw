@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:27 UTC
+
+- **C940-262, eye read 80 (table124, seed 94080, `runs/c940/eye80/`): no mend.**
+  - Kept rows: 51 of 60 right; 7 Known limits, each listed; 2 not sure (AES's 310 MW, K12 and K47: Q6). The Known limits: WEC's copies with no state (K1, K16, K33), among them its own copy of Wisconsin Electric's 10-Q sentence of 4 August 2026 (K44: Wisconsin Electric's copy takes WI as the filer); FPL's 8 GW with no state (K19); NorthWestern's slide of 5 June 2025 naming no state (K21, K56).
+  - Right, read in full: FirstEnergy's "~95GWs in large load studies", "primarily in PA and OH", has no state because it names two (K8). Dominion VA's 51 GW is named to Virginia Electric, as decided (K28).
+  - Dropped sentences: 60 of 60 right. FirstEnergy's "+500 MW since 1Q26" and "+1,350 MW since 1Q26" are changes. PGE's ~109 MW is demand reduced in a heat event. AES's 17.8 GW is its assets in operation.
+
 ## 18:26 UTC
 
 - **C940-261, the questions' counts on the written table124: each as "Waits for you" states it; no change.** Q4: 48 NorthWestern rows under agreement by a development agreement (36 "Development Agreement" on the slides, 12 "development agreements" in the 10-Qs). Q5: NextEra's 16.5 GW, 1 row, under agreement. Q6: AES's 310 MW, 4 rows, all under agreement. Q7: 23 figures left out as Fortis's reports of other companies'.
