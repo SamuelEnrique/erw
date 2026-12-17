@@ -374,7 +374,7 @@ mends 85 to 123, 85 to 132 and 85 to 133: `runs/c940/exhibit_pairs.py`). Within 
   row of its own: of the 985 figures, 29 repeat a figure of the same document with the same company and stage but
   another service date (13), another state (10) or both (6); 27 more, from the chart readers, repeat one under another
   year or quarter (counted by `runs/c940/repeats_count.py` on the table written at 12:46 UTC, then 979 figures; the
-  same counts on the table written at 14:32 UTC, 985 figures). On the tables of mends 85 to 132 and 85 to 133, 972 and 969 figures, the generic reader's are 18: another service date (15), another state (1), both (1) and one of another period or grid; the copy with no stage, or with no state where the dates agree, is now joined to its stated copy (mends 103 and 107). Chain 900's readers' 27 are as before. A figure with no stage of its own that the sentence before states with its stage
+  same counts on the table written at 14:32 UTC, 985 figures). On the tables of mends 85 to 132, 85 to 133 and 85 to 138 (the table written), 972, 969 and 969 figures, the generic reader's are 18: another service date (15), another state (1), both (1) and one of another period or grid; the copy with no stage, or with no state where the dates agree, is now joined to its stated copy (mends 103 and 107). Chain 900's readers' 27 are as before. A figure with no stage of its own that the sentence before states with its stage
   takes that stage.
 - **Not one measure.** Each company names its own measure (a pipeline, letters of agreement, committed load, high
   probability load, studies), and one company changes its measure between quarters (Exelon named it five ways in
