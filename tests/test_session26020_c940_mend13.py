@@ -1,0 +1,77 @@
+"""Chain 940 (session 26020): mend 13 of runs/c925/large_load_rows.py, from the sixth eye read of Part A (runs/c940/eye6/,
+seed 9406). Each case is a real sentence of an SEC filing in runs/c925/extract/, found by a few of its words; the row the
+reader must make of it was read by hand. No request, no model, nothing written."""
+import importlib.util
+import json
+import os
+import sys
+import unittest
+
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+C925 = os.path.join(ROOT, "runs", "c925")
+sys.path.insert(0, C925)
+spec = importlib.util.spec_from_file_location("c925_rows_c940m13", os.path.join(C925, "large_load_rows.py"))
+R = importlib.util.module_from_spec(spec)
+spec.loader.exec_module(R)
+OPS, UL, PAR = R.companies()
+
+
+def find(slug, needle, filed=None):
+    for ln in open(os.path.join(C925, "extract", slug + ".jsonl"), encoding="utf-8"):
+        rec = json.loads(ln)
+        if needle in rec["sentence"] and (filed is None or rec["filed"] == filed):
+            return rec
+    raise AssertionError(f"{slug}: no sentence holds {needle!r}")
+
+
+def read(rec):
+    out, skipped = R.rows_of(rec, OPS, UL, PAR)
+    rows = {}
+    for r in out:
+        rows.setdefault(r["x_value_as_written"], r)
+    return rows, {s["figure"]: s["why"] for s in skipped}
+
+
+class TestMendThirteen(unittest.TestCase):
+    def test_load_commitments_are_under_agreement(self):  # AEP's slides of 5 May 2026 (eye6 K24)
+        r, _ = read(find("aep", "Growth in AEP Texas accounts for 41 GW of new load commitments", filed="2026-05-05"))
+        self.assertEqual(r["41"]["status"], "under agreement")
+
+    def test_potential_to_adversely_impact_is_no_stage(self):  # FirstEnergy's 10-K of 18 February 2026 (eye6 K40)
+        r, _ = read(find("firstenergy", "which could be up to 16,985 MWs through 2035", filed="2026-02-18"))
+        self.assertEqual(r["16,985"]["status"], "not stated")
+
+    def test_contracted_peak_demand_is_load(self):  # Alliant's 10-Q of 1 May 2026 (eye6 D22)
+        r, _ = read(find("alliant", "includes contracted peak demand of approximately 370 MW", filed="2026-05-01"))
+        self.assertEqual(r["370"]["status"], "under agreement")
+
+    def test_a_pipeline_exceeding_a_figure_is_a_pipeline(self):  # Black Hills's release of 5 February 2025 (eye6 D43)
+        r, _ = read(find("brighthorizon", "pipeline of data center demand exceeding one gigawatt", filed="2025-02-05"))
+        self.assertEqual(r["one"]["status"], "asked")
+        self.assertEqual(r["one"]["mw"], "1000")
+
+    def test_load_driven_by_data_centers(self):  # Black Hills's release of 5 August 2026 (eye6 D46)
+        r, _ = read(find("brighthorizon", "Our current financial plan includes 600 MW by 2030", filed="2026-08-05"))
+        self.assertIn("600", r)
+        self.assertEqual(r["600"]["x_service_date_words"], "by 2030")
+
+    def test_equipment_acquisitions_and_backlogs_are_not_load(self):
+        _, s = read(find("entergy", "power island equipment by an additional 4.5 gigawatts", filed="2025-10-29"))  # eye6 K52
+        self.assertEqual(s["4.5 gigawatts"], "not load: equipment")
+        _, s = read(find("northwestern", "acquisition of 592 MW of additional Colstrip capacity supports", filed="2025-09-03"))  # eye6 K39
+        self.assertEqual(s["592 MW"], "not load: an acquisition of a resource")
+        _, s = read(find("aes", "backlog of signed Power Purchase Agreements, including 4 GW with hyperscaler", filed="2025-11-04"))  # eye6 K51
+        self.assertEqual(s["4 GW"], "not load: part of a generation backlog")
+
+    def test_a_margin_over_capability_is_not_load(self):  # Con Edison's slides of 2 November 2023 (eye6 K37)
+        _, s = read(find("coned", "exceed current capabilities by over 50 MW by 2032", filed="2023-11-02"))
+        self.assertEqual(s["50 MW"], "a margin over a capability, not load")
+
+    def test_a_date_past_a_bullet_is_the_next_bullets(self):  # FirstEnergy's EEI slides of 8 November 2024 (eye6 K7)
+        r, _ = read(find("firstenergy", "22 large load studies >500MW in 2024 estimated at +17,500MW", filed="2024-11-08"))
+        self.assertEqual(r["17,500"]["status"], "in study")
+        self.assertEqual(r["17,500"]["x_service_date_words"], "")
+
+
+if __name__ == "__main__":
+    unittest.main()

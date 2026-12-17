@@ -49,14 +49,14 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
                         r"approved and (?:in plan|moving forward)|(?:agreements?|contracts?|ESAs?) (?:\w+ ){0,3}approved|"
                         r"(?:retail|power) supply agreements?|"
                         # session 26008: eye read 3
-                        r"(?:load|service|supply|customer) (?:agreements?|contracts?|commitments?) (?:\w+ ){0,2}signed|"
+                        r"(?:load|service|supply|customer) (?:agreements?|contracts?|commitments?) (?:\w+ ){0,2}signed|\bload commitments?\b|"
                         r"under agreement|reached an agreement|entered into (?:an? |the )?(?:[\w-]+ ){0,2}agreements? with|\bsigned (?=in (?:19|20)\d\d|YTD)|"
                         r"large[- ]load contracts?|backed by (?:\w+ ){0,2}(?:agreements?|contracts?)|"
                         r"approved (?:\w+ )?(?:agreements?|contracts?)|data cent\w* contracts?|"
                         r"agreements? in (?:\w+ ){0,2}approval process|(?:have|has) contracts? with"),
     ("in study", r"stud(?:y|ies|ied)|engineering|being evaluated|under evaluation|analysis and design|cluster"),
     ("asked", r"requests?|requested|requesting|seeking|inquir\w+|pipeline|interest|negotiat\w+|discussions|applications?|prospective|"
-              r"potential(?! (?:power )?(?:demand|load) of)|"
+              r"potential(?! (?:power )?(?:demand|load) of)(?! to (?:\w+ )?(?:impact|affect))|"
               r"letters? of intent|\bLOIs?\b|memorand\w+ of understanding|\bMOUs?\b|queue|opportunit\w+|advanced stages of planning|"
               r"eligible|submitted|non-?binding (?:\w+ ){0,2}agreements?|"
               r"proposed(?= (?:[\d.,]+\s*(?:MW|GW|megawatts?|gigawatts?)|data|campus|project|facilit|load))"),
@@ -70,7 +70,7 @@ NOT_LOAD = re.compile(r"generat\w*|solar|wind|batter\w*|storage|nuclear|natural 
                       r"nameplate|PPA|power purchase|capacity (?:of|from)|reactor|SMR|fuel cell|"
                       r"threshold|minimum|demand response|\bCCGTs?\b|\bRFPs?\b|requests? for proposals|backlog|"
                       r"combined heat and power|\bCHP\b|\bTEEEF\b|emergency (?:electric )?energy facilit\w*|charging|"
-                      r"NextEra Energy Resources|new projects placed (?:into|in) service|\bownership\b|existing capacity|\binitiative\b", re.I)
+                      r"NextEra Energy Resources|new projects placed (?:into|in) service|\bownership\b|existing capacity|\binitiative\b|\bequipment\b", re.I)
 THRESH_AFTER = re.compile(r"\s*(?:\(\s*(?:MW|GW)s?\s*\))?\s*(?:or|and) (?:greater|more|larger|above|higher)\b", re.I)
 THRESH_BEFORE = re.compile(r"(?:demanding|exceeding|threshold of|defined as|definition of|loads? (?:over|above)|(?:greater|larger) than)\b[^.]{0,15}$", re.I)
 THRESH_NOUN = re.compile(r"(?:loads?|customers?|projects?|facilit\w+|requests?|sites?)\s+(?:(?:of|over|above|at|with|using|requiring|needing)\s*)?$", re.I)
@@ -374,13 +374,13 @@ def is_load(words, before, after, prev=False):
         return False, "a peak, not large load"  # "~42GW Current Peak Load" (CenterPoint's slides)
     # the peak of data centers, large loads or customers, or an added peak, is load; a slide's "Data Centers Current Peak
     # Load ~21GW" is the system's (session 26007: only the words just before "peak" count)
-    if pk and not re.search(r"(?:data[- ]cent\w*|large[- ]loads?|customers?'?|additional|incremental)\s+(?:coincident\s+)?$", before[:pk.start()], re.I):
+    if pk and not re.search(r"(?:data[- ]cent\w*|large[- ]loads?|customers?'?|additional|incremental|contracted)\s+(?:coincident\s+)?$", before[:pk.start()], re.I):
         return False, "a peak, not large load"  # "ERCOT forecasts Permian Basin peak load to reach 26.4 GW" (K31)
     if (prev or re.match(r"\s*(?:\+\s*)?(?:[\w&-]+\s+){0,4}to\s", after)) and EARLIER_FROM.search(before):
         return False, "an earlier value the filing compares with"  # "to 3 GW+ ... from 1 GW+" (K17, K19)
     if re.search(r"\+\s*$", before) and re.match(r"\s*(?:\(\s*(?:MW|GW)s?\s*\)\s*)?since\b", after, re.I):
         return False, "a change from an earlier figure"  # "+500 MW since 1Q26" (K20)
-    projected = re.search(r"\b(?:total|projecting|projected|expect\w*|forecast\w*)\b[^.;]{0,50}\bexceeding\s*$", before, re.I)
+    projected = re.search(r"\b(?:total|projecting|projected|expect\w*|forecast\w*|pipeline)\b[^.;]{0,50}\bexceeding\s*$", before, re.I)
     if (THRESH_AFTER.match(after) and re.search(r"(?:customers?|loads?|users?|facilit\w+|projects?|requests?)\b[^.;\d]{0,45}$", before, re.I)) \
             or re.match(r"\s*exception\b", after, re.I):  # session 26010
         return False, "a threshold, not load"
@@ -404,6 +404,14 @@ def is_load(words, before, after, prev=False):
     if CHANGE_BEFORE.search(before) or (re.search(r"\b(?:up|down)\s+(?:approximately|about|over|more than|nearly|~)?\s*$", before)
                                         and re.match(r"\s*(?:\(\s*(?:MW|GW)s?\s*\)\s*)?(?:since|from|over|compared|versus|vs\b|year)", after)):
         return False, "a change from an earlier figure"
+    if re.search(r"\bacquisition of\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):  # session 26020 (eye6 K39)
+        return False, "not load: an acquisition of a resource"
+    if re.search(r"(?:\bPPAs?|power purchase agreements?|backlog)\b[^.;]{0,40}\bincluding\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
+        return False, "not load: part of a generation backlog"  # session 26020 (eye6 K51)
+    if re.search(r"\bexceed\w*\b[^.;]{0,40}\bby\s*(?:over\s+|more than\s+|approximately\s+|about\s+|~\s*)?$", before, re.I):
+        return False, "a margin over a capability, not load"  # session 26020 (eye6 K37)
+    if re.match(r"\s*(?:\(\s*(?:MW|GW)s?\s*\)\s*)?(?:by (?:19|20)\d\d\s*,?\s*)?driven by\b[^.;]{0,120}?(?:data[- ]cent|hyperscal)", after, re.I):
+        return True, ""  # session 26020 (eye6 D46): "600 MW by 2030 driven by ... Meta's new AI data center"
     if re.search(r"\b(?:owns|owned|own)\s*(?:approximately\s+|about\s+|~\s*)?$", before):  # session 26008
         return False, "not load: ownership of a resource"
     if re.search(r"NextEra Energy Resources(?:'s?)?\s+(?:\w+\s+){0,4}$", before):  # session 26008
@@ -572,6 +580,8 @@ def rows_of(rec, ops, ul, par):
         prev_stage = (cls, stage_words, stage_basis)
         date_words = year = ""
         for dm in DATE.finditer(after):
+            if BULLET_SYM.search(after, 0, dm.start()):
+                break  # session 26020 (eye6 K7, K25): the next bullet's date
             if dm.group(0).startswith("In ") and after[dm.end():dm.end() + 1] == ",":
                 continue  # "In 2025, we ..." dates an event, not a service
             if re.search(r"\bas of\s*$", after[max(0, dm.start() - 8):dm.start()], re.I):
@@ -587,7 +597,7 @@ def rows_of(rec, ops, ul, par):
             break
         if not date_words:
             yf = YEARF.search(after)
-            if yf and yf.start() < 40:
+            if yf and yf.start() < 40 and not BULLET_SYM.search(after, 0, yf.start()):
                 date_words, year = yf.group(0), yf.group(1)
         utility, ub, state, sb, grid, gb = place(s, ctx, a, slug, ops, ul)
         fm = re.search(r"/edgar/data/(\d+)/", rec["doc_url"])
