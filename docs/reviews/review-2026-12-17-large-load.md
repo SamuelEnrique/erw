@@ -1,8 +1,8 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 991 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 972 figures: asked 359, in study 46, under agreement 370, in service 27, not stated 170; and 19 "none named".
-   - Written internal under the data lock at 20:02 UTC. Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
+1. **Rows:** 988 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 969 figures: asked 358, in study 45, under agreement 369, in service 27, not stated 170; and 19 "none named".
+   - Written internal under the data lock at 20:19 UTC. Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
    - Read by eye: 750 of the generic reader's 751 rows, each at least twice (the 751st was read and mended): 591 right, 112 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-301). Every sentence of the extract that gave no row has been read too.
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
@@ -36,6 +36,14 @@
    - (Q7) Fortis's 6-K of 1 August 2025 says of TEP's data-center customer: "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW". TEP's own filings give its ~300 MW agreement but not the 600 MW. Fortis's filings are read for Central Hudson only. In all, 23 figures are left out on this ground (C940-215): for TEP also "500 MW to 700 MW at a second site"; for ITC, a transmission company, Big Cedar's 1,600 MW in two phases of 800 MW, "another 1,600 MW" for the Big Cedar Load Expansion (6 May 2026) and a substation "to support 300 megawatts" (March 2026). Big Cedar's load is that of IPL's customers there, which Alliant's own filings report (1.9 GW of agreements). Should a parent's figure for a company that files its own reports be taken, named to that company? Default: no; it is a Known limit (C940-194).
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 20:22 UTC
+
+- **C940-304, eye read 103: chain 900's FirstEnergy and PG&E rows checked until now only against their cells; mend 133; table133 written** (table132; `runs/c940/eye103/kept_c900.csv`, drawn by `runs/c940/eye_c900.py --cells-only`, seed 94103: 60 of the 124 such rows):
+  - 59 of 60 right against the deck's own text: FirstEnergy's state table (contracted under agreement, pipeline asked, each state's column its state) and PG&E's stage labels; the April 2026 deck's December 2025 column (C27) and the October 2025 deck's June 2025 column (C33) are rows with their own period, as the method note says of a deck's quarter before. FirstEnergy's "2025-2029 plan includes 2.6GW of active or contracted demand" (23 April 2025) reads under agreement by "contracted" on the fixed list, its words kept, as eye read 19 found.
+  - 1 not right (C32): FirstEnergy's deck of 30 July 2025, "Contracted demand in 2029F increased by ~25% since February 2025 (2,695 MW vs. 2,190 MW)", gave the 2,190 MW a row. It is the earlier value the deck compares with, which rule 2 leaves out ("11,130 MW vs. 6,115 MW" is the rule's own example, and the 6,115 MW was a row too). Chain 900's FirstEnergy reader had three such measures, each marked "(as the deck of ... states it)": the 2,190 and 6,115 MW of February 2025 and the "70+ GW at 12/31/24" of the deck of 23 April 2025. Each was dated by the later deck's quarter.
+  - **Mend 133** (`runs/c925/build_table.py`, `fe_rows`): a measure of chain 900's FirstEnergy reader that a later deck states of an earlier date is left out, "an earlier value the filing compares with (chain 900's reader)", and listed in `not_taken.csv`. Test `TestMendHundredThirtyThree` fails before and passes after; mend 59's test no longer expects the 6,115 MW, and chain 925's count of chain 900's readers' rows goes from 179 to 176 (`tests/test_session24115_c925_table.py`), each line saying why. 341 tests pass; tree tests 40 passed, 6 skipped.
+  - **table133**, under `lock.py run` at 20:19 UTC: 988 rows; 969 figures (asked 358, in study 45, under agreement 369, in service 27, not stated 170) and 19 "none named"; 751 found again; validator PASS; sha256 56bd83c781103cc981ff0ec302aa19caf1b5b50ff128da55107233a2b5ded0c7. Against table132: those 3 rows gone, none new, no field of the other 988 changed (`runs/c940/probe_ns/diff_132_133.out`, `diff_fields_132_133.out`); `not_taken.csv` gains the 3. Part D: FirstEnergy's rows 178 to 175, its first figure and every quarter's largest figure as before (each stage's largest is the deck's own value: 80 GW, 2,695 MW, 11,130 MW); Parts E and F as before. The settled verdicts stand (750 rows; the 3 are chain 900's). The main checkout's status is unchanged.
 
 ## 20:15 UTC
 

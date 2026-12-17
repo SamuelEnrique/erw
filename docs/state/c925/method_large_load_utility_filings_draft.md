@@ -128,7 +128,8 @@ is not one company is written as the parent with the column beside it ("Exelon C
 before and the quarter, and both columns are rows. A figure of such a deck that the table does not give, by no stage
 nor total of that deck, and that does not continue the figure before it, is read by the generic reader ("Energized
 first 40 MW data center", "Evaluating 10+ GWs of pre-application interest"). FirstEnergy's
-"total" cells, its own sum of contracted and pipeline, are left out: a row is one stage.
+"total" cells, its own sum of contracted and pipeline, are left out: a row is one stage. So are the earlier values
+its decks compare with ("(11,130 MW vs. 6,115 MW)", "80+ GW at 3/31/25 vs. 70+ GW at 12/31/24"), as rule 2 says (mend 133).
 
 Chain 940's changes to the reading (17 December 2026), each found by reading rows and dropped sentences by eye and
 each with a test: thresholds (customers, loads, projects, requests or data centers "of", "over", ">" a size, "the
@@ -281,8 +282,8 @@ were rightly left out. 4 hold figures of one PG&E deck that the slide reader doe
 mended (PG&E's 10 GW of interest before application).
 
 Every kept row those and the later draws took (17 December 2026, 43 draws to 20:06 UTC, the last of the 45 rows no draw had taken), given one verdict on the table
-of mends 85 to 132: 750 of the generic reader's 751 rows. A verdict counts only for a row whose fields have not changed
-since it was given; since a blind second read of the rows one draw alone had taken (which agreed on 98 of 102; the
+of mends 85 to 133: 750 of the generic reader's 751 rows. A verdict counts only for a row whose fields have not changed
+since it was given; since a blind second read of the rows one draw alone had taken (eye reads 100 and 102, which agreed on 117 of 121; the
 4 others were each a kind the readers are told of), every row has at least two. 591 are right, 112 are of the kinds
 the table's readers are told of, and 47 are not sure: one company's development
 agreements, read as under agreement; a retail supply agreement whose load is not said; and a federal hub agreement whose
@@ -296,7 +297,7 @@ Each is settled by the list of kinds and the open questions (`runs/c940/settle_v
   ruling of 14 October 2026). A parent's pipeline and its signed load are two rows; the same pipeline stated in four
   quarters is four rows, and the same sentence in a 10-Q and in the release beside it is two; so is a figure that a
 release and its slides, two exhibits of one Form 8-K, both give (28 figures in 16 filings, 56 rows, on the tables of
-mends 85 to 123 and 85 to 132: `runs/c940/exhibit_pairs.py`). Within one document, a
+mends 85 to 123, 85 to 132 and 85 to 133: `runs/c940/exhibit_pairs.py`). Within one document, a
   figure repeated with the same MW, stage, state and service date is one row, unless both take their kind from
   table row labels that differ ("Oil + Gas 101 4 GW", "Other 27 4 GW"). A copy that names no state is a
   repeat of the same figure in the same document given one state, where their service dates are the same or one copy gives none. A copy with no stage words is a repeat of the same figure in the same
@@ -304,7 +305,7 @@ mends 85 to 123 and 85 to 132: `runs/c940/exhibit_pairs.py`). Within one documen
   row of its own: of the 985 figures, 29 repeat a figure of the same document with the same company and stage but
   another service date (13), another state (10) or both (6); 27 more, from the chart readers, repeat one under another
   year or quarter (counted by `runs/c940/repeats_count.py` on the table written at 12:46 UTC, then 979 figures; the
-  same counts on the table written at 14:32 UTC, 985 figures). On the table of mends 85 to 132, 972 figures, the generic reader's are 18: another service date (15), another state (1), both (1) and one of another period or grid; the copy with no stage, or with no state where the dates agree, is now joined to its stated copy (mends 103 and 107). Chain 900's readers' 27 are as before. A figure with no stage of its own that the sentence before states with its stage
+  same counts on the table written at 14:32 UTC, 985 figures). On the tables of mends 85 to 132 and 85 to 133, 972 and 969 figures, the generic reader's are 18: another service date (15), another state (1), both (1) and one of another period or grid; the copy with no stage, or with no state where the dates agree, is now joined to its stated copy (mends 103 and 107). Chain 900's readers' 27 are as before. A figure with no stage of its own that the sentence before states with its stage
   takes that stage.
 - **Not one measure.** Each company names its own measure (a pipeline, letters of agreement, committed load, high
   probability load, studies), and one company changes its measure between quarters (Exelon named it five ways in
