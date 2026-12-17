@@ -87,6 +87,8 @@ eye35: kept rows right,58 of 60,"runs/c940/eye35/kept_60.csv, verdict == right, 
 eye35: dropped sentences right,60 of 60,"runs/c940/eye35/dropped_60.csv, verdict == right, of those judged"
 eye36: kept rows right,58 of 60,"runs/c940/eye36/kept_60.csv, verdict == right, of those judged"
 eye36: dropped sentences right,60 of 60,"runs/c940/eye36/dropped_60.csv, verdict == right, of those judged"
+eye37: kept rows right,57 of 60,"runs/c940/eye37/kept_60.csv, verdict == right, of those judged"
+eye37: dropped sentences right,60 of 60,"runs/c940/eye37/dropped_60.csv, verdict == right, of those judged"
 eye4: kept rows right,27 of 60,"runs/c940/eye4/kept_60.csv, verdict == right, of those judged"
 eye4: dropped sentences right,60 of 60,"runs/c940/eye4/dropped_60.csv, verdict == right, of those judged"
 eye5: kept rows right,46 of 60,"runs/c940/eye5/kept_60.csv, verdict == right, of those judged"
@@ -147,9 +149,9 @@ Part F: checks,249,rows of docs/state/c940/part_f_check_sheet.csv
 "rows of Exelon's 'high probability load', status not stated",6,"the table, those words in measure, stage or text"
 AEP's Piketon campus figure 10400 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
 AEP's Piketon campus figure 800 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
-rounds of mends to the reader (mend_reader.py is round 1),74,"runs/c940/mend_reader*.py, a letter suffix the same round"
+rounds of mends to the reader (mend_reader.py is round 1),75,"runs/c940/mend_reader*.py, a letter suffix the same round"
 rounds of mends before table11,12,rounds 1 to 12
-rounds of mends not kept (the reader restored),6,"rounds 47, 54, 61, 62, 63, 68: a docstring line begins NOT KEPT"
+rounds of mends not kept (the reader restored),7,"rounds 47, 54, 61, 62, 63, 68, 75: a docstring line begins NOT KEPT"
 Part D: Southern's under agreement by quarter filed,2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000,docs/state/c940/part_d_by_quarter.csv
 Part D: Pinnacle West Capital Corp's first figure,"640 MW, not stated, filed 2022-01-12",https://www.sec.gov/Archives/edgar/data/764622/000076462222000003/a2022januaryinvestordeck.htm
 Part D: IDACORP Inc's first figure,"2000 MW, asked, filed 2022-02-17",https://www.sec.gov/Archives/edgar/data/1057877/000105787722000014/ida-20211231.htm

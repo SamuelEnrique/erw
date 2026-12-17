@@ -34,6 +34,19 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:02 UTC
+
+- **C940-117, eye read 37 (a draw of all of table74, seed 94037) and mend 75 not kept** (`runs/c940/eye37/`, `runs/c940/mend_reader75.py`, `runs/c940/diff_74_75.read.out`):
+  - Kept rows: 57 of 60 right.
+    - K17 not right: FirstEnergy's 17,500 MW of large load studies reads data centers from the next bullet.
+    - K43 not right: Oncor's 2024 slide, a Known limits kind.
+    - K50 not sure: CenterPoint's 8 GW, a Known limits kind.
+  - Dropped sentences: 60 of 60 right.
+  - Mend 75 (words after a figure stop at the next bullet when they tell its kind) was not kept:
+    - First draft: 19 rows changed. FirstEnergy's two rows were mended, but 12 rows that are data centers lost that kind, because the data-center words were in the next bullet: Vantage's Port Washington site "potential up to 3.5 GW" (nine filings) and DTE's Google 1 GW (three).
+    - Second draft (cut only where the figure's own bullet names large load): no row changed, as the words before a figure stop at the figure before it (">500MW").
+  - The reader is as after mend 74; table74 stands. Known limits gains the line.
+
 ## 14:00 UTC
 
 - **C940-116, eye read 36 (a draw of all of table74, seed 94036): no mend** (`runs/c940/eye36/`):
@@ -996,6 +1009,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 - Slides whose text runs together can give a figure another bullet's stage (eye read 6: Sempra's 26 GW by 2040, Oncor's 15 GW chart), or another column's date and kind (eye read 14 K6: Oncor's "Facilities in queue range in size from 300 MW to 2.6 GW" dated "in 2023" from Tyler's growth). The row keeps its address.
 - A chart's values with no label in the text are read by the words nearest them, which may not be theirs: Oncor's "15 GW 25 GW interconnection and premise count" (Sempra's deck of 6 August 2024) reads 15 GW asked, and CMS's "Switch Data Center Ford Blue Oval (In Plan) 900 MW" (30 October 2025) reads 900 MW asked without saying whose it is. No other deck repeats either chart in words (eye read 22 K25 and K44, not sure).
+- A figure's kind can come from the next bullet: FirstEnergy's "22 large load studies >500MW in 2024 estimated at +17,500MW • Projected data center growth through 2033" (8 November 2024) reads data centers, and so does its Ohio line of 30,000 MW (eye read 37 K17; mend 75 not kept).
 - A footnote that splits a slide's pipeline by company, with no load word beside the figures, is not taken: NextEra's copy of 18 May 2026 gives "48.5 GW at Dominion Energy, 21 GW at Florida Power & Light and >60 GW at NextEra Energy Resources" for the combined 132 GW (eye read 32 D31). The slide's own 21 GW is the row named to Dominion that Known limits already lists.
 - A chart whose labels follow its values is read by position only where the run of values and the run of labels are the same length and the labels are Oncor's two classes (mend 74). Any other such chart gives each value the stage of the words nearest it.
 - In Sempra's deck of 26 February 2026, Oncor's queue table's "Other 26 5 GW" cell is left out as a peak, from a note after it ("represents ~60% increase in Oncor's current peak demand of 31 GW"); the table's other cells are rows (C940-92).

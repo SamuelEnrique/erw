@@ -85,6 +85,8 @@
                                 60 of 60  eye35: dropped sentences right
                                 58 of 60  eye36: kept rows right
                                 60 of 60  eye36: dropped sentences right
+                                57 of 60  eye37: kept rows right
+                                60 of 60  eye37: dropped sentences right
                                 27 of 60  eye4: kept rows right
                                 60 of 60  eye4: dropped sentences right
                                 46 of 60  eye5: kept rows right
@@ -145,9 +147,9 @@
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      74  rounds of mends to the reader (mend_reader.py is round 1)
+                                      75  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
-                                       6  rounds of mends not kept (the reader restored)
+                                       7  rounds of mends not kept (the reader restored)
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
     640 MW, not stated, filed 2022-01-12  Part D: Pinnacle West Capital Corp's first figure
         2000 MW, asked, filed 2022-02-17  Part D: IDACORP Inc's first figure
