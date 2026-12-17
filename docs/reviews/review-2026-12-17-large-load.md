@@ -37,6 +37,19 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 21:08 UTC
+
+- **C940-321, one verdict for each dropped sentence the eye reads drew (`runs/c940/settle_dropped.py`, `docs/state/c940/settled_dropped.csv`, `runs/c940/probe_ns/dropped_likes.out`, `settle_dropped.out`): 606 sentences, 5,296 reads; no mend.** The kept rows have had one settled verdict each since C940-297; the dropped sentences had none, and reads of one sentence differed.
+  - The rule: a hand entry wins (the Known limits list's own kinds, and Q7's default); otherwise the newest read's verdict. A sentence whose newest read found a fault and which gives a row on table135 is "mended": once a sentence gives a row it is no longer drawn as dropped, so no later read could see it. Any other sentence that gives a row now is "a row now", its row read with the kept rows. Reads with no verdict (eye reads 16 and 20 read kept rows only) are not counted.
+  - Settled: 567 right, 12 Known limits, 17 mended, 10 a row now. The 579 that are right or Known limits are the extract's sentences that give no row, all but one (C940-302: 580).
+  - The 17 mended were each found by the newest read that drew them (from the first eye read to eye read 64), and each now gives the very figure the read named as missed: AES's 310 MW retail supply agreement, Alliant's 2.1 GW and 370 MW, Ameren's 2.9, 5 and 6 GW, Black Hills's "exceeding one gigawatt" and 600 MW, CMS's ~200 MW and ~230 MW, FirstEnergy's 3 GW of potential load, MDU's 350 MW, FPL's 12 GW, NiSource's 300 MW, PG&E's 10+ GW, Pinnacle West's 640 MW, PPL's 4 GW, PSE&G's 9,400 MW and WEC's 2.2 GW.
+  - The 10 that give a row now were read right as dropped on earlier tables and became rows by later mends or chain 900's readers (AES Ohio's 900 MW, Black Hills's 1.8 GW, CMS's ~230 MW, Exelon's 18 GW and 6.5 GW, FirstEnergy's 14,365 MW and 11 GW, PG&E's 40 MW, 4.6 GW and 1.8 GW); each row has its settled kept verdict (9 right, 1 Known limit, FirstEnergy's 14,365 MW).
+  - Settled by hand (12 Known limits, and 5 right as their reads said):
+    - Fortis's reports of sister companies that file their own (9 sentences: TEP's 600 MW and 500 to 700 MW, ITC's Big Cedar 800 MW phases, 1,600 MW and substation of 300 MW): readers called them right with "Q7" beside, eye reads 62 and 111 a Known limit. Q7's default is "no; it is a Known limit", so Known limits. Fortis's sentences on TEP's ~300 MW agreement (5) are right: TEP's own filings give that row.
+    - ConEd's sentence of 5 November 2026 with Etihad Park's 6 to 50 MW (listed, left out for no load word): seven reads judged its other figure, 20 MW of fast-charging capacity, and called it right; three read the 50 MW. Known limits.
+    - PG&E's deck of 24 April 2025 (C940-222) and PSE&G's slides of 5 August 2025 (C940-291): listed; Known limits, as the list holds them (PG&E's: 5 of the 7 reads since the listing; PSE&G's: 1 of 2).
+  - Two early "not sure" verdicts are now right by the newest read, as later reads decided: Idaho Power's Lamb Weston service "to exceed 20 MW" (a threshold) and NextEra's footnote splitting the 132 GW by company (eye read 32).
+
 ## 21:05 UTC
 
 - **C940-320, eye read 112 (table135, seed 94112; `runs/c940/eye112/`), first pass blind; and the dropped sentences of eye reads 110 and 111, not read when C940-315 and C940-317 were written: no mend.**

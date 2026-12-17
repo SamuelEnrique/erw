@@ -18,6 +18,7 @@ build is `runs/c940/table132/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 21:08 UTC: C940-321: the drawn dropped sentences settled one verdict each (606: 567 right, 12 Known limits, 17 mended, 10 a row now), `settle_dropped.py`. If this window stops here: table135 is written; landing row C940-70 requested; Part A goes on with probes and fresh eye reads (next seed 94113) on table135.
 - 21:05 UTC: C940-320: eye read 112 blind (55/60 as settled, the 5 others the reader's; dropped 60/60) and the dropped sentences of eye reads 110 and 111, missed before (59 + 1 Known limit; 58 + 2 Known limits); settled unchanged 580 / 124 / 47. If this window stops here: table135 is written; landing row C940-70 requested; Part A goes on with probes and fresh eye reads (next seed 94113) on table135.
 - 21:02 UTC: C940-319: the Known limits list (38 entries) read again on table135: WEC's no-state counts corrected (Port Washington 19, corridor 6), PG&E's March figures made exact. If this window stops here: table135 is written; landing row C940-70 requested; Part A goes on with probes and fresh eye reads (next seed 94112) on table135.
 - 20:59 UTC: C940-318: rows settled right beside the Known limits entries naming their figure: 3 settled as Known limits (Evergy 1.4 GW, FirstEnergy ~95 GW, Black Hills 75 MW option), the PPL entry marked mended; settled 751: 580 / 124 / 47. If this window stops here: table135 is written; landing row C940-70 requested; Part A goes on with probes and fresh eye reads (next seed 94112) on table135.

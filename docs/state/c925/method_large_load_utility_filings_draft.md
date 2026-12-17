@@ -305,6 +305,9 @@ Microsoft footnote, AES Indiana's 390 MW in three filings, Evergy's Digital Real
 of studies and Black Hills's option to 75 MW), and two settled as a listed kind read their own stage word; each is settled so (C940-315 to C940-318,
 from probes that set the verdicts of copies of one figure side by side, and each row settled right beside the entries
 of the list that name its figure).
+The dropped sentences the draws took (606, in 5,296 reads) are settled the same way, one verdict each: 567 rightly
+give no row, 12 are kinds the list holds, 17 give the figure a read found missed since its mend, and 10 give a row now
+(`runs/c940/settle_dropped.py`, `docs/state/c940/settled_dropped.csv`, C940-321).
 
 ## What it is not
 

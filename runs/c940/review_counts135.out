@@ -18,6 +18,14 @@
                                      124  settled verdicts: known limits
                                       47  settled verdicts: not sure
                                        0  settled verdicts: not right
+                                     606  settled dropped sentences: sentences
+                                     567  settled dropped sentences: right
+                                      12  settled dropped sentences: known limits
+                                      17  settled dropped sentences: mended
+                                      10  settled dropped sentences: a row now
+                                       0  settled dropped sentences: not sure
+                                       0  settled dropped sentences: wrong
+                                       0  settled dropped sentences: not right
                                      751  generic reader's rows found again in the kept text
                                        0  generic reader's rows not found again
                                       19  parents, coverage state none named

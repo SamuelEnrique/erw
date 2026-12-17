@@ -20,6 +20,14 @@ settled verdicts: right,580,verdict == right
 settled verdicts: known limits,124,verdict == known limits
 settled verdicts: not sure,47,verdict == not sure
 settled verdicts: not right,0,verdict == not right
+settled dropped sentences: sentences,606,rows of docs/state/c940/settled_dropped.csv
+settled dropped sentences: right,567,verdict == right
+settled dropped sentences: known limits,12,verdict == known limits
+settled dropped sentences: mended,17,verdict == mended
+settled dropped sentences: a row now,10,verdict == a row now
+settled dropped sentences: not sure,0,verdict == not sure
+settled dropped sentences: wrong,0,verdict == wrong
+settled dropped sentences: not right,0,verdict == not right
 generic reader's rows found again in the kept text,751,runs/c940/table135.verify.out (verify_rows.py)
 generic reader's rows not found again,0,runs/c940/table135.verify.out (verify_rows.py)
 "parents, coverage state none named",19,coverage.csv by state

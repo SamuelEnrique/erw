@@ -50,6 +50,11 @@ def main():
         add("settled verdicts: rows read at least twice", sum(1 for r in sv if len(re.findall(r"eye\d+:", r["eye_reads"])) >= 2), "eye_reads names two or more eye reads (eyeN:)")
         for v in ("right", "known limits", "not sure", "not right"):
             add(f"settled verdicts: {v}", sum(1 for r in sv if r["verdict"] == v), f"verdict == {v}")
+    sd = list(csv.DictReader(open(os.path.join(STATE, "settled_dropped.csv"), encoding="utf-8"))) if os.path.exists(os.path.join(STATE, "settled_dropped.csv")) else []
+    if sd:  # C940-321: one verdict for each dropped sentence the eye reads drew (runs/c940/settle_dropped.py)
+        add("settled dropped sentences: sentences", len(sd), "rows of docs/state/c940/settled_dropped.csv")
+        for v in ("right", "known limits", "mended", "a row now", "not sure", "wrong", "not right"):
+            add(f"settled dropped sentences: {v}", sum(1 for r in sd if r["verdict"] == v), f"verdict == {v}")
     vo = os.path.join(ROOT, tn + ".verify.out")
     if os.path.exists(vo):
         m = re.search(r"found again: (\d+); failed: (\d+)", open(vo, encoding="utf-8").read())
