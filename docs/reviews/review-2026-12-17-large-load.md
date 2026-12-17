@@ -34,6 +34,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:06 UTC
+
+- **C940-170, every WEC row read (table110: 99 rows in 26 groups); data-center companies named beside "large load" rows; no change** (`runs/c940/probe_ns/wec_rows110.out`, `runs/c940/probe_ns/dc_names110.out`):
+  - WEC: all 26 groups right. 77 rows are not stated, as WEC gives forecasts ("Sales Growth Forecast ... expecting to add 4.9 GW", "1.3 GW of Demand Forecasted through 2031"); 22 are asked, the "potential" of Vantage's Port Washington site (3.5 GW) and of its further 2.2 GW. The decks whose words name southern Wisconsin or "SE WI" carry WI; those naming only "the I-94 Milwaukee to Chicago corridor" or "Milwaukee Cloverleaf site" carry no state.
+  - Rows whose kind is "large load" with a data-center company named within 60 characters of the figure: 19. 14 already read "the sentence (or the text read before it) names data centers". 5 read "data centers not named": WEC's footnote of 6 November 2026 and its copy ("*Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth", four figures) and Evergy's "letter of intent signed with Digital Realty for a 1.4 gigawatt expansion" (5 November 2026). The reader reads a kind from words, not from a company's name; added to Known limits.
+
 ## 16:05 UTC
 
 - **C940-169, every NorthWestern row read (table110: 94 rows in 46 groups); no change** (`runs/c940/probe_ns/northwestern_rows110.out`):
@@ -1658,6 +1664,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## Known limits
 
 
+- A data-center company's name is not a data-center word: WEC's "*Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW" (6 November and 4 December 2026) and Evergy's "letter of intent signed with Digital Realty for a 1.4 gigawatt expansion" (5 November 2026) read as large load with data centers not named (5 rows, C940-170).
 - A large customer's load named only by the customer, with none of the extract's key words in its sentence or the two before, is not in the extract: ALLETE's 10-K for 2021, "between 45 MW and 50 MW of load under a 10-year power supply contract with PolyMet" (C940-167, which found no other in the saved text by its load and agreement words).
 - Data-center words of the next item on a slide can give a figure its kind when they lie within 40 characters of the figure's own "large load" words: FirstEnergy's "~95GWs in large load studies Cumulative Data Center Demand" (30 July 2025) reads data centers; CenterPoint's "7.5GWs 50% load growth Now expected TWO years faster than initial forecast Data center load" (19 February 2026), with no "large load" words, does too (C940-163).
 - Two items of one chart or slide with the same value can be one row: the repeat rule joins a figure a document gives twice, and a chart that sets its labels apart from its values cannot say the two are different (Oncor's crypto and utility 3 GW of 3 March 2025; CMS's two "100 MW signed YTD"; C940-151). Oncor's "Active Requests Load" table, whose rows carry their labels, is read row by row.
