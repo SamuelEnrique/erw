@@ -36,6 +36,12 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 15:42 UTC
 
+- **C940-158, the stage words of the generic reader's "under agreement" and "asked" rows, grouped: no change** (table104; `runs/c940/ua_stage_words104.out`, `runs/c940/asked_stage_words104.out`):
+  - Under agreement (256 rows, 64 distinct words): agreements, contracts, ESAs, commitments, "under construction", "committed", "not yet served" (Pinnacle West's committed load). The five unusual ones read whole, all right: DTE's executed agreements with Google ("contracts submitted", "submitted energy contracts" to the MPSC) and for the 1.4 GW; Otter Tail's 100 MW after "regulatory approval ... for the addition of a new load"; PPL's "2.3 GW of this load is now under signed reimbursement agreements".
+  - Asked (264 rows, 26 distinct words): pipeline, requests, potential, letters of intent, opportunities, eligible (Batch Zero), discussions, seeking, negotiations, queue, proposed, non-binding term sheets and agreements, an MOU, inquiries. None names an agreement signed.
+
+## 15:42 UTC
+
 - **C940-157, the 45 "in study" rows read again: no change** (table104; `runs/c940/read_in_study104.out`):
   - All right. The generic reader's rows: Dominion's "over 8,500MW ... of requests for detailed engineering" and "29.5 GW under Substation Engineering Letter of Authorization"; FirstEnergy's large load studies by state (17,500, 2,700, 30,000 and 8,800 MW) and "received over ~95GWs in large load studies"; PG&E's 2 GW "into final engineering" and 3.6 and 4.6 GW "now in final engineering"; Oncor's 9 GW validated and 10 GW awaiting validation, 17 GW and 21 GW of studied load, and the Q3 21 GW of the two-quarter chart (mend 104).
   - Exelon's, FirstEnergy's and PG&E's own readers (29 rows) were read before (C940-59) and have not changed since.
