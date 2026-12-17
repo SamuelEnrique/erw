@@ -488,6 +488,16 @@ def main():
     set_("q1412", f, "count_lower_2025", sum(1 for k in WB if PR[(k, "2026")] < PR[(k, "2025")]))
     set_("q1412", f, "count_lower_2022", sum(1 for k in WB if PR[(k, "2026")] < PR[(k, "2022")]))
     set_("q1412", f, "higher_2025", " ".join(k for k in WB if PR[(k, "2026")] >= PR[(k, "2025")]))
+    d = read(T, usecols=SER); d = S(d, ["entity", "ts_utc"]); d["v"] = num(d.value); d["k"] = d.entity.str.split(":").str[1]; d["ym"] = d.ts_utc.str[:7]
+    d = d[d.k.isin(list(WB)) & d.ym.str[:4].isin(["2025", "2026"]) & (d.ym.str[5:] >= "03") & (d.ym.str[5:] <= "09") & d.v.notna()]
+    g = d.groupby(["k", d.ym.str[:4]]).v.agg(["mean", "size"])
+    CSVROWS["q1412"] = CSVROWS["q1412"] + [row(T, f"wb_pink:{k}", "price", f"{ym}-01T00:00:00Z", float(v), f"{WB[k]}, {ym}", f"{k} {ym}") for k, ym, v in zip(d.k, d.ym, d.v)]
+    for k in WB:
+        for y in ("2025", "2026"):
+            assert g.loc[(k, y), "size"] == 7, (k, y)
+            set_("q1412", f, f"{k}_mar_sep_{y}", float(g.loc[(k, y), "mean"]))
+    set_("q1412", f, "count_lower_mar_sep", sum(1 for k in WB if g.loc[(k, "2026"), "mean"] < g.loc[(k, "2025"), "mean"]))
+    set_("q1412", f, "brent_wti_gap_2026_09", PR[("crude_oil_brent", "2026")] - PR[("crude_oil_wti", "2026")])
     low = [k for k in WB if PR[(k, "2026")] < PR[(k, "2025")]]
     A["q1412"]["sentence"] = (f"Of the World Bank's nine energy prices, {f['count_lower_2025']} was lower in September 2026 than a year before "
                               f"({lst_(WB[k] for k in low)}); the other eight were dearer, Brent at ${PR[('crude_oil_brent', '2026')]:.2f} a barrel against "
@@ -529,8 +539,10 @@ def main():
     T = "eurostat_crude_imports_monthly"
     parts = []
     for ch in read(T, usecols=["ts_utc", "value", "x_geo_code", "x_partner"], chunks=True):
-        parts.append(ch[ch.x_geo_code.isin(EU) & ch.x_partner.isin(["TOTAL", "US", "RU"])])
+        parts.append(ch[ch.x_geo_code.isin(EU + ["EU27_2020"]) & ch.x_partner.isin(["TOTAL", "US", "RU"])])
     E = pd.concat(parts); E = S(E, ["ts_utc", "x_geo_code", "x_partner"]); E["v"] = num(E.value)
+    E2 = E[E.v.notna() & (E.ts_utc.str[5:7] <= "06")].copy(); E2["y"] = E2.ts_utc.str[:4]
+    E = E[E.x_geo_code != "EU27_2020"]
     E = E[E.v.notna() & (E.ts_utc.str[5:7] <= "06") & E.ts_utc.str[:4].isin(["2019", "2021", "2025", "2026"])].copy(); E["y"] = E.ts_utc.str[:4]
     ET = E[E.x_partner == "TOTAL"].groupby(["x_geo_code", "y"]).v.agg(["sum", "size"])
     EP = E[E.x_partner != "TOTAL"].groupby(["x_geo_code", "x_partner", "y"]).v.sum()
@@ -549,6 +561,21 @@ def main():
         for g_ in held:
             set_("q1415", f, f"{g_}_{y}", sh[g_])
     set_("q1415", f, "missing_2026", " ".join(g_ for g_ in EU if not ((g_, "2026") in ET.index and ET.loc[(g_, "2026"), "size"] == 6)))
+    x = E2[(E2.x_geo_code == "EU27_2020")]
+    for y in [str(z) for z in range(2016, 2027)]:
+        us = x[(x.x_partner == "US") & (x.y == y)]; to = x[(x.x_partner == "TOTAL") & (x.y == y)]
+        if len(us) == 6 and len(to) == 6:
+            set_("q1415", f, f"EU27_run_{y}", float(100 * us.v.sum() / to.v.sum()))
+    x2 = x
+    x = x[x.y.isin(["2019", "2026"])]
+    for y in ("2019", "2026"):
+        us = x[(x.x_partner == "US") & (x.y == y)]; to = x[(x.x_partner == "TOTAL") & (x.y == y)]
+        assert len(us) == 6 and len(to) == 6, y
+        set_("q1415", f, f"EU27_us_t_{y}", float(us.v.sum())); set_("q1415", f, f"EU27_total_t_{y}", float(to.v.sum())); set_("q1415", f, f"EU27_{y}", float(100 * us.v.sum() / to.v.sum()))
+        for g_ in ("DE", "FR", "IE"):
+            set_("q1415", f, f"{g_}_us_t_{y}", float(EP.get((g_, "US", y), 0.0))); set_("q1415", f, f"{g_}_total_t_{y}", float(ET.loc[(g_, y), "sum"]))
+    CSVROWS["q1415"] = CSVROWS["q1415"] + [row(T, f"eurostat_crude_imp:EU27_2020:{p_}", "imports", f"{t_[:7]}-01T00:00:00Z", float(v_), f"the EU (27): crude oil from {p_}, {t_[:7]} (t)", f"EU27 {p_} {t_[:7]}")
+                                           for p_, t_, v_ in zip(x2.x_partner, x2.ts_utc, x2.v)]
     A["q1415"]["sentence"] = (f"Crude oil from the United States made up a tenth or more of what {f['count_2026']} EU countries imported from January to June 2026 "
                               f"({lst_(EUN[g_] for g_ in f['list_2026'].split())}), against {f['count_2019']} in the same months of 2019 "
                               f"({lst_(EUN[g_] for g_ in f['list_2019'].split())}).")

@@ -1,5 +1,5 @@
 # Chain 920, q1417: In how many of Canada's provinces did deliveries of electricity to the United States fall from January to July 2026, against the same months of 2025?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:34:00Z
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:39:27Z
 # Careful: Statistics Canada, table 25-10-0016-01: each province's deliveries of electricity to the United States (MWh), January to July; provinces with deliveries in 2025 and all seven months in both years. Canada's total is its trade with the United States.
 # statcan_electricity_trade_monthly: Retrieved: 20261024T074632Z (UTC) by warehouse/connectors/statcan_electricity_trade.py; the file retrieved 2026-10-24T07:22:19Z
 # statcan_electricity_trade_monthly: Source: statcan:25-10-0016-01 Statistics Canada, Table 25-10-0016-01, Electric power generation, monthly receipts, deliveries and availability, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001601

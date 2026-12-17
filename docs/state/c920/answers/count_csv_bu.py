@@ -35,6 +35,8 @@ By rule:
   the answer says so); the count lower in 2026.
 - q1412: the World Bank's nine energy series (crude oil average, Brent, Dubai, WTI; coal Australian, South African; natural gas
   Europe, US; LNG Japan); September 2026 against September 2025 and September 2022; the counts lower.
+  Beside it, each price's mean of March to September 2025 and 2026 (the seven months, each held), the count lower, and
+  Brent less WTI in September 2026.
 - q1413: refused: the table holds EIA's series of LNG exports by vessel for 32 countries only (China, South Korea, Spain,
   France and Germany are not among them), so no count of destinations can be made from it; the share of the vessel total those
   32 series hold, over each twelve months to July, is given as the reason.
@@ -43,6 +45,8 @@ By rule:
 - q1415: Eurostat's crude imports by partner (t); the 27 EU countries (Greece EL); partner US over partner TOTAL, summed over
   January to June (each country's newest month runs from June, Greece's, to September, so June is the last month all give);
   countries holding all six months of TOTAL in both years and a TOTAL above zero; the count at 10% or more, 2026 and 2019.
+  Beside it, Eurostat's own EU27_2020 aggregate: partner US over TOTAL, January to June, 2019 and 2026 (six months each);
+  and the tonnes of Germany, France and Ireland; and the aggregate's share for each first half from 2016 held whole.
 - q1416: the same table; partner RU summed January to June; the count of EU countries above zero, 2026 and 2021, among those
   holding all six months of TOTAL.
 - q1417: StatCan's deliveries to the United States (deliveries_us) by province, January to July; provinces with deliveries above
@@ -377,6 +381,17 @@ def q1412():
     put("q1412", "count_lower_2025", sum(1 for k in WB9 if p[(k, "2026")] < p[(k, "2025")]))
     put("q1412", "count_lower_2022", sum(1 for k in WB9 if p[(k, "2026")] < p[(k, "2022")]))
     put("q1412", "higher_2025", " ".join(k for k in WB9 if p[(k, "2026")] >= p[(k, "2025")]))
+    ms = collections.defaultdict(dict)
+    for r in rows("wb_commodity_prices_monthly"):
+        k = r["entity"].split(":")[1]; ym = r["ts_utc"][:7]
+        if k in WB9 and ym[:4] in ("2025", "2026") and "03" <= ym[5:] <= "09" and flt(r["value"]) is not None:
+            ms[(k, ym[:4])][ym] = float(r["value"])
+    for k in WB9:
+        for y in ("2025", "2026"):
+            assert len(ms[(k, y)]) == 7, (k, y)
+            put("q1412", f"{k}_mar_sep_{y}", sum(ms[(k, y)].values()) / 7)
+    put("q1412", "count_lower_mar_sep", sum(1 for k in WB9 if sum(ms[(k, "2026")].values()) < sum(ms[(k, "2025")].values())))
+    put("q1412", "brent_wti_gap_2026_09", p[("crude_oil_brent", "2026")] - p[("crude_oil_wti", "2026")])
 
 
 def q1413():
@@ -434,6 +449,19 @@ def q1415():
         for g in held:
             put("q1415", f"{g}_{y}", sh[g])
     put("q1415", "missing_2026", " ".join(g for g in EU27B if n[(g, "2026")] != 6))
+    e = collections.defaultdict(float); en = collections.Counter()
+    for r in rows("eurostat_crude_imports_monthly"):
+        ym = r["ts_utc"][:7]; v = flt(r["value"])
+        if r["x_geo_code"] == "EU27_2020" and r["x_partner"] in ("TOTAL", "US") and v is not None and ym[5:] <= "06":
+            e[(r["x_partner"], ym[:4])] += v; en[(r["x_partner"], ym[:4])] += 1
+    for y in [str(x) for x in range(2016, 2027)]:
+        if en[("TOTAL", y)] == 6 and en[("US", y)] == 6:
+            put("q1415", f"EU27_run_{y}", 100 * e[("US", y)] / e[("TOTAL", y)])
+    for y in ("2019", "2026"):
+        assert en[("TOTAL", y)] == 6 and en[("US", y)] == 6, y
+        put("q1415", f"EU27_us_t_{y}", e[("US", y)]); put("q1415", f"EU27_total_t_{y}", e[("TOTAL", y)]); put("q1415", f"EU27_{y}", 100 * e[("US", y)] / e[("TOTAL", y)])
+        for g in ("DE", "FR", "IE"):
+            put("q1415", f"{g}_us_t_{y}", p[(g, "US", y)]); put("q1415", f"{g}_total_t_{y}", t[(g, y)])
 
 
 def q1416():

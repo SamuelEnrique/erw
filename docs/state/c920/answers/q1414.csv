@@ -1,5 +1,5 @@
 # Chain 920, q1414: In how many of the months from January to July 2026 did America send Mexico more natural gas by pipeline than in any month before?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:34:00Z
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:39:27Z
 # Careful: EIA's US natural gas pipeline exports to Mexico, the month's volume over its days (million cubic feet a day), so a long month does not win by its length; each month of January to July 2026 against every month before it, from January 1973. EIA's latest months are estimates.
 # eia_gas_trade_country_monthly: Retrieved: 20261022T035426Z (UTC) by warehouse/connectors/eia_gas_trade.py; 0 requests of 20
 # eia_gas_trade_country_monthly: Source: eia:natural-gas/move/expc U.S. Energy Information Administration, Natural Gas Monthly, exports by country (API v2, route natural-gas/move/expc), https://www.eia.gov/naturalgas/monthly/

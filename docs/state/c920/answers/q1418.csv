@@ -1,5 +1,5 @@
 # Chain 920, q1418: In how many of Canada's provinces did hydropower make less electricity from January to July 2026 than in the same months of 2025?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:34:00Z
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:39:27Z
 # Careful: Statistics Canada, table 25-10-0015-01: generation by hydraulic turbine, all classes of producer (MWh), January to July; provinces with hydropower in 2025 and all seven months in both years. Water in the reservoirs, not demand, sets most of a hydro province's output.
 # statcan_electricity_generation_monthly: Retrieved: 20261024T023256Z (UTC) by warehouse/connectors/statcan_electricity.py; the file retrieved 2026-10-24T00:49:55Z
 # statcan_electricity_generation_monthly: Source: statcan:25-10-0015-01 Statistics Canada, Table 25-10-0015-01, Electric power generation, monthly generation by type of electricity, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001501
