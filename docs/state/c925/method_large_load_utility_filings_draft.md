@@ -54,7 +54,7 @@ Electric has filed nothing with the SEC since 2024 and is not read; its figures 
 2. **Load, not something else.** A figure is a row only if the words beside it say it is load: a request, a pipeline,
    demand, a campus, customers. It is not a row when those words say generation, solar, wind, storage, a plant,
    transmission capacity, a peak or a threshold ("loads of 75 MW or greater", "demanding over 20 MW", "demand of 25
-   MW or higher"), when it is a change from an earlier figure ("an increase of 1 GW", "up 4 GW since July 2025"), or
+   MW or higher", "requesting 20 megawatts of power or more"), when it is a change from an earlier figure ("an increase of 1 GW", "up 4 GW since July 2025"), or
    when it is the filing's own total of two stages ("Total (pipeline + contracted) data center demand of 24.8 GW", a
    slide's "Total Demand 27 GW") or the total a sentence reaches by adding to a figure it also gives ("an additional
    900 MW ..., for a total of 2.1 GW"), or when it is an earlier value the filing compares with ("increased over 30% since
@@ -113,7 +113,9 @@ print each stage's megawatts without a unit beside the figure, which the generic
 table of them (`analysis_internal/pge_data_center_pipeline`, read on the data machine) gives those rows, by the
 deck's stage labels: application and preliminary engineering is asked, final engineering in study, interconnection
 construction agreement and construction under agreement; the deck's total is left out. A deck prints the quarter
-before and the quarter, and both columns are rows. FirstEnergy's
+before and the quarter, and both columns are rows. A figure of such a deck that the table does not give, by no stage
+nor total of that deck, and that does not continue the figure before it, is read by the generic reader ("Energized
+first 40 MW data center", "Evaluating 10+ GWs of pre-application interest"). FirstEnergy's
 "total" cells, its own sum of contracted and pipeline, are left out: a row is one stage.
 
 Chain 940's changes to the reading (17 December 2026), each found by reading rows and dropped sentences by eye and

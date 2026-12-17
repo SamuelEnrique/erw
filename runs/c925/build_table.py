@@ -152,6 +152,23 @@ def pge_rows(par, path):
     return out, skipped, True
 
 
+def pge900_of(path):
+    """session 26023 (mend 119): each deck chain 900's PG&E table reads, with every value it gives, totals too."""
+    out = {}
+    if os.path.exists(path):
+        for r in read_csv(path):
+            out.setdefault(r["source_url"], set()).add(float(str(r["mw"]).replace(",", "")))
+    return out
+
+
+def pge_generic_kept(x, pge900):
+    """session 26023 (mend 119): a generic row from a PG&E deck that chain 900's table reads is kept when that table
+    gives no value equal to it in that deck and it does not continue the figure before it (the pipeline table's
+    columns); the slide's other words are then the generic reader's ("Energized first 40 MW data center")."""
+    return (x["source_url"] in pge900 and bool(x["mw"]) and float(x["mw"]) not in pge900[x["source_url"]]
+            and not x["x_measure_words"].startswith("(continues the figure before it)"))
+
+
 def nwe_rows(par, ops, ul):
     """NorthWestern's releases: chain 900's reader kept each figure's whole sentence; the generic reader reads those
     sentences, so the stage and date words are found the same way as every other parent's."""
@@ -267,6 +284,7 @@ def main():
     generic, skipped, docs = R.build(d) if os.path.isdir(d) else ([], [], [])
     bespoke_urls = {r["source_url"] for f in BESPOKE.values() for r in read_csv(os.path.join(C900, f))}
     taken900 = bespoke_mw()  # session 26003: (url, MW) of each figure chain 900's deck readers took
+    pge900 = pge900_of(pge_path)  # session 26023 (mend 119)
     rows = []
     for x in generic:
         if x["x_slug"] in BESPOKE and x["status"] == "none named":
@@ -278,7 +296,9 @@ def main():
         else:
             note_900 = ""
         if x["x_slug"] == "pge" and os.path.exists(pge_path) and re.search(r"presentation", x["source_url"], re.I):
-            continue  # PG&E's slides are chain 900's table's
+            if not pge_generic_kept(x, pge900):
+                continue  # PG&E's slides are chain 900's table's
+            note_900 = " (a figure of a PG&E deck that chain 900's table does not give)"  # mend 119
         x["x_reader"] = "runs/c925/large_load_rows.py" + (" over " + note if note else "") + note_900
         rows.append(x)
     for f in (exelon_rows, fe_rows):

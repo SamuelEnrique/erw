@@ -484,6 +484,8 @@ def is_load(words, before, after, prev=False):
                 and not re.search(r"\badditional\s+(?:large[- ])?(?:load\s+)?requests?\s+of\s*$", before, re.I)):  # mend 81
         # session 26007: "future extra-large projects of over 25 MW." (APS, eye2 K30)
         return False, "a threshold, not load"
+    if re.match(r"\s*of\s+(?:power|load|demand|capacity)\s+(?:or|and)\s+(?:greater|more|larger|above|higher)\b", after, re.I):
+        return False, "a threshold, not load"  # session 26023 (mend 118): "requesting 20 megawatts of power or more" (PG&E)
     if re.search(r"\badditional\s+(?:large[- ])?load\s+requests?\s+of\s*(?:approximately\s+|about\s+|over\s+|~\s*)?$", before, re.I):
         return True, ""  # session 26023 (mend 81): "additional load requests of 2.5 GW+", not the next bullet's "Generation"
     if re.search(r"\b(?:capacity )?requests? (?:over|above|exceeding|greater than)\s*$|\(\s*[<>]\s*$", before, re.I):  # 26023: any requests, "(<75MW)"

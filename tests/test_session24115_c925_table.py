@@ -88,9 +88,10 @@ class TestTable(unittest.TestCase):
                          [("11400", "under agreement"), ("35300", "asked"), ("8500", "under agreement")])
         # MGE read, nothing named: one row saying so
         self.assertEqual([(r["status"], r["mw"]) for r in by("mge")], [("none named", "")])
-        # PG&E: chain 900's table, Total left out, the slide's generic row left out
+        # PG&E: chain 900's table, Total left out; since session 26023 (mend 119) the slide's generic row is kept because
+        # the table gives no 10,000 for that deck (a figure the table gives, or one continuing the figure before it, is not)
         self.assertEqual(sorted((r["mw"], r["status"], r["x_stage_words"]) for r in by("pge")),
-                         [("240", "under agreement", "Construction"), ("3880", "in study", "Final Engineering"),
+                         [("10000", "asked", "applications"), ("240", "under agreement", "Construction"), ("3880", "in study", "Final Engineering"),
                           ("400", "under agreement", "Interconnection Construction Agreement"),
                           ("8350", "asked", "Application & Preliminary Engineering")])
         self.assertTrue(all(r["x_found_again"] == "yes" for r in by("pge")))

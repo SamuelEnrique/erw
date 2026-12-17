@@ -1,0 +1,24 @@
+"""Chain 940 (session 26023): print an eye-read draw's dropped sentences (EYE_DIR/dropped_60_sample.csv), each with
+the figures in it and the reasons not_taken.csv gives for them in that document.
+    python -I runs/c940/eye_dropped_print.py TABLE_DIR EYE_DIR. No request, no model."""
+import csv, glob, hashlib, json, os, re, sys
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+t, eye = sys.argv[1], sys.argv[2]
+HERE = os.path.dirname(os.path.abspath(__file__))
+sent = {}
+for f in glob.glob(os.path.join(HERE, "..", "c925", "extract", "*.jsonl")):
+    for ln in open(f, encoding="utf-8"):
+        rec = json.loads(ln)
+        sent.setdefault(hashlib.sha1(rec["sentence"].encode("utf-8")).hexdigest(), rec)
+why = {}
+for r in csv.DictReader(ln for ln in open(os.path.join(t, "not_taken.csv"), encoding="utf-8") if not ln.startswith("#")):
+    why.setdefault((r["doc_url"], r["figure"]), set()).add(r["why"][:70])
+FIG = re.compile(r"(?<![\w.,$])[\d][\d.,]*\+?\s*(?:GW|MW|gigawatts?|megawatts?|GWs|MWs)\b|\b(?:one|two|three|four|five|six|seven|eight|nine|ten)\s+(?:gigawatts?|megawatts?|GWs?|MWs?)\b", re.I)
+for d in csv.DictReader(open(os.path.join(eye, "dropped_60_sample.csv"), encoding="utf-8")):
+    rec = sent.get(d["sha1"], {}); s = re.sub(r"\s+", " ", rec.get("sentence", ""))
+    figs = [m.group(0) for m in FIG.finditer(s)]
+    print(f"D{d['n']} {d['slug']} {d['filed']} {rec.get('form')} figs={figs[:8]}")
+    for f in dict.fromkeys(figs[:8]):
+        print("    ", f, "->", "; ".join(sorted(why.get((d["doc_url"], f), {"(no reason recorded)"}))))
+    m = FIG.search(s); j = m.start() if m else 0
+    print("   W:", s[max(0, j - 220):j + 200])

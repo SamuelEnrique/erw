@@ -36,6 +36,17 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:29 UTC
+
+- **C940-220, eye read 64 (table117, seed 94064, `runs/c940/eye64/`) and mends 118 and 119** (table119: 978 rows, 738 found again, 0 failed; 314 tests pass; waits for the lock):
+  - Kept rows: 58 of 60 right; 2 Known limits already listed: WEC's Port Washington site with no state (K35) and CMS's "~660 MW" slide column (K58).
+  - Dropped sentences: 59 of 60 right. Exelon's ~19 and ~18 GW are rows through chain 900's reader; the merger deck's 130+ GW and PG&E's 4.6 GWs are rows from another sentence or document.
+  - Not right (D37): PG&E's deck of 23 April 2026, "Evaluating 10+ GWs of pre-application interest". The builder left every figure of PG&E's slides to chain 900's table, which gives only the pipeline table's stages (`runs/c940/pge_generic_dropped.py`). Of the generic reader's 19 rows from PG&E's slides, three figures are in no row: that one, "Energized first 40 MW data center under historic San Jose Implementation Agreement" (12 February 2026) and "Large load beyond initial 1.8 GWs" (22 October 2026, a slide of work to be delayed or deferred).
+  - **Mend 119:** a figure of a PG&E deck that chain 900's table reads is the generic reader's row when the table gives no value equal to it in that deck (totals included) and it does not continue the figure before it. 4 new rows: 40 MW in service, 10 GW asked, 1.8 GW not stated, and the deck's copy of the release's 4.6 GW in study. The rest stay out: pipeline totals and columns the table gives (5,500 and 10,000), "continues" columns (3,500), decks the table does not read (the 1,000 MW "Incremental Load" of 2024's modeling slide; the deck of 24 April 2025).
+  - **Mend 118:** the same read showed the generic reader taking "data center load requesting 20 megawatts of power or more" (the slides' scope note) as asked; dropped by the builder, it never reached the table. "Or more" after "of power", "of load", "of demand" or "of capacity" now marks a threshold. No row changes; 7 figures are now left out as thresholds.
+  - Tests: two each in `TestMendHundredEighteen` and `TestMendHundredNineteen`; each fails on the files from before the mend. Chain 925's table test (`tests/test_session24115_c925_table.py`) pinned the old rule: its fixture's "10 GW in applications", a value the fixture's table does not give, is now kept, and the test says so.
+  - In the sheets: Part D's 2026Q2 largest asked figure for PG&E is now the 10 GW of pre-application interest (3,600 MW before); 2026Q1 gains the 40 MW in service, 2026Q4 the 1.8 GW not stated. Part F's PG&E Corp lines move to the deck of 23 April 2026 (asked 10 GW; in study 4.6 GW, 3.6 GW before) and gain the 1.8 GW. Part E does not change.
+
 ## 17:20 UTC
 
 - **C940-219, every figure left out for "no load word beside the figure" (`runs/c940/noloadword_read.py`, table117): 165 figures, 104 distinct; none a lost row; one kept row of the same chart added to Known limits.** C940-199 had read only the 19 with a data-center word near.

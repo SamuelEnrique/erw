@@ -1280,5 +1280,39 @@ class TestMendHundredSeventeen(unittest.TestCase):  # session 26023, C940-207: A
         self.assertEqual(self.build_of(sub)["1.2"]["status"], "not stated")
 
 
+class TestMendHundredEighteen(unittest.TestCase):  # session 26023, eye read 64: PG&E's slides, "of power or more"
+    def test_of_power_or_more_is_a_threshold(self):
+        r, skipped = read(find("pge", "requesting 20 megawatts of power or more", filed="2026-07-23"))
+        self.assertNotIn("20", r)
+        self.assertEqual(skipped["20 megawatts"], "a threshold, not load")
+
+    def test_of_power_for_a_campus_is_still_load(self):  # guard: the same record with no "or more"
+        rec = dict(find("pge", "requesting 20 megawatts of power or more", filed="2026-07-23"))
+        rec["sentence"] = "PG&E received applications to serve new data center load requesting 20 megawatts of power for a campus."
+        r, _ = read(rec)
+        self.assertIn("20", r)
+
+
+class TestMendHundredNineteen(unittest.TestCase):  # session 26023, eye read 64: PG&E's deck figures chain 900's table does not give
+    def setUp(self):
+        spec_b = importlib.util.spec_from_file_location("c925_build_c940m119", os.path.join(C925, "build_table.py"))
+        self.B = importlib.util.module_from_spec(spec_b)
+        spec_b.loader.exec_module(self.B)
+        self.rec = find("pge", "Energized first 40 MW data center", filed="2026-02-12")
+        self.r, _ = read(self.rec)
+        # the deck's values in chain 900's table (September and December 2025 columns), as its slide prints them
+        self.t900 = {self.rec["doc_url"]: {9600.0, 7250.0, 7950.0, 3600.0, 1600.0, 3550.0, 50.0, 100.0}}
+
+    def test_a_figure_the_table_does_not_give_is_kept(self):
+        x = self.r["40"]
+        self.assertEqual(x["status"], "in service")
+        self.assertTrue(self.B.pge_generic_kept(x, self.t900))
+
+    def test_a_figure_the_table_gives_or_a_deck_it_does_not_read_is_not(self):  # guard
+        x = dict(self.r["40"], mw="3550")
+        self.assertFalse(self.B.pge_generic_kept(x, self.t900))
+        self.assertFalse(self.B.pge_generic_kept(self.r["40"], {}))
+
+
 if __name__ == "__main__":
     unittest.main()
