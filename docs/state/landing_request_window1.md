@@ -1772,3 +1772,11 @@ again, PASS; sha256 in `runs/c940/table124.sha256`. Same file, nothing else writ
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-62 | `wip/c940-large-load` at a0de78566 or later | The same docs as C940-61 (which this row replaces), now on table124, with reviews C940-255 and C940-256 (eye read 77; mend 124) and the method note's sentence on fetch times | chain 925's and 940's 324 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 125, under `lock.py run` at about 18:56 UTC (the
+build inside it at 18:56:13): table125, 981 rows (3 more: WEC's 500 MW of new customer demand in three decks), 741
+found again, PASS; sha256 in `runs/c940/table125.sha256`. Same file, nothing else written; the main checkout unchanged.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-63 | `wip/c940-large-load` at fc0d70799 or later | The same as C940-62 (which this row replaces), now on table125, with reviews C940-257 to C940-274 (eye reads 78 to 86; probes; mend 125, a key word of the extract, and the extract rebuilt for 4 parents from the kept text) and the method note's sentences since | chain 925's and 940's 326 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | requested |
