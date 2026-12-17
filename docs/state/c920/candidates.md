@@ -3695,3 +3695,75 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y64.md`. The round is 
 - **Not sent to the panel:**
   - q1266 and q1272 (repeats); q1265 (one year of storms); q1273 (refused);
   - q1264, q1269, q1270, q1271, q1275, q1276 and q1277 (weak, or near earlier findings).
+
+## Part BO: the 20 answers (q1281 to q1300)
+
+- **Answers:** questions in `questions_bo.md`, written before any table was opened; each names its span. Four groups: the home in winter; the season, the car and the weather; plants, fuel and money; grids at home and abroad. Answers in `answers/q1281` to `q1300` (CSV, Python, Stata), `answersBO.json`.
+- **Route 2:** `count_csv_bo.py`, written and committed before route 1's code: 451 figures, 0 differ (510 after q1281's fix and q1282's and q1283's runs).
+- **Fixed before any post:** q1281 summed whatever months of sales a state held; New Mexico's 2026 lacks March, and its 34% fall was that month. Both routes now count a state only with all nine months (49 states, DC counted; Colorado and New Mexico left out).
+- **Refused by name:** q1284 (the ERW's copy of EIA's sector consumption holds commercial and industrial series only, no homes); q1297 (SMARD's monthly file holds no cross-border flows).
+- **Answered in part:** q1295 (Statistics Canada's crude rows end in July 2026: January to July).
+- **Scored for round Y65:** q1282, q1283, q1287, q1286, q1294, q1290, q1296, q1295 and q1281.
+- **Not sent:** q1289 (hybrid cars rose 5.4 million in 2025 alone, against 1.1 million in 2024, while gasoline cars fell 2.6 million: a change in how the source sorts cars cannot be ruled out); q1291 (Mexico's crude: a fall the trade explains); q1300 (Ontario's gas share repeats q954).
+
+## Round Y65: one kept for every reader, one for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y65.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- T1 (the states where homes paid 20 cents or more) survives R0: all nine readings stopped, seven passed it on. It is near q266 (round Y14, dead), and it named Ohio, the outsider's own state: the kept finding leads with the count and carries a map.
+- T3 (heating oil) meets the trade rule: every professional stopped in all three draws, five passed it on. The heating oil week is the newest the table holds (19 October); diesel's 14 December is given beside it.
+
+### Y64 (q1282): the states where homes pay 20 cents or more for a kilowatt-hour
+
+- **The one sentence:** In September 2026 homes in 14 states and DC paid 20 cents or more for a kilowatt-hour of electricity, twice the 7 states of September 2019.
+- **The one number:** 15 (14 states and DC), against 7 in September 2019.
+- **The numbers:**
+  - States at 20 cents or more each September (DC counted): 7 (2019), 6, 8, 10, 10, 11 (2024), 15 (2025), 15 (2026); the same 15 in 2025 and 2026.
+  - The 2026 list: Alaska, California, Connecticut, DC, Hawaii, Maine, Maryland, Massachusetts, Michigan, New Hampshire, New Jersey, New York, Pennsylvania, Rhode Island, Vermont. In 2019: Alaska, California, Connecticut, Hawaii, Massachusetts, New Hampshire, Rhode Island.
+  - The country: 18.17 cents in September 2026, against 13.16 in September 2019 (38% more, dollars as paid).
+  - Hawaii 48.31 cents the most, Nevada 13.25 the least. Every state paid more than in September 2019: Hawaii 17.14 cents more, Nevada 1.13.
+- **What the readers got right:**
+  - Dollars as paid over seven years: inflation is in the rise, and no price index is held to take it out.
+  - The level was already 15 a year before (found in the check).
+  - Naming one state (Ohio) is a post for that state's readers.
+- **Why now:** affordability of the household bill at the year's end; September 2026 is the newest month held.
+- **Source line:** "Source: U.S. Energy Information Administration, Electric Power Monthly, average price of electricity to homes (revenue over sales, every charge on the bill), September of each year, cents a kilowatt-hour in dollars as paid; September 2026 preliminary; via ERW (eia_retail_electricity_prices)."
+- **Be careful about:**
+  - Dollars as paid, not adjusted for inflation.
+  - 20 cents is a round line; the cents-added map does not depend on it.
+  - The count did not change between September 2025 and September 2026.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bo.py`):
+  - `res20c_count_run`: the count of states at 20 cents or more, each September 2019 to 2026; the axis from 0.
+  - `res20c_price_map` and `res20c_rise_map`: the map proposes three measures (the price in September 2026; the cents added since September 2019; the first September at 20 cents) and draws the first two; the third leaves 36 states blank.
+
+### Y65 (q1283): heating oil and diesel at the year's end
+
+- **The one sentence:** A gallon of heating oil cost American homes $6.19 in the week of 19 October 2026, the most for that week in 15 years, and diesel was still the dearest for mid-December on 14 December.
+- **The one number:** $6.19 a gallon of heating oil, 76% more than a year before ($3.53).
+- **The numbers:**
+  - Heating oil, the week of 19 October: $6.19 in 2026, the most of the 15 years from 2012 (2022: $5.70); 2025 $3.53.
+  - Diesel the same week: $6.28 (2026), also the most of the 15; heating oil cost less than diesel that week in every year but 2022.
+  - Diesel, the week of 14 December 2026: $5.02, the most for that week of the 15 years (2022: $4.60), 39% above 2025 ($3.61), 20% below 19 October.
+  - The three weeks of the 2026 heating season held: $6.05, $6.14, $6.19.
+- **What the readers got right:**
+  - The heating oil week is two months old: it is the table's newest (retrieved 22 October 2026).
+  - Dollars as paid across fifteen years: the year on year carries the finding.
+- **Why now:** the heating season, and diesel still at the most for mid-December in the newest week held.
+- **Source line:** "Source: U.S. Energy Information Administration, Heating Oil and Propane Update (residential No. 2 heating oil, the states EIA surveys in the heating season) and Gasoline and Diesel Fuel Update (on-highway diesel), the US, weekly, dollars as paid, taxes included; via ERW (eia_heating_fuel_prices_weekly, eia_retail_fuel_prices)."
+- **Be careful about:**
+  - The heating oil table ends on 19 October 2026; no later week is held.
+  - How many sellers each week's price rests on is not in the table.
+  - The table gives no cause.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bo.py`):
+  - `heatoil_october_run`: heating oil and diesel, the week of 19 October, 2012 to 2026; the axis from $0.
+  - `diesel_december_bars`: diesel in the week of 14 December, 2019 to 2026; 2026 marked.
+  - No map: one country's price.
+
+### Dead in Part BO
+
+- **Failed the panel:**
+  - q1290 (every investor, one engineer; "a plan, not a build"), q1296 (two investors, two engineers, no pass-on; "made for itself" murky);
+  - q1295 (every engineer, one investor; "the data end in July", "Trans Mountain");
+  - q1287 (one engineer; "27 years is not a record"), q1286, q1294 and q1281 (no stop, or one).
+- **Not sent to the panel:**
+  - q1289, q1291 and q1300 (above); q1284 and q1297 (refused);
+  - q1285, q1288, q1292, q1293, q1298 and q1299 (weak, or near earlier findings).

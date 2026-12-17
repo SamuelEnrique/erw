@@ -1,0 +1,182 @@
+{
+ "id": "res20c_count_run",
+ "kind": "run",
+ "title": "States where homes paid 20 cents or more for a kilowatt-hour of electricity, each September from 2019 to 2026",
+ "titleLines": 3,
+ "source": "Average price of electricity to homes in September of each year: the homes' revenue over their sales, so every charge on the bill is in it; cents a kilowatt-hour in dollars as paid (not adjusted for inflation); September 2026 is preliminary. DC counted as a state. Source: U.S. Energy Information Administration, Electric Power Monthly, via ERW (eia_retail_electricity_prices).",
+ "x": [
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2019"
+  },
+  {
+   "i": 1,
+   "label": "2020"
+  },
+  {
+   "i": 2,
+   "label": "2021"
+  },
+  {
+   "i": 3,
+   "label": "2022"
+  },
+  {
+   "i": 4,
+   "label": "2023"
+  },
+  {
+   "i": 5,
+   "label": "2024"
+  },
+  {
+   "i": 6,
+   "label": "2025"
+  },
+  {
+   "i": 7,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 20,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 15,
+   "label": "15"
+  },
+  {
+   "v": 20,
+   "label": "20 states"
+  }
+ ],
+ "series": [
+  {
+   "name": "States at 20 cents or more",
+   "tone": "cardinal",
+   "values": [
+    7,
+    6,
+    8,
+    10,
+    10,
+    11,
+    15,
+    15
+   ],
+   "nameI": 4
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "states at 20 cents or more,"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 6,
+   "dy": 14,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "7 in 2019"
+   ]
+  },
+  {
+   "i": 7,
+   "dx": -8,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "15 in 2026"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1282",
+  "states_20c": {
+   "2019": 7,
+   "2020": 6,
+   "2021": 8,
+   "2022": 10,
+   "2023": 10,
+   "2024": 11,
+   "2025": 15,
+   "2026": 15
+  },
+  "list_2019": [
+   "AK",
+   "CA",
+   "CT",
+   "HI",
+   "MA",
+   "NH",
+   "RI"
+  ],
+  "list_2026": [
+   "AK",
+   "CA",
+   "CT",
+   "DC",
+   "HI",
+   "MA",
+   "MD",
+   "ME",
+   "MI",
+   "NH",
+   "NJ",
+   "NY",
+   "PA",
+   "RI",
+   "VT"
+  ],
+  "us_cents": {
+   "2019": 13.16,
+   "2020": 13.49,
+   "2021": 14.14,
+   "2022": 16.19,
+   "2023": 16.27,
+   "2024": 16.82,
+   "2025": 18.05,
+   "2026": 18.169999999999998
+  }
+ },
+ "frames": 300
+}

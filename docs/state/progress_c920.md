@@ -308,6 +308,9 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Kept for the trade: Y63 (q1262), Puerto Rico added 45,572 home solar installations in 2025, second to California and for the first time more than Florida (29,637); 413 MW added against Florida's 318. Faults checked: capacity agrees; one reporter every year; the national battery figure was read as Puerto Rico's (its utility reports none), so it is left out.
 - `build_specs_bn.py`: prsolar_added_bars and prsolar_vs_florida_run, 28 checks, 0 differ. `round_y64.md`, candidates.md Part BN and Round Y64.
 - Lessons for Y65: the outsider stops for her own bill or state, not another's; a count with its capacity; an average names its weighting; keep a national figure apart from a place's.
+- Part BO (q1281 to q1300): questions committed before any table; route 2 first, then route 1, 451 figures, 0 differ; q1284 and q1297 refused by name, q1295 answered in part (to July). q1281 fixed in both routes before any post (New Mexico's 2026 lacks March; states with all nine months only). q1282 and q1283 gained their runs (510 figures, 0 differ).
+- Round Y65: nine from Part BO, five about the home and its state; hybrid cars (q1289), Mexico's crude (q1291) and Ontario's wind (q1300) not sent. Valid (Thanksgiving 3 of 3, negative 0). T1 (q1282, the states where homes paid 20 cents or more) survives R0, 9 of 9 stops, 7 pass-ons: kept as Y64, with its faults: near q266 (round Y14, dead), Ohio named (the outsider's state), dollars as paid, the count already 15 in September 2025. T3 (q1283, heating oil) meets the trade rule: kept as Y65, the heating oil week the table's newest (19 October), diesel's 14 December beside it ($5.02, the most for that week of 15 years).
+- `build_specs_bo.py`: res20c_count_run, res20c_price_map, res20c_rise_map, heatoil_october_run, diesel_december_bars; 67 checks, 0 differ. `round_y65.md`, candidates.md Part BO and Round Y65.
 
 ## Next
 
@@ -316,5 +319,5 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Specs of Y52 to Y54 (`build_specs_bh.py`) wait for the render gate with the rest.
 - Specs of Y55 and Y56 (`build_specs_bi.py`) wait for the render gate with the rest.
 - Specs of Y57 to Y59 (`build_specs_bj.py`) wait for the render gate with the rest.
-- Specs of Y60 and Y61 (`build_specs_bl.py`), Y62 (`build_specs_bm.py`) and Y63 (`build_specs_bn.py`) wait for the render gate with the rest.
-- Part BO (q1281 to q1300), questions before any table, then both routes and round Y65 (round Y64's lessons applied: national figures about the reader's own bill, drive or home, or her own state's).
+- Specs of Y60 and Y61 (`build_specs_bl.py`), Y62 (`build_specs_bm.py`), Y63 (`build_specs_bn.py`), Y64 and Y65 (`build_specs_bo.py`) wait for the render gate with the rest.
+- Part BP (q1301 to q1320), questions before any table, then both routes and round Y66 (round Y65's lessons applied: no post names one state; the newest week of a nearby series beside an old one; a count or a year on year before a seven-year rise in dollars as paid; every earlier question on a table read before writing).
