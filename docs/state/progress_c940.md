@@ -18,14 +18,15 @@ build is `runs/c940/table11/` (not in git; `runs/c940/build11.out`; build with `
 
 ## State, newest first
 
-- 09:39 UTC (sessions 26008 to 26010): Part A's reader is done. Seven rounds of mends, 87 tests pass (chain 925's and
-  `tests/test_session2600[2789]_c940_mends.py`, `tests/test_session26010_c940_mends.py`). Five eye reads of 60 kept rows
-  and 60 dropped sentences, each a fresh draw (`runs/c940/eye*/`, verdicts in `runs/c940/verdicts.py`): kept rows right
-  39, 36, 36, 27, 46 of 60; dropped right 54, 59, 56, 60, 59 of 60. The last read (table9, after six rounds): 51 of 60
-  kept rows are load, 46 of 60 have every field right; slides are the weak part. Table10 (after the seventh): 1,036
-  rows of 33 parents, 17 "none named" (OG&E joins: its only figure was a rule's one megawatt), 798 generic rows found
-  again. Next: Part B, the holes.
-- 10:20 UTC (sessions 26013 to 26017): Part B's fetch done (1,335 requests in 648 s, none refused; the manifest
+- 10:14 UTC (sessions 26018 to 26020): event ids made unique where a PG&E deck repeats a figure in its two
+  columns (the validator had blocked 8 rows); table11 validates PASS (0 errors, 0 warnings). Part C's write script
+  for this machine (`runs/c940/write_internal.sh`, build, found again, validate, then the one copy). Part G's five
+  rows in `docs/state/after_freeze.md` (AF-C940-1 to 5). The method note draft extended. Eye read 6
+  (`runs/c940/eye6/`): kept rows right 50 of 60 (56 are load), dropped sentences right 56 of 59 (one fetched after
+  the build, not judged); mend 13 from it (8 tests, 102 pass). The second count script
+  (`runs/c940/review_counts.py`). Part D's fetch near its end. Next: table12 from the whole extract, Part D's
+  sheets, the write under the lock, Part F, the review page, the landing row.
+- 10:02 UTC (sessions 26013 to 26017; written as 10:20, read from the commit): Part B's fetch done (1,335 requests in 648 s, none refused; the manifest
   holds 4,113 documents). Table11: 1,043 rows, 33 parents with rows, 18 "none named" (Central Hudson now read through
   Fortis), 1 not read (El Paso Electric: no SEC filing from 2024); 804 generic rows found again, none failed. The 589
   added filings gave 8 rows (most Item 8.01 8-Ks are debt). Mends 9 to 12, each with a test (94 pass). Part B's note
@@ -46,6 +47,13 @@ build is `runs/c940/table11/` (not in git; `runs/c940/build11.out`; build with `
   `runs/c940/partd/worklist_d.csv`, 1,066 filings of 51 parents for 2022 and 2023. A mend found while ranking Part E's
   states: West Virginia's "50 GW by 2050 initiative" is not load (it had ranked the state third). 90 tests pass.
   Next: when the fetch ends, rebuild, verify, diff; then Part D's fetch, Part C's write, Part E.
+- 09:39 UTC (sessions 26008 to 26010): Part A's reader is done. Seven rounds of mends, 87 tests pass (chain 925's and
+  `tests/test_session2600[2789]_c940_mends.py`, `tests/test_session26010_c940_mends.py`). Five eye reads of 60 kept rows
+  and 60 dropped sentences, each a fresh draw (`runs/c940/eye*/`, verdicts in `runs/c940/verdicts.py`): kept rows right
+  39, 36, 36, 27, 46 of 60; dropped right 54, 59, 56, 60, 59 of 60. The last read (table9, after six rounds): 51 of 60
+  kept rows are load, 46 of 60 have every field right; slides are the weak part. Table10 (after the seventh): 1,036
+  rows of 33 parents, 17 "none named" (OG&E joins: its only figure was a rule's one megawatt), 798 generic rows found
+  again. Next: Part B, the holes.
 - 09:24 UTC (sessions 26001 to 26007): Part A under way. The table builds from `runs/c925/extract` (1,072 rows of 34
   parents, 16 "none named", 2 not read; every one of the generic reader's 835 rows found again in its own sentence by
   `verify_rows.py`). Eye read 1 (60 kept rows, 60 dropped sentences, `runs/c940/eye/`): 39 and 54 right. Four rounds
