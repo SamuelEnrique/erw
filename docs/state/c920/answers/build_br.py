@@ -269,7 +269,7 @@ def main():
 
     # ---------------- q1343 to q1346
     T = "eia_retail_sales_monthly"
-    d = read(T, usecols=SER); d = d[d.ts_utc.str[:4].isin(["2019", "2026"])].copy(); d["v"] = num(d.value); d = d[d.v.notna()]
+    d = read(T, usecols=SER); d = d[d.ts_utc.str[:4] >= "2019"].copy(); d["v"] = num(d.value); d = d[d.v.notna()]
     a = d.entity.str.split(":"); d["kind"] = a.str[1]; d["st"] = a.str[2]; d["sec"] = a.str[3]; d["ym"] = d.ts_utc.str[:7]; d["y"] = d.ts_utc.str[:4]
     SL = d
     j9 = d[d.ym.str[5:7] <= "09"].groupby(["kind", "st", "sec", "y"]).v.agg(["sum", "size"])
@@ -288,6 +288,8 @@ def main():
     for s in hit:
         set_("q1343", f, f"{s}_pct", per[s])
     set_("q1343", f, "us_pct", pc(s9("retail_sales", "US", "ALL", "2026"), s9("retail_sales", "US", "ALL", "2019"))); set_("q1343", f, "top", first_max(per)); set_("q1343", f, "top_pct", per[first_max(per)])
+    for y in range(2019, 2027):
+        set_("q1343", f, f"us_twh_{y}", s9("retail_sales", "US", "ALL", str(y)) / 1e6)
     t3 = order({s: per[s] for s in hit})[:4]
     A["q1343"]["sentence"] = (f"Utilities sold a tenth or more electricity from January to September 2026 than in the same months of 2019 in {f['count']} of the 50 states and DC "
                               f"({nm(f['list'])}), most in {', '.join(f'{NAMES[s]} (+{per[s]:.0f}%)' for s in t3)}; they sold less in {f['count_fell']} ({nm(f['list_fell'])}). "
@@ -301,8 +303,10 @@ def main():
         st = [s for s in ST51 if s9("retail_sales", s, "COM", y) and s9("retail_sales", s, "RES", y)]
         hit = sorted(s for s in st if s9("retail_sales", s, "COM", y) > s9("retail_sales", s, "RES", y))
         set_("q1344", f, f"missing_{y}", " ".join(s for s in ST51 if s not in st)); set_("q1344", f, f"held_{y}", len(st)); set_("q1344", f, f"count_{y}", len(hit)); set_("q1344", f, f"list_{y}", " ".join(hit))
-        set_("q1344", f, f"us_com_twh_{y}", s9("retail_sales", "US", "COM", y) / 1e6); set_("q1344", f, f"us_res_twh_{y}", s9("retail_sales", "US", "RES", y) / 1e6)
         rows += [row(T, f"eia:retail_sales:{s}:COM", "com_over_res", f"{y}-01-01T00:00:00Z", s9("retail_sales", s, "COM", y) / s9("retail_sales", s, "RES", y), f"{NAMES[s]}: business over home sales, January to September", f"{s} {y}") for s in st]
+    for y in [str(x) for x in range(2019, 2027)]:
+        set_("q1344", f, f"us_com_twh_{y}", s9("retail_sales", "US", "COM", y) / 1e6); set_("q1344", f, f"us_res_twh_{y}", s9("retail_sales", "US", "RES", y) / 1e6)
+        rows += [row(T, f"eia:retail_sales:US:{k}", "retail_sales_jan_sep", f"{y}-01-01T00:00:00Z", s9("retail_sales", "US", k, y) / 1e6, f"the US: {w_} electricity bought, January to September (TWh)", f"US {k} {y}") for k, w_ in (("COM", "businesses'"), ("RES", "homes'"))]
     CSVROWS["q1344"] = rows
     A["q1344"]["sentence"] = (f"Businesses bought more electricity than homes from January to September 2026 in {f['count_2026']} of the {f['held_2026']} states held "
                               f"(Colorado and New Mexico lack months), against {f['count_2019']} of 51 in 2019; the list changed: "

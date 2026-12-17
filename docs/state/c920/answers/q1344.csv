@@ -1,5 +1,5 @@
 # Chain 920, q1344: In how many states did businesses (shops, offices, data centres and the like) buy more electricity than homes from January to September 2026, against the same months of 2019?
-# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:05:36Z
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:07:16Z
 # Careful: EIA's retail sales by state, January to September: commercial (shops, offices, schools, hospitals, data centres and other businesses that are not factories) against residential. States with all nine months of both sectors; Colorado and New Mexico lack residential months of 2026 in the table.
 # eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
@@ -105,3 +105,19 @@ eia_retail_sales_monthly,eia:retail_sales:WA:COM,com_over_res,2026-01-01T00:00:0
 eia_retail_sales_monthly,eia:retail_sales:WI:COM,com_over_res,2026-01-01T00:00:00Z,1.0436848599734303,"Wisconsin: business over home sales, January to September",WI 2026
 eia_retail_sales_monthly,eia:retail_sales:WV:COM,com_over_res,2026-01-01T00:00:00Z,0.7530112668586807,"West Virginia: business over home sales, January to September",WV 2026
 eia_retail_sales_monthly,eia:retail_sales:WY:COM,com_over_res,2026-01-01T00:00:00Z,2.0638034075001306,"Wyoming: business over home sales, January to September",WY 2026
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2019-01-01T00:00:00Z,1034.73016312,"the US: businesses' electricity bought, January to September (TWh)",US COM 2019
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2019-01-01T00:00:00Z,1108.7607020799999,"the US: homes' electricity bought, January to September (TWh)",US RES 2019
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2020-01-01T00:00:00Z,975.6185706800001,"the US: businesses' electricity bought, January to September (TWh)",US COM 2020
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2020-01-01T00:00:00Z,1129.66941481,"the US: homes' electricity bought, January to September (TWh)",US RES 2020
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2021-01-01T00:00:00Z,1006.17137697,"the US: businesses' electricity bought, January to September (TWh)",US COM 2021
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2021-01-01T00:00:00Z,1148.20819618,"the US: homes' electricity bought, January to September (TWh)",US RES 2021
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2022-01-01T00:00:00Z,1058.23404026,"the US: businesses' electricity bought, January to September (TWh)",US COM 2022
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2022-01-01T00:00:00Z,1174.8871909700001,"the US: homes' electricity bought, January to September (TWh)",US RES 2022
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2023-01-01T00:00:00Z,1068.6325926900001,"the US: businesses' electricity bought, January to September (TWh)",US COM 2023
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2023-01-01T00:00:00Z,1125.88786192,"the US: homes' electricity bought, January to September (TWh)",US RES 2023
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2024-01-01T00:00:00Z,1100.79977571,"the US: businesses' electricity bought, January to September (TWh)",US COM 2024
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2024-01-01T00:00:00Z,1152.50469012,"the US: homes' electricity bought, January to September (TWh)",US RES 2024
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2025-01-01T00:00:00Z,1138.23851193,"the US: businesses' electricity bought, January to September (TWh)",US COM 2025
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2025-01-01T00:00:00Z,1179.67480715,"the US: homes' electricity bought, January to September (TWh)",US RES 2025
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2026-01-01T00:00:00Z,1184.24996617,"the US: businesses' electricity bought, January to September (TWh)",US COM 2026
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2026-01-01T00:00:00Z,1204.880777,"the US: homes' electricity bought, January to September (TWh)",US RES 2026

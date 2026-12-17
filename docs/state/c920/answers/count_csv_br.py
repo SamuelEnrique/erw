@@ -217,7 +217,7 @@ def sales():
     if not SALES:
         for r in rows("eia_retail_sales_monthly"):
             a = r["entity"].split(":")
-            if flt(r["value"]) is not None and r["ts_utc"][:4] in ("2019", "2026"):
+            if flt(r["value"]) is not None and r["ts_utc"][:4] >= "2019":
                 SALES[(a[1], a[2], a[3], r["ts_utc"][:7])] = float(r["value"])
     return SALES
 
@@ -240,6 +240,8 @@ def q1343():
         put("q1343", f"{s}_pct", per[s])
     put("q1343", "us_pct", pct(ytd9(m, "retail_sales", "US", "ALL", "2026"), ytd9(m, "retail_sales", "US", "ALL", "2019")))
     put("q1343", "top", top(per)); put("q1343", "top_pct", max(per.values()))
+    for y in range(2019, 2027):
+        put("q1343", f"us_twh_{y}", ytd9(m, "retail_sales", "US", "ALL", str(y)) / 1e6)
 
 
 def q1344():
@@ -248,6 +250,7 @@ def q1344():
         st = [s for s in STATES51 if ytd9(m, "retail_sales", s, "COM", y) and ytd9(m, "retail_sales", s, "RES", y)]
         hit = sorted(s for s in st if ytd9(m, "retail_sales", s, "COM", y) > ytd9(m, "retail_sales", s, "RES", y))
         put("q1344", f"missing_{y}", " ".join(s for s in STATES51 if s not in st)); put("q1344", f"held_{y}", len(st)); put("q1344", f"count_{y}", len(hit)); put("q1344", f"list_{y}", " ".join(hit))
+    for y in [str(x) for x in range(2019, 2027)]:
         put("q1344", f"us_com_twh_{y}", ytd9(m, "retail_sales", "US", "COM", y) / 1e6); put("q1344", f"us_res_twh_{y}", ytd9(m, "retail_sales", "US", "RES", y) / 1e6)
 
 

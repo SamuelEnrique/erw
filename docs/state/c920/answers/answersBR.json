@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T05:05:36Z",
+ "built": "2026-12-17T05:07:16Z",
  "tables": {
   "eia930_daily_demand": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
@@ -264,7 +264,15 @@
     "VA_pct": 27.916689504054794,
     "us_pct": 9.686374967802735,
     "top": "ND",
-    "top_pct": 42.925571073952916
+    "top_pct": 42.925571073952916,
+    "us_twh_2019": 2907.5545252600004,
+    "us_twh_2020": 2828.2184003499997,
+    "us_twh_2021": 2909.2258035299997,
+    "us_twh_2022": 3009.9395945700003,
+    "us_twh_2023": 2959.29763319,
+    "us_twh_2024": 3035.4961114499997,
+    "us_twh_2025": 3114.84400321,
+    "us_twh_2026": 3189.1911589700003
    },
    "spec": [],
    "tables": [
@@ -283,12 +291,24 @@
     "held_2019": 51,
     "count_2019": 20,
     "list_2019": "AK CA CO DC HI IL KS MA MD MI MN ND NJ NM NY RI UT VA WI WY",
-    "us_com_twh_2019": 1034.73016312,
-    "us_res_twh_2019": 1108.7607020799999,
     "missing_2026": "CO NM",
     "held_2026": 49,
     "count_2026": 20,
     "list_2026": "AK CA DC KS MA MI ND NE NJ NY OH OK OR RI SD TX UT VA WI WY",
+    "us_com_twh_2019": 1034.73016312,
+    "us_res_twh_2019": 1108.7607020799999,
+    "us_com_twh_2020": 975.6185706800001,
+    "us_res_twh_2020": 1129.66941481,
+    "us_com_twh_2021": 1006.17137697,
+    "us_res_twh_2021": 1148.20819618,
+    "us_com_twh_2022": 1058.23404026,
+    "us_res_twh_2022": 1174.8871909700001,
+    "us_com_twh_2023": 1068.6325926900001,
+    "us_res_twh_2023": 1125.88786192,
+    "us_com_twh_2024": 1100.79977571,
+    "us_res_twh_2024": 1152.50469012,
+    "us_com_twh_2025": 1138.23851193,
+    "us_res_twh_2025": 1179.67480715,
     "us_com_twh_2026": 1184.24996617,
     "us_res_twh_2026": 1204.880777
    },

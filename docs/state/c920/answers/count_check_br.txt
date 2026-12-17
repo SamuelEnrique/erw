@@ -159,6 +159,14 @@ q1343 list_fell: route 2 'CA DC HI IL MD ME MI NY PA WA'  route 1 'CA DC HI IL M
 q1343 top: route 2 'ND'  route 1 'ND'  equal
 q1343 top_pct: route 2 42.925571073952916  route 1 42.925571073952916  equal
 q1343 us_pct: route 2 9.686374967802735  route 1 9.686374967802735  equal
+q1343 us_twh_2019: route 2 2907.5545252600004  route 1 2907.5545252600004  equal
+q1343 us_twh_2020: route 2 2828.2184003499997  route 1 2828.2184003499997  equal
+q1343 us_twh_2021: route 2 2909.2258035299997  route 1 2909.2258035299997  equal
+q1343 us_twh_2022: route 2 3009.9395945700003  route 1 3009.9395945700003  equal
+q1343 us_twh_2023: route 2 2959.29763319  route 1 2959.29763319  equal
+q1343 us_twh_2024: route 2 3035.4961114499997  route 1 3035.4961114499997  equal
+q1343 us_twh_2025: route 2 3114.84400321  route 1 3114.84400321  equal
+q1343 us_twh_2026: route 2 3189.1911589700003  route 1 3189.1911589700003  equal
 q1344 count_2019: route 2 20  route 1 20  equal
 q1344 count_2026: route 2 20  route 1 20  equal
 q1344 held_2019: route 2 51  route 1 51  equal
@@ -168,8 +176,20 @@ q1344 list_2026: route 2 'AK CA DC KS MA MI ND NE NJ NY OH OK OR RI SD TX UT VA 
 q1344 missing_2019: route 2 ''  route 1 ''  equal
 q1344 missing_2026: route 2 'CO NM'  route 1 'CO NM'  equal
 q1344 us_com_twh_2019: route 2 1034.73016312  route 1 1034.73016312  equal
+q1344 us_com_twh_2020: route 2 975.6185706800001  route 1 975.6185706800001  equal
+q1344 us_com_twh_2021: route 2 1006.17137697  route 1 1006.17137697  equal
+q1344 us_com_twh_2022: route 2 1058.23404026  route 1 1058.23404026  equal
+q1344 us_com_twh_2023: route 2 1068.63259269  route 1 1068.6325926900001  equal
+q1344 us_com_twh_2024: route 2 1100.79977571  route 1 1100.79977571  equal
+q1344 us_com_twh_2025: route 2 1138.23851193  route 1 1138.23851193  equal
 q1344 us_com_twh_2026: route 2 1184.24996617  route 1 1184.24996617  equal
 q1344 us_res_twh_2019: route 2 1108.7607020799999  route 1 1108.7607020799999  equal
+q1344 us_res_twh_2020: route 2 1129.66941481  route 1 1129.66941481  equal
+q1344 us_res_twh_2021: route 2 1148.20819618  route 1 1148.20819618  equal
+q1344 us_res_twh_2022: route 2 1174.8871909700001  route 1 1174.8871909700001  equal
+q1344 us_res_twh_2023: route 2 1125.88786192  route 1 1125.88786192  equal
+q1344 us_res_twh_2024: route 2 1152.50469012  route 1 1152.50469012  equal
+q1344 us_res_twh_2025: route 2 1179.67480715  route 1 1179.67480715  equal
 q1344 us_res_twh_2026: route 2 1204.880777  route 1 1204.880777  equal
 q1345 count_2019: route 2 9  route 1 9  equal
 q1345 count_2026: route 2 18  route 1 18  equal
@@ -494,4 +514,4 @@ q1360 held: route 2 48  route 1 48  equal
 q1360 list_both: route 2 'CT DE FL MA MD ME NH NJ NY PA RI VT'  route 1 'CT DE FL MA MD ME NH NJ NY PA RI VT'  equal
 q1360 list_vs_2024: route 2 'CT DE FL IA IL IN KY MA MD ME MI MN NC ND NH NJ NY OH PA RI SC VA VT WI WV'  route 1 'CT DE FL IA IL IN KY MA MD ME MI MN NC ND NH NJ NY OH PA RI SC VA VT WI WV'  equal
 q1360 list_vs_2025: route 2 'CT DE FL MA MD ME NH NJ NY PA RI VT'  route 1 'CT DE FL MA MD ME NH NJ NY PA RI VT'  equal
-496 figures recounted, 0 differ
+516 figures recounted, 0 differ

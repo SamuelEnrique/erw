@@ -1,5 +1,5 @@
 # Chain 920, q1356: In how many countries did nuclear plants make a fifth or more of the electricity in 2024, against 2004?
-# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:05:36Z
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:07:16Z
 # Careful: EIA's International Energy Statistics: electricity generated from nuclear plants over all electricity generated, by country (EIA's present-day countries; former countries apart). EIA's newest year is 2024.
 # eia_world_electricity_annual: Retrieved: 20261023T075752Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
 # eia_world_electricity_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world
