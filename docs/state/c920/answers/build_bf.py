@@ -292,6 +292,17 @@ def main():
     us = float(d.e.sum()); co = float(d[d.x_plant_code.isin(solar)].e.sum())
     set_("q1108", f, "batteries", int(len(d))); set_("q1108", f, "us_mwh", us); set_("q1108", f, "us_mw", float(d.c.sum()))
     set_("q1108", f, "at_solar_plants_mwh", co); set_("q1108", f, "at_solar_plants_pct", 100 * co / us)
+    T3 = "eia860m_operating_generators"
+    G = S(read(T3, usecols=["state", "technology", "nameplate_mw", "energy_capacity_mwh"]), ["state", "technology"])
+    G = G[G.technology == "Batteries"].copy(); G["c"] = G.nameplate_mw.fillna(0).astype(float); G["e"] = num(G.energy_capacity_mwh).fillna(0)
+    g2 = G.groupby("state")[["c", "e"]].sum()
+    for s_ in ("CA", "TX", "AZ"):
+        set_("q1108", f, f"m860_{s_}_mw", float(g2.loc[s_, "c"])); set_("q1108", f, f"m860_{s_}_mwh", float(g2.loc[s_, "e"])); set_("q1108", f, f"m860_{s_}_hours", float(g2.loc[s_, "e"] / g2.loc[s_, "c"]))
+        rows.append(row(T3, "eia860m:batteries:" + s_, "nameplate_mw", "2026-10-01T00:00:00Z", g2.loc[s_, "c"], "battery MW running, October 2026", s_))
+        rows.append(row(T3, "eia860m:batteries:" + s_, "energy_capacity_mwh", "2026-10-01T00:00:00Z", g2.loc[s_, "e"], "battery MWh running, October 2026", s_))
+    set_("q1108", f, "m860_us_mw", float(G.c.sum())); set_("q1108", f, "m860_us_mwh", float(G.e.sum()))
+    A["q1108"]["tables"].append(T3)
+    A["q1108"]["careful"] += " Beside it, EIA-860M's batteries running in October 2026 (technology Batteries), nameplate MW and energy MWh, for California, Texas and Arizona."
     st = d.groupby("x_state")[["e", "c"]].sum(); o = sorted(st.index, key=lambda k: (-st.loc[k, "e"], k))
     for i, k in enumerate(o[:3]):
         set_("q1108", f, f"top{i + 1}_state", k); set_("q1108", f, f"top{i + 1}_mwh", float(st.loc[k, "e"])); set_("q1108", f, f"top{i + 1}_mw", float(st.loc[k, "c"]))
@@ -391,7 +402,7 @@ def main():
     set_("q1112", f, "us_gas_mw", float(d.c.sum())); set_("q1112", f, "us_old_gas_mw", float(old.c.sum())); set_("q1112", f, "us_old_pct", 100 * f["us_old_gas_mw"] / f["us_gas_mw"])
     st = old.groupby("s").c.sum(); al = d.groupby("s").c.sum(); o = sorted(st.index, key=lambda k: (-st[k], k))
     for i, k in enumerate(o[:3]):
-        set_("q1112", f, f"top{i + 1}_state", k); set_("q1112", f, f"top{i + 1}_old_mw", float(st[k])); set_("q1112", f, f"top{i + 1}_old_pct_of_state", 100 * float(st[k]) / float(al[k]))
+        set_("q1112", f, f"top{i + 1}_state", k); set_("q1112", f, f"top{i + 1}_old_mw", float(st[k])); set_("q1112", f, f"top{i + 1}_old_pct_of_state", 100 * float(st[k]) / float(al[k])); set_("q1112", f, f"top{i + 1}_all_mw", float(al[k]))
         rows.append(row(T, "epa_needs:" + k, "capacity_mw, gas, on line 1975 or before", "2025-12-15T00:00:00Z", st[k], "MW by state", k))
         rows.append(row(T, "epa_needs:" + k, "capacity_mw, gas, all", "2025-12-15T00:00:00Z", al[k], "MW by state, all gas", k))
     A["q1112"]["sentence"] = (f"In EPA's list of units for 2025, Texas has the most gas capacity on line since 1975 or before, {f['top1_old_mw'] / 1e3:.1f} GW, {f['top1_old_pct_of_state']:.0f}% of its gas; "
@@ -416,6 +427,17 @@ def main():
     for k in o:
         rows.append(row(T, "ornl_hydro_pipeline:" + k, "capacity_mw, pumped storage", "2026-04-20T00:00:00Z", st.loc[k, "sum"], "MW by state", k))
     set_("q1113", f, "top1_share_pct", 100 * f["top1_mw"] / f["psh_mw"])
+    d2 = S(read(T, usecols=["capacity_mw", "project_type", "permit_status"]), ["project_type", "permit_status"])
+    d2 = d2[d2.project_type == "PSH"].copy(); d2["k"] = d2.permit_status.str.lower().str.replace(" ", "_", regex=False)
+    for k, z in d2.groupby("k"):
+        set_("q1113", f, f"permit_{k}_mw", float(z.capacity_mw.sum())); set_("q1113", f, f"permit_{k}_projects", int(len(z)))
+        rows.append(row(T, "ornl_hydro_pipeline:PSH", "capacity_mw, " + k, "2026-04-20T00:00:00Z", z.capacity_mw.sum(), "MW by permit status", k))
+    T3 = "eia860m_operating_generators"
+    G = S(read(T3, usecols=["technology", "nameplate_mw"]), ["technology"]); G = G[G.technology == "Hydroelectric Pumped Storage"]
+    set_("q1113", f, "running_psh_mw", float(G.nameplate_mw.sum())); set_("q1113", f, "running_psh_generators", int(len(G)))
+    rows.append(row(T3, "eia860m:pumped_storage:US", "nameplate_mw", "2026-10-01T00:00:00Z", G.nameplate_mw.sum(), "pumped storage running, October 2026 (MW)", "US"))
+    A["q1113"]["tables"].append(T3)
+    A["q1113"]["careful"] += " Beside it, EIA-860M's pumped storage running in October 2026, nameplate MW."
     A["q1113"]["sentence"] = (f"California has the most pumped storage hydropower in development in Oak Ridge's list of 2026, {f['top1_mw'] / 1e3:.1f} GW in {f['top1_projects']} projects, "
                               f"{f['top1_share_pct']:.0f}% of America's {f['psh_mw'] / 1e3:.1f} GW; of all of it, only {f['psh_mw_under_construction']:.2f} MW is under construction.")
     assert f["top1_state"] == "CA"
@@ -452,6 +474,9 @@ def main():
         z = d[d.y == k].capacity_mw.astype(float).tolist()
         set_("q1115", f, f"median_mw_{k}", float(statistics.median(z))); set_("q1115", f, f"projects_{k}", len(z)); set_("q1115", f, f"mean_mw_{k}", sum(z) / len(z))
         rows.append(row(T, "lbnl_solar:PV", "capacity_mw, median", f"{k}-01-01T00:00:00Z", f[f"median_mw_{k}"], "median MW AC of PV projects by year of commercial operation", k))
+    set_("q1115", f, "min_mw", float(d.capacity_mw.min()))
+    for k in ("2020", "2021", "2022", "2023"):
+        set_("q1115", f, f"median_mw_{k}", float(statistics.median(d[d.y == k].capacity_mw.astype(float).tolist())))
     A["q1115"]["sentence"] = (f"Answered for 2024, LBNL's last year: the typical large solar project that began running in 2024 was {f['median_mw_2024']:.0f} MW, "
                               f"four times the {f['median_mw_2015']:.1f} MW of 2015 ({f['projects_2024']} projects against {f['projects_2015']}).")
     assert 4 <= f["median_mw_2024"] / f["median_mw_2015"] < 4.1

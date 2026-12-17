@@ -1,5 +1,5 @@
 # Chain 920, q1101: What was the strongest geomagnetic storm from 1 January to 21 October 2026, and in how many years since 1932 was the year's strongest storm in the same days stronger?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:38:59Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:42:48Z
 # Careful: GFZ Potsdam's planetary Kp index, every three hours from 1932 (0 to 9, in thirds: 8.667 is 8+). For each year, the highest Kp from 1 January to 21 October (UTC).
 # gfz_kp_index_3h: Retrieved: 20261023T233741Z (UTC) by warehouse/connectors/gfz_kp_index.py; the file retrieved 2026-10-23T23:17:02Z
 # gfz_kp_index_3h: Source: gfz:kp_ap_since_1932 GFZ Potsdam, Kp_ap_since_1932.txt, https://kp.gfz-potsdam.de/fileadmin/files_for_gfz_cms/Kp_ap_since_1932.txt (listed on https://kp.gfz-potsdam.de/en/data)

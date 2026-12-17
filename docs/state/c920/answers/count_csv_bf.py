@@ -253,6 +253,13 @@ def q1108():
     us = sum(mwh.values())
     put("q1108", "batteries", n); put("q1108", "us_mwh", us); put("q1108", "us_mw", sum(mw.values()))
     put("q1108", "at_solar_plants_mwh", co); put("q1108", "at_solar_plants_pct", 100 * co / us)
+    mw2 = collections.Counter(); e2 = collections.Counter()
+    for r in rows("eia860m_operating_generators"):
+        if r["technology"] == "Batteries":
+            mw2[r["state"]] += float(r["nameplate_mw"] or 0); e2[r["state"]] += float(r["energy_capacity_mwh"] or 0)
+    for s in ("CA", "TX", "AZ"):
+        put("q1108", f"m860_{s}_mw", mw2[s]); put("q1108", f"m860_{s}_mwh", e2[s]); put("q1108", f"m860_{s}_hours", e2[s] / mw2[s])
+    put("q1108", "m860_us_mw", sum(mw2.values())); put("q1108", "m860_us_mwh", sum(e2.values()))
     top = sorted(mwh, key=lambda s: (-mwh[s], s))
     for i, s in enumerate(top[:3]):
         put("q1108", f"top{i + 1}_state", s); put("q1108", f"top{i + 1}_mwh", mwh[s]); put("q1108", f"top{i + 1}_mw", mw[s])
@@ -330,7 +337,7 @@ def q1112():
     put("q1112", "us_old_pct", 100 * sum(old.values()) / sum(allg.values()))
     top = sorted(old, key=lambda s: (-old[s], s))
     for i, s in enumerate(top[:3]):
-        put("q1112", f"top{i + 1}_state", s); put("q1112", f"top{i + 1}_old_mw", old[s]); put("q1112", f"top{i + 1}_old_pct_of_state", 100 * old[s] / allg[s])
+        put("q1112", f"top{i + 1}_state", s); put("q1112", f"top{i + 1}_old_mw", old[s]); put("q1112", f"top{i + 1}_old_pct_of_state", 100 * old[s] / allg[s]); put("q1112", f"top{i + 1}_all_mw", allg[s])
 
 
 # ---------------- BF3. What could be built, and who serves whom
@@ -346,6 +353,14 @@ def q1113():
     top = sorted(st, key=lambda s: (-st[s], s))
     for i, s in enumerate(top[:3]):
         put("q1113", f"top{i + 1}_state", s); put("q1113", f"top{i + 1}_mw", st[s]); put("q1113", f"top{i + 1}_projects", n[s])
+    pm = collections.Counter(); pn = collections.Counter()
+    for r in rows("ornl_hydropower_pipeline"):
+        if r["project_type"] == "PSH":
+            k = r["permit_status"].lower().replace(" ", "_"); pm[k] += float(r["capacity_mw"] or 0); pn[k] += 1
+    for k in sorted(pm):
+        put("q1113", f"permit_{k}_mw", pm[k]); put("q1113", f"permit_{k}_projects", pn[k])
+    ps = [float(r["nameplate_mw"] or 0) for r in rows("eia860m_operating_generators") if r["technology"] == "Hydroelectric Pumped Storage"]
+    put("q1113", "running_psh_mw", sum(ps)); put("q1113", "running_psh_generators", len(ps))
 
 
 def q1114():
@@ -364,6 +379,9 @@ def q1115():
         if r["technology"] == "PV" and r["capacity_mw"]:
             y[r["cod_year"]].append(float(r["capacity_mw"]))
     put("q1115", "last_year", max(y)); put("q1115", "projects_2025", len(y.get("2025", [])))
+    put("q1115", "min_mw", min(min(v) for v in y.values()))
+    for k in ("2020", "2021", "2022", "2023"):
+        put("q1115", f"median_mw_{k}", statistics.median(y[k]))
     for k in ("2014", "2015", "2024"):
         put("q1115", f"median_mw_{k}", statistics.median(y[k])); put("q1115", f"projects_{k}", len(y[k]))
         put("q1115", f"mean_mw_{k}", sum(y[k]) / len(y[k]))

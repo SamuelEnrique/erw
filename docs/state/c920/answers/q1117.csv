@@ -1,5 +1,5 @@
 # Chain 920, q1117: How much of America's coal power is fitted to scrub sulphur from its smoke, in EIA's list of October 2026, and in which state the most?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:38:59Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:42:48Z
 # Careful: Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. Coal generators operating in EIA-860M of October 2026 (nameplate MW), linked by plant and generator to the coal boilers operating in EIA-860 for 2025, and through each boiler's SO2 control ids to the operating SO2 controls. A scrubber is EIA's flue gas desulfurization: codes SP, SD, TR, VE, CD, JB, PA, MA; other SO2 controls (dry sorbent injection and the like) are counted apart. A generator with several boilers takes its best-fitted boiler.
 # eia860_emission_controls: Retrieved: 20261023T062130Z (UTC) by warehouse/connectors/eia860_environment.py (the zip retrieved 2026-10-23T03:33:49Z)
 # eia860_emission_controls: Source: eia:eia860:emission_controls U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, environmental schedules, https://www.eia.gov/electricity/data/eia860/

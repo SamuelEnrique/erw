@@ -1,5 +1,5 @@
 # Chain 920, q1102: Which of the climate reference stations held had its sunniest January to September in 2026, against the same months of each year it holds?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:38:59Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:42:48Z
 # Careful: NOAA's US Climate Reference Network, monthly mean daily solar radiation (MJ per square metre a day): for each station and year, the mean of January to September weighted by the days of each month, years holding all nine months; stations holding 2026 and at least five such years.
 # noaa_uscrn_solar_monthly: Retrieved: 20261023T225951Z (UTC) by warehouse/connectors/noaa_uscrn.py; the latest file retrieved 2026-10-23T21:31:03Z
 # noaa_uscrn_solar_monthly: Source: noaa:uscrn_monthly01 National Oceanic and Atmospheric Administration, National Centers for Environmental Information, U.S. Climate Reference Network, monthly01 product, https://www.ncei.noaa.gov/pub/data/uscrn/products/monthly01/

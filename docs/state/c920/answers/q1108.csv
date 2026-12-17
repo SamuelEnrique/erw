@@ -1,13 +1,22 @@
 # Chain 920, q1108: Which state's batteries hold the most energy, in EIA's list of October 2026, and how much of it sits beside solar?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:38:59Z
-# Careful: Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. Batteries on EIA-860's energy storage Operable sheet, nameplate energy (MWh) and power (MW). Beside solar means at a plant that also holds a generator on EIA-860's solar Operable sheet.
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:42:48Z
+# Careful: Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. Batteries on EIA-860's energy storage Operable sheet, nameplate energy (MWh) and power (MW). Beside solar means at a plant that also holds a generator on EIA-860's solar Operable sheet. Beside it, EIA-860M's batteries running in October 2026 (technology Batteries), nameplate MW and energy MWh, for California, Texas and Arizona.
 # eia860_storage_generators: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
 # eia860_storage_generators: Source: eia:eia860:energy_storage U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_4_Energy_Storage_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/
 # eia860_storage_generators: File holds 1782 rows, one snapshot; the previous file held 1782 rows. Per row, source, source_url and retrieved_at say where it came from.
 # eia860_solar_generators: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
 # eia860_solar_generators: Source: eia:eia860:solar U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_3_Solar_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/
 # eia860_solar_generators: File holds 8520 rows, one snapshot; the previous file held 8520 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
 table,entity,variable,ts_utc,value,role,label
+eia860m_operating_generators,eia860m:batteries:CA,nameplate_mw,2026-10-01T00:00:00Z,16507.6,"battery MW running, October 2026",CA
+eia860m_operating_generators,eia860m:batteries:CA,energy_capacity_mwh,2026-10-01T00:00:00Z,56502.9,"battery MWh running, October 2026",CA
+eia860m_operating_generators,eia860m:batteries:TX,nameplate_mw,2026-10-01T00:00:00Z,19804.9,"battery MW running, October 2026",TX
+eia860m_operating_generators,eia860m:batteries:TX,energy_capacity_mwh,2026-10-01T00:00:00Z,33220.6,"battery MWh running, October 2026",TX
+eia860m_operating_generators,eia860m:batteries:AZ,nameplate_mw,2026-10-01T00:00:00Z,6887.8,"battery MW running, October 2026",AZ
+eia860m_operating_generators,eia860m:batteries:AZ,energy_capacity_mwh,2026-10-01T00:00:00Z,25019.6,"battery MWh running, October 2026",AZ
 eia860_storage_generators,eia860_storage:CA,"nameplate energy, batteries",2025-12-31T00:00:00Z,50619.3,MWh by state,CA
 eia860_storage_generators,eia860_storage:TX,"nameplate energy, batteries",2025-12-31T00:00:00Z,21778.8,MWh by state,TX
 eia860_storage_generators,eia860_storage:AZ,"nameplate energy, batteries",2025-12-31T00:00:00Z,18901.6,MWh by state,AZ
