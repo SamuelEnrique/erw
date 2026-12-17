@@ -1,7 +1,7 @@
 """Chain 940 (session 26001): the eye-read samples of Part A. 60 kept rows of the generic reader and 60 dropped
 sentences (a sentence of the extract from which the reader took no row), drawn with a fixed seed; each printed with
 its sentence so it can be read by eye. No request, no model.
-    python -I runs/c940/sample_eye.py TABLE_DIR OUT_DIR [--seed N] [--exclude EARLIER_OUT_DIR] [--exclude-settled SETTLED_CSV]
+    python -I runs/c940/sample_eye.py TABLE_DIR OUT_DIR [--seed N] [--exclude EARLIER_OUT_DIR] [--exclude-settled SETTLED_CSV] [--reads-once SETTLED_CSV] [--n N]
 A second draw (session 26006, seed 9402) leaves out the rows and sentences of the first, whose read led the mends.
 """
 import csv, glob, hashlib, json, os, random, sys
@@ -29,8 +29,12 @@ if "--exclude" in a:
 if "--exclude-settled" in a:  # session 26023: leave out the rows docs/state/c940/settled_verdicts.csv already gives a verdict
     ex_ids |= {r["event_id"] for r in csv.DictReader(open(a[a.index("--exclude-settled") + 1], encoding="utf-8"))}
 gen = [r for r in gen if r["event_id"] not in ex_ids]
+if "--reads-once" in a:  # session 26023: only the rows one eye read alone has judged (settled_verdicts.csv), for a blind second read
+    once = {r["event_id"] for r in csv.DictReader(open(a[a.index("--reads-once") + 1], encoding="utf-8")) if len(r["eye_reads"].split()) == 1}
+    gen = [r for r in gen if r["event_id"] in once]
+NK = int(a[a.index("--n") + 1]) if "--n" in a else 60
 rnd = random.Random(seed)
-kept = rnd.sample(gen, min(60, len(gen)))  # session 26023: by the sixteenth draw only 9 were left unread
+kept = rnd.sample(gen, min(NK, len(gen)))  # session 26023: by the sixteenth draw only 9 were left unread
 pool = sorted(h for h in sent if h not in used and h not in ex_sha)
 dropped = rnd.sample(pool, min(60, len(pool)))  # session 26023: by the twelfth draw only 10 were left unread
 with open(os.path.join(out, "kept_60.csv"), "w", newline="", encoding="utf-8") as f:

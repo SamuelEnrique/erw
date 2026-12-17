@@ -36,6 +36,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 20:09 UTC
+
+- **C940-301, eye read 100: a blind second read of the 102 rows only one eye read had judged (table132; `runs/c940/eye100/`, drawn by `sample_eye.py --reads-once` against `runs/c940/settled_verdicts_at_eye100.csv`, judged before the earlier verdicts were looked at).**
+  - Kept rows: 94 of 102 right; 4 Known limits; 4 not sure (Q4 three, Q6 one). The second read agrees with the first on 98 of 102.
+  - The 4 that differ are each a listed Known limit the one earlier read had called right: WEC's Microsoft 500 MW (K50, eye read 94); DTE's 4 GW of "3-4 GW" (K54, eye read 98); WEC Energy Group's copy of the Port Washington site with no state (K65, eye read 68); CenterPoint's deck of 23 October 2025, "Interconnection requests of nearly 60GWs", which names no state (K90, eye read 66). Each is settled a Known limit (`settle_hand.py`).
+  - Right, read in full: DTE's "~3 GW data center opportunities provide upside to plan" and "6 GW pipeline provides additional capital opportunity" (5 December 2025); FirstEnergy's "additional interest of 6+ GWs not yet in pipeline", asked; Oncor's "8 GW of existing interconnected large load that is ramping up", in service; ComEd's "New TSAs of 6.5+ GW", IL. CMS's "New & Expanding Load YTD 2022 ~200 MW >80 agreements" stays not stated: the agreements are counted, not said to cover the 200 MW.
+  - Dropped sentences: 60 of 60 right. FirstEnergy's "YE25: +5.0 GW vs." is a change; AEP's "New load of 150 MW or more/100 MW for individual site" a tariff's threshold; PPL's joint venture's "land sites capable of supporting 8 GW to 14 GW of new generation capacity" generation.
+  - Settled on table132: 750 rows, every one now read at least twice; 591 right (78.8%), 112 Known limits, 47 not sure.
+
 ## 20:07 UTC
 
 - **C940-300, the table's edges (`runs/c940/outlier_scan.py`, `runs/c940/probe_ns/outlier_scan.out`; table132): no mend.**

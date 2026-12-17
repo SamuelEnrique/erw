@@ -282,7 +282,9 @@ mended (PG&E's 10 GW of interest before application).
 
 Every kept row those and the later draws took (17 December 2026, 43 draws to 20:06 UTC, the last of the 45 rows no draw had taken), given one verdict on the table
 of mends 85 to 132: 750 of the generic reader's 751 rows. A verdict counts only for a row whose fields have not changed
-since it was given. 595 are right, 108 are of the kinds the table's readers are told of, and 47 are not sure: one company's development
+since it was given; since a blind second read of the rows one draw alone had taken (which agreed on 98 of 102; the
+4 others were each a kind the readers are told of), every row has at least two. 591 are right, 112 are of the kinds
+the table's readers are told of, and 47 are not sure: one company's development
 agreements, read as under agreement; a retail supply agreement whose load is not said; and a federal hub agreement whose
 figure the sentence does not call load or generation. None is not right; the 751st row was, and is mended. 101 rows had been judged differently from
 one draw to another. Most of these were questions raised partway or a kind of fault judged one way and then the other.

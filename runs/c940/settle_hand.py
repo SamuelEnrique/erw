@@ -50,6 +50,8 @@ GROUPS = [
     ("right", "Wisconsin Electric's copy takes WI as the filer; eye read 93's 'no state' does not fit the row", "cc4557e862fe9c14"),
     ("right", "the merger slide's 132 GW and 21 GW read another body's, asked, since mend 116; the slide's template text runs through it, "
      "but eye reads 56, 57, 75 and 76 called that a Known limit, which the list does not hold (C940-299)", "84074f33c0dd38bf dd91eda334db438f"),
+    ("known limits", "the blind second read (eye read 100, C940-301) found a listed Known limit the one earlier read had called right: WEC's Microsoft 500 MW, "
+     "DTE's 3-4 GW, WEC Energy Group's Port Washington copy with no state, CenterPoint's deck naming no state", "8146ac1a28064dbd 3a059894b872af7c 82e1b66d4856273b c70ab2788f2a3d78"),
 ]
 HAND = {}
 for verdict, reason, ids in GROUPS:
