@@ -38,6 +38,12 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 16:50 UTC
 
+- **C940-202, the reverse of C940-201: rows asked, in study or not stated with an agreement word within 60 characters (`runs/c940/agreement_words.py`, table115): 36, none not right; no change.**
+  - 30 right. The agreement word is another figure's or is denied: Oncor's "requests without signed agreements"; AEP's "additional 190 GW of load requests" beside its "Letters of Agreement"; FirstEnergy's ~4 GW "in active contract negotiations" and "expect 1.5 GW to be contracted in the next two weeks"; DTE's ~3 GW "in late-stage negotiations" beside its executed 1.4 GW. Agreements that are not service agreements: DTE's "non-binding agreements" (~1,400 and ~2,100 MW); NorthWestern's "Agreement Status: Letter of Intent" (7 rows); Evergy's "letter of intent signed with Digital Realty"; Black Hills's "progressing toward completion of multiple definitive agreements". Or totals of two stages: FirstEnergy's "Projected data center growth through 2033 of +4,000MW, with +1,100MW under agreement" (not stated) and "Over 7GWs ... including projects under agreement" (asked, C940-189).
+  - 6 Known limits already listed: CenterPoint's 8 GW (2), CMS's chart columns ("(In Plan) 900 MW", "~660 MW", "~200 MW >80 agreements"), FirstEnergy's 14,365 MW (C940-72).
+
+## 16:50 UTC
+
 - **C940-201, rows under agreement or in service with a hedge or negation within 80 characters (`runs/c940/hedge_agreement.py`, table115): 20, all right; no change.**
   - The hedge is another figure's: AES's "Signed agreements to support 1.2 GW ... in advanced negotiations for up to" another figure; FirstEnergy's ~8 GW contracted beside "active negotiations concerning approximately 4 GWs"; DTE's executed ~1.4 GW beside "Potential upside to plan with over 6 GW".
   - An approval still to come on a signed agreement: Ameren Missouri's construction agreements "have been signed, subject to MoPSC approval" (2.3 and 3 GW); Southern's "Additional contracts ... have been agreed with customers and are subject to review" (5 and 4 GW).
