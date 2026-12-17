@@ -36,6 +36,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:12 UTC
+
+- **C940-251, figures left out only as "not load" by a word in another bullet whose own bullet speaks of load (`runs/c940/notload_other_bullet.py`, table123), after eye read 75's D28: 1 figure in 5 decks; no load lost; no change.** It is SCE's "~535 MW of utility-owned storage" (2022 decks), storage in its own words; the probe met it in a footnote bullet beside "incremental load". CenterPoint's ~14 GWs of D28 is not among them: it is also a repeat, and its row stands.
+
 ## 18:11 UTC
 
 - **C940-250, eye read 75 (table123, seed 94075, `runs/c940/eye75/`): no mend.**
