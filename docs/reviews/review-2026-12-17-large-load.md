@@ -34,6 +34,19 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:41 UTC
+
+- **C940-135, the large "no load word" figures of sentences that gave no row** (table86 as built; `runs/c940/noloadword_large.out`):
+  - Every figure of 100 MW or more left out as "no load word beside the figure" whose sentence gave no row: 145, 74 distinct. All read; all 74 rightly left out.
+  - Generation, storage and resources: AES's installed capacity, NorthWestern's Colstrip shares, PNM's ESAs and PPAs, PSEG's Salem uprate, SPS's resource need.
+  - Tariff thresholds in AEP's table.
+  - Changes ("YE25: +5.0 GW vs.", SCE's "+4.2 GW").
+  - Joint-deck fleet sizes (48.5 GW at Dominion Energy, 21 GW at FPL).
+  - AES's "(ESA/CSA) MW | 15% | 1810.0MW | 1945.0MW | 107%" (10-K/A of 30 April 2026): a line of AES's incentive scorecard, beside its solar-robot contracts. It is the generation business's contracts, not load.
+  - CenterPoint's "~61GW", "~68GW" and "~74GW" (2025 decks): their label is not in the extracted text, and they do not match the queue figures CenterPoint gives in words (57 and nearly 60 GW later in 2025). With no words to say what they are, they stay out.
+  - Repeats of rows from other sentences of the same document: AEP's 10.4 GW, CenterPoint's 17 and 14 GW, DTE's 1.4 and ~3 GW, PPL's 13 GW, PSEG's 9,400 megawatts, Oncor's "at least 38 GW", PG&E's "Derisked 3.6 GW" (also rows of 12 February 2026).
+  - No mend. Table86 still waits for the lock.
+
 ## 14:40 UTC
 
 - **C940-134, in-service rows and the small left-out reasons read** (table86 as built; `runs/c940/small_reasons.out`):

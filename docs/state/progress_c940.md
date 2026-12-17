@@ -18,6 +18,7 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 14:41 UTC (session 26023): large no-load-word figures of rowless sentences read (74, all right); review C940-135. Table86 still waits for the lock.
 - 14:40 UTC (session 26023): in-service rows and the small left-out reasons read (all right); review C940-134. Table86 still waits for the lock.
 - 14:39 UTC (session 26023): mend 86 (an ISO named takes EIA-861's code: SPP to SWPP, 3 rows); table86 (mends 85 and 86) built and verified, NOT written: the daily run holds the lock. If this window stops here: when the lock is free, write table86 (`lock.py run --task "c940 large-load table (internal), mends 85 and 86" --minutes 30 -- bash runs/c940/write_internal.sh runs/c940/table86`), rebuild the sheets, add a landing row.
 - 14:36 UTC (session 26023): parent rows naming an operating company read (20, all right); review C940-132. Table85 still waits for the lock.
