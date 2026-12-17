@@ -1,5 +1,5 @@
 # Chain 920, q1260: How much lignite did Germany mine from January to September 2026, against the same months of 2016?
-# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
 # Careful: Eurostat's monthly solid fuels (nrg_cb_sffm), Germany, brown coal (C0200), production, tonnes. 2026 is held to July, so January to July of each year stands in; May and June 2026 carry the same figure in Eurostat's file, kept as given.
 # eurostat_solid_fuels_monthly: Retrieved: 20261024T092356Z (UTC) by warehouse/connectors/eurostat_solid_fuels_monthly.py; the data retrieved 2026-10-24T08:58:15Z; Eurostat's last update 23/10/26 23:00:00
 # eurostat_solid_fuels_monthly: Source: eurostat:nrg_cb_sffm Eurostat, Supply and transformation of solid fuels - monthly data (nrg_cb_sffm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_sffm/default/table

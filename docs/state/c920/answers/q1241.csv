@@ -1,5 +1,5 @@
 # Chain 920, q1241: Which state's power plants held the most fuel oil at the end of July 2026, against the end of July 2019?
-# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
 # Careful: EIA's fuel stocks at power plants, the electric power sector, petroleum liquids (fuel oil and other liquids), thousand barrels at the month's end; the states, Puerto Rico among them. Stocks at the end of July are what plants hold going into the second half of the year; the table does not say how long they would last.
 # eia_power_fuel_stocks_monthly: Retrieved: 20261023T100529Z (UTC) by warehouse/connectors/eia_power_fuel_stocks.py; 0 requests of 14
 # eia_power_fuel_stocks_monthly: Source: eia:electricity/electric-power-operational-data:stocks U.S. Energy Information Administration, Form EIA-923, electric power operational data (API v2), https://www.eia.gov/electricity/data/browser/

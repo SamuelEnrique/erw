@@ -236,6 +236,18 @@ def main():
     set_("q1246", f, "electric_total_2019", tot["2019"]); set_("q1246", f, "electric_total_2026", tot["2026"]); set_("q1246", f, "electric_total_change_pct", pc(tot["2026"], tot["2019"]))
     g = {k: v[(k, "value_put_in_place", "2026")] - v[(k, "value_put_in_place", "2019")] for k in parts}; gp = {k: pc(v[(k, "value_put_in_place", "2026")], v[(k, "value_put_in_place", "2019")]) for k in parts}
     set_("q1246", f, "most_grown_usd", first_max(g)); set_("q1246", f, "most_grown_pct", first_max(gp))
+    # round Y63 (kept as Y62): January to August of every year the data-centre line holds, power and data centres
+    e = read(T, usecols=SER); e = e[(e.variable == "value_put_in_place") & e.entity.isin(["census_c30:private:electric", "census_c30:public:power", "census_c30:private:data_center"])
+                                   & (e.ts_utc.str[5:7] <= "08") & (e.ts_utc.str[:4] >= "2014")].copy()
+    e["k"] = e.entity.str.split(":", n=1).str[1]; e["y"] = e.ts_utc.str[:4]
+    ja = e.groupby(["k", "y"]).value.sum(); jn = e.groupby(["k", "y"]).size()
+    assert (jn == 8).all()
+    for (k, y), x in ja.items():
+        rows.append(row(T, f"census_c30:{k}", "value_put_in_place_jan_aug", f"{y}-01-01T00:00:00Z", x, f"{k}: construction put in place, January to August (USD, as spent)", f"{k} {y}"))
+        set_("q1246", f, f"janaug_{k}_{y}", float(x))
+    for y in sorted(set(e.y)):
+        pw = ja[("private:electric", y)] + ja[("public:power", y)]
+        set_("q1246", f, f"janaug_power_{y}", float(pw)); set_("q1246", f, f"janaug_dc_per_power_dollar_{y}", float(ja[("private:data_center", y)] / pw))
     A["q1246"]["sentence"] = (f"America spent ${tot['2026'] / 1e9:.1f} billion building power plants and power lines in August 2026, {f['electric_total_change_pct']:.0f}% more than in "
                               f"August 2019 (${tot['2019'] / 1e9:.1f} billion), in dollars as spent. Private electric work grew the most in dollars, from "
                               f"${v[('private:electric', 'value_put_in_place', '2019')] / 1e9:.2f} billion to ${v[('private:electric', 'value_put_in_place', '2026')] / 1e9:.2f} billion "

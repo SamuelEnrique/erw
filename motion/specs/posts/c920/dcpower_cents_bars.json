@@ -1,0 +1,202 @@
+{
+ "id": "dcpower_cents_bars",
+ "kind": "bars",
+ "title": "Cents America spent building data centres for every dollar it spent building power plants and power lines, January to August of each year",
+ "titleLines": 3,
+ "source": "Value put in place, January to August of each year, not seasonally adjusted, dollars as spent; power is private electric and public power (state, local and federal). The newest month held is August 2026 (preliminary), read 24 October 2026. Source: U.S. Census Bureau, Construction Spending (C30), via ERW (census_c30_construction_monthly).",
+ "rows": [
+  {
+   "label": "2014",
+   "value": 2.0847,
+   "display": "2",
+   "tone": "mark",
+   "tick": true,
+   "name": "January to August 2014: 2.1 cents on data centres for every dollar on power"
+  },
+  {
+   "label": "2015",
+   "value": 3.2947,
+   "display": "3",
+   "tone": "mark",
+   "tick": false,
+   "name": "January to August 2015: 3.3 cents on data centres for every dollar on power"
+  },
+  {
+   "label": "2016",
+   "value": 5.1331,
+   "display": "5",
+   "tone": "mark",
+   "tick": true,
+   "name": "January to August 2016: 5.1 cents on data centres for every dollar on power"
+  },
+  {
+   "label": "2017",
+   "value": 6.1267,
+   "display": "6",
+   "tone": "mark",
+   "tick": false,
+   "name": "January to August 2017: 6.1 cents on data centres for every dollar on power"
+  },
+  {
+   "label": "2018",
+   "value": 8.8687,
+   "display": "9",
+   "tone": "mark",
+   "tick": true,
+   "name": "January to August 2018: 8.9 cents on data centres for every dollar on power"
+  },
+  {
+   "label": "2019",
+   "value": 10.5188,
+   "display": "11",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "January to August 2019: 10.5 cents on data centres for every dollar on power"
+  },
+  {
+   "label": "2020",
+   "value": 9.5284,
+   "display": "10",
+   "tone": "mark",
+   "tick": true,
+   "name": "January to August 2020: 9.5 cents on data centres for every dollar on power"
+  },
+  {
+   "label": "2021",
+   "value": 9.8763,
+   "display": "10",
+   "tone": "mark",
+   "tick": false,
+   "name": "January to August 2021: 9.9 cents on data centres for every dollar on power"
+  },
+  {
+   "label": "2022",
+   "value": 11.9473,
+   "display": "12",
+   "tone": "mark",
+   "tick": true,
+   "name": "January to August 2022: 11.9 cents on data centres for every dollar on power"
+  },
+  {
+   "label": "2023",
+   "value": 15.1515,
+   "display": "15",
+   "tone": "mark",
+   "tick": false,
+   "name": "January to August 2023: 15.2 cents on data centres for every dollar on power"
+  },
+  {
+   "label": "2024",
+   "value": 22.4296,
+   "display": "22",
+   "tone": "mark",
+   "tick": true,
+   "name": "January to August 2024: 22.4 cents on data centres for every dollar on power"
+  },
+  {
+   "label": "2025",
+   "value": 32.5177,
+   "display": "33",
+   "tone": "mark",
+   "tick": false,
+   "name": "January to August 2025: 32.5 cents on data centres for every dollar on power"
+  },
+  {
+   "label": "2026",
+   "value": 43.9617,
+   "display": "44",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "January to August 2026: 44.0 cents on data centres for every dollar on power"
+  }
+ ],
+ "holdRow": 12,
+ "yMax": 50,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 30,
+   "label": "30"
+  },
+  {
+   "v": 40,
+   "label": "40"
+  },
+  {
+   "v": 50,
+   "label": "50 cents"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "cents on data centres for every power dollar,"
+ },
+ "notes": [
+  {
+   "i": 5,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "11"
+   ]
+  },
+  {
+   "i": 12,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "44"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1246",
+  "cents": {
+   "2014": 2.084676552761659,
+   "2015": 3.2947194222957727,
+   "2016": 5.133072701300654,
+   "2017": 6.12674149815698,
+   "2018": 8.868748033972947,
+   "2019": 10.51880503971309,
+   "2020": 9.528431863727455,
+   "2021": 9.876334327990895,
+   "2022": 11.947287845585807,
+   "2023": 15.151515151515152,
+   "2024": 22.429619591110736,
+   "2025": 32.51767486400033,
+   "2026": 43.96166258408181
+  }
+ }
+}

@@ -1,5 +1,5 @@
 # Chain 920, q1256: How much electricity did Switzerland's nuclear plants make from January to August 2026, against the same months of 2019?
-# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
 # Careful: SFOE's electricity balance of Switzerland, nuclear generation and national generation, MWh (GWh times 1,000), January to August; 2026's months are provisional. The table gives the fleet, not each plant, so it does not say which plant made less.
 # bfe_switzerland_electricity_monthly: Retrieved: 20261024T075439Z (UTC) by warehouse/connectors/bfe_switzerland_electricity.py; the file retrieved 2026-10-24T07:53:13Z; last modified 2026-10-07T07:18:58Z
 # bfe_switzerland_electricity_monthly: Source: bfe:ogd35 Swiss Federal Office of Energy, ENSTAT: Elektrizitaetsbilanz der Schweiz - Monatswerte-CSV, https://opendata.swiss/en/dataset/enstat-elektrizitatsbilanz-der-schweiz-monatswerte-csv

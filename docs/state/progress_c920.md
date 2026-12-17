@@ -292,6 +292,15 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Specs: `build_specs_bl.py` (oe417_cause_bars, oe417_month_run, vepco_rise_bars, vepco_sales_run), 56 checks, 0 differ; q1224's and q1228's answer files carry the rows the charts draw (route 2 unchanged, 0 differ).
 - The render gate said DATALOCK (exit 5) at 02:59; no render.
 
+### 17 December 2026, 03:08 to 03:24 UTC: Part BM and round Y63, one kept (Y62)
+
+- Part BM (q1241 to q1260): questions committed before any table was opened; route 2 (`count_csv_bm.py`) committed before route 1; 272 figures, 0 differ; reprints ok; held_public nothing new.
+- Refused by name: q1245 (New Zealand's table has no fuels), q1258 (Peru's table has departments, not sources). Answered in part: q1251, q1253, q1260.
+- Round Y63 (`round_y63.md`): valid (Thanksgiving 3 of 3, the negative control 0); nothing survives R0. T1 (q1246, power construction against data centres) meets the trade rule and is kept as Y62, as a ratio: 44 cents on data centres for every dollar on power plants and lines, January to August 2026, against 11 in 2019 (inflation and one month were the readers' faults).
+- Faults checked (`runs/c920/faults_y63.out`): Britain's LNG fell in 2024, not since 2019; Eurostat repeats May's lignite figure in June; Swiss nuclear's fall is the fleet's, Mühleberg is not in the table; UK solar's Q2 share 12.6% in 2025, 12.3% in 2026.
+- Specs: `build_specs_bm.py` (dcpower_cents_bars, dcpower_spend_run), 66 checks, 0 differ; q1246's answer file carries January to August of every year 2014 to 2026 (route 2 unchanged, 0 differ).
+- The render gate said DATALOCK (exit 5) at 03:21; no render.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
@@ -299,5 +308,5 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Specs of Y52 to Y54 (`build_specs_bh.py`) wait for the render gate with the rest.
 - Specs of Y55 and Y56 (`build_specs_bi.py`) wait for the render gate with the rest.
 - Specs of Y57 to Y59 (`build_specs_bj.py`) wait for the render gate with the rest.
-- Specs of Y60 and Y61 (`build_specs_bl.py`) wait for the render gate with the rest.
-- Part BM (q1241 to q1260), questions before any table, then both routes and round Y63 (round Y62's lessons applied).
+- Specs of Y60 and Y61 (`build_specs_bl.py`) and Y62 (`build_specs_bm.py`) wait for the render gate with the rest.
+- Part BN (q1261 to q1280), questions before any table, then both routes and round Y64 (round Y63's lessons applied: more candidates about the reader's own bills, drive or home).

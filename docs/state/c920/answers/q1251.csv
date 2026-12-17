@@ -1,5 +1,5 @@
 # Chain 920, q1251: Which crude oil sold for the most a barrel in October 2026, which for the least, and how far apart were they?
-# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
 # Careful: EIA's crude oil prices by stream: first purchase prices of US streams (what producers were paid) and landed costs of imported streams; dollars a barrel. October 2026 holds only refiners' acquisition costs, so September 2026, the newest month with streams, stands in. The two kinds of price are not set against each other.
 # eia_crude_stream_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261204T161524Z-github (2026-12-04T16:15:24Z); that run's own header of the table follows
 # eia_crude_stream_prices: Retrieved: 20261204T152358Z (UTC) by warehouse/connectors/eia_board.py

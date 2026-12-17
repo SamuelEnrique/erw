@@ -1,5 +1,5 @@
 # Chain 920, q1259: Which EU country used the most less natural gas from January to September 2026 than in the same months of 2021?
-# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
 # Careful: Eurostat's monthly gas balance (nrg_cb_gasm), inland consumption observed, MWh, January to September; the EU countries with all nine months of both years. The most less is in MWh; the largest fall in percent is given beside.
 # eurostat_gas_balance_monthly: Retrieved: 20261024T074642Z (UTC) by warehouse/connectors/eurostat_gas_balance.py; the file retrieved 2026-10-24T07:26:34Z
 # eurostat_gas_balance_monthly: Source: eurostat:nrg_cb_gasm Eurostat, Supply, transformation and consumption of gas, monthly data (nrg_cb_gasm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_gasm/default/table

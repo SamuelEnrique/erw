@@ -1,5 +1,5 @@
 # Chain 920, q1248: Which state added the most room to store natural gas from July 2016 to July 2026?
-# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
 # Careful: EIA's underground natural gas storage capacity, total capacity (working and base gas), MMcf, by state, July 2016 and July 2026; the states with both.
 # eia_gas_storage_capacity_monthly: Retrieved: 20261022T035930Z (UTC) by warehouse/connectors/eia_gas_storage_capacity.py; 0 requests of 13
 # eia_gas_storage_capacity_monthly: Source: eia:natural-gas/stor/cap U.S. Energy Information Administration, Natural Gas Monthly, underground storage capacity (API v2, route natural-gas/stor/cap), https://www.eia.gov/dnav/ng/ng_stor_cap_dcu_nus_m.htm

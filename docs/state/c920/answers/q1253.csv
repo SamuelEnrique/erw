@@ -1,5 +1,5 @@
 # Chain 920, q1253: Which region of America's grid expects its winter reserve margin to shrink the most from the winter of 2025 to the newest winter forecast?
-# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
 # Careful: EIA-411's last release (November 2016): NERC's projected winter capacity margins by assessment area, percent of capacity resources; the winter of 2025 is the one beginning in October 2025. These are projections made in 2016, not today's: the program has not been released since.
 # eia411_capacity_margins_annual: Retrieved: 20261023T071256Z (UTC) by warehouse/connectors/eia411.py
 # eia411_capacity_margins_annual: Source: eia:eia411 U.S. Energy Information Administration, Form EIA-411, Coordinated Bulk Power Supply and Demand Program Report, https://www.eia.gov/electricity/data/eia411/

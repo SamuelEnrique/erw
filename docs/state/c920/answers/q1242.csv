@@ -1,5 +1,5 @@
 # Chain 920, q1242: In which hour of the day did California turn away the most solar and wind power from January to October 2026, and how much against the same months of 2021?
-# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
 # Careful: CAISO's curtailment reports: from 2026 the hourly MWh by reason (economic, self-schedule cut, operator instruction; local and system), summed over solar and wind, by the Pacific local hour each hour begins; the day totals for January to October of 2021 and 2026. Curtailed power is power the grid did not take, not power lost for good: much of it is economic, offered and not bought.
 # caiso_curtailment_intervals: Retrieved: 20261204T182855Z (UTC) by warehouse/connectors/caiso_curtailment_intervals.py
 # caiso_curtailment_intervals: Source: caiso:production_curtailments California ISO, Production and curtailments data (5-minute), https://www.caiso.com/library/production-curtailments-data; 0 workbooks

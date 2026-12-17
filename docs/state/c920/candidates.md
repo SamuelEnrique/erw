@@ -3593,3 +3593,55 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y62.md`. The round is 
   - q1234, q1221 and q1235 (repeats);
   - q1223, q1229, q1232 and q1233 (refused);
   - q1226, q1231, q1237 and q1238 (weak).
+
+## Part BM: the 20 answers (q1241 to q1260)
+
+- **Answers:** questions in `questions_bm.md`, written before any table was opened; each names its span. Four groups: winter, the holidays and the home; plants, fuel and building; money and trade; abroad. Answers in `answers/q1241` to `q1260` (CSV, Python, Stata), `answersBM.json`.
+- **Route 2:** `count_csv_bm.py`, written and committed before route 1's code: 272 figures, 0 differ.
+- **Refused by name:**
+  - q1245: the Electricity Authority's monthly table holds generation and demand by island, not by fuel.
+  - q1258: BCRP's table holds production by department, not by source.
+- **Answered in part:** q1251 (no crude streams in October 2026; September stands in), q1253 (EIA-411's forecasts are of November 2016) and q1260 (2026 held to July).
+- **Scored for round Y63:** q1246, q1255, q1259, q1257, q1260, q1256, q1254, q1243 and q1252.
+- **Repeat, not sent:** q1242 (California's curtailment by hour: Y13, q627, kept).
+
+## Round Y63: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y63.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0: the outsider of draw 1 stopped for none.
+- T1 (power construction and data centres) meets the trade rule: every professional stopped in all three draws, and six passed it on.
+- It is kept after the faults the readers named were checked: every professional named inflation against the 78%, and three named one month as thin. The kept finding is the ratio of the two spends over January to August, which neither moves.
+
+### Y62 (q1246): data centres against power construction
+
+- **The one sentence:** From January to August 2026 America spent 44 cents building data centres for every dollar it spent building power plants and power lines; in 2019 it was 11 cents.
+- **The one number:** 44 cents: $45.2 billion on data centres against $102.9 billion on power plants and power lines, January to August 2026.
+- **The numbers:**
+  - Cents on data centres for every dollar on power, January to August: 2014 2.1, 2015 3.3, 2016 5.1, 2017 6.1, 2018 8.9, 2019 10.5, 2020 9.5, 2021 9.9, 2022 11.9, 2023 15.2, 2024 22.4, 2025 32.5, 2026 44.0; a rise every year from 2021.
+  - January to August 2019: data centres $5.6 billion, power $53.3 billion.
+  - August 2026 alone: data centres $7.54 billion, power $13.66 billion (private electric 11.88, state and local 1.56, federal 0.22).
+- **What the readers got right:**
+  - Dollars as spent carry seven years of rising building costs; the ratio of two spends of the same months does not, and the finding claims no real growth.
+  - One month is thin: eight months each year.
+  - The post's two parts did not add to its total: federal power was the third.
+- **Why now:** the year's eight newest months held give the highest ratio of the thirteen years, and it has risen five years running.
+- **Source line:** "Source: U.S. Census Bureau, Construction Spending (C30), value put in place, January to August of each year, not seasonally adjusted, dollars as spent; power is private electric and public power (state, local and federal); the newest month held is August 2026 (preliminary), read 24 October 2026, via ERW (census_c30_construction_monthly)."
+- **Be careful about:**
+  - The ratio says what was spent, not what was built: building costs need not have risen alike for the two.
+  - Data centres are the Census Bureau's own line; their power is not in them.
+  - Later months have been published since the table was read; say "the newest month held".
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bm.py`):
+  - `dcpower_cents_bars`: cents on data centres for every dollar on power, January to August of each year, 2014 to 2026; 2019 and 2026 marked; the axis from 0.
+  - `dcpower_spend_run`: the two spends, January to August of each year, 2014 to 2026; 2026's values marked.
+  - No map: the spending is national.
+
+### Dead in Part BM
+
+- **Failed the panel:**
+  - q1255 (engineers only; "2019 was an LNG glut"), q1259 (one engineer; "a high base year"), q1252 (professionals, no pass-on; "a declared value, not a sale");
+  - q1256 (engineers only; Mühleberg's closure supplied by every professional);
+  - q1260 (no stop; Eurostat's repeated May and June figure doubted);
+  - q1257, q1254 and q1243 (no stop; "Johor's data centres hidden", "the best quarter", "a balanced flow").
+- **Not sent to the panel:**
+  - q1242 (repeat of Y13);
+  - q1245 and q1258 (refused);
+  - q1241, q1244, q1247, q1248, q1249, q1250, q1251 and q1253 (weak, or answered in part).

@@ -1,5 +1,5 @@
 # Chain 920, q1255: How much gas did Britain bring in by ship as LNG in April to June 2026, against the same quarter of 2019?
-# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
 # Careful: DESNZ Energy Trends table 4.1, the UK's natural gas balance, imports of liquefied natural gas and all imports, MWh, April to June; April to June 2026 is provisional. The table gives no origin of the LNG.
 # desnz_uk_gas_quarterly: Retrieved: 20261024T022020Z (UTC) by warehouse/connectors/desnz_gas.py; the workbook retrieved 2026-10-24T02:17:00Z
 # desnz_uk_gas_quarterly: Source: desnz:energy_trends_4_1 DESNZ, Energy Trends section 4 (gas), https://www.gov.uk/government/statistics/gas-section-4-energy-trends
