@@ -18,6 +18,9 @@ build is `runs/c940/table46/` (written) (not in git; `runs/c940/table46.build.ou
 
 ## State, newest first
 
+- 12:13 UTC (session 26023): grid read for the 93 rows named in the sentence (right but one not sure); a state rule
+  like mend 46 tried and not kept (no row changed); the reader is as after mend 46 (table46). Review C940-58.
+  Next: the stage of the 43 "in study" rows read whole.
 - 12:11 UTC (session 26023): method note brought to mends 43 and 44; "whose" read whole (14 rows marked another
   body's, 8 not right); mend 45 (another body's words only in the figure's clause; 3 tests); mend 46 (an ISO in
   another clause gives way to the named company's BA; 1 test); 181 pass; table45 and table46 written under the lock

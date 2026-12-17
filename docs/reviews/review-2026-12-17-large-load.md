@@ -31,6 +31,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 12:12 UTC
+
+- **C940-58, the grid field read for rows whose grid is named in the sentence** (93 rows; no change to the table):
+  - The ISOs named: ERCOT 56 (Oncor, CenterPoint's Batch Zero, AEP Texas), MISO 26 (MDU, DTE, CMS), PJM 8, SPP 3. Read the ones that could be wrong (AEP, CenterPoint outside Texas, Evergy, MDU, NorthWestern): all right but one not sure, NorthWestern's "500+ megawatt data center" letter of intent with Quantica reading SPP (its state is not stated in the slide).
+  - Tried mend 46's rule for the state (a state named only in another clause gives way to the named company's one state): it changed no row, so it was not kept (`runs/c940/mend_reader47.py`, marked not kept).
+
 ## 12:10 UTC
 
 - **C940-57, mend 46: a grid named in another clause; the table written again** (table46):
