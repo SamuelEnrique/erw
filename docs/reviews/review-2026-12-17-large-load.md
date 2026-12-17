@@ -34,6 +34,18 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:26 UTC
+
+- **C940-151, every repeat beside the row it repeats** (table98's code; `runs/c940/repeat_pairs.py`, `runs/c940/repeat_pairs.out`):
+  - Pairs: 124; 106 with other measure words on the two sides. All were read.
+  - One figure restated (most): DTE's Oracle 1.4 GW and Google 1 GW on every slide; AEP's 56 GW; Evergy's 1.4 GW letter of intent with Digital Realty; Pinnacle West's 5.8 GW of committed load; Portland's 430 MW in the release and the slides; Oncor's Batch Zero 44 GW and 45 GW.
+  - Two items with the same value joined (Known limits, charts and slides that set labels and values apart):
+    - Oncor's chart of 3 March 2025: crypto's 3 GW joined to utility's "73 Requests totaling 3 GW";
+    - Oncor's slide of 5 November 2026: "Utility + Government 4 GW" and the "Other" 4 GW; its 19 GW of non-data-center requests joined to the 19 GW of Batch Zero eligible load (the release beside it gives the 19 GW its own row);
+    - CMS's slide of 30 October 2025: "100 MW signed YTD 100 MW signed YTD", two projects;
+    - CenterPoint's slide of 27 October 2026: "+2 GWs Distribution & lower voltage transmission growth" joined to the "~2 GWs" eligible as studied load.
+  - Nothing mended: in these charts the words cannot say which label each value is, except in Oncor's "Active Requests Load" table (mend 98).
+
 ## 15:24 UTC
 
 - **C940-150, peaks, sensitivities and other bodies' forecasts read; mends 97 and 98** (table96 to table98):
@@ -1497,6 +1509,8 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
 
 ## Known limits
+
+- Two items of one chart or slide with the same value can be one row: the repeat rule joins a figure a document gives twice, and a chart that sets its labels apart from its values cannot say the two are different (Oncor's crypto and utility 3 GW of 3 March 2025; CMS's two "100 MW signed YTD"; C940-151). Oncor's "Active Requests Load" table, whose rows carry their labels, is read row by row.
 
 - A slide that runs its items together can give a figure the state of the item before it: Black Hills's 600 MW of data center demand (4 February 2026) takes CO from "Battery storage for Colorado emission reduction requirements (50 MW in 2027)" (C940-144).
 
