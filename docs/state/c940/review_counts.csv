@@ -1,6 +1,6 @@
 # Chain 940: every figure of docs/reviews/review-2026-12-17-large-load.md, counted again from CSV files by runs/c940/review_counts.py; 'how' names the file and the count.
 figure,value,how
-table rows,996,rows of runs/c940/table72/large_load_utility_filings.csv
+table rows,996,rows of runs/c940/table73/large_load_utility_filings.csv
 "table rows, status asked",365,by status
 "table rows, status in study",45,by status
 "table rows, status under agreement",362,by status
@@ -13,8 +13,8 @@ rows filed 2022 or 2023,30,event_date's year
 rows filed 2024 to 2026,947,event_date's year
 rows of the generic reader,775,x_reader starts with runs/c925/large_load_rows.py
 rows found again: yes,976,x_found_again == yes
-generic reader's rows found again in the kept text,756,runs/c940/table72.verify.out (verify_rows.py)
-generic reader's rows not found again,0,runs/c940/table72.verify.out (verify_rows.py)
+generic reader's rows found again in the kept text,756,runs/c940/table73.verify.out (verify_rows.py)
+generic reader's rows not found again,0,runs/c940/table73.verify.out (verify_rows.py)
 "parents, coverage state none named",19,coverage.csv by state
 "parents, coverage state not read",1,coverage.csv by state
 "parents, coverage state rows",32,coverage.csv by state
@@ -73,6 +73,8 @@ eye29: kept rows right,59 of 60,"runs/c940/eye29/kept_60.csv, verdict == right, 
 eye29: dropped sentences right,60 of 60,"runs/c940/eye29/dropped_60.csv, verdict == right, of those judged"
 eye3: kept rows right,36 of 60,"runs/c940/eye3/kept_60.csv, verdict == right, of those judged"
 eye3: dropped sentences right,56 of 60,"runs/c940/eye3/dropped_60.csv, verdict == right, of those judged"
+eye30: kept rows right,59 of 60,"runs/c940/eye30/kept_60.csv, verdict == right, of those judged"
+eye30: dropped sentences right,60 of 60,"runs/c940/eye30/dropped_60.csv, verdict == right, of those judged"
 eye4: kept rows right,27 of 60,"runs/c940/eye4/kept_60.csv, verdict == right, of those judged"
 eye4: dropped sentences right,60 of 60,"runs/c940/eye4/dropped_60.csv, verdict == right, of those judged"
 eye5: kept rows right,46 of 60,"runs/c940/eye5/kept_60.csv, verdict == right, of those judged"
@@ -133,7 +135,7 @@ Part F: checks,249,rows of docs/state/c940/part_f_check_sheet.csv
 "rows of Exelon's 'high probability load', status not stated",6,"the table, those words in measure, stage or text"
 AEP's Piketon campus figure 10400 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
 AEP's Piketon campus figure 800 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
-rounds of mends to the reader (mend_reader.py is round 1),72,"runs/c940/mend_reader*.py, a letter suffix the same round"
+rounds of mends to the reader (mend_reader.py is round 1),73,"runs/c940/mend_reader*.py, a letter suffix the same round"
 rounds of mends before table11,12,rounds 1 to 12
 rounds of mends not kept (the reader restored),6,"rounds 47, 54, 61, 62, 63, 68: a docstring line begins NOT KEPT"
 Part D: Southern's under agreement by quarter filed,2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000,docs/state/c940/part_d_by_quarter.csv
@@ -197,6 +199,7 @@ mend 69: rows of table67 not in table69 (mend 68 not kept),0,"runs/c940/table67 
 mend 70: rows of table69 not in table70,0,"runs/c940/table69 and table70 (not in git), rows by parent, date, MW, status and measure words"
 mend 71: rows of table70 not in table71,1,"runs/c940/table70 and table71 (not in git), rows by parent, date, MW, status and measure words"
 mend 72: rows of table71 not in table72,0,"runs/c940/table71 and table72 (not in git), rows by parent, date, MW, status and measure words"
+mend 73: rows of table72 not in table73,0,"runs/c940/table72 and table73 (not in git), rows by parent, date, MW, status and measure words"
 rows of chain 900's readers whose first id repeats (the validator's block),8,"the id rule before session 26019, recomputed"
 coverage state of Central Hudson Gas & Electric Corp,none named,coverage.csv
 coverage state of El Paso Electric Co,not read,coverage.csv
@@ -258,4 +261,5 @@ tests of mend 69 (mend 68 not kept),2,"tests/test_session26020_c940_mend13.py, c
 tests of mend 70,1,"tests/test_session26020_c940_mend13.py, class TestMendSeventy"
 tests of mend 71,1,"tests/test_session26020_c940_mend13.py, class TestMendSeventyOne"
 tests of mend 72,2,"tests/test_session26020_c940_mend13.py, class TestMendSeventyTwo"
-tests passed (chain 925's and 940's),213,runs/c940/tests_final.out
+tests of mend 73,2,"tests/test_session26020_c940_mend13.py, class TestMendSeventyThree"
+tests passed (chain 925's and 940's),215,runs/c940/tests_final.out

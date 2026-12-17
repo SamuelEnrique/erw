@@ -702,5 +702,14 @@ class TestMendSeventyTwo(unittest.TestCase):  # session 26023, eye read 27 K31
         self.assertTrue(R.load_kind("", " of load from other industrial sectors", "", "").startswith("not data centers"))
 
 
+class TestMendSeventyThree(unittest.TestCase):  # session 26023, eye read 30 K16
+    def test_a_label_with_a_count_of_requests(self):  # Oncor's slide of 3 March 2025
+        r, _ = read(find("sempra", "Government: 4 requests totaling to 14MW", filed="2025-03-03"))
+        self.assertTrue(r["14"]["x_load_kind"].startswith("not data centers (the label right before it: Government)"))
+
+    def test_data_center_requests_untouched(self):
+        self.assertFalse(R.load_kind("Data Center/IT: 228 requests totaling ", " of load", "", "").startswith("not data centers"))
+
+
 if __name__ == "__main__":
     unittest.main()

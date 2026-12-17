@@ -2,7 +2,7 @@
 
 1. **Rows:** 996 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 977 figures: asked 365, in study 45, under agreement 362, in service 24, not stated 181; and 19 "none named".
-   - Written internal under the data lock at 13:46 UTC. Validator PASS. All 756 of the generic reader's rows found again in the filing's text.
+   - Written internal under the data lock at 13:51 UTC. Validator PASS. All 756 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -33,6 +33,13 @@
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 13:52 UTC
+
+- **C940-108, eye read 30 (a draw of all of table72, seed 94030) and mend 73** (table73 written at 13:51 UTC; 996 rows; 215 tests pass; `runs/c940/eye30/`):
+  - Kept rows: 59 of 60 right. K16 was not right, now mended: Oncor's "Government: 4 requests totaling to 14MW" (3 March 2025) read as large load beside data centers.
+  - Dropped sentences: 60 of 60 right.
+  - Mend 73: a label of other load, a colon, a count of requests and "totaling" right before a figure (Government, Utility, Crypto, Oil + Gas, Other Large Loads) makes the figure that load. Four rows changed: Oncor's 14 MW of government requests and its 3 GW of utility requests, in two filings each. The 3 GW already read as not data centers, from "Other Large Loads" after it; it now reads from its own label.
 
 ## 13:49 UTC
 
@@ -900,7 +907,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 213 now, with mends 15 to 72; mends 47, 54, 61 to 63 and 68 were not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 215 now, with mends 15 to 73; mends 47, 54, 61 to 63 and 68 were not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).

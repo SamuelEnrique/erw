@@ -1,4 +1,4 @@
-# Chain 940, Part D: the largest single figure of each stage in each quarter's filings (by date filed), never a sum; from runs\c940\table72 and runs/c925/extract/manifest.csv (filings of 2022 to 2026). Built by runs/c940/partd/first_and_growth.py; no request. Internal.
+# Chain 940, Part D: the largest single figure of each stage in each quarter's filings (by date filed), never a sum; from runs\c940\table73 and runs/c925/extract/manifest.csv (filings of 2022 to 2026). Built by runs/c940/partd/first_and_growth.py; no request. Internal.
 slug,parent,quarter,stage,largest_single_mw,company,filed,form,link,measure_words
 aep,American Electric Power Co Inc,2024Q3,under agreement,15000,American Electric Power Co Inc,2024-07-30,8-K,https://www.sec.gov/Archives/edgar/data/4904/000000490424000080/a2q20248kpressreleaseex991.htm,incremental load by the end of the decade
 aep,American Electric Power Co Inc,2024Q4,under agreement,20000,American Electric Power Co Inc,2024-11-06,8-K,https://www.sec.gov/Archives/edgar/data/4904/000000490424000099/a3q20248kpressreleaseex991.htm,commercial and industrial load additions through the end
