@@ -1,0 +1,83 @@
+# Chain 920, q1156: Who used the Faroe Islands' electricity in 2025, homes, fishing and industry or others, against 2015?
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:42:28Z
+# Careful: Statistics Faroe Islands (Hagstova), electricity sold by consumer group, MWh, annual (UO03030); 'fisheries and aquaculture' is Hagstova's group of agriculture, fish industry, aquaculture and resource companies.
+# hagstova_faroe_electricity_annual: Retrieved: 20261024T163010Z (UTC) by warehouse/connectors/hagstova_faroe_electricity.py; UO03020 2026-10-24T15:23:19Z; UO03030 2026-10-24T15:23:23Z
+# hagstova_faroe_electricity_annual: Source: hagstova:UO03 Statistics Faroe Islands (Hagstova Foroya), https://statbank.hagstova.fo/pxweb/en/H2/H2__UO__UO03/
+# hagstova_faroe_electricity_annual: File holds 421 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+hagstova_faroe_electricity_annual,hagstova:fo:finance_business_services,sales,2015-01-01T00:00:00Z,3934.0,electricity sold (MWh),finance_business_services
+hagstova_faroe_electricity_annual,hagstova:fo:finance_business_services,sales,2025-01-01T00:00:00Z,3373.0,electricity sold (MWh),finance_business_services
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2015-01-01T00:00:00Z,36618.0,electricity sold (MWh),fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2025-01-01T00:00:00Z,133767.0,electricity sold (MWh),fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2015-01-01T00:00:00Z,78040.0,electricity sold (MWh),households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2025-01-01T00:00:00Z,118469.0,electricity sold (MWh),households
+hagstova_faroe_electricity_annual,hagstova:fo:production_construction,sales,2015-01-01T00:00:00Z,76472.0,electricity sold (MWh),production_construction
+hagstova_faroe_electricity_annual,hagstova:fo:production_construction,sales,2025-01-01T00:00:00Z,90338.0,electricity sold (MWh),production_construction
+hagstova_faroe_electricity_annual,hagstova:fo:public_private_services,sales,2015-01-01T00:00:00Z,37944.0,electricity sold (MWh),public_private_services
+hagstova_faroe_electricity_annual,hagstova:fo:public_private_services,sales,2025-01-01T00:00:00Z,56673.0,electricity sold (MWh),public_private_services
+hagstova_faroe_electricity_annual,hagstova:fo:shops_hotels,sales,2015-01-01T00:00:00Z,23074.0,electricity sold (MWh),shops_hotels
+hagstova_faroe_electricity_annual,hagstova:fo:shops_hotels,sales,2025-01-01T00:00:00Z,29721.0,electricity sold (MWh),shops_hotels
+hagstova_faroe_electricity_annual,hagstova:fo:street_lights,sales,2015-01-01T00:00:00Z,7058.0,electricity sold (MWh),street_lights
+hagstova_faroe_electricity_annual,hagstova:fo:street_lights,sales,2025-01-01T00:00:00Z,4834.0,electricity sold (MWh),street_lights
+hagstova_faroe_electricity_annual,hagstova:fo:total_sales,sales,2015-01-01T00:00:00Z,288063.0,electricity sold (MWh),total_sales
+hagstova_faroe_electricity_annual,hagstova:fo:total_sales,sales,2025-01-01T00:00:00Z,460079.0,electricity sold (MWh),total_sales
+hagstova_faroe_electricity_annual,hagstova:fo:transport_communication,sales,2015-01-01T00:00:00Z,24923.0,electricity sold (MWh),transport_communication
+hagstova_faroe_electricity_annual,hagstova:fo:transport_communication,sales,2025-01-01T00:00:00Z,22905.0,electricity sold (MWh),transport_communication
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,1997-01-01T00:00:00Z,7110.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,1998-01-01T00:00:00Z,8029.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,1999-01-01T00:00:00Z,10877.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2000-01-01T00:00:00Z,13130.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2001-01-01T00:00:00Z,17607.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2002-01-01T00:00:00Z,21714.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2003-01-01T00:00:00Z,25898.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2004-01-01T00:00:00Z,22790.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2005-01-01T00:00:00Z,17154.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2006-01-01T00:00:00Z,19430.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2007-01-01T00:00:00Z,23364.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2008-01-01T00:00:00Z,23228.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2009-01-01T00:00:00Z,27194.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2010-01-01T00:00:00Z,25948.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2011-01-01T00:00:00Z,26358.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2012-01-01T00:00:00Z,29405.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2013-01-01T00:00:00Z,29237.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2014-01-01T00:00:00Z,31057.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2015-01-01T00:00:00Z,36618.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2016-01-01T00:00:00Z,37881.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2017-01-01T00:00:00Z,42058.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2018-01-01T00:00:00Z,56831.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2019-01-01T00:00:00Z,70587.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2020-01-01T00:00:00Z,83940.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2021-01-01T00:00:00Z,89511.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2022-01-01T00:00:00Z,94432.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2023-01-01T00:00:00Z,106199.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2024-01-01T00:00:00Z,119005.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:fisheries_aquaculture,sales,2025-01-01T00:00:00Z,133767.0,"electricity sold, fish farming and homes (MWh)",fisheries_aquaculture
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,1997-01-01T00:00:00Z,65502.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,1998-01-01T00:00:00Z,66711.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,1999-01-01T00:00:00Z,68822.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2000-01-01T00:00:00Z,69315.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2001-01-01T00:00:00Z,70650.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2002-01-01T00:00:00Z,72350.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2003-01-01T00:00:00Z,72805.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2004-01-01T00:00:00Z,73451.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2005-01-01T00:00:00Z,75734.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2006-01-01T00:00:00Z,76585.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2007-01-01T00:00:00Z,78761.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2008-01-01T00:00:00Z,77387.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2009-01-01T00:00:00Z,80309.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2010-01-01T00:00:00Z,81271.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2011-01-01T00:00:00Z,81423.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2012-01-01T00:00:00Z,75720.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2013-01-01T00:00:00Z,78902.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2014-01-01T00:00:00Z,77974.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2015-01-01T00:00:00Z,78040.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2016-01-01T00:00:00Z,78057.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2017-01-01T00:00:00Z,78243.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2018-01-01T00:00:00Z,79909.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2019-01-01T00:00:00Z,81195.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2020-01-01T00:00:00Z,86233.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2021-01-01T00:00:00Z,88439.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2022-01-01T00:00:00Z,89704.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2023-01-01T00:00:00Z,99060.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2024-01-01T00:00:00Z,112920.0,"electricity sold, fish farming and homes (MWh)",households
+hagstova_faroe_electricity_annual,hagstova:fo:households,sales,2025-01-01T00:00:00Z,118469.0,"electricity sold, fish farming and homes (MWh)",households

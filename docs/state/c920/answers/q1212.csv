@@ -1,0 +1,31 @@
+# Chain 920, q1212: How much of the energy American factories used in 2022 was electricity, and which industry used the most of it?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
+# Careful: EIA's Manufacturing Energy Consumption Survey 2022: Table 3.2's fuel consumption, TBtu (net electricity counted at 3,412 Btu a kWh, as EIA counts it; byproduct fuels partly twice, as EIA notes), and Table 11.1's net demand for electricity by three-digit NAICS industry, MWh.
+# eia_mecs_manufacturing: Retrieved: 20261023T183331Z (UTC) by warehouse/connectors/eia_mecs.py; the latest file retrieved 2026-10-23T18:28:03Z
+# eia_mecs_manufacturing: Source: eia:mecs U.S. Energy Information Administration, 2022 Manufacturing Energy Consumption Survey (Form EIA-846), https://www.eia.gov/consumption/manufacturing/data/2022/
+# eia_mecs_manufacturing: File holds 5363 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_mecs_manufacturing,mecs:us_325,elec_net_demand,2022-01-01T00:00:00Z,210095000.0,net demand for electricity (MWh),Chemicals
+eia_mecs_manufacturing,mecs:us_331,elec_net_demand,2022-01-01T00:00:00Z,104372000.0,net demand for electricity (MWh),Primary Metals
+eia_mecs_manufacturing,mecs:us_322,elec_net_demand,2022-01-01T00:00:00Z,96642000.0,net demand for electricity (MWh),Paper
+eia_mecs_manufacturing,mecs:us_311,elec_net_demand,2022-01-01T00:00:00Z,86835000.0,net demand for electricity (MWh),Food
+eia_mecs_manufacturing,mecs:us_326,elec_net_demand,2022-01-01T00:00:00Z,71359000.0,net demand for electricity (MWh),Plastics and Rubber Products
+eia_mecs_manufacturing,mecs:us_324,elec_net_demand,2022-01-01T00:00:00Z,69531000.0,net demand for electricity (MWh),Petroleum and Coal Products
+eia_mecs_manufacturing,mecs:us_327,elec_net_demand,2022-01-01T00:00:00Z,62458000.0,net demand for electricity (MWh),Nonmetallic Mineral Products
+eia_mecs_manufacturing,mecs:us_336,elec_net_demand,2022-01-01T00:00:00Z,47451000.0,net demand for electricity (MWh),Transportation Equipment
+eia_mecs_manufacturing,mecs:us_332,elec_net_demand,2022-01-01T00:00:00Z,42069000.0,net demand for electricity (MWh),Fabricated Metal Products
+eia_mecs_manufacturing,mecs:us_334,elec_net_demand,2022-01-01T00:00:00Z,28801000.0,net demand for electricity (MWh),Computer and Electronic Products
+eia_mecs_manufacturing,mecs:us_333,elec_net_demand,2022-01-01T00:00:00Z,22442000.0,net demand for electricity (MWh),Machinery
+eia_mecs_manufacturing,mecs:us_321,elec_net_demand,2022-01-01T00:00:00Z,22396000.0,net demand for electricity (MWh),Wood Products
+eia_mecs_manufacturing,mecs:us_312,elec_net_demand,2022-01-01T00:00:00Z,15044000.0,net demand for electricity (MWh),Beverage and Tobacco Products
+eia_mecs_manufacturing,mecs:us_335,elec_net_demand,2022-01-01T00:00:00Z,11790000.0,net demand for electricity (MWh),"Electrical Equip., Appliances, and Components"
+eia_mecs_manufacturing,mecs:us_339,elec_net_demand,2022-01-01T00:00:00Z,9782000.0,net demand for electricity (MWh),Miscellaneous
+eia_mecs_manufacturing,mecs:us_323,elec_net_demand,2022-01-01T00:00:00Z,9529000.0,net demand for electricity (MWh),Printing and Related Support
+eia_mecs_manufacturing,mecs:us_313,elec_net_demand,2022-01-01T00:00:00Z,8887000.0,net demand for electricity (MWh),Textile Mills
+eia_mecs_manufacturing,mecs:us_314,elec_net_demand,2022-01-01T00:00:00Z,3154000.0,net demand for electricity (MWh),Textile Product Mills
+eia_mecs_manufacturing,mecs:us_315,elec_net_demand,2022-01-01T00:00:00Z,542000.0,net demand for electricity (MWh),Apparel
+eia_mecs_manufacturing,mecs:us_316,elec_net_demand,2022-01-01T00:00:00Z,243000.0,net demand for electricity (MWh),Leather and Allied Products
+eia_mecs_manufacturing,mecs:us_total,fuel_total,2022-01-01T00:00:00Z,15742.0,all manufacturing: fuel_total,total
+eia_mecs_manufacturing,mecs:us_total,fuel_net_electricity,2022-01-01T00:00:00Z,2674.0,all manufacturing: fuel_net_electricity,total
+eia_mecs_manufacturing,mecs:us_total,fuel_natural_gas,2022-01-01T00:00:00Z,7087.0,all manufacturing: fuel_natural_gas,total
+eia_mecs_manufacturing,mecs:us_total,elec_net_demand,2022-01-01T00:00:00Z,932709000.0,all manufacturing: elec_net_demand,total

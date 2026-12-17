@@ -1,0 +1,47 @@
+ok   outage: US with major events 2015 as route 1: said 3.482946451371164, figure 3.482946451371164
+ok   outage: US without 2015 as route 1: said 1.9508111892603492, figure 1.9508111892603492
+ok   outage: states over eight hours 2015 as route 1: said 4, figure 4
+ok   outage: the states over eight hours 2015 as route 1: said 'AK OK WA WV', figure 'AK OK WA WV'
+ok   outage: US with major events 2016 as route 1: said 4.474005973427522, figure 4.474005973427522
+ok   outage: US without 2016 as route 1: said 1.9960487011846537, figure 1.9960487011846537
+ok   outage: states over eight hours 2016 as route 1: said 4, figure 4
+ok   outage: the states over eight hours 2016 as route 1: said 'ME NC SC WV', figure 'ME NC SC WV'
+ok   outage: US with major events 2017 as route 1: said 8.431173152631954, figure 8.431173152631954
+ok   outage: US without 2017 as route 1: said 1.9492871676282342, figure 1.9492871676282342
+ok   outage: states over eight hours 2017 as route 1: said 11, figure 11
+ok   outage: the states over eight hours 2017 as route 1: said 'FL GA ME MI MS NH RI TN TX VT WV', figure 'FL GA ME MI MS NH RI TN TX VT WV'
+ok   outage: US with major events 2018 as route 1: said 5.8200296311057285, figure 5.8200296311057285
+ok   outage: US without 2018 as route 1: said 2.02286268354669, figure 2.02286268354669
+ok   outage: states over eight hours 2018 as route 1: said 11, figure 11
+ok   outage: the states over eight hours 2018 as route 1: said 'CT MA ME NC NJ PA RI SC VA VT WV', figure 'CT MA ME NC NJ PA RI SC VA VT WV'
+ok   outage: US with major events 2019 as route 1: said 4.925669373003872, figure 4.925669373003872
+ok   outage: US without 2019 as route 1: said 2.03745152372456, figure 2.03745152372456
+ok   outage: states over eight hours 2019 as route 1: said 5, figure 5
+ok   outage: the states over eight hours 2019 as route 1: said 'CA LA ME MI WV', figure 'CA LA ME MI WV'
+ok   outage: US with major events 2020 as route 1: said 7.601495772754808, figure 7.601495772754808
+ok   outage: US without 2020 as route 1: said 1.93270268169212, figure 1.93270268169212
+ok   outage: states over eight hours 2020 as route 1: said 14, figure 14
+ok   outage: the states over eight hours 2020 as route 1: said 'AL AR CT GA IA LA ME MS NJ OK RI TN UT WV', figure 'AL AR CT GA IA LA ME MS NJ OK RI TN UT WV'
+ok   outage: US with major events 2021 as route 1: said 7.940449708003018, figure 7.940449708003018
+ok   outage: US without 2021 as route 1: said 2.094239263608958, figure 2.094239263608958
+ok   outage: states over eight hours 2021 as route 1: said 12, figure 12
+ok   outage: the states over eight hours 2021 as route 1: said 'AK KY LA MA MI MS NE OR TX VA WA WV', figure 'AK KY LA MA MI MS NE OR TX VA WA WV'
+ok   outage: US with major events 2022 as route 1: said 5.5504922426827505, figure 5.5504922426827505
+ok   outage: US without 2022 as route 1: said 2.184427932580927, figure 2.184427932580927
+ok   outage: states over eight hours 2022 as route 1: said 10, figure 10
+ok   outage: the states over eight hours 2022 as route 1: said 'AK FL ME MI NC ND NH VA VT WV', figure 'AK FL ME MI NC ND NH VA VT WV'
+ok   outage: US with major events 2023 as route 1: said 6.109187402898983, figure 6.109187402898983
+ok   outage: US without 2023 as route 1: said 2.06575031602192, figure 2.06575031602192
+ok   outage: states over eight hours 2023 as route 1: said 13, figure 13
+ok   outage: the states over eight hours 2023 as route 1: said 'AK AR KY LA ME MI MS NH OK TN TX VT WV', figure 'AK AR KY LA ME MI MS NH OK TN TX VT WV'
+ok   outage: US with major events 2024 as route 1: said 11.043338001449284, figure 11.043338001449284
+ok   outage: US without 2024 as route 1: said 2.1939030937513713, figure 2.1939030937513713
+ok   outage: states over eight hours 2024 as route 1: said 19, figure 19
+ok   outage: the states over eight hours 2024 as route 1: said 'AR FL GA KY LA ME MI MS NC NE NH OH OR SC TX VA VT WA WV', figure 'AR FL GA KY LA ME MI MS NC NE NH OH OR SC TX VA VT WA WV'
+ok   outage: US with major events 2025 as route 1: said 4.4859776428731655, figure 4.4859776428731655
+ok   outage: US without 2025 as route 1: said 2.088031354127457, figure 2.088031354127457
+ok   outage: states over eight hours 2025 as route 1: said 6, figure 6
+ok   outage: the states over eight hours 2025 as route 1: said 'AK MI MS NE VA WV', figure 'AK MI MS NE VA WV'
+ok   outage: said: with major events 3.5 (2015) 4.5 8.4 5.8 4.9 7.6 7.9 5.6 6.1 11.0 (2024) 4.5 (2025); without 1.9 to 2.2 every year; states over eight hours 4 4 11 11 5 14 12 10 13 19 6; West Virginia the only state over eight hours every year (10.1 to 19.4); Ohio 2.8, 8.5, 3.4; the 528 utilities of both end years 3.4 and 4.4 hours, 4 and 7 states; customers 114 and 131 million: said ([3.5, 4.5, 8.4, 5.8, 4.9, 7.6, 7.9, 5.6, 6.1, 11.0, 4.5], 1.9, 2.2, [4, 4, 11, 11, 5, 14, 12, 10, 13, 19, 6], ['WV'], 10.1, 19.4, 2.8, 8.5, 3.4, 528, 3.4, 4.4, 4, 7, 114.0, 131.0), figure ([3.5, 4.5, 8.4, 5.8, 4.9, 7.6, 7.9, 5.6, 6.1, 11.0, 4.5], 1.9, 2.2, [4, 4, 11, 11, 5, 14, 12, 10, 13, 19, 6], ['WV'], 10.1, 19.4, 2.8, 8.5, 3.4, 528, 3.4, 4.4, 4, 7, 114.0, 131.0)
+note outage maps: three measures proposed: (1) each state's hours without power a customer in 2025, storms counted; (2) its average year, 2015 to 2025, storms counted; (3) the number of years of the eleven it was over eight hours. (2) is drawn here; (1) is H1's outage_map: the average year lets a reader find their state without one storm carrying it. (3) is in the facts (West Virginia 11 of 11). Tiles stop at 16 hours; over it: LA, ME (average), WV (2025).
+ok   outage: six states over eight hours in 2025, the states of H1's outage_map: said 6, figure 6

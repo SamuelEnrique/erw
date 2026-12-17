@@ -1,0 +1,191 @@
+{
+ "id": "dcpower_spend_run",
+ "kind": "run",
+ "title": "What America spent building power plants and power lines, and building data centres, January to August of each year",
+ "titleLines": 3,
+ "source": "Value put in place, January to August of each year, not seasonally adjusted, dollars as spent; power is private electric and public power (state, local and federal). The newest month held is August 2026 (preliminary), read 24 October 2026. Source: U.S. Census Bureau, Construction Spending (C30), via ERW (census_c30_construction_monthly).",
+ "x": [
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2014"
+  },
+  {
+   "i": 2,
+   "label": "2016"
+  },
+  {
+   "i": 4,
+   "label": "2018"
+  },
+  {
+   "i": 6,
+   "label": "2020"
+  },
+  {
+   "i": 8,
+   "label": "2022"
+  },
+  {
+   "i": 10,
+   "label": "2024"
+  },
+  {
+   "i": 12,
+   "label": "2026"
+  }
+ ],
+ "yMax": 120,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 30,
+   "label": "30"
+  },
+  {
+   "v": 60,
+   "label": "60"
+  },
+  {
+   "v": 90,
+   "label": "90"
+  },
+  {
+   "v": 120,
+   "label": "$120 billion"
+  }
+ ],
+ "series": [
+  {
+   "name": "power plants and power lines",
+   "tone": "mark",
+   "values": [
+    55.836,
+    53.176,
+    53.204,
+    48.019,
+    50.864,
+    53.257,
+    63.872,
+    65.014,
+    66.626,
+    80.784,
+    94.451,
+    98.162,
+    102.876
+   ],
+   "nameI": 5
+  },
+  {
+   "name": "data centres",
+   "tone": "cardinal",
+   "values": [
+    1.164,
+    1.752,
+    2.731,
+    2.942,
+    4.511,
+    5.602,
+    6.086,
+    6.421,
+    7.96,
+    12.24,
+    21.185,
+    31.92,
+    45.226
+   ],
+   "nameI": 9
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "$",
+  "decimals": 1,
+  "suffix": "",
+  "series": 1,
+  "words": "billion on data centres, January to August,"
+ },
+ "notes": [
+  {
+   "i": 12,
+   "dx": -8,
+   "dy": -12,
+   "tone": "mark",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "$102.9 billion"
+   ]
+  },
+  {
+   "i": 12,
+   "dx": -8,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 1,
+   "anchor": "right",
+   "text": [
+    "$45.2 billion"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1246",
+  "power_bn": {
+   "2014": 55.836,
+   "2015": 53.176,
+   "2016": 53.204,
+   "2017": 48.019,
+   "2018": 50.864,
+   "2019": 53.257,
+   "2020": 63.872,
+   "2021": 65.014,
+   "2022": 66.626,
+   "2023": 80.784,
+   "2024": 94.451,
+   "2025": 98.162,
+   "2026": 102.876
+  },
+  "data_centres_bn": {
+   "2014": 1.164,
+   "2015": 1.752,
+   "2016": 2.731,
+   "2017": 2.942,
+   "2018": 4.511,
+   "2019": 5.602,
+   "2020": 6.086,
+   "2021": 6.421,
+   "2022": 7.96,
+   "2023": 12.24,
+   "2024": 21.185,
+   "2025": 31.92,
+   "2026": 45.226
+  }
+ },
+ "frames": 300
+}

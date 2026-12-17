@@ -1,0 +1,23 @@
+# Chain 920, q1272: Which kind of American energy job grew the most from 2024 to 2025?
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:40:12Z
+# Careful: DOE's U.S. Energy and Employment Report 2026, the national survey estimate of workers by technology (sector and subsector totals), 2024 and 2025; a survey estimate, not a count, and a worker is placed in the technology they spend most of their time on.
+# doe_useer_employment: Retrieved: 20261023T162241Z (UTC) by warehouse/connectors/doe_useer.py; the workbook retrieved 2026-10-23T15:04:44Z, last modified 2026-09-02T15:54:14Z
+# doe_useer_employment: Source: doe:useer_2026_public_data U.S. Department of Energy, U.S. Energy and Employment Report, https://www.energy.gov/policy/us-energy-employment-jobs-report-useer
+# doe_useer_employment: File holds 3311 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+doe_useer_employment,useer2026:US:td:trad_transmission_and_distribution:total,employment,2024-01-01T00:00:00Z,1167155.6634760108,US workers in trad_transmission_and_distribution (td),td:trad_transmission_and_distribution 2024
+doe_useer_employment,useer2026:US:td:trad_transmission_and_distribution:total,employment,2025-01-01T00:00:00Z,1192430.127707098,US workers in trad_transmission_and_distribution (td),td:trad_transmission_and_distribution 2025
+doe_useer_employment,useer2026:US:ee:certified_heating_ventilation_and_cooling_hvac_except_for_air_source_or_ground_source_heat_pumps:total,employment,2024-01-01T00:00:00Z,202719.98168325983,US workers in certified_heating_ventilation_and_cooling_hvac_except_for_air_source_or_ground_source_heat_pumps (ee),ee:certified_heating_ventilation_and_cooling_hvac_except_for_air_source_or_ground_source_heat_pumps 2024
+doe_useer_employment,useer2026:US:ee:certified_heating_ventilation_and_cooling_hvac_except_for_air_source_or_ground_source_heat_pumps:total,employment,2025-01-01T00:00:00Z,218967.6374964433,US workers in certified_heating_ventilation_and_cooling_hvac_except_for_air_source_or_ground_source_heat_pumps (ee),ee:certified_heating_ventilation_and_cooling_hvac_except_for_air_source_or_ground_source_heat_pumps 2025
+doe_useer_employment,useer2026:US:ee:other_led_cfl_and_efficient_lighting:total,employment,2024-01-01T00:00:00Z,222060.7277955515,US workers in other_led_cfl_and_efficient_lighting (ee),ee:other_led_cfl_and_efficient_lighting 2024
+doe_useer_employment,useer2026:US:ee:other_led_cfl_and_efficient_lighting:total,employment,2025-01-01T00:00:00Z,226869.91589260148,US workers in other_led_cfl_and_efficient_lighting (ee),ee:other_led_cfl_and_efficient_lighting 2025
+doe_useer_employment,useer2026:US:td:smart_grid:total,employment,2024-01-01T00:00:00Z,27219.77576687989,US workers in smart_grid (td),td:smart_grid 2024
+doe_useer_employment,useer2026:US:td:smart_grid:total,employment,2025-01-01T00:00:00Z,31954.686413662013,US workers in smart_grid (td),td:smart_grid 2025
+doe_useer_employment,useer2026:US:epg:coal:total,employment,2024-01-01T00:00:00Z,60440.762059287445,US workers in coal (epg),epg:coal 2024
+doe_useer_employment,useer2026:US:epg:coal:total,employment,2025-01-01T00:00:00Z,63285.948148650285,US workers in coal (epg),epg:coal 2025
+doe_useer_employment,useer2026:US:fuels:onshore_petroleum:total,employment,2024-01-01T00:00:00Z,458935.8083074442,US workers in onshore_petroleum (fuels),fuels:onshore_petroleum 2024
+doe_useer_employment,useer2026:US:fuels:onshore_petroleum:total,employment,2025-01-01T00:00:00Z,445387.597635095,US workers in onshore_petroleum (fuels),fuels:onshore_petroleum 2025
+doe_useer_employment,useer2026:US:ee:traditional_hvac_goods_control_systems_and_services:total,employment,2024-01-01T00:00:00Z,609315.5510218741,US workers in traditional_hvac_goods_control_systems_and_services (ee),ee:traditional_hvac_goods_control_systems_and_services 2024
+doe_useer_employment,useer2026:US:ee:traditional_hvac_goods_control_systems_and_services:total,employment,2025-01-01T00:00:00Z,582350.5690381437,US workers in traditional_hvac_goods_control_systems_and_services (ee),ee:traditional_hvac_goods_control_systems_and_services 2025
+doe_useer_employment,useer2026:US:mvcp:motor_vehicles_component_parts:total,employment,2024-01-01T00:00:00Z,1198472.4374449805,US workers in motor_vehicles_component_parts (mvcp),mvcp:motor_vehicles_component_parts 2024
+doe_useer_employment,useer2026:US:mvcp:motor_vehicles_component_parts:total,employment,2025-01-01T00:00:00Z,1153358.6130679029,US workers in motor_vehicles_component_parts (mvcp),mvcp:motor_vehicles_component_parts 2025

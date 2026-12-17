@@ -1,0 +1,41 @@
+# Chain 920, q1118: Which Canadian province bought the most electricity from the US from January to July 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:52:09Z
+# Careful: Refused as asked: the Canada Energy Regulator's monthly trade held is Canada's with the US as a whole; by province it holds only exports, by year, to 2025. Canada's imports from (and exports to) the US, January to July of each year from 2010 (MWh), are given instead.
+# cer_electricity_trade: Retrieved: 20261023T050405Z (UTC) by warehouse/connectors/cer_electricity_trade.py (the workbook retrieved 2026-10-23T05:02:35Z)
+# cer_electricity_trade: Source: cer:electricity_trade_summary Canada Energy Regulator, Electricity Trade Summary (compiled from the CER's monthly Commodity Statistics), https://www.cer-rec.gc.ca/en/data-analysis/energy-commodities/electricity/statistics/electricity-trade-summary/
+# cer_electricity_trade: File holds 1136 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+cer_electricity_trade,cer_trade:CA,imports,2010-01-01T00:00:00Z,9410212.992999999,"imports, January to July (MWh)",2010
+cer_electricity_trade,cer_trade:CA,imports,2011-01-01T00:00:00Z,9741303.702000001,"imports, January to July (MWh)",2011
+cer_electricity_trade,cer_trade:CA,imports,2012-01-01T00:00:00Z,6747061.352999999,"imports, January to July (MWh)",2012
+cer_electricity_trade,cer_trade:CA,imports,2013-01-01T00:00:00Z,6423960.9,"imports, January to July (MWh)",2013
+cer_electricity_trade,cer_trade:CA,imports,2014-01-01T00:00:00Z,8828024.039299998,"imports, January to July (MWh)",2014
+cer_electricity_trade,cer_trade:CA,imports,2015-01-01T00:00:00Z,5343049.875700001,"imports, January to July (MWh)",2015
+cer_electricity_trade,cer_trade:CA,imports,2016-01-01T00:00:00Z,5391435.3085,"imports, January to July (MWh)",2016
+cer_electricity_trade,cer_trade:CA,imports,2017-01-01T00:00:00Z,6597695.7365,"imports, January to July (MWh)",2017
+cer_electricity_trade,cer_trade:CA,imports,2018-01-01T00:00:00Z,8087314.449099999,"imports, January to July (MWh)",2018
+cer_electricity_trade,cer_trade:CA,imports,2019-01-01T00:00:00Z,8485259.171799999,"imports, January to July (MWh)",2019
+cer_electricity_trade,cer_trade:CA,imports,2020-01-01T00:00:00Z,6099880.4823,"imports, January to July (MWh)",2020
+cer_electricity_trade,cer_trade:CA,imports,2021-01-01T00:00:00Z,6340483.4488,"imports, January to July (MWh)",2021
+cer_electricity_trade,cer_trade:CA,imports,2022-01-01T00:00:00Z,9014445.666100001,"imports, January to July (MWh)",2022
+cer_electricity_trade,cer_trade:CA,imports,2023-01-01T00:00:00Z,10393797.306400001,"imports, January to July (MWh)",2023
+cer_electricity_trade,cer_trade:CA,imports,2024-01-01T00:00:00Z,15455527.543800002,"imports, January to July (MWh)",2024
+cer_electricity_trade,cer_trade:CA,imports,2025-01-01T00:00:00Z,13043030.1607,"imports, January to July (MWh)",2025
+cer_electricity_trade,cer_trade:CA,imports,2026-01-01T00:00:00Z,12517108.3453,"imports, January to July (MWh)",2026
+cer_electricity_trade,cer_trade:CA,exports,2010-01-01T00:00:00Z,28487053.169,"exports, January to July (MWh)",2010
+cer_electricity_trade,cer_trade:CA,exports,2011-01-01T00:00:00Z,30675592.361,"exports, January to July (MWh)",2011
+cer_electricity_trade,cer_trade:CA,exports,2012-01-01T00:00:00Z,33519755.915000003,"exports, January to July (MWh)",2012
+cer_electricity_trade,cer_trade:CA,exports,2013-01-01T00:00:00Z,36549939.94709999,"exports, January to July (MWh)",2013
+cer_electricity_trade,cer_trade:CA,exports,2014-01-01T00:00:00Z,32701323.097599998,"exports, January to July (MWh)",2014
+cer_electricity_trade,cer_trade:CA,exports,2015-01-01T00:00:00Z,40678659.9297,"exports, January to July (MWh)",2015
+cer_electricity_trade,cer_trade:CA,exports,2016-01-01T00:00:00Z,41750700.522199996,"exports, January to July (MWh)",2016
+cer_electricity_trade,cer_trade:CA,exports,2017-01-01T00:00:00Z,43411103.7235,"exports, January to July (MWh)",2017
+cer_electricity_trade,cer_trade:CA,exports,2018-01-01T00:00:00Z,37029473.095599994,"exports, January to July (MWh)",2018
+cer_electricity_trade,cer_trade:CA,exports,2019-01-01T00:00:00Z,33368777.7523,"exports, January to July (MWh)",2019
+cer_electricity_trade,cer_trade:CA,exports,2020-01-01T00:00:00Z,39899715.742000006,"exports, January to July (MWh)",2020
+cer_electricity_trade,cer_trade:CA,exports,2021-01-01T00:00:00Z,36338637.1294,"exports, January to July (MWh)",2021
+cer_electricity_trade,cer_trade:CA,exports,2022-01-01T00:00:00Z,37671771.6075,"exports, January to July (MWh)",2022
+cer_electricity_trade,cer_trade:CA,exports,2023-01-01T00:00:00Z,32939050.6304,"exports, January to July (MWh)",2023
+cer_electricity_trade,cer_trade:CA,exports,2024-01-01T00:00:00Z,20479098.5564,"exports, January to July (MWh)",2024
+cer_electricity_trade,cer_trade:CA,exports,2025-01-01T00:00:00Z,21475985.5814,"exports, January to July (MWh)",2025
+cer_electricity_trade,cer_trade:CA,exports,2026-01-01T00:00:00Z,28494808.3619,"exports, January to July (MWh)",2026

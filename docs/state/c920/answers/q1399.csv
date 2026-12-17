@@ -1,0 +1,63 @@
+# Chain 920, q1399: In how many European Union countries was more electricity available for use in January 2026 than in January 2025?
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T06:09:07Z
+# Careful: Eurostat's monthly electricity available for the internal market (nrg_cb_em, AIM: production plus imports less exports), MWh, January 2026 against January 2025, the 27 EU countries. Monthly figures are Eurostat's first and are revised.
+# eurostat_electricity_monthly: Retrieved: 20261024T021336Z (UTC) by warehouse/connectors/eurostat_electricity_monthly.py; nrg_cb_pem retrieved 2026-10-24T02:05:57Z, nrg_cb_em 2026-10-24T02:05:25Z; Eurostat's last update 23/10/26 23:00:00
+# eurostat_electricity_monthly: Source: eurostat:nrg_cb_pem_nrg_cb_em Eurostat, Net electricity generation by type of fuel, monthly data (nrg_cb_pem) and Supply, transformation and consumption of electricity, monthly data (nrg_cb_em), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table
+# eurostat_electricity_monthly: File holds 130025 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eurostat_electricity_monthly,eurostat_elec:AT,flow:AIM,2025-01-01T00:00:00Z,6366069.0,"Austria: electricity available for the internal market, January 2025 (MWh)",AT 2025
+eurostat_electricity_monthly,eurostat_elec:AT,flow:AIM,2026-01-01T00:00:00Z,6852225.0,"Austria: electricity available for the internal market, January 2026 (MWh)",AT 2026
+eurostat_electricity_monthly,eurostat_elec:BE,flow:AIM,2025-01-01T00:00:00Z,7469964.0,"Belgium: electricity available for the internal market, January 2025 (MWh)",BE 2025
+eurostat_electricity_monthly,eurostat_elec:BE,flow:AIM,2026-01-01T00:00:00Z,7288207.0,"Belgium: electricity available for the internal market, January 2026 (MWh)",BE 2026
+eurostat_electricity_monthly,eurostat_elec:BG,flow:AIM,2025-01-01T00:00:00Z,3405505.0,"Bulgaria: electricity available for the internal market, January 2025 (MWh)",BG 2025
+eurostat_electricity_monthly,eurostat_elec:BG,flow:AIM,2026-01-01T00:00:00Z,3701867.0,"Bulgaria: electricity available for the internal market, January 2026 (MWh)",BG 2026
+eurostat_electricity_monthly,eurostat_elec:CY,flow:AIM,2025-01-01T00:00:00Z,445071.0,"Cyprus: electricity available for the internal market, January 2025 (MWh)",CY 2025
+eurostat_electricity_monthly,eurostat_elec:CY,flow:AIM,2026-01-01T00:00:00Z,519770.0,"Cyprus: electricity available for the internal market, January 2026 (MWh)",CY 2026
+eurostat_electricity_monthly,eurostat_elec:CZ,flow:AIM,2025-01-01T00:00:00Z,5831596.0,"Czechia: electricity available for the internal market, January 2025 (MWh)",CZ 2025
+eurostat_electricity_monthly,eurostat_elec:CZ,flow:AIM,2026-01-01T00:00:00Z,6236954.0,"Czechia: electricity available for the internal market, January 2026 (MWh)",CZ 2026
+eurostat_electricity_monthly,eurostat_elec:DE,flow:AIM,2025-01-01T00:00:00Z,39002985.0,"Germany: electricity available for the internal market, January 2025 (MWh)",DE 2025
+eurostat_electricity_monthly,eurostat_elec:DE,flow:AIM,2026-01-01T00:00:00Z,40147488.0,"Germany: electricity available for the internal market, January 2026 (MWh)",DE 2026
+eurostat_electricity_monthly,eurostat_elec:DK,flow:AIM,2025-01-01T00:00:00Z,3565713.0,"Denmark: electricity available for the internal market, January 2025 (MWh)",DK 2025
+eurostat_electricity_monthly,eurostat_elec:DK,flow:AIM,2026-01-01T00:00:00Z,4007067.0,"Denmark: electricity available for the internal market, January 2026 (MWh)",DK 2026
+eurostat_electricity_monthly,eurostat_elec:EE,flow:AIM,2025-01-01T00:00:00Z,822080.0,"Estonia: electricity available for the internal market, January 2025 (MWh)",EE 2025
+eurostat_electricity_monthly,eurostat_elec:EE,flow:AIM,2026-01-01T00:00:00Z,958574.0,"Estonia: electricity available for the internal market, January 2026 (MWh)",EE 2026
+eurostat_electricity_monthly,eurostat_elec:EL,flow:AIM,2025-01-01T00:00:00Z,4179129.0,"Greece: electricity available for the internal market, January 2025 (MWh)",EL 2025
+eurostat_electricity_monthly,eurostat_elec:EL,flow:AIM,2026-01-01T00:00:00Z,4397950.0,"Greece: electricity available for the internal market, January 2026 (MWh)",EL 2026
+eurostat_electricity_monthly,eurostat_elec:ES,flow:AIM,2025-01-01T00:00:00Z,20749956.0,"Spain: electricity available for the internal market, January 2025 (MWh)",ES 2025
+eurostat_electricity_monthly,eurostat_elec:ES,flow:AIM,2026-01-01T00:00:00Z,21807440.0,"Spain: electricity available for the internal market, January 2026 (MWh)",ES 2026
+eurostat_electricity_monthly,eurostat_elec:FI,flow:AIM,2025-01-01T00:00:00Z,8203550.0,"Finland: electricity available for the internal market, January 2025 (MWh)",FI 2025
+eurostat_electricity_monthly,eurostat_elec:FI,flow:AIM,2026-01-01T00:00:00Z,9274561.0,"Finland: electricity available for the internal market, January 2026 (MWh)",FI 2026
+eurostat_electricity_monthly,eurostat_elec:FR,flow:AIM,2025-01-01T00:00:00Z,45473482.0,"France: electricity available for the internal market, January 2025 (MWh)",FR 2025
+eurostat_electricity_monthly,eurostat_elec:FR,flow:AIM,2026-01-01T00:00:00Z,46218724.0,"France: electricity available for the internal market, January 2026 (MWh)",FR 2026
+eurostat_electricity_monthly,eurostat_elec:HR,flow:AIM,2025-01-01T00:00:00Z,1582908.0,"Croatia: electricity available for the internal market, January 2025 (MWh)",HR 2025
+eurostat_electricity_monthly,eurostat_elec:HR,flow:AIM,2026-01-01T00:00:00Z,1685891.0,"Croatia: electricity available for the internal market, January 2026 (MWh)",HR 2026
+eurostat_electricity_monthly,eurostat_elec:HU,flow:AIM,2025-01-01T00:00:00Z,4099579.0,"Hungary: electricity available for the internal market, January 2025 (MWh)",HU 2025
+eurostat_electricity_monthly,eurostat_elec:HU,flow:AIM,2026-01-01T00:00:00Z,4417717.0,"Hungary: electricity available for the internal market, January 2026 (MWh)",HU 2026
+eurostat_electricity_monthly,eurostat_elec:IE,flow:AIM,2025-01-01T00:00:00Z,3017550.0,"Ireland: electricity available for the internal market, January 2025 (MWh)",IE 2025
+eurostat_electricity_monthly,eurostat_elec:IE,flow:AIM,2026-01-01T00:00:00Z,3187959.0,"Ireland: electricity available for the internal market, January 2026 (MWh)",IE 2026
+eurostat_electricity_monthly,eurostat_elec:IT,flow:AIM,2025-01-01T00:00:00Z,27000000.0,"Italy: electricity available for the internal market, January 2025 (MWh)",IT 2025
+eurostat_electricity_monthly,eurostat_elec:IT,flow:AIM,2026-01-01T00:00:00Z,28041000.0,"Italy: electricity available for the internal market, January 2026 (MWh)",IT 2026
+eurostat_electricity_monthly,eurostat_elec:LT,flow:AIM,2025-01-01T00:00:00Z,1006570.0,"Lithuania: electricity available for the internal market, January 2025 (MWh)",LT 2025
+eurostat_electricity_monthly,eurostat_elec:LT,flow:AIM,2026-01-01T00:00:00Z,1313809.0,"Lithuania: electricity available for the internal market, January 2026 (MWh)",LT 2026
+eurostat_electricity_monthly,eurostat_elec:LU,flow:AIM,2025-01-01T00:00:00Z,553205.0,"Luxembourg: electricity available for the internal market, January 2025 (MWh)",LU 2025
+eurostat_electricity_monthly,eurostat_elec:LU,flow:AIM,2026-01-01T00:00:00Z,523973.0,"Luxembourg: electricity available for the internal market, January 2026 (MWh)",LU 2026
+eurostat_electricity_monthly,eurostat_elec:LV,flow:AIM,2025-01-01T00:00:00Z,655000.0,"Latvia: electricity available for the internal market, January 2025 (MWh)",LV 2025
+eurostat_electricity_monthly,eurostat_elec:LV,flow:AIM,2026-01-01T00:00:00Z,780000.0,"Latvia: electricity available for the internal market, January 2026 (MWh)",LV 2026
+eurostat_electricity_monthly,eurostat_elec:MT,flow:AIM,2025-01-01T00:00:00Z,227518.0,"Malta: electricity available for the internal market, January 2025 (MWh)",MT 2025
+eurostat_electricity_monthly,eurostat_elec:MT,flow:AIM,2026-01-01T00:00:00Z,245767.0,"Malta: electricity available for the internal market, January 2026 (MWh)",MT 2026
+eurostat_electricity_monthly,eurostat_elec:NL,flow:AIM,2025-01-01T00:00:00Z,10791137.0,"the Netherlands: electricity available for the internal market, January 2025 (MWh)",NL 2025
+eurostat_electricity_monthly,eurostat_elec:NL,flow:AIM,2026-01-01T00:00:00Z,11228453.0,"the Netherlands: electricity available for the internal market, January 2026 (MWh)",NL 2026
+eurostat_electricity_monthly,eurostat_elec:PL,flow:AIM,2025-01-01T00:00:00Z,13508659.0,"Poland: electricity available for the internal market, January 2025 (MWh)",PL 2025
+eurostat_electricity_monthly,eurostat_elec:PL,flow:AIM,2026-01-01T00:00:00Z,14098359.0,"Poland: electricity available for the internal market, January 2026 (MWh)",PL 2026
+eurostat_electricity_monthly,eurostat_elec:PT,flow:AIM,2025-01-01T00:00:00Z,4845603.0,"Portugal: electricity available for the internal market, January 2025 (MWh)",PT 2025
+eurostat_electricity_monthly,eurostat_elec:PT,flow:AIM,2026-01-01T00:00:00Z,5209494.0,"Portugal: electricity available for the internal market, January 2026 (MWh)",PT 2026
+eurostat_electricity_monthly,eurostat_elec:RO,flow:AIM,2025-01-01T00:00:00Z,4579000.0,"Romania: electricity available for the internal market, January 2025 (MWh)",RO 2025
+eurostat_electricity_monthly,eurostat_elec:RO,flow:AIM,2026-01-01T00:00:00Z,4860000.0,"Romania: electricity available for the internal market, January 2026 (MWh)",RO 2026
+eurostat_electricity_monthly,eurostat_elec:SE,flow:AIM,2025-01-01T00:00:00Z,13122945.0,"Sweden: electricity available for the internal market, January 2025 (MWh)",SE 2025
+eurostat_electricity_monthly,eurostat_elec:SE,flow:AIM,2026-01-01T00:00:00Z,14173728.0,"Sweden: electricity available for the internal market, January 2026 (MWh)",SE 2026
+eurostat_electricity_monthly,eurostat_elec:SI,flow:AIM,2025-01-01T00:00:00Z,1160250.0,"Slovenia: electricity available for the internal market, January 2025 (MWh)",SI 2025
+eurostat_electricity_monthly,eurostat_elec:SI,flow:AIM,2026-01-01T00:00:00Z,1278406.0,"Slovenia: electricity available for the internal market, January 2026 (MWh)",SI 2026
+eurostat_electricity_monthly,eurostat_elec:SK,flow:AIM,2025-01-01T00:00:00Z,2111000.0,"Slovakia: electricity available for the internal market, January 2025 (MWh)",SK 2025
+eurostat_electricity_monthly,eurostat_elec:SK,flow:AIM,2026-01-01T00:00:00Z,2317000.0,"Slovakia: electricity available for the internal market, January 2026 (MWh)",SK 2026
+eurostat_electricity_monthly,eurostat_elec:EU27_2020,flow:AIM,2025-01-01T00:00:00Z,233776025.0,"the EU: electricity available for the internal market, January 2025 (MWh)",EU27_2020 2025
+eurostat_electricity_monthly,eurostat_elec:EU27_2020,flow:AIM,2026-01-01T00:00:00Z,244772382.0,"the EU: electricity available for the internal market, January 2026 (MWh)",EU27_2020 2026

@@ -1,0 +1,14 @@
+# Chain 920, q1300: How much of Ontario's electricity came from wind from 1 January to 22 October 2026, against the same days of each year from 2020?
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T04:03:25Z
+# Careful: IESO's hourly output of the generators it dispatches, by fuel, 1 January to 22 October in Ontario's time; wind over the sum of every fuel. Generators embedded in local distribution systems, much of Ontario's rooftop and small solar, are not in it.
+# ieso_generation_fuel_hourly: Retrieved: 20261024T020132Z (UTC) by warehouse/connectors/ieso_genfuel.py; one file a year
+# ieso_generation_fuel_hourly: Source: ieso:gen_output_by_fuel_hourly IESO, Generator Output by Fuel Type Hourly Report, https://reports-public.ieso.ca/public/GenOutputbyFuelHourly/
+# ieso_generation_fuel_hourly: File holds 371781 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ieso_generation_fuel_hourly,ieso:ontario,wind_share_jan1_oct22,2020-01-01T00:00:00Z,7.471350566311128,"Ontario: wind's share of generator output, 1 January to 22 October (percent)",2020
+ieso_generation_fuel_hourly,ieso:ontario,wind_share_jan1_oct22,2021-01-01T00:00:00Z,7.751182921967059,"Ontario: wind's share of generator output, 1 January to 22 October (percent)",2021
+ieso_generation_fuel_hourly,ieso:ontario,wind_share_jan1_oct22,2022-01-01T00:00:00Z,8.82243742140274,"Ontario: wind's share of generator output, 1 January to 22 October (percent)",2022
+ieso_generation_fuel_hourly,ieso:ontario,wind_share_jan1_oct22,2023-01-01T00:00:00Z,7.734936889294055,"Ontario: wind's share of generator output, 1 January to 22 October (percent)",2023
+ieso_generation_fuel_hourly,ieso:ontario,wind_share_jan1_oct22,2024-01-01T00:00:00Z,7.905506865735261,"Ontario: wind's share of generator output, 1 January to 22 October (percent)",2024
+ieso_generation_fuel_hourly,ieso:ontario,wind_share_jan1_oct22,2025-01-01T00:00:00Z,8.058797530542794,"Ontario: wind's share of generator output, 1 January to 22 October (percent)",2025
+ieso_generation_fuel_hourly,ieso:ontario,wind_share_jan1_oct22,2026-01-01T00:00:00Z,7.603727630566573,"Ontario: wind's share of generator output, 1 January to 22 October (percent)",2026

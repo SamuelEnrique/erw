@@ -1,0 +1,19 @@
+# Chain 920, q1236: How much electricity did Scotland send to the rest of the UK in 2025, against 2010?
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T03:02:12Z
+# Careful: DESNZ's electricity generation and supply in Scotland, Wales, Northern Ireland and England: electricity transferred from Scotland to England net of what came back, and to Northern Ireland, MWh (GWh times 1,000); Scotland's total consumption beside. 2025's figures are DESNZ's first.
+# desnz_uk_nations_electricity_annual: Retrieved: 20261025T115017Z (UTC) by warehouse/connectors/desnz_uk_nations_electricity.py; the workbook retrieved 2026-10-25T11:46:03Z; last modified 2026-09-28T13:31:54Z
+# desnz_uk_nations_electricity_annual: Source: desnz:electricity_generation_supply_nations_2026 Department for Energy Security and Net Zero, Electricity generation and supply in Scotland, Wales, Northern Ireland and England, 2004 to 2025: data tables (Energy Trends, September 2026)
+# desnz_uk_nations_electricity_annual: File holds 4167 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_nations_electricity_annual,desnz:scotland:consumption_total,consumption,2010-01-01T00:00:00Z,33143586.5,Total electricity consumed,consumption_total 2010
+desnz_uk_nations_electricity_annual,desnz:scotland:consumption_total,consumption,2020-01-01T00:00:00Z,27933339.7,Total electricity consumed,consumption_total 2020
+desnz_uk_nations_electricity_annual,desnz:scotland:consumption_total,consumption,2025-01-01T00:00:00Z,27997217.332,Total electricity consumed,consumption_total 2025
+desnz_uk_nations_electricity_annual,desnz:scotland:transfer_to_england,net_transfers,2010-01-01T00:00:00Z,7998034.0,Electricity transferred to England (net of receipts),transfer_to_england 2010
+desnz_uk_nations_electricity_annual,desnz:scotland:transfer_to_england,net_transfers,2020-01-01T00:00:00Z,19050301.5,Electricity transferred to England (net of receipts),transfer_to_england 2020
+desnz_uk_nations_electricity_annual,desnz:scotland:transfer_to_england,net_transfers,2025-01-01T00:00:00Z,18518766.0,Electricity transferred to England (net of receipts),transfer_to_england 2025
+desnz_uk_nations_electricity_annual,desnz:scotland:transfer_to_europe,net_transfers,2010-01-01T00:00:00Z,0.0,Electricity transferred to Europe (net of receipts),transfer_to_europe 2010
+desnz_uk_nations_electricity_annual,desnz:scotland:transfer_to_europe,net_transfers,2020-01-01T00:00:00Z,0.0,Electricity transferred to Europe (net of receipts),transfer_to_europe 2020
+desnz_uk_nations_electricity_annual,desnz:scotland:transfer_to_europe,net_transfers,2025-01-01T00:00:00Z,0.0,Electricity transferred to Europe (net of receipts),transfer_to_europe 2025
+desnz_uk_nations_electricity_annual,desnz:scotland:transfer_to_northern_ireland,net_transfers,2010-01-01T00:00:00Z,2297442.9,Electricity transferred to Northern Ireland (net of receipts),transfer_to_northern_ireland 2010
+desnz_uk_nations_electricity_annual,desnz:scotland:transfer_to_northern_ireland,net_transfers,2020-01-01T00:00:00Z,296407.0,Electricity transferred to Northern Ireland (net of receipts),transfer_to_northern_ireland 2020
+desnz_uk_nations_electricity_annual,desnz:scotland:transfer_to_northern_ireland,net_transfers,2025-01-01T00:00:00Z,2232309.0,Electricity transferred to Northern Ireland (net of receipts),transfer_to_northern_ireland 2025

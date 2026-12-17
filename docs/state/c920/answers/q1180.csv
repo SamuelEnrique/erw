@@ -1,0 +1,15 @@
+# Chain 920, q1180: How much electricity did Liechtenstein use in 2025, against 1985, and how much of what it made came from the sun?
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T02:03:31Z
+# Careful: Amt fuer Statistik Liechtenstein, Energie 2025, Tabelle 5: production, imports, exports and consumption, MWh, 1985 to 2025; the counting of solar in production changed in 2022. Production is one figure, so its solar part cannot be said from it.
+# asli_liechtenstein_electricity_annual: Retrieved: 20261025T065201Z (UTC) by warehouse/connectors/asli_liechtenstein_electricity.py; the workbook retrieved 2026-10-25T06:49:03Z
+# asli_liechtenstein_electricity_annual: Source: asli_li:energie_2025_tabelle5 Amt fuer Statistik Liechtenstein, Energie 2025, Tabelle 5: Stromproduktion und -verbrauch seit 1985 (CC BY 4.0)
+# asli_liechtenstein_electricity_annual: File holds 164 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+asli_liechtenstein_electricity_annual,asli:li:consumption,consumption,1985-01-01T00:00:00Z,172982.0,Liechtenstein's consumption (MWh),1985
+asli_liechtenstein_electricity_annual,asli:li:consumption,consumption,2025-01-01T00:00:00Z,407584.697,Liechtenstein's consumption (MWh),2025
+asli_liechtenstein_electricity_annual,asli:li:exports,exports,1985-01-01T00:00:00Z,349.0,Liechtenstein's exports (MWh),1985
+asli_liechtenstein_electricity_annual,asli:li:exports,exports,2025-01-01T00:00:00Z,0.0,Liechtenstein's exports (MWh),2025
+asli_liechtenstein_electricity_annual,asli:li:imports,imports,1985-01-01T00:00:00Z,124453.0,Liechtenstein's imports (MWh),1985
+asli_liechtenstein_electricity_annual,asli:li:imports,imports,2025-01-01T00:00:00Z,271226.0,Liechtenstein's imports (MWh),2025
+asli_liechtenstein_electricity_annual,asli:li:production,generation,1985-01-01T00:00:00Z,48878.0,Liechtenstein's production (MWh),1985
+asli_liechtenstein_electricity_annual,asli:li:production,generation,2025-01-01T00:00:00Z,136358.697,Liechtenstein's production (MWh),2025

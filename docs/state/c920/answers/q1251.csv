@@ -1,0 +1,17 @@
+# Chain 920, q1251: Which crude oil sold for the most a barrel in October 2026, which for the least, and how far apart were they?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
+# Careful: EIA's crude oil prices by stream: first purchase prices of US streams (what producers were paid) and landed costs of imported streams; dollars a barrel. October 2026 holds only refiners' acquisition costs, so September 2026, the newest month with streams, stands in. The two kinds of price are not set against each other.
+# eia_crude_stream_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261204T161524Z-github (2026-12-04T16:15:24Z); that run's own header of the table follows
+# eia_crude_stream_prices: Retrieved: 20261204T152358Z (UTC) by warehouse/connectors/eia_board.py
+# eia_crude_stream_prices: Source: eia:petroleum/pri/dfp2:streams EIA, Domestic Crude Oil First Purchase Prices for Selected Crude Streams, https://www.eia.gov/dnav/pet/pet_pri_dfp2_k_m.htm
+table,entity,variable,ts_utc,value,role,label
+eia_crude_stream_prices,eia:F003075793,first_purchase_price,2026-09-01T00:00:00Z,95.92,Mars Blend: first_purchase_price (USD a barrel),Mars Blend
+eia_crude_stream_prices,eia:F003075773,first_purchase_price,2026-09-01T00:00:00Z,99.77,Light Louisiana Sweet: first_purchase_price (USD a barrel),Light Louisiana Sweet
+eia_crude_stream_prices,eia:ICA2440008,landed_cost,2026-09-01T00:00:00Z,80.78,Canadian Bow River Heavy: landed_cost (USD a barrel),Canadian Bow River Heavy
+eia_crude_stream_prices,eia:F003048633,first_purchase_price,2026-09-01T00:00:00Z,93.8,West Texas Sour: first_purchase_price (USD a barrel),West Texas Sour
+eia_crude_stream_prices,eia:I19263000008,landed_cost,2026-09-01T00:00:00Z,82.92,Canadian Light Sour Blend: landed_cost (USD a barrel),Canadian Light Sour Blend
+eia_crude_stream_prices,eia:F005071__3,first_purchase_price,2026-09-01T00:00:00Z,90.36,Alaska North Slope: first_purchase_price (USD a barrel),Alaska North Slope
+eia_crude_stream_prices,eia:I61339000008,landed_cost,2026-09-01T00:00:00Z,85.61,Venezuelan Merey: landed_cost (USD a barrel),Venezuelan Merey
+eia_crude_stream_prices,eia:F003048623,first_purchase_price,2026-09-01T00:00:00Z,96.95,West Texas Intermediate: first_purchase_price (USD a barrel),West Texas Intermediate
+eia_crude_stream_prices,eia:F003075783,first_purchase_price,2026-09-01T00:00:00Z,95.58,Heavy Louisiana Sweet: first_purchase_price (USD a barrel),Heavy Louisiana Sweet
+eia_crude_stream_prices,eia:F004056693,first_purchase_price,2026-09-01T00:00:00Z,94.71,Wyoming Sweet: first_purchase_price (USD a barrel),Wyoming Sweet

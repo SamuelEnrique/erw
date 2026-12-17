@@ -1,0 +1,70 @@
+# Chain 920, q1181: In which grid's area was December 2025 colder than the Decembers of 2019 to 2024, by the month's mean temperature, and by how much?
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
+# Careful: NOAA's hourly readings (ISD-Lite) at five airports a grid, weighted as the ERW weights them, degrees F; December's mean over its hours held (UTC hours), 2019 to 2025; 2025 against the mean of the six Decembers before. Five airports stand for each grid's area, not every place in it. December 2026 is not complete and is not compared.
+# noaa_grid_weather_hourly: Retrieved: 20261215T045043Z (UTC) by warehouse/connectors/noaa_grid_weather.py
+# noaa_grid_weather_hourly: Source: noaa:isd_lite NOAA National Centers for Environmental Information, Integrated Surface Database, ISD-Lite, https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_grid_weather_hourly: Source: noaa:lcd_v2 NOAA National Centers for Environmental Information, Local Climatological Data version 2, https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+table,entity,variable,ts_utc,value,role,label
+noaa_grid_weather_hourly,iso:caiso,temperature_f,2019-12-01T00:00:00Z,56.891881720430106,December's mean of the hourly temperatures held (degF),caiso 2019 (744 hours)
+noaa_grid_weather_hourly,iso:caiso,temperature_f,2020-12-01T00:00:00Z,56.29518817204301,December's mean of the hourly temperatures held (degF),caiso 2020 (744 hours)
+noaa_grid_weather_hourly,iso:caiso,temperature_f,2021-12-01T00:00:00Z,53.6591935483871,December's mean of the hourly temperatures held (degF),caiso 2021 (744 hours)
+noaa_grid_weather_hourly,iso:caiso,temperature_f,2022-12-01T00:00:00Z,54.393668478260864,December's mean of the hourly temperatures held (degF),caiso 2022 (736 hours)
+noaa_grid_weather_hourly,iso:caiso,temperature_f,2023-12-01T00:00:00Z,58.45586021505377,December's mean of the hourly temperatures held (degF),caiso 2023 (744 hours)
+noaa_grid_weather_hourly,iso:caiso,temperature_f,2024-12-01T00:00:00Z,56.47679720279721,December's mean of the hourly temperatures held (degF),caiso 2024 (715 hours)
+noaa_grid_weather_hourly,iso:caiso,temperature_f,2025-12-01T00:00:00Z,58.17643817204301,December's mean of the hourly temperatures held (degF),caiso 2025 (744 hours)
+noaa_grid_weather_hourly,iso:caiso,temperature_f,2026-12-01T00:00:00Z,58.30975609756097,December's mean of the hourly temperatures held (degF),caiso 2026 (164 hours)
+noaa_grid_weather_hourly,iso:ercot,temperature_f,2019-12-01T00:00:00Z,54.0673252688172,December's mean of the hourly temperatures held (degF),ercot 2019 (744 hours)
+noaa_grid_weather_hourly,iso:ercot,temperature_f,2020-12-01T00:00:00Z,52.77122311827957,December's mean of the hourly temperatures held (degF),ercot 2020 (744 hours)
+noaa_grid_weather_hourly,iso:ercot,temperature_f,2021-12-01T00:00:00Z,63.889610215053764,December's mean of the hourly temperatures held (degF),ercot 2021 (744 hours)
+noaa_grid_weather_hourly,iso:ercot,temperature_f,2022-12-01T00:00:00Z,53.93337365591398,December's mean of the hourly temperatures held (degF),ercot 2022 (744 hours)
+noaa_grid_weather_hourly,iso:ercot,temperature_f,2023-12-01T00:00:00Z,55.38126344086022,December's mean of the hourly temperatures held (degF),ercot 2023 (744 hours)
+noaa_grid_weather_hourly,iso:ercot,temperature_f,2024-12-01T00:00:00Z,58.00732590529248,December's mean of the hourly temperatures held (degF),ercot 2024 (718 hours)
+noaa_grid_weather_hourly,iso:ercot,temperature_f,2025-12-01T00:00:00Z,56.56482526881721,December's mean of the hourly temperatures held (degF),ercot 2025 (744 hours)
+noaa_grid_weather_hourly,iso:ercot,temperature_f,2026-12-01T00:00:00Z,65.39603773584905,December's mean of the hourly temperatures held (degF),ercot 2026 (159 hours)
+noaa_grid_weather_hourly,iso:isone,temperature_f,2019-12-01T00:00:00Z,35.59760752688172,December's mean of the hourly temperatures held (degF),isone 2019 (744 hours)
+noaa_grid_weather_hourly,iso:isone,temperature_f,2020-12-01T00:00:00Z,36.05861559139785,December's mean of the hourly temperatures held (degF),isone 2020 (744 hours)
+noaa_grid_weather_hourly,iso:isone,temperature_f,2021-12-01T00:00:00Z,38.86236806495264,December's mean of the hourly temperatures held (degF),isone 2021 (739 hours)
+noaa_grid_weather_hourly,iso:isone,temperature_f,2022-12-01T00:00:00Z,36.52364247311828,December's mean of the hourly temperatures held (degF),isone 2022 (744 hours)
+noaa_grid_weather_hourly,iso:isone,temperature_f,2023-12-01T00:00:00Z,40.48730352303523,December's mean of the hourly temperatures held (degF),isone 2023 (738 hours)
+noaa_grid_weather_hourly,iso:isone,temperature_f,2024-12-01T00:00:00Z,34.76175,December's mean of the hourly temperatures held (degF),isone 2024 (720 hours)
+noaa_grid_weather_hourly,iso:isone,temperature_f,2025-12-01T00:00:00Z,31.498340486409155,December's mean of the hourly temperatures held (degF),isone 2025 (699 hours)
+noaa_grid_weather_hourly,iso:isone,temperature_f,2026-12-01T00:00:00Z,45.12335365853658,December's mean of the hourly temperatures held (degF),isone 2026 (164 hours)
+noaa_grid_weather_hourly,iso:miso,temperature_f,2019-12-01T00:00:00Z,33.11260752688172,December's mean of the hourly temperatures held (degF),miso 2019 (744 hours)
+noaa_grid_weather_hourly,iso:miso,temperature_f,2020-12-01T00:00:00Z,32.17786290322581,December's mean of the hourly temperatures held (degF),miso 2020 (744 hours)
+noaa_grid_weather_hourly,iso:miso,temperature_f,2021-12-01T00:00:00Z,36.24626344086022,December's mean of the hourly temperatures held (degF),miso 2021 (744 hours)
+noaa_grid_weather_hourly,iso:miso,temperature_f,2022-12-01T00:00:00Z,29.287943548387098,December's mean of the hourly temperatures held (degF),miso 2022 (744 hours)
+noaa_grid_weather_hourly,iso:miso,temperature_f,2023-12-01T00:00:00Z,39.581250000000004,December's mean of the hourly temperatures held (degF),miso 2023 (744 hours)
+noaa_grid_weather_hourly,iso:miso,temperature_f,2024-12-01T00:00:00Z,33.42670406732118,December's mean of the hourly temperatures held (degF),miso 2024 (713 hours)
+noaa_grid_weather_hourly,iso:miso,temperature_f,2025-12-01T00:00:00Z,27.681411290322583,December's mean of the hourly temperatures held (degF),miso 2025 (744 hours)
+noaa_grid_weather_hourly,iso:miso,temperature_f,2026-12-01T00:00:00Z,45.58914634146341,December's mean of the hourly temperatures held (degF),miso 2026 (164 hours)
+noaa_grid_weather_hourly,iso:nyiso,temperature_f,2019-12-01T00:00:00Z,37.49197580645161,December's mean of the hourly temperatures held (degF),nyiso 2019 (744 hours)
+noaa_grid_weather_hourly,iso:nyiso,temperature_f,2020-12-01T00:00:00Z,39.431424731182794,December's mean of the hourly temperatures held (degF),nyiso 2020 (744 hours)
+noaa_grid_weather_hourly,iso:nyiso,temperature_f,2021-12-01T00:00:00Z,43.172809139784945,December's mean of the hourly temperatures held (degF),nyiso 2021 (744 hours)
+noaa_grid_weather_hourly,iso:nyiso,temperature_f,2022-12-01T00:00:00Z,37.38282258064516,December's mean of the hourly temperatures held (degF),nyiso 2022 (744 hours)
+noaa_grid_weather_hourly,iso:nyiso,temperature_f,2023-12-01T00:00:00Z,43.086505376344086,December's mean of the hourly temperatures held (degF),nyiso 2023 (744 hours)
+noaa_grid_weather_hourly,iso:nyiso,temperature_f,2024-12-01T00:00:00Z,37.41817802503477,December's mean of the hourly temperatures held (degF),nyiso 2024 (719 hours)
+noaa_grid_weather_hourly,iso:nyiso,temperature_f,2025-12-01T00:00:00Z,32.89244623655914,December's mean of the hourly temperatures held (degF),nyiso 2025 (744 hours)
+noaa_grid_weather_hourly,iso:nyiso,temperature_f,2026-12-01T00:00:00Z,49.666280487804876,December's mean of the hourly temperatures held (degF),nyiso 2026 (164 hours)
+noaa_grid_weather_hourly,iso:pjm,temperature_f,2019-12-01T00:00:00Z,37.74872311827957,December's mean of the hourly temperatures held (degF),pjm 2019 (744 hours)
+noaa_grid_weather_hourly,iso:pjm,temperature_f,2020-12-01T00:00:00Z,37.086155913978494,December's mean of the hourly temperatures held (degF),pjm 2020 (744 hours)
+noaa_grid_weather_hourly,iso:pjm,temperature_f,2021-12-01T00:00:00Z,42.88786290322581,December's mean of the hourly temperatures held (degF),pjm 2021 (744 hours)
+noaa_grid_weather_hourly,iso:pjm,temperature_f,2022-12-01T00:00:00Z,34.968467741935484,December's mean of the hourly temperatures held (degF),pjm 2022 (744 hours)
+noaa_grid_weather_hourly,iso:pjm,temperature_f,2023-12-01T00:00:00Z,42.595255376344085,December's mean of the hourly temperatures held (degF),pjm 2023 (744 hours)
+noaa_grid_weather_hourly,iso:pjm,temperature_f,2024-12-01T00:00:00Z,37.25851182197496,December's mean of the hourly temperatures held (degF),pjm 2024 (719 hours)
+noaa_grid_weather_hourly,iso:pjm,temperature_f,2025-12-01T00:00:00Z,32.64334677419355,December's mean of the hourly temperatures held (degF),pjm 2025 (744 hours)
+noaa_grid_weather_hourly,iso:pjm,temperature_f,2026-12-01T00:00:00Z,48.765243902439025,December's mean of the hourly temperatures held (degF),pjm 2026 (164 hours)
+noaa_grid_weather_hourly,iso:spp,temperature_f,2019-12-01T00:00:00Z,38.79264784946236,December's mean of the hourly temperatures held (degF),spp 2019 (744 hours)
+noaa_grid_weather_hourly,iso:spp,temperature_f,2020-12-01T00:00:00Z,37.21040322580645,December's mean of the hourly temperatures held (degF),spp 2020 (744 hours)
+noaa_grid_weather_hourly,iso:spp,temperature_f,2021-12-01T00:00:00Z,45.162432795698926,December's mean of the hourly temperatures held (degF),spp 2021 (744 hours)
+noaa_grid_weather_hourly,iso:spp,temperature_f,2022-12-01T00:00:00Z,34.279637096774195,December's mean of the hourly temperatures held (degF),spp 2022 (744 hours)
+noaa_grid_weather_hourly,iso:spp,temperature_f,2023-12-01T00:00:00Z,41.6829435483871,December's mean of the hourly temperatures held (degF),spp 2023 (744 hours)
+noaa_grid_weather_hourly,iso:spp,temperature_f,2024-12-01T00:00:00Z,39.329763560500695,December's mean of the hourly temperatures held (degF),spp 2024 (719 hours)
+noaa_grid_weather_hourly,iso:spp,temperature_f,2025-12-01T00:00:00Z,38.733790322580646,December's mean of the hourly temperatures held (degF),spp 2025 (744 hours)
+noaa_grid_weather_hourly,iso:spp,temperature_f,2026-12-01T00:00:00Z,49.584024390243904,December's mean of the hourly temperatures held (degF),spp 2026 (164 hours)
+noaa_grid_weather_hourly,iso:caiso,temperature_f,2025-12-28T14:00:00Z,45.46,December 2025's coldest hour (degF),caiso
+noaa_grid_weather_hourly,iso:ercot,temperature_f,2025-12-15T13:00:00Z,32.64,December 2025's coldest hour (degF),ercot
+noaa_grid_weather_hourly,iso:isone,temperature_f,2025-12-05T12:00:00Z,11.3,December 2025's coldest hour (degF),isone
+noaa_grid_weather_hourly,iso:miso,temperature_f,2025-12-14T13:00:00Z,-0.34,December 2025's coldest hour (degF),miso
+noaa_grid_weather_hourly,iso:nyiso,temperature_f,2025-12-05T11:00:00Z,16.65,December 2025's coldest hour (degF),nyiso
+noaa_grid_weather_hourly,iso:pjm,temperature_f,2025-12-15T06:00:00Z,12.68,December 2025's coldest hour (degF),pjm
+noaa_grid_weather_hourly,iso:spp,temperature_f,2025-12-14T13:00:00Z,9.1,December 2025's coldest hour (degF),spp

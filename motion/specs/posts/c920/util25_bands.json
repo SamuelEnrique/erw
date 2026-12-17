@@ -1,0 +1,154 @@
+{
+ "id": "util25_bands",
+ "kind": "bars",
+ "title": "Utilities selling electricity to 100,000 homes or more, by what homes paid a kilowatt-hour, January to July 2019 and 2026",
+ "titleLines": 3,
+ "source": "Each utility's revenue from homes over the kilowatt-hours it sold them, January to July, summed over its states; the homes buying their electricity from the utility (where homes choose a supplier, the others are not in it); utilities selling to 100,000 homes or more; dollars as paid; 2026 preliminary. Source: U.S. Energy Information Administration, Form EIA-861M, via ERW (eia861m_utility_sales_monthly).",
+ "rows": [
+  {
+   "label": "under 15",
+   "value": 106,
+   "display": "106",
+   "tone": "mark",
+   "tick": true,
+   "name": "2019: 106 utilities at under 15 cents a kWh"
+  },
+  {
+   "label": "15 to 20",
+   "value": 17,
+   "display": "17",
+   "tone": "mark",
+   "tick": true,
+   "name": "2019: 17 utilities at 15 to 20 cents a kWh"
+  },
+  {
+   "label": "20 to 25",
+   "value": 8,
+   "display": "8",
+   "tone": "mark",
+   "tick": true,
+   "name": "2019: 8 utilities at 20 to 25 cents a kWh"
+  },
+  {
+   "label": "25 or more",
+   "value": 3,
+   "display": "3",
+   "tone": "mark",
+   "tick": true,
+   "name": "2019: 3 utilities at 25 or more cents a kWh"
+  },
+  {
+   "label": "under 15",
+   "value": 50,
+   "display": "50",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026: 50 utilities at under 15 cents a kWh"
+  },
+  {
+   "label": "15 to 20",
+   "value": 49,
+   "display": "49",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026: 49 utilities at 15 to 20 cents a kWh"
+  },
+  {
+   "label": "20 to 25",
+   "value": 19,
+   "display": "19",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026: 19 utilities at 20 to 25 cents a kWh"
+  },
+  {
+   "label": "25 or more",
+   "value": 19,
+   "display": "19",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026: 19 utilities at 25 or more cents a kWh"
+  }
+ ],
+ "yMax": 80,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 40,
+   "label": "40"
+  },
+  {
+   "v": 80,
+   "label": "80 utilities"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "utilities,"
+ },
+ "notes": [
+  {
+   "i": 1,
+   "dx": 0,
+   "dy": -10,
+   "tone": "mark",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "2019, cents a kWh"
+   ]
+  },
+  {
+   "i": 5,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "2026, cents a kWh"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1303",
+  "bands": [
+   "under 15",
+   "15 to 20",
+   "20 to 25",
+   "25 or more"
+  ],
+  "counts": {
+   "2019": [
+    106,
+    17,
+    8,
+    3
+   ],
+   "2026": [
+    50,
+    49,
+    19,
+    19
+   ]
+  }
+ }
+}

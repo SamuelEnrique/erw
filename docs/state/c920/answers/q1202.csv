@@ -1,0 +1,20 @@
+# Chain 920, q1202: How much of America's commercial floor space was heated mainly with natural gas in 2018, against electricity?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
+# Careful: EIA's Commercial Buildings Energy Consumption Survey (CBECS) 2018, buildings by their main space-heating energy source. The ERW's copy holds the number of buildings and their energy, not floor space, so buildings stand in for floor space; a big building counts as one, like a small one. Energy is the major fuels (electricity, natural gas, fuel oil, district heat), TBtu; buildings with no heating are not among the heated.
+# eia_cbecs_commercial_buildings: Retrieved: 20261023T192740Z (UTC) by warehouse/connectors/eia_buildings.py; the latest file retrieved 2026-10-23T18:37:27Z
+# eia_cbecs_commercial_buildings: Source: eia:cbecs_2018 U.S. Energy Information Administration, 2018 Commercial Buildings Energy Consumption Survey (CBECS), https://www.eia.gov/consumption/commercial/data/2018/
+# eia_cbecs_commercial_buildings: File holds 5944 rows, one snapshot; the previous file held 5944 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_cbecs_commercial_buildings,cbecs:primary_space_heating_energy_source_district_heat,buildings,2018-01-01T00:00:00Z,78000.0,main heating source district_heat: buildings,district_heat
+eia_cbecs_commercial_buildings,cbecs:primary_space_heating_energy_source_district_heat,consumption_sum_major_fuels,2018-01-01T00:00:00Z,707.0,main heating source district_heat: major fuels used (TBtu),district_heat
+eia_cbecs_commercial_buildings,cbecs:primary_space_heating_energy_source_electricity,buildings,2018-01-01T00:00:00Z,1856000.0,main heating source electricity: buildings,electricity
+eia_cbecs_commercial_buildings,cbecs:primary_space_heating_energy_source_electricity,consumption_sum_major_fuels,2018-01-01T00:00:00Z,1744.0,main heating source electricity: major fuels used (TBtu),electricity
+eia_cbecs_commercial_buildings,cbecs:primary_space_heating_energy_source_fuel_oil,buildings,2018-01-01T00:00:00Z,222000.0,main heating source fuel_oil: buildings,fuel_oil
+eia_cbecs_commercial_buildings,cbecs:primary_space_heating_energy_source_fuel_oil,consumption_sum_major_fuels,2018-01-01T00:00:00Z,138.0,main heating source fuel_oil: major fuels used (TBtu),fuel_oil
+eia_cbecs_commercial_buildings,cbecs:primary_space_heating_energy_source_natural_gas,buildings,2018-01-01T00:00:00Z,2344000.0,main heating source natural_gas: buildings,natural_gas
+eia_cbecs_commercial_buildings,cbecs:primary_space_heating_energy_source_natural_gas,consumption_sum_major_fuels,2018-01-01T00:00:00Z,3896.0,main heating source natural_gas: major fuels used (TBtu),natural_gas
+eia_cbecs_commercial_buildings,cbecs:primary_space_heating_energy_source_other_sources,buildings,2018-01-01T00:00:00Z,63000.0,main heating source other_sources: buildings,other_sources
+eia_cbecs_commercial_buildings,cbecs:primary_space_heating_energy_source_other_sources,consumption_sum_major_fuels,2018-01-01T00:00:00Z,8.0,main heating source other_sources: major fuels used (TBtu),other_sources
+eia_cbecs_commercial_buildings,cbecs:primary_space_heating_energy_source_propane,buildings,2018-01-01T00:00:00Z,338000.0,main heating source propane: buildings,propane
+eia_cbecs_commercial_buildings,cbecs:primary_space_heating_energy_source_propane,consumption_sum_major_fuels,2018-01-01T00:00:00Z,73.0,main heating source propane: major fuels used (TBtu),propane
+eia_cbecs_commercial_buildings,cbecs:all,buildings,2018-01-01T00:00:00Z,5918000.0,all commercial buildings,all

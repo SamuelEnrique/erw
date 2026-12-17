@@ -1,0 +1,56 @@
+ok   outages: weather_or_natural_disaster as route 1: said 4734878.0, figure 4734878.0
+ok   outages: physical_attack as route 1: said 832003.0, figure 832003.0
+ok   outages: generator_loss_or_failure_not_due_to_fuel_supply_interruption_or_deficiency_or_transmission_failure as route 1: said 182320.0, figure 182320.0
+ok   outages: failure_at_high_voltage_substation_or_switchyard as route 1: said 158895.0, figure 158895.0
+ok   outages: unknown as route 1: said 142257.0, figure 142257.0
+ok   outages: threat_of_physical_attack as route 1: said 50000.0, figure 50000.0
+ok   outages: other as route 1: said 36504.0, figure 36504.0
+ok   outages: not_given as route 1: said 15700.0, figure 15700.0
+ok   outages: vandalism as route 1: said 30.0, figure 30.0
+ok   outages: all 2025 as route 1: said 6152587.0, figure 6152587.0
+ok   outages: weather_or_natural_disaster 2025-01 as route 1: said 338543.0, figure 338543.0
+ok   outages: weather_or_natural_disaster 2025-02 as route 1: said 471246.0, figure 471246.0
+ok   outages: weather_or_natural_disaster 2025-03 as route 1: said 906909.0, figure 906909.0
+ok   outages: weather_or_natural_disaster 2025-04 as route 1: said 311881.0, figure 311881.0
+ok   outages: weather_or_natural_disaster 2025-05 as route 1: said 487064.0, figure 487064.0
+ok   outages: weather_or_natural_disaster 2025-06 as route 1: said 438041.0, figure 438041.0
+ok   outages: weather_or_natural_disaster 2025-07 as route 1: said 795394.0, figure 795394.0
+ok   outages: weather_or_natural_disaster 2025-08 as route 1: said 66844.0, figure 66844.0
+ok   outages: weather_or_natural_disaster 2025-09 as route 1: said 0.0, figure 0.0
+ok   outages: weather_or_natural_disaster 2025-10 as route 1: said 226797.0, figure 226797.0
+ok   outages: weather_or_natural_disaster 2025-11 as route 1: said 75000.0, figure 75000.0
+ok   outages: weather_or_natural_disaster 2025-12 as route 1: said 617159.0, figure 617159.0
+ok   outages: physical_attack 2025-01 as route 1: said 0.0, figure 0.0
+ok   outages: physical_attack 2025-02 as route 1: said 3600.0, figure 3600.0
+ok   outages: physical_attack 2025-03 as route 1: said 963.0, figure 963.0
+ok   outages: physical_attack 2025-04 as route 1: said 1.0, figure 1.0
+ok   outages: physical_attack 2025-05 as route 1: said 0.0, figure 0.0
+ok   outages: physical_attack 2025-06 as route 1: said 0.0, figure 0.0
+ok   outages: physical_attack 2025-07 as route 1: said 0.0, figure 0.0
+ok   outages: physical_attack 2025-08 as route 1: said 0.0, figure 0.0
+ok   outages: physical_attack 2025-09 as route 1: said 0.0, figure 0.0
+ok   outages: physical_attack 2025-10 as route 1: said 690000.0, figure 690000.0
+ok   outages: physical_attack 2025-11 as route 1: said 137439.0, figure 137439.0
+ok   outages: physical_attack 2025-12 as route 1: said 0.0, figure 0.0
+ok   outages: said: weather 4.73 million of 6.15 million (77%) in 426 reports; attacks 832,003 second, 690,000 in three reports of October; 10 attack reports with customers of 57; weather's month most March 0.91 million, December 0.62; generator 182,320 third: said (4.73, 6.15, 77.0, 426, 832003.0, 'physical_attack', 690000.0, 690000.0, 10, 57, '2025-03', 0.91, 0.62, 182320.0), figure (4.73, 6.15, 77.0, 426, 832003.0, 'physical_attack', 690000.0, 690000.0, 10, 57, '2025-03', 0.91, 0.62, 182320.0)
+ok   vepco: rank1 2019 as route 1: said 26235780.802, figure 26235780.802
+ok   vepco: rank1 2026 as route 1: said 37926447.835999995, figure 37926447.835999995
+ok   vepco: rank2 2019 as route 1: said 7041661.587, figure 7041661.587
+ok   vepco: rank2 2026 as route 1: said 11378196.34, figure 11378196.34
+ok   vepco: rank3 2019 as route 1: said 28039043.0, figure 28039043.0
+ok   vepco: rank3 2026 as route 1: said 31846636.34, figure 31846636.34
+ok   vepco: rank4 2019 as route 1: said 10452842.76, figure 10452842.76
+ok   vepco: rank4 2026 as route 1: said 13916854.923999999, figure 13916854.923999999
+ok   vepco: rank5 2019 as route 1: said 2153611.0, figure 2153611.0
+ok   vepco: rank5 2026 as route 1: said 5563948.0, figure 5563948.0
+ok   vepco: 2019 as route 1: said 26235780.802, figure 26235780.802
+ok   vepco: 2026 as route 1: said 37926447.835999995, figure 37926447.835999995
+ok   vepco: 2017 as route 1: said 24582983.605, figure 24582983.605
+ok   vepco: 2018 as route 1: said 25250742.0, figure 25250742.0
+ok   vepco: 2020 as route 1: said 25206357.591, figure 25206357.591
+ok   vepco: 2021 as route 1: said 26109879.245, figure 26109879.245
+ok   vepco: 2022 as route 1: said 28653878.273000002, figure 28653878.273000002
+ok   vepco: 2023 as route 1: said 30619807.34, figure 30619807.34
+ok   vepco: 2024 as route 1: said 32819235.661000002, figure 32819235.661000002
+ok   vepco: 2025 as route 1: said 34875547.57, figure 34875547.57
+ok   vepco: said: 37.9 TWh 2026, +11.7 (45%) on 26.2 (2019); the largest of 346; APS +4.3 (62%), FPL +3.8 (14%); rose every year from 2020 (25.2); 2017 24.6: said (37.9, 11.7, 45.0, 26.2, '19876', 346, 4.3, 62.0, 3.8, 14.0, True, 25.2, 24.6), figure (37.9, 11.7, 45.0, 26.2, '19876', 346, 4.3, 62.0, 3.8, 14.0, True, 25.2, 24.6)

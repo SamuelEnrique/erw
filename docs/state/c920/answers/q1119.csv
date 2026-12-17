@@ -1,0 +1,31 @@
+# Chain 920, q1119: How much electricity did Moldova import from January to August 2026, against the same months of each year since 2015?
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:52:09Z
+# Careful: Moldova's National Bureau of Statistics, monthly electricity balance (MWh): imports, production and gross inland consumption, January to August of each year from 2015.
+# statbank_moldova_electricity_monthly: Retrieved: 20261024T092313Z (UTC) by warehouse/connectors/statbank_moldova.py; the query answered 2026-10-24T08:30:00Z (an offline run reads that saved answer)
+# statbank_moldova_electricity_monthly: Source: statbank_md:ENE010100 National Bureau of Statistics of the Republic of Moldova, StatBank, Energy resources, monthly series, https://statbank.statistica.md/PxWeb/pxweb/en/40%20Statistica%20economica/40%20Statistica%20economica__15%20ENE__serii%20lunare/ENE010100.px/
+# statbank_moldova_electricity_monthly: File holds 980 rows, one snapshot; the previous file held 980 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statbank_moldova_electricity_monthly,statbank_md:md,imports,2015-01-01T00:00:00Z,12198.5,"imports, January to August (MWh)",2015
+statbank_moldova_electricity_monthly,statbank_md:md,gross_inland_consumption,2015-01-01T00:00:00Z,2807167.5,"use, January to August (MWh)",2015
+statbank_moldova_electricity_monthly,statbank_md:md,imports,2016-01-01T00:00:00Z,3736.7999999999997,"imports, January to August (MWh)",2016
+statbank_moldova_electricity_monthly,statbank_md:md,gross_inland_consumption,2016-01-01T00:00:00Z,2693167.9,"use, January to August (MWh)",2016
+statbank_moldova_electricity_monthly,statbank_md:md,imports,2017-01-01T00:00:00Z,885310.7,"imports, January to August (MWh)",2017
+statbank_moldova_electricity_monthly,statbank_md:md,gross_inland_consumption,2017-01-01T00:00:00Z,2791295.5,"use, January to August (MWh)",2017
+statbank_moldova_electricity_monthly,statbank_md:md,imports,2018-01-01T00:00:00Z,595737.0,"imports, January to August (MWh)",2018
+statbank_moldova_electricity_monthly,statbank_md:md,gross_inland_consumption,2018-01-01T00:00:00Z,3000116.1,"use, January to August (MWh)",2018
+statbank_moldova_electricity_monthly,statbank_md:md,imports,2019-01-01T00:00:00Z,455301.6,"imports, January to August (MWh)",2019
+statbank_moldova_electricity_monthly,statbank_md:md,gross_inland_consumption,2019-01-01T00:00:00Z,2847075.2,"use, January to August (MWh)",2019
+statbank_moldova_electricity_monthly,statbank_md:md,imports,2020-01-01T00:00:00Z,130289.50000000001,"imports, January to August (MWh)",2020
+statbank_moldova_electricity_monthly,statbank_md:md,gross_inland_consumption,2020-01-01T00:00:00Z,2793078.2,"use, January to August (MWh)",2020
+statbank_moldova_electricity_monthly,statbank_md:md,imports,2021-01-01T00:00:00Z,152735.40000000002,"imports, January to August (MWh)",2021
+statbank_moldova_electricity_monthly,statbank_md:md,gross_inland_consumption,2021-01-01T00:00:00Z,2827621.9999999995,"use, January to August (MWh)",2021
+statbank_moldova_electricity_monthly,statbank_md:md,imports,2022-01-01T00:00:00Z,389075.10000000003,"imports, January to August (MWh)",2022
+statbank_moldova_electricity_monthly,statbank_md:md,gross_inland_consumption,2022-01-01T00:00:00Z,2872260.7,"use, January to August (MWh)",2022
+statbank_moldova_electricity_monthly,statbank_md:md,imports,2023-01-01T00:00:00Z,317418.2,"imports, January to August (MWh)",2023
+statbank_moldova_electricity_monthly,statbank_md:md,gross_inland_consumption,2023-01-01T00:00:00Z,2733579.2,"use, January to August (MWh)",2023
+statbank_moldova_electricity_monthly,statbank_md:md,imports,2024-01-01T00:00:00Z,443907.39999999997,"imports, January to August (MWh)",2024
+statbank_moldova_electricity_monthly,statbank_md:md,gross_inland_consumption,2024-01-01T00:00:00Z,2831378.0000000005,"use, January to August (MWh)",2024
+statbank_moldova_electricity_monthly,statbank_md:md,imports,2025-01-01T00:00:00Z,2076973.4000000001,"imports, January to August (MWh)",2025
+statbank_moldova_electricity_monthly,statbank_md:md,gross_inland_consumption,2025-01-01T00:00:00Z,2595927.8000000003,"use, January to August (MWh)",2025
+statbank_moldova_electricity_monthly,statbank_md:md,imports,2026-01-01T00:00:00Z,2059166.4,"imports, January to August (MWh)",2026
+statbank_moldova_electricity_monthly,statbank_md:md,gross_inland_consumption,2026-01-01T00:00:00Z,2589344.9,"use, January to August (MWh)",2026

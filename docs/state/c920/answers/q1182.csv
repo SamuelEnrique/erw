@@ -1,0 +1,65 @@
+# Chain 920, q1182: How much more fuel did America's gas turbines (peakers) burn for each kWh in 2025 than its combined-cycle gas plants, against 2015?
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
+# Careful: EIA's Electric Power Annual: eia_heat_rates_annual holds the operating heat rate by fuel only (Table 8.1), so the gas turbines' and combined-cycle plants' are the tested heat rates by prime mover (Table 8.2, in eia_power_costs_annual), natural gas, MMBtu a MWh (Btu a kWh over 1,000): a unit's rate when tested, not as it runs. Utilities and independent power producers; combined heat and power excluded.
+# eia_heat_rates_annual: Retrieved: 20261023T140959Z (UTC) by warehouse/connectors/eia_epa_tables.py; the workbooks retrieved 2026-10-23T14:07:24Z, last modified 2026-10-19T22:54:36Z
+# eia_heat_rates_annual: Source: eia:electric_power_annual U.S. Energy Information Administration, Electric Power Annual, https://www.eia.gov/electricity/annual/
+# eia_heat_rates_annual: File holds 44 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia_power_costs_annual: Retrieved: 20261023T065738Z (UTC) by warehouse/connectors/eia_epa_costs.py
+# eia_power_costs_annual: Source: eia:electric_power_annual:chapter8 U.S. Energy Information Administration, Electric Power Annual, tables 8.1 to 8.4, https://www.eia.gov/electricity/annual/
+# eia_power_costs_annual: File holds 550 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_power_costs_annual,eia_epa:tested_heat_rate:combined_cycle:natural_gas,tested_heat_rate,2015-01-01T00:00:00Z,7.655,"tested heat rate, combined_cycle, natural gas (MMBtu a MWh)",2015
+eia_power_costs_annual,eia_epa:tested_heat_rate:combined_cycle:natural_gas,tested_heat_rate,2016-01-01T00:00:00Z,7.652,"tested heat rate, combined_cycle, natural gas (MMBtu a MWh)",2016
+eia_power_costs_annual,eia_epa:tested_heat_rate:combined_cycle:natural_gas,tested_heat_rate,2017-01-01T00:00:00Z,7.649,"tested heat rate, combined_cycle, natural gas (MMBtu a MWh)",2017
+eia_power_costs_annual,eia_epa:tested_heat_rate:combined_cycle:natural_gas,tested_heat_rate,2018-01-01T00:00:00Z,7.627,"tested heat rate, combined_cycle, natural gas (MMBtu a MWh)",2018
+eia_power_costs_annual,eia_epa:tested_heat_rate:combined_cycle:natural_gas,tested_heat_rate,2019-01-01T00:00:00Z,7.633,"tested heat rate, combined_cycle, natural gas (MMBtu a MWh)",2019
+eia_power_costs_annual,eia_epa:tested_heat_rate:combined_cycle:natural_gas,tested_heat_rate,2020-01-01T00:00:00Z,7.604,"tested heat rate, combined_cycle, natural gas (MMBtu a MWh)",2020
+eia_power_costs_annual,eia_epa:tested_heat_rate:combined_cycle:natural_gas,tested_heat_rate,2021-01-01T00:00:00Z,7.58,"tested heat rate, combined_cycle, natural gas (MMBtu a MWh)",2021
+eia_power_costs_annual,eia_epa:tested_heat_rate:combined_cycle:natural_gas,tested_heat_rate,2022-01-01T00:00:00Z,7.596,"tested heat rate, combined_cycle, natural gas (MMBtu a MWh)",2022
+eia_power_costs_annual,eia_epa:tested_heat_rate:combined_cycle:natural_gas,tested_heat_rate,2023-01-01T00:00:00Z,7.549,"tested heat rate, combined_cycle, natural gas (MMBtu a MWh)",2023
+eia_power_costs_annual,eia_epa:tested_heat_rate:combined_cycle:natural_gas,tested_heat_rate,2024-01-01T00:00:00Z,7.548,"tested heat rate, combined_cycle, natural gas (MMBtu a MWh)",2024
+eia_power_costs_annual,eia_epa:tested_heat_rate:combined_cycle:natural_gas,tested_heat_rate,2025-01-01T00:00:00Z,7.535,"tested heat rate, combined_cycle, natural gas (MMBtu a MWh)",2025
+eia_power_costs_annual,eia_epa:tested_heat_rate:gas_turbine:natural_gas,tested_heat_rate,2015-01-01T00:00:00Z,11.302,"tested heat rate, gas_turbine, natural gas (MMBtu a MWh)",2015
+eia_power_costs_annual,eia_epa:tested_heat_rate:gas_turbine:natural_gas,tested_heat_rate,2016-01-01T00:00:00Z,11.214,"tested heat rate, gas_turbine, natural gas (MMBtu a MWh)",2016
+eia_power_costs_annual,eia_epa:tested_heat_rate:gas_turbine:natural_gas,tested_heat_rate,2017-01-01T00:00:00Z,11.176,"tested heat rate, gas_turbine, natural gas (MMBtu a MWh)",2017
+eia_power_costs_annual,eia_epa:tested_heat_rate:gas_turbine:natural_gas,tested_heat_rate,2018-01-01T00:00:00Z,11.138,"tested heat rate, gas_turbine, natural gas (MMBtu a MWh)",2018
+eia_power_costs_annual,eia_epa:tested_heat_rate:gas_turbine:natural_gas,tested_heat_rate,2019-01-01T00:00:00Z,11.098,"tested heat rate, gas_turbine, natural gas (MMBtu a MWh)",2019
+eia_power_costs_annual,eia_epa:tested_heat_rate:gas_turbine:natural_gas,tested_heat_rate,2020-01-01T00:00:00Z,11.069,"tested heat rate, gas_turbine, natural gas (MMBtu a MWh)",2020
+eia_power_costs_annual,eia_epa:tested_heat_rate:gas_turbine:natural_gas,tested_heat_rate,2021-01-01T00:00:00Z,11.068,"tested heat rate, gas_turbine, natural gas (MMBtu a MWh)",2021
+eia_power_costs_annual,eia_epa:tested_heat_rate:gas_turbine:natural_gas,tested_heat_rate,2022-01-01T00:00:00Z,11.03,"tested heat rate, gas_turbine, natural gas (MMBtu a MWh)",2022
+eia_power_costs_annual,eia_epa:tested_heat_rate:gas_turbine:natural_gas,tested_heat_rate,2023-01-01T00:00:00Z,11.01,"tested heat rate, gas_turbine, natural gas (MMBtu a MWh)",2023
+eia_power_costs_annual,eia_epa:tested_heat_rate:gas_turbine:natural_gas,tested_heat_rate,2024-01-01T00:00:00Z,10.999,"tested heat rate, gas_turbine, natural gas (MMBtu a MWh)",2024
+eia_power_costs_annual,eia_epa:tested_heat_rate:gas_turbine:natural_gas,tested_heat_rate,2025-01-01T00:00:00Z,10.975,"tested heat rate, gas_turbine, natural gas (MMBtu a MWh)",2025
+eia_power_costs_annual,eia_epa:tested_heat_rate:internal_combustion:natural_gas,tested_heat_rate,2015-01-01T00:00:00Z,9.322,"tested heat rate, internal_combustion, natural gas (MMBtu a MWh)",2015
+eia_power_costs_annual,eia_epa:tested_heat_rate:internal_combustion:natural_gas,tested_heat_rate,2016-01-01T00:00:00Z,9.179,"tested heat rate, internal_combustion, natural gas (MMBtu a MWh)",2016
+eia_power_costs_annual,eia_epa:tested_heat_rate:internal_combustion:natural_gas,tested_heat_rate,2017-01-01T00:00:00Z,9.12,"tested heat rate, internal_combustion, natural gas (MMBtu a MWh)",2017
+eia_power_costs_annual,eia_epa:tested_heat_rate:internal_combustion:natural_gas,tested_heat_rate,2018-01-01T00:00:00Z,9.009,"tested heat rate, internal_combustion, natural gas (MMBtu a MWh)",2018
+eia_power_costs_annual,eia_epa:tested_heat_rate:internal_combustion:natural_gas,tested_heat_rate,2019-01-01T00:00:00Z,8.899,"tested heat rate, internal_combustion, natural gas (MMBtu a MWh)",2019
+eia_power_costs_annual,eia_epa:tested_heat_rate:internal_combustion:natural_gas,tested_heat_rate,2020-01-01T00:00:00Z,8.832,"tested heat rate, internal_combustion, natural gas (MMBtu a MWh)",2020
+eia_power_costs_annual,eia_epa:tested_heat_rate:internal_combustion:natural_gas,tested_heat_rate,2021-01-01T00:00:00Z,8.821,"tested heat rate, internal_combustion, natural gas (MMBtu a MWh)",2021
+eia_power_costs_annual,eia_epa:tested_heat_rate:internal_combustion:natural_gas,tested_heat_rate,2022-01-01T00:00:00Z,8.894,"tested heat rate, internal_combustion, natural gas (MMBtu a MWh)",2022
+eia_power_costs_annual,eia_epa:tested_heat_rate:internal_combustion:natural_gas,tested_heat_rate,2023-01-01T00:00:00Z,8.9,"tested heat rate, internal_combustion, natural gas (MMBtu a MWh)",2023
+eia_power_costs_annual,eia_epa:tested_heat_rate:internal_combustion:natural_gas,tested_heat_rate,2024-01-01T00:00:00Z,8.924,"tested heat rate, internal_combustion, natural gas (MMBtu a MWh)",2024
+eia_power_costs_annual,eia_epa:tested_heat_rate:internal_combustion:natural_gas,tested_heat_rate,2025-01-01T00:00:00Z,8.853,"tested heat rate, internal_combustion, natural gas (MMBtu a MWh)",2025
+eia_power_costs_annual,eia_epa:tested_heat_rate:steam_generator:natural_gas,tested_heat_rate,2015-01-01T00:00:00Z,10.372,"tested heat rate, steam_generator, natural gas (MMBtu a MWh)",2015
+eia_power_costs_annual,eia_epa:tested_heat_rate:steam_generator:natural_gas,tested_heat_rate,2016-01-01T00:00:00Z,10.382,"tested heat rate, steam_generator, natural gas (MMBtu a MWh)",2016
+eia_power_costs_annual,eia_epa:tested_heat_rate:steam_generator:natural_gas,tested_heat_rate,2017-01-01T00:00:00Z,10.353,"tested heat rate, steam_generator, natural gas (MMBtu a MWh)",2017
+eia_power_costs_annual,eia_epa:tested_heat_rate:steam_generator:natural_gas,tested_heat_rate,2018-01-01T00:00:00Z,10.334,"tested heat rate, steam_generator, natural gas (MMBtu a MWh)",2018
+eia_power_costs_annual,eia_epa:tested_heat_rate:steam_generator:natural_gas,tested_heat_rate,2019-01-01T00:00:00Z,10.347,"tested heat rate, steam_generator, natural gas (MMBtu a MWh)",2019
+eia_power_costs_annual,eia_epa:tested_heat_rate:steam_generator:natural_gas,tested_heat_rate,2020-01-01T00:00:00Z,10.368,"tested heat rate, steam_generator, natural gas (MMBtu a MWh)",2020
+eia_power_costs_annual,eia_epa:tested_heat_rate:steam_generator:natural_gas,tested_heat_rate,2021-01-01T00:00:00Z,10.365,"tested heat rate, steam_generator, natural gas (MMBtu a MWh)",2021
+eia_power_costs_annual,eia_epa:tested_heat_rate:steam_generator:natural_gas,tested_heat_rate,2022-01-01T00:00:00Z,10.295,"tested heat rate, steam_generator, natural gas (MMBtu a MWh)",2022
+eia_power_costs_annual,eia_epa:tested_heat_rate:steam_generator:natural_gas,tested_heat_rate,2023-01-01T00:00:00Z,10.285,"tested heat rate, steam_generator, natural gas (MMBtu a MWh)",2023
+eia_power_costs_annual,eia_epa:tested_heat_rate:steam_generator:natural_gas,tested_heat_rate,2024-01-01T00:00:00Z,10.337,"tested heat rate, steam_generator, natural gas (MMBtu a MWh)",2024
+eia_power_costs_annual,eia_epa:tested_heat_rate:steam_generator:natural_gas,tested_heat_rate,2025-01-01T00:00:00Z,10.293,"tested heat rate, steam_generator, natural gas (MMBtu a MWh)",2025
+eia_heat_rates_annual,eia_epa_heat_rate:natural_gas,heat_rate,2015-01-01T00:00:00Z,7.869,"average operating heat rate, natural gas plants (MMBtu a MWh)",2015
+eia_heat_rates_annual,eia_epa_heat_rate:natural_gas,heat_rate,2016-01-01T00:00:00Z,7.863,"average operating heat rate, natural gas plants (MMBtu a MWh)",2016
+eia_heat_rates_annual,eia_epa_heat_rate:natural_gas,heat_rate,2017-01-01T00:00:00Z,7.803,"average operating heat rate, natural gas plants (MMBtu a MWh)",2017
+eia_heat_rates_annual,eia_epa_heat_rate:natural_gas,heat_rate,2018-01-01T00:00:00Z,7.811,"average operating heat rate, natural gas plants (MMBtu a MWh)",2018
+eia_heat_rates_annual,eia_epa_heat_rate:natural_gas,heat_rate,2019-01-01T00:00:00Z,7.725,"average operating heat rate, natural gas plants (MMBtu a MWh)",2019
+eia_heat_rates_annual,eia_epa_heat_rate:natural_gas,heat_rate,2020-01-01T00:00:00Z,7.725,"average operating heat rate, natural gas plants (MMBtu a MWh)",2020
+eia_heat_rates_annual,eia_epa_heat_rate:natural_gas,heat_rate,2021-01-01T00:00:00Z,7.689,"average operating heat rate, natural gas plants (MMBtu a MWh)",2021
+eia_heat_rates_annual,eia_epa_heat_rate:natural_gas,heat_rate,2022-01-01T00:00:00Z,7.74,"average operating heat rate, natural gas plants (MMBtu a MWh)",2022
+eia_heat_rates_annual,eia_epa_heat_rate:natural_gas,heat_rate,2023-01-01T00:00:00Z,7.721,"average operating heat rate, natural gas plants (MMBtu a MWh)",2023
+eia_heat_rates_annual,eia_epa_heat_rate:natural_gas,heat_rate,2024-01-01T00:00:00Z,7.754,"average operating heat rate, natural gas plants (MMBtu a MWh)",2024
+eia_heat_rates_annual,eia_epa_heat_rate:natural_gas,heat_rate,2025-01-01T00:00:00Z,7.781,"average operating heat rate, natural gas plants (MMBtu a MWh)",2025

@@ -1,0 +1,133 @@
+{
+ "id": "battdam_month_bars",
+ "kind": "bars",
+ "title": "Share of the energy Texas's grid batteries drew to charge that they had bought a day ahead, each month of 2026",
+ "titleLines": 3,
+ "source": "A day-ahead award is a commitment settled again in real time; ancillary services not counted. Source: ERCOT, 60-day DAM disclosure for energy storage resources (NP3-966-ER), energy awards, and 60-day SCED disclosure (NP3-965-ER), net output; 1 February to 27 August 2026, Central days, via ERW (ercot_dam_esr_awards, ercot_sced_esr_hourly).",
+ "rows": [
+  {
+   "label": "Feb",
+   "value": 15.988,
+   "display": "16%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Feb 2026: 119 of 742 GWh"
+  },
+  {
+   "label": "Mar",
+   "value": 15.388,
+   "display": "15%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Mar 2026: 134 of 868 GWh"
+  },
+  {
+   "label": "Apr",
+   "value": 17.183,
+   "display": "17%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Apr 2026: 144 of 838 GWh"
+  },
+  {
+   "label": "May",
+   "value": 23.156,
+   "display": "23%",
+   "tone": "ink",
+   "tick": true,
+   "name": "May 2026: 197 of 849 GWh"
+  },
+  {
+   "label": "Jun",
+   "value": 21.039,
+   "display": "21%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Jun 2026: 178 of 847 GWh"
+  },
+  {
+   "label": "Jul",
+   "value": 24.238,
+   "display": "24%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Jul 2026: 242 of 999 GWh"
+  },
+  {
+   "label": "Aug",
+   "value": 21.165,
+   "display": "21%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Aug 2026: 205 of 970 GWh (to the 27th)"
+  }
+ ],
+ "yMax": 100,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 25,
+   "label": "25"
+  },
+  {
+   "v": 50,
+   "label": "50"
+  },
+  {
+   "v": 75,
+   "label": "75"
+  },
+  {
+   "v": 100,
+   "label": "100%"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "bought a day ahead:"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 6,
+   "dy": -10,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "the rest bought",
+    "in real time"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1125, q1124",
+  "share_bought_day_ahead_pct": {
+   "2026-02": 15.987857980956646,
+   "2026-03": 15.387966312850708,
+   "2026-04": 17.18331072554884,
+   "2026-05": 23.155748675759263,
+   "2026-06": 21.039366738680584,
+   "2026-07": 24.23777686616349,
+   "2026-08": 21.164886359319343
+  }
+ }
+}

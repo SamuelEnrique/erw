@@ -1,0 +1,265 @@
+{
+ "id": "util25_bars",
+ "kind": "bars",
+ "title": "The 19 large utilities that charged homes 25 cents or more for a kilowatt-hour, January to July 2026",
+ "titleLines": 2,
+ "source": "Each utility's revenue from homes over the kilowatt-hours it sold them, January to July, summed over its states; the homes buying their electricity from the utility (where homes choose a supplier, the others are not in it); utilities selling to 100,000 homes or more; dollars as paid; 2026 preliminary. Source: U.S. Energy Information Administration, Form EIA-861M, via ERW (eia861m_utility_sales_monthly).",
+ "rows": [
+  {
+   "label": "Hawaiian Electric",
+   "value": 47.50276095099534,
+   "display": "48",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "Hawaiian Electric: 47.5 cents a kWh, January to July 2026 (32.2 in 2019)"
+  },
+  {
+   "label": "San Diego G&E",
+   "value": 46.86785309249766,
+   "display": "47",
+   "tone": "mark",
+   "tick": false,
+   "name": "San Diego G&E: 46.9 cents a kWh, January to July 2026 (24.5 in 2019)"
+  },
+  {
+   "label": "Con Edison",
+   "value": 39.353073054113146,
+   "display": "39",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "Con Edison: 39.4 cents a kWh, January to July 2026 (25.3 in 2019)"
+  },
+  {
+   "label": "PG&E",
+   "value": 36.98809007188457,
+   "display": "37",
+   "tone": "mark",
+   "tick": false,
+   "name": "PG&E: 37.0 cents a kWh, January to July 2026 (22.8 in 2019)"
+  },
+  {
+   "label": "Versant",
+   "value": 34.48575957818347,
+   "display": "34",
+   "tone": "mark",
+   "tick": false,
+   "name": "Versant: 34.5 cents a kWh, January to July 2026 (19.5 in 2019)"
+  },
+  {
+   "label": "Mass. Electric",
+   "value": 34.19729862753742,
+   "display": "34",
+   "tone": "mark",
+   "tick": false,
+   "name": "Mass. Electric: 34.2 cents a kWh, January to July 2026 (24.0 in 2019)"
+  },
+  {
+   "label": "United Illuminating",
+   "value": 33.099104845298484,
+   "display": "33",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "United Illuminating: 33.1 cents a kWh, January to July 2026 (26.7 in 2019)"
+  },
+  {
+   "label": "Central Hudson",
+   "value": 31.245008522761132,
+   "display": "31",
+   "tone": "mark",
+   "tick": false,
+   "name": "Central Hudson: 31.2 cents a kWh, January to July 2026 (16.6 in 2019)"
+  },
+  {
+   "label": "Central Maine",
+   "value": 29.362863708605108,
+   "display": "29",
+   "tone": "mark",
+   "tick": false,
+   "name": "Central Maine: 29.4 cents a kWh, January to July 2026 (17.2 in 2019)"
+  },
+  {
+   "label": "Narragansett",
+   "value": 28.822272256199483,
+   "display": "29",
+   "tone": "mark",
+   "tick": false,
+   "name": "Narragansett: 28.8 cents a kWh, January to July 2026 (21.3 in 2019)"
+  },
+  {
+   "label": "Long Island PA",
+   "value": 28.697124436874965,
+   "display": "29",
+   "tone": "mark",
+   "tick": false,
+   "name": "Long Island PA: 28.7 cents a kWh, January to July 2026 (20.1 in 2019)"
+  },
+  {
+   "label": "Atlantic City El.",
+   "value": 27.94226748291432,
+   "display": "28",
+   "tone": "mark",
+   "tick": false,
+   "name": "Atlantic City El.: 27.9 cents a kWh, January to July 2026 (17.3 in 2019)"
+  },
+  {
+   "label": "Orange & Rockland",
+   "value": 27.935268803850743,
+   "display": "28",
+   "tone": "mark",
+   "tick": false,
+   "name": "Orange & Rockland: 27.9 cents a kWh, January to July 2026 (18.1 in 2019)"
+  },
+  {
+   "label": "Conn. Light & Power",
+   "value": 27.726994265319945,
+   "display": "28",
+   "tone": "mark",
+   "tick": false,
+   "name": "Conn. Light & Power: 27.7 cents a kWh, January to July 2026 (21.7 in 2019)"
+  },
+  {
+   "label": "LA Water & Power",
+   "value": 27.525150857054864,
+   "display": "28",
+   "tone": "mark",
+   "tick": false,
+   "name": "LA Water & Power: 27.5 cents a kWh, January to July 2026 (19.2 in 2019)"
+  },
+  {
+   "label": "PSE&G",
+   "value": 26.361033973933882,
+   "display": "26",
+   "tone": "mark",
+   "tick": false,
+   "name": "PSE&G: 26.4 cents a kWh, January to July 2026 (17.2 in 2019)"
+  },
+  {
+   "label": "NYSEG",
+   "value": 26.35347229691356,
+   "display": "26",
+   "tone": "mark",
+   "tick": false,
+   "name": "NYSEG: 26.4 cents a kWh, January to July 2026 (11.6 in 2019)"
+  },
+  {
+   "label": "PS New Hampshire",
+   "value": 25.90590081636062,
+   "display": "26",
+   "tone": "mark",
+   "tick": false,
+   "name": "PS New Hampshire: 25.9 cents a kWh, January to July 2026 (19.8 in 2019)"
+  },
+  {
+   "label": "Duquesne",
+   "value": 25.76214379449967,
+   "display": "26",
+   "tone": "mark",
+   "tick": false,
+   "name": "Duquesne: 25.8 cents a kWh, January to July 2026 (16.0 in 2019)"
+  }
+ ],
+ "yMax": 50,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 25,
+   "label": "25"
+  },
+  {
+   "v": 50,
+   "label": "50 cents a kWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "cents a kWh,"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "Hawaiian Electric 47.5"
+   ]
+  },
+  {
+   "i": 18,
+   "dx": 0,
+   "dy": -10,
+   "tone": "mark",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "Duquesne 25.8"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1303",
+  "cents_2026": {
+   "Hawaiian Electric": 47.50276095099534,
+   "San Diego G&E": 46.86785309249766,
+   "Con Edison": 39.353073054113146,
+   "PG&E": 36.98809007188457,
+   "Versant": 34.48575957818347,
+   "Mass. Electric": 34.19729862753742,
+   "United Illuminating": 33.099104845298484,
+   "Central Hudson": 31.245008522761132,
+   "Central Maine": 29.362863708605108,
+   "Narragansett": 28.822272256199483,
+   "Long Island PA": 28.697124436874965,
+   "Atlantic City El.": 27.94226748291432,
+   "Orange & Rockland": 27.935268803850743,
+   "Conn. Light & Power": 27.726994265319945,
+   "LA Water & Power": 27.525150857054864,
+   "PSE&G": 26.361033973933882,
+   "NYSEG": 26.35347229691356,
+   "PS New Hampshire": 25.90590081636062,
+   "Duquesne": 25.76214379449967
+  },
+  "cents_2019": {
+   "Hawaiian Electric": 32.17119477192445,
+   "San Diego G&E": 24.509207246955835,
+   "Con Edison": 25.267238848944395,
+   "PG&E": 22.832826050144128,
+   "Versant": 19.487067863707903,
+   "Mass. Electric": 23.95681525623815,
+   "United Illuminating": 26.74506213112531,
+   "Central Hudson": 16.63503320311185,
+   "Central Maine": 17.188824425168285,
+   "Narragansett": 21.30936581017776,
+   "Long Island PA": 20.051113855478974,
+   "Atlantic City El.": 17.340811837254243,
+   "Orange & Rockland": 18.10464629240223,
+   "Conn. Light & Power": 21.704059371139355,
+   "LA Water & Power": 19.24976838533004,
+   "PSE&G": 17.21801917573755,
+   "NYSEG": 11.618777876598704,
+   "PS New Hampshire": 19.83929787732869,
+   "Duquesne": 16.009889645374596
+  },
+  "dark_bars": "the three at 25 cents or more in 2019"
+ }
+}

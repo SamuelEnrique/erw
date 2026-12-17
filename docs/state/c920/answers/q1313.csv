@@ -1,0 +1,319 @@
+# Chain 920, q1313: In how many states did homes have more than 1 GW of net-metered solar in 2024, against 2019?
+# Built by docs/state/c920/answers/build_bp.py, 2026-12-17T04:28:53Z
+# Careful: EIA's state electricity profiles, net metering, residential capacity (MW), all technologies: the table splits technologies only to 2019, when photovoltaic was 99.0% of homes' net-metered capacity nationally, so the count is of all technologies, nearly all solar. Homes whose panels never send power back are not in it.
+# eia_net_metering_state_annual: Retrieved: 20261021T214823Z (UTC) by warehouse/connectors/eia_net_metering.py; 0 requests of 6
+# eia_net_metering_state_annual: Source: eia:electricity/state-electricity-profiles/net-metering U.S. Energy Information Administration, State Electricity Profiles, net metering (API v2, route electricity/state-electricity-profiles/net-metering), https://www.eia.gov/electricity/state/
+# eia_net_metering_state_annual: File holds 16226 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_net_metering_state_annual,eia_net_metering:AK:all_technologies:RES,capacity,2019-01-01T00:00:00Z,4.328,"Alaska: homes' net-metered capacity, all technologies (MW)",AK 2019
+eia_net_metering_state_annual,eia_net_metering:AK:all_technologies:RES,capacity,2020-01-01T00:00:00Z,6.807,"Alaska: homes' net-metered capacity, all technologies (MW)",AK 2020
+eia_net_metering_state_annual,eia_net_metering:AK:all_technologies:RES,capacity,2021-01-01T00:00:00Z,9.117,"Alaska: homes' net-metered capacity, all technologies (MW)",AK 2021
+eia_net_metering_state_annual,eia_net_metering:AK:all_technologies:RES,capacity,2022-01-01T00:00:00Z,10.779,"Alaska: homes' net-metered capacity, all technologies (MW)",AK 2022
+eia_net_metering_state_annual,eia_net_metering:AK:all_technologies:RES,capacity,2023-01-01T00:00:00Z,13.029,"Alaska: homes' net-metered capacity, all technologies (MW)",AK 2023
+eia_net_metering_state_annual,eia_net_metering:AK:all_technologies:RES,capacity,2024-01-01T00:00:00Z,14.421,"Alaska: homes' net-metered capacity, all technologies (MW)",AK 2024
+eia_net_metering_state_annual,eia_net_metering:AL:all_technologies:RES,capacity,2019-01-01T00:00:00Z,0.112,"Alabama: homes' net-metered capacity, all technologies (MW)",AL 2019
+eia_net_metering_state_annual,eia_net_metering:AL:all_technologies:RES,capacity,2020-01-01T00:00:00Z,0.223,"Alabama: homes' net-metered capacity, all technologies (MW)",AL 2020
+eia_net_metering_state_annual,eia_net_metering:AL:all_technologies:RES,capacity,2021-01-01T00:00:00Z,0.264,"Alabama: homes' net-metered capacity, all technologies (MW)",AL 2021
+eia_net_metering_state_annual,eia_net_metering:AL:all_technologies:RES,capacity,2022-01-01T00:00:00Z,0.39,"Alabama: homes' net-metered capacity, all technologies (MW)",AL 2022
+eia_net_metering_state_annual,eia_net_metering:AL:all_technologies:RES,capacity,2023-01-01T00:00:00Z,0.806,"Alabama: homes' net-metered capacity, all technologies (MW)",AL 2023
+eia_net_metering_state_annual,eia_net_metering:AL:all_technologies:RES,capacity,2024-01-01T00:00:00Z,0.871,"Alabama: homes' net-metered capacity, all technologies (MW)",AL 2024
+eia_net_metering_state_annual,eia_net_metering:AR:all_technologies:RES,capacity,2019-01-01T00:00:00Z,16.613,"Arkansas: homes' net-metered capacity, all technologies (MW)",AR 2019
+eia_net_metering_state_annual,eia_net_metering:AR:all_technologies:RES,capacity,2020-01-01T00:00:00Z,30.426,"Arkansas: homes' net-metered capacity, all technologies (MW)",AR 2020
+eia_net_metering_state_annual,eia_net_metering:AR:all_technologies:RES,capacity,2021-01-01T00:00:00Z,55.169,"Arkansas: homes' net-metered capacity, all technologies (MW)",AR 2021
+eia_net_metering_state_annual,eia_net_metering:AR:all_technologies:RES,capacity,2022-01-01T00:00:00Z,101.736,"Arkansas: homes' net-metered capacity, all technologies (MW)",AR 2022
+eia_net_metering_state_annual,eia_net_metering:AR:all_technologies:RES,capacity,2023-01-01T00:00:00Z,144.539,"Arkansas: homes' net-metered capacity, all technologies (MW)",AR 2023
+eia_net_metering_state_annual,eia_net_metering:AR:all_technologies:RES,capacity,2024-01-01T00:00:00Z,171.861,"Arkansas: homes' net-metered capacity, all technologies (MW)",AR 2024
+eia_net_metering_state_annual,eia_net_metering:AZ:all_technologies:RES,capacity,2019-01-01T00:00:00Z,1034.076,"Arizona: homes' net-metered capacity, all technologies (MW)",AZ 2019
+eia_net_metering_state_annual,eia_net_metering:AZ:all_technologies:RES,capacity,2020-01-01T00:00:00Z,1204.645,"Arizona: homes' net-metered capacity, all technologies (MW)",AZ 2020
+eia_net_metering_state_annual,eia_net_metering:AZ:all_technologies:RES,capacity,2021-01-01T00:00:00Z,1467.166,"Arizona: homes' net-metered capacity, all technologies (MW)",AZ 2021
+eia_net_metering_state_annual,eia_net_metering:AZ:all_technologies:RES,capacity,2022-01-01T00:00:00Z,1792.346,"Arizona: homes' net-metered capacity, all technologies (MW)",AZ 2022
+eia_net_metering_state_annual,eia_net_metering:AZ:all_technologies:RES,capacity,2023-01-01T00:00:00Z,2094.176,"Arizona: homes' net-metered capacity, all technologies (MW)",AZ 2023
+eia_net_metering_state_annual,eia_net_metering:AZ:all_technologies:RES,capacity,2024-01-01T00:00:00Z,2278.233,"Arizona: homes' net-metered capacity, all technologies (MW)",AZ 2024
+eia_net_metering_state_annual,eia_net_metering:CA:all_technologies:RES,capacity,2019-01-01T00:00:00Z,5851.876,"California: homes' net-metered capacity, all technologies (MW)",CA 2019
+eia_net_metering_state_annual,eia_net_metering:CA:all_technologies:RES,capacity,2020-01-01T00:00:00Z,6770.844,"California: homes' net-metered capacity, all technologies (MW)",CA 2020
+eia_net_metering_state_annual,eia_net_metering:CA:all_technologies:RES,capacity,2021-01-01T00:00:00Z,7983.498,"California: homes' net-metered capacity, all technologies (MW)",CA 2021
+eia_net_metering_state_annual,eia_net_metering:CA:all_technologies:RES,capacity,2022-01-01T00:00:00Z,9682.128,"California: homes' net-metered capacity, all technologies (MW)",CA 2022
+eia_net_metering_state_annual,eia_net_metering:CA:all_technologies:RES,capacity,2023-01-01T00:00:00Z,11692.295,"California: homes' net-metered capacity, all technologies (MW)",CA 2023
+eia_net_metering_state_annual,eia_net_metering:CA:all_technologies:RES,capacity,2024-01-01T00:00:00Z,12772.375,"California: homes' net-metered capacity, all technologies (MW)",CA 2024
+eia_net_metering_state_annual,eia_net_metering:CO:all_technologies:RES,capacity,2019-01-01T00:00:00Z,264.665,"Colorado: homes' net-metered capacity, all technologies (MW)",CO 2019
+eia_net_metering_state_annual,eia_net_metering:CO:all_technologies:RES,capacity,2020-01-01T00:00:00Z,324.732,"Colorado: homes' net-metered capacity, all technologies (MW)",CO 2020
+eia_net_metering_state_annual,eia_net_metering:CO:all_technologies:RES,capacity,2021-01-01T00:00:00Z,525.918,"Colorado: homes' net-metered capacity, all technologies (MW)",CO 2021
+eia_net_metering_state_annual,eia_net_metering:CO:all_technologies:RES,capacity,2022-01-01T00:00:00Z,644.792,"Colorado: homes' net-metered capacity, all technologies (MW)",CO 2022
+eia_net_metering_state_annual,eia_net_metering:CO:all_technologies:RES,capacity,2023-01-01T00:00:00Z,848.032,"Colorado: homes' net-metered capacity, all technologies (MW)",CO 2023
+eia_net_metering_state_annual,eia_net_metering:CO:all_technologies:RES,capacity,2024-01-01T00:00:00Z,940.857,"Colorado: homes' net-metered capacity, all technologies (MW)",CO 2024
+eia_net_metering_state_annual,eia_net_metering:CT:all_technologies:RES,capacity,2019-01-01T00:00:00Z,304.02,"Connecticut: homes' net-metered capacity, all technologies (MW)",CT 2019
+eia_net_metering_state_annual,eia_net_metering:CT:all_technologies:RES,capacity,2020-01-01T00:00:00Z,366.807,"Connecticut: homes' net-metered capacity, all technologies (MW)",CT 2020
+eia_net_metering_state_annual,eia_net_metering:CT:all_technologies:RES,capacity,2021-01-01T00:00:00Z,440.997,"Connecticut: homes' net-metered capacity, all technologies (MW)",CT 2021
+eia_net_metering_state_annual,eia_net_metering:CT:all_technologies:RES,capacity,2022-01-01T00:00:00Z,512.001,"Connecticut: homes' net-metered capacity, all technologies (MW)",CT 2022
+eia_net_metering_state_annual,eia_net_metering:CT:all_technologies:RES,capacity,2023-01-01T00:00:00Z,669.331,"Connecticut: homes' net-metered capacity, all technologies (MW)",CT 2023
+eia_net_metering_state_annual,eia_net_metering:CT:all_technologies:RES,capacity,2024-01-01T00:00:00Z,800.792,"Connecticut: homes' net-metered capacity, all technologies (MW)",CT 2024
+eia_net_metering_state_annual,eia_net_metering:DC:all_technologies:RES,capacity,2019-01-01T00:00:00Z,34.013,"the District of Columbia: homes' net-metered capacity, all technologies (MW)",DC 2019
+eia_net_metering_state_annual,eia_net_metering:DC:all_technologies:RES,capacity,2020-01-01T00:00:00Z,46.39,"the District of Columbia: homes' net-metered capacity, all technologies (MW)",DC 2020
+eia_net_metering_state_annual,eia_net_metering:DC:all_technologies:RES,capacity,2021-01-01T00:00:00Z,60.784,"the District of Columbia: homes' net-metered capacity, all technologies (MW)",DC 2021
+eia_net_metering_state_annual,eia_net_metering:DC:all_technologies:RES,capacity,2022-01-01T00:00:00Z,74.26,"the District of Columbia: homes' net-metered capacity, all technologies (MW)",DC 2022
+eia_net_metering_state_annual,eia_net_metering:DC:all_technologies:RES,capacity,2023-01-01T00:00:00Z,91.3,"the District of Columbia: homes' net-metered capacity, all technologies (MW)",DC 2023
+eia_net_metering_state_annual,eia_net_metering:DC:all_technologies:RES,capacity,2024-01-01T00:00:00Z,117.151,"the District of Columbia: homes' net-metered capacity, all technologies (MW)",DC 2024
+eia_net_metering_state_annual,eia_net_metering:DE:all_technologies:RES,capacity,2019-01-01T00:00:00Z,58.081,"Delaware: homes' net-metered capacity, all technologies (MW)",DE 2019
+eia_net_metering_state_annual,eia_net_metering:DE:all_technologies:RES,capacity,2020-01-01T00:00:00Z,62.485,"Delaware: homes' net-metered capacity, all technologies (MW)",DE 2020
+eia_net_metering_state_annual,eia_net_metering:DE:all_technologies:RES,capacity,2021-01-01T00:00:00Z,71.305,"Delaware: homes' net-metered capacity, all technologies (MW)",DE 2021
+eia_net_metering_state_annual,eia_net_metering:DE:all_technologies:RES,capacity,2022-01-01T00:00:00Z,84.1,"Delaware: homes' net-metered capacity, all technologies (MW)",DE 2022
+eia_net_metering_state_annual,eia_net_metering:DE:all_technologies:RES,capacity,2023-01-01T00:00:00Z,99.374,"Delaware: homes' net-metered capacity, all technologies (MW)",DE 2023
+eia_net_metering_state_annual,eia_net_metering:DE:all_technologies:RES,capacity,2024-01-01T00:00:00Z,108.649,"Delaware: homes' net-metered capacity, all technologies (MW)",DE 2024
+eia_net_metering_state_annual,eia_net_metering:FL:all_technologies:RES,capacity,2019-01-01T00:00:00Z,411.454,"Florida: homes' net-metered capacity, all technologies (MW)",FL 2019
+eia_net_metering_state_annual,eia_net_metering:FL:all_technologies:RES,capacity,2020-01-01T00:00:00Z,676.587,"Florida: homes' net-metered capacity, all technologies (MW)",FL 2020
+eia_net_metering_state_annual,eia_net_metering:FL:all_technologies:RES,capacity,2021-01-01T00:00:00Z,1049.737,"Florida: homes' net-metered capacity, all technologies (MW)",FL 2021
+eia_net_metering_state_annual,eia_net_metering:FL:all_technologies:RES,capacity,2022-01-01T00:00:00Z,1607.131,"Florida: homes' net-metered capacity, all technologies (MW)",FL 2022
+eia_net_metering_state_annual,eia_net_metering:FL:all_technologies:RES,capacity,2023-01-01T00:00:00Z,2342.516,"Florida: homes' net-metered capacity, all technologies (MW)",FL 2023
+eia_net_metering_state_annual,eia_net_metering:FL:all_technologies:RES,capacity,2024-01-01T00:00:00Z,2585.88,"Florida: homes' net-metered capacity, all technologies (MW)",FL 2024
+eia_net_metering_state_annual,eia_net_metering:GA:all_technologies:RES,capacity,2019-01-01T00:00:00Z,17.605,"Georgia: homes' net-metered capacity, all technologies (MW)",GA 2019
+eia_net_metering_state_annual,eia_net_metering:GA:all_technologies:RES,capacity,2020-01-01T00:00:00Z,22.905,"Georgia: homes' net-metered capacity, all technologies (MW)",GA 2020
+eia_net_metering_state_annual,eia_net_metering:GA:all_technologies:RES,capacity,2021-01-01T00:00:00Z,35.966,"Georgia: homes' net-metered capacity, all technologies (MW)",GA 2021
+eia_net_metering_state_annual,eia_net_metering:GA:all_technologies:RES,capacity,2022-01-01T00:00:00Z,51.62,"Georgia: homes' net-metered capacity, all technologies (MW)",GA 2022
+eia_net_metering_state_annual,eia_net_metering:GA:all_technologies:RES,capacity,2023-01-01T00:00:00Z,97.441,"Georgia: homes' net-metered capacity, all technologies (MW)",GA 2023
+eia_net_metering_state_annual,eia_net_metering:GA:all_technologies:RES,capacity,2024-01-01T00:00:00Z,143.133,"Georgia: homes' net-metered capacity, all technologies (MW)",GA 2024
+eia_net_metering_state_annual,eia_net_metering:HI:all_technologies:RES,capacity,2019-01-01T00:00:00Z,402.058,"Hawaii: homes' net-metered capacity, all technologies (MW)",HI 2019
+eia_net_metering_state_annual,eia_net_metering:HI:all_technologies:RES,capacity,2020-01-01T00:00:00Z,426.094,"Hawaii: homes' net-metered capacity, all technologies (MW)",HI 2020
+eia_net_metering_state_annual,eia_net_metering:HI:all_technologies:RES,capacity,2021-01-01T00:00:00Z,442.49,"Hawaii: homes' net-metered capacity, all technologies (MW)",HI 2021
+eia_net_metering_state_annual,eia_net_metering:HI:all_technologies:RES,capacity,2022-01-01T00:00:00Z,458.66,"Hawaii: homes' net-metered capacity, all technologies (MW)",HI 2022
+eia_net_metering_state_annual,eia_net_metering:HI:all_technologies:RES,capacity,2023-01-01T00:00:00Z,487.877,"Hawaii: homes' net-metered capacity, all technologies (MW)",HI 2023
+eia_net_metering_state_annual,eia_net_metering:HI:all_technologies:RES,capacity,2024-01-01T00:00:00Z,531.816,"Hawaii: homes' net-metered capacity, all technologies (MW)",HI 2024
+eia_net_metering_state_annual,eia_net_metering:IA:all_technologies:RES,capacity,2019-01-01T00:00:00Z,41.633,"Iowa: homes' net-metered capacity, all technologies (MW)",IA 2019
+eia_net_metering_state_annual,eia_net_metering:IA:all_technologies:RES,capacity,2020-01-01T00:00:00Z,47.567,"Iowa: homes' net-metered capacity, all technologies (MW)",IA 2020
+eia_net_metering_state_annual,eia_net_metering:IA:all_technologies:RES,capacity,2021-01-01T00:00:00Z,60.641,"Iowa: homes' net-metered capacity, all technologies (MW)",IA 2021
+eia_net_metering_state_annual,eia_net_metering:IA:all_technologies:RES,capacity,2022-01-01T00:00:00Z,87.746,"Iowa: homes' net-metered capacity, all technologies (MW)",IA 2022
+eia_net_metering_state_annual,eia_net_metering:IA:all_technologies:RES,capacity,2023-01-01T00:00:00Z,119.271,"Iowa: homes' net-metered capacity, all technologies (MW)",IA 2023
+eia_net_metering_state_annual,eia_net_metering:IA:all_technologies:RES,capacity,2024-01-01T00:00:00Z,140.022,"Iowa: homes' net-metered capacity, all technologies (MW)",IA 2024
+eia_net_metering_state_annual,eia_net_metering:ID:all_technologies:RES,capacity,2019-01-01T00:00:00Z,38.552,"Idaho: homes' net-metered capacity, all technologies (MW)",ID 2019
+eia_net_metering_state_annual,eia_net_metering:ID:all_technologies:RES,capacity,2020-01-01T00:00:00Z,50.343,"Idaho: homes' net-metered capacity, all technologies (MW)",ID 2020
+eia_net_metering_state_annual,eia_net_metering:ID:all_technologies:RES,capacity,2021-01-01T00:00:00Z,67.366,"Idaho: homes' net-metered capacity, all technologies (MW)",ID 2021
+eia_net_metering_state_annual,eia_net_metering:ID:all_technologies:RES,capacity,2022-01-01T00:00:00Z,100.756,"Idaho: homes' net-metered capacity, all technologies (MW)",ID 2022
+eia_net_metering_state_annual,eia_net_metering:ID:all_technologies:RES,capacity,2023-01-01T00:00:00Z,129.778,"Idaho: homes' net-metered capacity, all technologies (MW)",ID 2023
+eia_net_metering_state_annual,eia_net_metering:ID:all_technologies:RES,capacity,2024-01-01T00:00:00Z,149.293,"Idaho: homes' net-metered capacity, all technologies (MW)",ID 2024
+eia_net_metering_state_annual,eia_net_metering:IL:all_technologies:RES,capacity,2019-01-01T00:00:00Z,87.055,"Illinois: homes' net-metered capacity, all technologies (MW)",IL 2019
+eia_net_metering_state_annual,eia_net_metering:IL:all_technologies:RES,capacity,2020-01-01T00:00:00Z,178.056,"Illinois: homes' net-metered capacity, all technologies (MW)",IL 2020
+eia_net_metering_state_annual,eia_net_metering:IL:all_technologies:RES,capacity,2021-01-01T00:00:00Z,273.281,"Illinois: homes' net-metered capacity, all technologies (MW)",IL 2021
+eia_net_metering_state_annual,eia_net_metering:IL:all_technologies:RES,capacity,2022-01-01T00:00:00Z,372.695,"Illinois: homes' net-metered capacity, all technologies (MW)",IL 2022
+eia_net_metering_state_annual,eia_net_metering:IL:all_technologies:RES,capacity,2023-01-01T00:00:00Z,674.069,"Illinois: homes' net-metered capacity, all technologies (MW)",IL 2023
+eia_net_metering_state_annual,eia_net_metering:IL:all_technologies:RES,capacity,2024-01-01T00:00:00Z,945.895,"Illinois: homes' net-metered capacity, all technologies (MW)",IL 2024
+eia_net_metering_state_annual,eia_net_metering:IN:all_technologies:RES,capacity,2019-01-01T00:00:00Z,42.323,"Indiana: homes' net-metered capacity, all technologies (MW)",IN 2019
+eia_net_metering_state_annual,eia_net_metering:IN:all_technologies:RES,capacity,2020-01-01T00:00:00Z,57.546,"Indiana: homes' net-metered capacity, all technologies (MW)",IN 2020
+eia_net_metering_state_annual,eia_net_metering:IN:all_technologies:RES,capacity,2021-01-01T00:00:00Z,76.011,"Indiana: homes' net-metered capacity, all technologies (MW)",IN 2021
+eia_net_metering_state_annual,eia_net_metering:IN:all_technologies:RES,capacity,2022-01-01T00:00:00Z,82.614,"Indiana: homes' net-metered capacity, all technologies (MW)",IN 2022
+eia_net_metering_state_annual,eia_net_metering:IN:all_technologies:RES,capacity,2023-01-01T00:00:00Z,92.028,"Indiana: homes' net-metered capacity, all technologies (MW)",IN 2023
+eia_net_metering_state_annual,eia_net_metering:IN:all_technologies:RES,capacity,2024-01-01T00:00:00Z,96.87,"Indiana: homes' net-metered capacity, all technologies (MW)",IN 2024
+eia_net_metering_state_annual,eia_net_metering:KS:all_technologies:RES,capacity,2019-01-01T00:00:00Z,16.121,"Kansas: homes' net-metered capacity, all technologies (MW)",KS 2019
+eia_net_metering_state_annual,eia_net_metering:KS:all_technologies:RES,capacity,2020-01-01T00:00:00Z,14.719,"Kansas: homes' net-metered capacity, all technologies (MW)",KS 2020
+eia_net_metering_state_annual,eia_net_metering:KS:all_technologies:RES,capacity,2021-01-01T00:00:00Z,23.856,"Kansas: homes' net-metered capacity, all technologies (MW)",KS 2021
+eia_net_metering_state_annual,eia_net_metering:KS:all_technologies:RES,capacity,2022-01-01T00:00:00Z,36.457,"Kansas: homes' net-metered capacity, all technologies (MW)",KS 2022
+eia_net_metering_state_annual,eia_net_metering:KS:all_technologies:RES,capacity,2023-01-01T00:00:00Z,57.251,"Kansas: homes' net-metered capacity, all technologies (MW)",KS 2023
+eia_net_metering_state_annual,eia_net_metering:KS:all_technologies:RES,capacity,2024-01-01T00:00:00Z,68.794,"Kansas: homes' net-metered capacity, all technologies (MW)",KS 2024
+eia_net_metering_state_annual,eia_net_metering:KY:all_technologies:RES,capacity,2019-01-01T00:00:00Z,12.142,"Kentucky: homes' net-metered capacity, all technologies (MW)",KY 2019
+eia_net_metering_state_annual,eia_net_metering:KY:all_technologies:RES,capacity,2020-01-01T00:00:00Z,17.501,"Kentucky: homes' net-metered capacity, all technologies (MW)",KY 2020
+eia_net_metering_state_annual,eia_net_metering:KY:all_technologies:RES,capacity,2021-01-01T00:00:00Z,30.007,"Kentucky: homes' net-metered capacity, all technologies (MW)",KY 2021
+eia_net_metering_state_annual,eia_net_metering:KY:all_technologies:RES,capacity,2022-01-01T00:00:00Z,49.5,"Kentucky: homes' net-metered capacity, all technologies (MW)",KY 2022
+eia_net_metering_state_annual,eia_net_metering:KY:all_technologies:RES,capacity,2023-01-01T00:00:00Z,67.153,"Kentucky: homes' net-metered capacity, all technologies (MW)",KY 2023
+eia_net_metering_state_annual,eia_net_metering:KY:all_technologies:RES,capacity,2024-01-01T00:00:00Z,77.81,"Kentucky: homes' net-metered capacity, all technologies (MW)",KY 2024
+eia_net_metering_state_annual,eia_net_metering:LA:all_technologies:RES,capacity,2019-01-01T00:00:00Z,134.99,"Louisiana: homes' net-metered capacity, all technologies (MW)",LA 2019
+eia_net_metering_state_annual,eia_net_metering:LA:all_technologies:RES,capacity,2020-01-01T00:00:00Z,139.526,"Louisiana: homes' net-metered capacity, all technologies (MW)",LA 2020
+eia_net_metering_state_annual,eia_net_metering:LA:all_technologies:RES,capacity,2021-01-01T00:00:00Z,144.419,"Louisiana: homes' net-metered capacity, all technologies (MW)",LA 2021
+eia_net_metering_state_annual,eia_net_metering:LA:all_technologies:RES,capacity,2022-01-01T00:00:00Z,148.614,"Louisiana: homes' net-metered capacity, all technologies (MW)",LA 2022
+eia_net_metering_state_annual,eia_net_metering:LA:all_technologies:RES,capacity,2023-01-01T00:00:00Z,169.75,"Louisiana: homes' net-metered capacity, all technologies (MW)",LA 2023
+eia_net_metering_state_annual,eia_net_metering:LA:all_technologies:RES,capacity,2024-01-01T00:00:00Z,187.857,"Louisiana: homes' net-metered capacity, all technologies (MW)",LA 2024
+eia_net_metering_state_annual,eia_net_metering:MA:all_technologies:RES,capacity,2019-01-01T00:00:00Z,639.156,"Massachusetts: homes' net-metered capacity, all technologies (MW)",MA 2019
+eia_net_metering_state_annual,eia_net_metering:MA:all_technologies:RES,capacity,2020-01-01T00:00:00Z,717.804,"Massachusetts: homes' net-metered capacity, all technologies (MW)",MA 2020
+eia_net_metering_state_annual,eia_net_metering:MA:all_technologies:RES,capacity,2021-01-01T00:00:00Z,798.139,"Massachusetts: homes' net-metered capacity, all technologies (MW)",MA 2021
+eia_net_metering_state_annual,eia_net_metering:MA:all_technologies:RES,capacity,2022-01-01T00:00:00Z,1046.309,"Massachusetts: homes' net-metered capacity, all technologies (MW)",MA 2022
+eia_net_metering_state_annual,eia_net_metering:MA:all_technologies:RES,capacity,2023-01-01T00:00:00Z,1152.893,"Massachusetts: homes' net-metered capacity, all technologies (MW)",MA 2023
+eia_net_metering_state_annual,eia_net_metering:MA:all_technologies:RES,capacity,2024-01-01T00:00:00Z,1305.841,"Massachusetts: homes' net-metered capacity, all technologies (MW)",MA 2024
+eia_net_metering_state_annual,eia_net_metering:MD:all_technologies:RES,capacity,2019-01-01T00:00:00Z,583.89,"Maryland: homes' net-metered capacity, all technologies (MW)",MD 2019
+eia_net_metering_state_annual,eia_net_metering:MD:all_technologies:RES,capacity,2020-01-01T00:00:00Z,626.253,"Maryland: homes' net-metered capacity, all technologies (MW)",MD 2020
+eia_net_metering_state_annual,eia_net_metering:MD:all_technologies:RES,capacity,2021-01-01T00:00:00Z,678.877,"Maryland: homes' net-metered capacity, all technologies (MW)",MD 2021
+eia_net_metering_state_annual,eia_net_metering:MD:all_technologies:RES,capacity,2022-01-01T00:00:00Z,747.268,"Maryland: homes' net-metered capacity, all technologies (MW)",MD 2022
+eia_net_metering_state_annual,eia_net_metering:MD:all_technologies:RES,capacity,2023-01-01T00:00:00Z,827.027,"Maryland: homes' net-metered capacity, all technologies (MW)",MD 2023
+eia_net_metering_state_annual,eia_net_metering:MD:all_technologies:RES,capacity,2024-01-01T00:00:00Z,907.315,"Maryland: homes' net-metered capacity, all technologies (MW)",MD 2024
+eia_net_metering_state_annual,eia_net_metering:ME:all_technologies:RES,capacity,2019-01-01T00:00:00Z,36.44,"Maine: homes' net-metered capacity, all technologies (MW)",ME 2019
+eia_net_metering_state_annual,eia_net_metering:ME:all_technologies:RES,capacity,2020-01-01T00:00:00Z,42.977,"Maine: homes' net-metered capacity, all technologies (MW)",ME 2020
+eia_net_metering_state_annual,eia_net_metering:ME:all_technologies:RES,capacity,2021-01-01T00:00:00Z,50.499,"Maine: homes' net-metered capacity, all technologies (MW)",ME 2021
+eia_net_metering_state_annual,eia_net_metering:ME:all_technologies:RES,capacity,2022-01-01T00:00:00Z,64.284,"Maine: homes' net-metered capacity, all technologies (MW)",ME 2022
+eia_net_metering_state_annual,eia_net_metering:ME:all_technologies:RES,capacity,2023-01-01T00:00:00Z,84.997,"Maine: homes' net-metered capacity, all technologies (MW)",ME 2023
+eia_net_metering_state_annual,eia_net_metering:ME:all_technologies:RES,capacity,2024-01-01T00:00:00Z,123.144,"Maine: homes' net-metered capacity, all technologies (MW)",ME 2024
+eia_net_metering_state_annual,eia_net_metering:MI:all_technologies:RES,capacity,2019-01-01T00:00:00Z,48.423,"Michigan: homes' net-metered capacity, all technologies (MW)",MI 2019
+eia_net_metering_state_annual,eia_net_metering:MI:all_technologies:RES,capacity,2020-01-01T00:00:00Z,66.954,"Michigan: homes' net-metered capacity, all technologies (MW)",MI 2020
+eia_net_metering_state_annual,eia_net_metering:MI:all_technologies:RES,capacity,2021-01-01T00:00:00Z,86.478,"Michigan: homes' net-metered capacity, all technologies (MW)",MI 2021
+eia_net_metering_state_annual,eia_net_metering:MI:all_technologies:RES,capacity,2022-01-01T00:00:00Z,114.171,"Michigan: homes' net-metered capacity, all technologies (MW)",MI 2022
+eia_net_metering_state_annual,eia_net_metering:MI:all_technologies:RES,capacity,2023-01-01T00:00:00Z,141.469,"Michigan: homes' net-metered capacity, all technologies (MW)",MI 2023
+eia_net_metering_state_annual,eia_net_metering:MI:all_technologies:RES,capacity,2024-01-01T00:00:00Z,159.249,"Michigan: homes' net-metered capacity, all technologies (MW)",MI 2024
+eia_net_metering_state_annual,eia_net_metering:MN:all_technologies:RES,capacity,2019-01-01T00:00:00Z,52.647,"Minnesota: homes' net-metered capacity, all technologies (MW)",MN 2019
+eia_net_metering_state_annual,eia_net_metering:MN:all_technologies:RES,capacity,2020-01-01T00:00:00Z,63.725,"Minnesota: homes' net-metered capacity, all technologies (MW)",MN 2020
+eia_net_metering_state_annual,eia_net_metering:MN:all_technologies:RES,capacity,2021-01-01T00:00:00Z,85.875,"Minnesota: homes' net-metered capacity, all technologies (MW)",MN 2021
+eia_net_metering_state_annual,eia_net_metering:MN:all_technologies:RES,capacity,2022-01-01T00:00:00Z,118.435,"Minnesota: homes' net-metered capacity, all technologies (MW)",MN 2022
+eia_net_metering_state_annual,eia_net_metering:MN:all_technologies:RES,capacity,2023-01-01T00:00:00Z,163.534,"Minnesota: homes' net-metered capacity, all technologies (MW)",MN 2023
+eia_net_metering_state_annual,eia_net_metering:MN:all_technologies:RES,capacity,2024-01-01T00:00:00Z,196.734,"Minnesota: homes' net-metered capacity, all technologies (MW)",MN 2024
+eia_net_metering_state_annual,eia_net_metering:MO:all_technologies:RES,capacity,2019-01-01T00:00:00Z,108.866,"Missouri: homes' net-metered capacity, all technologies (MW)",MO 2019
+eia_net_metering_state_annual,eia_net_metering:MO:all_technologies:RES,capacity,2020-01-01T00:00:00Z,128.541,"Missouri: homes' net-metered capacity, all technologies (MW)",MO 2020
+eia_net_metering_state_annual,eia_net_metering:MO:all_technologies:RES,capacity,2021-01-01T00:00:00Z,169.643,"Missouri: homes' net-metered capacity, all technologies (MW)",MO 2021
+eia_net_metering_state_annual,eia_net_metering:MO:all_technologies:RES,capacity,2022-01-01T00:00:00Z,218.622,"Missouri: homes' net-metered capacity, all technologies (MW)",MO 2022
+eia_net_metering_state_annual,eia_net_metering:MO:all_technologies:RES,capacity,2023-01-01T00:00:00Z,247.21,"Missouri: homes' net-metered capacity, all technologies (MW)",MO 2023
+eia_net_metering_state_annual,eia_net_metering:MO:all_technologies:RES,capacity,2024-01-01T00:00:00Z,277.161,"Missouri: homes' net-metered capacity, all technologies (MW)",MO 2024
+eia_net_metering_state_annual,eia_net_metering:MS:all_technologies:RES,capacity,2019-01-01T00:00:00Z,2.642,"Mississippi: homes' net-metered capacity, all technologies (MW)",MS 2019
+eia_net_metering_state_annual,eia_net_metering:MS:all_technologies:RES,capacity,2020-01-01T00:00:00Z,2.939,"Mississippi: homes' net-metered capacity, all technologies (MW)",MS 2020
+eia_net_metering_state_annual,eia_net_metering:MS:all_technologies:RES,capacity,2021-01-01T00:00:00Z,3.763,"Mississippi: homes' net-metered capacity, all technologies (MW)",MS 2021
+eia_net_metering_state_annual,eia_net_metering:MS:all_technologies:RES,capacity,2022-01-01T00:00:00Z,5.267,"Mississippi: homes' net-metered capacity, all technologies (MW)",MS 2022
+eia_net_metering_state_annual,eia_net_metering:MS:all_technologies:RES,capacity,2023-01-01T00:00:00Z,6.59,"Mississippi: homes' net-metered capacity, all technologies (MW)",MS 2023
+eia_net_metering_state_annual,eia_net_metering:MS:all_technologies:RES,capacity,2024-01-01T00:00:00Z,9.856,"Mississippi: homes' net-metered capacity, all technologies (MW)",MS 2024
+eia_net_metering_state_annual,eia_net_metering:MT:all_technologies:RES,capacity,2019-01-01T00:00:00Z,15.597,"Montana: homes' net-metered capacity, all technologies (MW)",MT 2019
+eia_net_metering_state_annual,eia_net_metering:MT:all_technologies:RES,capacity,2020-01-01T00:00:00Z,16.864,"Montana: homes' net-metered capacity, all technologies (MW)",MT 2020
+eia_net_metering_state_annual,eia_net_metering:MT:all_technologies:RES,capacity,2021-01-01T00:00:00Z,20.751,"Montana: homes' net-metered capacity, all technologies (MW)",MT 2021
+eia_net_metering_state_annual,eia_net_metering:MT:all_technologies:RES,capacity,2022-01-01T00:00:00Z,30.013,"Montana: homes' net-metered capacity, all technologies (MW)",MT 2022
+eia_net_metering_state_annual,eia_net_metering:MT:all_technologies:RES,capacity,2023-01-01T00:00:00Z,46.771,"Montana: homes' net-metered capacity, all technologies (MW)",MT 2023
+eia_net_metering_state_annual,eia_net_metering:MT:all_technologies:RES,capacity,2024-01-01T00:00:00Z,67.687,"Montana: homes' net-metered capacity, all technologies (MW)",MT 2024
+eia_net_metering_state_annual,eia_net_metering:NC:all_technologies:RES,capacity,2019-01-01T00:00:00Z,91.974,"North Carolina: homes' net-metered capacity, all technologies (MW)",NC 2019
+eia_net_metering_state_annual,eia_net_metering:NC:all_technologies:RES,capacity,2020-01-01T00:00:00Z,141.872,"North Carolina: homes' net-metered capacity, all technologies (MW)",NC 2020
+eia_net_metering_state_annual,eia_net_metering:NC:all_technologies:RES,capacity,2021-01-01T00:00:00Z,197.357,"North Carolina: homes' net-metered capacity, all technologies (MW)",NC 2021
+eia_net_metering_state_annual,eia_net_metering:NC:all_technologies:RES,capacity,2022-01-01T00:00:00Z,280.944,"North Carolina: homes' net-metered capacity, all technologies (MW)",NC 2022
+eia_net_metering_state_annual,eia_net_metering:NC:all_technologies:RES,capacity,2023-01-01T00:00:00Z,361.537,"North Carolina: homes' net-metered capacity, all technologies (MW)",NC 2023
+eia_net_metering_state_annual,eia_net_metering:NC:all_technologies:RES,capacity,2024-01-01T00:00:00Z,425.699,"North Carolina: homes' net-metered capacity, all technologies (MW)",NC 2024
+eia_net_metering_state_annual,eia_net_metering:ND:all_technologies:RES,capacity,2019-01-01T00:00:00Z,0.598,"North Dakota: homes' net-metered capacity, all technologies (MW)",ND 2019
+eia_net_metering_state_annual,eia_net_metering:ND:all_technologies:RES,capacity,2020-01-01T00:00:00Z,0.616,"North Dakota: homes' net-metered capacity, all technologies (MW)",ND 2020
+eia_net_metering_state_annual,eia_net_metering:ND:all_technologies:RES,capacity,2021-01-01T00:00:00Z,0.724,"North Dakota: homes' net-metered capacity, all technologies (MW)",ND 2021
+eia_net_metering_state_annual,eia_net_metering:ND:all_technologies:RES,capacity,2022-01-01T00:00:00Z,0.897,"North Dakota: homes' net-metered capacity, all technologies (MW)",ND 2022
+eia_net_metering_state_annual,eia_net_metering:ND:all_technologies:RES,capacity,2023-01-01T00:00:00Z,1.09,"North Dakota: homes' net-metered capacity, all technologies (MW)",ND 2023
+eia_net_metering_state_annual,eia_net_metering:ND:all_technologies:RES,capacity,2024-01-01T00:00:00Z,1.323,"North Dakota: homes' net-metered capacity, all technologies (MW)",ND 2024
+eia_net_metering_state_annual,eia_net_metering:NE:all_technologies:RES,capacity,2019-01-01T00:00:00Z,7.666,"Nebraska: homes' net-metered capacity, all technologies (MW)",NE 2019
+eia_net_metering_state_annual,eia_net_metering:NE:all_technologies:RES,capacity,2020-01-01T00:00:00Z,5.796,"Nebraska: homes' net-metered capacity, all technologies (MW)",NE 2020
+eia_net_metering_state_annual,eia_net_metering:NE:all_technologies:RES,capacity,2021-01-01T00:00:00Z,8.583,"Nebraska: homes' net-metered capacity, all technologies (MW)",NE 2021
+eia_net_metering_state_annual,eia_net_metering:NE:all_technologies:RES,capacity,2022-01-01T00:00:00Z,15.772,"Nebraska: homes' net-metered capacity, all technologies (MW)",NE 2022
+eia_net_metering_state_annual,eia_net_metering:NE:all_technologies:RES,capacity,2023-01-01T00:00:00Z,25.212,"Nebraska: homes' net-metered capacity, all technologies (MW)",NE 2023
+eia_net_metering_state_annual,eia_net_metering:NE:all_technologies:RES,capacity,2024-01-01T00:00:00Z,27.372,"Nebraska: homes' net-metered capacity, all technologies (MW)",NE 2024
+eia_net_metering_state_annual,eia_net_metering:NH:all_technologies:RES,capacity,2019-01-01T00:00:00Z,64.646,"New Hampshire: homes' net-metered capacity, all technologies (MW)",NH 2019
+eia_net_metering_state_annual,eia_net_metering:NH:all_technologies:RES,capacity,2020-01-01T00:00:00Z,73.505,"New Hampshire: homes' net-metered capacity, all technologies (MW)",NH 2020
+eia_net_metering_state_annual,eia_net_metering:NH:all_technologies:RES,capacity,2021-01-01T00:00:00Z,85.294,"New Hampshire: homes' net-metered capacity, all technologies (MW)",NH 2021
+eia_net_metering_state_annual,eia_net_metering:NH:all_technologies:RES,capacity,2022-01-01T00:00:00Z,106.555,"New Hampshire: homes' net-metered capacity, all technologies (MW)",NH 2022
+eia_net_metering_state_annual,eia_net_metering:NH:all_technologies:RES,capacity,2023-01-01T00:00:00Z,152.077,"New Hampshire: homes' net-metered capacity, all technologies (MW)",NH 2023
+eia_net_metering_state_annual,eia_net_metering:NH:all_technologies:RES,capacity,2024-01-01T00:00:00Z,181.93,"New Hampshire: homes' net-metered capacity, all technologies (MW)",NH 2024
+eia_net_metering_state_annual,eia_net_metering:NJ:all_technologies:RES,capacity,2019-01-01T00:00:00Z,832.118,"New Jersey: homes' net-metered capacity, all technologies (MW)",NJ 2019
+eia_net_metering_state_annual,eia_net_metering:NJ:all_technologies:RES,capacity,2020-01-01T00:00:00Z,934.195,"New Jersey: homes' net-metered capacity, all technologies (MW)",NJ 2020
+eia_net_metering_state_annual,eia_net_metering:NJ:all_technologies:RES,capacity,2021-01-01T00:00:00Z,1040.457,"New Jersey: homes' net-metered capacity, all technologies (MW)",NJ 2021
+eia_net_metering_state_annual,eia_net_metering:NJ:all_technologies:RES,capacity,2022-01-01T00:00:00Z,1191.73,"New Jersey: homes' net-metered capacity, all technologies (MW)",NJ 2022
+eia_net_metering_state_annual,eia_net_metering:NJ:all_technologies:RES,capacity,2023-01-01T00:00:00Z,1268.34,"New Jersey: homes' net-metered capacity, all technologies (MW)",NJ 2023
+eia_net_metering_state_annual,eia_net_metering:NJ:all_technologies:RES,capacity,2024-01-01T00:00:00Z,1383.125,"New Jersey: homes' net-metered capacity, all technologies (MW)",NJ 2024
+eia_net_metering_state_annual,eia_net_metering:NM:all_technologies:RES,capacity,2019-01-01T00:00:00Z,121.909,"New Mexico: homes' net-metered capacity, all technologies (MW)",NM 2019
+eia_net_metering_state_annual,eia_net_metering:NM:all_technologies:RES,capacity,2020-01-01T00:00:00Z,151.032,"New Mexico: homes' net-metered capacity, all technologies (MW)",NM 2020
+eia_net_metering_state_annual,eia_net_metering:NM:all_technologies:RES,capacity,2021-01-01T00:00:00Z,195.583,"New Mexico: homes' net-metered capacity, all technologies (MW)",NM 2021
+eia_net_metering_state_annual,eia_net_metering:NM:all_technologies:RES,capacity,2022-01-01T00:00:00Z,243.22,"New Mexico: homes' net-metered capacity, all technologies (MW)",NM 2022
+eia_net_metering_state_annual,eia_net_metering:NM:all_technologies:RES,capacity,2023-01-01T00:00:00Z,304.472,"New Mexico: homes' net-metered capacity, all technologies (MW)",NM 2023
+eia_net_metering_state_annual,eia_net_metering:NM:all_technologies:RES,capacity,2024-01-01T00:00:00Z,333.428,"New Mexico: homes' net-metered capacity, all technologies (MW)",NM 2024
+eia_net_metering_state_annual,eia_net_metering:NV:all_technologies:RES,capacity,2019-01-01T00:00:00Z,338.503,"Nevada: homes' net-metered capacity, all technologies (MW)",NV 2019
+eia_net_metering_state_annual,eia_net_metering:NV:all_technologies:RES,capacity,2020-01-01T00:00:00Z,438.823,"Nevada: homes' net-metered capacity, all technologies (MW)",NV 2020
+eia_net_metering_state_annual,eia_net_metering:NV:all_technologies:RES,capacity,2021-01-01T00:00:00Z,552.93,"Nevada: homes' net-metered capacity, all technologies (MW)",NV 2021
+eia_net_metering_state_annual,eia_net_metering:NV:all_technologies:RES,capacity,2022-01-01T00:00:00Z,679.818,"Nevada: homes' net-metered capacity, all technologies (MW)",NV 2022
+eia_net_metering_state_annual,eia_net_metering:NV:all_technologies:RES,capacity,2023-01-01T00:00:00Z,853.233,"Nevada: homes' net-metered capacity, all technologies (MW)",NV 2023
+eia_net_metering_state_annual,eia_net_metering:NV:all_technologies:RES,capacity,2024-01-01T00:00:00Z,1021.214,"Nevada: homes' net-metered capacity, all technologies (MW)",NV 2024
+eia_net_metering_state_annual,eia_net_metering:NY:all_technologies:RES,capacity,2019-01-01T00:00:00Z,831.418,"New York: homes' net-metered capacity, all technologies (MW)",NY 2019
+eia_net_metering_state_annual,eia_net_metering:NY:all_technologies:RES,capacity,2020-01-01T00:00:00Z,926.315,"New York: homes' net-metered capacity, all technologies (MW)",NY 2020
+eia_net_metering_state_annual,eia_net_metering:NY:all_technologies:RES,capacity,2021-01-01T00:00:00Z,1057.426,"New York: homes' net-metered capacity, all technologies (MW)",NY 2021
+eia_net_metering_state_annual,eia_net_metering:NY:all_technologies:RES,capacity,2022-01-01T00:00:00Z,1222.637,"New York: homes' net-metered capacity, all technologies (MW)",NY 2022
+eia_net_metering_state_annual,eia_net_metering:NY:all_technologies:RES,capacity,2023-01-01T00:00:00Z,1416.884,"New York: homes' net-metered capacity, all technologies (MW)",NY 2023
+eia_net_metering_state_annual,eia_net_metering:NY:all_technologies:RES,capacity,2024-01-01T00:00:00Z,1579.913,"New York: homes' net-metered capacity, all technologies (MW)",NY 2024
+eia_net_metering_state_annual,eia_net_metering:OH:all_technologies:RES,capacity,2019-01-01T00:00:00Z,60.211,"Ohio: homes' net-metered capacity, all technologies (MW)",OH 2019
+eia_net_metering_state_annual,eia_net_metering:OH:all_technologies:RES,capacity,2020-01-01T00:00:00Z,83.666,"Ohio: homes' net-metered capacity, all technologies (MW)",OH 2020
+eia_net_metering_state_annual,eia_net_metering:OH:all_technologies:RES,capacity,2021-01-01T00:00:00Z,107.305,"Ohio: homes' net-metered capacity, all technologies (MW)",OH 2021
+eia_net_metering_state_annual,eia_net_metering:OH:all_technologies:RES,capacity,2022-01-01T00:00:00Z,129.911,"Ohio: homes' net-metered capacity, all technologies (MW)",OH 2022
+eia_net_metering_state_annual,eia_net_metering:OH:all_technologies:RES,capacity,2023-01-01T00:00:00Z,167.978,"Ohio: homes' net-metered capacity, all technologies (MW)",OH 2023
+eia_net_metering_state_annual,eia_net_metering:OH:all_technologies:RES,capacity,2024-01-01T00:00:00Z,206.37,"Ohio: homes' net-metered capacity, all technologies (MW)",OH 2024
+eia_net_metering_state_annual,eia_net_metering:OK:all_technologies:RES,capacity,2019-01-01T00:00:00Z,13.21,"Oklahoma: homes' net-metered capacity, all technologies (MW)",OK 2019
+eia_net_metering_state_annual,eia_net_metering:OK:all_technologies:RES,capacity,2020-01-01T00:00:00Z,23.996,"Oklahoma: homes' net-metered capacity, all technologies (MW)",OK 2020
+eia_net_metering_state_annual,eia_net_metering:OK:all_technologies:RES,capacity,2021-01-01T00:00:00Z,39.435,"Oklahoma: homes' net-metered capacity, all technologies (MW)",OK 2021
+eia_net_metering_state_annual,eia_net_metering:OK:all_technologies:RES,capacity,2022-01-01T00:00:00Z,60.739,"Oklahoma: homes' net-metered capacity, all technologies (MW)",OK 2022
+eia_net_metering_state_annual,eia_net_metering:OK:all_technologies:RES,capacity,2023-01-01T00:00:00Z,106.639,"Oklahoma: homes' net-metered capacity, all technologies (MW)",OK 2023
+eia_net_metering_state_annual,eia_net_metering:OK:all_technologies:RES,capacity,2024-01-01T00:00:00Z,135.053,"Oklahoma: homes' net-metered capacity, all technologies (MW)",OK 2024
+eia_net_metering_state_annual,eia_net_metering:OR:all_technologies:RES,capacity,2019-01-01T00:00:00Z,88.929,"Oregon: homes' net-metered capacity, all technologies (MW)",OR 2019
+eia_net_metering_state_annual,eia_net_metering:OR:all_technologies:RES,capacity,2020-01-01T00:00:00Z,106.536,"Oregon: homes' net-metered capacity, all technologies (MW)",OR 2020
+eia_net_metering_state_annual,eia_net_metering:OR:all_technologies:RES,capacity,2021-01-01T00:00:00Z,141.272,"Oregon: homes' net-metered capacity, all technologies (MW)",OR 2021
+eia_net_metering_state_annual,eia_net_metering:OR:all_technologies:RES,capacity,2022-01-01T00:00:00Z,207.428,"Oregon: homes' net-metered capacity, all technologies (MW)",OR 2022
+eia_net_metering_state_annual,eia_net_metering:OR:all_technologies:RES,capacity,2023-01-01T00:00:00Z,279.864,"Oregon: homes' net-metered capacity, all technologies (MW)",OR 2023
+eia_net_metering_state_annual,eia_net_metering:OR:all_technologies:RES,capacity,2024-01-01T00:00:00Z,334.278,"Oregon: homes' net-metered capacity, all technologies (MW)",OR 2024
+eia_net_metering_state_annual,eia_net_metering:PA:all_technologies:RES,capacity,2019-01-01T00:00:00Z,222.282,"Pennsylvania: homes' net-metered capacity, all technologies (MW)",PA 2019
+eia_net_metering_state_annual,eia_net_metering:PA:all_technologies:RES,capacity,2020-01-01T00:00:00Z,273.867,"Pennsylvania: homes' net-metered capacity, all technologies (MW)",PA 2020
+eia_net_metering_state_annual,eia_net_metering:PA:all_technologies:RES,capacity,2021-01-01T00:00:00Z,318.783,"Pennsylvania: homes' net-metered capacity, all technologies (MW)",PA 2021
+eia_net_metering_state_annual,eia_net_metering:PA:all_technologies:RES,capacity,2022-01-01T00:00:00Z,407.682,"Pennsylvania: homes' net-metered capacity, all technologies (MW)",PA 2022
+eia_net_metering_state_annual,eia_net_metering:PA:all_technologies:RES,capacity,2023-01-01T00:00:00Z,551.761,"Pennsylvania: homes' net-metered capacity, all technologies (MW)",PA 2023
+eia_net_metering_state_annual,eia_net_metering:PA:all_technologies:RES,capacity,2024-01-01T00:00:00Z,657.833,"Pennsylvania: homes' net-metered capacity, all technologies (MW)",PA 2024
+eia_net_metering_state_annual,eia_net_metering:RI:all_technologies:RES,capacity,2019-01-01T00:00:00Z,23.168,"Rhode Island: homes' net-metered capacity, all technologies (MW)",RI 2019
+eia_net_metering_state_annual,eia_net_metering:RI:all_technologies:RES,capacity,2020-01-01T00:00:00Z,32.605,"Rhode Island: homes' net-metered capacity, all technologies (MW)",RI 2020
+eia_net_metering_state_annual,eia_net_metering:RI:all_technologies:RES,capacity,2021-01-01T00:00:00Z,43.97,"Rhode Island: homes' net-metered capacity, all technologies (MW)",RI 2021
+eia_net_metering_state_annual,eia_net_metering:RI:all_technologies:RES,capacity,2022-01-01T00:00:00Z,57.683,"Rhode Island: homes' net-metered capacity, all technologies (MW)",RI 2022
+eia_net_metering_state_annual,eia_net_metering:RI:all_technologies:RES,capacity,2023-01-01T00:00:00Z,98.06,"Rhode Island: homes' net-metered capacity, all technologies (MW)",RI 2023
+eia_net_metering_state_annual,eia_net_metering:RI:all_technologies:RES,capacity,2024-01-01T00:00:00Z,106.015,"Rhode Island: homes' net-metered capacity, all technologies (MW)",RI 2024
+eia_net_metering_state_annual,eia_net_metering:SC:all_technologies:RES,capacity,2019-01-01T00:00:00Z,166.047,"South Carolina: homes' net-metered capacity, all technologies (MW)",SC 2019
+eia_net_metering_state_annual,eia_net_metering:SC:all_technologies:RES,capacity,2020-01-01T00:00:00Z,193.984,"South Carolina: homes' net-metered capacity, all technologies (MW)",SC 2020
+eia_net_metering_state_annual,eia_net_metering:SC:all_technologies:RES,capacity,2021-01-01T00:00:00Z,220.892,"South Carolina: homes' net-metered capacity, all technologies (MW)",SC 2021
+eia_net_metering_state_annual,eia_net_metering:SC:all_technologies:RES,capacity,2022-01-01T00:00:00Z,257.321,"South Carolina: homes' net-metered capacity, all technologies (MW)",SC 2022
+eia_net_metering_state_annual,eia_net_metering:SC:all_technologies:RES,capacity,2023-01-01T00:00:00Z,288.041,"South Carolina: homes' net-metered capacity, all technologies (MW)",SC 2023
+eia_net_metering_state_annual,eia_net_metering:SC:all_technologies:RES,capacity,2024-01-01T00:00:00Z,303.228,"South Carolina: homes' net-metered capacity, all technologies (MW)",SC 2024
+eia_net_metering_state_annual,eia_net_metering:SD:all_technologies:RES,capacity,2019-01-01T00:00:00Z,0.474,"South Dakota: homes' net-metered capacity, all technologies (MW)",SD 2019
+eia_net_metering_state_annual,eia_net_metering:SD:all_technologies:RES,capacity,2020-01-01T00:00:00Z,0.598,"South Dakota: homes' net-metered capacity, all technologies (MW)",SD 2020
+eia_net_metering_state_annual,eia_net_metering:SD:all_technologies:RES,capacity,2021-01-01T00:00:00Z,0.704,"South Dakota: homes' net-metered capacity, all technologies (MW)",SD 2021
+eia_net_metering_state_annual,eia_net_metering:SD:all_technologies:RES,capacity,2022-01-01T00:00:00Z,1.047,"South Dakota: homes' net-metered capacity, all technologies (MW)",SD 2022
+eia_net_metering_state_annual,eia_net_metering:SD:all_technologies:RES,capacity,2023-01-01T00:00:00Z,2.324,"South Dakota: homes' net-metered capacity, all technologies (MW)",SD 2023
+eia_net_metering_state_annual,eia_net_metering:SD:all_technologies:RES,capacity,2024-01-01T00:00:00Z,3.721,"South Dakota: homes' net-metered capacity, all technologies (MW)",SD 2024
+eia_net_metering_state_annual,eia_net_metering:TN:all_technologies:RES,capacity,2019-01-01T00:00:00Z,0.147,"Tennessee: homes' net-metered capacity, all technologies (MW)",TN 2019
+eia_net_metering_state_annual,eia_net_metering:TN:all_technologies:RES,capacity,2020-01-01T00:00:00Z,0.177,"Tennessee: homes' net-metered capacity, all technologies (MW)",TN 2020
+eia_net_metering_state_annual,eia_net_metering:TN:all_technologies:RES,capacity,2021-01-01T00:00:00Z,0.272,"Tennessee: homes' net-metered capacity, all technologies (MW)",TN 2021
+eia_net_metering_state_annual,eia_net_metering:TN:all_technologies:RES,capacity,2022-01-01T00:00:00Z,0.388,"Tennessee: homes' net-metered capacity, all technologies (MW)",TN 2022
+eia_net_metering_state_annual,eia_net_metering:TN:all_technologies:RES,capacity,2023-01-01T00:00:00Z,0.531,"Tennessee: homes' net-metered capacity, all technologies (MW)",TN 2023
+eia_net_metering_state_annual,eia_net_metering:TN:all_technologies:RES,capacity,2024-01-01T00:00:00Z,0.601,"Tennessee: homes' net-metered capacity, all technologies (MW)",TN 2024
+eia_net_metering_state_annual,eia_net_metering:TX:all_technologies:RES,capacity,2019-01-01T00:00:00Z,311.987,"Texas: homes' net-metered capacity, all technologies (MW)",TX 2019
+eia_net_metering_state_annual,eia_net_metering:TX:all_technologies:RES,capacity,2020-01-01T00:00:00Z,406.809,"Texas: homes' net-metered capacity, all technologies (MW)",TX 2020
+eia_net_metering_state_annual,eia_net_metering:TX:all_technologies:RES,capacity,2021-01-01T00:00:00Z,533.251,"Texas: homes' net-metered capacity, all technologies (MW)",TX 2021
+eia_net_metering_state_annual,eia_net_metering:TX:all_technologies:RES,capacity,2022-01-01T00:00:00Z,684.869,"Texas: homes' net-metered capacity, all technologies (MW)",TX 2022
+eia_net_metering_state_annual,eia_net_metering:TX:all_technologies:RES,capacity,2023-01-01T00:00:00Z,889.073,"Texas: homes' net-metered capacity, all technologies (MW)",TX 2023
+eia_net_metering_state_annual,eia_net_metering:TX:all_technologies:RES,capacity,2024-01-01T00:00:00Z,1002.145,"Texas: homes' net-metered capacity, all technologies (MW)",TX 2024
+eia_net_metering_state_annual,eia_net_metering:US:all_technologies:RES,capacity,2019-01-01T00:00:00Z,13997.811,"the US: homes' net-metered capacity, all technologies (MW)",US 2019
+eia_net_metering_state_annual,eia_net_metering:US:all_technologies:RES,capacity,2020-01-01T00:00:00Z,16583.921,"the US: homes' net-metered capacity, all technologies (MW)",US 2020
+eia_net_metering_state_annual,eia_net_metering:US:all_technologies:RES,capacity,2021-01-01T00:00:00Z,20123.453,"the US: homes' net-metered capacity, all technologies (MW)",US 2021
+eia_net_metering_state_annual,eia_net_metering:US:all_technologies:RES,capacity,2022-01-01T00:00:00Z,24868.296,"the US: homes' net-metered capacity, all technologies (MW)",US 2022
+eia_net_metering_state_annual,eia_net_metering:US:all_technologies:RES,capacity,2023-01-01T00:00:00Z,30826.677,"the US: homes' net-metered capacity, all technologies (MW)",US 2023
+eia_net_metering_state_annual,eia_net_metering:US:all_technologies:RES,capacity,2024-01-01T00:00:00Z,34602.819,"the US: homes' net-metered capacity, all technologies (MW)",US 2024
+eia_net_metering_state_annual,eia_net_metering:UT:all_technologies:RES,capacity,2019-01-01T00:00:00Z,217.943,"Utah: homes' net-metered capacity, all technologies (MW)",UT 2019
+eia_net_metering_state_annual,eia_net_metering:UT:all_technologies:RES,capacity,2020-01-01T00:00:00Z,260.88,"Utah: homes' net-metered capacity, all technologies (MW)",UT 2020
+eia_net_metering_state_annual,eia_net_metering:UT:all_technologies:RES,capacity,2021-01-01T00:00:00Z,312.021,"Utah: homes' net-metered capacity, all technologies (MW)",UT 2021
+eia_net_metering_state_annual,eia_net_metering:UT:all_technologies:RES,capacity,2022-01-01T00:00:00Z,379.31,"Utah: homes' net-metered capacity, all technologies (MW)",UT 2022
+eia_net_metering_state_annual,eia_net_metering:UT:all_technologies:RES,capacity,2023-01-01T00:00:00Z,430.026,"Utah: homes' net-metered capacity, all technologies (MW)",UT 2023
+eia_net_metering_state_annual,eia_net_metering:UT:all_technologies:RES,capacity,2024-01-01T00:00:00Z,481.581,"Utah: homes' net-metered capacity, all technologies (MW)",UT 2024
+eia_net_metering_state_annual,eia_net_metering:VA:all_technologies:RES,capacity,2019-01-01T00:00:00Z,73.085,"Virginia: homes' net-metered capacity, all technologies (MW)",VA 2019
+eia_net_metering_state_annual,eia_net_metering:VA:all_technologies:RES,capacity,2020-01-01T00:00:00Z,112.32,"Virginia: homes' net-metered capacity, all technologies (MW)",VA 2020
+eia_net_metering_state_annual,eia_net_metering:VA:all_technologies:RES,capacity,2021-01-01T00:00:00Z,172.536,"Virginia: homes' net-metered capacity, all technologies (MW)",VA 2021
+eia_net_metering_state_annual,eia_net_metering:VA:all_technologies:RES,capacity,2022-01-01T00:00:00Z,196.004,"Virginia: homes' net-metered capacity, all technologies (MW)",VA 2022
+eia_net_metering_state_annual,eia_net_metering:VA:all_technologies:RES,capacity,2023-01-01T00:00:00Z,439.432,"Virginia: homes' net-metered capacity, all technologies (MW)",VA 2023
+eia_net_metering_state_annual,eia_net_metering:VA:all_technologies:RES,capacity,2024-01-01T00:00:00Z,513.987,"Virginia: homes' net-metered capacity, all technologies (MW)",VA 2024
+eia_net_metering_state_annual,eia_net_metering:VT:all_technologies:RES,capacity,2019-01-01T00:00:00Z,78.815,"Vermont: homes' net-metered capacity, all technologies (MW)",VT 2019
+eia_net_metering_state_annual,eia_net_metering:VT:all_technologies:RES,capacity,2020-01-01T00:00:00Z,79.629,"Vermont: homes' net-metered capacity, all technologies (MW)",VT 2020
+eia_net_metering_state_annual,eia_net_metering:VT:all_technologies:RES,capacity,2021-01-01T00:00:00Z,88.007,"Vermont: homes' net-metered capacity, all technologies (MW)",VT 2021
+eia_net_metering_state_annual,eia_net_metering:VT:all_technologies:RES,capacity,2022-01-01T00:00:00Z,98.787,"Vermont: homes' net-metered capacity, all technologies (MW)",VT 2022
+eia_net_metering_state_annual,eia_net_metering:VT:all_technologies:RES,capacity,2023-01-01T00:00:00Z,106.381,"Vermont: homes' net-metered capacity, all technologies (MW)",VT 2023
+eia_net_metering_state_annual,eia_net_metering:VT:all_technologies:RES,capacity,2024-01-01T00:00:00Z,103.8,"Vermont: homes' net-metered capacity, all technologies (MW)",VT 2024
+eia_net_metering_state_annual,eia_net_metering:WA:all_technologies:RES,capacity,2019-01-01T00:00:00Z,147.171,"Washington: homes' net-metered capacity, all technologies (MW)",WA 2019
+eia_net_metering_state_annual,eia_net_metering:WA:all_technologies:RES,capacity,2020-01-01T00:00:00Z,171.15,"Washington: homes' net-metered capacity, all technologies (MW)",WA 2020
+eia_net_metering_state_annual,eia_net_metering:WA:all_technologies:RES,capacity,2021-01-01T00:00:00Z,214.884,"Washington: homes' net-metered capacity, all technologies (MW)",WA 2021
+eia_net_metering_state_annual,eia_net_metering:WA:all_technologies:RES,capacity,2022-01-01T00:00:00Z,291.472,"Washington: homes' net-metered capacity, all technologies (MW)",WA 2022
+eia_net_metering_state_annual,eia_net_metering:WA:all_technologies:RES,capacity,2023-01-01T00:00:00Z,373.065,"Washington: homes' net-metered capacity, all technologies (MW)",WA 2023
+eia_net_metering_state_annual,eia_net_metering:WA:all_technologies:RES,capacity,2024-01-01T00:00:00Z,430.722,"Washington: homes' net-metered capacity, all technologies (MW)",WA 2024
+eia_net_metering_state_annual,eia_net_metering:WI:all_technologies:RES,capacity,2019-01-01T00:00:00Z,33.75,"Wisconsin: homes' net-metered capacity, all technologies (MW)",WI 2019
+eia_net_metering_state_annual,eia_net_metering:WI:all_technologies:RES,capacity,2020-01-01T00:00:00Z,40.196,"Wisconsin: homes' net-metered capacity, all technologies (MW)",WI 2020
+eia_net_metering_state_annual,eia_net_metering:WI:all_technologies:RES,capacity,2021-01-01T00:00:00Z,57.453,"Wisconsin: homes' net-metered capacity, all technologies (MW)",WI 2021
+eia_net_metering_state_annual,eia_net_metering:WI:all_technologies:RES,capacity,2022-01-01T00:00:00Z,79.18,"Wisconsin: homes' net-metered capacity, all technologies (MW)",WI 2022
+eia_net_metering_state_annual,eia_net_metering:WI:all_technologies:RES,capacity,2023-01-01T00:00:00Z,108.687,"Wisconsin: homes' net-metered capacity, all technologies (MW)",WI 2023
+eia_net_metering_state_annual,eia_net_metering:WI:all_technologies:RES,capacity,2024-01-01T00:00:00Z,138.182,"Wisconsin: homes' net-metered capacity, all technologies (MW)",WI 2024
+eia_net_metering_state_annual,eia_net_metering:WV:all_technologies:RES,capacity,2019-01-01T00:00:00Z,6.441,"West Virginia: homes' net-metered capacity, all technologies (MW)",WV 2019
+eia_net_metering_state_annual,eia_net_metering:WV:all_technologies:RES,capacity,2020-01-01T00:00:00Z,7.703,"West Virginia: homes' net-metered capacity, all technologies (MW)",WV 2020
+eia_net_metering_state_annual,eia_net_metering:WV:all_technologies:RES,capacity,2021-01-01T00:00:00Z,12.491,"West Virginia: homes' net-metered capacity, all technologies (MW)",WV 2021
+eia_net_metering_state_annual,eia_net_metering:WV:all_technologies:RES,capacity,2022-01-01T00:00:00Z,18.797,"West Virginia: homes' net-metered capacity, all technologies (MW)",WV 2022
+eia_net_metering_state_annual,eia_net_metering:WV:all_technologies:RES,capacity,2023-01-01T00:00:00Z,26.439,"West Virginia: homes' net-metered capacity, all technologies (MW)",WV 2023
+eia_net_metering_state_annual,eia_net_metering:WV:all_technologies:RES,capacity,2024-01-01T00:00:00Z,32.637,"West Virginia: homes' net-metered capacity, all technologies (MW)",WV 2024
+eia_net_metering_state_annual,eia_net_metering:WY:all_technologies:RES,capacity,2019-01-01T00:00:00Z,5.941,"Wyoming: homes' net-metered capacity, all technologies (MW)",WY 2019
+eia_net_metering_state_annual,eia_net_metering:WY:all_technologies:RES,capacity,2020-01-01T00:00:00Z,7.391,"Wyoming: homes' net-metered capacity, all technologies (MW)",WY 2020
+eia_net_metering_state_annual,eia_net_metering:WY:all_technologies:RES,capacity,2021-01-01T00:00:00Z,9.806,"Wyoming: homes' net-metered capacity, all technologies (MW)",WY 2021
+eia_net_metering_state_annual,eia_net_metering:WY:all_technologies:RES,capacity,2022-01-01T00:00:00Z,13.411,"Wyoming: homes' net-metered capacity, all technologies (MW)",WY 2022
+eia_net_metering_state_annual,eia_net_metering:WY:all_technologies:RES,capacity,2023-01-01T00:00:00Z,15.024,"Wyoming: homes' net-metered capacity, all technologies (MW)",WY 2023
+eia_net_metering_state_annual,eia_net_metering:WY:all_technologies:RES,capacity,2024-01-01T00:00:00Z,19.095,"Wyoming: homes' net-metered capacity, all technologies (MW)",WY 2024

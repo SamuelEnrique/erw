@@ -1,0 +1,23 @@
+# Chain 920, q1369: At how many utilities with 100,000 customers or more did the average customer go without power for a full day (24 hours) or more in 2024, counting major storms, against 2025?
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:40:03Z
+# Careful: EIA-861's reliability reports under the IEEE standard: minutes a customer went without power in the year, major event days (large storms) counted, each utility's states weighted by its customers there; utilities with 100,000 customers or more under the standard; a full day is 1,440 minutes. Utilities that report under another standard or none are not counted. Puerto Rico's utility is among them.
+# eia861_utility_reliability: Retrieved: 20261023T004410Z (UTC) by warehouse/connectors/eia861_reliability.py (the zips as saved by earlier runs)
+# eia861_utility_reliability: Source: eia:eia861:reliability U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Reliability_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_utility_reliability: File holds 90705 rows, 2015-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 90705 rows: 90705 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia861_utility_reliability,eia861_reliability:15497,ieee_saidi_with_med_weighted,2024-01-01T00:00:00Z,4415.05,"Puerto Rico Electric Pwr Authority: minutes without power a customer, 2024, storms counted",15497 2024
+eia861_utility_reliability,eia861_reliability:8901,ieee_saidi_with_med_weighted,2024-01-01T00:00:00Z,4315.811,"CenterPoint Energy: minutes without power a customer, 2024, storms counted",8901 2024
+eia861_utility_reliability,eia861_reliability:18454,ieee_saidi_with_med_weighted,2024-01-01T00:00:00Z,4239.69,"Tampa Electric Co: minutes without power a customer, 2024, storms counted",18454 2024
+eia861_utility_reliability,eia861_reliability:5416,ieee_saidi_with_med_weighted,2024-01-01T00:00:00Z,3063.106585954221,"Duke Energy Carolinas, LLC: minutes without power a customer, 2024, storms counted",5416 2024
+eia861_utility_reliability,eia861_reliability:6455,ieee_saidi_with_med_weighted,2024-01-01T00:00:00Z,2499.54,"Duke Energy Florida, LLC: minutes without power a customer, 2024, storms counted",6455 2024
+eia861_utility_reliability,eia861_reliability:3757,ieee_saidi_with_med_weighted,2024-01-01T00:00:00Z,2142.0,"Clay Electric Cooperative, Inc - (FL): minutes without power a customer, 2024, storms counted",3757 2024
+eia861_utility_reliability,eia861_reliability:3755,ieee_saidi_with_med_weighted,2024-01-01T00:00:00Z,1918.07,"Cleveland Electric Illum Co: minutes without power a customer, 2024, storms counted",3755 2024
+eia861_utility_reliability,eia861_reliability:17539,ieee_saidi_with_med_weighted,2024-01-01T00:00:00Z,1908.47,"Dominion Energy South Carolina, Inc: minutes without power a customer, 2024, storms counted",17539 2024
+eia861_utility_reliability,eia861_reliability:3266,ieee_saidi_with_med_weighted,2024-01-01T00:00:00Z,1893.5,"Central Maine Power Co: minutes without power a customer, 2024, storms counted",3266 2024
+eia861_utility_reliability,eia861_reliability:733,ieee_saidi_with_med_weighted,2024-01-01T00:00:00Z,1764.9010504318867,"Appalachian Power Co: minutes without power a customer, 2024, storms counted",733 2024
+eia861_utility_reliability,eia861_reliability:55937,ieee_saidi_with_med_weighted,2024-01-01T00:00:00Z,1727.5,"Entergy Texas Inc.: minutes without power a customer, 2024, storms counted",55937 2024
+eia861_utility_reliability,eia861_reliability:3093,ieee_saidi_with_med_weighted,2024-01-01T00:00:00Z,1657.818405961282,"Carroll Electric Coop Corp - (AR): minutes without power a customer, 2024, storms counted",3093 2024
+eia861_utility_reliability,eia861_reliability:3046,ieee_saidi_with_med_weighted,2024-01-01T00:00:00Z,1650.3933499167576,"Duke Energy Progress - (NC): minutes without power a customer, 2024, storms counted",3046 2024
+eia861_utility_reliability,eia861_reliability:7140,ieee_saidi_with_med_weighted,2024-01-01T00:00:00Z,1516.16,"Georgia Power Co: minutes without power a customer, 2024, storms counted",7140 2024
+eia861_utility_reliability,eia861_reliability:38084,ieee_saidi_with_med_weighted,2025-01-01T00:00:00Z,4400.69,"Great Lakes Energy Coop: minutes without power a customer, 2025, storms counted",38084 2025
+eia861_utility_reliability,eia861_reliability:15497,ieee_saidi_with_med_weighted,2025-01-01T00:00:00Z,3547.28,"Puerto Rico Electric Pwr Authority: minutes without power a customer, 2025, storms counted",15497 2025

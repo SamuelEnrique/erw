@@ -1,0 +1,109 @@
+# Chain 920, q1370: In how many states did the average customer lose power more than twice in 2025, counting major storms, against 2015?
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:40:03Z
+# Careful: EIA-861's reliability reports under the IEEE standard: interruptions a customer in the year (SAIFI), major event days counted, each utility weighted by its customers in the state; utilities under another standard or none are not counted (114 million customers in 2015, 131 million in 2025).
+# eia861_utility_reliability: Retrieved: 20261023T004410Z (UTC) by warehouse/connectors/eia861_reliability.py (the zips as saved by earlier runs)
+# eia861_utility_reliability: Source: eia:eia861:reliability U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Reliability_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_utility_reliability: File holds 90705 rows, 2015-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 90705 rows: 90705 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia861_utility_reliability,eia861_reliability:state:AK,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,2.3193529674891304,"Alaska: interruptions a customer, 2015, storms counted",AK 2015
+eia861_utility_reliability,eia861_reliability:state:AK,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,3.0238764674093055,"Alaska: interruptions a customer, 2025, storms counted",AK 2025
+eia861_utility_reliability,eia861_reliability:state:AL,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,2.0209266161745103,"Alabama: interruptions a customer, 2015, storms counted",AL 2015
+eia861_utility_reliability,eia861_reliability:state:AL,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.9178758955597714,"Alabama: interruptions a customer, 2025, storms counted",AL 2025
+eia861_utility_reliability,eia861_reliability:state:AR,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,2.0504160107908165,"Arkansas: interruptions a customer, 2015, storms counted",AR 2015
+eia861_utility_reliability,eia861_reliability:state:AR,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,2.1742919505326315,"Arkansas: interruptions a customer, 2025, storms counted",AR 2025
+eia861_utility_reliability,eia861_reliability:state:AZ,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,0.856916365630906,"Arizona: interruptions a customer, 2015, storms counted",AZ 2015
+eia861_utility_reliability,eia861_reliability:state:AZ,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,0.8812219895742702,"Arizona: interruptions a customer, 2025, storms counted",AZ 2025
+eia861_utility_reliability,eia861_reliability:state:CA,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,0.915576832810188,"California: interruptions a customer, 2015, storms counted",CA 2015
+eia861_utility_reliability,eia861_reliability:state:CA,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.3048637275990345,"California: interruptions a customer, 2025, storms counted",CA 2025
+eia861_utility_reliability,eia861_reliability:state:CO,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.0130320067578462,"Colorado: interruptions a customer, 2015, storms counted",CO 2015
+eia861_utility_reliability,eia861_reliability:state:CO,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.286104447065114,"Colorado: interruptions a customer, 2025, storms counted",CO 2025
+eia861_utility_reliability,eia861_reliability:state:CT,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,0.7572937958395202,"Connecticut: interruptions a customer, 2015, storms counted",CT 2015
+eia861_utility_reliability,eia861_reliability:state:CT,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,0.9348754622768258,"Connecticut: interruptions a customer, 2025, storms counted",CT 2025
+eia861_utility_reliability,eia861_reliability:state:DC,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,0.686,"the District of Columbia: interruptions a customer, 2015, storms counted",DC 2015
+eia861_utility_reliability,eia861_reliability:state:DC,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,0.324,"the District of Columbia: interruptions a customer, 2025, storms counted",DC 2025
+eia861_utility_reliability,eia861_reliability:state:DE,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.5303705888086128,"Delaware: interruptions a customer, 2015, storms counted",DE 2015
+eia861_utility_reliability,eia861_reliability:state:DE,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,0.9423927262843623,"Delaware: interruptions a customer, 2025, storms counted",DE 2025
+eia861_utility_reliability,eia861_reliability:state:FL,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.096387819635239,"Florida: interruptions a customer, 2015, storms counted",FL 2015
+eia861_utility_reliability,eia861_reliability:state:FL,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,0.8359207215052087,"Florida: interruptions a customer, 2025, storms counted",FL 2025
+eia861_utility_reliability,eia861_reliability:state:GA,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.5625489253133882,"Georgia: interruptions a customer, 2015, storms counted",GA 2015
+eia861_utility_reliability,eia861_reliability:state:GA,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.84254808456057,"Georgia: interruptions a customer, 2025, storms counted",GA 2025
+eia861_utility_reliability,eia861_reliability:state:HI,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.911,"Hawaii: interruptions a customer, 2015, storms counted",HI 2015
+eia861_utility_reliability,eia861_reliability:state:HI,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,3.45,"Hawaii: interruptions a customer, 2025, storms counted",HI 2025
+eia861_utility_reliability,eia861_reliability:state:IA,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,0.9971958412251077,"Iowa: interruptions a customer, 2015, storms counted",IA 2015
+eia861_utility_reliability,eia861_reliability:state:IA,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.1407182211005313,"Iowa: interruptions a customer, 2025, storms counted",IA 2025
+eia861_utility_reliability,eia861_reliability:state:ID,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.6683262532148941,"Idaho: interruptions a customer, 2015, storms counted",ID 2015
+eia861_utility_reliability,eia861_reliability:state:ID,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.1584453207743906,"Idaho: interruptions a customer, 2025, storms counted",ID 2025
+eia861_utility_reliability,eia861_reliability:state:IL,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.112321305675131,"Illinois: interruptions a customer, 2015, storms counted",IL 2015
+eia861_utility_reliability,eia861_reliability:state:IL,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,0.8722955887616499,"Illinois: interruptions a customer, 2025, storms counted",IL 2025
+eia861_utility_reliability,eia861_reliability:state:IN,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.294181598872814,"Indiana: interruptions a customer, 2015, storms counted",IN 2015
+eia861_utility_reliability,eia861_reliability:state:IN,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.3911286282583843,"Indiana: interruptions a customer, 2025, storms counted",IN 2025
+eia861_utility_reliability,eia861_reliability:state:KS,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.6288603693311192,"Kansas: interruptions a customer, 2015, storms counted",KS 2015
+eia861_utility_reliability,eia861_reliability:state:KS,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.3092057718597183,"Kansas: interruptions a customer, 2025, storms counted",KS 2025
+eia861_utility_reliability,eia861_reliability:state:KY,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.5945776839802164,"Kentucky: interruptions a customer, 2015, storms counted",KY 2015
+eia861_utility_reliability,eia861_reliability:state:KY,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.8618110999667137,"Kentucky: interruptions a customer, 2025, storms counted",KY 2025
+eia861_utility_reliability,eia861_reliability:state:LA,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,2.278675261732922,"Louisiana: interruptions a customer, 2015, storms counted",LA 2015
+eia861_utility_reliability,eia861_reliability:state:LA,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,2.2045166963001575,"Louisiana: interruptions a customer, 2025, storms counted",LA 2025
+eia861_utility_reliability,eia861_reliability:state:MA,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,0.7811644243576915,"Massachusetts: interruptions a customer, 2015, storms counted",MA 2015
+eia861_utility_reliability,eia861_reliability:state:MA,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,0.909012838604625,"Massachusetts: interruptions a customer, 2025, storms counted",MA 2025
+eia861_utility_reliability,eia861_reliability:state:MD,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.0227857440557175,"Maryland: interruptions a customer, 2015, storms counted",MD 2015
+eia861_utility_reliability,eia861_reliability:state:MD,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,0.955665627063958,"Maryland: interruptions a customer, 2025, storms counted",MD 2025
+eia861_utility_reliability,eia861_reliability:state:ME,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.8708138313478884,"Maine: interruptions a customer, 2015, storms counted",ME 2015
+eia861_utility_reliability,eia861_reliability:state:ME,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,2.240208212127346,"Maine: interruptions a customer, 2025, storms counted",ME 2025
+eia861_utility_reliability,eia861_reliability:state:MI,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.1507671404474624,"Michigan: interruptions a customer, 2015, storms counted",MI 2015
+eia861_utility_reliability,eia861_reliability:state:MI,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.4182812613046396,"Michigan: interruptions a customer, 2025, storms counted",MI 2025
+eia861_utility_reliability,eia861_reliability:state:MN,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,0.9724441768184813,"Minnesota: interruptions a customer, 2015, storms counted",MN 2015
+eia861_utility_reliability,eia861_reliability:state:MN,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.175742933702296,"Minnesota: interruptions a customer, 2025, storms counted",MN 2025
+eia861_utility_reliability,eia861_reliability:state:MO,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.022511442928346,"Missouri: interruptions a customer, 2015, storms counted",MO 2015
+eia861_utility_reliability,eia861_reliability:state:MO,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.372322795049671,"Missouri: interruptions a customer, 2025, storms counted",MO 2025
+eia861_utility_reliability,eia861_reliability:state:MS,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,2.1482929288054855,"Mississippi: interruptions a customer, 2015, storms counted",MS 2015
+eia861_utility_reliability,eia861_reliability:state:MS,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,2.5016966191585808,"Mississippi: interruptions a customer, 2025, storms counted",MS 2025
+eia861_utility_reliability,eia861_reliability:state:MT,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.6944434901122034,"Montana: interruptions a customer, 2015, storms counted",MT 2015
+eia861_utility_reliability,eia861_reliability:state:MT,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.3348584168209106,"Montana: interruptions a customer, 2025, storms counted",MT 2025
+eia861_utility_reliability,eia861_reliability:state:NC,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.3826259712298392,"North Carolina: interruptions a customer, 2015, storms counted",NC 2015
+eia861_utility_reliability,eia861_reliability:state:NC,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.3623533626597613,"North Carolina: interruptions a customer, 2025, storms counted",NC 2025
+eia861_utility_reliability,eia861_reliability:state:ND,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,2.380245384831573,"North Dakota: interruptions a customer, 2015, storms counted",ND 2015
+eia861_utility_reliability,eia861_reliability:state:ND,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.1855882953963544,"North Dakota: interruptions a customer, 2025, storms counted",ND 2025
+eia861_utility_reliability,eia861_reliability:state:NE,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,0.6620183338976462,"Nebraska: interruptions a customer, 2015, storms counted",NE 2015
+eia861_utility_reliability,eia861_reliability:state:NE,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.3218507006160989,"Nebraska: interruptions a customer, 2025, storms counted",NE 2025
+eia861_utility_reliability,eia861_reliability:state:NH,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.129524209379447,"New Hampshire: interruptions a customer, 2015, storms counted",NH 2015
+eia861_utility_reliability,eia861_reliability:state:NH,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.1203353161863112,"New Hampshire: interruptions a customer, 2025, storms counted",NH 2025
+eia861_utility_reliability,eia861_reliability:state:NJ,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,0.9941588089823677,"New Jersey: interruptions a customer, 2015, storms counted",NJ 2015
+eia861_utility_reliability,eia861_reliability:state:NJ,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.1200253283496147,"New Jersey: interruptions a customer, 2025, storms counted",NJ 2025
+eia861_utility_reliability,eia861_reliability:state:NM,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,0.9605558541655485,"New Mexico: interruptions a customer, 2015, storms counted",NM 2015
+eia861_utility_reliability,eia861_reliability:state:NM,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.2010931055956247,"New Mexico: interruptions a customer, 2025, storms counted",NM 2025
+eia861_utility_reliability,eia861_reliability:state:NV,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,0.7310904835342442,"Nevada: interruptions a customer, 2015, storms counted",NV 2015
+eia861_utility_reliability,eia861_reliability:state:NV,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.1246550095797676,"Nevada: interruptions a customer, 2025, storms counted",NV 2025
+eia861_utility_reliability,eia861_reliability:state:NY,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.1728036290961426,"New York: interruptions a customer, 2015, storms counted",NY 2015
+eia861_utility_reliability,eia861_reliability:state:NY,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.405469000947215,"New York: interruptions a customer, 2025, storms counted",NY 2025
+eia861_utility_reliability,eia861_reliability:state:OH,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.1926371973037557,"Ohio: interruptions a customer, 2015, storms counted",OH 2015
+eia861_utility_reliability,eia861_reliability:state:OH,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.274842105480301,"Ohio: interruptions a customer, 2025, storms counted",OH 2025
+eia861_utility_reliability,eia861_reliability:state:OK,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.870157223821273,"Oklahoma: interruptions a customer, 2015, storms counted",OK 2015
+eia861_utility_reliability,eia861_reliability:state:OK,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.7238468244730278,"Oklahoma: interruptions a customer, 2025, storms counted",OK 2025
+eia861_utility_reliability,eia861_reliability:state:OR,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.0506792918077348,"Oregon: interruptions a customer, 2015, storms counted",OR 2015
+eia861_utility_reliability,eia861_reliability:state:OR,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.1176443394600835,"Oregon: interruptions a customer, 2025, storms counted",OR 2025
+eia861_utility_reliability,eia861_reliability:state:PA,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.0200946449232398,"Pennsylvania: interruptions a customer, 2015, storms counted",PA 2015
+eia861_utility_reliability,eia861_reliability:state:PA,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.4240967441225871,"Pennsylvania: interruptions a customer, 2025, storms counted",PA 2025
+eia861_utility_reliability,eia861_reliability:state:RI,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.231,"Rhode Island: interruptions a customer, 2015, storms counted",RI 2015
+eia861_utility_reliability,eia861_reliability:state:RI,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,0.96,"Rhode Island: interruptions a customer, 2025, storms counted",RI 2025
+eia861_utility_reliability,eia861_reliability:state:SC,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.4896355962254098,"South Carolina: interruptions a customer, 2015, storms counted",SC 2015
+eia861_utility_reliability,eia861_reliability:state:SC,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.2558484239896863,"South Carolina: interruptions a customer, 2025, storms counted",SC 2025
+eia861_utility_reliability,eia861_reliability:state:SD,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.1208871949317034,"South Dakota: interruptions a customer, 2015, storms counted",SD 2015
+eia861_utility_reliability,eia861_reliability:state:SD,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.3348131709195905,"South Dakota: interruptions a customer, 2025, storms counted",SD 2025
+eia861_utility_reliability,eia861_reliability:state:TN,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.7873705111312206,"Tennessee: interruptions a customer, 2015, storms counted",TN 2015
+eia861_utility_reliability,eia861_reliability:state:TN,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.552925518091814,"Tennessee: interruptions a customer, 2025, storms counted",TN 2025
+eia861_utility_reliability,eia861_reliability:state:TX,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.8429283895192183,"Texas: interruptions a customer, 2015, storms counted",TX 2015
+eia861_utility_reliability,eia861_reliability:state:TX,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.7559562214186288,"Texas: interruptions a customer, 2025, storms counted",TX 2025
+eia861_utility_reliability,eia861_reliability:state:UT,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.3625301425333642,"Utah: interruptions a customer, 2015, storms counted",UT 2015
+eia861_utility_reliability,eia861_reliability:state:UT,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,0.8654220896322088,"Utah: interruptions a customer, 2025, storms counted",UT 2025
+eia861_utility_reliability,eia861_reliability:state:VA,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.5481240952741175,"Virginia: interruptions a customer, 2015, storms counted",VA 2015
+eia861_utility_reliability,eia861_reliability:state:VA,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,2.3509334578950956,"Virginia: interruptions a customer, 2025, storms counted",VA 2025
+eia861_utility_reliability,eia861_reliability:state:VT,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.76529630676465,"Vermont: interruptions a customer, 2015, storms counted",VT 2015
+eia861_utility_reliability,eia861_reliability:state:VT,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,2.06,"Vermont: interruptions a customer, 2025, storms counted",VT 2025
+eia861_utility_reliability,eia861_reliability:state:WA,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.7023589763416487,"Washington: interruptions a customer, 2015, storms counted",WA 2015
+eia861_utility_reliability,eia861_reliability:state:WA,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.4471099267071406,"Washington: interruptions a customer, 2025, storms counted",WA 2025
+eia861_utility_reliability,eia861_reliability:state:WI,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.455524583942952,"Wisconsin: interruptions a customer, 2015, storms counted",WI 2015
+eia861_utility_reliability,eia861_reliability:state:WI,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,0.9874159151560531,"Wisconsin: interruptions a customer, 2025, storms counted",WI 2025
+eia861_utility_reliability,eia861_reliability:state:WV,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,2.415164152480675,"West Virginia: interruptions a customer, 2015, storms counted",WV 2015
+eia861_utility_reliability,eia861_reliability:state:WV,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,3.0817654940673718,"West Virginia: interruptions a customer, 2025, storms counted",WV 2025
+eia861_utility_reliability,eia861_reliability:state:WY,ieee_saifi_with_med_weighted,2015-01-01T00:00:00Z,1.504720447620971,"Wyoming: interruptions a customer, 2015, storms counted",WY 2015
+eia861_utility_reliability,eia861_reliability:state:WY,ieee_saifi_with_med_weighted,2025-01-01T00:00:00Z,1.5144003688250058,"Wyoming: interruptions a customer, 2025, storms counted",WY 2025

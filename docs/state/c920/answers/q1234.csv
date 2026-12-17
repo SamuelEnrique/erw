@@ -1,0 +1,49 @@
+# Chain 920, q1234: How much electricity did Canada sell abroad in 2025, against the year it sold the most?
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T03:02:12Z
+# Careful: Statistics Canada table 25-10-0021-01, electric utilities and industry, Canada's total exports of electricity to the United States (its only foreign buyer in the table), MWh, 2005 to 2025; imports beside. The table does not give the reason a year's exports moved.
+# statcan_power_disposition_annual: Retrieved: 20261024T114729Z (UTC) by warehouse/connectors/statcan_power_disposition.py; the file retrieved 2026-10-24T11:45:47Z
+# statcan_power_disposition_annual: Source: statcan:25-10-0021-01 Statistics Canada, Table 25-10-0021-01, Electric power, electric utilities and industry, annual supply and disposition, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002101
+# statcan_power_disposition_annual: File holds 3909 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2005-01-01T00:00:00Z,43528075.0,Canada's exports of electricity to the United States (MWh),2005
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2006-01-01T00:00:00Z,42735776.0,Canada's exports of electricity to the United States (MWh),2006
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2007-01-01T00:00:00Z,50330737.0,Canada's exports of electricity to the United States (MWh),2007
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2008-01-01T00:00:00Z,56021682.0,Canada's exports of electricity to the United States (MWh),2008
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2009-01-01T00:00:00Z,51781541.0,Canada's exports of electricity to the United States (MWh),2009
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2010-01-01T00:00:00Z,44388476.0,Canada's exports of electricity to the United States (MWh),2010
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2011-01-01T00:00:00Z,51516788.0,Canada's exports of electricity to the United States (MWh),2011
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2012-01-01T00:00:00Z,57864641.0,Canada's exports of electricity to the United States (MWh),2012
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2013-01-01T00:00:00Z,62246287.0,Canada's exports of electricity to the United States (MWh),2013
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2014-01-01T00:00:00Z,59455620.0,Canada's exports of electricity to the United States (MWh),2014
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2015-01-01T00:00:00Z,72952424.0,Canada's exports of electricity to the United States (MWh),2015
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2016-01-01T00:00:00Z,73103171.0,Canada's exports of electricity to the United States (MWh),2016
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2017-01-01T00:00:00Z,72039761.0,Canada's exports of electricity to the United States (MWh),2017
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2018-01-01T00:00:00Z,61401035.0,Canada's exports of electricity to the United States (MWh),2018
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2019-01-01T00:00:00Z,60348987.0,Canada's exports of electricity to the United States (MWh),2019
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2020-01-01T00:00:00Z,67396493.0,Canada's exports of electricity to the United States (MWh),2020
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2021-01-01T00:00:00Z,60392503.0,Canada's exports of electricity to the United States (MWh),2021
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2022-01-01T00:00:00Z,65404532.0,Canada's exports of electricity to the United States (MWh),2022
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2023-01-01T00:00:00Z,47847605.0,Canada's exports of electricity to the United States (MWh),2023
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2024-01-01T00:00:00Z,36109033.0,Canada's exports of electricity to the United States (MWh),2024
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2025-01-01T00:00:00Z,31886272.0,Canada's exports of electricity to the United States (MWh),2025
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2005-01-01T00:00:00Z,19676695.0,Canada's imports of electricity from the United States (MWh),2005
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2006-01-01T00:00:00Z,23623767.0,Canada's imports of electricity from the United States (MWh),2006
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2007-01-01T00:00:00Z,19380104.0,Canada's imports of electricity from the United States (MWh),2007
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2008-01-01T00:00:00Z,23864071.0,Canada's imports of electricity from the United States (MWh),2008
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2009-01-01T00:00:00Z,18163423.0,Canada's imports of electricity from the United States (MWh),2009
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2010-01-01T00:00:00Z,18686212.0,Canada's imports of electricity from the United States (MWh),2010
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2011-01-01T00:00:00Z,14961599.0,Canada's imports of electricity from the United States (MWh),2011
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2012-01-01T00:00:00Z,10887220.0,Canada's imports of electricity from the United States (MWh),2012
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2013-01-01T00:00:00Z,11370751.0,Canada's imports of electricity from the United States (MWh),2013
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2014-01-01T00:00:00Z,12120716.0,Canada's imports of electricity from the United States (MWh),2014
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2015-01-01T00:00:00Z,10770966.0,Canada's imports of electricity from the United States (MWh),2015
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2016-01-01T00:00:00Z,9302534.0,Canada's imports of electricity from the United States (MWh),2016
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2017-01-01T00:00:00Z,9893296.0,Canada's imports of electricity from the United States (MWh),2017
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2018-01-01T00:00:00Z,13194693.0,Canada's imports of electricity from the United States (MWh),2018
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2019-01-01T00:00:00Z,13334136.0,Canada's imports of electricity from the United States (MWh),2019
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2020-01-01T00:00:00Z,9811685.0,Canada's imports of electricity from the United States (MWh),2020
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2021-01-01T00:00:00Z,13013716.0,Canada's imports of electricity from the United States (MWh),2021
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2022-01-01T00:00:00Z,14116211.0,Canada's imports of electricity from the United States (MWh),2022
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2023-01-01T00:00:00Z,20826545.0,Canada's imports of electricity from the United States (MWh),2023
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2024-01-01T00:00:00Z,23481784.0,Canada's imports of electricity from the United States (MWh),2024
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2025-01-01T00:00:00Z,25493743.0,Canada's imports of electricity from the United States (MWh),2025

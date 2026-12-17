@@ -1,0 +1,14 @@
+# Chain 920, q1298: How much electricity did Spain send to its neighbours, net, from January to September 2026, against the same months of each year from 2020?
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T04:03:25Z
+# Careful: Red Eléctrica's national balance, the cross-border exchange balance (France, Portugal, Morocco and Andorra together; positive is net imports), January to September; net exports are its negative. 2026's months are provisional.
+# ree_spain_balance_monthly: Retrieved: 20261024T040931Z (UTC) by warehouse/connectors/ree_balance.py; the answers retrieved 2020 2026-10-24T03:18:54Z; 2021 2026-10-24T03:19:23Z; 2022 2026-10-24T03:19:46Z; 2023 2026-10-24T03:20:09Z; 2024 2026-10-24T03:20:34Z; 2025 2026-10-24T03:18:21Z; 2026 2026-10-24T03:21:03Z; REE's latest update in the answers 2026-10-23T07:50:22.000+02:00
+# ree_spain_balance_monthly: Source: ree:redata_balance_electrico Red Electrica (REE), REData API, balance-electrico, https://www.ree.es/en/datos/balance
+# ree_spain_balance_monthly: File holds 1890 rows, 2020-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 1890 rows: 0 new, 1890 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+ree_spain_balance_monthly,ree:ES,net_exports_jan_sep,2020-01-01T00:00:00Z,-2880803.663,"Spain: electricity sent abroad less brought in, January to September (MWh)",2020
+ree_spain_balance_monthly,ree:ES,net_exports_jan_sep,2021-01-01T00:00:00Z,-3554082.813,"Spain: electricity sent abroad less brought in, January to September (MWh)",2021
+ree_spain_balance_monthly,ree:ES,net_exports_jan_sep,2022-01-01T00:00:00Z,14985078.311,"Spain: electricity sent abroad less brought in, January to September (MWh)",2022
+ree_spain_balance_monthly,ree:ES,net_exports_jan_sep,2023-01-01T00:00:00Z,11959987.681,"Spain: electricity sent abroad less brought in, January to September (MWh)",2023
+ree_spain_balance_monthly,ree:ES,net_exports_jan_sep,2024-01-01T00:00:00Z,8353752.2979999995,"Spain: electricity sent abroad less brought in, January to September (MWh)",2024
+ree_spain_balance_monthly,ree:ES,net_exports_jan_sep,2025-01-01T00:00:00Z,9939614.748,"Spain: electricity sent abroad less brought in, January to September (MWh)",2025
+ree_spain_balance_monthly,ree:ES,net_exports_jan_sep,2026-01-01T00:00:00Z,12212290.13,"Spain: electricity sent abroad less brought in, January to September (MWh)",2026

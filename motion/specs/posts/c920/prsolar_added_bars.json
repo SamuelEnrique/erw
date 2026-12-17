@@ -1,0 +1,115 @@
+{
+ "id": "prsolar_added_bars",
+ "kind": "bars",
+ "title": "Home solar installations sending power back to the grid, added in 2025: the five places that added the most",
+ "titleLines": 3,
+ "source": "Homes' solar installations on net metering, summed over the utilities reporting each place; EIA counts installations from 2021 (customers before), and an installation is close to a home, not exactly one. 2025 is the newest year, read 23 October 2026. Source: U.S. Energy Information Administration, Form EIA-861 net metering, via ERW (eia861_net_metering).",
+ "rows": [
+  {
+   "label": "California",
+   "value": 150398.0,
+   "display": "150,398",
+   "tone": "mark",
+   "tick": true,
+   "name": "California: 150,398 home solar installations added in 2025"
+  },
+  {
+   "label": "Puerto Rico",
+   "value": 45572.0,
+   "display": "45,572",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Puerto Rico: 45,572 home solar installations added in 2025"
+  },
+  {
+   "label": "Florida",
+   "value": 29637.0,
+   "display": "29,637",
+   "tone": "mark",
+   "tick": true,
+   "name": "Florida: 29,637 home solar installations added in 2025"
+  },
+  {
+   "label": "New York",
+   "value": 24849.0,
+   "display": "24,849",
+   "tone": "mark",
+   "tick": true,
+   "name": "New York: 24,849 home solar installations added in 2025"
+  },
+  {
+   "label": "Massachusetts",
+   "value": 20382.0,
+   "display": "20,382",
+   "tone": "mark",
+   "tick": true,
+   "name": "Massachusetts: 20,382 home solar installations added in 2025"
+  }
+ ],
+ "holdRow": 1,
+ "yMax": 160000,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 40000,
+   "label": "40,000"
+  },
+  {
+   "v": 80000,
+   "label": "80,000"
+  },
+  {
+   "v": 120000,
+   "label": "120,000"
+  },
+  {
+   "v": 160000,
+   "label": "160,000 installations"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "home solar installations added in 2025,"
+ },
+ "notes": [
+  {
+   "i": 1,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "45,572"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1262",
+  "added_2025": {
+   "CA": 150398.0,
+   "PR": 45572.0,
+   "FL": 29637.0,
+   "NY": 24849.0,
+   "MA": 20382.0
+  }
+ }
+}

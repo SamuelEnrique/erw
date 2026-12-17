@@ -1,0 +1,501 @@
+{
+ "id": "ind_rise_map",
+ "kind": "tiles",
+ "title": "How many more cents factories paid for a kilowatt-hour, January to September 2026 against the same months of 2019, by state",
+ "titleLines": 3,
+ "source": "Average price of electricity to factories and other industrial customers (revenue over sales), January to September of each year, each month weighted by what they bought; cents a kilowatt-hour in dollars as paid, not adjusted for inflation; 2026 preliminary. Source: U.S. Energy Information Administration, Electric Power Monthly, via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly).",
+ "ticker": {
+  "prefix": "+",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "cents a kilowatt-hour,\nUnited States"
+ },
+ "cols": 11,
+ "rowsN": 8,
+ "tileMax": 10.0,
+ "tiles": [
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "col": 0,
+   "row": 7,
+   "value": 10.0,
+   "display": "+12"
+  },
+  {
+   "code": "DC",
+   "name": "Washington DC",
+   "col": 8,
+   "row": 5,
+   "value": 10.0,
+   "display": "+11"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "col": 0,
+   "row": 4,
+   "value": 8.22,
+   "display": "+8"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "col": 8,
+   "row": 4,
+   "value": 6.981,
+   "display": "+7"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "col": 0,
+   "row": 0,
+   "value": 6.581,
+   "display": "+7"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "col": 10,
+   "row": 0,
+   "value": 6.073,
+   "display": "+6"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "col": 9,
+   "row": 2,
+   "value": 5.746,
+   "display": "+6"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "col": 10,
+   "row": 2,
+   "value": 5.083,
+   "display": "+5"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "col": 10,
+   "row": 1,
+   "value": 4.828,
+   "display": "+5"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "col": 8,
+   "row": 3,
+   "value": 4.817,
+   "display": "+5"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "col": 8,
+   "row": 2,
+   "value": 4.661,
+   "display": "+5"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "col": 9,
+   "row": 3,
+   "value": 4.337,
+   "display": "+4"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "col": 7,
+   "row": 3,
+   "value": 4.329,
+   "display": "+4"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "col": 5,
+   "row": 2,
+   "value": 4.069,
+   "display": "+4"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "col": 9,
+   "row": 4,
+   "value": 3.689,
+   "display": "+4"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "col": 6,
+   "row": 3,
+   "value": 3.594,
+   "display": "+4"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "col": 7,
+   "row": 4,
+   "value": 3.178,
+   "display": "+3"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "col": 1,
+   "row": 4,
+   "value": 2.484,
+   "display": "+2"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "col": 0,
+   "row": 3,
+   "value": 2.481,
+   "display": "+2"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "col": 1,
+   "row": 3,
+   "value": 2.462,
+   "display": "+2"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "col": 0,
+   "row": 2,
+   "value": 2.404,
+   "display": "+2"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "col": 6,
+   "row": 2,
+   "value": 2.317,
+   "display": "+2"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "col": 7,
+   "row": 6,
+   "value": 2.303,
+   "display": "+2"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "col": 7,
+   "row": 2,
+   "value": 2.231,
+   "display": "+2"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "col": 6,
+   "row": 4,
+   "value": 2.223,
+   "display": "+2"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "col": 2,
+   "row": 4,
+   "value": 2.172,
+   "display": "+2"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "col": 4,
+   "row": 2,
+   "value": 2.149,
+   "display": "+2"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "col": 1,
+   "row": 2,
+   "value": 2.13,
+   "display": "+2"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "col": 2,
+   "row": 3,
+   "value": 2.004,
+   "display": "+2"
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "col": 6,
+   "row": 6,
+   "value": 1.936,
+   "display": "+2"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "col": 9,
+   "row": 1,
+   "value": 1.894,
+   "display": "+2"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "col": 5,
+   "row": 4,
+   "value": 1.872,
+   "display": "+2"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "col": 3,
+   "row": 6,
+   "value": 1.853,
+   "display": "+2"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "col": 7,
+   "row": 5,
+   "value": 1.801,
+   "display": "+2"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "col": 5,
+   "row": 3,
+   "value": 1.779,
+   "display": "+2"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "col": 5,
+   "row": 6,
+   "value": 1.747,
+   "display": "+2"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "col": 6,
+   "row": 5,
+   "value": 1.668,
+   "display": "+2"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "col": 3,
+   "row": 3,
+   "value": 1.654,
+   "display": "+2"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "col": 4,
+   "row": 4,
+   "value": 1.637,
+   "display": "+2"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "col": 1,
+   "row": 5,
+   "value": 1.548,
+   "display": "+2"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "col": 8,
+   "row": 7,
+   "value": 1.521,
+   "display": "+2"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "col": 2,
+   "row": 2,
+   "value": 1.502,
+   "display": "+2"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "col": 3,
+   "row": 7,
+   "value": 1.328,
+   "display": "+1"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "col": 4,
+   "row": 6,
+   "value": 1.303,
+   "display": "+1"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "col": 5,
+   "row": 5,
+   "value": 1.078,
+   "display": "+1"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "col": 3,
+   "row": 5,
+   "value": 0.977,
+   "display": "+1"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "col": 4,
+   "row": 3,
+   "value": 0.886,
+   "display": "+1"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "col": 4,
+   "row": 5,
+   "value": 0.843,
+   "display": "+1"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "col": 3,
+   "row": 4,
+   "value": 0.801,
+   "display": "+1"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "col": 3,
+   "row": 2,
+   "value": 0.2,
+   "display": "+0"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "col": 2,
+   "row": 5,
+   "value": 0.0,
+   "display": "-0"
+  }
+ ],
+ "missing": [],
+ "summary": {
+  "display": "+2.28",
+  "name": "United States, cents"
+ },
+ "legend": {
+  "fall": "",
+  "rise": "cents added: lightest 0 or less, darkest 10 and over"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1345",
+  "cents_added": {
+   "HI": 12.144540491076299,
+   "DC": 11.197519531048538,
+   "CA": 8.21992431741993,
+   "MD": 6.981157612064499,
+   "AK": 6.581274143299254,
+   "ME": 6.072861102547721,
+   "RI": 5.745817614166512,
+   "MA": 5.083211075344051,
+   "NH": 4.828380051680966,
+   "NJ": 4.816792945950908,
+   "NY": 4.6608164795195135,
+   "CT": 4.337305625271455,
+   "PA": 4.329127517310291,
+   "IL": 4.069035807905437,
+   "DE": 3.688836018083145,
+   "OH": 3.593617588007084,
+   "VA": 3.1783349232937717,
+   "UT": 2.4836764577165704,
+   "OR": 2.4807249571787153,
+   "NV": 2.462117226834633,
+   "WA": 2.4035076359432157,
+   "WI": 2.317240132329232,
+   "GA": 2.303109787075174,
+   "MI": 2.231366089381253,
+   "WV": 2.2228302928212296,
+   "CO": 2.171863776698408,
+   "MN": 2.1489317937227543,
+   "ID": 2.1298283696036453,
+   "WY": 2.0035635510198038,
+   "AL": 1.935890936658538,
+   "VT": 1.8941123200857337,
+   "KY": 1.8722436027281075,
+   "OK": 1.8529051148482392,
+   "SC": 1.8009442898542654,
+   "IN": 1.779411010538361,
+   "MS": 1.7473479610462137,
+   "NC": 1.668161019300312,
+   "SD": 1.6537336126899067,
+   "MO": 1.6367450354859203,
+   "AZ": 1.5484909111430367,
+   "FL": 1.5208641663745102,
+   "MT": 1.502388121330684,
+   "TX": 1.3279594609010283,
+   "LA": 1.3030159848376037,
+   "TN": 1.0782934860063067,
+   "KS": 0.9771871980141968,
+   "IA": 0.8863331141369564,
+   "AR": 0.842816722910726,
+   "NE": 0.8005447503106842,
+   "ND": 0.19974646659832196,
+   "NM": -0.23018254015436934
+  }
+ },
+ "frames": 300
+}

@@ -1,0 +1,37 @@
+# Chain 920, q1109: Which state's wind turbines stand the tallest on average, in EIA's list of October 2026?
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:52:09Z
+# Careful: Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. Onshore plants on EIA-860's wind Operable sheet: each plant's hub height (feet) weighted by its number of turbines; states with 100 turbines or more.
+# eia860_wind_generators: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
+# eia860_wind_generators: Source: eia:eia860:wind U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_2_Wind_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/
+# eia860_wind_generators: File holds 1745 rows, one snapshot; the previous file held 1745 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia860_wind_generators,eia860_wind:AZ,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,318.09292452830186,"mean hub height (feet), states with 100 turbines or more",AZ
+eia860_wind_generators,eia860_wind:NC,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,317.08053691275165,"mean hub height (feet), states with 100 turbines or more",NC
+eia860_wind_generators,eia860_wind:MI,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,310.7146284376829,"mean hub height (feet), states with 100 turbines or more",MI
+eia860_wind_generators,eia860_wind:MO,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,305.5271818181818,"mean hub height (feet), states with 100 turbines or more",MO
+eia860_wind_generators,eia860_wind:OH,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,305.50578158458245,"mean hub height (feet), states with 100 turbines or more",OH
+eia860_wind_generators,eia860_wind:IL,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,293.5951319497822,"mean hub height (feet), states with 100 turbines or more",IL
+eia860_wind_generators,eia860_wind:KS,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,293.3446823047142,"mean hub height (feet), states with 100 turbines or more",KS
+eia860_wind_generators,eia860_wind:MT,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,290.43808110781407,"mean hub height (feet), states with 100 turbines or more",MT
+eia860_wind_generators,eia860_wind:PA,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,288.67219321148826,"mean hub height (feet), states with 100 turbines or more",PA
+eia860_wind_generators,eia860_wind:ND,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,286.6271028037383,"mean hub height (feet), states with 100 turbines or more",ND
+eia860_wind_generators,eia860_wind:ME,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,284.32816593886463,"mean hub height (feet), states with 100 turbines or more",ME
+eia860_wind_generators,eia860_wind:NE,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,283.95486250838366,"mean hub height (feet), states with 100 turbines or more",NE
+eia860_wind_generators,eia860_wind:NY,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,278.95265180630287,"mean hub height (feet), states with 100 turbines or more",NY
+eia860_wind_generators,eia860_wind:IN,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,278.36192714453585,"mean hub height (feet), states with 100 turbines or more",IN
+eia860_wind_generators,eia860_wind:IA,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,272.97824411134906,"mean hub height (feet), states with 100 turbines or more",IA
+eia860_wind_generators,eia860_wind:OK,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,269.37313276193805,"mean hub height (feet), states with 100 turbines or more",OK
+eia860_wind_generators,eia860_wind:WY,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,269.28949554896144,"mean hub height (feet), states with 100 turbines or more",WY
+eia860_wind_generators,eia860_wind:TX,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,266.18036923076926,"mean hub height (feet), states with 100 turbines or more",TX
+eia860_wind_generators,eia860_wind:UT,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,262.21379310344827,"mean hub height (feet), states with 100 turbines or more",UT
+eia860_wind_generators,eia860_wind:SD,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,259.17383845604,"mean hub height (feet), states with 100 turbines or more",SD
+eia860_wind_generators,eia860_wind:WI,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,258.7395537525355,"mean hub height (feet), states with 100 turbines or more",WI
+eia860_wind_generators,eia860_wind:CO,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,257.6428673323823,"mean hub height (feet), states with 100 turbines or more",CO
+eia860_wind_generators,eia860_wind:MN,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,254.70946502057612,"mean hub height (feet), states with 100 turbines or more",MN
+eia860_wind_generators,eia860_wind:ID,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,253.5379897785349,"mean hub height (feet), states with 100 turbines or more",ID
+eia860_wind_generators,eia860_wind:WV,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,249.39188544152745,"mean hub height (feet), states with 100 turbines or more",WV
+eia860_wind_generators,eia860_wind:OR,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,245.83373493975904,"mean hub height (feet), states with 100 turbines or more",OR
+eia860_wind_generators,eia860_wind:NM,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,245.22357433808554,"mean hub height (feet), states with 100 turbines or more",NM
+eia860_wind_generators,eia860_wind:HI,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,241.72764227642276,"mean hub height (feet), states with 100 turbines or more",HI
+eia860_wind_generators,eia860_wind:WA,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,238.64156118143458,"mean hub height (feet), states with 100 turbines or more",WA
+eia860_wind_generators,eia860_wind:CA,"hub height, turbine-weighted mean",2025-12-31T00:00:00Z,183.8427311085539,"mean hub height (feet), states with 100 turbines or more",CA

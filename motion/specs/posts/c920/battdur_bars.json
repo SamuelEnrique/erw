@@ -1,0 +1,133 @@
+{
+ "id": "battdur_bars",
+ "kind": "bars",
+ "title": "How long the batteries of the six states with the most battery power can run at full power, October 2026",
+ "titleLines": 2,
+ "source": "Hours at full power: the batteries' nameplate energy over their nameplate power, as owners report them. Source: EIA, Form EIA-860M, operating generators, October 2026, batteries, via ERW (eia860m_operating_generators).",
+ "rows": [
+  {
+   "label": "TX",
+   "value": 1.6774,
+   "display": "1.7",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Texas: 19.8 GW, 33.2 GWh"
+  },
+  {
+   "label": "CA",
+   "value": 3.4228,
+   "display": "3.4",
+   "tone": "ink",
+   "tick": true,
+   "name": "California: 16.5 GW, 56.5 GWh"
+  },
+  {
+   "label": "AZ",
+   "value": 3.6325,
+   "display": "3.6",
+   "tone": "ink",
+   "tick": true,
+   "name": "Arizona: 6.9 GW, 25.0 GWh"
+  },
+  {
+   "label": "NV",
+   "value": 3.0257,
+   "display": "3.0",
+   "tone": "ink",
+   "tick": true,
+   "name": "Nevada: 2.1 GW, 6.4 GWh"
+  },
+  {
+   "label": "NM",
+   "value": 3.8266,
+   "display": "3.8",
+   "tone": "ink",
+   "tick": true,
+   "name": "New Mexico: 1.5 GW, 5.8 GWh"
+  },
+  {
+   "label": "FL",
+   "value": 2.5729,
+   "display": "2.6",
+   "tone": "ink",
+   "tick": true,
+   "name": "Florida: 1.2 GW, 3.1 GWh"
+  },
+  {
+   "label": "US",
+   "value": 2.7565,
+   "display": "2.8",
+   "tone": "mark",
+   "tick": true,
+   "name": "United States: 56.8 GW, 156.5 GWh"
+  }
+ ],
+ "yMax": 4.5,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 1,
+   "label": "1"
+  },
+  {
+   "v": 2,
+   "label": "2"
+  },
+  {
+   "v": 3,
+   "label": "3"
+  },
+  {
+   "v": 4,
+   "label": "4 hours"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "hours at full power:"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 6,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "Texas: the most power,",
+    "19.8 GW, but 1.7 hours"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1108",
+  "hours": {
+   "TX": 1.6773929684068083,
+   "CA": 3.4228416002326205,
+   "AZ": 3.63245158105636,
+   "NV": 3.0256653992395437,
+   "NM": 3.826645477420209,
+   "FL": 2.5728664115787723
+  },
+  "us_hours": 2.7565269621399207
+ }
+}

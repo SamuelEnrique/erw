@@ -1,0 +1,141 @@
+# Chain 920, q1406: At how many of the 8 NOAA reference stations near California's and Texas's solar farms was the sunshine (daily solar radiation) from January to September 2026 above that of the same months of 2025?
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:41:36Z
+# Careful: NOAA's U.S. Climate Reference Network: the month's average daily global solar radiation at 8 stations near California's and Texas's solar fleets, January to September weighted by days; stations holding all nine months in both years. Sunshine at a station is not a solar farm's output.
+# noaa_uscrn_solar_monthly: Retrieved: 20261023T225951Z (UTC) by warehouse/connectors/noaa_uscrn.py; the latest file retrieved 2026-10-23T21:31:03Z
+# noaa_uscrn_solar_monthly: Source: noaa:uscrn_monthly01 National Oceanic and Atmospheric Administration, National Centers for Environmental Information, U.S. Climate Reference Network, monthly01 product, https://www.ncei.noaa.gov/pub/data/uscrn/products/monthly01/
+# noaa_uscrn_solar_monthly: File holds 2025 rows, one snapshot; the previous file held 2025 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2025-01-01T00:00:00Z,11.6,"TX Monahans 6 ENE: average daily solar radiation, 2025-01 (MJ/m2-day)",TX Monahans 6 ENE 2025-01
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2025-02-01T00:00:00Z,15.4,"TX Monahans 6 ENE: average daily solar radiation, 2025-02 (MJ/m2-day)",TX Monahans 6 ENE 2025-02
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2025-03-01T00:00:00Z,19.0,"TX Monahans 6 ENE: average daily solar radiation, 2025-03 (MJ/m2-day)",TX Monahans 6 ENE 2025-03
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2025-04-01T00:00:00Z,20.9,"TX Monahans 6 ENE: average daily solar radiation, 2025-04 (MJ/m2-day)",TX Monahans 6 ENE 2025-04
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2025-05-01T00:00:00Z,23.7,"TX Monahans 6 ENE: average daily solar radiation, 2025-05 (MJ/m2-day)",TX Monahans 6 ENE 2025-05
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2025-06-01T00:00:00Z,23.8,"TX Monahans 6 ENE: average daily solar radiation, 2025-06 (MJ/m2-day)",TX Monahans 6 ENE 2025-06
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2025-07-01T00:00:00Z,24.7,"TX Monahans 6 ENE: average daily solar radiation, 2025-07 (MJ/m2-day)",TX Monahans 6 ENE 2025-07
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2025-08-01T00:00:00Z,23.4,"TX Monahans 6 ENE: average daily solar radiation, 2025-08 (MJ/m2-day)",TX Monahans 6 ENE 2025-08
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2025-09-01T00:00:00Z,19.3,"TX Monahans 6 ENE: average daily solar radiation, 2025-09 (MJ/m2-day)",TX Monahans 6 ENE 2025-09
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2026-01-01T00:00:00Z,11.8,"TX Monahans 6 ENE: average daily solar radiation, 2026-01 (MJ/m2-day)",TX Monahans 6 ENE 2026-01
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2026-02-01T00:00:00Z,15.5,"TX Monahans 6 ENE: average daily solar radiation, 2026-02 (MJ/m2-day)",TX Monahans 6 ENE 2026-02
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2026-03-01T00:00:00Z,20.0,"TX Monahans 6 ENE: average daily solar radiation, 2026-03 (MJ/m2-day)",TX Monahans 6 ENE 2026-03
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2026-04-01T00:00:00Z,21.4,"TX Monahans 6 ENE: average daily solar radiation, 2026-04 (MJ/m2-day)",TX Monahans 6 ENE 2026-04
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2026-05-01T00:00:00Z,23.6,"TX Monahans 6 ENE: average daily solar radiation, 2026-05 (MJ/m2-day)",TX Monahans 6 ENE 2026-05
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2026-06-01T00:00:00Z,23.8,"TX Monahans 6 ENE: average daily solar radiation, 2026-06 (MJ/m2-day)",TX Monahans 6 ENE 2026-06
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2026-07-01T00:00:00Z,24.3,"TX Monahans 6 ENE: average daily solar radiation, 2026-07 (MJ/m2-day)",TX Monahans 6 ENE 2026-07
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2026-08-01T00:00:00Z,24.6,"TX Monahans 6 ENE: average daily solar radiation, 2026-08 (MJ/m2-day)",TX Monahans 6 ENE 2026-08
+noaa_uscrn_solar_monthly,uscrn:03047,solar_radiation,2026-09-01T00:00:00Z,19.6,"TX Monahans 6 ENE: average daily solar radiation, 2026-09 (MJ/m2-day)",TX Monahans 6 ENE 2026-09
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2025-01-01T00:00:00Z,11.0,"TX Bronte 11 NNE: average daily solar radiation, 2025-01 (MJ/m2-day)",TX Bronte 11 NNE 2025-01
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2025-02-01T00:00:00Z,13.0,"TX Bronte 11 NNE: average daily solar radiation, 2025-02 (MJ/m2-day)",TX Bronte 11 NNE 2025-02
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2025-03-01T00:00:00Z,19.3,"TX Bronte 11 NNE: average daily solar radiation, 2025-03 (MJ/m2-day)",TX Bronte 11 NNE 2025-03
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2025-04-01T00:00:00Z,18.5,"TX Bronte 11 NNE: average daily solar radiation, 2025-04 (MJ/m2-day)",TX Bronte 11 NNE 2025-04
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2025-05-01T00:00:00Z,22.4,"TX Bronte 11 NNE: average daily solar radiation, 2025-05 (MJ/m2-day)",TX Bronte 11 NNE 2025-05
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2025-06-01T00:00:00Z,24.0,"TX Bronte 11 NNE: average daily solar radiation, 2025-06 (MJ/m2-day)",TX Bronte 11 NNE 2025-06
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2025-07-01T00:00:00Z,21.9,"TX Bronte 11 NNE: average daily solar radiation, 2025-07 (MJ/m2-day)",TX Bronte 11 NNE 2025-07
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2025-08-01T00:00:00Z,21.0,"TX Bronte 11 NNE: average daily solar radiation, 2025-08 (MJ/m2-day)",TX Bronte 11 NNE 2025-08
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2025-09-01T00:00:00Z,18.4,"TX Bronte 11 NNE: average daily solar radiation, 2025-09 (MJ/m2-day)",TX Bronte 11 NNE 2025-09
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2026-01-01T00:00:00Z,10.7,"TX Bronte 11 NNE: average daily solar radiation, 2026-01 (MJ/m2-day)",TX Bronte 11 NNE 2026-01
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2026-02-01T00:00:00Z,14.7,"TX Bronte 11 NNE: average daily solar radiation, 2026-02 (MJ/m2-day)",TX Bronte 11 NNE 2026-02
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2026-03-01T00:00:00Z,17.8,"TX Bronte 11 NNE: average daily solar radiation, 2026-03 (MJ/m2-day)",TX Bronte 11 NNE 2026-03
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2026-04-01T00:00:00Z,17.4,"TX Bronte 11 NNE: average daily solar radiation, 2026-04 (MJ/m2-day)",TX Bronte 11 NNE 2026-04
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2026-05-01T00:00:00Z,20.0,"TX Bronte 11 NNE: average daily solar radiation, 2026-05 (MJ/m2-day)",TX Bronte 11 NNE 2026-05
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2026-06-01T00:00:00Z,22.9,"TX Bronte 11 NNE: average daily solar radiation, 2026-06 (MJ/m2-day)",TX Bronte 11 NNE 2026-06
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2026-07-01T00:00:00Z,24.3,"TX Bronte 11 NNE: average daily solar radiation, 2026-07 (MJ/m2-day)",TX Bronte 11 NNE 2026-07
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2026-08-01T00:00:00Z,22.8,"TX Bronte 11 NNE: average daily solar radiation, 2026-08 (MJ/m2-day)",TX Bronte 11 NNE 2026-08
+noaa_uscrn_solar_monthly,uscrn:03072,solar_radiation,2026-09-01T00:00:00Z,18.1,"TX Bronte 11 NNE: average daily solar radiation, 2026-09 (MJ/m2-day)",TX Bronte 11 NNE 2026-09
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2025-01-01T00:00:00Z,8.4,"CA Redding 12 WNW: average daily solar radiation, 2025-01 (MJ/m2-day)",CA Redding 12 WNW 2025-01
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2025-02-01T00:00:00Z,9.3,"CA Redding 12 WNW: average daily solar radiation, 2025-02 (MJ/m2-day)",CA Redding 12 WNW 2025-02
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2025-03-01T00:00:00Z,12.3,"CA Redding 12 WNW: average daily solar radiation, 2025-03 (MJ/m2-day)",CA Redding 12 WNW 2025-03
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2025-04-01T00:00:00Z,20.9,"CA Redding 12 WNW: average daily solar radiation, 2025-04 (MJ/m2-day)",CA Redding 12 WNW 2025-04
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2025-05-01T00:00:00Z,25.8,"CA Redding 12 WNW: average daily solar radiation, 2025-05 (MJ/m2-day)",CA Redding 12 WNW 2025-05
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2025-06-01T00:00:00Z,27.7,"CA Redding 12 WNW: average daily solar radiation, 2025-06 (MJ/m2-day)",CA Redding 12 WNW 2025-06
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2025-07-01T00:00:00Z,26.4,"CA Redding 12 WNW: average daily solar radiation, 2025-07 (MJ/m2-day)",CA Redding 12 WNW 2025-07
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2025-08-01T00:00:00Z,23.5,"CA Redding 12 WNW: average daily solar radiation, 2025-08 (MJ/m2-day)",CA Redding 12 WNW 2025-08
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2025-09-01T00:00:00Z,17.2,"CA Redding 12 WNW: average daily solar radiation, 2025-09 (MJ/m2-day)",CA Redding 12 WNW 2025-09
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2026-01-01T00:00:00Z,7.6,"CA Redding 12 WNW: average daily solar radiation, 2026-01 (MJ/m2-day)",CA Redding 12 WNW 2026-01
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2026-02-01T00:00:00Z,7.8,"CA Redding 12 WNW: average daily solar radiation, 2026-02 (MJ/m2-day)",CA Redding 12 WNW 2026-02
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2026-03-01T00:00:00Z,17.1,"CA Redding 12 WNW: average daily solar radiation, 2026-03 (MJ/m2-day)",CA Redding 12 WNW 2026-03
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2026-04-01T00:00:00Z,18.4,"CA Redding 12 WNW: average daily solar radiation, 2026-04 (MJ/m2-day)",CA Redding 12 WNW 2026-04
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2026-05-01T00:00:00Z,23.5,"CA Redding 12 WNW: average daily solar radiation, 2026-05 (MJ/m2-day)",CA Redding 12 WNW 2026-05
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2026-06-01T00:00:00Z,27.1,"CA Redding 12 WNW: average daily solar radiation, 2026-06 (MJ/m2-day)",CA Redding 12 WNW 2026-06
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2026-07-01T00:00:00Z,26.4,"CA Redding 12 WNW: average daily solar radiation, 2026-07 (MJ/m2-day)",CA Redding 12 WNW 2026-07
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2026-08-01T00:00:00Z,24.0,"CA Redding 12 WNW: average daily solar radiation, 2026-08 (MJ/m2-day)",CA Redding 12 WNW 2026-08
+noaa_uscrn_solar_monthly,uscrn:04222,solar_radiation,2026-09-01T00:00:00Z,17.2,"CA Redding 12 WNW: average daily solar radiation, 2026-09 (MJ/m2-day)",CA Redding 12 WNW 2026-09
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2025-01-01T00:00:00Z,8.7,"TX Edinburg 17 NNE: average daily solar radiation, 2025-01 (MJ/m2-day)",TX Edinburg 17 NNE 2025-01
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2025-02-01T00:00:00Z,12.1,"TX Edinburg 17 NNE: average daily solar radiation, 2025-02 (MJ/m2-day)",TX Edinburg 17 NNE 2025-02
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2025-03-01T00:00:00Z,18.0,"TX Edinburg 17 NNE: average daily solar radiation, 2025-03 (MJ/m2-day)",TX Edinburg 17 NNE 2025-03
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2025-04-01T00:00:00Z,20.7,"TX Edinburg 17 NNE: average daily solar radiation, 2025-04 (MJ/m2-day)",TX Edinburg 17 NNE 2025-04
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2025-05-01T00:00:00Z,19.7,"TX Edinburg 17 NNE: average daily solar radiation, 2025-05 (MJ/m2-day)",TX Edinburg 17 NNE 2025-05
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2025-06-01T00:00:00Z,19.6,"TX Edinburg 17 NNE: average daily solar radiation, 2025-06 (MJ/m2-day)",TX Edinburg 17 NNE 2025-06
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2025-07-01T00:00:00Z,22.3,"TX Edinburg 17 NNE: average daily solar radiation, 2025-07 (MJ/m2-day)",TX Edinburg 17 NNE 2025-07
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2025-08-01T00:00:00Z,21.6,"TX Edinburg 17 NNE: average daily solar radiation, 2025-08 (MJ/m2-day)",TX Edinburg 17 NNE 2025-08
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2025-09-01T00:00:00Z,17.6,"TX Edinburg 17 NNE: average daily solar radiation, 2025-09 (MJ/m2-day)",TX Edinburg 17 NNE 2025-09
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2026-01-01T00:00:00Z,10.5,"TX Edinburg 17 NNE: average daily solar radiation, 2026-01 (MJ/m2-day)",TX Edinburg 17 NNE 2026-01
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2026-02-01T00:00:00Z,15.7,"TX Edinburg 17 NNE: average daily solar radiation, 2026-02 (MJ/m2-day)",TX Edinburg 17 NNE 2026-02
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2026-03-01T00:00:00Z,19.8,"TX Edinburg 17 NNE: average daily solar radiation, 2026-03 (MJ/m2-day)",TX Edinburg 17 NNE 2026-03
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2026-04-01T00:00:00Z,13.8,"TX Edinburg 17 NNE: average daily solar radiation, 2026-04 (MJ/m2-day)",TX Edinburg 17 NNE 2026-04
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2026-05-01T00:00:00Z,17.9,"TX Edinburg 17 NNE: average daily solar radiation, 2026-05 (MJ/m2-day)",TX Edinburg 17 NNE 2026-05
+noaa_uscrn_solar_monthly,uscrn:12987,solar_radiation,2026-06-01T00:00:00Z,20.0,"TX Edinburg 17 NNE: average daily solar radiation, 2026-06 (MJ/m2-day)",TX Edinburg 17 NNE 2026-06
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2025-01-01T00:00:00Z,9.2,"TX Austin 33 NW: average daily solar radiation, 2025-01 (MJ/m2-day)",TX Austin 33 NW 2025-01
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2025-02-01T00:00:00Z,11.4,"TX Austin 33 NW: average daily solar radiation, 2025-02 (MJ/m2-day)",TX Austin 33 NW 2025-02
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2025-03-01T00:00:00Z,18.4,"TX Austin 33 NW: average daily solar radiation, 2025-03 (MJ/m2-day)",TX Austin 33 NW 2025-03
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2025-04-01T00:00:00Z,18.6,"TX Austin 33 NW: average daily solar radiation, 2025-04 (MJ/m2-day)",TX Austin 33 NW 2025-04
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2025-05-01T00:00:00Z,20.1,"TX Austin 33 NW: average daily solar radiation, 2025-05 (MJ/m2-day)",TX Austin 33 NW 2025-05
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2025-06-01T00:00:00Z,22.7,"TX Austin 33 NW: average daily solar radiation, 2025-06 (MJ/m2-day)",TX Austin 33 NW 2025-06
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2025-07-01T00:00:00Z,20.1,"TX Austin 33 NW: average daily solar radiation, 2025-07 (MJ/m2-day)",TX Austin 33 NW 2025-07
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2025-08-01T00:00:00Z,20.7,"TX Austin 33 NW: average daily solar radiation, 2025-08 (MJ/m2-day)",TX Austin 33 NW 2025-08
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2025-09-01T00:00:00Z,19.5,"TX Austin 33 NW: average daily solar radiation, 2025-09 (MJ/m2-day)",TX Austin 33 NW 2025-09
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2026-01-01T00:00:00Z,10.7,"TX Austin 33 NW: average daily solar radiation, 2026-01 (MJ/m2-day)",TX Austin 33 NW 2026-01
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2026-02-01T00:00:00Z,14.9,"TX Austin 33 NW: average daily solar radiation, 2026-02 (MJ/m2-day)",TX Austin 33 NW 2026-02
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2026-03-01T00:00:00Z,17.3,"TX Austin 33 NW: average daily solar radiation, 2026-03 (MJ/m2-day)",TX Austin 33 NW 2026-03
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2026-04-01T00:00:00Z,13.3,"TX Austin 33 NW: average daily solar radiation, 2026-04 (MJ/m2-day)",TX Austin 33 NW 2026-04
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2026-05-01T00:00:00Z,19.6,"TX Austin 33 NW: average daily solar radiation, 2026-05 (MJ/m2-day)",TX Austin 33 NW 2026-05
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2026-06-01T00:00:00Z,21.3,"TX Austin 33 NW: average daily solar radiation, 2026-06 (MJ/m2-day)",TX Austin 33 NW 2026-06
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2026-07-01T00:00:00Z,22.4,"TX Austin 33 NW: average daily solar radiation, 2026-07 (MJ/m2-day)",TX Austin 33 NW 2026-07
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2026-08-01T00:00:00Z,23.4,"TX Austin 33 NW: average daily solar radiation, 2026-08 (MJ/m2-day)",TX Austin 33 NW 2026-08
+noaa_uscrn_solar_monthly,uscrn:23907,solar_radiation,2026-09-01T00:00:00Z,18.5,"TX Austin 33 NW: average daily solar radiation, 2026-09 (MJ/m2-day)",TX Austin 33 NW 2026-09
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2025-01-01T00:00:00Z,10.5,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2025-01 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2025-01
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2025-02-01T00:00:00Z,14.4,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2025-02 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2025-02
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2025-03-01T00:00:00Z,17.5,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2025-03 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2025-03
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2025-04-01T00:00:00Z,22.7,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2025-04 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2025-04
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2025-05-01T00:00:00Z,24.7,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2025-05 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2025-05
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2025-06-01T00:00:00Z,27.3,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2025-06 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2025-06
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2025-07-01T00:00:00Z,26.0,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2025-07 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2025-07
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2025-08-01T00:00:00Z,23.2,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2025-08 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2025-08
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2025-09-01T00:00:00Z,18.9,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2025-09 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2025-09
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2026-01-01T00:00:00Z,9.8,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2026-01 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2026-01
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2026-02-01T00:00:00Z,12.9,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2026-02 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2026-02
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2026-03-01T00:00:00Z,18.3,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2026-03 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2026-03
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2026-04-01T00:00:00Z,22.5,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2026-04 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2026-04
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2026-05-01T00:00:00Z,25.3,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2026-05 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2026-05
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2026-06-01T00:00:00Z,27.8,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2026-06 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2026-06
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2026-07-01T00:00:00Z,26.5,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2026-07 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2026-07
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2026-08-01T00:00:00Z,24.4,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2026-08 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2026-08
+noaa_uscrn_solar_monthly,uscrn:53139,solar_radiation,2026-09-01T00:00:00Z,21.1,"CA Stovepipe Wells 1 SW: average daily solar radiation, 2026-09 (MJ/m2-day)",CA Stovepipe Wells 1 SW 2026-09
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2025-01-01T00:00:00Z,12.0,"CA Fallbrook 5 NE: average daily solar radiation, 2025-01 (MJ/m2-day)",CA Fallbrook 5 NE 2025-01
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2025-02-01T00:00:00Z,13.6,"CA Fallbrook 5 NE: average daily solar radiation, 2025-02 (MJ/m2-day)",CA Fallbrook 5 NE 2025-02
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2025-03-01T00:00:00Z,16.1,"CA Fallbrook 5 NE: average daily solar radiation, 2025-03 (MJ/m2-day)",CA Fallbrook 5 NE 2025-03
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2025-04-01T00:00:00Z,20.7,"CA Fallbrook 5 NE: average daily solar radiation, 2025-04 (MJ/m2-day)",CA Fallbrook 5 NE 2025-04
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2025-05-01T00:00:00Z,21.6,"CA Fallbrook 5 NE: average daily solar radiation, 2025-05 (MJ/m2-day)",CA Fallbrook 5 NE 2025-05
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2025-06-01T00:00:00Z,23.9,"CA Fallbrook 5 NE: average daily solar radiation, 2025-06 (MJ/m2-day)",CA Fallbrook 5 NE 2025-06
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2025-07-01T00:00:00Z,25.9,"CA Fallbrook 5 NE: average daily solar radiation, 2025-07 (MJ/m2-day)",CA Fallbrook 5 NE 2025-07
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2025-08-01T00:00:00Z,23.2,"CA Fallbrook 5 NE: average daily solar radiation, 2025-08 (MJ/m2-day)",CA Fallbrook 5 NE 2025-08
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2025-09-01T00:00:00Z,18.7,"CA Fallbrook 5 NE: average daily solar radiation, 2025-09 (MJ/m2-day)",CA Fallbrook 5 NE 2025-09
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2026-01-01T00:00:00Z,10.3,"CA Fallbrook 5 NE: average daily solar radiation, 2026-01 (MJ/m2-day)",CA Fallbrook 5 NE 2026-01
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2026-02-01T00:00:00Z,13.4,"CA Fallbrook 5 NE: average daily solar radiation, 2026-02 (MJ/m2-day)",CA Fallbrook 5 NE 2026-02
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2026-03-01T00:00:00Z,19.5,"CA Fallbrook 5 NE: average daily solar radiation, 2026-03 (MJ/m2-day)",CA Fallbrook 5 NE 2026-03
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2026-04-01T00:00:00Z,21.6,"CA Fallbrook 5 NE: average daily solar radiation, 2026-04 (MJ/m2-day)",CA Fallbrook 5 NE 2026-04
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2026-05-01T00:00:00Z,21.7,"CA Fallbrook 5 NE: average daily solar radiation, 2026-05 (MJ/m2-day)",CA Fallbrook 5 NE 2026-05
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2026-06-01T00:00:00Z,25.7,"CA Fallbrook 5 NE: average daily solar radiation, 2026-06 (MJ/m2-day)",CA Fallbrook 5 NE 2026-06
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2026-07-01T00:00:00Z,26.0,"CA Fallbrook 5 NE: average daily solar radiation, 2026-07 (MJ/m2-day)",CA Fallbrook 5 NE 2026-07
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2026-08-01T00:00:00Z,24.2,"CA Fallbrook 5 NE: average daily solar radiation, 2026-08 (MJ/m2-day)",CA Fallbrook 5 NE 2026-08
+noaa_uscrn_solar_monthly,uscrn:53151,solar_radiation,2026-09-01T00:00:00Z,19.4,"CA Fallbrook 5 NE: average daily solar radiation, 2026-09 (MJ/m2-day)",CA Fallbrook 5 NE 2026-09
+noaa_uscrn_solar_monthly,uscrn:93243,solar_radiation,2025-01-01T00:00:00Z,12.1,"CA Merced 23 WSW: average daily solar radiation, 2025-01 (MJ/m2-day)",CA Merced 23 WSW 2025-01
+noaa_uscrn_solar_monthly,uscrn:93243,solar_radiation,2025-02-01T00:00:00Z,13.0,"CA Merced 23 WSW: average daily solar radiation, 2025-02 (MJ/m2-day)",CA Merced 23 WSW 2025-02
+noaa_uscrn_solar_monthly,uscrn:93243,solar_radiation,2025-03-01T00:00:00Z,17.6,"CA Merced 23 WSW: average daily solar radiation, 2025-03 (MJ/m2-day)",CA Merced 23 WSW 2025-03
+noaa_uscrn_solar_monthly,uscrn:93243,solar_radiation,2025-04-01T00:00:00Z,22.9,"CA Merced 23 WSW: average daily solar radiation, 2025-04 (MJ/m2-day)",CA Merced 23 WSW 2025-04
+noaa_uscrn_solar_monthly,uscrn:93243,solar_radiation,2025-05-01T00:00:00Z,28.0,"CA Merced 23 WSW: average daily solar radiation, 2025-05 (MJ/m2-day)",CA Merced 23 WSW 2025-05
+noaa_uscrn_solar_monthly,uscrn:93243,solar_radiation,2025-06-01T00:00:00Z,29.3,"CA Merced 23 WSW: average daily solar radiation, 2025-06 (MJ/m2-day)",CA Merced 23 WSW 2025-06
+noaa_uscrn_solar_monthly,uscrn:93243,solar_radiation,2025-07-01T00:00:00Z,28.6,"CA Merced 23 WSW: average daily solar radiation, 2025-07 (MJ/m2-day)",CA Merced 23 WSW 2025-07
+noaa_uscrn_solar_monthly,uscrn:93243,solar_radiation,2025-08-01T00:00:00Z,26.0,"CA Merced 23 WSW: average daily solar radiation, 2025-08 (MJ/m2-day)",CA Merced 23 WSW 2025-08
+noaa_uscrn_solar_monthly,uscrn:93243,solar_radiation,2025-09-01T00:00:00Z,20.5,"CA Merced 23 WSW: average daily solar radiation, 2025-09 (MJ/m2-day)",CA Merced 23 WSW 2025-09
+noaa_uscrn_solar_monthly,uscrn:93243,solar_radiation,2026-08-01T00:00:00Z,24.5,"CA Merced 23 WSW: average daily solar radiation, 2026-08 (MJ/m2-day)",CA Merced 23 WSW 2026-08
+noaa_uscrn_solar_monthly,uscrn:93243,solar_radiation,2026-09-01T00:00:00Z,22.0,"CA Merced 23 WSW: average daily solar radiation, 2026-09 (MJ/m2-day)",CA Merced 23 WSW 2026-09

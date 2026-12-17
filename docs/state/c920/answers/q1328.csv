@@ -1,0 +1,38 @@
+# Chain 920, q1328: In how many states did a home solar system cost less than $4 a watt to install in 2024, against 2014?
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:50:09Z
+# Careful: LBNL's Tracking the Sun: the median installed price of home solar systems before any tax credit or rebate, dollars a watt of panels (DC) as paid, in the states whose agencies and utilities share prices with LBNL: 20 states in 2014, 11 in 2024. It is not every state, and the states change.
+# lbnl_tracking_the_sun: Retrieved: 20261023T185321Z (UTC) by warehouse/connectors/lbnl_tracking_the_sun.py; the latest file retrieved 2026-10-23T18:50:50Z
+# lbnl_tracking_the_sun: Source: lbnl:tracking_the_sun Lawrence Berkeley National Laboratory, Tracking the Sun, public data file, on the Open Energy Data Initiative, https://data.openei.org/submissions/3
+# lbnl_tracking_the_sun: File holds 8762 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+lbnl_tracking_the_sun,tts:az_res,price_median,2014-01-01T00:00:00Z,4.4,Arizona: the median home solar system's installed price (USD a watt DC),AZ 2014
+lbnl_tracking_the_sun,tts:az_res,price_median,2024-01-01T00:00:00Z,3.5728735769999997,Arizona: the median home solar system's installed price (USD a watt DC),AZ 2024
+lbnl_tracking_the_sun,tts:ca_res,price_median,2014-01-01T00:00:00Z,4.799151786,California: the median home solar system's installed price (USD a watt DC),CA 2014
+lbnl_tracking_the_sun,tts:ca_res,price_median,2024-01-01T00:00:00Z,5.665899571,California: the median home solar system's installed price (USD a watt DC),CA 2024
+lbnl_tracking_the_sun,tts:co_res,price_median,2014-01-01T00:00:00Z,4.7,Colorado: the median home solar system's installed price (USD a watt DC),CO 2014
+lbnl_tracking_the_sun,tts:co_res,price_median,2024-01-01T00:00:00Z,4.143322471,Colorado: the median home solar system's installed price (USD a watt DC),CO 2024
+lbnl_tracking_the_sun,tts:ct_res,price_median,2014-01-01T00:00:00Z,4.196025641,Connecticut: the median home solar system's installed price (USD a watt DC),CT 2014
+lbnl_tracking_the_sun,tts:ct_res,price_median,2024-01-01T00:00:00Z,3.147904561,Connecticut: the median home solar system's installed price (USD a watt DC),CT 2024
+lbnl_tracking_the_sun,tts:de_res,price_median,2014-01-01T00:00:00Z,3.601272727,Delaware: the median home solar system's installed price (USD a watt DC),DE 2014
+lbnl_tracking_the_sun,tts:fl_res,price_median,2014-01-01T00:00:00Z,3.5,Florida: the median home solar system's installed price (USD a watt DC),FL 2014
+lbnl_tracking_the_sun,tts:ma_res,price_median,2014-01-01T00:00:00Z,4.9,Massachusetts: the median home solar system's installed price (USD a watt DC),MA 2014
+lbnl_tracking_the_sun,tts:md_res,price_median,2014-01-01T00:00:00Z,3.8999546489999997,Maryland: the median home solar system's installed price (USD a watt DC),MD 2014
+lbnl_tracking_the_sun,tts:mn_res,price_median,2014-01-01T00:00:00Z,4.461626129,Minnesota: the median home solar system's installed price (USD a watt DC),MN 2014
+lbnl_tracking_the_sun,tts:mn_res,price_median,2024-01-01T00:00:00Z,4.24818786,Minnesota: the median home solar system's installed price (USD a watt DC),MN 2024
+lbnl_tracking_the_sun,tts:nh_res,price_median,2014-01-01T00:00:00Z,3.542857143,New Hampshire: the median home solar system's installed price (USD a watt DC),NH 2014
+lbnl_tracking_the_sun,tts:nh_res,price_median,2024-01-01T00:00:00Z,4.0979440789999995,New Hampshire: the median home solar system's installed price (USD a watt DC),NH 2024
+lbnl_tracking_the_sun,tts:nm_res,price_median,2014-01-01T00:00:00Z,4.302159006,New Mexico: the median home solar system's installed price (USD a watt DC),NM 2014
+lbnl_tracking_the_sun,tts:nm_res,price_median,2024-01-01T00:00:00Z,3.329028261,New Mexico: the median home solar system's installed price (USD a watt DC),NM 2024
+lbnl_tracking_the_sun,tts:ny_res,price_median,2014-01-01T00:00:00Z,4.9921630089999995,New York: the median home solar system's installed price (USD a watt DC),NY 2014
+lbnl_tracking_the_sun,tts:ny_res,price_median,2024-01-01T00:00:00Z,3.88,New York: the median home solar system's installed price (USD a watt DC),NY 2024
+lbnl_tracking_the_sun,tts:or_res,price_median,2014-01-01T00:00:00Z,4.33482177,Oregon: the median home solar system's installed price (USD a watt DC),OR 2014
+lbnl_tracking_the_sun,tts:or_res,price_median,2024-01-01T00:00:00Z,3.778506098,Oregon: the median home solar system's installed price (USD a watt DC),OR 2024
+lbnl_tracking_the_sun,tts:pa_res,price_median,2014-01-01T00:00:00Z,4.1162827989999995,Pennsylvania: the median home solar system's installed price (USD a watt DC),PA 2014
+lbnl_tracking_the_sun,tts:ri_res,price_median,2014-01-01T00:00:00Z,4.2826573429999995,Rhode Island: the median home solar system's installed price (USD a watt DC),RI 2014
+lbnl_tracking_the_sun,tts:ri_res,price_median,2024-01-01T00:00:00Z,5.700351617,Rhode Island: the median home solar system's installed price (USD a watt DC),RI 2024
+lbnl_tracking_the_sun,tts:tx_res,price_median,2014-01-01T00:00:00Z,3.4335380100000004,Texas: the median home solar system's installed price (USD a watt DC),TX 2014
+lbnl_tracking_the_sun,tts:tx_res,price_median,2024-01-01T00:00:00Z,4.052829224,Texas: the median home solar system's installed price (USD a watt DC),TX 2024
+lbnl_tracking_the_sun,tts:ut_res,price_median,2014-01-01T00:00:00Z,3.830178253,Utah: the median home solar system's installed price (USD a watt DC),UT 2014
+lbnl_tracking_the_sun,tts:vt_res,price_median,2014-01-01T00:00:00Z,4.449961774,Vermont: the median home solar system's installed price (USD a watt DC),VT 2014
+lbnl_tracking_the_sun,tts:wa_res,price_median,2014-01-01T00:00:00Z,3.987636364,Washington: the median home solar system's installed price (USD a watt DC),WA 2014
+lbnl_tracking_the_sun,tts:wi_res,price_median,2014-01-01T00:00:00Z,4.105691057,Wisconsin: the median home solar system's installed price (USD a watt DC),WI 2014

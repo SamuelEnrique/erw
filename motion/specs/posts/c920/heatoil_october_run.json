@@ -1,0 +1,206 @@
+{
+ "id": "heatoil_october_run",
+ "kind": "run",
+ "title": "A gallon of heating oil for homes and of diesel at the pump, the week of 19 October, each year from 2012 to 2026",
+ "titleLines": 3,
+ "source": "Average price of a gallon of No. 2 heating oil delivered to homes (the states EIA surveys in the heating season) and of on-highway diesel at the pump, the US, the Monday of the same week of each year; dollars as paid, taxes included. The heating oil table's newest week is 19 October 2026. Source: U.S. Energy Information Administration, Heating Oil and Propane Update and Gasoline and Diesel Fuel Update, via ERW (eia_heating_fuel_prices_weekly, eia_retail_fuel_prices).",
+ "x": [
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2012"
+  },
+  {
+   "i": 2,
+   "label": "2014"
+  },
+  {
+   "i": 4,
+   "label": "2016"
+  },
+  {
+   "i": 6,
+   "label": "2018"
+  },
+  {
+   "i": 8,
+   "label": "2020"
+  },
+  {
+   "i": 10,
+   "label": "2022"
+  },
+  {
+   "i": 12,
+   "label": "2024"
+  },
+  {
+   "i": 14,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 7,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "$0"
+  },
+  {
+   "v": 2,
+   "label": "$2"
+  },
+  {
+   "v": 4,
+   "label": "$4"
+  },
+  {
+   "v": 6,
+   "label": "$6"
+  },
+  {
+   "v": 7,
+   "label": "$7 a gallon"
+  }
+ ],
+ "series": [
+  {
+   "name": "Diesel at the pump",
+   "tone": "mark",
+   "values": [
+    4.116,
+    3.886,
+    3.656,
+    2.531,
+    2.478,
+    2.797,
+    3.38,
+    3.05,
+    2.388,
+    3.713,
+    5.341,
+    4.545,
+    3.553,
+    3.62,
+    6.276
+   ],
+   "nameI": 4
+  },
+  {
+   "name": "Heating oil for homes",
+   "tone": "cardinal",
+   "values": [
+    4.048,
+    3.855,
+    3.482,
+    2.429,
+    2.394,
+    2.669,
+    3.372,
+    2.966,
+    2.147,
+    3.397,
+    5.699,
+    4.291,
+    3.481,
+    3.526,
+    6.19
+   ],
+   "nameI": 9
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 1,
+  "words": "a gallon of heating oil,"
+ },
+ "notes": [
+  {
+   "i": 14,
+   "dx": -8,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 1,
+   "anchor": "right",
+   "text": [
+    "$6.19"
+   ]
+  },
+  {
+   "i": 10,
+   "dx": 0,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 1,
+   "anchor": "center",
+   "text": [
+    "$5.70"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1283",
+  "heating_oil": {
+   "2012": 4.048,
+   "2013": 3.855,
+   "2014": 3.482,
+   "2015": 2.429,
+   "2016": 2.394,
+   "2017": 2.669,
+   "2018": 3.372,
+   "2019": 2.966,
+   "2020": 2.147,
+   "2021": 3.397,
+   "2022": 5.699,
+   "2023": 4.291,
+   "2024": 3.481,
+   "2025": 3.526,
+   "2026": 6.19
+  },
+  "diesel": {
+   "2012": 4.116,
+   "2013": 3.886,
+   "2014": 3.656,
+   "2015": 2.531,
+   "2016": 2.478,
+   "2017": 2.797,
+   "2018": 3.38,
+   "2019": 3.05,
+   "2020": 2.388,
+   "2021": 3.713,
+   "2022": 5.341,
+   "2023": 4.545,
+   "2024": 3.553,
+   "2025": 3.62,
+   "2026": 6.276
+  }
+ },
+ "frames": 300
+}

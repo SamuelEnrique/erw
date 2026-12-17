@@ -1,0 +1,19 @@
+# Chain 920, q1268: How many electric cars were registered in America in 2025, against 2020, and in which state did their number grow fastest?
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:40:12Z
+# Careful: The Alternative Fuels Data Center's vehicle registrations (Experian's counts, rounded to the hundred), battery-electric vehicles; plug-in hybrids beside. The fastest growth is among the states with 1,000 or more in 2020, so a tiny base is not ranked.
+# afdc_vehicle_registrations_annual: Retrieved: 20261023T195027Z (UTC) by warehouse/connectors/afdc_registrations.py
+# afdc_vehicle_registrations_annual: Source: doe:afdc_vehicle_registrations U.S. Department of Energy, Alternative Fuels Data Center, Vehicle Registration Counts by State, https://afdc.energy.gov/vehicle-registration
+# afdc_vehicle_registrations_annual: File holds 6240 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_ev,2020-01-01T00:00:00Z,1018900.0,US: battery-electric vehicles registered (count),US 2020
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_ev,2025-01-01T00:00:00Z,5689100.0,US: battery-electric vehicles registered (count),US 2025
+afdc_vehicle_registrations_annual,afdc_reg:LA,registrations_ev,2020-01-01T00:00:00Z,2000.0,LA: battery-electric vehicles registered (count),LA 2020
+afdc_vehicle_registrations_annual,afdc_reg:LA,registrations_ev,2025-01-01T00:00:00Z,22600.0,LA: battery-electric vehicles registered (count),LA 2025
+afdc_vehicle_registrations_annual,afdc_reg:MI,registrations_ev,2020-01-01T00:00:00Z,10600.0,MI: battery-electric vehicles registered (count),MI 2020
+afdc_vehicle_registrations_annual,afdc_reg:MI,registrations_ev,2025-01-01T00:00:00Z,112600.0,MI: battery-electric vehicles registered (count),MI 2025
+afdc_vehicle_registrations_annual,afdc_reg:AR,registrations_ev,2020-01-01T00:00:00Z,1300.0,AR: battery-electric vehicles registered (count),AR 2020
+afdc_vehicle_registrations_annual,afdc_reg:AR,registrations_ev,2025-01-01T00:00:00Z,12300.0,AR: battery-electric vehicles registered (count),AR 2025
+afdc_vehicle_registrations_annual,afdc_reg:DE,registrations_ev,2020-01-01T00:00:00Z,1900.0,DE: battery-electric vehicles registered (count),DE 2020
+afdc_vehicle_registrations_annual,afdc_reg:DE,registrations_ev,2025-01-01T00:00:00Z,16000.0,DE: battery-electric vehicles registered (count),DE 2025
+afdc_vehicle_registrations_annual,afdc_reg:AL,registrations_ev,2020-01-01T00:00:00Z,2900.0,AL: battery-electric vehicles registered (count),AL 2020
+afdc_vehicle_registrations_annual,afdc_reg:AL,registrations_ev,2025-01-01T00:00:00Z,24400.0,AL: battery-electric vehicles registered (count),AL 2025

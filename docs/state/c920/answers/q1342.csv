@@ -1,0 +1,50 @@
+# Chain 920, q1342: At how many of the grid operators EIA reports was electricity use from 1 January to 13 December 2026 a tenth or more above the same days of 2019?
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:18:31Z
+# Careful: EIA-930's daily demand by balancing authority, summed over 1 January to 13 December, 2026 against the same days of 2019. The table lacks 30 October and 5 and 6 November 2026 for every operator, so those three days are left out of both years. Operators with every one of the days in both years. An operator's area can change (a utility joins or leaves), which moves its demand without a change in use.
+# eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia930_daily_demand: Retrieved: 20261216T090300Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (332 rows pulled this run and merged; the earlier days as the earlier runs wrote them)
+# eia930_daily_demand: Source: eia930:daily_demand U.S. Energy Information Administration, Form EIA-930, daily demand by balancing authority (API route electricity/rto/daily-region-data, type D), https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_daily_demand,eia930:AECI,demand_change_pct,2026-01-01T00:00:00Z,-5.609323113154363,"Associated Electric Cooperative: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",AECI
+eia930_daily_demand,eia930:AVA,demand_change_pct,2026-01-01T00:00:00Z,-2.202930824659699,"Avista: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",AVA
+eia930_daily_demand,eia930:AZPS,demand_change_pct,2026-01-01T00:00:00Z,42.60137468841645,"Arizona Public Service: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",AZPS
+eia930_daily_demand,eia930:BANC,demand_change_pct,2026-01-01T00:00:00Z,3.5021352399526418,"the Balancing Authority of Northern California: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",BANC
+eia930_daily_demand,eia930:BPAT,demand_change_pct,2026-01-01T00:00:00Z,14.809137492738778,"the Bonneville Power Administration: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",BPAT
+eia930_daily_demand,eia930:CHPD,demand_change_pct,2026-01-01T00:00:00Z,7.402198978872843,"Chelan County PUD: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",CHPD
+eia930_daily_demand,eia930:CISO,demand_change_pct,2026-01-01T00:00:00Z,10.687816216733893,"the California ISO: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",CISO
+eia930_daily_demand,eia930:CPLE,demand_change_pct,2026-01-01T00:00:00Z,3.0101515075821483,"Duke Energy Progress East: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",CPLE
+eia930_daily_demand,eia930:CPLW,demand_change_pct,2026-01-01T00:00:00Z,-5.7157557949939815,"Duke Energy Progress West: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",CPLW
+eia930_daily_demand,eia930:DOPD,demand_change_pct,2026-01-01T00:00:00Z,38.26761078508443,"Douglas County PUD: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",DOPD
+eia930_daily_demand,eia930:DUK,demand_change_pct,2026-01-01T00:00:00Z,4.588927795640907,"Duke Energy Carolinas: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",DUK
+eia930_daily_demand,eia930:EPE,demand_change_pct,2026-01-01T00:00:00Z,13.043814515962904,"El Paso Electric: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",EPE
+eia930_daily_demand,eia930:ERCO,demand_change_pct,2026-01-01T00:00:00Z,33.205305575100816,"ERCOT: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",ERCO
+eia930_daily_demand,eia930:FMPP,demand_change_pct,2026-01-01T00:00:00Z,7.652840516579218,"the Florida Municipal Power Pool: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",FMPP
+eia930_daily_demand,eia930:FPC,demand_change_pct,2026-01-01T00:00:00Z,9.282830881604841,"Duke Energy Florida: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",FPC
+eia930_daily_demand,eia930:FPL,demand_change_pct,2026-01-01T00:00:00Z,17.479827902199375,"Florida Power and Light: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",FPL
+eia930_daily_demand,eia930:GCPD,demand_change_pct,2026-01-01T00:00:00Z,22.705446503761138,"Grant County PUD: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",GCPD
+eia930_daily_demand,eia930:HST,demand_change_pct,2026-01-01T00:00:00Z,12.725147079655219,"the City of Homestead: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",HST
+eia930_daily_demand,eia930:IID,demand_change_pct,2026-01-01T00:00:00Z,8.973606630205055,"the Imperial Irrigation District: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",IID
+eia930_daily_demand,eia930:IPCO,demand_change_pct,2026-01-01T00:00:00Z,14.579840199995964,"Idaho Power: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",IPCO
+eia930_daily_demand,eia930:ISNE,demand_change_pct,2026-01-01T00:00:00Z,-1.9514021931055892,"ISO New England: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",ISNE
+eia930_daily_demand,eia930:LGEE,demand_change_pct,2026-01-01T00:00:00Z,10.395615913070788,"LG&E and KU: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",LGEE
+eia930_daily_demand,eia930:MISO,demand_change_pct,2026-01-01T00:00:00Z,4.368442164747521,"MISO: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",MISO
+eia930_daily_demand,eia930:NEVP,demand_change_pct,2026-01-01T00:00:00Z,17.517664448873525,"NV Energy (Nevada Power): demand, 1 January to 13 December 2026 against the same days of 2019 (%)",NEVP
+eia930_daily_demand,eia930:NWMT,demand_change_pct,2026-01-01T00:00:00Z,-7.024882726058768,"NorthWestern Energy (Montana): demand, 1 January to 13 December 2026 against the same days of 2019 (%)",NWMT
+eia930_daily_demand,eia930:NYIS,demand_change_pct,2026-01-01T00:00:00Z,-4.273794869772074,"the New York ISO: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",NYIS
+eia930_daily_demand,eia930:PACE,demand_change_pct,2026-01-01T00:00:00Z,10.566660630252244,"PacifiCorp East: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",PACE
+eia930_daily_demand,eia930:PACW,demand_change_pct,2026-01-01T00:00:00Z,2.2512962010776683,"PacifiCorp West: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",PACW
+eia930_daily_demand,eia930:PJM,demand_change_pct,2026-01-01T00:00:00Z,7.741530902548122,"PJM: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",PJM
+eia930_daily_demand,eia930:PNM,demand_change_pct,2026-01-01T00:00:00Z,8.95040857286926,"Public Service Company of New Mexico: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",PNM
+eia930_daily_demand,eia930:PSCO,demand_change_pct,2026-01-01T00:00:00Z,-2.8577606267755074,"Public Service Company of Colorado: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",PSCO
+eia930_daily_demand,eia930:PSEI,demand_change_pct,2026-01-01T00:00:00Z,-16.81867934320319,"Puget Sound Energy: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",PSEI
+eia930_daily_demand,eia930:SCL,demand_change_pct,2026-01-01T00:00:00Z,-0.5534389716548294,"Seattle City Light: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",SCL
+eia930_daily_demand,eia930:SOCO,demand_change_pct,2026-01-01T00:00:00Z,2.1169062313785014,"Southern Company: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",SOCO
+eia930_daily_demand,eia930:SRP,demand_change_pct,2026-01-01T00:00:00Z,17.860126298531043,"the Salt River Project: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",SRP
+eia930_daily_demand,eia930:SWPP,demand_change_pct,2026-01-01T00:00:00Z,15.475079420638682,"the Southwest Power Pool: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",SWPP
+eia930_daily_demand,eia930:TAL,demand_change_pct,2026-01-01T00:00:00Z,1.714394807178321,"the City of Tallahassee: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",TAL
+eia930_daily_demand,eia930:TEC,demand_change_pct,2026-01-01T00:00:00Z,5.0750750867951,"Tampa Electric: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",TEC
+eia930_daily_demand,eia930:TEPC,demand_change_pct,2026-01-01T00:00:00Z,19.632486203189202,"Tucson Electric Power: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",TEPC
+eia930_daily_demand,eia930:TIDC,demand_change_pct,2026-01-01T00:00:00Z,6.771660476686159,"the Turlock Irrigation District: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",TIDC
+eia930_daily_demand,eia930:TPWR,demand_change_pct,2026-01-01T00:00:00Z,-7.771551863371496,"Tacoma Power: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",TPWR
+eia930_daily_demand,eia930:TVA,demand_change_pct,2026-01-01T00:00:00Z,8.609799592694035,"the Tennessee Valley Authority: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",TVA
+eia930_daily_demand,eia930:WALC,demand_change_pct,2026-01-01T00:00:00Z,-14.246549918850116,"WAPA's Desert Southwest region: demand, 1 January to 13 December 2026 against the same days of 2019 (%)",WALC

@@ -1,0 +1,38 @@
+ok   prices: natural_gas_europe March to September 2025 as route 1: said 11.821428571428571, figure 11.821428571428571
+ok   prices: natural_gas_europe March to September 2026 as route 1: said 18.464285714285715, figure 18.464285714285715
+ok   prices: crude_oil_brent March to September 2025 as route 1: said 69.02857142857142, figure 69.02857142857142
+ok   prices: crude_oil_brent March to September 2026 as route 1: said 101.15714285714286, figure 101.15714285714286
+ok   prices: crude_oil_wti March to September 2025 as route 1: said 64.94285714285715, figure 64.94285714285715
+ok   prices: crude_oil_wti March to September 2026 as route 1: said 89.97142857142856, figure 89.97142857142856
+ok   prices: coal_australian March to September 2025 as route 1: said 106.77142857142857, figure 106.77142857142857
+ok   prices: coal_australian March to September 2026 as route 1: said 137.0142857142857, figure 137.0142857142857
+ok   prices: crude_oil_dubai March to September 2025 as route 1: said 67.85714285714286, figure 67.85714285714286
+ok   prices: crude_oil_dubai March to September 2026 as route 1: said 86.67142857142858, figure 86.67142857142858
+ok   prices: liquefied_natural_gas_japan March to September 2025 as route 1: said 12.127142857142857, figure 12.127142857142857
+ok   prices: liquefied_natural_gas_japan March to September 2026 as route 1: said 13.587142857142856, figure 13.587142857142856
+ok   prices: coal_south_african March to September 2025 as route 1: said 94.41428571428571, figure 94.41428571428571
+ok   prices: coal_south_african March to September 2026 as route 1: said 95.97142857142856, figure 95.97142857142856
+ok   prices: natural_gas_us March to September 2025 as route 1: said 3.2485714285714287, figure 3.2485714285714287
+ok   prices: natural_gas_us March to September 2026 as route 1: said 2.9314285714285715, figure 2.9314285714285715
+ok   prices: said: Brent $69.03 and $101.16 (+46.5%), WTI +38.5%, Europe gas +56.2%, LNG Japan +12.0%, Australian coal +28.3%, US gas $3.25 and $2.93 (-9.8%), the one lower of the nine; Brent by month 2026 66.80 71.10 103.70 120.40 107.50 85.40 83.40 90.90 116.80; January 2026 US gas $7.58; Brent less WTI September $19.90: said (69.03, 101.16, 46.5, 38.5, 56.2, 12.0, 28.3, 3.25, 2.93, -9.8, 1, [66.8, 71.1, 103.7, 120.4, 107.5, 85.4, 83.4, 90.9, 116.8], 7.58, 19.9), figure (69.03, 101.16, 46.5, 38.5, 56.2, 12.0, 28.3, 3.25, 2.93, -9.8, 1, [66.8, 71.1, 103.7, 120.4, 107.5, 85.4, 83.4, 90.9, 116.8], 7.58, 19.9)
+ok   prices: the run's peaks: Brent April 2026 at 174 and US gas January 2026 at 233 (March to September 2025 = 100): said (174.0, '2026-04', 233.0, '2026-01'), figure (174.0, '2026-04', 233.0, '2026-01')
+ok   eucrude: the EU's share 2016 as route 1: said 0.5619389365182033, figure 0.5619389365182033
+ok   eucrude: the EU's share 2017 as route 1: said 0.6059868198848507, figure 0.6059868198848507
+ok   eucrude: the EU's share 2018 as route 1: said 2.313804002553815, figure 2.313804002553815
+ok   eucrude: the EU's share 2019 as route 1: said 3.5642161013521165, figure 3.5642161013521165
+ok   eucrude: the EU's share 2020 as route 1: said 7.453477046470713, figure 7.453477046470713
+ok   eucrude: the EU's share 2021 as route 1: said 8.008184047107479, figure 8.008184047107479
+ok   eucrude: the EU's share 2022 as route 1: said 9.562163170399044, figure 9.562163170399044
+ok   eucrude: the EU's share 2023 as route 1: said 12.223038148090492, figure 12.223038148090492
+ok   eucrude: the EU's share 2024 as route 1: said 15.267960039276815, figure 15.267960039276815
+ok   eucrude: the EU's share 2025 as route 1: said 12.738483810535058, figure 12.738483810535058
+ok   eucrude: the EU's share 2026 as route 1: said 16.95428230610473, figure 16.95428230610473
+ok   eucrude: said: 0.6 0.6 2.3 3.6 7.5 8.0 9.6 12.2 15.3 12.7 17.0 from 2016; 37.5 of 221.3 million t (2026), 8.9 of 250.3 (2019); Germany 7.9 million t (20%), France 6.3 (28%); 9 countries at a tenth, 3 in 2019; Ireland 1.4 million t: said ([0.6, 0.6, 2.3, 3.6, 7.5, 8.0, 9.6, 12.2, 15.3, 12.7, 17.0], 37.5, 221.3, 8.9, 250.3, 7.9, 20.0, 6.3, 28.0, 9, 3, 1.4), figure ([0.6, 0.6, 2.3, 3.6, 7.5, 8.0, 9.6, 12.2, 15.3, 12.7, 17.0], 37.5, 221.3, 8.9, 250.3, 7.9, 20.0, 6.3, 28.0, 9, 3, 1.4)
+ok   eucrude: FR share 2026 from the rows as route 1: said 27.905438186389098, figure 27.905438186389098
+ok   eucrude: NL share 2026 from the rows as route 1: said 24.68782007951911, figure 24.68782007951911
+ok   eucrude: SE share 2026 from the rows as route 1: said 24.04881547620473, figure 24.04881547620473
+ok   eucrude: DE share 2026 from the rows as route 1: said 20.09088776534518, figure 20.09088776534518
+ok   eucrude: BE share 2026 from the rows as route 1: said 16.807893620031123, figure 16.807893620031123
+ok   eucrude: IT share 2026 from the rows as route 1: said 10.38591019228118, figure 10.38591019228118
+ok   eucrude: EL share 2026 from the rows as route 1: said 7.484142836680714, figure 7.484142836680714
+ok   eucrude: PL share 2026 from the rows as route 1: said 3.2667474005213917, figure 3.2667474005213917

@@ -1,0 +1,217 @@
+# Chain 920, q1357: Of the countries that made 10 TWh of electricity or more, in how many did wind and solar together make a quarter or more of it in 2024, against 2015?
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:18:31Z
+# Careful: EIA's International Energy Statistics: wind plus solar over all electricity generated, by country, among countries that generated 10 TWh or more that year (a floor, so that small islands do not fill the list). Rooftop solar is counted as far as each country's own statistics count it.
+# eia_world_electricity_annual: Retrieved: 20261023T075752Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
+# eia_world_electricity_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world
+# eia_world_electricity_annual: File holds 332254 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_world_electricity_annual,eia_intl:AGO:37+116,wind_solar_share,2024-01-01T00:00:00Z,2.830124962305879,"Angola: wind and solar, share of electricity generated (%)",AGO 2024
+eia_world_electricity_annual,eia_intl:ARE:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.23549914042813744,"United Arab Emirates: wind and solar, share of electricity generated (%)",ARE 2015
+eia_world_electricity_annual,eia_intl:ARE:37+116,wind_solar_share,2024-01-01T00:00:00Z,5.398296178434554,"United Arab Emirates: wind and solar, share of electricity generated (%)",ARE 2024
+eia_world_electricity_annual,eia_intl:ARG:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.41615810560141225,"Argentina: wind and solar, share of electricity generated (%)",ARG 2015
+eia_world_electricity_annual,eia_intl:ARG:37+116,wind_solar_share,2024-01-01T00:00:00Z,13.50796845302204,"Argentina: wind and solar, share of electricity generated (%)",ARG 2024
+eia_world_electricity_annual,eia_intl:AUS:37+116,wind_solar_share,2015-01-01T00:00:00Z,6.943335455719699,"Australia: wind and solar, share of electricity generated (%)",AUS 2015
+eia_world_electricity_annual,eia_intl:AUS:37+116,wind_solar_share,2024-01-01T00:00:00Z,33.0053628460957,"Australia: wind and solar, share of electricity generated (%)",AUS 2024
+eia_world_electricity_annual,eia_intl:AUT:37+116,wind_solar_share,2015-01-01T00:00:00Z,9.141133349119688,"Austria: wind and solar, share of electricity generated (%)",AUT 2015
+eia_world_electricity_annual,eia_intl:AUT:37+116,wind_solar_share,2024-01-01T00:00:00Z,17.635418223530067,"Austria: wind and solar, share of electricity generated (%)",AUT 2024
+eia_world_electricity_annual,eia_intl:AZE:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.04068050346191084,"Azerbaijan: wind and solar, share of electricity generated (%)",AZE 2015
+eia_world_electricity_annual,eia_intl:AZE:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.600191088056485,"Azerbaijan: wind and solar, share of electricity generated (%)",AZE 2024
+eia_world_electricity_annual,eia_intl:BEL:37+116,wind_solar_share,2015-01-01T00:00:00Z,12.840139896794483,"Belgium: wind and solar, share of electricity generated (%)",BEL 2015
+eia_world_electricity_annual,eia_intl:BEL:37+116,wind_solar_share,2024-01-01T00:00:00Z,31.078415120518336,"Belgium: wind and solar, share of electricity generated (%)",BEL 2024
+eia_world_electricity_annual,eia_intl:BGD:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.3441121400738829,"Bangladesh: wind and solar, share of electricity generated (%)",BGD 2015
+eia_world_electricity_annual,eia_intl:BGD:37+116,wind_solar_share,2024-01-01T00:00:00Z,1.200986986493323,"Bangladesh: wind and solar, share of electricity generated (%)",BGD 2024
+eia_world_electricity_annual,eia_intl:BGR:37+116,wind_solar_share,2015-01-01T00:00:00Z,5.957334140252667,"Bulgaria: wind and solar, share of electricity generated (%)",BGR 2015
+eia_world_electricity_annual,eia_intl:BGR:37+116,wind_solar_share,2024-01-01T00:00:00Z,17.596749009690456,"Bulgaria: wind and solar, share of electricity generated (%)",BGR 2024
+eia_world_electricity_annual,eia_intl:BHR:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.029139881965923892,"Bahrain: wind and solar, share of electricity generated (%)",BHR 2015
+eia_world_electricity_annual,eia_intl:BHR:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.28362124449751375,"Bahrain: wind and solar, share of electricity generated (%)",BHR 2024
+eia_world_electricity_annual,eia_intl:BIH:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.06417249566835655,"Bosnia and Herzegovina: wind and solar, share of electricity generated (%)",BIH 2015
+eia_world_electricity_annual,eia_intl:BIH:37+116,wind_solar_share,2024-01-01T00:00:00Z,3.9011763194028237,"Bosnia and Herzegovina: wind and solar, share of electricity generated (%)",BIH 2024
+eia_world_electricity_annual,eia_intl:BLR:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.09976233091752003,"Belarus: wind and solar, share of electricity generated (%)",BLR 2015
+eia_world_electricity_annual,eia_intl:BLR:37+116,wind_solar_share,2024-01-01T00:00:00Z,1.0128625056597729,"Belarus: wind and solar, share of electricity generated (%)",BLR 2024
+eia_world_electricity_annual,eia_intl:BOL:37+116,wind_solar_share,2024-01-01T00:00:00Z,6.486979689203687,"Bolivia: wind and solar, share of electricity generated (%)",BOL 2024
+eia_world_electricity_annual,eia_intl:BRA:37+116,wind_solar_share,2015-01-01T00:00:00Z,3.7025198826446313,"Brazil: wind and solar, share of electricity generated (%)",BRA 2015
+eia_world_electricity_annual,eia_intl:BRA:37+116,wind_solar_share,2024-01-01T00:00:00Z,23.64555251038269,"Brazil: wind and solar, share of electricity generated (%)",BRA 2024
+eia_world_electricity_annual,eia_intl:BTN:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.009090079249310714,"Bhutan: wind and solar, share of electricity generated (%)",BTN 2024
+eia_world_electricity_annual,eia_intl:CAN:37+116,wind_solar_share,2015-01-01T00:00:00Z,4.563945096186652,"Canada: wind and solar, share of electricity generated (%)",CAN 2015
+eia_world_electricity_annual,eia_intl:CAN:37+116,wind_solar_share,2024-01-01T00:00:00Z,8.867626841108978,"Canada: wind and solar, share of electricity generated (%)",CAN 2024
+eia_world_electricity_annual,eia_intl:CHE:37+116,wind_solar_share,2015-01-01T00:00:00Z,1.9979841331772663,"Switzerland: wind and solar, share of electricity generated (%)",CHE 2015
+eia_world_electricity_annual,eia_intl:CHE:37+116,wind_solar_share,2024-01-01T00:00:00Z,7.700211442036994,"Switzerland: wind and solar, share of electricity generated (%)",CHE 2024
+eia_world_electricity_annual,eia_intl:CHL:37+116,wind_solar_share,2015-01-01T00:00:00Z,4.47203310639434,"Chile: wind and solar, share of electricity generated (%)",CHL 2015
+eia_world_electricity_annual,eia_intl:CHL:37+116,wind_solar_share,2024-01-01T00:00:00Z,34.54669235716974,"Chile: wind and solar, share of electricity generated (%)",CHL 2024
+eia_world_electricity_annual,eia_intl:CHN:37+116,wind_solar_share,2015-01-01T00:00:00Z,3.850162567844549,"China: wind and solar, share of electricity generated (%)",CHN 2015
+eia_world_electricity_annual,eia_intl:CHN:37+116,wind_solar_share,2024-01-01T00:00:00Z,18.06897794560738,"China: wind and solar, share of electricity generated (%)",CHN 2024
+eia_world_electricity_annual,eia_intl:CIV:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.19022525557523765,"Cote d'Ivoire: wind and solar, share of electricity generated (%)",CIV 2024
+eia_world_electricity_annual,eia_intl:COD:37+116,wind_solar_share,2024-01-01T00:00:00Z,15.760531317495138,"Congo-Kinshasa: wind and solar, share of electricity generated (%)",COD 2024
+eia_world_electricity_annual,eia_intl:COL:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.09799218627750259,"Colombia: wind and solar, share of electricity generated (%)",COL 2015
+eia_world_electricity_annual,eia_intl:COL:37+116,wind_solar_share,2024-01-01T00:00:00Z,5.0275000289233605,"Colombia: wind and solar, share of electricity generated (%)",COL 2024
+eia_world_electricity_annual,eia_intl:CRI:37+116,wind_solar_share,2015-01-01T00:00:00Z,10.30026959189365,"Costa Rica: wind and solar, share of electricity generated (%)",CRI 2015
+eia_world_electricity_annual,eia_intl:CRI:37+116,wind_solar_share,2024-01-01T00:00:00Z,12.106226993073527,"Costa Rica: wind and solar, share of electricity generated (%)",CRI 2024
+eia_world_electricity_annual,eia_intl:CUB:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.7211184694628403,"Cuba: wind and solar, share of electricity generated (%)",CUB 2015
+eia_world_electricity_annual,eia_intl:CUB:37+116,wind_solar_share,2024-01-01T00:00:00Z,1.609536195085433,"Cuba: wind and solar, share of electricity generated (%)",CUB 2024
+eia_world_electricity_annual,eia_intl:CZE:37+116,wind_solar_share,2015-01-01T00:00:00Z,3.4826302729528535,"Czechia: wind and solar, share of electricity generated (%)",CZE 2015
+eia_world_electricity_annual,eia_intl:CZE:37+116,wind_solar_share,2024-01-01T00:00:00Z,7.346172825090674,"Czechia: wind and solar, share of electricity generated (%)",CZE 2024
+eia_world_electricity_annual,eia_intl:DEU:37+116,wind_solar_share,2015-01-01T00:00:00Z,18.95070885399123,"Germany: wind and solar, share of electricity generated (%)",DEU 2015
+eia_world_electricity_annual,eia_intl:DEU:37+116,wind_solar_share,2024-01-01T00:00:00Z,42.17433691055508,"Germany: wind and solar, share of electricity generated (%)",DEU 2024
+eia_world_electricity_annual,eia_intl:DNK:37+116,wind_solar_share,2015-01-01T00:00:00Z,51.83694860764747,"Denmark: wind and solar, share of electricity generated (%)",DNK 2015
+eia_world_electricity_annual,eia_intl:DNK:37+116,wind_solar_share,2024-01-01T00:00:00Z,70.822972259698,"Denmark: wind and solar, share of electricity generated (%)",DNK 2024
+eia_world_electricity_annual,eia_intl:DOM:37+116,wind_solar_share,2015-01-01T00:00:00Z,1.787786420596188,"Dominican Republic: wind and solar, share of electricity generated (%)",DOM 2015
+eia_world_electricity_annual,eia_intl:DOM:37+116,wind_solar_share,2024-01-01T00:00:00Z,11.86935162109172,"Dominican Republic: wind and solar, share of electricity generated (%)",DOM 2024
+eia_world_electricity_annual,eia_intl:DZA:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.11185519836139397,"Algeria: wind and solar, share of electricity generated (%)",DZA 2015
+eia_world_electricity_annual,eia_intl:DZA:37+116,wind_solar_share,2024-01-01T00:00:00Z,1.0561410015630093,"Algeria: wind and solar, share of electricity generated (%)",DZA 2024
+eia_world_electricity_annual,eia_intl:ECU:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.522870754095821,"Ecuador: wind and solar, share of electricity generated (%)",ECU 2015
+eia_world_electricity_annual,eia_intl:ECU:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.8277016227257966,"Ecuador: wind and solar, share of electricity generated (%)",ECU 2024
+eia_world_electricity_annual,eia_intl:EGY:37+116,wind_solar_share,2015-01-01T00:00:00Z,1.1943835001231407,"Egypt: wind and solar, share of electricity generated (%)",EGY 2015
+eia_world_electricity_annual,eia_intl:EGY:37+116,wind_solar_share,2024-01-01T00:00:00Z,5.262137175771611,"Egypt: wind and solar, share of electricity generated (%)",EGY 2024
+eia_world_electricity_annual,eia_intl:ESP:37+116,wind_solar_share,2015-01-01T00:00:00Z,22.63873697700883,"Spain: wind and solar, share of electricity generated (%)",ESP 2015
+eia_world_electricity_annual,eia_intl:ESP:37+116,wind_solar_share,2024-01-01T00:00:00Z,43.618483584316984,"Spain: wind and solar, share of electricity generated (%)",ESP 2024
+eia_world_electricity_annual,eia_intl:EST:37+116,wind_solar_share,2015-01-01T00:00:00Z,7.100649990151664,"Estonia: wind and solar, share of electricity generated (%)",EST 2015
+eia_world_electricity_annual,eia_intl:ETH:37+116,wind_solar_share,2015-01-01T00:00:00Z,7.481152694466643,"Ethiopia: wind and solar, share of electricity generated (%)",ETH 2015
+eia_world_electricity_annual,eia_intl:ETH:37+116,wind_solar_share,2024-01-01T00:00:00Z,3.6205102584611124,"Ethiopia: wind and solar, share of electricity generated (%)",ETH 2024
+eia_world_electricity_annual,eia_intl:FIN:37+116,wind_solar_share,2015-01-01T00:00:00Z,3.467985881668433,"Finland: wind and solar, share of electricity generated (%)",FIN 2015
+eia_world_electricity_annual,eia_intl:FIN:37+116,wind_solar_share,2024-01-01T00:00:00Z,26.655554915935447,"Finland: wind and solar, share of electricity generated (%)",FIN 2024
+eia_world_electricity_annual,eia_intl:FRA:37+116,wind_solar_share,2015-01-01T00:00:00Z,5.280722382997949,"France: wind and solar, share of electricity generated (%)",FRA 2015
+eia_world_electricity_annual,eia_intl:FRA:37+116,wind_solar_share,2024-01-01T00:00:00Z,12.97300743576214,"France: wind and solar, share of electricity generated (%)",FRA 2024
+eia_world_electricity_annual,eia_intl:GBR:37+116,wind_solar_share,2015-01-01T00:00:00Z,14.508830752310416,"United Kingdom: wind and solar, share of electricity generated (%)",GBR 2015
+eia_world_electricity_annual,eia_intl:GBR:37+116,wind_solar_share,2024-01-01T00:00:00Z,36.439613705960745,"United Kingdom: wind and solar, share of electricity generated (%)",GBR 2024
+eia_world_electricity_annual,eia_intl:GEO:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.0,"Georgia: wind and solar, share of electricity generated (%)",GEO 2015
+eia_world_electricity_annual,eia_intl:GEO:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.8770863193834187,"Georgia: wind and solar, share of electricity generated (%)",GEO 2024
+eia_world_electricity_annual,eia_intl:GHA:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.025788926235074658,"Ghana: wind and solar, share of electricity generated (%)",GHA 2015
+eia_world_electricity_annual,eia_intl:GHA:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.7048926662705886,"Ghana: wind and solar, share of electricity generated (%)",GHA 2024
+eia_world_electricity_annual,eia_intl:GRC:37+116,wind_solar_share,2015-01-01T00:00:00Z,17.299942137266644,"Greece: wind and solar, share of electricity generated (%)",GRC 2015
+eia_world_electricity_annual,eia_intl:GRC:37+116,wind_solar_share,2024-01-01T00:00:00Z,41.30041455048492,"Greece: wind and solar, share of electricity generated (%)",GRC 2024
+eia_world_electricity_annual,eia_intl:GTM:37+116,wind_solar_share,2015-01-01T00:00:00Z,2.4011956755208708,"Guatemala: wind and solar, share of electricity generated (%)",GTM 2015
+eia_world_electricity_annual,eia_intl:GTM:37+116,wind_solar_share,2024-01-01T00:00:00Z,4.114175090699137,"Guatemala: wind and solar, share of electricity generated (%)",GTM 2024
+eia_world_electricity_annual,eia_intl:HKG:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.013204178858525146,"Hong Kong: wind and solar, share of electricity generated (%)",HKG 2015
+eia_world_electricity_annual,eia_intl:HKG:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.6123662682025747,"Hong Kong: wind and solar, share of electricity generated (%)",HKG 2024
+eia_world_electricity_annual,eia_intl:HND:37+116,wind_solar_share,2024-01-01T00:00:00Z,15.464049961435581,"Honduras: wind and solar, share of electricity generated (%)",HND 2024
+eia_world_electricity_annual,eia_intl:HRV:37+116,wind_solar_share,2015-01-01T00:00:00Z,7.636952415219933,"Croatia: wind and solar, share of electricity generated (%)",HRV 2015
+eia_world_electricity_annual,eia_intl:HRV:37+116,wind_solar_share,2024-01-01T00:00:00Z,22.0484710816267,"Croatia: wind and solar, share of electricity generated (%)",HRV 2024
+eia_world_electricity_annual,eia_intl:HUN:37+116,wind_solar_share,2015-01-01T00:00:00Z,2.8005308670136655,"Hungary: wind and solar, share of electricity generated (%)",HUN 2015
+eia_world_electricity_annual,eia_intl:HUN:37+116,wind_solar_share,2024-01-01T00:00:00Z,27.167935200003807,"Hungary: wind and solar, share of electricity generated (%)",HUN 2024
+eia_world_electricity_annual,eia_intl:IDN:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.0035161172386910513,"Indonesia: wind and solar, share of electricity generated (%)",IDN 2015
+eia_world_electricity_annual,eia_intl:IDN:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.44904174721348994,"Indonesia: wind and solar, share of electricity generated (%)",IDN 2024
+eia_world_electricity_annual,eia_intl:IND:37+116,wind_solar_share,2015-01-01T00:00:00Z,3.141272586090759,"India: wind and solar, share of electricity generated (%)",IND 2015
+eia_world_electricity_annual,eia_intl:IND:37+116,wind_solar_share,2024-01-01T00:00:00Z,11.019995822821798,"India: wind and solar, share of electricity generated (%)",IND 2024
+eia_world_electricity_annual,eia_intl:IRL:37+116,wind_solar_share,2015-01-01T00:00:00Z,23.620136281063537,"Ireland: wind and solar, share of electricity generated (%)",IRL 2015
+eia_world_electricity_annual,eia_intl:IRL:37+116,wind_solar_share,2024-01-01T00:00:00Z,40.70169188658361,"Ireland: wind and solar, share of electricity generated (%)",IRL 2024
+eia_world_electricity_annual,eia_intl:IRN:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.07907052948760872,"Iran: wind and solar, share of electricity generated (%)",IRN 2015
+eia_world_electricity_annual,eia_intl:IRN:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.45449652953681874,"Iran: wind and solar, share of electricity generated (%)",IRN 2024
+eia_world_electricity_annual,eia_intl:IRQ:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.08069972266053733,"Iraq: wind and solar, share of electricity generated (%)",IRQ 2015
+eia_world_electricity_annual,eia_intl:IRQ:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.2871776083975051,"Iraq: wind and solar, share of electricity generated (%)",IRQ 2024
+eia_world_electricity_annual,eia_intl:ISL:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.05388511693070374,"Iceland: wind and solar, share of electricity generated (%)",ISL 2015
+eia_world_electricity_annual,eia_intl:ISL:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.09674611459437331,"Iceland: wind and solar, share of electricity generated (%)",ISL 2024
+eia_world_electricity_annual,eia_intl:ISR:37+116,wind_solar_share,2015-01-01T00:00:00Z,1.7469560614081525,"Israel: wind and solar, share of electricity generated (%)",ISR 2015
+eia_world_electricity_annual,eia_intl:ISR:37+116,wind_solar_share,2024-01-01T00:00:00Z,10.35235339790589,"Israel: wind and solar, share of electricity generated (%)",ISR 2024
+eia_world_electricity_annual,eia_intl:ITA:37+116,wind_solar_share,2015-01-01T00:00:00Z,13.35847375121159,"Italy: wind and solar, share of electricity generated (%)",ITA 2015
+eia_world_electricity_annual,eia_intl:ITA:37+116,wind_solar_share,2024-01-01T00:00:00Z,22.272147474793023,"Italy: wind and solar, share of electricity generated (%)",ITA 2024
+eia_world_electricity_annual,eia_intl:JOR:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.9024939265306979,"Jordan: wind and solar, share of electricity generated (%)",JOR 2015
+eia_world_electricity_annual,eia_intl:JOR:37+116,wind_solar_share,2024-01-01T00:00:00Z,23.989949854473853,"Jordan: wind and solar, share of electricity generated (%)",JOR 2024
+eia_world_electricity_annual,eia_intl:JPN:37+116,wind_solar_share,2015-01-01T00:00:00Z,3.691612717065356,"Japan: wind and solar, share of electricity generated (%)",JPN 2015
+eia_world_electricity_annual,eia_intl:JPN:37+116,wind_solar_share,2024-01-01T00:00:00Z,11.939089004546403,"Japan: wind and solar, share of electricity generated (%)",JPN 2024
+eia_world_electricity_annual,eia_intl:KAZ:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.2723640875966484,"Kazakhstan: wind and solar, share of electricity generated (%)",KAZ 2015
+eia_world_electricity_annual,eia_intl:KAZ:37+116,wind_solar_share,2024-01-01T00:00:00Z,4.2179227908915,"Kazakhstan: wind and solar, share of electricity generated (%)",KAZ 2024
+eia_world_electricity_annual,eia_intl:KEN:37+116,wind_solar_share,2024-01-01T00:00:00Z,21.363070221361347,"Kenya: wind and solar, share of electricity generated (%)",KEN 2024
+eia_world_electricity_annual,eia_intl:KGZ:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.0,"Kyrgyzstan: wind and solar, share of electricity generated (%)",KGZ 2015
+eia_world_electricity_annual,eia_intl:KGZ:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.0,"Kyrgyzstan: wind and solar, share of electricity generated (%)",KGZ 2024
+eia_world_electricity_annual,eia_intl:KHM:37+116,wind_solar_share,2024-01-01T00:00:00Z,5.069309293026004,"Cambodia: wind and solar, share of electricity generated (%)",KHM 2024
+eia_world_electricity_annual,eia_intl:KOR:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.9687678593959906,"South Korea: wind and solar, share of electricity generated (%)",KOR 2015
+eia_world_electricity_annual,eia_intl:KOR:37+116,wind_solar_share,2024-01-01T00:00:00Z,6.405039267579606,"South Korea: wind and solar, share of electricity generated (%)",KOR 2024
+eia_world_electricity_annual,eia_intl:KWT:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.016105653084232566,"Kuwait: wind and solar, share of electricity generated (%)",KWT 2015
+eia_world_electricity_annual,eia_intl:KWT:37+116,wind_solar_share,2024-01-01T00:00:00Z,2.244339598397044,"Kuwait: wind and solar, share of electricity generated (%)",KWT 2024
+eia_world_electricity_annual,eia_intl:LAO:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.024742370071629164,"Laos: wind and solar, share of electricity generated (%)",LAO 2015
+eia_world_electricity_annual,eia_intl:LAO:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.1722636545419,"Laos: wind and solar, share of electricity generated (%)",LAO 2024
+eia_world_electricity_annual,eia_intl:LBN:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.12339055793991416,"Lebanon: wind and solar, share of electricity generated (%)",LBN 2015
+eia_world_electricity_annual,eia_intl:LBY:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.021327077390632082,"Libya: wind and solar, share of electricity generated (%)",LBY 2015
+eia_world_electricity_annual,eia_intl:LBY:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.0329676312039491,"Libya: wind and solar, share of electricity generated (%)",LBY 2024
+eia_world_electricity_annual,eia_intl:LKA:37+116,wind_solar_share,2015-01-01T00:00:00Z,2.8420502171326367,"Sri Lanka: wind and solar, share of electricity generated (%)",LKA 2015
+eia_world_electricity_annual,eia_intl:LKA:37+116,wind_solar_share,2024-01-01T00:00:00Z,12.059249279482456,"Sri Lanka: wind and solar, share of electricity generated (%)",LKA 2024
+eia_world_electricity_annual,eia_intl:MAR:37+116,wind_solar_share,2015-01-01T00:00:00Z,8.443900252246465,"Morocco: wind and solar, share of electricity generated (%)",MAR 2015
+eia_world_electricity_annual,eia_intl:MAR:37+116,wind_solar_share,2024-01-01T00:00:00Z,22.449314480810767,"Morocco: wind and solar, share of electricity generated (%)",MAR 2024
+eia_world_electricity_annual,eia_intl:MEX:37+116,wind_solar_share,2015-01-01T00:00:00Z,2.798062966154702,"Mexico: wind and solar, share of electricity generated (%)",MEX 2015
+eia_world_electricity_annual,eia_intl:MEX:37+116,wind_solar_share,2024-01-01T00:00:00Z,11.298087687319864,"Mexico: wind and solar, share of electricity generated (%)",MEX 2024
+eia_world_electricity_annual,eia_intl:MMR:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.19133440316010367,"Burma: wind and solar, share of electricity generated (%)",MMR 2015
+eia_world_electricity_annual,eia_intl:MMR:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.5593541800189902,"Burma: wind and solar, share of electricity generated (%)",MMR 2024
+eia_world_electricity_annual,eia_intl:MOZ:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.005439216752787599,"Mozambique: wind and solar, share of electricity generated (%)",MOZ 2015
+eia_world_electricity_annual,eia_intl:MOZ:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.4149544081818133,"Mozambique: wind and solar, share of electricity generated (%)",MOZ 2024
+eia_world_electricity_annual,eia_intl:MYS:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.18011717512931488,"Malaysia: wind and solar, share of electricity generated (%)",MYS 2015
+eia_world_electricity_annual,eia_intl:MYS:37+116,wind_solar_share,2024-01-01T00:00:00Z,1.285860317140887,"Malaysia: wind and solar, share of electricity generated (%)",MYS 2024
+eia_world_electricity_annual,eia_intl:NGA:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.07537612687309675,"Nigeria: wind and solar, share of electricity generated (%)",NGA 2015
+eia_world_electricity_annual,eia_intl:NGA:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.33711522870184957,"Nigeria: wind and solar, share of electricity generated (%)",NGA 2024
+eia_world_electricity_annual,eia_intl:NLD:37+116,wind_solar_share,2015-01-01T00:00:00Z,7.9754539065299355,"Netherlands: wind and solar, share of electricity generated (%)",NLD 2015
+eia_world_electricity_annual,eia_intl:NLD:37+116,wind_solar_share,2024-01-01T00:00:00Z,45.35458115916916,"Netherlands: wind and solar, share of electricity generated (%)",NLD 2024
+eia_world_electricity_annual,eia_intl:NOR:37+116,wind_solar_share,2015-01-01T00:00:00Z,1.7702419025345524,"Norway: wind and solar, share of electricity generated (%)",NOR 2015
+eia_world_electricity_annual,eia_intl:NOR:37+116,wind_solar_share,2024-01-01T00:00:00Z,9.63858979480008,"Norway: wind and solar, share of electricity generated (%)",NOR 2024
+eia_world_electricity_annual,eia_intl:NPL:37+116,wind_solar_share,2024-01-01T00:00:00Z,1.118951647774277,"Nepal: wind and solar, share of electricity generated (%)",NPL 2024
+eia_world_electricity_annual,eia_intl:NZL:37+116,wind_solar_share,2015-01-01T00:00:00Z,5.454399394057633,"New Zealand: wind and solar, share of electricity generated (%)",NZL 2015
+eia_world_electricity_annual,eia_intl:NZL:37+116,wind_solar_share,2024-01-01T00:00:00Z,10.621306669915931,"New Zealand: wind and solar, share of electricity generated (%)",NZL 2024
+eia_world_electricity_annual,eia_intl:OMN:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.012209341367079954,"Oman: wind and solar, share of electricity generated (%)",OMN 2015
+eia_world_electricity_annual,eia_intl:OMN:37+116,wind_solar_share,2024-01-01T00:00:00Z,4.419744371413769,"Oman: wind and solar, share of electricity generated (%)",OMN 2024
+eia_world_electricity_annual,eia_intl:PAK:37+116,wind_solar_share,2015-01-01T00:00:00Z,1.0354701726079132,"Pakistan: wind and solar, share of electricity generated (%)",PAK 2015
+eia_world_electricity_annual,eia_intl:PAK:37+116,wind_solar_share,2024-01-01T00:00:00Z,5.466887443079144,"Pakistan: wind and solar, share of electricity generated (%)",PAK 2024
+eia_world_electricity_annual,eia_intl:PAN:37+116,wind_solar_share,2015-01-01T00:00:00Z,4.225352112676056,"Panama: wind and solar, share of electricity generated (%)",PAN 2015
+eia_world_electricity_annual,eia_intl:PAN:37+116,wind_solar_share,2024-01-01T00:00:00Z,14.551181059913255,"Panama: wind and solar, share of electricity generated (%)",PAN 2024
+eia_world_electricity_annual,eia_intl:PER:37+116,wind_solar_share,2015-01-01T00:00:00Z,1.7098091231269819,"Peru: wind and solar, share of electricity generated (%)",PER 2015
+eia_world_electricity_annual,eia_intl:PER:37+116,wind_solar_share,2024-01-01T00:00:00Z,5.137124609397387,"Peru: wind and solar, share of electricity generated (%)",PER 2024
+eia_world_electricity_annual,eia_intl:PHL:37+116,wind_solar_share,2015-01-01T00:00:00Z,1.0765346991285774,"Philippines: wind and solar, share of electricity generated (%)",PHL 2015
+eia_world_electricity_annual,eia_intl:PHL:37+116,wind_solar_share,2024-01-01T00:00:00Z,2.881899758283788,"Philippines: wind and solar, share of electricity generated (%)",PHL 2024
+eia_world_electricity_annual,eia_intl:POL:37+116,wind_solar_share,2015-01-01T00:00:00Z,6.585053120039077,"Poland: wind and solar, share of electricity generated (%)",POL 2015
+eia_world_electricity_annual,eia_intl:POL:37+116,wind_solar_share,2024-01-01T00:00:00Z,23.97259194365949,"Poland: wind and solar, share of electricity generated (%)",POL 2024
+eia_world_electricity_annual,eia_intl:PRI:37+116,wind_solar_share,2015-01-01T00:00:00Z,1.5930100764702224,"Puerto Rico: wind and solar, share of electricity generated (%)",PRI 2015
+eia_world_electricity_annual,eia_intl:PRI:37+116,wind_solar_share,2024-01-01T00:00:00Z,5.704858410537026,"Puerto Rico: wind and solar, share of electricity generated (%)",PRI 2024
+eia_world_electricity_annual,eia_intl:PRK:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.15531395606833814,"North Korea: wind and solar, share of electricity generated (%)",PRK 2015
+eia_world_electricity_annual,eia_intl:PRK:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.628613163718846,"North Korea: wind and solar, share of electricity generated (%)",PRK 2024
+eia_world_electricity_annual,eia_intl:PRT:37+116,wind_solar_share,2015-01-01T00:00:00Z,24.188515094919502,"Portugal: wind and solar, share of electricity generated (%)",PRT 2015
+eia_world_electricity_annual,eia_intl:PRT:37+116,wind_solar_share,2024-01-01T00:00:00Z,46.42777802324716,"Portugal: wind and solar, share of electricity generated (%)",PRT 2024
+eia_world_electricity_annual,eia_intl:PRY:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.0,"Paraguay: wind and solar, share of electricity generated (%)",PRY 2015
+eia_world_electricity_annual,eia_intl:PRY:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.0021421321591992243,"Paraguay: wind and solar, share of electricity generated (%)",PRY 2024
+eia_world_electricity_annual,eia_intl:QAT:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.015615803192831144,"Qatar: wind and solar, share of electricity generated (%)",QAT 2015
+eia_world_electricity_annual,eia_intl:QAT:37+116,wind_solar_share,2024-01-01T00:00:00Z,3.7870810428084787,"Qatar: wind and solar, share of electricity generated (%)",QAT 2024
+eia_world_electricity_annual,eia_intl:ROU:37+116,wind_solar_share,2015-01-01T00:00:00Z,13.943701054449036,"Romania: wind and solar, share of electricity generated (%)",ROU 2015
+eia_world_electricity_annual,eia_intl:ROU:37+116,wind_solar_share,2024-01-01T00:00:00Z,22.096518677945248,"Romania: wind and solar, share of electricity generated (%)",ROU 2024
+eia_world_electricity_annual,eia_intl:RUS:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.046134581163909574,"Russia: wind and solar, share of electricity generated (%)",RUS 2015
+eia_world_electricity_annual,eia_intl:RUS:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.9882285248863376,"Russia: wind and solar, share of electricity generated (%)",RUS 2024
+eia_world_electricity_annual,eia_intl:SAU:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.01276781179135175,"Saudi Arabia: wind and solar, share of electricity generated (%)",SAU 2015
+eia_world_electricity_annual,eia_intl:SAU:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.7058112867680109,"Saudi Arabia: wind and solar, share of electricity generated (%)",SAU 2024
+eia_world_electricity_annual,eia_intl:SDN:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.09933521815542141,"Sudan: wind and solar, share of electricity generated (%)",SDN 2015
+eia_world_electricity_annual,eia_intl:SDN:37+116,wind_solar_share,2024-01-01T00:00:00Z,1.0813446902129304,"Sudan: wind and solar, share of electricity generated (%)",SDN 2024
+eia_world_electricity_annual,eia_intl:SGP:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.13486979115016165,"Singapore: wind and solar, share of electricity generated (%)",SGP 2015
+eia_world_electricity_annual,eia_intl:SGP:37+116,wind_solar_share,2024-01-01T00:00:00Z,2.243010809131254,"Singapore: wind and solar, share of electricity generated (%)",SGP 2024
+eia_world_electricity_annual,eia_intl:SRB:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.032250262033379024,"Serbia: wind and solar, share of electricity generated (%)",SRB 2015
+eia_world_electricity_annual,eia_intl:SRB:37+116,wind_solar_share,2024-01-01T00:00:00Z,3.9827033715501425,"Serbia: wind and solar, share of electricity generated (%)",SRB 2024
+eia_world_electricity_annual,eia_intl:SVK:37+116,wind_solar_share,2015-01-01T00:00:00Z,2.0346526784295023,"Slovakia: wind and solar, share of electricity generated (%)",SVK 2015
+eia_world_electricity_annual,eia_intl:SVK:37+116,wind_solar_share,2024-01-01T00:00:00Z,2.446815412966171,"Slovakia: wind and solar, share of electricity generated (%)",SVK 2024
+eia_world_electricity_annual,eia_intl:SVN:37+116,wind_solar_share,2015-01-01T00:00:00Z,1.947699879050757,"Slovenia: wind and solar, share of electricity generated (%)",SVN 2015
+eia_world_electricity_annual,eia_intl:SVN:37+116,wind_solar_share,2024-01-01T00:00:00Z,10.9316568350529,"Slovenia: wind and solar, share of electricity generated (%)",SVN 2024
+eia_world_electricity_annual,eia_intl:SWE:37+116,wind_solar_share,2015-01-01T00:00:00Z,10.261894241051701,"Sweden: wind and solar, share of electricity generated (%)",SWE 2015
+eia_world_electricity_annual,eia_intl:SWE:37+116,wind_solar_share,2024-01-01T00:00:00Z,25.926439642126645,"Sweden: wind and solar, share of electricity generated (%)",SWE 2024
+eia_world_electricity_annual,eia_intl:SYR:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.0,"Syria: wind and solar, share of electricity generated (%)",SYR 2015
+eia_world_electricity_annual,eia_intl:SYR:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.413820811570912,"Syria: wind and solar, share of electricity generated (%)",SYR 2024
+eia_world_electricity_annual,eia_intl:THA:37+116,wind_solar_share,2015-01-01T00:00:00Z,1.5335980919252405,"Thailand: wind and solar, share of electricity generated (%)",THA 2015
+eia_world_electricity_annual,eia_intl:THA:37+116,wind_solar_share,2024-01-01T00:00:00Z,4.763999876714258,"Thailand: wind and solar, share of electricity generated (%)",THA 2024
+eia_world_electricity_annual,eia_intl:TJK:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.0,"Tajikistan: wind and solar, share of electricity generated (%)",TJK 2015
+eia_world_electricity_annual,eia_intl:TJK:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.005137402724039381,"Tajikistan: wind and solar, share of electricity generated (%)",TJK 2024
+eia_world_electricity_annual,eia_intl:TKM:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.0,"Turkmenistan: wind and solar, share of electricity generated (%)",TKM 2015
+eia_world_electricity_annual,eia_intl:TKM:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.0,"Turkmenistan: wind and solar, share of electricity generated (%)",TKM 2024
+eia_world_electricity_annual,eia_intl:TUN:37+116,wind_solar_share,2015-01-01T00:00:00Z,2.632794457274827,"Tunisia: wind and solar, share of electricity generated (%)",TUN 2015
+eia_world_electricity_annual,eia_intl:TUN:37+116,wind_solar_share,2024-01-01T00:00:00Z,4.339893504021296,"Tunisia: wind and solar, share of electricity generated (%)",TUN 2024
+eia_world_electricity_annual,eia_intl:TUR:37+116,wind_solar_share,2015-01-01T00:00:00Z,4.541442299167801,"Turkiye: wind and solar, share of electricity generated (%)",TUR 2015
+eia_world_electricity_annual,eia_intl:TUR:37+116,wind_solar_share,2024-01-01T00:00:00Z,19.936813561935693,"Turkiye: wind and solar, share of electricity generated (%)",TUR 2024
+eia_world_electricity_annual,eia_intl:TWN:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.9337055315616446,"Taiwan: wind and solar, share of electricity generated (%)",TWN 2015
+eia_world_electricity_annual,eia_intl:TWN:37+116,wind_solar_share,2024-01-01T00:00:00Z,9.039391719816292,"Taiwan: wind and solar, share of electricity generated (%)",TWN 2024
+eia_world_electricity_annual,eia_intl:UKR:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.9835611086957892,"Ukraine: wind and solar, share of electricity generated (%)",UKR 2015
+eia_world_electricity_annual,eia_intl:UKR:37+116,wind_solar_share,2024-01-01T00:00:00Z,5.898595513602812,"Ukraine: wind and solar, share of electricity generated (%)",UKR 2024
+eia_world_electricity_annual,eia_intl:URY:37+116,wind_solar_share,2015-01-01T00:00:00Z,15.396492454699063,"Uruguay: wind and solar, share of electricity generated (%)",URY 2015
+eia_world_electricity_annual,eia_intl:URY:37+116,wind_solar_share,2024-01-01T00:00:00Z,42.774817645583674,"Uruguay: wind and solar, share of electricity generated (%)",URY 2024
+eia_world_electricity_annual,eia_intl:USA:37+116,wind_solar_share,2015-01-01T00:00:00Z,5.613461232395836,"United States: wind and solar, share of electricity generated (%)",USA 2015
+eia_world_electricity_annual,eia_intl:USA:37+116,wind_solar_share,2024-01-01T00:00:00Z,17.20312608041104,"United States: wind and solar, share of electricity generated (%)",USA 2024
+eia_world_electricity_annual,eia_intl:UZB:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.003831804675498396,"Uzbekistan: wind and solar, share of electricity generated (%)",UZB 2015
+eia_world_electricity_annual,eia_intl:UZB:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.6817903139140605,"Uzbekistan: wind and solar, share of electricity generated (%)",UZB 2024
+eia_world_electricity_annual,eia_intl:VEN:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.07372069112363666,"Venezuela: wind and solar, share of electricity generated (%)",VEN 2015
+eia_world_electricity_annual,eia_intl:VEN:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.036907823782684264,"Venezuela: wind and solar, share of electricity generated (%)",VEN 2024
+eia_world_electricity_annual,eia_intl:VNM:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.08090514952012748,"Vietnam: wind and solar, share of electricity generated (%)",VNM 2015
+eia_world_electricity_annual,eia_intl:VNM:37+116,wind_solar_share,2024-01-01T00:00:00Z,14.561620381233938,"Vietnam: wind and solar, share of electricity generated (%)",VNM 2024
+eia_world_electricity_annual,eia_intl:ZAF:37+116,wind_solar_share,2015-01-01T00:00:00Z,2.0031812104137616,"South Africa: wind and solar, share of electricity generated (%)",ZAF 2015
+eia_world_electricity_annual,eia_intl:ZAF:37+116,wind_solar_share,2024-01-01T00:00:00Z,11.814773398694399,"South Africa: wind and solar, share of electricity generated (%)",ZAF 2024
+eia_world_electricity_annual,eia_intl:ZMB:37+116,wind_solar_share,2015-01-01T00:00:00Z,0.0007399131341980452,"Zambia: wind and solar, share of electricity generated (%)",ZMB 2015
+eia_world_electricity_annual,eia_intl:ZMB:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.8503508650877859,"Zambia: wind and solar, share of electricity generated (%)",ZMB 2024
+eia_world_electricity_annual,eia_intl:ZWE:37+116,wind_solar_share,2024-01-01T00:00:00Z,0.3513693594043559,"Zimbabwe: wind and solar, share of electricity generated (%)",ZWE 2024

@@ -1,0 +1,73 @@
+# Chain 920, q1150: In which region of America did wind contracts, and solar contracts, sign at the lowest price in the newest years held (2023 to June 2025)?
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:42:28Z
+# Careful: LBNL's power purchase agreements, the price levelized over each contract's term, executed from 1 January 2023 to the newest held (wind March 2025, solar June 2025); wind in 2025 dollars and solar in 2024 dollars, as LBNL gives them; regions as LBNL names them. Few contracts a region: a mean is given only for regions with three or more.
+# lbnl_ppa_prices: Retrieved: 20261023T083118Z (UTC) by warehouse/connectors/lbnl_ppa_prices.py
+# lbnl_ppa_prices: Source: lbnl:ppa_prices Lawrence Berkeley National Laboratory, Land-Based Wind Energy Technology Data Update (2026 Edition) and Utility-Scale Solar (2025 Data Update), https://eta-publications.lbl.gov/publications/land-based-wind-energy-technology-0 and https://eta-publications.lbl.gov/publications/us-utility-scale-solar-2025-data
+# lbnl_ppa_prices: File holds 1133 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+lbnl_ppa_prices,lbnl_ppa:solar:8d110134eb68,price,2023-01-20T00:00:00Z,28.6705,solar,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:solar:83beed6515df,price,2023-01-24T00:00:00Z,36.4325,solar,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:solar:39cf601b4dcc,price,2023-06-30T00:00:00Z,46.2745,solar,Southeast (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:solar:1b224133e424,price,2023-07-21T00:00:00Z,26.7161,solar,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:solar:16ddbe875781,price,2023-10-24T00:00:00Z,64.3004,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:25f0af95aecd,price,2023-10-24T00:00:00Z,72.1551,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:2927febb99a9,price,2023-10-24T00:00:00Z,64.4509,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:3759b7b50bf9,price,2023-10-24T00:00:00Z,68.3975,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:50925ffd6c84,price,2023-10-24T00:00:00Z,23.9901,solar,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:solar:6a6808b5c0c6,price,2023-10-24T00:00:00Z,61.112,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:777a1702b726,price,2023-10-24T00:00:00Z,59.9513,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:7abb8ec849c0,price,2023-10-24T00:00:00Z,68.2287,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:b98794b9ae05,price,2023-10-24T00:00:00Z,55.7311,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:d8073f0b40a0,price,2023-10-24T00:00:00Z,71.5433,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:f470649346d7,price,2023-10-24T00:00:00Z,58.9634,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:2dddb01ba7c1,price,2023-11-15T00:00:00Z,26.8332,solar,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:solar:ab3a431f468a,price,2023-11-17T00:00:00Z,47.0921,solar,MISO
+lbnl_ppa_prices,lbnl_ppa:solar:128d95715441,price,2024-01-31T00:00:00Z,28.9299,solar,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:solar:4d4bc67b44a5,price,2024-02-15T00:00:00Z,35.9106,solar,CAISO
+lbnl_ppa_prices,lbnl_ppa:solar:e4e22f083e6f,price,2024-03-21T00:00:00Z,48.6326,solar,MISO
+lbnl_ppa_prices,lbnl_ppa:solar:5ac9cd60814b,price,2024-05-03T00:00:00Z,25.5936,solar,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:solar:60a7a819ef06,price,2024-05-03T00:00:00Z,25.8673,solar,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:solar:017428a314eb,price,2024-12-03T00:00:00Z,81.6177,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:028817beeff8,price,2024-12-03T00:00:00Z,82.558,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:2ff28b36b8ca,price,2024-12-03T00:00:00Z,78.6657,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:30fa37f3feae,price,2024-12-03T00:00:00Z,86.3714,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:5b6650b2f181,price,2024-12-03T00:00:00Z,75.6933,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:63731edbf0e1,price,2024-12-03T00:00:00Z,73.55,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:63d4e37cf8df,price,2024-12-03T00:00:00Z,79.6309,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:69d83743bd31,price,2024-12-03T00:00:00Z,80.7385,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:d88171b546d3,price,2024-12-03T00:00:00Z,79.6309,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:d88171b546d3-2,price,2024-12-03T00:00:00Z,79.6309,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:d88171b546d3-3,price,2024-12-03T00:00:00Z,79.6309,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:d88171b546d3-4,price,2024-12-03T00:00:00Z,79.6309,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:d88171b546d3-5,price,2024-12-03T00:00:00Z,79.6309,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:d88171b546d3-6,price,2024-12-03T00:00:00Z,79.6309,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:d88171b546d3-7,price,2024-12-03T00:00:00Z,79.6309,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:d88171b546d3-8,price,2024-12-03T00:00:00Z,79.6309,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:de8f362a64d8,price,2024-12-03T00:00:00Z,58.8902,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:e3e6a5a24f19,price,2024-12-03T00:00:00Z,76.2969,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:f689830b8c1c,price,2024-12-03T00:00:00Z,75.3437,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:176f9bf164a3,price,2025-01-25T00:00:00Z,45.0266,solar,CAISO
+lbnl_ppa_prices,lbnl_ppa:solar:4eab4f0c17d8,price,2025-02-01T00:00:00Z,122.6537,solar,NYISO
+lbnl_ppa_prices,lbnl_ppa:solar:343e8cf28132,price,2025-06-13T00:00:00Z,30.6019,solar,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:solar:89cada409838,price,2025-06-13T00:00:00Z,28.2141,solar,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:solar:bc5d20ac2c4e,price,2025-06-13T00:00:00Z,29.512,solar,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:wind:34e509363141,price,2023-01-20T00:00:00Z,33.4744,wind,MISO
+lbnl_ppa_prices,lbnl_ppa:wind:f4d2680b8d3f,price,2023-01-20T00:00:00Z,29.6787,wind,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:wind:61760c219425,price,2023-03-24T00:00:00Z,64.6695,wind,ISO-NE
+lbnl_ppa_prices,lbnl_ppa:wind:60a3ff0d7c07,price,2023-05-22T00:00:00Z,44.8891,wind,CAISO
+lbnl_ppa_prices,lbnl_ppa:wind:0bf2537265fa,price,2023-07-18T00:00:00Z,37.5957,wind,CAISO
+lbnl_ppa_prices,lbnl_ppa:wind:06ee8cb97124,price,2023-10-24T00:00:00Z,60.0518,wind,NYISO
+lbnl_ppa_prices,lbnl_ppa:wind:2090f6906ee4,price,2023-10-24T00:00:00Z,73.971,wind,NYISO
+lbnl_ppa_prices,lbnl_ppa:wind:2534db6c5348,price,2023-10-24T00:00:00Z,73.971,wind,NYISO
+lbnl_ppa_prices,lbnl_ppa:wind:58b39dfcc664,price,2023-10-24T00:00:00Z,60.0518,wind,NYISO
+lbnl_ppa_prices,lbnl_ppa:wind:b22e5dd3b41e,price,2023-10-24T00:00:00Z,60.0518,wind,NYISO
+lbnl_ppa_prices,lbnl_ppa:wind:fac936aa53dd,price,2023-10-24T00:00:00Z,60.0518,wind,NYISO
+lbnl_ppa_prices,lbnl_ppa:wind:6a0f8835e77f,price,2023-11-03T00:00:00Z,57.2141,wind,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:wind:6a0f8835e77f-2,price,2023-11-03T00:00:00Z,57.2141,wind,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:wind:4a8efdd42556,price,2023-11-16T00:00:00Z,25.4765,wind,West (non-ISO)
+lbnl_ppa_prices,lbnl_ppa:wind:325d3ec91cd8,price,2024-07-18T00:00:00Z,40.9704,wind,SPP
+lbnl_ppa_prices,lbnl_ppa:wind:24b156f6d68e,price,2024-12-03T00:00:00Z,79.5308,wind,NYISO
+lbnl_ppa_prices,lbnl_ppa:wind:5e158a343b29,price,2024-12-03T00:00:00Z,76.0168,wind,NYISO
+lbnl_ppa_prices,lbnl_ppa:wind:61ab875ba291,price,2024-12-03T00:00:00Z,78.3335,wind,NYISO
+lbnl_ppa_prices,lbnl_ppa:wind:741cce7cea02,price,2024-12-03T00:00:00Z,91.073,wind,NYISO
+lbnl_ppa_prices,lbnl_ppa:wind:9b7b1be29cc2,price,2025-03-11T00:00:00Z,42.4313,wind,MISO

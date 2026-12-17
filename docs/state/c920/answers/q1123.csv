@@ -1,0 +1,55 @@
+# Chain 920, q1123: In which hour of the day did the central plains' grid (SPP) buy the most regulation-up reserve on average in September 2026, against September 2025?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:17:48Z
+# Careful: SPP's day-ahead market clearing, regulation-up cleared (MW), region SPP (its second region SWPW apart); each hour of September by Central time (the hour beginning), the mean over the month's days.
+# spp_as_quantities: Retrieved: 20261004T113434Z (UTC) by warehouse/connectors/spp_as_quantities.py
+# spp_as_quantities: Source: spp:DA-MC SPP, Day-Ahead Market Clearing (operating reserve cleared, by hour), https://portal.spp.org/pages/market-clearing
+# spp_as_quantities: File holds 159768 rows, 2024-09-01T05:00:00Z to 2026-10-05T04:00:00Z. This run wrote 159768 rows: 159768 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,424.2,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 00:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,414.76666666666665,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 01:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,415.26666666666665,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 02:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,408.73333333333335,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 03:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,410.8,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 04:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,429.6,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 05:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,461.1333333333333,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 06:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,459.96666666666664,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 07:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,489.8,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 08:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,545.3666666666667,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 09:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,509.06666666666666,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 10:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,467.0,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 11:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,477.8333333333333,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 12:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,484.46666666666664,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 13:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,504.8333333333333,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 14:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,507.6,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 15:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,503.3333333333333,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 16:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,499.7,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 17:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,488.1666666666667,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 18:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,471.8666666666667,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 19:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,459.3,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 20:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,464.6333333333333,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 21:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,449.3333333333333,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 22:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2025-09-01T00:00:00Z,431.1666666666667,"regulation-up cleared, mean of September 2025's days at this Central hour (MW)",2025 23:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,463.53333333333336,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 00:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,466.6666666666667,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 01:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,470.6,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 02:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,466.3333333333333,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 03:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,465.76666666666665,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 04:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,490.96666666666664,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 05:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,502.96666666666664,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 06:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,482.7,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 07:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,513.0,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 08:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,564.7333333333333,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 09:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,568.7333333333333,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 10:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,562.3666666666667,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 11:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,584.1333333333333,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 12:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,570.7666666666667,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 13:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,575.5,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 14:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,570.0666666666667,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 15:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,550.7333333333333,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 16:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,539.0333333333333,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 17:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,548.9666666666667,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 18:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,532.6,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 19:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,525.9333333333333,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 20:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,506.4,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 21:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,489.0,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 22:00
+spp_as_quantities,spp:SPP,quantity_mw_dam_regup,2026-09-01T00:00:00Z,480.6666666666667,"regulation-up cleared, mean of September 2026's days at this Central hour (MW)",2026 23:00

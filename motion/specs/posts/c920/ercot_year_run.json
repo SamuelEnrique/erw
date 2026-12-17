@@ -1,0 +1,122 @@
+{
+ "id": "ercot_year_run",
+ "kind": "run",
+ "title": "The average demand on ERCOT's grid in Texas, each year from 2019 to 2025",
+ "titleLines": 2,
+ "source": "Average demand over the year's hours, as served by the grid; not adjusted for weather. Source: EIA, Form EIA-930 (Hourly Electric Grid Monitor), hourly demand of each balancing authority, 2019 to 2025, via ERW (eia930_demand_growth).",
+ "x": [
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2019"
+  },
+  {
+   "i": 1,
+   "label": "2020"
+  },
+  {
+   "i": 2,
+   "label": "2021"
+  },
+  {
+   "i": 3,
+   "label": "2022"
+  },
+  {
+   "i": 4,
+   "label": "2023"
+  },
+  {
+   "i": 5,
+   "label": "2024"
+  },
+  {
+   "i": 6,
+   "label": "2025"
+  }
+ ],
+ "yMax": 60,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 40,
+   "label": "40"
+  },
+  {
+   "v": 60,
+   "label": "60 GW"
+  }
+ ],
+ "series": [
+  {
+   "name": "ERCOT",
+   "tone": "cardinal",
+   "values": [
+    43.7976,
+    43.3767,
+    44.8082,
+    49.1562,
+    51.0072,
+    52.7798,
+    55.7172
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "GW, ERCOT's average demand,"
+ },
+ "notes": [
+  {
+   "i": 6,
+   "dx": -8,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "55.7 GW in 2025,",
+    "27% more than 2019"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3
+  }
+ },
+ "facts": {
+  "question": "q1155",
+  "ercot_avg_gw": {
+   "2019": 43.797599999999996,
+   "2020": 43.3767,
+   "2021": 44.8082,
+   "2022": 49.1562,
+   "2023": 51.0072,
+   "2024": 52.7798,
+   "2025": 55.7172
+  }
+ },
+ "frames": 300
+}

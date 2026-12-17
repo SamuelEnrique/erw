@@ -1,0 +1,161 @@
+{
+ "id": "eu_us_crude_bars",
+ "kind": "bars",
+ "title": "Share of crude oil imports that came from the United States, January to June 2026, the EU and its eight largest importers",
+ "titleLines": 3,
+ "source": "Crude oil imported from the United States as a share of all crude oil imported, January to June of each year, tonnes; the partner as Eurostat records it; 2026's months are partly provisional. Source: Eurostat, imports of crude oil by partner (nrg_ti_oilm), via ERW (eurostat_crude_imports_monthly). The largest importers by tonnes in 2026; Spain's 2026 months are incomplete and it is left out.",
+ "rows": [
+  {
+   "label": "The EU",
+   "value": 16.95428230610473,
+   "display": "17%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "the EU: 17.0%"
+  },
+  {
+   "label": "France",
+   "value": 27.905438186389098,
+   "display": "28%",
+   "tone": "mark",
+   "tick": true,
+   "name": "France: 27.9% (5.5% in 2019)"
+  },
+  {
+   "label": "The Netherlands",
+   "value": 24.68782007951911,
+   "display": "25%",
+   "tone": "mark",
+   "tick": true,
+   "name": "the Netherlands: 24.7% (0.4% in 2019)"
+  },
+  {
+   "label": "Sweden",
+   "value": 24.04881547620473,
+   "display": "24%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Sweden: 24.0% (1.1% in 2019)"
+  },
+  {
+   "label": "Germany",
+   "value": 20.09088776534518,
+   "display": "20%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Germany: 20.1% (5.8% in 2019)"
+  },
+  {
+   "label": "Belgium",
+   "value": 16.807893620031123,
+   "display": "17%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Belgium: 16.8% (11.0% in 2019)"
+  },
+  {
+   "label": "Italy",
+   "value": 10.38591019228118,
+   "display": "10%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Italy: 10.4% (1.9% in 2019)"
+  },
+  {
+   "label": "Greece",
+   "value": 7.484142836680714,
+   "display": "7%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Greece: 7.5% (0.0% in 2019)"
+  },
+  {
+   "label": "Poland",
+   "value": 3.2667474005213917,
+   "display": "3%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Poland: 3.3% (1.5% in 2019)"
+  }
+ ],
+ "yMax": 40,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 30,
+   "label": "30"
+  },
+  {
+   "v": 40,
+   "label": "40%"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "from the US,"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "3.6% in 2019"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1415",
+  "share_2026": {
+   "The EU": 16.95428230610473,
+   "France": 27.905438186389098,
+   "The Netherlands": 24.68782007951911,
+   "Sweden": 24.04881547620473,
+   "Germany": 20.09088776534518,
+   "Belgium": 16.807893620031123,
+   "Italy": 10.38591019228118,
+   "Greece": 7.484142836680714,
+   "Poland": 3.2667474005213917
+  },
+  "share_2019": {
+   "France": 5.538402161327673,
+   "the Netherlands": 0.4427327046288964,
+   "Sweden": 1.1310870341707346,
+   "Germany": 5.83879289376473,
+   "Belgium": 11.027739881764438,
+   "Italy": 1.891056532287547,
+   "Greece": 0.0,
+   "Poland": 1.4689622492497236
+  },
+  "eu_2019": 3.5642161013521165
+ }
+}

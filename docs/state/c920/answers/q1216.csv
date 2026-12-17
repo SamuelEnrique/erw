@@ -1,0 +1,117 @@
+# Chain 920, q1216: How much of Austria's electricity came from hydropower in 2024, against 1970?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
+# Careful: Statistics Austria's energy balance, sheet Electricity: hydropower's transformation output (public plants and autoproducers, every size) over all electricity made (transformation output), MWh. A dry or wet year moves the share.
+# statat_austria_electricity_annual: Retrieved: 20261025T234002Z (UTC) by warehouse/connectors/statat_energy_balance.py; the file retrieved 2026-10-25T23:33:09Z; last modified 2025-11-07T08:00:30Z
+# statat_austria_electricity_annual: Source: statat:energy_balances_1970_2024 STATISTIK AUSTRIA, Energy balances Austria 1970-2024, sheet Electricity
+# statat_austria_electricity_annual: File holds 6675 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1970-01-01T00:00:00Z,21289700.0,"hydropower's output, public plants and autoproducers (MWh)",1970
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1971-01-01T00:00:00Z,16820100.0,"hydropower's output, public plants and autoproducers (MWh)",1971
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1972-01-01T00:00:00Z,17287600.0,"hydropower's output, public plants and autoproducers (MWh)",1972
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1973-01-01T00:00:00Z,19209200.0,"hydropower's output, public plants and autoproducers (MWh)",1973
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1974-01-01T00:00:00Z,22712200.0,"hydropower's output, public plants and autoproducers (MWh)",1974
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1975-01-01T00:00:00Z,23795200.0,"hydropower's output, public plants and autoproducers (MWh)",1975
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1976-01-01T00:00:00Z,20565600.0,"hydropower's output, public plants and autoproducers (MWh)",1976
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1977-01-01T00:00:00Z,24920800.0,"hydropower's output, public plants and autoproducers (MWh)",1977
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1978-01-01T00:00:00Z,24940800.0,"hydropower's output, public plants and autoproducers (MWh)",1978
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1979-01-01T00:00:00Z,28096800.0,"hydropower's output, public plants and autoproducers (MWh)",1979
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1980-01-01T00:00:00Z,29109900.0,"hydropower's output, public plants and autoproducers (MWh)",1980
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1981-01-01T00:00:00Z,30847300.0,"hydropower's output, public plants and autoproducers (MWh)",1981
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1982-01-01T00:00:00Z,30896300.0,"hydropower's output, public plants and autoproducers (MWh)",1982
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1983-01-01T00:00:00Z,30606300.0,"hydropower's output, public plants and autoproducers (MWh)",1983
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1984-01-01T00:00:00Z,26849564.0,"hydropower's output, public plants and autoproducers (MWh)",1984
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1985-01-01T00:00:00Z,30775146.0,"hydropower's output, public plants and autoproducers (MWh)",1985
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1986-01-01T00:00:00Z,30903927.0,"hydropower's output, public plants and autoproducers (MWh)",1986
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1987-01-01T00:00:00Z,35387991.0,"hydropower's output, public plants and autoproducers (MWh)",1987
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1988-01-01T00:00:00Z,35304088.0,"hydropower's output, public plants and autoproducers (MWh)",1988
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1989-01-01T00:00:00Z,35082430.0,"hydropower's output, public plants and autoproducers (MWh)",1989
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1990-01-01T00:00:00Z,31509000.0,"hydropower's output, public plants and autoproducers (MWh)",1990
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1991-01-01T00:00:00Z,31443400.0,"hydropower's output, public plants and autoproducers (MWh)",1991
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1992-01-01T00:00:00Z,34848400.0,"hydropower's output, public plants and autoproducers (MWh)",1992
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1993-01-01T00:00:00Z,36705556.0,"hydropower's output, public plants and autoproducers (MWh)",1993
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1994-01-01T00:00:00Z,35707500.0,"hydropower's output, public plants and autoproducers (MWh)",1994
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1995-01-01T00:00:00Z,37067222.0,"hydropower's output, public plants and autoproducers (MWh)",1995
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1996-01-01T00:00:00Z,34216111.0,"hydropower's output, public plants and autoproducers (MWh)",1996
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1997-01-01T00:00:00Z,36105278.0,"hydropower's output, public plants and autoproducers (MWh)",1997
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1998-01-01T00:00:00Z,37163333.0,"hydropower's output, public plants and autoproducers (MWh)",1998
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,1999-01-01T00:00:00Z,40699120.8,"hydropower's output, public plants and autoproducers (MWh)",1999
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2000-01-01T00:00:00Z,41835650.55,"hydropower's output, public plants and autoproducers (MWh)",2000
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2001-01-01T00:00:00Z,40455481.65,"hydropower's output, public plants and autoproducers (MWh)",2001
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2002-01-01T00:00:00Z,40227002.809,"hydropower's output, public plants and autoproducers (MWh)",2002
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2003-01-01T00:00:00Z,33214992.04,"hydropower's output, public plants and autoproducers (MWh)",2003
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2004-01-01T00:00:00Z,36762283.0,"hydropower's output, public plants and autoproducers (MWh)",2004
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2005-01-01T00:00:00Z,37095138.337,"hydropower's output, public plants and autoproducers (MWh)",2005
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2006-01-01T00:00:00Z,35656084.77,"hydropower's output, public plants and autoproducers (MWh)",2006
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2007-01-01T00:00:00Z,37054452.864,"hydropower's output, public plants and autoproducers (MWh)",2007
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2008-01-01T00:00:00Z,38329491.042,"hydropower's output, public plants and autoproducers (MWh)",2008
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2009-01-01T00:00:00Z,40896303.365,"hydropower's output, public plants and autoproducers (MWh)",2009
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2010-01-01T00:00:00Z,38363418.293,"hydropower's output, public plants and autoproducers (MWh)",2010
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2011-01-01T00:00:00Z,34237170.48,"hydropower's output, public plants and autoproducers (MWh)",2011
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2012-01-01T00:00:00Z,43847698.028000005,"hydropower's output, public plants and autoproducers (MWh)",2012
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2013-01-01T00:00:00Z,42016720.175,"hydropower's output, public plants and autoproducers (MWh)",2013
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2014-01-01T00:00:00Z,41007238.205,"hydropower's output, public plants and autoproducers (MWh)",2014
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2015-01-01T00:00:00Z,37156865.724,"hydropower's output, public plants and autoproducers (MWh)",2015
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2016-01-01T00:00:00Z,39971336.574,"hydropower's output, public plants and autoproducers (MWh)",2016
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2017-01-01T00:00:00Z,38293750.388,"hydropower's output, public plants and autoproducers (MWh)",2017
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2018-01-01T00:00:00Z,37637910.348000005,"hydropower's output, public plants and autoproducers (MWh)",2018
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2019-01-01T00:00:00Z,40825970.501,"hydropower's output, public plants and autoproducers (MWh)",2019
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2020-01-01T00:00:00Z,41998030.094,"hydropower's output, public plants and autoproducers (MWh)",2020
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2021-01-01T00:00:00Z,38751329.485,"hydropower's output, public plants and autoproducers (MWh)",2021
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2022-01-01T00:00:00Z,34625110.153000005,"hydropower's output, public plants and autoproducers (MWh)",2022
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2023-01-01T00:00:00Z,40672635.01,"hydropower's output, public plants and autoproducers (MWh)",2023
+statat_austria_electricity_annual,statat_ele:hydropower,transformation_output,2024-01-01T00:00:00Z,45707084.309,"hydropower's output, public plants and autoproducers (MWh)",2024
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1970-01-01T00:00:00Z,29453000.0,all electricity made (MWh),1970
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1971-01-01T00:00:00Z,28110000.0,all electricity made (MWh),1971
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1972-01-01T00:00:00Z,28848000.0,all electricity made (MWh),1972
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1973-01-01T00:00:00Z,30848000.0,all electricity made (MWh),1973
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1974-01-01T00:00:00Z,33327000.0,all electricity made (MWh),1974
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1975-01-01T00:00:00Z,34888000.0,all electricity made (MWh),1975
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1976-01-01T00:00:00Z,34753000.0,all electricity made (MWh),1976
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1977-01-01T00:00:00Z,37385000.0,all electricity made (MWh),1977
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1978-01-01T00:00:00Z,37613000.0,all electricity made (MWh),1978
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1979-01-01T00:00:00Z,40123000.0,all electricity made (MWh),1979
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1980-01-01T00:00:00Z,41540000.0,all electricity made (MWh),1980
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1981-01-01T00:00:00Z,42246000.0,all electricity made (MWh),1981
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1982-01-01T00:00:00Z,42235000.0,all electricity made (MWh),1982
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1983-01-01T00:00:00Z,41972000.0,all electricity made (MWh),1983
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1984-01-01T00:00:00Z,41663000.0,all electricity made (MWh),1984
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1985-01-01T00:00:00Z,43742000.0,all electricity made (MWh),1985
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1986-01-01T00:00:00Z,43977000.0,all electricity made (MWh),1986
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1987-01-01T00:00:00Z,49688000.0,all electricity made (MWh),1987
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1988-01-01T00:00:00Z,48149000.0,all electricity made (MWh),1988
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1989-01-01T00:00:00Z,49155000.0,all electricity made (MWh),1989
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1990-01-01T00:00:00Z,49296000.0,all electricity made (MWh),1990
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1991-01-01T00:00:00Z,50182000.0,all electricity made (MWh),1991
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1992-01-01T00:00:00Z,49939199.082,all electricity made (MWh),1992
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1993-01-01T00:00:00Z,51370832.082,all electricity made (MWh),1993
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1994-01-01T00:00:00Z,52110343.588,all electricity made (MWh),1994
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1995-01-01T00:00:00Z,55178611.0,all electricity made (MWh),1995
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1996-01-01T00:00:00Z,53573611.0,all electricity made (MWh),1996
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1997-01-01T00:00:00Z,55684722.0,all electricity made (MWh),1997
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1998-01-01T00:00:00Z,55910000.0,all electricity made (MWh),1998
+statat_austria_electricity_annual,statat_ele:at,transformation_output,1999-01-01T00:00:00Z,59915353.981,all electricity made (MWh),1999
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2000-01-01T00:00:00Z,59855089.122,all electricity made (MWh),2000
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2001-01-01T00:00:00Z,61067220.17,all electricity made (MWh),2001
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2002-01-01T00:00:00Z,60705061.746,all electricity made (MWh),2002
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2003-01-01T00:00:00Z,58096091.997,all electricity made (MWh),2003
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2004-01-01T00:00:00Z,61948122.712,all electricity made (MWh),2004
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2005-01-01T00:00:00Z,64489900.477,all electricity made (MWh),2005
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2006-01-01T00:00:00Z,61975088.048,all electricity made (MWh),2006
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2007-01-01T00:00:00Z,62612127.636,all electricity made (MWh),2007
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2008-01-01T00:00:00Z,64514997.396,all electricity made (MWh),2008
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2009-01-01T00:00:00Z,66314831.705,all electricity made (MWh),2009
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2010-01-01T00:00:00Z,67933030.61,all electricity made (MWh),2010
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2011-01-01T00:00:00Z,62270092.293,all electricity made (MWh),2011
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2012-01-01T00:00:00Z,68709260.284,all electricity made (MWh),2012
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2013-01-01T00:00:00Z,64595104.8,all electricity made (MWh),2013
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2014-01-01T00:00:00Z,61612477.297,all electricity made (MWh),2014
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2015-01-01T00:00:00Z,61864748.363,all electricity made (MWh),2015
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2016-01-01T00:00:00Z,65271033.842,all electricity made (MWh),2016
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2017-01-01T00:00:00Z,67442847.768,all electricity made (MWh),2017
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2018-01-01T00:00:00Z,65036811.595,all electricity made (MWh),2018
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2019-01-01T00:00:00Z,70856252.412,all electricity made (MWh),2019
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2020-01-01T00:00:00Z,69210366.505,all electricity made (MWh),2020
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2021-01-01T00:00:00Z,66963831.827,all electricity made (MWh),2021
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2022-01-01T00:00:00Z,64653437.493,all electricity made (MWh),2022
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2023-01-01T00:00:00Z,71097970.53,all electricity made (MWh),2023
+statat_austria_electricity_annual,statat_ele:at,transformation_output,2024-01-01T00:00:00Z,78753844.014,all electricity made (MWh),2024

@@ -1,0 +1,163 @@
+{
+ "id": "gbstorage_run",
+ "kind": "run",
+ "title": "Electricity given back to Britain's grid by pumped storage hydro and by grid batteries, 2015 to 2025",
+ "titleLines": 3,
+ "source": "Electricity given back to the grid by storage; grid-scale batteries only, batteries behind the meter not counted. Source: DESNZ, Digest of UK Energy Statistics 2026, table 5.16, 1996 to 2025, via ERW (desnz_uk_storage_annual).",
+ "x": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2015"
+  },
+  {
+   "i": 2,
+   "label": "2017"
+  },
+  {
+   "i": 4,
+   "label": "2019"
+  },
+  {
+   "i": 6,
+   "label": "2021"
+  },
+  {
+   "i": 8,
+   "label": "2023"
+  },
+  {
+   "i": 10,
+   "label": "2025"
+  }
+ ],
+ "yMax": 3.5,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 1,
+   "label": "1"
+  },
+  {
+   "v": 2,
+   "label": "2"
+  },
+  {
+   "v": 3,
+   "label": "3 TWh"
+  }
+ ],
+ "series": [
+  {
+   "name": "grid batteries",
+   "tone": "cardinal",
+   "values": [
+    0.0,
+    0.0,
+    0.0005,
+    0.036,
+    0.0819,
+    0.1132,
+    0.0938,
+    0.1945,
+    0.7652,
+    1.4552,
+    2.2737
+   ],
+   "nameI": 8
+  },
+  {
+   "name": "pumped storage",
+   "tone": "mark",
+   "values": [
+    2.7394,
+    2.9592,
+    2.8725,
+    2.4985,
+    1.8383,
+    1.5671,
+    1.8935,
+    1.9909,
+    1.8233,
+    2.0599,
+    1.4374
+   ],
+   "nameI": 2
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "TWh given back by grid batteries,"
+ },
+ "notes": [
+  {
+   "i": 10,
+   "dx": -8,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "2025: batteries 2.27 TWh,",
+    "pumped storage 1.44"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1185",
+  "pumped_twh": {
+   "2015": 2.7394155,
+   "2016": 2.9592153,
+   "2017": 2.8724838,
+   "2018": 2.4984502,
+   "2019": 1.8383368,
+   "2020": 1.5671325,
+   "2021": 1.8934905,
+   "2022": 1.9908831,
+   "2023": 1.8233406,
+   "2024": 2.0598794,
+   "2025": 1.4373548999999999
+  },
+  "batteries_twh": {
+   "2015": 0.0,
+   "2016": 0.0,
+   "2017": 0.0004539,
+   "2018": 0.0359811,
+   "2019": 0.08192569999999999,
+   "2020": 0.1132218,
+   "2021": 0.09383939999999999,
+   "2022": 0.1945031,
+   "2023": 0.7652152,
+   "2024": 1.4551726,
+   "2025": 2.2736552000000003
+  }
+ },
+ "frames": 300
+}

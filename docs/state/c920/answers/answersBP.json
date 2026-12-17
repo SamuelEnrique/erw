@@ -1,0 +1,693 @@
+{
+ "built": "2026-12-17T04:28:53Z",
+ "tables": {
+  "eia_gas_prices_state_monthly": [
+   "# Retrieved: 20261021T201723Z (UTC) by warehouse/connectors/eia_gas_prices_state.py; 0 requests of 30",
+   "# Source: eia:natural-gas/pri/sum U.S. Energy Information Administration, Natural Gas Monthly, prices by state (API v2, route natural-gas/pri/sum), https://www.eia.gov/naturalgas/monthly/",
+   "# File holds 72550 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_retail_sales_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
+   "# Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/",
+   "# File holds 229691 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 229691 rows: 229691 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_retail_electricity_prices": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
+   "# Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/retail-sales Electric Power Monthly: average retail price of electricity (retail-sales), https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+   "# File holds 114946 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 114946 rows: 114946 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia861m_utility_sales_monthly": [
+   "# Retrieved: 20261023T001808Z (UTC) by warehouse/connectors/eia861m_sales.py; files' Last-Modified 2017: Tue, 29 Jan 2019 17:09:19 GMT; 2018: Tue, 29 Oct 2019 13:27:31 GMT; 2019: Thu, 29 Oct 2020 17:20:25 GMT; 2020: Mon, 29 Nov 2021 19:11:20 GMT; 2021: Wed, 23 Nov 2022 16:44:36 GMT; 2022: Wed, 01 Nov 2023 13:37:25 GMT; 2023: Mon, 25 Nov 2024 18:08:15 GMT; 2024: Mon, 27 Oct 2025 14:30:51 GMT; 2025:",
+   "# Source: eia:eia861m U.S. Energy Information Administration, Form EIA-861M, sales to ultimate customers, https://www.eia.gov/electricity/data/eia861m/",
+   "# File holds 1051488 rows, one snapshot; the previous file held 1145088 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_gas_consumption_state_monthly": [
+   "# Retrieved: 20261021T202219Z (UTC) by warehouse/connectors/eia_gas_consumption_state.py; 0 requests of 30",
+   "# Source: eia:natural-gas/cons/sum U.S. Energy Information Administration, Natural Gas Monthly, consumption by state (API v2, route natural-gas/cons/sum), https://www.eia.gov/naturalgas/monthly/",
+   "# File holds 63420 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_climdiv_state_monthly": [
+   "# Retrieved: 20261023T185222Z (UTC) by warehouse/connectors/noaa_climdiv_states.py; the files: climdiv-norm-pcpnst-v1.0.0-20261006, climdiv-norm-tmpcst-v1.0.0-20261006, climdiv-pcpnst-v1.0.0-20261006, climdiv-tmpcst-v1.0.0-20261006",
+   "# Source: noaa:climdiv NOAA National Centers for Environmental Information, nClimDiv (Vose et al. 2014), statewide files, https://www.ncei.noaa.gov/pub/data/cirs/climdiv/",
+   "# File holds 31458 rows, 2000-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 31458 rows: 31458 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "afdc_vehicle_registrations_annual": [
+   "# Retrieved: 20261023T195027Z (UTC) by warehouse/connectors/afdc_registrations.py",
+   "# Source: doe:afdc_vehicle_registrations U.S. Department of Energy, Alternative Fuels Data Center, Vehicle Registration Counts by State, https://afdc.energy.gov/vehicle-registration",
+   "# File holds 6240 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "nyiso_zone_load_hourly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261212T160609Z (UTC) by warehouse/connectors/nyiso_zone_load.py",
+   "# Source: nyiso:palIntegrated New York ISO (NYISO), P-58C, Integrated Real-Time Actual Load (palIntegrated), http://mis.nyiso.com/public/P-58Clist.htm",
+   "# File holds 764236 rows, 2019-01-01T05:00:00Z to 2026-12-12T14:00:00Z. This run wrote 3014 rows: 88 new, 2926 replacing earlier rows with the same (entity, variable, ts_utc); 761222 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ieso_ontario_demand_hourly": [
+   "# Retrieved: 20261023T200639Z (UTC) by warehouse/connectors/ieso_demand.py; the files created PUB_Demand_2025.csv 2026-01-31T12:30:13Z, PUB_Demand_2026.csv 2026-10-23T12:30:09Z",
+   "# Source: ieso:demand Independent Electricity System Operator, Hourly Demand Report, https://reports-public.ieso.ca/public/Demand/",
+   "# File holds 31680 rows, 2025-01-01T05:00:00Z to 2026-10-23T05:00:00Z. This run wrote 31680 rows: 31680 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_state_capacity_annual": [
+   "# Retrieved: 20261021T211401Z (UTC) by warehouse/connectors/eia_state_capacity.py; 0 requests of 20",
+   "# Source: eia:electricity/state-electricity-profiles/capability U.S. Energy Information Administration, State Electricity Profiles, net summer capacity (API v2, route electricity/state-electricity-profiles/capability), https://www.eia.gov/electricity/state/",
+   "# File holds 56719 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "generator_pipeline_by_grid": [
+   "# Retrieved: 20261106T082013Z (UTC), computed from the tables and files held; no request was made.",
+   "# Source: eia:860m U.S. Energy Information Administration, EIA-860M Monthly Update to the Annual Electric Generator Report",
+   "# File holds 5147 rows, one snapshot; the previous file held 5147 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_net_metering_state_annual": [
+   "# Retrieved: 20261021T214823Z (UTC) by warehouse/connectors/eia_net_metering.py; 0 requests of 6",
+   "# Source: eia:electricity/state-electricity-profiles/net-metering U.S. Energy Information Administration, State Electricity Profiles, net metering (API v2, route electricity/state-electricity-profiles/net-metering), https://www.eia.gov/electricity/state/",
+   "# File holds 16226 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_coal_production_annual": [
+   "# Retrieved: 20261022T105147Z (UTC) by warehouse/connectors/eia_coal_production.py; 0 requests of 8",
+   "# Source: eia:coal/aggregate-production U.S. Energy Information Administration, Annual Coal Report, state aggregates (Form EIA-7A and MSHA Form 7000-2; API v2, route coal/aggregate-production), https://www.eia.gov/coal/annual/",
+   "# File holds 22630 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "iso_dam_hub_prices": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py through the session 29 map (warehouse/metadata/table_migrations.csv), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T075141Z (UTC), the newest retrieval of its members (spp_dam_hub_prices); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.",
+   "# Source: caiso:PRC_LMP OASIS Locational Marginal Prices, day-ahead market (DAM), https://oasis.caiso.com/mrioasis/logon.do",
+   "# Source: ERCOT NP4-190-CD DAM Settlement Point Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-190-CD",
+   "# Source: miso:da_expost_lmp Day-Ahead Ex-Post LMP (daily csv), https://www.misoenergy.org/markets-and-operations/real-time--market-data/market-reports/",
+   "# Source: spp:DA-LMP-SL Day-Ahead LMP by Settlement Location, https://portal.spp.org/pages/da-lmp-by-location",
+   "# File holds 37019 rows, the sum of its members' rows. Columns: entity, variable, ts_utc, value, unit, freq, geo, market, node, source, source_url, retrieved_at, vintage. Written by warehouse/consolidate.py build from the members the connectors write."
+  ],
+  "scarcity_hours_by_grid": [
+   "# Retrieved: 20261204T183336Z (UTC) by warehouse/derived/scarcity_hours_by_grid.py",
+   "# Source: erw:scarcity_hours_by_grid ERW derived table, the scarcity signal rule (docs/methods/scarcity_hours_by_grid.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/scarcity_hours_by_grid.md",
+   "# File holds 200385 rows, 2023-12-01T06:00:00Z to 2026-12-01T07:00:00Z. This run wrote 200385 rows: 200385 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "owid_ember_electricity_annual": [
+   "# Retrieved: 20261023T233120Z (UTC) by warehouse/connectors/owid_energy.py; the data retrieved 2026-10-23T23:07:14Z, last modified 2026-09-30T14:42:02Z",
+   "# Source: owid:energy Our World in Data, energy dataset (based on Ember's Yearly Electricity Data and Yearly Electricity Data Europe, 2026), https://ourworldindata.org/energy",
+   "# File holds 12406 rows, 1990-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 12406 rows: 0 new, 12406 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_household_electricity_annual": [
+   "# Retrieved: 20261026T031957Z (UTC) by warehouse/connectors/eurostat_household_electricity.py; the file retrieved 2026-10-26T03:16:41Z",
+   "# Source: eurostat:nrg_d_hhq Eurostat, Disaggregated final energy consumption in households, quantities (nrg_d_hhq), https://ec.europa.eu/eurostat/databrowser/view/nrg_d_hhq/default/table",
+   "# File holds 3150 rows, 2010-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 3150 rows: 3150 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_electricity_monthly": [
+   "# Retrieved: 20261024T021336Z (UTC) by warehouse/connectors/eurostat_electricity_monthly.py; nrg_cb_pem retrieved 2026-10-24T02:05:57Z, nrg_cb_em 2026-10-24T02:05:25Z; Eurostat's last update 23/10/26 23:00:00",
+   "# Source: eurostat:nrg_cb_pem_nrg_cb_em Eurostat, Net electricity generation by type of fuel, monthly data (nrg_cb_pem) and Supply, transformation and consumption of electricity, monthly data (nrg_cb_em), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table",
+   "# File holds 130025 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q1301",
+   "question": "In how many states did homes pay $20 or more for a thousand cubic feet of natural gas from January to July 2026, against the same months of 2019?",
+   "status": "answered",
+   "sentence": "Of the 36 states (DC counted) with every month of 2026 held, homes paid $20 or more for a thousand cubic feet of natural gas from January to July 2026 in 15, against 2 of 51 in the same months of 2019 (Florida and Hawaii). Across the country homes paid $19.05, 57% more than in 2019 ($12.16), dollars as paid.",
+   "figures": {
+    "held_2019": 51,
+    "count_2019": 2,
+    "list_2019": "FL HI",
+    "held_2020": 51,
+    "count_2020": 2,
+    "list_2020": "FL HI",
+    "held_2021": 51,
+    "count_2021": 2,
+    "list_2021": "FL HI",
+    "held_2022": 51,
+    "count_2022": 9,
+    "list_2022": "CT FL GA HI MA ME NC NH SC",
+    "held_2023": 51,
+    "count_2023": 14,
+    "list_2023": "AL AZ CA CT DE FL GA HI MA ME MO NH RI WV",
+    "held_2024": 51,
+    "count_2024": 14,
+    "list_2024": "AL AZ FL GA HI MA ME MO NV OH RI SC TX WV",
+    "held_2025": 48,
+    "count_2025": 12,
+    "list_2025": "AR CA FL GA HI KS KY MA MS OH TX VA",
+    "held_2026": 36,
+    "count_2026": 15,
+    "list_2026": "AL AR AZ DC DE GA KY MA MO MS NY OK TX VA VT",
+    "us_2019": 12.161428571428571,
+    "us_2020": 11.921428571428569,
+    "us_2021": 13.322857142857142,
+    "us_2022": 16.537142857142857,
+    "us_2023": 16.925714285714285,
+    "us_2024": 16.31142857142857,
+    "us_2025": 17.73,
+    "us_2026": 19.054285714285715,
+    "us_change_pct": 56.678021848936936
+   },
+   "spec": [],
+   "tables": [
+    "eia_gas_prices_state_monthly"
+   ],
+   "careful": "EIA's price of natural gas delivered to residential consumers by state, dollars per thousand cubic feet as paid, the plain mean of January to July; only the states with all seven months are counted (36 in 2026, as many states lack a month of 2026 so far). Summer months, when homes burn little, are often the dearest, so the plain mean runs above what homes paid on average.",
+   "note": ""
+  },
+  {
+   "id": "q1302",
+   "question": "In how many of the 48 contiguous states was the average home's electricity bill $150 a month or more from January to September 2026, against the same months of 2019?",
+   "status": "answered",
+   "sentence": "In 29 of the 46 contiguous states with every month held, the average home's electricity bill came to $150 a month or more from January to September 2026, against 2 of 48 in the same months of 2019 (Alabama and Connecticut). Across the country it came to $168 a month, 41% more than in 2019 ($119), dollars as paid; the count was 16 in 2024 and 23 in 2025.",
+   "figures": {
+    "held_2019": 48,
+    "count_2019": 2,
+    "list_2019": "AL CT",
+    "held_2020": 48,
+    "count_2020": 1,
+    "list_2020": "CT",
+    "held_2021": 48,
+    "count_2021": 2,
+    "list_2021": "AL CT",
+    "held_2022": 48,
+    "count_2022": 12,
+    "list_2022": "AL CT FL GA LA MA MS NH OK SC TN TX",
+    "held_2023": 48,
+    "count_2023": 11,
+    "list_2023": "AL AZ CT FL LA MA ME MS NH NV TX",
+    "held_2024": 48,
+    "count_2024": 16,
+    "list_2024": "AL AZ CA CT DE FL GA MA MD MS NV RI SC TX VA WV",
+    "held_2025": 48,
+    "count_2025": 23,
+    "list_2025": "AL AZ CA CT DE FL GA IN LA MA MD MS NH NJ NY OH PA RI SC TN TX VA WV",
+    "held_2026": 46,
+    "count_2026": 29,
+    "list_2026": "AL AR AZ CA CT DE FL GA IN KY LA MA MD ME MO MS NC NH NJ NY OH OK PA RI SC TN TX VA WV",
+    "us_2019": 119.25127348088452,
+    "us_2020": 120.84881748068015,
+    "us_2021": 125.40762387684448,
+    "us_2022": 139.49968621681649,
+    "us_2023": 141.58305774998087,
+    "us_2024": 147.0797088827084,
+    "us_2025": 155.4721861668703,
+    "us_2026": 167.6111850188133,
+    "most_2026": "HI",
+    "most_2026_usd": 237.0302735465279,
+    "least_2026": "UT",
+    "least_2026_usd": 111.37691412879047,
+    "us_change_pct": 40.552951869047064,
+    "us_use_kwh_month_2019": 912.4519274394156,
+    "us_price_cents_2019": 13.06932123158921,
+    "us_use_kwh_month_2025": 907.1427422302365,
+    "us_price_cents_2025": 17.138668362669968,
+    "us_use_kwh_month_2026": 921.6651840081385,
+    "us_price_cents_2026": 18.185691282153634,
+    "count125_2019": 15,
+    "count175_2019": 0,
+    "count125_2020": 13,
+    "count175_2020": 0,
+    "count125_2021": 24,
+    "count175_2021": 0,
+    "count125_2022": 30,
+    "count175_2022": 2,
+    "count125_2023": 31,
+    "count175_2023": 4,
+    "count125_2024": 33,
+    "count175_2024": 2,
+    "count125_2025": 35,
+    "count175_2025": 6,
+    "count125_2026": 42,
+    "count175_2026": 16
+   },
+   "spec": [],
+   "tables": [
+    "eia_retail_sales_monthly",
+    "eia_retail_electricity_prices"
+   ],
+   "careful": "EIA's residential price (revenue over sales) times residential sales, January to September, over the mean of the nine months' residential customers, over nine: dollars a month as paid, every charge on the bill. The 48 contiguous states with every month of the three series (Colorado and New Mexico lack a month of 2026). Use per home moves with the weather and the price with the rates.",
+   "note": ""
+  },
+  {
+   "id": "q1303",
+   "question": "How many of America's utilities serving 100,000 homes or more charged homes 25 cents or more for a kilowatt-hour from January to July 2026, against the same months of 2019?",
+   "status": "answered",
+   "sentence": "19 of the 137 American utilities serving 100,000 homes or more charged homes 25 cents or more for a kilowatt-hour from January to July 2026, against 3 of 134 in the same months of 2019 (Hawaiian Electric, United Illuminating and Con Edison). Hawaiian Electric charged the most both times: 47.5 cents, against 32.2; dollars as paid.",
+   "figures": {
+    "utilities_2019": 134,
+    "count_2019": 3,
+    "list_2019": "Hawaiian Electric Co Inc (19547); United Illuminating Co (19497); Consolidated Edison Co-NY Inc (4226)",
+    "dearest_2019": "Hawaiian Electric Co Inc",
+    "dearest_2019_c": 32.17119477192445,
+    "utilities_2026": 137,
+    "count_2026": 19,
+    "list_2026": "Hawaiian Electric Co Inc (19547); San Diego Gas & Electric Co (16609); Consolidated Edison Co-NY Inc (4226); Pacific Gas & Electric Co. (14328); Versant Power (1179); Massachusetts Electric Co (11804); United Illuminating Co (19497); Central Hudson Gas & Elec Corp (3249); Central Maine Power Co (3266); The Narragansett Electric Co (13214); Long Island Power Authority (11171); Atlantic City Electric Co (963); Orange & Rockland Utils Inc (14154); Connecticut Light & Power Co (4176); Los Angeles Department of Water & Power (11208); Public Service Elec & Gas Co (15477); New York State Elec & Gas Corp (13511); Public Service Co of NH (15472); Duquesne Light Co (5487)",
+    "dearest_2026": "Hawaiian Electric Co Inc",
+    "dearest_2026_c": 47.50276095099534
+   },
+   "spec": [],
+   "tables": [
+    "eia861m_utility_sales_monthly"
+   ],
+   "careful": "Form EIA-861M, each utility's residential revenue over its residential sales, January to July, summed over its states (every charge on the bill, dollars as paid; 2026 preliminary); utilities with all seven months and 100,000 residential customers or more on average; behind-the-meter rows left out.",
+   "note": ""
+  },
+  {
+   "id": "q1304",
+   "question": "In how many states did businesses pay 15 cents or more for a kilowatt-hour in September 2026, against September 2019?",
+   "status": "answered",
+   "sentence": "Businesses paid 15 cents or more for a kilowatt-hour in 13 states and DC in September 2026, against 9 states in September 2019; the count rose by one a year from 2021. Across the country they paid 14.27 cents, against 10.96.",
+   "figures": {
+    "held_2019": 51,
+    "count_2019": 9,
+    "list_2019": "AK CA CT HI MA NH NY RI VT",
+    "held_2020": 51,
+    "count_2020": 9,
+    "list_2020": "AK CA CT HI MA NH NY RI VT",
+    "held_2021": 51,
+    "count_2021": 9,
+    "list_2021": "AK CA CT HI MA NH NY RI VT",
+    "held_2022": 51,
+    "count_2022": 10,
+    "list_2022": "AK CA CT DC HI MA NH NY RI VT",
+    "held_2023": 51,
+    "count_2023": 11,
+    "list_2023": "AK CA CT DC HI MA ME NH NY RI VT",
+    "held_2024": 51,
+    "count_2024": 12,
+    "list_2024": "AK CA CT DC HI MA ME NH NJ NY RI VT",
+    "held_2025": 51,
+    "count_2025": 13,
+    "list_2025": "AK CA CT DC HI MA MD ME NH NJ NY RI VT",
+    "held_2026": 51,
+    "count_2026": 14,
+    "list_2026": "AK CA CT DC HI MA MD ME MI NH NJ NY RI VT",
+    "us_2019": 10.959999999999999,
+    "us_2020": 11.02,
+    "us_2021": 11.65,
+    "us_2022": 13.280000000000001,
+    "us_2023": 13.069999999999999,
+    "us_2024": 13.23,
+    "us_2025": 13.919999999999998,
+    "us_2026": 14.27
+   },
+   "spec": [],
+   "tables": [
+    "eia_retail_electricity_prices"
+   ],
+   "careful": "EIA's average retail price of electricity to the commercial sector by state (revenue over sales: shops, offices, schools and the like, data centres among them), cents a kWh as paid, September of each year; September 2026 preliminary. DC counted as a state.",
+   "note": ""
+  },
+  {
+   "id": "q1305",
+   "question": "In how many states did homes burn more natural gas from January to July 2026 than in the same months of 2019?",
+   "status": "answered",
+   "sentence": "Homes burned more natural gas from January to July 2026 than in the same months of 2019 in 11 of the 41 states with every month held; across the country they burned 11% less. Alaska's homes burned 31% more, Arizona's 29% less.",
+   "figures": {
+    "states": 41,
+    "count_more": 11,
+    "list_more": "AK CT DE GA HI MD ND NJ RI SC WV",
+    "most_rise": "AK",
+    "most_rise_pct": 31.05766499384528,
+    "most_fall": "AZ",
+    "most_fall_pct": -28.51641739728382,
+    "us_change_pct": -10.715624420115045,
+    "count_more_than_2025": 10
+   },
+   "spec": [],
+   "tables": [
+    "eia_gas_consumption_state_monthly"
+   ],
+   "careful": "EIA's natural gas delivered to residential consumers by state, million cubic feet, January to July; the states (DC counted) with all fourteen months. Winter weather moves it more than anything else; 2026's months are preliminary.",
+   "note": ""
+  },
+  {
+   "id": "q1306",
+   "question": "In how many of the 48 contiguous states were January to September 2026 warmer than NOAA's 20th-century average for those months, and by how much across the lower 48?",
+   "status": "answered",
+   "sentence": "January to September 2026 were warmer than NOAA's 20th-century average for those months in all 48 contiguous states: across the lower 48 by 4.2 degrees F (59.2 against 55.1), and by 2 degrees or more in 43 states. Utah was furthest above, 6.0 degrees; New York the least, 1.6.",
+   "figures": {
+    "states": 48,
+    "count_warmer": 48,
+    "cooler": "",
+    "most": "Utah",
+    "most_f": 6.022222222222215,
+    "least": "New York",
+    "least_f": 1.6222222222222247,
+    "us_f": 59.24555555555556,
+    "us_normal_f": 55.07222222222222,
+    "us_above_f": 4.17333333333334,
+    "count_1f_or_more": 48,
+    "count_2f_or_more": 43
+   },
+   "spec": [],
+   "tables": [
+    "noaa_climdiv_state_monthly"
+   ],
+   "careful": "NOAA's statewide average temperatures (climate divisional data), January to September 2026, each month against NOAA's 1901 to 2000 mean for that month and state, the plain mean of the nine differences; degrees Fahrenheit. The 48 contiguous states and the contiguous US.",
+   "note": ""
+  },
+  {
+   "id": "q1307",
+   "question": "In how many of the 48 contiguous states were January to September 2026 drier than NOAA's 20th-century average for those months?",
+   "status": "answered",
+   "sentence": "January to September 2026 were drier than NOAA's 20th-century average for those months in 32 of the 48 contiguous states, and 20% drier or more in 7. The lower 48 had 21.3 inches against 23.2 (-8%). Nevada was the driest against its average (-32%), Iowa the wettest (+25%).",
+   "figures": {
+    "states": 48,
+    "count_drier": 32,
+    "list_drier": "Alabama; Arizona; Arkansas; California; Colorado; Delaware; Florida; Georgia; Idaho; Kentucky; Louisiana; Maine; Maryland; Massachusetts; Minnesota; Mississippi; Montana; Nebraska; Nevada; New Hampshire; North Carolina; North Dakota; Oklahoma; Oregon; South Carolina; South Dakota; Tennessee; Texas; Utah; Virginia; Washington; Wyoming",
+    "driest": "Nevada",
+    "driest_pct": -32.19895287958116,
+    "wettest": "Iowa",
+    "wettest_pct": 25.306122448979586,
+    "us_in": 21.29,
+    "us_normal_in": 23.19,
+    "us_pct": -8.193186718413115,
+    "count_drier_20pct": 7
+   },
+   "spec": [],
+   "tables": [
+    "noaa_climdiv_state_monthly"
+   ],
+   "careful": "NOAA's statewide precipitation (climate divisional data), the sum of January to September 2026 against the sum of NOAA's 1901 to 2000 means for those months; rain and melted snow, inches. The 48 contiguous states and the contiguous US.",
+   "note": ""
+  },
+  {
+   "id": "q1308",
+   "question": "In how many states was at least one registered vehicle in fifty battery-electric in 2025, against 2020?",
+   "status": "answered",
+   "sentence": "At least one registered vehicle in fifty was battery-electric in 13 states and DC in 2025, against none in 2020; across the country 1.9% were, against 0.37%. California had the most, 4.8%; North Dakota the least, 0.23%.",
+   "figures": {
+    "held_2016": 51,
+    "count_2016": 0,
+    "list_2016": "",
+    "held_2017": 51,
+    "count_2017": 0,
+    "list_2017": "",
+    "held_2018": 51,
+    "count_2018": 0,
+    "list_2018": "",
+    "held_2019": 51,
+    "count_2019": 0,
+    "list_2019": "",
+    "held_2020": 51,
+    "count_2020": 0,
+    "list_2020": "",
+    "held_2021": 51,
+    "count_2021": 0,
+    "list_2021": "",
+    "held_2022": 51,
+    "count_2022": 1,
+    "list_2022": "CA",
+    "held_2023": 51,
+    "count_2023": 4,
+    "list_2023": "CA DC HI WA",
+    "held_2024": 51,
+    "count_2024": 8,
+    "list_2024": "CA CO DC HI NJ NV OR WA",
+    "held_2025": 51,
+    "count_2025": 14,
+    "list_2025": "AZ CA CO DC FL HI MA MD NJ NV OR UT VT WA",
+    "us_share_2016": 0.1066885702399408,
+    "us_share_2017": 0.14052360040021836,
+    "us_share_2018": 0.21035531532908336,
+    "us_share_2019": 0.2834417701871779,
+    "us_share_2020": 0.3661167549170102,
+    "us_share_2021": 0.517797140580642,
+    "us_share_2022": 0.8614541337312043,
+    "us_share_2023": 1.2385730930192462,
+    "us_share_2024": 1.5547359430978451,
+    "us_share_2025": 1.936113133177671,
+    "most_2025": "CA",
+    "most_2025_pct": 4.817932296431839,
+    "least_2025": "ND",
+    "least_2025_pct": 0.23267205486162135
+   },
+   "spec": [],
+   "tables": [
+    "afdc_vehicle_registrations_annual"
+   ],
+   "careful": "The Alternative Fuels Data Center's light-duty vehicle registrations by state (Experian's counts, rounded to the hundred): battery-electric over the sum of the twelve fuel columns; vehicles in operation, not sales. DC counted as a state.",
+   "note": ""
+  },
+  {
+   "id": "q1309",
+   "question": "At how many of New York City's busiest hours from 1 to 11 December of each year from 2019 did the city use more electricity than at its busiest hour of 1 to 11 December 2026?",
+   "status": "refused",
+   "sentence": "Refused: New York City's hourly load is held only in nyiso_zone_load_hourly, whose verdict in docs/licenses.md is unsettled, not public (NYISO's terms need written permission); the public tables of the warehouse hold New York's grid as a whole, not the city's zone.",
+   "figures": {},
+   "spec": [],
+   "tables": [
+    "nyiso_zone_load_hourly"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q1310",
+   "question": "For how many hours from 1 January to 22 October 2026 did Ontario use more than 20,000 MW, against the same days of 2025?",
+   "status": "answered",
+   "sentence": "Ontario used more than 20,000 MW for 797 hours from 1 January to 22 October 2026, against 708 in the same days of 2025; its busiest hour drew 25,646 MW, against 24,862.",
+   "figures": {
+    "hours_2025": 7078,
+    "hours_over_20000_2025": 708,
+    "max_2025": 24862.0,
+    "hours_2026": 7079,
+    "hours_over_20000_2026": 797,
+    "max_2026": 25646.0
+   },
+   "spec": [],
+   "tables": [
+    "ieso_ontario_demand_hourly"
+   ],
+   "careful": "IESO's hourly Ontario demand (what Ontario itself used, not the market demand that counts exports), 1 January to 22 October in Ontario's own time; the table holds 2025 and 2026 only.",
+   "note": ""
+  },
+  {
+   "id": "q1311",
+   "question": "In how many states was wind or solar the largest kind of generating capacity in 2024, against 2014?",
+   "status": "answered",
+   "sentence": "Wind was the largest kind of generating capacity in five states in 2024 (Iowa, Kansas, New Mexico, North Dakota and South Dakota) and solar in DC, against none in 2014. Gas was the largest in 31 states, against 23; coal in 7, against 19.",
+   "figures": {
+    "states_2014": 51,
+    "count_2014": 0,
+    "list_2014": "",
+    "gas_largest_2014": 23,
+    "coal_largest_2014": 19,
+    "states_2024": 51,
+    "count_2024": 6,
+    "list_2024": "DC:SOL IA:WND KS:WND ND:WND NM:WND SD:WND",
+    "gas_largest_2024": 31,
+    "coal_largest_2024": 7
+   },
+   "spec": [],
+   "tables": [
+    "eia_state_capacity_annual"
+   ],
+   "careful": "EIA's state electricity profiles, net summer capacity, all sectors, by energy source (the top-level sources: coal, gas, oil, nuclear, hydro, wind, solar, wood, batteries and the rest), 2014 and 2024; capacity is what plants can produce, not what they made.",
+   "note": ""
+  },
+  {
+   "id": "q1312",
+   "question": "In how many states are batteries the largest kind of capacity planned to start running in 2027, in EIA's list of September 2026?",
+   "status": "answered",
+   "sentence": "Batteries are the largest kind of capacity planned to start running in 2027 in 8 of the 48 states with any and Puerto Rico (none in Puerto Rico), in EIA's list of September 2026: Arizona, California, Connecticut, Massachusetts, Minnesota, Montana, New Jersey and West Virginia. Solar leads in 29 states and Puerto Rico, wind in 5, gas in 4, hydro in Alaska and other solid biomass in Hawaii. Batteries are 26.8 GW of the 92.5 GW planned; 11.4 GW of them were under construction.",
+   "figures": {
+    "states": 49,
+    "count_batteries": 8,
+    "list_batteries": "AZ CA CT MA MN MT NJ WV",
+    "count_solar": 30,
+    "count_gas": 4,
+    "count_wind": 5,
+    "batteries_mw": 26847.5,
+    "all_mw": 92519.2,
+    "count_solar_states": 29,
+    "pr_largest": "SUN",
+    "other_largest": "AK:WAT HI:OBS",
+    "batteries_mw_status_L": 6883.7,
+    "all_mw_status_L": 18785.3,
+    "batteries_mw_status_P": 6336.2,
+    "all_mw_status_P": 22058.5,
+    "batteries_mw_status_T": 1395.0,
+    "all_mw_status_T": 9230.8,
+    "batteries_mw_status_TS": 810.0,
+    "all_mw_status_TS": 1407.7,
+    "batteries_mw_status_U": 8066.2,
+    "all_mw_status_U": 29299.2,
+    "batteries_mw_status_V": 3356.4,
+    "all_mw_status_V": 11737.7
+   },
+   "spec": [],
+   "tables": [
+    "generator_pipeline_by_grid"
+   ],
+   "careful": "EIA-860M's planned generators (the September 2026 file), MW planned to start in 2027, by state and energy source, every status from planned to under construction; a plan, not a promise. MWH is battery storage, SUN solar, NG natural gas, WND wind.",
+   "note": ""
+  },
+  {
+   "id": "q1313",
+   "question": "In how many states did homes have more than 1 GW of net-metered solar in 2024, against 2019?",
+   "status": "answered",
+   "sentence": "Homes had more than 1 GW of net-metered capacity, nearly all of it solar, in 8 states in 2024 (Arizona, California, Florida, Massachusetts, New Jersey, Nevada, New York and Texas), against 2 in 2019 (Arizona and California). The country's homes had 34.6 GW, against 14.0; California 12.8 GW.",
+   "figures": {
+    "held_2019": 51,
+    "count_2019": 2,
+    "list_2019": "AZ CA",
+    "held_2020": 51,
+    "count_2020": 2,
+    "list_2020": "AZ CA",
+    "held_2021": 51,
+    "count_2021": 5,
+    "list_2021": "AZ CA FL NJ NY",
+    "held_2022": 51,
+    "count_2022": 6,
+    "list_2022": "AZ CA FL MA NJ NY",
+    "held_2023": 51,
+    "count_2023": 6,
+    "list_2023": "AZ CA FL MA NJ NY",
+    "held_2024": 51,
+    "count_2024": 8,
+    "list_2024": "AZ CA FL MA NJ NV NY TX",
+    "us_2019_mw": 13997.811,
+    "us_2020_mw": 16583.921,
+    "us_2021_mw": 20123.453,
+    "us_2022_mw": 24868.296,
+    "us_2023_mw": 30826.677,
+    "us_2024_mw": 34602.819,
+    "us_pv_share_2019": 99.03897116484856,
+    "pv_last_year": "2019",
+    "most_2024": "CA",
+    "most_2024_mw": 12772.375
+   },
+   "spec": [],
+   "tables": [
+    "eia_net_metering_state_annual"
+   ],
+   "careful": "EIA's state electricity profiles, net metering, residential capacity (MW), all technologies: the table splits technologies only to 2019, when photovoltaic was 99.0% of homes' net-metered capacity nationally, so the count is of all technologies, nearly all solar. Homes whose panels never send power back are not in it.",
+   "note": ""
+  },
+  {
+   "id": "q1314",
+   "question": "In how many states was coal mined in 2024, against 2001, and which states stopped?",
+   "status": "answered",
+   "sentence": "Coal was mined in 21 states in 2024, against 26 in 2001: Arkansas, Arizona, Kansas, Tennessee and Washington stopped. America mined 513 million short tons, 55% less than in 2001 (1,128 million).",
+   "figures": {
+    "count_2001": 26,
+    "list_2001": "AK AL AR AZ CO IL IN KS KY LA MD MO MS MT ND NM OH OK PA TN TX UT VA WA WV WY",
+    "count_2024": 21,
+    "list_2024": "AK AL CO IL IN KY LA MD MO MS MT ND NM OH OK PA TX UT VA WV WY",
+    "stopped": "AR AZ KS TN WA",
+    "us_2001": 1127688806.0,
+    "us_2024": 512540324.0,
+    "us_change_pct": -54.549489072431214
+   },
+   "spec": [],
+   "tables": [
+    "eia_coal_production_annual"
+   ],
+   "careful": "EIA's coal production by state, all coal and all mining (surface and underground), short tons, 2001 and 2024.",
+   "note": ""
+  },
+  {
+   "id": "q1315",
+   "question": "At how many of the grid hubs held did day-ahead power average more than $50 a MWh from 1 to 14 December 2026, against 1 to 14 November 2026?",
+   "status": "refused",
+   "sentence": "Refused: the day-ahead hub prices of December 2026 for California, Texas and the Southwest Power Pool are held together in iso_dam_hub_prices, whose verdict in docs/licenses.md is unsettled, not public.",
+   "figures": {},
+   "spec": [],
+   "tables": [
+    "iso_dam_hub_prices"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q1316",
+   "question": "Which grid's prices spent the most hours in scarcity from January to November 2026, against the same months of 2024 and 2025?",
+   "status": "refused",
+   "sentence": "Refused: the ERW's count of scarcity hours, scarcity_hours_by_grid, has the verdict unsettled in docs/licenses.md, not public, as it is built from hub prices that need written permission to publish.",
+   "figures": {},
+   "spec": [],
+   "tables": [
+    "scarcity_hours_by_grid"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q1317",
+   "question": "In how many countries did the sun make more electricity than coal in 2025, against 2019?",
+   "status": "refused",
+   "sentence": "Refused: Ember's electricity data as the ERW holds it (from Our World in Data) carries each country's demand and the emissions of its power only; electricity by source, the sun's and coal's, is not in it, so the count cannot be made from it.",
+   "figures": {
+    "variables": "electricity_demand electricity_emissions"
+   },
+   "spec": [],
+   "tables": [
+    "owid_ember_electricity_annual"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q1318",
+   "question": "In how many European Union countries did homes pay 30 euro cents or more for a kilowatt-hour in 2024, against 2019?",
+   "status": "refused",
+   "sentence": "Refused: Eurostat's households' electricity as the ERW holds it (nrg_d_hhq) is what homes used, by purpose (heating, cooling, water, cooking, lighting and appliances), not what they paid; no price is in it.",
+   "figures": {
+    "variables": "cooking lighting_appliances other_end_use space_cooling space_heating total water_heating"
+   },
+   "spec": [],
+   "tables": [
+    "eurostat_household_electricity_annual"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q1319",
+   "question": "In how many European Union countries did the sun make more electricity than the wind from January to August 2026, against the same months of 2019?",
+   "status": "answered",
+   "sentence": "The sun made more electricity than the wind from January to August 2026 in 9 of the 18 EU countries with every month held (Austria, Bulgaria, Estonia, Spain, Hungary, Italy, Latvia, Malta and Slovakia), against 6 of 26 in the same months of 2019. In those 18 the sun made 168 TWh and the wind 177.",
+   "figures": {
+    "held_2019": 26,
+    "count_2019": 6,
+    "list_2019": "BG CZ HU IT SI SK",
+    "eu_solar_twh_2019": 91.936217,
+    "eu_wind_twh_2019": 227.204008,
+    "held_2026": 18,
+    "count_2026": 9,
+    "list_2026": "AT BG EE ES HU IT LV MT SK",
+    "eu_solar_twh_2026": 167.639592,
+    "eu_wind_twh_2026": 177.089359
+   },
+   "spec": [],
+   "tables": [
+    "eurostat_electricity_monthly"
+   ],
+   "careful": "Eurostat's monthly electricity statistics (nrg_cb_pem), net production from the sun (RA400) and from the wind (RA300), January to August; the EU countries with all sixteen months of both. Nine countries lack a month of 2026 in Eurostat's file so far and are left out of 2026's count.",
+   "note": ""
+  },
+  {
+   "id": "q1320",
+   "question": "In how many European Union countries were electricity imports larger than exports from January to August 2026, against the same months of 2019?",
+   "status": "answered",
+   "sentence": "Electricity imports were larger than exports from January to August 2026 in 12 of the 18 EU countries with every month held, against 20 of 27 in 2019. Italy brought in the most net (34.5 TWh) and France sent out the most (67.3 TWh), both times.",
+   "figures": {
+    "held_2019": 27,
+    "count_2019": 20,
+    "list_2019": "AT BE DK EE EL ES FI HR HU IE IT LT LU LV MT NL PL PT RO SK",
+    "most_net_importer_2019": "IT",
+    "most_net_importer_2019_twh": 25.166,
+    "most_net_exporter_2019": "FR",
+    "most_net_exporter_2019_twh": -43.905362,
+    "held_2026": 18,
+    "count_2026": 12,
+    "list_2026": "AT DK EE FI HR HU IE IT LT LV MT PT",
+    "most_net_importer_2026": "IT",
+    "most_net_importer_2026_twh": 34.549,
+    "most_net_exporter_2026": "FR",
+    "most_net_exporter_2026_twh": -67.25927
+   },
+   "spec": [],
+   "tables": [
+    "eurostat_electricity_monthly"
+   ],
+   "careful": "Eurostat's monthly electricity statistics, imports and exports (trade with every neighbour, EU or not), January to August; the EU countries with all sixteen months of both. Nine countries lack a month of 2026 in Eurostat's file so far and are left out of 2026's count.",
+   "note": ""
+  }
+ ]
+}

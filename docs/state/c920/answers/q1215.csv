@@ -1,0 +1,25 @@
+# Chain 920, q1215: How much electricity did the federal dams of the West (the Western Area Power Administration) sell in the newest fiscal year held, against the first?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
+# Careful: WAPA's Rates and Sales Data: energy sold by all its projects, MWh, federal fiscal years (October to September), FY 2008 to FY 2025. WAPA markets the power of federal dams; the table gives no reason for a year's rise or fall.
+# wapa_energy_sales_annual: Retrieved: 20261025T220440Z (UTC) by warehouse/connectors/wapa_rates_sales.py; the workbook retrieved 2026-10-25T21:59:36Z; last modified 2026-03-20T21:16:04Z
+# wapa_energy_sales_annual: Source: wapa:rates_and_sales_data Western Area Power Administration, Rates and Sales Data FY 2008-2025 (workbook, March 2026)
+# wapa_energy_sales_annual: File holds 307 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2007-10-01T00:00:00Z,36446147.0,"WAPA's energy sold, all projects (MWh)",FY 2008
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2008-10-01T00:00:00Z,36619928.0,"WAPA's energy sold, all projects (MWh)",FY 2009
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2009-10-01T00:00:00Z,37350122.0,"WAPA's energy sold, all projects (MWh)",FY 2010
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2010-10-01T00:00:00Z,42428128.0,"WAPA's energy sold, all projects (MWh)",FY 2011
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2011-10-01T00:00:00Z,40857445.0,"WAPA's energy sold, all projects (MWh)",FY 2012
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2012-10-01T00:00:00Z,35248804.0,"WAPA's energy sold, all projects (MWh)",FY 2013
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2013-10-01T00:00:00Z,34075636.0,"WAPA's energy sold, all projects (MWh)",FY 2014
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2014-10-01T00:00:00Z,31883272.0,"WAPA's energy sold, all projects (MWh)",FY 2015
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2015-10-01T00:00:00Z,30770428.0,"WAPA's energy sold, all projects (MWh)",FY 2016
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2016-10-01T00:00:00Z,34501066.224,"WAPA's energy sold, all projects (MWh)",FY 2017
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2017-10-01T00:00:00Z,35080473.0,"WAPA's energy sold, all projects (MWh)",FY 2018
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2018-10-01T00:00:00Z,36889164.0,"WAPA's energy sold, all projects (MWh)",FY 2019
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2019-10-01T00:00:00Z,33017478.0,"WAPA's energy sold, all projects (MWh)",FY 2020
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2020-10-01T00:00:00Z,28988260.0,"WAPA's energy sold, all projects (MWh)",FY 2021
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2021-10-01T00:00:00Z,26368291.0,"WAPA's energy sold, all projects (MWh)",FY 2022
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2022-10-01T00:00:00Z,27829460.0,"WAPA's energy sold, all projects (MWh)",FY 2023
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2023-10-01T00:00:00Z,28743532.0,"WAPA's energy sold, all projects (MWh)",FY 2024
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2024-10-01T00:00:00Z,27821288.0,"WAPA's energy sold, all projects (MWh)",FY 2025

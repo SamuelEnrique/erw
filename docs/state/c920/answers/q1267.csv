@@ -1,0 +1,17 @@
+# Chain 920, q1267: Which state added the most fast-charging ports for electric cars in 2025, against 2024?
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:40:12Z
+# Careful: The Alternative Fuels Data Center's count of public charging ports by state, DC fast ports, near the end of each December. A port is one car charging at once.
+# afdc_ev_charging_state_annual: Retrieved: 20261024T000246Z (UTC) by warehouse/connectors/afdc_ev_charging.py; the workbook retrieved 2026-10-24T00:01:46Z
+# afdc_ev_charging_state_annual: Source: afdc:historical_station_counts U.S. Department of Energy, Alternative Fuels Data Center, Historical Alternative Fueling Station Counts, https://afdc.energy.gov/stations/states
+# afdc_ev_charging_state_annual: File holds 3060 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+afdc_ev_charging_state_annual,afdc_ev:ca,ev_dcfast_ports,2024-01-01T00:00:00Z,13668.0,"ca: public DC fast charging ports, the year's end",ca 2024
+afdc_ev_charging_state_annual,afdc_ev:ca,ev_dcfast_ports,2025-01-01T00:00:00Z,17344.0,"ca: public DC fast charging ports, the year's end",ca 2025
+afdc_ev_charging_state_annual,afdc_ev:tx,ev_dcfast_ports,2024-01-01T00:00:00Z,3287.0,"tx: public DC fast charging ports, the year's end",tx 2024
+afdc_ev_charging_state_annual,afdc_ev:tx,ev_dcfast_ports,2025-01-01T00:00:00Z,4653.0,"tx: public DC fast charging ports, the year's end",tx 2025
+afdc_ev_charging_state_annual,afdc_ev:fl,ev_dcfast_ports,2024-01-01T00:00:00Z,3032.0,"fl: public DC fast charging ports, the year's end",fl 2024
+afdc_ev_charging_state_annual,afdc_ev:fl,ev_dcfast_ports,2025-01-01T00:00:00Z,4329.0,"fl: public DC fast charging ports, the year's end",fl 2025
+afdc_ev_charging_state_annual,afdc_ev:ny,ev_dcfast_ports,2024-01-01T00:00:00Z,2059.0,"ny: public DC fast charging ports, the year's end",ny 2024
+afdc_ev_charging_state_annual,afdc_ev:ny,ev_dcfast_ports,2025-01-01T00:00:00Z,2962.0,"ny: public DC fast charging ports, the year's end",ny 2025
+afdc_ev_charging_state_annual,afdc_ev:il,ev_dcfast_ports,2024-01-01T00:00:00Z,1337.0,"il: public DC fast charging ports, the year's end",il 2024
+afdc_ev_charging_state_annual,afdc_ev:il,ev_dcfast_ports,2025-01-01T00:00:00Z,2202.0,"il: public DC fast charging ports, the year's end",il 2025

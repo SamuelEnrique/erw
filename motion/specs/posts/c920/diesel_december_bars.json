@@ -1,0 +1,147 @@
+{
+ "id": "diesel_december_bars",
+ "kind": "bars",
+ "title": "A gallon of diesel at the pump in mid-December, each year from 2019 to 2026",
+ "titleLines": 2,
+ "source": "Average price of a gallon of No. 2 heating oil delivered to homes (the states EIA surveys in the heating season) and of on-highway diesel at the pump, the US, the Monday of the week of 14 December 2026 and of the same week of each year; dollars as paid, taxes included. The heating oil table's newest week is 19 October 2026. Source: U.S. Energy Information Administration, Heating Oil and Propane Update and Gasoline and Diesel Fuel Update, via ERW (eia_heating_fuel_prices_weekly, eia_retail_fuel_prices).",
+ "rows": [
+  {
+   "label": "2019",
+   "value": 3.046,
+   "display": "$3.05",
+   "tone": "mark",
+   "tick": true,
+   "name": "2019: diesel $3.05 a gallon in the week of 2019-12-16"
+  },
+  {
+   "label": "2020",
+   "value": 2.559,
+   "display": "$2.56",
+   "tone": "mark",
+   "tick": true,
+   "name": "2020: diesel $2.56 a gallon in the week of 2020-12-14"
+  },
+  {
+   "label": "2021",
+   "value": 3.626,
+   "display": "$3.63",
+   "tone": "mark",
+   "tick": true,
+   "name": "2021: diesel $3.63 a gallon in the week of 2021-12-20"
+  },
+  {
+   "label": "2022",
+   "value": 4.596,
+   "display": "$4.60",
+   "tone": "mark",
+   "tick": true,
+   "name": "2022: diesel $4.60 a gallon in the week of 2022-12-19"
+  },
+  {
+   "label": "2023",
+   "value": 3.894,
+   "display": "$3.89",
+   "tone": "mark",
+   "tick": true,
+   "name": "2023: diesel $3.89 a gallon in the week of 2023-12-18"
+  },
+  {
+   "label": "2024",
+   "value": 3.494,
+   "display": "$3.49",
+   "tone": "mark",
+   "tick": true,
+   "name": "2024: diesel $3.49 a gallon in the week of 2024-12-16"
+  },
+  {
+   "label": "2025",
+   "value": 3.607,
+   "display": "$3.61",
+   "tone": "mark",
+   "tick": true,
+   "name": "2025: diesel $3.61 a gallon in the week of 2025-12-15"
+  },
+  {
+   "label": "2026",
+   "value": 5.015,
+   "display": "$5.01",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026: diesel $5.01 a gallon in the week of 2026-12-14"
+  }
+ ],
+ "yMax": 6,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "$0"
+  },
+  {
+   "v": 2,
+   "label": "$2"
+  },
+  {
+   "v": 4,
+   "label": "$4"
+  },
+  {
+   "v": 6,
+   "label": "$6 a gallon"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a gallon of diesel,"
+ },
+ "notes": [
+  {
+   "i": 7,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "$5.02"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1283",
+  "diesel_mid_december": {
+   "2019": 3.046,
+   "2020": 2.559,
+   "2021": 3.626,
+   "2022": 4.596,
+   "2023": 3.894,
+   "2024": 3.494,
+   "2025": 3.607,
+   "2026": 5.015
+  },
+  "dates": {
+   "2019": "2019-12-16",
+   "2020": "2020-12-14",
+   "2021": "2021-12-20",
+   "2022": "2022-12-19",
+   "2023": "2023-12-18",
+   "2024": "2024-12-16",
+   "2025": "2025-12-15",
+   "2026": "2026-12-14"
+  }
+ }
+}

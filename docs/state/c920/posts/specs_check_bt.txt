@@ -1,0 +1,60 @@
+ok   texas: SUN January to September 2019 as route 1: said 3.42151946, figure 3.42151946
+ok   texas: COW January to September 2019 as route 1: said 71.75040351999999, figure 71.75040351999999
+ok   texas: SUN January to September 2020 as route 1: said 6.62991133, figure 6.62991133
+ok   texas: COW January to September 2020 as route 1: said 57.84805576, figure 57.84805576
+ok   texas: SUN January to September 2021 as route 1: said 11.29005385, figure 11.29005385
+ok   texas: COW January to September 2021 as route 1: said 69.34035357, figure 69.34035357
+ok   texas: SUN January to September 2022 as route 1: said 18.17058562, figure 18.17058562
+ok   texas: COW January to September 2022 as route 1: said 66.41129855, figure 66.41129855
+ok   texas: SUN January to September 2023 as route 1: said 22.20584669, figure 22.20584669
+ok   texas: COW January to September 2023 as route 1: said 55.005676009999995, figure 55.005676009999995
+ok   texas: SUN January to September 2024 as route 1: said 30.85840413, figure 30.85840413
+ok   texas: COW January to September 2024 as route 1: said 48.83813172, figure 48.83813172
+ok   texas: SUN January to September 2025 as route 1: said 51.385738780000004, figure 51.385738780000004
+ok   texas: COW January to September 2025 as route 1: said 52.51357007, figure 52.51357007
+ok   texas: SUN January to September 2026 as route 1: said 64.84465383, figure 64.84465383
+ok   texas: COW January to September 2026 as route 1: said 50.21972167, figure 50.21972167
+ok   texas: SUN the whole of 2025 as route 1: said 66.0582702, figure 66.0582702
+ok   texas: COW the whole of 2025 as route 1: said 68.88907904999999, figure 68.88907904999999
+ok   texas: the months of 2026 solar led as route 1: said '02 03 04 05 06 07 08 09', figure '02 03 04 05 06 07 08 09'
+ok   texas: said: 64.8 against 50.2 (2026), 3.4 against 71.8 (2019), 30.9 and 48.8 (2024), 51.4 and 52.5 (2025); every month but January; whole 2025 coal 68.9, solar 66.1; 5 of the 34 states burning a billion kWh of coal (AZ FL MS TX VA), 1 of 37 in 2019 (NV): said ([64.8, 3.4, 30.9, 51.4], [50.2, 71.8, 48.8, 52.5], '02 03 04 05 06 07 08 09', 68.9, 66.1, 'AZ FL MS TX VA', 34, 'NV', 37), figure ([64.8, 3.4, 30.9, 51.4], [50.2, 71.8, 48.8, 52.5], '02 03 04 05 06 07 08 09', 68.9, 66.1, 'AZ FL MS TX VA', 34, 'NV', 37)
+ok   ercot: days at $100 or more, winter 2015 as route 1: said 0, figure 0
+ok   ercot: days held, winter 2015 as route 1: said 91, figure 91
+ok   ercot: days at $100 or more, winter 2016 as route 1: said 0, figure 0
+ok   ercot: days held, winter 2016 as route 1: said 90, figure 90
+ok   ercot: days at $100 or more, winter 2017 as route 1: said 3, figure 3
+ok   ercot: days held, winter 2017 as route 1: said 90, figure 90
+ok   ercot: days at $100 or more, winter 2018 as route 1: said 0, figure 0
+ok   ercot: days held, winter 2018 as route 1: said 90, figure 90
+ok   ercot: days at $100 or more, winter 2019 as route 1: said 0, figure 0
+ok   ercot: days held, winter 2019 as route 1: said 91, figure 91
+ok   ercot: days at $100 or more, winter 2020 as route 1: said 9, figure 9
+ok   ercot: days held, winter 2020 as route 1: said 90, figure 90
+ok   ercot: days at $100 or more, winter 2021 as route 1: said 2, figure 2
+ok   ercot: days held, winter 2021 as route 1: said 90, figure 90
+ok   ercot: days at $100 or more, winter 2022 as route 1: said 1, figure 1
+ok   ercot: days held, winter 2022 as route 1: said 90, figure 90
+ok   ercot: days at $100 or more, winter 2023 as route 1: said 2, figure 2
+ok   ercot: days held, winter 2023 as route 1: said 91, figure 91
+ok   ercot: days at $100 or more, winter 2024 as route 1: said 2, figure 2
+ok   ercot: days held, winter 2024 as route 1: said 90, figure 90
+ok   ercot: days at $100 or more, winter 2025 as route 1: said 6, figure 6
+ok   ercot: days held, winter 2025 as route 1: said 90, figure 90
+ok   ercot: December 2026 days held as route 1: said 15, figure 15
+ok   ercot: December 2026 dearest as route 1: said 36.930104166666666, figure 36.930104166666666
+ok   ercot: said: 6 days (1 Dec, 24 to 28 Jan), $263 on 25 Jan, mean $34.71; winters' means 16.60 22.76 26.72 24.95 16.83 487.29 33.36 31.50 23.12 29.50 34.71; this winter to 15 December 0 days, dearest $36.93 on 8 December, mean $23.82: said (6, '2025-12-01 2026-01-24 2026-01-25 2026-01-26 2026-01-27 2026-01-28', 263.0, '2026-01-25', [16.6, 22.76, 26.72, 24.95, 16.83, 487.29, 33.36, 31.5, 23.12, 29.5, 34.71], 0, '2026-12-15', 36.93, '2026-12-08', 23.82), figure (6, '2025-12-01 2026-01-24 2026-01-25 2026-01-26 2026-01-27 2026-01-28', 263.0, '2026-01-25', [16.6, 22.76, 26.72, 24.95, 16.83, 487.29, 33.36, 31.5, 23.12, 29.5, 34.71], 0, '2026-12-15', 36.93, '2026-12-08', 23.82)
+ok   coal: GW retired 2015 as route 1: said 16.6764, figure 16.6764
+ok   coal: GW retired 2016 as route 1: said 8.695699999999999, figure 8.695699999999999
+ok   coal: GW retired 2017 as route 1: said 6.947799999999999, figure 6.947800000000001
+ok   coal: GW retired 2018 as route 1: said 14.611799999999999, figure 14.6118
+ok   coal: GW retired 2019 as route 1: said 14.4556, figure 14.455599999999999
+ok   coal: GW retired 2020 as route 1: said 12.130500000000001, figure 12.1305
+ok   coal: GW retired 2021 as route 1: said 6.398, figure 6.398
+ok   coal: GW retired 2022 as route 1: said 15.124600000000001, figure 15.1246
+ok   coal: GW retired 2023 as route 1: said 9.5229, figure 9.5229
+ok   coal: GW retired 2024 as route 1: said 4.46, figure 4.46
+ok   coal: GW retired 2025 as route 1: said 2.626, figure 2.626
+ok   coal: GW retired 2026 as route 1: said 0.0, figure 0.0
+ok   coal: GW dated to retire 2026 as route 1: said 4.1192, figure 4.1192
+ok   coal: GW dated to retire 2027 as route 1: said 7.0775, figure 7.0775
+ok   coal: said: 16.7 8.7 6.9 14.6 14.5 12.1 6.4 15.1 9.5 4.5 2.6 0 GW from 2015; 2025 the least; dated 4.1 GW 2026 (9 units, CO IN MI MN), 7.1 GW 2027 (19 units): said ([16.7, 8.7, 6.9, 14.6, 14.5, 12.1, 6.4, 15.1, 9.5, 4.5, 2.6, 0.0], '2025', 4.1, 9, 'CO IN MI MN', 7.1, 19), figure ([16.7, 8.7, 6.9, 14.6, 14.5, 12.1, 6.4, 15.1, 9.5, 4.5, 2.6, 0.0], '2025', 4.1, 9, 'CO IN MI MN', 7.1, 19)
