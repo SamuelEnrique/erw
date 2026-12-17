@@ -18,6 +18,7 @@ build is `runs/c940/table72/` (written) (not in git; `runs/c940/table72.build.ou
 
 ## State, newest first
 
+- 13:49 UTC (session 26023): the 181 "not stated" rows read by group, no change (review C940-106). Next: eye read 29.
 - 13:48 UTC (session 26023): eye read 28 on table72 (kept 58 of 60, dropped 60 of 60; no mend; one Known limits line
   added); review C940-105. Next: the "not stated" rows read whole by reason (181), then eye read 29.
 - 13:46 UTC (session 26023): eye read 27 on table71 (kept 57 of 60, dropped 60 of 60); mend 72 ("industrial load" holds

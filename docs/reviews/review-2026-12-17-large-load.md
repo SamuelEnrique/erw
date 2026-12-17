@@ -34,6 +34,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 13:49 UTC
+
+- **C940-106, the 181 "not stated" rows of table72 read by group: no change** (`runs/c940/notstated_72.out`, 95 groups of the same company, MW and words):
+  - Most are forecasts or projections with no stage: Ameren's load growth by 2032 and 2040, WEC's demand forecast through 2029 to 2031, Pinnacle West's 640 MW of data center capacity needs by 2035, Exelon's high probability load (a default that stands), FirstEnergy's "could be up to 16,985 MWs".
+  - Five groups were read whole, and each stays not stated:
+    - CMS's 230 and 360 MW of incremental load "landed" through economic development, with jobs and investment: neither agreement nor service is named.
+    - Otter Tail's 100 MW of 3 May 2022: "added new load with a customer", with demand "expected to be 100 MW". The 15 February 2022 text names the approval and is a row under agreement.
+    - CenterPoint's "2030E load growth remains at 14 GWs" and WEC's Cloverleaf 1 GW: forecasts.
+
 ## 13:48 UTC
 
 - **C940-105, eye read 28 (a draw of all of table72, seed 94028): no mend** (`runs/c940/eye28/`):
