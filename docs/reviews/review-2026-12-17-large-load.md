@@ -34,6 +34,20 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:18 UTC
+
+- **C940-148, company against state and grid, and the smallest rows read** (table96 as built):
+  - Rows named to an operating company whose state or grid is outside that company's own in EIA-861 (`runs/c940/company_state.out`): none.
+  - Rows of 60 MW or less (`runs/c940/small_rows.out`): 26 distinct, all right:
+    - ALLETE's ST Paper "at least 10 MW of customer load" (a Large Power customer contract);
+    - Oncor's 14 MW of government requests;
+    - NorthWestern's list items of 25 and 50 MW ("Letter of Intent + Development Agreement" is under agreement);
+    - Quantica's "Phase 1 need of 5 megawatts in 2026" (NorthWestern, 31 July 2025, through chain 900's reader);
+    - FirstEnergy's 30 MW New Jersey data-center peak load (in service);
+    - Con Edison's Port Authority Bus Terminal "growing from 5 to 47 MW";
+    - MDU's 50 and 60 MW "currently online".
+  - Nothing to mend.
+
 ## 15:16 UTC
 
 - **C940-147, eye read 49** (table96 as built, seed 94049, the whole table; `runs/c940/eye49/`):
