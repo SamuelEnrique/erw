@@ -1487,3 +1487,10 @@ UTC: table35, 1,013 rows, 774 found again, PASS; sha256 in `runs/c940/table35.sh
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-22 | `wip/c940-large-load` at 04b837a97 or later | The same docs as C940-21 (which this row replaces), now on table35, with Part E's three more states (C940-44) and the none-named check (C940-43) | chain 925's and 940's 161 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 36, under `lock.py run` from 11:43:11 to 11:43:16
+UTC: table36, 1,011 rows, 772 found again, PASS; sha256 in `runs/c940/table36.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-23 | `wip/c940-large-load` at 368e49c12 or later | The same docs as C940-22 (which this row replaces), now on table36, with the review page's line 3 corrected (Exelon under agreement) | chain 925's and 940's 163 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
