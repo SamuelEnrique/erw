@@ -1647,3 +1647,11 @@ UTC: table64, 1,001 rows, 762 found again, PASS; sha256 in `runs/c940/table64.sh
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-45 | `wip/c940-large-load` at a7e123514 or later | The same docs as C940-44 (which this row replaces), now on table64, with review C940-89 to C940-91 (the grid check, eye read 21 and mends 61 to 63 not kept, mend 64) and the method note's sentence on agreements | chain 925's and 940's 203 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 65, under `lock.py run` from 13:24:55 to 13:25:01
+UTC: table65, 996 rows, 756 found again, PASS; mend 66, from 13:26:19 to 13:26:25 UTC: table66, 997 rows, 757 found
+again, PASS; sha256 in `runs/c940/table65.sha256` and `table66.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-46 | `wip/c940-large-load` at bc2d13495 or later | The same docs as C940-45 (which this row replaces), now on table66, with review C940-92 to C940-96 (the not-taken reads, Part E's next ten states with Utah's Docket 26-035-05, eye read 22, mends 65 and 66), the opening's counts and "could not be read" list, and the method note's paragraph on the reads by reason | chain 925's and 940's 205 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
