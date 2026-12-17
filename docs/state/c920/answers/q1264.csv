@@ -1,0 +1,27 @@
+# Chain 920, q1264: Which state permitted the most more new homes in 2025 than in 2019, and which the most fewer?
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:32:14Z
+# Careful: The Census Bureau's Building Permits Survey, new housing units permitted, every building size summed (one home to five or more), by state, 2019 and 2025. A permit is not a home built; the survey covers permit-issuing places.
+# census_bps_state_annual: Retrieved: 20261024T002021Z (UTC) by warehouse/connectors/census_bps.py; the latest file retrieved 2026-10-23T23:55:56Z
+# census_bps_state_annual: Source: census:bps_state_annual U.S. Census Bureau, Building Permits Survey, annual state files, https://www2.census.gov/econ/bps/State/
+# census_bps_state_annual: File holds 6732 rows, one snapshot; the previous file held 6984 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+census_bps_state_annual,census_bps:Florida,units_all,2019-01-01T00:00:00Z,154302.0,"Florida: new housing units permitted, every building size",Florida 2019
+census_bps_state_annual,census_bps:Florida,units_all,2025-01-01T00:00:00Z,178297.0,"Florida: new housing units permitted, every building size",Florida 2025
+census_bps_state_annual,census_bps:North Carolina,units_all,2019-01-01T00:00:00Z,71307.0,"North Carolina: new housing units permitted, every building size",North Carolina 2019
+census_bps_state_annual,census_bps:North Carolina,units_all,2025-01-01T00:00:00Z,86167.0,"North Carolina: new housing units permitted, every building size",North Carolina 2025
+census_bps_state_annual,census_bps:Ohio,units_all,2019-01-01T00:00:00Z,23047.0,"Ohio: new housing units permitted, every building size",Ohio 2019
+census_bps_state_annual,census_bps:Ohio,units_all,2025-01-01T00:00:00Z,33640.0,"Ohio: new housing units permitted, every building size",Ohio 2025
+census_bps_state_annual,census_bps:South Carolina,units_all,2019-01-01T00:00:00Z,36034.0,"South Carolina: new housing units permitted, every building size",South Carolina 2019
+census_bps_state_annual,census_bps:South Carolina,units_all,2025-01-01T00:00:00Z,45862.0,"South Carolina: new housing units permitted, every building size",South Carolina 2025
+census_bps_state_annual,census_bps:Wisconsin,units_all,2019-01-01T00:00:00Z,17480.0,"Wisconsin: new housing units permitted, every building size",Wisconsin 2019
+census_bps_state_annual,census_bps:Wisconsin,units_all,2025-01-01T00:00:00Z,25569.0,"Wisconsin: new housing units permitted, every building size",Wisconsin 2025
+census_bps_state_annual,census_bps:New York,units_all,2019-01-01T00:00:00Z,45219.0,"New York: new housing units permitted, every building size",New York 2019
+census_bps_state_annual,census_bps:New York,units_all,2025-01-01T00:00:00Z,38667.0,"New York: new housing units permitted, every building size",New York 2025
+census_bps_state_annual,census_bps:Oregon,units_all,2019-01-01T00:00:00Z,22037.0,"Oregon: new housing units permitted, every building size",Oregon 2019
+census_bps_state_annual,census_bps:Oregon,units_all,2025-01-01T00:00:00Z,14839.0,"Oregon: new housing units permitted, every building size",Oregon 2025
+census_bps_state_annual,census_bps:Minnesota,units_all,2019-01-01T00:00:00Z,28586.0,"Minnesota: new housing units permitted, every building size",Minnesota 2019
+census_bps_state_annual,census_bps:Minnesota,units_all,2025-01-01T00:00:00Z,20947.0,"Minnesota: new housing units permitted, every building size",Minnesota 2025
+census_bps_state_annual,census_bps:New Jersey,units_all,2019-01-01T00:00:00Z,36505.0,"New Jersey: new housing units permitted, every building size",New Jersey 2019
+census_bps_state_annual,census_bps:New Jersey,units_all,2025-01-01T00:00:00Z,27661.0,"New Jersey: new housing units permitted, every building size",New Jersey 2025
+census_bps_state_annual,census_bps:Washington,units_all,2019-01-01T00:00:00Z,48424.0,"Washington: new housing units permitted, every building size",Washington 2019
+census_bps_state_annual,census_bps:Washington,units_all,2025-01-01T00:00:00Z,34913.0,"Washington: new housing units permitted, every building size",Washington 2025

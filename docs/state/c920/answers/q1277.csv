@@ -1,0 +1,17 @@
+# Chain 920, q1277: How much more electricity did Kazakhstan make in 2025 than in 2022, and from what?
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:32:14Z
+# Careful: The Bureau of National Statistics' energy balance of Kazakhstan, electricity output and its renewable rows (hydro, wind, solar, biogas), MWh; the rest is output less those, mostly coal and gas plants. The balance's plant classes changed between 2024 and 2025, so they are not compared.
+# stat_kz_kazakhstan_electricity_annual: Retrieved: 20261025T103039Z (UTC) by warehouse/connectors/stat_kz_kazakhstan_electricity.py; the workbooks retrieved 2022 2026-10-25T10:28:52Z, 2023 2026-10-25T10:28:57Z, 2024 2026-10-25T10:27:38Z, 2025 2026-10-25T10:29:01Z
+# stat_kz_kazakhstan_electricity_annual: Source: stat_kz:fuel_energy_balance_physical Bureau of National Statistics of the Agency for Strategic Planning and Reforms of the Republic of Kazakhstan, Fuel and energy balance of the Republic of Kazakhstan, in physical terms
+# stat_kz_kazakhstan_electricity_annual: File holds 84 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+stat_kz_kazakhstan_electricity_annual,statkz:kz:output,generation,2022-01-01T00:00:00Z,113552093.4,Kazakhstan: output generation (MWh),output 2022
+stat_kz_kazakhstan_electricity_annual,statkz:kz:output,generation,2025-01-01T00:00:00Z,123782240.2,Kazakhstan: output generation (MWh),output 2025
+stat_kz_kazakhstan_electricity_annual,statkz:kz:hydro,generation,2022-01-01T00:00:00Z,9201246.0,Kazakhstan: hydro generation (MWh),hydro 2022
+stat_kz_kazakhstan_electricity_annual,statkz:kz:hydro,generation,2025-01-01T00:00:00Z,10402519.8,Kazakhstan: hydro generation (MWh),hydro 2025
+stat_kz_kazakhstan_electricity_annual,statkz:kz:wind,generation,2022-01-01T00:00:00Z,2318665.0,Kazakhstan: wind generation (MWh),wind 2022
+stat_kz_kazakhstan_electricity_annual,statkz:kz:wind,generation,2025-01-01T00:00:00Z,5210377.4,Kazakhstan: wind generation (MWh),wind 2025
+stat_kz_kazakhstan_electricity_annual,statkz:kz:solar,generation,2022-01-01T00:00:00Z,1899623.0,Kazakhstan: solar generation (MWh),solar 2022
+stat_kz_kazakhstan_electricity_annual,statkz:kz:solar,generation,2025-01-01T00:00:00Z,2309809.3,Kazakhstan: solar generation (MWh),solar 2025
+stat_kz_kazakhstan_electricity_annual,statkz:kz:biogas,generation,2022-01-01T00:00:00Z,2949.0,Kazakhstan: biogas generation (MWh),biogas 2022
+stat_kz_kazakhstan_electricity_annual,statkz:kz:biogas,generation,2025-01-01T00:00:00Z,2700.0,Kazakhstan: biogas generation (MWh),biogas 2025

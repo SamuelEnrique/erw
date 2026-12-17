@@ -1,0 +1,21 @@
+# Chain 920, q1270: How many public stations sold fuels other than electricity to drivers in 2025, against 2015, and which fuel's stations grew the most?
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:32:14Z
+# Careful: The Alternative Fuels Data Center's station counts, the US row, near the end of each December, every fuel but electricity; a station selling two fuels is counted under each. Gasoline and ordinary diesel stations are not in the count.
+# afdc_station_counts_annual: Retrieved: 20261024T001741Z (UTC) by warehouse/connectors/afdc_stations.py; the workbook retrieved 2026-10-24T00:06:25Z
+# afdc_station_counts_annual: Source: doe:afdc_station_counts DOE, Alternative Fuels Data Center, Historical Station Counts, https://afdc.energy.gov/files/docs/historical-station-counts.xlsx (linked from https://afdc.energy.gov/stations/states)
+# afdc_station_counts_annual: File holds 13520 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+afdc_station_counts_annual,afdc_st:US,stations_biodiesel,2015-01-01T00:00:00Z,713.0,US public stations selling biodiesel,biodiesel 2015
+afdc_station_counts_annual,afdc_st:US,stations_biodiesel,2025-01-01T00:00:00Z,1645.0,US public stations selling biodiesel,biodiesel 2025
+afdc_station_counts_annual,afdc_st:US,stations_cng,2015-01-01T00:00:00Z,1609.0,US public stations selling compressed natural gas,cng 2015
+afdc_station_counts_annual,afdc_st:US,stations_cng,2025-01-01T00:00:00Z,1385.0,US public stations selling compressed natural gas,cng 2025
+afdc_station_counts_annual,afdc_st:US,stations_e85,2015-01-01T00:00:00Z,3013.0,US public stations selling E85 ethanol,e85 2015
+afdc_station_counts_annual,afdc_st:US,stations_e85,2025-01-01T00:00:00Z,5100.0,US public stations selling E85 ethanol,e85 2025
+afdc_station_counts_annual,afdc_st:US,stations_hydrogen,2015-01-01T00:00:00Z,35.0,US public stations selling hydrogen,hydrogen 2015
+afdc_station_counts_annual,afdc_st:US,stations_hydrogen,2025-01-01T00:00:00Z,78.0,US public stations selling hydrogen,hydrogen 2025
+afdc_station_counts_annual,afdc_st:US,stations_lng,2015-01-01T00:00:00Z,117.0,US public stations selling liquefied natural gas,lng 2015
+afdc_station_counts_annual,afdc_st:US,stations_lng,2025-01-01T00:00:00Z,81.0,US public stations selling liquefied natural gas,lng 2025
+afdc_station_counts_annual,afdc_st:US,stations_propane,2015-01-01T00:00:00Z,3748.0,US public stations selling propane,propane 2015
+afdc_station_counts_annual,afdc_st:US,stations_propane,2025-01-01T00:00:00Z,2995.0,US public stations selling propane,propane 2025
+afdc_station_counts_annual,afdc_st:US,stations_renewable_diesel,2015-01-01T00:00:00Z,0.0,US public stations selling renewable diesel,renewable_diesel 2015
+afdc_station_counts_annual,afdc_st:US,stations_renewable_diesel,2025-01-01T00:00:00Z,1493.0,US public stations selling renewable diesel,renewable_diesel 2025

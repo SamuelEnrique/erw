@@ -1,0 +1,785 @@
+{
+ "built": "2026-12-17T03:32:14Z",
+ "tables": {
+  "eia861m_utility_sales_monthly": [
+   "# Retrieved: 20261023T001808Z (UTC) by warehouse/connectors/eia861m_sales.py; files' Last-Modified 2017: Tue, 29 Jan 2019 17:09:19 GMT; 2018: Tue, 29 Oct 2019 13:27:31 GMT; 2019: Thu, 29 Oct 2020 17:20:25 GMT; 2020: Mon, 29 Nov 2021 19:11:20 GMT; 2021: Wed, 23 Nov 2022 16:44:36 GMT; 2022: Wed, 01 Nov 2023 13:37:25 GMT; 2023: Mon, 25 Nov 2024 18:08:15 GMT; 2024: Mon, 27 Oct 2025 14:30:51 GMT; 2025:",
+   "# Source: eia:eia861m U.S. Energy Information Administration, Form EIA-861M, sales to ultimate customers, https://www.eia.gov/electricity/data/eia861m/",
+   "# File holds 1051488 rows, one snapshot; the previous file held 1145088 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia861_net_metering": [
+   "# Retrieved: 20261023T032005Z (UTC) by warehouse/connectors/eia861_meters_netmetering.py (the zips as saved by earlier runs)",
+   "# Source: eia:eia861:net_metering U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Net_Metering_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 507206 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_gas_prices_state_monthly": [
+   "# Retrieved: 20261021T201723Z (UTC) by warehouse/connectors/eia_gas_prices_state.py; 0 requests of 30",
+   "# Source: eia:natural-gas/pri/sum U.S. Energy Information Administration, Natural Gas Monthly, prices by state (API v2, route natural-gas/pri/sum), https://www.eia.gov/naturalgas/monthly/",
+   "# File holds 72550 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "census_bps_state_annual": [
+   "# Retrieved: 20261024T002021Z (UTC) by warehouse/connectors/census_bps.py; the latest file retrieved 2026-10-23T23:55:56Z",
+   "# Source: census:bps_state_annual U.S. Census Bureau, Building Permits Survey, annual state files, https://www2.census.gov/econ/bps/State/",
+   "# File holds 6732 rows, one snapshot; the previous file held 6984 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia861_utility_reliability": [
+   "# Retrieved: 20261023T004410Z (UTC) by warehouse/connectors/eia861_reliability.py (the zips as saved by earlier runs)",
+   "# Source: eia:eia861:reliability U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Reliability_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 90705 rows, 2015-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 90705 rows: 90705 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_regional_retail_fuel_prices": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T085310Z (UTC) by warehouse/connectors/eia_board.py",
+   "# Source: eia:petroleum/pri/gnd:regional EIA, Gasoline and Diesel Fuel Update (weekly retail prices), https://www.eia.gov/petroleum/gasdiesel/",
+   "# File holds 16599 rows, 2019-01-07T00:00:00Z to 2026-12-14T00:00:00Z. This run wrote 16599 rows: 16599 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "afdc_ev_charging_state_annual": [
+   "# Retrieved: 20261024T000246Z (UTC) by warehouse/connectors/afdc_ev_charging.py; the workbook retrieved 2026-10-24T00:01:46Z",
+   "# Source: afdc:historical_station_counts U.S. Department of Energy, Alternative Fuels Data Center, Historical Alternative Fueling Station Counts, https://afdc.energy.gov/stations/states",
+   "# File holds 3060 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "afdc_vehicle_registrations_annual": [
+   "# Retrieved: 20261023T195027Z (UTC) by warehouse/connectors/afdc_registrations.py",
+   "# Source: doe:afdc_vehicle_registrations U.S. Department of Energy, Alternative Fuels Data Center, Vehicle Registration Counts by State, https://afdc.energy.gov/vehicle-registration",
+   "# File holds 6240 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_petroleum_stocks_weekly": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
+   "# Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:petroleum/stoc/wstk Weekly Petroleum Status Report: stocks, https://www.eia.gov/petroleum/supply/weekly/",
+   "# File holds 16887 rows, 1982-08-20T00:00:00Z to 2026-12-04T00:00:00Z. This run wrote 16887 rows: 16887 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "afdc_station_counts_annual": [
+   "# Retrieved: 20261024T001741Z (UTC) by warehouse/connectors/afdc_stations.py; the workbook retrieved 2026-10-24T00:06:25Z",
+   "# Source: doe:afdc_station_counts DOE, Alternative Fuels Data Center, Historical Station Counts, https://afdc.energy.gov/files/docs/historical-station-counts.xlsx (linked from https://afdc.energy.gov/stations/states)",
+   "# File holds 13520 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia923_fuel_receipts": [
+   "# Retrieved: 20261023T064121Z (UTC) by warehouse/connectors/eia923_receipts.py",
+   "# Source: eia:eia923:fuel_receipts U.S. Energy Information Administration, Form EIA-923, Schedule 2 (page 5, fuel receipts and costs), https://www.eia.gov/electricity/data/eia923/",
+   "# File holds 36733 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "doe_useer_employment": [
+   "# Retrieved: 20261023T162241Z (UTC) by warehouse/connectors/doe_useer.py; the workbook retrieved 2026-10-23T15:04:44Z, last modified 2026-09-02T15:54:14Z",
+   "# Source: doe:useer_2026_public_data U.S. Department of Energy, U.S. Energy and Employment Report, https://www.energy.gov/policy/us-energy-employment-jobs-report-useer",
+   "# File holds 3311 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860_wind_generators": [
+   "# Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:wind U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_2_Wind_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 1745 rows, one snapshot; the previous file held 1745 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "uspvdb_solar_facilities": [
+   "# Retrieved: 20261023T053532Z (UTC) by warehouse/connectors/uspvdb.py; 1 pages of 10",
+   "# Source: usgs:uspvdb U.S. Geological Survey and Lawrence Berkeley National Laboratory, U.S. Large-Scale Solar Photovoltaic Database (API v1), https://energy.usgs.gov/uspvdb/",
+   "# File holds 6611 rows, one snapshot; the previous file held 6611 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "desnz_uk_plant_loads_annual": [
+   "# Retrieved: 20261025T193019Z (UTC) by warehouse/connectors/desnz_dukes_plant_loads.py; the workbook retrieved 2026-10-25T19:27:58Z; last modified 2026-07-29T17:20:11Z",
+   "# Source: desnz:dukes_5_10_plant_loads Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.10, Plant loads, demand and efficiency of major power producers",
+   "# File holds 425 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "dst_dk_electricity_supply_annual": [
+   "# Retrieved: 20261025T221830Z (UTC) by warehouse/connectors/dst_energy_account.py; the extract retrieved 2026-10-25T22:15:24Z",
+   "# Source: dst:statbank_ene1ht Statistics Denmark, StatBank table ENE1HT, Energy Account in specific units (detailed table), supply",
+   "# File holds 360 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "stat_kz_kazakhstan_electricity_annual": [
+   "# Retrieved: 20261025T103039Z (UTC) by warehouse/connectors/stat_kz_kazakhstan_electricity.py; the workbooks retrieved 2022 2026-10-25T10:28:52Z, 2023 2026-10-25T10:28:57Z, 2024 2026-10-25T10:27:38Z, 2025 2026-10-25T10:29:01Z",
+   "# Source: stat_kz:fuel_energy_balance_physical Bureau of National Statistics of the Agency for Strategic Planning and Reforms of the Republic of Kazakhstan, Fuel and energy balance of the Republic of Kazakhstan, in physical terms",
+   "# File holds 84 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "imf_commodity_prices": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T161115Z (UTC) by warehouse/connectors/imf_pcps.py",
+   "# Source: imf:pcps International Monetary Fund, Primary Commodity Price System (PCPS), monthly prices, https://www.imf.org/en/Research/commodity-prices",
+   "# File holds 760 rows, 2019-01-01T00:00:00Z to 2026-11-01T00:00:00Z. This run wrote 760 rows: 760 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "aneel_siga_plants": [
+   "# Retrieved: 20261024T073934Z (UTC) by warehouse/connectors/aneel_siga.py; the file retrieved 2026-10-24T06:57:16Z",
+   "# Source: aneel:siga Agencia Nacional de Energia Eletrica (ANEEL), SIGA - Sistema de Informacoes de Geracao da ANEEL (open data portal), https://dadosabertos.aneel.gov.br/dataset/siga-sistema-de-informacoes-de-geracao-da-aneel",
+   "# File holds 25042 rows, one snapshot; the previous file held 25042 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "cer_pipeline_throughput": [
+   "# Retrieved: 20261024T010105Z (UTC) by warehouse/connectors/cer_throughput.py; the files retrieved keystone 2026-10-24T00:41:07Z; enbridge-mainline 2026-10-24T00:42:39Z; southern-lights 2026-10-24T00:46:03Z; cochin 2026-10-24T00:46:04Z; foothills 2026-10-24T00:46:05Z; alliance 2026-10-24T00:41:08Z; westcoast 2026-10-24T00:46:07Z; tcpl-mainline 2026-10-24T00:46:10Z; mnp 2026-10-24T00:46:14Z",
+   "# Source: cer:throughput_capacity Canada Energy Regulator, Pipeline Throughput and Capacity Data (open.canada.ca), https://open.canada.ca/data/en/dataset/dc343c43-a592-4a27-8ee7-c77df56afb34",
+   "# File holds 408073 rows, 2006-01-01T00:00:00Z to 2026-06-30T00:00:00Z. This run wrote 408073 rows: 408073 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q1261",
+   "question": "Of the American utilities serving a million homes or more, whose homes paid the most for a kilowatt-hour from January to July 2026, and how much more than in the same months of 2019?",
+   "status": "answered",
+   "sentence": "Of the 28 American utilities serving a million homes or more, Consolidated Edison's homes in New York paid the most for a kilowatt-hour from January to July 2026: 39.4 cents, 56% more than in the same months of 2019 (25.3 cents). Pacific Gas & Electric's homes came next (37.0 cents, from 22.8), then the Long Island Power Authority's (28.7). Union Electric's homes in Missouri paid the least, 13.8 cents; Puget Sound Energy's price rose the most, 93%.",
+   "figures": {
+    "utilities": 28,
+    "rank1": "4226",
+    "rank1_name": "Consolidated Edison Co-NY Inc",
+    "rank1_cents_2026": 39.353073054113146,
+    "rank1_cents_2019": 25.267238848944395,
+    "rank1_change_pct": 55.747421747894,
+    "rank1_homes_2026_07": 2942969.0,
+    "rank2": "14328",
+    "rank2_name": "Pacific Gas & Electric Co.",
+    "rank2_cents_2026": 36.98809007188457,
+    "rank2_cents_2019": 22.832826050144128,
+    "rank2_change_pct": 61.99523436412766,
+    "rank2_homes_2026_07": 1845822.0,
+    "rank3": "11171",
+    "rank3_name": "Long Island Power Authority",
+    "rank3_cents_2026": 28.697124436874965,
+    "rank3_cents_2019": 20.051113855478974,
+    "rank3_change_pct": 43.11985181328699,
+    "rank3_homes_2026_07": 1036690.0,
+    "lowest": "19436",
+    "lowest_name": "Union Electric Co - (MO)",
+    "lowest_cents_2026": 13.818581864495886,
+    "most_risen": "15500",
+    "most_risen_name": "Puget Sound Energy Inc",
+    "most_risen_pct": 92.8794555964588
+   },
+   "spec": [],
+   "tables": [
+    "eia861m_utility_sales_monthly"
+   ],
+   "careful": "Form EIA-861M, each sampled utility's residential revenue over its residential sales, January to July, summed over its states: the average a home paid for a kilowatt-hour, every charge on the bill included, in dollars as paid. The utilities with a million residential customers or more in July 2026.",
+   "note": ""
+  },
+  {
+   "id": "q1262",
+   "question": "Which state added the most homes sending power from their own solar panels back to the grid in 2025, against 2024?",
+   "status": "answered",
+   "sentence": "California added the most homes sending power from their own solar panels back to the grid in 2025: 150,398, to 2.24 million installations. Puerto Rico added 45,572 and Florida 29,637. The country added 481,415, to 5.71 million; installations paired with a battery rose from 297,550 to 431,825.",
+   "figures": {
+    "rank1": "CA",
+    "rank1_added": 150398.0,
+    "rank1_2025": 2241381.0,
+    "rank1_2024": 2090983.0,
+    "rank2": "PR",
+    "rank2_added": 45572.0,
+    "rank2_2025": 187527.0,
+    "rank2_2024": 141955.0,
+    "rank3": "FL",
+    "rank3_added": 29637.0,
+    "rank3_2025": 319411.0,
+    "rank3_2024": 289774.0,
+    "us_2024": 5224327.0,
+    "us_sold_back_mwh_2024": 2363150.0920000006,
+    "us_with_battery_2024": 297550.0,
+    "ca_sold_back_mwh_2024": 358360.46,
+    "ca_2024": 2090983.0,
+    "us_2025": 5705742.0,
+    "us_sold_back_mwh_2025": 1529288.1659999993,
+    "us_with_battery_2025": 431825.0,
+    "ca_sold_back_mwh_2025": 37805.667,
+    "ca_2025": 2241381.0,
+    "states": 56,
+    "us_added": 481415.0,
+    "states_fell": 1,
+    "most_homes_2025": "CA"
+   },
+   "spec": [],
+   "tables": [
+    "eia861_net_metering"
+   ],
+   "careful": "EIA-861's net metering table, residential photovoltaic installations by state, summed over the utilities reporting; EIA counts installations from 2021 (customers before), so 2024 and 2025 are counted alike. An installation is close to a home, not exactly one.",
+   "note": ""
+  },
+  {
+   "id": "q1263",
+   "question": "In which state did homes pay the most for natural gas from January to July 2026, and how much against the same months of 2019?",
+   "status": "answered",
+   "sentence": "Of the 36 states with every month held, homes in Massachusetts paid the most for natural gas from January to July 2026: $28.80 per thousand cubic feet on average, 92% more than in the same months of 2019 ($15.02). Georgia came next ($26.98), then Texas ($26.20, from $12.55); Montana's homes paid the least ($9.38). The country's average was $19.05, against $12.16.",
+   "figures": {
+    "rank1": "Massachusetts",
+    "rank1_2026": 28.79714285714286,
+    "rank1_2019": 15.02,
+    "rank1_change_pct": 91.72531862278868,
+    "rank2": "Georgia",
+    "rank2_2026": 26.97714285714286,
+    "rank2_2019": 18.094285714285714,
+    "rank2_change_pct": 49.09205747670931,
+    "rank3": "Texas",
+    "rank3_2026": 26.199999999999996,
+    "rank3_2019": 12.55,
+    "rank3_change_pct": 108.76494023904377,
+    "lowest": "Montana",
+    "lowest_2026": 9.377142857142857,
+    "states": 36,
+    "us_2026": 19.054285714285715,
+    "us_2019": 12.161428571428571,
+    "us_change_pct": 56.678021848936936
+   },
+   "spec": [],
+   "tables": [
+    "eia_gas_prices_state_monthly"
+   ],
+   "careful": "EIA's price of natural gas delivered to residential consumers, dollars per thousand cubic feet, the plain mean of January to July (not weighted by use; summer months, when homes use little, are often dearest); the states with all seven months both years, since EIA withholds some.",
+   "note": ""
+  },
+  {
+   "id": "q1264",
+   "question": "Which state permitted the most more new homes in 2025 than in 2019, and which the most fewer?",
+   "status": "answered",
+   "sentence": "Florida permitted the most more new homes in 2025 than in 2019: 23,995 more, 178,297 in all. North Carolina (+14,860) and Ohio (+10,593) came next. Washington permitted the most fewer, 13,511 (34,913 against 48,424), then New Jersey and Minnesota; 18 of the 50 states and DC permitted fewer. The country permitted 1,431,616, against 1,386,048.",
+   "figures": {
+    "more1": "Florida",
+    "more1_units": 23995.0,
+    "more1_2025": 178297.0,
+    "more1_2019": 154302.0,
+    "more2": "North Carolina",
+    "more2_units": 14860.0,
+    "more2_2025": 86167.0,
+    "more2_2019": 71307.0,
+    "more3": "Ohio",
+    "more3_units": 10593.0,
+    "more3_2025": 33640.0,
+    "more3_2019": 23047.0,
+    "fewer1": "Washington",
+    "fewer1_units": -13511.0,
+    "fewer1_2025": 34913.0,
+    "fewer1_2019": 48424.0,
+    "fewer2": "New Jersey",
+    "fewer2_units": -8844.0,
+    "fewer2_2025": 27661.0,
+    "fewer2_2019": 36505.0,
+    "fewer3": "Minnesota",
+    "fewer3_units": -7639.0,
+    "fewer3_2025": 20947.0,
+    "fewer3_2019": 28586.0,
+    "us_2019": 1386048.0,
+    "us_2025": 1431616.0,
+    "areas": 51,
+    "areas_fewer": 18
+   },
+   "spec": [],
+   "tables": [
+    "census_bps_state_annual"
+   ],
+   "careful": "The Census Bureau's Building Permits Survey, new housing units permitted, every building size summed (one home to five or more), by state, 2019 and 2025. A permit is not a home built; the survey covers permit-issuing places.",
+   "note": ""
+  },
+  {
+   "id": "q1265",
+   "question": "Which large American utility's customers saw their yearly hours without power rise the most from 2015 to 2025?",
+   "status": "answered",
+   "sentence": "Of 34 large American utilities, Union Electric's customers in Missouri saw their time without power rise the most: 9.9 hours in 2025, against 1.9 in 2015, major storms included. Southern California Edison's rose from 1.9 to 9.1 hours, Consumers Energy's in Michigan from 7.3 to 13.7. 21 of the 34 rose.",
+   "figures": {
+    "rank1": "eia861_reliability:19436:MO",
+    "rank1_name": "Union Electric Co - (MO)",
+    "rank1_min_2015": 114.0,
+    "rank1_min_2025": 594.0,
+    "rank1_customers_2025": 1284472.0,
+    "rank2": "eia861_reliability:17609:CA",
+    "rank2_name": "Southern California Edison Co",
+    "rank2_min_2015": 114.827,
+    "rank2_min_2025": 545.012,
+    "rank2_customers_2025": 5343161.0,
+    "rank3": "eia861_reliability:4254:MI",
+    "rank3_name": "Consumers Energy Co - (MI)",
+    "rank3_min_2015": 440.7,
+    "rank3_min_2025": 819.46,
+    "rank3_customers_2025": 1899459.0,
+    "utilities": 34,
+    "rose": 21,
+    "fell_most": "eia861_reliability:15500:WA",
+    "fell_most_min": -180.0
+   },
+   "spec": [],
+   "tables": [
+    "eia861_utility_reliability"
+   ],
+   "careful": "EIA-861 reliability, SAIDI by the IEEE standard with major event days included: the minutes a customer was without power in the year. Each utility's report for a state, with a million customers or more in 2025 and both years held. A year's figure moves with its storms.",
+   "note": ""
+  },
+  {
+   "id": "q1266",
+   "question": "In the week of 7 December 2026, how much more did a gallon of diesel cost than a gallon of regular gasoline in each region, against the same week of 2019?",
+   "status": "answered",
+   "sentence": "In the week of 7 December 2026 a gallon of diesel cost $1.82 more than a gallon of regular gasoline across the country ($5.29 against $3.46), against $0.49 in the same week of 2019. The gap was widest in New England ($2.26) and narrowest on the West Coast ($1.64); it widened in every one of the 8 regions.",
+   "figures": {
+    "gap_NUS_2019": 0.488,
+    "diesel_NUS_2019": 3.049,
+    "gasoline_NUS_2019": 2.561,
+    "gap_NUS_2026": 1.8219999999999996,
+    "diesel_NUS_2026": 5.286,
+    "gasoline_NUS_2026": 3.464,
+    "gap_R1X_2019": 0.5619999999999998,
+    "diesel_R1X_2019": 3.085,
+    "gasoline_R1X_2019": 2.523,
+    "gap_R1X_2026": 2.263,
+    "diesel_R1X_2026": 5.774,
+    "gasoline_R1X_2026": 3.511,
+    "gap_R1Y_2019": 0.6470000000000002,
+    "diesel_R1Y_2019": 3.241,
+    "gasoline_R1Y_2019": 2.594,
+    "gap_R1Y_2026": 2.1270000000000002,
+    "diesel_R1Y_2026": 5.831,
+    "gasoline_R1Y_2026": 3.704,
+    "gap_R1Z_2019": 0.5210000000000004,
+    "diesel_R1Z_2019": 2.914,
+    "gasoline_R1Z_2019": 2.393,
+    "gap_R1Z_2026": 1.862,
+    "diesel_R1Z_2026": 5.094,
+    "gasoline_R1Z_2026": 3.232,
+    "gap_R20_2019": 0.5420000000000003,
+    "diesel_R20_2019": 2.966,
+    "gasoline_R20_2019": 2.424,
+    "gap_R20_2026": 1.9949999999999997,
+    "diesel_R20_2026": 5.161,
+    "gasoline_R20_2026": 3.166,
+    "gap_R30_2019": 0.556,
+    "diesel_R30_2019": 2.759,
+    "gasoline_R30_2019": 2.203,
+    "gap_R30_2026": 1.9399999999999995,
+    "diesel_R30_2026": 4.943,
+    "gasoline_R30_2026": 3.003,
+    "gap_R40_2019": 0.4159999999999999,
+    "diesel_R40_2019": 3.207,
+    "gasoline_R40_2019": 2.791,
+    "gap_R40_2026": 1.987,
+    "diesel_R40_2026": 5.247,
+    "gasoline_R40_2026": 3.26,
+    "gap_R50_2019": 0.3099999999999996,
+    "diesel_R50_2019": 3.647,
+    "gasoline_R50_2019": 3.337,
+    "gap_R50_2026": 1.6440000000000001,
+    "diesel_R50_2026": 6.258,
+    "gasoline_R50_2026": 4.614,
+    "gap_SCA_2019": 0.32399999999999984,
+    "diesel_SCA_2019": 3.904,
+    "gasoline_SCA_2019": 3.58,
+    "gap_SCA_2026": 1.8100000000000005,
+    "diesel_SCA_2026": 6.942,
+    "gasoline_SCA_2026": 5.132,
+    "widest_2026": "R1X",
+    "narrowest_2026": "R50",
+    "regions_wider": 8
+   },
+   "spec": [],
+   "tables": [
+    "eia_regional_retail_fuel_prices"
+   ],
+   "careful": "EIA's weekly retail prices, on-highway diesel and regular gasoline, dollars a gallon, taxes included, the weeks of 7 December 2026 and 9 December 2019 (the same week of the year); the regions EIA gives both fuels for.",
+   "note": ""
+  },
+  {
+   "id": "q1267",
+   "question": "Which state added the most fast-charging ports for electric cars in 2025, against 2024?",
+   "status": "answered",
+   "sentence": "California added the most fast-charging ports for electric cars in 2025: 3,676, 21% of the country's new ones, to 17,344. Texas added 1,366 and Florida 1,297. The country had 68,599 fast ports at the end of 2025, against 51,393 a year before (33% more).",
+   "figures": {
+    "rank1": "ca",
+    "rank1_added": 3676.0,
+    "rank1_2025": 17344.0,
+    "rank2": "tx",
+    "rank2_added": 1366.0,
+    "rank2_2025": 4653.0,
+    "rank3": "fl",
+    "rank3_added": 1297.0,
+    "rank3_2025": 4329.0,
+    "us_dcfast_2024": 51393.0,
+    "us_ports_2024": 229320.0,
+    "us_dcfast_2025": 68599.0,
+    "us_ports_2025": 271488.0,
+    "areas": 51,
+    "rank1_share_added": 21.364640241776126
+   },
+   "spec": [],
+   "tables": [
+    "afdc_ev_charging_state_annual"
+   ],
+   "careful": "The Alternative Fuels Data Center's count of public charging ports by state, DC fast ports, near the end of each December. A port is one car charging at once.",
+   "note": ""
+  },
+  {
+   "id": "q1268",
+   "question": "How many electric cars were registered in America in 2025, against 2020, and in which state did their number grow fastest?",
+   "status": "answered",
+   "sentence": "5.69 million battery-electric cars were registered in America in 2025, against 1.02 million in 2020: 458% more, still 2.4% as many as gasoline vehicles. Louisiana's number grew fastest, from 2,000 to 22,600, then Michigan's and Arkansas's; California added the most, 1.42 million.",
+   "figures": {
+    "us_ev_2020": 1018900.0,
+    "us_ev_2025": 5689100.0,
+    "us_phev_2020": 594400.0,
+    "us_phev_2025": 1765700.0,
+    "us_gasoline_2020": 231992200.0,
+    "us_gasoline_2025": 240682100.0,
+    "us_ev_change_pct": 458.35705172244576,
+    "fastest1": "LA",
+    "fastest1_pct": 1030.0,
+    "fastest1_2020": 2000.0,
+    "fastest1_2025": 22600.0,
+    "fastest2": "MI",
+    "fastest2_pct": 962.2641509433961,
+    "fastest2_2020": 10600.0,
+    "fastest2_2025": 112600.0,
+    "fastest3": "AR",
+    "fastest3_pct": 846.1538461538462,
+    "fastest3_2020": 1300.0,
+    "fastest3_2025": 12300.0,
+    "states_1000": 44,
+    "most_added": "CA",
+    "most_added_n": 1417800.0
+   },
+   "spec": [],
+   "tables": [
+    "afdc_vehicle_registrations_annual"
+   ],
+   "careful": "The Alternative Fuels Data Center's vehicle registrations (Experian's counts, rounded to the hundred), battery-electric vehicles; plug-in hybrids beside. The fastest growth is among the states with 1,000 or more in 2020, so a tiny base is not ranked.",
+   "note": ""
+  },
+  {
+   "id": "q1269",
+   "question": "How much gasoline did America hold in its tanks in the week of 4 December 2026, against the same week of each year held?",
+   "status": "answered",
+   "sentence": "America held 223.2 million barrels of gasoline in the week of 4 December 2026, the 8th most of the 37 years held for that week: 220.8 million a year before, 234.8 million in 2019, and the most 237.9 million in 2020. The ten years before averaged 226.4 million.",
+   "figures": {
+    "date_2026": "2026-12-04",
+    "kbbl_2026": 223235.0,
+    "years": 37,
+    "first_year": "1990",
+    "rank_2026_high": 8,
+    "most_year": "2020",
+    "most_kbbl": 237859.0,
+    "least_year": "1996",
+    "least_kbbl": 194748.0,
+    "kbbl_2019": 234768.0,
+    "kbbl_2025": 220819.0,
+    "mean_2016_2025": 226424.4
+   },
+   "spec": [],
+   "tables": [
+    "eia_petroleum_stocks_weekly"
+   ],
+   "careful": "EIA's weekly petroleum status, total motor gasoline stocks (finished gasoline and blending components), thousand barrels, the week ending in ISO week 49 of each year (4 December in 2026).",
+   "note": ""
+  },
+  {
+   "id": "q1270",
+   "question": "How many public stations sold fuels other than electricity to drivers in 2025, against 2015, and which fuel's stations grew the most?",
+   "status": "answered",
+   "sentence": "12,777 public stations sold fuels other than electricity to drivers at the end of 2025, 38% more than in 2015 (9,235), a station counted once for each fuel. E85 ethanol's grew the most, by 2,087 to 5,100; renewable diesel went from none to 1,493. Propane's fell the most, by 753.",
+   "figures": {
+    "biodiesel_2015": 713.0,
+    "biodiesel_2025": 1645.0,
+    "cng_2015": 1609.0,
+    "cng_2025": 1385.0,
+    "e85_2015": 3013.0,
+    "e85_2025": 5100.0,
+    "hydrogen_2015": 35.0,
+    "hydrogen_2025": 78.0,
+    "lng_2015": 117.0,
+    "lng_2025": 81.0,
+    "propane_2015": 3748.0,
+    "propane_2025": 2995.0,
+    "renewable_diesel_2015": 0.0,
+    "renewable_diesel_2025": 1493.0,
+    "nonelectric_2015": 9235.0,
+    "nonelectric_2025": 12777.0,
+    "nonelectric_change_pct": 38.354087709799664,
+    "most_grown": "e85",
+    "most_grown_n": 2087.0,
+    "most_fallen": "propane",
+    "most_fallen_n": -753.0,
+    "stations_total_2025": 284265.0,
+    "stations_total_2015": 43524.0
+   },
+   "spec": [],
+   "tables": [
+    "afdc_station_counts_annual"
+   ],
+   "careful": "The Alternative Fuels Data Center's station counts, the US row, near the end of each December, every fuel but electricity; a station selling two fuels is counted under each. Gasoline and ordinary diesel stations are not in the count.",
+   "note": ""
+  },
+  {
+   "id": "q1271",
+   "question": "In which state did power plants pay the most for the natural gas delivered to them in 2025, and in which the least?",
+   "status": "answered",
+   "sentence": "Power plants in Alaska paid the most for the natural gas delivered to them in 2025, $6.40 per MMBtu, then North Carolina's ($5.49) and Massachusetts's ($5.23); Montana's paid the least ($1.84), then Oregon's and New Mexico's. Across the 41 states the average was $4.01; EIA withholds the cost of 50% of the gas, the non-regulated plants'.",
+   "figures": {
+    "high1": "AK",
+    "high1_usd": 6.396620902261389,
+    "high1_mmbtu": 11352054.0,
+    "high2": "NC",
+    "high2_usd": 5.486976491467782,
+    "high2_mmbtu": 376281256.741,
+    "high3": "MA",
+    "high3_usd": 5.234413705567229,
+    "high3_mmbtu": 1024739.565,
+    "low1": "MT",
+    "low1_usd": 1.8414228816450524,
+    "low1_mmbtu": 9056574.819,
+    "low2": "OR",
+    "low2_usd": 2.1769138466873,
+    "low2_mmbtu": 104367698.086,
+    "low3": "NM",
+    "low3_usd": 2.2580083467065024,
+    "low3_mmbtu": 51924664.999,
+    "us_usd": 4.007577454440963,
+    "states": 41,
+    "withheld_share": 49.64882173824761
+   },
+   "spec": [],
+   "tables": [
+    "eia923_fuel_receipts"
+   ],
+   "careful": "EIA-923 Schedule 2, every natural gas delivery of 2025 with a cost, weighted by its MMBtu, by the plant's state; EIA withholds the cost of non-regulated plants' deliveries, about half the gas, so a state's figure is mostly its regulated utilities'.",
+   "note": ""
+  },
+  {
+   "id": "q1272",
+   "question": "Which kind of American energy job grew the most from 2024 to 2025?",
+   "status": "answered",
+   "sentence": "Building and keeping up the power lines added the most American energy jobs from 2024 to 2025: 25,274 more workers in traditional transmission and distribution, 1.19 million in all. Heating and cooling equipment added 16,248. Motor vehicle parts lost the most, 45,114.",
+   "figures": {
+    "rank1": "td:trad_transmission_and_distribution",
+    "rank1_added": 25274.464231087128,
+    "rank1_2025": 1192430.127707098,
+    "rank1_2024": 1167155.6634760108,
+    "rank2": "ee:certified_heating_ventilation_and_cooling_hvac_except_for_air_source_or_ground_source_heat_pumps",
+    "rank2_added": 16247.65581318346,
+    "rank2_2025": 218967.6374964433,
+    "rank2_2024": 202719.98168325983,
+    "rank3": "ee:other_led_cfl_and_efficient_lighting",
+    "rank3_added": 4809.188097049977,
+    "rank3_2025": 226869.91589260148,
+    "rank3_2024": 222060.7277955515,
+    "lost_most": "mvcp:motor_vehicles_component_parts",
+    "lost_most_n": -45113.82437707763,
+    "sector_ee_2024": 2381744.1999036297,
+    "sector_ee_2025": 2360303.200493801,
+    "sector_epg_2024": 933799.3825271697,
+    "sector_epg_2025": 919030.6007254516,
+    "sector_fuels_2024": 1054368.5744282517,
+    "sector_fuels_2025": 1025930.478438518,
+    "sector_mvcp_2024": 2633128.0600793697,
+    "sector_mvcp_2025": 2582819.981509888,
+    "sector_storage_2024": 98433.71703584227,
+    "sector_storage_2025": 101141.68270799746,
+    "sector_td_2024": 1365225.3308032705,
+    "sector_td_2025": 1391196.403885995,
+    "subsectors": 71
+   },
+   "spec": [],
+   "tables": [
+    "doe_useer_employment"
+   ],
+   "careful": "DOE's U.S. Energy and Employment Report 2026, the national survey estimate of workers by technology (sector and subsector totals), 2024 and 2025; a survey estimate, not a count, and a worker is placed in the technology they spend most of their time on.",
+   "note": ""
+  },
+  {
+   "id": "q1273",
+   "question": "How much longer are the blades of America's wind turbines that entered service in 2025 than those of 2010, in EIA's list of October 2026?",
+   "status": "refused",
+   "sentence": "Refused: EIA-860's wind table, as the ERW holds it, gives each wind generator's hub height and turbine model, not its blade or rotor size, so how long the blades are cannot be said from it. Hub heights rose: the generators that entered service in 2025 average 326 feet, against 259 feet for those of 2010.",
+   "figures": {
+    "blade_or_rotor_held": false,
+    "hub_mean_ft_2010": 259.1107692307692,
+    "generators_2010": 65,
+    "hub_mean_ft_2025": 326.18387096774194,
+    "generators_2025": 31
+   },
+   "spec": [],
+   "tables": [
+    "eia860_wind_generators"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q1274",
+   "question": "How large was the average large solar farm that entered service in 2025, against one of 2015, in the US solar facilities database of October 2026?",
+   "status": "answered",
+   "sentence": "The average large solar farm completed in 2025 holds 51.9 MW, 4.5 times the 11.6 MW of one completed in 2015; the median barely moved (5.0 MW against 4.8), so a few very large farms carry the average. 217 were mapped for 2025, 11.3 GW, against 366 and 4.3 GW for 2015.",
+   "figures": {
+    "mean_mw_2015": 11.613387978142077,
+    "median_mw_2015": 4.8,
+    "facilities_2015": 366,
+    "total_mw_2015": 4250.5,
+    "mean_mw_2025": 51.90829493087557,
+    "median_mw_2025": 5.0,
+    "facilities_2025": 217,
+    "total_mw_2025": 11264.099999999999,
+    "mean_ratio": 4.469694375885298
+   },
+   "spec": [],
+   "tables": [
+    "uspvdb_solar_facilities"
+   ],
+   "careful": "The US Large-Scale Solar Photovoltaic Database (USGS, Berkeley Lab), facilities of 1 MW and more, AC capacity, by the year each was completed; 2025's are those the database had mapped by its October 2026 release, so 2025 may be incomplete.",
+   "note": ""
+  },
+  {
+   "id": "q1275",
+   "question": "How hard did Britain's nuclear power stations run in 2025, against 2015?",
+   "status": "answered",
+   "sentence": "Britain's nuclear power stations ran at 64.0% of what they could have made in 2025, against 75.1% in 2015 and 72.3% in 2024. Their best year since 1996 was 1998 (80.1%), their worst 2008 (49.4%).",
+   "figures": {
+    "nuclear_2015": 75.1,
+    "ccgt_2015": 32.11,
+    "nuclear_2024": 72.26,
+    "ccgt_2024": 27.5,
+    "nuclear_2025": 64.04,
+    "ccgt_2025": 29.66,
+    "nuclear_best_year": "1998",
+    "nuclear_best": 80.1,
+    "nuclear_least_year": "2008",
+    "nuclear_least": 49.43,
+    "nuclear_first_year": "1996"
+   },
+   "spec": [],
+   "tables": [
+    "desnz_uk_plant_loads_annual"
+   ],
+   "careful": "DESNZ, DUKES table 5.10, the load factor of nuclear stations: what they made over what they could have made running all year at their capacity; the UK's stations. The table does not say which station made less, or why.",
+   "note": ""
+  },
+  {
+   "id": "q1276",
+   "question": "How much of Denmark's electricity came from wind in 2025, against 2005?",
+   "status": "answered",
+   "sentence": "Wind made 57.7% of the electricity Denmark made in 2025, 19.1 TWh of 33.0, against 19.3% in 2005 (6.6 TWh of 34.3). Denmark also brought in more: of all it had, imports included (59.3 TWh), wind was 32.2%, against 14.0%.",
+   "figures": {
+    "wind_2005": 6614000.0,
+    "production_2005": 34349000.0,
+    "supply_2005": 47292000.0,
+    "wind_share_production_2005": 19.255291274855164,
+    "wind_share_supply_2005": 13.985452084919226,
+    "solar_2005": 2000.0,
+    "wind_2025": 19078000.0,
+    "production_2025": 33038000.0,
+    "supply_2025": 59287000.0,
+    "wind_share_production_2025": 57.74562624856226,
+    "wind_share_supply_2025": 32.17906117698652,
+    "solar_2025": 4491000.0
+   },
+   "spec": [],
+   "tables": [
+    "dst_dk_electricity_supply_annual"
+   ],
+   "careful": "Statistics Denmark (StatBank ENE2HA), wind power, electricity production and total supply (production plus imports), MWh (GWh times 1,000). Wind's share is given of what Denmark made and of all it had, imports included.",
+   "note": ""
+  },
+  {
+   "id": "q1277",
+   "question": "How much more electricity did Kazakhstan make in 2025 than in 2022, and from what?",
+   "status": "answered",
+   "sentence": "Kazakhstan made 10.2 TWh more electricity in 2025 than in 2022 (123.8 TWh against 113.6, 9% more). Wind added 2.9 TWh, water 1.2 and the sun 0.4; the rest, mostly coal and gas plants, added 5.7 TWh.",
+   "figures": {
+    "output_2022": 113552093.4,
+    "output_2025": 123782240.2,
+    "output_change": 10230146.799999997,
+    "hydro_2022": 9201246.0,
+    "hydro_2025": 10402519.8,
+    "hydro_change": 1201273.8000000007,
+    "wind_2022": 2318665.0,
+    "wind_2025": 5210377.4,
+    "wind_change": 2891712.4000000004,
+    "solar_2022": 1899623.0,
+    "solar_2025": 2309809.3,
+    "solar_change": 410186.2999999998,
+    "biogas_2022": 2949.0,
+    "biogas_2025": 2700.0,
+    "biogas_change": -249.0,
+    "other_2022": 100129610.4,
+    "other_2025": 105856833.7,
+    "other_change": 5727223.299999997,
+    "output_change_pct": 9.009210216814889,
+    "classes_sum_output_2022": 113552093.4
+   },
+   "spec": [],
+   "tables": [
+    "stat_kz_kazakhstan_electricity_annual"
+   ],
+   "careful": "The Bureau of National Statistics' energy balance of Kazakhstan, electricity output and its renewable rows (hydro, wind, solar, biogas), MWh; the rest is output less those, mostly coal and gas plants. The balance's plant classes changed between 2024 and 2025, so they are not compared.",
+   "note": ""
+  },
+  {
+   "id": "q1278",
+   "question": "What did a ton of Australian coal cost in November 2026, against November 2019?",
+   "status": "answered",
+   "sentence": "A tonne of Australian coal cost $157.66 in November 2026, 126% more than in November 2019 ($69.73) and 37% more than a year before ($115.44). It peaked at $467.78 in September 2022.",
+   "figures": {
+    "usd_t_2019-11": 69.7290816326529,
+    "usd_t_2025-11": 115.4367857,
+    "usd_t_2026-11": 157.6607143,
+    "change_vs_2019_pct": 126.10467628211275,
+    "change_vs_2025_pct": 36.57753318749934,
+    "max_month": "2022-09",
+    "max_usd_t": 467.7836735,
+    "min_month": "2020-08",
+    "min_usd_t": 51.3825
+   },
+   "spec": [],
+   "tables": [
+    "imf_commodity_prices"
+   ],
+   "careful": "The IMF's primary commodity prices, coal, Australia (thermal coal, f.o.b. Newcastle), dollars a metric tonne, the month's average; dollars as paid.",
+   "note": ""
+  },
+  {
+   "id": "q1279",
+   "question": "Which Brazilian state has the most solar capacity in ANEEL's register of October 2026, and how much of Brazil's solar is it?",
+   "status": "answered",
+   "sentence": "Minas Gerais holds the most solar capacity in ANEEL's register of October 2026: 8.8 GW in operation, 37% of Brazil's 23.6 GW of central solar. Bahia (3.1 GW) and Piauí (2.4 GW) come next. Rooftop solar is not in this register.",
+   "figures": {
+    "rank1": "BR-MG",
+    "rank1_mw": 8767.484,
+    "rank1_share": 37.12634808482532,
+    "rank1_plants": 241,
+    "rank2": "BR-BA",
+    "rank2_mw": 3057.064,
+    "rank2_share": 12.9452899123156,
+    "rank2_plants": 161,
+    "rank3": "BR-PI",
+    "rank3_mw": 2404.249,
+    "rank3_share": 10.180912249921777,
+    "rank3_plants": 83,
+    "brazil_solar_mw": 23615.261,
+    "brazil_solar_plants": 17299,
+    "states": 27
+   },
+   "spec": [],
+   "tables": [
+    "aneel_siga_plants"
+   ],
+   "careful": "ANEEL's SIGA register of 24 October 2026, solar photovoltaic plants (UFV) in operation, operating capacity by each plant's main state; central generation only: rooftop and other small distributed solar is another ANEEL dataset and is not here.",
+   "note": ""
+  },
+  {
+   "id": "q1280",
+   "question": "Which of Canada's natural gas pipelines carried the most from January to June 2026, and how much against the same months of 2019?",
+   "status": "answered",
+   "sentence": "TC Energy's Canadian Mainline carried the most natural gas of Canada's pipelines from January to June 2026: 132.8 million cubic metres a day eastward from the Prairies, 51% more than in the same months of 2019 (87.9 million). Foothills at Kingsgate carried 62.2 million a day south (from 63.7), and Alliance 46.8 million.",
+   "figures": {
+    "rank1": "cer_pipe:transcanada_tc_canadian_mainline_pipeline:prairies:east",
+    "rank1_m3d_2026": 132799665.6445525,
+    "rank1_m3d_2019": 87949605.90625966,
+    "rank1_days_2026": 181,
+    "rank2": "cer_pipe:foothills_system:kingsgate:south",
+    "rank2_m3d_2026": 62190727.95225414,
+    "rank2_m3d_2019": 63656932.59668508,
+    "rank2_days_2026": 181,
+    "rank3": "cer_pipe:alliance_pipeline:border:southeast",
+    "rank3_m3d_2026": 46775316.57458564,
+    "rank3_m3d_2019": 43697658.563535914,
+    "rank3_days_2026": 181,
+    "rank4": "cer_pipe:westcoast_or_bc_pipeline_system:huntingdon_export:south",
+    "rank4_m3d_2026": 28763983.425414365,
+    "rank4_m3d_2019": 22851436.3480663,
+    "rank4_days_2026": 181,
+    "rank5": "cer_pipe:maritimes_northeast_pipeline_m_np_system:baileyville_ma_st_stephen_n_b:north",
+    "rank5_m3d_2026": 4813464.08839779,
+    "rank5_m3d_2019": 4262801.104972376,
+    "rank5_days_2026": 181,
+    "pipelines": 5
+   },
+   "spec": [],
+   "tables": [
+    "cer_pipeline_throughput"
+   ],
+   "careful": "The Canada Energy Regulator's pipeline throughput, the gas pipelines it regulates, each one's key point and direction with the most gas in January to June 2026, the mean day (cubic metres a day), against the same key point in January to June 2019. A pipeline's flow differs along its length.",
+   "note": ""
+  }
+ ]
+}

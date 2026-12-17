@@ -1,0 +1,34 @@
+# Chain 920, q1279: Which Brazilian state has the most solar capacity in ANEEL's register of October 2026, and how much of Brazil's solar is it?
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:32:14Z
+# Careful: ANEEL's SIGA register of 24 October 2026, solar photovoltaic plants (UFV) in operation, operating capacity by each plant's main state; central generation only: rooftop and other small distributed solar is another ANEEL dataset and is not here.
+# aneel_siga_plants: Retrieved: 20261024T073934Z (UTC) by warehouse/connectors/aneel_siga.py; the file retrieved 2026-10-24T06:57:16Z
+# aneel_siga_plants: Source: aneel:siga Agencia Nacional de Energia Eletrica (ANEEL), SIGA - Sistema de Informacoes de Geracao da ANEEL (open data portal), https://dadosabertos.aneel.gov.br/dataset/siga-sistema-de-informacoes-de-geracao-da-aneel
+# aneel_siga_plants: File holds 25042 rows, one snapshot; the previous file held 25042 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+aneel_siga_plants,aneel:BR-MG,solar_operating_mw,2026-10-24T00:00:00Z,8767.484,"BR-MG: solar plants in operation, operating capacity (MW)",BR-MG
+aneel_siga_plants,aneel:BR-BA,solar_operating_mw,2026-10-24T00:00:00Z,3057.064,"BR-BA: solar plants in operation, operating capacity (MW)",BR-BA
+aneel_siga_plants,aneel:BR-PI,solar_operating_mw,2026-10-24T00:00:00Z,2404.249,"BR-PI: solar plants in operation, operating capacity (MW)",BR-PI
+aneel_siga_plants,aneel:BR-CE,solar_operating_mw,2026-10-24T00:00:00Z,2297.901,"BR-CE: solar plants in operation, operating capacity (MW)",BR-CE
+aneel_siga_plants,aneel:BR-RN,solar_operating_mw,2026-10-24T00:00:00Z,2113.22,"BR-RN: solar plants in operation, operating capacity (MW)",BR-RN
+aneel_siga_plants,aneel:BR-PE,solar_operating_mw,2026-10-24T00:00:00Z,1505.193,"BR-PE: solar plants in operation, operating capacity (MW)",BR-PE
+aneel_siga_plants,aneel:BR-SP,solar_operating_mw,2026-10-24T00:00:00Z,1222.82,"BR-SP: solar plants in operation, operating capacity (MW)",BR-SP
+aneel_siga_plants,aneel:BR-MS,solar_operating_mw,2026-10-24T00:00:00Z,904.869,"BR-MS: solar plants in operation, operating capacity (MW)",BR-MS
+aneel_siga_plants,aneel:BR-PB,solar_operating_mw,2026-10-24T00:00:00Z,714.716,"BR-PB: solar plants in operation, operating capacity (MW)",BR-PB
+aneel_siga_plants,aneel:BR-GO,solar_operating_mw,2026-10-24T00:00:00Z,365.202,"BR-GO: solar plants in operation, operating capacity (MW)",BR-GO
+aneel_siga_plants,aneel:BR-RS,solar_operating_mw,2026-10-24T00:00:00Z,66.196,"BR-RS: solar plants in operation, operating capacity (MW)",BR-RS
+aneel_siga_plants,aneel:BR-ES,solar_operating_mw,2026-10-24T00:00:00Z,35.903999999999996,"BR-ES: solar plants in operation, operating capacity (MW)",BR-ES
+aneel_siga_plants,aneel:BR-PR,solar_operating_mw,2026-10-24T00:00:00Z,33.125,"BR-PR: solar plants in operation, operating capacity (MW)",BR-PR
+aneel_siga_plants,aneel:BR-SC,solar_operating_mw,2026-10-24T00:00:00Z,28.921,"BR-SC: solar plants in operation, operating capacity (MW)",BR-SC
+aneel_siga_plants,aneel:BR-MT,solar_operating_mw,2026-10-24T00:00:00Z,27.787,"BR-MT: solar plants in operation, operating capacity (MW)",BR-MT
+aneel_siga_plants,aneel:BR-PA,solar_operating_mw,2026-10-24T00:00:00Z,18.05,"BR-PA: solar plants in operation, operating capacity (MW)",BR-PA
+aneel_siga_plants,aneel:BR-RO,solar_operating_mw,2026-10-24T00:00:00Z,17.695,"BR-RO: solar plants in operation, operating capacity (MW)",BR-RO
+aneel_siga_plants,aneel:BR-RJ,solar_operating_mw,2026-10-24T00:00:00Z,6.8919999999999995,"BR-RJ: solar plants in operation, operating capacity (MW)",BR-RJ
+aneel_siga_plants,aneel:BR-TO,solar_operating_mw,2026-10-24T00:00:00Z,6.275,"BR-TO: solar plants in operation, operating capacity (MW)",BR-TO
+aneel_siga_plants,aneel:BR-AL,solar_operating_mw,2026-10-24T00:00:00Z,4.943,"BR-AL: solar plants in operation, operating capacity (MW)",BR-AL
+aneel_siga_plants,aneel:BR-MA,solar_operating_mw,2026-10-24T00:00:00Z,4.421,"BR-MA: solar plants in operation, operating capacity (MW)",BR-MA
+aneel_siga_plants,aneel:BR-AP,solar_operating_mw,2026-10-24T00:00:00Z,4.039,"BR-AP: solar plants in operation, operating capacity (MW)",BR-AP
+aneel_siga_plants,aneel:BR-AM,solar_operating_mw,2026-10-24T00:00:00Z,3.7680000000000002,"BR-AM: solar plants in operation, operating capacity (MW)",BR-AM
+aneel_siga_plants,aneel:BR-RR,solar_operating_mw,2026-10-24T00:00:00Z,2.1,"BR-RR: solar plants in operation, operating capacity (MW)",BR-RR
+aneel_siga_plants,aneel:BR-DF,solar_operating_mw,2026-10-24T00:00:00Z,0.912,"BR-DF: solar plants in operation, operating capacity (MW)",BR-DF
+aneel_siga_plants,aneel:BR-SE,solar_operating_mw,2026-10-24T00:00:00Z,0.8,"BR-SE: solar plants in operation, operating capacity (MW)",BR-SE
+aneel_siga_plants,aneel:BR-AC,solar_operating_mw,2026-10-24T00:00:00Z,0.715,"BR-AC: solar plants in operation, operating capacity (MW)",BR-AC

@@ -1,0 +1,44 @@
+# Chain 920, q1269: How much gasoline did America hold in its tanks in the week of 4 December 2026, against the same week of each year held?
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:32:14Z
+# Careful: EIA's weekly petroleum status, total motor gasoline stocks (finished gasoline and blending components), thousand barrels, the week ending in ISO week 49 of each year (4 December in 2026).
+# eia_petroleum_stocks_weekly: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_petroleum_stocks_weekly: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_petroleum_stocks_weekly: Source: eia:petroleum/stoc/wstk Weekly Petroleum Status Report: stocks, https://www.eia.gov/petroleum/supply/weekly/
+table,entity,variable,ts_utc,value,role,label
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,1990-12-07T00:00:00Z,220010.0,"US total motor gasoline stocks, the week ending (thousand barrels)",1990
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,1991-12-06T00:00:00Z,212278.0,"US total motor gasoline stocks, the week ending (thousand barrels)",1991
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,1992-12-04T00:00:00Z,212367.0,"US total motor gasoline stocks, the week ending (thousand barrels)",1992
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,1993-12-10T00:00:00Z,222110.0,"US total motor gasoline stocks, the week ending (thousand barrels)",1993
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,1994-12-09T00:00:00Z,212280.0,"US total motor gasoline stocks, the week ending (thousand barrels)",1994
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,1995-12-08T00:00:00Z,196587.0,"US total motor gasoline stocks, the week ending (thousand barrels)",1995
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,1996-12-06T00:00:00Z,194748.0,"US total motor gasoline stocks, the week ending (thousand barrels)",1996
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,1997-12-05T00:00:00Z,198579.0,"US total motor gasoline stocks, the week ending (thousand barrels)",1997
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,1998-12-04T00:00:00Z,208189.0,"US total motor gasoline stocks, the week ending (thousand barrels)",1998
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,1999-12-10T00:00:00Z,195581.0,"US total motor gasoline stocks, the week ending (thousand barrels)",1999
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2000-12-08T00:00:00Z,196568.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2000
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2001-12-07T00:00:00Z,211201.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2001
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2002-12-06T00:00:00Z,203240.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2002
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2003-12-05T00:00:00Z,200472.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2003
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2004-12-03T00:00:00Z,208096.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2004
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2005-12-09T00:00:00Z,204375.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2005
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2006-12-08T00:00:00Z,199857.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2006
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2007-12-07T00:00:00Z,202241.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2007
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2008-12-05T00:00:00Z,202664.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2008
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2009-12-04T00:00:00Z,216334.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2009
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2010-12-10T00:00:00Z,214773.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2010
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2011-12-09T00:00:00Z,218818.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2011
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2012-12-07T00:00:00Z,217115.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2012
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2013-12-06T00:00:00Z,219149.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2013
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2014-12-05T00:00:00Z,216764.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2014
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2015-12-04T00:00:00Z,217653.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2015
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2016-12-09T00:00:00Z,230045.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2016
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2017-12-08T00:00:00Z,226546.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2017
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2018-12-07T00:00:00Z,228337.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2018
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2019-12-06T00:00:00Z,234768.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2019
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2020-12-04T00:00:00Z,237859.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2020
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2021-12-10T00:00:00Z,218585.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2021
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2022-12-09T00:00:00Z,223583.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2022
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2023-12-08T00:00:00Z,224013.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2023
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2024-12-06T00:00:00Z,219689.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2024
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2025-12-05T00:00:00Z,220819.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2025
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2026-12-04T00:00:00Z,223235.0,"US total motor gasoline stocks, the week ending (thousand barrels)",2026

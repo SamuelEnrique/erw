@@ -1,0 +1,40 @@
+# Chain 920, q1275: How hard did Britain's nuclear power stations run in 2025, against 2015?
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:32:14Z
+# Careful: DESNZ, DUKES table 5.10, the load factor of nuclear stations: what they made over what they could have made running all year at their capacity; the UK's stations. The table does not say which station made less, or why.
+# desnz_uk_plant_loads_annual: Retrieved: 20261025T193019Z (UTC) by warehouse/connectors/desnz_dukes_plant_loads.py; the workbook retrieved 2026-10-25T19:27:58Z; last modified 2026-07-29T17:20:11Z
+# desnz_uk_plant_loads_annual: Source: desnz:dukes_5_10_plant_loads Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.10, Plant loads, demand and efficiency of major power producers
+# desnz_uk_plant_loads_annual: File holds 425 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,1996-01-01T00:00:00Z,76.5,UK nuclear stations' load factor (percent),1996
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,1997-01-01T00:00:00Z,79.1,UK nuclear stations' load factor (percent),1997
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,1998-01-01T00:00:00Z,80.1,UK nuclear stations' load factor (percent),1998
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,1999-01-01T00:00:00Z,77.5,UK nuclear stations' load factor (percent),1999
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2000-01-01T00:00:00Z,70.5,UK nuclear stations' load factor (percent),2000
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2001-01-01T00:00:00Z,76.1,UK nuclear stations' load factor (percent),2001
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2002-01-01T00:00:00Z,75.1,UK nuclear stations' load factor (percent),2002
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2003-01-01T00:00:00Z,77.84,UK nuclear stations' load factor (percent),2003
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2004-01-01T00:00:00Z,71.75,UK nuclear stations' load factor (percent),2004
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2005-01-01T00:00:00Z,72.4,UK nuclear stations' load factor (percent),2005
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2006-01-01T00:00:00Z,69.27,UK nuclear stations' load factor (percent),2006
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2007-01-01T00:00:00Z,59.55,UK nuclear stations' load factor (percent),2007
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2008-01-01T00:00:00Z,49.43,UK nuclear stations' load factor (percent),2008
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2009-01-01T00:00:00Z,65.62,UK nuclear stations' load factor (percent),2009
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2010-01-01T00:00:00Z,59.32,UK nuclear stations' load factor (percent),2010
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2011-01-01T00:00:00Z,66.45,UK nuclear stations' load factor (percent),2011
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2012-01-01T00:00:00Z,70.65,UK nuclear stations' load factor (percent),2012
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2013-01-01T00:00:00Z,73.76,UK nuclear stations' load factor (percent),2013
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2014-01-01T00:00:00Z,66.62,UK nuclear stations' load factor (percent),2014
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2015-01-01T00:00:00Z,75.1,UK nuclear stations' load factor (percent),2015
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2016-01-01T00:00:00Z,80.09,UK nuclear stations' load factor (percent),2016
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2017-01-01T00:00:00Z,78.75,UK nuclear stations' load factor (percent),2017
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2018-01-01T00:00:00Z,72.85,UK nuclear stations' load factor (percent),2018
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2019-01-01T00:00:00Z,62.9,UK nuclear stations' load factor (percent),2019
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2020-01-01T00:00:00Z,57.19,UK nuclear stations' load factor (percent),2020
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2021-01-01T00:00:00Z,56.82,UK nuclear stations' load factor (percent),2021
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2022-01-01T00:00:00Z,72.15,UK nuclear stations' load factor (percent),2022
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2023-01-01T00:00:00Z,72.37,UK nuclear stations' load factor (percent),2023
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2024-01-01T00:00:00Z,72.26,UK nuclear stations' load factor (percent),2024
+desnz_uk_plant_loads_annual,desnz_pl:nuclear,load_factor,2025-01-01T00:00:00Z,64.04,UK nuclear stations' load factor (percent),2025
+desnz_uk_plant_loads_annual,desnz_pl:ccgt,load_factor,2015-01-01T00:00:00Z,32.11,UK combined-cycle gas stations' load factor (percent),ccgt 2015
+desnz_uk_plant_loads_annual,desnz_pl:ccgt,load_factor,2024-01-01T00:00:00Z,27.5,UK combined-cycle gas stations' load factor (percent),ccgt 2024
+desnz_uk_plant_loads_annual,desnz_pl:ccgt,load_factor,2025-01-01T00:00:00Z,29.66,UK combined-cycle gas stations' load factor (percent),ccgt 2025

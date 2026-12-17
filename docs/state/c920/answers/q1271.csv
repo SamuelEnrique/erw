@@ -1,0 +1,48 @@
+# Chain 920, q1271: In which state did power plants pay the most for the natural gas delivered to them in 2025, and in which the least?
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:32:14Z
+# Careful: EIA-923 Schedule 2, every natural gas delivery of 2025 with a cost, weighted by its MMBtu, by the plant's state; EIA withholds the cost of non-regulated plants' deliveries, about half the gas, so a state's figure is mostly its regulated utilities'.
+# eia923_fuel_receipts: Retrieved: 20261023T064121Z (UTC) by warehouse/connectors/eia923_receipts.py
+# eia923_fuel_receipts: Source: eia:eia923:fuel_receipts U.S. Energy Information Administration, Form EIA-923, Schedule 2 (page 5, fuel receipts and costs), https://www.eia.gov/electricity/data/eia923/
+# eia923_fuel_receipts: File holds 36733 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia923_fuel_receipts,eia923r:AK,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,6.396620902261389,"AK: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",AK
+eia923_fuel_receipts,eia923r:NC,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,5.486976491467782,"NC: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",NC
+eia923_fuel_receipts,eia923r:MA,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,5.234413705567229,"MA: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",MA
+eia923_fuel_receipts,eia923r:MD,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,4.970126640504264,"MD: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",MD
+eia923_fuel_receipts,eia923r:FL,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,4.828828355235155,"FL: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",FL
+eia923_fuel_receipts,eia923r:CA,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,4.665585156340687,"CA: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",CA
+eia923_fuel_receipts,eia923r:NE,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,4.6156830642915585,"NE: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",NE
+eia923_fuel_receipts,eia923r:SC,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,4.529644742439472,"SC: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",SC
+eia923_fuel_receipts,eia923r:GA,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,4.369411187588271,"GA: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",GA
+eia923_fuel_receipts,eia923r:KS,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,4.341686237222781,"KS: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",KS
+eia923_fuel_receipts,eia923r:KY,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,4.223554193292384,"KY: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",KY
+eia923_fuel_receipts,eia923r:VA,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,4.16406304918487,"VA: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",VA
+eia923_fuel_receipts,eia923r:NY,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,4.083863860318926,"NY: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",NY
+eia923_fuel_receipts,eia923r:AL,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,4.080077742850743,"AL: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",AL
+eia923_fuel_receipts,eia923r:MN,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,4.0402312380230265,"MN: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",MN
+eia923_fuel_receipts,eia923r:TN,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.9469078432178155,"TN: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",TN
+eia923_fuel_receipts,eia923r:IL,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.9134215798995884,"IL: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",IL
+eia923_fuel_receipts,eia923r:LA,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.907085413276614,"LA: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",LA
+eia923_fuel_receipts,eia923r:IN,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.8531163141790334,"IN: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",IN
+eia923_fuel_receipts,eia923r:MO,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.834144973693678,"MO: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",MO
+eia923_fuel_receipts,eia923r:AR,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.7645217728513756,"AR: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",AR
+eia923_fuel_receipts,eia923r:MS,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.7359741401997453,"MS: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",MS
+eia923_fuel_receipts,eia923r:OK,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.6862794241101113,"OK: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",OK
+eia923_fuel_receipts,eia923r:WI,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.67233033744233,"WI: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",WI
+eia923_fuel_receipts,eia923r:MI,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.668484280723986,"MI: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",MI
+eia923_fuel_receipts,eia923r:CO,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.546297764323995,"CO: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",CO
+eia923_fuel_receipts,eia923r:OH,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.474128710596492,"OH: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",OH
+eia923_fuel_receipts,eia923r:NV,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.45701888199933,"NV: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",NV
+eia923_fuel_receipts,eia923r:UT,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.446732883605407,"UT: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",UT
+eia923_fuel_receipts,eia923r:WA,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.2442629748969956,"WA: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",WA
+eia923_fuel_receipts,eia923r:WV,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.1714337811114426,"WV: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",WV
+eia923_fuel_receipts,eia923r:WY,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.1104239164453484,"WY: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",WY
+eia923_fuel_receipts,eia923r:IA,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,3.0094452974287345,"IA: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",IA
+eia923_fuel_receipts,eia923r:TX,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,2.990585398566803,"TX: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",TX
+eia923_fuel_receipts,eia923r:ID,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,2.9113091041310226,"ID: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",ID
+eia923_fuel_receipts,eia923r:SD,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,2.9052422623777834,"SD: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",SD
+eia923_fuel_receipts,eia923r:AZ,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,2.8395876965462543,"AZ: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",AZ
+eia923_fuel_receipts,eia923r:ND,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,2.7567539872431595,"ND: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",ND
+eia923_fuel_receipts,eia923r:NM,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,2.2580083467065024,"NM: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",NM
+eia923_fuel_receipts,eia923r:OR,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,2.1769138466873,"OR: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",OR
+eia923_fuel_receipts,eia923r:MT,gas_cost_usd_mmbtu_2025,2025-01-01T00:00:00Z,1.8414228816450524,"MT: natural gas delivered to power plants in 2025, cost weighted by MMBtu (USD per MMBtu)",MT
