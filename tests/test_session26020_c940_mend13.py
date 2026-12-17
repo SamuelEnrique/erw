@@ -910,5 +910,15 @@ class TestMendNinety(unittest.TestCase):  # session 26023, rows with no service 
         self.assertEqual(r["250"]["x_service_date_words"], "")
 
 
+class TestMendNinetyOne(unittest.TestCase):  # session 26023, rows with no service date whose figure a year follows
+    def test_a_forecast_year_before_the_measure_dates_the_figure(self):  # FirstEnergy's FactBook of 28 April 2026
+        r, _ = read(find("firstenergy", "2035F Contracted demand of 4.3 GW", filed="2026-04-28"))
+        self.assertEqual((r["4.3"]["x_service_date_words"], r["4.3"]["x_service_year"]), ("2035F", "2035"))
+
+    def test_between_now_and_a_year_dates_the_figure(self):  # PPL's 10-K of 28 February 2025
+        r, _ = read(find("ppl", "increases by 2,000 megawatts between now and 2032", filed="2025-02-28"))
+        self.assertEqual((r["2,000"]["x_service_date_words"], r["2,000"]["x_service_year"]), ("between now and 2032", "2032"))
+
+
 if __name__ == "__main__":
     unittest.main()

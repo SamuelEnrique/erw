@@ -1,0 +1,40 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+_ TestMendNinetyOne.test_a_forecast_year_before_the_measure_dates_the_figure __
+
+self = <test_session26020_c940_mend13.TestMendNinetyOne testMethod=test_a_forecast_year_before_the_measure_dates_the_figure>
+
+    def test_a_forecast_year_before_the_measure_dates_the_figure(self):  # FirstEnergy's FactBook of 28 April 2026
+        r, _ = read(find("firstenergy", "2035F Contracted demand of 4.3 GW", filed="2026-04-28"))
+>       self.assertEqual((r["4.3"]["x_service_date_words"], r["4.3"]["x_service_year"]), ("2035F", "2035"))
+E       AssertionError: Tuples differ: ('', '') != ('2035F', '2035')
+E       
+E       First differing element 0:
+E       ''
+E       '2035F'
+E       
+E       - ('', '')
+E       + ('2035F', '2035')
+
+tests\test_session26020_c940_mend13.py:916: AssertionError
+_______ TestMendNinetyOne.test_between_now_and_a_year_dates_the_figure ________
+
+self = <test_session26020_c940_mend13.TestMendNinetyOne testMethod=test_between_now_and_a_year_dates_the_figure>
+
+    def test_between_now_and_a_year_dates_the_figure(self):  # PPL's 10-K of 28 February 2025
+        r, _ = read(find("ppl", "increases by 2,000 megawatts between now and 2032", filed="2025-02-28"))
+>       self.assertEqual((r["2,000"]["x_service_date_words"], r["2,000"]["x_service_year"]), ("between now and 2032", "2032"))
+E       AssertionError: Tuples differ: ('', '') != ('between now and 2032', '2032')
+E       
+E       First differing element 0:
+E       ''
+E       'between now and 2032'
+E       
+E       - ('', '')
+E       + ('between now and 2032', '2032')
+
+tests\test_session26020_c940_mend13.py:920: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendNinetyOne::test_a_forecast_year_before_the_measure_dates_the_figure
+FAILED tests/test_session26020_c940_mend13.py::TestMendNinetyOne::test_between_now_and_a_year_dates_the_figure
+2 failed, 154 deselected in 0.33s

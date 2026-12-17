@@ -936,6 +936,13 @@ def rows_of(rec, ops, ul, par):
                           r"(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+)?((?:19|20)\d\d))\b", s[b:b + 200])
             if sd:
                 date_words, year = sd.group(1), sd.group(2)
+        if not date_words:  # session 26023 (mend 91): "2035F Contracted demand of 4.3 GW"; "between now and 2032"
+            fy = re.search(r"\b(((?:19|20)\d\d)F)\s+(?:[A-Za-z-]+\s+){0,2}demand\s+of\s*[+~]?\s*$", before[-60:])
+            bn = re.match(r"\s*(?:megawatts|MWs?|GWs?|gigawatts)?\s*(between now and\s+((?:19|20)\d\d))\b", after)
+            if fy:
+                date_words, year = fy.group(1), fy.group(2)
+            elif bn:
+                date_words, year = bn.group(1), bn.group(2)
         if not date_words:  # session 26023 (mend 70): "growth through 2033 of +4,000MW"
             pd = re.search(r"\b((?:by|through)\s+((?:19|20)\d\d))\s+of\s*[+~]?\s*$", before[-40:], re.I)
             if pd:
