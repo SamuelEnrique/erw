@@ -109,7 +109,8 @@ with the SEC connector's contact string to read.
    the parent's, when it has one; else blank. The grid is an ISO or RTO the sentence names; else the named company's
    balancing authority in EIA-861; else the parent's, when it has one. Each says which basis it used. Chain 940's
    changes below add further bases (a state commission, a place with its postal code, the text read before the
-   sentence, a list's heading, the state's companies' one balancing authority); the basis column names each.
+   sentence, a list's heading, the state's companies' one balancing authority); the basis column names each, and an ISO
+   named only in the text read before the sentence is said so (mend 137).
 7. **Which load.** `x_load_kind` says what the figure's own words call it: data centers; not data centers (other
    industrial sectors, crypto-mining, "non-data center customers", looked for first); or large load, with whether the
    sentence names data centers elsewhere. Oncor's queue, for one, is stated as two figures, data centers and other

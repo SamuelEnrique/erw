@@ -8,7 +8,7 @@ readers judged one figure of a sentence and others another. This settles each se
   1. a hand entry (HAND below) wins: the Known limits list's own kinds, and Q7's default;
   2. otherwise the newest read's verdict (reads are numbered in order; a read after a mend
      reads the table as it stands); a sentence whose newest read found a fault ("wrong",
-     "not right") and which gives a row on the table named (default table136) is "mended":
+     "not right") and which gives a row on the table named (default table137) is "mended":
      a sentence that gives a row is no longer drawn as dropped, so no later read could see it;
      any other sentence that gives a row on that table now is "a row now" (its row is read
      with the kept rows).
@@ -77,7 +77,7 @@ def reads():
 
 
 def main():
-    table = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "runs", "c940", "table136")
+    table = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "runs", "c940", "table137")
     tf = os.path.join(table, "large_load_utility_filings.csv")
     rowed = {r["x_sentence_sha1"] for r in csv.DictReader(l for l in open(tf, encoding="utf-8") if not l.startswith("#"))}
     by, meta = reads()

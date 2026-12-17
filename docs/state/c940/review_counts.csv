@@ -1,6 +1,6 @@
 # Chain 940: every figure of docs/reviews/review-2026-12-17-large-load.md, counted again from CSV files by runs/c940/review_counts.py; 'how' names the file and the count.
 figure,value,how
-table rows,988,rows of runs/c940/table136/large_load_utility_filings.csv
+table rows,988,rows of runs/c940/table137/large_load_utility_filings.csv
 "table rows, status asked",358,by status
 "table rows, status in study",45,by status
 "table rows, status under agreement",369,by status
@@ -28,8 +28,8 @@ settled dropped sentences: a row now,10,verdict == a row now
 settled dropped sentences: not sure,0,verdict == not sure
 settled dropped sentences: wrong,0,verdict == wrong
 settled dropped sentences: not right,0,verdict == not right
-generic reader's rows found again in the kept text,751,runs/c940/table136.verify.out (verify_rows.py)
-generic reader's rows not found again,0,runs/c940/table136.verify.out (verify_rows.py)
+generic reader's rows found again in the kept text,751,runs/c940/table137.verify.out (verify_rows.py)
+generic reader's rows not found again,0,runs/c940/table137.verify.out (verify_rows.py)
 "parents, coverage state none named",19,coverage.csv by state
 "parents, coverage state not read",1,coverage.csv by state
 "parents, coverage state rows",32,coverage.csv by state
@@ -438,6 +438,7 @@ mend 133: rows of table132 not in table133,3,"runs/c940/table132 and table133 (n
 mend 134: rows of table133 not in table134,0,"runs/c940/table133 and table134 (not in git), rows by parent, date, MW, status and measure words"
 mend 135: rows of table134 not in table135,0,"runs/c940/table134 and table135 (not in git), rows by parent, date, MW, status and measure words"
 mend 136: rows of table135 not in table136,0,"runs/c940/table135 and table136 (not in git), rows by parent, date, MW, status and measure words"
+mend 137: rows of table136 not in table137,0,"runs/c940/table136 and table137 (not in git), rows by parent, date, MW, status and measure words"
 rows of chain 900's readers whose first id repeats (the validator's block),8,"the id rule before session 26019, recomputed"
 coverage state of Central Hudson Gas & Electric Corp,none named,coverage.csv
 coverage state of El Paso Electric Co,not read,coverage.csv
@@ -559,6 +560,6 @@ tests of mend 130,2,"tests/test_session26020_c940_mend13.py, class TestMendHundr
 tests of mend 131,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredThirtyOne"
 tests of mend 132,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredThirtyTwo"
 tests of mend 133,1,"tests/test_session26020_c940_mend13.py, class TestMendHundredThirtyThree"
-tests of mend 135,3,"tests/test_session26020_c940_mend13.py, class TestMendHundredThirtyFive"
+tests of mend 135,5,"tests/test_session26020_c940_mend13.py, class TestMendHundredThirtyFive"
 tests of mend 134,1,"tests/test_session24115_c925_table.py, test_index_not_answered_is_failed"
 tests passed (chain 925's and 940's),343,runs/c940/tests_final.out

@@ -264,7 +264,8 @@ def main():
                          ("table132", "table133", "mend 133: rows of table132 not in table133"),
                          ("table133", "table134", "mend 134: rows of table133 not in table134"),
                          ("table134", "table135", "mend 135: rows of table134 not in table135"),
-                         ("table135", "table136", "mend 136: rows of table135 not in table136")):
+                         ("table135", "table136", "mend 136: rows of table135 not in table136"),
+                         ("table136", "table137", "mend 137: rows of table136 not in table137")):
         pa, pb = (os.path.join(HERE, x, "large_load_utility_filings.csv") for x in (a_, b_))
         if os.path.exists(pa) and os.path.exists(pb):
             ka, kb = keyset(pa), keyset(pb)

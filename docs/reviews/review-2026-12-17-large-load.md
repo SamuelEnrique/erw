@@ -37,6 +37,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 21:29 UTC
+
+- **C940-333, grids against states and where an ISO is named (table136; `runs/c940/probe_ns/grid_state.out`, `runs/c940/grid_named_where.py`, `runs/c940/probe_ns/grid_named_where.out`); mend 137; table137 written.**
+  - Grid by state: each state's rows carry its grid (TX ERCOT, CA CISO, MI and WI MISO, MT NWMT, WY WACM, AZ AZPS and TEPC, OR PGE, WA AVA). KY's one PJM row is Kentucky Power's (PJM in EIA-861), the other six LG&E and KU's (LGEE). ND and SD rows are all MDU's: Montana-Dakota Utilities has three balancing authorities in EIA-861 (MISO, SWPP, WACM), so 33 have no grid and 17 read MISO by name.
+  - Not right, mended (33 rows, a basis only): the reader looks for an ISO in the sentence and the text read before it together, and called both "named in the sentence". 90 rows had that basis on table136; for 33 the ISO is named only before the sentence. Each grid is right: MDU's 17 ("Applied Digital's load is purchased from the MISO market"), Oncor's 12 and AEP Texas's 2 (ERCOT's Batch Zero process), Evergy's 2 ("record peak demand for both Evergy and the Southwest Power Pool").
+  - **Mend 137** (`runs/c925/large_load_rows.py`): the basis is "named in the text read before it" when the ISO is not in the sentence; mend 100's rule (a grid named gives its one state) reads both. Tests `TestMendHundredThirtySeven` (2: MDU's MISO before the sentence, which fails before the mend, and CenterPoint's ERCOT in it); mend 86's Evergy test had asserted "named in the sentence" for a release whose SPP is in the quote before the sentence, and now asserts the new basis.
+  - **table137**, under `lock.py run` at 21:28 UTC: 988 rows (19 "none named"), 751 found again, validator PASS; sha256 15288770cf183dcc07d77c379529ca6530f4f83d471bf9f1f49617ee0d28b96a, copied to the main checkout's `warehouse/output/analysis_internal/`. Against table136: no row gone or new; 33 fields changed, each `x_grid_basis` of the 33 rows above (`runs/c940/probe_ns/diff_fields_136_137.out`). Settled unchanged (751: 576 right, 128 Known limits, 47 not sure). Chain 925's and 940's tests: 356 passed (`runs/c940/tests_c333.out`); tree tests 40 passed, 6 skipped.
+
 ## 21:26 UTC
 
 - **C940-332, ranged rows (`runs/c940/range_check.py`, `runs/c940/probe_ns/range_check.out`; table136): 24, no change.**
