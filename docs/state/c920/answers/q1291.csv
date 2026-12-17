@@ -1,5 +1,5 @@
 # Chain 920, q1291: How much crude oil did the US import from Mexico from January to September 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:54:31Z
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:58:32Z
 # Careful: EIA's US crude oil imports by country of origin, thousand barrels a day, the day-weighted mean of January to September of each year from 1973; 2026's months are preliminary.
 # eia_crude_imports_by_country: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
 # eia_crude_imports_by_country: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

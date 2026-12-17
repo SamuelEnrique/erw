@@ -133,7 +133,7 @@ def main():
     d = read(T, usecols=SER); p_ = d.entity.str.split(":")
     d["st"] = p_.str[2]; d["sec"] = p_.str[3]; d["y"] = d.ts_utc.str[:4]; d["m"] = d.ts_utc.str[5:7]; d["v"] = num(d.value)
     d = d[(d.sec == "RES") & d.st.isin(ST51 + ["US"]) & d.y.isin(["2019", "2026"]) & (d.m <= "09") & d.v.notna()]
-    sl = d[d.variable == "retail_sales"].groupby(["st", "y"]).v.sum()
+    sl = d[d.variable == "retail_sales"].groupby(["st", "y"]).v.agg(["sum", "size"]); sl = sl[sl["size"] == 9]["sum"]
     cu = d[d.variable == "customers"].groupby(["st", "y"]).v.agg(["mean", "size"])
     per = {k: float(1000 * sl[k] / cu.loc[k, "mean"]) for k in sl.index if k in cu.index and cu.loc[k, "size"] == 9}
     st = [x for x in ST51 if (x, "2019") in per and (x, "2026") in per]
@@ -144,18 +144,18 @@ def main():
                "", [], rows, [T],
                "EIA's retail sales of electricity to the residential sector by state, January to September, over the mean of the nine months' residential customers: "
                "kilowatt-hours a home. Weather moves it: a hot summer or a cold winter raises it. A change in how a state's utilities count customers moves it too.")
-    set_("q1281", f, "states", len(st)); set_("q1281", f, "states_more", sum(1 for x in st if ch[x] > 0))
+    set_("q1281", f, "states_short", " ".join(x for x in ST51 if x not in st)); set_("q1281", f, "states", len(st)); set_("q1281", f, "states_more", sum(1 for x in st if ch[x] > 0))
     for i, x in enumerate(o[:3]):
         set_("q1281", f, f"rise{i + 1}", x); set_("q1281", f, f"rise{i + 1}_kwh", ch[x]); set_("q1281", f, f"rise{i + 1}_pct", g[x]); set_("q1281", f, f"rise{i + 1}_2026", per[(x, "2026")]); set_("q1281", f, f"rise{i + 1}_2019", per[(x, "2019")])
     set_("q1281", f, "fall1", o[-1]); set_("q1281", f, "fall1_kwh", ch[o[-1]]); set_("q1281", f, "fall1_pct", g[o[-1]])
     set_("q1281", f, "most_pct", first_max(g)); set_("q1281", f, "most_pct_value", g[first_max(g)])
     set_("q1281", f, "us_2019", per[("US", "2019")]); set_("q1281", f, "us_2026", per[("US", "2026")]); set_("q1281", f, "us_change_pct", pc(per[("US", "2026")], per[("US", "2019")]))
     set_("q1281", f, "oh_2019", per[("OH", "2019")]); set_("q1281", f, "oh_2026", per[("OH", "2026")])
-    A["q1281"]["sentence"] = (f"In {f['states_more']} of the 50 states and DC the average home used more electricity from January to September 2026 than in the same months of 2019. "
+    A["q1281"]["sentence"] = (f"In {f['states_more']} of the {len(st)} states with every month held (DC counted as one; Colorado and New Mexico lack a month of 2026) the average home used more electricity from January to September 2026 than in the same months of 2019. "
                               f"Utah's rose the most, {ch['UT']:,.0f} kWh ({g['UT']:.0f}%), to {per[('UT', '2026')]:,.0f}; then Arizona's and New Hampshire's. Across the country the "
-                              f"average home used {per[('US', '2026')]:,.0f} kWh, {f['us_change_pct']:.0f}% more than in 2019 ({per[('US', '2019')]:,.0f}). New Mexico's fell the most, "
-                              f"{-g['NM']:.0f}%.")
-    assert o[:3] == ["UT", "AZ", "NH"] and o[-1] == "NM"
+                              f"average home used {per[('US', '2026')]:,.0f} kWh, {f['us_change_pct']:.0f}% more than in 2019 ({per[('US', '2019')]:,.0f}). The District of Columbia's fell "
+                              f"the most, {-g['DC']:.0f}%.")
+    assert o[:3] == ["UT", "AZ", "NH"] and o[-1] == "DC" and f["states_short"] == "CO NM"
 
     # ---------------- q1282
     T = "eia_retail_electricity_prices"

@@ -130,18 +130,18 @@ STATES51 = ("AK", "AL", "AR", "AZ", "CA", "CO", "CT", "DC", "DE", "FL", "GA", "H
 
 # ---------------- BO1. The home in winter
 def q1281():
-    s = collections.defaultdict(float); c = collections.defaultdict(list)
+    s = collections.defaultdict(float); c = collections.defaultdict(list); ns = collections.Counter()
     for r in rows("eia_retail_sales_monthly"):
         p = r["entity"].split(":")
         if p[3] == "RES" and p[2] in STATES51 + ("US",) and r["ts_utc"][:4] in ("2019", "2026") and r["ts_utc"][5:7] <= "09" and flt(r["value"]) is not None:
             if r["variable"] == "retail_sales":
-                s[(p[2], r["ts_utc"][:4])] += float(r["value"])
+                s[(p[2], r["ts_utc"][:4])] += float(r["value"]); ns[(p[2], r["ts_utc"][:4])] += 1
             else:
                 c[(p[2], r["ts_utc"][:4])].append(float(r["value"]))
-    per = {k: 1000 * s[k] / statistics.mean(c[k]) for k in s if len(c[k]) == 9}
+    per = {k: 1000 * s[k] / statistics.mean(c[k]) for k in s if len(c[k]) == 9 and ns[k] == 9}
     st = [x for x in STATES51 if (x, "2019") in per and (x, "2026") in per]
     ch = {x: per[(x, "2026")] - per[(x, "2019")] for x in st}; g = {x: pct(per[(x, "2026")], per[(x, "2019")]) for x in st}
-    put("q1281", "states", len(st)); put("q1281", "states_more", sum(1 for x in st if ch[x] > 0))
+    put("q1281", "states_short", " ".join(x for x in STATES51 if x not in st)); put("q1281", "states", len(st)); put("q1281", "states_more", sum(1 for x in st if ch[x] > 0))
     for i, x in enumerate(order(ch)[:3]):
         put("q1281", f"rise{i + 1}", x); put("q1281", f"rise{i + 1}_kwh", ch[x]); put("q1281", f"rise{i + 1}_pct", g[x]); put("q1281", f"rise{i + 1}_2026", per[(x, "2026")]); put("q1281", f"rise{i + 1}_2019", per[(x, "2019")])
     x = order(ch)[-1]; put("q1281", "fall1", x); put("q1281", "fall1_kwh", ch[x]); put("q1281", "fall1_pct", g[x])

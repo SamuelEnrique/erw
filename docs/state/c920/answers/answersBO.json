@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T03:54:31Z",
+ "built": "2026-12-17T03:58:32Z",
  "tables": {
   "eia_retail_sales_monthly": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
@@ -121,9 +121,10 @@
    "id": "q1281",
    "question": "In how many states did the average home use more electricity from January to September 2026 than in the same months of 2019, and where did use per home rise the most?",
    "status": "answered",
-   "sentence": "In 21 of the 50 states and DC the average home used more electricity from January to September 2026 than in the same months of 2019. Utah's rose the most, 870 kWh (13%), to 7,587; then Arizona's and New Hampshire's. Across the country the average home used 8,295 kWh, 1% more than in 2019 (8,212). New Mexico's fell the most, 34%.",
+   "sentence": "In 21 of the 49 states with every month held (DC counted as one; Colorado and New Mexico lack a month of 2026) the average home used more electricity from January to September 2026 than in the same months of 2019. Utah's rose the most, 870 kWh (13%), to 7,587; then Arizona's and New Hampshire's. Across the country the average home used 8,295 kWh, 1% more than in 2019 (8,212). The District of Columbia's fell the most, 16%.",
    "figures": {
-    "states": 51,
+    "states_short": "CO NM",
+    "states": 49,
     "states_more": 21,
     "rise1": "UT",
     "rise1_kwh": 870.4325365700179,
@@ -140,9 +141,9 @@
     "rise3_pct": 7.951851687434108,
     "rise3_2026": 5906.043383579511,
     "rise3_2019": 5470.997756184845,
-    "fall1": "NM",
-    "fall1_kwh": -2012.2447204629452,
-    "fall1_pct": -33.97866405229843,
+    "fall1": "DC",
+    "fall1_kwh": -1118.29706258658,
+    "fall1_pct": -15.731934481319708,
     "most_pct": "UT",
     "most_pct_value": 12.95908585383463,
     "us_2019": 8212.06734695474,

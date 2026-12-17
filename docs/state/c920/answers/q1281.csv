@@ -1,5 +1,5 @@
 # Chain 920, q1281: In how many states did the average home use more electricity from January to September 2026 than in the same months of 2019, and where did use per home rise the most?
-# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:54:31Z
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:58:32Z
 # Careful: EIA's retail sales of electricity to the residential sector by state, January to September, over the mean of the nine months' residential customers: kilowatt-hours a home. Weather moves it: a hot summer or a cold winter raises it. A change in how a state's utilities count customers moves it too.
 # eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
@@ -15,8 +15,6 @@ eia_retail_sales_monthly,eia:res_kwh_per_home:AZ,kwh_per_home_jan_sep,2019-01-01
 eia_retail_sales_monthly,eia:res_kwh_per_home:AZ,kwh_per_home_jan_sep,2026-01-01T00:00:00Z,10448.694505099878,"Arizona: homes' electricity, January to September, over the mean customers (kWh a home)",AZ 2026
 eia_retail_sales_monthly,eia:res_kwh_per_home:CA,kwh_per_home_jan_sep,2019-01-01T00:00:00Z,4898.979694185823,"California: homes' electricity, January to September, over the mean customers (kWh a home)",CA 2019
 eia_retail_sales_monthly,eia:res_kwh_per_home:CA,kwh_per_home_jan_sep,2026-01-01T00:00:00Z,4752.001444090401,"California: homes' electricity, January to September, over the mean customers (kWh a home)",CA 2026
-eia_retail_sales_monthly,eia:res_kwh_per_home:CO,kwh_per_home_jan_sep,2019-01-01T00:00:00Z,6264.7467655990995,"Colorado: homes' electricity, January to September, over the mean customers (kWh a home)",CO 2019
-eia_retail_sales_monthly,eia:res_kwh_per_home:CO,kwh_per_home_jan_sep,2026-01-01T00:00:00Z,5877.34786497351,"Colorado: homes' electricity, January to September, over the mean customers (kWh a home)",CO 2026
 eia_retail_sales_monthly,eia:res_kwh_per_home:CT,kwh_per_home_jan_sep,2019-01-01T00:00:00Z,6315.289189397819,"Connecticut: homes' electricity, January to September, over the mean customers (kWh a home)",CT 2019
 eia_retail_sales_monthly,eia:res_kwh_per_home:CT,kwh_per_home_jan_sep,2026-01-01T00:00:00Z,6457.233823147089,"Connecticut: homes' electricity, January to September, over the mean customers (kWh a home)",CT 2026
 eia_retail_sales_monthly,eia:res_kwh_per_home:DC,kwh_per_home_jan_sep,2019-01-01T00:00:00Z,7108.452326155183,"the District of Columbia: homes' electricity, January to September, over the mean customers (kWh a home)",DC 2019
@@ -69,8 +67,6 @@ eia_retail_sales_monthly,eia:res_kwh_per_home:NH,kwh_per_home_jan_sep,2019-01-01
 eia_retail_sales_monthly,eia:res_kwh_per_home:NH,kwh_per_home_jan_sep,2026-01-01T00:00:00Z,5906.043383579511,"New Hampshire: homes' electricity, January to September, over the mean customers (kWh a home)",NH 2026
 eia_retail_sales_monthly,eia:res_kwh_per_home:NJ,kwh_per_home_jan_sep,2019-01-01T00:00:00Z,6302.461953549727,"New Jersey: homes' electricity, January to September, over the mean customers (kWh a home)",NJ 2019
 eia_retail_sales_monthly,eia:res_kwh_per_home:NJ,kwh_per_home_jan_sep,2026-01-01T00:00:00Z,6423.703920390599,"New Jersey: homes' electricity, January to September, over the mean customers (kWh a home)",NJ 2026
-eia_retail_sales_monthly,eia:res_kwh_per_home:NM,kwh_per_home_jan_sep,2019-01-01T00:00:00Z,5922.08309710408,"New Mexico: homes' electricity, January to September, over the mean customers (kWh a home)",NM 2019
-eia_retail_sales_monthly,eia:res_kwh_per_home:NM,kwh_per_home_jan_sep,2026-01-01T00:00:00Z,3909.8383766411343,"New Mexico: homes' electricity, January to September, over the mean customers (kWh a home)",NM 2026
 eia_retail_sales_monthly,eia:res_kwh_per_home:NV,kwh_per_home_jan_sep,2019-01-01T00:00:00Z,8645.520386746266,"Nevada: homes' electricity, January to September, over the mean customers (kWh a home)",NV 2019
 eia_retail_sales_monthly,eia:res_kwh_per_home:NV,kwh_per_home_jan_sep,2026-01-01T00:00:00Z,9054.449396520104,"Nevada: homes' electricity, January to September, over the mean customers (kWh a home)",NV 2026
 eia_retail_sales_monthly,eia:res_kwh_per_home:NY,kwh_per_home_jan_sep,2019-01-01T00:00:00Z,5374.042335891214,"New York: homes' electricity, January to September, over the mean customers (kWh a home)",NY 2019

@@ -1,6 +1,6 @@
-q1281 fall1: route 2 'NM'  route 1 'NM'  equal
-q1281 fall1_kwh: route 2 -2012.2447204629452  route 1 -2012.2447204629452  equal
-q1281 fall1_pct: route 2 -33.97866405229843  route 1 -33.97866405229843  equal
+q1281 fall1: route 2 'DC'  route 1 'DC'  equal
+q1281 fall1_kwh: route 2 -1118.2970625865792  route 1 -1118.29706258658  equal
+q1281 fall1_pct: route 2 -15.731934481319698  route 1 -15.731934481319708  equal
 q1281 most_pct: route 2 'UT'  route 1 'UT'  equal
 q1281 most_pct_value: route 2 12.959085853834607  route 1 12.95908585383463  equal
 q1281 oh_2019: route 2 8062.772035340387  route 1 8062.772035340387  equal
@@ -20,8 +20,9 @@ q1281 rise3_2019: route 2 5470.9977561848455  route 1 5470.997756184845  equal
 q1281 rise3_2026: route 2 5906.043383579511  route 1 5906.043383579511  equal
 q1281 rise3_kwh: route 2 435.04562739466564  route 1 435.04562739466655  equal
 q1281 rise3_pct: route 2 7.951851687434086  route 1 7.951851687434108  equal
-q1281 states: route 2 51  route 1 51  equal
+q1281 states: route 2 49  route 1 49  equal
 q1281 states_more: route 2 21  route 1 21  equal
+q1281 states_short: route 2 'CO NM'  route 1 'CO NM'  equal
 q1281 us_2019: route 2 8212.067346954742  route 1 8212.06734695474  equal
 q1281 us_2026: route 2 8294.986656073244  route 1 8294.986656073246  equal
 q1281 us_change_pct: route 2 1.0097251473376145  route 1 1.009725147337659  equal
@@ -449,4 +450,4 @@ q1300 wind_twh_2024: route 2 9.911281  route 1 9.911281  equal
 q1300 wind_twh_2025: route 2 10.542715  route 1 10.542715  equal
 q1300 wind_twh_2026: route 2 10.282662  route 1 10.282662  equal
 q1300 years: route 2 7  route 1 7  equal
-451 figures recounted, 0 differ
+452 figures recounted, 0 differ
