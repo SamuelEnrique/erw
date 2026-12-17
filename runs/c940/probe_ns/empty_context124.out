@@ -1,0 +1,101 @@
+extract records 1383 with no text before 524
+generic rows by text before kept, and state: {('kept', 'no state'): 108, ('empty', 'no state'): 100, ('kept', 'state'): 265, ('empty', 'state'): 273}
+rows with no text before, no state, the company's own: 98
+  aep 2025-07-30 24000 under agreement American Electric Power Co Inc | the parent
+  aep 2025-07-30 24000 under agreement American Electric Power Co Inc | the parent
+  aep 2025-10-29 28000 under agreement American Electric Power Co Inc | the parent
+  aep 2026-02-12 56000 under agreement American Electric Power Co Inc | the parent
+  aep 2026-02-12 28000 under agreement American Electric Power Co Inc | the parent
+  aep 2026-10-28 15000 under agreement American Electric Power Co Inc | the parent
+  aep 2026-10-28 84000 under agreement American Electric Power Co Inc | the parent
+  aes 2024-08-01 1200 not stated AES Corp | the parent
+  aes 2024-08-01 1200 under agreement AES Corp | the parent
+  aes 2024-08-01 3000 asked AES Corp | the parent
+  alliant 2025-11-07 3000 under agreement Alliant Energy Corp | the parent
+  alliant 2025-11-07 900 under agreement Alliant Energy Corp | the parent
+  alliant 2026-05-01 3400 under agreement Alliant Energy Corp | the parent
+  alliant 2026-10-30 3400 under agreement Alliant Energy Corp | the parent
+  ameren 2025-05-05 2500 not stated Ameren Corp | the parent
+  ameren 2025-05-05 1500 not stated Ameren Corp | the parent
+  ameren 2025-08-04 1500 not stated Ameren Corp | the parent
+  ameren 2025-08-04 2500 not stated Ameren Corp | the parent
+  ameren 2025-11-06 2500 not stated Ameren Corp | the parent
+  ameren 2025-11-06 1500 not stated Ameren Corp | the parent
+  ameren 2026-02-18 2500 not stated Ameren Corp | the parent
+  ameren 2026-02-18 1500 not stated Ameren Corp | the parent
+  ameren 2026-05-08 2500 not stated Ameren Corp | the parent
+  ameren 2026-05-08 1500 not stated Ameren Corp | the parent
+  ameren 2026-08-03 2500 not stated Ameren Corp | the parent
+  ameren 2026-08-03 1500 not stated Ameren Corp | the parent
+  ameren 2026-11-06 5000 not stated Ameren Corp | the parent
+  ameren 2026-11-06 6000 not stated Ameren Corp | the parent
+  ameren 2026-11-06 2900 not stated Ameren Corp | the parent
+  brighthorizon 2025-11-05 500 not stated Bright Horizon Energy Corp (Bl | the parent
+  brighthorizon 2025-11-05 2500 asked Bright Horizon Energy Corp (Bl | the parent
+  brighthorizon 2025-11-05 500 not stated Bright Horizon Energy Corp (Bl | the parent
+  brighthorizon 2026-02-04 600 asked Bright Horizon Energy Corp (Bl | the parent
+  brighthorizon 2026-05-06 600 asked Bright Horizon Energy Corp (Bl | the parent
+  brighthorizon 2026-05-06 3000 asked Bright Horizon Energy Corp (Bl | the parent
+  centerpoint 2026-02-19 2500 under agreement CenterPoint Energy Inc | the parent
+  centerpoint 2026-02-19 7500 under agreement CenterPoint Energy Inc | the parent
+  centerpoint 2026-02-19 5000 under agreement CenterPoint Energy Inc | the parent
+  centerpoint 2026-04-23 12000 under agreement CenterPoint Energy Inc | the parent
+  centerpoint 2026-04-23 3500 under agreement CenterPoint Energy Inc | the parent
+  centerpoint 2026-10-27 11000 not stated CenterPoint Energy Inc | the parent
+  centerpoint 2026-10-27 3000 not stated CenterPoint Energy Inc | the parent
+  centerpoint 2026-10-27 8000 not stated CenterPoint Energy Inc | the parent
+  dominion 2024-03-01 8500 in study Dominion Energy Inc | the parent
+  duke 2026-05-05 7600 under agreement Duke Energy Corp | the parent
+  evergy 2026-02-19 1900 under agreement Evergy Inc | the parent
+  evergy 2026-05-07 2500 under agreement Evergy Inc | the parent
+  evergy 2026-08-06 2600 under agreement Evergy Inc | the parent
+  evergy 2026-11-05 2600 under agreement Evergy Inc | the parent
+  firstenergy 2024-11-08 2000 under agreement FirstEnergy Corp | the parent
+  firstenergy 2024-11-08 7000 asked FirstEnergy Corp | the parent
+  firstenergy 2026-02-17 12900 asked FirstEnergy Corp | the parent
+  firstenergy 2026-02-17 4100 under agreement FirstEnergy Corp | the parent
+  firstenergy 2026-06-01 5600 under agreement FirstEnergy Corp | the parent
+  firstenergy 2026-06-01 1350 under agreement FirstEnergy Corp | the parent
+  firstenergy 2026-07-28 6400 under agreement FirstEnergy Corp | the parent
+  northwestern 2025-06-05 150 asked NorthWestern Energy Group Inc | the parent
+  northwestern 2025-06-05 250 asked NorthWestern Energy Group Inc | the parent
+  northwestern 2025-06-05 50 asked NorthWestern Energy Group Inc | the parent
+  northwestern 2025-06-05 75 asked NorthWestern Energy Group Inc | the parent
+  northwestern 2025-09-03 500 asked NorthWestern Energy Group Inc | the parent
+  northwestern 2025-09-03 150 asked NorthWestern Energy Group Inc | the parent
+  northwestern 2025-09-03 250 asked NorthWestern Energy Group Inc | the parent
+  northwestern 2025-09-03 175 asked NorthWestern Energy Group Inc | the parent
+  northwestern 2025-09-03 75 asked NorthWestern Energy Group Inc | the parent
+  northwestern 2025-09-03 50 asked NorthWestern Energy Group Inc | the parent
+  ppl 2025-02-28 2000 not stated PPL Corp | the parent
+  southern 2026-07-30 11000 under agreement Southern Co | the parent
+  wec 2025-02-07 1000 not stated WEC Energy Group Inc | the parent
+  wec 2025-03-03 1000 not stated WEC Energy Group Inc | the parent
+  wec 2025-04-04 1000 not stated WEC Energy Group Inc | the parent
+  wec 2025-05-16 1000 not stated WEC Energy Group Inc | the parent
+  wec 2025-06-25 3500 asked WEC Energy Group Inc | the parent
+  wec 2025-08-04 3500 asked WEC Energy Group Inc | the parent
+  wec 2025-09-02 3500 asked WEC Energy Group Inc | the parent
+  wec 2025-11-07 2100 not stated WEC Energy Group Inc | the parent
+  wec 2025-11-07 3500 asked WEC Energy Group Inc | the parent
+  wec 2025-11-07 1300 not stated WEC Energy Group Inc | the parent
+  wec 2025-12-05 3500 asked WEC Energy Group Inc | the parent
+  wec 2025-12-05 2100 not stated WEC Energy Group Inc | the parent
+  wec 2025-12-05 1300 not stated WEC Energy Group Inc | the parent
+  wec 2026-02-06 2600 not stated WEC Energy Group Inc | the parent
+  wec 2026-02-06 3500 asked WEC Energy Group Inc | the parent
+  wec 2026-02-06 1300 not stated WEC Energy Group Inc | the parent
+  wec 2026-03-02 2600 not stated WEC Energy Group Inc | the parent
+  wec 2026-03-02 1300 not stated WEC Energy Group Inc | the parent
+  wec 2026-03-02 3500 asked WEC Energy Group Inc | the parent
+  wec 2026-04-01 2600 not stated WEC Energy Group Inc | the parent
+  wec 2026-04-01 3500 asked WEC Energy Group Inc | the parent
+  wec 2026-04-01 1300 not stated WEC Energy Group Inc | the parent
+  wec 2026-05-11 1300 not stated WEC Energy Group Inc | the parent
+  wec 2026-05-11 3500 asked WEC Energy Group Inc | the parent
+  wec 2026-05-11 2600 not stated WEC Energy Group Inc | the parent
+  wec 2026-06-01 3500 asked WEC Energy Group Inc | the parent
+  wec 2026-06-01 2600 not stated WEC Energy Group Inc | the parent
+  wec 2026-06-01 1300 not stated WEC Energy Group Inc | the parent
+  wec 2026-08-03 2600 not stated WEC Energy Group Inc | the parent
+  wec 2026-09-04 2600 not stated WEC Energy Group Inc | the parent

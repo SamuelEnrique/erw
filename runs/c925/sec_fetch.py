@@ -16,6 +16,11 @@ those sentences with its filing). No figure is read here: the reader (runs/c925/
     .venv\\Scripts\\python.exe -I runs/c925/sec_fetch.py                     every parent (about 2,500 requests)
     .venv\\Scripts\\python.exe -I runs/c925/sec_fetch.py --slugs duke,nextera  some
     .venv\\Scripts\\python.exe -I runs/c925/sec_fetch.py --from-raw          rebuild extract/ from the kept text, no request
+Chain 940 (session 26023): --from-raw first deletes the extract's .jsonl files (those of --slugs, if given) and writes
+again only the filings of the work list it reads. Since chain 940 the extract holds three work lists (this one, Part B's
+runs/c940/partb/worklist_b.csv and Part D's runs/c940/partd/worklist_d.csv); the default alone loses 211 sentences. For
+a rebuild give all three, joined in runs/c940/worklist_all.csv (C940-274: the rebuild then gives the same sentences):
+    .venv\\Scripts\\python.exe -I runs/c925/sec_fetch.py --from-raw --worklist runs/c940/worklist_all.csv
 No data lock is needed: nothing is written under warehouse/.
 """
 import csv

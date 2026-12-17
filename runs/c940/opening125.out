@@ -1,0 +1,4 @@
+1. **Rows:** 981 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 962 figures: asked 357, in study 46, under agreement 370, in service 27, not stated 162; and 19 "none named".
+   - Written internal under the data lock at 18:56 UTC. Validator PASS. All 741 of the generic reader's rows found again in the filing's text.
+2. **Utilities:** 52 parents on the list. 32 have rows (56 companies named)

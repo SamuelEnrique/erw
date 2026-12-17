@@ -1414,3 +1414,27 @@ class TestMendHundredTwentyFour(unittest.TestCase):  # session 26023, C940-256: 
         line = self.B.retrieved_line(self.tmp.name, os.path.join(self.tmp.name, "none.csv"), c900=self.tmp.name)
         self.assertNotIn("2026-12-14T01:00:00Z", line)
         self.assertNotIn("PG&E", line)
+
+
+class TestMendHundredTwentyFive(unittest.TestCase):  # session 26023, C940-274: the extract keeps "MW of new customer demand"
+    def setUp(self):
+        spec_t = importlib.util.spec_from_file_location("c925_textutil_c940m125", os.path.join(C925, "textutil.py"))
+        self.T = importlib.util.module_from_spec(spec_t)
+        spec_t.loader.exec_module(self.T)
+
+    def test_new_customer_demand_with_a_figure_is_kept(self):  # WEC's deck of 6 February 2026, slide 12 (its text as saved)
+        text = ("12 Demand Update Based on Microsoft's new update in January 2026: \u25aa Adding 500 MW of new customer demand, "
+                "bringing forecasted demand in I-94 corridor to 2.6 GW through 2030 \u25aa Estimated $1 billion of incremental "
+                "investment, bringing 5-year capital plan total to $37.5 billion Wisconsin Segment")
+        figs, named = self.T.large_load_sentences(text)
+        self.assertEqual(len(figs), 1)
+        self.assertIn("Adding 500 MW of new customer demand", figs[0]["sentence"])
+        self.assertEqual(named, 1)
+
+    def test_a_heading_or_metric_is_not_named(self):  # guard: NiSource's slide of 7 November 2022, Sempra's 10-K pay metric
+        for text in ("INVESTING $15B FROM 2023-2027 TO DRIVE SAFETY, RELIABILITY AND SUSTAINABILITY Regulatory Programs and New "
+                     "Customer Demand Support Timely Recovery $3.0- $3.1- $3.3B",
+                     "Promotes enhanced service to our customers by focusing on the improvement of our facilities by timely "
+                     "expanding service to meet new customer demand and adequately maintaining and upgrading existing infrastructure."):
+            figs, named = self.T.large_load_sentences(text)
+            self.assertEqual((figs, named), ([], 0))

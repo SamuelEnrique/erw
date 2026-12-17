@@ -1,0 +1,17 @@
+aes 728391_000072839126000027_cik0000728391_20260331.htm.txt.gz
+   BEFORE: ...w load by the end of 2029. AES Indiana is seeking approval to acquire two development stage projects located in Indiana, including i) Crosstrack, a 130 MW solar and 130 MW ( 520 MWh) energy storage project in Pike County
+   AFTER:  with a planned in-service date in late 2028 and ii) Foundry Works, a 200 MW ( 800 MWh) energy storage project in Lake County with a planned in-service date in mid-2028.
+nisource 1111711_000111171126000027_nix_20251231.htm.txt.gz
+   BEFORE: ...provide electricity to ADS' data centers. Under the ADS Contract, which is pending IURC approval, NIPSCO will provide electric service to ADS pursuant to a capacity commitment beginning in 2027 and increasing annually to
+   AFTER:  2,400 MW by the end of 2032 and will construct up to 3,000 MW of dispatchable generation to provide such electric service.
+pinnacle 764622_000076462223000094_pnw_20230630.htm.txt.gz
+   BEFORE: ...Longer term, APS has been preparing for and can serve significant load growth from residential and business customers. On top of these existing growth trends, APS is also now receiving unprecedented
+   AFTER:  incremental requests for service from extra-large commercial energy users (over 25 MW) with very high energy demands that persist virtually around-the-clock.
+txnm 1108426_000110842622000010_pnm_20211231.htm.txt.gz
+   BEFORE: ... approved plans for PNM to procure energy and RECs from additional solar-PV renewable resources totaling 1,440 MW to serve retail customers and a data center located in PNM's service territory, including the portfolio to
+   AFTER:  replace the planned retirement of SJGS for solar PPAs of 650 MW combined with 300 MW of battery storage agreements.
+txnm 1108426_000110842622000010_pnm_20211231.htm.txt.gz
+   BEFORE: ...power under long-term PPAs to serve New Mexico retail customers, including a data center located in PNM's service territory. At December 31, 2021, renewable energy procured under these agreements from wind, solar-PV, and
+   AFTER:  geothermal facilities aggregated to 658 MW, 130 MW, and 11 MW.
+figure sentences cut by a page break from a key word before it: 5
+[('txnm', 2), ('aes', 1), ('nisource', 1), ('pinnacle', 1)]

@@ -51,8 +51,9 @@ Electric has filed nothing with the SEC since 2024 and is not read; its figures 
 1. **Sentences.** A document's text is cut into sentences; table cells stay on their row's line. A sentence is kept if
    it has a figure in MW or GW and names data-center or large load (data center, hyperscale, large load, load request,
    electric or energy service agreement, load pipeline, LC&I, HPC, crypto-mining, contracted demand, load additions,
-   new or incremental load, load growth, large customers), or if one of the two sentences before it in the same
-   paragraph names it.
+   new or incremental load, load growth, large customers, and since 17 December 2026 "MW of new customer demand"), or
+   if one of the two sentences before it in the same paragraph names it. A paragraph ends at a line's end, so a page
+   break inside a sentence, or a bullet whose lead-in is the line above, cuts it from what came before.
 2. **Load, not something else.** A figure is a row only if the words beside it say it is load: a request, a pipeline,
    demand, a campus, customers. It is not a row when those words say generation, solar, wind, storage, a plant,
    transmission capacity, a peak or a threshold ("loads of 75 MW or greater", "demanding over 20 MW", "demand of 25
@@ -285,7 +286,7 @@ mends 85 to 123: `runs/c940/exhibit_pairs.py`). Within one document, a
   row of its own: of the 985 figures, 29 repeat a figure of the same document with the same company and stage but
   another service date (13), another state (10) or both (6); 27 more, from the chart readers, repeat one under another
   year or quarter (counted by `runs/c940/repeats_count.py` on the table written at 12:46 UTC, then 979 figures; the
-  same counts on the table written at 14:32 UTC, 985 figures). On the table of mends 85 to 124, 959 figures, the generic reader's are 15: another service date (12), another state (1), both (1) and one of another period or grid; the copy with no stage, or with no state where the dates agree, is now joined to its stated copy (mends 103 and 107). Chain 900's readers' 27 are as before. A figure with no stage of its own that the sentence before states with its stage
+  same counts on the table written at 14:32 UTC, 985 figures). On the table of mends 85 to 125, 962 figures, the generic reader's are 15: another service date (12), another state (1), both (1) and one of another period or grid; the copy with no stage, or with no state where the dates agree, is now joined to its stated copy (mends 103 and 107). Chain 900's readers' 27 are as before. A figure with no stage of its own that the sentence before states with its stage
   takes that stage.
 - **Not one measure.** Each company names its own measure (a pipeline, letters of agreement, committed load, high
   probability load, studies), and one company changes its measure between quarters (Exelon named it five ways in
