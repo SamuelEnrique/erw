@@ -35,6 +35,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:26 UTC
+
+- **C940-184, repeats counted again on table113 (`runs/c940/repeats_count113.out`); method note updated.** Of 955 figures, the generic reader's extra rows that repeat a figure of the same document under another date or state fall from 29 (table84) to 15: another service date 12, another state 1, both 1, another period or grid 1. Mends 103 (C940-155) and 107 (C940-162) now join a copy with no stage, or with no state where the dates agree, to its stated copy. Chain 900's readers' 27 are as before. The method note's "same counts ... on the next one built" said otherwise; it now gives both counts.
+
 ## 16:25 UTC
 
 - **C940-183, a sixth question for you (Q6, in the opening's "Waits for you"):** AES's 310 MW of retail supply to data centers in Ohio (4 rows). Eight eye reads marked it not sure; no decided ruling covers it (`docs/reviews/` searched for "retail supply"). Default: it stays as read. The method note's rule closest to it, "agreements to sell power to data-center companies, beside a power purchase backlog, are not load", is about power purchase agreements; this one is retail supply, kept apart from the backlog.
