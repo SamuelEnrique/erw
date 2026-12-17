@@ -387,5 +387,15 @@ class TestMendThirtyFour(unittest.TestCase):  # session 26023 (stage_read_under_
         self.assertEqual((s["2.2 GW"], "2.2" in r), ("a power sale, not load", False))
 
 
+class TestMendThirtyFive(unittest.TestCase):  # session 26023, the Part D sheet's first figures read again
+    def test_term_sheet_in_the_parent_bullet(self):  # DTE's slides of 16 December 2024
+        r, _ = read(find("dte", "Anticipated load ramping up to 1.4 GW", filed="2024-12-16"))
+        self.assertEqual((r["1.4"]["status"], r["110"]["status"]), ("asked", "under agreement"))
+
+    def test_a_customers_load_growing_to_a_figure(self):  # Con Edison's release of 5 November 2026
+        r, _ = read(find("coned", "Port Authority Bus Terminal, growing from 5 to 47 MW", filed="2026-11-05"))
+        self.assertEqual(r["47"]["status"], "not stated")
+
+
 if __name__ == "__main__":
     unittest.main()

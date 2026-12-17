@@ -1,9 +1,9 @@
                                     1013  table rows
-                                     383  table rows, status asked
+                                     384  table rows, status asked
                                       44  table rows, status in study
                                      360  table rows, status under agreement
                                       24  table rows, status in service
-                                     184  table rows, status not stated
+                                     183  table rows, status not stated
                                       18  table rows, status none named
                                       63  utilities named in rows with a figure
                                       33  parents with rows
@@ -73,8 +73,8 @@
                                        8  Part D: parents whose first figure is of 2024
                                       10  Part D: parents whose first figure is of 2025
                                        7  Part D: parents whose first figure is of 2026
-                                      16  Part E: commissions, not read
-                                       6  Part E: commissions, read
+                                      18  Part E: commissions, not read
+                                       7  Part E: commissions, read
                                        5  Part E: commissions, read from held documents
                                        1  Part E: commissions, read from held rows
                                       93  Part E: commission figures
@@ -102,7 +102,7 @@
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      34  rounds of mends to the reader (mend_reader.py is round 1)
+                                      35  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
     640 MW, not stated, filed 2022-01-12  Part D: Pinnacle West Capital Corp's first figure
@@ -134,6 +134,7 @@
                                        8  mend 32: rows of table31 not in table32
                                        4  mend 33: rows of table32 not in table33
                                        1  mend 34: rows of table33 not in table34
+                                       3  mend 35: rows of table34 not in table35
                                        8  rows of chain 900's readers whose first id repeats (the validator's block)
                               none named  coverage state of Central Hudson Gas & Electric Corp
                                 not read  coverage state of El Paso Electric Co
@@ -163,4 +164,5 @@
                                        4  tests of mend 32
                                        3  tests of mend 33
                                        1  tests of mend 34
-                                     159  tests passed (chain 925's and 940's)
+                                       2  tests of mend 35
+                                     161  tests passed (chain 925's and 940's)

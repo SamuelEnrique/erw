@@ -64,7 +64,7 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
     ("in study", r"stud(?:y|ies|ied)|engineering|being evaluated|under evaluation|analysis and design|cluster"),
     ("asked", r"(?<!agreement )requests?|requested|requesting|seeking|inquir\w+|pipeline|interest|negotiat\w+|discussions|applications?|prospective|"
               r"potential(?! (?:power )?(?:demand|load) of)(?! to (?:\w+ )?(?:impact|affect))|"
-              r"letters? of intent|\bLOIs?\b|memorand\w+ of understanding|\bMOUs?\b|queue|opportunit\w+|advanced stages of planning|"
+              r"letters? of intent|\bLOIs?\b|memorand\w+ of understanding|\bMOUs?\b|(?:non-binding )?term sheets?|queue|opportunit\w+|advanced stages of planning|"
               r"eligible|submitted|non-?binding (?:\w+ ){0,2}agreements?|"
               r"proposed(?= (?:[\d.,]+\s*(?:MW|GW|megawatts?|gigawatts?)|data|campus|project|facilit|load))"),
 ]
@@ -693,6 +693,11 @@ def rows_of(rec, ops, ul, par):
             nxt = re.search(NEWS_HDR, s[b:])
             if stage_words.lower() not in s[h0:b + (nxt.start() if nxt else 200)].lower():
                 cls, stage_words, stage_basis = "not stated", "", ""
+        pbul = s.rfind("\u2022", 0, a)
+        if cls == "not stated" and pbul >= 0 and re.search(r"\bnon-binding term sheet\b", s[pbul:a], re.I):
+            cls, stage_words, stage_basis = "asked", "non-binding term sheet", "the sentence"  # 26023 (Part D first figures): DTE, the parent bullet
+        if re.search(r"\bgrowing from [\d,.]+ to\s*$", before, re.I) and stage_basis == "the sentence before":
+            cls, stage_words, stage_basis = "not stated", "", ""  # 26023 (Part D first figures): Con Edison's "growing from 5 to 47 MW"
         if re.search(r"\b(?:West Virginia|Ohio|Pennsylvania|Maryland|New Jersey|WV|OH|PA|MD|NJ) demand up \d+%\s*to\s*(?:~\s*)?$", before):
             cls, stage_words, stage_basis = "not stated", "", ""  # 26023 (S198): a state's demand, contracted and pipeline (FirstEnergy)
         if re.search(r"\b20\d\d Data Center Peak load\s*$", before, re.I):
