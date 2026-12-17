@@ -34,6 +34,24 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:25 UTC
+
+- **C940-182, eye read 57 (table113, seed 94057, `runs/c940/eye57/`): no change.**
+  - Kept rows: 53 of 60 right. 6 are Known limits:
+    - NorthWestern slides with no state read (K16, K17);
+    - Oncor's request chart of 3 March 2025, whose labels come before its values, so its 8 GW ("Other Large Load" by position) reads the kind of the sentence's data centers (K30);
+    - CenterPoint's two quarters (K35);
+    - WEC's "Oracle 1,300 MW" (K41);
+    - the merger deck's template text (K50).
+    1 is not sure: AES's 310 MW (K25), as before.
+  - Dropped sentences: 60 of 60 rightly left out, among them:
+    - repeats in the same document (AES Ohio's 900 MW; AEP's "balance of the approximately 10.4 GW"; Black Hills's 1.8 GW, 3 GW and 600 MW; CenterPoint's 12.2 GW; Ameren Missouri's 2.2 GW; DTE's ~3 GW);
+    - changes (FirstEnergy's WV "increased 137%, or 2.5 GW");
+    - generation and capacity (PPL's Invitium 2 GW for QTS and 5 GW of turbines; PJM's 6,800 MW procurement; PNM's PPAs);
+    - thresholds and counts (Xcel's and CMS's 100 MW tariffs, Oncor's 172 requests "each seeking 100 megawatts or more", APS's "over 25 MW");
+    - ITC's 800 MW phases (another Fortis company's);
+    - system peaks (ERCOT's 159,000 MW, Black Hills's 439 MW).
+
 ## 16:24 UTC
 
 - **C940-181, Part F's check sheet, table84 to table113, read line by line (`runs/c940/preview113/part_f_check_sheet.csv`; nothing written).** The sheet sets one figure per utility and stage, the latest filing's largest, beside other sources. Every change follows from a mend:
