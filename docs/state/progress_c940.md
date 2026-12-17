@@ -18,6 +18,7 @@ build is `runs/c940/table132/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 21:47 UTC: C940-341: eye read 123 blind on table138, 58/60 as settled, dropped 60/60 right. If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes and fresh eye reads (next seed 94124) on table138.
 - 21:45 UTC: C940-340: identifiers checked; mend 138 (a chart value between two values takes its label as measure); table138 written (one field). If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes and fresh eye reads (next seed 94123) on table138.
 - 21:40 UTC: C940-339: eye read 122, the last 46 figures left out beside rows: 45 right, 1 KL (ConEd, listed). All 166 read: 159 right, 7 KL, no mend. If this window stops here: table137 is written; landing rows C940-70 to C940-74 requested (C940-75 to follow for reviews 329 to 339); Part A goes on with probes and fresh eye reads (next seed 94123) on table137.
 - 21:39 UTC: C940-338: eye read 121, 60 more figures left out beside rows: 57 right, 3 KL (listed); eye 120's P22 corrected to KL. 46 of the 166 left to draw. If this window stops here: table137 is written; landing rows C940-70 to C940-74 requested; Part A goes on: the last 46 figures left out beside rows (sample_partial.py --exclude eye120,eye121, seed 94122), then probes and fresh eye reads on table137.
