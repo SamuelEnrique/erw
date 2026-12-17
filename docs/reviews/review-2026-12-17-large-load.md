@@ -34,6 +34,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:46 UTC
+
+- **C940-160, states named in another bullet than the figure's: no change** (table105; `runs/c940/state_other_bullet.py`, `runs/c940/state_other_bullet105.out`):
+  - Of the 154 rows whose state is "named in the sentence", 26 have the state's name outside the figure's own bullet (•, ▪, ◦, ➢ or ■).
+  - 25 right: the state is the slide's heading (FirstEnergy's "2.1M Ohio customers" slide; NorthWestern's "✓ Montana" list; Oncor's Texas slides), the parent's only state (DTE's Switch complex, Michigan), or the site's (Vantage's Port Washington campus, Wisconsin).
+  - 1 not right, a recorded Known limit: Dominion's 130+ GW of the merger deck (VA from a company's name).
+  - A rule bounding the state by bullet everywhere would lose the headings; mends 101 and 105 keep it to FirstEnergy's ■ and ➢ decks.
+
 ## 15:45 UTC
 
 - **C940-159, eye read 52 (table104, seed 94052); mend 105; a trial mend not kept** (`runs/c940/eye52/`):
