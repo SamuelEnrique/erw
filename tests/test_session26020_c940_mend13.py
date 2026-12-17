@@ -329,5 +329,25 @@ class TestMendThirty(unittest.TestCase):  # session 26023, every "not stated" ro
         self.assertEqual(r, {})
 
 
+class TestMendThirtyOne(unittest.TestCase):  # session 26023, the strong "asked" rows read (runs/c940/stage_read_asked_strong.out)
+    def test_generation_that_could_support_load(self):  # DTE's slides of 7 November 2025 (S40)
+        r, sk = read(find("dte", "could support up to ~2.8 GW", filed="2025-11-07"))
+        self.assertNotIn("2.8", r)
+
+    def test_contracts_submitted_to_the_commission(self):  # DTE, 30 April 2026 (S45)
+        r, _ = read(find("dte", "submitted energy contracts", filed="2026-04-30"))
+        self.assertEqual(r["1"]["status"], "under agreement")
+
+    def test_detailed_engineering_underway(self):  # Dominion, 1 March 2024 (S52)
+        r, _ = read(find("dominion", "of requests for detailed engineering", filed="2024-03-01"))
+        self.assertEqual(r["8,500"]["status"], "in study")
+
+    def test_firstenergy_state_slides_of_2024(self):  # FirstEnergy, 8 November 2024 (S60 to S62; mend 18's 2,700 MW)
+        r, _ = read(find("firstenergy", "estimated at +8,800MW", filed="2024-11-08"))
+        self.assertEqual((r["160"]["status"], r["8,800"]["status"]), ("in service", "in study"))
+        r, _ = read(find("firstenergy", "Peak load 30MW", filed="2024-11-08"))
+        self.assertEqual((r["30"]["status"], r["2,700"]["status"]), ("in service", "in study"))
+
+
 if __name__ == "__main__":
     unittest.main()

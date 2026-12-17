@@ -404,6 +404,8 @@ def is_load(words, before, after, prev=False):
         return False, "not load: capacity cleared in an auction"  # session 26023 (T70: "$270/MW-Day 3,500 MW", PSEG)
     if re.search(r"\bProjected (?:Hourly )?Peak (?:Day )?Demand\b[^.;]{0,120}$", before, re.I):
         return False, "a peak, not large load"  # session 26023 (T25: "Projected Hourly Peak Demand CECONY 12,610 MW")
+    if re.search(r"\b(?:CCGTs?|generation|developments?)\b[^.;]{0,60}\bthat could (?:support|serve)\s+(?:up to\s*)?~?\s*$", before, re.I):
+        return False, "what generation can serve, not load"  # session 26023 (stage_read S40: DTE's CCGT developments)
     if REACH.search(before):  # "generation additions ... capable of supporting about 2.4 GW of this demand" (K16)
         return False, "what generation can serve, not load"
     if SENSITIVITY.match(after) or re.search(r"\b(?:benefits?|savings?|reductions?)\b[^.;]{0,80}\bassociated with (?:connecting|adding|serving)\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
@@ -607,6 +609,9 @@ def rows_of(rec, ops, ul, par):
                 ok, why, words = True, "", ("(the figure it changes to) " + measure_words(b0, after)[0], "before")
         if not ok and why == "no load word beside the figure" and prev_taken:
             ok, words = True, ("(continues the figure before it) " + words[0], words[1])  # "with a pathway to expand to 500 MW"
+        if not ok and why == "no load word beside the figure" and \
+                re.search(r"\blarge load studies\b[^.;\u2022]{0,40}\bestimated at\s*\+?$", s[max(0, m.start() - 80):m.start()], re.I):
+            ok, why, words = True, "", ("large load studies estimated at", "before")  # 26023 (S62; mend 18's FirstEnergy 2,700 MW)
         prev_taken = ok
         judged.append((ok, why, words))
     for _ in range(2):  # session 26007: a figure beside a peak in the same slide row is a peak too, both ways
@@ -668,6 +673,15 @@ def rows_of(rec, ops, ul, par):
             cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (eye10 K7): "load forecast, now expecting to energize 8 gigawatts"
         if re.search(r"\bCurrent plan includes:?\s+Data center load of\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
             cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (stage_read S5, S6): the plan's own load (Black Hills)
+        sc = re.search(r"\bsubmitted (?:\w+ ){0,2}contracts?\b", s[max(0, a - 200):a], re.I)
+        if stage_words.lower() == "submitted" and sc:
+            cls, stage_words, stage_basis = "under agreement", sc.group(0), "the sentence"  # 26023 (S45): DTE, Google
+        if re.match(r"\s*(?:\(not shown\)\s*)?of requests for detailed engineering\b", after, re.I):
+            cls, stage_words, stage_basis = "in study", "detailed engineering", "the sentence"  # 26023 (S52): Dominion
+        if re.search(r"\b20\d\d Data Center Peak load\s*$", before, re.I):
+            cls, stage_words, stage_basis = "in service", "Data Center Peak load", "the sentence"  # 26023 (S60, S61): FirstEnergy
+        if cls != "in study" and re.search(r"\blarge load studies\b[^.;\u2022]{0,40}\bestimated at\s*\+?$", s[max(0, a - 80):a], re.I):
+            cls, stage_words, stage_basis = "in study", "large load studies", "the sentence"  # 26023 (S62): FirstEnergy
         if cls != "under agreement" and re.search(r"\bapproved\s+(?:~\s*)?$", before) and re.match(r"\s*(?:[\w&.-]+\s+){0,2}(?:agreement|contract)s?\b", after, re.I):
             cls, stage_words, stage_basis = "under agreement", "approved", "the sentence"  # 26023: "the approved 1.4 GW Oracle agreement" (DTE)
         date_words = year = ""
