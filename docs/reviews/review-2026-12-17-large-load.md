@@ -36,6 +36,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:39 UTC
+
+- **C940-225, the 159 "not stated" rows read again by group (`runs/c940/notstated_group.py`, table120; 79 groups; 181 rows at table72, C940-106): no change.**
+  - Forecasts and plans with no stage, as before: Ameren's estimated load growth and IRP scenarios, WEC's sales growth forecasts (1,800 MW to 4.9 GW) and its decks' "Demand Forecasted through" lines, Pinnacle West's 640 MW of capacity needs by 2035 (13 decks), CenterPoint's "10 gigawatts of new load by the end of 2029", AEP's "more than 20 gigawatts of new load by the end of the decade" and "expected to grow to 63 GW by 2030", NextEra's "15 GW of large load hubs by 2035", PPL's 4 GW of 50%-probability projects, Black Hills's 500 MW in its five-year plan, FirstEnergy's "could be up to 5,575 MWs" and "16,985 MWs" (risk factors).
+  - Not stated by the default or a ruling: Exelon's high probability load (2, 9 and 11 GW) and "other large load projects excluded from it"; Oncor's 122 GW and 5.2 GW of forecast data.
+  - Already listed as Known limits: CenterPoint's cumulative energization charts; CMS's slide columns (~200 and ~660 MW); the merger deck's FPL 8 GW; AES's 1.2 GW sub-bullet whose lead-in the extract did not keep; WEC's footnote "*Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW".
+  - New since table72 and right: PG&E's "Large load beyond initial 1.8 GWs" (mend 119); FirstEnergy's "West Virginia demand up 137% to 4.3 GW", a total of contracted and pipeline demand.
+
 ## 17:38 UTC
 
 - **C940-224, eye read 66 (table120, seed 94066, `runs/c940/eye66/`): no mend.**
