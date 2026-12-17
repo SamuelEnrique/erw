@@ -36,6 +36,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:49 UTC
+
+- **C940-199, figures left out for "no load word" with a data-center or large-load word within 60 characters (`runs/c940/noloadword_dc.py`, table115): 19, none missed; no change.** Of 165 such figures, 19 have one of those words close by. Each of AEP's Piketon 10.4 GW, CenterPoint's 17 GW, DTE's 1.4 and ~3 GW, Oncor's 38 and 44 GW, and the joint deck's FPL 8 GW is a row of the same filing from another sentence or copy (checked in table115). The rest are generation (AES's "Signed 2.5 GW of new agreements, including 2.2 GW directly with data center" companies, PPAs; DTE's resource table) or chart values read before (CenterPoint's 5 GWs, the joint deck's 21 GW). All were among those read in C940-123 and C940-135.
+
 ## 16:48 UTC
 
 - **C940-198, eye read 61 on table115 (seed 94061, `runs/c940/eye61/`); no mend.**
