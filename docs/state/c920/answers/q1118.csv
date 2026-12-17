@@ -1,5 +1,5 @@
 # Chain 920, q1118: Which Canadian province bought the most electricity from the US from January to July 2026, against the same months of 2025?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:42:48Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:43:58Z
 # Careful: Refused as asked: the Canada Energy Regulator's monthly trade held is Canada's with the US as a whole; by province it holds only exports, by year, to 2025. Canada's imports from (and exports to) the US, January to July of each year from 2010 (MWh), are given instead.
 # cer_electricity_trade: Retrieved: 20261023T050405Z (UTC) by warehouse/connectors/cer_electricity_trade.py (the workbook retrieved 2026-10-23T05:02:35Z)
 # cer_electricity_trade: Source: cer:electricity_trade_summary Canada Energy Regulator, Electricity Trade Summary (compiled from the CER's monthly Commodity Statistics), https://www.cer-rec.gc.ca/en/data-analysis/energy-commodities/electricity/statistics/electricity-trade-summary/

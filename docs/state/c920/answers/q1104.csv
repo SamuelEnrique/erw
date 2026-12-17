@@ -1,5 +1,5 @@
 # Chain 920, q1104: How much crude oil did America hold in its tank farms and pipelines at the end of July 2026, against the end of July of each year since 1981?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:42:48Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:43:58Z
 # Careful: EIA's monthly US crude oil stocks at tank farms and pipelines (MCRSFUS1, thousand barrels), end of July of each year from 1981. Refinery stocks, lease stocks and the Strategic Petroleum Reserve are not in this series.
 # eia_crude_tank_farm_stocks_monthly: Retrieved: 20261024T052216Z (UTC) by warehouse/connectors/eia_crude_tank_farm_stocks.py; 0 requests of 10
 # eia_crude_tank_farm_stocks_monthly: Source: eia:petroleum/stoc/cu U.S. Energy Information Administration, Petroleum Supply Monthly, crude oil stocks at tank farms and pipelines (API v2, route petroleum/stoc/cu), https://api.eia.gov/v2/petroleum/stoc/cu/

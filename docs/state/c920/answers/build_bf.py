@@ -121,7 +121,7 @@ def main():
     m = {y: float(mx[y]) for y in mx.index}
     rows = []
     f = answer("q1101", "What was the strongest geomagnetic storm from 1 January to 21 October 2026, and in how many years since 1932 was the year's strongest storm in the same days stronger?", "", [], rows, [T],
-               "GFZ Potsdam's planetary Kp index, every three hours from 1932 (0 to 9, in thirds: 8.667 is 8+). For each year, the highest Kp from 1 January to 21 October (UTC).")
+               "GFZ Potsdam's planetary Kp index, every three hours from 1932 (0 to 9 in thirds: 8.333 is 8+, 8.667 is 9-, 9 is 9o). For each year, the highest Kp from 1 January to 21 October (UTC).")
     z = d[d.y == "2026"].sort_values(["value", "ts_utc"], ascending=[False, True]).iloc[0]
     set_("q1101", f, "max_kp_2026", m["2026"]); set_("q1101", f, "max_kp_2026_first_ts", z.ts_utc[:16])
     set_("q1101", f, "years", len(m)); set_("q1101", f, "first_year", min(m))
@@ -133,9 +133,9 @@ def main():
     for y in sorted(m):
         rows.append(row(T, "gfz:kp", "kp, highest of 1 January to 21 October", f"{y}-01-01T00:00:00Z", m[y], "the year's highest Kp, 1 January to 21 October", y))
     rows.append(row(T, "gfz:kp", "kp", z.ts_utc, z.value, "the 2026 storm's first three-hour reading at its peak", z.ts_utc[:16]))
-    A["q1101"]["sentence"] = (f"The strongest geomagnetic storm from 1 January to 21 October 2026 reached Kp 8+ ({f['max_kp_2026']:.2f}), first at {f['max_kp_2026_first_ts'][11:]} UTC on "
-                              f"{f['max_kp_2026_first_ts'][:10]}; in {f['years_stronger_than_2026']} of the {f['years'] - 1} earlier years since 1932 the same days held a stronger one, "
-                              f"2024's Kp 9 among them, and in {f['years_equal_to_2026']} one as strong.")
+    A["q1101"]["sentence"] = (f"The strongest geomagnetic storm from 1 January to 21 October 2026 reached Kp 9- ({f['max_kp_2026']:.3f}), first at {f['max_kp_2026_first_ts'][11:]} UTC on "
+                              f"{f['max_kp_2026_first_ts'][:10]}; in {f['years_stronger_than_2026']} of the {f['years'] - 1} earlier years since 1932 the same days held a full Kp 9 storm, "
+                              f"2024 among them, and in {f['years_equal_to_2026']} one of 9- as strong.")
     assert f["max_kp_2026"] == 26 / 3 or abs(f["max_kp_2026"] - 8.667) < 0.001, f["max_kp_2026"]
 
     # ---------------- q1102

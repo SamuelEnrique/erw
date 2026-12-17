@@ -1,5 +1,5 @@
 # Chain 920, q1119: How much electricity did Moldova import from January to August 2026, against the same months of each year since 2015?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:42:48Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:43:58Z
 # Careful: Moldova's National Bureau of Statistics, monthly electricity balance (MWh): imports, production and gross inland consumption, January to August of each year from 2015.
 # statbank_moldova_electricity_monthly: Retrieved: 20261024T092313Z (UTC) by warehouse/connectors/statbank_moldova.py; the query answered 2026-10-24T08:30:00Z (an offline run reads that saved answer)
 # statbank_moldova_electricity_monthly: Source: statbank_md:ENE010100 National Bureau of Statistics of the Republic of Moldova, StatBank, Energy resources, monthly series, https://statbank.statistica.md/PxWeb/pxweb/en/40%20Statistica%20economica/40%20Statistica%20economica__15%20ENE__serii%20lunare/ENE010100.px/

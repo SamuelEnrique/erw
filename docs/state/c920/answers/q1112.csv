@@ -1,5 +1,5 @@
 # Chain 920, q1112: Which state has the most gas power capacity older than 50 years, in EPA's list of units of 2025?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:42:48Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:43:58Z
 # Careful: EPA's National Electric Energy Data System (NEEDS) for its 2025 reference case, the active units whose fuels include natural gas, capacity MW as NEEDS gives it. Older than 50 years means on line in 1975 or before.
 # epa_needs_units: Retrieved: 20261024T020406Z (UTC) by warehouse/connectors/epa_needs.py; the workbook retrieved 2026-10-24T01:59:08Z
 # epa_needs_units: Source: epa:needs_2025_reference_case U.S. Environmental Protection Agency, National Electric Energy Data System (NEEDS) for the 2025 Reference Case, https://www.epa.gov/power-sector-modeling/national-electric-energy-data-system-needs

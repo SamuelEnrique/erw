@@ -1,5 +1,5 @@
 # Chain 920, q1108: Which state's batteries hold the most energy, in EIA's list of October 2026, and how much of it sits beside solar?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:42:48Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:43:58Z
 # Careful: Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. Batteries on EIA-860's energy storage Operable sheet, nameplate energy (MWh) and power (MW). Beside solar means at a plant that also holds a generator on EIA-860's solar Operable sheet. Beside it, EIA-860M's batteries running in October 2026 (technology Batteries), nameplate MW and energy MWh, for California, Texas and Arizona.
 # eia860_storage_generators: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
 # eia860_storage_generators: Source: eia:eia860:energy_storage U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_4_Energy_Storage_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T00:42:48Z",
+ "built": "2026-12-17T00:43:58Z",
  "tables": {
   "gfz_kp_index_3h": [
    "# Retrieved: 20261023T233741Z (UTC) by warehouse/connectors/gfz_kp_index.py; the file retrieved 2026-10-23T23:17:02Z",
@@ -119,7 +119,7 @@
    "id": "q1101",
    "question": "What was the strongest geomagnetic storm from 1 January to 21 October 2026, and in how many years since 1932 was the year's strongest storm in the same days stronger?",
    "status": "answered",
-   "sentence": "The strongest geomagnetic storm from 1 January to 21 October 2026 reached Kp 8+ (8.67), first at 21:00 UTC on 2026-01-19; in 16 of the 94 earlier years since 1932 the same days held a stronger one, 2024's Kp 9 among them, and in 16 one as strong.",
+   "sentence": "The strongest geomagnetic storm from 1 January to 21 October 2026 reached Kp 9- (8.667), first at 21:00 UTC on 2026-01-19; in 16 of the 94 earlier years since 1932 the same days held a full Kp 9 storm, 2024 among them, and in 16 one of 9- as strong.",
    "figures": {
     "max_kp_2026": 8.667,
     "max_kp_2026_first_ts": "2026-01-19T21:00",
@@ -136,7 +136,7 @@
    "tables": [
     "gfz_kp_index_3h"
    ],
-   "careful": "GFZ Potsdam's planetary Kp index, every three hours from 1932 (0 to 9, in thirds: 8.667 is 8+). For each year, the highest Kp from 1 January to 21 October (UTC).",
+   "careful": "GFZ Potsdam's planetary Kp index, every three hours from 1932 (0 to 9 in thirds: 8.333 is 8+, 8.667 is 9-, 9 is 9o). For each year, the highest Kp from 1 January to 21 October (UTC).",
    "note": ""
   },
   {
