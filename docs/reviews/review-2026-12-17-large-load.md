@@ -34,6 +34,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:04 UTC
+
+- **C940-168, every DTE row read (table110: 81 rows in 43 groups of figure, stage, state, date and kind); no change** (`runs/c940/company_read.py`, `runs/c940/probe_ns/dte_rows110.out`):
+  - All 43 groups right. The story reads in order: Switch's non-binding term sheet for 1.4 GW (December 2024, asked); three non-binding agreements of ~2,100 MW (February to May 2025, asked; the February one is mend 110's); "advanced discussions ... over 3 GW" and "~3 GW in late-stage negotiations" (asked); the 1.4 GW Oracle agreement executed (October 2025) and approved (under agreement from then on); Google's 1 GW agreement (March 2026, contracts submitted, then approved); "2.4 GW of executed agreements", the two together, kept beside its parts as the method note allows; the further 2 GW, 3-4 GW and 5-6 GW pipeline (asked, the high end of each range).
+  - The same 1 GW or 1.4 GW given twice in one deck, once with a ramp year ("expect load to ramp up in 2028") and once without, is two rows, as the repeat rule of session 26005 keeps a figure restated with another service date.
+
 ## 16:03 UTC
 
 - **C940-167, sentences the extract left out for want of a key word; no change** (`runs/c940/unkeyed_sentences.py`, `runs/c940/probe_ns/unkeyed_sentences.out`):
