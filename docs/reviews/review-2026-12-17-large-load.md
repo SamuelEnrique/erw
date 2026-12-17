@@ -36,6 +36,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:28 UTC
+
+- **C940-263, eye reads 64 to 80 together (17 reads, `runs/c940/probe_ns/eye_known_share80.out`, `eye_verdicts64_80.out`).** C940-238 counted reads 64 to 72.
+  - Kept rows (1,020): 899 right (88%), 115 Known limits (11%), 5 not sure (each AES's 310 MW, Q6), 1 not right (mended, mend 123).
+  - The Known limits by kind: WEC's copies with no state 42; CenterPoint's charts and slides 20; CMS's charts 13; Oncor's slides and Batch Zero classes 12; NorthWestern's slides naming no state 13; WEC's footnote naming companies 4; the merger deck's template text 3; and 8 others, each listed in its read.
+  - Dropped sentences (1,020): 1,016 right, 3 Known limits (PG&E's deck of 24 April 2025, outside chain 900's table, C940-222), 1 not right (mended, mend 119).
+  - No new kind since eye read 74 (mend 123). Each Known limit is a rule the method note states: a slide or chart a sentence reader cannot place, and a place named only by its city.
+
 ## 18:27 UTC
 
 - **C940-262, eye read 80 (table124, seed 94080, `runs/c940/eye80/`): no mend.**
