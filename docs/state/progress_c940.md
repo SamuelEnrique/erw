@@ -13,7 +13,8 @@ Review page for Samuel: `docs/reviews/review-2026-12-17-large-load.md`.
 `origin/wip/c940-large-load`), reads this file's newest line and goes on with the Part it names. The kept SEC text is
 in `../erw-c925f/runs/c925/raw/` (77 MB, not in git; a copy in this worktree's `runs/c925/raw/`); nothing has been
 written under `warehouse/` yet. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
-build is `runs/c940/table10/` (not in git; `runs/c940/build10.out` says how it was made). If the Part B fetch was cut off, run it again the same way (`runs/c925/sec_fetch.py --worklist runs/c940/partb/worklist_b.csv`, SEC_USER_AGENT from the main checkout's `.env` in the environment): it resumes from `runs/c925/extract/manifest.csv`.
+build is `runs/c940/table11/` (not in git; `runs/c940/build11.out`; build with `--pge` naming the main checkout's
+`warehouse/output/analysis_internal/pge_data_center_pipeline.csv`, or PG&E's 38 rows from chain 900's slides drop out). If Part D's fetch was cut off, run it again the same way (`runs/c925/sec_fetch.py --worklist runs/c940/partd/worklist_d.csv`, SEC_USER_AGENT from the main checkout's `.env` in the environment): it resumes from `runs/c925/extract/manifest.csv`.
 
 ## State, newest first
 
@@ -24,6 +25,17 @@ build is `runs/c940/table10/` (not in git; `runs/c940/build10.out` says how it w
   kept rows are load, 46 of 60 have every field right; slides are the weak part. Table10 (after the seventh): 1,036
   rows of 33 parents, 17 "none named" (OG&E joins: its only figure was a rule's one megawatt), 798 generic rows found
   again. Next: Part B, the holes.
+- 10:20 UTC (sessions 26013 to 26017): Part B's fetch done (1,335 requests in 648 s, none refused; the manifest
+  holds 4,113 documents). Table11: 1,043 rows, 33 parents with rows, 18 "none named" (Central Hudson now read through
+  Fortis), 1 not read (El Paso Electric: no SEC filing from 2024); 804 generic rows found again, none failed. The 589
+  added filings gave 8 rows (most Item 8.01 8-Ks are debt). Mends 9 to 12, each with a test (94 pass). Part B's note
+  for each parent is on the coverage sheet (`docs/state/c940/partb_notes.csv`). Part E: robots and terms of eleven
+  commissions read first (`docs/state/c940/part_e_sites.csv`): Ohio (names ClaudeBot), Illinois (all agents),
+  Kentucky (Python clients), Florida (script shell) and Michigan (refuses this client) not read; New Jersey's search
+  refused its one form post; facts for Texas, Pennsylvania, New York, California and Georgia
+  (`docs/state/c940/part_e_commission_facts.csv`, 61 figures). Part F's script made (`runs/c940/partf/check_sheet.py`).
+  Part D's fetch (1,066 filings of 2022 and 2023) running. Next: Part D's rows, Part C's write, Part F's sheet, Part G,
+  the review page.
 - 09:55 UTC (sessions 26011 and 26012): Part B under way. What chain 925's work list did not hold, from the SEC's
   bulk submissions file (no request): 555 Item 8.01 8-Ks and 8 amendments (`runs/c940/partb/missed_filings.csv`);
   Central Hudson files nothing with the SEC from 2024, so its parent Fortis's three 40-Fs and 23 quarterly 6-Ks are
