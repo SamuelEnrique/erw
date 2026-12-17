@@ -737,8 +737,10 @@ def rows_of(rec, ops, ul, par):
         # (after prev_stage: the next figure does not take this stage, "~3 GW" of further opportunities)
         if re.search(r"\b20\d\dE? load growth (?:remains at|totals)\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
             cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (T19, T20): a forecast (CenterPoint)
-        if stage_basis == "the figure before it" and re.search(r"\bload forecast\b[^.;]{0,40}$", before, re.I):
+        if stage_basis == "the figure before it" and re.search(r"(?:\bload forecast\b[^.;]{0,40}|\bexpecting\s+(?:approximately\s+|about\s+|~\s*)?)$", before, re.I):  # mend 52: "expecting 8 gigawatts"
             cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (eye10 K7): "load forecast, now expecting to energize 8 gigawatts"
+        if re.search(r"\b(?:Pipeline|Contracted|Committed|Under [Cc]onstruction|Energized|Signed)\s+(?:Pipeline|Contracted|Committed|Under [Cc]onstruction|Energized|Signed)\s+(?:[\d,.]+\s+)*$", before):
+            cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (mend 52): a chart legend of two stage labels, then bare figures
         if re.search(r"\bCurrent plan includes:?\s+Data center load of\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
             cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (stage_read S5, S6): the plan's own load (Black Hills)
         sc = re.search(r"\bsubmitted (?:\w+ ){0,2}contracts?\b", s[max(0, a - 200):a], re.I) or \

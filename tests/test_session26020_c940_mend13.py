@@ -529,5 +529,15 @@ class TestMendFiftyOne(unittest.TestCase):  # session 26023, the asked rows over
         self.assertEqual((r["122"]["status"], r["5.2"]["status"]), ("not stated", "not stated"))
 
 
+class TestMendFiftyTwo(unittest.TestCase):  # session 26023, the under-agreement rows over 5 GW read whole
+    def test_expected_figure_takes_no_stage_from_the_figure_before(self):  # CenterPoint's release of 23 April 2026
+        r, _ = read(find("centerpoint", "expecting 8 gigawatts of data center load to be energized", filed="2026-04-23"))
+        self.assertEqual((r["12.2"]["status"], r["8"]["status"]), ("under agreement", "not stated"))
+
+    def test_figure_after_a_legend_of_two_stage_labels(self):  # FirstEnergy's deck of 30 July 2025
+        r, _ = read(find("firstenergy", "Pipeline Contracted 5,650 14,365 MW", filed="2025-07-30"))
+        self.assertEqual(r["14,365"]["status"], "not stated")
+
+
 if __name__ == "__main__":
     unittest.main()

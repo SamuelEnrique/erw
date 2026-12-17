@@ -1,8 +1,8 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
 1. **Rows:** 1,006 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 988 figures: asked 373, in study 43, under agreement 360, in service 24, not stated 188; and 18 "none named".
-   - Written internal under the data lock at 12:27 UTC. Validator PASS. All 767 of the generic reader's rows found again in the filing's text.
+   - 988 figures: asked 373, in study 43, under agreement 358, in service 24, not stated 190; and 18 "none named".
+   - Written internal under the data lock at 12:30 UTC. Validator PASS. All 767 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 33 have rows (59 companies named); 18 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -31,6 +31,17 @@
    - (Q4) NorthWestern's slides list each Montana data-center load with "Agreement Status: Development Agreement" (Sabey, Atlas Power, Quantica; since May 2026 the slides call the load "Study Load"). The table reads these 48 rows as under agreement. Is a development agreement an agreement for service? Default: yes, under agreement, as the slide's status says.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 12:30 UTC
+
+- **C940-72, the "under agreement" rows over 5 GW read; mend 52; the table written again** (table52):
+  - Read: 58 rows, 47 distinct (`runs/c940/big_agreed_read.out`). Right: AEP's commitments and Letters of Agreement, Southern's Large Load Contracts, PPL's signed electric service agreements and under construction, Exelon's commitments, FirstEnergy's contracted demand, Pinnacle West's 5.8 GW committed, Duke's 7.6 GW.
+  - Not right, mended (2 rows):
+    - CenterPoint, 23 April 2026: "Announces 12.2 gigawatts of firmly committed industrial load at Houston Electric, expecting 8 gigawatts of data center load to be energized by 2029". The 8 GW took "committed" from the figure before it; an expected figure no longer does (the release's "now expecting to energize 8 gigawatts" was already not stated).
+    - FirstEnergy, deck of 30 July 2025: "Pipeline Contracted 5,650 14,365 MW Contracted represents a contract to construct facilities". The 14,365 MW took "Contracted" from the definition after it. The deck's bars say it is the pipeline (3,235 + 11,130; chain 900's chart reader has 11,130 as pipeline beyond 2029F and 2,695 as contracted in 2029F). A figure right after a legend of two stage labels is now not stated: the words cannot say which label is whose.
+  - Not mended: CenterPoint's slide of 23 April 2026 gives 7.5 GW firmly committed for 4Q 2025 beside 12.2 GW for 1Q 2026; the 7.5 GW row carries the filing's date, one more chart repeat under another quarter (Known limits).
+  - Part D's quarter sheet: FirstEnergy's largest under-agreement figure of 2025 Q3 is now 2,695 MW (it was 14,365).
+  - 2 tests that fail before; 188 pass. Table52: 1,006 rows (under agreement 358, not stated 190), 767 found again, PASS. Written under the data lock at 12:30:08 to 12:30:13 UTC.
 
 ## 12:27 UTC
 
@@ -547,7 +558,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
   - Check keys, and the method link.
 - **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
-- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 246 checks on table51 for 118 figures, facts and links only):
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 246 checks on table52 for 118 figures, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
   - EIA-861: of the 37 figures set beside a single company's 2025 retail sales, 15 exceed those sales run every hour of the year and 22 do not; 81 are not set beside (this line was last counted on table26 and is now counted again).
@@ -568,7 +579,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 186 now, with mends 15 to 51; mend 47 was not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 188 now, with mends 15 to 52; mend 47 was not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).

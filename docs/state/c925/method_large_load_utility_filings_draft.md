@@ -201,6 +201,8 @@ places "at" another parent's operating company (a merger slide's "8 GW of large 
 marked as that company's, with its state and grid, and is left out of every count of the filer's own figures. A new
 load the regulator approved for a named customer is under agreement. Forecast data a utility submits to a grid
 planner (Oncor's 122 GW for ERCOT's 2026 Regional Transmission Plan) is a forecast, not a request: not stated.
+An expected figure does not take the stage of the figure before it, and a figure right after a chart legend of two
+stage labels ("Pipeline Contracted 5,650 14,365") is not stated, because the words cannot say which label is whose.
 
 ## What it is not
 
