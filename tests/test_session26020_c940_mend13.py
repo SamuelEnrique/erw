@@ -920,5 +920,19 @@ class TestMendNinetyOne(unittest.TestCase):  # session 26023, rows with no servi
         self.assertEqual((r["2,000"]["x_service_date_words"], r["2,000"]["x_service_year"]), ("between now and 2032", "2032"))
 
 
+class TestMendNinetyTwo(unittest.TestCase):  # session 26023, eye read 46 (K2, K6)
+    def test_the_text_before_names_the_one_state(self):  # MDU's 10-Q of 3 August 2023 (Applied Digital, Ellendale)
+        r, _ = read(find("mdu", "At full capacity, the data center requires 180 megawatts", filed="2023-08-03"))
+        self.assertEqual((r["180"]["x_state"], r["180"]["x_state_basis"]), ("ND", "the text read before it names the state"))
+
+    def test_not_when_the_sentence_names_the_companies(self):  # guard: Alliant's IPL and WPL (Iowa and Wisconsin)
+        r, _ = read(find("alliant", "IPL's and WPL's currently executed electric service agreements", filed="2025-05-09"))
+        self.assertEqual(r["2.1"]["x_state"], "")
+
+    def test_not_when_the_sentence_speaks_of_several_companies(self):  # guard: Southern's operating companies
+        r, _ = read(find("southern", "covering approximately nine GWs of electric load", filed="2026-02-19"))
+        self.assertEqual(r["nine"]["x_state"], "")
+
+
 if __name__ == "__main__":
     unittest.main()

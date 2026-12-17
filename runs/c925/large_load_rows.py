@@ -711,6 +711,13 @@ def place(s, ctx, pos, slug, ops, ul):
         state, sb = pst[0], "the parent's one state in EIA-861"
     else:
         state, sb = "", "not stated" if not sts else "several named: " + ";".join(sts)
+        if not sts and not hits and not re.search(r"\b(?:operating|utility) companies\b|\b(?:our|its|the) utilities\b", s):  # mend 92
+            cst = {code for nm, code in STATES.items() if re.search(r"(?<!West )\b" + nm + r"\b(?! Power| Electric| Public| Energy| Gas| Utilities| Edison)", ctx)}
+            cst |= {st for c, st in COMMISSION.items() if re.search(r"\b" + c + r"\b", ctx)}
+            cst |= {m.group(1) for m in re.finditer(r"\b(?:in|near|at)\s+[A-Z][a-z]+(?:\s[A-Z][a-z]+)?,\s([A-Z]{2})\b", ctx)
+                    if m.group(1) in set(STATES.values())}
+            if len(cst) == 1:
+                state, sb = cst.pop(), "the text read before it names the state"
     aside = bool(sts) and ((named and len(named[2]) == 1 and named[2][0] not in sts) or (not named and len(pst) == 1 and pst[0] not in sts))  # mend 53
     if lab:
         state, sb = lab, "the list item's state label"  # mend 57
