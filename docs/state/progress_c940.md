@@ -26,6 +26,8 @@ build is `runs/c940/table15/` (written) (not in git; `runs/c940/table15.build.ou
   (1,062 rows, PASS, 823 found again) written under the lock at 10:32 UTC. The coverage sheet and the Part D, E and F
   sheets were built again on table15. Next: Part E's next states past Oregon (Colorado, Louisiana, North Dakota,
   Montana, South Dakota, Minnesota by MW), robots and terms first.
+  (A commit at 10:35 took the table folders `runs/c940/table2/` to `table15/` into git by a broad `git add -f`; the next
+  commit untracked them again, files kept on disk. They stay in that commit's history on this wip branch.)
 - 10:24 UTC (sessions 26021 and 26022): Parts A to G and the review page done. Part D's fetch ended (1,877
   requests in 869 s, none refused; 5,990 documents). Mend 14 from the 2022 and 2023 rows (105 tests pass). Table13,
   then table14 under the data lock: **C925-2 done**, `warehouse/output/analysis_internal/large_load_utility_filings.csv`
