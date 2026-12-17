@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:26 UTC
+
+- **C940-260, eye read 79 (table124, seed 94079, `runs/c940/eye79/`): no mend.**
+  - Kept rows: 53 of 60 right; 6 Known limits, each listed; 1 not sure. CenterPoint's slide of 23 April 2026, "Firmly Committed Large Industrial Load ~12.2GWs", with no state (K1), and its cumulative energization chart (~13 GW by 2031, K10). WEC's Port Washington copies with no state (K17, K30, K44, K59). Not sure: AES's "310 MW of retail supply to support data centers throughout Ohio" (K29), Q6.
+  - Right, read in full: CenterPoint's "Eligible as Base Load ~10GWs" (K47); AES Indiana's generation "sufficient to provide 390 MW of new load by the end of 2029", not stated (K11).
+  - Dropped sentences: 60 of 60 right. NextEra's footnote "48.5 GW at Dominion Energy, 21 GW at Florida Power & Light and >60 GW at NextEra Energy Resources" splits the slide's pipeline by company, as eye read 32 found. AES's 2.5 GW of agreements are PPAs. Fortis's reports of TEP's 300 MW are Q7.
+
 ## 18:25 UTC
 
 - **C940-259, found again by reader on table124: as C940-197; no change.** The generic reader's 738 rows are all found again, and its 19 "none named" rows have no figure. Of chain 900's readers' 221, 220 are found again: Exelon 29, FirstEnergy 134, NorthWestern 16, PG&E 41. The other is PG&E's 1,400 MW in final engineering of 13 February 2025: a figure the slide prints apart from its label, placed by its arithmetic, and its row says so.
