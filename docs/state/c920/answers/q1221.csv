@@ -1,0 +1,22 @@
+# Chain 920, q1221: How much did a gallon of propane cost America's homes in the week of 19 October 2026, against the same week of each year since 2012?
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T02:54:50Z
+# Careful: EIA's weekly heating fuel price survey, US residential propane (series W_EPLLPA_PRS_NUS_DPG), USD a gallon, taxes included as EIA collects them; the survey runs in the heating season only, from October, so each year's week is the October week nearest the 19th. Prices are not adjusted for inflation.
+# eia_heating_fuel_prices_weekly: Retrieved: 20261022T005142Z (UTC) by warehouse/connectors/eia_heating_fuel_prices.py; 0 requests of 13
+# eia_heating_fuel_prices_weekly: Source: eia:petroleum/pri/wfr U.S. Energy Information Administration, Heating Oil and Propane Update (API v2, route petroleum/pri/wfr), https://www.eia.gov/petroleum/heatingoilpropane/
+# eia_heating_fuel_prices_weekly: File holds 48534 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2012-10-22T00:00:00Z,2.21,"US propane, residential price (USD a gallon), the October week nearest the 19th",2012-10-22
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2013-10-21T00:00:00Z,2.377,"US propane, residential price (USD a gallon), the October week nearest the 19th",2013-10-21
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2014-10-20T00:00:00Z,2.387,"US propane, residential price (USD a gallon), the October week nearest the 19th",2014-10-20
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2015-10-19T00:00:00Z,1.893,"US propane, residential price (USD a gallon), the October week nearest the 19th",2015-10-19
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2016-10-17T00:00:00Z,2.053,"US propane, residential price (USD a gallon), the October week nearest the 19th",2016-10-17
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2017-10-16T00:00:00Z,2.315,"US propane, residential price (USD a gallon), the October week nearest the 19th",2017-10-16
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2018-10-22T00:00:00Z,2.419,"US propane, residential price (USD a gallon), the October week nearest the 19th",2018-10-22
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2019-10-21T00:00:00Z,1.839,"US propane, residential price (USD a gallon), the October week nearest the 19th",2019-10-21
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2020-10-19T00:00:00Z,1.79,"US propane, residential price (USD a gallon), the October week nearest the 19th",2020-10-19
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2021-10-18T00:00:00Z,2.691,"US propane, residential price (USD a gallon), the October week nearest the 19th",2021-10-18
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2022-10-17T00:00:00Z,2.664,"US propane, residential price (USD a gallon), the October week nearest the 19th",2022-10-17
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2023-10-16T00:00:00Z,2.39,"US propane, residential price (USD a gallon), the October week nearest the 19th",2023-10-16
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2024-10-21T00:00:00Z,2.424,"US propane, residential price (USD a gallon), the October week nearest the 19th",2024-10-21
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2025-10-20T00:00:00Z,2.433,"US propane, residential price (USD a gallon), the October week nearest the 19th",2025-10-20
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,residential_price,2026-10-19T00:00:00Z,2.689,"US propane, residential price (USD a gallon), the October week nearest the 19th",2026-10-19

@@ -1,0 +1,10 @@
+# Chain 920, q1231: Which state had the most very large new loads, such as data centres, made public from May 2024 to September 2026, and how many megawatts did they ask for?
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T02:54:50Z
+# Careful: The ERW's public large-load statements: one row a megawatt figure a public document states (utilities', grid operators' and regulators' filings, SEC filings), May 2024 to September 2026, by the state the row names; rows naming several states apart. A statement is often a queue or a forecast, not one load; the same load can be stated by more than one entity, so each entity's largest figure is summed, and that sum is what was asked of grids, not what will be built.
+# large_load_public: Retrieved: 20261014T094252Z (UTC) by warehouse/derived/large_load_public.py; no request to anyone
+# large_load_public: Source: erw:large_load_public ERW derived table, docs/methods/large_load_public.md, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/large_load_public.md; each row's source_url is the regulator's, the SEC's or the publisher's own copy of the document
+# large_load_public: File holds 341 rows, 2024-05-01 to 2026-09-30. This run wrote 341 rows: 341 new, 0 replacing earlier rows with the same (event_id); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+large_load_public,llpub:TX,mw,2026-09-30T00:00:00Z,638900.0,"TX: each entity's largest stated figure, summed (MW)",TX
+large_load_public,llpub:CA,mw,2026-09-30T00:00:00Z,42528.0,"CA: each entity's largest stated figure, summed (MW)",CA
+large_load_public,llpub:GA,mw,2026-09-30T00:00:00Z,84800.0,"GA: each entity's largest stated figure, summed (MW)",GA

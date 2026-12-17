@@ -1,0 +1,11 @@
+# Chain 920, q1235: How much of Canada's electricity came from the wind in 2025, against 2005?
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T02:54:50Z
+# Careful: Statistics Canada table 25-10-0020-01, generation by all classes of producer, wind turbines over all types of generation, MWh.
+# statcan_generation_class_annual: Retrieved: 20261024T114034Z (UTC) by warehouse/connectors/statcan_generation_class.py; the file retrieved 2026-10-24T11:38:34Z
+# statcan_generation_class_annual: Source: statcan:25-10-0020-01 Statistics Canada, Table 25-10-0020-01, Electric power, annual generation by class of producer, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002001
+# statcan_generation_class_annual: File holds 5937 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statcan_generation_class_annual,statcan_gc:ca:all,wind_power_turbine,2005-01-01T00:00:00Z,1551780.0,"Canada, all producers: wind_power_turbine (MWh)",2005
+statcan_generation_class_annual,statcan_gc:ca:all,total_all_types_of_electricity_generation,2005-01-01T00:00:00Z,604369965.0,"Canada, all producers: total_all_types_of_electricity_generation (MWh)",2005
+statcan_generation_class_annual,statcan_gc:ca:all,wind_power_turbine,2025-01-01T00:00:00Z,52296151.0,"Canada, all producers: wind_power_turbine (MWh)",2025
+statcan_generation_class_annual,statcan_gc:ca:all,total_all_types_of_electricity_generation,2025-01-01T00:00:00Z,639456390.0,"Canada, all producers: total_all_types_of_electricity_generation (MWh)",2025

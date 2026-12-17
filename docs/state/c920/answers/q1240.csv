@@ -1,0 +1,15 @@
+# Chain 920, q1240: How much of southeast Europe's electricity came from coal from 1 January to 22 October 2026, against the same span of 2020?
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T02:54:50Z
+# Careful: Energy-Charts (Fraunhofer ISE), public net electricity production by type, a UTC day, summed from 1 January to 22 October; coal is lignite and hard coal; storage's own consumption left out. Southeast Europe is the four countries the table holds: Bulgaria, Greece, Hungary and Romania. Days with a blank are not summed in Energy-Charts' days, so a few days of each span are missing for some types.
+# energy_charts_southeast_europe_daily: Retrieved: 20261024T043206Z (UTC) by warehouse/connectors/energy_charts_southeast.py; the countries retrieved hu 2026-10-24T04:22:15Z, ro 2026-10-24T04:25:34Z, gr 2026-10-24T04:26:16Z, bg 2026-10-24T04:26:54Z
+# energy_charts_southeast_europe_daily: Source: energy_charts:public_power_southeast Energy-Charts.info (Fraunhofer Institute for Solar Energy Systems ISE), public net electricity production, https://energy-charts.info/charts/power/chart.htm?l=en
+# energy_charts_southeast_europe_daily: File holds 128530 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+energy_charts_southeast_europe_daily,energy_charts:bg:coal,public_net_energy,2020-01-01T00:00:00Z,11673032.0,"Bulgaria: lignite and hard coal, 1 January to 22 October (MWh)",bg 2020
+energy_charts_southeast_europe_daily,energy_charts:bg:coal,public_net_energy,2026-01-01T00:00:00Z,6946330.1,"Bulgaria: lignite and hard coal, 1 January to 22 October (MWh)",bg 2026
+energy_charts_southeast_europe_daily,energy_charts:gr:coal,public_net_energy,2020-01-01T00:00:00Z,4219450.0,"Greece: lignite and hard coal, 1 January to 22 October (MWh)",gr 2020
+energy_charts_southeast_europe_daily,energy_charts:gr:coal,public_net_energy,2026-01-01T00:00:00Z,2218547.0,"Greece: lignite and hard coal, 1 January to 22 October (MWh)",gr 2026
+energy_charts_southeast_europe_daily,energy_charts:hu:coal,public_net_energy,2020-01-01T00:00:00Z,2889030.7,"Hungary: lignite and hard coal, 1 January to 22 October (MWh)",hu 2020
+energy_charts_southeast_europe_daily,energy_charts:hu:coal,public_net_energy,2026-01-01T00:00:00Z,1095358.075,"Hungary: lignite and hard coal, 1 January to 22 October (MWh)",hu 2026
+energy_charts_southeast_europe_daily,energy_charts:ro:coal,public_net_energy,2020-01-01T00:00:00Z,7488843.2,"Romania: lignite and hard coal, 1 January to 22 October (MWh)",ro 2020
+energy_charts_southeast_europe_daily,energy_charts:ro:coal,public_net_energy,2026-01-01T00:00:00Z,4225330.75,"Romania: lignite and hard coal, 1 January to 22 October (MWh)",ro 2026

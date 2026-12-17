@@ -1,0 +1,13 @@
+# Chain 920, q1228: Which kind of event cut power to the most American customers in 2025, against 2016?
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T02:54:50Z
+# Careful: DOE's electric emergency incident and disturbance reports (Form OE-417), customers affected as each report gives them, summed by the first event type the report lists. DOE's names for the types changed between 2016 and 2025; a report counts its customers once, and one event can be reported more than once.
+# doe_oe417_events: Retrieved: 20261023T182108Z (UTC) by warehouse/connectors/doe_oe417.py; per row, retrieved_at and vintage (the file's Last-Modified)
+# doe_oe417_events: Source: doe:oe417 U.S. Department of Energy, DOE-417 Annual Summaries, https://doe417.pnnl.gov/
+# doe_oe417_events: File holds 3313 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+doe_oe417_events,oe417:2016:severe_weather,customers_affected,2016-01-01T00:00:00Z,3433725.0,"customers affected, reports of 2016 whose first type is severe_weather",2016 severe_weather
+doe_oe417_events,oe417:2016:system_operations,customers_affected,2016-01-01T00:00:00Z,2628303.0,"customers affected, reports of 2016 whose first type is system_operations",2016 system_operations
+doe_oe417_events,oe417:2016:weather,customers_affected,2016-01-01T00:00:00Z,1806981.0,"customers affected, reports of 2016 whose first type is weather",2016 weather
+doe_oe417_events,oe417:2025:weather_or_natural_disaster,customers_affected,2025-01-01T00:00:00Z,4734878.0,"customers affected, reports of 2025 whose first type is weather_or_natural_disaster",2025 weather_or_natural_disaster
+doe_oe417_events,oe417:2025:physical_attack,customers_affected,2025-01-01T00:00:00Z,832003.0,"customers affected, reports of 2025 whose first type is physical_attack",2025 physical_attack
+doe_oe417_events,oe417:2025:generator_loss_or_failure_not_due_to_fuel_supply_interruption_or_deficiency_or_transmission_failure,customers_affected,2025-01-01T00:00:00Z,182320.0,"customers affected, reports of 2025 whose first type is generator_loss_or_failure_not_due_to_fuel_supply_interruption_or_deficiency_or_transmission_failure",2025 generator_loss_or_failure_not_due_to_fuel_supply_interruption_or_deficiency_or_transmission_failure
