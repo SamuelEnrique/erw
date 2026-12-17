@@ -38,7 +38,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 18:13 UTC
 
-- **C940-252, a figure in two documents of one filing (`runs/c940/exhibit_pairs.py`, `runs/c940/probe_ns/exhibit_pairs123.out`, table123): 28 figures in 16 filings, 56 rows; as decided; the method note now says it.** A release and its slides filed as two exhibits of one 8-K each give a row (Black Hills's 3 GW and 600 MW, DTE's 1.4 GW, FirstEnergy's strategic deck and fact book, Oncor's in Sempra's release and slides): the repeat rule joins copies within a document only, for every parent (as eye read 59 found, C940-198). Sempra 11, FirstEnergy 6, Black Hills 4, DTE 3, NorthWestern 2, Dominion 1, Portland 1. The method's "Not a sum" paragraph named only a 10-Q and its release; it now names the two exhibits and the count.
+- **C940-252, a figure in two documents of one filing (`runs/c940/exhibit_pairs.py`, `runs/c940/probe_ns/exhibit_pairs123.out`, table123): 28 figures in 16 filings, 56 rows; as decided; the method note now says it.** A release and its slides filed as two exhibits of one 8-K each give a row (Black Hills's 3 GW and 600 MW, DTE's 1.4 GW, FirstEnergy's strategic deck and fact book, Oncor's in Sempra's release and slides): the repeat rule joins copies within a document only, for every parent (as eye read 61 found, C940-198). Sempra 11, FirstEnergy 6, Black Hills 4, DTE 3, NorthWestern 2, Dominion 1, Portland 1. The method's "Not a sum" paragraph named only a 10-Q and its release; it now names the two exhibits and the count.
 
 ## 18:12 UTC
 
