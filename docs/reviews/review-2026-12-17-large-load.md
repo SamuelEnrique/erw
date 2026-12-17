@@ -34,6 +34,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:10 UTC
+
+- **C940-174, every Black Hills, Pinnacle West, PPL, AES and Alliant row read (table111: 85 rows in 57 groups); no change** (`runs/c940/probe_ns/*_rows111.out`, `continue_kind111.out`):
+  - All right but the 310 MW already "not sure" (AES's retail supply "to support data centers throughout Ohio": whose load, the filing does not say).
+  - Black Hills: the crypto customer in Cheyenne (45 MW, with an option to 75 MW, 2022), the 500 and 600 MW plan figures (not stated where "expect to serve" or "plan includes", asked where called pipeline), the pipeline of 1 GW and then 3 GW, and the 1.8 GW Cheyenne project (asked). The 75 MW reads plain large load where the 45 MW before it reads crypto: the kind is read from each figure's own words. Of all figures that continue the one before in the same sentence, it is the only one whose kind differs from the other figures' in a way that matters (`continue_kind111.out`, 5 rows; the other 4 differ only between "data centers" and "the sentence names data centers").
+  - Pinnacle West: the 640 MW of data-center capacity needs by 2035 (2022, not stated) and the 5.8 GW of committed load (November 2026: ~0.9 GW currently served, in service; ~4.9 GW not yet served, under agreement).
+  - PPL: Pennsylvania's pipeline (60 GW of potential projects, 13, 31.8 and 35.3 GW in advanced stages of planning, asked; 11 and 11.4 GW under signed agreements and 6.5 and 8.5 GW under construction, under agreement) and Kentucky's (13.7 and 14.7 GW pipeline, 11.6 and 12.8 GW of data-center opportunities, asked; 1.3 and 2.3 GW under signed agreements).
+  - AES and Alliant: signed and contracted data-center load (AES Ohio's 900 MW and 2.1 GW; Alliant's 1.9, 2.1, 3 and 3.4 GW, QTS's 900 MW and Iowa's 370 MW), and AES Indiana's 390 MW "sufficient to provide ... by the end of 2029" (not stated).
+
 ## 16:09 UTC
 
 - **C940-173, every Ameren, AEP and CenterPoint row read (table110: 91 rows); mend 111; three Known limits brought up to date** (`runs/c940/probe_ns/ameren_rows110.out`, `aep_rows110.out`, `centerpoint_rows110.out`):

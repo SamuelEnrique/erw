@@ -1,0 +1,35 @@
+22 rows, 17 groups, Counter({'asked': 17, 'not stated': 3, 'under agreement': 2})
+G1 mw=45 under agreement stage=[customer agreement](the sentence before) st=WY date=[] kind=not data centers (the words before it: crypto x1 ['2022-08-03']
+   W: Black Hills will deliver to the crypto mining customer in Cheyenne, Wyoming, up to 45 megawatts of electric service with an option to expand service to up to 75 megawatts.
+G2 mw=75 under agreement stage=[customer agreement](the sentence before) st=WY date=[] kind=large load; data centers not named in the sen x1 ['2022-08-03']
+   W:  mining customer in Cheyenne, Wyoming, up to 45 megawatts of electric service with an option to expand service to up to 75 megawatts.
+G3 mw=500 asked stage=[pipeline](the sentence before) st= date=[by the end of 2029] kind=large load; the text read before it names dat x1 ['2025-02-05']
+   W: Approximately 500 megawatts of that demand is expected to be served by the end of 2029 through our innovative tariff that re
+G4 mw=500 not stated stage=[]() st= date=[] kind=data centers (the words after it) x1 ['2025-05-08']
+   W: By the end of our five-year plan, we expect to serve 500 megawatts of data center demand from existing customers through our innovative business model that require
+G5 mw=500 not stated stage=[]() st= date=[by 2029] kind=data centers (the words after it) x2 ['2025-11-05']
+   W: "Our five-year plan includes 500 MW of data center demand by 2029, driven by continued Microsoft expansion and Meta's new AI data center, w
+G6 mw=600 asked stage=[pipeline](the sentence) st= date=[] kind=data centers (the words after it) x1 ['2026-02-04']
+   W: owth compared to $4.10 adjusted EPS in 2025 Expect to deliver in upper half of 4% to 6% growth in 2026 to 2030 Includes 600 MW of data center pipeline with minimal capital investment Long-term EPS Growth1 2026 Adjusted EPS2 Capita
+G7 mw=600 asked stage=[pipeline](the figure before it) st= date=[by 2030] kind=large load; the sentence names data centers x1 ['2026-05-06']
+   W: "Our data center pipeline of more than 3 GW includes 600 MW by 2030 in our five-year financial plan primarily driven by Microsoft's expansion of existing operation
+G8 mw=600 asked stage=[pipeline](the figure before it) st=WY date=[by 2030] kind=data centers (the words after it) x2 ['2026-02-04', '2026-08-05']
+   W: Our pipeline exceeds 3 GW, with 600 MW in our five-year plan by 2030 driven by Microsoft's ongoing expansion and Meta's new AI data center to 
+G9 mw=1000 asked stage=[pipeline](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2025-02-05']
+   W: We have a pipeline of data center demand exceeding one gigawatt from existing customers within the next 10 years.
+G10 mw=1800 asked stage=[Progressing toward completion of multiple definitive agreements](the sentence) st=WY date=[] kind=data centers (the words after it) x1 ['2026-08-05']
+   W: • Progressing toward completion of multiple definitive agreements for a 1.8 GW data center project in Wyoming
+G11 mw=1800 asked stage=[seeking](the sentence) st=WY date=[] kind=data centers (the words after it) x3 ['2026-05-06', '2026-05-07', '2026-08-06']
+   W: agreement to procure long lead-time generation equipment with a prospective data center customer seeking to construct a 1.8 GW data center to be served under Wyoming Electric's Large Power Contract Service Tariff.
+G12 mw=2500 asked stage=[requests](the sentence) st= date=[] kind=data centers (the words after it) x1 ['2025-11-05']
+   W: 0%+ beginning in 2028 Upside Opportunities: Negotiating with high-quality partners to serve additional load requests of 2.5 GW+ Generation and transmission investment Strong and growing data center demand Innovative tariff 2 provi
+G13 mw=3000 asked stage=[Pipeline](the sentence) st=WY date=[] kind=data centers (the words before it) x1 ['2026-02-04']
+   W: BKH | 2025 Fourth Quarter and Full Year Review | Feb. 5, 2026 | Current plan includes: Data center load of 600 MW by 2030 with minimal capital investment Data center demand contributing 10%+ of growing consolidated EPS beginning 
+G14 mw=3000 asked stage=[pipeline](the sentence) st= date=[] kind=data centers (the words before it) x2 ['2025-11-05', '2026-05-06']
+   W: We are also actively negotiating with high-quality partners, expanding our data center load pipeline to more than 3 GW from our previously disclosed pipeline of more than 1 GW.
+G15 mw=3000 asked stage=[pipeline](the sentence) st=WY date=[] kind=large load; data centers not named in the sen x1 ['2026-08-05']
+   W: "We are also focused on serving our large-load demand pipeline of more than 3 GW in Wyoming.
+G16 mw=3000 asked stage=[pipeline](the sentence) st=WY date=[] kind=large load; the sentence names data centers x1 ['2026-02-04']
+   W: Our pipeline exceeds 3 GW, with 600 MW in our five-year plan by 2030 driven by Microsoft's ongoing expansion and Meta's new AI data
+G17 mw=3000 asked stage=[requests](the sentence) st=WY date=[] kind=data centers (the words after it) x1 ['2025-11-05']
+   W: II generation project in Rapid City; expect to be in service in 2H 2026 Engaged with high-quality partners representing 3 GW+ of data center load requests Delivering industry-leading reliability Recognized by Escalent as 2025 Most
