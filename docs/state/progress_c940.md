@@ -18,6 +18,7 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 15:55 UTC (session 26023): two probes (not-stated stage words 10/10 right; kinds from words after, 9 read); mend 108 (large load words before another item's data-center words). Table108 built and verified (971 rows), NOT written (lock held). If this window stops here: write table108 by the same command with `runs/c940/table108` and "mends 85 to 108".
 - 15:52 UTC (session 26023): eye read 54 (56/60 kept right, 60/60 dropped); mend 107 (a copy with no state or no date words joins the stated copy). Table107 built and verified (971 rows), NOT written (lock held). If this window stops here: write table107 by the same command with `runs/c940/table107` and "mends 85 to 107".
 - 15:49 UTC (session 26023): eye read 53 (56/60 kept right, 60/60 dropped); mend 106 (an expected figure takes no stage from the one before); two review corrections. Table106 built and verified (975 rows), NOT written (lock held). If this window stops here: write table106 by the same command with `runs/c940/table106` and "mends 85 to 106".
 - 15:45 UTC (session 26023): eye read 52 (49/60 kept right, 60/60 dropped); mend 105 (a state only in the figure's own sub-bullet); a trial mend not kept. Table105 built and verified (975 rows), NOT written (lock held). If this window stops here: write table105 by the same command with `runs/c940/table105` and "mends 85 to 105".

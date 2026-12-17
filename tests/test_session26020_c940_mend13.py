@@ -1151,5 +1151,18 @@ class TestMendHundredSeven(unittest.TestCase):  # session 26023, eye read 54 K17
         self.assertEqual(len(drop_repeats()(rows, [])), 2)
 
 
+class TestMendHundredEight(unittest.TestCase):  # session 26023, C940-163: data-center words of the next item
+    def test_large_load_requests_before_another_items_data_center_words(self):  # PGE, 12 May 2026
+        r, _ = read(find("portland", "1.7 GW of additional incremental large load requests", filed="2026-05-12"))
+        self.assertTrue(r["1.7"]["x_load_kind"].startswith("large load"), r["1.7"]["x_load_kind"])
+
+    def test_large_load_hubs_before_ai_words(self):  # NextEra and Dominion's deck, 18 May 2026
+        r, _ = read(find("nextera", "15 GW of large load hubs by 2035", filed="2026-05-18"))
+        self.assertTrue(r["15"]["x_load_kind"].startswith("large load"), r["15"]["x_load_kind"])
+
+    def test_large_load_requests_from_data_centers_stay_data_centers(self):  # guard: the data centers are the figure's own
+        self.assertTrue(R.load_kind("", " of large load requests from data centers", "", "").startswith("data centers (the words after it)"))
+
+
 if __name__ == "__main__":
     unittest.main()

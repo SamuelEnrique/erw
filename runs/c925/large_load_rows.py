@@ -249,6 +249,11 @@ def load_kind(before, after, s, ctx):
         if side == "after":  # session 26023 (mend 83): "Oil + Gas 114 4 GW" after the figure is the next row of a table
             t = re.sub(r"(?:Data\s?Cen\s?ter\s*/\s*IT|Oil\s*(?:\+|&|and)\s*Gas|Utility\s*(?:\+|&|and)\s*Government|Manufacturing|Crypto\w*)"
                        r"\s+(?!(?:19|20)\d\d\b)\d{1,4}\s*(?:\d[\d,.]*\s*(?:GW|MW)s?\b|$)", " ", t, flags=re.I)
+        if side == "after":  # mend 108: "~95GWs in large load studies Cumulative Data Center Demand"
+            ll = re.match(r"\s*\+?\s*(?:(?:of|in|for|additional|incremental|new|total|the)\s+){0,4}large[- ]loads?\b", t, re.I)
+            d0 = DC.search(t)
+            if ll and d0 and d0.start() > ll.end() + 40:
+                t = t[:ll.end() + 40]
         nd, dc = NONDC.search(t), DC.search(t)
         ind = list(re.finditer(r"\bindustrial (?:load|customers|growth)", t, re.I))  # session 26023 (mend 72)
         if dc and ind:

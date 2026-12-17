@@ -34,6 +34,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:55 UTC
+
+- **C940-163, two probes on table107; mend 108** (`runs/c940/probe_ns/`):
+  - "Not stated" rows whose own words, 160 characters either side of the figure, hold a stage word: 10 of 162 (`runs/c940/notstated_stagewords.py`). All 10 right: AEP's 63 GW "expected to grow" after 7 GW signed; CenterPoint's two "expecting" and "expected to be energized" 8 GW (mends 52 and 106) and its 2030E forecast; CMS's ~200 MW beside ">80 agreements" and ~660 MW unlabelled in a chart; FirstEnergy's projected 4,000 and 3,000 MW beside "+1,100MW under agreement"; its 14,365 MW total of a "Pipeline Contracted" legend; its WV 4.3 GW "contracted and pipeline".
+  - Rows whose kind is data centers from words after the figure, where those words lie past another figure or more than 60 characters on: 9 of 323. 6 right. 2 not right, mended: PGE's "1.7 GW of additional incremental large load requests through 2028 and 2032 Oregon's data center legislation" (12 May 2026) and NextEra's "15 GW of large load hubs by 2035 1. 2025 - 2032E CAGR SaaS revenue enabled by AI partnership" (18 May 2026). 2 Known limits, added: FirstEnergy's "~95GWs in large load studies Cumulative Data Center Demand" (30 July 2025) and CenterPoint's "7.5GWs 50% load growth Now expected TWO years faster ... Data center load" (19 February 2026). CMS's "1½ - 2 GW" under "Manufacturing" is the CMS chart's Known limit.
+  - **Mend 108:** a figure whose own words call it large load ("of additional incremental large load", "of large load hubs") takes no kind from data-center words more than 40 characters past them. 2 rows now "large load; the sentence names data centers"; a guard keeps "large load requests from data centers" data centers. Tests: three in `TestMendHundredEight`; 291 pass. Table108: 971 rows, 731 found again, 0 failed. Waits for the lock.
+
 ## 15:52 UTC
 
 - **C940-162, eye read 54 (table106, seed 94054); mend 107** (`runs/c940/eye54/`):
@@ -1610,6 +1617,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## Known limits
 
 
+- Data-center words of the next item on a slide can give a figure its kind when they lie within 40 characters of the figure's own "large load" words: FirstEnergy's "~95GWs in large load studies Cumulative Data Center Demand" (30 July 2025) reads data centers; CenterPoint's "7.5GWs 50% load growth Now expected TWO years faster than initial forecast Data center load" (19 February 2026), with no "large load" words, does too (C940-163).
 - Two items of one chart or slide with the same value can be one row: the repeat rule joins a figure a document gives twice, and a chart that sets its labels apart from its values cannot say the two are different (Oncor's crypto and utility 3 GW of 3 March 2025; CMS's two "100 MW signed YTD"; C940-151). Oncor's "Active Requests Load" table, whose rows carry their labels, is read row by row.
 
 - A slide that runs its items together can give a figure the state of the item before it: Black Hills's 600 MW of data center demand (4 February 2026) takes CO from "Battery storage for Colorado emission reduction requirements (50 MW in 2027)" (C940-144).
