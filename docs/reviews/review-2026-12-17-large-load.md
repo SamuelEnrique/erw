@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:37 UTC
+
+- **C940-223, every generic row from a deck chain 900's readers read (`runs/c940/beside900_read.py`, table120): 27, all right; no change.**
+  - Exelon (8): the 17+ GW "Q4 large load pipeline" (31 July 2025, asked); the committed 18 GW (under agreement); ComEd's "New TSAs of 6.5+ GW" in the news timeline (three decks; as the opening describes); Tract's "1GW Data Center" plans (three decks, not stated).
+  - FirstEnergy (15): contracted demand (4.1, 4.3, 6.4, 7.9 and ~8 GW, under agreement), the pipeline (11+ GW beyond 2029, ~13 GW, 14.9 GW, 19 GW, asked), "in active contract negotiations with ~4 GW" (asked), the "~95GWs" of large load study requests (in study), 2.1 GW "contracted ... since April" and 1.5 GW "expect ... to be contracted in the next two weeks", West Virginia's "3 GW of potential load", and the chart's 14,365 MW (not stated, as C940-72).
+  - PG&E (4): mend 119's 40 MW, 4.6 GW, 10 GW and 1.8 GW.
+
 ## 17:36 UTC
 
 - **C940-222, eye read 65 (table119, seed 94065, `runs/c940/eye65/`) and mend 120** (table120: 978 rows, 738 found again, 0 failed; 316 tests pass; waits for the lock):
