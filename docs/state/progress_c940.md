@@ -18,6 +18,9 @@ build is `runs/c940/table50/` (written) (not in git; `runs/c940/table50.build.ou
 
 ## State, newest first
 
+- 12:25 UTC (session 26023): opening lines and coverage sheet checked against table50 (agree; C940-69); section times
+  12:03 to 12:23 corrected to their commit times. Next: the "none named" parents' latest documents spot-read (do any
+  name a data-center figure the reader dropped?).
 - 12:23 UTC (session 26023): Part D's first figures read again, table35 to table50 (nine parents changed, each by a
   mend). Review C940-68. Next: the review page's opening five lines checked against review_counts.csv (the second
   count) once more, then the coverage sheet read.

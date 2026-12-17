@@ -32,6 +32,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 12:25 UTC
+
+- **C940-69, the opening lines and the coverage sheet checked against the table** (no change): the five opening lines agree with `runs/c940/review_counts.out` (Duke 7,600; Exelon's four stages; Southern 20,000; 33 parents with rows, 18 none named, 1 not read). The coverage sheet's figure rows agree with the table parent by parent, and by stage sum to asked 374, in study 43, under agreement 360, in service 24, not stated 187 (988 figures; with the 18 none-named rows, 1,006).
+
 ## 12:23 UTC
 
 - Section times from 12:03 to 12:23 UTC are the times of their commits. They were first written ahead of the clock (12:04 to 12:42) and are corrected here; the write times inside each item were read from the clock and stand.
