@@ -399,8 +399,9 @@ class TestMendThirtyFive(unittest.TestCase):  # session 26023, the Part D sheet'
 
 class TestMendThirtySix(unittest.TestCase):  # session 26023, Part F's figures read (runs/c940/partf/figures_read.csv)
     def test_a_ten_year_load_growth_forecast(self):  # Edison International's slides of 25 July 2024 (F106)
-        r, _ = read(find("edison", "2024 Distribution System Plan +4.2 GW +5.6 GW", filed="2024-07-25"))
-        self.assertEqual(r["5.6"]["status"], "not stated")
+        r, skipped = read(find("edison", "2024 Distribution System Plan +4.2 GW +5.6 GW", filed="2024-07-25"))
+        self.assertNotIn("5.6", r)  # mend 36 made it not stated; mend 65 (eye read 22 K51) leaves it out: a system forecast
+        self.assertNotIn("request", skipped.get("5.6 GW", ""))  # what mend 36 mended: never a request
 
     def test_storage_on_a_plan_slide_is_not_load(self):  # Exelon's slides of 30 October 2026 (F14, F52)
         _, s = read(find("exelon", "Forecast ~$1B 500 MW Not included in plan", filed="2026-10-30"))
@@ -637,6 +638,19 @@ class TestMendSixtyFour(unittest.TestCase):  # session 26023, the read of figure
     def test_storage_agreements_stay_out(self):  # TXNM's 10-K of 28 February 2025: "three ESAs of 100 MW, 100 MW, and 50 MW"
         r, skipped = read(find("txnm", "three ESAs of 100 MW", filed="2025-02-28"))
         self.assertNotIn("50", r)
+
+
+class TestMendSixtyFive(unittest.TestCase):  # session 26023, eye read 22 K51
+    def test_a_system_load_forecast_by_its_ev_legend(self):  # Edison's slides of 28 February 2025
+        r, skipped = read(find("edison", "+4.2 GW +5.6 GW EV Load Non-EV Load", filed="2025-02-28"))
+        self.assertNotIn("5.6", r)
+        self.assertEqual(skipped.get("5.6 GW"), "not load: a system load forecast (EV and non-EV load)")
+
+
+class TestMendSixtySix(unittest.TestCase):  # session 26023, eye read 22 D34
+    def test_advanced_discussions_on_a_figure(self):  # NextEra's release of 24 July 2026
+        r, skipped = read(find("nextera", "Of that, FPL is in advanced discussions on 12 GW", filed="2026-07-24"))
+        self.assertEqual(r["12"]["status"], "asked")
 
 
 if __name__ == "__main__":

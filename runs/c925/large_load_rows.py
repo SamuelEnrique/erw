@@ -686,10 +686,16 @@ def rows_of(rec, ops, ul, par):
                 re.search(r"\bownership \(from \d+% to \d+%\)", s[max(0, m.start() - 800):m.start()], re.I) and
                 re.match(r"(?:\s*[\d,.]+\s*MW)*\s+[A-Z][\w.]*(?: [A-Z][\w.]*)* & [A-Z]", s[m.end():]))):  # or the sellers named after
             ok, why = False, "not load: a plant's ownership share"  # session 26023 (mend 58): Colstrip's 222 MW and 370 MW
+        if ok and re.match(r"\s*EV Load\b", s[m.end():]):  # session 26023 (mend 65): Edison's "+5.6 GW EV Load Non-EV Load"
+            ok, why = False, "not load: a system load forecast (EV and non-EV load)"
         if not ok and why == "no load word beside the figure" and ADD_BEFORE.search(before) and \
                 not NOT_LOAD.search(" ".join(re.findall(r"[A-Za-z&'-]+", after)[:6])) and \
                 (textutil.KEY.search(s) or textutil.KEY.search(ctx)):
             ok, why = True, ""  # "This site has the potential to add an incremental 2.2 GWs" (D34), the paragraph names the campus
+        if not ok and why == "no load word beside the figure" and \
+                re.search(r"\b(?:advanced|active|ongoing) (?:discussions|negotiations) (?:on|for|regarding)\s*(?:approximately |about |~)?$", before, re.I) and \
+                (textutil.KEY.search(s) or textutil.KEY.search(ctx)):
+            ok, why = True, ""  # session 26023 (mend 66): "Of that, FPL is in advanced discussions on 12 GW"
         if not ok and why == "no load word beside the figure" and i > 0 and judged[i - 1][1] == "an earlier value the filing compares with" \
                 and re.fullmatch(r"\s*to\s*(?:approximately |about |~)?", s[figs[i - 1].end():m.start()]):
             b0 = segments(s, figs, i - 1)[0]  # session 26008: the words before "from"

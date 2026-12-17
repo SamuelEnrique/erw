@@ -1,0 +1,16 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+___________ TestMendSixtySix.test_advanced_discussions_on_a_figure ____________
+
+self = <test_session26020_c940_mend13.TestMendSixtySix testMethod=test_advanced_discussions_on_a_figure>
+
+    def test_advanced_discussions_on_a_figure(self):  # NextEra's release of 24 July 2026
+        r, skipped = read(find("nextera", "Of that, FPL is in advanced discussions on 12 GW", filed="2026-07-24"))
+>       self.assertEqual(r["12"]["status"], "asked")
+                         ^^^^^^^
+E       KeyError: '12'
+
+tests\test_session26020_c940_mend13.py:653: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendSixtySix::test_advanced_discussions_on_a_figure
+1 failed, 110 deselected in 0.28s

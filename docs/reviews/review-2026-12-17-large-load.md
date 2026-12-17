@@ -1,9 +1,9 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,001 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 983 figures: asked 365, in study 45, under agreement 362, in service 24, not stated 187; and 18 "none named".
-   - Written internal under the data lock at 13:13 UTC. Validator PASS. All 762 of the generic reader's rows found again in the filing's text.
-2. **Utilities:** 52 parents on the list. 33 have rows (58 companies named); 18 name no large load with a figure; 1 not read.
+1. **Rows:** 997 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 978 figures: asked 366, in study 45, under agreement 362, in service 24, not stated 181; and 19 "none named".
+   - Written internal under the data lock at 13:26 UTC. Validator PASS. All 757 of the generic reader's rows found again in the filing's text.
+2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
    - **Exelon:** asked 23,000 (30 October 2026); in study 16,000 (31 July 2025); under agreement 18,000, "committed data center pipeline" (6 May 2026); not stated 11,000, "high probability load" (30 October 2026).
@@ -33,6 +33,15 @@
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 13:26 UTC
+
+- **C940-96, eye read 22 (a fresh draw of table64, seed 94022) and mends 65 and 66** (table66 written at 13:26 UTC; 997 rows; 205 tests pass; `runs/c940/eye22/`):
+  - Kept rows: 56 of 60 right. Not right: K26, CenterPoint's earlier-quarter 7.5 GW in a two-quarter chart (Known limits); K51, SCE's "+5.6 GW", mended. Not sure: K25 (Oncor's "15 GW 25 GW interconnection and premise count") and K44 (whose CMS's "(In Plan) 900 MW" is).
+  - Dropped sentences: 59 of 60 right. Not right: D34, FPL's "Of that, FPL is in advanced discussions on 12 GW" (24 July 2026), mended.
+  - Mend 65: a figure followed by the chart legend "EV Load" is a system load forecast, not load. SCE's six "+5.6 GW" rows (its 2024 Distribution System Plan's 10-year growth of all load) leave the table, and Edison now names no large load with a figure (19 "none named", was 18). This reverses mend 36, which made them not stated (C940-47); its test now checks that they are left out. The +4.2 GW of the same slide was already left out (eye read 21).
+  - Mend 66: a figure right after "advanced (or active, ongoing) discussions (or negotiations) on (or for)", in a sentence or after one that names large load, is load. One row: FPL, 12 GW, asked.
+  - Every other row of table64 unchanged (`runs/c940/diff_64_65.read.out`, `diff_65_66.read.out`).
 
 ## 13:22 UTC
 
@@ -799,7 +808,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 203 now, with mends 15 to 64; mends 47, 54 and 61 to 63 were not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 205 now, with mends 15 to 66; mends 47, 54 and 61 to 63 were not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
@@ -808,6 +817,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 - Slides whose text runs together can give a figure another bullet's stage (eye read 6: Sempra's 26 GW by 2040, Oncor's 15 GW chart), or another column's date and kind (eye read 14 K6: Oncor's "Facilities in queue range in size from 300 MW to 2.6 GW" dated "in 2023" from Tyler's growth). The row keeps its address.
 - Oncor's slide tables ("Data Center / IT 356 210 GW Oil + Gas 101 4 GW ...") can read a data-center cell as not data centers, from the next row's label (eye read 14 K49).
+- CenterPoint's slide of 23 April 2026 charts firmly committed load for two quarters ("4Q 2025 1Q 2026 ... ~12.2GWs ~7.5GWs"); the text order cannot say which value is which quarter, and the 7.5 GW (the earlier quarter's, by the filing's own "more than 12 gigawatts") is a row of the later filing (eye read 22 K26).
 - In Sempra's deck of 26 February 2026, Oncor's queue table's "Other 26 5 GW" cell is left out as a peak, from a note after it ("represents ~60% increase in Oncor's current peak demand of 31 GW"); the table's other cells are rows (C940-92).
 - A slide figure whose next bullet names generation can be dropped as not load: FirstEnergy's "WV Pipeline demand increased ~6x to ~6 GW" before "Expect order for WV Maidsville CCGT facility" (27 October 2026; eye read 21 N2). Three mends moved other rows and were not kept.
 - Chain 900's Exelon reader names its "phase 1 load ... in a cluster study" to ComEd in every deck. The deck of 1 May 2025 (12 GW) does not say whose study it is; that of 31 July 2025 (11 GW) says "at ComEd" (eye read 19 P6).

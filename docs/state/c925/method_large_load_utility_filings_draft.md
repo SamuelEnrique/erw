@@ -230,6 +230,15 @@ Last, a fresh random draw of 60 of the generic reader's 758 rows from the table 
 the figure before it (its stage, asked, is right); one is not sure (a retail supply agreement whose load is not
 said).
 
+After that, the figures left out were read by reason: the 164 left out for want of a load word beside them, the 134
+left out as not load with a load word within 100 characters, the 60 earlier values and the 9 changes. Three narrow
+changes followed. A figure followed by "under Electric Service Agreements" or "under" a construction or engineering
+letter of authorization is load (Dominion's slide of 18 May 2026). A figure followed by the legend "EV Load" is a
+system load forecast, not load, so SCE's ten-year growth of all load leaves the table and Edison names no large load
+with a figure. A figure right after "advanced discussions on" in a sentence about large load is load (FPL's 12 GW). A
+second fresh draw of the table as written (13:13 UTC): 56 of 60 rows right and 59 of 60 sentences rightly left out;
+the two misses among the rows and sentences that the changes could reach were mended.
+
 ## What it is not
 
 - **Not a sum.** No figure is added to another: not across utilities, not across stages, not across quarters (Samuel's
