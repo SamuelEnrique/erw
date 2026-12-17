@@ -1,5 +1,5 @@
 # Chain 920, q1432: At how many border crossings could natural gas flow by pipeline from the United States into Mexico in 2025, against 2015, and with how much capacity?
-# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:54Z
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
 # Careful: EIA's state-to-state capacity of natural gas pipelines, the crossings whose receiving end is Mexico with capacity above zero, billion cubic feet a day. Capacity is what the pipes can carry, not what flowed; EIA's issue of January 2026 gives each year's capacity to 2025.
 # eia_state_to_state_capacity: Retrieved: 20261023T212419Z (UTC) by warehouse/connectors/eia_state_to_state.py
 # eia_state_to_state_capacity: Source: eia:state_to_state_capacity EIA, Natural Gas Data, Pipelines, https://www.eia.gov/naturalgas/data.php

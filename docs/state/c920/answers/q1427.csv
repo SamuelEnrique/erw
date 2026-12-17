@@ -1,5 +1,5 @@
 # Chain 920, q1427: In how many European Union countries did industry use less electricity in 2024 than in 2019?
-# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:53Z
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
 # Careful: Eurostat's energy consumption in industry by activity (nrg_d_indq_n), electricity, all activities (TOTAL), MWh; countries reporting both 2019 and 2024. Only 11 of the 27 report both, and the table holds no EU total for this line, so the 11 are summed; the count says nothing of the EU as a whole. The 11: Bulgaria, Czechia, Estonia, Croatia, Ireland, Latvia, Malta, the Netherlands, Poland, Portugal and Slovenia.
 # eurostat_industry_electricity_annual: Retrieved: 20261026T053156Z (UTC) by warehouse/connectors/eurostat_industry_electricity.py; the file retrieved 2026-10-26T05:28:27Z
 # eurostat_industry_electricity_annual: Source: eurostat:nrg_d_indq_n Eurostat, Energy consumption in industry by NACE Rev. 2 activity, quantities (nrg_d_indq_n), https://ec.europa.eu/eurostat/databrowser/view/nrg_d_indq_n/default/table

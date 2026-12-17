@@ -1,5 +1,5 @@
 # Chain 920, q1437: In how many of EIA's 13 regions was October 2026 warmer than every October from 2018 to 2025?
-# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:54Z
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
 # Careful: The ERW's hourly temperature of each EIA region, its weather stations weighted by county population, October by UTC hour; an hour is written only when every station of the region reports, so a region's October is held only with 90% of its 744 hours or more. October 2026 is held for only 5 of the 13 regions; the other 8 are not counted either way.
 # region_weather_hourly: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
 # region_weather_hourly: Source: erw:region_weather_hourly the ERW's weighted means of noaa_region_station_hourly_<year>, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/region_weather.md

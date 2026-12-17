@@ -1,5 +1,5 @@
 # Chain 920, q1429: In how many states did industry pay more for its energy, per million Btu, in 2024 than in 2014, and than in 2022?
-# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:53Z
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
 # Careful: EIA's State Energy Data System, the industrial sector's average price of all the energy it buys (TEICD), dollars a million Btu, nominal, not adjusted for inflation. A state's average moves with its mix of fuels (gas, electricity, oil, coal) as well as their prices.
 # eia_seds_industrial_annual: Retrieved: 20261119T115233Z (UTC) by warehouse/connectors/eia_seds_industrial.py; 0 requests of 12
 # eia_seds_industrial_annual: Source: eia:seds_industrial U.S. Energy Information Administration, State Energy Data System (API v2, route seds), https://www.eia.gov/state/seds/

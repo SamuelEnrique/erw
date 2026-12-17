@@ -48,6 +48,8 @@ By rule:
 - q1440: the regions' net generation by hour, 1 December 00:00 to 15 December 23:00 UTC; wind's and coal's sums over held hours
   (MWh); a source with no row in an hour is zero; a region held with wind rows in 90% of the 360 hours or more; a region counts
   when wind is the larger; 2019 to 2026.
+  Added after round Y72 (a reader doubted coal's fall): each region's hours held in 2019, 2025 and 2026, and for each year the
+  hours in which all 13 regions report wind and coal, with wind's and coal's mean GW over those hours.
 """
 import calendar, collections, csv, datetime, json, os, re, statistics, sys, zoneinfo
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -475,6 +477,7 @@ def q1439():
 
 def q1440():
     w = collections.defaultdict(float); c = collections.defaultdict(float); hw = collections.defaultdict(set)
+    hr = collections.defaultdict(lambda: collections.defaultdict(dict))
     for r in rows("eia930_region_fuel_hourly"):
         t = r["ts_utc"]
         if t[5:7] != "12" or t[8:10] > "15" or r["variable"] not in ("net_generation_wind_mw", "net_generation_coal_mw"):
@@ -483,6 +486,7 @@ def q1440():
         if v is None:
             continue
         k = (r["entity"].split(":")[1], t[:4])
+        hr[t[:13]][r["variable"][15:19]][k[0]] = v
         if r["variable"] == "net_generation_wind_mw":
             w[k] += v; hw[k].add(t[:13])
         else:
@@ -495,6 +499,15 @@ def q1440():
         if y in ("2019", "2025", "2026"):
             put("q1440", f"list_{y}", " ".join(hit))
     put("q1440", "hours_2026_min", min(len(hw[(x, "2026")]) for x in REG13))
+    for y in ("2019", "2025", "2026"):
+        for x in REG13:
+            put("q1440", f"hours_{y}_{x}", len(hw[(x, y)]))
+    for y in [str(y) for y in range(2019, 2027)]:
+        full = [h for h in hr if h[:4] == y and all(x in hr[h]["wind"] and x in hr[h]["coal"] for x in REG13)]
+        put("q1440", f"full_hours_{y}", len(full))
+        if full:
+            put("q1440", f"full_wind_gw_{y}", sum(sum(hr[h]["wind"].values()) for h in full) / len(full) / 1000)
+            put("q1440", f"full_coal_gw_{y}", sum(sum(hr[h]["coal"].values()) for h in full) / len(full) / 1000)
 
 
 ALL = {f"q{n}": globals()[f"q{n}"] for n in range(1421, 1441)}

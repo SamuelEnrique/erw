@@ -1,5 +1,5 @@
 # Chain 920, q1430: In how many coal-producing states was coal's average sales price higher in 2024 than in 2014?
-# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:53Z
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
 # Careful: EIA's average sales price of coal at the mine, by producing state, open market and captive sales together (TOT), dollars a short ton, nominal; states with a price in both 2014 and 2024 (EIA withholds some). A state's price moves with the kinds of coal it mines and how it sells them, not only with the market.
 # eia_coal_prices_annual: Retrieved: 20261021T202108Z (UTC) by warehouse/connectors/eia_coal_prices.py; 0 requests of 6
 # eia_coal_prices_annual: Source: eia:coal/market-sales-price U.S. Energy Information Administration, Annual Coal Report, average sales price (API v2, route coal/market-sales-price), https://www.eia.gov/coal/annual/

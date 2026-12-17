@@ -1,5 +1,5 @@
 # Chain 920, q1435: In how many of the UK's regions and nations did renewable capacity at least double from the end of 2015 to the end of 2025?
-# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:54Z
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
 # Careful: DESNZ's Regional Renewable Statistics, renewable capacity at 31 December, all technologies, the nine English regions, Scotland, Wales and Northern Ireland. Offshore wind farms are counted in the region DESNZ assigns them to, so a coastal region's figure includes turbines at sea.
 # desnz_regional_renewable_capacity_annual: Retrieved: 20261025T130035Z (UTC) by warehouse/connectors/desnz_regional_renewable_capacity.py; the workbook retrieved 2026-10-25T12:56:48Z; last modified 2026-09-28T13:43:02Z
 # desnz_regional_renewable_capacity_annual: Source: desnz:regional_renewable_capacity_2003_2025 Department for Energy Security and Net Zero, Regional Renewable Statistics: Regional installed capacity MW 2003-2025

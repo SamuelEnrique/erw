@@ -1,5 +1,5 @@
 # Chain 920, q1424: In how many European Union countries did any hard coal arrive from Russia in 2024, against 2021?
-# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:53Z
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
 # Careful: Eurostat's hard coal imports from Russia (partner RU), tonnes, among countries reporting any hard coal imports that year (a row for all partners); a country counts with any tonnes from Russia. Eurostat records the partner as each country reports it (origin or consignment).
 # eurostat_hard_coal_imports_annual: Retrieved: 20261024T115231Z (UTC) by warehouse/connectors/eurostat_coal_imports.py; the answer retrieved 2026-10-24T11:22:52Z; Eurostat's update 2026-10-09T23:00:00+0200
 # eurostat_hard_coal_imports_annual: Source: eurostat:nrg_ti_sff_c0100 Eurostat, Solid fossil fuels imports (nrg_ti_sff), hard coal (C0100), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_sff/default/table

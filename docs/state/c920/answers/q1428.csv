@@ -1,5 +1,5 @@
 # Chain 920, q1428: In how many states did more electricity come in from other states than go out to them in 2024, against 2014 and 2004?
-# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:53Z
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
 # Careful: EIA's state electricity profiles, supply and disposition: net interstate trade, the electricity a state sends to other states less what it takes from them, as EIA derives it (what is left of the state's supply after its sales, direct use, exports abroad and losses). Negative is a state taking in more than it sends out. The 50 states and DC. EIA's lines add to its total disposition in every state from 2007; before 2007 they do not, and the 2004 count rests on EIA's net figure as given.
 # eia_state_source_disposition_annual: Retrieved: 20261021T214814Z (UTC) by warehouse/connectors/eia_state_disposition.py; 0 requests of 6
 # eia_state_source_disposition_annual: Source: eia:electricity/state-electricity-profiles/source-disposition U.S. Energy Information Administration, State Electricity Profiles, supply and disposition (API v2, route electricity/state-electricity-profiles/source-disposition), https://www.eia.gov/electricity/state/

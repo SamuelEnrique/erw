@@ -1,5 +1,5 @@
 # Chain 920, q1423: In how many European Union countries did hard coal from the United States make up a tenth or more of hard coal imports in 2024, against 2014?
-# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:53Z
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
 # Careful: Eurostat's hard coal imports by partner (nrg_ti_sff), tonnes; the share from the United States of imports from all partners, among countries whose imports are above zero; Eurostat writes no row where nothing came, read here as none. A country counts at a tenth or more. Eurostat records the partner as each country reports it (origin or consignment), so coal shipped through another port may be counted there.
 # eurostat_hard_coal_imports_annual: Retrieved: 20261024T115231Z (UTC) by warehouse/connectors/eurostat_coal_imports.py; the answer retrieved 2026-10-24T11:22:52Z; Eurostat's update 2026-10-09T23:00:00+0200
 # eurostat_hard_coal_imports_annual: Source: eurostat:nrg_ti_sff_c0100 Eurostat, Solid fossil fuels imports (nrg_ti_sff), hard coal (C0100), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_sff/default/table

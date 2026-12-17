@@ -1,5 +1,5 @@
 # Chain 920, q1431: Into how many states could more natural gas flow by pipeline from other states in 2025 than in 2015?
-# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:54Z
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
 # Careful: EIA's state-to-state capacity of natural gas pipelines, each pipeline's capacity where it crosses a state border, billion cubic feet a day, summed by the receiving state; borders between two US states (DC among them) only, Canada, Mexico and the Gulf left out. Capacity is what the pipes can carry, not what flowed; gas passing through a state is counted at each border it crosses, so the total over all borders is not the country's capacity.
 # eia_state_to_state_capacity: Retrieved: 20261023T212419Z (UTC) by warehouse/connectors/eia_state_to_state.py
 # eia_state_to_state_capacity: Source: eia:state_to_state_capacity EIA, Natural Gas Data, Pipelines, https://www.eia.gov/naturalgas/data.php

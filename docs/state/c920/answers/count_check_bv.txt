@@ -694,6 +694,28 @@ q1440 count_2023: route 2 5  route 1 5  equal
 q1440 count_2024: route 2 5  route 1 5  equal
 q1440 count_2025: route 2 5  route 1 5  equal
 q1440 count_2026: route 2 5  route 1 5  equal
+q1440 full_coal_gw_2019: route 2 97.67637777777777  route 1 97.67637777777777  equal
+q1440 full_coal_gw_2021: route 2 80.19059718309859  route 1 80.19059718309859  equal
+q1440 full_coal_gw_2022: route 2 89.36252222222222  route 1 89.36252222222222  equal
+q1440 full_coal_gw_2023: route 2 77.7093388888889  route 1 77.7093388888889  equal
+q1440 full_coal_gw_2024: route 2 89.30211881188119  route 1 89.30211881188119  equal
+q1440 full_coal_gw_2025: route 2 101.54227611940298  route 1 101.54227611940298  equal
+q1440 full_coal_gw_2026: route 2 69.6333116883117  route 1 69.6333116883117  equal
+q1440 full_hours_2019: route 2 360  route 1 360  equal
+q1440 full_hours_2020: route 2 0  route 1 0  equal
+q1440 full_hours_2021: route 2 355  route 1 355  equal
+q1440 full_hours_2022: route 2 360  route 1 360  equal
+q1440 full_hours_2023: route 2 360  route 1 360  equal
+q1440 full_hours_2024: route 2 303  route 1 303  equal
+q1440 full_hours_2025: route 2 268  route 1 268  equal
+q1440 full_hours_2026: route 2 77  route 1 77  equal
+q1440 full_wind_gw_2019: route 2 37.120919444444446  route 1 37.120919444444446  equal
+q1440 full_wind_gw_2021: route 2 57.80030985915493  route 1 57.80030985915493  equal
+q1440 full_wind_gw_2022: route 2 49.96936944444444  route 1 49.96936944444444  equal
+q1440 full_wind_gw_2023: route 2 52.388044444444446  route 1 52.388044444444446  equal
+q1440 full_wind_gw_2024: route 2 54.21728382838284  route 1 54.21728382838284  equal
+q1440 full_wind_gw_2025: route 2 55.66143656716418  route 1 55.66143656716418  equal
+q1440 full_wind_gw_2026: route 2 66.48888311688313  route 1 66.48888311688313  equal
 q1440 held_2019: route 2 13  route 1 13  equal
 q1440 held_2020: route 2 12  route 1 12  equal
 q1440 held_2021: route 2 13  route 1 13  equal
@@ -702,6 +724,45 @@ q1440 held_2023: route 2 13  route 1 13  equal
 q1440 held_2024: route 2 12  route 1 12  equal
 q1440 held_2025: route 2 12  route 1 12  equal
 q1440 held_2026: route 2 11  route 1 11  equal
+q1440 hours_2019_CAL: route 2 360  route 1 360  equal
+q1440 hours_2019_CAR: route 2 360  route 1 360  equal
+q1440 hours_2019_CENT: route 2 360  route 1 360  equal
+q1440 hours_2019_FLA: route 2 360  route 1 360  equal
+q1440 hours_2019_MIDA: route 2 360  route 1 360  equal
+q1440 hours_2019_MIDW: route 2 360  route 1 360  equal
+q1440 hours_2019_NE: route 2 360  route 1 360  equal
+q1440 hours_2019_NW: route 2 360  route 1 360  equal
+q1440 hours_2019_NY: route 2 360  route 1 360  equal
+q1440 hours_2019_SE: route 2 360  route 1 360  equal
+q1440 hours_2019_SW: route 2 360  route 1 360  equal
+q1440 hours_2019_TEN: route 2 360  route 1 360  equal
+q1440 hours_2019_TEX: route 2 360  route 1 360  equal
+q1440 hours_2025_CAL: route 2 336  route 1 336  equal
+q1440 hours_2025_CAR: route 2 360  route 1 360  equal
+q1440 hours_2025_CENT: route 2 360  route 1 360  equal
+q1440 hours_2025_FLA: route 2 360  route 1 360  equal
+q1440 hours_2025_MIDA: route 2 360  route 1 360  equal
+q1440 hours_2025_MIDW: route 2 360  route 1 360  equal
+q1440 hours_2025_NE: route 2 360  route 1 360  equal
+q1440 hours_2025_NW: route 2 360  route 1 360  equal
+q1440 hours_2025_NY: route 2 360  route 1 360  equal
+q1440 hours_2025_SE: route 2 359  route 1 359  equal
+q1440 hours_2025_SW: route 2 360  route 1 360  equal
+q1440 hours_2025_TEN: route 2 360  route 1 360  equal
+q1440 hours_2025_TEX: route 2 287  route 1 287  equal
+q1440 hours_2026_CAL: route 2 360  route 1 360  equal
+q1440 hours_2026_CAR: route 2 77  route 1 77  equal
+q1440 hours_2026_CENT: route 2 357  route 1 357  equal
+q1440 hours_2026_FLA: route 2 360  route 1 360  equal
+q1440 hours_2026_MIDA: route 2 360  route 1 360  equal
+q1440 hours_2026_MIDW: route 2 360  route 1 360  equal
+q1440 hours_2026_NE: route 2 358  route 1 358  equal
+q1440 hours_2026_NW: route 2 264  route 1 264  equal
+q1440 hours_2026_NY: route 2 360  route 1 360  equal
+q1440 hours_2026_SE: route 2 360  route 1 360  equal
+q1440 hours_2026_SW: route 2 336  route 1 336  equal
+q1440 hours_2026_TEN: route 2 360  route 1 360  equal
+q1440 hours_2026_TEX: route 2 360  route 1 360  equal
 q1440 hours_2026_min: route 2 77  route 1 77  equal
 q1440 l48_coal_mwh_2019: route 2 35163496.0  route 1 35163496.0  equal
 q1440 l48_coal_mwh_2020: route 2 33387063.0  route 1 33387063.0  equal
@@ -722,4 +783,4 @@ q1440 l48_wind_mwh_2026: route 2 21542433.0  route 1 21542433.0  equal
 q1440 list_2019: route 2 'CENT NE NY TEX'  route 1 'CENT NE NY TEX'  equal
 q1440 list_2025: route 2 'CAL CENT NE NW NY'  route 1 'CAL CENT NE NW NY'  equal
 q1440 list_2026: route 2 'CAL CENT NE NY TEX'  route 1 'CAL CENT NE NY TEX'  equal
-724 figures recounted, 0 differ
+785 figures recounted, 0 differ

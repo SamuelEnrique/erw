@@ -1,5 +1,5 @@
 # Chain 920, q1425: In how many European Union countries was solar capacity larger than the capacity of fuel-burning power plants in 2024, against 2019?
-# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:53Z
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
 # Careful: Eurostat's net maximum capacity (nrg_inf_epc), all operators: solar photovoltaic (RA420) against combustible fuels (CF: plants burning coal, gas, oil, biomass or waste). Capacity is what a plant can make at full output; solar panels make that only in full sun, so more solar capacity does not mean more solar electricity.
 # eurostat_electricity_capacity_annual: Retrieved: 20261024T092414Z (UTC) by warehouse/connectors/eurostat_capacity.py; the data retrieved 2026-10-24T07:17:31Z; Eurostat's last update 22/10/26 23:00:00
 # eurostat_electricity_capacity_annual: Source: eurostat:nrg_inf_epc Eurostat, Electricity production capacities by main fuel groups and operator (nrg_inf_epc), https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epc/default/table

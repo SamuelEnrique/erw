@@ -674,10 +674,29 @@ def main():
         if y in ("2019", "2025", "2026"):
             set_("q1440", f, f"list_{y}", " ".join(hit))
     set_("q1440", f, "hours_2026_min", min(hv(x_, "2026") for x_ in REG13))
+    for y in ("2019", "2025", "2026"):
+        for x_ in REG13:
+            set_("q1440", f, f"hours_{y}_{x_}", hv(x_, y))
+    HP = d.pivot_table(index="ts_utc", columns=["variable", "g"], values="v", aggfunc="first")
+    for y in [str(y) for y in range(2019, 2027)]:
+        hy = HP[HP.index.str[:4] == y]
+        cols = [(vv, x_) for vv in ("net_generation_wind_mw", "net_generation_coal_mw") for x_ in REG13]
+        if all(c_ in hy.columns for c_ in cols):
+            full = hy[cols].dropna()
+        else:
+            full = hy.iloc[0:0]
+        set_("q1440", f, f"full_hours_{y}", int(len(full)))
+        if len(full):
+            set_("q1440", f, f"full_wind_gw_{y}", float(full["net_generation_wind_mw"].sum().sum()) / len(full) / 1000)
+            set_("q1440", f, f"full_coal_gw_{y}", float(full["net_generation_coal_mw"].sum().sum()) / len(full) / 1000)
+    A["q1440"]["careful"] += (f" The lower 48's sums (l48_ figures) are not like for like between years: in 2026 the Carolinas report {f['hours_2026_CAR']} of the 360 hours and "
+                              f"the Northwest {f['hours_2026_NW']}, in 2025 Texas {f['hours_2025_TEX']} and California {f['hours_2025_CAL']}. Over the hours in which all "
+                              f"13 regions report ({f['full_hours_2026']} in 2026, {f['full_hours_2019']} in 2019), wind averaged {f['full_wind_gw_2026']:.1f} GW "
+                              f"against coal's {f['full_coal_gw_2026']:.1f} GW in 2026, and {f['full_wind_gw_2019']:.1f} against {f['full_coal_gw_2019']:.1f} GW in 2019.")
     A["q1440"]["sentence"] = (f"From 1 to 15 December 2026 the wind made more electricity than coal in {f['count_2026']} of the {f['held_2026']} regions held "
-                              f"({nms(f['list_2026'], RGN)}), against {f['count_2019']} of {f['held_2019']} in 2019; across the lower 48 wind made "
-                              f"{f['l48_wind_mwh_2026'] / 1e6:.1f} million MWh against coal's {f['l48_coal_mwh_2026'] / 1e6:.1f} million, from "
-                              f"{f['l48_wind_mwh_2019'] / 1e6:.1f} against {f['l48_coal_mwh_2019'] / 1e6:.1f} million in 2019.")
+                              f"({nms(f['list_2026'], RGN)}), against {f['count_2019']} of {f['held_2019']} in 2019. Across the lower 48 only {f['full_hours_2026']} "
+                              f"hours of 2026 have every region reporting: in them wind averaged {f['full_wind_gw_2026']:.1f} GW against coal's "
+                              f"{f['full_coal_gw_2026']:.1f} GW, where over the 360 hours of 2019 it was {f['full_wind_gw_2019']:.1f} against {f['full_coal_gw_2019']:.1f} GW.")
     # ================= write
     meta = {}
     for k in IDS:

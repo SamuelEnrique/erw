@@ -1,5 +1,5 @@
 # Chain 920, q1426: In how many European Union countries was electricity a quarter or more of all the energy end users consumed in 2023, against 2013?
-# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:00:53Z
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
 # Careful: Eurostat's rate of electrification (nrg_ind_re), electricity's share of final energy consumption (FC_E): the energy homes, businesses, industry and transport use, not the fuel burned to make electricity. A country counts at 25% or more. 2023 is Eurostat's newest year in this table.
 # eurostat_electrification_rate_annual: Retrieved: 20261026T043745Z (UTC) by warehouse/connectors/eurostat_electrification.py; the file retrieved 2026-10-26T04:34:41Z
 # eurostat_electrification_rate_annual: Source: eurostat:nrg_ind_re Eurostat, Rate of electrification by end-user (nrg_ind_re), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_re/default/table
