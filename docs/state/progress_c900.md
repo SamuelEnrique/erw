@@ -334,6 +334,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 20:51 No row to land; waiting (the data machine's next run 18 December, 17:00 UTC).
 - 21:21 No row to land; waiting.
 - 21:51 No row to land; waiting.
+- 22:21 No row to land. Chain 940's branch (last commit 22:21 UTC, session 26023) now holds C940-1 to C940-77, every one "requested" and "after 20 December": on 21 December land the newest (the rows replace one another) and mark the earlier ones superseded, after reading each for a row that does not replace the last.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
