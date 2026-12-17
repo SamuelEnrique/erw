@@ -492,6 +492,7 @@ def q1357():
     for c in R2["q1357"]["list_2024"].split():
         put("q1357", f"{c}_2024", per[(c, "2024")])
     put("q1357", "count_10_2024", sum(1 for k, v in per.items() if k[1] == "2024" and v >= 10))
+    put("q1357", "USA_2024", per[("USA", "2024")]); put("q1357", "USA_2015", per[("USA", "2015")])
 
 
 def q1358():

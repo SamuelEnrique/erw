@@ -1,5 +1,5 @@
 # Chain 920, q1349: In how many states are 1 GW or more of generators that began operating before 1970 still in service, in EIA's list of October 2026?
-# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:07:16Z
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:08:35Z
 # Careful: EIA-860M's operating generators as of October 2026 (operating, on standby or out of service but not retired), nameplate MW, by the year each generator began operating, before 1970. Big hydro dams and some coal, gas and oil units; a unit rebuilt keeps its first year.
 # eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # eia860m_operating_generators: Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py

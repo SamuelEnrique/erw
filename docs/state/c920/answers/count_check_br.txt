@@ -410,6 +410,8 @@ q1357 NLD_2024: route 2 45.35458115916917  route 1 45.35458115916916  equal
 q1357 PRT_2024: route 2 46.427778023247164  route 1 46.42777802324716  equal
 q1357 SWE_2024: route 2 25.926439642126645  route 1 25.926439642126645  equal
 q1357 URY_2024: route 2 42.774817645583674  route 1 42.774817645583674  equal
+q1357 USA_2015: route 2 5.613461232395836  route 1 5.613461232395836  equal
+q1357 USA_2024: route 2 17.20312608041104  route 1 17.20312608041104  equal
 q1357 count_10_2024: route 2 44  route 1 44  equal
 q1357 count_2015: route 2 1  route 1 1  equal
 q1357 count_2024: route 2 15  route 1 15  equal
@@ -514,4 +516,4 @@ q1360 held: route 2 48  route 1 48  equal
 q1360 list_both: route 2 'CT DE FL MA MD ME NH NJ NY PA RI VT'  route 1 'CT DE FL MA MD ME NH NJ NY PA RI VT'  equal
 q1360 list_vs_2024: route 2 'CT DE FL IA IL IN KY MA MD ME MI MN NC ND NH NJ NY OH PA RI SC VA VT WI WV'  route 1 'CT DE FL IA IL IN KY MA MD ME MI MN NC ND NH NJ NY OH PA RI SC VA VT WI WV'  equal
 q1360 list_vs_2025: route 2 'CT DE FL MA MD ME NH NJ NY PA RI VT'  route 1 'CT DE FL MA MD ME NH NJ NY PA RI VT'  equal
-516 figures recounted, 0 differ
+518 figures recounted, 0 differ

@@ -575,6 +575,7 @@ def main():
     for c in f["list_2024"].split():
         set_("q1357", f, f"{c}_2024", per[(c, "2024")])
     set_("q1357", f, "count_10_2024", sum(1 for (c, y), v in per.items() if y == "2024" and v >= 10))
+    set_("q1357", f, "USA_2024", per[("USA", "2024")]); set_("q1357", f, "USA_2015", per[("USA", "2015")])
     A["q1357"]["sentence"] = (f"Of the {f['held_2024']} countries that generated 10 TWh or more in 2024, {f['count_2024']} made a quarter or more of it from wind and solar "
                               f"({cn_(f['list_2024'].split())}), against {f['count_2015']} of {f['held_2015']} in 2015 (Denmark). Twelve of the {f['count_2024']} are in "
                               f"Europe; Denmark led at {per[('DNK', '2024')]:.0f}%. {f['count_10_2024']} countries made a tenth or more; the US made {per[('USA', '2024')]:.0f}%.")
