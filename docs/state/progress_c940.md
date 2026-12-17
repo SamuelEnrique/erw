@@ -18,6 +18,7 @@ build is `runs/c940/table132/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 20:47 UTC: C940-314: 114 Forms 8-K of which no document was read, listed (docs/state/c940/cover_only_8k.csv); mends 134 (an unanswered index is a failed document) and 135 (the coverage notes built again); table135 written (rows as table133's). If this window stops here: table135 is written; landing row C940-70 requested; Part A goes on with probes and fresh eye reads (next seed 94110) on table135.
 - 20:40 UTC: C940-313: PG&E's 18 never-drawn deck rows read, 18 right; C940-312's 'every row read' corrected; now true. If this window stops here: table133 is written; landing row C940-69 requested; Part A goes on with probes and fresh eye reads (next seed 94110) on table133.
 - 20:39 UTC: C940-312: the 6 rows no eye read had drawn, read (4 right, 2 Q4); every row of table133 read by eye at least once. If this window stops here: table133 is written; landing row C940-69 requested; Part A goes on with probes and fresh eye reads (next seed 94109) on table133.
 - 20:37 UTC: C940-311: eye read 107, first pass written blind (54/60 as settled; the 6 others the reader's, each settled verdict holds on a full read); dropped 60 of 60. If this window stops here: table133 is written; landing row C940-69 requested; Part A goes on with probes and fresh eye reads (next seed 94108) on table133.

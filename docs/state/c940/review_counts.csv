@@ -1,6 +1,6 @@
 # Chain 940: every figure of docs/reviews/review-2026-12-17-large-load.md, counted again from CSV files by runs/c940/review_counts.py; 'how' names the file and the count.
 figure,value,how
-table rows,988,rows of runs/c940/table133/large_load_utility_filings.csv
+table rows,988,rows of runs/c940/table135/large_load_utility_filings.csv
 "table rows, status asked",358,by status
 "table rows, status in study",45,by status
 "table rows, status under agreement",369,by status
@@ -20,8 +20,8 @@ settled verdicts: right,591,verdict == right
 settled verdicts: known limits,112,verdict == known limits
 settled verdicts: not sure,47,verdict == not sure
 settled verdicts: not right,0,verdict == not right
-generic reader's rows found again in the kept text,751,runs/c940/table133.verify.out (verify_rows.py)
-generic reader's rows not found again,0,runs/c940/table133.verify.out (verify_rows.py)
+generic reader's rows found again in the kept text,751,runs/c940/table135.verify.out (verify_rows.py)
+generic reader's rows not found again,0,runs/c940/table135.verify.out (verify_rows.py)
 "parents, coverage state none named",19,coverage.csv by state
 "parents, coverage state not read",1,coverage.csv by state
 "parents, coverage state rows",32,coverage.csv by state
@@ -62,6 +62,7 @@ eye106: kept rows right,51 of 60,"runs/c940/eye106/kept_60.csv, verdict == right
 eye106: dropped sentences right,60 of 60,"runs/c940/eye106/dropped_60.csv, verdict == right, of those judged"
 eye107: kept rows right,47 of 60,"runs/c940/eye107/kept_60.csv, verdict == right, of those judged"
 eye107: dropped sentences right,60 of 60,"runs/c940/eye107/dropped_60.csv, verdict == right, of those judged"
+eye109: chain 900's readers' rows right,18 of 18,"runs/c940/eye109/kept_c900.csv, verdict == right, of those judged"
 eye11: kept rows right,54 of 60,"runs/c940/eye11/kept_60.csv, verdict == right, of those judged"
 eye11: dropped sentences right,59 of 60,"runs/c940/eye11/dropped_60.csv, verdict == right, of those judged"
 eye12: kept rows right,54 of 60,"runs/c940/eye12/kept_60.csv, verdict == right, of those judged"
@@ -412,6 +413,8 @@ mend 130: rows of table129 not in table130,1,"runs/c940/table129 and table130 (n
 mend 131: rows of table130 not in table131,0,"runs/c940/table130 and table131 (not in git), rows by parent, date, MW, status and measure words"
 mend 132: rows of table131 not in table132,0,"runs/c940/table131 and table132 (not in git), rows by parent, date, MW, status and measure words"
 mend 133: rows of table132 not in table133,3,"runs/c940/table132 and table133 (not in git), rows by parent, date, MW, status and measure words"
+mend 134: rows of table133 not in table134,0,"runs/c940/table133 and table134 (not in git), rows by parent, date, MW, status and measure words"
+mend 135: rows of table134 not in table135,0,"runs/c940/table134 and table135 (not in git), rows by parent, date, MW, status and measure words"
 rows of chain 900's readers whose first id repeats (the validator's block),8,"the id rule before session 26019, recomputed"
 coverage state of Central Hudson Gas & Electric Corp,none named,coverage.csv
 coverage state of El Paso Electric Co,not read,coverage.csv
@@ -533,4 +536,6 @@ tests of mend 130,2,"tests/test_session26020_c940_mend13.py, class TestMendHundr
 tests of mend 131,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredThirtyOne"
 tests of mend 132,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredThirtyTwo"
 tests of mend 133,1,"tests/test_session26020_c940_mend13.py, class TestMendHundredThirtyThree"
-tests passed (chain 925's and 940's),341,runs/c940/tests_final.out
+tests of mend 135,1,"tests/test_session26020_c940_mend13.py, class TestMendHundredThirtyFive"
+tests of mend 134,1,"tests/test_session24115_c925_table.py, test_index_not_answered_is_failed"
+tests passed (chain 925's and 940's),343,runs/c940/tests_final.out

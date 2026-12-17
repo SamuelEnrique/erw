@@ -107,6 +107,17 @@ class TestTable(unittest.TestCase):
         self.assertEqual({r["x_state"] for r in by("firstenergy")} - {""}, {"OH", "PA", "MD", "WV", "NJ"})
         self.assertIn("FirstEnergy Corp", {r["parties"] for r in by("firstenergy")})
 
+    def test_index_not_answered_is_failed(self):
+        # session 26023 (mend 134, C940-314): Tampa Electric's 8-K of 1 February 2024, whose index answered 502, was counted
+        # as no failed document; an index not answered is a filing none of whose documents was read
+        man = os.path.join(self.ext, "manifest.csv")
+        with open(man, "a", newline="", encoding="utf-8") as f:
+            f.write("mge,8-K,index,0000000000-99-000004,2099-08-04,2099-08-04,https://example.invalid/mge/index.json,502,232,,,,\n")
+        t, cov, nt = self.run_main("--pge", self.pge)
+        c = {r["slug"]: r for r in cov}
+        self.assertEqual((c["mge"]["documents_read"], c["mge"]["documents_failed"]), ("1", "1"))
+        self.assertEqual(c["ppl"]["documents_failed"], "0")
+
     def test_without_pge_table(self):
         t, cov, nt = self.run_main("--pge", os.path.join(self.tmp, "absent.csv"))
         pg = [r for r in t if r["x_slug"] == "pge"]

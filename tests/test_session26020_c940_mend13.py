@@ -1,8 +1,10 @@
 """Chain 940 (session 26020): mend 13 of runs/c925/large_load_rows.py, from the sixth eye read of Part A (runs/c940/eye6/,
 seed 9406). Each case is a real sentence of an SEC filing in runs/c925/extract/, found by a few of its words; the row the
 reader must make of it was read by hand. No request, no model, nothing written."""
+import csv
 import importlib.util
 import json
+import re
 import os
 import sys
 import unittest
@@ -1542,3 +1544,18 @@ class TestMendHundredThirtyThree(unittest.TestCase):  # session 26023, C940-304:
         self.assertEqual(why.get(("2025-04-23", "70 GW")), "an earlier value the filing compares with (chain 900's reader)")
         for kept in (("2025-07-30", "11130"), ("2025-07-30", "2695"), ("2025-04-23", "80000"), ("2025-04-23", "2600")):  # guard: the decks' own values
             self.assertIn(kept, got)
+
+
+class TestMendHundredThirtyFive(unittest.TestCase):  # session 26023 (C940-314): the coverage sheet's notes against its columns
+    def test_notes_agree_with_columns(self):
+        p = os.path.join(ROOT, "docs", "state", "c940", "coverage_large_load_utility_filings.csv")
+        cov = [r for r in csv.DictReader(ln for ln in open(p, encoding="utf-8") if not ln.startswith("#"))]
+        for r in cov:
+            m = re.search(r"(\d+) documents read", r["note"])
+            if m:  # the count a note gives is the sheet's own (Part B's notes kept 2024's counts after Part D read 2022 and 2023)
+                self.assertEqual(m.group(1), r["documents_read"], r["slug"])
+            if r["state"] == "none named":  # each parent with no rows says what was read
+                self.assertTrue(m, r["slug"])
+            if r["state"] == "rows":  # a parent with rows carries no "none with a figure" note
+                self.assertNotIn("none with a MW or GW figure", r["note"], r["slug"])
+        self.assertNotIn("its three are read", " ".join(r["note"] for r in cov))

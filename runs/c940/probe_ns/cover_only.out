@@ -1,0 +1,4 @@
+8-K indexes 2080; no document read 114
+Counter({'the index names no document but the 8-K itself': 113, 'the index answered 502; no document read': 1})
+Counter({'fd': 106, 'earnings': 7, 'event': 1}) Counter({'2022': 29, '2023': 23, '2026': 23, '2025': 22, '2024': 17})
+29 parents

@@ -445,13 +445,15 @@ def main():
         s = u["slug"]
         dd = [x for x in docs if x["slug"] == s and x.get("kind") != "index"]
         ok = [x for x in dd if x.get("status") == "200"]
+        # mend 134 (C940-314): an 8-K whose index was not answered is a filing no document of which was read: a failed document
+        ixf = [x for x in docs if x["slug"] == s and x.get("kind") == "index" and x.get("status") != "200"]
         qs = sorted({x["period"][:7] for x in ok if x["form"] in ("10-Q", "10-K", "20-F", "40-F") and x["period"]})
         rr = [x for x in rows if x["x_slug"] == s and x["status"] != "none named"]
         bespoke = BESPOKE.get(s, "") or (("runs/c900/pge_slides.py's table" + ("" if pge_held else " (not on this machine: PG&E's slides not read)"))
                                          if s == "pge" else "")
         held = BESPOKE.get(s) or (s == "pge" and pge_held)  # a reader of chain 900's whose rows are here
         state = ("rows" if rr else "none named") if (ok or (held and rr)) else ("rows from passages; documents not read" if rr else "not read")
-        cov.append(dict(rank=u["rank"], slug=s, parent=u["parent"], cik=u["cik"], documents_read=len(ok), documents_failed=len(dd) - len(ok),
+        cov.append(dict(rank=u["rank"], slug=s, parent=u["parent"], cik=u["cik"], documents_read=len(ok), documents_failed=len(dd) - len(ok) + len(ixf),
                         periodic_periods_listed=";".join(listed := sorted({x["period"][:7] for x in wl if x["slug"] == s and x["kind"] == "periodic" and x["period"]})),
                         periodic_periods_read=";".join(qs), periodic_periods_not_read=";".join(q for q in listed if q not in qs), first_filed=min((x["filed"] for x in ok), default=""),
                         last_filed=max((x["filed"] for x in ok), default=""), rows=len(rr),

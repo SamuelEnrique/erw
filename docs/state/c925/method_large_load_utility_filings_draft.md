@@ -46,6 +46,12 @@ and the quarterly 6-Ks that carry its management discussion and its investor pre
 figure there is Central Hudson's only when the sentence or the sentences before it name Central Hudson. El Paso
 Electric has filed nothing with the SEC since 2024 and is not read; its figures are in the Texas commission's dockets.
 
+Of the 2,080 Forms 8-K whose documents were found from the filing's index, 113 (2022 to 2026, 106 under Item 7.01 and 7
+under Item 2.02, of 28 parents) list no document but the 8-K itself, which the rule leaves out as the cover; their own
+text is not read. One more, Tampa Electric's of 1 February 2024 (Items 1.01, 2.03, 8.01 and 9.01), was not read because its
+index answered 502. Each is a line of `docs/state/c940/cover_only_8k.csv` (`runs/c940/cover_only.py`), for a machine
+with the SEC connector's contact string to read.
+
 ## How a figure becomes a row
 
 1. **Sentences.** A document's text is cut into sentences; table cells stay on their row's line. A sentence is kept if
@@ -150,12 +156,14 @@ newest filing read, with the count of documents read and of sentences that name 
 
 ## The coverage sheet
 
-Beside the table, `coverage.csv` gives one line for each parent of the list: the documents read and failed, the
+Beside the table, `coverage.csv` gives one line for each parent of the list: the documents read and failed (a filing
+whose index was not answered counts as one failed, mend 134), the
 quarters its 10-Qs and 10-Ks cover in the work list, those read and those not read, its rows by stage, any reader of
 its own, and its state: `rows`, `none named`, or `not read`, with a note: for a parent with no rows, how many
 sentences name data centers or large load without a figure; for one that stopped filing (a Form 15) or files
-nothing, since when. A gap in what was read is a line of this sheet, not a
-silence.
+nothing, since when. The notes are built again with the table's documents (mend 135: until then they kept the counts of
+2024 to 2026 after the filings of 2022 and 2023 were read, and three parents with no rows had none). A gap in what was
+read is a line of this sheet, not a silence.
 
 ## How often the reading is right
 
@@ -282,7 +290,7 @@ were rightly left out. 4 hold figures of one PG&E deck that the slide reader doe
 mended (PG&E's 10 GW of interest before application).
 
 Every kept row those and the later draws took (17 December 2026, 43 draws to 20:06 UTC, the last of the 45 rows no draw had taken), given one verdict on the table
-of mends 85 to 133: 750 of the generic reader's 751 rows. A verdict counts only for a row whose fields have not changed
+of mends 85 to 133 (whose rows mends 134 and 135 leave as they are): 750 of the generic reader's 751 rows. A verdict counts only for a row whose fields have not changed
 since it was given; since a blind second read of the rows one draw alone had taken (eye reads 100 and 102, which agreed on 117 of 121; the
 4 others were each a kind the readers are told of), every row has at least two. 591 are right, 112 are of the kinds
 the table's readers are told of, and 47 are not sure: one company's development

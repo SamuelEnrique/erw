@@ -22,8 +22,8 @@ WHY = {
     "cenhud": "Central Hudson has filed nothing with the SEC since 2024; its parent Fortis Inc. (CIK 1666175) files a 40-F and quarterly 6-Ks, read for it: a figure counts only where Central Hudson is named, and none is.",
     "allete": "ALLETE filed a Form 15 on 29 December 2025; every 10-K and 10-Q before it is read.",
     "avangrid": "Avangrid filed a Form 15 on 2 January 2025; read to its 10-Q of the third quarter of 2024.",
-    "algonquin": "Algonquin files a 40-F once a year; its three are read.",
-    "nationalgrid": "National Grid plc files a 20-F once a year; its three are read (its New York and Massachusetts companies' figures are in New York's commission dockets: Part E).",
+    "algonquin": "Algonquin files a 40-F once a year; its five from 2022 are read.",  # mend 135 (C940-314): three until Part D read 2022 and 2023
+    "nationalgrid": "National Grid plc files a 20-F once a year; its five from 2022 are read (its New York and Massachusetts companies' figures are in New York's commission dockets: Part E).",
 }
 out = []
 for s, c in cov.items():

@@ -256,7 +256,9 @@ def main():
                          ("table129", "table130", "mend 130: rows of table129 not in table130"),
                          ("table130", "table131", "mend 131: rows of table130 not in table131"),
                          ("table131", "table132", "mend 132: rows of table131 not in table132"),
-                         ("table132", "table133", "mend 133: rows of table132 not in table133")):
+                         ("table132", "table133", "mend 133: rows of table132 not in table133"),
+                         ("table133", "table134", "mend 134: rows of table133 not in table134"),
+                         ("table134", "table135", "mend 135: rows of table134 not in table135")):
         pa, pb = (os.path.join(HERE, x, "large_load_utility_filings.csv") for x in (a_, b_))
         if os.path.exists(pa) and os.path.exists(pb):
             ka, kb = keyset(pa), keyset(pb)
@@ -499,7 +501,11 @@ def main():
         add("tests of mend 131", a131, f"tests/{tf}, class TestMendHundredThirtyOne")
         a132 = src.split("class TestMendHundredThirtyThree")[0].count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31 - a32 - a33 - a34 - a35 - a36 - a37 - a38 - a39 - a40 - a41 - a42 - a43 - a44 - a45 - a46 - a48 - a49 - a50 - a51 - a52 - a53 - a55 - a56 - a57 - a58 - a59 - a60 - a64 - a67 - a69 - a70 - a71 - a72 - a73 - a74 - a76 - a77 - a78 - a79 - a80 - a81 - a82 - a83 - a84 - a85 - a86 - a87 - a88 - a89 - a90 - a91 - a92 - a93 - a94 - a95 - a97 - a98 - a101 - a102 - a103 - a104 - a105 - a106 - a107 - a108 - a109 - a110 - a111 - a112 - a113 - a114 - a115 - a116 - a117 - a118 - a119 - a120 - a121 - a122 - a123 - a124 - a125 - a126 - a127 - a128 - a129 - a130 - a131
         add("tests of mend 132", a132, f"tests/{tf}, class TestMendHundredThirtyTwo")
-        add("tests of mend 133", src.count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31 - a32 - a33 - a34 - a35 - a36 - a37 - a38 - a39 - a40 - a41 - a42 - a43 - a44 - a45 - a46 - a48 - a49 - a50 - a51 - a52 - a53 - a55 - a56 - a57 - a58 - a59 - a60 - a64 - a67 - a69 - a70 - a71 - a72 - a73 - a74 - a76 - a77 - a78 - a79 - a80 - a81 - a82 - a83 - a84 - a85 - a86 - a87 - a88 - a89 - a90 - a91 - a92 - a93 - a94 - a95 - a97 - a98 - a101 - a102 - a103 - a104 - a105 - a106 - a107 - a108 - a109 - a110 - a111 - a112 - a113 - a114 - a115 - a116 - a117 - a118 - a119 - a120 - a121 - a122 - a123 - a124 - a125 - a126 - a127 - a128 - a129 - a130 - a131 - a132, f"tests/{tf}, class TestMendHundredThirtyThree")
+        add("tests of mend 133", src.split("class TestMendHundredThirtyFive")[0].count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31 - a32 - a33 - a34 - a35 - a36 - a37 - a38 - a39 - a40 - a41 - a42 - a43 - a44 - a45 - a46 - a48 - a49 - a50 - a51 - a52 - a53 - a55 - a56 - a57 - a58 - a59 - a60 - a64 - a67 - a69 - a70 - a71 - a72 - a73 - a74 - a76 - a77 - a78 - a79 - a80 - a81 - a82 - a83 - a84 - a85 - a86 - a87 - a88 - a89 - a90 - a91 - a92 - a93 - a94 - a95 - a97 - a98 - a101 - a102 - a103 - a104 - a105 - a106 - a107 - a108 - a109 - a110 - a111 - a112 - a113 - a114 - a115 - a116 - a117 - a118 - a119 - a120 - a121 - a122 - a123 - a124 - a125 - a126 - a127 - a128 - a129 - a130 - a131 - a132, f"tests/{tf}, class TestMendHundredThirtyThree")
+        add("tests of mend 135", src.split("class TestMendHundredThirtyFive")[1].count("def test_") if "class TestMendHundredThirtyFive" in src else 0, f"tests/{tf}, class TestMendHundredThirtyFive")
+    t925 = os.path.join(ROOT, "tests", "test_session24115_c925_table.py")  # mend 134's test is in chain 925's table test
+    add("tests of mend 134", open(t925, encoding="utf-8").read().count("def test_index_not_answered_is_failed") if os.path.exists(t925) else 0,
+        "tests/test_session24115_c925_table.py, test_index_not_answered_is_failed")
     # tests
     tt = open(os.path.join(HERE, "tests_final.out"), encoding="utf-8").read() if os.path.exists(os.path.join(HERE, "tests_final.out")) else ""
     m = re.search(r"(\d+) passed", tt)
