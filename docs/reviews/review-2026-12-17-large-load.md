@@ -34,6 +34,17 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:41 UTC
+
+- **C940-156, the 27 "in service" rows read again; mend 104** (table103 to table104; `runs/c940/read_in_service103.out`):
+  - Right (22): MDU's Applied Digital rows (180 MW "at full capacity" after "began to provide power"; 50, 60 and 280 MW "currently online"); FirstEnergy's 2024 data center peak loads by state (160, 160, 30 and 70 MW; the last on a West Virginia and Maryland slide, no state); PG&E's "Energized 174 megawatts"; Pinnacle West's "~0.9 GW Currently Served"; Oncor's 8 GW and 10 GW of energized load, each once in Sempra's release, Oncor's release and the slides.
+  - Known limits (3): CMS's "~450 MW Online" in its new-load chart, whose project the chart does not say.
+  - Not right (2): Oncor's deck of 5 November 2026 sets two quarters side by side: "Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW Studied Load Energized Studied Load Energized Base Load Base Load 44 GW 45 GW". The Q2 column (17 GW studied, 8 GW energized, 44 GW in all) was read as figures of November; they are the August filings' rows.
+  - **Mend 104:** under two quarter headings, in the runs of values the chart's own labels join, the first half of each run is the earlier quarter's: "an earlier value the filing compares with (the chart's earlier quarter)". The second half is the quarter's own and stays. 3 rows leave (17 GW, 8 GW, 44 GW). One deck in the extract has the layout.
+    - The first draft looked 400 characters on and took the next chart's "Eligible Load Conditional Load 19 GW 14 GW" for a column; it also lost the Q3 21 GW, which had been taken only as continuing the figure before it. The second read only the first run and kept the 44 GW. The third is the one kept.
+    - Mend 74's test pinned the Q2 values as rows; it now checks the Q3 values' labels.
+  - Tests: three in `TestMendHundredFour`, failing on the code before; 282 pass; tree-walking 40 passed, 6 skipped. Table104: 975 rows (asked 356, in study 45, under agreement 366, in service 26, not stated 163, none named 19); all 735 of the generic reader's rows found again, 0 failed. Waits for the lock.
+
 ## 15:37 UTC
 
 - **C940-155, one figure with and without its stage; mend 103** (table102 to table103; `runs/c940/same_fig_two_stages.out`):

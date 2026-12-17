@@ -720,8 +720,9 @@ class TestMendSeventyThree(unittest.TestCase):  # session 26023, eye read 30 K16
 class TestMendSeventyFour(unittest.TestCase):  # session 26023, eye reads 28 K24, 31 K35, 33 K31
     def test_a_chart_whose_labels_follow_its_values(self):  # Oncor's Batch Zero chart, 5 November 2026
         r, _ = read(find("sempra", "Studied Load Energized Studied Load Energized", filed="2026-11-05"))
-        self.assertEqual([r[k]["status"] for k in ("17", "8", "21", "10")], ["in study", "in service", "in study", "in service"])
-        self.assertNotIn(r["44"]["status"], ("in study", "in service"))  # the chart's total takes no label of the values before it
+        # session 26023 (mend 104): 17 and 8 GW, the Q2-2026 column, are left out as the quarter before; Q3's keep the labels
+        self.assertEqual([r[k]["status"] for k in ("21", "10")], ["in study", "in service"])
+        self.assertNotIn(r.get("44", {}).get("status"), ("in study", "in service"))  # the chart's total takes no label of the values before it
 
     def test_unequal_runs_untouched(self):
         s = "Q2 17 GW 8 GW 21 GW Studied Load Energized of requests"
@@ -1093,6 +1094,26 @@ class TestMendHundredThree(unittest.TestCase):  # session 26023: AEP's 69 GW of 
     def test_two_states_are_two_figures(self):  # guard: MDU's 50 MW online in North Dakota and 50 MW near Leola
         kept = drop_repeats()([_row(mw="50", x_reader=GEN, x_state="SD"), _row(mw="50", x_reader=GEN, x_state="ND", status="in service")], [])
         self.assertEqual(len(kept), 2)
+
+
+class TestMendHundredFour(unittest.TestCase):  # session 26023, the "in service" rows read: Oncor's deck of 5 November 2026
+    NEEDLE = "Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW"
+    WHY = "an earlier value the filing compares with (the chart's earlier quarter)"
+
+    def test_the_earlier_quarter_is_left_out(self):
+        r, sk = read(find("sempra", self.NEEDLE, filed="2026-11-05"))
+        self.assertNotIn("17", r)
+        self.assertNotIn("8", r)
+        self.assertEqual((sk["17 GW"], sk["8 GW"], sk["44 GW"]), (self.WHY, self.WHY, self.WHY))
+
+    def test_the_quarter_itself_stands(self):
+        r, _ = read(find("sempra", self.NEEDLE, filed="2026-11-05"))
+        self.assertEqual((r["21"]["status"], r["10"]["status"]), ("in study", "in service"))
+
+    def test_the_next_chart_is_not_a_column(self):  # guard: "Eligible Load Conditional Load 19 GW 14 GW"
+        r, sk = read(find("sempra", self.NEEDLE, filed="2026-11-05"))
+        self.assertIn("19", r)
+        self.assertNotEqual(sk.get("19 GW"), self.WHY)
 
 
 if __name__ == "__main__":

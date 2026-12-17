@@ -802,6 +802,22 @@ def rows_of(rec, ops, ul, par):
             ok, why = True, ""
         if not ok and re.search(r"\b(?:TSAs?|transmission security agreements?)\s+(?:of|for|totaling)\s*(?:approximately\s+|about\s+|over\s+|~\s*)?$", before, re.I):
             ok, why, words = True, "", ("TSAs of", "before")  # session 26023 (mend 79): "ComEd Announces New TSAs of 6.5+ GW"
+        qq = re.search(r"\bQ[1-4]\s?-\s?20\d\d\s+Q[1-4]\s?-\s?20\d\d\s+", s[:m.start()])
+        if qq:  # session 26023 (mend 104): two quarters side by side; the first half of each run of values is the earlier
+            at = qq.end()
+            while True:
+                run = re.match(r"((?:\d[\d.,]*\s*GW\s*)+)((?:(?:Studied Load|Energized|Base Load)\s*)*)", s[at:])
+                if not run:
+                    break
+                vals = [at + v.start() for v in re.finditer(r"\d[\d.,]*\s*GW", run.group(1))]
+                if len(vals) >= 2 and len(vals) % 2 == 0 and m.start() in vals:
+                    if m.start() in vals[:len(vals) // 2]:
+                        ok, why = False, "an earlier value the filing compares with (the chart's earlier quarter)"
+                    else:
+                        ok, why = True, ""
+                at += run.end()
+                if not run.group(2):
+                    break
         if re.fullmatch(r"1\s*(?:GW|MW)", m.group(0)) and re.search(r"\b[A-Z][a-z]+\s*$", s[:m.start()]) and not s[m.end():].strip():
             ok, why = False, "a chart title's footnote mark and unit, not a figure"  # session 26023 (mend 55): "Large Load Pipeline 1 GW"
         if ok and (re.search(r"\bownership\b", s[max(0, m.start() - 120):m.start()], re.I) or (
