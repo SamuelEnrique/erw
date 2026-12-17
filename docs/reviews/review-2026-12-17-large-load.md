@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:52 UTC
+
+- **C940-203, Known limits read against table115 (27 items); main merged into the branch; no change to the table.**
+  - Every item that names rows a later mend changed already says so: Black Hills's 600 MW CO copy (mend 103), ConEd's 47 MW kind (mend 112), Oncor's "Other 26 5 GW" (mend 97), FirstEnergy's 6.4 GW state (mend 101), CenterPoint's 8 GW (mend 106), Black Hills's 75 MW option (mend 114). The rest hold on table115, checked by row: CenterPoint's 7.5 GW beside 12.2 GW (23 April 2026), its July chart (3 and 13 GW kept, 9 and 11 GW left out) and its October chart (3, 8 and 11 GW not stated), FirstEnergy's WV ~6 GW left out ("not load: CCGT"). Mend 115 touches no item.
+  - origin/main (568fa96bb, chain 900's landing of 10:23 UTC) merged into `wip/c940-large-load` at 46037e076. One conflict, in `docs/state/landing_request_window1.md`: main's rows C920-30 (as marked) and C920-31 taken, this branch's sections after them kept; no line of main's file lost. No file under `site/` differs from main.
+
 ## 16:50 UTC
 
 - **C940-202, the reverse of C940-201: rows asked, in study or not stated with an agreement word within 60 characters (`runs/c940/agreement_words.py`, table115): 36, none not right; no change.**
