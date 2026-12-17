@@ -396,6 +396,8 @@ def is_load(words, before, after, prev=False):
         return False, "another body's forecast, not the company's load"  # session 26023 (W15, W17)
     if re.search(r"\b(?:double|triple|quadruple)\b[^.;]{0,10}\bthe current\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
         return False, "an earlier value the filing compares with"  # session 26023 (W14: "nearly double the current 24 GW")
+    if re.search(r"\bdata centers in the U\.?S\.?(?=\W)[^;]{0,120}$", before):
+        return False, "a national figure, not the company's load"  # session 26023 (stage_read S9: AES's 90 GW)
     if re.search(r"\bload in excess of\s*$", before, re.I):
         return False, "a threshold, not load"  # session 26023 (top_read T35: "adding load in excess of 75 MWs", Evergy)
     if re.search(r"/MW-Day\s*$", before, re.I):
@@ -623,6 +625,8 @@ def rows_of(rec, ops, ul, par):
             judged[i] = (False, judged[i + 1][1], judged[i][2])
     if re.search(r"\bUpdate to ERCOT Load Forecast\b", s):  # session 26023 (whose_read W13 to W17): a slide of ERCOT's figures
         judged = [(False, "another body's forecast, not the company's load", w) for (_, _, w) in judged]
+    if re.search(r"\bCurrent peak load\b[^.]{0,40}\bForecasted peak load\b", s):  # session 26023 (stage_read S48 to S50)
+        judged = [(False, "a peak, not large load", w) for (_, _, w) in judged]  # a slide of the system's peak (CenterPoint)
     taken = [i for i, (ok, _, _) in enumerate(judged) if ok]
     spans = []  # session 26023: each row's figure, for the growth pairs below
     for i, m in enumerate(figs):

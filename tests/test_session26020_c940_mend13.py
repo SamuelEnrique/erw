@@ -318,5 +318,16 @@ class TestMendTwentyNine(unittest.TestCase):  # session 26023, the weak "asked" 
         self.assertEqual(r["500"]["status"], "not stated")
 
 
+class TestMendThirty(unittest.TestCase):  # session 26023, every "not stated" row read (runs/c940/stage_read_not_stated.out)
+    def test_a_national_figure_is_not_the_companys_load(self):  # AES's 10-K of 11 March 2025 (S9)
+        r, sk = read(find("aes", "demand growth from data centers in the U.S.", filed="2025-03-11"))
+        self.assertNotIn("90", r)
+        self.assertEqual(sk.get("90 GW"), "a national figure, not the company's load")
+
+    def test_a_slide_of_the_systems_peak(self):  # CenterPoint's slides of 29 September 2025 (S48 to S50)
+        r, _ = read(find("centerpoint", "AI Ecosystem ~21GW", filed="2025-09-29"))
+        self.assertEqual(r, {})
+
+
 if __name__ == "__main__":
     unittest.main()
