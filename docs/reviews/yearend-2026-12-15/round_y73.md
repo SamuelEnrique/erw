@@ -1,7 +1,7 @@
 # Round Y73: nine readers on Part BW's candidates (chain 920, session 25001, 17 December 2026, about 07:35 UTC)
 
 **No candidate survives R0. One meets the trade rule and is kept after its faults were checked against the tables.**
-- **Y82 (T1, q1453), mended to name the industry as the Census Bureau does and given its run of years:** over 2024 America's data processing and hosting firms took in $375 billion, 65% of what its electric power companies took in ($579 billion); in 2010, the first year the table holds both, it was 20% ($85 billion against $429 billion). In the last quarter of 2024 alone it was 73% ($99.8 billion against $136.4 billion). Every professional stopped in every draw; two investors passed it on.
+- **Y82 (T1, q1453), mended to name the industry as the Census Bureau does and given its run of years:** over 2024 America's data processing and hosting firms took in $375 billion, 65% of what its electric power companies took in ($579 billion); in 2010, the first year the table holds both, it was 20% ($85 billion against $428 billion). In the last quarter of 2024 alone it was 73% ($99.8 billion against $136.4 billion). Every professional stopped in every draw; two investors passed it on.
 
 **Setup.**
 - The round was registered in `preregistered_y73.md` before any reader answered, with the rules of round Y28 restated. The batch is `batch73.md`.

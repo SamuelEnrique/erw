@@ -361,6 +361,14 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - `build_specs_bv.py`: eu_solar_fuel_run, eu_solar_fuel_bars, eu_electrification_run, eu_electrification_bars; 26 checks, 0 differ. `round_y72.md`, candidates.md Part BV and Round Y72. The next finding is Y82.
 - Lessons for Y73: count each region's hours before summing a regional table over a span; "more than X" over places with none of X is padding; a flat run is a finding when every year is given.
 
+### 17 December 2026, 07:10 to 07:40 UTC: Part BW and round Y73, one kept for the trade (Y82)
+
+- Part BW (q1441 to q1460), questions before any figure of their tables, each table's variables and span listed first; route 2 first, then route 1: 545 figures, 0 differ (577 after round Y73 added q1453's run). q1443 refused (Eurostat's diversity index has no stated direction). q1446 names DESNZ's mixed or dual fired line beside coal-fired.
+- Round Y73: nine from Part BW. Valid (Thanksgiving 3 of 3, negative 0). No R0 survivor. One kept for the trade: Y82 (q1453, America's data processing and hosting firms took in 65% of what its electric power companies did in 2024, 20% in 2010), its gloss "the industry that runs data centres" taken out.
+- `build_specs_bw.py`: hosting_power_revenue_run, hosting_power_share_bars; 32 checks, 0 differ (the check caught $428 billion written as $429). `round_y73.md`, candidates.md Part BW and Round Y73. The next finding is Y83.
+- Chain 900: C920-28 landed in landing AG (07:23 UTC); erw-land3 removed; the render gate now waits on the data lock (exit 5).
+- Lessons for Y74: a gloss is a claim, use the publisher's name; lead with a ratio when "nominal" would be the first fault; set output growth beside capacity growth; say the like-for-like span in the post.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
@@ -376,5 +384,6 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Specs of Y75 to Y77 (`build_specs_bt.py`) wait for the render gate with the rest.
 - Specs of Y78 and Y79 (`build_specs_bu.py`) wait for the render gate with the rest.
 - Specs of Y80 and Y81 (`build_specs_bv.py`) wait for the render gate with the rest.
-- Part BW (q1441 to q1460), questions before any table, each table's variables and span read from the table itself; count each region's hours before any regional sum; then both routes and round Y73 (Y72's lessons above). Candidates to retest: New England's net imports from Canada, from the American side's reports only; wind against coal in December once EIA's hours fill.
+- Specs of Y82 (`build_specs_bw.py`) wait for the render gate with the rest.
+- Part BX (q1461 to q1480), questions before any table, each table's variables and span read from the table itself; then both routes and round Y74 (Y73's lessons above). Candidates to retest: California's autumn battery output beside EIA-860's operating MW; New England's net imports from Canada; wind against coal in December once EIA's hours fill.
 - Part BS (q1361 to q1380), questions before any table, each variable's span read first, repeats checked by subject words against every part and the kept findings; then both routes and round Y69 (Y68's lessons: the run beside any fixed price line; days are not hours; a margin against padded counts; words the outsider can hold, dollars and homes rather than TWh; say when DC is counted).

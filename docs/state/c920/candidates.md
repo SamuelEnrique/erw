@@ -4255,3 +4255,45 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y72.md`. The round is 
   - q1432 (no engineer), q1428 (no investor), q1421 (no engineer);
   - q1424, q1423 and q1435 (no reader stopped).
 - **Not sent to the panel:** q1422, q1427, q1429, q1430, q1431, q1433, q1436, q1437, q1438 and q1439 (above); q1434 (refused).
+
+## Part BW: the 20 answers (q1441 to q1460)
+
+- **Answers:** questions in `questions_bw.md`, written before any figure of their tables was opened, each table's variables and span listed first; answers in `answers/q1441` to `q1460` (CSV, Python, Stata), `answersBW.json`, built by `build_bw.py`.
+- **Route 2:** `count_csv_bw.py`, written and committed before route 1's code: 524 figures at first, 545 after its additions (the days the tables lack, DESNZ's mixed or dual fired line), 577 after round Y73 added q1453's run; 0 differ.
+- **Refused by name:** q1443 (did the EU's energy supply grow more diverse): Eurostat's file gives the diversity index without its method, and the ERW reads no direction into it; the index's own rises (13 of 27) and range are given instead.
+- **A line that would have misled:** DESNZ's coal-fired line in Northern Ireland ends in 2001, but plants that can burn coal and another fuel are a separate line, above zero there to 2022 (q1446 names both).
+- **Tables thinner than their spans, named in the answers:** CAISO's interchange lacks 6 December 2026 and 9 and 10 December 2023 (q1457); the battery table lacks the two days of 25 hours (q1460); the QSS benchmark ends with the quarter from October 2024 (q1453).
+- **Scored for round Y73:** q1453, q1454, q1460, q1451, q1450, q1455, q1445, q1441 and q1459.
+- **Not sent:** q1442 (a count of one); q1443 (refused); q1444 (thin for a stranger); q1446 (2.6 points in 26 years); q1447 and q1448 (2023's eGRID, region names the ERW's own); q1449 (ends in 2022); q1452 (depends on which utilities report losses); q1456 (thin); q1457 and q1458 (small moves).
+
+## Round Y73: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y73.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. One meets the trade rule and is kept after its faults were checked. Specs: `docs/state/c920/posts/build_specs_bw.py` (2 specs, 32 checks, 0 differ). The next finding number is Y83.
+- **Near misses to retest:** T4 (California's batteries gave 25% more from September to November 2026; every professional stopped, one passed it on): set it beside EIA-860's operating battery MW in California for the same months. T10 (97% of the UK's solar on the local networks; every engineer stopped, one investor).
+
+### Y82 (q1453): the data-hosting industry's revenue against the power companies'
+
+- **The one sentence:** Over 2024 America's data processing and hosting firms took in $375 billion, 65% of what its electric power companies took in ($579 billion); in 2010 it was 20% ($85 billion against $428 billion).
+- **The one number:** 65% (20% in 2010).
+- **The numbers:**
+  - The share each year: 20% (2010), 25% (2012), 26% (2014), 30% (2016), 39% (2018), 48% (2020), 55% (2022), 65% (2024); it fell only in 2014 from the year before, and held in 2022.
+  - The last quarter of 2024: $99.8 billion against $136.4 billion (73%); the same quarter of 2014: $32.1 billion against $111.0 billion (29%).
+- **What the readers got right:**
+  - "The industry that runs data centres" was a gloss no table gives: the kept finding uses the Census Bureau's name, data processing and hosting.
+  - Nominal dollars: the finding leads with a ratio of the same year's dollars, which inflation does not move.
+  - The data ends with 2024: said, with the run from 2010.
+  - Revenue is not megawatts: the finding claims only size by revenue.
+- **Why now:** the year's end, and the AI build-out's demand for power; the 2024 benchmark is the Census Bureau's newest whole year in the table.
+- **Source line:** "Source: U.S. Census Bureau, Quarterly Services Survey, 2024 benchmark, total revenue of industries 518 (data processing and hosting) and 2211 (electric power), not seasonally adjusted; via ERW (census_qss_utilities_hosting_quarterly)."
+- **Be careful about:** current dollars; revenue, not electricity used or profit; the table holds electric power from 2010 only; no cause given.
+- **Two charts:**
+  - `hosting_power_revenue_run`: both industries' revenue, each year from 2010 to 2024.
+  - `hosting_power_share_bars`: the share, every other year from 2010 to 2024.
+
+### Dead in Part BW
+
+- **Failed the panel:**
+  - q1460 (every professional stopped, one pass-on), q1445 (one investor), q1451 (no investor);
+  - q1455 (every outsider, no professional: R4 alone keeps nothing);
+  - q1454, q1450 (one engineer); q1441 and q1459 (no reader stopped).
+- **Not sent to the panel:** q1442, q1444, q1446, q1447, q1448, q1449, q1452, q1456, q1457 and q1458 (above); q1443 (refused).

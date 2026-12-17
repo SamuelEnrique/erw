@@ -1,0 +1,148 @@
+{
+ "id": "hosting_power_share_bars",
+ "kind": "bars",
+ "title": "Data processing and hosting revenue as a share of electric power companies' revenue, America, every other year from 2010 to 2024",
+ "titleLines": 3,
+ "source": "Data processing and hosting revenue over electric power revenue, the same year's dollars. Revenue of each whole year, in dollars of that year, not adjusted for the season. Data processing and hosting is the Census Bureau's industry 518; electric power its industry 2211. The table holds electric power from 2010; its newest quarter is October to December 2024. Source: U.S. Census Bureau, Quarterly Services Survey, 2024 benchmark, via ERW (census_qss_utilities_hosting_quarterly).",
+ "rows": [
+  {
+   "label": "2010",
+   "value": 19.88526430520255,
+   "display": "20%",
+   "tone": "mark",
+   "tick": true,
+   "name": "2010: data processing and hosting $85 bn against electric power $428 bn"
+  },
+  {
+   "label": "2012",
+   "value": 25.110212053571427,
+   "display": "25%",
+   "tone": "mark",
+   "tick": true,
+   "name": "2012: data processing and hosting $108 bn against electric power $430 bn"
+  },
+  {
+   "label": "2014",
+   "value": 25.703930624540593,
+   "display": "26%",
+   "tone": "mark",
+   "tick": true,
+   "name": "2014: data processing and hosting $121 bn against electric power $471 bn"
+  },
+  {
+   "label": "2016",
+   "value": 30.033657734756176,
+   "display": "30%",
+   "tone": "mark",
+   "tick": true,
+   "name": "2016: data processing and hosting $138 bn against electric power $460 bn"
+  },
+  {
+   "label": "2018",
+   "value": 38.79301190592493,
+   "display": "39%",
+   "tone": "mark",
+   "tick": true,
+   "name": "2018: data processing and hosting $183 bn against electric power $471 bn"
+  },
+  {
+   "label": "2020",
+   "value": 47.80646844027126,
+   "display": "48%",
+   "tone": "mark",
+   "tick": true,
+   "name": "2020: data processing and hosting $220 bn against electric power $460 bn"
+  },
+  {
+   "label": "2022",
+   "value": 54.823710568475406,
+   "display": "55%",
+   "tone": "mark",
+   "tick": true,
+   "name": "2022: data processing and hosting $308 bn against electric power $562 bn"
+  },
+  {
+   "label": "2024",
+   "value": 64.72604986310262,
+   "display": "65%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2024: data processing and hosting $375 bn against electric power $579 bn"
+  }
+ ],
+ "yMax": 100,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 25,
+   "label": "25"
+  },
+  {
+   "v": 50,
+   "label": "50"
+  },
+  {
+   "v": 75,
+   "label": "75"
+  },
+  {
+   "v": 100,
+   "label": "100%"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "of electric power's revenue,"
+ },
+ "notes": [
+  {
+   "i": 7,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "$375 bn against $579 bn"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1453",
+  "share_pct": {
+   "2010": 19.88526430520255,
+   "2011": 21.44104321417387,
+   "2012": 25.110212053571427,
+   "2013": 26.08800990649845,
+   "2014": 25.703930624540593,
+   "2015": 28.269188799069976,
+   "2016": 30.033657734756176,
+   "2017": 34.0919078886125,
+   "2018": 38.79301190592493,
+   "2019": 42.72812841842835,
+   "2020": 47.80646844027126,
+   "2021": 54.765793942281874,
+   "2022": 54.823710568475406,
+   "2023": 58.54131554036894,
+   "2024": 64.72604986310262
+  }
+ }
+}
