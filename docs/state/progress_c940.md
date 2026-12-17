@@ -18,6 +18,8 @@ build is `runs/c940/table52/` (written) (not in git; `runs/c940/table52.build.ou
 
 ## State, newest first
 
+- 12:31 UTC (session 26023): NextEra's 16.5 GW of federal hub projects asked as Q5 (default: stays; C940-73). Next: the
+  "in study" and "in service" rows over 1 GW read whole.
 - 12:30 UTC (session 26023): under-agreement rows over 5 GW read (47 distinct); mend 52 (an expected figure takes no
   stage from the figure before; a figure after a two-label chart legend is not stated; 2 rows; 2 tests; 188 pass);
   table52 written under the lock at 12:30 UTC; review C940-72; landing row C940-37. Next: the "in study" and "in

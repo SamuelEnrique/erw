@@ -29,8 +29,13 @@
    - (Q2) Duke files almost none of its data-center figures with the SEC (one figure in 93 documents). Should Duke's own investor site be read, as a new source with its license read first? Default: no, SEC filings only.
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
    - (Q4) NorthWestern's slides list each Montana data-center load with "Agreement Status: Development Agreement" (Sabey, Atlas Power, Quantica; since May 2026 the slides call the load "Study Load"). The table reads these 48 rows as under agreement. Is a development agreement an agreement for service? Default: yes, under agreement, as the slide's status says.
+   - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 12:31 UTC
+
+- **C940-73, NextEra's 16.5 GW of federal hub projects** (C940-72's read; no change): the release's paragraph read whole; whether the figure is load or generation is not in the words. Asked as Q5, with a default.
 
 ## 12:30 UTC
 
