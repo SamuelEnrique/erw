@@ -1,5 +1,5 @@
 # Chain 920, q1466: Which of the seven airports had the coldest hour from 1 to 15 December 2026, and how many hours did each spend below freezing?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:40:15Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
 # Careful: The National Weather Service's observations at the seven airports the ERW reads, one per grid: the mean of each hour's observations, degrees Fahrenheit; 1 to 15 December 2026, UTC days; each airport holds 354 to 359 of the 360 hours. An hour counts as below freezing when its mean is below 32 F. The rows of this file are the hours below freezing.
 # weather_obs_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # weather_obs_hourly: Source: nws:observations National Weather Service API, https://api.weather.gov/stations/<station>/observations

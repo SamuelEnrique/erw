@@ -7,9 +7,13 @@ and codes only, read after the questions were committed) before route 1's code w
   year 2015 to 2026; ranks among years holding all 15 days.
 - q1462: CAISO's supply by source each hour, 1 December 00:00 to 16 December 00:00 Pacific (08:00 UTC); hours holding all 13
   sources; imports' share of the 13 summed as CAISO gives them (batteries positive discharging, as the table's header says), and
-  gas's and solar's; 2025 and 2026; and imports' share each Pacific month, June 2025 to 15 December 2026.
+  gas's and solar's; 2025 and 2026; and imports' share each Pacific month, June 2025 to 15 December 2026. Added after round Y74 (an
+  engineer asked whether CAISO's count of imports changed): CAISO's imports a day each month (hours with all 13 sources), beside
+  EIA-930's daily total interchange for CISO (eia930_daily_total_interchange), negated so imports are positive, the mean a day held.
 - q1463: SPP's curtailed wind (curtailed_wind_mwh) of area SPP by Central day, 1 to 14 December, each year held; SWPW's apart;
-  ranks among years holding all 14 days.
+  ranks among years holding all 14 days. Added after round Y74 (readers asked for a share): EIA-930's SPP wind output
+  (eia930_ba_wind_solar_hourly, eia930:SWPP, net_generation_wind_mw) summed over the hours of 1 to 14 December, Central days, each
+  year held (from 2018); the share curtailed is the curtailed MWh over the curtailed and the made summed.
 - q1464: ERCOT's batteries (eia930:ERCO), energy discharged each Central day, 1 to 14 December, 2024 to 2026; the commonest
   peak discharge hour; the days the table does not hold are named.
 - q1465: generation out of service (outage_mw_total), SPP's Total and CAISO's, the mean over the hours held, 1 to 15 December
@@ -21,7 +25,7 @@ and codes only, read after the questions were committed) before route 1's code w
 - q1468: ERCOT settlement points' real-time basis to the hub average (rtm_basis), 28 September to 15 December 2026, the plain mean
   over points and days by the table's resource class.
 - q1469: the sub-regions' average demand (avg_mw) of 2019 and 2025, sub-regions holding both; a sub-region counts at 10% growth or
-  more.
+  more; added after round Y74, the top three's 2019 averages.
 - q1470: the queues' MW withdrawn by year (entity iso_queue:<grid>), CAISO and SPP summed (ERCOT's summary holds no withdrawn row:
   ERCOT is refused for this part); full years to 2025 (2026 runs to the October snapshots, apart); the year with the most; 2025.
 - q1471: Berkeley Lab's median months from request to operation by grid, projects operating in 2015 and in 2025.
@@ -34,7 +38,9 @@ and codes only, read after the questions were committed) before route 1's code w
 - q1475: County Business Patterns, nonresidential building construction (2362), employment by state, 2012 and 2023; a state
   counts at 25% growth or more.
 - q1476: Berkeley Lab's hybrid PPAs, the battery's adder in real 2024 USD per MWh of solar (x_bess_adder_usd_mwh_pv), by the PPA's
-  execution date (event_date) before 2022 or from 2022; mean and median.
+  execution date (event_date) before 2022 or from 2022; mean and median. Added after round Y74 (readers asked for the battery's size):
+  among the same PPAs, the medians of the battery-to-solar ratio (x_bess_pv_ratio), the adder per MWh stored
+  (x_bess_adder_usd_mwh_stored) and the adder per MW of battery a month (x_bess_adder_usd_mw_month).
 - q1477: CAISO's supply each hour, 1 June 00:00 to 1 December 00:00 Pacific; hours when batteries_mw exceeds natural_gas_mw; 2025
   and 2026.
 - q1478: DOE's GRIP selections, federal dollars (x_federal_usd); single-state projects summed by state; multi-state projects apart.
@@ -195,13 +201,19 @@ def q1462():
         put("q1462", f"imports_share_{y}", 100 * imp / tot)
         put("q1462", f"gas_share_{y}", 100 * sum(h[t]["natural_gas_mw"] for t in full) / tot)
         put("q1462", f"solar_share_{y}", 100 * sum(h[t]["solar_mw"] for t in full) / tot)
-    h = caiso_hours("2025-06-01T07:00", "2026-12-16T08:00"); mi = collections.defaultdict(float); mt = collections.defaultdict(float)
+    h = caiso_hours("2025-06-01T07:00", "2026-12-16T08:00"); mi = collections.defaultdict(float); mt = collections.defaultdict(float); mh = collections.Counter()
     for t in h:
         if all(k in h[t] for k in CAISO_SRC):
             lt = datetime.datetime.fromisoformat(t + ":00+00:00").astimezone(zoneinfo.ZoneInfo("America/Los_Angeles"))
-            m = f"{lt.year}-{lt.month:02d}"; mi[m] += h[t]["imports_mw"]; mt[m] += sum(h[t][k] for k in CAISO_SRC)
+            m = f"{lt.year}-{lt.month:02d}"; mi[m] += h[t]["imports_mw"]; mt[m] += sum(h[t][k] for k in CAISO_SRC); mh[m] += 1
     for m in sorted(mi):
-        put("q1462", f"imports_share_month_{m}", 100 * mi[m] / mt[m])
+        put("q1462", f"imports_share_month_{m}", 100 * mi[m] / mt[m]); put("q1462", f"caiso_imports_mwh_day_{m}", 24 * mi[m] / mh[m])
+    ei = collections.defaultdict(float); en = collections.Counter()
+    for e, k, t, v in series("eia930_daily_total_interchange", lambda r: r["entity"] == "eia930:CISO" and r["variable"] == "total_interchange_mwh"):
+        if "2025-06" <= t[:7] <= "2026-12":
+            ei[t[:7]] += v; en[t[:7]] += 1
+    for m in sorted(ei):
+        put("q1462", f"eia_net_imports_mwh_day_{m}", -ei[m] / en[m]); put("q1462", f"eia_days_{m}", en[m])
 
 
 def q1463():
@@ -218,6 +230,17 @@ def q1463():
         put("q1463", f"swpw_wind_mwh_{y}", s[y])
     full = {y: sum(v) for y, v in d.items() if len(v) == 14}
     put("q1463", "rank_2026_high", ranks(full, "2026")[0]); put("q1463", "highest_year", ranks(full, "2026")[1])
+    g = collections.defaultdict(float); gh = collections.Counter()
+    for e, k, t, v in series("eia930_ba_wind_solar_hourly", lambda r: r["entity"] == "eia930:SWPP" and r["variable"] == "net_generation_wind_mw" and r["ts_utc"][5:7] in ("11", "12")):
+        lt = datetime.datetime.fromisoformat(t.replace("Z", "+00:00")).astimezone(zoneinfo.ZoneInfo("America/Chicago"))
+        if lt.month == 12 and lt.day <= 14:
+            g[str(lt.year)] += v; gh[str(lt.year)] += 1
+    sh = {}
+    for y in sorted(g):
+        put("q1463", f"wind_made_mwh_{y}", g[y]); put("q1463", f"wind_hours_{y}", gh[y])
+        if y in full:
+            sh[y] = 100 * full[y] / (full[y] + g[y]); put("q1463", f"share_pct_{y}", sh[y])
+    put("q1463", "share_rank_2026_high", ranks(sh, "2026")[0]); put("q1463", "share_highest_year", ranks(sh, "2026")[1])
 
 
 def cycle(ent, var, last):
@@ -313,6 +336,7 @@ def q1469():
     put("q1469", "count_fell", len([e for e in both if g[e] < 0]))
     for i, e in enumerate(order(g)[:3]):
         put("q1469", f"top{i + 1}", e); put("q1469", f"top{i + 1}_pct", g[e]); put("q1469", f"top{i + 1}_mw_2025", d[(e, "2025")])
+        put("q1469", f"top{i + 1}_mw_2019", d[(e, "2019")])
 
 
 def q1470():
@@ -399,13 +423,19 @@ def q1475():
 
 
 def q1476():
-    a = collections.defaultdict(list)
+    a = collections.defaultdict(list); x = collections.defaultdict(lambda: collections.defaultdict(list))
     for r in rows("lbnl_hybrid_ppa_prices"):
         v = flt(r["x_bess_adder_usd_mwh_pv"])
         if v is not None and r["event_date"][:4].isdigit():
-            a["from2022" if r["event_date"][:4] >= "2022" else "before2022"].append(v)
+            k = "from2022" if r["event_date"][:4] >= "2022" else "before2022"
+            a[k].append(v)
+            for c, nm in (("x_bess_pv_ratio", "ratio"), ("x_bess_adder_usd_mwh_stored", "stored"), ("x_bess_adder_usd_mw_month", "mw_month")):
+                if flt(r[c]) is not None:
+                    x[k][nm].append(flt(r[c]))
     for k in sorted(a):
         put("q1476", f"n_{k}", len(a[k])); put("q1476", f"mean_{k}", sum(a[k]) / len(a[k])); put("q1476", f"median_{k}", statistics.median(a[k]))
+        for nm in ("ratio", "stored", "mw_month"):
+            put("q1476", f"median_{nm}_{k}", statistics.median(x[k][nm])); put("q1476", f"n_{nm}_{k}", len(x[k][nm]))
 
 
 def q1477():

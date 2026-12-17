@@ -1,5 +1,5 @@
 # Chain 920, q1473: In which hour of the day was the marginal CO2 rate lowest in 2023, in Texas and in California?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:40:15Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
 # Careful: The ERW's marginal CO2 rate by AVERT's displacement on EPA's AVERT v4.3 regional data for 2023: each hour's kg of CO2 per MWh of the fossil plants that would move first; the mean of each hour of the day over the year, local time (Central for Texas, Pacific for California). The rows' times carry the local hour, not a UTC time.
 # epa_avert_marginal_co2_hourly: Retrieved: 20261214T104638Z (UTC) by warehouse/connectors/epa_avert.py; texas RDF retrieved 2026-12-10T19:17:41Z, last modified 2024-04-09T15:39:11Z; california RDF retrieved 2026-12-10T19:17:42Z, last modified 2024-04-09T15:27:20Z
 # epa_avert_marginal_co2_hourly: Source: epa:avert_rdf U.S. Environmental Protection Agency, AVERT v4.3 regional data files for 2023 (April 2024), https://www.epa.gov/avert/download-avert

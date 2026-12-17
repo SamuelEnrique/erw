@@ -1,5 +1,5 @@
 # Chain 920, q1478: Which states got the most federal money in DOE's first two rounds of grid resilience and innovation grants, and how much in all?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:40:15Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
 # Careful: DOE's Office of Electricity, Grid Resilience and Innovation Partnerships, the projects selected in the first two rounds (announced in October 2023 and in August and October 2024): the federal share of each project, USD. A project in one state is counted to it; the projects spanning several states are given apart, as the table does not split their dollars. Selections are not payments made.
 # doe_grip_selections: Retrieved: 20261023T192455Z (UTC) by warehouse/connectors/doe_grip.py; the projects page retrieved 2026-10-23T19:08:05Z
 # doe_grip_selections: Source: doe:grip_selections U.S. Department of Energy, Office of Electricity, GRIP Program Projects, https://www.energy.gov/oe/grid-resilience-and-innovation-partnerships-grip-program-projects

@@ -245,7 +245,19 @@ def main():
         set_("q1462", f, f"imports_share_{y}", float(100 * g.imports_mw.sum() / g.tot.sum()))
         set_("q1462", f, f"gas_share_{y}", float(100 * g.natural_gas_mw.sum() / g.tot.sum())); set_("q1462", f, f"solar_share_{y}", float(100 * g.solar_mw.sum() / g.tot.sum()))
     for m_, g in CF[(CF.index >= "2025-06-01T07:00") & (CF.index < "2026-12-16T08:00")].groupby("pm"):
-        set_("q1462", f, f"imports_share_month_{m_}", float(100 * g.imports_mw.sum() / g.tot.sum()))
+        set_("q1462", f, f"imports_share_month_{m_}", float(100 * g.imports_mw.sum() / g.tot.sum())); set_("q1462", f, f"caiso_imports_mwh_day_{m_}", float(24 * g.imports_mw.sum() / len(g)))
+    T2 = "eia930_daily_total_interchange"
+    e_ = ser(T2, lambda x: (x.entity == "eia930:CISO") & (x.variable == "total_interchange_mwh") & (x.ts_utc.str[:7] >= "2025-06") & (x.ts_utc.str[:7] <= "2026-12"))
+    for m_, g in e_.groupby(e_.ts_utc.str[:7]):
+        set_("q1462", f, f"eia_net_imports_mwh_day_{m_}", float(-g.v.mean())); set_("q1462", f, f"eia_days_{m_}", len(g))
+        rows.append(row(T2, "eia930:CISO", "total_interchange_mwh", f"{m_}-01T00:00:00Z", float(-g.v.mean()), f"CAISO (EIA-930): net imports, mean a day, {m_} (MWh)", f"eia {m_}"))
+    A["q1462"]["tables"].append(T2)
+    rr_ = {m_: 100 * f[f"caiso_imports_mwh_day_{m_}"] / f[f"eia_net_imports_mwh_day_{m_}"] for m_ in ("2025-11", "2025-12", "2026-11", "2026-12")}
+    A["q1462"]["careful"] += (f" Set beside EIA-930's net imports for CAISO (eia930_daily_total_interchange, negated, the mean a day of the days held), CAISO's "
+                              f"column was {rr_['2025-11']:.0f}% and {rr_['2025-12']:.0f}% of EIA-930's in November and December 2025, and {rr_['2026-11']:.0f}% "
+                              f"and {rr_['2026-12']:.0f}% in November and December 2026 (EIA-930's December 2026 to the 14th). Most of the fall in December's "
+                              f"share is CAISO's column moving against EIA-930's, not a fall of that size in the net imports EIA-930 counts; the tables do not "
+                              f"say why the two moved apart.")
     A["q1462"]["sentence"] = (f"Imports made {f['imports_share_2026']:.1f}% of California's grid supply from 1 to 15 December 2026, against "
                               f"{f['imports_share_2025']:.1f}% on the same days of 2025 ({f['imports_mwh_2026'] / 1e6:.2f} TWh against "
                               f"{f['imports_mwh_2025'] / 1e6:.2f} TWh), while natural gas made {f['gas_share_2026']:.1f}% against {f['gas_share_2025']:.1f}% "
@@ -268,6 +280,21 @@ def main():
             set_("q1463", f, f"swpw_wind_mwh_{y}", float(g.v.sum()))
     od = sorted(WC, key=lambda k: (-WC[k], k))
     set_("q1463", f, "rank_2026_high", od.index("2026") + 1); set_("q1463", f, "highest_year", od[0])
+    T2 = "eia930_ba_wind_solar_hourly"
+    w_ = ser(T2, lambda x: (x.entity == "eia930:SWPP") & (x.variable == "net_generation_wind_mw") & x.ts_utc.str[5:7].isin(["11", "12"]))
+    w_["lt"] = pd.to_datetime(w_.ts_utc, utc=True).dt.tz_convert("America/Chicago")
+    w_ = w_[(w_["lt"].dt.month == 12) & (w_["lt"].dt.day <= 14)]
+    SH = {}
+    for y, g in w_.groupby(w_["lt"].dt.year.astype(str)):
+        set_("q1463", f, f"wind_made_mwh_{y}", float(g.v.sum())); set_("q1463", f, f"wind_hours_{y}", len(g))
+        rows.append(row(T2, "eia930:SWPP", "net_generation_wind_mw", f"{y}-12-01T06:00:00Z", float(g.v.sum()), f"SPP (EIA-930): wind made, 1 to 14 December {y}, Central (MWh)", f"made {y}"))
+        if y in WC:
+            SH[y] = 100 * WC[y] / (WC[y] + float(g.v.sum())); set_("q1463", f, f"share_pct_{y}", SH[y])
+    os_ = sorted(SH, key=lambda k: (-SH[k], k))
+    set_("q1463", f, "share_rank_2026_high", os_.index("2026") + 1); set_("q1463", f, "share_highest_year", os_[0])
+    A["q1463"]["tables"].append(T2)
+    A["q1463"]["careful"] += (" Set beside the wind SPP made (EIA-930's hourly wind output for SWPP, Central days, from 2018), the share curtailed is the curtailed "
+                              "MWh over the curtailed and the made summed: the ERW's sum of two publishers' figures, not a figure either gives.")
     A["q1463"]["sentence"] = (f"SPP's grid curtailed {f['wind_mwh_2026'] / 1000:,.0f} GWh of wind power from 1 to 14 December 2026, the most of any year from 2014 "
                               f"and more than twice the {f['wind_mwh_2025'] / 1000:,.0f} GWh of the same days of 2025; the most before was "
                               f"{f['wind_mwh_2022'] / 1000:,.0f} GWh in 2022, and {f['wind_mwh_2014'] / 1000:,.1f} GWh in 2014.")
@@ -390,6 +417,7 @@ def main():
     set_("q1469", f, "held", len(both)); set_("q1469", f, "count_10", len([e for e in both if gr[e] >= 10])); set_("q1469", f, "count_fell", len([e for e in both if gr[e] < 0]))
     for i, e in enumerate(sorted(gr, key=lambda k: (-gr[k], k))[:3]):
         set_("q1469", f, f"top{i + 1}", e); set_("q1469", f, f"top{i + 1}_pct", gr[e]); set_("q1469", f, f"top{i + 1}_mw_2025", SG[(e, "2025")])
+        set_("q1469", f, f"top{i + 1}_mw_2019", SG[(e, "2019")])
     A["q1469"]["sentence"] = (f"Average demand grew 10% or more from 2019 to 2025 in {f['count_10']} of the {f['held']} EIA sub-regions held, and fell in "
                               f"{f['count_fell']}; the most was {f['top1_pct']:.0f}% in the {NODE[f['top1']].split(' (')[0]}, then {f['top2_pct']:.0f}% in the "
                               f"{NODE[f['top2']].split(' (')[0]} and {f['top3_pct']:.0f}% in the {NODE[f['top3']].split(' (')[0]} "
@@ -526,17 +554,22 @@ def main():
                               f"{f['us_2012']:,.0f} to {f['us_2023']:,.0f}.")
 
     T = "lbnl_hybrid_ppa_prices"
-    d = read(T, usecols=["event_id", "event_date", "x_state", "x_bess_adder_usd_mwh_pv"]); d = S(d, ["event_id", "event_date", "x_state"]); d["v"] = num(d.x_bess_adder_usd_mwh_pv)
+    d = read(T, usecols=["event_id", "event_date", "x_state", "x_bess_adder_usd_mwh_pv", "x_bess_pv_ratio", "x_bess_adder_usd_mwh_stored", "x_bess_adder_usd_mw_month"])
+    d = S(d, ["event_id", "event_date", "x_state"]); d["v"] = num(d.x_bess_adder_usd_mwh_pv)
     d = d[d.v.notna() & d.event_date.str[:4].str.isdigit()]
     rows = [row(T, e, "bess_adder_usd_mwh_pv", f"{t[:10]}T00:00:00Z", v, f"{e}: battery adder per MWh of solar, signed {t[:10]} (real 2024 USD/MWh)", e)
             for e, t, v in zip(d.event_id, d.event_date, d.v)]
     f = answer("q1476", QT["q1476"], "", [], rows, [T],
                "Berkeley Lab's Utility-Scale Solar, 2025 Data Update, solar-plus-battery PPAs: the battery's adder to the PPA price, levelized, in real 2024 "
                "dollars per MWh of solar output, by the date the PPA was signed; 75 of the 113 PPAs give an adder. The table gives each battery's size against its "
-               "solar plant, which differs from PPA to PPA.")
+               "solar plant, which differs from PPA to PPA and grew; the medians of that ratio, of the adder per MWh stored and of the adder per MW of "
+               "battery a month are given beside the adder per MWh of solar.")
     for k, g in d.groupby(d.event_date.str[:4] >= "2022"):
         nm_ = "from2022" if k else "before2022"
         set_("q1476", f, f"n_{nm_}", len(g)); set_("q1476", f, f"mean_{nm_}", float(g.v.mean())); set_("q1476", f, f"median_{nm_}", float(statistics.median(list(g.v))))
+        for c, k2 in (("x_bess_pv_ratio", "ratio"), ("x_bess_adder_usd_mwh_stored", "stored"), ("x_bess_adder_usd_mw_month", "mw_month")):
+            xs = [float(x) for x in num(g[c]) if x == x]
+            set_("q1476", f, f"median_{k2}_{nm_}", float(statistics.median(xs))); set_("q1476", f, f"n_{k2}_{nm_}", len(xs))
     A["q1476"]["sentence"] = (f"In solar-plus-battery PPAs signed from 2022 the battery added a median ${f['median_from2022']:.2f} to each MWh of solar (in 2024 "
                               f"dollars), against ${f['median_before2022']:.2f} in those signed before ({f['n_from2022']} and {f['n_before2022']} PPAs; means "
                               f"${f['mean_from2022']:.2f} and ${f['mean_before2022']:.2f}).")

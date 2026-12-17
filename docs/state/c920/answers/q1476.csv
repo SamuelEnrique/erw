@@ -1,6 +1,6 @@
 # Chain 920, q1476: What did the battery add, per MWh of solar, to the price of solar-plus-battery PPAs signed from 2022, against those signed before?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:40:15Z
-# Careful: Berkeley Lab's Utility-Scale Solar, 2025 Data Update, solar-plus-battery PPAs: the battery's adder to the PPA price, levelized, in real 2024 dollars per MWh of solar output, by the date the PPA was signed; 75 of the 113 PPAs give an adder. The table gives each battery's size against its solar plant, which differs from PPA to PPA.
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
+# Careful: Berkeley Lab's Utility-Scale Solar, 2025 Data Update, solar-plus-battery PPAs: the battery's adder to the PPA price, levelized, in real 2024 dollars per MWh of solar output, by the date the PPA was signed; 75 of the 113 PPAs give an adder. The table gives each battery's size against its solar plant, which differs from PPA to PPA and grew; the medians of that ratio, of the adder per MWh stored and of the adder per MW of battery a month are given beside the adder per MWh of solar.
 # lbnl_hybrid_ppa_prices: Retrieved: 20261023T111425Z (UTC) by warehouse/connectors/lbnl_hybrid_ppa_prices.py; the data file retrieved 2026-10-23T08:30:21Z
 # lbnl_hybrid_ppa_prices: Source: lbnl:hybrid_ppa_prices Lawrence Berkeley National Laboratory, Utility-Scale Solar, 2025 Data Update (October 2025), sheet 'PV+Battery Hybrid PPA Price', https://eta-publications.lbl.gov/publications/us-utility-scale-solar-2025-data
 # lbnl_hybrid_ppa_prices: File holds 113 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.

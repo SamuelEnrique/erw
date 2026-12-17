@@ -1,5 +1,5 @@
 # Chain 920, q1471: How many months did projects that began operating in 2025 take from interconnection request to operation, against those of 2015, grid by grid?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:40:15Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
 # Careful: Berkeley Lab's Queued Up, 2026 edition (projects through 2025): the median months from interconnection request to commercial operation of the projects that began operating in the year, by grid. A grid with few projects in a year has a median that moves a lot; the projects counted are given beside each median. MISO and NYISO hold no project operating in 2025 here.
 # interconnection_durations_summary: Retrieved: 20261022T094656Z (UTC), computed from the tables held; no request was made.
 # interconnection_durations_summary: Source: lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up data file, https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics

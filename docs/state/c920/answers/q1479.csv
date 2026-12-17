@@ -1,5 +1,5 @@
 # Chain 920, q1479: How did the price of lignite, subbituminous and bituminous coal change from 2014 to 2024?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:40:15Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
 # Careful: EIA's average sales price of coal by rank, the United States, USD per short ton, in the dollars of each year (not adjusted for inflation).
 # eia_coal_price_rank_annual: Retrieved: 20261021T234837Z (UTC) by warehouse/connectors/eia_coal_price_rank.py; 0 requests of 8
 # eia_coal_price_rank_annual: Source: eia:coal/price-by-rank U.S. Energy Information Administration, Annual Coal Report, average sales price by rank (API v2, route coal/price-by-rank), https://www.eia.gov/coal/annual/

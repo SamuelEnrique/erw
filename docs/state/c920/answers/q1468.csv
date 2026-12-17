@@ -1,5 +1,5 @@
 # Chain 920, q1468: Which kind of ERCOT resource, solar, wind, storage or gas, earned the lowest real-time price against the hub average from 28 September to 15 December 2026?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:40:15Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
 # Careful: The ERW's settlement point basis: each ERCOT settlement point's mean real-time price of the operating day less the hub average's, USD per MWh, grouped by the table's resource class (from the resources behind each point in ERCOT's 60-day disclosure). Real time is held from 28 September 2026; each class's figure is the plain mean over its points and days. The basis is a price gap at the point, not what a resource earned.
 # node_basis_daily: Retrieved: 20261216T183237Z (UTC) by warehouse/derived/node_basis.py
 # node_basis_daily: Source: erw:node_basis ERW derived table, the node basis (docs/methods/node_basis.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/node_basis.md

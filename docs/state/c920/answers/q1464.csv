@@ -1,5 +1,5 @@
 # Chain 920, q1464: How much energy did ERCOT's batteries discharge from 1 to 14 December 2026, against the same days of 2024 and 2025?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:40:15Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
 # Careful: The ERW's battery daily cycle from EIA-930's hourly battery output for ERCOT: energy discharged each Central day, MWh. The table keeps only complete days that ended at least 48 hours before its run, and holds 11 of the 14 days in 2025 and in 2026 (the missing days are named), so the days are compared by their mean.
 # storage_daily_cycle: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # storage_daily_cycle: Retrieved: 20261216T083421Z (UTC) by warehouse/derived/storage_daily_cycle.py
