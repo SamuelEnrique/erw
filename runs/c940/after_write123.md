@@ -8,5 +8,5 @@ Chain 940 (session 26023): the steps after table123 (mends 85 to 123) is written
 4. The Part D, E and F sheets into `docs/state/c940/` from table123 (`runs/c940/partd/first_and_growth.py`, `runs/c940/partf/check_sheet.py`, `runs/c940/parte/commission_facts.py`); diff against `runs/c940/preview123`.
 5. `runs/c940/review_counts.py --table runs/c940/table123`, and keep its CSV this time.
 6. `runs/c940/opening120.py runs/c940/table123 HH:MM` (HH:MM the write's time): the review's opening lines 1 and 2. Check line 3 (Duke, Exelon, Southern) against the Part F sheet.
-7. The method note: "On the table of mends 85 to 113, 955 figures" becomes "On the table of mends 85 to 123, 959 figures" (`runs/c940/repeats_count120.out`: the same 15 and 27).
+7. The method note: "On the table of mends 85 to 113, 955 figures" becomes "On the table of mends 85 to 123, 959 figures" (`runs/c940/repeats_count123.out`: the same 15 and 27).
 8. A review item and a progress line; landing row C940-61 in `docs/state/landing_request_window1.md`, after C940-60, which it replaces (never edit C940-60): table123, the reviews since C940-130, 322 tests (`runs/c940/tests_final.out`).
