@@ -11,10 +11,19 @@ Review page for Samuel: `docs/reviews/review-2026-12-17-large-load.md`.
 
 **If this window stops here:** the next window fetches, takes the worktree `erw-c940` (or makes it again from
 `origin/wip/c940-large-load`), reads this file's newest line and goes on with the Part it names. The kept SEC text is
-in `../erw-c925f/runs/c925/raw/` (77 MB, not in git); nothing has been written under `warehouse/` yet.
+in `../erw-c925f/runs/c925/raw/` (77 MB, not in git; a copy in this worktree's `runs/c925/raw/`); nothing has been
+written under `warehouse/` yet. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
+build is `runs/c940/table6/` (not in git; `runs/c940/build6.out` says how it was made).
 
 ## State, newest first
 
+- 09:24 UTC (sessions 26001 to 26007): Part A under way. The table builds from `runs/c925/extract` (1,072 rows of 34
+  parents, 16 "none named", 2 not read; every one of the generic reader's 835 rows found again in its own sentence by
+  `verify_rows.py`). Eye read 1 (60 kept rows, 60 dropped sentences, `runs/c940/eye/`): 39 and 54 right. Four rounds
+  of mends to the reader and one to the table builder (thresholds, earlier values, changes, peaks, totals, resources,
+  footnotes, repeats in one document, Samuel's Piketon ruling); eye read 2 on a fresh draw (`runs/c940/eye2/`): 35 and
+  59 right before round four. 57 tests pass (`tests/test_session26002_c940_mends.py`, `tests/test_session26007_c940_mends.py`,
+  chain 925's three). Next: a third, final draw for the share, then the table under the lock (Part C) and Part B.
 - 09:10 UTC (session 26000): start. Worktree made; the merge of origin/main conflicted in the landing file only
   (main's C920 rows kept whole, chain 925's section after them). Read `docs/state/progress_c925.md` and
   `docs/reviews/review-2026-12-15-large-load.md` whole. The extract: 2,778 documents in the manifest, 1,172 sentences

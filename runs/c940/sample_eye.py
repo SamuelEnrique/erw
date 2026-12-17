@@ -1,7 +1,8 @@
 """Chain 940 (session 26001): the eye-read samples of Part A. 60 kept rows of the generic reader and 60 dropped
 sentences (a sentence of the extract from which the reader took no row), drawn with a fixed seed; each printed with
 its sentence so it can be read by eye. No request, no model.
-    python -I runs/c940/sample_eye.py TABLE_DIR OUT_DIR
+    python -I runs/c940/sample_eye.py TABLE_DIR OUT_DIR [--seed N] [--exclude EARLIER_OUT_DIR]
+A second draw (session 26006, seed 9402) leaves out the rows and sentences of the first, whose read led the mends.
 """
 import csv, glob, hashlib, json, os, random, sys
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -18,9 +19,17 @@ for f in glob.glob(os.path.join(EX, "*.jsonl")):
         sent.setdefault(h, rec)
 gen = [r for r in rows if r["x_reader"].startswith("runs/c925/large_load_rows.py") and r["x_sentence_sha1"]]
 used = {r["x_sentence_sha1"] for r in gen}
-rnd = random.Random(940)
+a = sys.argv[3:]
+seed = int(a[a.index("--seed") + 1]) if "--seed" in a else 940
+ex_ids, ex_sha = set(), set()
+if "--exclude" in a:
+    exd = a[a.index("--exclude") + 1]
+    ex_ids = {r["event_id"] for r in csv.DictReader(open(os.path.join(exd, "kept_60.csv"), encoding="utf-8"))}
+    ex_sha = {r["sha1"] for r in csv.DictReader(open(os.path.join(exd, "dropped_60.csv"), encoding="utf-8"))}
+gen = [r for r in gen if r["event_id"] not in ex_ids]
+rnd = random.Random(seed)
 kept = rnd.sample(gen, 60)
-dropped = rnd.sample(sorted(h for h in sent if h not in used), 60)
+dropped = rnd.sample(sorted(h for h in sent if h not in used and h not in ex_sha), 60)
 with open(os.path.join(out, "kept_60.csv"), "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f, lineterminator="\n")
     w.writerow(["n", "event_id", "slug", "filed", "mw", "status", "stage_words", "date_words", "parties", "state", "load_kind", "whose", "verdict", "note"])
