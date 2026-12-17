@@ -274,8 +274,10 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 - 01:17 to 01:21 UTC. Specs of Y50 and Y51 (`build_specs_bg.py`, 232 checks, 0 differ): battcharge_month_bars, battcharge_week_run, battdam_share_bars, battdam_month_bars; route rows added for them (878 figures, 0 differ). Render gate: DATALOCK.
 
+- 01:21 to 01:34 UTC. Part BH: questions committed before any table was opened (`questions_bh.md`); answered in both routes (`count_csv_bh.py` first, then `build_bh.py`; 575 figures, 0 differ; reprints 0 bad; held_public nothing new); in part by name q1144 (no sector), q1146 (points, not power), q1147 (no countries); refused by name q1148 (rigs, not wells). Round Y58 registered (`batch58.md`, `preregistered_y58.md`, check_batch58 10 checks 0 differ) and its nine readers out.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
 - Specs for Y47 to Y49 (`build_specs_bf.py`: psh_status_bars, psh_state_map, battdur_pairs, battdur_map, nygas_share_bars, nygas_map), checked against the tables; renders only at render_gate exit 0.
-- Part BH (q1141 to q1160), questions before any table, then both routes and round Y58.
+- Round Y58: tally when the nine readers return, check every fault, `round_y58.md` and candidates.md; then Part BI (q1161 to q1180) and round Y59.
