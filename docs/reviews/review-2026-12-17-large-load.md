@@ -36,6 +36,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:50 UTC
+
+- **C940-201, rows under agreement or in service with a hedge or negation within 80 characters (`runs/c940/hedge_agreement.py`, table115): 20, all right; no change.**
+  - The hedge is another figure's: AES's "Signed agreements to support 1.2 GW ... in advanced negotiations for up to" another figure; FirstEnergy's ~8 GW contracted beside "active negotiations concerning approximately 4 GWs"; DTE's executed ~1.4 GW beside "Potential upside to plan with over 6 GW".
+  - An approval still to come on a signed agreement: Ameren Missouri's construction agreements "have been signed, subject to MoPSC approval" (2.3 and 3 GW); Southern's "Additional contracts ... have been agreed with customers and are subject to review" (5 and 4 GW).
+  - The company's own stage labels: Pinnacle West's "~0.9 GW Currently Served ~4.9GW Not Yet Served" (in service; under agreement as committed load).
+  - Q4's default: NorthWestern's "Agreement Status: Letter of Intent + Development Agreement" (under agreement).
+  - Other: AEP Texas's "executed Letters of Agreement for approximately 49 gigawatts ..., including prospective load"; DTE's "negotiated its first hyperscale data center contracts"; TEP's agreement "requiring potential power demand of approximately 300 MW".
+
 ## 16:49 UTC
 
 - **C940-200, Edison's "none named" read (table115); no change.** 18 of the 19 "none named" parents were read in C940-43 and C940-70. Edison became the 19th with mend 65. Its 93 figures left out are storage (72), "no load word" (15) and its Distribution System Plan's system forecast (6). The only Edison figures within 80 characters of a data-center, large-load, new-load or load-growth word are that forecast's "+4.2 GW +5.6 GW EV Load Non-EV Load" (25 July 2024), the growth of all load, not large load. Its "none named" stands.
