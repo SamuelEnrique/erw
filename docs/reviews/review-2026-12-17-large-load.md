@@ -38,6 +38,13 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 17:14 UTC
 
+- **C940-213, every figure left out as a peak (`runs/c940/probe_ns/nottaken_peaks117.out`, table117): 59, none a lost row; no change.**
+  - System, record and forecast peaks: Oncor's 31, 33 and 33.3 GW; CenterPoint's ~21, ~31 and ~42 GW and "peak system demand of 21 gigawatts"; ERCOT's 111, 150, 152 and 159 GW and its record 85,508 MW; the Permian's 26.4 GW; AEP's "peak load to more than 60 gigawatts"; Black Hills's all-time peaks of 379 and 439 MW; Pinnacle West's "9.2GW 2026 System Peak"; Con Edison's projected 12,610 MW; NorthWestern's "1400 MW Montana Peak Load + Planning Reserve".
+  - Two are load, and rows of the same filing from other sentences: Oncor's 137 GW of LC&I requests (3 March 2025; the slide's text gives it, its chart copy is the one left out) and Alliant's "Increased contracted data center demand to 3 GW, representing a 50% increase in peak load demand by 2030" (7 November 2025; the 3 GW is a row from the IPL and WPL sentences). The reason recorded for those two copies is the nearby "peak", not the repeat.
+  - CenterPoint's "Growth ~74GW Logistics and Transport ..." (29 September 2025) stays left out: the slide's text does not say what the 74 GW is (eye read 62 D25).
+
+## 17:14 UTC
+
 - **C940-212, figures left out for reasons never read in full (`runs/c940/nottaken_read.py`, table117): 51, all rightly left out; one rule written into the method; no change to the table.**
   - Changes (9): AEP's "up 4 GW since July 2025", CenterPoint's queue "up ~7GWs" and "~6GWs", FirstEnergy's "+500 MW" and "+1,350 MW since 1Q26", PG&E's "Increased by 100 MWs during Q3", PPL's "an increase of 1 GW", AES's national "increase of approximately 60 GW", and Portland's "customer actions reduced electricity demand by ~109 MW" (a demand response).
   - Subtracted, hypothetical, national, average, initiative (15): the merger deck's "less 1.9 GW" and "less ~6 GW coincident demand", its "Assumes 5,000 MW project" and "200 MW renewable project" (both copies); AES's "up to 90 GW by 2030" for the whole country; Portland's "~130 MW average capacity"; PJM's Reliability Resource Initiative's 26.6 GW and West Virginia's "50 GW by 2050 initiative"; FirstEnergy's "increased 137%, or 2.5 GW".
