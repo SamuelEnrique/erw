@@ -1756,3 +1756,11 @@ draft at 14:31:53 UTC stopped at the verify step, before writing: the file staye
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-60 | `wip/c940-large-load` at ad518d064 or later | The same docs as C940-59 (which this row replaces), now on table84, with reviews C940-129 and C940-130 (eye read 44; stages across item boundaries; mend 84) and the method note's sentence on "executed ... agreement" | chain 925's and 940's 235 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mends 85 to 123, under `lock.py run` at 18:15:53 to
+18:16:16 UTC: table123, 978 rows, 738 found again, PASS; sha256 in `runs/c940/table123.sha256`. Same file, nothing
+else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-61 | `wip/c940-large-load` at 824c34903 or later | The same docs as C940-60 (which this row replaces), now on table123, with reviews C940-131 to C940-254 (eye reads 45 to 76; mends 85 to 123; probes of each column) and the method note's sentences since | chain 925's and 940's 322 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
