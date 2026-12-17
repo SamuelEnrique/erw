@@ -1515,3 +1515,13 @@ class TestMendHundredThirtyOne(unittest.TestCase):  # session 26023, C940-285: t
         r, sk = read(find("xcel", "1,900 MW of proposed renewable generation to support the data center", filed="2026-02-25"))
         self.assertNotIn("1,900", r)
         self.assertEqual(sk.get("1,900 MW"), "not load: renewable")
+
+
+class TestMendHundredThirtyTwo(unittest.TestCase):  # session 26023, C940-298: a bullet led by one state's postal code
+    def test_a_bullet_led_by_a_postal_code_gives_its_state(self):  # FirstEnergy's deck of 27 October 2026
+        r, _ = read(find("firstenergy", "WV Pipeline demand increased ~6x to ~6 GW", filed="2026-10-27"))
+        self.assertEqual((r["6"]["x_state"], r["6"]["status"]), ("WV", "asked"))
+
+    def test_codes_not_leading_the_bullet_give_none(self):  # guard: the same deck's company-wide contracted demand
+        r, _ = read(find("firstenergy", "Load Studies (1) 117 GW OH PA MD WV NJ", filed="2026-10-27"))
+        self.assertEqual(r["7.9"]["x_state"], "")

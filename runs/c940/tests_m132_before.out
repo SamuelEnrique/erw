@@ -1,0 +1,23 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+_ TestMendHundredThirtyTwo.test_a_bullet_led_by_a_postal_code_gives_its_state _
+
+self = <test_session26020_c940_mend13.TestMendHundredThirtyTwo testMethod=test_a_bullet_led_by_a_postal_code_gives_its_state>
+
+    def test_a_bullet_led_by_a_postal_code_gives_its_state(self):  # FirstEnergy's deck of 27 October 2026
+        r, _ = read(find("firstenergy", "WV Pipeline demand increased ~6x to ~6 GW", filed="2026-10-27"))
+>       self.assertEqual((r["6"]["x_state"], r["6"]["status"]), ("WV", "asked"))
+E       AssertionError: Tuples differ: ('', 'asked') != ('WV', 'asked')
+E       
+E       First differing element 0:
+E       ''
+E       'WV'
+E       
+E       - ('', 'asked')
+E       + ('WV', 'asked')
+E       ?   ++
+
+tests\test_session26020_c940_mend13.py:1523: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredThirtyTwo::test_a_bullet_led_by_a_postal_code_gives_its_state
+1 failed, 1 passed, 244 deselected in 0.42s

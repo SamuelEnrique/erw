@@ -2,7 +2,7 @@
 
 1. **Rows:** 991 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 972 figures: asked 359, in study 46, under agreement 370, in service 27, not stated 170; and 19 "none named".
-   - Written internal under the data lock at 19:36 UTC. Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
+   - Written internal under the data lock at 20:02 UTC. Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -35,6 +35,15 @@
    - (Q7) Fortis's 6-K of 1 August 2025 says of TEP's data-center customer: "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW". TEP's own filings give its ~300 MW agreement but not the 600 MW. Fortis's filings are read for Central Hudson only. In all, 23 figures are left out on this ground (C940-215): for TEP also "500 MW to 700 MW at a second site"; for ITC, a transmission company, Big Cedar's 1,600 MW in two phases of 800 MW, "another 1,600 MW" for the Big Cedar Load Expansion (6 May 2026) and a substation "to support 300 megawatts" (March 2026). Big Cedar's load is that of IPL's customers there, which Alliant's own filings report (1.9 GW of agreements). Should a parent's figure for a company that files its own reports be taken, named to that company? Default: no; it is a Known limit (C940-194).
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 20:03 UTC
+
+- **C940-298, mend 132 and table132 written (eye read 99's K10, the rows no eye read had judged; `runs/c940/code_lead_scan.py`, `runs/c940/probe_ns/code_lead_scan.out`).** FirstEnergy's "WV Pipeline demand increased ~6x to ~6 GW" (27 October 2026), a row since mend 131, had no state: the reader does not read a postal code as a state, because a code may belong to another figure or a company name (C940-139).
+  - Scan: of the rows with no state, 10 have a state's postal code in the figure's own bullet. 9 are right with none: "Dominion VA" (a company name, VA and NC) in five rows of the merger deck, and FirstEnergy's slides listing several states ("OH PA MD WV NJ"). Only the 6 GW's bullet begins with one state's code and names no other.
+  - **Mend 132:** a figure whose own bullet begins with one state's postal code, followed by a word, and names no other code takes that state (basis "the figure's bullet begins with the state's postal code"). It applies only where the sentence names no state in words and no state commission.
+  - Test: `TestMendHundredThirtyTwo`, two tests: FirstEnergy's 6 GW reads WV; guard, the same deck's 7.9 GW of contracted demand beside "OH PA MD WV NJ" keeps no state. The first fails on the reader before the mend and passes after. 340 tests pass; the tree-walking tests give 40 passed, 6 skipped.
+  - Table132, written under the data lock at 20:02 UTC: 991 rows, 972 figures (asked 359, in study 46, under agreement 370, in service 27, not stated 170; plus 19 none named); all 751 found again; validator PASS; sha256 a04e0fd718b53b0c5d8fa2221c1d46bcbb747b4f77f51f63000fd5b183beb4f5. Against table131 one field changed, that row's state; the figures not taken are the same. The main checkout's status is unchanged.
+  - The Known limit on a next bullet naming generation (FirstEnergy's 6 GW) now says it was mended by mend 131, and its state by mend 132.
 
 ## 19:58 UTC
 
@@ -2642,7 +2651,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - A chart whose labels follow its values is read by position only where the run of values and the run of labels are the same length and the labels are Oncor's two classes (mend 74). Any other such chart gives each value the stage of the words nearest it.
 - In Sempra's deck of 26 February 2026, Oncor's queue table's "Other 26 5 GW" cell is left out as a peak, from a note after it ("represents ~60% increase in Oncor's current peak demand of 31 GW"); the table's other cells are rows (C940-92). Mended by mend 97 (C940-150): since table97 the 5 GW is a row (asked, TX, not data centers), and every cell of the table is a row.
 - A slide figure can take its state from the next bullet: FirstEnergy's "Contracted data center demand of 6.4 GW" (28 July 2026), the whole footprint's, reads WV from "Substantial Generation opportunities ... in West Virginia" (eye read 24 K46). Mended for decks set out with ■ bullets by mend 101 (C940-153): the 6.4 GW has had no state since table101. The limit stays for slides without them.
-- A slide figure whose next bullet names generation can be dropped as not load: FirstEnergy's "WV Pipeline demand increased ~6x to ~6 GW" before "Expect order for WV Maidsville CCGT facility" (27 October 2026; eye read 21 N2). Three mends moved other rows and were not kept.
+- A slide figure whose next bullet names generation can be dropped as not load: FirstEnergy's "WV Pipeline demand increased ~6x to ~6 GW" before "Expect order for WV Maidsville CCGT facility" (27 October 2026; eye read 21 N2). Three mends moved other rows and were not kept. Mended by mend 131 (C940-285): since table131 the 6 GW is a row, asked, and since mend 132 (C940-298) its state is WV.
 - Chain 900's Exelon reader names its "phase 1 load ... in a cluster study" to ComEd in every deck. The deck of 1 May 2025 (12 GW) does not say whose study it is; that of 31 July 2025 (11 GW) says "at ComEd" (eye read 19 P6).
 - A slide that sets two quarters side by side gives the earlier quarter's figure the filing's date: CenterPoint's 7.5 GW firmly committed (4Q 2025) beside 12.2 GW (1Q 2026), 23 April 2026; the text order cannot say which value is which quarter (eye read 22 K26).
 - A figure with no stage of its own can take one from the sentence before, and its row says so. Black Hills's "600 MW by 2030" in its plan reads as asked, from "pipeline" the sentence before.

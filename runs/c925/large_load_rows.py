@@ -788,6 +788,12 @@ def place(s, ctx, pos, slug, ops, ul):
                     if m.group(1) in set(STATES.values())}
             if len(cst) == 1:
                 state, sb = cst.pop(), "the text read before it names the state"
+    if not state and not sts and not cms:  # mend 132 (C940-298): "\u25a0 WV Pipeline demand increased ~6x to ~6 GW": the figure's
+        bl2 = [m.end() for m in BULLET.finditer(s, 0, pos)]  # own bullet begins with one state's postal code and names no other
+        item = s[bl2[-1]:pos] if bl2 else ""
+        lead = re.match(r"\s*([A-Z]{2}) (?=[A-Z][a-z])", item)
+        if lead and lead.group(1) in set(STATES.values()) and set(re.findall(r"\b[A-Z]{2}\b", item)) & set(STATES.values()) == {lead.group(1)}:
+            state, sb = lead.group(1), "the figure's bullet begins with the state's postal code"
     if not state:  # session 26023 (mend 94): "Montana Large-Load Opportunities" heads the list the figure is in
         hd = list(re.finditer(r"(?<!West )\b(" + "|".join(STATES) + r")\s+Large[- ]Load\s+(?:Opportunities|Customers)\b", s[:pos]))
         if hd:

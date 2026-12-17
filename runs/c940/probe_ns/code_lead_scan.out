@@ -1,0 +1,11 @@
+dominion 2026-05-18 10400 under agreement lead=- codes=['VA'] | 'Dominion VA includes '
+dominion 2026-05-18 11100 under agreement lead=- codes=['VA'] | 'Dominion VA includes 10.4 GW under Electric Service Agreements, '
+dominion 2026-05-18 29500 in study lead=- codes=['VA'] | 'Dominion VA includes 10.4 GW under Electric Service Agreements, 11.1 GW under Construction Letter of Authorization and '
+firstenergy 2025-07-30 95000 in study lead=- codes=['PA', 'OH'] | ' In 2025, received over 40 new large load studies, primarily in PA and OH - Since January 2024, received over ~'
+firstenergy 2026-02-17 13000 asked lead=- codes=['PA', 'MD', 'WV', 'NJ'] | 'Process Completed Potential Additions (Not in Pipeline) Load Studies (GW) (2) 65 Potential incremental Transmission investment opportunity of ~$250M/GW(1) for ~'
+firstenergy 2026-07-28 6400 under agreement lead=- codes=['WV', 'MD', 'PA', 'OH', 'PA', 'MD', 'WV', 'NJ'] | ' +1,365 MW PA Total +2,195 MW Potential Additions (Not in Pipeline) Load Studies (1) 101 GW OH PA MD WV NJ Total Demand 24.8 GW +30% vs. 1Q26 Contracted Demand '
+firstenergy 2026-10-27 6000 asked lead=WV codes=['WV'] | ' WV Pipeline demand increased ~6x to ~'
+firstenergy 2026-10-27 7900 under agreement lead=- codes=['OH', 'PA', 'MD', 'WV', 'NJ'] | 'YE25 Total: +10.0 GW Potential Additions (Not in Pipeline) Load Studies (1) 117 GW OH PA MD WV NJ Total Demand 27 GW ~60% increase since YE25 Contracted Demand '
+nextera 2026-05-18 11100 under agreement lead=- codes=['VA'] | 'Dominion VA includes 10.4 GW under Electric Service Agreements, '
+nextera 2026-05-18 10400 under agreement lead=- codes=['VA'] | 'Dominion VA includes '
+rows with no state and a postal code in the figure's own bullet: 10

@@ -1,0 +1,45 @@
+K1 dte 2026-03-23 4000 asked: right '' x5
+K2 northwestern 2026-05-27 200 under agreement: never drawn
+K3 centerpoint 2026-10-27 2000 asked: never drawn
+K4 centerpoint 2026-07-28 3000 asked: never drawn
+K5 aep 2026-02-12 56000 under agreement: never drawn
+K6 dominion 2026-05-18 130000 asked: right '' x5; right 'the merger deck's 130 GW, another body's' x1; right 'the merger's 130 GW, another body's (mend 116)' x1
+K7 aep 2025-06-09 180000 asked: never drawn
+K8 brighthorizon 2026-08-05 1800 asked: never drawn
+K9 wec 2026-05-11 2600 not stated: never drawn
+K10 firstenergy 2026-10-27 6000 asked: never drawn
+K11 sempra 2026-08-06 298000 asked: never drawn
+K12 dominion 2026-05-18 132000 asked: known limits 'known limits: the merger deck's template text' x2; not right 'the merger slide's combined 132 GW read as Dominion's own; mended (men' x1; right 'the merger slide's 132 GW, another body's (mend 116)' x1
+K13 cms 2025-07-31 230 under agreement: never drawn
+K14 mdu 2026-08-06 180 in service: never drawn
+K15 ottertail 2022-02-15 100 under agreement: never drawn
+K16 dte 2026-05-15 4000 asked: right '' x3; known limits 'DTE's 3-4 GW: the class asked is right; its stage words come from a ne' x1
+K17 nextera 2026-05-18 10400 under agreement: right '' x2; right 'NextEra's copy of Dominion's slide: the parent's, whose names Virginia' x1
+K18 sempra 2026-11-05 14000 asked: never drawn
+K19 nextera 2026-05-18 130000 asked: never drawn
+K20 pge 2025-07-31 10000 asked: never drawn
+K21 firstenergy 2026-04-28 4300 under agreement: never drawn
+K22 wec 2025-06-25 1800 not stated: never drawn
+K23 mdu 2024-02-22 180 under agreement: never drawn
+K24 wec 2024-12-06 1800 not stated: never drawn
+K25 cms 2022-02-03 105 not stated: never drawn
+K26 brighthorizon 2022-08-03 75 under agreement: not right 'Black Hills's crypto 75 MW read large load; mended by mend 114' x1
+K27 wec 2026-03-02 500 not stated: never drawn
+K28 dte 2025-01-07 110 under agreement: never drawn
+K29 ppl 2026-11-06 12800 asked: never drawn
+K30 sempra 2026-11-05 4000 asked: never drawn
+K31 centerpoint 2026-02-19 7500 under agreement: never drawn
+K32 wec 2025-04-04 1800 not stated: never drawn
+K33 nextera 2026-05-18 11100 under agreement: right '' x6
+K34 dominion 2026-05-18 21000 asked: known limits 'the merger deck's template text, 21 GW (Known limits)' x1; known limits 'the merger deck's template text (Known limits)' x1; right 'the merger slide's 21 GW, another body's (mend 116)' x1
+K35 dominion 2026-05-18 8000 not stated: right 'merger deck: FPL's 8 GW, another company's' x2
+K36 dte 2025-11-07 4000 asked: right '' x1; known limits 'DTE's 3-4 GW: asked is right; 'queue' is from a bullet three on, after' x1
+K37 wec 2026-03-02 2600 not stated: never drawn
+K38 centerpoint 2026-07-28 4000 asked: never drawn
+K39 sempra 2024-08-06 24000 asked: known limits 'Oncor's 24 GW of Permian demand reads data centers (Known limits, anot' x1
+K40 dte 2026-11-05 4000 asked: right '' x1
+K41 avista 2026-11-04 500 asked: never drawn
+K42 dominion 2026-05-18 130000 asked: known limits 'the merger deck's 130+ GW, VA from a list of four states (listed)' x2
+K43 southern 2026-04-30 11000 under agreement: never drawn
+K44 nextera 2026-05-18 130000 asked: known limits 'known limits: NextEra's 130+ GW named to FPL' x2
+K45 sempra 2025-02-25 137000 asked: never drawn
