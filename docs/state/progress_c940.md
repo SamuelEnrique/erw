@@ -18,6 +18,12 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 16:48 UTC (session 26023): eye reads 60 and 61 on table115 (54 of 60 right each, the rest Known limits; dropped 60 of 60);
+  Q7 for Samuel (Fortis's report of TEP's 600 MW full build; default no, a Known limit); grid against state, service
+  years, the one figure not found again (PG&E's 1,400 MW, printed apart from its label): no change (C940-194 to 198).
+  table115 validated in place (exit 0); sheets previewed in `runs/c940/preview115/` (Part D first 28 lines, by quarter 24,
+  Part F 87 differ from the written sheets; Part E none). Lock held by the GitHub daily run. If this window stops here:
+  write table115 as the 16:42 entry says, outside 17:00 to ~23:00 UTC.
 - 16:42 UTC (session 26023): the same sentence across filings read the same (C940-192, no change); qualifiers read,
   mend 115 (Ameren's ranges written with "to"), table115 (974 rows, 734 found again, 306 tests; C940-193). Lock held by
   the GitHub daily run. If this window stops here: write table115 by `lock.py run --task "c940 large-load table
