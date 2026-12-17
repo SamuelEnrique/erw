@@ -18,6 +18,16 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 10:40 UTC
+
+- **C940-15, eye read 7, of the table as written** (table14; seed 9407; no row or sentence drawn before):
+  - Kept rows: 49 of 60 right. The 11 not right:
+    - five have a wrong stage: three taken from the sentence before, one oil-and-gas queue row left not stated, and one "progress toward definitive agreements" read as an agreement;
+    - four are not the company's load: AES's generation agreements, FPL's 8 GW named to Dominion South Carolina, a national projection named AES's, and Portland's one-MW threshold;
+    - two come from slides whose text runs together: ERCOT's Permian forecast read as requests, and Exelon's 18 GW named to ComEd.
+  - Dropped sentences: 60 of 60 right. Five held a load figure that the same document already gives as a row.
+  - Mended no further: a mend for these would change rows that are now right (the stage from the sentence before is right in most rows). The method note says how often the reading is right.
+
 ## 10:30 UTC
 
 - **C940-14, Part E, four more states** (Iowa, Wyoming, Indiana, Oregon):

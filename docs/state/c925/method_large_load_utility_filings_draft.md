@@ -141,6 +141,11 @@ reader kept and 60 sentences from which it took none): 50 of the 60 rows had eve
 came from that read and from reading every row of the 2022 and 2023 filings. Slides, whose text runs together, are
 where the reading goes wrong most often; every row keeps its address, its sentence and the words it was read from.
 
+A second fresh draw, of the table as written (60 rows and 60 sentences, none drawn before): 49 of the 60 rows had every
+field right, and all 60 sentences were rightly left out. Of the 11 rows not right, five have a wrong stage (most taken
+from the sentence before), four are not the company's load (generation agreements, another utility's figure, an outside
+projection, a threshold), and two come from slides whose text runs together.
+
 ## What it is not
 
 - **Not a sum.** No figure is added to another: not across utilities, not across stages, not across quarters (Samuel's
