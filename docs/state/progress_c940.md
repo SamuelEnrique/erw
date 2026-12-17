@@ -18,6 +18,7 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 14:43 UTC (session 26023): continues-the-figure-before rows read (55, all right; NorthWestern item by item); review C940-137. Table86 still waits for the lock.
 - 14:42 UTC (session 26023): not-load figures behind looser trigger words read (38 near load words, all right in outcome); review C940-136. Table86 still waits for the lock.
 - 14:41 UTC (session 26023): large no-load-word figures of rowless sentences read (74, all right); review C940-135. Table86 still waits for the lock.
 - 14:40 UTC (session 26023): in-service rows and the small left-out reasons read (all right); review C940-134. Table86 still waits for the lock.

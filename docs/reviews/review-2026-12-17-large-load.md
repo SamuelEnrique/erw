@@ -34,6 +34,17 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:43 UTC
+
+- **C940-137, rows whose measure words continue the figure before** (table86 as built; `runs/c940/continues_read.out`):
+  - 85 rows, 55 distinct; all 55 right. They are:
+    - ranges and ramps ("75 MW expected to grow to 150 MW", "125 MW ... with a pathway to expand to 500 MW", "2.9 to 3.9 gigawatts ... 5 to 6 GW by 2035");
+    - parts of a pipeline ("pipeline of more than 3 GW, including 600 MW in five-year plan", "11.4 GW under signed electric service agreements and 8.5 GW under construction");
+    - chart and table columns read in order (Oncor's Studied Load and Energized by quarter, CenterPoint's cumulative energization, Pinnacle's Currently Served and Not Yet Served).
+  - NorthWestern's slides, checked item by item in all 17 filings from February 2025: each item's rows (its first load and the load it grows to) take that item's own "Agreement Status". Letter of Intent gives asked; with a Development Agreement, under agreement (Q4).
+  - Oncor's chart of 3 March 2025 ("Crypto Other Large Load Oil + Gas Utility / Government 3 GW 8 GW 4 GW 3 GW") keeps a generic kind (Known limits: a chart's labels and values apart).
+  - No mend. Table86 still waits for the lock.
+
 ## 14:42 UTC
 
 - **C940-136, the "not load" figures behind looser trigger words** (table86 as built; `runs/c940/notload_words.out`):
