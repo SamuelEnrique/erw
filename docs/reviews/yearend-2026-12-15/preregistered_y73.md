@@ -40,7 +40,7 @@ Rounding is half up throughout.
   - q1442 (one EU country takes all its crude from one origin) is a count of one;
   - q1443 (refused);
   - q1444 (the EU's fresh nuclear fuel down 15% from 2014) is thin for a stranger;
-  - q1446 (Scotland's share of de-rated capacity) moved 2.7 points in 26 years;
+  - q1446 (Scotland's share of de-rated capacity) moved 2.6 points in 26 years (13.9% to 16.6%);
   - q1447 (Puerto Rico's CO2 rate the highest of eGRID's subregions) is 2023's and near q477;
   - q1448 (wind and solar above coal in 14 subregions, 5 of 17 where coal is above 5%) is 2023's, its region names the ERW's own;
   - q1449 (homes' emissions down 22% from 2005) ends in 2022;
