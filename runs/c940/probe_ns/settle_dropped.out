@@ -1,4 +1,4 @@
-dropped sentences drawn and read: 607; reads 6616; settled {'right': 568, 'mended': 17, 'a row now': 10, 'known limits': 12}
+dropped sentences drawn and read: 607; reads 6676; settled {'right': 568, 'mended': 17, 'a row now': 10, 'known limits': 12}
   131cff06d546b8d2 aes 2024-08-01 -> mended | the newest read (eye), wrong; the sentence gives a row on table138 | eye:wrong
   471a078768dd49bc aes 2024-10-31 -> a row now | the newest read (eye57), right on an earlier table; the sentence gives a row on table138, read with the kept r | eye57:right
   ce8b5ac6e36494b6 alliant 2025-05-09 -> mended | the newest read (eye3), wrong; the sentence gives a row on table138 | eye3:wrong
@@ -9,7 +9,7 @@ dropped sentences drawn and read: 607; reads 6616; settled {'right': 568, 'mende
   3641553996f352f0 brighthorizon 2026-05-06 -> a row now | the newest read (eye39), right on an earlier table; the sentence gives a row on table138, read with the kept r | eye9:right; eye26:right; eye38:right; eye39:right
   d3ec59548c12a0e2 brighthorizon 2026-08-05 -> mended | the newest read (eye6), wrong; the sentence gives a row on table138 | eye6:wrong
   637f5f12e4777512 cenhud 2025-05-07 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye11:right; eye22:right; eye27:right; eye39:right; eye57:right; eye75:right; eye82:right; eye85:right; eye87:right; eye102:right; eye111:known limits; eye113:k
-  63b63d428b0a33eb cenhud 2025-05-07 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye11:right; eye25:right; eye87:right; eye92:right; eye106:right; eye111:known limits; eye113:known limits; eye132:known limits
+  63b63d428b0a33eb cenhud 2025-05-07 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye11:right; eye25:right; eye87:right; eye92:right; eye106:right; eye111:known limits; eye113:known limits; eye132:known limits; eye140:known limits
   244b47b76e526db9 cenhud 2025-08-01 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye6:right; eye36:right; eye42:right; eye60:right; eye65:right; eye84:right; eye100:right; eye119:known limits; eye136:known limits
   c25ec62a47fe3f60 cenhud 2025-08-01 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye7:right; eye38:right; eye47:right; eye56:right; eye61:right; eye71:right; eye74:right; eye91:right; eye95:right; eye125:known limits; eye127:known limits
   e4131abcb1922f88 cenhud 2025-08-01 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye8:right; eye35:right; eye37:right; eye46:right; eye60:right; eye65:right; eye81:right; eye82:right; eye86:right; eye92:right; eye100:right; eye127:known limi
@@ -38,6 +38,6 @@ dropped sentences drawn and read: 607; reads 6616; settled {'right': 568, 'mende
   277e95aaf262c1ab pge 2026-10-22 -> a row now | the newest read (eye42), right on an earlier table; the sentence gives a row on table138, read with the kept r | eye3:right; eye25:right; eye33:right; eye36:right; eye42:right
   5aaf6486174e2bef pinnacle 2022-11-10 -> mended | the newest read (eye6), not judged; the sentence gives a row on table138 | eye6:not judged
   ca8c3a353bc41a26 ppl 2026-11-06 -> mended | the newest read (eye10), wrong; the sentence gives a row on table138 | eye4:right; eye10:wrong
-  2839572435729aa4 pseg 2025-08-05 -> known limits | settled by hand: listed: PSE&G's slides of 5 August 2025 run two columns together, so the 9,400 MW is dropped  | eye:wrong; eye9:right; eye44:right; eye47:right; eye60:right; eye71:right; eye81:right; eye96:known limits; eye99:right; eye134:known limits
+  2839572435729aa4 pseg 2025-08-05 -> known limits | settled by hand: listed: PSE&G's slides of 5 August 2025 run two columns together, so the 9,400 MW is dropped  | eye:wrong; eye9:right; eye44:right; eye47:right; eye60:right; eye71:right; eye81:right; eye96:known limits; eye99:right; eye134:known limits; eye140:known limit
   2a2bfb192bd8a73b pseg 2025-08-05 -> mended | the newest read (eye), wrong; the sentence gives a row on table138 | eye:wrong
   fd4e38c37f7b7fd9 wec 2026-02-20 -> mended | the newest read (eye), wrong; the sentence gives a row on table138 | eye:wrong
