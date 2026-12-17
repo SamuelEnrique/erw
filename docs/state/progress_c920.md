@@ -347,6 +347,13 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - `build_specs_bt.py`: tx_solar_coal_run, tx_solar_coal_bars, ercot_winter_days_bars, ercot_winter_daily_run, coal_retired_bars, coal_dated_bars; 60 checks, 0 differ. `round_y70.md`, candidates.md Part BT and Round Y70. The next finding is Y78.
 - Lessons for Y71: count only where the comparison bites; one state of size beats a count of small ones; a winter needs every winter and this winter so far; lead with gigawatts and with what is still dated to come; say when a change crosses two products of one publisher.
 
+### 17 December 2026, 06:20 to 06:45 UTC: Part BU and round Y71, two kept for the trade (Y78, Y79)
+
+- Part BU (q1401 to q1420), questions before any figure of their tables, each table's variables and span listed first; route 2 first, then route 1: 597 figures, 0 differ (677 after round Y71's faults added the runs). q1413 refused (EIA's vessel series hold 32 countries, 57% of the LNG shipped). Spans read from the tables, not coverage: world oil by country ends at June 2026, Eurostat's 2026 crude months end June to September by country; those answers count January to June.
+- Round Y71: nine from Part BU. Valid (Thanksgiving 3 of 3, negative 0). No R0 survivor. Two kept for the trade, both mended after their faults were checked: Y78 (q1412, US gas the one of the World Bank's nine energy prices lower from March to September 2026, -9.8%, while Brent rose 46.5%), Y79 (q1415, 17.0% of the EU's crude imports from the US in the first half of 2026, 3.6% in 2019, 0.6% in 2016). T12 (three grid flows reversed) met the trade rule and dies on a true fault: in 2019 the Mid-Atlantic's and the Midwest's reports of their tie disagree in sign, so the reversal is in the mean only.
+- `round_y71.md`, candidates.md Part BU and Round Y71. The next finding is Y80.
+- Lessons for Y72: read each side's report before claiming a flow changed direction; a monthly table's newest month is stale by December, so give the months since the change with their run; name who pays; lead with the total, then the places over a line.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
@@ -360,5 +367,6 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Specs of Y69 to Y72 (`build_specs_br.py`) wait for the render gate with the rest.
 - Specs of Y73 and Y74 (`build_specs_bs.py`) wait for the render gate with the rest.
 - Specs of Y75 to Y77 (`build_specs_bt.py`) wait for the render gate with the rest.
-- Part BU (q1401 to q1420), questions before any table, each table's variables and its span read from coverage.csv first; then both routes and round Y71 (Y70's lessons above).
+- Specs of Y78 and Y79 (`build_specs_bu.py`) wait for the render gate with the rest.
+- Part BV (q1421 to q1440), questions before any table, each table's variables and span read from the table itself as well as coverage.csv; then both routes and round Y72 (Y71's lessons above). A candidate to retest: New England's net imports from Canada, from the American side's reports only.
 - Part BS (q1361 to q1380), questions before any table, each variable's span read first, repeats checked by subject words against every part and the kept findings; then both routes and round Y69 (Y68's lessons: the run beside any fixed price line; days are not hours; a margin against padded counts; words the outsider can hold, dollars and homes rather than TWh; say when DC is counted).

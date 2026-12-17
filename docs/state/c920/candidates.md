@@ -4136,3 +4136,63 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y70.md`. The round is 
   - q1386 (two stops; "not adjusted for weather or homes"), q1397 (one stop; "October's plan posted in January"), q1392 (one stop; "a first-year terminal counted").
 - **Kept already:** q1395 (X1, Y12).
 - **Not sent to the panel:** q1382, q1384, q1385, q1387, q1388, q1389, q1390, q1394, q1396 and q1399 (above); q1391 (refused).
+
+## Part BU: the 20 answers (q1401 to q1420)
+
+- **Answers:** questions in `questions_bu.md`, written before any figure of their tables was opened, each table's variables and span listed first; answers in `answers/q1401` to `q1420` (CSV, Python, Stata), `answersBU.json`, built by `build_bu.py`.
+- **Route 2:** `count_csv_bu.py`, written and committed before route 1's code: 597 figures, 0 differ (628 after q1408 gained each first half from 1996; 677 after round Y71's faults added the price means of March to September and the EU's own aggregate).
+- **Refused by name:** q1413 (LNG destinations): the table holds EIA's vessel series for 32 countries only, 57% of the twelve months' vessel total to July 2026.
+- **Spans read from the tables:** EIA's world oil production by country ends at June 2026 and Eurostat's 2026 crude months end between June and September by country; q1410, q1415 and q1416 count January to June, said in the rules and the answers.
+- **A comparison named as unlike:** the gauge below Hoover Dam holds 36 days of 2026 (q1405, the answer's careful note).
+- **Scored for round Y71:** q1412, q1402, q1416, q1415, q1403, q1409, q1408, q1414 and q1419.
+- **Not sent:** q1401 (near q383); q1404 (repeats q343); q1405 (six gauges, one with 36 days); q1406 (small); q1407 (repeats q84); q1410 (repeats the kept Gulf producers' cuts); q1411 (eight countries only); q1417 (near q157); q1418 (near q1417); q1420 (a map that can lag).
+
+## Round Y71: two kept for the trade, both mended
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y71.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. Three meet the trade rule; two are kept after their faults were checked against the tables, and T12 dies on a true fault. The next finding number is Y80.
+- **T12's true fault:** the table's value for a pair of regions is the mean of the two sides' reports. Over January to November 2019 the Mid-Atlantic reported 38,168 GWh from the Midwest and the Midwest 21,329 GWh the other way; the "reversal" is in the mean only. Left for a later round, from the American side's reports: New England's net imports from Canada, 15,567 GWh over January to November 2019, about none in 2026.
+
+### Y78 (q1412): US gas the one energy price lower
+
+- **The one sentence:** From March to September 2026, while Brent crude averaged $101 a barrel, 46.5% more than a year before, natural gas in the US averaged $2.93 per million Btu, 9.8% less, the only one of the World Bank's nine energy prices that fell.
+- **The one number:** US gas 9.8% lower; Brent 46.5% higher.
+- **The numbers:**
+  - March to September means, 2025 against 2026: Brent $69.03 and $101.16 (+46.5%); WTI $64.94 and $89.97 (+38.5%); gas in Europe $11.82 and $18.46 (+56.2%); LNG in Japan $12.13 and $13.59 (+12.0%); Australian coal $106.77 and $137.01 (+28.3%); US gas $3.25 and $2.93 (-9.8%).
+  - Brent by month, 2026: $66.80 (January), $71.10, $103.70 (March), $120.40 (April), $107.50, $85.40, $83.40, $90.90, $116.80 (September).
+  - September alone: US gas $2.95 against $2.97, again the one of nine lower.
+- **What the readers got right:**
+  - Two cents is flat, and one month in December is stale: the finding gives the seven months since Brent passed $100.
+  - Four of the nine are crude: the finding names three prices and does not count nine.
+- **Why now:** the year's end; September 2026 is the World Bank table's newest month.
+- **Source line:** "Source: World Bank, Commodity Price Data (the Pink Sheet), monthly averages in nominal dollars, March to September of 2025 and 2026; via ERW (wb_commodity_prices_monthly)."
+- **Be careful about:** January 2026's US gas ($7.58) puts January to September 2026 a little above 2025, so the span is March to September and says why; the gap between Brent and WTI ($19.90 in September) has no cause in the tables; nominal dollars.
+- **Two charts:**
+  - `prices_marsep_bars`: each price's change, March to September 2026 against 2025, US gas marked.
+  - `brent_usgas_run`: Brent and US gas by month, January 2025 to September 2026, each as a share of its own mean of March to September 2025.
+
+### Y79 (q1415): American crude in Europe
+
+- **The one sentence:** From January to June 2026, 17.0% of the crude oil the EU imported came from the United States, 37.5 million tonnes, against 3.6% in the same months of 2019 and 0.6% in 2016.
+- **The one number:** 17.0%.
+- **The numbers:**
+  - The EU's share from the US, January to June, 2016 to 2026: 0.6, 0.6, 2.3, 3.6, 7.5, 8.0, 9.6, 12.2, 15.3, 12.7, 17.0%.
+  - Tonnes: 37.5 million of 221.3 million in 2026; 8.9 of 250.3 million in 2019.
+  - Germany 7.9 million tonnes (20% of its imports), France 6.3 million (28%); 9 EU countries took a tenth or more from the US, against 3 in 2019.
+- **What the readers got right:**
+  - Ireland's 75% is one small market (1.4 million tonnes): the finding leads with the EU's own aggregate.
+  - The partner may be where the cargo came from: the source line says "as Eurostat records the partner".
+- **Why now:** the year's end; the EU's first half of 2026 is the highest share held.
+- **Source line:** "Source: Eurostat, imports of crude oil by partner (nrg_ti_oilm), the EU27 aggregate, January to June of each year, tonnes, the partner as Eurostat records it; 2026's months partly provisional; via ERW (eurostat_crude_imports_monthly)."
+- **Be careful about:** Eurostat does not say in the table whether its partner is the country of origin or of consignment; 2026's months are partly provisional; no cause given.
+- **Two charts:**
+  - `eu_us_crude_run`: the EU's share from the US, each first half from 2016 to 2026.
+  - `eu_us_crude_bars`: the largest importers' shares from the US, the first half of 2019 against 2026.
+
+### Dead in Part BU
+
+- **Failed the panel:**
+  - q1419 (met the trade rule; a true fault: the 2019 reports disagree in sign);
+  - q1409 (one pass-on; "New Mexico paid" was wrong: operators pay on federal leases there);
+  - q1414 (the engineers in one draw; "the rise is the summer");
+  - q1408 (no investor), q1402, q1416 and q1403 (no professional stopped).
+- **Not sent to the panel:** q1401, q1404, q1405, q1406, q1407, q1410, q1411, q1417, q1418 and q1420 (above); q1413 (refused).
