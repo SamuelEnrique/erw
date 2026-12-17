@@ -42,7 +42,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - **C940-356, eye read 132 (table138, seed 94132; `runs/c940/eye132/`), both sides read blind, closed by `runs/c940/close_eye.py` (which prints the counts quoted here): no change.**
   - Kept, first pass: 59 of 60 as settled. The difference was this pass's: FirstEnergy's 14,365 MW of 30 July 2025, a figure after a legend of two stage labels, not stated (listed since C940-297). After the full read: 45 right, 9 Known limits, 6 not sure (Q4 5, Q6 1).
   - Dropped, read blind: 60 of 60 as settled, 59 right and 1 Known limit (Central Hudson's report in Fortis's 6-K of "up to 1,600 MW of new data center load at the Big Cedar Industrial Center", Q7's default). Two were checked against the table before writing: PPL's "If all 13 GW come online" (17 July 2025) is left out beside the same filing's 13 GW row; PG&E's "2025 MWs" is a year.
-  - `close_eye.py` was written after two counts typed by hand this hour were wrong (C940-347's draft, C940-355's first wording); each was corrected before or after its commit.
+  - `close_eye.py` was written after two counts typed by hand this hour were wrong (C940-347's draft, C940-355's first wording); each was corrected before its commit.
   - Settled, unchanged: 751 rows; dropped, 607 sentences in 6,196 reads.
 
 ## 22:12 UTC
