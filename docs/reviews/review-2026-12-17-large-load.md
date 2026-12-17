@@ -36,6 +36,16 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 13:52 UTC
 
+- **C940-109, eye read 31 (a draw of all of table73, seed 94031): no mend** (`runs/c940/eye31/`):
+  - Kept rows: 58 of 60 right. Both not right are Known limits kinds:
+    - K35: Oncor's Batch Zero chart (5 November 2026) reads its 21 GW of studied load as asked.
+    - K53: Oncor's 26 GW by 2040 (2 April 2024) takes another bullet's stage, as in eye read 6.
+  - K32 is right, though its stage words are odd: Ameren's 1.2 GW is under construction agreements, and the words name the electric service agreements the sentence says it lacks.
+  - Mend 73's two rows came up (K19, K24) and read right.
+  - Dropped sentences: 60 of 60 right.
+
+## 13:52 UTC
+
 - **C940-108, eye read 30 (a draw of all of table72, seed 94030) and mend 73** (table73 written at 13:51 UTC; 996 rows; 215 tests pass; `runs/c940/eye30/`):
   - Kept rows: 59 of 60 right. K16 was not right, now mended: Oncor's "Government: 4 requests totaling to 14MW" (3 March 2025) read as large load beside data centers.
   - Dropped sentences: 60 of 60 right.

@@ -18,6 +18,7 @@ build is `runs/c940/table73/` (written) (not in git; `runs/c940/table73.build.ou
 
 ## State, newest first
 
+- 13:52 UTC (session 26023): eye read 31 on table73 (58 and 60 of 60, no mend); review C940-109. Next: eye read 32.
 - 13:52 UTC (session 26023): eye read 30 on table72 (59 and 60 of 60); mend 73 ("Government: 4 requests totaling");
   table73 written at 13:51 UTC; 215 pass; review C940-108; landing row C940-51. Next: eye read 31.
 - 13:49 UTC (session 26023): eye read 29 on table72 (59 and 60 of 60, no mend); review C940-107. Next: eye read 30.
