@@ -424,5 +424,11 @@ class TestMendThirtyEight(unittest.TestCase):  # session 26023, eye read 11 (see
         self.assertEqual(s["1,310 MW"], "a generation project, not load")
 
 
+class TestMendThirtyNine(unittest.TestCase):  # session 26023, eye read 11 (K17)
+    def test_a_panels_state_overrides_a_company_named_elsewhere(self):  # Exelon's slides of 1 August 2024
+        r, _ = read(find("exelon", "Three 115/13kV substations accommodating 100 MWs", filed="2024-08-01"))
+        self.assertEqual((r["100"]["parties"], r["100"]["x_utility_basis"]), ("Exelon Corp", "the parent"))
+
+
 if __name__ == "__main__":
     unittest.main()

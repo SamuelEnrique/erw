@@ -555,10 +555,14 @@ def place(s, ctx, pos, slug, ops, ul):
                 for mm in re.finditer(r"(?<![\w&])" + re.escape(w) + r"(?![\w&])", txt):
                     d = abs(mm.start() - p)
                     if best is None or d < best[0]:
-                        best = (d, (name, w, st, ba))
+                        best = (d, (name, w, st, ba), txt[max(0, p - 150):p])
         if best:
             break
     named = best[1] if best else None
+    if named and len(named[2]) == 1:  # session 26023: the state a slide panel names in the possessive just before the figure
+        poss = sorted((m.start(), c) for nm, c in STATES.items() for m in re.finditer(r"(?<!West )\b" + nm + r"(?:'s|\u2019s|'(?=\s))", best[2]))
+        if poss and poss[-1][1] != named[2][0]:
+            named = None
     sts = [code for nm, code in STATES.items() if re.search(r"(?<!West )\b" + nm + r"\b(?! Power| Electric| Public| Energy| Gas| Utilities| Edison)", s)]
     par = ul.get(slug, {})
     pst = [x for x in par.get("states", "").split(";") if x]
