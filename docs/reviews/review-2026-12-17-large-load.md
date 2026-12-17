@@ -35,6 +35,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:39 UTC
+
+- **C940-192, the same sentence in more than one filing, read the same way? (`runs/c940/same_sentence.py`, table114): 2 groups differ, both already decided; no change.**
+  - Grouped by sentence, figure as written and company; a group differs when status, kind, state, grid, whose figure or service date words differ across its filings. Chain 900's readers' rows carry no sentence and are left out (a first run grouped them all together).
+  - Otter Tail's 100 MW (15 February and 3 May 2022): the text read before differs, crypto mining then a builder of data centers (C940-158 and C940-175).
+  - WEC's "potential to add an incremental 2.2 GWs" in the 10-Qs of 4 August and 30 October 2026: the parent's copy has no state, where the 10-K and the first 10-Q named Wisconsin in the text read before; Wisconsin Electric's copy takes WI as the filer. Port Washington named by its city (Known limits, mend 95).
+
 ## 16:38 UTC
 
 - **C940-191, eye read 59 on table113 (seed 94059, `runs/c940/eye59.sample.out`); mend 114** (table114):
