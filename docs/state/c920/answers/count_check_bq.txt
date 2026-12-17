@@ -69,6 +69,66 @@ q1326 list_2015: route 2 'AK OK WA WV'  route 1 'AK OK WA WV'  equal
 q1326 list_2025: route 2 'AK MI MS NE VA WV'  route 1 'AK MI MS NE VA WV'  equal
 q1326 longest_2025: route 2 'WV'  route 1 'WV'  equal
 q1326 longest_2025_hours: route 2 16.886091333528302  route 1 16.886091333528302  equal
+q1326 run_count8_2015: route 2 4  route 1 4  equal
+q1326 run_count8_2016: route 2 4  route 1 4  equal
+q1326 run_count8_2017: route 2 11  route 1 11  equal
+q1326 run_count8_2018: route 2 11  route 1 11  equal
+q1326 run_count8_2019: route 2 5  route 1 5  equal
+q1326 run_count8_2020: route 2 14  route 1 14  equal
+q1326 run_count8_2021: route 2 12  route 1 12  equal
+q1326 run_count8_2022: route 2 10  route 1 10  equal
+q1326 run_count8_2023: route 2 13  route 1 13  equal
+q1326 run_count8_2024: route 2 19  route 1 19  equal
+q1326 run_count8_2025: route 2 6  route 1 6  equal
+q1326 run_customers_2015: route 2 113892608.1  route 1 113892608.1  equal
+q1326 run_customers_2016: route 2 116479489.5  route 1 116479489.5  equal
+q1326 run_customers_2017: route 2 118298066.3  route 1 118298066.3  equal
+q1326 run_customers_2018: route 2 117151563.3  route 1 117151563.3  equal
+q1326 run_customers_2019: route 2 120088215.3  route 1 120088215.3  equal
+q1326 run_customers_2020: route 2 121075914.3  route 1 121075914.3  equal
+q1326 run_customers_2021: route 2 123493051.8  route 1 123493051.8  equal
+q1326 run_customers_2022: route 2 125039487.3  route 1 125039487.3  equal
+q1326 run_customers_2023: route 2 126810313.3  route 1 126810313.3  equal
+q1326 run_customers_2024: route 2 129828354.3  route 1 129828354.3  equal
+q1326 run_customers_2025: route 2 131245265.1  route 1 131245265.1  equal
+q1326 run_list8_2015: route 2 'AK OK WA WV'  route 1 'AK OK WA WV'  equal
+q1326 run_list8_2016: route 2 'ME NC SC WV'  route 1 'ME NC SC WV'  equal
+q1326 run_list8_2017: route 2 'FL GA ME MI MS NH RI TN TX VT WV'  route 1 'FL GA ME MI MS NH RI TN TX VT WV'  equal
+q1326 run_list8_2018: route 2 'CT MA ME NC NJ PA RI SC VA VT WV'  route 1 'CT MA ME NC NJ PA RI SC VA VT WV'  equal
+q1326 run_list8_2019: route 2 'CA LA ME MI WV'  route 1 'CA LA ME MI WV'  equal
+q1326 run_list8_2020: route 2 'AL AR CT GA IA LA ME MS NJ OK RI TN UT WV'  route 1 'AL AR CT GA IA LA ME MS NJ OK RI TN UT WV'  equal
+q1326 run_list8_2021: route 2 'AK KY LA MA MI MS NE OR TX VA WA WV'  route 1 'AK KY LA MA MI MS NE OR TX VA WA WV'  equal
+q1326 run_list8_2022: route 2 'AK FL ME MI NC ND NH VA VT WV'  route 1 'AK FL ME MI NC ND NH VA VT WV'  equal
+q1326 run_list8_2023: route 2 'AK AR KY LA ME MI MS NH OK TN TX VT WV'  route 1 'AK AR KY LA ME MI MS NH OK TN TX VT WV'  equal
+q1326 run_list8_2024: route 2 'AR FL GA KY LA ME MI MS NC NE NH OH OR SC TX VA VT WA WV'  route 1 'AR FL GA KY LA ME MI MS NC NE NH OH OR SC TX VA VT WA WV'  equal
+q1326 run_list8_2025: route 2 'AK MI MS NE VA WV'  route 1 'AK MI MS NE VA WV'  equal
+q1326 run_with_2015: route 2 3.482946451371164  route 1 3.482946451371164  equal
+q1326 run_with_2016: route 2 4.474005973427522  route 1 4.474005973427522  equal
+q1326 run_with_2017: route 2 8.431173152631954  route 1 8.431173152631954  equal
+q1326 run_with_2018: route 2 5.8200296311057285  route 1 5.8200296311057285  equal
+q1326 run_with_2019: route 2 4.925669373003872  route 1 4.925669373003872  equal
+q1326 run_with_2020: route 2 7.601495772754808  route 1 7.601495772754808  equal
+q1326 run_with_2021: route 2 7.940449708003018  route 1 7.940449708003018  equal
+q1326 run_with_2022: route 2 5.550492242682751  route 1 5.5504922426827505  equal
+q1326 run_with_2023: route 2 6.109187402898983  route 1 6.109187402898983  equal
+q1326 run_with_2024: route 2 11.043338001449284  route 1 11.043338001449284  equal
+q1326 run_with_2025: route 2 4.4859776428731655  route 1 4.4859776428731655  equal
+q1326 run_without_2015: route 2 1.9508111892603492  route 1 1.9508111892603492  equal
+q1326 run_without_2016: route 2 1.9960487011846537  route 1 1.9960487011846537  equal
+q1326 run_without_2017: route 2 1.9492871676282342  route 1 1.9492871676282342  equal
+q1326 run_without_2018: route 2 2.02286268354669  route 1 2.02286268354669  equal
+q1326 run_without_2019: route 2 2.03745152372456  route 1 2.03745152372456  equal
+q1326 run_without_2020: route 2 1.9327026816921202  route 1 1.93270268169212  equal
+q1326 run_without_2021: route 2 2.094239263608958  route 1 2.094239263608958  equal
+q1326 run_without_2022: route 2 2.184427932580927  route 1 2.184427932580927  equal
+q1326 run_without_2023: route 2 2.06575031602192  route 1 2.06575031602192  equal
+q1326 run_without_2024: route 2 2.1939030937513713  route 1 2.1939030937513713  equal
+q1326 run_without_2025: route 2 2.088031354127457  route 1 2.088031354127457  equal
+q1326 same_count8_2015: route 2 4  route 1 4  equal
+q1326 same_count8_2025: route 2 7  route 1 7  equal
+q1326 same_hours_2015: route 2 3.418020615641347  route 1 3.418020615641347  equal
+q1326 same_hours_2025: route 2 4.393346549591018  route 1 4.393346549591018  equal
+q1326 same_utilities: route 2 528  route 1 528  equal
 q1326 us_hours_2015: route 2 3.482946451371164  route 1 3.482946451371163  equal
 q1326 us_hours_2025: route 2 4.4859776428731655  route 1 4.485977642873165  equal
 q1326 utilities_2015: route 2 643  route 1 643  equal
@@ -438,4 +498,4 @@ q1340 missing_2020: route 2 'AT BE CY CZ EL FI FR HR IE IT LT LU LV MT PL SE'  r
 q1340 missing_2025: route 2 'DE EE EL'  route 1 'DE EE EL'  equal
 q1340 sum_2020: route 2 126863.0  route 1 126863.0  equal
 q1340 sum_2025: route 2 862944.0  route 1 862944.0  equal
-440 figures recounted, 0 differ
+500 figures recounted, 0 differ

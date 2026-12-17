@@ -1,5 +1,5 @@
 # Chain 920, q1334: In how many states did wells produce more natural gas from January to July 2026 than in the same months of 2019?
-# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:45:30Z
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:50:09Z
 # Careful: EIA's marketed natural gas production, million cubic feet, January to July. EIA's monthly table names 16 producing states; the rest are summed as 'other states', and federal offshore waters apart, so the count is of the 16.
 # eia_gas_production_state_monthly: Retrieved: 20261021T211419Z (UTC) by warehouse/connectors/eia_gas_production_state.py; 0 requests of 30
 # eia_gas_production_state_monthly: Source: eia:natural-gas/prod/sum U.S. Energy Information Administration, Natural Gas Monthly, production by state (API v2, route natural-gas/prod/sum), https://www.eia.gov/naturalgas/monthly/

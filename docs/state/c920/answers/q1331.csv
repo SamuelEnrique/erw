@@ -1,5 +1,5 @@
 # Chain 920, q1331: In how many states were 1 GW or more of batteries in service in EIA's list of October 2026, against the end of 2020?
-# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:45:30Z
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:50:09Z
 # Careful: EIA-860's batteries as listed in October 2026: nameplate MW of each battery operating. The end of 2020 is read from the same list: batteries that began operating by 2020 and are still listed as operable, or retired after 2020; a battery retired and dropped from EIA's list before then is not in it. Power (MW), not hours of storage; small home batteries are not in EIA-860.
 # eia860_storage_generators: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
 # eia860_storage_generators: Source: eia:eia860:energy_storage U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_4_Energy_Storage_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/

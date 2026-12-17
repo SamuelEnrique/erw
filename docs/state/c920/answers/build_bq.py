@@ -293,9 +293,41 @@ def main():
             set_("q1326", f, f"{s}_hours_{y}", per[(s, y)] / 60)
     m = {k[0]: x for k, x in per.items() if k[1] == "2025"}
     set_("q1326", f, "longest_2025", first_max(m)); set_("q1326", f, "longest_2025_hours", m[first_max(m)] / 60)
+    d = S(read(T, usecols=SER + ["x_state"]), ["x_state"]); d["y"] = d.ts_utc.str[:4]; d["v"] = num(d.value)
+    d = d[d.variable.isin(["ieee_saidi_with_med", "ieee_saidi_without_med", "ieee_customers"]) & d.v.notna() & d.x_state.isin(ST51)]
+    w = d.pivot_table(index=["entity", "x_state", "y"], columns="variable", values="v", aggfunc="first").reset_index()
+    w = w[w.ieee_customers > 0]
+    for var, key in (("ieee_saidi_with_med", "with"), ("ieee_saidi_without_med", "without")):
+        x = w[w[var].notna()].copy(); x["m"] = x[var] * x.ieee_customers
+        gy = x.groupby("y").agg(m=("m", "sum"), c=("ieee_customers", "sum"))
+        for y in [str(z) for z in range(2015, 2026)]:
+            set_("q1326", f, f"run_{key}_{y}", float(gy.m[y] / gy.c[y] / 60))
+        if key == "with":
+            gs_ = x.groupby(["x_state", "y"]).agg(m=("m", "sum"), c=("ieee_customers", "sum"))
+            for y in [str(z) for z in range(2015, 2026)]:
+                hit = sorted(s_ for (s_, yy), r_ in gs_.iterrows() if yy == y and r_.m / r_.c > 480)
+                set_("q1326", f, f"run_count8_{y}", len(hit)); set_("q1326", f, f"run_list8_{y}", " ".join(hit)); set_("q1326", f, f"run_customers_{y}", float(gy.c[y]))
+            for (s_, yy), r_ in sorted(gs_.iterrows()):
+                if yy not in ("2015", "2025"):
+                    rows.append(row(T, f"eia861_reliability:{s_}", "ieee_saidi_with_med_weighted", f"{yy}-01-01T00:00:00Z", float(r_.m / r_.c / 60),
+                                    f"{NAMES[s_]}: hours without power per customer, major events counted (IEEE, customer-weighted)", f"{s_} {yy}"))
+            for y in [str(z) for z in range(2015, 2026)]:
+                rows.append(row(T, "eia861_reliability:US", "ieee_saidi_with_med_weighted", f"{y}-01-01T00:00:00Z", float(gy.m[y] / gy.c[y] / 60), "The US: hours without power per customer, major events counted", f"US {y}"))
+        else:
+            for y in [str(z) for z in range(2015, 2026)]:
+                rows.append(row(T, "eia861_reliability:US", "ieee_saidi_without_med_weighted", f"{y}-01-01T00:00:00Z", float(gy.m[y] / gy.c[y] / 60), "The US: hours without power per customer, major events left out", f"US {y}"))
+    x = w[w.ieee_saidi_with_med.notna()].copy(); x["m"] = x.ieee_saidi_with_med * x.ieee_customers
+    both = set(map(tuple, x[x.y == "2015"][["entity", "x_state"]].values)) & set(map(tuple, x[x.y == "2025"][["entity", "x_state"]].values))
+    x = x[[(e_, s_) in both for e_, s_ in zip(x.entity, x.x_state)]]
+    set_("q1326", f, "same_utilities", len(both))
+    for y in ("2015", "2025"):
+        xy = x[x.y == y]; set_("q1326", f, f"same_hours_{y}", float(xy.m.sum() / xy.ieee_customers.sum() / 60))
+        gs_ = xy.groupby("x_state").agg(m=("m", "sum"), c=("ieee_customers", "sum")); set_("q1326", f, f"same_count8_{y}", int((gs_.m / gs_.c > 480).sum()))
     A["q1326"]["sentence"] = (f"In {f['count_2025']} states the average customer went without power for more than eight hours in 2025, major storms counted ({nm(f['list_2025'])}), "
-                              f"against {f['count_2015']} in 2015 ({nm(f['list_2015'])}); over four hours in {f['count_4h_2025']}, against {f['count_4h_2015']}. Across the "
-                              f"customers counted, the average rose from {f['us_hours_2015']:.1f} to {f['us_hours_2025']:.1f} hours; the longest was "
+                              f"against {f['count_2015']} in 2015 ({nm(f['list_2015'])}); but the count runs with the storms: {f['run_count8_2024']} states in 2024, when the "
+                              f"average customer was out {f['run_with_2024']:.1f} hours, against {f['run_with_2025']:.1f} in 2025 and {f['run_with_2015']:.1f} in 2015. Leaving "
+                              f"major event days out, the average stayed between {min(f[f'run_without_{y}'] for y in range(2015, 2026)):.1f} and "
+                              f"{max(f[f'run_without_{y}'] for y in range(2015, 2026)):.1f} hours every year from 2015 to 2025. The longest of 2025 was "
                               f"{NAMES[f['longest_2025']]}'s, {f['longest_2025_hours']:.1f} hours.")
 
     # ---------------- q1327

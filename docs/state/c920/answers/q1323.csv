@@ -1,5 +1,5 @@
 # Chain 920, q1323: In how many states did the number of homes with natural gas service fall from 2014 to 2024?
-# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:45:30Z
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:50:09Z
 # Careful: EIA's count of residential natural gas consumers by state: accounts at a gas utility, one a home or a building with one meter, so an apartment block on one meter counts once. A count that falls can be homes leaving gas or accounts merged; it is not a count of homes heating with gas.
 # eia_gas_consumers_state_annual: Retrieved: 20261023T022047Z (UTC) by warehouse/connectors/eia_gas_consumers.py; 0 requests of 6
 # eia_gas_consumers_state_annual: Source: eia:natural-gas/cons/num U.S. Energy Information Administration, Natural Gas Annual, number of consumers (API v2, route natural-gas/cons/num), https://www.eia.gov/dnav/ng/ng_cons_num_dcu_nus_a.htm

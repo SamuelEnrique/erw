@@ -1,5 +1,5 @@
 # Chain 920, q1333: In how many states did oil wells produce more crude oil from January to July 2026 than in the same months of 2019?
-# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:45:30Z
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:50:09Z
 # Careful: EIA's crude oil field production by state, thousand barrels, January to July; federal offshore waters (the Gulf of America and the Pacific) are counted apart from any state. EIA revises its latest months, and its newest state figures are partly estimated.
 # eia_crude_production_state_monthly: Retrieved: 20261021T211411Z (UTC) by warehouse/connectors/eia_crude_production_state.py; 0 requests of 20
 # eia_crude_production_state_monthly: Source: eia:petroleum/crd/crpdn U.S. Energy Information Administration, Petroleum Supply Monthly, crude oil field production (API v2, route petroleum/crd/crpdn), https://www.eia.gov/petroleum/supply/monthly/

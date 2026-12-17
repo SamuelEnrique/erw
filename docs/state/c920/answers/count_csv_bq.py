@@ -264,6 +264,32 @@ def q1326():
             put("q1326", f"{s}_hours_{y}", per[(s, y)] / 60)
     m = {k[0]: x for k, x in per.items() if k[1] == "2025"}
     put("q1326", "longest_2025", top(m)); put("q1326", "longest_2025_hours", m[top(m)] / 60)
+    v = collections.defaultdict(dict)
+    for r in rows("eia861_utility_reliability"):
+        if r["variable"] in ("ieee_saidi_with_med", "ieee_saidi_without_med", "ieee_customers") and flt(r["value"]) is not None and r["x_state"] in STATES51:
+            v[(r["entity"], r["x_state"], r["ts_utc"][:4])][r["variable"]] = float(r["value"])
+
+    def agg(keys, var):
+        n_ = collections.defaultdict(float); d_ = collections.defaultdict(float)
+        for k in keys:
+            d = v[k]
+            if var in d and d.get("ieee_customers", 0) > 0:
+                n_[(k[1], k[2])] += d[var] * d["ieee_customers"]; d_[(k[1], k[2])] += d["ieee_customers"]
+        return n_, d_
+    nw, dw = agg(v, "ieee_saidi_with_med"); no, do = agg(v, "ieee_saidi_without_med")
+    for y in [str(x) for x in range(2015, 2026)]:
+        put("q1326", f"run_with_{y}", sum(nw[k] for k in nw if k[1] == y) / sum(dw[k] for k in dw if k[1] == y) / 60)
+        put("q1326", f"run_without_{y}", sum(no[k] for k in no if k[1] == y) / sum(do[k] for k in do if k[1] == y) / 60)
+        hit = sorted(k[0] for k in dw if k[1] == y and nw[k] / dw[k] > 480)
+        put("q1326", f"run_count8_{y}", len(hit)); put("q1326", f"run_list8_{y}", " ".join(hit))
+        put("q1326", f"run_customers_{y}", sum(dw[k] for k in dw if k[1] == y))
+    ok = {k for k, d in v.items() if "ieee_saidi_with_med" in d and d.get("ieee_customers", 0) > 0}
+    both = {(k[0], k[1]) for k in ok if k[2] == "2015"} & {(k[0], k[1]) for k in ok if k[2] == "2025"}
+    bn, bd = agg([k for k in v if (k[0], k[1]) in both], "ieee_saidi_with_med")
+    put("q1326", "same_utilities", len(both))
+    for y in ("2015", "2025"):
+        put("q1326", f"same_hours_{y}", sum(bn[k] for k in bn if k[1] == y) / sum(bd[k] for k in bd if k[1] == y) / 60)
+        put("q1326", f"same_count8_{y}", sum(1 for k in bd if k[1] == y and bn[k] / bd[k] > 480))
 
 
 def q1327():
