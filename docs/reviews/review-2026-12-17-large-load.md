@@ -34,6 +34,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 13:54 UTC
+
+- **C940-111, eye read 32 (a draw of all of table73, seed 94032): no mend** (`runs/c940/eye32/`):
+  - Kept rows: 58 of 60 right. Both not right are Known limits kinds:
+    - K18: the merged slide's 21 GW named to Dominion. NextEra's footnote shows it is FPL's share.
+    - K55: Black Hills's 75 MW option to expand.
+  - Dropped sentences: 59 of 60 right; 1 not sure. D31, NextEra's footnote that splits the combined pipeline by company, has no load word and is not taken. Added to Known limits.
+
 ## 13:53 UTC
 
 - **C940-110, every row of the three largest utilities in table73 read (opening line 3): no change** (`runs/c940/three_largest_73.out`):
@@ -937,6 +945,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 - Slides whose text runs together can give a figure another bullet's stage (eye read 6: Sempra's 26 GW by 2040, Oncor's 15 GW chart), or another column's date and kind (eye read 14 K6: Oncor's "Facilities in queue range in size from 300 MW to 2.6 GW" dated "in 2023" from Tyler's growth). The row keeps its address.
 - A chart's values with no label in the text are read by the words nearest them, which may not be theirs: Oncor's "15 GW 25 GW interconnection and premise count" (Sempra's deck of 6 August 2024) reads 15 GW asked, and CMS's "Switch Data Center Ford Blue Oval (In Plan) 900 MW" (30 October 2025) reads 900 MW asked without saying whose it is. No other deck repeats either chart in words (eye read 22 K25 and K44, not sure).
+- A footnote that splits a slide's pipeline by company, with no load word beside the figures, is not taken: NextEra's copy of 18 May 2026 gives "48.5 GW at Dominion Energy, 21 GW at Florida Power & Light and >60 GW at NextEra Energy Resources" for the combined 132 GW (eye read 32 D31). The slide's own 21 GW is the row named to Dominion that Known limits already lists.
 - A chart whose labels follow its values gives each value the stage of the words nearest it: Oncor's "Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW Studied Load Energized ..." (Sempra, 5 November 2026) reads the 8 GW energized in Q2 2026 as asked (eye read 28 K24). The same filing's text gives the 10 GW energized as in service.
 - In Sempra's deck of 26 February 2026, Oncor's queue table's "Other 26 5 GW" cell is left out as a peak, from a note after it ("represents ~60% increase in Oncor's current peak demand of 31 GW"); the table's other cells are rows (C940-92).
 - A slide figure can take its state from the next bullet: FirstEnergy's "Contracted data center demand of 6.4 GW" (28 July 2026), the whole footprint's, reads WV from "Substantial Generation opportunities ... in West Virginia" (eye read 24 K46).
