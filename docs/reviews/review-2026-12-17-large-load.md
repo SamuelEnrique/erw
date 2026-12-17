@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:18 UTC
+
+- **C940-217, every figure left out as a threshold (`runs/c940/threshold_read.py`, table117): 219 figures, 79 distinct; all rightly left out; no change.** C940-125 had read only the 10 in sentences that also gave rows.
+  - Tariff and rule thresholds of 1 MW (OG&E's one megawatt exception) to 500 MW (WEC's very large customer tariff): AEP's tariff table (25 to 200 MW by state), Alliant, Ameren, Berkshire Hathaway Energy, Black Hills (13 MW), CMS, Dominion, Duke, Evergy, Exelon, FirstEnergy, Idaho Power (20 MW special contracts; crypto mining under 20 MW), NextEra, NorthWestern (5 and 49 MW), OG&E, Pinnacle West (over 25 MW), Portland, Southern, TXNM and Xcel.
+  - Study and queue thresholds: FirstEnergy's "Large load studies > 500MW", Oncor's "requests over 100MW" and "each seeking 100 megawatts or more", ERCOT's "loads of 75 MW or greater", CenterPoint's "(<75MW)".
+  - Three Exelon deck lines write a threshold in GW ("large load (25+ GW) tariff", "large load customers (30+ GW)", twice); they are thresholds still.
+
 ## 17:17 UTC
 
 - **C940-216, figures left out as "not load" (about 700) whose own next words say load or demand (`runs/c940/notload_ownnoun.py`, table117): 12; no load lost; no change.**
