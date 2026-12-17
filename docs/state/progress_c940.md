@@ -18,6 +18,13 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 16:38 UTC (session 26023): eye read 59 on table113 (kept 57 of 60 right, 2 Known limits, 1 mended; dropped 60 of 60);
+  mend 114 (a figure that only continues the one before takes its kind: Black Hills's crypto customer's 75 MW), table114
+  (974 rows, 734 found again, 304 tests). Also C940-189 (rows equal to sums of others, no change) and C940-190 (AF-C940-2
+  and 5 brought to table113). Lock still held by the GitHub daily run. If this window stops here: write table114 by
+  `lock.py run --task "c940 large-load table (internal), mends 85 to 114" --minutes 30 -- bash runs/c940/write_internal.sh
+  runs/c940/table114`, outside 17:00 to ~23:00 UTC, then the sheets, review_counts (keep the CSV), the opening lines and
+  a landing row.
 - 16:31 UTC (session 26023): table113 validated in place (exit 0, 974 rows, nothing written; `runs/c940/table113.validate_dry.out`); drive C 30.0 GB free; the lock still held by the GitHub daily run. Dates and states against the figure checked (C940-188). If this window stops here: write table113 by the same command with `runs/c940/table113` and "mends 85 to 113", outside 17:00 to ~23:00 UTC.
 - 16:29 UTC (session 26023): kind and stage each checked against the figure's own window (C940-186, C940-187): no change. Table113 waits for the lock. If this window stops here: write table113 by the same command with `runs/c940/table113` and "mends 85 to 113".
 - 16:27 UTC (session 26023): repeats recounted and method note updated (C940-184); figures not taken on table113 and eye read 58 of 60 not taken, all right (C940-185). Table113 waits for the lock. If this window stops here: write table113 by the same command with `runs/c940/table113` and "mends 85 to 113".

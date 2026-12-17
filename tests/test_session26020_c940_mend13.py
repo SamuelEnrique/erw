@@ -1223,5 +1223,16 @@ class TestMendHundredThirteen(unittest.TestCase):  # session 26023, C940-175: th
         self.assertEqual(x["x_load_kind"], "data centers (the words after it), the reader's measure")
 
 
+class TestMendHundredFourteen(unittest.TestCase):  # session 26023, C940-191: Black Hills's crypto customer, 2022
+    def setUp(self):
+        self.r, _ = read(find("brighthorizon", "crypto mining customer in Cheyenne", filed="2022-08-03"))
+
+    def test_the_option_to_expand_takes_the_kind_it_continues(self):
+        self.assertEqual(self.r["75"]["x_load_kind"], "not data centers (the figure it continues)")
+
+    def test_the_first_figure_keeps_its_own_words(self):  # guard
+        self.assertEqual(self.r["45"]["x_load_kind"], "not data centers (the words before it: crypto)")
+
+
 if __name__ == "__main__":
     unittest.main()
