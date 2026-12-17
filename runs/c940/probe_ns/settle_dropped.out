@@ -1,4 +1,4 @@
-dropped sentences drawn and read: 607; reads 5656; settled {'right': 568, 'mended': 17, 'a row now': 10, 'known limits': 12}
+dropped sentences drawn and read: 607; reads 5716; settled {'right': 568, 'mended': 17, 'a row now': 10, 'known limits': 12}
   131cff06d546b8d2 aes 2024-08-01 -> mended | the newest read (eye), wrong; the sentence gives a row on table138 | eye:wrong
   471a078768dd49bc aes 2024-10-31 -> a row now | the newest read (eye57), right on an earlier table; the sentence gives a row on table138, read with the kept r | eye57:right
   ce8b5ac6e36494b6 alliant 2025-05-09 -> mended | the newest read (eye3), wrong; the sentence gives a row on table138 | eye3:wrong
@@ -15,7 +15,7 @@ dropped sentences drawn and read: 607; reads 5656; settled {'right': 568, 'mende
   e4131abcb1922f88 cenhud 2025-08-01 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye8:right; eye35:right; eye37:right; eye46:right; eye60:right; eye65:right; eye81:right; eye82:right; eye86:right; eye92:right; eye100:right
   f9c71f844631c95f cenhud 2025-11-04 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye9:right; eye29:right; eye46:right; eye61:right; eye64:right; eye72:right; eye105:right; eye113:known limits
   1764582dc573365b cenhud 2026-05-06 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye7:right; eye34:right; eye48:right; eye66:right; eye68:right; eye82:right; eye85:right; eye113:known limits; eye115:known limits
-  823d5d2dae4b3585 cenhud 2026-05-06 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye7:right; eye28:right; eye38:right; eye61:right; eye64:right; eye72:right; eye76:right; eye81:right; eye86:right
+  823d5d2dae4b3585 cenhud 2026-05-06 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye7:right; eye28:right; eye38:right; eye61:right; eye64:right; eye72:right; eye76:right; eye81:right; eye86:right; eye124:known limits
   b59f42d80b6d2ccb cenhud 2026-11-03 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye11:right; eye22:right; eye42:right; eye62:known limits; eye64:right; eye66:right; eye86:right; eye89:right; eye92:right; eye93:right; eye104:right
   6a61521012c13e0a cms 2022-10-27 -> mended | the newest read (eye10), wrong; the sentence gives a row on table138 | eye10:wrong
   737011a60a57cb6f cms 2025-02-06 -> mended | the newest read (eye3), wrong; the sentence gives a row on table138 | eye3:wrong

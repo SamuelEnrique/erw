@@ -3,7 +3,7 @@
 1. **Rows:** 988 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 969 figures: asked 358, in study 45, under agreement 369, in service 27, not stated 170; and 19 "none named".
    - Written internal under the data lock at 20:46 UTC. Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
-   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 576 right, 128 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-343). Every sentence of the extract that gave no row has been read too, and every row of chain 900's readers at least once (C940-312, C940-313).
+   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 576 right, 128 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-344). Every sentence of the extract that gave no row has been read too, and every row of chain 900's readers at least once (C940-312, C940-313).
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -36,6 +36,13 @@
    - (Q7) Fortis's 6-K of 1 August 2025 says of TEP's data-center customer: "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW". TEP's own filings give its ~300 MW agreement but not the 600 MW. Fortis's filings are read for Central Hudson only. In all, 23 figures are left out on this ground (C940-215): for TEP also "500 MW to 700 MW at a second site"; for ITC, a transmission company, Big Cedar's 1,600 MW in two phases of 800 MW, "another 1,600 MW" for the Big Cedar Load Expansion (6 May 2026) and a substation "to support 300 megawatts" (March 2026). Big Cedar's load is that of IPL's customers there, which Alliant's own filings report (1.9 GW of agreements). Should a parent's figure for a company that files its own reports be taken, named to that company? Default: no; it is a Known limit (C940-194).
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
+
+## 21:50 UTC
+
+- **C940-344, eye read 124 (table138, seed 94124; `runs/c940/eye124/`), first pass blind: no change.**
+  - First pass (`kept_60_firstpass.csv`): 56 of 60 as settled; the 4 others were the reader's of this pass, each read again in full. CenterPoint's "Eligible as Base Load(2) ~10GWs" (28 July 2026), written a Known limit, reads asked as base-load submissions are (the listed limit is the studied load's ~4 GWs read asked; ten reads had it right). DTE's 4 GW of "an additional 3-4 GW" (17 February 2026), written a Known limit, reads its own "opportunities" (settled by hand, C940-316). NorthWestern's Atlas Power 75 MW (9 December 2025), written not sure, reads asked by its letter of intent; Q4 is the development agreements read under agreement. Alliant's 900 MW electric service agreement (7 November 2025), written right, has no state, from "QTS Madison site", a listed kind the pass missed.
+  - Kept rows after the full read: 41 right, 14 Known limits, 5 not sure (Q4, Q5). Dropped sentences: 58 right and 2 Known limits (PG&E's deck of 24 April 2025; Fortis's report of a sister company), all settled before.
+  - Settled, unchanged: 751 rows (576 right, 128 Known limits, 47 not sure); dropped, 607 sentences in 5,716 reads.
 
 ## 21:49 UTC
 
