@@ -1,0 +1,23 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+______________ TestMendSixty.test_phase_1_additions_are_in_study ______________
+
+self = <test_session26020_c940_mend13.TestMendSixty testMethod=test_phase_1_additions_are_in_study>
+
+    def test_phase_1_additions_are_in_study(self):  # Exelon's decks of 1 May and 31 July 2025
+        import importlib.util
+        root = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+        spec = importlib.util.spec_from_file_location("c925_build_table_m60", os.path.join(root, "runs", "c925", "build_table.py"))
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        rows, _ = m.exelon_rows({})
+        got = {(r["event_date"], r["mw"]): r["status"] for r in rows}
+>       self.assertEqual(got[("2025-05-01", "4000")], "in study")
+E       AssertionError: 'not stated' != 'in study'
+E       - not stated
+E       + in study
+
+tests\test_session26020_c940_mend13.py:615: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendSixty::test_phase_1_additions_are_in_study
+1 failed, 104 deselected in 0.28s

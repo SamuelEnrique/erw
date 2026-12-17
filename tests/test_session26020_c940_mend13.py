@@ -603,5 +603,19 @@ class TestMendFiftyNine(unittest.TestCase):  # session 26023, eye read 18: chain
         self.assertIn(("2695", "2029", "2029F"), got)
 
 
+class TestMendSixty(unittest.TestCase):  # session 26023, eye read 19: chain 900's Exelon statements
+    def test_phase_1_additions_are_in_study(self):  # Exelon's decks of 1 May and 31 July 2025
+        import importlib.util
+        root = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+        spec = importlib.util.spec_from_file_location("c925_build_table_m60", os.path.join(root, "runs", "c925", "build_table.py"))
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        rows, _ = m.exelon_rows({})
+        got = {(r["event_date"], r["mw"]): r["status"] for r in rows}
+        self.assertEqual(got[("2025-05-01", "4000")], "in study")
+        self.assertEqual(got[("2025-07-31", "5000")], "in study")
+        self.assertEqual(got[("2026-07-30", "11000")], "not stated")  # high probability load stays not stated (the default)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -69,6 +69,8 @@ def exelon_rows(par):
                 skipped.append(dict(slug="exelon", filed=r["deck_filed"], doc_url=r["source_url"], figure=f"{r['value']} {r['unit']}", why="not MW (chain 900's reader)"))
             continue
         cls, words = stage_from(r["measure"])
+        if cls == "not stated" and re.search(r"\bphase 1\b", r["measure"], re.I):  # session 26023 (mend 60): the decks' footnote,
+            cls, words = "in study", "phase 1"  # "initial design is complete and deposits are collected"
         v = float(r["value"])
         x = base_row("exelon", par, r["deck_filed"], r["source_url"])
         named = {"ComEd": "Commonwealth Edison Co"}.get(r["scope"], "")
