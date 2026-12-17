@@ -41,7 +41,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
     - ranges and ramps ("75 MW expected to grow to 150 MW", "125 MW ... with a pathway to expand to 500 MW", "2.9 to 3.9 gigawatts ... 5 to 6 GW by 2035");
     - parts of a pipeline ("pipeline of more than 3 GW, including 600 MW in five-year plan", "11.4 GW under signed electric service agreements and 8.5 GW under construction");
     - chart and table columns read in order (Oncor's Studied Load and Energized by quarter, CenterPoint's cumulative energization, Pinnacle's Currently Served and Not Yet Served).
-  - NorthWestern's slides, checked item by item in all 17 filings from February 2025: each item's rows (its first load and the load it grows to) take that item's own "Agreement Status". Letter of Intent gives asked; with a Development Agreement, under agreement (Q4).
+  - NorthWestern's slides, checked item by item in the 12 filings since February 2025 that list the items (5 more give prose only): each item's rows (its first load and the load it grows to) take that item's own "Agreement Status". Letter of Intent gives asked; with a Development Agreement, under agreement (Q4).
   - Oncor's chart of 3 March 2025 ("Crypto Other Large Load Oil + Gas Utility / Government 3 GW 8 GW 4 GW 3 GW") keeps a generic kind (Known limits: a chart's labels and values apart).
   - No mend. Table86 still waits for the lock.
 
