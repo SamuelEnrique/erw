@@ -18,6 +18,9 @@ build is `runs/c940/table60/` (written) (not in git; `runs/c940/table60.build.ou
 
 ## State, newest first
 
+- 12:56 UTC (session 26023): reads 17 to 19 counted by review_counts (C940-84); the method note gains the reading of
+  chain 900's 221 rows; repeats unchanged on table60 (29 and 27). Next: a cold read of the whole review page (as a
+  reader who saw none of the work), for words that no longer hold and for length.
 - 12:55 UTC (session 26023): eye read 19, the last 38 of chain 900's rows (35 right, 2 mended, 1 Known limit); mend 60
   (Exelon's phase 1 additions in study); 199 pass; table60 written under the lock at 12:54 UTC; review C940-83;
   landing row C940-43. Every row of the table has now been read by eye or against its cell once. Next: the review
