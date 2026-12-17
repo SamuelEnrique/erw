@@ -34,6 +34,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:24 UTC
+
+- **C940-181, Part F's check sheet, table84 to table113, read line by line (`runs/c940/preview113/part_f_check_sheet.csv`; nothing written).** The sheet sets one figure per utility and stage, the latest filing's largest, beside other sources. Every change follows from a mend:
+  - CMS, under agreement: 1,000 MW (28 July 2026) becomes 195 MW. The latest filing is now the deck of 27 October 2026, whose "~195 MWb signed YTD" is read since mend 109.
+  - AEP, not stated: 69 GW (30 July 2026) becomes 63 GW (5 May 2026). The 69 GW is one figure given twice, and since mend 103 (C940-155) it is a row only with its stage, under agreement.
+  - Black Hills: the 1.8 GW and the 75 MW are now named to Cheyenne Light, Fuel & Power (WY, WACM); the 600 MW reading CO is gone (mend 103).
+  - IDACORP's 2,000 MW and ConEd's 47 MW leave the sheet (not data centers, mend 112).
+  - States and grids filled where the table now gives them: AES OH and PJM; Avista WA; CenterPoint TX; KU KY; MDU ND. Evergy's grid is written SWPP, the balancing authority's code, where the old sheet had SPP.
+
 ## 16:23 UTC
 
 - **C940-180, the 26 Known limits read again on table113; 6 updated, none taken out.** Each one that names a row was checked against table113's rows (`runs/c940/table113/`).
