@@ -44,6 +44,15 @@
   "table": "eurostat_solid_fuels_monthly",
   "value": 49302.0
  },
+ "scan-record-2391e7158a34": {
+  "fact": "eia930:PNM-PSCO interchange_mwh: 998.0 MWh on 12 December 2026, the highest daily value held since 1 July 2018. The record until now was 0.0000 MWh, on 16 April 2024.",
+  "held_on": "2026-12-17",
+  "jump_pct": null,
+  "old_record": 0.0,
+  "series_key": "entity=eia930:PNM-PSCO|variable=interchange_mwh|freq=P1D",
+  "table": "interchange_pair_daily",
+  "value": 998.0
+ },
  "scan-record-2392bf9618b3": {
   "fact": "eurostat_oil:DE:O4600 flow:INTMARB: 35,732 t in August 2026, the lowest monthly value held since January 2016. The record until now was 87,904 t, in February 2024.",
   "held_on": "2026-12-10",
