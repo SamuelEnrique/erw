@@ -147,3 +147,5 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - AES's 2022 "2 GW of other innovative structures with various customers" is generation sold, taken as load.
 - A figure with no stage of its own can take one from the sentence before, and its row says so. Black Hills's "600 MW by 2030" in its plan reads as asked, from "pipeline" the sentence before.
 - Each company names its own measure; a class is a reading of words, not a common definition.
+- A slide naming several companies can give a figure the filer's own company rather than the one it names. The NextEra and Dominion merger slides give FPL's "8 GW of large load at FPL"; in Dominion's copy the reader names Dominion Energy South Carolina. The row's `x_whose` says "another body's, by the sentence". Mending it would mean reading company and state within a clause of a slide, a wider change than one fault warrants.
+- A figure beside another figure of the same document can be dropped when it has no load word of its own: FPL's "advanced discussions on 12 GW", of its 21 GW of interest, which is kept (eye8 D5).
