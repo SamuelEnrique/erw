@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:47 UTC
+
+- **C940-231, the figures left out that changed since the last write (table84, written at 14:32 UTC, to table120; `runs/c940/probe_ns/nottaken_84_120.out`): 42 new, 2 gone, each from a recorded mend; no change.**
+  - New: repeats joined by mends 103, 107 and 117 (Black Hills's 600 MW, 1.8 GW and 3 GW; DTE's 1.0 GW Google agreement; AES's sub-bullets; CenterPoint's 8, 12 and 12.2 GW; WEC's 3.2 GW; others). Every repeat on table120 has a kept row of the same value in its document (154 of 154, `runs/c940/probe_ns/repeat_kept120.out`).
+  - New: PG&E's "requesting 20 megawatts of power or more" in seven decks, a threshold (mend 118). Oncor's 17, 44 and 8 GW of the chart's earlier quarter (5 November 2026, mend 104).
+  - Gone: Oncor's 4 GW (5 November 2025) and 5 GW (26 February 2026), now rows of the "Active Requests Load" table's labels (mends 97 and 98).
+
 ## 17:46 UTC
 
 - **C940-230, eye read 68 (table120, seed 94068, `runs/c940/eye68/`) and the same figure read to two statuses in one document: no mend.**
