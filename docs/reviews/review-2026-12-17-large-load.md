@@ -1,9 +1,9 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 997 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 979 figures: asked 365, in study 45, under agreement 358, in service 24, not stated 187; and 18 "none named".
-   - Written internal under the data lock at 12:54 UTC. Validator PASS. All 758 of the generic reader's rows found again in the filing's text.
-2. **Utilities:** 52 parents on the list. 33 have rows (57 companies named); 18 name no large load with a figure; 1 not read.
+1. **Rows:** 1,001 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 983 figures: asked 365, in study 45, under agreement 362, in service 24, not stated 187; and 18 "none named".
+   - Written internal under the data lock at 13:13 UTC. Validator PASS. All 762 of the generic reader's rows found again in the filing's text.
+2. **Utilities:** 52 parents on the list. 33 have rows (58 companies named); 18 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
    - **Exelon:** asked 23,000 (30 October 2026); in study 16,000 (31 July 2025); under agreement 18,000, "committed data center pipeline" (6 May 2026); not stated 11,000, "high probability load" (30 October 2026).
@@ -32,6 +32,16 @@
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 13:13 UTC
+
+- **C940-91, mend 64: Dominion's agreements and letters of authorization** (table64 written at 13:13 UTC; 1,001 rows, 4 more; 203 tests pass, 4 of them mend 64's):
+  - Found by reading the 164 distinct figures left out as "no load word beside the figure" (`runs/c940/read_noloadword.py`, `.out`).
+  - Dominion's slide of 18 May 2026: "Dominion VA includes 10.4 GW under Electric Service Agreements, 11.1 GW under Construction Letter of Authorization and 29.5 GW under Substation Engineering Letter of Authorization". The 29.5 GW was a row (in study); 10.4 and 11.1 GW were not. Both are now under agreement.
+  - NextEra filed the same slide. Its two copies are named to Virginia Electric and Power, by the words before the figure ("Dominion VA"), with no state, not to FPL's Florida. "Dominion VA" is now a name of Virginia Electric, so Dominion's 51 GW and 29.5 GW of that day are named to it too, grid PJM.
+  - Not taken (read, and left out): TXNM's "three ESAs of 100 MW, 100 MW, and 50 MW" (energy storage agreements; a test keeps them out); ComEd's "New TSAs of 6.5+ GW" in Exelon's news lists (the word for what a TSA is was not in the slide); AES's "New Large Load Growth (ESA/CSA) MW ... 1810.0MW | 1945.0MW" (an executive-pay target and result in IPALCO's 10-K, not a filing of load).
+  - Two drafts not kept: one read "ESAs of" and "TSAs of" before a figure (it took TXNM's storage); one limited every continuation to 250 characters (it lost WEC's "Site potential up to 3.5 GW"). Instead, a figure taken by this mend carries no next figure (the slide's "60 GW 51 GW 21 GW" some 500 characters on).
+  - Rows of table60 lost: none (`runs/c940/diff_60_64.read.out`). Part F's check sheet: 248 checks (was 242).
 
 ## 13:07 UTC
 
@@ -757,7 +767,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 199 now, with mends 15 to 60; mends 47, 54 and 61 to 63 were not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 203 now, with mends 15 to 64; mends 47, 54 and 61 to 63 were not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).

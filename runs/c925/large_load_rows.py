@@ -136,7 +136,7 @@ ALIASES = {"4110": ["ComEd", "Commonwealth Edison"], "14940": ["PECO"], "1167": 
            "7140": ["Georgia Power"], "195": ["Alabama Power"], "12686": ["Mississippi Power"],
            "14006": ["AEP Ohio", "Ohio Power", "OPCo"], "733": ["Appalachian Power", "APCo"], "9324": ["Indiana Michigan Power", "I&M"],
            "15474": ["Public Service Company of Oklahoma", "PSO"], "17698": ["SWEPCO", "SWEPCo", "Southwestern Electric Power"],
-           "22053": ["Kentucky Power", "KPCo"], "19876": ["Dominion Energy Virginia", "Virginia Power", "Virginia Electric and Power"],
+           "22053": ["Kentucky Power", "KPCo"], "19876": ["Dominion Energy Virginia", "Dominion VA", "Virginia Power", "Virginia Electric and Power"],
            "17539": ["Dominion Energy South Carolina", "DESC"], "6452": ["FPL", "Florida Power & Light"],
            "5416": ["Duke Energy Carolinas"], "3046": ["Duke Energy Progress"], "6455": ["Duke Energy Florida"],
            "15470": ["Duke Energy Indiana"], "3542": ["Duke Energy Ohio"], "19446": ["Duke Energy Kentucky"],
@@ -397,6 +397,10 @@ ADD_BEFORE = re.compile(r"\b(?:to add|adding|add|adds|will add|would add)\s+(?:a
 RANGE_LOW = re.compile(r"(?<![\d.,])(\d+(?:\.\d+)?)\s*[-\u2013]\s*~?$")
 
 
+UNDER_AGREEMENT = re.compile(r"\s*under\s+(?:Electric Service Agreements?|(?:Construction|Substation Engineering) Letters? of "
+                             r"Authorization)")  # session 26023 (mend 64)
+
+
 def is_load(words, before, after, prev=False):
     """Is the figure load? Not when it is a threshold ("75 MW or greater", "demanding over 20 MW") or a change from an
     earlier figure ("an increase of 1 GW"); else by the words beside it: after it when they begin with "of", else the
@@ -534,6 +538,8 @@ def is_load(words, before, after, prev=False):
         return True, ""  # session 26023 (eye10 D41): "New & Expanding Load YTD 2022 ~200 MW" (CMS)
     if re.match(r"\s*(?:\(\s*(?:MW|GW)s?\s*\)\s*)?of (?:additional|incremental|new) peak (?:demand|load)\b", after, re.I):
         return True, ""  # session 26023 (eye10 D38): "4 GW of additional peak demand" is added load (PPL)
+    if UNDER_AGREEMENT.match(after):
+        return True, ""  # session 26023 (mend 64): Dominion's "10.4 GW under Electric Service Agreements"
     mw, where = words
     if where == "after":
         nl, ld = NOT_LOAD.search(mw), LOAD.search(mw)
@@ -695,7 +701,7 @@ def rows_of(rec, ops, ul, par):
         if not ok and why == "no load word beside the figure" and \
                 re.search(r"\blarge load studies\b[^.;\u2022]{0,40}\bestimated at\s*\+?$", s[max(0, m.start() - 80):m.start()], re.I):
             ok, why, words = True, "", ("large load studies estimated at", "before")  # 26023 (S62; mend 18's FirstEnergy 2,700 MW)
-        prev_taken = ok
+        prev_taken = ok and not UNDER_AGREEMENT.match(after)  # mend 64: an agreement figure carries no next figure
         judged.append((ok, why, words))
     for _ in range(2):  # session 26007: a figure beside a peak in the same slide row is a peak too, both ways
         for i in range(len(figs)):
@@ -834,6 +840,18 @@ def rows_of(rec, ops, ul, par):
                 ost, oba = other[0][2], other[0][3]
                 state, sb = (ost[0], "the company the figure is at, its one state in EIA-861") if len(ost) == 1 else ("", "not stated")
                 grid, gb = (oba[0], "the company the figure is at, its balancing authority in EIA-861") if len(oba) == 1 else ("", "not stated")
+        if not at_other:  # session 26023 (mend 64): "Dominion VA includes 10.4 GW" in NextEra's copy of the slide
+            own = [w for name, al, *_ in ops.get(slug, []) for w in [name] + al if len(w) >= 3]
+            near = s[max(0, a - 100):a]
+            hits = [(mm.start(), name, st, ba) for sl, lst in ops.items() if sl != slug for name, al, st, ba, *_ in lst
+                    for w in [name] + al if len(w) >= 3 for mm in re.finditer(r"(?<![\w&])" + re.escape(w) + r"(?![\w&])", near)]
+            if hits:
+                p0, oname, ost, oba = max(hits)
+                if not any(re.search(r"(?<![\w&])" + re.escape(w) + r"(?![\w&])", near[p0:]) for w in own):
+                    at_other = "another company's, by the words before it: " + oname
+                    utility, ub = ul.get(slug, {}).get("parent", slug), "the parent (the figure is at another parent's company)"
+                    state, sb = (ost[0], "the company the figure is at, its one state in EIA-861") if len(ost) == 1 else ("", "not stated")
+                    grid, gb = (oba[0], "the company the figure is at, its balancing authority in EIA-861") if len(oba) == 1 else ("", "not stated")
         fm = re.search(r"/edgar/data/(\d+)/", rec["doc_url"])
         if ub == "the parent" and fm and fm.group(1) in filers():
             # session 24117: a company that files apart from its parent ("Those requests included ..." in Oncor's own release)

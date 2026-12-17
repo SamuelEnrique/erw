@@ -617,5 +617,27 @@ class TestMendSixty(unittest.TestCase):  # session 26023, eye read 19: chain 900
         self.assertEqual(got[("2026-07-30", "11000")], "not stated")  # high probability load stays not stated (the default)
 
 
+class TestMendSixtyFour(unittest.TestCase):  # session 26023, the read of figures not taken for want of a load word
+    def test_agreements_and_letters_of_authorization_are_load(self):  # Dominion's slides of 18 May 2026
+        r, skipped = read(find("dominion", "Dominion VA includes 10.4 GW under Electric Service Agreements", filed="2026-05-18"))
+        self.assertEqual(r["10.4"]["status"], "under agreement")
+        self.assertEqual(r["11.1"]["status"], "under agreement")
+        self.assertEqual(r["10.4"]["parties"], "Virginia Electric & Power Co")
+
+    def test_another_parents_company_named_before_the_figure(self):  # NextEra's copy of the same slide
+        r, skipped = read(find("nextera", "Dominion VA includes 10.4 GW under Electric Service Agreements", filed="2026-05-18"))
+        self.assertEqual(r["10.4"]["x_state"], "")  # not FPL's Florida
+        self.assertTrue(r["10.4"]["x_whose"].startswith("another company's, by the words before it"))
+
+    def test_an_agreement_figure_carries_no_figure_500_characters_on(self):  # "60 GW 51 GW 21 GW" on the same slide
+        r, skipped = read(find("nextera", "Dominion VA includes 10.4 GW under Electric Service Agreements", filed="2026-05-18"))
+        self.assertNotIn("60", r)
+        self.assertNotIn("21", r)
+
+    def test_storage_agreements_stay_out(self):  # TXNM's 10-K of 28 February 2025: "three ESAs of 100 MW, 100 MW, and 50 MW"
+        r, skipped = read(find("txnm", "three ESAs of 100 MW", filed="2025-02-28"))
+        self.assertNotIn("50", r)
+
+
 if __name__ == "__main__":
     unittest.main()

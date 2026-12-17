@@ -198,7 +198,11 @@ into the next cell's label remain the main source of a wrong kind. Whose figure 
 body's, such as a grid operator's forecast) and a grid operator named in the text are read from the figure's own
 clause, not the whole sentence; a sub-item that begins "Includes" is read with the clause above it. A figure the text
 places "at" another parent's operating company (a merger slide's "8 GW of large load at FPL" in Dominion's copy) is
-marked as that company's, with its state and grid, and is left out of every count of the filer's own figures. A new
+marked as that company's, with its state and grid, and is left out of every count of the filer's own figures; so is a
+figure whose nearest company name before it is another parent's ("Dominion VA includes 10.4 GW" in NextEra's copy). A
+figure followed by "under Electric Service Agreements" or "under" a construction or engineering letter of authorization
+is load though no load word is beside it (Dominion's slide of 18 May 2026); an "ESA" alone is not read so, because
+TXNM's ESAs are energy storage agreements. A new
 load the regulator approved for a named customer is under agreement. Forecast data a utility submits to a grid
 planner (Oncor's 122 GW for ERCOT's 2026 Regional Transmission Plan) is a forecast, not a request: not stated.
 An expected figure does not take the stage of the figure before it, and a figure right after a chart legend of two
