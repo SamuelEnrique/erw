@@ -328,6 +328,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 18:15 No row to land; GitHub's daily at its commit step (from 17:40); the data machine's run waits for the lock.
 - 18:16 **The data machine's run of 17 December did not run.** Its task (`lock.py run --task 'data machine daily' --wait 60`) started at 17:00 UTC and waited the 60 minutes for the data lock, which GitHub's daily of 14:00 (run 50070090725) held from 14:34: that run's step 9 (pull, validate, rebuild coverage) took from 14:34 to 17:40, and its commit step began at 17:40. At 18:00 the task wrote "not taken" and ended (Task Scheduler result 1). `docs/machines.md` says a missed run is not started late, so it is not started by hand. Consequences: the mends of landing AJ (weekly files, the three tests and the SPP test) first run in the data machine's run of 18 December at 17:00 UTC; the IEA prune and the live-set load wait for that run's page files to reach main. The run on 18 December rebuilds the weekly files (built 30 November, more than 7 days). For Samuel: GitHub's daily step 9 took 3 h 6 min today; if that recurs, the data machine's 60-minute wait misses again (a longer `--wait` would need the six-hour stop moved too).
 - 18:45 GitHub's daily of 14:00 (run 50070090725) ended success at 18:45 (its commit 0ea22b88e on main at 17:40). The data lock is free. No row to land; next: the data machine's run of 18 December at 17:00 UTC.
+- 19:15 No row to land; waiting.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
