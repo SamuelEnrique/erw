@@ -34,6 +34,16 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:49 UTC
+
+- **C940-161, eye read 53 (table105, seed 94053); mend 106; two corrections** (`runs/c940/eye53/`):
+  - Kept rows: 56 of 60 right; 1 not right, mended; 3 Known limits (CMS's new-load chart, twice; Oncor's April 2024 regional slide with the Permian's 26 GW forecast for 2040).
+  - Not right (K55): CenterPoint's slides of 23 April 2026, "Firmly Committed Large Industrial Load ~12.2GWs ~7.5GWs 8GWs of data center load expected to be energized by 2029". Mend 52 stopped the release's "expecting 8 gigawatts" from taking "committed" from the figure before it; on the slide the expectation is written after the figure, and the 8 GW was still under agreement.
+  - **Mend 106:** a figure followed, within its own words, by "expected to be energized" takes no stage from the figure before it. 1 row now not stated; the 12.2 GW keeps "under agreement". Tests: two in `TestMendHundredSix`; 286 pass. Table106: 975 rows, 735 found again, 0 failed. Waits for the lock.
+  - Dropped sentences: 60 of 60 right (repeats whose rows stand: Black Hills's 1.8 GW in Cheyenne, Ameren Missouri's 2.2 GW, Southern's 16 GWs; Oncor's transmission projects "expected to support approximately 14 gigawatts", what transmission can carry; NiSource's 4,920MW of capacity; Fortis's TEP).
+  - Correction to C940-159: the trial not kept there is mend 54's rule tried again (C940-75, which read every state named only inside a company's name), with the same result; Known limits had recorded it. Not reading that limit first cost one build.
+  - Correction to C940-153: the Known limit it added (a state from a company's name) was already in the list, in the limit on a slide's state named anywhere on the slide. The two are now one; that limit also says that FirstEnergy's "11+ GWs beyond 2029" is mended (mend 105, inside FirstEnergy's ■ and ➢ decks only).
+
 ## 15:46 UTC
 
 - **C940-160, states named in another bullet than the figure's: no change** (table105; `runs/c940/state_other_bullet.py`, `runs/c940/state_other_bullet105.out`):
@@ -1591,7 +1601,6 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## Known limits
 
-- A state taken from a company's name: in the NextEra and Dominion merger deck of 18 May 2026, Dominion's 130+ GW reads VA from "Dominion Energy Virginia" in the slide's template text, though the pipeline is the combined company's in several states (C940-153); FPL's 8 GW has no state, because the Dominion companies' names read as three states named (C940-159).
 
 - Two items of one chart or slide with the same value can be one row: the repeat rule joins a figure a document gives twice, and a chart that sets its labels apart from its values cannot say the two are different (Oncor's crypto and utility 3 GW of 3 March 2025; CMS's two "100 MW signed YTD"; C940-151). Oncor's "Active Requests Load" table, whose rows carry their labels, is read row by row.
 
@@ -1612,7 +1621,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - Each company names its own measure; a class is a reading of words, not a common definition.
 - ERCOT's Batch Zero classes are read by the words nearest each figure, so like figures can land in different stages: Oncor's "17 GW of studied load" (6 August 2026, text) reads in study, CenterPoint's "Eligible as Studied Load ~4 GWs" (28 July 2026, slide) reads asked, and Oncor's "base load" figures read asked. The same 17 GW and 21 GW of studied load on Oncor's slide of 5 November 2026 read asked, from the slide's "opportunities".
 - A figure whose company comes from the sentences before can take one of two companies named there together: PPL's "2.3 GW of this load" under signed reimbursement agreements (6 November 2026), LG&E's and KU's, is named to KU.
-- A slide's state named anywhere on the slide can be a figure's state: Black Hills's "600 MW of data center demand" (Wyoming's) reads Colorado, from a storage bullet; FirstEnergy's "11+ GWs beyond 2029" and NextEra's "15 GW of large load hubs" take a state from elsewhere on their slides. Counting a state only inside the figure's own bullet changed 101 rows and took Montana from NorthWestern's own customers, so it was not kept. A state inside a company's name counts too (the merger slides' VA, from "Dominion Energy Virginia"); leaving such names out (mend 54) moved the 8 GW to North Carolina alone and the 15 GW to the parent's Florida, so it was not kept either.
+- A slide's state named anywhere on the slide can be a figure's state: Black Hills's "600 MW of data center demand" (Wyoming's) reads Colorado, from a storage bullet; NextEra's "15 GW of large load hubs" takes a state from elsewhere on its slide (FirstEnergy's "11+ GWs beyond 2029" did too, until mend 105 bounded a state to the figure's own ■ section and ➢ sub-bullet in FirstEnergy's decks, C940-159). Counting a state only inside the figure's own bullet changed 101 rows and took Montana from NorthWestern's own customers, so it was not kept. A state inside a company's name counts too (the merger slides' VA, from "Dominion Energy Virginia"); leaving such names out (mend 54) moved the 8 GW to North Carolina alone and the 15 GW to the parent's Florida, so it was not kept either; tried again in C940-159 with the same result. FPL's 8 GW of the merger deck has no state for this reason (C940-159), and Dominion's 130+ GW reads VA (C940-153).
 - An option to expand takes the stage of the agreement that holds it: Black Hills's 2022 option to expand to 75 MW reads as under agreement.
 - AES Indiana's "generation resources ... sufficient to provide 390 MW of new load" is kept as load not stated (three filings): what the generation would serve.
 - NextEra's "signed definitive agreements for three federal hub projects ... totaling approximately 16.5 GW" (21 October 2026) is kept under agreement; the sentence does not say whether the 16.5 GW is load or generation.

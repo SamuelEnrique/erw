@@ -929,6 +929,8 @@ def rows_of(rec, ops, ul, par):
             cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (T19, T20): a forecast (CenterPoint)
         if stage_basis == "the figure before it" and re.search(r"(?:\bload forecast\b[^.;]{0,40}|\bexpecting\s+(?:approximately\s+|about\s+|~\s*)?)$", before, re.I):  # mend 52: "expecting 8 gigawatts"
             cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (eye10 K7): "load forecast, now expecting to energize 8 gigawatts"
+        if stage_basis == "the figure before it" and re.match(r"\s*(?:of\s+)?(?:[\w-]+\s+){0,3}?(?:expected|anticipated|forecast(?:ed)?)\s+to\s+be\s+energized\b", after, re.I):
+            cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (mend 106): "8GWs of data center load expected to be energized"
         if re.search(r"\b(?:Pipeline|Contracted|Committed|Under [Cc]onstruction|Energized|Signed)\s+(?:Pipeline|Contracted|Committed|Under [Cc]onstruction|Energized|Signed)\s+(?:[\d,.]+\s+)*$", before):
             cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (mend 52): a chart legend of two stage labels, then bare figures
         if re.search(r"\bCurrent plan includes:?\s+Data center load of\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):

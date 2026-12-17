@@ -1128,5 +1128,17 @@ class TestMendHundredFive(unittest.TestCase):  # session 26023, eye read 52 K32
         self.assertEqual({x["x_state"] for x in out if x["x_value_as_written"] == "5.6"}, {"OH"})
 
 
+class TestMendHundredSix(unittest.TestCase):  # session 26023, eye read 53 K55: CenterPoint's slides of 23 April 2026
+    NEEDLE = "8GWs of data center load expected to be energized by 2029"
+
+    def test_an_expected_figure_takes_no_stage_from_the_one_before(self):
+        r, _ = read(find("centerpoint", self.NEEDLE, filed="2026-04-23"))
+        self.assertEqual(r["8"]["status"], "not stated")
+
+    def test_the_committed_figure_before_it_keeps_its_stage(self):  # guard: "~12.2GWs" of firmly committed load
+        r, _ = read(find("centerpoint", self.NEEDLE, filed="2026-04-23"))
+        self.assertEqual(r["12.2"]["status"], "under agreement")
+
+
 if __name__ == "__main__":
     unittest.main()
