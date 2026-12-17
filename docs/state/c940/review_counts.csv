@@ -49,6 +49,7 @@ eye5: dropped sentences right,59 of 60,"runs/c940/eye5/dropped_60.csv, verdict =
 eye6: kept rows right,50 of 60,"runs/c940/eye6/kept_60.csv, verdict == right, of those judged"
 eye6: dropped sentences right,56 of 59,"runs/c940/eye6/dropped_60.csv, verdict == right, of those judged"
 Part B: filings from 2024 not in chain 925's work list,563,rows of runs/c940/partb/missed_filings.csv
+"Part B: second work list, filings",589,rows of runs/c940/partb/worklist_b.csv
 "Part B: second work list, the parents, kind event",555,rows of runs/c940/partb/worklist_b.csv
 "Part B: second work list, the parents, kind periodic",8,rows of runs/c940/partb/worklist_b.csv
 "Part B: second work list, Fortis for Central Hudson, kind event",3,rows of runs/c940/partb/worklist_b.csv
@@ -57,7 +58,7 @@ Part B: filings from 2024 not in chain 925's work list,563,rows of runs/c940/par
 Part B: requests to the SEC,1335,runs/c940/partb/fetch_b.out's last line
 Part D: filings of 2022 and 2023 listed,1066,rows of runs/c940/partd/worklist_d.csv
 Part D: parents with filings listed,51,distinct slug
-Part D: requests to the SEC,1877,runs/c940/partd/fetch_d.out's last line
+Part D: requests to the SEC,1877 in 869 s,runs/c940/partd/fetch_d.out's last line
 Part D: parents whose first filing naming data centers or large load is of 2022,44,docs/state/c940/part_d_first.csv
 Part D: parents whose first filing naming data centers or large load is of 2023,1,docs/state/c940/part_d_first.csv
 Part D: parents whose first filing naming data centers or large load is of 2024,5,docs/state/c940/part_d_first.csv
@@ -87,4 +88,28 @@ Part F: checks,262,rows of docs/state/c940/part_f_check_sheet.csv
 "Part F: datacenter tracker, agrees",78,by check and result
 "Part F: datacenter tracker, not set beside",42,by check and result
 "Part F: datacenter tracker, the tracker holds none in the state",6,by check and result
+"rows of Exelon's 'high probability load', status not stated",6,"the table, those words in measure, stage or text"
+AEP's Piketon campus figure 10400 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
+AEP's Piketon campus figure 800 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
+rounds of mends to the reader (mend_reader.py is round 1),14,"runs/c940/mend_reader*.py, a letter suffix the same round"
+rounds of mends before table11,12,rounds 1 to 12
+Part D: Southern's under agreement by quarter filed,2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000,docs/state/c940/part_d_by_quarter.csv
+Part D: Pinnacle West Capital Corp's first figure,"640 MW, not stated, filed 2022-01-12",https://www.sec.gov/Archives/edgar/data/764622/000076462222000003/a2022januaryinvestordeck.htm
+Part D: AES Corp's first figure,"2000 MW, not stated, filed 2022-02-28",https://www.sec.gov/Archives/edgar/data/874761/000087476122000022/aes-20211231.htm
+Part D: IDACORP Inc's first figure,"2000 MW, asked, filed 2022-02-17",https://www.sec.gov/Archives/edgar/data/1057877/000105787722000014/ida-20211231.htm
+Part D: ALLETE Inc's first figure,"10 MW, under agreement, filed 2022-02-16",https://www.sec.gov/Archives/edgar/data/66756/000006675622000014/ale-20211231.htm
+Part D: Bright Horizon Energy Corp (Black Hills Corp's CIK)'s first figure,"75 MW, not stated, filed 2022-08-03",https://www.sec.gov/Archives/edgar/data/1130464/000113046422000019/ex-99q22022earningsrelease.htm
+Part D: Otter Tail Corp's first figure,"100 MW, not stated, filed 2022-02-15",https://www.sec.gov/Archives/edgar/data/1466593/000146659322000006/q42021earningsreleaseex991.htm
+Part F: Oncor Electric Delivery asked 293000 MW (2026-11-05) beside oncor_lci_queue (internal),293 GW as of 2026-09-30: agrees,https://www.sec.gov/Archives/edgar/data/1193311/000119312526448721/d159004dex991.htm
+Part F: Oncor Electric Delivery in service 10000 MW (2026-11-05) beside ercot_large_load_status,9456 MW as of 2026-10-16: disagrees,https://www.ercot.com/files/docs/2026/10/16/ERCOT-Monthly-Operational-Overview-September.pdf
+mend 14: rows of table12 not in table13,48,"runs/c940/table12 and table13 (not in git), rows by parent, date, MW, status and measure words"
+rows of chain 900's readers whose first id repeats (the validator's block),8,"the id rule before session 26019, recomputed"
+coverage state of Central Hudson Gas & Electric Corp,none named,coverage.csv
+coverage state of El Paso Electric Co,not read,coverage.csv
+coverage state of TXNM Energy Inc,none named,coverage.csv
+coverage state of Entergy Corp,none named,coverage.csv
+coverage state of Xcel Energy Inc,none named,coverage.csv
+eye6: kept rows that are load,56,"runs/c940/eye6/kept_60.csv, notes without 'not load'"
+tests of mend 13,8,"tests/test_session26020_c940_mend13.py, class TestMendThirteen"
+tests of mend 14,3,"tests/test_session26020_c940_mend13.py, class TestMendFourteen"
 tests passed (chain 925's and 940's),105,runs/c940/tests_final.out

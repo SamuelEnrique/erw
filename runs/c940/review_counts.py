@@ -77,6 +77,7 @@ def main():
     mf = rows(os.path.join(HERE, "partb", "missed_filings.csv"))
     add("Part B: filings from 2024 not in chain 925's work list", len(mf), "rows of runs/c940/partb/missed_filings.csv")
     wb = rows(os.path.join(HERE, "partb", "worklist_b.csv"))
+    add("Part B: second work list, filings", len(wb), "rows of runs/c940/partb/worklist_b.csv")
     for k, v in sorted(collections.Counter((w["slug"] == "cenhud", w["kind"]) for w in wb).items()):
         add(f"Part B: second work list, {'Fortis for Central Hudson' if k[0] else 'the parents'}, kind {k[1]}", v, "rows of runs/c940/partb/worklist_b.csv")
     fo = open(os.path.join(HERE, "partb", "fetch_b.out"), encoding="utf-8").read()
@@ -89,7 +90,7 @@ def main():
     fd = os.path.join(HERE, "partd", "fetch_d.out")
     if os.path.exists(fd):
         m = re.search(r"requests this run: (\d+); (\d+) s", open(fd, encoding="utf-8").read())
-        add("Part D: requests to the SEC", m.group(1) if m else "", "runs/c940/partd/fetch_d.out's last line")
+        add("Part D: requests to the SEC", f"{m.group(1)} in {m.group(2)} s" if m else "", "runs/c940/partd/fetch_d.out's last line")
     first = rows(os.path.join(STATE, "part_d_first.csv"))
     for k, v in sorted(collections.Counter(f["first_named_filed"][:4] for f in first if f["first_named_filed"]).items()):
         add(f"Part D: parents whose first filing naming data centers or large load is of {k}", v, "docs/state/c940/part_d_first.csv")
@@ -110,6 +111,47 @@ def main():
     add("Part F: checks", len(cs), "rows of docs/state/c940/part_f_check_sheet.csv")
     for k, v in sorted(collections.Counter((c["check"].split(",")[0].split(":")[0], c["result"]) for c in cs).items()):
         add(f"Part F: {k[0]}, {k[1]}", v, "by check and result")
+    # session 26022: the review page's other figures
+    add("rows of Exelon's 'high probability load', status not stated", sum(1 for r in t if "high probability" in (r["x_measure_words"] + r["x_stage_words"] + r["x_text"]).lower() and r["status"] == "not stated"),
+        "the table, those words in measure, stage or text")
+    for r in t:
+        if r["x_slug"] == "aep" and r["mw"] in ("10400", "800") and r["event_date"].startswith("2026-10-28"):
+            add(f"AEP's Piketon campus figure {r['mw']} MW", r["status"], r["source_url"])
+    rnd = sorted({int(re.search(r"mend_reader(\d+)", f).group(1)) for f in os.listdir(HERE) if re.fullmatch(r"mend_reader\d+[a-z]?\.py", f)} | {1})
+    add("rounds of mends to the reader (mend_reader.py is round 1)", len(rnd), "runs/c940/mend_reader*.py, a letter suffix the same round")
+    add("rounds of mends before table11", sum(1 for n in rnd if n <= 12), "rounds 1 to 12")
+    pq = rows(os.path.join(STATE, "part_d_by_quarter.csv"))
+    add("Part D: Southern's under agreement by quarter filed", " ".join(f"{q['quarter']}:{float(q['largest_single_mw']):g}" for q in pq if q["slug"] == "southern" and q["stage"] == "under agreement"),
+        "docs/state/c940/part_d_by_quarter.csv")
+    for f in first:
+        if f["first_figure_filed"][:4] == "2022":
+            add(f"Part D: {f['parent']}'s first figure", f"{f['first_figure_mw']} MW, {f['first_figure_stage']}, filed {f['first_figure_filed']}", f["first_figure_link"])
+    for c in cs:
+        if c["result"] in ("agrees", "disagrees") and not c["check"].startswith("datacenter"):
+            add(f"Part F: {c['utility']} {c['stage']} {c['filed_mw']} MW ({c['filed']}) beside {c['erw_table']}", f"{c['erw_figure']} as of {c['erw_as_of']}: {c['result']}", c["erw_link"])
+
+    def keyset(p):
+        return {(r["x_slug"], r["event_date"], r["mw"], r["status"], r["x_measure_words"]) for r in rows(p)}
+    for a_, b_, what in (("table12", "table13", "mend 14: rows of table12 not in table13"),):
+        pa, pb = (os.path.join(HERE, x, "large_load_utility_filings.csv") for x in (a_, b_))
+        if os.path.exists(pa) and os.path.exists(pb):
+            ka, kb = keyset(pa), keyset(pb)
+            add(what, len(kb - ka) if what.startswith("Part B") else len(ka - kb), f"runs/c940/{a_} and {b_} (not in git), rows by parent, date, MW, status and measure words")
+    import hashlib
+    ids = collections.Counter("c925:" + hashlib.sha1("|".join([r["source_url"], r["x_measure_words"], r["x_value_as_written"], r["x_state"], r["x_service_date_words"]]).encode()).hexdigest()[:16]
+                              for r in t if not r["x_reader"].startswith("runs/c925/large_load_rows.py"))
+    add("rows of chain 900's readers whose first id repeats (the validator's block)", sum(v for v in ids.values() if v > 1), "the id rule before session 26019, recomputed")
+    for slug in ("cenhud", "epe", "txnm", "entergy", "xcel"):
+        for c in cov:
+            if c["slug"] == slug:
+                add(f"coverage state of {c['parent']}", c["state"], "coverage.csv")
+    k6 = rows(os.path.join(HERE, "eye6", "kept_60.csv"))
+    add("eye6: kept rows that are load", sum(1 for r in k6 if "not load" not in r["note"]), "runs/c940/eye6/kept_60.csv, notes without 'not load'")
+    for tf in ("test_session26020_c940_mend13.py",):
+        src = open(os.path.join(ROOT, "tests", tf), encoding="utf-8").read()
+        a13 = src.split("class TestMendFourteen")[0].count("def test_")
+        add("tests of mend 13", a13, f"tests/{tf}, class TestMendThirteen")
+        add("tests of mend 14", src.count("def test_") - a13, f"tests/{tf}, class TestMendFourteen")
     # tests
     tt = open(os.path.join(HERE, "tests_final.out"), encoding="utf-8").read() if os.path.exists(os.path.join(HERE, "tests_final.out")) else ""
     m = re.search(r"(\d+) passed", tt)

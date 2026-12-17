@@ -57,7 +57,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - **C940-2, Part B, the holes:**
   - The SEC's bulk file lists 563 filings from 2024 that chain 925's list did not hold: 555 Item 8.01 8-Ks and 8 amendments, mostly debt.
   - Central Hudson files nothing from 2024, so Fortis's 40-Fs and 6-Ks were read for it; a figure counts only where Central Hudson is named, and none is. Central Hudson is "none named".
-  - 589 filings fetched (1,335 requests, none refused); they gave 8 rows.
+  - 589 filings fetched (1,335 requests, none refused); they gave few rows.
   - No quarter listed for a parent is left unread.
   - Each parent with no rows has a note on the coverage sheet (`docs/state/c940/coverage_large_load_utility_filings.csv`).
 
