@@ -279,6 +279,9 @@ def main():
         set_("q1087", f, f"top{i + 1}", nm[e]); set_("q1087", f, f"top{i + 1}_added_mw", float(add[e]))
         set_("q1087", f, f"top{i + 1}_mw_2026_08", float(a8[e])); set_("q1087", f, f"top{i + 1}_mw_2026_10", float(a10[e]))
         rows.append(row(T, e, "us_operating_mw, October less August", "2026-10-01T00:00:00Z", add[e], "MW added", nm[e]))
+        ge = d[(d.entity == e) & d.variable.str.endswith("_operating_mw") & ~d.variable.str.startswith("us_") & d.m.isin(["2026-08", "2026-10"])]
+        for (v_, mo), z in sorted(ge.groupby(["variable", "m"])):
+            set_("q1087", f, f"top{i + 1}_{v_[:-len('_operating_mw')]}_mw_{mo}", float(z.value.iloc[-1]))
     lf = [e for e in w.index if a8[e] > 0 and a10[e] == 0]
     set_("q1087", f, "left_owners", "; ".join(sorted(nm[e] for e in lf))); set_("q1087", f, "left_mw", float(a8[lf].sum()))
     gm = d[d.variable.isin(["caiso_operating_mw", "ercot_operating_mw"]) & d.m.isin(["2026-08", "2026-10"])]
@@ -294,7 +297,8 @@ def main():
     set_("q1087", f, "owners", int(len(w))); set_("q1087", f, "owners_added", int((add > 0).sum())); set_("q1087", f, "added_total_mw", float(add.sum()))
     set_("q1087", f, "total_mw_2026_10", float(a10.sum())); set_("q1087", f, "total_mw_2026_08", float(a8.sum()))
     assert f["top1"] == "IPX Power USA, LLC" and f["top2"] == "Lydian Energy"
-    A["q1087"]["sentence"] = (f"Of the companies that report batteries to EIA, Lydian Energy added the most from August to October 2026, {f['top2_added_mw']:,.0f} MW in Texas; "
+    A["q1087"]["sentence"] = (f"Of the companies that report batteries to EIA, Lydian Energy added the most from August to October 2026, {f['top2_added_mw']:,.0f} MW, "
+                              f"{f['top2_ercot_mw_2026-10'] - f['top2_ercot_mw_2026-08']:,.0f} of it on Texas's grid; "
                               f"IPX Power USA's {f['top1_added_mw']:,.0f} MW, new to the list, is {f['ipx_carried_mw']:,.0f} MW carried from Intersect USA and IP Easley and "
                               f"{f['ipx_new_mw']:,.0f} MW new. America's batteries rose by {f['added_total_mw']:,.0f} MW to {f['total_mw_2026_10'] / 1e3:.1f} GW.")
 
@@ -614,6 +618,9 @@ def main():
         set_("q1100", f, f"us_jobs_{y}", float(us[y]))
         rows.append(row(T, "useer2026:US", "jobs, six national sectors", f"{y}-01-01T00:00:00Z", us[y], f"{y} (jobs)", y))
     set_("q1100", f, "us_change_pct", pc(us["2025"], us["2024"])); set_("q1100", f, "us_added", float(us["2025"] - us["2024"]))
+    sc = d[d.geo == "US"].groupby(["sec", "y"]).value.sum()
+    for s_ in ("fuels", "epg", "td", "storage", "ee", "mvcp"):
+        set_("q1100", f, f"us_{s_}_2024", float(sc[(s_, "2024")])); set_("q1100", f, f"us_{s_}_2025", float(sc[(s_, "2025")])); set_("q1100", f, f"us_{s_}_change", float(sc[(s_, "2025")] - sc[(s_, "2024")]))
     set_("q1100", f, "top1_share_pct", 100 * f["top1_jobs_2025"] / f["states_sum_2025"])
     A["q1100"]["sentence"] = (f"Answered in part (states are held for 2025 only): America's energy jobs fell {-f['us_change_pct']:.1f}% to {f['us_jobs_2025'] / 1e6:.2f} million from 2024 to 2025, "
                               f"{-f['us_added']:,.0f} fewer; Texas held the most in 2025, {f['top1_jobs_2025']:,.0f}, then California.")

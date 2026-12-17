@@ -355,14 +355,20 @@ q1087 owners: route 2 672  route 1 672  equal
 q1087 owners_added: route 2 25  route 1 25  equal
 q1087 top1: route 2 'IPX Power USA, LLC'  route 1 'IPX Power USA, LLC'  equal
 q1087 top1_added_mw: route 2 1292.0  route 1 1292.0  equal
+q1087 top1_caiso_mw_2026-10: route 2 812.0  route 1 812.0  equal
+q1087 top1_ercot_mw_2026-10: route 2 480.0  route 1 480.0  equal
 q1087 top1_mw_2026_08: route 2 0.0  route 1 0.0  equal
 q1087 top1_mw_2026_10: route 2 1292.0  route 1 1292.0  equal
 q1087 top2: route 2 'Lydian Energy'  route 1 'Lydian Energy'  equal
 q1087 top2_added_mw: route 2 550.0  route 1 550.0  equal
+q1087 top2_ercot_mw_2026-08: route 2 150.0  route 1 150.0  equal
+q1087 top2_ercot_mw_2026-10: route 2 550.0  route 1 550.0  equal
 q1087 top2_mw_2026_08: route 2 150.0  route 1 150.0  equal
 q1087 top2_mw_2026_10: route 2 700.0  route 1 700.0  equal
+q1087 top2_outside_isos_mw_2026-10: route 2 150.0  route 1 150.0  equal
 q1087 top3: route 2 'Padua 3'  route 1 'Padua 3'  equal
 q1087 top3_added_mw: route 2 200.0  route 1 200.0  equal
+q1087 top3_ercot_mw_2026-10: route 2 200.0  route 1 200.0  equal
 q1087 top3_mw_2026_08: route 2 0.0  route 1 0.0  equal
 q1087 top3_mw_2026_10: route 2 200.0  route 1 200.0  equal
 q1087 total_mw_2026_08: route 2 54488.9  route 1 54488.899999999994  equal
@@ -683,6 +689,24 @@ q1100 top3: route 2 'MI'  route 1 'MI'  equal
 q1100 top3_jobs_2025: route 2 387879.2199536682  route 1 387879.2199536682  equal
 q1100 us_added: route 2 -86276.91701588314  route 1 -86276.91701588221  equal
 q1100 us_change_pct: route 2 -1.01901478153128  route 1 -1.019014781531269  equal
+q1100 us_ee_2024: route 2 2381744.1999036297  route 1 2381744.1999036297  equal
+q1100 us_ee_2025: route 2 2360303.200493801  route 1 2360303.200493801  equal
+q1100 us_ee_change: route 2 -21440.9994098288  route 1 -21440.9994098288  equal
+q1100 us_epg_2024: route 2 933799.3825271697  route 1 933799.3825271697  equal
+q1100 us_epg_2025: route 2 919030.6007254517  route 1 919030.6007254516  equal
+q1100 us_epg_change: route 2 -14768.781801717938  route 1 -14768.781801718054  equal
+q1100 us_fuels_2024: route 2 1054368.5744282517  route 1 1054368.5744282517  equal
+q1100 us_fuels_2025: route 2 1025930.4784385181  route 1 1025930.478438518  equal
+q1100 us_fuels_change: route 2 -28438.095989733585  route 1 -28438.0959897337  equal
 q1100 us_jobs_2024: route 2 8466699.264777534  route 1 8466699.264777534  equal
 q1100 us_jobs_2025: route 2 8380422.347761651  route 1 8380422.3477616515  equal
-687 figures recounted, 0 differ
+q1100 us_mvcp_2024: route 2 2633128.0600793697  route 1 2633128.0600793697  equal
+q1100 us_mvcp_2025: route 2 2582819.9815098876  route 1 2582819.981509888  equal
+q1100 us_mvcp_change: route 2 -50308.07856948208  route 1 -50308.078569481615  equal
+q1100 us_storage_2024: route 2 98433.71703584229  route 1 98433.71703584227  equal
+q1100 us_storage_2025: route 2 101141.68270799746  route 1 101141.68270799746  equal
+q1100 us_storage_change: route 2 2707.965672155173  route 1 2707.9656721551873  equal
+q1100 us_td_2024: route 2 1365225.3308032705  route 1 1365225.3308032705  equal
+q1100 us_td_2025: route 2 1391196.403885995  route 1 1391196.403885995  equal
+q1100 us_td_change: route 2 25971.073082724586  route 1 25971.073082724586  equal
+711 figures recounted, 0 differ

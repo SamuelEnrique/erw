@@ -1,5 +1,5 @@
 # Chain 920, q1084: How much gasoline did America buy from January to May 2026, against the same months of each year held?
-# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:11:54Z
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
 # Careful: FHWA's monthly motor fuel gasoline volumes (gallons taxed), January to May of 2020 to 2026, summed over the places that report every one of those months. Georgia is left out by name: its fuel tax holidays of 2022 and 2026 left its gallons taxed near nil (3,968,272 in April 2026, against 443,375,797 in April 2025). North Carolina has not reported every month. Minnesota's May 2026 is FHWA's estimate.
 # fhwa_motor_fuel_monthly: Retrieved: 20261023T194440Z (UTC) by warehouse/connectors/fhwa_motor_fuel.py
 # fhwa_motor_fuel_monthly: Source: fhwa:monthly_motor_fuel FHWA, Monthly Motor Fuel Report source data, DOT DataHub, https://data.transportation.gov/stories/s/nrec-wf7k

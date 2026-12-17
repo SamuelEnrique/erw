@@ -1,5 +1,5 @@
 # Chain 920, q1097: How much gas did Britain produce from its own fields in April to June 2026, against the same quarter of each year since 1998?
-# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:11:54Z
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
 # Careful: DESNZ Energy Trends 4.1: UK indigenous natural gas production (MWh) in the second quarter of each year from 1998; against total demand the same quarter.
 # desnz_uk_gas_quarterly: Retrieved: 20261024T022020Z (UTC) by warehouse/connectors/desnz_gas.py; the workbook retrieved 2026-10-24T02:17:00Z
 # desnz_uk_gas_quarterly: Source: desnz:energy_trends_4_1 DESNZ, Energy Trends section 4 (gas), https://www.gov.uk/government/statistics/gas-section-4-energy-trends

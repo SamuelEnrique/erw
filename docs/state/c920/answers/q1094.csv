@@ -1,5 +1,5 @@
 # Chain 920, q1094: How much of the electricity Luxembourg used from January to June 2026 came from abroad, against the same months of each year held?
-# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:11:54Z
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
 # Careful: Answered in part: ILR's imports are held by year only, to 2025; the months hold the electricity drawn from the grid by residential, professional and industrial customers (kWh as MWh). Imports as a share of a year's withdrawals are given by year; January to June withdrawals by year.
 # ilr_luxembourg_electricity: Retrieved: 20261024T095143Z (UTC) by warehouse/connectors/ilr_luxembourg_electricity.py; the workbook retrieved 2026-10-24T09:35:06Z; last modified 2026-09-01T13:53:32Z
 # ilr_luxembourg_electricity: Source: ilr:donnees-statistiques-electricite ILR, Donnees statistiques du secteur d'electricite (Tableau de bord), data.public.lu, https://data.public.lu/fr/datasets/donnees-statistiques-du-secteur-delectricite-ilr/

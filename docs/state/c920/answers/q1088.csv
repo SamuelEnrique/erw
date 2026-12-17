@@ -1,5 +1,5 @@
 # Chain 920, q1088: How much electricity did Glen Canyon Dam make in the water year to September 2025, against each water year held?
-# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:11:54Z
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
 # Careful: Reclamation's monthly net generation (MWh) at Glen Canyon, summed over water years (October to September) holding all twelve months; the table runs from October 2013 to September 2025 for this plant.
 # usbr_hydropower_monthly: Retrieved: 20261023T162801Z (UTC) by warehouse/connectors/usbr_power.py; the workbook retrieved 2026-10-23T15:16:02Z, last modified 2025-11-12T17:25:40Z
 # usbr_hydropower_monthly: Source: usbr:power_plant_data U.S. Bureau of Reclamation, Power Resources Office, Reports and Data, https://www.usbr.gov/power/data/data.html

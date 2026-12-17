@@ -228,10 +228,14 @@ def q1087():
             mw[r["entity"]][r["ts_utc"][:7]] = float(r["value"]); nm[r["entity"]] = r["x_owner"]
         elif r["variable"] in ("caiso_operating_mw", "ercot_operating_mw") and r["entity"].startswith("eia860:utility:") and r["value"] and r["ts_utc"][:7] in ("2026-08", "2026-10"):
             gm[r["x_owner"]][(r["variable"][:5], r["ts_utc"][:7])] = float(r["value"])
+        if r["variable"].endswith("_operating_mw") and not r["variable"].startswith("us_") and r["entity"].startswith("eia860:utility:") and r["value"] and r["ts_utc"][:7] in ("2026-08", "2026-10"):
+            gm[r["entity"]][(r["variable"][:-len("_operating_mw")], r["ts_utc"][:7])] = float(r["value"])
     add = {e: d.get("2026-10", 0.0) - d.get("2026-08", 0.0) for e, d in mw.items()}
     o = sorted(add, key=lambda e: (-add[e], e))
     for i, e in enumerate(o[:3]):
         put("q1087", f"top{i + 1}", nm[e]); put("q1087", f"top{i + 1}_added_mw", add[e])
+        for (gr, m), v in sorted(gm[e].items()):
+            put("q1087", f"top{i + 1}_{gr}_mw_{m}", v)
         put("q1087", f"top{i + 1}_mw_2026_08", mw[e].get("2026-08", 0.0)); put("q1087", f"top{i + 1}_mw_2026_10", mw[e].get("2026-10", 0.0))
     left = sorted(nm[e] for e in mw if mw[e].get("2026-08", 0.0) > 0 and mw[e].get("2026-10", 0.0) == 0)
     put("q1087", "left_owners", "; ".join(left)); put("q1087", "left_mw", sum(mw[e]["2026-08"] for e in mw if mw[e].get("2026-08", 0.0) > 0 and mw[e].get("2026-10", 0.0) == 0))
@@ -477,6 +481,13 @@ def q1100():
     for y in ("2024", "2025"):
         put("q1100", f"us_jobs_{y}", us[y])
     put("q1100", "us_change_pct", pct(us["2025"], us["2024"])); put("q1100", "us_added", us["2025"] - us["2024"])
+    sc = collections.Counter()
+    for r in rows("doe_useer_employment"):
+        p = r["entity"].split(":")
+        if len(p) == 5 and p[3] == "total" and p[4] == "total" and r["value"] and r["geo"] == "US":
+            sc[(p[2], r["ts_utc"][:4])] += float(r["value"])
+    for s in ("fuels", "epg", "td", "storage", "ee", "mvcp"):
+        put("q1100", f"us_{s}_2024", sc[(s, "2024")]); put("q1100", f"us_{s}_2025", sc[(s, "2025")]); put("q1100", f"us_{s}_change", sc[(s, "2025")] - sc[(s, "2024")])
 
 
 ALL = {f"q{n}": globals()[f"q{n}"] for n in range(1081, 1101)}

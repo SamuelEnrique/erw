@@ -1,5 +1,5 @@
 # Chain 920, q1093: Which European Union country took the largest share of its heating and cooling from renewables in 2025, and the smallest?
-# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:11:54Z
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
 # Careful: Answered in part: Eurostat's 2025 figure held is the EU's alone (provisional); the countries' shares of heating and cooling from renewables (%) are given for 2024.
 # eurostat_renewable_shares_annual: Retrieved: 20261025T223442Z (UTC) by warehouse/connectors/eurostat_renewable_shares.py; the file retrieved 2026-10-25T22:32:49Z
 # eurostat_renewable_shares_annual: Source: eurostat:nrg_ind_ren Eurostat, Share of energy from renewable sources (nrg_ind_ren), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table
