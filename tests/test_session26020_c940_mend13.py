@@ -133,5 +133,12 @@ class TestMendSeventeen(unittest.TestCase):  # session 26023, from eye read 8 (r
         self.assertEqual(s["1,200 MW"], "not load: an option to reduce a contract's capacity")
 
 
+class TestMendEighteen(unittest.TestCase):  # session 26023, the scan of left-out figures (runs/c940/noloadword_scan.py)
+    def test_an_economic_development_pipeline_is_load(self):  # PPL's release of 7 August 2026
+        r, _ = read(find("ppl", "service territories grew to 13.7 GW in the second quarter", filed="2026-08-07"))
+        self.assertEqual(r["13.7"]["status"], "asked")
+        self.assertEqual(r["13.7"]["parties"], "Kentucky Utilities Co")
+
+
 if __name__ == "__main__":
     unittest.main()

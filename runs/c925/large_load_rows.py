@@ -436,6 +436,8 @@ def is_load(words, before, after, prev=False):
         return False, "a margin over a capability, not load"  # session 26020 (eye6 K37)
     if re.match(r"\s*(?:\(\s*(?:MW|GW)s?\s*\)\s*)?(?:by (?:19|20)\d\d\s*,?\s*)?driven by\b[^.;]{0,120}?(?:data[- ]cent|hyperscal)", after, re.I):
         return True, ""  # session 26020 (eye6 D46): "600 MW by 2030 driven by ... Meta's new AI data center"
+    if re.search(r"\beconomic development pipeline\b[^.;]{0,140}?\b(?:grew|grow|increased|rose) to\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
+        return True, ""  # session 26023 (the scan of left-out figures): PPL's Kentucky pipeline
     if re.search(r"\b(?:owns|owned|own)\s*(?:approximately\s+|about\s+|~\s*)?$", before):  # session 26008
         return False, "not load: ownership of a resource"
     if re.search(r"NextEra Energy Resources(?:'s?)?\s+(?:\w+\s+){0,4}$", before):  # session 26008

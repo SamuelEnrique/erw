@@ -1,7 +1,7 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,061 in `large_load_utility_filings` (1,043 figures and 18 "none named"; asked 426, in study 64, under agreement 327, in service 17, not stated 209), from SEC filings of 2022 to 2026. Written internal under the data lock at 10:41 UTC; validator PASS; all 822 of the generic reader's rows were found again in the filing's text.
-2. **Utilities:** 52 parents on the list. 33 have rows (65 companies named), 18 name no data-center or large load with a figure, and 1 was not read.
+1. **Rows:** 1,063 in `large_load_utility_filings` (1,045 figures and 18 "none named"; asked 428, in study 64, under agreement 327, in service 17, not stated 209), from SEC filings of 2022 to 2026. Written internal under the data lock at 10:44 UTC; validator PASS; all 824 of the generic reader's rows were found again in the filing's text.
+2. **Utilities:** 52 parents on the list. 33 have rows (64 companies named), 18 name no data-center or large load with a figure, and 1 was not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** asked 7,600 (5 May 2026); its SEC filings give no other stage.
    - **Exelon:** asked 23,000 (30 October 2026); in study 16,000 (31 July 2025); under agreement 1,000 (ComEd, 30 July 2026); not stated 11,000, "high probability load" (30 October 2026).
@@ -17,6 +17,16 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 10:44 UTC
+
+- **C940-22, a scan of the left-out figures, mend 18, and the table written again** (table18):
+  - `runs/c940/noloadword_scan.py` lists every figure left out for having no load word, where data-center or large-load words stand within 100 characters and the same document keeps no row of that figure. It found 9; read by eye, 6 were load.
+  - Mended: PPL's Kentucky "economic development pipeline ... grew to 13.7 GW" and "14.7 GW" are load pipelines (asked). One test; 112 pass. Diff to table17: those 2 rows added, nothing else.
+  - Not mended:
+    - FirstEnergy's "large load studies >500MW ... estimated at +2,700MW": the reader's words before 2,700 MW begin after 500 MW;
+    - three figures of NextEra's and Dominion's "Large Load Pipeline" slide (60, 51 and 21 GW), whose labels run together.
+  - Table18: 1,063 rows, 824 found again, PASS. Written under the data lock at 10:44:49 to 10:44:54 UTC (sha256 in `runs/c940/table18.sha256`). The sheets were built again on table18.
 
 ## 10:42 UTC
 
@@ -115,7 +125,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
   - Check keys, and the method link.
 - **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
-- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 256 checks on table17, facts and links only):
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 256 checks on table18, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
   - EIA-861: 18 figures not yet served exceed the company's 2025 retail sales run every hour of the year; 26 do not.
