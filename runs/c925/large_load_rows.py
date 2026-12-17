@@ -866,6 +866,9 @@ def rows_of(rec, ops, ul, par):
                         ok, why = False, "an earlier value the filing compares with (the chart's earlier quarter)"
                     else:
                         ok, why = True, ""
+                        labs = re.findall(r"Studied Load|Energized|Base Load", run.group(2))
+                        if not words[0].strip() and len(labs) >= len(vals):  # mend 138 (session 26023, C940-340): a value between
+                            words = ("(the chart's label in its place) " + labs[vals.index(m.start())], "after")  # two values has no words
                 at += run.end()
                 if not run.group(2):
                     break

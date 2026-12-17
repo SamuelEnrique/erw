@@ -1581,3 +1581,13 @@ class TestMendHundredThirtySeven(unittest.TestCase):  # session 26023 (C940-333)
     def test_iso_named_in_the_sentence(self):  # guard: CenterPoint's "ERCOT's Batch Zero process" in the sentence itself
         r, _ = read(find("centerpoint", "submitted over 17 gigawatts of large load projects through ERCOT's Batch Zero process"))
         self.assertEqual((r["14"]["x_grid"], r["14"]["x_grid_basis"]), ("ERCOT", "named in the sentence"))
+
+
+class TestMendHundredThirtyEight(unittest.TestCase):  # session 26023 (C940-340): a chart value between two values
+    def test_value_between_values_takes_its_label(self):  # Oncor's "Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW Studied Load Energized ..."
+        r, _ = read(find("sempra", "Batch Zero Update Oncor's Batch Zero submissions represent potential incremental load of 45 GW", filed="2026-11-05"))
+        self.assertEqual(r["21"]["x_measure_words"], "(the chart's label in its place) Studied Load")
+
+    def test_value_with_words_keeps_them(self):  # guard: the 10 GW, with labels after it, keeps its own words
+        r, _ = read(find("sempra", "Batch Zero Update Oncor's Batch Zero submissions represent potential incremental load of 45 GW", filed="2026-11-05"))
+        self.assertTrue(r["10"]["x_measure_words"].startswith("Studied Load Energized"))
