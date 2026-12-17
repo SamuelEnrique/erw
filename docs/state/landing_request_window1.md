@@ -1833,3 +1833,12 @@ February 2025 and 70 GW at 31 December 2024; none added or changed), 751 found a
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-69 | `wip/c940-large-load` at 22268a652 or later | The same as C940-68 (which this row replaces), now on table133, with reviews C940-299 to C940-304 (eye reads 99 to 103; probes; every drawn row read at least twice; mends 132 and 133) and the method note's sentences since | chain 925's and 940's 341 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mends 134 and 135 (the coverage sheet only), under `lock.py
+run` at 20:44 and 20:46 UTC: table134 and table135, each 988 rows, the same as table133's; 751 found again, PASS; sha256
+in `runs/c940/table134.sha256` and `runs/c940/table135.sha256`. Same file, nothing else written; the main checkout
+unchanged.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-70 | `wip/c940-large-load` at 6945f7c5d or later | The same as C940-69 (which this row replaces), now on table135, with reviews C940-305 to C940-314 (eye reads 104 to 109; every figure row read by eye at least once; every quotation looked for in the documents and 16 corrected; the 114 Forms 8-K of which no document was read, `docs/state/c940/cover_only_8k.csv`; mends 134 and 135) and the method note's sentences since | chain 925's and 940's 343 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | requested |
