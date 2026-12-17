@@ -33,6 +33,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 12:36 UTC
+
+- **C940-75, states named only inside a company's name** (`runs/c940/state_by_name_read.out`; no change to the table): 170 rows take their state from the sentence; in 46 (distinct) the state's every mention follows a capitalised word.
+  - Right, 44: the company is that state's utility (AEP Texas, AES Ohio, AES Indiana, Ameren Missouri, Oncor under "Sempra Texas", WEC's Wisconsin segment, NorthWestern's Montana, Black Hills's Ready Wyoming).
+  - Not right, 2: the merger slides of 18 May 2026 ("130+ GW large load", "15 GW of large load hubs by 2035"), VA from "Dominion Energy Virginia" in another clause.
+  - Mend 54 (a state's name after "Energy " is a company's) moved the fault: the 15 GW took the parent's FL and FPL, the 8 GW took NC alone, and one row merged. Not kept; the reader is as after mend 53, and table53 stands. Known limits says so.
+
 ## 12:35 UTC
 
 - **C940-74, eye read 14; mend 53; the table written again** (table53; seed 94014, kept rows only: every dropped sentence was read in draws 1 to 13; verdicts in `runs/c940/eye14/kept_60.csv`):
@@ -605,7 +612,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 191 now, with mends 15 to 53; mend 47 was not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 191 now, with mends 15 to 53; mends 47 and 54 were not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
@@ -618,8 +625,8 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - ERCOT's Batch Zero classes are read by the words nearest each figure, so like figures can land in different stages: Oncor's "17 GW of studied load" (6 August 2026, text) reads in study, CenterPoint's "Eligible as Studied Load ~4 GWs" (28 July 2026, slide) reads asked, and Oncor's "base load" figures read asked. The same 17 GW and 21 GW of studied load on Oncor's slide of 5 November 2026 read asked, from the slide's "opportunities".
 - A figure beside another figure of the same document can be dropped when it has no load word of its own: FPL's "advanced discussions on 12 GW", of its 21 GW of interest, which is kept (eye8 D5).
 - A figure whose company comes from the sentences before can take one of two companies named there together: PPL's "2.3 GW of this load" under signed reimbursement agreements (6 November 2026), LG&E's and KU's, is named to KU.
-- A slide's state named anywhere on the slide can be a figure's state: Black Hills's "600 MW of data center demand" (Wyoming's) reads Colorado, from a storage bullet; FirstEnergy's "11+ GWs beyond 2029" and NextEra's "15 GW of large load hubs" take a state from elsewhere on their slides. Counting a state only inside the figure's own bullet changed 101 rows and took Montana from NorthWestern's own customers, so it was not kept.
+- A slide's state named anywhere on the slide can be a figure's state: Black Hills's "600 MW of data center demand" (Wyoming's) reads Colorado, from a storage bullet; FirstEnergy's "11+ GWs beyond 2029" and NextEra's "15 GW of large load hubs" take a state from elsewhere on their slides. Counting a state only inside the figure's own bullet changed 101 rows and took Montana from NorthWestern's own customers, so it was not kept. A state inside a company's name counts too (the merger slides' VA, from "Dominion Energy Virginia"); leaving such names out (mend 54) moved the 8 GW to North Carolina alone and the 15 GW to the parent's Florida, so it was not kept either.
 - An option to expand takes the stage of the agreement that holds it: Black Hills's 2022 option to expand to 75 MW reads as under agreement.
 - AES Indiana's "generation resources ... sufficient to provide 390 MW of new load" is kept as load not stated (three filings): what the generation would serve.
 - NextEra's "signed definitive agreements for three federal hub projects ... totaling approximately 16.5 GW" (21 October 2026) is kept under agreement; the sentence does not say whether the 16.5 GW is load or generation.
-- CenterPoint's 8 GW of data center load to be energized by 2029 reads under agreement where a slide sets it beside firmly committed load, and not stated where the release calls it a load forecast (23 April 2026). Each row follows its own words.
+- CenterPoint's 8 GW of data center load to be energized by 2029 reads under agreement where a slide sets it beside firmly committed load, and not stated where the release calls it a load forecast or says "expecting" (23 April 2026; mend 52). Each row follows its own words.

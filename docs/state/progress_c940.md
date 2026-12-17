@@ -18,6 +18,9 @@ build is `runs/c940/table53/` (written) (not in git; `runs/c940/table53.build.ou
 
 ## State, newest first
 
+- 12:36 UTC (session 26023): states named only inside a company's name read (44 of 46 right); mend 54 not kept (it moved
+  the fault); table53 stands; review C940-75. Next: the "x_whose" field's "another body's" rows read again on table53,
+  then a fifteenth draw of kept rows (seed 94015) if time allows before 16:45 UTC (the data run's lock at 17:00).
 - 12:35 UTC (session 26023): eye read 14 (kept only; 54 of 60 right); mend 53 (a sentence naming other states sets the
   parent's state aside; progress toward agreements is asked; 5 rows; 3 tests; 191 pass); table53 written under the
   lock at 12:34 UTC; review C940-74; landing row C940-38. Next: rows whose state was named in the sentence by a
