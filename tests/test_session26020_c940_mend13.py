@@ -817,5 +817,18 @@ class TestMendEightyTwo(unittest.TestCase):  # session 26023, eye read 42 K29
         self.assertNotEqual(skipped.get("100 MWs"), "what transmission can carry, not load")
 
 
+class TestMendEightyThree(unittest.TestCase):  # session 26023, the readings new since reread74
+    def test_the_next_table_rows_label_is_not_the_figures_kind(self):  # Oncor's deck of 26 February 2026
+        r, _ = read(find("sempra", "At least 38 GW of large load currently expected", filed="2026-02-26"))
+        self.assertEqual(r["38"]["x_load_kind"], "large load; the sentence names data centers")
+        self.assertEqual(r["273"]["x_load_kind"], "large load; the sentence names data centers")
+
+    def test_a_label_without_its_count_still_decides(self):  # guard: the same words with the row's count taken away
+        rec = dict(find("sempra", "At least 38 GW of large load currently expected", filed="2026-02-26"))
+        rec["sentence"] = rec["sentence"].replace("included in Oil + Gas 114 4 GW", "included in Oil + Gas; 4 GW")
+        r, _ = read(rec)
+        self.assertTrue(r["38"]["x_load_kind"].startswith("not data centers"))
+
+
 if __name__ == "__main__":
     unittest.main()

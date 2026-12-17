@@ -244,6 +244,9 @@ def load_kind(before, after, s, ctx):
         return f"data centers (the label right before it: {dlab.group(1)})"
     for side, t in (("after", after[:100]), ("before", before[-100:])):
         t = re.sub(r"\bexclud(?:es|ing)\s+(?:other large[- ]loads?|other load)", " ", t, flags=re.I)  # session 26023 (mend 44)
+        if side == "after":  # session 26023 (mend 83): "Oil + Gas 114 4 GW" after the figure is the next row of a table
+            t = re.sub(r"(?:Data\s?Cen\s?ter\s*/\s*IT|Oil\s*(?:\+|&|and)\s*Gas|Utility\s*(?:\+|&|and)\s*Government|Manufacturing|Crypto\w*)"
+                       r"\s+(?!(?:19|20)\d\d\b)\d{1,4}\s*(?:\d[\d,.]*\s*(?:GW|MW)s?\b|$)", " ", t, flags=re.I)
         nd, dc = NONDC.search(t), DC.search(t)
         ind = list(re.finditer(r"\bindustrial (?:load|customers|growth)", t, re.I))  # session 26023 (mend 72)
         if dc and ind:

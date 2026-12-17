@@ -2,7 +2,7 @@
 
 1. **Rows:** 1,004 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 985 figures: asked 364, in study 46, under agreement 369, in service 27, not stated 179; and 19 "none named".
-   - Written internal under the data lock at 14:24 UTC. Validator PASS. All 764 of the generic reader's rows found again in the filing's text.
+   - Written internal under the data lock at 14:28 UTC. Validator PASS. All 764 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -33,6 +33,23 @@
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 14:29 UTC
+
+- **C940-128, two targeted reads; mend 83; the table written again** (table83; `runs/c940/notstated_stagewords.py`, `.out`; `runs/c940/reread82.csv`, `.out`; `runs/c940/mend_reader83.py`; `runs/c940/diff_82_83.read.out`):
+  - "Not stated" rows with a stage word within 160 characters (14 distinct of 179). All read; none changed:
+    - Most are rightly not stated: forecasts ("expected to grow to 63 GW by 2030", "expecting to energize 8 gigawatts ... by 2029"), plans ("Current plan includes ... 600 MW by 2030"), "upside to plan" (DTE's Google 1.0 GW), and projections beside an under-agreement figure (FirstEnergy's +4,000MW and +3,000MW).
+    - FirstEnergy's 14,365 MW is in C940 above (the bars' labels cannot say whose).
+    - One not sure, left as it is: CMS's chart label "New & Expanding Load YTD 2022 ~200 MW >80 agreements" (27 October 2022), new load across more than 80 agreements.
+  - Rows whose present reading no eye read marked right: 46. Of these, 40 were read in C940-120. 6 readings are new since then, all of Oncor's request tables after mend 76:
+    - 5 right.
+    - 1 not right: Oncor's "At least 38 GW of large load currently expected to be included in Oil + Gas 114 4 GW" (26 February 2026). It took its kind ("not data centers") from "Oil + Gas", the next table row's label.
+  - Eye read 42's verdicts are now in `runs/c940/eye42/kept_60.csv`.
+  - Mend 83: after a figure, a table label followed by its own count (and figure), such as "Oil + Gas 114 4 GW", is another row and is set aside before the words after the figure are read for a kind. 2 rows change kind only, both now "large load; the sentence names data centers":
+    - the 38 GW;
+    - Oncor's whole LC&I queue of 273 GW (it was "data centers", from the next row "Data Center / IT 384").
+  - Tests: 1 that fails before (and 1 guard: "Oil + Gas;" without a count still decides); 233 pass. Tree-walking tests: 40 pass, 6 skipped.
+  - Table83: 1,004 rows, 764 found again, validator PASS. Written under the data lock at 14:28:45 UTC, sha256 in `runs/c940/table83.sha256`. Main checkout clean; lock free. The sheets were built again; only headers change (counts unchanged).
 
 ## 14:25 UTC
 
@@ -1128,7 +1145,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 231 now, with mends 15 to 82; mends 47, 54, 61 to 63, 68 and 75 were not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 233 now, with mends 15 to 83; mends 47, 54, 61 to 63, 68 and 75 were not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
