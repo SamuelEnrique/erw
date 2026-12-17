@@ -240,7 +240,9 @@ second fresh draw of the table as written (13:13 UTC): 56 of 60 rows right and 5
 the two misses among the rows and sentences that the changes could reach were mended. By then every row and every
 sentence had been drawn once; a last draw of the whole table, rows read before included: 57 of 60 rows right and 60
 of 60 sentences rightly left out. One more narrow change followed: a label of other load that ends right before a
-figure on a slide ("Utility + Government 4 GW") is the figure's own, before the words after it.
+figure on a slide ("Utility + Government 4 GW") is the figure's own, before the words after it; so is a data center
+label with only the row's count of requests between it and the figure ("Data Center / IT 356 210 GW"). A further draw
+of the whole table: 59 of 60 rows right (the one not right, that table cell, then mended) and 60 of 60 sentences.
 
 ## What it is not
 
