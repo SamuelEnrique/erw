@@ -39,7 +39,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 21:49 UTC
 
-- **C940-343, the parts' sheets built again from table138: no figure changes.** Part B's notes, Part D's first figures and growth by quarter, Part E's commission facts and Part F's check sheet were built from table138 into `runs/c940/preview138/` by their own scripts (`runs/c940/partb/notes.py`, `partd/first_and_growth.py`, `parte/commission_facts.py`, `partf/check_sheet.py`) and compared with the copies in `docs/state/c940/`, last built from table135: every data line is the same, and so is the coverage sheet against table138's. Mends 136 to 138 change a qualifier, 33 grid bases and one measure, none of which a sheet reads. The three sheets whose header names the table (Part D's two, Part F's) now carry table138's header.
+- **C940-343, the parts' sheets built again from table138: no figure changes.** Part B's notes, Part D's first figures and growth by quarter, Part E's commission facts and Part F's check sheet were built from table138 into `runs/c940/preview138/` by their own scripts (`runs/c940/partb/notes.py`, `partd/first_and_growth.py`, `parte/commission_facts.py`, `partf/check_sheet.py`) and compared with the copies in `docs/state/c940/`, last built from table135: every data line is the same, and so is the coverage sheet against table138's. Mends 136 to 138 change a qualifier, 33 grid bases and one measure; of these only the measure words are read by a sheet (Part D's first figures), and Oncor's 21 GW of November 2026 is not a first figure. The three sheets whose header names the table (Part D's two, Part F's) now carry table138's header.
 
 ## 21:47 UTC
 
