@@ -36,6 +36,12 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 16:06 UTC
 
+- **C940-171, every Sempra (Oncor) row read (table110: 80 rows in 63 groups); no change** (`runs/c940/probe_ns/sempra_rows110.out`):
+  - 59 groups right. Oncor's queue reads quarter by quarter, the data-center and other-industry parts beside it (156, 186, 210, 255, 271, 282 and 293 GW from data centers; 16 to 22 GW from other industry; 4 GW of crypto-mining), its "Active Requests Load" tables row by row, and Batch Zero's stages: 44 and 45 GW submitted, 27 and 24 GW base load and 19 and 14 GW eligible or conditional (asked), 17 and 21 GW studied (in study), 8 and 10 GW energized (in service), ~9 and ~10 GW with technical studies (in study). ERCOT's forecast inputs (122 GW of large load forecast data, 5.2 GW medium) are not stated.
+  - 4 groups are Known limits already listed: the slide of 2 April 2024 (one facility's 2.6 GW with "pipeline" and "in 2023" from other columns; the Permian's 26 GW forecast for 2040) and of 6 August 2024 (24 GW of Permian demand read as data centers; "15 GW 25 GW interconnection and premise count").
+
+## 16:06 UTC
+
 - **C940-170, every WEC row read (table110: 99 rows in 26 groups); data-center companies named beside "large load" rows; no change** (`runs/c940/probe_ns/wec_rows110.out`, `runs/c940/probe_ns/dc_names110.out`):
   - WEC: all 26 groups right. 77 rows are not stated, as WEC gives forecasts ("Sales Growth Forecast ... expecting to add 4.9 GW", "1.3 GW of Demand Forecasted through 2031"); 22 are asked, the "potential" of Vantage's Port Washington site (3.5 GW) and of its further 2.2 GW. The decks whose words name southern Wisconsin or "SE WI" carry WI; those naming only "the I-94 Milwaukee to Chicago corridor" or "Milwaukee Cloverleaf site" carry no state.
   - Rows whose kind is "large load" with a data-center company named within 60 characters of the figure: 19. 14 already read "the sentence (or the text read before it) names data centers". 5 read "data centers not named": WEC's footnote of 6 November 2026 and its copy ("*Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth", four figures) and Evergy's "letter of intent signed with Digital Realty for a 1.4 gigawatt expansion" (5 November 2026). The reader reads a kind from words, not from a company's name; added to Known limits.

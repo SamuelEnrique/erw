@@ -18,6 +18,7 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 16:06 UTC (session 26023): every Sempra row read (63 groups; 59 right, 4 Known limits). Table110 waits for the lock. If this window stops here: write table110 by the same command with `runs/c940/table110` and "mends 85 to 110".
 - 16:06 UTC (session 26023): every WEC row read (26 groups, all right); data-center company names probed (5 rows, a Known limit). Table110 waits for the lock. If this window stops here: write table110 by the same command with `runs/c940/table110` and "mends 85 to 110".
 - 16:05 UTC (session 26023): every NorthWestern row read (46 groups, all right). Table110 waits for the lock. If this window stops here: write table110 by the same command with `runs/c940/table110` and "mends 85 to 110".
 - 16:04 UTC (session 26023): every DTE row read (43 groups, all right). Table110 waits for the lock. If this window stops here: write table110 by the same command with `runs/c940/table110` and "mends 85 to 110".
