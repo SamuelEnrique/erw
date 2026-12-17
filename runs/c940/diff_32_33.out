@@ -1,0 +1,7 @@
+gone 1 [('portland', 1)]
+  - portland 2026-05-12 130 under agreement < Data Center Size and Types in PGE's Area >
+new 0
+changed 3 [(('under agreement', 'not stated'), 3)]
+  ~ exelon 2026-02-12 1000 under agreement -> not stated  | the company's
+  ~ exelon 2026-07-30 1000 under agreement -> not stated  | the company's
+  ~ firstenergy 2026-07-28 4300 under agreement -> not stated  | the company's

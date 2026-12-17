@@ -1,8 +1,8 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,015 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 997 figures: asked 383, in study 44, under agreement 365, in service 24, not stated 181; and 18 "none named".
-   - Written internal under the data lock at 11:27 UTC. Validator PASS. All 776 of the generic reader's rows found again in the filing's text.
+1. **Rows:** 1,014 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 996 figures: asked 383, in study 44, under agreement 361, in service 24, not stated 184; and 18 "none named".
+   - Written internal under the data lock at 11:30 UTC. Validator PASS. All 775 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 33 have rows (63 companies named); 18 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -29,6 +29,18 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 11:30 UTC
+
+- **C940-41, every "under agreement" row read, mend 33 and the table written again** (table33):
+  - All 365 "under agreement" rows of table32 (`runs/c940/stage_read_under_agreement.csv`): 356 right, 6 not right, 3 not sure. Every Alliant, Ameren, AEP, Evergy, MDU, NiSource, NorthWestern, PG&E, PPL, Pinnacle West, Southern and Tucson row is right, and all of FirstEnergy's contracted rows but one.
+  - Mended (3 tests; 158 pass):
+    - Exelon's slides of 12 February and 30 July 2026 list dated headlines; stage words no longer cross a headline's date, so "IL: Tract plans for 1GW Data Center" no longer takes another headline's TSAs (not stated).
+    - FirstEnergy's "West Virginia demand up 137% to 4.3 GW" (28 July 2026) is the state's contracted and pipeline demand together: not stated.
+    - Portland's "~130 MW average capacity" of a data center in its area is a size, not load (dropped).
+  - Not mended: AES's "signed 2.2 GW of new agreements with data center hyperscalers" (1 August 2024), power purchase agreements (next mend); Black Hills's 75 MW option (Known limits). Not sure: CenterPoint's 8 GW (Known limits) and NextEra's 16.5 GW of federal hub projects (added to Known limits).
+  - Diff to table32: 1 row gone, 3 with another stage. Table33: 1,014 rows, 775 found again, PASS. Written under the data lock at 11:30:08 to 11:30:13 UTC (sha256 in `runs/c940/table33.sha256`). Sheets built again: Part F 240 checks.
+  - Left to read whole: the "not stated" rows again (184) and the 18 "none named".
 
 ## 11:27 UTC
 
@@ -310,11 +322,11 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
   - Check keys, and the method link.
 - **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
-- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 244 checks on table32, facts and links only):
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 240 checks on table33, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
   - EIA-861: 17 figures not yet served exceed the company's 2025 retail sales run every hour of the year; 24 do not.
-  - The datacenter tracker holds facilities in the state for 76 figures, and none for 5.
+  - The datacenter tracker holds facilities in the state for 76 figures, and none for 4.
 
 ## 10:02 UTC
 
@@ -331,7 +343,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 155 now, with mends 15 to 32).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 158 now, with mends 15 to 33).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
@@ -347,4 +359,5 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - An option to expand takes the stage of the agreement that holds it: Black Hills's 2022 option to expand to 75 MW reads as under agreement.
 - Portland's slide label "1 GW", beside "a maximum output of more than 1 gigawatt of wind energy", is a row (in study).
 - AES Indiana's "generation resources ... sufficient to provide 390 MW of new load" is kept as load not stated (three filings): what the generation would serve.
+- NextEra's "signed definitive agreements for three federal hub projects ... totaling approximately 16.5 GW" (21 October 2026) is kept under agreement; the sentence does not say whether the 16.5 GW is load or generation.
 - CenterPoint's 8 GW of data center load to be energized by 2029 reads under agreement where a slide sets it beside firmly committed load, and not stated where the release calls it a load forecast (23 April 2026). Each row follows its own words.

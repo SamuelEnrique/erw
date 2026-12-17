@@ -36,6 +36,8 @@ import textutil  # noqa: E402
 FIG = textutil.FIG
 QUAL = re.compile(r"(approximately|about|around|roughly|nearly|almost|over|more than|in excess of|up to|at least|"
                   r"exceeding|exceeded|exceeds|~|>|<|less than)\s*$", re.I)
+NEWS_HDR = re.compile(r"\b(?:January|February|March|April|May|June|July|August|September|October|November|December) "
+                      r"\d{1,2}, 20\d\d\s+[A-Z]{2}:")  # session 26023: a dated headline of a news list ("January 6, 2026 IL:")
 STAGES = [  # (class, pattern); the nearest match to the figure wins
     ("in service", r"energi[sz]ed|placed in service|in service(?![- ]dates?)|currently served|currently serv(?:e|es|ing)|"
                    r"now serv(?:e|es|ing)|began (?:to )?(?:provide|providing|serve|serving|deliver\w*) (?:power|service|electricity)|already (?:connected|interconnected|energized)|existing (?:interconnected )?large load|"
@@ -484,6 +486,8 @@ def is_load(words, before, after, prev=False):
         return False, "not load: ownership of a resource"
     if re.search(r"NextEra Energy Resources(?:'s?)?\s+(?:\w+\s+){0,4}$", before):  # session 26008
         return False, "not load: a generation developer's capacity"
+    if re.match(r"\s*average capacity\b", after, re.I):
+        return False, "an average size, not load"  # session 26023 (stage_read_under_agreement S345: Portland's ~130 MW)
     if re.search(r"\bNew (?:&|and) Expanding Load\b[^.;]{0,30}$", before, re.I):
         return True, ""  # session 26023 (eye10 D41): "New & Expanding Load YTD 2022 ~200 MW" (CMS)
     if re.match(r"\s*(?:\(\s*(?:MW|GW)s?\s*\)\s*)?of (?:additional|incremental|new) peak (?:demand|load)\b", after, re.I):
@@ -681,6 +685,14 @@ def rows_of(rec, ops, ul, par):
             cls, stage_words, stage_basis = "under agreement", sc.group(0), "the sentence"  # 26023 (S45): DTE, Google
         if re.match(r"\s*(?:\(not shown\)\s*)?of requests for detailed engineering\b", after, re.I):
             cls, stage_words, stage_basis = "in study", "detailed engineering", "the sentence"  # 26023 (S52): Dominion
+        hdr = list(re.finditer(NEWS_HDR, s[max(0, a - 400):a]))
+        if stage_words and hdr:  # session 26023 (stage_read_under_agreement S127, S131): a list of dated headlines (Exelon)
+            h0 = max(0, a - 400) + hdr[-1].start()
+            nxt = re.search(NEWS_HDR, s[b:])
+            if stage_words.lower() not in s[h0:b + (nxt.start() if nxt else 200)].lower():
+                cls, stage_words, stage_basis = "not stated", "", ""
+        if re.search(r"\b(?:West Virginia|Ohio|Pennsylvania|Maryland|New Jersey|WV|OH|PA|MD|NJ) demand up \d+%\s*to\s*(?:~\s*)?$", before):
+            cls, stage_words, stage_basis = "not stated", "", ""  # 26023 (S198): a state's demand, contracted and pipeline (FirstEnergy)
         if re.search(r"\b20\d\d Data Center Peak load\s*$", before, re.I):
             cls, stage_words, stage_basis = "in service", "Data Center Peak load", "the sentence"  # 26023 (S60, S61): FirstEnergy
         if cls != "in study" and re.search(r"\blarge load studies\b[^.;\u2022]{0,40}\bestimated at\s*\+?$", s[max(0, a - 80):a], re.I):

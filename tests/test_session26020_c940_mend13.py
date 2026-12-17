@@ -367,5 +367,19 @@ class TestMendThirtyTwo(unittest.TestCase):  # session 26023, the "asked" pipeli
         self.assertEqual(r["1"]["status"], "under agreement")
 
 
+class TestMendThirtyThree(unittest.TestCase):  # session 26023, every "under agreement" row read (runs/c940/stage_read_under_agreement.out)
+    def test_stage_words_do_not_cross_a_dated_headline(self):  # Exelon, 30 July 2026 (S131): "IL: Tract plans for 1GW Data Center"
+        r, _ = read(find("exelon", "Rapid, large scale load growth creates", filed="2026-07-30"))
+        self.assertEqual(r["1"]["status"], "not stated")
+
+    def test_a_states_demand_up_to_is_not_stated(self):  # FirstEnergy, 28 July 2026 (S198)
+        r, _ = read(find("firstenergy", "West Virginia demand up 137% to 4.3 GW", filed="2026-07-28"))
+        self.assertEqual((r["6.4"]["status"], r["4.3"]["status"]), ("under agreement", "not stated"))
+
+    def test_average_capacity_is_not_load(self):  # Portland General, 12 May 2026 (S345)
+        r, s = read(find("portland", "~130 MW average capacity", filed="2026-05-12"))
+        self.assertEqual((s["130 MW"], r["430"]["status"]), ("an average size, not load", "under agreement"))
+
+
 if __name__ == "__main__":
     unittest.main()
