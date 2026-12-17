@@ -35,6 +35,12 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 13:15 UTC
 
+- **C940-93, the figures left out as an earlier value or a change, read whole** (table64; `runs/c940/read_reason.py`; `runs/c940/read_earlier.out`, `read_change.out`; no change to the table):
+  - "An earlier value the filing compares with": 60 distinct, all rightly left out. 29 are figures an earlier filing gave ("up from 21 gigawatts", FirstEnergy's "since Feb. 2025 (6.1 GW)", MDU's "from 225 MW to 350 MW"). 31 are not load, under the wrong reason: Xcel's SPS resource need "from approximately 5,300 MW to 10,200 MW" (28 copies), WEC's renewables pilot, and a facility size range in Oncor's queue.
+  - "A change from an earlier figure": 9, all changes ("up 4 GW since July 2025", "an increase of 1 GW from the prior quarter"); one is a threshold ("greater than 500 MWs").
+
+## 13:15 UTC
+
 - **C940-92, the figures left out as "not load" with a load word within 100 characters** (table64; `runs/c940/read_notload_near.py`, `.out`; 134 of the 826; no change to the table):
   - 131 rightly left out: generation, storage, PPAs and backlogs that serve data centers (AES, NextEra Energy Resources, PNM's solar for Meta), resources and transmission a plan needs, an option to halve a contract.
   - Alliant's "Increased contracted data center demand to 3 GW" (7 November 2025) is left out as a peak, but the same 3 GW is a row from the filing's next sentence.
