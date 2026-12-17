@@ -78,7 +78,8 @@ with the SEC connector's contact string to read.
    listed with the reason (`not_taken.csv`).
 3. **The figure.** `mw` is the figure as written (in digits, or a number word up to twelve: "two gigawatts"), GW
    times 1,000; the figure and unit as written are kept, and words
-   such as "approximately", "over", "up to" and "~" in `x_qualifier`. A range ("5-6 GW", "ranging from approximately 2.9
+   such as "approximately", "over", "up to" and "~" in `x_qualifier`, also when "another" or "an additional" stands
+   between them and the figure ("up to another 3 GW"). A range ("5-6 GW", "ranging from approximately 2.9
    to 3.9 gigawatts", "5 to 6 GW by 2035") gives its upper figure, and `x_qualifier` says "range from" its low end;
    "growing from 5 to 47 MW" is a change, not a range.
 4. **The stage, in the filing's own words.** The stage words that belong to the figure are the closer of the first

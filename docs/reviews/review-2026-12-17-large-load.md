@@ -37,6 +37,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 21:25 UTC
+
+- **C940-331, MW and qualifiers against the words as written (table135); mend 136; table136 written.**
+  - MW against value and unit as written (`runs/c940/mw_from_words.py`, `runs/c940/probe_ns/mw_from_words.out`): 969 rows with a figure, every MW its value (a GW value times 1,000, a range's top); none differs.
+  - Qualifiers (`runs/c940/qualifier_before.py`, `runs/c940/qualifier_gap.py`; `runs/c940/probe_ns/qualifier_before.out`, `qualifier_gap.out`): the reader takes a qualifier only when it ends right before the figure. Of the generic reader's rows with none, 7 have a qualifier word within the three words before the figure. 6 are not the figure's: the "~" of "~2.5GW Under Construction 7.5GWs" and "~12.2GWs ~7.5GWs 8GWs" (CenterPoint), "over a decade(4) 10 gigawatts", "~12% CAGR 473 MW" (Portland General), "nearly doubled year-over-year to 273 GW" (Oncor), and MDU's "with an additional 50 MW", whose "Approximately" is the first 50 MW's. 1 is: AES's release of 1 August 2024, "in advanced negotiations for up to another 3 GW over the next 12 months", gave the 3 GW no qualifier. In the whole extract it is the only qualifier set apart from its figure by "another", "an additional" or the like (`runs/c940/probe_ns/qualifier_another_extract.out`).
+  - **Mend 136** (`runs/c925/large_load_rows.py`, `QUAL_APART`): a qualifier followed by "another", "an additional" or "a further" right before the figure is the figure's. Tests `TestMendHundredThirtySix` (2): the 3 GW reads "up to" and the 1.2 GW of the same sentence none (fails before the mend, `runs/c940/tests_m136_before.out`); MDU's two 50 MW read "Approximately" and none.
+  - **table136**, under `lock.py run` at 21:23 UTC: 988 rows (19 "none named"), 751 found again, validator PASS; sha256 84145b8a14c2d75b9490896ac180b15870f1ba7440bce20942e52a416deb3348, copied to the main checkout's `warehouse/output/analysis_internal/`. Against table135: no row gone or new, one field changed, AES's 3 GW `x_qualifier` "" to "up to" (`runs/c940/probe_ns/diff_fields_135_136.out`); `not_taken.csv` the same; `coverage.csv` differs only in its build time.
+  - Settled on table136: 751 rows, 576 right, 128 Known limits, 47 not sure (the AES row stays right: its status, state and kind were right); dropped, 606 sentences as before. Chain 925's and 940's tests: 354 passed (`runs/c940/tests_c331.out`); tree tests 40 passed, 6 skipped.
+
 ## 21:21 UTC
 
 - **C940-330, service years against their filings and their words (table135; `runs/c940/probe_ns/service_year_before_filing.out`, `runs/c940/probe_ns/service_year_words.out`): no change.**
