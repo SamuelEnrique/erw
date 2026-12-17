@@ -1726,3 +1726,10 @@ UTC: table76, 995 rows, 755 found again, PASS; sha256 in `runs/c940/table76.sha2
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-56 | `wip/c940-large-load` at b68b72bfe or later | The same docs as C940-55 (which this row replaces), now on table80, with review C940-124 (the not-load and earlier-value figures of sentences with rows read; mend 80), the opening's counts (1,004 rows; under agreement 369) and the method note's sentence on "contracted" | chain 925's and 940's 227 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 81, under `lock.py run` at 14:20:57 UTC: table81,
+1,005 rows, 765 found again, PASS; sha256 in `runs/c940/table81.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-57 | `wip/c940-large-load` at 1df8c6edf or later | The same docs as C940-56 (which this row replaces), now on table81, with review C940-125 (the thresholds read; mend 81), the opening's counts (1,005 rows; asked 364) and the method note's sentence on "additional load requests of" | chain 925's and 940's 229 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
