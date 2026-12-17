@@ -34,6 +34,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:42 UTC
+
+- **C940-157, the 45 "in study" rows read again: no change** (table104; `runs/c940/read_in_study104.out`):
+  - All right. The generic reader's rows: Dominion's "over 8,500MW ... of requests for detailed engineering" and "29.5 GW under Substation Engineering Letter of Authorization"; FirstEnergy's large load studies by state (17,500, 2,700, 30,000 and 8,800 MW) and "received over ~95GWs in large load studies"; PG&E's 2 GW "into final engineering" and 3.6 and 4.6 GW "now in final engineering"; Oncor's 9 GW validated and 10 GW awaiting validation, 17 GW and 21 GW of studied load, and the Q3 21 GW of the two-quarter chart (mend 104).
+  - Exelon's, FirstEnergy's and PG&E's own readers (29 rows) were read before (C940-59) and have not changed since.
+
 ## 15:41 UTC
 
 - **C940-156, the 27 "in service" rows read again; mend 104** (table103 to table104; `runs/c940/read_in_service103.out`):
