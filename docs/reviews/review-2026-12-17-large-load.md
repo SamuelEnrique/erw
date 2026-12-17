@@ -38,6 +38,10 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 18:26 UTC
 
+- **C940-261, the questions' counts on the written table124: each as "Waits for you" states it; no change.** Q4: 48 NorthWestern rows under agreement by a development agreement (36 "Development Agreement" on the slides, 12 "development agreements" in the 10-Qs). Q5: NextEra's 16.5 GW, 1 row, under agreement. Q6: AES's 310 MW, 4 rows, all under agreement. Q7: 23 figures left out as Fortis's reports of other companies'.
+
+## 18:26 UTC
+
 - **C940-260, eye read 79 (table124, seed 94079, `runs/c940/eye79/`): no mend.**
   - Kept rows: 53 of 60 right; 6 Known limits, each listed; 1 not sure. CenterPoint's slide of 23 April 2026, "Firmly Committed Large Industrial Load ~12.2GWs", with no state (K1), and its cumulative energization chart (~13 GW by 2031, K10). WEC's Port Washington copies with no state (K17, K30, K44, K59). Not sure: AES's "310 MW of retail supply to support data centers throughout Ohio" (K29), Q6.
   - Right, read in full: CenterPoint's "Eligible as Base Load ~10GWs" (K47); AES Indiana's generation "sufficient to provide 390 MW of new load by the end of 2029", not stated (K11).
