@@ -137,7 +137,7 @@ class TestMendEighteen(unittest.TestCase):  # session 26023, the scan of left-ou
     def test_an_economic_development_pipeline_is_load(self):  # PPL's release of 7 August 2026
         r, _ = read(find("ppl", "service territories grew to 13.7 GW in the second quarter", filed="2026-08-07"))
         self.assertEqual(r["13.7"]["status"], "asked")
-        self.assertEqual(r["13.7"]["parties"], "Kentucky Utilities Co")
+        self.assertEqual(r["13.7"]["parties"], "PPL Corp")  # mend 40 (session 26023): LG&E and KU named together, so the parent
 
 
 class TestMendNineteen(unittest.TestCase):  # session 26023, the rows whose stage came from the sentence before
@@ -428,6 +428,20 @@ class TestMendThirtyNine(unittest.TestCase):  # session 26023, eye read 11 (K17)
     def test_a_panels_state_overrides_a_company_named_elsewhere(self):  # Exelon's slides of 1 August 2024
         r, _ = read(find("exelon", "Three 115/13kV substations accommodating 100 MWs", filed="2024-08-01"))
         self.assertEqual((r["100"]["parties"], r["100"]["x_utility_basis"]), ("Exelon Corp", "the parent"))
+
+
+class TestMendForty(unittest.TestCase):  # session 26023, the utility of every row named by a company read whole
+    def test_two_companies_named_together(self):  # Alliant's 10-Q of 9 May 2025
+        r, _ = read(find("alliant", "IPL's and WPL's currently executed electric service agreements", filed="2025-05-09"))
+        self.assertEqual(r["2.1"]["parties"], "Alliant Energy Corp")
+
+    def test_lge_and_ku_together(self):  # PPL's release of 7 August 2026
+        r, _ = read(find("ppl", "service territories grew to 13.7 GW", filed="2026-08-07"))
+        self.assertEqual(r["13.7"]["parties"], "PPL Corp")
+
+    def test_southerns_operating_companies_together(self):  # Southern Company's 10-K of 19 February 2026
+        r, _ = read(find("southern", "the traditional electric operating companies have contracted with new data centers", filed="2026-02-19"))
+        self.assertEqual(r["nine"]["parties"], "Southern Co")
 
 
 if __name__ == "__main__":

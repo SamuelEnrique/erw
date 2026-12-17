@@ -539,6 +539,7 @@ COMMISSION = {"NDPSC": "ND", "SDPUC": "SD", "PUCT": "TX", "IURC": "IN", "PUCO": 
 def place(s, ctx, pos, slug, ops, ul):
     """The operating company named nearest the figure (in the sentence, else the sentences before), its state and grid."""
     best = None
+    hits = []  # session 26023: every company name found in the figure's own sentence, for mend 40
     # session 24116: a slide's text runs its bullets together; a company counts only inside the figure's own bullet
     bl = [m.end() for m in BULLET.finditer(s)]
     if bl:
@@ -553,6 +554,8 @@ def place(s, ctx, pos, slug, ops, ul):
                 if len(w) < 3:
                     continue
                 for mm in re.finditer(r"(?<![\w&])" + re.escape(w) + r"(?![\w&])", txt):
+                    if where == "s":
+                        hits.append((mm.start(), mm.end(), name, txt))
                     d = abs(mm.start() - p)
                     if best is None or d < best[0]:
                         best = (d, (name, w, st, ba), txt[max(0, p - 150):p])
@@ -563,6 +566,16 @@ def place(s, ctx, pos, slug, ops, ul):
         poss = sorted((m.start(), c) for nm, c in STATES.items() for m in re.finditer(r"(?<!West )\b" + nm + r"(?:'s|\u2019s|'(?=\s))", best[2]))
         if poss and poss[-1][1] != named[2][0]:
             named = None
+    if named:  # session 26023: two of the parent's companies named together own the figure together
+        own = [h for h in hits if h[2] == named[0]]
+        oth = [h for h in hits if h[2] != named[0]]
+        for a1 in own:
+            if any(re.fullmatch(r"[^.;\u2022]{0,40}\band\b[^.;\u2022]{0,40}", a1[3][min(a1[1], b1[1]):max(a1[0], b1[0])])
+                   for b1 in oth if a1[1] <= b1[0] or b1[1] <= a1[0]):
+                named = None
+                break
+    if named and re.search(r"\btraditional electric operating companies\b", s):  # session 26023: Southern's companies together
+        named = None
     sts = [code for nm, code in STATES.items() if re.search(r"(?<!West )\b" + nm + r"\b(?! Power| Electric| Public| Energy| Gas| Utilities| Edison)", s)]
     par = ul.get(slug, {})
     pst = [x for x in par.get("states", "").split(";") if x]

@@ -1,9 +1,9 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,008 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 990 figures: asked 375, in study 43, under agreement 360, in service 24, not stated 188; and 18 "none named".
-   - Written internal under the data lock at 11:51 UTC. Validator PASS. All 769 of the generic reader's rows found again in the filing's text.
-2. **Utilities:** 52 parents on the list. 33 have rows (63 companies named); 18 name no large load with a figure; 1 not read.
+1. **Rows:** 1,007 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 989 figures: asked 375, in study 43, under agreement 359, in service 24, not stated 188; and 18 "none named".
+   - Written internal under the data lock at 11:55 UTC. Validator PASS. All 768 of the generic reader's rows found again in the filing's text.
+2. **Utilities:** 52 parents on the list. 33 have rows (60 companies named); 18 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
    - **Exelon:** asked 23,000 (30 October 2026); in study 16,000 (31 July 2025); under agreement 18,000, "committed data center pipeline" (6 May 2026); not stated 11,000, "high probability load" (30 October 2026).
@@ -30,6 +30,16 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 11:56 UTC
+
+- **C940-51, the utility of every row a company names, read whole; mend 40; the table written again** (table40):
+  - Read: the 106 rows of the 16 parents with more than one operating company whose utility the reader took from a company named (PG&E's chain 900 rows apart), each with its words (`runs/c940/whose_read.out`). 91 right.
+  - Not right, mended (12 rows): Alliant's "IPL's and WPL's ... 2.1 gigawatts" and "IPL and WPL ... 3 (later 3.4) gigawatts" were named to WPL; PPL's "LG&E and KU service territories ... 13.7 GW" (and its 11.6, 1.3, 14.7 and 12.8 GW) were named to KU; Southern's "traditional electric operating companies ... nine GWs" was named to Georgia Power, from the sentences before. Two companies named together and joined by "and" now give the figure to the parent, and so does Southern's phrase. Exelon's "18 GW Commitments" (12 February 2026), a Known limit named to ComEd, also falls to Exelon now.
+  - Made less precise: Alliant's "900 megawatts for the QTS Madison site" (7 November 2025), in the same sentence as "IPL and WPL", was WPL's and now falls to Alliant.
+  - Not right, not mended (Known limits): FPL's 8 GW named to Dominion Energy South Carolina; Tract's 1 GW named to BGE (30 October 2026); NorthWestern's Colstrip slide. Not sure: NextEra's "FPL Large Load Pipeline 1 GW" on the merger slide.
+  - 3 tests that fail before; mend 18's test, which held the LG&E and KU figure to KU, now holds it to PPL. 170 pass. Southern's Georgia Power row and its own row were the same figure: one row now (1,007).
+  - Table40: 1,007 rows, 768 found again, PASS. Written under the data lock at 11:54:54 to 11:54:59 UTC (sha256 in `runs/c940/table40.sha256`). Part F: 114 figures, 238 checks (Georgia Power's and Kentucky Utilities' rows moved to their parents). Part E's facts: Georgia's figures set beside SEC figures change with them (another figure 18, no SEC figure of the stage 71, the same figure 4).
 
 ## 11:52 UTC
 
@@ -404,7 +414,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
   - Check keys, and the method link.
 - **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
-- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 240 checks on table39, facts and links only):
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 238 checks on table40, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
   - EIA-861: 17 figures not yet served exceed the company's 2025 retail sales run every hour of the year; 24 do not.
@@ -425,7 +435,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 167 now, with mends 15 to 39).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 170 now, with mends 15 to 40).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
