@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:17 UTC
+
+- **C940-216, figures left out as "not load" (about 700) whose own next words say load or demand (`runs/c940/notload_ownnoun.py`, table117): 12; no load lost; no change.**
+  - 8 are not a utility's load: demand response (Avista's 40 MW, DTE's 350 MW), CMS's 2.5 GW of demand-side resources, and peaks (ERCOT's 152 GW and 159,000 MW, Oncor's 31 GW).
+  - 4 sit beside a generation word in the same sentence as a load figure of the same value, and the load figure is a row: CenterPoint's "~14 GWs of new large load requests" (a footnote of 28 July 2026, left out for "Natural Gas" in the footnote before; the 14 GW is a row three times), FirstEnergy's "Advancing discussions with 3 GW of potential load" (a row; the 3 GW left out is "RFP for 3 GW of turbines"), and Southern's "nine GWs of electric load" (a row, under agreement; the nine GWs left out is "nine GWs of which are new generation").
+
 ## 17:16 UTC
 
 - **C940-215, the 23 figures left out as another Fortis company's (`runs/c940/probe_ns/nottaken_fortis117.out`): Q7's full extent, now in Q7 and its Known limit.** All are in six of Fortis's 6-Ks (7 May 2025 to 3 November 2026), read for Central Hudson:
