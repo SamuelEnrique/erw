@@ -18,6 +18,8 @@ build is `runs/c940/table64/` (written) (not in git; `runs/c940/table64.build.ou
 
 ## State, newest first
 
+- 13:19 UTC (session 26023): Part E's next states, seven read first by robots and terms (NV, WA, MA, CT, OK, MS, NM;
+  rows 32 to 38; no figure); probe ceiling 130, 114 used; review C940-94. Next: AR, ID and UT robots, then the rest.
 - 13:15 UTC (session 26023): not-taken reads on table64: 134 "not load" beside a load word (C940-92, one miss to Known
   limits), 60 earlier values and 9 changes (C940-93, all rightly left out). Next: Part E's next states.
 - 13:14 UTC (session 26023): the 164 distinct figures left out as "no load word" read; mend 64 (Dominion's ESAs and

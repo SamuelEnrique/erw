@@ -33,6 +33,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 13:19 UTC
+
+- **C940-94, Part E's next states: seven where the parents' companies serve but no filing gives a figure** (ordered by the largest operating company's 2025 sales; 28 requests, 114 of a ceiling raised from 90 to 130 for these states; `docs/state/c940/part_e_sites.csv` rows 32 to 38, `part_e_requests.csv`):
+  - Not read: Nevada (puc.nv.gov disallows every agent), Connecticut (PURA's docket host disallows every agent), Massachusetts (the file room is a script application), New Mexico (no terms page linked; the docket host did not resolve).
+  - Washington, read: the notice of 28 July 2026 for Docket UE-260162 (large load interconnections and tariffs) says the state's investor-owned utilities "do not currently serve many large load customers". No MW.
+  - Mississippi, read: the release of 7 February 2025, the commission's approval of a special contract between Mississippi Power Company and Compass Datacenters Jan I, LLC (eight buildings in Lauderdale County, $10 billion over eight years). No MW.
+  - Oklahoma, read: the news list is drawn by script; nothing to read without an application.
+  - No robots file named an AI agent. No figure for the table or the commission sheet.
+
 ## 13:15 UTC
 
 - **C940-93, the figures left out as an earlier value or a change, read whole** (table64; `runs/c940/read_reason.py`; `runs/c940/read_earlier.out`, `read_change.out`; no change to the table):
