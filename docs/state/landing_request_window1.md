@@ -1711,3 +1711,11 @@ UTC: table76, 995 rows, 755 found again, PASS; sha256 in `runs/c940/table76.sha2
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-54 | `wip/c940-large-load` at f1d3f3082 or later | The same docs as C940-53 (which this row replaces), now on table77, with review C940-121 (eye read 40, mend 77), the opening's counts (997 rows; in study 46, in service 27) and the method note's sentence on lists after "Includes:" | chain 925's and 940's 221 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mends 78 and 79, under `lock.py run` at 14:14 and
+14:15 UTC: table78 (998 rows) and table79 (1,001 rows, 761 found again), each PASS; sha256 in
+`runs/c940/table78.sha256` and `table79.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-55 | `wip/c940-large-load` at 3a0992a00 or later | The same docs as C940-54 (which this row replaces), now on table79, with reviews C940-122 and C940-123 (eye read 41; the no-load-word figures read; mends 78 and 79), the opening's counts (1,001 rows; under agreement 366) and Exelon's under-agreement line moved, a Known limits line on ConEd's customer growth list, and the method note's sentences | chain 925's and 940's 225 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
