@@ -61,7 +61,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Robots allow: Maine (www.maine.gov; the case system has no robots file), Rhode Island, Hawaii (crawl delay 10, kept), Delaware's commission site, DC's site.
   - Not read: New Hampshire and Alaska (robots answered 403), Tennessee (connection reset), Hawaii's document system (robots request timed out), Delaware's DelaFile (User-agent * Disallow /, crawl delay 190), DC's eDocket (drawn by script).
   - Terms: Maine's content disclaimer and DMCA notice, Hawaii's disclaimer notice; neither gives a reuse rule.
-  - Part E's sheet now names 49 commissions: every state and DC but Nebraska and Vermont.
+  - Part E's sheet now names all 51 (50 states and DC). Nebraska and Vermont were added with no request: EIA-861 2025 shows no investor-owned utility in Nebraska, and Vermont's one, Green Mountain Power, has no SEC-filing parent the ERW knows of (rows 50 and 51).
 
 ## 13:26 UTC
 
