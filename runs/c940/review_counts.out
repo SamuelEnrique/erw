@@ -1,24 +1,24 @@
-                                    1021  table rows
-                                     399  table rows, status asked
+                                    1020  table rows
+                                     396  table rows, status asked
                                       41  table rows, status in study
-                                     363  table rows, status under agreement
+                                     364  table rows, status under agreement
                                       19  table rows, status in service
-                                     181  table rows, status not stated
+                                     182  table rows, status not stated
                                       18  table rows, status none named
                                       63  utilities named in rows with a figure
                                       33  parents with rows
                                       31  rows filed 2022 or 2023
-                                     972  rows filed 2024 to 2026
-                                     800  rows of the generic reader
-                                    1002  rows found again: yes
-                                     782  generic reader's rows found again in the kept text
+                                     971  rows filed 2024 to 2026
+                                     799  rows of the generic reader
+                                    1001  rows found again: yes
+                                     781  generic reader's rows found again in the kept text
                                        0  generic reader's rows not found again
                                       18  parents, coverage state none named
                                        1  parents, coverage state not read
                                       33  parents, coverage state rows
                                        0  parents with quarters listed and not read
                                     3910  documents read
-                                    1621  figures not taken
+                                    1622  figures not taken
                                     none  Duke Energy Corp: asked
                                     none  Duke Energy Corp: in study
 7600 MW, filed 2026-05-05, Duke Energy Corp  Duke Energy Corp: under agreement
@@ -102,7 +102,7 @@
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      28  rounds of mends to the reader (mend_reader.py is round 1)
+                                      29  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
     640 MW, not stated, filed 2022-01-12  Part D: Pinnacle West Capital Corp's first figure
@@ -128,6 +128,7 @@
                                       32  mend 26: rows of table25 not in table26
                                        2  mend 27: rows of table26 not in table27
                                        3  mend 28: rows of table27 not in table28
+                                       3  mend 29: rows of table28 not in table29
                                        8  rows of chain 900's readers whose first id repeats (the validator's block)
                               none named  coverage state of Central Hudson Gas & Electric Corp
                                 not read  coverage state of El Paso Electric Co
@@ -151,4 +152,5 @@
                                        5  tests of mend 26
                                        3  tests of mend 27
                                        2  tests of mend 28
-                                     143  tests passed (chain 925's and 940's)
+                                       2  tests of mend 29
+                                     145  tests passed (chain 925's and 940's)

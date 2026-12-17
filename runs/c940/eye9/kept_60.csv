@@ -1,5 +1,5 @@
 n,event_id,slug,filed,mw,status,stage_words,date_words,parties,state,load_kind,whose,verdict,note
-1,c925:65d541bc24b428d7,brighthorizon,2026-02-04,600,asked,opportunities,by 2030,Bright Horizon Energy Corp (Black Hills Corp's CIK),WY,data centers (the words after it),the company's,right,
+1,c925:65d541bc24b428d7,brighthorizon,2026-02-04,600,asked,opportunities,by 2030,Bright Horizon Energy Corp (Black Hills Corp's CIK),WY,data centers (the words after it),the company's,right,"graded again in session 26023 (stage_read S6): wrong, the load in the current plan is not an opportunity (mend 29); the count of this draw (46 of 60) is kept as it was read"
 2,c925:479ff8155cc82311,pinnacle,2022-09-12,640,not stated,,by 2035,Pinnacle West Capital Corp,AZ,data centers (the words before it),the company's,right,
 3,c925:11d6f5c9a77746bc,firstenergy,2026-10-27,4000,asked,negotiations,,FirstEnergy Corp,,large load; data centers not named in th,the company's,right,
 4,c925:b5608d7493e3cb5d,ameren,2025-08-04,1500,not stated,,by 2032,Ameren Corp,,large load; data centers not named in th,the company's,right,

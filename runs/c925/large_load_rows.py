@@ -52,6 +52,7 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
                         # session 26008: eye read 3
                         r"(?:load|service|supply|customer) (?:agreements?|contracts?|commitments?) (?:\w+ ){0,2}signed|\bload commitments?\b|"
                         r"\bcommitments from customers\b|"  # session 26023 (eye7 K30, AEP)
+                        r"\bcommitments with customer protections\b|"  # session 26023 (stage_read S30, Exelon)
                         r"\bcustomer agreements?\b|"  # session 26023 (notstated_scan N1, N2: AEP's 24 GW)
                         r"\(the [\"\u201c]?[A-Z][\w&.-]*(?: [A-Z][\w&.-]*)? (?:Contract|Agreement)[\"\u201d]?\)|"  # 26023 (N18: "(the \"Microsoft Contract\")")
                         r"under agreement|reached (?:an )?agreement|\bapproved and construction (?:started|underway|initiated)\b|entered into (?:an? |the )?(?:[\w-]+ ){0,2}agreements? with|\bsigned (?=in (?:19|20)\d\d|YTD)|"
@@ -661,6 +662,8 @@ def rows_of(rec, ops, ul, par):
             cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (T19, T20): a forecast (CenterPoint)
         if stage_basis == "the figure before it" and re.search(r"\bload forecast\b[^.;]{0,40}$", before, re.I):
             cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (eye10 K7): "load forecast, now expecting to energize 8 gigawatts"
+        if re.search(r"\bCurrent plan includes:?\s+Data center load of\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
+            cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (stage_read S5, S6): the plan's own load (Black Hills)
         if cls != "under agreement" and re.search(r"\bapproved\s+(?:~\s*)?$", before) and re.match(r"\s*(?:[\w&.-]+\s+){0,2}(?:agreement|contract)s?\b", after, re.I):
             cls, stage_words, stage_basis = "under agreement", "approved", "the sentence"  # 26023: "the approved 1.4 GW Oracle agreement" (DTE)
         date_words = year = ""

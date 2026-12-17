@@ -1,26 +1,26 @@
 # Chain 940: every figure of docs/reviews/review-2026-12-17-large-load.md, counted again from CSV files by runs/c940/review_counts.py; 'how' names the file and the count.
 figure,value,how
-table rows,1021,rows of runs/c940/table28/large_load_utility_filings.csv
-"table rows, status asked",399,by status
+table rows,1020,rows of runs/c940/table29/large_load_utility_filings.csv
+"table rows, status asked",396,by status
 "table rows, status in study",41,by status
-"table rows, status under agreement",363,by status
+"table rows, status under agreement",364,by status
 "table rows, status in service",19,by status
-"table rows, status not stated",181,by status
+"table rows, status not stated",182,by status
 "table rows, status none named",18,by status
 utilities named in rows with a figure,63,distinct parties of rows whose status is not 'none named'
 parents with rows,33,distinct x_slug of those rows
 rows filed 2022 or 2023,31,event_date's year
-rows filed 2024 to 2026,972,event_date's year
-rows of the generic reader,800,x_reader starts with runs/c925/large_load_rows.py
-rows found again: yes,1002,x_found_again == yes
-generic reader's rows found again in the kept text,782,runs/c940/table28.verify.out (verify_rows.py)
-generic reader's rows not found again,0,runs/c940/table28.verify.out (verify_rows.py)
+rows filed 2024 to 2026,971,event_date's year
+rows of the generic reader,799,x_reader starts with runs/c925/large_load_rows.py
+rows found again: yes,1001,x_found_again == yes
+generic reader's rows found again in the kept text,781,runs/c940/table29.verify.out (verify_rows.py)
+generic reader's rows not found again,0,runs/c940/table29.verify.out (verify_rows.py)
 "parents, coverage state none named",18,coverage.csv by state
 "parents, coverage state not read",1,coverage.csv by state
 "parents, coverage state rows",33,coverage.csv by state
 parents with quarters listed and not read,0,coverage.csv periodic_periods_not_read not empty
 documents read,3910,"coverage.csv documents_read, added over parents (a count of documents)"
-figures not taken,1621,rows of not_taken.csv
+figures not taken,1622,rows of not_taken.csv
 Duke Energy Corp: asked,none,no row of the company's own of this stage
 Duke Energy Corp: in study,none,no row of the company's own of this stage
 Duke Energy Corp: under agreement,"7600 MW, filed 2026-05-05, Duke Energy Corp",the latest filing's largest single figure of this stage; https://www.sec.gov/Archives/edgar/data/1326160/000132616026000022/er-20260331xearningsreleas.htm
@@ -104,7 +104,7 @@ Part F: checks,240,rows of docs/state/c940/part_f_check_sheet.csv
 "rows of Exelon's 'high probability load', status not stated",6,"the table, those words in measure, stage or text"
 AEP's Piketon campus figure 10400 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
 AEP's Piketon campus figure 800 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
-rounds of mends to the reader (mend_reader.py is round 1),28,"runs/c940/mend_reader*.py, a letter suffix the same round"
+rounds of mends to the reader (mend_reader.py is round 1),29,"runs/c940/mend_reader*.py, a letter suffix the same round"
 rounds of mends before table11,12,rounds 1 to 12
 Part D: Southern's under agreement by quarter filed,2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000,docs/state/c940/part_d_by_quarter.csv
 Part D: Pinnacle West Capital Corp's first figure,"640 MW, not stated, filed 2022-01-12",https://www.sec.gov/Archives/edgar/data/764622/000076462222000003/a2022januaryinvestordeck.htm
@@ -130,6 +130,7 @@ mend 25: rows of table24 not in table25,7,"runs/c940/table24 and table25 (not in
 mend 26: rows of table25 not in table26,32,"runs/c940/table25 and table26 (not in git), rows by parent, date, MW, status and measure words"
 mend 27: rows of table26 not in table27,2,"runs/c940/table26 and table27 (not in git), rows by parent, date, MW, status and measure words"
 mend 28: rows of table27 not in table28,3,"runs/c940/table27 and table28 (not in git), rows by parent, date, MW, status and measure words"
+mend 29: rows of table28 not in table29,3,"runs/c940/table28 and table29 (not in git), rows by parent, date, MW, status and measure words"
 rows of chain 900's readers whose first id repeats (the validator's block),8,"the id rule before session 26019, recomputed"
 coverage state of Central Hudson Gas & Electric Corp,none named,coverage.csv
 coverage state of El Paso Electric Co,not read,coverage.csv
@@ -153,4 +154,5 @@ tests of mend 25,3,"tests/test_session26020_c940_mend13.py, class TestMendTwenty
 tests of mend 26,5,"tests/test_session26020_c940_mend13.py, class TestMendTwentySix"
 tests of mend 27,3,"tests/test_session26020_c940_mend13.py, class TestMendTwentySeven"
 tests of mend 28,2,"tests/test_session26020_c940_mend13.py, class TestMendTwentyEight"
-tests passed (chain 925's and 940's),143,runs/c940/tests_final.out
+tests of mend 29,2,"tests/test_session26020_c940_mend13.py, class TestMendTwentyNine"
+tests passed (chain 925's and 940's),145,runs/c940/tests_final.out

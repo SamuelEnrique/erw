@@ -306,5 +306,17 @@ class TestMendTwentyEight(unittest.TestCase):  # session 26023, every "in study"
         self.assertEqual(r["17"]["status"], "in study")
 
 
+class TestMendTwentyNine(unittest.TestCase):  # session 26023, the weak "asked" rows read (runs/c940/stage_read_asked_weak.out)
+    def test_commitments_with_customer_protections(self):  # Exelon's slides of 12 February 2026 (S30)
+        r, _ = read(find("exelon", "18 GW Commitments with Customer Protections", filed="2026-02-12"))
+        self.assertEqual(r["18"]["status"], "under agreement")
+
+    def test_the_load_in_the_current_plan_is_not_an_opportunity(self):  # Black Hills's slides (S5, S6)
+        r, _ = read(find("brighthorizon", "Current plan includes: Data center load of 600 MW", filed="2026-02-04"))
+        self.assertEqual(r["600"]["status"], "not stated")
+        r, _ = read(find("brighthorizon", "Current Plan Includes: Data center load of 500 MW", filed="2025-11-05"))
+        self.assertEqual(r["500"]["status"], "not stated")
+
+
 if __name__ == "__main__":
     unittest.main()
