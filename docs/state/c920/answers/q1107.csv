@@ -1,5 +1,5 @@
 # Chain 920, q1107: Of the gas generators that can switch to oil, how many can switch while running, in EIA's list of October 2026, and in which state the most?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:49:14Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:52:09Z
 # Careful: Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. Generators on EIA-860's multifuel Operable sheet whose first energy source is natural gas; nameplate MW. 'Can switch' is EIA's 'switch between oil and natural gas' Y; 'while running' its 'switch when operating' Y.
 # eia860_multifuel_generators: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
 # eia860_multifuel_generators: Source: eia:eia860:multifuel U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_5_Multifuel_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T00:49:14Z",
+ "built": "2026-12-17T00:52:09Z",
  "tables": {
   "gfz_kp_index_3h": [
    "# Retrieved: 20261023T233741Z (UTC) by warehouse/connectors/gfz_kp_index.py; the file retrieved 2026-10-23T23:17:02Z",
@@ -403,6 +403,7 @@
     "m860_AZ_mw": 6887.8,
     "m860_AZ_mwh": 25019.6,
     "m860_AZ_hours": 3.63245158105636,
+    "m860_states": 43,
     "m860_us_mw": 56772.2,
     "m860_us_mwh": 156494.1,
     "top1_state": "CA",
@@ -541,6 +542,7 @@
     "m860_TX_old_mw": 15472.4,
     "m860_TX_all_mw": 84135.0,
     "m860_TX_old_pct": 18.38996850300113,
+    "m860_states": 50,
     "m860_us_old_mw": 82623.79999999999,
     "m860_us_all_mw": 583402.5,
     "m860_us_old_pct": 14.162400743911792,
@@ -574,6 +576,7 @@
     "top3_state": "NV",
     "top3_mw": 4100.0,
     "top3_projects": 4,
+    "psh_states": 20,
     "top1_share_pct": 43.38410380823887,
     "permit_issued_exemption_mw": 0.236,
     "permit_issued_exemption_projects": 1,

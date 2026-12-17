@@ -1,5 +1,5 @@
 # Chain 920, q1115: How large was the typical large solar project built in 2025, against those built in 2015?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:49:14Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:52:09Z
 # Careful: Answered in part: LBNL's utility-scale solar data (its update of 2025) ends with projects that began commercial operation in 2024. PV projects only, MW AC; the typical project is the median, its middle one.
 # lbnl_solar_projects: Retrieved: 20261023T111104Z (UTC) by warehouse/connectors/lbnl_solar_projects.py; the data file retrieved 2026-10-23T08:30:21Z, last modified 2025-10-15T19:03:15Z
 # lbnl_solar_projects: Source: lbnl:solar_projects Lawrence Berkeley National Laboratory, Utility-Scale Solar, 2025 Data Update (October 2025), https://eta-publications.lbl.gov/publications/us-utility-scale-solar-2025-data

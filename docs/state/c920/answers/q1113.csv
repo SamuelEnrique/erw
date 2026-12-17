@@ -1,5 +1,5 @@
 # Chain 920, q1113: Which state has the most pumped storage hydropower in development, in Oak Ridge National Laboratory's list of 2026?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:49:14Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:52:09Z
 # Careful: Oak Ridge National Laboratory's US hydropower development pipeline (2026), the pumped storage projects, MW as proposed; most hold a preliminary permit, which reserves a site for study and is not a decision to build. Beside it, EIA-860M's pumped storage running in October 2026, nameplate MW.
 # ornl_hydropower_pipeline: Retrieved: 20261023T083511Z (UTC) by warehouse/connectors/ornl_hydro_pipeline.py; the workbook retrieved 2026-10-23T08:33:21Z, last modified 2026-04-20T17:05:22Z
 # ornl_hydropower_pipeline: Source: ornl:hydro_pipeline M.M. Johnson and R. Uria-Martinez, U.S. Hydropower Development Pipeline Data, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/HMR_PipelineFY26/3025030, https://hydrosource.ornl.gov/data/datasets/us-hydropower-development-pipeline-data-2026/
@@ -9,25 +9,45 @@
 # eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
 table,entity,variable,ts_utc,value,role,label
 ornl_hydropower_pipeline,ornl_hydro_pipeline:CA,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,25748.286,MW by state,CA
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CA,"projects, pumped storage",2026-04-20T00:00:00Z,19.0,projects by state,CA
 ornl_hydropower_pipeline,ornl_hydro_pipeline:AZ,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,6415.0,MW by state,AZ
+ornl_hydropower_pipeline,ornl_hydro_pipeline:AZ,"projects, pumped storage",2026-04-20T00:00:00Z,5.0,projects by state,AZ
 ornl_hydropower_pipeline,ornl_hydro_pipeline:NV,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,4100.0,MW by state,NV
+ornl_hydropower_pipeline,ornl_hydro_pipeline:NV,"projects, pumped storage",2026-04-20T00:00:00Z,4.0,projects by state,NV
 ornl_hydropower_pipeline,ornl_hydro_pipeline:NM,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,3550.0,MW by state,NM
+ornl_hydropower_pipeline,ornl_hydro_pipeline:NM,"projects, pumped storage",2026-04-20T00:00:00Z,4.0,projects by state,NM
 ornl_hydropower_pipeline,ornl_hydro_pipeline:WY,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,2871.0,MW by state,WY
+ornl_hydropower_pipeline,ornl_hydro_pipeline:WY,"projects, pumped storage",2026-04-20T00:00:00Z,5.0,projects by state,WY
 ornl_hydropower_pipeline,ornl_hydro_pipeline:OR,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,2861.3,MW by state,OR
+ornl_hydropower_pipeline,ornl_hydro_pipeline:OR,"projects, pumped storage",2026-04-20T00:00:00Z,6.0,projects by state,OR
 ornl_hydropower_pipeline,ornl_hydro_pipeline:UT,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,2300.0,MW by state,UT
+ornl_hydropower_pipeline,ornl_hydro_pipeline:UT,"projects, pumped storage",2026-04-20T00:00:00Z,5.0,projects by state,UT
 ornl_hydropower_pipeline,ornl_hydro_pipeline:WA,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,2000.0,MW by state,WA
+ornl_hydropower_pipeline,ornl_hydro_pipeline:WA,"projects, pumped storage",2026-04-20T00:00:00Z,3.0,projects by state,WA
 ornl_hydropower_pipeline,ornl_hydro_pipeline:OH,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,1500.0,MW by state,OH
+ornl_hydropower_pipeline,ornl_hydro_pipeline:OH,"projects, pumped storage",2026-04-20T00:00:00Z,1.0,projects by state,OH
 ornl_hydropower_pipeline,ornl_hydro_pipeline:PA,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,1500.0,MW by state,PA
+ornl_hydropower_pipeline,ornl_hydro_pipeline:PA,"projects, pumped storage",2026-04-20T00:00:00Z,4.0,projects by state,PA
 ornl_hydropower_pipeline,ornl_hydro_pipeline:CO,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,1350.0,MW by state,CO
+ornl_hydropower_pipeline,ornl_hydro_pipeline:CO,"projects, pumped storage",2026-04-20T00:00:00Z,3.0,projects by state,CO
 ornl_hydropower_pipeline,ornl_hydro_pipeline:OK,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,1200.0,MW by state,OK
+ornl_hydropower_pipeline,ornl_hydro_pipeline:OK,"projects, pumped storage",2026-04-20T00:00:00Z,1.0,projects by state,OK
 ornl_hydropower_pipeline,ornl_hydro_pipeline:GA,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,1000.0,MW by state,GA
+ornl_hydropower_pipeline,ornl_hydro_pipeline:GA,"projects, pumped storage",2026-04-20T00:00:00Z,1.0,projects by state,GA
 ornl_hydropower_pipeline,ornl_hydro_pipeline:MN,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,666.0,MW by state,MN
+ornl_hydropower_pipeline,ornl_hydro_pipeline:MN,"projects, pumped storage",2026-04-20T00:00:00Z,1.0,projects by state,MN
 ornl_hydropower_pipeline,ornl_hydro_pipeline:VA,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,650.0,MW by state,VA
+ornl_hydropower_pipeline,ornl_hydro_pipeline:VA,"projects, pumped storage",2026-04-20T00:00:00Z,1.0,projects by state,VA
 ornl_hydropower_pipeline,ornl_hydro_pipeline:ME,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,500.0,MW by state,ME
+ornl_hydropower_pipeline,ornl_hydro_pipeline:ME,"projects, pumped storage",2026-04-20T00:00:00Z,1.0,projects by state,ME
 ornl_hydropower_pipeline,ornl_hydro_pipeline:MT,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,400.0,MW by state,MT
+ornl_hydropower_pipeline,ornl_hydro_pipeline:MT,"projects, pumped storage",2026-04-20T00:00:00Z,1.0,projects by state,MT
 ornl_hydropower_pipeline,ornl_hydro_pipeline:KY,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,308.0,MW by state,KY
+ornl_hydropower_pipeline,ornl_hydro_pipeline:KY,"projects, pumped storage",2026-04-20T00:00:00Z,1.0,projects by state,KY
 ornl_hydropower_pipeline,ornl_hydro_pipeline:WV,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,230.0,MW by state,WV
+ornl_hydropower_pipeline,ornl_hydro_pipeline:WV,"projects, pumped storage",2026-04-20T00:00:00Z,1.0,projects by state,WV
 ornl_hydropower_pipeline,ornl_hydro_pipeline:ID,"capacity_mw, pumped storage",2026-04-20T00:00:00Z,200.0,MW by state,ID
+ornl_hydropower_pipeline,ornl_hydro_pipeline:ID,"projects, pumped storage",2026-04-20T00:00:00Z,1.0,projects by state,ID
 ornl_hydropower_pipeline,ornl_hydro_pipeline:PSH,"capacity_mw, issued_exemption",2026-04-20T00:00:00Z,0.236,MW by permit status,issued_exemption
 ornl_hydropower_pipeline,ornl_hydro_pipeline:PSH,"capacity_mw, issued_license",2026-04-20T00:00:00Z,3293.3,MW by permit status,issued_license
 ornl_hydropower_pipeline,ornl_hydro_pipeline:PSH,"capacity_mw, issued_preliminary_permit",2026-04-20T00:00:00Z,47402.0,MW by permit status,issued_preliminary_permit

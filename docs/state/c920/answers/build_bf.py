@@ -298,8 +298,10 @@ def main():
     g2 = G.groupby("state")[["c", "e"]].sum()
     for s_ in ("CA", "TX", "AZ"):
         set_("q1108", f, f"m860_{s_}_mw", float(g2.loc[s_, "c"])); set_("q1108", f, f"m860_{s_}_mwh", float(g2.loc[s_, "e"])); set_("q1108", f, f"m860_{s_}_hours", float(g2.loc[s_, "e"] / g2.loc[s_, "c"]))
+    for s_ in sorted(g2.index):
         rows.append(row(T3, "eia860m:batteries:" + s_, "nameplate_mw", "2026-10-01T00:00:00Z", g2.loc[s_, "c"], "battery MW running, October 2026", s_))
         rows.append(row(T3, "eia860m:batteries:" + s_, "energy_capacity_mwh", "2026-10-01T00:00:00Z", g2.loc[s_, "e"], "battery MWh running, October 2026", s_))
+    set_("q1108", f, "m860_states", int(len(g2)))
     set_("q1108", f, "m860_us_mw", float(G.c.sum())); set_("q1108", f, "m860_us_mwh", float(G.e.sum()))
     A["q1108"]["tables"].append(T3)
     A["q1108"]["careful"] += " Beside it, EIA-860M's batteries running in October 2026 (technology Batteries), nameplate MW and energy MWh, for California, Texas and Arizona."
@@ -411,8 +413,10 @@ def main():
     Go = G[G.oy <= 1975]; a2 = G.groupby("state").c.sum(); o2 = Go.groupby("state").c.sum()
     for s_ in ("NY", "TX"):
         set_("q1112", f, f"m860_{s_}_old_mw", float(o2[s_])); set_("q1112", f, f"m860_{s_}_all_mw", float(a2[s_])); set_("q1112", f, f"m860_{s_}_old_pct", 100 * float(o2[s_]) / float(a2[s_]))
-        rows.append(row(T3, "eia860m:natural_gas:" + s_, "nameplate_mw, on line 1975 or before", "2026-10-01T00:00:00Z", o2[s_], "MW running October 2026, on line 1975 or before", s_))
+    for s_ in sorted(a2.index):
+        rows.append(row(T3, "eia860m:natural_gas:" + s_, "nameplate_mw, on line 1975 or before", "2026-10-01T00:00:00Z", float(o2.get(s_, 0.0)), "MW running October 2026, on line 1975 or before", s_))
         rows.append(row(T3, "eia860m:natural_gas:" + s_, "nameplate_mw, all", "2026-10-01T00:00:00Z", a2[s_], "MW running October 2026, all", s_))
+    set_("q1112", f, "m860_states", int(len(a2)))
     set_("q1112", f, "m860_us_old_mw", float(Go.c.sum())); set_("q1112", f, "m860_us_all_mw", float(G.c.sum())); set_("q1112", f, "m860_us_old_pct", 100 * float(Go.c.sum()) / float(G.c.sum()))
     set_("q1112", f, "m860_NY_old_ng_primary_mw", float(Go[(Go.state == "NY") & (Go.energy_source == "NG")].c.sum()))
     e2 = S(read(T, usecols=["geo", "capacity_mw", "x_needs_sheet", "x_fuels", "x_online_year", "x_plant_type"]), ["geo", "x_needs_sheet", "x_fuels", "x_plant_type"])
@@ -443,6 +447,8 @@ def main():
         set_("q1113", f, f"top{i + 1}_state", k); set_("q1113", f, f"top{i + 1}_mw", float(st.loc[k, "sum"])); set_("q1113", f, f"top{i + 1}_projects", int(st.loc[k, "count"]))
     for k in o:
         rows.append(row(T, "ornl_hydro_pipeline:" + k, "capacity_mw, pumped storage", "2026-04-20T00:00:00Z", st.loc[k, "sum"], "MW by state", k))
+        rows.append(row(T, "ornl_hydro_pipeline:" + k, "projects, pumped storage", "2026-04-20T00:00:00Z", st.loc[k, "count"], "projects by state", k))
+    set_("q1113", f, "psh_states", int(len(o)))
     set_("q1113", f, "top1_share_pct", 100 * f["top1_mw"] / f["psh_mw"])
     d2 = S(read(T, usecols=["capacity_mw", "project_type", "permit_status"]), ["project_type", "permit_status"])
     d2 = d2[d2.project_type == "PSH"].copy(); d2["k"] = d2.permit_status.str.lower().str.replace(" ", "_", regex=False)
