@@ -36,6 +36,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:30 UTC
+
+- **C940-221, the builder's other drop for chain 900's readers, checked as C940-220 found PG&E's (`runs/c940/nwe_generic_dropped.py`, table119): none lost; no change.** The builder drops the generic reader's rows from documents chain 900's readers read: all of NorthWestern's (its sentences are read again from chain 900's file), and Exelon's and FirstEnergy's where chain 900 took the same MW. All 60 such rows have a table row of the same document and MW.
+
 ## 17:29 UTC
 
 - **C940-220, eye read 64 (table117, seed 94064, `runs/c940/eye64/`) and mends 118 and 119** (table119: 978 rows, 738 found again, 0 failed; 314 tests pass; waits for the lock):
