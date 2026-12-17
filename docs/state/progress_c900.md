@@ -331,6 +331,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 19:15 No row to land; waiting.
 - 20:21 **Landing AK pushed** (docs only: the review page's update on the missed run, and these notes): `task/c900-land-41` and `wip/c900-land41b` at `526db461c`, run 50142828503. Checks: held_public nothing new; tests 1,122 passed, 58 skipped; scv 0; freeze 0; 0 em dashes. Before snapshot c900-before-land41: 29 pages, 0 failed.
 - 20:26 **Landing AK landed:** merge `f7c5a673e` (run 50142828503, checks passed 20:22), Vercel success 20:25:45; after snapshot c900-after-land41 against c900-before-land41: 29 pages, 0 differences (expected). erw-land3 removed; the main checkout fast-forwarded to main (untracked files only there).
+- 20:51 No row to land; waiting (the data machine's next run 18 December, 17:00 UTC).
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
