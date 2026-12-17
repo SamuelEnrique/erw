@@ -41,12 +41,12 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - One fault in those 17: FirstEnergy's 11,130 MW, and February's 6,115 MW, are "long-term pipeline demand (beyond 2029F)". Both were dated 2029, because `runs/c925/build_table.py` took any "20XXF" in the measure as the service year.
   - Mend 59: "beyond 2029F" stays as the date words and names no year. 2 rows' year now blank, nothing else changed. 1 test that fails before; 198 pass.
   - Table59: 997 rows, 758 found again, PASS. Written under the data lock at 12:51:48 to 12:51:53 UTC. The sheets change only in their headers.
-  - With eye read 17, all 221 of chain 900's readers' rows are now read: 176 by the cell check, the rest (Exelon's 29, NorthWestern's 16) in read 17 or below. Exelon's and NorthWestern's are prose only, so a cell check does not apply; 10 of their 45 were in read 17.
+  - Of chain 900's readers' 221 rows, 176 are now checked against their cells. Of the other 45 (Exelon's 29, NorthWestern's 16), 7 were read in read 17 and 38 remain to read. Exelon's and NorthWestern's are prose only, so a cell check does not apply; 7 of their 45 were in read 17 (corrected at 12:52 UTC from 10).
 
 ## 12:49 UTC
 
 - **C940-81, eye read 17: 60 of chain 900's readers' 221 rows** (FirstEnergy's, Exelon's and PG&E's decks, NorthWestern's request sentences; seed 94017; `runs/c940/eye_c900.py`, `runs/c940/eye17/kept_c900.csv`; no change):
-  - 60 of 60 right against the deck's own text. 44 FirstEnergy, 6 PG&E, 6 Exelon, 4 NorthWestern.
+  - 60 of 60 right against the deck's own text. 47 FirstEnergy, 6 PG&E, 4 Exelon, 3 NorthWestern (corrected at 12:52 UTC from 44, 6, 6 and 4, counts written without the file; counted in `runs/c940/eye17/kept_c900.csv`).
   - FirstEnergy's state tables: each row's state, stage (Contracted or Pipeline) and column year match. The Q3 2026 deck's last column is 2036F, not 2035F, and is kept as 2036 (12 rows).
   - Exelon, 30 October 2026: Mid-Atlantic's ~9 GW is in the row "Within current or future cluster studies", which with ComEd's ~14 GW makes the "Future Pipeline ~23 GW". Asked.
   - NorthWestern's 1,250 MW and 1,500 MW are named to development agreements, with electric service agreements still to be signed. They are under agreement as the method reads it.

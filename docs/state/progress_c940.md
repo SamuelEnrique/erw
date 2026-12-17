@@ -20,7 +20,7 @@ build is `runs/c940/table59/` (written) (not in git; `runs/c940/table59.build.ou
 
 - 12:52 UTC (session 26023): eye read 18, chain 900's FirstEnergy and PG&E rows checked against their cells by machine
   (159 of 176 agree, 17 prose read by eye); mend 59 (build_table: "beyond 2029F" names no year; 2 rows); 198 pass;
-  table59 written under the lock at 12:51 UTC; review C940-82; landing row C940-42. Next: the 35 Exelon and
+  table59 written under the lock at 12:51 UTC; review C940-82; landing row C940-42. Next: the 38 Exelon and
   NorthWestern rows not in read 17, read by eye (the last of chain 900's rows).
 - 12:49 UTC (session 26023): eye read 17, 60 of chain 900's readers' 221 rows (60 right). Review C940-81. Next: eye
   read 18, the other 161 of those rows in three draws.
