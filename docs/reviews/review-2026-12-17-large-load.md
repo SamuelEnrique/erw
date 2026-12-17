@@ -34,6 +34,27 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:13 UTC
+
+- **C940-144, the state and grid read against EIA-861, and mend 96** (table95 and table96 as built):
+  - States outside the parent's own EIA-861 states (`runs/c940/state_outside_parent.out`): 92 rows. All are right:
+    - Sempra's Oncor rows in TX (81) and CenterPoint Houston Electric's in TX (10): wires companies with no retail sales, so EIA-861 lists no state for them under the parent;
+    - Dominion's "8 GW of large load at FPL" in FL;
+    - NextEra's "15 GW large load hubs" named Virginia in the merged deck.
+  - State against grid (`runs/c940/grid_vs_state.out`): no pair that cannot be. 84 rows had a state but no grid, where the parent has more than one balancing authority and the sentence names none.
+  - **Mend 96:** such a row now takes the balancing authority of the parent's operating companies in its state, when EIA-861 gives them exactly one. The basis reads "the parent's companies in the state, their one balancing authority in EIA-861". Not for another body's figure, and not when the companies in the state have several (Montana-Dakota Utilities: MISO, SWPP and WACM, so MDU's ND and SD rows keep none).
+    - Rows changed: 84, all gaining a grid:
+      - NorthWestern, Montana, NWMT (68);
+      - Black Hills, Wyoming, WACM (8) and Colorado, PSCO (1);
+      - AES, Ohio, PJM (4);
+      - PPL, Kentucky, LGEE (2);
+      - CenterPoint, Texas, ERCOT (1).
+    - The first draft gave PJM to the merged NextEra and Dominion pipeline's 130 GW, another body's figure; the guard took it back.
+  - Rows whose one named state stands before another figure, which stands before the row's own (`runs/c940/state_before_other_fig.out`): 28. 27 are right: Oncor's, CMS's, FirstEnergy's and WEC's slides name the state once for every item.
+    - Not right, Known limits (1): Black Hills's "Battery storage for Colorado emission reduction requirements (50 MW in 2027) Minimal investment to serve 600 MW of data center demand" (4 February 2026) gives the 600 MW CO, and now PSCO; the load is Wyoming's. A rule wide enough to catch it would change the 27 right rows.
+  - Tests: three in `TestMendNinetySix`; one fails on the reader before the mend. 263 tests pass; the tree-walking tests give 40 passed, 6 skipped.
+  - Table96 is built and verified (1,002 rows; all 762 found again, 0 failed). It waits for the lock.
+
 ## 15:09 UTC
 
 - **C940-143, eye read 47 and mend 95** (table94 as built, seed 94047, the whole table; `runs/c940/eye47/`):
@@ -1386,6 +1407,8 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
 
 ## Known limits
+
+- A slide that runs its items together can give a figure the state of the item before it: Black Hills's 600 MW of data center demand (4 February 2026) takes CO from "Battery storage for Colorado emission reduction requirements (50 MW in 2027)" (C940-144).
 
 - Slides whose text runs together can give a figure another bullet's stage (eye read 6: Sempra's 26 GW by 2040, Oncor's 15 GW chart), or another column's date and kind (eye read 14 K6: Oncor's "Facilities in queue range in size from 300 MW to 2.6 GW" dated "in 2023" from Tyler's growth). The row keeps its address.
 - A chart's values with no label in the text are read by the words nearest them, which may not be theirs: Oncor's "15 GW 25 GW interconnection and premise count" (Sempra's deck of 6 August 2024) reads 15 GW asked, and CMS's "Switch Data Center Ford Blue Oval (In Plan) 900 MW" (30 October 2025) reads 900 MW asked without saying whose it is. No other deck repeats either chart in words (eye read 22 K25 and K44, not sure).
