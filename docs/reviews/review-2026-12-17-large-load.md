@@ -34,6 +34,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:03 UTC
+
+- **C940-167, sentences the extract left out for want of a key word; no change** (`runs/c940/unkeyed_sentences.py`, `runs/c940/probe_ns/unkeyed_sentences.out`):
+  - The saved text of every document read again for sentences with a MW or GW figure, "load" or "demand", and an agreement, contract, pipeline or request word, but no generation word, that neither name large load by the extract's key words nor follow a sentence that does: 51 sentences, 15 companies.
+  - 1 is a large load the table lacks: ALLETE's 10-K for 2021, "Minnesota Power could supply between 45 MW and 50 MW of load under a 10-year power supply contract with PolyMet that would begin upon start-up of operations." Added to Known limits; the extract's key words are not widened for one sentence, as that would change what every document gives.
+  - 2 are Fortis's report of TEP's 300 MW data-center agreement, which the reader leaves to TEP's own filings (another Fortis company's). The other 48 are thresholds (ALLETE's "10 MW or more of customer load", Ameren Missouri's and Idaho Power's tariff terms), DTE's MIGreenPower subscriptions, curtailment contracts, wholesale supply, purchases and transmission contracts.
+
 ## 16:02 UTC
 
 - **C940-166, figures the reader could not see; mend 110** (`runs/c940/unseen_figures.py`, `runs/c940/unseen_sentences.py`):
@@ -1639,6 +1646,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## Known limits
 
 
+- A large customer's load named only by the customer, with none of the extract's key words in its sentence or the two before, is not in the extract: ALLETE's 10-K for 2021, "between 45 MW and 50 MW of load under a 10-year power supply contract with PolyMet" (C940-167, which found no other in the saved text by its load and agreement words).
 - Data-center words of the next item on a slide can give a figure its kind when they lie within 40 characters of the figure's own "large load" words: FirstEnergy's "~95GWs in large load studies Cumulative Data Center Demand" (30 July 2025) reads data centers; CenterPoint's "7.5GWs 50% load growth Now expected TWO years faster than initial forecast Data center load" (19 February 2026), with no "large load" words, does too (C940-163).
 - Two items of one chart or slide with the same value can be one row: the repeat rule joins a figure a document gives twice, and a chart that sets its labels apart from its values cannot say the two are different (Oncor's crypto and utility 3 GW of 3 March 2025; CMS's two "100 MW signed YTD"; C940-151). Oncor's "Active Requests Load" table, whose rows carry their labels, is read row by row.
 
