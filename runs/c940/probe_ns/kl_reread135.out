@@ -1,0 +1,109 @@
+[3] 2026-11-06 3200: wec 8-K not stated <|> st=WI who=WEC Energy Group Inc kind=<large load; data centers not named in th> body=the company's
+[3] 2026-11-06 1300: wec 8-K not stated <|> st=WI who=WEC Energy Group Inc kind=<data centers (the words after it)> body=the company's
+[3] 2026-11-06 1300: wec 8-K not stated <|> st=WI who=WEC Energy Group Inc kind=<large load; data centers not named in th> body=the company's
+[3] 2026-12-04 3200: wec 8-K not stated <|> st=WI who=WEC Energy Group Inc kind=<large load; data centers not named in th> body=the company's
+[3] 2026-12-04 1300: wec 8-K not stated <|> st=WI who=WEC Energy Group Inc kind=<large load; data centers not named in th> body=the company's
+[3] 2026-12-04 1300: wec 8-K not stated <|> st=WI who=WEC Energy Group Inc kind=<data centers (the words after it)> body=the company's
+[3] 2026-11-05 1400: dte 8-K under agreement <approved and in plan|the sentence> st=MI who=DTE Energy Co kind=<data centers (the words before it)> body=the company's
+[3] 2026-11-05 1400: dte 8-K under agreement <agreement approved|the sentence> st=MI who=DTE Electric Company kind=<large load; the text read before it name> body=the company's
+[3] 2026-11-05 1400: evergy 8-K asked <letter of intent|the sentence> st=- who=Evergy Inc kind=<large load; data centers not named in th> body=the company's
+[5] 2025-07-30 95000: firstenergy 8-K in study <studies|the sentence> st=- who=FirstEnergy Corp kind=<data centers (the words after it)> body=the company's
+[5] 2026-02-19 7500: centerpoint 8-K under agreement <Under Construction|the figure before > st=- who=CenterPoint Energy Inc kind=<data centers (the words after it)> body=the company's
+[6] 2025-03-03 3000: sempra 8-K asked <Requests|the sentence> st=TX who=Oncor Electric Delivery kind=<not data centers (the label right before> body=the company's
+[7] 2026-02-04 600: brighthorizon 8-K asked <pipeline|the figure before > st=WY who=Bright Horizon Energy Corp ( kind=<data centers (the words after it)> body=the company's
+[7] 2026-02-04 600: brighthorizon 8-K asked <pipeline|the sentence> st=- who=Bright Horizon Energy Corp ( kind=<data centers (the words after it)> body=the company's
+[8] 2024-08-06 15000: sempra 8-K asked <requests|the sentence> st=TX who=Oncor Electric Delivery kind=<data centers (the words before it)> body=the company's
+[8] 2024-08-06 24000: sempra 8-K asked <Opportunities|the figure before > st=TX who=Oncor Electric Delivery kind=<data centers (the words before it)> body=another body's, by the sentenc
+[8] 2024-08-06 2600: NO ROW
+[8] 2024-08-06 300: NO ROW
+[8] 2024-04-02 26000: sempra 8-K not stated <|> st=TX who=Oncor Electric Delivery kind=<large load; the sentence names data cent> body=the company's
+[8] 2026-04-23 4200: centerpoint 8-K under agreement <Committed|the sentence> st=- who=CenterPoint Energy Inc kind=<large load; the sentence names data cent> body=the company's
+[8] 2026-04-23 2500: NO ROW
+[8] 2026-04-23 3500: centerpoint 8-K under agreement <under construction|the sentence> st=- who=CenterPoint Energy Inc kind=<large load; the sentence names data cent> body=the company's
+[8] 2026-04-23 5000: NO ROW
+[8] 2026-04-23 4500: NO ROW
+[8] 2025-08-05 9400: pseg 8-K asked <inquiries|the sentence> st=NJ who=Public Service Elec & Gas Co kind=<large load; the sentence names data cent> body=the company's
+[9] 2025-10-30 900: cms 8-K asked <Pipeline|the figure before > st=MI who=CMS Energy Corp kind=<data centers (the words before it)> body=the company's
+[10] 2026-11-05 47: coned 8-K not stated <|> st=- who=Consolidated Edison Inc kind=<not data centers (the text read before i> body=the company's
+[10] 2026-11-05 50: NO ROW
+[10] 2026-11-05 166: NO ROW
+[11] 2024-11-08 17500: firstenergy 8-K in study <studies|the sentence> st=- who=FirstEnergy Corp kind=<data centers (the words after it)> body=the company's
+[11] 2024-11-08 30000: firstenergy 8-K in study <studies|the sentence> st=OH who=FirstEnergy Corp kind=<data centers (the words after it)> body=the company's
+[12] 2026-05-18 132000: dominion 8-K asked <Pipeline|the sentence> st=- who=Dominion Energy Inc kind=<large load; data centers not named in th> body=another body's, by the sentenc
+[12] 2026-05-18 21000: dominion 8-K asked <Pipeline|the figure before > st=- who=Dominion Energy Inc kind=<large load; data centers not named in th> body=another body's, by the sentenc
+[12] 2026-05-18 48500: NO ROW
+[12] 2026-05-18 60000: NO ROW
+[12] 2026-05-18 51000: dominion 8-K asked <Pipeline|the figure before > st=- who=Virginia Electric & Power Co kind=<large load; data centers not named in th> body=the company's
+[12] 2026-05-18 130000: dominion 8-K asked <opportunities|the sentence> st=- who=Dominion Energy Inc kind=<large load; data centers not named in th> body=another body's, by the sentenc
+[12] 2026-05-18 130000: dominion 8-K asked <opportunity|the sentence> st=VA who=Dominion Energy Inc kind=<large load; data centers not named in th> body=another body's, by the sentenc
+[12] 2026-05-18 130000: nextera 8-K asked <opportunities|the sentence> st=- who=NextEra Energy Inc kind=<large load; data centers not named in th> body=another body's, by the sentenc
+[12] 2026-05-18 130000: nextera 8-K asked <opportunity|the sentence> st=- who=Florida Power & Light Co kind=<data centers (the words after it)> body=another body's, by the sentenc
+[15] 2026-02-26 5000: sempra 8-K asked <Active Requests Load|the table's headin> st=TX who=Oncor Electric Delivery kind=<not data centers (the label right before> body=the company's
+[16] 2026-07-28 6400: firstenergy 8-K under agreement <contracted|the sentence> st=- who=FirstEnergy Corp kind=<large load; the sentence names data cent> body=the company's
+[16] 2026-07-28 6400: firstenergy 8-K under agreement <Contracted|the sentence> st=- who=FirstEnergy Corp kind=<large load; the text read before it name> body=the company's
+[17] 2026-10-27 6000: firstenergy 8-K asked <Pipeline|the figure before > st=WV who=FirstEnergy Corp kind=<large load; the sentence names data cent> body=the company's
+[18] 2025-05-01 12000: exelon 8-K in study <cluster|the reader's measu> st=IL who=Commonwealth Edison Co kind=<large load; data centers not named in th> body=the company's (its own deck)
+[18] 2025-07-31 11000: exelon 8-K in study <cluster|the reader's measu> st=IL who=Commonwealth Edison Co kind=<large load; data centers not named in th> body=the company's (its own deck)
+[19] 2026-04-23 7500: centerpoint 8-K under agreement <Committed|the figure before > st=- who=CenterPoint Energy Inc kind=<large load; the sentence names data cent> body=the company's
+[19] 2026-04-23 12200: centerpoint 8-K under agreement <committed|the sentence> st=TX who=CenterPoint Houston Electric kind=<large load; the sentence names data cent> body=the company's
+[19] 2026-04-23 12200: centerpoint 8-K under agreement <Committed|the figure before > st=- who=CenterPoint Energy Inc kind=<large load; the sentence names data cent> body=the company's
+[23] 2026-08-06 17000: sempra 8-K in study <studied|the sentence> st=TX who=Oncor Electric Delivery kind=<large load; data centers not named in th> body=the company's
+[23] 2026-08-06 17000: sempra 8-K in study <studied|the sentence> st=TX who=Oncor Electric Delivery kind=<large load; data centers not named in th> body=the company's
+[23] 2026-08-06 17000: sempra 8-K in study <Studied|the sentence> st=TX who=Oncor Electric Delivery kind=<large load; data centers not named in th> body=the company's
+[23] 2026-07-28 4000: centerpoint 8-K asked <Eligible|the figure before > st=TX who=CenterPoint Energy Inc kind=<large load; data centers not named in th> body=the company's
+[23] 2026-07-28 4000: dte 8-K asked <pipeline|the sentence> st=MI who=DTE Energy Co kind=<large load; the text read before it name> body=the company's
+[23] 2026-11-05 21000: sempra 8-K in study <studied|the sentence> st=TX who=Oncor Electric Delivery kind=<large load; data centers not named in th> body=the company's
+[23] 2026-11-05 21000: sempra 8-K in study <studied|the sentence> st=TX who=Oncor Electric Delivery kind=<large load; data centers not named in th> body=the company's
+[23] 2026-11-05 21000: sempra 8-K in study <Studied Load|the chart's label > st=TX who=Oncor Electric Delivery kind=<large load; data centers not named in th> body=the company's
+[23] 2026-11-05 17000: NO ROW
+[25] 2026-05-18 15000: nextera 8-K not stated <|> st=VA who=NextEra Energy Inc kind=<large load; the sentence names data cent> body=the company's
+[25] 2026-05-18 8000: dominion 8-K not stated <|> st=FL who=Dominion Energy Inc kind=<large load; the text read before it name> body=another company's, by the word
+[25] 2026-05-18 8000: nextera 8-K not stated <|> st=- who=Florida Power & Light Co kind=<large load; the text read before it name> body=the company's
+[27] 2025-02-28 2000: ppl 8-K not stated <|> st=- who=PPL Corp kind=<large load; data centers not named in th> body=the company's
+[27] 2025-02-28 8000: NO ROW
+[27] 2025-02-28 400: NO ROW
+[28] 2025-07-31 500: northwestern 8-K asked <letter of intent|chain 900's reader> st=- who=NorthWestern Energy Group In kind=<large load; data centers not named in th> body=the company's
+[28] 2025-07-31 5: northwestern 8-K asked <letter of intent|chain 900's reader> st=- who=NorthWestern Energy Group In kind=<large load; data centers not named in th> body=the company's
+[28] 2026-02-11 2400: NO ROW
+[28] 2025-10-29 2400: nisource 10-Q under agreement <Data Center Contract|the sentence> st=IN who=Northern Indiana Pub Serv Co kind=<large load; the sentence names data cent> body=the company's
+[28] 2026-08-07 430: NO ROW
+[28] 2025-05-29 13.5: NO ROW
+[28] 2025-02-25 137000: sempra 8-K asked <potential|the sentence> st=- who=Sempra kind=<large load; data centers not named in th> body=the company's
+[28] 2025-02-25 137000: sempra 8-K asked <requests|the sentence> st=TX who=Oncor Electric Delivery kind=<large load; data centers not named in th> body=the company's
+[29] 2026-11-05 4000: dte 8-K asked <discussions|the figure before > st=MI who=DTE Energy Co kind=<data centers (the words before it)> body=the company's
+[29] 2026-11-05 4000: sempra 8-K asked <requests|the figure before > st=TX who=Oncor Electric Delivery kind=<not data centers (the words after it: cr> body=the company's
+[29] 2026-11-05 4000: sempra 8-K asked <requests|the sentence> st=TX who=Oncor Electric Delivery kind=<not data centers (the label right before> body=the company's
+[29] 2026-11-05 4000: southern 10-Q under agreement <have contracts with|the sentence befor> st=- who=Southern Co kind=<large load; the text read before it name> body=the company's
+[30] 2026-10-27 19000: firstenergy 8-K asked <negotiations|the sentence> st=- who=FirstEnergy Corp kind=<large load; the sentence names data cent> body=the company's
+[30] 2026-10-27 4000: firstenergy 8-K asked <negotiations|the sentence> st=- who=FirstEnergy Corp kind=<large load; data centers not named in th> body=the company's
+[30] 2026-10-27 4000: firstenergy 8-K asked <Pipeline|the sentence> st=- who=FirstEnergy Corp kind=<large load; the sentence names data cent> body=the company's
+[32] 2024-08-01 1200: aes 10-Q not stated <|> st=- who=AES Corp kind=<data centers (the words after it)> body=the company's
+[32] 2024-08-01 1200: aes 8-K under agreement <Signed agreements|the sentence> st=- who=AES Corp kind=<data centers (the words after it)> body=the company's
+[32] 2024-08-01 2200: NO ROW
+[35] 2026-10-21 16500: nextera 8-K under agreement <signed definitive agreements|the sentence> st=- who=NextEra Energy Inc kind=<large load; data centers not named in th> body=the company's
+[36] 2026-10-27 8000: centerpoint 8-K not stated <|> st=- who=CenterPoint Energy Inc kind=<large load; data centers not named in th> body=the company's
+[36] 2026-10-27 8000: firstenergy 8-K under agreement <Contracted|the sentence> st=- who=FirstEnergy Corp kind=<data centers (the words before it)> body=the company's
+[36] 2026-10-27 3000: centerpoint 8-K not stated <|> st=- who=CenterPoint Energy Inc kind=<large load; data centers not named in th> body=the company's
+[36] 2026-10-27 3000: firstenergy 8-K asked <potential|the sentence> st=WV who=FirstEnergy Corp kind=<large load; the sentence names data cent> body=the company's
+[36] 2026-10-27 11000: centerpoint 8-K not stated <|> st=- who=CenterPoint Energy Inc kind=<large load; data centers not named in th> body=the company's
+[36] 2026-10-27 12000: centerpoint 8-K asked <eligible|the figure before > st=TX who=CenterPoint Energy Inc kind=<large load; data centers not named in th> body=the company's
+[36] 2026-04-23 8000: centerpoint 8-K not stated <|> st=TX who=CenterPoint Houston Electric kind=<data centers (the words after it)> body=the company's
+[36] 2026-04-23 8000: centerpoint 8-K not stated <|> st=- who=CenterPoint Energy Inc kind=<data centers (the words after it)> body=the company's
+[37] 2026-07-28 3000: centerpoint 8-K asked <eligible|the sentence> st=TX who=CenterPoint Energy Inc kind=<large load; data centers not named in th> body=the company's
+[37] 2026-07-28 3000: dte 8-K asked <opportunities|the figure before > st=MI who=DTE Energy Co kind=<large load; the sentence names data cent> body=the company's
+[37] 2026-07-28 9000: cms 8-K asked <Pipeline|the sentence> st=MI who=CMS Energy Corp kind=<large load; the sentence names data cent> body=the company's
+[37] 2026-07-28 11000: NO ROW
+[37] 2026-07-28 13000: centerpoint 8-K asked <Eligible|the sentence> st=TX who=CenterPoint Energy Inc kind=<large load; data centers not named in th> body=the company's
+[38] 2025-07-30 5650: NO ROW
+[38] 2025-07-30 14365: firstenergy 8-K not stated <|> st=- who=FirstEnergy Corp kind=<large load; the sentence names data cent> body=the company's
+[2] 2025-08-01 600: NO ROW
+[1] 2025-04-24 8700: NO ROW
+[1] 2025-04-24 1400: NO ROW
+[1] 2025-07-31 8700: NO ROW
+[1] 2025-07-31 1400: pge 8-K in study <Final Engineering|the deck's stage l> st=CA who=Pacific Gas & Electric Co. kind=<data centers (the words after it), the r> body=the company's (its own deck)
+[31] DTE 4000 of 2026: [('2026-02-17', 'asked', 'opportunities'), ('2026-03-23', 'asked', 'discussions'), ('2026-04-30', 'asked', 'discussions'), ('2026-05-15', 'asked', 'discussions'), ('2026-07-28', 'asked', 'pipeline'), ('2026-09-28', 'asked', 'discussions'), ('2026-11-05', 'asked', 'discussions'), ('2026-11-06', 'asked', 'pipeline')]
+[20] BH 600 stage basis: [('2026-02-04', 'asked', 'pipeline', 'the figure before it', 'WY'), ('2026-02-04', 'asked', 'pipeline', 'the sentence', ''), ('2026-05-06', 'asked', 'pipeline', 'the figure before it', ''), ('2026-08-05', 'asked', 'pipeline', 'the sentence before', 'WY')]
+[25] FE 11000: [('2025-07-30', 'asked', '')]
+[25] 130000+: [('dominion', '2026-05-18', '', 'Dominion Energy Inc', "another body's, by the sentence: the combined company"), ('dominion', '2026-05-18', 'VA', 'Dominion Energy Inc', "another body's, by the sentence: in the United States"), ('nextera', '2026-05-18', '', 'NextEra Energy Inc', "another body's, by the sentence: the combined company"), ('nextera', '2026-05-18', '', 'Florida Power & Light Co', "another body's, by the sentence: NextEra Energy + Dominion")]
+[4] allete 45/50: [('2022-02-16', '10'), ('2022-05-05', '10'), ('2022-08-03', '10'), ('2022-11-09', '10'), ('2023-02-16', '10')]
+[9] CMS 900: [('2025-10-30', 'asked', 'Pipeline')]
