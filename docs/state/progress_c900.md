@@ -291,6 +291,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 04:13 No row waiting; the data machine still at dm_predict_ahead; drive C 33 GB free.
 - 04:43 No row waiting; the data machine still at dm_predict_ahead (its lock renewed 04:40, to 06:40); drive C 32.8 GB free.
 - 05:13 No row waiting; the data machine past dm_predict_ahead (dm_storage_places, dm_queue_places ok), at the forecast-error stores; drive C 32 GB free.
+- 05:44 No row waiting; the data machine at its equity steps (dm_sec_fundamentals_stores, dm_equity_pages ok); drive C 31.7 GB free.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
