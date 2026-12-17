@@ -34,6 +34,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:25 UTC
+
+- **C940-127, eye read 43: 60 left-out figures of table82 (seed 94043, not drawn in eye reads 40 and 41)** (`runs/c940/eye43.out`, `runs/c940/eye43/`):
+  - 60 of 60 right in outcome. They are generation, storage, PPAs and backlogs; thresholds; peaks; repeats; auction capacity; Fortis's Big Cedar 1,600 MW (another Fortis company's); and Dominion's ESA of 10.4 GW in the joint deck, a row from another sentence.
+  - One reason is loose: DTE's "3-4 GW of additional pipeline opportunities" (5 and 6 November 2026). Its 3 GW is left out as "not load: resources", a word further on, when it is the low end of a range whose high end (4 GW, asked) is a row. The outcome is the same as for every range ("5-6 GW", only 6 GW kept), so nothing was changed.
+  - No mend; the table stays table82.
+
 ## 14:24 UTC
 
 - **C940-126, eye read 42 (table81, seed 94042); mend 82; the table written again** (`runs/c940/eye42.sample.out`, `runs/c940/eye42.k.out`, `runs/c940/mend_reader82.py`, `runs/c940/diff_81_82.read.out`):

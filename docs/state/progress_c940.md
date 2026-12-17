@@ -18,6 +18,7 @@ build is `runs/c940/table82/` (written) (not in git; `runs/c940/table82.build.ou
 
 ## State, newest first
 
+- 14:25 UTC (session 26023): eye read 43 of left-out figures (60 of 60 right in outcome); review C940-127; no mend. Next: the "not stated" rows whose sentence holds a stage word the reader did not use.
 - 14:24 UTC (session 26023): eye read 42 (58 and 60 of 60 right); mend 82 (Exelon's substations accommodating 100 MWs); table82 written under the lock at 14:24 UTC (1,004 rows, PASS); review C940-126; landing row C940-58. Next: eye read 43 of left-out figures on table82.
 - 14:21 UTC (session 26023): the thresholds of sentences with rows read; mend 81 (Black Hills's additional load requests of 2.5 GW+); table81 written under the lock at 14:20 UTC (1,005 rows, PASS); review C940-125; landing row C940-57. Next: eye read 42, a fresh draw of 60 kept rows of table81 (rows the mends since table74 added first).
 - 14:19 UTC (session 26023): the "not load" (50) and earlier-value/total/peak (51) figures of sentences with rows read; mend 80 (CMS's Switch 230 MW contracted, three decks); table80 written under the lock at 14:18 UTC (1,004 rows, PASS); review C940-124; landing row C940-56. Next: the repeats whose kept row has another stage ("a repeat of the same figure"), then the thresholds in sentences with rows.
