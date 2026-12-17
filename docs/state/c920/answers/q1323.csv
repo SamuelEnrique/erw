@@ -1,0 +1,111 @@
+# Chain 920, q1323: In how many states did the number of homes with natural gas service fall from 2014 to 2024?
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:43:06Z
+# Careful: EIA's count of residential natural gas consumers by state: accounts at a gas utility, one a home or a building with one meter, so an apartment block on one meter counts once. A count that falls can be homes leaving gas or accounts merged; it is not a count of homes heating with gas.
+# eia_gas_consumers_state_annual: Retrieved: 20261023T022047Z (UTC) by warehouse/connectors/eia_gas_consumers.py; 0 requests of 6
+# eia_gas_consumers_state_annual: Source: eia:natural-gas/cons/num U.S. Energy Information Administration, Natural Gas Annual, number of consumers (API v2, route natural-gas/cons/num), https://www.eia.gov/dnav/ng/ng_cons_num_dcu_nus_a.htm
+# eia_gas_consumers_state_annual: File holds 12864 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_consumers_state_annual,eia_gas_consumers:SAK,residential_consumers,2014-01-01T00:00:00Z,126416.0,Alaska: homes with natural gas service (residential consumers),AK 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SAK,residential_consumers,2024-01-01T00:00:00Z,143614.0,Alaska: homes with natural gas service (residential consumers),AK 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SAL,residential_consumers,2014-01-01T00:00:00Z,769900.0,Alabama: homes with natural gas service (residential consumers),AL 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SAL,residential_consumers,2024-01-01T00:00:00Z,799428.0,Alabama: homes with natural gas service (residential consumers),AL 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SAR,residential_consumers,2014-01-01T00:00:00Z,549034.0,Arkansas: homes with natural gas service (residential consumers),AR 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SAR,residential_consumers,2024-01-01T00:00:00Z,568727.0,Arkansas: homes with natural gas service (residential consumers),AR 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SAZ,residential_consumers,2014-01-01T00:00:00Z,1186794.0,Arizona: homes with natural gas service (residential consumers),AZ 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SAZ,residential_consumers,2024-01-01T00:00:00Z,1395584.0,Arizona: homes with natural gas service (residential consumers),AZ 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SCA,residential_consumers,2014-01-01T00:00:00Z,10781720.0,California: homes with natural gas service (residential consumers),CA 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SCA,residential_consumers,2024-01-01T00:00:00Z,11428636.0,California: homes with natural gas service (residential consumers),CA 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SCO,residential_consumers,2014-01-01T00:00:00Z,1690581.0,Colorado: homes with natural gas service (residential consumers),CO 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SCO,residential_consumers,2024-01-01T00:00:00Z,1937980.0,Colorado: homes with natural gas service (residential consumers),CO 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SCT,residential_consumers,2014-01-01T00:00:00Z,522658.0,Connecticut: homes with natural gas service (residential consumers),CT 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SCT,residential_consumers,2024-01-01T00:00:00Z,597512.0,Connecticut: homes with natural gas service (residential consumers),CT 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SDC,residential_consumers,2014-01-01T00:00:00Z,147877.0,the District of Columbia: homes with natural gas service (residential consumers),DC 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SDC,residential_consumers,2024-01-01T00:00:00Z,153561.0,the District of Columbia: homes with natural gas service (residential consumers),DC 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SDE,residential_consumers,2014-01-01T00:00:00Z,158502.0,Delaware: homes with natural gas service (residential consumers),DE 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SDE,residential_consumers,2024-01-01T00:00:00Z,203443.0,Delaware: homes with natural gas service (residential consumers),DE 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SFL,residential_consumers,2014-01-01T00:00:00Z,703535.0,Florida: homes with natural gas service (residential consumers),FL 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SFL,residential_consumers,2024-01-01T00:00:00Z,945906.0,Florida: homes with natural gas service (residential consumers),FL 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SGA,residential_consumers,2014-01-01T00:00:00Z,1759394.0,Georgia: homes with natural gas service (residential consumers),GA 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SGA,residential_consumers,2024-01-01T00:00:00Z,1915244.0,Georgia: homes with natural gas service (residential consumers),GA 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SHI,residential_consumers,2014-01-01T00:00:00Z,28919.0,Hawaii: homes with natural gas service (residential consumers),HI 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SHI,residential_consumers,2024-01-01T00:00:00Z,28624.0,Hawaii: homes with natural gas service (residential consumers),HI 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SIA,residential_consumers,2014-01-01T00:00:00Z,900420.0,Iowa: homes with natural gas service (residential consumers),IA 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SIA,residential_consumers,2024-01-01T00:00:00Z,969793.0,Iowa: homes with natural gas service (residential consumers),IA 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SID,residential_consumers,2014-01-01T00:00:00Z,367394.0,Idaho: homes with natural gas service (residential consumers),ID 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SID,residential_consumers,2024-01-01T00:00:00Z,475518.0,Idaho: homes with natural gas service (residential consumers),ID 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SIL,residential_consumers,2014-01-01T00:00:00Z,3870670.0,Illinois: homes with natural gas service (residential consumers),IL 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SIL,residential_consumers,2024-01-01T00:00:00Z,4002563.0,Illinois: homes with natural gas service (residential consumers),IL 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SIN,residential_consumers,2014-01-01T00:00:00Z,1693267.0,Indiana: homes with natural gas service (residential consumers),IN 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SIN,residential_consumers,2024-01-01T00:00:00Z,1866080.0,Indiana: homes with natural gas service (residential consumers),IN 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SKS,residential_consumers,2014-01-01T00:00:00Z,860441.0,Kansas: homes with natural gas service (residential consumers),KS 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SKS,residential_consumers,2024-01-01T00:00:00Z,892739.0,Kansas: homes with natural gas service (residential consumers),KS 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SKY,residential_consumers,2014-01-01T00:00:00Z,761935.0,Kentucky: homes with natural gas service (residential consumers),KY 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SKY,residential_consumers,2024-01-01T00:00:00Z,795860.0,Kentucky: homes with natural gas service (residential consumers),KY 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SLA,residential_consumers,2014-01-01T00:00:00Z,903686.0,Louisiana: homes with natural gas service (residential consumers),LA 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SLA,residential_consumers,2024-01-01T00:00:00Z,927737.0,Louisiana: homes with natural gas service (residential consumers),LA 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SMA,residential_consumers,2014-01-01T00:00:00Z,1461350.0,Massachusetts: homes with natural gas service (residential consumers),MA 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SMA,residential_consumers,2024-01-01T00:00:00Z,1604279.0,Massachusetts: homes with natural gas service (residential consumers),MA 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SMD,residential_consumers,2014-01-01T00:00:00Z,1101292.0,Maryland: homes with natural gas service (residential consumers),MD 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SMD,residential_consumers,2024-01-01T00:00:00Z,1210355.0,Maryland: homes with natural gas service (residential consumers),MD 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SME,residential_consumers,2014-01-01T00:00:00Z,27047.0,Maine: homes with natural gas service (residential consumers),ME 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SME,residential_consumers,2024-01-01T00:00:00Z,42989.0,Maine: homes with natural gas service (residential consumers),ME 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SMI,residential_consumers,2014-01-01T00:00:00Z,3192807.0,Michigan: homes with natural gas service (residential consumers),MI 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SMI,residential_consumers,2024-01-01T00:00:00Z,3441467.0,Michigan: homes with natural gas service (residential consumers),MI 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SMN,residential_consumers,2014-01-01T00:00:00Z,1472663.0,Minnesota: homes with natural gas service (residential consumers),MN 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SMN,residential_consumers,2024-01-01T00:00:00Z,1663597.0,Minnesota: homes with natural gas service (residential consumers),MN 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SMO,residential_consumers,2014-01-01T00:00:00Z,1363286.0,Missouri: homes with natural gas service (residential consumers),MO 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SMO,residential_consumers,2024-01-01T00:00:00Z,1461770.0,Missouri: homes with natural gas service (residential consumers),MO 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SMS,residential_consumers,2014-01-01T00:00:00Z,440252.0,Mississippi: homes with natural gas service (residential consumers),MS 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SMS,residential_consumers,2024-01-01T00:00:00Z,425053.0,Mississippi: homes with natural gas service (residential consumers),MS 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SMT,residential_consumers,2014-01-01T00:00:00Z,265849.0,Montana: homes with natural gas service (residential consumers),MT 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SMT,residential_consumers,2024-01-01T00:00:00Z,295415.0,Montana: homes with natural gas service (residential consumers),MT 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SNC,residential_consumers,2014-01-01T00:00:00Z,1183152.0,North Carolina: homes with natural gas service (residential consumers),NC 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SNC,residential_consumers,2024-01-01T00:00:00Z,1444353.0,North Carolina: homes with natural gas service (residential consumers),NC 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SND,residential_consumers,2014-01-01T00:00:00Z,137972.0,North Dakota: homes with natural gas service (residential consumers),ND 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SND,residential_consumers,2024-01-01T00:00:00Z,158611.0,North Dakota: homes with natural gas service (residential consumers),ND 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SNE,residential_consumers,2014-01-01T00:00:00Z,522408.0,Nebraska: homes with natural gas service (residential consumers),NE 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SNE,residential_consumers,2024-01-01T00:00:00Z,560551.0,Nebraska: homes with natural gas service (residential consumers),NE 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SNH,residential_consumers,2014-01-01T00:00:00Z,99146.0,New Hampshire: homes with natural gas service (residential consumers),NH 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SNH,residential_consumers,2024-01-01T00:00:00Z,116692.0,New Hampshire: homes with natural gas service (residential consumers),NH 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SNJ,residential_consumers,2014-01-01T00:00:00Z,2705274.0,New Jersey: homes with natural gas service (residential consumers),NJ 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SNJ,residential_consumers,2024-01-01T00:00:00Z,2839369.0,New Jersey: homes with natural gas service (residential consumers),NJ 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SNM,residential_consumers,2014-01-01T00:00:00Z,574578.0,New Mexico: homes with natural gas service (residential consumers),NM 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SNM,residential_consumers,2024-01-01T00:00:00Z,619406.0,New Mexico: homes with natural gas service (residential consumers),NM 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SNV,residential_consumers,2014-01-01T00:00:00Z,808970.0,Nevada: homes with natural gas service (residential consumers),NV 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SNV,residential_consumers,2024-01-01T00:00:00Z,966710.0,Nevada: homes with natural gas service (residential consumers),NV 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SNY,residential_consumers,2014-01-01T00:00:00Z,4406039.0,New York: homes with natural gas service (residential consumers),NY 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SNY,residential_consumers,2024-01-01T00:00:00Z,4617162.0,New York: homes with natural gas service (residential consumers),NY 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SOH,residential_consumers,2014-01-01T00:00:00Z,3283968.0,Ohio: homes with natural gas service (residential consumers),OH 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SOH,residential_consumers,2024-01-01T00:00:00Z,3501459.0,Ohio: homes with natural gas service (residential consumers),OH 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SOK,residential_consumers,2014-01-01T00:00:00Z,937237.0,Oklahoma: homes with natural gas service (residential consumers),OK 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SOK,residential_consumers,2024-01-01T00:00:00Z,989595.0,Oklahoma: homes with natural gas service (residential consumers),OK 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SOR,residential_consumers,2014-01-01T00:00:00Z,707010.0,Oregon: homes with natural gas service (residential consumers),OR 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SOR,residential_consumers,2024-01-01T00:00:00Z,809918.0,Oregon: homes with natural gas service (residential consumers),OR 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SPA,residential_consumers,2014-01-01T00:00:00Z,2709812.0,Pennsylvania: homes with natural gas service (residential consumers),PA 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SPA,residential_consumers,2024-01-01T00:00:00Z,2895337.0,Pennsylvania: homes with natural gas service (residential consumers),PA 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SRI,residential_consumers,2014-01-01T00:00:00Z,233786.0,Rhode Island: homes with natural gas service (residential consumers),RI 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SRI,residential_consumers,2024-01-01T00:00:00Z,253412.0,Rhode Island: homes with natural gas service (residential consumers),RI 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SSC,residential_consumers,2014-01-01T00:00:00Z,605644.0,South Carolina: homes with natural gas service (residential consumers),SC 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SSC,residential_consumers,2024-01-01T00:00:00Z,837026.0,South Carolina: homes with natural gas service (residential consumers),SC 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SSD,residential_consumers,2014-01-01T00:00:00Z,179042.0,South Dakota: homes with natural gas service (residential consumers),SD 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SSD,residential_consumers,2024-01-01T00:00:00Z,212508.0,South Dakota: homes with natural gas service (residential consumers),SD 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:STN,residential_consumers,2014-01-01T00:00:00Z,1106917.0,Tennessee: homes with natural gas service (residential consumers),TN 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:STN,residential_consumers,2024-01-01T00:00:00Z,1252232.0,Tennessee: homes with natural gas service (residential consumers),TN 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:STX,residential_consumers,2014-01-01T00:00:00Z,4469282.0,Texas: homes with natural gas service (residential consumers),TX 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:STX,residential_consumers,2024-01-01T00:00:00Z,5308705.0,Texas: homes with natural gas service (residential consumers),TX 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:NUS,residential_consumers,2014-01-01T00:00:00Z,67196751.0,the US: homes with natural gas service (residential consumers),US 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:NUS,residential_consumers,2024-01-01T00:00:00Z,73719064.0,the US: homes with natural gas service (residential consumers),US 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SUT,residential_consumers,2014-01-01T00:00:00Z,869052.0,Utah: homes with natural gas service (residential consumers),UT 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SUT,residential_consumers,2024-01-01T00:00:00Z,1102955.0,Utah: homes with natural gas service (residential consumers),UT 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SVA,residential_consumers,2014-01-01T00:00:00Z,1183894.0,Virginia: homes with natural gas service (residential consumers),VA 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SVA,residential_consumers,2024-01-01T00:00:00Z,1303910.0,Virginia: homes with natural gas service (residential consumers),VA 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SVT,residential_consumers,2014-01-01T00:00:00Z,42231.0,Vermont: homes with natural gas service (residential consumers),VT 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SVT,residential_consumers,2024-01-01T00:00:00Z,49358.0,Vermont: homes with natural gas service (residential consumers),VT 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SWA,residential_consumers,2014-01-01T00:00:00Z,1118193.0,Washington: homes with natural gas service (residential consumers),WA 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SWA,residential_consumers,2024-01-01T00:00:00Z,1287447.0,Washington: homes with natural gas service (residential consumers),WA 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SWI,residential_consumers,2014-01-01T00:00:00Z,1705907.0,Wisconsin: homes with natural gas service (residential consumers),WI 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SWI,residential_consumers,2024-01-01T00:00:00Z,1887729.0,Wisconsin: homes with natural gas service (residential consumers),WI 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SWV,residential_consumers,2014-01-01T00:00:00Z,338652.0,West Virginia: homes with natural gas service (residential consumers),WV 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SWV,residential_consumers,2024-01-01T00:00:00Z,336511.0,West Virginia: homes with natural gas service (residential consumers),WV 2024
+eia_gas_consumers_state_annual,eia_gas_consumers:SWY,residential_consumers,2014-01-01T00:00:00Z,160896.0,Wyoming: homes with natural gas service (residential consumers),WY 2014
+eia_gas_consumers_state_annual,eia_gas_consumers:SWY,residential_consumers,2024-01-01T00:00:00Z,174634.0,Wyoming: homes with natural gas service (residential consumers),WY 2024

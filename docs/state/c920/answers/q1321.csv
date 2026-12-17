@@ -1,0 +1,111 @@
+# Chain 920, q1321: In how many states did low-income homes spend more than a tenth of their income on energy in 2022, in the Department of Energy's LEAD data?
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:43:06Z
+# Careful: DOE's Low-Income Energy Affordability Data (LEAD) for 2022, built from the Census Bureau's survey of 2018 to 2022 and modelled energy costs: what a home spends on electricity, gas and other fuels over its income. Low income is taken as below 80% of the area's median income (DOE's and HUD's line); the three brackets below it are combined as cost over income across their homes. Puerto Rico is shown apart.
+# doe_lead_energy_burden: Retrieved: 20261024T002203Z (UTC) by warehouse/connectors/doe_lead.py --write, from the zips in warehouse/raw/doe_lead/files/ (manifest.csv: each zip's address, retrieval time and sha256)
+# doe_lead_energy_burden: Source: doe:lead_2022 DOE, LEAD Tool 2022 Update, https://data.openei.org/submissions/6219
+# doe_lead_energy_burden: File holds 160419 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+doe_lead_energy_burden,doe_lead:AK,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,8.926863408687955,"Alaska: homes below 80% of the area's median income, energy cost over income (%)",AK 2022
+doe_lead_energy_burden,doe_lead:AL,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,8.576081953239619,"Alabama: homes below 80% of the area's median income, energy cost over income (%)",AL 2022
+doe_lead_energy_burden,doe_lead:AR,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,8.23590956121455,"Arkansas: homes below 80% of the area's median income, energy cost over income (%)",AR 2022
+doe_lead_energy_burden,doe_lead:AZ,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,5.672642823510592,"Arizona: homes below 80% of the area's median income, energy cost over income (%)",AZ 2022
+doe_lead_energy_burden,doe_lead:CA,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,4.476132211840306,"California: homes below 80% of the area's median income, energy cost over income (%)",CA 2022
+doe_lead_energy_burden,doe_lead:CO,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,4.954075984937902,"Colorado: homes below 80% of the area's median income, energy cost over income (%)",CO 2022
+doe_lead_energy_burden,doe_lead:CT,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,7.714568333288115,"Connecticut: homes below 80% of the area's median income, energy cost over income (%)",CT 2022
+doe_lead_energy_burden,doe_lead:DC,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,5.695577298848227,"the District of Columbia: homes below 80% of the area's median income, energy cost over income (%)",DC 2022
+doe_lead_energy_burden,doe_lead:DE,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,6.609939473666257,"Delaware: homes below 80% of the area's median income, energy cost over income (%)",DE 2022
+doe_lead_energy_burden,doe_lead:FL,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,5.626485836921926,"Florida: homes below 80% of the area's median income, energy cost over income (%)",FL 2022
+doe_lead_energy_burden,doe_lead:GA,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,6.511364696412444,"Georgia: homes below 80% of the area's median income, energy cost over income (%)",GA 2022
+doe_lead_energy_burden,doe_lead:HI,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,5.602444053861884,"Hawaii: homes below 80% of the area's median income, energy cost over income (%)",HI 2022
+doe_lead_energy_burden,doe_lead:IA,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,7.403616397289411,"Iowa: homes below 80% of the area's median income, energy cost over income (%)",IA 2022
+doe_lead_energy_burden,doe_lead:ID,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,6.031836407286702,"Idaho: homes below 80% of the area's median income, energy cost over income (%)",ID 2022
+doe_lead_energy_burden,doe_lead:IL,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,7.196687739778211,"Illinois: homes below 80% of the area's median income, energy cost over income (%)",IL 2022
+doe_lead_energy_burden,doe_lead:IN,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,7.379685696773234,"Indiana: homes below 80% of the area's median income, energy cost over income (%)",IN 2022
+doe_lead_energy_burden,doe_lead:KS,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,7.578975907465442,"Kansas: homes below 80% of the area's median income, energy cost over income (%)",KS 2022
+doe_lead_energy_burden,doe_lead:KY,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,7.726785231823617,"Kentucky: homes below 80% of the area's median income, energy cost over income (%)",KY 2022
+doe_lead_energy_burden,doe_lead:LA,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,8.696402184826821,"Louisiana: homes below 80% of the area's median income, energy cost over income (%)",LA 2022
+doe_lead_energy_burden,doe_lead:MA,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,7.189548963374595,"Massachusetts: homes below 80% of the area's median income, energy cost over income (%)",MA 2022
+doe_lead_energy_burden,doe_lead:MD,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,5.853364067524175,"Maryland: homes below 80% of the area's median income, energy cost over income (%)",MD 2022
+doe_lead_energy_burden,doe_lead:ME,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,10.801817619828702,"Maine: homes below 80% of the area's median income, energy cost over income (%)",ME 2022
+doe_lead_energy_burden,doe_lead:MI,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,8.011959503413792,"Michigan: homes below 80% of the area's median income, energy cost over income (%)",MI 2022
+doe_lead_energy_burden,doe_lead:MN,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,6.144941462277971,"Minnesota: homes below 80% of the area's median income, energy cost over income (%)",MN 2022
+doe_lead_energy_burden,doe_lead:MO,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,7.252106552428748,"Missouri: homes below 80% of the area's median income, energy cost over income (%)",MO 2022
+doe_lead_energy_burden,doe_lead:MS,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,9.269064877986544,"Mississippi: homes below 80% of the area's median income, energy cost over income (%)",MS 2022
+doe_lead_energy_burden,doe_lead:MT,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,8.106852970964235,"Montana: homes below 80% of the area's median income, energy cost over income (%)",MT 2022
+doe_lead_energy_burden,doe_lead:NC,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,6.326151680117374,"North Carolina: homes below 80% of the area's median income, energy cost over income (%)",NC 2022
+doe_lead_energy_burden,doe_lead:ND,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,6.178373299346895,"North Dakota: homes below 80% of the area's median income, energy cost over income (%)",ND 2022
+doe_lead_energy_burden,doe_lead:NE,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,7.30570550722741,"Nebraska: homes below 80% of the area's median income, energy cost over income (%)",NE 2022
+doe_lead_energy_burden,doe_lead:NH,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,8.627662963037444,"New Hampshire: homes below 80% of the area's median income, energy cost over income (%)",NH 2022
+doe_lead_energy_burden,doe_lead:NJ,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,5.462428262903512,"New Jersey: homes below 80% of the area's median income, energy cost over income (%)",NJ 2022
+doe_lead_energy_burden,doe_lead:NM,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,7.598934342942303,"New Mexico: homes below 80% of the area's median income, energy cost over income (%)",NM 2022
+doe_lead_energy_burden,doe_lead:NV,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,6.155995129622806,"Nevada: homes below 80% of the area's median income, energy cost over income (%)",NV 2022
+doe_lead_energy_burden,doe_lead:NY,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,6.78207387173679,"New York: homes below 80% of the area's median income, energy cost over income (%)",NY 2022
+doe_lead_energy_burden,doe_lead:OH,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,7.420708346812055,"Ohio: homes below 80% of the area's median income, energy cost over income (%)",OH 2022
+doe_lead_energy_burden,doe_lead:OK,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,8.453661059426267,"Oklahoma: homes below 80% of the area's median income, energy cost over income (%)",OK 2022
+doe_lead_energy_burden,doe_lead:OR,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,4.837663824841185,"Oregon: homes below 80% of the area's median income, energy cost over income (%)",OR 2022
+doe_lead_energy_burden,doe_lead:PA,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,8.173463986562144,"Pennsylvania: homes below 80% of the area's median income, energy cost over income (%)",PA 2022
+doe_lead_energy_burden,doe_lead:PR,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,14.602081335667814,"Puerto Rico: homes below 80% of the area's median income, energy cost over income (%)",PR 2022
+doe_lead_energy_burden,doe_lead:RI,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,7.950787441489063,"Rhode Island: homes below 80% of the area's median income, energy cost over income (%)",RI 2022
+doe_lead_energy_burden,doe_lead:SC,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,7.2783148355979685,"South Carolina: homes below 80% of the area's median income, energy cost over income (%)",SC 2022
+doe_lead_energy_burden,doe_lead:SD,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,7.247583287161014,"South Dakota: homes below 80% of the area's median income, energy cost over income (%)",SD 2022
+doe_lead_energy_burden,doe_lead:TN,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,6.925818950419779,"Tennessee: homes below 80% of the area's median income, energy cost over income (%)",TN 2022
+doe_lead_energy_burden,doe_lead:TX,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,6.287455708760183,"Texas: homes below 80% of the area's median income, energy cost over income (%)",TX 2022
+doe_lead_energy_burden,doe_lead:UT,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,4.272808661025908,"Utah: homes below 80% of the area's median income, energy cost over income (%)",UT 2022
+doe_lead_energy_burden,doe_lead:VA,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,6.316001618940588,"Virginia: homes below 80% of the area's median income, energy cost over income (%)",VA 2022
+doe_lead_energy_burden,doe_lead:VT,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,10.571828354458708,"Vermont: homes below 80% of the area's median income, energy cost over income (%)",VT 2022
+doe_lead_energy_burden,doe_lead:WA,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,3.9671162713082837,"Washington: homes below 80% of the area's median income, energy cost over income (%)",WA 2022
+doe_lead_energy_burden,doe_lead:WI,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,6.417434924178445,"Wisconsin: homes below 80% of the area's median income, energy cost over income (%)",WI 2022
+doe_lead_energy_burden,doe_lead:WV,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,9.176494968022899,"West Virginia: homes below 80% of the area's median income, energy cost over income (%)",WV 2022
+doe_lead_energy_burden,doe_lead:WY,energy_burden_below_80pct_ami,2022-01-01T00:00:00Z,8.057924597243737,"Wyoming: homes below 80% of the area's median income, energy cost over income (%)",WY 2022
+doe_lead_energy_burden,doe_lead:AK,energy_burden:ami_0_30,2022-01-01T00:00:00Z,24.2278,"Alaska: homes below 30% of the area's median income, energy cost over income (%)",AK 2022
+doe_lead_energy_burden,doe_lead:AL,energy_burden:ami_0_30,2022-01-01T00:00:00Z,22.5805,"Alabama: homes below 30% of the area's median income, energy cost over income (%)",AL 2022
+doe_lead_energy_burden,doe_lead:AR,energy_burden:ami_0_30,2022-01-01T00:00:00Z,22.377,"Arkansas: homes below 30% of the area's median income, energy cost over income (%)",AR 2022
+doe_lead_energy_burden,doe_lead:AZ,energy_burden:ami_0_30,2022-01-01T00:00:00Z,16.6793,"Arizona: homes below 30% of the area's median income, energy cost over income (%)",AZ 2022
+doe_lead_energy_burden,doe_lead:CA,energy_burden:ami_0_30,2022-01-01T00:00:00Z,10.9827,"California: homes below 30% of the area's median income, energy cost over income (%)",CA 2022
+doe_lead_energy_burden,doe_lead:CO,energy_burden:ami_0_30,2022-01-01T00:00:00Z,12.894,"Colorado: homes below 30% of the area's median income, energy cost over income (%)",CO 2022
+doe_lead_energy_burden,doe_lead:CT,energy_burden:ami_0_30,2022-01-01T00:00:00Z,18.3454,"Connecticut: homes below 30% of the area's median income, energy cost over income (%)",CT 2022
+doe_lead_energy_burden,doe_lead:DC,energy_burden:ami_0_30,2022-01-01T00:00:00Z,12.2663,"the District of Columbia: homes below 30% of the area's median income, energy cost over income (%)",DC 2022
+doe_lead_energy_burden,doe_lead:DE,energy_burden:ami_0_30,2022-01-01T00:00:00Z,17.6051,"Delaware: homes below 30% of the area's median income, energy cost over income (%)",DE 2022
+doe_lead_energy_burden,doe_lead:FL,energy_burden:ami_0_30,2022-01-01T00:00:00Z,15.5408,"Florida: homes below 30% of the area's median income, energy cost over income (%)",FL 2022
+doe_lead_energy_burden,doe_lead:GA,energy_burden:ami_0_30,2022-01-01T00:00:00Z,18.4733,"Georgia: homes below 30% of the area's median income, energy cost over income (%)",GA 2022
+doe_lead_energy_burden,doe_lead:HI,energy_burden:ami_0_30,2022-01-01T00:00:00Z,15.1629,"Hawaii: homes below 30% of the area's median income, energy cost over income (%)",HI 2022
+doe_lead_energy_burden,doe_lead:IA,energy_burden:ami_0_30,2022-01-01T00:00:00Z,18.9515,"Iowa: homes below 30% of the area's median income, energy cost over income (%)",IA 2022
+doe_lead_energy_burden,doe_lead:ID,energy_burden:ami_0_30,2022-01-01T00:00:00Z,17.076,"Idaho: homes below 30% of the area's median income, energy cost over income (%)",ID 2022
+doe_lead_energy_burden,doe_lead:IL,energy_burden:ami_0_30,2022-01-01T00:00:00Z,18.881,"Illinois: homes below 30% of the area's median income, energy cost over income (%)",IL 2022
+doe_lead_energy_burden,doe_lead:IN,energy_burden:ami_0_30,2022-01-01T00:00:00Z,20.5203,"Indiana: homes below 30% of the area's median income, energy cost over income (%)",IN 2022
+doe_lead_energy_burden,doe_lead:KS,energy_burden:ami_0_30,2022-01-01T00:00:00Z,20.8046,"Kansas: homes below 30% of the area's median income, energy cost over income (%)",KS 2022
+doe_lead_energy_burden,doe_lead:KY,energy_burden:ami_0_30,2022-01-01T00:00:00Z,20.7569,"Kentucky: homes below 30% of the area's median income, energy cost over income (%)",KY 2022
+doe_lead_energy_burden,doe_lead:LA,energy_burden:ami_0_30,2022-01-01T00:00:00Z,22.6366,"Louisiana: homes below 30% of the area's median income, energy cost over income (%)",LA 2022
+doe_lead_energy_burden,doe_lead:MA,energy_burden:ami_0_30,2022-01-01T00:00:00Z,15.8001,"Massachusetts: homes below 30% of the area's median income, energy cost over income (%)",MA 2022
+doe_lead_energy_burden,doe_lead:MD,energy_burden:ami_0_30,2022-01-01T00:00:00Z,13.6355,"Maryland: homes below 30% of the area's median income, energy cost over income (%)",MD 2022
+doe_lead_energy_burden,doe_lead:ME,energy_burden:ami_0_30,2022-01-01T00:00:00Z,26.3772,"Maine: homes below 30% of the area's median income, energy cost over income (%)",ME 2022
+doe_lead_energy_burden,doe_lead:MI,energy_burden:ami_0_30,2022-01-01T00:00:00Z,21.5664,"Michigan: homes below 30% of the area's median income, energy cost over income (%)",MI 2022
+doe_lead_energy_burden,doe_lead:MN,energy_burden:ami_0_30,2022-01-01T00:00:00Z,14.5505,"Minnesota: homes below 30% of the area's median income, energy cost over income (%)",MN 2022
+doe_lead_energy_burden,doe_lead:MO,energy_burden:ami_0_30,2022-01-01T00:00:00Z,19.6544,"Missouri: homes below 30% of the area's median income, energy cost over income (%)",MO 2022
+doe_lead_energy_burden,doe_lead:MS,energy_burden:ami_0_30,2022-01-01T00:00:00Z,25.1851,"Mississippi: homes below 30% of the area's median income, energy cost over income (%)",MS 2022
+doe_lead_energy_burden,doe_lead:MT,energy_burden:ami_0_30,2022-01-01T00:00:00Z,21.0975,"Montana: homes below 30% of the area's median income, energy cost over income (%)",MT 2022
+doe_lead_energy_burden,doe_lead:NC,energy_burden:ami_0_30,2022-01-01T00:00:00Z,17.1912,"North Carolina: homes below 30% of the area's median income, energy cost over income (%)",NC 2022
+doe_lead_energy_burden,doe_lead:ND,energy_burden:ami_0_30,2022-01-01T00:00:00Z,16.3847,"North Dakota: homes below 30% of the area's median income, energy cost over income (%)",ND 2022
+doe_lead_energy_burden,doe_lead:NE,energy_burden:ami_0_30,2022-01-01T00:00:00Z,19.6447,"Nebraska: homes below 30% of the area's median income, energy cost over income (%)",NE 2022
+doe_lead_energy_burden,doe_lead:NH,energy_burden:ami_0_30,2022-01-01T00:00:00Z,20.4235,"New Hampshire: homes below 30% of the area's median income, energy cost over income (%)",NH 2022
+doe_lead_energy_burden,doe_lead:NJ,energy_burden:ami_0_30,2022-01-01T00:00:00Z,12.0557,"New Jersey: homes below 30% of the area's median income, energy cost over income (%)",NJ 2022
+doe_lead_energy_burden,doe_lead:NM,energy_burden:ami_0_30,2022-01-01T00:00:00Z,20.0556,"New Mexico: homes below 30% of the area's median income, energy cost over income (%)",NM 2022
+doe_lead_energy_burden,doe_lead:NV,energy_burden:ami_0_30,2022-01-01T00:00:00Z,19.1216,"Nevada: homes below 30% of the area's median income, energy cost over income (%)",NV 2022
+doe_lead_energy_burden,doe_lead:NY,energy_burden:ami_0_30,2022-01-01T00:00:00Z,14.6647,"New York: homes below 30% of the area's median income, energy cost over income (%)",NY 2022
+doe_lead_energy_burden,doe_lead:OH,energy_burden:ami_0_30,2022-01-01T00:00:00Z,18.9712,"Ohio: homes below 30% of the area's median income, energy cost over income (%)",OH 2022
+doe_lead_energy_burden,doe_lead:OK,energy_burden:ami_0_30,2022-01-01T00:00:00Z,23.3681,"Oklahoma: homes below 30% of the area's median income, energy cost over income (%)",OK 2022
+doe_lead_energy_burden,doe_lead:OR,energy_burden:ami_0_30,2022-01-01T00:00:00Z,12.4375,"Oregon: homes below 30% of the area's median income, energy cost over income (%)",OR 2022
+doe_lead_energy_burden,doe_lead:PA,energy_burden:ami_0_30,2022-01-01T00:00:00Z,19.8389,"Pennsylvania: homes below 30% of the area's median income, energy cost over income (%)",PA 2022
+doe_lead_energy_burden,doe_lead:PR,energy_burden:ami_0_30,2022-01-01T00:00:00Z,44.696,"Puerto Rico: homes below 30% of the area's median income, energy cost over income (%)",PR 2022
+doe_lead_energy_burden,doe_lead:RI,energy_burden:ami_0_30,2022-01-01T00:00:00Z,18.4446,"Rhode Island: homes below 30% of the area's median income, energy cost over income (%)",RI 2022
+doe_lead_energy_burden,doe_lead:SC,energy_burden:ami_0_30,2022-01-01T00:00:00Z,21.0205,"South Carolina: homes below 30% of the area's median income, energy cost over income (%)",SC 2022
+doe_lead_energy_burden,doe_lead:SD,energy_burden:ami_0_30,2022-01-01T00:00:00Z,19.9979,"South Dakota: homes below 30% of the area's median income, energy cost over income (%)",SD 2022
+doe_lead_energy_burden,doe_lead:TN,energy_burden:ami_0_30,2022-01-01T00:00:00Z,18.9786,"Tennessee: homes below 30% of the area's median income, energy cost over income (%)",TN 2022
+doe_lead_energy_burden,doe_lead:TX,energy_burden:ami_0_30,2022-01-01T00:00:00Z,17.0857,"Texas: homes below 30% of the area's median income, energy cost over income (%)",TX 2022
+doe_lead_energy_burden,doe_lead:UT,energy_burden:ami_0_30,2022-01-01T00:00:00Z,12.8331,"Utah: homes below 30% of the area's median income, energy cost over income (%)",UT 2022
+doe_lead_energy_burden,doe_lead:VA,energy_burden:ami_0_30,2022-01-01T00:00:00Z,15.5871,"Virginia: homes below 30% of the area's median income, energy cost over income (%)",VA 2022
+doe_lead_energy_burden,doe_lead:VT,energy_burden:ami_0_30,2022-01-01T00:00:00Z,24.3311,"Vermont: homes below 30% of the area's median income, energy cost over income (%)",VT 2022
+doe_lead_energy_burden,doe_lead:WA,energy_burden:ami_0_30,2022-01-01T00:00:00Z,9.697,"Washington: homes below 30% of the area's median income, energy cost over income (%)",WA 2022
+doe_lead_energy_burden,doe_lead:WI,energy_burden:ami_0_30,2022-01-01T00:00:00Z,16.7061,"Wisconsin: homes below 30% of the area's median income, energy cost over income (%)",WI 2022
+doe_lead_energy_burden,doe_lead:WV,energy_burden:ami_0_30,2022-01-01T00:00:00Z,24.2091,"West Virginia: homes below 30% of the area's median income, energy cost over income (%)",WV 2022
+doe_lead_energy_burden,doe_lead:WY,energy_burden:ami_0_30,2022-01-01T00:00:00Z,21.9885,"Wyoming: homes below 30% of the area's median income, energy cost over income (%)",WY 2022

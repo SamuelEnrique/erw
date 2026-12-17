@@ -1,0 +1,111 @@
+# Chain 920, q1330: In how many states did power plants put out less carbon dioxide in 2024 than in 2005?
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:43:06Z
+# Careful: EIA's carbon dioxide from the electric power sector by state, all fuels, million metric tons. A state's figure is its plants' emissions, including power they send to other states; a state that buys more of its power from elsewhere lowers its own count without lowering what its homes cause.
+# eia_power_co2_state_annual: Retrieved: 20261021T234830Z (UTC) by warehouse/connectors/eia_power_co2_state.py; 0 requests of 8
+# eia_power_co2_state_annual: Source: eia:electricity/state-electricity-profiles/emissions-by-state-by-fuel U.S. Energy Information Administration, State Electricity Profiles, emissions by state and fuel (API v2, route electricity/state-electricity-profiles/emissions-by-state-by-fuel), https://www.eia.gov/electricity/state/
+# eia_power_co2_state_annual: File holds 10640 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_power_co2_state_annual,eia_power_co2:AK:ALL,co2,2005-01-01T00:00:00Z,4.364,Alaska: CO2 from power plants (million tonnes),AK 2005
+eia_power_co2_state_annual,eia_power_co2:AK:ALL,co2,2024-01-01T00:00:00Z,3.636,Alaska: CO2 from power plants (million tonnes),AK 2024
+eia_power_co2_state_annual,eia_power_co2:AL:ALL,co2,2005-01-01T00:00:00Z,84.852,Alabama: CO2 from power plants (million tonnes),AL 2005
+eia_power_co2_state_annual,eia_power_co2:AL:ALL,co2,2024-01-01T00:00:00Z,48.517,Alabama: CO2 from power plants (million tonnes),AL 2024
+eia_power_co2_state_annual,eia_power_co2:AR:ALL,co2,2005-01-01T00:00:00Z,26.775,Arkansas: CO2 from power plants (million tonnes),AR 2005
+eia_power_co2_state_annual,eia_power_co2:AR:ALL,co2,2024-01-01T00:00:00Z,26.858,Arkansas: CO2 from power plants (million tonnes),AR 2024
+eia_power_co2_state_annual,eia_power_co2:AZ:ALL,co2,2005-01-01T00:00:00Z,52.003,Arizona: CO2 from power plants (million tonnes),AZ 2005
+eia_power_co2_state_annual,eia_power_co2:AZ:ALL,co2,2024-01-01T00:00:00Z,33.418,Arizona: CO2 from power plants (million tonnes),AZ 2024
+eia_power_co2_state_annual,eia_power_co2:CA:ALL,co2,2005-01-01T00:00:00Z,54.999,California: CO2 from power plants (million tonnes),CA 2005
+eia_power_co2_state_annual,eia_power_co2:CA:ALL,co2,2024-01-01T00:00:00Z,39.594,California: CO2 from power plants (million tonnes),CA 2024
+eia_power_co2_state_annual,eia_power_co2:CO:ALL,co2,2005-01-01T00:00:00Z,41.397,Colorado: CO2 from power plants (million tonnes),CO 2005
+eia_power_co2_state_annual,eia_power_co2:CO:ALL,co2,2024-01-01T00:00:00Z,25.602,Colorado: CO2 from power plants (million tonnes),CO 2024
+eia_power_co2_state_annual,eia_power_co2:CT:ALL,co2,2005-01-01T00:00:00Z,11.661,Connecticut: CO2 from power plants (million tonnes),CT 2005
+eia_power_co2_state_annual,eia_power_co2:CT:ALL,co2,2024-01-01T00:00:00Z,11.002,Connecticut: CO2 from power plants (million tonnes),CT 2024
+eia_power_co2_state_annual,eia_power_co2:DC:ALL,co2,2005-01-01T00:00:00Z,0.236,the District of Columbia: CO2 from power plants (million tonnes),DC 2005
+eia_power_co2_state_annual,eia_power_co2:DC:ALL,co2,2024-01-01T00:00:00Z,0.08,the District of Columbia: CO2 from power plants (million tonnes),DC 2024
+eia_power_co2_state_annual,eia_power_co2:DE:ALL,co2,2005-01-01T00:00:00Z,6.878,Delaware: CO2 from power plants (million tonnes),DE 2005
+eia_power_co2_state_annual,eia_power_co2:DE:ALL,co2,2024-01-01T00:00:00Z,2.456,Delaware: CO2 from power plants (million tonnes),DE 2024
+eia_power_co2_state_annual,eia_power_co2:FL:ALL,co2,2005-01-01T00:00:00Z,131.543,Florida: CO2 from power plants (million tonnes),FL 2005
+eia_power_co2_state_annual,eia_power_co2:FL:ALL,co2,2024-01-01T00:00:00Z,92.505,Florida: CO2 from power plants (million tonnes),FL 2024
+eia_power_co2_state_annual,eia_power_co2:GA:ALL,co2,2005-01-01T00:00:00Z,90.381,Georgia: CO2 from power plants (million tonnes),GA 2005
+eia_power_co2_state_annual,eia_power_co2:GA:ALL,co2,2024-01-01T00:00:00Z,42.718,Georgia: CO2 from power plants (million tonnes),GA 2024
+eia_power_co2_state_annual,eia_power_co2:HI:ALL,co2,2005-01-01T00:00:00Z,9.132,Hawaii: CO2 from power plants (million tonnes),HI 2005
+eia_power_co2_state_annual,eia_power_co2:HI:ALL,co2,2024-01-01T00:00:00Z,5.938,Hawaii: CO2 from power plants (million tonnes),HI 2024
+eia_power_co2_state_annual,eia_power_co2:IA:ALL,co2,2005-01-01T00:00:00Z,40.869,Iowa: CO2 from power plants (million tonnes),IA 2005
+eia_power_co2_state_annual,eia_power_co2:IA:ALL,co2,2024-01-01T00:00:00Z,22.4,Iowa: CO2 from power plants (million tonnes),IA 2024
+eia_power_co2_state_annual,eia_power_co2:ID:ALL,co2,2005-01-01T00:00:00Z,1.345,Idaho: CO2 from power plants (million tonnes),ID 2005
+eia_power_co2_state_annual,eia_power_co2:ID:ALL,co2,2024-01-01T00:00:00Z,3.482,Idaho: CO2 from power plants (million tonnes),ID 2024
+eia_power_co2_state_annual,eia_power_co2:IL:ALL,co2,2005-01-01T00:00:00Z,102.379,Illinois: CO2 from power plants (million tonnes),IL 2005
+eia_power_co2_state_annual,eia_power_co2:IL:ALL,co2,2024-01-01T00:00:00Z,42.894,Illinois: CO2 from power plants (million tonnes),IL 2024
+eia_power_co2_state_annual,eia_power_co2:IN:ALL,co2,2005-01-01T00:00:00Z,123.662,Indiana: CO2 from power plants (million tonnes),IN 2005
+eia_power_co2_state_annual,eia_power_co2:IN:ALL,co2,2024-01-01T00:00:00Z,61.437,Indiana: CO2 from power plants (million tonnes),IN 2024
+eia_power_co2_state_annual,eia_power_co2:KS:ALL,co2,2005-01-01T00:00:00Z,38.271,Kansas: CO2 from power plants (million tonnes),KS 2005
+eia_power_co2_state_annual,eia_power_co2:KS:ALL,co2,2024-01-01T00:00:00Z,17.842,Kansas: CO2 from power plants (million tonnes),KS 2024
+eia_power_co2_state_annual,eia_power_co2:KY:ALL,co2,2005-01-01T00:00:00Z,91.359,Kentucky: CO2 from power plants (million tonnes),KY 2005
+eia_power_co2_state_annual,eia_power_co2:KY:ALL,co2,2024-01-01T00:00:00Z,53.086,Kentucky: CO2 from power plants (million tonnes),KY 2024
+eia_power_co2_state_annual,eia_power_co2:LA:ALL,co2,2005-01-01T00:00:00Z,57.66,Louisiana: CO2 from power plants (million tonnes),LA 2005
+eia_power_co2_state_annual,eia_power_co2:LA:ALL,co2,2024-01-01T00:00:00Z,41.958,Louisiana: CO2 from power plants (million tonnes),LA 2024
+eia_power_co2_state_annual,eia_power_co2:MA:ALL,co2,2005-01-01T00:00:00Z,27.063,Massachusetts: CO2 from power plants (million tonnes),MA 2005
+eia_power_co2_state_annual,eia_power_co2:MA:ALL,co2,2024-01-01T00:00:00Z,8.895,Massachusetts: CO2 from power plants (million tonnes),MA 2024
+eia_power_co2_state_annual,eia_power_co2:MD:ALL,co2,2005-01-01T00:00:00Z,33.694,Maryland: CO2 from power plants (million tonnes),MD 2005
+eia_power_co2_state_annual,eia_power_co2:MD:ALL,co2,2024-01-01T00:00:00Z,9.718,Maryland: CO2 from power plants (million tonnes),MD 2024
+eia_power_co2_state_annual,eia_power_co2:ME:ALL,co2,2005-01-01T00:00:00Z,7.112,Maine: CO2 from power plants (million tonnes),ME 2005
+eia_power_co2_state_annual,eia_power_co2:ME:ALL,co2,2024-01-01T00:00:00Z,3.245,Maine: CO2 from power plants (million tonnes),ME 2024
+eia_power_co2_state_annual,eia_power_co2:MI:ALL,co2,2005-01-01T00:00:00Z,79.856,Michigan: CO2 from power plants (million tonnes),MI 2005
+eia_power_co2_state_annual,eia_power_co2:MI:ALL,co2,2024-01-01T00:00:00Z,54.012,Michigan: CO2 from power plants (million tonnes),MI 2024
+eia_power_co2_state_annual,eia_power_co2:MN:ALL,co2,2005-01-01T00:00:00Z,39.516,Minnesota: CO2 from power plants (million tonnes),MN 2005
+eia_power_co2_state_annual,eia_power_co2:MN:ALL,co2,2024-01-01T00:00:00Z,20.391,Minnesota: CO2 from power plants (million tonnes),MN 2024
+eia_power_co2_state_annual,eia_power_co2:MO:ALL,co2,2005-01-01T00:00:00Z,81.163,Missouri: CO2 from power plants (million tonnes),MO 2005
+eia_power_co2_state_annual,eia_power_co2:MO:ALL,co2,2024-01-01T00:00:00Z,44.27,Missouri: CO2 from power plants (million tonnes),MO 2024
+eia_power_co2_state_annual,eia_power_co2:MS:ALL,co2,2005-01-01T00:00:00Z,25.373,Mississippi: CO2 from power plants (million tonnes),MS 2005
+eia_power_co2_state_annual,eia_power_co2:MS:ALL,co2,2024-01-01T00:00:00Z,27.914,Mississippi: CO2 from power plants (million tonnes),MS 2024
+eia_power_co2_state_annual,eia_power_co2:MT:ALL,co2,2005-01-01T00:00:00Z,19.875,Montana: CO2 from power plants (million tonnes),MT 2005
+eia_power_co2_state_annual,eia_power_co2:MT:ALL,co2,2024-01-01T00:00:00Z,11.839,Montana: CO2 from power plants (million tonnes),MT 2024
+eia_power_co2_state_annual,eia_power_co2:NC:ALL,co2,2005-01-01T00:00:00Z,76.748,North Carolina: CO2 from power plants (million tonnes),NC 2005
+eia_power_co2_state_annual,eia_power_co2:NC:ALL,co2,2024-01-01T00:00:00Z,41.129,North Carolina: CO2 from power plants (million tonnes),NC 2024
+eia_power_co2_state_annual,eia_power_co2:ND:ALL,co2,2005-01-01T00:00:00Z,33.139,North Dakota: CO2 from power plants (million tonnes),ND 2005
+eia_power_co2_state_annual,eia_power_co2:ND:ALL,co2,2024-01-01T00:00:00Z,27.555,North Dakota: CO2 from power plants (million tonnes),ND 2024
+eia_power_co2_state_annual,eia_power_co2:NE:ALL,co2,2005-01-01T00:00:00Z,22.064,Nebraska: CO2 from power plants (million tonnes),NE 2005
+eia_power_co2_state_annual,eia_power_co2:NE:ALL,co2,2024-01-01T00:00:00Z,18.303,Nebraska: CO2 from power plants (million tonnes),NE 2024
+eia_power_co2_state_annual,eia_power_co2:NH:ALL,co2,2005-01-01T00:00:00Z,8.24,New Hampshire: CO2 from power plants (million tonnes),NH 2005
+eia_power_co2_state_annual,eia_power_co2:NH:ALL,co2,2024-01-01T00:00:00Z,2.159,New Hampshire: CO2 from power plants (million tonnes),NH 2024
+eia_power_co2_state_annual,eia_power_co2:NJ:ALL,co2,2005-01-01T00:00:00Z,21.292,New Jersey: CO2 from power plants (million tonnes),NJ 2005
+eia_power_co2_state_annual,eia_power_co2:NJ:ALL,co2,2024-01-01T00:00:00Z,13.861,New Jersey: CO2 from power plants (million tonnes),NJ 2024
+eia_power_co2_state_annual,eia_power_co2:NM:ALL,co2,2005-01-01T00:00:00Z,33.274,New Mexico: CO2 from power plants (million tonnes),NM 2005
+eia_power_co2_state_annual,eia_power_co2:NM:ALL,co2,2024-01-01T00:00:00Z,13.402,New Mexico: CO2 from power plants (million tonnes),NM 2024
+eia_power_co2_state_annual,eia_power_co2:NV:ALL,co2,2005-01-01T00:00:00Z,26.199,Nevada: CO2 from power plants (million tonnes),NV 2005
+eia_power_co2_state_annual,eia_power_co2:NV:ALL,co2,2024-01-01T00:00:00Z,13.068,Nevada: CO2 from power plants (million tonnes),NV 2024
+eia_power_co2_state_annual,eia_power_co2:NY:ALL,co2,2005-01-01T00:00:00Z,61.025,New York: CO2 from power plants (million tonnes),NY 2005
+eia_power_co2_state_annual,eia_power_co2:NY:ALL,co2,2024-01-01T00:00:00Z,31.513,New York: CO2 from power plants (million tonnes),NY 2024
+eia_power_co2_state_annual,eia_power_co2:OH:ALL,co2,2005-01-01T00:00:00Z,133.417,Ohio: CO2 from power plants (million tonnes),OH 2005
+eia_power_co2_state_annual,eia_power_co2:OH:ALL,co2,2024-01-01T00:00:00Z,65.214,Ohio: CO2 from power plants (million tonnes),OH 2024
+eia_power_co2_state_annual,eia_power_co2:OK:ALL,co2,2005-01-01T00:00:00Z,52.152,Oklahoma: CO2 from power plants (million tonnes),OK 2005
+eia_power_co2_state_annual,eia_power_co2:OK:ALL,co2,2024-01-01T00:00:00Z,28.769,Oklahoma: CO2 from power plants (million tonnes),OK 2024
+eia_power_co2_state_annual,eia_power_co2:OR:ALL,co2,2005-01-01T00:00:00Z,9.053,Oregon: CO2 from power plants (million tonnes),OR 2005
+eia_power_co2_state_annual,eia_power_co2:OR:ALL,co2,2024-01-01T00:00:00Z,10.351,Oregon: CO2 from power plants (million tonnes),OR 2024
+eia_power_co2_state_annual,eia_power_co2:PA:ALL,co2,2005-01-01T00:00:00Z,128.123,Pennsylvania: CO2 from power plants (million tonnes),PA 2005
+eia_power_co2_state_annual,eia_power_co2:PA:ALL,co2,2024-01-01T00:00:00Z,72.323,Pennsylvania: CO2 from power plants (million tonnes),PA 2024
+eia_power_co2_state_annual,eia_power_co2:RI:ALL,co2,2005-01-01T00:00:00Z,2.616,Rhode Island: CO2 from power plants (million tonnes),RI 2005
+eia_power_co2_state_annual,eia_power_co2:RI:ALL,co2,2024-01-01T00:00:00Z,3.68,Rhode Island: CO2 from power plants (million tonnes),RI 2024
+eia_power_co2_state_annual,eia_power_co2:SC:ALL,co2,2005-01-01T00:00:00Z,41.318,South Carolina: CO2 from power plants (million tonnes),SC 2005
+eia_power_co2_state_annual,eia_power_co2:SC:ALL,co2,2024-01-01T00:00:00Z,26.896,South Carolina: CO2 from power plants (million tonnes),SC 2024
+eia_power_co2_state_annual,eia_power_co2:SD:ALL,co2,2005-01-01T00:00:00Z,3.355,South Dakota: CO2 from power plants (million tonnes),SD 2005
+eia_power_co2_state_annual,eia_power_co2:SD:ALL,co2,2024-01-01T00:00:00Z,3.016,South Dakota: CO2 from power plants (million tonnes),SD 2024
+eia_power_co2_state_annual,eia_power_co2:TN:ALL,co2,2005-01-01T00:00:00Z,60.634,Tennessee: CO2 from power plants (million tonnes),TN 2005
+eia_power_co2_state_annual,eia_power_co2:TN:ALL,co2,2024-01-01T00:00:00Z,27.84,Tennessee: CO2 from power plants (million tonnes),TN 2024
+eia_power_co2_state_annual,eia_power_co2:TX:ALL,co2,2005-01-01T00:00:00Z,261.332,Texas: CO2 from power plants (million tonnes),TX 2005
+eia_power_co2_state_annual,eia_power_co2:TX:ALL,co2,2024-01-01T00:00:00Z,211.902,Texas: CO2 from power plants (million tonnes),TX 2024
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2005-01-01T00:00:00Z,2543.838,the US: CO2 from power plants (million tonnes),US 2005
+eia_power_co2_state_annual,eia_power_co2:US:ALL,co2,2024-01-01T00:00:00Z,1537.073,the US: CO2 from power plants (million tonnes),US 2024
+eia_power_co2_state_annual,eia_power_co2:UT:ALL,co2,2005-01-01T00:00:00Z,36.324,Utah: CO2 from power plants (million tonnes),UT 2005
+eia_power_co2_state_annual,eia_power_co2:UT:ALL,co2,2024-01-01T00:00:00Z,21.12,Utah: CO2 from power plants (million tonnes),UT 2024
+eia_power_co2_state_annual,eia_power_co2:VA:ALL,co2,2005-01-01T00:00:00Z,48.216,Virginia: CO2 from power plants (million tonnes),VA 2005
+eia_power_co2_state_annual,eia_power_co2:VA:ALL,co2,2024-01-01T00:00:00Z,29.439,Virginia: CO2 from power plants (million tonnes),VA 2024
+eia_power_co2_state_annual,eia_power_co2:VT:ALL,co2,2005-01-01T00:00:00Z,0.014,Vermont: CO2 from power plants (million tonnes),VT 2005
+eia_power_co2_state_annual,eia_power_co2:VT:ALL,co2,2024-01-01T00:00:00Z,0.008,Vermont: CO2 from power plants (million tonnes),VT 2024
+eia_power_co2_state_annual,eia_power_co2:WA:ALL,co2,2005-01-01T00:00:00Z,15.115,Washington: CO2 from power plants (million tonnes),WA 2005
+eia_power_co2_state_annual,eia_power_co2:WA:ALL,co2,2024-01-01T00:00:00Z,11.61,Washington: CO2 from power plants (million tonnes),WA 2024
+eia_power_co2_state_annual,eia_power_co2:WI:ALL,co2,2005-01-01T00:00:00Z,54.802,Wisconsin: CO2 from power plants (million tonnes),WI 2005
+eia_power_co2_state_annual,eia_power_co2:WI:ALL,co2,2024-01-01T00:00:00Z,32.335,Wisconsin: CO2 from power plants (million tonnes),WI 2024
+eia_power_co2_state_annual,eia_power_co2:WV:ALL,co2,2005-01-01T00:00:00Z,85.764,West Virginia: CO2 from power plants (million tonnes),WV 2005
+eia_power_co2_state_annual,eia_power_co2:WV:ALL,co2,2024-01-01T00:00:00Z,43.967,West Virginia: CO2 from power plants (million tonnes),WV 2024
+eia_power_co2_state_annual,eia_power_co2:WY:ALL,co2,2005-01-01T00:00:00Z,46.203,Wyoming: CO2 from power plants (million tonnes),WY 2005
+eia_power_co2_state_annual,eia_power_co2:WY:ALL,co2,2024-01-01T00:00:00Z,31.905,Wyoming: CO2 from power plants (million tonnes),WY 2024

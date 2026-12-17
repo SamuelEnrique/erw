@@ -1,0 +1,62 @@
+# Chain 920, q1334: In how many states did wells produce more natural gas from January to July 2026 than in the same months of 2019?
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:43:06Z
+# Careful: EIA's marketed natural gas production, million cubic feet, January to July. EIA's monthly table names 16 producing states; the rest are summed as 'other states', and federal offshore waters apart, so the count is of the 16.
+# eia_gas_production_state_monthly: Retrieved: 20261021T211419Z (UTC) by warehouse/connectors/eia_gas_production_state.py; 0 requests of 30
+# eia_gas_production_state_monthly: Source: eia:natural-gas/prod/sum U.S. Energy Information Administration, Natural Gas Monthly, production by state (API v2, route natural-gas/prod/sum), https://www.eia.gov/naturalgas/monthly/
+# eia_gas_production_state_monthly: File holds 47805 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_production_state_monthly,eia_gas_production:AK,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.196658,"Alaska: marketed natural gas, January to July (trillion cubic feet)",AK 2019
+eia_gas_production_state_monthly,eia_gas_production:AK,marketed_production_jan_jul,2026-01-01T00:00:00Z,0.221785,"Alaska: marketed natural gas, January to July (trillion cubic feet)",AK 2026
+eia_gas_production_state_monthly,eia_gas_production:AL,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.077341,"Alabama: marketed natural gas, January to July (trillion cubic feet)",AL 2019
+eia_gas_production_state_monthly,eia_gas_production:AR,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.311788,"Arkansas: marketed natural gas, January to July (trillion cubic feet)",AR 2019
+eia_gas_production_state_monthly,eia_gas_production:AR,marketed_production_jan_jul,2026-01-01T00:00:00Z,0.182119,"Arkansas: marketed natural gas, January to July (trillion cubic feet)",AR 2026
+eia_gas_production_state_monthly,eia_gas_production:AZ,marketed_production_jan_jul,2019-01-01T00:00:00Z,3.1e-05,"Arizona: marketed natural gas, January to July (trillion cubic feet)",AZ 2019
+eia_gas_production_state_monthly,eia_gas_production:CA,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.115681,"California: marketed natural gas, January to July (trillion cubic feet)",CA 2019
+eia_gas_production_state_monthly,eia_gas_production:CA,marketed_production_jan_jul,2026-01-01T00:00:00Z,0.061199,"California: marketed natural gas, January to July (trillion cubic feet)",CA 2026
+eia_gas_production_state_monthly,eia_gas_production:CO,marketed_production_jan_jul,2019-01-01T00:00:00Z,1.133248,"Colorado: marketed natural gas, January to July (trillion cubic feet)",CO 2019
+eia_gas_production_state_monthly,eia_gas_production:CO,marketed_production_jan_jul,2026-01-01T00:00:00Z,1.093844,"Colorado: marketed natural gas, January to July (trillion cubic feet)",CO 2026
+eia_gas_production_state_monthly,eia_gas_production:FL,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.000502,"Florida: marketed natural gas, January to July (trillion cubic feet)",FL 2019
+eia_gas_production_state_monthly,eia_gas_production:IL,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.001331,"Illinois: marketed natural gas, January to July (trillion cubic feet)",IL 2019
+eia_gas_production_state_monthly,eia_gas_production:IN,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.003027,"Indiana: marketed natural gas, January to July (trillion cubic feet)",IN 2019
+eia_gas_production_state_monthly,eia_gas_production:KS,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.107877,"Kansas: marketed natural gas, January to July (trillion cubic feet)",KS 2019
+eia_gas_production_state_monthly,eia_gas_production:KS,marketed_production_jan_jul,2026-01-01T00:00:00Z,0.068662,"Kansas: marketed natural gas, January to July (trillion cubic feet)",KS 2026
+eia_gas_production_state_monthly,eia_gas_production:KY,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.046043,"Kentucky: marketed natural gas, January to July (trillion cubic feet)",KY 2019
+eia_gas_production_state_monthly,eia_gas_production:LA,marketed_production_jan_jul,2019-01-01T00:00:00Z,1.840637,"Louisiana: marketed natural gas, January to July (trillion cubic feet)",LA 2019
+eia_gas_production_state_monthly,eia_gas_production:LA,marketed_production_jan_jul,2026-01-01T00:00:00Z,2.41609,"Louisiana: marketed natural gas, January to July (trillion cubic feet)",LA 2026
+eia_gas_production_state_monthly,eia_gas_production:MD,marketed_production_jan_jul,2019-01-01T00:00:00Z,7e-06,"Maryland: marketed natural gas, January to July (trillion cubic feet)",MD 2019
+eia_gas_production_state_monthly,eia_gas_production:MI,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.04916,"Michigan: marketed natural gas, January to July (trillion cubic feet)",MI 2019
+eia_gas_production_state_monthly,eia_gas_production:MO,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.0,"Missouri: marketed natural gas, January to July (trillion cubic feet)",MO 2019
+eia_gas_production_state_monthly,eia_gas_production:MS,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.019582,"Mississippi: marketed natural gas, January to July (trillion cubic feet)",MS 2019
+eia_gas_production_state_monthly,eia_gas_production:MT,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.025285,"Montana: marketed natural gas, January to July (trillion cubic feet)",MT 2019
+eia_gas_production_state_monthly,eia_gas_production:MT,marketed_production_jan_jul,2026-01-01T00:00:00Z,0.026307,"Montana: marketed natural gas, January to July (trillion cubic feet)",MT 2026
+eia_gas_production_state_monthly,eia_gas_production:ND,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.468402,"North Dakota: marketed natural gas, January to July (trillion cubic feet)",ND 2019
+eia_gas_production_state_monthly,eia_gas_production:ND,marketed_production_jan_jul,2026-01-01T00:00:00Z,0.706764,"North Dakota: marketed natural gas, January to July (trillion cubic feet)",ND 2026
+eia_gas_production_state_monthly,eia_gas_production:NE,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.000219,"Nebraska: marketed natural gas, January to July (trillion cubic feet)",NE 2019
+eia_gas_production_state_monthly,eia_gas_production:NM,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.991658,"New Mexico: marketed natural gas, January to July (trillion cubic feet)",NM 2019
+eia_gas_production_state_monthly,eia_gas_production:NM,marketed_production_jan_jul,2026-01-01T00:00:00Z,2.578158,"New Mexico: marketed natural gas, January to July (trillion cubic feet)",NM 2026
+eia_gas_production_state_monthly,eia_gas_production:NV,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.0,"Nevada: marketed natural gas, January to July (trillion cubic feet)",NV 2019
+eia_gas_production_state_monthly,eia_gas_production:NY,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.006367,"New York: marketed natural gas, January to July (trillion cubic feet)",NY 2019
+eia_gas_production_state_monthly,eia_gas_production:OH,marketed_production_jan_jul,2019-01-01T00:00:00Z,1.485579,"Ohio: marketed natural gas, January to July (trillion cubic feet)",OH 2019
+eia_gas_production_state_monthly,eia_gas_production:OH,marketed_production_jan_jul,2026-01-01T00:00:00Z,1.241771,"Ohio: marketed natural gas, January to July (trillion cubic feet)",OH 2026
+eia_gas_production_state_monthly,eia_gas_production:OK,marketed_production_jan_jul,2019-01-01T00:00:00Z,1.749967,"Oklahoma: marketed natural gas, January to July (trillion cubic feet)",OK 2019
+eia_gas_production_state_monthly,eia_gas_production:OK,marketed_production_jan_jul,2026-01-01T00:00:00Z,1.715161,"Oklahoma: marketed natural gas, January to July (trillion cubic feet)",OK 2026
+eia_gas_production_state_monthly,eia_gas_production:OR,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.000259,"Oregon: marketed natural gas, January to July (trillion cubic feet)",OR 2019
+eia_gas_production_state_monthly,eia_gas_production:PA,marketed_production_jan_jul,2019-01-01T00:00:00Z,3.946821,"Pennsylvania: marketed natural gas, January to July (trillion cubic feet)",PA 2019
+eia_gas_production_state_monthly,eia_gas_production:PA,marketed_production_jan_jul,2026-01-01T00:00:00Z,4.488743,"Pennsylvania: marketed natural gas, January to July (trillion cubic feet)",PA 2026
+eia_gas_production_state_monthly,eia_gas_production:R3FM,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.582275,"R3FM: marketed natural gas, January to July (trillion cubic feet)",R3FM 2019
+eia_gas_production_state_monthly,eia_gas_production:R3FM,marketed_production_jan_jul,2026-01-01T00:00:00Z,0.434618,"R3FM: marketed natural gas, January to July (trillion cubic feet)",R3FM 2026
+eia_gas_production_state_monthly,eia_gas_production:R98,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.268505,"R98: marketed natural gas, January to July (trillion cubic feet)",R98 2019
+eia_gas_production_state_monthly,eia_gas_production:R98,marketed_production_jan_jul,2026-01-01T00:00:00Z,0.196822,"R98: marketed natural gas, January to July (trillion cubic feet)",R98 2026
+eia_gas_production_state_monthly,eia_gas_production:SD,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.000236,"South Dakota: marketed natural gas, January to July (trillion cubic feet)",SD 2019
+eia_gas_production_state_monthly,eia_gas_production:TN,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.001804,"Tennessee: marketed natural gas, January to July (trillion cubic feet)",TN 2019
+eia_gas_production_state_monthly,eia_gas_production:TX,marketed_production_jan_jul,2019-01-01T00:00:00Z,5.254276,"Texas: marketed natural gas, January to July (trillion cubic feet)",TX 2019
+eia_gas_production_state_monthly,eia_gas_production:TX,marketed_production_jan_jul,2026-01-01T00:00:00Z,7.640279,"Texas: marketed natural gas, January to July (trillion cubic feet)",TX 2026
+eia_gas_production_state_monthly,eia_gas_production:US,marketed_production_jan_jul,2019-01-01T00:00:00Z,20.689178,"the US: marketed natural gas, January to July (trillion cubic feet)",US 2019
+eia_gas_production_state_monthly,eia_gas_production:US,marketed_production_jan_jul,2026-01-01T00:00:00Z,25.927037,"the US: marketed natural gas, January to July (trillion cubic feet)",US 2026
+eia_gas_production_state_monthly,eia_gas_production:UT,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.15947,"Utah: marketed natural gas, January to July (trillion cubic feet)",UT 2019
+eia_gas_production_state_monthly,eia_gas_production:UT,marketed_production_jan_jul,2026-01-01T00:00:00Z,0.199768,"Utah: marketed natural gas, January to July (trillion cubic feet)",UT 2026
+eia_gas_production_state_monthly,eia_gas_production:VA,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.061933,"Virginia: marketed natural gas, January to July (trillion cubic feet)",VA 2019
+eia_gas_production_state_monthly,eia_gas_production:WV,marketed_production_jan_jul,2019-01-01T00:00:00Z,1.189905,"West Virginia: marketed natural gas, January to July (trillion cubic feet)",WV 2019
+eia_gas_production_state_monthly,eia_gas_production:WV,marketed_production_jan_jul,2026-01-01T00:00:00Z,2.12392,"West Virginia: marketed natural gas, January to July (trillion cubic feet)",WV 2026
+eia_gas_production_state_monthly,eia_gas_production:WY,marketed_production_jan_jul,2019-01-01T00:00:00Z,0.861146,"Wyoming: marketed natural gas, January to July (trillion cubic feet)",WY 2019
+eia_gas_production_state_monthly,eia_gas_production:WY,marketed_production_jan_jul,2026-01-01T00:00:00Z,0.531023,"Wyoming: marketed natural gas, January to July (trillion cubic feet)",WY 2026

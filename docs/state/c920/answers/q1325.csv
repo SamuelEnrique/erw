@@ -1,0 +1,215 @@
+# Chain 920, q1325: In how many states did homes use less energy in 2024 than in 2004?
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:43:06Z
+# Careful: EIA's State Energy Data System: all energy used in homes (electricity as delivered, natural gas, oil, propane and wood), trillion Btu, as the year's weather left it: a mild winter lowers it. Per person divides by SEDS's resident population.
+# eia_seds_residential_annual: Retrieved: 20261023T230000Z (UTC) by warehouse/connectors/eia_seds_residential.py; 0 requests of 10
+# eia_seds_residential_annual: Source: eia:seds_residential U.S. Energy Information Administration, State Energy Data System (API v2, route seds), https://www.eia.gov/state/seds/
+# eia_seds_residential_annual: File holds 20020 rows, one snapshot; the previous file held 20020 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_seds_residential_annual,eia_seds_res:TERCB:AK,consumption,2004-01-01T00:00:00Z,52.35,Alaska: energy used by homes (TBtu),AK 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:AK,consumption,2024-01-01T00:00:00Z,49.123,Alaska: energy used by homes (TBtu),AK 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:AL,consumption,2004-01-01T00:00:00Z,356.075,Alabama: energy used by homes (TBtu),AL 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:AL,consumption,2024-01-01T00:00:00Z,331.569,Alabama: energy used by homes (TBtu),AL 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:AR,consumption,2004-01-01T00:00:00Z,206.123,Arkansas: energy used by homes (TBtu),AR 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:AR,consumption,2024-01-01T00:00:00Z,209.46,Arkansas: energy used by homes (TBtu),AR 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:AZ,consumption,2004-01-01T00:00:00Z,342.228,Arizona: energy used by homes (TBtu),AZ 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:AZ,consumption,2024-01-01T00:00:00Z,413.698,Arizona: energy used by homes (TBtu),AZ 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:CA,consumption,2004-01-01T00:00:00Z,1363.294,California: energy used by homes (TBtu),CA 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:CA,consumption,2024-01-01T00:00:00Z,1147.059,California: energy used by homes (TBtu),CA 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:CO,consumption,2004-01-01T00:00:00Z,310.15,Colorado: energy used by homes (TBtu),CO 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:CO,consumption,2024-01-01T00:00:00Z,311.89,Colorado: energy used by homes (TBtu),CO 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:CT,consumption,2004-01-01T00:00:00Z,296.852,Connecticut: energy used by homes (TBtu),CT 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:CT,consumption,2024-01-01T00:00:00Z,235.321,Connecticut: energy used by homes (TBtu),CT 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:DC,consumption,2004-01-01T00:00:00Z,38.951,the District of Columbia: energy used by homes (TBtu),DC 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:DC,consumption,2024-01-01T00:00:00Z,33.79,the District of Columbia: energy used by homes (TBtu),DC 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:DE,consumption,2004-01-01T00:00:00Z,67.018,Delaware: energy used by homes (TBtu),DE 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:DE,consumption,2024-01-01T00:00:00Z,62.64,Delaware: energy used by homes (TBtu),DE 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:FL,consumption,2004-01-01T00:00:00Z,1243.035,Florida: energy used by homes (TBtu),FL 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:FL,consumption,2024-01-01T00:00:00Z,1183.284,Florida: energy used by homes (TBtu),FL 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:GA,consumption,2004-01-01T00:00:00Z,704.344,Georgia: energy used by homes (TBtu),GA 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:GA,consumption,2024-01-01T00:00:00Z,717.097,Georgia: energy used by homes (TBtu),GA 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:HI,consumption,2004-01-01T00:00:00Z,32.095,Hawaii: energy used by homes (TBtu),HI 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:HI,consumption,2024-01-01T00:00:00Z,29.544,Hawaii: energy used by homes (TBtu),HI 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:IA,consumption,2004-01-01T00:00:00Z,230.261,Iowa: energy used by homes (TBtu),IA 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:IA,consumption,2024-01-01T00:00:00Z,162.0,Iowa: energy used by homes (TBtu),IA 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:ID,consumption,2004-01-01T00:00:00Z,90.183,Idaho: energy used by homes (TBtu),ID 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:ID,consumption,2024-01-01T00:00:00Z,111.151,Idaho: energy used by homes (TBtu),ID 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:IL,consumption,2004-01-01T00:00:00Z,974.185,Illinois: energy used by homes (TBtu),IL 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:IL,consumption,2024-01-01T00:00:00Z,817.145,Illinois: energy used by homes (TBtu),IL 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:IN,consumption,2004-01-01T00:00:00Z,529.881,Indiana: energy used by homes (TBtu),IN 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:IN,consumption,2024-01-01T00:00:00Z,475.574,Indiana: energy used by homes (TBtu),IN 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:KS,consumption,2004-01-01T00:00:00Z,229.218,Kansas: energy used by homes (TBtu),KS 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:KS,consumption,2024-01-01T00:00:00Z,166.435,Kansas: energy used by homes (TBtu),KS 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:KY,consumption,2004-01-01T00:00:00Z,363.234,Kentucky: energy used by homes (TBtu),KY 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:KY,consumption,2024-01-01T00:00:00Z,319.029,Kentucky: energy used by homes (TBtu),KY 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:LA,consumption,2004-01-01T00:00:00Z,289.241,Louisiana: energy used by homes (TBtu),LA 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:LA,consumption,2024-01-01T00:00:00Z,282.628,Louisiana: energy used by homes (TBtu),LA 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:MA,consumption,2004-01-01T00:00:00Z,450.632,Massachusetts: energy used by homes (TBtu),MA 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:MA,consumption,2024-01-01T00:00:00Z,378.996,Massachusetts: energy used by homes (TBtu),MA 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:MD,consumption,2004-01-01T00:00:00Z,439.835,Maryland: energy used by homes (TBtu),MD 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:MD,consumption,2024-01-01T00:00:00Z,357.197,Maryland: energy used by homes (TBtu),MD 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:ME,consumption,2004-01-01T00:00:00Z,101.232,Maine: energy used by homes (TBtu),ME 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:ME,consumption,2024-01-01T00:00:00Z,80.521,Maine: energy used by homes (TBtu),ME 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:MI,consumption,2004-01-01T00:00:00Z,832.732,Michigan: energy used by homes (TBtu),MI 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:MI,consumption,2024-01-01T00:00:00Z,661.406,Michigan: energy used by homes (TBtu),MI 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:MN,consumption,2004-01-01T00:00:00Z,404.292,Minnesota: energy used by homes (TBtu),MN 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:MN,consumption,2024-01-01T00:00:00Z,346.21,Minnesota: energy used by homes (TBtu),MN 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:MO,consumption,2004-01-01T00:00:00Z,499.636,Missouri: energy used by homes (TBtu),MO 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:MO,consumption,2024-01-01T00:00:00Z,458.961,Missouri: energy used by homes (TBtu),MO 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:MS,consumption,2004-01-01T00:00:00Z,230.335,Mississippi: energy used by homes (TBtu),MS 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:MS,consumption,2024-01-01T00:00:00Z,179.7,Mississippi: energy used by homes (TBtu),MS 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:MT,consumption,2004-01-01T00:00:00Z,67.184,Montana: energy used by homes (TBtu),MT 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:MT,consumption,2024-01-01T00:00:00Z,73.945,Montana: energy used by homes (TBtu),MT 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:NC,consumption,2004-01-01T00:00:00Z,686.947,North Carolina: energy used by homes (TBtu),NC 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:NC,consumption,2024-01-01T00:00:00Z,662.204,North Carolina: energy used by homes (TBtu),NC 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:ND,consumption,2004-01-01T00:00:00Z,62.38,North Dakota: energy used by homes (TBtu),ND 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:ND,consumption,2024-01-01T00:00:00Z,61.278,North Dakota: energy used by homes (TBtu),ND 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:NE,consumption,2004-01-01T00:00:00Z,149.532,Nebraska: energy used by homes (TBtu),NE 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:NE,consumption,2024-01-01T00:00:00Z,128.919,Nebraska: energy used by homes (TBtu),NE 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:NH,consumption,2004-01-01T00:00:00Z,93.801,New Hampshire: energy used by homes (TBtu),NH 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:NH,consumption,2024-01-01T00:00:00Z,91.836,New Hampshire: energy used by homes (TBtu),NH 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:NJ,consumption,2004-01-01T00:00:00Z,634.057,New Jersey: energy used by homes (TBtu),NJ 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:NJ,consumption,2024-01-01T00:00:00Z,550.06,New Jersey: energy used by homes (TBtu),NJ 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:NM,consumption,2004-01-01T00:00:00Z,107.616,New Mexico: energy used by homes (TBtu),NM 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:NM,consumption,2024-01-01T00:00:00Z,98.103,New Mexico: energy used by homes (TBtu),NM 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:NV,consumption,2004-01-01T00:00:00Z,150.471,Nevada: energy used by homes (TBtu),NV 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:NV,consumption,2024-01-01T00:00:00Z,153.337,Nevada: energy used by homes (TBtu),NV 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:NY,consumption,2004-01-01T00:00:00Z,1175.085,New York: energy used by homes (TBtu),NY 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:NY,consumption,2024-01-01T00:00:00Z,968.332,New York: energy used by homes (TBtu),NY 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:OH,consumption,2004-01-01T00:00:00Z,964.465,Ohio: energy used by homes (TBtu),OH 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:OH,consumption,2024-01-01T00:00:00Z,767.385,Ohio: energy used by homes (TBtu),OH 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:OK,consumption,2004-01-01T00:00:00Z,280.459,Oklahoma: energy used by homes (TBtu),OK 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:OK,consumption,2024-01-01T00:00:00Z,230.967,Oklahoma: energy used by homes (TBtu),OK 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:OR,consumption,2004-01-01T00:00:00Z,154.845,Oregon: energy used by homes (TBtu),OR 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:OR,consumption,2024-01-01T00:00:00Z,173.147,Oregon: energy used by homes (TBtu),OR 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:PA,consumption,2004-01-01T00:00:00Z,984.762,Pennsylvania: energy used by homes (TBtu),PA 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:PA,consumption,2024-01-01T00:00:00Z,819.276,Pennsylvania: energy used by homes (TBtu),PA 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:RI,consumption,2004-01-01T00:00:00Z,74.687,Rhode Island: energy used by homes (TBtu),RI 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:RI,consumption,2024-01-01T00:00:00Z,60.977,Rhode Island: energy used by homes (TBtu),RI 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:SC,consumption,2004-01-01T00:00:00Z,354.817,South Carolina: energy used by homes (TBtu),SC 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:SC,consumption,2024-01-01T00:00:00Z,370.712,South Carolina: energy used by homes (TBtu),SC 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:SD,consumption,2004-01-01T00:00:00Z,53.464,South Dakota: energy used by homes (TBtu),SD 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:SD,consumption,2024-01-01T00:00:00Z,44.217,South Dakota: energy used by homes (TBtu),SD 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:TN,consumption,2004-01-01T00:00:00Z,491.205,Tennessee: energy used by homes (TBtu),TN 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:TN,consumption,2024-01-01T00:00:00Z,492.028,Tennessee: energy used by homes (TBtu),TN 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:TX,consumption,2004-01-01T00:00:00Z,1417.546,Texas: energy used by homes (TBtu),TX 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:TX,consumption,2024-01-01T00:00:00Z,1513.986,Texas: energy used by homes (TBtu),TX 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:US,consumption,2004-01-01T00:00:00Z,20328.581,the US: energy used by homes (TBtu),US 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:US,consumption,2024-01-01T00:00:00Z,18424.026,the US: energy used by homes (TBtu),US 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:UT,consumption,2004-01-01T00:00:00Z,147.725,Utah: energy used by homes (TBtu),UT 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:UT,consumption,2024-01-01T00:00:00Z,190.672,Utah: energy used by homes (TBtu),UT 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:VA,consumption,2004-01-01T00:00:00Z,625.532,Virginia: energy used by homes (TBtu),VA 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:VA,consumption,2024-01-01T00:00:00Z,525.952,Virginia: energy used by homes (TBtu),VA 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:VT,consumption,2004-01-01T00:00:00Z,45.417,Vermont: energy used by homes (TBtu),VT 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:VT,consumption,2024-01-01T00:00:00Z,32.657,Vermont: energy used by homes (TBtu),VT 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:WA,consumption,2004-01-01T00:00:00Z,304.211,Washington: energy used by homes (TBtu),WA 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:WA,consumption,2024-01-01T00:00:00Z,330.16,Washington: energy used by homes (TBtu),WA 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:WI,consumption,2004-01-01T00:00:00Z,432.65,Wisconsin: energy used by homes (TBtu),WI 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:WI,consumption,2024-01-01T00:00:00Z,375.889,Wisconsin: energy used by homes (TBtu),WI 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:WV,consumption,2004-01-01T00:00:00Z,151.815,West Virginia: energy used by homes (TBtu),WV 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:WV,consumption,2024-01-01T00:00:00Z,141.012,West Virginia: energy used by homes (TBtu),WV 2024
+eia_seds_residential_annual,eia_seds_res:TERCB:WY,consumption,2004-01-01T00:00:00Z,40.494,Wyoming: energy used by homes (TBtu),WY 2004
+eia_seds_residential_annual,eia_seds_res:TERCB:WY,consumption,2024-01-01T00:00:00Z,45.549,Wyoming: energy used by homes (TBtu),WY 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:AK,population,2004-01-01T00:00:00Z,659000.0,Alaska: resident population,AK 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:AK,population,2024-01-01T00:00:00Z,737000.0,Alaska: resident population,AK 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:AL,population,2004-01-01T00:00:00Z,4531000.0,Alabama: resident population,AL 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:AL,population,2024-01-01T00:00:00Z,5163000.0,Alabama: resident population,AL 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:AR,population,2004-01-01T00:00:00Z,2750000.0,Arkansas: resident population,AR 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:AR,population,2024-01-01T00:00:00Z,3096000.0,Arkansas: resident population,AR 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:AZ,population,2004-01-01T00:00:00Z,5652000.0,Arizona: resident population,AZ 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:AZ,population,2024-01-01T00:00:00Z,7556000.0,Arizona: resident population,AZ 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:CA,population,2004-01-01T00:00:00Z,35575000.0,California: resident population,CA 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:CA,population,2024-01-01T00:00:00Z,39365000.0,California: resident population,CA 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:CO,population,2004-01-01T00:00:00Z,4575000.0,Colorado: resident population,CO 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:CO,population,2024-01-01T00:00:00Z,5989000.0,Colorado: resident population,CO 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:CT,population,2004-01-01T00:00:00Z,3496000.0,Connecticut: resident population,CT 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:CT,population,2024-01-01T00:00:00Z,3674000.0,Connecticut: resident population,CT 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:DC,population,2004-01-01T00:00:00Z,568000.0,the District of Columbia: resident population,DC 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:DC,population,2024-01-01T00:00:00Z,691000.0,the District of Columbia: resident population,DC 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:DE,population,2004-01-01T00:00:00Z,831000.0,Delaware: resident population,DE 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:DE,population,2024-01-01T00:00:00Z,1050000.0,Delaware: resident population,DE 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:FL,population,2004-01-01T00:00:00Z,17415000.0,Florida: resident population,FL 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:FL,population,2024-01-01T00:00:00Z,23266000.0,Florida: resident population,FL 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:GA,population,2004-01-01T00:00:00Z,8769000.0,Georgia: resident population,GA 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:GA,population,2024-01-01T00:00:00Z,11204000.0,Georgia: resident population,GA 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:HI,population,2004-01-01T00:00:00Z,1274000.0,Hawaii: resident population,HI 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:HI,population,2024-01-01T00:00:00Z,1435000.0,Hawaii: resident population,HI 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:IA,population,2004-01-01T00:00:00Z,2954000.0,Iowa: resident population,IA 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:IA,population,2024-01-01T00:00:00Z,3230000.0,Iowa: resident population,IA 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:ID,population,2004-01-01T00:00:00Z,1392000.0,Idaho: resident population,ID 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:ID,population,2024-01-01T00:00:00Z,2001000.0,Idaho: resident population,ID 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:IL,population,2004-01-01T00:00:00Z,12590000.0,Illinois: resident population,IL 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:IL,population,2024-01-01T00:00:00Z,12703000.0,Illinois: resident population,IL 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:IN,population,2004-01-01T00:00:00Z,6233000.0,Indiana: resident population,IN 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:IN,population,2024-01-01T00:00:00Z,6935000.0,Indiana: resident population,IN 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:KS,population,2004-01-01T00:00:00Z,2734000.0,Kansas: resident population,KS 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:KS,population,2024-01-01T00:00:00Z,2965000.0,Kansas: resident population,KS 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:KY,population,2004-01-01T00:00:00Z,4146000.0,Kentucky: resident population,KY 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:KY,population,2024-01-01T00:00:00Z,4584000.0,Kentucky: resident population,KY 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:LA,population,2004-01-01T00:00:00Z,4552000.0,Louisiana: resident population,LA 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:LA,population,2024-01-01T00:00:00Z,4615000.0,Louisiana: resident population,LA 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:MA,population,2004-01-01T00:00:00Z,6412000.0,Massachusetts: resident population,MA 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:MA,population,2024-01-01T00:00:00Z,7139000.0,Massachusetts: resident population,MA 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:MD,population,2004-01-01T00:00:00Z,5547000.0,Maryland: resident population,MD 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:MD,population,2024-01-01T00:00:00Z,6245000.0,Maryland: resident population,MD 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:ME,population,2004-01-01T00:00:00Z,1314000.0,Maine: resident population,ME 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:ME,population,2024-01-01T00:00:00Z,1408000.0,Maine: resident population,ME 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:MI,population,2004-01-01T00:00:00Z,10055000.0,Michigan: resident population,MI 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:MI,population,2024-01-01T00:00:00Z,10100000.0,Michigan: resident population,MI 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:MN,population,2004-01-01T00:00:00Z,5088000.0,Minnesota: resident population,MN 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:MN,population,2024-01-01T00:00:00Z,5797000.0,Minnesota: resident population,MN 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:MO,population,2004-01-01T00:00:00Z,5748000.0,Missouri: resident population,MO 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:MO,population,2024-01-01T00:00:00Z,6244000.0,Missouri: resident population,MO 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:MS,population,2004-01-01T00:00:00Z,2889000.0,Mississippi: resident population,MS 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:MS,population,2024-01-01T00:00:00Z,2950000.0,Mississippi: resident population,MS 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:MT,population,2004-01-01T00:00:00Z,930000.0,Montana: resident population,MT 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:MT,population,2024-01-01T00:00:00Z,1138000.0,Montana: resident population,MT 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:NC,population,2004-01-01T00:00:00Z,8553000.0,North Carolina: resident population,NC 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:NC,population,2024-01-01T00:00:00Z,11052000.0,North Carolina: resident population,NC 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:ND,population,2004-01-01T00:00:00Z,645000.0,North Dakota: resident population,ND 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:ND,population,2024-01-01T00:00:00Z,793000.0,North Dakota: resident population,ND 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:NE,population,2004-01-01T00:00:00Z,1749000.0,Nebraska: resident population,NE 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:NE,population,2024-01-01T00:00:00Z,2006000.0,Nebraska: resident population,NE 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:NH,population,2004-01-01T00:00:00Z,1290000.0,New Hampshire: resident population,NH 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:NH,population,2024-01-01T00:00:00Z,1409000.0,New Hampshire: resident population,NH 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:NJ,population,2004-01-01T00:00:00Z,8635000.0,New Jersey: resident population,NJ 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:NJ,population,2024-01-01T00:00:00Z,9506000.0,New Jersey: resident population,NJ 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:NM,population,2004-01-01T00:00:00Z,1904000.0,New Mexico: resident population,NM 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:NM,population,2024-01-01T00:00:00Z,2127000.0,New Mexico: resident population,NM 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:NV,population,2004-01-01T00:00:00Z,2346000.0,Nevada: resident population,NV 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:NV,population,2024-01-01T00:00:00Z,3254000.0,Nevada: resident population,NV 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:NY,population,2004-01-01T00:00:00Z,19172000.0,New York: resident population,NY 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:NY,population,2024-01-01T00:00:00Z,20001000.0,New York: resident population,NY 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:OH,population,2004-01-01T00:00:00Z,11452000.0,Ohio: resident population,OH 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:OH,population,2024-01-01T00:00:00Z,11861000.0,Ohio: resident population,OH 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:OK,population,2004-01-01T00:00:00Z,3525000.0,Oklahoma: resident population,OK 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:OK,population,2024-01-01T00:00:00Z,4098000.0,Oklahoma: resident population,OK 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:OR,population,2004-01-01T00:00:00Z,3569000.0,Oregon: resident population,OR 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:OR,population,2024-01-01T00:00:00Z,4265000.0,Oregon: resident population,OR 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:PA,population,2004-01-01T00:00:00Z,12411000.0,Pennsylvania: resident population,PA 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:PA,population,2024-01-01T00:00:00Z,13046000.0,Pennsylvania: resident population,PA 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:RI,population,2004-01-01T00:00:00Z,1075000.0,Rhode Island: resident population,RI 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:RI,population,2024-01-01T00:00:00Z,1110000.0,Rhode Island: resident population,RI 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:SC,population,2004-01-01T00:00:00Z,4211000.0,South Carolina: resident population,SC 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:SC,population,2024-01-01T00:00:00Z,5490000.0,South Carolina: resident population,SC 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:SD,population,2004-01-01T00:00:00Z,770000.0,South Dakota: resident population,SD 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:SD,population,2024-01-01T00:00:00Z,927000.0,South Dakota: resident population,SD 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:TN,population,2004-01-01T00:00:00Z,5911000.0,Tennessee: resident population,TN 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:TN,population,2024-01-01T00:00:00Z,7251000.0,Tennessee: resident population,TN 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:TX,population,2004-01-01T00:00:00Z,22394000.0,Texas: resident population,TX 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:TX,population,2024-01-01T00:00:00Z,31319000.0,Texas: resident population,TX 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2004-01-01T00:00:00Z,292805000.0,the US: resident population,US 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:US,population,2024-01-01T00:00:00Z,340004000.0,the US: resident population,US 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:UT,population,2004-01-01T00:00:00Z,2402000.0,Utah: resident population,UT 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:UT,population,2024-01-01T00:00:00Z,3503000.0,Utah: resident population,UT 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:VA,population,2004-01-01T00:00:00Z,7476000.0,Virginia: resident population,VA 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:VA,population,2024-01-01T00:00:00Z,8820000.0,Virginia: resident population,VA 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:VT,population,2004-01-01T00:00:00Z,620000.0,Vermont: resident population,VT 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:VT,population,2024-01-01T00:00:00Z,647000.0,Vermont: resident population,VT 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:WA,population,2004-01-01T00:00:00Z,6179000.0,Washington: resident population,WA 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:WA,population,2024-01-01T00:00:00Z,7928000.0,Washington: resident population,WA 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:WI,population,2004-01-01T00:00:00Z,5514000.0,Wisconsin: resident population,WI 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:WI,population,2024-01-01T00:00:00Z,5957000.0,Wisconsin: resident population,WI 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:WV,population,2004-01-01T00:00:00Z,1816000.0,West Virginia: resident population,WV 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:WV,population,2024-01-01T00:00:00Z,1767000.0,West Virginia: resident population,WV 2024
+eia_seds_residential_annual,eia_seds_res:TPOPP:WY,population,2004-01-01T00:00:00Z,509000.0,Wyoming: resident population,WY 2004
+eia_seds_residential_annual,eia_seds_res:TPOPP:WY,population,2024-01-01T00:00:00Z,587000.0,Wyoming: resident population,WY 2024

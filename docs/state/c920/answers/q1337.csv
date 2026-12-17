@@ -1,0 +1,859 @@
+# Chain 920, q1337: In how many countries did the sun make more electricity than coal in 2024, against 2015?
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:43:06Z
+# Careful: EIA's international electricity: net generation from solar and from coal by country, TWh, 2015 and 2024. Counted among the countries that made any power from coal; most countries burn none, and many small ones with no coal have some solar, shown apart. EIA's latest year is partly estimated.
+# eia_world_electricity_annual: Retrieved: 20261023T075752Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
+# eia_world_electricity_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world
+# eia_world_electricity_annual: File holds 332254 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_world_electricity_annual,eia_intl:ABW:116,generation,2015-01-01T00:00:00Z,0.01,Aruba: solar generation (TWh),ABW 2015
+eia_world_electricity_annual,eia_intl:ABW:116,generation,2024-01-01T00:00:00Z,0.029654615000000002,Aruba: solar generation (TWh),ABW 2024
+eia_world_electricity_annual,eia_intl:ABW:30,generation,2015-01-01T00:00:00Z,0.0,Aruba: coal generation (TWh),ABW 2015
+eia_world_electricity_annual,eia_intl:ABW:30,generation,2024-01-01T00:00:00Z,0.0,Aruba: coal generation (TWh),ABW 2024
+eia_world_electricity_annual,eia_intl:AFG:116,generation,2015-01-01T00:00:00Z,0.033,Afghanistan: solar generation (TWh),AFG 2015
+eia_world_electricity_annual,eia_intl:AFG:116,generation,2024-01-01T00:00:00Z,0.107212839,Afghanistan: solar generation (TWh),AFG 2024
+eia_world_electricity_annual,eia_intl:AFG:30,generation,2015-01-01T00:00:00Z,0.0982,Afghanistan: coal generation (TWh),AFG 2015
+eia_world_electricity_annual,eia_intl:AFG:30,generation,2024-01-01T00:00:00Z,0.028,Afghanistan: coal generation (TWh),AFG 2024
+eia_world_electricity_annual,eia_intl:AGO:116,generation,2015-01-01T00:00:00Z,0.018,Angola: solar generation (TWh),AGO 2015
+eia_world_electricity_annual,eia_intl:AGO:116,generation,2024-01-01T00:00:00Z,0.44139754,Angola: solar generation (TWh),AGO 2024
+eia_world_electricity_annual,eia_intl:AGO:30,generation,2015-01-01T00:00:00Z,0.0,Angola: coal generation (TWh),AGO 2015
+eia_world_electricity_annual,eia_intl:AGO:30,generation,2024-01-01T00:00:00Z,0.0,Angola: coal generation (TWh),AGO 2024
+eia_world_electricity_annual,eia_intl:ALB:116,generation,2015-01-01T00:00:00Z,0.001,Albania: solar generation (TWh),ALB 2015
+eia_world_electricity_annual,eia_intl:ALB:116,generation,2024-01-01T00:00:00Z,0.339270467,Albania: solar generation (TWh),ALB 2024
+eia_world_electricity_annual,eia_intl:ALB:30,generation,2015-01-01T00:00:00Z,0.0,Albania: coal generation (TWh),ALB 2015
+eia_world_electricity_annual,eia_intl:ALB:30,generation,2024-01-01T00:00:00Z,0.0,Albania: coal generation (TWh),ALB 2024
+eia_world_electricity_annual,eia_intl:ARE:116,generation,2015-01-01T00:00:00Z,0.299,United Arab Emirates: solar generation (TWh),ARE 2015
+eia_world_electricity_annual,eia_intl:ARE:116,generation,2024-01-01T00:00:00Z,9.124496942,United Arab Emirates: solar generation (TWh),ARE 2024
+eia_world_electricity_annual,eia_intl:ARE:30,generation,2015-01-01T00:00:00Z,0.0,United Arab Emirates: coal generation (TWh),ARE 2015
+eia_world_electricity_annual,eia_intl:ARE:30,generation,2024-01-01T00:00:00Z,0.0,United Arab Emirates: coal generation (TWh),ARE 2024
+eia_world_electricity_annual,eia_intl:ARG:116,generation,2015-01-01T00:00:00Z,0.0149,Argentina: solar generation (TWh),ARG 2015
+eia_world_electricity_annual,eia_intl:ARG:116,generation,2024-01-01T00:00:00Z,3.914659,Argentina: solar generation (TWh),ARG 2024
+eia_world_electricity_annual,eia_intl:ARG:30,generation,2015-01-01T00:00:00Z,2.37,Argentina: coal generation (TWh),ARG 2015
+eia_world_electricity_annual,eia_intl:ARG:30,generation,2024-01-01T00:00:00Z,0.610728,Argentina: coal generation (TWh),ARG 2024
+eia_world_electricity_annual,eia_intl:ARM:116,generation,2015-01-01T00:00:00Z,0.0,Armenia: solar generation (TWh),ARM 2015
+eia_world_electricity_annual,eia_intl:ARM:116,generation,2024-01-01T00:00:00Z,0.880513955,Armenia: solar generation (TWh),ARM 2024
+eia_world_electricity_annual,eia_intl:ARM:30,generation,2015-01-01T00:00:00Z,0.0,Armenia: coal generation (TWh),ARM 2015
+eia_world_electricity_annual,eia_intl:ARM:30,generation,2024-01-01T00:00:00Z,0.0,Armenia: coal generation (TWh),ARM 2024
+eia_world_electricity_annual,eia_intl:ASM:116,generation,2015-01-01T00:00:00Z,0.002,American Samoa: solar generation (TWh),ASM 2015
+eia_world_electricity_annual,eia_intl:ASM:116,generation,2024-01-01T00:00:00Z,0.005702811,American Samoa: solar generation (TWh),ASM 2024
+eia_world_electricity_annual,eia_intl:ASM:30,generation,2015-01-01T00:00:00Z,0.0,American Samoa: coal generation (TWh),ASM 2015
+eia_world_electricity_annual,eia_intl:ASM:30,generation,2024-01-01T00:00:00Z,0.0,American Samoa: coal generation (TWh),ASM 2024
+eia_world_electricity_annual,eia_intl:ATA:116,generation,2015-01-01T00:00:00Z,0.0,Antarctica: solar generation (TWh),ATA 2015
+eia_world_electricity_annual,eia_intl:ATA:116,generation,2024-01-01T00:00:00Z,0.0,Antarctica: solar generation (TWh),ATA 2024
+eia_world_electricity_annual,eia_intl:ATA:30,generation,2015-01-01T00:00:00Z,0.0,Antarctica: coal generation (TWh),ATA 2015
+eia_world_electricity_annual,eia_intl:ATA:30,generation,2024-01-01T00:00:00Z,0.0,Antarctica: coal generation (TWh),ATA 2024
+eia_world_electricity_annual,eia_intl:ATG:116,generation,2015-01-01T00:00:00Z,0.0054,Antigua and Barbuda: solar generation (TWh),ATG 2015
+eia_world_electricity_annual,eia_intl:ATG:116,generation,2024-01-01T00:00:00Z,0.026232929,Antigua and Barbuda: solar generation (TWh),ATG 2024
+eia_world_electricity_annual,eia_intl:ATG:30,generation,2015-01-01T00:00:00Z,0.0,Antigua and Barbuda: coal generation (TWh),ATG 2015
+eia_world_electricity_annual,eia_intl:ATG:30,generation,2024-01-01T00:00:00Z,0.0,Antigua and Barbuda: coal generation (TWh),ATG 2024
+eia_world_electricity_annual,eia_intl:AUS:116,generation,2015-01-01T00:00:00Z,5.023,Australia: solar generation (TWh),AUS 2015
+eia_world_electricity_annual,eia_intl:AUS:116,generation,2024-01-01T00:00:00Z,53.2270941,Australia: solar generation (TWh),AUS 2024
+eia_world_electricity_annual,eia_intl:AUS:30,generation,2015-01-01T00:00:00Z,158.61,Australia: coal generation (TWh),AUS 2015
+eia_world_electricity_annual,eia_intl:AUS:30,generation,2024-01-01T00:00:00Z,119.07529,Australia: coal generation (TWh),AUS 2024
+eia_world_electricity_annual,eia_intl:AUT:116,generation,2015-01-01T00:00:00Z,0.8891,Austria: solar generation (TWh),AUT 2015
+eia_world_electricity_annual,eia_intl:AUT:116,generation,2024-01-01T00:00:00Z,3.678444,Austria: solar generation (TWh),AUT 2024
+eia_world_electricity_annual,eia_intl:AUT:30,generation,2015-01-01T00:00:00Z,4.8016,Austria: coal generation (TWh),AUT 2015
+eia_world_electricity_annual,eia_intl:AUT:30,generation,2024-01-01T00:00:00Z,0.023648,Austria: coal generation (TWh),AUT 2024
+eia_world_electricity_annual,eia_intl:AZE:116,generation,2015-01-01T00:00:00Z,0.005,Azerbaijan: solar generation (TWh),AZE 2015
+eia_world_electricity_annual,eia_intl:AZE:116,generation,2024-01-01T00:00:00Z,0.077178037,Azerbaijan: solar generation (TWh),AZE 2024
+eia_world_electricity_annual,eia_intl:AZE:30,generation,2015-01-01T00:00:00Z,0.0,Azerbaijan: coal generation (TWh),AZE 2015
+eia_world_electricity_annual,eia_intl:AZE:30,generation,2024-01-01T00:00:00Z,0.0,Azerbaijan: coal generation (TWh),AZE 2024
+eia_world_electricity_annual,eia_intl:BDI:116,generation,2015-01-01T00:00:00Z,0.005,Burundi: solar generation (TWh),BDI 2015
+eia_world_electricity_annual,eia_intl:BDI:116,generation,2024-01-01T00:00:00Z,0.002281124,Burundi: solar generation (TWh),BDI 2024
+eia_world_electricity_annual,eia_intl:BDI:30,generation,2015-01-01T00:00:00Z,0.0,Burundi: coal generation (TWh),BDI 2015
+eia_world_electricity_annual,eia_intl:BDI:30,generation,2024-01-01T00:00:00Z,0.0,Burundi: coal generation (TWh),BDI 2024
+eia_world_electricity_annual,eia_intl:BEL:116,generation,2015-01-01T00:00:00Z,3.0342,Belgium: solar generation (TWh),BEL 2015
+eia_world_electricity_annual,eia_intl:BEL:116,generation,2024-01-01T00:00:00Z,8.518591,Belgium: solar generation (TWh),BEL 2024
+eia_world_electricity_annual,eia_intl:BEL:30,generation,2015-01-01T00:00:00Z,2.075,Belgium: coal generation (TWh),BEL 2015
+eia_world_electricity_annual,eia_intl:BEL:30,generation,2024-01-01T00:00:00Z,0.0224,Belgium: coal generation (TWh),BEL 2024
+eia_world_electricity_annual,eia_intl:BEN:116,generation,2015-01-01T00:00:00Z,0.005,Benin: solar generation (TWh),BEN 2015
+eia_world_electricity_annual,eia_intl:BEN:116,generation,2024-01-01T00:00:00Z,0.03763855,Benin: solar generation (TWh),BEN 2024
+eia_world_electricity_annual,eia_intl:BEN:30,generation,2015-01-01T00:00:00Z,0.0,Benin: coal generation (TWh),BEN 2015
+eia_world_electricity_annual,eia_intl:BEN:30,generation,2024-01-01T00:00:00Z,0.0,Benin: coal generation (TWh),BEN 2024
+eia_world_electricity_annual,eia_intl:BFA:116,generation,2015-01-01T00:00:00Z,0.013,Burkina Faso: solar generation (TWh),BFA 2015
+eia_world_electricity_annual,eia_intl:BFA:116,generation,2024-01-01T00:00:00Z,0.106072277,Burkina Faso: solar generation (TWh),BFA 2024
+eia_world_electricity_annual,eia_intl:BFA:30,generation,2015-01-01T00:00:00Z,0.0,Burkina Faso: coal generation (TWh),BFA 2015
+eia_world_electricity_annual,eia_intl:BFA:30,generation,2024-01-01T00:00:00Z,0.0,Burkina Faso: coal generation (TWh),BFA 2024
+eia_world_electricity_annual,eia_intl:BGD:116,generation,2015-01-01T00:00:00Z,0.198,Bangladesh: solar generation (TWh),BGD 2015
+eia_world_electricity_annual,eia_intl:BGD:116,generation,2024-01-01T00:00:00Z,1.21697978,Bangladesh: solar generation (TWh),BGD 2024
+eia_world_electricity_annual,eia_intl:BGD:30,generation,2015-01-01T00:00:00Z,0.997,Bangladesh: coal generation (TWh),BGD 2015
+eia_world_electricity_annual,eia_intl:BGD:30,generation,2024-01-01T00:00:00Z,20.286,Bangladesh: coal generation (TWh),BGD 2024
+eia_world_electricity_annual,eia_intl:BGR:116,generation,2015-01-01T00:00:00Z,1.383,Bulgaria: solar generation (TWh),BGR 2015
+eia_world_electricity_annual,eia_intl:BGR:116,generation,2024-01-01T00:00:00Z,5.4212895,Bulgaria: solar generation (TWh),BGR 2024
+eia_world_electricity_annual,eia_intl:BGR:30,generation,2015-01-01T00:00:00Z,22.522,Bulgaria: coal generation (TWh),BGR 2015
+eia_world_electricity_annual,eia_intl:BGR:30,generation,2024-01-01T00:00:00Z,8.758019,Bulgaria: coal generation (TWh),BGR 2024
+eia_world_electricity_annual,eia_intl:BHR:116,generation,2015-01-01T00:00:00Z,0.0083,Bahrain: solar generation (TWh),BHR 2015
+eia_world_electricity_annual,eia_intl:BHR:116,generation,2024-01-01T00:00:00Z,0.102650591,Bahrain: solar generation (TWh),BHR 2024
+eia_world_electricity_annual,eia_intl:BHR:30,generation,2015-01-01T00:00:00Z,0.0,Bahrain: coal generation (TWh),BHR 2015
+eia_world_electricity_annual,eia_intl:BHR:30,generation,2024-01-01T00:00:00Z,0.0,Bahrain: coal generation (TWh),BHR 2024
+eia_world_electricity_annual,eia_intl:BHS:116,generation,2015-01-01T00:00:00Z,0.002,The Bahamas: solar generation (TWh),BHS 2015
+eia_world_electricity_annual,eia_intl:BHS:116,generation,2024-01-01T00:00:00Z,0.020530118,The Bahamas: solar generation (TWh),BHS 2024
+eia_world_electricity_annual,eia_intl:BHS:30,generation,2015-01-01T00:00:00Z,0.0,The Bahamas: coal generation (TWh),BHS 2015
+eia_world_electricity_annual,eia_intl:BHS:30,generation,2024-01-01T00:00:00Z,0.0,The Bahamas: coal generation (TWh),BHS 2024
+eia_world_electricity_annual,eia_intl:BIH:116,generation,2015-01-01T00:00:00Z,0.009,Bosnia and Herzegovina: solar generation (TWh),BIH 2015
+eia_world_electricity_annual,eia_intl:BIH:116,generation,2024-01-01T00:00:00Z,0.18477106299999999,Bosnia and Herzegovina: solar generation (TWh),BIH 2024
+eia_world_electricity_annual,eia_intl:BIH:30,generation,2015-01-01T00:00:00Z,9.999,Bosnia and Herzegovina: coal generation (TWh),BIH 2015
+eia_world_electricity_annual,eia_intl:BIH:30,generation,2024-01-01T00:00:00Z,9.617,Bosnia and Herzegovina: coal generation (TWh),BIH 2024
+eia_world_electricity_annual,eia_intl:BLR:116,generation,2015-01-01T00:00:00Z,0.008,Belarus: solar generation (TWh),BLR 2015
+eia_world_electricity_annual,eia_intl:BLR:116,generation,2024-01-01T00:00:00Z,0.26066597399999997,Belarus: solar generation (TWh),BLR 2024
+eia_world_electricity_annual,eia_intl:BLR:30,generation,2015-01-01T00:00:00Z,0.038,Belarus: coal generation (TWh),BLR 2015
+eia_world_electricity_annual,eia_intl:BLR:30,generation,2024-01-01T00:00:00Z,0.024,Belarus: coal generation (TWh),BLR 2024
+eia_world_electricity_annual,eia_intl:BLZ:116,generation,2015-01-01T00:00:00Z,0.0006,Belize: solar generation (TWh),BLZ 2015
+eia_world_electricity_annual,eia_intl:BLZ:116,generation,2024-01-01T00:00:00Z,0.012,Belize: solar generation (TWh),BLZ 2024
+eia_world_electricity_annual,eia_intl:BLZ:30,generation,2015-01-01T00:00:00Z,0.0,Belize: coal generation (TWh),BLZ 2015
+eia_world_electricity_annual,eia_intl:BLZ:30,generation,2024-01-01T00:00:00Z,0.0,Belize: coal generation (TWh),BLZ 2024
+eia_world_electricity_annual,eia_intl:BMU:116,generation,2015-01-01T00:00:00Z,0.0,Bermuda: solar generation (TWh),BMU 2015
+eia_world_electricity_annual,eia_intl:BMU:116,generation,2024-01-01T00:00:00Z,0.0,Bermuda: solar generation (TWh),BMU 2024
+eia_world_electricity_annual,eia_intl:BMU:30,generation,2015-01-01T00:00:00Z,0.0,Bermuda: coal generation (TWh),BMU 2015
+eia_world_electricity_annual,eia_intl:BMU:30,generation,2024-01-01T00:00:00Z,0.0,Bermuda: coal generation (TWh),BMU 2024
+eia_world_electricity_annual,eia_intl:BOL:116,generation,2015-01-01T00:00:00Z,0.005,Bolivia: solar generation (TWh),BOL 2015
+eia_world_electricity_annual,eia_intl:BOL:116,generation,2024-01-01T00:00:00Z,0.40033730300000003,Bolivia: solar generation (TWh),BOL 2024
+eia_world_electricity_annual,eia_intl:BOL:30,generation,2015-01-01T00:00:00Z,0.0,Bolivia: coal generation (TWh),BOL 2015
+eia_world_electricity_annual,eia_intl:BOL:30,generation,2024-01-01T00:00:00Z,0.0,Bolivia: coal generation (TWh),BOL 2024
+eia_world_electricity_annual,eia_intl:BRA:116,generation,2015-01-01T00:00:00Z,0.0587,Brazil: solar generation (TWh),BRA 2015
+eia_world_electricity_annual,eia_intl:BRA:116,generation,2024-01-01T00:00:00Z,68.6735673,Brazil: solar generation (TWh),BRA 2024
+eia_world_electricity_annual,eia_intl:BRA:30,generation,2015-01-01T00:00:00Z,19.133,Brazil: coal generation (TWh),BRA 2015
+eia_world_electricity_annual,eia_intl:BRA:30,generation,2024-01-01T00:00:00Z,10.264709,Brazil: coal generation (TWh),BRA 2024
+eia_world_electricity_annual,eia_intl:BRB:116,generation,2015-01-01T00:00:00Z,0.014,Barbados: solar generation (TWh),BRB 2015
+eia_world_electricity_annual,eia_intl:BRB:116,generation,2024-01-01T00:00:00Z,0.097731916,Barbados: solar generation (TWh),BRB 2024
+eia_world_electricity_annual,eia_intl:BRB:30,generation,2015-01-01T00:00:00Z,0.0,Barbados: coal generation (TWh),BRB 2015
+eia_world_electricity_annual,eia_intl:BRB:30,generation,2024-01-01T00:00:00Z,0.0,Barbados: coal generation (TWh),BRB 2024
+eia_world_electricity_annual,eia_intl:BRN:116,generation,2015-01-01T00:00:00Z,0.001,Brunei: solar generation (TWh),BRN 2015
+eia_world_electricity_annual,eia_intl:BRN:116,generation,2024-01-01T00:00:00Z,0.005702811,Brunei: solar generation (TWh),BRN 2024
+eia_world_electricity_annual,eia_intl:BRN:30,generation,2015-01-01T00:00:00Z,0.0,Brunei: coal generation (TWh),BRN 2015
+eia_world_electricity_annual,eia_intl:BRN:30,generation,2024-01-01T00:00:00Z,1.1,Brunei: coal generation (TWh),BRN 2024
+eia_world_electricity_annual,eia_intl:BTN:116,generation,2015-01-01T00:00:00Z,0.0,Bhutan: solar generation (TWh),BTN 2015
+eia_world_electricity_annual,eia_intl:BTN:116,generation,2024-01-01T00:00:00Z,0.0,Bhutan: solar generation (TWh),BTN 2024
+eia_world_electricity_annual,eia_intl:BTN:30,generation,2015-01-01T00:00:00Z,0.0,Bhutan: coal generation (TWh),BTN 2015
+eia_world_electricity_annual,eia_intl:BTN:30,generation,2024-01-01T00:00:00Z,0.0,Bhutan: coal generation (TWh),BTN 2024
+eia_world_electricity_annual,eia_intl:BWA:116,generation,2015-01-01T00:00:00Z,0.003,Botswana: solar generation (TWh),BWA 2015
+eia_world_electricity_annual,eia_intl:BWA:116,generation,2024-01-01T00:00:00Z,0.006843373,Botswana: solar generation (TWh),BWA 2024
+eia_world_electricity_annual,eia_intl:BWA:30,generation,2015-01-01T00:00:00Z,2.8587,Botswana: coal generation (TWh),BWA 2015
+eia_world_electricity_annual,eia_intl:BWA:30,generation,2024-01-01T00:00:00Z,3.365,Botswana: coal generation (TWh),BWA 2024
+eia_world_electricity_annual,eia_intl:CAF:116,generation,2015-01-01T00:00:00Z,0.0004,Central African Republic: solar generation (TWh),CAF 2015
+eia_world_electricity_annual,eia_intl:CAF:116,generation,2024-01-01T00:00:00Z,0.0,Central African Republic: solar generation (TWh),CAF 2024
+eia_world_electricity_annual,eia_intl:CAF:30,generation,2015-01-01T00:00:00Z,0.0,Central African Republic: coal generation (TWh),CAF 2015
+eia_world_electricity_annual,eia_intl:CAF:30,generation,2024-01-01T00:00:00Z,0.0,Central African Republic: coal generation (TWh),CAF 2024
+eia_world_electricity_annual,eia_intl:CAN:116,generation,2015-01-01T00:00:00Z,2.866,Canada: solar generation (TWh),CAN 2015
+eia_world_electricity_annual,eia_intl:CAN:116,generation,2024-01-01T00:00:00Z,7.850643800000001,Canada: solar generation (TWh),CAN 2024
+eia_world_electricity_annual,eia_intl:CAN:30,generation,2015-01-01T00:00:00Z,61.815,Canada: coal generation (TWh),CAN 2015
+eia_world_electricity_annual,eia_intl:CAN:30,generation,2024-01-01T00:00:00Z,17.954,Canada: coal generation (TWh),CAN 2024
+eia_world_electricity_annual,eia_intl:CHE:116,generation,2015-01-01T00:00:00Z,1.119,Switzerland: solar generation (TWh),CHE 2015
+eia_world_electricity_annual,eia_intl:CHE:116,generation,2024-01-01T00:00:00Z,5.6095812,Switzerland: solar generation (TWh),CHE 2024
+eia_world_electricity_annual,eia_intl:CHE:30,generation,2015-01-01T00:00:00Z,0.0,Switzerland: coal generation (TWh),CHE 2015
+eia_world_electricity_annual,eia_intl:CHE:30,generation,2024-01-01T00:00:00Z,0.0,Switzerland: coal generation (TWh),CHE 2024
+eia_world_electricity_annual,eia_intl:CHL:116,generation,2015-01-01T00:00:00Z,1.238,Chile: solar generation (TWh),CHL 2015
+eia_world_electricity_annual,eia_intl:CHL:116,generation,2024-01-01T00:00:00Z,20.185161899999997,Chile: solar generation (TWh),CHL 2024
+eia_world_electricity_annual,eia_intl:CHL:30,generation,2015-01-01T00:00:00Z,28.029,Chile: coal generation (TWh),CHL 2015
+eia_world_electricity_annual,eia_intl:CHL:30,generation,2024-01-01T00:00:00Z,13.558528,Chile: coal generation (TWh),CHL 2024
+eia_world_electricity_annual,eia_intl:CHN:116,generation,2015-01-01T00:00:00Z,38.3431,China: solar generation (TWh),CHN 2015
+eia_world_electricity_annual,eia_intl:CHN:116,generation,2024-01-01T00:00:00Z,839.04,China: solar generation (TWh),CHN 2024
+eia_world_electricity_annual,eia_intl:CHN:30,generation,2015-01-01T00:00:00Z,4031.61,China: coal generation (TWh),CHN 2015
+eia_world_electricity_annual,eia_intl:CHN:30,generation,2024-01-01T00:00:00Z,5774.941924,China: coal generation (TWh),CHN 2024
+eia_world_electricity_annual,eia_intl:CIV:116,generation,2015-01-01T00:00:00Z,0.004,Cote d'Ivoire: solar generation (TWh),CIV 2015
+eia_world_electricity_annual,eia_intl:CIV:116,generation,2024-01-01T00:00:00Z,0.020530118,Cote d'Ivoire: solar generation (TWh),CIV 2024
+eia_world_electricity_annual,eia_intl:CIV:30,generation,2015-01-01T00:00:00Z,0.0,Cote d'Ivoire: coal generation (TWh),CIV 2015
+eia_world_electricity_annual,eia_intl:CIV:30,generation,2024-01-01T00:00:00Z,0.0,Cote d'Ivoire: coal generation (TWh),CIV 2024
+eia_world_electricity_annual,eia_intl:CMR:116,generation,2015-01-01T00:00:00Z,0.01,Cameroon: solar generation (TWh),CMR 2015
+eia_world_electricity_annual,eia_intl:CMR:116,generation,2024-01-01T00:00:00Z,0.041060236,Cameroon: solar generation (TWh),CMR 2024
+eia_world_electricity_annual,eia_intl:CMR:30,generation,2015-01-01T00:00:00Z,0.0,Cameroon: coal generation (TWh),CMR 2015
+eia_world_electricity_annual,eia_intl:CMR:30,generation,2024-01-01T00:00:00Z,0.0,Cameroon: coal generation (TWh),CMR 2024
+eia_world_electricity_annual,eia_intl:COD:116,generation,2015-01-01T00:00:00Z,0.001,Congo-Kinshasa: solar generation (TWh),COD 2015
+eia_world_electricity_annual,eia_intl:COD:116,generation,2024-01-01T00:00:00Z,2.509236659,Congo-Kinshasa: solar generation (TWh),COD 2024
+eia_world_electricity_annual,eia_intl:COD:30,generation,2015-01-01T00:00:00Z,0.0,Congo-Kinshasa: coal generation (TWh),COD 2015
+eia_world_electricity_annual,eia_intl:COD:30,generation,2024-01-01T00:00:00Z,0.0,Congo-Kinshasa: coal generation (TWh),COD 2024
+eia_world_electricity_annual,eia_intl:COG:116,generation,2015-01-01T00:00:00Z,0.001,Congo-Brazzaville: solar generation (TWh),COG 2015
+eia_world_electricity_annual,eia_intl:COG:116,generation,2024-01-01T00:00:00Z,0.011405621,Congo-Brazzaville: solar generation (TWh),COG 2024
+eia_world_electricity_annual,eia_intl:COG:30,generation,2015-01-01T00:00:00Z,0.0,Congo-Brazzaville: coal generation (TWh),COG 2015
+eia_world_electricity_annual,eia_intl:COG:30,generation,2024-01-01T00:00:00Z,0.0,Congo-Brazzaville: coal generation (TWh),COG 2024
+eia_world_electricity_annual,eia_intl:COK:116,generation,2015-01-01T00:00:00Z,0.0035,Cook Islands: solar generation (TWh),COK 2015
+eia_world_electricity_annual,eia_intl:COK:116,generation,2024-01-01T00:00:00Z,0.018134938,Cook Islands: solar generation (TWh),COK 2024
+eia_world_electricity_annual,eia_intl:COK:30,generation,2015-01-01T00:00:00Z,0.0,Cook Islands: coal generation (TWh),COK 2015
+eia_world_electricity_annual,eia_intl:COK:30,generation,2024-01-01T00:00:00Z,0.0,Cook Islands: coal generation (TWh),COK 2024
+eia_world_electricity_annual,eia_intl:COL:116,generation,2015-01-01T00:00:00Z,0.0089,Colombia: solar generation (TWh),COL 2015
+eia_world_electricity_annual,eia_intl:COL:116,generation,2024-01-01T00:00:00Z,4.8970008,Colombia: solar generation (TWh),COL 2024
+eia_world_electricity_annual,eia_intl:COL:30,generation,2015-01-01T00:00:00Z,7.056,Colombia: coal generation (TWh),COL 2015
+eia_world_electricity_annual,eia_intl:COL:30,generation,2024-01-01T00:00:00Z,11.174728,Colombia: coal generation (TWh),COL 2024
+eia_world_electricity_annual,eia_intl:COM:116,generation,2015-01-01T00:00:00Z,0.0,Comoros: solar generation (TWh),COM 2015
+eia_world_electricity_annual,eia_intl:COM:116,generation,2024-01-01T00:00:00Z,0.0,Comoros: solar generation (TWh),COM 2024
+eia_world_electricity_annual,eia_intl:COM:30,generation,2015-01-01T00:00:00Z,0.0,Comoros: coal generation (TWh),COM 2015
+eia_world_electricity_annual,eia_intl:COM:30,generation,2024-01-01T00:00:00Z,0.0,Comoros: coal generation (TWh),COM 2024
+eia_world_electricity_annual,eia_intl:CPV:116,generation,2015-01-01T00:00:00Z,0.006,Cabo Verde: solar generation (TWh),CPV 2015
+eia_world_electricity_annual,eia_intl:CPV:116,generation,2024-01-01T00:00:00Z,0.082120472,Cabo Verde: solar generation (TWh),CPV 2024
+eia_world_electricity_annual,eia_intl:CPV:30,generation,2015-01-01T00:00:00Z,0.0,Cabo Verde: coal generation (TWh),CPV 2015
+eia_world_electricity_annual,eia_intl:CPV:30,generation,2024-01-01T00:00:00Z,0.0,Cabo Verde: coal generation (TWh),CPV 2024
+eia_world_electricity_annual,eia_intl:CRI:116,generation,2015-01-01T00:00:00Z,0.028,Costa Rica: solar generation (TWh),CRI 2015
+eia_world_electricity_annual,eia_intl:CRI:116,generation,2024-01-01T00:00:00Z,0.0885745,Costa Rica: solar generation (TWh),CRI 2024
+eia_world_electricity_annual,eia_intl:CRI:30,generation,2015-01-01T00:00:00Z,0.0,Costa Rica: coal generation (TWh),CRI 2015
+eia_world_electricity_annual,eia_intl:CRI:30,generation,2024-01-01T00:00:00Z,0.0,Costa Rica: coal generation (TWh),CRI 2024
+eia_world_electricity_annual,eia_intl:CUB:116,generation,2015-01-01T00:00:00Z,0.126,Cuba: solar generation (TWh),CUB 2015
+eia_world_electricity_annual,eia_intl:CUB:116,generation,2024-01-01T00:00:00Z,0.243569252,Cuba: solar generation (TWh),CUB 2024
+eia_world_electricity_annual,eia_intl:CUB:30,generation,2015-01-01T00:00:00Z,0.0,Cuba: coal generation (TWh),CUB 2015
+eia_world_electricity_annual,eia_intl:CUB:30,generation,2024-01-01T00:00:00Z,0.0,Cuba: coal generation (TWh),CUB 2024
+eia_world_electricity_annual,eia_intl:CYM:116,generation,2015-01-01T00:00:00Z,0.0,Cayman Islands: solar generation (TWh),CYM 2015
+eia_world_electricity_annual,eia_intl:CYM:116,generation,2024-01-01T00:00:00Z,0.025092366999999997,Cayman Islands: solar generation (TWh),CYM 2024
+eia_world_electricity_annual,eia_intl:CYM:30,generation,2015-01-01T00:00:00Z,0.0,Cayman Islands: coal generation (TWh),CYM 2015
+eia_world_electricity_annual,eia_intl:CYM:30,generation,2024-01-01T00:00:00Z,0.0,Cayman Islands: coal generation (TWh),CYM 2024
+eia_world_electricity_annual,eia_intl:CYP:116,generation,2015-01-01T00:00:00Z,0.1267,Cyprus: solar generation (TWh),CYP 2015
+eia_world_electricity_annual,eia_intl:CYP:116,generation,2024-01-01T00:00:00Z,1.0758234,Cyprus: solar generation (TWh),CYP 2024
+eia_world_electricity_annual,eia_intl:CYP:30,generation,2015-01-01T00:00:00Z,0.0,Cyprus: coal generation (TWh),CYP 2015
+eia_world_electricity_annual,eia_intl:CYP:30,generation,2024-01-01T00:00:00Z,0.0,Cyprus: coal generation (TWh),CYP 2024
+eia_world_electricity_annual,eia_intl:CZE:116,generation,2015-01-01T00:00:00Z,2.244,Czechia: solar generation (TWh),CZE 2015
+eia_world_electricity_annual,eia_intl:CZE:116,generation,2024-01-01T00:00:00Z,4.7150708,Czechia: solar generation (TWh),CZE 2024
+eia_world_electricity_annual,eia_intl:CZE:30,generation,2015-01-01T00:00:00Z,41.141,Czechia: coal generation (TWh),CZE 2015
+eia_world_electricity_annual,eia_intl:CZE:30,generation,2024-01-01T00:00:00Z,26.526045,Czechia: coal generation (TWh),CZE 2024
+eia_world_electricity_annual,eia_intl:DEU:116,generation,2015-01-01T00:00:00Z,38.726,Germany: solar generation (TWh),DEU 2015
+eia_world_electricity_annual,eia_intl:DEU:116,generation,2024-01-01T00:00:00Z,72.4276896,Germany: solar generation (TWh),DEU 2024
+eia_world_electricity_annual,eia_intl:DEU:30,generation,2015-01-01T00:00:00Z,262.3514,Germany: coal generation (TWh),DEU 2015
+eia_world_electricity_annual,eia_intl:DEU:30,generation,2024-01-01T00:00:00Z,109.158,Germany: coal generation (TWh),DEU 2024
+eia_world_electricity_annual,eia_intl:DJI:116,generation,2015-01-01T00:00:00Z,0.0005,Djibouti: solar generation (TWh),DJI 2015
+eia_world_electricity_annual,eia_intl:DJI:116,generation,2024-01-01T00:00:00Z,0.001140562,Djibouti: solar generation (TWh),DJI 2024
+eia_world_electricity_annual,eia_intl:DJI:30,generation,2015-01-01T00:00:00Z,0.0,Djibouti: coal generation (TWh),DJI 2015
+eia_world_electricity_annual,eia_intl:DJI:30,generation,2024-01-01T00:00:00Z,0.0,Djibouti: coal generation (TWh),DJI 2024
+eia_world_electricity_annual,eia_intl:DMA:116,generation,2015-01-01T00:00:00Z,0.0004,Dominica: solar generation (TWh),DMA 2015
+eia_world_electricity_annual,eia_intl:DMA:116,generation,2024-01-01T00:00:00Z,0.0,Dominica: solar generation (TWh),DMA 2024
+eia_world_electricity_annual,eia_intl:DMA:30,generation,2015-01-01T00:00:00Z,0.0,Dominica: coal generation (TWh),DMA 2015
+eia_world_electricity_annual,eia_intl:DMA:30,generation,2024-01-01T00:00:00Z,0.0,Dominica: coal generation (TWh),DMA 2024
+eia_world_electricity_annual,eia_intl:DNK:116,generation,2015-01-01T00:00:00Z,0.6043,Denmark: solar generation (TWh),DNK 2015
+eia_world_electricity_annual,eia_intl:DNK:116,generation,2024-01-01T00:00:00Z,3.8958699,Denmark: solar generation (TWh),DNK 2024
+eia_world_electricity_annual,eia_intl:DNK:30,generation,2015-01-01T00:00:00Z,6.5989,Denmark: coal generation (TWh),DNK 2015
+eia_world_electricity_annual,eia_intl:DNK:30,generation,2024-01-01T00:00:00Z,2.7149446,Denmark: coal generation (TWh),DNK 2024
+eia_world_electricity_annual,eia_intl:DOM:116,generation,2015-01-01T00:00:00Z,0.032,Dominican Republic: solar generation (TWh),DOM 2015
+eia_world_electricity_annual,eia_intl:DOM:116,generation,2024-01-01T00:00:00Z,1.553103436,Dominican Republic: solar generation (TWh),DOM 2024
+eia_world_electricity_annual,eia_intl:DOM:30,generation,2015-01-01T00:00:00Z,2.3129,Dominican Republic: coal generation (TWh),DOM 2015
+eia_world_electricity_annual,eia_intl:DOM:30,generation,2024-01-01T00:00:00Z,7.2,Dominican Republic: coal generation (TWh),DOM 2024
+eia_world_electricity_annual,eia_intl:DZA:116,generation,2015-01-01T00:00:00Z,0.058,Algeria: solar generation (TWh),DZA 2015
+eia_world_electricity_annual,eia_intl:DZA:116,generation,2024-01-01T00:00:00Z,0.993779633,Algeria: solar generation (TWh),DZA 2024
+eia_world_electricity_annual,eia_intl:DZA:30,generation,2015-01-01T00:00:00Z,0.0,Algeria: coal generation (TWh),DZA 2015
+eia_world_electricity_annual,eia_intl:DZA:30,generation,2024-01-01T00:00:00Z,0.0,Algeria: coal generation (TWh),DZA 2024
+eia_world_electricity_annual,eia_intl:ECU:116,generation,2015-01-01T00:00:00Z,0.036,Ecuador: solar generation (TWh),ECU 2015
+eia_world_electricity_annual,eia_intl:ECU:116,generation,2024-01-01T00:00:00Z,0.044481923,Ecuador: solar generation (TWh),ECU 2024
+eia_world_electricity_annual,eia_intl:ECU:30,generation,2015-01-01T00:00:00Z,0.0,Ecuador: coal generation (TWh),ECU 2015
+eia_world_electricity_annual,eia_intl:ECU:30,generation,2024-01-01T00:00:00Z,0.0,Ecuador: coal generation (TWh),ECU 2024
+eia_world_electricity_annual,eia_intl:EGY:116,generation,2015-01-01T00:00:00Z,0.168,Egypt: solar generation (TWh),EGY 2015
+eia_world_electricity_annual,eia_intl:EGY:116,generation,2024-01-01T00:00:00Z,5.178152015,Egypt: solar generation (TWh),EGY 2024
+eia_world_electricity_annual,eia_intl:EGY:30,generation,2015-01-01T00:00:00Z,0.0,Egypt: coal generation (TWh),EGY 2015
+eia_world_electricity_annual,eia_intl:EGY:30,generation,2024-01-01T00:00:00Z,0.0,Egypt: coal generation (TWh),EGY 2024
+eia_world_electricity_annual,eia_intl:ERI:116,generation,2015-01-01T00:00:00Z,0.005,Eritrea: solar generation (TWh),ERI 2015
+eia_world_electricity_annual,eia_intl:ERI:116,generation,2024-01-01T00:00:00Z,0.053606419999999995,Eritrea: solar generation (TWh),ERI 2024
+eia_world_electricity_annual,eia_intl:ERI:30,generation,2015-01-01T00:00:00Z,0.0,Eritrea: coal generation (TWh),ERI 2015
+eia_world_electricity_annual,eia_intl:ERI:30,generation,2024-01-01T00:00:00Z,0.0,Eritrea: coal generation (TWh),ERI 2024
+eia_world_electricity_annual,eia_intl:ESH:116,generation,2015-01-01T00:00:00Z,0.0,Western Sahara: solar generation (TWh),ESH 2015
+eia_world_electricity_annual,eia_intl:ESH:116,generation,2024-01-01T00:00:00Z,0.0,Western Sahara: solar generation (TWh),ESH 2024
+eia_world_electricity_annual,eia_intl:ESH:30,generation,2015-01-01T00:00:00Z,0.0,Western Sahara: coal generation (TWh),ESH 2015
+eia_world_electricity_annual,eia_intl:ESH:30,generation,2024-01-01T00:00:00Z,0.0,Western Sahara: coal generation (TWh),ESH 2024
+eia_world_electricity_annual,eia_intl:ESP:116,generation,2015-01-01T00:00:00Z,13.351,Spain: solar generation (TWh),ESP 2015
+eia_world_electricity_annual,eia_intl:ESP:116,generation,2024-01-01T00:00:00Z,55.5197281,Spain: solar generation (TWh),ESP 2024
+eia_world_electricity_annual,eia_intl:ESP:30,generation,2015-01-01T00:00:00Z,51.366,Spain: coal generation (TWh),ESP 2015
+eia_world_electricity_annual,eia_intl:ESP:30,generation,2024-01-01T00:00:00Z,2.684032,Spain: coal generation (TWh),ESP 2024
+eia_world_electricity_annual,eia_intl:EST:116,generation,2015-01-01T00:00:00Z,0.006,Estonia: solar generation (TWh),EST 2015
+eia_world_electricity_annual,eia_intl:EST:116,generation,2024-01-01T00:00:00Z,0.721,Estonia: solar generation (TWh),EST 2024
+eia_world_electricity_annual,eia_intl:EST:30,generation,2015-01-01T00:00:00Z,0.05,Estonia: coal generation (TWh),EST 2015
+eia_world_electricity_annual,eia_intl:EST:30,generation,2024-01-01T00:00:00Z,0.0011,Estonia: coal generation (TWh),EST 2024
+eia_world_electricity_annual,eia_intl:ETH:116,generation,2015-01-01T00:00:00Z,0.018,Ethiopia: solar generation (TWh),ETH 2015
+eia_world_electricity_annual,eia_intl:ETH:116,generation,2024-01-01T00:00:00Z,0.041600497,Ethiopia: solar generation (TWh),ETH 2024
+eia_world_electricity_annual,eia_intl:ETH:30,generation,2015-01-01T00:00:00Z,0.0,Ethiopia: coal generation (TWh),ETH 2015
+eia_world_electricity_annual,eia_intl:ETH:30,generation,2024-01-01T00:00:00Z,0.0,Ethiopia: coal generation (TWh),ETH 2024
+eia_world_electricity_annual,eia_intl:FIN:116,generation,2015-01-01T00:00:00Z,0.0095,Finland: solar generation (TWh),FIN 2015
+eia_world_electricity_annual,eia_intl:FIN:116,generation,2024-01-01T00:00:00Z,1.2809414,Finland: solar generation (TWh),FIN 2024
+eia_world_electricity_annual,eia_intl:FIN:30,generation,2015-01-01T00:00:00Z,8.3399,Finland: coal generation (TWh),FIN 2015
+eia_world_electricity_annual,eia_intl:FIN:30,generation,2024-01-01T00:00:00Z,1.78,Finland: coal generation (TWh),FIN 2024
+eia_world_electricity_annual,eia_intl:FJI:116,generation,2015-01-01T00:00:00Z,0.0044,Fiji: solar generation (TWh),FJI 2015
+eia_world_electricity_annual,eia_intl:FJI:116,generation,2024-01-01T00:00:00Z,0.014827308,Fiji: solar generation (TWh),FJI 2024
+eia_world_electricity_annual,eia_intl:FJI:30,generation,2015-01-01T00:00:00Z,0.0,Fiji: coal generation (TWh),FJI 2015
+eia_world_electricity_annual,eia_intl:FJI:30,generation,2024-01-01T00:00:00Z,0.0,Fiji: coal generation (TWh),FJI 2024
+eia_world_electricity_annual,eia_intl:FLK:116,generation,2015-01-01T00:00:00Z,0.0,Falkland Islands: solar generation (TWh),FLK 2015
+eia_world_electricity_annual,eia_intl:FLK:116,generation,2024-01-01T00:00:00Z,0.0,Falkland Islands: solar generation (TWh),FLK 2024
+eia_world_electricity_annual,eia_intl:FLK:30,generation,2015-01-01T00:00:00Z,0.0,Falkland Islands: coal generation (TWh),FLK 2015
+eia_world_electricity_annual,eia_intl:FLK:30,generation,2024-01-01T00:00:00Z,0.0,Falkland Islands: coal generation (TWh),FLK 2024
+eia_world_electricity_annual,eia_intl:FRA:116,generation,2015-01-01T00:00:00Z,7.7533,France: solar generation (TWh),FRA 2015
+eia_world_electricity_annual,eia_intl:FRA:116,generation,2024-01-01T00:00:00Z,23.51252,France: solar generation (TWh),FRA 2024
+eia_world_electricity_annual,eia_intl:FRA:30,generation,2015-01-01T00:00:00Z,13.6779,France: coal generation (TWh),FRA 2015
+eia_world_electricity_annual,eia_intl:FRA:30,generation,2024-01-01T00:00:00Z,0.992871,France: coal generation (TWh),FRA 2024
+eia_world_electricity_annual,eia_intl:FRO:116,generation,2015-01-01T00:00:00Z,0.0,Faroe Islands: solar generation (TWh),FRO 2015
+eia_world_electricity_annual,eia_intl:FRO:116,generation,2024-01-01T00:00:00Z,0.0,Faroe Islands: solar generation (TWh),FRO 2024
+eia_world_electricity_annual,eia_intl:FRO:30,generation,2015-01-01T00:00:00Z,0.0,Faroe Islands: coal generation (TWh),FRO 2015
+eia_world_electricity_annual,eia_intl:FRO:30,generation,2024-01-01T00:00:00Z,0.0,Faroe Islands: coal generation (TWh),FRO 2024
+eia_world_electricity_annual,eia_intl:GAB:116,generation,2015-01-01T00:00:00Z,0.002,Gabon: solar generation (TWh),GAB 2015
+eia_world_electricity_annual,eia_intl:GAB:116,generation,2024-01-01T00:00:00Z,0.001140562,Gabon: solar generation (TWh),GAB 2024
+eia_world_electricity_annual,eia_intl:GAB:30,generation,2015-01-01T00:00:00Z,0.0,Gabon: coal generation (TWh),GAB 2015
+eia_world_electricity_annual,eia_intl:GAB:30,generation,2024-01-01T00:00:00Z,0.0,Gabon: coal generation (TWh),GAB 2024
+eia_world_electricity_annual,eia_intl:GBR:116,generation,2015-01-01T00:00:00Z,7.533,United Kingdom: solar generation (TWh),GBR 2015
+eia_world_electricity_annual,eia_intl:GBR:116,generation,2024-01-01T00:00:00Z,14.795946800000001,United Kingdom: solar generation (TWh),GBR 2024
+eia_world_electricity_annual,eia_intl:GBR:30,generation,2015-01-01T00:00:00Z,75.878,United Kingdom: coal generation (TWh),GBR 2015
+eia_world_electricity_annual,eia_intl:GBR:30,generation,2024-01-01T00:00:00Z,1.9795106,United Kingdom: coal generation (TWh),GBR 2024
+eia_world_electricity_annual,eia_intl:GEO:116,generation,2015-01-01T00:00:00Z,0.0,Georgia: solar generation (TWh),GEO 2015
+eia_world_electricity_annual,eia_intl:GEO:116,generation,2024-01-01T00:00:00Z,0.034216864,Georgia: solar generation (TWh),GEO 2024
+eia_world_electricity_annual,eia_intl:GEO:30,generation,2015-01-01T00:00:00Z,0.0,Georgia: coal generation (TWh),GEO 2015
+eia_world_electricity_annual,eia_intl:GEO:30,generation,2024-01-01T00:00:00Z,0.0,Georgia: coal generation (TWh),GEO 2024
+eia_world_electricity_annual,eia_intl:GHA:116,generation,2015-01-01T00:00:00Z,0.003,Ghana: solar generation (TWh),GHA 2015
+eia_world_electricity_annual,eia_intl:GHA:116,generation,2024-01-01T00:00:00Z,0.171084318,Ghana: solar generation (TWh),GHA 2024
+eia_world_electricity_annual,eia_intl:GHA:30,generation,2015-01-01T00:00:00Z,0.0,Ghana: coal generation (TWh),GHA 2015
+eia_world_electricity_annual,eia_intl:GHA:30,generation,2024-01-01T00:00:00Z,0.0,Ghana: coal generation (TWh),GHA 2024
+eia_world_electricity_annual,eia_intl:GIB:116,generation,2015-01-01T00:00:00Z,0.0,Gibraltar: solar generation (TWh),GIB 2015
+eia_world_electricity_annual,eia_intl:GIB:116,generation,2024-01-01T00:00:00Z,0.0,Gibraltar: solar generation (TWh),GIB 2024
+eia_world_electricity_annual,eia_intl:GIB:30,generation,2015-01-01T00:00:00Z,0.0,Gibraltar: coal generation (TWh),GIB 2015
+eia_world_electricity_annual,eia_intl:GIB:30,generation,2024-01-01T00:00:00Z,0.0,Gibraltar: coal generation (TWh),GIB 2024
+eia_world_electricity_annual,eia_intl:GIN:116,generation,2015-01-01T00:00:00Z,0.021,Guinea: solar generation (TWh),GIN 2015
+eia_world_electricity_annual,eia_intl:GIN:116,generation,2024-01-01T00:00:00Z,0.028514053,Guinea: solar generation (TWh),GIN 2024
+eia_world_electricity_annual,eia_intl:GIN:30,generation,2015-01-01T00:00:00Z,0.0,Guinea: coal generation (TWh),GIN 2015
+eia_world_electricity_annual,eia_intl:GIN:30,generation,2024-01-01T00:00:00Z,0.0,Guinea: coal generation (TWh),GIN 2024
+eia_world_electricity_annual,eia_intl:GMB:116,generation,2015-01-01T00:00:00Z,0.003,Gambia: solar generation (TWh),GMB 2015
+eia_world_electricity_annual,eia_intl:GMB:116,generation,2024-01-01T00:00:00Z,0.003421686,Gambia: solar generation (TWh),GMB 2024
+eia_world_electricity_annual,eia_intl:GMB:30,generation,2015-01-01T00:00:00Z,0.0,Gambia: coal generation (TWh),GMB 2015
+eia_world_electricity_annual,eia_intl:GMB:30,generation,2024-01-01T00:00:00Z,0.0,Gambia: coal generation (TWh),GMB 2024
+eia_world_electricity_annual,eia_intl:GNB:116,generation,2015-01-01T00:00:00Z,0.001,Guinea-Bissau: solar generation (TWh),GNB 2015
+eia_world_electricity_annual,eia_intl:GNB:116,generation,2024-01-01T00:00:00Z,0.003421686,Guinea-Bissau: solar generation (TWh),GNB 2024
+eia_world_electricity_annual,eia_intl:GNB:30,generation,2015-01-01T00:00:00Z,0.0,Guinea-Bissau: coal generation (TWh),GNB 2015
+eia_world_electricity_annual,eia_intl:GNB:30,generation,2024-01-01T00:00:00Z,0.0,Guinea-Bissau: coal generation (TWh),GNB 2024
+eia_world_electricity_annual,eia_intl:GNQ:116,generation,2015-01-01T00:00:00Z,0.0,Equatorial Guinea: solar generation (TWh),GNQ 2015
+eia_world_electricity_annual,eia_intl:GNQ:116,generation,2024-01-01T00:00:00Z,0.0,Equatorial Guinea: solar generation (TWh),GNQ 2024
+eia_world_electricity_annual,eia_intl:GNQ:30,generation,2015-01-01T00:00:00Z,0.0,Equatorial Guinea: coal generation (TWh),GNQ 2015
+eia_world_electricity_annual,eia_intl:GNQ:30,generation,2024-01-01T00:00:00Z,0.0,Equatorial Guinea: coal generation (TWh),GNQ 2024
+eia_world_electricity_annual,eia_intl:GRC:116,generation,2015-01-01T00:00:00Z,3.9,Greece: solar generation (TWh),GRC 2015
+eia_world_electricity_annual,eia_intl:GRC:116,generation,2024-01-01T00:00:00Z,10.168501599999999,Greece: solar generation (TWh),GRC 2024
+eia_world_electricity_annual,eia_intl:GRC:30,generation,2015-01-01T00:00:00Z,19.8775,Greece: coal generation (TWh),GRC 2015
+eia_world_electricity_annual,eia_intl:GRC:30,generation,2024-01-01T00:00:00Z,3.269535,Greece: coal generation (TWh),GRC 2024
+eia_world_electricity_annual,eia_intl:GRD:116,generation,2015-01-01T00:00:00Z,0.0013,Grenada: solar generation (TWh),GRD 2015
+eia_world_electricity_annual,eia_intl:GRD:116,generation,2024-01-01T00:00:00Z,0.004562248,Grenada: solar generation (TWh),GRD 2024
+eia_world_electricity_annual,eia_intl:GRD:30,generation,2015-01-01T00:00:00Z,0.0,Grenada: coal generation (TWh),GRD 2015
+eia_world_electricity_annual,eia_intl:GRD:30,generation,2024-01-01T00:00:00Z,0.0,Grenada: coal generation (TWh),GRD 2024
+eia_world_electricity_annual,eia_intl:GRL:116,generation,2015-01-01T00:00:00Z,0.0,Greenland: solar generation (TWh),GRL 2015
+eia_world_electricity_annual,eia_intl:GRL:116,generation,2024-01-01T00:00:00Z,0.001140562,Greenland: solar generation (TWh),GRL 2024
+eia_world_electricity_annual,eia_intl:GRL:30,generation,2015-01-01T00:00:00Z,0.0,Greenland: coal generation (TWh),GRL 2015
+eia_world_electricity_annual,eia_intl:GRL:30,generation,2024-01-01T00:00:00Z,0.0,Greenland: coal generation (TWh),GRL 2024
+eia_world_electricity_annual,eia_intl:GTM:116,generation,2015-01-01T00:00:00Z,0.161,Guatemala: solar generation (TWh),GTM 2015
+eia_world_electricity_annual,eia_intl:GTM:116,generation,2024-01-01T00:00:00Z,0.277156595,Guatemala: solar generation (TWh),GTM 2024
+eia_world_electricity_annual,eia_intl:GTM:30,generation,2015-01-01T00:00:00Z,2.9232,Guatemala: coal generation (TWh),GTM 2015
+eia_world_electricity_annual,eia_intl:GTM:30,generation,2024-01-01T00:00:00Z,2.5,Guatemala: coal generation (TWh),GTM 2024
+eia_world_electricity_annual,eia_intl:GUM:116,generation,2015-01-01T00:00:00Z,0.0309,Guam: solar generation (TWh),GUM 2015
+eia_world_electricity_annual,eia_intl:GUM:116,generation,2024-01-01T00:00:00Z,0.160819259,Guam: solar generation (TWh),GUM 2024
+eia_world_electricity_annual,eia_intl:GUM:30,generation,2015-01-01T00:00:00Z,0.0,Guam: coal generation (TWh),GUM 2015
+eia_world_electricity_annual,eia_intl:GUM:30,generation,2024-01-01T00:00:00Z,0.0,Guam: coal generation (TWh),GUM 2024
+eia_world_electricity_annual,eia_intl:GUY:116,generation,2015-01-01T00:00:00Z,0.005,Guyana: solar generation (TWh),GUY 2015
+eia_world_electricity_annual,eia_intl:GUY:116,generation,2024-01-01T00:00:00Z,0.02,Guyana: solar generation (TWh),GUY 2024
+eia_world_electricity_annual,eia_intl:GUY:30,generation,2015-01-01T00:00:00Z,0.0,Guyana: coal generation (TWh),GUY 2015
+eia_world_electricity_annual,eia_intl:GUY:30,generation,2024-01-01T00:00:00Z,0.0,Guyana: coal generation (TWh),GUY 2024
+eia_world_electricity_annual,eia_intl:HKG:116,generation,2015-01-01T00:00:00Z,0.004,Hong Kong: solar generation (TWh),HKG 2015
+eia_world_electricity_annual,eia_intl:HKG:116,generation,2024-01-01T00:00:00Z,0.228112424,Hong Kong: solar generation (TWh),HKG 2024
+eia_world_electricity_annual,eia_intl:HKG:30,generation,2015-01-01T00:00:00Z,24.887,Hong Kong: coal generation (TWh),HKG 2015
+eia_world_electricity_annual,eia_intl:HKG:30,generation,2024-01-01T00:00:00Z,12.6,Hong Kong: coal generation (TWh),HKG 2024
+eia_world_electricity_annual,eia_intl:HND:116,generation,2015-01-01T00:00:00Z,0.441,Honduras: solar generation (TWh),HND 2015
+eia_world_electricity_annual,eia_intl:HND:116,generation,2024-01-01T00:00:00Z,1.183903478,Honduras: solar generation (TWh),HND 2024
+eia_world_electricity_annual,eia_intl:HND:30,generation,2015-01-01T00:00:00Z,0.095,Honduras: coal generation (TWh),HND 2015
+eia_world_electricity_annual,eia_intl:HND:30,generation,2024-01-01T00:00:00Z,0.06,Honduras: coal generation (TWh),HND 2024
+eia_world_electricity_annual,eia_intl:HRV:116,generation,2015-01-01T00:00:00Z,0.057,Croatia: solar generation (TWh),HRV 2015
+eia_world_electricity_annual,eia_intl:HRV:116,generation,2024-01-01T00:00:00Z,0.8172168,Croatia: solar generation (TWh),HRV 2024
+eia_world_electricity_annual,eia_intl:HRV:30,generation,2015-01-01T00:00:00Z,2.31,Croatia: coal generation (TWh),HRV 2015
+eia_world_electricity_annual,eia_intl:HRV:30,generation,2024-01-01T00:00:00Z,0.8012,Croatia: coal generation (TWh),HRV 2024
+eia_world_electricity_annual,eia_intl:HTI:116,generation,2015-01-01T00:00:00Z,0.002,Haiti: solar generation (TWh),HTI 2015
+eia_world_electricity_annual,eia_intl:HTI:116,generation,2024-01-01T00:00:00Z,0.004562248,Haiti: solar generation (TWh),HTI 2024
+eia_world_electricity_annual,eia_intl:HTI:30,generation,2015-01-01T00:00:00Z,0.0,Haiti: coal generation (TWh),HTI 2015
+eia_world_electricity_annual,eia_intl:HTI:30,generation,2024-01-01T00:00:00Z,0.0,Haiti: coal generation (TWh),HTI 2024
+eia_world_electricity_annual,eia_intl:HUN:116,generation,2015-01-01T00:00:00Z,0.139,Hungary: solar generation (TWh),HUN 2015
+eia_world_electricity_annual,eia_intl:HUN:116,generation,2024-01-01T00:00:00Z,9.405942699999999,Hungary: solar generation (TWh),HUN 2024
+eia_world_electricity_annual,eia_intl:HUN:30,generation,2015-01-01T00:00:00Z,5.3368,Hungary: coal generation (TWh),HUN 2015
+eia_world_electricity_annual,eia_intl:HUN:30,generation,2024-01-01T00:00:00Z,2.443,Hungary: coal generation (TWh),HUN 2024
+eia_world_electricity_annual,eia_intl:IDN:116,generation,2015-01-01T00:00:00Z,0.0053,Indonesia: solar generation (TWh),IDN 2015
+eia_world_electricity_annual,eia_intl:IDN:116,generation,2024-01-01T00:00:00Z,1.35098,Indonesia: solar generation (TWh),IDN 2024
+eia_world_electricity_annual,eia_intl:IDN:30,generation,2015-01-01T00:00:00Z,165.455,Indonesia: coal generation (TWh),IDN 2015
+eia_world_electricity_annual,eia_intl:IDN:30,generation,2024-01-01T00:00:00Z,259.731,Indonesia: coal generation (TWh),IDN 2024
+eia_world_electricity_annual,eia_intl:IND:116,generation,2015-01-01T00:00:00Z,7.4181,India: solar generation (TWh),IND 2015
+eia_world_electricity_annual,eia_intl:IND:116,generation,2024-01-01T00:00:00Z,135.3731095,India: solar generation (TWh),IND 2024
+eia_world_electricity_annual,eia_intl:IND:30,generation,2015-01-01T00:00:00Z,1049.4379,India: coal generation (TWh),IND 2015
+eia_world_electricity_annual,eia_intl:IND:30,generation,2024-01-01T00:00:00Z,1516.879039,India: coal generation (TWh),IND 2024
+eia_world_electricity_annual,eia_intl:IRL:116,generation,2015-01-01T00:00:00Z,0.0062,Ireland: solar generation (TWh),IRL 2015
+eia_world_electricity_annual,eia_intl:IRL:116,generation,2024-01-01T00:00:00Z,1.09564,Ireland: solar generation (TWh),IRL 2024
+eia_world_electricity_annual,eia_intl:IRL:30,generation,2015-01-01T00:00:00Z,7.392,Ireland: coal generation (TWh),IRL 2015
+eia_world_electricity_annual,eia_intl:IRL:30,generation,2024-01-01T00:00:00Z,0.632611,Ireland: coal generation (TWh),IRL 2024
+eia_world_electricity_annual,eia_intl:IRN:116,generation,2015-01-01T00:00:00Z,0.001,Iran: solar generation (TWh),IRN 2015
+eia_world_electricity_annual,eia_intl:IRN:116,generation,2024-01-01T00:00:00Z,0.8711347,Iran: solar generation (TWh),IRN 2024
+eia_world_electricity_annual,eia_intl:IRN:30,generation,2015-01-01T00:00:00Z,0.0,Iran: coal generation (TWh),IRN 2015
+eia_world_electricity_annual,eia_intl:IRN:30,generation,2024-01-01T00:00:00Z,0.0,Iran: coal generation (TWh),IRN 2024
+eia_world_electricity_annual,eia_intl:IRQ:116,generation,2015-01-01T00:00:00Z,0.057,Iraq: solar generation (TWh),IRQ 2015
+eia_world_electricity_annual,eia_intl:IRQ:116,generation,2024-01-01T00:00:00Z,0.42999191800000003,Iraq: solar generation (TWh),IRQ 2024
+eia_world_electricity_annual,eia_intl:IRQ:30,generation,2015-01-01T00:00:00Z,0.0,Iraq: coal generation (TWh),IRQ 2015
+eia_world_electricity_annual,eia_intl:IRQ:30,generation,2024-01-01T00:00:00Z,0.0,Iraq: coal generation (TWh),IRQ 2024
+eia_world_electricity_annual,eia_intl:ISL:116,generation,2015-01-01T00:00:00Z,0.0,Iceland: solar generation (TWh),ISL 2015
+eia_world_electricity_annual,eia_intl:ISL:116,generation,2024-01-01T00:00:00Z,0.005702811,Iceland: solar generation (TWh),ISL 2024
+eia_world_electricity_annual,eia_intl:ISL:30,generation,2015-01-01T00:00:00Z,0.0,Iceland: coal generation (TWh),ISL 2015
+eia_world_electricity_annual,eia_intl:ISL:30,generation,2024-01-01T00:00:00Z,0.0,Iceland: coal generation (TWh),ISL 2024
+eia_world_electricity_annual,eia_intl:ISR:116,generation,2015-01-01T00:00:00Z,1.115,Israel: solar generation (TWh),ISR 2015
+eia_world_electricity_annual,eia_intl:ISR:116,generation,2024-01-01T00:00:00Z,7.94401515,Israel: solar generation (TWh),ISR 2024
+eia_world_electricity_annual,eia_intl:ISR:30,generation,2015-01-01T00:00:00Z,29.161,Israel: coal generation (TWh),ISR 2015
+eia_world_electricity_annual,eia_intl:ISR:30,generation,2024-01-01T00:00:00Z,11.376346,Israel: coal generation (TWh),ISR 2024
+eia_world_electricity_annual,eia_intl:ITA:116,generation,2015-01-01T00:00:00Z,22.588,Italy: solar generation (TWh),ITA 2015
+eia_world_electricity_annual,eia_intl:ITA:116,generation,2024-01-01T00:00:00Z,35.6405961,Italy: solar generation (TWh),ITA 2024
+eia_world_electricity_annual,eia_intl:ITA:30,generation,2015-01-01T00:00:00Z,43.201,Italy: coal generation (TWh),ITA 2015
+eia_world_electricity_annual,eia_intl:ITA:30,generation,2024-01-01T00:00:00Z,16.675,Italy: coal generation (TWh),ITA 2024
+eia_world_electricity_annual,eia_intl:JAM:116,generation,2015-01-01T00:00:00Z,0.011,Jamaica: solar generation (TWh),JAM 2015
+eia_world_electricity_annual,eia_intl:JAM:116,generation,2024-01-01T00:00:00Z,0.1505542,Jamaica: solar generation (TWh),JAM 2024
+eia_world_electricity_annual,eia_intl:JAM:30,generation,2015-01-01T00:00:00Z,0.0,Jamaica: coal generation (TWh),JAM 2015
+eia_world_electricity_annual,eia_intl:JAM:30,generation,2024-01-01T00:00:00Z,0.0,Jamaica: coal generation (TWh),JAM 2024
+eia_world_electricity_annual,eia_intl:JOR:116,generation,2015-01-01T00:00:00Z,0.051,Jordan: solar generation (TWh),JOR 2015
+eia_world_electricity_annual,eia_intl:JOR:116,generation,2024-01-01T00:00:00Z,3.93151762,Jordan: solar generation (TWh),JOR 2024
+eia_world_electricity_annual,eia_intl:JOR:30,generation,2015-01-01T00:00:00Z,0.0,Jordan: coal generation (TWh),JOR 2015
+eia_world_electricity_annual,eia_intl:JOR:30,generation,2024-01-01T00:00:00Z,0.0,Jordan: coal generation (TWh),JOR 2024
+eia_world_electricity_annual,eia_intl:JPN:116,generation,2015-01-01T00:00:00Z,32.9547,Japan: solar generation (TWh),JPN 2015
+eia_world_electricity_annual,eia_intl:JPN:116,generation,2024-01-01T00:00:00Z,97.1231274,Japan: solar generation (TWh),JPN 2024
+eia_world_electricity_annual,eia_intl:JPN:30,generation,2015-01-01T00:00:00Z,341.5079,Japan: coal generation (TWh),JPN 2015
+eia_world_electricity_annual,eia_intl:JPN:30,generation,2024-01-01T00:00:00Z,258.6655,Japan: coal generation (TWh),JPN 2024
+eia_world_electricity_annual,eia_intl:KAZ:116,generation,2015-01-01T00:00:00Z,0.118,Kazakhstan: solar generation (TWh),KAZ 2015
+eia_world_electricity_annual,eia_intl:KAZ:116,generation,2024-01-01T00:00:00Z,2.526345091,Kazakhstan: solar generation (TWh),KAZ 2024
+eia_world_electricity_annual,eia_intl:KAZ:30,generation,2015-01-01T00:00:00Z,63.478,Kazakhstan: coal generation (TWh),KAZ 2015
+eia_world_electricity_annual,eia_intl:KAZ:30,generation,2024-01-01T00:00:00Z,73.241502,Kazakhstan: coal generation (TWh),KAZ 2024
+eia_world_electricity_annual,eia_intl:KEN:116,generation,2015-01-01T00:00:00Z,0.05,Kenya: solar generation (TWh),KEN 2015
+eia_world_electricity_annual,eia_intl:KEN:116,generation,2024-01-01T00:00:00Z,0.659244904,Kenya: solar generation (TWh),KEN 2024
+eia_world_electricity_annual,eia_intl:KEN:30,generation,2015-01-01T00:00:00Z,0.0,Kenya: coal generation (TWh),KEN 2015
+eia_world_electricity_annual,eia_intl:KEN:30,generation,2024-01-01T00:00:00Z,0.0,Kenya: coal generation (TWh),KEN 2024
+eia_world_electricity_annual,eia_intl:KGZ:116,generation,2015-01-01T00:00:00Z,0.0,Kyrgyzstan: solar generation (TWh),KGZ 2015
+eia_world_electricity_annual,eia_intl:KGZ:116,generation,2024-01-01T00:00:00Z,0.0,Kyrgyzstan: solar generation (TWh),KGZ 2024
+eia_world_electricity_annual,eia_intl:KGZ:30,generation,2015-01-01T00:00:00Z,1.722,Kyrgyzstan: coal generation (TWh),KGZ 2015
+eia_world_electricity_annual,eia_intl:KGZ:30,generation,2024-01-01T00:00:00Z,1.525024,Kyrgyzstan: coal generation (TWh),KGZ 2024
+eia_world_electricity_annual,eia_intl:KHM:116,generation,2015-01-01T00:00:00Z,0.018,Cambodia: solar generation (TWh),KHM 2015
+eia_world_electricity_annual,eia_intl:KHM:116,generation,2024-01-01T00:00:00Z,0.917011943,Cambodia: solar generation (TWh),KHM 2024
+eia_world_electricity_annual,eia_intl:KHM:30,generation,2015-01-01T00:00:00Z,2.321,Cambodia: coal generation (TWh),KHM 2015
+eia_world_electricity_annual,eia_intl:KHM:30,generation,2024-01-01T00:00:00Z,9.722441,Cambodia: coal generation (TWh),KHM 2024
+eia_world_electricity_annual,eia_intl:KIR:116,generation,2015-01-01T00:00:00Z,0.0039,Kiribati: solar generation (TWh),KIR 2015
+eia_world_electricity_annual,eia_intl:KIR:116,generation,2024-01-01T00:00:00Z,0.006843373,Kiribati: solar generation (TWh),KIR 2024
+eia_world_electricity_annual,eia_intl:KIR:30,generation,2015-01-01T00:00:00Z,0.0,Kiribati: coal generation (TWh),KIR 2015
+eia_world_electricity_annual,eia_intl:KIR:30,generation,2024-01-01T00:00:00Z,0.0,Kiribati: coal generation (TWh),KIR 2024
+eia_world_electricity_annual,eia_intl:KNA:116,generation,2015-01-01T00:00:00Z,0.0,Saint Kitts and Nevis: solar generation (TWh),KNA 2015
+eia_world_electricity_annual,eia_intl:KNA:116,generation,2024-01-01T00:00:00Z,0.005702811,Saint Kitts and Nevis: solar generation (TWh),KNA 2024
+eia_world_electricity_annual,eia_intl:KNA:30,generation,2015-01-01T00:00:00Z,0.0,Saint Kitts and Nevis: coal generation (TWh),KNA 2015
+eia_world_electricity_annual,eia_intl:KNA:30,generation,2024-01-01T00:00:00Z,0.0,Saint Kitts and Nevis: coal generation (TWh),KNA 2024
+eia_world_electricity_annual,eia_intl:KOR:116,generation,2015-01-01T00:00:00Z,3.88,South Korea: solar generation (TWh),KOR 2015
+eia_world_electricity_annual,eia_intl:KOR:116,generation,2024-01-01T00:00:00Z,33.6845399,South Korea: solar generation (TWh),KOR 2024
+eia_world_electricity_annual,eia_intl:KOR:30,generation,2015-01-01T00:00:00Z,214.815,South Korea: coal generation (TWh),KOR 2015
+eia_world_electricity_annual,eia_intl:KOR:30,generation,2024-01-01T00:00:00Z,154.7869,South Korea: coal generation (TWh),KOR 2024
+eia_world_electricity_annual,eia_intl:KWT:116,generation,2015-01-01T00:00:00Z,0.005,Kuwait: solar generation (TWh),KWT 2015
+eia_world_electricity_annual,eia_intl:KWT:116,generation,2024-01-01T00:00:00Z,0.211448963,Kuwait: solar generation (TWh),KWT 2024
+eia_world_electricity_annual,eia_intl:KWT:30,generation,2015-01-01T00:00:00Z,0.0,Kuwait: coal generation (TWh),KWT 2015
+eia_world_electricity_annual,eia_intl:KWT:30,generation,2024-01-01T00:00:00Z,0.0,Kuwait: coal generation (TWh),KWT 2024
+eia_world_electricity_annual,eia_intl:LAO:116,generation,2015-01-01T00:00:00Z,0.004,Laos: solar generation (TWh),LAO 2015
+eia_world_electricity_annual,eia_intl:LAO:116,generation,2024-01-01T00:00:00Z,0.09010440700000001,Laos: solar generation (TWh),LAO 2024
+eia_world_electricity_annual,eia_intl:LAO:30,generation,2015-01-01T00:00:00Z,2.259,Laos: coal generation (TWh),LAO 2015
+eia_world_electricity_annual,eia_intl:LAO:30,generation,2024-01-01T00:00:00Z,12.18,Laos: coal generation (TWh),LAO 2024
+eia_world_electricity_annual,eia_intl:LBN:116,generation,2015-01-01T00:00:00Z,0.017,Lebanon: solar generation (TWh),LBN 2015
+eia_world_electricity_annual,eia_intl:LBN:116,generation,2024-01-01T00:00:00Z,1.5967869650000002,Lebanon: solar generation (TWh),LBN 2024
+eia_world_electricity_annual,eia_intl:LBN:30,generation,2015-01-01T00:00:00Z,0.0,Lebanon: coal generation (TWh),LBN 2015
+eia_world_electricity_annual,eia_intl:LBN:30,generation,2024-01-01T00:00:00Z,0.0,Lebanon: coal generation (TWh),LBN 2024
+eia_world_electricity_annual,eia_intl:LBR:116,generation,2015-01-01T00:00:00Z,0.0,Liberia: solar generation (TWh),LBR 2015
+eia_world_electricity_annual,eia_intl:LBR:116,generation,2024-01-01T00:00:00Z,0.005702811,Liberia: solar generation (TWh),LBR 2024
+eia_world_electricity_annual,eia_intl:LBR:30,generation,2015-01-01T00:00:00Z,0.0,Liberia: coal generation (TWh),LBR 2015
+eia_world_electricity_annual,eia_intl:LBR:30,generation,2024-01-01T00:00:00Z,0.0,Liberia: coal generation (TWh),LBR 2024
+eia_world_electricity_annual,eia_intl:LBY:116,generation,2015-01-01T00:00:00Z,0.008,Libya: solar generation (TWh),LBY 2015
+eia_world_electricity_annual,eia_intl:LBY:116,generation,2024-01-01T00:00:00Z,0.011405621,Libya: solar generation (TWh),LBY 2024
+eia_world_electricity_annual,eia_intl:LBY:30,generation,2015-01-01T00:00:00Z,0.0,Libya: coal generation (TWh),LBY 2015
+eia_world_electricity_annual,eia_intl:LBY:30,generation,2024-01-01T00:00:00Z,0.0,Libya: coal generation (TWh),LBY 2024
+eia_world_electricity_annual,eia_intl:LCA:116,generation,2015-01-01T00:00:00Z,0.0012,Saint Lucia: solar generation (TWh),LCA 2015
+eia_world_electricity_annual,eia_intl:LCA:116,generation,2024-01-01T00:00:00Z,0.009124496999999999,Saint Lucia: solar generation (TWh),LCA 2024
+eia_world_electricity_annual,eia_intl:LCA:30,generation,2015-01-01T00:00:00Z,0.0,Saint Lucia: coal generation (TWh),LCA 2015
+eia_world_electricity_annual,eia_intl:LCA:30,generation,2024-01-01T00:00:00Z,0.0,Saint Lucia: coal generation (TWh),LCA 2024
+eia_world_electricity_annual,eia_intl:LKA:116,generation,2015-01-01T00:00:00Z,0.032,Sri Lanka: solar generation (TWh),LKA 2015
+eia_world_electricity_annual,eia_intl:LKA:116,generation,2024-01-01T00:00:00Z,1.138242214,Sri Lanka: solar generation (TWh),LKA 2024
+eia_world_electricity_annual,eia_intl:LKA:30,generation,2015-01-01T00:00:00Z,4.443,Sri Lanka: coal generation (TWh),LKA 2015
+eia_world_electricity_annual,eia_intl:LKA:30,generation,2024-01-01T00:00:00Z,4.5,Sri Lanka: coal generation (TWh),LKA 2024
+eia_world_electricity_annual,eia_intl:LSO:116,generation,2015-01-01T00:00:00Z,0.001,Lesotho: solar generation (TWh),LSO 2015
+eia_world_electricity_annual,eia_intl:LSO:116,generation,2024-01-01T00:00:00Z,0.00068889,Lesotho: solar generation (TWh),LSO 2024
+eia_world_electricity_annual,eia_intl:LSO:30,generation,2015-01-01T00:00:00Z,0.0,Lesotho: coal generation (TWh),LSO 2015
+eia_world_electricity_annual,eia_intl:LSO:30,generation,2024-01-01T00:00:00Z,0.0,Lesotho: coal generation (TWh),LSO 2024
+eia_world_electricity_annual,eia_intl:LTU:116,generation,2015-01-01T00:00:00Z,0.0733,Lithuania: solar generation (TWh),LTU 2015
+eia_world_electricity_annual,eia_intl:LTU:116,generation,2024-01-01T00:00:00Z,0.8058261,Lithuania: solar generation (TWh),LTU 2024
+eia_world_electricity_annual,eia_intl:LTU:30,generation,2015-01-01T00:00:00Z,0.0,Lithuania: coal generation (TWh),LTU 2015
+eia_world_electricity_annual,eia_intl:LTU:30,generation,2024-01-01T00:00:00Z,0.0,Lithuania: coal generation (TWh),LTU 2024
+eia_world_electricity_annual,eia_intl:LUX:116,generation,2015-01-01T00:00:00Z,0.1037,Luxembourg: solar generation (TWh),LUX 2015
+eia_world_electricity_annual,eia_intl:LUX:116,generation,2024-01-01T00:00:00Z,0.4820395,Luxembourg: solar generation (TWh),LUX 2024
+eia_world_electricity_annual,eia_intl:LUX:30,generation,2015-01-01T00:00:00Z,0.0,Luxembourg: coal generation (TWh),LUX 2015
+eia_world_electricity_annual,eia_intl:LUX:30,generation,2024-01-01T00:00:00Z,0.0,Luxembourg: coal generation (TWh),LUX 2024
+eia_world_electricity_annual,eia_intl:LVA:116,generation,2015-01-01T00:00:00Z,0.0002,Latvia: solar generation (TWh),LVA 2015
+eia_world_electricity_annual,eia_intl:LVA:116,generation,2024-01-01T00:00:00Z,0.239068,Latvia: solar generation (TWh),LVA 2024
+eia_world_electricity_annual,eia_intl:LVA:30,generation,2015-01-01T00:00:00Z,0.0,Latvia: coal generation (TWh),LVA 2015
+eia_world_electricity_annual,eia_intl:LVA:30,generation,2024-01-01T00:00:00Z,0.0,Latvia: coal generation (TWh),LVA 2024
+eia_world_electricity_annual,eia_intl:MAC:116,generation,2015-01-01T00:00:00Z,0.0,Macau: solar generation (TWh),MAC 2015
+eia_world_electricity_annual,eia_intl:MAC:116,generation,2024-01-01T00:00:00Z,0.0,Macau: solar generation (TWh),MAC 2024
+eia_world_electricity_annual,eia_intl:MAC:30,generation,2015-01-01T00:00:00Z,0.0,Macau: coal generation (TWh),MAC 2015
+eia_world_electricity_annual,eia_intl:MAC:30,generation,2024-01-01T00:00:00Z,0.0,Macau: coal generation (TWh),MAC 2024
+eia_world_electricity_annual,eia_intl:MAR:116,generation,2015-01-01T00:00:00Z,0.005,Morocco: solar generation (TWh),MAR 2015
+eia_world_electricity_annual,eia_intl:MAR:116,generation,2024-01-01T00:00:00Z,2.407726631,Morocco: solar generation (TWh),MAR 2024
+eia_world_electricity_annual,eia_intl:MAR:30,generation,2015-01-01T00:00:00Z,17.113,Morocco: coal generation (TWh),MAR 2015
+eia_world_electricity_annual,eia_intl:MAR:30,generation,2024-01-01T00:00:00Z,26.175831,Morocco: coal generation (TWh),MAR 2024
+eia_world_electricity_annual,eia_intl:MDA:116,generation,2015-01-01T00:00:00Z,0.002,Moldova: solar generation (TWh),MDA 2015
+eia_world_electricity_annual,eia_intl:MDA:116,generation,2024-01-01T00:00:00Z,0.09808834200000001,Moldova: solar generation (TWh),MDA 2024
+eia_world_electricity_annual,eia_intl:MDA:30,generation,2015-01-01T00:00:00Z,0.0,Moldova: coal generation (TWh),MDA 2015
+eia_world_electricity_annual,eia_intl:MDA:30,generation,2024-01-01T00:00:00Z,0.0,Moldova: coal generation (TWh),MDA 2024
+eia_world_electricity_annual,eia_intl:MDG:116,generation,2015-01-01T00:00:00Z,0.016,Madagascar: solar generation (TWh),MDG 2015
+eia_world_electricity_annual,eia_intl:MDG:116,generation,2024-01-01T00:00:00Z,0.095807218,Madagascar: solar generation (TWh),MDG 2024
+eia_world_electricity_annual,eia_intl:MDG:30,generation,2015-01-01T00:00:00Z,0.077,Madagascar: coal generation (TWh),MDG 2015
+eia_world_electricity_annual,eia_intl:MDG:30,generation,2024-01-01T00:00:00Z,0.5,Madagascar: coal generation (TWh),MDG 2024
+eia_world_electricity_annual,eia_intl:MDV:116,generation,2015-01-01T00:00:00Z,0.007,Maldives: solar generation (TWh),MDV 2015
+eia_world_electricity_annual,eia_intl:MDV:116,generation,2024-01-01T00:00:00Z,0.063368953,Maldives: solar generation (TWh),MDV 2024
+eia_world_electricity_annual,eia_intl:MDV:30,generation,2015-01-01T00:00:00Z,0.0,Maldives: coal generation (TWh),MDV 2015
+eia_world_electricity_annual,eia_intl:MDV:30,generation,2024-01-01T00:00:00Z,0.0,Maldives: coal generation (TWh),MDV 2024
+eia_world_electricity_annual,eia_intl:MEX:116,generation,2015-01-01T00:00:00Z,0.239,Mexico: solar generation (TWh),MEX 2015
+eia_world_electricity_annual,eia_intl:MEX:116,generation,2024-01-01T00:00:00Z,24.0456233,Mexico: solar generation (TWh),MEX 2024
+eia_world_electricity_annual,eia_intl:MEX:30,generation,2015-01-01T00:00:00Z,33.484,Mexico: coal generation (TWh),MEX 2015
+eia_world_electricity_annual,eia_intl:MEX:30,generation,2024-01-01T00:00:00Z,29.794953,Mexico: coal generation (TWh),MEX 2024
+eia_world_electricity_annual,eia_intl:MKD:116,generation,2015-01-01T00:00:00Z,0.023,North Macedonia: solar generation (TWh),MKD 2015
+eia_world_electricity_annual,eia_intl:MKD:116,generation,2024-01-01T00:00:00Z,0.763125,North Macedonia: solar generation (TWh),MKD 2024
+eia_world_electricity_annual,eia_intl:MKD:30,generation,2015-01-01T00:00:00Z,3.4362,North Macedonia: coal generation (TWh),MKD 2015
+eia_world_electricity_annual,eia_intl:MKD:30,generation,2024-01-01T00:00:00Z,2.361155,North Macedonia: coal generation (TWh),MKD 2024
+eia_world_electricity_annual,eia_intl:MLI:116,generation,2015-01-01T00:00:00Z,0.028,Mali: solar generation (TWh),MLI 2015
+eia_world_electricity_annual,eia_intl:MLI:116,generation,2024-01-01T00:00:00Z,0.173365442,Mali: solar generation (TWh),MLI 2024
+eia_world_electricity_annual,eia_intl:MLI:30,generation,2015-01-01T00:00:00Z,0.0,Mali: coal generation (TWh),MLI 2015
+eia_world_electricity_annual,eia_intl:MLI:30,generation,2024-01-01T00:00:00Z,0.0,Mali: coal generation (TWh),MLI 2024
+eia_world_electricity_annual,eia_intl:MLT:116,generation,2015-01-01T00:00:00Z,0.095,Malta: solar generation (TWh),MLT 2015
+eia_world_electricity_annual,eia_intl:MLT:116,generation,2024-01-01T00:00:00Z,0.308963,Malta: solar generation (TWh),MLT 2024
+eia_world_electricity_annual,eia_intl:MLT:30,generation,2015-01-01T00:00:00Z,0.0,Malta: coal generation (TWh),MLT 2015
+eia_world_electricity_annual,eia_intl:MLT:30,generation,2024-01-01T00:00:00Z,0.0,Malta: coal generation (TWh),MLT 2024
+eia_world_electricity_annual,eia_intl:MMR:116,generation,2015-01-01T00:00:00Z,0.031,Burma: solar generation (TWh),MMR 2015
+eia_world_electricity_annual,eia_intl:MMR:116,generation,2024-01-01T00:00:00Z,0.121437239,Burma: solar generation (TWh),MMR 2024
+eia_world_electricity_annual,eia_intl:MMR:30,generation,2015-01-01T00:00:00Z,0.285,Burma: coal generation (TWh),MMR 2015
+eia_world_electricity_annual,eia_intl:MMR:30,generation,2024-01-01T00:00:00Z,1.2,Burma: coal generation (TWh),MMR 2024
+eia_world_electricity_annual,eia_intl:MNE:116,generation,2015-01-01T00:00:00Z,0.0,Montenegro: solar generation (TWh),MNE 2015
+eia_world_electricity_annual,eia_intl:MNE:116,generation,2024-01-01T00:00:00Z,0.019389556,Montenegro: solar generation (TWh),MNE 2024
+eia_world_electricity_annual,eia_intl:MNE:30,generation,2015-01-01T00:00:00Z,1.512,Montenegro: coal generation (TWh),MNE 2015
+eia_world_electricity_annual,eia_intl:MNE:30,generation,2024-01-01T00:00:00Z,1.4301,Montenegro: coal generation (TWh),MNE 2024
+eia_world_electricity_annual,eia_intl:MNG:116,generation,2015-01-01T00:00:00Z,0.008,Mongolia: solar generation (TWh),MNG 2015
+eia_world_electricity_annual,eia_intl:MNG:116,generation,2024-01-01T00:00:00Z,0.213285116,Mongolia: solar generation (TWh),MNG 2024
+eia_world_electricity_annual,eia_intl:MNG:30,generation,2015-01-01T00:00:00Z,5.062,Mongolia: coal generation (TWh),MNG 2015
+eia_world_electricity_annual,eia_intl:MNG:30,generation,2024-01-01T00:00:00Z,7.470994,Mongolia: coal generation (TWh),MNG 2024
+eia_world_electricity_annual,eia_intl:MOZ:116,generation,2015-01-01T00:00:00Z,0.001,Mozambique: solar generation (TWh),MOZ 2015
+eia_world_electricity_annual,eia_intl:MOZ:116,generation,2024-01-01T00:00:00Z,0.082120472,Mozambique: solar generation (TWh),MOZ 2024
+eia_world_electricity_annual,eia_intl:MOZ:30,generation,2015-01-01T00:00:00Z,0.0,Mozambique: coal generation (TWh),MOZ 2015
+eia_world_electricity_annual,eia_intl:MOZ:30,generation,2024-01-01T00:00:00Z,0.0,Mozambique: coal generation (TWh),MOZ 2024
+eia_world_electricity_annual,eia_intl:MRT:116,generation,2015-01-01T00:00:00Z,0.026,Mauritania: solar generation (TWh),MRT 2015
+eia_world_electricity_annual,eia_intl:MRT:116,generation,2024-01-01T00:00:00Z,0.159678696,Mauritania: solar generation (TWh),MRT 2024
+eia_world_electricity_annual,eia_intl:MRT:30,generation,2015-01-01T00:00:00Z,0.0,Mauritania: coal generation (TWh),MRT 2015
+eia_world_electricity_annual,eia_intl:MRT:30,generation,2024-01-01T00:00:00Z,0.0,Mauritania: coal generation (TWh),MRT 2024
+eia_world_electricity_annual,eia_intl:MSR:116,generation,2015-01-01T00:00:00Z,0.0,Montserrat: solar generation (TWh),MSR 2015
+eia_world_electricity_annual,eia_intl:MSR:116,generation,2024-01-01T00:00:00Z,0.002281124,Montserrat: solar generation (TWh),MSR 2024
+eia_world_electricity_annual,eia_intl:MSR:30,generation,2015-01-01T00:00:00Z,0.0,Montserrat: coal generation (TWh),MSR 2015
+eia_world_electricity_annual,eia_intl:MSR:30,generation,2024-01-01T00:00:00Z,0.0,Montserrat: coal generation (TWh),MSR 2024
+eia_world_electricity_annual,eia_intl:MUS:116,generation,2015-01-01T00:00:00Z,0.026,Mauritius: solar generation (TWh),MUS 2015
+eia_world_electricity_annual,eia_intl:MUS:116,generation,2024-01-01T00:00:00Z,0.169943756,Mauritius: solar generation (TWh),MUS 2024
+eia_world_electricity_annual,eia_intl:MUS:30,generation,2015-01-01T00:00:00Z,1.182,Mauritius: coal generation (TWh),MUS 2015
+eia_world_electricity_annual,eia_intl:MUS:30,generation,2024-01-01T00:00:00Z,1.3364,Mauritius: coal generation (TWh),MUS 2024
+eia_world_electricity_annual,eia_intl:MWI:116,generation,2015-01-01T00:00:00Z,0.025,Malawi: solar generation (TWh),MWI 2015
+eia_world_electricity_annual,eia_intl:MWI:116,generation,2024-01-01T00:00:00Z,0.013686745,Malawi: solar generation (TWh),MWI 2024
+eia_world_electricity_annual,eia_intl:MWI:30,generation,2015-01-01T00:00:00Z,0.0,Malawi: coal generation (TWh),MWI 2015
+eia_world_electricity_annual,eia_intl:MWI:30,generation,2024-01-01T00:00:00Z,0.0,Malawi: coal generation (TWh),MWI 2024
+eia_world_electricity_annual,eia_intl:MYS:116,generation,2015-01-01T00:00:00Z,0.273,Malaysia: solar generation (TWh),MYS 2015
+eia_world_electricity_annual,eia_intl:MYS:116,generation,2024-01-01T00:00:00Z,2.511517783,Malaysia: solar generation (TWh),MYS 2024
+eia_world_electricity_annual,eia_intl:MYS:30,generation,2015-01-01T00:00:00Z,63.474,Malaysia: coal generation (TWh),MYS 2015
+eia_world_electricity_annual,eia_intl:MYS:30,generation,2024-01-01T00:00:00Z,87.0,Malaysia: coal generation (TWh),MYS 2024
+eia_world_electricity_annual,eia_intl:NAM:116,generation,2015-01-01T00:00:00Z,0.039,Namibia: solar generation (TWh),NAM 2015
+eia_world_electricity_annual,eia_intl:NAM:116,generation,2024-01-01T00:00:00Z,0.580546118,Namibia: solar generation (TWh),NAM 2024
+eia_world_electricity_annual,eia_intl:NAM:30,generation,2015-01-01T00:00:00Z,0.007,Namibia: coal generation (TWh),NAM 2015
+eia_world_electricity_annual,eia_intl:NAM:30,generation,2024-01-01T00:00:00Z,0.044,Namibia: coal generation (TWh),NAM 2024
+eia_world_electricity_annual,eia_intl:NCL:116,generation,2015-01-01T00:00:00Z,0.007,New Caledonia: solar generation (TWh),NCL 2015
+eia_world_electricity_annual,eia_intl:NCL:116,generation,2024-01-01T00:00:00Z,0.257767039,New Caledonia: solar generation (TWh),NCL 2024
+eia_world_electricity_annual,eia_intl:NCL:30,generation,2015-01-01T00:00:00Z,0.8237,New Caledonia: coal generation (TWh),NCL 2015
+eia_world_electricity_annual,eia_intl:NCL:30,generation,2024-01-01T00:00:00Z,1.1359,New Caledonia: coal generation (TWh),NCL 2024
+eia_world_electricity_annual,eia_intl:NER:116,generation,2015-01-01T00:00:00Z,0.011,Niger: solar generation (TWh),NER 2015
+eia_world_electricity_annual,eia_intl:NER:116,generation,2024-01-01T00:00:00Z,0.027373491000000003,Niger: solar generation (TWh),NER 2024
+eia_world_electricity_annual,eia_intl:NER:30,generation,2015-01-01T00:00:00Z,0.221,Niger: coal generation (TWh),NER 2015
+eia_world_electricity_annual,eia_intl:NER:30,generation,2024-01-01T00:00:00Z,0.17,Niger: coal generation (TWh),NER 2024
+eia_world_electricity_annual,eia_intl:NGA:116,generation,2015-01-01T00:00:00Z,0.025,Nigeria: solar generation (TWh),NGA 2015
+eia_world_electricity_annual,eia_intl:NGA:116,generation,2024-01-01T00:00:00Z,0.126602395,Nigeria: solar generation (TWh),NGA 2024
+eia_world_electricity_annual,eia_intl:NGA:30,generation,2015-01-01T00:00:00Z,0.0,Nigeria: coal generation (TWh),NGA 2015
+eia_world_electricity_annual,eia_intl:NGA:30,generation,2024-01-01T00:00:00Z,0.0,Nigeria: coal generation (TWh),NGA 2024
+eia_world_electricity_annual,eia_intl:NIC:116,generation,2015-01-01T00:00:00Z,0.0022,Nicaragua: solar generation (TWh),NIC 2015
+eia_world_electricity_annual,eia_intl:NIC:116,generation,2024-01-01T00:00:00Z,0.029654615000000002,Nicaragua: solar generation (TWh),NIC 2024
+eia_world_electricity_annual,eia_intl:NIC:30,generation,2015-01-01T00:00:00Z,0.0,Nicaragua: coal generation (TWh),NIC 2015
+eia_world_electricity_annual,eia_intl:NIC:30,generation,2024-01-01T00:00:00Z,0.0,Nicaragua: coal generation (TWh),NIC 2024
+eia_world_electricity_annual,eia_intl:NIU:116,generation,2015-01-01T00:00:00Z,0.0,Niue: solar generation (TWh),NIU 2015
+eia_world_electricity_annual,eia_intl:NIU:116,generation,2024-01-01T00:00:00Z,0.0,Niue: solar generation (TWh),NIU 2024
+eia_world_electricity_annual,eia_intl:NIU:30,generation,2015-01-01T00:00:00Z,0.0,Niue: coal generation (TWh),NIU 2015
+eia_world_electricity_annual,eia_intl:NIU:30,generation,2024-01-01T00:00:00Z,0.0,Niue: coal generation (TWh),NIU 2024
+eia_world_electricity_annual,eia_intl:NLD:116,generation,2015-01-01T00:00:00Z,1.1085,Netherlands: solar generation (TWh),NLD 2015
+eia_world_electricity_annual,eia_intl:NLD:116,generation,2024-01-01T00:00:00Z,21.196456,Netherlands: solar generation (TWh),NLD 2024
+eia_world_electricity_annual,eia_intl:NLD:30,generation,2015-01-01T00:00:00Z,39.391,Netherlands: coal generation (TWh),NLD 2015
+eia_world_electricity_annual,eia_intl:NLD:30,generation,2024-01-01T00:00:00Z,7.8827,Netherlands: coal generation (TWh),NLD 2024
+eia_world_electricity_annual,eia_intl:NOR:116,generation,2015-01-01T00:00:00Z,0.0,Norway: solar generation (TWh),NOR 2015
+eia_world_electricity_annual,eia_intl:NOR:116,generation,2024-01-01T00:00:00Z,0.40832123800000003,Norway: solar generation (TWh),NOR 2024
+eia_world_electricity_annual,eia_intl:NOR:30,generation,2015-01-01T00:00:00Z,0.039,Norway: coal generation (TWh),NOR 2015
+eia_world_electricity_annual,eia_intl:NOR:30,generation,2024-01-01T00:00:00Z,0.006803,Norway: coal generation (TWh),NOR 2024
+eia_world_electricity_annual,eia_intl:NPL:116,generation,2015-01-01T00:00:00Z,0.0191,Nepal: solar generation (TWh),NPL 2015
+eia_world_electricity_annual,eia_intl:NPL:116,generation,2024-01-01T00:00:00Z,0.117477898,Nepal: solar generation (TWh),NPL 2024
+eia_world_electricity_annual,eia_intl:NPL:30,generation,2015-01-01T00:00:00Z,0.0,Nepal: coal generation (TWh),NPL 2015
+eia_world_electricity_annual,eia_intl:NPL:30,generation,2024-01-01T00:00:00Z,0.0,Nepal: coal generation (TWh),NPL 2024
+eia_world_electricity_annual,eia_intl:NRU:116,generation,2015-01-01T00:00:00Z,0.0,Nauru: solar generation (TWh),NRU 2015
+eia_world_electricity_annual,eia_intl:NRU:116,generation,2024-01-01T00:00:00Z,0.005702811,Nauru: solar generation (TWh),NRU 2024
+eia_world_electricity_annual,eia_intl:NRU:30,generation,2015-01-01T00:00:00Z,0.0,Nauru: coal generation (TWh),NRU 2015
+eia_world_electricity_annual,eia_intl:NRU:30,generation,2024-01-01T00:00:00Z,0.0,Nauru: coal generation (TWh),NRU 2024
+eia_world_electricity_annual,eia_intl:NZL:116,generation,2015-01-01T00:00:00Z,0.0359,New Zealand: solar generation (TWh),NZL 2015
+eia_world_electricity_annual,eia_intl:NZL:116,generation,2024-01-01T00:00:00Z,0.3666472,New Zealand: solar generation (TWh),NZL 2024
+eia_world_electricity_annual,eia_intl:NZL:30,generation,2015-01-01T00:00:00Z,1.232,New Zealand: coal generation (TWh),NZL 2015
+eia_world_electricity_annual,eia_intl:NZL:30,generation,2024-01-01T00:00:00Z,1.198534,New Zealand: coal generation (TWh),NZL 2024
+eia_world_electricity_annual,eia_intl:OMN:116,generation,2015-01-01T00:00:00Z,0.004,Oman: solar generation (TWh),OMN 2015
+eia_world_electricity_annual,eia_intl:OMN:116,generation,2024-01-01T00:00:00Z,1.9389556000000001,Oman: solar generation (TWh),OMN 2024
+eia_world_electricity_annual,eia_intl:OMN:30,generation,2015-01-01T00:00:00Z,0.0,Oman: coal generation (TWh),OMN 2015
+eia_world_electricity_annual,eia_intl:OMN:30,generation,2024-01-01T00:00:00Z,0.0,Oman: coal generation (TWh),OMN 2024
+eia_world_electricity_annual,eia_intl:PAK:116,generation,2015-01-01T00:00:00Z,0.382,Pakistan: solar generation (TWh),PAK 2015
+eia_world_electricity_annual,eia_intl:PAK:116,generation,2024-01-01T00:00:00Z,1.442811079,Pakistan: solar generation (TWh),PAK 2024
+eia_world_electricity_annual,eia_intl:PAK:30,generation,2015-01-01T00:00:00Z,0.148,Pakistan: coal generation (TWh),PAK 2015
+eia_world_electricity_annual,eia_intl:PAK:30,generation,2024-01-01T00:00:00Z,19.2,Pakistan: coal generation (TWh),PAK 2024
+eia_world_electricity_annual,eia_intl:PAN:116,generation,2015-01-01T00:00:00Z,0.016,Panama: solar generation (TWh),PAN 2015
+eia_world_electricity_annual,eia_intl:PAN:116,generation,2024-01-01T00:00:00Z,0.994570167,Panama: solar generation (TWh),PAN 2024
+eia_world_electricity_annual,eia_intl:PAN:30,generation,2015-01-01T00:00:00Z,0.712,Panama: coal generation (TWh),PAN 2015
+eia_world_electricity_annual,eia_intl:PAN:30,generation,2024-01-01T00:00:00Z,0.5,Panama: coal generation (TWh),PAN 2024
+eia_world_electricity_annual,eia_intl:PER:116,generation,2015-01-01T00:00:00Z,0.23,Peru: solar generation (TWh),PER 2015
+eia_world_electricity_annual,eia_intl:PER:116,generation,2024-01-01T00:00:00Z,0.954650493,Peru: solar generation (TWh),PER 2024
+eia_world_electricity_annual,eia_intl:PER:30,generation,2015-01-01T00:00:00Z,0.405,Peru: coal generation (TWh),PER 2015
+eia_world_electricity_annual,eia_intl:PER:30,generation,2024-01-01T00:00:00Z,0.0,Peru: coal generation (TWh),PER 2024
+eia_world_electricity_annual,eia_intl:PHL:116,generation,2015-01-01T00:00:00Z,0.139,Philippines: solar generation (TWh),PHL 2015
+eia_world_electricity_annual,eia_intl:PHL:116,generation,2024-01-01T00:00:00Z,2.078104179,Philippines: solar generation (TWh),PHL 2024
+eia_world_electricity_annual,eia_intl:PHL:30,generation,2015-01-01T00:00:00Z,36.686,Philippines: coal generation (TWh),PHL 2015
+eia_world_electricity_annual,eia_intl:PHL:30,generation,2024-01-01T00:00:00Z,79.359333,Philippines: coal generation (TWh),PHL 2024
+eia_world_electricity_annual,eia_intl:PNG:116,generation,2015-01-01T00:00:00Z,0.0013,Papua New Guinea: solar generation (TWh),PNG 2015
+eia_world_electricity_annual,eia_intl:PNG:116,generation,2024-01-01T00:00:00Z,0.006843373,Papua New Guinea: solar generation (TWh),PNG 2024
+eia_world_electricity_annual,eia_intl:PNG:30,generation,2015-01-01T00:00:00Z,0.0,Papua New Guinea: coal generation (TWh),PNG 2015
+eia_world_electricity_annual,eia_intl:PNG:30,generation,2024-01-01T00:00:00Z,0.0,Papua New Guinea: coal generation (TWh),PNG 2024
+eia_world_electricity_annual,eia_intl:POL:116,generation,2015-01-01T00:00:00Z,0.057,Poland: solar generation (TWh),POL 2015
+eia_world_electricity_annual,eia_intl:POL:116,generation,2024-01-01T00:00:00Z,14.841560099999999,Poland: solar generation (TWh),POL 2024
+eia_world_electricity_annual,eia_intl:POL:30,generation,2015-01-01T00:00:00Z,130.519,Poland: coal generation (TWh),POL 2015
+eia_world_electricity_annual,eia_intl:POL:30,generation,2024-01-01T00:00:00Z,92.865752,Poland: coal generation (TWh),POL 2024
+eia_world_electricity_annual,eia_intl:PRI:116,generation,2015-01-01T00:00:00Z,0.0941,Puerto Rico: solar generation (TWh),PRI 2015
+eia_world_electricity_annual,eia_intl:PRI:116,generation,2024-01-01T00:00:00Z,0.964915552,Puerto Rico: solar generation (TWh),PRI 2024
+eia_world_electricity_annual,eia_intl:PRI:30,generation,2015-01-01T00:00:00Z,3.2641,Puerto Rico: coal generation (TWh),PRI 2015
+eia_world_electricity_annual,eia_intl:PRI:30,generation,2024-01-01T00:00:00Z,3.2,Puerto Rico: coal generation (TWh),PRI 2024
+eia_world_electricity_annual,eia_intl:PRK:116,generation,2015-01-01T00:00:00Z,0.029,North Korea: solar generation (TWh),PRK 2015
+eia_world_electricity_annual,eia_intl:PRK:116,generation,2024-01-01T00:00:00Z,0.169943756,North Korea: solar generation (TWh),PRK 2024
+eia_world_electricity_annual,eia_intl:PRK:30,generation,2015-01-01T00:00:00Z,8.187,North Korea: coal generation (TWh),PRK 2015
+eia_world_electricity_annual,eia_intl:PRK:30,generation,2024-01-01T00:00:00Z,9.228,North Korea: coal generation (TWh),PRK 2024
+eia_world_electricity_annual,eia_intl:PRT:116,generation,2015-01-01T00:00:00Z,0.7962,Portugal: solar generation (TWh),PRT 2015
+eia_world_electricity_annual,eia_intl:PRT:116,generation,2024-01-01T00:00:00Z,6.9507111,Portugal: solar generation (TWh),PRT 2024
+eia_world_electricity_annual,eia_intl:PRT:30,generation,2015-01-01T00:00:00Z,14.727,Portugal: coal generation (TWh),PRT 2015
+eia_world_electricity_annual,eia_intl:PRT:30,generation,2024-01-01T00:00:00Z,0.0,Portugal: coal generation (TWh),PRT 2024
+eia_world_electricity_annual,eia_intl:PRY:116,generation,2015-01-01T00:00:00Z,0.0,Paraguay: solar generation (TWh),PRY 2015
+eia_world_electricity_annual,eia_intl:PRY:116,generation,2024-01-01T00:00:00Z,0.001140562,Paraguay: solar generation (TWh),PRY 2024
+eia_world_electricity_annual,eia_intl:PRY:30,generation,2015-01-01T00:00:00Z,0.0,Paraguay: coal generation (TWh),PRY 2015
+eia_world_electricity_annual,eia_intl:PRY:30,generation,2024-01-01T00:00:00Z,0.0,Paraguay: coal generation (TWh),PRY 2024
+eia_world_electricity_annual,eia_intl:PSE:116,generation,2015-01-01T00:00:00Z,0.009,Palestinian Territories: solar generation (TWh),PSE 2015
+eia_world_electricity_annual,eia_intl:PSE:116,generation,2024-01-01T00:00:00Z,0.38893168199999995,Palestinian Territories: solar generation (TWh),PSE 2024
+eia_world_electricity_annual,eia_intl:PSE:30,generation,2015-01-01T00:00:00Z,0.0,Palestinian Territories: coal generation (TWh),PSE 2015
+eia_world_electricity_annual,eia_intl:PSE:30,generation,2024-01-01T00:00:00Z,0.0,Palestinian Territories: coal generation (TWh),PSE 2024
+eia_world_electricity_annual,eia_intl:PYF:116,generation,2015-01-01T00:00:00Z,0.0319,French Polynesia: solar generation (TWh),PYF 2015
+eia_world_electricity_annual,eia_intl:PYF:116,generation,2024-01-01T00:00:00Z,0.057028106,French Polynesia: solar generation (TWh),PYF 2024
+eia_world_electricity_annual,eia_intl:PYF:30,generation,2015-01-01T00:00:00Z,0.0,French Polynesia: coal generation (TWh),PYF 2015
+eia_world_electricity_annual,eia_intl:PYF:30,generation,2024-01-01T00:00:00Z,0.0,French Polynesia: coal generation (TWh),PYF 2024
+eia_world_electricity_annual,eia_intl:QAT:116,generation,2015-01-01T00:00:00Z,0.0065,Qatar: solar generation (TWh),QAT 2015
+eia_world_electricity_annual,eia_intl:QAT:116,generation,2024-01-01T00:00:00Z,2.146537906,Qatar: solar generation (TWh),QAT 2024
+eia_world_electricity_annual,eia_intl:QAT:30,generation,2015-01-01T00:00:00Z,0.0,Qatar: coal generation (TWh),QAT 2015
+eia_world_electricity_annual,eia_intl:QAT:30,generation,2024-01-01T00:00:00Z,0.0,Qatar: coal generation (TWh),QAT 2024
+eia_world_electricity_annual,eia_intl:ROU:116,generation,2015-01-01T00:00:00Z,1.982,Romania: solar generation (TWh),ROU 2015
+eia_world_electricity_annual,eia_intl:ROU:116,generation,2024-01-01T00:00:00Z,4.5622863,Romania: solar generation (TWh),ROU 2024
+eia_world_electricity_annual,eia_intl:ROU:30,generation,2015-01-01T00:00:00Z,18.125,Romania: coal generation (TWh),ROU 2015
+eia_world_electricity_annual,eia_intl:ROU:30,generation,2024-01-01T00:00:00Z,5.4343,Romania: coal generation (TWh),ROU 2024
+eia_world_electricity_annual,eia_intl:RUS:116,generation,2015-01-01T00:00:00Z,0.335,Russia: solar generation (TWh),RUS 2015
+eia_world_electricity_annual,eia_intl:RUS:116,generation,2024-01-01T00:00:00Z,3.186862991,Russia: solar generation (TWh),RUS 2024
+eia_world_electricity_annual,eia_intl:RUS:30,generation,2015-01-01T00:00:00Z,148.546,Russia: coal generation (TWh),RUS 2015
+eia_world_electricity_annual,eia_intl:RUS:30,generation,2024-01-01T00:00:00Z,200.0,Russia: coal generation (TWh),RUS 2024
+eia_world_electricity_annual,eia_intl:RWA:116,generation,2015-01-01T00:00:00Z,0.015,Rwanda: solar generation (TWh),RWA 2015
+eia_world_electricity_annual,eia_intl:RWA:116,generation,2024-01-01T00:00:00Z,0.041060236,Rwanda: solar generation (TWh),RWA 2024
+eia_world_electricity_annual,eia_intl:RWA:30,generation,2015-01-01T00:00:00Z,0.0014,Rwanda: coal generation (TWh),RWA 2015
+eia_world_electricity_annual,eia_intl:RWA:30,generation,2024-01-01T00:00:00Z,0.17,Rwanda: coal generation (TWh),RWA 2024
+eia_world_electricity_annual,eia_intl:SAU:116,generation,2015-01-01T00:00:00Z,0.046,Saudi Arabia: solar generation (TWh),SAU 2015
+eia_world_electricity_annual,eia_intl:SAU:116,generation,2024-01-01T00:00:00Z,1.426843209,Saudi Arabia: solar generation (TWh),SAU 2024
+eia_world_electricity_annual,eia_intl:SAU:30,generation,2015-01-01T00:00:00Z,0.0,Saudi Arabia: coal generation (TWh),SAU 2015
+eia_world_electricity_annual,eia_intl:SAU:30,generation,2024-01-01T00:00:00Z,0.0,Saudi Arabia: coal generation (TWh),SAU 2024
+eia_world_electricity_annual,eia_intl:SDN:116,generation,2015-01-01T00:00:00Z,0.013,Sudan: solar generation (TWh),SDN 2015
+eia_world_electricity_annual,eia_intl:SDN:116,generation,2024-01-01T00:00:00Z,0.159678696,Sudan: solar generation (TWh),SDN 2024
+eia_world_electricity_annual,eia_intl:SDN:30,generation,2015-01-01T00:00:00Z,0.0,Sudan: coal generation (TWh),SDN 2015
+eia_world_electricity_annual,eia_intl:SDN:30,generation,2024-01-01T00:00:00Z,0.0,Sudan: coal generation (TWh),SDN 2024
+eia_world_electricity_annual,eia_intl:SEN:116,generation,2015-01-01T00:00:00Z,0.004,Senegal: solar generation (TWh),SEN 2015
+eia_world_electricity_annual,eia_intl:SEN:116,generation,2024-01-01T00:00:00Z,0.677493898,Senegal: solar generation (TWh),SEN 2024
+eia_world_electricity_annual,eia_intl:SEN:30,generation,2015-01-01T00:00:00Z,0.2,Senegal: coal generation (TWh),SEN 2015
+eia_world_electricity_annual,eia_intl:SEN:30,generation,2024-01-01T00:00:00Z,0.1,Senegal: coal generation (TWh),SEN 2024
+eia_world_electricity_annual,eia_intl:SGP:116,generation,2015-01-01T00:00:00Z,0.068,Singapore: solar generation (TWh),SGP 2015
+eia_world_electricity_annual,eia_intl:SGP:116,generation,2024-01-01T00:00:00Z,1.328754867,Singapore: solar generation (TWh),SGP 2024
+eia_world_electricity_annual,eia_intl:SGP:30,generation,2015-01-01T00:00:00Z,0.603,Singapore: coal generation (TWh),SGP 2015
+eia_world_electricity_annual,eia_intl:SGP:30,generation,2024-01-01T00:00:00Z,0.530049,Singapore: coal generation (TWh),SGP 2024
+eia_world_electricity_annual,eia_intl:SHN:116,generation,2015-01-01T00:00:00Z,0.0,Saint Helena: solar generation (TWh),SHN 2015
+eia_world_electricity_annual,eia_intl:SHN:116,generation,2024-01-01T00:00:00Z,0.0,Saint Helena: solar generation (TWh),SHN 2024
+eia_world_electricity_annual,eia_intl:SHN:30,generation,2015-01-01T00:00:00Z,0.0,Saint Helena: coal generation (TWh),SHN 2015
+eia_world_electricity_annual,eia_intl:SHN:30,generation,2024-01-01T00:00:00Z,0.0,Saint Helena: coal generation (TWh),SHN 2024
+eia_world_electricity_annual,eia_intl:SLB:116,generation,2015-01-01T00:00:00Z,0.0015,Solomon Islands: solar generation (TWh),SLB 2015
+eia_world_electricity_annual,eia_intl:SLB:116,generation,2024-01-01T00:00:00Z,0.006843373,Solomon Islands: solar generation (TWh),SLB 2024
+eia_world_electricity_annual,eia_intl:SLB:30,generation,2015-01-01T00:00:00Z,0.0,Solomon Islands: coal generation (TWh),SLB 2015
+eia_world_electricity_annual,eia_intl:SLB:30,generation,2024-01-01T00:00:00Z,0.0,Solomon Islands: coal generation (TWh),SLB 2024
+eia_world_electricity_annual,eia_intl:SLE:116,generation,2015-01-01T00:00:00Z,0.001,Sierra Leone: solar generation (TWh),SLE 2015
+eia_world_electricity_annual,eia_intl:SLE:116,generation,2024-01-01T00:00:00Z,0.023951804,Sierra Leone: solar generation (TWh),SLE 2024
+eia_world_electricity_annual,eia_intl:SLE:30,generation,2015-01-01T00:00:00Z,0.0,Sierra Leone: coal generation (TWh),SLE 2015
+eia_world_electricity_annual,eia_intl:SLE:30,generation,2024-01-01T00:00:00Z,0.0,Sierra Leone: coal generation (TWh),SLE 2024
+eia_world_electricity_annual,eia_intl:SLV:116,generation,2015-01-01T00:00:00Z,0.028,El Salvador: solar generation (TWh),SLV 2015
+eia_world_electricity_annual,eia_intl:SLV:116,generation,2024-01-01T00:00:00Z,1.417718712,El Salvador: solar generation (TWh),SLV 2024
+eia_world_electricity_annual,eia_intl:SLV:30,generation,2015-01-01T00:00:00Z,0.0,El Salvador: coal generation (TWh),SLV 2015
+eia_world_electricity_annual,eia_intl:SLV:30,generation,2024-01-01T00:00:00Z,0.0,El Salvador: coal generation (TWh),SLV 2024
+eia_world_electricity_annual,eia_intl:SOM:116,generation,2015-01-01T00:00:00Z,0.0002,Somalia: solar generation (TWh),SOM 2015
+eia_world_electricity_annual,eia_intl:SOM:116,generation,2024-01-01T00:00:00Z,0.0752771,Somalia: solar generation (TWh),SOM 2024
+eia_world_electricity_annual,eia_intl:SOM:30,generation,2015-01-01T00:00:00Z,0.0,Somalia: coal generation (TWh),SOM 2015
+eia_world_electricity_annual,eia_intl:SOM:30,generation,2024-01-01T00:00:00Z,0.0,Somalia: coal generation (TWh),SOM 2024
+eia_world_electricity_annual,eia_intl:SPM:116,generation,2015-01-01T00:00:00Z,0.0,Saint Pierre and Miquelon: solar generation (TWh),SPM 2015
+eia_world_electricity_annual,eia_intl:SPM:116,generation,2024-01-01T00:00:00Z,0.0,Saint Pierre and Miquelon: solar generation (TWh),SPM 2024
+eia_world_electricity_annual,eia_intl:SPM:30,generation,2015-01-01T00:00:00Z,0.0,Saint Pierre and Miquelon: coal generation (TWh),SPM 2015
+eia_world_electricity_annual,eia_intl:SPM:30,generation,2024-01-01T00:00:00Z,0.0,Saint Pierre and Miquelon: coal generation (TWh),SPM 2024
+eia_world_electricity_annual,eia_intl:SRB:116,generation,2015-01-01T00:00:00Z,0.011,Serbia: solar generation (TWh),SRB 2015
+eia_world_electricity_annual,eia_intl:SRB:116,generation,2024-01-01T00:00:00Z,0.1206618,Serbia: solar generation (TWh),SRB 2024
+eia_world_electricity_annual,eia_intl:SRB:30,generation,2015-01-01T00:00:00Z,27.162,Serbia: coal generation (TWh),SRB 2015
+eia_world_electricity_annual,eia_intl:SRB:30,generation,2024-01-01T00:00:00Z,23.263211,Serbia: coal generation (TWh),SRB 2024
+eia_world_electricity_annual,eia_intl:SSD:116,generation,2015-01-01T00:00:00Z,0.000161,South Sudan: solar generation (TWh),SSD 2015
+eia_world_electricity_annual,eia_intl:SSD:116,generation,2024-01-01T00:00:00Z,0.008108256,South Sudan: solar generation (TWh),SSD 2024
+eia_world_electricity_annual,eia_intl:SSD:30,generation,2015-01-01T00:00:00Z,0.0,South Sudan: coal generation (TWh),SSD 2015
+eia_world_electricity_annual,eia_intl:SSD:30,generation,2024-01-01T00:00:00Z,0.0,South Sudan: coal generation (TWh),SSD 2024
+eia_world_electricity_annual,eia_intl:STP:116,generation,2015-01-01T00:00:00Z,0.0,Sao Tome and Principe: solar generation (TWh),STP 2015
+eia_world_electricity_annual,eia_intl:STP:116,generation,2024-01-01T00:00:00Z,0.0,Sao Tome and Principe: solar generation (TWh),STP 2024
+eia_world_electricity_annual,eia_intl:STP:30,generation,2015-01-01T00:00:00Z,0.0,Sao Tome and Principe: coal generation (TWh),STP 2015
+eia_world_electricity_annual,eia_intl:STP:30,generation,2024-01-01T00:00:00Z,0.0,Sao Tome and Principe: coal generation (TWh),STP 2024
+eia_world_electricity_annual,eia_intl:SUR:116,generation,2015-01-01T00:00:00Z,0.009,Suriname: solar generation (TWh),SUR 2015
+eia_world_electricity_annual,eia_intl:SUR:116,generation,2024-01-01T00:00:00Z,0.013686745,Suriname: solar generation (TWh),SUR 2024
+eia_world_electricity_annual,eia_intl:SUR:30,generation,2015-01-01T00:00:00Z,0.0,Suriname: coal generation (TWh),SUR 2015
+eia_world_electricity_annual,eia_intl:SUR:30,generation,2024-01-01T00:00:00Z,0.0,Suriname: coal generation (TWh),SUR 2024
+eia_world_electricity_annual,eia_intl:SVK:116,generation,2015-01-01T00:00:00Z,0.506,Slovakia: solar generation (TWh),SVK 2015
+eia_world_electricity_annual,eia_intl:SVK:116,generation,2024-01-01T00:00:00Z,0.6945923,Slovakia: solar generation (TWh),SVK 2024
+eia_world_electricity_annual,eia_intl:SVK:30,generation,2015-01-01T00:00:00Z,2.83,Slovakia: coal generation (TWh),SVK 2015
+eia_world_electricity_annual,eia_intl:SVK:30,generation,2024-01-01T00:00:00Z,0.31896,Slovakia: coal generation (TWh),SVK 2024
+eia_world_electricity_annual,eia_intl:SVN:116,generation,2015-01-01T00:00:00Z,0.2742,Slovenia: solar generation (TWh),SVN 2015
+eia_world_electricity_annual,eia_intl:SVN:116,generation,2024-01-01T00:00:00Z,1.8248149,Slovenia: solar generation (TWh),SVN 2024
+eia_world_electricity_annual,eia_intl:SVN:30,generation,2015-01-01T00:00:00Z,4.385,Slovenia: coal generation (TWh),SVN 2015
+eia_world_electricity_annual,eia_intl:SVN:30,generation,2024-01-01T00:00:00Z,3.498058,Slovenia: coal generation (TWh),SVN 2024
+eia_world_electricity_annual,eia_intl:SWE:116,generation,2015-01-01T00:00:00Z,0.097,Sweden: solar generation (TWh),SWE 2015
+eia_world_electricity_annual,eia_intl:SWE:116,generation,2024-01-01T00:00:00Z,3.1139999,Sweden: solar generation (TWh),SWE 2024
+eia_world_electricity_annual,eia_intl:SWE:30,generation,2015-01-01T00:00:00Z,1.2167,Sweden: coal generation (TWh),SWE 2015
+eia_world_electricity_annual,eia_intl:SWE:30,generation,2024-01-01T00:00:00Z,0.066465,Sweden: coal generation (TWh),SWE 2024
+eia_world_electricity_annual,eia_intl:SWZ:116,generation,2015-01-01T00:00:00Z,0.001,Eswatini: solar generation (TWh),SWZ 2015
+eia_world_electricity_annual,eia_intl:SWZ:116,generation,2024-01-01T00:00:00Z,0.030795177,Eswatini: solar generation (TWh),SWZ 2024
+eia_world_electricity_annual,eia_intl:SWZ:30,generation,2015-01-01T00:00:00Z,0.017,Eswatini: coal generation (TWh),SWZ 2015
+eia_world_electricity_annual,eia_intl:SWZ:30,generation,2024-01-01T00:00:00Z,0.016,Eswatini: coal generation (TWh),SWZ 2024
+eia_world_electricity_annual,eia_intl:SYC:116,generation,2015-01-01T00:00:00Z,0.002,Seychelles: solar generation (TWh),SYC 2015
+eia_world_electricity_annual,eia_intl:SYC:116,generation,2024-01-01T00:00:00Z,0.090401658,Seychelles: solar generation (TWh),SYC 2024
+eia_world_electricity_annual,eia_intl:SYC:30,generation,2015-01-01T00:00:00Z,0.0,Seychelles: coal generation (TWh),SYC 2015
+eia_world_electricity_annual,eia_intl:SYC:30,generation,2024-01-01T00:00:00Z,0.0,Seychelles: coal generation (TWh),SYC 2024
+eia_world_electricity_annual,eia_intl:SYR:116,generation,2015-01-01T00:00:00Z,0.0,Syria: solar generation (TWh),SYR 2015
+eia_world_electricity_annual,eia_intl:SYR:116,generation,2024-01-01T00:00:00Z,0.102,Syria: solar generation (TWh),SYR 2024
+eia_world_electricity_annual,eia_intl:SYR:30,generation,2015-01-01T00:00:00Z,0.0,Syria: coal generation (TWh),SYR 2015
+eia_world_electricity_annual,eia_intl:SYR:30,generation,2024-01-01T00:00:00Z,0.0,Syria: coal generation (TWh),SYR 2024
+eia_world_electricity_annual,eia_intl:TCA:116,generation,2015-01-01T00:00:00Z,0.0,Turks and Caicos Islands: solar generation (TWh),TCA 2015
+eia_world_electricity_annual,eia_intl:TCA:116,generation,2024-01-01T00:00:00Z,0.005702811,Turks and Caicos Islands: solar generation (TWh),TCA 2024
+eia_world_electricity_annual,eia_intl:TCA:30,generation,2015-01-01T00:00:00Z,0.0,Turks and Caicos Islands: coal generation (TWh),TCA 2015
+eia_world_electricity_annual,eia_intl:TCA:30,generation,2024-01-01T00:00:00Z,0.0,Turks and Caicos Islands: coal generation (TWh),TCA 2024
+eia_world_electricity_annual,eia_intl:TCD:116,generation,2015-01-01T00:00:00Z,0.0003,Chad: solar generation (TWh),TCD 2015
+eia_world_electricity_annual,eia_intl:TCD:116,generation,2024-01-01T00:00:00Z,0.003421686,Chad: solar generation (TWh),TCD 2024
+eia_world_electricity_annual,eia_intl:TCD:30,generation,2015-01-01T00:00:00Z,0.0,Chad: coal generation (TWh),TCD 2015
+eia_world_electricity_annual,eia_intl:TCD:30,generation,2024-01-01T00:00:00Z,0.0,Chad: coal generation (TWh),TCD 2024
+eia_world_electricity_annual,eia_intl:TGO:116,generation,2015-01-01T00:00:00Z,0.002,Togo: solar generation (TWh),TGO 2015
+eia_world_electricity_annual,eia_intl:TGO:116,generation,2024-01-01T00:00:00Z,0.125461833,Togo: solar generation (TWh),TGO 2024
+eia_world_electricity_annual,eia_intl:TGO:30,generation,2015-01-01T00:00:00Z,0.0,Togo: coal generation (TWh),TGO 2015
+eia_world_electricity_annual,eia_intl:TGO:30,generation,2024-01-01T00:00:00Z,0.0,Togo: coal generation (TWh),TGO 2024
+eia_world_electricity_annual,eia_intl:THA:116,generation,2015-01-01T00:00:00Z,2.378,Thailand: solar generation (TWh),THA 2015
+eia_world_electricity_annual,eia_intl:THA:116,generation,2024-01-01T00:00:00Z,6.008481236,Thailand: solar generation (TWh),THA 2024
+eia_world_electricity_annual,eia_intl:THA:30,generation,2015-01-01T00:00:00Z,34.5821,Thailand: coal generation (TWh),THA 2015
+eia_world_electricity_annual,eia_intl:THA:30,generation,2024-01-01T00:00:00Z,33.259,Thailand: coal generation (TWh),THA 2024
+eia_world_electricity_annual,eia_intl:TJK:116,generation,2015-01-01T00:00:00Z,0.0,Tajikistan: solar generation (TWh),TJK 2015
+eia_world_electricity_annual,eia_intl:TJK:116,generation,2024-01-01T00:00:00Z,0.001140562,Tajikistan: solar generation (TWh),TJK 2024
+eia_world_electricity_annual,eia_intl:TJK:30,generation,2015-01-01T00:00:00Z,0.162,Tajikistan: coal generation (TWh),TJK 2015
+eia_world_electricity_annual,eia_intl:TJK:30,generation,2024-01-01T00:00:00Z,1.0,Tajikistan: coal generation (TWh),TJK 2024
+eia_world_electricity_annual,eia_intl:TKM:116,generation,2015-01-01T00:00:00Z,0.0,Turkmenistan: solar generation (TWh),TKM 2015
+eia_world_electricity_annual,eia_intl:TKM:116,generation,2024-01-01T00:00:00Z,0.0,Turkmenistan: solar generation (TWh),TKM 2024
+eia_world_electricity_annual,eia_intl:TKM:30,generation,2015-01-01T00:00:00Z,0.0,Turkmenistan: coal generation (TWh),TKM 2015
+eia_world_electricity_annual,eia_intl:TKM:30,generation,2024-01-01T00:00:00Z,0.0,Turkmenistan: coal generation (TWh),TKM 2024
+eia_world_electricity_annual,eia_intl:TLS:116,generation,2015-01-01T00:00:00Z,0.001,Timor-Leste: solar generation (TWh),TLS 2015
+eia_world_electricity_annual,eia_intl:TLS:116,generation,2024-01-01T00:00:00Z,0.001140562,Timor-Leste: solar generation (TWh),TLS 2024
+eia_world_electricity_annual,eia_intl:TLS:30,generation,2015-01-01T00:00:00Z,0.0,Timor-Leste: coal generation (TWh),TLS 2015
+eia_world_electricity_annual,eia_intl:TLS:30,generation,2024-01-01T00:00:00Z,0.0,Timor-Leste: coal generation (TWh),TLS 2024
+eia_world_electricity_annual,eia_intl:TON:116,generation,2015-01-01T00:00:00Z,0.005,Tonga: solar generation (TWh),TON 2015
+eia_world_electricity_annual,eia_intl:TON:116,generation,2024-01-01T00:00:00Z,0.007983935,Tonga: solar generation (TWh),TON 2024
+eia_world_electricity_annual,eia_intl:TON:30,generation,2015-01-01T00:00:00Z,0.0,Tonga: coal generation (TWh),TON 2015
+eia_world_electricity_annual,eia_intl:TON:30,generation,2024-01-01T00:00:00Z,0.0,Tonga: coal generation (TWh),TON 2024
+eia_world_electricity_annual,eia_intl:TTO:116,generation,2015-01-01T00:00:00Z,0.006,Trinidad and Tobago: solar generation (TWh),TTO 2015
+eia_world_electricity_annual,eia_intl:TTO:116,generation,2024-01-01T00:00:00Z,0.006843373,Trinidad and Tobago: solar generation (TWh),TTO 2024
+eia_world_electricity_annual,eia_intl:TTO:30,generation,2015-01-01T00:00:00Z,0.0,Trinidad and Tobago: coal generation (TWh),TTO 2015
+eia_world_electricity_annual,eia_intl:TTO:30,generation,2024-01-01T00:00:00Z,0.0,Trinidad and Tobago: coal generation (TWh),TTO 2024
+eia_world_electricity_annual,eia_intl:TUN:116,generation,2015-01-01T00:00:00Z,0.065,Tunisia: solar generation (TWh),TUN 2015
+eia_world_electricity_annual,eia_intl:TUN:116,generation,2024-01-01T00:00:00Z,0.561156562,Tunisia: solar generation (TWh),TUN 2024
+eia_world_electricity_annual,eia_intl:TUN:30,generation,2015-01-01T00:00:00Z,0.0,Tunisia: coal generation (TWh),TUN 2015
+eia_world_electricity_annual,eia_intl:TUN:30,generation,2024-01-01T00:00:00Z,0.0,Tunisia: coal generation (TWh),TUN 2024
+eia_world_electricity_annual,eia_intl:TUR:116,generation,2015-01-01T00:00:00Z,0.191,Turkiye: solar generation (TWh),TUR 2015
+eia_world_electricity_annual,eia_intl:TUR:116,generation,2024-01-01T00:00:00Z,29.9095518,Turkiye: solar generation (TWh),TUR 2024
+eia_world_electricity_annual,eia_intl:TUR:30,generation,2015-01-01T00:00:00Z,74.175,Turkiye: coal generation (TWh),TUR 2015
+eia_world_electricity_annual,eia_intl:TUR:30,generation,2024-01-01T00:00:00Z,110.86,Turkiye: coal generation (TWh),TUR 2024
+eia_world_electricity_annual,eia_intl:TWN:116,generation,2015-01-01T00:00:00Z,0.8503,Taiwan: solar generation (TWh),TWN 2015
+eia_world_electricity_annual,eia_intl:TWN:116,generation,2024-01-01T00:00:00Z,15.295931428,Taiwan: solar generation (TWh),TWN 2024
+eia_world_electricity_annual,eia_intl:TWN:30,generation,2015-01-01T00:00:00Z,112.8938,Taiwan: coal generation (TWh),TWN 2015
+eia_world_electricity_annual,eia_intl:TWN:30,generation,2024-01-01T00:00:00Z,109.588260484,Taiwan: coal generation (TWh),TWN 2024
+eia_world_electricity_annual,eia_intl:TZA:116,generation,2015-01-01T00:00:00Z,0.023,Tanzania: solar generation (TWh),TZA 2015
+eia_world_electricity_annual,eia_intl:TZA:116,generation,2024-01-01T00:00:00Z,0.035357426,Tanzania: solar generation (TWh),TZA 2024
+eia_world_electricity_annual,eia_intl:TZA:30,generation,2015-01-01T00:00:00Z,0.0,Tanzania: coal generation (TWh),TZA 2015
+eia_world_electricity_annual,eia_intl:TZA:30,generation,2024-01-01T00:00:00Z,0.0,Tanzania: coal generation (TWh),TZA 2024
+eia_world_electricity_annual,eia_intl:UGA:116,generation,2015-01-01T00:00:00Z,0.032,Uganda: solar generation (TWh),UGA 2015
+eia_world_electricity_annual,eia_intl:UGA:116,generation,2024-01-01T00:00:00Z,0.167662631,Uganda: solar generation (TWh),UGA 2024
+eia_world_electricity_annual,eia_intl:UGA:30,generation,2015-01-01T00:00:00Z,0.0,Uganda: coal generation (TWh),UGA 2015
+eia_world_electricity_annual,eia_intl:UGA:30,generation,2024-01-01T00:00:00Z,0.0,Uganda: coal generation (TWh),UGA 2024
+eia_world_electricity_annual,eia_intl:UKR:116,generation,2015-01-01T00:00:00Z,0.477,Ukraine: solar generation (TWh),UKR 2015
+eia_world_electricity_annual,eia_intl:UKR:116,generation,2024-01-01T00:00:00Z,4.598,Ukraine: solar generation (TWh),UKR 2024
+eia_world_electricity_annual,eia_intl:UKR:30,generation,2015-01-01T00:00:00Z,56.062,Ukraine: coal generation (TWh),UKR 2015
+eia_world_electricity_annual,eia_intl:UKR:30,generation,2024-01-01T00:00:00Z,19.148831,Ukraine: coal generation (TWh),UKR 2024
+eia_world_electricity_annual,eia_intl:URY:116,generation,2015-01-01T00:00:00Z,0.049,Uruguay: solar generation (TWh),URY 2015
+eia_world_electricity_annual,eia_intl:URY:116,generation,2024-01-01T00:00:00Z,0.560016,Uruguay: solar generation (TWh),URY 2024
+eia_world_electricity_annual,eia_intl:URY:30,generation,2015-01-01T00:00:00Z,0.0,Uruguay: coal generation (TWh),URY 2015
+eia_world_electricity_annual,eia_intl:URY:30,generation,2024-01-01T00:00:00Z,0.0,Uruguay: coal generation (TWh),URY 2024
+eia_world_electricity_annual,eia_intl:USA:116,generation,2015-01-01T00:00:00Z,39.03217093,United States: solar generation (TWh),USA 2015
+eia_world_electricity_annual,eia_intl:USA:116,generation,2024-01-01T00:00:00Z,303.75196168,United States: solar generation (TWh),USA 2024
+eia_world_electricity_annual,eia_intl:USA:30,generation,2015-01-01T00:00:00Z,1352.39819673,United States: coal generation (TWh),USA 2015
+eia_world_electricity_annual,eia_intl:USA:30,generation,2024-01-01T00:00:00Z,652.15592075,United States: coal generation (TWh),USA 2024
+eia_world_electricity_annual,eia_intl:UZB:116,generation,2015-01-01T00:00:00Z,0.0022,Uzbekistan: solar generation (TWh),UZB 2015
+eia_world_electricity_annual,eia_intl:UZB:116,generation,2024-01-01T00:00:00Z,0.513252953,Uzbekistan: solar generation (TWh),UZB 2024
+eia_world_electricity_annual,eia_intl:UZB:30,generation,2015-01-01T00:00:00Z,1.94,Uzbekistan: coal generation (TWh),UZB 2015
+eia_world_electricity_annual,eia_intl:UZB:30,generation,2024-01-01T00:00:00Z,8.0,Uzbekistan: coal generation (TWh),UZB 2024
+eia_world_electricity_annual,eia_intl:VCT:116,generation,2015-01-01T00:00:00Z,0.0009,Saint Vincent/Grenadines: solar generation (TWh),VCT 2015
+eia_world_electricity_annual,eia_intl:VCT:116,generation,2024-01-01T00:00:00Z,0.002281124,Saint Vincent/Grenadines: solar generation (TWh),VCT 2024
+eia_world_electricity_annual,eia_intl:VCT:30,generation,2015-01-01T00:00:00Z,0.0,Saint Vincent/Grenadines: coal generation (TWh),VCT 2015
+eia_world_electricity_annual,eia_intl:VCT:30,generation,2024-01-01T00:00:00Z,0.0,Saint Vincent/Grenadines: coal generation (TWh),VCT 2024
+eia_world_electricity_annual,eia_intl:VEN:116,generation,2015-01-01T00:00:00Z,0.006,Venezuela: solar generation (TWh),VEN 2015
+eia_world_electricity_annual,eia_intl:VEN:116,generation,2024-01-01T00:00:00Z,0.009574082000000001,Venezuela: solar generation (TWh),VEN 2024
+eia_world_electricity_annual,eia_intl:VEN:30,generation,2015-01-01T00:00:00Z,0.0,Venezuela: coal generation (TWh),VEN 2015
+eia_world_electricity_annual,eia_intl:VEN:30,generation,2024-01-01T00:00:00Z,0.0,Venezuela: coal generation (TWh),VEN 2024
+eia_world_electricity_annual,eia_intl:VGB:116,generation,2015-01-01T00:00:00Z,0.0003,British Virgin Islands: solar generation (TWh),VGB 2015
+eia_world_electricity_annual,eia_intl:VGB:116,generation,2024-01-01T00:00:00Z,0.002,British Virgin Islands: solar generation (TWh),VGB 2024
+eia_world_electricity_annual,eia_intl:VGB:30,generation,2015-01-01T00:00:00Z,0.0,British Virgin Islands: coal generation (TWh),VGB 2015
+eia_world_electricity_annual,eia_intl:VGB:30,generation,2024-01-01T00:00:00Z,0.0,British Virgin Islands: coal generation (TWh),VGB 2024
+eia_world_electricity_annual,eia_intl:VIR:116,generation,2015-01-01T00:00:00Z,0.0133,U.S. Virgin Islands: solar generation (TWh),VIR 2015
+eia_world_electricity_annual,eia_intl:VIR:116,generation,2024-01-01T00:00:00Z,0.018,U.S. Virgin Islands: solar generation (TWh),VIR 2024
+eia_world_electricity_annual,eia_intl:VIR:30,generation,2015-01-01T00:00:00Z,0.0,U.S. Virgin Islands: coal generation (TWh),VIR 2015
+eia_world_electricity_annual,eia_intl:VIR:30,generation,2024-01-01T00:00:00Z,0.0,U.S. Virgin Islands: coal generation (TWh),VIR 2024
+eia_world_electricity_annual,eia_intl:VNM:116,generation,2015-01-01T00:00:00Z,0.007,Vietnam: solar generation (TWh),VNM 2015
+eia_world_electricity_annual,eia_intl:VNM:116,generation,2024-01-01T00:00:00Z,32.591346466,Vietnam: solar generation (TWh),VNM 2024
+eia_world_electricity_annual,eia_intl:VNM:30,generation,2015-01-01T00:00:00Z,56.469,Vietnam: coal generation (TWh),VNM 2015
+eia_world_electricity_annual,eia_intl:VNM:30,generation,2024-01-01T00:00:00Z,149.35,Vietnam: coal generation (TWh),VNM 2024
+eia_world_electricity_annual,eia_intl:VUT:116,generation,2015-01-01T00:00:00Z,0.0008,Vanuatu: solar generation (TWh),VUT 2015
+eia_world_electricity_annual,eia_intl:VUT:116,generation,2024-01-01T00:00:00Z,0.007,Vanuatu: solar generation (TWh),VUT 2024
+eia_world_electricity_annual,eia_intl:VUT:30,generation,2015-01-01T00:00:00Z,0.0,Vanuatu: coal generation (TWh),VUT 2015
+eia_world_electricity_annual,eia_intl:VUT:30,generation,2024-01-01T00:00:00Z,0.0,Vanuatu: coal generation (TWh),VUT 2024
+eia_world_electricity_annual,eia_intl:WAK:116,generation,2015-01-01T00:00:00Z,0.0,Wake Island: solar generation (TWh),WAK 2015
+eia_world_electricity_annual,eia_intl:WAK:116,generation,2024-01-01T00:00:00Z,0.0,Wake Island: solar generation (TWh),WAK 2024
+eia_world_electricity_annual,eia_intl:WAK:30,generation,2015-01-01T00:00:00Z,0.0,Wake Island: coal generation (TWh),WAK 2015
+eia_world_electricity_annual,eia_intl:WAK:30,generation,2024-01-01T00:00:00Z,0.0,Wake Island: coal generation (TWh),WAK 2024
+eia_world_electricity_annual,eia_intl:WSM:116,generation,2015-01-01T00:00:00Z,0.008,Samoa: solar generation (TWh),WSM 2015
+eia_world_electricity_annual,eia_intl:WSM:116,generation,2024-01-01T00:00:00Z,0.027373491000000003,Samoa: solar generation (TWh),WSM 2024
+eia_world_electricity_annual,eia_intl:WSM:30,generation,2015-01-01T00:00:00Z,0.0,Samoa: coal generation (TWh),WSM 2015
+eia_world_electricity_annual,eia_intl:WSM:30,generation,2024-01-01T00:00:00Z,0.0,Samoa: coal generation (TWh),WSM 2024
+eia_world_electricity_annual,eia_intl:XKS:116,generation,2015-01-01T00:00:00Z,0.0,Kosovo: solar generation (TWh),XKS 2015
+eia_world_electricity_annual,eia_intl:XKS:116,generation,2024-01-01T00:00:00Z,0.010265059,Kosovo: solar generation (TWh),XKS 2024
+eia_world_electricity_annual,eia_intl:XKS:30,generation,2015-01-01T00:00:00Z,5.964,Kosovo: coal generation (TWh),XKS 2015
+eia_world_electricity_annual,eia_intl:XKS:30,generation,2024-01-01T00:00:00Z,6.163607,Kosovo: coal generation (TWh),XKS 2024
+eia_world_electricity_annual,eia_intl:YEM:116,generation,2015-01-01T00:00:00Z,0.116,Yemen: solar generation (TWh),YEM 2015
+eia_world_electricity_annual,eia_intl:YEM:116,generation,2024-01-01T00:00:00Z,0.593092301,Yemen: solar generation (TWh),YEM 2024
+eia_world_electricity_annual,eia_intl:YEM:30,generation,2015-01-01T00:00:00Z,0.0,Yemen: coal generation (TWh),YEM 2015
+eia_world_electricity_annual,eia_intl:YEM:30,generation,2024-01-01T00:00:00Z,0.0,Yemen: coal generation (TWh),YEM 2024
+eia_world_electricity_annual,eia_intl:ZAF:116,generation,2015-01-01T00:00:00Z,2.399,South Africa: solar generation (TWh),ZAF 2015
+eia_world_electricity_annual,eia_intl:ZAF:116,generation,2024-01-01T00:00:00Z,16.109333568,South Africa: solar generation (TWh),ZAF 2024
+eia_world_electricity_annual,eia_intl:ZAF:30,generation,2015-01-01T00:00:00Z,228.572,South Africa: coal generation (TWh),ZAF 2015
+eia_world_electricity_annual,eia_intl:ZAF:30,generation,2024-01-01T00:00:00Z,200.484011,South Africa: coal generation (TWh),ZAF 2024
+eia_world_electricity_annual,eia_intl:ZMB:116,generation,2015-01-01T00:00:00Z,0.0001,Zambia: solar generation (TWh),ZMB 2015
+eia_world_electricity_annual,eia_intl:ZMB:116,generation,2024-01-01T00:00:00Z,0.167662631,Zambia: solar generation (TWh),ZMB 2024
+eia_world_electricity_annual,eia_intl:ZMB:30,generation,2015-01-01T00:00:00Z,0.0,Zambia: coal generation (TWh),ZMB 2015
+eia_world_electricity_annual,eia_intl:ZMB:30,generation,2024-01-01T00:00:00Z,2.13345,Zambia: coal generation (TWh),ZMB 2024
+eia_world_electricity_annual,eia_intl:ZWE:116,generation,2015-01-01T00:00:00Z,0.008,Zimbabwe: solar generation (TWh),ZWE 2015
+eia_world_electricity_annual,eia_intl:ZWE:116,generation,2024-01-01T00:00:00Z,0.036041763,Zimbabwe: solar generation (TWh),ZWE 2024
+eia_world_electricity_annual,eia_intl:ZWE:30,generation,2015-01-01T00:00:00Z,4.542,Zimbabwe: coal generation (TWh),ZWE 2015
+eia_world_electricity_annual,eia_intl:ZWE:30,generation,2024-01-01T00:00:00Z,4.4,Zimbabwe: coal generation (TWh),ZWE 2024

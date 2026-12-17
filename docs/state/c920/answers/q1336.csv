@@ -1,0 +1,111 @@
+# Chain 920, q1336: In how many states were there 1,000 or more public charging stations for electric cars in 2025, against 2020?
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:43:06Z
+# Careful: The Department of Energy's Alternative Fuels Data Center: public charging locations (a site, however many plugs) by state at the year's end. Private and workplace chargers are not counted.
+# afdc_station_counts_annual: Retrieved: 20261024T001741Z (UTC) by warehouse/connectors/afdc_stations.py; the workbook retrieved 2026-10-24T00:06:25Z
+# afdc_station_counts_annual: Source: doe:afdc_station_counts DOE, Alternative Fuels Data Center, Historical Station Counts, https://afdc.energy.gov/files/docs/historical-station-counts.xlsx (linked from https://afdc.energy.gov/stations/states)
+# afdc_station_counts_annual: File holds 13520 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+afdc_station_counts_annual,afdc_st:AK,ev_locations,2020-01-01T00:00:00Z,37.0,Alaska: public charging locations for electric cars,AK 2020
+afdc_station_counts_annual,afdc_st:AK,ev_locations,2025-01-01T00:00:00Z,81.0,Alaska: public charging locations for electric cars,AK 2025
+afdc_station_counts_annual,afdc_st:AL,ev_locations,2020-01-01T00:00:00Z,224.0,Alabama: public charging locations for electric cars,AL 2020
+afdc_station_counts_annual,afdc_st:AL,ev_locations,2025-01-01T00:00:00Z,659.0,Alabama: public charging locations for electric cars,AL 2025
+afdc_station_counts_annual,afdc_st:AR,ev_locations,2020-01-01T00:00:00Z,112.0,Arkansas: public charging locations for electric cars,AR 2020
+afdc_station_counts_annual,afdc_st:AR,ev_locations,2025-01-01T00:00:00Z,425.0,Arkansas: public charging locations for electric cars,AR 2025
+afdc_station_counts_annual,afdc_st:AZ,ev_locations,2020-01-01T00:00:00Z,573.0,Arizona: public charging locations for electric cars,AZ 2020
+afdc_station_counts_annual,afdc_st:AZ,ev_locations,2025-01-01T00:00:00Z,1650.0,Arizona: public charging locations for electric cars,AZ 2025
+afdc_station_counts_annual,afdc_st:CA,ev_locations,2020-01-01T00:00:00Z,7689.0,California: public charging locations for electric cars,CA 2020
+afdc_station_counts_annual,afdc_st:CA,ev_locations,2025-01-01T00:00:00Z,20627.0,California: public charging locations for electric cars,CA 2025
+afdc_station_counts_annual,afdc_st:CO,ev_locations,2020-01-01T00:00:00Z,1066.0,Colorado: public charging locations for electric cars,CO 2020
+afdc_station_counts_annual,afdc_st:CO,ev_locations,2025-01-01T00:00:00Z,2795.0,Colorado: public charging locations for electric cars,CO 2025
+afdc_station_counts_annual,afdc_st:CT,ev_locations,2020-01-01T00:00:00Z,456.0,Connecticut: public charging locations for electric cars,CT 2020
+afdc_station_counts_annual,afdc_st:CT,ev_locations,2025-01-01T00:00:00Z,1647.0,Connecticut: public charging locations for electric cars,CT 2025
+afdc_station_counts_annual,afdc_st:DC,ev_locations,2020-01-01T00:00:00Z,189.0,the District of Columbia: public charging locations for electric cars,DC 2020
+afdc_station_counts_annual,afdc_st:DC,ev_locations,2025-01-01T00:00:00Z,415.0,the District of Columbia: public charging locations for electric cars,DC 2025
+afdc_station_counts_annual,afdc_st:DE,ev_locations,2020-01-01T00:00:00Z,70.0,Delaware: public charging locations for electric cars,DE 2020
+afdc_station_counts_annual,afdc_st:DE,ev_locations,2025-01-01T00:00:00Z,274.0,Delaware: public charging locations for electric cars,DE 2025
+afdc_station_counts_annual,afdc_st:FL,ev_locations,2020-01-01T00:00:00Z,1836.0,Florida: public charging locations for electric cars,FL 2020
+afdc_station_counts_annual,afdc_st:FL,ev_locations,2025-01-01T00:00:00Z,4535.0,Florida: public charging locations for electric cars,FL 2025
+afdc_station_counts_annual,afdc_st:GA,ev_locations,2020-01-01T00:00:00Z,1008.0,Georgia: public charging locations for electric cars,GA 2020
+afdc_station_counts_annual,afdc_st:GA,ev_locations,2025-01-01T00:00:00Z,2559.0,Georgia: public charging locations for electric cars,GA 2025
+afdc_station_counts_annual,afdc_st:HI,ev_locations,2020-01-01T00:00:00Z,320.0,Hawaii: public charging locations for electric cars,HI 2020
+afdc_station_counts_annual,afdc_st:HI,ev_locations,2025-01-01T00:00:00Z,446.0,Hawaii: public charging locations for electric cars,HI 2025
+afdc_station_counts_annual,afdc_st:IA,ev_locations,2020-01-01T00:00:00Z,188.0,Iowa: public charging locations for electric cars,IA 2020
+afdc_station_counts_annual,afdc_st:IA,ev_locations,2025-01-01T00:00:00Z,513.0,Iowa: public charging locations for electric cars,IA 2025
+afdc_station_counts_annual,afdc_st:ID,ev_locations,2020-01-01T00:00:00Z,113.0,Idaho: public charging locations for electric cars,ID 2020
+afdc_station_counts_annual,afdc_st:ID,ev_locations,2025-01-01T00:00:00Z,259.0,Idaho: public charging locations for electric cars,ID 2025
+afdc_station_counts_annual,afdc_st:IL,ev_locations,2020-01-01T00:00:00Z,805.0,Illinois: public charging locations for electric cars,IL 2020
+afdc_station_counts_annual,afdc_st:IL,ev_locations,2025-01-01T00:00:00Z,1899.0,Illinois: public charging locations for electric cars,IL 2025
+afdc_station_counts_annual,afdc_st:IN,ev_locations,2020-01-01T00:00:00Z,282.0,Indiana: public charging locations for electric cars,IN 2020
+afdc_station_counts_annual,afdc_st:IN,ev_locations,2025-01-01T00:00:00Z,759.0,Indiana: public charging locations for electric cars,IN 2025
+afdc_station_counts_annual,afdc_st:KS,ev_locations,2020-01-01T00:00:00Z,246.0,Kansas: public charging locations for electric cars,KS 2020
+afdc_station_counts_annual,afdc_st:KS,ev_locations,2025-01-01T00:00:00Z,612.0,Kansas: public charging locations for electric cars,KS 2025
+afdc_station_counts_annual,afdc_st:KY,ev_locations,2020-01-01T00:00:00Z,168.0,Kentucky: public charging locations for electric cars,KY 2020
+afdc_station_counts_annual,afdc_st:KY,ev_locations,2025-01-01T00:00:00Z,412.0,Kentucky: public charging locations for electric cars,KY 2025
+afdc_station_counts_annual,afdc_st:LA,ev_locations,2020-01-01T00:00:00Z,141.0,Louisiana: public charging locations for electric cars,LA 2020
+afdc_station_counts_annual,afdc_st:LA,ev_locations,2025-01-01T00:00:00Z,349.0,Louisiana: public charging locations for electric cars,LA 2025
+afdc_station_counts_annual,afdc_st:MA,ev_locations,2020-01-01T00:00:00Z,1038.0,Massachusetts: public charging locations for electric cars,MA 2020
+afdc_station_counts_annual,afdc_st:MA,ev_locations,2025-01-01T00:00:00Z,4328.0,Massachusetts: public charging locations for electric cars,MA 2025
+afdc_station_counts_annual,afdc_st:MD,ev_locations,2020-01-01T00:00:00Z,884.0,Maryland: public charging locations for electric cars,MD 2020
+afdc_station_counts_annual,afdc_st:MD,ev_locations,2025-01-01T00:00:00Z,1928.0,Maryland: public charging locations for electric cars,MD 2025
+afdc_station_counts_annual,afdc_st:ME,ev_locations,2020-01-01T00:00:00Z,220.0,Maine: public charging locations for electric cars,ME 2020
+afdc_station_counts_annual,afdc_st:ME,ev_locations,2025-01-01T00:00:00Z,675.0,Maine: public charging locations for electric cars,ME 2025
+afdc_station_counts_annual,afdc_st:MI,ev_locations,2020-01-01T00:00:00Z,567.0,Michigan: public charging locations for electric cars,MI 2020
+afdc_station_counts_annual,afdc_st:MI,ev_locations,2025-01-01T00:00:00Z,2109.0,Michigan: public charging locations for electric cars,MI 2025
+afdc_station_counts_annual,afdc_st:MN,ev_locations,2020-01-01T00:00:00Z,445.0,Minnesota: public charging locations for electric cars,MN 2020
+afdc_station_counts_annual,afdc_st:MN,ev_locations,2025-01-01T00:00:00Z,1129.0,Minnesota: public charging locations for electric cars,MN 2025
+afdc_station_counts_annual,afdc_st:MO,ev_locations,2020-01-01T00:00:00Z,508.0,Missouri: public charging locations for electric cars,MO 2020
+afdc_station_counts_annual,afdc_st:MO,ev_locations,2025-01-01T00:00:00Z,1420.0,Missouri: public charging locations for electric cars,MO 2025
+afdc_station_counts_annual,afdc_st:MS,ev_locations,2020-01-01T00:00:00Z,104.0,Mississippi: public charging locations for electric cars,MS 2020
+afdc_station_counts_annual,afdc_st:MS,ev_locations,2025-01-01T00:00:00Z,259.0,Mississippi: public charging locations for electric cars,MS 2025
+afdc_station_counts_annual,afdc_st:MT,ev_locations,2020-01-01T00:00:00Z,65.0,Montana: public charging locations for electric cars,MT 2020
+afdc_station_counts_annual,afdc_st:MT,ev_locations,2025-01-01T00:00:00Z,163.0,Montana: public charging locations for electric cars,MT 2025
+afdc_station_counts_annual,afdc_st:NC,ev_locations,2020-01-01T00:00:00Z,813.0,North Carolina: public charging locations for electric cars,NC 2020
+afdc_station_counts_annual,afdc_st:NC,ev_locations,2025-01-01T00:00:00Z,2106.0,North Carolina: public charging locations for electric cars,NC 2025
+afdc_station_counts_annual,afdc_st:ND,ev_locations,2020-01-01T00:00:00Z,42.0,North Dakota: public charging locations for electric cars,ND 2020
+afdc_station_counts_annual,afdc_st:ND,ev_locations,2025-01-01T00:00:00Z,115.0,North Dakota: public charging locations for electric cars,ND 2025
+afdc_station_counts_annual,afdc_st:NE,ev_locations,2020-01-01T00:00:00Z,115.0,Nebraska: public charging locations for electric cars,NE 2020
+afdc_station_counts_annual,afdc_st:NE,ev_locations,2025-01-01T00:00:00Z,331.0,Nebraska: public charging locations for electric cars,NE 2025
+afdc_station_counts_annual,afdc_st:NH,ev_locations,2020-01-01T00:00:00Z,131.0,New Hampshire: public charging locations for electric cars,NH 2020
+afdc_station_counts_annual,afdc_st:NH,ev_locations,2025-01-01T00:00:00Z,343.0,New Hampshire: public charging locations for electric cars,NH 2025
+afdc_station_counts_annual,afdc_st:NJ,ev_locations,2020-01-01T00:00:00Z,553.0,New Jersey: public charging locations for electric cars,NJ 2020
+afdc_station_counts_annual,afdc_st:NJ,ev_locations,2025-01-01T00:00:00Z,1880.0,New Jersey: public charging locations for electric cars,NJ 2025
+afdc_station_counts_annual,afdc_st:NM,ev_locations,2020-01-01T00:00:00Z,120.0,New Mexico: public charging locations for electric cars,NM 2020
+afdc_station_counts_annual,afdc_st:NM,ev_locations,2025-01-01T00:00:00Z,496.0,New Mexico: public charging locations for electric cars,NM 2025
+afdc_station_counts_annual,afdc_st:NV,ev_locations,2020-01-01T00:00:00Z,299.0,Nevada: public charging locations for electric cars,NV 2020
+afdc_station_counts_annual,afdc_st:NV,ev_locations,2025-01-01T00:00:00Z,697.0,Nevada: public charging locations for electric cars,NV 2025
+afdc_station_counts_annual,afdc_st:NY,ev_locations,2020-01-01T00:00:00Z,2036.0,New York: public charging locations for electric cars,NY 2020
+afdc_station_counts_annual,afdc_st:NY,ev_locations,2025-01-01T00:00:00Z,5482.0,New York: public charging locations for electric cars,NY 2025
+afdc_station_counts_annual,afdc_st:OH,ev_locations,2020-01-01T00:00:00Z,656.0,Ohio: public charging locations for electric cars,OH 2020
+afdc_station_counts_annual,afdc_st:OH,ev_locations,2025-01-01T00:00:00Z,2099.0,Ohio: public charging locations for electric cars,OH 2025
+afdc_station_counts_annual,afdc_st:OK,ev_locations,2020-01-01T00:00:00Z,263.0,Oklahoma: public charging locations for electric cars,OK 2020
+afdc_station_counts_annual,afdc_st:OK,ev_locations,2025-01-01T00:00:00Z,459.0,Oklahoma: public charging locations for electric cars,OK 2025
+afdc_station_counts_annual,afdc_st:OR,ev_locations,2020-01-01T00:00:00Z,745.0,Oregon: public charging locations for electric cars,OR 2020
+afdc_station_counts_annual,afdc_st:OR,ev_locations,2025-01-01T00:00:00Z,1710.0,Oregon: public charging locations for electric cars,OR 2025
+afdc_station_counts_annual,afdc_st:PA,ev_locations,2020-01-01T00:00:00Z,757.0,Pennsylvania: public charging locations for electric cars,PA 2020
+afdc_station_counts_annual,afdc_st:PA,ev_locations,2025-01-01T00:00:00Z,2209.0,Pennsylvania: public charging locations for electric cars,PA 2025
+afdc_station_counts_annual,afdc_st:RI,ev_locations,2020-01-01T00:00:00Z,148.0,Rhode Island: public charging locations for electric cars,RI 2020
+afdc_station_counts_annual,afdc_st:RI,ev_locations,2025-01-01T00:00:00Z,391.0,Rhode Island: public charging locations for electric cars,RI 2025
+afdc_station_counts_annual,afdc_st:SC,ev_locations,2020-01-01T00:00:00Z,309.0,South Carolina: public charging locations for electric cars,SC 2020
+afdc_station_counts_annual,afdc_st:SC,ev_locations,2025-01-01T00:00:00Z,760.0,South Carolina: public charging locations for electric cars,SC 2025
+afdc_station_counts_annual,afdc_st:SD,ev_locations,2020-01-01T00:00:00Z,45.0,South Dakota: public charging locations for electric cars,SD 2020
+afdc_station_counts_annual,afdc_st:SD,ev_locations,2025-01-01T00:00:00Z,121.0,South Dakota: public charging locations for electric cars,SD 2025
+afdc_station_counts_annual,afdc_st:TN,ev_locations,2020-01-01T00:00:00Z,494.0,Tennessee: public charging locations for electric cars,TN 2020
+afdc_station_counts_annual,afdc_st:TN,ev_locations,2025-01-01T00:00:00Z,1278.0,Tennessee: public charging locations for electric cars,TN 2025
+afdc_station_counts_annual,afdc_st:TX,ev_locations,2020-01-01T00:00:00Z,1579.0,Texas: public charging locations for electric cars,TX 2020
+afdc_station_counts_annual,afdc_st:TX,ev_locations,2025-01-01T00:00:00Z,4309.0,Texas: public charging locations for electric cars,TX 2025
+afdc_station_counts_annual,afdc_st:US,ev_locations,2020-01-01T00:00:00Z,31751.0,the US: public charging locations for electric cars,US 2020
+afdc_station_counts_annual,afdc_st:US,ev_locations,2025-01-01T00:00:00Z,85692.0,the US: public charging locations for electric cars,US 2025
+afdc_station_counts_annual,afdc_st:UT,ev_locations,2020-01-01T00:00:00Z,444.0,Utah: public charging locations for electric cars,UT 2020
+afdc_station_counts_annual,afdc_st:UT,ev_locations,2025-01-01T00:00:00Z,1032.0,Utah: public charging locations for electric cars,UT 2025
+afdc_station_counts_annual,afdc_st:VA,ev_locations,2020-01-01T00:00:00Z,814.0,Virginia: public charging locations for electric cars,VA 2020
+afdc_station_counts_annual,afdc_st:VA,ev_locations,2025-01-01T00:00:00Z,2097.0,Virginia: public charging locations for electric cars,VA 2025
+afdc_station_counts_annual,afdc_st:VT,ev_locations,2020-01-01T00:00:00Z,264.0,Vermont: public charging locations for electric cars,VT 2020
+afdc_station_counts_annual,afdc_st:VT,ev_locations,2025-01-01T00:00:00Z,558.0,Vermont: public charging locations for electric cars,VT 2025
+afdc_station_counts_annual,afdc_st:WA,ev_locations,2020-01-01T00:00:00Z,1235.0,Washington: public charging locations for electric cars,WA 2020
+afdc_station_counts_annual,afdc_st:WA,ev_locations,2025-01-01T00:00:00Z,3056.0,Washington: public charging locations for electric cars,WA 2025
+afdc_station_counts_annual,afdc_st:WI,ev_locations,2020-01-01T00:00:00Z,381.0,Wisconsin: public charging locations for electric cars,WI 2020
+afdc_station_counts_annual,afdc_st:WI,ev_locations,2025-01-01T00:00:00Z,881.0,Wisconsin: public charging locations for electric cars,WI 2025
+afdc_station_counts_annual,afdc_st:WV,ev_locations,2020-01-01T00:00:00Z,93.0,West Virginia: public charging locations for electric cars,WV 2020
+afdc_station_counts_annual,afdc_st:WV,ev_locations,2025-01-01T00:00:00Z,220.0,West Virginia: public charging locations for electric cars,WV 2025
+afdc_station_counts_annual,afdc_st:WY,ev_locations,2020-01-01T00:00:00Z,61.0,Wyoming: public charging locations for electric cars,WY 2020
+afdc_station_counts_annual,afdc_st:WY,ev_locations,2025-01-01T00:00:00Z,135.0,Wyoming: public charging locations for electric cars,WY 2025

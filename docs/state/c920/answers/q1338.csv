@@ -1,0 +1,433 @@
+# Chain 920, q1338: In how many countries did fewer than half of the people have electricity in 2024, against 2000?
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:43:06Z
+# Careful: The World Bank's share of people with access to electricity (indicator EG.ELC.ACCS.ZS), from household surveys and models where no survey was taken; 215 economies in 2024, 211 in 2000.
+# wb_electricity_access_annual: Retrieved: 20261023T234520Z (UTC) by warehouse/connectors/wb_wdi_electricity.py
+# wb_electricity_access_annual: Source: worldbank:wdi_electricity_access The World Bank, World Development Indicators (Indicators API v2), https://api.worldbank.org/v2/
+# wb_electricity_access_annual: File holds 5350 rows, one snapshot; the previous file held 5350 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+wb_electricity_access_annual,wb:ABW,access_to_electricity,2000-01-01T00:00:00Z,91.7,Aruba: share of people with electricity (%),ABW 2000
+wb_electricity_access_annual,wb:ABW,access_to_electricity,2024-01-01T00:00:00Z,100.0,Aruba: share of people with electricity (%),ABW 2024
+wb_electricity_access_annual,wb:AFG,access_to_electricity,2000-01-01T00:00:00Z,4.4,Afghanistan: share of people with electricity (%),AFG 2000
+wb_electricity_access_annual,wb:AFG,access_to_electricity,2024-01-01T00:00:00Z,87.8,Afghanistan: share of people with electricity (%),AFG 2024
+wb_electricity_access_annual,wb:AGO,access_to_electricity,2000-01-01T00:00:00Z,24.2,Angola: share of people with electricity (%),AGO 2000
+wb_electricity_access_annual,wb:AGO,access_to_electricity,2024-01-01T00:00:00Z,55.5,Angola: share of people with electricity (%),AGO 2024
+wb_electricity_access_annual,wb:ALB,access_to_electricity,2000-01-01T00:00:00Z,99.4,Albania: share of people with electricity (%),ALB 2000
+wb_electricity_access_annual,wb:ALB,access_to_electricity,2024-01-01T00:00:00Z,100.0,Albania: share of people with electricity (%),ALB 2024
+wb_electricity_access_annual,wb:AND,access_to_electricity,2000-01-01T00:00:00Z,100.0,Andorra: share of people with electricity (%),AND 2000
+wb_electricity_access_annual,wb:AND,access_to_electricity,2024-01-01T00:00:00Z,100.0,Andorra: share of people with electricity (%),AND 2024
+wb_electricity_access_annual,wb:ARE,access_to_electricity,2000-01-01T00:00:00Z,100.0,United Arab Emirates: share of people with electricity (%),ARE 2000
+wb_electricity_access_annual,wb:ARE,access_to_electricity,2024-01-01T00:00:00Z,100.0,United Arab Emirates: share of people with electricity (%),ARE 2024
+wb_electricity_access_annual,wb:ARG,access_to_electricity,2000-01-01T00:00:00Z,95.7,Argentina: share of people with electricity (%),ARG 2000
+wb_electricity_access_annual,wb:ARG,access_to_electricity,2024-01-01T00:00:00Z,98.4,Argentina: share of people with electricity (%),ARG 2024
+wb_electricity_access_annual,wb:ARM,access_to_electricity,2000-01-01T00:00:00Z,98.9,Armenia: share of people with electricity (%),ARM 2000
+wb_electricity_access_annual,wb:ARM,access_to_electricity,2024-01-01T00:00:00Z,100.0,Armenia: share of people with electricity (%),ARM 2024
+wb_electricity_access_annual,wb:ATG,access_to_electricity,2000-01-01T00:00:00Z,97.7,Antigua and Barbuda: share of people with electricity (%),ATG 2000
+wb_electricity_access_annual,wb:ATG,access_to_electricity,2024-01-01T00:00:00Z,100.0,Antigua and Barbuda: share of people with electricity (%),ATG 2024
+wb_electricity_access_annual,wb:AUS,access_to_electricity,2000-01-01T00:00:00Z,100.0,Australia: share of people with electricity (%),AUS 2000
+wb_electricity_access_annual,wb:AUS,access_to_electricity,2024-01-01T00:00:00Z,100.0,Australia: share of people with electricity (%),AUS 2024
+wb_electricity_access_annual,wb:AUT,access_to_electricity,2000-01-01T00:00:00Z,100.0,Austria: share of people with electricity (%),AUT 2000
+wb_electricity_access_annual,wb:AUT,access_to_electricity,2024-01-01T00:00:00Z,100.0,Austria: share of people with electricity (%),AUT 2024
+wb_electricity_access_annual,wb:AZE,access_to_electricity,2000-01-01T00:00:00Z,98.9,Azerbaijan: share of people with electricity (%),AZE 2000
+wb_electricity_access_annual,wb:AZE,access_to_electricity,2024-01-01T00:00:00Z,100.0,Azerbaijan: share of people with electricity (%),AZE 2024
+wb_electricity_access_annual,wb:BDI,access_to_electricity,2000-01-01T00:00:00Z,2.5,Burundi: share of people with electricity (%),BDI 2000
+wb_electricity_access_annual,wb:BDI,access_to_electricity,2024-01-01T00:00:00Z,20.1,Burundi: share of people with electricity (%),BDI 2024
+wb_electricity_access_annual,wb:BEL,access_to_electricity,2000-01-01T00:00:00Z,100.0,Belgium: share of people with electricity (%),BEL 2000
+wb_electricity_access_annual,wb:BEL,access_to_electricity,2024-01-01T00:00:00Z,100.0,Belgium: share of people with electricity (%),BEL 2024
+wb_electricity_access_annual,wb:BEN,access_to_electricity,2000-01-01T00:00:00Z,21.5,Benin: share of people with electricity (%),BEN 2000
+wb_electricity_access_annual,wb:BEN,access_to_electricity,2024-01-01T00:00:00Z,59.0,Benin: share of people with electricity (%),BEN 2024
+wb_electricity_access_annual,wb:BFA,access_to_electricity,2000-01-01T00:00:00Z,9.1,Burkina Faso: share of people with electricity (%),BFA 2000
+wb_electricity_access_annual,wb:BFA,access_to_electricity,2024-01-01T00:00:00Z,34.0,Burkina Faso: share of people with electricity (%),BFA 2024
+wb_electricity_access_annual,wb:BGD,access_to_electricity,2000-01-01T00:00:00Z,32.0,Bangladesh: share of people with electricity (%),BGD 2000
+wb_electricity_access_annual,wb:BGD,access_to_electricity,2024-01-01T00:00:00Z,99.5,Bangladesh: share of people with electricity (%),BGD 2024
+wb_electricity_access_annual,wb:BGR,access_to_electricity,2000-01-01T00:00:00Z,88.1,Bulgaria: share of people with electricity (%),BGR 2000
+wb_electricity_access_annual,wb:BGR,access_to_electricity,2024-01-01T00:00:00Z,100.0,Bulgaria: share of people with electricity (%),BGR 2024
+wb_electricity_access_annual,wb:BHR,access_to_electricity,2000-01-01T00:00:00Z,100.0,Bahrain: share of people with electricity (%),BHR 2000
+wb_electricity_access_annual,wb:BHR,access_to_electricity,2024-01-01T00:00:00Z,100.0,Bahrain: share of people with electricity (%),BHR 2024
+wb_electricity_access_annual,wb:BHS,access_to_electricity,2000-01-01T00:00:00Z,100.0,"Bahamas, The: share of people with electricity (%)",BHS 2000
+wb_electricity_access_annual,wb:BHS,access_to_electricity,2024-01-01T00:00:00Z,100.0,"Bahamas, The: share of people with electricity (%)",BHS 2024
+wb_electricity_access_annual,wb:BIH,access_to_electricity,2000-01-01T00:00:00Z,99.0,Bosnia and Herzegovina: share of people with electricity (%),BIH 2000
+wb_electricity_access_annual,wb:BIH,access_to_electricity,2024-01-01T00:00:00Z,100.0,Bosnia and Herzegovina: share of people with electricity (%),BIH 2024
+wb_electricity_access_annual,wb:BLR,access_to_electricity,2000-01-01T00:00:00Z,89.0,Belarus: share of people with electricity (%),BLR 2000
+wb_electricity_access_annual,wb:BLR,access_to_electricity,2024-01-01T00:00:00Z,100.0,Belarus: share of people with electricity (%),BLR 2024
+wb_electricity_access_annual,wb:BLZ,access_to_electricity,2000-01-01T00:00:00Z,79.0,Belize: share of people with electricity (%),BLZ 2000
+wb_electricity_access_annual,wb:BLZ,access_to_electricity,2024-01-01T00:00:00Z,99.6,Belize: share of people with electricity (%),BLZ 2024
+wb_electricity_access_annual,wb:BMU,access_to_electricity,2000-01-01T00:00:00Z,100.0,Bermuda: share of people with electricity (%),BMU 2000
+wb_electricity_access_annual,wb:BMU,access_to_electricity,2024-01-01T00:00:00Z,100.0,Bermuda: share of people with electricity (%),BMU 2024
+wb_electricity_access_annual,wb:BOL,access_to_electricity,2000-01-01T00:00:00Z,70.0,Bolivia: share of people with electricity (%),BOL 2000
+wb_electricity_access_annual,wb:BOL,access_to_electricity,2024-01-01T00:00:00Z,96.6,Bolivia: share of people with electricity (%),BOL 2024
+wb_electricity_access_annual,wb:BRA,access_to_electricity,2000-01-01T00:00:00Z,94.4,Brazil: share of people with electricity (%),BRA 2000
+wb_electricity_access_annual,wb:BRA,access_to_electricity,2024-01-01T00:00:00Z,99.8,Brazil: share of people with electricity (%),BRA 2024
+wb_electricity_access_annual,wb:BRB,access_to_electricity,2000-01-01T00:00:00Z,100.0,Barbados: share of people with electricity (%),BRB 2000
+wb_electricity_access_annual,wb:BRB,access_to_electricity,2024-01-01T00:00:00Z,100.0,Barbados: share of people with electricity (%),BRB 2024
+wb_electricity_access_annual,wb:BRN,access_to_electricity,2000-01-01T00:00:00Z,100.0,Brunei Darussalam: share of people with electricity (%),BRN 2000
+wb_electricity_access_annual,wb:BRN,access_to_electricity,2024-01-01T00:00:00Z,100.0,Brunei Darussalam: share of people with electricity (%),BRN 2024
+wb_electricity_access_annual,wb:BTN,access_to_electricity,2000-01-01T00:00:00Z,31.1,Bhutan: share of people with electricity (%),BTN 2000
+wb_electricity_access_annual,wb:BTN,access_to_electricity,2024-01-01T00:00:00Z,100.0,Bhutan: share of people with electricity (%),BTN 2024
+wb_electricity_access_annual,wb:BWA,access_to_electricity,2000-01-01T00:00:00Z,26.5,Botswana: share of people with electricity (%),BWA 2000
+wb_electricity_access_annual,wb:BWA,access_to_electricity,2024-01-01T00:00:00Z,80.2,Botswana: share of people with electricity (%),BWA 2024
+wb_electricity_access_annual,wb:CAF,access_to_electricity,2000-01-01T00:00:00Z,6.0,Central African Republic: share of people with electricity (%),CAF 2000
+wb_electricity_access_annual,wb:CAF,access_to_electricity,2024-01-01T00:00:00Z,18.2,Central African Republic: share of people with electricity (%),CAF 2024
+wb_electricity_access_annual,wb:CAN,access_to_electricity,2000-01-01T00:00:00Z,100.0,Canada: share of people with electricity (%),CAN 2000
+wb_electricity_access_annual,wb:CAN,access_to_electricity,2024-01-01T00:00:00Z,100.0,Canada: share of people with electricity (%),CAN 2024
+wb_electricity_access_annual,wb:CHE,access_to_electricity,2000-01-01T00:00:00Z,100.0,Switzerland: share of people with electricity (%),CHE 2000
+wb_electricity_access_annual,wb:CHE,access_to_electricity,2024-01-01T00:00:00Z,100.0,Switzerland: share of people with electricity (%),CHE 2024
+wb_electricity_access_annual,wb:CHI,access_to_electricity,2000-01-01T00:00:00Z,100.0,Channel Islands: share of people with electricity (%),CHI 2000
+wb_electricity_access_annual,wb:CHI,access_to_electricity,2024-01-01T00:00:00Z,100.0,Channel Islands: share of people with electricity (%),CHI 2024
+wb_electricity_access_annual,wb:CHL,access_to_electricity,2000-01-01T00:00:00Z,97.9,Chile: share of people with electricity (%),CHL 2000
+wb_electricity_access_annual,wb:CHL,access_to_electricity,2024-01-01T00:00:00Z,99.0,Chile: share of people with electricity (%),CHL 2024
+wb_electricity_access_annual,wb:CHN,access_to_electricity,2000-01-01T00:00:00Z,96.7,China: share of people with electricity (%),CHN 2000
+wb_electricity_access_annual,wb:CHN,access_to_electricity,2024-01-01T00:00:00Z,100.0,China: share of people with electricity (%),CHN 2024
+wb_electricity_access_annual,wb:CIV,access_to_electricity,2000-01-01T00:00:00Z,48.7,Cote d'Ivoire: share of people with electricity (%),CIV 2000
+wb_electricity_access_annual,wb:CIV,access_to_electricity,2024-01-01T00:00:00Z,72.9,Cote d'Ivoire: share of people with electricity (%),CIV 2024
+wb_electricity_access_annual,wb:CMR,access_to_electricity,2000-01-01T00:00:00Z,41.0,Cameroon: share of people with electricity (%),CMR 2000
+wb_electricity_access_annual,wb:CMR,access_to_electricity,2024-01-01T00:00:00Z,72.0,Cameroon: share of people with electricity (%),CMR 2024
+wb_electricity_access_annual,wb:COD,access_to_electricity,2000-01-01T00:00:00Z,6.7,"Congo, Dem. Rep.: share of people with electricity (%)",COD 2000
+wb_electricity_access_annual,wb:COD,access_to_electricity,2024-01-01T00:00:00Z,22.5,"Congo, Dem. Rep.: share of people with electricity (%)",COD 2024
+wb_electricity_access_annual,wb:COG,access_to_electricity,2000-01-01T00:00:00Z,29.4,"Congo, Rep.: share of people with electricity (%)",COG 2000
+wb_electricity_access_annual,wb:COG,access_to_electricity,2024-01-01T00:00:00Z,53.0,"Congo, Rep.: share of people with electricity (%)",COG 2024
+wb_electricity_access_annual,wb:COL,access_to_electricity,2000-01-01T00:00:00Z,95.2,Colombia: share of people with electricity (%),COL 2000
+wb_electricity_access_annual,wb:COL,access_to_electricity,2024-01-01T00:00:00Z,98.9,Colombia: share of people with electricity (%),COL 2024
+wb_electricity_access_annual,wb:COM,access_to_electricity,2000-01-01T00:00:00Z,39.8,Comoros: share of people with electricity (%),COM 2000
+wb_electricity_access_annual,wb:COM,access_to_electricity,2024-01-01T00:00:00Z,91.7,Comoros: share of people with electricity (%),COM 2024
+wb_electricity_access_annual,wb:CPV,access_to_electricity,2000-01-01T00:00:00Z,58.6,Cabo Verde: share of people with electricity (%),CPV 2000
+wb_electricity_access_annual,wb:CPV,access_to_electricity,2024-01-01T00:00:00Z,98.4,Cabo Verde: share of people with electricity (%),CPV 2024
+wb_electricity_access_annual,wb:CRI,access_to_electricity,2000-01-01T00:00:00Z,96.9,Costa Rica: share of people with electricity (%),CRI 2000
+wb_electricity_access_annual,wb:CRI,access_to_electricity,2024-01-01T00:00:00Z,99.8,Costa Rica: share of people with electricity (%),CRI 2024
+wb_electricity_access_annual,wb:CUB,access_to_electricity,2000-01-01T00:00:00Z,97.0,Cuba: share of people with electricity (%),CUB 2000
+wb_electricity_access_annual,wb:CUB,access_to_electricity,2024-01-01T00:00:00Z,100.0,Cuba: share of people with electricity (%),CUB 2024
+wb_electricity_access_annual,wb:CUW,access_to_electricity,2000-01-01T00:00:00Z,100.0,Curacao: share of people with electricity (%),CUW 2000
+wb_electricity_access_annual,wb:CUW,access_to_electricity,2024-01-01T00:00:00Z,100.0,Curacao: share of people with electricity (%),CUW 2024
+wb_electricity_access_annual,wb:CYM,access_to_electricity,2000-01-01T00:00:00Z,100.0,Cayman Islands: share of people with electricity (%),CYM 2000
+wb_electricity_access_annual,wb:CYM,access_to_electricity,2024-01-01T00:00:00Z,100.0,Cayman Islands: share of people with electricity (%),CYM 2024
+wb_electricity_access_annual,wb:CYP,access_to_electricity,2000-01-01T00:00:00Z,100.0,Cyprus: share of people with electricity (%),CYP 2000
+wb_electricity_access_annual,wb:CYP,access_to_electricity,2024-01-01T00:00:00Z,100.0,Cyprus: share of people with electricity (%),CYP 2024
+wb_electricity_access_annual,wb:CZE,access_to_electricity,2000-01-01T00:00:00Z,100.0,Czechia: share of people with electricity (%),CZE 2000
+wb_electricity_access_annual,wb:CZE,access_to_electricity,2024-01-01T00:00:00Z,100.0,Czechia: share of people with electricity (%),CZE 2024
+wb_electricity_access_annual,wb:DEU,access_to_electricity,2000-01-01T00:00:00Z,100.0,Germany: share of people with electricity (%),DEU 2000
+wb_electricity_access_annual,wb:DEU,access_to_electricity,2024-01-01T00:00:00Z,100.0,Germany: share of people with electricity (%),DEU 2024
+wb_electricity_access_annual,wb:DJI,access_to_electricity,2000-01-01T00:00:00Z,56.0,Djibouti: share of people with electricity (%),DJI 2000
+wb_electricity_access_annual,wb:DJI,access_to_electricity,2024-01-01T00:00:00Z,69.2,Djibouti: share of people with electricity (%),DJI 2024
+wb_electricity_access_annual,wb:DMA,access_to_electricity,2000-01-01T00:00:00Z,81.1,Dominica: share of people with electricity (%),DMA 2000
+wb_electricity_access_annual,wb:DMA,access_to_electricity,2024-01-01T00:00:00Z,100.0,Dominica: share of people with electricity (%),DMA 2024
+wb_electricity_access_annual,wb:DNK,access_to_electricity,2000-01-01T00:00:00Z,100.0,Denmark: share of people with electricity (%),DNK 2000
+wb_electricity_access_annual,wb:DNK,access_to_electricity,2024-01-01T00:00:00Z,100.0,Denmark: share of people with electricity (%),DNK 2024
+wb_electricity_access_annual,wb:DOM,access_to_electricity,2000-01-01T00:00:00Z,88.8,Dominican Republic: share of people with electricity (%),DOM 2000
+wb_electricity_access_annual,wb:DOM,access_to_electricity,2024-01-01T00:00:00Z,99.5,Dominican Republic: share of people with electricity (%),DOM 2024
+wb_electricity_access_annual,wb:DZA,access_to_electricity,2000-01-01T00:00:00Z,98.6,Algeria: share of people with electricity (%),DZA 2000
+wb_electricity_access_annual,wb:DZA,access_to_electricity,2024-01-01T00:00:00Z,100.0,Algeria: share of people with electricity (%),DZA 2024
+wb_electricity_access_annual,wb:ECU,access_to_electricity,2000-01-01T00:00:00Z,93.7,Ecuador: share of people with electricity (%),ECU 2000
+wb_electricity_access_annual,wb:ECU,access_to_electricity,2024-01-01T00:00:00Z,98.5,Ecuador: share of people with electricity (%),ECU 2024
+wb_electricity_access_annual,wb:EGY,access_to_electricity,2000-01-01T00:00:00Z,97.7,"Egypt, Arab Rep.: share of people with electricity (%)",EGY 2000
+wb_electricity_access_annual,wb:EGY,access_to_electricity,2024-01-01T00:00:00Z,100.0,"Egypt, Arab Rep.: share of people with electricity (%)",EGY 2024
+wb_electricity_access_annual,wb:ERI,access_to_electricity,2000-01-01T00:00:00Z,29.3,Eritrea: share of people with electricity (%),ERI 2000
+wb_electricity_access_annual,wb:ERI,access_to_electricity,2024-01-01T00:00:00Z,55.3,Eritrea: share of people with electricity (%),ERI 2024
+wb_electricity_access_annual,wb:ESP,access_to_electricity,2000-01-01T00:00:00Z,100.0,Spain: share of people with electricity (%),ESP 2000
+wb_electricity_access_annual,wb:ESP,access_to_electricity,2024-01-01T00:00:00Z,100.0,Spain: share of people with electricity (%),ESP 2024
+wb_electricity_access_annual,wb:EST,access_to_electricity,2000-01-01T00:00:00Z,100.0,Estonia: share of people with electricity (%),EST 2000
+wb_electricity_access_annual,wb:EST,access_to_electricity,2024-01-01T00:00:00Z,100.0,Estonia: share of people with electricity (%),EST 2024
+wb_electricity_access_annual,wb:ETH,access_to_electricity,2000-01-01T00:00:00Z,12.7,Ethiopia: share of people with electricity (%),ETH 2000
+wb_electricity_access_annual,wb:ETH,access_to_electricity,2024-01-01T00:00:00Z,56.6,Ethiopia: share of people with electricity (%),ETH 2024
+wb_electricity_access_annual,wb:FIN,access_to_electricity,2000-01-01T00:00:00Z,100.0,Finland: share of people with electricity (%),FIN 2000
+wb_electricity_access_annual,wb:FIN,access_to_electricity,2024-01-01T00:00:00Z,100.0,Finland: share of people with electricity (%),FIN 2024
+wb_electricity_access_annual,wb:FJI,access_to_electricity,2000-01-01T00:00:00Z,76.8,Fiji: share of people with electricity (%),FJI 2000
+wb_electricity_access_annual,wb:FJI,access_to_electricity,2024-01-01T00:00:00Z,95.9,Fiji: share of people with electricity (%),FJI 2024
+wb_electricity_access_annual,wb:FRA,access_to_electricity,2000-01-01T00:00:00Z,100.0,France: share of people with electricity (%),FRA 2000
+wb_electricity_access_annual,wb:FRA,access_to_electricity,2024-01-01T00:00:00Z,100.0,France: share of people with electricity (%),FRA 2024
+wb_electricity_access_annual,wb:FRO,access_to_electricity,2000-01-01T00:00:00Z,100.0,Faroe Islands: share of people with electricity (%),FRO 2000
+wb_electricity_access_annual,wb:FRO,access_to_electricity,2024-01-01T00:00:00Z,100.0,Faroe Islands: share of people with electricity (%),FRO 2024
+wb_electricity_access_annual,wb:FSM,access_to_electricity,2000-01-01T00:00:00Z,46.0,"Micronesia, Fed. Sts.: share of people with electricity (%)",FSM 2000
+wb_electricity_access_annual,wb:FSM,access_to_electricity,2024-01-01T00:00:00Z,88.9,"Micronesia, Fed. Sts.: share of people with electricity (%)",FSM 2024
+wb_electricity_access_annual,wb:GAB,access_to_electricity,2000-01-01T00:00:00Z,73.6,Gabon: share of people with electricity (%),GAB 2000
+wb_electricity_access_annual,wb:GAB,access_to_electricity,2024-01-01T00:00:00Z,95.1,Gabon: share of people with electricity (%),GAB 2024
+wb_electricity_access_annual,wb:GBR,access_to_electricity,2000-01-01T00:00:00Z,100.0,United Kingdom: share of people with electricity (%),GBR 2000
+wb_electricity_access_annual,wb:GBR,access_to_electricity,2024-01-01T00:00:00Z,100.0,United Kingdom: share of people with electricity (%),GBR 2024
+wb_electricity_access_annual,wb:GEO,access_to_electricity,2000-01-01T00:00:00Z,99.8,Georgia: share of people with electricity (%),GEO 2000
+wb_electricity_access_annual,wb:GEO,access_to_electricity,2024-01-01T00:00:00Z,100.0,Georgia: share of people with electricity (%),GEO 2024
+wb_electricity_access_annual,wb:GHA,access_to_electricity,2000-01-01T00:00:00Z,43.7,Ghana: share of people with electricity (%),GHA 2000
+wb_electricity_access_annual,wb:GHA,access_to_electricity,2024-01-01T00:00:00Z,91.9,Ghana: share of people with electricity (%),GHA 2024
+wb_electricity_access_annual,wb:GIB,access_to_electricity,2000-01-01T00:00:00Z,99.9,Gibraltar: share of people with electricity (%),GIB 2000
+wb_electricity_access_annual,wb:GIB,access_to_electricity,2024-01-01T00:00:00Z,100.0,Gibraltar: share of people with electricity (%),GIB 2024
+wb_electricity_access_annual,wb:GIN,access_to_electricity,2000-01-01T00:00:00Z,15.2,Guinea: share of people with electricity (%),GIN 2000
+wb_electricity_access_annual,wb:GIN,access_to_electricity,2024-01-01T00:00:00Z,53.8,Guinea: share of people with electricity (%),GIN 2024
+wb_electricity_access_annual,wb:GMB,access_to_electricity,2000-01-01T00:00:00Z,34.3,"Gambia, The: share of people with electricity (%)",GMB 2000
+wb_electricity_access_annual,wb:GMB,access_to_electricity,2024-01-01T00:00:00Z,69.0,"Gambia, The: share of people with electricity (%)",GMB 2024
+wb_electricity_access_annual,wb:GNB,access_to_electricity,2024-01-01T00:00:00Z,43.7,Guinea-Bissau: share of people with electricity (%),GNB 2024
+wb_electricity_access_annual,wb:GNQ,access_to_electricity,2000-01-01T00:00:00Z,64.8,Equatorial Guinea: share of people with electricity (%),GNQ 2000
+wb_electricity_access_annual,wb:GNQ,access_to_electricity,2024-01-01T00:00:00Z,65.1,Equatorial Guinea: share of people with electricity (%),GNQ 2024
+wb_electricity_access_annual,wb:GRC,access_to_electricity,2000-01-01T00:00:00Z,100.0,Greece: share of people with electricity (%),GRC 2000
+wb_electricity_access_annual,wb:GRC,access_to_electricity,2024-01-01T00:00:00Z,100.0,Greece: share of people with electricity (%),GRC 2024
+wb_electricity_access_annual,wb:GRD,access_to_electricity,2000-01-01T00:00:00Z,86.0,Grenada: share of people with electricity (%),GRD 2000
+wb_electricity_access_annual,wb:GRD,access_to_electricity,2024-01-01T00:00:00Z,95.6,Grenada: share of people with electricity (%),GRD 2024
+wb_electricity_access_annual,wb:GRL,access_to_electricity,2000-01-01T00:00:00Z,100.0,Greenland: share of people with electricity (%),GRL 2000
+wb_electricity_access_annual,wb:GRL,access_to_electricity,2024-01-01T00:00:00Z,100.0,Greenland: share of people with electricity (%),GRL 2024
+wb_electricity_access_annual,wb:GTM,access_to_electricity,2000-01-01T00:00:00Z,73.3,Guatemala: share of people with electricity (%),GTM 2000
+wb_electricity_access_annual,wb:GTM,access_to_electricity,2024-01-01T00:00:00Z,90.9,Guatemala: share of people with electricity (%),GTM 2024
+wb_electricity_access_annual,wb:GUM,access_to_electricity,2000-01-01T00:00:00Z,100.0,Guam: share of people with electricity (%),GUM 2000
+wb_electricity_access_annual,wb:GUM,access_to_electricity,2024-01-01T00:00:00Z,100.0,Guam: share of people with electricity (%),GUM 2024
+wb_electricity_access_annual,wb:GUY,access_to_electricity,2000-01-01T00:00:00Z,74.6,Guyana: share of people with electricity (%),GUY 2000
+wb_electricity_access_annual,wb:GUY,access_to_electricity,2024-01-01T00:00:00Z,93.0,Guyana: share of people with electricity (%),GUY 2024
+wb_electricity_access_annual,wb:HKG,access_to_electricity,2000-01-01T00:00:00Z,100.0,"Hong Kong SAR, China: share of people with electricity (%)",HKG 2000
+wb_electricity_access_annual,wb:HKG,access_to_electricity,2024-01-01T00:00:00Z,100.0,"Hong Kong SAR, China: share of people with electricity (%)",HKG 2024
+wb_electricity_access_annual,wb:HND,access_to_electricity,2000-01-01T00:00:00Z,67.4,Honduras: share of people with electricity (%),HND 2000
+wb_electricity_access_annual,wb:HND,access_to_electricity,2024-01-01T00:00:00Z,95.5,Honduras: share of people with electricity (%),HND 2024
+wb_electricity_access_annual,wb:HRV,access_to_electricity,2000-01-01T00:00:00Z,100.0,Croatia: share of people with electricity (%),HRV 2000
+wb_electricity_access_annual,wb:HRV,access_to_electricity,2024-01-01T00:00:00Z,100.0,Croatia: share of people with electricity (%),HRV 2024
+wb_electricity_access_annual,wb:HTI,access_to_electricity,2000-01-01T00:00:00Z,33.7,Haiti: share of people with electricity (%),HTI 2000
+wb_electricity_access_annual,wb:HTI,access_to_electricity,2024-01-01T00:00:00Z,53.9,Haiti: share of people with electricity (%),HTI 2024
+wb_electricity_access_annual,wb:HUN,access_to_electricity,2000-01-01T00:00:00Z,100.0,Hungary: share of people with electricity (%),HUN 2000
+wb_electricity_access_annual,wb:HUN,access_to_electricity,2024-01-01T00:00:00Z,100.0,Hungary: share of people with electricity (%),HUN 2024
+wb_electricity_access_annual,wb:IDN,access_to_electricity,2000-01-01T00:00:00Z,86.3,Indonesia: share of people with electricity (%),IDN 2000
+wb_electricity_access_annual,wb:IDN,access_to_electricity,2024-01-01T00:00:00Z,99.9,Indonesia: share of people with electricity (%),IDN 2024
+wb_electricity_access_annual,wb:IMN,access_to_electricity,2000-01-01T00:00:00Z,100.0,Isle of Man: share of people with electricity (%),IMN 2000
+wb_electricity_access_annual,wb:IMN,access_to_electricity,2024-01-01T00:00:00Z,100.0,Isle of Man: share of people with electricity (%),IMN 2024
+wb_electricity_access_annual,wb:IND,access_to_electricity,2000-01-01T00:00:00Z,60.3,India: share of people with electricity (%),IND 2000
+wb_electricity_access_annual,wb:IND,access_to_electricity,2024-01-01T00:00:00Z,99.9,India: share of people with electricity (%),IND 2024
+wb_electricity_access_annual,wb:IRL,access_to_electricity,2000-01-01T00:00:00Z,100.0,Ireland: share of people with electricity (%),IRL 2000
+wb_electricity_access_annual,wb:IRL,access_to_electricity,2024-01-01T00:00:00Z,100.0,Ireland: share of people with electricity (%),IRL 2024
+wb_electricity_access_annual,wb:IRN,access_to_electricity,2000-01-01T00:00:00Z,97.9,"Iran, Islamic Rep.: share of people with electricity (%)",IRN 2000
+wb_electricity_access_annual,wb:IRN,access_to_electricity,2024-01-01T00:00:00Z,100.0,"Iran, Islamic Rep.: share of people with electricity (%)",IRN 2024
+wb_electricity_access_annual,wb:IRQ,access_to_electricity,2000-01-01T00:00:00Z,96.8,Iraq: share of people with electricity (%),IRQ 2000
+wb_electricity_access_annual,wb:IRQ,access_to_electricity,2024-01-01T00:00:00Z,100.0,Iraq: share of people with electricity (%),IRQ 2024
+wb_electricity_access_annual,wb:ISL,access_to_electricity,2000-01-01T00:00:00Z,100.0,Iceland: share of people with electricity (%),ISL 2000
+wb_electricity_access_annual,wb:ISL,access_to_electricity,2024-01-01T00:00:00Z,100.0,Iceland: share of people with electricity (%),ISL 2024
+wb_electricity_access_annual,wb:ISR,access_to_electricity,2000-01-01T00:00:00Z,100.0,Israel: share of people with electricity (%),ISR 2000
+wb_electricity_access_annual,wb:ISR,access_to_electricity,2024-01-01T00:00:00Z,100.0,Israel: share of people with electricity (%),ISR 2024
+wb_electricity_access_annual,wb:ITA,access_to_electricity,2000-01-01T00:00:00Z,100.0,Italy: share of people with electricity (%),ITA 2000
+wb_electricity_access_annual,wb:ITA,access_to_electricity,2024-01-01T00:00:00Z,100.0,Italy: share of people with electricity (%),ITA 2024
+wb_electricity_access_annual,wb:JAM,access_to_electricity,2000-01-01T00:00:00Z,84.4,Jamaica: share of people with electricity (%),JAM 2000
+wb_electricity_access_annual,wb:JAM,access_to_electricity,2024-01-01T00:00:00Z,97.7,Jamaica: share of people with electricity (%),JAM 2024
+wb_electricity_access_annual,wb:JOR,access_to_electricity,2000-01-01T00:00:00Z,99.0,Jordan: share of people with electricity (%),JOR 2000
+wb_electricity_access_annual,wb:JOR,access_to_electricity,2024-01-01T00:00:00Z,100.0,Jordan: share of people with electricity (%),JOR 2024
+wb_electricity_access_annual,wb:JPN,access_to_electricity,2000-01-01T00:00:00Z,100.0,Japan: share of people with electricity (%),JPN 2000
+wb_electricity_access_annual,wb:JPN,access_to_electricity,2024-01-01T00:00:00Z,100.0,Japan: share of people with electricity (%),JPN 2024
+wb_electricity_access_annual,wb:KAZ,access_to_electricity,2000-01-01T00:00:00Z,99.6,Kazakhstan: share of people with electricity (%),KAZ 2000
+wb_electricity_access_annual,wb:KAZ,access_to_electricity,2024-01-01T00:00:00Z,100.0,Kazakhstan: share of people with electricity (%),KAZ 2024
+wb_electricity_access_annual,wb:KEN,access_to_electricity,2000-01-01T00:00:00Z,15.2,Kenya: share of people with electricity (%),KEN 2000
+wb_electricity_access_annual,wb:KEN,access_to_electricity,2024-01-01T00:00:00Z,77.0,Kenya: share of people with electricity (%),KEN 2024
+wb_electricity_access_annual,wb:KGZ,access_to_electricity,2000-01-01T00:00:00Z,99.6,Kyrgyz Republic: share of people with electricity (%),KGZ 2000
+wb_electricity_access_annual,wb:KGZ,access_to_electricity,2024-01-01T00:00:00Z,100.0,Kyrgyz Republic: share of people with electricity (%),KGZ 2024
+wb_electricity_access_annual,wb:KHM,access_to_electricity,2000-01-01T00:00:00Z,16.6,Cambodia: share of people with electricity (%),KHM 2000
+wb_electricity_access_annual,wb:KHM,access_to_electricity,2024-01-01T00:00:00Z,99.2,Cambodia: share of people with electricity (%),KHM 2024
+wb_electricity_access_annual,wb:KIR,access_to_electricity,2000-01-01T00:00:00Z,55.6,Kiribati: share of people with electricity (%),KIR 2000
+wb_electricity_access_annual,wb:KIR,access_to_electricity,2024-01-01T00:00:00Z,97.7,Kiribati: share of people with electricity (%),KIR 2024
+wb_electricity_access_annual,wb:KNA,access_to_electricity,2000-01-01T00:00:00Z,95.4,St. Kitts and Nevis: share of people with electricity (%),KNA 2000
+wb_electricity_access_annual,wb:KNA,access_to_electricity,2024-01-01T00:00:00Z,100.0,St. Kitts and Nevis: share of people with electricity (%),KNA 2024
+wb_electricity_access_annual,wb:KOR,access_to_electricity,2000-01-01T00:00:00Z,100.0,"Korea, Rep.: share of people with electricity (%)",KOR 2000
+wb_electricity_access_annual,wb:KOR,access_to_electricity,2024-01-01T00:00:00Z,100.0,"Korea, Rep.: share of people with electricity (%)",KOR 2024
+wb_electricity_access_annual,wb:KWT,access_to_electricity,2000-01-01T00:00:00Z,100.0,Kuwait: share of people with electricity (%),KWT 2000
+wb_electricity_access_annual,wb:KWT,access_to_electricity,2024-01-01T00:00:00Z,100.0,Kuwait: share of people with electricity (%),KWT 2024
+wb_electricity_access_annual,wb:LAO,access_to_electricity,2000-01-01T00:00:00Z,42.6,Lao PDR: share of people with electricity (%),LAO 2000
+wb_electricity_access_annual,wb:LAO,access_to_electricity,2024-01-01T00:00:00Z,96.5,Lao PDR: share of people with electricity (%),LAO 2024
+wb_electricity_access_annual,wb:LBN,access_to_electricity,2000-01-01T00:00:00Z,99.3,Lebanon: share of people with electricity (%),LBN 2000
+wb_electricity_access_annual,wb:LBN,access_to_electricity,2024-01-01T00:00:00Z,100.0,Lebanon: share of people with electricity (%),LBN 2024
+wb_electricity_access_annual,wb:LBR,access_to_electricity,2024-01-01T00:00:00Z,34.9,Liberia: share of people with electricity (%),LBR 2024
+wb_electricity_access_annual,wb:LBY,access_to_electricity,2000-01-01T00:00:00Z,99.8,Libya: share of people with electricity (%),LBY 2000
+wb_electricity_access_annual,wb:LBY,access_to_electricity,2024-01-01T00:00:00Z,77.4,Libya: share of people with electricity (%),LBY 2024
+wb_electricity_access_annual,wb:LCA,access_to_electricity,2000-01-01T00:00:00Z,86.0,St. Lucia: share of people with electricity (%),LCA 2000
+wb_electricity_access_annual,wb:LCA,access_to_electricity,2024-01-01T00:00:00Z,100.0,St. Lucia: share of people with electricity (%),LCA 2024
+wb_electricity_access_annual,wb:LIE,access_to_electricity,2000-01-01T00:00:00Z,100.0,Liechtenstein: share of people with electricity (%),LIE 2000
+wb_electricity_access_annual,wb:LIE,access_to_electricity,2024-01-01T00:00:00Z,100.0,Liechtenstein: share of people with electricity (%),LIE 2024
+wb_electricity_access_annual,wb:LKA,access_to_electricity,2000-01-01T00:00:00Z,70.3,Sri Lanka: share of people with electricity (%),LKA 2000
+wb_electricity_access_annual,wb:LKA,access_to_electricity,2024-01-01T00:00:00Z,100.0,Sri Lanka: share of people with electricity (%),LKA 2024
+wb_electricity_access_annual,wb:LSO,access_to_electricity,2000-01-01T00:00:00Z,4.3,Lesotho: share of people with electricity (%),LSO 2000
+wb_electricity_access_annual,wb:LSO,access_to_electricity,2024-01-01T00:00:00Z,60.6,Lesotho: share of people with electricity (%),LSO 2024
+wb_electricity_access_annual,wb:LTU,access_to_electricity,2000-01-01T00:00:00Z,99.5,Lithuania: share of people with electricity (%),LTU 2000
+wb_electricity_access_annual,wb:LTU,access_to_electricity,2024-01-01T00:00:00Z,100.0,Lithuania: share of people with electricity (%),LTU 2024
+wb_electricity_access_annual,wb:LUX,access_to_electricity,2000-01-01T00:00:00Z,100.0,Luxembourg: share of people with electricity (%),LUX 2000
+wb_electricity_access_annual,wb:LUX,access_to_electricity,2024-01-01T00:00:00Z,100.0,Luxembourg: share of people with electricity (%),LUX 2024
+wb_electricity_access_annual,wb:LVA,access_to_electricity,2000-01-01T00:00:00Z,99.9,Latvia: share of people with electricity (%),LVA 2000
+wb_electricity_access_annual,wb:LVA,access_to_electricity,2024-01-01T00:00:00Z,100.0,Latvia: share of people with electricity (%),LVA 2024
+wb_electricity_access_annual,wb:MAC,access_to_electricity,2000-01-01T00:00:00Z,100.0,"Macao SAR, China: share of people with electricity (%)",MAC 2000
+wb_electricity_access_annual,wb:MAC,access_to_electricity,2024-01-01T00:00:00Z,100.0,"Macao SAR, China: share of people with electricity (%)",MAC 2024
+wb_electricity_access_annual,wb:MAF,access_to_electricity,2000-01-01T00:00:00Z,100.0,St. Martin (French part): share of people with electricity (%),MAF 2000
+wb_electricity_access_annual,wb:MAF,access_to_electricity,2024-01-01T00:00:00Z,100.0,St. Martin (French part): share of people with electricity (%),MAF 2024
+wb_electricity_access_annual,wb:MAR,access_to_electricity,2000-01-01T00:00:00Z,69.8,Morocco: share of people with electricity (%),MAR 2000
+wb_electricity_access_annual,wb:MAR,access_to_electricity,2024-01-01T00:00:00Z,100.0,Morocco: share of people with electricity (%),MAR 2024
+wb_electricity_access_annual,wb:MCO,access_to_electricity,2000-01-01T00:00:00Z,100.0,Monaco: share of people with electricity (%),MCO 2000
+wb_electricity_access_annual,wb:MCO,access_to_electricity,2024-01-01T00:00:00Z,100.0,Monaco: share of people with electricity (%),MCO 2024
+wb_electricity_access_annual,wb:MDA,access_to_electricity,2000-01-01T00:00:00Z,98.7,Moldova: share of people with electricity (%),MDA 2000
+wb_electricity_access_annual,wb:MDA,access_to_electricity,2024-01-01T00:00:00Z,100.0,Moldova: share of people with electricity (%),MDA 2024
+wb_electricity_access_annual,wb:MDG,access_to_electricity,2000-01-01T00:00:00Z,12.6,Madagascar: share of people with electricity (%),MDG 2000
+wb_electricity_access_annual,wb:MDG,access_to_electricity,2024-01-01T00:00:00Z,42.5,Madagascar: share of people with electricity (%),MDG 2024
+wb_electricity_access_annual,wb:MDV,access_to_electricity,2000-01-01T00:00:00Z,83.8,Maldives: share of people with electricity (%),MDV 2000
+wb_electricity_access_annual,wb:MDV,access_to_electricity,2024-01-01T00:00:00Z,100.0,Maldives: share of people with electricity (%),MDV 2024
+wb_electricity_access_annual,wb:MEX,access_to_electricity,2000-01-01T00:00:00Z,98.0,Mexico: share of people with electricity (%),MEX 2000
+wb_electricity_access_annual,wb:MEX,access_to_electricity,2024-01-01T00:00:00Z,99.8,Mexico: share of people with electricity (%),MEX 2024
+wb_electricity_access_annual,wb:MHL,access_to_electricity,2000-01-01T00:00:00Z,68.6,Marshall Islands: share of people with electricity (%),MHL 2000
+wb_electricity_access_annual,wb:MHL,access_to_electricity,2024-01-01T00:00:00Z,97.2,Marshall Islands: share of people with electricity (%),MHL 2024
+wb_electricity_access_annual,wb:MKD,access_to_electricity,2000-01-01T00:00:00Z,99.0,North Macedonia: share of people with electricity (%),MKD 2000
+wb_electricity_access_annual,wb:MKD,access_to_electricity,2024-01-01T00:00:00Z,100.0,North Macedonia: share of people with electricity (%),MKD 2024
+wb_electricity_access_annual,wb:MLI,access_to_electricity,2000-01-01T00:00:00Z,9.6,Mali: share of people with electricity (%),MLI 2000
+wb_electricity_access_annual,wb:MLI,access_to_electricity,2024-01-01T00:00:00Z,49.5,Mali: share of people with electricity (%),MLI 2024
+wb_electricity_access_annual,wb:MLT,access_to_electricity,2000-01-01T00:00:00Z,100.0,Malta: share of people with electricity (%),MLT 2000
+wb_electricity_access_annual,wb:MLT,access_to_electricity,2024-01-01T00:00:00Z,100.0,Malta: share of people with electricity (%),MLT 2024
+wb_electricity_access_annual,wb:MMR,access_to_electricity,2000-01-01T00:00:00Z,41.9,Myanmar: share of people with electricity (%),MMR 2000
+wb_electricity_access_annual,wb:MMR,access_to_electricity,2024-01-01T00:00:00Z,80.4,Myanmar: share of people with electricity (%),MMR 2024
+wb_electricity_access_annual,wb:MNE,access_to_electricity,2000-01-01T00:00:00Z,99.1,Montenegro: share of people with electricity (%),MNE 2000
+wb_electricity_access_annual,wb:MNE,access_to_electricity,2024-01-01T00:00:00Z,100.0,Montenegro: share of people with electricity (%),MNE 2024
+wb_electricity_access_annual,wb:MNG,access_to_electricity,2000-01-01T00:00:00Z,67.3,Mongolia: share of people with electricity (%),MNG 2000
+wb_electricity_access_annual,wb:MNG,access_to_electricity,2024-01-01T00:00:00Z,99.1,Mongolia: share of people with electricity (%),MNG 2024
+wb_electricity_access_annual,wb:MNP,access_to_electricity,2000-01-01T00:00:00Z,100.0,Northern Mariana Islands: share of people with electricity (%),MNP 2000
+wb_electricity_access_annual,wb:MNP,access_to_electricity,2024-01-01T00:00:00Z,100.0,Northern Mariana Islands: share of people with electricity (%),MNP 2024
+wb_electricity_access_annual,wb:MOZ,access_to_electricity,2000-01-01T00:00:00Z,6.1,Mozambique: share of people with electricity (%),MOZ 2000
+wb_electricity_access_annual,wb:MOZ,access_to_electricity,2024-01-01T00:00:00Z,36.9,Mozambique: share of people with electricity (%),MOZ 2024
+wb_electricity_access_annual,wb:MRT,access_to_electricity,2000-01-01T00:00:00Z,19.1,Mauritania: share of people with electricity (%),MRT 2000
+wb_electricity_access_annual,wb:MRT,access_to_electricity,2024-01-01T00:00:00Z,52.2,Mauritania: share of people with electricity (%),MRT 2024
+wb_electricity_access_annual,wb:MUS,access_to_electricity,2000-01-01T00:00:00Z,99.0,Mauritius: share of people with electricity (%),MUS 2000
+wb_electricity_access_annual,wb:MUS,access_to_electricity,2024-01-01T00:00:00Z,100.0,Mauritius: share of people with electricity (%),MUS 2024
+wb_electricity_access_annual,wb:MWI,access_to_electricity,2000-01-01T00:00:00Z,4.8,Malawi: share of people with electricity (%),MWI 2000
+wb_electricity_access_annual,wb:MWI,access_to_electricity,2024-01-01T00:00:00Z,15.6,Malawi: share of people with electricity (%),MWI 2024
+wb_electricity_access_annual,wb:MYS,access_to_electricity,2000-01-01T00:00:00Z,98.6,Malaysia: share of people with electricity (%),MYS 2000
+wb_electricity_access_annual,wb:MYS,access_to_electricity,2024-01-01T00:00:00Z,100.0,Malaysia: share of people with electricity (%),MYS 2024
+wb_electricity_access_annual,wb:NAM,access_to_electricity,2000-01-01T00:00:00Z,36.5,Namibia: share of people with electricity (%),NAM 2000
+wb_electricity_access_annual,wb:NAM,access_to_electricity,2024-01-01T00:00:00Z,59.3,Namibia: share of people with electricity (%),NAM 2024
+wb_electricity_access_annual,wb:NCL,access_to_electricity,2000-01-01T00:00:00Z,100.0,New Caledonia: share of people with electricity (%),NCL 2000
+wb_electricity_access_annual,wb:NCL,access_to_electricity,2024-01-01T00:00:00Z,100.0,New Caledonia: share of people with electricity (%),NCL 2024
+wb_electricity_access_annual,wb:NER,access_to_electricity,2000-01-01T00:00:00Z,6.5,Niger: share of people with electricity (%),NER 2000
+wb_electricity_access_annual,wb:NER,access_to_electricity,2024-01-01T00:00:00Z,21.3,Niger: share of people with electricity (%),NER 2024
+wb_electricity_access_annual,wb:NGA,access_to_electricity,2000-01-01T00:00:00Z,43.2,Nigeria: share of people with electricity (%),NGA 2000
+wb_electricity_access_annual,wb:NGA,access_to_electricity,2024-01-01T00:00:00Z,62.5,Nigeria: share of people with electricity (%),NGA 2024
+wb_electricity_access_annual,wb:NIC,access_to_electricity,2000-01-01T00:00:00Z,73.0,Nicaragua: share of people with electricity (%),NIC 2000
+wb_electricity_access_annual,wb:NIC,access_to_electricity,2024-01-01T00:00:00Z,88.7,Nicaragua: share of people with electricity (%),NIC 2024
+wb_electricity_access_annual,wb:NLD,access_to_electricity,2000-01-01T00:00:00Z,100.0,Netherlands: share of people with electricity (%),NLD 2000
+wb_electricity_access_annual,wb:NLD,access_to_electricity,2024-01-01T00:00:00Z,100.0,Netherlands: share of people with electricity (%),NLD 2024
+wb_electricity_access_annual,wb:NOR,access_to_electricity,2000-01-01T00:00:00Z,100.0,Norway: share of people with electricity (%),NOR 2000
+wb_electricity_access_annual,wb:NOR,access_to_electricity,2024-01-01T00:00:00Z,100.0,Norway: share of people with electricity (%),NOR 2024
+wb_electricity_access_annual,wb:NPL,access_to_electricity,2000-01-01T00:00:00Z,29.9,Nepal: share of people with electricity (%),NPL 2000
+wb_electricity_access_annual,wb:NPL,access_to_electricity,2024-01-01T00:00:00Z,97.9,Nepal: share of people with electricity (%),NPL 2024
+wb_electricity_access_annual,wb:NRU,access_to_electricity,2000-01-01T00:00:00Z,99.1,Naoero: share of people with electricity (%),NRU 2000
+wb_electricity_access_annual,wb:NRU,access_to_electricity,2024-01-01T00:00:00Z,100.0,Naoero: share of people with electricity (%),NRU 2024
+wb_electricity_access_annual,wb:NZL,access_to_electricity,2000-01-01T00:00:00Z,100.0,New Zealand: share of people with electricity (%),NZL 2000
+wb_electricity_access_annual,wb:NZL,access_to_electricity,2024-01-01T00:00:00Z,100.0,New Zealand: share of people with electricity (%),NZL 2024
+wb_electricity_access_annual,wb:OMN,access_to_electricity,2000-01-01T00:00:00Z,100.0,Oman: share of people with electricity (%),OMN 2000
+wb_electricity_access_annual,wb:OMN,access_to_electricity,2024-01-01T00:00:00Z,100.0,Oman: share of people with electricity (%),OMN 2024
+wb_electricity_access_annual,wb:PAK,access_to_electricity,2000-01-01T00:00:00Z,72.8,Pakistan: share of people with electricity (%),PAK 2000
+wb_electricity_access_annual,wb:PAK,access_to_electricity,2024-01-01T00:00:00Z,95.7,Pakistan: share of people with electricity (%),PAK 2024
+wb_electricity_access_annual,wb:PAN,access_to_electricity,2000-01-01T00:00:00Z,81.4,Panama: share of people with electricity (%),PAN 2000
+wb_electricity_access_annual,wb:PAN,access_to_electricity,2024-01-01T00:00:00Z,96.0,Panama: share of people with electricity (%),PAN 2024
+wb_electricity_access_annual,wb:PER,access_to_electricity,2000-01-01T00:00:00Z,72.5,Peru: share of people with electricity (%),PER 2000
+wb_electricity_access_annual,wb:PER,access_to_electricity,2024-01-01T00:00:00Z,96.5,Peru: share of people with electricity (%),PER 2024
+wb_electricity_access_annual,wb:PHL,access_to_electricity,2000-01-01T00:00:00Z,74.7,Philippines: share of people with electricity (%),PHL 2000
+wb_electricity_access_annual,wb:PHL,access_to_electricity,2024-01-01T00:00:00Z,94.8,Philippines: share of people with electricity (%),PHL 2024
+wb_electricity_access_annual,wb:PLW,access_to_electricity,2000-01-01T00:00:00Z,97.9,Palau: share of people with electricity (%),PLW 2000
+wb_electricity_access_annual,wb:PLW,access_to_electricity,2024-01-01T00:00:00Z,100.0,Palau: share of people with electricity (%),PLW 2024
+wb_electricity_access_annual,wb:PNG,access_to_electricity,2000-01-01T00:00:00Z,12.4,Papua New Guinea: share of people with electricity (%),PNG 2000
+wb_electricity_access_annual,wb:PNG,access_to_electricity,2024-01-01T00:00:00Z,43.3,Papua New Guinea: share of people with electricity (%),PNG 2024
+wb_electricity_access_annual,wb:POL,access_to_electricity,2000-01-01T00:00:00Z,100.0,Poland: share of people with electricity (%),POL 2000
+wb_electricity_access_annual,wb:POL,access_to_electricity,2024-01-01T00:00:00Z,100.0,Poland: share of people with electricity (%),POL 2024
+wb_electricity_access_annual,wb:PRI,access_to_electricity,2000-01-01T00:00:00Z,100.0,Puerto Rico (US): share of people with electricity (%),PRI 2000
+wb_electricity_access_annual,wb:PRI,access_to_electricity,2024-01-01T00:00:00Z,100.0,Puerto Rico (US): share of people with electricity (%),PRI 2024
+wb_electricity_access_annual,wb:PRK,access_to_electricity,2024-01-01T00:00:00Z,61.4,"Korea, Dem. People's Rep.: share of people with electricity (%)",PRK 2024
+wb_electricity_access_annual,wb:PRT,access_to_electricity,2000-01-01T00:00:00Z,100.0,Portugal: share of people with electricity (%),PRT 2000
+wb_electricity_access_annual,wb:PRT,access_to_electricity,2024-01-01T00:00:00Z,100.0,Portugal: share of people with electricity (%),PRT 2024
+wb_electricity_access_annual,wb:PRY,access_to_electricity,2000-01-01T00:00:00Z,89.6,Paraguay: share of people with electricity (%),PRY 2000
+wb_electricity_access_annual,wb:PRY,access_to_electricity,2024-01-01T00:00:00Z,99.8,Paraguay: share of people with electricity (%),PRY 2024
+wb_electricity_access_annual,wb:PSE,access_to_electricity,2000-01-01T00:00:00Z,99.7,West Bank and Gaza: share of people with electricity (%),PSE 2000
+wb_electricity_access_annual,wb:PSE,access_to_electricity,2024-01-01T00:00:00Z,100.0,West Bank and Gaza: share of people with electricity (%),PSE 2024
+wb_electricity_access_annual,wb:PYF,access_to_electricity,2000-01-01T00:00:00Z,100.0,French Polynesia: share of people with electricity (%),PYF 2000
+wb_electricity_access_annual,wb:PYF,access_to_electricity,2024-01-01T00:00:00Z,100.0,French Polynesia: share of people with electricity (%),PYF 2024
+wb_electricity_access_annual,wb:QAT,access_to_electricity,2000-01-01T00:00:00Z,100.0,Qatar: share of people with electricity (%),QAT 2000
+wb_electricity_access_annual,wb:QAT,access_to_electricity,2024-01-01T00:00:00Z,100.0,Qatar: share of people with electricity (%),QAT 2024
+wb_electricity_access_annual,wb:ROU,access_to_electricity,2000-01-01T00:00:00Z,94.4,Romania: share of people with electricity (%),ROU 2000
+wb_electricity_access_annual,wb:ROU,access_to_electricity,2024-01-01T00:00:00Z,100.0,Romania: share of people with electricity (%),ROU 2024
+wb_electricity_access_annual,wb:RUS,access_to_electricity,2000-01-01T00:00:00Z,97.8,Russian Federation: share of people with electricity (%),RUS 2000
+wb_electricity_access_annual,wb:RUS,access_to_electricity,2024-01-01T00:00:00Z,100.0,Russian Federation: share of people with electricity (%),RUS 2024
+wb_electricity_access_annual,wb:RWA,access_to_electricity,2000-01-01T00:00:00Z,6.2,Rwanda: share of people with electricity (%),RWA 2000
+wb_electricity_access_annual,wb:RWA,access_to_electricity,2024-01-01T00:00:00Z,72.0,Rwanda: share of people with electricity (%),RWA 2024
+wb_electricity_access_annual,wb:SAU,access_to_electricity,2000-01-01T00:00:00Z,100.0,Saudi Arabia: share of people with electricity (%),SAU 2000
+wb_electricity_access_annual,wb:SAU,access_to_electricity,2024-01-01T00:00:00Z,100.0,Saudi Arabia: share of people with electricity (%),SAU 2024
+wb_electricity_access_annual,wb:SDN,access_to_electricity,2000-01-01T00:00:00Z,23.0,Sudan: share of people with electricity (%),SDN 2000
+wb_electricity_access_annual,wb:SDN,access_to_electricity,2024-01-01T00:00:00Z,66.0,Sudan: share of people with electricity (%),SDN 2024
+wb_electricity_access_annual,wb:SEN,access_to_electricity,2000-01-01T00:00:00Z,37.7,Senegal: share of people with electricity (%),SEN 2000
+wb_electricity_access_annual,wb:SEN,access_to_electricity,2024-01-01T00:00:00Z,82.9,Senegal: share of people with electricity (%),SEN 2024
+wb_electricity_access_annual,wb:SGP,access_to_electricity,2000-01-01T00:00:00Z,100.0,Singapore: share of people with electricity (%),SGP 2000
+wb_electricity_access_annual,wb:SGP,access_to_electricity,2024-01-01T00:00:00Z,100.0,Singapore: share of people with electricity (%),SGP 2024
+wb_electricity_access_annual,wb:SLB,access_to_electricity,2000-01-01T00:00:00Z,4.7,Solomon Islands: share of people with electricity (%),SLB 2000
+wb_electricity_access_annual,wb:SLB,access_to_electricity,2024-01-01T00:00:00Z,81.5,Solomon Islands: share of people with electricity (%),SLB 2024
+wb_electricity_access_annual,wb:SLE,access_to_electricity,2000-01-01T00:00:00Z,7.7,Sierra Leone: share of people with electricity (%),SLE 2000
+wb_electricity_access_annual,wb:SLE,access_to_electricity,2024-01-01T00:00:00Z,39.2,Sierra Leone: share of people with electricity (%),SLE 2024
+wb_electricity_access_annual,wb:SLV,access_to_electricity,2000-01-01T00:00:00Z,84.5,El Salvador: share of people with electricity (%),SLV 2000
+wb_electricity_access_annual,wb:SLV,access_to_electricity,2024-01-01T00:00:00Z,98.7,El Salvador: share of people with electricity (%),SLV 2024
+wb_electricity_access_annual,wb:SMR,access_to_electricity,2000-01-01T00:00:00Z,100.0,San Marino: share of people with electricity (%),SMR 2000
+wb_electricity_access_annual,wb:SMR,access_to_electricity,2024-01-01T00:00:00Z,100.0,San Marino: share of people with electricity (%),SMR 2024
+wb_electricity_access_annual,wb:SOM,access_to_electricity,2000-01-01T00:00:00Z,2.1,"Somalia, Fed. Rep.: share of people with electricity (%)",SOM 2000
+wb_electricity_access_annual,wb:SOM,access_to_electricity,2024-01-01T00:00:00Z,54.4,"Somalia, Fed. Rep.: share of people with electricity (%)",SOM 2024
+wb_electricity_access_annual,wb:SRB,access_to_electricity,2000-01-01T00:00:00Z,99.9,Serbia: share of people with electricity (%),SRB 2000
+wb_electricity_access_annual,wb:SRB,access_to_electricity,2024-01-01T00:00:00Z,100.0,Serbia: share of people with electricity (%),SRB 2024
+wb_electricity_access_annual,wb:SSD,access_to_electricity,2024-01-01T00:00:00Z,5.4,South Sudan: share of people with electricity (%),SSD 2024
+wb_electricity_access_annual,wb:STP,access_to_electricity,2000-01-01T00:00:00Z,52.9,Sao Tome and Principe: share of people with electricity (%),STP 2000
+wb_electricity_access_annual,wb:STP,access_to_electricity,2024-01-01T00:00:00Z,77.7,Sao Tome and Principe: share of people with electricity (%),STP 2024
+wb_electricity_access_annual,wb:SUR,access_to_electricity,2000-01-01T00:00:00Z,95.4,Suriname: share of people with electricity (%),SUR 2000
+wb_electricity_access_annual,wb:SUR,access_to_electricity,2024-01-01T00:00:00Z,99.0,Suriname: share of people with electricity (%),SUR 2024
+wb_electricity_access_annual,wb:SVK,access_to_electricity,2000-01-01T00:00:00Z,100.0,Slovak Republic: share of people with electricity (%),SVK 2000
+wb_electricity_access_annual,wb:SVK,access_to_electricity,2024-01-01T00:00:00Z,100.0,Slovak Republic: share of people with electricity (%),SVK 2024
+wb_electricity_access_annual,wb:SVN,access_to_electricity,2000-01-01T00:00:00Z,100.0,Slovenia: share of people with electricity (%),SVN 2000
+wb_electricity_access_annual,wb:SVN,access_to_electricity,2024-01-01T00:00:00Z,100.0,Slovenia: share of people with electricity (%),SVN 2024
+wb_electricity_access_annual,wb:SWE,access_to_electricity,2000-01-01T00:00:00Z,100.0,Sweden: share of people with electricity (%),SWE 2000
+wb_electricity_access_annual,wb:SWE,access_to_electricity,2024-01-01T00:00:00Z,100.0,Sweden: share of people with electricity (%),SWE 2024
+wb_electricity_access_annual,wb:SWZ,access_to_electricity,2000-01-01T00:00:00Z,20.4,Eswatini: share of people with electricity (%),SWZ 2000
+wb_electricity_access_annual,wb:SWZ,access_to_electricity,2024-01-01T00:00:00Z,89.3,Eswatini: share of people with electricity (%),SWZ 2024
+wb_electricity_access_annual,wb:SXM,access_to_electricity,2000-01-01T00:00:00Z,100.0,Sint Maarten (Dutch part): share of people with electricity (%),SXM 2000
+wb_electricity_access_annual,wb:SXM,access_to_electricity,2024-01-01T00:00:00Z,100.0,Sint Maarten (Dutch part): share of people with electricity (%),SXM 2024
+wb_electricity_access_annual,wb:SYC,access_to_electricity,2000-01-01T00:00:00Z,94.1,Seychelles: share of people with electricity (%),SYC 2000
+wb_electricity_access_annual,wb:SYC,access_to_electricity,2024-01-01T00:00:00Z,100.0,Seychelles: share of people with electricity (%),SYC 2024
+wb_electricity_access_annual,wb:SYR,access_to_electricity,2000-01-01T00:00:00Z,93.4,Syrian Arab Republic: share of people with electricity (%),SYR 2000
+wb_electricity_access_annual,wb:SYR,access_to_electricity,2024-01-01T00:00:00Z,89.3,Syrian Arab Republic: share of people with electricity (%),SYR 2024
+wb_electricity_access_annual,wb:TCA,access_to_electricity,2000-01-01T00:00:00Z,95.6,Turks and Caicos Islands: share of people with electricity (%),TCA 2000
+wb_electricity_access_annual,wb:TCA,access_to_electricity,2024-01-01T00:00:00Z,100.0,Turks and Caicos Islands: share of people with electricity (%),TCA 2024
+wb_electricity_access_annual,wb:TCD,access_to_electricity,2000-01-01T00:00:00Z,3.1,Chad: share of people with electricity (%),TCD 2000
+wb_electricity_access_annual,wb:TCD,access_to_electricity,2024-01-01T00:00:00Z,13.4,Chad: share of people with electricity (%),TCD 2024
+wb_electricity_access_annual,wb:TGO,access_to_electricity,2000-01-01T00:00:00Z,17.0,Togo: share of people with electricity (%),TGO 2000
+wb_electricity_access_annual,wb:TGO,access_to_electricity,2024-01-01T00:00:00Z,61.1,Togo: share of people with electricity (%),TGO 2024
+wb_electricity_access_annual,wb:THA,access_to_electricity,2000-01-01T00:00:00Z,82.1,Thailand: share of people with electricity (%),THA 2000
+wb_electricity_access_annual,wb:THA,access_to_electricity,2024-01-01T00:00:00Z,100.0,Thailand: share of people with electricity (%),THA 2024
+wb_electricity_access_annual,wb:TJK,access_to_electricity,2000-01-01T00:00:00Z,98.5,Tajikistan: share of people with electricity (%),TJK 2000
+wb_electricity_access_annual,wb:TJK,access_to_electricity,2024-01-01T00:00:00Z,99.9,Tajikistan: share of people with electricity (%),TJK 2024
+wb_electricity_access_annual,wb:TKM,access_to_electricity,2000-01-01T00:00:00Z,99.6,Turkmenistan: share of people with electricity (%),TKM 2000
+wb_electricity_access_annual,wb:TKM,access_to_electricity,2024-01-01T00:00:00Z,100.0,Turkmenistan: share of people with electricity (%),TKM 2024
+wb_electricity_access_annual,wb:TLS,access_to_electricity,2000-01-01T00:00:00Z,17.8,Timor-Leste: share of people with electricity (%),TLS 2000
+wb_electricity_access_annual,wb:TLS,access_to_electricity,2024-01-01T00:00:00Z,94.3,Timor-Leste: share of people with electricity (%),TLS 2024
+wb_electricity_access_annual,wb:TON,access_to_electricity,2000-01-01T00:00:00Z,85.6,Tonga: share of people with electricity (%),TON 2000
+wb_electricity_access_annual,wb:TON,access_to_electricity,2024-01-01T00:00:00Z,100.0,Tonga: share of people with electricity (%),TON 2024
+wb_electricity_access_annual,wb:TTO,access_to_electricity,2000-01-01T00:00:00Z,91.3,Trinidad and Tobago: share of people with electricity (%),TTO 2000
+wb_electricity_access_annual,wb:TTO,access_to_electricity,2024-01-01T00:00:00Z,100.0,Trinidad and Tobago: share of people with electricity (%),TTO 2024
+wb_electricity_access_annual,wb:TUN,access_to_electricity,2000-01-01T00:00:00Z,94.8,Tunisia: share of people with electricity (%),TUN 2000
+wb_electricity_access_annual,wb:TUN,access_to_electricity,2024-01-01T00:00:00Z,100.0,Tunisia: share of people with electricity (%),TUN 2024
+wb_electricity_access_annual,wb:TUR,access_to_electricity,2000-01-01T00:00:00Z,99.9,Turkiye: share of people with electricity (%),TUR 2000
+wb_electricity_access_annual,wb:TUR,access_to_electricity,2024-01-01T00:00:00Z,100.0,Turkiye: share of people with electricity (%),TUR 2024
+wb_electricity_access_annual,wb:TUV,access_to_electricity,2000-01-01T00:00:00Z,94.6,Tuvalu: share of people with electricity (%),TUV 2000
+wb_electricity_access_annual,wb:TUV,access_to_electricity,2024-01-01T00:00:00Z,100.0,Tuvalu: share of people with electricity (%),TUV 2024
+wb_electricity_access_annual,wb:TZA,access_to_electricity,2000-01-01T00:00:00Z,8.7,Tanzania: share of people with electricity (%),TZA 2000
+wb_electricity_access_annual,wb:TZA,access_to_electricity,2024-01-01T00:00:00Z,52.4,Tanzania: share of people with electricity (%),TZA 2024
+wb_electricity_access_annual,wb:UGA,access_to_electricity,2000-01-01T00:00:00Z,7.4,Uganda: share of people with electricity (%),UGA 2000
+wb_electricity_access_annual,wb:UGA,access_to_electricity,2024-01-01T00:00:00Z,55.3,Uganda: share of people with electricity (%),UGA 2024
+wb_electricity_access_annual,wb:UKR,access_to_electricity,2000-01-01T00:00:00Z,99.1,Ukraine: share of people with electricity (%),UKR 2000
+wb_electricity_access_annual,wb:UKR,access_to_electricity,2024-01-01T00:00:00Z,100.0,Ukraine: share of people with electricity (%),UKR 2024
+wb_electricity_access_annual,wb:URY,access_to_electricity,2000-01-01T00:00:00Z,97.6,Uruguay: share of people with electricity (%),URY 2000
+wb_electricity_access_annual,wb:URY,access_to_electricity,2024-01-01T00:00:00Z,100.0,Uruguay: share of people with electricity (%),URY 2024
+wb_electricity_access_annual,wb:USA,access_to_electricity,2000-01-01T00:00:00Z,100.0,United States: share of people with electricity (%),USA 2000
+wb_electricity_access_annual,wb:USA,access_to_electricity,2024-01-01T00:00:00Z,100.0,United States: share of people with electricity (%),USA 2024
+wb_electricity_access_annual,wb:UZB,access_to_electricity,2000-01-01T00:00:00Z,99.6,Uzbekistan: share of people with electricity (%),UZB 2000
+wb_electricity_access_annual,wb:UZB,access_to_electricity,2024-01-01T00:00:00Z,100.0,Uzbekistan: share of people with electricity (%),UZB 2024
+wb_electricity_access_annual,wb:VCT,access_to_electricity,2000-01-01T00:00:00Z,80.0,St. Vincent and the Grenadines: share of people with electricity (%),VCT 2000
+wb_electricity_access_annual,wb:VCT,access_to_electricity,2024-01-01T00:00:00Z,100.0,St. Vincent and the Grenadines: share of people with electricity (%),VCT 2024
+wb_electricity_access_annual,wb:VEN,access_to_electricity,2000-01-01T00:00:00Z,98.9,"Venezuela, RB: share of people with electricity (%)",VEN 2000
+wb_electricity_access_annual,wb:VEN,access_to_electricity,2024-01-01T00:00:00Z,100.0,"Venezuela, RB: share of people with electricity (%)",VEN 2024
+wb_electricity_access_annual,wb:VGB,access_to_electricity,2000-01-01T00:00:00Z,97.1,British Virgin Islands: share of people with electricity (%),VGB 2000
+wb_electricity_access_annual,wb:VGB,access_to_electricity,2024-01-01T00:00:00Z,100.0,British Virgin Islands: share of people with electricity (%),VGB 2024
+wb_electricity_access_annual,wb:VIR,access_to_electricity,2000-01-01T00:00:00Z,100.0,Virgin Islands (U.S.): share of people with electricity (%),VIR 2000
+wb_electricity_access_annual,wb:VIR,access_to_electricity,2024-01-01T00:00:00Z,100.0,Virgin Islands (U.S.): share of people with electricity (%),VIR 2024
+wb_electricity_access_annual,wb:VNM,access_to_electricity,2000-01-01T00:00:00Z,88.2,Viet Nam: share of people with electricity (%),VNM 2000
+wb_electricity_access_annual,wb:VNM,access_to_electricity,2024-01-01T00:00:00Z,100.0,Viet Nam: share of people with electricity (%),VNM 2024
+wb_electricity_access_annual,wb:VUT,access_to_electricity,2000-01-01T00:00:00Z,22.2,Vanuatu: share of people with electricity (%),VUT 2000
+wb_electricity_access_annual,wb:VUT,access_to_electricity,2024-01-01T00:00:00Z,65.5,Vanuatu: share of people with electricity (%),VUT 2024
+wb_electricity_access_annual,wb:WSM,access_to_electricity,2000-01-01T00:00:00Z,88.0,Samoa: share of people with electricity (%),WSM 2000
+wb_electricity_access_annual,wb:WSM,access_to_electricity,2024-01-01T00:00:00Z,100.0,Samoa: share of people with electricity (%),WSM 2024
+wb_electricity_access_annual,wb:YEM,access_to_electricity,2000-01-01T00:00:00Z,49.2,"Yemen, Rep.: share of people with electricity (%)",YEM 2000
+wb_electricity_access_annual,wb:YEM,access_to_electricity,2024-01-01T00:00:00Z,86.3,"Yemen, Rep.: share of people with electricity (%)",YEM 2024
+wb_electricity_access_annual,wb:ZAF,access_to_electricity,2000-01-01T00:00:00Z,72.4,South Africa: share of people with electricity (%),ZAF 2000
+wb_electricity_access_annual,wb:ZAF,access_to_electricity,2024-01-01T00:00:00Z,90.2,South Africa: share of people with electricity (%),ZAF 2024
+wb_electricity_access_annual,wb:ZMB,access_to_electricity,2000-01-01T00:00:00Z,16.7,Zambia: share of people with electricity (%),ZMB 2000
+wb_electricity_access_annual,wb:ZMB,access_to_electricity,2024-01-01T00:00:00Z,53.6,Zambia: share of people with electricity (%),ZMB 2024
+wb_electricity_access_annual,wb:ZWE,access_to_electricity,2000-01-01T00:00:00Z,33.7,Zimbabwe: share of people with electricity (%),ZWE 2000
+wb_electricity_access_annual,wb:ZWE,access_to_electricity,2024-01-01T00:00:00Z,62.0,Zimbabwe: share of people with electricity (%),ZWE 2024
