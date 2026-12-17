@@ -3,7 +3,7 @@
 1. **Rows:** 988 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 969 figures: asked 358, in study 45, under agreement 369, in service 27, not stated 170; and 19 "none named".
    - Written internal under the data lock at 21:44 UTC (table138, mend 138). Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
-   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 576 right, 128 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-362). Every sentence of the extract that gave no row has been read too, every figure left out of a sentence that gave a row (166: 159 rightly, 7 of listed kinds, C940-337 to C940-339), and every row of chain 900's readers at least once (C940-312, C940-313).
+   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 576 right, 128 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-363). Every sentence of the extract that gave no row has been read too, every figure left out of a sentence that gave a row (166: 159 rightly, 7 of listed kinds, C940-337 to C940-339), and every row of chain 900's readers at least once (C940-312, C940-313).
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -36,6 +36,12 @@
    - (Q7) Fortis's 6-K of 1 August 2025 says of TEP's data-center customer: "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW". TEP's own filings give its ~300 MW agreement but not the 600 MW. Fortis's filings are read for Central Hudson only. In all, 23 figures are left out on this ground (C940-215): for TEP also "500 MW to 700 MW at a second site"; for ITC, a transmission company, Big Cedar's 1,600 MW in two phases of 800 MW, "another 1,600 MW" for the Big Cedar Load Expansion (6 May 2026) and a substation "to support 300 megawatts" (March 2026). Big Cedar's load is that of IPL's customers there, which Alliant's own filings report (1.9 GW of agreements). Should a parent's figure for a company that files its own reports be taken, named to that company? Default: no; it is a Known limit (C940-194).
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
+
+## 22:28 UTC
+
+- **C940-363, the 27 dropped sentences settled "mended" or "a row now", held on table138 (`runs/c940/probe_ids/mended_rows.py`, `mended_rows138.out`): all hold; no change.**
+  - C940-321 checked on table135 that each mended sentence gives the very figure its read named as missed; `settle_dropped.py`, run on table138 since, asks only whether the sentence gives some row. This probe lists each sentence's rows on table138 against C940-321's list.
+  - All 17 mended give their named figure: AES's 310 MW, Alliant's 2.1 GW and 370 MW, Ameren's 2.9, 5 and 6 GW (one sentence), Black Hills's "one gigawatt" and 600 MW, CMS's 200 MW and 230 MW, FirstEnergy's 3 GW, MDU's 350 MW, FPL's 12 GW, NiSource's 300 MW, PG&E's 10 GWs, Pinnacle West's 640 MW, PPL's 4 GW, PSE&G's 9,400 megawatts (the release's sentence; the slides' copy of that day is the listed Known limit) and WEC's 2.2 GWs. All 10 that are a row now give theirs: AES Ohio's 900 MW, Black Hills's 1.8 GW, CMS's 230 MW, Exelon's 18 GW and 6.5 GW, FirstEnergy's 14,365 MW and 11 GWs, PG&E's 40 MW, 4.6 GWs and 1.8 GWs. Mends 136 to 138 took none away.
 
 ## 22:27 UTC
 
