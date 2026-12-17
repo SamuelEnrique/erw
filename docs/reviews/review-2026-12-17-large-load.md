@@ -34,6 +34,25 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:17 UTC
+
+- **C940-177, eye read 56 (table113, seed 94056, `runs/c940/eye56/`): no change.**
+  - Kept rows: 53 of 60 right; 7 Known limits:
+    - Oncor's Batch Zero 27 GW (K9);
+    - Oncor's 2.6 GW "in 2023" (K15);
+    - CenterPoint's cumulative energization chart (K26);
+    - the merger deck's template text (K36);
+    - three NorthWestern slides whose state is not read (K31, K50, K57).
+    None not right, none not sure.
+  - Dropped sentences: 60 of 60 rightly left out, among them:
+    - repeats in the same document (CenterPoint's "these approximately 14 gigawatts", PPL's "if all 13 GW come online", Black Hills's 600 MW and 1.8 GW, Southern's 16 GW, Dominion's 10.4 GW ESA);
+    - generation and PPAs (AES's 2.2 GW of agreements with hyperscalers and 5.9 GW of PPAs, Xcel's 1,900 MW of clean energy resources, PNM's resources);
+    - thresholds (AEP's "25 MW or more", Evergy's 75 MW, NorthWestern's 5 to 49 MW, WEC's 500 MW VLC tariff);
+    - system forecasts (ERCOT's Permian 26.4 GW, Pinnacle West's GWh);
+    - Fortis's 500 to 700 MW second site (another Fortis company's, as in C940-143);
+    - PG&E's "Incremental Load 1,000 MW", an example in a slide on what new load does for bills.
+  - The sampler's own lists are kept beside the verdicts (`kept_60_sample.csv`, `dropped_60_sample.csv`).
+
 ## 16:15 UTC
 
 - **C940-176, Exelon, PG&E and FirstEnergy read (table113: 37, 48 and 177 rows); no change.** With these, every company's rows have been read whole (C940-165 to C940-176).

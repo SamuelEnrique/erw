@@ -18,6 +18,7 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 16:17 UTC (session 26023): eye read 56 on table113: kept 53/60 right, 7 Known limits; dropped 60/60; no change. Table113 waits for the lock. If this window stops here: write table113 by the same command with `runs/c940/table113` and "mends 85 to 113".
 - 16:15 UTC (session 26023): Exelon, PG&E and FirstEnergy read; every company now read whole (C940-165 to C940-176), no change. Table113 waits for the lock. If this window stops here: write table113 by the same command with `runs/c940/table113` and "mends 85 to 113".
 - 16:14 UTC (session 26023): the remaining 34 companies read whole; mend 112 (other load named before the sentence) and mend 113 (no kind on a "none named" row). Table113 built and verified (974 rows), NOT written (lock held). Next: FirstEnergy, PG&E and Exelon read whole. If this window stops here: write table113 by the same command with `runs/c940/table113` and "mends 85 to 113".
 - 16:10 UTC (session 26023): every Black Hills, Pinnacle West, PPL, AES and Alliant row read (57 groups, no change). Table111 waits for the lock. If this window stops here: write table111 by the same command with `runs/c940/table111` and "mends 85 to 111".
