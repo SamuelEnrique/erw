@@ -37,6 +37,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 20:37 UTC
+
+- **C940-311, eye read 107 (table133, seed 94107; `runs/c940/eye107/`), written before the settled verdicts were opened: no mend.**
+  - First pass (`kept_60_firstpass.csv`): 54 of 60 the same as the settled verdict. The 6 others were the reader's, each found on reading the row in full: 2 called not sure on a print cut short (Black Hills's "Includes 600 MW of data center pipeline" and Atlas Power's "Agreement Status: Letter of Intent (Existing transmission customer)", both right); 2 listed Known limits missed (DTE's "an additional 3-4 GW of new load", a range at its top; WEC's footnote "Microsoft/SE WI 3,200 MW"); 2 rows of AES's 310 MW called right, where Q6 is open.
+  - Kept rows after the full read: 47 right, 7 Known limits (CenterPoint's chart of cumulative energization and its Houston deck, CMS's and DTE's ranges at their top, WEC's Port Washington copies, WEC's Microsoft footnote), 6 not sure (Q4, Q6); each the settled verdict.
+  - Dropped sentences: 60 of 60 right. CenterPoint's "~68GW" (24 April 2025) and "~74GW" (24 July 2025) stand on a slide whose text gives them no label (the next words are "Logistics & Transport"); TXNM's "Two 150 MW ESAs" are in its approved resource plan, beside "a generation capacity of 910 MW".
+
 ## 20:35 UTC
 
 - **C940-310, Part F's check sheet on table133 against the one C940-181 read line by line on table113: every change by a recorded mend; no change made.** One figure a utility and stage, 116 then and 111 now (`docs/state/c940/part_f_check_sheet.csv` against `runs/c940/preview113/part_f_check_sheet.csv`):
