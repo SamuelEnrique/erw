@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 20:07 UTC
+
+- **C940-300, the table's edges (`runs/c940/outlier_scan.py`, `runs/c940/probe_ns/outlier_scan.out`; table132): no mend.**
+  - Every figure's MW matches its value and unit as written (MW or GW): no unit misread.
+  - The smallest and largest of each status are as their documents give them. Smallest: NorthWestern's "Phase 1 need of 5 megawatts", asked; Oncor's "Government: 4 requests totaling to 14MW" (two decks); ALLETE's 10 MW for ST Paper, under agreement; ConEd's 47 MW, not stated; FirstEnergy's "2024 Data Center Peak load 30MW", in service. Largest: Oncor's queue (298 GW), FirstEnergy's 117 GW of load studies, AEP's 84 GW "contracted loa", Oncor's 122 GW of forecast data (not stated, mend 52) and its 10 GW "already energized".
+  - Service years before the filing year or more than 15 years after: four, each as written. Ameren's "by 2045" (two filings) and Sempra's 26 GW "by 2040" are the documents' own years; Oncor's 2.6 GW "in 2023" is the Known limit of its slide of 2 April 2024.
+
 ## 20:06 UTC
 
 - **C940-299, eye read 99: the 45 rows of the generic reader no eye read had judged (table131; `runs/c940/eye99/`, drawn by `sample_eye.py --exclude-settled`); the settled verdicts again, on table132.**
