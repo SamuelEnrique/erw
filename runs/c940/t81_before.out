@@ -1,0 +1,16 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+______ TestMendEightyOne.test_additional_load_requests_of_a_figure_plus _______
+
+self = <test_session26020_c940_mend13.TestMendEightyOne testMethod=test_additional_load_requests_of_a_figure_plus>
+
+    def test_additional_load_requests_of_a_figure_plus(self):  # Black Hills's deck of 5 November 2025
+        r, _ = read(find("brighthorizon", "additional load requests of 2.5 GW+", filed="2025-11-05"))
+>       self.assertEqual(r["2.5"]["status"], "asked")
+                         ^^^^^^^^
+E       KeyError: '2.5'
+
+tests\test_session26020_c940_mend13.py:794: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendEightyOne::test_additional_load_requests_of_a_figure_plus
+1 failed, 1 passed, 133 deselected in 0.29s

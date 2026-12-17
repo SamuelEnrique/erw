@@ -1,5 +1,5 @@
-                                    1004  table rows
-                                     363  table rows, status asked
+                                    1005  table rows
+                                     364  table rows, status asked
                                       46  table rows, status in study
                                      369  table rows, status under agreement
                                       27  table rows, status in service
@@ -8,17 +8,17 @@
                                       57  utilities named in rows with a figure
                                       32  parents with rows
                                       30  rows filed 2022 or 2023
-                                     955  rows filed 2024 to 2026
-                                     783  rows of the generic reader
-                                     984  rows found again: yes
-                                     764  generic reader's rows found again in the kept text
+                                     956  rows filed 2024 to 2026
+                                     784  rows of the generic reader
+                                     985  rows found again: yes
+                                     765  generic reader's rows found again in the kept text
                                        0  generic reader's rows not found again
                                       19  parents, coverage state none named
                                        1  parents, coverage state not read
                                       32  parents, coverage state rows
                                        0  parents with quarters listed and not read
                                     3910  documents read
-                                    1639  figures not taken
+                                    1638  figures not taken
                                     none  Duke Energy Corp: asked
                                     none  Duke Energy Corp: in study
 7600 MW, filed 2026-05-05, Duke Energy Corp  Duke Energy Corp: under agreement
@@ -153,7 +153,7 @@
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      80  rounds of mends to the reader (mend_reader.py is round 1)
+                                      81  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
                                        7  rounds of mends not kept (the reader restored)
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
@@ -224,6 +224,7 @@
                                        0  mend 78: rows of table77 not in table78
                                        0  mend 79: rows of table78 not in table79
                                        1  mend 80: rows of table79 not in table80
+                                       0  mend 81: rows of table80 not in table81
                                        8  rows of chain 900's readers whose first id repeats (the validator's block)
                               none named  coverage state of Central Hudson Gas & Electric Corp
                                 not read  coverage state of El Paso Electric Co
@@ -292,4 +293,5 @@
                                        2  tests of mend 78
                                        2  tests of mend 79
                                        2  tests of mend 80
-                                     227  tests passed (chain 925's and 940's)
+                                       2  tests of mend 81
+                                     229  tests passed (chain 925's and 940's)

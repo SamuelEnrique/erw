@@ -788,5 +788,15 @@ class TestMendEighty(unittest.TestCase):  # session 26023, the "not load" figure
         self.assertNotIn("230", r)
 
 
+class TestMendEightyOne(unittest.TestCase):  # session 26023, the thresholds of sentences with rows (S1)
+    def test_additional_load_requests_of_a_figure_plus(self):  # Black Hills's deck of 5 November 2025
+        r, _ = read(find("brighthorizon", "additional load requests of 2.5 GW+", filed="2025-11-05"))
+        self.assertEqual(r["2.5"]["status"], "asked")
+
+    def test_a_threshold_in_parentheses_stays(self):  # Exelon's deck of 12 February 2026: Delaware's bill
+        _, skipped = read(find("exelon", "requiring large load customers (30+ GW)", filed="2026-02-12"))
+        self.assertEqual(skipped.get("30+ GW"), "a threshold, not load")
+
+
 if __name__ == "__main__":
     unittest.main()

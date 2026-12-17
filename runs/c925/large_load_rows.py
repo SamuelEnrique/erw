@@ -448,9 +448,12 @@ def is_load(words, before, after, prev=False):
     # for large load tariffs to customers with 25 MW", "a maximum monthly demand of 100 MW"
     if THRESH_GT.search(before) or THRESH_BAND.search(before) or THRESH_PAREN.search(before) or THRESH_WORD.search(before) \
             or THRESH_PLUS.match(after) or (EXTRA_LARGE.search(before) and re.match(r"\s*[.)]?\s*$", after)) \
-            or (re.match(r"\s*\+", after) and re.search(r"(?:requests?|stud(?:y|ies)|customers?|loads?) of\s*$", before, re.I)):
+            or (re.match(r"\s*\+", after) and re.search(r"(?:requests?|stud(?:y|ies)|customers?|loads?) of\s*$", before, re.I)
+                and not re.search(r"\badditional\s+(?:large[- ])?(?:load\s+)?requests?\s+of\s*$", before, re.I)):  # mend 81
         # session 26007: "future extra-large projects of over 25 MW." (APS, eye2 K30)
         return False, "a threshold, not load"
+    if re.search(r"\badditional\s+(?:large[- ])?load\s+requests?\s+of\s*(?:approximately\s+|about\s+|over\s+|~\s*)?$", before, re.I):
+        return True, ""  # session 26023 (mend 81): "additional load requests of 2.5 GW+", not the next bullet's "Generation"
     if re.search(r"\b(?:capacity )?requests? (?:over|above|exceeding|greater than)\s*$|\(\s*[<>]\s*$", before, re.I):  # 26023: any requests, "(<75MW)"
         return False, "a threshold, not load"  # session 26023 (eye7 K53, Portland)
     if re.search(r"(?:customers?|loads?|users?|facilit\w+|operations) (?:of )?(?:less|fewer|smaller) than\s*$", before, re.I):
