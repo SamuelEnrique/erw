@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:32 UTC
+
+- **C940-268, eye read 83 (table124, seed 94083, `runs/c940/eye83/`): no mend.**
+  - Kept rows: 52 of 60 right; 8 Known limits, each listed. WEC's Port Washington copies with no state (K1, K20, K21, K30, K35); CenterPoint's cumulative energization chart (K23); Oncor's "in 2023" of 2 April 2024 (K50, C940-54) and its chart of 3 March 2025 (K54).
+  - Right, read in full: Idaho Power's 2,000 MW of interest is from cryptocurrency mining, so not data centers (K2). DTE's "Additional Pipeline ~5 GW" (K11). Black Hills's "Approximately 500 megawatts of that demand", of a data-center pipeline "exceeding one gigawatt" in the sentence before (K45).
+  - Dropped sentences: 60 of 60 right. AES's "2.2 GW of long-term contracts for renewables or new data center load growth" is a mixed total, left out as decided (C940-242). The merger deck's "115+ GW of new generation" is generation.
+
 ## 18:31 UTC
 
 - **C940-267, the method note counts eye reads 64 to 82 (`runs/c940/probe_ns/eye_verdicts64_82.out`).** 19 draws, from 17:20 UTC (table117) to table124. Rows: of 1,140, 1,005 right, 128 Known limits, 6 not sure (Q6), 1 not right and mended (mend 123). Of the 128, 122 are charts or slides whose figures run together (FirstEnergy's 14,365 MW after a legend of two stage labels among them, C940-72), or slides and places naming no state. The other 6 took a state, company or kind from a neighbouring name on one slide: FirstEnergy's 30,000 MW of studies (2), NextEra's 130+ GW named to FPL (2), FPL's 8 GW and Black Hills's 3 GW+. The note says so. Sentences: of 1,140, 1,135 right, 4 Known limits (PG&E's deck of 24 April 2025), 1 not right and mended (mend 119). The note's new paragraph names no internal file. The method note's other counts were checked against table124: the 959 figures and the repeats are current.
