@@ -34,6 +34,20 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:15 UTC
+
+- **C940-146, rows of other load and service years read** (table96 as built):
+  - Rows read not data centers, or data centers and other load (`runs/c940/notdc_read.out`): 35.
+    - 34 are right:
+      - Oncor's industrial, crypto-mining, manufacturing, oil and gas, utility and government requests;
+      - Black Hills's 45 MW crypto-mining customer in Cheyenne (2022);
+      - CMS's pipelines and contracted load across data centers and manufacturing;
+      - CenterPoint's 12 GW of committed industrial load;
+      - Southern's contracts "with new data centers and other large load customers".
+    - One takes the next item's label, already Known limits (a slide's other column gives the kind): CMS's "New & Expanding Load YTD 2022 ~200 MW >80 agreements" reads not data centers from "Gotion Global EV Battery Manufacturer". Its stage stays not sure (C940-55).
+  - Service years before the filing year (`runs/c940/year_before_filing.out`): 1 row, Oncor's 2.6 GW of 2 April 2024 ("in 2023"), already Known limits (C940-72).
+  - Nothing to mend.
+
 ## 15:14 UTC
 
 - **C940-145, eye read 48** (table96 as built, seed 94048, the whole table; `runs/c940/eye48/`):
