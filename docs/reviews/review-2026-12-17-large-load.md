@@ -8,7 +8,7 @@
    - **Southern:** under agreement 20,000 (10-Q, 5 November 2026); no other stage.
 4. **Could not be read:**
    - El Paso Electric files nothing with the SEC from 2024.
-   - Fourteen commissions: Ohio, West Virginia, Wisconsin and Maryland (their robots files name ClaudeBot), Illinois and Iowa (all agents), Minnesota (its documents disallowed), Kentucky (Python clients), Florida (no robots file, script pages), Michigan (refuses this client), Wyoming (a session page) and Montana (its certificate fails). North Dakota and South Dakota allow, but the ERW holds none of their documents and they were not pressed.
+   - Sixteen commissions: Virginia (paused since 10 October), Ohio, West Virginia, Wisconsin and Maryland (their robots files name ClaudeBot), Illinois, Iowa and South Carolina's documents (all agents), Minnesota (its documents disallowed), Kentucky (Python clients), Florida (no robots file, script pages), Michigan (refuses this client), Wyoming (a session page) and Montana (its certificate fails). North Dakota and South Dakota allow, but the ERW holds none of their documents and they were not pressed.
    - New Jersey's document search refused its one form post.
    - Figures inside charts and images.
 5. **Waits for you** (each default holds after 24 hours):
@@ -17,6 +17,12 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 10:44 UTC
+
+- **C940-21, Part E, the last two states with figures:** after these, every state in the table has an entry in the sites sheet.
+  - Virginia is paused (`paused_sources.csv`) and not requested.
+  - South Carolina's document system disallows all agents. Its one figure in the table (8 GW) is FPL's, which the reader named to Dominion Energy South Carolina (eye7 K8; not mended).
 
 ## 10:41 UTC
 
