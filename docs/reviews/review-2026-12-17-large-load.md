@@ -40,7 +40,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## 22:22 UTC
 
 - **C940-361, eye read 135 (table138, seed 94135; `runs/c940/eye135/`), both sides read blind (`close.out`): no change; C940-360 corrected.**
-  - Kept, first pass: 60 of 60 as settled, the first blind read with no difference; after the full read 45 right, 9 Known limits, 6 not sure (Q4 5, Q6 1). The Known limits are CMS's two charts as the entry now names them (C940-360), CenterPoint's Houston deck and chart of cumulative energization, ERCOT's Batch Zero classes, WEC's Oracle footnote, FirstEnergy's +17,500MW and NextEra's 15 GW of large load hubs.
+  - Kept, first pass: 60 of 60 as settled, the first blind read with no difference; after the full read 45 right, 9 Known limits, 6 not sure (Q4 5, Q6 1). The Known limits are CMS's new-load chart of 30 October 2025 (its 450 MW and 900 MW, as the entry names them since C940-360), CenterPoint's Houston deck and chart of cumulative energization, ERCOT's Batch Zero classes, WEC's Oracle footnote, FirstEnergy's +17,500MW and NextEra's 15 GW of large load hubs.
   - Dropped, read blind: 58 of 60 as settled, both differences this pass's: Fortis's reports of ITC's 1,600 MW at Big Cedar (4 November 2025 and 6 May 2026), which the blind read took as Alliant's to give; the list holds them with Q7's default (C940-194, C940-215). After the full read: 58 right, 2 Known limits.
   - The same entry shows C940-360's new line was wrong: it named Fortis's reports of TEP alone, while 6 of the 9 sentences are ITC's. Corrected there.
   - Settled, unchanged: 751 rows; dropped, 607 sentences in 6,376 reads.
