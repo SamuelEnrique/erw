@@ -1,9 +1,12 @@
 # Chain 920, q1361: In how many states (DC counted) did homes pay a tenth or more for a kilowatt-hour of electricity in September 2026 than in September 2025?
-# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:31:38Z
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:38:01Z
 # Careful: EIA's average price of electricity to homes (residential revenue over residential sales, every charge on the bill), September of each year, dollars as paid; September 2026 is preliminary. A single month moves with the weather and with when a utility's new rates begin.
 # eia_retail_electricity_prices: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
 # eia_retail_electricity_prices: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
 # eia_retail_electricity_prices: Source: eia:electricity/retail-sales Electric Power Monthly: average retail price of electricity (retail-sales), https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a
+# eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_sales_monthly: Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/
 table,entity,variable,ts_utc,value,role,label
 eia_retail_electricity_prices,eia:retail_price:AK:RES,retail_price,2025-09-01T00:00:00Z,272.2,"Alaska: price to homes, September 2025 (USD/MWh)",AK 2025
 eia_retail_electricity_prices,eia:retail_price:AK:RES,retail_price,2026-09-01T00:00:00Z,280.0,"Alaska: price to homes, September 2026 (USD/MWh)",AK 2026
@@ -109,3 +112,24 @@ eia_retail_electricity_prices,eia:retail_price:WY:RES,retail_price,2025-09-01T00
 eia_retail_electricity_prices,eia:retail_price:WY:RES,retail_price,2026-09-01T00:00:00Z,149.6,"Wyoming: price to homes, September 2026 (USD/MWh)",WY 2026
 eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-09-01T00:00:00Z,180.5,"the US: price to homes, September 2025 (USD/MWh)",US 2025
 eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2026-09-01T00:00:00Z,181.7,"the US: price to homes, September 2026 (USD/MWh)",US 2026
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-01-01T00:00:00Z,159.2,"the US: price to homes, January 2025 (USD/MWh)",US 2025-01
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-02-01T00:00:00Z,164.0,"the US: price to homes, February 2025 (USD/MWh)",US 2025-02
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-03-01T00:00:00Z,170.3,"the US: price to homes, March 2025 (USD/MWh)",US 2025-03
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-04-01T00:00:00Z,172.0,"the US: price to homes, April 2025 (USD/MWh)",US 2025-04
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-05-01T00:00:00Z,173.3,"the US: price to homes, May 2025 (USD/MWh)",US 2025-05
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-06-01T00:00:00Z,174.4,"the US: price to homes, June 2025 (USD/MWh)",US 2025-06
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-07-01T00:00:00Z,173.9,"the US: price to homes, July 2025 (USD/MWh)",US 2025-07
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-08-01T00:00:00Z,175.7,"the US: price to homes, August 2025 (USD/MWh)",US 2025-08
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-09-01T00:00:00Z,180.5,"the US: price to homes, September 2025 (USD/MWh)",US 2025-09
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-10-01T00:00:00Z,179.5,"the US: price to homes, October 2025 (USD/MWh)",US 2025-10
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-11-01T00:00:00Z,177.7,"the US: price to homes, November 2025 (USD/MWh)",US 2025-11
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-12-01T00:00:00Z,171.1,"the US: price to homes, December 2025 (USD/MWh)",US 2025-12
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2026-01-01T00:00:00Z,174.5,"the US: price to homes, January 2026 (USD/MWh)",US 2026-01
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2026-02-01T00:00:00Z,176.5,"the US: price to homes, February 2026 (USD/MWh)",US 2026-02
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2026-03-01T00:00:00Z,186.0,"the US: price to homes, March 2026 (USD/MWh)",US 2026-03
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2026-04-01T00:00:00Z,188.6,"the US: price to homes, April 2026 (USD/MWh)",US 2026-04
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2026-05-01T00:00:00Z,184.4,"the US: price to homes, May 2026 (USD/MWh)",US 2026-05
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2026-06-01T00:00:00Z,183.5,"the US: price to homes, June 2026 (USD/MWh)",US 2026-06
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2026-07-01T00:00:00Z,183.1,"the US: price to homes, July 2026 (USD/MWh)",US 2026-07
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2026-08-01T00:00:00Z,181.6,"the US: price to homes, August 2026 (USD/MWh)",US 2026-08
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2026-09-01T00:00:00Z,181.7,"the US: price to homes, September 2026 (USD/MWh)",US 2026-09

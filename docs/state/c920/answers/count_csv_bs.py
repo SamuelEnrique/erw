@@ -180,6 +180,36 @@ def q1361():
             put("q1361", f"run_count_{y}", sum(1 for s in STATES51 if pct(p[(s, f"{y}-09")], p[(s, f"{int(y) - 1}-09")]) >= 10))
 
 
+    for y in ("2025", "2026"):
+        for m in range(1, 13):
+            k, k0 = f"{y}-{m:02d}", f"{int(y) - 1}-{m:02d}"
+            if ("US", k) in p and ("US", k0) in p:
+                put("q1361", f"us_yoy_{k}", pct(p[("US", k)], p[("US", k0)]))
+            if y == "2026" and m <= 9:
+                put("q1361", f"count10_{k}", sum(1 for s in STATES51 if (s, k) in p and (s, k0) in p and pct(p[(s, k)], p[(s, k0)]) >= 10))
+    sales = {}
+    for r in rows("eia_retail_sales_monthly"):
+        a = r["entity"].split(":")
+        if len(a) == 4 and a[1] == "retail_sales" and a[3] == "RES" and flt(r["value"]) is not None:
+            sales[(a[2], r["ts_utc"][:7])] = float(r["value"])
+
+    def twelve(s, y):
+        ks = [f"{int(y) - 1}-{m:02d}" for m in range(10, 13)] + [f"{y}-{m:02d}" for m in range(1, 10)]
+        if all((s, k) in p and (s, k) in sales for k in ks):
+            return sum(p[(s, k)] * sales[(s, k)] for k in ks) / sum(sales[(s, k)] for k in ks)
+    for y in ("2025", "2026"):
+        st = [s for s in STATES51 if twelve(s, y) and twelve(s, str(int(y) - 1))]
+        c = {s: pct(twelve(s, y), twelve(s, str(int(y) - 1))) for s in st}
+        put("q1361", f"twelve_held_{y}", len(st)); put("q1361", f"twelve_count10_{y}", sum(1 for s in st if c[s] >= 10))
+        put("q1361", f"twelve_list10_{y}", " ".join(sorted(s for s in st if c[s] >= 10))); put("q1361", f"twelve_fell_{y}", " ".join(sorted(s for s in st if c[s] < 0)))
+        put("q1361", f"twelve_us_{y}", pct(twelve("US", y), twelve("US", str(int(y) - 1))))
+        if y == "2026":
+            put("q1361", "twelve_missing_2026", " ".join(s for s in STATES51 if s not in st))
+            for s in ("OH", "DC", "PA", "VA", "MD", "NY", "CT", "NV"):
+                if s in c:
+                    put("q1361", f"twelve_{s}", c[s])
+
+
 def q1362():
     g = {}
     for r in rows("eia_gas_prices_state_monthly"):
@@ -306,6 +336,14 @@ def q1368():
         elif r > 0:
             hit.append(b); put("q1368", f"{b}_pct", r); put("q1368", f"{b}_winter_day", top(w))
     put("q1368", "held", len(held)); put("q1368", "count", len(hit)); put("q1368", "list", " ".join(hit))
+    for y in range(2019, 2026):
+        w = month_days(f"{y}-12") + month_days(f"{y + 1}-01") + month_days(f"{y + 1}-02"); sm = month_days(f"{y}-06") + month_days(f"{y}-07") + month_days(f"{y}-08")
+        hd = [b for b in bas if b != "US48" and all((b, x) in d for x in w + sm)]
+        ws = {b: max(d[(b, x)] for x in w) for b in hd + ["US48"]}; ss = {b: max(d[(b, x)] for x in sm) for b in hd + ["US48"]}
+        big = [b for b in hd if ss[b] >= 100000]
+        put("q1368", f"run_held_{y}", len(hd)); put("q1368", f"run_count_{y}", sum(1 for b in hd if ws[b] > ss[b]))
+        put("q1368", f"run_big_held_{y}", len(big)); put("q1368", f"run_big_list_{y}", " ".join(b for b in big if ws[b] > ss[b]))
+        put("q1368", f"run_us48_pct_{y}", pct(ws["US48"], ss["US48"]))
 
 
 # ---------------- BS3. Power cuts

@@ -1,5 +1,5 @@
 # Chain 920, q1365: In how many weeks of 2026 to 7 December did a gallon of regular gasoline cost Americans less than $3, against the same weeks of 2025?
-# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:31:38Z
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:38:01Z
 # Careful: EIA's weekly US price of regular gasoline, all formulations, dollars a gallon as paid, taxes included; the survey Mondays of 2026 to 7 December, of 2025 to 8 December and of 2024 to 9 December.
 # eia_regional_retail_fuel_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # eia_regional_retail_fuel_prices: Retrieved: 20261216T085310Z (UTC) by warehouse/connectors/eia_board.py

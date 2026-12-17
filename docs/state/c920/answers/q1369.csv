@@ -1,5 +1,5 @@
 # Chain 920, q1369: At how many utilities with 100,000 customers or more did the average customer go without power for a full day (24 hours) or more in 2024, counting major storms, against 2025?
-# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:31:38Z
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:38:01Z
 # Careful: EIA-861's reliability reports under the IEEE standard: minutes a customer went without power in the year, major event days (large storms) counted, each utility's states weighted by its customers there; utilities with 100,000 customers or more under the standard; a full day is 1,440 minutes. Utilities that report under another standard or none are not counted. Puerto Rico's utility is among them.
 # eia861_utility_reliability: Retrieved: 20261023T004410Z (UTC) by warehouse/connectors/eia861_reliability.py (the zips as saved by earlier runs)
 # eia861_utility_reliability: Source: eia:eia861:reliability U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Reliability_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

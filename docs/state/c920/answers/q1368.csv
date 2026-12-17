@@ -1,5 +1,5 @@
 # Chain 920, q1368: At how many of the grid operators EIA reports was the busiest day of the winter of 2025 to 2026 (December to February) busier than the busiest day of the summer of 2025 (June to August)?
-# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:31:38Z
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:38:01Z
 # Careful: EIA-930's daily demand, MWh over the day: each operator's busiest day of December 2025 to February 2026 against its busiest of June to August 2025; operators holding every day of both. A day's total, not the peak hour.
 # eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # eia930_daily_demand: Retrieved: 20261216T090300Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (332 rows pulled this run and merged; the earlier days as the earlier runs wrote them)
@@ -53,3 +53,17 @@ eia930_daily_demand,eia930:TVA,demand_mwh,2026-01-31T00:00:00Z,713944.0,"the Ten
 eia930_daily_demand,eia930:TVA,demand_mwh,2025-07-30T00:00:00Z,620527.0,"the Tennessee Valley Authority: busiest day, June to August 2025 (MWh)",TVA summer
 eia930_daily_demand,eia930:US48,demand_mwh,2026-01-27T00:00:00Z,14499670.0,"the lower 48: busiest day, December 2025 to February 2026 (MWh)",US48 winter
 eia930_daily_demand,eia930:US48,demand_mwh,2025-07-29T00:00:00Z,15349589.0,"the lower 48: busiest day, June to August 2025 (MWh)",US48 summer
+eia930_daily_demand,eia930:US48,demand_mwh,2020-01-21T00:00:00Z,12171086.0,"the lower 48: busiest day, winter 2019 to 2020 (MWh)",US48 winter 2019
+eia930_daily_demand,eia930:US48,demand_mwh,2019-07-19T00:00:00Z,14183758.0,"the lower 48: busiest day, summer 2019 (MWh)",US48 summer 2019
+eia930_daily_demand,eia930:US48,demand_mwh,2021-02-15T00:00:00Z,12611260.0,"the lower 48: busiest day, winter 2020 to 2021 (MWh)",US48 winter 2020
+eia930_daily_demand,eia930:US48,demand_mwh,2020-07-20T00:00:00Z,13690970.0,"the lower 48: busiest day, summer 2020 (MWh)",US48 summer 2020
+eia930_daily_demand,eia930:US48,demand_mwh,2022-01-21T00:00:00Z,13026840.0,"the lower 48: busiest day, winter 2021 to 2022 (MWh)",US48 winter 2021
+eia930_daily_demand,eia930:US48,demand_mwh,2021-08-12T00:00:00Z,14192700.0,"the lower 48: busiest day, summer 2021 (MWh)",US48 summer 2021
+eia930_daily_demand,eia930:US48,demand_mwh,2022-12-24T00:00:00Z,14024834.0,"the lower 48: busiest day, winter 2022 to 2023 (MWh)",US48 winter 2022
+eia930_daily_demand,eia930:US48,demand_mwh,2022-07-20T00:00:00Z,14798640.0,"the lower 48: busiest day, summer 2022 (MWh)",US48 summer 2022
+eia930_daily_demand,eia930:US48,demand_mwh,2024-01-17T00:00:00Z,14282931.0,"the lower 48: busiest day, winter 2023 to 2024 (MWh)",US48 winter 2023
+eia930_daily_demand,eia930:US48,demand_mwh,2023-07-27T00:00:00Z,14768579.0,"the lower 48: busiest day, summer 2023 (MWh)",US48 summer 2023
+eia930_daily_demand,eia930:US48,demand_mwh,2025-01-21T00:00:00Z,15145540.0,"the lower 48: busiest day, winter 2024 to 2025 (MWh)",US48 winter 2024
+eia930_daily_demand,eia930:US48,demand_mwh,2024-07-15T00:00:00Z,14842467.0,"the lower 48: busiest day, summer 2024 (MWh)",US48 summer 2024
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-27T00:00:00Z,14499670.0,"the lower 48: busiest day, winter 2025 to 2026 (MWh)",US48 winter 2025
+eia930_daily_demand,eia930:US48,demand_mwh,2025-07-29T00:00:00Z,15349589.0,"the lower 48: busiest day, summer 2025 (MWh)",US48 summer 2025

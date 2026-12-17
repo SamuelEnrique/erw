@@ -235,6 +235,36 @@ def main():
     for y in range(2019, 2027):
         if all((s, f"{y}-09") in RP and (s, f"{y - 1}-09") in RP for s in ST51):
             set_("q1361", f, f"run_count_{y}", sum(1 for s in ST51 if pc(RP[(s, f"{y}-09")], RP[(s, f"{y - 1}-09")]) >= 10))
+    for y in (2025, 2026):
+        for m in range(1, 13):
+            k, k0 = f"{y}-{m:02d}", f"{y - 1}-{m:02d}"
+            if ("US", k) in RP and ("US", k0) in RP:
+                set_("q1361", f, f"us_yoy_{k}", pc(RP[("US", k)], RP[("US", k0)]))
+                CSVROWS["q1361"].append(row(T, "eia:retail_price:US:RES", "retail_price", f"{k}-01T00:00:00Z", RP[("US", k)], f"the US: price to homes, {MONTH[m - 1]} {y} (USD/MWh)", f"US {k}"))
+            if y == 2026 and m <= 9:
+                set_("q1361", f, f"count10_{k}", sum(1 for s in ST51 if (s, k) in RP and (s, k0) in RP and pc(RP[(s, k)], RP[(s, k0)]) >= 10))
+    T2 = "eia_retail_sales_monthly"
+    sl = read(T2, usecols=SER); sl = sl[sl.entity.str.match(r"^eia:retail_sales:[A-Z]{2}:RES$")].copy(); sl["v"] = num(sl.value); sl = sl[sl.v.notna()]
+    sl["s"] = sl.entity.str.split(":").str[2]; sl["ym"] = sl.ts_utc.str[:7]
+    m_ = sl.merge(d[["s", "ym", "v"]].rename(columns={"v": "price"}), on=["s", "ym"])
+    m_["y"] = (m_.ym.str[:4].astype(int) + (m_.ym.str[5:7].astype(int) >= 10)).astype(str)
+    m_["rev"] = m_.price * m_.v
+    g = m_.groupby(["s", "y"]).agg(rev=("rev", "sum"), mwh=("v", "sum"), n=("v", "size"))
+    tw = {k: float(r_.rev / r_.mwh) for k, r_ in g.iterrows() if r_.n == 12}
+    for y in ("2025", "2026"):
+        y0 = str(int(y) - 1)
+        st = [s for s in ST51 if (s, y) in tw and (s, y0) in tw]
+        c = {s: pc(tw[(s, y)], tw[(s, y0)]) for s in st}
+        set_("q1361", f, f"twelve_held_{y}", len(st)); set_("q1361", f, f"twelve_count10_{y}", sum(1 for s in st if c[s] >= 10))
+        set_("q1361", f, f"twelve_list10_{y}", " ".join(sorted(s for s in st if c[s] >= 10))); set_("q1361", f, f"twelve_fell_{y}", " ".join(sorted(s for s in st if c[s] < 0)))
+        set_("q1361", f, f"twelve_us_{y}", pc(tw[("US", y)], tw[("US", y0)]))
+        if y == "2026":
+            set_("q1361", f, "twelve_missing_2026", " ".join(s for s in ST51 if s not in st))
+            for s in ("OH", "DC", "PA", "VA", "MD", "NY", "CT", "NV"):
+                if s in c:
+                    set_("q1361", f, f"twelve_{s}", c[s])
+    if T2 not in A["q1361"]["tables"]:
+        A["q1361"]["tables"].append(T2)
     A["q1361"]["sentence"] = (f"Homes paid a tenth or more for a kilowatt-hour in September 2026 than in September 2025 in {f['count']} of the {f['held']} states and DC "
                               f"({nm(f['list'])}, Hawaii the most, +{f['HI_pct']:.1f}%), and less in {f['count_fell']} ({nm(f['list_fell'])}); the country paid "
                               f"{f['us_2026'] / 10:.2f} cents against {f['us_2025'] / 10:.2f} (+{f['us_pct']:.1f}%). In September 2022 the count had been "
@@ -401,6 +431,16 @@ def main():
         set_("q1368", f, f"{b}_pct", pc(rr[b][1], rr[b][3])); set_("q1368", f, f"{b}_winter_day", rr[b][0])
     set_("q1368", f, "us48_pct", pc(rr["US48"][1], rr["US48"][3])); set_("q1368", f, "us48_winter_day", rr["US48"][0]); set_("q1368", f, "us48_summer_day", rr["US48"][2])
     set_("q1368", f, "held", len(held)); set_("q1368", f, "count", len(hit)); set_("q1368", f, "list", " ".join(hit))
+    for y in range(2019, 2026):
+        w_ = mdays(f"{y}-12") + mdays(f"{y + 1}-01") + mdays(f"{y + 1}-02"); s_ = mdays(f"{y}-06") + mdays(f"{y}-07") + mdays(f"{y}-08")
+        hd = [b for b in bas if all((b, x) in DD for x in w_ + s_)]
+        ws = {b: max(DD[(b, x)] for x in w_) for b in hd + ["US48"]}; ss = {b: max(DD[(b, x)] for x in s_) for b in hd + ["US48"]}
+        lg = [b for b in hd if ss[b] >= 100000]
+        set_("q1368", f, f"run_held_{y}", len(hd)); set_("q1368", f, f"run_count_{y}", sum(1 for b in hd if ws[b] > ss[b]))
+        set_("q1368", f, f"run_big_held_{y}", len(lg)); set_("q1368", f, f"run_big_list_{y}", " ".join(b for b in lg if ws[b] > ss[b]))
+        set_("q1368", f, f"run_us48_pct_{y}", pc(ws["US48"], ss["US48"]))
+        CSVROWS["q1368"] += [row(T, "eia930:US48", "demand_mwh", f"{first_max({x: DD[('US48', x)] for x in w_})}T00:00:00Z", ws["US48"], f"the lower 48: busiest day, winter {y} to {y + 1} (MWh)", f"US48 winter {y}"),
+                             row(T, "eia930:US48", "demand_mwh", f"{first_max({x: DD[('US48', x)] for x in s_})}T00:00:00Z", ss["US48"], f"the lower 48: busiest day, summer {y} (MWh)", f"US48 summer {y}")]
     big = [b for b in ("ERCO", "PJM", "MISO", "SWPP", "TVA", "SOCO", "DUK", "BPAT") if b in hit]
     A["q1368"]["sentence"] = (f"The busiest day of the winter of 2025 to 2026 was busier than the busiest day of the summer of 2025 at {f['count']} of the "
                               f"{f['held']} grid operators held, among them {bn(big)}; for the lower 48 as a whole winter's busiest day "

@@ -4,6 +4,15 @@ q1361 ID_pct: route 2 15.120000000000001  route 1 15.120000000000001  equal
 q1361 ME_pct: route 2 12.230989956958371  route 1 12.230989956958371  equal
 q1361 SD_pct: route 2 11.103542234332409  route 1 11.103542234332409  equal
 q1361 count: route 2 4  route 1 4  equal
+q1361 count10_2026-01: route 2 20  route 1 20  equal
+q1361 count10_2026-02: route 2 20  route 1 20  equal
+q1361 count10_2026-03: route 2 20  route 1 20  equal
+q1361 count10_2026-04: route 2 18  route 1 18  equal
+q1361 count10_2026-05: route 2 12  route 1 12  equal
+q1361 count10_2026-06: route 2 9  route 1 9  equal
+q1361 count10_2026-07: route 2 14  route 1 14  equal
+q1361 count10_2026-08: route 2 10  route 1 10  equal
+q1361 count10_2026-09: route 2 4  route 1 4  equal
 q1361 count_fell: route 2 9  route 1 9  equal
 q1361 held: route 2 51  route 1 51  equal
 q1361 list: route 2 'HI ID ME SD'  route 1 'HI ID ME SD'  equal
@@ -18,9 +27,49 @@ q1361 run_count_2023: route 2 9  route 1 9  equal
 q1361 run_count_2024: route 2 8  route 1 8  equal
 q1361 run_count_2025: route 2 11  route 1 11  equal
 q1361 run_count_2026: route 2 4  route 1 4  equal
+q1361 twelve_CT: route 2 -9.164089447451474  route 1 -9.164089447451474  equal
+q1361 twelve_DC: route 2 18.16461353602532  route 1 18.16461353602532  equal
+q1361 twelve_MD: route 2 11.713851792530194  route 1 11.713851792530194  equal
+q1361 twelve_NV: route 2 -0.18546754903802087  route 1 -0.18546754903802087  equal
+q1361 twelve_NY: route 2 10.815331562181619  route 1 10.815331562181619  equal
+q1361 twelve_OH: route 2 11.50856994300029  route 1 11.50856994300029  equal
+q1361 twelve_PA: route 2 11.896248345075922  route 1 11.896248345075922  equal
+q1361 twelve_VA: route 2 11.426991395366247  route 1 11.426991395366247  equal
+q1361 twelve_count10_2025: route 2 3  route 1 3  equal
+q1361 twelve_count10_2026: route 2 11  route 1 11  equal
+q1361 twelve_fell_2025: route 2 'CA HI NV'  route 1 'CA HI NV'  equal
+q1361 twelve_fell_2026: route 2 'CT NV'  route 1 'CT NV'  equal
+q1361 twelve_held_2025: route 2 51  route 1 51  equal
+q1361 twelve_held_2026: route 2 49  route 1 49  equal
+q1361 twelve_list10_2025: route 2 'DC IL NJ'  route 1 'DC IL NJ'  equal
+q1361 twelve_list10_2026: route 2 'DC HI ID MD ME NH NY OH PA VA WA'  route 1 'DC HI ID MD ME NH NY OH PA VA WA'  equal
+q1361 twelve_missing_2026: route 2 'CO NM'  route 1 'CO NM'  equal
+q1361 twelve_us_2025: route 2 4.286173398194459  route 1 4.286173398194504  equal
+q1361 twelve_us_2026: route 2 5.906816968281081  route 1 5.906816968281081  equal
 q1361 us_2025: route 2 180.5  route 1 180.5  equal
 q1361 us_2026: route 2 181.7  route 1 181.7  equal
 q1361 us_pct: route 2 0.6648199445983272  route 1 0.6648199445983272  equal
+q1361 us_yoy_2025-01: route 2 3.3095392602206397  route 1 3.3095392602206397  equal
+q1361 us_yoy_2025-02: route 2 1.8633540372670732  route 1 1.8633540372670732  equal
+q1361 us_yoy_2025-03: route 2 2.159568086382735  route 1 2.159568086382735  equal
+q1361 us_yoy_2025-04: route 2 2.016607354685651  route 1 2.016607354685651  equal
+q1361 us_yoy_2025-05: route 2 5.670731707317089  route 1 5.670731707317089  equal
+q1361 us_yoy_2025-06: route 2 6.4713064713064705  route 1 6.4713064713064705  equal
+q1361 us_yoy_2025-07: route 2 4.632972322503015  route 1 4.632972322503015  equal
+q1361 us_yoy_2025-08: route 2 5.843373493975901  route 1 5.843373493975901  equal
+q1361 us_yoy_2025-09: route 2 7.312722948870398  route 1 7.312722948870398  equal
+q1361 us_yoy_2025-10: route 2 5.0321825629022765  route 1 5.0321825629022765  equal
+q1361 us_yoy_2025-11: route 2 5.459940652818984  route 1 5.459940652818984  equal
+q1361 us_yoy_2025-12: route 2 5.16287645974185  route 1 5.16287645974185  equal
+q1361 us_yoy_2026-01: route 2 9.610552763819102  route 1 9.610552763819102  equal
+q1361 us_yoy_2026-02: route 2 7.621951219512191  route 1 7.621951219512191  equal
+q1361 us_yoy_2026-03: route 2 9.219025249559598  route 1 9.219025249559598  equal
+q1361 us_yoy_2026-04: route 2 9.651162790697665  route 1 9.651162790697665  equal
+q1361 us_yoy_2026-05: route 2 6.405077899596079  route 1 6.405077899596079  equal
+q1361 us_yoy_2026-06: route 2 5.2178899082568675  route 1 5.2178899082568675  equal
+q1361 us_yoy_2026-07: route 2 5.290396779758466  route 1 5.290396779758466  equal
+q1361 us_yoy_2026-08: route 2 3.3579965850882187  route 1 3.3579965850882187  equal
+q1361 us_yoy_2026-09: route 2 0.6648199445983272  route 1 0.6648199445983272  equal
 q1362 count: route 2 26  route 1 26  equal
 q1362 count_above_2025: route 2 33  route 1 33  equal
 q1362 held: route 2 36  route 1 36  equal
@@ -192,6 +241,41 @@ q1368 TVA_winter_day: route 2 '2026-01-31'  route 1 '2026-01-31'  equal
 q1368 count: route 2 23  route 1 23  equal
 q1368 held: route 2 48  route 1 48  equal
 q1368 list: route 2 'AECI AVA BPAT CHPD CPLE CPLW DOPD DUK ERCO FMPP FPC GVL JEA LGEE NWMT PSEI SCL SEC SOCO TAL TEC TPWR TVA'  route 1 'AECI AVA BPAT CHPD CPLE CPLW DOPD DUK ERCO FMPP FPC GVL JEA LGEE NWMT PSEI SCL SEC SOCO TAL TEC TPWR TVA'  equal
+q1368 run_big_held_2019: route 2 21  route 1 21  equal
+q1368 run_big_held_2020: route 2 21  route 1 21  equal
+q1368 run_big_held_2021: route 2 20  route 1 20  equal
+q1368 run_big_held_2022: route 2 20  route 1 20  equal
+q1368 run_big_held_2023: route 2 21  route 1 21  equal
+q1368 run_big_held_2024: route 2 21  route 1 21  equal
+q1368 run_big_held_2025: route 2 20  route 1 20  equal
+q1368 run_big_list_2019: route 2 'BPAT TVA'  route 1 'BPAT TVA'  equal
+q1368 run_big_list_2020: route 2 'BPAT ERCO LGEE MISO SWPP TVA'  route 1 'BPAT ERCO LGEE MISO SWPP TVA'  equal
+q1368 run_big_list_2021: route 2 'BPAT CPLE DUK ERCO FPC TVA'  route 1 'BPAT CPLE DUK ERCO FPC TVA'  equal
+q1368 run_big_list_2022: route 2 'BPAT CPLE DUK ERCO FPC LGEE PJM SOCO TVA'  route 1 'BPAT CPLE DUK ERCO FPC LGEE PJM SOCO TVA'  equal
+q1368 run_big_list_2023: route 2 'BPAT CPLE DUK ERCO LGEE PJM SOCO SWPP TVA WACM'  route 1 'BPAT CPLE DUK ERCO LGEE PJM SOCO SWPP TVA WACM'  equal
+q1368 run_big_list_2024: route 2 'BPAT CPLE DUK ERCO FPC LGEE MISO PJM SOCO TVA'  route 1 'BPAT CPLE DUK ERCO FPC LGEE MISO PJM SOCO TVA'  equal
+q1368 run_big_list_2025: route 2 'BPAT CPLE DUK ERCO FPC LGEE SOCO TVA'  route 1 'BPAT CPLE DUK ERCO FPC LGEE SOCO TVA'  equal
+q1368 run_count_2019: route 2 17  route 1 17  equal
+q1368 run_count_2020: route 2 23  route 1 23  equal
+q1368 run_count_2021: route 2 17  route 1 17  equal
+q1368 run_count_2022: route 2 28  route 1 28  equal
+q1368 run_count_2023: route 2 24  route 1 24  equal
+q1368 run_count_2024: route 2 27  route 1 27  equal
+q1368 run_count_2025: route 2 23  route 1 23  equal
+q1368 run_held_2019: route 2 51  route 1 51  equal
+q1368 run_held_2020: route 2 53  route 1 53  equal
+q1368 run_held_2021: route 2 53  route 1 53  equal
+q1368 run_held_2022: route 2 52  route 1 52  equal
+q1368 run_held_2023: route 2 51  route 1 51  equal
+q1368 run_held_2024: route 2 51  route 1 51  equal
+q1368 run_held_2025: route 2 48  route 1 48  equal
+q1368 run_us48_pct_2019: route 2 -14.189977014554255  route 1 -14.189977014554255  equal
+q1368 run_us48_pct_2020: route 2 -7.886292936146965  route 1 -7.886292936146965  equal
+q1368 run_us48_pct_2021: route 2 -8.21450463970914  route 1 -8.21450463970914  equal
+q1368 run_us48_pct_2022: route 2 -5.228899412378429  route 1 -5.228899412378429  equal
+q1368 run_us48_pct_2023: route 2 -3.2883867838605196  route 1 -3.2883867838605196  equal
+q1368 run_us48_pct_2024: route 2 2.0419314390256016  route 1 2.0419314390256016  equal
+q1368 run_us48_pct_2025: route 2 -5.537079852756966  route 1 -5.537079852756966  equal
 q1368 us48_pct: route 2 -5.537079852756966  route 1 -5.537079852756966  equal
 q1368 us48_summer_day: route 2 '2025-07-29'  route 1 '2025-07-29'  equal
 q1368 us48_winter_day: route 2 '2026-01-27'  route 1 '2026-01-27'  equal
@@ -396,4 +480,4 @@ q1380 most_fall: route 2 'LV'  route 1 'LV'  equal
 q1380 most_fall_pct: route 2 -10.198606811145517  route 1 -10.198606811145517  equal
 q1380 most_rise: route 2 'SI'  route 1 'SI'  equal
 q1380 most_rise_pct: route 2 32.0100601484046  route 1 32.0100601484046  equal
-398 figures recounted, 0 differ
+482 figures recounted, 0 differ

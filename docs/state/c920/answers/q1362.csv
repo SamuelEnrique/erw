@@ -1,5 +1,5 @@
 # Chain 920, q1362: In how many states did homes pay more for natural gas from January to July 2026 than in the same months of 2022, the year of the last price spike?
-# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:31:38Z
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:38:01Z
 # Careful: EIA's price of natural gas delivered to homes by state, dollars a thousand cubic feet, as paid; the plain mean of the seven months January to July, because the table holds no volumes to weight them (EIA's own yearly price is weighted, and winter months weigh most). States with every month of both years; a month EIA withholds has no row.
 # eia_gas_prices_state_monthly: Retrieved: 20261021T201723Z (UTC) by warehouse/connectors/eia_gas_prices_state.py; 0 requests of 30
 # eia_gas_prices_state_monthly: Source: eia:natural-gas/pri/sum U.S. Energy Information Administration, Natural Gas Monthly, prices by state (API v2, route natural-gas/pri/sum), https://www.eia.gov/naturalgas/monthly/

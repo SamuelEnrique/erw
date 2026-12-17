@@ -1,5 +1,5 @@
 # Chain 920, q1366: At how many of the grid operators EIA reports was Christmas Day the least-used day of December, in each year from 2019 to 2025?
-# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:31:38Z
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:38:01Z
 # Careful: EIA-930's daily demand of each balancing authority, MWh over the day; operators holding every day of December that year; EIA's regions and the lower 48 are sums and are left out of the count, and the lower 48 is given beside. A day's total is the sum of the operator's hours, as EIA reports them.
 # eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # eia930_daily_demand: Retrieved: 20261216T090300Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (332 rows pulled this run and merged; the earlier days as the earlier runs wrote them)
