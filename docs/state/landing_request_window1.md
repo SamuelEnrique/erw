@@ -1764,3 +1764,11 @@ else written.
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-61 | `wip/c940-large-load` at 824c34903 or later | The same docs as C940-60 (which this row replaces), now on table123, with reviews C940-131 to C940-254 (eye reads 45 to 76; mends 85 to 123; probes of each column) and the method note's sentences since | chain 925's and 940's 322 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 124, under `lock.py run` at 18:22:22 to 18:22:45
+UTC: table124, 978 rows (the same rows as table123; the header now gives the documents' fetch times), 738 found
+again, PASS; sha256 in `runs/c940/table124.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-62 | `wip/c940-large-load` at a0de78566 or later | The same docs as C940-61 (which this row replaces), now on table124, with reviews C940-255 and C940-256 (eye read 77; mend 124) and the method note's sentence on fetch times | chain 925's and 940's 324 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
