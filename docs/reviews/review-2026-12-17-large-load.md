@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:15 UTC
+
+- **C940-253, eye read 76 (table123, seed 94076, `runs/c940/eye76/`): no mend.**
+  - Kept rows: 53 of 60 right; 7 Known limits, each listed. WEC's Port Washington copies with no state (K14, K53); the merger deck's template text (K23, K38); CMS's pipeline chart (K43); a NorthWestern slide naming no state (K45); Oncor's 5.2 GW of medium load forecast (K46), left as it was in C940-24.
+  - Right, read in full: NorthWestern's 1,250 MW with no state (K2, as C940-234 found); MDU's second 50 MW of 7 May 2026, under agreement, the first being its own row in service (K44); CenterPoint's 57 GW of interconnection requests on a slide naming no state (K17); DTE's 1 GW Google agreement, "contracts submitted to MPSC" (K37).
+  - Dropped sentences: 60 of 60 right. FirstEnergy's West Virginia "data center demand (contracted + pipeline)" of 4.3 GW is a total of two stages; Orange and Rockland's 1,600 MW is a projected peak; Fortis's reports of other companies' figures are Q7.
+
 ## 18:13 UTC
 
 - **C940-252, a figure in two documents of one filing (`runs/c940/exhibit_pairs.py`, `runs/c940/probe_ns/exhibit_pairs123.out`, table123): 28 figures in 16 filings, 56 rows; as decided; the method note now says it.** A release and its slides filed as two exhibits of one 8-K each give a row (Black Hills's 3 GW and 600 MW, DTE's 1.4 GW, FirstEnergy's strategic deck and fact book, Oncor's in Sempra's release and slides): the repeat rule joins copies within a document only, for every parent (as eye read 61 found, C940-198). Sempra 11, FirstEnergy 6, Black Hills 4, DTE 3, NorthWestern 2, Dominion 1, Portland 1. The method's "Not a sum" paragraph named only a 10-Q and its release; it now names the two exhibits and the count.
