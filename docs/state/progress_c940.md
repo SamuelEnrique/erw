@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 23:25 UTC: C940-395: the read frames on table138, all read and settled (751 rows, 580 sentences, 166 figures beside rows). If this window stops here: table138 is written; landing rows C940-70 to C940-81 requested (C940-390 on, not yet in a row); Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next: `bash runs/c940/eye_draw.sh 160`, closed by close_eye.py) on table138.
 - 23:24 UTC: C940-394: eye read 159, kept 59/60, dropped 60/60. If this window stops here: table138 is written; landing rows C940-70 to C940-81 requested (C940-390 on, not yet in a row); Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next: `bash runs/c940/eye_draw.sh 160`, closed by close_eye.py) on table138.
 - 23:23 UTC: C940-393: eye read 158, kept 58/60, dropped 60/60. If this window stops here: table138 is written; landing rows C940-70 to C940-81 requested (C940-390 on, not yet in a row); Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next: `bash runs/c940/eye_draw.sh 159`, closed by close_eye.py) on table138.
 - 23:22 UTC: C940-392: eye read 157, kept 56/60, dropped 60/60. If this window stops here: table138 is written; landing rows C940-70 to C940-81 requested (C940-390 on, not yet in a row); Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next: `bash runs/c940/eye_draw.sh 158`, closed by close_eye.py) on table138.
