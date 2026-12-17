@@ -369,8 +369,9 @@ q1338 held_both: route 2 211  route 1 211  equal
 q1338 left_list: route 2 'AFG AGO BEN BGD BTN BWA CIV CMR COG COM ERI ETH FSM GHA GIN GMB HTI KEN KHM LAO LSO MMR MRT NAM NGA NPL RWA SDN SEN SLB SOM SWZ TGO TLS TZA UGA VUT YEM ZMB ZWE'  route 1 'AFG AGO BEN BGD BTN BWA CIV CMR COG COM ERI ETH FSM GHA GIN GMB HTI KEN KHM LAO LSO MMR MRT NAM NGA NPL RWA SDN SEN SLB SOM SWZ TGO TLS TZA UGA VUT YEM ZMB ZWE'  equal
 q1338 list_2000: route 2 'AFG AGO BDI BEN BFA BGD BTN BWA CAF CIV CMR COD COG COM ERI ETH FSM GHA GIN GMB HTI KEN KHM LAO LSO MDG MLI MMR MOZ MRT MWI NAM NER NGA NPL PNG RWA SDN SEN SLB SLE SOM SWZ TCD TGO TLS TZA UGA VUT YEM ZMB ZWE'  route 1 'AFG AGO BDI BEN BFA BGD BTN BWA CAF CIV CMR COD COG COM ERI ETH FSM GHA GIN GMB HTI KEN KHM LAO LSO MDG MLI MMR MOZ MRT MWI NAM NER NGA NPL PNG RWA SDN SEN SLB SLE SOM SWZ TCD TGO TLS TZA UGA VUT YEM ZMB ZWE'  equal
 q1338 list_2024: route 2 'BDI BFA CAF COD GNB LBR MDG MLI MOZ MWI NER PNG SLE SSD TCD'  route 1 'BDI BFA CAF COD GNB LBR MDG MLI MOZ MWI NER PNG SLE SSD TCD'  equal
-q1338 lowest_2024: route 2 'TCD'  route 1 'TCD'  equal
-q1338 lowest_2024_pct: route 2 13.4  route 1 13.4  equal
+q1338 lowest_2024: route 2 'SSD'  route 1 'SSD'  equal
+q1338 lowest_2024_pct: route 2 5.4  route 1 5.4  equal
+q1338 under50_2024_no_2000: route 2 'GNB LBR SSD'  route 1 'GNB LBR SSD'  equal
 q1339 variables: route 2 'consumption_share'  route 1 'consumption_share'  equal
 q1340 AT_latest: route 2 34333.0  route 1 34333.0  equal
 q1340 AT_latest_year: route 2 '2025'  route 1 '2025'  equal
@@ -437,4 +438,4 @@ q1340 missing_2020: route 2 'AT BE CY CZ EL FI FR HR IE IT LT LU LV MT PL SE'  r
 q1340 missing_2025: route 2 'DE EE EL'  route 1 'DE EE EL'  equal
 q1340 sum_2020: route 2 126863.0  route 1 126863.0  equal
 q1340 sum_2025: route 2 862944.0  route 1 862944.0  equal
-439 figures recounted, 0 differ
+440 figures recounted, 0 differ

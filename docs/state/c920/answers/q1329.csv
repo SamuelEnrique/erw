@@ -1,5 +1,5 @@
 # Chain 920, q1329: In how many states did wind and solar make more than half of the electricity from January to September 2026, against the same months of 2019?
-# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:43:06Z
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:45:30Z
 # Careful: EIA's net generation by state, January to September: wind plus utility-scale solar over all the state's generation (rooftop solar left out of both). A state's generation is what its plants made, not what its people used: a state that exports power, as Iowa and South Dakota do, has its share of its own plants' output.
 # eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

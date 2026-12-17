@@ -469,7 +469,9 @@ def q1338():
     both = sorted(c for (c, y) in per if y == "2000" and (c, "2024") in per)
     put("q1338", "held_both", len(both))
     put("q1338", "left_list", " ".join(c for c in both if per[(c, "2000")] < 50 <= per[(c, "2024")]))
-    put("q1338", "lowest_2024", top({c: per[(c, "2024")] for c in both}, False)); put("q1338", "lowest_2024_pct", min(per[(c, "2024")] for c in both))
+    l24 = {c: v for (c, y), v in per.items() if y == "2024"}
+    put("q1338", "lowest_2024", top(l24, False)); put("q1338", "lowest_2024_pct", min(l24.values()))
+    put("q1338", "under50_2024_no_2000", " ".join(c for c in R2["q1338"]["list_2024"].split() if (c, "2000") not in per))
     put("q1338", "count_100_2024", sum(1 for (c, y), v in per.items() if y == "2024" and v >= 100))
 
 

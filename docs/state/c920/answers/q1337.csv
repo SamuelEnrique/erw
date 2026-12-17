@@ -1,5 +1,5 @@
 # Chain 920, q1337: In how many countries did the sun make more electricity than coal in 2024, against 2015?
-# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:43:06Z
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:45:30Z
 # Careful: EIA's international electricity: net generation from solar and from coal by country, TWh, 2015 and 2024. Counted among the countries that made any power from coal; most countries burn none, and many small ones with no coal have some solar, shown apart. EIA's latest year is partly estimated.
 # eia_world_electricity_annual: Retrieved: 20261023T075752Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
 # eia_world_electricity_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world

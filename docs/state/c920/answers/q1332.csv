@@ -1,5 +1,5 @@
 # Chain 920, q1332: In how many states do 1,000 wind turbines or more stand, in the US wind turbine database of October 2026, against those standing at the end of 2010?
-# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:43:06Z
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:45:30Z
 # Careful: The US Wind Turbine Database (USGS, LBNL and the American Clean Power Association), October 2026: turbines standing, onshore and offshore. The database drops a turbine when it is taken down, so the 2010 count is the turbines still standing from projects of 2010 or before, not all that stood in 2010; 840 turbines of unknown year are counted only now. Territories are left out.
 # uswtdb_wind_turbines: Retrieved: 20261021T183312Z (UTC) by warehouse/connectors/uswtdb.py; 8 requests of 30
 # uswtdb_wind_turbines: Source: usgs:uswtdb U.S. Geological Survey, Lawrence Berkeley National Laboratory and American Clean Power Association, U.S. Wind Turbine Database (API v1), https://energywind.usgs.gov/uswtdb/

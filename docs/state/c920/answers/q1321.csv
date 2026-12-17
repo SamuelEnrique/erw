@@ -1,5 +1,5 @@
 # Chain 920, q1321: In how many states did low-income homes spend more than a tenth of their income on energy in 2022, in the Department of Energy's LEAD data?
-# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:43:06Z
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:45:30Z
 # Careful: DOE's Low-Income Energy Affordability Data (LEAD) for 2022, built from the Census Bureau's survey of 2018 to 2022 and modelled energy costs: what a home spends on electricity, gas and other fuels over its income. Low income is taken as below 80% of the area's median income (DOE's and HUD's line); the three brackets below it are combined as cost over income across their homes. Puerto Rico is shown apart.
 # doe_lead_energy_burden: Retrieved: 20261024T002203Z (UTC) by warehouse/connectors/doe_lead.py --write, from the zips in warehouse/raw/doe_lead/files/ (manifest.csv: each zip's address, retrieval time and sha256)
 # doe_lead_energy_burden: Source: doe:lead_2022 DOE, LEAD Tool 2022 Update, https://data.openei.org/submissions/6219

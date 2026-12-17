@@ -546,12 +546,14 @@ def main():
         set_("q1338", f, f"africa_{y}", sum(1 for c in f[f"list_{y}"].split() if reg[c] == "Sub-Saharan Africa"))
     both = sorted(c for (c, y) in per if y == "2000" and (c, "2024") in per)
     set_("q1338", f, "held_both", len(both)); set_("q1338", f, "left_list", " ".join(c for c in both if per[(c, "2000")] < 50 <= per[(c, "2024")]))
-    lo = {c: per[(c, "2024")] for c in both}
+    lo = {c: v for (c, y), v in per.items() if y == "2024"}
     set_("q1338", f, "lowest_2024", first_min(lo)); set_("q1338", f, "lowest_2024_pct", min(lo.values()))
+    set_("q1338", f, "under50_2024_no_2000", " ".join(c for c in f["list_2024"].split() if (c, "2000") not in per))
     set_("q1338", f, "count_100_2024", sum(1 for (c, y), v in per.items() if y == "2024" and v >= 100))
     A["q1338"]["sentence"] = (f"In {f['count_2024']} countries fewer than half the people had electricity in 2024, {f['africa_2024']} of them in Africa south of the Sahara, "
                               f"against {f['count_2000']} in 2000; {len(f['left_list'].split())} countries crossed the line, among them Bangladesh, Ethiopia, Kenya and "
-                              f"Nigeria. The lowest share was {cn[f['lowest_2024']]}'s, {f['lowest_2024_pct']:.0f}%.")
+                              f"Nigeria. The lowest share was {cn[f['lowest_2024']]}'s, {f['lowest_2024_pct']:.0f}%; it and two others of the 15 (Guinea-Bissau and "
+                              f"Liberia) have no figure for 2000.")
 
     # ---------------- q1339
     T = "eurostat_nonhousehold_bands_annual"

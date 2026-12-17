@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T04:43:06Z",
+ "built": "2026-12-17T04:45:30Z",
  "tables": {
   "doe_lead_energy_burden": [
    "# Retrieved: 20261024T002203Z (UTC) by warehouse/connectors/doe_lead.py --write, from the zips in warehouse/raw/doe_lead/files/ (manifest.csv: each zip's address, retrieval time and sha256)",
@@ -706,7 +706,7 @@
    "id": "q1338",
    "question": "In how many countries did fewer than half of the people have electricity in 2024, against 2000?",
    "status": "answered",
-   "sentence": "In 15 countries fewer than half the people had electricity in 2024, 14 of them in Africa south of the Sahara, against 52 in 2000; 40 countries crossed the line, among them Bangladesh, Ethiopia, Kenya and Nigeria. The lowest share was Chad's, 13%.",
+   "sentence": "In 15 countries fewer than half the people had electricity in 2024, 14 of them in Africa south of the Sahara, against 52 in 2000; 40 countries crossed the line, among them Bangladesh, Ethiopia, Kenya and Nigeria. The lowest share was South Sudan's, 5%; it and two others of the 15 (Guinea-Bissau and Liberia) have no figure for 2000.",
    "figures": {
     "held_2000": 211,
     "count_2000": 52,
@@ -718,8 +718,9 @@
     "africa_2024": 14,
     "held_both": 211,
     "left_list": "AFG AGO BEN BGD BTN BWA CIV CMR COG COM ERI ETH FSM GHA GIN GMB HTI KEN KHM LAO LSO MMR MRT NAM NGA NPL RWA SDN SEN SLB SOM SWZ TGO TLS TZA UGA VUT YEM ZMB ZWE",
-    "lowest_2024": "TCD",
-    "lowest_2024_pct": 13.4,
+    "lowest_2024": "SSD",
+    "lowest_2024_pct": 5.4,
+    "under50_2024_no_2000": "GNB LBR SSD",
     "count_100_2024": 122
    },
    "spec": [],

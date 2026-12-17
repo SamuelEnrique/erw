@@ -1,5 +1,5 @@
 # Chain 920, q1340: In how many European Union countries were there 10,000 or more public charging points for electric cars in 2025, against 2020?
-# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:43:06Z
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:45:30Z
 # Careful: Eurostat's public recharging points by country at the year's end (a point charges one car at a time). Countries report late or not at all: 11 of the 27 gave 2020 and 24 gave 2025, so each year counts the countries held, and each country's latest year is shown beside.
 # eurostat_ev_recharging_annual: Retrieved: 20261026T033228Z (UTC) by warehouse/connectors/eurostat_ev_recharging.py; the file retrieved 2026-10-26T03:30:12Z
 # eurostat_ev_recharging_annual: Source: eurostat:road_if_rchev Eurostat, Electric vehicle recharging pools, stations and points and their power output (road_if_rchev), https://ec.europa.eu/eurostat/databrowser/view/road_if_rchev/default/table
