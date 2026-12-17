@@ -1,5 +1,5 @@
 # Chain 920, q1146: Which European countries added the most public charging power for electric cars in 2025, and which the most since 2019?
-# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:31:24Z
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:39:00Z
 # Careful: Eurostat's recharging points by power (road_if_rchevpow), annual. Answered in part: Eurostat counts points, not their power, so 'charging power' is answered as points, all of them and those of 350 kW or more apart. Added = the end of 2025 less the end of 2024, for countries holding both; Germany is held to 2024 only.
 # eurostat_ev_recharging_power_annual: Retrieved: 20261026T052353Z (UTC) by warehouse/connectors/eurostat_ev_recharging_power.py; the file retrieved 2026-10-26T05:21:38Z
 # eurostat_ev_recharging_power_annual: Source: eurostat:road_if_rchevpow Eurostat, Recharging points for electric vehicles by power category (road_if_rchevpow), https://ec.europa.eu/eurostat/databrowser/view/road_if_rchevpow/default/table

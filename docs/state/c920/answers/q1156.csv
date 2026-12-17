@@ -1,5 +1,5 @@
 # Chain 920, q1156: Who used the Faroe Islands' electricity in 2025, homes, fishing and industry or others, against 2015?
-# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:31:24Z
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:39:01Z
 # Careful: Statistics Faroe Islands (Hagstova), electricity sold by consumer group, MWh, annual (UO03030); 'fisheries and aquaculture' is Hagstova's group of agriculture, fish industry, aquaculture and resource companies.
 # hagstova_faroe_electricity_annual: Retrieved: 20261024T163010Z (UTC) by warehouse/connectors/hagstova_faroe_electricity.py; UO03020 2026-10-24T15:23:19Z; UO03030 2026-10-24T15:23:23Z
 # hagstova_faroe_electricity_annual: Source: hagstova:UO03 Statistics Faroe Islands (Hagstova Foroya), https://statbank.hagstova.fo/pxweb/en/H2/H2__UO__UO03/

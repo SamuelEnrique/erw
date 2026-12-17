@@ -114,6 +114,7 @@ def main():
     T = "eia_heating_fuel_prices_weekly"
     d = S(read(T, usecols=SER + ["geo", "node"]), ["geo", "node", "ts_utc"])
     d0 = d[d.variable == "residential_price"]
+    dw = d[d.node.str.startswith("U.S. No. 2 Heating Oil Wholesale")]
     d = d[(d.variable == "residential_price") & d.ts_utc.str[:10].isin(["2026-10-19", "2025-10-20"])].copy()
     d["fuel"] = d.node.map(lambda s: "oil" if "Heating Oil" in s else "propane" if "Propane" in s else "")
     d = d[d.fuel != ""]
@@ -141,6 +142,17 @@ def main():
     set_("q1141", f, "oil_us_most_before_2026_week", prev); set_("q1141", f, "oil_us_most_before_2026", hist[prev]); set_("q1141", f, "oil_us_change_pct", pc(hist["2026-10-19"], hist["2025-10-20"]))
     for k in sorted(hist):
         rows.append(row(T, "eia_heating_price:US", "residential_price, heating oil", k + "T00:00:00Z", hist[k], "US residential heating oil price, every week held (USD a gallon)", k))
+    for k in sorted(hist):
+        set_("q1141", f, f"oil_us_w_{k}", hist[k])
+    oct3 = {k[:4]: k for k in sorted(hist) if k[5:7] == "10" and 16 <= int(k[8:]) <= 22}
+    for y in sorted(oct3):
+        set_("q1141", f, f"oil_us_oct3_{y}", hist[oct3[y]]); set_("q1141", f, f"oil_us_oct3_week_{y}", oct3[y])
+    set_("q1141", f, "oil_us_oct3_years", len(oct3))
+    wh = {t[:10]: float(v) for t, v in zip(dw.ts_utc, dw.value)}
+    for k in ("2025-10-20", "2026-10-19"):
+        rows.append(row(T, "eia_heating_price:US", "wholesale_price, heating oil", k + "T00:00:00Z", wh[k], "US wholesale heating oil price (USD a gallon)", k))
+    set_("q1141", f, "oil_wholesale_us_2026", wh["2026-10-19"]); set_("q1141", f, "oil_wholesale_us_2025", wh["2025-10-20"])
+    set_("q1141", f, "oil_wholesale_change_pct", pc(wh["2026-10-19"], wh["2025-10-20"]))
     A["q1141"]["sentence"] = (f"In the week of 19 October 2026 heating oil cost homes the most in {f['oil_max_state']} (${f['oil_max']:.2f} a gallon) and the least in {f['oil_min_state']} "
                               f"(${f['oil_min']:.2f}), a gap of {f['oil_gap'] * 100:.0f} cents; propane ran from ${f['propane_max']:.2f} in {f['propane_max_state']} to ${f['propane_min']:.2f} in "
                               f"{f['propane_min_state']}, {f['propane_ratio']:.1f} times as much. The US averages were ${f['oil_us_2026']:.2f} for heating oil (${f['oil_us_2025']:.2f} a year before) "
@@ -183,6 +195,23 @@ def main():
     set_("q1142", f, "at_last_week_2026", atw["2026"]); set_("q1142", f, "rank_low_at_last_week_2026", oa.index("2026") + 1)
     set_("q1142", f, "median_at_last_week_1995_2025", float(pd.Series([v for y, v in atw.items() if y < "2026"]).median()))
     set_("q1142", f, "years_at_last_week", len(atw)); set_("q1142", f, "at_last_week_2025", atw["2025"])
+    for y in ("2025", "2026"):
+        for w, v in sorted(dict(zip(d[d.y == y].w, d[d.y == y].value.astype(float))).items()):
+            set_("q1142", f, f"fill_{y}_w{int(w):02d}", float(v))
+    hb = d[(d.y >= "1995") & (d.y <= "2025") & (d.w <= 52)].copy(); hb["v"] = hb.value.astype(float)
+    for w, g in hb.groupby("w"):
+        set_("q1142", f, f"median_w{int(w):02d}", float(g.v.median())); set_("q1142", f, f"median_w{int(w):02d}_years", int(len(g)))
+        set_("q1142", f, f"min_w{int(w):02d}", float(g.v.min())); set_("q1142", f, f"max_w{int(w):02d}", float(g.v.max()))
+    for y in sorted(upto):
+        set_("q1142", f, f"max_to_last_{y}", float(upto[y]))
+    rf = {y: float(g.value.astype(float).max()) for y, g in d[(d.w >= 14) & (d.w <= last)].groupby("y")}
+    o = sorted(rf, key=lambda y: (rf[y], y))
+    for y in o:
+        set_("q1142", f, f"refill_max_{y}", rf[y])
+        rows.append(row(T, "nve:no:no", "filling_share, highest from week 14 to the newest week", f"{y}-01-01T00:00:00Z", rf[y], f"the highest weekly filling in weeks 14 to {last} (%)", y))
+    set_("q1142", f, "refill_rank_low_2026", o.index("2026") + 1); set_("q1142", f, "refill_lowest_year", o[0]); set_("q1142", f, "refill_second_lowest_year", o[1])
+    set_("q1142", f, "refill_median_1995_2025", float(pd.Series([v for y, v in rf.items() if y < "2026"]).median()))
+    set_("q1142", f, "low_week_2026", int(min(sorted(s26.index), key=lambda k: s26[k]))); set_("q1142", f, "low_2026", float(s26.min()))
     A["q1142"]["sentence"] = (f"Norway's hydropower lakes are usually fullest in October (week {f['median_peak_week']} at the median of 1995 to 2025). In 2026 they never filled: their highest "
                               f"to mid-October was {f['max_2026_to_last']:.1f}%, in week {f['max_week_2026']}, the lowest of the {f['years']} years held over the same weeks ({f['second_lowest_max_to_last_year']} next, "
                               f"{f['second_lowest_max_to_last']:.1f}%). In week {last} they stood at {f['at_last_week_2026']:.1f}%, against a median {f['median_at_last_week_1995_2025']:.1f}% and "
@@ -460,6 +489,16 @@ def main():
     set_("q1155", f, "top", first_max(isos)); set_("q1155", f, "bottom", first_min(isos))
     for e in g:
         set_("q1155", f, f"growth_{e}", g[e]); set_("q1155", f, f"avg_mw_2019_{e}", a[(e, "2019")]); set_("q1155", f, f"avg_mw_2025_{e}", a[(e, "2025")]); set_("q1155", f, f"table_growth_{e}", gr[e])
+    ya = {(r.entity.split(":")[1], r.ts_utc[:4]): float(r.value) for r in d[d.variable == "avg_demand_mw"].itertuples()}
+    for (e, y), v in sorted(ya.items()):
+        set_("q1155", f, f"avg_mw_y{y}_{e}", v)
+        if y not in ("2019", "2025"):
+            rows.append(row(T, "eia930:" + e, "avg_demand_mw", f"{y}-01-01T00:00:00Z", v, "average demand in the year (MW)", f"{e} {y}"))
+        p = str(int(y) - 1)
+        if (e, p) in ya:
+            set_("q1155", f, f"yoy_{y}_{e}", pc(v, ya[(e, p)]))
+    for e in sorted({e for e, _ in ya}):
+        set_("q1155", f, f"years_grown_{e}", sum(1 for (e2, y), v in ya.items() if e2 == e and (e, str(int(y) - 1)) in ya and v > ya[(e, str(int(y) - 1))]))
     A["q1155"]["sentence"] = (f"{f['grids_grown']} of the {f['grids']} grid operators' areas used more electricity in 2025 than in 2019. Texas's grew the most, {f['growth_ERCO']:+.1f}% (an average "
                               f"{f['avg_mw_2025_ERCO'] / 1e3:.1f} GW from {f['avg_mw_2019_ERCO'] / 1e3:.1f}), then the central plains' (SPP, {f['growth_SWPP']:+.1f}%); New York's ({f['growth_NYIS']:+.1f}%) and New England's "
                               f"({f['growth_ISNE']:+.1f}%) used less. The lower 48: {f['growth_US48']:+.1f}%.")

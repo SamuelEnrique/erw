@@ -129,6 +129,18 @@ def q1141():
     prev = [k for k in o if k < "2026-01-01"][0]
     put("q1141", "oil_us_most_before_2026_week", prev); put("q1141", "oil_us_most_before_2026", hist[prev])
     put("q1141", "oil_us_change_pct", pct(hist["2026-10-19"], hist["2025-10-20"]))
+    for k in sorted(hist):
+        put("q1141", f"oil_us_w_{k}", hist[k])
+    oct3 = {k[:4]: k for k in sorted(hist) if k[5:7] == "10" and 16 <= int(k[8:]) <= 22}
+    for y in sorted(oct3):
+        put("q1141", f"oil_us_oct3_{y}", hist[oct3[y]]); put("q1141", f"oil_us_oct3_week_{y}", oct3[y])
+    put("q1141", "oil_us_oct3_years", len(oct3))
+    wh = {}
+    for r in rows("eia_heating_fuel_prices_weekly"):
+        if r["node"].startswith("U.S. No. 2 Heating Oil Wholesale"):
+            wh[r["ts_utc"][:10]] = float(r["value"])
+    put("q1141", "oil_wholesale_us_2026", wh["2026-10-19"]); put("q1141", "oil_wholesale_us_2025", wh["2025-10-20"])
+    put("q1141", "oil_wholesale_change_pct", pct(wh["2026-10-19"], wh["2025-10-20"]))
 
 
 def q1142():
@@ -159,6 +171,22 @@ def q1142():
     put("q1142", "median_at_last_week_1995_2025", statistics.median(v for y, v in atw.items() if y < "2026"))
     put("q1142", "years_at_last_week", len(atw))
     put("q1142", "at_last_week_2025", atw["2025"])
+    for y in ("2025", "2026"):
+        for w in sorted(f[y]):
+            put("q1142", f"fill_{y}_w{w:02d}", f[y][w])
+    for w in range(1, 53):
+        v = [f[y][w] for y in f if "1995" <= y <= "2025" and w in f[y]]
+        put("q1142", f"median_w{w:02d}", statistics.median(v)); put("q1142", f"median_w{w:02d}_years", len(v))
+        put("q1142", f"min_w{w:02d}", min(v)); put("q1142", f"max_w{w:02d}", max(v))
+    for y in sorted(upto):
+        put("q1142", f"max_to_last_{y}", upto[y])
+    rf = {y: max(v for w, v in f[y].items() if 14 <= w <= last) for y in f}
+    o = sorted(rf, key=lambda y: (rf[y], y))
+    for y in o:
+        put("q1142", f"refill_max_{y}", rf[y])
+    put("q1142", "refill_rank_low_2026", o.index("2026") + 1); put("q1142", "refill_lowest_year", o[0]); put("q1142", "refill_second_lowest_year", o[1])
+    put("q1142", "refill_median_1995_2025", statistics.median(v for y, v in rf.items() if y < "2026"))
+    put("q1142", "low_week_2026", min(sorted(f["2026"]), key=lambda k: f["2026"][k])); put("q1142", "low_2026", min(f["2026"].values()))
 
 
 def q1143():
@@ -366,6 +394,17 @@ def q1155():
     for e in g:
         put("q1155", f"growth_{e}", g[e]); put("q1155", f"avg_mw_2019_{e}", a[(e, "2019")]); put("q1155", f"avg_mw_2025_{e}", a[(e, "2025")])
         put("q1155", f"table_growth_{e}", gr[e])
+    ya = {}
+    for r in rows("eia930_demand_growth"):
+        if r["variable"] == "avg_demand_mw":
+            ya[(r["entity"].split(":")[1], r["ts_utc"][:4])] = float(r["value"])
+    for (e, y) in sorted(ya):
+        put("q1155", f"avg_mw_y{y}_{e}", ya[(e, y)])
+        p = str(int(y) - 1)
+        if (e, p) in ya:
+            put("q1155", f"yoy_{y}_{e}", pct(ya[(e, y)], ya[(e, p)]))
+    for e in sorted({e for e, _ in ya}):
+        put("q1155", f"years_grown_{e}", sum(1 for (e2, y) in ya if e2 == e and (e, str(int(y) - 1)) in ya and ya[(e, y)] > ya[(e, str(int(y) - 1))]))
 
 
 # ---------------- BH4. Islands and small countries

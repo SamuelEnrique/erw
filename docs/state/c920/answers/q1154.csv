@@ -1,5 +1,5 @@
 # Chain 920, q1154: Which of America's grids have called alerts in December, January and February, and on how many winter days since 1998?
-# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:31:24Z
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:39:01Z
 # Careful: The ERW's table of grid alerts, which joins CAISO's grid emergencies history (1998 on), ERCOT's grid notices (2011 on) and DOE's OE-417 electric emergency and disturbance reports (by NERC region; those include weather damage, vandalism and other disturbances, not only calls on supply). A day is counted once a source; winter is December to February, a winter named by the year of its January.
 # grid_all_alerts: Retrieved: 20261216T030105Z (UTC) by warehouse/derived/grid_alerts.py
 # grid_all_alerts: Source: erw:grid_all_alerts ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_alerts.md
