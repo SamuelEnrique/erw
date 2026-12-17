@@ -34,6 +34,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:35 UTC
+
+- **C940-154, eye read 51 (table102, seed 94051)** (`runs/c940/eye51/`):
+  - Kept rows: 55 of 60 right; 4 Known limits (a site named by its city alone, twice; a NorthWestern slide with no Montana heading; an Oncor chart); 1 not sure (AES's 310 MW, as before). None not right.
+  - Read and right: CenterPoint's "Eligible as Studied Load ~4 GWs" now TX (mend 100); FirstEnergy's "4 large load studies >500MW in 2024 estimated at +2,700MW" (in study, NJ); NorthWestern's 1,250 MW with no state (none named; three states); Exelon's ~11 GW of "high probability load" not stated, by the standing default.
+  - Dropped sentences: 60 of 60 right. Ameren Missouri's 2.2 GW of February 2026 (twice) is a repeat whose row stands; AEP's 10.4 GW, CenterPoint's ~14 GWs, Exelon's 18 GW and ComEd's ~9 GW are rows from other sentences; the rest are thresholds, generation, PPAs, peaks and Fortis's other companies.
+  - No mend.
+
 ## 15:34 UTC
 
 - **C940-153, rows with no state; mends 100, 101 and 102** (table99 to table102; `runs/c940/nostate_read.out`, `runs/c940/repeat_nostate100.out`):

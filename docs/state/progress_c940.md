@@ -18,6 +18,7 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 15:35 UTC (session 26023): eye read 51 on table102 (55/60 kept right, none not right; 60/60 dropped) (C940-154). Table102 still waits for the lock.
 - 15:34 UTC (session 26023): rows with no state read; mends 100 (the grid named gives the parent's one state in it), 101 (a state only inside the figure's own ■ bullet) and 102 (a copy with no state repeats the same figure with one state); table102 built and verified (991 rows), NOT written (lock held). If this window stops here: write table102 by the same command with `runs/c940/table102` and "mends 85 to 102".
 - 15:28 UTC (session 26023): eye read 50 (51/60 kept right, 60/60 dropped), mend 99 (companies named together give their shared state); table99 built and verified, NOT written (lock held). If this window stops here: write table99, not table98, by the same command with `runs/c940/table99` and "mends 85 to 99".
 - 15:26 UTC (session 26023): every repeat beside the row it repeats read (124 pairs; restatements, and four charts whose equal values join: a Known limit) (C940-151). Table98 still waits for the lock.
