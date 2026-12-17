@@ -35,6 +35,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:44 UTC
+
+- **C940-194, eye read 60 on table115 (seed 94060, `runs/c940/eye60.sample.out`); the units read; one Known limit added; no mend.**
+  - Kept rows: 54 of 60 right, 6 Known limits already listed: Port Washington named by its city, so no state (K35, K41, K46); NorthWestern's slide of 3 September 2025, whose last heading before the customers is South Dakota (K13, K42); CMS's ~9 GW pipeline split values (K40). None not right.
+    - Read in full and right: Oncor's Hutto Megasite "including proposed 300 MW data center" (asked); FirstEnergy's "Since April, contracted 2.1 GW of new demand"; NiSource's 2,400 MW Data Center Contract "subject to IURC approval" (under agreement, a contract signed); Oncor's 5.2 GW of medium load forecast data and 122 GW of large load forecast data (not stated); Portland's 1.3 GW pipeline "to be energized in 2028 and beyond".
+  - Dropped sentences: 60 of 60 right. Southern's "approximately nine GWs" (19 February 2026) and "16 GWs" (5 November 2026) are rows from another copy; FirstEnergy's WV "4.3 GW" is two stages; the rest are thresholds, generation, peaks, renewables and storage.
+    - Two sentences of Fortis's 6-K of 1 August 2025 hold TEP's "full build at the initial site for a total of 600 MW" under negotiation. Fortis's filings are read for Central Hudson only (the method note), and TEP's own filings give its ~300 MW agreement but not the 600 MW. Not mended, since reading a parent's report of a company that files its own would change the method; added to Known limits, with ITC's Big Cedar 1,600 MW.
+  - Units (table115): MW 385, GW 315, gigawatts 108, GWs 59, megawatts 57, MWs 19, gigawatt 9, megawatt 3. No figure is followed by "h" (an energy figure), "/" or "ac"/"dc", and none lies outside 5 MW to 400 GW.
+
 ## 16:42 UTC
 
 - **C940-193, the qualifiers read (`runs/c940/qualifier_window.py`, table114); mend 115** (table115):
@@ -1884,6 +1893,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## Known limits
 
 
+- A parent's report of a sister company that files its own reports is not taken (Fortis's 40-F and 6-Ks are read for Central Hudson only), so a figure only the parent gives is missing: Fortis's 6-K of 1 August 2025, "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW" (TEP's data-center customer; TEP's own filings give the ~300 MW agreement only), and ITC's "up to 1,600 MW of new data center load at the Big Cedar Industrial Center" (ITC is not among the parents read) (C940-194).
 - A data-center company's name is not a data-center word: WEC's "*Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW" (6 November and 4 December 2026) and Evergy's "letter of intent signed with Digital Realty for a 1.4 gigawatt expansion" (5 November 2026) read as large load with data centers not named (5 rows, C940-170).
 - A large customer's load named only by the customer, with none of the extract's key words in its sentence or the two before, is not in the extract: ALLETE's 10-K for 2021, "between 45 MW and 50 MW of load under a 10-year power supply contract with PolyMet" (C940-167, which found no other in the saved text by its load and agreement words).
 - Data-center words of the next item on a slide can give a figure its kind when they lie within 40 characters of the figure's own "large load" words: FirstEnergy's "~95GWs in large load studies Cumulative Data Center Demand" (30 July 2025) reads data centers; CenterPoint's "7.5GWs 50% load growth Now expected TWO years faster than initial forecast Data center load" (19 February 2026), with no "large load" words, does too (C940-163).
