@@ -36,6 +36,11 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:53 UTC
+
+- **C940-204, the company a figure is named to, against its parent's other companies (`runs/c940/named_nearest.py`, table115): none named past a nearer sibling; no change.** Of 188 rows whose company is named in the sentence, 147 have it found there by its EIA-861 name or an alias. In none of the 147 is another company of the same parent named nearer the figure (by more than 10 characters). The other 41 are named by a form the probe does not match (a deck's own name, "AEP Texas" and the like). PPL's "2.3 GW of this load" named to KU from the sentences before (Known limits) lies outside this probe.
+- Tests on the merged branch: 306 pass; tree-walking tests 40 passed, 6 skipped (`runs/c940/tests_merged1652.out`).
+
 ## 16:52 UTC
 
 - **C940-203, Known limits read against table115 (27 items); main merged into the branch; no change to the table.**
