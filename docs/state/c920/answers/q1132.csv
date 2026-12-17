@@ -1,5 +1,5 @@
 # Chain 920, q1132: How many of America's power plants are in each grid operator's market, in EIA's list of October 2026, and how many in none?
-# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:11:09Z
 # Careful: Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. EIA-860's plants (every plant reported, operating or not, as its plant file lists them), by balancing authority: a plant is in a grid operator's market when its balancing authority is CAISO (CISO), ERCOT (ERCO), PJM, MISO, NYISO (NYIS), ISO New England (ISNE) or SPP (SWPP). Counted as plants, not capacity; a plant in SPP's or MISO's footprint whose balancing authority is a utility of its own is counted as in none.
 # eia860_plants_annual: Retrieved: 20261023T033416Z (UTC) by warehouse/connectors/eia860_plants.py (the zip retrieved 2026-10-23T03:33:49Z)
 # eia860_plants_annual: Source: eia:eia860:plant U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, plant file, https://www.eia.gov/electricity/data/eia860/

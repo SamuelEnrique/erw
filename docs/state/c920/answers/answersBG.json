@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T01:07:17Z",
+ "built": "2026-12-17T01:11:09Z",
  "tables": {
   "ercot_grid_notices": [
    "# Retrieved: 2026-10-19T21:02:01Z (UTC) by warehouse/connectors/ercot_grid_notices.py",
@@ -399,7 +399,7 @@
    "id": "q1127",
    "question": "In which year did the NRC renew the most reactor operating licences, and how many renewals did it issue from 1977 to April 2026?",
    "status": "answered",
-   "sentence": "The NRC renewed the most reactor licences in 2003: 7 plants' applications. It issued 63 renewals from the first, in 2000, to April 2026: 35 in the 2000s, 24 in the 2010s and 4 since 2020, the last Diablo Canyon's on 2 April 2026.",
+   "sentence": "The NRC issued the most first renewals of reactor licences in 2003: 7 plants' applications. It issued 63 first renewals from the first, in 2000, to April 2026: 35 in the 2000s, 24 in the 2010s and 4 since 2020, the last Diablo Canyon's on 2 April 2026.",
    "figures": {
     "renewals_issued": 63,
     "withdrawn": 1,
@@ -432,13 +432,17 @@
     "last_year": "2026",
     "renewals_2000s": 35,
     "renewals_2010s": 24,
-    "renewals_2020s": 4
+    "renewals_2020s": 4,
+    "last_renewal_date": "2026-04-02",
+    "last_renewal_plant": "Diablo Canyon 1 & 2",
+    "first_renewal_date": "2000-03-23",
+    "first_renewal_plant": "Calvert Cliffs 1 & 2"
    },
    "spec": [],
    "tables": [
     "nrc_license_actions"
    ],
-   "careful": "The NRC's table of completed licence renewal applications: one row a plant's application (it may cover two or three units), by the date the renewed licence was issued. The first renewal was issued in 2000, so nothing is counted from 1977 to 1999. Withdrawn applications apart.",
+   "careful": "The NRC's table of completed initial licence renewal applications (the first renewal of each plant; later renewals, to 80 years, are not in it): one row a plant's application (it may cover two or three units), by the date the renewed licence was issued. The first renewal was issued in 2000, so nothing is counted from 1977 to 1999. Withdrawn applications apart.",
    "note": ""
   },
   {
@@ -1016,7 +1020,16 @@
     "export_mwh_2026": 17270952.0,
     "import_mwh_2026": 13464623.0,
     "net_export_share_of_generation_pct_2026": 3.503868743129338,
-    "years_net_importer": 9
+    "years_net_importer": 9,
+    "hydro_power_generation_mwh_2026": 95900999.0,
+    "hydro_power_generation_mwh_2025": 106686519.0,
+    "hydro_power_generation_change_pct": -10.109543456001225,
+    "gross_electricity_consumption_mwh_2026": 104825851.0,
+    "gross_electricity_consumption_mwh_2025": 100629706.0,
+    "gross_electricity_consumption_change_pct": 4.169886971546943,
+    "total_electricity_generation_mwh_2026": 108632180.0,
+    "total_electricity_generation_mwh_2025": 117955109.0,
+    "total_electricity_generation_change_pct": -7.903794145957677
    },
    "spec": [],
    "tables": [

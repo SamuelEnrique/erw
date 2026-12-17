@@ -1,5 +1,5 @@
 # Chain 920, q1124: What was the most power Texas's batteries drew to charge in a single hour from 1 February to 27 August 2026, and when?
-# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:11:09Z
 # Careful: ERCOT's 60-day SCED disclosure for energy storage resources (NP3-965-ER), each resource's net output in the hour (MWh: below zero it charges), summed over the resources each hour; Central days 1 February to 27 August 2026. The fleet's net is what the batteries drew less what some of them gave in the same hour.
 # ercot_sced_esr_hourly: Retrieved: 20261215T043734Z (UTC) by warehouse/connectors/ercot_sced_esr.py; each row's retrieved_at is when its zip was downloaded, vintage the day ERCOT published it (the operating day plus 60 days), source_url the zip. The zips are kept under warehouse/raw/ercot_60d_sced/zips/ with a manifest.
 # ercot_sced_esr_hourly: Source: ercot:NP3-965-ER ERCOT, 60-Day SCED Disclosure Reports (report type 13052), https://www.ercot.com/mp/data-products/data-product-details?id=NP3-965-ER; document list https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13052

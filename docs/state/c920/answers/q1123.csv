@@ -1,5 +1,5 @@
 # Chain 920, q1123: In which hour of the day did the central plains' grid (SPP) buy the most regulation-up reserve on average in September 2026, against September 2025?
-# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:11:09Z
 # Careful: SPP's day-ahead market clearing, regulation-up cleared (MW), region SPP (its second region SWPW apart); each hour of September by Central time (the hour beginning), the mean over the month's days.
 # spp_as_quantities: Retrieved: 20261004T113434Z (UTC) by warehouse/connectors/spp_as_quantities.py
 # spp_as_quantities: Source: spp:DA-MC SPP, Day-Ahead Market Clearing (operating reserve cleared, by hour), https://portal.spp.org/pages/market-clearing

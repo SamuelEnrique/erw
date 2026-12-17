@@ -276,7 +276,7 @@ def main():
     yr = {k: int(v) for k, v in iss.y.value_counts().items()}
     rows = []
     f = answer("q1127", "In which year did the NRC renew the most reactor operating licences, and how many renewals did it issue from 1977 to April 2026?", "", [], rows, [T],
-               "The NRC's table of completed licence renewal applications: one row a plant's application (it may cover two or three units), by the date the renewed licence was issued. "
+               "The NRC's table of completed initial licence renewal applications (the first renewal of each plant; later renewals, to 80 years, are not in it): one row a plant's application (it may cover two or three units), by the date the renewed licence was issued. "
                "The first renewal was issued in 2000, so nothing is counted from 1977 to 1999. Withdrawn applications apart.")
     set_("q1127", f, "renewals_issued", int(len(iss))); set_("q1127", f, "withdrawn", int((d.status != "issued").sum()))
     top = first_max(yr); set_("q1127", f, "top_year", top); set_("q1127", f, "top_year_renewals", yr[top]); set_("q1127", f, "years_tied_top", sum(1 for y in yr if yr[y] == yr[top]))
@@ -286,7 +286,10 @@ def main():
     set_("q1127", f, "first_year", min(yr)); set_("q1127", f, "last_year", max(yr)); set_("q1127", f, "renewals_2026", yr.get("2026", 0))
     set_("q1127", f, "renewals_2000s", sum(v for y, v in yr.items() if "2000" <= y <= "2009")); set_("q1127", f, "renewals_2010s", sum(v for y, v in yr.items() if "2010" <= y <= "2019"))
     set_("q1127", f, "renewals_2020s", sum(v for y, v in yr.items() if y >= "2020"))
-    A["q1127"]["sentence"] = (f"The NRC renewed the most reactor licences in {f['top_year']}: {f['top_year_renewals']} plants' applications. It issued {f['renewals_issued']} renewals from the first, in 2000, "
+    z = sorted(zip(iss.event_date.str[:10], iss.x_plant))
+    set_("q1127", f, "last_renewal_date", z[-1][0]); set_("q1127", f, "last_renewal_plant", z[-1][1]); set_("q1127", f, "first_renewal_date", z[0][0]); set_("q1127", f, "first_renewal_plant", z[0][1])
+    assert z[-1] == ("2026-04-02", "Diablo Canyon 1 & 2")
+    A["q1127"]["sentence"] = (f"The NRC issued the most first renewals of reactor licences in {f['top_year']}: {f['top_year_renewals']} plants' applications. It issued {f['renewals_issued']} first renewals from the first, in 2000, "
                               f"to April 2026: {f['renewals_2000s']} in the 2000s, {f['renewals_2010s']} in the 2010s and {f['renewals_2020s']} since 2020, the last Diablo Canyon's on 2 April 2026.")
     assert f["top_year"] == "2003"
 
@@ -569,6 +572,11 @@ def main():
         rows.append(row(T, "ssb:norway", "export", f"{y}-01-01T00:00:00Z", x[y], "exports, January to September (MWh)", y))
         rows.append(row(T, "ssb:norway", "import", f"{y}-01-01T00:00:00Z", i[y], "imports, January to September (MWh)", y))
     set_("q1140", f, "net_export_share_of_generation_pct_2026", 100 * net["2026"] / g["2026"]); set_("q1140", f, "years_net_importer", sum(1 for y in net if net[y] < 0))
+    for v in ("hydro_power_generation", "gross_electricity_consumption", "total_electricity_generation"):
+        z = ym_var(T, v, 9, d)
+        set_("q1140", f, f"{v}_mwh_2026", z["2026"]); set_("q1140", f, f"{v}_mwh_2025", z["2025"]); set_("q1140", f, f"{v}_change_pct", pc(z["2026"], z["2025"]))
+        for y in ("2025", "2026"):
+            rows.append(row(T, "ssb:norway", v, f"{y}-01-01T00:00:00Z", z[y], f"{v}, January to September (MWh)", y))
     A["q1140"]["sentence"] = (f"Norway sold {f['net_export_mwh_2026'] / 1e6:.1f} TWh more electricity abroad than it bought from January to September 2026, against {f['net_export_mwh_2025'] / 1e6:.1f} TWh "
                               f"in the same months of 2025, the most of any year held: {-f['change_pct']:.0f}% less. Its exports fell to {f['export_mwh_2026'] / 1e6:.1f} TWh from {f['export_mwh_2025'] / 1e6:.1f}, "
                               f"and its imports rose to {f['import_mwh_2026'] / 1e6:.1f} TWh from {f['import_mwh_2025'] / 1e6:.1f}.")

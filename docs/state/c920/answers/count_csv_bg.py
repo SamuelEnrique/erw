@@ -244,6 +244,8 @@ def q1127():
     put("q1127", "first_year", min(yr)); put("q1127", "last_year", max(yr))
     put("q1127", "renewals_2026", yr.get("2026", 0)); put("q1127", "renewals_2000s", sum(v for y, v in yr.items() if "2000" <= y <= "2009"))
     put("q1127", "renewals_2010s", sum(v for y, v in yr.items() if "2010" <= y <= "2019")); put("q1127", "renewals_2020s", sum(v for y, v in yr.items() if y >= "2020"))
+    iss = sorted((r["event_date"][:10], r["x_plant"]) for r in rows("nrc_license_actions") if r["event_type"] == "license_renewal" and r["status"] == "issued")
+    put("q1127", "last_renewal_date", iss[-1][0]); put("q1127", "last_renewal_plant", iss[-1][1]); put("q1127", "first_renewal_date", iss[0][0]); put("q1127", "first_renewal_plant", iss[0][1])
 
 
 def q1128():
@@ -449,6 +451,9 @@ def q1140():
     g = ytd_var("ssb_norway_electricity_monthly", "total_electricity_generation", "09")
     put("q1140", "net_export_share_of_generation_pct_2026", 100 * net["2026"] / g["2026"])
     put("q1140", "years_net_importer", sum(1 for y in net if net[y] < 0))
+    for v in ("hydro_power_generation", "gross_electricity_consumption", "total_electricity_generation"):
+        z = ytd_var("ssb_norway_electricity_monthly", v, "09")
+        put("q1140", f"{v}_mwh_2026", z["2026"]); put("q1140", f"{v}_mwh_2025", z["2025"]); put("q1140", f"{v}_change_pct", pct(z["2026"], z["2025"]))
 
 
 ALL = {f"q{n}": globals()[f"q{n}"] for n in range(1121, 1141)}

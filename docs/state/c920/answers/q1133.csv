@@ -1,5 +1,5 @@
 # Chain 920, q1133: How many of America's utilities own or operate transmission, by kind of owner, in EIA's list of October 2026?
-# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:11:09Z
 # Careful: EIA-861's utility data, data year 2025 (read October 2026) and 2015: each utility's row (EIA lists a utility once a year under one state), its ownership, and its mark for transmission among its activities. EIA's activity is owning or operating transmission; the form does not split the two.
 # eia861_utility_data: Retrieved: 20261023T030550Z (UTC) by warehouse/connectors/eia861_utility_data.py (the zips as saved by earlier runs)
 # eia861_utility_data: Source: eia:eia861:utility_data U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Utility_Data_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

@@ -204,7 +204,11 @@ q1126 top_facility: route 2 'Watts Bar'  route 1 'Watts Bar'  equal
 q1126 top_facility_reports: route 2 2  route 1 2  equal
 q1126 top_state: route 2 'AL'  route 1 'AL'  equal
 q1126 top_state_reports: route 2 2  route 1 2  equal
+q1127 first_renewal_date: route 2 '2000-03-23'  route 1 '2000-03-23'  equal
+q1127 first_renewal_plant: route 2 'Calvert Cliffs 1 & 2'  route 1 'Calvert Cliffs 1 & 2'  equal
 q1127 first_year: route 2 '2000'  route 1 '2000'  equal
+q1127 last_renewal_date: route 2 '2026-04-02'  route 1 '2026-04-02'  equal
+q1127 last_renewal_plant: route 2 'Diablo Canyon 1 & 2'  route 1 'Diablo Canyon 1 & 2'  equal
 q1127 last_year: route 2 '2026'  route 1 '2026'  equal
 q1127 renewals_2000: route 2 2  route 1 2  equal
 q1127 renewals_2000s: route 2 35  route 1 35  equal
@@ -593,6 +597,12 @@ q1140 change_pct: route 2 -78.03035808171389  route 1 -78.03035808171389  equal
 q1140 export_mwh_2025: route 2 25255745.0  route 1 25255745.0  equal
 q1140 export_mwh_2026: route 2 17270952.0  route 1 17270952.0  equal
 q1140 first_year: route 2 '1993'  route 1 '1993'  equal
+q1140 gross_electricity_consumption_change_pct: route 2 4.169886971546943  route 1 4.169886971546943  equal
+q1140 gross_electricity_consumption_mwh_2025: route 2 100629706.0  route 1 100629706.0  equal
+q1140 gross_electricity_consumption_mwh_2026: route 2 104825851.0  route 1 104825851.0  equal
+q1140 hydro_power_generation_change_pct: route 2 -10.109543456001225  route 1 -10.109543456001225  equal
+q1140 hydro_power_generation_mwh_2025: route 2 106686519.0  route 1 106686519.0  equal
+q1140 hydro_power_generation_mwh_2026: route 2 95900999.0  route 1 95900999.0  equal
 q1140 import_mwh_2025: route 2 7930342.0  route 1 7930342.0  equal
 q1140 import_mwh_2026: route 2 13464623.0  route 1 13464623.0  equal
 q1140 net_export_mwh_1993: route 2 5658975.0  route 1 5658975.0  equal
@@ -632,6 +642,9 @@ q1140 net_export_mwh_2026: route 2 3806329.0  route 1 3806329.0  equal
 q1140 net_export_share_of_generation_pct_2026: route 2 3.503868743129338  route 1 3.503868743129338  equal
 q1140 rank_2026: route 2 21  route 1 21  equal
 q1140 top_year: route 2 '2025'  route 1 '2025'  equal
+q1140 total_electricity_generation_change_pct: route 2 -7.903794145957677  route 1 -7.903794145957677  equal
+q1140 total_electricity_generation_mwh_2025: route 2 117955109.0  route 1 117955109.0  equal
+q1140 total_electricity_generation_mwh_2026: route 2 108632180.0  route 1 108632180.0  equal
 q1140 years: route 2 34  route 1 34  equal
 q1140 years_net_importer: route 2 9  route 1 9  equal
-636 figures recounted, 0 differ
+649 figures recounted, 0 differ
