@@ -34,6 +34,34 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:04 UTC
+
+- **C940-141, eye read 46 and mends 92 and 93** (table91 as built, seed 94046, the whole table; `runs/c940/eye46/`):
+  - Kept rows: 49 of 60 right.
+    - Not right, all mended (3):
+      - K2 and K6: MDU's "At full capacity, the data center requires 180 megawatts" had no state, though the sentence before names "near Ellendale, North Dakota" and the NDPSC.
+      - K49: Alliant's "Signed an approximately 370 MW electric service agreement in Iowa, total contracted data center demand is now approximately 3.4 GW" (1 May 2026) gave the total IA; it spans Iowa and Wisconsin.
+    - Known limits (8):
+      - Port Washington with no state (K5, K8, K16);
+      - CenterPoint's chart of cumulative energization by year (K7);
+      - DTE's ranges kept at their top (K12, K15, K60);
+      - NorthWestern's items under "Montana Large-Load Opportunities" on slides that also name South Dakota (K41).
+  - Dropped sentences: 60 of 60 rightly left out, among them:
+    - FirstEnergy's "WV data center demand (contracted + pipeline) increased to 4.3 GW" (a total of two stages; the 4.3 GW is a row from its other sentence);
+    - Exelon's "~45% of ~19 GW committed large load pipeline" (a row through chain 900's reader).
+  - **Mend 92:** when nothing in the sentence or its company gives a state, the text read before the sentence gives one if it names exactly one state, by name, commission or a place with its state. The basis reads "the text read before it names the state". Not when the sentence names one of the parent's companies, or several companies together.
+    - Without the guard: Alliant's "IPL's and WPL's currently executed electric service agreements" (2.1 GW, Iowa and Wisconsin) took WI from a sentence naming only Wisconsin, and Southern's "traditional electric operating companies" (nine GW, three states) took GA.
+    - With the guard, 43 rows gain a state:
+      - MDU's Applied Digital rows, ND (19);
+      - NorthWestern's letters of intent and development agreements "for data centers being developed in Montana", MT (10);
+      - WEC's Vantage and Port Washington rows after "southern Wisconsin", WI (12);
+      - PPL's "2.3 GW of this load" after "In Kentucky", KY. This mends the Known limit of C940 (KU named for LG&E's and KU's load) only in its state; the company stays KU.
+      - Black Hills's 600 MW, WY.
+    - One row fewer (1,002): Black Hills's 1.8 GW "in Cheyenne" (5 August 2026) now has WY, the same as its other row in the document.
+  - **Mend 93:** a figure its own words call a total no longer takes a state named only in a comma part that holds another figure. 1 row: Alliant's 3.4 GW.
+  - Tests: three in `TestMendNinetyTwo`, two in `TestMendNinetyThree`; each class fails on the reader before its mend. 255 tests pass; the tree-walking tests give 40 passed, 6 skipped.
+  - Table93 is built and verified (1,002 rows; all 762 found again, 0 failed). It waits for the lock.
+
 ## 14:58 UTC
 
 - **C940-140, the service dates: rows with no date whose figure a year follows; mends 90 and 91** (tables 89 to 91 as built; `runs/c940/nodate_year.out`):
