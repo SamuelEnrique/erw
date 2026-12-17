@@ -4297,3 +4297,73 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y73.md`. The round is 
   - q1455 (every outsider, no professional: R4 alone keeps nothing);
   - q1454, q1450 (one engineer); q1441 and q1459 (no reader stopped).
 - **Not sent to the panel:** q1442, q1444, q1446, q1447, q1448, q1449, q1452, q1456, q1457 and q1458 (above); q1443 (refused).
+
+## Part BX: the 20 answers (q1461 to q1480)
+
+- **Answers:** questions in `questions_bx.md`, written before any figure of their tables was opened, each table's variables and span listed first; answers in `answers/q1461` to `q1480` (CSV, Python, Stata), `answersBX.json`, built by `build_bx.py`.
+- **Route 2:** `count_csv_bx.py`, written and committed before route 1's code: 335 figures at first, 436 after round Y74's checks (SPP's wind made, the hybrid contracts' battery size, the sub-regions' bases, CAISO's imports beside EIA-930's), 507 with the specs' series; 0 differ.
+- **Answered in part, by name:** q1470 asked for the CAISO, ERCOT and SPP queues; the ERW's summary of ERCOT's queue holds no withdrawals, so the answer counts CAISO and SPP.
+- **Tables thinner than their spans, named in the answers:** ERCOT's battery days lack 4 to 6 December 2025 and 12 to 14 December 2026 (q1464); the lower 48's lack 12 to 15 December 2026 (q1480).
+- **A column that moved under a finding:** CAISO's own imports column (q1462) was 97% of EIA-930's net imports a day in December 2025 and 50% in December 2026; the answer now says so.
+- **Scored for round Y74:** q1463, q1462, q1467 with q1460 (Y73's T4 retested), q1480, q1471, q1470, q1476, q1469 and q1461.
+- **Not sent:** q1464 (near q1480, 11 of 14 days); q1465 (two grids counting differently); q1466 (weather with no grid figure); q1468 (a small gap); q1472 and q1473 (2023's); q1474 (no change over time); q1475 (ends in 2023, does not say what was built); q1477 (a third California battery figure); q1478 (selections of 2023 and 2024); q1479 (each year's dollars, ends in 2024).
+
+## Round Y74: three kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y74.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. Four meet the trade rule; T3 (California's imports) dies on a fault the readers suspected and a second publisher confirms; three are kept after their faults were checked and mended. Specs: `docs/state/c920/posts/build_specs_bx.py` (6 specs, 95 checks, 0 differ). The next finding number is Y86.
+
+### Y83 (q1463): SPP's December wind curtailment, as a share
+
+- **The one sentence:** From 1 to 14 December 2026 SPP curtailed 11.7% of the wind power its turbines could have made, the highest share of any year from 2018, level with 2022's 11.6% and twice 2025's 5.7%.
+- **The one number:** 11.7%.
+- **The numbers:**
+  - 630 GWh curtailed and 4,753 GWh made, 1 to 14 December 2026; 534 GWh curtailed in 2022, 270 GWh in 2025, 6.9 GWh in 2014 (curtailment from 2014, the output from July 2018).
+  - The share each year: 1.7% (2018), 1.2%, 2.0%, 10.0% (2021), 11.6% (2022), 9.3%, 9.9%, 5.7% (2025), 11.7% (2026).
+  - Day by day, 2026 passed 2022's 14-day total on 12 December.
+- **What the readers got right:** the GWh record against 2014 ignored the fleet's growth; the share answers it and shows 2026 level with 2022; two weeks are two weeks (the span is the same every year).
+- **Why now:** December so far; the table runs to 14 December 2026.
+- **Source line:** "Source: Southwest Power Pool, VER curtailments (SPP's balancing area), and U.S. EIA, EIA-930 hourly wind output (SWPP); the share is the ERW's sum of the two; via ERW (spp_curtailment_daily, eia930_ba_wind_solar_hourly)."
+- **Be careful about:** the share mixes two publishers' figures; Central days; no cause given (weather, transmission and prices are not in the tables).
+- **Two charts:**
+  - `spp_wind_curtail_share_bars`: the share, 1 to 14 December, each year from 2018 to 2026.
+  - `spp_wind_curtail_days_run`: GWh curtailed added up day by day, 2022, 2025 and 2026.
+
+### Y84 (q1476): the battery's adder in solar-plus-battery contracts
+
+- **The one sentence:** In solar-plus-battery contracts signed from 2022 the battery added a median $8,998 per MW of battery a month, 44% more than in those signed before ($6,267), and the batteries were larger against their solar plants.
+- **The one number:** +44% per MW of battery a month.
+- **The numbers:**
+  - 22 contracts from 2022 and 53 before, 2024 dollars; median battery-to-solar ratio 0.64 against 0.50; per MWh stored $73.91 against $52.12 (+42%); per MWh of solar $31.82 against $14.78.
+  - By the year signed, per MW a month: $5,659 (2019, 11 contracts), $6,493 (2020, 18), $6,411 (2021, 18), $7,704 (2022, 9), $9,042 (2023, 5), $10,397 (2024, 4), $11,226 (2025, 4).
+- **What the readers got right:** a bigger adder per MWh of solar partly means bigger batteries (the ratio rose); 22 contracts is a thin sample.
+- **Why now:** contracts signed in 2024 and 2025 carry the highest adders; the year's end is when buyers set next year's prices.
+- **Source line:** "Source: Lawrence Berkeley National Laboratory, Utility-Scale Solar, 2025 Data Update, PV+Battery Hybrid PPA Price sheet; via ERW (lbnl_hybrid_ppa_prices)."
+- **Be careful about:** medians of few contracts a year (4 in 2024 and 2025); levelized adders as Berkeley Lab gives them; no cause given.
+- **Two charts:**
+  - `hybrid_adder_mw_month_bars`: the median adder per MW of battery a month, by the year signed, 2019 to 2025.
+  - `hybrid_adder_index_run`: the adder per MWh of solar and per MW of battery a month, 2019 = 100.
+
+### Y85 (q1469): where demand grew from 2019 to 2025
+
+- **The one sentence:** Average power demand grew 10% or more from 2019 to 2025 in only 10 of EIA's 71 grid sub-regions, and fell in 35; the most was 42% in the Grand River Dam Authority's area, 39% in the Omaha Public Power District's and 32% in the Dominion Virginia Power zone.
+- **The one number:** 10 of 71.
+- **The numbers:**
+  - Grand River Dam Authority 673 MW to 958 MW on average; Omaha Public Power District 1,360 MW to 1,894 MW; Dominion Virginia Power zone 11.7 GW to 15.4 GW.
+  - The ten that grew the most: GRDA 42%, OPPD 39%, DOM 32%, OKGE 20%, NPPD 17%, WAUE 16%, RECO 14%, PNM 13%, SPS 11%, EKPC 11%; seven of them in SPP.
+- **What the readers got right:** small bases (the Grand River Dam Authority averaged 673 MW in 2019): each base is given; weather is not removed: said.
+- **Not checkable in the table:** changes in sub-region boundaries (the table gives none; the three hold 8,664 to 8,735 of 8,760 hours in both years).
+- **Why now:** 2025 is the newest whole year; demand growth is the year's question.
+- **Source line:** "Source: U.S. EIA, Hourly Electric Grid Monitor (EIA-930), demand by subregion, average over the hours held; via ERW (subregion_demand_growth)."
+- **Be careful about:** two single years, weather not removed; EIA's names and codes; no cause given (the tables do not say data centres).
+- **Two charts:**
+  - `subregion_growth_bars`: the ten sub-regions that grew the most.
+  - `subregion_growth_run`: the top three each year, 2019 = 100.
+
+### Dead in Part BX
+
+- **Failed the panel:**
+  - q1462 (met the trade rule; dies on the confirmed fault above);
+  - q1467 with q1460 (Y73's T4 retested: no reader stopped; "California's battery growth is known");
+  - q1471 (no engineer); q1470 (no investor);
+  - q1480 and q1461 (no reader stopped).
+- **Not sent to the panel:** q1464, q1465, q1466, q1468, q1472, q1473, q1474, q1475, q1477, q1478 and q1479 (above).

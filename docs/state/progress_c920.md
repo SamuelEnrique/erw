@@ -369,6 +369,13 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Chain 900: C920-28 landed in landing AG (07:23 UTC); erw-land3 removed; the render gate now waits on the data lock (exit 5).
 - Lessons for Y74: a gloss is a claim, use the publisher's name; lead with a ratio when "nominal" would be the first fault; set output growth beside capacity growth; say the like-for-like span in the post.
 
+### 17 December 2026, 07:30 to 08:00 UTC: Part BX and round Y74, three kept for the trade (Y83 to Y85)
+
+- Part BX (q1461 to q1480), questions before any figure of their tables, each table's variables and span listed first; route 2 first, then route 1: 335 figures, 0 differ (507 after round Y74's checks and the specs' series). q1470 answered in part by name (the summary of ERCOT's queue holds no withdrawals). Glosses the tables do not give taken out of the careful notes before any reader.
+- Round Y74: nine from Part BX, T4 retesting Y73's California batteries with the MW operating beside the output. Valid (Thanksgiving 3 of 3, negative 0). No R0 survivor. Four met the trade rule; T3 (California's December imports 12.2% against 27.6%) died on a fault an engineer suspected: CAISO's own imports column was 97% of EIA-930's net imports in December 2025 and 50% in December 2026, so most of the fall is the column. Kept, mended: Y83 (q1463, SPP curtailed 11.7% of its December wind, level with 2022's 11.6%, twice 2025's), Y84 (q1476, the battery adder per MW a month up 44% in contracts signed from 2022, the batteries larger too), Y85 (q1469, demand up 10% or more from 2019 to 2025 in 10 of 71 EIA sub-regions, 35 fell).
+- `build_specs_bx.py`: spp_wind_curtail_share_bars, spp_wind_curtail_days_run, hybrid_adder_mw_month_bars, hybrid_adder_index_run, subregion_growth_bars, subregion_growth_run; 95 checks, 0 differ. `round_y74.md`, candidates.md Part BX and Round Y74. The next finding is Y86.
+- Lessons for Y75: set a share from one publisher's dashboard column beside a second publisher's count before sending; a record in volume asks for a share; a price per unit of output asks for the size it buys; a retest that answers the fault can still fail on news value.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
@@ -385,5 +392,6 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Specs of Y78 and Y79 (`build_specs_bu.py`) wait for the render gate with the rest.
 - Specs of Y80 and Y81 (`build_specs_bv.py`) wait for the render gate with the rest.
 - Specs of Y82 (`build_specs_bw.py`) wait for the render gate with the rest.
-- Part BX (q1461 to q1480), questions before any table, each table's variables and span read from the table itself; then both routes and round Y74 (Y73's lessons above). Candidates to retest: California's autumn battery output beside EIA-860's operating MW; New England's net imports from Canada; wind against coal in December once EIA's hours fill.
+- Specs of Y83 to Y85 (`build_specs_bx.py`) wait for the render gate with the rest.
+- Part BY (q1481 to q1500), questions before any table, each table's variables and span read from the table itself; then both routes and round Y75 (Y74's lessons above). Candidates to retest: New England's net imports from Canada; wind against coal in December once EIA's hours fill; the landing row C920-29 for chain 900 after Part BY.
 - Part BS (q1361 to q1380), questions before any table, each variable's span read first, repeats checked by subject words against every part and the kept findings; then both routes and round Y69 (Y68's lessons: the run beside any fixed price line; days are not hours; a margin against padded counts; words the outsider can hold, dollars and homes rather than TWh; say when DC is counted).
