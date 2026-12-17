@@ -278,6 +278,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 22:58 **Landing AE landed:** merge `8e0bd09d6` (run 49921330604, checks passed 22:54), Vercel success 22:57:45; after snapshot c900-after-land35 against c900-before-land35: 29 pages, 0 differences (expected). C920-26 marked landed on `wip/c900-land36` (landing AF's base). `erw-land3` removed.
 - 23:10 No row waiting; dm_predict still running (from 20:14); drive C 14.9 GB free.
 - 23:40 No row waiting; dm_predict in its fourth hour (from 20:14; yesterday's run ended about 06:20); drive C 14.8 GB free.
+- 00:13 (17 December) **Correction to 21:16:** at 00:10 drive C fell from 14.8 GB free to 105 MB and was at 8.9 GB by 00:12, while the page file stayed allocated at 9,728 MB: so the dips are not (or not only) the page file. Cause still open: a file written and deleted by a data step (dm_predict runs since 20:14), the Windows Search indexer (180 GB written since boot) or the BigFix client. The watch now records each process's writes against a baseline (Win32_Process WriteTransferCount) when drive C falls below 4 GB, to name it. About 6 GB stayed used after the 00:10 dip.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
