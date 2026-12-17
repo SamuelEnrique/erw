@@ -1,0 +1,52 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+_ TestMendHundredThirteen.test_a_chain_900_row_still_takes_its_measures_kind __
+
+self = <test_session26020_c940_mend13.TestMendHundredThirteen testMethod=test_a_chain_900_row_still_takes_its_measures_kind>
+
+    def test_a_chain_900_row_still_takes_its_measures_kind(self):  # guard
+        x = {"status": "asked", "x_load_kind": "", "x_measure_words": "data center pipeline"}
+>       self.fill_kind()(x)
+        ^^^^^^^^^^^^^^^^
+
+tests\test_session26020_c940_mend13.py:1222: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <test_session26020_c940_mend13.TestMendHundredThirteen testMethod=test_a_chain_900_row_still_takes_its_measures_kind>
+
+    def fill_kind(self):
+        spec_b = importlib.util.spec_from_file_location("c925_build_c940m113", os.path.join(C925, "build_table.py"))
+        B = importlib.util.module_from_spec(spec_b)
+        spec_b.loader.exec_module(B)
+>       return B.fill_kind
+               ^^^^^^^^^^^
+E       AttributeError: module 'c925_build_c940m113' has no attribute 'fill_kind'
+
+tests\test_session26020_c940_mend13.py:1213: AttributeError
+________ TestMendHundredThirteen.test_a_row_with_no_figure_has_no_kind ________
+
+self = <test_session26020_c940_mend13.TestMendHundredThirteen testMethod=test_a_row_with_no_figure_has_no_kind>
+
+    def test_a_row_with_no_figure_has_no_kind(self):
+        x = {"status": "none named", "x_load_kind": "", "x_measure_words": "no MW or GW figure of data-center or large load in 209 documents"}
+>       self.fill_kind()(x)
+        ^^^^^^^^^^^^^^^^
+
+tests\test_session26020_c940_mend13.py:1217: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <test_session26020_c940_mend13.TestMendHundredThirteen testMethod=test_a_row_with_no_figure_has_no_kind>
+
+    def fill_kind(self):
+        spec_b = importlib.util.spec_from_file_location("c925_build_c940m113", os.path.join(C925, "build_table.py"))
+        B = importlib.util.module_from_spec(spec_b)
+        spec_b.loader.exec_module(B)
+>       return B.fill_kind
+               ^^^^^^^^^^^
+E       AttributeError: module 'c925_build_c940m113' has no attribute 'fill_kind'
+
+tests\test_session26020_c940_mend13.py:1213: AttributeError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredThirteen::test_a_chain_900_row_still_takes_its_measures_kind
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredThirteen::test_a_row_with_no_figure_has_no_kind
+2 failed in 0.30s

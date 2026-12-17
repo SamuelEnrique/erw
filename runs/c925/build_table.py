@@ -192,6 +192,13 @@ def bespoke_mw():
     return out
 
 
+def fill_kind(x):
+    """Chain 900's readers' rows take their load kind by the measure words they read; a "none named" row, which has no
+    figure, takes none (mend 113)."""
+    if not x.get("x_load_kind") and x["status"] != "none named":
+        x["x_load_kind"] = R.load_kind("", x["x_measure_words"], x["x_measure_words"], "") + ", the reader's measure"
+
+
 def drop_repeats(rows, skipped):
     """Session 26005: a figure a document repeats (same MW, stage, state, date words, period and reader) is one row; the
     repeats go to skipped. Session 26023 (mend 98): two figures whose kinds come from table labels right before them,
@@ -285,8 +292,7 @@ def main():
     rows += rs
     skipped += sk
     for x in rows:
-        if not x.get("x_load_kind"):  # chain 900's readers: by the measure they read
-            x["x_load_kind"] = R.load_kind("", x["x_measure_words"], x["x_measure_words"], "") + ", the reader's measure"
+        fill_kind(x)
         if not x.get("event_id"):
             x["event_id"] = "c925:" + hashlib.sha1("|".join([x["source_url"], x["x_measure_words"], x["x_value_as_written"], x.get("x_state", ""),
                                                               x.get("x_service_date_words", "")]).encode()).hexdigest()[:16]

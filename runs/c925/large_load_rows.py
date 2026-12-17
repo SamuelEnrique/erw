@@ -274,6 +274,8 @@ def load_kind(before, after, s, ctx):
         return "large load; the sentence names data centers"
     if DC.search(ctx):  # session 26023 (mend 89): the label says where data centers are named
         return "large load; the text read before it names data centers"
+    if NONDC.search(ctx):  # mend 112: "potential customer interest from this industry", cryptocurrency mining before it
+        return f"not data centers (the text read before it: {NONDC.search(ctx).group(0)})"
     return "large load; data centers not named in the sentence or the text read before it"
 
 

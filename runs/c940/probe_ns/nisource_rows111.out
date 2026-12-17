@@ -1,0 +1,7 @@
+3 rows, 3 groups, Counter({'under agreement': 3})
+G1 mw=300 under agreement stage=[(the "Alphabet Contract")](the sentence before) st=IN date=[in 2030] kind=large load; the text read before it names dat x1 ['2026-05-06']
+   W: l provide service to Alphabet's subsidiary pursuant to a capacity commitment beginning in summer 2026 and increasing to 300 MW commencing in 2030.
+G2 mw=788 under agreement stage=[(the "Microsoft Contract")](the sentence) st=IN date=[in 2031] kind=large load; the sentence names data centers x1 ['2026-10-28']
+   W: cility to be located in NIPSCO's service territory pursuant to a capacity commitment beginning in 2028 and increases to 788 MW commencing in 2031 (the "Microsoft Contract").
+G3 mw=2400 under agreement stage=[Data Center Contract](the sentence) st=IN date=[by the end of 2032] kind=large load; the sentence names data centers x1 ['2025-10-29']
+   W: provide electric service to the Customer pursuant to a capacity commitment beginning in 2027 and increasing annually to 2,400 MW by the end of 2032 and will construct up to 3,000 MW of dispatchable generation to provide such elect

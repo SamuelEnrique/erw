@@ -1,0 +1,11 @@
+7 rows, 5 groups, Counter({'asked': 7})
+G1 mw=125 asked stage=[seeking](the sentence) st=WA date=[starting in 2029] kind=large load; data centers not named in the sen x1 ['2026-06-02']
+   W: The Customer is seeking an initial load demand of 125 megawatts (MW) starting in 2029, with a pathway to expand to 500 MW by 2032, subject to further evaluation
+G2 mw=125 asked stage=[seeking](the sentence) st=WA date=[starting in 2029] kind=large load; the text read before it names dat x2 ['2026-08-03', '2026-11-04']
+   W: The developer is seeking an initial load demand of 125 MW starting in 2029, with a pathway to expand to 500 MW by 2032.
+G3 mw=500 asked stage=[MOU](the sentence) st= date=[] kind=data centers (the words after it) x1 ['2026-06-12']
+   W:  community interest and concern related to Avista's previously announced Memorandum of Understanding (MOU) with the new 500MW data center developer.
+G4 mw=500 asked stage=[seeking](the figure before it) st=WA date=[by 2032] kind=large load; data centers not named in the sen x1 ['2026-06-02']
+   W: The Customer is seeking an initial load demand of 125 megawatts (MW) starting in 2029, with a pathway to expand to 500 MW by 2032, subject to further evaluation, regulatory review and the execution of definitive agreements.
+G5 mw=500 asked stage=[seeking](the figure before it) st=WA date=[by 2032] kind=large load; the text read before it names dat x2 ['2026-08-03', '2026-11-04']
+   W: The developer is seeking an initial load demand of 125 MW starting in 2029, with a pathway to expand to 500 MW by 2032.

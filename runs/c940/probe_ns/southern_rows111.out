@@ -1,0 +1,19 @@
+10 rows, 9 groups, Counter({'under agreement': 10})
+G1 mw=4000 under agreement stage=[have contracts with](the sentence before) st= date=[] kind=large load; the text read before it names dat x1 ['2026-11-05']
+   W: Additional contracts totaling approximately four GWs of electric load have been agreed with customers and are subject to review by the applicable state PS
+G2 mw=5000 under agreement stage=[have contracts with](the sentence before) st= date=[] kind=large load; the text read before it names dat x1 ['2026-07-30']
+   W: Additional contracts totaling approximately five gigawatts of electric load have been agreed with customers and are subject to review by the applicable st
+G3 mw=8000 under agreement stage=[have contracts with](the sentence) st= date=[] kind=large load; the text read before it names dat x1 ['2025-10-30']
+   W: mers; since 2023, the traditional electric operating companies have contracts with new customers covering approximately eight gigawatts of such electric load, with each contract individually representing a maximum annual electric 
+G4 mw=9000 under agreement stage=[contracted](the sentence) st= date=[] kind=data centers and other load (the words before x1 ['2026-02-19']
+   W: lectric operating companies have contracted with new data centers and other large load customers covering approximately nine GWs of electric load, with each contract individually representing a maximum annual electric load greater
+G5 mw=11000 under agreement stage=[have contracts with](the sentence) st= date=[] kind=data centers and other load (the words before x2 ['2026-04-30', '2026-07-30']
+   W: electric operating companies have contracts with new data centers and other large load customers covering approximately 11 gigawatts of electric load, with each contract individually representing a maximum electric load greater th
+G6 mw=13000 under agreement stage=[Large Load Contracts](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-07-30']
+   W: Large Load Contracts totaling approximately 13 gigawatts of electric load (including substantially all signed after 2024) also contain minimum duration, t
+G7 mw=16000 under agreement stage=[Large Load Contracts](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-11-05']
+   W: Large Load Contracts totaling approximately 16 GWs of electric load (including substantially all signed after 2024) also contain minimum duration, termina
+G8 mw=16000 under agreement stage=[Large Load Contracts](the sentence) st= date=[] kind=large load; the text read before it names dat x1 ['2026-07-30']
+   W: The approximately 16 gigawatts of new contracts (Large Load Contracts) fully ramp up over several years after commencement of se
+G9 mw=20000 under agreement stage=[Large Load Contracts](the sentence) st= date=[] kind=large load; the text read before it names dat x1 ['2026-11-05']
+   W: The approximately 20 GWs of new contracts (Large Load Contracts) fully ramp

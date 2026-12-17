@@ -1195,5 +1195,33 @@ class TestMendHundredEleven(unittest.TestCase):  # session 26023, C940-173: Amer
         self.assertEqual(r["3.4"]["status"], "under agreement")
 
 
+class TestMendHundredTwelve(unittest.TestCase):  # session 26023, C940-175: IDACORP's 10-K for 2021
+    def test_other_load_named_before_the_sentence(self):
+        r, _ = read(find("idacorp", "approximately 2,000 MW of potential customer interest", filed="2022-02-17"))
+        self.assertEqual(r["2,000"]["x_load_kind"], "not data centers (the text read before it: cryptocurrency)")
+
+    def test_data_centers_named_before_still_come_first(self):  # guard: Otter Tail's "data centers ... Bitcoin mining"
+        self.assertEqual(R.load_kind("", " of load", "Demand from this new customer", "operator of data centers which support Bitcoin mining"),
+                         "large load; the text read before it names data centers")
+
+
+class TestMendHundredThirteen(unittest.TestCase):  # session 26023, C940-175: the "none named" rows' kind
+    def fill_kind(self):
+        spec_b = importlib.util.spec_from_file_location("c925_build_c940m113", os.path.join(C925, "build_table.py"))
+        B = importlib.util.module_from_spec(spec_b)
+        spec_b.loader.exec_module(B)
+        return B.fill_kind
+
+    def test_a_row_with_no_figure_has_no_kind(self):
+        x = {"status": "none named", "x_load_kind": "", "x_measure_words": "no MW or GW figure of data-center or large load in 209 documents"}
+        self.fill_kind()(x)
+        self.assertEqual(x["x_load_kind"], "")
+
+    def test_a_chain_900_row_still_takes_its_measures_kind(self):  # guard
+        x = {"status": "asked", "x_load_kind": "", "x_measure_words": "data center pipeline"}
+        self.fill_kind()(x)
+        self.assertEqual(x["x_load_kind"], "data centers (the words after it), the reader's measure")
+
+
 if __name__ == "__main__":
     unittest.main()

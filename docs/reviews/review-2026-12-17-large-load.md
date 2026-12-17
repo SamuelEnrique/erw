@@ -34,6 +34,16 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:14 UTC
+
+- **C940-175, every row of the remaining 34 companies read (Dominion, Southern, NextEra, PGE, Avista, Evergy, TEP, ALLETE, IDACORP, PSEG, NiSource, Otter Tail and 22 with one row); mends 112 and 113** (`runs/c940/probe_ns/*_rows111.out`, `singles112.out`):
+  - Right, or already listed: Dominion's and NextEra's copies of the merger deck (Dominion VA's 10.4 GW under ESAs, 11.1 GW under construction letters, 29.5 GW under engineering letters; the template text's 21, 51, 130 and 132 GW, Known limits; NextEra's 16.5 GW of federal hubs, Q5); Southern's contracts (8, 9, 11, 13, 16 and 20 GW, under agreement); PGE's executed contracts (430, 473 and 420 MW) and requests (1.3 and 1.7 GW); Avista's 125 MW growing to 500 MW; Evergy's ESAs (1.9 to 2.6 GW); TEP's 300 MW; NiSource's Alphabet, Microsoft and data center contracts (300, 788 and 2,400 MW); PSEG's inquiries (6.4, 9.4 and 11.8 GW); Cleco's 430 MW; Duke's 7.6 GW.
+  - Not right, mended (6 rows): IDACORP's "approximately 2,000 MW of potential customer interest from this industry" (four filings of 2022 and early 2023), the industry being "commercial and industrial cryptocurrency mining operations" in the sentence before; Otter Tail's 100 MW of 15 February 2022, a customer in "crypto mining"; ConEd's Port Authority Bus Terminal, 5 to 47 MW, under "Electrification". They read "data centers not named"; mend 89 reads data centers from the text before a sentence, but other load named there was not read.
+  - **Mend 112:** when the sentence names no kind and the text read before it names other load but not data centers, the row is not data centers, by that text. Tests: two in `TestMendHundredTwelve` (a guard: data centers named before still come first).
+  - Not right, mended (19 rows): the "none named" rows (a parent with no figure) carried a load kind, "data centers (the words after it), the reader's measure", read from their own note ("no MW or GW figure of data-center or large load in 209 documents"). **Mend 113** (`build_table.py`, now the function `fill_kind`): a row with no figure has no kind. Tests: two in `TestMendHundredThirteen`.
+  - Not sure: Otter Tail's 100 MW of 3 May 2022 is not stated; the sentence before says "Otter Tail Power added new load with a customer that is a builder and operator of next-generation data centers", which may mean the load is served, or contracted.
+  - 302 tests pass. Table113: 974 rows, 734 found again, 0 failed. Waits for the lock. With this, every company's rows have been read whole (C940-165 to C940-175), but FirstEnergy's 177 and Exelon's 37, most of them from chain 900's readers.
+
 ## 16:10 UTC
 
 - **C940-174, every Black Hills, Pinnacle West, PPL, AES and Alliant row read (table111: 85 rows in 57 groups); no change** (`runs/c940/probe_ns/*_rows111.out`, `continue_kind111.out`):
