@@ -34,6 +34,22 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:48 UTC
+
+- **C940-138, eye read 45 and mend 87** (table86 as built, seed 94045, the whole table; `runs/c940/eye45/`):
+  - Kept rows: 54 of 60 right.
+    - Not right, mended (1): K58, FirstEnergy's New Jersey slide of 8 November 2024. It names its state only as "NJ 1.2M NJ customers", so its 2,700 MW of large load studies and 30 MW of data center peak load had no state; the Ohio slide ("2.1M Ohio customers") had OH.
+    - Known limits (4): KU named for LG&E's and KU's "2.3 GW of this load" (K13); Port Washington with no state (K17, K59); DTE's "3-4 GW" kept at its top (K35).
+    - Not sure (1): AES's 310 MW of retail supply to data centers in Ohio (K15, as eye read 10).
+    - Right, with a loose stage word (K49): CenterPoint's "12 GWs of Batch Zero demand" is asked; the word "eligible" comes from the footnote, not the figure.
+  - Dropped sentences: 59 of 60 rightly left out.
+    - Not sure (1): D19, Idaho Power's Lamb Weston service "to exceed 20 MW", read as a threshold (as eye read 10).
+    - TEP's 300 MW agreement with a data center (D5, D41) is in Fortis's filing, which counts as another company's: TEP is not on the list.
+  - **Mend 87:** a count of one state's customers with its postal code ("1.2M NJ customers") gives that state when the sentence names no state, commission or place. A slide counting two states' customers ("553K WV & 289K MD customers") still gives none.
+    - Rows changed: 2, FirstEnergy's 2,700 MW and 30 MW of 8 November 2024, which gain NJ. No row is new or gone.
+    - Tests: two in `TestMendEightySeven`; one fails on the reader before the mend. 242 tests pass; the tree-walking tests give 40 passed, 6 skipped.
+    - Table87 is built and verified: all 764 found again, 0 failed. Not written yet: the daily run holds the data lock.
+
 ## 14:43 UTC
 
 - **C940-137, rows whose measure words continue the figure before** (table86 as built; `runs/c940/continues_read.out`):

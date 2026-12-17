@@ -18,6 +18,7 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 14:48 UTC (session 26023): eye read 45 (54 of 60 rows right, 59 of 60 sentences); mend 87 (one state's customer count gives the state, 2 rows gain NJ); table87 built and verified, NOT written (the daily run holds the lock). If this window stops here: when the lock is free and it is outside 17:00 to ~23:00 UTC, write table87 (`lock.py run --task "c940 large-load table (internal), mends 85 to 87" --minutes 30 -- bash runs/c940/write_internal.sh runs/c940/table87`), rebuild the sheets, add a landing row.
 - 14:43 UTC (session 26023): continues-the-figure-before rows read (55, all right; NorthWestern item by item); review C940-137. Table86 still waits for the lock.
 - 14:42 UTC (session 26023): not-load figures behind looser trigger words read (38 near load words, all right in outcome); review C940-136. Table86 still waits for the lock.
 - 14:41 UTC (session 26023): large no-load-word figures of rowless sentences read (74, all right); review C940-135. Table86 still waits for the lock.
