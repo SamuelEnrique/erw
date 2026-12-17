@@ -359,10 +359,14 @@ soft_step dm_predict_ahead "$PYTHON" warehouse/predict/ahead.py
 # Session 10000 (chain 701, the second data request 15 of docs/state/data_requests_predict.md, chain 730): the demand
 # forecast's longer backtest from 1 July 2016 (site/data/predict/long_backtest.json, 64 places, by year; about 70
 # minutes alone), once a week, on Sundays (UTC): a year's score moves only as new days come in. No ledger, no network
-if [ "$RUN_WEEKDAY" = "7" ]; then soft_step dm_predict_long_backtest "$PYTHON" warehouse/predict/long_backtest.py; fi
+# Chain 900 (session 21037, Samuel's word of 17 December 2026): also on any day the copy on disk was built more than 7
+# days ago (warehouse/predict/weekly_due.py). A Sunday build the push guard refused (wip/red-dm-*) left main's older
+# copy, and the place files' one-week rule in tests/test_predict.py then failed on every later run until a Sunday passed.
+if "$PYTHON" warehouse/predict/weekly_due.py site/data/predict/long_backtest.json "$RUN_WEEKDAY"; then soft_step dm_predict_long_backtest "$PYTHON" warehouse/predict/long_backtest.py; fi
 # the second data request 16 of the same file: the day-ahead price forecast's longer backtest from 2016 for the ten price
-# places (site/data/predict/long_price.json, by year; about 15 minutes), beside it on Sundays. No ledger, no network
-if [ "$RUN_WEEKDAY" = "7" ]; then soft_step dm_predict_long_price "$PYTHON" warehouse/predict/long_price.py; fi
+# places (site/data/predict/long_price.json, by year; about 15 minutes), beside it on Sundays, and on the days its copy
+# is more than 7 days old (as above). No ledger, no network
+if "$PYTHON" warehouse/predict/weekly_due.py site/data/predict/long_price.json "$RUN_WEEKDAY"; then soft_step dm_predict_long_price "$PYTHON" warehouse/predict/long_price.py; fi
 # the data request 18 of the same file: the 35 authorities added two to seven days ahead (site/data/predict/ahead_more.json,
 # ahead.py --more; about 70 minutes alone), beside them on Sundays; the daily ahead.json is unchanged. No ledger, no network
 if [ "$RUN_WEEKDAY" = "7" ]; then soft_step dm_predict_ahead_more "$PYTHON" warehouse/predict/ahead.py --more; fi
