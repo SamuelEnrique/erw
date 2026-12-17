@@ -1,4 +1,4 @@
-dropped sentences drawn and read: 607; reads 8896; settled {'right': 568, 'mended': 17, 'a row now': 10, 'known limits': 12}
+dropped sentences drawn and read: 607; reads 8956; settled {'right': 568, 'mended': 17, 'a row now': 10, 'known limits': 12}
   131cff06d546b8d2 aes 2024-08-01 -> mended | the newest read (eye), wrong; the sentence gives a row on table138 | eye:wrong
   471a078768dd49bc aes 2024-10-31 -> a row now | the newest read (eye57), right on an earlier table; the sentence gives a row on table138, read with the kept r | eye57:right
   ce8b5ac6e36494b6 alliant 2025-05-09 -> mended | the newest read (eye3), wrong; the sentence gives a row on table138 | eye3:wrong
@@ -9,7 +9,7 @@ dropped sentences drawn and read: 607; reads 8896; settled {'right': 568, 'mende
   3641553996f352f0 brighthorizon 2026-05-06 -> a row now | the newest read (eye39), right on an earlier table; the sentence gives a row on table138, read with the kept r | eye9:right; eye26:right; eye38:right; eye39:right
   d3ec59548c12a0e2 brighthorizon 2026-08-05 -> mended | the newest read (eye6), wrong; the sentence gives a row on table138 | eye6:wrong
   637f5f12e4777512 cenhud 2025-05-07 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye11:right; eye22:right; eye27:right; eye39:right; eye57:right; eye75:right; eye82:right; eye85:right; eye87:right; eye102:right; eye111:known limits; eye113:k
-  63b63d428b0a33eb cenhud 2025-05-07 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye11:right; eye25:right; eye87:right; eye92:right; eye106:right; eye111:known limits; eye113:known limits; eye132:known limits; eye140:known limits
+  63b63d428b0a33eb cenhud 2025-05-07 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye11:right; eye25:right; eye87:right; eye92:right; eye106:right; eye111:known limits; eye113:known limits; eye132:known limits; eye140:known limits; eye178:kno
   244b47b76e526db9 cenhud 2025-08-01 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye6:right; eye36:right; eye42:right; eye60:right; eye65:right; eye84:right; eye100:right; eye119:known limits; eye136:known limits; eye146:known limits; eye161
   c25ec62a47fe3f60 cenhud 2025-08-01 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye7:right; eye38:right; eye47:right; eye56:right; eye61:right; eye71:right; eye74:right; eye91:right; eye95:right; eye125:known limits; eye127:known limits; ey
   e4131abcb1922f88 cenhud 2025-08-01 -> known limits | settled by hand: listed, and Q7's default (a Known limit): Fortis's report of a sister company that files its  | eye8:right; eye35:right; eye37:right; eye46:right; eye60:right; eye65:right; eye81:right; eye82:right; eye86:right; eye92:right; eye100:right; eye127:known limi
@@ -26,7 +26,7 @@ dropped sentences drawn and read: 607; reads 8896; settled {'right': 568, 'mende
   c40636665cf874a5 firstenergy 2025-07-30 -> a row now | the newest read (eye), right on an earlier table; the sentence gives a row on table138, read with the kept row | eye:right
   c5e51589915c6f8b firstenergy 2025-07-30 -> a row now | the newest read (eye), right on an earlier table; the sentence gives a row on table138, read with the kept row | eye:right
   c2d567fffb75c3ad firstenergy 2026-10-27 -> mended | the newest read (eye), wrong; the sentence gives a row on table138 | eye:wrong
-  fdf51cbbabfe5de3 idacorp 2024-02-15 -> right | the newest read (eye171) | eye11:not sure; eye45:not sure; eye59:right; eye63:right; eye84:right; eye85:right; eye89:right; eye90:right; eye93:right; eye95:right; eye104:right; eye110:rig
+  fdf51cbbabfe5de3 idacorp 2024-02-15 -> right | the newest read (eye178) | eye11:not sure; eye45:not sure; eye59:right; eye63:right; eye84:right; eye85:right; eye89:right; eye90:right; eye93:right; eye95:right; eye104:right; eye110:rig
   14429267a4670d33 mdu 2024-11-07 -> mended | the newest read (eye3), wrong; the sentence gives a row on table138 | eye3:wrong
   db354644809861f8 nextera 2026-05-18 -> right | the newest read (eye165) | eye2:right; eye24:right; eye25:right; eye32:not sure; eye44:right; eye45:right; eye62:right; eye67:right; eye70:right; eye71:right; eye79:right; eye83:right; ey
   ac3ab926a3192b31 nextera 2026-07-24 -> mended | the newest read (eye22), not right; the sentence gives a row on table138 | eye8:wrong; eye22:not right
