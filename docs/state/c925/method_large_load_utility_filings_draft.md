@@ -180,6 +180,15 @@ under "innovative structures", a slide's label of wind output and a named solar 
 fresh draw after those: 54 of 60 rows right (the five not right are each a slide or a merger page of a kind the
 table's readers are told of, and one is not sure), and 59 of 60 sentences rightly left out.
 
+Then the company and state of each row read whole for the parents with several operating companies (106 rows named
+by a company; 85 right). Four narrow changes: two companies named together and joined by "and" own a figure together,
+so it falls to the parent, as does a figure of Southern's "traditional electric operating companies"; a state a
+slide's panel names just before a figure outweighs a company named in another panel; states named after "primarily
+in" are where most of a figure is, not its state; and a state named in "<state> demand up N% to <figure>" is that
+figure's only. A seventh fresh draw after those: 54 of 60 rows right (each of the four not right of a kind the table's
+readers are told of, or mended), and the last 10 sentences that gave no row and no draw had read, all rightly left
+out: every sentence of the extract that gives no row (545 of 957) has now been read by eye.
+
 ## What it is not
 
 - **Not a sum.** No figure is added to another: not across utilities, not across stages, not across quarters (Samuel's
