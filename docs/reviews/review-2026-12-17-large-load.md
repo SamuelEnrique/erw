@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:00 UTC
+
+- **C940-242, eye read 73 (table121, seed 94073, `runs/c940/eye73/`): no mend.**
+  - Kept rows: 51 of 60 right; 9 Known limits, each listed. CenterPoint's charts (K7, K50) and Oncor's chart of 3 March 2025 (K29). WEC's copies with no state (K17, K51) and its footnote naming Oracle (K19). FPL's 8 GW with no state (K45, C940-159). FirstEnergy's 14,365 MW (K55, C940-72) and NorthWestern's 10-Q of 5 November 2026 (K56, C940-234).
+  - Dropped sentences: 60 of 60 right. AES's "2.2 GW of new contracts, including long-term renewables PPAs and data center load growth" (31 October 2024, two copies) and "6.8 GW of new contracts, including renewables PPAs, data center load growth ... and retail supply" (10-K of 11 March 2025) stay out: each total mixes power AES sells with load, and gives no load figure apart. Its 1.2 GW of data center load (1 August 2024) is a row.
+
 ## 17:59 UTC
 
 - **C940-241, rows filed under a CIK other than their parent's (table121): 86, all a subsidiary that files apart and names itself; no change.** Oncor Electric Delivery's filings under Sempra (71 rows), Wisconsin Electric Power's under WEC Energy Group (12) and IPALCO's under AES (3, AES Indiana named). Each CIK is in the filings worklist under that parent, and each row's company is the filer or a company its sentence names.
