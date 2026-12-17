@@ -36,6 +36,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:25 UTC
+
+- **C940-259, found again by reader on table124: as C940-197; no change.** The generic reader's 738 rows are all found again, and its 19 "none named" rows have no figure. Of chain 900's readers' 221, 220 are found again: Exelon 29, FirstEnergy 134, NorthWestern 16, PG&E 41. The other is PG&E's 1,400 MW in final engineering of 13 February 2025: a figure the slide prints apart from its label, placed by its arithmetic, and its row says so.
+
 ## 18:24 UTC
 
 - **C940-258, eye read 78 (table124 as written, seed 94078, `runs/c940/eye78/`): no mend.**
