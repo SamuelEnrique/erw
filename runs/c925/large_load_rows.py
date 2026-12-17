@@ -477,6 +477,10 @@ def is_load(words, before, after, prev=False):
         return False, "not load: ownership of a resource"
     if re.search(r"NextEra Energy Resources(?:'s?)?\s+(?:\w+\s+){0,4}$", before):  # session 26008
         return False, "not load: a generation developer's capacity"
+    if re.search(r"\bNew (?:&|and) Expanding Load\b[^.;]{0,30}$", before, re.I):
+        return True, ""  # session 26023 (eye10 D41): "New & Expanding Load YTD 2022 ~200 MW" (CMS)
+    if re.match(r"\s*(?:\(\s*(?:MW|GW)s?\s*\)\s*)?of (?:additional|incremental|new) peak (?:demand|load)\b", after, re.I):
+        return True, ""  # session 26023 (eye10 D38): "4 GW of additional peak demand" is added load (PPL)
     mw, where = words
     if where == "after":
         nl, ld = NOT_LOAD.search(mw), LOAD.search(mw)
@@ -653,6 +657,8 @@ def rows_of(rec, ops, ul, par):
         # (after prev_stage: the next figure does not take this stage, "~3 GW" of further opportunities)
         if re.search(r"\b20\d\dE? load growth (?:remains at|totals)\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
             cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (T19, T20): a forecast (CenterPoint)
+        if stage_basis == "the figure before it" and re.search(r"\bload forecast\b[^.;]{0,40}$", before, re.I):
+            cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (eye10 K7): "load forecast, now expecting to energize 8 gigawatts"
         if cls != "under agreement" and re.search(r"\bapproved\s+(?:~\s*)?$", before) and re.match(r"\s*(?:[\w&.-]+\s+){0,2}(?:agreement|contract)s?\b", after, re.I):
             cls, stage_words, stage_basis = "under agreement", "approved", "the sentence"  # 26023: "the approved 1.4 GW Oracle agreement" (DTE)
         date_words = year = ""

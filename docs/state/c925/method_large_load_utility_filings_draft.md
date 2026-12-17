@@ -157,6 +157,10 @@ from each, a fourth fresh draw: 46 of 60 rows right, and 60 of 60 sentences righ
 again mostly slides: a quarter's studied and energized load set side by side, a generation total beside a data-center
 note, a storage opportunity. A reader of the table should take a slide's row with its words, not alone.
 
+Then the figure each parent shows per stage (the latest filing's largest single figure, 78 pairs): 61 right, 9 mended,
+among them Duke's 7.6 GW, which is secured under electric service agreements, read as asked before. A fifth fresh
+draw after that: 55 of 60 rows right, and 58 of 60 sentences rightly left out (both misses mended).
+
 ## What it is not
 
 - **Not a sum.** No figure is added to another: not across utilities, not across stages, not across quarters (Samuel's

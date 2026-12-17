@@ -276,5 +276,21 @@ class TestMendTwentySix(unittest.TestCase):  # session 26023, the figure each pa
         self.assertNotIn("3,500", r)
 
 
+class TestMendTwentySeven(unittest.TestCase):  # session 26023, the tenth eye read (runs/c940/eye10/, seed 94010)
+    def test_new_and_expanding_load_is_load(self):  # CMS's slides of 27 October 2022 (eye10 D41)
+        r, _ = read(find("cms", "New & Expanding Load YTD", filed="2022-10-27"))
+        self.assertEqual(r["200"]["status"], "not stated")
+
+    def test_an_added_peak_is_load(self):  # PPL's release of 6 November 2026 (eye10 D38)
+        r, sk = read(find("ppl", "probability of success of 50%", filed="2026-11-06"))
+        self.assertEqual(r["4"]["status"], "not stated")
+        self.assertNotIn("2.4", r)
+
+    def test_a_forecast_takes_no_stage_from_the_figure_before(self):  # CenterPoint, 23 April 2026 (eye10 K7)
+        r, _ = read(find("centerpoint", "now expecting to energize 8 gigawatts", filed="2026-04-23"))
+        self.assertEqual(r["8"]["status"], "not stated")
+        self.assertEqual(r["12"]["status"], "under agreement")
+
+
 if __name__ == "__main__":
     unittest.main()
