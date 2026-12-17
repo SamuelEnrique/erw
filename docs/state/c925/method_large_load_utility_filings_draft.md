@@ -291,7 +291,7 @@ right, then mended (two companies named together in the sentence before give the
 were rightly left out. 4 hold figures of one PG&E deck that the slide reader does not read, and 1 was a figure then
 mended (PG&E's 10 GW of interest before application).
 
-Every kept row those and the later draws took (17 December 2026, 43 draws to 20:06 UTC, the last of the 45 rows no draw had taken, and 13 more to 21:31 UTC), given one verdict on the table
+Every kept row those and the later draws took (17 December 2026, 43 draws to 20:06 UTC, the last of the 45 rows no draw had taken, and 14 more to 21:33 UTC), given one verdict on the table
 of mends 85 to 133 (whose rows mends 134 and 135 leave as they are): all 751 of the generic reader's rows. A verdict counts only for a row whose fields have not changed
 since it was given; since a blind second read of the rows one draw alone had taken (eye reads 100 and 102, which agreed on 117 of 121; the
 4 others were each a kind the readers are told of), every row has at least two (the 751st, a row since mend 131, has eye read 110's and the one of
@@ -307,7 +307,7 @@ Microsoft footnote, AES Indiana's 390 MW in three filings, Evergy's Digital Real
 of studies and Black Hills's option to 75 MW), and two settled as a listed kind read their own stage word; each is settled so (C940-315 to C940-318, C940-323, C940-326,
 from probes that set the verdicts of copies of one figure side by side, and each row settled right beside the entries
 of the list that name its figure).
-The dropped sentences the draws took (606, in 5,296 reads) are settled the same way, one verdict each: 567 rightly
+The dropped sentences the draws took (607, in 5,596 reads) are settled the same way, one verdict each: 568 rightly
 give no row, 12 are kinds the list holds, 17 give the figure a read found missed since its mend, and 10 give a row now
 (`runs/c940/settle_dropped.py`, `docs/state/c940/settled_dropped.csv`, C940-321).
 

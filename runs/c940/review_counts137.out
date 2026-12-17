@@ -18,8 +18,8 @@
                                      128  settled verdicts: known limits
                                       47  settled verdicts: not sure
                                        0  settled verdicts: not right
-                                     606  settled dropped sentences: sentences
-                                     567  settled dropped sentences: right
+                                     607  settled dropped sentences: sentences
+                                     568  settled dropped sentences: right
                                       12  settled dropped sentences: known limits
                                       17  settled dropped sentences: mended
                                       10  settled dropped sentences: a row now
@@ -87,6 +87,8 @@
                                 31 of 31  eye117: kept rows right
                                 47 of 60  eye118: kept rows right
                                 59 of 60  eye118: dropped sentences right
+                                52 of 60  eye119: kept rows right
+                                59 of 60  eye119: dropped sentences right
                                 54 of 60  eye12: kept rows right
                                 10 of 10  eye12: dropped sentences right
                                 56 of 60  eye13: kept rows right

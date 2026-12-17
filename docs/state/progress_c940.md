@@ -18,6 +18,7 @@ build is `runs/c940/table132/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 21:33 UTC: C940-336: eye read 119 blind (59/60 as settled); one dropped sentence never drawn before, right; settled dropped 607. If this window stops here: table137 is written; landing rows C940-70 to C940-74 requested; Part A goes on with probes and fresh eye reads (next seed 94120) on table137.
 - 21:32 UTC: C940-335: periods against forms and filing dates: no change. If this window stops here: table137 is written; landing rows C940-70 to C940-74 requested; Part A goes on with probes and fresh eye reads (next seed 94119) on table137.
 - 21:31 UTC: C940-334: eye read 118 blind (55/60 as settled, the 5 others the reader's, each listed); settled unchanged. If this window stops here: table137 is written; landing rows C940-70 to C940-74 requested; Part A goes on with probes and fresh eye reads (next seed 94119) on table137.
 - 21:29 UTC: C940-333: grids by state; mend 137 (an ISO named only before the sentence says so, 33 rows' basis); table137 written; tests 356 passed. If this window stops here: table137 is written; landing rows C940-70 to C940-74 requested; Part A goes on with probes and fresh eye reads (next seed 94118) on table137.

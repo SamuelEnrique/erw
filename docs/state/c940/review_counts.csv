@@ -20,8 +20,8 @@ settled verdicts: right,576,verdict == right
 settled verdicts: known limits,128,verdict == known limits
 settled verdicts: not sure,47,verdict == not sure
 settled verdicts: not right,0,verdict == not right
-settled dropped sentences: sentences,606,rows of docs/state/c940/settled_dropped.csv
-settled dropped sentences: right,567,verdict == right
+settled dropped sentences: sentences,607,rows of docs/state/c940/settled_dropped.csv
+settled dropped sentences: right,568,verdict == right
 settled dropped sentences: known limits,12,verdict == known limits
 settled dropped sentences: mended,17,verdict == mended
 settled dropped sentences: a row now,10,verdict == a row now
@@ -89,6 +89,8 @@ eye116: kept rows right,59 of 60,"runs/c940/eye116/kept_60.csv, verdict == right
 eye117: kept rows right,31 of 31,"runs/c940/eye117/kept_60.csv, verdict == right, of those judged"
 eye118: kept rows right,47 of 60,"runs/c940/eye118/kept_60.csv, verdict == right, of those judged"
 eye118: dropped sentences right,59 of 60,"runs/c940/eye118/dropped_60.csv, verdict == right, of those judged"
+eye119: kept rows right,52 of 60,"runs/c940/eye119/kept_60.csv, verdict == right, of those judged"
+eye119: dropped sentences right,59 of 60,"runs/c940/eye119/dropped_60.csv, verdict == right, of those judged"
 eye12: kept rows right,54 of 60,"runs/c940/eye12/kept_60.csv, verdict == right, of those judged"
 eye12: dropped sentences right,10 of 10,"runs/c940/eye12/dropped_60.csv, verdict == right, of those judged"
 eye13: kept rows right,56 of 60,"runs/c940/eye13/kept_60.csv, verdict == right, of those judged"
