@@ -16,7 +16,7 @@ The next twenty, in the way of Parts A to BO: questions a reader of December, th
 **Checked against the 1,300 questions before them,** by table (every earlier question on it) and by subject words (20 cents, than coal, than wind, euro, regional gasoline, West Coast, New York City, propane, businesses, century). Dropped before writing: regional gasoline (q106, q293), the first half of December by region (q909), Europe's gas from Russia (q433), homes against businesses by state (q203), the age of hydropower dams (q396).
 
 **Round Y65's lessons, applied to the choice:**
-- **Counts of states or countries, with the list behind each:** twelve of the twenty ask "in how many", so a reader finds her own state or country in the answer and no post names one state.
+- **Counts of states or countries, with the list behind each:** seventeen of the twenty ask "in how many" or "at how many" states, countries or hubs, so a reader finds her own state or country in the answer and no post names one state.
 - **A level is checked against its run:** each count question asks for a base year, and the answers carry every year between.
 - **Dollars as paid draw "inflation":** the price questions ask for a count over a line, not a seven-year percentage.
 - **A long baseline:** the weather questions ask against NOAA's 20th-century average, not the 27 years the table holds.
