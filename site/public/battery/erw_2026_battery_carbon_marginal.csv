@@ -7,8 +7,8 @@
 # t avoided per MW, each rate = (sum of discharge_mw x rate - sum of charge_mw x rate + each day's left x its mean charging rate) / 1000, rows with day_left_out 0; left = max(0, sum(sqrt(0.86) x charge_mw - discharge_mw / sqrt(0.86))) / sqrt(0.86)
 # day_left_out 1: the battery moves energy in an hour of that day with no average intensity, so the day is left out of both figures (5 days)
 # The marginal figure in site/data/battery_carbon_marginal.json: -99.4235 t CO2 per MW over 359 days; the average figure is in battery_carbon.json
-# Intensity retrieved: 20261202T131906Z; AVERT table retrieved: 20261210T192323Z; prices retrieved: 20261210T052525Z
-# Built: 2026-12-10T19:26:34Z by warehouse/derived/battery_carbon_marginal.py; model sha256 8a20a2459c63c4848d83a6d24f103a4d2f0fd64b01ea51187ad8ecea319334cd
+# Intensity retrieved: 20261202T131906Z; AVERT table retrieved: 20261214T104638Z; prices retrieved: 20261216T075141Z
+# Built: 2026-12-17T07:12:39Z by warehouse/derived/battery_carbon_marginal.py; model sha256 8a20a2459c63c4848d83a6d24f103a4d2f0fd64b01ea51187ad8ecea319334cd
 # Method: https://github.com/SamuelEnrique/erw/blob/main/docs/methods/battery_carbon.md (section 7)
 # Replication: erw_2026_battery_carbon_marginal_replication.do (Stata) and erw_2026_battery_carbon_marginal_replication.py (Python), each printing both figures
 hour_utc,local_day,local_month,day_left_out,charge_mw,discharge_mw,average_kg_per_mwh,marginal_kg_per_mwh
