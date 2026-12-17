@@ -38,7 +38,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## 16:27 UTC
 
 - **C940-185, figures not taken, table113: 1,672 (table84: 1,639), and a fresh draw of 60 (eye read 58, seed 94058, earlier draws left out, `runs/c940/eye58/`): no change.**
-  - The rise is repeats, 123 to 154 (mends 103 and 107 join more copies), and "an earlier value" 61 to 64: Oncor's 17, 8 and 44 GW of the chart's earlier quarter (mend 104, C940-156). The other reasons count as before, but "not load" 828 to 827.
+  - The rise is repeats, 123 to 154 (mends 103 and 107 join more copies), and "an earlier value" 61 to 64: Oncor's 17, 8 and 44 GW of the chart's earlier quarter (mend 104, C940-156). The other reasons count as before, but "not load" 828 to 827: Oncor's "Other 26 5 GW", a row since mend 97 (C940-180).
   - 60 of 60 rightly left out:
     - thresholds (Southern's "greater than 100 MWs" contracts, Idaho's 20 MW special contracts, Xcel's 50 and 100 MW tariffs, Utah's 100 MW law, a Delaware bill's "30+ GW");
     - generation, storage and renewable programs;
