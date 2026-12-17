@@ -1,0 +1,137 @@
+{
+ "id": "hybrid_adder_mw_month_bars",
+ "kind": "bars",
+ "title": "What the battery adds to solar-plus-battery contracts, per MW of battery a month, by the year signed, 2019 to 2025",
+ "titleLines": 3,
+ "source": "The battery's adder to the contract price, levelized, in 2024 dollars, the median of the contracts signed each year; the count of contracts is in each bar's name. Source: Lawrence Berkeley National Laboratory, Utility-Scale Solar, 2025 Data Update, PV+Battery Hybrid PPA Price sheet, via ERW (lbnl_hybrid_ppa_prices).",
+ "rows": [
+  {
+   "label": "2019",
+   "value": 5658.59749275422,
+   "display": "$5,659",
+   "tone": "mark",
+   "tick": true,
+   "name": "Signed in 2019: 11 contracts, median battery-to-solar ratio 0.50"
+  },
+  {
+   "label": "2020",
+   "value": 6493.483797145987,
+   "display": "$6,493",
+   "tone": "mark",
+   "tick": true,
+   "name": "Signed in 2020: 18 contracts, median battery-to-solar ratio 0.50"
+  },
+  {
+   "label": "2021",
+   "value": 6411.313717855786,
+   "display": "$6,411",
+   "tone": "mark",
+   "tick": true,
+   "name": "Signed in 2021: 18 contracts, median battery-to-solar ratio 0.76"
+  },
+  {
+   "label": "2022",
+   "value": 7703.877241047788,
+   "display": "$7,704",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Signed in 2022: 9 contracts, median battery-to-solar ratio 0.50"
+  },
+  {
+   "label": "2023",
+   "value": 9042.362258386358,
+   "display": "$9,042",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Signed in 2023: 5 contracts, median battery-to-solar ratio 0.53"
+  },
+  {
+   "label": "2024",
+   "value": 10396.606882380647,
+   "display": "$10,397",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Signed in 2024: 4 contracts, median battery-to-solar ratio 1.00"
+  },
+  {
+   "label": "2025",
+   "value": 11226.058026354778,
+   "display": "$11,226",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Signed in 2025: 4 contracts, median battery-to-solar ratio 0.95"
+  }
+ ],
+ "yMax": 12000,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 4000,
+   "label": "4,000"
+  },
+  {
+   "v": 8000,
+   "label": "8,000"
+  },
+  {
+   "v": 12000,
+   "label": "$12,000"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "per MW of battery a month,"
+ },
+ "notes": [
+  {
+   "i": 6,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "4 contracts"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1476",
+  "median_usd_mw_month": {
+   "2019": 5658.59749275422,
+   "2020": 6493.483797145987,
+   "2021": 6411.313717855786,
+   "2022": 7703.877241047788,
+   "2023": 9042.362258386358,
+   "2024": 10396.606882380647,
+   "2025": 11226.058026354778
+  },
+  "contracts": {
+   "2019": 11,
+   "2020": 18,
+   "2021": 18,
+   "2022": 9,
+   "2023": 5,
+   "2024": 4,
+   "2025": 4
+  }
+ }
+}
