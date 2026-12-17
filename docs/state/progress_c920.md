@@ -268,8 +268,10 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 - 00:47 to 00:56 UTC. Round Y56 tallied (`round_y56.md`): valid (Thanksgiving R4 3/3, the negative control 0); none survives R0; three kept for the trade after their faults were checked: Y47 (q1113, pumped storage: 0.05 MW of 59.3 GW under construction; the lead mended), Y48 (q1108, Texas's batteries 1.7 hours against California's 3.4; the MWh fault does not hold), Y49 (q1112, 42.8% of New York's gas capacity on line 1975 or before; led by EIA-860M's primary fuel, NEEDS' dual-fuel steam units named). Both routes extended for the mends (434 figures, 0 differ).
 
+- 00:54 to 01:12 UTC. Specs of Y47 to Y49 (`build_specs_bf.py`, 39 checks, 0 differ, nine specs). Part BG: questions committed before any table was opened; answered in both routes (649 figures, 0 differ; reprints 0 bad; held_public nothing new). Round Y57 registered (`batch57.md`, `preregistered_y57.md`, check_batch57 10 checks 0 differ; T11 mended to first renewals before any reader) and its nine readers out.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
 - Specs for Y47 to Y49 (`build_specs_bf.py`: psh_status_bars, psh_state_map, battdur_pairs, battdur_map, nygas_share_bars, nygas_map), checked against the tables; renders only at render_gate exit 0.
-- Part BG (q1121 to q1140), then round Y57.
+- Round Y57: tally when the nine readers return, check every fault, `round_y57.md` and candidates.md; then Part BH (q1141 to q1160) and round Y58.
