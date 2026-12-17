@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 22:09 UTC: C940-353: eye read 130 blind, 59/60; five blind first passes 288/300, every difference mine. If this window stops here: table138 is written; landing rows C940-70 to C940-77 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94131) on table138.
 - 22:08 UTC: landing row C940-77 requested (reviews C940-341 to C940-352; 358 chain tests, landing-file tests 137 passed). If this window stops here: table138 is written; landing rows C940-70 to C940-77 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94130) on table138.
 - 22:07 UTC: C940-352: measure words read; the method note has a Columns section. If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94130) on table138.
 - 22:04 UTC: C940-351: like rows on table138 (repeats C940-329, with WEC's two filings corrected). If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94130) on table138.
