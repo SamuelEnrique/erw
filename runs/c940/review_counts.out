@@ -114,9 +114,9 @@
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      60  rounds of mends to the reader (mend_reader.py is round 1)
+                                      63  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
-                                       2  rounds of mends not kept (the reader restored)
+                                       5  rounds of mends not kept (the reader restored)
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
     640 MW, not stated, filed 2022-01-12  Part D: Pinnacle West Capital Corp's first figure
         2000 MW, asked, filed 2022-02-17  Part D: IDACORP Inc's first figure

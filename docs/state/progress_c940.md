@@ -18,6 +18,9 @@ build is `runs/c940/table60/` (written) (not in git; `runs/c940/table60.build.ou
 
 ## State, newest first
 
+- 13:07 UTC (session 26023): grid field by EIA-861 checked (all hold; C940-89 in the review); eye read 21, 60 figures
+  not taken (58 rightly left out); mends 61 to 63 tried and not kept (each moved other rows); the reader restored to
+  after mend 60 (a rebuild gives table60 exactly; 199 pass); review C940-90. table60 stays the written table.
 - 13:02 UTC (session 26023): eye read 20, a fresh draw of the table as written (58 of 60 right); the method note and
   AF-C940-5 carry it; review C940-88. Earlier this hour: Part E's ND and SD (C940-86), AF-C940-2 on table60 (C940-87).
   Next: Known limits gain nothing new (K18 is of a kind listed); a check that the review's codes run in order with no

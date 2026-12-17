@@ -33,6 +33,22 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 13:07 UTC
+
+- **C940-90, eye read 21: 60 of the 1,645 figures the reader saw and did not take** (seed 94021; `runs/c940/eye_not_taken.py`, `runs/c940/eye21/not_taken_60.csv`; no change to the table):
+  - 58 of 60 rightly left out: thresholds, generation and storage, totals, repeats, earlier values, peaks. In 4 the reason given is not the true one (a resource need called an earlier value, a threshold called "no load word", a solar PPA called battery); each is still not load.
+  - Not right: FirstEnergy's "WV Pipeline demand increased ~6x to ~6 GW" (27 October 2026) was dropped as "not load: CCGT", a word of the next bullet. Known limits.
+  - Not sure: CenterPoint's "Internal projection through 2030 ~13GW ( 6GW)" (24 July 2025). What the 6 GW is, the slide's text does not say.
+  - Three mends tried, none kept (`runs/c940/mend_reader61.py` to `63.py`, each marked NOT KEPT; diffs read row by row in `runs/c940/diff_61_62.read.out` and `diff_61_63.read.out`):
+    - 61: the words after a figure stop at a bullet. It took the ~6 GW, but with the next bullet's stage ("Signed reservation agreement" for turbines: under agreement).
+    - 62: stage words inside the figure's own bullet. It also turned DTE's executed 1.4 GW to asked and FirstEnergy's "expect 1.5 GW to be contracted" to under agreement.
+    - 63: the before-part of 62 alone. It moved Sempra's 27 GW from "Eligible" to "studies", a word of another line of a checklist slide.
+  - The reader is as after mend 60: a rebuild gives table60's rows exactly; 199 tests pass. FirstEnergy's WV pipeline is in the table as the deck's state-table cells (5,870 MW for 2036F).
+- **C940-89, the grid field read for rows whose grid comes from a company's EIA-861 record** (table60; no change):
+  - Each parent's one balancing authority, by state: Exelon's IL rows are ComEd's (PJM); Evergy is SPP; WEC, DTE, CMS, Alliant and Ameren are MISO; Southern is SOCO; Pinnacle West AZPS, TEP TEPC, Avista AVA.
+  - AEP, whose companies span PJM, SPP and ERCOT, gives no grid from the parent. Kentucky Power's one row is PJM. PPL's Kentucky rows have no grid.
+  - None found wrong.
+
 ## 13:02 UTC
 
 - **C940-88, eye read 20: the table as written now** (seed 94020; 60 of the generic reader's 758 rows on table60, rows drawn before included; `runs/c940/eye20/kept_60.csv`; no change):
@@ -741,7 +757,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 199 now, with mends 15 to 60; mends 47 and 54 were not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 199 now, with mends 15 to 60; mends 47, 54 and 61 to 63 were not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
@@ -750,6 +766,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 - Slides whose text runs together can give a figure another bullet's stage (eye read 6: Sempra's 26 GW by 2040, Oncor's 15 GW chart), or another column's date and kind (eye read 14 K6: Oncor's "Facilities in queue range in size from 300 MW to 2.6 GW" dated "in 2023" from Tyler's growth). The row keeps its address.
 - Oncor's slide tables ("Data Center / IT 356 210 GW Oil + Gas 101 4 GW ...") can read a data-center cell as not data centers, from the next row's label (eye read 14 K49).
+- A slide figure whose next bullet names generation can be dropped as not load: FirstEnergy's "WV Pipeline demand increased ~6x to ~6 GW" before "Expect order for WV Maidsville CCGT facility" (27 October 2026; eye read 21 N2). Three mends moved other rows and were not kept.
 - Chain 900's Exelon reader names its "phase 1 load ... in a cluster study" to ComEd in every deck. The deck of 1 May 2025 (12 GW) does not say whose study it is; that of 31 July 2025 (11 GW) says "at ComEd" (eye read 19 P6).
 - A slide that sets two quarters side by side gives the earlier quarter's figure the filing's date: CenterPoint's 7.5 GW firmly committed (4Q 2025) beside 12.2 GW (1Q 2026), 23 April 2026.
 - A figure with no stage of its own can take one from the sentence before, and its row says so. Black Hills's "600 MW by 2030" in its plan reads as asked, from "pipeline" the sentence before.
