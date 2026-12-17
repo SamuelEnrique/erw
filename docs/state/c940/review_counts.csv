@@ -69,12 +69,13 @@ Part D: parents whose first figure is of 2023,2,docs/state/c940/part_d_first.csv
 Part D: parents whose first figure is of 2024,8,docs/state/c940/part_d_first.csv
 Part D: parents whose first figure is of 2025,12,docs/state/c940/part_d_first.csv
 Part D: parents whose first figure is of 2026,5,docs/state/c940/part_d_first.csv
-"Part E: commissions, not read",10,docs/state/c940/part_e_sites.csv decision
+"Part E: commissions, not read",14,docs/state/c940/part_e_sites.csv decision
 "Part E: commissions, read",6,docs/state/c940/part_e_sites.csv decision
-"Part E: commissions, read from held documents",3,docs/state/c940/part_e_sites.csv decision
+"Part E: commissions, read from held documents",5,docs/state/c940/part_e_sites.csv decision
 "Part E: commissions, read from held rows",1,docs/state/c940/part_e_sites.csv decision
-Part E: commission figures,92,rows of docs/state/c940/part_e_commission_facts.csv
+Part E: commission figures,93,rows of docs/state/c940/part_e_commission_facts.csv
 "Part E: commission figures, CA",1,by state
+"Part E: commission figures, CO",1,by state
 "Part E: commission figures, GA",16,by state
 "Part E: commission figures, IN",15,by state
 "Part E: commission figures, MO",16,by state
@@ -82,7 +83,7 @@ Part E: commission figures,92,rows of docs/state/c940/part_e_commission_facts.cs
 "Part E: commission figures, PA",6,by state
 "Part E: commission figures, TX",33,by state
 "Part E: beside the SEC table, another figure",24,by result
-"Part E: beside the SEC table, no SEC figure of this stage",64,by result
+"Part E: beside the SEC table, no SEC figure of this stage",65,by result
 "Part E: beside the SEC table, the same figure",4,by result
 Part F: checks,260,rows of docs/state/c940/part_f_check_sheet.csv
 "Part F: EIA-861 2025 retail sales, no",26,by check and result

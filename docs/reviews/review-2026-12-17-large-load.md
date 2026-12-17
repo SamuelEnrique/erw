@@ -8,7 +8,7 @@
    - **Southern:** under agreement 20,000 (10-Q, 5 November 2026); no other stage.
 4. **Could not be read:**
    - El Paso Electric files nothing with the SEC from 2024.
-   - Ten commissions: Ohio, West Virginia, Wisconsin and Maryland (their robots files name ClaudeBot), Illinois and Iowa (all agents), Kentucky (Python clients), Florida (no robots file, script pages), Michigan (refuses this client) and Wyoming (a session page).
+   - Fourteen commissions: Ohio, West Virginia, Wisconsin and Maryland (their robots files name ClaudeBot), Illinois and Iowa (all agents), Minnesota (its documents disallowed), Kentucky (Python clients), Florida (no robots file, script pages), Michigan (refuses this client), Wyoming (a session page) and Montana (its certificate fails). North Dakota and South Dakota allow, but the ERW holds none of their documents and they were not pressed.
    - New Jersey's document search refused its one form post.
    - Figures inside charts and images.
 5. **Waits for you** (each default holds after 24 hours):
@@ -17,6 +17,15 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 10:37 UTC
+
+- **C940-17, Part E, six more states** (Colorado, Louisiana, North Dakota, Montana, South Dakota, Minnesota; robots files first):
+  - Colorado: the commission's site disallows all agents; its e-filing host allows. From the one testimony the ERW holds: 944 MW of large load modeled in the Large Load Tariff study, held already. Its 2,000, 1,056 and 352 MW are hypothetical study loads, left out.
+  - Louisiana: of the two Entergy Louisiana filings held, one has no readable text and the other redacts its load figure. No figure.
+  - Minnesota disallows its documents. Montana's certificate fails. North Dakota and South Dakota allow, but no document is held, and they were not pressed.
+  - 93 commission figures now: TX 33, GA 16, MO 16, IN 15, PA 6, NY 5, CA 1, CO 1. Beside the SEC table, 4 are the same figure, 24 another figure, and 65 have no SEC figure of that stage.
+  - Decision: Part E's request guard in `runs/c940/parte/probe.py` was raised from 60 to 90, for robots files. 63 requests in all.
 
 ## 10:33 UTC
 

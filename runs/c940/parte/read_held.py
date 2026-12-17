@@ -33,10 +33,12 @@ STATE = {"pa_puc": "PA", "pgande": "CA", "texas": "TX"}
 # session 26023: Part E's next states (Missouri and Arizona; West Virginia, Wisconsin and Maryland not read), with
 # --next: the held documents of Missouri's EFIS and Arizona's eDocket; the filer read from the title when the row of
 # documents.csv names two companies
-STATE_NEXT = {"missouri": "MO", "evergy": "MO", "aps": "AZ", "im": "IN"}  # Indiana added later in session 26023
+STATE_NEXT = {"missouri": "MO", "evergy": "MO", "aps": "AZ", "im": "IN", "xcel": "CO", "entergy": "LA"}  # IN, CO, LA later in 26023
 FILER_NEXT = [(r"\bAmeren\b", "ameren", "Union Electric Co - (MO)"), (r"\bEvergy\b", "evergy", "Evergy Metro Inc"),
               (r"^Arizona Public Service", "pinnacle", "Arizona Public Service Co"),
-              (r"^Indiana Michigan Power", "aep", "Indiana Michigan Power Co")]
+              (r"^Indiana Michigan Power", "aep", "Indiana Michigan Power Co"),
+              (r"^Public Service Company of Colorado", "xcel", "Public Service Co of Colorado"),
+              (r"^Entergy Louisiana", "entergy", "Entergy Louisiana LLC")]
 
 
 def main():
@@ -65,6 +67,14 @@ def main():
             # IURC's portal addresses are SharePoint ids: the text file is matched to documents.csv by its title
             byt = {"46097_public_ex1": "46097: Public Exhibit No. 1", "46097_semiannual_feb2026": "large load customers, February 2026",
                    "46217_petitioners_ex8": "Exhibit No. 8"}
+            # LPSC's and Colorado's addresses end alike (ViewFile, efi.show_document): matched by the file id or the witness
+            m_id = re.match(r"lpsc_([a-z0-9]+)\.pdf$", key)
+            if m_id:
+                hit = next((v for v in alld if m_id.group(1) in v["document_url"].lower()), None)
+                if hit is not None:
+                    docs[key] = hit
+            if key.startswith("copuc_26al-0137e_he104"):
+                byt[key] = "Roychowdhury"
             if key in byt:
                 hit = next((v for v in alld if byt[key] in v["document_title"]), None)
                 if hit is not None:

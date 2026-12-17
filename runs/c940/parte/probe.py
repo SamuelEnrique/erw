@@ -13,7 +13,7 @@ import iso_prices as ip  # noqa: E402
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ERW-connector/0.1; +https://github.com/SamuelEnrique/erw)"}
 KEEP = os.path.join(ROOT, "runs", "license_reads", "c940_parte")
 OUT = os.path.join(os.path.dirname(__file__), "probe.csv")
-CEILING = 60
+CEILING = 90  # session 26023: raised from 60 for the states past Oregon (robots files first); chain 940 decision, on the review page
 
 
 def main(path):
