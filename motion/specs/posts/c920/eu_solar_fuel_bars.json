@@ -1,0 +1,210 @@
+{
+ "id": "eu_solar_fuel_bars",
+ "kind": "bars",
+ "title": "Solar capacity as a share of fuel-burning capacity in 2024, the EU's ten largest solar fleets",
+ "titleLines": 3,
+ "source": "Solar capacity over the capacity of plants that burn fuel; above 100% there is more solar. Net maximum capacity at the end of each year, all operators: solar photovoltaic against combustible fuels (plants burning coal, gas, oil, biomass or waste); nuclear, hydro and wind are on neither side. Capacity is the most a plant can make at once, not what it makes. Source: Eurostat, electricity production capacities by main fuel groups (nrg_inf_epc), via ERW (eurostat_electricity_capacity_annual).",
+ "rows": [
+  {
+   "label": "Austria",
+   "value": 145.99440208799393,
+   "display": "146%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Austria: solar 8.1 GW against 5.6 GW that burns fuel"
+  },
+  {
+   "label": "Hungary",
+   "value": 143.75125376128386,
+   "display": "144%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Hungary: solar 7.2 GW against 5.0 GW that burns fuel"
+  },
+  {
+   "label": "Belgium",
+   "value": 123.66807746569194,
+   "display": "124%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Belgium: solar 9.6 GW against 7.8 GW that burns fuel"
+  },
+  {
+   "label": "France",
+   "value": 122.88747785653945,
+   "display": "123%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "France: solar 25.1 GW against 20.4 GW that burns fuel"
+  },
+  {
+   "label": "The Netherlands",
+   "value": 101.50930569340099,
+   "display": "102%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "the Netherlands: solar 24.8 GW against 24.4 GW that burns fuel"
+  },
+  {
+   "label": "Germany",
+   "value": 101.13774978376101,
+   "display": "101%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Germany: solar 91.2 GW against 90.2 GW that burns fuel"
+  },
+  {
+   "label": "Spain",
+   "value": 93.47165855761102,
+   "display": "93%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Spain: solar 35.8 GW against 38.3 GW that burns fuel"
+  },
+  {
+   "label": "Greece",
+   "value": 79.94514738086534,
+   "display": "80%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Greece: solar 8.8 GW against 11.0 GW that burns fuel"
+  },
+  {
+   "label": "Poland",
+   "value": 63.15334197505221,
+   "display": "63%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Poland: solar 21.7 GW against 34.4 GW that burns fuel"
+  },
+  {
+   "label": "Italy",
+   "value": 59.02509937885075,
+   "display": "59%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Italy: solar 35.4 GW against 60.0 GW that burns fuel"
+  },
+  {
+   "label": "The EU",
+   "value": 83.34919545759296,
+   "display": "83%",
+   "tone": "ink",
+   "tick": true,
+   "name": "the EU: solar 306 GW against 367 GW"
+  }
+ ],
+ "yMax": 200,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 50,
+   "label": "50"
+  },
+  {
+   "v": 100,
+   "label": "100"
+  },
+  {
+   "v": 150,
+   "label": "150"
+  },
+  {
+   "v": 200,
+   "label": "200%"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "solar against fuel,"
+ },
+ "notes": [
+  {
+   "i": 5,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "91.2 GW against 90.2"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1425",
+  "solar_over_fuel_pct_2024": {
+   "Austria": 145.99440208799393,
+   "Hungary": 143.75125376128386,
+   "Belgium": 123.66807746569194,
+   "France": 122.88747785653945,
+   "the Netherlands": 101.50930569340099,
+   "Germany": 101.13774978376101,
+   "Spain": 93.47165855761102,
+   "Greece": 79.94514738086534,
+   "Poland": 63.15334197505221,
+   "Italy": 59.02509937885075
+  },
+  "eu": 83.34919545759296,
+  "gw_2024": {
+   "Austria": {
+    "solar": 8.143267,
+    "fuel": 5.577794
+   },
+   "Hungary": {
+    "solar": 7.166,
+    "fuel": 4.985
+   },
+   "Belgium": {
+    "solar": 9.6424,
+    "fuel": 7.797
+   },
+   "France": {
+    "solar": 25.082831,
+    "fuel": 20.411218
+   },
+   "the Netherlands": {
+    "solar": 24.771661,
+    "fuel": 24.40334
+   },
+   "Germany": {
+    "solar": 91.204,
+    "fuel": 90.178
+   },
+   "Spain": {
+    "solar": 35.822872000000004,
+    "fuel": 38.324849
+   },
+   "Greece": {
+    "solar": 8.826922,
+    "fuel": 11.041223
+   },
+   "Poland": {
+    "solar": 21.721207999999997,
+    "fuel": 34.394391999999996
+   },
+   "Italy": {
+    "solar": 35.437148,
+    "fuel": 60.037422
+   }
+  }
+ }
+}

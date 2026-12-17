@@ -1,0 +1,115 @@
+# Chain 920, q1448: In how many of eGRID's subregions did wind and solar together make a larger share of electricity than coal in 2023?
+# Built by docs/state/c920/answers/build_bw.py, 2026-12-17T07:21:43Z
+# Careful: EPA's eGRID2023 resource mix: each fuel's share of the subregion's net generation; a share eGRID leaves blank is zero here. A subregion counts when wind's and solar's shares together exceed coal's. Several subregions burn little or no coal, so the count is given again among the subregions where coal is above 5%. National shares weight each subregion by its generation.
+# egrid_subregions_annual: Retrieved: 20261023T162042Z (UTC) by warehouse/connectors/egrid_subregions.py; the workbook retrieved 2026-10-21T16:59:48Z, last modified 2025-06-16T15:33:55Z
+# egrid_subregions_annual: Source: epa:egrid_subregions U.S. Environmental Protection Agency, Emissions & Generation Resource Integrated Database (eGRID2023), subregion sheet SRL23, https://www.epa.gov/egrid/download-data
+# egrid_subregions_annual: File holds 540 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+egrid_subregions_annual,egrid:AKGD,net_generation,2023-01-01T00:00:00Z,5096872.779,"Alaska's grid (AKGD): net_generation, 2023",AKGD
+egrid_subregions_annual,egrid:AKGD,share_coal,2023-01-01T00:00:00Z,0.143,"Alaska's grid (AKGD): share_coal, 2023",AKGD
+egrid_subregions_annual,egrid:AKGD,share_solar,2023-01-01T00:00:00Z,0.0,"Alaska's grid (AKGD): share_solar, 2023",AKGD
+egrid_subregions_annual,egrid:AKGD,share_wind,2023-01-01T00:00:00Z,0.016,"Alaska's grid (AKGD): share_wind, 2023",AKGD
+egrid_subregions_annual,egrid:AKMS,net_generation,2023-01-01T00:00:00Z,1582032.382,"Alaska's isolated systems (AKMS): net_generation, 2023",AKMS
+egrid_subregions_annual,egrid:AKMS,share_coal,2023-01-01T00:00:00Z,0.0,"Alaska's isolated systems (AKMS): share_coal, 2023",AKMS
+egrid_subregions_annual,egrid:AKMS,share_solar,2023-01-01T00:00:00Z,0.0,"Alaska's isolated systems (AKMS): share_solar, 2023",AKMS
+egrid_subregions_annual,egrid:AKMS,share_wind,2023-01-01T00:00:00Z,0.018,"Alaska's isolated systems (AKMS): share_wind, 2023",AKMS
+egrid_subregions_annual,egrid:AZNM,net_generation,2023-01-01T00:00:00Z,175554659.519,"Arizona and New Mexico (AZNM): net_generation, 2023",AZNM
+egrid_subregions_annual,egrid:AZNM,share_coal,2023-01-01T00:00:00Z,0.111,"Arizona and New Mexico (AZNM): share_coal, 2023",AZNM
+egrid_subregions_annual,egrid:AZNM,share_solar,2023-01-01T00:00:00Z,0.082,"Arizona and New Mexico (AZNM): share_solar, 2023",AZNM
+egrid_subregions_annual,egrid:AZNM,share_wind,2023-01-01T00:00:00Z,0.077,"Arizona and New Mexico (AZNM): share_wind, 2023",AZNM
+egrid_subregions_annual,egrid:CAMX,net_generation,2023-01-01T00:00:00Z,220986983.331,"California (CAMX): net_generation, 2023",CAMX
+egrid_subregions_annual,egrid:CAMX,share_coal,2023-01-01T00:00:00Z,0.021,"California (CAMX): share_coal, 2023",CAMX
+egrid_subregions_annual,egrid:CAMX,share_solar,2023-01-01T00:00:00Z,0.201,"California (CAMX): share_solar, 2023",CAMX
+egrid_subregions_annual,egrid:CAMX,share_wind,2023-01-01T00:00:00Z,0.066,"California (CAMX): share_wind, 2023",CAMX
+egrid_subregions_annual,egrid:ERCT,net_generation,2023-01-01T00:00:00Z,477137386.101,"Texas (ERCOT) (ERCT): net_generation, 2023",ERCT
+egrid_subregions_annual,egrid:ERCT,share_coal,2023-01-01T00:00:00Z,0.127,"Texas (ERCOT) (ERCT): share_coal, 2023",ERCT
+egrid_subregions_annual,egrid:ERCT,share_solar,2023-01-01T00:00:00Z,0.059,"Texas (ERCOT) (ERCT): share_solar, 2023",ERCT
+egrid_subregions_annual,egrid:ERCT,share_wind,2023-01-01T00:00:00Z,0.226,"Texas (ERCOT) (ERCT): share_wind, 2023",ERCT
+egrid_subregions_annual,egrid:FRCC,net_generation,2023-01-01T00:00:00Z,250055523.983,"Florida (FRCC): net_generation, 2023",FRCC
+egrid_subregions_annual,egrid:FRCC,share_coal,2023-01-01T00:00:00Z,0.045,"Florida (FRCC): share_coal, 2023",FRCC
+egrid_subregions_annual,egrid:FRCC,share_solar,2023-01-01T00:00:00Z,0.054,"Florida (FRCC): share_solar, 2023",FRCC
+egrid_subregions_annual,egrid:FRCC,share_wind,2023-01-01T00:00:00Z,0.0,"Florida (FRCC): share_wind, 2023",FRCC
+egrid_subregions_annual,egrid:HIMS,net_generation,2023-01-01T00:00:00Z,2611612.997,"Hawaii's smaller islands (HIMS): net_generation, 2023",HIMS
+egrid_subregions_annual,egrid:HIMS,share_coal,2023-01-01T00:00:00Z,0.0,"Hawaii's smaller islands (HIMS): share_coal, 2023",HIMS
+egrid_subregions_annual,egrid:HIMS,share_solar,2023-01-01T00:00:00Z,0.064,"Hawaii's smaller islands (HIMS): share_solar, 2023",HIMS
+egrid_subregions_annual,egrid:HIMS,share_wind,2023-01-01T00:00:00Z,0.121,"Hawaii's smaller islands (HIMS): share_wind, 2023",HIMS
+egrid_subregions_annual,egrid:HIOA,net_generation,2023-01-01T00:00:00Z,6547004.736,"Oahu (HIOA): net_generation, 2023",HIOA
+egrid_subregions_annual,egrid:HIOA,share_coal,2023-01-01T00:00:00Z,0.0,"Oahu (HIOA): share_coal, 2023",HIOA
+egrid_subregions_annual,egrid:HIOA,share_solar,2023-01-01T00:00:00Z,0.074,"Oahu (HIOA): share_solar, 2023",HIOA
+egrid_subregions_annual,egrid:HIOA,share_wind,2023-01-01T00:00:00Z,0.043,"Oahu (HIOA): share_wind, 2023",HIOA
+egrid_subregions_annual,egrid:MROE,net_generation,2023-01-01T00:00:00Z,24520967.706,"eastern Wisconsin (MROE): net_generation, 2023",MROE
+egrid_subregions_annual,egrid:MROE,share_coal,2023-01-01T00:00:00Z,0.395,"eastern Wisconsin (MROE): share_coal, 2023",MROE
+egrid_subregions_annual,egrid:MROE,share_solar,2023-01-01T00:00:00Z,0.047,"eastern Wisconsin (MROE): share_solar, 2023",MROE
+egrid_subregions_annual,egrid:MROE,share_wind,2023-01-01T00:00:00Z,0.054,"eastern Wisconsin (MROE): share_wind, 2023",MROE
+egrid_subregions_annual,egrid:MROW,net_generation,2023-01-01T00:00:00Z,240934538.663,"the upper Midwest (MROW): net_generation, 2023",MROW
+egrid_subregions_annual,egrid:MROW,share_coal,2023-01-01T00:00:00Z,0.352,"the upper Midwest (MROW): share_coal, 2023",MROW
+egrid_subregions_annual,egrid:MROW,share_solar,2023-01-01T00:00:00Z,0.012,"the upper Midwest (MROW): share_solar, 2023",MROW
+egrid_subregions_annual,egrid:MROW,share_wind,2023-01-01T00:00:00Z,0.376,"the upper Midwest (MROW): share_wind, 2023",MROW
+egrid_subregions_annual,egrid:NEWE,net_generation,2023-01-01T00:00:00Z,102716862.75,"New England (NEWE): net_generation, 2023",NEWE
+egrid_subregions_annual,egrid:NEWE,share_coal,2023-01-01T00:00:00Z,0.002,"New England (NEWE): share_coal, 2023",NEWE
+egrid_subregions_annual,egrid:NEWE,share_solar,2023-01-01T00:00:00Z,0.036,"New England (NEWE): share_solar, 2023",NEWE
+egrid_subregions_annual,egrid:NEWE,share_wind,2023-01-01T00:00:00Z,0.034,"New England (NEWE): share_wind, 2023",NEWE
+egrid_subregions_annual,egrid:NWPP,net_generation,2023-01-01T00:00:00Z,269253053.412,"the Northwest (NWPP): net_generation, 2023",NWPP
+egrid_subregions_annual,egrid:NWPP,share_coal,2023-01-01T00:00:00Z,0.164,"the Northwest (NWPP): share_coal, 2023",NWPP
+egrid_subregions_annual,egrid:NWPP,share_solar,2023-01-01T00:00:00Z,0.031,"the Northwest (NWPP): share_solar, 2023",NWPP
+egrid_subregions_annual,egrid:NWPP,share_wind,2023-01-01T00:00:00Z,0.116,"the Northwest (NWPP): share_wind, 2023",NWPP
+egrid_subregions_annual,egrid:NYCW,net_generation,2023-01-01T00:00:00Z,34602268.097,"New York City and Westchester (NYCW): net_generation, 2023",NYCW
+egrid_subregions_annual,egrid:NYCW,share_coal,2023-01-01T00:00:00Z,0.0,"New York City and Westchester (NYCW): share_coal, 2023",NYCW
+egrid_subregions_annual,egrid:NYCW,share_solar,2023-01-01T00:00:00Z,0.001,"New York City and Westchester (NYCW): share_solar, 2023",NYCW
+egrid_subregions_annual,egrid:NYCW,share_wind,2023-01-01T00:00:00Z,0.0,"New York City and Westchester (NYCW): share_wind, 2023",NYCW
+egrid_subregions_annual,egrid:NYLI,net_generation,2023-01-01T00:00:00Z,9823461.808,"Long Island (NYLI): net_generation, 2023",NYLI
+egrid_subregions_annual,egrid:NYLI,share_coal,2023-01-01T00:00:00Z,0.0,"Long Island (NYLI): share_coal, 2023",NYLI
+egrid_subregions_annual,egrid:NYLI,share_solar,2023-01-01T00:00:00Z,0.025,"Long Island (NYLI): share_solar, 2023",NYLI
+egrid_subregions_annual,egrid:NYLI,share_wind,2023-01-01T00:00:00Z,0.0,"Long Island (NYLI): share_wind, 2023",NYLI
+egrid_subregions_annual,egrid:NYUP,net_generation,2023-01-01T00:00:00Z,85283183.254,"upstate New York (NYUP): net_generation, 2023",NYUP
+egrid_subregions_annual,egrid:NYUP,share_coal,2023-01-01T00:00:00Z,0.0,"upstate New York (NYUP): share_coal, 2023",NYUP
+egrid_subregions_annual,egrid:NYUP,share_solar,2023-01-01T00:00:00Z,0.021,"upstate New York (NYUP): share_solar, 2023",NYUP
+egrid_subregions_annual,egrid:NYUP,share_wind,2023-01-01T00:00:00Z,0.056,"upstate New York (NYUP): share_wind, 2023",NYUP
+egrid_subregions_annual,egrid:PRMS,net_generation,2023-01-01T00:00:00Z,17501153.122,"Puerto Rico (PRMS): net_generation, 2023",PRMS
+egrid_subregions_annual,egrid:PRMS,share_coal,2023-01-01T00:00:00Z,0.152,"Puerto Rico (PRMS): share_coal, 2023",PRMS
+egrid_subregions_annual,egrid:PRMS,share_solar,2023-01-01T00:00:00Z,0.015,"Puerto Rico (PRMS): share_solar, 2023",PRMS
+egrid_subregions_annual,egrid:PRMS,share_wind,2023-01-01T00:00:00Z,0.006,"Puerto Rico (PRMS): share_wind, 2023",PRMS
+egrid_subregions_annual,egrid:RFCE,net_generation,2023-01-01T00:00:00Z,284874108.51,"the Mid-Atlantic coast (RFCE): net_generation, 2023",RFCE
+egrid_subregions_annual,egrid:RFCE,share_coal,2023-01-01T00:00:00Z,0.047,"the Mid-Atlantic coast (RFCE): share_coal, 2023",RFCE
+egrid_subregions_annual,egrid:RFCE,share_solar,2023-01-01T00:00:00Z,0.01,"the Mid-Atlantic coast (RFCE): share_solar, 2023",RFCE
+egrid_subregions_annual,egrid:RFCE,share_wind,2023-01-01T00:00:00Z,0.01,"the Mid-Atlantic coast (RFCE): share_wind, 2023",RFCE
+egrid_subregions_annual,egrid:RFCM,net_generation,2023-01-01T00:00:00Z,91629481.603,"Michigan (RFCM): net_generation, 2023",RFCM
+egrid_subregions_annual,egrid:RFCM,share_coal,2023-01-01T00:00:00Z,0.257,"Michigan (RFCM): share_coal, 2023",RFCM
+egrid_subregions_annual,egrid:RFCM,share_solar,2023-01-01T00:00:00Z,0.013,"Michigan (RFCM): share_solar, 2023",RFCM
+egrid_subregions_annual,egrid:RFCM,share_wind,2023-01-01T00:00:00Z,0.088,"Michigan (RFCM): share_wind, 2023",RFCM
+egrid_subregions_annual,egrid:RFCW,net_generation,2023-01-01T00:00:00Z,524352082.167,"the Ohio Valley (RFCW): net_generation, 2023",RFCW
+egrid_subregions_annual,egrid:RFCW,share_coal,2023-01-01T00:00:00Z,0.25,"the Ohio Valley (RFCW): share_coal, 2023",RFCW
+egrid_subregions_annual,egrid:RFCW,share_solar,2023-01-01T00:00:00Z,0.008,"the Ohio Valley (RFCW): share_solar, 2023",RFCW
+egrid_subregions_annual,egrid:RFCW,share_wind,2023-01-01T00:00:00Z,0.055,"the Ohio Valley (RFCW): share_wind, 2023",RFCW
+egrid_subregions_annual,egrid:RMPA,net_generation,2023-01-01T00:00:00Z,67674810.481,"the Rockies (RMPA): net_generation, 2023",RMPA
+egrid_subregions_annual,egrid:RMPA,share_coal,2023-01-01T00:00:00Z,0.317,"the Rockies (RMPA): share_coal, 2023",RMPA
+egrid_subregions_annual,egrid:RMPA,share_solar,2023-01-01T00:00:00Z,0.054,"the Rockies (RMPA): share_solar, 2023",RMPA
+egrid_subregions_annual,egrid:RMPA,share_wind,2023-01-01T00:00:00Z,0.258,"the Rockies (RMPA): share_wind, 2023",RMPA
+egrid_subregions_annual,egrid:SPNO,net_generation,2023-01-01T00:00:00Z,73458953.049,"Kansas and western Missouri (SPNO): net_generation, 2023",SPNO
+egrid_subregions_annual,egrid:SPNO,share_coal,2023-01-01T00:00:00Z,0.316,"Kansas and western Missouri (SPNO): share_coal, 2023",SPNO
+egrid_subregions_annual,egrid:SPNO,share_solar,2023-01-01T00:00:00Z,0.002,"Kansas and western Missouri (SPNO): share_solar, 2023",SPNO
+egrid_subregions_annual,egrid:SPNO,share_wind,2023-01-01T00:00:00Z,0.397,"Kansas and western Missouri (SPNO): share_wind, 2023",SPNO
+egrid_subregions_annual,egrid:SPSO,net_generation,2023-01-01T00:00:00Z,158074959.653,"Oklahoma and the Texas Panhandle (SPSO): net_generation, 2023",SPSO
+egrid_subregions_annual,egrid:SPSO,share_coal,2023-01-01T00:00:00Z,0.162,"Oklahoma and the Texas Panhandle (SPSO): share_coal, 2023",SPSO
+egrid_subregions_annual,egrid:SPSO,share_solar,2023-01-01T00:00:00Z,0.004,"Oklahoma and the Texas Panhandle (SPSO): share_solar, 2023",SPSO
+egrid_subregions_annual,egrid:SPSO,share_wind,2023-01-01T00:00:00Z,0.325,"Oklahoma and the Texas Panhandle (SPSO): share_wind, 2023",SPSO
+egrid_subregions_annual,egrid:SRMV,net_generation,2023-01-01T00:00:00Z,176359169.826,"the lower Mississippi (SRMV): net_generation, 2023",SRMV
+egrid_subregions_annual,egrid:SRMV,share_coal,2023-01-01T00:00:00Z,0.082,"the lower Mississippi (SRMV): share_coal, 2023",SRMV
+egrid_subregions_annual,egrid:SRMV,share_solar,2023-01-01T00:00:00Z,0.007,"the lower Mississippi (SRMV): share_solar, 2023",SRMV
+egrid_subregions_annual,egrid:SRMV,share_wind,2023-01-01T00:00:00Z,0.0,"the lower Mississippi (SRMV): share_wind, 2023",SRMV
+egrid_subregions_annual,egrid:SRMW,net_generation,2023-01-01T00:00:00Z,105391939.282,"Illinois and eastern Missouri (SRMW): net_generation, 2023",SRMW
+egrid_subregions_annual,egrid:SRMW,share_coal,2023-01-01T00:00:00Z,0.511,"Illinois and eastern Missouri (SRMW): share_coal, 2023",SRMW
+egrid_subregions_annual,egrid:SRMW,share_solar,2023-01-01T00:00:00Z,0.016,"Illinois and eastern Missouri (SRMW): share_solar, 2023",SRMW
+egrid_subregions_annual,egrid:SRMW,share_wind,2023-01-01T00:00:00Z,0.125,"Illinois and eastern Missouri (SRMW): share_wind, 2023",SRMW
+egrid_subregions_annual,egrid:SRSO,net_generation,2023-01-01T00:00:00Z,256144699.488,"the Southeast (SRSO): net_generation, 2023",SRSO
+egrid_subregions_annual,egrid:SRSO,share_coal,2023-01-01T00:00:00Z,0.145,"the Southeast (SRSO): share_coal, 2023",SRSO
+egrid_subregions_annual,egrid:SRSO,share_solar,2023-01-01T00:00:00Z,0.036,"the Southeast (SRSO): share_solar, 2023",SRSO
+egrid_subregions_annual,egrid:SRSO,share_wind,2023-01-01T00:00:00Z,0.0,"the Southeast (SRSO): share_wind, 2023",SRSO
+egrid_subregions_annual,egrid:SRTV,net_generation,2023-01-01T00:00:00Z,209324307.73,"the Tennessee Valley (SRTV): net_generation, 2023",SRTV
+egrid_subregions_annual,egrid:SRTV,share_coal,2023-01-01T00:00:00Z,0.282,"the Tennessee Valley (SRTV): share_coal, 2023",SRTV
+egrid_subregions_annual,egrid:SRTV,share_solar,2023-01-01T00:00:00Z,0.008,"the Tennessee Valley (SRTV): share_solar, 2023",SRTV
+egrid_subregions_annual,egrid:SRTV,share_wind,2023-01-01T00:00:00Z,0.0,"the Tennessee Valley (SRTV): share_wind, 2023",SRTV
+egrid_subregions_annual,egrid:SRVC,net_generation,2023-01-01T00:00:00Z,319478860.928,"Virginia and the Carolinas (SRVC): net_generation, 2023",SRVC
+egrid_subregions_annual,egrid:SRVC,share_coal,2023-01-01T00:00:00Z,0.105,"Virginia and the Carolinas (SRVC): share_coal, 2023",SRVC
+egrid_subregions_annual,egrid:SRVC,share_solar,2023-01-01T00:00:00Z,0.06,"Virginia and the Carolinas (SRVC): share_solar, 2023",SRVC
+egrid_subregions_annual,egrid:SRVC,share_wind,2023-01-01T00:00:00Z,0.005,"Virginia and the Carolinas (SRVC): share_wind, 2023",SRVC

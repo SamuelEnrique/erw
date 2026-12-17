@@ -1,0 +1,215 @@
+# Chain 920, q1440: In how many of EIA's 13 regions did wind make more electricity than coal from 1 to 15 December 2026, against the same days of 2019?
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
+# Careful: EIA-930's net generation of each of EIA's 13 regions by source, hourly, summed over the UTC hours of 1 to 15 December (MWh); a region is held with wind reported in 90% of the 360 hours or more (in 2026, 11 regions; the two others report too few hours); a source with no row in an hour counts as none. Wind in any fortnight is weather. The lower 48's sums (l48_ figures) are not like for like between years: in 2026 the Carolinas report 77 of the 360 hours and the Northwest 264, in 2025 Texas 287 and California 336. Over the hours in which all 13 regions report (77 in 2026, 360 in 2019), wind averaged 66.5 GW against coal's 69.6 GW in 2026, and 37.1 against 97.7 GW in 2019.
+# eia930_region_fuel_hourly: Retrieved: 20261216T192504Z (UTC) by warehouse/connectors/eia930_region_fuel_hourly.py, from the copies warehouse/connectors/eia930_region_hourly.py saved (no request)
+# eia930_region_fuel_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_region_fuel_hourly: File holds 6798843 rows, 2018-07-01T04:00:00Z to 2026-12-16T07:00:00Z. Merged by this run: 844640 rows written (2328 new), 5954203 kept from earlier runs; the header's file lines name only this run's files, earlier runs' logs the rest.
+table,entity,variable,ts_utc,value,role,label
+eia930_region_fuel_hourly,eia930:CAL,net_generation_wind_mw,2019-12-01T00:00:00Z,396011.0,"California: wind, 1 to 15 December 2019 (MWh)",CAL 2019
+eia930_region_fuel_hourly,eia930:CAL,net_generation_coal_mw,2019-12-01T00:00:00Z,430126.0,"California: coal, 1 to 15 December 2019 (MWh)",CAL 2019
+eia930_region_fuel_hourly,eia930:CAL,net_generation_wind_mw,2020-12-01T00:00:00Z,400655.0,"California: wind, 1 to 15 December 2020 (MWh)",CAL 2020
+eia930_region_fuel_hourly,eia930:CAL,net_generation_coal_mw,2020-12-01T00:00:00Z,323597.0,"California: coal, 1 to 15 December 2020 (MWh)",CAL 2020
+eia930_region_fuel_hourly,eia930:CAL,net_generation_wind_mw,2021-12-01T00:00:00Z,449546.0,"California: wind, 1 to 15 December 2021 (MWh)",CAL 2021
+eia930_region_fuel_hourly,eia930:CAL,net_generation_coal_mw,2021-12-01T00:00:00Z,147777.0,"California: coal, 1 to 15 December 2021 (MWh)",CAL 2021
+eia930_region_fuel_hourly,eia930:CAL,net_generation_wind_mw,2022-12-01T00:00:00Z,515913.0,"California: wind, 1 to 15 December 2022 (MWh)",CAL 2022
+eia930_region_fuel_hourly,eia930:CAL,net_generation_coal_mw,2022-12-01T00:00:00Z,205543.0,"California: coal, 1 to 15 December 2022 (MWh)",CAL 2022
+eia930_region_fuel_hourly,eia930:CAL,net_generation_wind_mw,2023-12-01T00:00:00Z,481840.0,"California: wind, 1 to 15 December 2023 (MWh)",CAL 2023
+eia930_region_fuel_hourly,eia930:CAL,net_generation_coal_mw,2023-12-01T00:00:00Z,92023.0,"California: coal, 1 to 15 December 2023 (MWh)",CAL 2023
+eia930_region_fuel_hourly,eia930:CAL,net_generation_wind_mw,2024-12-01T00:00:00Z,466890.0,"California: wind, 1 to 15 December 2024 (MWh)",CAL 2024
+eia930_region_fuel_hourly,eia930:CAL,net_generation_coal_mw,2024-12-01T00:00:00Z,310543.0,"California: coal, 1 to 15 December 2024 (MWh)",CAL 2024
+eia930_region_fuel_hourly,eia930:CAL,net_generation_wind_mw,2025-12-01T00:00:00Z,356625.0,"California: wind, 1 to 15 December 2025 (MWh)",CAL 2025
+eia930_region_fuel_hourly,eia930:CAL,net_generation_coal_mw,2025-12-01T00:00:00Z,0.0,"California: coal, 1 to 15 December 2025 (MWh)",CAL 2025
+eia930_region_fuel_hourly,eia930:CAL,net_generation_wind_mw,2026-12-01T00:00:00Z,1131077.0,"California: wind, 1 to 15 December 2026 (MWh)",CAL 2026
+eia930_region_fuel_hourly,eia930:CAL,net_generation_coal_mw,2026-12-01T00:00:00Z,1040.0,"California: coal, 1 to 15 December 2026 (MWh)",CAL 2026
+eia930_region_fuel_hourly,eia930:CAR,net_generation_wind_mw,2019-12-01T00:00:00Z,0.0,"the Carolinas: wind, 1 to 15 December 2019 (MWh)",CAR 2019
+eia930_region_fuel_hourly,eia930:CAR,net_generation_coal_mw,2019-12-01T00:00:00Z,1560126.0,"the Carolinas: coal, 1 to 15 December 2019 (MWh)",CAR 2019
+eia930_region_fuel_hourly,eia930:CAR,net_generation_wind_mw,2020-12-01T00:00:00Z,0.0,"the Carolinas: wind, 1 to 15 December 2020 (MWh)",CAR 2020
+eia930_region_fuel_hourly,eia930:CAR,net_generation_coal_mw,2020-12-01T00:00:00Z,1784485.0,"the Carolinas: coal, 1 to 15 December 2020 (MWh)",CAR 2020
+eia930_region_fuel_hourly,eia930:CAR,net_generation_wind_mw,2021-12-01T00:00:00Z,0.0,"the Carolinas: wind, 1 to 15 December 2021 (MWh)",CAR 2021
+eia930_region_fuel_hourly,eia930:CAR,net_generation_coal_mw,2021-12-01T00:00:00Z,1161315.0,"the Carolinas: coal, 1 to 15 December 2021 (MWh)",CAR 2021
+eia930_region_fuel_hourly,eia930:CAR,net_generation_wind_mw,2022-12-01T00:00:00Z,0.0,"the Carolinas: wind, 1 to 15 December 2022 (MWh)",CAR 2022
+eia930_region_fuel_hourly,eia930:CAR,net_generation_coal_mw,2022-12-01T00:00:00Z,1628067.0,"the Carolinas: coal, 1 to 15 December 2022 (MWh)",CAR 2022
+eia930_region_fuel_hourly,eia930:CAR,net_generation_wind_mw,2023-12-01T00:00:00Z,0.0,"the Carolinas: wind, 1 to 15 December 2023 (MWh)",CAR 2023
+eia930_region_fuel_hourly,eia930:CAR,net_generation_coal_mw,2023-12-01T00:00:00Z,1957712.0,"the Carolinas: coal, 1 to 15 December 2023 (MWh)",CAR 2023
+eia930_region_fuel_hourly,eia930:CAR,net_generation_wind_mw,2024-12-01T00:00:00Z,0.0,"the Carolinas: wind, 1 to 15 December 2024 (MWh)",CAR 2024
+eia930_region_fuel_hourly,eia930:CAR,net_generation_coal_mw,2024-12-01T00:00:00Z,2618846.0,"the Carolinas: coal, 1 to 15 December 2024 (MWh)",CAR 2024
+eia930_region_fuel_hourly,eia930:CAR,net_generation_wind_mw,2025-12-01T00:00:00Z,0.0,"the Carolinas: wind, 1 to 15 December 2025 (MWh)",CAR 2025
+eia930_region_fuel_hourly,eia930:CAR,net_generation_coal_mw,2025-12-01T00:00:00Z,2556662.0,"the Carolinas: coal, 1 to 15 December 2025 (MWh)",CAR 2025
+eia930_region_fuel_hourly,eia930:CAR,net_generation_wind_mw,2026-12-01T00:00:00Z,0.0,"the Carolinas: wind, 1 to 15 December 2026 (MWh)",CAR 2026
+eia930_region_fuel_hourly,eia930:CAR,net_generation_coal_mw,2026-12-01T00:00:00Z,294769.0,"the Carolinas: coal, 1 to 15 December 2026 (MWh)",CAR 2026
+eia930_region_fuel_hourly,eia930:CENT,net_generation_wind_mw,2019-12-01T00:00:00Z,3578407.0,"the Central plains: wind, 1 to 15 December 2019 (MWh)",CENT 2019
+eia930_region_fuel_hourly,eia930:CENT,net_generation_coal_mw,2019-12-01T00:00:00Z,3256768.0,"the Central plains: coal, 1 to 15 December 2019 (MWh)",CENT 2019
+eia930_region_fuel_hourly,eia930:CENT,net_generation_wind_mw,2020-12-01T00:00:00Z,3382917.0,"the Central plains: wind, 1 to 15 December 2020 (MWh)",CENT 2020
+eia930_region_fuel_hourly,eia930:CENT,net_generation_coal_mw,2020-12-01T00:00:00Z,4178494.0,"the Central plains: coal, 1 to 15 December 2020 (MWh)",CENT 2020
+eia930_region_fuel_hourly,eia930:CENT,net_generation_wind_mw,2021-12-01T00:00:00Z,4958183.0,"the Central plains: wind, 1 to 15 December 2021 (MWh)",CENT 2021
+eia930_region_fuel_hourly,eia930:CENT,net_generation_coal_mw,2021-12-01T00:00:00Z,3005809.0,"the Central plains: coal, 1 to 15 December 2021 (MWh)",CENT 2021
+eia930_region_fuel_hourly,eia930:CENT,net_generation_wind_mw,2022-12-01T00:00:00Z,4513024.0,"the Central plains: wind, 1 to 15 December 2022 (MWh)",CENT 2022
+eia930_region_fuel_hourly,eia930:CENT,net_generation_coal_mw,2022-12-01T00:00:00Z,3261497.0,"the Central plains: coal, 1 to 15 December 2022 (MWh)",CENT 2022
+eia930_region_fuel_hourly,eia930:CENT,net_generation_wind_mw,2023-12-01T00:00:00Z,4558901.0,"the Central plains: wind, 1 to 15 December 2023 (MWh)",CENT 2023
+eia930_region_fuel_hourly,eia930:CENT,net_generation_coal_mw,2023-12-01T00:00:00Z,2651492.0,"the Central plains: coal, 1 to 15 December 2023 (MWh)",CENT 2023
+eia930_region_fuel_hourly,eia930:CENT,net_generation_wind_mw,2024-12-01T00:00:00Z,4842614.0,"the Central plains: wind, 1 to 15 December 2024 (MWh)",CENT 2024
+eia930_region_fuel_hourly,eia930:CENT,net_generation_coal_mw,2024-12-01T00:00:00Z,3123494.0,"the Central plains: coal, 1 to 15 December 2024 (MWh)",CENT 2024
+eia930_region_fuel_hourly,eia930:CENT,net_generation_wind_mw,2025-12-01T00:00:00Z,4845927.0,"the Central plains: wind, 1 to 15 December 2025 (MWh)",CENT 2025
+eia930_region_fuel_hourly,eia930:CENT,net_generation_coal_mw,2025-12-01T00:00:00Z,4503860.0,"the Central plains: coal, 1 to 15 December 2025 (MWh)",CENT 2025
+eia930_region_fuel_hourly,eia930:CENT,net_generation_wind_mw,2026-12-01T00:00:00Z,5000906.0,"the Central plains: wind, 1 to 15 December 2026 (MWh)",CENT 2026
+eia930_region_fuel_hourly,eia930:CENT,net_generation_coal_mw,2026-12-01T00:00:00Z,2948977.0,"the Central plains: coal, 1 to 15 December 2026 (MWh)",CENT 2026
+eia930_region_fuel_hourly,eia930:FLA,net_generation_wind_mw,2019-12-01T00:00:00Z,0.0,"Florida: wind, 1 to 15 December 2019 (MWh)",FLA 2019
+eia930_region_fuel_hourly,eia930:FLA,net_generation_coal_mw,2019-12-01T00:00:00Z,513996.0,"Florida: coal, 1 to 15 December 2019 (MWh)",FLA 2019
+eia930_region_fuel_hourly,eia930:FLA,net_generation_wind_mw,2020-12-01T00:00:00Z,0.0,"Florida: wind, 1 to 15 December 2020 (MWh)",FLA 2020
+eia930_region_fuel_hourly,eia930:FLA,net_generation_coal_mw,2020-12-01T00:00:00Z,817488.0,"Florida: coal, 1 to 15 December 2020 (MWh)",FLA 2020
+eia930_region_fuel_hourly,eia930:FLA,net_generation_wind_mw,2021-12-01T00:00:00Z,0.0,"Florida: wind, 1 to 15 December 2021 (MWh)",FLA 2021
+eia930_region_fuel_hourly,eia930:FLA,net_generation_coal_mw,2021-12-01T00:00:00Z,502976.0,"Florida: coal, 1 to 15 December 2021 (MWh)",FLA 2021
+eia930_region_fuel_hourly,eia930:FLA,net_generation_wind_mw,2022-12-01T00:00:00Z,0.0,"Florida: wind, 1 to 15 December 2022 (MWh)",FLA 2022
+eia930_region_fuel_hourly,eia930:FLA,net_generation_coal_mw,2022-12-01T00:00:00Z,767335.0,"Florida: coal, 1 to 15 December 2022 (MWh)",FLA 2022
+eia930_region_fuel_hourly,eia930:FLA,net_generation_wind_mw,2023-12-01T00:00:00Z,0.0,"Florida: wind, 1 to 15 December 2023 (MWh)",FLA 2023
+eia930_region_fuel_hourly,eia930:FLA,net_generation_coal_mw,2023-12-01T00:00:00Z,552051.0,"Florida: coal, 1 to 15 December 2023 (MWh)",FLA 2023
+eia930_region_fuel_hourly,eia930:FLA,net_generation_wind_mw,2024-12-01T00:00:00Z,0.0,"Florida: wind, 1 to 15 December 2024 (MWh)",FLA 2024
+eia930_region_fuel_hourly,eia930:FLA,net_generation_coal_mw,2024-12-01T00:00:00Z,459731.0,"Florida: coal, 1 to 15 December 2024 (MWh)",FLA 2024
+eia930_region_fuel_hourly,eia930:FLA,net_generation_wind_mw,2025-12-01T00:00:00Z,0.0,"Florida: wind, 1 to 15 December 2025 (MWh)",FLA 2025
+eia930_region_fuel_hourly,eia930:FLA,net_generation_coal_mw,2025-12-01T00:00:00Z,600874.0,"Florida: coal, 1 to 15 December 2025 (MWh)",FLA 2025
+eia930_region_fuel_hourly,eia930:FLA,net_generation_wind_mw,2026-12-01T00:00:00Z,0.0,"Florida: wind, 1 to 15 December 2026 (MWh)",FLA 2026
+eia930_region_fuel_hourly,eia930:FLA,net_generation_coal_mw,2026-12-01T00:00:00Z,699903.0,"Florida: coal, 1 to 15 December 2026 (MWh)",FLA 2026
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_wind_mw,2019-12-01T00:00:00Z,1411337.0,"the Mid-Atlantic: wind, 1 to 15 December 2019 (MWh)",MIDA 2019
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_coal_mw,2019-12-01T00:00:00Z,7276890.0,"the Mid-Atlantic: coal, 1 to 15 December 2019 (MWh)",MIDA 2019
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_wind_mw,2020-12-01T00:00:00Z,1092199.0,"the Mid-Atlantic: wind, 1 to 15 December 2020 (MWh)",MIDA 2020
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_coal_mw,2020-12-01T00:00:00Z,7904427.0,"the Mid-Atlantic: coal, 1 to 15 December 2020 (MWh)",MIDA 2020
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_wind_mw,2021-12-01T00:00:00Z,1746043.0,"the Mid-Atlantic: wind, 1 to 15 December 2021 (MWh)",MIDA 2021
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_coal_mw,2021-12-01T00:00:00Z,5681536.0,"the Mid-Atlantic: coal, 1 to 15 December 2021 (MWh)",MIDA 2021
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_wind_mw,2022-12-01T00:00:00Z,1383716.0,"the Mid-Atlantic: wind, 1 to 15 December 2022 (MWh)",MIDA 2022
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_coal_mw,2022-12-01T00:00:00Z,6564886.0,"the Mid-Atlantic: coal, 1 to 15 December 2022 (MWh)",MIDA 2022
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_wind_mw,2023-12-01T00:00:00Z,1383157.0,"the Mid-Atlantic: wind, 1 to 15 December 2023 (MWh)",MIDA 2023
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_coal_mw,2023-12-01T00:00:00Z,5457758.0,"the Mid-Atlantic: coal, 1 to 15 December 2023 (MWh)",MIDA 2023
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_wind_mw,2024-12-01T00:00:00Z,1883342.0,"the Mid-Atlantic: wind, 1 to 15 December 2024 (MWh)",MIDA 2024
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_coal_mw,2024-12-01T00:00:00Z,6274819.0,"the Mid-Atlantic: coal, 1 to 15 December 2024 (MWh)",MIDA 2024
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_wind_mw,2025-12-01T00:00:00Z,1461607.0,"the Mid-Atlantic: wind, 1 to 15 December 2025 (MWh)",MIDA 2025
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_coal_mw,2025-12-01T00:00:00Z,8051058.0,"the Mid-Atlantic: coal, 1 to 15 December 2025 (MWh)",MIDA 2025
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_wind_mw,2026-12-01T00:00:00Z,1700144.0,"the Mid-Atlantic: wind, 1 to 15 December 2026 (MWh)",MIDA 2026
+eia930_region_fuel_hourly,eia930:MIDA,net_generation_coal_mw,2026-12-01T00:00:00Z,4965490.0,"the Mid-Atlantic: coal, 1 to 15 December 2026 (MWh)",MIDA 2026
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_wind_mw,2019-12-01T00:00:00Z,2837817.0,"the Midwest: wind, 1 to 15 December 2019 (MWh)",MIDW 2019
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_coal_mw,2019-12-01T00:00:00Z,11852529.0,"the Midwest: coal, 1 to 15 December 2019 (MWh)",MIDW 2019
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_wind_mw,2020-12-01T00:00:00Z,2995511.0,"the Midwest: wind, 1 to 15 December 2020 (MWh)",MIDW 2020
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_coal_mw,2020-12-01T00:00:00Z,11374760.0,"the Midwest: coal, 1 to 15 December 2020 (MWh)",MIDW 2020
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_wind_mw,2021-12-01T00:00:00Z,5112091.0,"the Midwest: wind, 1 to 15 December 2021 (MWh)",MIDW 2021
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_coal_mw,2021-12-01T00:00:00Z,9056193.0,"the Midwest: coal, 1 to 15 December 2021 (MWh)",MIDW 2021
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_wind_mw,2022-12-01T00:00:00Z,4506006.0,"the Midwest: wind, 1 to 15 December 2022 (MWh)",MIDW 2022
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_coal_mw,2022-12-01T00:00:00Z,10458043.0,"the Midwest: coal, 1 to 15 December 2022 (MWh)",MIDW 2022
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_wind_mw,2023-12-01T00:00:00Z,4400160.0,"the Midwest: wind, 1 to 15 December 2023 (MWh)",MIDW 2023
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_coal_mw,2023-12-01T00:00:00Z,8688639.0,"the Midwest: coal, 1 to 15 December 2023 (MWh)",MIDW 2023
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_wind_mw,2024-12-01T00:00:00Z,5007656.0,"the Midwest: wind, 1 to 15 December 2024 (MWh)",MIDW 2024
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_coal_mw,2024-12-01T00:00:00Z,9995067.0,"the Midwest: coal, 1 to 15 December 2024 (MWh)",MIDW 2024
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_wind_mw,2025-12-01T00:00:00Z,4568092.0,"the Midwest: wind, 1 to 15 December 2025 (MWh)",MIDW 2025
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_coal_mw,2025-12-01T00:00:00Z,11707646.0,"the Midwest: coal, 1 to 15 December 2025 (MWh)",MIDW 2025
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_wind_mw,2026-12-01T00:00:00Z,4953336.0,"the Midwest: wind, 1 to 15 December 2026 (MWh)",MIDW 2026
+eia930_region_fuel_hourly,eia930:MIDW,net_generation_coal_mw,2026-12-01T00:00:00Z,7308463.0,"the Midwest: coal, 1 to 15 December 2026 (MWh)",MIDW 2026
+eia930_region_fuel_hourly,eia930:NE,net_generation_wind_mw,2019-12-01T00:00:00Z,211140.0,"New England: wind, 1 to 15 December 2019 (MWh)",NE 2019
+eia930_region_fuel_hourly,eia930:NE,net_generation_coal_mw,2019-12-01T00:00:00Z,1443.0,"New England: coal, 1 to 15 December 2019 (MWh)",NE 2019
+eia930_region_fuel_hourly,eia930:NE,net_generation_wind_mw,2020-12-01T00:00:00Z,156356.0,"New England: wind, 1 to 15 December 2020 (MWh)",NE 2020
+eia930_region_fuel_hourly,eia930:NE,net_generation_coal_mw,2020-12-01T00:00:00Z,3830.0,"New England: coal, 1 to 15 December 2020 (MWh)",NE 2020
+eia930_region_fuel_hourly,eia930:NE,net_generation_wind_mw,2021-12-01T00:00:00Z,223696.0,"New England: wind, 1 to 15 December 2021 (MWh)",NE 2021
+eia930_region_fuel_hourly,eia930:NE,net_generation_coal_mw,2021-12-01T00:00:00Z,3850.0,"New England: coal, 1 to 15 December 2021 (MWh)",NE 2021
+eia930_region_fuel_hourly,eia930:NE,net_generation_wind_mw,2022-12-01T00:00:00Z,241903.0,"New England: wind, 1 to 15 December 2022 (MWh)",NE 2022
+eia930_region_fuel_hourly,eia930:NE,net_generation_coal_mw,2022-12-01T00:00:00Z,5431.0,"New England: coal, 1 to 15 December 2022 (MWh)",NE 2022
+eia930_region_fuel_hourly,eia930:NE,net_generation_wind_mw,2023-12-01T00:00:00Z,168276.0,"New England: wind, 1 to 15 December 2023 (MWh)",NE 2023
+eia930_region_fuel_hourly,eia930:NE,net_generation_coal_mw,2023-12-01T00:00:00Z,26998.0,"New England: coal, 1 to 15 December 2023 (MWh)",NE 2023
+eia930_region_fuel_hourly,eia930:NE,net_generation_wind_mw,2024-12-01T00:00:00Z,160770.0,"New England: wind, 1 to 15 December 2024 (MWh)",NE 2024
+eia930_region_fuel_hourly,eia930:NE,net_generation_coal_mw,2024-12-01T00:00:00Z,46982.0,"New England: coal, 1 to 15 December 2024 (MWh)",NE 2024
+eia930_region_fuel_hourly,eia930:NE,net_generation_wind_mw,2025-12-01T00:00:00Z,284877.0,"New England: wind, 1 to 15 December 2025 (MWh)",NE 2025
+eia930_region_fuel_hourly,eia930:NE,net_generation_coal_mw,2025-12-01T00:00:00Z,5030.0,"New England: coal, 1 to 15 December 2025 (MWh)",NE 2025
+eia930_region_fuel_hourly,eia930:NE,net_generation_wind_mw,2026-12-01T00:00:00Z,536350.0,"New England: wind, 1 to 15 December 2026 (MWh)",NE 2026
+eia930_region_fuel_hourly,eia930:NE,net_generation_coal_mw,2026-12-01T00:00:00Z,0.0,"New England: coal, 1 to 15 December 2026 (MWh)",NE 2026
+eia930_region_fuel_hourly,eia930:NW,net_generation_wind_mw,2019-12-01T00:00:00Z,1266423.0,"the Northwest: wind, 1 to 15 December 2019 (MWh)",NW 2019
+eia930_region_fuel_hourly,eia930:NW,net_generation_coal_mw,2019-12-01T00:00:00Z,4545194.0,"the Northwest: coal, 1 to 15 December 2019 (MWh)",NW 2019
+eia930_region_fuel_hourly,eia930:NW,net_generation_wind_mw,2020-12-01T00:00:00Z,0.0,"the Northwest: wind, 1 to 15 December 2020 (MWh)",NW 2020
+eia930_region_fuel_hourly,eia930:NW,net_generation_coal_mw,2020-12-01T00:00:00Z,0.0,"the Northwest: coal, 1 to 15 December 2020 (MWh)",NW 2020
+eia930_region_fuel_hourly,eia930:NW,net_generation_wind_mw,2021-12-01T00:00:00Z,2787743.0,"the Northwest: wind, 1 to 15 December 2021 (MWh)",NW 2021
+eia930_region_fuel_hourly,eia930:NW,net_generation_coal_mw,2021-12-01T00:00:00Z,3433648.0,"the Northwest: coal, 1 to 15 December 2021 (MWh)",NW 2021
+eia930_region_fuel_hourly,eia930:NW,net_generation_wind_mw,2022-12-01T00:00:00Z,2256688.0,"the Northwest: wind, 1 to 15 December 2022 (MWh)",NW 2022
+eia930_region_fuel_hourly,eia930:NW,net_generation_coal_mw,2022-12-01T00:00:00Z,3589534.0,"the Northwest: coal, 1 to 15 December 2022 (MWh)",NW 2022
+eia930_region_fuel_hourly,eia930:NW,net_generation_wind_mw,2023-12-01T00:00:00Z,2411496.0,"the Northwest: wind, 1 to 15 December 2023 (MWh)",NW 2023
+eia930_region_fuel_hourly,eia930:NW,net_generation_coal_mw,2023-12-01T00:00:00Z,3397509.0,"the Northwest: coal, 1 to 15 December 2023 (MWh)",NW 2023
+eia930_region_fuel_hourly,eia930:NW,net_generation_wind_mw,2024-12-01T00:00:00Z,2271960.0,"the Northwest: wind, 1 to 15 December 2024 (MWh)",NW 2024
+eia930_region_fuel_hourly,eia930:NW,net_generation_coal_mw,2024-12-01T00:00:00Z,3384019.0,"the Northwest: coal, 1 to 15 December 2024 (MWh)",NW 2024
+eia930_region_fuel_hourly,eia930:NW,net_generation_wind_mw,2025-12-01T00:00:00Z,3328406.0,"the Northwest: wind, 1 to 15 December 2025 (MWh)",NW 2025
+eia930_region_fuel_hourly,eia930:NW,net_generation_coal_mw,2025-12-01T00:00:00Z,2623223.0,"the Northwest: coal, 1 to 15 December 2025 (MWh)",NW 2025
+eia930_region_fuel_hourly,eia930:NW,net_generation_wind_mw,2026-12-01T00:00:00Z,2133874.0,"the Northwest: wind, 1 to 15 December 2026 (MWh)",NW 2026
+eia930_region_fuel_hourly,eia930:NW,net_generation_coal_mw,2026-12-01T00:00:00Z,2282876.0,"the Northwest: coal, 1 to 15 December 2026 (MWh)",NW 2026
+eia930_region_fuel_hourly,eia930:NY,net_generation_wind_mw,2019-12-01T00:00:00Z,256824.0,"New York: wind, 1 to 15 December 2019 (MWh)",NY 2019
+eia930_region_fuel_hourly,eia930:NY,net_generation_coal_mw,2019-12-01T00:00:00Z,0.0,"New York: coal, 1 to 15 December 2019 (MWh)",NY 2019
+eia930_region_fuel_hourly,eia930:NY,net_generation_wind_mw,2020-12-01T00:00:00Z,223882.0,"New York: wind, 1 to 15 December 2020 (MWh)",NY 2020
+eia930_region_fuel_hourly,eia930:NY,net_generation_coal_mw,2020-12-01T00:00:00Z,0.0,"New York: coal, 1 to 15 December 2020 (MWh)",NY 2020
+eia930_region_fuel_hourly,eia930:NY,net_generation_wind_mw,2021-12-01T00:00:00Z,328333.0,"New York: wind, 1 to 15 December 2021 (MWh)",NY 2021
+eia930_region_fuel_hourly,eia930:NY,net_generation_coal_mw,2021-12-01T00:00:00Z,0.0,"New York: coal, 1 to 15 December 2021 (MWh)",NY 2021
+eia930_region_fuel_hourly,eia930:NY,net_generation_wind_mw,2022-12-01T00:00:00Z,221854.0,"New York: wind, 1 to 15 December 2022 (MWh)",NY 2022
+eia930_region_fuel_hourly,eia930:NY,net_generation_coal_mw,2022-12-01T00:00:00Z,0.0,"New York: coal, 1 to 15 December 2022 (MWh)",NY 2022
+eia930_region_fuel_hourly,eia930:NY,net_generation_wind_mw,2023-12-01T00:00:00Z,314144.0,"New York: wind, 1 to 15 December 2023 (MWh)",NY 2023
+eia930_region_fuel_hourly,eia930:NY,net_generation_coal_mw,2023-12-01T00:00:00Z,0.0,"New York: coal, 1 to 15 December 2023 (MWh)",NY 2023
+eia930_region_fuel_hourly,eia930:NY,net_generation_wind_mw,2024-12-01T00:00:00Z,380837.0,"New York: wind, 1 to 15 December 2024 (MWh)",NY 2024
+eia930_region_fuel_hourly,eia930:NY,net_generation_coal_mw,2024-12-01T00:00:00Z,0.0,"New York: coal, 1 to 15 December 2024 (MWh)",NY 2024
+eia930_region_fuel_hourly,eia930:NY,net_generation_wind_mw,2025-12-01T00:00:00Z,343099.0,"New York: wind, 1 to 15 December 2025 (MWh)",NY 2025
+eia930_region_fuel_hourly,eia930:NY,net_generation_coal_mw,2025-12-01T00:00:00Z,0.0,"New York: coal, 1 to 15 December 2025 (MWh)",NY 2025
+eia930_region_fuel_hourly,eia930:NY,net_generation_wind_mw,2026-12-01T00:00:00Z,380658.0,"New York: wind, 1 to 15 December 2026 (MWh)",NY 2026
+eia930_region_fuel_hourly,eia930:NY,net_generation_coal_mw,2026-12-01T00:00:00Z,0.0,"New York: coal, 1 to 15 December 2026 (MWh)",NY 2026
+eia930_region_fuel_hourly,eia930:SE,net_generation_wind_mw,2019-12-01T00:00:00Z,0.0,"the Southeast: wind, 1 to 15 December 2019 (MWh)",SE 2019
+eia930_region_fuel_hourly,eia930:SE,net_generation_coal_mw,2019-12-01T00:00:00Z,1870332.0,"the Southeast: coal, 1 to 15 December 2019 (MWh)",SE 2019
+eia930_region_fuel_hourly,eia930:SE,net_generation_wind_mw,2020-12-01T00:00:00Z,0.0,"the Southeast: wind, 1 to 15 December 2020 (MWh)",SE 2020
+eia930_region_fuel_hourly,eia930:SE,net_generation_coal_mw,2020-12-01T00:00:00Z,2252667.0,"the Southeast: coal, 1 to 15 December 2020 (MWh)",SE 2020
+eia930_region_fuel_hourly,eia930:SE,net_generation_wind_mw,2021-12-01T00:00:00Z,0.0,"the Southeast: wind, 1 to 15 December 2021 (MWh)",SE 2021
+eia930_region_fuel_hourly,eia930:SE,net_generation_coal_mw,2021-12-01T00:00:00Z,1570791.0,"the Southeast: coal, 1 to 15 December 2021 (MWh)",SE 2021
+eia930_region_fuel_hourly,eia930:SE,net_generation_wind_mw,2022-12-01T00:00:00Z,0.0,"the Southeast: wind, 1 to 15 December 2022 (MWh)",SE 2022
+eia930_region_fuel_hourly,eia930:SE,net_generation_coal_mw,2022-12-01T00:00:00Z,1464367.0,"the Southeast: coal, 1 to 15 December 2022 (MWh)",SE 2022
+eia930_region_fuel_hourly,eia930:SE,net_generation_wind_mw,2023-12-01T00:00:00Z,0.0,"the Southeast: wind, 1 to 15 December 2023 (MWh)",SE 2023
+eia930_region_fuel_hourly,eia930:SE,net_generation_coal_mw,2023-12-01T00:00:00Z,1315514.0,"the Southeast: coal, 1 to 15 December 2023 (MWh)",SE 2023
+eia930_region_fuel_hourly,eia930:SE,net_generation_wind_mw,2024-12-01T00:00:00Z,0.0,"the Southeast: wind, 1 to 15 December 2024 (MWh)",SE 2024
+eia930_region_fuel_hourly,eia930:SE,net_generation_coal_mw,2024-12-01T00:00:00Z,1522945.0,"the Southeast: coal, 1 to 15 December 2024 (MWh)",SE 2024
+eia930_region_fuel_hourly,eia930:SE,net_generation_wind_mw,2025-12-01T00:00:00Z,0.0,"the Southeast: wind, 1 to 15 December 2025 (MWh)",SE 2025
+eia930_region_fuel_hourly,eia930:SE,net_generation_coal_mw,2025-12-01T00:00:00Z,2163617.0,"the Southeast: coal, 1 to 15 December 2025 (MWh)",SE 2025
+eia930_region_fuel_hourly,eia930:SE,net_generation_wind_mw,2026-12-01T00:00:00Z,0.0,"the Southeast: wind, 1 to 15 December 2026 (MWh)",SE 2026
+eia930_region_fuel_hourly,eia930:SE,net_generation_coal_mw,2026-12-01T00:00:00Z,1203396.0,"the Southeast: coal, 1 to 15 December 2026 (MWh)",SE 2026
+eia930_region_fuel_hourly,eia930:SW,net_generation_wind_mw,2019-12-01T00:00:00Z,163683.0,"the Southwest: wind, 1 to 15 December 2019 (MWh)",SW 2019
+eia930_region_fuel_hourly,eia930:SW,net_generation_coal_mw,2019-12-01T00:00:00Z,843617.0,"the Southwest: coal, 1 to 15 December 2019 (MWh)",SW 2019
+eia930_region_fuel_hourly,eia930:SW,net_generation_wind_mw,2020-12-01T00:00:00Z,194946.0,"the Southwest: wind, 1 to 15 December 2020 (MWh)",SW 2020
+eia930_region_fuel_hourly,eia930:SW,net_generation_coal_mw,2020-12-01T00:00:00Z,680408.0,"the Southwest: coal, 1 to 15 December 2020 (MWh)",SW 2020
+eia930_region_fuel_hourly,eia930:SW,net_generation_wind_mw,2021-12-01T00:00:00Z,426567.0,"the Southwest: wind, 1 to 15 December 2021 (MWh)",SW 2021
+eia930_region_fuel_hourly,eia930:SW,net_generation_coal_mw,2021-12-01T00:00:00Z,993890.0,"the Southwest: coal, 1 to 15 December 2021 (MWh)",SW 2021
+eia930_region_fuel_hourly,eia930:SW,net_generation_wind_mw,2022-12-01T00:00:00Z,484332.0,"the Southwest: wind, 1 to 15 December 2022 (MWh)",SW 2022
+eia930_region_fuel_hourly,eia930:SW,net_generation_coal_mw,2022-12-01T00:00:00Z,825741.0,"the Southwest: coal, 1 to 15 December 2022 (MWh)",SW 2022
+eia930_region_fuel_hourly,eia930:SW,net_generation_wind_mw,2023-12-01T00:00:00Z,391225.0,"the Southwest: wind, 1 to 15 December 2023 (MWh)",SW 2023
+eia930_region_fuel_hourly,eia930:SW,net_generation_coal_mw,2023-12-01T00:00:00Z,750531.0,"the Southwest: coal, 1 to 15 December 2023 (MWh)",SW 2023
+eia930_region_fuel_hourly,eia930:SW,net_generation_wind_mw,2024-12-01T00:00:00Z,467945.0,"the Southwest: wind, 1 to 15 December 2024 (MWh)",SW 2024
+eia930_region_fuel_hourly,eia930:SW,net_generation_coal_mw,2024-12-01T00:00:00Z,569503.0,"the Southwest: coal, 1 to 15 December 2024 (MWh)",SW 2024
+eia930_region_fuel_hourly,eia930:SW,net_generation_wind_mw,2025-12-01T00:00:00Z,499804.0,"the Southwest: wind, 1 to 15 December 2025 (MWh)",SW 2025
+eia930_region_fuel_hourly,eia930:SW,net_generation_coal_mw,2025-12-01T00:00:00Z,935899.0,"the Southwest: coal, 1 to 15 December 2025 (MWh)",SW 2025
+eia930_region_fuel_hourly,eia930:SW,net_generation_wind_mw,2026-12-01T00:00:00Z,545394.0,"the Southwest: wind, 1 to 15 December 2026 (MWh)",SW 2026
+eia930_region_fuel_hourly,eia930:SW,net_generation_coal_mw,2026-12-01T00:00:00Z,717776.0,"the Southwest: coal, 1 to 15 December 2026 (MWh)",SW 2026
+eia930_region_fuel_hourly,eia930:TEN,net_generation_wind_mw,2019-12-01T00:00:00Z,0.0,"Tennessee: wind, 1 to 15 December 2019 (MWh)",TEN 2019
+eia930_region_fuel_hourly,eia930:TEN,net_generation_coal_mw,2019-12-01T00:00:00Z,549561.0,"Tennessee: coal, 1 to 15 December 2019 (MWh)",TEN 2019
+eia930_region_fuel_hourly,eia930:TEN,net_generation_wind_mw,2020-12-01T00:00:00Z,0.0,"Tennessee: wind, 1 to 15 December 2020 (MWh)",TEN 2020
+eia930_region_fuel_hourly,eia930:TEN,net_generation_coal_mw,2020-12-01T00:00:00Z,780724.0,"Tennessee: coal, 1 to 15 December 2020 (MWh)",TEN 2020
+eia930_region_fuel_hourly,eia930:TEN,net_generation_wind_mw,2021-12-01T00:00:00Z,0.0,"Tennessee: wind, 1 to 15 December 2021 (MWh)",TEN 2021
+eia930_region_fuel_hourly,eia930:TEN,net_generation_coal_mw,2021-12-01T00:00:00Z,624122.0,"Tennessee: coal, 1 to 15 December 2021 (MWh)",TEN 2021
+eia930_region_fuel_hourly,eia930:TEN,net_generation_wind_mw,2022-12-01T00:00:00Z,906.0,"Tennessee: wind, 1 to 15 December 2022 (MWh)",TEN 2022
+eia930_region_fuel_hourly,eia930:TEN,net_generation_coal_mw,2022-12-01T00:00:00Z,754319.0,"Tennessee: coal, 1 to 15 December 2022 (MWh)",TEN 2022
+eia930_region_fuel_hourly,eia930:TEN,net_generation_wind_mw,2023-12-01T00:00:00Z,1331.0,"Tennessee: wind, 1 to 15 December 2023 (MWh)",TEN 2023
+eia930_region_fuel_hourly,eia930:TEN,net_generation_coal_mw,2023-12-01T00:00:00Z,894143.0,"Tennessee: coal, 1 to 15 December 2023 (MWh)",TEN 2023
+eia930_region_fuel_hourly,eia930:TEN,net_generation_wind_mw,2024-12-01T00:00:00Z,0.0,"Tennessee: wind, 1 to 15 December 2024 (MWh)",TEN 2024
+eia930_region_fuel_hourly,eia930:TEN,net_generation_coal_mw,2024-12-01T00:00:00Z,1237618.0,"Tennessee: coal, 1 to 15 December 2024 (MWh)",TEN 2024
+eia930_region_fuel_hourly,eia930:TEN,net_generation_wind_mw,2025-12-01T00:00:00Z,0.0,"Tennessee: wind, 1 to 15 December 2025 (MWh)",TEN 2025
+eia930_region_fuel_hourly,eia930:TEN,net_generation_coal_mw,2025-12-01T00:00:00Z,1218940.0,"Tennessee: coal, 1 to 15 December 2025 (MWh)",TEN 2025
+eia930_region_fuel_hourly,eia930:TEN,net_generation_wind_mw,2026-12-01T00:00:00Z,0.0,"Tennessee: wind, 1 to 15 December 2026 (MWh)",TEN 2026
+eia930_region_fuel_hourly,eia930:TEN,net_generation_coal_mw,2026-12-01T00:00:00Z,680692.0,"Tennessee: coal, 1 to 15 December 2026 (MWh)",TEN 2026
+eia930_region_fuel_hourly,eia930:TEX,net_generation_wind_mw,2019-12-01T00:00:00Z,3241889.0,"Texas: wind, 1 to 15 December 2019 (MWh)",TEX 2019
+eia930_region_fuel_hourly,eia930:TEX,net_generation_coal_mw,2019-12-01T00:00:00Z,2462914.0,"Texas: coal, 1 to 15 December 2019 (MWh)",TEX 2019
+eia930_region_fuel_hourly,eia930:TEX,net_generation_wind_mw,2020-12-01T00:00:00Z,3399008.0,"Texas: wind, 1 to 15 December 2020 (MWh)",TEX 2020
+eia930_region_fuel_hourly,eia930:TEX,net_generation_coal_mw,2020-12-01T00:00:00Z,3286183.0,"Texas: coal, 1 to 15 December 2020 (MWh)",TEX 2020
+eia930_region_fuel_hourly,eia930:TEX,net_generation_wind_mw,2021-12-01T00:00:00Z,4808525.0,"Texas: wind, 1 to 15 December 2021 (MWh)",TEX 2021
+eia930_region_fuel_hourly,eia930:TEX,net_generation_coal_mw,2021-12-01T00:00:00Z,2630728.0,"Texas: coal, 1 to 15 December 2021 (MWh)",TEX 2021
+eia930_region_fuel_hourly,eia930:TEX,net_generation_wind_mw,2022-12-01T00:00:00Z,3864631.0,"Texas: wind, 1 to 15 December 2022 (MWh)",TEX 2022
+eia930_region_fuel_hourly,eia930:TEX,net_generation_coal_mw,2022-12-01T00:00:00Z,2645745.0,"Texas: coal, 1 to 15 December 2022 (MWh)",TEX 2022
+eia930_region_fuel_hourly,eia930:TEX,net_generation_wind_mw,2023-12-01T00:00:00Z,4749166.0,"Texas: wind, 1 to 15 December 2023 (MWh)",TEX 2023
+eia930_region_fuel_hourly,eia930:TEX,net_generation_coal_mw,2023-12-01T00:00:00Z,2190992.0,"Texas: coal, 1 to 15 December 2023 (MWh)",TEX 2023
+eia930_region_fuel_hourly,eia930:TEX,net_generation_wind_mw,2024-12-01T00:00:00Z,4279867.0,"Texas: wind, 1 to 15 December 2024 (MWh)",TEX 2024
+eia930_region_fuel_hourly,eia930:TEX,net_generation_coal_mw,2024-12-01T00:00:00Z,2528220.0,"Texas: coal, 1 to 15 December 2024 (MWh)",TEX 2024
+eia930_region_fuel_hourly,eia930:TEX,net_generation_wind_mw,2025-12-01T00:00:00Z,3516384.0,"Texas: wind, 1 to 15 December 2025 (MWh)",TEX 2025
+eia930_region_fuel_hourly,eia930:TEX,net_generation_coal_mw,2025-12-01T00:00:00Z,1852579.0,"Texas: coal, 1 to 15 December 2025 (MWh)",TEX 2025
+eia930_region_fuel_hourly,eia930:TEX,net_generation_wind_mw,2026-12-01T00:00:00Z,5160694.0,"Texas: wind, 1 to 15 December 2026 (MWh)",TEX 2026
+eia930_region_fuel_hourly,eia930:TEX,net_generation_coal_mw,2026-12-01T00:00:00Z,2109718.0,"Texas: coal, 1 to 15 December 2026 (MWh)",TEX 2026

@@ -1,0 +1,251 @@
+{
+ "id": "eu_solar_fuel_run",
+ "kind": "run",
+ "title": "Solar panels against power plants that burn fuel, the EU's capacity at the end of each year, 2010 to 2024",
+ "titleLines": 3,
+ "source": "Net maximum capacity at the end of each year, all operators: solar photovoltaic against combustible fuels (plants burning coal, gas, oil, biomass or waste); nuclear, hydro and wind are on neither side. Capacity is the most a plant can make at once, not what it makes. Source: Eurostat, electricity production capacities by main fuel groups (nrg_inf_epc), via ERW (eurostat_electricity_capacity_annual).",
+ "x": [
+  "2010",
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2010"
+  },
+  {
+   "i": 2,
+   "label": "2012"
+  },
+  {
+   "i": 4,
+   "label": "2014"
+  },
+  {
+   "i": 6,
+   "label": "2016"
+  },
+  {
+   "i": 8,
+   "label": "2018"
+  },
+  {
+   "i": 10,
+   "label": "2020"
+  },
+  {
+   "i": 12,
+   "label": "2022"
+  },
+  {
+   "i": 14,
+   "label": "2024"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 450,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 100,
+   "label": "100"
+  },
+  {
+   "v": 200,
+   "label": "200"
+  },
+  {
+   "v": 300,
+   "label": "300"
+  },
+  {
+   "v": 450,
+   "label": "450 GW"
+  }
+ ],
+ "series": [
+  {
+   "name": "Plants that burn fuel",
+   "tone": "ink",
+   "values": [
+    414.83462099999997,
+    421.810679,
+    426.833325,
+    420.230349,
+    419.89893199999995,
+    409.942593,
+    400.417167,
+    397.01522600000004,
+    404.562791,
+    396.21376899999996,
+    389.44430800000004,
+    382.23044,
+    381.862739,
+    380.56618199999997,
+    367.29002399999996
+   ],
+   "nameI": 3
+  },
+  {
+   "name": "Solar panels",
+   "tone": "cardinal",
+   "values": [
+    29.723119,
+    52.008666,
+    68.925009,
+    77.222605,
+    81.06078,
+    84.97715600000001,
+    88.693319,
+    92.723856,
+    100.609959,
+    116.476473,
+    134.416874,
+    160.254887,
+    193.51982199999998,
+    247.004343,
+    306.13328
+   ],
+   "nameI": 11
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": " GW",
+  "series": 1,
+  "words": "solar in the EU,"
+ },
+ "notes": [
+  {
+   "i": 14,
+   "dx": -8,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 1,
+   "anchor": "right",
+   "text": [
+    "306 GW in 2024"
+   ]
+  },
+  {
+   "i": 14,
+   "dx": -8,
+   "dy": -10,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "367 GW"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1425",
+  "eu_gw": {
+   "2010": {
+    "solar": 29.723119,
+    "fuel": 414.83462099999997
+   },
+   "2011": {
+    "solar": 52.008666,
+    "fuel": 421.810679
+   },
+   "2012": {
+    "solar": 68.925009,
+    "fuel": 426.833325
+   },
+   "2013": {
+    "solar": 77.222605,
+    "fuel": 420.230349
+   },
+   "2014": {
+    "solar": 81.06078,
+    "fuel": 419.89893199999995
+   },
+   "2015": {
+    "solar": 84.97715600000001,
+    "fuel": 409.942593
+   },
+   "2016": {
+    "solar": 88.693319,
+    "fuel": 400.417167
+   },
+   "2017": {
+    "solar": 92.723856,
+    "fuel": 397.01522600000004
+   },
+   "2018": {
+    "solar": 100.609959,
+    "fuel": 404.562791
+   },
+   "2019": {
+    "solar": 116.476473,
+    "fuel": 396.21376899999996
+   },
+   "2020": {
+    "solar": 134.416874,
+    "fuel": 389.44430800000004
+   },
+   "2021": {
+    "solar": 160.254887,
+    "fuel": 382.23044
+   },
+   "2022": {
+    "solar": 193.51982199999998,
+    "fuel": 381.862739
+   },
+   "2023": {
+    "solar": 247.004343,
+    "fuel": 380.56618199999997
+   },
+   "2024": {
+    "solar": 306.13328,
+    "fuel": 367.29002399999996
+   }
+  },
+  "countries_solar_above_fuel": {
+   "2010": 0,
+   "2011": 0,
+   "2012": 0,
+   "2013": 0,
+   "2014": 0,
+   "2015": 0,
+   "2016": 0,
+   "2017": 1,
+   "2018": 1,
+   "2019": 1,
+   "2020": 1,
+   "2021": 1,
+   "2022": 1,
+   "2023": 4,
+   "2024": 8
+  }
+ },
+ "frames": 300
+}

@@ -1,0 +1,55 @@
+# Chain 920, q1473: In which hour of the day was the marginal CO2 rate lowest in 2023, in Texas and in California?
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:52:52Z
+# Careful: The ERW's marginal CO2 rate by AVERT's displacement on EPA's AVERT v4.3 regional data for 2023: each hour's kg of CO2 per MWh of the fossil plants that would move first; the mean of each hour of the day over the year, local time (Central for Texas, Pacific for California). The rows' times carry the local hour, not a UTC time.
+# epa_avert_marginal_co2_hourly: Retrieved: 20261214T104638Z (UTC) by warehouse/connectors/epa_avert.py; texas RDF retrieved 2026-12-10T19:17:41Z, last modified 2024-04-09T15:39:11Z; california RDF retrieved 2026-12-10T19:17:42Z, last modified 2024-04-09T15:27:20Z
+# epa_avert_marginal_co2_hourly: Source: epa:avert_rdf U.S. Environmental Protection Agency, AVERT v4.3 regional data files for 2023 (April 2024), https://www.epa.gov/avert/download-avert
+# epa_avert_marginal_co2_hourly: File holds 17520 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T00:00:00Z,560.3868104109589,"avert:texas: mean marginal CO2 rate, local hour 0 of 2023 (kg/MWh)",tx 0
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T01:00:00Z,537.5117827868852,"avert:texas: mean marginal CO2 rate, local hour 1 of 2023 (kg/MWh)",tx 1
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T02:00:00Z,548.2472692307692,"avert:texas: mean marginal CO2 rate, local hour 2 of 2023 (kg/MWh)",tx 2
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T03:00:00Z,548.3610378082192,"avert:texas: mean marginal CO2 rate, local hour 3 of 2023 (kg/MWh)",tx 3
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T04:00:00Z,542.2519345205479,"avert:texas: mean marginal CO2 rate, local hour 4 of 2023 (kg/MWh)",tx 4
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T05:00:00Z,549.6161739726027,"avert:texas: mean marginal CO2 rate, local hour 5 of 2023 (kg/MWh)",tx 5
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T06:00:00Z,555.6483408219178,"avert:texas: mean marginal CO2 rate, local hour 6 of 2023 (kg/MWh)",tx 6
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T07:00:00Z,552.5090728767123,"avert:texas: mean marginal CO2 rate, local hour 7 of 2023 (kg/MWh)",tx 7
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T08:00:00Z,542.5415027397261,"avert:texas: mean marginal CO2 rate, local hour 8 of 2023 (kg/MWh)",tx 8
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T09:00:00Z,555.2442180821918,"avert:texas: mean marginal CO2 rate, local hour 9 of 2023 (kg/MWh)",tx 9
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T10:00:00Z,550.4578032876713,"avert:texas: mean marginal CO2 rate, local hour 10 of 2023 (kg/MWh)",tx 10
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T11:00:00Z,555.9236035616439,"avert:texas: mean marginal CO2 rate, local hour 11 of 2023 (kg/MWh)",tx 11
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T12:00:00Z,549.3318205479452,"avert:texas: mean marginal CO2 rate, local hour 12 of 2023 (kg/MWh)",tx 12
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T13:00:00Z,555.9978638356165,"avert:texas: mean marginal CO2 rate, local hour 13 of 2023 (kg/MWh)",tx 13
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T14:00:00Z,557.6720857534247,"avert:texas: mean marginal CO2 rate, local hour 14 of 2023 (kg/MWh)",tx 14
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T15:00:00Z,570.728477260274,"avert:texas: mean marginal CO2 rate, local hour 15 of 2023 (kg/MWh)",tx 15
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T16:00:00Z,564.4966865753424,"avert:texas: mean marginal CO2 rate, local hour 16 of 2023 (kg/MWh)",tx 16
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T17:00:00Z,571.4739189041096,"avert:texas: mean marginal CO2 rate, local hour 17 of 2023 (kg/MWh)",tx 17
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T18:00:00Z,584.3137380821918,"avert:texas: mean marginal CO2 rate, local hour 18 of 2023 (kg/MWh)",tx 18
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T19:00:00Z,553.4908687671233,"avert:texas: mean marginal CO2 rate, local hour 19 of 2023 (kg/MWh)",tx 19
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T20:00:00Z,570.6217463013699,"avert:texas: mean marginal CO2 rate, local hour 20 of 2023 (kg/MWh)",tx 20
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T21:00:00Z,571.8210476712328,"avert:texas: mean marginal CO2 rate, local hour 21 of 2023 (kg/MWh)",tx 21
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T22:00:00Z,559.2362747945206,"avert:texas: mean marginal CO2 rate, local hour 22 of 2023 (kg/MWh)",tx 22
+epa_avert_marginal_co2_hourly,avert:texas,co2_rate_marginal,2023-01-01T23:00:00Z,560.3135008219178,"avert:texas: mean marginal CO2 rate, local hour 23 of 2023 (kg/MWh)",tx 23
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T00:00:00Z,426.4325983561644,"avert:california: mean marginal CO2 rate, local hour 0 of 2023 (kg/MWh)",ca 0
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T01:00:00Z,422.49364972677597,"avert:california: mean marginal CO2 rate, local hour 1 of 2023 (kg/MWh)",ca 1
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T02:00:00Z,417.2182667582417,"avert:california: mean marginal CO2 rate, local hour 2 of 2023 (kg/MWh)",ca 2
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T03:00:00Z,415.9267235616438,"avert:california: mean marginal CO2 rate, local hour 3 of 2023 (kg/MWh)",ca 3
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T04:00:00Z,415.50011150684935,"avert:california: mean marginal CO2 rate, local hour 4 of 2023 (kg/MWh)",ca 4
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T05:00:00Z,420.4530731506849,"avert:california: mean marginal CO2 rate, local hour 5 of 2023 (kg/MWh)",ca 5
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T06:00:00Z,428.59239506849315,"avert:california: mean marginal CO2 rate, local hour 6 of 2023 (kg/MWh)",ca 6
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T07:00:00Z,416.1080098630137,"avert:california: mean marginal CO2 rate, local hour 7 of 2023 (kg/MWh)",ca 7
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T08:00:00Z,414.01098684931503,"avert:california: mean marginal CO2 rate, local hour 8 of 2023 (kg/MWh)",ca 8
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T09:00:00Z,417.4880608219178,"avert:california: mean marginal CO2 rate, local hour 9 of 2023 (kg/MWh)",ca 9
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T10:00:00Z,422.0460419178082,"avert:california: mean marginal CO2 rate, local hour 10 of 2023 (kg/MWh)",ca 10
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T11:00:00Z,427.15765342465755,"avert:california: mean marginal CO2 rate, local hour 11 of 2023 (kg/MWh)",ca 11
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T12:00:00Z,426.4593219178082,"avert:california: mean marginal CO2 rate, local hour 12 of 2023 (kg/MWh)",ca 12
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T13:00:00Z,426.01515972602743,"avert:california: mean marginal CO2 rate, local hour 13 of 2023 (kg/MWh)",ca 13
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T14:00:00Z,426.81075315068495,"avert:california: mean marginal CO2 rate, local hour 14 of 2023 (kg/MWh)",ca 14
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T15:00:00Z,430.73114739726026,"avert:california: mean marginal CO2 rate, local hour 15 of 2023 (kg/MWh)",ca 15
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T16:00:00Z,432.62358520547946,"avert:california: mean marginal CO2 rate, local hour 16 of 2023 (kg/MWh)",ca 16
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T17:00:00Z,439.115095890411,"avert:california: mean marginal CO2 rate, local hour 17 of 2023 (kg/MWh)",ca 17
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T18:00:00Z,444.75789534246576,"avert:california: mean marginal CO2 rate, local hour 18 of 2023 (kg/MWh)",ca 18
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T19:00:00Z,445.20893972602744,"avert:california: mean marginal CO2 rate, local hour 19 of 2023 (kg/MWh)",ca 19
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T20:00:00Z,449.0595775342466,"avert:california: mean marginal CO2 rate, local hour 20 of 2023 (kg/MWh)",ca 20
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T21:00:00Z,452.65087616438353,"avert:california: mean marginal CO2 rate, local hour 21 of 2023 (kg/MWh)",ca 21
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T22:00:00Z,440.0382104109589,"avert:california: mean marginal CO2 rate, local hour 22 of 2023 (kg/MWh)",ca 22
+epa_avert_marginal_co2_hourly,avert:california,co2_rate_marginal,2023-01-01T23:00:00Z,434.19731945205484,"avert:california: mean marginal CO2 rate, local hour 23 of 2023 (kg/MWh)",ca 23

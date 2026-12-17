@@ -1,0 +1,44 @@
+ok   solar: countries with solar above fuel 2010, the file's rows against route 1's list: said [], figure []
+ok   solar: countries with solar above fuel 2010 as route 1: said 0, figure 0
+ok   solar: countries with solar above fuel 2011, the file's rows against route 1's list: said [], figure []
+ok   solar: countries with solar above fuel 2011 as route 1: said 0, figure 0
+ok   solar: countries with solar above fuel 2012, the file's rows against route 1's list: said [], figure []
+ok   solar: countries with solar above fuel 2012 as route 1: said 0, figure 0
+ok   solar: countries with solar above fuel 2013, the file's rows against route 1's list: said [], figure []
+ok   solar: countries with solar above fuel 2013 as route 1: said 0, figure 0
+ok   solar: countries with solar above fuel 2014, the file's rows against route 1's list: said [], figure []
+ok   solar: countries with solar above fuel 2014 as route 1: said 0, figure 0
+ok   solar: countries with solar above fuel 2015, the file's rows against route 1's list: said [], figure []
+ok   solar: countries with solar above fuel 2015 as route 1: said 0, figure 0
+ok   solar: countries with solar above fuel 2016, the file's rows against route 1's list: said [], figure []
+ok   solar: countries with solar above fuel 2016 as route 1: said 0, figure 0
+ok   solar: countries with solar above fuel 2017, the file's rows against route 1's list: said [], figure []
+ok   solar: countries with solar above fuel 2017 as route 1: said 1, figure 1
+ok   solar: countries with solar above fuel 2018, the file's rows against route 1's list: said [], figure []
+ok   solar: countries with solar above fuel 2018 as route 1: said 1, figure 1
+ok   solar: 2019: every country's rows are in the answer file: said [], figure []
+ok   solar: countries with solar above fuel 2019, the file's rows against route 1's list: said ['LU'], figure ['LU']
+ok   solar: countries with solar above fuel 2019 as route 1: said 1, figure 1
+ok   solar: countries with solar above fuel 2020, the file's rows against route 1's list: said [], figure []
+ok   solar: countries with solar above fuel 2020 as route 1: said 1, figure 1
+ok   solar: countries with solar above fuel 2021, the file's rows against route 1's list: said [], figure []
+ok   solar: countries with solar above fuel 2021 as route 1: said 1, figure 1
+ok   solar: countries with solar above fuel 2022, the file's rows against route 1's list: said [], figure []
+ok   solar: countries with solar above fuel 2022 as route 1: said 1, figure 1
+ok   solar: 2023: every country's rows are in the answer file: said [], figure []
+ok   solar: countries with solar above fuel 2023, the file's rows against route 1's list: said ['AT', 'BE', 'HU', 'LU'], figure ['AT', 'BE', 'HU', 'LU']
+ok   solar: countries with solar above fuel 2023 as route 1: said 4, figure 4
+ok   solar: 2024: every country's rows are in the answer file: said [], figure []
+ok   solar: countries with solar above fuel 2024, the file's rows against route 1's list: said ['AT', 'BE', 'DE', 'FR', 'HU', 'LT', 'LU', 'NL'], figure ['AT', 'BE', 'DE', 'FR', 'HU', 'LT', 'LU', 'NL']
+ok   solar: countries with solar above fuel 2024 as route 1: said 8, figure 8
+ok   solar: EU solar 2019 as route 1: said 116476.473, figure 116476.473
+ok   solar: EU fuel 2019 as route 1: said 396213.769, figure 396213.769
+ok   solar: EU solar 2024 as route 1: said 306133.28, figure 306133.28
+ok   solar: EU fuel 2024 as route 1: said 367290.024, figure 367290.024
+ok   solar: said: Germany 91.2 GW against 90.2 (2024), 75.5 against 100.4 (2023); 8 of 27 in 2024; 1 (Luxembourg) each year 2017 to 2022, none 2010 to 2016; EU 306 against 367 GW (2024), 30 against 415 (2010): said (91.2, 90.2, 75.5, 100.4, 8, 27, [['LU'], ['LU'], ['LU'], ['LU'], ['LU'], ['LU']], [0, 0, 0, 0, 0, 0, 0], 306.0, 367.0, 30.0, 415.0), figure (91.2, 90.2, 75.5, 100.4, 8, 27, [['LU'], ['LU'], ['LU'], ['LU'], ['LU'], ['LU']], [0, 0, 0, 0, 0, 0, 0], 306.0, 367.0, 30.0, 415.0)
+ok   solar: said: the ten largest solar fleets of 2024 and their solar against fuel, Germany 101%, the EU 83%: said (['AT', 'HU', 'BE', 'FR', 'NL', 'DE', 'ES', 'EL', 'PL', 'IT'], 101.0, 83.0), figure (['AT', 'HU', 'BE', 'FR', 'NL', 'DE', 'ES', 'EL', 'PL', 'IT'], 101.0, 83.0)
+ok   rate: EU 1993 as route 1: said 18.325, figure 18.325
+ok   rate: EU 2013 as route 1: said 22.67, figure 22.67
+ok   rate: EU 2023 as route 1: said 22.917, figure 22.917
+ok   rate: said: 17.9% in 1990; between 22.7% and 23.2% every year 2011 to 2023 (23.2 in 2014); 22.9% in 2023; Malta 39.2 highest, Latvia 14.3 lowest; 8 of 27 at a quarter: said (17.9, 22.7, 23.2, '2014', 22.9, 'MT', 39.2, 'LV', 14.3, 8), figure (17.9, 22.7, 23.2, '2014', 22.9, 'MT', 39.2, 'LV', 14.3, 8)
+ok   rate: said: the four highest and four lowest of 2023: said (['Malta', 'Sweden', 'Finland', 'Bulgaria', 'Poland', 'Lithuania', 'Romania', 'Latvia'], 27), figure (['Malta', 'Sweden', 'Finland', 'Bulgaria', 'Poland', 'Lithuania', 'Romania', 'Latvia'], 27)

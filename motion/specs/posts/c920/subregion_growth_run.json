@@ -1,0 +1,172 @@
+{
+ "id": "subregion_growth_run",
+ "kind": "run",
+ "title": "Average demand in the three EIA grid sub-regions that grew the most, each year from 2019 to 2025, 2019 = 100",
+ "titleLines": 3,
+ "source": "Each line is the year's average demand over 2019's, times 100. Average demand over the hours EIA gives in each year, MW; weather is not removed. Sub-regions are EIA's, with EIA's names; 71 hold both 2019 and 2025. Source: U.S. EIA, Hourly Electric Grid Monitor (EIA-930), demand by subregion, via ERW (subregion_demand_growth).",
+ "x": [
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2019"
+  },
+  {
+   "i": 1,
+   "label": "2020"
+  },
+  {
+   "i": 2,
+   "label": "2021"
+  },
+  {
+   "i": 3,
+   "label": "2022"
+  },
+  {
+   "i": 4,
+   "label": "2023"
+  },
+  {
+   "i": 5,
+   "label": "2024"
+  },
+  {
+   "i": 6,
+   "label": "2025"
+  }
+ ],
+ "runYMin": 80,
+ "yMax": 150,
+ "yTicks": [
+  {
+   "v": 80,
+   "label": "80"
+  },
+  {
+   "v": 100,
+   "label": "100"
+  },
+  {
+   "v": 125,
+   "label": "125"
+  },
+  {
+   "v": 150,
+   "label": "150, 2019 = 100"
+  }
+ ],
+ "series": [
+  {
+   "name": "Dominion zone",
+   "tone": "ink",
+   "values": [
+    100.0,
+    98.48193908231423,
+    106.27443827243458,
+    112.24525221067692,
+    113.58395919118634,
+    121.50133459971683,
+    131.79065821185296
+   ],
+   "nameI": 3
+  },
+  {
+   "name": "Omaha Public Power District",
+   "tone": "mark",
+   "values": [
+    100.0,
+    101.80995009328785,
+    106.3335312445429,
+    110.98393978107222,
+    113.18125419335864,
+    124.92678326884369,
+    139.2780787294468
+   ],
+   "nameI": 4
+  },
+  {
+   "name": "Grand River Dam Authority",
+   "tone": "cardinal",
+   "values": [
+    100.0,
+    106.324033086703,
+    113.85811928323922,
+    121.67065013925205,
+    121.42234693227572,
+    129.06907010352475,
+    142.18783292013805
+   ],
+   "nameI": 5
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 2,
+  "words": "Grand River Dam Authority, 2019 = 100,"
+ },
+ "notes": [
+  {
+   "i": 6,
+   "dx": -8,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 2,
+   "anchor": "right",
+   "text": [
+    "+42%"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1469",
+  "index": {
+   "eia930_subba:SWPP:GRDA": {
+    "2019": 100.0,
+    "2020": 106.324033086703,
+    "2021": 113.85811928323922,
+    "2022": 121.67065013925205,
+    "2023": 121.42234693227572,
+    "2024": 129.06907010352475,
+    "2025": 142.18783292013805
+   },
+   "eia930_subba:SWPP:OPPD": {
+    "2019": 100.0,
+    "2020": 101.80995009328785,
+    "2021": 106.3335312445429,
+    "2022": 110.98393978107222,
+    "2023": 113.18125419335864,
+    "2024": 124.92678326884369,
+    "2025": 139.2780787294468
+   },
+   "eia930_subba:PJM:DOM": {
+    "2019": 100.0,
+    "2020": 98.48193908231423,
+    "2021": 106.27443827243458,
+    "2022": 112.24525221067692,
+    "2023": 113.58395919118634,
+    "2024": 121.50133459971683,
+    "2025": 131.79065821185296
+   }
+  }
+ },
+ "frames": 300
+}

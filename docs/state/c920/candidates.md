@@ -4196,3 +4196,174 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y71.md`. The round is 
   - q1414 (the engineers in one draw; "the rise is the summer");
   - q1408 (no investor), q1402, q1416 and q1403 (no professional stopped).
 - **Not sent to the panel:** q1401, q1404, q1405, q1406, q1407, q1410, q1411, q1417, q1418 and q1420 (above); q1413 (refused).
+
+## Part BV: the 20 answers (q1421 to q1440)
+
+- **Answers:** questions in `questions_bv.md`, written before any figure of their tables was opened, each table's variables and span listed first; answers in `answers/q1421` to `q1440` (CSV, Python, Stata), `answersBV.json`, built by `build_bv.py`.
+- **Route 2:** `count_csv_bv.py`, written and committed before route 1's code: 724 figures, 0 differ (785 after round Y72's fault added q1440's hours).
+- **Refused by name:** q1434 (batteries against solar in 2025's signed agreements): MW signed in each year is held per grid, never per fuel; the answer gives the cumulative MW by fuel at the end of 2025 instead.
+- **Tables thinner than their spans, named in the answers:** the region temperatures of October 2026 hold 5 of 13 regions at 90% of their hours (q1437); Eurostat's industry electricity holds 2019 and 2024 for 11 of 27 countries and no EU total (q1427); EIA's disposition lines add up from 2007, not before (q1428).
+- **Scored for round Y72:** q1425, q1440, q1424, q1423, q1426, q1432, q1428, q1435 and q1421.
+- **Not sent:** q1422 (near q635); q1427 (11 countries); q1429 (nominal, 2 states); q1430 (nominal, near q1173); q1431 (a pipe counted at every border); q1433 (the short form only); q1436 (weather); q1437 (5 regions); q1438 (weather); q1439 (near q1043).
+
+## Round Y72: two kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y72.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. Three meet the trade rule; two are kept after their faults were checked against the tables, and T3 dies on a true fault. Specs: `docs/state/c920/posts/build_specs_bv.py` (4 specs, 26 checks, 0 differ). The next finding number is Y82.
+- **T3's true fault:** EIA-930's region table lacks hours. From 1 to 15 December 2026 the Carolinas report 77 of 360 hours and the Northwest 264; in 2025 Texas 287 and California 336. The lower 48's sums set unequal hours against each other; over the hours with all 13 regions reporting, 2026 has 77. Left for a later round, once the hours fill: wind against coal over the whole fortnight, Texas and the Central plains named, not regions without coal.
+
+### Y80 (q1425): solar above fuel-burning capacity in Germany
+
+- **The one sentence:** In 2024 the solar panels installed in Germany could make 91.2 GW at full output, more than all its power plants that burn fuel together (90.2 GW); 8 of the 27 EU countries had more solar than fuel-burning capacity, against 1 from 2017 to 2022.
+- **The one number:** 8 of 27 countries (Germany 91.2 GW against 90.2).
+- **The numbers:**
+  - Germany: 75.5 GW of solar against 100.4 GW that burns fuel in 2023; 91.2 against 90.2 in 2024.
+  - The eight of 2024: Austria, Belgium, Germany, France, Hungary, Lithuania, Luxembourg and the Netherlands; solar over fuel-burning capacity from 146% (Austria) to 101% (Germany).
+  - The EU: 30 GW of solar against 415 GW in 2010; 116 against 396 in 2019; 306 against 367 in 2024 (83%).
+  - Countries with more solar than fuel-burning capacity: none from 2010 to 2016, 1 (Luxembourg) from 2017 to 2022, 4 in 2023, 8 in 2024.
+- **What the readers got right:**
+  - Capacity is not output: the sentence says "could make at full output".
+  - Nuclear, hydro and wind are on neither side: said in the source line.
+  - Luxembourg and Lithuania are small: the finding leads with Germany and the EU.
+- **Why now:** the year's end; 2024 is Eurostat's newest year, and Germany crossed in it.
+- **Source line:** "Source: Eurostat, electricity production capacities by main fuel groups (nrg_inf_epc), net maximum capacity, all operators, solar photovoltaic against combustible fuels; via ERW (eurostat_electricity_capacity_annual)."
+- **Be careful about:** capacity is not electricity made; combustible fuels include biomass and waste; nuclear, hydro and wind counted on neither side; no cause given.
+- **Two charts:**
+  - `eu_solar_fuel_run`: the EU's solar and fuel-burning capacity, each year from 2010 to 2024.
+  - `eu_solar_fuel_bars`: solar over fuel-burning capacity in 2024, the ten largest solar fleets and the EU.
+
+### Y81 (q1426): the EU's electrification flat since 2011
+
+- **The one sentence:** Electricity was 22.9% of the energy the EU's homes, businesses, industry and transport used in 2023, and it has stayed between 22.7% and 23.2% in every year since 2011, after rising from 17.9% in 1990.
+- **The one number:** 22.9% (22.7% in 2011).
+- **The numbers:**
+  - The EU's rate: 17.9% (1990), 20.4% (2000), 22.2% (2010), 22.7% (2011), 23.2% (2014, the highest), 22.7% (2019), 22.9% (2022 and 2023).
+  - 2023: Malta 39.2%, Sweden, Finland and Bulgaria next; Latvia 14.3%, with Romania, Lithuania and Poland; 8 of 27 countries at a quarter or more, as in 2013.
+- **What the readers got right:**
+  - 2023 is the table's newest year: named.
+  - Two endpoints invite "one year distorts ten": the finding gives every year, and every year from 2011 lies within half a point.
+- **Why now:** the year's end, when forecasts of electricity demand from electrification are made for the year ahead.
+- **Source line:** "Source: Eurostat, rate of electrification by end-user (nrg_ind_re), electricity's share of final energy consumption, the EU27; via ERW (eurostat_electrification_rate_annual)."
+- **Be careful about:** a share, not an amount (electricity use can rise while the share holds); final consumption, not the fuel burned to make electricity; no cause given.
+- **Two charts:**
+  - `eu_electrification_run`: the EU's rate, each year from 1990 to 2023.
+  - `eu_electrification_bars`: the rate in 2023, the EU and its four highest and four lowest countries.
+
+### Dead in Part BV
+
+- **Failed the panel:**
+  - q1440 (met the trade rule; a true fault: 2026's sums lack most of the Carolinas' hours);
+  - q1432 (no engineer), q1428 (no investor), q1421 (no engineer);
+  - q1424, q1423 and q1435 (no reader stopped).
+- **Not sent to the panel:** q1422, q1427, q1429, q1430, q1431, q1433, q1436, q1437, q1438 and q1439 (above); q1434 (refused).
+
+## Part BW: the 20 answers (q1441 to q1460)
+
+- **Answers:** questions in `questions_bw.md`, written before any figure of their tables was opened, each table's variables and span listed first; answers in `answers/q1441` to `q1460` (CSV, Python, Stata), `answersBW.json`, built by `build_bw.py`.
+- **Route 2:** `count_csv_bw.py`, written and committed before route 1's code: 524 figures at first, 545 after its additions (the days the tables lack, DESNZ's mixed or dual fired line), 577 after round Y73 added q1453's run; 0 differ.
+- **Refused by name:** q1443 (did the EU's energy supply grow more diverse): Eurostat's file gives the diversity index without its method, and the ERW reads no direction into it; the index's own rises (13 of 27) and range are given instead.
+- **A line that would have misled:** DESNZ's coal-fired line in Northern Ireland ends in 2001, but plants that can burn coal and another fuel are a separate line, above zero there to 2022 (q1446 names both).
+- **Tables thinner than their spans, named in the answers:** CAISO's interchange lacks 6 December 2026 and 9 and 10 December 2023 (q1457); the battery table lacks the two days of 25 hours (q1460); the QSS benchmark ends with the quarter from October 2024 (q1453).
+- **Scored for round Y73:** q1453, q1454, q1460, q1451, q1450, q1455, q1445, q1441 and q1459.
+- **Not sent:** q1442 (a count of one); q1443 (refused); q1444 (thin for a stranger); q1446 (2.6 points in 26 years); q1447 and q1448 (2023's eGRID, region names the ERW's own); q1449 (ends in 2022); q1452 (depends on which utilities report losses); q1456 (thin); q1457 and q1458 (small moves).
+
+## Round Y73: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y73.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. One meets the trade rule and is kept after its faults were checked. Specs: `docs/state/c920/posts/build_specs_bw.py` (2 specs, 32 checks, 0 differ). The next finding number is Y83.
+- **Near misses to retest:** T4 (California's batteries gave 25% more from September to November 2026; every professional stopped, one passed it on): set it beside EIA-860's operating battery MW in California for the same months. T10 (97% of the UK's solar on the local networks; every engineer stopped, one investor).
+
+### Y82 (q1453): the data-hosting industry's revenue against the power companies'
+
+- **The one sentence:** Over 2024 America's data processing and hosting firms took in $375 billion, 65% of what its electric power companies took in ($579 billion); in 2010 it was 20% ($85 billion against $428 billion).
+- **The one number:** 65% (20% in 2010).
+- **The numbers:**
+  - The share each year: 20% (2010), 25% (2012), 26% (2014), 30% (2016), 39% (2018), 48% (2020), 55% (2022), 65% (2024); it fell only in 2014 from the year before, and held in 2022.
+  - The last quarter of 2024: $99.8 billion against $136.4 billion (73%); the same quarter of 2014: $32.1 billion against $111.0 billion (29%).
+- **What the readers got right:**
+  - "The industry that runs data centres" was a gloss no table gives: the kept finding uses the Census Bureau's name, data processing and hosting.
+  - Nominal dollars: the finding leads with a ratio of the same year's dollars, which inflation does not move.
+  - The data ends with 2024: said, with the run from 2010.
+  - Revenue is not megawatts: the finding claims only size by revenue.
+- **Why now:** the year's end, and the AI build-out's demand for power; the 2024 benchmark is the Census Bureau's newest whole year in the table.
+- **Source line:** "Source: U.S. Census Bureau, Quarterly Services Survey, 2024 benchmark, total revenue of industries 518 (data processing and hosting) and 2211 (electric power), not seasonally adjusted; via ERW (census_qss_utilities_hosting_quarterly)."
+- **Be careful about:** current dollars; revenue, not electricity used or profit; the table holds electric power from 2010 only; no cause given.
+- **Two charts:**
+  - `hosting_power_revenue_run`: both industries' revenue, each year from 2010 to 2024.
+  - `hosting_power_share_bars`: the share, every other year from 2010 to 2024.
+
+### Dead in Part BW
+
+- **Failed the panel:**
+  - q1460 (every professional stopped, one pass-on), q1445 (one investor), q1451 (no investor);
+  - q1455 (every outsider, no professional: R4 alone keeps nothing);
+  - q1454, q1450 (one engineer); q1441 and q1459 (no reader stopped).
+- **Not sent to the panel:** q1442, q1444, q1446, q1447, q1448, q1449, q1452, q1456, q1457 and q1458 (above); q1443 (refused).
+
+## Part BX: the 20 answers (q1461 to q1480)
+
+- **Answers:** questions in `questions_bx.md`, written before any figure of their tables was opened, each table's variables and span listed first; answers in `answers/q1461` to `q1480` (CSV, Python, Stata), `answersBX.json`, built by `build_bx.py`.
+- **Route 2:** `count_csv_bx.py`, written and committed before route 1's code: 335 figures at first, 436 after round Y74's checks (SPP's wind made, the hybrid contracts' battery size, the sub-regions' bases, CAISO's imports beside EIA-930's), 507 with the specs' series; 0 differ.
+- **Answered in part, by name:** q1470 asked for the CAISO, ERCOT and SPP queues; the ERW's summary of ERCOT's queue holds no withdrawals, so the answer counts CAISO and SPP.
+- **Tables thinner than their spans, named in the answers:** ERCOT's battery days lack 4 to 6 December 2025 and 12 to 14 December 2026 (q1464); the lower 48's lack 12 to 15 December 2026 (q1480).
+- **A column that moved under a finding:** CAISO's own imports column (q1462) was 97% of EIA-930's net imports a day in December 2025 and 50% in December 2026; the answer now says so.
+- **Scored for round Y74:** q1463, q1462, q1467 with q1460 (Y73's T4 retested), q1480, q1471, q1470, q1476, q1469 and q1461.
+- **Not sent:** q1464 (near q1480, 11 of 14 days); q1465 (two grids counting differently); q1466 (weather with no grid figure); q1468 (a small gap); q1472 and q1473 (2023's); q1474 (no change over time); q1475 (ends in 2023, does not say what was built); q1477 (a third California battery figure); q1478 (selections of 2023 and 2024); q1479 (each year's dollars, ends in 2024).
+
+## Round Y74: three kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y74.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. Four meet the trade rule; T3 (California's imports) dies on a fault the readers suspected and a second publisher confirms; three are kept after their faults were checked and mended. Specs: `docs/state/c920/posts/build_specs_bx.py` (6 specs, 95 checks, 0 differ). The next finding number is Y86.
+
+### Y83 (q1463): SPP's December wind curtailment, as a share
+
+- **The one sentence:** From 1 to 14 December 2026 SPP curtailed 11.7% of the wind power its turbines could have made, the highest share of any year from 2018, level with 2022's 11.6% and twice 2025's 5.7%.
+- **The one number:** 11.7%.
+- **The numbers:**
+  - 630 GWh curtailed and 4,753 GWh made, 1 to 14 December 2026; 534 GWh curtailed in 2022, 270 GWh in 2025, 6.9 GWh in 2014 (curtailment from 2014, the output from July 2018).
+  - The share each year: 1.7% (2018), 1.2%, 2.0%, 10.0% (2021), 11.6% (2022), 9.3%, 9.9%, 5.7% (2025), 11.7% (2026).
+  - Day by day, 2026 passed 2022's 14-day total on 12 December.
+- **What the readers got right:** the GWh record against 2014 ignored the fleet's growth; the share answers it and shows 2026 level with 2022; two weeks are two weeks (the span is the same every year).
+- **Why now:** December so far; the table runs to 14 December 2026.
+- **Source line:** "Source: Southwest Power Pool, VER curtailments (SPP's balancing area), and U.S. EIA, EIA-930 hourly wind output (SWPP); the share is the ERW's sum of the two; via ERW (spp_curtailment_daily, eia930_ba_wind_solar_hourly)."
+- **Be careful about:** the share mixes two publishers' figures; Central days; no cause given (weather, transmission and prices are not in the tables).
+- **Two charts:**
+  - `spp_wind_curtail_share_bars`: the share, 1 to 14 December, each year from 2018 to 2026.
+  - `spp_wind_curtail_days_run`: GWh curtailed added up day by day, 2022, 2025 and 2026.
+
+### Y84 (q1476): the battery's adder in solar-plus-battery contracts
+
+- **The one sentence:** In solar-plus-battery contracts signed from 2022 the battery added a median $8,998 per MW of battery a month, 44% more than in those signed before ($6,267), and the batteries were larger against their solar plants.
+- **The one number:** +44% per MW of battery a month.
+- **The numbers:**
+  - 22 contracts from 2022 and 53 before, 2024 dollars; median battery-to-solar ratio 0.64 against 0.50; per MWh stored $73.91 against $52.12 (+42%); per MWh of solar $31.82 against $14.78.
+  - By the year signed, per MW a month: $5,659 (2019, 11 contracts), $6,493 (2020, 18), $6,411 (2021, 18), $7,704 (2022, 9), $9,042 (2023, 5), $10,397 (2024, 4), $11,226 (2025, 4).
+- **What the readers got right:** a bigger adder per MWh of solar partly means bigger batteries (the ratio rose); 22 contracts is a thin sample.
+- **Why now:** contracts signed in 2024 and 2025 carry the highest adders; the year's end is when buyers set next year's prices.
+- **Source line:** "Source: Lawrence Berkeley National Laboratory, Utility-Scale Solar, 2025 Data Update, PV+Battery Hybrid PPA Price sheet; via ERW (lbnl_hybrid_ppa_prices)."
+- **Be careful about:** medians of few contracts a year (4 in 2024 and 2025); levelized adders as Berkeley Lab gives them; no cause given.
+- **Two charts:**
+  - `hybrid_adder_mw_month_bars`: the median adder per MW of battery a month, by the year signed, 2019 to 2025.
+  - `hybrid_adder_index_run`: the adder per MWh of solar and per MW of battery a month, 2019 = 100.
+
+### Y85 (q1469): where demand grew from 2019 to 2025
+
+- **The one sentence:** Average power demand grew 10% or more from 2019 to 2025 in only 10 of EIA's 71 grid sub-regions, and fell in 35; the most was 42% in the Grand River Dam Authority's area, 39% in the Omaha Public Power District's and 32% in the Dominion Virginia Power zone.
+- **The one number:** 10 of 71.
+- **The numbers:**
+  - Grand River Dam Authority 673 MW to 958 MW on average; Omaha Public Power District 1,360 MW to 1,894 MW; Dominion Virginia Power zone 11.7 GW to 15.4 GW.
+  - The ten that grew the most: GRDA 42%, OPPD 39%, DOM 32%, OKGE 20%, NPPD 17%, WAUE 16%, RECO 14%, PNM 13%, SPS 11%, EKPC 11%; seven of them in SPP.
+- **What the readers got right:** small bases (the Grand River Dam Authority averaged 673 MW in 2019): each base is given; weather is not removed: said.
+- **Not checkable in the table:** changes in sub-region boundaries (the table gives none; the three hold 8,664 to 8,735 of 8,760 hours in both years).
+- **Why now:** 2025 is the newest whole year; demand growth is the year's question.
+- **Source line:** "Source: U.S. EIA, Hourly Electric Grid Monitor (EIA-930), demand by subregion, average over the hours held; via ERW (subregion_demand_growth)."
+- **Be careful about:** two single years, weather not removed; EIA's names and codes; no cause given (the tables do not say data centres).
+- **Two charts:**
+  - `subregion_growth_bars`: the ten sub-regions that grew the most.
+  - `subregion_growth_run`: the top three each year, 2019 = 100.
+
+### Dead in Part BX
+
+- **Failed the panel:**
+  - q1462 (met the trade rule; dies on the confirmed fault above);
+  - q1467 with q1460 (Y73's T4 retested: no reader stopped; "California's battery growth is known");
+  - q1471 (no engineer); q1470 (no investor);
+  - q1480 and q1461 (no reader stopped).
+- **Not sent to the panel:** q1464, q1465, q1466, q1468, q1472, q1473, q1474, q1475, q1477, q1478 and q1479 (above).

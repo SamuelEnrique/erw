@@ -354,6 +354,29 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - `build_specs_bu.py`: prices_marsep_bars, brent_usgas_run, eu_us_crude_run, eu_us_crude_bars; 38 checks, 0 differ. `round_y71.md`, candidates.md Part BU and Round Y71. The next finding is Y80.
 - Lessons for Y72: read each side's report before claiming a flow changed direction; a monthly table's newest month is stale by December, so give the months since the change with their run; name who pays; lead with the total, then the places over a line.
 
+### 17 December 2026, 06:45 to 07:20 UTC: Part BV and round Y72, two kept for the trade (Y80, Y81)
+
+- Part BV (q1421 to q1440), questions before any figure of their tables, each table's variables and span listed first; route 2 first, then route 1: 724 figures, 0 differ (785 after round Y72's fault added q1440's hours). q1434 refused (MW signed in a year is held per grid, never per fuel). Region temperatures of October 2026 hold 5 of 13 regions; EIA's disposition lines add up from 2007 only.
+- Round Y72: nine from Part BV. Valid (Thanksgiving 3 of 3, negative 0). No R0 survivor. Two kept for the trade: Y80 (q1425, solar above fuel-burning capacity in 8 EU countries in 2024, Germany 91.2 GW against 90.2), Y81 (q1426, the EU's electrification rate between 22.7% and 23.2% every year from 2011 to 2023). T3 (wind 93% of coal in December) died on a true fault a reader suspected: the 2026 sums lack most of the Carolinas' hours.
+- `build_specs_bv.py`: eu_solar_fuel_run, eu_solar_fuel_bars, eu_electrification_run, eu_electrification_bars; 26 checks, 0 differ. `round_y72.md`, candidates.md Part BV and Round Y72. The next finding is Y82.
+- Lessons for Y73: count each region's hours before summing a regional table over a span; "more than X" over places with none of X is padding; a flat run is a finding when every year is given.
+
+### 17 December 2026, 07:10 to 07:40 UTC: Part BW and round Y73, one kept for the trade (Y82)
+
+- Part BW (q1441 to q1460), questions before any figure of their tables, each table's variables and span listed first; route 2 first, then route 1: 545 figures, 0 differ (577 after round Y73 added q1453's run). q1443 refused (Eurostat's diversity index has no stated direction). q1446 names DESNZ's mixed or dual fired line beside coal-fired.
+- Round Y73: nine from Part BW. Valid (Thanksgiving 3 of 3, negative 0). No R0 survivor. One kept for the trade: Y82 (q1453, America's data processing and hosting firms took in 65% of what its electric power companies did in 2024, 20% in 2010), its gloss "the industry that runs data centres" taken out.
+- `build_specs_bw.py`: hosting_power_revenue_run, hosting_power_share_bars; 32 checks, 0 differ (the check caught $428 billion written as $429). `round_y73.md`, candidates.md Part BW and Round Y73. The next finding is Y83.
+- Chain 900: C920-28 landed in landing AG (07:23 UTC); erw-land3 removed; the render gate now waits on the data lock (exit 5).
+- Lessons for Y74: a gloss is a claim, use the publisher's name; lead with a ratio when "nominal" would be the first fault; set output growth beside capacity growth; say the like-for-like span in the post.
+
+### 17 December 2026, 07:30 to 08:00 UTC: Part BX and round Y74, three kept for the trade (Y83 to Y85)
+
+- Part BX (q1461 to q1480), questions before any figure of their tables, each table's variables and span listed first; route 2 first, then route 1: 335 figures, 0 differ (507 after round Y74's checks and the specs' series). q1470 answered in part by name (the summary of ERCOT's queue holds no withdrawals). Glosses the tables do not give taken out of the careful notes before any reader.
+- Round Y74: nine from Part BX, T4 retesting Y73's California batteries with the MW operating beside the output. Valid (Thanksgiving 3 of 3, negative 0). No R0 survivor. Four met the trade rule; T3 (California's December imports 12.2% against 27.6%) died on a fault an engineer suspected: CAISO's own imports column was 97% of EIA-930's net imports in December 2025 and 50% in December 2026, so most of the fall is the column. Kept, mended: Y83 (q1463, SPP curtailed 11.7% of its December wind, level with 2022's 11.6%, twice 2025's), Y84 (q1476, the battery adder per MW a month up 44% in contracts signed from 2022, the batteries larger too), Y85 (q1469, demand up 10% or more from 2019 to 2025 in 10 of 71 EIA sub-regions, 35 fell).
+- `build_specs_bx.py`: spp_wind_curtail_share_bars, spp_wind_curtail_days_run, hybrid_adder_mw_month_bars, hybrid_adder_index_run, subregion_growth_bars, subregion_growth_run; 95 checks, 0 differ. `round_y74.md`, candidates.md Part BX and Round Y74. The next finding is Y86.
+- Landing row C920-29 (branch only, commit 72314c8c7): head 9ad1b13f3, origin/main 4066912bd merged cleanly; 245 files, about 4.6 MB; tree-walking tests 937 pass, the same five fail; tests 78 and 103 pass; held_public nothing new. Chain 900 notified.
+- Lessons for Y75: set a share from one publisher's dashboard column beside a second publisher's count before sending; a record in volume asks for a share; a price per unit of output asks for the size it buys; a retest that answers the fault can still fail on news value.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
@@ -368,5 +391,8 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Specs of Y73 and Y74 (`build_specs_bs.py`) wait for the render gate with the rest.
 - Specs of Y75 to Y77 (`build_specs_bt.py`) wait for the render gate with the rest.
 - Specs of Y78 and Y79 (`build_specs_bu.py`) wait for the render gate with the rest.
-- Part BV (q1421 to q1440), questions before any table, each table's variables and span read from the table itself as well as coverage.csv; then both routes and round Y72 (Y71's lessons above). A candidate to retest: New England's net imports from Canada, from the American side's reports only.
+- Specs of Y80 and Y81 (`build_specs_bv.py`) wait for the render gate with the rest.
+- Specs of Y82 (`build_specs_bw.py`) wait for the render gate with the rest.
+- Specs of Y83 to Y85 (`build_specs_bx.py`) wait for the render gate with the rest.
+- Part BY (q1481 to q1500), questions before any table, each table's variables and span read from the table itself; then both routes and round Y75 (Y74's lessons above). Candidates to retest: New England's net imports from Canada; wind against coal in December once EIA's hours fill.
 - Part BS (q1361 to q1380), questions before any table, each variable's span read first, repeats checked by subject words against every part and the kept findings; then both routes and round Y69 (Y68's lessons: the run beside any fixed price line; days are not hours; a margin against padded counts; words the outsider can hold, dollars and homes rather than TWh; say when DC is counted).

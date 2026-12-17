@@ -1,0 +1,311 @@
+# Chain 920, q1452: What share of the electricity America's utilities disposed of was lost in 2025, against 2015, and in which states the most?
+# Built by docs/state/c920/answers/build_bw.py, 2026-12-17T07:21:43Z
+# Careful: EIA-861 operational data: energy losses as the utilities report them, over their total disposition (retail sales, sales for resale, energy furnished or used without charge, and losses), summed over utilities. Electricity resold passes through more than one utility and counts at each, so the share is of what the utilities handled, not of what customers used. A state's share depends on which utilities report losses.
+# eia861_operational_data: Retrieved: 20261023T043123Z (UTC) by warehouse/connectors/eia861_operations.py (the zips as saved by earlier runs)
+# eia861_operational_data: Source: eia:eia861:operational_data U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Operational_Data_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_operational_data: File holds 367768 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861_operational_data,eia861_op:sum:AK,energy_losses,2015-01-01T00:00:00Z,329103.0,"Alaska: energy_losses summed over utilities, 2015 (MWh)",AK 2015
+eia861_operational_data,eia861_op:sum:AK,energy_losses,2020-01-01T00:00:00Z,251480.0,"Alaska: energy_losses summed over utilities, 2020 (MWh)",AK 2020
+eia861_operational_data,eia861_op:sum:AK,energy_losses,2025-01-01T00:00:00Z,341350.0,"Alaska: energy_losses summed over utilities, 2025 (MWh)",AK 2025
+eia861_operational_data,eia861_op:sum:AK,total_disposition,2015-01-01T00:00:00Z,8042330.0,"Alaska: total_disposition summed over utilities, 2015 (MWh)",AK 2015
+eia861_operational_data,eia861_op:sum:AK,total_disposition,2020-01-01T00:00:00Z,6398081.0,"Alaska: total_disposition summed over utilities, 2020 (MWh)",AK 2020
+eia861_operational_data,eia861_op:sum:AK,total_disposition,2025-01-01T00:00:00Z,6954486.0,"Alaska: total_disposition summed over utilities, 2025 (MWh)",AK 2025
+eia861_operational_data,eia861_op:sum:AL,energy_losses,2015-01-01T00:00:00Z,4743357.0,"Alabama: energy_losses summed over utilities, 2015 (MWh)",AL 2015
+eia861_operational_data,eia861_op:sum:AL,energy_losses,2020-01-01T00:00:00Z,4237975.0,"Alabama: energy_losses summed over utilities, 2020 (MWh)",AL 2020
+eia861_operational_data,eia861_op:sum:AL,energy_losses,2025-01-01T00:00:00Z,4759407.0,"Alabama: energy_losses summed over utilities, 2025 (MWh)",AL 2025
+eia861_operational_data,eia861_op:sum:AL,total_disposition,2015-01-01T00:00:00Z,109053834.0,"Alabama: total_disposition summed over utilities, 2015 (MWh)",AL 2015
+eia861_operational_data,eia861_op:sum:AL,total_disposition,2020-01-01T00:00:00Z,102965325.0,"Alabama: total_disposition summed over utilities, 2020 (MWh)",AL 2020
+eia861_operational_data,eia861_op:sum:AL,total_disposition,2025-01-01T00:00:00Z,115676613.0,"Alabama: total_disposition summed over utilities, 2025 (MWh)",AL 2025
+eia861_operational_data,eia861_op:sum:AR,energy_losses,2015-01-01T00:00:00Z,2268308.0,"Arkansas: energy_losses summed over utilities, 2015 (MWh)",AR 2015
+eia861_operational_data,eia861_op:sum:AR,energy_losses,2020-01-01T00:00:00Z,2276668.0,"Arkansas: energy_losses summed over utilities, 2020 (MWh)",AR 2020
+eia861_operational_data,eia861_op:sum:AR,energy_losses,2025-01-01T00:00:00Z,3138240.0,"Arkansas: energy_losses summed over utilities, 2025 (MWh)",AR 2025
+eia861_operational_data,eia861_op:sum:AR,total_disposition,2015-01-01T00:00:00Z,71676034.0,"Arkansas: total_disposition summed over utilities, 2015 (MWh)",AR 2015
+eia861_operational_data,eia861_op:sum:AR,total_disposition,2020-01-01T00:00:00Z,67185045.0,"Arkansas: total_disposition summed over utilities, 2020 (MWh)",AR 2020
+eia861_operational_data,eia861_op:sum:AR,total_disposition,2025-01-01T00:00:00Z,77359674.0,"Arkansas: total_disposition summed over utilities, 2025 (MWh)",AR 2025
+eia861_operational_data,eia861_op:sum:AZ,energy_losses,2015-01-01T00:00:00Z,4093215.0,"Arizona: energy_losses summed over utilities, 2015 (MWh)",AZ 2015
+eia861_operational_data,eia861_op:sum:AZ,energy_losses,2020-01-01T00:00:00Z,4903270.0,"Arizona: energy_losses summed over utilities, 2020 (MWh)",AZ 2020
+eia861_operational_data,eia861_op:sum:AZ,energy_losses,2025-01-01T00:00:00Z,4764857.0,"Arizona: energy_losses summed over utilities, 2025 (MWh)",AZ 2025
+eia861_operational_data,eia861_op:sum:AZ,total_disposition,2015-01-01T00:00:00Z,102164122.0,"Arizona: total_disposition summed over utilities, 2015 (MWh)",AZ 2015
+eia861_operational_data,eia861_op:sum:AZ,total_disposition,2020-01-01T00:00:00Z,108993405.0,"Arizona: total_disposition summed over utilities, 2020 (MWh)",AZ 2020
+eia861_operational_data,eia861_op:sum:AZ,total_disposition,2025-01-01T00:00:00Z,118165805.0,"Arizona: total_disposition summed over utilities, 2025 (MWh)",AZ 2025
+eia861_operational_data,eia861_op:sum:CA,energy_losses,2015-01-01T00:00:00Z,17880354.0,"California: energy_losses summed over utilities, 2015 (MWh)",CA 2015
+eia861_operational_data,eia861_op:sum:CA,energy_losses,2020-01-01T00:00:00Z,47247821.0,"California: energy_losses summed over utilities, 2020 (MWh)",CA 2020
+eia861_operational_data,eia861_op:sum:CA,energy_losses,2025-01-01T00:00:00Z,15998621.0,"California: energy_losses summed over utilities, 2025 (MWh)",CA 2025
+eia861_operational_data,eia861_op:sum:CA,total_disposition,2015-01-01T00:00:00Z,370548612.0,"California: total_disposition summed over utilities, 2015 (MWh)",CA 2015
+eia861_operational_data,eia861_op:sum:CA,total_disposition,2020-01-01T00:00:00Z,395667955.0,"California: total_disposition summed over utilities, 2020 (MWh)",CA 2020
+eia861_operational_data,eia861_op:sum:CA,total_disposition,2025-01-01T00:00:00Z,392530466.0,"California: total_disposition summed over utilities, 2025 (MWh)",CA 2025
+eia861_operational_data,eia861_op:sum:CO,energy_losses,2015-01-01T00:00:00Z,4816353.0,"Colorado: energy_losses summed over utilities, 2015 (MWh)",CO 2015
+eia861_operational_data,eia861_op:sum:CO,energy_losses,2020-01-01T00:00:00Z,4593551.0,"Colorado: energy_losses summed over utilities, 2020 (MWh)",CO 2020
+eia861_operational_data,eia861_op:sum:CO,energy_losses,2025-01-01T00:00:00Z,3997701.0,"Colorado: energy_losses summed over utilities, 2025 (MWh)",CO 2025
+eia861_operational_data,eia861_op:sum:CO,total_disposition,2015-01-01T00:00:00Z,117791058.0,"Colorado: total_disposition summed over utilities, 2015 (MWh)",CO 2015
+eia861_operational_data,eia861_op:sum:CO,total_disposition,2020-01-01T00:00:00Z,120622378.0,"Colorado: total_disposition summed over utilities, 2020 (MWh)",CO 2020
+eia861_operational_data,eia861_op:sum:CO,total_disposition,2025-01-01T00:00:00Z,114598982.0,"Colorado: total_disposition summed over utilities, 2025 (MWh)",CO 2025
+eia861_operational_data,eia861_op:sum:CT,energy_losses,2015-01-01T00:00:00Z,833107.0,"Connecticut: energy_losses summed over utilities, 2015 (MWh)",CT 2015
+eia861_operational_data,eia861_op:sum:CT,energy_losses,2020-01-01T00:00:00Z,693404.0,"Connecticut: energy_losses summed over utilities, 2020 (MWh)",CT 2020
+eia861_operational_data,eia861_op:sum:CT,energy_losses,2025-01-01T00:00:00Z,408208.0,"Connecticut: energy_losses summed over utilities, 2025 (MWh)",CT 2025
+eia861_operational_data,eia861_op:sum:CT,total_disposition,2015-01-01T00:00:00Z,69072510.0,"Connecticut: total_disposition summed over utilities, 2015 (MWh)",CT 2015
+eia861_operational_data,eia861_op:sum:CT,total_disposition,2020-01-01T00:00:00Z,52703899.0,"Connecticut: total_disposition summed over utilities, 2020 (MWh)",CT 2020
+eia861_operational_data,eia861_op:sum:CT,total_disposition,2025-01-01T00:00:00Z,38676163.0,"Connecticut: total_disposition summed over utilities, 2025 (MWh)",CT 2025
+eia861_operational_data,eia861_op:sum:DC,energy_losses,2015-01-01T00:00:00Z,913620.0,"the District of Columbia: energy_losses summed over utilities, 2015 (MWh)",DC 2015
+eia861_operational_data,eia861_op:sum:DC,energy_losses,2020-01-01T00:00:00Z,504888.0,"the District of Columbia: energy_losses summed over utilities, 2020 (MWh)",DC 2020
+eia861_operational_data,eia861_op:sum:DC,energy_losses,2025-01-01T00:00:00Z,406410.0,"the District of Columbia: energy_losses summed over utilities, 2025 (MWh)",DC 2025
+eia861_operational_data,eia861_op:sum:DC,total_disposition,2015-01-01T00:00:00Z,10625075.0,"the District of Columbia: total_disposition summed over utilities, 2015 (MWh)",DC 2015
+eia861_operational_data,eia861_op:sum:DC,total_disposition,2020-01-01T00:00:00Z,10497388.0,"the District of Columbia: total_disposition summed over utilities, 2020 (MWh)",DC 2020
+eia861_operational_data,eia861_op:sum:DC,total_disposition,2025-01-01T00:00:00Z,12125926.0,"the District of Columbia: total_disposition summed over utilities, 2025 (MWh)",DC 2025
+eia861_operational_data,eia861_op:sum:DE,energy_losses,2015-01-01T00:00:00Z,943741.0,"Delaware: energy_losses summed over utilities, 2015 (MWh)",DE 2015
+eia861_operational_data,eia861_op:sum:DE,energy_losses,2020-01-01T00:00:00Z,562551.0,"Delaware: energy_losses summed over utilities, 2020 (MWh)",DE 2020
+eia861_operational_data,eia861_op:sum:DE,energy_losses,2025-01-01T00:00:00Z,595058.0,"Delaware: energy_losses summed over utilities, 2025 (MWh)",DE 2025
+eia861_operational_data,eia861_op:sum:DE,total_disposition,2015-01-01T00:00:00Z,10660527.0,"Delaware: total_disposition summed over utilities, 2015 (MWh)",DE 2015
+eia861_operational_data,eia861_op:sum:DE,total_disposition,2020-01-01T00:00:00Z,9800136.0,"Delaware: total_disposition summed over utilities, 2020 (MWh)",DE 2020
+eia861_operational_data,eia861_op:sum:DE,total_disposition,2025-01-01T00:00:00Z,10640566.0,"Delaware: total_disposition summed over utilities, 2025 (MWh)",DE 2025
+eia861_operational_data,eia861_op:sum:FL,energy_losses,2015-01-01T00:00:00Z,14359001.0,"Florida: energy_losses summed over utilities, 2015 (MWh)",FL 2015
+eia861_operational_data,eia861_op:sum:FL,energy_losses,2020-01-01T00:00:00Z,14935401.0,"Florida: energy_losses summed over utilities, 2020 (MWh)",FL 2020
+eia861_operational_data,eia861_op:sum:FL,energy_losses,2025-01-01T00:00:00Z,14660647.0,"Florida: energy_losses summed over utilities, 2025 (MWh)",FL 2025
+eia861_operational_data,eia861_op:sum:FL,total_disposition,2015-01-01T00:00:00Z,324638394.0,"Florida: total_disposition summed over utilities, 2015 (MWh)",FL 2015
+eia861_operational_data,eia861_op:sum:FL,total_disposition,2020-01-01T00:00:00Z,304307411.0,"Florida: total_disposition summed over utilities, 2020 (MWh)",FL 2020
+eia861_operational_data,eia861_op:sum:FL,total_disposition,2025-01-01T00:00:00Z,342590578.0,"Florida: total_disposition summed over utilities, 2025 (MWh)",FL 2025
+eia861_operational_data,eia861_op:sum:GA,energy_losses,2015-01-01T00:00:00Z,8283258.0,"Georgia: energy_losses summed over utilities, 2015 (MWh)",GA 2015
+eia861_operational_data,eia861_op:sum:GA,energy_losses,2020-01-01T00:00:00Z,7313415.0,"Georgia: energy_losses summed over utilities, 2020 (MWh)",GA 2020
+eia861_operational_data,eia861_op:sum:GA,energy_losses,2025-01-01T00:00:00Z,8352432.0,"Georgia: energy_losses summed over utilities, 2025 (MWh)",GA 2025
+eia861_operational_data,eia861_op:sum:GA,total_disposition,2015-01-01T00:00:00Z,191255775.0,"Georgia: total_disposition summed over utilities, 2015 (MWh)",GA 2015
+eia861_operational_data,eia861_op:sum:GA,total_disposition,2020-01-01T00:00:00Z,184741800.0,"Georgia: total_disposition summed over utilities, 2020 (MWh)",GA 2020
+eia861_operational_data,eia861_op:sum:GA,total_disposition,2025-01-01T00:00:00Z,225375328.0,"Georgia: total_disposition summed over utilities, 2025 (MWh)",GA 2025
+eia861_operational_data,eia861_op:sum:HI,energy_losses,2015-01-01T00:00:00Z,471039.0,"Hawaii: energy_losses summed over utilities, 2015 (MWh)",HI 2015
+eia861_operational_data,eia861_op:sum:HI,energy_losses,2020-01-01T00:00:00Z,406560.0,"Hawaii: energy_losses summed over utilities, 2020 (MWh)",HI 2020
+eia861_operational_data,eia861_op:sum:HI,energy_losses,2025-01-01T00:00:00Z,380351.0,"Hawaii: energy_losses summed over utilities, 2025 (MWh)",HI 2025
+eia861_operational_data,eia861_op:sum:HI,total_disposition,2015-01-01T00:00:00Z,9884395.0,"Hawaii: total_disposition summed over utilities, 2015 (MWh)",HI 2015
+eia861_operational_data,eia861_op:sum:HI,total_disposition,2020-01-01T00:00:00Z,8962924.0,"Hawaii: total_disposition summed over utilities, 2020 (MWh)",HI 2020
+eia861_operational_data,eia861_op:sum:HI,total_disposition,2025-01-01T00:00:00Z,9313952.0,"Hawaii: total_disposition summed over utilities, 2025 (MWh)",HI 2025
+eia861_operational_data,eia861_op:sum:IA,energy_losses,2015-01-01T00:00:00Z,1509199.0,"Iowa: energy_losses summed over utilities, 2015 (MWh)",IA 2015
+eia861_operational_data,eia861_op:sum:IA,energy_losses,2020-01-01T00:00:00Z,1475949.0,"Iowa: energy_losses summed over utilities, 2020 (MWh)",IA 2020
+eia861_operational_data,eia861_op:sum:IA,energy_losses,2025-01-01T00:00:00Z,1305644.0,"Iowa: energy_losses summed over utilities, 2025 (MWh)",IA 2025
+eia861_operational_data,eia861_op:sum:IA,total_disposition,2015-01-01T00:00:00Z,80619389.0,"Iowa: total_disposition summed over utilities, 2015 (MWh)",IA 2015
+eia861_operational_data,eia861_op:sum:IA,total_disposition,2020-01-01T00:00:00Z,79682736.0,"Iowa: total_disposition summed over utilities, 2020 (MWh)",IA 2020
+eia861_operational_data,eia861_op:sum:IA,total_disposition,2025-01-01T00:00:00Z,84454786.0,"Iowa: total_disposition summed over utilities, 2025 (MWh)",IA 2025
+eia861_operational_data,eia861_op:sum:ID,energy_losses,2015-01-01T00:00:00Z,1189642.0,"Idaho: energy_losses summed over utilities, 2015 (MWh)",ID 2015
+eia861_operational_data,eia861_op:sum:ID,energy_losses,2020-01-01T00:00:00Z,1185906.0,"Idaho: energy_losses summed over utilities, 2020 (MWh)",ID 2020
+eia861_operational_data,eia861_op:sum:ID,energy_losses,2025-01-01T00:00:00Z,1351284.0,"Idaho: energy_losses summed over utilities, 2025 (MWh)",ID 2025
+eia861_operational_data,eia861_op:sum:ID,total_disposition,2015-01-01T00:00:00Z,19783025.0,"Idaho: total_disposition summed over utilities, 2015 (MWh)",ID 2015
+eia861_operational_data,eia861_op:sum:ID,total_disposition,2020-01-01T00:00:00Z,20722500.0,"Idaho: total_disposition summed over utilities, 2020 (MWh)",ID 2020
+eia861_operational_data,eia861_op:sum:ID,total_disposition,2025-01-01T00:00:00Z,23652259.0,"Idaho: total_disposition summed over utilities, 2025 (MWh)",ID 2025
+eia861_operational_data,eia861_op:sum:IL,energy_losses,2015-01-01T00:00:00Z,2100450.0,"Illinois: energy_losses summed over utilities, 2015 (MWh)",IL 2015
+eia861_operational_data,eia861_op:sum:IL,energy_losses,2020-01-01T00:00:00Z,2084272.0,"Illinois: energy_losses summed over utilities, 2020 (MWh)",IL 2020
+eia861_operational_data,eia861_op:sum:IL,energy_losses,2025-01-01T00:00:00Z,2154859.0,"Illinois: energy_losses summed over utilities, 2025 (MWh)",IL 2025
+eia861_operational_data,eia861_op:sum:IL,total_disposition,2015-01-01T00:00:00Z,77940342.0,"Illinois: total_disposition summed over utilities, 2015 (MWh)",IL 2015
+eia861_operational_data,eia861_op:sum:IL,total_disposition,2020-01-01T00:00:00Z,79440766.0,"Illinois: total_disposition summed over utilities, 2020 (MWh)",IL 2020
+eia861_operational_data,eia861_op:sum:IL,total_disposition,2025-01-01T00:00:00Z,84406273.0,"Illinois: total_disposition summed over utilities, 2025 (MWh)",IL 2025
+eia861_operational_data,eia861_op:sum:IN,energy_losses,2015-01-01T00:00:00Z,5924099.0,"Indiana: energy_losses summed over utilities, 2015 (MWh)",IN 2015
+eia861_operational_data,eia861_op:sum:IN,energy_losses,2020-01-01T00:00:00Z,5118881.0,"Indiana: energy_losses summed over utilities, 2020 (MWh)",IN 2020
+eia861_operational_data,eia861_op:sum:IN,energy_losses,2025-01-01T00:00:00Z,9048885.0,"Indiana: energy_losses summed over utilities, 2025 (MWh)",IN 2025
+eia861_operational_data,eia861_op:sum:IN,total_disposition,2015-01-01T00:00:00Z,154094151.0,"Indiana: total_disposition summed over utilities, 2015 (MWh)",IN 2015
+eia861_operational_data,eia861_op:sum:IN,total_disposition,2020-01-01T00:00:00Z,137944012.0,"Indiana: total_disposition summed over utilities, 2020 (MWh)",IN 2020
+eia861_operational_data,eia861_op:sum:IN,total_disposition,2025-01-01T00:00:00Z,153767929.0,"Indiana: total_disposition summed over utilities, 2025 (MWh)",IN 2025
+eia861_operational_data,eia861_op:sum:KS,energy_losses,2015-01-01T00:00:00Z,3155489.0,"Kansas: energy_losses summed over utilities, 2015 (MWh)",KS 2015
+eia861_operational_data,eia861_op:sum:KS,energy_losses,2020-01-01T00:00:00Z,1436019.0,"Kansas: energy_losses summed over utilities, 2020 (MWh)",KS 2020
+eia861_operational_data,eia861_op:sum:KS,energy_losses,2025-01-01T00:00:00Z,2349038.0,"Kansas: energy_losses summed over utilities, 2025 (MWh)",KS 2025
+eia861_operational_data,eia861_op:sum:KS,total_disposition,2015-01-01T00:00:00Z,53579454.0,"Kansas: total_disposition summed over utilities, 2015 (MWh)",KS 2015
+eia861_operational_data,eia861_op:sum:KS,total_disposition,2020-01-01T00:00:00Z,47998807.0,"Kansas: total_disposition summed over utilities, 2020 (MWh)",KS 2020
+eia861_operational_data,eia861_op:sum:KS,total_disposition,2025-01-01T00:00:00Z,51245062.0,"Kansas: total_disposition summed over utilities, 2025 (MWh)",KS 2025
+eia861_operational_data,eia861_op:sum:KY,energy_losses,2015-01-01T00:00:00Z,3208037.0,"Kentucky: energy_losses summed over utilities, 2015 (MWh)",KY 2015
+eia861_operational_data,eia861_op:sum:KY,energy_losses,2020-01-01T00:00:00Z,3063930.0,"Kentucky: energy_losses summed over utilities, 2020 (MWh)",KY 2020
+eia861_operational_data,eia861_op:sum:KY,energy_losses,2025-01-01T00:00:00Z,3148033.0,"Kentucky: energy_losses summed over utilities, 2025 (MWh)",KY 2025
+eia861_operational_data,eia861_op:sum:KY,total_disposition,2015-01-01T00:00:00Z,93837756.0,"Kentucky: total_disposition summed over utilities, 2015 (MWh)",KY 2015
+eia861_operational_data,eia861_op:sum:KY,total_disposition,2020-01-01T00:00:00Z,87090028.0,"Kentucky: total_disposition summed over utilities, 2020 (MWh)",KY 2020
+eia861_operational_data,eia861_op:sum:KY,total_disposition,2025-01-01T00:00:00Z,94802782.0,"Kentucky: total_disposition summed over utilities, 2025 (MWh)",KY 2025
+eia861_operational_data,eia861_op:sum:LA,energy_losses,2015-01-01T00:00:00Z,3270674.0,"Louisiana: energy_losses summed over utilities, 2015 (MWh)",LA 2015
+eia861_operational_data,eia861_op:sum:LA,energy_losses,2020-01-01T00:00:00Z,2716391.0,"Louisiana: energy_losses summed over utilities, 2020 (MWh)",LA 2020
+eia861_operational_data,eia861_op:sum:LA,energy_losses,2025-01-01T00:00:00Z,2471595.0,"Louisiana: energy_losses summed over utilities, 2025 (MWh)",LA 2025
+eia861_operational_data,eia861_op:sum:LA,total_disposition,2015-01-01T00:00:00Z,109295931.0,"Louisiana: total_disposition summed over utilities, 2015 (MWh)",LA 2015
+eia861_operational_data,eia861_op:sum:LA,total_disposition,2020-01-01T00:00:00Z,100861939.0,"Louisiana: total_disposition summed over utilities, 2020 (MWh)",LA 2020
+eia861_operational_data,eia861_op:sum:LA,total_disposition,2025-01-01T00:00:00Z,105297896.0,"Louisiana: total_disposition summed over utilities, 2025 (MWh)",LA 2025
+eia861_operational_data,eia861_op:sum:MA,energy_losses,2015-01-01T00:00:00Z,1002235.0,"Massachusetts: energy_losses summed over utilities, 2015 (MWh)",MA 2015
+eia861_operational_data,eia861_op:sum:MA,energy_losses,2020-01-01T00:00:00Z,678692.0,"Massachusetts: energy_losses summed over utilities, 2020 (MWh)",MA 2020
+eia861_operational_data,eia861_op:sum:MA,energy_losses,2025-01-01T00:00:00Z,966368.0,"Massachusetts: energy_losses summed over utilities, 2025 (MWh)",MA 2025
+eia861_operational_data,eia861_op:sum:MA,total_disposition,2015-01-01T00:00:00Z,154871288.0,"Massachusetts: total_disposition summed over utilities, 2015 (MWh)",MA 2015
+eia861_operational_data,eia861_op:sum:MA,total_disposition,2020-01-01T00:00:00Z,20890341.0,"Massachusetts: total_disposition summed over utilities, 2020 (MWh)",MA 2020
+eia861_operational_data,eia861_op:sum:MA,total_disposition,2025-01-01T00:00:00Z,26765845.0,"Massachusetts: total_disposition summed over utilities, 2025 (MWh)",MA 2025
+eia861_operational_data,eia861_op:sum:MD,energy_losses,2015-01-01T00:00:00Z,2703671.0,"Maryland: energy_losses summed over utilities, 2015 (MWh)",MD 2015
+eia861_operational_data,eia861_op:sum:MD,energy_losses,2020-01-01T00:00:00Z,2288226.0,"Maryland: energy_losses summed over utilities, 2020 (MWh)",MD 2020
+eia861_operational_data,eia861_op:sum:MD,energy_losses,2025-01-01T00:00:00Z,2040076.0,"Maryland: energy_losses summed over utilities, 2025 (MWh)",MD 2025
+eia861_operational_data,eia861_op:sum:MD,total_disposition,2015-01-01T00:00:00Z,302557555.0,"Maryland: total_disposition summed over utilities, 2015 (MWh)",MD 2015
+eia861_operational_data,eia861_op:sum:MD,total_disposition,2020-01-01T00:00:00Z,637915359.0,"Maryland: total_disposition summed over utilities, 2020 (MWh)",MD 2020
+eia861_operational_data,eia861_op:sum:MD,total_disposition,2025-01-01T00:00:00Z,643871562.0,"Maryland: total_disposition summed over utilities, 2025 (MWh)",MD 2025
+eia861_operational_data,eia861_op:sum:ME,energy_losses,2015-01-01T00:00:00Z,111303.0,"Maine: energy_losses summed over utilities, 2015 (MWh)",ME 2015
+eia861_operational_data,eia861_op:sum:ME,energy_losses,2020-01-01T00:00:00Z,49261.0,"Maine: energy_losses summed over utilities, 2020 (MWh)",ME 2020
+eia861_operational_data,eia861_op:sum:ME,energy_losses,2025-01-01T00:00:00Z,34401.0,"Maine: energy_losses summed over utilities, 2025 (MWh)",ME 2025
+eia861_operational_data,eia861_op:sum:ME,total_disposition,2015-01-01T00:00:00Z,8204822.0,"Maine: total_disposition summed over utilities, 2015 (MWh)",ME 2015
+eia861_operational_data,eia861_op:sum:ME,total_disposition,2020-01-01T00:00:00Z,7769502.0,"Maine: total_disposition summed over utilities, 2020 (MWh)",ME 2020
+eia861_operational_data,eia861_op:sum:ME,total_disposition,2025-01-01T00:00:00Z,8486379.0,"Maine: total_disposition summed over utilities, 2025 (MWh)",ME 2025
+eia861_operational_data,eia861_op:sum:MI,energy_losses,2015-01-01T00:00:00Z,5695290.0,"Michigan: energy_losses summed over utilities, 2015 (MWh)",MI 2015
+eia861_operational_data,eia861_op:sum:MI,energy_losses,2020-01-01T00:00:00Z,4914969.0,"Michigan: energy_losses summed over utilities, 2020 (MWh)",MI 2020
+eia861_operational_data,eia861_op:sum:MI,energy_losses,2025-01-01T00:00:00Z,3966565.0,"Michigan: energy_losses summed over utilities, 2025 (MWh)",MI 2025
+eia861_operational_data,eia861_op:sum:MI,total_disposition,2015-01-01T00:00:00Z,167648608.0,"Michigan: total_disposition summed over utilities, 2015 (MWh)",MI 2015
+eia861_operational_data,eia861_op:sum:MI,total_disposition,2020-01-01T00:00:00Z,129083099.0,"Michigan: total_disposition summed over utilities, 2020 (MWh)",MI 2020
+eia861_operational_data,eia861_op:sum:MI,total_disposition,2025-01-01T00:00:00Z,127804599.0,"Michigan: total_disposition summed over utilities, 2025 (MWh)",MI 2025
+eia861_operational_data,eia861_op:sum:MN,energy_losses,2015-01-01T00:00:00Z,3847568.0,"Minnesota: energy_losses summed over utilities, 2015 (MWh)",MN 2015
+eia861_operational_data,eia861_op:sum:MN,energy_losses,2020-01-01T00:00:00Z,2654674.0,"Minnesota: energy_losses summed over utilities, 2020 (MWh)",MN 2020
+eia861_operational_data,eia861_op:sum:MN,energy_losses,2025-01-01T00:00:00Z,2048157.0,"Minnesota: energy_losses summed over utilities, 2025 (MWh)",MN 2025
+eia861_operational_data,eia861_op:sum:MN,total_disposition,2015-01-01T00:00:00Z,145658692.0,"Minnesota: total_disposition summed over utilities, 2015 (MWh)",MN 2015
+eia861_operational_data,eia861_op:sum:MN,total_disposition,2020-01-01T00:00:00Z,119419907.0,"Minnesota: total_disposition summed over utilities, 2020 (MWh)",MN 2020
+eia861_operational_data,eia861_op:sum:MN,total_disposition,2025-01-01T00:00:00Z,121680527.0,"Minnesota: total_disposition summed over utilities, 2025 (MWh)",MN 2025
+eia861_operational_data,eia861_op:sum:MO,energy_losses,2015-01-01T00:00:00Z,5479647.0,"Missouri: energy_losses summed over utilities, 2015 (MWh)",MO 2015
+eia861_operational_data,eia861_op:sum:MO,energy_losses,2020-01-01T00:00:00Z,4419733.0,"Missouri: energy_losses summed over utilities, 2020 (MWh)",MO 2020
+eia861_operational_data,eia861_op:sum:MO,energy_losses,2025-01-01T00:00:00Z,4554830.0,"Missouri: energy_losses summed over utilities, 2025 (MWh)",MO 2025
+eia861_operational_data,eia861_op:sum:MO,total_disposition,2015-01-01T00:00:00Z,158792863.0,"Missouri: total_disposition summed over utilities, 2015 (MWh)",MO 2015
+eia861_operational_data,eia861_op:sum:MO,total_disposition,2020-01-01T00:00:00Z,153919533.0,"Missouri: total_disposition summed over utilities, 2020 (MWh)",MO 2020
+eia861_operational_data,eia861_op:sum:MO,total_disposition,2025-01-01T00:00:00Z,159180467.0,"Missouri: total_disposition summed over utilities, 2025 (MWh)",MO 2025
+eia861_operational_data,eia861_op:sum:MS,energy_losses,2015-01-01T00:00:00Z,2654504.0,"Mississippi: energy_losses summed over utilities, 2015 (MWh)",MS 2015
+eia861_operational_data,eia861_op:sum:MS,energy_losses,2020-01-01T00:00:00Z,2470850.0,"Mississippi: energy_losses summed over utilities, 2020 (MWh)",MS 2020
+eia861_operational_data,eia861_op:sum:MS,energy_losses,2025-01-01T00:00:00Z,2583826.0,"Mississippi: energy_losses summed over utilities, 2025 (MWh)",MS 2025
+eia861_operational_data,eia861_op:sum:MS,total_disposition,2015-01-01T00:00:00Z,79614156.0,"Mississippi: total_disposition summed over utilities, 2015 (MWh)",MS 2015
+eia861_operational_data,eia861_op:sum:MS,total_disposition,2020-01-01T00:00:00Z,75530092.0,"Mississippi: total_disposition summed over utilities, 2020 (MWh)",MS 2020
+eia861_operational_data,eia861_op:sum:MS,total_disposition,2025-01-01T00:00:00Z,87705888.0,"Mississippi: total_disposition summed over utilities, 2025 (MWh)",MS 2025
+eia861_operational_data,eia861_op:sum:MT,energy_losses,2015-01-01T00:00:00Z,559467.0,"Montana: energy_losses summed over utilities, 2015 (MWh)",MT 2015
+eia861_operational_data,eia861_op:sum:MT,energy_losses,2020-01-01T00:00:00Z,723177.0,"Montana: energy_losses summed over utilities, 2020 (MWh)",MT 2020
+eia861_operational_data,eia861_op:sum:MT,energy_losses,2025-01-01T00:00:00Z,747271.0,"Montana: energy_losses summed over utilities, 2025 (MWh)",MT 2025
+eia861_operational_data,eia861_op:sum:MT,total_disposition,2015-01-01T00:00:00Z,21780301.0,"Montana: total_disposition summed over utilities, 2015 (MWh)",MT 2015
+eia861_operational_data,eia861_op:sum:MT,total_disposition,2020-01-01T00:00:00Z,21803505.0,"Montana: total_disposition summed over utilities, 2020 (MWh)",MT 2020
+eia861_operational_data,eia861_op:sum:MT,total_disposition,2025-01-01T00:00:00Z,27764745.0,"Montana: total_disposition summed over utilities, 2025 (MWh)",MT 2025
+eia861_operational_data,eia861_op:sum:NC,energy_losses,2015-01-01T00:00:00Z,8872193.0,"North Carolina: energy_losses summed over utilities, 2015 (MWh)",NC 2015
+eia861_operational_data,eia861_op:sum:NC,energy_losses,2020-01-01T00:00:00Z,8894610.0,"North Carolina: energy_losses summed over utilities, 2020 (MWh)",NC 2020
+eia861_operational_data,eia861_op:sum:NC,energy_losses,2025-01-01T00:00:00Z,9269673.0,"North Carolina: energy_losses summed over utilities, 2025 (MWh)",NC 2025
+eia861_operational_data,eia861_op:sum:NC,total_disposition,2015-01-01T00:00:00Z,227665846.0,"North Carolina: total_disposition summed over utilities, 2015 (MWh)",NC 2015
+eia861_operational_data,eia861_op:sum:NC,total_disposition,2020-01-01T00:00:00Z,222688960.0,"North Carolina: total_disposition summed over utilities, 2020 (MWh)",NC 2020
+eia861_operational_data,eia861_op:sum:NC,total_disposition,2025-01-01T00:00:00Z,242972039.0,"North Carolina: total_disposition summed over utilities, 2025 (MWh)",NC 2025
+eia861_operational_data,eia861_op:sum:ND,energy_losses,2015-01-01T00:00:00Z,2525666.0,"North Dakota: energy_losses summed over utilities, 2015 (MWh)",ND 2015
+eia861_operational_data,eia861_op:sum:ND,energy_losses,2020-01-01T00:00:00Z,1424438.0,"North Dakota: energy_losses summed over utilities, 2020 (MWh)",ND 2020
+eia861_operational_data,eia861_op:sum:ND,energy_losses,2025-01-01T00:00:00Z,1531053.0,"North Dakota: energy_losses summed over utilities, 2025 (MWh)",ND 2025
+eia861_operational_data,eia861_op:sum:ND,total_disposition,2015-01-01T00:00:00Z,59209738.0,"North Dakota: total_disposition summed over utilities, 2015 (MWh)",ND 2015
+eia861_operational_data,eia861_op:sum:ND,total_disposition,2020-01-01T00:00:00Z,67019976.0,"North Dakota: total_disposition summed over utilities, 2020 (MWh)",ND 2020
+eia861_operational_data,eia861_op:sum:ND,total_disposition,2025-01-01T00:00:00Z,77633600.0,"North Dakota: total_disposition summed over utilities, 2025 (MWh)",ND 2025
+eia861_operational_data,eia861_op:sum:NE,energy_losses,2015-01-01T00:00:00Z,2111045.0,"Nebraska: energy_losses summed over utilities, 2015 (MWh)",NE 2015
+eia861_operational_data,eia861_op:sum:NE,energy_losses,2020-01-01T00:00:00Z,1952595.0,"Nebraska: energy_losses summed over utilities, 2020 (MWh)",NE 2020
+eia861_operational_data,eia861_op:sum:NE,energy_losses,2025-01-01T00:00:00Z,1999184.0,"Nebraska: energy_losses summed over utilities, 2025 (MWh)",NE 2025
+eia861_operational_data,eia861_op:sum:NE,total_disposition,2015-01-01T00:00:00Z,65411426.0,"Nebraska: total_disposition summed over utilities, 2015 (MWh)",NE 2015
+eia861_operational_data,eia861_op:sum:NE,total_disposition,2020-01-01T00:00:00Z,57031774.0,"Nebraska: total_disposition summed over utilities, 2020 (MWh)",NE 2020
+eia861_operational_data,eia861_op:sum:NE,total_disposition,2025-01-01T00:00:00Z,61653740.0,"Nebraska: total_disposition summed over utilities, 2025 (MWh)",NE 2025
+eia861_operational_data,eia861_op:sum:NH,energy_losses,2015-01-01T00:00:00Z,364803.0,"New Hampshire: energy_losses summed over utilities, 2015 (MWh)",NH 2015
+eia861_operational_data,eia861_op:sum:NH,energy_losses,2020-01-01T00:00:00Z,453693.0,"New Hampshire: energy_losses summed over utilities, 2020 (MWh)",NH 2020
+eia861_operational_data,eia861_op:sum:NH,energy_losses,2025-01-01T00:00:00Z,349737.0,"New Hampshire: energy_losses summed over utilities, 2025 (MWh)",NH 2025
+eia861_operational_data,eia861_op:sum:NH,total_disposition,2015-01-01T00:00:00Z,7125557.0,"New Hampshire: total_disposition summed over utilities, 2015 (MWh)",NH 2015
+eia861_operational_data,eia861_op:sum:NH,total_disposition,2020-01-01T00:00:00Z,6857948.0,"New Hampshire: total_disposition summed over utilities, 2020 (MWh)",NH 2020
+eia861_operational_data,eia861_op:sum:NH,total_disposition,2025-01-01T00:00:00Z,6249126.0,"New Hampshire: total_disposition summed over utilities, 2025 (MWh)",NH 2025
+eia861_operational_data,eia861_op:sum:NJ,energy_losses,2015-01-01T00:00:00Z,2016133.0,"New Jersey: energy_losses summed over utilities, 2015 (MWh)",NJ 2015
+eia861_operational_data,eia861_op:sum:NJ,energy_losses,2020-01-01T00:00:00Z,1536068.0,"New Jersey: energy_losses summed over utilities, 2020 (MWh)",NJ 2020
+eia861_operational_data,eia861_op:sum:NJ,energy_losses,2025-01-01T00:00:00Z,1288226.0,"New Jersey: energy_losses summed over utilities, 2025 (MWh)",NJ 2025
+eia861_operational_data,eia861_op:sum:NJ,total_disposition,2015-01-01T00:00:00Z,282986206.0,"New Jersey: total_disposition summed over utilities, 2015 (MWh)",NJ 2015
+eia861_operational_data,eia861_op:sum:NJ,total_disposition,2020-01-01T00:00:00Z,229050576.0,"New Jersey: total_disposition summed over utilities, 2020 (MWh)",NJ 2020
+eia861_operational_data,eia861_op:sum:NJ,total_disposition,2025-01-01T00:00:00Z,68128486.0,"New Jersey: total_disposition summed over utilities, 2025 (MWh)",NJ 2025
+eia861_operational_data,eia861_op:sum:NM,energy_losses,2015-01-01T00:00:00Z,1005970.0,"New Mexico: energy_losses summed over utilities, 2015 (MWh)",NM 2015
+eia861_operational_data,eia861_op:sum:NM,energy_losses,2020-01-01T00:00:00Z,1271214.0,"New Mexico: energy_losses summed over utilities, 2020 (MWh)",NM 2020
+eia861_operational_data,eia861_op:sum:NM,energy_losses,2025-01-01T00:00:00Z,2184956.0,"New Mexico: energy_losses summed over utilities, 2025 (MWh)",NM 2025
+eia861_operational_data,eia861_op:sum:NM,total_disposition,2015-01-01T00:00:00Z,19866230.0,"New Mexico: total_disposition summed over utilities, 2015 (MWh)",NM 2015
+eia861_operational_data,eia861_op:sum:NM,total_disposition,2020-01-01T00:00:00Z,19083979.0,"New Mexico: total_disposition summed over utilities, 2020 (MWh)",NM 2020
+eia861_operational_data,eia861_op:sum:NM,total_disposition,2025-01-01T00:00:00Z,22555022.0,"New Mexico: total_disposition summed over utilities, 2025 (MWh)",NM 2025
+eia861_operational_data,eia861_op:sum:NV,energy_losses,2015-01-01T00:00:00Z,1111187.0,"Nevada: energy_losses summed over utilities, 2015 (MWh)",NV 2015
+eia861_operational_data,eia861_op:sum:NV,energy_losses,2020-01-01T00:00:00Z,1303542.0,"Nevada: energy_losses summed over utilities, 2020 (MWh)",NV 2020
+eia861_operational_data,eia861_op:sum:NV,energy_losses,2025-01-01T00:00:00Z,1476507.0,"Nevada: energy_losses summed over utilities, 2025 (MWh)",NV 2025
+eia861_operational_data,eia861_op:sum:NV,total_disposition,2015-01-01T00:00:00Z,42642169.0,"Nevada: total_disposition summed over utilities, 2015 (MWh)",NV 2015
+eia861_operational_data,eia861_op:sum:NV,total_disposition,2020-01-01T00:00:00Z,38914178.0,"Nevada: total_disposition summed over utilities, 2020 (MWh)",NV 2020
+eia861_operational_data,eia861_op:sum:NV,total_disposition,2025-01-01T00:00:00Z,37785752.0,"Nevada: total_disposition summed over utilities, 2025 (MWh)",NV 2025
+eia861_operational_data,eia861_op:sum:NY,energy_losses,2015-01-01T00:00:00Z,4509102.0,"New York: energy_losses summed over utilities, 2015 (MWh)",NY 2015
+eia861_operational_data,eia861_op:sum:NY,energy_losses,2020-01-01T00:00:00Z,6758639.0,"New York: energy_losses summed over utilities, 2020 (MWh)",NY 2020
+eia861_operational_data,eia861_op:sum:NY,energy_losses,2025-01-01T00:00:00Z,9116649.0,"New York: energy_losses summed over utilities, 2025 (MWh)",NY 2025
+eia861_operational_data,eia861_op:sum:NY,total_disposition,2015-01-01T00:00:00Z,305709853.0,"New York: total_disposition summed over utilities, 2015 (MWh)",NY 2015
+eia861_operational_data,eia861_op:sum:NY,total_disposition,2020-01-01T00:00:00Z,332785414.0,"New York: total_disposition summed over utilities, 2020 (MWh)",NY 2020
+eia861_operational_data,eia861_op:sum:NY,total_disposition,2025-01-01T00:00:00Z,340209821.0,"New York: total_disposition summed over utilities, 2025 (MWh)",NY 2025
+eia861_operational_data,eia861_op:sum:OH,energy_losses,2015-01-01T00:00:00Z,8567688.0,"Ohio: energy_losses summed over utilities, 2015 (MWh)",OH 2015
+eia861_operational_data,eia861_op:sum:OH,energy_losses,2020-01-01T00:00:00Z,6250557.0,"Ohio: energy_losses summed over utilities, 2020 (MWh)",OH 2020
+eia861_operational_data,eia861_op:sum:OH,energy_losses,2025-01-01T00:00:00Z,5728657.0,"Ohio: energy_losses summed over utilities, 2025 (MWh)",OH 2025
+eia861_operational_data,eia861_op:sum:OH,total_disposition,2015-01-01T00:00:00Z,321334218.0,"Ohio: total_disposition summed over utilities, 2015 (MWh)",OH 2015
+eia861_operational_data,eia861_op:sum:OH,total_disposition,2020-01-01T00:00:00Z,228128036.0,"Ohio: total_disposition summed over utilities, 2020 (MWh)",OH 2020
+eia861_operational_data,eia861_op:sum:OH,total_disposition,2025-01-01T00:00:00Z,205165072.0,"Ohio: total_disposition summed over utilities, 2025 (MWh)",OH 2025
+eia861_operational_data,eia861_op:sum:OK,energy_losses,2015-01-01T00:00:00Z,4023434.0,"Oklahoma: energy_losses summed over utilities, 2015 (MWh)",OK 2015
+eia861_operational_data,eia861_op:sum:OK,energy_losses,2020-01-01T00:00:00Z,4339976.0,"Oklahoma: energy_losses summed over utilities, 2020 (MWh)",OK 2020
+eia861_operational_data,eia861_op:sum:OK,energy_losses,2025-01-01T00:00:00Z,4310974.0,"Oklahoma: energy_losses summed over utilities, 2025 (MWh)",OK 2025
+eia861_operational_data,eia861_op:sum:OK,total_disposition,2015-01-01T00:00:00Z,133161536.0,"Oklahoma: total_disposition summed over utilities, 2015 (MWh)",OK 2015
+eia861_operational_data,eia861_op:sum:OK,total_disposition,2020-01-01T00:00:00Z,127912093.0,"Oklahoma: total_disposition summed over utilities, 2020 (MWh)",OK 2020
+eia861_operational_data,eia861_op:sum:OK,total_disposition,2025-01-01T00:00:00Z,140178845.0,"Oklahoma: total_disposition summed over utilities, 2025 (MWh)",OK 2025
+eia861_operational_data,eia861_op:sum:OR,energy_losses,2015-01-01T00:00:00Z,6048794.0,"Oregon: energy_losses summed over utilities, 2015 (MWh)",OR 2015
+eia861_operational_data,eia861_op:sum:OR,energy_losses,2020-01-01T00:00:00Z,5474800.0,"Oregon: energy_losses summed over utilities, 2020 (MWh)",OR 2020
+eia861_operational_data,eia861_op:sum:OR,energy_losses,2025-01-01T00:00:00Z,6132328.0,"Oregon: energy_losses summed over utilities, 2025 (MWh)",OR 2025
+eia861_operational_data,eia861_op:sum:OR,total_disposition,2015-01-01T00:00:00Z,238299470.0,"Oregon: total_disposition summed over utilities, 2015 (MWh)",OR 2015
+eia861_operational_data,eia861_op:sum:OR,total_disposition,2020-01-01T00:00:00Z,221793661.0,"Oregon: total_disposition summed over utilities, 2020 (MWh)",OR 2020
+eia861_operational_data,eia861_op:sum:OR,total_disposition,2025-01-01T00:00:00Z,216756445.0,"Oregon: total_disposition summed over utilities, 2025 (MWh)",OR 2025
+eia861_operational_data,eia861_op:sum:PA,energy_losses,2015-01-01T00:00:00Z,7683504.0,"Pennsylvania: energy_losses summed over utilities, 2015 (MWh)",PA 2015
+eia861_operational_data,eia861_op:sum:PA,energy_losses,2020-01-01T00:00:00Z,6798731.0,"Pennsylvania: energy_losses summed over utilities, 2020 (MWh)",PA 2020
+eia861_operational_data,eia861_op:sum:PA,energy_losses,2025-01-01T00:00:00Z,8370311.0,"Pennsylvania: energy_losses summed over utilities, 2025 (MWh)",PA 2025
+eia861_operational_data,eia861_op:sum:PA,total_disposition,2015-01-01T00:00:00Z,253913891.0,"Pennsylvania: total_disposition summed over utilities, 2015 (MWh)",PA 2015
+eia861_operational_data,eia861_op:sum:PA,total_disposition,2020-01-01T00:00:00Z,182619183.0,"Pennsylvania: total_disposition summed over utilities, 2020 (MWh)",PA 2020
+eia861_operational_data,eia861_op:sum:PA,total_disposition,2025-01-01T00:00:00Z,190887385.0,"Pennsylvania: total_disposition summed over utilities, 2025 (MWh)",PA 2025
+eia861_operational_data,eia861_op:sum:RI,energy_losses,2015-01-01T00:00:00Z,525441.0,"Rhode Island: energy_losses summed over utilities, 2015 (MWh)",RI 2015
+eia861_operational_data,eia861_op:sum:RI,energy_losses,2020-01-01T00:00:00Z,268088.0,"Rhode Island: energy_losses summed over utilities, 2020 (MWh)",RI 2020
+eia861_operational_data,eia861_op:sum:RI,energy_losses,2025-01-01T00:00:00Z,1239417.0,"Rhode Island: energy_losses summed over utilities, 2025 (MWh)",RI 2025
+eia861_operational_data,eia861_op:sum:RI,total_disposition,2015-01-01T00:00:00Z,5904074.0,"Rhode Island: total_disposition summed over utilities, 2015 (MWh)",RI 2015
+eia861_operational_data,eia861_op:sum:RI,total_disposition,2020-01-01T00:00:00Z,5673116.0,"Rhode Island: total_disposition summed over utilities, 2020 (MWh)",RI 2020
+eia861_operational_data,eia861_op:sum:RI,total_disposition,2025-01-01T00:00:00Z,9800780.0,"Rhode Island: total_disposition summed over utilities, 2025 (MWh)",RI 2025
+eia861_operational_data,eia861_op:sum:SC,energy_losses,2015-01-01T00:00:00Z,2697513.0,"South Carolina: energy_losses summed over utilities, 2015 (MWh)",SC 2015
+eia861_operational_data,eia861_op:sum:SC,energy_losses,2020-01-01T00:00:00Z,2512632.0,"South Carolina: energy_losses summed over utilities, 2020 (MWh)",SC 2020
+eia861_operational_data,eia861_op:sum:SC,energy_losses,2025-01-01T00:00:00Z,2926232.0,"South Carolina: energy_losses summed over utilities, 2025 (MWh)",SC 2025
+eia861_operational_data,eia861_op:sum:SC,total_disposition,2015-01-01T00:00:00Z,95775509.0,"South Carolina: total_disposition summed over utilities, 2015 (MWh)",SC 2015
+eia861_operational_data,eia861_op:sum:SC,total_disposition,2020-01-01T00:00:00Z,91126185.0,"South Carolina: total_disposition summed over utilities, 2020 (MWh)",SC 2020
+eia861_operational_data,eia861_op:sum:SC,total_disposition,2025-01-01T00:00:00Z,103777431.0,"South Carolina: total_disposition summed over utilities, 2025 (MWh)",SC 2025
+eia861_operational_data,eia861_op:sum:SD,energy_losses,2015-01-01T00:00:00Z,548064.0,"South Dakota: energy_losses summed over utilities, 2015 (MWh)",SD 2015
+eia861_operational_data,eia861_op:sum:SD,energy_losses,2020-01-01T00:00:00Z,567620.0,"South Dakota: energy_losses summed over utilities, 2020 (MWh)",SD 2020
+eia861_operational_data,eia861_op:sum:SD,energy_losses,2025-01-01T00:00:00Z,755796.0,"South Dakota: energy_losses summed over utilities, 2025 (MWh)",SD 2025
+eia861_operational_data,eia861_op:sum:SD,total_disposition,2015-01-01T00:00:00Z,19951678.0,"South Dakota: total_disposition summed over utilities, 2015 (MWh)",SD 2015
+eia861_operational_data,eia861_op:sum:SD,total_disposition,2020-01-01T00:00:00Z,23847180.0,"South Dakota: total_disposition summed over utilities, 2020 (MWh)",SD 2020
+eia861_operational_data,eia861_op:sum:SD,total_disposition,2025-01-01T00:00:00Z,28339133.0,"South Dakota: total_disposition summed over utilities, 2025 (MWh)",SD 2025
+eia861_operational_data,eia861_op:sum:TN,energy_losses,2015-01-01T00:00:00Z,5822464.0,"Tennessee: energy_losses summed over utilities, 2015 (MWh)",TN 2015
+eia861_operational_data,eia861_op:sum:TN,energy_losses,2020-01-01T00:00:00Z,6315739.0,"Tennessee: energy_losses summed over utilities, 2020 (MWh)",TN 2020
+eia861_operational_data,eia861_op:sum:TN,energy_losses,2025-01-01T00:00:00Z,6413298.0,"Tennessee: energy_losses summed over utilities, 2025 (MWh)",TN 2025
+eia861_operational_data,eia861_op:sum:TN,total_disposition,2015-01-01T00:00:00Z,252441398.0,"Tennessee: total_disposition summed over utilities, 2015 (MWh)",TN 2015
+eia861_operational_data,eia861_op:sum:TN,total_disposition,2020-01-01T00:00:00Z,245966029.0,"Tennessee: total_disposition summed over utilities, 2020 (MWh)",TN 2020
+eia861_operational_data,eia861_op:sum:TN,total_disposition,2025-01-01T00:00:00Z,274321700.0,"Tennessee: total_disposition summed over utilities, 2025 (MWh)",TN 2025
+eia861_operational_data,eia861_op:sum:TX,energy_losses,2015-01-01T00:00:00Z,16986846.0,"Texas: energy_losses summed over utilities, 2015 (MWh)",TX 2015
+eia861_operational_data,eia861_op:sum:TX,energy_losses,2020-01-01T00:00:00Z,18472696.0,"Texas: energy_losses summed over utilities, 2020 (MWh)",TX 2020
+eia861_operational_data,eia861_op:sum:TX,energy_losses,2025-01-01T00:00:00Z,21109882.0,"Texas: energy_losses summed over utilities, 2025 (MWh)",TX 2025
+eia861_operational_data,eia861_op:sum:TX,total_disposition,2015-01-01T00:00:00Z,1498844220.0,"Texas: total_disposition summed over utilities, 2015 (MWh)",TX 2015
+eia861_operational_data,eia861_op:sum:TX,total_disposition,2020-01-01T00:00:00Z,1867883746.0,"Texas: total_disposition summed over utilities, 2020 (MWh)",TX 2020
+eia861_operational_data,eia861_op:sum:TX,total_disposition,2025-01-01T00:00:00Z,1360334635.0,"Texas: total_disposition summed over utilities, 2025 (MWh)",TX 2025
+eia861_operational_data,eia861_op:sum:UT,energy_losses,2015-01-01T00:00:00Z,399940.0,"Utah: energy_losses summed over utilities, 2015 (MWh)",UT 2015
+eia861_operational_data,eia861_op:sum:UT,energy_losses,2020-01-01T00:00:00Z,247590.0,"Utah: energy_losses summed over utilities, 2020 (MWh)",UT 2020
+eia861_operational_data,eia861_op:sum:UT,energy_losses,2025-01-01T00:00:00Z,247149.0,"Utah: energy_losses summed over utilities, 2025 (MWh)",UT 2025
+eia861_operational_data,eia861_op:sum:UT,total_disposition,2015-01-01T00:00:00Z,11007165.0,"Utah: total_disposition summed over utilities, 2015 (MWh)",UT 2015
+eia861_operational_data,eia861_op:sum:UT,total_disposition,2020-01-01T00:00:00Z,11889376.0,"Utah: total_disposition summed over utilities, 2020 (MWh)",UT 2020
+eia861_operational_data,eia861_op:sum:UT,total_disposition,2025-01-01T00:00:00Z,12741433.0,"Utah: total_disposition summed over utilities, 2025 (MWh)",UT 2025
+eia861_operational_data,eia861_op:sum:VA,energy_losses,2015-01-01T00:00:00Z,2340471.0,"Virginia: energy_losses summed over utilities, 2015 (MWh)",VA 2015
+eia861_operational_data,eia861_op:sum:VA,energy_losses,2020-01-01T00:00:00Z,1178201.0,"Virginia: energy_losses summed over utilities, 2020 (MWh)",VA 2020
+eia861_operational_data,eia861_op:sum:VA,energy_losses,2025-01-01T00:00:00Z,3939917.0,"Virginia: energy_losses summed over utilities, 2025 (MWh)",VA 2025
+eia861_operational_data,eia861_op:sum:VA,total_disposition,2015-01-01T00:00:00Z,159389919.0,"Virginia: total_disposition summed over utilities, 2015 (MWh)",VA 2015
+eia861_operational_data,eia861_op:sum:VA,total_disposition,2020-01-01T00:00:00Z,138706663.0,"Virginia: total_disposition summed over utilities, 2020 (MWh)",VA 2020
+eia861_operational_data,eia861_op:sum:VA,total_disposition,2025-01-01T00:00:00Z,172429869.0,"Virginia: total_disposition summed over utilities, 2025 (MWh)",VA 2025
+eia861_operational_data,eia861_op:sum:VT,energy_losses,2015-01-01T00:00:00Z,363135.0,"Vermont: energy_losses summed over utilities, 2015 (MWh)",VT 2015
+eia861_operational_data,eia861_op:sum:VT,energy_losses,2020-01-01T00:00:00Z,278409.0,"Vermont: energy_losses summed over utilities, 2020 (MWh)",VT 2020
+eia861_operational_data,eia861_op:sum:VT,energy_losses,2025-01-01T00:00:00Z,278151.0,"Vermont: energy_losses summed over utilities, 2025 (MWh)",VT 2025
+eia861_operational_data,eia861_op:sum:VT,total_disposition,2015-01-01T00:00:00Z,6642395.0,"Vermont: total_disposition summed over utilities, 2015 (MWh)",VT 2015
+eia861_operational_data,eia861_op:sum:VT,total_disposition,2020-01-01T00:00:00Z,6711208.0,"Vermont: total_disposition summed over utilities, 2020 (MWh)",VT 2020
+eia861_operational_data,eia861_op:sum:VT,total_disposition,2025-01-01T00:00:00Z,6336071.0,"Vermont: total_disposition summed over utilities, 2025 (MWh)",VT 2025
+eia861_operational_data,eia861_op:sum:WA,energy_losses,2015-01-01T00:00:00Z,3795261.0,"Washington: energy_losses summed over utilities, 2015 (MWh)",WA 2015
+eia861_operational_data,eia861_op:sum:WA,energy_losses,2020-01-01T00:00:00Z,4740099.0,"Washington: energy_losses summed over utilities, 2020 (MWh)",WA 2020
+eia861_operational_data,eia861_op:sum:WA,energy_losses,2025-01-01T00:00:00Z,2961643.0,"Washington: energy_losses summed over utilities, 2025 (MWh)",WA 2025
+eia861_operational_data,eia861_op:sum:WA,total_disposition,2015-01-01T00:00:00Z,153550355.0,"Washington: total_disposition summed over utilities, 2015 (MWh)",WA 2015
+eia861_operational_data,eia861_op:sum:WA,total_disposition,2020-01-01T00:00:00Z,134954238.0,"Washington: total_disposition summed over utilities, 2020 (MWh)",WA 2020
+eia861_operational_data,eia861_op:sum:WA,total_disposition,2025-01-01T00:00:00Z,136541780.0,"Washington: total_disposition summed over utilities, 2025 (MWh)",WA 2025
+eia861_operational_data,eia861_op:sum:WI,energy_losses,2015-01-01T00:00:00Z,1880600.0,"Wisconsin: energy_losses summed over utilities, 2015 (MWh)",WI 2015
+eia861_operational_data,eia861_op:sum:WI,energy_losses,2020-01-01T00:00:00Z,2051806.0,"Wisconsin: energy_losses summed over utilities, 2020 (MWh)",WI 2020
+eia861_operational_data,eia861_op:sum:WI,energy_losses,2025-01-01T00:00:00Z,2440838.0,"Wisconsin: energy_losses summed over utilities, 2025 (MWh)",WI 2025
+eia861_operational_data,eia861_op:sum:WI,total_disposition,2015-01-01T00:00:00Z,116565858.0,"Wisconsin: total_disposition summed over utilities, 2015 (MWh)",WI 2015
+eia861_operational_data,eia861_op:sum:WI,total_disposition,2020-01-01T00:00:00Z,88742276.0,"Wisconsin: total_disposition summed over utilities, 2020 (MWh)",WI 2020
+eia861_operational_data,eia861_op:sum:WI,total_disposition,2025-01-01T00:00:00Z,94570623.0,"Wisconsin: total_disposition summed over utilities, 2025 (MWh)",WI 2025
+eia861_operational_data,eia861_op:sum:WV,energy_losses,2015-01-01T00:00:00Z,4385.0,"West Virginia: energy_losses summed over utilities, 2015 (MWh)",WV 2015
+eia861_operational_data,eia861_op:sum:WV,total_disposition,2015-01-01T00:00:00Z,59095.0,"West Virginia: total_disposition summed over utilities, 2015 (MWh)",WV 2015
+eia861_operational_data,eia861_op:sum:WV,total_disposition,2020-01-01T00:00:00Z,47347.0,"West Virginia: total_disposition summed over utilities, 2020 (MWh)",WV 2020
+eia861_operational_data,eia861_op:sum:WV,total_disposition,2025-01-01T00:00:00Z,47764.0,"West Virginia: total_disposition summed over utilities, 2025 (MWh)",WV 2025
+eia861_operational_data,eia861_op:sum:WY,energy_losses,2015-01-01T00:00:00Z,354762.0,"Wyoming: energy_losses summed over utilities, 2015 (MWh)",WY 2015
+eia861_operational_data,eia861_op:sum:WY,energy_losses,2020-01-01T00:00:00Z,176246.0,"Wyoming: energy_losses summed over utilities, 2020 (MWh)",WY 2020
+eia861_operational_data,eia861_op:sum:WY,energy_losses,2025-01-01T00:00:00Z,206102.0,"Wyoming: energy_losses summed over utilities, 2025 (MWh)",WY 2025
+eia861_operational_data,eia861_op:sum:WY,total_disposition,2015-01-01T00:00:00Z,8027367.0,"Wyoming: total_disposition summed over utilities, 2015 (MWh)",WY 2015
+eia861_operational_data,eia861_op:sum:WY,total_disposition,2020-01-01T00:00:00Z,6739077.0,"Wyoming: total_disposition summed over utilities, 2020 (MWh)",WY 2020
+eia861_operational_data,eia861_op:sum:WY,total_disposition,2025-01-01T00:00:00Z,7654935.0,"Wyoming: total_disposition summed over utilities, 2025 (MWh)",WY 2025
