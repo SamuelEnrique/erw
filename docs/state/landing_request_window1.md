@@ -1815,3 +1815,12 @@ checkout unchanged.
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-67 | `wip/c940-large-load` at 2591951dc or later | The same as C940-66 (which this row replaces), now on table131, with reviews C940-257 to C940-285 (eye reads 78 to 92; probes; mends 125 to 131) and the method note's sentences since | chain 925's and 940's 338 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 132, under `lock.py run` at 20:02 UTC: table132,
+991 rows (1 field changed: FirstEnergy's "WV Pipeline demand increased ~6x to ~6 GW" of 27 October 2026 now reads WV;
+none added, gone or otherwise changed), 751 found again, PASS; sha256 in `runs/c940/table132.sha256`. Same file,
+nothing else written; the main checkout unchanged.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-68 | `wip/c940-large-load` at a3f6201c5 or later | The same as C940-67 (which this row replaces), now on table132, with reviews C940-286 to C940-298 (eye reads 93 to 99; probes; the settled verdicts of every drawn row, `docs/state/c940/settled_verdicts.csv`; mend 132) and the method note's sentences since | chain 925's and 940's 340 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | requested |
