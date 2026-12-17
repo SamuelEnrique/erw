@@ -34,6 +34,24 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:14 UTC
+
+- **C940-145, eye read 48** (table96 as built, seed 94048, the whole table; `runs/c940/eye48/`):
+  - Kept rows: 49 of 60 right; none not right.
+    - Known limits (10):
+      - ranges kept at their top (CMS's 4-5 GW, DTE's 3-4 GW);
+      - Port Washington, and WEC's Milwaukee to Chicago corridor, with no state (K9, K57, K59);
+      - "Dominion VA" as a company name, with no state (K16);
+      - a slide's stage from another item: Oncor's 26 GW by 2040 (K21) and CenterPoint's "Incremental Demand ~5 GWs" (K28);
+      - NorthWestern's items of 3 September 2025 under a heading that names no state (K30, K45).
+    - Not sure (1): AES's 310 MW retail supply agreement "to support data centers throughout Ohio" (K40), as in eye reads 10 and 23. Whose load it is, the filing does not say.
+  - Dropped sentences: 60 of 60 rightly left out, among them:
+    - TXNM's "Two 150 MW ESAs" (energy storage agreements);
+    - CenterPoint's "~14 GWs of new large load requests" footnote (a row from the same deck);
+    - Exelon's "18 GW Commitments" chart (the 18 GW is a row from the same deck);
+    - ITC's 300 MW substation for Big Cedar (another Fortis company's).
+  - Nothing to mend.
+
 ## 15:13 UTC
 
 - **C940-144, the state and grid read against EIA-861, and mend 96** (table95 and table96 as built):
