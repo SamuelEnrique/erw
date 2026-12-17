@@ -1,5 +1,5 @@
 # Chain 920, q1262: Which state added the most homes sending power from their own solar panels back to the grid in 2025, against 2024?
-# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:34:09Z
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:40:12Z
 # Careful: EIA-861's net metering table, residential photovoltaic installations by state, summed over the utilities reporting; EIA counts installations from 2021 (customers before), so 2024 and 2025 are counted alike. An installation is close to a home, not exactly one.
 # eia861_net_metering: Retrieved: 20261023T032005Z (UTC) by warehouse/connectors/eia861_meters_netmetering.py (the zips as saved by earlier runs)
 # eia861_net_metering: Source: eia:eia861:net_metering U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Net_Metering_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
@@ -15,3 +15,22 @@ eia861_net_metering,eia861_nm:NY,photovoltaic_installations_residential,2024-01-
 eia861_net_metering,eia861_nm:NY,photovoltaic_installations_residential,2025-01-01T00:00:00Z,251828.0,NY: homes' solar installations net metered (count),NY 2025
 eia861_net_metering,eia861_nm:MA,photovoltaic_installations_residential,2024-01-01T00:00:00Z,189611.0,MA: homes' solar installations net metered (count),MA 2024
 eia861_net_metering,eia861_nm:MA,photovoltaic_installations_residential,2025-01-01T00:00:00Z,209993.0,MA: homes' solar installations net metered (count),MA 2025
+eia861_net_metering,eia861_nm:CA,photovoltaic_installations_residential,2021-01-01T00:00:00Z,1401087.0,CA: homes' solar installations net metered (count),CA 2021
+eia861_net_metering,eia861_nm:CA,photovoltaic_installations_residential,2022-01-01T00:00:00Z,1648391.0,CA: homes' solar installations net metered (count),CA 2022
+eia861_net_metering,eia861_nm:CA,photovoltaic_installations_residential,2023-01-01T00:00:00Z,1926459.0,CA: homes' solar installations net metered (count),CA 2023
+eia861_net_metering,eia861_nm:PR,photovoltaic_installations_residential,2021-01-01T00:00:00Z,39082.0,PR: homes' solar installations net metered (count),PR 2021
+eia861_net_metering,eia861_nm:PR,photovoltaic_installations_residential,2022-01-01T00:00:00Z,66484.0,PR: homes' solar installations net metered (count),PR 2022
+eia861_net_metering,eia861_nm:PR,photovoltaic_installations_residential,2023-01-01T00:00:00Z,107504.0,PR: homes' solar installations net metered (count),PR 2023
+eia861_net_metering,eia861_nm:FL,photovoltaic_installations_residential,2021-01-01T00:00:00Z,128072.0,FL: homes' solar installations net metered (count),FL 2021
+eia861_net_metering,eia861_nm:FL,photovoltaic_installations_residential,2022-01-01T00:00:00Z,189149.0,FL: homes' solar installations net metered (count),FL 2022
+eia861_net_metering,eia861_nm:FL,photovoltaic_installations_residential,2023-01-01T00:00:00Z,250628.0,FL: homes' solar installations net metered (count),FL 2023
+eia861_net_metering,eia861_nm:CA,photovoltaic_capacity_mw_residential,2024-01-01T00:00:00Z,12719.8,CA: homes' solar capacity net metered (MW),CA 2024
+eia861_net_metering,eia861_nm:CA,photovoltaic_capacity_mw_residential,2025-01-01T00:00:00Z,13798.488000000001,CA: homes' solar capacity net metered (MW),CA 2025
+eia861_net_metering,eia861_nm:PR,photovoltaic_capacity_mw_residential,2024-01-01T00:00:00Z,906.985,PR: homes' solar capacity net metered (MW),PR 2024
+eia861_net_metering,eia861_nm:PR,photovoltaic_capacity_mw_residential,2025-01-01T00:00:00Z,1319.843,PR: homes' solar capacity net metered (MW),PR 2025
+eia861_net_metering,eia861_nm:FL,photovoltaic_capacity_mw_residential,2024-01-01T00:00:00Z,2683.552,FL: homes' solar capacity net metered (MW),FL 2024
+eia861_net_metering,eia861_nm:FL,photovoltaic_capacity_mw_residential,2025-01-01T00:00:00Z,3001.899,FL: homes' solar capacity net metered (MW),FL 2025
+eia861_net_metering,eia861_nm:IL,photovoltaic_capacity_mw_residential,2024-01-01T00:00:00Z,854.6410000000001,IL: homes' solar capacity net metered (MW),IL 2024
+eia861_net_metering,eia861_nm:IL,photovoltaic_capacity_mw_residential,2025-01-01T00:00:00Z,1056.909,IL: homes' solar capacity net metered (MW),IL 2025
+eia861_net_metering,eia861_nm:NY,photovoltaic_capacity_mw_residential,2024-01-01T00:00:00Z,1572.5230000000001,NY: homes' solar capacity net metered (MW),NY 2024
+eia861_net_metering,eia861_nm:NY,photovoltaic_capacity_mw_residential,2025-01-01T00:00:00Z,1770.576,NY: homes' solar capacity net metered (MW),NY 2025

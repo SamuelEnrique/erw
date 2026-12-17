@@ -1,5 +1,5 @@
 # Chain 920, q1270: How many public stations sold fuels other than electricity to drivers in 2025, against 2015, and which fuel's stations grew the most?
-# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:34:10Z
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:40:12Z
 # Careful: The Alternative Fuels Data Center's station counts, the US row, near the end of each December, every fuel but electricity; a station selling two fuels is counted under each. Gasoline and ordinary diesel stations are not in the count.
 # afdc_station_counts_annual: Retrieved: 20261024T001741Z (UTC) by warehouse/connectors/afdc_stations.py; the workbook retrieved 2026-10-24T00:06:25Z
 # afdc_station_counts_annual: Source: doe:afdc_station_counts DOE, Alternative Fuels Data Center, Historical Station Counts, https://afdc.energy.gov/files/docs/historical-station-counts.xlsx (linked from https://afdc.energy.gov/stations/states)

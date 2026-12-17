@@ -1,5 +1,5 @@
 # Chain 920, q1278: What did a ton of Australian coal cost in November 2026, against November 2019?
-# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:34:10Z
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:40:12Z
 # Careful: The IMF's primary commodity prices, coal, Australia (thermal coal, f.o.b. Newcastle), dollars a metric tonne, the month's average; dollars as paid.
 # imf_commodity_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
 # imf_commodity_prices: Retrieved: 20261214T161115Z (UTC) by warehouse/connectors/imf_pcps.py

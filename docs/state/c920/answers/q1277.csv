@@ -1,5 +1,5 @@
 # Chain 920, q1277: How much more electricity did Kazakhstan make in 2025 than in 2022, and from what?
-# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:34:10Z
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:40:12Z
 # Careful: The Bureau of National Statistics' energy balance of Kazakhstan, electricity output and its renewable rows (hydro, wind, solar, biogas), MWh; the rest is output less those, mostly coal and gas plants. The balance's plant classes changed between 2024 and 2025, so they are not compared.
 # stat_kz_kazakhstan_electricity_annual: Retrieved: 20261025T103039Z (UTC) by warehouse/connectors/stat_kz_kazakhstan_electricity.py; the workbooks retrieved 2022 2026-10-25T10:28:52Z, 2023 2026-10-25T10:28:57Z, 2024 2026-10-25T10:27:38Z, 2025 2026-10-25T10:29:01Z
 # stat_kz_kazakhstan_electricity_annual: Source: stat_kz:fuel_energy_balance_physical Bureau of National Statistics of the Agency for Strategic Planning and Reforms of the Republic of Kazakhstan, Fuel and energy balance of the Republic of Kazakhstan, in physical terms

@@ -1,5 +1,5 @@
 # Chain 920, q1271: In which state did power plants pay the most for the natural gas delivered to them in 2025, and in which the least?
-# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:34:10Z
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:40:12Z
 # Careful: EIA-923 Schedule 2, every natural gas delivery of 2025 with a cost, weighted by its MMBtu, by the plant's state; EIA withholds the cost of non-regulated plants' deliveries, about half the gas, so a state's figure is mostly its regulated utilities'.
 # eia923_fuel_receipts: Retrieved: 20261023T064121Z (UTC) by warehouse/connectors/eia923_receipts.py
 # eia923_fuel_receipts: Source: eia:eia923:fuel_receipts U.S. Energy Information Administration, Form EIA-923, Schedule 2 (page 5, fuel receipts and costs), https://www.eia.gov/electricity/data/eia923/

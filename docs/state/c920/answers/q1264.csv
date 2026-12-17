@@ -1,5 +1,5 @@
 # Chain 920, q1264: Which state permitted the most more new homes in 2025 than in 2019, and which the most fewer?
-# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:34:09Z
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:40:12Z
 # Careful: The Census Bureau's Building Permits Survey, new housing units permitted, every building size summed (one home to five or more), by state, 2019 and 2025. A permit is not a home built; the survey covers permit-issuing places.
 # census_bps_state_annual: Retrieved: 20261024T002021Z (UTC) by warehouse/connectors/census_bps.py; the latest file retrieved 2026-10-23T23:55:56Z
 # census_bps_state_annual: Source: census:bps_state_annual U.S. Census Bureau, Building Permits Survey, annual state files, https://www2.census.gov/econ/bps/State/

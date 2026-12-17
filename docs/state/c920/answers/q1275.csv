@@ -1,5 +1,5 @@
 # Chain 920, q1275: How hard did Britain's nuclear power stations run in 2025, against 2015?
-# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:34:10Z
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:40:12Z
 # Careful: DESNZ, DUKES table 5.10, the load factor of nuclear stations: what they made over what they could have made running all year at their capacity; the UK's stations. The table does not say which station made less, or why.
 # desnz_uk_plant_loads_annual: Retrieved: 20261025T193019Z (UTC) by warehouse/connectors/desnz_dukes_plant_loads.py; the workbook retrieved 2026-10-25T19:27:58Z; last modified 2026-07-29T17:20:11Z
 # desnz_uk_plant_loads_annual: Source: desnz:dukes_5_10_plant_loads Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.10, Plant loads, demand and efficiency of major power producers

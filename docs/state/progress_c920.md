@@ -301,6 +301,14 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Specs: `build_specs_bm.py` (dcpower_cents_bars, dcpower_spend_run), 66 checks, 0 differ; q1246's answer file carries January to August of every year 2014 to 2026 (route 2 unchanged, 0 differ).
 - The render gate said DATALOCK (exit 5) at 03:21; no render.
 
+### 17 December 2026, 03:26 to 03:45 UTC: Part BN and round Y64, one kept (Y63)
+
+- Part BN: route 2 (`count_csv_bn.py`) committed before route 1 (`build_bn.py`); 395 figures, 0 differ; q1273 refused by name (EIA-860 holds hub height, not blade length). q1261 gained Con Edison's ratio to the US average, 2017 to 2026, and q1262 Puerto Rico's run and capacity after the round (477 figures, 0 differ); reprints ok; held_public nothing new.
+- Round Y64: nine from Part BN, five about the American home, bill and car; diesel (q162) and jobs (q1100) dropped as repeats, Union Electric's outages as one storm year. Valid (Thanksgiving 3 of 3, negative 0); nothing survives R0.
+- Kept for the trade: Y63 (q1262), Puerto Rico added 45,572 home solar installations in 2025, second to California and for the first time more than Florida (29,637); 413 MW added against Florida's 318. Faults checked: capacity agrees; one reporter every year; the national battery figure was read as Puerto Rico's (its utility reports none), so it is left out.
+- `build_specs_bn.py`: prsolar_added_bars and prsolar_vs_florida_run, 28 checks, 0 differ. `round_y64.md`, candidates.md Part BN and Round Y64.
+- Lessons for Y65: the outsider stops for her own bill or state, not another's; a count with its capacity; an average names its weighting; keep a national figure apart from a place's.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
@@ -308,5 +316,5 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Specs of Y52 to Y54 (`build_specs_bh.py`) wait for the render gate with the rest.
 - Specs of Y55 and Y56 (`build_specs_bi.py`) wait for the render gate with the rest.
 - Specs of Y57 to Y59 (`build_specs_bj.py`) wait for the render gate with the rest.
-- Specs of Y60 and Y61 (`build_specs_bl.py`) and Y62 (`build_specs_bm.py`) wait for the render gate with the rest.
-- Part BN (q1261 to q1280), questions before any table, then both routes and round Y64 (round Y63's lessons applied: more candidates about the reader's own bills, drive or home).
+- Specs of Y60 and Y61 (`build_specs_bl.py`), Y62 (`build_specs_bm.py`) and Y63 (`build_specs_bn.py`) wait for the render gate with the rest.
+- Part BO (q1281 to q1300), questions before any table, then both routes and round Y65 (round Y64's lessons applied: national figures about the reader's own bill, drive or home, or her own state's).

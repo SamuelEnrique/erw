@@ -188,6 +188,28 @@ def main():
         set_("q1262", f, f"ca_sold_back_mwh_{y}", float(s.get((V[1], "CA", y), 0))); set_("q1262", f, f"ca_{y}", float(pv.get(("CA", y), 0)))
     set_("q1262", f, "states", len(st)); set_("q1262", f, "us_added", f["us_2025"] - f["us_2024"]); set_("q1262", f, "states_fell", sum(1 for x in st if add[x] < 0))
     set_("q1262", f, "most_homes_2025", first_max({x: float(pv.get((x, "2025"), 0)) for x in st}))
+    # after round Y64: the run of installations from 2021 (EIA counts installations from 2021) and capacity added in 2025
+    V4 = ["photovoltaic_installations_residential", "photovoltaic_capacity_mw_residential"]
+    parts = []
+    for c in read(T, usecols=SER + ["x_state"], chunks=True):
+        parts.append(c[c.variable.isin(V4) & (c.ts_utc.str[:4] >= "2021") & (c.ts_utc.str[:4] <= "2025")])
+    e4 = pd.concat(parts); e4["v"] = num(e4.value); e4 = e4[e4.v.notna()]; e4["y"] = e4.ts_utc.str[:4]; e4["st"] = e4.x_state.astype(str)
+    s4 = e4.groupby(["variable", "st", "y"]).v.sum()
+    for x in ("CA", "PR", "FL"):
+        for y in map(str, range(2021, 2026)):
+            set_("q1262", f, f"installations_{x}_{y}", float(s4.get((V4[0], x, y), 0)))
+            if y > "2021":
+                set_("q1262", f, f"added_{x}_{y}", float(s4.get((V4[0], x, y), 0) - s4.get((V4[0], x, str(int(y) - 1)), 0)))
+            if not (y in ("2024", "2025") and x in o[:5]):
+                rows.append(row(T, f"eia861_nm:{x}", V4[0], f"{y}-01-01T00:00:00Z", s4.get((V4[0], x, y), 0), f"{x}: homes' solar installations net metered (count)", f"{x} {y}"))
+    cst = sorted({x for (v_, x, y) in s4.index if v_ == V4[1] and y in ("2024", "2025")})
+    ma = {x: float(s4.get((V4[1], x, "2025"), 0) - s4.get((V4[1], x, "2024"), 0)) for x in cst}; om = order(ma)
+    for i, x in enumerate(om[:3]):
+        set_("q1262", f, f"mw_rank{i + 1}", x); set_("q1262", f, f"mw_rank{i + 1}_added", ma[x])
+    set_("q1262", f, "pr_mw_rank", om.index("PR") + 1); set_("q1262", f, "pr_mw_2024", float(s4[(V4[1], "PR", "2024")])); set_("q1262", f, "pr_mw_2025", float(s4[(V4[1], "PR", "2025")]))
+    for x in om[:5]:
+        for y in ("2024", "2025"):
+            rows.append(row(T, f"eia861_nm:{x}", V4[1], f"{y}-01-01T00:00:00Z", s4.get((V4[1], x, y), 0), f"{x}: homes' solar capacity net metered (MW)", f"{x} {y}"))
     A["q1262"]["sentence"] = (f"California added the most homes sending power from their own solar panels back to the grid in 2025: {add['CA']:,.0f}, to {f['ca_2025'] / 1e6:.2f} million "
                               f"installations. Puerto Rico added {add['PR']:,.0f} and Florida {add['FL']:,.0f}. The country added {f['us_added']:,.0f}, to {f['us_2025'] / 1e6:.2f} million; "
                               f"installations paired with a battery rose from {f['us_with_battery_2024']:,.0f} to {f['us_with_battery_2025']:,.0f}.")

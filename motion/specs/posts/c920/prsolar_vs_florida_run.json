@@ -1,0 +1,143 @@
+{
+ "id": "prsolar_vs_florida_run",
+ "kind": "run",
+ "title": "Home solar installations sending power back to the grid, added each year: Puerto Rico and Florida, 2022 to 2025",
+ "titleLines": 3,
+ "source": "Homes' solar installations on net metering, summed over the utilities reporting each place; EIA counts installations from 2021 (customers before), and an installation is close to a home, not exactly one. 2025 is the newest year, read 23 October 2026. Source: U.S. Energy Information Administration, Form EIA-861 net metering, via ERW (eia861_net_metering).",
+ "x": [
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2022"
+  },
+  {
+   "i": 1,
+   "label": "2023"
+  },
+  {
+   "i": 2,
+   "label": "2024"
+  },
+  {
+   "i": 3,
+   "label": "2025"
+  }
+ ],
+ "yMax": 80000,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20000,
+   "label": "20,000"
+  },
+  {
+   "v": 40000,
+   "label": "40,000"
+  },
+  {
+   "v": 60000,
+   "label": "60,000"
+  },
+  {
+   "v": 80000,
+   "label": "80,000 installations"
+  }
+ ],
+ "series": [
+  {
+   "name": "Florida",
+   "tone": "mark",
+   "values": [
+    61077.0,
+    61479.0,
+    39146.0,
+    29637.0
+   ],
+   "nameI": 0
+  },
+  {
+   "name": "Puerto Rico",
+   "tone": "cardinal",
+   "values": [
+    27402.0,
+    41020.0,
+    34451.0,
+    45572.0
+   ],
+   "nameI": 1
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 1,
+  "words": "installations Puerto Rico added,"
+ },
+ "notes": [
+  {
+   "i": 3,
+   "dx": -8,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 1,
+   "anchor": "right",
+   "text": [
+    "45,572"
+   ]
+  },
+  {
+   "i": 3,
+   "dx": -8,
+   "dy": 14,
+   "tone": "mark",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "29,637"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1262",
+  "added": {
+   "PR": {
+    "2022": 27402.0,
+    "2023": 41020.0,
+    "2024": 34451.0,
+    "2025": 45572.0
+   },
+   "FL": {
+    "2022": 61077.0,
+    "2023": 61479.0,
+    "2024": 39146.0,
+    "2025": 29637.0
+   }
+  },
+  "mw_added_2025": {
+   "CA": 1078.688000000002,
+   "PR": 412.85800000000006,
+   "FL": 318.34699999999975,
+   "IL": 202.26800000000003,
+   "NY": 198.05299999999988
+  }
+ },
+ "frames": 300
+}

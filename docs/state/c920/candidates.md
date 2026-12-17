@@ -3645,3 +3645,53 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y63.md`. The round is 
   - q1242 (repeat of Y13);
   - q1245 and q1258 (refused);
   - q1241, q1244, q1247, q1248, q1249, q1250, q1251 and q1253 (weak, or answered in part).
+
+## Part BN: the 20 answers (q1261 to q1280)
+
+- **Answers:** questions in `questions_bn.md`, written before any table was opened; each names its span. Four groups: the home and the bill; the drive and the holidays; plants, power and work; abroad. Answers in `answers/q1261` to `q1280` (CSV, Python, Stata), `answersBN.json`.
+- **Route 2:** `count_csv_bn.py`, written and committed before route 1's code: 395 figures, 0 differ (477 after q1261 and q1262 gained their runs of years).
+- **Refused by name:** q1273: EIA-860's wind table holds hub height, not blade or rotor size (hub heights 326 feet in 2025 against 259 in 2010).
+- **Scored for round Y64:** q1261, q1263, q1267, q1262, q1268, q1274, q1280, q1278 and q1279.
+- **Repeats, not sent:** q1266 (the diesel premium in the week of 7 December 2026: q162, round dead) and q1272 (America's energy jobs: q1100).
+- **Dropped on its run of years:** q1265 (Union Electric's hours without power: one year of storms; 119 minutes without major events in 2025 against 96 in 2015).
+
+## Round Y64: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y64.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0: the outsider of draw 1 stopped only for Con Edison's price, for which the engineer of draw 1 did not stop.
+- T6 (Puerto Rico's home solar) meets the trade rule: every professional stopped in all three draws, and all six passed it on.
+- It is kept after the faults the readers named were checked: capacity tells the same story as the count; one utility reports Puerto Rico every year; the national battery figure was read as Puerto Rico's, and Puerto Rico's utility reports none, so the kept finding leaves batteries out.
+
+### Y63 (q1262): Puerto Rico's home solar
+
+- **The one sentence:** In 2025 Puerto Rico added more home solar installations that send power back to the grid than any US state but California, and for the first time more than Florida.
+- **The one number:** 45,572 installations added in 2025, against Florida's 29,637 and California's 150,398.
+- **The numbers:**
+  - Installations added: Puerto Rico 27,402 (2022), 41,020 (2023), 34,451 (2024), 45,572 (2025); Florida 61,077, 61,479, 39,146, 29,637.
+  - Puerto Rico's installations: 39,082 (2021), 66,484, 107,504, 141,955, 187,527 (2025), 4.8 times in four years.
+  - Capacity added in 2025: California 1,079 MW, Puerto Rico 413, Florida 318, Illinois 202, New York 198.
+  - The five places that added the most installations in 2025: California 150,398, Puerto Rico 45,572, Florida 29,637, New York 24,849, Massachusetts 20,382.
+- **What the readers got right:**
+  - Installations are not capacity: the kept finding gives both, and they agree.
+  - A count summed over reporters can move when reporters change: Puerto Rico has one reporter, every year.
+  - The national battery figure next to Puerto Rico's was read as Puerto Rico's.
+- **Why now:** the newest year held, and the first of the four years EIA has counted installations alike in which Puerto Rico passed Florida.
+- **Source line:** "Source: U.S. Energy Information Administration, Form EIA-861 net metering, homes' solar installations on net metering, summed over the utilities reporting each place; EIA counts installations from 2021 (customers before); 2025 is the newest year, read 23 October 2026, via ERW (eia861_net_metering)."
+- **Be careful about:**
+  - An installation is close to a home, not exactly one.
+  - Homes whose panels never send power back are not in the table.
+  - The table gives no cause; Puerto Rico's batteries are not reported in it.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bn.py`):
+  - `prsolar_added_bars`: installations added in 2025, the five places that added the most; Puerto Rico marked; the axis from 0.
+  - `prsolar_vs_florida_run`: installations added each year, Puerto Rico and Florida, 2022 to 2025; 2025's values marked.
+  - No map: one place against two.
+
+### Dead in Part BN
+
+- **Failed the panel:**
+  - q1261 (professionals, no pass-on; "a plain mean?", answered: weighted by kWh, about twice either way), q1274 (professionals, no pass-on; "2025 incomplete");
+  - q1263 (engineers only; "a plain mean of the months");
+  - q1267 (two investors; "counts, not use"), q1268 (no stop; "Louisiana's small base");
+  - q1280, q1278 and q1279 (no stop).
+- **Not sent to the panel:**
+  - q1266 and q1272 (repeats); q1265 (one year of storms); q1273 (refused);
+  - q1264, q1269, q1270, q1271, q1275, q1276 and q1277 (weak, or near earlier findings).

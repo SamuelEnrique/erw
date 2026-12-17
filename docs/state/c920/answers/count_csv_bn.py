@@ -162,6 +162,22 @@ def q1262():
         put("q1262", f"ca_sold_back_mwh_{y}", c[(V[1], "CA", y)]); put("q1262", f"ca_{y}", pv("CA", y))
     put("q1262", "states", len(st)); put("q1262", "us_added", R2["q1262"]["us_2025"] - R2["q1262"]["us_2024"]); put("q1262", "states_fell", sum(1 for s_ in st if add[s_] < 0))
     put("q1262", "most_homes_2025", top({s_: pv(s_, "2025") for s_ in st}))
+    V4 = ("photovoltaic_installations_residential", "photovoltaic_capacity_mw_residential")
+    e = collections.defaultdict(float); cst = set()
+    for r in rows("eia861_net_metering"):
+        if r["variable"] in V4 and "2021" <= r["ts_utc"][:4] <= "2025" and flt(r["value"]) is not None:
+            e[(r["variable"], r["x_state"], r["ts_utc"][:4])] += float(r["value"])
+            if r["variable"] == V4[1] and r["ts_utc"][:4] in ("2024", "2025"):
+                cst.add(r["x_state"])
+    for x in ("CA", "PR", "FL"):
+        for y in range(2021, 2026):
+            put("q1262", f"installations_{x}_{y}", e[(V4[0], x, str(y))])
+            if y > 2021:
+                put("q1262", f"added_{x}_{y}", e[(V4[0], x, str(y))] - e[(V4[0], x, str(y - 1))])
+    ma = {x: e[(V4[1], x, "2025")] - e[(V4[1], x, "2024")] for x in cst}; om = order(ma)
+    for i, x in enumerate(om[:3]):
+        put("q1262", f"mw_rank{i + 1}", x); put("q1262", f"mw_rank{i + 1}_added", ma[x])
+    put("q1262", "pr_mw_rank", om.index("PR") + 1); put("q1262", "pr_mw_2024", e[(V4[1], "PR", "2024")]); put("q1262", "pr_mw_2025", e[(V4[1], "PR", "2025")])
 
 
 def q1263():

@@ -1,5 +1,5 @@
 # Chain 920, q1276: How much of Denmark's electricity came from wind in 2025, against 2005?
-# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:34:10Z
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:40:12Z
 # Careful: Statistics Denmark (StatBank ENE2HA), wind power, electricity production and total supply (production plus imports), MWh (GWh times 1,000). Wind's share is given of what Denmark made and of all it had, imports included.
 # dst_dk_electricity_supply_annual: Retrieved: 20261025T221830Z (UTC) by warehouse/connectors/dst_energy_account.py; the extract retrieved 2026-10-25T22:15:24Z
 # dst_dk_electricity_supply_annual: Source: dst:statbank_ene1ht Statistics Denmark, StatBank table ENE1HT, Energy Account in specific units (detailed table), supply
