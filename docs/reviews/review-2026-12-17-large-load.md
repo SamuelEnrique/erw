@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:47 UTC
+
+- **C940-197, the one figure not "found again" (table115), and the opening's company count; no change.**
+  - Of 955 figures, 954 are found again in their text. The other is PG&E's 1,400 MW in final engineering (in study), slides of 13 February 2025 ("As of 2/4/2025"), from chain 900's PG&E reader. The slide's text prints "MWs Total 5,500 Intake & Preliminary Engineering 4,050 Final Engineering Construction 50", and "1,400" twice elsewhere on the page, apart from its label ("Electric Bill Reduction 1,400 2025 2030 2035"; "5.5 GW 3.5 GW 1,400"). The reader placed it because the total less the other two stages equals it. Read in the saved slides (`runs/c900/raw_pge/0001004980-25-000008_slides.htm`): a figure the document prints, placed by its arithmetic. Right; its row says so.
+  - Companies named in rows with a figure: 57 on the written table84, 58 on table115. The new one is Cheyenne Light Fuel & Power, Black Hills's company the 1.8 GW and 75 MW are named to since mend 103. The three largest utilities' lines are unchanged on table115.
+
 ## 16:45 UTC
 
 - **C940-196, service year against its words (table115): 332 rows with date words, all as they should be; no change.** 329 take the year their words give. 2 have none: FirstEnergy's chart of 30 July 2025, "beyond 2029F" (6,115 and 11,130 MW), an open end, not a year. 1 lies before its filing and is not in service: Oncor's slide of 2 April 2024, "in 2023" for its 2.6 GW (Known limits, C940-54). The other 642 rows give no date.
