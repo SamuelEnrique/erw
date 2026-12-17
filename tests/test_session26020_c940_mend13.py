@@ -1504,3 +1504,14 @@ class TestMendHundredThirty(unittest.TestCase):  # session 26023, C940-280: dema
     def test_the_slides_studied_load_is_a_row(self):  # guard: the same deck's "Eligible as Studied Load(3) ~2 GWs"
         r, _ = read(find("centerpoint", "Eligible as Studied Load(3) ~2 GWs Incremental Demand(4) ~5 GWs +2 GWs Distribution", filed="2026-10-27"))
         self.assertEqual((r["2"]["status"], r["2"]["x_stage_words"]), ("asked", "Eligible"))
+
+
+class TestMendHundredThirtyOne(unittest.TestCase):  # session 26023, C940-285: the words after a figure end at the next bullet
+    def test_a_resource_in_the_next_bullet_is_not_the_figures(self):  # FirstEnergy's deck of 27 October 2026
+        r, _ = read(find("firstenergy", "WV Pipeline demand increased ~6x to ~6 GW", filed="2026-10-27"))
+        self.assertEqual(r["6"]["status"], "asked")
+
+    def test_a_resource_before_the_bullet_still_is(self):  # guard: Xcel's 10-K of 25 February 2026
+        r, sk = read(find("xcel", "1,900 MW of proposed renewable generation to support the data center", filed="2026-02-25"))
+        self.assertNotIn("1,900", r)
+        self.assertEqual(sk.get("1,900 MW"), "not load: renewable")

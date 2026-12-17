@@ -1,8 +1,8 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 990 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 971 figures: asked 358, in study 46, under agreement 370, in service 27, not stated 170; and 19 "none named".
-   - Written internal under the data lock at 19:27 UTC. Validator PASS. All 750 of the generic reader's rows found again in the filing's text.
+1. **Rows:** 991 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 972 figures: asked 359, in study 46, under agreement 370, in service 27, not stated 170; and 19 "none named".
+   - Written internal under the data lock at 19:36 UTC. Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -35,6 +35,14 @@
    - (Q7) Fortis's 6-K of 1 August 2025 says of TEP's data-center customer: "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW". TEP's own filings give its ~300 MW agreement but not the 600 MW. Fortis's filings are read for Central Hudson only. In all, 23 figures are left out on this ground (C940-215): for TEP also "500 MW to 700 MW at a second site"; for ITC, a transmission company, Big Cedar's 1,600 MW in two phases of 800 MW, "another 1,600 MW" for the Big Cedar Load Expansion (6 May 2026) and a substation "to support 300 megawatts" (March 2026). Big Cedar's load is that of IPL's customers there, which Alliant's own filings report (1.9 GW of agreements). Should a parent's figure for a company that files its own reports be taken, named to that company? Default: no; it is a Known limit (C940-194).
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 19:37 UTC
+
+- **C940-285, dropped figures with load and a stage before them and a not-load word after (`runs/c940/notload_after_scan.py`, `runs/c940/probe_ns/notload_after_scan.out`); mend 131; table131 written.**
+  - Why: C940-284 found load dropped for "peak" in the words after it. This probe takes every figure dropped for a not-load word whose 70 characters before name load and a stage, and that is not a row of the same document: 18.
+  - 17 are right: generation or resources after load words (Black Hills's "2.7 GW of resources", Xcel's "1,900 MW of proposed renewable generation to support the data center", PNM's solar PPAs, NextEra's "115+ GW of new generation"), ConEd's "20 MW of fast-charging capacity", DTE's "~1 GW of existing capacity", NiSource's option to halve its contract, NorthWestern's "131MW" gas project, Pinnacle West's "9.2GW 2026 System Peak" and ERCOT's 152 GW.
+  - 1 was not right: FirstEnergy's deck of 27 October 2026, "WV Pipeline demand increased ~6x to ~6 GW ■ Expect order for WV Maidsville CCGT facility in 4Q26", dropped for "CCGT" in the next bullet. **Mend 131:** the six words read after a figure end at the next bullet. Trial: 1 row added (the 6 GW, asked), none gone or changed; one other drop's reason changed (CMS's 1 GW of 1 February 2024, still dropped). Test: `TestMendHundredThirtyOne` (fails before, passes after; guard: Xcel's 1,900 MW stays dropped "not load: renewable").
+  - **Written** under `lock.py run` at 19:36 UTC: table131, 991 rows, 972 figures (asked 359, in study 46, under agreement 370, in service 27, not stated 170; 19 none named); all 751 of the generic reader's rows found again; validator PASS; the main checkout's status unchanged. 338 tests pass; tree tests 40 passed, 6 skipped.
 
 ## 19:33 UTC
 

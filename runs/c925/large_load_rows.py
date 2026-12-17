@@ -638,7 +638,8 @@ def is_load(words, before, after, prev=False):
             return False, "not load: " + nl.group(0)
         if ld:
             return True, ""
-    lead = " ".join(re.findall(r"[A-Za-z&'-]+", after)[:6])
+    bm = BULLET.search(after)  # mend 131 (C940-285): the words after a figure end at the next bullet; FirstEnergy's
+    lead = " ".join(re.findall(r"[A-Za-z&'-]+", after[:bm.start()] if bm else after)[:6])  # "~6 GW ■ Expect order for WV Maidsville CCGT"
     nl, ld = NOT_LOAD.search(lead), LOAD.search(lead)
     if nl and not (ld and ld.start() < nl.start()):
         return False, "not load: " + nl.group(0)

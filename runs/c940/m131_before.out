@@ -1,0 +1,16 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+_ TestMendHundredThirtyOne.test_a_resource_in_the_next_bullet_is_not_the_figures _
+
+self = <test_session26020_c940_mend13.TestMendHundredThirtyOne testMethod=test_a_resource_in_the_next_bullet_is_not_the_figures>
+
+    def test_a_resource_in_the_next_bullet_is_not_the_figures(self):  # FirstEnergy's deck of 27 October 2026
+        r, _ = read(find("firstenergy", "WV Pipeline demand increased ~6x to ~6 GW", filed="2026-10-27"))
+>       self.assertEqual(r["6"]["status"], "asked")
+                         ^^^^^^
+E       KeyError: '6'
+
+tests\test_session26020_c940_mend13.py:1512: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredThirtyOne::test_a_resource_in_the_next_bullet_is_not_the_figures
+1 failed, 1 passed, 242 deselected in 0.38s
