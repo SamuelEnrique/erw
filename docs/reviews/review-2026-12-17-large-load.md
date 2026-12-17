@@ -36,6 +36,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:59 UTC
+
+- **C940-241, rows filed under a CIK other than their parent's (table121): 86, all a subsidiary that files apart and names itself; no change.** Oncor Electric Delivery's filings under Sempra (71 rows), Wisconsin Electric Power's under WEC Energy Group (12) and IPALCO's under AES (3, AES Indiana named). Each CIK is in the filings worklist under that parent, and each row's company is the filer or a company its sentence names.
+
 ## 17:58 UTC
 
 - **C940-240, every row against its filing's record: mend 121 (table121, `runs/c940/table121/`, not written yet).**
