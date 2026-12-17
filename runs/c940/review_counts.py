@@ -47,7 +47,7 @@ def main():
         gid = {r["event_id"] for r in gen}
         add("settled verdicts: rows", len(sv), "rows of docs/state/c940/settled_verdicts.csv")
         add("settled verdicts: rows of the generic reader in the table", sum(1 for r in sv if r["event_id"] in gid), "of those, event_id among the table's generic rows")
-        add("settled verdicts: rows read at least twice", sum(1 for r in sv if len(r["eye_reads"].split()) >= 2), "eye_reads holds two or more reads")
+        add("settled verdicts: rows read at least twice", sum(1 for r in sv if len(re.findall(r"eye\d+:", r["eye_reads"])) >= 2), "eye_reads names two or more eye reads (eyeN:)")
         for v in ("right", "known limits", "not sure", "not right"):
             add(f"settled verdicts: {v}", sum(1 for r in sv if r["verdict"] == v), f"verdict == {v}")
     vo = os.path.join(ROOT, tn + ".verify.out")

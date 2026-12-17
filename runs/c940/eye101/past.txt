@@ -1,0 +1,60 @@
+K1 cms 2026-07-28 9000 asked: right '' x3
+K2 pinnacle 2022-12-02 640 not stated: right '' x7
+K3 dte 2026-11-06 2000 asked: right '' x2
+K4 firstenergy 2026-02-17 13000 asked: right '' x2
+K5 southern 2026-07-30 5000 under agreement: right '' x2; right 'Southern's five gigawatts agreed, subject to review' x1
+K6 dominion 2026-05-18 8000 not stated: right 'merger deck: FPL's 8 GW, another company's' x2; right '' x1
+K7 ottertail 2022-05-03 100 not stated: right 'Otter Tail's 100 MW, as C940-106' x1; right '' x1
+K8 dte 2026-02-17 1400 under agreement: right '' x3
+K9 wec 2025-05-16 1800 not stated: right '' x2
+K10 wec 2024-11-08 1800 not stated: right '' x2
+K11 firstenergy 2026-06-01 5600 under agreement: right '' x2
+K12 aep 2025-07-30 24000 under agreement: right '' x5
+K13 alliant 2025-02-21 1900 under agreement: right '' x4
+K14 sempra 2025-11-05 16000 asked: right '' x2; right 'Oncor's own 8-K' x1
+K15 wec 2025-02-07 1000 not stated: known limits 'WEC's Cloverleaf copy, no state (listed)' x2
+K16 mdu 2024-08-08 50 under agreement: right '' x4
+K17 ppl 2026-11-06 8500 under agreement: right '' x1; right 'PPL's 8.5 GW under construction, PA' x1
+K18 centerpoint 2026-10-27 2000 asked: known limits 'ERCOT's Batch Zero classes by the nearest words: CenterPoint's studied' x1
+K19 cms 2025-07-31 1000 under agreement: right '' x2
+K20 firstenergy 2025-02-27 5575 not stated: right '' x2; right 'FirstEnergy's 10-K risk factor, 'could be up to 5,575 MWs through 2029' x1
+K21 cms 2025-07-31 1000 under agreement: right '' x4
+K22 wec 2024-09-03 1400 not stated: right '' x5; right 'WEC's 1,400 MW of additional load through 2028, Wisconsin named' x1
+K23 sempra 2024-08-06 24000 asked: known limits 'Oncor's 24 GW of Permian demand reads data centers (Known limits, anot' x1; known limits 'Oncor's 24 GW in the Permian Basin reads data centers from 'Hyperscale' x1
+K24 pinnacle 2022-02-28 640 not stated: right '' x4
+K25 wec 2026-08-04 1300 not stated: right '' x3
+K26 mdu 2025-08-07 180 in service: right '' x5
+K27 northwestern 2026-04-30 1500 under agreement: right '' x1; not sure 'Q4: NorthWestern's development agreements' x1
+K28 firstenergy 2024-11-08 3000 not stated: right '' x2; right 'FirstEnergy's WV/MD slide: no state, rightly' x1; right 'FirstEnergy's WV/MD panel, 'through 2033 of +3,000MW', two states so n' x1
+K29 sempra 2026-08-06 44000 asked: right '' x7
+K30 firstenergy 2026-02-17 13000 asked: right '' x3; right 'FirstEnergy's ~13GWs of data center demand in the pipeline' x2
+K31 aep 2024-11-06 20000 under agreement: right '' x2
+K32 centerpoint 2026-02-19 10000 not stated: right '' x4; right 'CenterPoint's 10 GW by the end of 2029, not stated' x1
+K33 wec 2026-12-04 1300 not stated: right '' x4
+K34 sempra 2025-05-08 22000 asked: right '' x5
+K35 aep 2026-10-28 49000 under agreement: right '' x3
+K36 sempra 2026-11-05 10000 in service: right '' x3
+K37 exelon 2026-07-30 1000 not stated: right '' x3
+K38 pge 2026-02-12 3600 in study: right '' x6
+K39 pinnacle 2022-09-12 640 not stated: right '' x4
+K40 northwestern 2026-09-09 200 under agreement: not sure 'Q4: NorthWestern's development agreements' x2; right '' x1
+K41 firstenergy 2026-07-28 4300 not stated: right '' x3; right 'FirstEnergy's WV 4.3 GW, contracted and pipeline together: not stated' x1
+K42 wec 2025-04-04 1800 not stated: right '' x4
+K43 dte 2025-01-07 1400 asked: right '' x4
+K44 wec 2025-11-07 3400 not stated: right '' x4
+K45 dte 2026-02-17 4000 asked: right '' x1; known limits 'DTE's 3-4 GW: the upper figure takes the bullet's stage (listed)' x1
+K46 evergy 2026-11-05 250 under agreement: right '' x4
+K47 sempra 2026-08-06 27000 asked: right '' x2
+K48 nextera 2026-05-18 15000 not stated: known limits 'NextEra's 15 GW of large load hubs reads VA from elsewhere on the slid' x1
+K49 northwestern 2026-05-27 25 under agreement: right '' x5; not sure 'Q4: NorthWestern's development agreements' x2
+K50 dte 2026-03-23 2000 asked: right '' x3
+K51 aep 2026-02-12 36000 under agreement: right '' x3; right 'AEP Texas's 'signed Letters of Agreement for an incremental 36 gigawat' x1
+K52 mdu 2024-05-02 180 under agreement: right '' x3
+K53 ameren 2025-11-06 3000 under agreement: right '' x4
+K54 cms 2026-10-27 195 under agreement: right '' x2
+K55 wec 2026-02-06 3500 asked: known limits 'known limits: WEC's Port Washington copy, no state' x1; known limits 'WEC's copy of Vantage's Port Washington site, no state' x1
+K56 wec 2026-10-30 2200 asked: right '' x3
+K57 nextera 2026-10-21 16500 under agreement: not sure 'not sure: NextEra's 16.5 GW of federal hub projects (Q5)' x1; known limits 'known limits: Q5, NextEra's 16.5 GW' x1; not sure 'Q5: NextEra's 16.5 GW' x1
+K58 centerpoint 2026-07-28 17000 asked: right '' x2
+K59 pinnacle 2022-06-13 640 not stated: right '' x3
+K60 brighthorizon 2022-08-03 75 under agreement: right '' x1; not right 'Black Hills's crypto 75 MW read large load; mended by mend 114' x1; right 'Black Hills's option to 75 MW, crypto (mend 114)' x1

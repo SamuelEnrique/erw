@@ -37,6 +37,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 20:15 UTC
+
+- **C940-303, eye reads 101 and 102 (table132; `runs/c940/eye101/`, seed 94101, and `runs/c940/eye102/`, the rows one eye read alone had judged); a correction to C940-301.**
+  - Correction: C940-301 said every row had been read at least twice. It was not so: the count split each read on spaces, and "known limits" and "not sure" hold one, so 21 rows read once (20 Known limits, 1 not sure) counted as read twice, and eye read 100's draw left them out. `sample_eye.py` and `review_counts.py` now count the reads by their labels (eyeN:).
+  - Eye read 101, a fresh draw: kept rows 50 of 60 right; 6 Known limits, each listed (WEC's Cloverleaf and Port Washington copies with no state, ERCOT's Batch Zero classes, Oncor's 24 GW of Permian demand, DTE's 3-4 GW, NextEra's 15 GW of large load hubs reading VA from elsewhere on the slide); 4 not sure (Q4 three, Q5 one). Right, read in full: Exelon's timeline slide of 30 July 2026, "IL: Tract plans for 1GW Data Center", not stated, IL; Otter Tail's "added new load" of 100 MW (3 May 2022), not stated; Oncor's "approximately 27 gigawatts of base load" within 44 GW of requests, asked. Dropped sentences: 60 of 60 right.
+  - Eye read 102, the 19 rows still read once (eye read 101 drew the other two): 18 Known limits, each listed, and 1 not sure (Q4); all 19 agree with the earlier read. Dropped sentences: 60 of 60 right; FirstEnergy's slide "WV data center demand (contracted + pipeline) increased to 4.3 GW" is two stages, and the same 4.3 GW is a row from its release's sentence (as C940-141 found).
+  - Settled on table132: 750 rows, each now read at least twice: 591 right (78.8%), 112 Known limits, 47 not sure, none not right.
+
 ## 20:11 UTC
 
 - **C940-302, every sentence of the extract that gives no row, against the eye reads' draws (`runs/c940/dropped_coverage.py`, `runs/c940/probe_ns/dropped_coverage.out`; table132): all read.** Of the extract's 967 sentences, 580 give no row of the generic reader; eye reads drew 579 of them. The one never drawn, Sempra's release of 6 August 2026 ("ERCOT endorsed a series of high-voltage transmission projects ... supporting approximately 16 GW of new electric demand"), entered the extract with mend 126 and was read when mend 128 left it out as what transmission can carry (C940-276).

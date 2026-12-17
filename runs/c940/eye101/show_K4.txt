@@ -1,0 +1,3 @@
+c925:1379256c9179a169 13000 13 asked opportunity | data center demand in the pipeline
+   15 80 80 Pipeline - 1,040 1,110 Total 15 1,120 1,190 FE Contracted 2,130 4,085 4,085 Pipeline - 6,540 12,900 Total 2,130 10,625 16,985 1 49 15 Requested In-Process Completed Potential Additions (Not in Pipeline) Load Studies (GW) (2) 65 Potential incremental Transmission investment opportunity of ~$250M/GW (1) for ~13GWs of data center demand in the pipeline (1) Based on current average of completed study estimates for projects in pipeline (2) Represents 2025 Detailed Load Studies (DLS) / Conceptual Load Studies (CLS) greater than 500 MWs, not contracted or included in FE pipeline
+

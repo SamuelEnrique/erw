@@ -15,7 +15,7 @@ rows of the generic reader,770,x_reader starts with runs/c925/large_load_rows.py
 rows found again: yes,971,x_found_again == yes
 settled verdicts: rows,750,rows of docs/state/c940/settled_verdicts.csv
 settled verdicts: rows of the generic reader in the table,750,"of those, event_id among the table's generic rows"
-settled verdicts: rows read at least twice,750,eye_reads holds two or more reads
+settled verdicts: rows read at least twice,750,eye_reads names two or more eye reads (eyeN:)
 settled verdicts: right,591,verdict == right
 settled verdicts: known limits,112,verdict == known limits
 settled verdicts: not sure,47,verdict == not sure
@@ -49,6 +49,10 @@ eye10: kept rows right,55 of 60,"runs/c940/eye10/kept_60.csv, verdict == right, 
 eye10: dropped sentences right,58 of 60,"runs/c940/eye10/dropped_60.csv, verdict == right, of those judged"
 eye100: kept rows right,94 of 102,"runs/c940/eye100/kept_60.csv, verdict == right, of those judged"
 eye100: dropped sentences right,60 of 60,"runs/c940/eye100/dropped_60.csv, verdict == right, of those judged"
+eye101: kept rows right,50 of 60,"runs/c940/eye101/kept_60.csv, verdict == right, of those judged"
+eye101: dropped sentences right,60 of 60,"runs/c940/eye101/dropped_60.csv, verdict == right, of those judged"
+eye102: kept rows right,0 of 19,"runs/c940/eye102/kept_60.csv, verdict == right, of those judged"
+eye102: dropped sentences right,60 of 60,"runs/c940/eye102/dropped_60.csv, verdict == right, of those judged"
 eye11: kept rows right,54 of 60,"runs/c940/eye11/kept_60.csv, verdict == right, of those judged"
 eye11: dropped sentences right,59 of 60,"runs/c940/eye11/dropped_60.csv, verdict == right, of those judged"
 eye12: kept rows right,54 of 60,"runs/c940/eye12/kept_60.csv, verdict == right, of those judged"
