@@ -890,5 +890,15 @@ class TestMendEightyEight(unittest.TestCase):  # session 26023, the consistency 
         self.assertEqual(r["3"]["x_state"], "")
 
 
+class TestMendEightyNine(unittest.TestCase):  # session 26023, the consistency read of table88
+    def test_the_label_says_the_text_before_names_data_centers(self):  # Ameren's 10-Q of 8 May 2026
+        r, _ = read(find("ameren", "Construction agreements have been signed with developers representing 3.4 gigawatts", filed="2026-05-08"))
+        self.assertEqual(r["3.4"]["x_load_kind"], "large load; the text read before it names data centers")
+
+    def test_a_sentence_naming_data_centers_keeps_its_label(self):  # guard: Alliant's release of 1 May 2026
+        r, _ = read(find("alliant", "approximately 370 megawatts of contracted demand", filed="2026-05-01"))
+        self.assertEqual(r["370"]["x_load_kind"], "large load; the sentence names data centers")
+
+
 if __name__ == "__main__":
     unittest.main()

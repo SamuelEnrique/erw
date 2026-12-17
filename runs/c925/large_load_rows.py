@@ -262,8 +262,10 @@ def load_kind(before, after, s, ctx):
             return f"not data centers (the words {side} it: {NONDC.search(t).group(0)})"
         if DC.search(t):
             return f"data centers (the words {side} it)"
-    if DC.search(s) or DC.search(ctx):
+    if DC.search(s):
         return "large load; the sentence names data centers"
+    if DC.search(ctx):  # session 26023 (mend 89): the label says where data centers are named
+        return "large load; the text read before it names data centers"
     return "large load; data centers not named in the sentence or the text read before it"
 
 
