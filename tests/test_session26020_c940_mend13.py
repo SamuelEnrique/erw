@@ -969,5 +969,20 @@ class TestMendNinetyFive(unittest.TestCase):  # session 26023, eye read 47 (K43)
         self.assertIsNotNone(R.WA_NAME.search("in our Washington service territory."))
 
 
+class TestMendNinetySix(unittest.TestCase):  # session 26023, the grid against the state (runs/c940/grid_vs_state.out)
+    def test_the_states_one_company_gives_its_balancing_authority(self):  # NorthWestern's slides of 18 May 2026
+        r, _ = read(find("northwestern", "Company: Atlas Power ▪ Study Load: 75 MW ramping to 150 MW", filed="2026-05-18"))
+        self.assertEqual((r["75"]["x_grid"], r["75"]["x_grid_basis"]),
+                         ("NWMT", "the parent's companies in the state, their one balancing authority in EIA-861"))
+
+    def test_a_company_with_several_gives_none(self):  # guard: Montana-Dakota Utilities is in MISO, SWPP and WACM
+        r, _ = read(find("mdu", "At full capacity, the data center requires 180 MW", filed="2026-02-20"))
+        self.assertEqual((r["180"]["x_state"], r["180"]["x_grid"]), ("ND", ""))
+
+    def test_another_bodys_figure_gives_none(self):  # guard: the merged NextEra and Dominion pipeline, named Virginia
+        r, _ = read(find("dominion", "World-class supply chain with unmatched buying power paragraph text 130+ GW large load", filed="2026-05-18"))
+        self.assertEqual(r["130"]["x_grid"], "")
+
+
 if __name__ == "__main__":
     unittest.main()

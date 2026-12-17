@@ -1017,6 +1017,10 @@ def rows_of(rec, ops, ul, par):
                 state, sb = "", "not stated (another body's figure)"
             if "EIA-861" in gb:
                 grid, gb = "", "not stated (another body's figure)"
+        if state and not grid and gb == "not stated" and not at_other and not whose.startswith("another body's"):  # mend 96
+            sba = sorted({x for name, al, st, ba, *_ in ops.get(slug, []) if state in st for x in ba})
+            if len(sba) == 1:
+                grid, gb = sba[0], "the parent's companies in the state, their one balancing authority in EIA-861"
         eid = hashlib.sha1("|".join([rec["doc_url"], s, str(a)]).encode()).hexdigest()[:16]
         spans.append((a, b))
         out.append(dict(
