@@ -1,0 +1,33 @@
+# Chain 920, q1435: In how many of the UK's regions and nations did renewable capacity at least double from the end of 2015 to the end of 2025?
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
+# Careful: DESNZ's Regional Renewable Statistics, renewable capacity at 31 December, all technologies, the nine English regions, Scotland, Wales and Northern Ireland. Offshore wind farms are counted in the region DESNZ assigns them to, so a coastal region's figure includes turbines at sea.
+# desnz_regional_renewable_capacity_annual: Retrieved: 20261025T130035Z (UTC) by warehouse/connectors/desnz_regional_renewable_capacity.py; the workbook retrieved 2026-10-25T12:56:48Z; last modified 2026-09-28T13:43:02Z
+# desnz_regional_renewable_capacity_annual: Source: desnz:regional_renewable_capacity_2003_2025 Department for Energy Security and Net Zero, Regional Renewable Statistics: Regional installed capacity MW 2003-2025
+# desnz_regional_renewable_capacity_annual: File holds 3157 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_regional_renewable_capacity_annual,desnz_rc:east_midlands:total,capacity,2015-01-01T00:00:00Z,2136.819,the East Midlands: renewable capacity at the end of 2015 (MW),east_midlands 2015
+desnz_regional_renewable_capacity_annual,desnz_rc:east_midlands:total,capacity,2025-01-01T00:00:00Z,4746.249,the East Midlands: renewable capacity at the end of 2025 (MW),east_midlands 2025
+desnz_regional_renewable_capacity_annual,desnz_rc:east_of_england:total,capacity,2015-01-01T00:00:00Z,3450.217,the East of England: renewable capacity at the end of 2015 (MW),east_of_england 2015
+desnz_regional_renewable_capacity_annual,desnz_rc:east_of_england:total,capacity,2025-01-01T00:00:00Z,7727.588,the East of England: renewable capacity at the end of 2025 (MW),east_of_england 2025
+desnz_regional_renewable_capacity_annual,desnz_rc:london:total,capacity,2015-01-01T00:00:00Z,378.619,London: renewable capacity at the end of 2015 (MW),london 2015
+desnz_regional_renewable_capacity_annual,desnz_rc:london:total,capacity,2025-01-01T00:00:00Z,711.014,London: renewable capacity at the end of 2025 (MW),london 2025
+desnz_regional_renewable_capacity_annual,desnz_rc:north_east:total,capacity,2015-01-01T00:00:00Z,826.978,the North East: renewable capacity at the end of 2015 (MW),north_east 2015
+desnz_regional_renewable_capacity_annual,desnz_rc:north_east:total,capacity,2025-01-01T00:00:00Z,1842.649,the North East: renewable capacity at the end of 2025 (MW),north_east 2025
+desnz_regional_renewable_capacity_annual,desnz_rc:north_west:total,capacity,2015-01-01T00:00:00Z,2208.074,the North West: renewable capacity at the end of 2015 (MW),north_west 2015
+desnz_regional_renewable_capacity_annual,desnz_rc:north_west:total,capacity,2025-01-01T00:00:00Z,3927.429,the North West: renewable capacity at the end of 2025 (MW),north_west 2025
+desnz_regional_renewable_capacity_annual,desnz_rc:northern_ireland:total,capacity,2015-01-01T00:00:00Z,910.861,Northern Ireland: renewable capacity at the end of 2015 (MW),northern_ireland 2015
+desnz_regional_renewable_capacity_annual,desnz_rc:northern_ireland:total,capacity,2025-01-01T00:00:00Z,2094.378,Northern Ireland: renewable capacity at the end of 2025 (MW),northern_ireland 2025
+desnz_regional_renewable_capacity_annual,desnz_rc:scotland:total,capacity,2015-01-01T00:00:00Z,7767.166,Scotland: renewable capacity at the end of 2015 (MW),scotland 2015
+desnz_regional_renewable_capacity_annual,desnz_rc:scotland:total,capacity,2025-01-01T00:00:00Z,17890.151,Scotland: renewable capacity at the end of 2025 (MW),scotland 2025
+desnz_regional_renewable_capacity_annual,desnz_rc:south_east:total,capacity,2015-01-01T00:00:00Z,3255.022,the South East: renewable capacity at the end of 2015 (MW),south_east 2015
+desnz_regional_renewable_capacity_annual,desnz_rc:south_east:total,capacity,2025-01-01T00:00:00Z,5917.653,the South East: renewable capacity at the end of 2025 (MW),south_east 2025
+desnz_regional_renewable_capacity_annual,desnz_rc:south_west:total,capacity,2015-01-01T00:00:00Z,3052.26,the South West: renewable capacity at the end of 2015 (MW),south_west 2015
+desnz_regional_renewable_capacity_annual,desnz_rc:south_west:total,capacity,2025-01-01T00:00:00Z,5179.999,the South West: renewable capacity at the end of 2025 (MW),south_west 2025
+desnz_regional_renewable_capacity_annual,desnz_rc:wales:total,capacity,2015-01-01T00:00:00Z,2378.67,Wales: renewable capacity at the end of 2015 (MW),wales 2015
+desnz_regional_renewable_capacity_annual,desnz_rc:wales:total,capacity,2025-01-01T00:00:00Z,4199.354,Wales: renewable capacity at the end of 2025 (MW),wales 2025
+desnz_regional_renewable_capacity_annual,desnz_rc:west_midlands:total,capacity,2015-01-01T00:00:00Z,814.375,the West Midlands: renewable capacity at the end of 2015 (MW),west_midlands 2015
+desnz_regional_renewable_capacity_annual,desnz_rc:west_midlands:total,capacity,2025-01-01T00:00:00Z,2041.137,the West Midlands: renewable capacity at the end of 2025 (MW),west_midlands 2025
+desnz_regional_renewable_capacity_annual,desnz_rc:yorkshire_humber:total,capacity,2015-01-01T00:00:00Z,3651.412,Yorkshire and the Humber: renewable capacity at the end of 2015 (MW),yorkshire_humber 2015
+desnz_regional_renewable_capacity_annual,desnz_rc:yorkshire_humber:total,capacity,2025-01-01T00:00:00Z,8882.229,Yorkshire and the Humber: renewable capacity at the end of 2025 (MW),yorkshire_humber 2025
+desnz_regional_renewable_capacity_annual,desnz_rc:uk:total,capacity,2015-01-01T00:00:00Z,30965.664,the UK: renewable capacity at the end of 2015 (MW),uk 2015
+desnz_regional_renewable_capacity_annual,desnz_rc:uk:total,capacity,2025-01-01T00:00:00Z,65271.17,the UK: renewable capacity at the end of 2025 (MW),uk 2025

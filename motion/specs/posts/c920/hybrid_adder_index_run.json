@@ -1,0 +1,151 @@
+{
+ "id": "hybrid_adder_index_run",
+ "kind": "run",
+ "title": "The battery's adder in solar-plus-battery contracts per MWh of solar and per MW of battery, by the year signed, 2019 = 100",
+ "titleLines": 3,
+ "source": "Each line is the median of the contracts signed that year over 2019's median, times 100. The battery's adder to the contract price, levelized, in 2024 dollars, the median of the contracts signed each year; the count of contracts is in each bar's name. Source: Lawrence Berkeley National Laboratory, Utility-Scale Solar, 2025 Data Update, PV+Battery Hybrid PPA Price sheet, via ERW (lbnl_hybrid_ppa_prices).",
+ "x": [
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2019"
+  },
+  {
+   "i": 1,
+   "label": "2020"
+  },
+  {
+   "i": 2,
+   "label": "2021"
+  },
+  {
+   "i": 3,
+   "label": "2022"
+  },
+  {
+   "i": 4,
+   "label": "2023"
+  },
+  {
+   "i": 5,
+   "label": "2024"
+  },
+  {
+   "i": 6,
+   "label": "2025"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 400,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 100,
+   "label": "100"
+  },
+  {
+   "v": 200,
+   "label": "200"
+  },
+  {
+   "v": 300,
+   "label": "300"
+  },
+  {
+   "v": 400,
+   "label": "400, 2019 = 100"
+  }
+ ],
+ "series": [
+  {
+   "name": "Per MW of battery a month",
+   "tone": "ink",
+   "values": [
+    100.00000000000001,
+    114.75429742901542,
+    113.30216941681066,
+    136.1446409806057,
+    159.79864745575236,
+    183.73116122313706,
+    198.3894072820984
+   ],
+   "nameI": 3
+  },
+  {
+   "name": "Per MWh of solar",
+   "tone": "cardinal",
+   "values": [
+    100.0,
+    102.80486155610457,
+    132.81898351376003,
+    128.59566861963475,
+    164.51504173733767,
+    266.1737681789032,
+    342.9393308625734
+   ],
+   "nameI": 5
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 1,
+  "words": "per MWh of solar, 2019 = 100,"
+ },
+ "notes": [
+  {
+   "i": 6,
+   "dx": -8,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 1,
+   "anchor": "right",
+   "text": [
+    "bigger batteries"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1476",
+  "index_pv": {
+   "2019": 100.0,
+   "2020": 102.80486155610457,
+   "2021": 132.81898351376003,
+   "2022": 128.59566861963475,
+   "2023": 164.51504173733767,
+   "2024": 266.1737681789032,
+   "2025": 342.9393308625734
+  },
+  "index_mw_month": {
+   "2019": 100.00000000000001,
+   "2020": 114.75429742901542,
+   "2021": 113.30216941681066,
+   "2022": 136.1446409806057,
+   "2023": 159.79864745575236,
+   "2024": 183.73116122313706,
+   "2025": 198.3894072820984
+  }
+ },
+ "frames": 300
+}

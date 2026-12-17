@@ -1,0 +1,109 @@
+# Chain 920, q1475: In how many states did employment in nonresidential building construction grow 25% or more from 2012 to 2023, and where the most?
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:52:52Z
+# Careful: The Census Bureau's County Business Patterns, nonresidential building construction (NAICS 2362): employment by state (and the District of Columbia). A state counts when its 2023 employment is 25% or more above its 2012 employment. The table does not say what was built.
+# census_cbp_construction_annual: Retrieved: 20261126T114852Z (UTC) by warehouse/connectors/census_cbp_construction.py; the latest file retrieved 2026-10-24T00:25:35Z
+# census_cbp_construction_annual: Source: census:cbp_state_construction U.S. Census Bureau, County Business Patterns, state files, https://www2.census.gov/programs-surveys/cbp/datasets/
+# census_cbp_construction_annual: File holds 3672 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+census_cbp_construction_annual,census_cbp_2362:ak,employment,2012-01-01T00:00:00Z,4234.0,"Alaska: nonresidential building construction employment, 2012",ak 2012
+census_cbp_construction_annual,census_cbp_2362:ak,employment,2023-01-01T00:00:00Z,3480.0,"Alaska: nonresidential building construction employment, 2023",ak 2023
+census_cbp_construction_annual,census_cbp_2362:al,employment,2012-01-01T00:00:00Z,13850.0,"Alabama: nonresidential building construction employment, 2012",al 2012
+census_cbp_construction_annual,census_cbp_2362:al,employment,2023-01-01T00:00:00Z,15192.0,"Alabama: nonresidential building construction employment, 2023",al 2023
+census_cbp_construction_annual,census_cbp_2362:ar,employment,2012-01-01T00:00:00Z,5651.0,"Arkansas: nonresidential building construction employment, 2012",ar 2012
+census_cbp_construction_annual,census_cbp_2362:ar,employment,2023-01-01T00:00:00Z,6386.0,"Arkansas: nonresidential building construction employment, 2023",ar 2023
+census_cbp_construction_annual,census_cbp_2362:az,employment,2012-01-01T00:00:00Z,8665.0,"Arizona: nonresidential building construction employment, 2012",az 2012
+census_cbp_construction_annual,census_cbp_2362:az,employment,2023-01-01T00:00:00Z,17805.0,"Arizona: nonresidential building construction employment, 2023",az 2023
+census_cbp_construction_annual,census_cbp_2362:ca,employment,2012-01-01T00:00:00Z,57864.0,"California: nonresidential building construction employment, 2012",ca 2012
+census_cbp_construction_annual,census_cbp_2362:ca,employment,2023-01-01T00:00:00Z,81838.0,"California: nonresidential building construction employment, 2023",ca 2023
+census_cbp_construction_annual,census_cbp_2362:co,employment,2012-01-01T00:00:00Z,10983.0,"Colorado: nonresidential building construction employment, 2012",co 2012
+census_cbp_construction_annual,census_cbp_2362:co,employment,2023-01-01T00:00:00Z,18691.0,"Colorado: nonresidential building construction employment, 2023",co 2023
+census_cbp_construction_annual,census_cbp_2362:ct,employment,2012-01-01T00:00:00Z,4397.0,"Connecticut: nonresidential building construction employment, 2012",ct 2012
+census_cbp_construction_annual,census_cbp_2362:ct,employment,2023-01-01T00:00:00Z,5685.0,"Connecticut: nonresidential building construction employment, 2023",ct 2023
+census_cbp_construction_annual,census_cbp_2362:dc,employment,2012-01-01T00:00:00Z,1559.0,"the District of Columbia: nonresidential building construction employment, 2012",dc 2012
+census_cbp_construction_annual,census_cbp_2362:dc,employment,2023-01-01T00:00:00Z,1199.0,"the District of Columbia: nonresidential building construction employment, 2023",dc 2023
+census_cbp_construction_annual,census_cbp_2362:de,employment,2012-01-01T00:00:00Z,1353.0,"Delaware: nonresidential building construction employment, 2012",de 2012
+census_cbp_construction_annual,census_cbp_2362:de,employment,2023-01-01T00:00:00Z,1170.0,"Delaware: nonresidential building construction employment, 2023",de 2023
+census_cbp_construction_annual,census_cbp_2362:fl,employment,2012-01-01T00:00:00Z,22595.0,"Florida: nonresidential building construction employment, 2012",fl 2012
+census_cbp_construction_annual,census_cbp_2362:fl,employment,2023-01-01T00:00:00Z,40773.0,"Florida: nonresidential building construction employment, 2023",fl 2023
+census_cbp_construction_annual,census_cbp_2362:ga,employment,2012-01-01T00:00:00Z,16802.0,"Georgia: nonresidential building construction employment, 2012",ga 2012
+census_cbp_construction_annual,census_cbp_2362:ga,employment,2023-01-01T00:00:00Z,23117.0,"Georgia: nonresidential building construction employment, 2023",ga 2023
+census_cbp_construction_annual,census_cbp_2362:hi,employment,2012-01-01T00:00:00Z,3887.0,"Hawaii: nonresidential building construction employment, 2012",hi 2012
+census_cbp_construction_annual,census_cbp_2362:hi,employment,2023-01-01T00:00:00Z,4933.0,"Hawaii: nonresidential building construction employment, 2023",hi 2023
+census_cbp_construction_annual,census_cbp_2362:ia,employment,2012-01-01T00:00:00Z,7552.0,"Iowa: nonresidential building construction employment, 2012",ia 2012
+census_cbp_construction_annual,census_cbp_2362:ia,employment,2023-01-01T00:00:00Z,9240.0,"Iowa: nonresidential building construction employment, 2023",ia 2023
+census_cbp_construction_annual,census_cbp_2362:id,employment,2012-01-01T00:00:00Z,2834.0,"Idaho: nonresidential building construction employment, 2012",id 2012
+census_cbp_construction_annual,census_cbp_2362:id,employment,2023-01-01T00:00:00Z,4848.0,"Idaho: nonresidential building construction employment, 2023",id 2023
+census_cbp_construction_annual,census_cbp_2362:il,employment,2012-01-01T00:00:00Z,17717.0,"Illinois: nonresidential building construction employment, 2012",il 2012
+census_cbp_construction_annual,census_cbp_2362:il,employment,2023-01-01T00:00:00Z,23420.0,"Illinois: nonresidential building construction employment, 2023",il 2023
+census_cbp_construction_annual,census_cbp_2362:in,employment,2012-01-01T00:00:00Z,13519.0,"Indiana: nonresidential building construction employment, 2012",in 2012
+census_cbp_construction_annual,census_cbp_2362:in,employment,2023-01-01T00:00:00Z,17547.0,"Indiana: nonresidential building construction employment, 2023",in 2023
+census_cbp_construction_annual,census_cbp_2362:ks,employment,2012-01-01T00:00:00Z,4833.0,"Kansas: nonresidential building construction employment, 2012",ks 2012
+census_cbp_construction_annual,census_cbp_2362:ks,employment,2023-01-01T00:00:00Z,7034.0,"Kansas: nonresidential building construction employment, 2023",ks 2023
+census_cbp_construction_annual,census_cbp_2362:ky,employment,2012-01-01T00:00:00Z,6495.0,"Kentucky: nonresidential building construction employment, 2012",ky 2012
+census_cbp_construction_annual,census_cbp_2362:ky,employment,2023-01-01T00:00:00Z,8341.0,"Kentucky: nonresidential building construction employment, 2023",ky 2023
+census_cbp_construction_annual,census_cbp_2362:la,employment,2012-01-01T00:00:00Z,12285.0,"Louisiana: nonresidential building construction employment, 2012",la 2012
+census_cbp_construction_annual,census_cbp_2362:la,employment,2023-01-01T00:00:00Z,11095.0,"Louisiana: nonresidential building construction employment, 2023",la 2023
+census_cbp_construction_annual,census_cbp_2362:ma,employment,2012-01-01T00:00:00Z,8946.0,"Massachusetts: nonresidential building construction employment, 2012",ma 2012
+census_cbp_construction_annual,census_cbp_2362:ma,employment,2023-01-01T00:00:00Z,14932.0,"Massachusetts: nonresidential building construction employment, 2023",ma 2023
+census_cbp_construction_annual,census_cbp_2362:md,employment,2012-01-01T00:00:00Z,10777.0,"Maryland: nonresidential building construction employment, 2012",md 2012
+census_cbp_construction_annual,census_cbp_2362:md,employment,2023-01-01T00:00:00Z,16347.0,"Maryland: nonresidential building construction employment, 2023",md 2023
+census_cbp_construction_annual,census_cbp_2362:me,employment,2012-01-01T00:00:00Z,1911.0,"Maine: nonresidential building construction employment, 2012",me 2012
+census_cbp_construction_annual,census_cbp_2362:me,employment,2023-01-01T00:00:00Z,1584.0,"Maine: nonresidential building construction employment, 2023",me 2023
+census_cbp_construction_annual,census_cbp_2362:mi,employment,2012-01-01T00:00:00Z,11088.0,"Michigan: nonresidential building construction employment, 2012",mi 2012
+census_cbp_construction_annual,census_cbp_2362:mi,employment,2023-01-01T00:00:00Z,21007.0,"Michigan: nonresidential building construction employment, 2023",mi 2023
+census_cbp_construction_annual,census_cbp_2362:mn,employment,2012-01-01T00:00:00Z,9731.0,"Minnesota: nonresidential building construction employment, 2012",mn 2012
+census_cbp_construction_annual,census_cbp_2362:mn,employment,2023-01-01T00:00:00Z,11996.0,"Minnesota: nonresidential building construction employment, 2023",mn 2023
+census_cbp_construction_annual,census_cbp_2362:mo,employment,2012-01-01T00:00:00Z,13798.0,"Missouri: nonresidential building construction employment, 2012",mo 2012
+census_cbp_construction_annual,census_cbp_2362:mo,employment,2023-01-01T00:00:00Z,19353.0,"Missouri: nonresidential building construction employment, 2023",mo 2023
+census_cbp_construction_annual,census_cbp_2362:ms,employment,2012-01-01T00:00:00Z,6383.0,"Mississippi: nonresidential building construction employment, 2012",ms 2012
+census_cbp_construction_annual,census_cbp_2362:ms,employment,2023-01-01T00:00:00Z,5496.0,"Mississippi: nonresidential building construction employment, 2023",ms 2023
+census_cbp_construction_annual,census_cbp_2362:mt,employment,2012-01-01T00:00:00Z,1998.0,"Montana: nonresidential building construction employment, 2012",mt 2012
+census_cbp_construction_annual,census_cbp_2362:mt,employment,2023-01-01T00:00:00Z,3085.0,"Montana: nonresidential building construction employment, 2023",mt 2023
+census_cbp_construction_annual,census_cbp_2362:nc,employment,2012-01-01T00:00:00Z,13426.0,"North Carolina: nonresidential building construction employment, 2012",nc 2012
+census_cbp_construction_annual,census_cbp_2362:nc,employment,2023-01-01T00:00:00Z,18272.0,"North Carolina: nonresidential building construction employment, 2023",nc 2023
+census_cbp_construction_annual,census_cbp_2362:nd,employment,2012-01-01T00:00:00Z,2538.0,"North Dakota: nonresidential building construction employment, 2012",nd 2012
+census_cbp_construction_annual,census_cbp_2362:nd,employment,2023-01-01T00:00:00Z,2191.0,"North Dakota: nonresidential building construction employment, 2023",nd 2023
+census_cbp_construction_annual,census_cbp_2362:ne,employment,2012-01-01T00:00:00Z,4111.0,"Nebraska: nonresidential building construction employment, 2012",ne 2012
+census_cbp_construction_annual,census_cbp_2362:ne,employment,2023-01-01T00:00:00Z,5886.0,"Nebraska: nonresidential building construction employment, 2023",ne 2023
+census_cbp_construction_annual,census_cbp_2362:nh,employment,2012-01-01T00:00:00Z,1973.0,"New Hampshire: nonresidential building construction employment, 2012",nh 2012
+census_cbp_construction_annual,census_cbp_2362:nh,employment,2023-01-01T00:00:00Z,2001.0,"New Hampshire: nonresidential building construction employment, 2023",nh 2023
+census_cbp_construction_annual,census_cbp_2362:nj,employment,2012-01-01T00:00:00Z,10685.0,"New Jersey: nonresidential building construction employment, 2012",nj 2012
+census_cbp_construction_annual,census_cbp_2362:nj,employment,2023-01-01T00:00:00Z,14146.0,"New Jersey: nonresidential building construction employment, 2023",nj 2023
+census_cbp_construction_annual,census_cbp_2362:nm,employment,2012-01-01T00:00:00Z,3834.0,"New Mexico: nonresidential building construction employment, 2012",nm 2012
+census_cbp_construction_annual,census_cbp_2362:nm,employment,2023-01-01T00:00:00Z,4896.0,"New Mexico: nonresidential building construction employment, 2023",nm 2023
+census_cbp_construction_annual,census_cbp_2362:nv,employment,2012-01-01T00:00:00Z,3659.0,"Nevada: nonresidential building construction employment, 2012",nv 2012
+census_cbp_construction_annual,census_cbp_2362:nv,employment,2023-01-01T00:00:00Z,7858.0,"Nevada: nonresidential building construction employment, 2023",nv 2023
+census_cbp_construction_annual,census_cbp_2362:ny,employment,2012-01-01T00:00:00Z,30037.0,"New York: nonresidential building construction employment, 2012",ny 2012
+census_cbp_construction_annual,census_cbp_2362:ny,employment,2023-01-01T00:00:00Z,35109.0,"New York: nonresidential building construction employment, 2023",ny 2023
+census_cbp_construction_annual,census_cbp_2362:oh,employment,2012-01-01T00:00:00Z,19124.0,"Ohio: nonresidential building construction employment, 2012",oh 2012
+census_cbp_construction_annual,census_cbp_2362:oh,employment,2023-01-01T00:00:00Z,24191.0,"Ohio: nonresidential building construction employment, 2023",oh 2023
+census_cbp_construction_annual,census_cbp_2362:ok,employment,2012-01-01T00:00:00Z,5746.0,"Oklahoma: nonresidential building construction employment, 2012",ok 2012
+census_cbp_construction_annual,census_cbp_2362:ok,employment,2023-01-01T00:00:00Z,8360.0,"Oklahoma: nonresidential building construction employment, 2023",ok 2023
+census_cbp_construction_annual,census_cbp_2362:or,employment,2012-01-01T00:00:00Z,5821.0,"Oregon: nonresidential building construction employment, 2012",or 2012
+census_cbp_construction_annual,census_cbp_2362:or,employment,2023-01-01T00:00:00Z,9353.0,"Oregon: nonresidential building construction employment, 2023",or 2023
+census_cbp_construction_annual,census_cbp_2362:pa,employment,2012-01-01T00:00:00Z,23826.0,"Pennsylvania: nonresidential building construction employment, 2012",pa 2012
+census_cbp_construction_annual,census_cbp_2362:pa,employment,2023-01-01T00:00:00Z,26604.0,"Pennsylvania: nonresidential building construction employment, 2023",pa 2023
+census_cbp_construction_annual,census_cbp_2362:ri,employment,2012-01-01T00:00:00Z,2001.0,"Rhode Island: nonresidential building construction employment, 2012",ri 2012
+census_cbp_construction_annual,census_cbp_2362:ri,employment,2023-01-01T00:00:00Z,2375.0,"Rhode Island: nonresidential building construction employment, 2023",ri 2023
+census_cbp_construction_annual,census_cbp_2362:sc,employment,2012-01-01T00:00:00Z,6432.0,"South Carolina: nonresidential building construction employment, 2012",sc 2012
+census_cbp_construction_annual,census_cbp_2362:sc,employment,2023-01-01T00:00:00Z,7894.0,"South Carolina: nonresidential building construction employment, 2023",sc 2023
+census_cbp_construction_annual,census_cbp_2362:sd,employment,2012-01-01T00:00:00Z,2469.0,"South Dakota: nonresidential building construction employment, 2012",sd 2012
+census_cbp_construction_annual,census_cbp_2362:sd,employment,2023-01-01T00:00:00Z,2817.0,"South Dakota: nonresidential building construction employment, 2023",sd 2023
+census_cbp_construction_annual,census_cbp_2362:tn,employment,2012-01-01T00:00:00Z,11786.0,"Tennessee: nonresidential building construction employment, 2012",tn 2012
+census_cbp_construction_annual,census_cbp_2362:tn,employment,2023-01-01T00:00:00Z,14007.0,"Tennessee: nonresidential building construction employment, 2023",tn 2023
+census_cbp_construction_annual,census_cbp_2362:tx,employment,2012-01-01T00:00:00Z,45135.0,"Texas: nonresidential building construction employment, 2012",tx 2012
+census_cbp_construction_annual,census_cbp_2362:tx,employment,2023-01-01T00:00:00Z,66104.0,"Texas: nonresidential building construction employment, 2023",tx 2023
+census_cbp_construction_annual,census_cbp_2362:ut,employment,2012-01-01T00:00:00Z,5357.0,"Utah: nonresidential building construction employment, 2012",ut 2012
+census_cbp_construction_annual,census_cbp_2362:ut,employment,2023-01-01T00:00:00Z,10269.0,"Utah: nonresidential building construction employment, 2023",ut 2023
+census_cbp_construction_annual,census_cbp_2362:va,employment,2012-01-01T00:00:00Z,14279.0,"Virginia: nonresidential building construction employment, 2012",va 2012
+census_cbp_construction_annual,census_cbp_2362:va,employment,2023-01-01T00:00:00Z,17952.0,"Virginia: nonresidential building construction employment, 2023",va 2023
+census_cbp_construction_annual,census_cbp_2362:vt,employment,2012-01-01T00:00:00Z,840.0,"Vermont: nonresidential building construction employment, 2012",vt 2012
+census_cbp_construction_annual,census_cbp_2362:vt,employment,2023-01-01T00:00:00Z,1372.0,"Vermont: nonresidential building construction employment, 2023",vt 2023
+census_cbp_construction_annual,census_cbp_2362:wa,employment,2012-01-01T00:00:00Z,11473.0,"Washington: nonresidential building construction employment, 2012",wa 2012
+census_cbp_construction_annual,census_cbp_2362:wa,employment,2023-01-01T00:00:00Z,19269.0,"Washington: nonresidential building construction employment, 2023",wa 2023
+census_cbp_construction_annual,census_cbp_2362:wi,employment,2012-01-01T00:00:00Z,11318.0,"Wisconsin: nonresidential building construction employment, 2012",wi 2012
+census_cbp_construction_annual,census_cbp_2362:wi,employment,2023-01-01T00:00:00Z,15939.0,"Wisconsin: nonresidential building construction employment, 2023",wi 2023
+census_cbp_construction_annual,census_cbp_2362:wv,employment,2012-01-01T00:00:00Z,2425.0,"West Virginia: nonresidential building construction employment, 2012",wv 2012
+census_cbp_construction_annual,census_cbp_2362:wv,employment,2023-01-01T00:00:00Z,2132.0,"West Virginia: nonresidential building construction employment, 2023",wv 2023
+census_cbp_construction_annual,census_cbp_2362:wy,employment,2012-01-01T00:00:00Z,1110.0,"Wyoming: nonresidential building construction employment, 2012",wy 2012
+census_cbp_construction_annual,census_cbp_2362:wy,employment,2023-01-01T00:00:00Z,1491.0,"Wyoming: nonresidential building construction employment, 2023",wy 2023

@@ -1,0 +1,234 @@
+{
+ "id": "hosting_power_revenue_run",
+ "kind": "run",
+ "title": "What America's data processing and hosting firms took in, against its electric power companies, each year from 2010 to 2024",
+ "titleLines": 3,
+ "source": "Revenue of each whole year, in dollars of that year, not adjusted for the season. Data processing and hosting is the Census Bureau's industry 518; electric power its industry 2211. The table holds electric power from 2010; its newest quarter is October to December 2024. Source: U.S. Census Bureau, Quarterly Services Survey, 2024 benchmark, via ERW (census_qss_utilities_hosting_quarterly).",
+ "x": [
+  "2010",
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2010"
+  },
+  {
+   "i": 2,
+   "label": "2012"
+  },
+  {
+   "i": 4,
+   "label": "2014"
+  },
+  {
+   "i": 6,
+   "label": "2016"
+  },
+  {
+   "i": 8,
+   "label": "2018"
+  },
+  {
+   "i": 10,
+   "label": "2020"
+  },
+  {
+   "i": 12,
+   "label": "2022"
+  },
+  {
+   "i": 14,
+   "label": "2024"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 600,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 150,
+   "label": "150"
+  },
+  {
+   "v": 300,
+   "label": "300"
+  },
+  {
+   "v": 450,
+   "label": "450"
+  },
+  {
+   "v": 600,
+   "label": "$600 bn"
+  }
+ ],
+ "series": [
+  {
+   "name": "Electric power companies",
+   "tone": "ink",
+   "values": [
+    428.463,
+    443.859,
+    430.08,
+    445.768,
+    470.714,
+    462.783,
+    459.924,
+    461.919,
+    470.858,
+    471.708,
+    460.08,
+    495.269,
+    562.399,
+    563.069,
+    579.266
+   ],
+   "nameI": 2
+  },
+  {
+   "name": "Data processing and hosting",
+   "tone": "cardinal",
+   "values": [
+    85.201,
+    95.168,
+    107.994,
+    116.292,
+    120.992,
+    130.825,
+    138.132,
+    157.477,
+    182.66,
+    201.552,
+    219.948,
+    271.238,
+    308.328,
+    329.628,
+    374.936
+   ],
+   "nameI": 8
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": " bn",
+  "series": 1,
+  "words": "data processing and hosting,"
+ },
+ "notes": [
+  {
+   "i": 14,
+   "dx": -8,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 1,
+   "anchor": "right",
+   "text": [
+    "$375 bn in 2024"
+   ]
+  },
+  {
+   "i": 14,
+   "dx": -8,
+   "dy": -10,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "$579 bn"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1453",
+  "revenue_usd_bn": {
+   "2010": {
+    "518": 85.201,
+    "2211": 428.463
+   },
+   "2011": {
+    "518": 95.168,
+    "2211": 443.859
+   },
+   "2012": {
+    "518": 107.994,
+    "2211": 430.08
+   },
+   "2013": {
+    "518": 116.292,
+    "2211": 445.768
+   },
+   "2014": {
+    "518": 120.992,
+    "2211": 470.714
+   },
+   "2015": {
+    "518": 130.825,
+    "2211": 462.783
+   },
+   "2016": {
+    "518": 138.132,
+    "2211": 459.924
+   },
+   "2017": {
+    "518": 157.477,
+    "2211": 461.919
+   },
+   "2018": {
+    "518": 182.66,
+    "2211": 470.858
+   },
+   "2019": {
+    "518": 201.552,
+    "2211": 471.708
+   },
+   "2020": {
+    "518": 219.948,
+    "2211": 460.08
+   },
+   "2021": {
+    "518": 271.238,
+    "2211": 495.269
+   },
+   "2022": {
+    "518": 308.328,
+    "2211": 562.399
+   },
+   "2023": {
+    "518": 329.628,
+    "2211": 563.069
+   },
+   "2024": {
+    "518": 374.936,
+    "2211": 579.266
+   }
+  }
+ },
+ "frames": 300
+}

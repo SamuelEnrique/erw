@@ -1,0 +1,27 @@
+# Chain 920, q1433: Of the small utilities filing EIA's short form, how many offered a time-based rate in 2025, against 2015?
+# Built by docs/state/c920/answers/build_bv.py, 2026-12-17T07:07:12Z
+# Careful: EIA's Form 861 short form, filed by the smaller utilities (most of them cooperatives and city utilities): utilities, by EIA's number, marking time-based programs (such as time-of-use or peak-time rates) as offered, against all short-form utilities that year. EIA gives no short-form file for 2019; the larger utilities file the long form and are not here.
+# eia861_short_form: Retrieved: 20261023T034323Z (UTC) by warehouse/connectors/eia861_short_form.py (the zips as saved by earlier runs)
+# eia861_short_form: Source: eia:eia861:short_form U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Short_Form_<year>.xlsx, Form EIA-861S), https://www.eia.gov/electricity/data/eia861/
+# eia861_short_form: File holds 44170 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861_short_form,eia861_sf:all,utilities,2015-01-01T00:00:00Z,1103.0,"short-form utilities, 2015",2015
+eia861_short_form,eia861_sf:all,utilities,2016-01-01T00:00:00Z,1106.0,"short-form utilities, 2016",2016
+eia861_short_form,eia861_sf:all,utilities,2017-01-01T00:00:00Z,1088.0,"short-form utilities, 2017",2017
+eia861_short_form,eia861_sf:all,utilities,2018-01-01T00:00:00Z,1094.0,"short-form utilities, 2018",2018
+eia861_short_form,eia861_sf:all,utilities,2020-01-01T00:00:00Z,1684.0,"short-form utilities, 2020",2020
+eia861_short_form,eia861_sf:all,utilities,2021-01-01T00:00:00Z,1685.0,"short-form utilities, 2021",2021
+eia861_short_form,eia861_sf:all,utilities,2022-01-01T00:00:00Z,1684.0,"short-form utilities, 2022",2022
+eia861_short_form,eia861_sf:all,utilities,2023-01-01T00:00:00Z,1675.0,"short-form utilities, 2023",2023
+eia861_short_form,eia861_sf:all,utilities,2024-01-01T00:00:00Z,1676.0,"short-form utilities, 2024",2024
+eia861_short_form,eia861_sf:all,utilities,2025-01-01T00:00:00Z,1666.0,"short-form utilities, 2025",2025
+eia861_short_form,eia861_sf:time_based,utilities,2015-01-01T00:00:00Z,26.0,"short-form utilities offering time-based programs, 2015",2015
+eia861_short_form,eia861_sf:time_based,utilities,2016-01-01T00:00:00Z,30.0,"short-form utilities offering time-based programs, 2016",2016
+eia861_short_form,eia861_sf:time_based,utilities,2017-01-01T00:00:00Z,26.0,"short-form utilities offering time-based programs, 2017",2017
+eia861_short_form,eia861_sf:time_based,utilities,2018-01-01T00:00:00Z,26.0,"short-form utilities offering time-based programs, 2018",2018
+eia861_short_form,eia861_sf:time_based,utilities,2020-01-01T00:00:00Z,101.0,"short-form utilities offering time-based programs, 2020",2020
+eia861_short_form,eia861_sf:time_based,utilities,2021-01-01T00:00:00Z,110.0,"short-form utilities offering time-based programs, 2021",2021
+eia861_short_form,eia861_sf:time_based,utilities,2022-01-01T00:00:00Z,111.0,"short-form utilities offering time-based programs, 2022",2022
+eia861_short_form,eia861_sf:time_based,utilities,2023-01-01T00:00:00Z,115.0,"short-form utilities offering time-based programs, 2023",2023
+eia861_short_form,eia861_sf:time_based,utilities,2024-01-01T00:00:00Z,111.0,"short-form utilities offering time-based programs, 2024",2024
+eia861_short_form,eia861_sf:time_based,utilities,2025-01-01T00:00:00Z,113.0,"short-form utilities offering time-based programs, 2025",2025

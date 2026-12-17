@@ -1,0 +1,50 @@
+# Chain 920, q1470: In which year did the most MW withdraw from the CAISO, ERCOT and SPP queues, and how much withdrew in 2025?
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:52:52Z
+# Careful: The ERW's summary of CAISO's and SPP's interconnection queues from their own snapshots of October 2026: MW of requests withdrawn, by the year of withdrawal the queues give. ERCOT's queue holds no withdrawals in the summary, so ERCOT is not counted and the question is answered for CAISO and SPP only. Full years run to 2025; 2026 runs to the snapshots. One snapshot a grid: a request that left the list before it is counted only by the date the queue gives.
+# iso_queue_snapshot_summary: Retrieved: 20261106T083533Z (UTC), computed from the tables held; no request was made.
+# iso_queue_snapshot_summary: Source: the ISOs' interconnection queues as gridstatus reads them (CAISO, ERCOT, SPP)
+# iso_queue_snapshot_summary: File holds 570 rows, one snapshot; the previous file held 1039 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2006-01-01T00:00:00Z,2041.0,"CAISO queue: MW withdrawn, 2006",caiso 2006
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2007-01-01T00:00:00Z,6154.6,"CAISO queue: MW withdrawn, 2007",caiso 2007
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2008-01-01T00:00:00Z,44471.45,"CAISO queue: MW withdrawn, 2008",caiso 2008
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2009-01-01T00:00:00Z,14678.0,"CAISO queue: MW withdrawn, 2009",caiso 2009
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2010-01-01T00:00:00Z,15274.043,"CAISO queue: MW withdrawn, 2010",caiso 2010
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2011-01-01T00:00:00Z,29018.23,"CAISO queue: MW withdrawn, 2011",caiso 2011
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2012-01-01T00:00:00Z,29816.11,"CAISO queue: MW withdrawn, 2012",caiso 2012
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2013-01-01T00:00:00Z,14191.36,"CAISO queue: MW withdrawn, 2013",caiso 2013
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2014-01-01T00:00:00Z,9560.54,"CAISO queue: MW withdrawn, 2014",caiso 2014
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2015-01-01T00:00:00Z,12681.87,"CAISO queue: MW withdrawn, 2015",caiso 2015
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2016-01-01T00:00:00Z,10379.474,"CAISO queue: MW withdrawn, 2016",caiso 2016
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2017-01-01T00:00:00Z,17488.878,"CAISO queue: MW withdrawn, 2017",caiso 2017
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2018-01-01T00:00:00Z,8444.466,"CAISO queue: MW withdrawn, 2018",caiso 2018
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2019-01-01T00:00:00Z,25909.029,"CAISO queue: MW withdrawn, 2019",caiso 2019
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2020-01-01T00:00:00Z,26600.6,"CAISO queue: MW withdrawn, 2020",caiso 2020
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2021-01-01T00:00:00Z,26715.027,"CAISO queue: MW withdrawn, 2021",caiso 2021
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2022-01-01T00:00:00Z,23999.239,"CAISO queue: MW withdrawn, 2022",caiso 2022
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2023-01-01T00:00:00Z,15062.3,"CAISO queue: MW withdrawn, 2023",caiso 2023
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2024-01-01T00:00:00Z,10831.259,"CAISO queue: MW withdrawn, 2024",caiso 2024
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2025-01-01T00:00:00Z,15082.9,"CAISO queue: MW withdrawn, 2025",caiso 2025
+iso_queue_snapshot_summary,iso_queue:caiso,withdrawn_mw,2026-01-01T00:00:00Z,13429.2,"CAISO queue: MW withdrawn, 2026",caiso 2026
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2002-01-01T00:00:00Z,200.0,"SPP queue: MW withdrawn, 2002",spp 2002
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2004-01-01T00:00:00Z,2767.0,"SPP queue: MW withdrawn, 2004",spp 2004
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2005-01-01T00:00:00Z,658.0,"SPP queue: MW withdrawn, 2005",spp 2005
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2006-01-01T00:00:00Z,620.0,"SPP queue: MW withdrawn, 2006",spp 2006
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2009-01-01T00:00:00Z,237.0,"SPP queue: MW withdrawn, 2009",spp 2009
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2010-01-01T00:00:00Z,857.0,"SPP queue: MW withdrawn, 2010",spp 2010
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2011-01-01T00:00:00Z,5447.2,"SPP queue: MW withdrawn, 2011",spp 2011
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2012-01-01T00:00:00Z,5520.7,"SPP queue: MW withdrawn, 2012",spp 2012
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2013-01-01T00:00:00Z,4320.9,"SPP queue: MW withdrawn, 2013",spp 2013
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2014-01-01T00:00:00Z,7718.4,"SPP queue: MW withdrawn, 2014",spp 2014
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2015-01-01T00:00:00Z,8516.93,"SPP queue: MW withdrawn, 2015",spp 2015
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2016-01-01T00:00:00Z,9220.6,"SPP queue: MW withdrawn, 2016",spp 2016
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2017-01-01T00:00:00Z,8042.7,"SPP queue: MW withdrawn, 2017",spp 2017
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2018-01-01T00:00:00Z,11878.3,"SPP queue: MW withdrawn, 2018",spp 2018
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2019-01-01T00:00:00Z,6282.59,"SPP queue: MW withdrawn, 2019",spp 2019
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2020-01-01T00:00:00Z,11303.325,"SPP queue: MW withdrawn, 2020",spp 2020
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2021-01-01T00:00:00Z,7333.0,"SPP queue: MW withdrawn, 2021",spp 2021
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2022-01-01T00:00:00Z,24075.312,"SPP queue: MW withdrawn, 2022",spp 2022
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2023-01-01T00:00:00Z,52876.54,"SPP queue: MW withdrawn, 2023",spp 2023
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2024-01-01T00:00:00Z,28130.74,"SPP queue: MW withdrawn, 2024",spp 2024
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2025-01-01T00:00:00Z,65089.434,"SPP queue: MW withdrawn, 2025",spp 2025
+iso_queue_snapshot_summary,iso_queue:spp,withdrawn_mw,2026-01-01T00:00:00Z,32911.654,"SPP queue: MW withdrawn, 2026",spp 2026

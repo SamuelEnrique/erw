@@ -1,0 +1,311 @@
+# Chain 920, q1451: In how many states was the utilities' summed winter peak demand above their summed summer peak in 2025, against 2015?
+# Built by docs/state/c920/answers/build_bw.py, 2026-12-17T07:21:43Z
+# Careful: EIA-861 operational data: each utility's own winter and summer peak demand (MW), summed over the utilities of each state. Each utility peaks at its own hour, so a sum is not the state's peak at one moment, and a utility serving several states reports by state. A state counts when the winter sum is above the summer sum. 50 of the 51 hold figures in 2025.
+# eia861_operational_data: Retrieved: 20261023T043123Z (UTC) by warehouse/connectors/eia861_operations.py (the zips as saved by earlier runs)
+# eia861_operational_data: Source: eia:eia861:operational_data U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Operational_Data_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_operational_data: File holds 367768 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861_operational_data,eia861_op:sum:AK,winter_peak_demand,2015-01-01T00:00:00Z,1356.3,"Alaska: winter_peak_demand summed over utilities, 2015",AK 2015
+eia861_operational_data,eia861_op:sum:AK,winter_peak_demand,2020-01-01T00:00:00Z,1149.1,"Alaska: winter_peak_demand summed over utilities, 2020",AK 2020
+eia861_operational_data,eia861_op:sum:AK,winter_peak_demand,2025-01-01T00:00:00Z,1047.9,"Alaska: winter_peak_demand summed over utilities, 2025",AK 2025
+eia861_operational_data,eia861_op:sum:AK,summer_peak_demand,2015-01-01T00:00:00Z,1065.2,"Alaska: summer_peak_demand summed over utilities, 2015",AK 2015
+eia861_operational_data,eia861_op:sum:AK,summer_peak_demand,2020-01-01T00:00:00Z,786.7,"Alaska: summer_peak_demand summed over utilities, 2020",AK 2020
+eia861_operational_data,eia861_op:sum:AK,summer_peak_demand,2025-01-01T00:00:00Z,836.4,"Alaska: summer_peak_demand summed over utilities, 2025",AK 2025
+eia861_operational_data,eia861_op:sum:AL,winter_peak_demand,2015-01-01T00:00:00Z,22774.2,"Alabama: winter_peak_demand summed over utilities, 2015",AL 2015
+eia861_operational_data,eia861_op:sum:AL,winter_peak_demand,2020-01-01T00:00:00Z,18841.2,"Alabama: winter_peak_demand summed over utilities, 2020",AL 2020
+eia861_operational_data,eia861_op:sum:AL,winter_peak_demand,2025-01-01T00:00:00Z,26295.1,"Alabama: winter_peak_demand summed over utilities, 2025",AL 2025
+eia861_operational_data,eia861_op:sum:AL,summer_peak_demand,2015-01-01T00:00:00Z,20029.0,"Alabama: summer_peak_demand summed over utilities, 2015",AL 2015
+eia861_operational_data,eia861_op:sum:AL,summer_peak_demand,2020-01-01T00:00:00Z,19082.1,"Alabama: summer_peak_demand summed over utilities, 2020",AL 2020
+eia861_operational_data,eia861_op:sum:AL,summer_peak_demand,2025-01-01T00:00:00Z,22720.3,"Alabama: summer_peak_demand summed over utilities, 2025",AL 2025
+eia861_operational_data,eia861_op:sum:AR,winter_peak_demand,2015-01-01T00:00:00Z,11990.4,"Arkansas: winter_peak_demand summed over utilities, 2015",AR 2015
+eia861_operational_data,eia861_op:sum:AR,winter_peak_demand,2020-01-01T00:00:00Z,9904.0,"Arkansas: winter_peak_demand summed over utilities, 2020",AR 2020
+eia861_operational_data,eia861_op:sum:AR,winter_peak_demand,2025-01-01T00:00:00Z,12992.5,"Arkansas: winter_peak_demand summed over utilities, 2025",AR 2025
+eia861_operational_data,eia861_op:sum:AR,summer_peak_demand,2015-01-01T00:00:00Z,12827.4,"Arkansas: summer_peak_demand summed over utilities, 2015",AR 2015
+eia861_operational_data,eia861_op:sum:AR,summer_peak_demand,2020-01-01T00:00:00Z,12306.3,"Arkansas: summer_peak_demand summed over utilities, 2020",AR 2020
+eia861_operational_data,eia861_op:sum:AR,summer_peak_demand,2025-01-01T00:00:00Z,14300.0,"Arkansas: summer_peak_demand summed over utilities, 2025",AR 2025
+eia861_operational_data,eia861_op:sum:AZ,winter_peak_demand,2015-01-01T00:00:00Z,11481.300000000001,"Arizona: winter_peak_demand summed over utilities, 2015",AZ 2015
+eia861_operational_data,eia861_op:sum:AZ,winter_peak_demand,2020-01-01T00:00:00Z,14380.0,"Arizona: winter_peak_demand summed over utilities, 2020",AZ 2020
+eia861_operational_data,eia861_op:sum:AZ,winter_peak_demand,2025-01-01T00:00:00Z,14488.4,"Arizona: winter_peak_demand summed over utilities, 2025",AZ 2025
+eia861_operational_data,eia861_op:sum:AZ,summer_peak_demand,2015-01-01T00:00:00Z,19559.9,"Arizona: summer_peak_demand summed over utilities, 2015",AZ 2015
+eia861_operational_data,eia861_op:sum:AZ,summer_peak_demand,2020-01-01T00:00:00Z,21671.100000000002,"Arizona: summer_peak_demand summed over utilities, 2020",AZ 2020
+eia861_operational_data,eia861_op:sum:AZ,summer_peak_demand,2025-01-01T00:00:00Z,24140.5,"Arizona: summer_peak_demand summed over utilities, 2025",AZ 2025
+eia861_operational_data,eia861_op:sum:CA,winter_peak_demand,2015-01-01T00:00:00Z,46403.0,"California: winter_peak_demand summed over utilities, 2015",CA 2015
+eia861_operational_data,eia861_op:sum:CA,winter_peak_demand,2020-01-01T00:00:00Z,52427.8,"California: winter_peak_demand summed over utilities, 2020",CA 2020
+eia861_operational_data,eia861_op:sum:CA,winter_peak_demand,2025-01-01T00:00:00Z,52332.8,"California: winter_peak_demand summed over utilities, 2025",CA 2025
+eia861_operational_data,eia861_op:sum:CA,summer_peak_demand,2015-01-01T00:00:00Z,66775.40000000001,"California: summer_peak_demand summed over utilities, 2015",CA 2015
+eia861_operational_data,eia861_op:sum:CA,summer_peak_demand,2020-01-01T00:00:00Z,78447.3,"California: summer_peak_demand summed over utilities, 2020",CA 2020
+eia861_operational_data,eia861_op:sum:CA,summer_peak_demand,2025-01-01T00:00:00Z,76587.3,"California: summer_peak_demand summed over utilities, 2025",CA 2025
+eia861_operational_data,eia861_op:sum:CO,winter_peak_demand,2015-01-01T00:00:00Z,16951.9,"Colorado: winter_peak_demand summed over utilities, 2015",CO 2015
+eia861_operational_data,eia861_op:sum:CO,winter_peak_demand,2020-01-01T00:00:00Z,16774.6,"Colorado: winter_peak_demand summed over utilities, 2020",CO 2020
+eia861_operational_data,eia861_op:sum:CO,winter_peak_demand,2025-01-01T00:00:00Z,17566.6,"Colorado: winter_peak_demand summed over utilities, 2025",CO 2025
+eia861_operational_data,eia861_op:sum:CO,summer_peak_demand,2015-01-01T00:00:00Z,19422.6,"Colorado: summer_peak_demand summed over utilities, 2015",CO 2015
+eia861_operational_data,eia861_op:sum:CO,summer_peak_demand,2020-01-01T00:00:00Z,21380.0,"Colorado: summer_peak_demand summed over utilities, 2020",CO 2020
+eia861_operational_data,eia861_op:sum:CO,summer_peak_demand,2025-01-01T00:00:00Z,21550.5,"Colorado: summer_peak_demand summed over utilities, 2025",CO 2025
+eia861_operational_data,eia861_op:sum:CT,winter_peak_demand,2015-01-01T00:00:00Z,6053.8,"Connecticut: winter_peak_demand summed over utilities, 2015",CT 2015
+eia861_operational_data,eia861_op:sum:CT,winter_peak_demand,2020-01-01T00:00:00Z,5144.9,"Connecticut: winter_peak_demand summed over utilities, 2020",CT 2020
+eia861_operational_data,eia861_op:sum:CT,winter_peak_demand,2025-01-01T00:00:00Z,6807.0,"Connecticut: winter_peak_demand summed over utilities, 2025",CT 2025
+eia861_operational_data,eia861_op:sum:CT,summer_peak_demand,2015-01-01T00:00:00Z,7387.9,"Connecticut: summer_peak_demand summed over utilities, 2015",CT 2015
+eia861_operational_data,eia861_op:sum:CT,summer_peak_demand,2020-01-01T00:00:00Z,7484.3,"Connecticut: summer_peak_demand summed over utilities, 2020",CT 2020
+eia861_operational_data,eia861_op:sum:CT,summer_peak_demand,2025-01-01T00:00:00Z,9100.199999999999,"Connecticut: summer_peak_demand summed over utilities, 2025",CT 2025
+eia861_operational_data,eia861_op:sum:DC,winter_peak_demand,2015-01-01T00:00:00Z,6155.3,"the District of Columbia: winter_peak_demand summed over utilities, 2015",DC 2015
+eia861_operational_data,eia861_op:sum:DC,winter_peak_demand,2020-01-01T00:00:00Z,4379.3,"the District of Columbia: winter_peak_demand summed over utilities, 2020",DC 2020
+eia861_operational_data,eia861_op:sum:DC,winter_peak_demand,2025-01-01T00:00:00Z,4762.5,"the District of Columbia: winter_peak_demand summed over utilities, 2025",DC 2025
+eia861_operational_data,eia861_op:sum:DC,summer_peak_demand,2015-01-01T00:00:00Z,5616.5,"the District of Columbia: summer_peak_demand summed over utilities, 2015",DC 2015
+eia861_operational_data,eia861_op:sum:DC,summer_peak_demand,2020-01-01T00:00:00Z,5395.7,"the District of Columbia: summer_peak_demand summed over utilities, 2020",DC 2020
+eia861_operational_data,eia861_op:sum:DC,summer_peak_demand,2025-01-01T00:00:00Z,5178.0,"the District of Columbia: summer_peak_demand summed over utilities, 2025",DC 2025
+eia861_operational_data,eia861_op:sum:DE,winter_peak_demand,2015-01-01T00:00:00Z,4770.5,"Delaware: winter_peak_demand summed over utilities, 2015",DE 2015
+eia861_operational_data,eia861_op:sum:DE,winter_peak_demand,2020-01-01T00:00:00Z,3703.8,"Delaware: winter_peak_demand summed over utilities, 2020",DE 2020
+eia861_operational_data,eia861_op:sum:DE,winter_peak_demand,2025-01-01T00:00:00Z,4842.7,"Delaware: winter_peak_demand summed over utilities, 2025",DE 2025
+eia861_operational_data,eia861_op:sum:DE,summer_peak_demand,2015-01-01T00:00:00Z,4565.900000000001,"Delaware: summer_peak_demand summed over utilities, 2015",DE 2015
+eia861_operational_data,eia861_op:sum:DE,summer_peak_demand,2020-01-01T00:00:00Z,4796.1,"Delaware: summer_peak_demand summed over utilities, 2020",DE 2020
+eia861_operational_data,eia861_op:sum:DE,summer_peak_demand,2025-01-01T00:00:00Z,4973.3,"Delaware: summer_peak_demand summed over utilities, 2025",DE 2025
+eia861_operational_data,eia861_op:sum:FL,winter_peak_demand,2015-01-01T00:00:00Z,53496.0,"Florida: winter_peak_demand summed over utilities, 2015",FL 2015
+eia861_operational_data,eia861_op:sum:FL,winter_peak_demand,2020-01-01T00:00:00Z,48318.1,"Florida: winter_peak_demand summed over utilities, 2020",FL 2020
+eia861_operational_data,eia861_op:sum:FL,winter_peak_demand,2025-01-01T00:00:00Z,54009.4,"Florida: winter_peak_demand summed over utilities, 2025",FL 2025
+eia861_operational_data,eia861_op:sum:FL,summer_peak_demand,2015-01-01T00:00:00Z,55016.4,"Florida: summer_peak_demand summed over utilities, 2015",FL 2015
+eia861_operational_data,eia861_op:sum:FL,summer_peak_demand,2020-01-01T00:00:00Z,58121.0,"Florida: summer_peak_demand summed over utilities, 2020",FL 2020
+eia861_operational_data,eia861_op:sum:FL,summer_peak_demand,2025-01-01T00:00:00Z,62811.4,"Florida: summer_peak_demand summed over utilities, 2025",FL 2025
+eia861_operational_data,eia861_op:sum:GA,winter_peak_demand,2015-01-01T00:00:00Z,48281.7,"Georgia: winter_peak_demand summed over utilities, 2015",GA 2015
+eia861_operational_data,eia861_op:sum:GA,winter_peak_demand,2020-01-01T00:00:00Z,42681.2,"Georgia: winter_peak_demand summed over utilities, 2020",GA 2020
+eia861_operational_data,eia861_op:sum:GA,winter_peak_demand,2025-01-01T00:00:00Z,52424.700000000004,"Georgia: winter_peak_demand summed over utilities, 2025",GA 2025
+eia861_operational_data,eia861_op:sum:GA,summer_peak_demand,2015-01-01T00:00:00Z,48579.9,"Georgia: summer_peak_demand summed over utilities, 2015",GA 2015
+eia861_operational_data,eia861_op:sum:GA,summer_peak_demand,2020-01-01T00:00:00Z,49425.3,"Georgia: summer_peak_demand summed over utilities, 2020",GA 2020
+eia861_operational_data,eia861_op:sum:GA,summer_peak_demand,2025-01-01T00:00:00Z,54945.0,"Georgia: summer_peak_demand summed over utilities, 2025",GA 2025
+eia861_operational_data,eia861_op:sum:HI,winter_peak_demand,2015-01-01T00:00:00Z,1497.8,"Hawaii: winter_peak_demand summed over utilities, 2015",HI 2015
+eia861_operational_data,eia861_op:sum:HI,winter_peak_demand,2020-01-01T00:00:00Z,1552.1,"Hawaii: winter_peak_demand summed over utilities, 2020",HI 2020
+eia861_operational_data,eia861_op:sum:HI,winter_peak_demand,2025-01-01T00:00:00Z,1449.1,"Hawaii: winter_peak_demand summed over utilities, 2025",HI 2025
+eia861_operational_data,eia861_op:sum:HI,summer_peak_demand,2015-01-01T00:00:00Z,1658.6,"Hawaii: summer_peak_demand summed over utilities, 2015",HI 2015
+eia861_operational_data,eia861_op:sum:HI,summer_peak_demand,2020-01-01T00:00:00Z,1485.2,"Hawaii: summer_peak_demand summed over utilities, 2020",HI 2020
+eia861_operational_data,eia861_op:sum:HI,summer_peak_demand,2025-01-01T00:00:00Z,1523.7,"Hawaii: summer_peak_demand summed over utilities, 2025",HI 2025
+eia861_operational_data,eia861_op:sum:IA,winter_peak_demand,2015-01-01T00:00:00Z,9495.3,"Iowa: winter_peak_demand summed over utilities, 2015",IA 2015
+eia861_operational_data,eia861_op:sum:IA,winter_peak_demand,2020-01-01T00:00:00Z,8789.9,"Iowa: winter_peak_demand summed over utilities, 2020",IA 2020
+eia861_operational_data,eia861_op:sum:IA,winter_peak_demand,2025-01-01T00:00:00Z,9958.6,"Iowa: winter_peak_demand summed over utilities, 2025",IA 2025
+eia861_operational_data,eia861_op:sum:IA,summer_peak_demand,2015-01-01T00:00:00Z,10943.7,"Iowa: summer_peak_demand summed over utilities, 2015",IA 2015
+eia861_operational_data,eia861_op:sum:IA,summer_peak_demand,2020-01-01T00:00:00Z,10542.1,"Iowa: summer_peak_demand summed over utilities, 2020",IA 2020
+eia861_operational_data,eia861_op:sum:IA,summer_peak_demand,2025-01-01T00:00:00Z,11266.3,"Iowa: summer_peak_demand summed over utilities, 2025",IA 2025
+eia861_operational_data,eia861_op:sum:ID,winter_peak_demand,2015-01-01T00:00:00Z,2758.4,"Idaho: winter_peak_demand summed over utilities, 2015",ID 2015
+eia861_operational_data,eia861_op:sum:ID,winter_peak_demand,2020-01-01T00:00:00Z,2734.2,"Idaho: winter_peak_demand summed over utilities, 2020",ID 2020
+eia861_operational_data,eia861_op:sum:ID,winter_peak_demand,2025-01-01T00:00:00Z,3311.6,"Idaho: winter_peak_demand summed over utilities, 2025",ID 2025
+eia861_operational_data,eia861_op:sum:ID,summer_peak_demand,2015-01-01T00:00:00Z,3934.6,"Idaho: summer_peak_demand summed over utilities, 2015",ID 2015
+eia861_operational_data,eia861_op:sum:ID,summer_peak_demand,2020-01-01T00:00:00Z,3883.7999999999997,"Idaho: summer_peak_demand summed over utilities, 2020",ID 2020
+eia861_operational_data,eia861_op:sum:ID,summer_peak_demand,2025-01-01T00:00:00Z,4217.0,"Idaho: summer_peak_demand summed over utilities, 2025",ID 2025
+eia861_operational_data,eia861_op:sum:IL,winter_peak_demand,2015-01-01T00:00:00Z,22768.4,"Illinois: winter_peak_demand summed over utilities, 2015",IL 2015
+eia861_operational_data,eia861_op:sum:IL,winter_peak_demand,2020-01-01T00:00:00Z,21075.0,"Illinois: winter_peak_demand summed over utilities, 2020",IL 2020
+eia861_operational_data,eia861_op:sum:IL,winter_peak_demand,2025-01-01T00:00:00Z,22359.1,"Illinois: winter_peak_demand summed over utilities, 2025",IL 2025
+eia861_operational_data,eia861_op:sum:IL,summer_peak_demand,2015-01-01T00:00:00Z,27435.1,"Illinois: summer_peak_demand summed over utilities, 2015",IL 2015
+eia861_operational_data,eia861_op:sum:IL,summer_peak_demand,2020-01-01T00:00:00Z,28900.8,"Illinois: summer_peak_demand summed over utilities, 2020",IL 2020
+eia861_operational_data,eia861_op:sum:IL,summer_peak_demand,2025-01-01T00:00:00Z,29162.199999999997,"Illinois: summer_peak_demand summed over utilities, 2025",IL 2025
+eia861_operational_data,eia861_op:sum:IN,winter_peak_demand,2015-01-01T00:00:00Z,24409.6,"Indiana: winter_peak_demand summed over utilities, 2015",IN 2015
+eia861_operational_data,eia861_op:sum:IN,winter_peak_demand,2020-01-01T00:00:00Z,21105.600000000002,"Indiana: winter_peak_demand summed over utilities, 2020",IN 2020
+eia861_operational_data,eia861_op:sum:IN,winter_peak_demand,2025-01-01T00:00:00Z,23966.7,"Indiana: winter_peak_demand summed over utilities, 2025",IN 2025
+eia861_operational_data,eia861_op:sum:IN,summer_peak_demand,2015-01-01T00:00:00Z,25164.100000000002,"Indiana: summer_peak_demand summed over utilities, 2015",IN 2015
+eia861_operational_data,eia861_op:sum:IN,summer_peak_demand,2020-01-01T00:00:00Z,24660.2,"Indiana: summer_peak_demand summed over utilities, 2020",IN 2020
+eia861_operational_data,eia861_op:sum:IN,summer_peak_demand,2025-01-01T00:00:00Z,25865.6,"Indiana: summer_peak_demand summed over utilities, 2025",IN 2025
+eia861_operational_data,eia861_op:sum:KS,winter_peak_demand,2015-01-01T00:00:00Z,6873.0,"Kansas: winter_peak_demand summed over utilities, 2015",KS 2015
+eia861_operational_data,eia861_op:sum:KS,winter_peak_demand,2020-01-01T00:00:00Z,5948.8,"Kansas: winter_peak_demand summed over utilities, 2020",KS 2020
+eia861_operational_data,eia861_op:sum:KS,winter_peak_demand,2025-01-01T00:00:00Z,6893.0,"Kansas: winter_peak_demand summed over utilities, 2025",KS 2025
+eia861_operational_data,eia861_op:sum:KS,summer_peak_demand,2015-01-01T00:00:00Z,9534.1,"Kansas: summer_peak_demand summed over utilities, 2015",KS 2015
+eia861_operational_data,eia861_op:sum:KS,summer_peak_demand,2020-01-01T00:00:00Z,8423.4,"Kansas: summer_peak_demand summed over utilities, 2020",KS 2020
+eia861_operational_data,eia861_op:sum:KS,summer_peak_demand,2025-01-01T00:00:00Z,9037.6,"Kansas: summer_peak_demand summed over utilities, 2025",KS 2025
+eia861_operational_data,eia861_op:sum:KY,winter_peak_demand,2015-01-01T00:00:00Z,19491.7,"Kentucky: winter_peak_demand summed over utilities, 2015",KY 2015
+eia861_operational_data,eia861_op:sum:KY,winter_peak_demand,2020-01-01T00:00:00Z,15788.7,"Kentucky: winter_peak_demand summed over utilities, 2020",KY 2020
+eia861_operational_data,eia861_op:sum:KY,winter_peak_demand,2025-01-01T00:00:00Z,19761.899999999998,"Kentucky: winter_peak_demand summed over utilities, 2025",KY 2025
+eia861_operational_data,eia861_op:sum:KY,summer_peak_demand,2015-01-01T00:00:00Z,16081.8,"Kentucky: summer_peak_demand summed over utilities, 2015",KY 2015
+eia861_operational_data,eia861_op:sum:KY,summer_peak_demand,2020-01-01T00:00:00Z,16197.9,"Kentucky: summer_peak_demand summed over utilities, 2020",KY 2020
+eia861_operational_data,eia861_op:sum:KY,summer_peak_demand,2025-01-01T00:00:00Z,16897.3,"Kentucky: summer_peak_demand summed over utilities, 2025",KY 2025
+eia861_operational_data,eia861_op:sum:LA,winter_peak_demand,2015-01-01T00:00:00Z,17763.4,"Louisiana: winter_peak_demand summed over utilities, 2015",LA 2015
+eia861_operational_data,eia861_op:sum:LA,winter_peak_demand,2020-01-01T00:00:00Z,14521.1,"Louisiana: winter_peak_demand summed over utilities, 2020",LA 2020
+eia861_operational_data,eia861_op:sum:LA,winter_peak_demand,2025-01-01T00:00:00Z,16939.899999999998,"Louisiana: winter_peak_demand summed over utilities, 2025",LA 2025
+eia861_operational_data,eia861_op:sum:LA,summer_peak_demand,2015-01-01T00:00:00Z,16206.2,"Louisiana: summer_peak_demand summed over utilities, 2015",LA 2015
+eia861_operational_data,eia861_op:sum:LA,summer_peak_demand,2020-01-01T00:00:00Z,16680.8,"Louisiana: summer_peak_demand summed over utilities, 2020",LA 2020
+eia861_operational_data,eia861_op:sum:LA,summer_peak_demand,2025-01-01T00:00:00Z,16727.9,"Louisiana: summer_peak_demand summed over utilities, 2025",LA 2025
+eia861_operational_data,eia861_op:sum:MA,winter_peak_demand,2015-01-01T00:00:00Z,8425.8,"Massachusetts: winter_peak_demand summed over utilities, 2015",MA 2015
+eia861_operational_data,eia861_op:sum:MA,winter_peak_demand,2020-01-01T00:00:00Z,4301.8,"Massachusetts: winter_peak_demand summed over utilities, 2020",MA 2020
+eia861_operational_data,eia861_op:sum:MA,winter_peak_demand,2025-01-01T00:00:00Z,8290.7,"Massachusetts: winter_peak_demand summed over utilities, 2025",MA 2025
+eia861_operational_data,eia861_op:sum:MA,summer_peak_demand,2015-01-01T00:00:00Z,12152.1,"Massachusetts: summer_peak_demand summed over utilities, 2015",MA 2015
+eia861_operational_data,eia861_op:sum:MA,summer_peak_demand,2020-01-01T00:00:00Z,5921.400000000001,"Massachusetts: summer_peak_demand summed over utilities, 2020",MA 2020
+eia861_operational_data,eia861_op:sum:MA,summer_peak_demand,2025-01-01T00:00:00Z,11485.5,"Massachusetts: summer_peak_demand summed over utilities, 2025",MA 2025
+eia861_operational_data,eia861_op:sum:MD,winter_peak_demand,2015-01-01T00:00:00Z,8209.2,"Maryland: winter_peak_demand summed over utilities, 2015",MD 2015
+eia861_operational_data,eia861_op:sum:MD,winter_peak_demand,2020-01-01T00:00:00Z,6242.2,"Maryland: winter_peak_demand summed over utilities, 2020",MD 2020
+eia861_operational_data,eia861_op:sum:MD,winter_peak_demand,2025-01-01T00:00:00Z,7979.9,"Maryland: winter_peak_demand summed over utilities, 2025",MD 2025
+eia861_operational_data,eia861_op:sum:MD,summer_peak_demand,2015-01-01T00:00:00Z,7685.3,"Maryland: summer_peak_demand summed over utilities, 2015",MD 2015
+eia861_operational_data,eia861_op:sum:MD,summer_peak_demand,2020-01-01T00:00:00Z,7908.7,"Maryland: summer_peak_demand summed over utilities, 2020",MD 2020
+eia861_operational_data,eia861_op:sum:MD,summer_peak_demand,2025-01-01T00:00:00Z,7847.1,"Maryland: summer_peak_demand summed over utilities, 2025",MD 2025
+eia861_operational_data,eia861_op:sum:ME,winter_peak_demand,2015-01-01T00:00:00Z,2138.4,"Maine: winter_peak_demand summed over utilities, 2015",ME 2015
+eia861_operational_data,eia861_op:sum:ME,winter_peak_demand,2020-01-01T00:00:00Z,2110.8,"Maine: winter_peak_demand summed over utilities, 2020",ME 2020
+eia861_operational_data,eia861_op:sum:ME,winter_peak_demand,2025-01-01T00:00:00Z,2022.6,"Maine: winter_peak_demand summed over utilities, 2025",ME 2025
+eia861_operational_data,eia861_op:sum:ME,summer_peak_demand,2015-01-01T00:00:00Z,2162.1,"Maine: summer_peak_demand summed over utilities, 2015",ME 2015
+eia861_operational_data,eia861_op:sum:ME,summer_peak_demand,2020-01-01T00:00:00Z,1964.7,"Maine: summer_peak_demand summed over utilities, 2020",ME 2020
+eia861_operational_data,eia861_op:sum:ME,summer_peak_demand,2025-01-01T00:00:00Z,2179.6,"Maine: summer_peak_demand summed over utilities, 2025",ME 2025
+eia861_operational_data,eia861_op:sum:MI,winter_peak_demand,2015-01-01T00:00:00Z,33546.9,"Michigan: winter_peak_demand summed over utilities, 2015",MI 2015
+eia861_operational_data,eia861_op:sum:MI,winter_peak_demand,2020-01-01T00:00:00Z,30881.6,"Michigan: winter_peak_demand summed over utilities, 2020",MI 2020
+eia861_operational_data,eia861_op:sum:MI,winter_peak_demand,2025-01-01T00:00:00Z,31886.7,"Michigan: winter_peak_demand summed over utilities, 2025",MI 2025
+eia861_operational_data,eia861_op:sum:MI,summer_peak_demand,2015-01-01T00:00:00Z,44155.1,"Michigan: summer_peak_demand summed over utilities, 2015",MI 2015
+eia861_operational_data,eia861_op:sum:MI,summer_peak_demand,2020-01-01T00:00:00Z,46229.1,"Michigan: summer_peak_demand summed over utilities, 2020",MI 2020
+eia861_operational_data,eia861_op:sum:MI,summer_peak_demand,2025-01-01T00:00:00Z,47465.9,"Michigan: summer_peak_demand summed over utilities, 2025",MI 2025
+eia861_operational_data,eia861_op:sum:MN,winter_peak_demand,2015-01-01T00:00:00Z,16725.0,"Minnesota: winter_peak_demand summed over utilities, 2015",MN 2015
+eia861_operational_data,eia861_op:sum:MN,winter_peak_demand,2020-01-01T00:00:00Z,14824.4,"Minnesota: winter_peak_demand summed over utilities, 2020",MN 2020
+eia861_operational_data,eia861_op:sum:MN,winter_peak_demand,2025-01-01T00:00:00Z,15870.1,"Minnesota: winter_peak_demand summed over utilities, 2025",MN 2025
+eia861_operational_data,eia861_op:sum:MN,summer_peak_demand,2015-01-01T00:00:00Z,19131.6,"Minnesota: summer_peak_demand summed over utilities, 2015",MN 2015
+eia861_operational_data,eia861_op:sum:MN,summer_peak_demand,2020-01-01T00:00:00Z,18489.4,"Minnesota: summer_peak_demand summed over utilities, 2020",MN 2020
+eia861_operational_data,eia861_op:sum:MN,summer_peak_demand,2025-01-01T00:00:00Z,18615.6,"Minnesota: summer_peak_demand summed over utilities, 2025",MN 2025
+eia861_operational_data,eia861_op:sum:MO,winter_peak_demand,2015-01-01T00:00:00Z,27337.2,"Missouri: winter_peak_demand summed over utilities, 2015",MO 2015
+eia861_operational_data,eia861_op:sum:MO,winter_peak_demand,2020-01-01T00:00:00Z,29718.9,"Missouri: winter_peak_demand summed over utilities, 2020",MO 2020
+eia861_operational_data,eia861_op:sum:MO,winter_peak_demand,2025-01-01T00:00:00Z,34140.2,"Missouri: winter_peak_demand summed over utilities, 2025",MO 2025
+eia861_operational_data,eia861_op:sum:MO,summer_peak_demand,2015-01-01T00:00:00Z,28514.2,"Missouri: summer_peak_demand summed over utilities, 2015",MO 2015
+eia861_operational_data,eia861_op:sum:MO,summer_peak_demand,2020-01-01T00:00:00Z,32566.3,"Missouri: summer_peak_demand summed over utilities, 2020",MO 2020
+eia861_operational_data,eia861_op:sum:MO,summer_peak_demand,2025-01-01T00:00:00Z,34762.7,"Missouri: summer_peak_demand summed over utilities, 2025",MO 2025
+eia861_operational_data,eia861_op:sum:MS,winter_peak_demand,2015-01-01T00:00:00Z,12499.9,"Mississippi: winter_peak_demand summed over utilities, 2015",MS 2015
+eia861_operational_data,eia861_op:sum:MS,winter_peak_demand,2020-01-01T00:00:00Z,9809.0,"Mississippi: winter_peak_demand summed over utilities, 2020",MS 2020
+eia861_operational_data,eia861_op:sum:MS,winter_peak_demand,2025-01-01T00:00:00Z,12384.4,"Mississippi: winter_peak_demand summed over utilities, 2025",MS 2025
+eia861_operational_data,eia861_op:sum:MS,summer_peak_demand,2015-01-01T00:00:00Z,11411.5,"Mississippi: summer_peak_demand summed over utilities, 2015",MS 2015
+eia861_operational_data,eia861_op:sum:MS,summer_peak_demand,2020-01-01T00:00:00Z,11402.5,"Mississippi: summer_peak_demand summed over utilities, 2020",MS 2020
+eia861_operational_data,eia861_op:sum:MS,summer_peak_demand,2025-01-01T00:00:00Z,11954.6,"Mississippi: summer_peak_demand summed over utilities, 2025",MS 2025
+eia861_operational_data,eia861_op:sum:MT,winter_peak_demand,2015-01-01T00:00:00Z,4347.9,"Montana: winter_peak_demand summed over utilities, 2015",MT 2015
+eia861_operational_data,eia861_op:sum:MT,winter_peak_demand,2020-01-01T00:00:00Z,3830.0,"Montana: winter_peak_demand summed over utilities, 2020",MT 2020
+eia861_operational_data,eia861_op:sum:MT,winter_peak_demand,2025-01-01T00:00:00Z,5115.4,"Montana: winter_peak_demand summed over utilities, 2025",MT 2025
+eia861_operational_data,eia861_op:sum:MT,summer_peak_demand,2015-01-01T00:00:00Z,4202.1,"Montana: summer_peak_demand summed over utilities, 2015",MT 2015
+eia861_operational_data,eia861_op:sum:MT,summer_peak_demand,2020-01-01T00:00:00Z,3946.9,"Montana: summer_peak_demand summed over utilities, 2020",MT 2020
+eia861_operational_data,eia861_op:sum:MT,summer_peak_demand,2025-01-01T00:00:00Z,4556.6,"Montana: summer_peak_demand summed over utilities, 2025",MT 2025
+eia861_operational_data,eia861_op:sum:NC,winter_peak_demand,2015-01-01T00:00:00Z,48632.8,"North Carolina: winter_peak_demand summed over utilities, 2015",NC 2015
+eia861_operational_data,eia861_op:sum:NC,winter_peak_demand,2020-01-01T00:00:00Z,38838.6,"North Carolina: winter_peak_demand summed over utilities, 2020",NC 2020
+eia861_operational_data,eia861_op:sum:NC,winter_peak_demand,2025-01-01T00:00:00Z,49193.7,"North Carolina: winter_peak_demand summed over utilities, 2025",NC 2025
+eia861_operational_data,eia861_op:sum:NC,summer_peak_demand,2015-01-01T00:00:00Z,42637.3,"North Carolina: summer_peak_demand summed over utilities, 2015",NC 2015
+eia861_operational_data,eia861_op:sum:NC,summer_peak_demand,2020-01-01T00:00:00Z,42323.5,"North Carolina: summer_peak_demand summed over utilities, 2020",NC 2020
+eia861_operational_data,eia861_op:sum:NC,summer_peak_demand,2025-01-01T00:00:00Z,46255.9,"North Carolina: summer_peak_demand summed over utilities, 2025",NC 2025
+eia861_operational_data,eia861_op:sum:ND,winter_peak_demand,2015-01-01T00:00:00Z,8031.9,"North Dakota: winter_peak_demand summed over utilities, 2015",ND 2015
+eia861_operational_data,eia861_op:sum:ND,winter_peak_demand,2020-01-01T00:00:00Z,8811.6,"North Dakota: winter_peak_demand summed over utilities, 2020",ND 2020
+eia861_operational_data,eia861_op:sum:ND,winter_peak_demand,2025-01-01T00:00:00Z,10828.8,"North Dakota: winter_peak_demand summed over utilities, 2025",ND 2025
+eia861_operational_data,eia861_op:sum:ND,summer_peak_demand,2015-01-01T00:00:00Z,7098.1,"North Dakota: summer_peak_demand summed over utilities, 2015",ND 2015
+eia861_operational_data,eia861_op:sum:ND,summer_peak_demand,2020-01-01T00:00:00Z,7940.1,"North Dakota: summer_peak_demand summed over utilities, 2020",ND 2020
+eia861_operational_data,eia861_op:sum:ND,summer_peak_demand,2025-01-01T00:00:00Z,9705.8,"North Dakota: summer_peak_demand summed over utilities, 2025",ND 2025
+eia861_operational_data,eia861_op:sum:NE,winter_peak_demand,2015-01-01T00:00:00Z,7617.8,"Nebraska: winter_peak_demand summed over utilities, 2015",NE 2015
+eia861_operational_data,eia861_op:sum:NE,winter_peak_demand,2020-01-01T00:00:00Z,6715.3,"Nebraska: winter_peak_demand summed over utilities, 2020",NE 2020
+eia861_operational_data,eia861_op:sum:NE,winter_peak_demand,2025-01-01T00:00:00Z,8325.699999999999,"Nebraska: winter_peak_demand summed over utilities, 2025",NE 2025
+eia861_operational_data,eia861_op:sum:NE,summer_peak_demand,2015-01-01T00:00:00Z,10483.0,"Nebraska: summer_peak_demand summed over utilities, 2015",NE 2015
+eia861_operational_data,eia861_op:sum:NE,summer_peak_demand,2020-01-01T00:00:00Z,9507.2,"Nebraska: summer_peak_demand summed over utilities, 2020",NE 2020
+eia861_operational_data,eia861_op:sum:NE,summer_peak_demand,2025-01-01T00:00:00Z,10681.4,"Nebraska: summer_peak_demand summed over utilities, 2025",NE 2025
+eia861_operational_data,eia861_op:sum:NH,winter_peak_demand,2015-01-01T00:00:00Z,1984.3,"New Hampshire: winter_peak_demand summed over utilities, 2015",NH 2015
+eia861_operational_data,eia861_op:sum:NH,winter_peak_demand,2020-01-01T00:00:00Z,1873.0,"New Hampshire: winter_peak_demand summed over utilities, 2020",NH 2020
+eia861_operational_data,eia861_op:sum:NH,winter_peak_demand,2025-01-01T00:00:00Z,1939.0,"New Hampshire: winter_peak_demand summed over utilities, 2025",NH 2025
+eia861_operational_data,eia861_op:sum:NH,summer_peak_demand,2015-01-01T00:00:00Z,2269.3,"New Hampshire: summer_peak_demand summed over utilities, 2015",NH 2015
+eia861_operational_data,eia861_op:sum:NH,summer_peak_demand,2020-01-01T00:00:00Z,2422.5,"New Hampshire: summer_peak_demand summed over utilities, 2020",NH 2020
+eia861_operational_data,eia861_op:sum:NH,summer_peak_demand,2025-01-01T00:00:00Z,2591.0,"New Hampshire: summer_peak_demand summed over utilities, 2025",NH 2025
+eia861_operational_data,eia861_op:sum:NJ,winter_peak_demand,2015-01-01T00:00:00Z,14171.1,"New Jersey: winter_peak_demand summed over utilities, 2015",NJ 2015
+eia861_operational_data,eia861_op:sum:NJ,winter_peak_demand,2020-01-01T00:00:00Z,8573.699999999999,"New Jersey: winter_peak_demand summed over utilities, 2020",NJ 2020
+eia861_operational_data,eia861_op:sum:NJ,winter_peak_demand,2025-01-01T00:00:00Z,7743.7,"New Jersey: winter_peak_demand summed over utilities, 2025",NJ 2025
+eia861_operational_data,eia861_op:sum:NJ,summer_peak_demand,2015-01-01T00:00:00Z,19308.9,"New Jersey: summer_peak_demand summed over utilities, 2015",NJ 2015
+eia861_operational_data,eia861_op:sum:NJ,summer_peak_demand,2020-01-01T00:00:00Z,13591.9,"New Jersey: summer_peak_demand summed over utilities, 2020",NJ 2020
+eia861_operational_data,eia861_op:sum:NJ,summer_peak_demand,2025-01-01T00:00:00Z,13662.3,"New Jersey: summer_peak_demand summed over utilities, 2025",NJ 2025
+eia861_operational_data,eia861_op:sum:NM,winter_peak_demand,2015-01-01T00:00:00Z,2656.0,"New Mexico: winter_peak_demand summed over utilities, 2015",NM 2015
+eia861_operational_data,eia861_op:sum:NM,winter_peak_demand,2020-01-01T00:00:00Z,2409.3,"New Mexico: winter_peak_demand summed over utilities, 2020",NM 2020
+eia861_operational_data,eia861_op:sum:NM,winter_peak_demand,2025-01-01T00:00:00Z,2562.5,"New Mexico: winter_peak_demand summed over utilities, 2025",NM 2025
+eia861_operational_data,eia861_op:sum:NM,summer_peak_demand,2015-01-01T00:00:00Z,3148.1,"New Mexico: summer_peak_demand summed over utilities, 2015",NM 2015
+eia861_operational_data,eia861_op:sum:NM,summer_peak_demand,2020-01-01T00:00:00Z,3003.1,"New Mexico: summer_peak_demand summed over utilities, 2020",NM 2020
+eia861_operational_data,eia861_op:sum:NM,summer_peak_demand,2025-01-01T00:00:00Z,3148.6,"New Mexico: summer_peak_demand summed over utilities, 2025",NM 2025
+eia861_operational_data,eia861_op:sum:NV,winter_peak_demand,2015-01-01T00:00:00Z,5386.9,"Nevada: winter_peak_demand summed over utilities, 2015",NV 2015
+eia861_operational_data,eia861_op:sum:NV,winter_peak_demand,2020-01-01T00:00:00Z,4635.5,"Nevada: winter_peak_demand summed over utilities, 2020",NV 2020
+eia861_operational_data,eia861_op:sum:NV,winter_peak_demand,2025-01-01T00:00:00Z,5106.6,"Nevada: winter_peak_demand summed over utilities, 2025",NV 2025
+eia861_operational_data,eia861_op:sum:NV,summer_peak_demand,2015-01-01T00:00:00Z,8370.5,"Nevada: summer_peak_demand summed over utilities, 2015",NV 2015
+eia861_operational_data,eia861_op:sum:NV,summer_peak_demand,2020-01-01T00:00:00Z,8548.6,"Nevada: summer_peak_demand summed over utilities, 2020",NV 2020
+eia861_operational_data,eia861_op:sum:NV,summer_peak_demand,2025-01-01T00:00:00Z,9010.4,"Nevada: summer_peak_demand summed over utilities, 2025",NV 2025
+eia861_operational_data,eia861_op:sum:NY,winter_peak_demand,2015-01-01T00:00:00Z,33854.7,"New York: winter_peak_demand summed over utilities, 2015",NY 2015
+eia861_operational_data,eia861_op:sum:NY,winter_peak_demand,2020-01-01T00:00:00Z,32501.4,"New York: winter_peak_demand summed over utilities, 2020",NY 2020
+eia861_operational_data,eia861_op:sum:NY,winter_peak_demand,2025-01-01T00:00:00Z,30663.2,"New York: winter_peak_demand summed over utilities, 2025",NY 2025
+eia861_operational_data,eia861_op:sum:NY,summer_peak_demand,2015-01-01T00:00:00Z,42661.4,"New York: summer_peak_demand summed over utilities, 2015",NY 2015
+eia861_operational_data,eia861_op:sum:NY,summer_peak_demand,2020-01-01T00:00:00Z,42802.700000000004,"New York: summer_peak_demand summed over utilities, 2020",NY 2020
+eia861_operational_data,eia861_op:sum:NY,summer_peak_demand,2025-01-01T00:00:00Z,41150.4,"New York: summer_peak_demand summed over utilities, 2025",NY 2025
+eia861_operational_data,eia861_op:sum:OH,winter_peak_demand,2015-01-01T00:00:00Z,67113.2,"Ohio: winter_peak_demand summed over utilities, 2015",OH 2015
+eia861_operational_data,eia861_op:sum:OH,winter_peak_demand,2020-01-01T00:00:00Z,57897.2,"Ohio: winter_peak_demand summed over utilities, 2020",OH 2020
+eia861_operational_data,eia861_op:sum:OH,winter_peak_demand,2025-01-01T00:00:00Z,66970.6,"Ohio: winter_peak_demand summed over utilities, 2025",OH 2025
+eia861_operational_data,eia861_op:sum:OH,summer_peak_demand,2015-01-01T00:00:00Z,65097.399999999994,"Ohio: summer_peak_demand summed over utilities, 2015",OH 2015
+eia861_operational_data,eia861_op:sum:OH,summer_peak_demand,2020-01-01T00:00:00Z,67967.3,"Ohio: summer_peak_demand summed over utilities, 2020",OH 2020
+eia861_operational_data,eia861_op:sum:OH,summer_peak_demand,2025-01-01T00:00:00Z,74306.3,"Ohio: summer_peak_demand summed over utilities, 2025",OH 2025
+eia861_operational_data,eia861_op:sum:OK,winter_peak_demand,2015-01-01T00:00:00Z,22434.899999999998,"Oklahoma: winter_peak_demand summed over utilities, 2015",OK 2015
+eia861_operational_data,eia861_op:sum:OK,winter_peak_demand,2020-01-01T00:00:00Z,19789.0,"Oklahoma: winter_peak_demand summed over utilities, 2020",OK 2020
+eia861_operational_data,eia861_op:sum:OK,winter_peak_demand,2025-01-01T00:00:00Z,24969.899999999998,"Oklahoma: winter_peak_demand summed over utilities, 2025",OK 2025
+eia861_operational_data,eia861_op:sum:OK,summer_peak_demand,2015-01-01T00:00:00Z,25858.2,"Oklahoma: summer_peak_demand summed over utilities, 2015",OK 2015
+eia861_operational_data,eia861_op:sum:OK,summer_peak_demand,2020-01-01T00:00:00Z,24135.0,"Oklahoma: summer_peak_demand summed over utilities, 2020",OK 2020
+eia861_operational_data,eia861_op:sum:OK,summer_peak_demand,2025-01-01T00:00:00Z,26747.1,"Oklahoma: summer_peak_demand summed over utilities, 2025",OK 2025
+eia861_operational_data,eia861_op:sum:OR,winter_peak_demand,2015-01-01T00:00:00Z,25362.5,"Oregon: winter_peak_demand summed over utilities, 2015",OR 2015
+eia861_operational_data,eia861_op:sum:OR,winter_peak_demand,2020-01-01T00:00:00Z,25076.0,"Oregon: winter_peak_demand summed over utilities, 2020",OR 2020
+eia861_operational_data,eia861_op:sum:OR,winter_peak_demand,2025-01-01T00:00:00Z,30033.1,"Oregon: winter_peak_demand summed over utilities, 2025",OR 2025
+eia861_operational_data,eia861_op:sum:OR,summer_peak_demand,2015-01-01T00:00:00Z,25538.2,"Oregon: summer_peak_demand summed over utilities, 2015",OR 2015
+eia861_operational_data,eia861_op:sum:OR,summer_peak_demand,2020-01-01T00:00:00Z,26251.6,"Oregon: summer_peak_demand summed over utilities, 2020",OR 2020
+eia861_operational_data,eia861_op:sum:OR,summer_peak_demand,2025-01-01T00:00:00Z,29592.100000000002,"Oregon: summer_peak_demand summed over utilities, 2025",OR 2025
+eia861_operational_data,eia861_op:sum:PA,winter_peak_demand,2015-01-01T00:00:00Z,31959.5,"Pennsylvania: winter_peak_demand summed over utilities, 2015",PA 2015
+eia861_operational_data,eia861_op:sum:PA,winter_peak_demand,2020-01-01T00:00:00Z,26382.9,"Pennsylvania: winter_peak_demand summed over utilities, 2020",PA 2020
+eia861_operational_data,eia861_op:sum:PA,winter_peak_demand,2025-01-01T00:00:00Z,25598.9,"Pennsylvania: winter_peak_demand summed over utilities, 2025",PA 2025
+eia861_operational_data,eia861_op:sum:PA,summer_peak_demand,2015-01-01T00:00:00Z,30812.2,"Pennsylvania: summer_peak_demand summed over utilities, 2015",PA 2015
+eia861_operational_data,eia861_op:sum:PA,summer_peak_demand,2020-01-01T00:00:00Z,30676.2,"Pennsylvania: summer_peak_demand summed over utilities, 2020",PA 2020
+eia861_operational_data,eia861_op:sum:PA,summer_peak_demand,2025-01-01T00:00:00Z,26249.7,"Pennsylvania: summer_peak_demand summed over utilities, 2025",PA 2025
+eia861_operational_data,eia861_op:sum:RI,winter_peak_demand,2015-01-01T00:00:00Z,1434.7,"Rhode Island: winter_peak_demand summed over utilities, 2015",RI 2015
+eia861_operational_data,eia861_op:sum:RI,winter_peak_demand,2020-01-01T00:00:00Z,1397.5,"Rhode Island: winter_peak_demand summed over utilities, 2020",RI 2020
+eia861_operational_data,eia861_op:sum:RI,winter_peak_demand,2025-01-01T00:00:00Z,2323.5,"Rhode Island: winter_peak_demand summed over utilities, 2025",RI 2025
+eia861_operational_data,eia861_op:sum:RI,summer_peak_demand,2015-01-01T00:00:00Z,1962.3,"Rhode Island: summer_peak_demand summed over utilities, 2015",RI 2015
+eia861_operational_data,eia861_op:sum:RI,summer_peak_demand,2020-01-01T00:00:00Z,2173.7999999999997,"Rhode Island: summer_peak_demand summed over utilities, 2020",RI 2020
+eia861_operational_data,eia861_op:sum:RI,summer_peak_demand,2025-01-01T00:00:00Z,3250.8,"Rhode Island: summer_peak_demand summed over utilities, 2025",RI 2025
+eia861_operational_data,eia861_op:sum:SC,winter_peak_demand,2015-01-01T00:00:00Z,21829.2,"South Carolina: winter_peak_demand summed over utilities, 2015",SC 2015
+eia861_operational_data,eia861_op:sum:SC,winter_peak_demand,2020-01-01T00:00:00Z,17786.7,"South Carolina: winter_peak_demand summed over utilities, 2020",SC 2020
+eia861_operational_data,eia861_op:sum:SC,winter_peak_demand,2025-01-01T00:00:00Z,21464.9,"South Carolina: winter_peak_demand summed over utilities, 2025",SC 2025
+eia861_operational_data,eia861_op:sum:SC,summer_peak_demand,2015-01-01T00:00:00Z,19137.4,"South Carolina: summer_peak_demand summed over utilities, 2015",SC 2015
+eia861_operational_data,eia861_op:sum:SC,summer_peak_demand,2020-01-01T00:00:00Z,18827.1,"South Carolina: summer_peak_demand summed over utilities, 2020",SC 2020
+eia861_operational_data,eia861_op:sum:SC,summer_peak_demand,2025-01-01T00:00:00Z,21305.6,"South Carolina: summer_peak_demand summed over utilities, 2025",SC 2025
+eia861_operational_data,eia861_op:sum:SD,winter_peak_demand,2015-01-01T00:00:00Z,3558.3,"South Dakota: winter_peak_demand summed over utilities, 2015",SD 2015
+eia861_operational_data,eia861_op:sum:SD,winter_peak_demand,2020-01-01T00:00:00Z,3767.6,"South Dakota: winter_peak_demand summed over utilities, 2020",SD 2020
+eia861_operational_data,eia861_op:sum:SD,winter_peak_demand,2025-01-01T00:00:00Z,4353.6,"South Dakota: winter_peak_demand summed over utilities, 2025",SD 2025
+eia861_operational_data,eia861_op:sum:SD,summer_peak_demand,2015-01-01T00:00:00Z,3448.3,"South Dakota: summer_peak_demand summed over utilities, 2015",SD 2015
+eia861_operational_data,eia861_op:sum:SD,summer_peak_demand,2020-01-01T00:00:00Z,3899.8,"South Dakota: summer_peak_demand summed over utilities, 2020",SD 2020
+eia861_operational_data,eia861_op:sum:SD,summer_peak_demand,2025-01-01T00:00:00Z,4330.2,"South Dakota: summer_peak_demand summed over utilities, 2025",SD 2025
+eia861_operational_data,eia861_op:sum:TN,winter_peak_demand,2015-01-01T00:00:00Z,54268.5,"Tennessee: winter_peak_demand summed over utilities, 2015",TN 2015
+eia861_operational_data,eia861_op:sum:TN,winter_peak_demand,2020-01-01T00:00:00Z,44832.5,"Tennessee: winter_peak_demand summed over utilities, 2020",TN 2020
+eia861_operational_data,eia861_op:sum:TN,winter_peak_demand,2025-01-01T00:00:00Z,58701.1,"Tennessee: winter_peak_demand summed over utilities, 2025",TN 2025
+eia861_operational_data,eia861_op:sum:TN,summer_peak_demand,2015-01-01T00:00:00Z,48425.700000000004,"Tennessee: summer_peak_demand summed over utilities, 2015",TN 2015
+eia861_operational_data,eia861_op:sum:TN,summer_peak_demand,2020-01-01T00:00:00Z,48591.7,"Tennessee: summer_peak_demand summed over utilities, 2020",TN 2020
+eia861_operational_data,eia861_op:sum:TN,summer_peak_demand,2025-01-01T00:00:00Z,53816.1,"Tennessee: summer_peak_demand summed over utilities, 2025",TN 2025
+eia861_operational_data,eia861_op:sum:TX,winter_peak_demand,2015-01-01T00:00:00Z,86635.0,"Texas: winter_peak_demand summed over utilities, 2015",TX 2015
+eia861_operational_data,eia861_op:sum:TX,winter_peak_demand,2020-01-01T00:00:00Z,74151.5,"Texas: winter_peak_demand summed over utilities, 2020",TX 2020
+eia861_operational_data,eia861_op:sum:TX,winter_peak_demand,2025-01-01T00:00:00Z,113934.1,"Texas: winter_peak_demand summed over utilities, 2025",TX 2025
+eia861_operational_data,eia861_op:sum:TX,summer_peak_demand,2015-01-01T00:00:00Z,99451.2,"Texas: summer_peak_demand summed over utilities, 2015",TX 2015
+eia861_operational_data,eia861_op:sum:TX,summer_peak_demand,2020-01-01T00:00:00Z,94396.4,"Texas: summer_peak_demand summed over utilities, 2020",TX 2020
+eia861_operational_data,eia861_op:sum:TX,summer_peak_demand,2025-01-01T00:00:00Z,120945.09999999999,"Texas: summer_peak_demand summed over utilities, 2025",TX 2025
+eia861_operational_data,eia861_op:sum:UT,winter_peak_demand,2015-01-01T00:00:00Z,1532.1,"Utah: winter_peak_demand summed over utilities, 2015",UT 2015
+eia861_operational_data,eia861_op:sum:UT,winter_peak_demand,2020-01-01T00:00:00Z,1764.2,"Utah: winter_peak_demand summed over utilities, 2020",UT 2020
+eia861_operational_data,eia861_op:sum:UT,winter_peak_demand,2025-01-01T00:00:00Z,2314.8,"Utah: winter_peak_demand summed over utilities, 2025",UT 2025
+eia861_operational_data,eia861_op:sum:UT,summer_peak_demand,2015-01-01T00:00:00Z,2572.3,"Utah: summer_peak_demand summed over utilities, 2015",UT 2015
+eia861_operational_data,eia861_op:sum:UT,summer_peak_demand,2020-01-01T00:00:00Z,2550.3,"Utah: summer_peak_demand summed over utilities, 2020",UT 2020
+eia861_operational_data,eia861_op:sum:UT,summer_peak_demand,2025-01-01T00:00:00Z,2612.5,"Utah: summer_peak_demand summed over utilities, 2025",UT 2025
+eia861_operational_data,eia861_op:sum:VA,winter_peak_demand,2015-01-01T00:00:00Z,26934.2,"Virginia: winter_peak_demand summed over utilities, 2015",VA 2015
+eia861_operational_data,eia861_op:sum:VA,winter_peak_demand,2020-01-01T00:00:00Z,21172.6,"Virginia: winter_peak_demand summed over utilities, 2020",VA 2020
+eia861_operational_data,eia861_op:sum:VA,winter_peak_demand,2025-01-01T00:00:00Z,29926.8,"Virginia: winter_peak_demand summed over utilities, 2025",VA 2025
+eia861_operational_data,eia861_op:sum:VA,summer_peak_demand,2015-01-01T00:00:00Z,22933.1,"Virginia: summer_peak_demand summed over utilities, 2015",VA 2015
+eia861_operational_data,eia861_op:sum:VA,summer_peak_demand,2020-01-01T00:00:00Z,23303.4,"Virginia: summer_peak_demand summed over utilities, 2020",VA 2020
+eia861_operational_data,eia861_op:sum:VA,summer_peak_demand,2025-01-01T00:00:00Z,27874.3,"Virginia: summer_peak_demand summed over utilities, 2025",VA 2025
+eia861_operational_data,eia861_op:sum:VT,winter_peak_demand,2015-01-01T00:00:00Z,848.3000000000001,"Vermont: winter_peak_demand summed over utilities, 2015",VT 2015
+eia861_operational_data,eia861_op:sum:VT,winter_peak_demand,2020-01-01T00:00:00Z,786.4,"Vermont: winter_peak_demand summed over utilities, 2020",VT 2020
+eia861_operational_data,eia861_op:sum:VT,winter_peak_demand,2025-01-01T00:00:00Z,889.5,"Vermont: winter_peak_demand summed over utilities, 2025",VT 2025
+eia861_operational_data,eia861_op:sum:VT,summer_peak_demand,2015-01-01T00:00:00Z,845.4,"Vermont: summer_peak_demand summed over utilities, 2015",VT 2015
+eia861_operational_data,eia861_op:sum:VT,summer_peak_demand,2020-01-01T00:00:00Z,835.9,"Vermont: summer_peak_demand summed over utilities, 2020",VT 2020
+eia861_operational_data,eia861_op:sum:VT,summer_peak_demand,2025-01-01T00:00:00Z,914.1,"Vermont: summer_peak_demand summed over utilities, 2025",VT 2025
+eia861_operational_data,eia861_op:sum:WA,winter_peak_demand,2015-01-01T00:00:00Z,17337.7,"Washington: winter_peak_demand summed over utilities, 2015",WA 2015
+eia861_operational_data,eia861_op:sum:WA,winter_peak_demand,2020-01-01T00:00:00Z,17254.3,"Washington: winter_peak_demand summed over utilities, 2020",WA 2020
+eia861_operational_data,eia861_op:sum:WA,winter_peak_demand,2025-01-01T00:00:00Z,18986.7,"Washington: winter_peak_demand summed over utilities, 2025",WA 2025
+eia861_operational_data,eia861_op:sum:WA,summer_peak_demand,2015-01-01T00:00:00Z,14684.2,"Washington: summer_peak_demand summed over utilities, 2015",WA 2015
+eia861_operational_data,eia861_op:sum:WA,summer_peak_demand,2020-01-01T00:00:00Z,14843.3,"Washington: summer_peak_demand summed over utilities, 2020",WA 2020
+eia861_operational_data,eia861_op:sum:WA,summer_peak_demand,2025-01-01T00:00:00Z,16019.2,"Washington: summer_peak_demand summed over utilities, 2025",WA 2025
+eia861_operational_data,eia861_op:sum:WI,winter_peak_demand,2015-01-01T00:00:00Z,22741.9,"Wisconsin: winter_peak_demand summed over utilities, 2015",WI 2015
+eia861_operational_data,eia861_op:sum:WI,winter_peak_demand,2020-01-01T00:00:00Z,20392.0,"Wisconsin: winter_peak_demand summed over utilities, 2020",WI 2020
+eia861_operational_data,eia861_op:sum:WI,winter_peak_demand,2025-01-01T00:00:00Z,21405.3,"Wisconsin: winter_peak_demand summed over utilities, 2025",WI 2025
+eia861_operational_data,eia861_op:sum:WI,summer_peak_demand,2015-01-01T00:00:00Z,26898.4,"Wisconsin: summer_peak_demand summed over utilities, 2015",WI 2015
+eia861_operational_data,eia861_op:sum:WI,summer_peak_demand,2020-01-01T00:00:00Z,27377.0,"Wisconsin: summer_peak_demand summed over utilities, 2020",WI 2020
+eia861_operational_data,eia861_op:sum:WI,summer_peak_demand,2025-01-01T00:00:00Z,28546.899999999998,"Wisconsin: summer_peak_demand summed over utilities, 2025",WI 2025
+eia861_operational_data,eia861_op:sum:WV,winter_peak_demand,2015-01-01T00:00:00Z,14.9,"West Virginia: winter_peak_demand summed over utilities, 2015",WV 2015
+eia861_operational_data,eia861_op:sum:WV,winter_peak_demand,2020-01-01T00:00:00Z,11.3,"West Virginia: winter_peak_demand summed over utilities, 2020",WV 2020
+eia861_operational_data,eia861_op:sum:WV,summer_peak_demand,2015-01-01T00:00:00Z,10.3,"West Virginia: summer_peak_demand summed over utilities, 2015",WV 2015
+eia861_operational_data,eia861_op:sum:WV,summer_peak_demand,2020-01-01T00:00:00Z,11.5,"West Virginia: summer_peak_demand summed over utilities, 2020",WV 2020
+eia861_operational_data,eia861_op:sum:WY,winter_peak_demand,2015-01-01T00:00:00Z,1255.8,"Wyoming: winter_peak_demand summed over utilities, 2015",WY 2015
+eia861_operational_data,eia861_op:sum:WY,winter_peak_demand,2020-01-01T00:00:00Z,1171.1,"Wyoming: winter_peak_demand summed over utilities, 2020",WY 2020
+eia861_operational_data,eia861_op:sum:WY,winter_peak_demand,2025-01-01T00:00:00Z,1251.4,"Wyoming: winter_peak_demand summed over utilities, 2025",WY 2025
+eia861_operational_data,eia861_op:sum:WY,summer_peak_demand,2015-01-01T00:00:00Z,1104.6,"Wyoming: summer_peak_demand summed over utilities, 2015",WY 2015
+eia861_operational_data,eia861_op:sum:WY,summer_peak_demand,2020-01-01T00:00:00Z,914.0999999999999,"Wyoming: summer_peak_demand summed over utilities, 2020",WY 2020
+eia861_operational_data,eia861_op:sum:WY,summer_peak_demand,2025-01-01T00:00:00Z,1002.3,"Wyoming: summer_peak_demand summed over utilities, 2025",WY 2025
