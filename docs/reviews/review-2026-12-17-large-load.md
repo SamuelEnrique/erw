@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:54 UTC
+
+- **C940-296, eye read 98 on table131 (seed 94098, `runs/c940/eye98/`): no mend.** The verdicts earlier eye reads gave the same rows are now listed beside each draw (`runs/c940/past_verdicts.py`); a row given two verdicts before now takes the one the Known limits list holds.
+  - Kept rows: 51 of 60 right; 6 Known limits, each listed: WEC's Vantage copies with no state (K1, K37); WEC's footnote "Includes Microsoft/SE WI 3,200 MW" (K8, C940-288); Oncor's request chart of 3 March 2025 (K35); CMS's "(In Plan) 900 MW" chart column (K36); a NorthWestern slide naming no state (K44). 3 not sure, Q4 (K10, K18, K53).
+  - Right, read in full: DTE's "Additional Pipeline ~5 GW (upside to plan)" of 15 May 2026, asked (K20); PPL's "8.5 GW under construction", PA (K14); AEP Ohio's "initial 800 MWs of load", asked as the Piketon ruling (K29).
+  - Dropped sentences: 60 of 60 right. PNM's "Two 150 MW ESAs" and "three ESAs of 100 MW, 100 MW, and 50 MW" are energy storage agreements (D9, D33); CenterPoint's "~61GW" has no label in the text (D30, as C940-135); CenterPoint's "over 17 gigawatts of Batch Zero submissions" (28 July 2026), NextEra's 130+ GW and FirstEnergy's 2.6 GW are rows from another sentence or reader of the same filing (D35, D23, D37).
+
 ## 19:50 UTC
 
 - **C940-295, every row that differs between table113 (whose rows were all read whole, C940-175 and C940-176) and table131 (`runs/c940/diff_tables.py`, `runs/c940/diff_fields.py`; `runs/c940/probe_ns/diff113_131.out`, `diff_fields_113_131.out`, `diff_fields_113_131_substantive.out`): no mend.**

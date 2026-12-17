@@ -216,6 +216,8 @@ eye96: kept rows right,48 of 60,"runs/c940/eye96/kept_60.csv, verdict == right, 
 eye96: dropped sentences right,59 of 60,"runs/c940/eye96/dropped_60.csv, verdict == right, of those judged"
 eye97: kept rows right,42 of 60,"runs/c940/eye97/kept_60.csv, verdict == right, of those judged"
 eye97: dropped sentences right,60 of 60,"runs/c940/eye97/dropped_60.csv, verdict == right, of those judged"
+eye98: kept rows right,51 of 60,"runs/c940/eye98/kept_60.csv, verdict == right, of those judged"
+eye98: dropped sentences right,60 of 60,"runs/c940/eye98/dropped_60.csv, verdict == right, of those judged"
 Part B: filings from 2024 not in chain 925's work list,563,rows of runs/c940/partb/missed_filings.csv
 "Part B: second work list, filings",589,rows of runs/c940/partb/worklist_b.csv
 "Part B: second work list, the parents, kind event",555,rows of runs/c940/partb/worklist_b.csv
