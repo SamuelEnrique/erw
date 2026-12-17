@@ -36,6 +36,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:13 UTC
+
+- **C940-252, a figure in two documents of one filing (`runs/c940/exhibit_pairs.py`, `runs/c940/probe_ns/exhibit_pairs123.out`, table123): 28 figures in 16 filings, 56 rows; as decided; the method note now says it.** A release and its slides filed as two exhibits of one 8-K each give a row (Black Hills's 3 GW and 600 MW, DTE's 1.4 GW, FirstEnergy's strategic deck and fact book, Oncor's in Sempra's release and slides): the repeat rule joins copies within a document only, for every parent (as eye read 59 found, C940-198). Sempra 11, FirstEnergy 6, Black Hills 4, DTE 3, NorthWestern 2, Dominion 1, Portland 1. The method's "Not a sum" paragraph named only a 10-Q and its release; it now names the two exhibits and the count.
+
 ## 18:12 UTC
 
 - **C940-251, figures left out only as "not load" by a word in another bullet whose own bullet speaks of load (`runs/c940/notload_other_bullet.py`, table123), after eye read 75's D28: 1 figure in 5 decks; no load lost; no change.** It is SCE's "~535 MW of utility-owned storage" (2022 decks), storage in its own words; the probe met it in a footnote bullet beside "incremental load". CenterPoint's ~14 GWs of D28 is not among them: it is also a repeat, and its row stands.

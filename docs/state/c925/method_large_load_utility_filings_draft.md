@@ -264,7 +264,9 @@ longer read as other load. A slide's "Government: 4 requests totaling" label mak
 
 - **Not a sum.** No figure is added to another: not across utilities, not across stages, not across quarters (Samuel's
   ruling of 14 October 2026). A parent's pipeline and its signed load are two rows; the same pipeline stated in four
-  quarters is four rows, and the same sentence in a 10-Q and in the release beside it is two. Within one document, a
+  quarters is four rows, and the same sentence in a 10-Q and in the release beside it is two; so is a figure that a
+release and its slides, two exhibits of one Form 8-K, both give (28 figures in 16 filings, 56 rows, on the table of
+mends 85 to 123: `runs/c940/exhibit_pairs.py`). Within one document, a
   figure repeated with the same MW, stage, state and service date is one row, unless both take their kind from
   table row labels that differ ("Oil + Gas 101 4 GW", "Other 27 4 GW"). A copy that names no state is a
   repeat of the same figure in the same document given one state, where their service dates are the same or one copy gives none. A copy with no stage words is a repeat of the same figure in the same
