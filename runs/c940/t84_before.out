@@ -1,0 +1,23 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+____ TestMendEightyFour.test_executed_a_figure_agreement_is_its_own_stage _____
+
+self = <test_session26020_c940_mend13.TestMendEightyFour testMethod=test_executed_a_figure_agreement_is_its_own_stage>
+
+    def test_executed_a_figure_agreement_is_its_own_stage(self):  # DTE's deck of 30 April 2026
+        r, _ = read(find("dte", "executed 1 GW agreement with Google", filed="2026-04-30"))
+>       self.assertEqual((r["1"]["status"], r["1"]["x_stage_words"], r["1"]["x_stage_basis"]),
+                         ("under agreement", "executed 1 GW agreement", "the sentence"))
+E       AssertionError: Tuples differ: ('under agreement', 'approved and moving forward', 'the figure before it') != ('under agreement', 'executed 1 GW agreement', 'the sentence')
+E       
+E       First differing element 1:
+E       'approved and moving forward'
+E       'executed 1 GW agreement'
+E       
+E       - ('under agreement', 'approved and moving forward', 'the figure before it')
+E       + ('under agreement', 'executed 1 GW agreement', 'the sentence')
+
+tests\test_session26020_c940_mend13.py:836: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendEightyFour::test_executed_a_figure_agreement_is_its_own_stage
+1 failed, 1 passed, 139 deselected in 0.32s

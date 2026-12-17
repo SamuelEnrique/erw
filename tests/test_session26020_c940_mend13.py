@@ -830,5 +830,18 @@ class TestMendEightyThree(unittest.TestCase):  # session 26023, the readings new
         self.assertTrue(r["38"]["x_load_kind"].startswith("not data centers"))
 
 
+class TestMendEightyFour(unittest.TestCase):  # session 26023, stages carried across an item boundary (I3)
+    def test_executed_a_figure_agreement_is_its_own_stage(self):  # DTE's deck of 30 April 2026
+        r, _ = read(find("dte", "executed 1 GW agreement with Google", filed="2026-04-30"))
+        self.assertEqual((r["1"]["status"], r["1"]["x_stage_words"], r["1"]["x_stage_basis"]),
+                         ("under agreement", "executed 1 GW agreement", "the sentence"))
+
+    def test_executed_without_an_agreement_after_does_not_decide(self):  # guard: "executed 1 GW of new load"
+        rec = dict(find("dte", "executed 1 GW agreement with Google", filed="2026-04-30"))
+        rec["sentence"] = rec["sentence"].replace("executed 1 GW agreement with Google", "executed 1 GW of new load with Google")
+        r, _ = read(rec)
+        self.assertNotEqual(r.get("1", {}).get("x_stage_words"), "executed 1 GW of new load")
+
+
 if __name__ == "__main__":
     unittest.main()

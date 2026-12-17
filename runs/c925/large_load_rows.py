@@ -347,6 +347,17 @@ def stage_of(before, after, s, ctx, pos=None, others=(), prev_fig=False, next_fi
         if n >= 2 and len(labs) == n:
             lab = labs[k0]
             return ("in study" if lab == "Studied Load" else "in service"), lab, "the chart's label in its place"
+    if "under agreement" not in exclude:  # session 26023 (mend 84): "executed 1 GW agreement with Google"
+        ex = re.search(r"\b(executed|signed)\s+(?:an?\s+)?(?:~\s*|approximately\s+|about\s+)?$", before, re.I)
+        ag = re.match(r"\s*(?:\(\s*(?:GW|MW)s?\s*\)\s*)?(?:(?:data[- ]center|electric service|energy|power|customer)\s+)?(agreements?|contracts?|ESAs?)\b", after, re.I)
+        if ex and ag:
+            lit = ag.group(1)
+            if pos is not None:  # the words as written, figure included, so they can be found again in the sentence
+                a1 = s.find(after, pos)
+                span = s[pos - (len(before) - ex.start()):a1 + ag.end()] if a1 >= 0 else ""
+                if span.startswith(ex.group(1)) and span.endswith(ag.group(1)):
+                    lit = span
+            return "under agreement", lit, "the sentence"
     lr = re.match(r"\s*((?:(?:Studied Load|Energized)\b\s*){2,})", before)
     if lr and pos is not None and re.search(r"\d[\d.,]*\s*(?:GW|MW)s?\s*$", s[:pos - len(before)]):
         before = before[lr.end():]  # the labels of the values before them, used there: not this figure's
