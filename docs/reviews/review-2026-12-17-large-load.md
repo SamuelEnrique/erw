@@ -44,7 +44,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Kept rows after the full read: 52 right, 7 Known limits, 1 not sure (Q4). Dropped sentences: 59 right and 1 Known limit (Fortis's report of TEP's 600 MW, Q7's default). One sentence had never been drawn: Oncor's "ERCOT endorsed a series of high-voltage transmission projects ... supporting approximately 16 GW of new electric demand" (6 August 2026), dropped as what transmission can carry; right, as every read of that rule has said (Oncor's ~14 GW and ~4 GW, Exelon's substations).
   - Rows whose `x_whose` is another's (table137): 9, all of the merger deck of 18 May 2026 (8) and Oncor's "ERCOT forecasts" (1), each settled (6 right, 3 Known limits).
   - Settled: 751 rows unchanged (576 right, 128 Known limits, 47 not sure); dropped, 607 sentences: 568 right, 12 Known limits, 17 mended, 10 a row now.
-  - With that sentence every one of the extract's 967 sentences has been read by eye: 387 give the generic reader's rows (each row settled), and the 580 that give none are each drawn and settled; the other 27 settled dropped sentences give a row on table137 (17 mended, 10 a row now).
+  - With that sentence every one of the extract's 967 sentences has been read by eye: 387 give the generic reader's rows, whose 751 rows are each settled (a figure such a sentence drops is read only beside its row, not drawn), and the 580 that give none are each drawn and settled; the other 27 settled dropped sentences give a row on table137 (17 mended, 10 a row now).
 
 ## 21:32 UTC
 
