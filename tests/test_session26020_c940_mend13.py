@@ -1481,3 +1481,15 @@ class TestMendHundredTwentyEight(unittest.TestCase):  # session 26023, C940-276:
     def test_a_queue_is_still_load(self):  # guard: Sempra's release of 25 February 2025
         r, _ = read(find("sempra", "137 gigawatts of potential load active", filed="2025-02-25"))
         self.assertEqual(r["137"]["status"], "asked")
+
+
+class TestMendHundredTwentyNine(unittest.TestCase):  # session 26023, C940-277: not the stage words of a bullet two on
+    def test_words_two_bullets_on_are_not_the_figures(self):  # Oncor's slide in Sempra's deck of 2 April 2024
+        r, _ = read(find("sempra", "Electrification effort projected", filed="2024-04-02"))
+        self.assertEqual(r["26"]["status"], "not stated")
+
+    def test_a_cards_field_and_the_next_bullet_still_are(self):  # guards: NorthWestern's card; DTE's detail bullet
+        r, _ = read(find("northwestern", "Company: Atlas Power", filed="2025-02-13"))
+        self.assertEqual((r["150"]["status"], r["150"]["x_stage_words"]), ("asked", "Letter of Intent"))
+        r, _ = read(find("dte", "~1.4 GW of data center demand ramping up", filed="2025-10-30"))
+        self.assertEqual(r["1.4"]["status"], "under agreement")

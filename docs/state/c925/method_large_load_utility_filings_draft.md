@@ -134,7 +134,9 @@ each with a test: thresholds (customers, loads, projects, requests or data cente
 one megawatt exception"); a total of the parts beside it kept as asked, its parts as rows of their own; a figure a
 sentence changes to taken, the figure it changes from not; peaks (a system, record, summer or winter peak) and a
 resource's or a generation developer's capacity not load; forecasts and another company's figures marked another
-body's; stage words of a slide's bullet belong to that bullet's figure, not to the figures of the next bullet;
+body's; stage words of a slide's bullet belong to that bullet's figure, not to the figures of the next bullet, and
+words two bullets or more after a figure are not its own, unless the bullets between are a card's fields ("Agreement
+Status:");
 agreements a sentence makes a condition ("subject to ... the execution of definitive agreements") or puts in the
 future ("expected to") are not the stage; a state's initiative ("50 GW by 2050") is not load.
 

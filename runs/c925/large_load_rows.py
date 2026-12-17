@@ -344,6 +344,12 @@ def fig_bullets(s):
 BULLET_SYM = re.compile("[\u25a0\u27a2\u2022\u25aa\u25e6\u25cf\u2023]")  # session 26015
 
 
+def other_bullets(text):
+    """mend 129 (C940-277): how many bullet marks text, from a figure on, passes that begin another statement; a bullet that
+    begins with a field's label ("\u25aa Agreement Status: Letter of Intent", NorthWestern's cards) is the same item."""
+    return sum(1 for m in BULLET_SYM.finditer(text) if not re.match(r"\s*[A-Z][\w/&-]*(?: [\w/&-]+){0,3}:", text[m.end():]))
+
+
 def in_fig_bullet(s, end, fb):
     """Whether the text ending at end sits in a bullet item that begins with a MW or GW figure (session 26015)."""
     bs = [b for b in fb if b < end]
@@ -390,7 +396,8 @@ def stage_of(before, after, s, ctx, pos=None, others=(), prev_fig=False, next_fi
     cut_a = [mm.start() for mm in SEP.finditer(after)] if next_fig else []
     cut_b = [mm.end() for mm in SEP.finditer(before)] if prev_fig else []
     aft = [(mm.start(), cls, mm.group(0)) for cls, p in STAGES if cls not in exclude for mm in p.finditer(after) if not negated(after, mm)
-           and not (cut_a and mm.start() >= cut_a[-1])]
+           and not (cut_a and mm.start() >= cut_a[-1])
+           and other_bullets(after[:mm.start()]) < 2]  # mend 129: not words two bullets on ("26 GW by 2040 ... \u2022 Home to robust data center pipeline")
     bef = [(len(before) - mm.end(), cls, mm.group(0)) for cls, p in STAGES if cls not in exclude for mm in p.finditer(before) if not negated(before, mm)
            and not (cut_b and mm.start() < cut_b[-1]) and not (prev_fig and not cut_b)]
     a, b = (min(aft) if aft else None), (min(bef) if bef else None)
@@ -413,6 +420,7 @@ def stage_of(before, after, s, ctx, pos=None, others=(), prev_fig=False, next_fi
             and (pos is None or all(abs(mm.start() - pos) < abs(mm.start() - o)
                                   or any(min(mm.start(), o) < f < max(mm.start(), o) for f in fb) for o in others))  # session 26013
             and not (pos is not None and cut_b and mm.start() < pos - len(before) + cut_b[-1])  # session 26010
+            and not (pos is not None and mm.start() > pos and other_bullets(s[pos:mm.start()]) >= 2)  # mend 129
             and (pos is None or (abs(mm.start() - pos) <= 250  # session 26002; and not across a footnote's marker (26005)
                                  and not any(min(mm.start(), pos) < f.start() < max(mm.start(), pos) for f in FOOTNOTE.finditer(s))
                                  and not any(min(mm.start(), pos) < f < max(mm.start(), pos) for f in fb)))]  # session 26009
