@@ -1,0 +1,10 @@
+# Chain 920, q1091: Which country made the largest share of its electricity from the wind in 2025, and whose share rose the most from 2024?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
+# Careful: Refused as asked: the OWID and Ember electricity table held gives each country's electricity demand and emissions, not its sources. Demand's growth from 2024 to 2025 is given instead, for the countries using 100 TWh or more in 2024.
+# owid_ember_electricity_annual: Retrieved: 20261023T233120Z (UTC) by warehouse/connectors/owid_energy.py; the data retrieved 2026-10-23T23:07:14Z, last modified 2026-09-30T14:42:02Z
+# owid_ember_electricity_annual: Source: owid:energy Our World in Data, energy dataset (based on Ember's Yearly Electricity Data and Yearly Electricity Data Europe, 2026), https://ourworldindata.org/energy
+# owid_ember_electricity_annual: File holds 12406 rows, 1990-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 12406 rows: 0 new, 12406 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+owid_ember_electricity_annual,owid_energy:PAK,electricity_demand,2025-01-01T00:00:00Z,195510000.0,2025 (MWh),Pakistan
+owid_ember_electricity_annual,owid_energy:BGD,electricity_demand,2025-01-01T00:00:00Z,118060000.0,2025 (MWh),Bangladesh
+owid_ember_electricity_annual,owid_energy:CHN,electricity_demand,2025-01-01T00:00:00Z,10563900000.0,2025 (MWh),China

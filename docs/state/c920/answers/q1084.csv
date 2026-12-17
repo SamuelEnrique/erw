@@ -1,0 +1,14 @@
+# Chain 920, q1084: How much gasoline did America buy from January to May 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
+# Careful: FHWA's monthly motor fuel gasoline volumes (gallons taxed), January to May of 2020 to 2026, summed over the places that report every one of those months. Georgia is left out by name: its fuel tax holidays of 2022 and 2026 left its gallons taxed near nil (3,968,272 in April 2026, against 443,375,797 in April 2025). North Carolina has not reported every month. Minnesota's May 2026 is FHWA's estimate.
+# fhwa_motor_fuel_monthly: Retrieved: 20261023T194440Z (UTC) by warehouse/connectors/fhwa_motor_fuel.py
+# fhwa_motor_fuel_monthly: Source: fhwa:monthly_motor_fuel FHWA, Monthly Motor Fuel Report source data, DOT DataHub, https://data.transportation.gov/stories/s/nrec-wf7k
+# fhwa_motor_fuel_monthly: File holds 7998 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+fhwa_motor_fuel_monthly,fhwa_mf:(50 places),"gasoline_volume, sum",2020-01-01T00:00:00Z,47168384154.0,January to May (gallons),2020
+fhwa_motor_fuel_monthly,fhwa_mf:(50 places),"gasoline_volume, sum",2021-01-01T00:00:00Z,51568029886.0,January to May (gallons),2021
+fhwa_motor_fuel_monthly,fhwa_mf:(50 places),"gasoline_volume, sum",2022-01-01T00:00:00Z,53258532625.0,January to May (gallons),2022
+fhwa_motor_fuel_monthly,fhwa_mf:(50 places),"gasoline_volume, sum",2023-01-01T00:00:00Z,53589393806.0,January to May (gallons),2023
+fhwa_motor_fuel_monthly,fhwa_mf:(50 places),"gasoline_volume, sum",2024-01-01T00:00:00Z,53614951506.0,January to May (gallons),2024
+fhwa_motor_fuel_monthly,fhwa_mf:(50 places),"gasoline_volume, sum",2025-01-01T00:00:00Z,53111387151.0,January to May (gallons),2025
+fhwa_motor_fuel_monthly,fhwa_mf:(50 places),"gasoline_volume, sum",2026-01-01T00:00:00Z,52846367422.0,January to May (gallons),2026

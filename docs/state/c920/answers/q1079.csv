@@ -1,0 +1,29 @@
+# Chain 920, q1079: How much of Estonia's electricity came from oil shale from January to August 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:57:20Z
+# Careful: Refused as asked: Statistics Estonia's monthly table held gives total production, hydro, wind, the sun, imports and exports, not oil shale. Production other than hydro, wind and the sun (oil shale, with gas, biomass and waste) is given for January to August of each year held, with imports, exports and use.
+# statee_estonia_electricity_monthly: Retrieved: 20261024T050510Z (UTC) by warehouse/connectors/statee_electricity.py; the query answered 2026-10-24T05:03:06Z; updated not given (the answer says 9999-12-31)
+# statee_estonia_electricity_monthly: Source: statee:KE21 Statistics Estonia, table KE21, https://andmed.stat.ee/en/stat/majandus__energeetika__energia-tarbimine-ja-tootmine__luhiajastatistika/KE21
+# statee_estonia_electricity_monthly: File holds 1344 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2005-01-01T00:00:00Z,6101000.0,January to August (MWh),2005
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2006-01-01T00:00:00Z,6392300.0,January to August (MWh),2006
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2007-01-01T00:00:00Z,7451700.0,January to August (MWh),2007
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2008-01-01T00:00:00Z,6476900.0,January to August (MWh),2008
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2009-01-01T00:00:00Z,5824600.0,January to August (MWh),2009
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2010-01-01T00:00:00Z,7993500.0,January to August (MWh),2010
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2011-01-01T00:00:00Z,8371300.0,January to August (MWh),2011
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2012-01-01T00:00:00Z,7316400.0,January to August (MWh),2012
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2013-01-01T00:00:00Z,8604400.0,January to August (MWh),2013
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2014-01-01T00:00:00Z,7677000.0,January to August (MWh),2014
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2015-01-01T00:00:00Z,6257400.0,January to August (MWh),2015
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2016-01-01T00:00:00Z,6930700.0,January to August (MWh),2016
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2017-01-01T00:00:00Z,8326200.0,January to August (MWh),2017
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2018-01-01T00:00:00Z,8029900.0,January to August (MWh),2018
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2019-01-01T00:00:00Z,4877400.0,January to August (MWh),2019
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2020-01-01T00:00:00Z,2869500.0,January to August (MWh),2020
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2021-01-01T00:00:00Z,3805400.0,January to August (MWh),2021
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2022-01-01T00:00:00Z,5169900.0,January to August (MWh),2022
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2023-01-01T00:00:00Z,2852100.0,January to August (MWh),2023
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2024-01-01T00:00:00Z,2721600.0,January to August (MWh),2024
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2025-01-01T00:00:00Z,2405500.0,January to August (MWh),2025
+statee_estonia_electricity_monthly,statee:ee,"production other than hydro, wind and the sun",2026-01-01T00:00:00Z,2063900.0,January to August (MWh),2026

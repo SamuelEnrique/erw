@@ -1,0 +1,10 @@
+# Chain 920, q1099: Which Canadian province held the most of Canada's power station capacity in 2025, and how much of it was hydro?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
+# Careful: Statistics Canada's installed generating capacity (MW) by province and territory, all classes of producer, 2025; hydro is hydraulic turbine capacity.
+# statcan_generating_capacity_annual: Retrieved: 20261024T112258Z (UTC) by warehouse/connectors/statcan_generating_capacity.py; the file retrieved 2026-10-24T11:01:55Z
+# statcan_generating_capacity_annual: Source: statcan:25-10-0022-01 Statistics Canada, Table 25-10-0022-01, Installed plants, annual generating capacity by type of electricity generation, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002201
+# statcan_generating_capacity_annual: File holds 5952 rows, one snapshot; the previous file held 5952 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statcan_generating_capacity_annual,statcan_cap:qc:all,capacity_total,2025-01-01T00:00:00Z,46281.214,2025 (MW),qc
+statcan_generating_capacity_annual,statcan_cap:on:all,capacity_total,2025-01-01T00:00:00Z,39672.458,2025 (MW),on
+statcan_generating_capacity_annual,statcan_cap:ab:all,capacity_total,2025-01-01T00:00:00Z,21926.635,2025 (MW),ab

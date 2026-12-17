@@ -1,0 +1,10 @@
+# Chain 920, q1090: Which is America's largest oil refinery on 1 January 2026, and what share of the country's capacity is it?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
+# Careful: Refused as asked: EIA's annual refinery capacity table held gives the US, its districts and its states, not single refineries. The states' operable atmospheric crude distillation capacity on 1 January 2026 (thousand barrels per calendar day) is given instead.
+# eia_refinery_capacity_annual: Retrieved: 20261022T024237Z (UTC) by warehouse/connectors/eia_refinery_capacity.py; 0 requests of 5
+# eia_refinery_capacity_annual: Source: eia:petroleum/pnp/cap1 U.S. Energy Information Administration, Refinery Capacity Report (API v2, route petroleum/pnp/cap1), https://www.eia.gov/petroleum/refinerycapacity/
+# eia_refinery_capacity_annual: File holds 62804 rows, one snapshot; the previous file held 51504 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_refinery_capacity_annual,eia_refinery_capacity:US-TX,"operable atmospheric crude distillation, 1 January 2026",2026-01-01T00:00:00Z,6134.650000000001,thousand barrels per calendar day,US-TX
+eia_refinery_capacity_annual,eia_refinery_capacity:US-LA,"operable atmospheric crude distillation, 1 January 2026",2026-01-01T00:00:00Z,3005.373,thousand barrels per calendar day,US-LA
+eia_refinery_capacity_annual,eia_refinery_capacity:US-CA,"operable atmospheric crude distillation, 1 January 2026",2026-01-01T00:00:00Z,1499.171,thousand barrels per calendar day,US-CA

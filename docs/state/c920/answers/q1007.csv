@@ -1,0 +1,40 @@
+# Chain 920, q1007: Which offshore lease produced the most oil from January to June 2026, and what share of all federal offshore oil was that?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:41:32Z
+# Careful: In part: BOEM's oil production by lease in the Gulf of America (OGOR-A, thousand barrels), January to June, the newest month held.
+# boem_ogor_lease_production_monthly: Retrieved: 20261022T024935Z (UTC) by warehouse/connectors/boem_ogor.py; 0 requests of 21
+# boem_ogor_lease_production_monthly: Source: boem:ogor_a Bureau of Ocean Energy Management, Oil and Gas Operations Reports Part A (OGOR-A), well production, https://www.data.boem.gov/Main/OGOR-A.aspx
+# boem_ogor_lease_production_monthly: File holds 1131562 rows, one snapshot; the previous file held 245710 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2025-01-01T00:00:00Z,332375.103,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem_lease:G14658,"oil_production, sum",2025-01-01T00:00:00Z,16135.015,January to June (thousand barrels),lease G14658
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2026-01-01T00:00:00Z,370920.316,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem_lease:G31938,"oil_production, sum",2026-01-01T00:00:00Z,13755.989,January to June (thousand barrels),lease G31938
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",1996-01-01T00:00:00Z,180897.715,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",1997-01-01T00:00:00Z,196583.243,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",1998-01-01T00:00:00Z,227622.029,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",1999-01-01T00:00:00Z,236280.941,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2000-01-01T00:00:00Z,256782.859,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2001-01-01T00:00:00Z,272707.28,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2002-01-01T00:00:00Z,292735.603,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2003-01-01T00:00:00Z,284617.405,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2004-01-01T00:00:00Z,275582.904,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2005-01-01T00:00:00Z,280940.056,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2006-01-01T00:00:00Z,224308.272,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2007-01-01T00:00:00Z,239392.075,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2008-01-01T00:00:00Z,239525.073,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2009-01-01T00:00:00Z,257747.548,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2010-01-01T00:00:00Z,287174.899,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2011-01-01T00:00:00Z,253880.502,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2012-01-01T00:00:00Z,230968.75400000002,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2013-01-01T00:00:00Z,228670.491,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2014-01-01T00:00:00Z,247846.023,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2015-01-01T00:00:00Z,259695.758,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2016-01-01T00:00:00Z,287567.535,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2017-01-01T00:00:00Z,309634.81,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2018-01-01T00:00:00Z,297296.405,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2019-01-01T00:00:00Z,343948.1,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2020-01-01T00:00:00Z,334536.082,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2021-01-01T00:00:00Z,328314.388,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2022-01-01T00:00:00Z,304287.843,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2023-01-01T00:00:00Z,330647.15,January to June (thousand barrels),all leases
+boem_ogor_lease_production_monthly,boem:gulf,"oil_production, sum",2024-01-01T00:00:00Z,329338.055,January to June (thousand barrels),all leases

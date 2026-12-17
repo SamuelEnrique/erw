@@ -1,0 +1,15 @@
+# Chain 920, q1022: What was the hottest hour of 2026, from 1 January to 7 November, at the weather stations held, and where was it?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:10:13Z
+# Careful: In part: NOAA's hourly temperature at the 215 stations the ERW chose for EIA's regions, 1 January to 7 November 2026 (UTC); a reading more than 15 degrees above both the hour before and the hour after is a spike and is not counted.
+# noaa_region_station_hourly_2026: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_station_hourly_2026: Source: noaa:isd_lite ISD-Lite (Integrated Surface Database, hourly), https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_region_station_hourly_2026: Source: noaa:lcd_v2 Local Climatological Data v2 (NCEI Access Data Service), https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+# noaa_region_stations: Retrieved: 20261118T024559Z (UTC) by warehouse/connectors/noaa_region_weather.py
+# noaa_region_stations: Source: erw:noaa_region_stations the ERW's choice of counties and stations, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/region_weather.md
+# noaa_region_stations: File holds 271 rows, one snapshot; the previous file held 271 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+noaa_region_station_hourly_2026,noaa:722780-23183,temperature_f,2026-07-24T23:00:00Z,116.06,the hottest hour held (degrees F),PHOENIX SKY HARBOR INTL AIRPORT
+noaa_region_station_hourly_2026,noaa:723860-23169,temperature_f,2026-08-01T23:00:00Z,114.98,the hottest hour held (degrees F),MCCARRAN INTERNATIONAL AIRPORT
+noaa_region_station_hourly_2026,noaa:723575-03950,temperature_f,2026-08-24T22:00:00Z,111.02,the hottest hour held (degrees F),LAWTON-FORT SILL RGNL ARPT
+noaa_region_station_hourly_2026,noaa:723840-23155,temperature_f,2026-08-09T23:00:00Z,109.94,the hottest hour held (degrees F),MEADOWS FIELD AIRPORT
+noaa_region_station_hourly_2026,noaa:722740-23160,temperature_f,2026-08-10T00:00:00Z,109.94,the hottest hour held (degrees F),TUCSON INTERNATIONAL AIRPORT

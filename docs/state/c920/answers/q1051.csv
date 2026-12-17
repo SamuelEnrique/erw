@@ -1,0 +1,9 @@
+# Chain 920, q1051: What was Britain's quietest day for electricity from 1 January to 22 October 2026, and how much did it use, against the quietest day of the same span of 2025?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:35:36Z
+# Careful: Elexon's initial national demand outturn (INDO), summed over each settlement day (MWh); it leaves out embedded generation the transmission system does not see.
+# elexon_gb_demand_daily: Retrieved: 20261024T002105Z (UTC) by warehouse/connectors/elexon_demand.py; the windows retrieved 2020-01-01 to 2021-12-31 2026-10-24T00:17:29Z; 2022-01-01 to 2023-12-31 2026-10-24T00:17:30Z; 2024-01-01 to 2025-12-31 2026-10-24T00:17:31Z; 2026-01-01 to 2026-10-23 2026-10-24T00:17:31Z
+# elexon_gb_demand_daily: Source: elexon:indod Elexon Limited, Balancing Mechanism Reporting Service (BMRS), Insights API, demand/outturn/daily (INDOD), https://bmrs.elexon.co.uk/
+# elexon_gb_demand_daily: File holds 1932 rows, 2021-04-27T00:00:00Z to 2026-10-23T00:00:00Z. This run wrote 1932 rows: 1932 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+elexon_gb_demand_daily,elexon:GB,indo_daily,2025-05-25T00:00:00Z,395760.0,the quietest day (MWh),2025
+elexon_gb_demand_daily,elexon:GB,indo_daily,2026-06-13T00:00:00Z,429338.0,the quietest day (MWh),2026

@@ -1,0 +1,449 @@
+# Chain 920, q1021: How high did Lake Mead stand on 22 October 2026, the newest day held, against the same day of each year held?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:10:13Z
+# Careful: The Bureau of Reclamation's pool elevation of Lake Mead (feet above sea level) on 22 October of each year from 1935; storage beside.
+# usbr_mead_powell_daily: Retrieved: 20261024T021814Z (UTC) by warehouse/connectors/usbr_colorado_reservoirs.py; the files retrieved 919/49 2026-10-24T01:35:11Z; 919/17 2026-10-24T01:35:11Z; 919/42 2026-10-24T01:35:12Z; 919/29 2026-10-24T01:35:12Z; 921/49 2026-10-24T01:35:12Z; 921/17 2026-10-24T01:35:12Z; 921/42 2026-10-24T01:35:12Z
+# usbr_mead_powell_daily: Source: usbr:hydrodata_reservoirs U.S. Bureau of Reclamation, Upper Colorado Basin Region, reservoir data (hydrodata), https://www.usbr.gov/uc/water/hydrodata/reservoir_data/919/dashboard.html
+# usbr_mead_powell_daily: File holds 192508 rows, 1934-04-01T00:00:00Z to 2026-10-22T00:00:00Z. This run wrote 192508 rows: 192508 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1935-10-22T00:00:00Z,917.400024,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1936-10-22T00:00:00Z,1022.90002,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1937-10-22T00:00:00Z,1096.83997,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1938-10-22T00:00:00Z,1172.28003,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1939-10-22T00:00:00Z,1177.03003,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1940-10-22T00:00:00Z,1174.47998,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1941-10-22T00:00:00Z,1210.64001,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1942-10-22T00:00:00Z,1200.72998,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1943-10-22T00:00:00Z,1191.39001,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1944-10-22T00:00:00Z,1182.43005,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1945-10-22T00:00:00Z,1175.09998,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1946-10-22T00:00:00Z,1154.81995,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1947-10-22T00:00:00Z,1178.21997,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1948-10-22T00:00:00Z,1177.18005,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1949-10-22T00:00:00Z,1182.20996,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1950-10-22T00:00:00Z,1165.83997,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1951-10-22T00:00:00Z,1161.34998,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1952-10-22T00:00:00Z,1185.22998,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1953-10-22T00:00:00Z,1153.94995,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1954-10-22T00:00:00Z,1113.94995,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1955-10-22T00:00:00Z,1096.08997,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1956-10-22T00:00:00Z,1103.45996,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1957-10-22T00:00:00Z,1181.91003,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1958-10-22T00:00:00Z,1193.52002,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1959-10-22T00:00:00Z,1169.88,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1960-10-22T00:00:00Z,1168.65002,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1961-10-22T00:00:00Z,1154.93005,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1962-10-22T00:00:00Z,1196.77002,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1963-10-22T00:00:00Z,1146.07996,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1964-10-22T00:00:00Z,1090.84998,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1965-10-22T00:00:00Z,1125.12,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1966-10-22T00:00:00Z,1127.91003,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1967-10-22T00:00:00Z,1129.23999,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1968-10-22T00:00:00Z,1136.78003,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1969-10-22T00:00:00Z,1146.89001,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1970-10-22T00:00:00Z,1152.02002,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1971-10-22T00:00:00Z,1154.12,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1972-10-22T00:00:00Z,1160.87,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1973-10-22T00:00:00Z,1179.58997,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1974-10-22T00:00:00Z,1173.68994,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1975-10-22T00:00:00Z,1180.52002,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1976-10-22T00:00:00Z,1181.14001,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1977-10-22T00:00:00Z,1180.26001,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1978-10-22T00:00:00Z,1186.05005,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1979-10-22T00:00:00Z,1195.38,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1980-10-22T00:00:00Z,1203.91003,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1981-10-22T00:00:00Z,1193.27002,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1982-10-22T00:00:00Z,1200.28003,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1983-10-22T00:00:00Z,1216.34998,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1984-10-22T00:00:00Z,1209.26001,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1985-10-22T00:00:00Z,1211.69995,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1986-10-22T00:00:00Z,1208.92004,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1987-10-22T00:00:00Z,1209.31006,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1988-10-22T00:00:00Z,1199.34998,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1989-10-22T00:00:00Z,1189.78003,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1990-10-22T00:00:00Z,1179.16003,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1991-10-22T00:00:00Z,1172.21997,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1992-10-22T00:00:00Z,1174.43005,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1993-10-22T00:00:00Z,1188.59,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1994-10-22T00:00:00Z,1177.93005,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1995-10-22T00:00:00Z,1185.72998,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1996-10-22T00:00:00Z,1191.48999,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1997-10-22T00:00:00Z,1208.38,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1998-10-22T00:00:00Z,1215.13,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,1999-10-22T00:00:00Z,1212.38,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2000-10-22T00:00:00Z,1196.59998,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2001-10-22T00:00:00Z,1177.95996,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2002-10-22T00:00:00Z,1154.93994,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2003-10-22T00:00:00Z,1141.95996,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2004-10-22T00:00:00Z,1126.73,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2005-10-22T00:00:00Z,1137.16,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2006-10-22T00:00:00Z,1125.98,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2007-10-22T00:00:00Z,1111.06,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2008-10-22T00:00:00Z,1107.79,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2009-10-22T00:00:00Z,1093.85,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2010-10-22T00:00:00Z,1082.69,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2011-10-22T00:00:00Z,1119.88,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2012-10-22T00:00:00Z,1116.0,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2013-10-22T00:00:00Z,1104.37,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2014-10-22T00:00:00Z,1082.48,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2015-10-22T00:00:00Z,1078.86,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2016-10-22T00:00:00Z,1075.87,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2017-10-22T00:00:00Z,1082.3,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2018-10-22T00:00:00Z,1078.87,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2019-10-22T00:00:00Z,1083.03,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2020-10-22T00:00:00Z,1082.38,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2021-10-22T00:00:00Z,1067.49,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2022-10-22T00:00:00Z,1046.23,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2023-10-22T00:00:00Z,1065.96,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2024-10-22T00:00:00Z,1062.83,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2025-10-22T00:00:00Z,1057.69,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2026-10-22T00:00:00Z,1037.16,22 October (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,pool_elevation,2022-07-28T00:00:00Z,1040.58,the lowest day from 1938 to 2025 (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2000-01-31T00:00:00Z,1214.26001,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2000-02-29T00:00:00Z,1213.79004,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2000-03-31T00:00:00Z,1211.32996,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2000-04-30T00:00:00Z,1208.78003,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2000-05-31T00:00:00Z,1207.67004,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2000-06-30T00:00:00Z,1204.08997,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2000-07-31T00:00:00Z,1199.96997,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2000-08-31T00:00:00Z,1196.66003,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2000-09-30T00:00:00Z,1196.71997,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2000-10-31T00:00:00Z,1196.66003,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2000-11-30T00:00:00Z,1196.44995,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2000-12-31T00:00:00Z,1196.12,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2001-01-31T00:00:00Z,1197.27002,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2001-02-28T00:00:00Z,1196.62,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2001-03-31T00:00:00Z,1194.68005,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2001-04-30T00:00:00Z,1190.76001,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2001-05-31T00:00:00Z,1187.31995,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2001-06-30T00:00:00Z,1183.12,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2001-07-31T00:00:00Z,1180.78003,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2001-08-31T00:00:00Z,1179.96997,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2001-09-30T00:00:00Z,1177.95996,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2001-10-31T00:00:00Z,1178.03003,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2001-11-30T00:00:00Z,1177.21997,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2001-12-31T00:00:00Z,1177.37,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2002-01-31T00:00:00Z,1177.93994,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2002-02-28T00:00:00Z,1176.5,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2002-03-31T00:00:00Z,1172.06006,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2002-04-30T00:00:00Z,1167.48999,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2002-05-31T00:00:00Z,1162.39001,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2002-06-30T00:00:00Z,1159.18994,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2002-07-31T00:00:00Z,1157.56995,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2002-08-31T00:00:00Z,1156.42004,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2002-09-30T00:00:00Z,1155.42004,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2002-10-31T00:00:00Z,1154.89001,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2002-11-30T00:00:00Z,1153.30005,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2002-12-31T00:00:00Z,1152.13,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2003-01-31T00:00:00Z,1153.32996,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2003-02-28T00:00:00Z,1154.42004,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2003-03-31T00:00:00Z,1153.08997,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2003-04-30T00:00:00Z,1148.27002,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2003-05-31T00:00:00Z,1144.68005,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2003-06-30T00:00:00Z,1143.18994,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2003-07-31T00:00:00Z,1141.93005,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2003-08-31T00:00:00Z,1143.27,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2003-09-30T00:00:00Z,1142.12,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2003-10-31T00:00:00Z,1141.17004,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2003-11-30T00:00:00Z,1139.47998,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2003-12-31T00:00:00Z,1139.12,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2004-01-31T00:00:00Z,1140.39001,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2004-02-29T00:00:00Z,1140.10999,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2004-03-31T00:00:00Z,1138.69995,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2004-04-30T00:00:00Z,1134.97998,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2004-05-31T00:00:00Z,1129.7,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2004-06-30T00:00:00Z,1126.93,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2004-07-31T00:00:00Z,1125.73,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2004-08-31T00:00:00Z,1126.67,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2004-09-30T00:00:00Z,1125.86,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2004-10-31T00:00:00Z,1127.43,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2004-11-30T00:00:00Z,1130.13,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2004-12-31T00:00:00Z,1130.01,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2005-01-31T00:00:00Z,1137.4,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2005-02-28T00:00:00Z,1143.25,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2005-03-31T00:00:00Z,1147.66,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2005-04-30T00:00:00Z,1144.45,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2005-05-31T00:00:00Z,1141.89,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2005-06-30T00:00:00Z,1140.46,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2005-07-31T00:00:00Z,1139.01,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2005-08-31T00:00:00Z,1139.61,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2005-09-30T00:00:00Z,1138.36,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2005-10-31T00:00:00Z,1137.01,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2005-11-30T00:00:00Z,1135.27,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2005-12-31T00:00:00Z,1137.52,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2006-01-31T00:00:00Z,1139.46,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2006-02-28T00:00:00Z,1141.2,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2006-03-31T00:00:00Z,1139.48,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2006-04-30T00:00:00Z,1135.94,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2006-05-31T00:00:00Z,1131.14,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2006-06-30T00:00:00Z,1128.26,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2006-07-31T00:00:00Z,1126.42,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2006-08-31T00:00:00Z,1126.54,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2006-09-30T00:00:00Z,1125.36,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2006-10-31T00:00:00Z,1126.13,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2006-11-30T00:00:00Z,1126.63,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2006-12-31T00:00:00Z,1128.12,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2007-01-31T00:00:00Z,1129.55,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2007-02-28T00:00:00Z,1129.35,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2007-03-31T00:00:00Z,1125.79,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2007-04-30T00:00:00Z,1120.69,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2007-05-31T00:00:00Z,1115.89,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2007-06-30T00:00:00Z,1113.5,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2007-07-31T00:00:00Z,1111.58,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2007-08-31T00:00:00Z,1111.84,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2007-09-30T00:00:00Z,1111.06,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2007-10-31T00:00:00Z,1110.95,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2007-11-30T00:00:00Z,1111.22,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2007-12-31T00:00:00Z,1114.81,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2008-01-31T00:00:00Z,1116.46,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2008-02-29T00:00:00Z,1116.93,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2008-03-31T00:00:00Z,1115.65,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2008-04-30T00:00:00Z,1110.61,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2008-05-31T00:00:00Z,1107.05,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2008-06-30T00:00:00Z,1104.98,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2008-07-31T00:00:00Z,1104.42,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2008-08-31T00:00:00Z,1105.13,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2008-09-30T00:00:00Z,1105.76,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2008-10-31T00:00:00Z,1107.94,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2008-11-30T00:00:00Z,1107.33,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2008-12-31T00:00:00Z,1110.97,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2009-01-31T00:00:00Z,1111.78,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2009-02-28T00:00:00Z,1111.43,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2009-03-31T00:00:00Z,1107.4,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2009-04-30T00:00:00Z,1101.26,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2009-05-31T00:00:00Z,1096.92,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2009-06-30T00:00:00Z,1095.26,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2009-07-31T00:00:00Z,1094.2,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2009-08-31T00:00:00Z,1093.73,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2009-09-30T00:00:00Z,1093.68,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2009-10-31T00:00:00Z,1093.26,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2009-11-30T00:00:00Z,1093.52,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2009-12-31T00:00:00Z,1096.3,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2010-01-31T00:00:00Z,1100.02,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2010-02-28T00:00:00Z,1103.21,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2010-03-31T00:00:00Z,1100.66,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2010-04-30T00:00:00Z,1098.0,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2010-05-31T00:00:00Z,1094.3,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2010-06-30T00:00:00Z,1089.3,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2010-07-31T00:00:00Z,1086.97,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2010-08-31T00:00:00Z,1086.91,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2010-09-30T00:00:00Z,1083.81,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2010-10-31T00:00:00Z,1082.36,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2010-11-30T00:00:00Z,1081.94,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2010-12-31T00:00:00Z,1086.3,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2011-01-31T00:00:00Z,1091.73,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2011-02-28T00:00:00Z,1095.78,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2011-03-31T00:00:00Z,1096.39,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2011-04-30T00:00:00Z,1095.76,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2011-05-31T00:00:00Z,1097.9,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2011-06-30T00:00:00Z,1102.38,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2011-07-31T00:00:00Z,1107.07,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2011-08-31T00:00:00Z,1113.45,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2011-09-30T00:00:00Z,1116.04,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2011-10-31T00:00:00Z,1121.0,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2011-11-30T00:00:00Z,1125.82,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2011-12-31T00:00:00Z,1132.83,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2012-01-31T00:00:00Z,1134.18,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2012-02-29T00:00:00Z,1133.06,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2012-03-31T00:00:00Z,1129.41,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2012-04-30T00:00:00Z,1123.93,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2012-05-31T00:00:00Z,1119.38,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2012-06-30T00:00:00Z,1115.84,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2012-07-31T00:00:00Z,1115.92,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2012-08-31T00:00:00Z,1116.56,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2012-09-30T00:00:00Z,1115.16,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2012-10-31T00:00:00Z,1116.5,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2012-11-30T00:00:00Z,1117.24,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2012-12-31T00:00:00Z,1120.36,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2013-01-31T00:00:00Z,1122.32,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2013-02-28T00:00:00Z,1122.14,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2013-03-31T00:00:00Z,1118.59,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2013-04-30T00:00:00Z,1112.91,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2013-05-31T00:00:00Z,1108.36,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2013-06-30T00:00:00Z,1105.98,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2013-07-31T00:00:00Z,1105.92,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2013-08-31T00:00:00Z,1106.13,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2013-09-30T00:00:00Z,1106.92,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2013-10-31T00:00:00Z,1104.04,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2013-11-30T00:00:00Z,1106.36,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2013-12-31T00:00:00Z,1106.73,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2014-01-31T00:00:00Z,1108.75,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2014-02-28T00:00:00Z,1107.94,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2014-03-31T00:00:00Z,1101.71,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2014-04-30T00:00:00Z,1094.55,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2014-05-31T00:00:00Z,1087.46,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2014-06-30T00:00:00Z,1082.66,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2014-07-31T00:00:00Z,1080.6,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2014-08-31T00:00:00Z,1081.55,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2014-09-30T00:00:00Z,1081.33,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2014-10-31T00:00:00Z,1082.79,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2014-11-30T00:00:00Z,1083.57,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2014-12-31T00:00:00Z,1087.79,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2015-01-31T00:00:00Z,1088.51,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2015-02-28T00:00:00Z,1088.98,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2015-03-31T00:00:00Z,1084.87,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2015-04-30T00:00:00Z,1079.03,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2015-05-31T00:00:00Z,1076.57,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2015-06-30T00:00:00Z,1075.08,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2015-07-31T00:00:00Z,1078.15,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2015-08-31T00:00:00Z,1078.31,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2015-09-30T00:00:00Z,1078.1,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2015-10-31T00:00:00Z,1078.99,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2015-11-30T00:00:00Z,1078.23,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2015-12-31T00:00:00Z,1080.91,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2016-01-31T00:00:00Z,1083.68,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2016-02-29T00:00:00Z,1084.17,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2016-03-31T00:00:00Z,1080.45,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2016-04-30T00:00:00Z,1076.13,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2016-05-31T00:00:00Z,1073.8,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2016-06-30T00:00:00Z,1071.64,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2016-07-31T00:00:00Z,1072.75,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2016-08-31T00:00:00Z,1075.17,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2016-09-30T00:00:00Z,1075.23,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2016-10-31T00:00:00Z,1076.34,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2016-11-30T00:00:00Z,1076.55,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2016-12-31T00:00:00Z,1080.82,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2017-01-31T00:00:00Z,1086.08,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2017-02-28T00:00:00Z,1089.78,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2017-03-31T00:00:00Z,1088.26,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2017-04-30T00:00:00Z,1084.89,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2017-05-31T00:00:00Z,1081.56,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2017-06-30T00:00:00Z,1079.52,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2017-07-31T00:00:00Z,1079.03,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2017-08-31T00:00:00Z,1081.44,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2017-09-30T00:00:00Z,1082.05,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2017-10-31T00:00:00Z,1082.3,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2017-11-30T00:00:00Z,1080.95,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2017-12-31T00:00:00Z,1082.52,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2018-01-31T00:00:00Z,1087.5,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2018-02-28T00:00:00Z,1088.21,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2018-03-31T00:00:00Z,1088.11,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2018-04-30T00:00:00Z,1084.49,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2018-05-31T00:00:00Z,1080.0,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2018-06-30T00:00:00Z,1076.81,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2018-07-31T00:00:00Z,1077.43,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2018-08-31T00:00:00Z,1078.88,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2018-09-30T00:00:00Z,1078.29,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2018-10-31T00:00:00Z,1078.52,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2018-11-30T00:00:00Z,1078.32,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2018-12-31T00:00:00Z,1081.46,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2019-01-31T00:00:00Z,1085.75,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2019-02-28T00:00:00Z,1087.97,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2019-03-31T00:00:00Z,1090.24,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2019-04-30T00:00:00Z,1088.95,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2019-05-31T00:00:00Z,1086.48,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2019-06-30T00:00:00Z,1084.71,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2019-07-31T00:00:00Z,1082.82,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2019-08-31T00:00:00Z,1083.45,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2019-09-30T00:00:00Z,1083.0,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2019-10-31T00:00:00Z,1082.61,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2019-11-30T00:00:00Z,1083.85,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2019-12-31T00:00:00Z,1090.49,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2020-01-31T00:00:00Z,1094.68,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2020-02-29T00:00:00Z,1096.27,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2020-03-31T00:00:00Z,1098.59,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2020-04-30T00:00:00Z,1096.39,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2020-05-31T00:00:00Z,1091.32,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2020-06-30T00:00:00Z,1087.07,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2020-07-31T00:00:00Z,1084.63,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2020-08-31T00:00:00Z,1084.04,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2020-09-30T00:00:00Z,1083.21,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2020-10-31T00:00:00Z,1081.88,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2020-11-30T00:00:00Z,1081.07,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2020-12-31T00:00:00Z,1083.72,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2021-01-31T00:00:00Z,1085.95,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2021-02-28T00:00:00Z,1087.26,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2021-03-31T00:00:00Z,1084.39,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2021-04-30T00:00:00Z,1079.3,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2021-05-31T00:00:00Z,1073.5,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2021-06-30T00:00:00Z,1068.77,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2021-07-31T00:00:00Z,1067.65,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2021-08-31T00:00:00Z,1067.96,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2021-09-30T00:00:00Z,1067.68,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2021-10-31T00:00:00Z,1066.77,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2021-11-30T00:00:00Z,1064.97,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2021-12-31T00:00:00Z,1066.39,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2022-01-31T00:00:00Z,1067.09,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2022-02-28T00:00:00Z,1066.78,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2022-03-31T00:00:00Z,1061.49,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2022-04-30T00:00:00Z,1054.69,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2022-05-31T00:00:00Z,1047.69,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2022-06-30T00:00:00Z,1043.02,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2022-07-31T00:00:00Z,1040.92,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2022-08-31T00:00:00Z,1044.28,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2022-09-30T00:00:00Z,1045.03,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2022-10-31T00:00:00Z,1046.28,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2022-11-30T00:00:00Z,1043.02,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2022-12-31T00:00:00Z,1044.82,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2023-01-31T00:00:00Z,1046.97,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2023-02-28T00:00:00Z,1047.02,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2023-03-31T00:00:00Z,1046.03,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2023-04-30T00:00:00Z,1049.69,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2023-05-31T00:00:00Z,1054.28,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2023-06-30T00:00:00Z,1056.39,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2023-07-31T00:00:00Z,1061.02,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2023-08-31T00:00:00Z,1065.35,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2023-09-30T00:00:00Z,1065.82,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2023-10-31T00:00:00Z,1065.34,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2023-11-30T00:00:00Z,1064.81,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2023-12-31T00:00:00Z,1068.05,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2024-01-31T00:00:00Z,1072.67,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2024-02-29T00:00:00Z,1076.52,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2024-03-31T00:00:00Z,1075.35,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2024-04-30T00:00:00Z,1072.24,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2024-05-31T00:00:00Z,1067.08,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2024-06-30T00:00:00Z,1062.5,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2024-07-31T00:00:00Z,1061.3795,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2024-08-31T00:00:00Z,1063.16,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2024-09-30T00:00:00Z,1063.71,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2024-10-31T00:00:00Z,1061.22,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2024-11-30T00:00:00Z,1060.89,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2024-12-31T00:00:00Z,1063.29,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2025-01-31T00:00:00Z,1066.37,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2025-02-28T00:00:00Z,1068.18,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2025-03-31T00:00:00Z,1066.43,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2025-04-30T00:00:00Z,1062.23,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2025-05-31T00:00:00Z,1057.02,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2025-06-30T00:00:00Z,1054.98,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2025-07-31T00:00:00Z,1054.14,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2025-08-31T00:00:00Z,1055.54,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2025-09-30T00:00:00Z,1057.25,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2025-10-31T00:00:00Z,1057.57,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2025-11-30T00:00:00Z,1058.91,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2025-12-31T00:00:00Z,1062.24,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2026-01-31T00:00:00Z,1065.37,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2026-02-28T00:00:00Z,1066.14,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2026-03-31T00:00:00Z,1062.05,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2026-04-30T00:00:00Z,1056.32,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2026-05-31T00:00:00Z,1050.0,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2026-06-30T00:00:00Z,1044.58,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2026-07-31T00:00:00Z,1041.1,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2026-08-31T00:00:00Z,1038.83,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2026-09-30T00:00:00Z,1037.8,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, month end",2026-10-22T00:00:00Z,1037.16,the last day held of the month (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2000-12-13T00:00:00Z,1195.68005,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2001-11-30T00:00:00Z,1177.21997,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2002-12-31T00:00:00Z,1152.13,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2003-12-30T00:00:00Z,1139.06995,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2004-07-30T00:00:00Z,1125.73,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2005-01-01T00:00:00Z,1130.11,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2006-10-03T00:00:00Z,1125.17,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2007-10-04T00:00:00Z,1110.81,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2008-07-31T00:00:00Z,1104.42,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2009-11-03T00:00:00Z,1093.21,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2010-11-27T00:00:00Z,1081.89,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2011-01-02T00:00:00Z,1086.28,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2012-11-20T00:00:00Z,1114.98,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2013-11-12T00:00:00Z,1103.79,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2014-08-12T00:00:00Z,1080.19,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2015-06-26T00:00:00Z,1074.71,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2016-07-01T00:00:00Z,1071.61,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2017-08-02T00:00:00Z,1078.92,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2018-07-11T00:00:00Z,1076.38,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2019-01-01T00:00:00Z,1081.56,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2020-11-26T00:00:00Z,1081.04,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2021-12-02T00:00:00Z,1064.91,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2022-07-28T00:00:00Z,1040.58,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2023-01-01T00:00:00Z,1044.91,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2024-11-27T00:00:00Z,1060.83,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2025-08-01T00:00:00Z,1054.07,the lowest day of the year (feet),Lake Mead
+usbr_mead_powell_daily,usbr_hydrodata:921,"pool_elevation, lowest day of the year",2026-10-22T00:00:00Z,1037.16,the lowest day of the year (feet),Lake Mead

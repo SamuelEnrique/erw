@@ -1,0 +1,10 @@
+# Chain 920, q1087: Which company added the most battery power to America's grids from August to October 2026, and how much?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
+# Careful: The ERW's monthly table of battery storage by reporting company (EIA-860M): operating MW in the US, October 2026 against August 2026. The company is the one that reports the plant to EIA, often a project company, and names are not merged. IPX Power USA, LLC, first held in September, holds batteries held in August by Intersect USA, LLC and IP Easley, LLC: the MW carried over and the MW new are given.
+# storage_owners_monthly: Retrieved: 20261204T183102Z (UTC) by warehouse/derived/storage_owners.py
+# storage_owners_monthly: Source: erw:storage_owners ERW derived table, storage owners method (docs/methods/storage_owners.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage_owners.md
+# storage_owners_monthly: File holds 28866 rows, 2026-08-01T00:00:00Z to 2026-10-01T00:00:00Z. This run wrote 9686 rows: 9686 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 19180 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+storage_owners_monthly,eia860:utility:68048,"us_operating_mw, October less August",2026-10-01T00:00:00Z,1292.0,MW added,"IPX Power USA, LLC"
+storage_owners_monthly,eia860:utility:66950,"us_operating_mw, October less August",2026-10-01T00:00:00Z,550.0,MW added,Lydian Energy
+storage_owners_monthly,eia860:utility:67160,"us_operating_mw, October less August",2026-10-01T00:00:00Z,200.0,MW added,Padua 3

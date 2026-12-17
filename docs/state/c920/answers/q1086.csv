@@ -1,0 +1,33 @@
+# Chain 920, q1086: How much gasoline did America hold in its tanks at the end of July 2026, against the end of July of each year held?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
+# Careful: EIA's monthly US ending stocks of total gasoline (thousand barrels), the end of July of each year held.
+# eia_petroleum_stocks_monthly: Retrieved: 20261021T231729Z (UTC) by warehouse/connectors/eia_petroleum_stocks.py; 0 requests of 19
+# eia_petroleum_stocks_monthly: Source: eia:petroleum/stoc/ts U.S. Energy Information Administration, Petroleum Supply Monthly, product stocks (API v2, route petroleum/stoc/ts), https://www.eia.gov/petroleum/supply/monthly/
+# eia_petroleum_stocks_monthly: File holds 18247 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2001-07-01T00:00:00Z,208530.0,end of July (thousand barrels),2001
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2002-07-01T00:00:00Z,214511.0,end of July (thousand barrels),2002
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2003-07-01T00:00:00Z,201541.0,end of July (thousand barrels),2003
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2004-07-01T00:00:00Z,211427.0,end of July (thousand barrels),2004
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2005-07-01T00:00:00Z,206858.0,end of July (thousand barrels),2005
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2006-07-01T00:00:00Z,208864.0,end of July (thousand barrels),2006
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2007-07-01T00:00:00Z,205097.0,end of July (thousand barrels),2007
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2008-07-01T00:00:00Z,206679.0,end of July (thousand barrels),2008
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2009-07-01T00:00:00Z,212496.0,end of July (thousand barrels),2009
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2010-07-01T00:00:00Z,219987.0,end of July (thousand barrels),2010
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2011-07-01T00:00:00Z,215221.0,end of July (thousand barrels),2011
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2012-07-01T00:00:00Z,209582.0,end of July (thousand barrels),2012
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2013-07-01T00:00:00Z,222356.0,end of July (thousand barrels),2013
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2014-07-01T00:00:00Z,217561.0,end of July (thousand barrels),2014
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2015-07-01T00:00:00Z,217719.0,end of July (thousand barrels),2015
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2016-07-01T00:00:00Z,240932.0,end of July (thousand barrels),2016
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2017-07-01T00:00:00Z,232859.0,end of July (thousand barrels),2017
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2018-07-01T00:00:00Z,234293.0,end of July (thousand barrels),2018
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2019-07-01T00:00:00Z,235434.0,end of July (thousand barrels),2019
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2020-07-01T00:00:00Z,250360.0,end of July (thousand barrels),2020
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2021-07-01T00:00:00Z,230765.0,end of July (thousand barrels),2021
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2022-07-01T00:00:00Z,225133.0,end of July (thousand barrels),2022
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2023-07-01T00:00:00Z,220875.0,end of July (thousand barrels),2023
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2024-07-01T00:00:00Z,224380.0,end of July (thousand barrels),2024
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2025-07-01T00:00:00Z,229626.0,end of July (thousand barrels),2025
+eia_petroleum_stocks_monthly,eia_petroleum_stocks:MGTSTUS1,ending_stocks,2026-07-01T00:00:00Z,214632.0,end of July (thousand barrels),2026

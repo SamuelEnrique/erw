@@ -1,0 +1,23 @@
+# Chain 920, q1078: How much diesel did Canadians buy from January to July 2026, against the same months of 2019?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:57:20Z
+# Careful: Statistics Canada's supply and disposition of refined petroleum products (25-10-0081): products supplied (m3) in Canada, January to July. Diesel is held only within distillate fuel oil (diesel and light heating oil together); motor gasoline is given beside it.
+# statcan_petroleum_products_monthly: Retrieved: 20261024T093019Z (UTC) by warehouse/connectors/statcan_petroleum_products.py; the file retrieved 2026-10-24T09:05:20Z
+# statcan_petroleum_products_monthly: Source: statcan:25-10-0081-01 Statistics Canada, Table 25-10-0081-01, Petroleum products by supply and disposition, monthly, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510008101
+# statcan_petroleum_products_monthly: File holds 112385 rows, one snapshot; the previous file held 112385 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statcan_petroleum_products_monthly,statcan_pp:ca:distillate,"products_supplied, sum",2019-01-01T00:00:00Z,18628001.0,"distillate, January to July (m3)",2019
+statcan_petroleum_products_monthly,statcan_pp:ca:distillate,"products_supplied, sum",2020-01-01T00:00:00Z,17455507.0,"distillate, January to July (m3)",2020
+statcan_petroleum_products_monthly,statcan_pp:ca:distillate,"products_supplied, sum",2021-01-01T00:00:00Z,17692861.0,"distillate, January to July (m3)",2021
+statcan_petroleum_products_monthly,statcan_pp:ca:distillate,"products_supplied, sum",2022-01-01T00:00:00Z,18054345.0,"distillate, January to July (m3)",2022
+statcan_petroleum_products_monthly,statcan_pp:ca:distillate,"products_supplied, sum",2023-01-01T00:00:00Z,18302994.0,"distillate, January to July (m3)",2023
+statcan_petroleum_products_monthly,statcan_pp:ca:distillate,"products_supplied, sum",2024-01-01T00:00:00Z,18487752.0,"distillate, January to July (m3)",2024
+statcan_petroleum_products_monthly,statcan_pp:ca:distillate,"products_supplied, sum",2025-01-01T00:00:00Z,18678826.0,"distillate, January to July (m3)",2025
+statcan_petroleum_products_monthly,statcan_pp:ca:distillate,"products_supplied, sum",2026-01-01T00:00:00Z,18817017.0,"distillate, January to July (m3)",2026
+statcan_petroleum_products_monthly,statcan_pp:ca:gasoline,"products_supplied, sum",2019-01-01T00:00:00Z,24437201.0,"gasoline, January to July (m3)",2019
+statcan_petroleum_products_monthly,statcan_pp:ca:gasoline,"products_supplied, sum",2020-01-01T00:00:00Z,20685946.0,"gasoline, January to July (m3)",2020
+statcan_petroleum_products_monthly,statcan_pp:ca:gasoline,"products_supplied, sum",2021-01-01T00:00:00Z,22314080.0,"gasoline, January to July (m3)",2021
+statcan_petroleum_products_monthly,statcan_pp:ca:gasoline,"products_supplied, sum",2022-01-01T00:00:00Z,23180989.0,"gasoline, January to July (m3)",2022
+statcan_petroleum_products_monthly,statcan_pp:ca:gasoline,"products_supplied, sum",2023-01-01T00:00:00Z,24339098.0,"gasoline, January to July (m3)",2023
+statcan_petroleum_products_monthly,statcan_pp:ca:gasoline,"products_supplied, sum",2024-01-01T00:00:00Z,24129669.0,"gasoline, January to July (m3)",2024
+statcan_petroleum_products_monthly,statcan_pp:ca:gasoline,"products_supplied, sum",2025-01-01T00:00:00Z,24774280.0,"gasoline, January to July (m3)",2025
+statcan_petroleum_products_monthly,statcan_pp:ca:gasoline,"products_supplied, sum",2026-01-01T00:00:00Z,24437776.0,"gasoline, January to July (m3)",2026

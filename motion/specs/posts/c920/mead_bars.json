@@ -1,0 +1,354 @@
+{
+ "id": "mead_bars",
+ "kind": "bars",
+ "title": "Lake Mead's lowest level of each year, 2000 to 2026",
+ "titleLines": 2,
+ "source": "Each year's lowest day; 2026 to 22 October. Source: U.S. Bureau of Reclamation, Lake Mead (Hoover Dam) daily pool elevation, provisional, via ERW (usbr_mead_powell_daily); feet above mean sea level; 22 October 2026 the newest day held (retrieved 24 October 2026).",
+ "rows": [
+  {
+   "label": "2000",
+   "value": 1195.68,
+   "display": "1,195.7",
+   "tone": "ink",
+   "tick": true,
+   "name": "2000, lowest on 13 Dec"
+  },
+  {
+   "label": "01",
+   "value": 1177.22,
+   "display": "1,177.2",
+   "tone": "ink",
+   "tick": true,
+   "name": "2001, lowest on 30 Nov"
+  },
+  {
+   "label": "02",
+   "value": 1152.13,
+   "display": "1,152.1",
+   "tone": "ink",
+   "tick": true,
+   "name": "2002, lowest on 31 Dec"
+  },
+  {
+   "label": "03",
+   "value": 1139.07,
+   "display": "1,139.1",
+   "tone": "ink",
+   "tick": true,
+   "name": "2003, lowest on 30 Dec"
+  },
+  {
+   "label": "04",
+   "value": 1125.73,
+   "display": "1,125.7",
+   "tone": "ink",
+   "tick": true,
+   "name": "2004, lowest on 30 Jul"
+  },
+  {
+   "label": "05",
+   "value": 1130.11,
+   "display": "1,130.1",
+   "tone": "ink",
+   "tick": true,
+   "name": "2005, lowest on 1 Jan"
+  },
+  {
+   "label": "06",
+   "value": 1125.17,
+   "display": "1,125.2",
+   "tone": "ink",
+   "tick": true,
+   "name": "2006, lowest on 3 Oct"
+  },
+  {
+   "label": "07",
+   "value": 1110.81,
+   "display": "1,110.8",
+   "tone": "ink",
+   "tick": true,
+   "name": "2007, lowest on 4 Oct"
+  },
+  {
+   "label": "08",
+   "value": 1104.42,
+   "display": "1,104.4",
+   "tone": "ink",
+   "tick": true,
+   "name": "2008, lowest on 31 Jul"
+  },
+  {
+   "label": "09",
+   "value": 1093.21,
+   "display": "1,093.2",
+   "tone": "ink",
+   "tick": true,
+   "name": "2009, lowest on 3 Nov"
+  },
+  {
+   "label": "2010",
+   "value": 1081.89,
+   "display": "1,081.9",
+   "tone": "ink",
+   "tick": true,
+   "name": "2010, lowest on 27 Nov"
+  },
+  {
+   "label": "11",
+   "value": 1086.28,
+   "display": "1,086.3",
+   "tone": "ink",
+   "tick": true,
+   "name": "2011, lowest on 2 Jan"
+  },
+  {
+   "label": "12",
+   "value": 1114.98,
+   "display": "1,115.0",
+   "tone": "ink",
+   "tick": true,
+   "name": "2012, lowest on 20 Nov"
+  },
+  {
+   "label": "13",
+   "value": 1103.79,
+   "display": "1,103.8",
+   "tone": "ink",
+   "tick": true,
+   "name": "2013, lowest on 12 Nov"
+  },
+  {
+   "label": "14",
+   "value": 1080.19,
+   "display": "1,080.2",
+   "tone": "ink",
+   "tick": true,
+   "name": "2014, lowest on 12 Aug"
+  },
+  {
+   "label": "15",
+   "value": 1074.71,
+   "display": "1,074.7",
+   "tone": "ink",
+   "tick": true,
+   "name": "2015, lowest on 26 Jun"
+  },
+  {
+   "label": "16",
+   "value": 1071.61,
+   "display": "1,071.6",
+   "tone": "ink",
+   "tick": true,
+   "name": "2016, lowest on 1 Jul"
+  },
+  {
+   "label": "17",
+   "value": 1078.92,
+   "display": "1,078.9",
+   "tone": "ink",
+   "tick": true,
+   "name": "2017, lowest on 2 Aug"
+  },
+  {
+   "label": "18",
+   "value": 1076.38,
+   "display": "1,076.4",
+   "tone": "ink",
+   "tick": true,
+   "name": "2018, lowest on 11 Jul"
+  },
+  {
+   "label": "19",
+   "value": 1081.56,
+   "display": "1,081.6",
+   "tone": "ink",
+   "tick": true,
+   "name": "2019, lowest on 1 Jan"
+  },
+  {
+   "label": "2020",
+   "value": 1081.04,
+   "display": "1,081.0",
+   "tone": "ink",
+   "tick": true,
+   "name": "2020, lowest on 26 Nov"
+  },
+  {
+   "label": "21",
+   "value": 1064.91,
+   "display": "1,064.9",
+   "tone": "ink",
+   "tick": true,
+   "name": "2021, lowest on 2 Dec"
+  },
+  {
+   "label": "22",
+   "value": 1040.58,
+   "display": "1,040.6",
+   "tone": "ink",
+   "tick": true,
+   "name": "2022, lowest on 28 Jul"
+  },
+  {
+   "label": "23",
+   "value": 1044.91,
+   "display": "1,044.9",
+   "tone": "ink",
+   "tick": true,
+   "name": "2023, lowest on 1 Jan"
+  },
+  {
+   "label": "24",
+   "value": 1060.83,
+   "display": "1,060.8",
+   "tone": "ink",
+   "tick": true,
+   "name": "2024, lowest on 27 Nov"
+  },
+  {
+   "label": "25",
+   "value": 1054.07,
+   "display": "1,054.1",
+   "tone": "ink",
+   "tick": true,
+   "name": "2025, lowest on 1 Aug"
+  },
+  {
+   "label": "2026",
+   "value": 1037.16,
+   "display": "1,037.2",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026, lowest on 22 Oct"
+  }
+ ],
+ "barYMin": 1000,
+ "yMax": 1220,
+ "yTicks": [
+  {
+   "v": 1000,
+   "label": "1,000"
+  },
+  {
+   "v": 1050,
+   "label": "1,050"
+  },
+  {
+   "v": 1100,
+   "label": "1,100"
+  },
+  {
+   "v": 1150,
+   "label": "1,150"
+  },
+  {
+   "v": 1200,
+   "label": "1,200 feet"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "feet above sea level, the year's lowest day:"
+ },
+ "holdRow": 26,
+ "notes": [
+  {
+   "i": 22,
+   "dx": 0,
+   "dy": -10,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "2022: 1,040.6"
+   ]
+  },
+  {
+   "i": 26,
+   "dx": -6,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "2026: the lowest since 1937"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1021",
+  "year_lowest_ft": {
+   "2000": 1195.68005,
+   "2001": 1177.21997,
+   "2002": 1152.13,
+   "2003": 1139.06995,
+   "2004": 1125.73,
+   "2005": 1130.11,
+   "2006": 1125.17,
+   "2007": 1110.81,
+   "2008": 1104.42,
+   "2009": 1093.21,
+   "2010": 1081.89,
+   "2011": 1086.28,
+   "2012": 1114.98,
+   "2013": 1103.79,
+   "2014": 1080.19,
+   "2015": 1074.71,
+   "2016": 1071.61,
+   "2017": 1078.92,
+   "2018": 1076.38,
+   "2019": 1081.56,
+   "2020": 1081.04,
+   "2021": 1064.91,
+   "2022": 1040.58,
+   "2023": 1044.91,
+   "2024": 1060.83,
+   "2025": 1054.07,
+   "2026": 1037.16
+  },
+  "year_lowest_day": {
+   "2000": "2000-12-13",
+   "2001": "2001-11-30",
+   "2002": "2002-12-31",
+   "2003": "2003-12-30",
+   "2004": "2004-07-30",
+   "2005": "2005-01-01",
+   "2006": "2006-10-03",
+   "2007": "2007-10-04",
+   "2008": "2008-07-31",
+   "2009": "2009-11-03",
+   "2010": "2010-11-27",
+   "2011": "2011-01-02",
+   "2012": "2012-11-20",
+   "2013": "2013-11-12",
+   "2014": "2014-08-12",
+   "2015": "2015-06-26",
+   "2016": "2016-07-01",
+   "2017": "2017-08-02",
+   "2018": "2018-07-11",
+   "2019": "2019-01-01",
+   "2020": "2020-11-26",
+   "2021": "2021-12-02",
+   "2022": "2022-07-28",
+   "2023": "2023-01-01",
+   "2024": "2024-11-27",
+   "2025": "2025-08-01",
+   "2026": "2026-10-22"
+  }
+ }
+}

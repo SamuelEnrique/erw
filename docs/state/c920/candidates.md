@@ -1078,6 +1078,7 @@ The questions are in `questions_q.md`, committed before any table was opened for
 - **The map.** Measures proposed: (1) home minus business, cents; (2) home over business, percent; (3) the home price alone. Measures 1 and 2 are drawn.
 
 **Q3 (for the trade). 2026's retirements were low (q281).** 2.2 GW closed from January to October 2026, after 17.3 GW in 2023, 11.5 in 2024 and 5.7 in 2025; owners planned 3.9 GW more for December (coal 2.6, gas 1.3). Five professionals stopped ("the low 2.2 GW to October is the real story", E d2). **Be careful about:** December's figure is plans from one vintage (October 2026); no table holds emergency orders; lead with what closed.
+- **Round Y51 adds (q1015, Part BA):** on net summer capacity 2025's 5.1 GW is the least since 2008 (2.6 GW) and 46% less than 2024's 9.5 GW; see Part BA below.
 
 **Q4 (for the trade). The year-end rush of new plants (q282).** 31.4 GW was planned for November and December 2026, 31.1 under construction, against 47.0 GW switched on to October. November and December took 25% to 43% of each year's new capacity from 2015 to 2025, so 40% would be at the top of the usual. **Be careful about:** owners' plans; as of October.
 
@@ -1444,6 +1445,7 @@ The questions are in `questions_t.md`, committed before any table was opened for
   - The simultaneous peak (3,675 MW), not the sum of each load's own peak (3,900).
   - A request is not a facility; the table does not say which loads are data centres.
   - Approved loads ramp up over years (E d3); the schedules are not held, so the post does not say why drawn trails approved.
+- **Round Y51 adds (q1016, Part BA):** the load ERCOT believes is running stayed between 3.69 and 4.19 GW in every report from July 2025, while approved load rose to 8.93 GW; see Part BA below.
   - ERCOT, not Texas: ERCOT serves most of the state, not all.
 - **Readers:** round Y20, T8: every professional stopped in every draw; six pass-ons ("to our deal team and investment committee underwriting data-centre power demand", I d1); every outsider wrote "cannot say".
 - **Stills and films:**
@@ -2859,3 +2861,170 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y50.md`. The round is 
   - `fedrev_bars`: January to August of each year from 2015 to 2026, without bids; 2022 and 2026 are marked.
   - Specs `build_specs_az.py`, 50 checks, 0 differ.
   - A map could show the bids by county, but two counties carry nearly all of it, so no map is drawn.
+
+## Part BA: the 20 answers (q1001 to q1020)
+
+- **Answers:** questions in `questions_ba.md`, written before any table was opened; each names its span. Three groups: oil and gas at home, power in America, power and gas abroad. Answers in `answers/q1001` to `q1020` (CSV, Python and Stata) and `answersBA.json`, built by `build_ba.py`.
+- **Route 2:** `count_csv_ba.py`, committed before route 1's code was written. After the extensions of round Y51: 1,193 figures, 0 differ.
+- **Faults found before any reader:**
+  - EIA's pipeline codes name the receiving district first (MCRMPP2P31 is the Midwest's receipts from the Gulf Coast); route 2's first draft read them the other way, and the table's own series list corrected it before route 1 (q1009).
+  - Romania's 2026 holds 283 of the days to 22 October, 2025 294: each country is compared over the days held in both years (q1019).
+  - The EU27 gas total ends in August 2026 (q1018 is January to August); BOEM's lease production ends in June (q1007 is January to June).
+- **Refused as asked:** q1006 (`eia_crude_imports_detail_monthly` holds imports by origin, port and grade, not by company; the ports are given) and q1014 (`ba_supply_monthly` holds trade and demand, not generation by fuel).
+- **Answered in part, each by name:** q1002, q1004, q1007, q1010, q1012, q1013, q1015, q1016, q1018, q1019, q1020.
+- **Scored for round Y51:** q1007, q1016, q1019, q1002, q1003, q1012, q1015, q1020 and q1011.
+
+## Round Y51: two met the rule for the trade, both repeats; nothing new kept
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y51.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0.
+- **T3 (q1016) repeats V2 (q391)** and **T10 (q1015) repeats Q3 (q281)**: every professional stopped for each in every draw (six and five pass-ons). The questions were checked by subject and table and against the kept findings' titles, not their bodies, which held these figures. From Part BB each question is also checked against the kept findings' bodies.
+- **What the readers' faults add to V2:** approved load rose 2.05 GW from 28 May 2025 to 19 June 2026 (6.87 to 8.93 GW, 30%); the sum of each approved load's own highest hour, what ERCOT believes is operational, rose 0.41 GW (3.49 to 3.90 GW, 12%), and stayed between 3.69 and 4.19 GW in every report from July 2025. The share running fell from 51% to 44%. Drawn at once, 3.68 GW, so curtailment at the system peak explains little of the gap. ERCOT wrote the months of its January to March 2026 reports as 2025.
+- **What they add to Q3:** in net summer capacity, as EIA usually counts it, 2025's retirements were 5.1 GW, the least since 2008 (2.6 GW) and 46% less than 2024's 9.5 GW; 2018's 23.3 GW is the most of any year held. The list of operating generators (October 2026) holds 5.8 GW planned to retire in 2026, 9.6 GW in 2027 and 14.7 GW in 2028, and none still planned for 2025 or before.
+- **Also found:** Japan's rise in US exports (T8) was crude oil, not propane: crude from 19.0 to 102.5 million barrels (January to July), propane from 90.3 to 103.4 million. Every professional stopped for T8 and no one passed it on.
+- **Dead in Part BA.**
+  - **Failed the panel:** q1007 (the Gulf's record; engineers only, no pass-on), q1012 (no pass-on), q1002 (outsiders only), q1003, q1011, q1019, q1020 (few or no stops).
+  - **Not sent to the panel:** q1001, q1004, q1005, q1006 and q1014 (refused), q1008, q1009, q1010, q1013, q1017, q1018.
+
+## Part BB: the 20 answers (q1021 to q1040)
+
+- **Answers:** questions in `questions_bb.md`, written before any table was opened; each names its span. Four groups: water, heat and the grid; plants, owners and what they give off; fuels at home; abroad. Answers in `answers/q1021` to `q1040` (CSV, Python and Stata) and `answersBB.json`, built by `build_bb.py`.
+- **Route 2:** `count_csv_bb.py`, committed before route 1's code was written. After the extensions and the mending of round Y52: 1,031 figures, 0 differ.
+- **Faults found before any reader:**
+  - The hourly weather holds spikes (165.2 degrees F at Waukegan, Illinois, on 28 July 2026) and many stations at exactly 100.04 degrees F for a single hour; q1022 leaves out a reading more than 15 degrees above both neighbouring hours, and is not sent.
+  - EIA prints "(s)" for a biofuel capacity under half a unit; that plant is counted and not summed (q1031).
+  - The EU27 oil total ends in June 2026 (q1037, q1038 January to June); the power burn ends in July (q1034 June and July).
+- **Found by the readers (round Y52):** the NRC reactor list's licence dates come from its dataset of 2022; the four reactors past their listed dates were renewed since (q1027, mended in both routes, route 2 first).
+- **Refused as asked:** q1035 (`eia_crude_first_purchase_prices` holds four states and the Mars blend, not every state, and no price for the country; the four are compared).
+- **Answered in part, each by name:** q1022 to q1030, q1034, q1036 to q1038.
+- **Checked against the kept findings' bodies before sending** (round Y51's lesson): q1025 is Y10 (q577, ERCOT's responsive reserve at $1.57); q1040 repeats q419 (dead); q1032 repeats q413 (dead); q1033 stands beside Y8 (q523); q1024 beside kept finding 5 (q16).
+- **Scored for round Y52:** q1021, q1034, q1037, q1038, q1023, q1036, q1027, q1031 and q1028.
+
+## Round Y52: one kept for every reader
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y52.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). T1 survives R0, with all nine readers stopping, and is kept. T10 survives R0 too but is not kept: the readers' fault (timely renewal) was right, and the renewals table shows all four reactors renewed.
+
+### Y45 (q1021): Lake Mead at its lowest since 1937
+
+- **The one sentence:** On 22 October 2026, the newest day held, Lake Mead stood lower than on any day since 1937, when it was still filling.
+- **The one number:** 1,037.16 feet above sea level.
+- **The numbers:**
+  - 22 October 2026: 1,037.16 feet, the lowest day from 1938 on.
+  - The earlier low: 1,040.58 feet on 28 July 2022, 3.4 feet higher.
+  - 2026 has been below that low every day since 6 August: 78 days to 22 October.
+  - 20.5 feet under 22 October 2025 (1,057.69 feet), and 159.4 feet under 22 October 2000 (1,196.60 feet); on 22 October, the highest year was 1983 (1,216.35 feet).
+  - Water held on 22 October: 6.78 million acre-feet against 8.25 million a year before, 18% less.
+  - On 22 October of the 92 years held, only 1935 and 1936 were lower, the lake still filling.
+- **What the readers got right:**
+  - A December post with an October reading: the first sentence says "the newest day held", and the source line gives the retrieval date (24 October 2026).
+  - "Since the lake first filled" is loose: the kept form says "since 1937, when it was still filling" (the lake passed 1,037 feet during 1937).
+  - No cause is given: the table holds the level and the water, not the river's flow into it or the rules that share it.
+- **Why now:** the turn of the year, when the West plans its water and its hydro power for 2027; the lake has been below its old low since August.
+- **Source line:** "Source: U.S. Bureau of Reclamation, Lake Mead (Hoover Dam) daily pool elevation, provisional, via ERW (usbr_mead_powell_daily). Feet above mean sea level at the end of each day, 1938 to 22 October 2026 (the newest day held, retrieved 24 October 2026)."
+- **Be careful about:**
+  - The figures are Reclamation's provisional data.
+  - 22 October 2026 is the newest day held; the level since is not known here.
+  - 1935 to 1937 are left out of "since": the lake was filling.
+- **Two charts:**
+  - `mead_run`: the level each day, 1938 to 22 October 2026, the axis not from 0 (a level above sea level has no natural zero; the axis names its range), the 2022 low drawn as a line.
+  - `mead_bars`: the lowest day of each year, 2000 to 2026, 2022 and 2026 marked.
+  - Specs `build_specs_bb.py` (`e09a8564e`): 704 checks, 0 differ.
+  - A map would show one lake, so none is drawn.
+- **Dead in Part BB.**
+  - **Survived R0, not kept:** q1027 (the reactor list's dates were out of date; see round Y52).
+  - **Failed the panel:** q1034 (gas burned for power; investors only, no pass-on, "a tie"), q1023 (engineers only, no pass-on), q1037, q1038, q1036, q1031, q1028 (few or no stops).
+  - **Not sent to the panel:** q1022 (the weather's artifacts), q1024, q1025, q1032, q1033, q1040 (told before), q1026, q1029, q1030, q1035 (refused), q1039.
+
+## Part BC: the 20 answers (q1041 to q1060)
+
+- **Answers:** questions in `questions_bc.md`, written before any table was opened; each names its span. Four groups: power in America; fuel and federal land; abroad; trade between US regions. Answers in `answers/q1041` to `q1060` (CSV, Python and Stata) and `answersBC.json`, built by `build_bc.py`.
+- **Route 2:** `count_csv_bc.py`, committed before route 1's code was written. After the extension of round Y53: 699 figures, 0 differ.
+- **Faults found before any reader** (`runs/c920/faults_y53.py` and its outputs):
+  - San Diego's 2026 peak hours come at 8 to 10 am local time, 226 of them above 2025's highest: q1046 is not sent.
+  - SPP's day-ahead forecast stood 5 to 10 GW above the demand on every day from 22 to 30 January 2026, and equals it in every hour of 20 January: q1043 is not sent.
+  - The central plains' and the Midwest's own reports of the flow between them differ by up to 6.4 GW on average in a month of 2026: that pair's rise is not used.
+  - Eurostat's EU27 rows from Qatar end in March 2026, and the table leaves out zeros and blanks alike: Qatar's fall is not used.
+- **Found by the readers (round Y53):** `caiso_battery_storage` begins on 24 August 2025, so 2025's most was a part year's; q1042 extended with each year's highest hour from `caiso_fuel_supply_history` and `caiso_fuel_supply` (route 2 first).
+- **Refused as asked:** q1047 (no oil in the fuel costs; gas and coal given), q1048 (no crude production in the Outlook's series held; the shares of generation given), q1058 (no India; the US, Canada and Mexico given), q1059 (no coal in Denmark's supply; production other than wind, hydro and the sun given).
+- **Answered in part, each by name:** q1042, q1043, q1045, q1046, q1049, q1057.
+- **Checked against the kept findings' bodies before sending:** California's batteries are in G3 (q96, the hour from 7 to 8 pm); December's net imports are Y40 (q902); lease revenue is Y44 (q988); Denmark's wind was told in q314 (dead).
+- **Scored for round Y53:** q1042, q1049, q1052, q1055, q1060, q1054, q1050, q1053 and q1057.
+
+## Round Y53: one kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y53.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). None survives R0. T1 meets the trade rule (every professional stopped in all three draws, three passed it on) and is kept, after its fault was mended: the 2025 base was a part year's.
+
+### Y46 (q1042): California's batteries, their highest hour each year
+
+- **The one sentence:** In their highest hour of 2026, California's batteries gave the grid 12.7 GW, 18% more than in their highest hour of 2025 and 54 times that of 2020.
+- **The one number:** 12,681 MW (12.7 GW), the hour from 7 pm on 19 August 2026, California time.
+- **The numbers:**
+  - Each year's highest hour, CAISO's grid: 234 MW (2020), 1,362 (2021), 2,963 (2022), 4,781 (2023), 7,849 (2024), 10,707 (2025, the hour from 7 pm on 6 August), 12,681 (2026 to 13 December). Each year from 2020 is above the year before.
+  - 18.4% more than 2025's highest hour; 54 times 2020's.
+  - The most at one five-minute moment: 13,441 MW, at 8:10 pm on 18 August 2026 (CAISO's battery table, held from 24 August 2025).
+  - The most charging at one moment: 11,838 MW, on 6 October 2026.
+- **What the readers got right:**
+  - The post compared 2026 with a part year (2025 from 24 August): the kept form uses the hourly series, whole years from 2019.
+  - "Figures held here" and "CAISO" without a name: the kept form says California's grid operator.
+  - It confirms what the trade already expects; it is kept for the trade, not for every reader.
+- **Why now:** the turn of the year; 2026's highest hour is the year's figure, and the summer that set it is over.
+- **Source line:** "Source: California ISO (CAISO), Today's Outlook, supply by fuel, batteries, via ERW (caiso_fuel_supply, caiso_fuel_supply_history). The highest hour of each year (the mean of the hour's five-minute values, MW), CAISO's grid, 2020 to 13 December 2026."
+- **Be careful about:**
+  - The fleet's net output each hour: batteries charging in the same hour are netted out.
+  - CAISO's grid is most of California, not all of it.
+  - 2026 runs to 13 December; its highest hour came in August, so December is unlikely to change it, but it is not known here.
+  - Hours are California time; the table's are UTC (the hour from 02:00 UTC on 20 August).
+- **Two charts:**
+  - `battpeak_bars`: the highest hour of each year, 2020 to 2026, the axis from 0.
+  - `battpeak_day`: the batteries every five minutes through 18 August 2026, California time, the five-minute peak named.
+  - Specs `build_specs_bc.py` (`599d7967f`): 315 checks, 0 differ.
+  - A map would show one grid, so none is drawn.
+- **Dead in Part BC.**
+  - **Failed the panel:** q1049 (federal acres; engineers only, no pass-on, "acres are not output"), q1060 (engineers only, no pass-on), q1050, q1052, q1053, q1054, q1055, q1057 (few or no stops).
+  - **Not sent to the panel:** q1043 and q1046 (the faults above), q1041, q1044, q1045, q1051, q1056, q1047, q1048, q1058, q1059 (refused).
+
+## Part BD: the 20 answers (q1061 to q1080)
+
+- **Answers:** questions in `questions_bd.md`, written before any table was opened; each names its span. Four groups: water, weather and the grid at home; plants, lines and land; fuel prices and the world's markets; abroad. Answers in `answers/q1061` to `q1080` (CSV, Python and Stata) and `answersBD.json`, built by `build_bd.py`.
+- **Route 2:** `count_csv_bd.py`, committed before route 1's code was written. After the mends and extensions: 864 figures, 0 differ.
+- **Faults found before any reader** (`runs/c920/faults_bd1.py` to `faults_bd4.py` and their outputs):
+  - q1065 (California's carbon intensity 38% lower) is EIA's reporting break of 16 December 2025, which the ERW's own fault record names (`eia930_ciso_generation_break`): not sent.
+  - q1075: Eurostat's two crude tables disagree (US crude to the EU +24.0% by field, -1.8% by partner in tonnes, January to August): not sent.
+  - q1067: the solar database lists projects to 2025 only; EIA's October 2026 list gives Texas 35.1 GW and California 26.0: not sent.
+  - q1072 counted 175 preparation plants among 605 "mines": mended in both routes (430 mines).
+  - q1064 extended with Arkansas's every map from 2025 and its highest of each year.
+- **Found by the readers (round Y54):** HIFLD prints owners as each source wrote them; American Electric Power's 14 names hold 6,470 miles of line of 345 kV or more, more than Bonneville's 6,222: q1069 mended in both routes. EIA lists Plaquemines as commissioning while it shipped 20.6% of America's LNG from January to September 2026: q1071's "seven operating terminals" misleads.
+- **Refused as asked:** q1062 (no Lake Powell; Flaming Gorge given), q1066 (no states; the grids given), q1070 (no acres or state; the leases by status given), q1074 (no destinations; the terminals given), q1079 (no oil shale; production other than hydro, wind and the sun given).
+- **Answered in part, each by name:** q1061, q1063, q1064, q1065, q1073, q1075, q1077, q1078 (distillate, not diesel alone), q1080 (output, not use).
+- **Checked against the kept findings' bodies before sending:** q1061 repeats Y19 (q663, California's 2026 with no emergency alert); q1066 is close to Y16 (q665, Texas's battery power against California's); q1073 repeats Y32 (q827, gas in Europe and Asia); q1074 repeats q54 and N4 (q233, LNG exports). None was sent.
+- **Scored for round Y54:** q1064, q1077, q1079, q1063, q1076, q1072, q1071, q1069 and q1068.
+
+## Round Y54: nothing kept
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y54.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). None survives R0, and none meets the trade rule.
+- **Closest:** T10 (q1071, Sabine Pass): every investor and two engineers stopped, one passed it on. T3 (q1077, Canada to the US) and T6 (q1063, Lees Ferry): every engineer and one investor stopped.
+- **Dead in Part BD.**
+  - **Failed the panel:** q1071 (one pass-on; its count of operating terminals misleads), q1077 (one investor; gross, not net), q1063 (one investor; a release, not a river's flow), q1064 (two engineers; an eight-week-old map), q1069 (owner names split; mended), q1072, q1076, q1079, q1068 (few or no stops).
+  - **Not sent to the panel:** q1061, q1066, q1073, q1074 (repeats), q1065, q1067, q1075 (faults), q1062, q1070 (refused), q1078, q1080.
+
+## Part BE: the 20 answers (q1081 to q1100)
+
+- **Answers:** questions in `questions_be.md`, written before any table was opened; each names its span. Four groups: America this autumn; what America has built; the world's power; carbon, capacity and jobs. Answers in `answers/q1081` to `q1100` (CSV, Python and Stata) and `answersBE.json`, built by `build_be.py`.
+- **Route 2:** `count_csv_be.py`, committed before route 1's code was written. After the mends and extensions: 711 figures, 0 differ.
+- **Faults found before any reader** (`runs/c920/faults_be1.py`, `faults_be2.py` and their outputs):
+  - q1084: FHWA marks Georgia's April and May 2026 "Gas Holiday" (a fuel tax suspension; 3,968,272 gallons taxed in April against 443,375,797 a year before). Mended in both routes before route 1: Georgia left out by name, and January to May 2026 is 0.5% below 2025, not 2.4%. Not sent: half a percent.
+  - q1087: IPX Power USA, first held in September with 1,292 MW, took over 1,192 MW that Intersect USA and IP Easley reported in August (EIA-860M's October list names the eight batteries; Aramis I, 100 MW, is new). Mended in both routes; Lydian Energy's 550 MW (400 on ERCOT) is the most a company added.
+  - q1092: Eurostat holds no 2025 count for Germany, Estonia, Ireland or Lithuania; Germany added 33,954 points in 2024 alone, more than France's 30,807 in 2025: not sent.
+  - q1086: the monthly stocks end in July; the weekly table agrees (209,658 thousand barrels, the least last week of July since 2012) and runs to December: not sent as stale.
+  - q1081: no quarter-hour above USD 1,000 at a Texas hub from 1 October to 15 December 2026, but ERCOT's longer hub history has none in the same days of 2021 and 2025 either: not sent.
+- **Refused as asked:** q1090 (no single refineries; the states given: Texas 33.8% of the crude distillation capacity), q1091 (no sources; demand given).
+- **Answered in part, each by name:** q1093 (the countries' 2025 not held; 2024 given), q1094 (imports by year only), q1098 (to 2024; China 73% of the world's rise from 2023), q1100 (states for 2025 only; the US for both years).
+- **Checked against the kept findings' bodies before sending:** q1083 (El Nino index, June to August, +1.8 C, the most since 1950) repeats U2 (q365, July to September's +2.16 C): not sent. T7 (q1089) differs from Y6 (q520, permits): production, not permits.
+- **Scored for round Y55:** q1082, q1085, q1097, q1100, q1089, q1087, q1096, q1099 and q1095.
+
+## Round Y55: nothing kept
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y55.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). None survives R0, and none meets the trade rule.
+- **Closest:** T6 (q1100, America's energy jobs): every engineer and two investors stopped, one passed it on; motor vehicles are 58.3% of the fall, and without them jobs fell 0.62%. T8 (q1087, the batteries added): every investor stopped and passed it on, one engineer stopped.
+- **Dead in Part BE.**
+  - **Failed the panel:** q1100 (one pass-on; motor vehicles lead the fall), q1087 (one engineer; the ERW's own table named in the source line), q1082 (every engineer, no investor; eight years, and the post misdescribed the population weighting), q1085 (a tie with 2018 called second; capacity 3.0% lower), q1097 (a spring quarter's share), q1095 (January to July's share; 14.7% over 2025), q1096, q1089, q1099 (few or no stops).
+  - **Not sent to the panel:** q1083 (repeat), q1084, q1086, q1092, q1081 (faults or weak), q1090, q1091 (refused), q1093, q1094, q1098 (in part, old figures), q1088 (its table ends in September 2025).

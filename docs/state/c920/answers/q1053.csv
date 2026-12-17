@@ -1,0 +1,21 @@
+# Chain 920, q1053: How much electricity did Italy bring in from abroad from 1 January to 21 October 2026, against the same span of 2025?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:35:36Z
+# Careful: Energy-Charts' cross-border trading for Italy (net imports positive) and its load, summed (MWh, a quarter-hour value a quarter of an hour) over the UTC times from 1 January to 21 October of each year from 2020.
+# energy_charts_italy_power: Retrieved: 20261024T050358Z (UTC) by warehouse/connectors/energy_charts_italy.py; the answers retrieved 2020 2026-10-24T04:58:12Z; 2021 2026-10-24T04:58:47Z; 2022 2026-10-24T04:59:21Z; 2023 2026-10-24T04:59:55Z; 2024 2026-10-24T05:00:30Z; 2025 2026-10-24T05:01:04Z; 2026 2026-10-24T05:01:39Z
+# energy_charts_italy_power: Source: energy_charts:public_power_it Energy-Charts.info (Fraunhofer ISE), API, public_power, country it, https://api.energy-charts.info/
+# energy_charts_italy_power: File holds 1329375 rows, 2019-12-31T23:00:00Z to 2026-10-22T21:45:00Z. This run wrote 1329375 rows: 1329375 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+energy_charts_italy_power,energy_charts,"net_imports, sum",2020-01-01T00:00:00Z,24640653.5,net_imports (MWh),2020
+energy_charts_italy_power,energy_charts,"load, sum",2020-01-01T00:00:00Z,218647458.0,load (MWh),2020
+energy_charts_italy_power,energy_charts,"net_imports, sum",2021-01-01T00:00:00Z,37714988.0,net_imports (MWh),2021
+energy_charts_italy_power,energy_charts,"load, sum",2021-01-01T00:00:00Z,232364430.0,load (MWh),2021
+energy_charts_italy_power,energy_charts,"net_imports, sum",2022-01-01T00:00:00Z,35699406.0,net_imports (MWh),2022
+energy_charts_italy_power,energy_charts,"load, sum",2022-01-01T00:00:00Z,234145763.0,load (MWh),2022
+energy_charts_italy_power,energy_charts,"net_imports, sum",2023-01-01T00:00:00Z,41244948.7,net_imports (MWh),2023
+energy_charts_italy_power,energy_charts,"load, sum",2023-01-01T00:00:00Z,223542557.0,load (MWh),2023
+energy_charts_italy_power,energy_charts,"net_imports, sum",2024-01-01T00:00:00Z,42263591.7,net_imports (MWh),2024
+energy_charts_italy_power,energy_charts,"load, sum",2024-01-01T00:00:00Z,225725424.0,load (MWh),2024
+energy_charts_italy_power,energy_charts,"net_imports, sum",2025-01-01T00:00:00Z,39440836.6,net_imports (MWh),2025
+energy_charts_italy_power,energy_charts,"load, sum",2025-01-01T00:00:00Z,222891130.0,load (MWh),2025
+energy_charts_italy_power,energy_charts,"net_imports, sum",2026-01-01T00:00:00Z,42700456.025,net_imports (MWh),2026
+energy_charts_italy_power,energy_charts,"load, sum",2026-01-01T00:00:00Z,231707293.5,load (MWh),2026

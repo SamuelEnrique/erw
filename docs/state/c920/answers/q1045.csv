@@ -1,0 +1,11 @@
+# Chain 920, q1045: Which grid's transmission limits bound for the most hours from January to November 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:35:36Z
+# Careful: In part: CAISO's and SPP's day-ahead constraints only; the hours each constraint bound, summed over the constraints (constraint-hours), each operator's local months January to November.
+# constraints_binding_monthly: Retrieved: 20261216T030107Z (UTC) by warehouse/derived/congestion_page.py
+# constraints_binding_monthly: Source: erw:constraints_binding_monthly ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_congestion.md
+# constraints_binding_monthly: File holds 228468 rows, 2014-03-01T00:00:00Z to 2026-12-01T00:00:00Z (caiso_dam: 63884 rows, 2015-01-01T00:00:00Z to 2026-12-01T00:00:00Z, 3824 entities; spp_dam: 164584 rows, 2014-03-01T00:00:00Z to 2026-12-01T00:00:00Z, 12643 entities). This run wrote 228468 rows: 0 new, 228468 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, 
+table,entity,variable,ts_utc,value,role,label
+constraints_binding_monthly,caiso_dam,"hours_bound, sum",2025-01-01T00:00:00Z,66078.0,January to November (constraint-hours),caiso_dam 2025
+constraints_binding_monthly,caiso_dam,"hours_bound, sum",2026-01-01T00:00:00Z,65966.0,January to November (constraint-hours),caiso_dam 2026
+constraints_binding_monthly,spp_dam,"hours_bound, sum",2025-01-01T00:00:00Z,132211.0,January to November (constraint-hours),spp_dam 2025
+constraints_binding_monthly,spp_dam,"hours_bound, sum",2026-01-01T00:00:00Z,124409.0,January to November (constraint-hours),spp_dam 2026
