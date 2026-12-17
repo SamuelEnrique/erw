@@ -653,5 +653,19 @@ class TestMendSixtySix(unittest.TestCase):  # session 26023, eye read 22 D34
         self.assertEqual(r["12"]["status"], "asked")
 
 
+class TestMendSixtySeven(unittest.TestCase):  # session 26023, eye read 24 K16
+    def test_a_label_of_other_load_right_before_the_figure(self):  # Sempra's deck of 5 November 2026
+        rec = find("sempra", "Potential increase to current 2 57% Oncor system peak load Utility + Government 4 GW", filed="2026-11-05")
+        out, _ = R.rows_of(rec, OPS, UL, PAR)
+        ug = [r for r in out if r["mw"] == "4000" and "Utility Government" in r["x_measure_words"]]
+        self.assertTrue(ug)
+        self.assertTrue(all(r["x_load_kind"].startswith("not data centers (the label right before it: Utility + Government") for r in ug))
+
+    def test_not_from_the_words_after(self):  # Oil + Gas's 4 GW in the deck of 5 November 2025 keeps its own label
+        k = R.load_kind("Data Cen ter / IT 356 210 GW Oil + Gas 101 ", " GW Utility + Government 93 3 GW", "", "")
+        self.assertTrue(k.startswith("not data centers"))
+        self.assertNotIn("Utility", k)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -237,7 +237,10 @@ letter of authorization is load (Dominion's slide of 18 May 2026). A figure foll
 system load forecast, not load, so SCE's ten-year growth of all load leaves the table and Edison names no large load
 with a figure. A figure right after "advanced discussions on" in a sentence about large load is load (FPL's 12 GW). A
 second fresh draw of the table as written (13:13 UTC): 56 of 60 rows right and 59 of 60 sentences rightly left out;
-the two misses among the rows and sentences that the changes could reach were mended.
+the two misses among the rows and sentences that the changes could reach were mended. By then every row and every
+sentence had been drawn once; a last draw of the whole table, rows read before included: 57 of 60 rows right and 60
+of 60 sentences rightly left out. One more narrow change followed: a label of other load that ends right before a
+figure on a slide ("Utility + Government 4 GW") is the figure's own, before the words after it.
 
 ## What it is not
 

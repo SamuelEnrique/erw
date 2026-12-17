@@ -1,0 +1,18 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+____ TestMendSixtySeven.test_a_label_of_other_load_right_before_the_figure ____
+
+self = <test_session26020_c940_mend13.TestMendSixtySeven testMethod=test_a_label_of_other_load_right_before_the_figure>
+
+    def test_a_label_of_other_load_right_before_the_figure(self):  # Sempra's deck of 5 November 2026
+        rec = find("sempra", "Potential increase to current 2 57% Oncor system peak load Utility + Government 4 GW", filed="2026-11-05")
+        out, _ = R.rows_of(rec, OPS, UL, PAR)
+        ug = [r for r in out if r["mw"] == "4000" and "Utility Government" in r["x_measure_words"]]
+        self.assertTrue(ug)
+>       self.assertTrue(all(r["x_load_kind"].startswith("not data centers (the label right before it: Utility + Government") for r in ug))
+E       AssertionError: False is not true
+
+tests\test_session26020_c940_mend13.py:662: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendSixtySeven::test_a_label_of_other_load_right_before_the_figure
+1 failed, 1 passed, 111 deselected in 0.30s

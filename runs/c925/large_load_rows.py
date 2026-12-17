@@ -230,6 +230,9 @@ DC = re.compile(r"(?<!non-)(?<!non )data[- ]?cent\w*|hyperscal\w*|\bAI\b|artific
 def load_kind(before, after, s, ctx):
     """Which load the figure is, by its own words: the words after it first (100 characters), then before it, then the
     sentence. Other load is looked for before data centers, so 'non-data center customers' is not read as data centers."""
+    lab = re.search(r"(" + NONDC.pattern + r"|utility\s*(?:\+|&|and)\s*government)[\s~+>]*$", before[-30:], re.I)  # session 26023 (mend 67)
+    if lab:  # a slide label of other load right before the figure is its own, before the words after it
+        return f"not data centers (the label right before it: {lab.group(1)})"
     for side, t in (("after", after[:100]), ("before", before[-100:])):
         t = re.sub(r"\bexclud(?:es|ing)\s+(?:other large[- ]loads?|other load)", " ", t, flags=re.I)  # session 26023 (mend 44)
         nd, dc = NONDC.search(t), DC.search(t)
