@@ -425,9 +425,15 @@ class TestMendThirtyEight(unittest.TestCase):  # session 26023, eye read 11 (see
         self.assertEqual(s["1,310 MW"], "a generation project, not load")
 
 
+def _serving(rec):  # session 26023 (mend 82): what substations accommodate is no longer load; the rules of mends 39
+    rec = dict(rec)       # and 53 are tested on the same sentence with "serving" in its place
+    rec["sentence"] = rec["sentence"].replace("substations accommodating 100 MWs", "substations serving 100 MWs")
+    return rec
+
+
 class TestMendThirtyNine(unittest.TestCase):  # session 26023, eye read 11 (K17)
     def test_a_panels_state_overrides_a_company_named_elsewhere(self):  # Exelon's slides of 1 August 2024
-        r, _ = read(find("exelon", "Three 115/13kV substations accommodating 100 MWs", filed="2024-08-01"))
+        r, _ = read(_serving(find("exelon", "Three 115/13kV substations accommodating 100 MWs", filed="2024-08-01")))
         self.assertEqual((r["100"]["parties"], r["100"]["x_utility_basis"]), ("Exelon Corp", "the parent"))
 
 
@@ -546,7 +552,7 @@ class TestMendFiftyThree(unittest.TestCase):  # session 26023, eye read 14
         self.assertEqual((r["16.5"]["x_state"], r["16.5"]["x_grid"]), ("", ""))
 
     def test_several_states_of_one_balancing_authority_keep_it(self):  # guard: Exelon of 1 August 2024, all in PJM
-        r, _ = read(find("exelon", "accommodating 100 MWs of new and existing customer load", filed="2024-08-01"))
+        r, _ = read(_serving(find("exelon", "accommodating 100 MWs of new and existing customer load", filed="2024-08-01")))
         self.assertEqual(r["100"]["x_grid"], "PJM")
 
     def test_progress_toward_definitive_agreements_is_asked(self):  # K46, Black Hills of 5 August 2026
@@ -796,6 +802,19 @@ class TestMendEightyOne(unittest.TestCase):  # session 26023, the thresholds of 
     def test_a_threshold_in_parentheses_stays(self):  # Exelon's deck of 12 February 2026: Delaware's bill
         _, skipped = read(find("exelon", "requiring large load customers (30+ GW)", filed="2026-02-12"))
         self.assertEqual(skipped.get("30+ GW"), "a threshold, not load")
+
+
+class TestMendEightyTwo(unittest.TestCase):  # session 26023, eye read 42 K29
+    def test_what_substations_accommodate_is_not_load(self):  # Exelon's slides of 1 August 2024
+        r, skipped = read(find("exelon", "substations accommodating 100 MWs", filed="2024-08-01"))
+        self.assertNotIn("100", r)
+        self.assertEqual(skipped.get("100 MWs"), "what transmission can carry, not load")
+
+    def test_a_contract_to_accommodate_stays(self):  # the same sentence, "substations" not named
+        rec = dict(find("exelon", "substations accommodating 100 MWs", filed="2024-08-01"))
+        rec["sentence"] = rec["sentence"].replace("Three 115/13kV substations accommodating", "An agreement accommodating")
+        r, skipped = read(rec)
+        self.assertNotEqual(skipped.get("100 MWs"), "what transmission can carry, not load")
 
 
 if __name__ == "__main__":

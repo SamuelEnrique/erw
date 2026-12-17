@@ -466,6 +466,8 @@ def is_load(words, before, after, prev=False):
         return False, "a rate per quantity of load, not load stated"
     if re.search(r"\btransmission\b[^.;]{0,140}?\b(?:to enable|expected to support)\s+(?:approximately\s+|about\s+|up to\s+|~\s*)?$", before, re.I):
         return False, "what transmission can carry, not load"  # session 26023 (inherit_read I47, I49; eye8 K33)
+    if re.search(r"\bsubstations?\b[^.;]{0,60}?\b(?:accommodating|to accommodate)\s+(?:approximately\s+|about\s+|up to\s+|~\s*)?$", before, re.I):
+        return False, "what transmission can carry, not load"  # session 26023 (mend 82, eye42 K29)
     if re.search(r"\bpeak (?:hourly )?(?:load|demand) record (?:of|at)\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
         return False, "a peak, not large load"  # session 26023 (inherit_read I44, I48): "peak demand record of 85 GW"
     if re.search(r"\brecord (?:of|at)\s*(?:approximately\s+|about\s+|~\s*)?$|\bpeak (?:load|demand)\b[^.;]{0,30}\bto\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
