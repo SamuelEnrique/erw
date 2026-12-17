@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:49 UTC
+
+- **C940-294, eye read 97 on table131 (seed 94097, `runs/c940/eye97/`): no mend.**
+  - Kept rows: 42 of 60 right; 13 Known limits, each listed: DTE's "additional 3-4 GW" whose 4 GW takes the bullet's stage (K9, K38); WEC's copies with no state (Vantage K10, K39, K43; Cloverleaf K59); CMS's ranges at their top (K16, K40) and "450 MW Online" (K51); FirstEnergy's 14,365 MW (K21); Oncor's slide of 2 April 2024, "Facilities in queue range in size from 300 MW to 2.6 GW" (K24); CenterPoint's chart of cumulative energization (K32); WEC's Microsoft 500 MW (K17, C940-288). 5 not sure, Q4 (K1, K30, K46, K49, K58).
+  - Right, read in full: FirstEnergy's "7.9 gigawatts of contracted demand from large-load customers" (K34); AES's "in advanced negotiations for up to another 3 GW over the next 12 months", asked (K18); PPL's "11.4 GW under signed electric service agreements", PA (K55).
+  - Dropped sentences: 60 of 60 right. FirstEnergy's "+500 MW since 1Q26 +1,350 MW since 1Q26" (1 June 2026) are changes (D38); AES's "approximately 2 GW of other innovative structures with various customers on a bilateral basis" is power sold (D3).
+
 ## 19:48 UTC
 
 - **C940-293, figures dropped for any reason that no document of the same company and day keeps, with load and stage words in the 60 characters before and no resource word within 60 characters (`runs/c940/anydrop_near_scan.py`, `runs/c940/probe_ns/anydrop_near_scan.out`; table131): no mend.**
