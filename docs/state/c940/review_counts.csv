@@ -1,36 +1,36 @@
 # Chain 940: every figure of docs/reviews/review-2026-12-17-large-load.md, counted again from CSV files by runs/c940/review_counts.py; 'how' names the file and the count.
 figure,value,how
-table rows,1004,rows of runs/c940/table84/large_load_utility_filings.csv
-"table rows, status asked",364,by status
+table rows,978,rows of runs/c940/table123/large_load_utility_filings.csv
+"table rows, status asked",357,by status
 "table rows, status in study",46,by status
-"table rows, status under agreement",369,by status
+"table rows, status under agreement",370,by status
 "table rows, status in service",27,by status
-"table rows, status not stated",179,by status
+"table rows, status not stated",159,by status
 "table rows, status none named",19,by status
-utilities named in rows with a figure,57,distinct parties of rows whose status is not 'none named'
+utilities named in rows with a figure,56,distinct parties of rows whose status is not 'none named'
 parents with rows,32,distinct x_slug of those rows
 rows filed 2022 or 2023,30,event_date's year
-rows filed 2024 to 2026,955,event_date's year
-rows of the generic reader,783,x_reader starts with runs/c925/large_load_rows.py
-rows found again: yes,984,x_found_again == yes
-generic reader's rows found again in the kept text,764,runs/c940/table84.verify.out (verify_rows.py)
-generic reader's rows not found again,0,runs/c940/table84.verify.out (verify_rows.py)
+rows filed 2024 to 2026,929,event_date's year
+rows of the generic reader,757,x_reader starts with runs/c925/large_load_rows.py
+rows found again: yes,958,x_found_again == yes
+generic reader's rows found again in the kept text,738,runs/c940/table123.verify.out (verify_rows.py)
+generic reader's rows not found again,0,runs/c940/table123.verify.out (verify_rows.py)
 "parents, coverage state none named",19,coverage.csv by state
 "parents, coverage state not read",1,coverage.csv by state
 "parents, coverage state rows",32,coverage.csv by state
 parents with quarters listed and not read,0,coverage.csv periodic_periods_not_read not empty
 documents read,3910,"coverage.csv documents_read, added over parents (a count of documents)"
-figures not taken,1639,rows of not_taken.csv
+figures not taken,1679,rows of not_taken.csv
 Duke Energy Corp: asked,none,no row of the company's own of this stage
 Duke Energy Corp: in study,none,no row of the company's own of this stage
 Duke Energy Corp: under agreement,"7600 MW, filed 2026-05-05, Duke Energy Corp",the latest filing's largest single figure of this stage; https://www.sec.gov/Archives/edgar/data/1326160/000132616026000022/er-20260331xearningsreleas.htm
 Duke Energy Corp: in service,none,no row of the company's own of this stage
 Duke Energy Corp: not stated,none,no row of the company's own of this stage
-Exelon Corp: asked,"23000 MW, filed 2026-10-30, Exelon",the latest filing's largest single figure of this stage; https://www.sec.gov/Archives/edgar/data/1109357/000110935726000092/exc-20261030ex992.htm
-Exelon Corp: in study,"16000 MW, filed 2025-07-31, Exelon",the latest filing's largest single figure of this stage; https://www.sec.gov/Archives/edgar/data/1109357/000110935725000167/exc-20250731ex992.htm
+Exelon Corp: asked,"23000 MW, filed 2026-10-30, Exelon Corp",the latest filing's largest single figure of this stage; https://www.sec.gov/Archives/edgar/data/1109357/000110935726000092/exc-20261030ex992.htm
+Exelon Corp: in study,"16000 MW, filed 2025-07-31, Exelon Corp",the latest filing's largest single figure of this stage; https://www.sec.gov/Archives/edgar/data/1109357/000110935725000167/exc-20250731ex992.htm
 Exelon Corp: under agreement,"6500 MW, filed 2026-07-30, Commonwealth Edison Co",the latest filing's largest single figure of this stage; https://www.sec.gov/Archives/edgar/data/1109357/000110935726000077/exc-20260730ex992.htm
 Exelon Corp: in service,none,no row of the company's own of this stage
-Exelon Corp: not stated,"11000 MW, filed 2026-10-30, Exelon",the latest filing's largest single figure of this stage; https://www.sec.gov/Archives/edgar/data/1109357/000110935726000092/exc-20261030ex992.htm
+Exelon Corp: not stated,"11000 MW, filed 2026-10-30, Exelon Corp",the latest filing's largest single figure of this stage; https://www.sec.gov/Archives/edgar/data/1109357/000110935726000092/exc-20261030ex992.htm
 Southern Co: asked,none,no row of the company's own of this stage
 Southern Co: in study,none,no row of the company's own of this stage
 Southern Co: under agreement,"20000 MW, filed 2026-11-05, Southern Co",the latest filing's largest single figure of this stage; https://www.sec.gov/Archives/edgar/data/92122/000009212226000069/so-20260930.htm
@@ -101,12 +101,75 @@ eye42: kept rows right,58 of 60,"runs/c940/eye42/kept_60.csv, verdict == right, 
 eye42: dropped sentences right,60 of 60,"runs/c940/eye42/dropped_60.csv, verdict == right, of those judged"
 eye44: kept rows right,59 of 60,"runs/c940/eye44/kept_60.csv, verdict == right, of those judged"
 eye44: dropped sentences right,60 of 60,"runs/c940/eye44/dropped_60.csv, verdict == right, of those judged"
+eye45: kept rows right,54 of 60,"runs/c940/eye45/kept_60.csv, verdict == right, of those judged"
+eye45: dropped sentences right,59 of 60,"runs/c940/eye45/dropped_60.csv, verdict == right, of those judged"
+eye46: kept rows right,49 of 60,"runs/c940/eye46/kept_60.csv, verdict == right, of those judged"
+eye46: dropped sentences right,60 of 60,"runs/c940/eye46/dropped_60.csv, verdict == right, of those judged"
+eye47: kept rows right,49 of 60,"runs/c940/eye47/kept_60.csv, verdict == right, of those judged"
+eye47: dropped sentences right,60 of 60,"runs/c940/eye47/dropped_60.csv, verdict == right, of those judged"
+eye48: kept rows right,49 of 60,"runs/c940/eye48/kept_60.csv, verdict == right, of those judged"
+eye48: dropped sentences right,60 of 60,"runs/c940/eye48/dropped_60.csv, verdict == right, of those judged"
+eye49: kept rows right,52 of 60,"runs/c940/eye49/kept_60.csv, verdict == right, of those judged"
+eye49: dropped sentences right,60 of 60,"runs/c940/eye49/dropped_60.csv, verdict == right, of those judged"
 eye5: kept rows right,46 of 60,"runs/c940/eye5/kept_60.csv, verdict == right, of those judged"
 eye5: dropped sentences right,59 of 60,"runs/c940/eye5/dropped_60.csv, verdict == right, of those judged"
+eye50: kept rows right,51 of 60,"runs/c940/eye50/kept_60.csv, verdict == right, of those judged"
+eye50: dropped sentences right,60 of 60,"runs/c940/eye50/dropped_60.csv, verdict == right, of those judged"
+eye51: kept rows right,55 of 60,"runs/c940/eye51/kept_60.csv, verdict == right, of those judged"
+eye51: dropped sentences right,60 of 60,"runs/c940/eye51/dropped_60.csv, verdict == right, of those judged"
+eye52: kept rows right,49 of 60,"runs/c940/eye52/kept_60.csv, verdict == right, of those judged"
+eye52: dropped sentences right,60 of 60,"runs/c940/eye52/dropped_60.csv, verdict == right, of those judged"
+eye53: kept rows right,56 of 60,"runs/c940/eye53/kept_60.csv, verdict == right, of those judged"
+eye53: dropped sentences right,60 of 60,"runs/c940/eye53/dropped_60.csv, verdict == right, of those judged"
+eye54: kept rows right,56 of 60,"runs/c940/eye54/kept_60.csv, verdict == right, of those judged"
+eye54: dropped sentences right,60 of 60,"runs/c940/eye54/dropped_60.csv, verdict == right, of those judged"
+eye55: kept rows right,56 of 60,"runs/c940/eye55/kept_60.csv, verdict == right, of those judged"
+eye55: dropped sentences right,60 of 60,"runs/c940/eye55/dropped_60.csv, verdict == right, of those judged"
+eye56: kept rows right,53 of 60,"runs/c940/eye56/kept_60.csv, verdict == right, of those judged"
+eye56: dropped sentences right,60 of 60,"runs/c940/eye56/dropped_60.csv, verdict == right, of those judged"
+eye57: kept rows right,53 of 60,"runs/c940/eye57/kept_60.csv, verdict == right, of those judged"
+eye57: dropped sentences right,60 of 60,"runs/c940/eye57/dropped_60.csv, verdict == right, of those judged"
+eye58: figures not taken rightly left out,60 of 60,"runs/c940/eye58/not_taken_60.csv, verdict == right, of those judged"
+eye59: kept rows right,57 of 60,"runs/c940/eye59/kept_60.csv, verdict == right, of those judged"
+eye59: dropped sentences right,60 of 60,"runs/c940/eye59/dropped_60.csv, verdict == right, of those judged"
 eye6: kept rows right,50 of 60,"runs/c940/eye6/kept_60.csv, verdict == right, of those judged"
 eye6: dropped sentences right,56 of 59,"runs/c940/eye6/dropped_60.csv, verdict == right, of those judged"
+eye60: kept rows right,54 of 60,"runs/c940/eye60/kept_60.csv, verdict == right, of those judged"
+eye60: dropped sentences right,60 of 60,"runs/c940/eye60/dropped_60.csv, verdict == right, of those judged"
+eye61: kept rows right,54 of 60,"runs/c940/eye61/kept_60.csv, verdict == right, of those judged"
+eye61: dropped sentences right,60 of 60,"runs/c940/eye61/dropped_60.csv, verdict == right, of those judged"
+eye62: kept rows right,56 of 60,"runs/c940/eye62/kept_60.csv, verdict == right, of those judged"
+eye62: dropped sentences right,59 of 60,"runs/c940/eye62/dropped_60.csv, verdict == right, of those judged"
+eye63: kept rows right,56 of 60,"runs/c940/eye63/kept_60.csv, verdict == right, of those judged"
+eye63: dropped sentences right,60 of 60,"runs/c940/eye63/dropped_60.csv, verdict == right, of those judged"
+eye64: kept rows right,58 of 60,"runs/c940/eye64/kept_60.csv, verdict == right, of those judged"
+eye64: dropped sentences right,59 of 60,"runs/c940/eye64/dropped_60.csv, verdict == right, of those judged"
+eye65: kept rows right,53 of 60,"runs/c940/eye65/kept_60.csv, verdict == right, of those judged"
+eye65: dropped sentences right,59 of 60,"runs/c940/eye65/dropped_60.csv, verdict == right, of those judged"
+eye66: kept rows right,53 of 60,"runs/c940/eye66/kept_60.csv, verdict == right, of those judged"
+eye66: dropped sentences right,59 of 60,"runs/c940/eye66/dropped_60.csv, verdict == right, of those judged"
+eye67: kept rows right,52 of 60,"runs/c940/eye67/kept_60.csv, verdict == right, of those judged"
+eye67: dropped sentences right,60 of 60,"runs/c940/eye67/dropped_60.csv, verdict == right, of those judged"
+eye68: kept rows right,56 of 60,"runs/c940/eye68/kept_60.csv, verdict == right, of those judged"
+eye68: dropped sentences right,60 of 60,"runs/c940/eye68/dropped_60.csv, verdict == right, of those judged"
+eye69: kept rows right,51 of 60,"runs/c940/eye69/kept_60.csv, verdict == right, of those judged"
+eye69: dropped sentences right,60 of 60,"runs/c940/eye69/dropped_60.csv, verdict == right, of those judged"
 eye7: kept rows right,49 of 60,"runs/c940/eye7/kept_60.csv, verdict == right, of those judged"
 eye7: dropped sentences right,60 of 60,"runs/c940/eye7/dropped_60.csv, verdict == right, of those judged"
+eye70: kept rows right,55 of 60,"runs/c940/eye70/kept_60.csv, verdict == right, of those judged"
+eye70: dropped sentences right,60 of 60,"runs/c940/eye70/dropped_60.csv, verdict == right, of those judged"
+eye71: kept rows right,53 of 60,"runs/c940/eye71/kept_60.csv, verdict == right, of those judged"
+eye71: dropped sentences right,59 of 60,"runs/c940/eye71/dropped_60.csv, verdict == right, of those judged"
+eye72: kept rows right,51 of 60,"runs/c940/eye72/kept_60.csv, verdict == right, of those judged"
+eye72: dropped sentences right,60 of 60,"runs/c940/eye72/dropped_60.csv, verdict == right, of those judged"
+eye73: kept rows right,51 of 60,"runs/c940/eye73/kept_60.csv, verdict == right, of those judged"
+eye73: dropped sentences right,60 of 60,"runs/c940/eye73/dropped_60.csv, verdict == right, of those judged"
+eye74: kept rows right,47 of 60,"runs/c940/eye74/kept_60.csv, verdict == right, of those judged"
+eye74: dropped sentences right,60 of 60,"runs/c940/eye74/dropped_60.csv, verdict == right, of those judged"
+eye75: kept rows right,50 of 60,"runs/c940/eye75/kept_60.csv, verdict == right, of those judged"
+eye75: dropped sentences right,60 of 60,"runs/c940/eye75/dropped_60.csv, verdict == right, of those judged"
+eye76: kept rows right,53 of 60,"runs/c940/eye76/kept_60.csv, verdict == right, of those judged"
+eye76: dropped sentences right,60 of 60,"runs/c940/eye76/dropped_60.csv, verdict == right, of those judged"
 eye8: kept rows right,50 of 60,"runs/c940/eye8/kept_60.csv, verdict == right, of those judged"
 eye8: dropped sentences right,59 of 60,"runs/c940/eye8/dropped_60.csv, verdict == right, of those judged"
 eye9: kept rows right,46 of 60,"runs/c940/eye9/kept_60.csv, verdict == right, of those judged"
@@ -125,11 +188,11 @@ Part D: requests to the SEC,1877 in 869 s,runs/c940/partd/fetch_d.out's last lin
 Part D: parents whose first filing naming data centers or large load is of 2022,44,docs/state/c940/part_d_first.csv
 Part D: parents whose first filing naming data centers or large load is of 2023,1,docs/state/c940/part_d_first.csv
 Part D: parents whose first filing naming data centers or large load is of 2024,5,docs/state/c940/part_d_first.csv
-Part D: parents whose first figure is of 2022,5,docs/state/c940/part_d_first.csv
+Part D: parents whose first figure is of 2022,3,docs/state/c940/part_d_first.csv
 Part D: parents whose first figure is of 2023,2,docs/state/c940/part_d_first.csv
 Part D: parents whose first figure is of 2024,8,docs/state/c940/part_d_first.csv
-Part D: parents whose first figure is of 2025,10,docs/state/c940/part_d_first.csv
-Part D: parents whose first figure is of 2026,7,docs/state/c940/part_d_first.csv
+Part D: parents whose first figure is of 2025,11,docs/state/c940/part_d_first.csv
+Part D: parents whose first figure is of 2026,6,docs/state/c940/part_d_first.csv
 "Part E: commissions, not read",32,docs/state/c940/part_e_sites.csv decision
 "Part E: commissions, read",13,docs/state/c940/part_e_sites.csv decision
 "Part E: commissions, read from held documents",5,docs/state/c940/part_e_sites.csv decision
@@ -146,28 +209,26 @@ Part E: commission figures,93,rows of docs/state/c940/part_e_commission_facts.cs
 "Part E: beside the SEC table, another figure",18,by result
 "Part E: beside the SEC table, no SEC figure of this stage",71,by result
 "Part E: beside the SEC table, the same figure",4,by result
-Part F: checks,251,rows of docs/state/c940/part_f_check_sheet.csv
-"Part F: EIA-861 2025 retail sales, no",21,by check and result
-"Part F: EIA-861 2025 retail sales, not set beside",82,by check and result
-"Part F: EIA-861 2025 retail sales, yes",17,by check and result
+Part F: checks,232,rows of docs/state/c940/part_f_check_sheet.csv
+"Part F: EIA-861 2025 retail sales, no",20,by check and result
+"Part F: EIA-861 2025 retail sales, not set beside",75,by check and result
+"Part F: EIA-861 2025 retail sales, yes",15,by check and result
 "Part F: ERCOT approved to energize, disagrees",1,by check and result
-"Part F: ERCOT large load, no like figure",9,by check and result
+"Part F: ERCOT large load, no like figure",10,by check and result
 "Part F: Oncor LC&I queue, agrees",1,by check and result
-"Part F: datacenter tracker, agrees",72,by check and result
-"Part F: datacenter tracker, not set beside",45,by check and result
-"Part F: datacenter tracker, the tracker holds none in the state",3,by check and result
+"Part F: datacenter tracker, agrees",76,by check and result
+"Part F: datacenter tracker, not set beside",30,by check and result
+"Part F: datacenter tracker, the tracker holds none in the state",4,by check and result
 "rows of Exelon's 'high probability load', status not stated",6,"the table, those words in measure, stage or text"
 AEP's Piketon campus figure 10400 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
 AEP's Piketon campus figure 800 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
-rounds of mends to the reader (mend_reader.py is round 1),84,"runs/c940/mend_reader*.py, a letter suffix the same round"
+rounds of mends to the reader (mend_reader.py is round 1),114,"runs/c940/mend_reader*.py, a letter suffix the same round"
 rounds of mends before table11,12,rounds 1 to 12
 rounds of mends not kept (the reader restored),7,"rounds 47, 54, 61, 62, 63, 68, 75: a docstring line begins NOT KEPT"
 Part D: Southern's under agreement by quarter filed,2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000,docs/state/c940/part_d_by_quarter.csv
 Part D: Pinnacle West Capital Corp's first figure,"640 MW, not stated, filed 2022-01-12",https://www.sec.gov/Archives/edgar/data/764622/000076462222000003/a2022januaryinvestordeck.htm
-Part D: IDACORP Inc's first figure,"2000 MW, asked, filed 2022-02-17",https://www.sec.gov/Archives/edgar/data/1057877/000105787722000014/ida-20211231.htm
 Part D: ALLETE Inc's first figure,"10 MW, under agreement, filed 2022-02-16",https://www.sec.gov/Archives/edgar/data/66756/000006675622000014/ale-20211231.htm
-Part D: Bright Horizon Energy Corp (Black Hills Corp's CIK)'s first figure,"75 MW, under agreement, filed 2022-08-03",https://www.sec.gov/Archives/edgar/data/1130464/000113046422000019/ex-99q22022earningsrelease.htm
-Part D: Otter Tail Corp's first figure,"100 MW, under agreement, filed 2022-02-15",https://www.sec.gov/Archives/edgar/data/1466593/000146659322000006/q42021earningsreleaseex991.htm
+Part D: Otter Tail Corp's first figure,"100 MW, not stated, filed 2022-05-03",https://www.sec.gov/Archives/edgar/data/1466593/000146659322000027/q12022earningsreleaseex991.htm
 Part F: Oncor Electric Delivery asked 293000 MW (2026-11-05) beside oncor_lci_queue (internal),293 GW as of 2026-09-30: agrees,https://www.sec.gov/Archives/edgar/data/1193311/000119312526448721/d159004dex991.htm
 Part F: Oncor Electric Delivery in service 10000 MW (2026-11-05) beside ercot_large_load_status,9456 MW as of 2026-10-16: disagrees,https://www.ercot.com/files/docs/2026/10/16/ERCOT-Monthly-Operational-Overview-September.pdf
 mend 14: rows of table12 not in table13,48,"runs/c940/table12 and table13 (not in git), rows by parent, date, MW, status and measure words"
@@ -234,6 +295,45 @@ mend 81: rows of table80 not in table81,0,"runs/c940/table80 and table81 (not in
 mend 82: rows of table81 not in table82,1,"runs/c940/table81 and table82 (not in git), rows by parent, date, MW, status and measure words"
 mend 83: rows of table82 not in table83,0,"runs/c940/table82 and table83 (not in git), rows by parent, date, MW, status and measure words"
 mend 84: rows of table83 not in table84,0,"runs/c940/table83 and table84 (not in git), rows by parent, date, MW, status and measure words"
+mend 85: rows of table84 not in table85,0,"runs/c940/table84 and table85 (not in git), rows by parent, date, MW, status and measure words"
+mend 86: rows of table85 not in table86,0,"runs/c940/table85 and table86 (not in git), rows by parent, date, MW, status and measure words"
+mend 87: rows of table86 not in table87,0,"runs/c940/table86 and table87 (not in git), rows by parent, date, MW, status and measure words"
+mend 88: rows of table87 not in table88,2,"runs/c940/table87 and table88 (not in git), rows by parent, date, MW, status and measure words"
+mend 89: rows of table88 not in table89,0,"runs/c940/table88 and table89 (not in git), rows by parent, date, MW, status and measure words"
+mend 90: rows of table89 not in table90,0,"runs/c940/table89 and table90 (not in git), rows by parent, date, MW, status and measure words"
+mend 91: rows of table90 not in table91,0,"runs/c940/table90 and table91 (not in git), rows by parent, date, MW, status and measure words"
+mend 92: rows of table91 not in table92,1,"runs/c940/table91 and table92 (not in git), rows by parent, date, MW, status and measure words"
+mend 93: rows of table92 not in table93,0,"runs/c940/table92 and table93 (not in git), rows by parent, date, MW, status and measure words"
+mend 94: rows of table93 not in table94,0,"runs/c940/table93 and table94 (not in git), rows by parent, date, MW, status and measure words"
+mend 95: rows of table94 not in table95,0,"runs/c940/table94 and table95 (not in git), rows by parent, date, MW, status and measure words"
+mend 96: rows of table95 not in table96,0,"runs/c940/table95 and table96 (not in git), rows by parent, date, MW, status and measure words"
+mend 97: rows of table96 not in table97,3,"runs/c940/table96 and table97 (not in git), rows by parent, date, MW, status and measure words"
+mend 98: rows of table97 not in table98,0,"runs/c940/table97 and table98 (not in git), rows by parent, date, MW, status and measure words"
+mend 99: rows of table98 not in table99,0,"runs/c940/table98 and table99 (not in git), rows by parent, date, MW, status and measure words"
+mend 100: rows of table99 not in table100,2,"runs/c940/table99 and table100 (not in git), rows by parent, date, MW, status and measure words"
+mend 101: rows of table100 not in table101,2,"runs/c940/table100 and table101 (not in git), rows by parent, date, MW, status and measure words"
+mend 102: rows of table101 not in table102,11,"runs/c940/table101 and table102 (not in git), rows by parent, date, MW, status and measure words"
+mend 103: rows of table102 not in table103,13,"runs/c940/table102 and table103 (not in git), rows by parent, date, MW, status and measure words"
+mend 104: rows of table103 not in table104,4,"runs/c940/table103 and table104 (not in git), rows by parent, date, MW, status and measure words"
+mend 105: rows of table104 not in table105,0,"runs/c940/table104 and table105 (not in git), rows by parent, date, MW, status and measure words"
+mend 106: rows of table105 not in table106,1,"runs/c940/table105 and table106 (not in git), rows by parent, date, MW, status and measure words"
+mend 107: rows of table106 not in table107,4,"runs/c940/table106 and table107 (not in git), rows by parent, date, MW, status and measure words"
+mend 108: rows of table107 not in table108,0,"runs/c940/table107 and table108 (not in git), rows by parent, date, MW, status and measure words"
+mend 109: rows of table108 not in table109,1,"runs/c940/table108 and table109 (not in git), rows by parent, date, MW, status and measure words"
+mend 110: rows of table109 not in table110,0,"runs/c940/table109 and table110 (not in git), rows by parent, date, MW, status and measure words"
+mend 111: rows of table110 not in table111,0,"runs/c940/table110 and table111 (not in git), rows by parent, date, MW, status and measure words"
+mend 112: rows of table111 not in table112,0,"runs/c940/table111 and table112 (not in git), rows by parent, date, MW, status and measure words"
+mend 113: rows of table112 not in table113,0,"runs/c940/table112 and table113 (not in git), rows by parent, date, MW, status and measure words"
+mend 114: rows of table113 not in table114,0,"runs/c940/table113 and table114 (not in git), rows by parent, date, MW, status and measure words"
+mend 115: rows of table114 not in table115,0,"runs/c940/table114 and table115 (not in git), rows by parent, date, MW, status and measure words"
+mend 116: rows of table115 not in table116,0,"runs/c940/table115 and table116 (not in git), rows by parent, date, MW, status and measure words"
+mend 117: rows of table116 not in table117,3,"runs/c940/table116 and table117 (not in git), rows by parent, date, MW, status and measure words"
+mend 118: rows of table117 not in table118,0,"runs/c940/table117 and table118 (not in git), rows by parent, date, MW, status and measure words"
+mend 119: rows of table118 not in table119,0,"runs/c940/table118 and table119 (not in git), rows by parent, date, MW, status and measure words"
+mend 120: rows of table119 not in table120,1,"runs/c940/table119 and table120 (not in git), rows by parent, date, MW, status and measure words"
+mend 121: rows of table120 not in table121,0,"runs/c940/table120 and table121 (not in git), rows by parent, date, MW, status and measure words"
+mend 122: rows of table121 not in table122,0,"runs/c940/table121 and table122 (not in git), rows by parent, date, MW, status and measure words"
+mend 123: rows of table122 not in table123,0,"runs/c940/table122 and table123 (not in git), rows by parent, date, MW, status and measure words"
 rows of chain 900's readers whose first id repeats (the validator's block),8,"the id rule before session 26019, recomputed"
 coverage state of Central Hudson Gas & Electric Corp,none named,coverage.csv
 coverage state of El Paso Electric Co,not read,coverage.csv
@@ -306,4 +406,43 @@ tests of mend 81,2,"tests/test_session26020_c940_mend13.py, class TestMendEighty
 tests of mend 82,2,"tests/test_session26020_c940_mend13.py, class TestMendEightyTwo"
 tests of mend 83,2,"tests/test_session26020_c940_mend13.py, class TestMendEightyThree"
 tests of mend 84,2,"tests/test_session26020_c940_mend13.py, class TestMendEightyFour"
-tests passed (chain 925's and 940's),235,runs/c940/tests_final.out
+tests of mend 85,3,"tests/test_session26020_c940_mend13.py, class TestMendEightyFive"
+tests of mend 86,2,"tests/test_session26020_c940_mend13.py, class TestMendEightySix"
+tests of mend 87,2,"tests/test_session26020_c940_mend13.py, class TestMendEightySeven"
+tests of mend 88,2,"tests/test_session26020_c940_mend13.py, class TestMendEightyEight"
+tests of mend 89,2,"tests/test_session26020_c940_mend13.py, class TestMendEightyNine"
+tests of mend 90,2,"tests/test_session26020_c940_mend13.py, class TestMendNinety"
+tests of mend 91,2,"tests/test_session26020_c940_mend13.py, class TestMendNinetyOne"
+tests of mend 92,3,"tests/test_session26020_c940_mend13.py, class TestMendNinetyTwo"
+tests of mend 93,2,"tests/test_session26020_c940_mend13.py, class TestMendNinetyThree"
+tests of mend 94,2,"tests/test_session26020_c940_mend13.py, class TestMendNinetyFour"
+tests of mend 95,3,"tests/test_session26020_c940_mend13.py, class TestMendNinetyFive"
+tests of mend 96,3,"tests/test_session26020_c940_mend13.py, class TestMendNinetySix"
+tests of mend 97,2,"tests/test_session26020_c940_mend13.py, class TestMendNinetySeven"
+tests of mend 98,3,"tests/test_session26020_c940_mend13.py, class TestMendNinetyEight"
+tests of mend 99,2,"tests/test_session26020_c940_mend13.py, class TestMendNinetyNine"
+tests of mend 100,2,"tests/test_session26020_c940_mend13.py, class TestMendHundred"
+tests of mend 101,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredOne"
+tests of mend 102,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredTwo"
+tests of mend 103,3,"tests/test_session26020_c940_mend13.py, class TestMendHundredThree"
+tests of mend 104,3,"tests/test_session26020_c940_mend13.py, class TestMendHundredFour"
+tests of mend 105,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredFive"
+tests of mend 106,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredSix"
+tests of mend 107,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredSeven"
+tests of mend 108,3,"tests/test_session26020_c940_mend13.py, class TestMendHundredEight"
+tests of mend 109,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredNine"
+tests of mend 110,3,"tests/test_session26020_c940_mend13.py, class TestMendHundredTen"
+tests of mend 111,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredEleven"
+tests of mend 112,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredTwelve"
+tests of mend 113,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredThirteen"
+tests of mend 114,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredFourteen"
+tests of mend 115,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredFifteen"
+tests of mend 116,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredSixteen"
+tests of mend 117,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredSeventeen"
+tests of mend 118,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredEighteen"
+tests of mend 119,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredNineteen"
+tests of mend 120,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredTwenty"
+tests of mend 121,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredTwentyOne"
+tests of mend 122,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredTwentyTwo"
+tests of mend 123,2,"tests/test_session26020_c940_mend13.py, class TestMendHundredTwentyThree"
+tests passed (chain 925's and 940's),322,runs/c940/tests_final.out

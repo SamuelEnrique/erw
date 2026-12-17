@@ -162,6 +162,12 @@
                                 60 of 60  eye72: dropped sentences right
                                 51 of 60  eye73: kept rows right
                                 60 of 60  eye73: dropped sentences right
+                                47 of 60  eye74: kept rows right
+                                60 of 60  eye74: dropped sentences right
+                                50 of 60  eye75: kept rows right
+                                60 of 60  eye75: dropped sentences right
+                                53 of 60  eye76: kept rows right
+                                60 of 60  eye76: dropped sentences right
                                 50 of 60  eye8: kept rows right
                                 59 of 60  eye8: dropped sentences right
                                 46 of 60  eye9: kept rows right
@@ -180,11 +186,11 @@
                                       44  Part D: parents whose first filing naming data centers or large load is of 2022
                                        1  Part D: parents whose first filing naming data centers or large load is of 2023
                                        5  Part D: parents whose first filing naming data centers or large load is of 2024
-                                       5  Part D: parents whose first figure is of 2022
+                                       3  Part D: parents whose first figure is of 2022
                                        2  Part D: parents whose first figure is of 2023
                                        8  Part D: parents whose first figure is of 2024
-                                      10  Part D: parents whose first figure is of 2025
-                                       7  Part D: parents whose first figure is of 2026
+                                      11  Part D: parents whose first figure is of 2025
+                                       6  Part D: parents whose first figure is of 2026
                                       32  Part E: commissions, not read
                                       13  Part E: commissions, read
                                        5  Part E: commissions, read from held documents
@@ -201,16 +207,16 @@
                                       18  Part E: beside the SEC table, another figure
                                       71  Part E: beside the SEC table, no SEC figure of this stage
                                        4  Part E: beside the SEC table, the same figure
-                                     251  Part F: checks
-                                      21  Part F: EIA-861 2025 retail sales, no
-                                      82  Part F: EIA-861 2025 retail sales, not set beside
-                                      17  Part F: EIA-861 2025 retail sales, yes
+                                     232  Part F: checks
+                                      20  Part F: EIA-861 2025 retail sales, no
+                                      75  Part F: EIA-861 2025 retail sales, not set beside
+                                      15  Part F: EIA-861 2025 retail sales, yes
                                        1  Part F: ERCOT approved to energize, disagrees
-                                       9  Part F: ERCOT large load, no like figure
+                                      10  Part F: ERCOT large load, no like figure
                                        1  Part F: Oncor LC&I queue, agrees
-                                      72  Part F: datacenter tracker, agrees
-                                      45  Part F: datacenter tracker, not set beside
-                                       3  Part F: datacenter tracker, the tracker holds none in the state
+                                      76  Part F: datacenter tracker, agrees
+                                      30  Part F: datacenter tracker, not set beside
+                                       4  Part F: datacenter tracker, the tracker holds none in the state
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
@@ -219,10 +225,8 @@
                                        7  rounds of mends not kept (the reader restored)
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
     640 MW, not stated, filed 2022-01-12  Part D: Pinnacle West Capital Corp's first figure
-        2000 MW, asked, filed 2022-02-17  Part D: IDACORP Inc's first figure
 10 MW, under agreement, filed 2022-02-16  Part D: ALLETE Inc's first figure
-75 MW, under agreement, filed 2022-08-03  Part D: Bright Horizon Energy Corp (Black Hills Corp's CIK)'s first figure
-100 MW, under agreement, filed 2022-02-15  Part D: Otter Tail Corp's first figure
+    100 MW, not stated, filed 2022-05-03  Part D: Otter Tail Corp's first figure
          293 GW as of 2026-09-30: agrees  Part F: Oncor Electric Delivery asked 293000 MW (2026-11-05) beside oncor_lci_queue (internal)
      9456 MW as of 2026-10-16: disagrees  Part F: Oncor Electric Delivery in service 10000 MW (2026-11-05) beside ercot_large_load_status
                                       48  mend 14: rows of table12 not in table13

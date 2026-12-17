@@ -1,9 +1,9 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,004 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 985 figures: asked 364, in study 46, under agreement 369, in service 27, not stated 179; and 19 "none named".
-   - Written internal under the data lock at 14:32 UTC. Validator PASS. All 764 of the generic reader's rows found again in the filing's text.
-2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
+1. **Rows:** 978 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 959 figures: asked 357, in study 46, under agreement 370, in service 27, not stated 159; and 19 "none named".
+   - Written internal under the data lock at 18:16 UTC. Validator PASS. All 738 of the generic reader's rows found again in the filing's text.
+2. **Utilities:** 52 parents on the list. 32 have rows (56 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
    - **Exelon:** asked 23,000 (30 October 2026); in study 16,000 (31 July 2025); under agreement 6,500, ComEd's "New TSAs of 6.5+ GW" (30 July 2026; a headline it dates 6 January 2026; the larger 18,000, "committed data center pipeline", is of 6 May 2026); not stated 11,000, "high probability load" (30 October 2026).
@@ -35,6 +35,14 @@
    - (Q7) Fortis's 6-K of 1 August 2025 says of TEP's data-center customer: "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW". TEP's own filings give its ~300 MW agreement but not the 600 MW. Fortis's filings are read for Central Hudson only. In all, 23 figures are left out on this ground (C940-215): for TEP also "500 MW to 700 MW at a second site"; for ITC, a transmission company, Big Cedar's 1,600 MW in two phases of 800 MW, "another 1,600 MW" for the Big Cedar Load Expansion (6 May 2026) and a substation "to support 300 megawatts" (March 2026). Big Cedar's load is that of IPL's customers there, which Alliant's own filings report (1.9 GW of agreements). Should a parent's figure for a company that files its own reports be taken, named to that company? Default: no; it is a Known limit (C940-194).
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 18:17 UTC
+
+- **C940-254, table123 written (mends 85 to 123).** Written internal under `lock.py run` at 18:15:53 to 18:16:16 UTC; the lock was free because the data machine's run of 17:00 UTC waited an hour for GitHub's daily run and did not start.
+  - 978 rows: 959 figures (asked 357, in study 46, under agreement 370, in service 27, not stated 159) and 19 "none named". 738 of the generic reader's rows found again, 0 failed. Validator PASS. sha256 c3a3dbe9... in `runs/c940/table123.sha256`; the rows match the reviewed build.
+  - 56 companies named (57 before mend 122). The opening lines are brought to these counts. Line 3 (Duke, Exelon, Southern) checked against the table: unchanged.
+  - The Part D, E and F sheets and the coverage file are built again in `docs/state/c940/`, the same as the preview. Part F: 110 figures, 232 checks. `review_counts.csv` is kept on table123.
+  - The method note counts 959 figures (`runs/c940/repeats_count123.out`: the same 15 and 27). Landing row C940-61 replaces C940-60.
 
 ## 18:15 UTC
 
