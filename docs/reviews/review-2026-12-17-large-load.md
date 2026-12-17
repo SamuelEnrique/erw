@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:10 UTC
+
+- **C940-248, the rows whose state a mend's rule gives, other than the text before (table123; `runs/c940/state_from_context.py TABLE BASIS`, `runs/c940/probe_ns/state_basis_*123.out`): 102 rows; all right or already ruled; no change.**
+  - A list's heading (46 rows, mend 94): NorthWestern's slides of November 2025 to November 2026, each item under "Montana Large-Load Opportunities" (MT); their stages were read item by item (C940-137).
+  - A state commission the sentence names (32, mend 85): MDU's NDPSC and SDPUC agreements (ND, SD), NIPSCO's IURC contracts (IN), FirstEnergy's PAPUC slide (PA), PGE's OPUC docket (OR), WEC's PSCW slides (WI), PG&E's 1.8 GW "Large load beyond initial" (CA, mend 119).
+  - The parent's companies in the grid named (9): CenterPoint's Batch Zero figures (TX). A list item's label (6, mend 57): Exelon's news lists, "IL: Tract plans for 1GW Data Center" and "IL: ComEd Announces New TSAs of 6.5+ GW". The filer's (5): Oncor's and Wisconsin Electric's own filings. Customers counted (2, mend 87): FirstEnergy's "1.2M NJ customers" slide. A place with its state (1): DTE's Oracle data center "in Saline Township, MI". The company the figure is at (1): FPL's 8 GW (FL).
+
 ## 18:09 UTC
 
 - **C940-247, every row whose state comes from the text before it (mend 92), read again on table123 (`runs/c940/state_from_context.py`, `runs/c940/probe_ns/state_from_context123.out`): 48 rows, 24 distinct; all right; no change.**

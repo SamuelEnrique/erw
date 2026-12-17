@@ -1,0 +1,79 @@
+32 rows, 26 distinct
+firstenergy 160 PA in service -> FirstEnergy Corp (1: 2024-11-08)
+   S: PA R te Case Statistics (Settlement Filed 9/13/24) Dx Rate Base $7.0B ROE Settled Debt / Equity Settled Test Year Dec 2025 Last published TTM ROE (12/21/23) 9.2% 2.1M PA customers $6.6 $6.7 $7.0 $7.4 $8.1 $8.8 2023A 2024
+   C:  $181 $189 $209 $198 $173 FE PA Current FE PA Settled* DUQ PECO PPL [state avg $190] Investment Recovery Mechanisms Last Filed Rate Case Statistics 3.5% 3.6% 3.7% 4.2% 3.3% 3.4% 3.4% 3.4% 0.0% 5.0% 3Q23 4Q23 1Q24 2Q24 Unemployment Rate U.S.
+firstenergy 8800 PA in study -> FirstEnergy Corp (1: 2024-11-08)
+   S: PA R te Case Statistics (Settlement Filed 9/13/24) Dx Rate Base $7.0B ROE Settled Debt / Equity Settled Test Year Dec 2025 Last published TTM ROE (12/21/23) 9.2% 2.1M PA customers $6.6 $6.7 $7.0 $7.4 $8.1 $8.8 2023A 2024
+   C:  $181 $189 $209 $198 $173 FE PA Current FE PA Settled* DUQ PECO PPL [state avg $190] Investment Recovery Mechanisms Last Filed Rate Case Statistics 3.5% 3.6% 3.7% 4.2% 3.3% 3.4% 3.4% 3.4% 0.0% 5.0% 3Q23 4Q23 1Q24 2Q24 Unemployment Rate U.S.
+mdu 100 ND under agreement -> MDU Resources Group Inc (1: 2025-08-07)
+   S: An electric service agreement to serve an additional 350 MW data center load with Applied Digital in the Company's service territory was approved by the NDPSC. 100 MW of the additional data center load is expected to be 
+   C: , the data center requires 180 MW of electricity, which is the equivalent of about 28 percent of the Company's generation portfolio. Applied Digital's load is purchased from the MISO market and does not impact other customers' power supply.
+mdu 100 ND under agreement -> MDU Resources Group Inc (2: 2025-11-10, 2026-02-20)
+   S: An electric service agreement to serve an additional 350 MW data center load with Applied Digital in the Company's service territory was approved by the NDPSC. 100 MW of the additional data center load is expected to be 
+   C: , the data center requires 180 MW of electricity, which is the equivalent of about 28 percent of the Company's generation portfolio. Applied Digital's load is purchased from the MISO market and does not impact other customers' power supply.
+mdu 225 ND under agreement -> MDU Resources Group Inc (1: 2024-08-08)
+   S: • On Oct. 2, 2023, the utility filed with the North Dakota Public Service Commission an electric service agreement request to serve an additional 225 MW data center load.
+   C: 
+mdu 225 ND under agreement -> MDU Resources Group Inc (2: 2024-08-08, 2024-11-07)
+   S: On October 2, 2023, the Company filed with the NDPSC an electric service agreement request to serve an additional 225 megawatt data center load with Applied Digital in its service territory.
+   C: ata center requires 180 megawatts of electricity, which is the equivalent of about 28 percent of the Company's generation portfolio. Applied Digital's load is purchased from the MISO market and does not impact other customers' power supply.
+mdu 225 ND under agreement -> MDU Resources Group Inc (1: 2025-02-20)
+   S: On October 2, 2023, the Company filed with the NDPSC an electric service agreement request to serve an additional 225 megawatt data center load with Applied Digital in its service territory, which was approved on May 23,
+   C: ata center requires 180 megawatts of electricity, which is the equivalent of about 28 percent of the Company's generation portfolio. Applied Digital's load is purchased from the MISO market and does not impact other customers' power supply.
+mdu 350 ND under agreement -> MDU Resources Group Inc (2: 2026-08-06, 2026-11-06)
+   S: The NDPSC approved an electric service agreement to serve an additional 350 MW of data center load with Applied Digital in the Company's service territory.
+   C: center requires 180 MW of electricity, equivalent to approximately 21 percent of the Company's generation portfolio. Applied Digital's load is purchased from the MISO market and does not impact the power supply available to other customers.
+mdu 350 ND under agreement -> MDU Resources Group Inc (1: 2024-11-07)
+   S: • On Sept. 5, 2024, the utility filed an amendment to the electric service agreement previously approved by the North Dakota Public Service Commission, increasing the service provided from 225 MW to 350 MW.
+   C: 
+mdu 350 ND under agreement -> MDU Resources Group Inc (1: 2025-08-07)
+   S: An electric service agreement to serve an additional 350 MW data center load with Applied Digital in the Company's service territory was approved by the NDPSC. 100 MW of the additional data center load is expected to be 
+   C: , the data center requires 180 MW of electricity, which is the equivalent of about 28 percent of the Company's generation portfolio. Applied Digital's load is purchased from the MISO market and does not impact other customers' power supply.
+mdu 350 ND under agreement -> MDU Resources Group Inc (1: 2024-11-07)
+   S: On September 5, 2024, the Company filed an amendment to the electric service agreement previously approved by the NDPSC, increasing the service provided from 225 megawatts to 350 megawatts.
+   C: On October 2, 2023, the Company filed with the NDPSC an electric service agreement request to serve an additional 225 megawatt data center load with Applied Digital in its service territory. The request was approved on May 23, 2024.
+mdu 350 ND under agreement -> MDU Resources Group Inc (2: 2025-05-08, 2026-05-07)
+   S: An electric service agreement to serve an additional 350 MW data center load with Applied Digital in the Company's service territory was approved by the NDPSC.
+   C: , the data center requires 180 MW of electricity, which is the equivalent of about 28 percent of the Company's generation portfolio. Applied Digital's load is purchased from the MISO market and does not impact other customers' power supply.
+mdu 350 ND under agreement -> MDU Resources Group Inc (1: 2025-02-20)
+   S: On September 5, 2024, the Company filed an amendment to the electric service agreement previously approved by the NDPSC, increasing the service provided from 225 megawatts to 350 megawatts, which was approved on February
+   C: power supply. On October 2, 2023, the Company filed with the NDPSC an electric service agreement request to serve an additional 225 megawatt data center load with Applied Digital in its service territory, which was approved on May 23, 2024.
+mdu 350 ND under agreement -> MDU Resources Group Inc (2: 2025-11-10, 2026-02-20)
+   S: An electric service agreement to serve an additional 350 MW data center load with Applied Digital in the Company's service territory was approved by the NDPSC. 100 MW of the additional data center load is expected to be 
+   C: , the data center requires 180 MW of electricity, which is the equivalent of about 28 percent of the Company's generation portfolio. Applied Digital's load is purchased from the MISO market and does not impact other customers' power supply.
+mdu 430 ND under agreement -> MDU Resources Group Inc (2: 2026-08-06, 2026-11-06)
+   S: The electric service agreement supports 430 MWs of HPC load and is currently scheduled to come online in the third quarter of 2027, pending various approvals, including NDPSC approval of the electric service agreement.
+   C: In June 2026, the Company announced the signing of a new electric service agreement to serve its newest data center campus near Center, North Dakota.
+mdu 50 SD under agreement -> MDU Resources Group Inc (1: 2024-11-07)
+   S: • On Aug. 5, 2024, the utility filed a request with the South Dakota Public Utilities Commission seeking approval of an electric service agreement to provide up to 50 MW of service to a data center to be located near Leo
+   C: 
+mdu 50 SD under agreement -> MDU Resources Group Inc (1: 2024-08-08)
+   S: • On Aug. 5, 2024, the utility filed a request with the South Dakota Public Utilities Commission seeking approval on an electric service agreement to provide up to 50 MW of service to a data center to be located near Leo
+   C: 
+nisource 2400 IN under agreement -> Northern Indiana Pub Serv Co (1: 2025-10-29)
+   S: Under the Data Center Contract, which is subject to IURC approval, NIPSCO will provide electric service to the Customer pursuant to a capacity commitment beginning in 2027 and increasing annually to 2,400 MW by the end o
+   C: On September 18, 2025, NIPSCO entered into an agreement (the "Data Center Contract") with a wholly-owned subsidiary of a large publicly traded company (the "Customer"), under which NIPSCO will provide electricity to Customer's data centers.
+nisource 300 IN under agreement -> Northern Indiana Pub Serv Co (1: 2026-05-06)
+   S: Under the Alphabet Contract, which is pending IURC approval, NIPSCO will provide service to Alphabet's subsidiary pursuant to a capacity commitment beginning in summer 2026 and increasing to 300 MW commencing in 2030.
+   C: In March 2026, NIPSCO entered into an agreement with a wholly owned subsidiary of Alphabet, under which NIPSCO will provide electricity to the subsidiary's data center(the "Alphabet Contract").
+nisource 788 IN under agreement -> Northern Indiana Pub Serv Co (1: 2026-10-28)
+   S: In October 2026, NIPSCO entered into an agreement with Microsoft, which will be submitted to the IURC for approval, under which NIPSCO will provide capacity and electricity services to Microsoft's data center facility to
+   C: 
+pge 1800 CA not stated -> PG&E Corp (1: 2026-10-22)
+   S: 9…2028-2030 Pending Strategic Review Outcome 2026-2027 Capital Plan… CPUC FERC XX% % Already Authorized2 84% 79% 74% Weighted Average Rate Base ($B)1 CPUC FERC CapEx ($B)1 Endnotes are included in the Appendix 12 13 13 1
+   C: 
+portland 1700 OR asked -> Portland General Electric Co (1: 2026-02-17)
+   S: PGE also has 1.7 GW of additional incremental large load requests through 2028 and 2032 430 MW Legislation passed in 2025 (the POWER Act) and subsequent regulatory filing (OPUC docket UM 2377) establishes new data center
+   C: h Analog Devices Microchip Technologies Digital Realty Trust QTS Stack* Aligned* EdgeConnex* Executed contracts with five data center customers for nearly 430 MW, continuing to serve our customers and the growing demand in our service area.
+wec 1300 WI not stated -> WEC Energy Group Inc (1: 2026-11-06)
+   S: 13 Strong Regional Growth 1.3 GW of Demand Forecasted Through 2031 Vantage Data Centers is developing a large campus that will be part of OpenAI and Oracle's partnership for the Stargate expansion: ▪ Four data center bui
+   C: 
+wec 1300 WI not stated -> WEC Energy Group Inc (1: 2026-12-04)
+   S: 13 Strong Regional Growth 1.3 GW of Demand Forecasted Through 2031 Vantage Data Centers is developing a large campus that will be part of OpenAI and Oracle's partnership for the Stargate expansion: ▪ Four data center bui
+   C: 
+wec 3500 WI asked -> WEC Energy Group Inc (1: 2026-11-06)
+   S: 13 Strong Regional Growth 1.3 GW of Demand Forecasted Through 2031 Vantage Data Centers is developing a large campus that will be part of OpenAI and Oracle's partnership for the Stargate expansion: ▪ Four data center bui
+   C: 
+wec 3500 WI asked -> WEC Energy Group Inc (1: 2026-12-04)
+   S: 13 Strong Regional Growth 1.3 GW of Demand Forecasted Through 2031 Vantage Data Centers is developing a large campus that will be part of OpenAI and Oracle's partnership for the Stargate expansion: ▪ Four data center bui
+   C: 
