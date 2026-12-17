@@ -136,7 +136,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - **C940-3, Part E, the commissions:**
   - Read first: robots and terms of 11 commissions (`docs/state/c940/part_e_sites.csv`). Five are not read (point 4).
   - In their places, by MW: New York, California, New Jersey and Georgia.
-  - 61 commission figures: TX 33, GA 16, PA 6, NY 5, CA 1 (`part_e_commission_facts.csv`). Beside the SEC table, 15 are another figure for the same company and stage, and 46 have no SEC figure of that stage.
+  - 61 commission figures then: TX 33, GA 16, PA 6, NY 5, CA 1 (`part_e_commission_facts.csv`). Beside the SEC table, 15 were another figure for the same company and stage, and 46 had no SEC figure of that stage. The count now is in C940-17.
 - **C940-2, Part B, the holes:**
   - The SEC's bulk file lists 563 filings from 2024 that chain 925's list did not hold: 555 Item 8.01 8-Ks and 8 amendments, mostly debt.
   - Central Hudson files nothing from 2024, so Fortis's 40-Fs and 6-Ks were read for it; a figure counts only where Central Hudson is named, and none is. Central Hudson is "none named".
@@ -146,8 +146,8 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 108 with mend 15).
-  - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59.
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 112 now, with mends 15 to 18).
+  - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7 and 8 are in C940-15 and C940-19.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
 
