@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:54 UTC
+
+- **C940-238, how often the Known limits come up in random draws (`runs/c940/eye_known_share.py`): eye reads 64 to 72, 540 kept rows, 57 (about 11%) a Known limit, 1 not sure (Q5), the rest right.**
+  - By kind: WEC's copies with no state 22 (Port Washington, the I-94 corridor, Cloverleaf); CenterPoint's charts and slides 12; CMS's charts 8; Oncor's slides and Batch Zero classes 7; WEC's footnote naming companies 3; others 5 (NorthWestern's slides with no state 3, FirstEnergy's studies read as data centers 1, NextEra's 130+ GW named to FPL 1).
+  - The verdict files of eye reads before 64 do not name the kind, so they are not counted.
+
 ## 17:53 UTC
 
 - **C940-237, eye read 72 (table120, seed 94072, `runs/c940/eye72/`): no mend.**
