@@ -34,6 +34,31 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:09 UTC
+
+- **C940-143, eye read 47 and mend 95** (table94 as built, seed 94047, the whole table; `runs/c940/eye47/`):
+  - Kept rows: 49 of 60 right.
+    - Not right, mended (2): Avista's 125 MW in its 8-K of 2 June 2026 and its 10-Q of 4 November 2026 (K43, K24) had no state. The sentence before names "the Company's Washington service territory", but the reader's list of state names had no Washington (nor Alaska, which no extract names).
+    - Known limits (9):
+      - Port Washington with no state (K4);
+      - Oncor's Batch Zero grid (K5) and request chart (K59), labels and values apart;
+      - the merged NextEra and Dominion pipeline named to Dominion (K9, K22);
+      - DTE's 3-4 GW kept at its top (K20, K39);
+      - WEC's 3.2 GW "along I-94 Milwaukee to Chicago corridor" with no state (K36);
+      - NorthWestern's item of 5 June 2025 under "Large Load Customers", a heading that names no state (K50).
+  - Dropped sentences: 60 of 60 rightly left out, among them:
+    - Wyoming Electric's peak of 439 MW (a system peak);
+    - ERCOT's DFW upgrades "to enable approximately 4 gigawatts of new load";
+    - Entergy's 4.5 GW of power island equipment;
+    - Fortis's 500 to 700 MW second site (another Fortis company's);
+    - FirstEnergy's chart of cumulative data center demand, whose values carry no unit (its 11.7 GW and 3.8 GW are rows from the same release).
+  - **Mend 95:** "Washington" counts as the state in the sentence's own states and in the text read before it (mend 92), through one guarded pattern.
+    - It is not added to the list every state pattern reads, because the extracts use "Washington" mostly for other things: Port Washington (39 uses, Vantage's site in Wisconsin), Washington Parish (6, Louisiana) and Washington, D.C.
+    - Rows changed: 6, Avista's 125 MW and 500 MW in its filings of 2 June, 3 August and 4 November 2026, which gain WA.
+    - Avista's release of 12 June 2026 (the request paused) names no state and keeps none.
+  - Tests: three in `TestMendNinetyFive`: Avista; WEC's Port Washington slide keeps no state; the pattern refuses Washington Parish, Washington, D.C., Port Washington and George Washington. Two fail on the reader before the mend. 260 tests pass; the tree-walking tests give 40 passed, 6 skipped.
+  - Table95 is built and verified (1,002 rows; all 762 found again, 0 failed). It waits for the lock.
+
 ## 15:05 UTC
 
 - **C940-142, mend 94: NorthWestern's list heading names Montana** (table94 as built):
