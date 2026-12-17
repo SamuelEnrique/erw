@@ -36,6 +36,21 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:58 UTC
+
+- **C940-297, one verdict for each kept row the eye reads drew, on table131 (`runs/c940/verdict_conflicts.py`, `runs/c940/settle_verdicts.py`, `runs/c940/settle_hand.py`; `runs/c940/probe_ns/verdict_conflicts.out`, `settle_verdicts131.out`; `docs/state/c940/settled_verdicts.csv`): eye reads 56 to 98 (42 of them; eye read 58 kept no copy of its draw) drew 724 distinct rows, and 101 were judged differently from one read to another.**
+  - A verdict counts for a row of table131 only where the row it judged has the same fields now: 58 verdicts were given to rows a mend has since changed, and 9 to rows no longer in the table. That leaves 706 rows of table131 with a verdict.
+  - Of these, 92 differ between reads. Each is settled by the Known limits list and the open questions as they stand (`settle_hand.py`, one reason a group). 16 more rows whose reads agreed were judged right before Q4 or Q6 was raised, and are settled not sure.
+  - Settled: 566 right (80.2%), 94 Known limits, 46 not sure (Q4 41, Q6 4, Q5 1), none not right. Each eye read's own count stands as written; the settled file is the one count of table131's drawn rows.
+  - Why they differed. Most of the drift is in reading, not in the table:
+    - Q4 and Q6 were raised partway (eye reads 88 and 74): NorthWestern's development agreements and AES's 310 MW were called right before.
+    - The same slide fault was called right in one read and a Known limit in another: WEC's copies with no state; NorthWestern's slides naming no state; CMS's charts; Oncor's charts of 3 March 2025 and 2 April 2024; ERCOT's Batch Zero base load read asked; WEC's footnotes naming Microsoft and Oracle.
+  - Corrections to earlier eye reads, which called these "Known limits, each listed" though the list did not hold them:
+    - Oncor's 5.2 GW of medium load forecast data, not stated since mend 52 (eye reads 76, 90 and 96): right, by the method.
+    - DTE's 5-6 GW range kept at its top (eye reads 93 and 96): right; a range keeps its upper figure and says so, a rule and not a limit. CMS's "ranges at their top" (eye reads 93, 95, 97) stay Known limits as CMS's pipeline chart, which the list holds.
+    - FirstEnergy's 14,365 MW (eye reads 73, 94, 96 and 97, C940-72): a limit the list did not hold. It is added now: a figure right after a legend of two stage labels is not stated, though the deck's bars say pipeline.
+    - Wisconsin Electric's copy of 3 August 2026 (1,300 MW) takes WI as the filer; eye read 93's "no state" did not fit it: right.
+
 ## 19:54 UTC
 
 - **C940-296, eye read 98 on table131 (seed 94098, `runs/c940/eye98/`): no mend.** The verdicts earlier eye reads gave the same rows are now listed beside each draw (`runs/c940/past_verdicts.py`); a row given two verdicts before now takes the one the Known limits list holds.
@@ -2650,3 +2665,4 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - NextEra's "signed definitive agreements for three federal hub projects ... totaling approximately 16.5 GW" (21 October 2026) is kept under agreement; the sentence does not say whether the 16.5 GW is load or generation.
 - CenterPoint's 8 GW of data center load to be energized by 2029 (23 April 2026) read under agreement where a slide sets it beside firmly committed load, and not stated where the release calls it a load forecast or says "expecting" (mend 52). Since mend 106 (C940-161) the slide's copy, "expected to be energized", is not stated too: on table113 all three rows of the 8 GW (23 April and 27 October 2026) are not stated. The limit stays for a figure whose expectation is written in other words.
 - A chart of cumulative energization by year gives its values no year and reads each by the words nearest it: CenterPoint's chart of 28 July 2026 ("Batch Zero eligible submissions ... ~3 GWs ~9 GWs ~11GWs ~13GWs") keeps 3 GW and 13 GW as asked and leaves out 9 GW and 11 GW (no load word beside them); its chart of 27 October 2026 ("Expected Batch Zero large load demand ~3 GWs ~8 GWs ~11GWs ~12GWs") keeps 3, 8 and 11 GW as not stated (eye reads 46 K7 and 49 K31, C940-173).
+- A figure right after a legend of two stage labels is not stated, as the words cannot say which label is whose, though a chart's bars may: FirstEnergy's "Pipeline Contracted 5,650 14,365 MW" (30 July 2025), the pipeline by the deck's bars (C940-72).

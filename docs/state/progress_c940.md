@@ -18,6 +18,7 @@ build is `runs/c940/table131/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 19:58 UTC: C940-297: one verdict for each drawn kept row of table131 (706 rows: 566 right, 94 Known limits, 46 not sure; 101 rows had been judged differently between reads, settled by the Known limits list and open questions; four corrections to earlier eye reads; FirstEnergy's 14,365 MW added to the Known limits list). If this window stops here: table131 is written; landing row C940-67 requested; Part A goes on with eye reads (next seed 94099, with `past_verdicts.py` beside each draw and `settle_verdicts.py` after) and probes on table131.
 - 19:54 UTC: C940-296: eye read 98 on table131 (51 of 60 rows right, 6 Known limits, 3 Q4; dropped 60 of 60), no mend. If this window stops here: table131 is written; landing row C940-67 requested; Part A goes on with eye reads (next seed 94099) and probes on table131.
 - 19:50 UTC: C940-295: every row that differs between table113 (read whole) and table131 read (19 changed rows, each by a recorded mend; 22 new rows right), no mend. If this window stops here: table131 is written; landing row C940-67 requested; Part A goes on with eye reads (next seed 94098) and probes on table131.
 - 19:49 UTC: C940-294: eye read 97 on table131 (42 of 60 rows right, 13 Known limits, 5 Q4; dropped 60 of 60), no mend. If this window stops here: table131 is written; landing row C940-67 requested; Part A goes on with eye reads (next seed 94098) and probes on table131.
