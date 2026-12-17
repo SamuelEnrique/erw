@@ -31,8 +31,13 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
    - (Q4) NorthWestern's slides list each Montana data-center load with "Agreement Status: Development Agreement" (Sabey, Atlas Power, Quantica; since May 2026 the slides call the load "Study Load"). The table reads these 48 rows as under agreement. Is a development agreement an agreement for service? Default: yes, under agreement, as the slide's status says.
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
+   - (Q6) AES's 8-K and 10-Q of 1 August 2024: "A 310 MW retail supply agreement to support data centers throughout Ohio, which is not included in the Company's PPA backlog"; its 8-K of 28 February 2025 and 10-K of 11 March 2025 repeat "310 MW of retail supply to support data centers throughout Ohio". The words do not say whose load the 310 MW is: AES Ohio's, or customers elsewhere that AES's retail business supplies. The table reads it as AES's load: under agreement in 2024 (2 rows) and not stated in 2025 (2 rows). Eight eye reads marked it not sure. Default: it stays as read, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 16:25 UTC
+
+- **C940-183, a sixth question for you (Q6, in the opening's "Waits for you"):** AES's 310 MW of retail supply to data centers in Ohio (4 rows). Eight eye reads marked it not sure; no decided ruling covers it (`docs/reviews/` searched for "retail supply"). Default: it stays as read. The method note's rule closest to it, "agreements to sell power to data-center companies, beside a power purchase backlog, are not load", is about power purchase agreements; this one is retail supply, kept apart from the backlog.
 
 ## 16:25 UTC
 
