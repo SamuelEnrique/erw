@@ -1,0 +1,215 @@
+# Chain 920, q1492: In how many states did power plants burn more natural gas than all other users together in 2024, against 2004?
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
+# Careful: EIA's State Energy Data System: natural gas consumed by the electric power sector against the state's total gas consumption less it (homes, businesses, industry, transport, and the gas the gas industry uses in its fields, plants and pipelines). Gas burned in a state's power plants may make power used in another state.
+# eia_seds_state_energy: Retrieved: 20261021T215413Z (UTC) by warehouse/connectors/eia_seds.py; 0 requests of 20
+# eia_seds_state_energy: Source: eia:seds U.S. Energy Information Administration, State Energy Data System (API v2, route seds), https://www.eia.gov/state/seds/
+# eia_seds_state_energy: File holds 49140 rows, one snapshot; the previous file held 23660 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_seds_state_energy,eia_seds:NGEIB:AK,value,2004-01-01T00:00:00Z,37.89,"Alaska: gas for power, 2004 (TBtu)",AK 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:AK,value,2004-01-01T00:00:00Z,407.944,"Alaska: gas, all users, 2004 (TBtu)",AK 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:AK,value,2024-01-01T00:00:00Z,26.781,"Alaska: gas for power, 2024 (TBtu)",AK 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:AK,value,2024-01-01T00:00:00Z,460.589,"Alaska: gas, all users, 2024 (TBtu)",AK 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:AL,value,2004-01-01T00:00:00Z,119.97,"Alabama: gas for power, 2004 (TBtu)",AL 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:AL,value,2004-01-01T00:00:00Z,391.927,"Alabama: gas, all users, 2004 (TBtu)",AL 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:AL,value,2024-01-01T00:00:00Z,473.624,"Alabama: gas for power, 2024 (TBtu)",AL 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:AL,value,2024-01-01T00:00:00Z,797.7090000000001,"Alabama: gas, all users, 2024 (TBtu)",AL 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:AR,value,2004-01-01T00:00:00Z,41.334,"Arkansas: gas for power, 2004 (TBtu)",AR 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:AR,value,2004-01-01T00:00:00Z,217.921,"Arkansas: gas, all users, 2004 (TBtu)",AR 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:AR,value,2024-01-01T00:00:00Z,189.204,"Arkansas: gas for power, 2024 (TBtu)",AR 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:AR,value,2024-01-01T00:00:00Z,388.911,"Arkansas: gas, all users, 2024 (TBtu)",AR 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:AZ,value,2004-01-01T00:00:00Z,245.082,"Arizona: gas for power, 2004 (TBtu)",AZ 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:AZ,value,2004-01-01T00:00:00Z,356.264,"Arizona: gas, all users, 2004 (TBtu)",AZ 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:AZ,value,2024-01-01T00:00:00Z,430.37,"Arizona: gas for power, 2024 (TBtu)",AZ 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:AZ,value,2024-01-01T00:00:00Z,553.214,"Arizona: gas, all users, 2024 (TBtu)",AZ 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:CA,value,2004-01-01T00:00:00Z,793.193,"California: gas for power, 2004 (TBtu)",CA 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:CA,value,2004-01-01T00:00:00Z,2462.247,"California: gas, all users, 2004 (TBtu)",CA 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:CA,value,2024-01-01T00:00:00Z,588.335,"California: gas for power, 2024 (TBtu)",CA 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:CA,value,2024-01-01T00:00:00Z,2012.663,"California: gas, all users, 2024 (TBtu)",CA 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:CO,value,2004-01-01T00:00:00Z,86.787,"Colorado: gas for power, 2004 (TBtu)",CO 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:CO,value,2004-01-01T00:00:00Z,446.103,"Colorado: gas, all users, 2004 (TBtu)",CO 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:CO,value,2024-01-01T00:00:00Z,152.564,"Colorado: gas for power, 2024 (TBtu)",CO 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:CO,value,2024-01-01T00:00:00Z,531.5360000000001,"Colorado: gas, all users, 2024 (TBtu)",CO 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:CT,value,2004-01-01T00:00:00Z,59.727,"Connecticut: gas for power, 2004 (TBtu)",CT 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:CT,value,2004-01-01T00:00:00Z,166.05700000000002,"Connecticut: gas, all users, 2004 (TBtu)",CT 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:CT,value,2024-01-01T00:00:00Z,180.152,"Connecticut: gas for power, 2024 (TBtu)",CT 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:CT,value,2024-01-01T00:00:00Z,314.473,"Connecticut: gas, all users, 2024 (TBtu)",CT 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:DC,value,2004-01-01T00:00:00Z,0.0,"the District of Columbia: gas for power, 2004 (TBtu)",DC 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:DC,value,2004-01-01T00:00:00Z,33.097,"the District of Columbia: gas, all users, 2004 (TBtu)",DC 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:DC,value,2024-01-01T00:00:00Z,0.0,"the District of Columbia: gas for power, 2024 (TBtu)",DC 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:DC,value,2024-01-01T00:00:00Z,27.03,"the District of Columbia: gas, all users, 2024 (TBtu)",DC 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:DE,value,2004-01-01T00:00:00Z,13.49,"Delaware: gas for power, 2004 (TBtu)",DE 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:DE,value,2004-01-01T00:00:00Z,49.739,"Delaware: gas, all users, 2004 (TBtu)",DE 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:DE,value,2024-01-01T00:00:00Z,28.372,"Delaware: gas for power, 2024 (TBtu)",DE 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:DE,value,2024-01-01T00:00:00Z,81.345,"Delaware: gas, all users, 2024 (TBtu)",DE 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:FL,value,2004-01-01T00:00:00Z,604.037,"Florida: gas for power, 2004 (TBtu)",FL 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:FL,value,2004-01-01T00:00:00Z,757.672,"Florida: gas, all users, 2004 (TBtu)",FL 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:FL,value,2024-01-01T00:00:00Z,1493.238,"Florida: gas for power, 2024 (TBtu)",FL 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:FL,value,2024-01-01T00:00:00Z,1739.984,"Florida: gas, all users, 2024 (TBtu)",FL 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:GA,value,2004-01-01T00:00:00Z,47.306,"Georgia: gas for power, 2004 (TBtu)",GA 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:GA,value,2004-01-01T00:00:00Z,406.441,"Georgia: gas, all users, 2004 (TBtu)",GA 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:GA,value,2024-01-01T00:00:00Z,417.377,"Georgia: gas for power, 2024 (TBtu)",GA 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:GA,value,2024-01-01T00:00:00Z,783.256,"Georgia: gas, all users, 2024 (TBtu)",GA 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:HI,value,2004-01-01T00:00:00Z,0.0,"Hawaii: gas for power, 2004 (TBtu)",HI 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:HI,value,2004-01-01T00:00:00Z,2.907,"Hawaii: gas, all users, 2004 (TBtu)",HI 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:HI,value,2024-01-01T00:00:00Z,0.0,"Hawaii: gas for power, 2024 (TBtu)",HI 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:HI,value,2024-01-01T00:00:00Z,2.748,"Hawaii: gas, all users, 2024 (TBtu)",HI 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:IA,value,2004-01-01T00:00:00Z,8.278,"Iowa: gas for power, 2004 (TBtu)",IA 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:IA,value,2004-01-01T00:00:00Z,227.5,"Iowa: gas, all users, 2004 (TBtu)",IA 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:IA,value,2024-01-01T00:00:00Z,67.59700000000001,"Iowa: gas for power, 2024 (TBtu)",IA 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:IA,value,2024-01-01T00:00:00Z,463.358,"Iowa: gas, all users, 2024 (TBtu)",IA 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:ID,value,2004-01-01T00:00:00Z,12.23,"Idaho: gas for power, 2004 (TBtu)",ID 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:ID,value,2004-01-01T00:00:00Z,78.273,"Idaho: gas, all users, 2004 (TBtu)",ID 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:ID,value,2024-01-01T00:00:00Z,54.683,"Idaho: gas for power, 2024 (TBtu)",ID 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:ID,value,2024-01-01T00:00:00Z,161.427,"Idaho: gas, all users, 2024 (TBtu)",ID 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:IL,value,2004-01-01T00:00:00Z,31.383,"Illinois: gas for power, 2004 (TBtu)",IL 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:IL,value,2004-01-01T00:00:00Z,966.552,"Illinois: gas, all users, 2004 (TBtu)",IL 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:IL,value,2024-01-01T00:00:00Z,217.988,"Illinois: gas for power, 2024 (TBtu)",IL 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:IL,value,2024-01-01T00:00:00Z,1085.258,"Illinois: gas, all users, 2024 (TBtu)",IL 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:IN,value,2004-01-01T00:00:00Z,23.297,"Indiana: gas for power, 2004 (TBtu)",IN 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:IN,value,2004-01-01T00:00:00Z,531.441,"Indiana: gas, all users, 2004 (TBtu)",IN 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:IN,value,2024-01-01T00:00:00Z,303.88,"Indiana: gas for power, 2024 (TBtu)",IN 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:IN,value,2024-01-01T00:00:00Z,964.974,"Indiana: gas, all users, 2024 (TBtu)",IN 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:KS,value,2004-01-01T00:00:00Z,10.523,"Kansas: gas for power, 2004 (TBtu)",KS 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:KS,value,2004-01-01T00:00:00Z,260.117,"Kansas: gas, all users, 2004 (TBtu)",KS 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:KS,value,2024-01-01T00:00:00Z,51.754,"Kansas: gas for power, 2024 (TBtu)",KS 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:KS,value,2024-01-01T00:00:00Z,313.822,"Kansas: gas, all users, 2024 (TBtu)",KS 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:KY,value,2004-01-01T00:00:00Z,4.956,"Kentucky: gas for power, 2004 (TBtu)",KY 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:KY,value,2004-01-01T00:00:00Z,233.361,"Kentucky: gas, all users, 2004 (TBtu)",KY 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:KY,value,2024-01-01T00:00:00Z,145.911,"Kentucky: gas for power, 2024 (TBtu)",KY 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:KY,value,2024-01-01T00:00:00Z,403.714,"Kentucky: gas, all users, 2024 (TBtu)",KY 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:LA,value,2004-01-01T00:00:00Z,252.476,"Louisiana: gas for power, 2004 (TBtu)",LA 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:LA,value,2004-01-01T00:00:00Z,1393.14,"Louisiana: gas, all users, 2004 (TBtu)",LA 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:LA,value,2024-01-01T00:00:00Z,414.37,"Louisiana: gas for power, 2024 (TBtu)",LA 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:LA,value,2024-01-01T00:00:00Z,2145.827,"Louisiana: gas, all users, 2024 (TBtu)",LA 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:MA,value,2004-01-01T00:00:00Z,162.47,"Massachusetts: gas for power, 2004 (TBtu)",MA 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:MA,value,2004-01-01T00:00:00Z,383.708,"Massachusetts: gas, all users, 2004 (TBtu)",MA 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:MA,value,2024-01-01T00:00:00Z,121.721,"Massachusetts: gas for power, 2024 (TBtu)",MA 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:MA,value,2024-01-01T00:00:00Z,399.143,"Massachusetts: gas, all users, 2024 (TBtu)",MA 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:MD,value,2004-01-01T00:00:00Z,12.532,"Maryland: gas for power, 2004 (TBtu)",MD 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:MD,value,2004-01-01T00:00:00Z,201.929,"Maryland: gas, all users, 2004 (TBtu)",MD 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:MD,value,2024-01-01T00:00:00Z,107.022,"Maryland: gas for power, 2024 (TBtu)",MD 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:MD,value,2024-01-01T00:00:00Z,302.236,"Maryland: gas, all users, 2024 (TBtu)",MD 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:ME,value,2004-01-01T00:00:00Z,65.737,"Maine: gas for power, 2004 (TBtu)",ME 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:ME,value,2004-01-01T00:00:00Z,89.581,"Maine: gas, all users, 2004 (TBtu)",ME 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:ME,value,2024-01-01T00:00:00Z,44.481,"Maine: gas for power, 2024 (TBtu)",ME 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:ME,value,2024-01-01T00:00:00Z,82.306,"Maine: gas, all users, 2024 (TBtu)",ME 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:MI,value,2004-01-01T00:00:00Z,135.474,"Michigan: gas for power, 2004 (TBtu)",MI 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:MI,value,2004-01-01T00:00:00Z,938.628,"Michigan: gas, all users, 2004 (TBtu)",MI 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:MI,value,2024-01-01T00:00:00Z,449.759,"Michigan: gas for power, 2024 (TBtu)",MI 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:MI,value,2024-01-01T00:00:00Z,1087.952,"Michigan: gas, all users, 2024 (TBtu)",MI 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:MN,value,2004-01-01T00:00:00Z,12.855,"Minnesota: gas for power, 2004 (TBtu)",MN 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:MN,value,2004-01-01T00:00:00Z,362.418,"Minnesota: gas, all users, 2004 (TBtu)",MN 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:MN,value,2024-01-01T00:00:00Z,124.126,"Minnesota: gas for power, 2024 (TBtu)",MN 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:MN,value,2024-01-01T00:00:00Z,530.658,"Minnesota: gas, all users, 2024 (TBtu)",MN 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:MO,value,2004-01-01T00:00:00Z,25.119,"Missouri: gas for power, 2004 (TBtu)",MO 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:MO,value,2004-01-01T00:00:00Z,269.224,"Missouri: gas, all users, 2004 (TBtu)",MO 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:MO,value,2024-01-01T00:00:00Z,86.298,"Missouri: gas for power, 2024 (TBtu)",MO 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:MO,value,2024-01-01T00:00:00Z,309.055,"Missouri: gas, all users, 2024 (TBtu)",MO 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:MS,value,2004-01-01T00:00:00Z,110.894,"Mississippi: gas for power, 2004 (TBtu)",MS 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:MS,value,2004-01-01T00:00:00Z,290.512,"Mississippi: gas, all users, 2004 (TBtu)",MS 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:MS,value,2024-01-01T00:00:00Z,444.338,"Mississippi: gas for power, 2024 (TBtu)",MS 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:MS,value,2024-01-01T00:00:00Z,678.796,"Mississippi: gas, all users, 2024 (TBtu)",MS 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:MT,value,2004-01-01T00:00:00Z,0.198,"Montana: gas for power, 2004 (TBtu)",MT 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:MT,value,2004-01-01T00:00:00Z,68.56700000000001,"Montana: gas, all users, 2004 (TBtu)",MT 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:MT,value,2024-01-01T00:00:00Z,10.484,"Montana: gas for power, 2024 (TBtu)",MT 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:MT,value,2024-01-01T00:00:00Z,94.411,"Montana: gas, all users, 2024 (TBtu)",MT 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:NC,value,2004-01-01T00:00:00Z,21.621,"North Carolina: gas for power, 2004 (TBtu)",NC 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:NC,value,2004-01-01T00:00:00Z,232.214,"North Carolina: gas, all users, 2004 (TBtu)",NC 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:NC,value,2024-01-01T00:00:00Z,447.113,"North Carolina: gas for power, 2024 (TBtu)",NC 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:NC,value,2024-01-01T00:00:00Z,715.9590000000001,"North Carolina: gas, all users, 2024 (TBtu)",NC 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:ND,value,2004-01-01T00:00:00Z,0.004,"North Dakota: gas for power, 2004 (TBtu)",ND 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:ND,value,2004-01-01T00:00:00Z,61.245000000000005,"North Dakota: gas, all users, 2004 (TBtu)",ND 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:ND,value,2024-01-01T00:00:00Z,26.866,"North Dakota: gas for power, 2024 (TBtu)",ND 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:ND,value,2024-01-01T00:00:00Z,217.434,"North Dakota: gas, all users, 2024 (TBtu)",ND 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:NE,value,2004-01-01T00:00:00Z,3.2960000000000003,"Nebraska: gas for power, 2004 (TBtu)",NE 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:NE,value,2004-01-01T00:00:00Z,116.045,"Nebraska: gas, all users, 2004 (TBtu)",NE 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:NE,value,2024-01-01T00:00:00Z,14.523,"Nebraska: gas for power, 2024 (TBtu)",NE 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:NE,value,2024-01-01T00:00:00Z,204.821,"Nebraska: gas, all users, 2024 (TBtu)",NE 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:NH,value,2004-01-01T00:00:00Z,39.471,"New Hampshire: gas for power, 2004 (TBtu)",NH 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:NH,value,2004-01-01T00:00:00Z,63.924,"New Hampshire: gas, all users, 2004 (TBtu)",NH 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:NH,value,2024-01-01T00:00:00Z,32.844,"New Hampshire: gas for power, 2024 (TBtu)",NH 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:NH,value,2024-01-01T00:00:00Z,59.696,"New Hampshire: gas, all users, 2024 (TBtu)",NH 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:NJ,value,2004-01-01T00:00:00Z,146.05700000000002,"New Jersey: gas for power, 2004 (TBtu)",NJ 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:NJ,value,2004-01-01T00:00:00Z,645.017,"New Jersey: gas, all users, 2004 (TBtu)",NJ 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:NJ,value,2024-01-01T00:00:00Z,232.029,"New Jersey: gas for power, 2024 (TBtu)",NJ 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:NJ,value,2024-01-01T00:00:00Z,680.344,"New Jersey: gas, all users, 2024 (TBtu)",NJ 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:NM,value,2004-01-01T00:00:00Z,31.478,"New Mexico: gas for power, 2004 (TBtu)",NM 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:NM,value,2004-01-01T00:00:00Z,229.164,"New Mexico: gas, all users, 2004 (TBtu)",NM 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:NM,value,2024-01-01T00:00:00Z,102.367,"New Mexico: gas for power, 2024 (TBtu)",NM 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:NM,value,2024-01-01T00:00:00Z,319.47700000000003,"New Mexico: gas, all users, 2024 (TBtu)",NM 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:NV,value,2004-01-01T00:00:00Z,141.092,"Nevada: gas for power, 2004 (TBtu)",NV 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:NV,value,2004-01-01T00:00:00Z,221.648,"Nevada: gas, all users, 2004 (TBtu)",NV 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:NV,value,2024-01-01T00:00:00Z,190.735,"Nevada: gas for power, 2024 (TBtu)",NV 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:NV,value,2024-01-01T00:00:00Z,295.646,"Nevada: gas, all users, 2024 (TBtu)",NV 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:NY,value,2004-01-01T00:00:00Z,264.24,"New York: gas for power, 2004 (TBtu)",NY 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:NY,value,2004-01-01T00:00:00Z,1126.605,"New York: gas, all users, 2004 (TBtu)",NY 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:NY,value,2024-01-01T00:00:00Z,525.653,"New York: gas for power, 2024 (TBtu)",NY 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:NY,value,2024-01-01T00:00:00Z,1368.603,"New York: gas, all users, 2024 (TBtu)",NY 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:OH,value,2004-01-01T00:00:00Z,18.786,"Ohio: gas for power, 2004 (TBtu)",OH 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:OH,value,2004-01-01T00:00:00Z,862.912,"Ohio: gas, all users, 2004 (TBtu)",OH 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:OH,value,2024-01-01T00:00:00Z,629.34,"Ohio: gas for power, 2024 (TBtu)",OH 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:OH,value,2024-01-01T00:00:00Z,1489.992,"Ohio: gas, all users, 2024 (TBtu)",OH 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:OK,value,2004-01-01T00:00:00Z,206.168,"Oklahoma: gas for power, 2004 (TBtu)",OK 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:OK,value,2004-01-01T00:00:00Z,555.273,"Oklahoma: gas, all users, 2004 (TBtu)",OK 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:OK,value,2024-01-01T00:00:00Z,394.033,"Oklahoma: gas for power, 2024 (TBtu)",OK 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:OK,value,2024-01-01T00:00:00Z,863.556,"Oklahoma: gas, all users, 2024 (TBtu)",OK 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:OR,value,2004-01-01T00:00:00Z,90.544,"Oregon: gas for power, 2004 (TBtu)",OR 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:OR,value,2004-01-01T00:00:00Z,238.052,"Oregon: gas, all users, 2004 (TBtu)",OR 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:OR,value,2024-01-01T00:00:00Z,185.797,"Oregon: gas for power, 2024 (TBtu)",OR 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:OR,value,2024-01-01T00:00:00Z,335.92400000000004,"Oregon: gas, all users, 2024 (TBtu)",OR 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:PA,value,2004-01-01T00:00:00Z,79.01,"Pennsylvania: gas for power, 2004 (TBtu)",PA 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:PA,value,2004-01-01T00:00:00Z,723.325,"Pennsylvania: gas, all users, 2004 (TBtu)",PA 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:PA,value,2024-01-01T00:00:00Z,1032.211,"Pennsylvania: gas for power, 2024 (TBtu)",PA 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:PA,value,2024-01-01T00:00:00Z,1990.438,"Pennsylvania: gas, all users, 2024 (TBtu)",PA 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:RI,value,2004-01-01T00:00:00Z,36.714,"Rhode Island: gas for power, 2004 (TBtu)",RI 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:RI,value,2004-01-01T00:00:00Z,74.352,"Rhode Island: gas, all users, 2004 (TBtu)",RI 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:RI,value,2024-01-01T00:00:00Z,66.754,"Rhode Island: gas for power, 2024 (TBtu)",RI 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:RI,value,2024-01-01T00:00:00Z,107.459,"Rhode Island: gas, all users, 2024 (TBtu)",RI 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:SC,value,2004-01-01T00:00:00Z,32.321,"South Carolina: gas for power, 2004 (TBtu)",SC 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:SC,value,2004-01-01T00:00:00Z,169.519,"South Carolina: gas, all users, 2004 (TBtu)",SC 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:SC,value,2024-01-01T00:00:00Z,182.011,"South Carolina: gas for power, 2024 (TBtu)",SC 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:SC,value,2024-01-01T00:00:00Z,344.773,"South Carolina: gas, all users, 2024 (TBtu)",SC 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:SD,value,2004-01-01T00:00:00Z,1.648,"South Dakota: gas for power, 2004 (TBtu)",SD 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:SD,value,2004-01-01T00:00:00Z,41.762,"South Dakota: gas, all users, 2004 (TBtu)",SD 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:SD,value,2024-01-01T00:00:00Z,20.179,"South Dakota: gas for power, 2024 (TBtu)",SD 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:SD,value,2024-01-01T00:00:00Z,103.349,"South Dakota: gas, all users, 2024 (TBtu)",SD 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:TN,value,2004-01-01T00:00:00Z,2.32,"Tennessee: gas for power, 2004 (TBtu)",TN 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:TN,value,2004-01-01T00:00:00Z,238.761,"Tennessee: gas, all users, 2004 (TBtu)",TN 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:TN,value,2024-01-01T00:00:00Z,117.49,"Tennessee: gas for power, 2024 (TBtu)",TN 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:TN,value,2024-01-01T00:00:00Z,434.299,"Tennessee: gas, all users, 2024 (TBtu)",TN 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:TX,value,2004-01-01T00:00:00Z,1426.117,"Texas: gas for power, 2004 (TBtu)",TX 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:TX,value,2004-01-01T00:00:00Z,4039.787,"Texas: gas, all users, 2004 (TBtu)",TX 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:TX,value,2024-01-01T00:00:00Z,2154.917,"Texas: gas for power, 2024 (TBtu)",TX 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:TX,value,2024-01-01T00:00:00Z,5449.561,"Texas: gas, all users, 2024 (TBtu)",TX 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:UT,value,2004-01-01T00:00:00Z,9.426,"Utah: gas for power, 2004 (TBtu)",UT 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:UT,value,2004-01-01T00:00:00Z,164.154,"Utah: gas, all users, 2004 (TBtu)",UT 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:UT,value,2024-01-01T00:00:00Z,91.137,"Utah: gas for power, 2024 (TBtu)",UT 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:UT,value,2024-01-01T00:00:00Z,289.497,"Utah: gas, all users, 2024 (TBtu)",UT 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:VA,value,2004-01-01T00:00:00Z,50.096,"Virginia: gas for power, 2004 (TBtu)",VA 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:VA,value,2004-01-01T00:00:00Z,285.757,"Virginia: gas, all users, 2004 (TBtu)",VA 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:VA,value,2024-01-01T00:00:00Z,455.292,"Virginia: gas for power, 2024 (TBtu)",VA 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:VA,value,2024-01-01T00:00:00Z,735.566,"Virginia: gas, all users, 2024 (TBtu)",VA 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:VT,value,2004-01-01T00:00:00Z,0.052,"Vermont: gas for power, 2004 (TBtu)",VT 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:VT,value,2004-01-01T00:00:00Z,8.72,"Vermont: gas, all users, 2004 (TBtu)",VT 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:VT,value,2024-01-01T00:00:00Z,0.008,"Vermont: gas for power, 2024 (TBtu)",VT 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:VT,value,2024-01-01T00:00:00Z,13.03,"Vermont: gas, all users, 2024 (TBtu)",VT 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:WA,value,2004-01-01T00:00:00Z,67.681,"Washington: gas for power, 2004 (TBtu)",WA 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:WA,value,2004-01-01T00:00:00Z,269.572,"Washington: gas, all users, 2004 (TBtu)",WA 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:WA,value,2024-01-01T00:00:00Z,135.07,"Washington: gas for power, 2024 (TBtu)",WA 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:WA,value,2024-01-01T00:00:00Z,396.204,"Washington: gas, all users, 2024 (TBtu)",WA 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:WI,value,2004-01-01T00:00:00Z,21.238,"Wisconsin: gas for power, 2004 (TBtu)",WI 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:WI,value,2004-01-01T00:00:00Z,385.999,"Wisconsin: gas, all users, 2004 (TBtu)",WI 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:WI,value,2024-01-01T00:00:00Z,195.207,"Wisconsin: gas for power, 2024 (TBtu)",WI 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:WI,value,2024-01-01T00:00:00Z,589.142,"Wisconsin: gas, all users, 2024 (TBtu)",WI 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:WV,value,2004-01-01T00:00:00Z,1.491,"West Virginia: gas for power, 2004 (TBtu)",WV 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:WV,value,2004-01-01T00:00:00Z,129.358,"West Virginia: gas, all users, 2004 (TBtu)",WV 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:WV,value,2024-01-01T00:00:00Z,33.459,"West Virginia: gas for power, 2024 (TBtu)",WV 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:WV,value,2024-01-01T00:00:00Z,322.197,"West Virginia: gas, all users, 2024 (TBtu)",WV 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:WY,value,2004-01-01T00:00:00Z,0.503,"Wyoming: gas for power, 2004 (TBtu)",WY 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:WY,value,2004-01-01T00:00:00Z,111.878,"Wyoming: gas, all users, 2004 (TBtu)",WY 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:WY,value,2024-01-01T00:00:00Z,50.869,"Wyoming: gas for power, 2024 (TBtu)",WY 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:WY,value,2024-01-01T00:00:00Z,222.653,"Wyoming: gas, all users, 2024 (TBtu)",WY 2024 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:US,value,2004-01-01T00:00:00Z,5608.613,"US: gas for power, 2004 (TBtu)",US 2004 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:US,value,2004-01-01T00:00:00Z,22988.315,"US: gas, all users, 2004 (TBtu)",US 2004 NGTCB
+eia_seds_state_energy,eia_seds:NGEIB:US,value,2024-01-01T00:00:00Z,13940.333,"US: gas for power, 2024 (TBtu)",US 2024 NGEIB
+eia_seds_state_energy,eia_seds:NGTCB:US,value,2024-01-01T00:00:00Z,34266.016,"US: gas, all users, 2024 (TBtu)",US 2024 NGTCB

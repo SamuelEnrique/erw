@@ -1,0 +1,41 @@
+# Chain 920, q1495: Of the petroleum products EIA lists, which grew the most in barrels a day from January to July 2026 against the same months of 2019, and which fell the most?
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
+# Careful: EIA's Petroleum Supply Monthly: product supplied, the US, thousand barrels in January to July over the days of those months, at EIA's first level of products (hydrocarbon gas liquids hold propane, ethane and the butanes). Product supplied is what leaves primary stocks for use, EIA's measure of consumption; 2026's months are EIA's, newest to July.
+# eia_product_supplied_monthly: Retrieved: 20261021T230416Z (UTC) by warehouse/connectors/eia_product_supplied.py; 0 requests of 19
+# eia_product_supplied_monthly: Source: eia:petroleum/cons/psup U.S. Energy Information Administration, Petroleum Supply Monthly, product supplied (API v2, route petroleum/cons/psup), https://www.eia.gov/petroleum/supply/monthly/
+# eia_product_supplied_monthly: File holds 71938 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_product_supplied_monthly,eia_product_supplied:MAPUPUS1,product_supplied,2019-01-01T00:00:00Z,68045.0,"US: Asphalt and Road Oil, January to July 2019 (thousand barrels)",MAPUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MAPUPUS1,product_supplied,2026-01-01T00:00:00Z,74414.0,"US: Asphalt and Road Oil, January to July 2026 (thousand barrels)",MAPUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MCKUPUS1,product_supplied,2019-01-01T00:00:00Z,63460.0,"US: Petroleum Coke, January to July 2019 (thousand barrels)",MCKUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MCKUPUS1,product_supplied,2026-01-01T00:00:00Z,52678.0,"US: Petroleum Coke, January to July 2026 (thousand barrels)",MCKUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MDIUPUS1,product_supplied,2019-01-01T00:00:00Z,876494.0,"US: Distillate Fuel Oil, January to July 2019 (thousand barrels)",MDIUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MDIUPUS1,product_supplied,2026-01-01T00:00:00Z,819493.0,"US: Distillate Fuel Oil, January to July 2026 (thousand barrels)",MDIUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MGAUPUS1,product_supplied,2019-01-01T00:00:00Z,2720.0,"US: Aviation Gasoline, January to July 2019 (thousand barrels)",MGAUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MGAUPUS1,product_supplied,2026-01-01T00:00:00Z,2551.0,"US: Aviation Gasoline, January to July 2026 (thousand barrels)",MGAUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS1,product_supplied,2019-01-01T00:00:00Z,1974206.0,"US: Finished Motor Gasoline, January to July 2019 (thousand barrels)",MGFUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS1,product_supplied,2026-01-01T00:00:00Z,1858505.0,"US: Finished Motor Gasoline, January to July 2026 (thousand barrels)",MGFUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MKEUPUS1,product_supplied,2019-01-01T00:00:00Z,1440.0,"US: Kerosene, January to July 2019 (thousand barrels)",MKEUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MKEUPUS1,product_supplied,2026-01-01T00:00:00Z,2697.0,"US: Kerosene, January to July 2026 (thousand barrels)",MKEUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2019-01-01T00:00:00Z,367232.0,"US: Kerosene-Type Jet Fuel, January to July 2019 (thousand barrels)",MKJUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MKJUPUS1,product_supplied,2026-01-01T00:00:00Z,369023.0,"US: Kerosene-Type Jet Fuel, January to July 2026 (thousand barrels)",MKJUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MLUUPUS1,product_supplied,2019-01-01T00:00:00Z,24586.0,"US: Lubricants, January to July 2019 (thousand barrels)",MLUUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MLUUPUS1,product_supplied,2026-01-01T00:00:00Z,22327.0,"US: Lubricants, January to July 2026 (thousand barrels)",MLUUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MMSUPUS1,product_supplied,2019-01-01T00:00:00Z,18050.0,"US: Miscellaneous Petroleum Products, January to July 2019 (thousand barrels)",MMSUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MMSUPUS1,product_supplied,2026-01-01T00:00:00Z,17445.0,"US: Miscellaneous Petroleum Products, January to July 2026 (thousand barrels)",MMSUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MNFUPUS1,product_supplied,2019-01-01T00:00:00Z,44561.0,"US: Naphtha for Petrochemical Feedstock Use, January to July 2019 (thousand barrels)",MNFUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MNFUPUS1,product_supplied,2026-01-01T00:00:00Z,34808.0,"US: Naphtha for Petrochemical Feedstock Use, January to July 2026 (thousand barrels)",MNFUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MNGUPUS1,product_supplied,2019-01-01T00:00:00Z,658004.0,"US: Hydrocarbon Gas Liquids, January to July 2019 (thousand barrels)",MNGUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MNGUPUS1,product_supplied,2026-01-01T00:00:00Z,831135.0,"US: Hydrocarbon Gas Liquids, January to July 2026 (thousand barrels)",MNGUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MNSUPUS1,product_supplied,2019-01-01T00:00:00Z,10516.0,"US: Special Naphthas, January to July 2019 (thousand barrels)",MNSUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MNSUPUS1,product_supplied,2026-01-01T00:00:00Z,7902.0,"US: Special Naphthas, January to July 2026 (thousand barrels)",MNSUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MOTUPUS1,product_supplied,2019-01-01T00:00:00Z,22213.0,"US: Other Oils for Petrochemical Feedstock Use, January to July 2019 (thousand barrels)",MOTUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MOTUPUS1,product_supplied,2026-01-01T00:00:00Z,13829.0,"US: Other Oils for Petrochemical Feedstock Use, January to July 2026 (thousand barrels)",MOTUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MREUPUS1,product_supplied,2019-01-01T00:00:00Z,56099.0,"US: Residual Fuel Oil, January to July 2019 (thousand barrels)",MREUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MREUPUS1,product_supplied,2026-01-01T00:00:00Z,70634.0,"US: Residual Fuel Oil, January to July 2026 (thousand barrels)",MREUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MSGUPUS1,product_supplied,2019-01-01T00:00:00Z,141336.0,"US: Still Gas, January to July 2019 (thousand barrels)",MSGUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MSGUPUS1,product_supplied,2026-01-01T00:00:00Z,137507.0,"US: Still Gas, January to July 2026 (thousand barrels)",MSGUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MTTUPUS1,product_supplied,2019-01-01T00:00:00Z,4336844.0,"US: Crude Oil and Petroleum Products, January to July 2019 (thousand barrels)",MTTUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MTTUPUS1,product_supplied,2026-01-01T00:00:00Z,4371350.0,"US: Crude Oil and Petroleum Products, January to July 2026 (thousand barrels)",MTTUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:MWXUPUS1,product_supplied,2019-01-01T00:00:00Z,1166.0,"US: Waxes, January to July 2019 (thousand barrels)",MWXUPUS1 2019
+eia_product_supplied_monthly,eia_product_supplied:MWXUPUS1,product_supplied,2026-01-01T00:00:00Z,1196.0,"US: Waxes, January to July 2026 (thousand barrels)",MWXUPUS1 2026

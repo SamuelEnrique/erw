@@ -1,0 +1,64 @@
+# Chain 920, q1499: How many of the coal-burning boilers in EIA-860's list for 2025 went into service before 1970, and which state has the most of them?
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
+# Careful: EIA-860's boiler file of data year 2025: boilers with status operating whose first primary fuel is a coal (anthracite, bituminous, lignite, subbituminous, refined or waste coal), by the year each went into service. A plant has one or more boilers, of very different sizes; the file gives no MW for a boiler, so this is a count of boilers, not of capacity.
+# eia860_boilers: Retrieved: 20261023T062130Z (UTC) by warehouse/connectors/eia860_environment.py (the zip retrieved 2026-10-23T03:33:49Z)
+# eia860_boilers: Source: eia:eia860:boilers U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, environmental schedules, https://www.eia.gov/electricity/data/eia860/
+# eia860_boilers: File holds 4384 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia860_boilers,eia860_boilers:AL,coal_boilers_operating,2025-01-01T00:00:00Z,6.0,"Alabama: operating coal boilers, EIA-860 2025 (count)",AL all
+eia860_boilers,eia860_boilers:AR,coal_boilers_operating,2025-01-01T00:00:00Z,8.0,"Arkansas: operating coal boilers, EIA-860 2025 (count)",AR all
+eia860_boilers,eia860_boilers:AZ,coal_boilers_operating,2025-01-01T00:00:00Z,9.0,"Arizona: operating coal boilers, EIA-860 2025 (count)",AZ all
+eia860_boilers,eia860_boilers:CO,coal_boilers_operating,2025-01-01T00:00:00Z,11.0,"Colorado: operating coal boilers, EIA-860 2025 (count)",CO all
+eia860_boilers,eia860_boilers:FL,coal_boilers_operating,2025-01-01T00:00:00Z,9.0,"Florida: operating coal boilers, EIA-860 2025 (count)",FL all
+eia860_boilers,eia860_boilers:GA,coal_boilers_operating,2025-01-01T00:00:00Z,7.0,"Georgia: operating coal boilers, EIA-860 2025 (count)",GA all
+eia860_boilers,eia860_boilers:IA,coal_boilers_operating,2025-01-01T00:00:00Z,18.0,"Iowa: operating coal boilers, EIA-860 2025 (count)",IA all
+eia860_boilers,eia860_boilers:IL,coal_boilers_operating,2025-01-01T00:00:00Z,27.0,"Illinois: operating coal boilers, EIA-860 2025 (count)",IL all
+eia860_boilers,eia860_boilers:IN,coal_boilers_operating,2025-01-01T00:00:00Z,27.0,"Indiana: operating coal boilers, EIA-860 2025 (count)",IN all
+eia860_boilers,eia860_boilers:KS,coal_boilers_operating,2025-01-01T00:00:00Z,9.0,"Kansas: operating coal boilers, EIA-860 2025 (count)",KS all
+eia860_boilers,eia860_boilers:KY,coal_boilers_operating,2025-01-01T00:00:00Z,29.0,"Kentucky: operating coal boilers, EIA-860 2025 (count)",KY all
+eia860_boilers,eia860_boilers:LA,coal_boilers_operating,2025-01-01T00:00:00Z,4.0,"Louisiana: operating coal boilers, EIA-860 2025 (count)",LA all
+eia860_boilers,eia860_boilers:MD,coal_boilers_operating,2025-01-01T00:00:00Z,2.0,"Maryland: operating coal boilers, EIA-860 2025 (count)",MD all
+eia860_boilers,eia860_boilers:ME,coal_boilers_operating,2025-01-01T00:00:00Z,2.0,"Maine: operating coal boilers, EIA-860 2025 (count)",ME all
+eia860_boilers,eia860_boilers:MI,coal_boilers_operating,2025-01-01T00:00:00Z,18.0,"Michigan: operating coal boilers, EIA-860 2025 (count)",MI all
+eia860_boilers,eia860_boilers:MN,coal_boilers_operating,2025-01-01T00:00:00Z,8.0,"Minnesota: operating coal boilers, EIA-860 2025 (count)",MN all
+eia860_boilers,eia860_boilers:MO,coal_boilers_operating,2025-01-01T00:00:00Z,17.0,"Missouri: operating coal boilers, EIA-860 2025 (count)",MO all
+eia860_boilers,eia860_boilers:MS,coal_boilers_operating,2025-01-01T00:00:00Z,4.0,"Mississippi: operating coal boilers, EIA-860 2025 (count)",MS all
+eia860_boilers,eia860_boilers:MT,coal_boilers_operating,2025-01-01T00:00:00Z,3.0,"Montana: operating coal boilers, EIA-860 2025 (count)",MT all
+eia860_boilers,eia860_boilers:NC,coal_boilers_operating,2025-01-01T00:00:00Z,11.0,"North Carolina: operating coal boilers, EIA-860 2025 (count)",NC all
+eia860_boilers,eia860_boilers:ND,coal_boilers_operating,2025-01-01T00:00:00Z,9.0,"North Dakota: operating coal boilers, EIA-860 2025 (count)",ND all
+eia860_boilers,eia860_boilers:NE,coal_boilers_operating,2025-01-01T00:00:00Z,14.0,"Nebraska: operating coal boilers, EIA-860 2025 (count)",NE all
+eia860_boilers,eia860_boilers:NH,coal_boilers_operating,2025-01-01T00:00:00Z,2.0,"New Hampshire: operating coal boilers, EIA-860 2025 (count)",NH all
+eia860_boilers,eia860_boilers:NM,coal_boilers_operating,2025-01-01T00:00:00Z,2.0,"New Mexico: operating coal boilers, EIA-860 2025 (count)",NM all
+eia860_boilers,eia860_boilers:NV,coal_boilers_operating,2025-01-01T00:00:00Z,3.0,"Nevada: operating coal boilers, EIA-860 2025 (count)",NV all
+eia860_boilers,eia860_boilers:OH,coal_boilers_operating,2025-01-01T00:00:00Z,12.0,"Ohio: operating coal boilers, EIA-860 2025 (count)",OH all
+eia860_boilers,eia860_boilers:OK,coal_boilers_operating,2025-01-01T00:00:00Z,11.0,"Oklahoma: operating coal boilers, EIA-860 2025 (count)",OK all
+eia860_boilers,eia860_boilers:PA,coal_boilers_operating,2025-01-01T00:00:00Z,9.0,"Pennsylvania: operating coal boilers, EIA-860 2025 (count)",PA all
+eia860_boilers,eia860_boilers:SC,coal_boilers_operating,2025-01-01T00:00:00Z,11.0,"South Carolina: operating coal boilers, EIA-860 2025 (count)",SC all
+eia860_boilers,eia860_boilers:SD,coal_boilers_operating,2025-01-01T00:00:00Z,1.0,"South Dakota: operating coal boilers, EIA-860 2025 (count)",SD all
+eia860_boilers,eia860_boilers:TN,coal_boilers_operating,2025-01-01T00:00:00Z,25.0,"Tennessee: operating coal boilers, EIA-860 2025 (count)",TN all
+eia860_boilers,eia860_boilers:TX,coal_boilers_operating,2025-01-01T00:00:00Z,28.0,"Texas: operating coal boilers, EIA-860 2025 (count)",TX all
+eia860_boilers,eia860_boilers:UT,coal_boilers_operating,2025-01-01T00:00:00Z,8.0,"Utah: operating coal boilers, EIA-860 2025 (count)",UT all
+eia860_boilers,eia860_boilers:VA,coal_boilers_operating,2025-01-01T00:00:00Z,8.0,"Virginia: operating coal boilers, EIA-860 2025 (count)",VA all
+eia860_boilers,eia860_boilers:WI,coal_boilers_operating,2025-01-01T00:00:00Z,10.0,"Wisconsin: operating coal boilers, EIA-860 2025 (count)",WI all
+eia860_boilers,eia860_boilers:WV,coal_boilers_operating,2025-01-01T00:00:00Z,17.0,"West Virginia: operating coal boilers, EIA-860 2025 (count)",WV all
+eia860_boilers,eia860_boilers:WY,coal_boilers_operating,2025-01-01T00:00:00Z,14.0,"Wyoming: operating coal boilers, EIA-860 2025 (count)",WY all
+eia860_boilers,eia860_boilers:IA,coal_boilers_before_1970,2025-01-01T00:00:00Z,3.0,Iowa: operating coal boilers in service before 1970 (count),IA old
+eia860_boilers,eia860_boilers:IL,coal_boilers_before_1970,2025-01-01T00:00:00Z,6.0,Illinois: operating coal boilers in service before 1970 (count),IL old
+eia860_boilers,eia860_boilers:IN,coal_boilers_before_1970,2025-01-01T00:00:00Z,10.0,Indiana: operating coal boilers in service before 1970 (count),IN old
+eia860_boilers,eia860_boilers:KS,coal_boilers_before_1970,2025-01-01T00:00:00Z,1.0,Kansas: operating coal boilers in service before 1970 (count),KS old
+eia860_boilers,eia860_boilers:KY,coal_boilers_before_1970,2025-01-01T00:00:00Z,11.0,Kentucky: operating coal boilers in service before 1970 (count),KY old
+eia860_boilers,eia860_boilers:MI,coal_boilers_before_1970,2025-01-01T00:00:00Z,10.0,Michigan: operating coal boilers in service before 1970 (count),MI old
+eia860_boilers,eia860_boilers:MN,coal_boilers_before_1970,2025-01-01T00:00:00Z,3.0,Minnesota: operating coal boilers in service before 1970 (count),MN old
+eia860_boilers,eia860_boilers:MO,coal_boilers_before_1970,2025-01-01T00:00:00Z,4.0,Missouri: operating coal boilers in service before 1970 (count),MO old
+eia860_boilers,eia860_boilers:NC,coal_boilers_before_1970,2025-01-01T00:00:00Z,5.0,North Carolina: operating coal boilers in service before 1970 (count),NC old
+eia860_boilers,eia860_boilers:ND,coal_boilers_before_1970,2025-01-01T00:00:00Z,1.0,North Dakota: operating coal boilers in service before 1970 (count),ND old
+eia860_boilers,eia860_boilers:NE,coal_boilers_before_1970,2025-01-01T00:00:00Z,6.0,Nebraska: operating coal boilers in service before 1970 (count),NE old
+eia860_boilers,eia860_boilers:NH,coal_boilers_before_1970,2025-01-01T00:00:00Z,2.0,New Hampshire: operating coal boilers in service before 1970 (count),NH old
+eia860_boilers,eia860_boilers:NM,coal_boilers_before_1970,2025-01-01T00:00:00Z,2.0,New Mexico: operating coal boilers in service before 1970 (count),NM old
+eia860_boilers,eia860_boilers:OH,coal_boilers_before_1970,2025-01-01T00:00:00Z,7.0,Ohio: operating coal boilers in service before 1970 (count),OH old
+eia860_boilers,eia860_boilers:PA,coal_boilers_before_1970,2025-01-01T00:00:00Z,2.0,Pennsylvania: operating coal boilers in service before 1970 (count),PA old
+eia860_boilers,eia860_boilers:TN,coal_boilers_before_1970,2025-01-01T00:00:00Z,21.0,Tennessee: operating coal boilers in service before 1970 (count),TN old
+eia860_boilers,eia860_boilers:VA,coal_boilers_before_1970,2025-01-01T00:00:00Z,4.0,Virginia: operating coal boilers in service before 1970 (count),VA old
+eia860_boilers,eia860_boilers:WI,coal_boilers_before_1970,2025-01-01T00:00:00Z,2.0,Wisconsin: operating coal boilers in service before 1970 (count),WI old
+eia860_boilers,eia860_boilers:WV,coal_boilers_before_1970,2025-01-01T00:00:00Z,4.0,West Virginia: operating coal boilers in service before 1970 (count),WV old
+eia860_boilers,eia860_boilers:WY,coal_boilers_before_1970,2025-01-01T00:00:00Z,6.0,Wyoming: operating coal boilers in service before 1970 (count),WY old

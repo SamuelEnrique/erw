@@ -1,0 +1,37 @@
+# Chain 920, q1482: How much power did New England take from Canada on average from 1 to 14 December 2026, against the same days of each year from 2018?
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
+# Careful: EIA-930's interchange between EIA's Canada and New England regions, MW sent from Canada to New England each hour (below zero, New England sent power north), 1 to 14 December, UTC days; every year holds all 336 hours. Only ISO New England reports these ties (Canadian authorities do not file EIA-930), and interchange_pair_daily splits them: Hydro-Quebec's tie and New Brunswick's. No cause is in the tables.
+# eia930_region_pair_hourly: Source: erw:eia930_ba_interchange_hourly the ERW's eia930_ba_interchange_hourly, summed by region pair, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/eia930_region_hourly.md
+# eia930_region_pair_hourly: Retrieved: 20261216T192905Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py
+# eia930_region_pair_hourly: File holds 1837463 rows, 2018-07-01T04:00:00Z to 2026-12-15T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+# interchange_pair_daily: Retrieved: 20261216T195052Z (UTC) by warehouse/derived/interchange_pairs.py
+# interchange_pair_daily: Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md
+# interchange_pair_daily: File holds 558002 rows, one build; rebuilt whole by each run.
+table,entity,variable,ts_utc,value,role,label
+eia930_region_pair_hourly,eia930:CAN-NE,interchange_mw,2018-12-01T00:00:00Z,607253.0,"Canada to New England: MWh, 1 to 14 December 2018",CAN-NE 2018
+eia930_region_pair_hourly,eia930:CAN-NE,interchange_mw,2019-12-01T00:00:00Z,645743.0,"Canada to New England: MWh, 1 to 14 December 2019",CAN-NE 2019
+eia930_region_pair_hourly,eia930:CAN-NE,interchange_mw,2020-12-01T00:00:00Z,685802.0,"Canada to New England: MWh, 1 to 14 December 2020",CAN-NE 2020
+eia930_region_pair_hourly,eia930:CAN-NE,interchange_mw,2021-12-01T00:00:00Z,563897.0,"Canada to New England: MWh, 1 to 14 December 2021",CAN-NE 2021
+eia930_region_pair_hourly,eia930:CAN-NE,interchange_mw,2022-12-01T00:00:00Z,765617.0,"Canada to New England: MWh, 1 to 14 December 2022",CAN-NE 2022
+eia930_region_pair_hourly,eia930:CAN-NE,interchange_mw,2023-12-01T00:00:00Z,502617.0,"Canada to New England: MWh, 1 to 14 December 2023",CAN-NE 2023
+eia930_region_pair_hourly,eia930:CAN-NE,interchange_mw,2024-12-01T00:00:00Z,461419.0,"Canada to New England: MWh, 1 to 14 December 2024",CAN-NE 2024
+eia930_region_pair_hourly,eia930:CAN-NE,interchange_mw,2025-12-01T00:00:00Z,-82401.0,"Canada to New England: MWh, 1 to 14 December 2025",CAN-NE 2025
+eia930_region_pair_hourly,eia930:CAN-NE,interchange_mw,2026-12-01T00:00:00Z,59358.0,"Canada to New England: MWh, 1 to 14 December 2026",CAN-NE 2026
+interchange_pair_daily,eia930:HQT-ISNE,interchange_mwh,2018-12-01T00:00:00Z,1659.4999999999998,"Hydro-Quebec to New England: mean MW, 1 to 14 December 2018 (Eastern days)",hqt 2018
+interchange_pair_daily,eia930:HQT-ISNE,interchange_mwh,2019-12-01T00:00:00Z,1607.482142857143,"Hydro-Quebec to New England: mean MW, 1 to 14 December 2019 (Eastern days)",hqt 2019
+interchange_pair_daily,eia930:HQT-ISNE,interchange_mwh,2020-12-01T00:00:00Z,1551.7321428571427,"Hydro-Quebec to New England: mean MW, 1 to 14 December 2020 (Eastern days)",hqt 2020
+interchange_pair_daily,eia930:HQT-ISNE,interchange_mwh,2021-12-01T00:00:00Z,1527.610119047619,"Hydro-Quebec to New England: mean MW, 1 to 14 December 2021 (Eastern days)",hqt 2021
+interchange_pair_daily,eia930:HQT-ISNE,interchange_mwh,2022-12-01T00:00:00Z,1796.467261904762,"Hydro-Quebec to New England: mean MW, 1 to 14 December 2022 (Eastern days)",hqt 2022
+interchange_pair_daily,eia930:HQT-ISNE,interchange_mwh,2023-12-01T00:00:00Z,1263.5863095238096,"Hydro-Quebec to New England: mean MW, 1 to 14 December 2023 (Eastern days)",hqt 2023
+interchange_pair_daily,eia930:HQT-ISNE,interchange_mwh,2024-12-01T00:00:00Z,1458.5684523809523,"Hydro-Quebec to New England: mean MW, 1 to 14 December 2024 (Eastern days)",hqt 2024
+interchange_pair_daily,eia930:HQT-ISNE,interchange_mwh,2025-12-01T00:00:00Z,-111.86607142857144,"Hydro-Quebec to New England: mean MW, 1 to 14 December 2025 (Eastern days)",hqt 2025
+interchange_pair_daily,eia930:HQT-ISNE,interchange_mwh,2026-12-01T00:00:00Z,47.580357142857146,"Hydro-Quebec to New England: mean MW, 1 to 14 December 2026 (Eastern days)",hqt 2026
+interchange_pair_daily,eia930:ISNE-NBSO,interchange_mwh,2018-12-01T00:00:00Z,144.91071428571425,"New Brunswick to New England: mean MW, 1 to 14 December 2018 (Eastern days)",nbso 2018
+interchange_pair_daily,eia930:ISNE-NBSO,interchange_mwh,2019-12-01T00:00:00Z,319.3095238095238,"New Brunswick to New England: mean MW, 1 to 14 December 2019 (Eastern days)",nbso 2019
+interchange_pair_daily,eia930:ISNE-NBSO,interchange_mwh,2020-12-01T00:00:00Z,481.62499999999994,"New Brunswick to New England: mean MW, 1 to 14 December 2020 (Eastern days)",nbso 2020
+interchange_pair_daily,eia930:ISNE-NBSO,interchange_mwh,2021-12-01T00:00:00Z,158.65178571428572,"New Brunswick to New England: mean MW, 1 to 14 December 2021 (Eastern days)",nbso 2021
+interchange_pair_daily,eia930:ISNE-NBSO,interchange_mwh,2022-12-01T00:00:00Z,477.6755952380953,"New Brunswick to New England: mean MW, 1 to 14 December 2022 (Eastern days)",nbso 2022
+interchange_pair_daily,eia930:ISNE-NBSO,interchange_mwh,2023-12-01T00:00:00Z,237.67559523809524,"New Brunswick to New England: mean MW, 1 to 14 December 2023 (Eastern days)",nbso 2023
+interchange_pair_daily,eia930:ISNE-NBSO,interchange_mwh,2024-12-01T00:00:00Z,-58.130952380952365,"New Brunswick to New England: mean MW, 1 to 14 December 2024 (Eastern days)",nbso 2024
+interchange_pair_daily,eia930:ISNE-NBSO,interchange_mwh,2025-12-01T00:00:00Z,-125.44642857142856,"New Brunswick to New England: mean MW, 1 to 14 December 2025 (Eastern days)",nbso 2025
+interchange_pair_daily,eia930:ISNE-NBSO,interchange_mwh,2026-12-01T00:00:00Z,137.8095238095238,"New Brunswick to New England: mean MW, 1 to 14 December 2026 (Eastern days)",nbso 2026
