@@ -1,0 +1,41 @@
+group 1: ameren 3.4 gigawatts, 3 rows, all right, fields that differ: ['x_load_kind']
+   420234c0f5639112 2026-02-18 10-K  x_load_kind=large load; the text read before it name
+   4e873a25e242dc41 2026-05-08 10-Q  x_load_kind=large load; the text read before it name
+   fb60592df9b45640 2026-08-03 10-Q  x_load_kind=large load; data centers not named in th
+group 2: dominion 130 GW, 2 rows, all right, fields that differ: ['parties']
+   2de3dffd79daf613 2026-05-18 8-K   parties=Dominion Energy Inc
+   baefb1e38184d3f5 2026-05-18 8-K   parties=NextEra Energy Inc
+group 3: mdu 50 MW, 2 rows, all right, fields that differ: ['status', 'x_stage_words', 'x_load_kind', 'x_service_year', 'x_qualifier']
+   4d5eb341dd04cfbf 2026-05-07 10-Q  status=in service | x_stage_words=currently online | x_load_kind=data centers (the words after it) | x_service_year= | x_qualifier=Approximately
+   6d5a335289209aa8 2026-05-07 10-Q  status=under agreement | x_stage_words=electric service agreement | x_load_kind=data centers (the words before it) | x_service_year=2026 | x_qualifier=
+group 4: ottertail 100 MW, 2 rows, all right, fields that differ: ['status', 'x_stage_words', 'x_load_kind']
+   fb8f0e4b0312f7b8 2022-02-15 8-K   status=under agreement | x_stage_words=received regulatory approval in the thir | x_load_kind=not data centers (the text read before i
+   6be4a41694441fd4 2022-05-03 8-K   status=not stated | x_stage_words= | x_load_kind=large load; the text read before it name
+group 5: sempra 4 GW, 2 rows, all right, fields that differ: ['x_load_kind']
+   2d9d4eaa1d09dbb0 2025-11-05 8-K   x_load_kind=not data centers (the label right before
+   81c11f0fb1859476 2025-11-05 8-K   x_load_kind=not data centers (the label right before
+group 6: wec 1.3 GWs, 2 rows, all right, fields that differ: ['parties']
+   2b3eadeb4128f269 2026-02-20 10-K  parties=WEC Energy Group Inc
+   f6432d20204fe38c 2026-02-20 10-K  parties=Wisconsin Electric Power Co
+group 7: wec 2.6 GWs, 2 rows, all right, fields that differ: ['parties']
+   9a5eed64e664a057 2026-02-20 10-K  parties=Wisconsin Electric Power Co
+   c850920a057d5de6 2026-02-20 10-K  parties=WEC Energy Group Inc
+group 8: wec 1.3 GWs, 2 rows, all right, fields that differ: ['parties']
+   288134f07bb70b64 2026-05-07 10-Q  parties=Wisconsin Electric Power Co
+   617f10cee3844f49 2026-05-07 10-Q  parties=WEC Energy Group Inc
+group 9: wec 2.6 GWs, 4 rows, all right, fields that differ: ['parties']
+   9b6ef570c35d46cf 2026-05-07 10-Q  parties=WEC Energy Group Inc
+   9efb8643db2bb092 2026-05-07 10-Q  parties=Wisconsin Electric Power Co
+   685e1c28ed9aaab8 2026-08-04 10-Q  parties=Wisconsin Electric Power Co
+   efda27e990d9f471 2026-08-04 10-Q  parties=WEC Energy Group Inc
+group 10: wec 1.3 GWs, 2 rows, all right, fields that differ: ['parties']
+   8bcb78542ffa2b6a 2026-08-04 10-Q  parties=Wisconsin Electric Power Co
+   9ef44b1103d5d678 2026-08-04 10-Q  parties=WEC Energy Group Inc
+group 11: wec 3.2 GWs, 2 rows, all right, fields that differ: ['parties']
+   1905e195058b5237 2026-10-30 10-Q  parties=WEC Energy Group Inc
+   645ecd41b81f0ba3 2026-10-30 10-Q  parties=Wisconsin Electric Power Co
+group 12: wec 1.3 GWs, 2 rows, all right, fields that differ: ['parties']
+   5a14a0b87112675f 2026-10-30 10-Q  parties=WEC Energy Group Inc
+   62f35980a090d877 2026-10-30 10-Q  parties=Wisconsin Electric Power Co
+groups of one sentence and figure in several rows: 95; verdicts agree: 94; of those with a field that differs: 12
+fields that differ, groups: {'parties': 8, 'status': 2, 'x_load_kind': 4, 'x_qualifier': 1, 'x_service_year': 1, 'x_stage_words': 2}
