@@ -38,7 +38,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 17:41 UTC
 
-- **C940-228, the large rows changed since they were read whole (asked or under agreement, 5 GW or more; table52, C940-71 and C940-72, to table120; `runs/c940/probe_ns/big_since52.out`): 17 of 216, each read at its mend or eye read; no change.**
+- **C940-228, the large rows changed since table52 (asked or under agreement, 5 GW or more; at table51 and table52 the asked rows over 10 GW and the under-agreement rows over 5 GW were read whole, C940-71 and C940-72; `runs/c940/probe_ns/big_since52.out`): 17 of 216, each read at its mend or eye read; no change.**
   - The merger deck's 10.4 and 11.1 GW under electric service agreements (Dominion's and NextEra's copies); Exelon's TSAs of 6.5 GW (three filings) and its 17 GW pipeline (mend 120); FirstEnergy's long-term pipeline beyond 2029F (6,115 and 11,130 MW) and its ~8 GWs contracted of 28 October 2026; FPL's "advanced discussions on 12 GW" (mended at eye read 22's D34, C940-96); PG&E's 10 GW of applications (mend 119); Oncor's "Active Requests Load" table (mend 98).
   - The service year: one row lies before its filing year, Oncor's 2.6 GW "in 2023" (2 April 2024), already listed (C940-196).
 
