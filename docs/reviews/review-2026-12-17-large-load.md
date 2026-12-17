@@ -1,8 +1,8 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,011 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 993 figures: asked 376, in study 44, under agreement 360, in service 24, not stated 189; and 18 "none named".
-   - Written internal under the data lock at 11:43 UTC. Validator PASS. All 772 of the generic reader's rows found again in the filing's text.
+1. **Rows:** 1,009 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 991 figures: asked 376, in study 43, under agreement 360, in service 24, not stated 188; and 18 "none named".
+   - Written internal under the data lock at 11:45 UTC. Validator PASS. All 770 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 33 have rows (63 companies named); 18 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -30,6 +30,14 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 11:46 UTC
+
+- **C940-48, mend 37 (two more Known limits) and the table written again** (table37):
+  - AES's 10-K of 28 February 2022, "approximately 2 GW of other innovative structures with various customers": power AES sold, not load (dropped; it was not stated).
+  - Portland's slides of 26 April 2024: the "1 GW" label beside "more than 1 gigawatt of wind energy on February 26, 2024" is the wind output, not load (dropped; it was in study).
+  - 2 tests that fail before; 165 pass. Diff to table36: those 2 rows gone. Table37: 1,009 rows, 770 found again, PASS. Written under the data lock at 11:45:25 to 11:45:30 UTC (sha256 in `runs/c940/table37.sha256`).
+  - AES's line is taken off Known limits; Portland's wind label, named as not mended in earlier sections, is mended now.
 
 ## 11:44 UTC
 
@@ -400,7 +408,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 163 now, with mends 15 to 36).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 165 now, with mends 15 to 37).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
@@ -408,7 +416,6 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## Known limits
 
 - Slides whose text runs together can give a figure another bullet's stage (eye read 6: Sempra's 26 GW by 2040, Oncor's 15 GW chart). The row keeps its address.
-- AES's 2022 "2 GW of other innovative structures with various customers" is generation sold, taken as load.
 - A figure with no stage of its own can take one from the sentence before, and its row says so. Black Hills's "600 MW by 2030" in its plan reads as asked, from "pipeline" the sentence before.
 - Each company names its own measure; a class is a reading of words, not a common definition.
 - A slide naming several companies can give a figure the filer's own company rather than the one it names. The NextEra and Dominion merger slides give FPL's "8 GW of large load at FPL"; in Dominion's copy the reader names Dominion Energy South Carolina. The row's `x_whose` says "another body's, by the sentence". Mending it would mean reading company and state within a clause of a slide, a wider change than one fault warrants.

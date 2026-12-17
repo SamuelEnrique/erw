@@ -1,24 +1,24 @@
-                                    1011  table rows
+                                    1009  table rows
                                      376  table rows, status asked
-                                      44  table rows, status in study
+                                      43  table rows, status in study
                                      360  table rows, status under agreement
                                       24  table rows, status in service
-                                     189  table rows, status not stated
+                                     188  table rows, status not stated
                                       18  table rows, status none named
                                       62  utilities named in rows with a figure
                                       33  parents with rows
-                                      31  rows filed 2022 or 2023
-                                     962  rows filed 2024 to 2026
-                                     790  rows of the generic reader
-                                     992  rows found again: yes
-                                     772  generic reader's rows found again in the kept text
+                                      30  rows filed 2022 or 2023
+                                     961  rows filed 2024 to 2026
+                                     788  rows of the generic reader
+                                     990  rows found again: yes
+                                     770  generic reader's rows found again in the kept text
                                        0  generic reader's rows not found again
                                       18  parents, coverage state none named
                                        1  parents, coverage state not read
                                       33  parents, coverage state rows
                                        0  parents with quarters listed and not read
                                     3910  documents read
-                                    1631  figures not taken
+                                    1633  figures not taken
                                     none  Duke Energy Corp: asked
                                     none  Duke Energy Corp: in study
 7600 MW, filed 2026-05-05, Duke Energy Corp  Duke Energy Corp: under agreement
@@ -68,9 +68,9 @@
                                       44  Part D: parents whose first filing naming data centers or large load is of 2022
                                        1  Part D: parents whose first filing naming data centers or large load is of 2023
                                        5  Part D: parents whose first filing naming data centers or large load is of 2024
-                                       6  Part D: parents whose first figure is of 2022
+                                       5  Part D: parents whose first figure is of 2022
                                        2  Part D: parents whose first figure is of 2023
-                                       8  Part D: parents whose first figure is of 2024
+                                       9  Part D: parents whose first figure is of 2024
                                       10  Part D: parents whose first figure is of 2025
                                        7  Part D: parents whose first figure is of 2026
                                       18  Part E: commissions, not read
@@ -102,11 +102,10 @@
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      36  rounds of mends to the reader (mend_reader.py is round 1)
+                                      37  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
     640 MW, not stated, filed 2022-01-12  Part D: Pinnacle West Capital Corp's first figure
-   2000 MW, not stated, filed 2022-02-28  Part D: AES Corp's first figure
         2000 MW, asked, filed 2022-02-17  Part D: IDACORP Inc's first figure
 10 MW, under agreement, filed 2022-02-16  Part D: ALLETE Inc's first figure
 75 MW, under agreement, filed 2022-08-03  Part D: Bright Horizon Energy Corp (Black Hills Corp's CIK)'s first figure
@@ -136,6 +135,7 @@
                                        1  mend 34: rows of table33 not in table34
                                        3  mend 35: rows of table34 not in table35
                                        8  mend 36: rows of table35 not in table36
+                                       2  mend 37: rows of table36 not in table37
                                        8  rows of chain 900's readers whose first id repeats (the validator's block)
                               none named  coverage state of Central Hudson Gas & Electric Corp
                                 not read  coverage state of El Paso Electric Co
@@ -167,4 +167,5 @@
                                        1  tests of mend 34
                                        2  tests of mend 35
                                        2  tests of mend 36
-                                     163  tests passed (chain 925's and 940's)
+                                       2  tests of mend 37
+                                     165  tests passed (chain 925's and 940's)

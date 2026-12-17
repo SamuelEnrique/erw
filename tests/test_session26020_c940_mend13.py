@@ -407,5 +407,16 @@ class TestMendThirtySix(unittest.TestCase):  # session 26023, Part F's figures r
         self.assertEqual(s["3.5 GW"], "storage capacity, not load")
 
 
+class TestMendThirtySeven(unittest.TestCase):  # session 26023, two Known limits
+    def test_power_sold_under_innovative_structures(self):  # AES's 10-K of 28 February 2022
+        _, s = read(find("aes", "2 GW of other innovative structures", filed="2022-02-28"))
+        self.assertEqual(s["2 GW"], "power sold, not load")
+
+    def test_a_slide_label_of_wind_output(self):  # Portland General Electric's slides of 26 April 2024
+        r, s = read(find("portland", "Extended Day-Ahead Market", filed="2024-04-26"))
+        self.assertEqual(s["1 GW"], "a label of generation output, not load")
+        self.assertNotIn("1", r)
+
+
 if __name__ == "__main__":
     unittest.main()

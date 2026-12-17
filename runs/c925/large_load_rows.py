@@ -486,6 +486,10 @@ def is_load(words, before, after, prev=False):
         return False, "not load: ownership of a resource"
     if re.search(r"NextEra Energy Resources(?:'s?)?\s+(?:\w+\s+){0,4}$", before):  # session 26008
         return False, "not load: a generation developer's capacity"
+    if re.match(r"\s*of other innovative structures\b", after, re.I):
+        return False, "power sold, not load"  # session 26023 (AES's 10-K of 2022, a Known limit)
+    if re.search(r"(?:\bgigawatts?|^)\s*of (?:wind|solar) energy\b[^.;]{0,40}$", before, re.I):  # the figure before ends the before-text
+        return False, "a label of generation output, not load"  # session 26023 (Portland's wind label)
     if re.match(r"\s*(?:Not included in plan|Visible opportunity beyond the plan)\b", after, re.I) and \
             re.search(r"\b(?:storage|Fast-to-deploy|COD)\b", before, re.I):
         return False, "storage capacity, not load"  # session 26023 (Part F F14, F52: Exelon's storage slide)
