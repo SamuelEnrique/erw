@@ -323,6 +323,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 15:45 No row to land; waiting for the 17:00 UTC run.
 - 16:15 No row to land; waiting for the 17:00 UTC run.
 - 16:45 No row to land; the watch on the data machine's run of 17 December armed (start, failures, drive C, end).
+- 17:15 No row to land. GitHub's daily of 14:00 (run 50070090725) holds the data lock since 14:34 (step 9, pull, validate, coverage); the data machine's run waits for it.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
