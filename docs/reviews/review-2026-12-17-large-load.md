@@ -44,7 +44,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
     - DTE's 2.4 GW of executed agreements (Oracle 1.4 GW and Google 1 GW);
     - Oncor's 44 GW of Batch Zero requests (27 GW base, 17 GW studied);
     - NorthWestern's "50 MW ramping to 200 MW";
-    - WEC's forecast "expecting to add 3.9 GW" (Vantage's 1.3 GW and the I-94 corridor's 2.6 GW, all not stated).
+    - WEC's forecast "expecting to add 3.9 GW", whose deck also gives 1.3 GW (Vantage) and 2.6 GW (the I-94 corridor), all not stated; the deck does not say they are its parts (the deck of 6 November 2026 names its 4.9 GW's parts in a footnote).
   - Two totals of two stages are kept because the company names the whole in its own words:
     - Pinnacle West's "committed load has increased to 5.8 GW" (~0.9 GW currently served, in service; ~4.9 GW not yet served, under agreement), read under agreement as committed;
     - FirstEnergy's "Over 7GWs of projected data center demand through 2033", the slide's "projected data center growth in the pipeline, including projects under agreement", read asked (a rule of session 26009: a total whose parts are given beside it stays a row). Its date was already "not sure" (C940-54).
