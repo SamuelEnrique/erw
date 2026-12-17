@@ -1,0 +1,11 @@
+# Chain 920, q1490: Which utility sold the most electricity to homes in 2025, and what did its homes pay on average per kWh, against 2015?
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
+# Careful: EIA-861: each utility's sales to homes and its revenue from them, summed over its states and parts, rows holding both (observed rows; EIA's imputed rows are not taken). Revenue over sales is the average a home paid per kWh, all charges in the revenue; nominal cents.
+# eia861_utility_sales: Retrieved: 20261023T002436Z (UTC) by warehouse/connectors/eia861_sales.py
+# eia861_utility_sales: Source: eia:eia861 U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Sales_Ult_Cust), https://www.eia.gov/electricity/data/eia861/
+# eia861_utility_sales: File holds 433115 rows, 2015-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 34484 rows: 0 new, 34484 replacing earlier rows with the same (entity, variable, ts_utc); 398631 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia861_utility_sales,eia861:6452,residential_sales,2015-01-01T00:00:00Z,59117632.0,"Florida Power & Light Co: residential_sales, 2015, every state and part (MWh)",6452 2015 residential_sales
+eia861_utility_sales,eia861:6452,residential_revenue,2015-01-01T00:00:00Z,6298258000.0,"Florida Power & Light Co: residential_revenue, 2015, every state and part (USD)",6452 2015 residential_revenue
+eia861_utility_sales,eia861:6452,residential_sales,2025-01-01T00:00:00Z,71155041.0,"Florida Power & Light Co: residential_sales, 2025, every state and part (MWh)",6452 2025 residential_sales
+eia861_utility_sales,eia861:6452,residential_revenue,2025-01-01T00:00:00Z,10399719000.0,"Florida Power & Light Co: residential_revenue, 2025, every state and part (USD)",6452 2025 residential_revenue

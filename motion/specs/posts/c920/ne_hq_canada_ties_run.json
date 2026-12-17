@@ -1,0 +1,173 @@
+{
+ "id": "ne_hq_canada_ties_run",
+ "kind": "run",
+ "title": "Average power flowing into New England from Hydro-Quebec and from New Brunswick, 1 to 14 December, each year from 2018 to 2026",
+ "titleLines": 3,
+ "source": "Below zero, power flowed out of New England. Net flow over each day between Hydro-Quebec's grid and ISO New England's, as ISO New England reports it to EIA (Canadian grids do not report to EIA-930), 1 to 14 December, Eastern days. Source: U.S. EIA, Hourly Electric Grid Monitor (EIA-930), via ERW (interchange_pair_daily).",
+ "x": [
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2018"
+  },
+  {
+   "i": 1,
+   "label": "2019"
+  },
+  {
+   "i": 2,
+   "label": "2020"
+  },
+  {
+   "i": 3,
+   "label": "2021"
+  },
+  {
+   "i": 4,
+   "label": "2022"
+  },
+  {
+   "i": 5,
+   "label": "2023"
+  },
+  {
+   "i": 6,
+   "label": "2024"
+  },
+  {
+   "i": 7,
+   "label": "2025"
+  },
+  {
+   "i": 8,
+   "label": "2026"
+  }
+ ],
+ "runYMin": -500,
+ "yMax": 2000,
+ "yTicks": [
+  {
+   "v": -500,
+   "label": "-500"
+  },
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 500,
+   "label": "500"
+  },
+  {
+   "v": 1000,
+   "label": "1,000"
+  },
+  {
+   "v": 1500,
+   "label": "1,500"
+  },
+  {
+   "v": 2000,
+   "label": "2,000 MW"
+  }
+ ],
+ "series": [
+  {
+   "name": "New Brunswick",
+   "tone": "mark",
+   "values": [
+    144.91071428571425,
+    319.3095238095238,
+    481.62499999999994,
+    158.65178571428572,
+    477.6755952380953,
+    237.67559523809524,
+    -58.130952380952365,
+    -125.44642857142856,
+    137.8095238095238
+   ],
+   "nameI": 2
+  },
+  {
+   "name": "Hydro-Quebec",
+   "tone": "cardinal",
+   "values": [
+    1659.4999999999998,
+    1607.482142857143,
+    1551.7321428571427,
+    1527.610119047619,
+    1796.467261904762,
+    1263.5863095238096,
+    1458.5684523809523,
+    -111.86607142857144,
+    47.580357142857146
+   ],
+   "nameI": 4
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": " MW",
+  "series": 1,
+  "words": "from Hydro-Quebec on average,\nbelow zero out of New England"
+ },
+ "notes": [
+  {
+   "i": 8,
+   "dx": -8,
+   "dy": -14,
+   "tone": "cardinal",
+   "series": 1,
+   "anchor": "right",
+   "text": [
+    "48 MW in 2026"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1482",
+  "hqt_mean_mw": {
+   "2018": 1659.4999999999998,
+   "2019": 1607.482142857143,
+   "2020": 1551.7321428571427,
+   "2021": 1527.610119047619,
+   "2022": 1796.467261904762,
+   "2023": 1263.5863095238096,
+   "2024": 1458.5684523809523,
+   "2025": -111.86607142857144,
+   "2026": 47.580357142857146
+  },
+  "nbso_mean_mw": {
+   "2018": 144.91071428571425,
+   "2019": 319.3095238095238,
+   "2020": 481.62499999999994,
+   "2021": 158.65178571428572,
+   "2022": 477.6755952380953,
+   "2023": 237.67559523809524,
+   "2024": -58.130952380952365,
+   "2025": -125.44642857142856,
+   "2026": 137.8095238095238
+  }
+ },
+ "frames": 300
+}

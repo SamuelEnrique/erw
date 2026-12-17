@@ -1,0 +1,21 @@
+# Chain 920, q1486: Which of the seven ISO grids had the lowest CO2 per MWh consumed in November 2026, and which fell the most since November 2018?
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
+# Careful: CO2 per MWh consumed: EIA-930's estimated CO2 of the power each authority used (generated, plus imported, less exported) over its demand, in the hours held, written where 90% or more of the month's hours are held (the ERW's derived table). November 2026 has its hours to 29 November. CAISO's November 2026 and ERCOT's November 2018 hold too few hours to be written. EIA's emissions are estimates.
+# carbon_intensity_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261202T151003Z-github (2026-12-02T15:10:03Z); that run's own header of the table follows
+# carbon_intensity_monthly: Retrieved: 20261202T131906Z (UTC) by warehouse/derived/carbon_intensity.py
+# carbon_intensity_monthly: Source: erw:carbon_intensity ERW derived table, emissions method (docs/methods/emissions.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/emissions.md
+table,entity,variable,ts_utc,value,role,label
+carbon_intensity_monthly,eia930:CISO,intensity_demand_over_held_hours,2018-11-01T00:00:00Z,260.6161,"CISO: CO2 per MWh consumed, November 2018, hours held (kg)",CISO 2018
+carbon_intensity_monthly,eia930:ERCO,intensity_demand_over_held_hours,2026-11-01T00:00:00Z,328.6954,"ERCO: CO2 per MWh consumed, November 2026, hours held (kg)",ERCO 2026
+carbon_intensity_monthly,eia930:ISNE,intensity_demand_over_held_hours,2018-11-01T00:00:00Z,244.747,"ISNE: CO2 per MWh consumed, November 2018, hours held (kg)",ISNE 2018
+carbon_intensity_monthly,eia930:ISNE,intensity_demand_over_held_hours,2026-11-01T00:00:00Z,231.8049,"ISNE: CO2 per MWh consumed, November 2026, hours held (kg)",ISNE 2026
+carbon_intensity_monthly,eia930:MISO,intensity_demand_over_held_hours,2018-11-01T00:00:00Z,598.5941,"MISO: CO2 per MWh consumed, November 2018, hours held (kg)",MISO 2018
+carbon_intensity_monthly,eia930:MISO,intensity_demand_over_held_hours,2026-11-01T00:00:00Z,402.7834,"MISO: CO2 per MWh consumed, November 2026, hours held (kg)",MISO 2026
+carbon_intensity_monthly,eia930:NYIS,intensity_demand_over_held_hours,2018-11-01T00:00:00Z,207.4975,"NYIS: CO2 per MWh consumed, November 2018, hours held (kg)",NYIS 2018
+carbon_intensity_monthly,eia930:NYIS,intensity_demand_over_held_hours,2026-11-01T00:00:00Z,235.5116,"NYIS: CO2 per MWh consumed, November 2026, hours held (kg)",NYIS 2026
+carbon_intensity_monthly,eia930:PJM,intensity_demand_over_held_hours,2018-11-01T00:00:00Z,393.1398,"PJM: CO2 per MWh consumed, November 2018, hours held (kg)",PJM 2018
+carbon_intensity_monthly,eia930:PJM,intensity_demand_over_held_hours,2026-11-01T00:00:00Z,308.5008,"PJM: CO2 per MWh consumed, November 2026, hours held (kg)",PJM 2026
+carbon_intensity_monthly,eia930:SWPP,intensity_demand_over_held_hours,2018-11-01T00:00:00Z,549.5463,"SWPP: CO2 per MWh consumed, November 2018, hours held (kg)",SWPP 2018
+carbon_intensity_monthly,eia930:SWPP,intensity_demand_over_held_hours,2026-11-01T00:00:00Z,399.18,"SWPP: CO2 per MWh consumed, November 2026, hours held (kg)",SWPP 2026
+carbon_intensity_monthly,eia930:US48,intensity_demand_over_held_hours,2018-11-01T00:00:00Z,432.7592,"US48: CO2 per MWh consumed, November 2018, hours held (kg)",US48 2018
+carbon_intensity_monthly,eia930:US48,intensity_demand_over_held_hours,2026-11-01T00:00:00Z,322.6222,"US48: CO2 per MWh consumed, November 2026, hours held (kg)",US48 2026

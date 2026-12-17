@@ -1,0 +1,171 @@
+{
+ "id": "hgl_gasoline_janjul_run",
+ "kind": "run",
+ "title": "America's product supplied of finished motor gasoline and of hydrocarbon gas liquids, January to July, each year from 2019 to 2026",
+ "titleLines": 3,
+ "source": "Product supplied, EIA's measure of what leaves primary stocks for use, not fuel burned: barrels a day over January to July of each year. Hydrocarbon gas liquids are EIA's group of ethane, propane, the butanes and pentanes; in 2021, the newest year the table splits them, ethane was 52.5% of them. Source: U.S. EIA, Petroleum Supply Monthly, via ERW (eia_product_supplied_monthly).",
+ "x": [
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2019"
+  },
+  {
+   "i": 1,
+   "label": "2020"
+  },
+  {
+   "i": 2,
+   "label": "2021"
+  },
+  {
+   "i": 3,
+   "label": "2022"
+  },
+  {
+   "i": 4,
+   "label": "2023"
+  },
+  {
+   "i": 5,
+   "label": "2024"
+  },
+  {
+   "i": 6,
+   "label": "2025"
+  },
+  {
+   "i": 7,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 10,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 2.5,
+   "label": "2.5"
+  },
+  {
+   "v": 5,
+   "label": "5.0"
+  },
+  {
+   "v": 7.5,
+   "label": "7.5"
+  },
+  {
+   "v": 10,
+   "label": "10 million barrels a day"
+  }
+ ],
+ "series": [
+  {
+   "name": "Finished motor gasoline",
+   "tone": "ink",
+   "values": [
+    9.312292452830189,
+    7.906892018779343,
+    8.676297169811322,
+    8.789372641509434,
+    8.919731132075473,
+    8.953953051643193,
+    8.92041037735849,
+    8.766533018867925
+   ],
+   "nameI": 3
+  },
+  {
+   "name": "Gas liquids",
+   "tone": "cardinal",
+   "values": [
+    3.103792452830189,
+    3.100605633802817,
+    3.3696179245283018,
+    3.4538490566037736,
+    3.4290235849056603,
+    3.601629107981221,
+    3.859320754716981,
+    3.9204481132075473
+   ],
+   "nameI": 3
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 2,
+  "suffix": " million",
+  "series": 1,
+  "words": "barrels a day of gas liquids,"
+ },
+ "notes": [
+  {
+   "i": 7,
+   "dx": -8,
+   "dy": -14,
+   "tone": "cardinal",
+   "series": 1,
+   "anchor": "right",
+   "text": [
+    "+817,000 on 2019"
+   ]
+  },
+  {
+   "i": 7,
+   "dx": -8,
+   "dy": -14,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "-546,000 on 2019"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1495",
+  "hgl_million_bd": {
+   "2019": 3.103792452830189,
+   "2020": 3.100605633802817,
+   "2021": 3.3696179245283018,
+   "2022": 3.4538490566037736,
+   "2023": 3.4290235849056603,
+   "2024": 3.601629107981221,
+   "2025": 3.859320754716981,
+   "2026": 3.9204481132075473
+  },
+  "gasoline_million_bd": {
+   "2019": 9.312292452830189,
+   "2020": 7.906892018779343,
+   "2021": 8.676297169811322,
+   "2022": 8.789372641509434,
+   "2023": 8.919731132075473,
+   "2024": 8.953953051643193,
+   "2025": 8.92041037735849,
+   "2026": 8.766533018867925
+  }
+ },
+ "frames": 300
+}

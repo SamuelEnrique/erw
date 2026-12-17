@@ -689,6 +689,703 @@ Numbered on from item 97. Both rounds were valid (Thanksgiving passed R4 in 3 of
       - four readers set it against the utilities' and grid operators' own, larger forecasts; no table the ERW holds carries those, and the post makes no comparison.
     - Films: `outlook_run` (square and Reel) and `outlook_bars` (square); the Reel of `outlook_bars` stayed 34% to 45% empty and is not offered.
 
+## Added on 17 December: rounds Y38 to Y75 (Parts AN to BY), the last of the chain
+
+Numbered on from item 102. Thirty-eight rounds, all valid (Thanksgiving passed R4 in at least 2 of 3 draws, the negative control in at most 1); rounds Y38, Y40, Y51, Y54, Y55 and Y61 kept nothing new, and round Y67 re-found item 6. Five findings stopped every reader of draw 1 and are kept for everyone (items 103 to 107); fifty-seven are for the trade (items 108 to 164). Each item gives the finding's own number in `docs/state/c920/candidates.md`, where its full figures, its faults as checked and its dead neighbours are, and its round, in `docs/reviews/yearend-2026-12-15/round_y<N>.md`.
+- **No stills or films for items 103 to 164.** Renders run one at a time under the build lock, and only while no landing worktree is open, 6 GB of drive C is free and the data lock is not held; that did not come together before the chain ended. Every chart is a spec in `motion/specs/posts/c920/`, built and checked against the answer files by `docs/state/c920/posts/build_specs_ao.py` to `build_specs_by.py` (each writes its `specs_check_*.txt`; every check equal).
+- **Item 6 re-found.** Round Y67's best candidate was item 6 (hours without power, finding H1) asked again (q1326 = q110). `build_specs_bq.py` adds the one chart it lacked, `outage_average_map`, each state's average year 2015 to 2025.
+- The chain ended here by your word of 17 December: no question after q1500.
+
+### For everyone
+
+103. **On 22 October 2026, the newest day held, Lake Mead stood lower than on any day since 1937, when it was still filling.**
+    - Finding Y45 (q1021), round Y52, for every reader: every reader of every draw stopped for it (nine of nine), and none wrote "cannot say"; six passed it on: every investor and every engineer.
+    - The one number: 1,037.16 feet above sea level.
+    - Why now: the turn of the year, when the West plans its water and its hydro power for 2027; the lake has been below its old low since August.
+    - Careful:
+      - The figures are Reclamation's provisional data.
+      - 22 October 2026 is the newest day held; the level since is not known here.
+      - 1935 to 1937 are left out of "since": the lake was filling.
+    - Source line: "Source: U.S. Bureau of Reclamation, Lake Mead (Hoover Dam) daily pool elevation, provisional, via ERW (usbr_mead_powell_daily). Feet above mean sea level at the end of each day, 1938 to 22 October 2026 (the newest day held, retrieved 24 October 2026)."
+    - Charts:
+      - `mead_run`: the level each day, 1938 to 22 October 2026, the axis not from 0 (a level above sea level has no natural zero; the axis names its range), the 2022 low drawn as a line.
+      - `mead_bars`: the lowest day of each year, 2000 to 2026, 2022 and 2026 marked.
+      - Specs `build_specs_bb.py` (`e09a8564e`): 704 checks, 0 differ.
+      - A map would show one lake, so none is drawn.
+
+104. **America's homes paid $6.19 a gallon for heating oil in mid-October 2026, 76% more than a year before.**
+    - Finding Y52 (q1141), round Y58, for every reader: every reader of every draw stopped for it, none wrote "cannot say", and five passed it on.
+    - The one number: $6.19 a gallon, the week of 19 October 2026 (a year before: $3.53).
+    - Why now: the heating season opened on the dearest heating oil for that week in the years held, and the households that heat with it pay through the winter.
+    - Careful:
+      - The newest week held is 19 October 2026.
+      - EIA's weekly survey runs in the heating season (October to March), so the run has gaps between seasons.
+      - The record is within the years held (2012 on).
+      - EIA surveys heating oil in 21 states, mostly in the Northeast.
+    - Source line: "Source: EIA, weekly heating oil and propane prices (Heating Oil and Propane Update), US residential and wholesale No. 2 heating oil, dollars a gallon as paid, not adjusted for inflation; the week of 19 October 2026, the newest the ERW holds; weeks held from 2012, via ERW (eia_heating_fuel_prices_weekly)."
+    - Charts:
+      - `heatoil_oct_bars`: the price in the third week of October of each year, 2012 to 2026; the axis from 0.
+      - `heatoil_week_run`: the price every week held, 2012 to 19 October 2026, the heating seasons' weeks one after another with the summers left out (the source line says so); 2022's high and the newest week marked.
+      - No map: the 21 states surveyed are mostly in one region, and the US price is EIA's own.
+
+105. **Weather was behind three of every four American customers counted in the grid's emergency reports of 2025; attacks on the grid came second.**
+    - Finding Y60 (q1228), round Y62, for every reader: every reader of every draw stopped; one passed it on (the engineer of draw 3).
+    - The one number: 77%: 4.73 million of the 6.15 million customers affected in DOE's 426 emergency reports of 2025.
+    - Why now: winter storms are the season's outages, and December 2025's weather reports alone counted 0.62 million customers; the year's figures are complete.
+    - Careful:
+      - "Affected", not "lost power": one of the three October reports was filed under DOE's criterion of an attack that could potentially affect the grid.
+      - The customers are the reports' own figures; the table gives no duration.
+      - No cause or culprit beyond DOE's kind of event.
+    - Source line: "Source: DOE, Electric Emergency Incident and Disturbance Reports (Form OE-417), 2025: customers affected as each report gives them, counted under the first kind of event the report lists; one event can be reported more than once, via ERW (doe_oe417_events)."
+    - Charts:
+      - `oe417_cause_bars`: customers affected in 2025 by the kind of event, the two largest marked; the axis from 0.
+      - `oe417_month_run`: customers affected each month of 2025, weather against physical attacks; October's three reports marked.
+      - No map: a report's area is free text, often several states.
+
+106. **In September 2026 homes in 14 states and DC paid 20 cents or more for a kilowatt-hour of electricity, twice the 7 states of September 2019.**
+    - Finding Y64 (q1282), round Y65, for every reader: all nine readings stopped, and seven passed it on (every outsider, every engineer, one investor).
+    - The one number: 15 (14 states and DC), against 7 in September 2019.
+    - Why now: affordability of the household bill at the year's end; September 2026 is the newest month held.
+    - Careful:
+      - Dollars as paid, not adjusted for inflation.
+      - 20 cents is a round line; the cents-added map does not depend on it.
+      - The count did not change between September 2025 and September 2026.
+    - Source line: "Source: U.S. Energy Information Administration, Electric Power Monthly, average price of electricity to homes (revenue over sales, every charge on the bill), September of each year, cents a kilowatt-hour in dollars as paid; September 2026 preliminary; via ERW (eia_retail_electricity_prices)."
+    - Charts:
+      - `res20c_count_run`: the count of states at 20 cents or more, each September 2019 to 2026; the axis from 0.
+      - `res20c_price_map` and `res20c_rise_map`: the map proposes three measures (the price in September 2026; the cents added since September 2019; the first September at 20 cents) and draws the first two; the third leaves 36 states blank.
+
+107. **From January to September 2026 the average home's electricity bill came to $150 a month or more in 29 of the 46 contiguous states held, against 2 in the same months of 2019, in dollars as paid.**
+    - Finding Y66 (q1302), round Y66, for every reader: all nine readings stopped, and eight passed it on (every investor, two engineers, every outsider).
+    - The one number: 29 states (of 46), against 2 (of 48) in 2019.
+    - Why now: the household bill at the year's end, with winter's bills ahead; September 2026 is the newest month held.
+    - Careful:
+      - Dollars as paid, not adjusted for inflation.
+      - Price and use both move a bill; the rise since 2019 is price (use per home +1%).
+      - Two states are left out in 2026.
+    - Source line: "Source: U.S. Energy Information Administration, Electric Power Monthly, residential price (revenue over sales, every charge on the bill), sales and customers by state, January to September; the bill is price times sales over the homes served, a month, in dollars as paid; 2026 preliminary; Colorado and New Mexico lack a month of 2026; via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly)."
+    - Charts:
+      - `bill150_count_run`: the count of contiguous states at $150 a month or more, January to September of each year 2019 to 2026; the axis from 0.
+      - `bill150_map` and `bill150_added_map`: the map proposes three measures (the bill in 2026; the dollars added since 2019; the kWh a home used) and draws the first two; the third needs the use rows, which the answer does not carry by state.
+
+### For the trade
+
+108. **From 19 to 29 December 2022, in Winter Storm Elliott, the Midwest's grid MISO sent the Tennessee Valley Authority 0.92 million MWh net, more than in the same days of any other year since 2018: 0.22 to 0.58 million, a mean of 0.43.**
+    - Finding Y27 (q763), round Y39, for the trade: every professional stopped in every draw; three pass-ons, all investors.
+    - The one number: 0.92 million MWh against 0.43 million.
+    - Why now: Elliott's fourth anniversary, 23 and 24 December; the post is set for Monday 21 December.
+    - Careful:
+      - **Uri is not the finding.** Over Uri's window PJM sent MISO 2.92 million MWh, but 2.57 million in 2023 and 2.42 million in 2024 over the same days; the readers' "1.69 million either way" was a mean that mixes 2019, when the flow ran the other way (0.67 million from MISO to PJM), with 2026's 0.51 million. The post drops Uri.
+      - MISO sent TVA power in every year held; Elliott's 0.92 million is 60% above the next year (2023, 0.58 million).
+      - The window is the ERW's event window, 267 hours from 19 December, and holds Christmas in every year; the storm's worst days were 23 and 24 December (round Y38's fault on weekdays does not arise: each year is set against the same calendar hours).
+      - Net flow over the window, not the peak hour's MW (two engineers asked for the peak); EIA-930 holds the hours, and no hourly figure is given here.
+      - The pair carried the most in Elliott of the ERW's pairs of balancing authorities; four other pairs follow (AZPS-SRP 0.81 million, BPAT-PSEI 0.73, MISO-PJM 0.59, BPAT-PGE 0.54), and of them only MISO-PJM carried less than its usual.
+    - Source line: "Source: EIA's Hourly Electric Grid Monitor (Form EIA-930) via ERW (interchange_event_pairs). Net interchange between the two balancing authorities summed over the event's window, the same calendar hours each year, 2018 to 2025."
+    - Charts:
+      - `ties_run`: MISO to TVA over the same 267 hours each year 2018 to 2025, MWh, 2022 marked.
+      - `ties_bars`: the five pairs that carried the most in Elliott, the storm against the mean of the other years.
+      - **The map's measures, proposed:** (1) net imports of each grid over Elliott's window; (2) the change against its other years; (3) the number of neighbours that sent it power. None drawn: balancing authorities cross state lines, and a map of state tiles would misdraw them.
+
+109. **Summed over 2025, EIA's hourly grid data (Form EIA-930) counts 10.5% less electricity generated in ERCOT than EIA's annual plant survey (Form EIA-923) counts for the same grid. California's grid: 8.7% less. The lower 48: 4.8% less. SPP is the one above, 3.1%. The two forms count different things.**
+    - Finding Y28 (q768), round Y39, for the trade: the investors stopped in two draws, every engineer in every draw; five pass-ons.
+    - The one number: 10.5%.
+    - Why now: the turn of the year, when a year of hourly data is summed and set beside annual figures.
+    - Careful:
+      - **Not an error** (four readers). The table's own likely reason for ERCOT: EIA-930 counts what the balancing authority meters, EIA-923 each plant's own net generation, industrial generation used on site among it; or plants coded to ERCOT are scheduled into a neighbour. For SPP: plants EIA-923 codes elsewhere metered by SPP (dynamic schedules, pseudo-ties). The post gives this as likely, as the table does.
+      - One year for every grid, 2025 (three readers said the mixed years looked picked). ERCOT in 2023 and 2024: 7.5% and 7.6% less.
+      - EIA-930 lacks 48 of 2025's 8,760 hours for ERCOT, about 0.5%, part of the gap.
+      - The other ISOs in 2025: MISO 6.7% less, ISO New England 4.9%, New York 3.1%, PJM 0.5%.
+    - Source line: "Source: EIA's Hourly Electric Grid Monitor (Form EIA-930) and Form EIA-923 via ERW (eia_annual_crosscheck_ba). EIA-930's hourly net generation summed over 2025, less EIA-923's net generation of plants coded to the balancing authority, as a percent of EIA-923's."
+    - Charts:
+      - `crosscheck_bars`: the gap of each ISO and of the lower 48 in 2025, percent, from the most below to the one above.
+      - `crosscheck_years`: the gap of each ISO in 2023, 2024 and 2025, side by side.
+      - No map: the grids cross state lines.
+
+110. **The Waterford 3 reactor has reported no day at full power since 16 March 2024. On the days it ran in 2025 and 2026 its median was 94% of its licensed power, and it reported below full power on all 365 days of 2025: the next reactor, Clinton, 198; the median US reactor, 47.**
+    - Finding Y29 (q777), round Y39, for the trade: every professional stopped in every draw; three pass-ons.
+    - The one number: 365 of 365 days.
+    - Why now: the year's end, when a fleet's year is counted; Waterford 3 has reported zero since 17 October 2026 (to 15 December, the last day held).
+    - Careful:
+      - **The level, not the count** (every professional): a day below 100% counts 99% and a refuelling outage alike. Waterford 3 ran at a median 100% on its running days in 2020 to 2023 and 94% in each of 2024, 2025 and 2026; in 2025 it was the one reactor of those reporting whose running median was below 100%.
+      - The morning's report, once a day; not energy over the day.
+      - No reason is in the table. Readers named Hurricane Ida: the table shows 12 days at zero in 2021; Waterford 3's long stretches at zero are of 2020, 2022 to 2024, 2025 and October to December 2026.
+      - Ranked by days at zero since 2020 it is fourth (415; Callaway 576), and by the mean shortfall fifth; the finding is about the running level.
+      - The median of 47 is over the 95 reactors reporting on 15 December 2026, one of which (Palisades) reported no day in 2025.
+    - Source line: "Source: U.S. Nuclear Regulatory Commission, Power Reactor Status Reports, via ERW (nrc_reactor_status). Each reactor's power on the morning of each report, percent of licensed power; days below 100% in 2025."
+    - Charts:
+      - `reactor_run`: Waterford 3's days at full power each year 2020 to 2026 (282, 330, 273, 276, 36, 0, 0; 2026 to 15 December).
+      - `reactor_bars`: days below full power in 2025, the five reactors with the most and the median reactor.
+      - No map: one plant.
+
+111. **In Texas, the price spikes of the evening have nearly gone, but the evening's typical premium over the rest of the day has not.**
+    - Finding Y30 (q807), round Y41, for the trade: every investor and every engineer stopped in all three draws; three readers passed it on.
+    - Why now: the year's prices to mid-December are in, and battery owners set next year's revenue cases now.
+    - Source line: ERCOT real-time settlement point prices, hub average; ERW peak premium method.
+    - Charts: the run of the mean and median premium, 2015 to 2026; bars of the intervals at or above $1,000, by year.
+
+112. **For the winter peak of 2026/27, Texas's grid counts its operating batteries at 98% of their nameplate, more than the 93% it counts for its operating gas plants.**
+    - Finding Y31 (q819), round Y41, for the trade: every professional stopped in all three draws; four readers passed it on.
+    - Why now: winter, and the argument over how much a short battery is worth in a long freeze.
+    - Source line: ERCOT, Capacity, Demand and Reserves report, December 2025 (the newest the ERW holds), unit details.
+    - Charts: bars of the share of installed MW counted, operating and planned, batteries and gas; bars of the winter MW counted by fuel.
+
+113. **Gas in Europe cost 2.7 times as much in November 2026 as a year before, and LNG in Asia 2.6 times, though both stayed well below 2022's peak.**
+    - Finding Y32 (q827), round Y42, for the trade: every investor and every engineer stopped in all three draws; three readers passed it on.
+    - Why now: winter, and the pull on American LNG.
+    - Source line: IMF Primary Commodity Prices, monthly.
+    - Charts: `lngprice_run` (each month from 2019) and `lngprice_bars` (November 2025 against November 2026).
+
+114. **SPP held back 2.1 times as much wind power on 1 to 15 December 2026 as on the same days of 2025, the most for those days in 13 years, while its wind and solar output over the year rose only 11%.**
+    - Finding Y33 (q833), round Y42, for the trade: every professional stopped in all three draws; five readers passed it on.
+    - Why now: this month, and the winter's transmission limits.
+    - Source line: Southwest Power Pool, daily wind and solar curtailments.
+    - Charts: `sppwind_bars` (each year from 2014) and `sppwind_run` (day by day, 2026 against 2025).
+
+115. **ERCOT's West weather zone used 31% more electricity from January to November 2026 than in 2025, and 47% more by October and November, while its Far West zone grew 2%.**
+    - Finding Y34 (q830), round Y42, for the trade: every professional stopped in all three draws; six readers passed it on, the most of any candidate since round Y29.
+    - Why now: the turn of the year, and Texas's load growth.
+    - Source line: ERCOT, hourly native load by weather zone.
+    - Charts: `westzone_run` (each month, West against Far West) and `westzone_bars` (the eight zones).
+
+116. **ERCOT's wholesale real-time price in its West, North and South load zones was about half on 1 to 12 December 2026 what it was on the same days of 2025, and December 2025's spikes nearly vanished; Houston fell a fifth.**
+    - Finding Y35 (q852), round Y43, for the trade: every investor and every engineer stopped in all three draws; three readers passed it on.
+    - Why now: winter prices, read in the week before Christmas.
+    - Source line: ERCOT real-time settlement point prices by load zone. A wholesale price, not a bill.
+    - Charts: `texprice_bars` (four zones, both years) and `texprice_run` (each day in the West zone).
+
+117. **Of the requests to connect to ERCOT dated 1 January to 14 December 2026 and still in its queue, gas is the largest kind, 46.3 GW, against 23.4 GW of 2025's; batteries and solar fell.**
+    - Finding Y36 (q853), round Y43, for the trade: every professional stopped in all three draws; six readers passed it on.
+    - Why now: the year's end, and the turn back to gas.
+    - Source line: ERCOT's generation interconnection queue, read 14 December 2026. A request is not a plant.
+    - Charts: `ercotq_bars` (kinds, both years) and `ercotq_run` (gas added up month by month).
+
+118. **In the ERW's model, a four-hour battery at ERCOT's hub average could have earned $5,831 a MW in October 2026, the least of nine Octobers and under half of every October from 2018 to 2023; almost all of the fall is in reserve services, while trading energy earned about twice what it did in 2021.**
+    - Finding Y37 (q872), round Y44, for the trade: every investor and every engineer stopped in all three draws; three readers passed it on (every investor).
+    - Why now: the year's end, when storage plans for the next year are set; October 2026 is the last month the model holds.
+    - Source line: ERW battery revenue model on ERCOT's day-ahead energy and ancillary service prices. A model on public prices, not a battery's books.
+    - Charts: `battery_bars` (each October's total) and `battery_run` (reserves and trading energy, each October).
+
+119. **Gas pipeline projects due in service in 2027 would add 28.8 billion cubic feet a day of capacity, against 16.8 billion due in 2026, the most since 2008 (44.6), and 18.5 billion of 2027's is already under construction.**
+    - Finding Y38 (q878), round Y44, for the trade: every professional stopped in all three draws; two readers passed it on.
+    - Why now: the turn of the year, with 2027's build the largest since 2008.
+    - Source line: EIA's natural gas pipeline projects, the tracker of August 2026. Capacity, not flow; cancelled and denied projects left out.
+    - Charts: `pipes27_bars` (2027 by stage against all of 2026's) and `pipes27_run` (capacity by year in service, 2005 to 2031).
+
+120. **California's grid operator cut back 5.6 million MWh of wind and solar from January to November 2026, the most of any year since at least 2015 and 50% more than in 2025.**
+    - Finding Y39 (q895), round Y45, for the trade: every investor and every engineer stopped in all three draws; three readers passed it on (every investor).
+    - Why now: the year in review; 2026 is the most of the twelve years held.
+    - Careful: a total without a share could be fleet growth. The share answers it.
+    - Source line: CAISO's reported wind and solar curtailments: to 2025 its production and curtailments workbook, from 2026 its Daily Renewable Report.
+    - Charts: `cutback_bars` (January to November of each year, 2015 to 2026) and `cutback_run` (each month, 2026 against 2025).
+
+121. **California made nearly three times as much wind power from 1 to 15 December 2026 as on the same days of 2025, and took less than half as much power from its neighbours.**
+    - Finding Y40 (q902), round Y46, for the trade: two investors and every engineer stopped; two passed it on.
+    - Why now: this December, against last.
+    - Careful: they asked what replaced the imports. The table says wind; it does not say why (a windy fortnight, Northwest hydro, prices).
+    - Source line: CAISO, Today's Outlook, supply by source each hour, via ERW (caiso_fuel_supply); imports are net.
+    - Charts: `calwind_bars` (wind and net imports, both years) and `calwind_run` (wind each day, 2026 against 2025).
+
+122. **In EIA's 2026 outlook, the average price of electricity in its Texas region rises 14% after inflation from 2026 to 2030, the most of its 25 regions, while the US average falls.**
+    - Finding Y41 (q939), round Y47, for the trade: every investor and every engineer stopped in every draw; four passed it on.
+    - Why now: the turn of the year, when the years ahead are read; the companion of Y26 (q738), the same region's sales.
+    - Careful: the Counterfactual Baseline case (AEO2026 names no Reference case); the Electricity Market Module's Texas Reliability Entity region, not the state and not ERCOT; 2026 is a low year in the case (9.2 cents against 9.7 in 2025), so both years are given.
+    - Source line: EIA, Annual Energy Outlook 2026, Table 54, the Counterfactual Baseline case, via ERW (eia_aeo_emm_regions); in 2025 dollars; a projection.
+    - Charts: `trepr_bars` (the Texas region and the US, 2026 and 2030) and `trepr_run` (each year, 2025 to 2050, both, the axis from 0). The map proposes three measures: (1) the change 2026 to 2030 by region; (2) the 2030 price by region; (3) the generation part's change by region. None is drawn: the 25 regions cross state lines (Y26's reason).
+
+123. **From January to September 2026 Norway, which sent out more electricity than it took in over those months in 25 of the 34 years held, took in more than in those months of any year since 1993.**
+    - Finding Y42 (q949), round Y48, for the trade: every investor and every engineer stopped in every draw; four passed it on.
+    - Why now: the winter, when Europe leans on Nordic hydro; the year's turn.
+    - Careful: imports and exports are physical flows in Statistics Norway's balance, not sales contracts. The table holds no reservoir levels, rain or prices; nothing is said of why hydro output fell.
+    - Source line: Statistics Norway (SSB), monthly electricity balance, via ERW (ssb_norway_electricity_monthly).
+    - Charts: `notrade_bars` (imports and exports, 2025 and 2026) and `notrade_run` (imports and exports, January to September of each year, 1993 to 2026, the axis from 0). No map: one country.
+
+124. **From February to May 2026 the world's oil wells cut their output by 12.8 million barrels a day, more than in any three months since EIA's records begin in 1973, and all of it was in eight Gulf producers.**
+    - Finding Y43 (q964), round Y49, for the trade: every investor and every engineer stopped in every draw, and two passed it on.
+    - Why now: the year's turn, and the reviews of 2026's oil market.
+    - Careful: crude oil including lease condensate, not all liquids; EIA's 2026 estimates are subject to revision; nothing is said of why.
+    - Source line: US Energy Information Administration, international energy statistics, crude oil including lease condensate, via ERW (eia_world_oil_monthly).
+    - Charts: `worldoil_run` (the world and the eight Gulf producers each month, January 2025 to June 2026, the axis from 0) and `worldoil_bars` (each Gulf producer's cut, February to May 2026; Oman's rise named in the source line). Specs `build_specs_ay.py`, 41 checks, 0 differ. A map could show the cuts by country, but seven bars carry them, and no map is drawn.
+
+125. **In July 2026 companies bid $4.0 billion to win federal oil and gas leases in two New Mexico counties, which made July the largest month for federal oil and gas revenue since at least 2003.**
+    - Finding Y44 (q988), round Y50, for the trade: every investor and every engineer stopped in every draw, and four passed it on (three investors and one engineer).
+    - Why now: the turn of the year; the reviews of federal leasing and of the Permian's year.
+    - Careful:
+      - Revenue is counted in the month ONRR collects it (the table's own description), not the month the oil and gas were produced.
+      - Native American land is left out.
+      - The table names counties, not the sale or the bidders.
+      - August 2026 is the newest month held.
+    - Source line: US Office of Natural Resources Revenue, monthly revenue data, via ERW (onrr_revenue_monthly). Federal land and offshore; oil, gas, gas liquids and leases not yet producing; dollars of each year.
+    - Charts:
+      - `fedrev_run`: each month, January 2025 to August 2026, the axis from 0. The source line names the July bids.
+      - `fedrev_bars`: January to August of each year from 2015 to 2026, without bids; 2022 and 2026 are marked.
+      - Specs `build_specs_az.py`, 50 checks, 0 differ.
+      - A map could show the bids by county, but two counties carry nearly all of it, so no map is drawn.
+
+126. **In their highest hour of 2026, California's batteries gave the grid 12.7 GW, 18% more than in their highest hour of 2025 and 54 times that of 2020.**
+    - Finding Y46 (q1042), round Y53, for the trade: every investor and every engineer stopped for it in all three draws (six of six), and three passed it on: every investor, to a storage deal team.
+    - The one number: 12,681 MW (12.7 GW), the hour from 7 pm on 19 August 2026, California time.
+    - Why now: the turn of the year; 2026's highest hour is the year's figure, and the summer that set it is over.
+    - Careful:
+      - The fleet's net output each hour: batteries charging in the same hour are netted out.
+      - CAISO's grid is most of California, not all of it.
+      - 2026 runs to 13 December; its highest hour came in August, so December is unlikely to change it, but it is not known here.
+      - Hours are California time; the table's are UTC (the hour from 02:00 UTC on 20 August).
+    - Source line: "Source: California ISO (CAISO), Today's Outlook, supply by fuel, batteries, via ERW (caiso_fuel_supply, caiso_fuel_supply_history). The highest hour of each year (the mean of the hour's five-minute values, MW), CAISO's grid, 2020 to 13 December 2026."
+    - Charts:
+      - `battpeak_bars`: the highest hour of each year, 2020 to 2026, the axis from 0.
+      - `battpeak_day`: the batteries every five minutes through 18 August 2026, California time, the five-minute peak named.
+      - Specs `build_specs_bc.py` (`599d7967f`): 315 checks, 0 differ.
+      - A map would show one grid, so none is drawn.
+
+127. **Of the 59.3 GW of pumped storage hydropower proposed in America, 0.05 MW is under construction.**
+    - Finding Y47 (q1113), round Y56, for the trade: every professional stopped in every draw; every engineer passed it on (to planning colleagues who quote the pipeline).
+    - The one number: 0.05 MW under construction, of 59,350 MW in 68 projects.
+    - Why now: the year-end outlooks for long-duration storage; the 2026 list is the newest.
+    - Careful:
+      - A preliminary permit reserves a site for study; it is not a decision to build.
+      - MW as each project proposes them.
+      - The one project under construction is 0.05 MW; the post says 0.05 MW, not "one project".
+    - Source line: "Source: Oak Ridge National Laboratory, US Hydropower Development Pipeline Data 2026, pumped storage projects by permit status, via ERW (ornl_hydropower_pipeline); pumped storage running from EIA, Form EIA-860M, October 2026 (eia860m_operating_generators). MW as proposed."
+    - Charts:
+      - `psh_status_bars`: GW by permit status, one bar each, pumped storage running first in grey; the axis from 0.
+      - The map proposes three measures: GW in development by state, projects by state, and MW with a licence issued or pending (8 projects in all, too few to carry a map). It draws the first two: `psh_state_map` and `psh_projects_map` (20 states; grey, no project).
+      - Specs `build_specs_bf.py`: 39 checks for the three findings, 0 differ.
+
+128. **Texas's batteries have more power than California's, but hold 41% less energy.**
+    - Finding Y48 (q1108), round Y56, for the trade: every investor stopped and passed it on (to a storage deal team, for the duration), and two engineers stopped.
+    - The one number: 1.7 hours at full power in Texas, against 3.4 in California.
+    - Why now: the year-end battery reviews; the two states hold most of America's batteries.
+    - Careful:
+      - The states, not the grids (ERCOT is most of Texas, CAISO most of California).
+      - Nameplate, not what the batteries give in a given hour.
+      - Hours at full power is energy over power for the whole fleet.
+    - Source line: "Source: EIA, Form EIA-860M, operating generators, October 2026, batteries' nameplate power (MW) and energy (MWh) as their owners report them, via ERW (eia860m_operating_generators)."
+    - Charts:
+      - `battdur_bars`: hours at full power for the six states with the most battery power (Texas, California, Arizona, Nevada, New Mexico, Florida) and the US in grey; each bar names its GW and GWh; the axis from 0.
+      - The map proposes three measures: hours at full power, energy (GWh) and power (GW), the last named on the bars. It draws the first two: `battdur_map` and `battgwh_map` (Puerto Rico, 38.2 MW, is off the grid of states; grey, no battery listed).
+
+129. **More than two fifths of New York's natural gas capacity came on line in 1975 or before.**
+    - Finding Y49 (q1112), round Y56, for the trade: every professional stopped in every draw, and six passed it on (every investor, to whoever covers New York; every engineer, to a colleague on New York's reliability).
+    - The one number: 42.8% (10.4 of 24.2 GW).
+    - Why now: winter, the season these units are leaned on.
+    - Careful:
+      - A generator's year in operation is its first; a refurbished unit keeps it.
+      - The group holds steam turbines, combustion turbines and engines.
+      - Primary energy source as EIA lists it; some of these units can burn oil.
+    - Source line: "Source: EIA, Form EIA-860M, operating generators, October 2026, the natural gas group, nameplate MW by year in operation, via ERW (eia860m_operating_generators); beside it EPA, National Electric Energy Data System (NEEDS) for the 2025 reference case (epa_needs_units)."
+    - Charts:
+      - `nygas_share_bars`: the share of gas capacity on line 1975 or before, the six highest of the states with 5 GW of gas or more (New York, Oklahoma, Louisiana, North Carolina, Pennsylvania, Texas) and the US in grey; the axis from 0. Of all states, Wyoming's share is higher (77.2% of 1.9 GW): the bars say "states with 5 GW of gas or more".
+      - The map proposes three measures: the share on line 1975 or before, the GW on line 1975 or before, and all gas GW. It draws the first two: `nygas_map` and `nygas_mw_map` (Puerto Rico off the grid of states; grey, Hawaii and Vermont).
+
+130. **In one hour of August 2026, Texas's grid batteries drew 10.1 GW from the grid, the most yet.**
+    - Finding Y50 (q1124), round Y57, for the trade: every engineer stopped, and two investors did; three passed it on.
+    - The one number: 10.1 GW, the hour from 9 am on Sunday 16 August 2026 (Central time).
+    - Why now: the winter mornings when solar is short; a fleet that swings 10 GW each way is a ramp the grid plans around.
+    - Careful:
+      - The disclosure is 60 days late, so the span ends in August.
+      - Net output: in the record hours charging and discharging hardly overlap, but in other hours they can.
+      - The fleet grew through the span.
+    - Source line: "Source: ERCOT, 60-day SCED disclosure for energy storage resources (NP3-965-ER), each resource's net output in the hour, summed; Central time; 1 February to 27 August 2026, via ERW (ercot_sced_esr_hourly)."
+    - Charts:
+      - `battcharge_month_bars`: the most net charging in one hour of each month, February to August 2026; the axis from 0.
+      - `battcharge_week_run`: the fleet's net output each hour from 16 to 23 August 2026, charging below zero, both record hours marked.
+      - No map: one grid.
+
+131. **Texas's grid batteries bought a fifth of their charging a day ahead; the rest they bought in real time.**
+    - Finding Y51 (q1125), round Y57, for the trade: every investor stopped, and two engineers did; two investors passed it on.
+    - The one number: 20% (1.22 of 6.11 TWh).
+    - Why now: batteries earn in both markets, and how much of their trade they fix a day ahead is the question a storage owner and a lender ask.
+    - Careful:
+      - A day-ahead award is a financial commitment settled again in real time, not a separate delivery.
+      - Real-time energy is each resource's net output in its hours below or above zero.
+      - Ancillary services are not counted.
+    - Source line: "Source: ERCOT, 60-day DAM disclosure for energy storage resources (NP3-966-ER), energy awards, and 60-day SCED disclosure (NP3-965-ER), net output, 1 February to 27 August 2026, Central days, via ERW (ercot_dam_esr_awards, ercot_sced_esr_hourly)."
+    - Charts:
+      - `battdam_share_bars`: two pairs of bars, drawn and bought a day ahead, given and sold a day ahead; the axis from 0.
+      - `battdam_month_bars`: month by month, the share of the energy drawn to charge that was bought a day ahead, February to August 2026 (15% to 24%); the axis from 0 to 100%.
+      - No map: one grid.
+
+132. **In mid-October 2026 Norway's hydropower lakes were 69% full, against 84% in a usual year.**
+    - Finding Y53 (q1142), round Y58, for the trade: every professional stopped in every draw, and six passed it on.
+    - The one number: 69.3% against 83.5%, the week to 18 October 2026 (week 42).
+    - Why now: Norway's lakes are Northern Europe's winter battery; they go into the winter lower than in most years held.
+    - Careful:
+      - The newest week held is 42.
+      - The refill rank is the same counted from week 14, 18, 20 or 26.
+      - The table holds no prices; the post gives no price effect.
+    - Source line: "Source: NVE, reservoir statistics (magasinstatistikk), all Norway's reservoirs, filling in percent of capacity, by ISO week, 1995 to week 42 of 2026 (the week to 18 October, the newest the ERW holds), via ERW (nve_norway_reservoirs_weekly)."
+    - Charts:
+      - `nvemag_week_lines`: 2026 week by week, weeks 1 to 42, against the median of each week, 1995 to 2025; the axis from 0 to 100%.
+      - `nvemag_refill_bars`: each year's highest filling from week 14 to week 42, 1995 to 2026, 2026 marked; the axis from 0 to 100%.
+      - No map: one country's total.
+
+133. **ERCOT's grid in Texas served 27% more electricity in 2025 than in 2019, more than any other US grid operator's.**
+    - Finding Y54 (q1155), round Y58, for the trade: every professional stopped in every draw, and three passed it on.
+    - The one number: +27.2% (an average 55.7 GW in 2025, against 43.8 GW in 2019).
+    - Why now: the year's end, and the load growth every grid plan for 2027 starts from.
+    - Careful:
+      - Demand served by the grid, not use behind the meter.
+      - The seven operators' areas, not every utility.
+      - 2026 is not complete, so it is not compared.
+    - Source line: "Source: EIA, Form EIA-930 (Hourly Electric Grid Monitor), the hourly demand of each balancing authority, averaged over each year, 2019 to 2025; not adjusted for weather; via ERW (eia930_demand_growth)."
+    - Charts:
+      - `demand2019_bars`: each area's average demand of 2025 as a share of 2019's, the seven areas and the lower 48, with a line at 100% (as much as in 2019); the axis from 0. The film's bars rise from zero only, so a fall is drawn as a bar under the line.
+      - `ercot_year_run`: ERCOT's average demand each year, 2019 to 2025, in GW, a line; the axis from 0.
+      - Map, three measures proposed: the change since 2019, the average demand of 2025, and the change on 2024. The best two are the change since 2019 and the 2025 average. The map waits for a map of the seven areas in the ERW's map kit; until then the bars carry it.
+
+134. **In February 2025 Texas's grid came within 4% of its summer peak, the closest of the five winters held.**
+    - Finding Y55 (q1161), round Y59, for the trade: every professional stopped in every draw, and two passed it on, both investors.
+    - The one number: 96% (80.2 GW at 7 am on 20 February 2025, against 83.6 GW on 18 August 2025).
+    - Why now: this winter's highest hour in Texas is ahead; in February 2025 the winter came within 4% of the summer's.
+    - Careful:
+      - The highest hour, not the day's use.
+      - Weather drives each winter's peak; no trend is claimed.
+      - February 2021 is not in the span held.
+    - Source line: "Source: EIA, Form EIA-930 (Hourly Electric Grid Monitor), each balancing authority's highest hour of demand, winter (December to February) and summer (June to September), the winters of 2022 to 2026; metered demand, load shed not counted; via ERW (eia930_demand_weather)."
+    - Charts:
+      - `winterpeak_ercot_bars`: ERCOT's winter peak as a share of its summer peak, the five winters 2022 to 2026, with a line at 100% (as high as the summer's); the axis from 0.
+      - `winterpeak_grids_bars`: the same share in 2025 for the six grids held for both seasons, with the line at 100%; the axis from 0.
+      - Map, three measures proposed: the 2025 share, the five winters' highest share, and the winter peak in GW. The best two are the 2025 share and the highest share. The map waits for a map of the grid areas in the ERW's map kit; until then the bars carry it.
+
+135. **America's utilities could cut 32.0 GW from the peak with their demand response programs in 2025, a little less than in 2015, though 29% more customers had signed up.**
+    - Finding Y56 (q1167), round Y59, for the trade: every engineer stopped in every draw and two investors of three, and four passed it on.
+    - The one number: 32.0 GW (2015: 32.9 GW; the most, 35.9 GW in 2016).
+    - Why now: the year's end, with every grid planning for faster load growth; the flexible load the utilities hold has not grown in eleven years.
+    - Careful:
+      - Utilities' programs only; market-run and third-party demand response are not here.
+      - The cut when called is not a shortfall.
+      - A utility reports what it runs; one that stops reporting a program drops out of the sum.
+    - Source line: "Source: EIA, Form EIA-861, demand response programs, potential and actual peak savings (MW) and customers enrolled, every utility's own programs summed, 2015 to 2025; EIA's state adjustments left out; via ERW (eia861_demand_response)."
+    - Charts:
+      - `dr_run`: what the programs could cut and what they did cut when called, each year 2015 to 2025, in GW; two lines; the axis from 0.
+      - `dr_states_bars`: the ten states whose utilities could cut the most in 2025, in GW; the axis from 0.
+      - Map, three measures proposed: each state's potential peak savings, its actual savings, and its customers enrolled. The best two are the potential and the actual. The map waits for the state figures of every state in both routes; until then the bars carry it.
+
+136. **In 2025 Britain's grid batteries gave back more electricity than its pumped storage hydro for the first time.**
+    - Finding Y57 (q1185), round Y60, for the trade: every professional stopped in every draw, and six passed it on.
+    - The one number: 2.27 TWh (pumped storage: 1.44 TWh).
+    - Why now: the year's end; 2025 is the newest year DESNZ has counted, and the first in which the newer store passed the older.
+    - Careful:
+      - Part of the crossover is pumped storage's low year (35% below its mean); no reason is held.
+      - Batteries behind the meter are not counted.
+      - Energy given back, not capacity or hours of storage.
+    - Source line: "Source: DESNZ, Digest of UK Energy Statistics 2026, table 5.16, electricity into and out of storage, 1996 to 2025, grid-scale batteries only; via ERW (desnz_uk_storage_annual)."
+    - Charts:
+      - `gbstorage_run`: pumped storage and grid batteries, TWh given back, each year 2015 to 2025; two lines; the axis from 0.
+      - `gbstorage_bars`: 2025, pumped storage against grid batteries, with a line at pumped storage's 2015 to 2024 mean; the axis from 0.
+      - No map: the table holds Great Britain as one.
+
+137. **America used 1.30 trillion cubic feet of natural gas in 2025 just to move gas, the most of the 25 years held.**
+    - Finding Y58 (q1195), round Y60, for the trade: every professional stopped in every draw, and four passed it on, all to gas and pipeline colleagues.
+    - The one number: 1.30 trillion cubic feet (2015: 0.68; +91%, while dry production rose 45%).
+    - Why now: 2025 is EIA's newest annual figure, and the most held; the gas burned to move gas is a demand few count.
+    - Careful:
+      - The volume is the record; the share of production is not (it returned to the 2000s' level).
+      - No cause is held (no LNG, no haul length).
+      - EIA estimates part of it.
+    - Source line: "Source: EIA, natural gas consumption by end use (pipeline and distribution use) and supply and disposition (dry production), the US, 2001 to 2025; via ERW (eia_gas_other_uses_state_annual, eia_gas_balance_annual)."
+    - Charts:
+      - `pipefuel_bars`: the gas used to move gas, each year 2015 to 2025, trillion cubic feet; the axis from 0.
+      - `pipefuel_share_run`: its share of US dry production, each year 2001 to 2025; one line; the axis from 0.
+      - No map: the finding is national.
+
+138. **In 2025 the big utilities' nuclear plants cost $23.89 a MWh to run, fuel included, against $28.22 for their gas turbine plants, as in every year held.**
+    - Finding Y59 (q1184), round Y60, for the trade: every professional stopped in every draw, and two passed it on, both investors.
+    - The one number: $23.89 a MWh (gas turbine and small scale: $28.22).
+    - Why now: the year's end, when utilities set next year's plans; this is what the plants already running cost to run.
+    - Careful:
+      - Running costs only, no capital, no decommissioning.
+      - The major investor-owned utilities' plants only; plants of other owners are not here.
+      - The gas group's cost follows the price of gas (2022: $43.30).
+    - Source line: "Source: EIA, Electric Power Annual, table 8.4, average power plant operating expenses of the major investor-owned utilities, 2015 to 2025, dollars as paid; via ERW (eia_power_costs_annual)."
+    - Charts:
+      - `plantcost_run`: nuclear against gas turbine and small scale, running cost a MWh fuel included, each year 2015 to 2025; two lines; the axis from 0.
+      - `plantcost_bars`: the four groups in 2025, running cost a MWh fuel included; the axis from 0.
+      - No map: the table holds the nation only.
+
+139. **Virginia Electric & Power sold 45% more electricity to businesses in the first seven months of 2026 than in the same months of 2019, the largest rise of any utility in EIA's monthly sample.**
+    - Finding Y61 (q1224), round Y62, for the trade: every investor and every engineer stopped in all three draws, and six of them passed it on; no outsider stopped.
+    - The one number: +11.7 TWh, +45% (37.9 TWh from January to July 2026, against 26.2 TWh in 2019).
+    - Why now: the first seven months of 2026 are the newest held, and the rise has run every year since 2020.
+    - Careful:
+      - Commercial is EIA's sector, not every business: factories are industrial.
+      - Virginia Electric & Power also sells in North Carolina (0.57 TWh of the 37.9).
+      - No customer, data centre or other, is named: the table holds none.
+    - Source line: "Source: EIA, Form EIA-861M, commercial sales (businesses, offices, stores; not factories) of each utility in EIA's monthly sample, January to July, summed over its states; 2026's months are early figures, via ERW (eia861m_utility_sales_monthly)."
+    - Charts:
+      - `vepco_rise_bars`: the five largest rises in TWh, Virginia Electric & Power marked; the axis from 0.
+      - `vepco_sales_run`: Virginia Electric & Power's January to July sales to businesses, 2017 to 2026; 2019 and 2026 marked.
+      - No map: a utility is not a place.
+
+140. **From January to August 2026 America spent 44 cents building data centres for every dollar it spent building power plants and power lines; in 2019 it was 11 cents.**
+    - Finding Y62 (q1246), round Y63, for the trade: every investor and every engineer stopped in all three draws, and six of them passed it on; no outsider stopped.
+    - The one number: 44 cents: $45.2 billion on data centres against $102.9 billion on power plants and power lines, January to August 2026.
+    - Why now: the year's eight newest months held give the highest ratio of the thirteen years, and it has risen five years running.
+    - Careful:
+      - The ratio says what was spent, not what was built: building costs need not have risen alike for the two.
+      - Data centres are the Census Bureau's own line; their power is not in them.
+      - Later months have been published since the table was read; say "the newest month held".
+    - Source line: "Source: U.S. Census Bureau, Construction Spending (C30), value put in place, January to August of each year, not seasonally adjusted, dollars as spent; power is private electric and public power (state, local and federal); the newest month held is August 2026 (preliminary), read 24 October 2026, via ERW (census_c30_construction_monthly)."
+    - Charts:
+      - `dcpower_cents_bars`: cents on data centres for every dollar on power, January to August of each year, 2014 to 2026; 2019 and 2026 marked; the axis from 0.
+      - `dcpower_spend_run`: the two spends, January to August of each year, 2014 to 2026; 2026's values marked.
+      - No map: the spending is national.
+
+141. **In 2025 Puerto Rico added more home solar installations that send power back to the grid than any US state but California, and for the first time more than Florida.**
+    - Finding Y63 (q1262), round Y64, for the trade: every investor and every engineer stopped in all three draws, and all six passed it on; no outsider stopped.
+    - The one number: 45,572 installations added in 2025, against Florida's 29,637 and California's 150,398.
+    - Why now: the newest year held, and the first of the four years EIA has counted installations alike in which Puerto Rico passed Florida.
+    - Careful:
+      - An installation is close to a home, not exactly one.
+      - Homes whose panels never send power back are not in the table.
+      - The table gives no cause; Puerto Rico's batteries are not reported in it.
+    - Source line: "Source: U.S. Energy Information Administration, Form EIA-861 net metering, homes' solar installations on net metering, summed over the utilities reporting each place; EIA counts installations from 2021 (customers before); 2025 is the newest year, read 23 October 2026, via ERW (eia861_net_metering)."
+    - Charts:
+      - `prsolar_added_bars`: installations added in 2025, the five places that added the most; Puerto Rico marked; the axis from 0.
+      - `prsolar_vs_florida_run`: installations added each year, Puerto Rico and Florida, 2022 to 2025; 2025's values marked.
+      - No map: one place against two.
+
+142. **A gallon of heating oil cost American homes $6.19 in the week of 19 October 2026, the most for that week in 15 years, and diesel was still the dearest for mid-December on 14 December.**
+    - Finding Y65 (q1283), round Y65, for the trade: every investor and every engineer stopped in all three draws, and five passed it on; no outsider stopped.
+    - The one number: $6.19 a gallon of heating oil, 76% more than a year before ($3.53).
+    - Why now: the heating season, and diesel still at the most for mid-December in the newest week held.
+    - Careful:
+      - The heating oil table ends on 19 October 2026; no later week is held.
+      - How many sellers each week's price rests on is not in the table.
+      - The table gives no cause.
+    - Source line: "Source: U.S. Energy Information Administration, Heating Oil and Propane Update (residential No. 2 heating oil, the states EIA surveys in the heating season) and Gasoline and Diesel Fuel Update (on-highway diesel), the US, weekly, dollars as paid, taxes included; via ERW (eia_heating_fuel_prices_weekly, eia_retail_fuel_prices)."
+    - Charts:
+      - `heatoil_october_run`: heating oil and diesel, the week of 19 October, 2012 to 2026; the axis from $0.
+      - `diesel_december_bars`: diesel in the week of 14 December, 2019 to 2026; 2026 marked.
+      - No map: one country's price.
+
+143. **From January to July 2026, 19 of the 137 American utilities selling electricity to 100,000 homes or more charged them 25 cents or more for a kilowatt-hour, against 3 of 134 in the same months of 2019.**
+    - Finding Y67 (q1303), round Y66, for the trade: every investor and every engineer stopped in all three draws, and five passed it on; no outsider stopped.
+    - The one number: 19 utilities, against 3.
+    - Why now: rate cases and the year's end; July 2026 is the newest month the monthly survey holds.
+    - Careful:
+      - Homes that buy power from another supplier are not in a utility's figure.
+      - Seven months, not the year; July is the one summer month.
+      - Two of the 19 are public (Long Island, Los Angeles).
+    - Source line: "Source: U.S. Energy Information Administration, Form EIA-861M, each utility's revenue from homes over the kilowatt-hours it sold them, January to July, summed over its states; homes buying their electricity from the utility; dollars as paid; 2026 preliminary; via ERW (eia861m_utility_sales_monthly)."
+    - Charts:
+      - `util25_bars`: the 19 utilities' cents a kWh, January to July 2026, a bar each, the three of 2019 marked.
+      - `util25_bands`: the utilities selling to 100,000 homes or more, by band of cents (under 15, 15 to 20, 20 to 25, 25 or more), 2019 against 2026.
+      - No map: utilities, not states.
+
+144. **Batteries are 26.8 GW of the 92.5 GW of power plants planned to start running in America in 2027, in EIA's list of September 2026, and 11.4 GW of them were already under construction.**
+    - Finding Y68 (q1312), round Y66, for the trade: every investor and every engineer stopped in all three draws, and two passed it on; every outsider wrote "cannot say".
+    - The one number: 26.8 GW of 92.5 (29%).
+    - Why now: the year's end, a year before these are due; the September 2026 list is the newest held.
+    - Careful:
+      - A plan, not a promise.
+      - Battery MW is power, not the hours it can run.
+      - Counting states gives a small state's plan a large state's weight; the map draws MW.
+    - Source line: "Source: U.S. Energy Information Administration, Form EIA-860M (Preliminary Monthly Electric Generator Inventory), planned generators, September 2026, MW planned to start in 2027, every status, as the ERW sums them; a plan, not a promise; via ERW (generator_pipeline_by_grid)."
+    - Charts:
+      - `bat2027_status_bars`: the 26.8 GW of batteries by EIA's status, from built to not yet sought.
+      - `bat2027_map` and `bat2027_share_map`: the map proposes three measures (battery MW by state; the battery share of each state's 2027 plan; the largest kind) and draws the first two; Puerto Rico has no tile and is named in the legend.
+
+145. **From 2014 to 2024 China added 4,375 TWh to the electricity it generates in a year, about as much as the whole United States generated in 2024 (4,393 TWh).**
+    - Finding Y69 (q1358), round Y68, for the trade: every investor and every engineer stopped; five passed it on.
+    - The one number: 4,375 TWh, China's yearly generation added in ten years.
+    - Why now: the turn of the year, and the AI-power debate in which China's build-out is the comparison every reader brings.
+    - Careful: the data ends in 2024; generation, not capacity or demand; China's rise is not said to be from any one fuel.
+    - Source line: "Source: U.S. Energy Information Administration, International Energy Statistics, net generation by country, TWh; the newest year is 2024; via ERW (eia_world_electricity_annual)."
+    - Charts:
+      - `china_us_generation_run`: China and the US, each year 2014 to 2024; the axis from 0.
+      - `generation_added_bars`: the six countries that added most, TWh.
+
+146. **In 2025 American homes bought only 16 TWh more electricity than businesses did, the smallest gap in any year since 2001.**
+    - Finding Y70 (q1344), round Y68, for the trade: every professional stopped; four passed it on.
+    - The one number: 16 TWh (homes 1,519, businesses 1,503).
+    - Why now: the year's end, and the data-centre debate; the 2026 months to September already show the smallest gap of the eight years.
+    - Careful: "businesses" is EIA's commercial class (shops, offices, schools, hospitals, data centres), factories apart; no cause; 2026 is not a whole year.
+    - Source line: "Source: U.S. Energy Information Administration, Electric Power Monthly (Form EIA-861M), electricity sold to homes and to businesses (commercial), TWh; via ERW (eia_retail_sales_monthly)."
+    - Charts:
+      - `homes_business_run`: homes and businesses, whole years 2001 to 2025; the axis from 0.
+      - `homes_business_gap_bars`: the gap each year, 2025's bar marked.
+
+147. **15 of the 53 grid operators EIA has reported every year since 2019 had a day in 2026 at least 1% busier, counting the whole day's electricity, than any day of 2019 to 2025; the lower 48 as a whole did not.**
+    - Finding Y71 (q1341), round Y68, for the trade: every professional stopped; three passed it on.
+    - The one number: 15 of 53.
+    - Why now: the year's end and the winter-peak warnings; 2026's summer set records in Texas, PJM and MISO.
+    - Careful: days, not hours; Arizona Public Service's 9 September 2026 (186,746 MWh) looks like a data fault, and its 4 August (181,394) still beats 2025's record; the three missing days of autumn 2026.
+    - Source line: "Source: U.S. Energy Information Administration, Hourly Electric Grid Monitor (Form EIA-930), demand totalled over the day, MWh; 2026 to 13 December; via ERW (eia930_daily_demand)."
+    - Charts:
+      - `busiest_day_iso_bars`: the seven largest, 2026's busiest day as an index (the busiest of 2019 to 2025 = 100), the axis from 90, the tick at 100 named.
+      - `us48_busiest_day_run`: the lower 48's busiest day each year; the axis from 0.
+
+148. **From January to September 2026 factories paid 10 cents or more for a kilowatt-hour of electricity in 17 states and DC, against 11 and DC a year before and 9 states in 2019.**
+    - Finding Y72 (q1345), round Y68, for the trade: every investor and two engineers stopped; three passed it on (the batch said "18 states": its count takes DC with the states, and the kept finding says so).
+    - The one number: 18 (17 states and DC), against 12 in 2025.
+    - Why now: the year's end, and the debate over what new demand does to other customers' prices.
+    - Careful: dollars as paid; DC counted with the states; 2026 preliminary.
+    - Source line: "Source: U.S. Energy Information Administration, Electric Power Monthly, average price of electricity to industrial customers (revenue over sales), January to September, cents a kilowatt-hour in dollars as paid, 2026 preliminary; via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly)."
+    - Charts:
+      - `ind10c_count_run`: the count each year 2019 to 2026; the axis from 0.
+      - `ind_price_map` and `ind_rise_map`: the map proposes three measures (the price in 2026; the cents added since 2019; the first year at 10 cents) and draws the first two; the third leaves 33 blank.
+
+149. **What American homes paid for a kilowatt-hour rose 9.6% on the year in January 2026 and only 0.7% in September, though over the twelve months to September they still paid 5.9% more than the twelve before.**
+    - Finding Y73 (q1361), round Y69, for the trade: every professional stopped in every draw; six passed it on.
+    - The one number: +0.7% in September 2026 on the year, from +9.6% in January.
+    - Why now: the affordability debate at the year's end; September 2026 is the newest month held.
+    - Careful: part of the slowing is the base (2025's rises came from May on); the twelve months still rose; 2026 preliminary.
+    - Source line: "Source: U.S. Energy Information Administration, Electric Power Monthly, average price of electricity to homes (revenue over sales), dollars as paid, each month against the same month a year before; twelve months weighted by sales; 2026 preliminary; via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly)."
+    - Charts:
+      - `homeprice_yoy_run`: the US change on the year each month, January 2025 to September 2026; the axis from 0.
+      - `homeprice_twelve_map` and `homeprice_sept_map`: the map proposes three measures (the twelve-month change; September on the year; the price over twelve months, a level as Y64) and draws the first two, side by side, so a reader sees how one month misleads.
+
+150. **At 8 of the 20 largest grid operators, the busiest day of last winter used more electricity than the busiest day of the summer before, against 2 of 21 in the winter of 2019 to 2020.**
+    - Finding Y74 (q1368), round Y69, for the trade: every professional stopped in every draw; three passed it on.
+    - The one number: 8 of 20 (2 of 21 in 2019 to 2020).
+    - Why now: winter has begun, and winter reliability is the season's question.
+    - Careful: days, not hours; one cold spell (22 January to 1 February 2026) holds 22 of the 23 winter days of 2026; the hourly table holds faulty hours.
+    - Source line: "Source: U.S. Energy Information Administration, Hourly Electric Grid Monitor (Form EIA-930), demand totalled over the day, MWh; winter December to February, summer June to August before it; via ERW (eia930_daily_demand)."
+    - Charts:
+      - `winter_large_count_bars`: the count of large operators busier in winter, each winter 2019 to 2026, with how many were held.
+      - `us48_winter_summer_run`: the lower 48's busiest winter day as an index of summer's (= 100), the axis from 80, the tick at 100 named.
+
+151. **From January to September 2026, Texas's solar farms made more electricity than its coal plants, 64.8 TWh against 50.2; in the same months of 2019 solar made 3.4 and coal 71.8.**
+    - Finding Y75 (q1393), round Y70, for the trade: every professional stopped in every draw; six passed it on.
+    - The one number: 64.8 against 50.2 TWh.
+    - Why now: the year's end, and the first nine months of 2026 are the newest EIA holds.
+    - Careful: nine months, not a year; first figures for 2026; rooftop solar left out; no cause given.
+    - Source line: "Source: U.S. Energy Information Administration, Electric Power Monthly, net generation by state and fuel, January to September; solar farms are utility-scale solar (rooftop solar left out); 2026's months are first figures; via ERW (eia_state_generation_monthly)."
+    - Charts:
+      - `tx_solar_coal_run`: Texas's solar and coal, January to September of each year 2019 to 2026; the axis from 0.
+      - `tx_solar_coal_bars`: coal and solar farms, 2019 against 2026.
+
+152. **Last winter, power on ERCOT's grid in Texas averaged $34.71 a megawatt-hour at the hub in real time, the dearest of any winter held from 2015 to 2016 but 2020 to 2021's, with 6 days at $100 or more.**
+    - Finding Y76 (q1383), round Y70, for the trade: every professional stopped in every draw; three passed it on.
+    - The one number: 6 days at $100 or more (9 in 2020 to 2021; none this winter to 15 December).
+    - Why now: winter has begun; this winter's first fortnight is held.
+    - Careful: a day's mean at the hub is not what a buyer paid; 2021 to 2022's mean ($33.36) is close to last winter's; no cause given.
+    - Source line: "Source: ERCOT, real-time settlement point prices at the hub average, the day's mean over every 15-minute interval (Central time); winter December to February; via ERW (ercot_all_hub_prices_history)."
+    - Charts:
+      - `ercot_winter_days_bars`: days at $100 or more each winter, with this winter to 15 December apart.
+      - `ercot_winter_daily_run`: each day's mean, December 2025 to February 2026, the $263 day named.
+
+153. **America retired 2.6 GW of coal plants in 2025, the least of any year from 2015 (16.7 GW), and EIA's August list shows none yet in 2026, though its October list of plants running still dates 4.1 GW of coal to retire in 2026.**
+    - Finding Y77 (q1398), round Y70, for the trade: every professional stopped in every draw; five passed it on.
+    - The one number: 2.6 GW in 2025.
+    - Why now: the year's end, when planned retirements fall due or move.
+    - Careful: two lists of two months; a planned date can move; capacity as EIA lists it.
+    - Source line: "Source: U.S. Energy Information Administration, Form EIA-860M, retired generators (August 2026's list) and operating generators' planned retirement dates (October 2026's list), coal; via ERW (eia860m_retired_generators_all, eia860m_operating_generators)."
+    - Charts:
+      - `coal_retired_bars`: GW retired each year 2015 to 2026, 2025 marked.
+      - `coal_dated_bars`: retired in 2025 and 2026 to August against dated for 2026 and 2027.
+
+154. **From March to September 2026, while Brent crude averaged $101 a barrel, 46.5% more than a year before, natural gas in the US averaged $2.93 per million Btu, 9.8% less, the only one of the World Bank's nine energy prices that fell.**
+    - Finding Y78 (q1412), round Y71, for the trade: every professional stopped in every draw; four passed it on.
+    - The one number: US gas 9.8% lower; Brent 46.5% higher.
+    - Why now: the year's end; September 2026 is the World Bank table's newest month.
+    - Careful: January 2026's US gas ($7.58) puts January to September 2026 a little above 2025, so the span is March to September and says why; the gap between Brent and WTI ($19.90 in September) has no cause in the tables; nominal dollars.
+    - Source line: "Source: World Bank, Commodity Price Data (the Pink Sheet), monthly averages in nominal dollars, March to September of 2025 and 2026; via ERW (wb_commodity_prices_monthly)."
+    - Charts:
+      - `prices_marsep_bars`: each price's change, March to September 2026 against 2025, US gas marked.
+      - `brent_usgas_run`: Brent and US gas by month, January 2025 to September 2026, each as a share of its own mean of March to September 2025.
+
+155. **From January to June 2026, 17.0% of the crude oil the EU imported came from the United States, 37.5 million tonnes, against 3.6% in the same months of 2019 and 0.6% in 2016.**
+    - Finding Y79 (q1415), round Y71, for the trade: every investor stopped in every draw, the engineers in two; two passed it on.
+    - The one number: 17.0%.
+    - Why now: the year's end; the EU's first half of 2026 is the highest share held.
+    - Careful: Eurostat does not say in the table whether its partner is the country of origin or of consignment; 2026's months are partly provisional; no cause given.
+    - Source line: "Source: Eurostat, imports of crude oil by partner (nrg_ti_oilm), the EU27 aggregate, January to June of each year, tonnes, the partner as Eurostat records it; 2026's months partly provisional; via ERW (eurostat_crude_imports_monthly)."
+    - Charts:
+      - `eu_us_crude_run`: the EU's share from the US, each first half from 2016 to 2026.
+      - `eu_us_crude_bars`: the largest importers' shares from the US, the first half of 2019 against 2026.
+
+156. **In 2024 the solar panels installed in Germany could make 91.2 GW at full output, more than all its power plants that burn fuel together (90.2 GW); 8 of the 27 EU countries had more solar than fuel-burning capacity, against 1 from 2017 to 2022.**
+    - Finding Y80 (q1425), round Y72, for the trade: every professional stopped in every draw; two passed it on.
+    - The one number: 8 of 27 countries (Germany 91.2 GW against 90.2).
+    - Why now: the year's end; 2024 is Eurostat's newest year, and Germany crossed in it.
+    - Careful: capacity is not electricity made; combustible fuels include biomass and waste; nuclear, hydro and wind counted on neither side; no cause given.
+    - Source line: "Source: Eurostat, electricity production capacities by main fuel groups (nrg_inf_epc), net maximum capacity, all operators, solar photovoltaic against combustible fuels; via ERW (eurostat_electricity_capacity_annual)."
+    - Charts:
+      - `eu_solar_fuel_run`: the EU's solar and fuel-burning capacity, each year from 2010 to 2024.
+      - `eu_solar_fuel_bars`: solar over fuel-burning capacity in 2024, the ten largest solar fleets and the EU.
+
+157. **Electricity was 22.9% of the energy the EU's homes, businesses, industry and transport used in 2023, and it has stayed between 22.7% and 23.2% in every year since 2011, after rising from 17.9% in 1990.**
+    - Finding Y81 (q1426), round Y72, for the trade: every professional stopped in every draw; six passed it on.
+    - The one number: 22.9% (22.7% in 2011).
+    - Why now: the year's end, when forecasts of electricity demand from electrification are made for the year ahead.
+    - Careful: a share, not an amount (electricity use can rise while the share holds); final consumption, not the fuel burned to make electricity; no cause given.
+    - Source line: "Source: Eurostat, rate of electrification by end-user (nrg_ind_re), electricity's share of final energy consumption, the EU27; via ERW (eurostat_electrification_rate_annual)."
+    - Charts:
+      - `eu_electrification_run`: the EU's rate, each year from 1990 to 2023.
+      - `eu_electrification_bars`: the rate in 2023, the EU and its four highest and four lowest countries.
+
+158. **Over 2024 America's data processing and hosting firms took in $375 billion, 65% of what its electric power companies took in ($579 billion); in 2010 it was 20% ($85 billion against $428 billion).**
+    - Finding Y82 (q1453), round Y73, for the trade: every professional stopped in every draw; two investors passed it on.
+    - The one number: 65% (20% in 2010).
+    - Why now: the year's end, and the AI build-out's demand for power; the 2024 benchmark is the Census Bureau's newest whole year in the table.
+    - Careful: current dollars; revenue, not electricity used or profit; the table holds electric power from 2010 only; no cause given.
+    - Source line: "Source: U.S. Census Bureau, Quarterly Services Survey, 2024 benchmark, total revenue of industries 518 (data processing and hosting) and 2211 (electric power), not seasonally adjusted; via ERW (census_qss_utilities_hosting_quarterly)."
+    - Charts:
+      - `hosting_power_revenue_run`: both industries' revenue, each year from 2010 to 2024.
+      - `hosting_power_share_bars`: the share, every other year from 2010 to 2024.
+
+159. **From 1 to 14 December 2026 SPP curtailed 11.7% of the wind power its turbines could have made, the highest share of any year from 2018, level with 2022's 11.6% and twice 2025's 5.7%.**
+    - Finding Y83 (q1463), round Y74, for the trade: every professional stopped in every draw; five passed it on.
+    - The one number: 11.7%.
+    - Why now: December so far; the table runs to 14 December 2026.
+    - Careful: the share mixes two publishers' figures; Central days; no cause given (weather, transmission and prices are not in the tables).
+    - Source line: "Source: Southwest Power Pool, VER curtailments (SPP's balancing area), and U.S. EIA, EIA-930 hourly wind output (SWPP); the share is the ERW's sum of the two; via ERW (spp_curtailment_daily, eia930_ba_wind_solar_hourly)."
+    - Charts:
+      - `spp_wind_curtail_share_bars`: the share, 1 to 14 December, each year from 2018 to 2026.
+      - `spp_wind_curtail_days_run`: GWh curtailed added up day by day, 2022, 2025 and 2026.
+
+160. **In solar-plus-battery contracts signed from 2022 the battery added a median $8,998 per MW of battery a month, 44% more than in those signed before ($6,267), and the batteries were larger against their solar plants.**
+    - Finding Y84 (q1476), round Y74, for the trade: every professional stopped in every draw; four passed it on.
+    - The one number: +44% per MW of battery a month.
+    - Why now: contracts signed in 2024 and 2025 carry the highest adders; the year's end is when buyers set next year's prices.
+    - Careful: medians of few contracts a year (4 in 2024 and 2025); levelized adders as Berkeley Lab gives them; no cause given.
+    - Source line: "Source: Lawrence Berkeley National Laboratory, Utility-Scale Solar, 2025 Data Update, PV+Battery Hybrid PPA Price sheet; via ERW (lbnl_hybrid_ppa_prices)."
+    - Charts:
+      - `hybrid_adder_mw_month_bars`: the median adder per MW of battery a month, by the year signed, 2019 to 2025.
+      - `hybrid_adder_index_run`: the adder per MWh of solar and per MW of battery a month, 2019 = 100.
+
+161. **Average power demand grew 10% or more from 2019 to 2025 in only 10 of EIA's 71 grid sub-regions, and fell in 35; the most was 42% in the Grand River Dam Authority's area, 39% in the Omaha Public Power District's and 32% in the Dominion Virginia Power zone.**
+    - Finding Y85 (q1469), round Y74, for the trade: every professional stopped in every draw; six passed it on.
+    - The one number: 10 of 71.
+    - Why now: 2025 is the newest whole year; demand growth is the year's question.
+    - Careful: two single years, weather not removed; EIA's names and codes; no cause given (the tables do not say data centres).
+    - Source line: "Source: U.S. EIA, Hourly Electric Grid Monitor (EIA-930), demand by subregion, average over the hours held; via ERW (subregion_demand_growth)."
+    - Charts:
+      - `subregion_growth_bars`: the ten sub-regions that grew the most.
+      - `subregion_growth_run`: the top three each year, 2019 = 100.
+
+162. **From 1 to 14 December 2026 the tie with Hydro-Quebec carried 48 MW into New England on average, against between 1,264 and 1,796 MW in every year from 2018 to 2024; in 2025 it carried 112 MW the other way.**
+    - Finding Y86 (q1482), round Y75, for the trade: every professional stopped in every draw; six passed it on.
+    - The one number: 48 MW, against at least 1,264.
+    - Why now: December so far; the tables run to 14 December 2026.
+    - Careful: only ISO New England reports these ties (Canadian authorities do not file EIA-930); the two ties summed differ from the hourly region pair by 3 to 27 MW a year; UTC days; no cause given.
+    - Source line: "Source: U.S. EIA, Hourly Electric Grid Monitor (EIA-930), ISO New England's interchange with Hydro-Quebec and New Brunswick; via ERW (interchange_pair_daily, eia930_region_pair_hourly)."
+    - Charts:
+      - `ne_hq_tie_days_bars`: the days of 1 to 14 December on which power flowed from Hydro-Quebec into New England, each year from 2018 to 2026 (14 every year to 2024, 7 in 2025, 9 in 2026).
+      - `ne_hq_canada_ties_run`: the mean flow on each tie, 1 to 14 December, each year from 2018 to 2026 (below zero, out).
+
+163. **In the seven months from February to August 2026 together, ERCOT's batteries of 2 to 4 hours took in $10,733 per MW of power in Texas's markets, 40% more than the $7,681 of those under 2 hours.**
+    - Finding Y87 (q1498), round Y75, for the trade: every professional stopped in every draw; six passed it on.
+    - The one number: $10,733 per MW, February to August.
+    - Why now: the newest months of ERCOT's 60-day disclosures; the year's end is when storage revenue cases are set.
+    - Careful: not what any battery was paid (contracts outside the market and most settlement charges left out); a class is a floor on hours; the 4-hour class holds 6 resources; 2026 to 27 August.
+    - Source line: "Source: ERCOT, 60-day disclosure reports (energy storage resources); the ERW's sums, real-time energy at the hub average's price; via ERW (ercot_storage_rt_monthly)."
+    - Charts:
+      - `ercot_esr_class_per_mw_bars`: revenue per MW, February to August 2026 together: under 2 hours, 2 to 4 hours and the fleet (the 4-hour class, 6 batteries, left out and said).
+      - `ercot_esr_class_month_run`: revenue per MW each month, under 2 hours and 2 to 4 hours, February to August 2026.
+
+164. **From January to July 2026 America's product supplied of hydrocarbon gas liquids was 3.92 million barrels a day, 817,000 more than in 2019, while finished motor gasoline fell 546,000 barrels a day to 8.77 million.**
+    - Finding Y88 (q1495), round Y75, for the trade: every engineer stopped in every draw and the investors in two; two passed it on.
+    - The one number: +817,000 barrels a day.
+    - Why now: 2026's months to July; the year's end is when demand is summed up.
+    - Careful: product supplied, EIA's measure, not end use; which part of 2026's rise is ethane the table cannot say; January to July only.
+    - Source line: "Source: U.S. EIA, Petroleum Supply Monthly, product supplied; via ERW (eia_product_supplied_monthly)."
+    - Charts:
+      - `hgl_janjul_bars`: gas liquids, million barrels a day, January to July, each year from 2019 to 2026.
+      - `hgl_gasoline_janjul_run`: gas liquids and finished motor gasoline, January to July, each year from 2019 to 2026.
+
 ## Dropped, with the reason
 
 - **Texas added 3.6 times California's batteries.** It counts megawatts, not megawatt-hours: in stored energy, California's grid holds 1.8 times Texas's.
@@ -810,4 +1507,11 @@ Numbered on from item 97. Both rounds were valid (Thanksgiving passed R4 in 3 of
 - **Planned batteries twice.** Item 100 (what is being built) and item 101 (how long the wait to connect has grown) are one subject from two ends; item 90 (Texas's connection agreements) is a third. Space them, or one post.
 - **The outlook's figure is sales.** Item 102 says sales, as EIA's Table 54 does; "demand" or "use" would be wrong (two engineers named it).
 
-How it was done: `docs/state/c920/candidates.md` (all 38 answers of the first batch and all 20 of each later batch scored), `docs/reviews/yearend-2026-12-15/round_y1.md`, `round_y2.md`, `round_y3.md`, `round_y4.md`, `round_y5.md` `round_y6.md`, `round_y7.md`, `round_y8.md`, `round_y9.md`, `round_y10.md`, `round_y11.md`, `round_y12.md`, `round_y13.md`, `round_y14.md`, `round_y15.md`, `round_y16.md` and `round_y17.md` to `round_y37.md`, and `docs/state/c920/posts/film_checks.md`.
+- **Heating oil twice.** Items 104 (for everyone) and 142 (for the trade) are the same week's price, $6.19 a gallon in the week of 19 October; 142 sets diesel beside it. Post one.
+- **SPP's wind twice.** Item 114 (2.1 times as much curtailed on 1 to 15 December 2026 as in 2025) and item 159 (11.7% of the wind, level with 2022) read the same curtailment; 159 is the fairer, as a share. Post 159.
+- **Texas's batteries, again.** Items 112, 118, 128, 130, 131 and 163 join items 97 to 99. Space them, or pick two.
+- **Homes' prices and bills, again.** Items 106, 107, 143, 146 and 149 read the household price and bill of items 2, 3, 9 and 10, from other sides (states at 20 cents, bills of $150, utilities at 25 cents, homes against businesses, the year's slowing). Space them, or pick one a week.
+- **Norway twice.** Items 123 (imports) and 132 (its lakes) are one winter's story from two sides.
+- **Texas's price, again.** Items 111, 116 and 152 join items 91, 93 and 94.
+
+How it was done: `docs/state/c920/candidates.md` (all 38 answers of the first batch and all 20 of each later batch scored), `docs/reviews/yearend-2026-12-15/round_y1.md`, `round_y2.md`, `round_y3.md`, `round_y4.md`, `round_y5.md` `round_y6.md`, `round_y7.md`, `round_y8.md`, `round_y9.md`, `round_y10.md`, `round_y11.md`, `round_y12.md`, `round_y13.md`, `round_y14.md`, `round_y15.md`, `round_y16.md` and `round_y17.md` to `round_y75.md`, each registered beforehand in its `preregistered_y<N>.md`; the specs' builders `docs/state/c920/posts/build_specs_*.py`; and `docs/state/c920/posts/film_checks.md`.

@@ -375,9 +375,34 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Round Y74: nine from Part BX, T4 retesting Y73's California batteries with the MW operating beside the output. Valid (Thanksgiving 3 of 3, negative 0). No R0 survivor. Four met the trade rule; T3 (California's December imports 12.2% against 27.6%) died on a fault an engineer suspected: CAISO's own imports column was 97% of EIA-930's net imports in December 2025 and 50% in December 2026, so most of the fall is the column. Kept, mended: Y83 (q1463, SPP curtailed 11.7% of its December wind, level with 2022's 11.6%, twice 2025's), Y84 (q1476, the battery adder per MW a month up 44% in contracts signed from 2022, the batteries larger too), Y85 (q1469, demand up 10% or more from 2019 to 2025 in 10 of 71 EIA sub-regions, 35 fell).
 - `build_specs_bx.py`: spp_wind_curtail_share_bars, spp_wind_curtail_days_run, hybrid_adder_mw_month_bars, hybrid_adder_index_run, subregion_growth_bars, subregion_growth_run; 95 checks, 0 differ. `round_y74.md`, candidates.md Part BX and Round Y74. The next finding is Y86.
 - Landing row C920-29 (branch only, commit 72314c8c7): head 9ad1b13f3, origin/main 4066912bd merged cleanly; 245 files, about 4.6 MB; tree-walking tests 937 pass, the same five fail; tests 78 and 103 pass; held_public nothing new. Chain 900 notified.
+- C920-29 did not land: chain 900's held_public on the merged tree found q1425.csv's run of Belgium's solar capacity (Eurostat, public) matching an internal table's series. Run with `--tables` over the whole output, held_public also found Germany's (146 tables read, against 7 without `--tables`). q1425.csv now lists each country's solar for 2019, 2023 and 2024 only; both routes give `list_<year>`; 798 figures and 44 spec checks, 0 differ; nothing new. Row C920-30 requested (head c954bcab2), chain 900 notified. From now on every row's held_public runs with `--tables C:/Users/Shared/Documents/erw/warehouse/output --only docs/state/c920,docs/reviews/yearend-2026-12-15,motion/specs`, and an answer file lists a long run of a country's figures only when the answer uses it.
 - Lessons for Y75: set a share from one publisher's dashboard column beside a second publisher's count before sending; a record in volume asks for a share; a price per unit of output asks for the size it buys; a retest that answers the fault can still fail on news value.
 
-## Next
+### 17 December 2026, 08:00 to 08:50 UTC: Part BY and round Y75, three kept for the trade (Y86 to Y88)
+
+- Part BY (q1481 to q1500), questions before any figure of their tables; route 2 first, then route 1: 434 figures, 0 differ (436 after round Y75's checks). Balancing authorities by EIA-930's own names (`ba_boundaries`); CAISO's spinning reserve summed over its two regions; ERCOT's ORDC adders ended 4 December 2025, said.
+- Round Y75: nine from Part BY. Valid (Thanksgiving 3 of 3, negative 0). No R0 survivor. Three met the trade rule and are kept after their faults were checked: Y86 (Hydro-Quebec's tie carried 48 MW into New England from 1 to 14 December 2026, against 1,264 to 1,796 MW every year from 2018 to 2024; mended to give each tie), Y87 (ERCOT's 2 to 4 hour batteries $10,733 per MW over February to August together, 40% above those under 2 hours; mended to say "together" and per MW of power), Y88 (gas liquids' product supplied +817,000 barrels a day on 2019, gasoline -546,000; mended to EIA's word, with ethane's 52.5% of the gas liquids in 2021, the newest year split).
+- T3 (11 of 48 authorities set a December peak record) died with one pass-on; FPL's series shows no step at Gulf Power's 2022 move. T6 (energy spending per resident) passed R4 in every draw but no professional stopped and every reader called "per resident" a household figure it is not. T7's state list was checked (Utah gas above coal, Tennessee coal above gas).
+- `round_y75.md`, candidates.md Part BY and Round Y75; held_public with every table: nothing new. The next finding is Y89.
+- Lessons for Y76: a total over several ties asks for each tie; a sum over months reads as a rate unless the post says "together"; a per-head figure over every sector is read as a household's; EIA's own word beats an everyday one.
+
+### 17 December 2026, 08:45 to 09:05 UTC: Y86 to Y88's specs, the review page, the end of the chain
+
+- `build_specs_by.py`: ne_hq_tie_days_bars, ne_hq_canada_ties_run, ercot_esr_class_per_mw_bars, ercot_esr_class_month_run, hgl_janjul_bars, hgl_gasoline_janjul_run; 86 checks, 0 differ. Both routes gained the specs' series (Hydro-Quebec's days into New England: 14 of 14 every year to 2024, 7 in 2025, 9 in 2026; gas liquids and gasoline each year): 461 figures, 0 differ. Bars grow from the axis floor, so a value below zero is never drawn as a bar: Y86's bars count days instead. q1495's full-year rows are labelled apart from its January-to-July rows (one label had named two rows).
+- C920-30 landed (chain 900's landing AH, merge 03c5aa069, 0 differences on the 29 pages).
+- Samuel's word of 17 December, 00:40 PST, passed on by chain 900: "chain 920 ends here. Finish the step in hand (Part BY's route 1 and its round), no new part and no question after q1500. Bring the review page and the progress file up to date, request the last landing row, push, and stop."
+- The review page (`docs/reviews/review-2026-12-15-yearend-findings.md`) brought up to date: items 103 to 164, findings Y27 to Y88 of rounds Y38 to Y75, five for everyone and fifty-seven for the trade, gathered word for word from candidates.md and each round file; six rulings on repeats; no stills or films for them.
+- The last landing row, C920-31, requested after C920-30.
+
+## The end of the chain
+
+Chain 920 ended on 17 December 2026 by Samuel's word, after Part BY (q1481 to q1500) and round Y75. Left undone, for whoever takes it up:
+- Stills and films of findings Y27 to Y88 and of `outage_average_map`: every spec is in `motion/specs/posts/c920/`, checked; each renders one at a time under the build lock, only while no landing worktree is open, 6 GB of drive C is free and the data lock is not held.
+- The first-five-second readers and film checks of those films.
+
+The list below was this chain's Next when it ended; nothing in it will be done by chain 920.
+
+### Next, as it stood
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
 - Specs for Y47 to Y49 (`build_specs_bf.py`: psh_status_bars, psh_state_map, battdur_pairs, battdur_map, nygas_share_bars, nygas_map), checked against the tables; renders only at render_gate exit 0.
@@ -394,5 +419,6 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Specs of Y80 and Y81 (`build_specs_bv.py`) wait for the render gate with the rest.
 - Specs of Y82 (`build_specs_bw.py`) wait for the render gate with the rest.
 - Specs of Y83 to Y85 (`build_specs_bx.py`) wait for the render gate with the rest.
-- Part BY (q1481 to q1500), questions before any table, each table's variables and span read from the table itself; then both routes and round Y75 (Y74's lessons above). Candidates to retest: New England's net imports from Canada; wind against coal in December once EIA's hours fill.
+- Specs of Y86 to Y88 (`build_specs_by.py`) wait for the render gate with the rest.
+- Part BZ (q1501 to q1520), questions before any table, each table's variables and span read from the table itself; then both routes and round Y76 (Y75's lessons above). Candidates to retest: energy spending for each resident, with homes' own spending if a table holds it.
 - Part BS (q1361 to q1380), questions before any table, each variable's span read first, repeats checked by subject words against every part and the kept findings; then both routes and round Y69 (Y68's lessons: the run beside any fixed price line; days are not hours; a margin against padded counts; words the outsider can hold, dollars and homes rather than TWh; say when DC is counted).

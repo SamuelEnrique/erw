@@ -1,0 +1,22 @@
+# Chain 920, q1485: What share of the CO2 from the lower 48's power generation came from coal from 1 January to 17 November 2026, against the same days of each year from 2019?
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
+# Careful: EIA-930's estimate of the CO2 from power generation in the lower 48, tonnes each hour: generation by fuel times EIA's emission factor for each fuel and balancing authority. Hours holding coal's, gas's and the total, 1 January to 17 November, UTC days. An estimate, not a measurement at the stacks; the share is of power generation's CO2 only.
+# eia930_all_emissions: Retrieved: 20261117T041734Z (UTC) by warehouse/connectors/eia930_emissions.py from the saved workbooks (--from-raw or --from-extract, no request); each row's retrieved_at is its workbook's download time
+# eia930_all_emissions: Source: eia:gridmonitor/knownissues/xls Form EIA-930, Hourly Electric Grid Monitor: per-balancing-authority workbooks, sheet Published Hourly Data (estimated CO2 emissions), https://www.eia.gov/electricity/gridmonitor/about
+table,entity,variable,ts_utc,value,role,label
+eia930_all_emissions,eia930:US48,co2_emissions_coal,2019-01-01T00:00:00Z,843965188.5393322,"Lower 48: CO2 from coal, 1 January to 17 November 2019 (t)",coal 2019
+eia930_all_emissions,eia930:US48,co2_emissions_generated,2019-01-01T00:00:00Z,1388995686.3681185,"Lower 48: CO2 from generation, 1 January to 17 November 2019 (t)",all 2019
+eia930_all_emissions,eia930:US48,co2_emissions_coal,2020-01-01T00:00:00Z,671056682.9159265,"Lower 48: CO2 from coal, 1 January to 17 November 2020 (t)",coal 2020
+eia930_all_emissions,eia930:US48,co2_emissions_generated,2020-01-01T00:00:00Z,1233151624.2680364,"Lower 48: CO2 from generation, 1 January to 17 November 2020 (t)",all 2020
+eia930_all_emissions,eia930:US48,co2_emissions_coal,2021-01-01T00:00:00Z,821055823.4027654,"Lower 48: CO2 from coal, 1 January to 17 November 2021 (t)",coal 2021
+eia930_all_emissions,eia930:US48,co2_emissions_generated,2021-01-01T00:00:00Z,1360943832.8701363,"Lower 48: CO2 from generation, 1 January to 17 November 2021 (t)",all 2021
+eia930_all_emissions,eia930:US48,co2_emissions_coal,2022-01-01T00:00:00Z,763939886.906228,"Lower 48: CO2 from coal, 1 January to 17 November 2022 (t)",coal 2022
+eia930_all_emissions,eia930:US48,co2_emissions_generated,2022-01-01T00:00:00Z,1338892243.7038515,"Lower 48: CO2 from generation, 1 January to 17 November 2022 (t)",all 2022
+eia930_all_emissions,eia930:US48,co2_emissions_coal,2023-01-01T00:00:00Z,630239969.755218,"Lower 48: CO2 from coal, 1 January to 17 November 2023 (t)",coal 2023
+eia930_all_emissions,eia930:US48,co2_emissions_generated,2023-01-01T00:00:00Z,1246231507.218364,"Lower 48: CO2 from generation, 1 January to 17 November 2023 (t)",all 2023
+eia930_all_emissions,eia930:US48,co2_emissions_coal,2024-01-01T00:00:00Z,605574254.1347824,"Lower 48: CO2 from coal, 1 January to 17 November 2024 (t)",coal 2024
+eia930_all_emissions,eia930:US48,co2_emissions_generated,2024-01-01T00:00:00Z,1251126201.2146616,"Lower 48: CO2 from generation, 1 January to 17 November 2024 (t)",all 2024
+eia930_all_emissions,eia930:US48,co2_emissions_coal,2025-01-01T00:00:00Z,680636508.1250247,"Lower 48: CO2 from coal, 1 January to 17 November 2025 (t)",coal 2025
+eia930_all_emissions,eia930:US48,co2_emissions_generated,2025-01-01T00:00:00Z,1307332839.785901,"Lower 48: CO2 from generation, 1 January to 17 November 2025 (t)",all 2025
+eia930_all_emissions,eia930:US48,co2_emissions_coal,2026-01-01T00:00:00Z,646001231.0150136,"Lower 48: CO2 from coal, 1 January to 17 November 2026 (t)",coal 2026
+eia930_all_emissions,eia930:US48,co2_emissions_generated,2026-01-01T00:00:00Z,1287346417.2508557,"Lower 48: CO2 from generation, 1 January to 17 November 2026 (t)",all 2026
