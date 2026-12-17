@@ -1,5 +1,5 @@
-                                    1007  table rows
-                                     375  table rows, status asked
+                                    1006  table rows
+                                     374  table rows, status asked
                                       43  table rows, status in study
                                      360  table rows, status under agreement
                                       24  table rows, status in service
@@ -8,17 +8,17 @@
                                       59  utilities named in rows with a figure
                                       33  parents with rows
                                       30  rows filed 2022 or 2023
-                                     959  rows filed 2024 to 2026
-                                     786  rows of the generic reader
-                                     988  rows found again: yes
-                                     768  generic reader's rows found again in the kept text
+                                     958  rows filed 2024 to 2026
+                                     785  rows of the generic reader
+                                     987  rows found again: yes
+                                     767  generic reader's rows found again in the kept text
                                        0  generic reader's rows not found again
                                       18  parents, coverage state none named
                                        1  parents, coverage state not read
                                       33  parents, coverage state rows
                                        0  parents with quarters listed and not read
                                     3910  documents read
-                                    1635  figures not taken
+                                    1636  figures not taken
                                     none  Duke Energy Corp: asked
                                     none  Duke Energy Corp: in study
 7600 MW, filed 2026-05-05, Duke Energy Corp  Duke Energy Corp: under agreement
@@ -42,6 +42,7 @@
                                 59 of 60  eye11: dropped sentences right
                                 54 of 60  eye12: kept rows right
                                 10 of 10  eye12: dropped sentences right
+                                56 of 60  eye13: kept rows right
                                 36 of 60  eye2: kept rows right
                                 59 of 60  eye2: dropped sentences right
                                 36 of 60  eye3: kept rows right
@@ -106,7 +107,7 @@
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      49  rounds of mends to the reader (mend_reader.py is round 1)
+                                      50  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
     640 MW, not stated, filed 2022-01-12  Part D: Pinnacle West Capital Corp's first figure
@@ -151,6 +152,7 @@
                                        0  mend 46: rows of table45 not in table46
                                        1  mend 48: rows of table46 not in table48
                                        0  mend 49: rows of table48 not in table49
+                                       1  mend 50: rows of table49 not in table50
                                        8  rows of chain 900's readers whose first id repeats (the validator's block)
                               none named  coverage state of Central Hudson Gas & Electric Corp
                                 not read  coverage state of El Paso Electric Co
@@ -194,4 +196,5 @@
                                        1  tests of mend 46
                                        1  tests of mend 48 (mend 47 not kept)
                                        2  tests of mend 49
-                                     184  tests passed (chain 925's and 940's)
+                                       1  tests of mend 50
+                                     185  tests passed (chain 925's and 940's)

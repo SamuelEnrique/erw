@@ -771,6 +771,13 @@ def rows_of(rec, ops, ul, par):
             cls, stage_words, stage_basis = "in study", "large load studies", "the sentence"  # 26023 (S62): FirstEnergy
         if cls != "under agreement" and re.search(r"\bapproved\s+(?:~\s*)?$", before) and re.match(r"\s*(?:[\w&.-]+\s+){0,2}(?:agreement|contract)s?\b", after, re.I):
             cls, stage_words, stage_basis = "under agreement", "approved", "the sentence"  # 26023: "the approved 1.4 GW Oracle agreement" (DTE)
+        if stage_basis == "the figure before it" and ctx:  # session 26023 (mend 50): the same figure in the sentence before
+            for fm50 in re.finditer(r"(?<![\d.,])" + re.escape(m.group(1)) + r"\s*" + re.escape(unit) + r"\b", ctx):
+                h50 = [(mm.end(), c, mm.group(0)) for c, p in STAGES for mm in p.finditer(ctx[max(0, fm50.start() - 80):fm50.start()])]
+                if h50:
+                    _, cls, stage_words = max(h50)
+                    stage_basis = "the same figure in the sentence before"
+                    break
         date_words = year = ""
         for dm in DATE.finditer(after):
             if BULLET_SYM.search(after, 0, dm.start()):

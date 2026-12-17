@@ -517,5 +517,11 @@ class TestMendFortyNine(unittest.TestCase):  # session 26023, Part F's figures a
         self.assertEqual((r["8"]["parties"], r["8"]["x_whose"]), ("Florida Power & Light Co", "the company's"))
 
 
+class TestMendFifty(unittest.TestCase):  # session 26023, eye read 13 (K51)
+    def test_the_same_figure_in_the_sentence_before(self):  # Portland General's slides of 17 February 2026
+        r, _ = read(find("portland", "1.7 GW of additional incremental large load requests through 2028 and 2032 430 MW", filed="2026-02-17"))
+        self.assertEqual((r["430"]["status"], r["1.7"]["status"]), ("under agreement", "asked"))
+
+
 if __name__ == "__main__":
     unittest.main()

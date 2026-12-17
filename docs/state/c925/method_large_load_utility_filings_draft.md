@@ -206,8 +206,10 @@ load the regulator approved for a named customer is under agreement.
 - **Not a sum.** No figure is added to another: not across utilities, not across stages, not across quarters (Samuel's
   ruling of 14 October 2026). A parent's pipeline and its signed load are two rows; the same pipeline stated in four
   quarters is four rows, and the same sentence in a 10-Q and in the release beside it is two. Within one document, a
-  figure restated in a second sentence is a second row: 28 of the 989 figures restate, in another sentence, a row of the
-  same document with the same company and stage; 27 more repeat a chart's figure under another year, measure or quarter.
+  figure repeated with the same MW, stage, state and service date is one row. A repeat that differs in one of these is a
+  row of its own: of the 988 figures, 28 repeat a figure of the same document with the same company and stage but
+  another service date (13), another state (9) or both (6); 27 more, from the chart readers, repeat one under another
+  year or quarter. A figure with no stage of its own that the sentence before states with its stage takes that stage.
 - **Not one measure.** Each company names its own measure (a pipeline, letters of agreement, committed load, high
   probability load, studies), and one company changes its measure between quarters (Exelon named it five ways in
   eleven quarters). The class is a reading of words, not a common definition.
