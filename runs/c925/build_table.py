@@ -21,6 +21,7 @@ Nothing is summed. No request.
 Writes, in DIR (default runs/c925/table/): large_load_utility_filings.csv, coverage.csv, not_taken.csv.
 On the data machine, runs/c925/write_internal.sh builds, checks and copies the one table under the lock (row C925-2).
 """
+import collections
 import csv
 import datetime as dt
 import hashlib
@@ -230,6 +231,13 @@ def main():
         if not x.get("event_id"):
             x["event_id"] = "c925:" + hashlib.sha1("|".join([x["source_url"], x["x_measure_words"], x["x_value_as_written"], x.get("x_state", ""),
                                                               x.get("x_service_date_words", "")]).encode()).hexdigest()[:16]
+    # session 26019: a deck that prints the quarter before and the quarter can give one stage the same figure in both
+    # columns (PG&E's); the two rows differ only by x_period, which then joins the id of the later ones
+    used = collections.Counter()
+    for x in rows:
+        used[x["event_id"]] += 1
+        if used[x["event_id"]] > 1:
+            x["event_id"] = "c925:" + hashlib.sha1("|".join([x["event_id"], x.get("x_period", ""), str(used[x["event_id"]])]).encode()).hexdigest()[:16]
     # session 26005: a figure a document repeats (same MW, stage, state, date words and reader) is one row
     seen_fig, kept = set(), []
     for x in rows:
