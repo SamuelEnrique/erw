@@ -1,0 +1,48 @@
+# Chain 920, q1480: On how many days from 1 to 15 December 2026 did America's batteries (the lower 48) discharge more than on any day of the same span of 2025?
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:40:15Z
+# Careful: The ERW's battery daily cycle from EIA-930's hourly battery output for the lower 48 (EIA's US48 total): energy discharged each Eastern day, MWh. The table keeps only complete days that ended at least 48 hours before its run; 2026 holds 1 to 11 December (the missing days are named). EIA-930's battery output is what balancing authorities report.
+# storage_daily_cycle: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# storage_daily_cycle: Retrieved: 20261216T083421Z (UTC) by warehouse/derived/storage_daily_cycle.py
+# storage_daily_cycle: Source: erw:storage_daily_cycle ERW derived table, storage method (docs/methods/storage.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage.md
+table,entity,variable,ts_utc,value,role,label
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-01T00:00:00Z,12092.0,"Lower 48's batteries: energy discharged, 2024-12-01 Eastern (MWh)",2024-12-01
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-09T00:00:00Z,13450.0,"Lower 48's batteries: energy discharged, 2024-12-09 Eastern (MWh)",2024-12-09
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-13T00:00:00Z,14226.0,"Lower 48's batteries: energy discharged, 2024-12-13 Eastern (MWh)",2024-12-13
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-09T00:00:00Z,34187.0,"Lower 48's batteries: energy discharged, 2025-12-09 Eastern (MWh)",2025-12-09
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-07T00:00:00Z,13713.0,"Lower 48's batteries: energy discharged, 2024-12-07 Eastern (MWh)",2024-12-07
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-12T00:00:00Z,14568.0,"Lower 48's batteries: energy discharged, 2024-12-12 Eastern (MWh)",2024-12-12
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-03T00:00:00Z,13307.0,"Lower 48's batteries: energy discharged, 2024-12-03 Eastern (MWh)",2024-12-03
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-02T00:00:00Z,17219.0,"Lower 48's batteries: energy discharged, 2024-12-02 Eastern (MWh)",2024-12-02
+storage_daily_cycle,eia930:US48,mwh_discharged,2026-12-02T00:00:00Z,36130.0,"Lower 48's batteries: energy discharged, 2026-12-02 Eastern (MWh)",2026-12-02
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-05T00:00:00Z,8743.0,"Lower 48's batteries: energy discharged, 2024-12-05 Eastern (MWh)",2024-12-05
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-07T00:00:00Z,33005.0,"Lower 48's batteries: energy discharged, 2025-12-07 Eastern (MWh)",2025-12-07
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-12T00:00:00Z,35444.0,"Lower 48's batteries: energy discharged, 2025-12-12 Eastern (MWh)",2025-12-12
+storage_daily_cycle,eia930:US48,mwh_discharged,2026-12-04T00:00:00Z,54950.0,"Lower 48's batteries: energy discharged, 2026-12-04 Eastern (MWh)",2026-12-04
+storage_daily_cycle,eia930:US48,mwh_discharged,2026-12-08T00:00:00Z,55685.0,"Lower 48's batteries: energy discharged, 2026-12-08 Eastern (MWh)",2026-12-08
+storage_daily_cycle,eia930:US48,mwh_discharged,2026-12-05T00:00:00Z,36716.0,"Lower 48's batteries: energy discharged, 2026-12-05 Eastern (MWh)",2026-12-05
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-04T00:00:00Z,30042.0,"Lower 48's batteries: energy discharged, 2025-12-04 Eastern (MWh)",2025-12-04
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-13T00:00:00Z,34408.0,"Lower 48's batteries: energy discharged, 2025-12-13 Eastern (MWh)",2025-12-13
+storage_daily_cycle,eia930:US48,mwh_discharged,2026-12-03T00:00:00Z,49929.0,"Lower 48's batteries: energy discharged, 2026-12-03 Eastern (MWh)",2026-12-03
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-04T00:00:00Z,16553.0,"Lower 48's batteries: energy discharged, 2024-12-04 Eastern (MWh)",2024-12-04
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-05T00:00:00Z,16838.0,"Lower 48's batteries: energy discharged, 2025-12-05 Eastern (MWh)",2025-12-05
+storage_daily_cycle,eia930:US48,mwh_discharged,2026-12-10T00:00:00Z,57520.0,"Lower 48's batteries: energy discharged, 2026-12-10 Eastern (MWh)",2026-12-10
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-11T00:00:00Z,32180.0,"Lower 48's batteries: energy discharged, 2025-12-11 Eastern (MWh)",2025-12-11
+storage_daily_cycle,eia930:US48,mwh_discharged,2026-12-01T00:00:00Z,50979.0,"Lower 48's batteries: energy discharged, 2026-12-01 Eastern (MWh)",2026-12-01
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-08T00:00:00Z,12360.0,"Lower 48's batteries: energy discharged, 2024-12-08 Eastern (MWh)",2024-12-08
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-10T00:00:00Z,34565.0,"Lower 48's batteries: energy discharged, 2025-12-10 Eastern (MWh)",2025-12-10
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-14T00:00:00Z,15022.0,"Lower 48's batteries: energy discharged, 2024-12-14 Eastern (MWh)",2024-12-14
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-03T00:00:00Z,30958.0,"Lower 48's batteries: energy discharged, 2025-12-03 Eastern (MWh)",2025-12-03
+storage_daily_cycle,eia930:US48,mwh_discharged,2026-12-06T00:00:00Z,38937.0,"Lower 48's batteries: energy discharged, 2026-12-06 Eastern (MWh)",2026-12-06
+storage_daily_cycle,eia930:US48,mwh_discharged,2026-12-09T00:00:00Z,47945.0,"Lower 48's batteries: energy discharged, 2026-12-09 Eastern (MWh)",2026-12-09
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-15T00:00:00Z,11859.0,"Lower 48's batteries: energy discharged, 2024-12-15 Eastern (MWh)",2024-12-15
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-06T00:00:00Z,35778.0,"Lower 48's batteries: energy discharged, 2025-12-06 Eastern (MWh)",2025-12-06
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-06T00:00:00Z,12321.0,"Lower 48's batteries: energy discharged, 2024-12-06 Eastern (MWh)",2024-12-06
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-02T00:00:00Z,30350.0,"Lower 48's batteries: energy discharged, 2025-12-02 Eastern (MWh)",2025-12-02
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-14T00:00:00Z,34163.0,"Lower 48's batteries: energy discharged, 2025-12-14 Eastern (MWh)",2025-12-14
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-15T00:00:00Z,25722.0,"Lower 48's batteries: energy discharged, 2025-12-15 Eastern (MWh)",2025-12-15
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-10T00:00:00Z,12209.0,"Lower 48's batteries: energy discharged, 2024-12-10 Eastern (MWh)",2024-12-10
+storage_daily_cycle,eia930:US48,mwh_discharged,2024-12-11T00:00:00Z,12910.0,"Lower 48's batteries: energy discharged, 2024-12-11 Eastern (MWh)",2024-12-11
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-01T00:00:00Z,39410.0,"Lower 48's batteries: energy discharged, 2025-12-01 Eastern (MWh)",2025-12-01
+storage_daily_cycle,eia930:US48,mwh_discharged,2025-12-08T00:00:00Z,36108.0,"Lower 48's batteries: energy discharged, 2025-12-08 Eastern (MWh)",2025-12-08
+storage_daily_cycle,eia930:US48,mwh_discharged,2026-12-07T00:00:00Z,65896.0,"Lower 48's batteries: energy discharged, 2026-12-07 Eastern (MWh)",2026-12-07
+storage_daily_cycle,eia930:US48,mwh_discharged,2026-12-11T00:00:00Z,41790.0,"Lower 48's batteries: energy discharged, 2026-12-11 Eastern (MWh)",2026-12-11

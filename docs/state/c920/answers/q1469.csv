@@ -1,0 +1,149 @@
+# Chain 920, q1469: In how many of EIA's sub-regions did average demand grow 10% or more from 2019 to 2025, and which grew the most?
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:40:15Z
+# Careful: The ERW's sub-region demand growth from EIA-930's hourly sub-region demand: each sub-region's average demand over the hours EIA gives in the year, MW. A sub-region counts when its 2025 average is 10% or more above its 2019 average; sub-regions without both years are left out. The names are EIA's, as the table gives them.
+# subregion_demand_growth: Retrieved: 20261105T220629Z (UTC), computed from the tables held; no request was made.
+# subregion_demand_growth: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion
+# subregion_demand_growth: File holds 3918 rows, one snapshot; the previous file held 3918 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+subregion_demand_growth,eia930_subba:CISO:PGAE,avg_mw,2019-01-01T00:00:00Z,10853.2964,"Pacific Gas and Electric (California Independent System Operator): average demand, 2019 (MW)",eia930_subba:CISO:PGAE 2019
+subregion_demand_growth,eia930_subba:CISO:PGAE,avg_mw,2025-01-01T00:00:00Z,11042.2094,"Pacific Gas and Electric (California Independent System Operator): average demand, 2025 (MW)",eia930_subba:CISO:PGAE 2025
+subregion_demand_growth,eia930_subba:CISO:SCE,avg_mw,2019-01-01T00:00:00Z,11464.7939,"Southern California Edison (California Independent System Operator): average demand, 2019 (MW)",eia930_subba:CISO:SCE 2019
+subregion_demand_growth,eia930_subba:CISO:SCE,avg_mw,2025-01-01T00:00:00Z,12288.6231,"Southern California Edison (California Independent System Operator): average demand, 2025 (MW)",eia930_subba:CISO:SCE 2025
+subregion_demand_growth,eia930_subba:CISO:SDGE,avg_mw,2019-01-01T00:00:00Z,2096.0252,"San Diego Gas and Electric (California Independent System Operator): average demand, 2019 (MW)",eia930_subba:CISO:SDGE 2019
+subregion_demand_growth,eia930_subba:CISO:SDGE,avg_mw,2025-01-01T00:00:00Z,2171.5488,"San Diego Gas and Electric (California Independent System Operator): average demand, 2025 (MW)",eia930_subba:CISO:SDGE 2025
+subregion_demand_growth,eia930_subba:ISNE:4001,avg_mw,2019-01-01T00:00:00Z,1296.1846,"Maine (ISO New England): average demand, 2019 (MW)",eia930_subba:ISNE:4001 2019
+subregion_demand_growth,eia930_subba:ISNE:4001,avg_mw,2025-01-01T00:00:00Z,1238.1905,"Maine (ISO New England): average demand, 2025 (MW)",eia930_subba:ISNE:4001 2025
+subregion_demand_growth,eia930_subba:ISNE:4002,avg_mw,2019-01-01T00:00:00Z,1289.3215,"New Hampshire (ISO New England): average demand, 2019 (MW)",eia930_subba:ISNE:4002 2019
+subregion_demand_growth,eia930_subba:ISNE:4002,avg_mw,2025-01-01T00:00:00Z,1319.051,"New Hampshire (ISO New England): average demand, 2025 (MW)",eia930_subba:ISNE:4002 2025
+subregion_demand_growth,eia930_subba:ISNE:4003,avg_mw,2019-01-01T00:00:00Z,585.7669,"Vermont (ISO New England): average demand, 2019 (MW)",eia930_subba:ISNE:4003 2019
+subregion_demand_growth,eia930_subba:ISNE:4003,avg_mw,2025-01-01T00:00:00Z,559.5485,"Vermont (ISO New England): average demand, 2025 (MW)",eia930_subba:ISNE:4003 2025
+subregion_demand_growth,eia930_subba:ISNE:4004,avg_mw,2019-01-01T00:00:00Z,3231.971,"Connecticut (ISO New England): average demand, 2019 (MW)",eia930_subba:ISNE:4004 2019
+subregion_demand_growth,eia930_subba:ISNE:4004,avg_mw,2025-01-01T00:00:00Z,3084.0419,"Connecticut (ISO New England): average demand, 2025 (MW)",eia930_subba:ISNE:4004 2025
+subregion_demand_growth,eia930_subba:ISNE:4005,avg_mw,2019-01-01T00:00:00Z,881.4006,"Rhode Island (ISO New England): average demand, 2019 (MW)",eia930_subba:ISNE:4005 2019
+subregion_demand_growth,eia930_subba:ISNE:4005,avg_mw,2025-01-01T00:00:00Z,877.1255,"Rhode Island (ISO New England): average demand, 2025 (MW)",eia930_subba:ISNE:4005 2025
+subregion_demand_growth,eia930_subba:ISNE:4006,avg_mw,2019-01-01T00:00:00Z,1572.6557,"Southeast Mass. (ISO New England): average demand, 2019 (MW)",eia930_subba:ISNE:4006 2019
+subregion_demand_growth,eia930_subba:ISNE:4006,avg_mw,2025-01-01T00:00:00Z,1593.3779,"Southeast Mass. (ISO New England): average demand, 2025 (MW)",eia930_subba:ISNE:4006 2025
+subregion_demand_growth,eia930_subba:ISNE:4007,avg_mw,2019-01-01T00:00:00Z,1820.7224,"Western/Central Mass. (ISO New England): average demand, 2019 (MW)",eia930_subba:ISNE:4007 2019
+subregion_demand_growth,eia930_subba:ISNE:4007,avg_mw,2025-01-01T00:00:00Z,1822.9446,"Western/Central Mass. (ISO New England): average demand, 2025 (MW)",eia930_subba:ISNE:4007 2025
+subregion_demand_growth,eia930_subba:ISNE:4008,avg_mw,2019-01-01T00:00:00Z,2704.0773,"Northeast Mass. (ISO New England): average demand, 2019 (MW)",eia930_subba:ISNE:4008 2019
+subregion_demand_growth,eia930_subba:ISNE:4008,avg_mw,2025-01-01T00:00:00Z,2709.8635,"Northeast Mass. (ISO New England): average demand, 2025 (MW)",eia930_subba:ISNE:4008 2025
+subregion_demand_growth,eia930_subba:MISO:0001,avg_mw,2019-01-01T00:00:00Z,10712.395,"Zone 1 (Midcontinent Independent System Operator, Inc.): average demand, 2019 (MW)",eia930_subba:MISO:0001 2019
+subregion_demand_growth,eia930_subba:MISO:0001,avg_mw,2025-01-01T00:00:00Z,11008.7255,"Zone 1 (Midcontinent Independent System Operator, Inc.): average demand, 2025 (MW)",eia930_subba:MISO:0001 2025
+subregion_demand_growth,eia930_subba:MISO:0004,avg_mw,2019-01-01T00:00:00Z,5470.6005,"Zone 4 (Midcontinent Independent System Operator, Inc.): average demand, 2019 (MW)",eia930_subba:MISO:0004 2019
+subregion_demand_growth,eia930_subba:MISO:0004,avg_mw,2025-01-01T00:00:00Z,4968.5105,"Zone 4 (Midcontinent Independent System Operator, Inc.): average demand, 2025 (MW)",eia930_subba:MISO:0004 2025
+subregion_demand_growth,eia930_subba:MISO:0006,avg_mw,2019-01-01T00:00:00Z,10443.3063,"Zone 6 (Midcontinent Independent System Operator, Inc.): average demand, 2019 (MW)",eia930_subba:MISO:0006 2019
+subregion_demand_growth,eia930_subba:MISO:0006,avg_mw,2025-01-01T00:00:00Z,10251.5693,"Zone 6 (Midcontinent Independent System Operator, Inc.): average demand, 2025 (MW)",eia930_subba:MISO:0006 2025
+subregion_demand_growth,eia930_subba:MISO:0027,avg_mw,2019-01-01T00:00:00Z,18205.9832,"Zones 2 and 7 (Midcontinent Independent System Operator, Inc.): average demand, 2019 (MW)",eia930_subba:MISO:0027 2019
+subregion_demand_growth,eia930_subba:MISO:0027,avg_mw,2025-01-01T00:00:00Z,18127.6778,"Zones 2 and 7 (Midcontinent Independent System Operator, Inc.): average demand, 2025 (MW)",eia930_subba:MISO:0027 2025
+subregion_demand_growth,eia930_subba:MISO:0035,avg_mw,2019-01-01T00:00:00Z,9888.9131,"Zones 3 and 5 (Midcontinent Independent System Operator, Inc.): average demand, 2019 (MW)",eia930_subba:MISO:0035 2019
+subregion_demand_growth,eia930_subba:MISO:0035,avg_mw,2025-01-01T00:00:00Z,10561.6234,"Zones 3 and 5 (Midcontinent Independent System Operator, Inc.): average demand, 2025 (MW)",eia930_subba:MISO:0035 2025
+subregion_demand_growth,eia930_subba:MISO:8910,avg_mw,2019-01-01T00:00:00Z,19367.1525,"Zones 8, 9, and 10 (Midcontinent Independent System Operator, Inc.): average demand, 2019 (MW)",eia930_subba:MISO:8910 2019
+subregion_demand_growth,eia930_subba:MISO:8910,avg_mw,2025-01-01T00:00:00Z,20408.8105,"Zones 8, 9, and 10 (Midcontinent Independent System Operator, Inc.): average demand, 2025 (MW)",eia930_subba:MISO:8910 2025
+subregion_demand_growth,eia930_subba:NYIS:ZONA,avg_mw,2019-01-01T00:00:00Z,1697.2569,"West (New York Independent System Operator): average demand, 2019 (MW)",eia930_subba:NYIS:ZONA 2019
+subregion_demand_growth,eia930_subba:NYIS:ZONA,avg_mw,2025-01-01T00:00:00Z,1729.9751,"West (New York Independent System Operator): average demand, 2025 (MW)",eia930_subba:NYIS:ZONA 2025
+subregion_demand_growth,eia930_subba:NYIS:ZONB,avg_mw,2019-01-01T00:00:00Z,1108.5636,"Genesee (New York Independent System Operator): average demand, 2019 (MW)",eia930_subba:NYIS:ZONB 2019
+subregion_demand_growth,eia930_subba:NYIS:ZONB,avg_mw,2025-01-01T00:00:00Z,1069.7159,"Genesee (New York Independent System Operator): average demand, 2025 (MW)",eia930_subba:NYIS:ZONB 2025
+subregion_demand_growth,eia930_subba:NYIS:ZONC,avg_mw,2019-01-01T00:00:00Z,1804.2661,"Central (New York Independent System Operator): average demand, 2019 (MW)",eia930_subba:NYIS:ZONC 2019
+subregion_demand_growth,eia930_subba:NYIS:ZONC,avg_mw,2025-01-01T00:00:00Z,1684.1354,"Central (New York Independent System Operator): average demand, 2025 (MW)",eia930_subba:NYIS:ZONC 2025
+subregion_demand_growth,eia930_subba:NYIS:ZOND,avg_mw,2019-01-01T00:00:00Z,550.4039,"North (New York Independent System Operator): average demand, 2019 (MW)",eia930_subba:NYIS:ZOND 2019
+subregion_demand_growth,eia930_subba:NYIS:ZOND,avg_mw,2025-01-01T00:00:00Z,600.6632,"North (New York Independent System Operator): average demand, 2025 (MW)",eia930_subba:NYIS:ZOND 2025
+subregion_demand_growth,eia930_subba:NYIS:ZONE,avg_mw,2019-01-01T00:00:00Z,897.7363,"Mohawk Valley (New York Independent System Operator): average demand, 2019 (MW)",eia930_subba:NYIS:ZONE 2019
+subregion_demand_growth,eia930_subba:NYIS:ZONE,avg_mw,2025-01-01T00:00:00Z,834.2837,"Mohawk Valley (New York Independent System Operator): average demand, 2025 (MW)",eia930_subba:NYIS:ZONE 2025
+subregion_demand_growth,eia930_subba:NYIS:ZONF,avg_mw,2019-01-01T00:00:00Z,1349.9302,"Capital (New York Independent System Operator): average demand, 2019 (MW)",eia930_subba:NYIS:ZONF 2019
+subregion_demand_growth,eia930_subba:NYIS:ZONF,avg_mw,2025-01-01T00:00:00Z,1322.3534,"Capital (New York Independent System Operator): average demand, 2025 (MW)",eia930_subba:NYIS:ZONF 2025
+subregion_demand_growth,eia930_subba:NYIS:ZONG,avg_mw,2019-01-01T00:00:00Z,1092.5031,"Hudson Valley (New York Independent System Operator): average demand, 2019 (MW)",eia930_subba:NYIS:ZONG 2019
+subregion_demand_growth,eia930_subba:NYIS:ZONG,avg_mw,2025-01-01T00:00:00Z,1085.2136,"Hudson Valley (New York Independent System Operator): average demand, 2025 (MW)",eia930_subba:NYIS:ZONG 2025
+subregion_demand_growth,eia930_subba:NYIS:ZONH,avg_mw,2019-01-01T00:00:00Z,321.0465,"Millwood (New York Independent System Operator): average demand, 2019 (MW)",eia930_subba:NYIS:ZONH 2019
+subregion_demand_growth,eia930_subba:NYIS:ZONH,avg_mw,2025-01-01T00:00:00Z,307.3398,"Millwood (New York Independent System Operator): average demand, 2025 (MW)",eia930_subba:NYIS:ZONH 2025
+subregion_demand_growth,eia930_subba:NYIS:ZONI,avg_mw,2019-01-01T00:00:00Z,681.7584,"Dunwoodie (New York Independent System Operator): average demand, 2019 (MW)",eia930_subba:NYIS:ZONI 2019
+subregion_demand_growth,eia930_subba:NYIS:ZONI,avg_mw,2025-01-01T00:00:00Z,667.5883,"Dunwoodie (New York Independent System Operator): average demand, 2025 (MW)",eia930_subba:NYIS:ZONI 2025
+subregion_demand_growth,eia930_subba:NYIS:ZONJ,avg_mw,2019-01-01T00:00:00Z,5936.1085,"New York City (New York Independent System Operator): average demand, 2019 (MW)",eia930_subba:NYIS:ZONJ 2019
+subregion_demand_growth,eia930_subba:NYIS:ZONJ,avg_mw,2025-01-01T00:00:00Z,5718.4173,"New York City (New York Independent System Operator): average demand, 2025 (MW)",eia930_subba:NYIS:ZONJ 2025
+subregion_demand_growth,eia930_subba:NYIS:ZONK,avg_mw,2019-01-01T00:00:00Z,2344.9204,"Long Island (New York Independent System Operator): average demand, 2019 (MW)",eia930_subba:NYIS:ZONK 2019
+subregion_demand_growth,eia930_subba:NYIS:ZONK,avg_mw,2025-01-01T00:00:00Z,2277.2815,"Long Island (New York Independent System Operator): average demand, 2025 (MW)",eia930_subba:NYIS:ZONK 2025
+subregion_demand_growth,eia930_subba:PJM:AE,avg_mw,2019-01-01T00:00:00Z,1232.4915,"Atlantic Electric zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:AE 2019
+subregion_demand_growth,eia930_subba:PJM:AE,avg_mw,2025-01-01T00:00:00Z,1144.5864,"Atlantic Electric zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:AE 2025
+subregion_demand_growth,eia930_subba:PJM:AEP,avg_mw,2019-01-01T00:00:00Z,14747.5135,"American Electric Power zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:AEP 2019
+subregion_demand_growth,eia930_subba:PJM:AEP,avg_mw,2025-01-01T00:00:00Z,16106.2802,"American Electric Power zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:AEP 2025
+subregion_demand_growth,eia930_subba:PJM:AP,avg_mw,2019-01-01T00:00:00Z,5863.5388,"Allegheny Power zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:AP 2019
+subregion_demand_growth,eia930_subba:PJM:AP,avg_mw,2025-01-01T00:00:00Z,5793.9841,"Allegheny Power zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:AP 2025
+subregion_demand_growth,eia930_subba:PJM:ATSI,avg_mw,2019-01-01T00:00:00Z,7616.7051,"American Transmission Systems, Inc. zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:ATSI 2019
+subregion_demand_growth,eia930_subba:PJM:ATSI,avg_mw,2025-01-01T00:00:00Z,7805.9618,"American Transmission Systems, Inc. zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:ATSI 2025
+subregion_demand_growth,eia930_subba:PJM:BC,avg_mw,2019-01-01T00:00:00Z,3590.0959,"Baltimore Gas & Electric zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:BC 2019
+subregion_demand_growth,eia930_subba:PJM:BC,avg_mw,2025-01-01T00:00:00Z,3486.1004,"Baltimore Gas & Electric zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:BC 2025
+subregion_demand_growth,eia930_subba:PJM:CE,avg_mw,2019-01-01T00:00:00Z,11077.6041,"Commonwealth Edison zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:CE 2019
+subregion_demand_growth,eia930_subba:PJM:CE,avg_mw,2025-01-01T00:00:00Z,10955.3215,"Commonwealth Edison zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:CE 2025
+subregion_demand_growth,eia930_subba:PJM:DAY,avg_mw,2019-01-01T00:00:00Z,2021.6851,"Dayton Power & Light zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:DAY 2019
+subregion_demand_growth,eia930_subba:PJM:DAY,avg_mw,2025-01-01T00:00:00Z,2043.1937,"Dayton Power & Light zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:DAY 2025
+subregion_demand_growth,eia930_subba:PJM:DEOK,avg_mw,2019-01-01T00:00:00Z,3091.5217,"Duke Energy Ohio/Kentucky zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:DEOK 2019
+subregion_demand_growth,eia930_subba:PJM:DEOK,avg_mw,2025-01-01T00:00:00Z,3055.4978,"Duke Energy Ohio/Kentucky zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:DEOK 2025
+subregion_demand_growth,eia930_subba:PJM:DOM,avg_mw,2019-01-01T00:00:00Z,11686.6127,"Dominion Virginia Power zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:DOM 2019
+subregion_demand_growth,eia930_subba:PJM:DOM,avg_mw,2025-01-01T00:00:00Z,15401.8638,"Dominion Virginia Power zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:DOM 2025
+subregion_demand_growth,eia930_subba:PJM:DPL,avg_mw,2019-01-01T00:00:00Z,2189.0235,"Delmarva Power & Light zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:DPL 2019
+subregion_demand_growth,eia930_subba:PJM:DPL,avg_mw,2025-01-01T00:00:00Z,2123.8702,"Delmarva Power & Light zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:DPL 2025
+subregion_demand_growth,eia930_subba:PJM:DUQ,avg_mw,2019-01-01T00:00:00Z,1542.8184,"Duquesne Lighting Company zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:DUQ 2019
+subregion_demand_growth,eia930_subba:PJM:DUQ,avg_mw,2025-01-01T00:00:00Z,1496.0837,"Duquesne Lighting Company zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:DUQ 2025
+subregion_demand_growth,eia930_subba:PJM:EKPC,avg_mw,2019-01-01T00:00:00Z,1512.4367,"East Kentucky Power Cooperative zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:EKPC 2019
+subregion_demand_growth,eia930_subba:PJM:EKPC,avg_mw,2025-01-01T00:00:00Z,1679.2068,"East Kentucky Power Cooperative zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:EKPC 2025
+subregion_demand_growth,eia930_subba:PJM:JC,avg_mw,2019-01-01T00:00:00Z,2560.5154,"Jersey Central Power & Light zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:JC 2019
+subregion_demand_growth,eia930_subba:PJM:JC,avg_mw,2025-01-01T00:00:00Z,2540.7045,"Jersey Central Power & Light zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:JC 2025
+subregion_demand_growth,eia930_subba:PJM:ME,avg_mw,2019-01-01T00:00:00Z,1799.3426,"Metropolitan Edison zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:ME 2019
+subregion_demand_growth,eia930_subba:PJM:ME,avg_mw,2025-01-01T00:00:00Z,1791.274,"Metropolitan Edison zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:ME 2025
+subregion_demand_growth,eia930_subba:PJM:PE,avg_mw,2019-01-01T00:00:00Z,4550.7391,"PECO Energy zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:PE 2019
+subregion_demand_growth,eia930_subba:PJM:PE,avg_mw,2025-01-01T00:00:00Z,4455.7268,"PECO Energy zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:PE 2025
+subregion_demand_growth,eia930_subba:PJM:PEP,avg_mw,2019-01-01T00:00:00Z,3474.2883,"Potomac Electric Power zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:PEP 2019
+subregion_demand_growth,eia930_subba:PJM:PEP,avg_mw,2025-01-01T00:00:00Z,3298.5447,"Potomac Electric Power zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:PEP 2025
+subregion_demand_growth,eia930_subba:PJM:PL,avg_mw,2019-01-01T00:00:00Z,4688.6923,"Pennsylvania Power & Light zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:PL 2019
+subregion_demand_growth,eia930_subba:PJM:PL,avg_mw,2025-01-01T00:00:00Z,4790.8469,"Pennsylvania Power & Light zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:PL 2025
+subregion_demand_growth,eia930_subba:PJM:PN,avg_mw,2019-01-01T00:00:00Z,1982.0035,"Pennsylvania Electric zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:PN 2019
+subregion_demand_growth,eia930_subba:PJM:PN,avg_mw,2025-01-01T00:00:00Z,1945.6552,"Pennsylvania Electric zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:PN 2025
+subregion_demand_growth,eia930_subba:PJM:PS,avg_mw,2019-01-01T00:00:00Z,4921.7541,"Public Service Electric & Gas zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:PS 2019
+subregion_demand_growth,eia930_subba:PJM:PS,avg_mw,2025-01-01T00:00:00Z,4881.2474,"Public Service Electric & Gas zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:PS 2025
+subregion_demand_growth,eia930_subba:PJM:RECO,avg_mw,2019-01-01T00:00:00Z,150.7338,"Rockland Electric (East) zone (PJM Interconnection, LLC): average demand, 2019 (MW)",eia930_subba:PJM:RECO 2019
+subregion_demand_growth,eia930_subba:PJM:RECO,avg_mw,2025-01-01T00:00:00Z,172.143,"Rockland Electric (East) zone (PJM Interconnection, LLC): average demand, 2025 (MW)",eia930_subba:PJM:RECO 2025
+subregion_demand_growth,eia930_subba:PNM:Frep,avg_mw,2019-01-01T00:00:00Z,76.3175,"Freeport (Public Service Company of New Mexico): average demand, 2019 (MW)",eia930_subba:PNM:Frep 2019
+subregion_demand_growth,eia930_subba:PNM:Frep,avg_mw,2025-01-01T00:00:00Z,49.3393,"Freeport (Public Service Company of New Mexico): average demand, 2025 (MW)",eia930_subba:PNM:Frep 2025
+subregion_demand_growth,eia930_subba:PNM:Jica,avg_mw,2019-01-01T00:00:00Z,2.7105,"Jicarilla Apache Nation (Public Service Company of New Mexico): average demand, 2019 (MW)",eia930_subba:PNM:Jica 2019
+subregion_demand_growth,eia930_subba:PNM:Jica,avg_mw,2025-01-01T00:00:00Z,2.2985,"Jicarilla Apache Nation (Public Service Company of New Mexico): average demand, 2025 (MW)",eia930_subba:PNM:Jica 2025
+subregion_demand_growth,eia930_subba:PNM:KAFB,avg_mw,2019-01-01T00:00:00Z,49.5003,"Kirtland Air Force Base (Public Service Company of New Mexico): average demand, 2019 (MW)",eia930_subba:PNM:KAFB 2019
+subregion_demand_growth,eia930_subba:PNM:KAFB,avg_mw,2025-01-01T00:00:00Z,52.8816,"Kirtland Air Force Base (Public Service Company of New Mexico): average demand, 2025 (MW)",eia930_subba:PNM:KAFB 2025
+subregion_demand_growth,eia930_subba:PNM:LAC,avg_mw,2019-01-01T00:00:00Z,63.4824,"Los Alamos County (Public Service Company of New Mexico): average demand, 2019 (MW)",eia930_subba:PNM:LAC 2019
+subregion_demand_growth,eia930_subba:PNM:LAC,avg_mw,2025-01-01T00:00:00Z,60.304,"Los Alamos County (Public Service Company of New Mexico): average demand, 2025 (MW)",eia930_subba:PNM:LAC 2025
+subregion_demand_growth,eia930_subba:PNM:PNM,avg_mw,2019-01-01T00:00:00Z,1038.692,"PNM System Firm Load (Public Service Company of New Mexico): average demand, 2019 (MW)",eia930_subba:PNM:PNM 2019
+subregion_demand_growth,eia930_subba:PNM:PNM,avg_mw,2025-01-01T00:00:00Z,1172.5295,"PNM System Firm Load (Public Service Company of New Mexico): average demand, 2025 (MW)",eia930_subba:PNM:PNM 2025
+subregion_demand_growth,eia930_subba:PNM:TSGT,avg_mw,2019-01-01T00:00:00Z,304.6685,"Tri-State Generation and Transmission (Public Service Company of New Mexico): average demand, 2019 (MW)",eia930_subba:PNM:TSGT 2019
+subregion_demand_growth,eia930_subba:PNM:TSGT,avg_mw,2025-01-01T00:00:00Z,276.2569,"Tri-State Generation and Transmission (Public Service Company of New Mexico): average demand, 2025 (MW)",eia930_subba:PNM:TSGT 2025
+subregion_demand_growth,eia930_subba:SWPP:CSWS,avg_mw,2019-01-01T00:00:00Z,5531.8774,"AEPW American Electric Power West (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:CSWS 2019
+subregion_demand_growth,eia930_subba:SWPP:CSWS,avg_mw,2025-01-01T00:00:00Z,5709.0601,"AEPW American Electric Power West (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:CSWS 2025
+subregion_demand_growth,eia930_subba:SWPP:EDE,avg_mw,2019-01-01T00:00:00Z,609.3974,"Empire District Electric Company (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:EDE 2019
+subregion_demand_growth,eia930_subba:SWPP:EDE,avg_mw,2025-01-01T00:00:00Z,642.6697,"Empire District Electric Company (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:EDE 2025
+subregion_demand_growth,eia930_subba:SWPP:GRDA,avg_mw,2019-01-01T00:00:00Z,673.4911,"Grand River Dam Authority (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:GRDA 2019
+subregion_demand_growth,eia930_subba:SWPP:GRDA,avg_mw,2025-01-01T00:00:00Z,957.6224,"Grand River Dam Authority (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:GRDA 2025
+subregion_demand_growth,eia930_subba:SWPP:INDN,avg_mw,2019-01-01T00:00:00Z,120.0817,"Independence Power & Light (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:INDN 2019
+subregion_demand_growth,eia930_subba:SWPP:INDN,avg_mw,2025-01-01T00:00:00Z,116.0426,"Independence Power & Light (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:INDN 2025
+subregion_demand_growth,eia930_subba:SWPP:KACY,avg_mw,2019-01-01T00:00:00Z,281.9438,"Kansas City Board of Public Utilities (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:KACY 2019
+subregion_demand_growth,eia930_subba:SWPP:KACY,avg_mw,2025-01-01T00:00:00Z,265.9572,"Kansas City Board of Public Utilities (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:KACY 2025
+subregion_demand_growth,eia930_subba:SWPP:KCPL,avg_mw,2019-01-01T00:00:00Z,1889.3904,"Kansas City Power & Light (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:KCPL 2019
+subregion_demand_growth,eia930_subba:SWPP:KCPL,avg_mw,2025-01-01T00:00:00Z,1979.985,"Kansas City Power & Light (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:KCPL 2025
+subregion_demand_growth,eia930_subba:SWPP:LES,avg_mw,2019-01-01T00:00:00Z,394.0731,"Lincoln Electric System (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:LES 2019
+subregion_demand_growth,eia930_subba:SWPP:LES,avg_mw,2025-01-01T00:00:00Z,415.846,"Lincoln Electric System (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:LES 2025
+subregion_demand_growth,eia930_subba:SWPP:MPS,avg_mw,2019-01-01T00:00:00Z,1013.001,"KCP&L Greater Missouri Operations (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:MPS 2019
+subregion_demand_growth,eia930_subba:SWPP:MPS,avg_mw,2025-01-01T00:00:00Z,1091.1114,"KCP&L Greater Missouri Operations (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:MPS 2025
+subregion_demand_growth,eia930_subba:SWPP:NPPD,avg_mw,2019-01-01T00:00:00Z,1865.1907,"Nebraska Public Power District (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:NPPD 2019
+subregion_demand_growth,eia930_subba:SWPP:NPPD,avg_mw,2025-01-01T00:00:00Z,2176.9901,"Nebraska Public Power District (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:NPPD 2025
+subregion_demand_growth,eia930_subba:SWPP:OKGE,avg_mw,2019-01-01T00:00:00Z,3865.8542,"Oklahoma Gas and Electric Co. (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:OKGE 2019
+subregion_demand_growth,eia930_subba:SWPP:OKGE,avg_mw,2025-01-01T00:00:00Z,4645.0787,"Oklahoma Gas and Electric Co. (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:OKGE 2025
+subregion_demand_growth,eia930_subba:SWPP:OPPD,avg_mw,2019-01-01T00:00:00Z,1360.0375,"Omaha Public Power District (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:OPPD 2019
+subregion_demand_growth,eia930_subba:SWPP:OPPD,avg_mw,2025-01-01T00:00:00Z,1894.2341,"Omaha Public Power District (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:OPPD 2025
+subregion_demand_growth,eia930_subba:SWPP:SECI,avg_mw,2019-01-01T00:00:00Z,660.9938,"Sunflower Electric (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:SECI 2019
+subregion_demand_growth,eia930_subba:SWPP:SECI,avg_mw,2025-01-01T00:00:00Z,726.6288,"Sunflower Electric (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:SECI 2025
+subregion_demand_growth,eia930_subba:SWPP:SPRM,avg_mw,2019-01-01T00:00:00Z,379.9277,"City of Springfield (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:SPRM 2019
+subregion_demand_growth,eia930_subba:SWPP:SPRM,avg_mw,2025-01-01T00:00:00Z,389.4889,"City of Springfield (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:SPRM 2025
+subregion_demand_growth,eia930_subba:SWPP:SPS,avg_mw,2019-01-01T00:00:00Z,3868.5777,"Southwestern Public Service Company (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:SPS 2019
+subregion_demand_growth,eia930_subba:SWPP:SPS,avg_mw,2025-01-01T00:00:00Z,4305.9724,"Southwestern Public Service Company (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:SPS 2025
+subregion_demand_growth,eia930_subba:SWPP:WAUE,avg_mw,2019-01-01T00:00:00Z,3497.6252,"Western Area Power Upper Great Plains East (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:WAUE 2019
+subregion_demand_growth,eia930_subba:SWPP:WAUE,avg_mw,2025-01-01T00:00:00Z,4057.7127,"Western Area Power Upper Great Plains East (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:WAUE 2025
+subregion_demand_growth,eia930_subba:SWPP:WFEC,avg_mw,2019-01-01T00:00:00Z,1067.2669,"Western Farmers Electric Cooperative (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:WFEC 2019
+subregion_demand_growth,eia930_subba:SWPP:WFEC,avg_mw,2025-01-01T00:00:00Z,1139.4164,"Western Farmers Electric Cooperative (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:WFEC 2025
+subregion_demand_growth,eia930_subba:SWPP:WR,avg_mw,2019-01-01T00:00:00Z,3680.9548,"Westar Energy (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:WR 2019
+subregion_demand_growth,eia930_subba:SWPP:WR,avg_mw,2025-01-01T00:00:00Z,3689.8297,"Westar Energy (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:WR 2025

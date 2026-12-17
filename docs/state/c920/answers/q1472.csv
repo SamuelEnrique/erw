@@ -1,0 +1,37 @@
+# Chain 920, q1472: In which region did utility-scale solar avoid the most CO2 per MWh in 2023, against 2017?
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:40:15Z
+# Careful: EPA's AVERT v4.3: the CO2 a region's fossil plants avoid per MWh of utility-scale solar added, kg per MWh, from each year's hourly plant data. It is the plants solar's hours push down, not the average plant. The national figure is AVERT's own; the 14 regions are AVERT's.
+# epa_avert_co2_rates_annual: Retrieved: 20261214T104638Z (UTC) by warehouse/connectors/epa_avert.py; the workbook retrieved 2026-12-10T19:16:52Z, last modified 2024-04-12T15:27:39Z
+# epa_avert_co2_rates_annual: Source: epa:avert_rates U.S. Environmental Protection Agency, AVERT v4.3 Avoided Emission Rates 2017-2023 (April 2024), https://www.epa.gov/avert/avoided-emission-rates-generated-avert
+# epa_avert_co2_rates_annual: File holds 604 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+epa_avert_co2_rates_annual,avert:california,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,480.555456,"California: CO2 avoided per MWh of utility solar, 2017 (kg)",california 2017
+epa_avert_co2_rates_annual,avert:california,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,430.63707,"California: CO2 avoided per MWh of utility solar, 2023 (kg)",california 2023
+epa_avert_co2_rates_annual,avert:carolinas,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,759.892753,"the Carolinas: CO2 avoided per MWh of utility solar, 2017 (kg)",carolinas 2017
+epa_avert_co2_rates_annual,avert:carolinas,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,628.735396,"the Carolinas: CO2 avoided per MWh of utility solar, 2023 (kg)",carolinas 2023
+epa_avert_co2_rates_annual,avert:central,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,795.763827,"the Central region: CO2 avoided per MWh of utility solar, 2017 (kg)",central 2017
+epa_avert_co2_rates_annual,avert:central,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,735.32205,"the Central region: CO2 avoided per MWh of utility solar, 2023 (kg)",central 2023
+epa_avert_co2_rates_annual,avert:florida,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,521.766637,"Florida: CO2 avoided per MWh of utility solar, 2017 (kg)",florida 2017
+epa_avert_co2_rates_annual,avert:florida,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,453.408246,"Florida: CO2 avoided per MWh of utility solar, 2023 (kg)",florida 2023
+epa_avert_co2_rates_annual,avert:mid_atlantic,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,699.772799,"the Mid-Atlantic: CO2 avoided per MWh of utility solar, 2017 (kg)",mid_atlantic 2017
+epa_avert_co2_rates_annual,avert:mid_atlantic,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,587.614126,"the Mid-Atlantic: CO2 avoided per MWh of utility solar, 2023 (kg)",mid_atlantic 2023
+epa_avert_co2_rates_annual,avert:midwest,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,756.465011,"the Midwest: CO2 avoided per MWh of utility solar, 2017 (kg)",midwest 2017
+epa_avert_co2_rates_annual,avert:midwest,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,731.336935,"the Midwest: CO2 avoided per MWh of utility solar, 2023 (kg)",midwest 2023
+epa_avert_co2_rates_annual,avert:national,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,670.212608,"the nation: CO2 avoided per MWh of utility solar, 2017 (kg)",national 2017
+epa_avert_co2_rates_annual,avert:national,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,611.037044,"the nation: CO2 avoided per MWh of utility solar, 2023 (kg)",national 2023
+epa_avert_co2_rates_annual,avert:new_england,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,500.9643,"New England: CO2 avoided per MWh of utility solar, 2017 (kg)",new_england 2017
+epa_avert_co2_rates_annual,avert:new_england,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,455.076575,"New England: CO2 avoided per MWh of utility solar, 2023 (kg)",new_england 2023
+epa_avert_co2_rates_annual,avert:new_york,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,474.227129,"New York: CO2 avoided per MWh of utility solar, 2017 (kg)",new_york 2017
+epa_avert_co2_rates_annual,avert:new_york,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,450.319995,"New York: CO2 avoided per MWh of utility solar, 2023 (kg)",new_york 2023
+epa_avert_co2_rates_annual,avert:northwest,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,682.256551,"the Northwest: CO2 avoided per MWh of utility solar, 2017 (kg)",northwest 2017
+epa_avert_co2_rates_annual,avert:northwest,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,652.408599,"the Northwest: CO2 avoided per MWh of utility solar, 2023 (kg)",northwest 2023
+epa_avert_co2_rates_annual,avert:rocky_mountains,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,776.409259,"the Rocky Mountains: CO2 avoided per MWh of utility solar, 2017 (kg)",rocky_mountains 2017
+epa_avert_co2_rates_annual,avert:rocky_mountains,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,762.774616,"the Rocky Mountains: CO2 avoided per MWh of utility solar, 2023 (kg)",rocky_mountains 2023
+epa_avert_co2_rates_annual,avert:southeast,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,656.730699,"the Southeast: CO2 avoided per MWh of utility solar, 2017 (kg)",southeast 2017
+epa_avert_co2_rates_annual,avert:southeast,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,625.885036,"the Southeast: CO2 avoided per MWh of utility solar, 2023 (kg)",southeast 2023
+epa_avert_co2_rates_annual,avert:southwest,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,601.445437,"the Southwest: CO2 avoided per MWh of utility solar, 2017 (kg)",southwest 2017
+epa_avert_co2_rates_annual,avert:southwest,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,571.702395,"the Southwest: CO2 avoided per MWh of utility solar, 2023 (kg)",southwest 2023
+epa_avert_co2_rates_annual,avert:tennessee,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,643.03949,"Tennessee: CO2 avoided per MWh of utility solar, 2017 (kg)",tennessee 2017
+epa_avert_co2_rates_annual,avert:tennessee,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,586.328558,"Tennessee: CO2 avoided per MWh of utility solar, 2023 (kg)",tennessee 2023
+epa_avert_co2_rates_annual,avert:texas,co2_rate_avoided_utility_pv,2017-01-01T00:00:00Z,570.67705,"Texas: CO2 avoided per MWh of utility solar, 2017 (kg)",texas 2017
+epa_avert_co2_rates_annual,avert:texas,co2_rate_avoided_utility_pv,2023-01-01T00:00:00Z,564.804494,"Texas: CO2 avoided per MWh of utility solar, 2023 (kg)",texas 2023

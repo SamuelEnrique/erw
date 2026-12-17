@@ -1,0 +1,32 @@
+# Chain 920, q1474: What share of the coal shipped to America's power plants in 2024 went by railroad, and which origin shipped the most?
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:40:15Z
+# Careful: EIA's Annual Coal Distribution Report: domestic coal shipments to the electric power sector in 2024, short tons, by mode and by origin, the four quarters summed; the rows with a named origin and destination (EIA's U.S. (All States) rows, which hold the same total, are left out to count nothing twice).
+# eia_coal_distribution_quarterly: Retrieved: 20261023T125114Z (UTC) by warehouse/connectors/eia_coal_distribution.py; the workbooks retrieved 2026-10-23T12:47:50Z, last modified 2025-10-30T13:23:20Z
+# eia_coal_distribution_quarterly: Source: eia:coal_distribution U.S. Energy Information Administration, Annual Coal Distribution Report (domestic distribution by origin and by destination state), https://www.eia.gov/coal/distribution/annual/
+# eia_coal_distribution_quarterly: File holds 1207 rows, one snapshot; the previous file held 1207 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_coal_distribution_quarterly,eia_coal_flow:mode:Railroad,shipments,2024-01-01T00:00:00Z,257211601.0,"Coal to the electric power sector by Railroad, 2024 (short tons)",Railroad
+eia_coal_distribution_quarterly,eia_coal_flow:mode:River,shipments,2024-01-01T00:00:00Z,40353667.0,"Coal to the electric power sector by River, 2024 (short tons)",River
+eia_coal_distribution_quarterly,eia_coal_flow:mode:Tidewater Piers,shipments,2024-01-01T00:00:00Z,184814.0,"Coal to the electric power sector by Tidewater Piers, 2024 (short tons)",Tidewater Piers
+eia_coal_distribution_quarterly,eia_coal_flow:mode:Tramway and Conveyor,shipments,2024-01-01T00:00:00Z,33710048.0,"Coal to the electric power sector by Tramway and Conveyor, 2024 (short tons)",Tramway and Conveyor
+eia_coal_distribution_quarterly,eia_coal_flow:mode:Truck,shipments,2024-01-01T00:00:00Z,25079044.0,"Coal to the electric power sector by Truck, 2024 (short tons)",Truck
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Alabama,shipments,2024-01-01T00:00:00Z,773618.0,"Coal to the electric power sector from Alabama, 2024 (short tons)",Alabama
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Alaska,shipments,2024-01-01T00:00:00Z,321416.0,"Coal to the electric power sector from Alaska, 2024 (short tons)",Alaska
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Colorado,shipments,2024-01-01T00:00:00Z,6793115.0,"Coal to the electric power sector from Colorado, 2024 (short tons)",Colorado
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Illinois,shipments,2024-01-01T00:00:00Z,23578932.0,"Coal to the electric power sector from Illinois, 2024 (short tons)",Illinois
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Indiana,shipments,2024-01-01T00:00:00Z,15101911.0,"Coal to the electric power sector from Indiana, 2024 (short tons)",Indiana
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Kentucky (East),shipments,2024-01-01T00:00:00Z,3944508.0,"Coal to the electric power sector from Kentucky (East), 2024 (short tons)",Kentucky (East)
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Kentucky (West),shipments,2024-01-01T00:00:00Z,14189404.0,"Coal to the electric power sector from Kentucky (West), 2024 (short tons)",Kentucky (West)
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Maryland,shipments,2024-01-01T00:00:00Z,323574.0,"Coal to the electric power sector from Maryland, 2024 (short tons)",Maryland
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Mississippi,shipments,2024-01-01T00:00:00Z,1867414.0,"Coal to the electric power sector from Mississippi, 2024 (short tons)",Mississippi
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Montana,shipments,2024-01-01T00:00:00Z,13003275.0,"Coal to the electric power sector from Montana, 2024 (short tons)",Montana
+eia_coal_distribution_quarterly,eia_coal_flow:origin:New Mexico,shipments,2024-01-01T00:00:00Z,7032162.0,"Coal to the electric power sector from New Mexico, 2024 (short tons)",New Mexico
+eia_coal_distribution_quarterly,eia_coal_flow:origin:North Dakota,shipments,2024-01-01T00:00:00Z,20498483.0,"Coal to the electric power sector from North Dakota, 2024 (short tons)",North Dakota
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Ohio,shipments,2024-01-01T00:00:00Z,1845382.0,"Coal to the electric power sector from Ohio, 2024 (short tons)",Ohio
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Pennsylvania (Bituminous),shipments,2024-01-01T00:00:00Z,14710767.0,"Coal to the electric power sector from Pennsylvania (Bituminous), 2024 (short tons)",Pennsylvania (Bituminous)
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Texas,shipments,2024-01-01T00:00:00Z,12101617.0,"Coal to the electric power sector from Texas, 2024 (short tons)",Texas
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Utah,shipments,2024-01-01T00:00:00Z,6064865.0,"Coal to the electric power sector from Utah, 2024 (short tons)",Utah
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Virginia,shipments,2024-01-01T00:00:00Z,961720.0,"Coal to the electric power sector from Virginia, 2024 (short tons)",Virginia
+eia_coal_distribution_quarterly,eia_coal_flow:origin:West Virginia (Northern),shipments,2024-01-01T00:00:00Z,21446678.0,"Coal to the electric power sector from West Virginia (Northern), 2024 (short tons)",West Virginia (Northern)
+eia_coal_distribution_quarterly,eia_coal_flow:origin:West Virginia (Southern),shipments,2024-01-01T00:00:00Z,6407648.0,"Coal to the electric power sector from West Virginia (Southern), 2024 (short tons)",West Virginia (Southern)
+eia_coal_distribution_quarterly,eia_coal_flow:origin:Wyoming,shipments,2024-01-01T00:00:00Z,185572685.0,"Coal to the electric power sector from Wyoming, 2024 (short tons)",Wyoming

@@ -1,0 +1,719 @@
+{
+ "built": "2026-12-17T07:40:15Z",
+ "tables": {
+  "ercot_hub_prices_daily": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T084522Z (UTC) by warehouse/derived/ercot_hub_prices_daily.py",
+   "# Source: erw:ercot_hub_prices_daily ERW derived daily summary of ERCOT hub prices (docs/methods/ercot_hub_prices_daily.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_hub_prices_daily.md",
+   "# File holds 351030 rows, rewritten whole by this run."
+  ],
+  "caiso_fuel_supply": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T081016Z (UTC) by warehouse/connectors/caiso_fuel_supply.py",
+   "# Source: caiso:todays_outlook_fuelsource California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)",
+   "# File holds 174083 rows, 2025-06-01T07:00:00Z to 2026-12-16T07:00:00Z. This run wrote 936 rows: 624 new, 312 replacing earlier rows with the same (entity, variable, ts_utc); 173147 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "spp_curtailment_daily": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T083219Z (UTC) by warehouse/connectors/curtailment.py",
+   "# Source: spp:ver_curtailments VER Curtailments (5-minute, by BAA), https://portal.spp.org/pages/ver-curtailments (files https://portal.spp.org/file-browser-api/download/ver-curtailments)",
+   "# File holds 39264 rows, 2014-03-01T00:00:00Z to 2026-12-15T00:00:00Z. This run wrote 152 rows: 32 new, 120 replacing earlier rows with the same (entity, variable, ts_utc); 39112 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "storage_daily_cycle": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T083421Z (UTC) by warehouse/derived/storage_daily_cycle.py",
+   "# Source: erw:storage_daily_cycle ERW derived table, storage method (docs/methods/storage.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage.md",
+   "# Source: erw:storage_daily_cycle_caiso the CAISO rows (ba ciso, entity caiso:ISO), from CAISO's Today's Outlook Total batteries, 5-minute values averaged to hours, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage.md#caiso",
+   "# File holds 15844 rows, rewritten whole by this run."
+  ],
+  "generation_outages_hourly": [
+   "# Retrieved: 20261217T050008Z (UTC) by warehouse/connectors/grid_outages.py",
+   "# Source: spp:CAP-GEN-OUTAGE Southwest Power Pool (SPP), Capacity of Generation on Outage, https://portal.spp.org/pages/capacity-of-generation-on-outage; caiso:CURTAILED-NONOP-GEN California Independent System Operator (CAISO), Curtailed and Non-Operational Generator Prior Trade Date Report, https://www.caiso.com/documents/curtailed-non-operational-generator-prior-trade-date-report-20261118.xlsx",
+   "# File holds 1196436 rows, 2016-10-07T05:00:00Z to 2026-12-17T05:00:00Z (: 1196436 rows, 2016-10-07T05:00:00Z to 2026-12-17T05:00:00Z, 4 entities). This run wrote 8568 rows: 864 new, 7704 replacing earlier rows with the same (entity, variable, ts_utc); 1187868 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/out"
+  ],
+  "weather_obs_hourly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Source: nws:observations National Weather Service API, https://api.weather.gov/stations/<station>/observations",
+   "# Retrieved: 20261216T081447Z (UTC) by warehouse/connectors/weather_nws.py",
+   "# File holds 28386 rows, 2026-09-21T09:00:00Z to 2026-12-16T07:00:00Z. This run wrote 2314 rows: 570 new, 1744 replacing earlier rows with the same (entity, variable, ts_utc); 26072 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "storage_capacity": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T083447Z (UTC) by warehouse/derived/storage_capacity.py",
+   "# Source: erw:storage_capacity ERW derived table, storage method (docs/methods/storage.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage.md",
+   "# File holds 1658 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "node_basis_daily": [
+   "# Retrieved: 20261216T183237Z (UTC) by warehouse/derived/node_basis.py",
+   "# Source: erw:node_basis ERW derived table, the node basis (docs/methods/node_basis.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/node_basis.md",
+   "# File holds 1106730 rows, 2025-10-01T00:00:00Z to 2026-12-15T00:00:00Z. This run wrote 1106730 rows: 1106730 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "subregion_demand_growth": [
+   "# Retrieved: 20261105T220629Z (UTC), computed from the tables held; no request was made.",
+   "# Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion",
+   "# File holds 3918 rows, one snapshot; the previous file held 3918 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "iso_queue_snapshot_summary": [
+   "# Retrieved: 20261106T083533Z (UTC), computed from the tables held; no request was made.",
+   "# Source: the ISOs' interconnection queues as gridstatus reads them (CAISO, ERCOT, SPP)",
+   "# File holds 570 rows, one snapshot; the previous file held 1039 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "interconnection_durations_summary": [
+   "# Retrieved: 20261022T094656Z (UTC), computed from the tables held; no request was made.",
+   "# Source: lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up data file, https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics",
+   "# File holds 1365 rows, one snapshot; the previous file held 1365 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "epa_avert_co2_rates_annual": [
+   "# Retrieved: 20261214T104638Z (UTC) by warehouse/connectors/epa_avert.py; the workbook retrieved 2026-12-10T19:16:52Z, last modified 2024-04-12T15:27:39Z",
+   "# Source: epa:avert_rates U.S. Environmental Protection Agency, AVERT v4.3 Avoided Emission Rates 2017-2023 (April 2024), https://www.epa.gov/avert/avoided-emission-rates-generated-avert",
+   "# File holds 604 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "epa_avert_marginal_co2_hourly": [
+   "# Retrieved: 20261214T104638Z (UTC) by warehouse/connectors/epa_avert.py; texas RDF retrieved 2026-12-10T19:17:41Z, last modified 2024-04-09T15:39:11Z; california RDF retrieved 2026-12-10T19:17:42Z, last modified 2024-04-09T15:27:20Z",
+   "# Source: epa:avert_rdf U.S. Environmental Protection Agency, AVERT v4.3 regional data files for 2023 (April 2024), https://www.epa.gov/avert/download-avert",
+   "# File holds 17520 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_coal_distribution_quarterly": [
+   "# Retrieved: 20261023T125114Z (UTC) by warehouse/connectors/eia_coal_distribution.py; the workbooks retrieved 2026-10-23T12:47:50Z, last modified 2025-10-30T13:23:20Z",
+   "# Source: eia:coal_distribution U.S. Energy Information Administration, Annual Coal Distribution Report (domestic distribution by origin and by destination state), https://www.eia.gov/coal/distribution/annual/",
+   "# File holds 1207 rows, one snapshot; the previous file held 1207 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "census_cbp_construction_annual": [
+   "# Retrieved: 20261126T114852Z (UTC) by warehouse/connectors/census_cbp_construction.py; the latest file retrieved 2026-10-24T00:25:35Z",
+   "# Source: census:cbp_state_construction U.S. Census Bureau, County Business Patterns, state files, https://www2.census.gov/programs-surveys/cbp/datasets/",
+   "# File holds 3672 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "lbnl_hybrid_ppa_prices": [
+   "# Retrieved: 20261023T111425Z (UTC) by warehouse/connectors/lbnl_hybrid_ppa_prices.py; the data file retrieved 2026-10-23T08:30:21Z",
+   "# Source: lbnl:hybrid_ppa_prices Lawrence Berkeley National Laboratory, Utility-Scale Solar, 2025 Data Update (October 2025), sheet 'PV+Battery Hybrid PPA Price', https://eta-publications.lbl.gov/publications/us-utility-scale-solar-2025-data",
+   "# File holds 113 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "doe_grip_selections": [
+   "# Retrieved: 20261023T192455Z (UTC) by warehouse/connectors/doe_grip.py; the projects page retrieved 2026-10-23T19:08:05Z",
+   "# Source: doe:grip_selections U.S. Department of Energy, Office of Electricity, GRIP Program Projects, https://www.energy.gov/oe/grid-resilience-and-innovation-partnerships-grip-program-projects",
+   "# File holds 105 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_coal_price_rank_annual": [
+   "# Retrieved: 20261021T234837Z (UTC) by warehouse/connectors/eia_coal_price_rank.py; 0 requests of 8",
+   "# Source: eia:coal/price-by-rank U.S. Energy Information Administration, Annual Coal Report, average sales price by rank (API v2, route coal/price-by-rank), https://www.eia.gov/coal/annual/",
+   "# File holds 2843 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q1461",
+   "question": "What did day-ahead power cost on average at ERCOT's hub average from 1 to 15 December 2026, against the same days of each year from 2015?",
+   "status": "answered",
+   "sentence": "Day-ahead power at ERCOT's hub average cost $24.59 a MWh on average from 1 to 15 December 2026, against $42.98 on the same days of 2025, the dearest of the 12 years from 2015, and $19.21 in 2015, the cheapest; 2026 ranked 7th of 12.",
+   "figures": {
+    "days_2015": 15,
+    "da_mean_2015": 19.208726666666667,
+    "days_2016": 15,
+    "da_mean_2016": 26.25405333333333,
+    "days_2017": 15,
+    "da_mean_2017": 21.410700000000002,
+    "days_2018": 15,
+    "da_mean_2018": 33.43171333333333,
+    "days_2019": 15,
+    "da_mean_2019": 19.615279999999995,
+    "days_2020": 15,
+    "da_mean_2020": 20.33034,
+    "days_2021": 15,
+    "da_mean_2021": 28.44724,
+    "days_2022": 15,
+    "da_mean_2022": 40.46761333333334,
+    "days_2023": 15,
+    "da_mean_2023": 23.500073333333333,
+    "days_2024": 15,
+    "da_mean_2024": 28.06561333333333,
+    "days_2025": 15,
+    "da_mean_2025": 42.98231333333333,
+    "days_2026": 15,
+    "da_mean_2026": 24.587519999999998,
+    "rank_2026_high": 7,
+    "highest_year": "2025",
+    "lowest_year": "2015"
+   },
+   "spec": [],
+   "tables": [
+    "ercot_hub_prices_daily"
+   ],
+   "careful": "ERCOT's hub average (HB_HUBAVG), the day's mean day-ahead price as the ERW's derived table gives it, USD per MWh. Each year's figure is the plain mean of 1 to 15 December, Central days; every year 2015 to 2026 holds all 15 days. Prices are in the dollars of each year.",
+   "note": ""
+  },
+  {
+   "id": "q1462",
+   "question": "How much of California's grid supply came from imports from 1 to 15 December 2026, against the same days of 2025?",
+   "status": "answered",
+   "sentence": "Imports made 12.2% of California's grid supply from 1 to 15 December 2026, against 27.6% on the same days of 2025 (1.02 TWh against 2.41 TWh), while natural gas made 33.0% against 29.5% and solar 20.0% against 16.6%; imports' share was 20.4% in November 2025 and 9.4% in November 2026.",
+   "figures": {
+    "hours_2025": 360,
+    "imports_mwh_2025": 2414873.7499,
+    "supply_mwh_2025": 8742166.9162,
+    "imports_share_2025": 27.623285771689254,
+    "gas_share_2025": 29.51115771330323,
+    "solar_share_2025": 16.56506253977443,
+    "hours_2026": 360,
+    "imports_mwh_2026": 1021700.1671,
+    "supply_mwh_2026": 8372396.836,
+    "imports_share_2026": 12.203198046070256,
+    "gas_share_2026": 33.0355040985064,
+    "solar_share_2026": 20.01878254615498,
+    "imports_share_month_2025-06": 7.715575335022844,
+    "imports_share_month_2025-07": 7.483782401545869,
+    "imports_share_month_2025-08": 9.550039969832241,
+    "imports_share_month_2025-09": 15.13897525311824,
+    "imports_share_month_2025-10": 17.462300479089077,
+    "imports_share_month_2025-11": 20.379575741780695,
+    "imports_share_month_2025-12": 29.88072697464326,
+    "imports_share_month_2026-01": 28.401708335741453,
+    "imports_share_month_2026-02": 24.577207854635073,
+    "imports_share_month_2026-03": 20.199391994470478,
+    "imports_share_month_2026-04": 15.79158037842856,
+    "imports_share_month_2026-05": 11.584469103781045,
+    "imports_share_month_2026-06": 13.26120517897238,
+    "imports_share_month_2026-07": 7.99226235547975,
+    "imports_share_month_2026-08": 6.826051628979465,
+    "imports_share_month_2026-09": 16.391595974563955,
+    "imports_share_month_2026-10": 9.983103694333959,
+    "imports_share_month_2026-11": 9.415640500470978,
+    "imports_share_month_2026-12": 12.203198046070256
+   },
+   "spec": [],
+   "tables": [
+    "caiso_fuel_supply"
+   ],
+   "careful": "CAISO's Today's Outlook, supply by fuel source: each hour's mean of its 5-minute MW, so an hour's MW is its MWh. Supply is CAISO's 13 sources summed, imports among them, batteries positive when discharging as the table gives them; an hour counts when all 13 are held. 1 December 00:00 to 16 December 00:00 Pacific; both years hold all 360 hours. Imports are CAISO's own column.",
+   "note": ""
+  },
+  {
+   "id": "q1463",
+   "question": "How much wind power did SPP's grid curtail from 1 to 14 December 2026, against the same days of each year from 2014?",
+   "status": "answered",
+   "sentence": "SPP's grid curtailed 630 GWh of wind power from 1 to 14 December 2026, the most of any year from 2014 and more than twice the 270 GWh of the same days of 2025; the most before was 534 GWh in 2022, and 6.9 GWh in 2014.",
+   "figures": {
+    "days_2014": 14,
+    "wind_mwh_2014": 6906.496,
+    "days_2015": 14,
+    "wind_mwh_2015": 20246.214,
+    "days_2016": 14,
+    "wind_mwh_2016": 38185.181000000004,
+    "days_2017": 14,
+    "wind_mwh_2017": 111776.38,
+    "days_2018": 14,
+    "wind_mwh_2018": 43700.394000000015,
+    "days_2019": 14,
+    "wind_mwh_2019": 41246.377,
+    "days_2020": 14,
+    "wind_mwh_2020": 64750.935000000005,
+    "days_2021": 14,
+    "wind_mwh_2021": 511383.802,
+    "days_2022": 14,
+    "wind_mwh_2022": 534055.209,
+    "days_2023": 14,
+    "wind_mwh_2023": 440871.28900000005,
+    "days_2024": 14,
+    "wind_mwh_2024": 496744.73699999996,
+    "days_2025": 14,
+    "wind_mwh_2025": 269586.499,
+    "days_2026": 14,
+    "wind_mwh_2026": 630240.955,
+    "swpw_wind_mwh_2026": 1055.7069999999999,
+    "rank_2026_high": 1,
+    "highest_year": "2026"
+   },
+   "spec": [],
+   "tables": [
+    "spp_curtailment_daily"
+   ],
+   "careful": "SPP's wind and solar curtailment reports, wind curtailed (the table's curtailed_wind_mwh), MWh, by Central day, in SPP's own balancing area (spp:SPP); its western area (SWPW) is given apart and is small. 1 to 14 December; every year from 2014 holds all 14 days.",
+   "note": ""
+  },
+  {
+   "id": "q1464",
+   "question": "How much energy did ERCOT's batteries discharge from 1 to 14 December 2026, against the same days of 2024 and 2025?",
+   "status": "answered",
+   "sentence": "ERCOT's batteries discharged 25.7 GWh a day on average from 1 to 14 December 2026 (the 11 days held), against 21.0 GWh on the same days of 2025 and 11.0 GWh in 2024, 2.3 times as much in two years.",
+   "figures": {
+    "missing_2024": "none",
+    "days_2024": 14,
+    "discharged_mwh_2024": 154006.0,
+    "mean_mwh_day_2024": 11000.42857142857,
+    "missing_2025": "2025-12-04;2025-12-05;2025-12-06",
+    "days_2025": 11,
+    "discharged_mwh_2025": 230502.0,
+    "mean_mwh_day_2025": 20954.727272727272,
+    "missing_2026": "2026-12-12;2026-12-13;2026-12-14",
+    "days_2026": 11,
+    "discharged_mwh_2026": 282543.0,
+    "mean_mwh_day_2026": 25685.727272727272,
+    "modal_peak_hour_2024": 17.0,
+    "modal_peak_hour_2025": 17.0,
+    "modal_peak_hour_2026": 17.0
+   },
+   "spec": [],
+   "tables": [
+    "storage_daily_cycle"
+   ],
+   "careful": "The ERW's battery daily cycle from EIA-930's hourly battery output for ERCOT: energy discharged each Central day, MWh. The table keeps only complete days that ended at least 48 hours before its run, and holds 11 of the 14 days in 2025 and in 2026 (the missing days are named), so the days are compared by their mean.",
+   "note": ""
+  },
+  {
+   "id": "q1465",
+   "question": "How much generation was out of service on average in SPP and in CAISO from 1 to 15 December 2026, against the same days of each year held?",
+   "status": "answered",
+   "sentence": "CAISO counted 20.4 GW of generation out of service on average from 1 to 15 December 2026, against 19.9 GW in 2025 and 12.5 GW in 2022, the lowest of the six Decembers held; SPP counted 21.7 GW, its first December in the table.",
+   "figures": {
+    "caiso_hours_2021": 360,
+    "caiso_mean_mw_2021": 13788.923691666667,
+    "caiso_hours_2022": 360,
+    "caiso_mean_mw_2022": 12545.040577777778,
+    "caiso_hours_2023": 360,
+    "caiso_mean_mw_2023": 13489.972505555555,
+    "caiso_hours_2024": 360,
+    "caiso_mean_mw_2024": 18108.681655555556,
+    "caiso_hours_2025": 360,
+    "caiso_mean_mw_2025": 19896.19362222222,
+    "caiso_hours_2026": 360,
+    "caiso_mean_mw_2026": 20427.51016111111,
+    "spp_hours_2026": 360,
+    "spp_mean_mw_2026": 21686.671766666666
+   },
+   "spec": [],
+   "tables": [
+    "generation_outages_hourly"
+   ],
+   "careful": "Generation out of service each hour, MW, as SPP (its Total line) and CAISO (curtailed and non-operational generators, planned and forced, the ERW's hourly weighting of CAISO's report) publish it; the mean over the hours held of 1 to 15 December, UTC days. SPP's hours are held from 2026 only for these days; CAISO's from 2021. The two grids count outages differently, so each is set against its own past, not the other.",
+   "note": ""
+  },
+  {
+   "id": "q1466",
+   "question": "Which of the seven airports had the coldest hour from 1 to 15 December 2026, and how many hours did each spend below freezing?",
+   "status": "answered",
+   "sentence": "Of the seven airports, Oklahoma City had the coldest hour from 1 to 15 December 2026, 24.8 F at 05:00 local time on 15 December; Indianapolis spent 47 hours below freezing, Oklahoma City 20 and Boston 1, and Dallas-Fort Worth, Los Angeles, New York and Philadelphia none (their coldest hours 33.6 F, 48.0 F, 39.3 F and 34.4 F).",
+   "figures": {
+    "min_f_KBOS": 31.5,
+    "min_at_KBOS": "2026-12-13T08:00:00Z",
+    "hours_KBOS": 356,
+    "below32_KBOS": 1,
+    "min_f_KDFW": 33.6,
+    "min_at_KDFW": "2026-12-15T12:00:00Z",
+    "hours_KDFW": 354,
+    "below32_KDFW": 0,
+    "min_f_KIND": 27.4,
+    "min_at_KIND": "2026-12-09T12:00:00Z",
+    "hours_KIND": 356,
+    "below32_KIND": 47,
+    "min_f_KLAX": 48.0,
+    "min_at_KLAX": "2026-12-09T13:00:00Z",
+    "hours_KLAX": 359,
+    "below32_KLAX": 0,
+    "min_f_KLGA": 39.3,
+    "min_at_KLGA": "2026-12-02T10:00:00Z",
+    "hours_KLGA": 358,
+    "below32_KLGA": 0,
+    "min_f_KOKC": 24.8,
+    "min_at_KOKC": "2026-12-15T11:00:00Z",
+    "hours_KOKC": 354,
+    "below32_KOKC": 20,
+    "min_f_KPHL": 34.4,
+    "min_at_KPHL": "2026-12-13T08:00:00Z",
+    "hours_KPHL": 359,
+    "below32_KPHL": 0,
+    "coldest_station": "KOKC",
+    "coldest_f": 24.8
+   },
+   "spec": [],
+   "tables": [
+    "weather_obs_hourly"
+   ],
+   "careful": "The National Weather Service's observations at the seven airports the ERW reads, one per grid: the mean of each hour's observations, degrees Fahrenheit; 1 to 15 December 2026, UTC days; each airport holds 354 to 359 of the 360 hours. An hour counts as below freezing when its mean is below 32 F. The rows of this file are the hours below freezing.",
+   "note": ""
+  },
+  {
+   "id": "q1467",
+   "question": "How many MW of batteries were operating in CAISO's area in EIA-860M's newest list, against those operating by the end of 2024 and of 2025?",
+   "status": "answered",
+   "sentence": "EIA's newest list counts 17.3 GW of batteries operating in CAISO's area (314 units), against 11.4 GW of them operating by the end of 2024 and 15.8 GW by the end of 2025: 51% more in under two years, of 56.8 GW operating across the country.",
+   "figures": {
+    "ciso_mw_all": 17265.5,
+    "ciso_units": 314,
+    "ciso_mw_2024": 11441.8,
+    "ciso_mw_2025": 15777.3,
+    "ciso_mw_2026": 1488.2,
+    "ciso_units_2026": 29,
+    "ciso_mw_no_year": 0.0,
+    "ca_state_mw": 16507.6,
+    "us_mw": 56772.2,
+    "growth_pct_2024_to_now": 50.898460032512375,
+    "growth_pct_2025_to_now": 9.432539154354668
+   },
+   "spec": [],
+   "tables": [
+    "storage_capacity"
+   ],
+   "careful": "The ERW's battery list from EIA-860M's newest monthly inventory (the list the table was last built from): each battery generator's nameplate MW, status and operating year. CAISO's area is the balancing authority EIA gives as CISO; California the state. The MW by the end of 2024 and 2025 are the units operating now that began operating by then, so a unit retired since is not in them.",
+   "note": ""
+  },
+  {
+   "id": "q1468",
+   "question": "Which kind of ERCOT resource, solar, wind, storage or gas, earned the lowest real-time price against the hub average from 28 September to 15 December 2026?",
+   "status": "answered",
+   "sentence": "From 28 September to 15 December 2026, ERCOT's wind settlement points priced $0.67 a MWh below the hub average in real time on average, the lowest of the four kinds asked, against solar's $0.21 above, gas's $1.64 above and storage's $2.73 above (171, 143, 201 and 236 points).",
+   "figures": {
+    "mean_basis_gas": 1.639087226020832,
+    "points_gas": 201,
+    "rows_gas": 15649,
+    "mean_basis_hub": -0.9355739926739927,
+    "points_hub": 7,
+    "rows_hub": 546,
+    "mean_basis_mixed": -1.3205425213675213,
+    "points_mixed": 60,
+    "rows_mixed": 4680,
+    "mean_basis_other": 0.1521538247863249,
+    "points_other": 60,
+    "rows_other": 4680,
+    "mean_basis_solar": 0.20751463152232383,
+    "points_solar": 143,
+    "rows_solar": 11154,
+    "mean_basis_storage": 2.7288534278574534,
+    "points_storage": 236,
+    "rows_storage": 18408,
+    "mean_basis_wind": -0.6742524441445495,
+    "points_wind": 171,
+    "rows_wind": 13338,
+    "mean_basis_zone": 1.8526548076923075,
+    "points_zone": 8,
+    "rows_zone": 624,
+    "lowest_of_four": "wind",
+    "highest_of_four": "storage"
+   },
+   "spec": [],
+   "tables": [
+    "node_basis_daily"
+   ],
+   "careful": "The ERW's settlement point basis: each ERCOT settlement point's mean real-time price of the operating day less the hub average's, USD per MWh, grouped by the table's resource class (from the resources behind each point in ERCOT's 60-day disclosure). Real time is held from 28 September 2026; each class's figure is the plain mean over its points and days. The basis is a price gap at the point, not what a resource earned.",
+   "note": ""
+  },
+  {
+   "id": "q1469",
+   "question": "In how many of EIA's sub-regions did average demand grow 10% or more from 2019 to 2025, and which grew the most?",
+   "status": "answered",
+   "sentence": "Average demand grew 10% or more from 2019 to 2025 in 10 of the 71 EIA sub-regions held, and fell in 35; the most was 42% in the Grand River Dam Authority, then 39% in the Omaha Public Power District and 32% in the Dominion Virginia Power zone (15.4 GW on average in 2025).",
+   "figures": {
+    "held": 71,
+    "count_10": 10,
+    "count_fell": 35,
+    "top1": "eia930_subba:SWPP:GRDA",
+    "top1_pct": 42.18783292013808,
+    "top1_mw_2025": 957.6224,
+    "top2": "eia930_subba:SWPP:OPPD",
+    "top2_pct": 39.2780787294468,
+    "top2_mw_2025": 1894.2341,
+    "top3": "eia930_subba:PJM:DOM",
+    "top3_pct": 31.79065821185294,
+    "top3_mw_2025": 15401.8638
+   },
+   "spec": [],
+   "tables": [
+    "subregion_demand_growth"
+   ],
+   "careful": "The ERW's sub-region demand growth from EIA-930's hourly sub-region demand: each sub-region's average demand over the hours EIA gives in the year, MW. A sub-region counts when its 2025 average is 10% or more above its 2019 average; sub-regions without both years are left out. The names are EIA's, as the table gives them.",
+   "note": ""
+  },
+  {
+   "id": "q1470",
+   "question": "In which year did the most MW withdraw from the CAISO, ERCOT and SPP queues, and how much withdrew in 2025?",
+   "status": "answered",
+   "sentence": "More MW left CAISO's and SPP's queues in 2025 than in any year before, 80.2 GW against 39.0 GW in 2024, 65.1 GW of it from SPP's queue (CAISO's most was 44.5 GW in 2008); ERCOT's queue holds no withdrawals to count.",
+   "figures": {
+    "ercot_withdrawn_rows": 0,
+    "mw_2026_to_oct": 46340.85400000001,
+    "top_year": "2025",
+    "top_year_mw": 80172.334,
+    "mw_2025": 80172.334,
+    "mw_2024": 38961.999,
+    "top_year_caiso": "2008",
+    "top_mw_caiso": 44471.45,
+    "mw_2025_caiso": 15082.9,
+    "top_year_spp": "2025",
+    "top_mw_spp": 65089.434,
+    "mw_2025_spp": 65089.434
+   },
+   "spec": [],
+   "tables": [
+    "iso_queue_snapshot_summary"
+   ],
+   "careful": "The ERW's summary of CAISO's and SPP's interconnection queues from their own snapshots of October 2026: MW of requests withdrawn, by the year of withdrawal the queues give. ERCOT's queue holds no withdrawals in the summary, so ERCOT is not counted and the question is answered for CAISO and SPP only. Full years run to 2025; 2026 runs to the snapshots. One snapshot a grid: a request that left the list before it is counted only by the date the queue gives.",
+   "note": ""
+  },
+  {
+   "id": "q1471",
+   "question": "How many months did projects that began operating in 2025 take from interconnection request to operation, against those of 2015, grid by grid?",
+   "status": "answered",
+   "sentence": "Projects that began operating in America in 2025 took a median 65 months from interconnection request to operation, against 38 months for those of 2015 (163 and 158 projects); in CAISO 110 months against 64, in PJM 83 against 31, and in ERCOT 49 against 43.",
+   "figures": {
+    "median_caiso_2015": 63.85,
+    "median_caiso_2025": 109.6,
+    "projects_caiso_2015": 20.0,
+    "projects_caiso_2025": 14.0,
+    "median_ercot_2015": 42.9,
+    "median_ercot_2025": 48.7,
+    "projects_ercot_2015": 21.0,
+    "projects_ercot_2025": 69.0,
+    "median_miso_2015": 36.5,
+    "projects_miso_2015": 11.0,
+    "median_nyiso_2015": 56.9,
+    "projects_nyiso_2015": 1.0,
+    "median_pjm_2015": 31.2,
+    "median_pjm_2025": 83.1,
+    "projects_pjm_2015": 72.0,
+    "projects_pjm_2025": 47.0,
+    "median_southeast_2015": 34.9,
+    "median_southeast_2025": 54.4,
+    "projects_southeast_2015": 4.0,
+    "projects_southeast_2025": 19.0,
+    "median_spp_2015": 34.05,
+    "median_spp_2025": 66.4,
+    "projects_spp_2015": 22.0,
+    "projects_spp_2025": 11.0,
+    "median_us_2015": 37.85,
+    "median_us_2025": 65.3,
+    "projects_us_2015": 158.0,
+    "projects_us_2025": 163.0,
+    "median_west_2015": 15.6,
+    "median_west_2025": 38.6,
+    "projects_west_2015": 7.0,
+    "projects_west_2025": 3.0
+   },
+   "spec": [],
+   "tables": [
+    "interconnection_durations_summary"
+   ],
+   "careful": "Berkeley Lab's Queued Up, 2026 edition (projects through 2025): the median months from interconnection request to commercial operation of the projects that began operating in the year, by grid. A grid with few projects in a year has a median that moves a lot; the projects counted are given beside each median. MISO and NYISO hold no project operating in 2025 here.",
+   "note": ""
+  },
+  {
+   "id": "q1472",
+   "question": "In which region did utility-scale solar avoid the most CO2 per MWh in 2023, against 2017?",
+   "status": "answered",
+   "sentence": "A MWh of utility-scale solar avoided the most CO2 in the Rocky Mountains in 2023, 763 kg, and the least in California, 431 kg, against the Central region's 796 kg and New York's 474 kg in 2017; it fell in 14 of the 14 regions, and nationally from 670 kg to 611 kg.",
+   "figures": {
+    "top_2017": "central",
+    "top_rate_2017": 795.763827,
+    "low_2017": "new_york",
+    "low_rate_2017": 474.227129,
+    "national_2017": 670.212608,
+    "held_2017": 14,
+    "top_2023": "rocky_mountains",
+    "top_rate_2023": 762.774616,
+    "low_2023": "california",
+    "low_rate_2023": 430.63707,
+    "national_2023": 611.037044,
+    "held_2023": 14,
+    "count_fell": 14
+   },
+   "spec": [],
+   "tables": [
+    "epa_avert_co2_rates_annual"
+   ],
+   "careful": "EPA's AVERT v4.3: the CO2 a region's fossil plants avoid per MWh of utility-scale solar added, kg per MWh, from each year's hourly plant data. It is the plants solar's hours push down, not the average plant. The national figure is AVERT's own; the 14 regions are AVERT's.",
+   "note": ""
+  },
+  {
+   "id": "q1473",
+   "question": "In which hour of the day was the marginal CO2 rate lowest in 2023, in Texas and in California?",
+   "status": "answered",
+   "sentence": "In 2023 the marginal CO2 rate was lowest in Texas in the hour from 1:00, 538 kg per MWh on average, and highest from 18:00 (584 kg); in California it was lowest from 8:00 (414 kg) and highest from 21:00 (453 kg), local time.",
+   "figures": {
+    "tx_low_hour": 1,
+    "tx_low_rate": 537.5117827868852,
+    "tx_high_hour": 18,
+    "tx_high_rate": 584.3137380821918,
+    "tx_hours": 8760,
+    "ca_low_hour": 8,
+    "ca_low_rate": 414.01098684931503,
+    "ca_high_hour": 21,
+    "ca_high_rate": 452.65087616438353,
+    "ca_hours": 8760
+   },
+   "spec": [],
+   "tables": [
+    "epa_avert_marginal_co2_hourly"
+   ],
+   "careful": "The ERW's marginal CO2 rate by AVERT's displacement on EPA's AVERT v4.3 regional data for 2023: each hour's kg of CO2 per MWh of the fossil plants that would move first; the mean of each hour of the day over the year, local time (Central for Texas, Pacific for California). The rows' times carry the local hour, not a UTC time.",
+   "note": ""
+  },
+  {
+   "id": "q1474",
+   "question": "What share of the coal shipped to America's power plants in 2024 went by railroad, and which origin shipped the most?",
+   "status": "answered",
+   "sentence": "Railroads carried 72% of the 357 million short tons of coal shipped to America's power plants in 2024, rivers 11%, tramways and conveyors 9% and trucks 7%; Wyoming shipped 52% of it, and Illinois, next, 7%.",
+   "figures": {
+    "total_tons": 356539174.0,
+    "share_railroad": 72.14118945594461,
+    "share_river": 11.318157987318386,
+    "share_tidewater": 0.05183553827383916,
+    "share_tramway": 9.454795001011586,
+    "share_truck": 7.03402201745158,
+    "top_origin": "Wyoming",
+    "top_origin_share": 52.048329758008585,
+    "second_origin": "Illinois",
+    "second_origin_share": 6.613279470939706,
+    "agg_rows_tons": 356539173.0
+   },
+   "spec": [],
+   "tables": [
+    "eia_coal_distribution_quarterly"
+   ],
+   "careful": "EIA's Annual Coal Distribution Report: domestic coal shipments to the electric power sector in 2024, short tons, by mode and by origin, the four quarters summed; the rows with a named origin and destination (EIA's U.S. (All States) rows, which hold the same total, are left out to count nothing twice).",
+   "note": ""
+  },
+  {
+   "id": "q1475",
+   "question": "In how many states did employment in nonresidential building construction grow 25% or more from 2012 to 2023, and where the most?",
+   "status": "answered",
+   "sentence": "Employment in nonresidential building construction grew 25% or more from 2012 to 2023 in 32 of the 51 (the 50 states and the District of Columbia) and fell in 8; Nevada's grew the most, 115%, and California added the most jobs, 23,974, as the country's rose from 521,112 to 716,082.",
+   "figures": {
+    "held": 51,
+    "count_25": 32,
+    "top": "nv",
+    "top_pct": 114.75813063678602,
+    "top_jobs": "ca",
+    "top_jobs_added": 23974.0,
+    "us_2012": 521112.0,
+    "us_2023": 716082.0,
+    "count_fell": 8
+   },
+   "spec": [],
+   "tables": [
+    "census_cbp_construction_annual"
+   ],
+   "careful": "The Census Bureau's County Business Patterns, nonresidential building construction (NAICS 2362): employment by state (and the District of Columbia). A state counts when its 2023 employment is 25% or more above its 2012 employment. The table does not say what was built.",
+   "note": ""
+  },
+  {
+   "id": "q1476",
+   "question": "What did the battery add, per MWh of solar, to the price of solar-plus-battery PPAs signed from 2022, against those signed before?",
+   "status": "answered",
+   "sentence": "In solar-plus-battery PPAs signed from 2022 the battery added a median $31.82 to each MWh of solar (in 2024 dollars), against $14.78 in those signed before (22 and 53 PPAs; means $30.23 and $16.63).",
+   "figures": {
+    "n_before2022": 53,
+    "mean_before2022": 16.63384756823521,
+    "median_before2022": 14.778293778193389,
+    "n_from2022": 22,
+    "mean_from2022": 30.23392883078151,
+    "median_from2022": 31.823810718839255
+   },
+   "spec": [],
+   "tables": [
+    "lbnl_hybrid_ppa_prices"
+   ],
+   "careful": "Berkeley Lab's Utility-Scale Solar, 2025 Data Update, solar-plus-battery PPAs: the battery's adder to the PPA price, levelized, in real 2024 dollars per MWh of solar output, by the date the PPA was signed; 75 of the 113 PPAs give an adder. The table gives each battery's size against its solar plant, which differs from PPA to PPA.",
+   "note": ""
+  },
+  {
+   "id": "q1477",
+   "question": "On how many hours from June to November 2026 did batteries supply more of California's grid than natural gas, against the same months of 2025?",
+   "status": "answered",
+   "sentence": "From June to November 2026 batteries supplied more of California's grid than natural gas in 334 hours, against 176 in the same months of 2025, and their highest hour reached 12.7 GW, against 10.7 GW.",
+   "figures": {
+    "hours_2025": 4368,
+    "batt_above_gas_2025": 176,
+    "max_batt_mw_2025": 10707.3333,
+    "top_month_2025": "2025-06",
+    "hours_2026": 4296,
+    "batt_above_gas_2026": 334,
+    "max_batt_mw_2026": 12680.5,
+    "top_month_2026": "2026-06"
+   },
+   "spec": [],
+   "tables": [
+    "caiso_fuel_supply"
+   ],
+   "careful": "CAISO's Today's Outlook, supply by fuel source: an hour counts when the batteries' mean MW (positive when discharging) is above natural gas's. 1 June 00:00 to 1 December 00:00 Pacific, the hours holding both; months are UTC months. Batteries above gas means for that hour, not over the day.",
+   "note": ""
+  },
+  {
+   "id": "q1478",
+   "question": "Which states got the most federal money in DOE's first two rounds of grid resilience and innovation grants, and how much in all?",
+   "status": "answered",
+   "sentence": "DOE's first two rounds of grid resilience and innovation grants selected 105 projects for $7.68 billion of federal money; among projects in one state, California's got the most, $947 million, then Georgia's $409 million and Louisiana's $304 million, while 32 projects spanning several states got $3.55 billion.",
+   "figures": {
+    "total_usd": 7684585944.0,
+    "projects": 105,
+    "multi_state_usd": 3550867860.0,
+    "multi_state_projects": 32,
+    "top1": "CA",
+    "top1_usd": 947057594.0,
+    "top2": "GA",
+    "top2_usd": 409426270.0,
+    "top3": "LA",
+    "top3_usd": 304157661.0,
+    "states_single": 33
+   },
+   "spec": [],
+   "tables": [
+    "doe_grip_selections"
+   ],
+   "careful": "DOE's Office of Electricity, Grid Resilience and Innovation Partnerships, the projects selected in the first two rounds (announced in October 2023 and in August and October 2024): the federal share of each project, USD. A project in one state is counted to it; the projects spanning several states are given apart, as the table does not split their dollars. Selections are not payments made.",
+   "note": ""
+  },
+  {
+   "id": "q1479",
+   "question": "How did the price of lignite, subbituminous and bituminous coal change from 2014 to 2024?",
+   "status": "answered",
+   "sentence": "From 2014 to 2024 America's bituminous coal rose 55% in price, from $55.99 to $86.72 a short ton, against 23% for subbituminous ($14.72 to $18.06) and 17% for lignite ($19.44 to $22.81), in each year's dollars.",
+   "figures": {
+    "lig_2014": 19.44,
+    "lig_2024": 22.81,
+    "lig_pct": 17.33539094650205,
+    "sub_2014": 14.72,
+    "sub_2024": 18.06,
+    "sub_pct": 22.690217391304323,
+    "bit_2014": 55.99,
+    "bit_2024": 86.72,
+    "bit_pct": 54.88480085729594,
+    "ant_2014": 90.98,
+    "ant_2024": 156.21,
+    "ant_pct": 71.69707628050122,
+    "tot_2014": 34.83,
+    "tot_2024": 52.47,
+    "tot_pct": 50.64599483204135
+   },
+   "spec": [],
+   "tables": [
+    "eia_coal_price_rank_annual"
+   ],
+   "careful": "EIA's average sales price of coal by rank, the United States, USD per short ton, in the dollars of each year (not adjusted for inflation).",
+   "note": ""
+  },
+  {
+   "id": "q1480",
+   "question": "On how many days from 1 to 15 December 2026 did America's batteries (the lower 48) discharge more than on any day of the same span of 2025?",
+   "status": "answered",
+   "sentence": "On 8 of the 11 days held from 1 to 11 December 2026, America's batteries discharged more than on any day of 1 to 15 December 2025, whose most was 39.4 GWh; the most in 2026 was 65.9 GWh.",
+   "figures": {
+    "missing_2024": "none",
+    "days_2024": 15,
+    "max_mwh_2024": 17219.0,
+    "sum_mwh_2024": 200552.0,
+    "missing_2025": "none",
+    "days_2025": 15,
+    "max_mwh_2025": 39410.0,
+    "sum_mwh_2025": 483158.0,
+    "missing_2026": "2026-12-12;2026-12-13;2026-12-14;2026-12-15",
+    "days_2026": 11,
+    "max_mwh_2026": 65896.0,
+    "sum_mwh_2026": 536477.0,
+    "days_2026_above_2025_max": 8
+   },
+   "spec": [],
+   "tables": [
+    "storage_daily_cycle"
+   ],
+   "careful": "The ERW's battery daily cycle from EIA-930's hourly battery output for the lower 48 (EIA's US48 total): energy discharged each Eastern day, MWh. The table keeps only complete days that ended at least 48 hours before its run; 2026 holds 1 to 11 December (the missing days are named). EIA-930's battery output is what balancing authorities report.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+# Chain 920, q1462: How much of California's grid supply came from imports from 1 to 15 December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:40:15Z
+# Careful: CAISO's Today's Outlook, supply by fuel source: each hour's mean of its 5-minute MW, so an hour's MW is its MWh. Supply is CAISO's 13 sources summed, imports among them, batteries positive when discharging as the table gives them; an hour counts when all 13 are held. 1 December 00:00 to 16 December 00:00 Pacific; both years hold all 360 hours. Imports are CAISO's own column.
+# caiso_fuel_supply: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# caiso_fuel_supply: Retrieved: 20261216T081016Z (UTC) by warehouse/connectors/caiso_fuel_supply.py
+# caiso_fuel_supply: Source: caiso:todays_outlook_fuelsource California ISO, Today's Outlook, supply by fuel source history files (https://www.caiso.com/outlook/history/YYYYMMDD/fuelsource.csv)
+table,entity,variable,ts_utc,value,role,label
+caiso_fuel_supply,caiso:ISO,imports_mw,2025-06-01T00:00:00Z,1400834.0842,"California: imports, 2025-06 Pacific (MWh, hours with all 13 sources)",imports 2025-06
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2025-06-01T00:00:00Z,18155925.1692,"California: the 13 sources summed, 2025-06 Pacific (MWh)",supply 2025-06
+caiso_fuel_supply,caiso:ISO,imports_mw,2025-07-01T00:00:00Z,1489069.0831,"California: imports, 2025-07 Pacific (MWh, hours with all 13 sources)",imports 2025-07
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2025-07-01T00:00:00Z,19897279.2527,"California: the 13 sources summed, 2025-07 Pacific (MWh)",supply 2025-07
+caiso_fuel_supply,caiso:ISO,imports_mw,2025-08-01T00:00:00Z,2078641.1672,"California: imports, 2025-08 Pacific (MWh, hours with all 13 sources)",imports 2025-08
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2025-08-01T00:00:00Z,21765784.9995,"California: the 13 sources summed, 2025-08 Pacific (MWh)",supply 2025-08
+caiso_fuel_supply,caiso:ISO,imports_mw,2025-09-01T00:00:00Z,3048513.5833,"California: imports, 2025-09 Pacific (MWh, hours with all 13 sources)",imports 2025-09
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2025-09-01T00:00:00Z,20136855.5819,"California: the 13 sources summed, 2025-09 Pacific (MWh)",supply 2025-09
+caiso_fuel_supply,caiso:ISO,imports_mw,2025-10-01T00:00:00Z,3017310.3332,"California: imports, 2025-10 Pacific (MWh, hours with all 13 sources)",imports 2025-10
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2025-10-01T00:00:00Z,17278996.755400002,"California: the 13 sources summed, 2025-10 Pacific (MWh)",supply 2025-10
+caiso_fuel_supply,caiso:ISO,imports_mw,2025-11-01T00:00:00Z,3206722.1662999997,"California: imports, 2025-11 Pacific (MWh, hours with all 13 sources)",imports 2025-11
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2025-11-01T00:00:00Z,15734979.9963,"California: the 13 sources summed, 2025-11 Pacific (MWh)",supply 2025-11
+caiso_fuel_supply,caiso:ISO,imports_mw,2025-12-01T00:00:00Z,5256525.0835,"California: imports, 2025-12 Pacific (MWh, hours with all 13 sources)",imports 2025-12
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2025-12-01T00:00:00Z,17591690.7509,"California: the 13 sources summed, 2025-12 Pacific (MWh)",supply 2025-12
+caiso_fuel_supply,caiso:ISO,imports_mw,2026-01-01T00:00:00Z,4769666.3338,"California: imports, 2026-01 Pacific (MWh, hours with all 13 sources)",imports 2026-01
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2026-01-01T00:00:00Z,16793589.587700002,"California: the 13 sources summed, 2026-01 Pacific (MWh)",supply 2026-01
+caiso_fuel_supply,caiso:ISO,imports_mw,2026-02-01T00:00:00Z,3658757.8331999998,"California: imports, 2026-02 Pacific (MWh, hours with all 13 sources)",imports 2026-02
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2026-02-01T00:00:00Z,14886792.0833,"California: the 13 sources summed, 2026-02 Pacific (MWh)",supply 2026-02
+caiso_fuel_supply,caiso:ISO,imports_mw,2026-03-01T00:00:00Z,3454022.0,"California: imports, 2026-03 Pacific (MWh, hours with all 13 sources)",imports 2026-03
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2026-03-01T00:00:00Z,17099633.4986,"California: the 13 sources summed, 2026-03 Pacific (MWh)",supply 2026-03
+caiso_fuel_supply,caiso:ISO,imports_mw,2026-04-01T00:00:00Z,2458880.0834,"California: imports, 2026-04 Pacific (MWh, hours with all 13 sources)",imports 2026-04
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2026-04-01T00:00:00Z,15570829.673,"California: the 13 sources summed, 2026-04 Pacific (MWh)",supply 2026-04
+caiso_fuel_supply,caiso:ISO,imports_mw,2026-05-01T00:00:00Z,1932827.5837,"California: imports, 2026-05 Pacific (MWh, hours with all 13 sources)",imports 2026-05
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2026-05-01T00:00:00Z,16684645.3332,"California: the 13 sources summed, 2026-05 Pacific (MWh)",supply 2026-05
+caiso_fuel_supply,caiso:ISO,imports_mw,2026-06-01T00:00:00Z,2437224.5848000003,"California: imports, 2026-06 Pacific (MWh, hours with all 13 sources)",imports 2026-06
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2026-06-01T00:00:00Z,18378605.5031,"California: the 13 sources summed, 2026-06 Pacific (MWh)",supply 2026-06
+caiso_fuel_supply,caiso:ISO,imports_mw,2026-07-01T00:00:00Z,1733985.5827000001,"California: imports, 2026-07 Pacific (MWh, hours with all 13 sources)",imports 2026-07
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2026-07-01T00:00:00Z,21695804.086200003,"California: the 13 sources summed, 2026-07 Pacific (MWh)",supply 2026-07
+caiso_fuel_supply,caiso:ISO,imports_mw,2026-08-01T00:00:00Z,1546624.9175,"California: imports, 2026-08 Pacific (MWh, hours with all 13 sources)",imports 2026-08
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2026-08-01T00:00:00Z,22657679.7476,"California: the 13 sources summed, 2026-08 Pacific (MWh)",supply 2026-08
+caiso_fuel_supply,caiso:ISO,imports_mw,2026-09-01T00:00:00Z,3160606.5003,"California: imports, 2026-09 Pacific (MWh, hours with all 13 sources)",imports 2026-09
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2026-09-01T00:00:00Z,19281871.668899998,"California: the 13 sources summed, 2026-09 Pacific (MWh)",supply 2026-09
+caiso_fuel_supply,caiso:ISO,imports_mw,2026-10-01T00:00:00Z,1920060.0005,"California: imports, 2026-10 Pacific (MWh, hours with all 13 sources)",imports 2026-10
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2026-10-01T00:00:00Z,19233096.833300002,"California: the 13 sources summed, 2026-10 Pacific (MWh)",supply 2026-10
+caiso_fuel_supply,caiso:ISO,imports_mw,2026-11-01T00:00:00Z,1389523.4174,"California: imports, 2026-11 Pacific (MWh, hours with all 13 sources)",imports 2026-11
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2026-11-01T00:00:00Z,14757609.079599999,"California: the 13 sources summed, 2026-11 Pacific (MWh)",supply 2026-11
+caiso_fuel_supply,caiso:ISO,imports_mw,2026-12-01T00:00:00Z,1021700.1671,"California: imports, 2026-12 Pacific (MWh, hours with all 13 sources)",imports 2026-12
+caiso_fuel_supply,caiso:ISO,supply_13_sources,2026-12-01T00:00:00Z,8372396.836,"California: the 13 sources summed, 2026-12 Pacific (MWh)",supply 2026-12

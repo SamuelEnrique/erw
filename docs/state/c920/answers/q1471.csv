@@ -1,0 +1,39 @@
+# Chain 920, q1471: How many months did projects that began operating in 2025 take from interconnection request to operation, against those of 2015, grid by grid?
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:40:15Z
+# Careful: Berkeley Lab's Queued Up, 2026 edition (projects through 2025): the median months from interconnection request to commercial operation of the projects that began operating in the year, by grid. A grid with few projects in a year has a median that moves a lot; the projects counted are given beside each median. MISO and NYISO hold no project operating in 2025 here.
+# interconnection_durations_summary: Retrieved: 20261022T094656Z (UTC), computed from the tables held; no request was made.
+# interconnection_durations_summary: Source: lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up data file, https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics
+# interconnection_durations_summary: File holds 1365 rows, one snapshot; the previous file held 1365 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+interconnection_durations_summary,lbnl_durations:caiso,median_months,2015-01-01T00:00:00Z,63.85,"CAISO: median_months, projects operating in 2015",caiso median_months 2015
+interconnection_durations_summary,lbnl_durations:caiso,median_months,2025-01-01T00:00:00Z,109.6,"CAISO: median_months, projects operating in 2025",caiso median_months 2025
+interconnection_durations_summary,lbnl_durations:caiso,projects,2015-01-01T00:00:00Z,20.0,"CAISO: projects, projects operating in 2015",caiso projects 2015
+interconnection_durations_summary,lbnl_durations:caiso,projects,2025-01-01T00:00:00Z,14.0,"CAISO: projects, projects operating in 2025",caiso projects 2025
+interconnection_durations_summary,lbnl_durations:ercot,median_months,2015-01-01T00:00:00Z,42.9,"ERCOT: median_months, projects operating in 2015",ercot median_months 2015
+interconnection_durations_summary,lbnl_durations:ercot,median_months,2025-01-01T00:00:00Z,48.7,"ERCOT: median_months, projects operating in 2025",ercot median_months 2025
+interconnection_durations_summary,lbnl_durations:ercot,projects,2015-01-01T00:00:00Z,21.0,"ERCOT: projects, projects operating in 2015",ercot projects 2015
+interconnection_durations_summary,lbnl_durations:ercot,projects,2025-01-01T00:00:00Z,69.0,"ERCOT: projects, projects operating in 2025",ercot projects 2025
+interconnection_durations_summary,lbnl_durations:miso,median_months,2015-01-01T00:00:00Z,36.5,"MISO: median_months, projects operating in 2015",miso median_months 2015
+interconnection_durations_summary,lbnl_durations:miso,projects,2015-01-01T00:00:00Z,11.0,"MISO: projects, projects operating in 2015",miso projects 2015
+interconnection_durations_summary,lbnl_durations:nyiso,median_months,2015-01-01T00:00:00Z,56.9,"NYISO: median_months, projects operating in 2015",nyiso median_months 2015
+interconnection_durations_summary,lbnl_durations:nyiso,projects,2015-01-01T00:00:00Z,1.0,"NYISO: projects, projects operating in 2015",nyiso projects 2015
+interconnection_durations_summary,lbnl_durations:pjm,median_months,2015-01-01T00:00:00Z,31.2,"PJM: median_months, projects operating in 2015",pjm median_months 2015
+interconnection_durations_summary,lbnl_durations:pjm,median_months,2025-01-01T00:00:00Z,83.1,"PJM: median_months, projects operating in 2025",pjm median_months 2025
+interconnection_durations_summary,lbnl_durations:pjm,projects,2015-01-01T00:00:00Z,72.0,"PJM: projects, projects operating in 2015",pjm projects 2015
+interconnection_durations_summary,lbnl_durations:pjm,projects,2025-01-01T00:00:00Z,47.0,"PJM: projects, projects operating in 2025",pjm projects 2025
+interconnection_durations_summary,lbnl_durations:southeast,median_months,2015-01-01T00:00:00Z,34.9,"the Southeast: median_months, projects operating in 2015",southeast median_months 2015
+interconnection_durations_summary,lbnl_durations:southeast,median_months,2025-01-01T00:00:00Z,54.4,"the Southeast: median_months, projects operating in 2025",southeast median_months 2025
+interconnection_durations_summary,lbnl_durations:southeast,projects,2015-01-01T00:00:00Z,4.0,"the Southeast: projects, projects operating in 2015",southeast projects 2015
+interconnection_durations_summary,lbnl_durations:southeast,projects,2025-01-01T00:00:00Z,19.0,"the Southeast: projects, projects operating in 2025",southeast projects 2025
+interconnection_durations_summary,lbnl_durations:spp,median_months,2015-01-01T00:00:00Z,34.05,"SPP: median_months, projects operating in 2015",spp median_months 2015
+interconnection_durations_summary,lbnl_durations:spp,median_months,2025-01-01T00:00:00Z,66.4,"SPP: median_months, projects operating in 2025",spp median_months 2025
+interconnection_durations_summary,lbnl_durations:spp,projects,2015-01-01T00:00:00Z,22.0,"SPP: projects, projects operating in 2015",spp projects 2015
+interconnection_durations_summary,lbnl_durations:spp,projects,2025-01-01T00:00:00Z,11.0,"SPP: projects, projects operating in 2025",spp projects 2025
+interconnection_durations_summary,lbnl_durations:us,median_months,2015-01-01T00:00:00Z,37.85,"the US: median_months, projects operating in 2015",us median_months 2015
+interconnection_durations_summary,lbnl_durations:us,median_months,2025-01-01T00:00:00Z,65.3,"the US: median_months, projects operating in 2025",us median_months 2025
+interconnection_durations_summary,lbnl_durations:us,projects,2015-01-01T00:00:00Z,158.0,"the US: projects, projects operating in 2015",us projects 2015
+interconnection_durations_summary,lbnl_durations:us,projects,2025-01-01T00:00:00Z,163.0,"the US: projects, projects operating in 2025",us projects 2025
+interconnection_durations_summary,lbnl_durations:west,median_months,2015-01-01T00:00:00Z,15.6,"the West outside CAISO: median_months, projects operating in 2015",west median_months 2015
+interconnection_durations_summary,lbnl_durations:west,median_months,2025-01-01T00:00:00Z,38.6,"the West outside CAISO: median_months, projects operating in 2025",west median_months 2025
+interconnection_durations_summary,lbnl_durations:west,projects,2015-01-01T00:00:00Z,7.0,"the West outside CAISO: projects, projects operating in 2015",west projects 2015
+interconnection_durations_summary,lbnl_durations:west,projects,2025-01-01T00:00:00Z,3.0,"the West outside CAISO: projects, projects operating in 2025",west projects 2025
