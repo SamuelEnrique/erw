@@ -36,8 +36,8 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 - **C940-62, units and repeats checked whole on table48** (no change to the table):
   - Units: all 989 figures give their MW from the value and unit as written (MW 393, GW 332, gigawatts 113, GWs 60, megawatts 57, MWs 20, gigawatt 10, megawatt 4); 0 differ (`runs/c940/units_check.out`). Largest: Oncor's 298 GW queue (6 August 2026); smallest: NorthWestern's 5 MW (31 July 2025).
-  - Repeats (`runs/c940/dup_check.out`): no event id twice; no figure taken twice from one sentence. Within one document, 27 figures are restated in a second sentence with the same company and stage (28 rows), as the method note's "not a sum" allows; chain 900's readers give 23 more rows that repeat a figure under another year, measure or quarter of the same slide (PG&E's slides show two quarters side by side).
-  - The method note draft now states the 28.
+  - Repeats (`runs/c940/dup_check.out`): no event id twice; no figure taken twice from one sentence. Within one document, 27 figures are restated in a second sentence with the same company and stage (28 rows), as the method note's "not a sum" allows; chain 900's readers give 27 more rows that repeat a figure under another year, measure or quarter of the same slide (PG&E's slides show two quarters side by side).
+  - The method note draft now states the 28 and the 27.
 
 ## 12:19 UTC
 
