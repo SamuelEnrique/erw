@@ -35,6 +35,20 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:27 UTC
+
+- **C940-185, figures not taken, table113: 1,672 (table84: 1,639), and a fresh draw of 60 (eye read 58, seed 94058, earlier draws left out, `runs/c940/eye58/`): no change.**
+  - The rise is repeats, 123 to 154 (mends 103 and 107 join more copies), and "an earlier value" 61 to 64: Oncor's 17, 8 and 44 GW of the chart's earlier quarter (mend 104, C940-156). The other reasons count as before, but "not load" 828 to 827.
+  - 60 of 60 rightly left out:
+    - thresholds (Southern's "greater than 100 MWs" contracts, Idaho's 20 MW special contracts, Xcel's 50 and 100 MW tariffs, Utah's 100 MW law, a Delaware bill's "30+ GW");
+    - generation, storage and renewable programs;
+    - peaks (ConEd's 12,610 MW, AEP's "more than 60 gigawatts", Oncor's 31 and 31.4 GW);
+    - transmission capacity (AEP's 765 kV lines' 3.2 GW);
+    - FirstEnergy's deck totals of two stages;
+    - PG&E's "1 GW = 1% Or More Electric Bill Reduction", a sensitivity;
+    - CenterPoint's "~61GW" with no label, as in C940-135.
+  - One reason is loose: Xcel's "5,300 MW to 10,200 MW of nameplate capacity" of resource needs (N37) is left out as "an earlier value". It is the low end of a range of generation, and rightly left out.
+
 ## 16:26 UTC
 
 - **C940-184, repeats counted again on table113 (`runs/c940/repeats_count113.out`); method note updated.** Of 955 figures, the generic reader's extra rows that repeat a figure of the same document under another date or state fall from 29 (table84) to 15: another service date 12, another state 1, both 1, another period or grid 1. Mends 103 (C940-155) and 107 (C940-162) now join a copy with no stage, or with no state where the dates agree, to its stated copy. Chain 900's readers' 27 are as before. The method note's "same counts ... on the next one built" said otherwise; it now gives both counts.
