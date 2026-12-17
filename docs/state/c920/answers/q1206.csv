@@ -1,0 +1,215 @@
+# Chain 920, q1206: In how many states did transport put out more CO2 than electricity did in 2022, against 2005?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:35:47Z
+# Careful: EIA's energy-related CO2 by state: the transportation sector (TC) against the electric power sector (EC), all fuels, tonnes; the 50 states and the District of Columbia. Electricity's CO2 is counted where the power is made, not where it is used, so a state that buys its power from others counts little of it.
+# eia_co2_state_annual: Retrieved: 20261021T214754Z (UTC) by warehouse/connectors/eia_co2_state.py; 0 requests of 17
+# eia_co2_state_annual: Source: eia:co2-emissions/co2-emissions-aggregates U.S. Energy Information Administration, State Energy-Related Carbon Dioxide Emissions (API v2, route co2-emissions/co2-emissions-aggregates), https://www.eia.gov/environment/emissions/state/
+# eia_co2_state_annual: File holds 66144 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_co2_state_annual,eia_co2:AK:EC:TO,co2,2005-01-01T00:00:00Z,3239085.0,"electric power, all fuels (tCO2)",AK 2005
+eia_co2_state_annual,eia_co2:AK:TC:TO,co2,2005-01-01T00:00:00Z,19028729.0,"transport, all fuels (tCO2)",AK 2005
+eia_co2_state_annual,eia_co2:AL:EC:TO,co2,2005-01-01T00:00:00Z,82289049.0,"electric power, all fuels (tCO2)",AL 2005
+eia_co2_state_annual,eia_co2:AL:TC:TO,co2,2005-01-01T00:00:00Z,34830088.0,"transport, all fuels (tCO2)",AL 2005
+eia_co2_state_annual,eia_co2:AR:EC:TO,co2,2005-01-01T00:00:00Z,25561284.0,"electric power, all fuels (tCO2)",AR 2005
+eia_co2_state_annual,eia_co2:AR:TC:TO,co2,2005-01-01T00:00:00Z,20576960.0,"transport, all fuels (tCO2)",AR 2005
+eia_co2_state_annual,eia_co2:AZ:EC:TO,co2,2005-01-01T00:00:00Z,51290849.0,"electric power, all fuels (tCO2)",AZ 2005
+eia_co2_state_annual,eia_co2:AZ:TC:TO,co2,2005-01-01T00:00:00Z,36866604.0,"transport, all fuels (tCO2)",AZ 2005
+eia_co2_state_annual,eia_co2:CA:EC:TO,co2,2005-01-01T00:00:00Z,41949236.0,"electric power, all fuels (tCO2)",CA 2005
+eia_co2_state_annual,eia_co2:CA:TC:TO,co2,2005-01-01T00:00:00Z,228844423.0,"transport, all fuels (tCO2)",CA 2005
+eia_co2_state_annual,eia_co2:CO:EC:TO,co2,2005-01-01T00:00:00Z,41064980.0,"electric power, all fuels (tCO2)",CO 2005
+eia_co2_state_annual,eia_co2:CO:TC:TO,co2,2005-01-01T00:00:00Z,29759352.0,"transport, all fuels (tCO2)",CO 2005
+eia_co2_state_annual,eia_co2:CT:EC:TO,co2,2005-01-01T00:00:00Z,9888625.0,"electric power, all fuels (tCO2)",CT 2005
+eia_co2_state_annual,eia_co2:CT:TC:TO,co2,2005-01-01T00:00:00Z,18298859.0,"transport, all fuels (tCO2)",CT 2005
+eia_co2_state_annual,eia_co2:DC:EC:TO,co2,2005-01-01T00:00:00Z,234555.0,"electric power, all fuels (tCO2)",DC 2005
+eia_co2_state_annual,eia_co2:DC:TC:TO,co2,2005-01-01T00:00:00Z,1370132.0,"transport, all fuels (tCO2)",DC 2005
+eia_co2_state_annual,eia_co2:DE:EC:TO,co2,2005-01-01T00:00:00Z,6441314.0,"electric power, all fuels (tCO2)",DE 2005
+eia_co2_state_annual,eia_co2:DE:TC:TO,co2,2005-01-01T00:00:00Z,5135695.0,"transport, all fuels (tCO2)",DE 2005
+eia_co2_state_annual,eia_co2:FL:EC:TO,co2,2005-01-01T00:00:00Z,126638621.0,"electric power, all fuels (tCO2)",FL 2005
+eia_co2_state_annual,eia_co2:FL:TC:TO,co2,2005-01-01T00:00:00Z,113524131.0,"transport, all fuels (tCO2)",FL 2005
+eia_co2_state_annual,eia_co2:GA:EC:TO,co2,2005-01-01T00:00:00Z,86103052.0,"electric power, all fuels (tCO2)",GA 2005
+eia_co2_state_annual,eia_co2:GA:TC:TO,co2,2005-01-01T00:00:00Z,69024796.0,"transport, all fuels (tCO2)",GA 2005
+eia_co2_state_annual,eia_co2:HI:EC:TO,co2,2005-01-01T00:00:00Z,7903318.0,"electric power, all fuels (tCO2)",HI 2005
+eia_co2_state_annual,eia_co2:HI:TC:TO,co2,2005-01-01T00:00:00Z,12832694.0,"transport, all fuels (tCO2)",HI 2005
+eia_co2_state_annual,eia_co2:IA:EC:TO,co2,2005-01-01T00:00:00Z,35955103.0,"electric power, all fuels (tCO2)",IA 2005
+eia_co2_state_annual,eia_co2:IA:TC:TO,co2,2005-01-01T00:00:00Z,21138748.0,"transport, all fuels (tCO2)",IA 2005
+eia_co2_state_annual,eia_co2:ID:EC:TO,co2,2005-01-01T00:00:00Z,618604.0,"electric power, all fuels (tCO2)",ID 2005
+eia_co2_state_annual,eia_co2:ID:TC:TO,co2,2005-01-01T00:00:00Z,8667773.0,"transport, all fuels (tCO2)",ID 2005
+eia_co2_state_annual,eia_co2:IL:EC:TO,co2,2005-01-01T00:00:00Z,94449564.0,"electric power, all fuels (tCO2)",IL 2005
+eia_co2_state_annual,eia_co2:IL:TC:TO,co2,2005-01-01T00:00:00Z,76635592.0,"transport, all fuels (tCO2)",IL 2005
+eia_co2_state_annual,eia_co2:IN:EC:TO,co2,2005-01-01T00:00:00Z,123747118.0,"electric power, all fuels (tCO2)",IN 2005
+eia_co2_state_annual,eia_co2:IN:TC:TO,co2,2005-01-01T00:00:00Z,45275714.0,"transport, all fuels (tCO2)",IN 2005
+eia_co2_state_annual,eia_co2:KS:EC:TO,co2,2005-01-01T00:00:00Z,37467888.0,"electric power, all fuels (tCO2)",KS 2005
+eia_co2_state_annual,eia_co2:KS:TC:TO,co2,2005-01-01T00:00:00Z,17769307.0,"transport, all fuels (tCO2)",KS 2005
+eia_co2_state_annual,eia_co2:KY:EC:TO,co2,2005-01-01T00:00:00Z,93271527.0,"electric power, all fuels (tCO2)",KY 2005
+eia_co2_state_annual,eia_co2:KY:TC:TO,co2,2005-01-01T00:00:00Z,33424778.000000004,"transport, all fuels (tCO2)",KY 2005
+eia_co2_state_annual,eia_co2:LA:EC:TO,co2,2005-01-01T00:00:00Z,43080407.0,"electric power, all fuels (tCO2)",LA 2005
+eia_co2_state_annual,eia_co2:LA:TC:TO,co2,2005-01-01T00:00:00Z,50934581.0,"transport, all fuels (tCO2)",LA 2005
+eia_co2_state_annual,eia_co2:MA:EC:TO,co2,2005-01-01T00:00:00Z,24506592.0,"electric power, all fuels (tCO2)",MA 2005
+eia_co2_state_annual,eia_co2:MA:TC:TO,co2,2005-01-01T00:00:00Z,33853814.0,"transport, all fuels (tCO2)",MA 2005
+eia_co2_state_annual,eia_co2:MD:EC:TO,co2,2005-01-01T00:00:00Z,32433440.0,"electric power, all fuels (tCO2)",MD 2005
+eia_co2_state_annual,eia_co2:MD:TC:TO,co2,2005-01-01T00:00:00Z,31939727.0,"transport, all fuels (tCO2)",MD 2005
+eia_co2_state_annual,eia_co2:ME:EC:TO,co2,2005-01-01T00:00:00Z,3802316.0,"electric power, all fuels (tCO2)",ME 2005
+eia_co2_state_annual,eia_co2:ME:TC:TO,co2,2005-01-01T00:00:00Z,9336356.0,"transport, all fuels (tCO2)",ME 2005
+eia_co2_state_annual,eia_co2:MI:EC:TO,co2,2005-01-01T00:00:00Z,76494872.0,"electric power, all fuels (tCO2)",MI 2005
+eia_co2_state_annual,eia_co2:MI:TC:TO,co2,2005-01-01T00:00:00Z,55405092.0,"transport, all fuels (tCO2)",MI 2005
+eia_co2_state_annual,eia_co2:MN:EC:TO,co2,2005-01-01T00:00:00Z,35935002.0,"electric power, all fuels (tCO2)",MN 2005
+eia_co2_state_annual,eia_co2:MN:TC:TO,co2,2005-01-01T00:00:00Z,36405789.0,"transport, all fuels (tCO2)",MN 2005
+eia_co2_state_annual,eia_co2:MO:EC:TO,co2,2005-01-01T00:00:00Z,79035340.0,"electric power, all fuels (tCO2)",MO 2005
+eia_co2_state_annual,eia_co2:MO:TC:TO,co2,2005-01-01T00:00:00Z,41570011.0,"transport, all fuels (tCO2)",MO 2005
+eia_co2_state_annual,eia_co2:MS:EC:TO,co2,2005-01-01T00:00:00Z,25164863.0,"electric power, all fuels (tCO2)",MS 2005
+eia_co2_state_annual,eia_co2:MS:TC:TO,co2,2005-01-01T00:00:00Z,25240633.0,"transport, all fuels (tCO2)",MS 2005
+eia_co2_state_annual,eia_co2:MT:EC:TO,co2,2005-01-01T00:00:00Z,19453811.0,"electric power, all fuels (tCO2)",MT 2005
+eia_co2_state_annual,eia_co2:MT:TC:TO,co2,2005-01-01T00:00:00Z,8284769.000000001,"transport, all fuels (tCO2)",MT 2005
+eia_co2_state_annual,eia_co2:NC:EC:TO,co2,2005-01-01T00:00:00Z,75441854.0,"electric power, all fuels (tCO2)",NC 2005
+eia_co2_state_annual,eia_co2:NC:TC:TO,co2,2005-01-01T00:00:00Z,53350655.0,"transport, all fuels (tCO2)",NC 2005
+eia_co2_state_annual,eia_co2:ND:EC:TO,co2,2005-01-01T00:00:00Z,31978349.0,"electric power, all fuels (tCO2)",ND 2005
+eia_co2_state_annual,eia_co2:ND:TC:TO,co2,2005-01-01T00:00:00Z,6242846.0,"transport, all fuels (tCO2)",ND 2005
+eia_co2_state_annual,eia_co2:NE:EC:TO,co2,2005-01-01T00:00:00Z,21565468.0,"electric power, all fuels (tCO2)",NE 2005
+eia_co2_state_annual,eia_co2:NE:TC:TO,co2,2005-01-01T00:00:00Z,12231414.0,"transport, all fuels (tCO2)",NE 2005
+eia_co2_state_annual,eia_co2:NH:EC:TO,co2,2005-01-01T00:00:00Z,7790938.0,"electric power, all fuels (tCO2)",NH 2005
+eia_co2_state_annual,eia_co2:NH:TC:TO,co2,2005-01-01T00:00:00Z,7328695.0,"transport, all fuels (tCO2)",NH 2005
+eia_co2_state_annual,eia_co2:NJ:EC:TO,co2,2005-01-01T00:00:00Z,19419896.0,"electric power, all fuels (tCO2)",NJ 2005
+eia_co2_state_annual,eia_co2:NJ:TC:TO,co2,2005-01-01T00:00:00Z,69209011.0,"transport, all fuels (tCO2)",NJ 2005
+eia_co2_state_annual,eia_co2:NM:EC:TO,co2,2005-01-01T00:00:00Z,32434546.0,"electric power, all fuels (tCO2)",NM 2005
+eia_co2_state_annual,eia_co2:NM:TC:TO,co2,2005-01-01T00:00:00Z,15321677.0,"transport, all fuels (tCO2)",NM 2005
+eia_co2_state_annual,eia_co2:NV:EC:TO,co2,2005-01-01T00:00:00Z,26612721.0,"electric power, all fuels (tCO2)",NV 2005
+eia_co2_state_annual,eia_co2:NV:TC:TO,co2,2005-01-01T00:00:00Z,16784337.0,"transport, all fuels (tCO2)",NV 2005
+eia_co2_state_annual,eia_co2:NY:EC:TO,co2,2005-01-01T00:00:00Z,55393936.0,"electric power, all fuels (tCO2)",NY 2005
+eia_co2_state_annual,eia_co2:NY:TC:TO,co2,2005-01-01T00:00:00Z,73363215.0,"transport, all fuels (tCO2)",NY 2005
+eia_co2_state_annual,eia_co2:OH:EC:TO,co2,2005-01-01T00:00:00Z,134210682.0,"electric power, all fuels (tCO2)",OH 2005
+eia_co2_state_annual,eia_co2:OH:TC:TO,co2,2005-01-01T00:00:00Z,70922291.0,"transport, all fuels (tCO2)",OH 2005
+eia_co2_state_annual,eia_co2:OK:EC:TO,co2,2005-01-01T00:00:00Z,49766255.0,"electric power, all fuels (tCO2)",OK 2005
+eia_co2_state_annual,eia_co2:OK:TC:TO,co2,2005-01-01T00:00:00Z,30645567.0,"transport, all fuels (tCO2)",OK 2005
+eia_co2_state_annual,eia_co2:OR:EC:TO,co2,2005-01-01T00:00:00Z,8186337.0,"electric power, all fuels (tCO2)",OR 2005
+eia_co2_state_annual,eia_co2:OR:TC:TO,co2,2005-01-01T00:00:00Z,23270625.0,"transport, all fuels (tCO2)",OR 2005
+eia_co2_state_annual,eia_co2:PA:EC:TO,co2,2005-01-01T00:00:00Z,125759395.0,"electric power, all fuels (tCO2)",PA 2005
+eia_co2_state_annual,eia_co2:PA:TC:TO,co2,2005-01-01T00:00:00Z,72470345.0,"transport, all fuels (tCO2)",PA 2005
+eia_co2_state_annual,eia_co2:RI:EC:TO,co2,2005-01-01T00:00:00Z,2389674.0,"electric power, all fuels (tCO2)",RI 2005
+eia_co2_state_annual,eia_co2:RI:TC:TO,co2,2005-01-01T00:00:00Z,4339942.0,"transport, all fuels (tCO2)",RI 2005
+eia_co2_state_annual,eia_co2:SC:EC:TO,co2,2005-01-01T00:00:00Z,40414932.0,"electric power, all fuels (tCO2)",SC 2005
+eia_co2_state_annual,eia_co2:SC:TC:TO,co2,2005-01-01T00:00:00Z,30486066.0,"transport, all fuels (tCO2)",SC 2005
+eia_co2_state_annual,eia_co2:SD:EC:TO,co2,2005-01-01T00:00:00Z,3304933.0,"electric power, all fuels (tCO2)",SD 2005
+eia_co2_state_annual,eia_co2:SD:TC:TO,co2,2005-01-01T00:00:00Z,6072661.0,"transport, all fuels (tCO2)",SD 2005
+eia_co2_state_annual,eia_co2:TN:EC:TO,co2,2005-01-01T00:00:00Z,55494158.0,"electric power, all fuels (tCO2)",TN 2005
+eia_co2_state_annual,eia_co2:TN:TC:TO,co2,2005-01-01T00:00:00Z,45327787.0,"transport, all fuels (tCO2)",TN 2005
+eia_co2_state_annual,eia_co2:TX:EC:TO,co2,2005-01-01T00:00:00Z,230601272.0,"electric power, all fuels (tCO2)",TX 2005
+eia_co2_state_annual,eia_co2:TX:TC:TO,co2,2005-01-01T00:00:00Z,194358279.0,"transport, all fuels (tCO2)",TX 2005
+eia_co2_state_annual,eia_co2:US:EC:TO,co2,2005-01-01T00:00:00Z,2400544484.0,"electric power, all fuels (tCO2)",US 2005
+eia_co2_state_annual,eia_co2:US:TC:TO,co2,2005-01-01T00:00:00Z,1988137733.0,"transport, all fuels (tCO2)",US 2005
+eia_co2_state_annual,eia_co2:UT:EC:TO,co2,2005-01-01T00:00:00Z,36234084.0,"electric power, all fuels (tCO2)",UT 2005
+eia_co2_state_annual,eia_co2:UT:TC:TO,co2,2005-01-01T00:00:00Z,16678545.0,"transport, all fuels (tCO2)",UT 2005
+eia_co2_state_annual,eia_co2:VA:EC:TO,co2,2005-01-01T00:00:00Z,42092615.0,"electric power, all fuels (tCO2)",VA 2005
+eia_co2_state_annual,eia_co2:VA:TC:TO,co2,2005-01-01T00:00:00Z,55485501.0,"transport, all fuels (tCO2)",VA 2005
+eia_co2_state_annual,eia_co2:VT:EC:TO,co2,2005-01-01T00:00:00Z,6765.0,"electric power, all fuels (tCO2)",VT 2005
+eia_co2_state_annual,eia_co2:VT:TC:TO,co2,2005-01-01T00:00:00Z,3841608.0,"transport, all fuels (tCO2)",VT 2005
+eia_co2_state_annual,eia_co2:WA:EC:TO,co2,2005-01-01T00:00:00Z,14175219.0,"electric power, all fuels (tCO2)",WA 2005
+eia_co2_state_annual,eia_co2:WA:TC:TO,co2,2005-01-01T00:00:00Z,43414460.0,"transport, all fuels (tCO2)",WA 2005
+eia_co2_state_annual,eia_co2:WI:EC:TO,co2,2005-01-01T00:00:00Z,49224344.0,"electric power, all fuels (tCO2)",WI 2005
+eia_co2_state_annual,eia_co2:WI:TC:TO,co2,2005-01-01T00:00:00Z,30133442.0,"transport, all fuels (tCO2)",WI 2005
+eia_co2_state_annual,eia_co2:WV:EC:TO,co2,2005-01-01T00:00:00Z,86152600.0,"electric power, all fuels (tCO2)",WV 2005
+eia_co2_state_annual,eia_co2:WV:TC:TO,co2,2005-01-01T00:00:00Z,12533789.0,"transport, all fuels (tCO2)",WV 2005
+eia_co2_state_annual,eia_co2:WY:EC:TO,co2,2005-01-01T00:00:00Z,43873096.0,"electric power, all fuels (tCO2)",WY 2005
+eia_co2_state_annual,eia_co2:WY:TC:TO,co2,2005-01-01T00:00:00Z,8349828.000000001,"transport, all fuels (tCO2)",WY 2005
+eia_co2_state_annual,eia_co2:AK:EC:TO,co2,2022-01-01T00:00:00Z,2847137.0,"electric power, all fuels (tCO2)",AK 2022
+eia_co2_state_annual,eia_co2:AK:TC:TO,co2,2022-01-01T00:00:00Z,13565957.0,"transport, all fuels (tCO2)",AK 2022
+eia_co2_state_annual,eia_co2:AL:EC:TO,co2,2022-01-01T00:00:00Z,50157258.0,"electric power, all fuels (tCO2)",AL 2022
+eia_co2_state_annual,eia_co2:AL:TC:TO,co2,2022-01-01T00:00:00Z,36628870.0,"transport, all fuels (tCO2)",AL 2022
+eia_co2_state_annual,eia_co2:AR:EC:TO,co2,2022-01-01T00:00:00Z,30312196.0,"electric power, all fuels (tCO2)",AR 2022
+eia_co2_state_annual,eia_co2:AR:TC:TO,co2,2022-01-01T00:00:00Z,19087802.0,"transport, all fuels (tCO2)",AR 2022
+eia_co2_state_annual,eia_co2:AZ:EC:TO,co2,2022-01-01T00:00:00Z,32671634.0,"electric power, all fuels (tCO2)",AZ 2022
+eia_co2_state_annual,eia_co2:AZ:TC:TO,co2,2022-01-01T00:00:00Z,38246772.0,"transport, all fuels (tCO2)",AZ 2022
+eia_co2_state_annual,eia_co2:CA:EC:TO,co2,2022-01-01T00:00:00Z,35375168.0,"electric power, all fuels (tCO2)",CA 2022
+eia_co2_state_annual,eia_co2:CA:TC:TO,co2,2022-01-01T00:00:00Z,183926108.0,"transport, all fuels (tCO2)",CA 2022
+eia_co2_state_annual,eia_co2:CO:EC:TO,co2,2022-01-01T00:00:00Z,29164897.0,"electric power, all fuels (tCO2)",CO 2022
+eia_co2_state_annual,eia_co2:CO:TC:TO,co2,2022-01-01T00:00:00Z,34135715.0,"transport, all fuels (tCO2)",CO 2022
+eia_co2_state_annual,eia_co2:CT:EC:TO,co2,2022-01-01T00:00:00Z,9247055.0,"electric power, all fuels (tCO2)",CT 2022
+eia_co2_state_annual,eia_co2:CT:TC:TO,co2,2022-01-01T00:00:00Z,14893432.0,"transport, all fuels (tCO2)",CT 2022
+eia_co2_state_annual,eia_co2:DC:EC:TO,co2,2022-01-01T00:00:00Z,0.0,"electric power, all fuels (tCO2)",DC 2022
+eia_co2_state_annual,eia_co2:DC:TC:TO,co2,2022-01-01T00:00:00Z,1003381.0,"transport, all fuels (tCO2)",DC 2022
+eia_co2_state_annual,eia_co2:DE:EC:TO,co2,2022-01-01T00:00:00Z,2001928.0,"electric power, all fuels (tCO2)",DE 2022
+eia_co2_state_annual,eia_co2:DE:TC:TO,co2,2022-01-01T00:00:00Z,5180713.0,"transport, all fuels (tCO2)",DE 2022
+eia_co2_state_annual,eia_co2:FL:EC:TO,co2,2022-01-01T00:00:00Z,92725765.0,"electric power, all fuels (tCO2)",FL 2022
+eia_co2_state_annual,eia_co2:FL:TC:TO,co2,2022-01-01T00:00:00Z,118327627.0,"transport, all fuels (tCO2)",FL 2022
+eia_co2_state_annual,eia_co2:GA:EC:TO,co2,2022-01-01T00:00:00Z,40434226.0,"electric power, all fuels (tCO2)",GA 2022
+eia_co2_state_annual,eia_co2:GA:TC:TO,co2,2022-01-01T00:00:00Z,59362392.0,"transport, all fuels (tCO2)",GA 2022
+eia_co2_state_annual,eia_co2:HI:EC:TO,co2,2022-01-01T00:00:00Z,5757056.0,"electric power, all fuels (tCO2)",HI 2022
+eia_co2_state_annual,eia_co2:HI:TC:TO,co2,2022-01-01T00:00:00Z,10931019.0,"transport, all fuels (tCO2)",HI 2022
+eia_co2_state_annual,eia_co2:IA:EC:TO,co2,2022-01-01T00:00:00Z,20564822.0,"electric power, all fuels (tCO2)",IA 2022
+eia_co2_state_annual,eia_co2:IA:TC:TO,co2,2022-01-01T00:00:00Z,19701520.0,"transport, all fuels (tCO2)",IA 2022
+eia_co2_state_annual,eia_co2:ID:EC:TO,co2,2022-01-01T00:00:00Z,1769249.0,"electric power, all fuels (tCO2)",ID 2022
+eia_co2_state_annual,eia_co2:ID:TC:TO,co2,2022-01-01T00:00:00Z,11540666.0,"transport, all fuels (tCO2)",ID 2022
+eia_co2_state_annual,eia_co2:IL:EC:TO,co2,2022-01-01T00:00:00Z,48752945.0,"electric power, all fuels (tCO2)",IL 2022
+eia_co2_state_annual,eia_co2:IL:TC:TO,co2,2022-01-01T00:00:00Z,59768096.0,"transport, all fuels (tCO2)",IL 2022
+eia_co2_state_annual,eia_co2:IN:EC:TO,co2,2022-01-01T00:00:00Z,68576732.0,"electric power, all fuels (tCO2)",IN 2022
+eia_co2_state_annual,eia_co2:IN:TC:TO,co2,2022-01-01T00:00:00Z,38397280.0,"transport, all fuels (tCO2)",IN 2022
+eia_co2_state_annual,eia_co2:KS:EC:TO,co2,2022-01-01T00:00:00Z,23291736.0,"electric power, all fuels (tCO2)",KS 2022
+eia_co2_state_annual,eia_co2:KS:TC:TO,co2,2022-01-01T00:00:00Z,17981903.0,"transport, all fuels (tCO2)",KS 2022
+eia_co2_state_annual,eia_co2:KY:EC:TO,co2,2022-01-01T00:00:00Z,55730205.0,"electric power, all fuels (tCO2)",KY 2022
+eia_co2_state_annual,eia_co2:KY:TC:TO,co2,2022-01-01T00:00:00Z,33604019.0,"transport, all fuels (tCO2)",KY 2022
+eia_co2_state_annual,eia_co2:LA:EC:TO,co2,2022-01-01T00:00:00Z,32094999.0,"electric power, all fuels (tCO2)",LA 2022
+eia_co2_state_annual,eia_co2:LA:TC:TO,co2,2022-01-01T00:00:00Z,47346038.0,"transport, all fuels (tCO2)",LA 2022
+eia_co2_state_annual,eia_co2:MA:EC:TO,co2,2022-01-01T00:00:00Z,6803286.0,"electric power, all fuels (tCO2)",MA 2022
+eia_co2_state_annual,eia_co2:MA:TC:TO,co2,2022-01-01T00:00:00Z,28032768.0,"transport, all fuels (tCO2)",MA 2022
+eia_co2_state_annual,eia_co2:MD:EC:TO,co2,2022-01-01T00:00:00Z,10491933.0,"electric power, all fuels (tCO2)",MD 2022
+eia_co2_state_annual,eia_co2:MD:TC:TO,co2,2022-01-01T00:00:00Z,25868557.0,"transport, all fuels (tCO2)",MD 2022
+eia_co2_state_annual,eia_co2:ME:EC:TO,co2,2022-01-01T00:00:00Z,1731951.0,"electric power, all fuels (tCO2)",ME 2022
+eia_co2_state_annual,eia_co2:ME:TC:TO,co2,2022-01-01T00:00:00Z,7234032.0,"transport, all fuels (tCO2)",ME 2022
+eia_co2_state_annual,eia_co2:MI:EC:TO,co2,2022-01-01T00:00:00Z,56020847.0,"electric power, all fuels (tCO2)",MI 2022
+eia_co2_state_annual,eia_co2:MI:TC:TO,co2,2022-01-01T00:00:00Z,47183900.0,"transport, all fuels (tCO2)",MI 2022
+eia_co2_state_annual,eia_co2:MN:EC:TO,co2,2022-01-01T00:00:00Z,19891670.0,"electric power, all fuels (tCO2)",MN 2022
+eia_co2_state_annual,eia_co2:MN:TC:TO,co2,2022-01-01T00:00:00Z,29144208.0,"transport, all fuels (tCO2)",MN 2022
+eia_co2_state_annual,eia_co2:MO:EC:TO,co2,2022-01-01T00:00:00Z,56786482.0,"electric power, all fuels (tCO2)",MO 2022
+eia_co2_state_annual,eia_co2:MO:TC:TO,co2,2022-01-01T00:00:00Z,36630870.0,"transport, all fuels (tCO2)",MO 2022
+eia_co2_state_annual,eia_co2:MS:EC:TO,co2,2022-01-01T00:00:00Z,26753132.0,"electric power, all fuels (tCO2)",MS 2022
+eia_co2_state_annual,eia_co2:MS:TC:TO,co2,2022-01-01T00:00:00Z,23312926.0,"transport, all fuels (tCO2)",MS 2022
+eia_co2_state_annual,eia_co2:MT:EC:TO,co2,2022-01-01T00:00:00Z,13328051.0,"electric power, all fuels (tCO2)",MT 2022
+eia_co2_state_annual,eia_co2:MT:TC:TO,co2,2022-01-01T00:00:00Z,7904813.0,"transport, all fuels (tCO2)",MT 2022
+eia_co2_state_annual,eia_co2:NC:EC:TO,co2,2022-01-01T00:00:00Z,40082408.0,"electric power, all fuels (tCO2)",NC 2022
+eia_co2_state_annual,eia_co2:NC:TC:TO,co2,2022-01-01T00:00:00Z,54421798.0,"transport, all fuels (tCO2)",NC 2022
+eia_co2_state_annual,eia_co2:ND:EC:TO,co2,2022-01-01T00:00:00Z,27930821.0,"electric power, all fuels (tCO2)",ND 2022
+eia_co2_state_annual,eia_co2:ND:TC:TO,co2,2022-01-01T00:00:00Z,8708845.0,"transport, all fuels (tCO2)",ND 2022
+eia_co2_state_annual,eia_co2:NE:EC:TO,co2,2022-01-01T00:00:00Z,20530128.0,"electric power, all fuels (tCO2)",NE 2022
+eia_co2_state_annual,eia_co2:NE:TC:TO,co2,2022-01-01T00:00:00Z,13568960.0,"transport, all fuels (tCO2)",NE 2022
+eia_co2_state_annual,eia_co2:NH:EC:TO,co2,2022-01-01T00:00:00Z,2394520.0,"electric power, all fuels (tCO2)",NH 2022
+eia_co2_state_annual,eia_co2:NH:TC:TO,co2,2022-01-01T00:00:00Z,6701136.0,"transport, all fuels (tCO2)",NH 2022
+eia_co2_state_annual,eia_co2:NJ:EC:TO,co2,2022-01-01T00:00:00Z,14363799.0,"electric power, all fuels (tCO2)",NJ 2022
+eia_co2_state_annual,eia_co2:NJ:TC:TO,co2,2022-01-01T00:00:00Z,43587326.0,"transport, all fuels (tCO2)",NJ 2022
+eia_co2_state_annual,eia_co2:NM:EC:TO,co2,2022-01-01T00:00:00Z,17991144.0,"electric power, all fuels (tCO2)",NM 2022
+eia_co2_state_annual,eia_co2:NM:TC:TO,co2,2022-01-01T00:00:00Z,15558854.0,"transport, all fuels (tCO2)",NM 2022
+eia_co2_state_annual,eia_co2:NV:EC:TO,co2,2022-01-01T00:00:00Z,13287955.0,"electric power, all fuels (tCO2)",NV 2022
+eia_co2_state_annual,eia_co2:NV:TC:TO,co2,2022-01-01T00:00:00Z,18874884.0,"transport, all fuels (tCO2)",NV 2022
+eia_co2_state_annual,eia_co2:NY:EC:TO,co2,2022-01-01T00:00:00Z,27156012.0,"electric power, all fuels (tCO2)",NY 2022
+eia_co2_state_annual,eia_co2:NY:TC:TO,co2,2022-01-01T00:00:00Z,74927056.0,"transport, all fuels (tCO2)",NY 2022
+eia_co2_state_annual,eia_co2:OH:EC:TO,co2,2022-01-01T00:00:00Z,71029690.0,"electric power, all fuels (tCO2)",OH 2022
+eia_co2_state_annual,eia_co2:OH:TC:TO,co2,2022-01-01T00:00:00Z,58067452.0,"transport, all fuels (tCO2)",OH 2022
+eia_co2_state_annual,eia_co2:OK:EC:TO,co2,2022-01-01T00:00:00Z,25499749.0,"electric power, all fuels (tCO2)",OK 2022
+eia_co2_state_annual,eia_co2:OK:TC:TO,co2,2022-01-01T00:00:00Z,30522336.0,"transport, all fuels (tCO2)",OK 2022
+eia_co2_state_annual,eia_co2:OR:EC:TO,co2,2022-01-01T00:00:00Z,7412073.0,"electric power, all fuels (tCO2)",OR 2022
+eia_co2_state_annual,eia_co2:OR:TC:TO,co2,2022-01-01T00:00:00Z,19819582.0,"transport, all fuels (tCO2)",OR 2022
+eia_co2_state_annual,eia_co2:PA:EC:TO,co2,2022-01-01T00:00:00Z,74293430.0,"electric power, all fuels (tCO2)",PA 2022
+eia_co2_state_annual,eia_co2:PA:TC:TO,co2,2022-01-01T00:00:00Z,56425792.0,"transport, all fuels (tCO2)",PA 2022
+eia_co2_state_annual,eia_co2:RI:EC:TO,co2,2022-01-01T00:00:00Z,2778722.0,"electric power, all fuels (tCO2)",RI 2022
+eia_co2_state_annual,eia_co2:RI:TC:TO,co2,2022-01-01T00:00:00Z,3775642.0,"transport, all fuels (tCO2)",RI 2022
+eia_co2_state_annual,eia_co2:SC:EC:TO,co2,2022-01-01T00:00:00Z,24705817.0,"electric power, all fuels (tCO2)",SC 2022
+eia_co2_state_annual,eia_co2:SC:TC:TO,co2,2022-01-01T00:00:00Z,31368122.0,"transport, all fuels (tCO2)",SC 2022
+eia_co2_state_annual,eia_co2:SD:EC:TO,co2,2022-01-01T00:00:00Z,2658646.0,"electric power, all fuels (tCO2)",SD 2022
+eia_co2_state_annual,eia_co2:SD:TC:TO,co2,2022-01-01T00:00:00Z,6813690.0,"transport, all fuels (tCO2)",SD 2022
+eia_co2_state_annual,eia_co2:TN:EC:TO,co2,2022-01-01T00:00:00Z,23651994.0,"electric power, all fuels (tCO2)",TN 2022
+eia_co2_state_annual,eia_co2:TN:TC:TO,co2,2022-01-01T00:00:00Z,44848874.0,"transport, all fuels (tCO2)",TN 2022
+eia_co2_state_annual,eia_co2:TX:EC:TO,co2,2022-01-01T00:00:00Z,186185637.0,"electric power, all fuels (tCO2)",TX 2022
+eia_co2_state_annual,eia_co2:TX:TC:TO,co2,2022-01-01T00:00:00Z,219773377.0,"transport, all fuels (tCO2)",TX 2022
+eia_co2_state_annual,eia_co2:US:EC:TO,co2,2022-01-01T00:00:00Z,1532041064.0,"electric power, all fuels (tCO2)",US 2022
+eia_co2_state_annual,eia_co2:US:TC:TO,co2,2022-01-01T00:00:00Z,1839963465.0,"transport, all fuels (tCO2)",US 2022
+eia_co2_state_annual,eia_co2:UT:EC:TO,co2,2022-01-01T00:00:00Z,26539907.0,"electric power, all fuels (tCO2)",UT 2022
+eia_co2_state_annual,eia_co2:UT:TC:TO,co2,2022-01-01T00:00:00Z,19108624.0,"transport, all fuels (tCO2)",UT 2022
+eia_co2_state_annual,eia_co2:VA:EC:TO,co2,2022-01-01T00:00:00Z,22927012.0,"electric power, all fuels (tCO2)",VA 2022
+eia_co2_state_annual,eia_co2:VA:TC:TO,co2,2022-01-01T00:00:00Z,49656088.0,"transport, all fuels (tCO2)",VA 2022
+eia_co2_state_annual,eia_co2:VT:EC:TO,co2,2022-01-01T00:00:00Z,5357.0,"electric power, all fuels (tCO2)",VT 2022
+eia_co2_state_annual,eia_co2:VT:TC:TO,co2,2022-01-01T00:00:00Z,2825151.0,"transport, all fuels (tCO2)",VT 2022
+eia_co2_state_annual,eia_co2:WA:EC:TO,co2,2022-01-01T00:00:00Z,9470840.0,"electric power, all fuels (tCO2)",WA 2022
+eia_co2_state_annual,eia_co2:WA:TC:TO,co2,2022-01-01T00:00:00Z,42543274.0,"transport, all fuels (tCO2)",WA 2022
+eia_co2_state_annual,eia_co2:WI:EC:TO,co2,2022-01-01T00:00:00Z,31083373.0,"electric power, all fuels (tCO2)",WI 2022
+eia_co2_state_annual,eia_co2:WI:TC:TO,co2,2022-01-01T00:00:00Z,29504310.0,"transport, all fuels (tCO2)",WI 2022
+eia_co2_state_annual,eia_co2:WV:EC:TO,co2,2022-01-01T00:00:00Z,51417827.0,"electric power, all fuels (tCO2)",WV 2022
+eia_co2_state_annual,eia_co2:WV:TC:TO,co2,2022-01-01T00:00:00Z,12544764.0,"transport, all fuels (tCO2)",WV 2022
+eia_co2_state_annual,eia_co2:WY:EC:TO,co2,2022-01-01T00:00:00Z,35361840.0,"electric power, all fuels (tCO2)",WY 2022
+eia_co2_state_annual,eia_co2:WY:TC:TO,co2,2022-01-01T00:00:00Z,7076144.0,"transport, all fuels (tCO2)",WY 2022

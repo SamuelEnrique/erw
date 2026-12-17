@@ -1,0 +1,17 @@
+# Chain 920, q1208: How much coal did America's power plants receive in 2025, and how much of it came from Wyoming?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:35:47Z
+# Careful: EIA-923 Schedule 2 (final 2025), each plant's coal receipts, short tons, by the state of the mine EIA records (x_coalmine_state); plants that report receipts (the larger ones). Coal bought and coal shipped from a plant's own stock are as EIA has them.
+# eia923_fuel_receipts: Retrieved: 20261023T064121Z (UTC) by warehouse/connectors/eia923_receipts.py
+# eia923_fuel_receipts: Source: eia:eia923:fuel_receipts U.S. Energy Information Administration, Form EIA-923, Schedule 2 (page 5, fuel receipts and costs), https://www.eia.gov/electricity/data/eia923/
+# eia923_fuel_receipts: File holds 36733 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia923_fuel_receipts,eia923r:minestate:WY,coal_receipts,2025-01-01T00:00:00Z,208453449.0,"coal received by power plants in 2025, by the mine's state (short tons)",WY
+eia923_fuel_receipts,eia923r:minestate:WV,coal_receipts,2025-01-01T00:00:00Z,30793424.0,"coal received by power plants in 2025, by the mine's state (short tons)",WV
+eia923_fuel_receipts,eia923r:minestate:IL,coal_receipts,2025-01-01T00:00:00Z,26038629.0,"coal received by power plants in 2025, by the mine's state (short tons)",IL
+eia923_fuel_receipts,eia923r:minestate:PA,coal_receipts,2025-01-01T00:00:00Z,25318508.0,"coal received by power plants in 2025, by the mine's state (short tons)",PA
+eia923_fuel_receipts,eia923r:minestate:ND,coal_receipts,2025-01-01T00:00:00Z,19343735.0,"coal received by power plants in 2025, by the mine's state (short tons)",ND
+eia923_fuel_receipts,eia923r:minestate:KY,coal_receipts,2025-01-01T00:00:00Z,18523179.0,"coal received by power plants in 2025, by the mine's state (short tons)",KY
+eia923_fuel_receipts,eia923r:minestate:IN,coal_receipts,2025-01-01T00:00:00Z,15235636.0,"coal received by power plants in 2025, by the mine's state (short tons)",IN
+eia923_fuel_receipts,eia923r:minestate:TX,coal_receipts,2025-01-01T00:00:00Z,12298246.0,"coal received by power plants in 2025, by the mine's state (short tons)",TX
+eia923_fuel_receipts,eia923r:minestate:MT,coal_receipts,2025-01-01T00:00:00Z,11181759.0,"coal received by power plants in 2025, by the mine's state (short tons)",MT
+eia923_fuel_receipts,eia923r:minestate:UT,coal_receipts,2025-01-01T00:00:00Z,6730028.0,"coal received by power plants in 2025, by the mine's state (short tons)",UT

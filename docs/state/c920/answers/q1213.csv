@@ -1,0 +1,17 @@
+# Chain 920, q1213: Which state received the most natural gas from other states in 2024, against 2014?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:35:47Z
+# Careful: EIA's natural gas interstate movements, each state's receipts from all other states (EIA's total, Z0S), MMcf. Gas that only passes through a state on its way elsewhere counts as received, so a corridor state can receive far more than it uses.
+# eia_gas_interstate_annual: Retrieved: 20261021T221643Z (UTC) by warehouse/connectors/eia_gas_interstate.py; 0 requests of 19
+# eia_gas_interstate_annual: Source: eia:natural-gas/move/ist U.S. Energy Information Administration, Natural Gas Annual, interstate movements (API v2, route natural-gas/move/ist), https://www.eia.gov/naturalgas/annual/
+# eia_gas_interstate_annual: File holds 29470 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_interstate_annual,eia_gas_interstate:MIR:SAL-Z0S,receipts,2014-01-01T00:00:00Z,3369944.0,natural gas received from other states (MMcf),AL 2014
+eia_gas_interstate_annual,eia_gas_interstate:MIR:SKY-Z0S,receipts,2014-01-01T00:00:00Z,1774475.0,natural gas received from other states (MMcf),KY 2014
+eia_gas_interstate_annual,eia_gas_interstate:MIR:SLA-Z0S,receipts,2014-01-01T00:00:00Z,3167963.0,natural gas received from other states (MMcf),LA 2014
+eia_gas_interstate_annual,eia_gas_interstate:MIR:SMS-Z0S,receipts,2014-01-01T00:00:00Z,4879352.0,natural gas received from other states (MMcf),MS 2014
+eia_gas_interstate_annual,eia_gas_interstate:MIR:SOH-Z0S,receipts,2014-01-01T00:00:00Z,1887321.0,natural gas received from other states (MMcf),OH 2014
+eia_gas_interstate_annual,eia_gas_interstate:MIR:SAL-Z0S,receipts,2024-01-01T00:00:00Z,4674283.0,natural gas received from other states (MMcf),AL 2024
+eia_gas_interstate_annual,eia_gas_interstate:MIR:SKY-Z0S,receipts,2024-01-01T00:00:00Z,2703483.0,natural gas received from other states (MMcf),KY 2024
+eia_gas_interstate_annual,eia_gas_interstate:MIR:SLA-Z0S,receipts,2024-01-01T00:00:00Z,4779118.0,natural gas received from other states (MMcf),LA 2024
+eia_gas_interstate_annual,eia_gas_interstate:MIR:SMS-Z0S,receipts,2024-01-01T00:00:00Z,5867823.0,natural gas received from other states (MMcf),MS 2024
+eia_gas_interstate_annual,eia_gas_interstate:MIR:SOH-Z0S,receipts,2024-01-01T00:00:00Z,3031237.0,natural gas received from other states (MMcf),OH 2024

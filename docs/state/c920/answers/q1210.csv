@@ -1,0 +1,37 @@
+# Chain 920, q1210: In which state did America's wind farms run hardest in 2025?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:35:47Z
+# Careful: Berkeley Lab's 2025 capacity factors of land-based wind plants (energy made over what the capacity could make all year); a plant is placed in its state by its EIA plant code in EIA-923 (the second table). Each state's median plant, states with ten plants or more. A year's wind and curtailment move the figures; one year only.
+# lbnl_wind_capacity_factors: Retrieved: 20261023T112431Z (UTC) by warehouse/connectors/lbnl_wind_capacity_factors.py; the data file retrieved 2026-10-23T08:30:19Z
+# lbnl_wind_capacity_factors: Source: lbnl:wind_capacity_factors Lawrence Berkeley National Laboratory, Land-Based Wind Energy Technology Data Update, 2026 Edition (August 2026), sheet 'Capacity Factor in 2025 by COD', https://eta-publications.lbl.gov/publications/land-based-wind-energy-technology-0
+# lbnl_wind_capacity_factors: File holds 1210 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia923_plant_fuel_monthly: Retrieved: 20261023T063207Z (UTC) by warehouse/connectors/eia923_monthly.py
+# eia923_plant_fuel_monthly: Source: eia:eia923:monthly U.S. Energy Information Administration, Form EIA-923, Schedules 2, 3, 4 and 5, page 1, https://www.eia.gov/electricity/data/eia923/
+# eia923_plant_fuel_monthly: File holds 660531 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+lbnl_wind_capacity_factors,lbnl_wind:state:SD,capacity_factor,2025-01-01T00:00:00Z,0.436856164383561,"median capacity factor of the state's wind plants, 2025 (ratio)",SD (25 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:ND,capacity_factor,2025-01-01T00:00:00Z,0.417196699408301,"median capacity factor of the state's wind plants, 2025 (ratio)",ND (37 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:NE,capacity_factor,2025-01-01T00:00:00Z,0.416031913982766,"median capacity factor of the state's wind plants, 2025 (ratio)",NE (32 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:IA,capacity_factor,2025-01-01T00:00:00Z,0.37918375112602054,"median capacity factor of the state's wind plants, 2025 (ratio)",IA (116 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:MO,capacity_factor,2025-01-01T00:00:00Z,0.374242785449255,"median capacity factor of the state's wind plants, 2025 (ratio)",MO (13 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:CO,capacity_factor,2025-01-01T00:00:00Z,0.364476255707762,"median capacity factor of the state's wind plants, 2025 (ratio)",CO (31 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:NM,capacity_factor,2025-01-01T00:00:00Z,0.361209760273972,"median capacity factor of the state's wind plants, 2025 (ratio)",NM (28 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:KS,capacity_factor,2025-01-01T00:00:00Z,0.358836384175833,"median capacity factor of the state's wind plants, 2025 (ratio)",KS (49 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:TX,capacity_factor,2025-01-01T00:00:00Z,0.358233561643835,"median capacity factor of the state's wind plants, 2025 (ratio)",TX (199 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:WY,capacity_factor,2025-01-01T00:00:00Z,0.355366307027114,"median capacity factor of the state's wind plants, 2025 (ratio)",WY (25 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:IL,capacity_factor,2025-01-01T00:00:00Z,0.349635973633819,"median capacity factor of the state's wind plants, 2025 (ratio)",IL (52 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:OK,capacity_factor,2025-01-01T00:00:00Z,0.346270774593924,"median capacity factor of the state's wind plants, 2025 (ratio)",OK (67 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:MT,capacity_factor,2025-01-01T00:00:00Z,0.336796846804437,"median capacity factor of the state's wind plants, 2025 (ratio)",MT (20 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:IN,capacity_factor,2025-01-01T00:00:00Z,0.3303932603102115,"median capacity factor of the state's wind plants, 2025 (ratio)",IN (18 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:OH,capacity_factor,2025-01-01T00:00:00Z,0.3160689031879945,"median capacity factor of the state's wind plants, 2025 (ratio)",OH (10 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:MI,capacity_factor,2025-01-01T00:00:00Z,0.2989537717057905,"median capacity factor of the state's wind plants, 2025 (ratio)",MI (34 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:CA,capacity_factor,2025-01-01T00:00:00Z,0.298731056846006,"median capacity factor of the state's wind plants, 2025 (ratio)",CA (85 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:ME,capacity_factor,2025-01-01T00:00:00Z,0.287310742609949,"median capacity factor of the state's wind plants, 2025 (ratio)",ME (20 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:WA,capacity_factor,2025-01-01T00:00:00Z,0.28337060140922,"median capacity factor of the state's wind plants, 2025 (ratio)",WA (21 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:ID,capacity_factor,2025-01-01T00:00:00Z,0.273843557673218,"median capacity factor of the state's wind plants, 2025 (ratio)",ID (33 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:PA,capacity_factor,2025-01-01T00:00:00Z,0.271985468560223,"median capacity factor of the state's wind plants, 2025 (ratio)",PA (24 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:NY,capacity_factor,2025-01-01T00:00:00Z,0.271652451521795,"median capacity factor of the state's wind plants, 2025 (ratio)",NY (30 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:RI,capacity_factor,2025-01-01T00:00:00Z,0.26139015728056747,"median capacity factor of the state's wind plants, 2025 (ratio)",RI (18 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:WI,capacity_factor,2025-01-01T00:00:00Z,0.259756046000338,"median capacity factor of the state's wind plants, 2025 (ratio)",WI (13 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:MN,capacity_factor,2025-01-01T00:00:00Z,0.249964858924555,"median capacity factor of the state's wind plants, 2025 (ratio)",MN (93 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:OR,capacity_factor,2025-01-01T00:00:00Z,0.2327212957951075,"median capacity factor of the state's wind plants, 2025 (ratio)",OR (48 plants)
+lbnl_wind_capacity_factors,lbnl_wind:state:MA,capacity_factor,2025-01-01T00:00:00Z,0.162214611872146,"median capacity factor of the state's wind plants, 2025 (ratio)",MA (15 plants)

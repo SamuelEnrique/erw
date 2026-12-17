@@ -1,0 +1,31 @@
+# Chain 920, q1209: Which EU country made the most electricity from coal in 2024, and how much against 2014?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:35:47Z
+# Careful: Eurostat nrg_bal_peh, gross electricity production from solid fossil fuels (SIEC C0000X0350-0370: hard coal, lignite and their products, manufactured gases apart), MWh, all producers; the share is of all gross production (TOTAL). The EU is EU27_2020.
+# eurostat_electricity_production_annual: Retrieved: 20261024T112245Z (UTC) by warehouse/connectors/eurostat_electricity_production.py; the file retrieved 2026-10-24T10:51:35Z
+# eurostat_electricity_production_annual: Source: eurostat:nrg_bal_peh Eurostat, Production of electricity and derived heat by type of fuel (nrg_bal_peh), gross electricity production, https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table
+# eurostat_electricity_production_annual: File holds 73988 rows, 1990-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 73988 rows: 0 new, 73988 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_electricity_production_annual,eurostat_electricity_production:BG:C0000X0350-0370,gross_electricity_production,2014-01-01T00:00:00Z,21305000.0,"gross production, solid fossil fuels (MWh)",BG 2014
+eurostat_electricity_production_annual,eurostat_electricity_production:BG:C0000X0350-0370,gross_electricity_production,2024-01-01T00:00:00Z,8758020.0,"gross production, solid fossil fuels (MWh)",BG 2024
+eurostat_electricity_production_annual,eurostat_electricity_production:BG:TOTAL,gross_electricity_production,2014-01-01T00:00:00Z,47489649.0,"gross production, all products (MWh)",BG 2014
+eurostat_electricity_production_annual,eurostat_electricity_production:BG:TOTAL,gross_electricity_production,2024-01-01T00:00:00Z,38535175.0,"gross production, all products (MWh)",BG 2024
+eurostat_electricity_production_annual,eurostat_electricity_production:CZ:C0000X0350-0370,gross_electricity_production,2014-01-01T00:00:00Z,40727000.0,"gross production, solid fossil fuels (MWh)",CZ 2014
+eurostat_electricity_production_annual,eurostat_electricity_production:CZ:C0000X0350-0370,gross_electricity_production,2024-01-01T00:00:00Z,26525900.0,"gross production, solid fossil fuels (MWh)",CZ 2024
+eurostat_electricity_production_annual,eurostat_electricity_production:CZ:TOTAL,gross_electricity_production,2014-01-01T00:00:00Z,86147804.0,"gross production, all products (MWh)",CZ 2014
+eurostat_electricity_production_annual,eurostat_electricity_production:CZ:TOTAL,gross_electricity_production,2024-01-01T00:00:00Z,73900393.0,"gross production, all products (MWh)",CZ 2024
+eurostat_electricity_production_annual,eurostat_electricity_production:DE:C0000X0350-0370,gross_electricity_production,2014-01-01T00:00:00Z,274410000.0,"gross production, solid fossil fuels (MWh)",DE 2014
+eurostat_electricity_production_annual,eurostat_electricity_production:DE:C0000X0350-0370,gross_electricity_production,2024-01-01T00:00:00Z,106333000.0,"gross production, solid fossil fuels (MWh)",DE 2024
+eurostat_electricity_production_annual,eurostat_electricity_production:DE:TOTAL,gross_electricity_production,2014-01-01T00:00:00Z,627806000.0,"gross production, all products (MWh)",DE 2014
+eurostat_electricity_production_annual,eurostat_electricity_production:DE:TOTAL,gross_electricity_production,2024-01-01T00:00:00Z,514009000.0,"gross production, all products (MWh)",DE 2024
+eurostat_electricity_production_annual,eurostat_electricity_production:EU27_2020:C0000X0350-0370,gross_electricity_production,2014-01-01T00:00:00Z,692768867.0,"gross production, solid fossil fuels (MWh)",EU27_2020 2014
+eurostat_electricity_production_annual,eurostat_electricity_production:EU27_2020:C0000X0350-0370,gross_electricity_production,2024-01-01T00:00:00Z,271891735.0,"gross production, solid fossil fuels (MWh)",EU27_2020 2024
+eurostat_electricity_production_annual,eurostat_electricity_production:EU27_2020:TOTAL,gross_electricity_production,2014-01-01T00:00:00Z,2861801938.0,"gross production, all products (MWh)",EU27_2020 2014
+eurostat_electricity_production_annual,eurostat_electricity_production:EU27_2020:TOTAL,gross_electricity_production,2024-01-01T00:00:00Z,2828734401.0,"gross production, all products (MWh)",EU27_2020 2024
+eurostat_electricity_production_annual,eurostat_electricity_production:PL:C0000X0350-0370,gross_electricity_production,2014-01-01T00:00:00Z,129520000.0,"gross production, solid fossil fuels (MWh)",PL 2014
+eurostat_electricity_production_annual,eurostat_electricity_production:PL:C0000X0350-0370,gross_electricity_production,2024-01-01T00:00:00Z,93496080.0,"gross production, solid fossil fuels (MWh)",PL 2024
+eurostat_electricity_production_annual,eurostat_electricity_production:PL:TOTAL,gross_electricity_production,2014-01-01T00:00:00Z,159058788.0,"gross production, all products (MWh)",PL 2014
+eurostat_electricity_production_annual,eurostat_electricity_production:PL:TOTAL,gross_electricity_production,2024-01-01T00:00:00Z,172452808.0,"gross production, all products (MWh)",PL 2024
+eurostat_electricity_production_annual,eurostat_electricity_production:RO:C0000X0350-0370,gross_electricity_production,2014-01-01T00:00:00Z,17763000.0,"gross production, solid fossil fuels (MWh)",RO 2014
+eurostat_electricity_production_annual,eurostat_electricity_production:RO:C0000X0350-0370,gross_electricity_production,2024-01-01T00:00:00Z,7959655.0,"gross production, solid fossil fuels (MWh)",RO 2024
+eurostat_electricity_production_annual,eurostat_electricity_production:RO:TOTAL,gross_electricity_production,2014-01-01T00:00:00Z,65674622.0,"gross production, all products (MWh)",RO 2014
+eurostat_electricity_production_annual,eurostat_electricity_production:RO:TOTAL,gross_electricity_production,2024-01-01T00:00:00Z,53376025.0,"gross production, all products (MWh)",RO 2024

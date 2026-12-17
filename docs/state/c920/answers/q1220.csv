@@ -1,0 +1,24 @@
+# Chain 920, q1220: Which of France's island territories made the largest share of its electricity from renewables in 2024, against 2018?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:35:47Z
+# Careful: EDF SEI, net electricity injected into each island grid by source, MWh: renewables (bioenergy, hydro, solar, wind, geothermal) over the grid's total supply (Corsica's includes its links). The table does not say where bioenergy's fuel came from.
+# edf_sei_islands_electricity_annual: Retrieved: 20261025T092016Z (UTC) by warehouse/connectors/edf_sei_islands_electricity.py; the answer retrieved 2026-10-25T09:17:20Z
+# edf_sei_islands_electricity_annual: Source: edf_sei:production-annuelle-delectricite-par-filiere EDF SA, Production annuelle d'electricite par filiere d'EDF SA en Corse & Outremer
+# edf_sei_islands_electricity_annual: File holds 326 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+edf_sei_islands_electricity_annual,edf_sei:corsica:renewables,share,2018-01-01T00:00:00Z,37.12429767122969,renewables' share of supply (%),corsica 2018
+edf_sei_islands_electricity_annual,edf_sei:corsica:renewables,share,2024-01-01T00:00:00Z,33.3794445198185,renewables' share of supply (%),corsica 2024
+edf_sei_islands_electricity_annual,edf_sei:french_guiana:renewables,share,2018-01-01T00:00:00Z,64.50911045325086,renewables' share of supply (%),french_guiana 2018
+edf_sei_islands_electricity_annual,edf_sei:french_guiana:renewables,share,2024-01-01T00:00:00Z,44.41952366783107,renewables' share of supply (%),french_guiana 2024
+edf_sei_islands_electricity_annual,edf_sei:guadeloupe:renewables,share,2018-01-01T00:00:00Z,21.43363564458688,renewables' share of supply (%),guadeloupe 2018
+edf_sei_islands_electricity_annual,edf_sei:guadeloupe:renewables,share,2024-01-01T00:00:00Z,29.469743366619454,renewables' share of supply (%),guadeloupe 2024
+edf_sei_islands_electricity_annual,edf_sei:iles_du_ponant:renewables,share,2024-01-01T00:00:00Z,16.220978441127695,renewables' share of supply (%),iles_du_ponant 2024
+edf_sei_islands_electricity_annual,edf_sei:martinique:renewables,share,2018-01-01T00:00:00Z,11.319283868727279,renewables' share of supply (%),martinique 2018
+edf_sei_islands_electricity_annual,edf_sei:martinique:renewables,share,2024-01-01T00:00:00Z,24.837780404467093,renewables' share of supply (%),martinique 2024
+edf_sei_islands_electricity_annual,edf_sei:reunion:renewables,share,2018-01-01T00:00:00Z,36.44649064478286,renewables' share of supply (%),reunion 2018
+edf_sei_islands_electricity_annual,edf_sei:reunion:renewables,share,2024-01-01T00:00:00Z,92.49213998111115,renewables' share of supply (%),reunion 2024
+edf_sei_islands_electricity_annual,edf_sei:saint_barthelemy:renewables,share,2018-01-01T00:00:00Z,0.0,renewables' share of supply (%),saint_barthelemy 2018
+edf_sei_islands_electricity_annual,edf_sei:saint_barthelemy:renewables,share,2024-01-01T00:00:00Z,0.0,renewables' share of supply (%),saint_barthelemy 2024
+edf_sei_islands_electricity_annual,edf_sei:saint_martin:renewables,share,2018-01-01T00:00:00Z,0.012265841675241399,renewables' share of supply (%),saint_martin 2018
+edf_sei_islands_electricity_annual,edf_sei:saint_martin:renewables,share,2024-01-01T00:00:00Z,0.8088530772480449,renewables' share of supply (%),saint_martin 2024
+edf_sei_islands_electricity_annual,edf_sei:saint_pierre_miquelon:renewables,share,2018-01-01T00:00:00Z,0.0,renewables' share of supply (%),saint_pierre_miquelon 2018
+edf_sei_islands_electricity_annual,edf_sei:saint_pierre_miquelon:renewables,share,2024-01-01T00:00:00Z,0.0,renewables' share of supply (%),saint_pierre_miquelon 2024

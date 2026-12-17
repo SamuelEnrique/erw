@@ -1,0 +1,22 @@
+# Chain 920, q1217: How much electricity did Luxembourg make in 2024, against the year it made the most, and from what?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:35:47Z
+# Careful: STATEC, LUSTAT DF_A4203: gross generation (L01), MWh; by plant type, net (SL03 to SL07). Hydro's gross generation (SSL01) has a part STATEC marks 'of which pumping' (SSSL01): pumped storage, whose water is first pumped uphill with electricity. Thermal is not held for 2024.
+# statec_lu_electricity_generation_annual: Retrieved: 20261026T001326Z (UTC) by warehouse/connectors/statec_electricity_generation.py; the file retrieved 2026-10-26T00:09:49Z
+# statec_lu_electricity_generation_annual: Source: statec:lustat_df_a4203 STATEC, LUSTAT, DF_A4203 Electricity generation
+# statec_lu_electricity_generation_annual: File holds 942 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statec_lu_electricity_generation_annual,statec_elec:lu:l01,electricity_generation,2010-01-01T00:00:00Z,4591514.722,STATEC l01 (MWh),2010
+statec_lu_electricity_generation_annual,statec_elec:lu:l01,electricity_generation,2024-01-01T00:00:00Z,2738109.722,STATEC l01 (MWh),2024
+statec_lu_electricity_generation_annual,statec_elec:lu:l02,electricity_generation,2010-01-01T00:00:00Z,4560277.778,STATEC l02 (MWh),2010
+statec_lu_electricity_generation_annual,statec_elec:lu:l02,electricity_generation,2024-01-01T00:00:00Z,2708832.778,STATEC l02 (MWh),2024
+statec_lu_electricity_generation_annual,statec_elec:lu:sl03,electricity_generation,2010-01-01T00:00:00Z,1457230.556,STATEC sl03 (MWh),2010
+statec_lu_electricity_generation_annual,statec_elec:lu:sl03,electricity_generation,2024-01-01T00:00:00Z,1326382.5,STATEC sl03 (MWh),2024
+statec_lu_electricity_generation_annual,statec_elec:lu:sl04,electricity_generation,2010-01-01T00:00:00Z,55083.889,STATEC sl04 (MWh),2010
+statec_lu_electricity_generation_annual,statec_elec:lu:sl04,electricity_generation,2024-01-01T00:00:00Z,466796.111,STATEC sl04 (MWh),2024
+statec_lu_electricity_generation_annual,statec_elec:lu:sl05,electricity_generation,2010-01-01T00:00:00Z,21147.778,STATEC sl05 (MWh),2010
+statec_lu_electricity_generation_annual,statec_elec:lu:sl05,electricity_generation,2024-01-01T00:00:00Z,359595.278,STATEC sl05 (MWh),2024
+statec_lu_electricity_generation_annual,statec_elec:lu:sl06,electricity_generation,2010-01-01T00:00:00Z,2587735.278,STATEC sl06 (MWh),2010
+statec_lu_electricity_generation_annual,statec_elec:lu:sl07,electricity_generation,2010-01-01T00:00:00Z,439080.278,STATEC sl07 (MWh),2010
+statec_lu_electricity_generation_annual,statec_elec:lu:sl07,electricity_generation,2024-01-01T00:00:00Z,556058.889,STATEC sl07 (MWh),2024
+statec_lu_electricity_generation_annual,statec_elec:lu:sssl01,electricity_generation,2010-01-01T00:00:00Z,1367979.722,STATEC sssl01 (MWh),2010
+statec_lu_electricity_generation_annual,statec_elec:lu:sssl01,electricity_generation,2024-01-01T00:00:00Z,1235781.667,STATEC sssl01 (MWh),2024
