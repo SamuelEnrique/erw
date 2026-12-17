@@ -196,7 +196,10 @@ after "passed" is a law's; none of these is a figure's date now. The load kind o
 the data centers' figure, and other load that an "excludes" leaves out is not the figure's kind. Slide cells that run
 into the next cell's label remain the main source of a wrong kind. Whose figure it is (the company's or another
 body's, such as a grid operator's forecast) and a grid operator named in the text are read from the figure's own
-clause, not the whole sentence; a sub-item that begins "Includes" is read with the clause above it.
+clause, not the whole sentence; a sub-item that begins "Includes" is read with the clause above it. A figure the text
+places "at" another parent's operating company (a merger slide's "8 GW of large load at FPL" in Dominion's copy) is
+marked as that company's, with its state and grid, and is left out of every count of the filer's own figures. A new
+load the regulator approved for a named customer is under agreement.
 
 ## What it is not
 

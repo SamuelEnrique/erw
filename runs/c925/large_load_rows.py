@@ -796,6 +796,18 @@ def rows_of(rec, ops, ul, par):
             if yf and yf.start() < 40 and not BULLET_SYM.search(after, 0, yf.start()):
                 date_words, year = yf.group(0), yf.group(1)
         utility, ub, state, sb, grid, gb = place(s, ctx, a, slug, ops, ul)
+        at_other = ""  # session 26023 (mend 49): "8 GW of large load at FPL" in Dominion's slides
+        mo = re.match(r"\s*(?:[\w-]+\s+){0,5}?at ([A-Z][\w&.-]+(?: [A-Z][\w&.-]+){0,3})", s[b:b + 80])
+        if mo:
+            own = {w for name, al, *_ in ops.get(slug, []) for w in [name] + al}
+            other = [(name, sl, st, ba) for sl, lst in ops.items() if sl != slug for name, al, st, ba, *_ in lst for w in [name] + al
+                     if len(w) >= 3 and re.match(re.escape(w) + r"(?![\w&])", mo.group(1))]
+            if other and not any(re.match(re.escape(w) + r"(?![\w&])", mo.group(1)) for w in own if len(w) >= 3):
+                at_other = "another company's, by the words after it: at " + other[0][0]
+                utility, ub = ul.get(slug, {}).get("parent", slug), "the parent (the figure is at another parent's company)"
+                ost, oba = other[0][2], other[0][3]
+                state, sb = (ost[0], "the company the figure is at, its one state in EIA-861") if len(ost) == 1 else ("", "not stated")
+                grid, gb = (oba[0], "the company the figure is at, its balancing authority in EIA-861") if len(oba) == 1 else ("", "not stated")
         fm = re.search(r"/edgar/data/(\d+)/", rec["doc_url"])
         if ub == "the parent" and fm and fm.group(1) in filers():
             # session 24117: a company that files apart from its parent ("Those requests included ..." in Oncor's own release)
@@ -822,7 +834,7 @@ def rows_of(rec, ops, ul, par):
             x_service_date_words=date_words, x_service_year=year, x_form=rec["form"], x_accession=rec["accession"],
             x_period=rec.get("period", ""), x_text=kind,
             x_load_kind=load_kind(before, after, s, ctx),
-            x_whose=whose_of(s, a, b),
+            x_whose=at_other or whose_of(s, a, b),
             x_sentence_sha1=hashlib.sha1(s.encode("utf-8")).hexdigest(),
             x_found_again="yes" if not miss else "no: " + ";".join(miss)))
     for k in range(len(out) - 1):  # session 26023 (notstated_scan N19 to N22): "Load: 50 MW expected to grow to 250 MW ... Letter of Intent"

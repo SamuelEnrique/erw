@@ -505,5 +505,17 @@ class TestMendFortyEight(unittest.TestCase):  # session 26023, the "not stated" 
         self.assertEqual(r["100"]["status"], "under agreement")
 
 
+class TestMendFortyNine(unittest.TestCase):  # session 26023, Part F's figures after mend 45
+    def test_a_figure_at_another_parents_company(self):  # Dominion's slides of 18 May 2026
+        r, _ = read(find("dominion", "includes 8 GW of large load at FPL through 2032", filed="2026-05-18"))
+        x = r["8"]
+        self.assertEqual((x["parties"], x["x_state"], x["x_grid"]), ("Dominion Energy Inc", "FL", "FPL"))
+        self.assertTrue(x["x_whose"].startswith("another company's"))
+
+    def test_the_same_words_in_the_owners_filing(self):  # NextEra's own slides: FPL is its own company (a guard)
+        r, _ = read(find("nextera", "includes 8 GW of large load at FPL through 2032; Dominion Energy VA/NC: PJM Load forecast", filed="2026-05-18"))
+        self.assertEqual((r["8"]["parties"], r["8"]["x_whose"]), ("Florida Power & Light Co", "the company's"))
+
+
 if __name__ == "__main__":
     unittest.main()
