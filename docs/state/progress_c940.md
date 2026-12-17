@@ -18,6 +18,7 @@ build is `runs/c940/table131/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 19:41 UTC: C940-286: eye read 93 on table131 (49 of 60 rows right, 9 Known limits, 2 Q4; dropped 60 of 60); probes of words across a bullet or footnote mark before a figure (none lost), no mend. If this window stops here: table131 is written; landing row C940-67 requested; Part A goes on with eye reads (next seed 94094) and probes on table131.
 - 19:37 UTC: C940-285: dropped figures with load and a stage before and a not-load word after (18; 17 right); mend 131 (the words after a figure end at the next bullet: FirstEnergy's WV ~6 GW); table131 written at 19:36 UTC (991 rows). If this window stops here: add landing row C940-67 for table131 if it is not there; Part A goes on with eye reads (next seed 94093) and probes on table131.
 - 19:33 UTC: C940-284: figures dropped as a peak (51; 49 peaks, 2 load given elsewhere in the same exhibit), no mend. If this window stops here: table130 is written; landing row C940-66 requested; Part A goes on with eye reads (next seed 94093) and probes on table130.
 - 19:32 UTC: C940-283: eye read 92 on table130 (48 of 60 rows right, 7 Known limits, 5 Q4; dropped 60 of 60), no mend. If this window stops here: table130 is written; landing row C940-66 requested; Part A goes on with eye reads (next seed 94093) and probes on table130.

@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:41 UTC
+
+- **C940-286, eye read 93, the first on table131 (seed 94093, `runs/c940/eye93/`), and three probes of words read across a bullet or a footnote mark: no mend.**
+  - Kept rows: 49 of 60 right; 9 Known limits, each listed: WEC's copies with no state (Vantage's site K6, K54 and K58, Cloverleaf K16, the I-94 corridor K27); DTE's 5-6 GW range at its top (K19, K40); CMS's "1½ - 2 GW" at its top (K20); CenterPoint's chart of cumulative energization, labels and values apart (K26). 2 not sure, Q4 (K35, K49).
+  - Dropped sentences: 60 of 60 right. CenterPoint's "(7) Represents ~14 GWs of new large load requests" of 28 July 2026 shows the reason "natural gas" from "Natural Gas businesses (6)" in the footnote before; read alone the sentence gives the 14 GW as asked, and the 14 GW is a row from the same deck (D32).
+  - Probes (`runs/c940/notload_before_bullet_scan.py`, `notload_before_footnote_scan.py`, `notload_across_sep_scan.py`; outputs in `runs/c940/probe_ns/`): a figure dropped for a not-load word that stands before it with a bullet or a footnote mark between, the words from the mark on naming load. None is lost. The one figure the widest scan names, CMS's "storage deployment (IRP opportunity - 550 MW)" of 27 October 2022, is storage: the scan took " - " for a bullet.
+
 ## 19:37 UTC
 
 - **C940-285, dropped figures with load and a stage before them and a not-load word after (`runs/c940/notload_after_scan.py`, `runs/c940/probe_ns/notload_after_scan.out`); mend 131; table131 written.**
