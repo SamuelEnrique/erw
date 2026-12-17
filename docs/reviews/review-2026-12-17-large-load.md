@@ -37,6 +37,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 21:19 UTC
+
+- **C940-328, tests for the settlement of dropped sentences (`tests/test_session26023_c940_settle_dropped.py`, 9 tests): no change to any verdict.**
+  - `runs/c940/settle_dropped.py` (C940-321) had no test. Eight tests build eye reads in a temporary folder and check its rules: the newest read wins by its number (eye read 10 after eye read 9, though "eye10" sorts first as text); a newest fault whose sentence gives a row is "mended", and one whose sentence gives none stays as read; a sentence read right that gives a row now is "a row now"; a hand entry wins, matched by the start of the sha1; a blank verdict is not counted; a read written with its own sha1 column is read; a read whose verdicts and draw differ in length is skipped. A ninth reads the committed `docs/state/c940/settled_dropped.csv`: one row a sentence, and each hand entry on exactly one sentence with its verdict.
+  - Chain 925's and 940's tests: 352 passed (`runs/c940/tests_c328.out`); tree tests 40 passed, 6 skipped (`runs/c940/tests_tree_c328.out`).
+
 ## 21:17 UTC
 
 - **C940-327, eye read 117: a blind third read of the other 31 rows on two eye reads (table135, seed 94117; `runs/c940/eye117/`): 31 of 31 as settled; no change.**
