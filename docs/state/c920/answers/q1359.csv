@@ -1,5 +1,5 @@
 # Chain 920, q1359: Of the countries that used 10 TWh of electricity or more, in how many did power's CO2 fall from 2015 to 2025 while the electricity used rose?
-# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:08:35Z
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:15:18Z
 # Careful: Our World in Data's energy data, from Ember: electricity demand (TWh) and the greenhouse gases of making it (CO2 equivalent), by country, 2015 and 2025. Countries that used 10 TWh or more in 2015; Ember's 2025 figures are held for fewer countries, so the count is of those with both years.
 # owid_ember_electricity_annual: Retrieved: 20261023T233120Z (UTC) by warehouse/connectors/owid_energy.py; the data retrieved 2026-10-23T23:07:14Z, last modified 2026-09-30T14:42:02Z
 # owid_ember_electricity_annual: Source: owid:energy Our World in Data, energy dataset (based on Ember's Yearly Electricity Data and Yearly Electricity Data Europe, 2026), https://ourworldindata.org/energy

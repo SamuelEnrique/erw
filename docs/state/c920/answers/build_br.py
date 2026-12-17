@@ -234,6 +234,8 @@ def main():
     set_("q1341", f, "count", len(hit)); set_("q1341", f, "list", " ".join(hit))
     set_("q1341", f, "count_jul_aug", sum(1 for b in hit if rec[b][2][5:7] in ("07", "08")))
     set_("q1341", f, "count_rise_over_10", sum(1 for b in hit if pc(rec[b][3], rec[b][1]) >= 10))
+    h1 = [b for b in hit if pc(rec[b][3], rec[b][1]) >= 1]
+    set_("q1341", f, "count_1pct", len(h1)); set_("q1341", f, "list_1pct", " ".join(h1))
     big = [b for b in order({b: rec[b][3] for b in hit})[:6]]
     winter = [b for b in hit if rec[b][2][5:7] in ("01", "02", "12")]
     A["q1341"]["sentence"] = (f"Of the {f['held']} grid operators EIA has reported every year since 2019, {f['count']} had a busier day in 2026 (to 13 December) than any "
@@ -269,7 +271,7 @@ def main():
 
     # ---------------- q1343 to q1346
     T = "eia_retail_sales_monthly"
-    d = read(T, usecols=SER); d = d[d.ts_utc.str[:4] >= "2019"].copy(); d["v"] = num(d.value); d = d[d.v.notna()]
+    d = read(T, usecols=SER); d = d[d.ts_utc.str[:4] >= "2001"].copy(); d["v"] = num(d.value); d = d[d.v.notna()]
     a = d.entity.str.split(":"); d["kind"] = a.str[1]; d["st"] = a.str[2]; d["sec"] = a.str[3]; d["ym"] = d.ts_utc.str[:7]; d["y"] = d.ts_utc.str[:4]
     SL = d
     j9 = d[d.ym.str[5:7] <= "09"].groupby(["kind", "st", "sec", "y"]).v.agg(["sum", "size"])
@@ -304,6 +306,13 @@ def main():
         hit = sorted(s for s in st if s9("retail_sales", s, "COM", y) > s9("retail_sales", s, "RES", y))
         set_("q1344", f, f"missing_{y}", " ".join(s for s in ST51 if s not in st)); set_("q1344", f, f"held_{y}", len(st)); set_("q1344", f, f"count_{y}", len(hit)); set_("q1344", f, f"list_{y}", " ".join(hit))
         rows += [row(T, f"eia:retail_sales:{s}:COM", "com_over_res", f"{y}-01-01T00:00:00Z", s9("retail_sales", s, "COM", y) / s9("retail_sales", s, "RES", y), f"{NAMES[s]}: business over home sales, January to September", f"{s} {y}") for s in st]
+    us_ = SL[(SL.kind == "retail_sales") & (SL.st == "US") & SL.sec.isin(["COM", "RES"]) & (SL.y <= "2025")].groupby(["sec", "y"]).v.agg(["sum", "size"])
+    for y in [str(x) for x in range(2001, 2026)]:
+        assert us_.loc[("COM", y), "size"] == 12 and us_.loc[("RES", y), "size"] == 12, y
+        set_("q1344", f, f"us_com_year_twh_{y}", float(us_.loc[("COM", y), "sum"]) / 1e6); set_("q1344", f, f"us_res_year_twh_{y}", float(us_.loc[("RES", y), "sum"]) / 1e6)
+        rows += [row(T, f"eia:retail_sales:US:{k}", "retail_sales_year", f"{y}-01-01T00:00:00Z", float(us_.loc[(k, y), "sum"]) / 1e6, f"the US: {w_} electricity bought in the year (TWh)", f"US {k} year {y}") for k, w_ in (("COM", "businesses'"), ("RES", "homes'"))]
+    gap = {str(y): f[f"us_res_year_twh_{y}"] - f[f"us_com_year_twh_{y}"] for y in range(2001, 2026)}
+    set_("q1344", f, "year_gap_smallest", first_min(gap)); set_("q1344", f, "year_gap_smallest_twh", gap[first_min(gap)])
     for y in [str(x) for x in range(2019, 2027)]:
         set_("q1344", f, f"us_com_twh_{y}", s9("retail_sales", "US", "COM", y) / 1e6); set_("q1344", f, f"us_res_twh_{y}", s9("retail_sales", "US", "RES", y) / 1e6)
         rows += [row(T, f"eia:retail_sales:US:{k}", "retail_sales_jan_sep", f"{y}-01-01T00:00:00Z", s9("retail_sales", "US", k, y) / 1e6, f"the US: {w_} electricity bought, January to September (TWh)", f"US {k} {y}") for k, w_ in (("COM", "businesses'"), ("RES", "homes'"))]
@@ -316,7 +325,7 @@ def main():
                               f"{f['us_res_twh_2019'] - f['us_com_twh_2019']:.0f} TWh to {f['us_res_twh_2026'] - f['us_com_twh_2026']:.0f}.")
 
     T2 = "eia_retail_electricity_prices"
-    p = read(T2, usecols=SER); p = p[p.ts_utc.str[:4].isin(["2019", "2026"]) & p.entity.str.endswith(":IND")].copy(); p["v"] = num(p.value); p = p[p.v.notna()]
+    p = read(T2, usecols=SER); p = p[(p.ts_utc.str[:4] >= "2019") & p.entity.str.endswith(":IND")].copy(); p["v"] = num(p.value); p = p[p.v.notna()]
     p["st"] = p.entity.str.split(":").str[2]; p["ym"] = p.ts_utc.str[:7]
     q_ = SL[(SL.kind == "retail_sales") & (SL.sec == "IND") & (SL.ym.str[5:7] <= "09")][["st", "ym", "v"]].rename(columns={"v": "mwh"})
     m = p[p.ym.str[5:7] <= "09"].merge(q_, on=["st", "ym"]); m["y"] = m.ym.str[:4]; m["rev"] = m.v * m.mwh
@@ -328,7 +337,11 @@ def main():
                "EIA's average price of electricity to industrial customers by state (USD a MWh; 100 is 10 cents a kWh), each month's price weighted by the month's "
                "industrial sales, January to September. Prices are in the dollars of each year, not adjusted for inflation. A factory's price depends on its size "
                "and contract; the average is over all of a state's industrial sales.")
-    cnt("q1345", f, {k: v for k, v in per.items() if k[0] != "US"}, ["2019", "2026"], 100.0)
+    cnt("q1345", f, {k: v for k, v in per.items() if k[0] != "US" and k[1] in ("2019", "2026")}, ["2019", "2026"], 100.0)
+    for y in [str(x) for x in range(2019, 2027)]:
+        set_("q1345", f, f"run_count_{y}", sum(1 for (s, yy), v in per.items() if yy == y and s != "US" and v >= 100)); set_("q1345", f, f"run_us_{y}", per[("US", y)])
+    for s in ST51:
+        set_("q1345", f, f"{s}_cents_added", (per[(s, "2026")] - per[(s, "2019")]) / 10)
     for y in ("2019", "2026"):
         set_("q1345", f, f"us_{y}", per[("US", y)])
     l26 = {s: v for (s, y), v in per.items() if y == "2026" and s != "US"}
@@ -591,6 +604,8 @@ def main():
     for c in hit:
         set_("q1358", f, f"{c}_ratio", W[(c, "2", "2024")] / W[(c, "2", "2014")])
     set_("q1358", f, "USA_pct", pc(W[("USA", "2", "2024")], W[("USA", "2", "2014")])); set_("q1358", f, "USA_twh_2024", W[("USA", "2", "2024")] / 1e6)
+    for y in range(2014, 2025):
+        set_("q1358", f, f"CHN_run_{y}", W[("CHN", "2", str(y))] / 1e6); set_("q1358", f, f"USA_run_{y}", W[("USA", "2", str(y))] / 1e6)
     set_("q1358", f, "CHN_twh_2014", W[("CHN", "2", "2014")] / 1e6); set_("q1358", f, "CHN_twh_2024", W[("CHN", "2", "2024")] / 1e6)
     A["q1358"]["sentence"] = (f"Of the {f['held']} countries that generated 10 TWh or more in 2014, {f['count']} made half as much again or more in 2024 "
                               f"({cn_(hit)}), all in Asia but Colombia, Ghana and Morocco; {f['count_double']} doubled it. China added "

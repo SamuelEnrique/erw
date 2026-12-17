@@ -1,5 +1,5 @@
 # Chain 920, q1344: In how many states did businesses (shops, offices, data centres and the like) buy more electricity than homes from January to September 2026, against the same months of 2019?
-# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:08:35Z
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:15:18Z
 # Careful: EIA's retail sales by state, January to September: commercial (shops, offices, schools, hospitals, data centres and other businesses that are not factories) against residential. States with all nine months of both sectors; Colorado and New Mexico lack residential months of 2026 in the table.
 # eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
@@ -105,6 +105,56 @@ eia_retail_sales_monthly,eia:retail_sales:WA:COM,com_over_res,2026-01-01T00:00:0
 eia_retail_sales_monthly,eia:retail_sales:WI:COM,com_over_res,2026-01-01T00:00:00Z,1.0436848599734303,"Wisconsin: business over home sales, January to September",WI 2026
 eia_retail_sales_monthly,eia:retail_sales:WV:COM,com_over_res,2026-01-01T00:00:00Z,0.7530112668586807,"West Virginia: business over home sales, January to September",WV 2026
 eia_retail_sales_monthly,eia:retail_sales:WY:COM,com_over_res,2026-01-01T00:00:00Z,2.0638034075001306,"Wyoming: business over home sales, January to September",WY 2026
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2001-01-01T00:00:00Z,1083.068516,the US: businesses' electricity bought in the year (TWh),US COM year 2001
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2001-01-01T00:00:00Z,1201.60659299,the US: homes' electricity bought in the year (TWh),US RES year 2001
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2002-01-01T00:00:00Z,1104.49660701,the US: businesses' electricity bought in the year (TWh),US COM year 2002
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2002-01-01T00:00:00Z,1265.179869,the US: homes' electricity bought in the year (TWh),US RES year 2002
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2003-01-01T00:00:00Z,1198.72760101,the US: businesses' electricity bought in the year (TWh),US COM year 2003
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2003-01-01T00:00:00Z,1275.82391,the US: homes' electricity bought in the year (TWh),US RES year 2003
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2004-01-01T00:00:00Z,1230.424731,the US: businesses' electricity bought in the year (TWh),US COM year 2004
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2004-01-01T00:00:00Z,1291.981578,the US: homes' electricity bought in the year (TWh),US RES year 2004
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2005-01-01T00:00:00Z,1275.07902,the US: businesses' electricity bought in the year (TWh),US COM year 2005
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2005-01-01T00:00:00Z,1359.22710701,the US: homes' electricity bought in the year (TWh),US RES year 2005
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2006-01-01T00:00:00Z,1299.74369501,the US: businesses' electricity bought in the year (TWh),US COM year 2006
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2006-01-01T00:00:00Z,1351.520036,the US: homes' electricity bought in the year (TWh),US RES year 2006
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2007-01-01T00:00:00Z,1336.31519601,the US: businesses' electricity bought in the year (TWh),US COM year 2007
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2007-01-01T00:00:00Z,1392.24099601,the US: homes' electricity bought in the year (TWh),US RES year 2007
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2008-01-01T00:00:00Z,1336.1334850599999,the US: businesses' electricity bought in the year (TWh),US COM year 2008
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2008-01-01T00:00:00Z,1380.66174495,the US: homes' electricity bought in the year (TWh),US RES year 2008
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2009-01-01T00:00:00Z,1306.85252392,the US: businesses' electricity bought in the year (TWh),US COM year 2009
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2009-01-01T00:00:00Z,1364.75815298,the US: homes' electricity bought in the year (TWh),US RES year 2009
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2010-01-01T00:00:00Z,1330.1993639500001,the US: businesses' electricity bought in the year (TWh),US COM year 2010
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2010-01-01T00:00:00Z,1445.7084029300001,the US: homes' electricity bought in the year (TWh),US RES year 2010
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2011-01-01T00:00:00Z,1328.05743904,the US: businesses' electricity bought in the year (TWh),US COM year 2011
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2011-01-01T00:00:00Z,1422.801093,the US: homes' electricity bought in the year (TWh),US RES year 2011
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2012-01-01T00:00:00Z,1327.10119566,the US: businesses' electricity bought in the year (TWh),US COM year 2012
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2012-01-01T00:00:00Z,1374.51470797,the US: homes' electricity bought in the year (TWh),US RES year 2012
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2013-01-01T00:00:00Z,1337.0787771199998,the US: businesses' electricity bought in the year (TWh),US COM year 2013
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2013-01-01T00:00:00Z,1394.81212893,the US: homes' electricity bought in the year (TWh),US RES year 2013
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2014-01-01T00:00:00Z,1352.15826309,the US: businesses' electricity bought in the year (TWh),US COM year 2014
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2014-01-01T00:00:00Z,1407.208311,the US: homes' electricity bought in the year (TWh),US RES year 2014
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2015-01-01T00:00:00Z,1360.7515266500002,the US: businesses' electricity bought in the year (TWh),US COM year 2015
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2015-01-01T00:00:00Z,1404.09649874,the US: homes' electricity bought in the year (TWh),US RES year 2015
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2016-01-01T00:00:00Z,1367.19138589,the US: businesses' electricity bought in the year (TWh),US COM year 2016
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2016-01-01T00:00:00Z,1411.058153,the US: homes' electricity bought in the year (TWh),US RES year 2016
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2017-01-01T00:00:00Z,1352.8876939000002,the US: businesses' electricity bought in the year (TWh),US COM year 2017
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2017-01-01T00:00:00Z,1378.6477421,the US: homes' electricity bought in the year (TWh),US RES year 2017
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2018-01-01T00:00:00Z,1381.75484497,the US: businesses' electricity bought in the year (TWh),US COM year 2018
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2018-01-01T00:00:00Z,1469.09305895,the US: homes' electricity bought in the year (TWh),US RES year 2018
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2019-01-01T00:00:00Z,1360.87655505,the US: businesses' electricity bought in the year (TWh),US COM year 2019
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2019-01-01T00:00:00Z,1440.288909,the US: homes' electricity bought in the year (TWh),US RES year 2019
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2020-01-01T00:00:00Z,1287.43958313,the US: businesses' electricity bought in the year (TWh),US COM year 2020
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2020-01-01T00:00:00Z,1464.6050457899998,the US: homes' electricity bought in the year (TWh),US RES year 2020
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2021-01-01T00:00:00Z,1328.43949816,the US: businesses' electricity bought in the year (TWh),US COM year 2021
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2021-01-01T00:00:00Z,1470.48688206,the US: homes' electricity bought in the year (TWh),US RES year 2021
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2022-01-01T00:00:00Z,1390.87281288,the US: businesses' electricity bought in the year (TWh),US COM year 2022
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2022-01-01T00:00:00Z,1509.23316235,the US: homes' electricity bought in the year (TWh),US RES year 2022
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2023-01-01T00:00:00Z,1408.1087551399999,the US: businesses' electricity bought in the year (TWh),US COM year 2023
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2023-01-01T00:00:00Z,1450.0251839100001,the US: homes' electricity bought in the year (TWh),US RES year 2023
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2024-01-01T00:00:00Z,1450.9412160900001,the US: businesses' electricity bought in the year (TWh),US COM year 2024
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2024-01-01T00:00:00Z,1482.87358588,the US: homes' electricity bought in the year (TWh),US RES year 2024
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2025-01-01T00:00:00Z,1503.3099908499998,the US: businesses' electricity bought in the year (TWh),US COM year 2025
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2025-01-01T00:00:00Z,1519.1509690999999,the US: homes' electricity bought in the year (TWh),US RES year 2025
 eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2019-01-01T00:00:00Z,1034.73016312,"the US: businesses' electricity bought, January to September (TWh)",US COM 2019
 eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2019-01-01T00:00:00Z,1108.7607020799999,"the US: homes' electricity bought, January to September (TWh)",US RES 2019
 eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2020-01-01T00:00:00Z,975.6185706800001,"the US: businesses' electricity bought, January to September (TWh)",US COM 2020

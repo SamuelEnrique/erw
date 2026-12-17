@@ -1,5 +1,5 @@
 # Chain 920, q1347: In how many states was natural gas half or more of power plant capacity in 2024, against 2004?
-# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:08:35Z
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:15:18Z
 # Careful: EIA's net summer capacity of power plants by state and energy source, all producers (utilities, independent producers and the plants of businesses and factories): natural gas over all sources. Capacity is what plants can make on a summer afternoon, not what they make over a year.
 # eia_state_capacity_annual: Retrieved: 20261021T211401Z (UTC) by warehouse/connectors/eia_state_capacity.py; 0 requests of 20
 # eia_state_capacity_annual: Source: eia:electricity/state-electricity-profiles/capability U.S. Energy Information Administration, State Electricity Profiles, net summer capacity (API v2, route electricity/state-electricity-profiles/capability), https://www.eia.gov/electricity/state/

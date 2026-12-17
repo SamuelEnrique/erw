@@ -188,6 +188,8 @@ def q1341():
     put("q1341", "count", len(hit)); put("q1341", "list", " ".join(hit))
     put("q1341", "count_jul_aug", sum(1 for b in hit if R2["q1341"][f"{b}_2026_day"][5:7] in ("07", "08")))
     put("q1341", "count_rise_over_10", sum(1 for b in hit if R2["q1341"][f"{b}_rise_pct"] >= 10))
+    h1 = [b for b in hit if R2["q1341"][f"{b}_rise_pct"] >= 1]
+    put("q1341", "count_1pct", len(h1)); put("q1341", "list_1pct", " ".join(h1))
 
 
 def q1342():
@@ -217,7 +219,7 @@ def sales():
     if not SALES:
         for r in rows("eia_retail_sales_monthly"):
             a = r["entity"].split(":")
-            if flt(r["value"]) is not None and r["ts_utc"][:4] >= "2019":
+            if flt(r["value"]) is not None and r["ts_utc"][:4] >= "2001":
                 SALES[(a[1], a[2], a[3], r["ts_utc"][:7])] = float(r["value"])
     return SALES
 
@@ -250,6 +252,12 @@ def q1344():
         st = [s for s in STATES51 if ytd9(m, "retail_sales", s, "COM", y) and ytd9(m, "retail_sales", s, "RES", y)]
         hit = sorted(s for s in st if ytd9(m, "retail_sales", s, "COM", y) > ytd9(m, "retail_sales", s, "RES", y))
         put("q1344", f"missing_{y}", " ".join(s for s in STATES51 if s not in st)); put("q1344", f"held_{y}", len(st)); put("q1344", f"count_{y}", len(hit)); put("q1344", f"list_{y}", " ".join(hit))
+    for y in [str(x) for x in range(2001, 2026)]:
+        ks = [f"{y}-{k:02d}" for k in range(1, 13)]
+        put("q1344", f"us_com_year_twh_{y}", sum(m[("retail_sales", "US", "COM", k)] for k in ks) / 1e6)
+        put("q1344", f"us_res_year_twh_{y}", sum(m[("retail_sales", "US", "RES", k)] for k in ks) / 1e6)
+    gap = {y: R2["q1344"][f"us_res_year_twh_{y}"] - R2["q1344"][f"us_com_year_twh_{y}"] for y in [str(x) for x in range(2001, 2026)]}
+    put("q1344", "year_gap_smallest", top(gap, False)); put("q1344", "year_gap_smallest_twh", min(gap.values()))
     for y in [str(x) for x in range(2019, 2027)]:
         put("q1344", f"us_com_twh_{y}", ytd9(m, "retail_sales", "US", "COM", y) / 1e6); put("q1344", f"us_res_twh_{y}", ytd9(m, "retail_sales", "US", "RES", y) / 1e6)
 
@@ -258,17 +266,21 @@ def q1345():
     m = sales(); p = {}
     for r in rows("eia_retail_electricity_prices"):
         a = r["entity"].split(":")
-        if a[3] == "IND" and r["ts_utc"][:4] in ("2019", "2026") and flt(r["value"]) is not None:
+        if a[3] == "IND" and r["ts_utc"][:4] >= "2019" and flt(r["value"]) is not None:
             p[(a[2], r["ts_utc"][:7])] = float(r["value"])
     per = {}
-    for y in ("2019", "2026"):
+    for y in [str(x) for x in range(2019, 2027)]:
         for s in STATES51 + ("US",):
             ks = [f"{y}-{k:02d}" for k in range(1, 10)]
             if all((s, k) in p and ("retail_sales", s, "IND", k) in m for k in ks):
                 w = sum(m[("retail_sales", s, "IND", k)] for k in ks)
                 if w > 0:
                     per[(s, y)] = sum(p[(s, k)] * m[("retail_sales", s, "IND", k)] for k in ks) / w
-    counts("q1345", {k: v for k, v in per.items() if k[0] != "US"}, ["2019", "2026"], 100.0)
+    counts("q1345", {k: v for k, v in per.items() if k[0] != "US" and k[1] in ("2019", "2026")}, ["2019", "2026"], 100.0)
+    for y in [str(x) for x in range(2019, 2027)]:
+        put("q1345", f"run_count_{y}", sum(1 for (s, yy), v in per.items() if yy == y and s != "US" and v >= 100)); put("q1345", f"run_us_{y}", per[("US", y)])
+    for s in STATES51:
+        put("q1345", f"{s}_cents_added", (per[(s, "2026")] - per[(s, "2019")]) / 10)
     for y in ("2019", "2026"):
         put("q1345", f"us_{y}", per[("US", y)])
     l26 = {k[0]: v for k, v in per.items() if k[1] == "2026" and k[0] != "US"}
@@ -505,6 +517,8 @@ def q1358():
     for c in hit:
         put("q1358", f"{c}_ratio", g[(c, "2", "2024")] / g[(c, "2", "2014")])
     put("q1358", "USA_pct", pct(g[("USA", "2", "2024")], g[("USA", "2", "2014")])); put("q1358", "USA_twh_2024", g[("USA", "2", "2024")] / 1e6)
+    for y in range(2014, 2025):
+        put("q1358", f"CHN_run_{y}", g[("CHN", "2", str(y))] / 1e6); put("q1358", f"USA_run_{y}", g[("USA", "2", str(y))] / 1e6)
     put("q1358", "CHN_twh_2014", g[("CHN", "2", "2014")] / 1e6); put("q1358", "CHN_twh_2024", g[("CHN", "2", "2024")] / 1e6)
 
 

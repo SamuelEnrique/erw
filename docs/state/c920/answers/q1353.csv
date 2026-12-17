@@ -1,5 +1,5 @@
 # Chain 920, q1353: From how many countries did America import crude oil from January to September 2026, against the same months of 2019?
-# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:08:35Z
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:15:18Z
 # Careful: EIA's US crude oil imports by country of origin, thousand barrels a day, a month; a country counts in a year when it sent crude in at least one month of January to September. EIA's groups (OPEC, non-OPEC, the Persian Gulf) and its total are left out; Puerto Rico, the US Virgin Islands and the Netherlands Antilles would be named apart (none sent crude in either span). The country of origin is where the oil was produced, as EIA records it.
 # eia_crude_imports_by_country: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
 # eia_crude_imports_by_country: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
