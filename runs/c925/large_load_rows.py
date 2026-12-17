@@ -675,14 +675,20 @@ def place(s, ctx, pos, slug, ops, ul):
         poss = sorted((m.start(), c) for nm, c in STATES.items() for m in re.finditer(r"(?<!West )\b" + nm + r"(?:'s|\u2019s|'(?=\s))", best[2]))
         if poss and poss[-1][1] != named[2][0]:
             named = None
+    joint = []  # session 26023 (mend 99): the companies named together, kept for their shared state
     if named:  # session 26023: two of the parent's companies named together own the figure together
         own = [h for h in hits if h[2] == named[0]]
         oth = [h for h in hits if h[2] != named[0]]
         for a1 in own:
-            if any(re.fullmatch(r"[^.;\u2022]{0,40}\band\b[^.;\u2022]{0,40}", a1[3][min(a1[1], b1[1]):max(a1[0], b1[0])])
-                   for b1 in oth if a1[1] <= b1[0] or b1[1] <= a1[0]):
+            mt = [b1 for b1 in oth if (a1[1] <= b1[0] or b1[1] <= a1[0])
+                  and re.fullmatch(r"[^.;\u2022]{0,40}\band\b[^.;\u2022]{0,40}", a1[3][min(a1[1], b1[1]):max(a1[0], b1[0])])]
+            if mt:
+                joint = [named[0]] + sorted({b1[2] for b1 in mt})
                 named = None
                 break
+    jco = [(st, ba) for name, al, st, ba, *_ in ops.get(slug, []) if name in joint]
+    jst = set.intersection(*[set(st) for st, ba in jco]) if jco else set()
+    jba = {x for st, ba in jco for x in ba}
     if named and re.search(r"\btraditional electric operating companies\b", s):  # session 26023: Southern's companies together
         named = None
     s_st = re.sub(r"\b(?:primarily|mostly|largely) in (?:[A-Z][a-z]+(?: [A-Z][a-z]+)?(?:,? and |, )?)+", " ", s)  # 26023: where most of it is
@@ -720,6 +726,8 @@ def place(s, ctx, pos, slug, ops, ul):
         state, sb = ccs[0], "the state whose customers the sentence counts"
     elif named and len(named[2]) == 1 and (not sts or named[2][0] in sts):  # mend 53: not when the sentence names other states
         state, sb = named[2][0], "the named company's one state in EIA-861"
+    elif not sts and len(joint) >= 2 and len(jst) == 1:  # session 26023 (mend 99): LG&E and KU, both Kentucky's
+        state, sb = next(iter(jst)), "the companies named together, their one shared state in EIA-861"
     elif not named and len(pst) == 1 and slug not in TEXAS and (not sts or pst[0] in sts):
         state, sb = pst[0], "the parent's one state in EIA-861"
     else:
@@ -748,6 +756,8 @@ def place(s, ctx, pos, slug, ops, ul):
         grid, gb = code.get(isos[0], isos[0]), "named in the sentence"
     elif named and len(named[3]) == 1 and not aside:
         grid, gb = named[3][0], "the named company's balancing authority in EIA-861"
+    elif not sts and len(joint) >= 2 and len(jba) == 1 and not aside:  # session 26023 (mend 99)
+        grid, gb = next(iter(jba)), "the companies named together, their one balancing authority in EIA-861"
     elif not named and len(pba) == 1 and slug not in TEXAS and not aside:  # mend 53: its one state was set aside
         grid, gb = pba[0], "the parent's one balancing authority in EIA-861"
     else:

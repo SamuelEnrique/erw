@@ -34,6 +34,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:28 UTC
+
+- **C940-152, eye read 50 (table98, seed 94050), mend 99** (`runs/c940/eye50/`):
+  - Kept rows: 51 of 60 right; 1 not right; 7 Known limits (charts, slides with no state named); 1 not sure (AES's 310 MW, as before). Piketon's 10.4 GW is asked, by your proposed ruling.
+  - Not right (K28): PPL's 8-K of 7 August 2026, "the Louisville Gas and Electric Company (LG&E) and Kentucky Utilities Company (KU) service territories grew to 13.7 GW ..., of which 11.6 GW are tied to data center opportunities, with 1.3 GW under signed agreements". The two companies named together give the figure to the parent, whose four states gave no state and no grid.
+  - **Mend 99:** companies named together give the one state they share in EIA-861, and their one balancing authority, when the sentence names no state. 3 rows gain KY and LGEE (PPL's 13.7, 11.6 and 1.3 GW). 7 Alliant rows keep MISO with the more specific basis; Alliant's IPL and WPL share no state, and none is given.
+  - Dropped sentences: 60 of 60 right (thresholds, generation, peaks, Fortis's TEP 300 MW as another company's, Exelon's "high probability load" by the standing default).
+  - Tests: two in `TestMendNinetyNine`, failing on the code before; 270 pass. Table99 built and verified (1,004 rows; 764 found again, 0 failed); it waits for the lock.
+
 ## 15:26 UTC
 
 - **C940-151, every repeat beside the row it repeats** (table98's code; `runs/c940/repeat_pairs.py`, `runs/c940/repeat_pairs.out`):

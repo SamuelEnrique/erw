@@ -1020,5 +1020,16 @@ class TestMendNinetyEight(unittest.TestCase):  # session 26023, after mend 97
         self.assertEqual(sum(1 for x in kept if x["mw"] == "3000"), 1)
 
 
+class TestMendNinetyNine(unittest.TestCase):  # session 26023, eye read 50 (K28)
+    def test_two_companies_named_together_give_their_shared_state(self):  # PPL, LG&E and KU, 7 August 2026
+        r, _ = read(find("ppl", "of which 11.6 GW are tied to data center opportunities", filed="2026-08-07"))
+        self.assertEqual((r["11.6"]["x_state"], r["11.6"]["x_grid"]), ("KY", "LGEE"))
+        self.assertEqual(r["11.6"]["x_state_basis"], "the companies named together, their one shared state in EIA-861")
+
+    def test_companies_with_no_shared_state_give_none(self):  # guard: Alliant's IPL and WPL, Iowa and Wisconsin
+        r, _ = read(find("alliant", "the recently executed electric service agreemen", filed="2025-11-07"))
+        self.assertEqual(r["900"]["x_state"], "")
+
+
 if __name__ == "__main__":
     unittest.main()
