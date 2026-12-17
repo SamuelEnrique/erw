@@ -1344,3 +1344,11 @@ the table as written), under `lock.py run` from 10:32:33 to 10:32:38 UTC, by the
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-2 | `wip/c940-large-load` at cb0249ea6 or later | The same docs as C940-1 (which this row replaces), now on table15: `docs/reviews/review-2026-12-17-large-load.md`, `docs/state/c940/`, `docs/state/progress_c940.md`, `docs/state/c925/method_large_load_utility_filings_draft.md`, rows AF-C940-1 to 5 of `docs/state/after_freeze.md`. Not `runs/`, not `tests/` | chain 925's and 940's 108 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 16 (one row: AEP's commitments from customers), under
+`lock.py run` from 10:38:16 to 10:38:21 UTC: table16, 1,062 rows, 823 found again, PASS; sha256 in
+`runs/c940/table16.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-3 | `wip/c940-large-load` at 588aea680 or later | The same docs as C940-2 (which this row replaces), now on table16 | chain 925's and 940's 109 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
