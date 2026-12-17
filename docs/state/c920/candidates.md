@@ -3180,3 +3180,107 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y57.md`. The round is 
     - q1126, q1137 (faults);
     - q1122, q1123, q1128, q1129, q1132, q1133, q1134, q1136, q1138 (weak).
   - **A new candidate from a fault:** Sweden's nuclear plants made 26.9 TWh from January to August 2026, the least of any year since 2000.
+
+## Part BH: the 20 answers (q1141 to q1160)
+
+- **Answers:** questions in `questions_bh.md`, written before any table was opened; each names its span. Four groups: winter at home; fuels, contracts and charging; storms, platforms, plants and grids; islands and small countries. Answers in `answers/q1141` to `q1160` (CSV, Python and Stata) and `answersBH.json`, built by `build_bh.py`.
+- **Route 2:** `count_csv_bh.py`, written before route 1's code. After the extensions for round Y58 and its mends: 1,476 figures, 0 differ.
+- **Answered in part, each by name:**
+  - q1144: the gas balance holds no sector, so homes against power plants are refused.
+  - q1146: Eurostat counts charging points, not power; Germany is held to 2024.
+  - q1147: origin is held as US or foreign, not by country.
+- **Refused by name:** q1148, because the drilling table holds rigs, not wells.
+- **Scored for round Y58:** q1145, q1143, q1142, q1141, q1156, q1147, q1149, q1155 and q1152.
+
+## Round Y58: one kept for every reader, two for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y58.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- T6 (heating oil) survives R0: every reader of every draw stopped, and five passed it on.
+- T4 (Norway's reservoirs) and T11 (grid demand against 2019) meet the trade rule.
+- Each is kept after the faults the readers named were checked:
+  - T6's week is named as the newest held, its record as one within the years held, and its dollars as nominal.
+  - T4's "lowest since 1995", which rested on January's carryover, becomes the refill's third lowest.
+  - T11 names ERCOT and "drew from the grid", and shows every year.
+
+### Y52 (q1141): heating oil, the week of 19 October 2026
+
+- **The one sentence:** America's homes paid $6.19 a gallon for heating oil in mid-October 2026, 76% more than a year before.
+- **The one number:** $6.19 a gallon, the week of 19 October 2026 (a year before: $3.53).
+- **The numbers:**
+  - In the third week of October of each year held, 2012 to 2026, 2026's $6.19 is the most of the 15 years; 2022's $5.72 is next, and 2025's was $3.53.
+  - Of every week held since 2012 (383, in the heating seasons), the week of 19 October 2026 is the most; the most before 2026 was $5.90, the week of 7 November 2022.
+  - The wholesale price the same weeks: $5.32 a gallon, against $2.34 a year before (+128%).
+  - By state, the same week: Delaware $6.43 the most, Nebraska $5.63 the least (21 states surveyed).
+  - Propane, the same week: $2.69 a gallon (+11% on a year), from $4.93 in Florida to $1.65 in North Dakota.
+- **What the readers got right:**
+  - October's price, posted in late December, is not this week's.
+  - "Since 2012" is where the ERW's copy starts, not EIA's history.
+  - The dollars are nominal.
+- **Why now:** the heating season opened on the dearest heating oil for that week in the years held, and the households that heat with it pay through the winter.
+- **Source line:** "Source: EIA, weekly heating oil and propane prices (Heating Oil and Propane Update), US residential and wholesale No. 2 heating oil, dollars a gallon as paid, not adjusted for inflation; the week of 19 October 2026, the newest the ERW holds; weeks held from 2012, via ERW (eia_heating_fuel_prices_weekly)."
+- **Be careful about:**
+  - The newest week held is 19 October 2026.
+  - EIA's weekly survey runs in the heating season (October to March), so the run has gaps between seasons.
+  - The record is within the years held (2012 on).
+  - EIA surveys heating oil in 21 states, mostly in the Northeast.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bh.py`):
+  - `heatoil_oct_bars`: the price in the third week of October of each year, 2012 to 2026; the axis from 0.
+  - `heatoil_week_run`: the price every week held, 2012 to 19 October 2026, a line broken between seasons, 2022's high and the newest week marked.
+  - No map: the 21 states surveyed are mostly in one region, and the US price is EIA's own.
+
+### Y53 (q1142): Norway's lakes, the refill of 2026
+
+- **The one sentence:** In mid-October 2026 Norway's hydropower lakes were 69% full, against 84% in a usual year.
+- **The one number:** 69.3% against 83.5%, the week to 18 October 2026 (week 42).
+- **The numbers:**
+  - Week 42: 2026 69.3%; the median of 1995 to 2025 83.5%; 2025 80.8%; 2026 is the fifth lowest of 32 years that week.
+  - The refill, the highest from week 14 to week 42 (April to mid-October): 2026 69.3%, the third lowest of 32 years (1996 63.8%, 2006 64.3%); the median of 1995 to 2025 86.7%.
+  - 2026 began the year above the median (69.5% against 67.2%), reached its low in week 16 near the median (31.8% against 31.6%), and from week 28 fell far behind (62.8% against 71.9%).
+- **What the readers got right:**
+  - "The lowest since 1995" rested on January's water, carried over from 2025; the refill is the season's measure.
+  - The week is two months before the posting date.
+- **Why now:** Norway's lakes are Northern Europe's winter battery; they go into the winter lower than in most years held.
+- **Source line:** "Source: NVE, reservoir statistics (magasinstatistikk), all Norway's reservoirs, filling in percent of capacity, by ISO week, 1995 to week 42 of 2026 (the week to 18 October, the newest the ERW holds), via ERW (nve_norway_reservoirs_weekly)."
+- **Be careful about:**
+  - The newest week held is 42.
+  - The refill rank is the same counted from week 14, 18, 20 or 26.
+  - The table holds no prices; the post gives no price effect.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bh.py`):
+  - `nvemag_week_lines`: 2026 week by week (to week 42) against the median of 1995 to 2025 and its range (lowest to highest of each week); the axis from 0 to 100%.
+  - `nvemag_refill_bars`: each year's highest filling from week 14 to week 42, 1995 to 2026, 2026 marked; the axis from 0 to 100%.
+  - No map: one country's total.
+
+### Y54 (q1155): grid demand, 2025 against 2019
+
+- **The one sentence:** ERCOT's grid in Texas served 27% more electricity in 2025 than in 2019, more than any other US grid operator's.
+- **The one number:** +27.2% (an average 55.7 GW in 2025, against 43.8 GW in 2019).
+- **The numbers:**
+  - 2025 against 2019, the average demand of the year: ERCOT +27.2%, SPP +11.1%, PJM +5.4%, CAISO +4.5%, MISO +2.2%, ISO-NE -2.5%, NYISO -2.7%; the lower 48 +7.0%.
+  - ERCOT year by year (GW): 2019 43.8, 2020 43.4, 2021 44.8, 2022 49.2, 2023 51.0, 2024 52.8, 2025 55.7; it grew in five of the six years (it fell 1.0% in 2020).
+- **What the readers got right:**
+  - Weather is not adjusted; every year is shown, so one year's weather cannot carry it.
+  - Demand is what the grid served, after rooftop solar.
+  - "Texas's grid" is ERCOT.
+- **Why now:** the year's end, and the load growth every grid plan for 2027 starts from.
+- **Source line:** "Source: EIA, Form EIA-930 (Hourly Electric Grid Monitor), the hourly demand of each balancing authority, averaged over each year, 2019 to 2025; not adjusted for weather; via ERW (eia930_demand_growth)."
+- **Be careful about:**
+  - Demand served by the grid, not use behind the meter.
+  - The seven operators' areas, not every utility.
+  - 2026 is not complete, so it is not compared.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bh.py`):
+  - `demand2019_bars`: the change in average demand, 2019 to 2025, of the seven areas and the lower 48, from 0 both ways.
+  - `ercot_year_bars`: ERCOT's average demand each year, 2019 to 2025, in GW; the axis from 0.
+  - Map, three measures proposed: the change since 2019, the average demand of 2025, and the change on 2024. The best two are the change since 2019 and the 2025 average. The map waits for a map of the seven areas in the ERW's map kit; until then the bars carry it.
+
+### Dead in Part BH
+
+- **Failed the panel:**
+  - q1145 ("the one credit of 2022"; no pass-on);
+  - q1143 (the named months did not add to 33; no pass-on);
+  - q1156 (one stop);
+  - q1147 (nominal price, loadings follow refuelling; one pass-on);
+  - q1149 (ethanol-equivalent gallons; one stop);
+  - q1152 (no stops).
+- **Not sent to the panel:**
+  - q1144, q1146, q1148 (faults or refusals);
+  - q1150, q1151, q1153, q1154, q1157, q1158, q1159, q1160 (weak).
