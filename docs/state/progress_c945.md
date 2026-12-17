@@ -17,7 +17,7 @@ other chains' branches with `git show`; nothing is merged from them.
 
 ## State, newest first
 
-- 09:50 UTC (sessions 27005 to 27008): **all four parts and the index are written; the chain is done.**
+- 09:39 UTC (sessions 27005 to 27008): **all four parts and the index are written; the chain is done.**
   - Part B: 30 questions, argued yes and no by two subagents from the chains' own notes; their corrections were taken in
     (the drive clean-up is half done; SPP's gap is between its monitor's own two figures; Exelon and Piketon are two
     rulings; the battery page is in review). The page holds 6 for Samuel and 26 decided.
