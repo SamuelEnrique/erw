@@ -18,6 +18,7 @@ build is `runs/c940/table132/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 21:26 UTC: C940-332: 24 ranged rows checked: no change. If this window stops here: table136 is written; landing rows C940-70 to C940-73 requested; Part A goes on with probes and fresh eye reads (next seed 94118) on table136.
 - 21:25 UTC: C940-331: MW and qualifiers against the words; mend 136 (a qualifier set apart by 'another'); table136 written (one field changed from table135); settled 751: 576 / 128 / 47; tests 354 passed. If this window stops here: table136 is written; landing rows C940-70 to C940-73 requested; Part A goes on with probes and fresh eye reads (next seed 94118) on table136.
 - 21:21 UTC: C940-330: service years checked against filing dates and date words: no change. If this window stops here: table135 is written; landing rows C940-70 to C940-72 requested; Part A goes on with probes and fresh eye reads (next seed 94118) on table135.
 - 21:20 UTC: C940-329: same sentence and figure in several filings, fields compared: 13 groups of 99, no change. If this window stops here: table135 is written; landing rows C940-70 to C940-72 requested; Part A goes on with probes and fresh eye reads (next seed 94118) on table135.

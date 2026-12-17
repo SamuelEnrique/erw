@@ -37,6 +37,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 21:26 UTC
+
+- **C940-332, ranged rows (`runs/c940/range_check.py`, `runs/c940/probe_ns/range_check.out`; table136): 24, no change.**
+  - Each row's "range from N" is below its figure and is the range's low end as written: Ameren's three scenarios of 28 September 2026 ("approximately 2.9 to 3.9 gigawatts ... by 2030, 5 to 6 GW by 2035, and 6 to 9 GW"), DTE's "3-4 GW" and "5-6 GW" (15 rows), CMS's pipeline chart (6 rows).
+  - The extract's only fraction (`runs/c940/probe_ns/fractions_extract.out`) is in CMS's chart: "4 - 5 GW 1½ - 2 GW 1 - 2 GW" (30 October 2025) and "4 - 5 GW 1½ - 2 GW Qualified Data Centers Manufacturing ~1 - 2 GW" (28 April and 28 July 2026). The reader does not take "1½ -" as a range's low end, so that 2 GW reads no range (`rows_of`, run by hand), but it is the copy the repeat rule joins away, as the Known limit for two equal values of one chart says; the row each deck keeps is the "1 - 2 GW", "range from 1", as written. No row carries the 1½, so no mend.
+
 ## 21:25 UTC
 
 - **C940-331, MW and qualifiers against the words as written (table135); mend 136; table136 written.**
