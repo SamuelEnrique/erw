@@ -1,14 +1,26 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,034 in `large_load_utility_filings` (1,016 figures and 18 "none named"; asked 410, in study 61, under agreement 341, in service 17, not stated 187), from SEC filings of 2022 to 2026. Written internal under the data lock at 11:00 UTC; validator PASS; all 795 of the generic reader's rows were found again in the filing's text.
-2. **Utilities:** 52 parents on the list. 33 have rows (64 companies named), 18 name no data-center or large load with a figure, and 1 was not read.
+1. **Rows:** 1,034 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 1,016 figures: asked 410, in study 61, under agreement 341, in service 17, not stated 187; and 18 "none named".
+   - Written internal under the data lock at 11:00 UTC. Validator PASS. All 795 of the generic reader's rows found again in the filing's text.
+2. **Utilities:** 52 parents on the list. 33 have rows (64 companies named); 18 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
-   - **Duke:** asked 7,600 (5 May 2026); its SEC filings give no other stage.
+   - **Duke:** asked 7,600 (5 May 2026); no other stage in its SEC filings.
    - **Exelon:** asked 23,000 (30 October 2026); in study 16,000 (31 July 2025); under agreement 1,000 (ComEd, 30 July 2026); not stated 11,000, "high probability load" (30 October 2026).
    - **Southern:** under agreement 20,000 (10-Q, 5 November 2026); no other stage.
 4. **Could not be read:**
-   - El Paso Electric files nothing with the SEC from 2024.
-   - Sixteen commissions: Virginia (paused since 10 October), Ohio, West Virginia, Wisconsin and Maryland (their robots files name ClaudeBot), Illinois, Iowa and South Carolina's documents (all agents), Minnesota (its documents disallowed), Kentucky (Python clients), Florida (no robots file, script pages), Michigan (refuses this client), Wyoming (a session page) and Montana (its certificate fails). North Dakota and South Dakota allow, but the ERW holds none of their documents and they were not pressed.
+   - El Paso Electric: no SEC filings from 2024.
+   - Fourteen commissions:
+     - Virginia: paused since 10 October.
+     - Ohio, West Virginia, Wisconsin, Maryland: robots files name ClaudeBot.
+     - Illinois, Iowa, South Carolina's documents: closed to all agents.
+     - Minnesota: documents disallowed.
+     - Kentucky: refuses Python clients.
+     - Florida: no robots file, script pages.
+     - Michigan: refuses this client.
+     - Wyoming: documents behind a session page.
+     - Montana: its certificate fails.
+   - North and South Dakota allow, but the ERW holds none of their documents and no case number is named; not pressed.
    - New Jersey's document search refused its one form post.
    - Figures inside charts and images.
 5. **Waits for you** (each default holds after 24 hours):
