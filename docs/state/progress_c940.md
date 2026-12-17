@@ -18,6 +18,9 @@ build is `runs/c940/table35/` (written) (not in git; `runs/c940/table35.build.ou
 
 ## State, newest first
 
+- 11:43 UTC (session 26023): Part F's 115 figures read (103 right; the 8 not right all in Known limits); review
+  C940-46. Next: Part D's growth sheet (part_d_by_quarter.csv) read for figures that are known faults, then a sixth
+  fresh eye draw of table35 (seed not used before).
 - 11:41 UTC (session 26023): Part D's first figures read again (16 changed since table13; 13 right by earlier mends);
   mend 35 (DTE's term sheet, Con Edison's 47 MW; 2 tests, 161 pass); table35 (1,013 rows, 774 found again, PASS)
   written under the lock at 11:40 UTC; review C940-45; landing row C940-22. Next: Part D's growth sheet

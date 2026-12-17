@@ -31,6 +31,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 11:43 UTC
+
+- **C940-46, Part F's 115 figures read** (each utility and stage's figure that the check sheet sets facts beside; `runs/c940/partf/figures_read.csv`): 103 right, 8 not right, 4 not sure. No change to the table.
+  - All 8 not right are in Known limits: Exelon's storage opportunity (Atlantic City Electric's 500 MW and Exelon's 3.5 GW), Tract's 1 GW named to BGE (now not stated), Black Hills's 75 MW option, the merged pipeline named to Dominion, NorthWestern's Colstrip slide, Oncor's quarter grid and SCE's 10-year forecast.
+  - Not sure: AES's two supply agreements "to support" data center load at US utilities (AES sells the power; whose load the figure is), CenterPoint's 8 GW and NextEra's 16.5 GW (both in Known limits).
+  - Read and right though they looked odd: Ameren's and Union Electric's 6 and 9 GW are IRP load-growth forecasts (not stated); CenterPoint Houston's 14 GW was submitted to ERCOT's Batch Zero for potential large-load customers (asked); WEC's 3.5 GW is the Port Washington site's potential (asked).
+  - A reader of Part F should take these 12 figures with their notes; the facts beside them are unchanged.
+
 ## 11:40 UTC
 
 - **C940-45, Part D's first figures read again, mend 35 and the table written again** (table35):
