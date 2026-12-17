@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:12 UTC
+
+- **C940-211, rows given to the parent while one of its operating companies is named within 150 characters (`runs/c940/parent_but_named.py`, table117): 14 of 539, all right; no change.** The reverse of C940-204.
+  - 10 name two of the parent's companies together, so the parent takes the figure by design: Alliant's 2.1, 3 and 3.4 GW (IPL and WPL), PPL's 11.6, 12.8, 13.7 and 14.7 GW (LG&E and KU).
+  - Alliant's 900 MW "for the QTS Madison site" sits in a sentence naming IPL and WPL; the words do not give the site to either.
+  - Exelon's "IL: Tract plans for 1GW Data Center" (three decks) is an item of a news list whose neighbours name ComEd, BGE and Pepco; its own item names no company, so it stays Exelon's, in Illinois.
+
 ## 17:11 UTC
 
 - **C940-210, eye read 63 (seed 94063, a draw of table117): kept 56 of 60 right, 4 Known limits; dropped 60 of 60 right; no mend** (`runs/c940/eye63/`):
