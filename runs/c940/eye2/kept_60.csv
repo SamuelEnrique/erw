@@ -1,61 +1,61 @@
 n,event_id,slug,filed,mw,status,stage_words,date_words,parties,state,load_kind,whose,verdict,note
-1,c925:0449d86d7eea3809,coned,2026-11-05,20,asked,requests,,Consolidated Edison Co-NY Inc,NY,large load; data centers not named in th,the company's,,
-2,c925:ac041ab52820381c,sempra,2025-02-25,137000,asked,requests,,Oncor Electric Delivery,TX,large load; data centers not named in th,the company's,,
-3,c925:2acaf3d995835cc5,exelon,2025-07-31,17000,asked,pipeline,,Exelon Corp,,large load; data centers not named in th,the company's,,
-4,c925:3d55f07f053aeb9e,dte,2026-05-15,5000,asked,Pipeline,,DTE Energy Co,MI,large load; the sentence names data cent,the company's,,
-5,c925:bbc98cb8185ef81e,brighthorizon,2025-11-05,500,asked,Opportunities,by 2029,Bright Horizon Energy Corp (Black Hills Corp's CIK),,data centers (the words before it),the company's,,
-6,c925:eba86b3f18e65dd5,sempra,2026-11-05,10000,in service,already energized,,Oncor Electric Delivery,TX,large load; data centers not named in th,the company's,,
-7,c925:1c2bb6e1f05f30b6,dte,2026-09-28,2000,asked,opportunities,,DTE Energy Co,MI,data centers (the words after it),the company's,,
-8,c925:02ab9b99ac745c89,mdu,2025-08-07,180,in service,began to provide power,,MDU Resources Group Inc,,data centers (the words before it),the company's,,
-9,c925:1a0eec58a79ef448,dte,2026-03-23,1000,under agreement,approved and in plan,,DTE Energy Co,MI,data centers (the words after it),the company's,,
-10,c925:b0f60afd58854af2,dte,2024-12-16,42,under agreement,under construction,in 2025,DTE Energy Co,MI,large load; the sentence names data cent,the company's,,
-11,c925:08315d66248ced86,centerpoint,2026-10-27,10000,asked,Eligible,,CenterPoint Energy Inc,,large load; data centers not named in th,the company's,,
-12,c925:1d33f8048c1ea64e,pinnacle,2026-11-06,5800,under agreement,committed,,Pinnacle West Capital Corp,AZ,large load; the sentence names data cent,the company's,,
-13,c925:1d73f233eab80d75,dominion,2024-03-01,8500,asked,requests,through 2031,Dominion Energy Inc,,data centers (the words before it),the company's,,
-14,c925:3127fe447f6c3eae,dte,2026-07-28,1400,under agreement,agreement approved,,DTE Energy Co,MI,large load; the sentence names data cent,the company's,,
-15,c925:da0c859f18a7414b,cms,2025-10-30,5000,asked,Pipeline,,CMS Energy Corp,MI,not data centers (the words before it: M,the company's,,
-16,c925:4546d27243905e50,centerpoint,2026-04-23,10000,not stated,,,CenterPoint Energy Inc,,not data centers (the words after it: in,the company's,,
-17,c925:1d3fd9625ec61097,ameren,2025-05-05,2500,not stated,,by 2040,Ameren Corp,,large load; data centers not named in th,the company's,,
-18,c925:a7f8cdecc2bde53a,brighthorizon,2026-05-06,3000,asked,pipeline,,Bright Horizon Energy Corp (Black Hills Corp's CIK),,data centers (the words before it),the company's,,
-19,c925:ea445ffc7bc837b1,centerpoint,2026-10-27,14000,asked,submitted,,CenterPoint Houston Electric,TX,large load; the sentence names data cent,the company's,,
-20,c925:5c1091b078224b15,dte,2025-12-05,3000,under agreement,data center agreement,,DTE Energy Co,MI,data centers (the words after it),the company's,,
-21,c925:0b55efdb322a40e4,ameren,2026-08-03,2500,not stated,,by 2040,Ameren Corp,,large load; data centers not named in th,the company's,,
-22,c925:0e0f021019727e44,centerpoint,2025-02-20,31000,not stated,,,CenterPoint Energy Inc,TX,not data centers (the words after it: el,the company's,,
-23,c925:602b3e4e162a7666,dte,2026-05-15,3000,asked,opportunities,,DTE Energy Co,MI,large load; the sentence names data cent,the company's,,
-24,c925:430325c754fec72f,dte,2025-07-29,3000,asked,opportunities,by year-end 2025,DTE Energy Co,MI,data centers (the words after it),the company's,,
-25,c925:c461db1d019bdc1a,sempra,2025-03-03,31000,asked,queue,,Oncor Electric Delivery,TX,large load; the sentence names data cent,the company's,,
-26,c925:c000ae2b981c339c,nextera,2026-01-27,3600,not stated,,,NextEra Energy Inc,FL,large load; the sentence names data cent,the company's,,
-27,c925:6d2794c19643d14a,sempra,2026-05-07,18000,asked,requests,,Oncor Electric Delivery,TX,not data centers (the words after it: ot,the company's,,
-28,c925:978622b9edcef19f,brighthorizon,2025-02-05,500,asked,pipeline,by the end of 2029,Bright Horizon Energy Corp (Black Hills Corp's CIK),,large load; the sentence names data cent,the company's,,
-29,c925:3f0f8f49d15903f0,brighthorizon,2025-11-05,3000,asked,requests,,Bright Horizon Energy Corp (Black Hills Corp's CIK),WY,data centers (the words after it),the company's,,
-30,c925:b948bec48da7352d,pinnacle,2024-05-02,25,asked,prospective,,Arizona Public Service Co,AZ,large load; data centers not named in th,the company's,,
-31,c925:b4ecfac62b82c114,centerpoint,2025-10-23,31000,not stated,,,CenterPoint Energy Inc,,large load; data centers not named in th,the company's,,
-32,c925:e6e64c20c471bd02,northwestern,2025-02-13,250,asked,Letter of Intent,,NorthWestern Energy Group Inc,MT,large load; the sentence names data cent,the company's,,
-33,c925:c38ace06bf67cae4,alliant,2025-11-07,900,under agreement,ESA,,Wisconsin Power & Light Co,WI,data centers (the words before it),the company's,,
-34,c925:8b6d5ffca6b7b702,northwestern,2026-09-09,592,asked,interest,,NorthWestern Energy LLC - (MT),,large load; data centers not named in th,the company's,,
-35,c925:cc65c6beb65edbd6,dte,2025-12-05,2500,not stated,,,DTE Energy Co,MI,large load; the sentence names data cent,the company's,,
-36,c925:b083905a7a7efa35,aep,2026-02-12,36000,under agreement,signed letters of agreement,,AEP Texas,TX,data centers (the words after it),the company's,,
-37,c925:7bfdda030cce3e12,centerpoint,2026-04-23,12200,under agreement,committed,,CenterPoint Houston Electric,TX,not data centers (the words after it: in,the company's,,
-38,c925:90e25ff337a8140c,aep,2025-02-13,20000,not stated,,,American Electric Power Co Inc,,large load; data centers not named in th,the company's,,
-39,c925:204979adeab2ab67,centerpoint,2026-07-28,32,asked,potential,,CenterPoint Houston Electric,TX,large load; data centers not named in th,the company's,,
-40,c925:f5af5a3f722a2f14,northwestern,2025-03-25,250,asked,Letter of Intent,,NorthWestern Energy Group Inc,MT,large load; the sentence names data cent,the company's,,
-41,c925:e706a12e6e9bd3a2,ameren,2025-08-04,2500,not stated,,by 2040,Ameren Corp,,large load; data centers not named in th,the company's,,
-42,c925:6ec899da31accfc9,northwestern,2026-02-12,150,asked,Letter of Intent,,NorthWestern Energy Group Inc,,large load; the sentence names data cent,the company's,,
-43,c925:3f47c987469a9fd7,centerpoint,2025-04-24,31000,not stated,,,CenterPoint Energy Inc,TX,not data centers (the words after it: el,the company's,,
-44,c925:63c15c12391be428,aes,2025-03-11,3700,under agreement,contracted,,AES Corp,,large load; the sentence names data cent,the company's,,
-45,c925:64971a3943d3b7bf,firstenergy,2026-02-17,500,asked,requests,,FirstEnergy Corp,,not data centers (the words before it: e,the company's,,
-46,c925:ddd3c7879722c74e,pge,2026-10-22,174,in service,Energized,,PG&E Corp,CA,data centers (the words after it),the company's,,
-47,c925:e2c10734d1891564,wec,2025-06-25,3500,asked,potential,in 2025,WEC Energy Group Inc,,data centers (the words before it),the company's,,
-48,c925:7b78c867f452ca04,dte,2025-11-07,3000,asked,opportunities,,DTE Energy Co,MI,data centers (the words before it),the company's,,
-49,c925:08734f2720876b08,aes,2024-10-31,900,under agreement,signed agreements,,Dayton Power & Light Co,OH,data centers (the words before it),the company's,,
-50,c925:08943f5500b648ec,northwestern,2025-06-05,150,asked,Letter of Intent,,NorthWestern Energy Group Inc,,large load; the sentence names data cent,the company's,,
-51,c925:a090279ba336645c,northwestern,2025-09-03,150,asked,Letter of Intent,,NorthWestern Energy Group Inc,,large load; the sentence names data cent,the company's,,
-52,c925:bdebebbda9c155d6,centerpoint,2026-04-23,4200,in service,Energized,in 2029,CenterPoint Energy Inc,,not data centers (the words after it: In,the company's,,
-53,c925:5e1b03dcf751576f,northwestern,2026-09-09,200,under agreement,Development Agreement,,NorthWestern Energy Group Inc,,large load; the sentence names data cent,the company's,,
-54,c925:1e5bae5a2d0dc673,centerpoint,2026-02-19,7500,under agreement,Under Construction,,CenterPoint Energy Inc,,data centers (the words after it),the company's,,
-55,c925:a7116b048b495d43,brighthorizon,2026-02-04,50,not stated,,in 2027,Bright Horizon Energy Corp (Black Hills Corp's CIK),CO,large load; the sentence names data cent,the company's,,
-56,c925:540cca636b382cb8,ameren,2025-11-06,1500,not stated,,by 2032,Ameren Corp,,large load; data centers not named in th,the company's,,
-57,c925:65ea67c7aedc75d7,northwestern,2025-03-25,75,asked,Letter of Intent,,NorthWestern Energy Group Inc,MT,large load; the sentence names data cent,the company's,,
-58,c925:0b0a974979165fc9,centerpoint,2026-07-28,21000,in study,studied,,CenterPoint Houston Electric,TX,large load; data centers not named in th,the company's,,
-59,c925:8da768f7ce824028,wec,2024-12-06,1800,not stated,,through 2029,WEC Energy Group Inc,WI,data centers (the words after it),the company's,,
-60,c925:e0e4ca9156de4221,northwestern,2026-09-09,50,in study,Study,,NorthWestern Energy Group Inc,,data centers (the words before it),the company's,,
+1,c925:0449d86d7eea3809,coned,2026-11-05,20,asked,requests,,Consolidated Edison Co-NY Inc,NY,large load; data centers not named in th,the company's,wrong,"EV fast-charging capacity, not large load"
+2,c925:ac041ab52820381c,sempra,2025-02-25,137000,asked,requests,,Oncor Electric Delivery,TX,large load; data centers not named in th,the company's,right,
+3,c925:2acaf3d995835cc5,exelon,2025-07-31,17000,asked,pipeline,,Exelon Corp,,large load; data centers not named in th,the company's,right,
+4,c925:3d55f07f053aeb9e,dte,2026-05-15,5000,asked,Pipeline,,DTE Energy Co,MI,large load; the sentence names data cent,the company's,right,
+5,c925:bbc98cb8185ef81e,brighthorizon,2025-11-05,500,asked,Opportunities,by 2029,Bright Horizon Energy Corp (Black Hills Corp's CIK),,data centers (the words before it),the company's,wrong,plan load given another heading's stage ('Upside Opportunities')
+6,c925:eba86b3f18e65dd5,sempra,2026-11-05,10000,in service,already energized,,Oncor Electric Delivery,TX,large load; data centers not named in th,the company's,right,
+7,c925:1c2bb6e1f05f30b6,dte,2026-09-28,2000,asked,opportunities,,DTE Energy Co,MI,data centers (the words after it),the company's,right,
+8,c925:02ab9b99ac745c89,mdu,2025-08-07,180,in service,began to provide power,,MDU Resources Group Inc,,data centers (the words before it),the company's,right,
+9,c925:1a0eec58a79ef448,dte,2026-03-23,1000,under agreement,approved and in plan,,DTE Energy Co,MI,data centers (the words after it),the company's,wrong,"stage words of the figure before (Oracle's, not Google's)"
+10,c925:b0f60afd58854af2,dte,2024-12-16,42,under agreement,under construction,in 2025,DTE Energy Co,MI,large load; the sentence names data cent,the company's,wrong,a combined heat and power project
+11,c925:08315d66248ced86,centerpoint,2026-10-27,10000,asked,Eligible,,CenterPoint Energy Inc,,large load; data centers not named in th,the company's,right,
+12,c925:1d33f8048c1ea64e,pinnacle,2026-11-06,5800,under agreement,committed,,Pinnacle West Capital Corp,AZ,large load; the sentence names data cent,the company's,right,
+13,c925:1d73f233eab80d75,dominion,2024-03-01,8500,asked,requests,through 2031,Dominion Energy Inc,,data centers (the words before it),the company's,wrong,service date of another clause
+14,c925:3127fe447f6c3eae,dte,2026-07-28,1400,under agreement,agreement approved,,DTE Energy Co,MI,large load; the sentence names data cent,the company's,right,
+15,c925:da0c859f18a7414b,cms,2025-10-30,5000,asked,Pipeline,,CMS Energy Corp,MI,not data centers (the words before it: M,the company's,wrong,slide columns: load kind of another column
+16,c925:4546d27243905e50,centerpoint,2026-04-23,10000,not stated,,,CenterPoint Energy Inc,,not data centers (the words after it: in,the company's,right,
+17,c925:1d3fd9625ec61097,ameren,2025-05-05,2500,not stated,,by 2040,Ameren Corp,,large load; data centers not named in th,the company's,right,
+18,c925:a7f8cdecc2bde53a,brighthorizon,2026-05-06,3000,asked,pipeline,,Bright Horizon Energy Corp (Black Hills Corp's CIK),,data centers (the words before it),the company's,right,
+19,c925:ea445ffc7bc837b1,centerpoint,2026-10-27,14000,asked,submitted,,CenterPoint Houston Electric,TX,large load; the sentence names data cent,the company's,right,
+20,c925:5c1091b078224b15,dte,2025-12-05,3000,under agreement,data center agreement,,DTE Energy Co,MI,data centers (the words after it),the company's,wrong,negotiations read as under agreement
+21,c925:0b55efdb322a40e4,ameren,2026-08-03,2500,not stated,,by 2040,Ameren Corp,,large load; data centers not named in th,the company's,right,
+22,c925:0e0f021019727e44,centerpoint,2025-02-20,31000,not stated,,,CenterPoint Energy Inc,TX,not data centers (the words after it: el,the company's,wrong,a system's forecast peak
+23,c925:602b3e4e162a7666,dte,2026-05-15,3000,asked,opportunities,,DTE Energy Co,MI,large load; the sentence names data cent,the company's,right,
+24,c925:430325c754fec72f,dte,2025-07-29,3000,asked,opportunities,by year-end 2025,DTE Energy Co,MI,data centers (the words after it),the company's,wrong,"date of a deal, not of service"
+25,c925:c461db1d019bdc1a,sempra,2025-03-03,31000,asked,queue,,Oncor Electric Delivery,TX,large load; the sentence names data cent,the company's,wrong,a system's peak ('peak demand is 31 GW')
+26,c925:c000ae2b981c339c,nextera,2026-01-27,3600,not stated,,,NextEra Energy Inc,FL,large load; the sentence names data cent,the company's,wrong,generation projects placed in service
+27,c925:6d2794c19643d14a,sempra,2026-05-07,18000,asked,requests,,Oncor Electric Delivery,TX,not data centers (the words after it: ot,the company's,right,
+28,c925:978622b9edcef19f,brighthorizon,2025-02-05,500,asked,pipeline,by the end of 2029,Bright Horizon Energy Corp (Black Hills Corp's CIK),,large load; the sentence names data cent,the company's,right,
+29,c925:3f0f8f49d15903f0,brighthorizon,2025-11-05,3000,asked,requests,,Bright Horizon Energy Corp (Black Hills Corp's CIK),WY,data centers (the words after it),the company's,wrong,state from a project's name ('Ready Wyoming')
+30,c925:b948bec48da7352d,pinnacle,2024-05-02,25,asked,prospective,,Arizona Public Service Co,AZ,large load; data centers not named in th,the company's,wrong,a threshold ('projects of over 25 MW')
+31,c925:b4ecfac62b82c114,centerpoint,2025-10-23,31000,not stated,,,CenterPoint Energy Inc,,large load; data centers not named in th,the company's,wrong,a system's forecast peak (slide row)
+32,c925:e6e64c20c471bd02,northwestern,2025-02-13,250,asked,Letter of Intent,,NorthWestern Energy Group Inc,MT,large load; the sentence names data cent,the company's,right,
+33,c925:c38ace06bf67cae4,alliant,2025-11-07,900,under agreement,ESA,,Wisconsin Power & Light Co,WI,data centers (the words before it),the company's,right,
+34,c925:8b6d5ffca6b7b702,northwestern,2026-09-09,592,asked,interest,,NorthWestern Energy LLC - (MT),,large load; data centers not named in th,the company's,wrong,ownership of generation (Colstrip capacity)
+35,c925:cc65c6beb65edbd6,dte,2025-12-05,2500,not stated,,,DTE Energy Co,MI,large load; the sentence names data cent,the company's,wrong,generation additions table
+36,c925:b083905a7a7efa35,aep,2026-02-12,36000,under agreement,signed letters of agreement,,AEP Texas,TX,data centers (the words after it),the company's,right,
+37,c925:7bfdda030cce3e12,centerpoint,2026-04-23,12200,under agreement,committed,,CenterPoint Houston Electric,TX,not data centers (the words after it: in,the company's,right,
+38,c925:90e25ff337a8140c,aep,2025-02-13,20000,not stated,,,American Electric Power Co Inc,,large load; data centers not named in th,the company's,right,
+39,c925:204979adeab2ab67,centerpoint,2026-07-28,32,asked,potential,,CenterPoint Houston Electric,TX,large load; data centers not named in th,the company's,wrong,TEEEF generation units
+40,c925:f5af5a3f722a2f14,northwestern,2025-03-25,250,asked,Letter of Intent,,NorthWestern Energy Group Inc,MT,large load; the sentence names data cent,the company's,right,
+41,c925:e706a12e6e9bd3a2,ameren,2025-08-04,2500,not stated,,by 2040,Ameren Corp,,large load; data centers not named in th,the company's,right,
+42,c925:6ec899da31accfc9,northwestern,2026-02-12,150,asked,Letter of Intent,,NorthWestern Energy Group Inc,,large load; the sentence names data cent,the company's,right,
+43,c925:3f47c987469a9fd7,centerpoint,2025-04-24,31000,not stated,,,CenterPoint Energy Inc,TX,not data centers (the words after it: el,the company's,wrong,a system's forecast peak
+44,c925:63c15c12391be428,aes,2025-03-11,3700,under agreement,contracted,,AES Corp,,large load; the sentence names data cent,the company's,wrong,generation backlog
+45,c925:64971a3943d3b7bf,firstenergy,2026-02-17,500,asked,requests,,FirstEnergy Corp,,not data centers (the words before it: e,the company's,right,
+46,c925:ddd3c7879722c74e,pge,2026-10-22,174,in service,Energized,,PG&E Corp,CA,data centers (the words after it),the company's,right,
+47,c925:e2c10734d1891564,wec,2025-06-25,3500,asked,potential,in 2025,WEC Energy Group Inc,,data centers (the words before it),the company's,wrong,date of a plan span ('in 2025-2029')
+48,c925:7b78c867f452ca04,dte,2025-11-07,3000,asked,opportunities,,DTE Energy Co,MI,data centers (the words before it),the company's,right,
+49,c925:08734f2720876b08,aes,2024-10-31,900,under agreement,signed agreements,,Dayton Power & Light Co,OH,data centers (the words before it),the company's,right,
+50,c925:08943f5500b648ec,northwestern,2025-06-05,150,asked,Letter of Intent,,NorthWestern Energy Group Inc,,large load; the sentence names data cent,the company's,right,
+51,c925:a090279ba336645c,northwestern,2025-09-03,150,asked,Letter of Intent,,NorthWestern Energy Group Inc,,large load; the sentence names data cent,the company's,right,
+52,c925:bdebebbda9c155d6,centerpoint,2026-04-23,4200,in service,Energized,in 2029,CenterPoint Energy Inc,,not data centers (the words after it: In,the company's,wrong,'Energized in 2029+' read as in service
+53,c925:5e1b03dcf751576f,northwestern,2026-09-09,200,under agreement,Development Agreement,,NorthWestern Energy Group Inc,,large load; the sentence names data cent,the company's,right,
+54,c925:1e5bae5a2d0dc673,centerpoint,2026-02-19,7500,under agreement,Under Construction,,CenterPoint Energy Inc,,data centers (the words after it),the company's,wrong,a total of two stages (slide)
+55,c925:a7116b048b495d43,brighthorizon,2026-02-04,50,not stated,,in 2027,Bright Horizon Energy Corp (Black Hills Corp's CIK),CO,large load; the sentence names data cent,the company's,wrong,battery storage
+56,c925:540cca636b382cb8,ameren,2025-11-06,1500,not stated,,by 2032,Ameren Corp,,large load; data centers not named in th,the company's,right,
+57,c925:65ea67c7aedc75d7,northwestern,2025-03-25,75,asked,Letter of Intent,,NorthWestern Energy Group Inc,MT,large load; the sentence names data cent,the company's,right,
+58,c925:0b0a974979165fc9,centerpoint,2026-07-28,21000,in study,studied,,CenterPoint Houston Electric,TX,large load; data centers not named in th,the company's,wrong,a system's peak
+59,c925:8da768f7ce824028,wec,2024-12-06,1800,not stated,,through 2029,WEC Energy Group Inc,WI,data centers (the words after it),the company's,right,
+60,c925:e0e4ca9156de4221,northwestern,2026-09-09,50,in study,Study,,NorthWestern Energy Group Inc,,data centers (the words before it),the company's,right,

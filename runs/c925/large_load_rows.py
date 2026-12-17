@@ -47,7 +47,12 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
                         r"under contract|\bcommitted|under construction|agreement to serve|not yet (?:served|energized|in service)|"
                         # session 26002: "approved and moving forward" (DTE, K51), "retail supply agreement" (AES, D18)
                         r"approved and (?:in plan|moving forward)|(?:agreements?|contracts?|ESAs?) (?:\w+ ){0,3}approved|"
-                        r"(?:retail|power) supply agreements?"),
+                        r"(?:retail|power) supply agreements?|"
+                        # session 26008: eye read 3
+                        r"(?:load|service|supply|customer) (?:agreements?|contracts?) (?:\w+ ){0,2}signed|\bsigned (?=in (?:19|20)\d\d|YTD)|"
+                        r"large[- ]load contracts?|backed by (?:\w+ ){0,2}(?:agreements?|contracts?)|"
+                        r"approved (?:\w+ )?(?:agreements?|contracts?)|data cent\w* contracts?|"
+                        r"agreements? in (?:\w+ ){0,2}approval process|(?:have|has) contracts? with"),
     ("in study", r"stud(?:y|ies|ied)|engineering|being evaluated|under evaluation|analysis and design|cluster"),
     ("asked", r"requests?|requested|requesting|seeking|inquir\w+|pipeline|interest|negotiat\w+|discussions|applications?|prospective|potential|"
               r"letters? of intent|\bLOIs?\b|memorand\w+ of understanding|\bMOUs?\b|queue|opportunit\w+|advanced stages of planning|"
@@ -57,15 +62,16 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
 STAGES = [(c, re.compile(p, re.I)) for c, p in STAGES]
 STAGES[1] = ("under agreement", re.compile(STAGES[1][1].pattern.replace(r"\bE?S?S?As?\b(?=\W)|", r"\bE?SS?As?\b|"), re.I))
 LOAD = re.compile(r"\bload\b|loads\b|(?<!-)\bdemand(?! response)|inquir\w*|data[- ]cent|hyperscal|customers?|requests?|pipeline|campus|facilit|(?:load|power|energy|service|electric) requirements?|"
-                  r"\binterest\b|opportunit|\bprojects?\b|growth|LC&I|commercial and industrial", re.I)
+                  r"\binterest\b|opportunit|\bprojects?\b|growth|LC&I|commercial and industrial|service provided|capacity commitment", re.I)
 NOT_LOAD = re.compile(r"generat\w*|solar|wind|batter\w*|storage|nuclear|natural gas|gas[- ]fired|combined[- ]cycle|combustion|"
-                      r"turbine|plant|resources?|renewable|transmission capacity|transmission lines?|\bkV\b|peak|"
+                      r"turbine|plant|resources?(?! to serve)|renewable|transmission capacity|transmission lines?|\bkV\b|peak(?! data[- ]cent)|"
                       r"nameplate|PPA|power purchase|capacity (?:of|from)|reactor|SMR|fuel cell|"
                       r"threshold|minimum|demand response|\bCCGTs?\b|\bRFPs?\b|requests? for proposals|backlog|"
-                      r"combined heat and power|\bCHP\b|\bTEEEF\b|emergency (?:electric )?energy facilit\w*|charging", re.I)
+                      r"combined heat and power|\bCHP\b|\bTEEEF\b|emergency (?:electric )?energy facilit\w*|charging|"
+                      r"NextEra Energy Resources|new projects placed (?:into|in) service|\bownership\b", re.I)
 THRESH_AFTER = re.compile(r"\s*(?:\(\s*(?:MW|GW)s?\s*\))?\s*(?:or|and) (?:greater|more|larger|above|higher)\b", re.I)
 THRESH_BEFORE = re.compile(r"(?:demanding|exceeding|threshold of|defined as|definition of|loads? (?:over|above)|(?:greater|larger) than)\b[^.]{0,15}$", re.I)
-THRESH_NOUN = re.compile(r"(?:loads?|customers?|projects?|facilit\w+|requests?|sites?)\s+(?:(?:of|over|above|at|with)\s*)?$", re.I)
+THRESH_NOUN = re.compile(r"(?:loads?|customers?|projects?|facilit\w+|requests?|sites?)\s+(?:(?:of|over|above|at|with|using|requiring|needing)\s*)?$", re.I)
 CHANGE_BEFORE = re.compile(r"(?:increase|decrease|growth|rise|reduction|addition|increased|decreased|grew|added|up|down)\s+(?:of|by)\s*"
                            r"(?:approximately|about|over|more than|nearly|~)?\s*$", re.I)
 DATE = re.compile(r"\b(by|beginning in|beginning|starting in|starting|begin in|in|through|targeted (?:for|in)|expected (?:in|by)|"
@@ -75,7 +81,8 @@ DATE = re.compile(r"\b(by|beginning in|beginning|starting in|starting|begin in|i
                   r"((?:19|20)\d\d))\b", re.I)
 OTHER = re.compile(r"(?:\b(?:PJM|ERCOT|MISO|SPP|CAISO|NYISO|ISO-NE|EPRI|EIA|DOE|NERC|FERC|LBNL|Berkeley Lab|McKinsey|Goldman|BloombergNEF|analysts?|the industry|industry)"
                    r"\b[^.;]{0,40}?\b(?:forecast|project|estimat|expect|report|predict|anticipat)\w*|according to|nationwide|nationally|"
-                   r"across the (?:country|United States|U\.S\.)|in the United States|U\.S\. data cent)", re.I)
+                   r"across the (?:country|United States|U\.S\.)|in the United States|U\.S\. data cent|"
+                   r"the combined company|NextEra Energy \+ Dominion|Combining the coast-to-coast)", re.I)
 YEARF = re.compile(r"\b((?:20)\d\d)F\b")
 ISO = [("PJM", r"\bPJM\b"), ("ERCOT", r"\bERCOT\b"), ("MISO", r"\bMISO\b"), ("SPP", r"\bSPP\b|Southwest Power Pool"),
        ("CAISO", r"\bCAISO\b|California ISO"), ("NYISO", r"\bNYISO\b"), ("ISO-NE", r"ISO[- ]NE\b|ISO New England")]
@@ -218,6 +225,8 @@ def negated(text, mm):
     fy = re.match(r"\s+(by|in)\s+(?:YE\s*)?((?:19|20)\d\d)(\+)?", text[mm.end():mm.end() + 20], re.I)
     if STAGES[0][1].fullmatch(mm.group(0)) and fy and (fy.group(1).lower() == "by" or fy.group(3) or int(fy.group(2)) > _FILED[0]):
         return True  # session 26007: "~5GWs Energized by 2029" is not in service yet
+    if STAGES[1][1].fullmatch(mm.group(0)) and re.search(r"\b(?:to be|expect(?:ed|s)? to)\s+$", pre, re.I):
+        return True  # session 26008
     return bool(NEG.search(pre)) or (bool(FUTURE.search(pre)) and bool(STAGES[0][1].fullmatch(mm.group(0))))
 
 
@@ -239,7 +248,9 @@ def stage_of(before, after, s, ctx, pos=None, others=(), prev_fig=False, next_fi
     if a or b:
         h = a if (a and (not b or a[0] <= b[0])) else b
         return h[1], h[2], "the sentence"
-    if inherit and inherit[0] != "not stated":  # "175 MW ... with growth of up to 1,100 MW": the figure before it's stage
+    tail = before[cut_b[-1]:] if cut_b else before
+    if inherit and inherit[0] != "not stated" and \
+            not re.search(r"\b(?:load|demand)\b[^.;]{0,40}\b(?:is|are|will|expected)\b", tail, re.I):  # session 26008  # "175 MW ... with growth of up to 1,100 MW": the figure before it's stage
         return inherit[0], inherit[1], ("the sentence before" if inherit[2] == "the sentence before" else "the figure before it")
     hits = [(mm.start(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(s) if not negated(s, mm)
             # session 24113: stage words nearer another figure of the sentence are that figure's, not this one's
@@ -303,7 +314,8 @@ def is_load(words, before, after, prev=False):
     # session 26004: "large load customers (30+ GW)", "Large load studies (>500 MW)", "50 MW+ loads", "Lowers the threshold
     # for large load tariffs to customers with 25 MW", "a maximum monthly demand of 100 MW"
     if THRESH_GT.search(before) or THRESH_BAND.search(before) or THRESH_PAREN.search(before) or THRESH_WORD.search(before) \
-            or THRESH_PLUS.match(after) or (EXTRA_LARGE.search(before) and re.match(r"\s*[.)]?\s*$", after)):
+            or THRESH_PLUS.match(after) or (EXTRA_LARGE.search(before) and re.match(r"\s*[.)]?\s*$", after)) \
+            or (re.match(r"\s*\+", after) and re.search(r"(?:requests?|stud(?:y|ies)|customers?|loads?) of\s*$", before, re.I)):
         # session 26007: "future extra-large projects of over 25 MW." (APS, eye2 K30)
         return False, "a threshold, not load"
     if LESS.search(before):  # "ESA of 10.4 GW ..., less ~6 GW coincident demand" (K28)
@@ -345,6 +357,10 @@ def is_load(words, before, after, prev=False):
     if CHANGE_BEFORE.search(before) or (re.search(r"\b(?:up|down)\s+(?:approximately|about|over|more than|nearly|~)?\s*$", before)
                                         and re.match(r"\s*(?:\(\s*(?:MW|GW)s?\s*\)\s*)?(?:since|from|over|compared|versus|vs\b|year)", after)):
         return False, "a change from an earlier figure"
+    if re.search(r"\b(?:owns|owned|own)\s*(?:approximately\s+|about\s+|~\s*)?$", before):  # session 26008
+        return False, "not load: ownership of a resource"
+    if re.search(r"NextEra Energy Resources(?:'s?)?\s+(?:\w+\s+){0,4}$", before):  # session 26008
+        return False, "not load: a generation developer's capacity"
     mw, where = words
     if where == "after":
         nl, ld = NOT_LOAD.search(mw), LOAD.search(mw)
@@ -451,6 +467,12 @@ def rows_of(rec, ops, ul, par):
                 not NOT_LOAD.search(" ".join(re.findall(r"[A-Za-z&'-]+", after)[:6])) and \
                 (textutil.KEY.search(s) or textutil.KEY.search(ctx)):
             ok, why = True, ""  # "This site has the potential to add an incremental 2.2 GWs" (D34), the paragraph names the campus
+        if not ok and why == "no load word beside the figure" and i > 0 and judged[i - 1][1] == "an earlier value the filing compares with" \
+                and re.fullmatch(r"\s*to\s*(?:approximately |about |~)?", s[figs[i - 1].end():m.start()]):
+            b0 = segments(s, figs, i - 1)[0]  # session 26008: the words before "from"
+            ok2, _ = is_load(measure_words(b0, after), b0, after)
+            if ok2:
+                ok, why, words = True, "", ("(the figure it changes to) " + measure_words(b0, after)[0], "before")
         if not ok and why == "no load word beside the figure" and prev_taken:
             ok, words = True, ("(continues the figure before it) " + words[0], words[1])  # "with a pathway to expand to 500 MW"
         prev_taken = ok

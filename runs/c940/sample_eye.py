@@ -23,9 +23,9 @@ a = sys.argv[3:]
 seed = int(a[a.index("--seed") + 1]) if "--seed" in a else 940
 ex_ids, ex_sha = set(), set()
 if "--exclude" in a:
-    exd = a[a.index("--exclude") + 1]
-    ex_ids = {r["event_id"] for r in csv.DictReader(open(os.path.join(exd, "kept_60.csv"), encoding="utf-8"))}
-    ex_sha = {r["sha1"] for r in csv.DictReader(open(os.path.join(exd, "dropped_60.csv"), encoding="utf-8"))}
+    for exd in a[a.index("--exclude") + 1].split(","):  # several earlier draws, comma-separated
+        ex_ids |= {r["event_id"] for r in csv.DictReader(open(os.path.join(exd, "kept_60.csv"), encoding="utf-8"))}
+        ex_sha |= {r["sha1"] for r in csv.DictReader(open(os.path.join(exd, "dropped_60.csv"), encoding="utf-8"))}
 gen = [r for r in gen if r["event_id"] not in ex_ids]
 rnd = random.Random(seed)
 kept = rnd.sample(gen, 60)
