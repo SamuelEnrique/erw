@@ -30,6 +30,18 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 11:35 UTC
+
+- **C940-43, the 18 "none named" parents checked against their documents** (no change to the table):
+  - `runs/c940/none_named_scan.py` searched all 1,175 documents held for the 18 parents for a MW or GW figure within 200 characters of data-center or large-load words (`runs/c940/none_named_read.csv`). 13 parents have none.
+  - The other five have figures, none of them the parent's own load:
+    - Entergy (65 documents): generation for data center customers ("power island equipment by an additional 4.5 gigawatts"), renewables, distributed generation.
+    - Xcel (209 documents): 1,900 MW of renewable generation for a data center's ESA, an RFP for 500 MW, and tariff thresholds of 50, 75 and 100 MW.
+    - TXNM (87 documents): PNM's solar and storage purchases to serve the Meta data center (2022), and the PUCT's 75 MW threshold.
+    - Central Hudson (67 documents, Fortis's): ITC's Big Cedar transmission upgrades "to serve up to 1,600 MW of new data center load" in Iowa, and TEP's 300 MW (TEP's own rows). A figure counts for Central Hudson only where it is named.
+    - National Grid (5 documents): the UK ("demand for data centre connections now totals 13.5 MW", as written).
+  - All 18 "none named" rows stand.
+
 ## 11:32 UTC
 
 - **C940-42, AES's power purchase agreements (mend 34), the "not stated" rows again, and the table written again** (table34):

@@ -18,6 +18,9 @@ build is `runs/c940/table34/` (written) (not in git; `runs/c940/table34.build.ou
 
 ## State, newest first
 
+- 11:35 UTC (session 26023): the 18 "none named" parents checked against all 1,175 of their documents
+  (`runs/c940/none_named_scan.py`): all stand; review C940-43. Every status has now been read whole. Next: Part E's next
+  states (the commission dockets beyond the top five).
 - 11:33 UTC (session 26023): mend 34 (AES's PPAs; 1 test, 159 pass); table34 (1,013 rows, 774 found again, PASS)
   written under the lock at 11:32 UTC; "not stated" rows of table33 checked (8 new, right); review C940-42; landing
   row C940-21. Next: the 18 "none named" rows, then Part E's next states.
