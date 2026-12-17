@@ -1,24 +1,24 @@
-                                     997  table rows
+                                    1001  table rows
                                      363  table rows, status asked
                                       46  table rows, status in study
-                                     362  table rows, status under agreement
+                                     366  table rows, status under agreement
                                       27  table rows, status in service
                                      180  table rows, status not stated
                                       19  table rows, status none named
                                       57  utilities named in rows with a figure
                                       32  parents with rows
                                       30  rows filed 2022 or 2023
-                                     948  rows filed 2024 to 2026
-                                     776  rows of the generic reader
-                                     977  rows found again: yes
-                                     757  generic reader's rows found again in the kept text
+                                     952  rows filed 2024 to 2026
+                                     780  rows of the generic reader
+                                     981  rows found again: yes
+                                     761  generic reader's rows found again in the kept text
                                        0  generic reader's rows not found again
                                       19  parents, coverage state none named
                                        1  parents, coverage state not read
                                       32  parents, coverage state rows
                                        0  parents with quarters listed and not read
                                     3910  documents read
-                                    1646  figures not taken
+                                    1642  figures not taken
                                     none  Duke Energy Corp: asked
                                     none  Duke Energy Corp: in study
 7600 MW, filed 2026-05-05, Duke Energy Corp  Duke Energy Corp: under agreement
@@ -26,7 +26,7 @@
                                     none  Duke Energy Corp: not stated
       23000 MW, filed 2026-10-30, Exelon  Exelon Corp: asked
       16000 MW, filed 2025-07-31, Exelon  Exelon Corp: in study
-      18000 MW, filed 2026-05-06, Exelon  Exelon Corp: under agreement
+6500 MW, filed 2026-07-30, Commonwealth Edison Co  Exelon Corp: under agreement
                                     none  Exelon Corp: in service
       11000 MW, filed 2026-10-30, Exelon  Exelon Corp: not stated
                                     none  Southern Co: asked
@@ -93,6 +93,8 @@
                                 60 of 60  eye39: dropped sentences right
                                 27 of 60  eye4: kept rows right
                                 60 of 60  eye4: dropped sentences right
+                                59 of 60  eye40: figures not taken rightly left out
+                                60 of 60  eye41: figures not taken rightly left out
                                 46 of 60  eye5: kept rows right
                                 59 of 60  eye5: dropped sentences right
                                 50 of 60  eye6: kept rows right
@@ -138,20 +140,20 @@
                                       18  Part E: beside the SEC table, another figure
                                       71  Part E: beside the SEC table, no SEC figure of this stage
                                        4  Part E: beside the SEC table, the same figure
-                                     249  Part F: checks
-                                      20  Part F: EIA-861 2025 retail sales, no
+                                     251  Part F: checks
+                                      21  Part F: EIA-861 2025 retail sales, no
                                       82  Part F: EIA-861 2025 retail sales, not set beside
                                       17  Part F: EIA-861 2025 retail sales, yes
                                        1  Part F: ERCOT approved to energize, disagrees
                                        9  Part F: ERCOT large load, no like figure
                                        1  Part F: Oncor LC&I queue, agrees
-                                      71  Part F: datacenter tracker, agrees
+                                      72  Part F: datacenter tracker, agrees
                                       45  Part F: datacenter tracker, not set beside
                                        3  Part F: datacenter tracker, the tracker holds none in the state
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      77  rounds of mends to the reader (mend_reader.py is round 1)
+                                      79  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
                                        7  rounds of mends not kept (the reader restored)
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
@@ -219,6 +221,8 @@
                                        5  mend 74: rows of table73 not in table74
                                        2  mend 76: rows of table74 not in table76 (mend 75 not kept)
                                        0  mend 77: rows of table76 not in table77
+                                       0  mend 78: rows of table77 not in table78
+                                       0  mend 79: rows of table78 not in table79
                                        8  rows of chain 900's readers whose first id repeats (the validator's block)
                               none named  coverage state of Central Hudson Gas & Electric Corp
                                 not read  coverage state of El Paso Electric Co
@@ -284,4 +288,6 @@
                                        2  tests of mend 74
                                        2  tests of mend 76
                                        2  tests of mend 77
-                                     221  tests passed (chain 925's and 940's)
+                                       2  tests of mend 78
+                                       2  tests of mend 79
+                                     225  tests passed (chain 925's and 940's)

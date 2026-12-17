@@ -718,6 +718,8 @@ def rows_of(rec, ops, ul, par):
         before, after = segments(s, figs, i)
         words = measure_words(before, after)
         ok, why = is_load(words, before, after, prev=i > 0)
+        if not ok and re.search(r"\b(?:TSAs?|transmission security agreements?)\s+(?:of|for|totaling)\s*(?:approximately\s+|about\s+|over\s+|~\s*)?$", before, re.I):
+            ok, why, words = True, "", ("TSAs of", "before")  # session 26023 (mend 79): "ComEd Announces New TSAs of 6.5+ GW"
         if re.fullmatch(r"1\s*(?:GW|MW)", m.group(0)) and re.search(r"\b[A-Z][a-z]+\s*$", s[:m.start()]) and not s[m.end():].strip():
             ok, why = False, "a chart title's footnote mark and unit, not a figure"  # session 26023 (mend 55): "Large Load Pipeline 1 GW"
         if ok and (re.search(r"\bownership\b", s[max(0, m.start() - 120):m.start()], re.I) or (
@@ -759,6 +761,14 @@ def rows_of(rec, ops, ul, par):
             j -= 1
         if re.search(r"\bIncludes?:\s*(?:approximately\s+|about\s+|~\s*)?$", s[:figs[j].start()], re.I):
             judged[i] = (True, "", ("(an item of a list whose last item is load) " + judged[i][2][0], judged[i][2][1]))
+    for i in reversed(range(len(figs) - 1)):  # session 26023 (mend 78): "8 GWs of capacity and ... 4 GWs of additional load"
+        if judged[i][0] or judged[i][1] != "no load word beside the figure" or not judged[i + 1][0]:
+            continue
+        gap = s[figs[i].end():figs[i + 1].start()]
+        if re.search(r"[.;:\u2022]", gap) or len(gap) > 120 or NOT_LOAD.search(gap):
+            continue
+        if re.match(r"\s*(?:\(\s*(?:MW|GW)s?\s*\)\s*)?of\s+additional\s+(?:new\s+)?(?:large[- ])?(?:load|demand)\b", s[figs[i + 1].end():], re.I):
+            judged[i] = (True, "", ("(the next figure's \"additional load\" names it load) " + judged[i][2][0], judged[i][2][1]))
     for _ in range(2):  # session 26007: a figure beside a peak in the same slide row is a peak too, both ways
         for i in range(len(figs)):
             for j in (i - 1, i + 1):

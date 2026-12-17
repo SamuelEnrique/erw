@@ -1,12 +1,12 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 997 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 978 figures: asked 363, in study 46, under agreement 362, in service 27, not stated 180; and 19 "none named".
-   - Written internal under the data lock at 14:11 UTC. Validator PASS. All 757 of the generic reader's rows found again in the filing's text.
+1. **Rows:** 1,001 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 982 figures: asked 363, in study 46, under agreement 366, in service 27, not stated 180; and 19 "none named".
+   - Written internal under the data lock at 14:15 UTC. Validator PASS. All 761 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
-   - **Exelon:** asked 23,000 (30 October 2026); in study 16,000 (31 July 2025); under agreement 18,000, "committed data center pipeline" (6 May 2026); not stated 11,000, "high probability load" (30 October 2026).
+   - **Exelon:** asked 23,000 (30 October 2026); in study 16,000 (31 July 2025); under agreement 6,500, ComEd's "New TSAs of 6.5+ GW" (30 July 2026; a headline it dates 6 January 2026; the larger 18,000, "committed data center pipeline", is of 6 May 2026); not stated 11,000, "high probability load" (30 October 2026).
    - **Southern:** under agreement 20,000 (10-Q, 5 November 2026); no other stage.
 4. **Could not be read:**
    - El Paso Electric: no SEC filings from 2024.
@@ -33,6 +33,28 @@
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 14:16 UTC
+
+- **C940-123, the figures left out for "no load word" in sentences that gave rows; mends 78 and 79; the table written twice** (tables 78 and 79; `runs/c940/noload_siblings.py`, `runs/c940/noload_siblings.out`, `runs/c940/mend_reader78.py`, `runs/c940/mend_reader79.py`, `runs/c940/diff_77_78.read.out`, `runs/c940/diff_78_79.read.out`):
+  - 167 figures are left out for "no load word beside the figure". 31 distinct ones sit in a sentence that gave the table a row, where a neighbour's load word may also be theirs. All 31 read:
+    - 28 rightly left out, or already a row from another sentence or exhibit: CenterPoint's chart values, CMS's green pricing program, the joint NextEra and Dominion deck, DTE's renewables, FirstEnergy's "+1,365 MW", the Piketon 10.4 GW (a row from the same 10-Q), PPL's 13 GW and Oncor's 44 GW.
+    - 2 not right and mended (below).
+    - 1 not right, a Known limits kind: ConEd's JFK Airport "73 to 166 MW" (line added).
+  - Mend 78: a figure followed in the same clause by one "of additional load" is load.
+    - FirstEnergy's 10-Q of 28 October 2026: "has contracted approximately 8 GWs of capacity and was in active negotiations concerning approximately 4 GWs of additional load".
+    - 1 new row: 8 GW under agreement. The same figure was already a row from the 27 October deck; Part F now cites the 10-Q.
+  - Mend 79: a figure right after "TSAs of" is load. TSAs are transmission security agreements, which the reader already counts as under agreement.
+    - Exelon's decks of 12 February, 6 May and 30 July 2026: "January 6, 2026 IL: ComEd Announces New TSAs of 6.5+ GW".
+    - It had been left out for no load word (30 July, one of the 31) or as "not load: Solar", a word of the next headline (the other two decks).
+    - 3 new rows: 6.5 GW, under agreement, Commonwealth Edison, IL.
+  - The opening moves: Exelon's latest under-agreement filing is now 30 July 2026 (6,500, ComEd's TSAs), so line 3 gives it, and names the larger 18,000 of 6 May beside it.
+  - Tests: 1 that fails before each mend (with 1 guard each); 225 pass. Tree-walking tests: 40 pass, 6 skipped.
+  - Writes, each with the main checkout clean and the lock free afterwards:
+    - Table78: 998 rows, PASS, written at 14:14 UTC.
+    - Table79: 1,001 rows, 761 found again, PASS, written at 14:15:48 UTC.
+    - sha256 in `runs/c940/table78.sha256` and `table79.sha256`.
+  - Sheets on table79: Part F has 120 utility-stage figures and 251 checks (ComEd's 6.5 GW added); Part D has 302 quarter-stage figures; Part E is unchanged.
 
 ## 14:12 UTC
 
@@ -1057,7 +1079,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 221 now, with mends 15 to 77; mends 47, 54, 61 to 63, 68 and 75 were not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 225 now, with mends 15 to 79; mends 47, 54, 61 to 63, 68 and 75 were not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
@@ -1066,6 +1088,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 - Slides whose text runs together can give a figure another bullet's stage (eye read 6: Sempra's 26 GW by 2040, Oncor's 15 GW chart), or another column's date and kind (eye read 14 K6: Oncor's "Facilities in queue range in size from 300 MW to 2.6 GW" dated "in 2023" from Tyler's growth). The row keeps its address.
 - A chart's values with no label in the text are read by the words nearest them, which may not be theirs: Oncor's "15 GW 25 GW interconnection and premise count" (Sempra's deck of 6 August 2024) reads 15 GW asked, and CMS's "Switch Data Center Ford Blue Oval (In Plan) 900 MW" (30 October 2025) reads 900 MW asked without saying whose it is. No other deck repeats either chart in words (eye read 22 K25 and K44, not sure).
+- ConEd's list of commercial customers' growth (5 November 2026: Etihad Park and Metropolitan Park 6 to 50 MW, JFK Airport 73 to 166 MW, Port Authority Bus Terminal 5 to 47 MW): only the 47 MW is a row, kept by the word "growth" in the next bullet; the 50 MW and 166 MW are left out for no load word.
 - A figure's kind can come from the next bullet: FirstEnergy's "22 large load studies >500MW in 2024 estimated at +17,500MW • Projected data center growth through 2033" (8 November 2024) reads data centers, and so does its Ohio line of 30,000 MW (eye read 37 K17; mend 75 not kept).
 - A footnote that splits a slide's pipeline by company, with no load word beside the figures, is not taken: NextEra's copy of 18 May 2026 gives "48.5 GW at Dominion Energy, 21 GW at Florida Power & Light and >60 GW at NextEra Energy Resources" for the combined 132 GW (eye read 32 D31). The slide's own 21 GW is the row named to Dominion that Known limits already lists.
 - A chart whose labels follow its values is read by position only where the run of values and the run of labels are the same length and the labels are Oncor's two classes (mend 74). Any other such chart gives each value the stage of the words nearest it.

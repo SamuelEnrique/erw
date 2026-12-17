@@ -750,5 +750,31 @@ class TestMendSeventySeven(unittest.TestCase):  # session 26023, eye read 40 N11
         self.assertEqual([w for f, w in skipped.items() if f.startswith("9")], ["no load word beside the figure"])
 
 
+class TestMendSeventyEight(unittest.TestCase):  # session 26023, the "no load word" figures of sentences with rows (S22)
+    def test_additional_load_names_the_figure_before_it_load(self):  # FirstEnergy's 10-Q of 28 October 2026
+        r, _ = read(find("firstenergy", "has contracted approximately 8 GWs of capacity", filed="2026-10-28"))
+        self.assertEqual(r["8"]["status"], "under agreement")
+        self.assertEqual(r["4"]["status"], "asked")
+
+    def test_not_across_a_clause_break(self):  # a semicolon between them: the first stays out
+        rec = dict(find("firstenergy", "has contracted approximately 8 GWs of capacity", filed="2026-10-28"))
+        rec["sentence"] = "FirstEnergy has contracted approximately 8 GWs of capacity; it was in active negotiations concerning approximately 4 GWs of additional load."
+        r, skipped = read(rec)
+        self.assertNotIn("8", r)
+
+
+class TestMendSeventyNine(unittest.TestCase):  # session 26023, the "no load word" figures of sentences with rows (S20)
+    def test_tsas_of_a_figure_are_load_under_agreement(self):  # Exelon's deck of 12 February 2026, a dated headline
+        r, _ = read(find("exelon", "ComEd Announces New TSAs of 6.5+ GW", filed="2026-02-12"))
+        self.assertEqual(r["6.5"]["status"], "under agreement")
+        self.assertEqual(r["6.5"]["x_state"], "IL")
+
+    def test_without_tsas_the_next_headline_still_counts(self):  # the same headline with no agreement named stays out
+        rec = dict(find("exelon", "ComEd Announces New TSAs of 6.5+ GW", filed="2026-02-12"))
+        rec["sentence"] = "January 6, 2026 IL: ComEd Announces New Projects of 6.5+ GW July 31, 2025 IL: Prologis Community Solar Launch"
+        r, _ = read(rec)
+        self.assertNotIn("6.5", r)
+
+
 if __name__ == "__main__":
     unittest.main()
