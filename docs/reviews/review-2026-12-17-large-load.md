@@ -40,7 +40,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## 23:55 UTC
 
 - **C940-416, eye read 177 (table138, seed 94177; `runs/c940/eye177/`), both sides read blind (`close.out`): no change.**
-  - Kept, first pass: 60 of 60 as settled, no difference. After the full read: 47 right, 10 Known limits, 3 not sure (Q4 3). The Known limits are each listed: WEC's copies with no state (Vantage, Port Washington, Cloverleaf, the I-94 corridor), CenterPoint's charts and its 12 GW naming no state (4), Oncor's 19 GW of Batch Zero eligible load (5 November 2026), AES Indiana's 390 MW, and CMS's pipeline chart.
+  - Kept, first pass: 60 of 60 as settled, no difference. After the full read: 47 right, 10 Known limits, 3 not sure (Q4 3). The Known limits are each listed: WEC's copies with no state (Vantage, Port Washington, Cloverleaf, the I-94 corridor), CenterPoint's two charts and its 12 GW naming no state (3), Oncor's 19 GW of Batch Zero eligible load (5 November 2026), AES Indiana's 390 MW, and CMS's pipeline chart.
   - Dropped, read blind: 60 of 60 as settled; 59 right and 1 listed Known limit, Fortis's report of ITC's 1,600 MW (4 November 2025; Q7's default).
   - Settled, unchanged: 751 rows; dropped, 607 sentences in 8,896 reads.
 
