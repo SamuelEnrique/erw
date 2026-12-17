@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:53 UTC
+
+- **C940-237, eye read 72 (table120, seed 94072, `runs/c940/eye72/`): no mend.**
+  - Kept rows: 51 of 60 right; 9 Known limits, each listed. WEC's copies with no state (K1, K5, K56, K59) and its footnote naming Microsoft (K40). CMS's pipeline chart (K16). CenterPoint's 8 GW "expected to be energized" (K20) and its 10 GW of base load read asked (K34). Oncor's chart of 3 March 2025 (K52).
+  - Dropped sentences: 60 of 60 right. FirstEnergy's 11.7, 3.8 and 38 GW (22 October 2025) and Exelon's 18+ and 19+ GW (4 November 2025) are rows from chain 900's readers. CenterPoint's "~74GW" stays out, its label not in the text (C940-135).
+
 ## 17:52 UTC
 
 - **C940-236, rows that continue the figure before, against their whole read at table86 (C940-137): 79 now, 85 then; 1 new, 7 changed, each from a mend; no change.**
