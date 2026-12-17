@@ -18,6 +18,7 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 15:24 UTC (session 26023): peaks and sensitivities read; mends 97 (a row of Oncor's Active Requests table is load) and 98 (two table labels are two figures; repeat rule now `drop_repeats` in build_table.py); table98 built and verified (1,004 rows), NOT written (the daily run holds the lock). If this window stops here: when the lock is free and it is outside 17:00 to ~23:00 UTC, write table98 (`lock.py run --task "c940 large-load table (internal), mends 85 to 98" --minutes 30 -- bash runs/c940/write_internal.sh runs/c940/table98`), rebuild the sheets, add a landing row.
 - 15:18 UTC (session 26023): repeats (125, each with its row) and thresholds of 300 MW or more (35, all right) checked (C940-149). Table96 still waits for the lock.
 - 15:18 UTC (session 26023): company against state and grid (none outside) and rows of 60 MW or less (26, all right) read; method note item 6 points to the later bases (C940-148). Table96 still waits for the lock.
 - 15:16 UTC (session 26023): eye read 49 on table96 (52 of 60 right, none not right; 60 of 60); nothing to mend (C940-147). Table96 still waits for the lock.

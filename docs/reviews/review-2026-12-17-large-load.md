@@ -34,6 +34,24 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:24 UTC
+
+- **C940-150, peaks, sensitivities and other bodies' forecasts read; mends 97 and 98** (table96 to table98):
+  - Figures left out as a peak, a sensitivity or another body's forecast (`runs/c940/peaks_read.out`): 56 distinct.
+    - Right (54): system peaks and records (Oncor, CenterPoint, Black Hills's 439 MW, Con Edison); ERCOT's forecasts; "every 1 GW of new data center load could help customers save 1%" (PG&E).
+    - Figures that are load but are rows from their other sentences: CMS's ">1 GW of incremental load growth" from a new data center agreement; DTE's executed 1.4 GW; Alliant's 3 GW of contracted data center demand; Oncor's 137 GW of LC&I requests.
+    - Not right (1): Oncor's "Other 26 5 GW" in its "Active Requests Load" table (26 February 2026). A bullet runs into the table: "Non-data-center load in queue Other 26 5 GW represents ~60% increase in Oncor's current peak demand of 31 GW". The 5 GW was left out as a peak, from the bullet's words after it.
+  - **Mend 97:** in a sentence holding that table's heading, a figure right after a row's label and its count of requests ("Other 26", "Manufacturing 32") is that row's load, whatever follows. 1 new row (Oncor's 5 GW, asked, TX, not data centers); 3 rows of 5 November 2025 change their measure words only.
+  - **Mend 98:** the same table of 5 November 2025 gives "Oil + Gas 101 4 GW" and "Other 27 4 GW". The repeat rule left the second out as a repeat of the first.
+    - In that table, "Other" right before a count and a figure is the row's label.
+    - Two figures the repeat rule would join stay two when both take their kind from table labels with different first words.
+    - The first draft kept every label apart and gave 3 more rows. 2 of them restate one figure under two labels: "Utility: 73 Requests totaling 3 GW" and a chart's "Utility / Government 3 GW" (3 March 2025), and "Utility: 90 requests totaling 3 GW" and the table's "Utility + Government" row (26 February 2026). The narrowed rule keeps each as one row.
+    - 1 new row (Oncor's "Other" 4 GW of 5 November 2025); 1 row's kind now names its label.
+    - The repeat rule is now a function of `runs/c925/build_table.py` (`drop_repeats`), with the same output before the change (checked by building both).
+  - Still joined, Known limits (charts): on Oncor's slide of 5 November 2026, "Utility + Government 4 GW" and the "Other" 4 GW, a chart with no table heading.
+  - Tests: two in `TestMendNinetySeven` and three in `TestMendNinetyEight` (one of them on `drop_repeats`); each class fails on the code before its mend. 268 tests pass; the tree-walking tests give 40 passed, 6 skipped.
+  - Table98 is built and verified (1,004 rows; all 764 found again, 0 failed). It waits for the lock.
+
 ## 15:18 UTC
 
 - **C940-149, repeats and large thresholds checked** (table96 as built):
