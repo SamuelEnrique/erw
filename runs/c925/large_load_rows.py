@@ -728,6 +728,10 @@ def place(s, ctx, pos, slug, ops, ul):
                     if m.group(1) in set(STATES.values())}
             if len(cst) == 1:
                 state, sb = cst.pop(), "the text read before it names the state"
+    if not state:  # session 26023 (mend 94): "Montana Large-Load Opportunities" heads the list the figure is in
+        hd = list(re.finditer(r"(?<!West )\b(" + "|".join(STATES) + r")\s+Large[- ]Load\s+(?:Opportunities|Customers)\b", s[:pos]))
+        if hd:
+            state, sb = STATES[hd[-1].group(1)], "the list's heading names the state"
     aside = bool(sts) and ((named and len(named[2]) == 1 and named[2][0] not in sts) or (not named and len(pst) == 1 and pst[0] not in sts))  # mend 53
     if lab:
         state, sb = lab, "the list item's state label"  # mend 57

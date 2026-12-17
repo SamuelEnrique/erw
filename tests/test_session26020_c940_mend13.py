@@ -944,5 +944,15 @@ class TestMendNinetyThree(unittest.TestCase):  # session 26023, eye read 46 (K49
         self.assertEqual(r["370"]["x_state"], "IA")
 
 
+class TestMendNinetyFour(unittest.TestCase):  # session 26023, eye read 46 (K41)
+    def test_the_lists_heading_names_the_state(self):  # NorthWestern's slides of 18 May 2026
+        r, _ = read(find("northwestern", "Company: Atlas Power ▪ Study Load: 75 MW ramping to 150 MW", filed="2026-05-18"))
+        self.assertEqual((r["75"]["x_state"], r["75"]["x_state_basis"]), ("MT", "the list's heading names the state"))
+
+    def test_a_heading_naming_no_state_gives_none(self):  # guard: the slides of 5 June 2025 ("Large Load Customers")
+        r, _ = read(find("northwestern", "Company: Sabey Data Centers ▪ Load: 50 MW expected to grow to 250 MW", filed="2025-06-05"))
+        self.assertEqual(r["50"]["x_state"], "")
+
+
 if __name__ == "__main__":
     unittest.main()
