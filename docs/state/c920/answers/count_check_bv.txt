@@ -233,7 +233,20 @@ q1425 held_2021: route 2 27  route 1 27  equal
 q1425 held_2022: route 2 27  route 1 27  equal
 q1425 held_2023: route 2 27  route 1 27  equal
 q1425 held_2024: route 2 27  route 1 27  equal
+q1425 list_2010: route 2 ''  route 1 ''  equal
+q1425 list_2011: route 2 ''  route 1 ''  equal
+q1425 list_2012: route 2 ''  route 1 ''  equal
+q1425 list_2013: route 2 ''  route 1 ''  equal
+q1425 list_2014: route 2 ''  route 1 ''  equal
+q1425 list_2015: route 2 ''  route 1 ''  equal
+q1425 list_2016: route 2 ''  route 1 ''  equal
+q1425 list_2017: route 2 'LU'  route 1 'LU'  equal
+q1425 list_2018: route 2 'LU'  route 1 'LU'  equal
 q1425 list_2019: route 2 'LU'  route 1 'LU'  equal
+q1425 list_2020: route 2 'LU'  route 1 'LU'  equal
+q1425 list_2021: route 2 'LU'  route 1 'LU'  equal
+q1425 list_2022: route 2 'LU'  route 1 'LU'  equal
+q1425 list_2023: route 2 'AT BE HU LU'  route 1 'AT BE HU LU'  equal
 q1425 list_2024: route 2 'AT BE DE FR HU LT LU NL'  route 1 'AT BE DE FR HU LT LU NL'  equal
 q1426 count_1990: route 2 2  route 1 2  equal
 q1426 count_1991: route 2 2  route 1 2  equal
@@ -783,4 +796,4 @@ q1440 l48_wind_mwh_2026: route 2 21542433.0  route 1 21542433.0  equal
 q1440 list_2019: route 2 'CENT NE NY TEX'  route 1 'CENT NE NY TEX'  equal
 q1440 list_2025: route 2 'CAL CENT NE NW NY'  route 1 'CAL CENT NE NW NY'  equal
 q1440 list_2026: route 2 'CAL CENT NE NY TEX'  route 1 'CAL CENT NE NY TEX'  equal
-785 figures recounted, 0 differ
+798 figures recounted, 0 differ

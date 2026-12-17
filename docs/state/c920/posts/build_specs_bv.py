@@ -61,8 +61,13 @@ def solar():
         c[(g, y, r["entity"].split(":")[2])] = float(r["value"])
     ys = [str(y) for y in range(2010, 2025)]
     for y in ys:
-        n = sum(1 for g in EU if (g, y, "RA420") in c and (g, y, "CF") in c and c[(g, y, "RA420")] > c[(g, y, "CF")])
-        check(f"solar: countries with solar above fuel {y} as route 1", n, f[f"count_{y}"])
+        # each country's solar rows are in q1425.csv for 2019, 2023 and 2024 only (chain 900, 17 December 2026); route 1's list_<year> names those counted
+        gone = [g for g in EU if not ((g, y, "RA420") in c and (g, y, "CF") in c)]
+        if y in ("2019", "2023", "2024"):
+            same(f"solar: {y}: every country's rows are in the answer file", gone, [])
+        hit = [g for g in EU if g not in gone and c[(g, y, "RA420")] > c[(g, y, "CF")]]
+        same(f"solar: countries with solar above fuel {y}, the file's rows against route 1's list", hit, [g for g in f[f"list_{y}"].split() if g not in gone])
+        check(f"solar: countries with solar above fuel {y} as route 1", len(f[f"list_{y}"].split()), f[f"count_{y}"])
     for y in ("2019", "2024"):
         check(f"solar: EU solar {y} as route 1", c[("EU27_2020", y, "RA420")], f[f"eu27_solar_mw_{y}"], tol=1e-9)
         check(f"solar: EU fuel {y} as route 1", c[("EU27_2020", y, "CF")], f[f"eu27_cf_mw_{y}"], tol=1e-9)
@@ -70,7 +75,7 @@ def solar():
     same("solar: said: Germany 91.2 GW against 90.2 (2024), 75.5 against 100.4 (2023); 8 of 27 in 2024; 1 (Luxembourg) each year 2017 to 2022, none 2010 to 2016; "
          "EU 306 against 367 GW (2024), 30 against 415 (2010)",
          (half(c[("DE", "2024", "RA420")] / 1000, 1), half(c[("DE", "2024", "CF")] / 1000, 1), half(c[("DE", "2023", "RA420")] / 1000, 1),
-          half(c[("DE", "2023", "CF")] / 1000, 1), f["count_2024"], f["held_2024"], [above(str(y)) for y in range(2017, 2023)], [f[f"count_{y}"] for y in range(2010, 2017)],
+          half(c[("DE", "2023", "CF")] / 1000, 1), f["count_2024"], f["held_2024"], [f[f"list_{y}"].split() for y in range(2017, 2023)], [f[f"count_{y}"] for y in range(2010, 2017)],
           half(c[("EU27_2020", "2024", "RA420")] / 1000), half(c[("EU27_2020", "2024", "CF")] / 1000), half(c[("EU27_2020", "2010", "RA420")] / 1000),
           half(c[("EU27_2020", "2010", "CF")] / 1000)),
          (91.2, 90.2, 75.5, 100.4, 8, 27, [["LU"]] * 6, [0] * 7, 306.0, 367.0, 30.0, 415.0))

@@ -235,7 +235,7 @@ def q1425():
     sol = euyear("eurostat_electricity_capacity_annual", lambda r: r["variable"] == "net_capacity_total" and r["x_siec"] == "RA420")
     cf = euyear("eurostat_electricity_capacity_annual", lambda r: r["variable"] == "net_capacity_total" and r["x_siec"] == "CF")
     rat = {k: sol[k] - cf[k] for k in sol if k in cf}
-    eucount("q1425", rat, [str(y) for y in range(2010, 2025)], lambda v: v > 0, ("2019", "2024"))
+    eucount("q1425", rat, [str(y) for y in range(2010, 2025)], lambda v: v > 0, [str(y) for y in range(2010, 2025)])
     for y in ("2019", "2024"):
         put("q1425", f"eu27_solar_mw_{y}", sol[("EU27_2020", y)]); put("q1425", f"eu27_cf_mw_{y}", cf[("EU27_2020", y)])
 

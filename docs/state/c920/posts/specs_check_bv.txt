@@ -1,17 +1,35 @@
+ok   solar: countries with solar above fuel 2010, the file's rows against route 1's list: said [], figure []
 ok   solar: countries with solar above fuel 2010 as route 1: said 0, figure 0
+ok   solar: countries with solar above fuel 2011, the file's rows against route 1's list: said [], figure []
 ok   solar: countries with solar above fuel 2011 as route 1: said 0, figure 0
+ok   solar: countries with solar above fuel 2012, the file's rows against route 1's list: said [], figure []
 ok   solar: countries with solar above fuel 2012 as route 1: said 0, figure 0
+ok   solar: countries with solar above fuel 2013, the file's rows against route 1's list: said [], figure []
 ok   solar: countries with solar above fuel 2013 as route 1: said 0, figure 0
+ok   solar: countries with solar above fuel 2014, the file's rows against route 1's list: said [], figure []
 ok   solar: countries with solar above fuel 2014 as route 1: said 0, figure 0
+ok   solar: countries with solar above fuel 2015, the file's rows against route 1's list: said [], figure []
 ok   solar: countries with solar above fuel 2015 as route 1: said 0, figure 0
+ok   solar: countries with solar above fuel 2016, the file's rows against route 1's list: said [], figure []
 ok   solar: countries with solar above fuel 2016 as route 1: said 0, figure 0
+ok   solar: countries with solar above fuel 2017, the file's rows against route 1's list: said [], figure []
 ok   solar: countries with solar above fuel 2017 as route 1: said 1, figure 1
+ok   solar: countries with solar above fuel 2018, the file's rows against route 1's list: said [], figure []
 ok   solar: countries with solar above fuel 2018 as route 1: said 1, figure 1
+ok   solar: 2019: every country's rows are in the answer file: said [], figure []
+ok   solar: countries with solar above fuel 2019, the file's rows against route 1's list: said ['LU'], figure ['LU']
 ok   solar: countries with solar above fuel 2019 as route 1: said 1, figure 1
+ok   solar: countries with solar above fuel 2020, the file's rows against route 1's list: said [], figure []
 ok   solar: countries with solar above fuel 2020 as route 1: said 1, figure 1
+ok   solar: countries with solar above fuel 2021, the file's rows against route 1's list: said [], figure []
 ok   solar: countries with solar above fuel 2021 as route 1: said 1, figure 1
+ok   solar: countries with solar above fuel 2022, the file's rows against route 1's list: said [], figure []
 ok   solar: countries with solar above fuel 2022 as route 1: said 1, figure 1
+ok   solar: 2023: every country's rows are in the answer file: said [], figure []
+ok   solar: countries with solar above fuel 2023, the file's rows against route 1's list: said ['AT', 'BE', 'HU', 'LU'], figure ['AT', 'BE', 'HU', 'LU']
 ok   solar: countries with solar above fuel 2023 as route 1: said 4, figure 4
+ok   solar: 2024: every country's rows are in the answer file: said [], figure []
+ok   solar: countries with solar above fuel 2024, the file's rows against route 1's list: said ['AT', 'BE', 'DE', 'FR', 'HU', 'LT', 'LU', 'NL'], figure ['AT', 'BE', 'DE', 'FR', 'HU', 'LT', 'LU', 'NL']
 ok   solar: countries with solar above fuel 2024 as route 1: said 8, figure 8
 ok   solar: EU solar 2019 as route 1: said 116476.473, figure 116476.473
 ok   solar: EU fuel 2019 as route 1: said 396213.769, figure 396213.769

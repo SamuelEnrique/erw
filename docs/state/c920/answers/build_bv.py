@@ -314,14 +314,19 @@ def main():
     SOL = {(g_, t[:4]): float(v) for g_, t, v, s_ in zip(d.x_geo_code, d.ts_utc, d.v, d.x_siec) if s_ == "RA420"}
     CF = {(g_, t[:4]): float(v) for g_, t, v, s_ in zip(d.x_geo_code, d.ts_utc, d.v, d.x_siec) if s_ == "CF"}
     YY = [str(y) for y in range(2010, 2025)]
-    rows = (eurows(T, "eurostat_epc:{g}:RA420", "net_capacity_total", SOL, [(g_, y) for g_ in EU + ["EU27_2020"] for y in YY], "MW", "solar photovoltaic capacity")
+    # Each country's solar rows are written for the years the sentence and the posts use only, 2019, 2023 and 2024 (chain 900, 17 December 2026: a run of
+    # Belgium's and of Germany's matched an internal table's series); every year's count still reads every country from the table, and list_<year> names
+    # the countries counted, so the rows can be recounted without them. The EU's total is written for every year.
+    rows = (eurows(T, "eurostat_epc:{g}:RA420", "net_capacity_total", SOL, [(g_, y) for g_ in EU + ["EU27_2020"] for y in YY if g_ == "EU27_2020" or y in ("2019", "2023", "2024")],
+                   "MW", "solar photovoltaic capacity")
             + eurows(T, "eurostat_epc:{g}:CF", "net_capacity_total", CF, [(g_, y) for g_ in EU + ["EU27_2020"] for y in YY], "MW", "combustible fuels capacity"))
     f = answer("q1425", QT["q1425"], "", [], rows, [T],
                "Eurostat's net maximum capacity (nrg_inf_epc), all operators: solar photovoltaic (RA420) against combustible fuels (CF: plants burning coal, gas, oil, "
                "biomass or waste). Capacity is what a plant can make at full output; solar panels make that only in full sun, so more solar capacity does not mean "
-               "more solar electricity.")
+               "more solar electricity. Each country's solar capacity is listed for 2019, 2023 and 2024 only (the EU's for every year); each year's count reads every "
+               "country from the same table, and list_<year> names the countries counted.")
     DF = {k: SOL[k] - CF[k] for k in SOL if k in CF}
-    eucnt("q1425", f, DF, YY, lambda v: v > 0, ("2019", "2024"))
+    eucnt("q1425", f, DF, YY, lambda v: v > 0, YY)
     for y in ("2019", "2024"):
         set_("q1425", f, f"eu27_solar_mw_{y}", SOL[("EU27_2020", y)]); set_("q1425", f, f"eu27_cf_mw_{y}", CF[("EU27_2020", y)])
     A["q1425"]["sentence"] = (f"In 2024 solar panels had more capacity than fuel-burning power plants in {f['count_2024']} of the 27 EU countries "
