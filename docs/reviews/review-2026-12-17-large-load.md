@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:48 UTC
+
+- **C940-232, eye read 69 (table120, seed 94069, `runs/c940/eye69/`): no mend.**
+  - Kept rows: 51 of 60 right; 9 Known limits, each listed. Oncor's Batch Zero base load read asked (K1). CMS's pipeline chart (K3) and its "450 MW Online" (K48). CenterPoint's cumulative energization chart (K14, K41) and its 8 GW "expected to be energized" (K47). WEC's Port Washington copies with no state (K19, K20, K28).
+  - Read right, among others: PPL's 35.3 GW "in advanced stages of planning" (asked) and 6.5 GW "under construction" (under agreement); Pinnacle West's "~4.9GW Not Yet Served" of 5.8 GW of committed load (under agreement); DTE's "6 GW pipeline".
+  - Dropped sentences: 60 of 60 right. PGE's "customer actions reduced electricity demand by ~109 MW" in a heat event is not large load; Oncor's transmission projects "expected to support approximately 14 gigawatts of new large load" fall under the rule on what transmission can carry.
+
 ## 17:47 UTC
 
 - **C940-231, the figures left out that changed since the last write (table84, written at 14:32 UTC, to table120; `runs/c940/probe_ns/nottaken_84_120.out`): 42 new, 2 gone, each from a recorded mend; no change.**
