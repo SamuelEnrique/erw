@@ -18,6 +18,7 @@ build is `runs/c940/table132/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 21:47 UTC: C940-342: not-sure rows all rest on Q4 to Q6; same sentence and figure settled alike but one group, explained by the filings' words. If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes and fresh eye reads (next seed 94124) on table138.
 - 21:47 UTC: C940-341: eye read 123 blind on table138, 58/60 as settled, dropped 60/60 right. If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes and fresh eye reads (next seed 94124) on table138.
 - 21:45 UTC: C940-340: identifiers checked; mend 138 (a chart value between two values takes its label as measure); table138 written (one field). If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes and fresh eye reads (next seed 94123) on table138.
 - 21:40 UTC: C940-339: eye read 122, the last 46 figures left out beside rows: 45 right, 1 KL (ConEd, listed). All 166 read: 159 right, 7 KL, no mend. If this window stops here: table137 is written; landing rows C940-70 to C940-74 requested (C940-75 to follow for reviews 329 to 339); Part A goes on with probes and fresh eye reads (next seed 94123) on table137.
