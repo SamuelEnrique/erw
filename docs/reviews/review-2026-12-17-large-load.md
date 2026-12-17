@@ -1,9 +1,9 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,005 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 987 figures: asked 373, in study 43, under agreement 358, in service 24, not stated 189; and 18 "none named".
-   - Written internal under the data lock at 12:43 UTC. Validator PASS. All 766 of the generic reader's rows found again in the filing's text.
-2. **Utilities:** 52 parents on the list. 33 have rows (58 companies named); 18 name no large load with a figure; 1 not read.
+1. **Rows:** 997 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 979 figures: asked 365, in study 43, under agreement 358, in service 24, not stated 189; and 18 "none named".
+   - Written internal under the data lock at 12:46 UTC. Validator PASS. All 758 of the generic reader's rows found again in the filing's text.
+2. **Utilities:** 52 parents on the list. 33 have rows (57 companies named); 18 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
    - **Exelon:** asked 23,000 (30 October 2026); in study 16,000 (31 July 2025); under agreement 18,000, "committed data center pipeline" (6 May 2026); not stated 11,000, "high probability load" (30 October 2026).
@@ -32,6 +32,20 @@
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 12:47 UTC
+
+- **C940-79, the Known limits read whole against table57; mend 58; the table written again** (table58):
+  - The list's own items hold on table57: Black Hills's 600 MW in CO; FirstEnergy's 11 GW in PA; the 2022 option to 75 MW under agreement; PPL's 2.3 GW named to KU; the Batch Zero classes; FPL's 12 GW not taken.
+  - Four items the review calls Known limits were missing from the list: interleaved slide columns (C940-74 K6), Oncor's slide tables (K49), CenterPoint's quarters side by side (C940-72), and Colstrip. The first three are added.
+  - Colstrip (C940-66, C940-77 K44), mended. NorthWestern's slides of February, March, June and September 2025 read "... 222 MW 222 MW 370 MW Avista & Puget Sound Energy 1400 MW Montana Peak Load". These are the shares of Colstrip Units 3 and 4 that NorthWestern takes from Avista (15%) and Puget (25%): generation, taken as load asked from the chart's "Montana Average Load" label (8 rows).
+  - Mend 58: a figure with "ownership" in the 120 characters before it is a plant's share, not load. So is a run of bare MW figures named to two companies joined by "&" after it, within 800 characters of an ownership change in percent ("Increased ownership (from 15% to 55%)").
+    - 8 rows gone, nothing else changed.
+    - The first draft (the 120 characters alone) took only September's 2.
+  - 2 tests that fail before; 197 pass.
+  - Table58: 997 rows (979 figures; asked 365), 758 found again, PASS. Written under the data lock at 12:46:38 to 12:46:43 UTC.
+  - NorthWestern Energy LLC (MT) no longer names a figure: 57 companies.
+  - Part F: 116 figures, 242 checks. Part D's first figures unchanged. Repeats unchanged (29 and 27; `runs/c940/repeats_count58.out`).
 
 ## 12:44 UTC
 
@@ -629,11 +643,11 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
   - Check keys, and the method link.
 - **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
-- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 244 checks on table57 for 117 figures, facts and links only):
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 242 checks on table58 for 116 figures, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
-  - EIA-861: of the 36 figures set beside a single company's 2025 retail sales, 15 exceed those sales run every hour of the year and 21 do not; 81 are not set beside (this line was last counted on table26 and is now counted again).
-  - The datacenter tracker holds facilities in the state for 71 figures, and none for 4; 42 figures have no state to set it beside (table57).
+  - EIA-861: of the 35 figures set beside a single company's 2025 retail sales, 15 exceed those sales run every hour of the year and 20 do not; 81 are not set beside (this line was last counted on table26 and is now counted again).
+  - The datacenter tracker holds facilities in the state for 71 figures, and none for 3; 42 figures have no state to set it beside (table58).
 
 ## 10:02 UTC
 
@@ -650,14 +664,16 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 195 now, with mends 15 to 57; mends 47 and 54 were not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 197 now, with mends 15 to 58; mends 47 and 54 were not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
 
 ## Known limits
 
-- Slides whose text runs together can give a figure another bullet's stage (eye read 6: Sempra's 26 GW by 2040, Oncor's 15 GW chart). The row keeps its address.
+- Slides whose text runs together can give a figure another bullet's stage (eye read 6: Sempra's 26 GW by 2040, Oncor's 15 GW chart), or another column's date and kind (eye read 14 K6: Oncor's "Facilities in queue range in size from 300 MW to 2.6 GW" dated "in 2023" from Tyler's growth). The row keeps its address.
+- Oncor's slide tables ("Data Center / IT 356 210 GW Oil + Gas 101 4 GW ...") can read a data-center cell as not data centers, from the next row's label (eye read 14 K49).
+- A slide that sets two quarters side by side gives the earlier quarter's figure the filing's date: CenterPoint's 7.5 GW firmly committed (4Q 2025) beside 12.2 GW (1Q 2026), 23 April 2026.
 - A figure with no stage of its own can take one from the sentence before, and its row says so. Black Hills's "600 MW by 2030" in its plan reads as asked, from "pipeline" the sentence before.
 - Each company names its own measure; a class is a reading of words, not a common definition.
 - ERCOT's Batch Zero classes are read by the words nearest each figure, so like figures can land in different stages: Oncor's "17 GW of studied load" (6 August 2026, text) reads in study, CenterPoint's "Eligible as Studied Load ~4 GWs" (28 July 2026, slide) reads asked, and Oncor's "base load" figures read asked. The same 17 GW and 21 GW of studied load on Oncor's slide of 5 November 2026 read asked, from the slide's "opportunities".

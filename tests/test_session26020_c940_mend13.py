@@ -577,5 +577,17 @@ class TestMendFiftySeven(unittest.TestCase):  # session 26023, eye read 15 K7
         self.assertEqual(r["17"]["x_state"], "")
 
 
+class TestMendFiftyEight(unittest.TestCase):  # session 26023, the Known limits read whole (Colstrip)
+    def test_ownership_share_beside_the_figure(self):  # NorthWestern's slides of 3 September 2025
+        r, skipped = read(find("northwestern", "760 MW Existing Ownership Montana Average Load 222 MW", filed="2025-09-03"))
+        self.assertNotIn("222", r)
+        self.assertNotIn("370", r)
+
+    def test_shares_named_to_the_sellers_after_an_ownership_change(self):  # NorthWestern's slides of 5 June 2025
+        r, skipped = read(find("northwestern", "222 MW 222 MW 370 MW Avista & Puget Sound Energy", filed="2025-06-05"))
+        self.assertNotIn("222", r)
+        self.assertNotIn("370", r)
+
+
 if __name__ == "__main__":
     unittest.main()

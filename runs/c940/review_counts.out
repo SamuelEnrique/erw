@@ -1,24 +1,24 @@
-                                    1005  table rows
-                                     373  table rows, status asked
+                                     997  table rows
+                                     365  table rows, status asked
                                       43  table rows, status in study
                                      358  table rows, status under agreement
                                       24  table rows, status in service
                                      189  table rows, status not stated
                                       18  table rows, status none named
-                                      58  utilities named in rows with a figure
+                                      57  utilities named in rows with a figure
                                       33  parents with rows
                                       30  rows filed 2022 or 2023
-                                     957  rows filed 2024 to 2026
-                                     784  rows of the generic reader
-                                     986  rows found again: yes
-                                     766  generic reader's rows found again in the kept text
+                                     949  rows filed 2024 to 2026
+                                     776  rows of the generic reader
+                                     978  rows found again: yes
+                                     758  generic reader's rows found again in the kept text
                                        0  generic reader's rows not found again
                                       18  parents, coverage state none named
                                        1  parents, coverage state not read
                                       33  parents, coverage state rows
                                        0  parents with quarters listed and not read
                                     3910  documents read
-                                    1637  figures not taken
+                                    1645  figures not taken
                                     none  Duke Energy Corp: asked
                                     none  Duke Energy Corp: in study
 7600 MW, filed 2026-05-05, Duke Energy Corp  Duke Energy Corp: under agreement
@@ -96,8 +96,8 @@
                                       18  Part E: beside the SEC table, another figure
                                       71  Part E: beside the SEC table, no SEC figure of this stage
                                        4  Part E: beside the SEC table, the same figure
-                                     244  Part F: checks
-                                      21  Part F: EIA-861 2025 retail sales, no
+                                     242  Part F: checks
+                                      20  Part F: EIA-861 2025 retail sales, no
                                       81  Part F: EIA-861 2025 retail sales, not set beside
                                       15  Part F: EIA-861 2025 retail sales, yes
                                        1  Part F: ERCOT approved to energize, disagrees
@@ -105,11 +105,11 @@
                                        1  Part F: Oncor LC&I queue, agrees
                                       71  Part F: datacenter tracker, agrees
                                       42  Part F: datacenter tracker, not set beside
-                                       4  Part F: datacenter tracker, the tracker holds none in the state
+                                       3  Part F: datacenter tracker, the tracker holds none in the state
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      57  rounds of mends to the reader (mend_reader.py is round 1)
+                                      58  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
                                        2  rounds of mends not kept (the reader restored)
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
@@ -162,6 +162,7 @@
                                        1  mend 55: rows of table53 not in table55 (mend 54 not kept)
                                        0  mend 56: rows of table55 not in table56
                                        0  mend 57: rows of table56 not in table57
+                                       8  mend 58: rows of table57 not in table58
                                        8  rows of chain 900's readers whose first id repeats (the validator's block)
                               none named  coverage state of Central Hudson Gas & Electric Corp
                                 not read  coverage state of El Paso Electric Co
@@ -212,4 +213,5 @@
                                        1  tests of mend 55 (mend 54 not kept)
                                        1  tests of mend 56
                                        2  tests of mend 57
-                                     195  tests passed (chain 925's and 940's)
+                                       2  tests of mend 58
+                                     197  tests passed (chain 925's and 940's)

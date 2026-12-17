@@ -676,6 +676,10 @@ def rows_of(rec, ops, ul, par):
         ok, why = is_load(words, before, after, prev=i > 0)
         if re.fullmatch(r"1\s*(?:GW|MW)", m.group(0)) and re.search(r"\b[A-Z][a-z]+\s*$", s[:m.start()]) and not s[m.end():].strip():
             ok, why = False, "a chart title's footnote mark and unit, not a figure"  # session 26023 (mend 55): "Large Load Pipeline 1 GW"
+        if ok and (re.search(r"\bownership\b", s[max(0, m.start() - 120):m.start()], re.I) or (
+                re.search(r"\bownership \(from \d+% to \d+%\)", s[max(0, m.start() - 800):m.start()], re.I) and
+                re.match(r"(?:\s*[\d,.]+\s*MW)*\s+[A-Z][\w.]*(?: [A-Z][\w.]*)* & [A-Z]", s[m.end():]))):  # or the sellers named after
+            ok, why = False, "not load: a plant's ownership share"  # session 26023 (mend 58): Colstrip's 222 MW and 370 MW
         if not ok and why == "no load word beside the figure" and ADD_BEFORE.search(before) and \
                 not NOT_LOAD.search(" ".join(re.findall(r"[A-Za-z&'-]+", after)[:6])) and \
                 (textutil.KEY.search(s) or textutil.KEY.search(ctx)):
