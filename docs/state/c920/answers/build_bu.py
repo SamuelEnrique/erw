@@ -314,6 +314,9 @@ def main():
         if v26 < med:
             hit.append(p)
     set_("q1405", f, "held", len(held)); set_("q1405", f, "count", len(hit)); set_("q1405", f, "list", "; ".join(sorted(hit))); set_("q1405", f, "no_2026", "; ".join(sorted(none26)))
+    short = [p for p in held if f[f"{p.replace(' ', '_')}_days_2026"] < 200]
+    A["q1405"]["careful"] += (" The gauges hold different numbers of days of 2026: " + "; ".join(f"{p} {f[p.replace(' ', '_') + '_days_2026']}" for p in held)
+                              + f" of the 294 days to 21 October. {lst_(short)}'s 2026 mean is of fewer days than its earlier years' and is not a like comparison.")
     A["q1405"]["sentence"] = (f"Below {f['count']} of the {f['held']} large hydropower dams whose gauges hold 2026 ({lst_(sorted(hit))}), the river ran lower from "
                               f"1 January to 21 October 2026 than its median of the same days of 2015 to 2025; the gauges below {lst_(none26)} hold no day of 2026.")
 

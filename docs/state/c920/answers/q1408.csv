@@ -1,5 +1,5 @@
 # Chain 920, q1408: In how many of the months from January to June 2026 did federal leases in the Gulf produce more oil than in any month from 1996 to 2025?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:31:20Z
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:34:00Z
 # Careful: BOEM's oil production by federal offshore lease in the Gulf (OGOR-A), summed over leases each month and divided by the month's days (thousand barrels a day); January to June 2026 against every month from 1996. Leases report late, and BOEM's figures for recent months can rise.
 # boem_ogor_lease_production_monthly: Retrieved: 20261022T024935Z (UTC) by warehouse/connectors/boem_ogor.py; 0 requests of 21
 # boem_ogor_lease_production_monthly: Source: boem:ogor_a Bureau of Ocean Energy Management, Oil and Gas Operations Reports Part A (OGOR-A), well production, https://www.data.boem.gov/Main/OGOR-A.aspx

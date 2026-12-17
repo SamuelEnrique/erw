@@ -1,6 +1,6 @@
 # Chain 920, q1405: At how many of the 8 river gauges below large hydropower dams did the river run lower, on average, from 1 January to 21 October 2026 than the median of the same days of 2015 to 2025?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:31:20Z
-# Careful: USGS's daily mean discharge at 8 gauges below large hydropower dams, averaged over the days held from 1 January to 21 October; each gauge's 2026 against the median of its 2015 to 2025 averages. The flow below a dam is what the dam releases, set by its operators and the water above it.
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:34:00Z
+# Careful: USGS's daily mean discharge at 8 gauges below large hydropower dams, averaged over the days held from 1 January to 21 October; each gauge's 2026 against the median of its 2015 to 2025 averages. The flow below a dam is what the dam releases, set by its operators and the water above it. The gauges hold different numbers of days of 2026: Garrison 294; Glen Canyon 291; Grand Coulee 243; Hoover 36; Shasta 294; The Dalles 292 of the 294 days to 21 October. Hoover's 2026 mean is of fewer days than its earlier years' and is not a like comparison.
 # usgs_streamflow_daily: Retrieved: 20261023T230029Z (UTC) by warehouse/connectors/usgs_streamflow.py; the latest answer retrieved 2026-10-23T22:38:29Z
 # usgs_streamflow_daily: Source: usgs:nwis_daily_values U.S. Geological Survey, National Water Information System, daily values service, https://waterservices.usgs.gov/nwis/dv/
 # usgs_streamflow_daily: File holds 33421 rows, one snapshot; the previous file held 33421 rows. Per row, source, source_url and retrieved_at say where it came from.

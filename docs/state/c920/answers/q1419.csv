@@ -1,5 +1,5 @@
 # Chain 920, q1419: Between how many pairs of EIA's neighbouring regions did electricity flow the other way, net, from January to November 2026 than in the same months of 2019?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:31:20Z
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:34:00Z
 # Careful: The ERW's monthly interchange between EIA's region pairs (from EIA-930's reports of each side), the net flow from the first region to the second summed over January to November; pairs holding all eleven months in both years. A pair's net is what is left after flows both ways. A net near zero turns on a few months: New England's net to Canada over the eleven months of 2026 is small beside the flows of single months, which ran both ways.
 # interchange_pair_monthly: Retrieved: 20261216T195052Z (UTC) by warehouse/derived/interchange_pairs.py
 # interchange_pair_monthly: Source: erw:interchange_pairs ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/interchange_pairs.md

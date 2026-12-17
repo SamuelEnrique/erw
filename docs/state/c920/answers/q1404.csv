@@ -1,5 +1,5 @@
 # Chain 920, q1404: In how many of the years from 2010 to 2025 did Texas record more earthquakes of magnitude 3 or more than Oklahoma, and did it from 1 January to 22 October 2026?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:31:20Z
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:34:00Z
 # Careful: USGS's earthquake catalogue (ComCat), magnitude 3.0 or more, by the state USGS names in the place, by the UTC year; 2026 to 22 October. The catalogue's networks and magnitude types differ over the years; the table gives no cause.
 # usgs_comcat_earthquakes_south_central: Retrieved: 20261023T233030Z (UTC) by warehouse/connectors/usgs_earthquakes.py; the answer retrieved 2026-10-23T22:27:51Z, last modified 2026-10-23T22:27:43Z
 # usgs_comcat_earthquakes_south_central: Source: usgs:comcat U.S. Geological Survey (USGS) Earthquake Hazards Program, ANSS Comprehensive Earthquake Catalog (ComCat), FDSN event web service, https://earthquake.usgs.gov/fdsnws/event/1/

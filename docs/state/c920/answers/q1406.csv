@@ -1,5 +1,5 @@
 # Chain 920, q1406: At how many of the 8 NOAA reference stations near California's and Texas's solar farms was the sunshine (daily solar radiation) from January to September 2026 above that of the same months of 2025?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:31:20Z
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:34:00Z
 # Careful: NOAA's U.S. Climate Reference Network: the month's average daily global solar radiation at 8 stations near California's and Texas's solar fleets, January to September weighted by days; stations holding all nine months in both years. Sunshine at a station is not a solar farm's output.
 # noaa_uscrn_solar_monthly: Retrieved: 20261023T225951Z (UTC) by warehouse/connectors/noaa_uscrn.py; the latest file retrieved 2026-10-23T21:31:03Z
 # noaa_uscrn_solar_monthly: Source: noaa:uscrn_monthly01 National Oceanic and Atmospheric Administration, National Centers for Environmental Information, U.S. Climate Reference Network, monthly01 product, https://www.ncei.noaa.gov/pub/data/uscrn/products/monthly01/

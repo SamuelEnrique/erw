@@ -1,5 +1,5 @@
 # Chain 920, q1420: How many transmission lines of 765 kV or more are under construction in the federal map of November 2026, against those in service, and how many kilometres of line is that?
-# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:31:20Z
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:34:00Z
 # Careful: HIFLD's electric power transmission lines of November 2026: AC lines of 765 kV or more (a line HIFLD marks DC left out), by HIFLD's status; length on a sphere. HIFLD's layer is a federal compilation and can lag a utility's own list of lines being built.
 # hifld_transmission_lines: Retrieved: 20261120T024853Z (UTC) by warehouse/connectors/hifld_lines.py get; built 20261120T030904Z (UTC) by its build
 # hifld_transmission_lines: Source: hifld:transmission_lines Homeland Infrastructure Foundation-Level Data (HIFLD), Electric Power Transmission Lines (ORNL, NGA HSIP), as served by Penn State's PASDA: https://mapservices.pasda.psu.edu/server/rest/services/pasda/HIFLD_FEMA/MapServer/178/query where VOLTAGE>=230, in batches (sha256 ba039a3a2b7259dc6b474d2ffcf408f3bd3f628dfd7cab5ef5e7cf513094de10, saved at warehouse/raw/hifld
