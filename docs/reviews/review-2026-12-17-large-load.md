@@ -42,7 +42,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - **Mend 112:** when the sentence names no kind and the text read before it names other load but not data centers, the row is not data centers, by that text. Tests: two in `TestMendHundredTwelve` (a guard: data centers named before still come first).
   - Not right, mended (19 rows): the "none named" rows (a parent with no figure) carried a load kind, "data centers (the words after it), the reader's measure", read from their own note ("no MW or GW figure of data-center or large load in 209 documents"). **Mend 113** (`build_table.py`, now the function `fill_kind`): a row with no figure has no kind. Tests: two in `TestMendHundredThirteen`.
   - Not sure: Otter Tail's 100 MW of 3 May 2022 is not stated; the sentence before says "Otter Tail Power added new load with a customer that is a builder and operator of next-generation data centers", which may mean the load is served, or contracted.
-  - 302 tests pass. Table113: 974 rows, 734 found again, 0 failed. Waits for the lock. With this, every company's rows have been read whole (C940-165 to C940-175), but FirstEnergy's 177 and Exelon's 37, most of them from chain 900's readers.
+  - 302 tests pass. Table113: 974 rows, 734 found again, 0 failed. Waits for the lock. With this, every company's rows have been read whole (C940-165 to C940-175), but FirstEnergy's 177, PG&E's 48 and Exelon's 37, most of them from chain 900's readers. ("PGE" above is Portland General Electric.)
 
 ## 16:10 UTC
 
