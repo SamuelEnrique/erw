@@ -18,6 +18,9 @@ build is `runs/c940/table50/` (written) (not in git; `runs/c940/table50.build.ou
 
 ## State, newest first
 
+- 12:39 UTC (session 26023): Batch Zero rows read for consistency (31 rows); classes follow the nearest words and
+  differ across like figures; added to Known limits, not mended. Review C940-67. Next: Part D's first figures and
+  growth sheet re-read against table50 (what moved since table13).
 - 12:36 UTC (session 26023): eye read 13 (56 of 60 right); mend 50 (the same figure in the sentence before; 1 test;
   185 pass); table50 (1,006 rows, 767 found again, PASS) written under the lock at 12:21 UTC; method note's repeats
   line corrected; review C940-66; landing row C940-35. Next: CenterPoint's "Eligible as Studied Load" against Oncor's

@@ -32,6 +32,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 12:39 UTC
+
+- **C940-67, ERCOT Batch Zero rows read for consistency** (31 rows of Oncor, CenterPoint and AEP whose text names Batch Zero, base load or studied load; `runs/c940/batch_zero_read.out`; no change):
+  - Each row follows its nearest words, and the classes differ across like figures: "studied load" in a sentence reads in study (Oncor 17 GW, 21 GW); "Eligible as Studied Load" reads asked (CenterPoint ~4 GW, ~2 GW); "base load" reads asked (Oncor 27 GW, 24 GW); AEP's "prospective load seeking consideration for participation in the Batch Zero process" reads asked.
+  - Added to Known limits. Not mended: which stage a Batch Zero class is depends on ERCOT's process, not on the filing's words.
+
 ## 12:36 UTC
 
 - **C940-66, eye read 13; mend 50; the table written again** (table50):
@@ -550,6 +556,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - Slides whose text runs together can give a figure another bullet's stage (eye read 6: Sempra's 26 GW by 2040, Oncor's 15 GW chart). The row keeps its address.
 - A figure with no stage of its own can take one from the sentence before, and its row says so. Black Hills's "600 MW by 2030" in its plan reads as asked, from "pipeline" the sentence before.
 - Each company names its own measure; a class is a reading of words, not a common definition.
+- ERCOT's Batch Zero classes are read by the words nearest each figure, so like figures can land in different stages: Oncor's "17 GW of studied load" (6 August 2026, text) reads in study, CenterPoint's "Eligible as Studied Load ~4 GWs" (28 July 2026, slide) reads asked, and Oncor's "base load" figures read asked. The same 17 GW and 21 GW of studied load on Oncor's slide of 5 November 2026 read asked, from the slide's "opportunities".
 - A figure beside another figure of the same document can be dropped when it has no load word of its own: FPL's "advanced discussions on 12 GW", of its 21 GW of interest, which is kept (eye8 D5).
 - A figure whose company comes from the sentences before can take one of two companies named there together: PPL's "2.3 GW of this load" under signed reimbursement agreements (6 November 2026), LG&E's and KU's, is named to KU.
 - A slide's state named anywhere on the slide can be a figure's state: Black Hills's "600 MW of data center demand" (Wyoming's) reads Colorado, from a storage bullet; FirstEnergy's "11+ GWs beyond 2029" and NextEra's "15 GW of large load hubs" take a state from elsewhere on their slides. Counting a state only inside the figure's own bullet changed 101 rows and took Montana from NorthWestern's own customers, so it was not kept.
