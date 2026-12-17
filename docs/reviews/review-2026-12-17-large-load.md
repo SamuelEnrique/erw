@@ -34,6 +34,25 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:58 UTC
+
+- **C940-140, the service dates: rows with no date whose figure a year follows; mends 90 and 91** (tables 89 to 91 as built; `runs/c940/nodate_year.out`):
+  - 107 rows. All read. 47 not NorthWestern's; 44 of them rightly have no service date:
+    - event and as-of dates ("signed in 2025", "as of June 30, 2025");
+    - changes ("increased over 40% in 2025 alone");
+    - the next item's or the next figure's date ("July 31, 2025 IL: Prologis", "2026 System Peak");
+    - spans that are not a service year ("EPS CAGR from 2027 - 2030", DTE's "ramping up to 1.4 GW from 2026 - 2032");
+    - Oncor's "by 2031" (its peak, not the requests).
+  - Not dated by the reader, dated now (mend 91, 3 rows):
+    - FirstEnergy's "2035F Contracted demand of 4.3 GW" and "2035F Pipeline demand of 14.9 GW" (28 April 2026): a forecast year right before "<words> demand of" dates the figure, as "growth through 2033 of" does (mend 70).
+    - PPL's "load growth increases by 2,000 megawatts between now and 2032" (10-K of 28 February 2025).
+  - NorthWestern's 60 (mend 90):
+    - Each Montana item on its slides has its own "Start Date" field ("Load: 50 MW expected to grow to 250 MW ▪ Start Date: Mid-2027"; since May 2026 "Targeted Start Date: Early 2029"). The date search stopped at the field's bullet, so no first load had a date.
+    - The field now dates the item's first load, the figure right after "Load:" or "Study Load:". The load it grows to does not take it: a start date is not that figure's.
+    - 32 rows gain a service date, each its own item's (Atlas Power January 2026, then Mid-2027, then Late 2027; Sabey Mid-2027, then Late-2027, then Mid-2028; Quantica 2028, then Early 2029). The other 28 are loads grown to, rightly with no start date.
+  - Tests: two in each of `TestMendNinety` and `TestMendNinetyOne`; each class fails on the reader before its mend. 250 tests pass; the tree-walking tests give 40 passed, 6 skipped.
+  - Table91 is built and verified (1,003 rows; all 763 found again, 0 failed). It waits for the lock.
+
 ## 14:54 UTC
 
 - **C940-139, two classes read, both right; then a consistency read and mends 88 and 89** (tables 87 to 89 as built):
