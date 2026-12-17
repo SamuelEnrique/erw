@@ -55,6 +55,7 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
                         r"(?:load|service|supply|customer) (?:agreements?|contracts?|commitments?) (?:\w+ ){0,2}signed|\bload commitments?\b|"
                         r"\bcommitments from customers\b|"  # session 26023 (eye7 K30, AEP)
                         r"\bcommitments with customer protections\b|"  # session 26023 (stage_read S30, Exelon)
+                        r"\breceived (?:\w+ ){0,2}approval (?:[\w,]+ ){0,8}?for the addition of (?:a )?new load\b|"  # 26023 (mend 48: Otter Tail)
                         r"\bcustomer agreements?\b|"  # session 26023 (notstated_scan N1, N2: AEP's 24 GW)
                         r"\(the [\"\u201c]?[A-Z][\w&.-]*(?: [A-Z][\w&.-]*)? (?:Contract|Agreement)[\"\u201d]?\)|"  # 26023 (N18: "(the \"Microsoft Contract\")")
                         r"under agreement|reached (?:an )?agreement|\bapproved and construction (?:started|underway|initiated)\b|entered into (?:an? |the )?(?:[\w-]+ ){0,2}agreements? with|\bsigned (?=in (?:19|20)\d\d|YTD)|"

@@ -499,5 +499,11 @@ class TestMendFortySix(unittest.TestCase):  # session 26023, Part F's new figure
         self.assertEqual((r["8"]["parties"], r["8"]["x_grid"]), ("Florida Power & Light Co", "FPL"))
 
 
+class TestMendFortyEight(unittest.TestCase):  # session 26023, the "not stated" rows read whole (mend 47 was not kept)
+    def test_a_new_load_the_regulator_approved(self):  # Otter Tail's earnings release (8-K) of 15 February 2022
+        r, _ = read(find("ottertail", "Demand from this new customer is expected to be 100 MW", filed="2022-02-15"))
+        self.assertEqual(r["100"]["status"], "under agreement")
+
+
 if __name__ == "__main__":
     unittest.main()
