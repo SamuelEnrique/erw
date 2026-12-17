@@ -589,5 +589,19 @@ class TestMendFiftyEight(unittest.TestCase):  # session 26023, the Known limits 
         self.assertNotIn("370", r)
 
 
+class TestMendFiftyNine(unittest.TestCase):  # session 26023, eye read 18: chain 900's FirstEnergy statements
+    def test_beyond_a_forecast_year_names_no_year(self):  # FirstEnergy's deck of 30 July 2025
+        import importlib.util
+        root = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+        spec = importlib.util.spec_from_file_location("c925_build_table_m59", os.path.join(root, "runs", "c925", "build_table.py"))
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        rows, _ = m.fe_rows({})
+        got = {(r["mw"], r["x_service_year"], r["x_service_date_words"]) for r in rows if r["event_date"] == "2025-07-30"}
+        self.assertIn(("11130", "", "beyond 2029F"), got)
+        self.assertIn(("6115", "", "beyond 2029F"), got)
+        self.assertIn(("2695", "2029", "2029F"), got)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -105,9 +105,9 @@ def fe_rows(par):
             cls, words = stage_from(r["measure"])
             x.update(parties="FirstEnergy Corp", x_utility_basis="the parent", x_state="", x_state_basis="not stated",
                      x_measure_words=r["measure"][:80], x_stage_words=words)
-            m = re.search(r"\b(20\d\d)F\b", r["measure"])
-            if m:
-                x.update(x_service_date_words=m.group(0), x_service_year=m.group(1))
+            m = re.search(r"\b(beyond )?(20\d\d)F\b", r["measure"])
+            if m:  # session 26023 (mend 59): "beyond 2029F" names no year
+                x.update(x_service_date_words=m.group(0), x_service_year="" if m.group(1) else m.group(2))
         x.update(mw=f"{v * (1000 if r['unit'] == 'GW' else 1):g}", status=cls, x_grid="PJM",
                  x_grid_basis="the parent's operating companies' one balancing authority in EIA-861",
                  x_value_as_written=r["value"], x_unit_as_written=r["unit"], x_qualifier=r["bound"], x_period=r["quarter_reported"],

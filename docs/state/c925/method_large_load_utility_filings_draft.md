@@ -211,7 +211,7 @@ company's EIA-861 record. A bare "1 GW" at the end of a chart's text, after its 
 unit, not a figure.
 In a list of news items each led by a state's two-letter label ("IL: ", "MD: "), a figure's company is named only
 inside its own item, and the item's label is its state. A plant's ownership share (Colstrip's 222 MW and 370 MW,
-bought from Avista and Puget) is generation, not load.
+bought from Avista and Puget) is generation, not load. A forecast column the deck heads "beyond 2029F" names no service year.
 
 ## What it is not
 
@@ -221,7 +221,7 @@ bought from Avista and Puget) is generation, not load.
   figure repeated with the same MW, stage, state and service date is one row. A repeat that differs in one of these is a
   row of its own: of the 979 figures, 29 repeat a figure of the same document with the same company and stage but
   another service date (13), another state (10) or both (6); 27 more, from the chart readers, repeat one under another
-  year or quarter (counted by `runs/c940/repeats_count.py` on the table written at 12:46 UTC). A figure with no stage of its own that the sentence before states with its stage takes that stage.
+  year or quarter (counted by `runs/c940/repeats_count.py` on the table written at 12:46 UTC; unchanged on the table of 12:51 UTC). A figure with no stage of its own that the sentence before states with its stage takes that stage.
 - **Not one measure.** Each company names its own measure (a pipeline, letters of agreement, committed load, high
   probability load, studies), and one company changes its measure between quarters (Exelon named it five ways in
   eleven quarters). The class is a reading of words, not a common definition.
