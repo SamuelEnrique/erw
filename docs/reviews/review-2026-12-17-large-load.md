@@ -36,6 +36,12 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 15:55 UTC
 
+- **C940-164, eye read 55 (table108, seed 94055); no change** (`runs/c940/eye55/`):
+  - Kept rows: 56 of 60 right; none not right; 3 Known limits (CMS's new-load chart twice; CenterPoint's earlier-quarter 7.5 GW); 1 not sure (Oncor's "25 GW interconnection and premise count", as in eye read 23).
+  - Dropped sentences: 60 of 60 right (PPL's "Invitium Energy has agreed to terms with QTS for approximately 2 GW of generation capacity", generation; repeats whose rows stand: Evergy's 1.4 GW with Digital Realty, AES's 1.2 GW, Avista's paused 500 MW, Black Hills's 1.8 GW, DTE's 1.4 GW, CenterPoint's 12.2 GW; Fortis's TEP 300 MW).
+
+## 15:55 UTC
+
 - **C940-163, two probes on table107; mend 108** (`runs/c940/probe_ns/`):
   - "Not stated" rows whose own words, 160 characters either side of the figure, hold a stage word: 10 of 162 (`runs/c940/notstated_stagewords.py`). All 10 right: AEP's 63 GW "expected to grow" after 7 GW signed; CenterPoint's two "expecting" and "expected to be energized" 8 GW (mends 52 and 106) and its 2030E forecast; CMS's ~200 MW beside ">80 agreements" and ~660 MW unlabelled in a chart; FirstEnergy's projected 4,000 and 3,000 MW beside "+1,100MW under agreement"; its 14,365 MW total of a "Pipeline Contracted" legend; its WV 4.3 GW "contracted and pipeline".
   - Rows whose kind is data centers from words after the figure, where those words lie past another figure or more than 60 characters on: 9 of 323. 6 right. 2 not right, mended: PGE's "1.7 GW of additional incremental large load requests through 2028 and 2032 Oregon's data center legislation" (12 May 2026) and NextEra's "15 GW of large load hubs by 2035 1. 2025 - 2032E CAGR SaaS revenue enabled by AI partnership" (18 May 2026). 2 Known limits, added: FirstEnergy's "~95GWs in large load studies Cumulative Data Center Demand" (30 July 2025) and CenterPoint's "7.5GWs 50% load growth Now expected TWO years faster ... Data center load" (19 February 2026). CMS's "1½ - 2 GW" under "Manufacturing" is the CMS chart's Known limit.
