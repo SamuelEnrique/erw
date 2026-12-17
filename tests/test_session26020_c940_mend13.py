@@ -711,5 +711,16 @@ class TestMendSeventyThree(unittest.TestCase):  # session 26023, eye read 30 K16
         self.assertFalse(R.load_kind("Data Center/IT: 228 requests totaling ", " of load", "", "").startswith("not data centers"))
 
 
+class TestMendSeventyFour(unittest.TestCase):  # session 26023, eye reads 28 K24, 31 K35, 33 K31
+    def test_a_chart_whose_labels_follow_its_values(self):  # Oncor's Batch Zero chart, 5 November 2026
+        r, _ = read(find("sempra", "Studied Load Energized Studied Load Energized", filed="2026-11-05"))
+        self.assertEqual([r[k]["status"] for k in ("17", "8", "21", "10")], ["in study", "in service", "in study", "in service"])
+        self.assertNotIn(r["44"]["status"], ("in study", "in service"))  # the chart's total takes no label of the values before it
+
+    def test_unequal_runs_untouched(self):
+        s = "Q2 17 GW 8 GW 21 GW Studied Load Energized of requests"
+        self.assertNotEqual(R.stage_of("Q2 ", " ", s, "", 3)[2], "the chart's label in its place")
+
+
 if __name__ == "__main__":
     unittest.main()

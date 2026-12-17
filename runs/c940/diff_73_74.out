@@ -1,0 +1,6 @@
+sempra 2026-11-05 17000 asked [('status', 'asked', 'in study'), ('x_stage_words', 'opportunities', 'Studied Load'), ('x_stage_basis', 'the sentence', "the chart's label in its place")]
+sempra 2026-11-05 21000 asked [('status', 'asked', 'in study'), ('x_stage_words', 'opportunities', 'Studied Load'), ('x_stage_basis', 'the figure before it', "the chart's label in its place")]
+sempra 2026-11-05 8000 asked [('status', 'asked', 'in service'), ('x_stage_words', 'opportunities', 'Energized'), ('x_stage_basis', 'the figure before it', "the chart's label in its place")]
+sempra 2026-11-05 10000 in study [('status', 'in study', 'in service'), ('x_stage_words', 'Studied', 'Energized'), ('x_stage_basis', 'the sentence', "the chart's label in its place")]
+sempra 2026-11-05 44000 in study [('status', 'in study', 'not stated'), ('x_stage_words', 'Studied', ''), ('x_stage_basis', 'the figure before it', '')]
+changed 5 gone 0 new 0

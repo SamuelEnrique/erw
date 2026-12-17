@@ -1,8 +1,8 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
 1. **Rows:** 996 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 977 figures: asked 365, in study 45, under agreement 362, in service 24, not stated 181; and 19 "none named".
-   - Written internal under the data lock at 13:51 UTC. Validator PASS. All 756 of the generic reader's rows found again in the filing's text.
+   - 977 figures: asked 362, in study 45, under agreement 362, in service 26, not stated 182; and 19 "none named".
+   - Written internal under the data lock at 13:58 UTC. Validator PASS. All 756 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -33,6 +33,19 @@
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 13:58 UTC
+
+- **C940-113, mend 74: Oncor's Batch Zero chart read by position** (table74 written at 13:58 UTC; 996 rows; 217 tests pass):
+  - The chart, in an exhibit of 5 November 2026: "Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW Studied Load Energized Studied Load Energized". It was not right in eye reads 28 (K24), 31 (K35) and 33 (K31).
+  - The same filing's text settles it: "approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW as studied load". August's text gives 27 GW of base load and 17 GW of studied load.
+  - The mend: four values followed by four stage labels take the labels in order. A label used this way is passed to no other figure.
+  - Five rows changed:
+    - 17 and 21 GW: from asked to in study.
+    - 8 and 10 GW: to in service (from asked and from in study).
+    - The chart's 44 GW: from in study to not stated. It is the total beside "Base Load", and it no longer takes a label that belongs to the values before it.
+  - Counts: asked 362 (365), in service 26 (24), not stated 182 (181).
+  - Part F: Oncor's largest in-study figure is now the 21 GW of studied load (5 November 2026), no longer the chart's 44 GW.
 
 ## 13:54 UTC
 
@@ -944,7 +957,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 215 now, with mends 15 to 73; mends 47, 54, 61 to 63 and 68 were not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 217 now, with mends 15 to 74; mends 47, 54, 61 to 63 and 68 were not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
@@ -954,7 +967,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - Slides whose text runs together can give a figure another bullet's stage (eye read 6: Sempra's 26 GW by 2040, Oncor's 15 GW chart), or another column's date and kind (eye read 14 K6: Oncor's "Facilities in queue range in size from 300 MW to 2.6 GW" dated "in 2023" from Tyler's growth). The row keeps its address.
 - A chart's values with no label in the text are read by the words nearest them, which may not be theirs: Oncor's "15 GW 25 GW interconnection and premise count" (Sempra's deck of 6 August 2024) reads 15 GW asked, and CMS's "Switch Data Center Ford Blue Oval (In Plan) 900 MW" (30 October 2025) reads 900 MW asked without saying whose it is. No other deck repeats either chart in words (eye read 22 K25 and K44, not sure).
 - A footnote that splits a slide's pipeline by company, with no load word beside the figures, is not taken: NextEra's copy of 18 May 2026 gives "48.5 GW at Dominion Energy, 21 GW at Florida Power & Light and >60 GW at NextEra Energy Resources" for the combined 132 GW (eye read 32 D31). The slide's own 21 GW is the row named to Dominion that Known limits already lists.
-- A chart whose labels follow its values gives each value the stage of the words nearest it: Oncor's "Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW Studied Load Energized ..." (Sempra, 5 November 2026) reads the 8 GW energized in Q2 2026 as asked (eye read 28 K24). The same filing's text gives the 10 GW energized as in service.
+- A chart whose labels follow its values is read by position only where the run of values and the run of labels are the same length and the labels are Oncor's two classes (mend 74). Any other such chart gives each value the stage of the words nearest it.
 - In Sempra's deck of 26 February 2026, Oncor's queue table's "Other 26 5 GW" cell is left out as a peak, from a note after it ("represents ~60% increase in Oncor's current peak demand of 31 GW"); the table's other cells are rows (C940-92).
 - A slide figure can take its state from the next bullet: FirstEnergy's "Contracted data center demand of 6.4 GW" (28 July 2026), the whole footprint's, reads WV from "Substantial Generation opportunities ... in West Virginia" (eye read 24 K46).
 - A slide figure whose next bullet names generation can be dropped as not load: FirstEnergy's "WV Pipeline demand increased ~6x to ~6 GW" before "Expect order for WV Maidsville CCGT facility" (27 October 2026; eye read 21 N2). Three mends moved other rows and were not kept.

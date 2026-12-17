@@ -1,0 +1,22 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+_______ TestMendSeventyFour.test_a_chart_whose_labels_follow_its_values _______
+
+self = <test_session26020_c940_mend13.TestMendSeventyFour testMethod=test_a_chart_whose_labels_follow_its_values>
+
+    def test_a_chart_whose_labels_follow_its_values(self):  # Oncor's Batch Zero chart, 5 November 2026
+        r, _ = read(find("sempra", "Studied Load Energized Studied Load Energized", filed="2026-11-05"))
+>       self.assertEqual([r[k]["status"] for k in ("17", "8", "21", "10")], ["in study", "in service", "in study", "in service"])
+E       AssertionError: Lists differ: ['asked', 'asked', 'asked', 'in study'] != ['in study', 'in service', 'in study', 'in service']
+E       
+E       First differing element 0:
+E       'asked'
+E       'in study'
+E       
+E       - ['asked', 'asked', 'asked', 'in study']
+E       + ['in study', 'in service', 'in study', 'in service']
+
+tests\test_session26020_c940_mend13.py:717: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendSeventyFour::test_a_chart_whose_labels_follow_its_values
+1 failed, 1 passed, 121 deselected in 0.32s

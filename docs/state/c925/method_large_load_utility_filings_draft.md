@@ -246,7 +246,7 @@ of the whole table: 59 of 60 rows right (the one not right, that table cell, the
 The next: 57 of 60 and 60 of 60. Two narrow changes followed: "through 2033 of" right before a figure is its date,
 and a figure right after "increased N%, or" is a change, not load. The next draw, 57 of 60 and 60 of 60, led to one
 more: a bare "industrial load" (CenterPoint's, AEP's "commercial and industrial") holds data centers and is no
-longer read as other load. A slide's "Government: 4 requests totaling" label makes the figure after it that load.
+longer read as other load. A slide's "Government: 4 requests totaling" label makes the figure after it that load. Oncor's chart of four values followed by its four labels ("Studied Load", "Energized") is read by position, as the filing's own text gives the same figures.
 
 ## What it is not
 
