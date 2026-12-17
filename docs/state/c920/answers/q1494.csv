@@ -1,0 +1,19 @@
+# Chain 920, q1494: Which countries produced the most natural gas in the newest year held, and what share of the world's did the United States produce, against 2015?
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
+# Careful: EIA's International Energy Statistics: dry natural gas production, billion cubic feet; countries only (EIA's regions and former countries left out of the ranking); 2024 is the newest year the world total holds.
+# eia_world_oil_gas_annual: Retrieved: 20261023T094704Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
+# eia_world_oil_gas_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world
+# eia_world_oil_gas_annual: File holds 448267 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_world_oil_gas_annual,eia_intl:USA:26,production,2015-01-01T00:00:00Z,27065.459891,"United States: dry natural gas production, 2015 (bcf)",USA 2015
+eia_world_oil_gas_annual,eia_intl:USA:26,production,2024-01-01T00:00:00Z,37766.605374,"United States: dry natural gas production, 2024 (bcf)",USA 2024
+eia_world_oil_gas_annual,eia_intl:RUS:26,production,2015-01-01T00:00:00Z,21531.20235,"Russia: dry natural gas production, 2015 (bcf)",RUS 2015
+eia_world_oil_gas_annual,eia_intl:RUS:26,production,2024-01-01T00:00:00Z,22673.46303,"Russia: dry natural gas production, 2024 (bcf)",RUS 2024
+eia_world_oil_gas_annual,eia_intl:IRN:26,production,2015-01-01T00:00:00Z,6526.212,"Iran: dry natural gas production, 2015 (bcf)",IRN 2015
+eia_world_oil_gas_annual,eia_intl:IRN:26,production,2024-01-01T00:00:00Z,9852.843534,"Iran: dry natural gas production, 2024 (bcf)",IRN 2024
+eia_world_oil_gas_annual,eia_intl:CHN:26,production,2015-01-01T00:00:00Z,4670.818275,"China: dry natural gas production, 2015 (bcf)",CHN 2015
+eia_world_oil_gas_annual,eia_intl:CHN:26,production,2024-01-01T00:00:00Z,9126.850389,"China: dry natural gas production, 2024 (bcf)",CHN 2024
+eia_world_oil_gas_annual,eia_intl:CAN:26,production,2015-01-01T00:00:00Z,6165.229206,"Canada: dry natural gas production, 2015 (bcf)",CAN 2015
+eia_world_oil_gas_annual,eia_intl:CAN:26,production,2024-01-01T00:00:00Z,7025.930409,"Canada: dry natural gas production, 2024 (bcf)",CAN 2024
+eia_world_oil_gas_annual,eia_intl:WORL:26,production,2015-01-01T00:00:00Z,125939.08421246982,"World: dry natural gas production, 2015 (bcf)",WORL 2015
+eia_world_oil_gas_annual,eia_intl:WORL:26,production,2024-01-01T00:00:00Z,148969.595737064,"World: dry natural gas production, 2024 (bcf)",WORL 2024

@@ -1,0 +1,63 @@
+# Chain 920, q1498: Which class of ERCOT's batteries (under 2 hours, 2 to 4 hours, 4 hours and over) took in the most revenue per MW from February to August 2026?
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
+# Careful: The ERW's derived table of ERCOT's 60-day disclosures: each duration class's energy and ancillary-service revenue in ERCOT's markets, with real-time energy valued at the hub average's price, not each battery's own node (ERCOT's node prices of those days are not public), February to 27 August 2026. It leaves out contracts outside the market and most charges of the settlement statement: it is not what any battery earned. A battery's class is a floor on its hours, from what it was seen to hold. Per MW is the revenue over the mean of the months' MW.
+# ercot_storage_rt_monthly: Retrieved: 20261215T044059Z (UTC) by warehouse/derived/ercot_storage_realtime.py
+# ercot_storage_rt_monthly: Source: erw:ercot_storage_realtime ERW derived table (docs/methods/ercot_storage_realtime.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_storage_realtime.md
+# ercot_storage_rt_monthly: File holds 1620 rows, rewritten whole by this run.
+table,entity,variable,ts_utc,value,role,label
+ercot_storage_rt_monthly,ercot:esr_class_under_2h,revenue_market_hub_usd,2026-02-01T00:00:00Z,5338024.62,"ERCOT storage, under 2 hours: revenue_market_hub_usd, 2026-02",esr_class_under_2h 2026-02 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_under_2h,mw,2026-02-01T00:00:00Z,7628.4,"ERCOT storage, under 2 hours: mw, 2026-02",esr_class_under_2h 2026-02 mw
+ercot_storage_rt_monthly,ercot:esr_class_under_2h,revenue_market_hub_usd,2026-03-01T00:00:00Z,8154394.49,"ERCOT storage, under 2 hours: revenue_market_hub_usd, 2026-03",esr_class_under_2h 2026-03 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_under_2h,mw,2026-03-01T00:00:00Z,7586.5,"ERCOT storage, under 2 hours: mw, 2026-03",esr_class_under_2h 2026-03 mw
+ercot_storage_rt_monthly,ercot:esr_class_under_2h,revenue_market_hub_usd,2026-04-01T00:00:00Z,15540188.13,"ERCOT storage, under 2 hours: revenue_market_hub_usd, 2026-04",esr_class_under_2h 2026-04 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_under_2h,mw,2026-04-01T00:00:00Z,7700.8,"ERCOT storage, under 2 hours: mw, 2026-04",esr_class_under_2h 2026-04 mw
+ercot_storage_rt_monthly,ercot:esr_class_under_2h,revenue_market_hub_usd,2026-05-01T00:00:00Z,7852303.72,"ERCOT storage, under 2 hours: revenue_market_hub_usd, 2026-05",esr_class_under_2h 2026-05 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_under_2h,mw,2026-05-01T00:00:00Z,7662.8,"ERCOT storage, under 2 hours: mw, 2026-05",esr_class_under_2h 2026-05 mw
+ercot_storage_rt_monthly,ercot:esr_class_under_2h,revenue_market_hub_usd,2026-06-01T00:00:00Z,4656045.19,"ERCOT storage, under 2 hours: revenue_market_hub_usd, 2026-06",esr_class_under_2h 2026-06 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_under_2h,mw,2026-06-01T00:00:00Z,7708.1,"ERCOT storage, under 2 hours: mw, 2026-06",esr_class_under_2h 2026-06 mw
+ercot_storage_rt_monthly,ercot:esr_class_under_2h,revenue_market_hub_usd,2026-07-01T00:00:00Z,6946071.32,"ERCOT storage, under 2 hours: revenue_market_hub_usd, 2026-07",esr_class_under_2h 2026-07 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_under_2h,mw,2026-07-01T00:00:00Z,8095.5,"ERCOT storage, under 2 hours: mw, 2026-07",esr_class_under_2h 2026-07 mw
+ercot_storage_rt_monthly,ercot:esr_class_under_2h,revenue_market_hub_usd,2026-08-01T00:00:00Z,11298814.38,"ERCOT storage, under 2 hours: revenue_market_hub_usd, 2026-08",esr_class_under_2h 2026-08 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_under_2h,mw,2026-08-01T00:00:00Z,8106.3,"ERCOT storage, under 2 hours: mw, 2026-08",esr_class_under_2h 2026-08 mw
+ercot_storage_rt_monthly,ercot:esr_class_2_to_4h,revenue_market_hub_usd,2026-02-01T00:00:00Z,9865351.42,"ERCOT storage, 2 to 4 hours: revenue_market_hub_usd, 2026-02",esr_class_2_to_4h 2026-02 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_2_to_4h,mw,2026-02-01T00:00:00Z,9912.4,"ERCOT storage, 2 to 4 hours: mw, 2026-02",esr_class_2_to_4h 2026-02 mw
+ercot_storage_rt_monthly,ercot:esr_class_2_to_4h,revenue_market_hub_usd,2026-03-01T00:00:00Z,16987300.02,"ERCOT storage, 2 to 4 hours: revenue_market_hub_usd, 2026-03",esr_class_2_to_4h 2026-03 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_2_to_4h,mw,2026-03-01T00:00:00Z,11034.4,"ERCOT storage, 2 to 4 hours: mw, 2026-03",esr_class_2_to_4h 2026-03 mw
+ercot_storage_rt_monthly,ercot:esr_class_2_to_4h,revenue_market_hub_usd,2026-04-01T00:00:00Z,26947982.3,"ERCOT storage, 2 to 4 hours: revenue_market_hub_usd, 2026-04",esr_class_2_to_4h 2026-04 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_2_to_4h,mw,2026-04-01T00:00:00Z,11372.4,"ERCOT storage, 2 to 4 hours: mw, 2026-04",esr_class_2_to_4h 2026-04 mw
+ercot_storage_rt_monthly,ercot:esr_class_2_to_4h,revenue_market_hub_usd,2026-05-01T00:00:00Z,13203389.76,"ERCOT storage, 2 to 4 hours: revenue_market_hub_usd, 2026-05",esr_class_2_to_4h 2026-05 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_2_to_4h,mw,2026-05-01T00:00:00Z,11164.5,"ERCOT storage, 2 to 4 hours: mw, 2026-05",esr_class_2_to_4h 2026-05 mw
+ercot_storage_rt_monthly,ercot:esr_class_2_to_4h,revenue_market_hub_usd,2026-06-01T00:00:00Z,8788336.96,"ERCOT storage, 2 to 4 hours: revenue_market_hub_usd, 2026-06",esr_class_2_to_4h 2026-06 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_2_to_4h,mw,2026-06-01T00:00:00Z,11657.4,"ERCOT storage, 2 to 4 hours: mw, 2026-06",esr_class_2_to_4h 2026-06 mw
+ercot_storage_rt_monthly,ercot:esr_class_2_to_4h,revenue_market_hub_usd,2026-07-01T00:00:00Z,16521911.49,"ERCOT storage, 2 to 4 hours: revenue_market_hub_usd, 2026-07",esr_class_2_to_4h 2026-07 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_2_to_4h,mw,2026-07-01T00:00:00Z,11576.2,"ERCOT storage, 2 to 4 hours: mw, 2026-07",esr_class_2_to_4h 2026-07 mw
+ercot_storage_rt_monthly,ercot:esr_class_2_to_4h,revenue_market_hub_usd,2026-08-01T00:00:00Z,27728735.06,"ERCOT storage, 2 to 4 hours: revenue_market_hub_usd, 2026-08",esr_class_2_to_4h 2026-08 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_2_to_4h,mw,2026-08-01T00:00:00Z,11577.0,"ERCOT storage, 2 to 4 hours: mw, 2026-08",esr_class_2_to_4h 2026-08 mw
+ercot_storage_rt_monthly,ercot:esr_class_4h_and_over,revenue_market_hub_usd,2026-02-01T00:00:00Z,-9021.38,"ERCOT storage, 4 hours and over: revenue_market_hub_usd, 2026-02",esr_class_4h_and_over 2026-02 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_4h_and_over,mw,2026-02-01T00:00:00Z,9.9,"ERCOT storage, 4 hours and over: mw, 2026-02",esr_class_4h_and_over 2026-02 mw
+ercot_storage_rt_monthly,ercot:esr_class_4h_and_over,revenue_market_hub_usd,2026-03-01T00:00:00Z,28917.11,"ERCOT storage, 4 hours and over: revenue_market_hub_usd, 2026-03",esr_class_4h_and_over 2026-03 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_4h_and_over,mw,2026-03-01T00:00:00Z,27.9,"ERCOT storage, 4 hours and over: mw, 2026-03",esr_class_4h_and_over 2026-03 mw
+ercot_storage_rt_monthly,ercot:esr_class_4h_and_over,revenue_market_hub_usd,2026-04-01T00:00:00Z,-92608.95,"ERCOT storage, 4 hours and over: revenue_market_hub_usd, 2026-04",esr_class_4h_and_over 2026-04 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_4h_and_over,mw,2026-04-01T00:00:00Z,559.9,"ERCOT storage, 4 hours and over: mw, 2026-04",esr_class_4h_and_over 2026-04 mw
+ercot_storage_rt_monthly,ercot:esr_class_4h_and_over,revenue_market_hub_usd,2026-05-01T00:00:00Z,27273.56,"ERCOT storage, 4 hours and over: revenue_market_hub_usd, 2026-05",esr_class_4h_and_over 2026-05 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_4h_and_over,mw,2026-05-01T00:00:00Z,559.9,"ERCOT storage, 4 hours and over: mw, 2026-05",esr_class_4h_and_over 2026-05 mw
+ercot_storage_rt_monthly,ercot:esr_class_4h_and_over,revenue_market_hub_usd,2026-06-01T00:00:00Z,258314.52,"ERCOT storage, 4 hours and over: revenue_market_hub_usd, 2026-06",esr_class_4h_and_over 2026-06 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_4h_and_over,mw,2026-06-01T00:00:00Z,570.0,"ERCOT storage, 4 hours and over: mw, 2026-06",esr_class_4h_and_over 2026-06 mw
+ercot_storage_rt_monthly,ercot:esr_class_4h_and_over,revenue_market_hub_usd,2026-07-01T00:00:00Z,540441.02,"ERCOT storage, 4 hours and over: revenue_market_hub_usd, 2026-07",esr_class_4h_and_over 2026-07 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_4h_and_over,mw,2026-07-01T00:00:00Z,750.0,"ERCOT storage, 4 hours and over: mw, 2026-07",esr_class_4h_and_over 2026-07 mw
+ercot_storage_rt_monthly,ercot:esr_class_4h_and_over,revenue_market_hub_usd,2026-08-01T00:00:00Z,1531986.59,"ERCOT storage, 4 hours and over: revenue_market_hub_usd, 2026-08",esr_class_4h_and_over 2026-08 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_class_4h_and_over,mw,2026-08-01T00:00:00Z,750.0,"ERCOT storage, 4 hours and over: mw, 2026-08",esr_class_4h_and_over 2026-08 mw
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd,2026-02-01T00:00:00Z,15194354.64,"ERCOT storage, the fleet: revenue_market_hub_usd, 2026-02",esr_fleet 2026-02 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-02-01T00:00:00Z,17722.1,"ERCOT storage, the fleet: mw, 2026-02",esr_fleet 2026-02 mw
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd,2026-03-01T00:00:00Z,25170611.61,"ERCOT storage, the fleet: revenue_market_hub_usd, 2026-03",esr_fleet 2026-03 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-03-01T00:00:00Z,18970.2,"ERCOT storage, the fleet: mw, 2026-03",esr_fleet 2026-03 mw
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd,2026-04-01T00:00:00Z,42395561.48,"ERCOT storage, the fleet: revenue_market_hub_usd, 2026-04",esr_fleet 2026-04 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-04-01T00:00:00Z,19954.5,"ERCOT storage, the fleet: mw, 2026-04",esr_fleet 2026-04 mw
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd,2026-05-01T00:00:00Z,21082371.44,"ERCOT storage, the fleet: revenue_market_hub_usd, 2026-05",esr_fleet 2026-05 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-05-01T00:00:00Z,19708.6,"ERCOT storage, the fleet: mw, 2026-05",esr_fleet 2026-05 mw
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd,2026-06-01T00:00:00Z,13701907.63,"ERCOT storage, the fleet: revenue_market_hub_usd, 2026-06",esr_fleet 2026-06 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-06-01T00:00:00Z,20556.9,"ERCOT storage, the fleet: mw, 2026-06",esr_fleet 2026-06 mw
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd,2026-07-01T00:00:00Z,24007742.69,"ERCOT storage, the fleet: revenue_market_hub_usd, 2026-07",esr_fleet 2026-07 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-07-01T00:00:00Z,21365.1,"ERCOT storage, the fleet: mw, 2026-07",esr_fleet 2026-07 mw
+ercot_storage_rt_monthly,ercot:esr_fleet,revenue_market_hub_usd,2026-08-01T00:00:00Z,40559640.81,"ERCOT storage, the fleet: revenue_market_hub_usd, 2026-08",esr_fleet 2026-08 revenue_market_hub_usd
+ercot_storage_rt_monthly,ercot:esr_fleet,mw,2026-08-01T00:00:00Z,21416.5,"ERCOT storage, the fleet: mw, 2026-08",esr_fleet 2026-08 mw

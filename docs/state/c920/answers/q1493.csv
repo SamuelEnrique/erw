@@ -1,0 +1,19 @@
+# Chain 920, q1493: What share of the world's coal did China burn in 2024, against 2000 and 2014?
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
+# Careful: EIA's International Energy Statistics: coal consumption, all kinds of coal, short tons, by weight: a ton of lignite counts as much as a ton of hard coal though it holds less energy. EIA's world total; 2024 is the newest year.
+# eia_world_coal_annual: Retrieved: 20261023T110208Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
+# eia_world_coal_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world
+# eia_world_coal_annual: File holds 317307 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_world_coal_annual,eia_intl:CHN:7,consumption,2000-01-01T00:00:00Z,1467524128.7836752,"China: coal consumption, 2000 (short tons)",CHN 2000
+eia_world_coal_annual,eia_intl:CHN:7,consumption,2014-01-01T00:00:00Z,4585493073.303391,"China: coal consumption, 2014 (short tons)",CHN 2014
+eia_world_coal_annual,eia_intl:CHN:7,consumption,2024-01-01T00:00:00Z,5453444828.66849,"China: coal consumption, 2024 (short tons)",CHN 2024
+eia_world_coal_annual,eia_intl:IND:7,consumption,2000-01-01T00:00:00Z,357009000.0,"India: coal consumption, 2000 (short tons)",IND 2000
+eia_world_coal_annual,eia_intl:IND:7,consumption,2014-01-01T00:00:00Z,895227000.0000039,"India: coal consumption, 2014 (short tons)",IND 2014
+eia_world_coal_annual,eia_intl:IND:7,consumption,2024-01-01T00:00:00Z,1371121134.2523606,"India: coal consumption, 2024 (short tons)",IND 2024
+eia_world_coal_annual,eia_intl:USA:7,consumption,2000-01-01T00:00:00Z,1084094875.0,"the United States: coal consumption, 2000 (short tons)",USA 2000
+eia_world_coal_annual,eia_intl:USA:7,consumption,2014-01-01T00:00:00Z,917731478.0,"the United States: coal consumption, 2014 (short tons)",USA 2014
+eia_world_coal_annual,eia_intl:USA:7,consumption,2024-01-01T00:00:00Z,410939000.0000043,"the United States: coal consumption, 2024 (short tons)",USA 2024
+eia_world_coal_annual,eia_intl:WORL:7,consumption,2000-01-01T00:00:00Z,5198842667.908397,"the world: coal consumption, 2000 (short tons)",WORL 2000
+eia_world_coal_annual,eia_intl:WORL:7,consumption,2014-01-01T00:00:00Z,8898145235.904095,"the world: coal consumption, 2014 (short tons)",WORL 2014
+eia_world_coal_annual,eia_intl:WORL:7,consumption,2024-01-01T00:00:00Z,9717925141.88549,"the world: coal consumption, 2024 (short tons)",WORL 2024

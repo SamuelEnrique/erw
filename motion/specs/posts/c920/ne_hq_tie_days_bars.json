@@ -1,0 +1,154 @@
+{
+ "id": "ne_hq_tie_days_bars",
+ "kind": "bars",
+ "title": "Days from 1 to 14 December on which power flowed from Hydro-Quebec into New England, each year from 2018 to 2026",
+ "titleLines": 3,
+ "source": "A day counts when the day's net flow ran into New England. Net flow over each day between Hydro-Quebec's grid and ISO New England's, as ISO New England reports it to EIA (Canadian grids do not report to EIA-930), 1 to 14 December, Eastern days. Source: U.S. EIA, Hourly Electric Grid Monitor (EIA-930), via ERW (interchange_pair_daily).",
+ "rows": [
+  {
+   "label": "2018",
+   "value": 14,
+   "display": "14",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2018: on average 1,659 MW in"
+  },
+  {
+   "label": "2019",
+   "value": 14,
+   "display": "14",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2019: on average 1,607 MW in"
+  },
+  {
+   "label": "2020",
+   "value": 14,
+   "display": "14",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2020: on average 1,552 MW in"
+  },
+  {
+   "label": "2021",
+   "value": 14,
+   "display": "14",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2021: on average 1,528 MW in"
+  },
+  {
+   "label": "2022",
+   "value": 14,
+   "display": "14",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2022: on average 1,796 MW in"
+  },
+  {
+   "label": "2023",
+   "value": 14,
+   "display": "14",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2023: on average 1,264 MW in"
+  },
+  {
+   "label": "2024",
+   "value": 14,
+   "display": "14",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2024: on average 1,459 MW in"
+  },
+  {
+   "label": "2025",
+   "value": 7,
+   "display": "7",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "1 to 14 December 2025: on average 112 MW out"
+  },
+  {
+   "label": "2026",
+   "value": 9,
+   "display": "9",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "1 to 14 December 2026: on average 48 MW in"
+  }
+ ],
+ "yMax": 14,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 7,
+   "label": "7"
+  },
+  {
+   "v": 14,
+   "label": "14 days"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": " of 14 days",
+  "series": 0,
+  "words": "power flowed from Hydro-Quebec\ninto New England,"
+ },
+ "notes": [
+  {
+   "i": 8,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "48 MW in",
+    "on average"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1482",
+  "days_in": {
+   "2018": 14,
+   "2019": 14,
+   "2020": 14,
+   "2021": 14,
+   "2022": 14,
+   "2023": 14,
+   "2024": 14,
+   "2025": 7,
+   "2026": 9
+  },
+  "hqt_mean_mw": {
+   "2018": 1659.4999999999998,
+   "2019": 1607.482142857143,
+   "2020": 1551.7321428571427,
+   "2021": 1527.610119047619,
+   "2022": 1796.467261904762,
+   "2023": 1263.5863095238096,
+   "2024": 1458.5684523809523,
+   "2025": -111.86607142857144,
+   "2026": 47.580357142857146
+  }
+ }
+}

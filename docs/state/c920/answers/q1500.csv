@@ -1,0 +1,109 @@
+# Chain 920, q1500: In how many states did a single utility serve half or more of the homes in 2025, against 2015?
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
+# Careful: EIA-861: residential customers of the utility that delivers to the home (parts A and D, bundled service, and C, delivery only; part B's energy-only suppliers are left out, as their customers are counted by the delivering utility too), each state; a state counts where one utility holds half or more of the state's sum. A customer is a meter, not a household; observed rows only.
+# eia861_utility_sales: Retrieved: 20261023T002436Z (UTC) by warehouse/connectors/eia861_sales.py
+# eia861_utility_sales: Source: eia:eia861 U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Sales_Ult_Cust), https://www.eia.gov/electricity/data/eia861/
+# eia861_utility_sales: File holds 433115 rows, 2015-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 34484 rows: 0 new, 34484 replacing earlier rows with the same (entity, variable, ts_utc); 398631 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia861_utility_sales,eia861:AK,largest_utility_share_of_homes,2015-01-01T00:00:00Z,25.699010160794206,"Alaska: the largest utility's share of homes, 2015 (%)",AK 2015
+eia861_utility_sales,eia861:AL,largest_utility_share_of_homes,2015-01-01T00:00:00Z,57.92241964310874,"Alabama: the largest utility's share of homes, 2015 (%)",AL 2015
+eia861_utility_sales,eia861:AR,largest_utility_share_of_homes,2015-01-01T00:00:00Z,43.79165518628013,"Arkansas: the largest utility's share of homes, 2015 (%)",AR 2015
+eia861_utility_sales,eia861:AZ,largest_utility_share_of_homes,2015-01-01T00:00:00Z,38.736639511269445,"Arizona: the largest utility's share of homes, 2015 (%)",AZ 2015
+eia861_utility_sales,eia861:CA,largest_utility_share_of_homes,2015-01-01T00:00:00Z,35.130810229305496,"California: the largest utility's share of homes, 2015 (%)",CA 2015
+eia861_utility_sales,eia861:CO,largest_utility_share_of_homes,2015-01-01T00:00:00Z,54.724018260880555,"Colorado: the largest utility's share of homes, 2015 (%)",CO 2015
+eia861_utility_sales,eia861:CT,largest_utility_share_of_homes,2015-01-01T00:00:00Z,75.90680664320446,"Connecticut: the largest utility's share of homes, 2015 (%)",CT 2015
+eia861_utility_sales,eia861:DC,largest_utility_share_of_homes,2015-01-01T00:00:00Z,99.9123890732621,"the District of Columbia: the largest utility's share of homes, 2015 (%)",DC 2015
+eia861_utility_sales,eia861:DE,largest_utility_share_of_homes,2015-01-01T00:00:00Z,66.7991017446882,"Delaware: the largest utility's share of homes, 2015 (%)",DE 2015
+eia861_utility_sales,eia861:FL,largest_utility_share_of_homes,2015-01-01T00:00:00Z,46.58736698552371,"Florida: the largest utility's share of homes, 2015 (%)",FL 2015
+eia861_utility_sales,eia861:GA,largest_utility_share_of_homes,2015-01-01T00:00:00Z,50.94908634653114,"Georgia: the largest utility's share of homes, 2015 (%)",GA 2015
+eia861_utility_sales,eia861:HI,largest_utility_share_of_homes,2015-01-01T00:00:00Z,61.51540390635011,"Hawaii: the largest utility's share of homes, 2015 (%)",HI 2015
+eia861_utility_sales,eia861:IA,largest_utility_share_of_homes,2015-01-01T00:00:00Z,43.26400131587164,"Iowa: the largest utility's share of homes, 2015 (%)",IA 2015
+eia861_utility_sales,eia861:ID,largest_utility_share_of_homes,2015-01-01T00:00:00Z,61.055847299895206,"Idaho: the largest utility's share of homes, 2015 (%)",ID 2015
+eia861_utility_sales,eia861:IL,largest_utility_share_of_homes,2015-01-01T00:00:00Z,69.11804002699279,"Illinois: the largest utility's share of homes, 2015 (%)",IL 2015
+eia861_utility_sales,eia861:IN,largest_utility_share_of_homes,2015-01-01T00:00:00Z,25.501691751254228,"Indiana: the largest utility's share of homes, 2015 (%)",IN 2015
+eia861_utility_sales,eia861:KS,largest_utility_share_of_homes,2015-01-01T00:00:00Z,27.454370862099637,"Kansas: the largest utility's share of homes, 2015 (%)",KS 2015
+eia861_utility_sales,eia861:KY,largest_utility_share_of_homes,2015-01-01T00:00:00Z,21.93105110772107,"Kentucky: the largest utility's share of homes, 2015 (%)",KY 2015
+eia861_utility_sales,eia861:LA,largest_utility_share_of_homes,2015-01-01T00:00:00Z,33.25218915920438,"Louisiana: the largest utility's share of homes, 2015 (%)",LA 2015
+eia861_utility_sales,eia861:MA,largest_utility_share_of_homes,2015-01-01T00:00:00Z,41.61174802508708,"Massachusetts: the largest utility's share of homes, 2015 (%)",MA 2015
+eia861_utility_sales,eia861:MD,largest_utility_share_of_homes,2015-01-01T00:00:00Z,50.12725010574679,"Maryland: the largest utility's share of homes, 2015 (%)",MD 2015
+eia861_utility_sales,eia861:ME,largest_utility_share_of_homes,2015-01-01T00:00:00Z,77.62328507846196,"Maine: the largest utility's share of homes, 2015 (%)",ME 2015
+eia861_utility_sales,eia861:MI,largest_utility_share_of_homes,2015-01-01T00:00:00Z,45.98294484646808,"Michigan: the largest utility's share of homes, 2015 (%)",MI 2015
+eia861_utility_sales,eia861:MN,largest_utility_share_of_homes,2015-01-01T00:00:00Z,48.11854042216904,"Minnesota: the largest utility's share of homes, 2015 (%)",MN 2015
+eia861_utility_sales,eia861:MO,largest_utility_share_of_homes,2015-01-01T00:00:00Z,39.01583621172124,"Missouri: the largest utility's share of homes, 2015 (%)",MO 2015
+eia861_utility_sales,eia861:MS,largest_utility_share_of_homes,2015-01-01T00:00:00Z,29.429679220778194,"Mississippi: the largest utility's share of homes, 2015 (%)",MS 2015
+eia861_utility_sales,eia861:MT,largest_utility_share_of_homes,2015-01-01T00:00:00Z,59.326431292190996,"Montana: the largest utility's share of homes, 2015 (%)",MT 2015
+eia861_utility_sales,eia861:NC,largest_utility_share_of_homes,2015-01-01T00:00:00Z,38.41859475440679,"North Carolina: the largest utility's share of homes, 2015 (%)",NC 2015
+eia861_utility_sales,eia861:ND,largest_utility_share_of_homes,2015-01-01T00:00:00Z,21.902060070263403,"North Dakota: the largest utility's share of homes, 2015 (%)",ND 2015
+eia861_utility_sales,eia861:NE,largest_utility_share_of_homes,2015-01-01T00:00:00Z,40.04579871377559,"Nebraska: the largest utility's share of homes, 2015 (%)",NE 2015
+eia861_utility_sales,eia861:NH,largest_utility_share_of_homes,2015-01-01T00:00:00Z,70.93622799620184,"New Hampshire: the largest utility's share of homes, 2015 (%)",NH 2015
+eia861_utility_sales,eia861:NJ,largest_utility_share_of_homes,2015-01-01T00:00:00Z,54.53009045724278,"New Jersey: the largest utility's share of homes, 2015 (%)",NJ 2015
+eia861_utility_sales,eia861:NM,largest_utility_share_of_homes,2015-01-01T00:00:00Z,53.377669250790625,"New Mexico: the largest utility's share of homes, 2015 (%)",NM 2015
+eia861_utility_sales,eia861:NV,largest_utility_share_of_homes,2015-01-01T00:00:00Z,69.55504117056785,"Nevada: the largest utility's share of homes, 2015 (%)",NV 2015
+eia861_utility_sales,eia861:NY,largest_utility_share_of_homes,2015-01-01T00:00:00Z,41.05661679705716,"New York: the largest utility's share of homes, 2015 (%)",NY 2015
+eia861_utility_sales,eia861:OH,largest_utility_share_of_homes,2015-01-01T00:00:00Z,26.404545751690776,"Ohio: the largest utility's share of homes, 2015 (%)",OH 2015
+eia861_utility_sales,eia861:OK,largest_utility_share_of_homes,2015-01-01T00:00:00Z,38.619507673883696,"Oklahoma: the largest utility's share of homes, 2015 (%)",OK 2015
+eia861_utility_sales,eia861:OR,largest_utility_share_of_homes,2015-01-01T00:00:00Z,44.072896546074695,"Oregon: the largest utility's share of homes, 2015 (%)",OR 2015
+eia861_utility_sales,eia861:PA,largest_utility_share_of_homes,2015-01-01T00:00:00Z,27.476170164444714,"Pennsylvania: the largest utility's share of homes, 2015 (%)",PA 2015
+eia861_utility_sales,eia861:RI,largest_utility_share_of_homes,2015-01-01T00:00:00Z,98.76371847675213,"Rhode Island: the largest utility's share of homes, 2015 (%)",RI 2015
+eia861_utility_sales,eia861:SC,largest_utility_share_of_homes,2015-01-01T00:00:00Z,27.42484062673794,"South Carolina: the largest utility's share of homes, 2015 (%)",SC 2015
+eia861_utility_sales,eia861:SD,largest_utility_share_of_homes,2015-01-01T00:00:00Z,20.532444608372632,"South Dakota: the largest utility's share of homes, 2015 (%)",SD 2015
+eia861_utility_sales,eia861:TN,largest_utility_share_of_homes,2015-01-01T00:00:00Z,13.176872346893237,"Tennessee: the largest utility's share of homes, 2015 (%)",TN 2015
+eia861_utility_sales,eia861:TX,largest_utility_share_of_homes,2015-01-01T00:00:00Z,14.303301953006976,"Texas: the largest utility's share of homes, 2015 (%)",TX 2015
+eia861_utility_sales,eia861:UT,largest_utility_share_of_homes,2015-01-01T00:00:00Z,76.97999153720608,"Utah: the largest utility's share of homes, 2015 (%)",UT 2015
+eia861_utility_sales,eia861:VA,largest_utility_share_of_homes,2015-01-01T00:00:00Z,64.64867191494388,"Virginia: the largest utility's share of homes, 2015 (%)",VA 2015
+eia861_utility_sales,eia861:VT,largest_utility_share_of_homes,2015-01-01T00:00:00Z,72.15482115644967,"Vermont: the largest utility's share of homes, 2015 (%)",VT 2015
+eia861_utility_sales,eia861:WA,largest_utility_share_of_homes,2015-01-01T00:00:00Z,33.178280585666734,"Washington: the largest utility's share of homes, 2015 (%)",WA 2015
+eia861_utility_sales,eia861:WI,largest_utility_share_of_homes,2015-01-01T00:00:00Z,37.97198441735013,"Wisconsin: the largest utility's share of homes, 2015 (%)",WI 2015
+eia861_utility_sales,eia861:WV,largest_utility_share_of_homes,2015-01-01T00:00:00Z,42.4954319102473,"West Virginia: the largest utility's share of homes, 2015 (%)",WV 2015
+eia861_utility_sales,eia861:WY,largest_utility_share_of_homes,2015-01-01T00:00:00Z,44.36415059058186,"Wyoming: the largest utility's share of homes, 2015 (%)",WY 2015
+eia861_utility_sales,eia861:AK,largest_utility_share_of_homes,2025-01-01T00:00:00Z,35.43238295481322,"Alaska: the largest utility's share of homes, 2025 (%)",AK 2025
+eia861_utility_sales,eia861:AL,largest_utility_share_of_homes,2025-01-01T00:00:00Z,56.86532995456963,"Alabama: the largest utility's share of homes, 2025 (%)",AL 2025
+eia861_utility_sales,eia861:AR,largest_utility_share_of_homes,2025-01-01T00:00:00Z,41.783953292362916,"Arkansas: the largest utility's share of homes, 2025 (%)",AR 2025
+eia861_utility_sales,eia861:AZ,largest_utility_share_of_homes,2025-01-01T00:00:00Z,39.467883015830424,"Arizona: the largest utility's share of homes, 2025 (%)",AZ 2025
+eia861_utility_sales,eia861:CA,largest_utility_share_of_homes,2025-01-01T00:00:00Z,34.05051341584124,"California: the largest utility's share of homes, 2025 (%)",CA 2025
+eia861_utility_sales,eia861:CO,largest_utility_share_of_homes,2025-01-01T00:00:00Z,53.97612926013849,"Colorado: the largest utility's share of homes, 2025 (%)",CO 2025
+eia861_utility_sales,eia861:CT,largest_utility_share_of_homes,2025-01-01T00:00:00Z,74.58161211570582,"Connecticut: the largest utility's share of homes, 2025 (%)",CT 2025
+eia861_utility_sales,eia861:DC,largest_utility_share_of_homes,2025-01-01T00:00:00Z,99.82847710415251,"the District of Columbia: the largest utility's share of homes, 2025 (%)",DC 2025
+eia861_utility_sales,eia861:DE,largest_utility_share_of_homes,2025-01-01T00:00:00Z,65.21026026528394,"Delaware: the largest utility's share of homes, 2025 (%)",DE 2025
+eia861_utility_sales,eia861:FL,largest_utility_share_of_homes,2025-01-01T00:00:00Z,50.22652726392219,"Florida: the largest utility's share of homes, 2025 (%)",FL 2025
+eia861_utility_sales,eia861:GA,largest_utility_share_of_homes,2025-01-01T00:00:00Z,52.3154563274376,"Georgia: the largest utility's share of homes, 2025 (%)",GA 2025
+eia861_utility_sales,eia861:HI,largest_utility_share_of_homes,2025-01-01T00:00:00Z,58.91479631682772,"Hawaii: the largest utility's share of homes, 2025 (%)",HI 2025
+eia861_utility_sales,eia861:IA,largest_utility_share_of_homes,2025-01-01T00:00:00Z,50.98102673411441,"Iowa: the largest utility's share of homes, 2025 (%)",IA 2025
+eia861_utility_sales,eia861:ID,largest_utility_share_of_homes,2025-01-01T00:00:00Z,63.36782372585418,"Idaho: the largest utility's share of homes, 2025 (%)",ID 2025
+eia861_utility_sales,eia861:IL,largest_utility_share_of_homes,2025-01-01T00:00:00Z,70.62633697008009,"Illinois: the largest utility's share of homes, 2025 (%)",IL 2025
+eia861_utility_sales,eia861:IN,largest_utility_share_of_homes,2025-01-01T00:00:00Z,27.554324212420322,"Indiana: the largest utility's share of homes, 2025 (%)",IN 2025
+eia861_utility_sales,eia861:KS,largest_utility_share_of_homes,2025-01-01T00:00:00Z,30.57723752266302,"Kansas: the largest utility's share of homes, 2025 (%)",KS 2025
+eia861_utility_sales,eia861:KY,largest_utility_share_of_homes,2025-01-01T00:00:00Z,22.009543167976915,"Kentucky: the largest utility's share of homes, 2025 (%)",KY 2025
+eia861_utility_sales,eia861:LA,largest_utility_share_of_homes,2025-01-01T00:00:00Z,45.379022267009745,"Louisiana: the largest utility's share of homes, 2025 (%)",LA 2025
+eia861_utility_sales,eia861:MA,largest_utility_share_of_homes,2025-01-01T00:00:00Z,43.980873921053174,"Massachusetts: the largest utility's share of homes, 2025 (%)",MA 2025
+eia861_utility_sales,eia861:MD,largest_utility_share_of_homes,2025-01-01T00:00:00Z,48.45459778099756,"Maryland: the largest utility's share of homes, 2025 (%)",MD 2025
+eia861_utility_sales,eia861:ME,largest_utility_share_of_homes,2025-01-01T00:00:00Z,78.05065008600151,"Maine: the largest utility's share of homes, 2025 (%)",ME 2025
+eia861_utility_sales,eia861:MI,largest_utility_share_of_homes,2025-01-01T00:00:00Z,46.62468564711266,"Michigan: the largest utility's share of homes, 2025 (%)",MI 2025
+eia861_utility_sales,eia861:MN,largest_utility_share_of_homes,2025-01-01T00:00:00Z,52.84912377652847,"Minnesota: the largest utility's share of homes, 2025 (%)",MN 2025
+eia861_utility_sales,eia861:MO,largest_utility_share_of_homes,2025-01-01T00:00:00Z,40.02005631475761,"Missouri: the largest utility's share of homes, 2025 (%)",MO 2025
+eia861_utility_sales,eia861:MS,largest_utility_share_of_homes,2025-01-01T00:00:00Z,29.317265095425814,"Mississippi: the largest utility's share of homes, 2025 (%)",MS 2025
+eia861_utility_sales,eia861:MT,largest_utility_share_of_homes,2025-01-01T00:00:00Z,68.5537911625136,"Montana: the largest utility's share of homes, 2025 (%)",MT 2025
+eia861_utility_sales,eia861:NC,largest_utility_share_of_homes,2025-01-01T00:00:00Z,39.03333235141679,"North Carolina: the largest utility's share of homes, 2025 (%)",NC 2025
+eia861_utility_sales,eia861:ND,largest_utility_share_of_homes,2025-01-01T00:00:00Z,22.193376088269172,"North Dakota: the largest utility's share of homes, 2025 (%)",ND 2025
+eia861_utility_sales,eia861:NE,largest_utility_share_of_homes,2025-01-01T00:00:00Z,47.89950571255984,"Nebraska: the largest utility's share of homes, 2025 (%)",NE 2025
+eia861_utility_sales,eia861:NH,largest_utility_share_of_homes,2025-01-01T00:00:00Z,71.03205461837553,"New Hampshire: the largest utility's share of homes, 2025 (%)",NH 2025
+eia861_utility_sales,eia861:NJ,largest_utility_share_of_homes,2025-01-01T00:00:00Z,54.55509202428147,"New Jersey: the largest utility's share of homes, 2025 (%)",NJ 2025
+eia861_utility_sales,eia861:NM,largest_utility_share_of_homes,2025-01-01T00:00:00Z,55.374298090091855,"New Mexico: the largest utility's share of homes, 2025 (%)",NM 2025
+eia861_utility_sales,eia861:NV,largest_utility_share_of_homes,2025-01-01T00:00:00Z,68.33124684281039,"Nevada: the largest utility's share of homes, 2025 (%)",NV 2025
+eia861_utility_sales,eia861:NY,largest_utility_share_of_homes,2025-01-01T00:00:00Z,41.53594292268449,"New York: the largest utility's share of homes, 2025 (%)",NY 2025
+eia861_utility_sales,eia861:OH,largest_utility_share_of_homes,2025-01-01T00:00:00Z,27.084115745759707,"Ohio: the largest utility's share of homes, 2025 (%)",OH 2025
+eia861_utility_sales,eia861:OK,largest_utility_share_of_homes,2025-01-01T00:00:00Z,39.91137306556922,"Oklahoma: the largest utility's share of homes, 2025 (%)",OK 2025
+eia861_utility_sales,eia861:OR,largest_utility_share_of_homes,2025-01-01T00:00:00Z,46.02265602369097,"Oregon: the largest utility's share of homes, 2025 (%)",OR 2025
+eia861_utility_sales,eia861:PA,largest_utility_share_of_homes,2025-01-01T00:00:00Z,33.03584277567109,"Pennsylvania: the largest utility's share of homes, 2025 (%)",PA 2025
+eia861_utility_sales,eia861:RI,largest_utility_share_of_homes,2025-01-01T00:00:00Z,97.8592344675425,"Rhode Island: the largest utility's share of homes, 2025 (%)",RI 2025
+eia861_utility_sales,eia861:SC,largest_utility_share_of_homes,2025-01-01T00:00:00Z,27.82689265148474,"South Carolina: the largest utility's share of homes, 2025 (%)",SC 2025
+eia861_utility_sales,eia861:SD,largest_utility_share_of_homes,2025-01-01T00:00:00Z,26.00117663631166,"South Dakota: the largest utility's share of homes, 2025 (%)",SD 2025
+eia861_utility_sales,eia861:TN,largest_utility_share_of_homes,2025-01-01T00:00:00Z,13.277378529745551,"Tennessee: the largest utility's share of homes, 2025 (%)",TN 2025
+eia861_utility_sales,eia861:TX,largest_utility_share_of_homes,2025-01-01T00:00:00Z,12.188219592205552,"Texas: the largest utility's share of homes, 2025 (%)",TX 2025
+eia861_utility_sales,eia861:UT,largest_utility_share_of_homes,2025-01-01T00:00:00Z,79.52443087629459,"Utah: the largest utility's share of homes, 2025 (%)",UT 2025
+eia861_utility_sales,eia861:VA,largest_utility_share_of_homes,2025-01-01T00:00:00Z,66.51513992638026,"Virginia: the largest utility's share of homes, 2025 (%)",VA 2025
+eia861_utility_sales,eia861:VT,largest_utility_share_of_homes,2025-01-01T00:00:00Z,79.43678774369761,"Vermont: the largest utility's share of homes, 2025 (%)",VT 2025
+eia861_utility_sales,eia861:WA,largest_utility_share_of_homes,2025-01-01T00:00:00Z,33.00845104437979,"Washington: the largest utility's share of homes, 2025 (%)",WA 2025
+eia861_utility_sales,eia861:WI,largest_utility_share_of_homes,2025-01-01T00:00:00Z,39.04445011331581,"Wisconsin: the largest utility's share of homes, 2025 (%)",WI 2025
+eia861_utility_sales,eia861:WV,largest_utility_share_of_homes,2025-01-01T00:00:00Z,40.53995118703203,"West Virginia: the largest utility's share of homes, 2025 (%)",WV 2025
+eia861_utility_sales,eia861:WY,largest_utility_share_of_homes,2025-01-01T00:00:00Z,46.95713844227676,"Wyoming: the largest utility's share of homes, 2025 (%)",WY 2025

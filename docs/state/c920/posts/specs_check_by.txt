@@ -1,0 +1,86 @@
+ok   hq tie: 2018 has 14 days: said 14, figure 14
+ok   hq tie: 2018 days into New England as route 1: said 14, figure 14
+ok   hq tie: 2018 mean of the days as route 1: said 1659.5, figure 1659.4999999999998
+ok   hq tie: 2018 the year's row as route 1: said 1659.4999999999998, figure 1659.4999999999998
+ok   hq tie: 2018 New Brunswick's row as route 1: said 144.91071428571425, figure 144.91071428571425
+ok   hq tie: 2019 has 14 days: said 14, figure 14
+ok   hq tie: 2019 days into New England as route 1: said 14, figure 14
+ok   hq tie: 2019 mean of the days as route 1: said 1607.482142857143, figure 1607.482142857143
+ok   hq tie: 2019 the year's row as route 1: said 1607.482142857143, figure 1607.482142857143
+ok   hq tie: 2019 New Brunswick's row as route 1: said 319.3095238095238, figure 319.3095238095238
+ok   hq tie: 2020 has 14 days: said 14, figure 14
+ok   hq tie: 2020 days into New England as route 1: said 14, figure 14
+ok   hq tie: 2020 mean of the days as route 1: said 1551.732142857143, figure 1551.7321428571427
+ok   hq tie: 2020 the year's row as route 1: said 1551.7321428571427, figure 1551.7321428571427
+ok   hq tie: 2020 New Brunswick's row as route 1: said 481.62499999999994, figure 481.62499999999994
+ok   hq tie: 2021 has 14 days: said 14, figure 14
+ok   hq tie: 2021 days into New England as route 1: said 14, figure 14
+ok   hq tie: 2021 mean of the days as route 1: said 1527.610119047619, figure 1527.610119047619
+ok   hq tie: 2021 the year's row as route 1: said 1527.610119047619, figure 1527.610119047619
+ok   hq tie: 2021 New Brunswick's row as route 1: said 158.65178571428572, figure 158.65178571428572
+ok   hq tie: 2022 has 14 days: said 14, figure 14
+ok   hq tie: 2022 days into New England as route 1: said 14, figure 14
+ok   hq tie: 2022 mean of the days as route 1: said 1796.467261904762, figure 1796.467261904762
+ok   hq tie: 2022 the year's row as route 1: said 1796.467261904762, figure 1796.467261904762
+ok   hq tie: 2022 New Brunswick's row as route 1: said 477.6755952380953, figure 477.6755952380953
+ok   hq tie: 2023 has 14 days: said 14, figure 14
+ok   hq tie: 2023 days into New England as route 1: said 14, figure 14
+ok   hq tie: 2023 mean of the days as route 1: said 1263.5863095238094, figure 1263.5863095238096
+ok   hq tie: 2023 the year's row as route 1: said 1263.5863095238096, figure 1263.5863095238096
+ok   hq tie: 2023 New Brunswick's row as route 1: said 237.67559523809524, figure 237.67559523809524
+ok   hq tie: 2024 has 14 days: said 14, figure 14
+ok   hq tie: 2024 days into New England as route 1: said 14, figure 14
+ok   hq tie: 2024 mean of the days as route 1: said 1458.5684523809523, figure 1458.5684523809523
+ok   hq tie: 2024 the year's row as route 1: said 1458.5684523809523, figure 1458.5684523809523
+ok   hq tie: 2024 New Brunswick's row as route 1: said -58.130952380952365, figure -58.130952380952365
+ok   hq tie: 2025 has 14 days: said 14, figure 14
+ok   hq tie: 2025 days into New England as route 1: said 7, figure 7
+ok   hq tie: 2025 mean of the days as route 1: said -111.86607142857143, figure -111.86607142857144
+ok   hq tie: 2025 the year's row as route 1: said -111.86607142857144, figure -111.86607142857144
+ok   hq tie: 2025 New Brunswick's row as route 1: said -125.44642857142856, figure -125.44642857142856
+ok   hq tie: 2026 has 14 days: said 14, figure 14
+ok   hq tie: 2026 days into New England as route 1: said 9, figure 9
+ok   hq tie: 2026 mean of the days as route 1: said 47.580357142857146, figure 47.580357142857146
+ok   hq tie: 2026 the year's row as route 1: said 47.580357142857146, figure 47.580357142857146
+ok   hq tie: 2026 New Brunswick's row as route 1: said 137.8095238095238, figure 137.8095238095238
+ok   hq tie: said: 48 MW in for 2026; 1,264 to 1,796 in 2018 to 2024; 112 out in 2025; New Brunswick 138 in for 2026; 9 and 7 days in, 14 every year before: said (48.0, 1264.0, 1796.0, 112.0, 138.0, 9, 7, [14]), figure (48.0, 1264.0, 1796.0, 112.0, 138.0, 9, 7, [14])
+ok   hq tie: said: the bars' years and days: said [('2018', '14'), ('2019', '14'), ('2020', '14'), ('2021', '14'), ('2022', '14'), ('2023', '14'), ('2024', '14'), ('2025', '7'), ('2026', '9')], figure [('2018', '14'), ('2019', '14'), ('2020', '14'), ('2021', '14'), ('2022', '14'), ('2023', '14'), ('2024', '14'), ('2025', '7'), ('2026', '9')]
+ok   hq tie: said: the bars' names: said ['on average 1,659 MW in', 'on average 1,607 MW in', 'on average 1,552 MW in', 'on average 1,528 MW in', 'on average 1,796 MW in', 'on average 1,264 MW in', 'on average 1,459 MW in', 'on average 112 MW out', 'on average 48 MW in'], figure ['on average 1,659 MW in', 'on average 1,607 MW in', 'on average 1,552 MW in', 'on average 1,528 MW in', 'on average 1,796 MW in', 'on average 1,264 MW in', 'on average 1,459 MW in', 'on average 112 MW out', 'on average 48 MW in']
+ok   esr: esr_class_under_2h months as route 1: said 7, figure 7
+ok   esr: esr_class_under_2h per MW as route 1: said 7680.550226286696, figure 7680.550226286696
+ok   esr: esr_class_under_2h mean MW as route 1: said 7784.057142857143, figure 7784.057142857143
+ok   esr: esr_class_under_2h the months' per MW summed as route 1: said 7673.233022980649, figure 7673.233
+ok   esr: esr_class_2_to_4h months as route 1: said 7, figure 7
+ok   esr: esr_class_2_to_4h per MW as route 1: said 10732.595464420783, figure 10732.595464420781
+ok   esr: esr_class_2_to_4h mean MW as route 1: said 11184.9, figure 11184.9
+ok   esr: esr_class_2_to_4h the months' per MW summed as route 1: said 10663.229798790166, figure 10663.2298
+ok   esr: esr_fleet months as route 1: said 7, figure 7
+ok   esr: esr_fleet per MW as route 1: said 9125.561904277854, figure 9125.561904277853
+ok   esr: esr_fleet mean MW as route 1: said 19956.27142857143, figure 19956.27142857143
+ok   esr: esr_fleet the months' per MW summed as route 1: said 9062.608931545841, figure 9062.609
+ok   esr: esr_class_4h_and_over months as route 1: said 7, figure 7
+ok   esr: esr_class_4h_and_over per MW as route 1: said 4956.350628950304, figure 4956.350628950304
+ok   esr: esr_class_4h_and_over mean MW as route 1: said 461.0857142857143, figure 461.0857142857143
+ok   esr: esr_class_4h_and_over the months' per MW summed as route 1: said 3224.9340552635445, figure 3224.9341
+ok   esr: said: $10,733 for 2 to 4 hours, 40% more than $7,681 under 2 hours; fleet $9,126 over about 20 GW: said (10733.0, 40.0, 7681.0, 9126.0, 20.0), figure (10733.0, 40.0, 7681.0, 9126.0, 20.0)
+ok   esr: said: the bars: said [('Under 2 hours', '$7,681'), ('2 to 4 hours', '$10,733'), ('Whole fleet', '$9,126')], figure [('Under 2 hours', '$7,681'), ('2 to 4 hours', '$10,733'), ('Whole fleet', '$9,126')]
+ok   esr: said: every month's per MW is above zero and below $3,000: said (True, True), figure (True, True)
+ok   products: MNGUPUS1 2019 barrels a day as route 1: said 3103.7924528301887, figure 3103.7924528301887
+ok   products: MNGUPUS1 2020 barrels a day as route 1: said 3100.605633802817, figure 3100.605633802817
+ok   products: MNGUPUS1 2021 barrels a day as route 1: said 3369.617924528302, figure 3369.617924528302
+ok   products: MNGUPUS1 2022 barrels a day as route 1: said 3453.8490566037735, figure 3453.8490566037735
+ok   products: MNGUPUS1 2023 barrels a day as route 1: said 3429.0235849056603, figure 3429.0235849056603
+ok   products: MNGUPUS1 2024 barrels a day as route 1: said 3601.629107981221, figure 3601.629107981221
+ok   products: MNGUPUS1 2025 barrels a day as route 1: said 3859.3207547169814, figure 3859.3207547169814
+ok   products: MNGUPUS1 2026 barrels a day as route 1: said 3920.448113207547, figure 3920.448113207547
+ok   products: MGFUPUS1 2019 barrels a day as route 1: said 9312.292452830188, figure 9312.292452830188
+ok   products: MGFUPUS1 2020 barrels a day as route 1: said 7906.892018779343, figure 7906.892018779343
+ok   products: MGFUPUS1 2021 barrels a day as route 1: said 8676.297169811322, figure 8676.297169811322
+ok   products: MGFUPUS1 2022 barrels a day as route 1: said 8789.372641509433, figure 8789.372641509433
+ok   products: MGFUPUS1 2023 barrels a day as route 1: said 8919.731132075472, figure 8919.731132075472
+ok   products: MGFUPUS1 2024 barrels a day as route 1: said 8953.953051643193, figure 8953.953051643193
+ok   products: MGFUPUS1 2025 barrels a day as route 1: said 8920.41037735849, figure 8920.41037735849
+ok   products: MGFUPUS1 2026 barrels a day as route 1: said 8766.533018867925, figure 8766.533018867925
+ok   products: ethane's share of 2021 as route 1: said 52.546024191570226, figure 52.546024191570226
+ok   products: said: gas liquids 3.92 million, 817,000 more than 2019; gasoline down 546,000 to 8.77 million; ethane 52.5% in 2021: said (3.92, 817.0, 546.0, 8.77, 52.5, 2021), figure (3.92, 817.0, 546.0, 8.77, 52.5, 2021)
+ok   products: said: the bars: said [('2019', '3.10'), ('2020', '3.10'), ('2021', '3.37'), ('2022', '3.45'), ('2023', '3.43'), ('2024', '3.60'), ('2025', '3.86'), ('2026', '3.92')], figure [('2019', '3.10'), ('2020', '3.10'), ('2021', '3.37'), ('2022', '3.45'), ('2023', '3.43'), ('2024', '3.60'), ('2025', '3.86'), ('2026', '3.92')]

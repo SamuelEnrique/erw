@@ -4367,3 +4367,72 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y74.md`. The round is 
   - q1471 (no engineer); q1470 (no investor);
   - q1480 and q1461 (no reader stopped).
 - **Not sent to the panel:** q1464, q1465, q1466, q1468, q1472, q1473, q1474, q1475, q1477, q1478 and q1479 (above).
+
+## Part BY: the 20 answers (q1481 to q1500)
+
+- **Answers:** questions in `questions_by.md`, written before any figure of their tables was opened, each table's variables and span listed first; answers in `answers/q1481` to `q1500` (CSV, Python, Stata), `answersBY.json`, built by `build_by.py`.
+- **Route 2:** `count_csv_by.py`, written and committed before route 1's code: 434 figures at first, 436 after round Y75's checks (ethane's share of the gas liquids in 2021), 461 with the specs' series (Hydro-Quebec's days, gas liquids and gasoline each year); 0 differ.
+- **Columns that would have misled, mended before any reader:** CAISO's spinning reserve price for its system region is $0 nearly every hour, so q1484 sums the two regions; ERCOT's ORDC adders ended on 4 December 2025, so q1483's 2026 figure is the adder that followed.
+- **Names from the tables:** balancing authorities by EIA-930's own names (`ba_boundaries`), not glosses.
+- **Scored for round Y75:** q1482, q1481, q1485, q1491, q1489, q1497, q1495, q1492 and q1498.
+- **Not sent:** q1483 and q1484 (small, mostly a change of rules); q1486 (lacks CAISO's November 2026 and ERCOT's November 2018); q1487 (the ERW's estimate over two and a half months); q1488 (led by small municipal authorities); q1490 (each year's cents); q1493 and q1494 (well known); q1496 (ends in May 2025); q1499 (boilers, not capacity); q1500 (depends on how EIA-861's parts are read).
+
+## Round Y75: three kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y75.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. Three meet the trade rule and all three are kept after their faults were checked and mended. T6 (energy spending for each resident) passed R4 in every draw, but no professional stopped and every reader called "per resident" misleading. Specs: `docs/state/c920/posts/build_specs_by.py` (6 specs, 86 checks, 0 differ). The next finding number is Y89.
+
+### Y86 (q1482): New England's power from Hydro-Quebec, December
+
+- **The one sentence:** From 1 to 14 December 2026 the tie with Hydro-Quebec carried 48 MW into New England on average, against between 1,264 and 1,796 MW in every year from 2018 to 2024; in 2025 it carried 112 MW the other way.
+- **The one number:** 48 MW, against at least 1,264.
+- **The numbers:**
+  - Hydro-Quebec's tie, 1 to 14 December: 1,796 MW (2022), 1,264 MW (2023), 1,459 MW (2024), 112 MW out (2025), 48 MW in (2026).
+  - New Brunswick's tie: between 58 MW out (2024) and 482 MW in (2020); 125 MW out in 2025, 138 MW in for 2026.
+  - All of Canada's ties together (EIA-930's region pair, hourly): 1,807 MW (2018), 1,922, 2,041, 1,678, 2,279 (2022), 1,496, 1,373 (2024), 245 MW out (2025), 177 MW in (2026); every year 336 hours.
+- **What the readers got right:** a total over the ties hides which did what (the fall is Hydro-Quebec's tie); no cause is given (none is in the tables).
+- **Why now:** December so far; the tables run to 14 December 2026.
+- **Source line:** "Source: U.S. EIA, Hourly Electric Grid Monitor (EIA-930), ISO New England's interchange with Hydro-Quebec and New Brunswick; via ERW (interchange_pair_daily, eia930_region_pair_hourly)."
+- **Be careful about:** only ISO New England reports these ties (Canadian authorities do not file EIA-930); the two ties summed differ from the hourly region pair by 3 to 27 MW a year; UTC days; no cause given.
+- **Two charts:**
+  - `ne_hq_tie_days_bars`: the days of 1 to 14 December on which power flowed from Hydro-Quebec into New England, each year from 2018 to 2026 (14 every year to 2024, 7 in 2025, 9 in 2026).
+  - `ne_hq_canada_ties_run`: the mean flow on each tie, 1 to 14 December, each year from 2018 to 2026 (below zero, out).
+
+### Y87 (q1498): ERCOT's battery revenue per MW, by duration
+
+- **The one sentence:** In the seven months from February to August 2026 together, ERCOT's batteries of 2 to 4 hours took in $10,733 per MW of power in Texas's markets, 40% more than the $7,681 of those under 2 hours.
+- **The one number:** $10,733 per MW, February to August.
+- **The numbers:**
+  - Under 2 hours $7,681 per MW (7,784 MW on average, 184 resources in August); 2 to 4 hours $10,733 (11,185 MW, 129); 4 hours and over $4,956 (461 MW, 6); the fleet $9,126 (19,956 MW, 339).
+  - Seven months held for every class.
+- **What the readers got right:** the figure is the seven months together, which the post did not say; per MW is not per MWh (the table gives no MWh: a class is a floor on the hours a battery was seen to hold); hub prices are not what any battery was paid.
+- **Why now:** the newest months of ERCOT's 60-day disclosures; the year's end is when storage revenue cases are set.
+- **Source line:** "Source: ERCOT, 60-day disclosure reports (energy storage resources); the ERW's sums, real-time energy at the hub average's price; via ERW (ercot_storage_rt_monthly)."
+- **Be careful about:** not what any battery was paid (contracts outside the market and most settlement charges left out); a class is a floor on hours; the 4-hour class holds 6 resources; 2026 to 27 August.
+- **Two charts:**
+  - `ercot_esr_class_per_mw_bars`: revenue per MW, February to August 2026 together: under 2 hours, 2 to 4 hours and the fleet (the 4-hour class, 6 batteries, left out and said).
+  - `ercot_esr_class_month_run`: revenue per MW each month, under 2 hours and 2 to 4 hours, February to August 2026.
+
+### Y88 (q1495): gas liquids up, gasoline down, against 2019
+
+- **The one sentence:** From January to July 2026 America's product supplied of hydrocarbon gas liquids was 3.92 million barrels a day, 817,000 more than in 2019, while finished motor gasoline fell 546,000 barrels a day to 8.77 million.
+- **The one number:** +817,000 barrels a day.
+- **The numbers:**
+  - January to July, thousand barrels a day, 2019 to 2026: gas liquids 3,104 to 3,920 (+817); finished motor gasoline 9,312 to 8,767 (-546); distillate 4,134 to 3,866 (-269); residual fuel 265 to 333 (+69); asphalt 321 to 351 (+30); jet fuel 1,732 to 1,741 (+8).
+  - All products 20.46 million to 20.62 million barrels a day; 6 of the 16 rose.
+  - In 2021, the newest year the table splits them, ethane was 52.5% of the gas liquids supplied (49.0% in 2019).
+- **What the readers got right:** product supplied is not fuel burned, and much of the gas liquids is ethane; the post now uses EIA's term and gives ethane's 2021 share with its year.
+- **Why now:** 2026's months to July; the year's end is when demand is summed up.
+- **Source line:** "Source: U.S. EIA, Petroleum Supply Monthly, product supplied; via ERW (eia_product_supplied_monthly)."
+- **Be careful about:** product supplied, EIA's measure, not end use; which part of 2026's rise is ethane the table cannot say; January to July only.
+- **Two charts:**
+  - `hgl_janjul_bars`: gas liquids, million barrels a day, January to July, each year from 2019 to 2026.
+  - `hgl_gasoline_janjul_run`: gas liquids and finished motor gasoline, January to July, each year from 2019 to 2026.
+
+### Dead in Part BY
+
+- **Failed the panel:**
+  - q1481 (every professional stopped, one pass-on; FPL's rise is 2026's alone, the weather not checked);
+  - q1485 (no pass-on; a share of CO2 read as a share of generation);
+  - q1491 (passed R4 in every draw, no professional; "per resident" read as a household's);
+  - q1489 (one engineer; the list checked and right); q1497 (one engineer); q1492 (no reader stopped).
+- **Not sent to the panel:** q1483, q1484, q1486, q1487, q1488, q1490, q1493, q1494, q1496, q1499 and q1500 (above).

@@ -59,7 +59,26 @@ class ResearchFirstVisit(unittest.TestCase):
         self.assertNotIn("from 17 to 17", g)
         self.assertNotIn("from 6 to 6", g)
         self.assertIn("the median peak hour stayed at 17, the most common peak hour at 6", g)
-        self.assertIn("the median peak hour went from 15 to 16, the most common peak hour stayed at 17", g)
+        # chain 900 (session 21037, Samuel's word of 17 December 2026): SPP's sentence set its one full year (2025)
+        # against 2026 to date, whose median peak hour moves as days come in: 16 on 5 December, 15 on 16 December. The
+        # sentence followed its numbers; the pin of "from 15 to 16" did not. So every grid's sentence is held to its
+        # own numbers by FR17's rule (an hour that did not change has stayed), where only full years stay pinned above.
+        pg = card("peak_hour_grids")
+        n = pg["numbers"]
+        for grid, words in pg["grid_words"].items():
+            fy = n.get(f"{grid}_full_years")
+            if fy is None:
+                continue
+            ta, tb = ("full0", "full1") if fy >= 2 else ("full1", "this") if fy == 1 and n.get(f"{grid}_this_year") is not None else ("first", "this")
+            m0, m1 = (f"{n[f'{grid}_{t}_median_hour']:,.0f}" for t in (ta, tb))
+            c0, c1 = (f"{n[f'{grid}_{t}_modal_hour']:,.0f}" for t in (ta, tb))
+            med = f"stayed at {m0}" if m0 == m1 else f"went from {m0} to {m1}"
+            if c0 == c1:
+                mod = f"at {c0}" if m0 == m1 else f"stayed at {c0}"
+            else:
+                mod = f"went from {c0} to {c1}" if m0 == m1 else f"from {c0} to {c1}"
+            self.assertIn(f"the median peak hour {med}, the most common peak hour {mod},", words["in_words"], grid)
+            self.assertIn(f"the median peak hour {med}, the most common peak hour {mod},", g, grid)
         self.assertIn('"axis_note": "One timeline for every grid; a year with fewer than 300 days is drawn as held (hover gives its days). '
                       'Left axis: one shared scale. Right axis (solar MW): one shared scale."', src("site", "data", "findings", "peak_hour_grids.json"))
         self.assertEqual(card("impact_study")["title"], "WINTER STORM URI: ERCOT AGAINST A CONTROL")
