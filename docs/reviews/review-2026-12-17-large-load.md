@@ -41,7 +41,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 - **C940-357, eye read 133 (table138, seed 94133; `runs/c940/eye133/`), both sides read blind (`close.out`): no change.**
   - Kept, first pass: 59 of 60 as settled. The difference was this pass's: CMS's "~100 MWb signed in 2025" on the new-load chart of 27 October 2026, whose values with no label in the text are read by the words nearest them (listed). After the full read: 43 right, 13 Known limits, 4 not sure (Q4 4).
-  - Dropped, read blind: 60 of 60 as settled, all 60 right. One worth naming: AES's 10-K/A table "(ESA/CSA) MW | 15% | 1810.0MW | 1945.0MW | 107% |", a target and a result of agreements signed, not load.
+  - Dropped, read blind: 59 of 60 as settled. The difference was this pass's: ConEd's list of commercial customers of 5 November 2026, whose Etihad Park "6 to 50 MW" is left out for no load word, a listed kind the blind read called right. After the full read: 59 right, 1 Known limit. (This line first said 60 of 60, written before `close.out` was read; `close_eye.py` now takes a dropped difference as `DN=NOTE` and stops on one it is not given.) One worth naming: AES's 10-K/A table "(ESA/CSA) MW | 15% | 1810.0MW | 1945.0MW | 107% |", a target and a result of agreements signed, not load.
   - Settled, unchanged: 751 rows; dropped, 607 sentences in 6,256 reads.
 
 ## 22:13 UTC
