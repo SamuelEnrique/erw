@@ -38,6 +38,10 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 16:45 UTC
 
+- **C940-196, service year against its words (table115): 332 rows with date words, all as they should be; no change.** 329 take the year their words give. 2 have none: FirstEnergy's chart of 30 July 2025, "beyond 2029F" (6,115 and 11,130 MW), an open end, not a year. 1 lies before its filing and is not in service: Oncor's slide of 2 April 2024, "in 2023" for its 2.6 GW (Known limits, C940-54). The other 642 rows give no date.
+
+## 16:45 UTC
+
 - **C940-195, grid against state (`runs/c940/grid_state.py`, table115): 658 of 659 rows with both agree with EIA-861; no change.** For each row with a state and a grid, a company of its parent is in that state with that balancing authority. The one that is not: Dominion's copy of the joint deck's "8 GW at Florida Power & Light Co" (FL, FPL), a figure at another parent's company, named to the company it is at (mend 64).
 
 ## 16:44 UTC
