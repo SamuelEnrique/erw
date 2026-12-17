@@ -311,6 +311,7 @@ def q1111():
     put("q1111", "oldest_year", o); put("q1111", "oldest_units", len(old))
     put("q1111", "oldest_names", "; ".join(r["name"] for r in old)); put("q1111", "oldest_owner", old[0]["plant_owner"])
     put("q1111", "oldest_mw", sum(float(r["capacity_mw"] or 0) for r in old))
+    put("q1111", "oldest_county_fips", old[0]["county_fips"])
     c = [r for r in u if int(float(r["first_year"])) <= 1926]
     put("q1111", "units_1926_or_before", len(c)); put("q1111", "mw_1926_or_before", sum(float(r["capacity_mw"] or 0) for r in c))
     put("q1111", "units_with_year", len(u)); put("q1111", "units", sum(1 for _ in rows("ornl_eha_hydropower_units")))

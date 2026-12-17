@@ -1,0 +1,13 @@
+# Chain 920, q1112: Which state has the most gas power capacity older than 50 years, in EPA's list of units of 2025?
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:38:59Z
+# Careful: EPA's National Electric Energy Data System (NEEDS) for its 2025 reference case, the active units whose fuels include natural gas, capacity MW as NEEDS gives it. Older than 50 years means on line in 1975 or before.
+# epa_needs_units: Retrieved: 20261024T020406Z (UTC) by warehouse/connectors/epa_needs.py; the workbook retrieved 2026-10-24T01:59:08Z
+# epa_needs_units: Source: epa:needs_2025_reference_case U.S. Environmental Protection Agency, National Electric Energy Data System (NEEDS) for the 2025 Reference Case, https://www.epa.gov/power-sector-modeling/national-electric-energy-data-system-needs
+# epa_needs_units: File holds 38030 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+epa_needs_units,epa_needs:TX,"capacity_mw, gas, on line 1975 or before",2025-12-15T00:00:00Z,11817.4,MW by state,TX
+epa_needs_units,epa_needs:TX,"capacity_mw, gas, all",2025-12-15T00:00:00Z,65561.7,"MW by state, all gas",TX
+epa_needs_units,epa_needs:NY,"capacity_mw, gas, on line 1975 or before",2025-12-15T00:00:00Z,9439.4,MW by state,NY
+epa_needs_units,epa_needs:NY,"capacity_mw, gas, all",2025-12-15T00:00:00Z,21671.7,"MW by state, all gas",NY
+epa_needs_units,epa_needs:FL,"capacity_mw, gas, on line 1975 or before",2025-12-15T00:00:00Z,4505.7,MW by state,FL
+epa_needs_units,epa_needs:FL,"capacity_mw, gas, all",2025-12-15T00:00:00Z,49259.9,"MW by state, all gas",FL

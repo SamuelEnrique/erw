@@ -1,0 +1,12 @@
+# Chain 920, q1106: How much reserve power did Texas's grid buy on average each hour from 3 September to 12 October 2026, by service?
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:38:59Z
+# Careful: ERCOT's day-ahead ancillary service plan (MW each hour, report NP4-33-CD), 3 September to 12 October 2026 in Central time: ECRS (ERCOT contingency reserve), NSPIN (non-spinning reserve), RRS (responsive reserve), REGUP and REGDN (regulation). The plan is the quantity ERCOT procures, not a price.
+# ercot_as_quantities: Retrieved: 20261011T200229Z (UTC) by warehouse/connectors/ercot_as_quantities.py
+# ercot_as_quantities: Source: ercot:np4-33-cd ERCOT, DAM Ancillary Service Plan, NP4-33-CD (https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=12316)
+# ercot_as_quantities: File holds 4800 rows, 2026-09-03T05:00:00Z to 2026-10-13T04:00:00Z. This run wrote 3840 rows: 960 new, 2880 replacing earlier rows with the same (entity, variable, ts_utc); 960 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+ercot_as_quantities,ercot:ECRS,"quantity_mw_plan, mean",2026-09-03T05:00:00Z,1676.125,"mean MW each hour, 3 September to 12 October 2026",ECRS
+ercot_as_quantities,ercot:NSPIN,"quantity_mw_plan, mean",2026-09-03T05:00:00Z,2553.925,"mean MW each hour, 3 September to 12 October 2026",NSPIN
+ercot_as_quantities,ercot:REGDN,"quantity_mw_plan, mean",2026-09-03T05:00:00Z,450.99583333333334,"mean MW each hour, 3 September to 12 October 2026",REGDN
+ercot_as_quantities,ercot:REGUP,"quantity_mw_plan, mean",2026-09-03T05:00:00Z,477.19166666666666,"mean MW each hour, 3 September to 12 October 2026",REGUP
+ercot_as_quantities,ercot:RRS,"quantity_mw_plan, mean",2026-09-03T05:00:00Z,2517.4333333333334,"mean MW each hour, 3 September to 12 October 2026",RRS

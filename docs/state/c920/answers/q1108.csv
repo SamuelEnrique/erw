@@ -1,0 +1,15 @@
+# Chain 920, q1108: Which state's batteries hold the most energy, in EIA's list of October 2026, and how much of it sits beside solar?
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:38:59Z
+# Careful: Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. Batteries on EIA-860's energy storage Operable sheet, nameplate energy (MWh) and power (MW). Beside solar means at a plant that also holds a generator on EIA-860's solar Operable sheet.
+# eia860_storage_generators: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
+# eia860_storage_generators: Source: eia:eia860:energy_storage U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_4_Energy_Storage_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/
+# eia860_storage_generators: File holds 1782 rows, one snapshot; the previous file held 1782 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia860_solar_generators: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
+# eia860_solar_generators: Source: eia:eia860:solar U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_3_Solar_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/
+# eia860_solar_generators: File holds 8520 rows, one snapshot; the previous file held 8520 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia860_storage_generators,eia860_storage:CA,"nameplate energy, batteries",2025-12-31T00:00:00Z,50619.3,MWh by state,CA
+eia860_storage_generators,eia860_storage:TX,"nameplate energy, batteries",2025-12-31T00:00:00Z,21778.8,MWh by state,TX
+eia860_storage_generators,eia860_storage:AZ,"nameplate energy, batteries",2025-12-31T00:00:00Z,18901.6,MWh by state,AZ
+eia860_storage_generators,eia860_storage:US,"nameplate energy, batteries",2025-12-31T00:00:00Z,121044.90000000001,"MWh, US",US
+eia860_storage_generators,eia860_storage:US,"nameplate energy, batteries at plants with solar",2025-12-31T00:00:00Z,47167.100000000006,MWh at plants also holding solar,US

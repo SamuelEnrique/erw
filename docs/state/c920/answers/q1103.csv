@@ -1,0 +1,15 @@
+# Chain 920, q1103: What was the coldest hour recorded at the airport stations the grids are measured by from 1 January to 6 November 2026, and where, against the coldest of each year since 2019?
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:38:59Z
+# Careful: NOAA's hourly temperature (F, ISD-Lite and LCD) at the airport stations the ERW weights each grid's weather by: the lowest reading of 1 January to 6 November (UTC) of each year from 2019. 2026 ends on 6 November because the table's last day may be partial.
+# noaa_station_weather_hourly: Retrieved: 20261215T045043Z (UTC) by warehouse/connectors/noaa_grid_weather.py
+# noaa_station_weather_hourly: Source: noaa:isd_lite NOAA National Centers for Environmental Information, Integrated Surface Database, ISD-Lite, https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_station_weather_hourly: Source: noaa:lcd_v2 NOAA National Centers for Environmental Information, Local Climatological Data version 2, https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+table,entity,variable,ts_utc,value,role,label
+noaa_station_weather_hourly,noaa:USW00014922,"temperature_f, lowest",2019-01-30T13:00:00Z,-27.94,the lowest hour of 1 January to 6 November (F),2019 MSP
+noaa_station_weather_hourly,noaa:USW00014922,"temperature_f, lowest",2020-02-14T12:00:00Z,-11.02,the lowest hour of 1 January to 6 November (F),2020 MSP
+noaa_station_weather_hourly,noaa:USW00014942,"temperature_f, lowest",2021-02-16T13:00:00Z,-22.0,the lowest hour of 1 January to 6 November (F),2021 OMA
+noaa_station_weather_hourly,noaa:USW00014922,"temperature_f, lowest",2022-01-07T13:00:00Z,-16.96,the lowest hour of 1 January to 6 November (F),2022 MSP
+noaa_station_weather_hourly,noaa:USW00094746,"temperature_f, lowest",2023-02-04T09:00:00Z,-13.0,the lowest hour of 1 January to 6 November (F),2023 ORH
+noaa_station_weather_hourly,noaa:USW00014942,"temperature_f, lowest",2024-01-14T10:00:00Z,-16.06,the lowest hour of 1 January to 6 November (F),2024 OMA
+noaa_station_weather_hourly,noaa:USW00014922,"temperature_f, lowest",2025-01-21T07:00:00Z,-18.94,the lowest hour of 1 January to 6 November (F),2025 MSP
+noaa_station_weather_hourly,noaa:USW00014922,"temperature_f, lowest",2026-01-23T10:00:00Z,-20.92,the lowest hour of 1 January to 6 November (F),2026 MSP

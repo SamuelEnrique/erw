@@ -1,0 +1,813 @@
+{
+ "built": "2026-12-17T00:38:59Z",
+ "tables": {
+  "gfz_kp_index_3h": [
+   "# Retrieved: 20261023T233741Z (UTC) by warehouse/connectors/gfz_kp_index.py; the file retrieved 2026-10-23T23:17:02Z",
+   "# Source: gfz:kp_ap_since_1932 GFZ Potsdam, Kp_ap_since_1932.txt, https://kp.gfz-potsdam.de/fileadmin/files_for_gfz_cms/Kp_ap_since_1932.txt (listed on https://kp.gfz-potsdam.de/en/data)",
+   "# File holds 277032 rows, one snapshot; the previous file held 277032 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_uscrn_solar_monthly": [
+   "# Retrieved: 20261023T225951Z (UTC) by warehouse/connectors/noaa_uscrn.py; the latest file retrieved 2026-10-23T21:31:03Z",
+   "# Source: noaa:uscrn_monthly01 National Oceanic and Atmospheric Administration, National Centers for Environmental Information, U.S. Climate Reference Network, monthly01 product, https://www.ncei.noaa.gov/pub/data/uscrn/products/monthly01/",
+   "# File holds 2025 rows, one snapshot; the previous file held 2025 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "noaa_station_weather_hourly": [
+   "# Retrieved: 20261215T045043Z (UTC) by warehouse/connectors/noaa_grid_weather.py",
+   "# Source: noaa:isd_lite NOAA National Centers for Environmental Information, Integrated Surface Database, ISD-Lite, https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database",
+   "# Source: noaa:lcd_v2 NOAA National Centers for Environmental Information, Local Climatological Data version 2, https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data",
+   "# File holds 4826489 rows, 2019-01-01T00:00:00Z to 2026-12-07T19:00:00Z. This run wrote 4826489 rows: 4826489 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_crude_tank_farm_stocks_monthly": [
+   "# Retrieved: 20261024T052216Z (UTC) by warehouse/connectors/eia_crude_tank_farm_stocks.py; 0 requests of 10",
+   "# Source: eia:petroleum/stoc/cu U.S. Energy Information Administration, Petroleum Supply Monthly, crude oil stocks at tank farms and pipelines (API v2, route petroleum/stoc/cu), https://api.eia.gov/v2/petroleum/stoc/cu/",
+   "# File holds 3553 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "spp_as_prices": [
+   "# Retrieved: 20261004T040948Z (UTC) by warehouse/connectors/spp_as_prices.py",
+   "# Source: spp:DA-MCP SPP, Day-Ahead Market Clearing Prices (MCP) for operating reserve, https://portal.spp.org/pages/da-mcp",
+   "# File holds 159432 rows, 2024-09-01T05:00:00Z to 2026-10-04T04:00:00Z. This run wrote 159432 rows: 159432 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ercot_as_quantities": [
+   "# Retrieved: 20261011T200229Z (UTC) by warehouse/connectors/ercot_as_quantities.py",
+   "# Source: ercot:np4-33-cd ERCOT, DAM Ancillary Service Plan, NP4-33-CD (https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=12316)",
+   "# File holds 4800 rows, 2026-09-03T05:00:00Z to 2026-10-13T04:00:00Z. This run wrote 3840 rows: 960 new, 2880 replacing earlier rows with the same (entity, variable, ts_utc); 960 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia860_multifuel_generators": [
+   "# Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:multifuel U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_5_Multifuel_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 3785 rows, one snapshot; the previous file held 3785 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860_storage_generators": [
+   "# Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:energy_storage U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_4_Energy_Storage_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 1782 rows, one snapshot; the previous file held 1782 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860_solar_generators": [
+   "# Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:solar U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_3_Solar_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 8520 rows, one snapshot; the previous file held 8520 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860_wind_generators": [
+   "# Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:wind U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_2_Wind_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 1745 rows, one snapshot; the previous file held 1745 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ornl_eha_hydropower_units": [
+   "# Retrieved: 20261023T111946Z (UTC) by warehouse/connectors/ornl_eha_units.py; the workbook retrieved 2026-10-23T11:18:37Z, last modified 2026-06-24T16:53:31Z",
+   "# Source: ornl:eha_unit M.M. Johnson, S.-C. Kao and R. Uria-Martinez, Existing Hydropower Assets (EHA) Unit Database, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/FY2026/3374522, https://hydrosource.ornl.gov/data/datasets/eha-unit-2026/",
+   "# File holds 5362 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "epa_needs_units": [
+   "# Retrieved: 20261024T020406Z (UTC) by warehouse/connectors/epa_needs.py; the workbook retrieved 2026-10-24T01:59:08Z",
+   "# Source: epa:needs_2025_reference_case U.S. Environmental Protection Agency, National Electric Energy Data System (NEEDS) for the 2025 Reference Case, https://www.epa.gov/power-sector-modeling/national-electric-energy-data-system-needs",
+   "# File holds 38030 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ornl_hydropower_pipeline": [
+   "# Retrieved: 20261023T083511Z (UTC) by warehouse/connectors/ornl_hydro_pipeline.py; the workbook retrieved 2026-10-23T08:33:21Z, last modified 2026-04-20T17:05:22Z",
+   "# Source: ornl:hydro_pipeline M.M. Johnson and R. Uria-Martinez, U.S. Hydropower Development Pipeline Data, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/HMR_PipelineFY26/3025030, https://hydrosource.ornl.gov/data/datasets/us-hydropower-development-pipeline-data-2026/",
+   "# File holds 196 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ornl_npd_potential": [
+   "# Retrieved: 20261023T113110Z (UTC) by warehouse/connectors/ornl_npd.py; the workbook retrieved 2026-10-23T11:05:59Z, last modified 2024-08-29T14:41:15Z",
+   "# Source: ornl:npd_potential Oak Ridge National Laboratory, HydroSource, U.S. Hydropower Potential from Existing Non-powered Dams (greater than 1MW), NHAAP_NPD_FY11_1MW (B. Hadjerioua, Y. Wei and S.-C. Kao, 2012, DOE/EE-0711), https://hydrosource.ornl.gov/data/datasets/us-hydropower-potential-existing-non-powered-dams-greater-1mw/",
+   "# File holds 597 rows, one snapshot; the previous file held 597 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "lbnl_solar_projects": [
+   "# Retrieved: 20261023T111104Z (UTC) by warehouse/connectors/lbnl_solar_projects.py; the data file retrieved 2026-10-23T08:30:21Z, last modified 2025-10-15T19:03:15Z",
+   "# Source: lbnl:solar_projects Lawrence Berkeley National Laboratory, Utility-Scale Solar, 2025 Data Update (October 2025), https://eta-publications.lbl.gov/publications/us-utility-scale-solar-2025-data",
+   "# File holds 1775 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "utility_service_territories": [
+   "# Retrieved: 20261022T094654Z (UTC) by warehouse/connectors/eia861_territories.py (the zip as saved by an earlier run: 2026-10-21T16:56:34Z)",
+   "# Source: eia:eia861_territory U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Service_Territory_2025.xlsx), https://www.eia.gov/electricity/data/eia861/",
+   "# File holds 11893 rows, one snapshot; the previous file held 11893 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860_emission_controls": [
+   "# Retrieved: 20261023T062130Z (UTC) by warehouse/connectors/eia860_environment.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:emission_controls U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, environmental schedules, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 5375 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860_boilers": [
+   "# Retrieved: 20261023T062130Z (UTC) by warehouse/connectors/eia860_environment.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:boilers U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, environmental schedules, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 4384 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860m_operating_generators": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
+   "# Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py",
+   "# Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "# File holds 28780 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "cer_electricity_trade": [
+   "# Retrieved: 20261023T050405Z (UTC) by warehouse/connectors/cer_electricity_trade.py (the workbook retrieved 2026-10-23T05:02:35Z)",
+   "# Source: cer:electricity_trade_summary Canada Energy Regulator, Electricity Trade Summary (compiled from the CER's monthly Commodity Statistics), https://www.cer-rec.gc.ca/en/data-analysis/energy-commodities/electricity/statistics/electricity-trade-summary/",
+   "# File holds 1136 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "statbank_moldova_electricity_monthly": [
+   "# Retrieved: 20261024T092313Z (UTC) by warehouse/connectors/statbank_moldova.py; the query answered 2026-10-24T08:30:00Z (an offline run reads that saved answer)",
+   "# Source: statbank_md:ENE010100 National Bureau of Statistics of the Republic of Moldova, StatBank, Energy resources, monthly series, https://statbank.statistica.md/PxWeb/pxweb/en/40%20Statistica%20economica/40%20Statistica%20economica__15%20ENE__serii%20lunare/ENE010100.px/",
+   "# File holds 980 rows, one snapshot; the previous file held 980 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "dosm_malaysia_electricity_monthly": [
+   "# Retrieved: 20261024T073924Z (UTC) by warehouse/connectors/dosm_malaysia_electricity.py; the files retrieved supply 2026-10-24T06:31:10Z; consumption 2026-10-24T06:31:11Z",
+   "# Source: dosm:electricity_supply_consumption Department of Statistics Malaysia, Monthly Electricity Supply and Monthly Electricity Consumption (compiled from TNB, SESB, Sarawak Energy and the Energy Commission), https://data.gov.my/data-catalogue/electricity_supply",
+   "# File holds 1224 rows, 2018-01-01T00:00:00Z to 2026-06-01T00:00:00Z. This run wrote 1224 rows: 0 new, 1224 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q1101",
+   "question": "What was the strongest geomagnetic storm from 1 January to 21 October 2026, and in how many years since 1932 was the year's strongest storm in the same days stronger?",
+   "status": "answered",
+   "sentence": "The strongest geomagnetic storm from 1 January to 21 October 2026 reached Kp 8+ (8.67), first at 21:00 UTC on 2026-01-19; in 16 of the 94 earlier years since 1932 the same days held a stronger one, 2024's Kp 9 among them, and in 16 one as strong.",
+   "figures": {
+    "max_kp_2026": 8.667,
+    "max_kp_2026_first_ts": "2026-01-19T21:00",
+    "years": 95,
+    "first_year": "1932",
+    "years_stronger_than_2026": 16,
+    "years_equal_to_2026": 16,
+    "max_kp_2024": 9.0,
+    "max_kp_2025": 8.0,
+    "strongest_year": "1938",
+    "max_kp_all": 9.0
+   },
+   "spec": [],
+   "tables": [
+    "gfz_kp_index_3h"
+   ],
+   "careful": "GFZ Potsdam's planetary Kp index, every three hours from 1932 (0 to 9, in thirds: 8.667 is 8+). For each year, the highest Kp from 1 January to 21 October (UTC).",
+   "note": ""
+  },
+  {
+   "id": "q1102",
+   "question": "Which of the climate reference stations held had its sunniest January to September in 2026, against the same months of each year it holds?",
+   "status": "answered",
+   "sentence": "None: of the 6 climate reference stations held with 2026 and five or more full January-to-September spans, not one had its sunniest in 2026; the sunniest of them, CA Stovepipe Wells 1 SW, averaged 21.0 MJ per square metre a day, the 13th sunniest of its 21 years.",
+   "figures": {
+    "stations_2026_with_5_years": 6,
+    "stations_sunniest_2026": 0,
+    "sunniest_2026_names": "",
+    "highest_2026_station": "CA Stovepipe Wells 1 SW",
+    "highest_2026_mj_m2_day": 21.012820512820515,
+    "highest_2026_station_rank": 13,
+    "highest_2026_station_sunniest_year": "2008",
+    "highest_2026_station_years": 21,
+    "stations_in_table": 8
+   },
+   "spec": [],
+   "tables": [
+    "noaa_uscrn_solar_monthly"
+   ],
+   "careful": "NOAA's US Climate Reference Network, monthly mean daily solar radiation (MJ per square metre a day): for each station and year, the mean of January to September weighted by the days of each month, years holding all nine months; stations holding 2026 and at least five such years.",
+   "note": ""
+  },
+  {
+   "id": "q1103",
+   "question": "What was the coldest hour recorded at the airport stations the grids are measured by from 1 January to 6 November 2026, and where, against the coldest of each year since 2019?",
+   "status": "answered",
+   "sentence": "The coldest hour at the grids' airport stations from 1 January to 6 November 2026 was -20.9F at MSP (Minneapolis-St Paul, MISO) at 10:00 UTC on 2026-01-23; of the 8 years since 2019 only 2019 (-27.9F) and 2021 (-22.0F) were colder in the same days.",
+   "figures": {
+    "min_f_2019": -27.94,
+    "min_f_2020": -11.02,
+    "min_f_2021": -22.0,
+    "min_f_2022": -16.96,
+    "min_f_2023": -13.0,
+    "min_f_2024": -16.06,
+    "min_f_2025": -18.94,
+    "min_f_2026": -20.92,
+    "min_2026_ts": "2026-01-23T10:00",
+    "min_2026_station": "MSP",
+    "min_2026_ba": "miso",
+    "min_2026_geo": "US-MN",
+    "rank_2026_coldest": 3,
+    "coldest_year": "2019",
+    "years": 8,
+    "min_2019_station": "MSP",
+    "min_2021_station": "OMA"
+   },
+   "spec": [],
+   "tables": [
+    "noaa_station_weather_hourly"
+   ],
+   "careful": "NOAA's hourly temperature (F, ISD-Lite and LCD) at the airport stations the ERW weights each grid's weather by: the lowest reading of 1 January to 6 November (UTC) of each year from 2019. 2026 ends on 6 November because the table's last day may be partial.",
+   "note": ""
+  },
+  {
+   "id": "q1104",
+   "question": "How much crude oil did America hold in its tank farms and pipelines at the end of July 2026, against the end of July of each year since 1981?",
+   "status": "answered",
+   "sentence": "America held 320.6 million barrels of crude in tank farms and pipelines at the end of July 2026, 2.8% less than a year before, the 11th most of the 46 Julys since 1981; July 2020 held the most, 423.6 million.",
+   "figures": {
+    "us_july_kbbl_1981": 216101.0,
+    "us_july_kbbl_1982": 194588.0,
+    "us_july_kbbl_1983": 185947.0,
+    "us_july_kbbl_1984": 196094.0,
+    "us_july_kbbl_1985": 183290.0,
+    "us_july_kbbl_1986": 193138.0,
+    "us_july_kbbl_1987": 177772.0,
+    "us_july_kbbl_1988": 205743.0,
+    "us_july_kbbl_1989": 189934.0,
+    "us_july_kbbl_1990": 226735.0,
+    "us_july_kbbl_1991": 200302.0,
+    "us_july_kbbl_1992": 195789.0,
+    "us_july_kbbl_1993": 216770.0,
+    "us_july_kbbl_1994": 186202.0,
+    "us_july_kbbl_1995": 180611.0,
+    "us_july_kbbl_1996": 177285.0,
+    "us_july_kbbl_1997": 183668.0,
+    "us_july_kbbl_1998": 205819.0,
+    "us_july_kbbl_1999": 197699.0,
+    "us_july_kbbl_2000": 158844.0,
+    "us_july_kbbl_2001": 183313.0,
+    "us_july_kbbl_2002": 175316.0,
+    "us_july_kbbl_2003": 160247.0,
+    "us_july_kbbl_2004": 175621.0,
+    "us_july_kbbl_2005": 195303.0,
+    "us_july_kbbl_2006": 211722.0,
+    "us_july_kbbl_2007": 215062.0,
+    "us_july_kbbl_2008": 179230.0,
+    "us_july_kbbl_2009": 230347.0,
+    "us_july_kbbl_2010": 238214.0,
+    "us_july_kbbl_2011": 226776.0,
+    "us_july_kbbl_2012": 248054.0,
+    "us_july_kbbl_2013": 244258.0,
+    "us_july_kbbl_2014": 241787.0,
+    "us_july_kbbl_2015": 323037.0,
+    "us_july_kbbl_2016": 385674.0,
+    "us_july_kbbl_2017": 380246.0,
+    "us_july_kbbl_2018": 307900.0,
+    "us_july_kbbl_2019": 344535.0,
+    "us_july_kbbl_2020": 423582.0,
+    "us_july_kbbl_2021": 346031.0,
+    "us_july_kbbl_2022": 329414.0,
+    "us_july_kbbl_2023": 350777.0,
+    "us_july_kbbl_2024": 334012.0,
+    "us_july_kbbl_2025": 329715.0,
+    "us_july_kbbl_2026": 320569.0,
+    "first_year": "1981",
+    "years": 46,
+    "rank_2026_high": 11,
+    "rank_2026_low": 36,
+    "highest_year": "2020",
+    "lowest_year": "2000",
+    "change_vs_2025_pct": -2.7739108017530323
+   },
+   "spec": [],
+   "tables": [
+    "eia_crude_tank_farm_stocks_monthly"
+   ],
+   "careful": "EIA's monthly US crude oil stocks at tank farms and pipelines (MCRSFUS1, thousand barrels), end of July of each year from 1981. Refinery stocks, lease stocks and the Strategic Petroleum Reserve are not in this series.",
+   "note": ""
+  },
+  {
+   "id": "q1105",
+   "question": "What did the central plains' grid (SPP) pay on average for an hour of regulation reserve in September 2026, against September 2025?",
+   "status": "answered",
+   "sentence": "SPP's day-ahead price for regulation up averaged USD 13.74 per MW-hour in September 2026, 16% above September 2025's USD 11.83; regulation down fell 39% to USD 2.16. In SPP's new region SWPW, regulation up averaged USD 27.00.",
+   "figures": {
+    "rampdn_mean_2025": 0.0,
+    "rampdn_hours_2025": 720,
+    "rampdn_mean_2026": 0.0,
+    "rampdn_hours_2026": 720,
+    "rampdn_SWPW_mean_2026": 0.0,
+    "rampdn_SWPW_hours_2026": 720,
+    "rampup_mean_2025": 1.5650890277777778,
+    "rampup_hours_2025": 720,
+    "rampup_mean_2026": 2.291068333333333,
+    "rampup_hours_2026": 720,
+    "rampup_SWPW_mean_2026": 11.025604583333333,
+    "rampup_SWPW_hours_2026": 720,
+    "regdn_mean_2025": 3.54616875,
+    "regdn_hours_2025": 720,
+    "regdn_mean_2026": 2.163517777777778,
+    "regdn_hours_2026": 720,
+    "regdn_SWPW_mean_2026": 22.448839583333335,
+    "regdn_SWPW_hours_2026": 720,
+    "regup_mean_2025": 11.82561375,
+    "regup_hours_2025": 720,
+    "regup_mean_2026": 13.743933194444445,
+    "regup_hours_2026": 720,
+    "regup_SWPW_mean_2026": 26.99610152777778,
+    "regup_SWPW_hours_2026": 720,
+    "spin_mean_2025": 4.443399722222223,
+    "spin_hours_2025": 720,
+    "spin_mean_2026": 6.314447777777778,
+    "spin_hours_2026": 720,
+    "spin_SWPW_mean_2026": 14.571110416666668,
+    "spin_SWPW_hours_2026": 720,
+    "supp_mean_2025": 0.9999343055555556,
+    "supp_hours_2025": 720,
+    "supp_mean_2026": 1.8144066666666667,
+    "supp_hours_2026": 720,
+    "supp_SWPW_mean_2026": 7.126262361111111,
+    "supp_SWPW_hours_2026": 720,
+    "uncup_mean_2025": 0.29835680555555555,
+    "uncup_hours_2025": 720,
+    "uncup_mean_2026": 0.4721873611111111,
+    "uncup_hours_2026": 720,
+    "uncup_SWPW_mean_2026": 3.5380054166666666,
+    "uncup_SWPW_hours_2026": 720,
+    "regup_change_pct": 16.221732630532127,
+    "regdn_change_pct": -38.98999370016506
+   },
+   "spec": [],
+   "tables": [
+    "spp_as_prices"
+   ],
+   "careful": "SPP's day-ahead market clearing prices for operating reserve (USD per MW of capacity held for an hour), the mean of the hours of September in Central time; the region SPP, and apart from it the region SWPW, which is in SPP's files from April 2026 (the file does not say what it stands for).",
+   "note": ""
+  },
+  {
+   "id": "q1106",
+   "question": "How much reserve power did Texas's grid buy on average each hour from 3 September to 12 October 2026, by service?",
+   "status": "answered",
+   "sentence": "From 3 September to 12 October 2026 Texas's grid planned 7,676 MW of reserves each hour on average: non-spinning reserve 2,554 MW, responsive reserve 2,517 MW, contingency reserve 1,676 MW, regulation up 477 MW and down 451 MW.",
+   "figures": {
+    "ECRS_mean_mw": 1676.125,
+    "ECRS_hours": 960,
+    "ECRS_max_mw": 2842.0,
+    "ECRS_min_mw": 808.0,
+    "NSPIN_mean_mw": 2553.925,
+    "NSPIN_hours": 960,
+    "NSPIN_max_mw": 3936.0,
+    "NSPIN_min_mw": 1670.0,
+    "REGDN_mean_mw": 450.99583333333334,
+    "REGDN_hours": 960,
+    "REGDN_max_mw": 697.0,
+    "REGDN_min_mw": 246.0,
+    "REGUP_mean_mw": 477.19166666666666,
+    "REGUP_hours": 960,
+    "REGUP_max_mw": 848.0,
+    "REGUP_min_mw": 251.0,
+    "RRS_mean_mw": 2517.4333333333334,
+    "RRS_hours": 960,
+    "RRS_max_mw": 2867.0,
+    "RRS_min_mw": 2344.0,
+    "all_services_mean_mw": 7675.670833333334,
+    "largest_service": "NSPIN"
+   },
+   "spec": [],
+   "tables": [
+    "ercot_as_quantities"
+   ],
+   "careful": "ERCOT's day-ahead ancillary service plan (MW each hour, report NP4-33-CD), 3 September to 12 October 2026 in Central time: ECRS (ERCOT contingency reserve), NSPIN (non-spinning reserve), RRS (responsive reserve), REGUP and REGDN (regulation). The plan is the quantity ERCOT procures, not a price.",
+   "note": ""
+  },
+  {
+   "id": "q1107",
+   "question": "Of the gas generators that can switch to oil, how many can switch while running, in EIA's list of October 2026, and in which state the most?",
+   "status": "answered",
+   "sentence": "In EIA-860 for 2025, 1,471 of the 1,629 gas generators that can switch to oil can do it while running, 133.8 GW of 147.1 GW (91%); Florida holds the most, 31.4 GW, more than twice New York's 13.0 GW.",
+   "figures": {
+    "refused_in_part": "EIA-860's lists held are data year 2025, read October 2026",
+    "ng_generators": 1820,
+    "ng_mw": 162097.9,
+    "switch_generators": 1629,
+    "switch_mw": 147098.8,
+    "running_generators": 1471,
+    "running_mw": 133807.0,
+    "running_share_of_switch_mw_pct": 90.9640323374494,
+    "top1_state": "FL",
+    "top1_state_mw": 31383.7,
+    "top2_state": "NY",
+    "top2_state_mw": 12977.7,
+    "top3_state": "NC",
+    "top3_state_mw": 11733.4
+   },
+   "spec": [],
+   "tables": [
+    "eia860_multifuel_generators"
+   ],
+   "careful": "Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. Generators on EIA-860's multifuel Operable sheet whose first energy source is natural gas; nameplate MW. 'Can switch' is EIA's 'switch between oil and natural gas' Y; 'while running' its 'switch when operating' Y.",
+   "note": ""
+  },
+  {
+   "id": "q1108",
+   "question": "Which state's batteries hold the most energy, in EIA's list of October 2026, and how much of it sits beside solar?",
+   "status": "answered",
+   "sentence": "In EIA-860 for 2025, California's batteries held 50.6 GWh, 42% of America's 121.0 GWh, though Texas had nearly as much power (14.1 GW against 14.9 GW); 39% of the nation's battery energy sits at plants that also hold solar.",
+   "figures": {
+    "refused_in_part": "EIA-860's lists held are data year 2025, read October 2026",
+    "batteries": 1003,
+    "us_mwh": 121044.90000000001,
+    "us_mw": 43642.6,
+    "at_solar_plants_mwh": 47167.100000000006,
+    "at_solar_plants_pct": 38.96661486770612,
+    "top1_state": "CA",
+    "top1_mwh": 50619.3,
+    "top1_mw": 14924.3,
+    "top1_share_pct": 41.818614414981546,
+    "top2_state": "TX",
+    "top2_mwh": 21778.8,
+    "top2_mw": 14109.3,
+    "top2_share_pct": 17.992331771103117,
+    "top3_state": "AZ",
+    "top3_mwh": 18901.6,
+    "top3_mw": 4950.8,
+    "top3_share_pct": 15.615362563808963
+   },
+   "spec": [],
+   "tables": [
+    "eia860_storage_generators",
+    "eia860_solar_generators"
+   ],
+   "careful": "Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. Batteries on EIA-860's energy storage Operable sheet, nameplate energy (MWh) and power (MW). Beside solar means at a plant that also holds a generator on EIA-860's solar Operable sheet.",
+   "note": ""
+  },
+  {
+   "id": "q1109",
+   "question": "Which state's wind turbines stand the tallest on average, in EIA's list of October 2026?",
+   "status": "answered",
+   "sentence": "In EIA-860 for 2025, Arizona's wind turbines stand the tallest on average of the 30 states with 100 or more, hubs at 318 feet, level with North Carolina's 317; the US mean is 266 feet, and California's 184 is the lowest.",
+   "figures": {
+    "refused_in_part": "EIA-860's lists held are data year 2025, read October 2026",
+    "us_mean_hub_ft": 265.895807704972,
+    "turbines": 75925.0,
+    "top1_state": "AZ",
+    "top1_mean_hub_ft": 318.09292452830186,
+    "top1_turbines": 424.0,
+    "top2_state": "NC",
+    "top2_mean_hub_ft": 317.08053691275165,
+    "top2_turbines": 149.0,
+    "top3_state": "MI",
+    "top3_mean_hub_ft": 310.7146284376829,
+    "top3_turbines": 1709.0,
+    "lowest_state": "CA",
+    "lowest_mean_hub_ft": 183.8427311085539,
+    "tallest_plant_hub_ft": 489.0,
+    "tallest_plant": "Priddy Wind Project",
+    "tallest_plant_state": "TX",
+    "states_100_turbines": 30
+   },
+   "spec": [],
+   "tables": [
+    "eia860_wind_generators"
+   ],
+   "careful": "Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. Onshore plants on EIA-860's wind Operable sheet: each plant's hub height (feet) weighted by its number of turbines; states with 100 turbines or more.",
+   "note": ""
+  },
+  {
+   "id": "q1110",
+   "question": "How much of America's large solar uses panels that take light on both faces, in EIA's list of October 2026, and in which state the most?",
+   "status": "answered",
+   "sentence": "In EIA-860 for 2025, at least 30.6 GW of America's 152.9 GW of large solar is marked as two-sided (bifacial) panels, 20%, and 41% of the 29.6 GW that began running in 2025; Texas holds the most, 9.7 GW.",
+   "figures": {
+    "refused_in_part": "EIA-860's lists held are data year 2025, read October 2026",
+    "pv_mw": 152894.7,
+    "bifacial_mw": 30603.1,
+    "bifacial_pct": 20.01580172497804,
+    "generators_answering_bifacial": 501,
+    "pv_generators": 7999,
+    "pv_mw_2025": 29644.6,
+    "bifacial_mw_2025": 12026.099999999999,
+    "bifacial_pct_2025": 40.56759072478629,
+    "top1_state": "TX",
+    "top1_bifacial_mw": 9702.2,
+    "top2_state": "CA",
+    "top2_bifacial_mw": 2671.6,
+    "top3_state": "IL",
+    "top3_bifacial_mw": 2405.7999999999997
+   },
+   "spec": [],
+   "tables": [
+    "eia860_solar_generators"
+   ],
+   "careful": "Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. Photovoltaic generators on EIA-860's solar Operable sheet (1 MW and over), nameplate MW AC; bifacial means EIA's bifacial column Y. Few generators answer the column (Y or N), so a blank is not a no: the share is a floor.",
+   "note": ""
+  },
+  {
+   "id": "q1111",
+   "question": "Which is the oldest hydropower unit still in operation in America, in Oak Ridge National Laboratory's list of 2026, and how many units are 100 years old or more?",
+   "status": "answered",
+   "sentence": "The oldest hydropower units in Oak Ridge's list of 2026 are the 9 at Whiting, Wisconsin, owned by Consolidated Water Power Co, in service since 1891; 1,189 units at 461 plants, 4,383 MW, are 100 years old or more.",
+   "figures": {
+    "oldest_year": 1891,
+    "oldest_units": 9,
+    "oldest_names": "Whiting, unit 1; Whiting, unit 2; Whiting, unit 3; Whiting, unit 4; Whiting, unit 5; Whiting, unit 6; Whiting, unit 7; Whiting, unit 8; Whiting, unit 9",
+    "oldest_owner": "Consolidated Water Power Co",
+    "oldest_mw": 3.9,
+    "oldest_county_fips": "55097",
+    "units_1926_or_before": 1189,
+    "mw_1926_or_before": 4383.2080000000005,
+    "units_with_year": 5219,
+    "units": 5362,
+    "plants_1926_or_before": 461,
+    "mw_all": 102646.00795
+   },
+   "spec": [],
+   "tables": [
+    "ornl_eha_hydropower_units"
+   ],
+   "careful": "Oak Ridge National Laboratory's Existing Hydropower Assets units (its edition for fiscal 2026, the fleet in operation, pumped storage included): each unit's first year in service. 100 years old or more means first year 1926 or before. Units without a first year are left out.",
+   "note": ""
+  },
+  {
+   "id": "q1112",
+   "question": "Which state has the most gas power capacity older than 50 years, in EPA's list of units of 2025?",
+   "status": "answered",
+   "sentence": "In EPA's list of units for 2025, Texas has the most gas capacity on line since 1975 or before, 11.8 GW, 18% of its gas; New York's 9.4 GW is 44% of its own; across America 59.0 GW, 12%.",
+   "figures": {
+    "us_gas_mw": 479564.98000000004,
+    "us_old_gas_mw": 58958.7,
+    "us_old_pct": 12.294204635209184,
+    "top1_state": "TX",
+    "top1_old_mw": 11817.4,
+    "top1_old_pct_of_state": 18.024852924802133,
+    "top2_state": "NY",
+    "top2_old_mw": 9439.4,
+    "top2_old_pct_of_state": 43.556343064918764,
+    "top3_state": "FL",
+    "top3_old_mw": 4505.7,
+    "top3_old_pct_of_state": 9.146790797382861
+   },
+   "spec": [],
+   "tables": [
+    "epa_needs_units"
+   ],
+   "careful": "EPA's National Electric Energy Data System (NEEDS) for its 2025 reference case, the active units whose fuels include natural gas, capacity MW as NEEDS gives it. Older than 50 years means on line in 1975 or before.",
+   "note": ""
+  },
+  {
+   "id": "q1113",
+   "question": "Which state has the most pumped storage hydropower in development, in Oak Ridge National Laboratory's list of 2026?",
+   "status": "answered",
+   "sentence": "California has the most pumped storage hydropower in development in Oak Ridge's list of 2026, 25.7 GW in 19 projects, 43% of America's 59.3 GW; of all of it, only 0.05 MW is under construction.",
+   "figures": {
+    "psh_projects": 68,
+    "psh_mw": 59349.585999999996,
+    "psh_mw_planned": 59349.536,
+    "psh_mw_under_construction": 0.05,
+    "top1_state": "CA",
+    "top1_mw": 25748.286,
+    "top1_projects": 19,
+    "top2_state": "AZ",
+    "top2_mw": 6415.0,
+    "top2_projects": 5,
+    "top3_state": "NV",
+    "top3_mw": 4100.0,
+    "top3_projects": 4,
+    "top1_share_pct": 43.38410380823887
+   },
+   "spec": [],
+   "tables": [
+    "ornl_hydropower_pipeline"
+   ],
+   "careful": "Oak Ridge National Laboratory's US hydropower development pipeline (2026), the pumped storage projects, MW as proposed; most hold a preliminary permit, which reserves a site for study and is not a decision to build.",
+   "note": ""
+  },
+  {
+   "id": "q1114",
+   "question": "Which dam that makes no power could make the most, in Oak Ridge National Laboratory's list?",
+   "status": "answered",
+   "sentence": "In Oak Ridge's assessment of dams without power (fiscal 2011), Ohio River Locks and Dam 53, between Illinois and Kentucky, could make the most: 496 MW, about 2.08 TWh a year, of the 10.8 GW found at 597 such dams.",
+   "figures": {
+    "dams": 597,
+    "total_mw": 10801.259791,
+    "top_name": "OHIO RIVER LOCKS & DAM 53",
+    "top_state": "IL/KY",
+    "top_river": "OHIO RIVER",
+    "top_mw": 496.049783,
+    "top_mwh_year": 2084906.651,
+    "top_owner": "CELRL",
+    "top_regulator": "CE",
+    "dams_over_10_mw": 200
+   },
+   "spec": [],
+   "tables": [
+    "ornl_npd_potential"
+   ],
+   "careful": "Oak Ridge National Laboratory's assessment of US non-powered dams with 1 MW or more of potential (its file of fiscal 2011, NHAAP_NPD_FY11): the potential MW and MWh a year. A dam's state may have changed since the assessment.",
+   "note": ""
+  },
+  {
+   "id": "q1115",
+   "question": "How large was the typical large solar project built in 2025, against those built in 2015?",
+   "status": "answered",
+   "sentence": "Answered for 2024, LBNL's last year: the typical large solar project that began running in 2024 was 80 MW, four times the 19.8 MW of 2015 (248 projects against 89).",
+   "figures": {
+    "refused_in_part": "lbnl_solar_projects ends with 2024; no project of 2025 is held",
+    "last_year": "2024",
+    "projects_2025": 0,
+    "median_mw_2014": 18.0,
+    "projects_2014": 65,
+    "mean_mw_2014": 48.9859,
+    "median_mw_2015": 19.75,
+    "projects_2015": 89,
+    "mean_mw_2015": 32.42114606741573,
+    "median_mw_2024": 80.0,
+    "projects_2024": 248,
+    "mean_mw_2024": 121.1133064516129
+   },
+   "spec": [],
+   "tables": [
+    "lbnl_solar_projects"
+   ],
+   "careful": "Answered in part: LBNL's utility-scale solar data (its update of 2025) ends with projects that began commercial operation in 2024. PV projects only, MW AC; the typical project is the median, its middle one.",
+   "note": ""
+  },
+  {
+   "id": "q1116",
+   "question": "Which utility's service territory covers the most ground, in EIA's map of October 2026?",
+   "status": "answered",
+   "sentence": "Refused as asked: EIA's table holds counties, not area. The Western Area Power Administration serves the most counties, 276 in 16 states; Georgia Power is next, 155, all in Georgia.",
+   "figures": {
+    "refused": "utility_service_territories holds counties, not area",
+    "top1_utility": "WAPA-- Western Area Power Administration",
+    "top1_counties": 276,
+    "top1_states": 16,
+    "top2_utility": "Georgia Power Co",
+    "top2_counties": 155,
+    "top2_states": 1,
+    "top3_utility": "Virginia Electric & Power Co",
+    "top3_counties": 131,
+    "top3_states": 3,
+    "utilities": 2909
+   },
+   "spec": [],
+   "tables": [
+    "utility_service_territories"
+   ],
+   "careful": "Refused as asked: EIA-861's service territory table (data year 2025, read October 2026) lists the counties each utility serves, not their area. The utilities serving the most counties are given instead; a utility may serve part of a county.",
+   "note": "",
+   "refused": true
+  },
+  {
+   "id": "q1117",
+   "question": "How much of America's coal power is fitted to scrub sulphur from its smoke, in EIA's list of October 2026, and in which state the most?",
+   "status": "answered",
+   "sentence": "Of the 182.2 GW of coal generators running in EIA's list of October 2026, 140.3 GW (77%) burn in boilers fitted with an operating sulphur scrubber in EIA-860 for 2025, and 14% have no SO2 control; West Virginia has the most scrubbed, 12.9 GW, 99% of its coal.",
+   "figures": {
+    "refused_in_part": "EIA-860's environmental lists held are data year 2025; capacity from EIA-860M of October 2026",
+    "boilers_scrubber": 271,
+    "boilers_other_so2": 50,
+    "boilers_none": 87,
+    "coal_mw": 182158.0,
+    "coal_mw_scrubber": 140311.3,
+    "coal_pct_scrubber": 77.02725106775436,
+    "coal_mw_other_so2": 10958.9,
+    "coal_pct_other_so2": 6.016150814128394,
+    "coal_mw_none": 25579.4,
+    "coal_pct_none": 14.042424708220336,
+    "coal_mw_unlinked": 5308.400000000001,
+    "coal_pct_unlinked": 2.9141734098969025,
+    "top1_state": "WV",
+    "top1_scrubbed_mw": 12907.1,
+    "top1_pct_of_state": 98.74079117482806,
+    "top2_state": "TX",
+    "top2_scrubbed_mw": 10267.3,
+    "top2_pct_of_state": 61.9202122847752,
+    "top3_state": "IN",
+    "top3_scrubbed_mw": 10115.7,
+    "top3_pct_of_state": 73.66945350734095
+   },
+   "spec": [],
+   "tables": [
+    "eia860_emission_controls",
+    "eia860_boilers",
+    "eia860m_operating_generators"
+   ],
+   "careful": "Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. Coal generators operating in EIA-860M of October 2026 (nameplate MW), linked by plant and generator to the coal boilers operating in EIA-860 for 2025, and through each boiler's SO2 control ids to the operating SO2 controls. A scrubber is EIA's flue gas desulfurization: codes SP, SD, TR, VE, CD, JB, PA, MA; other SO2 controls (dry sorbent injection and the like) are counted apart. A generator with several boilers takes its best-fitted boiler.",
+   "note": ""
+  },
+  {
+   "id": "q1118",
+   "question": "Which Canadian province bought the most electricity from the US from January to July 2026, against the same months of 2025?",
+   "status": "answered",
+   "sentence": "Refused as asked: the months hold Canada as a whole. Canada bought 12.5 TWh from the US from January to July 2026, 4% less than a year before, and sold it 28.5 TWh, 33% more.",
+   "figures": {
+    "refused": "cer_electricity_trade holds monthly trade for Canada as a whole; by province only exports, yearly",
+    "imports_jan_jul_mwh_2010": 9410212.992999999,
+    "imports_jan_jul_mwh_2011": 9741303.702000001,
+    "imports_jan_jul_mwh_2012": 6747061.352999999,
+    "imports_jan_jul_mwh_2013": 6423960.9,
+    "imports_jan_jul_mwh_2014": 8828024.039299998,
+    "imports_jan_jul_mwh_2015": 5343049.875700001,
+    "imports_jan_jul_mwh_2016": 5391435.3085,
+    "imports_jan_jul_mwh_2017": 6597695.7365,
+    "imports_jan_jul_mwh_2018": 8087314.449099999,
+    "imports_jan_jul_mwh_2019": 8485259.171799999,
+    "imports_jan_jul_mwh_2020": 6099880.4823,
+    "imports_jan_jul_mwh_2021": 6340483.4488,
+    "imports_jan_jul_mwh_2022": 9014445.666100001,
+    "imports_jan_jul_mwh_2023": 10393797.306400001,
+    "imports_jan_jul_mwh_2024": 15455527.543800002,
+    "imports_jan_jul_mwh_2025": 13043030.1607,
+    "imports_jan_jul_mwh_2026": 12517108.3453,
+    "first_year": "2010",
+    "years": 17,
+    "imports_change_pct": -4.032205775193698,
+    "imports_rank_2026_high": 3,
+    "imports_highest_year": "2024",
+    "exports_jan_jul_mwh_2010": 28487053.169,
+    "exports_jan_jul_mwh_2011": 30675592.361,
+    "exports_jan_jul_mwh_2012": 33519755.915000003,
+    "exports_jan_jul_mwh_2013": 36549939.94709999,
+    "exports_jan_jul_mwh_2014": 32701323.097599998,
+    "exports_jan_jul_mwh_2015": 40678659.9297,
+    "exports_jan_jul_mwh_2016": 41750700.522199996,
+    "exports_jan_jul_mwh_2017": 43411103.7235,
+    "exports_jan_jul_mwh_2018": 37029473.095599994,
+    "exports_jan_jul_mwh_2019": 33368777.7523,
+    "exports_jan_jul_mwh_2020": 39899715.742000006,
+    "exports_jan_jul_mwh_2021": 36338637.1294,
+    "exports_jan_jul_mwh_2022": 37671771.6075,
+    "exports_jan_jul_mwh_2023": 32939050.6304,
+    "exports_jan_jul_mwh_2024": 20479098.5564,
+    "exports_jan_jul_mwh_2025": 21475985.5814,
+    "exports_jan_jul_mwh_2026": 28494808.3619,
+    "exports_change_pct": 32.68219171547075,
+    "exports_rank_2026_high": 14
+   },
+   "spec": [],
+   "tables": [
+    "cer_electricity_trade"
+   ],
+   "careful": "Refused as asked: the Canada Energy Regulator's monthly trade held is Canada's with the US as a whole; by province it holds only exports, by year, to 2025. Canada's imports from (and exports to) the US, January to July of each year from 2010 (MWh), are given instead.",
+   "note": "",
+   "refused": true
+  },
+  {
+   "id": "q1119",
+   "question": "How much electricity did Moldova import from January to August 2026, against the same months of each year since 2015?",
+   "status": "answered",
+   "sentence": "Moldova imported 2.06 TWh from January to August 2026, 0.9% less than in 2025, the most of any year since 2015 but 2025; imports were 80% of the electricity it used, against 16% in the same months of 2024.",
+   "figures": {
+    "imports_jan_aug_mwh_2015": 12198.5,
+    "imports_jan_aug_mwh_2016": 3736.7999999999997,
+    "imports_jan_aug_mwh_2017": 885310.7,
+    "imports_jan_aug_mwh_2018": 595737.0,
+    "imports_jan_aug_mwh_2019": 455301.6,
+    "imports_jan_aug_mwh_2020": 130289.50000000001,
+    "imports_jan_aug_mwh_2021": 152735.40000000002,
+    "imports_jan_aug_mwh_2022": 389075.10000000003,
+    "imports_jan_aug_mwh_2023": 317418.2,
+    "imports_jan_aug_mwh_2024": 443907.39999999997,
+    "imports_jan_aug_mwh_2025": 2076973.4000000001,
+    "imports_jan_aug_mwh_2026": 2059166.4,
+    "first_year": "2015",
+    "years": 12,
+    "imports_share_of_gic_pct_2015": 0.4345483481124657,
+    "imports_share_of_gic_pct_2016": 0.13875109680313658,
+    "imports_share_of_gic_pct_2017": 31.716839008983463,
+    "imports_share_of_gic_pct_2018": 19.857131529009827,
+    "imports_share_of_gic_pct_2019": 15.991906360604734,
+    "imports_share_of_gic_pct_2020": 4.664727969306409,
+    "imports_share_of_gic_pct_2021": 5.401549429166984,
+    "imports_share_of_gic_pct_2022": 13.545953541055656,
+    "imports_share_of_gic_pct_2023": 11.611816478556758,
+    "imports_share_of_gic_pct_2024": 15.678139760922065,
+    "imports_share_of_gic_pct_2025": 80.00890471607106,
+    "imports_share_of_gic_pct_2026": 79.52460871473708,
+    "rank_2026_high": 2,
+    "highest_year": "2025",
+    "change_vs_2025_pct": -0.857353300721142,
+    "production_2026_mwh": 761681.7000000001,
+    "gic_2026_mwh": 2589344.9
+   },
+   "spec": [],
+   "tables": [
+    "statbank_moldova_electricity_monthly"
+   ],
+   "careful": "Moldova's National Bureau of Statistics, monthly electricity balance (MWh): imports, production and gross inland consumption, January to August of each year from 2015.",
+   "note": ""
+  },
+  {
+   "id": "q1120",
+   "question": "How much electricity did Malaysia's industry use from January to June 2026, against the same months of each year since 2018?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table holds homes and commerce, not industry. Malaysia used 94.1 TWh from January to June 2026, 6.9% more than in 2025 and the most of the 9 years held, 32% more than in 2018.",
+   "figures": {
+    "refused": "dosm_malaysia_electricity_monthly holds homes and commerce, not industry",
+    "local_jan_jun_mwh_2018": 71186857.91811956,
+    "local_jan_jun_mwh_2019": 74756985.48616287,
+    "local_jan_jun_mwh_2020": 70283992.16391382,
+    "local_jan_jun_mwh_2021": 73207589.69491853,
+    "local_jan_jun_mwh_2022": 77386487.91694991,
+    "local_jan_jun_mwh_2023": 81767145.34533347,
+    "local_jan_jun_mwh_2024": 88105262.96542943,
+    "local_jan_jun_mwh_2025": 87988459.49732473,
+    "local_jan_jun_mwh_2026": 94090158.53137088,
+    "first_year": "2018",
+    "years": 9,
+    "rank_2026_high": 1,
+    "change_vs_2025_pct": 6.934658327813614,
+    "change_vs_2018_pct": 32.17349561852429,
+    "consumption_local_domestic_2026": 23700027.35528488,
+    "consumption_local_domestic_2025": 22147878.795110002,
+    "consumption_local_domestic_change_pct": 7.008113844823716,
+    "consumption_local_commercial_2026": 70390131.176086,
+    "consumption_local_commercial_2025": 65840580.70221473,
+    "consumption_local_commercial_change_pct": 6.909948887674711,
+    "local_minus_domestic_commercial_2026": 0.0
+   },
+   "spec": [],
+   "tables": [
+    "dosm_malaysia_electricity_monthly"
+   ],
+   "careful": "Refused as asked: the Department of Statistics Malaysia's table held gives the electricity used in Malaysia, by homes and by commerce (MWh); the two sum to the whole, so industry is not apart. The whole, January to June of each year from 2018, and its two parts, are given instead.",
+   "note": "",
+   "refused": true
+  }
+ ]
+}
