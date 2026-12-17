@@ -92,7 +92,7 @@
                                        8  Part D: parents whose first figure is of 2024
                                       10  Part D: parents whose first figure is of 2025
                                        7  Part D: parents whose first figure is of 2026
-                                      30  Part E: commissions, not read
+                                      32  Part E: commissions, not read
                                       13  Part E: commissions, read
                                        5  Part E: commissions, read from held documents
                                        1  Part E: commissions, read from held rows
@@ -121,9 +121,9 @@
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      67  rounds of mends to the reader (mend_reader.py is round 1)
+                                      68  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
-                                       5  rounds of mends not kept (the reader restored)
+                                       6  rounds of mends not kept (the reader restored)
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
     640 MW, not stated, filed 2022-01-12  Part D: Pinnacle West Capital Corp's first figure
         2000 MW, asked, filed 2022-02-17  Part D: IDACORP Inc's first figure

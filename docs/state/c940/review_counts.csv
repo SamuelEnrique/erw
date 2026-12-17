@@ -94,7 +94,7 @@ Part D: parents whose first figure is of 2023,2,docs/state/c940/part_d_first.csv
 Part D: parents whose first figure is of 2024,8,docs/state/c940/part_d_first.csv
 Part D: parents whose first figure is of 2025,10,docs/state/c940/part_d_first.csv
 Part D: parents whose first figure is of 2026,7,docs/state/c940/part_d_first.csv
-"Part E: commissions, not read",30,docs/state/c940/part_e_sites.csv decision
+"Part E: commissions, not read",32,docs/state/c940/part_e_sites.csv decision
 "Part E: commissions, read",13,docs/state/c940/part_e_sites.csv decision
 "Part E: commissions, read from held documents",5,docs/state/c940/part_e_sites.csv decision
 "Part E: commissions, read from held rows",1,docs/state/c940/part_e_sites.csv decision
@@ -123,9 +123,9 @@ Part F: checks,246,rows of docs/state/c940/part_f_check_sheet.csv
 "rows of Exelon's 'high probability load', status not stated",6,"the table, those words in measure, stage or text"
 AEP's Piketon campus figure 10400 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
 AEP's Piketon campus figure 800 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
-rounds of mends to the reader (mend_reader.py is round 1),67,"runs/c940/mend_reader*.py, a letter suffix the same round"
+rounds of mends to the reader (mend_reader.py is round 1),68,"runs/c940/mend_reader*.py, a letter suffix the same round"
 rounds of mends before table11,12,rounds 1 to 12
-rounds of mends not kept (the reader restored),5,"rounds 47, 54, 61, 62, 63: a docstring line begins NOT KEPT"
+rounds of mends not kept (the reader restored),6,"rounds 47, 54, 61, 62, 63, 68: a docstring line begins NOT KEPT"
 Part D: Southern's under agreement by quarter filed,2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000,docs/state/c940/part_d_by_quarter.csv
 Part D: Pinnacle West Capital Corp's first figure,"640 MW, not stated, filed 2022-01-12",https://www.sec.gov/Archives/edgar/data/764622/000076462222000003/a2022januaryinvestordeck.htm
 Part D: IDACORP Inc's first figure,"2000 MW, asked, filed 2022-02-17",https://www.sec.gov/Archives/edgar/data/1057877/000105787722000014/ida-20211231.htm

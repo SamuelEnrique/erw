@@ -34,6 +34,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 13:38 UTC
+
+- **C940-100, mend 68 not kept** (`runs/c940/mend_reader68.py`, `runs/c940/diff_67_68.read.out`):
+  - The idea: a state named only after a figure and past the next slide bullet is not the figure's state (FirstEnergy's 6.4 GW reading WV, eye read 24 K46).
+  - It moved 14 rows. Twelve lost a right state: WEC's Vantage campus figures (WI, named after a bullet) and NorthWestern's Montana large-load slides (MT). FirstEnergy's two WV rows of 28 July 2026 fell into other rows of the same figure.
+  - The reader is back to table67's (a rebuild gives the same rows). K46 stays in Known limits.
+- **C940-101, Part E rows 50 and 51:** Nebraska and Vermont, from EIA-861 2025 and the parents list, with no request. The sheet now names all 50 states and DC.
+
 ## 13:36 UTC
 
 - **C940-99, eye read 24 (a draw of all of table66, seed 94024, rows read before included) and mend 67** (table67 written at 13:35 UTC; 997 rows; 207 tests pass; `runs/c940/eye24/`):
@@ -838,7 +846,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 207 now, with mends 15 to 67; mends 47, 54 and 61 to 63 were not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 207 now, with mends 15 to 67; mends 47, 54, 61 to 63 and 68 were not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).

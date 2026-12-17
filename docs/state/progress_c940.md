@@ -18,6 +18,9 @@ build is `runs/c940/table67/` (written) (not in git; `runs/c940/table67.build.ou
 
 ## State, newest first
 
+- 13:38 UTC (session 26023): Part F's sheet read for rows moved since table60 (Dominion's to Virginia Electric, SCE's
+  5.6 GW gone; all as the mends meant); Part E rows 50 and 51 (NE, VT; no request); mend 68 tried and not kept
+  (C940-100); table67 stands. Next: eye read 25, a draw of all of table67.
 - 13:36 UTC (session 26023): eye read 24 on table66 (kept 57 of 60, dropped 60 of 60); mend 67 (a slide label of
   other load right before a figure); table67 written at 13:35 UTC; 207 pass; review C940-99; landing row C940-47.
   Next: the method note's count of reads brought to table67, then Part F's sheet read for rows that moved since table60.
