@@ -1,0 +1,111 @@
+# Chain 920, q1350: In how many states was solar a tenth or more of power plant capacity in 2024, against 2019?
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:05:36Z
+# Careful: EIA's net summer capacity by state, all producers: solar (photovoltaic and solar thermal, plants of 1 MW or more; rooftop panels are not in it) over all sources. A solar farm's capacity counts its full output, which it reaches only around midday in sun.
+# eia_state_capacity_annual: Retrieved: 20261021T211401Z (UTC) by warehouse/connectors/eia_state_capacity.py; 0 requests of 20
+# eia_state_capacity_annual: Source: eia:electricity/state-electricity-profiles/capability U.S. Energy Information Administration, State Electricity Profiles, net summer capacity (API v2, route electricity/state-electricity-profiles/capability), https://www.eia.gov/electricity/state/
+# eia_state_capacity_annual: File holds 56719 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_state_capacity_annual,eia_state_capacity:AK:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.0,"Alaska: solar, share of power plant capacity (%)",AK 2019
+eia_state_capacity_annual,eia_state_capacity:AK:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,0.2698535080956052,"Alaska: solar, share of power plant capacity (%)",AK 2024
+eia_state_capacity_annual,eia_state_capacity:AL:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.6634649894891559,"Alabama: solar, share of power plant capacity (%)",AL 2019
+eia_state_capacity_annual,eia_state_capacity:AL:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,2.140619505286217,"Alabama: solar, share of power plant capacity (%)",AL 2024
+eia_state_capacity_annual,eia_state_capacity:AR:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.7590569292696953,"Arkansas: solar, share of power plant capacity (%)",AR 2019
+eia_state_capacity_annual,eia_state_capacity:AR:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,11.218472602911962,"Arkansas: solar, share of power plant capacity (%)",AR 2024
+eia_state_capacity_annual,eia_state_capacity:AZ:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,8.06537699264341,"Arizona: solar, share of power plant capacity (%)",AZ 2019
+eia_state_capacity_annual,eia_state_capacity:AZ:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,15.36294921904704,"Arizona: solar, share of power plant capacity (%)",AZ 2024
+eia_state_capacity_annual,eia_state_capacity:CA:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,16.780246062926917,"California: solar, share of power plant capacity (%)",CA 2019
+eia_state_capacity_annual,eia_state_capacity:CA:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,23.026003066964822,"California: solar, share of power plant capacity (%)",CA 2024
+eia_state_capacity_annual,eia_state_capacity:CO:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,3.655912682388819,"Colorado: solar, share of power plant capacity (%)",CO 2019
+eia_state_capacity_annual,eia_state_capacity:CO:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,11.943017470201749,"Colorado: solar, share of power plant capacity (%)",CO 2024
+eia_state_capacity_annual,eia_state_capacity:CT:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,1.3143294432753012,"Connecticut: solar, share of power plant capacity (%)",CT 2019
+eia_state_capacity_annual,eia_state_capacity:CT:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,3.224902692588627,"Connecticut: solar, share of power plant capacity (%)",CT 2024
+eia_state_capacity_annual,eia_state_capacity:DC:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,17.468354430379748,"the District of Columbia: solar, share of power plant capacity (%)",DC 2019
+eia_state_capacity_annual,eia_state_capacity:DC:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,47.249190938511326,"the District of Columbia: solar, share of power plant capacity (%)",DC 2024
+eia_state_capacity_annual,eia_state_capacity:DE:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,1.0882457596963588,"Delaware: solar, share of power plant capacity (%)",DE 2019
+eia_state_capacity_annual,eia_state_capacity:DE:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,2.9336966394187103,"Delaware: solar, share of power plant capacity (%)",DE 2024
+eia_state_capacity_annual,eia_state_capacity:FL:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,3.5411158117398207,"Florida: solar, share of power plant capacity (%)",FL 2019
+eia_state_capacity_annual,eia_state_capacity:FL:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,15.206931076669274,"Florida: solar, share of power plant capacity (%)",FL 2024
+eia_state_capacity_annual,eia_state_capacity:GA:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,4.128923760694961,"Georgia: solar, share of power plant capacity (%)",GA 2019
+eia_state_capacity_annual,eia_state_capacity:GA:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,12.586926986363407,"Georgia: solar, share of power plant capacity (%)",GA 2024
+eia_state_capacity_annual,eia_state_capacity:HI:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,9.03933817322303,"Hawaii: solar, share of power plant capacity (%)",HI 2019
+eia_state_capacity_annual,eia_state_capacity:HI:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,13.815926156768468,"Hawaii: solar, share of power plant capacity (%)",HI 2024
+eia_state_capacity_annual,eia_state_capacity:IA:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.06565569955167937,"Iowa: solar, share of power plant capacity (%)",IA 2019
+eia_state_capacity_annual,eia_state_capacity:IA:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,2.9109242539707143,"Iowa: solar, share of power plant capacity (%)",IA 2024
+eia_state_capacity_annual,eia_state_capacity:ID:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,4.643220322723,"Idaho: solar, share of power plant capacity (%)",ID 2019
+eia_state_capacity_annual,eia_state_capacity:ID:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,9.041747782825006,"Idaho: solar, share of power plant capacity (%)",ID 2024
+eia_state_capacity_annual,eia_state_capacity:IL:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.09898327453847353,"Illinois: solar, share of power plant capacity (%)",IL 2019
+eia_state_capacity_annual,eia_state_capacity:IL:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,6.39315286348943,"Illinois: solar, share of power plant capacity (%)",IL 2024
+eia_state_capacity_annual,eia_state_capacity:IN:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.9161925692019787,"Indiana: solar, share of power plant capacity (%)",IN 2019
+eia_state_capacity_annual,eia_state_capacity:IN:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,8.945057945295044,"Indiana: solar, share of power plant capacity (%)",IN 2024
+eia_state_capacity_annual,eia_state_capacity:KS:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.06284077257185103,"Kansas: solar, share of power plant capacity (%)",KS 2019
+eia_state_capacity_annual,eia_state_capacity:KS:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,0.33994802618323094,"Kansas: solar, share of power plant capacity (%)",KS 2024
+eia_state_capacity_annual,eia_state_capacity:KY:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.1338770485496653,"Kentucky: solar, share of power plant capacity (%)",KY 2019
+eia_state_capacity_annual,eia_state_capacity:KY:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,2.3182302887858803,"Kentucky: solar, share of power plant capacity (%)",KY 2024
+eia_state_capacity_annual,eia_state_capacity:LA:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.004519235509687598,"Louisiana: solar, share of power plant capacity (%)",LA 2019
+eia_state_capacity_annual,eia_state_capacity:LA:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,4.260382811140297,"Louisiana: solar, share of power plant capacity (%)",LA 2024
+eia_state_capacity_annual,eia_state_capacity:MA:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,6.618495543009379,"Massachusetts: solar, share of power plant capacity (%)",MA 2019
+eia_state_capacity_annual,eia_state_capacity:MA:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,12.433292193231004,"Massachusetts: solar, share of power plant capacity (%)",MA 2024
+eia_state_capacity_annual,eia_state_capacity:MD:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,2.166487552108646,"Maryland: solar, share of power plant capacity (%)",MD 2019
+eia_state_capacity_annual,eia_state_capacity:MD:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,5.729695593920413,"Maryland: solar, share of power plant capacity (%)",MD 2024
+eia_state_capacity_annual,eia_state_capacity:ME:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.11775838502786247,"Maine: solar, share of power plant capacity (%)",ME 2019
+eia_state_capacity_annual,eia_state_capacity:ME:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,14.843456312765158,"Maine: solar, share of power plant capacity (%)",ME 2024
+eia_state_capacity_annual,eia_state_capacity:MI:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.3462686161816077,"Michigan: solar, share of power plant capacity (%)",MI 2019
+eia_state_capacity_annual,eia_state_capacity:MI:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,3.603054195162324,"Michigan: solar, share of power plant capacity (%)",MI 2024
+eia_state_capacity_annual,eia_state_capacity:MN:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,5.149251154063108,"Minnesota: solar, share of power plant capacity (%)",MN 2019
+eia_state_capacity_annual,eia_state_capacity:MN:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,9.014089147074005,"Minnesota: solar, share of power plant capacity (%)",MN 2024
+eia_state_capacity_annual,eia_state_capacity:MO:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.2949656348410938,"Missouri: solar, share of power plant capacity (%)",MO 2019
+eia_state_capacity_annual,eia_state_capacity:MO:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,2.300798276115383,"Missouri: solar, share of power plant capacity (%)",MO 2024
+eia_state_capacity_annual,eia_state_capacity:MS:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,1.4999174735915495,"Mississippi: solar, share of power plant capacity (%)",MS 2019
+eia_state_capacity_annual,eia_state_capacity:MS:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,7.641703892588857,"Mississippi: solar, share of power plant capacity (%)",MS 2024
+eia_state_capacity_annual,eia_state_capacity:MT:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.26674616748521124,"Montana: solar, share of power plant capacity (%)",MT 2019
+eia_state_capacity_annual,eia_state_capacity:MT:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,2.4921684650191436,"Montana: solar, share of power plant capacity (%)",MT 2024
+eia_state_capacity_annual,eia_state_capacity:NC:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,12.845020969472351,"North Carolina: solar, share of power plant capacity (%)",NC 2019
+eia_state_capacity_annual,eia_state_capacity:NC:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,18.677311581160595,"North Carolina: solar, share of power plant capacity (%)",NC 2024
+eia_state_capacity_annual,eia_state_capacity:ND:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.0,"North Dakota: solar, share of power plant capacity (%)",ND 2019
+eia_state_capacity_annual,eia_state_capacity:ND:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,0.0,"North Dakota: solar, share of power plant capacity (%)",ND 2024
+eia_state_capacity_annual,eia_state_capacity:NE:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.24614929535802577,"Nebraska: solar, share of power plant capacity (%)",NE 2019
+eia_state_capacity_annual,eia_state_capacity:NE:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,1.2559577482931856,"Nebraska: solar, share of power plant capacity (%)",NE 2024
+eia_state_capacity_annual,eia_state_capacity:NH:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.0,"New Hampshire: solar, share of power plant capacity (%)",NH 2019
+eia_state_capacity_annual,eia_state_capacity:NH:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,0.053687671968324274,"New Hampshire: solar, share of power plant capacity (%)",NH 2024
+eia_state_capacity_annual,eia_state_capacity:NJ:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,4.961372296929474,"New Jersey: solar, share of power plant capacity (%)",NJ 2019
+eia_state_capacity_annual,eia_state_capacity:NJ:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,7.104144335111829,"New Jersey: solar, share of power plant capacity (%)",NJ 2024
+eia_state_capacity_annual,eia_state_capacity:NM:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,7.659152327848664,"New Mexico: solar, share of power plant capacity (%)",NM 2019
+eia_state_capacity_annual,eia_state_capacity:NM:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,19.532446119420563,"New Mexico: solar, share of power plant capacity (%)",NM 2024
+eia_state_capacity_annual,eia_state_capacity:NV:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,19.52704853490593,"Nevada: solar, share of power plant capacity (%)",NV 2019
+eia_state_capacity_annual,eia_state_capacity:NV:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,31.13206419056274,"Nevada: solar, share of power plant capacity (%)",NV 2024
+eia_state_capacity_annual,eia_state_capacity:NY:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,1.1745660799922102,"New York: solar, share of power plant capacity (%)",NY 2019
+eia_state_capacity_annual,eia_state_capacity:NY:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,6.468270211225136,"New York: solar, share of power plant capacity (%)",NY 2024
+eia_state_capacity_annual,eia_state_capacity:OH:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.3829452353180905,"Ohio: solar, share of power plant capacity (%)",OH 2019
+eia_state_capacity_annual,eia_state_capacity:OH:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,10.61471202694592,"Ohio: solar, share of power plant capacity (%)",OH 2024
+eia_state_capacity_annual,eia_state_capacity:OK:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.11141308318356494,"Oklahoma: solar, share of power plant capacity (%)",OK 2019
+eia_state_capacity_annual,eia_state_capacity:OK:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,0.5437746422370293,"Oklahoma: solar, share of power plant capacity (%)",OK 2024
+eia_state_capacity_annual,eia_state_capacity:OR:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,2.3851221749645566,"Oregon: solar, share of power plant capacity (%)",OR 2019
+eia_state_capacity_annual,eia_state_capacity:OR:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,5.944595488279814,"Oregon: solar, share of power plant capacity (%)",OR 2024
+eia_state_capacity_annual,eia_state_capacity:PA:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.16920438383669373,"Pennsylvania: solar, share of power plant capacity (%)",PA 2019
+eia_state_capacity_annual,eia_state_capacity:PA:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,1.78873703580135,"Pennsylvania: solar, share of power plant capacity (%)",PA 2024
+eia_state_capacity_annual,eia_state_capacity:RI:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,3.9216653512233624,"Rhode Island: solar, share of power plant capacity (%)",RI 2019
+eia_state_capacity_annual,eia_state_capacity:RI:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,18.025584700865746,"Rhode Island: solar, share of power plant capacity (%)",RI 2024
+eia_state_capacity_annual,eia_state_capacity:SC:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,2.738514057733318,"South Carolina: solar, share of power plant capacity (%)",SC 2019
+eia_state_capacity_annual,eia_state_capacity:SC:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,6.665290460462406,"South Carolina: solar, share of power plant capacity (%)",SC 2024
+eia_state_capacity_annual,eia_state_capacity:SD:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.02135748152577848,"South Dakota: solar, share of power plant capacity (%)",SD 2019
+eia_state_capacity_annual,eia_state_capacity:SD:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,2.8923332410738998,"South Dakota: solar, share of power plant capacity (%)",SD 2024
+eia_state_capacity_annual,eia_state_capacity:TN:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.8433121376210655,"Tennessee: solar, share of power plant capacity (%)",TN 2019
+eia_state_capacity_annual,eia_state_capacity:TN:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,2.9167394638246655,"Tennessee: solar, share of power plant capacity (%)",TN 2024
+eia_state_capacity_annual,eia_state_capacity:TX:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,1.956496545219855,"Texas: solar, share of power plant capacity (%)",TX 2019
+eia_state_capacity_annual,eia_state_capacity:TX:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,13.292339134903589,"Texas: solar, share of power plant capacity (%)",TX 2024
+eia_state_capacity_annual,eia_state_capacity:US:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,3.408966324853839,"the US: solar, share of power plant capacity (%)",US 2019
+eia_state_capacity_annual,eia_state_capacity:US:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,10.033522800372523,"the US: solar, share of power plant capacity (%)",US 2024
+eia_state_capacity_annual,eia_state_capacity:UT:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,10.195184340766279,"Utah: solar, share of power plant capacity (%)",UT 2019
+eia_state_capacity_annual,eia_state_capacity:UT:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,21.379364029112985,"Utah: solar, share of power plant capacity (%)",UT 2024
+eia_state_capacity_annual,eia_state_capacity:VA:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,1.9829058610004742,"Virginia: solar, share of power plant capacity (%)",VA 2019
+eia_state_capacity_annual,eia_state_capacity:VA:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,16.051326917468646,"Virginia: solar, share of power plant capacity (%)",VA 2024
+eia_state_capacity_annual,eia_state_capacity:VT:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,14.443651925820255,"Vermont: solar, share of power plant capacity (%)",VT 2019
+eia_state_capacity_annual,eia_state_capacity:VT:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,17.97336421540243,"Vermont: solar, share of power plant capacity (%)",VT 2024
+eia_state_capacity_annual,eia_state_capacity:WA:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.06369756267904834,"Washington: solar, share of power plant capacity (%)",WA 2019
+eia_state_capacity_annual,eia_state_capacity:WA:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,0.8661740160708694,"Washington: solar, share of power plant capacity (%)",WA 2024
+eia_state_capacity_annual,eia_state_capacity:WI:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.2638487963531394,"Wisconsin: solar, share of power plant capacity (%)",WI 2019
+eia_state_capacity_annual,eia_state_capacity:WI:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,12.082477538984062,"Wisconsin: solar, share of power plant capacity (%)",WI 2024
+eia_state_capacity_annual,eia_state_capacity:WV:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,0.0,"West Virginia: solar, share of power plant capacity (%)",WV 2019
+eia_state_capacity_annual,eia_state_capacity:WV:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,0.822294492477724,"West Virginia: solar, share of power plant capacity (%)",WV 2024
+eia_state_capacity_annual,eia_state_capacity:WY:TOT:SOL,solar_share_of_capacity,2019-01-01T00:00:00Z,1.061534378713928,"Wyoming: solar, share of power plant capacity (%)",WY 2019
+eia_state_capacity_annual,eia_state_capacity:WY:TOT:SOL,solar_share_of_capacity,2024-01-01T00:00:00Z,2.2313401871744043,"Wyoming: solar, share of power plant capacity (%)",WY 2024

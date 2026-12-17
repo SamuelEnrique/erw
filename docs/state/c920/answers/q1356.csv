@@ -1,0 +1,70 @@
+# Chain 920, q1356: In how many countries did nuclear plants make a fifth or more of the electricity in 2024, against 2004?
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:05:36Z
+# Careful: EIA's International Energy Statistics: electricity generated from nuclear plants over all electricity generated, by country (EIA's present-day countries; former countries apart). EIA's newest year is 2024.
+# eia_world_electricity_annual: Retrieved: 20261023T075752Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
+# eia_world_electricity_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world
+# eia_world_electricity_annual: File holds 332254 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_world_electricity_annual,eia_intl:ARE:27,nuclear_share,2024-01-01T00:00:00Z,23.0734419987433,"United Arab Emirates: nuclear, share of electricity generated (%)",ARE 2024
+eia_world_electricity_annual,eia_intl:ARG:27,nuclear_share,2004-01-01T00:00:00Z,7.340593290177778,"Argentina: nuclear, share of electricity generated (%)",ARG 2004
+eia_world_electricity_annual,eia_intl:ARG:27,nuclear_share,2024-01-01T00:00:00Z,7.085748406426948,"Argentina: nuclear, share of electricity generated (%)",ARG 2024
+eia_world_electricity_annual,eia_intl:ARM:27,nuclear_share,2004-01-01T00:00:00Z,38.04347826086956,"Armenia: nuclear, share of electricity generated (%)",ARM 2004
+eia_world_electricity_annual,eia_intl:ARM:27,nuclear_share,2024-01-01T00:00:00Z,29.12010949090279,"Armenia: nuclear, share of electricity generated (%)",ARM 2024
+eia_world_electricity_annual,eia_intl:BEL:27,nuclear_share,2004-01-01T00:00:00Z,56.08365256235884,"Belgium: nuclear, share of electricity generated (%)",BEL 2004
+eia_world_electricity_annual,eia_intl:BEL:27,nuclear_share,2024-01-01T00:00:00Z,41.080323865290254,"Belgium: nuclear, share of electricity generated (%)",BEL 2024
+eia_world_electricity_annual,eia_intl:BGR:27,nuclear_share,2004-01-01T00:00:00Z,38.912311338405885,"Bulgaria: nuclear, share of electricity generated (%)",BGR 2004
+eia_world_electricity_annual,eia_intl:BGR:27,nuclear_share,2024-01-01T00:00:00Z,40.83681326509735,"Bulgaria: nuclear, share of electricity generated (%)",BGR 2024
+eia_world_electricity_annual,eia_intl:BLR:27,nuclear_share,2024-01-01T00:00:00Z,34.24228830532921,"Belarus: nuclear, share of electricity generated (%)",BLR 2024
+eia_world_electricity_annual,eia_intl:BRA:27,nuclear_share,2004-01-01T00:00:00Z,2.993995748009832,"Brazil: nuclear, share of electricity generated (%)",BRA 2004
+eia_world_electricity_annual,eia_intl:BRA:27,nuclear_share,2024-01-01T00:00:00Z,2.0345270749547533,"Brazil: nuclear, share of electricity generated (%)",BRA 2024
+eia_world_electricity_annual,eia_intl:CAN:27,nuclear_share,2004-01-01T00:00:00Z,14.50867550127653,"Canada: nuclear, share of electricity generated (%)",CAN 2004
+eia_world_electricity_annual,eia_intl:CAN:27,nuclear_share,2024-01-01T00:00:00Z,13.369706192492561,"Canada: nuclear, share of electricity generated (%)",CAN 2024
+eia_world_electricity_annual,eia_intl:CHE:27,nuclear_share,2004-01-01T00:00:00Z,43.411930229010224,"Switzerland: nuclear, share of electricity generated (%)",CHE 2004
+eia_world_electricity_annual,eia_intl:CHE:27,nuclear_share,2024-01-01T00:00:00Z,30.683709212874916,"Switzerland: nuclear, share of electricity generated (%)",CHE 2024
+eia_world_electricity_annual,eia_intl:CHN:27,nuclear_share,2004-01-01T00:00:00Z,2.182021735568784,"China: nuclear, share of electricity generated (%)",CHN 2004
+eia_world_electricity_annual,eia_intl:CHN:27,nuclear_share,2024-01-01T00:00:00Z,4.436793800862358,"China: nuclear, share of electricity generated (%)",CHN 2024
+eia_world_electricity_annual,eia_intl:CZE:27,nuclear_share,2004-01-01T00:00:00Z,30.400165317385067,"Czechia: nuclear, share of electricity generated (%)",CZE 2004
+eia_world_electricity_annual,eia_intl:CZE:27,nuclear_share,2024-01-01T00:00:00Z,40.313037077978365,"Czechia: nuclear, share of electricity generated (%)",CZE 2024
+eia_world_electricity_annual,eia_intl:DEU:27,nuclear_share,2004-01-01T00:00:00Z,26.477718690754955,"Germany: nuclear, share of electricity generated (%)",DEU 2004
+eia_world_electricity_annual,eia_intl:ESP:27,nuclear_share,2004-01-01T00:00:00Z,22.468041436443546,"Spain: nuclear, share of electricity generated (%)",ESP 2004
+eia_world_electricity_annual,eia_intl:ESP:27,nuclear_share,2024-01-01T00:00:00Z,19.494000870364022,"Spain: nuclear, share of electricity generated (%)",ESP 2024
+eia_world_electricity_annual,eia_intl:FIN:27,nuclear_share,2004-01-01T00:00:00Z,25.598747345820335,"Finland: nuclear, share of electricity generated (%)",FIN 2004
+eia_world_electricity_annual,eia_intl:FIN:27,nuclear_share,2024-01-01T00:00:00Z,39.27051506957308,"Finland: nuclear, share of electricity generated (%)",FIN 2024
+eia_world_electricity_annual,eia_intl:FRA:27,nuclear_share,2004-01-01T00:00:00Z,78.2936529095198,"France: nuclear, share of electricity generated (%)",FRA 2004
+eia_world_electricity_annual,eia_intl:FRA:27,nuclear_share,2024-01-01T00:00:00Z,67.3272792659019,"France: nuclear, share of electricity generated (%)",FRA 2024
+eia_world_electricity_annual,eia_intl:GBR:27,nuclear_share,2004-01-01T00:00:00Z,19.66690042983094,"United Kingdom: nuclear, share of electricity generated (%)",GBR 2004
+eia_world_electricity_annual,eia_intl:GBR:27,nuclear_share,2024-01-01T00:00:00Z,13.934234599223698,"United Kingdom: nuclear, share of electricity generated (%)",GBR 2024
+eia_world_electricity_annual,eia_intl:HUN:27,nuclear_share,2004-01-01T00:00:00Z,34.18604651162791,"Hungary: nuclear, share of electricity generated (%)",HUN 2004
+eia_world_electricity_annual,eia_intl:HUN:27,nuclear_share,2024-01-01T00:00:00Z,41.0004880315698,"Hungary: nuclear, share of electricity generated (%)",HUN 2024
+eia_world_electricity_annual,eia_intl:IND:27,nuclear_share,2004-01-01T00:00:00Z,2.0139226256924534,"India: nuclear, share of electricity generated (%)",IND 2004
+eia_world_electricity_annual,eia_intl:IND:27,nuclear_share,2024-01-01T00:00:00Z,2.666312695638025,"India: nuclear, share of electricity generated (%)",IND 2024
+eia_world_electricity_annual,eia_intl:IRN:27,nuclear_share,2024-01-01T00:00:00Z,1.6558411972994038,"Iran: nuclear, share of electricity generated (%)",IRN 2024
+eia_world_electricity_annual,eia_intl:JPN:27,nuclear_share,2004-01-01T00:00:00Z,25.76808721506442,"Japan: nuclear, share of electricity generated (%)",JPN 2004
+eia_world_electricity_annual,eia_intl:JPN:27,nuclear_share,2024-01-01T00:00:00Z,9.146832903033003,"Japan: nuclear, share of electricity generated (%)",JPN 2024
+eia_world_electricity_annual,eia_intl:KOR:27,nuclear_share,2004-01-01T00:00:00Z,34.53359251812486,"South Korea: nuclear, share of electricity generated (%)",KOR 2004
+eia_world_electricity_annual,eia_intl:KOR:27,nuclear_share,2024-01-01T00:00:00Z,32.66731739499672,"South Korea: nuclear, share of electricity generated (%)",KOR 2024
+eia_world_electricity_annual,eia_intl:LTU:27,nuclear_share,2004-01-01T00:00:00Z,81.39680018154998,"Lithuania: nuclear, share of electricity generated (%)",LTU 2004
+eia_world_electricity_annual,eia_intl:MEX:27,nuclear_share,2004-01-01T00:00:00Z,3.6872390457253106,"Mexico: nuclear, share of electricity generated (%)",MEX 2004
+eia_world_electricity_annual,eia_intl:MEX:27,nuclear_share,2024-01-01T00:00:00Z,3.0964189110439424,"Mexico: nuclear, share of electricity generated (%)",MEX 2024
+eia_world_electricity_annual,eia_intl:NLD:27,nuclear_share,2004-01-01T00:00:00Z,3.6015394076454603,"Netherlands: nuclear, share of electricity generated (%)",NLD 2004
+eia_world_electricity_annual,eia_intl:NLD:27,nuclear_share,2024-01-01T00:00:00Z,2.8293875028787996,"Netherlands: nuclear, share of electricity generated (%)",NLD 2024
+eia_world_electricity_annual,eia_intl:PAK:27,nuclear_share,2004-01-01T00:00:00Z,2.24512586664185,"Pakistan: nuclear, share of electricity generated (%)",PAK 2004
+eia_world_electricity_annual,eia_intl:PAK:27,nuclear_share,2024-01-01T00:00:00Z,15.247913491383109,"Pakistan: nuclear, share of electricity generated (%)",PAK 2024
+eia_world_electricity_annual,eia_intl:ROU:27,nuclear_share,2004-01-01T00:00:00Z,9.375333499341895,"Romania: nuclear, share of electricity generated (%)",ROU 2004
+eia_world_electricity_annual,eia_intl:ROU:27,nuclear_share,2024-01-01T00:00:00Z,20.346899754825646,"Romania: nuclear, share of electricity generated (%)",ROU 2024
+eia_world_electricity_annual,eia_intl:RUS:27,nuclear_share,2004-01-01T00:00:00Z,15.026348495332037,"Russia: nuclear, share of electricity generated (%)",RUS 2004
+eia_world_electricity_annual,eia_intl:RUS:27,nuclear_share,2024-01-01T00:00:00Z,18.576112475840734,"Russia: nuclear, share of electricity generated (%)",RUS 2024
+eia_world_electricity_annual,eia_intl:SVK:27,nuclear_share,2004-01-01T00:00:00Z,54.85468172414963,"Slovakia: nuclear, share of electricity generated (%)",SVK 2004
+eia_world_electricity_annual,eia_intl:SVK:27,nuclear_share,2024-01-01T00:00:00Z,64.40035911963099,"Slovakia: nuclear, share of electricity generated (%)",SVK 2024
+eia_world_electricity_annual,eia_intl:SVN:27,nuclear_share,2004-01-01T00:00:00Z,34.83258704805186,"Slovenia: nuclear, share of electricity generated (%)",SVN 2004
+eia_world_electricity_annual,eia_intl:SVN:27,nuclear_share,2024-01-01T00:00:00Z,33.1338784111685,"Slovenia: nuclear, share of electricity generated (%)",SVN 2024
+eia_world_electricity_annual,eia_intl:SWE:27,nuclear_share,2004-01-01T00:00:00Z,50.53952542199688,"Sweden: nuclear, share of electricity generated (%)",SWE 2004
+eia_world_electricity_annual,eia_intl:SWE:27,nuclear_share,2024-01-01T00:00:00Z,29.11447752681725,"Sweden: nuclear, share of electricity generated (%)",SWE 2024
+eia_world_electricity_annual,eia_intl:TWN:27,nuclear_share,2004-01-01T00:00:00Z,18.426848536261463,"Taiwan: nuclear, share of electricity generated (%)",TWN 2004
+eia_world_electricity_annual,eia_intl:TWN:27,nuclear_share,2024-01-01T00:00:00Z,4.266580674165411,"Taiwan: nuclear, share of electricity generated (%)",TWN 2024
+eia_world_electricity_annual,eia_intl:UKR:27,nuclear_share,2004-01-01T00:00:00Z,46.51340694449913,"Ukraine: nuclear, share of electricity generated (%)",UKR 2004
+eia_world_electricity_annual,eia_intl:UKR:27,nuclear_share,2024-01-01T00:00:00Z,53.64652083508123,"Ukraine: nuclear, share of electricity generated (%)",UKR 2024
+eia_world_electricity_annual,eia_intl:USA:27,nuclear_share,2004-01-01T00:00:00Z,19.85831695952558,"United States: nuclear, share of electricity generated (%)",USA 2004
+eia_world_electricity_annual,eia_intl:USA:27,nuclear_share,2024-01-01T00:00:00Z,17.799794934055875,"United States: nuclear, share of electricity generated (%)",USA 2024
+eia_world_electricity_annual,eia_intl:ZAF:27,nuclear_share,2004-01-01T00:00:00Z,5.921109917859113,"South Africa: nuclear, share of electricity generated (%)",ZAF 2004
+eia_world_electricity_annual,eia_intl:ZAF:27,nuclear_share,2024-01-01T00:00:00Z,3.2112434761081903,"South Africa: nuclear, share of electricity generated (%)",ZAF 2024

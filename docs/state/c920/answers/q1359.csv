@@ -1,0 +1,157 @@
+# Chain 920, q1359: Of the countries that used 10 TWh of electricity or more, in how many did power's CO2 fall from 2015 to 2025 while the electricity used rose?
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:05:36Z
+# Careful: Our World in Data's energy data, from Ember: electricity demand (TWh) and the greenhouse gases of making it (CO2 equivalent), by country, 2015 and 2025. Countries that used 10 TWh or more in 2015; Ember's 2025 figures are held for fewer countries, so the count is of those with both years.
+# owid_ember_electricity_annual: Retrieved: 20261023T233120Z (UTC) by warehouse/connectors/owid_energy.py; the data retrieved 2026-10-23T23:07:14Z, last modified 2026-09-30T14:42:02Z
+# owid_ember_electricity_annual: Source: owid:energy Our World in Data, energy dataset (based on Ember's Yearly Electricity Data and Yearly Electricity Data Europe, 2026), https://ourworldindata.org/energy
+# owid_ember_electricity_annual: File holds 12406 rows, 1990-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 12406 rows: 0 new, 12406 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+owid_ember_electricity_annual,owid_energy:ARG,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-14.573593422537478,"Argentina: power's CO2, 2025 against 2015 (%)",ARG
+owid_ember_electricity_annual,owid_energy:ARG,electricity_demand_change_pct,2025-01-01T00:00:00Z,5.227361057131752,"Argentina: electricity used, 2025 against 2015 (%)",ARG
+owid_ember_electricity_annual,owid_energy:AUS,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-18.862630840617246,"Australia: power's CO2, 2025 against 2015 (%)",AUS
+owid_ember_electricity_annual,owid_energy:AUS,electricity_demand_change_pct,2025-01-01T00:00:00Z,12.736721918185756,"Australia: electricity used, 2025 against 2015 (%)",AUS
+owid_ember_electricity_annual,owid_energy:AUT,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-19.47318908748824,"Austria: power's CO2, 2025 against 2015 (%)",AUT
+owid_ember_electricity_annual,owid_energy:AUT,electricity_demand_change_pct,2025-01-01T00:00:00Z,5.567928730512239,"Austria: electricity used, 2025 against 2015 (%)",AUT
+owid_ember_electricity_annual,owid_energy:AZE,electricity_emissions_change_pct,2025-01-01T00:00:00Z,8.828939301042315,"Azerbaijan: power's CO2, 2025 against 2015 (%)",AZE
+owid_ember_electricity_annual,owid_energy:AZE,electricity_demand_change_pct,2025-01-01T00:00:00Z,11.30684145841867,"Azerbaijan: electricity used, 2025 against 2015 (%)",AZE
+owid_ember_electricity_annual,owid_energy:BEL,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-25.966101694915256,"Belgium: power's CO2, 2025 against 2015 (%)",BEL
+owid_ember_electricity_annual,owid_energy:BEL,electricity_demand_change_pct,2025-01-01T00:00:00Z,-3.2092139103209183,"Belgium: electricity used, 2025 against 2015 (%)",BEL
+owid_ember_electricity_annual,owid_energy:BGD,electricity_emissions_change_pct,2025-01-01T00:00:00Z,79.63563763414025,"Bangladesh: power's CO2, 2025 against 2015 (%)",BGD
+owid_ember_electricity_annual,owid_energy:BGD,electricity_demand_change_pct,2025-01-01T00:00:00Z,88.3835966172012,"Bangladesh: electricity used, 2025 against 2015 (%)",BGD
+owid_ember_electricity_annual,owid_energy:BGR,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-56.579493565794934,"Bulgaria: power's CO2, 2025 against 2015 (%)",BGR
+owid_ember_electricity_annual,owid_energy:BGR,electricity_demand_change_pct,2025-01-01T00:00:00Z,-4.196170993968007,"Bulgaria: electricity used, 2025 against 2015 (%)",BGR
+owid_ember_electricity_annual,owid_energy:BIH,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-24.472960586617788,"Bosnia and Herzegovina: power's CO2, 2025 against 2015 (%)",BIH
+owid_ember_electricity_annual,owid_energy:BIH,electricity_demand_change_pct,2025-01-01T00:00:00Z,-12.111990261716377,"Bosnia and Herzegovina: electricity used, 2025 against 2015 (%)",BIH
+owid_ember_electricity_annual,owid_energy:BLR,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-17.013888888888886,"Belarus: power's CO2, 2025 against 2015 (%)",BLR
+owid_ember_electricity_annual,owid_energy:BLR,electricity_demand_change_pct,2025-01-01T00:00:00Z,23.862707709071106,"Belarus: electricity used, 2025 against 2015 (%)",BLR
+owid_ember_electricity_annual,owid_energy:BRA,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-24.735497993433054,"Brazil: power's CO2, 2025 against 2015 (%)",BRA
+owid_ember_electricity_annual,owid_energy:BRA,electricity_demand_change_pct,2025-01-01T00:00:00Z,23.79312585277109,"Brazil: electricity used, 2025 against 2015 (%)",BRA
+owid_ember_electricity_annual,owid_energy:CAN,electricity_emissions_change_pct,2025-01-01T00:00:00Z,2.0922218575648133,"Canada: power's CO2, 2025 against 2015 (%)",CAN
+owid_ember_electricity_annual,owid_energy:CAN,electricity_demand_change_pct,2025-01-01T00:00:00Z,7.329399052447849,"Canada: electricity used, 2025 against 2015 (%)",CAN
+owid_ember_electricity_annual,owid_energy:CHE,electricity_emissions_change_pct,2025-01-01T00:00:00Z,8.51063829787233,"Switzerland: power's CO2, 2025 against 2015 (%)",CHE
+owid_ember_electricity_annual,owid_energy:CHE,electricity_demand_change_pct,2025-01-01T00:00:00Z,0.12300123001229846,"Switzerland: electricity used, 2025 against 2015 (%)",CHE
+owid_ember_electricity_annual,owid_energy:CHL,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-30.399348003259984,"Chile: power's CO2, 2025 against 2015 (%)",CHL
+owid_ember_electricity_annual,owid_energy:CHL,electricity_demand_change_pct,2025-01-01T00:00:00Z,18.14177012414897,"Chile: electricity used, 2025 against 2015 (%)",CHL
+owid_ember_electricity_annual,owid_energy:CHN,electricity_emissions_change_pct,2025-01-01T00:00:00Z,43.175947981716355,"China: power's CO2, 2025 against 2015 (%)",CHN
+owid_ember_electricity_annual,owid_energy:CHN,electricity_demand_change_pct,2025-01-01T00:00:00Z,82.06902970283379,"China: electricity used, 2025 against 2015 (%)",CHN
+owid_ember_electricity_annual,owid_energy:COL,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-21.378667908709826,"Colombia: power's CO2, 2025 against 2015 (%)",COL
+owid_ember_electricity_annual,owid_energy:COL,electricity_demand_change_pct,2025-01-01T00:00:00Z,18.115007735946364,"Colombia: electricity used, 2025 against 2015 (%)",COL
+owid_ember_electricity_annual,owid_energy:CRI,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-13.888888888888884,"Costa Rica: power's CO2, 2025 against 2015 (%)",CRI
+owid_ember_electricity_annual,owid_energy:CRI,electricity_demand_change_pct,2025-01-01T00:00:00Z,16.791744840525325,"Costa Rica: electricity used, 2025 against 2015 (%)",CRI
+owid_ember_electricity_annual,owid_energy:CZE,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-33.574402805172035,"Czechia: power's CO2, 2025 against 2015 (%)",CZE
+owid_ember_electricity_annual,owid_energy:CZE,electricity_demand_change_pct,2025-01-01T00:00:00Z,-2.772220634466993,"Czechia: electricity used, 2025 against 2015 (%)",CZE
+owid_ember_electricity_annual,owid_energy:DEU,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-48.74487386603703,"Germany: power's CO2, 2025 against 2015 (%)",DEU
+owid_ember_electricity_annual,owid_energy:DEU,electricity_demand_change_pct,2025-01-01T00:00:00Z,-11.951463047267685,"Germany: electricity used, 2025 against 2015 (%)",DEU
+owid_ember_electricity_annual,owid_energy:DNK,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-57.80730897009967,"Denmark: power's CO2, 2025 against 2015 (%)",DNK
+owid_ember_electricity_annual,owid_energy:DNK,electricity_demand_change_pct,2025-01-01T00:00:00Z,17.238397232631876,"Denmark: electricity used, 2025 against 2015 (%)",DNK
+owid_ember_electricity_annual,owid_energy:DOM,electricity_emissions_change_pct,2025-01-01T00:00:00Z,11.732355637030256,"Dominican Republic: power's CO2, 2025 against 2015 (%)",DOM
+owid_ember_electricity_annual,owid_energy:DOM,electricity_demand_change_pct,2025-01-01T00:00:00Z,26.0,"Dominican Republic: electricity used, 2025 against 2015 (%)",DOM
+owid_ember_electricity_annual,owid_energy:ECU,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-34.82642777155655,"Ecuador: power's CO2, 2025 against 2015 (%)",ECU
+owid_ember_electricity_annual,owid_energy:ECU,electricity_demand_change_pct,2025-01-01T00:00:00Z,39.31558935361217,"Ecuador: electricity used, 2025 against 2015 (%)",ECU
+owid_ember_electricity_annual,owid_energy:EGY,electricity_emissions_change_pct,2025-01-01T00:00:00Z,28.5077537375801,"Egypt: power's CO2, 2025 against 2015 (%)",EGY
+owid_ember_electricity_annual,owid_energy:EGY,electricity_demand_change_pct,2025-01-01T00:00:00Z,34.87357844760959,"Egypt: electricity used, 2025 against 2015 (%)",EGY
+owid_ember_electricity_annual,owid_energy:ESP,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-51.4332784184514,"Spain: power's CO2, 2025 against 2015 (%)",ESP
+owid_ember_electricity_annual,owid_energy:ESP,electricity_demand_change_pct,2025-01-01T00:00:00Z,-0.7002598902685508,"Spain: electricity used, 2025 against 2015 (%)",ESP
+owid_ember_electricity_annual,owid_energy:FIN,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-62.12970376301041,"Finland: power's CO2, 2025 against 2015 (%)",FIN
+owid_ember_electricity_annual,owid_energy:FIN,electricity_demand_change_pct,2025-01-01T00:00:00Z,3.3313713949381984,"Finland: electricity used, 2025 against 2015 (%)",FIN
+owid_ember_electricity_annual,owid_energy:FRA,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-30.468060052987934,"France: power's CO2, 2025 against 2015 (%)",FRA
+owid_ember_electricity_annual,owid_energy:FRA,electricity_demand_change_pct,2025-01-01T00:00:00Z,-6.551913425345046,"France: electricity used, 2025 against 2015 (%)",FRA
+owid_ember_electricity_annual,owid_energy:GBR,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-52.85608308605341,"United Kingdom: power's CO2, 2025 against 2015 (%)",GBR
+owid_ember_electricity_annual,owid_energy:GBR,electricity_demand_change_pct,2025-01-01T00:00:00Z,-10.722817934329687,"United Kingdom: electricity used, 2025 against 2015 (%)",GBR
+owid_ember_electricity_annual,owid_energy:GEO,electricity_emissions_change_pct,2025-01-01T00:00:00Z,16.568047337278102,"Georgia: power's CO2, 2025 against 2015 (%)",GEO
+owid_ember_electricity_annual,owid_energy:GEO,electricity_demand_change_pct,2025-01-01T00:00:00Z,36.23725671918443,"Georgia: electricity used, 2025 against 2015 (%)",GEO
+owid_ember_electricity_annual,owid_energy:GRC,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-40.40895813047711,"Greece: power's CO2, 2025 against 2015 (%)",GRC
+owid_ember_electricity_annual,owid_energy:GRC,electricity_demand_change_pct,2025-01-01T00:00:00Z,-8.407517309594459,"Greece: electricity used, 2025 against 2015 (%)",GRC
+owid_ember_electricity_annual,owid_energy:HRV,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-24.595469255663428,"Croatia: power's CO2, 2025 against 2015 (%)",HRV
+owid_ember_electricity_annual,owid_energy:HRV,electricity_demand_change_pct,2025-01-01T00:00:00Z,11.20354963948973,"Croatia: electricity used, 2025 against 2015 (%)",HRV
+owid_ember_electricity_annual,owid_energy:HUN,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-27.67364939360529,"Hungary: power's CO2, 2025 against 2015 (%)",HUN
+owid_ember_electricity_annual,owid_energy:HUN,electricity_demand_change_pct,2025-01-01T00:00:00Z,11.085870059064051,"Hungary: electricity used, 2025 against 2015 (%)",HUN
+owid_ember_electricity_annual,owid_energy:IND,electricity_emissions_change_pct,2025-01-01T00:00:00Z,41.800679041210074,"India: power's CO2, 2025 against 2015 (%)",IND
+owid_ember_electricity_annual,owid_energy:IND,electricity_demand_change_pct,2025-01-01T00:00:00Z,58.915042154656085,"India: electricity used, 2025 against 2015 (%)",IND
+owid_ember_electricity_annual,owid_energy:IRL,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-35.81244947453517,"Ireland: power's CO2, 2025 against 2015 (%)",IRL
+owid_ember_electricity_annual,owid_energy:IRL,electricity_demand_change_pct,2025-01-01T00:00:00Z,30.558446063128674,"Ireland: electricity used, 2025 against 2015 (%)",IRL
+owid_ember_electricity_annual,owid_energy:IRN,electricity_emissions_change_pct,2025-01-01T00:00:00Z,43.116398925379684,"Iran: power's CO2, 2025 against 2015 (%)",IRN
+owid_ember_electricity_annual,owid_energy:IRN,electricity_demand_change_pct,2025-01-01T00:00:00Z,42.52260690996865,"Iran: electricity used, 2025 against 2015 (%)",IRN
+owid_ember_electricity_annual,owid_energy:ISR,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-9.080692290402336,"Israel: power's CO2, 2025 against 2015 (%)",ISR
+owid_ember_electricity_annual,owid_energy:ISR,electricity_demand_change_pct,2025-01-01T00:00:00Z,28.23987802812129,"Israel: electricity used, 2025 against 2015 (%)",ISR
+owid_ember_electricity_annual,owid_energy:ITA,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-32.40068155322393,"Italy: power's CO2, 2025 against 2015 (%)",ITA
+owid_ember_electricity_annual,owid_energy:ITA,electricity_demand_change_pct,2025-01-01T00:00:00Z,-4.4406280667320885,"Italy: electricity used, 2025 against 2015 (%)",ITA
+owid_ember_electricity_annual,owid_energy:JPN,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-17.457091996103856,"Japan: power's CO2, 2025 against 2015 (%)",JPN
+owid_ember_electricity_annual,owid_energy:JPN,electricity_demand_change_pct,2025-01-01T00:00:00Z,-0.025239777889951576,"Japan: electricity used, 2025 against 2015 (%)",JPN
+owid_ember_electricity_annual,owid_energy:KAZ,electricity_emissions_change_pct,2025-01-01T00:00:00Z,29.988255252512076,"Kazakhstan: power's CO2, 2025 against 2015 (%)",KAZ
+owid_ember_electricity_annual,owid_energy:KAZ,electricity_demand_change_pct,2025-01-01T00:00:00Z,37.5886524822695,"Kazakhstan: electricity used, 2025 against 2015 (%)",KAZ
+owid_ember_electricity_annual,owid_energy:KGZ,electricity_emissions_change_pct,2025-01-01T00:00:00Z,20.500000000000007,"Kyrgyzstan: power's CO2, 2025 against 2015 (%)",KGZ
+owid_ember_electricity_annual,owid_energy:KGZ,electricity_demand_change_pct,2025-01-01T00:00:00Z,43.35560504825538,"Kyrgyzstan: electricity used, 2025 against 2015 (%)",KGZ
+owid_ember_electricity_annual,owid_energy:KOR,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-2.474450642009507,"South Korea: power's CO2, 2025 against 2015 (%)",KOR
+owid_ember_electricity_annual,owid_energy:KOR,electricity_demand_change_pct,2025-01-01T00:00:00Z,14.03066812705367,"South Korea: electricity used, 2025 against 2015 (%)",KOR
+owid_ember_electricity_annual,owid_energy:KWT,electricity_emissions_change_pct,2025-01-01T00:00:00Z,32.25298221922124,"Kuwait: power's CO2, 2025 against 2015 (%)",KWT
+owid_ember_electricity_annual,owid_energy:KWT,electricity_demand_change_pct,2025-01-01T00:00:00Z,35.417276720351396,"Kuwait: electricity used, 2025 against 2015 (%)",KWT
+owid_ember_electricity_annual,owid_energy:LKA,electricity_emissions_change_pct,2025-01-01T00:00:00Z,2.898550724637672,"Sri Lanka: power's CO2, 2025 against 2015 (%)",LKA
+owid_ember_electricity_annual,owid_energy:LKA,electricity_demand_change_pct,2025-01-01T00:00:00Z,30.582891748675255,"Sri Lanka: electricity used, 2025 against 2015 (%)",LKA
+owid_ember_electricity_annual,owid_energy:LTU,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-1.6000000000000014,"Lithuania: power's CO2, 2025 against 2015 (%)",LTU
+owid_ember_electricity_annual,owid_energy:LTU,electricity_demand_change_pct,2025-01-01T00:00:00Z,7.692307692307687,"Lithuania: electricity used, 2025 against 2015 (%)",LTU
+owid_ember_electricity_annual,owid_energy:MAR,electricity_emissions_change_pct,2025-01-01T00:00:00Z,38.66248693834902,"Morocco: power's CO2, 2025 against 2015 (%)",MAR
+owid_ember_electricity_annual,owid_energy:MAR,electricity_demand_change_pct,2025-01-01T00:00:00Z,38.27408256880733,"Morocco: electricity used, 2025 against 2015 (%)",MAR
+owid_ember_electricity_annual,owid_energy:MEX,electricity_emissions_change_pct,2025-01-01T00:00:00Z,2.1182860591430375,"Mexico: power's CO2, 2025 against 2015 (%)",MEX
+owid_ember_electricity_annual,owid_energy:MEX,electricity_demand_change_pct,2025-01-01T00:00:00Z,15.166779682908714,"Mexico: electricity used, 2025 against 2015 (%)",MEX
+owid_ember_electricity_annual,owid_energy:MYS,electricity_emissions_change_pct,2025-01-01T00:00:00Z,20.50771528123445,"Malaysia: power's CO2, 2025 against 2015 (%)",MYS
+owid_ember_electricity_annual,owid_energy:MYS,electricity_demand_change_pct,2025-01-01T00:00:00Z,33.1667998934186,"Malaysia: electricity used, 2025 against 2015 (%)",MYS
+owid_ember_electricity_annual,owid_energy:NGA,electricity_emissions_change_pct,2025-01-01T00:00:00Z,7.740466704610127,"Nigeria: power's CO2, 2025 against 2015 (%)",NGA
+owid_ember_electricity_annual,owid_energy:NGA,electricity_demand_change_pct,2025-01-01T00:00:00Z,18.29966837503769,"Nigeria: electricity used, 2025 against 2015 (%)",NGA
+owid_ember_electricity_annual,owid_energy:NLD,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-43.06156405990017,"Netherlands: power's CO2, 2025 against 2015 (%)",NLD
+owid_ember_electricity_annual,owid_energy:NLD,electricity_demand_change_pct,2025-01-01T00:00:00Z,2.8622388313232605,"Netherlands: electricity used, 2025 against 2015 (%)",NLD
+owid_ember_electricity_annual,owid_energy:NOR,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-6.029106029106024,"Norway: power's CO2, 2025 against 2015 (%)",NOR
+owid_ember_electricity_annual,owid_energy:NOR,electricity_demand_change_pct,2025-01-01T00:00:00Z,7.292559407869104,"Norway: electricity used, 2025 against 2015 (%)",NOR
+owid_ember_electricity_annual,owid_energy:NZL,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-35.36977491961415,"New Zealand: power's CO2, 2025 against 2015 (%)",NZL
+owid_ember_electricity_annual,owid_energy:NZL,electricity_demand_change_pct,2025-01-01T00:00:00Z,-0.5278861602019735,"New Zealand: electricity used, 2025 against 2015 (%)",NZL
+owid_ember_electricity_annual,owid_energy:OMN,electricity_emissions_change_pct,2025-01-01T00:00:00Z,54.843918191603876,"Oman: power's CO2, 2025 against 2015 (%)",OMN
+owid_ember_electricity_annual,owid_energy:OMN,electricity_demand_change_pct,2025-01-01T00:00:00Z,61.34351145038168,"Oman: electricity used, 2025 against 2015 (%)",OMN
+owid_ember_electricity_annual,owid_energy:PAK,electricity_emissions_change_pct,2025-01-01T00:00:00Z,38.78850102669404,"Pakistan: power's CO2, 2025 against 2015 (%)",PAK
+owid_ember_electricity_annual,owid_energy:PAK,electricity_demand_change_pct,2025-01-01T00:00:00Z,72.63576158940397,"Pakistan: electricity used, 2025 against 2015 (%)",PAK
+owid_ember_electricity_annual,owid_energy:PER,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-2.4390243902439046,"Peru: power's CO2, 2025 against 2015 (%)",PER
+owid_ember_electricity_annual,owid_energy:PER,electricity_demand_change_pct,2025-01-01T00:00:00Z,25.404396515968486,"Peru: electricity used, 2025 against 2015 (%)",PER
+owid_ember_electricity_annual,owid_energy:PHL,electricity_emissions_change_pct,2025-01-01T00:00:00Z,61.34996658498552,"Philippines: power's CO2, 2025 against 2015 (%)",PHL
+owid_ember_electricity_annual,owid_energy:PHL,electricity_demand_change_pct,2025-01-01T00:00:00Z,49.41747572815534,"Philippines: electricity used, 2025 against 2015 (%)",PHL
+owid_ember_electricity_annual,owid_energy:POL,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-24.865541884623887,"Poland: power's CO2, 2025 against 2015 (%)",POL
+owid_ember_electricity_annual,owid_energy:POL,electricity_demand_change_pct,2025-01-01T00:00:00Z,6.306031591144712,"Poland: electricity used, 2025 against 2015 (%)",POL
+owid_ember_electricity_annual,owid_energy:PRI,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-6.7463106113843985,"Puerto Rico: power's CO2, 2025 against 2015 (%)",PRI
+owid_ember_electricity_annual,owid_energy:PRI,electricity_demand_change_pct,2025-01-01T00:00:00Z,-3.0143540669856472,"Puerto Rico: electricity used, 2025 against 2015 (%)",PRI
+owid_ember_electricity_annual,owid_energy:PRT,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-69.10722720831366,"Portugal: power's CO2, 2025 against 2015 (%)",PRT
+owid_ember_electricity_annual,owid_energy:PRT,electricity_demand_change_pct,2025-01-01T00:00:00Z,13.162329151844233,"Portugal: electricity used, 2025 against 2015 (%)",PRT
+owid_ember_electricity_annual,owid_energy:PRY,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-17.037037037037038,"Paraguay: power's CO2, 2025 against 2015 (%)",PRY
+owid_ember_electricity_annual,owid_energy:PRY,electricity_demand_change_pct,2025-01-01T00:00:00Z,100.8807588075881,"Paraguay: electricity used, 2025 against 2015 (%)",PRY
+owid_ember_electricity_annual,owid_energy:QAT,electricity_emissions_change_pct,2025-01-01T00:00:00Z,30.263157894736835,"Qatar: power's CO2, 2025 against 2015 (%)",QAT
+owid_ember_electricity_annual,owid_energy:QAT,electricity_demand_change_pct,2025-01-01T00:00:00Z,34.95075666586595,"Qatar: electricity used, 2025 against 2015 (%)",QAT
+owid_ember_electricity_annual,owid_energy:ROU,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-48.45233182005778,"Romania: power's CO2, 2025 against 2015 (%)",ROU
+owid_ember_electricity_annual,owid_energy:ROU,electricity_demand_change_pct,2025-01-01T00:00:00Z,-7.704055659256747,"Romania: electricity used, 2025 against 2015 (%)",ROU
+owid_ember_electricity_annual,owid_energy:RUS,electricity_emissions_change_pct,2025-01-01T00:00:00Z,13.082614836520023,"Russia: power's CO2, 2025 against 2015 (%)",RUS
+owid_ember_electricity_annual,owid_energy:RUS,electricity_demand_change_pct,2025-01-01T00:00:00Z,11.38565570277208,"Russia: electricity used, 2025 against 2015 (%)",RUS
+owid_ember_electricity_annual,owid_energy:SGP,electricity_emissions_change_pct,2025-01-01T00:00:00Z,17.30090231463319,"Singapore: power's CO2, 2025 against 2015 (%)",SGP
+owid_ember_electricity_annual,owid_energy:SGP,electricity_demand_change_pct,2025-01-01T00:00:00Z,20.206841686555286,"Singapore: electricity used, 2025 against 2015 (%)",SGP
+owid_ember_electricity_annual,owid_energy:SRB,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-8.934953538241597,"Serbia: power's CO2, 2025 against 2015 (%)",SRB
+owid_ember_electricity_annual,owid_energy:SRB,electricity_demand_change_pct,2025-01-01T00:00:00Z,1.9907281156258616,"Serbia: electricity used, 2025 against 2015 (%)",SRB
+owid_ember_electricity_annual,owid_energy:SVK,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-41.52542372881356,"Slovakia: power's CO2, 2025 against 2015 (%)",SVK
+owid_ember_electricity_annual,owid_energy:SVK,electricity_demand_change_pct,2025-01-01T00:00:00Z,-7.790417097552571,"Slovakia: electricity used, 2025 against 2015 (%)",SVK
+owid_ember_electricity_annual,owid_energy:SVN,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-42.004264392324096,"Slovenia: power's CO2, 2025 against 2015 (%)",SVN
+owid_ember_electricity_annual,owid_energy:SVN,electricity_demand_change_pct,2025-01-01T00:00:00Z,-2.9830508474576245,"Slovenia: electricity used, 2025 against 2015 (%)",SVN
+owid_ember_electricity_annual,owid_energy:SWE,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-9.063444108761331,"Sweden: power's CO2, 2025 against 2015 (%)",SWE
+owid_ember_electricity_annual,owid_energy:SWE,electricity_demand_change_pct,2025-01-01T00:00:00Z,-1.6427546628407508,"Sweden: electricity used, 2025 against 2015 (%)",SWE
+owid_ember_electricity_annual,owid_energy:THA,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-3.2583105753837494,"Thailand: power's CO2, 2025 against 2015 (%)",THA
+owid_ember_electricity_annual,owid_energy:THA,electricity_demand_change_pct,2025-01-01T00:00:00Z,18.48615643751974,"Thailand: electricity used, 2025 against 2015 (%)",THA
+owid_ember_electricity_annual,owid_energy:TJK,electricity_emissions_change_pct,2025-01-01T00:00:00Z,225.45454545454544,"Tajikistan: power's CO2, 2025 against 2015 (%)",TJK
+owid_ember_electricity_annual,owid_energy:TJK,electricity_demand_change_pct,2025-01-01T00:00:00Z,23.072060682680153,"Tajikistan: electricity used, 2025 against 2015 (%)",TJK
+owid_ember_electricity_annual,owid_energy:TUN,electricity_emissions_change_pct,2025-01-01T00:00:00Z,13.01989150090417,"Tunisia: power's CO2, 2025 against 2015 (%)",TUN
+owid_ember_electricity_annual,owid_energy:TUN,electricity_demand_change_pct,2025-01-01T00:00:00Z,28.482972136222905,"Tunisia: electricity used, 2025 against 2015 (%)",TUN
+owid_ember_electricity_annual,owid_energy:TUR,electricity_emissions_change_pct,2025-01-01T00:00:00Z,27.16881150643451,"Turkey: power's CO2, 2025 against 2015 (%)",TUR
+owid_ember_electricity_annual,owid_energy:TUR,electricity_demand_change_pct,2025-01-01T00:00:00Z,32.44891046629785,"Turkey: electricity used, 2025 against 2015 (%)",TUR
+owid_ember_electricity_annual,owid_energy:TWN,electricity_emissions_change_pct,2025-01-01T00:00:00Z,8.78708447515788,"Taiwan: power's CO2, 2025 against 2015 (%)",TWN
+owid_ember_electricity_annual,owid_energy:TWN,electricity_demand_change_pct,2025-01-01T00:00:00Z,11.718447354148909,"Taiwan: electricity used, 2025 against 2015 (%)",TWN
+owid_ember_electricity_annual,owid_energy:URY,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-29.411764705882348,"Uruguay: power's CO2, 2025 against 2015 (%)",URY
+owid_ember_electricity_annual,owid_energy:URY,electricity_demand_change_pct,2025-01-01T00:00:00Z,18.76006441223832,"Uruguay: electricity used, 2025 against 2015 (%)",URY
+owid_ember_electricity_annual,owid_energy:USA,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-15.740619498639663,"United States: power's CO2, 2025 against 2015 (%)",USA
+owid_ember_electricity_annual,owid_energy:USA,electricity_demand_change_pct,2025-01-01T00:00:00Z,9.279247155874003,"United States: electricity used, 2025 against 2015 (%)",USA
+owid_ember_electricity_annual,owid_energy:UZB,electricity_emissions_change_pct,2025-01-01T00:00:00Z,35.850830460670636,"Uzbekistan: power's CO2, 2025 against 2015 (%)",UZB
+owid_ember_electricity_annual,owid_energy:UZB,electricity_demand_change_pct,2025-01-01T00:00:00Z,59.71133285816108,"Uzbekistan: electricity used, 2025 against 2015 (%)",UZB
+owid_ember_electricity_annual,owid_energy:VNM,electricity_emissions_change_pct,2025-01-01T00:00:00Z,82.33116302821398,"Vietnam: power's CO2, 2025 against 2015 (%)",VNM
+owid_ember_electricity_annual,owid_energy:VNM,electricity_demand_change_pct,2025-01-01T00:00:00Z,92.49278742864158,"Vietnam: electricity used, 2025 against 2015 (%)",VNM
+owid_ember_electricity_annual,owid_energy:ZAF,electricity_emissions_change_pct,2025-01-01T00:00:00Z,-14.16725654767924,"South Africa: power's CO2, 2025 against 2015 (%)",ZAF
+owid_ember_electricity_annual,owid_energy:ZAF,electricity_demand_change_pct,2025-01-01T00:00:00Z,-4.692152917505032,"South Africa: electricity used, 2025 against 2015 (%)",ZAF

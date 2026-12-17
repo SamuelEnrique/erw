@@ -500,7 +500,7 @@ def q1358():
     put("q1358", "count_fell", sum(1 for c in st if g[(c, "2", "2024")] < g[(c, "2", "2014")]))
     for c in hit:
         put("q1358", f"{c}_ratio", g[(c, "2", "2024")] / g[(c, "2", "2014")])
-    put("q1358", "USA_pct", pct(g[("USA", "2", "2024")], g[("USA", "2", "2014")]))
+    put("q1358", "USA_pct", pct(g[("USA", "2", "2024")], g[("USA", "2", "2014")])); put("q1358", "USA_twh_2024", g[("USA", "2", "2024")] / 1e6)
     put("q1358", "CHN_twh_2014", g[("CHN", "2", "2014")] / 1e6); put("q1358", "CHN_twh_2024", g[("CHN", "2", "2024")] / 1e6)
 
 

@@ -1,0 +1,109 @@
+# Chain 920, q1352: In how many states did plug-in hybrids outnumber fully electric cars in 2025, against 2020?
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:05:36Z
+# Careful: DOE's Alternative Fuels Data Center: light-duty vehicles registered by state, from Experian's registration data: plug-in hybrids (a battery charged from the plug and a petrol engine) against fully electric cars. A count of vehicles on the road, not of sales.
+# afdc_vehicle_registrations_annual: Retrieved: 20261023T195027Z (UTC) by warehouse/connectors/afdc_registrations.py
+# afdc_vehicle_registrations_annual: Source: doe:afdc_vehicle_registrations U.S. Department of Energy, Alternative Fuels Data Center, Vehicle Registration Counts by State, https://afdc.energy.gov/vehicle-registration
+# afdc_vehicle_registrations_annual: File holds 6240 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+afdc_vehicle_registrations_annual,afdc_reg:AK,phev_over_ev,2020-01-01T00:00:00Z,0.4444444444444444,Alaska: plug-in hybrids per fully electric car,AK 2020
+afdc_vehicle_registrations_annual,afdc_reg:AL,phev_over_ev,2020-01-01T00:00:00Z,0.7241379310344828,Alabama: plug-in hybrids per fully electric car,AL 2020
+afdc_vehicle_registrations_annual,afdc_reg:AR,phev_over_ev,2020-01-01T00:00:00Z,0.8461538461538461,Arkansas: plug-in hybrids per fully electric car,AR 2020
+afdc_vehicle_registrations_annual,afdc_reg:AZ,phev_over_ev,2020-01-01T00:00:00Z,0.3888888888888889,Arizona: plug-in hybrids per fully electric car,AZ 2020
+afdc_vehicle_registrations_annual,afdc_reg:CA,phev_over_ev,2020-01-01T00:00:00Z,0.6242652245473783,California: plug-in hybrids per fully electric car,CA 2020
+afdc_vehicle_registrations_annual,afdc_reg:CO,phev_over_ev,2020-01-01T00:00:00Z,0.43724696356275305,Colorado: plug-in hybrids per fully electric car,CO 2020
+afdc_vehicle_registrations_annual,afdc_reg:CT,phev_over_ev,2020-01-01T00:00:00Z,0.6888888888888889,Connecticut: plug-in hybrids per fully electric car,CT 2020
+afdc_vehicle_registrations_annual,afdc_reg:DC,phev_over_ev,2020-01-01T00:00:00Z,0.6666666666666666,the District of Columbia: plug-in hybrids per fully electric car,DC 2020
+afdc_vehicle_registrations_annual,afdc_reg:DE,phev_over_ev,2020-01-01T00:00:00Z,0.7894736842105263,Delaware: plug-in hybrids per fully electric car,DE 2020
+afdc_vehicle_registrations_annual,afdc_reg:FL,phev_over_ev,2020-01-01T00:00:00Z,0.3848797250859107,Florida: plug-in hybrids per fully electric car,FL 2020
+afdc_vehicle_registrations_annual,afdc_reg:GA,phev_over_ev,2020-01-01T00:00:00Z,0.4,Georgia: plug-in hybrids per fully electric car,GA 2020
+afdc_vehicle_registrations_annual,afdc_reg:HI,phev_over_ev,2020-01-01T00:00:00Z,0.29906542056074764,Hawaii: plug-in hybrids per fully electric car,HI 2020
+afdc_vehicle_registrations_annual,afdc_reg:IA,phev_over_ev,2020-01-01T00:00:00Z,1.1304347826086956,Iowa: plug-in hybrids per fully electric car,IA 2020
+afdc_vehicle_registrations_annual,afdc_reg:ID,phev_over_ev,2020-01-01T00:00:00Z,0.7391304347826086,Idaho: plug-in hybrids per fully electric car,ID 2020
+afdc_vehicle_registrations_annual,afdc_reg:IL,phev_over_ev,2020-01-01T00:00:00Z,0.5,Illinois: plug-in hybrids per fully electric car,IL 2020
+afdc_vehicle_registrations_annual,afdc_reg:IN,phev_over_ev,2020-01-01T00:00:00Z,0.7571428571428571,Indiana: plug-in hybrids per fully electric car,IN 2020
+afdc_vehicle_registrations_annual,afdc_reg:KS,phev_over_ev,2020-01-01T00:00:00Z,0.7741935483870968,Kansas: plug-in hybrids per fully electric car,KS 2020
+afdc_vehicle_registrations_annual,afdc_reg:KY,phev_over_ev,2020-01-01T00:00:00Z,0.8076923076923077,Kentucky: plug-in hybrids per fully electric car,KY 2020
+afdc_vehicle_registrations_annual,afdc_reg:LA,phev_over_ev,2020-01-01T00:00:00Z,0.6,Louisiana: plug-in hybrids per fully electric car,LA 2020
+afdc_vehicle_registrations_annual,afdc_reg:MA,phev_over_ev,2020-01-01T00:00:00Z,0.7428571428571429,Massachusetts: plug-in hybrids per fully electric car,MA 2020
+afdc_vehicle_registrations_annual,afdc_reg:MD,phev_over_ev,2020-01-01T00:00:00Z,0.6611111111111111,Maryland: plug-in hybrids per fully electric car,MD 2020
+afdc_vehicle_registrations_annual,afdc_reg:ME,phev_over_ev,2020-01-01T00:00:00Z,1.4736842105263157,Maine: plug-in hybrids per fully electric car,ME 2020
+afdc_vehicle_registrations_annual,afdc_reg:MI,phev_over_ev,2020-01-01T00:00:00Z,1.179245283018868,Michigan: plug-in hybrids per fully electric car,MI 2020
+afdc_vehicle_registrations_annual,afdc_reg:MN,phev_over_ev,2020-01-01T00:00:00Z,0.6442307692307693,Minnesota: plug-in hybrids per fully electric car,MN 2020
+afdc_vehicle_registrations_annual,afdc_reg:MO,phev_over_ev,2020-01-01T00:00:00Z,0.7910447761194029,Missouri: plug-in hybrids per fully electric car,MO 2020
+afdc_vehicle_registrations_annual,afdc_reg:MS,phev_over_ev,2020-01-01T00:00:00Z,0.875,Mississippi: plug-in hybrids per fully electric car,MS 2020
+afdc_vehicle_registrations_annual,afdc_reg:MT,phev_over_ev,2020-01-01T00:00:00Z,0.6666666666666666,Montana: plug-in hybrids per fully electric car,MT 2020
+afdc_vehicle_registrations_annual,afdc_reg:NC,phev_over_ev,2020-01-01T00:00:00Z,0.5740740740740741,North Carolina: plug-in hybrids per fully electric car,NC 2020
+afdc_vehicle_registrations_annual,afdc_reg:ND,phev_over_ev,2020-01-01T00:00:00Z,1.5,North Dakota: plug-in hybrids per fully electric car,ND 2020
+afdc_vehicle_registrations_annual,afdc_reg:NE,phev_over_ev,2020-01-01T00:00:00Z,0.7222222222222222,Nebraska: plug-in hybrids per fully electric car,NE 2020
+afdc_vehicle_registrations_annual,afdc_reg:NH,phev_over_ev,2020-01-01T00:00:00Z,0.9259259259259259,New Hampshire: plug-in hybrids per fully electric car,NH 2020
+afdc_vehicle_registrations_annual,afdc_reg:NJ,phev_over_ev,2020-01-01T00:00:00Z,0.42105263157894735,New Jersey: plug-in hybrids per fully electric car,NJ 2020
+afdc_vehicle_registrations_annual,afdc_reg:NM,phev_over_ev,2020-01-01T00:00:00Z,0.7307692307692307,New Mexico: plug-in hybrids per fully electric car,NM 2020
+afdc_vehicle_registrations_annual,afdc_reg:NV,phev_over_ev,2020-01-01T00:00:00Z,0.38181818181818183,Nevada: plug-in hybrids per fully electric car,NV 2020
+afdc_vehicle_registrations_annual,afdc_reg:NY,phev_over_ev,2020-01-01T00:00:00Z,1.0,New York: plug-in hybrids per fully electric car,NY 2020
+afdc_vehicle_registrations_annual,afdc_reg:OH,phev_over_ev,2020-01-01T00:00:00Z,0.6551724137931034,Ohio: plug-in hybrids per fully electric car,OH 2020
+afdc_vehicle_registrations_annual,afdc_reg:OK,phev_over_ev,2020-01-01T00:00:00Z,0.5294117647058824,Oklahoma: plug-in hybrids per fully electric car,OK 2020
+afdc_vehicle_registrations_annual,afdc_reg:OR,phev_over_ev,2020-01-01T00:00:00Z,0.5175438596491229,Oregon: plug-in hybrids per fully electric car,OR 2020
+afdc_vehicle_registrations_annual,afdc_reg:PA,phev_over_ev,2020-01-01T00:00:00Z,0.7314285714285714,Pennsylvania: plug-in hybrids per fully electric car,PA 2020
+afdc_vehicle_registrations_annual,afdc_reg:RI,phev_over_ev,2020-01-01T00:00:00Z,1.0,Rhode Island: plug-in hybrids per fully electric car,RI 2020
+afdc_vehicle_registrations_annual,afdc_reg:SC,phev_over_ev,2020-01-01T00:00:00Z,0.6818181818181818,South Carolina: plug-in hybrids per fully electric car,SC 2020
+afdc_vehicle_registrations_annual,afdc_reg:SD,phev_over_ev,2020-01-01T00:00:00Z,1.25,South Dakota: plug-in hybrids per fully electric car,SD 2020
+afdc_vehicle_registrations_annual,afdc_reg:TN,phev_over_ev,2020-01-01T00:00:00Z,0.5512820512820513,Tennessee: plug-in hybrids per fully electric car,TN 2020
+afdc_vehicle_registrations_annual,afdc_reg:TX,phev_over_ev,2020-01-01T00:00:00Z,0.39080459770114945,Texas: plug-in hybrids per fully electric car,TX 2020
+afdc_vehicle_registrations_annual,afdc_reg:UT,phev_over_ev,2020-01-01T00:00:00Z,0.4642857142857143,Utah: plug-in hybrids per fully electric car,UT 2020
+afdc_vehicle_registrations_annual,afdc_reg:VA,phev_over_ev,2020-01-01T00:00:00Z,0.5463414634146342,Virginia: plug-in hybrids per fully electric car,VA 2020
+afdc_vehicle_registrations_annual,afdc_reg:VT,phev_over_ev,2020-01-01T00:00:00Z,1.0454545454545454,Vermont: plug-in hybrids per fully electric car,VT 2020
+afdc_vehicle_registrations_annual,afdc_reg:WA,phev_over_ev,2020-01-01T00:00:00Z,0.36435643564356435,Washington: plug-in hybrids per fully electric car,WA 2020
+afdc_vehicle_registrations_annual,afdc_reg:WI,phev_over_ev,2020-01-01T00:00:00Z,0.9365079365079365,Wisconsin: plug-in hybrids per fully electric car,WI 2020
+afdc_vehicle_registrations_annual,afdc_reg:WV,phev_over_ev,2020-01-01T00:00:00Z,1.1666666666666667,West Virginia: plug-in hybrids per fully electric car,WV 2020
+afdc_vehicle_registrations_annual,afdc_reg:WY,phev_over_ev,2020-01-01T00:00:00Z,1.0,Wyoming: plug-in hybrids per fully electric car,WY 2020
+afdc_vehicle_registrations_annual,afdc_reg:AK,phev_over_ev,2025-01-01T00:00:00Z,0.3170731707317073,Alaska: plug-in hybrids per fully electric car,AK 2025
+afdc_vehicle_registrations_annual,afdc_reg:AL,phev_over_ev,2025-01-01T00:00:00Z,0.3401639344262295,Alabama: plug-in hybrids per fully electric car,AL 2025
+afdc_vehicle_registrations_annual,afdc_reg:AR,phev_over_ev,2025-01-01T00:00:00Z,0.3983739837398374,Arkansas: plug-in hybrids per fully electric car,AR 2025
+afdc_vehicle_registrations_annual,afdc_reg:AZ,phev_over_ev,2025-01-01T00:00:00Z,0.2390691114245416,Arizona: plug-in hybrids per fully electric car,AZ 2025
+afdc_vehicle_registrations_annual,afdc_reg:CA,phev_over_ev,2025-01-01T00:00:00Z,0.2663447452661277,California: plug-in hybrids per fully electric car,CA 2025
+afdc_vehicle_registrations_annual,afdc_reg:CO,phev_over_ev,2025-01-01T00:00:00Z,0.35073710073710074,Colorado: plug-in hybrids per fully electric car,CO 2025
+afdc_vehicle_registrations_annual,afdc_reg:CT,phev_over_ev,2025-01-01T00:00:00Z,0.5409836065573771,Connecticut: plug-in hybrids per fully electric car,CT 2025
+afdc_vehicle_registrations_annual,afdc_reg:DC,phev_over_ev,2025-01-01T00:00:00Z,0.3798449612403101,the District of Columbia: plug-in hybrids per fully electric car,DC 2025
+afdc_vehicle_registrations_annual,afdc_reg:DE,phev_over_ev,2025-01-01T00:00:00Z,0.38125,Delaware: plug-in hybrids per fully electric car,DE 2025
+afdc_vehicle_registrations_annual,afdc_reg:FL,phev_over_ev,2025-01-01T00:00:00Z,0.19626998223801065,Florida: plug-in hybrids per fully electric car,FL 2025
+afdc_vehicle_registrations_annual,afdc_reg:GA,phev_over_ev,2025-01-01T00:00:00Z,0.20409429280397023,Georgia: plug-in hybrids per fully electric car,GA 2025
+afdc_vehicle_registrations_annual,afdc_reg:HI,phev_over_ev,2025-01-01T00:00:00Z,0.2678062678062678,Hawaii: plug-in hybrids per fully electric car,HI 2025
+afdc_vehicle_registrations_annual,afdc_reg:IA,phev_over_ev,2025-01-01T00:00:00Z,0.5827814569536424,Iowa: plug-in hybrids per fully electric car,IA 2025
+afdc_vehicle_registrations_annual,afdc_reg:ID,phev_over_ev,2025-01-01T00:00:00Z,0.475177304964539,Idaho: plug-in hybrids per fully electric car,ID 2025
+afdc_vehicle_registrations_annual,afdc_reg:IL,phev_over_ev,2025-01-01T00:00:00Z,0.3129169193450576,Illinois: plug-in hybrids per fully electric car,IL 2025
+afdc_vehicle_registrations_annual,afdc_reg:IN,phev_over_ev,2025-01-01T00:00:00Z,0.4110169491525424,Indiana: plug-in hybrids per fully electric car,IN 2025
+afdc_vehicle_registrations_annual,afdc_reg:KS,phev_over_ev,2025-01-01T00:00:00Z,0.41711229946524064,Kansas: plug-in hybrids per fully electric car,KS 2025
+afdc_vehicle_registrations_annual,afdc_reg:KY,phev_over_ev,2025-01-01T00:00:00Z,0.41545893719806765,Kentucky: plug-in hybrids per fully electric car,KY 2025
+afdc_vehicle_registrations_annual,afdc_reg:LA,phev_over_ev,2025-01-01T00:00:00Z,0.252212389380531,Louisiana: plug-in hybrids per fully electric car,LA 2025
+afdc_vehicle_registrations_annual,afdc_reg:MA,phev_over_ev,2025-01-01T00:00:00Z,0.5267778753292361,Massachusetts: plug-in hybrids per fully electric car,MA 2025
+afdc_vehicle_registrations_annual,afdc_reg:MD,phev_over_ev,2025-01-01T00:00:00Z,0.34439834024896265,Maryland: plug-in hybrids per fully electric car,MD 2025
+afdc_vehicle_registrations_annual,afdc_reg:ME,phev_over_ev,2025-01-01T00:00:00Z,0.865546218487395,Maine: plug-in hybrids per fully electric car,ME 2025
+afdc_vehicle_registrations_annual,afdc_reg:MI,phev_over_ev,2025-01-01T00:00:00Z,0.3738898756660746,Michigan: plug-in hybrids per fully electric car,MI 2025
+afdc_vehicle_registrations_annual,afdc_reg:MN,phev_over_ev,2025-01-01T00:00:00Z,0.41471571906354515,Minnesota: plug-in hybrids per fully electric car,MN 2025
+afdc_vehicle_registrations_annual,afdc_reg:MO,phev_over_ev,2025-01-01T00:00:00Z,0.448512585812357,Missouri: plug-in hybrids per fully electric car,MO 2025
+afdc_vehicle_registrations_annual,afdc_reg:MS,phev_over_ev,2025-01-01T00:00:00Z,0.4166666666666667,Mississippi: plug-in hybrids per fully electric car,MS 2025
+afdc_vehicle_registrations_annual,afdc_reg:MT,phev_over_ev,2025-01-01T00:00:00Z,0.6086956521739131,Montana: plug-in hybrids per fully electric car,MT 2025
+afdc_vehicle_registrations_annual,afdc_reg:NC,phev_over_ev,2025-01-01T00:00:00Z,0.29338842975206614,North Carolina: plug-in hybrids per fully electric car,NC 2025
+afdc_vehicle_registrations_annual,afdc_reg:ND,phev_over_ev,2025-01-01T00:00:00Z,0.5789473684210527,North Dakota: plug-in hybrids per fully electric car,ND 2025
+afdc_vehicle_registrations_annual,afdc_reg:NE,phev_over_ev,2025-01-01T00:00:00Z,0.4661016949152542,Nebraska: plug-in hybrids per fully electric car,NE 2025
+afdc_vehicle_registrations_annual,afdc_reg:NH,phev_over_ev,2025-01-01T00:00:00Z,0.5900621118012422,New Hampshire: plug-in hybrids per fully electric car,NH 2025
+afdc_vehicle_registrations_annual,afdc_reg:NJ,phev_over_ev,2025-01-01T00:00:00Z,0.2947619047619048,New Jersey: plug-in hybrids per fully electric car,NJ 2025
+afdc_vehicle_registrations_annual,afdc_reg:NM,phev_over_ev,2025-01-01T00:00:00Z,0.42771084337349397,New Mexico: plug-in hybrids per fully electric car,NM 2025
+afdc_vehicle_registrations_annual,afdc_reg:NV,phev_over_ev,2025-01-01T00:00:00Z,0.18808411214953272,Nevada: plug-in hybrids per fully electric car,NV 2025
+afdc_vehicle_registrations_annual,afdc_reg:NY,phev_over_ev,2025-01-01T00:00:00Z,0.597706641184902,New York: plug-in hybrids per fully electric car,NY 2025
+afdc_vehicle_registrations_annual,afdc_reg:OH,phev_over_ev,2025-01-01T00:00:00Z,0.39490445859872614,Ohio: plug-in hybrids per fully electric car,OH 2025
+afdc_vehicle_registrations_annual,afdc_reg:OK,phev_over_ev,2025-01-01T00:00:00Z,1.085820895522388,Oklahoma: plug-in hybrids per fully electric car,OK 2025
+afdc_vehicle_registrations_annual,afdc_reg:OR,phev_over_ev,2025-01-01T00:00:00Z,0.39693877551020407,Oregon: plug-in hybrids per fully electric car,OR 2025
+afdc_vehicle_registrations_annual,afdc_reg:PA,phev_over_ev,2025-01-01T00:00:00Z,0.4929453262786596,Pennsylvania: plug-in hybrids per fully electric car,PA 2025
+afdc_vehicle_registrations_annual,afdc_reg:RI,phev_over_ev,2025-01-01T00:00:00Z,0.6428571428571429,Rhode Island: plug-in hybrids per fully electric car,RI 2025
+afdc_vehicle_registrations_annual,afdc_reg:SC,phev_over_ev,2025-01-01T00:00:00Z,0.38375350140056025,South Carolina: plug-in hybrids per fully electric car,SC 2025
+afdc_vehicle_registrations_annual,afdc_reg:SD,phev_over_ev,2025-01-01T00:00:00Z,0.8,South Dakota: plug-in hybrids per fully electric car,SD 2025
+afdc_vehicle_registrations_annual,afdc_reg:TN,phev_over_ev,2025-01-01T00:00:00Z,0.29061371841155237,Tennessee: plug-in hybrids per fully electric car,TN 2025
+afdc_vehicle_registrations_annual,afdc_reg:TX,phev_over_ev,2025-01-01T00:00:00Z,0.20624677336086733,Texas: plug-in hybrids per fully electric car,TX 2025
+afdc_vehicle_registrations_annual,afdc_reg:UT,phev_over_ev,2025-01-01T00:00:00Z,0.2807017543859649,Utah: plug-in hybrids per fully electric car,UT 2025
+afdc_vehicle_registrations_annual,afdc_reg:VA,phev_over_ev,2025-01-01T00:00:00Z,0.29132690882134915,Virginia: plug-in hybrids per fully electric car,VA 2025
+afdc_vehicle_registrations_annual,afdc_reg:VT,phev_over_ev,2025-01-01T00:00:00Z,0.6470588235294118,Vermont: plug-in hybrids per fully electric car,VT 2025
+afdc_vehicle_registrations_annual,afdc_reg:WA,phev_over_ev,2025-01-01T00:00:00Z,0.24153976311336717,Washington: plug-in hybrids per fully electric car,WA 2025
+afdc_vehicle_registrations_annual,afdc_reg:WI,phev_over_ev,2025-01-01T00:00:00Z,0.4439140811455847,Wisconsin: plug-in hybrids per fully electric car,WI 2025
+afdc_vehicle_registrations_annual,afdc_reg:WV,phev_over_ev,2025-01-01T00:00:00Z,0.54,West Virginia: plug-in hybrids per fully electric car,WV 2025
+afdc_vehicle_registrations_annual,afdc_reg:WY,phev_over_ev,2025-01-01T00:00:00Z,0.631578947368421,Wyoming: plug-in hybrids per fully electric car,WY 2025

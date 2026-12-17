@@ -1,0 +1,58 @@
+# Chain 920, q1349: In how many states are 1 GW or more of generators that began operating before 1970 still in service, in EIA's list of October 2026?
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:05:36Z
+# Careful: EIA-860M's operating generators as of October 2026 (operating, on standby or out of service but not retired), nameplate MW, by the year each generator began operating, before 1970. Big hydro dams and some coal, gas and oil units; a unit rebuilt keeps its first year.
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+table,entity,variable,ts_utc,value,role,label
+eia860m_operating_generators,eia860m:AK,nameplate_mw_before_1970,2026-10-01T00:00:00Z,205.7,Alaska: generators in the list that began operating before 1970 (MW),AK
+eia860m_operating_generators,eia860m:AL,nameplate_mw_before_1970,2026-10-01T00:00:00Z,5245.5,Alabama: generators in the list that began operating before 1970 (MW),AL
+eia860m_operating_generators,eia860m:AR,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1148.2,Arkansas: generators in the list that began operating before 1970 (MW),AR
+eia860m_operating_generators,eia860m:AZ,nameplate_mw_before_1970,2026-10-01T00:00:00Z,3727.8,Arizona: generators in the list that began operating before 1970 (MW),AZ
+eia860m_operating_generators,eia860m:CA,nameplate_mw_before_1970,2026-10-01T00:00:00Z,10970.3,California: generators in the list that began operating before 1970 (MW),CA
+eia860m_operating_generators,eia860m:CO,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1248.7,Colorado: generators in the list that began operating before 1970 (MW),CO
+eia860m_operating_generators,eia860m:CT,nameplate_mw_before_1970,2026-10-01T00:00:00Z,750.7,Connecticut: generators in the list that began operating before 1970 (MW),CT
+eia860m_operating_generators,eia860m:DE,nameplate_mw_before_1970,2026-10-01T00:00:00Z,447.6,Delaware: generators in the list that began operating before 1970 (MW),DE
+eia860m_operating_generators,eia860m:FL,nameplate_mw_before_1970,2026-10-01T00:00:00Z,2687.8,Florida: generators in the list that began operating before 1970 (MW),FL
+eia860m_operating_generators,eia860m:GA,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1254.2,Georgia: generators in the list that began operating before 1970 (MW),GA
+eia860m_operating_generators,eia860m:HI,nameplate_mw_before_1970,2026-10-01T00:00:00Z,520.0,Hawaii: generators in the list that began operating before 1970 (MW),HI
+eia860m_operating_generators,eia860m:IA,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1054.4,Iowa: generators in the list that began operating before 1970 (MW),IA
+eia860m_operating_generators,eia860m:ID,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1424.7,Idaho: generators in the list that began operating before 1970 (MW),ID
+eia860m_operating_generators,eia860m:IL,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1947.9,Illinois: generators in the list that began operating before 1970 (MW),IL
+eia860m_operating_generators,eia860m:IN,nameplate_mw_before_1970,2026-10-01T00:00:00Z,2620.7000000000003,Indiana: generators in the list that began operating before 1970 (MW),IN
+eia860m_operating_generators,eia860m:KS,nameplate_mw_before_1970,2026-10-01T00:00:00Z,632.0,Kansas: generators in the list that began operating before 1970 (MW),KS
+eia860m_operating_generators,eia860m:KY,nameplate_mw_before_1970,2026-10-01T00:00:00Z,2992.9,Kentucky: generators in the list that began operating before 1970 (MW),KY
+eia860m_operating_generators,eia860m:LA,nameplate_mw_before_1970,2026-10-01T00:00:00Z,2835.4,Louisiana: generators in the list that began operating before 1970 (MW),LA
+eia860m_operating_generators,eia860m:MA,nameplate_mw_before_1970,2026-10-01T00:00:00Z,841.2,Massachusetts: generators in the list that began operating before 1970 (MW),MA
+eia860m_operating_generators,eia860m:MD,nameplate_mw_before_1970,2026-10-01T00:00:00Z,977.4,Maryland: generators in the list that began operating before 1970 (MW),MD
+eia860m_operating_generators,eia860m:ME,nameplate_mw_before_1970,2026-10-01T00:00:00Z,708.5,Maine: generators in the list that began operating before 1970 (MW),ME
+eia860m_operating_generators,eia860m:MI,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1442.6,Michigan: generators in the list that began operating before 1970 (MW),MI
+eia860m_operating_generators,eia860m:MN,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1439.7,Minnesota: generators in the list that began operating before 1970 (MW),MN
+eia860m_operating_generators,eia860m:MO,nameplate_mw_before_1970,2026-10-01T00:00:00Z,3238.6,Missouri: generators in the list that began operating before 1970 (MW),MO
+eia860m_operating_generators,eia860m:MS,nameplate_mw_before_1970,2026-10-01T00:00:00Z,489.7,Mississippi: generators in the list that began operating before 1970 (MW),MS
+eia860m_operating_generators,eia860m:MT,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1921.0,Montana: generators in the list that began operating before 1970 (MW),MT
+eia860m_operating_generators,eia860m:NC,nameplate_mw_before_1970,2026-10-01T00:00:00Z,4354.9,North Carolina: generators in the list that began operating before 1970 (MW),NC
+eia860m_operating_generators,eia860m:ND,nameplate_mw_before_1970,2026-10-01T00:00:00Z,818.6999999999999,North Dakota: generators in the list that began operating before 1970 (MW),ND
+eia860m_operating_generators,eia860m:NE,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1462.1,Nebraska: generators in the list that began operating before 1970 (MW),NE
+eia860m_operating_generators,eia860m:NH,nameplate_mw_before_1970,2026-10-01T00:00:00Z,973.2,New Hampshire: generators in the list that began operating before 1970 (MW),NH
+eia860m_operating_generators,eia860m:NJ,nameplate_mw_before_1970,2026-10-01T00:00:00Z,802.3,New Jersey: generators in the list that began operating before 1970 (MW),NJ
+eia860m_operating_generators,eia860m:NM,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1427.0,New Mexico: generators in the list that began operating before 1970 (MW),NM
+eia860m_operating_generators,eia860m:NV,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1169.7,Nevada: generators in the list that began operating before 1970 (MW),NV
+eia860m_operating_generators,eia860m:NY,nameplate_mw_before_1970,2026-10-01T00:00:00Z,11656.2,New York: generators in the list that began operating before 1970 (MW),NY
+eia860m_operating_generators,eia860m:OH,nameplate_mw_before_1970,2026-10-01T00:00:00Z,3047.7000000000003,Ohio: generators in the list that began operating before 1970 (MW),OH
+eia860m_operating_generators,eia860m:OK,nameplate_mw_before_1970,2026-10-01T00:00:00Z,2317.2,Oklahoma: generators in the list that began operating before 1970 (MW),OK
+eia860m_operating_generators,eia860m:OR,nameplate_mw_before_1970,2026-10-01T00:00:00Z,6164.6,Oregon: generators in the list that began operating before 1970 (MW),OR
+eia860m_operating_generators,eia860m:PA,nameplate_mw_before_1970,2026-10-01T00:00:00Z,6479.6,Pennsylvania: generators in the list that began operating before 1970 (MW),PA
+eia860m_operating_generators,eia860m:PR,nameplate_mw_before_1970,2026-10-01T00:00:00Z,836.7,PR: generators in the list that began operating before 1970 (MW),PR
+eia860m_operating_generators,eia860m:RI,nameplate_mw_before_1970,2026-10-01T00:00:00Z,2.0,Rhode Island: generators in the list that began operating before 1970 (MW),RI
+eia860m_operating_generators,eia860m:SC,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1715.6000000000001,South Carolina: generators in the list that began operating before 1970 (MW),SC
+eia860m_operating_generators,eia860m:SD,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1663.1,South Dakota: generators in the list that began operating before 1970 (MW),SD
+eia860m_operating_generators,eia860m:TN,nameplate_mw_before_1970,2026-10-01T00:00:00Z,5408.7,Tennessee: generators in the list that began operating before 1970 (MW),TN
+eia860m_operating_generators,eia860m:TX,nameplate_mw_before_1970,2026-10-01T00:00:00Z,7303.8,Texas: generators in the list that began operating before 1970 (MW),TX
+eia860m_operating_generators,eia860m:UT,nameplate_mw_before_1970,2026-10-01T00:00:00Z,468.4,Utah: generators in the list that began operating before 1970 (MW),UT
+eia860m_operating_generators,eia860m:VA,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1651.7,Virginia: generators in the list that began operating before 1970 (MW),VA
+eia860m_operating_generators,eia860m:VT,nameplate_mw_before_1970,2026-10-01T00:00:00Z,257.0,Vermont: generators in the list that began operating before 1970 (MW),VT
+eia860m_operating_generators,eia860m:WA,nameplate_mw_before_1970,2026-10-01T00:00:00Z,10565.3,Washington: generators in the list that began operating before 1970 (MW),WA
+eia860m_operating_generators,eia860m:WI,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1827.4,Wisconsin: generators in the list that began operating before 1970 (MW),WI
+eia860m_operating_generators,eia860m:WV,nameplate_mw_before_1970,2026-10-01T00:00:00Z,2592.7000000000003,West Virginia: generators in the list that began operating before 1970 (MW),WV
+eia860m_operating_generators,eia860m:WY,nameplate_mw_before_1970,2026-10-01T00:00:00Z,1146.3,Wyoming: generators in the list that began operating before 1970 (MW),WY
