@@ -313,6 +313,38 @@ def drop_repeats(rows, skipped):
     return kept
 
 
+def retrieved_line(d, pge_path, c900=C900):
+    """Chain 940 (session 26023, mend 124, C940-256): the header's Retrieved line says when the documents were fetched
+    (rule 5), not when the table was built: the range of fetched_utc over the manifest's documents read (status 200),
+    and for chain 900's readers the time each of their tables' own header gives."""
+    parts = []
+    mp = os.path.join(d, "manifest.csv")
+    if os.path.exists(mp):
+        with open(mp, encoding="utf-8", newline="") as f:
+            ok = [r["fetched_utc"] for r in csv.DictReader(f) if r.get("status") == "200" and r.get("fetched_utc")]
+        if ok:
+            parts.append(f"the {len(ok):,} SEC documents read were fetched {min(ok)} to {max(ok)} (UTC; each document's"
+                         f" fetched_utc in {os.path.relpath(mp, ROOT).replace(os.sep, '/')})")
+    for name, f in (("Exelon's decks", os.path.join(c900, "exelon_pipeline.csv")),
+                    ("FirstEnergy's decks", os.path.join(c900, "fe_pipeline.csv")),
+                    ("NorthWestern's releases", os.path.join(c900, "nwe_requests.csv")), ("PG&E's table", pge_path)):
+        if not os.path.exists(f):
+            continue
+        head = ""
+        for ln in open(f, encoding="utf-8"):
+            if not ln.startswith("#"):
+                break
+            head += ln
+        m = re.search(r"fetched (\d{4}-\d\d-\d\d \d\d:\d\d UTC)", head)
+        if m:
+            parts.append(f"{name} fetched {m.group(1)}")
+        else:
+            m = re.search(r"# Retrieved: (\S+) \(UTC\)", head)
+            if m:
+                parts.append(f"{name} retrieved {m.group(1)}")
+    return "# Retrieved: " + ("; ".join(parts) if parts else "no fetch time found") + (" (chain 900's as each of its tables' own header gives)" if len(parts) > 1 else "") + "\n"
+
+
 def main():
     a = sys.argv[1:]
     d = a[a.index("--dir") + 1] if "--dir" in a else os.path.join(HERE, "extract")
@@ -383,7 +415,8 @@ def main():
     with open(p, "w", newline="", encoding="utf-8") as f:
         f.write("# Energy Research Warehouse (ERW): large_load_utility_filings, data-center and large load as investor-owned utility parents' SEC filings state it (INTERNAL: outside coverage, the live set and every release; read by no page)\n")
         f.write("# Shape: events (docs/datastandard.md); one row a MW or GW figure of load a filing states, or one row for a parent whose filings name none (status 'none named'). mw is the figure as written, GW times 1,000. status: asked, in study, under agreement, in service or not stated, by the word list of runs/c925/large_load_rows.py; x_stage_words are the filing's own words. Never summed across utilities, stages or filings.\n")
-        f.write(f"# Retrieved: {now} (UTC) by runs/c925/build_table.py (chain 925): runs/c925/large_load_rows.py over {os.path.relpath(d, ROOT)} (runs/c925/sec_fetch.py, through warehouse/connectors/sec_edgar.py's client) and chain 900's readers (runs/c900/sec_pipe/)\n")
+        f.write(retrieved_line(d, pge_path))
+        f.write(f"# Built: {now} (UTC) by runs/c925/build_table.py (chain 925): runs/c925/large_load_rows.py over {os.path.relpath(d, ROOT)} (runs/c925/sec_fetch.py, through warehouse/connectors/sec_edgar.py's client) and chain 900's readers (runs/c900/sec_pipe/)\n")
         f.write("# Source: sec:edgar, each row's source_url. License: public (the SEC's Website Dissemination sentence, the license record's read of the publisher). Method: docs/methods/large_load_utility_filings.md (a draft, for after the freeze).\n")
         w = csv.DictWriter(f, fieldnames=COLS, extrasaction="ignore", lineterminator="\n")
         w.writeheader()

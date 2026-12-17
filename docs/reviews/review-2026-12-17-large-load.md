@@ -2,7 +2,7 @@
 
 1. **Rows:** 978 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 959 figures: asked 357, in study 46, under agreement 370, in service 27, not stated 159; and 19 "none named".
-   - Written internal under the data lock at 18:16 UTC. Validator PASS. All 738 of the generic reader's rows found again in the filing's text.
+   - Written internal under the data lock at 18:22 UTC. Validator PASS. All 738 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 32 have rows (56 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -35,6 +35,14 @@
    - (Q7) Fortis's 6-K of 1 August 2025 says of TEP's data-center customer: "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW". TEP's own filings give its ~300 MW agreement but not the 600 MW. Fortis's filings are read for Central Hudson only. In all, 23 figures are left out on this ground (C940-215): for TEP also "500 MW to 700 MW at a second site"; for ITC, a transmission company, Big Cedar's 1,600 MW in two phases of 800 MW, "another 1,600 MW" for the Big Cedar Load Expansion (6 May 2026) and a substation "to support 300 megawatts" (March 2026). Big Cedar's load is that of IPL's customers there, which Alliant's own filings report (1.9 GW of agreements). Should a parent's figure for a company that files its own reports be taken, named to that company? Default: no; it is a Known limit (C940-194).
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 18:23 UTC
+
+- **C940-256, mend 124: the table's header says when the documents were fetched; table124 written.** Rule 5 asks each file's header for the source and when it was retrieved. The header's "Retrieved:" line gave the time the table was built (18:16 UTC on table123), not the fetch.
+  - Now it gives the range of the fetch times: 5,989 SEC documents, fetched 2026-12-15T20:46:29Z to 2026-12-17T10:13:31Z (each document's fetched_utc in `runs/c925/extract/manifest.csv`). It also gives chain 900's readers' times as their own headers give them: Exelon's decks 15 December 06:15 UTC, FirstEnergy's 06:19, NorthWestern's releases 06:51, PG&E's table 14 December 13:04:53Z. The build time is a line of its own, "Built:".
+  - 2 tests fail before the mend and pass after; 324 pass; tree tests 40 passed, 6 skipped. The rows are the same as table123's; only the header and coverage's build time change.
+  - Written internal under `lock.py run` at 18:22:22 to 18:22:45 UTC: 978 rows, 738 found again, PASS, sha256 in `runs/c940/table124.sha256`. The sheets are rebuilt and match the preview; the opening lines are at 18:22.
+  - The method note says it. Landing row C940-62 replaces C940-61.
 
 ## 18:18 UTC
 

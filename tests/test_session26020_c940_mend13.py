@@ -1381,3 +1381,36 @@ class TestMendHundredTwentyThree(unittest.TestCase):  # session 26023, C940-245 
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestMendHundredTwentyFour(unittest.TestCase):  # session 26023, C940-256: the header says when the documents were fetched
+    def setUp(self):
+        spec_b = importlib.util.spec_from_file_location("c925_build_c940m124", os.path.join(C925, "build_table.py"))
+        self.B = importlib.util.module_from_spec(spec_b)
+        spec_b.loader.exec_module(self.B)
+        import tempfile
+        self.tmp = tempfile.TemporaryDirectory()
+        t = self.tmp.name
+        with open(os.path.join(t, "manifest.csv"), "w", encoding="utf-8", newline="") as f:
+            f.write("slug,doc_url,status,fetched_utc\n"
+                    "aep,https://www.sec.gov/a.htm,200,2026-12-16T09:00:00Z\n"
+                    "aep,https://www.sec.gov/b.htm,502,2026-12-14T01:00:00Z\n"
+                    "dte,https://www.sec.gov/c.htm,200,2026-12-15T20:46:29Z\n")
+        with open(os.path.join(t, "exelon_pipeline.csv"), "w", encoding="utf-8") as f:
+            f.write("# Retrieved: 2026-12-15T06:17:08Z (UTC) by exelon_pipeline.py from the 12 decks (fetched 2026-12-15 06:15 UTC)\nmw\n1\n")
+        with open(os.path.join(t, "pge.csv"), "w", encoding="utf-8") as f:
+            f.write("# Retrieved: 2026-12-14T13:04:53Z (UTC) by runs/c900/pge_slides.py\nmw\n1\n")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def test_the_fetch_times_not_the_build_time(self):
+        line = self.B.retrieved_line(self.tmp.name, os.path.join(self.tmp.name, "pge.csv"), c900=self.tmp.name)
+        self.assertTrue(line.startswith("# Retrieved: the 2 SEC documents read were fetched 2026-12-15T20:46:29Z to 2026-12-16T09:00:00Z"))
+        self.assertIn("Exelon's decks fetched 2026-12-15 06:15 UTC", line)
+        self.assertIn("PG&E's table retrieved 2026-12-14T13:04:53Z", line)
+
+    def test_a_failed_fetch_is_not_in_the_range(self):  # guard: the 502's time is outside
+        line = self.B.retrieved_line(self.tmp.name, os.path.join(self.tmp.name, "none.csv"), c900=self.tmp.name)
+        self.assertNotIn("2026-12-14T01:00:00Z", line)
+        self.assertNotIn("PG&E", line)

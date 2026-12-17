@@ -34,7 +34,9 @@ document, and each Form 8-K with Item 2.02, every exhibit whose file name says e
 presentation or slides, and each Form 8-K with Item 7.01 (Regulation FD: investor-day and conference slides), every
 document but its cover. Through the SEC connector's own client (`warehouse/connectors/sec_edgar.py`: its contact
 string, a quarter of a second between requests, a 429 or 503 waited out), once each (`runs/c925/sec_fetch.py`). Each
-document's sha256 is kept; its text stays on the data machine.
+document's sha256 is kept, with the time it was fetched; its text stays on the data machine. The table's header gives
+the range of those times (5,989 documents, fetched 15 to 17 December 2026) and, for chain 900's readers, the time each
+of their tables' headers gives; the time the table was built is a line of its own.
 
 Added by chain 940 (17 December 2026): the same kinds of filing from 1 January 2022 (the 2022 and 2023 filings show
 when each parent first named the load); each Form 8-K under Item 8.01 since 2024, its own body and its exhibit 99 only
@@ -274,7 +276,7 @@ mends 85 to 123: `runs/c940/exhibit_pairs.py`). Within one document, a
   row of its own: of the 985 figures, 29 repeat a figure of the same document with the same company and stage but
   another service date (13), another state (10) or both (6); 27 more, from the chart readers, repeat one under another
   year or quarter (counted by `runs/c940/repeats_count.py` on the table written at 12:46 UTC, then 979 figures; the
-  same counts on the table written at 14:32 UTC, 985 figures). On the table of mends 85 to 123, 959 figures, the generic reader's are 15: another service date (12), another state (1), both (1) and one of another period or grid; the copy with no stage, or with no state where the dates agree, is now joined to its stated copy (mends 103 and 107). Chain 900's readers' 27 are as before. A figure with no stage of its own that the sentence before states with its stage
+  same counts on the table written at 14:32 UTC, 985 figures). On the table of mends 85 to 124, 959 figures, the generic reader's are 15: another service date (12), another state (1), both (1) and one of another period or grid; the copy with no stage, or with no state where the dates agree, is now joined to its stated copy (mends 103 and 107). Chain 900's readers' 27 are as before. A figure with no stage of its own that the sentence before states with its stage
   takes that stage.
 - **Not one measure.** Each company names its own measure (a pipeline, letters of agreement, committed load, high
   probability load, studies), and one company changes its measure between quarters (Exelon named it five ways in
