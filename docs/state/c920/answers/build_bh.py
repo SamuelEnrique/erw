@@ -113,6 +113,7 @@ def main():
     # ---------------- q1141
     T = "eia_heating_fuel_prices_weekly"
     d = S(read(T, usecols=SER + ["geo", "node"]), ["geo", "node", "ts_utc"])
+    d0 = d[d.variable == "residential_price"]
     d = d[(d.variable == "residential_price") & d.ts_utc.str[:10].isin(["2026-10-19", "2025-10-20"])].copy()
     d["fuel"] = d.node.map(lambda s: "oil" if "Heating Oil" in s else "propane" if "Propane" in s else "")
     d = d[d.fuel != ""]
@@ -133,6 +134,13 @@ def main():
         for _, r in us.iterrows():
             set_("q1141", f, f"{fuel}_us_{r.ts_utc[:4]}", float(r.value))
             rows.append(row(T, r.entity, f"residential_price, {fuel}", r.ts_utc, r.value, f"US residential {fuel} price (USD a gallon)", r.ts_utc[:10]))
+    h = d0[d0.node.str.startswith("U.S. Weekly No. 2 Heating Oil Residential")]
+    hist = {t[:10]: float(v) for t, v in zip(h.ts_utc, h.value)}
+    o = sorted(hist, key=lambda k: (-hist[k], k)); prev = [k for k in o if k < "2026-01-01"][0]
+    set_("q1141", f, "oil_us_weeks", len(hist)); set_("q1141", f, "oil_us_first_week", min(hist)); set_("q1141", f, "oil_us_rank_2026_10_19", o.index("2026-10-19") + 1)
+    set_("q1141", f, "oil_us_most_before_2026_week", prev); set_("q1141", f, "oil_us_most_before_2026", hist[prev]); set_("q1141", f, "oil_us_change_pct", pc(hist["2026-10-19"], hist["2025-10-20"]))
+    for k in sorted(hist):
+        rows.append(row(T, "eia_heating_price:US", "residential_price, heating oil", k + "T00:00:00Z", hist[k], "US residential heating oil price, every week held (USD a gallon)", k))
     A["q1141"]["sentence"] = (f"In the week of 19 October 2026 heating oil cost homes the most in {f['oil_max_state']} (${f['oil_max']:.2f} a gallon) and the least in {f['oil_min_state']} "
                               f"(${f['oil_min']:.2f}), a gap of {f['oil_gap'] * 100:.0f} cents; propane ran from ${f['propane_max']:.2f} in {f['propane_max_state']} to ${f['propane_min']:.2f} in "
                               f"{f['propane_min_state']}, {f['propane_ratio']:.1f} times as much. The US averages were ${f['oil_us_2026']:.2f} for heating oil (${f['oil_us_2025']:.2f} a year before) "

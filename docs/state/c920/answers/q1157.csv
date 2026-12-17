@@ -1,5 +1,5 @@
 # Chain 920, q1157: How much of the Åland Islands' electricity came by cable from Sweden or Finland in 2025, against 2000?
-# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:29:56Z
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:31:24Z
 # Careful: Statistics and Research Åland (ÅSUB), electricity supply by origin, MWh, annual: imports from Sweden and from Finland by cable, and the islands' own wind, solar, bioenergy and oil generation; physical flows, not trade.
 # asub_aland_electricity_annual: Retrieved: 20261025T085607Z (UTC) by warehouse/connectors/asub_aland_electricity.py; the answer retrieved 2026-10-25T08:54:42Z
 # asub_aland_electricity_annual: Source: asub_ax:MI009 Statistics and Research Aland (ASUB), Anskaffning och produktion av el

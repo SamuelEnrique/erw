@@ -1,5 +1,5 @@
 # Chain 920, q1147: From which countries did America's reactor owners buy their uranium in 2025, and how much from Russia against 2015?
-# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:29:56Z
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:31:24Z
 # Careful: EIA's Uranium Marketing Annual Report, US civilian reactor owners and operators: uranium purchased (pounds of U3O8 equivalent) by US or foreign origin, its price, and the uranium loaded into reactors. Answered in part: the table holds foreign against US origin, not the countries of origin, so Russia is refused by name.
 # eia_uranium_marketing_annual: Retrieved: 20261023T070136Z (UTC) by warehouse/connectors/eia_uranium_marketing.py
 # eia_uranium_marketing_annual: Source: eia:uranium_marketing_annual U.S. Energy Information Administration, Uranium Marketing Annual Report (Form EIA-858), tables S1a to S3b, https://www.eia.gov/uranium/marketing/

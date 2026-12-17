@@ -1,5 +1,5 @@
 # Chain 920, q1159: How much electricity did Tajikistan make in 2025, against 1991, and in which year the least?
-# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:29:56Z
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:31:24Z
 # Careful: Tajikistan's statistics agency, the electricity balance (analytical table 11), output in billion kWh (held as MWh), 1991 to 2025; rounded by the agency to 0.1 billion kWh.
 # stat_tj_tajikistan_electricity_annual: Retrieved: 20261025T101039Z (UTC) by warehouse/connectors/stat_tj_tajikistan_electricity.py; the workbook retrieved 2026-10-25T10:07:12Z; last modified 2026-09-26T05:32:16Z
 # stat_tj_tajikistan_electricity_annual: Source: stat_tj:analytical_table_11 Agency on Statistics under the President of the Republic of Tajikistan, analytical table: Electricity output, trade and consumption, 1991-2025 (www.stat.tj)

@@ -28,6 +28,12 @@ q1141 oil_ratio: route 2 1.1422735346358792  route 1 1.1422735346358792  equal
 q1141 oil_states: route 2 21  route 1 21  equal
 q1141 oil_us_2025: route 2 3.526  route 1 3.526  equal
 q1141 oil_us_2026: route 2 6.19  route 1 6.19  equal
+q1141 oil_us_change_pct: route 2 75.55303460011346  route 1 75.55303460011346  equal
+q1141 oil_us_first_week: route 2 '2012-01-02'  route 1 '2012-01-02'  equal
+q1141 oil_us_most_before_2026: route 2 5.902  route 1 5.902  equal
+q1141 oil_us_most_before_2026_week: route 2 '2022-11-07'  route 1 '2022-11-07'  equal
+q1141 oil_us_rank_2026_10_19: route 2 1  route 1 1  equal
+q1141 oil_us_weeks: route 2 383  route 1 383  equal
 q1141 propane_AL: route 2 3.573  route 1 3.573  equal
 q1141 propane_AR: route 2 2.596  route 1 2.596  equal
 q1141 propane_CO: route 2 2.362  route 1 2.362  equal
@@ -567,4 +573,4 @@ q1160 rank5_mwh: route 2 2640097.0  route 1 2640097.0  equal
 q1160 rank6: route 2 'FI'  route 1 'FI'  equal
 q1160 rank6_mwh: route 2 2347000.0  route 1 2347000.0  equal
 q1160 zeros_2024: route 2 2  route 1 2  equal
-569 figures recounted, 0 differ
+575 figures recounted, 0 differ

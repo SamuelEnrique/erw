@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T01:29:56Z",
+ "built": "2026-12-17T01:31:24Z",
  "tables": {
   "eia_heating_fuel_prices_weekly": [
    "# Retrieved: 20261022T005142Z (UTC) by warehouse/connectors/eia_heating_fuel_prices.py; 0 requests of 13",
@@ -186,7 +186,13 @@
     "propane_VT": 3.881,
     "propane_WI": 1.94,
     "propane_us_2025": 2.433,
-    "propane_us_2026": 2.689
+    "propane_us_2026": 2.689,
+    "oil_us_weeks": 383,
+    "oil_us_first_week": "2012-01-02",
+    "oil_us_rank_2026_10_19": 1,
+    "oil_us_most_before_2026_week": "2022-11-07",
+    "oil_us_most_before_2026": 5.902,
+    "oil_us_change_pct": 75.55303460011346
    },
    "spec": [],
    "tables": [

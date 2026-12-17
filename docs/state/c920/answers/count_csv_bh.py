@@ -120,6 +120,15 @@ def q1141():
             put("q1141", f"{fuel}_us_2025", us[(fuel, "2025")])
         for s in d:
             put("q1141", f"{fuel}_{s}", d[s])
+    hist = {}
+    for r in rows("eia_heating_fuel_prices_weekly"):
+        if r["node"].startswith("U.S. Weekly No. 2 Heating Oil Residential"):
+            hist[r["ts_utc"][:10]] = float(r["value"])
+    o = sorted(hist, key=lambda k: (-hist[k], k))
+    put("q1141", "oil_us_weeks", len(hist)); put("q1141", "oil_us_first_week", min(hist)); put("q1141", "oil_us_rank_2026_10_19", o.index("2026-10-19") + 1)
+    prev = [k for k in o if k < "2026-01-01"][0]
+    put("q1141", "oil_us_most_before_2026_week", prev); put("q1141", "oil_us_most_before_2026", hist[prev])
+    put("q1141", "oil_us_change_pct", pct(hist["2026-10-19"], hist["2025-10-20"]))
 
 
 def q1142():

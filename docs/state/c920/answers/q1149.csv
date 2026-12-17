@@ -1,5 +1,5 @@
 # Chain 920, q1149: How much renewable natural gas went into America's fuel in 2025, against 2015, and how much of all renewable fuel was it?
-# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:29:56Z
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:31:24Z
 # Careful: EPA's Renewable Fuel Standard (EMTS), the volume of each fuel category's batches by RIN year, gallons; renewable natural gas (compressed, liquefied, and the RNG category EPA opened in 2024) in ethanol-equivalent gallons (77,000 Btu each), as EPA counts it. 2026 is the year to date. Renewable natural gas used as vehicle fuel only.
 # epa_rfs_fuel_annual: Retrieved: 20261023T184631Z (UTC) by warehouse/connectors/epa_rfs_rins.py
 # epa_rfs_fuel_annual: Source: epa:rfs_emts U.S. Environmental Protection Agency, Public Data for the Renewable Fuel Standard (EMTS), https://www.epa.gov/fuels-registration-reporting-and-compliance-help/public-data-renewable-fuel-standard
