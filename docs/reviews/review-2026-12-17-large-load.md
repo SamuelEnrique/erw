@@ -40,7 +40,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 - **C940-206, every case an eye read called "Known limits", against the Known limits section and table116 (`runs/c940/kl_crossref.py`, `runs/c940/probe_ns/kl_cases116.out`): 13 cases named no item; 9 mended since, 4 now listed; no change to the table.** Mend 116 began from a case called Known limits that no item listed, so each such case was looked for.
   - Mended since, no item needed: Oncor's 38 GW (no longer read not data centers), Tract's 1 GW (no longer named to BGE), DTE's "3-4 GW" (mend 115's range rule), FirstEnergy's 14,365 MW (not stated, the method's rule), NorthWestern's Colstrip shares and SCE's forecast (left out), Oncor's 122 GW (not stated), Exelon's storage opportunity (no row). Oncor's 26 GW of 2 April 2024 is listed already ("Sempra's 26 GW by 2040").
-  - Listed now: WEC's Port Washington rows with no state (21) and NorthWestern's (26, of which 10 by design: "several named: MT;SD"), one item; NextEra's 130+ GW named to FPL; Oncor's 24 GW of Permian demand read as data centers, added to the item on slides that run together. Each is a row marked another body's or a state left empty; none reaches a count of a filer's own figures.
+  - Listed now: WEC's Port Washington rows with no state (21) and NorthWestern's (26, of which 10 by design: "several named: MT;SD"), one item; NextEra's 130+ GW named to FPL; Oncor's 24 GW of Permian demand read as data centers, added to the item on slides that run together. The NextEra and Oncor rows are marked another body's and reach no count of a filer's own figures. The WEC and NorthWestern rows are their own figures and are counted, with the state empty.
 
 ## 16:56 UTC
 
