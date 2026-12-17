@@ -3862,3 +3862,34 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y66.md`. The round is 
 - **Not sent to the panel:**
   - q1301, q1304, q1305, q1310, q1319 and q1320 (above);
   - q1309, q1315, q1316, q1317 and q1318 (refused).
+
+## Part BQ: the 20 answers (q1321 to q1340)
+
+- **Answers:** questions in `questions_bq.md`, written before any table was opened for this part; every one asks "in how many" states or countries. Three groups: the home, state by state; power and fuel, state by state; the world at the year's end. Answers in `answers/q1321` to `q1340` (CSV, Python, Stata), `answersBQ.json`, built by `build_bq.py`.
+- **Route 2:** `count_csv_bq.py`, written and committed before route 1's code: 439 figures, 0 differ (500 after q1338's lowest share was corrected and round Y67's faults added the run to q1326).
+- **Refused by name, not held:** q1322 (EIA's household survey as held is national, no state); q1324 (smart meters by state end in 2019); q1335 (a year's efficiency savings end in 2019; 2020 to 2024 hold lifetime savings only); q1339 (Eurostat's business bands as held are shares of consumption, no prices). Every table's verdict was read first and every one is public; the variables' spans were not read before writing, and four questions fell on them.
+- **Corrected before any post:** q1338's lowest share had been taken over the countries held in both years (Chad, 13%); it is South Sudan's (5%), held only for 2024.
+- **Scored for round Y67:** q1325, q1326, q1329, q1336, q1330, q1337, q1338, q1331 and q1321.
+- **Not sent:** q1323 (accounts, not homes heating with gas); q1327 (reports of every kind tripled from 2016); q1328 (20 states priced in 2014, 11 in 2024); q1332 (2010 counts only turbines still standing); q1333 and q1334 (oil and gas wells, held for a later round); q1340 (11 EU countries held in 2020 against 24 in 2025).
+
+## Round Y67: H1 re-found, nothing new kept
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y67.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- T3 (the states where the average customer went without power for more than eight hours, q1326) survives R0: eight of nine readings stopped, four passed it on. Every professional named the fault: two end years with storms in them. The run turns it round, and the run is finding H1 (q110, Part H), already kept with its specs.
+- No other candidate meets the trade rule: T11 (batteries of 1 GW in service) had one pass-on; T4, T7 and T8 lacked the investor's stops.
+- The next finding number is still Y69.
+
+### H1 re-found (q1326 = q110): what the round adds
+
+- **The run, both routes:** with major event days, the average customer was out 3.5 hours (2015), 4.5, 8.4, 5.8, 4.9, 7.6, 7.9, 5.6, 6.1, 11.0 (2024), 4.5 (2025); without them, 1.9 to 2.2 every year. States over eight hours: 4, 4, 11, 11, 5, 14, 12, 10, 13, 19, 6.
+- **The same utilities:** the 528 utilities reporting under the IEEE standard in both 2015 and 2025: 3.4 and 4.4 hours; 4 and 7 states over eight hours; 105.8 and 118.8 million customers.
+- **Every state:** West Virginia over eight hours in every year (10.1 to 19.4), the only state; Ohio 2.8 (2015), 8.5 (2024), 3.4 (2025).
+- **One chart added** (specs: `docs/state/c920/posts/build_specs_bq.py`): `outage_average_map`, each state's average year 2015 to 2025, storms counted. The map proposes three measures (2025's hours, H1's `outage_map`; the average year; the years over eight hours) and this one draws the second; the third is in its facts.
+
+### Dead in Part BQ
+
+- **Failed the panel:**
+  - q1325 (two engineers; "trillion Btu" lost every outsider; "a mild 2024"), q1329 (every engineer, one investor; "New Mexico the only news");
+  - q1336 (no stop; "sites, not plugs"), q1330 (every engineer; "Idaho's tiny base"), q1337 (every engineer, one investor; "the count flatters solar");
+  - q1338 (one engineer, one outsider; "52 minus 40 is not 15"), q1331 (every investor, two engineers, one pass-on; "no MWh"; every outsider "cannot say"), q1321 (every outsider, one engineer, no pass-on; "a 2018 to 2022 survey labelled 2022").
+- **Not sent to the panel:** q1323, q1327, q1328, q1332, q1333, q1334 and q1340 (above); q1322, q1324, q1335 and q1339 (refused).

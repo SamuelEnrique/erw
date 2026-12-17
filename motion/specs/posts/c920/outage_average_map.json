@@ -1,0 +1,551 @@
+{
+ "id": "outage_average_map",
+ "kind": "tiles",
+ "title": "Hours the average electricity customer went without power in a year, storms counted, averaged over 2015 to 2025, by state",
+ "titleLines": 3,
+ "source": "Hours without power per customer in a year (SAIDI) under the IEEE standard, each utility weighted by its customers; 'major event days' are the days of large storms and other events the standard sets apart; utilities reporting under another standard or none, mostly small, are left out (114 million customers counted in 2015, 131 million in 2025). Source: U.S. Energy Information Administration, Form EIA-861, via ERW (eia861_utility_reliability).",
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "hours a year,\nUnited States"
+ },
+ "cols": 11,
+ "rowsN": 8,
+ "tileMax": 16.0,
+ "tiles": [
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "col": 4,
+   "row": 6,
+   "value": 16.0,
+   "display": "21.5"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "col": 10,
+   "row": 0,
+   "value": 16.0,
+   "display": "17.9"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "col": 6,
+   "row": 4,
+   "value": 14.24,
+   "display": "14.2"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "col": 7,
+   "row": 5,
+   "value": 11.185,
+   "display": "11.2"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "col": 5,
+   "row": 6,
+   "value": 10.946,
+   "display": "10.9"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "col": 7,
+   "row": 4,
+   "value": 10.181,
+   "display": "10.2"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "col": 6,
+   "row": 5,
+   "value": 10.055,
+   "display": "10.1"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "col": 8,
+   "row": 7,
+   "value": 9.983,
+   "display": "10.0"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "col": 7,
+   "row": 2,
+   "value": 9.866,
+   "display": "9.9"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "col": 9,
+   "row": 1,
+   "value": 9.652,
+   "display": "9.7"
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "col": 6,
+   "row": 6,
+   "value": 9.075,
+   "display": "9.1"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "col": 3,
+   "row": 7,
+   "value": 8.996,
+   "display": "9.0"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "col": 9,
+   "row": 3,
+   "value": 8.477,
+   "display": "8.5"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "col": 4,
+   "row": 5,
+   "value": 8.105,
+   "display": "8.1"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "col": 7,
+   "row": 6,
+   "value": 7.239,
+   "display": "7.2"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "col": 0,
+   "row": 0,
+   "value": 7.111,
+   "display": "7.1"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "col": 10,
+   "row": 1,
+   "value": 6.747,
+   "display": "6.7"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "col": 5,
+   "row": 5,
+   "value": 6.621,
+   "display": "6.6"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "col": 5,
+   "row": 4,
+   "value": 6.621,
+   "display": "6.6"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "col": 0,
+   "row": 3,
+   "value": 6.606,
+   "display": "6.6"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "col": 3,
+   "row": 6,
+   "value": 6.382,
+   "display": "6.4"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "col": 0,
+   "row": 2,
+   "value": 6.32,
+   "display": "6.3"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "col": 9,
+   "row": 2,
+   "value": 5.365,
+   "display": "5.4"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "col": 8,
+   "row": 2,
+   "value": 5.091,
+   "display": "5.1"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "col": 5,
+   "row": 3,
+   "value": 5.052,
+   "display": "5.1"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "col": 6,
+   "row": 3,
+   "value": 4.777,
+   "display": "4.8"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "col": 7,
+   "row": 3,
+   "value": 4.722,
+   "display": "4.7"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "col": 0,
+   "row": 4,
+   "value": 4.709,
+   "display": "4.7"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "col": 10,
+   "row": 2,
+   "value": 4.443,
+   "display": "4.4"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "col": 8,
+   "row": 3,
+   "value": 4.319,
+   "display": "4.3"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "col": 4,
+   "row": 4,
+   "value": 4.135,
+   "display": "4.1"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "col": 3,
+   "row": 5,
+   "value": 4.063,
+   "display": "4.1"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "col": 3,
+   "row": 4,
+   "value": 3.957,
+   "display": "4.0"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "col": 6,
+   "row": 2,
+   "value": 3.832,
+   "display": "3.8"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "col": 1,
+   "row": 2,
+   "value": 3.822,
+   "display": "3.8"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "col": 2,
+   "row": 2,
+   "value": 3.735,
+   "display": "3.7"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "col": 4,
+   "row": 3,
+   "value": 3.589,
+   "display": "3.6"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "col": 3,
+   "row": 2,
+   "value": 3.153,
+   "display": "3.2"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "col": 1,
+   "row": 4,
+   "value": 2.989,
+   "display": "3.0"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "col": 2,
+   "row": 3,
+   "value": 2.968,
+   "display": "3.0"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "col": 4,
+   "row": 2,
+   "value": 2.928,
+   "display": "2.9"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "col": 3,
+   "row": 3,
+   "value": 2.852,
+   "display": "2.9"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "col": 8,
+   "row": 4,
+   "value": 2.696,
+   "display": "2.7"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "col": 2,
+   "row": 4,
+   "value": 2.689,
+   "display": "2.7"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "col": 2,
+   "row": 5,
+   "value": 2.669,
+   "display": "2.7"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "col": 5,
+   "row": 2,
+   "value": 2.659,
+   "display": "2.7"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "col": 9,
+   "row": 4,
+   "value": 2.243,
+   "display": "2.2"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "col": 1,
+   "row": 3,
+   "value": 2.01,
+   "display": "2.0"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "col": 1,
+   "row": 5,
+   "value": 1.555,
+   "display": "1.6"
+  },
+  {
+   "code": "DC",
+   "name": "Washington DC",
+   "col": 8,
+   "row": 5,
+   "value": 1.145,
+   "display": "1.1"
+  }
+ ],
+ "missing": [
+  {
+   "code": "HI",
+   "col": 0,
+   "row": 7
+  }
+ ],
+ "summary": {
+  "display": "6.4",
+  "name": "United States, hours a year"
+ },
+ "legend": {
+  "fall": "",
+  "rise": "hours a year: lightest 0, darkest 16 and over; grey, a year missing"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1326",
+  "mean_hours_2015_2025": {
+   "LA": 21.47713218671619,
+   "ME": 17.88445381887485,
+   "WV": 14.240042436282646,
+   "SC": 11.185397992118162,
+   "MS": 10.946083010824468,
+   "VA": 10.181016805149987,
+   "NC": 10.05495802961979,
+   "FL": 9.983444289090267,
+   "MI": 9.866013298066164,
+   "VT": 9.651746319997967,
+   "AL": 9.07532054452937,
+   "TX": 8.99607674163382,
+   "CT": 8.476900128287514,
+   "AR": 8.105254796404228,
+   "GA": 7.2393807010988445,
+   "AK": 7.1111365568292975,
+   "NH": 6.746861487903259,
+   "TN": 6.621016412825185,
+   "KY": 6.62083443043592,
+   "OR": 6.605525723435215,
+   "OK": 6.381678208876429,
+   "WA": 6.319948611152506,
+   "RI": 5.365151515151515,
+   "NY": 5.090893349880919,
+   "IN": 5.05153968229919,
+   "OH": 4.777467031348617,
+   "PA": 4.721623228451142,
+   "CA": 4.708601264148935,
+   "MA": 4.442760464366985,
+   "NJ": 4.318827141351692,
+   "MO": 4.134585775207248,
+   "KS": 4.062541484388567,
+   "NE": 3.957215651637146,
+   "WI": 3.8318920378300674,
+   "ID": 3.8215427504750035,
+   "MT": 3.7348505865430894,
+   "IA": 3.588594767030991,
+   "ND": 3.152969944720911,
+   "UT": 2.98901294359042,
+   "WY": 2.9679135326832595,
+   "MN": 2.9275648531083105,
+   "SD": 2.851682122381307,
+   "MD": 2.6958630529789893,
+   "CO": 2.6890661942904255,
+   "NM": 2.669140090263837,
+   "IL": 2.659155853915635,
+   "DE": 2.2432075923400947,
+   "NV": 2.009749154396914,
+   "AZ": 1.5550985048966852,
+   "DC": 1.1449
+  },
+  "years_over_8_hours": {
+   "AK": 5,
+   "AL": 1,
+   "AR": 3,
+   "AZ": 0,
+   "CA": 1,
+   "CO": 0,
+   "CT": 2,
+   "DC": 0,
+   "DE": 0,
+   "FL": 3,
+   "GA": 3,
+   "HI": 0,
+   "IA": 1,
+   "ID": 0,
+   "IL": 0,
+   "IN": 0,
+   "KS": 0,
+   "KY": 3,
+   "LA": 5,
+   "MA": 2,
+   "MD": 0,
+   "ME": 8,
+   "MI": 7,
+   "MN": 0,
+   "MO": 0,
+   "MS": 6,
+   "MT": 0,
+   "NC": 4,
+   "ND": 1,
+   "NE": 3,
+   "NH": 4,
+   "NJ": 2,
+   "NM": 0,
+   "NV": 0,
+   "NY": 0,
+   "OH": 1,
+   "OK": 3,
+   "OR": 2,
+   "PA": 1,
+   "RI": 3,
+   "SC": 3,
+   "SD": 0,
+   "TN": 3,
+   "TX": 4,
+   "UT": 1,
+   "VA": 5,
+   "VT": 5,
+   "WA": 3,
+   "WI": 0,
+   "WV": 11,
+   "WY": 0
+  }
+ },
+ "frames": 300
+}

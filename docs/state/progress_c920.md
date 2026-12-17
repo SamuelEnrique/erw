@@ -319,6 +319,13 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - `build_specs_bp.py`: bill150_count_run, bill150_map, bill150_added_map, util25_bars, util25_bands, bat2027_status_bars, bat2027_map, bat2027_share_map; 62 checks, 0 differ. `round_y66.md`, candidates.md Part BP and Round Y66.
 - Lessons for Y67: a bill in dollars a month reaches the outsider where cents a kilowatt-hour does not; a named extreme is still a post for that state; check that a count's parts add up on the page; say whose homes a utility's figure covers; a century baseline reads as stacked to the trade.
 
+### 17 December 2026, 04:33 to 05:00 UTC: Part BQ and round Y67, H1 re-found, nothing new kept
+
+- Part BQ (q1321 to q1340): questions committed before any table, every one "in how many" states or countries; every table's verdict read first (all public). Route 2 first, then route 1: 439 figures, 0 differ. Four refused by name on a variable's span or shape, not read before writing: q1322 (the household survey as held is national), q1324 (smart meters end in 2019), q1335 (a year's efficiency savings end in 2019), q1339 (business bands hold no prices). q1338's lowest share corrected before any post (South Sudan 5%, held only for 2024; Chad was the lowest of those held both years).
+- Round Y67: nine from Part BQ. Valid (Thanksgiving 3 of 3, negative 0). T3 (q1326, customers out over eight hours in 6 states in 2025 against 4) survives R0, 8 of 9 stops, 4 pass-ons; every professional named the two storm-year endpoints. The run (3.5 to 11.0 to 4.5 hours with storms, 1.9 to 2.2 without) is finding H1 (q110, Part H), already kept: re-found, not new. No candidate meets the trade rule. q1326 extended in both routes with the run, the 528 utilities of both end years and every state's year (500 figures, 0 differ).
+- `build_specs_bq.py`: one chart H1 lacks, `outage_average_map` (each state's average year 2015 to 2025); 47 checks, 0 differ (one rounding slip of mine caught: 2022 is 5.6 hours, not 5.5). `round_y67.md`, candidates.md Part BQ and Round Y67. The next finding is still Y69.
+- Lessons for Y68: give the run for anything the weather moves; a count's parts add up on the page (T10's 52, 40 and 15 did not); a count of countries needs a floor; a survey's years as its years; check repeats by subject words in every part and against the kept findings (the early titles carry no table name); read a variable's span before writing a question on it.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
@@ -328,4 +335,5 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Specs of Y57 to Y59 (`build_specs_bj.py`) wait for the render gate with the rest.
 - Specs of Y60 and Y61 (`build_specs_bl.py`), Y62 (`build_specs_bm.py`), Y63 (`build_specs_bn.py`), Y64 and Y65 (`build_specs_bo.py`) wait for the render gate with the rest.
 - Specs of Y66 to Y68 (`build_specs_bp.py`) wait for the render gate with the rest.
-- Part BQ (q1321 to q1340), questions before any table, then both routes and round Y67 (round Y66's lessons applied: bills in dollars a month; no named extreme state; a count's parts add up on the page; say whose homes a utility covers; recent decades beside a century baseline).
+- Spec `outage_average_map` (`build_specs_bq.py`, an addition to H1) waits for the render gate with the rest.
+- Part BR (q1341 to q1360), questions before any table, each variable's span read first, repeats checked by subject words against every part and the kept findings; then both routes and round Y68 (Y67's lessons: the run for weather-moved figures; parts that add up; a floor for country counts; a survey's years as its years).
