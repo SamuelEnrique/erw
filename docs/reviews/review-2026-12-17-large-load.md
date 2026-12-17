@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:43 UTC
+
+- **C940-288, rows whose kind reads "data centers not named" beside a data-center company's name (`runs/c940/dc_company_kind_scan.py`, `runs/c940/probe_ns/dc_company_kind_scan.out`; table131): no mend, a Known limit.**
+  - Why: eye read 94's K53, WEC's footnote "*Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth" (6 November 2026), whose 1,300 MW reads large load with data centers not named.
+  - 14 rows. 6 are right as they stand: WEC's 1,800 MW whose footnote says it "Does not include incremental sales or load growth from Vantage development" (2), the "400 MW of additional growth" (2) and the 4.9 GW total (2).
+  - 8 name a company that builds or runs data centers, without the words "data center": Evergy's "letter of intent signed with Digital Realty for a 1.4 gigawatt expansion" (5 November 2026); WEC's "Demand Update Based on Microsoft's new update in January 2026: Adding 500 MW of new customer demand" (3 decks); WEC's "Microsoft/SE WI 3,200 MW" and "Oracle 1,300 MW" (2 decks each). The kind is a reading of words, and the reader keeps no list of companies, so these read "data centers not named". A Known limit; a list of companies would be a judgment the filings do not make.
+
 ## 19:42 UTC
 
 - **C940-287, eye read 94 on table131 (seed 94094, `runs/c940/eye94/`): no mend.**
@@ -2571,6 +2578,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - A slide that sets two quarters side by side gives the earlier quarter's figure the filing's date: CenterPoint's 7.5 GW firmly committed (4Q 2025) beside 12.2 GW (1Q 2026), 23 April 2026; the text order cannot say which value is which quarter (eye read 22 K26).
 - A figure with no stage of its own can take one from the sentence before, and its row says so. Black Hills's "600 MW by 2030" in its plan reads as asked, from "pipeline" the sentence before.
 - Each company names its own measure; a class is a reading of words, not a common definition.
+- A data-center company named without the words "data center" leaves the kind at "data centers not named": Evergy's 1.4 GW with Digital Realty (5 November 2026), WEC's Microsoft 500 MW (2026 decks) and its "Microsoft/SE WI 3,200 MW, Oracle 1,300 MW" (6 November and 4 December 2026), 8 rows (C940-288).
 - ERCOT's Batch Zero classes are read by the words nearest each figure, so like figures can land in different stages: Oncor's "17 GW of studied load" (6 August 2026, text) reads in study, CenterPoint's "Eligible as Studied Load ~4 GWs" (28 July 2026, slide) reads asked, and Oncor's "base load" figures read asked. Oncor's slide of 5 November 2026 read its 17 GW and 21 GW of studied load asked, from the slide's "opportunities", until mend 104 (C940-156): the 21 GW now reads in study by its chart label and the earlier quarter's 17 GW is left out.
 - A figure whose company comes from the sentences before can take one of two companies named there together: PPL's "2.3 GW of this load" under signed reimbursement agreements (6 November 2026), LG&E's and KU's, is named to KU.
 - A slide's state named anywhere on the slide can be a figure's state: Black Hills's "600 MW of data center demand" (Wyoming's) read Colorado, from a storage bullet (that copy is no longer a row since mend 103, C940-155); NextEra's "15 GW of large load hubs" takes a state from elsewhere on its slide (FirstEnergy's "11+ GWs beyond 2029" did too, until mend 105 bounded a state to the figure's own ■ section and ➢ sub-bullet in FirstEnergy's decks, C940-159). Counting a state only inside the figure's own bullet changed 101 rows and took Montana from NorthWestern's own customers, so it was not kept. A state inside a company's name counts too (the merger slides' VA, from "Dominion Energy Virginia"); leaving such names out (mend 54) moved the 8 GW to North Carolina alone and the 15 GW to the parent's Florida, so it was not kept either; tried again in C940-159 with the same result. FPL's 8 GW of the merger deck has no state for this reason (C940-159), and Dominion's 130+ GW reads VA (C940-153).

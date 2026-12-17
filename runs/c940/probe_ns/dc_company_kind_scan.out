@@ -1,0 +1,29 @@
+C1 evergy 2026-11-05 1400 asked | Digital Realty | large load; data centers not named in the sentence or the te
+   ... These amendments in tandem with a letter of intent signed with Digital Realty for a 1.4 gigawatt expansion demonstrate the sustained interest from large customers in locating and expanding within our Kans
+C2 wec 2025-08-04 1800 not stated | Vantage | large load; data centers not named in the sentence or the te
+   ...  Longer-Term Sales and Load Growth Remain Strong* Sales Growth Forecast (weather-normalized) 2025-2029 expecting to add 1,800 MWs (~20%) of electric demand *Does not include incremental sales or load growth from Vantage development.
+C3 wec 2025-09-02 1800 not stated | Vantage | large load; data centers not named in the sentence or the te
+   ...  Longer-Term Sales and Load Growth Remain Strong* Sales Growth Forecast (weather-normalized) 2025-2029 expecting to add 1,800 MWs (~20%) of electric demand *Does not include incremental sales or load growth from Vantage development.
+C4 wec 2026-02-06 500 not stated | Microsoft | large load; data centers not named in the sentence or the te
+   ... 12 Demand Update Based on Microsoft's new update in January 2026: ▪ Adding 500 MW of new customer demand, bringing forecasted demand in I-94 corridor to 2.6 GW through 2030 ▪ Estimated $1 billion
+C5 wec 2026-03-02 500 not stated | Microsoft | large load; data centers not named in the sentence or the te
+   ... 12 Demand Update Based on Microsoft's new update in January 2026: ▪ Adding 500 MW of new customer demand, bringing forecasted demand in I-94 corridor to 2.6 GW through 2030 ▪ Estimated $1 billion
+C6 wec 2026-04-01 500 not stated | Microsoft | large load; data centers not named in the sentence or the te
+   ... 14 Demand Update Based on Microsoft's new update in January 2026: ▪ Adding 500 MW of new customer demand, bringing forecasted demand in I-94 corridor to 2.6 GW through 2030 ▪ Estimated $1 billion
+C7 wec 2026-11-06 400 not stated | Microsoft, Oracle | large load; data centers not named in the sentence or the te
+   ... d) 2026-2031 expecting to add 4.9 GW* (~60%) of electric demand *Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth.
+C8 wec 2026-11-06 3200 not stated | Microsoft, Oracle | large load; data centers not named in the sentence or the te
+   ... th Forecast (weather-normalized) 2026-2031 expecting to add 4.9 GW* (~60%) of electric demand *Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth.
+C9 wec 2026-11-06 4900 not stated | Microsoft, Oracle | large load; data centers not named in the sentence or the te
+   ... r-Year 2029-2031 Electric 6.0%-8.0% Gas 0.5%-0.8% Sales Growth Forecast (weather-normalized) 2026-2031 expecting to add 4.9 GW* (~60%) of electric demand *Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth.
+C10 wec 2026-11-06 1300 not stated | Microsoft, Oracle | large load; data centers not named in the sentence or the te
+   ... her-normalized) 2026-2031 expecting to add 4.9 GW* (~60%) of electric demand *Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth.
+C11 wec 2026-12-04 3200 not stated | Microsoft, Oracle | large load; data centers not named in the sentence or the te
+   ... th Forecast (weather-normalized) 2026-2031 expecting to add 4.9 GW* (~60%) of electric demand *Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth.
+C12 wec 2026-12-04 4900 not stated | Microsoft, Oracle | large load; data centers not named in the sentence or the te
+   ... r-Year 2029-2031 Electric 6.0%-8.0% Gas 0.5%-0.8% Sales Growth Forecast (weather-normalized) 2026-2031 expecting to add 4.9 GW* (~60%) of electric demand *Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth.
+C13 wec 2026-12-04 400 not stated | Microsoft, Oracle | large load; data centers not named in the sentence or the te
+   ... d) 2026-2031 expecting to add 4.9 GW* (~60%) of electric demand *Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth.
+C14 wec 2026-12-04 1300 not stated | Microsoft, Oracle | large load; data centers not named in the sentence or the te
+   ... her-normalized) 2026-2031 expecting to add 4.9 GW* (~60%) of electric demand *Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth.
+rows: 14 {'evergy': 1, 'wec': 13}
