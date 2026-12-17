@@ -37,6 +37,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - **C940-68, Part D's first figures read again: what moved from table35 to table50** (`docs/state/c940/part_d_first.csv`; no change to the table). Nine parents changed; each change is a mend's:
   - First figure: AES's moved from 2,000 MW not stated (10-K, 28 February 2022) to 3,000 MW asked (1 August 2024): mend 37 took out the 2 GW, a label of generation output. Edison's 5,600 MW (25 July 2024) went from asked to not stated (mend 36: a load growth forecast). NextEra's moved from FPL's 21,000 MW asked (24 July 2026) to NextEra's 15,000 MW not stated (18 May 2026), once the merger slides' own figures counted as NextEra's (mend 45). Otter Tail's 100 MW went to under agreement (mend 48).
   - Row counts: Exelon 35 to 33 (mend 36) to 34 (mend 45); Southern 11 to 10 (mend 40); Dominion 4 to 6 (mend 45) to 5 (mend 49); NextEra 2 to 4 and Oncor (Sempra) 55 to 57 (mend 45); Portland 9 to 8 (mend 50); AES 18 to 17 (mend 37).
+  - The year of each parent's first figure, now (table50, by the second count): 2022 for 5 parents, 2023 for 2, 2024 for 9, 2025 for 10, 2026 for 7. C940-8 gave 6, 2, 8, 13 and 4 on table13; AES's 2 GW of 2022 is no longer among them.
 
 ## 12:39 UTC
 
