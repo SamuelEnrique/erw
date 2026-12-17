@@ -3,7 +3,7 @@
 1. **Rows:** 988 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 969 figures: asked 358, in study 45, under agreement 369, in service 27, not stated 170; and 19 "none named".
    - Written internal under the data lock at 20:46 UTC. Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
-   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 576 right, 128 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-338). Every sentence of the extract that gave no row has been read too, and every row of chain 900's readers at least once (C940-312, C940-313).
+   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 576 right, 128 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-339). Every sentence of the extract that gave no row has been read too, and every row of chain 900's readers at least once (C940-312, C940-313).
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -36,6 +36,13 @@
    - (Q7) Fortis's 6-K of 1 August 2025 says of TEP's data-center customer: "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW". TEP's own filings give its ~300 MW agreement but not the 600 MW. Fortis's filings are read for Central Hudson only. In all, 23 figures are left out on this ground (C940-215): for TEP also "500 MW to 700 MW at a second site"; for ITC, a transmission company, Big Cedar's 1,600 MW in two phases of 800 MW, "another 1,600 MW" for the Big Cedar Load Expansion (6 May 2026) and a substation "to support 300 megawatts" (March 2026). Big Cedar's load is that of IPL's customers there, which Alliant's own filings report (1.9 GW of agreements). Should a parent's figure for a company that files its own reports be taken, named to that company? Default: no; it is a Known limit (C940-194).
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
+
+## 21:40 UTC
+
+- **C940-339, eye read 122 (table137, seed 94122; `runs/c940/eye122/`, `sample_partial.py --exclude runs/c940/eye120,runs/c940/eye121`): the last 46 figures left out beside rows. All 166 are now read.**
+  - 45 rightly left out: earlier values (MDU's "from 225 MW to 350 MW"), resources (PPL's "400 megawatts of battery energy storage", Black Hills's "99 MW Lange II generation project"), what generation can serve (PPL's "generation additions ... capable of supporting about 2.4 GW of this demand"), peaks, thresholds, and the filing's own totals (FirstEnergy's "Total Demand 24.8 GW" and "Total Demand 27 GW"; Oncor's 226 GW, itself a row of the sentence). Oncor's "range in size from 300 MW to 2.6 GW" leaves out the lower end, a facility's size.
+  - 1 Known limit, listed: ConEd's "JFK International Airport ... growing from 73 to 166 MW" (5 November 2026), left out for no load word.
+  - All three draws (C940-337 to C940-339): of the 166 figures left out of sentences that give a row on table137, 159 are rightly left out and 7 are of kinds the list holds: NextEra's copy of the merger slide (51, 21 and 132 GW, rows in Dominion's copy), CenterPoint's chart of cumulative energization (its 2027 ~3 GWs, 9 GW and 11 GW) and ConEd's 166 MW. None is a fault without its entry, so no mend.
 
 ## 21:39 UTC
 
