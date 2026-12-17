@@ -18,7 +18,7 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
-## 10:44 UTC
+## 10:42 UTC
 
 - **C940-21, Part E, the last two states with figures:** after these, every state in the table has an entry in the sites sheet.
   - Virginia is paused (`paused_sources.csv`) and not requested.
@@ -36,7 +36,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - The dropped one: FPL's 12 GW in advanced discussions. The same document gives only its 21 GW of interest.
   - Mended: two (C940-20). The rest are slides whose text runs together, or a stage word that a narrow rule cannot tell apart.
 
-## 10:39 UTC
+## 10:38 UTC
 
 - **C940-18, mend 16 and the table written again** (table16):
   - AEP's "commitments from customers for more than 15 gigawatts of incremental load" took "came online" from the sentence before (eye7 K30). "Commitments from customers" is now its own stage: under agreement.

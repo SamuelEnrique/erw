@@ -18,11 +18,11 @@ build is `runs/c940/table17/` (written) (not in git; `runs/c940/table17.build.ou
 
 ## State, newest first
 
-- 10:43 UTC (session 26023): eye read 8 of table16 (kept 50 of 60, dropped 59 of 60). Mend 17 (a figure's own bullet
+- 10:41 UTC (session 26023): eye read 8 of table16 (kept 50 of 60, dropped 59 of 60). Mend 17 (a figure's own bullet
   names its stage; an option to halve capacity is not load; 2 tests, 111 pass). Table17 (1,061 rows, 822 found again,
   PASS) written under the lock at 10:41 UTC; the sheets on table17; landing row C940-4. Next: Part E's last states,
   then a review page pass for length (short bullets).
-- 10:40 UTC (session 26023): Part E: Colorado (held testimony, 944 MW held already), Louisiana (held filings, no
+- 10:38 UTC (session 26023): Part E: Colorado (held testimony, 944 MW held already), Louisiana (held filings, no
   figure), Minnesota (documents disallowed), Montana (certificate fails), North and South Dakota (not pressed); 93
   commission figures; the request guard raised to 90 (63 used). Mend 16 (AEP's "commitments from customers", one row,
   1 test, 109 pass); table16 written under the lock at 10:38 UTC; the sheets on table16. Landing row C940-2 added
