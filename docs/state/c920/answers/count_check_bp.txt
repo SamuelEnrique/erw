@@ -1,0 +1,321 @@
+q1301 count_2019: route 2 2  route 1 None  DIFFERS
+q1301 count_2020: route 2 2  route 1 None  DIFFERS
+q1301 count_2021: route 2 2  route 1 None  DIFFERS
+q1301 count_2022: route 2 9  route 1 None  DIFFERS
+q1301 count_2023: route 2 14  route 1 None  DIFFERS
+q1301 count_2024: route 2 14  route 1 None  DIFFERS
+q1301 count_2025: route 2 12  route 1 None  DIFFERS
+q1301 count_2026: route 2 15  route 1 None  DIFFERS
+q1301 held_2019: route 2 51  route 1 None  DIFFERS
+q1301 held_2020: route 2 51  route 1 None  DIFFERS
+q1301 held_2021: route 2 51  route 1 None  DIFFERS
+q1301 held_2022: route 2 51  route 1 None  DIFFERS
+q1301 held_2023: route 2 51  route 1 None  DIFFERS
+q1301 held_2024: route 2 51  route 1 None  DIFFERS
+q1301 held_2025: route 2 48  route 1 None  DIFFERS
+q1301 held_2026: route 2 36  route 1 None  DIFFERS
+q1301 list_2019: route 2 'FL HI'  route 1 None  DIFFERS
+q1301 list_2020: route 2 'FL HI'  route 1 None  DIFFERS
+q1301 list_2021: route 2 'FL HI'  route 1 None  DIFFERS
+q1301 list_2022: route 2 'CT FL GA HI MA ME NC NH SC'  route 1 None  DIFFERS
+q1301 list_2023: route 2 'AL AZ CA CT DE FL GA HI MA ME MO NH RI WV'  route 1 None  DIFFERS
+q1301 list_2024: route 2 'AL AZ FL GA HI MA ME MO NV OH RI SC TX WV'  route 1 None  DIFFERS
+q1301 list_2025: route 2 'AR CA FL GA HI KS KY MA MS OH TX VA'  route 1 None  DIFFERS
+q1301 list_2026: route 2 'AL AR AZ DC DE GA KY MA MO MS NY OK TX VA VT'  route 1 None  DIFFERS
+q1301 us_2019: route 2 12.161428571428571  route 1 None  DIFFERS
+q1301 us_2020: route 2 11.92142857142857  route 1 None  DIFFERS
+q1301 us_2021: route 2 13.322857142857142  route 1 None  DIFFERS
+q1301 us_2022: route 2 16.537142857142857  route 1 None  DIFFERS
+q1301 us_2023: route 2 16.925714285714285  route 1 None  DIFFERS
+q1301 us_2024: route 2 16.31142857142857  route 1 None  DIFFERS
+q1301 us_2025: route 2 17.73  route 1 None  DIFFERS
+q1301 us_2026: route 2 19.054285714285715  route 1 None  DIFFERS
+q1301 us_change_pct: route 2 56.678021848936936  route 1 None  DIFFERS
+q1302 count_2019: route 2 2  route 1 None  DIFFERS
+q1302 count_2020: route 2 1  route 1 None  DIFFERS
+q1302 count_2021: route 2 2  route 1 None  DIFFERS
+q1302 count_2022: route 2 12  route 1 None  DIFFERS
+q1302 count_2023: route 2 11  route 1 None  DIFFERS
+q1302 count_2024: route 2 16  route 1 None  DIFFERS
+q1302 count_2025: route 2 23  route 1 None  DIFFERS
+q1302 count_2026: route 2 29  route 1 None  DIFFERS
+q1302 held_2019: route 2 48  route 1 None  DIFFERS
+q1302 held_2020: route 2 48  route 1 None  DIFFERS
+q1302 held_2021: route 2 48  route 1 None  DIFFERS
+q1302 held_2022: route 2 48  route 1 None  DIFFERS
+q1302 held_2023: route 2 48  route 1 None  DIFFERS
+q1302 held_2024: route 2 48  route 1 None  DIFFERS
+q1302 held_2025: route 2 48  route 1 None  DIFFERS
+q1302 held_2026: route 2 46  route 1 None  DIFFERS
+q1302 least_2026: route 2 'UT'  route 1 None  DIFFERS
+q1302 least_2026_usd: route 2 111.37691412879047  route 1 None  DIFFERS
+q1302 list_2019: route 2 'AL CT'  route 1 None  DIFFERS
+q1302 list_2020: route 2 'CT'  route 1 None  DIFFERS
+q1302 list_2021: route 2 'AL CT'  route 1 None  DIFFERS
+q1302 list_2022: route 2 'AL CT FL GA LA MA MS NH OK SC TN TX'  route 1 None  DIFFERS
+q1302 list_2023: route 2 'AL AZ CT FL LA MA ME MS NH NV TX'  route 1 None  DIFFERS
+q1302 list_2024: route 2 'AL AZ CA CT DE FL GA MA MD MS NV RI SC TX VA WV'  route 1 None  DIFFERS
+q1302 list_2025: route 2 'AL AZ CA CT DE FL GA IN LA MA MD MS NH NJ NY OH PA RI SC TN TX VA WV'  route 1 None  DIFFERS
+q1302 list_2026: route 2 'AL AR AZ CA CT DE FL GA IN KY LA MA MD ME MO MS NC NH NJ NY OH OK PA RI SC TN TX VA WV'  route 1 None  DIFFERS
+q1302 most_2026: route 2 'HI'  route 1 None  DIFFERS
+q1302 most_2026_usd: route 2 237.0302735465279  route 1 None  DIFFERS
+q1302 us_2019: route 2 119.25127348088452  route 1 None  DIFFERS
+q1302 us_2020: route 2 120.84881748068015  route 1 None  DIFFERS
+q1302 us_2021: route 2 125.40762387684448  route 1 None  DIFFERS
+q1302 us_2022: route 2 139.49968621681649  route 1 None  DIFFERS
+q1302 us_2023: route 2 141.58305774998087  route 1 None  DIFFERS
+q1302 us_2024: route 2 147.0797088827084  route 1 None  DIFFERS
+q1302 us_2025: route 2 155.4721861668703  route 1 None  DIFFERS
+q1302 us_2026: route 2 167.6111850188133  route 1 None  DIFFERS
+q1302 us_change_pct: route 2 40.552951869047064  route 1 None  DIFFERS
+q1303 count_2019: route 2 3  route 1 None  DIFFERS
+q1303 count_2026: route 2 19  route 1 None  DIFFERS
+q1303 dearest_2019: route 2 'Hawaiian Electric Co Inc'  route 1 None  DIFFERS
+q1303 dearest_2019_c: route 2 32.17119477192445  route 1 None  DIFFERS
+q1303 dearest_2026: route 2 'Hawaiian Electric Co Inc'  route 1 None  DIFFERS
+q1303 dearest_2026_c: route 2 47.50276095099533  route 1 None  DIFFERS
+q1303 list_2019: route 2 'Hawaiian Electric Co Inc (19547); United Illuminating Co (19497); Consolidated Edison Co-NY Inc (4226)'  route 1 None  DIFFERS
+q1303 list_2026: route 2 'Hawaiian Electric Co Inc (19547); San Diego Gas & Electric Co (16609); Consolidated Edison Co-NY Inc (4226); Pacific Gas & Electric Co. (14328); Versant Power (1179); Massachusetts Electric Co (11804); United Illuminating Co (19497); Central Hudson Gas & Elec Corp (3249); Central Maine Power Co (3266); The Narragansett Electric Co (13214); Long Island Power Authority (11171); Atlantic City Electric Co (963); Orange & Rockland Utils Inc (14154); Connecticut Light & Power Co (4176); Los Angeles Department of Water & Power (11208); Public Service Elec & Gas Co (15477); New York State Elec & Gas Corp (13511); Public Service Co of NH (15472); Duquesne Light Co (5487)'  route 1 None  DIFFERS
+q1303 utilities_2019: route 2 134  route 1 None  DIFFERS
+q1303 utilities_2026: route 2 137  route 1 None  DIFFERS
+q1304 count_2019: route 2 9  route 1 None  DIFFERS
+q1304 count_2020: route 2 9  route 1 None  DIFFERS
+q1304 count_2021: route 2 9  route 1 None  DIFFERS
+q1304 count_2022: route 2 10  route 1 None  DIFFERS
+q1304 count_2023: route 2 11  route 1 None  DIFFERS
+q1304 count_2024: route 2 12  route 1 None  DIFFERS
+q1304 count_2025: route 2 13  route 1 None  DIFFERS
+q1304 count_2026: route 2 14  route 1 None  DIFFERS
+q1304 held_2019: route 2 51  route 1 None  DIFFERS
+q1304 held_2020: route 2 51  route 1 None  DIFFERS
+q1304 held_2021: route 2 51  route 1 None  DIFFERS
+q1304 held_2022: route 2 51  route 1 None  DIFFERS
+q1304 held_2023: route 2 51  route 1 None  DIFFERS
+q1304 held_2024: route 2 51  route 1 None  DIFFERS
+q1304 held_2025: route 2 51  route 1 None  DIFFERS
+q1304 held_2026: route 2 51  route 1 None  DIFFERS
+q1304 list_2019: route 2 'AK CA CT HI MA NH NY RI VT'  route 1 None  DIFFERS
+q1304 list_2020: route 2 'AK CA CT HI MA NH NY RI VT'  route 1 None  DIFFERS
+q1304 list_2021: route 2 'AK CA CT HI MA NH NY RI VT'  route 1 None  DIFFERS
+q1304 list_2022: route 2 'AK CA CT DC HI MA NH NY RI VT'  route 1 None  DIFFERS
+q1304 list_2023: route 2 'AK CA CT DC HI MA ME NH NY RI VT'  route 1 None  DIFFERS
+q1304 list_2024: route 2 'AK CA CT DC HI MA ME NH NJ NY RI VT'  route 1 None  DIFFERS
+q1304 list_2025: route 2 'AK CA CT DC HI MA MD ME NH NJ NY RI VT'  route 1 None  DIFFERS
+q1304 list_2026: route 2 'AK CA CT DC HI MA MD ME MI NH NJ NY RI VT'  route 1 None  DIFFERS
+q1304 us_2019: route 2 10.959999999999999  route 1 None  DIFFERS
+q1304 us_2020: route 2 11.02  route 1 None  DIFFERS
+q1304 us_2021: route 2 11.65  route 1 None  DIFFERS
+q1304 us_2022: route 2 13.280000000000001  route 1 None  DIFFERS
+q1304 us_2023: route 2 13.069999999999999  route 1 None  DIFFERS
+q1304 us_2024: route 2 13.23  route 1 None  DIFFERS
+q1304 us_2025: route 2 13.919999999999998  route 1 None  DIFFERS
+q1304 us_2026: route 2 14.27  route 1 None  DIFFERS
+q1305 count_more: route 2 11  route 1 None  DIFFERS
+q1305 count_more_than_2025: route 2 10  route 1 None  DIFFERS
+q1305 list_more: route 2 'AK CT DE GA HI MD ND NJ RI SC WV'  route 1 None  DIFFERS
+q1305 most_fall: route 2 'AZ'  route 1 None  DIFFERS
+q1305 most_fall_pct: route 2 -28.51641739728382  route 1 None  DIFFERS
+q1305 most_rise: route 2 'AK'  route 1 None  DIFFERS
+q1305 most_rise_pct: route 2 31.05766499384528  route 1 None  DIFFERS
+q1305 states: route 2 41  route 1 None  DIFFERS
+q1305 us_change_pct: route 2 -10.715624420115045  route 1 None  DIFFERS
+q1306 cooler: route 2 ''  route 1 None  DIFFERS
+q1306 count_1f_or_more: route 2 48  route 1 None  DIFFERS
+q1306 count_2f_or_more: route 2 43  route 1 None  DIFFERS
+q1306 count_warmer: route 2 48  route 1 None  DIFFERS
+q1306 least: route 2 'New York'  route 1 None  DIFFERS
+q1306 least_f: route 2 1.6222222222222247  route 1 None  DIFFERS
+q1306 most: route 2 'Utah'  route 1 None  DIFFERS
+q1306 most_f: route 2 6.022222222222215  route 1 None  DIFFERS
+q1306 states: route 2 48  route 1 None  DIFFERS
+q1306 us_above_f: route 2 4.17333333333334  route 1 None  DIFFERS
+q1306 us_f: route 2 59.24555555555556  route 1 None  DIFFERS
+q1306 us_normal_f: route 2 55.07222222222222  route 1 None  DIFFERS
+q1307 count_drier: route 2 32  route 1 None  DIFFERS
+q1307 count_drier_20pct: route 2 7  route 1 None  DIFFERS
+q1307 driest: route 2 'Nevada'  route 1 None  DIFFERS
+q1307 driest_pct: route 2 -32.19895287958116  route 1 None  DIFFERS
+q1307 list_drier: route 2 'Alabama; Arizona; Arkansas; California; Colorado; Delaware; Florida; Georgia; Idaho; Kentucky; Louisiana; Maine; Maryland; Massachusetts; Minnesota; Mississippi; Montana; Nebraska; Nevada; New Hampshire; North Carolina; North Dakota; Oklahoma; Oregon; South Carolina; South Dakota; Tennessee; Texas; Utah; Virginia; Washington; Wyoming'  route 1 None  DIFFERS
+q1307 states: route 2 48  route 1 None  DIFFERS
+q1307 us_in: route 2 21.29  route 1 None  DIFFERS
+q1307 us_normal_in: route 2 23.19  route 1 None  DIFFERS
+q1307 us_pct: route 2 -8.193186718413115  route 1 None  DIFFERS
+q1307 wettest: route 2 'Iowa'  route 1 None  DIFFERS
+q1307 wettest_pct: route 2 25.306122448979607  route 1 None  DIFFERS
+q1308 count_2016: route 2 0  route 1 None  DIFFERS
+q1308 count_2017: route 2 0  route 1 None  DIFFERS
+q1308 count_2018: route 2 0  route 1 None  DIFFERS
+q1308 count_2019: route 2 0  route 1 None  DIFFERS
+q1308 count_2020: route 2 0  route 1 None  DIFFERS
+q1308 count_2021: route 2 0  route 1 None  DIFFERS
+q1308 count_2022: route 2 1  route 1 None  DIFFERS
+q1308 count_2023: route 2 4  route 1 None  DIFFERS
+q1308 count_2024: route 2 8  route 1 None  DIFFERS
+q1308 count_2025: route 2 14  route 1 None  DIFFERS
+q1308 held_2016: route 2 51  route 1 None  DIFFERS
+q1308 held_2017: route 2 51  route 1 None  DIFFERS
+q1308 held_2018: route 2 51  route 1 None  DIFFERS
+q1308 held_2019: route 2 51  route 1 None  DIFFERS
+q1308 held_2020: route 2 51  route 1 None  DIFFERS
+q1308 held_2021: route 2 51  route 1 None  DIFFERS
+q1308 held_2022: route 2 51  route 1 None  DIFFERS
+q1308 held_2023: route 2 51  route 1 None  DIFFERS
+q1308 held_2024: route 2 51  route 1 None  DIFFERS
+q1308 held_2025: route 2 51  route 1 None  DIFFERS
+q1308 least_2025: route 2 'ND'  route 1 None  DIFFERS
+q1308 least_2025_pct: route 2 0.23267205486162135  route 1 None  DIFFERS
+q1308 list_2016: route 2 ''  route 1 None  DIFFERS
+q1308 list_2017: route 2 ''  route 1 None  DIFFERS
+q1308 list_2018: route 2 ''  route 1 None  DIFFERS
+q1308 list_2019: route 2 ''  route 1 None  DIFFERS
+q1308 list_2020: route 2 ''  route 1 None  DIFFERS
+q1308 list_2021: route 2 ''  route 1 None  DIFFERS
+q1308 list_2022: route 2 'CA'  route 1 None  DIFFERS
+q1308 list_2023: route 2 'CA DC HI WA'  route 1 None  DIFFERS
+q1308 list_2024: route 2 'CA CO DC HI NJ NV OR WA'  route 1 None  DIFFERS
+q1308 list_2025: route 2 'AZ CA CO DC FL HI MA MD NJ NV OR UT VT WA'  route 1 None  DIFFERS
+q1308 most_2025: route 2 'CA'  route 1 None  DIFFERS
+q1308 most_2025_pct: route 2 4.817932296431839  route 1 None  DIFFERS
+q1308 us_share_2016: route 2 0.1066885702399408  route 1 None  DIFFERS
+q1308 us_share_2017: route 2 0.14052360040021836  route 1 None  DIFFERS
+q1308 us_share_2018: route 2 0.21035531532908336  route 1 None  DIFFERS
+q1308 us_share_2019: route 2 0.2834417701871779  route 1 None  DIFFERS
+q1308 us_share_2020: route 2 0.3661167549170102  route 1 None  DIFFERS
+q1308 us_share_2021: route 2 0.517797140580642  route 1 None  DIFFERS
+q1308 us_share_2022: route 2 0.8614541337312043  route 1 None  DIFFERS
+q1308 us_share_2023: route 2 1.2385730930192462  route 1 None  DIFFERS
+q1308 us_share_2024: route 2 1.5547359430978451  route 1 None  DIFFERS
+q1308 us_share_2025: route 2 1.936113133177671  route 1 None  DIFFERS
+q1309 highest_year: route 2 '2025'  route 1 None  DIFFERS
+q1309 peak_2019: route 2 6927.9  route 1 None  DIFFERS
+q1309 peak_2020: route 2 6491.9258  route 1 None  DIFFERS
+q1309 peak_2021: route 2 6426.3499  route 1 None  DIFFERS
+q1309 peak_2022: route 2 6279.4202  route 1 None  DIFFERS
+q1309 peak_2023: route 2 6435.6096  route 1 None  DIFFERS
+q1309 peak_2024: route 2 6717.0297  route 1 None  DIFFERS
+q1309 peak_2025: route 2 7140.0307  route 1 None  DIFFERS
+q1309 peak_2026: route 2 6174.4527  route 1 None  DIFFERS
+q1309 peak_at_2019: route 2 '2019-12-02 17:00'  route 1 None  DIFFERS
+q1309 peak_at_2020: route 2 '2020-12-09 17:00'  route 1 None  DIFFERS
+q1309 peak_at_2021: route 2 '2021-12-09 17:00'  route 1 None  DIFFERS
+q1309 peak_at_2022: route 2 '2022-12-01 17:00'  route 1 None  DIFFERS
+q1309 peak_at_2023: route 2 '2023-12-07 17:00'  route 1 None  DIFFERS
+q1309 peak_at_2024: route 2 '2024-12-06 17:00'  route 1 None  DIFFERS
+q1309 peak_at_2025: route 2 '2025-12-08 17:00'  route 1 None  DIFFERS
+q1309 peak_at_2026: route 2 '2026-12-10 17:00'  route 1 None  DIFFERS
+q1309 rank_2026_high: route 2 8  route 1 None  DIFFERS
+q1309 years: route 2 8  route 1 None  DIFFERS
+q1309 years_above_2026: route 2 7  route 1 None  DIFFERS
+q1310 hours_2025: route 2 7078  route 1 None  DIFFERS
+q1310 hours_2026: route 2 7079  route 1 None  DIFFERS
+q1310 hours_over_20000_2025: route 2 708  route 1 None  DIFFERS
+q1310 hours_over_20000_2026: route 2 797  route 1 None  DIFFERS
+q1310 max_2025: route 2 24862.0  route 1 None  DIFFERS
+q1310 max_2026: route 2 25646.0  route 1 None  DIFFERS
+q1311 coal_largest_2014: route 2 19  route 1 None  DIFFERS
+q1311 coal_largest_2024: route 2 7  route 1 None  DIFFERS
+q1311 count_2014: route 2 0  route 1 None  DIFFERS
+q1311 count_2024: route 2 6  route 1 None  DIFFERS
+q1311 gas_largest_2014: route 2 23  route 1 None  DIFFERS
+q1311 gas_largest_2024: route 2 31  route 1 None  DIFFERS
+q1311 list_2014: route 2 ''  route 1 None  DIFFERS
+q1311 list_2024: route 2 'DC:SOL IA:WND KS:WND ND:WND NM:WND SD:WND'  route 1 None  DIFFERS
+q1311 states_2014: route 2 51  route 1 None  DIFFERS
+q1311 states_2024: route 2 51  route 1 None  DIFFERS
+q1312 all_mw: route 2 92519.2  route 1 None  DIFFERS
+q1312 batteries_mw: route 2 26847.5  route 1 None  DIFFERS
+q1312 count_batteries: route 2 8  route 1 None  DIFFERS
+q1312 count_gas: route 2 4  route 1 None  DIFFERS
+q1312 count_solar: route 2 30  route 1 None  DIFFERS
+q1312 count_wind: route 2 5  route 1 None  DIFFERS
+q1312 list_batteries: route 2 'AZ CA CT MA MN MT NJ WV'  route 1 None  DIFFERS
+q1312 states: route 2 49  route 1 None  DIFFERS
+q1313 count_2019: route 2 2  route 1 None  DIFFERS
+q1313 count_2020: route 2 2  route 1 None  DIFFERS
+q1313 count_2021: route 2 5  route 1 None  DIFFERS
+q1313 count_2022: route 2 6  route 1 None  DIFFERS
+q1313 count_2023: route 2 6  route 1 None  DIFFERS
+q1313 count_2024: route 2 8  route 1 None  DIFFERS
+q1313 held_2019: route 2 51  route 1 None  DIFFERS
+q1313 held_2020: route 2 51  route 1 None  DIFFERS
+q1313 held_2021: route 2 51  route 1 None  DIFFERS
+q1313 held_2022: route 2 51  route 1 None  DIFFERS
+q1313 held_2023: route 2 51  route 1 None  DIFFERS
+q1313 held_2024: route 2 51  route 1 None  DIFFERS
+q1313 list_2019: route 2 'AZ CA'  route 1 None  DIFFERS
+q1313 list_2020: route 2 'AZ CA'  route 1 None  DIFFERS
+q1313 list_2021: route 2 'AZ CA FL NJ NY'  route 1 None  DIFFERS
+q1313 list_2022: route 2 'AZ CA FL MA NJ NY'  route 1 None  DIFFERS
+q1313 list_2023: route 2 'AZ CA FL MA NJ NY'  route 1 None  DIFFERS
+q1313 list_2024: route 2 'AZ CA FL MA NJ NV NY TX'  route 1 None  DIFFERS
+q1313 most_2024: route 2 'CA'  route 1 None  DIFFERS
+q1313 most_2024_mw: route 2 12772.375  route 1 None  DIFFERS
+q1313 pv_last_year: route 2 '2019'  route 1 None  DIFFERS
+q1313 us_2019_mw: route 2 13997.811  route 1 None  DIFFERS
+q1313 us_2020_mw: route 2 16583.921  route 1 None  DIFFERS
+q1313 us_2021_mw: route 2 20123.453  route 1 None  DIFFERS
+q1313 us_2022_mw: route 2 24868.296  route 1 None  DIFFERS
+q1313 us_2023_mw: route 2 30826.677  route 1 None  DIFFERS
+q1313 us_2024_mw: route 2 34602.819  route 1 None  DIFFERS
+q1313 us_pv_share_2019: route 2 99.03897116484856  route 1 None  DIFFERS
+q1314 count_2001: route 2 26  route 1 None  DIFFERS
+q1314 count_2024: route 2 21  route 1 None  DIFFERS
+q1314 list_2001: route 2 'AK AL AR AZ CO IL IN KS KY LA MD MO MS MT ND NM OH OK PA TN TX UT VA WA WV WY'  route 1 None  DIFFERS
+q1314 list_2024: route 2 'AK AL CO IL IN KY LA MD MO MS MT ND NM OH OK PA TX UT VA WV WY'  route 1 None  DIFFERS
+q1314 stopped: route 2 'AR AZ KS TN WA'  route 1 None  DIFFERS
+q1314 us_2001: route 2 1127688806.0  route 1 None  DIFFERS
+q1314 us_2024: route 2 512540324.0  route 1 None  DIFFERS
+q1314 us_change_pct: route 2 -54.549489072431214  route 1 None  DIFFERS
+q1315 cheapest_dec: route 2 'spp:SPPSOUTH_HUB'  route 1 None  DIFFERS
+q1315 cheapest_dec_usd: route 2 18.540207738095237  route 1 None  DIFFERS
+q1315 cheapest_nov: route 2 'spp:SPPSOUTH_HUB'  route 1 None  DIFFERS
+q1315 cheapest_nov_usd: route 2 24.792440652818993  route 1 None  DIFFERS
+q1315 count_dec: route 2 0  route 1 None  DIFFERS
+q1315 count_nov: route 2 0  route 1 None  DIFFERS
+q1315 dearest_dec: route 2 'caiso:TH_NP15_GEN-APND'  route 1 None  DIFFERS
+q1315 dearest_dec_usd: route 2 47.81571684523809  route 1 None  DIFFERS
+q1315 dearest_nov: route 2 'caiso:TH_NP15_GEN-APND'  route 1 None  DIFFERS
+q1315 dearest_nov_usd: route 2 46.44162175074184  route 1 None  DIFFERS
+q1315 hub_list: route 2 'caiso:TH_NP15_GEN-APND caiso:TH_SP15_GEN-APND caiso:TH_ZP26_GEN-APND ercot:HB_BUSAVG ercot:HB_HOUSTON ercot:HB_HUBAVG ercot:HB_NORTH ercot:HB_SOUTH ercot:HB_WEST spp:SPPNORTH_HUB spp:SPPSOUTH_HUB'  route 1 None  DIFFERS
+q1315 hubs: route 2 11  route 1 None  DIFFERS
+q1315 list_dec: route 2 ''  route 1 None  DIFFERS
+q1315 list_nov: route 2 ''  route 1 None  DIFFERS
+q1316 caiso_da_2024: route 2 0.0  route 1 None  DIFFERS
+q1316 caiso_da_2025: route 2 0.0  route 1 None  DIFFERS
+q1316 caiso_da_2026: route 2 0.0  route 1 None  DIFFERS
+q1316 caiso_rt_2024: route 2 0.0  route 1 None  DIFFERS
+q1316 caiso_rt_2025: route 2 0.0  route 1 None  DIFFERS
+q1316 caiso_rt_2026: route 2 1.0  route 1 None  DIFFERS
+q1316 ercot_da_2024: route 2 8.0  route 1 None  DIFFERS
+q1316 ercot_da_2025: route 2 0.0  route 1 None  DIFFERS
+q1316 ercot_da_2026: route 2 14.0  route 1 None  DIFFERS
+q1316 ercot_rt_2024: route 2 8.0  route 1 None  DIFFERS
+q1316 ercot_rt_2025: route 2 3.0  route 1 None  DIFFERS
+q1316 ercot_rt_2026: route 2 1.0  route 1 None  DIFFERS
+q1317 variables: route 2 'electricity_demand electricity_emissions'  route 1 None  DIFFERS
+q1318 variables: route 2 'cooking lighting_appliances other_end_use space_cooling space_heating total water_heating'  route 1 None  DIFFERS
+q1319 count_2019: route 2 6  route 1 None  DIFFERS
+q1319 count_2026: route 2 9  route 1 None  DIFFERS
+q1319 eu_solar_twh_2019: route 2 91.936217  route 1 None  DIFFERS
+q1319 eu_solar_twh_2026: route 2 167.639592  route 1 None  DIFFERS
+q1319 eu_wind_twh_2019: route 2 227.204008  route 1 None  DIFFERS
+q1319 eu_wind_twh_2026: route 2 177.089359  route 1 None  DIFFERS
+q1319 held_2019: route 2 26  route 1 None  DIFFERS
+q1319 held_2026: route 2 18  route 1 None  DIFFERS
+q1319 list_2019: route 2 'BG CZ HU IT SI SK'  route 1 None  DIFFERS
+q1319 list_2026: route 2 'AT BG EE ES HU IT LV MT SK'  route 1 None  DIFFERS
+q1320 count_2019: route 2 20  route 1 None  DIFFERS
+q1320 count_2026: route 2 12  route 1 None  DIFFERS
+q1320 held_2019: route 2 27  route 1 None  DIFFERS
+q1320 held_2026: route 2 18  route 1 None  DIFFERS
+q1320 list_2019: route 2 'AT BE DK EE EL ES FI HR HU IE IT LT LU LV MT NL PL PT RO SK'  route 1 None  DIFFERS
+q1320 list_2026: route 2 'AT DK EE FI HR HU IE IT LT LV MT PT'  route 1 None  DIFFERS
+q1320 most_net_exporter_2019: route 2 'FR'  route 1 None  DIFFERS
+q1320 most_net_exporter_2019_twh: route 2 -43.905362  route 1 None  DIFFERS
+q1320 most_net_exporter_2026: route 2 'FR'  route 1 None  DIFFERS
+q1320 most_net_exporter_2026_twh: route 2 -67.25927  route 1 None  DIFFERS
+q1320 most_net_importer_2019: route 2 'IT'  route 1 None  DIFFERS
+q1320 most_net_importer_2019_twh: route 2 25.166  route 1 None  DIFFERS
+q1320 most_net_importer_2026: route 2 'IT'  route 1 None  DIFFERS
+q1320 most_net_importer_2026_twh: route 2 34.549  route 1 None  DIFFERS
+320 figures recounted, 320 differ
