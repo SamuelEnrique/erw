@@ -3,6 +3,7 @@
 1. **Rows:** 991 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 972 figures: asked 359, in study 46, under agreement 370, in service 27, not stated 170; and 19 "none named".
    - Written internal under the data lock at 20:02 UTC. Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
+   - Read by eye: 750 of the generic reader's 751 rows, each at least twice (the 751st was read and mended): 591 right, 112 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-301). Every sentence of the extract that gave no row has been read too.
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.

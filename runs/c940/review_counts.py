@@ -42,6 +42,14 @@ def main():
     gen = [r for r in t if r["x_reader"].startswith("runs/c925/large_load_rows.py")]
     add("rows of the generic reader", len(gen), "x_reader starts with runs/c925/large_load_rows.py")
     add("rows found again: yes", sum(1 for r in t if r["x_found_again"] == "yes"), "x_found_again == yes")
+    sv = list(csv.DictReader(open(os.path.join(STATE, "settled_verdicts.csv"), encoding="utf-8"))) if os.path.exists(os.path.join(STATE, "settled_verdicts.csv")) else []
+    if sv:  # session 26023 (C940-297 to C940-301): one verdict for each kept row the eye reads drew
+        gid = {r["event_id"] for r in gen}
+        add("settled verdicts: rows", len(sv), "rows of docs/state/c940/settled_verdicts.csv")
+        add("settled verdicts: rows of the generic reader in the table", sum(1 for r in sv if r["event_id"] in gid), "of those, event_id among the table's generic rows")
+        add("settled verdicts: rows read at least twice", sum(1 for r in sv if len(r["eye_reads"].split()) >= 2), "eye_reads holds two or more reads")
+        for v in ("right", "known limits", "not sure", "not right"):
+            add(f"settled verdicts: {v}", sum(1 for r in sv if r["verdict"] == v), f"verdict == {v}")
     vo = os.path.join(ROOT, tn + ".verify.out")
     if os.path.exists(vo):
         m = re.search(r"found again: (\d+); failed: (\d+)", open(vo, encoding="utf-8").read())

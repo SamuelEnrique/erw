@@ -13,6 +13,13 @@ rows filed 2022 or 2023,31,event_date's year
 rows filed 2024 to 2026,941,event_date's year
 rows of the generic reader,770,x_reader starts with runs/c925/large_load_rows.py
 rows found again: yes,971,x_found_again == yes
+settled verdicts: rows,750,rows of docs/state/c940/settled_verdicts.csv
+settled verdicts: rows of the generic reader in the table,750,"of those, event_id among the table's generic rows"
+settled verdicts: rows read at least twice,750,eye_reads holds two or more reads
+settled verdicts: right,591,verdict == right
+settled verdicts: known limits,112,verdict == known limits
+settled verdicts: not sure,47,verdict == not sure
+settled verdicts: not right,0,verdict == not right
 generic reader's rows found again in the kept text,751,runs/c940/table132.verify.out (verify_rows.py)
 generic reader's rows not found again,0,runs/c940/table132.verify.out (verify_rows.py)
 "parents, coverage state none named",19,coverage.csv by state
