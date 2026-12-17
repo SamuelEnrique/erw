@@ -37,6 +37,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 21:09 UTC
+
+- **C940-322, stage words taken from before the figure across a bullet mark (`runs/c940/probe_ns/stage_across_bullet.out`, table135): 10 rows, none new; no change.** Of the generic reader's 770 rows, 65 take their stage from "the figure before it". In 10 a bullet mark (•, ✓, ▪, ◦, ■, ➢) lies between those stage words and the figure.
+  - 8 are settled Known limits, each listed: DTE's "3-4 GW" with "discussions" from the bullet before (5 rows of 2026); the merger slide's 51 GW (its template text); Oncor's 24 GW in the Permian Basin under ERCOT's forecast (6 August 2024); Oncor's Batch Zero "Eligible Load ... 27 GW" (6 August 2026).
+  - 2 are settled right, as decided before: the merger slide's 21 GW, whose "Pipeline" is the slide's title (C940-299); Oncor's "At least 38 GW of large load currently expected to be included in" the 2026 RTP (26 February 2026), asked, as the release of the same filing gives "38 gigawatts of large load interconnection requests".
+
 ## 21:08 UTC
 
 - **C940-321, one verdict for each dropped sentence the eye reads drew (`runs/c940/settle_dropped.py`, `docs/state/c940/settled_dropped.csv`, `runs/c940/probe_ns/dropped_likes.out`, `settle_dropped.out`): 606 sentences, 5,296 reads; no mend.** The kept rows have had one settled verdict each since C940-297; the dropped sentences had none, and reads of one sentence differed.
