@@ -1,0 +1,13 @@
+# Chain 920, q1093: Which European Union country took the largest share of its heating and cooling from renewables in 2025, and the smallest?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:11:54Z
+# Careful: Answered in part: Eurostat's 2025 figure held is the EU's alone (provisional); the countries' shares of heating and cooling from renewables (%) are given for 2024.
+# eurostat_renewable_shares_annual: Retrieved: 20261025T223442Z (UTC) by warehouse/connectors/eurostat_renewable_shares.py; the file retrieved 2026-10-25T22:32:49Z
+# eurostat_renewable_shares_annual: Source: eurostat:nrg_ind_ren Eurostat, Share of energy from renewable sources (nrg_ind_ren), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ren/default/table
+# eurostat_renewable_shares_annual: File holds 3095 rows, 2004-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 3095 rows: 3095 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_renewable_shares_annual,eurostat_nrg_ind_ren:SE,renewable_share_heating_cooling,2024-01-01T00:00:00Z,67.828,2024 (%),SE
+eurostat_renewable_shares_annual,eurostat_nrg_ind_ren:IE,renewable_share_heating_cooling,2024-01-01T00:00:00Z,7.913,2024 (%),IE
+eurostat_renewable_shares_annual,eurostat_nrg_ind_ren:EE,renewable_share_heating_cooling,2024-01-01T00:00:00Z,67.811,2024 (%),EE
+eurostat_renewable_shares_annual,eurostat_nrg_ind_ren:BE,renewable_share_heating_cooling,2024-01-01T00:00:00Z,11.259,2024 (%),BE
+eurostat_renewable_shares_annual,eurostat_nrg_ind_ren:FI,renewable_share_heating_cooling,2024-01-01T00:00:00Z,62.592,2024 (%),FI
+eurostat_renewable_shares_annual,eurostat_nrg_ind_ren:NL,renewable_share_heating_cooling,2024-01-01T00:00:00Z,11.274,2024 (%),NL

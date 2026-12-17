@@ -1,0 +1,10 @@
+# Chain 920, q1098: Which country's carbon dioxide from energy rose the most from 2024 to 2025, and how much did the world's?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:11:54Z
+# Careful: Answered in part: EIA's international energy CO2 (all fuels, tonnes) held ends in 2024, so 2023 to 2024 is given, for the areas EIA marks as countries.
+# eia_world_energy_co2_annual: Retrieved: 20261023T110232Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
+# eia_world_energy_co2_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world
+# eia_world_energy_co2_annual: File holds 246988 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_world_energy_co2_annual,eia_intl:CHN:4008,"emissions, 2024 less 2023",2024-01-01T00:00:00Z,450637425.39699936,tonnes CO2,China
+eia_world_energy_co2_annual,eia_intl:BRA:4008,"emissions, 2024 less 2023",2024-01-01T00:00:00Z,121326248.96300006,tonnes CO2,Brazil
+eia_world_energy_co2_annual,eia_intl:RUS:4008,"emissions, 2024 less 2023",2024-01-01T00:00:00Z,114125213.227,tonnes CO2,Russia

@@ -1,0 +1,36 @@
+# Chain 920, q1097: How much gas did Britain produce from its own fields in April to June 2026, against the same quarter of each year since 1998?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:11:54Z
+# Careful: DESNZ Energy Trends 4.1: UK indigenous natural gas production (MWh) in the second quarter of each year from 1998; against total demand the same quarter.
+# desnz_uk_gas_quarterly: Retrieved: 20261024T022020Z (UTC) by warehouse/connectors/desnz_gas.py; the workbook retrieved 2026-10-24T02:17:00Z
+# desnz_uk_gas_quarterly: Source: desnz:energy_trends_4_1 DESNZ, Energy Trends section 4 (gas), https://www.gov.uk/government/statistics/gas-section-4-energy-trends
+# desnz_uk_gas_quarterly: File holds 2394 rows, 1998-01-01T00:00:00Z to 2026-04-01T00:00:00Z. This run wrote 2394 rows: 2394 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,1998-04-01T00:00:00Z,226684000.0,April to June (MWh),1998
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,1999-04-01T00:00:00Z,245617000.0,April to June (MWh),1999
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2000-04-01T00:00:00Z,295244000.0,April to June (MWh),2000
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2001-04-01T00:00:00Z,289959000.0,April to June (MWh),2001
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2002-04-01T00:00:00Z,295520000.0,April to June (MWh),2002
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2003-04-01T00:00:00Z,283116000.0,April to June (MWh),2003
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2004-04-01T00:00:00Z,282014130.0,April to June (MWh),2004
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2005-04-01T00:00:00Z,267538430.0,April to June (MWh),2005
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2006-04-01T00:00:00Z,227830000.0,April to June (MWh),2006
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2007-04-01T00:00:00Z,206241850.0,April to June (MWh),2007
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2008-04-01T00:00:00Z,204029080.0,April to June (MWh),2008
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2009-04-01T00:00:00Z,181093500.0,April to June (MWh),2009
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2010-04-01T00:00:00Z,169542000.0,April to June (MWh),2010
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2011-04-01T00:00:00Z,127397620.0,April to June (MWh),2011
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2012-04-01T00:00:00Z,110756230.0,April to June (MWh),2012
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2013-04-01T00:00:00Z,108900490.0,April to June (MWh),2013
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2014-04-01T00:00:00Z,105343280.0,April to June (MWh),2014
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2015-04-01T00:00:00Z,118538790.0,April to June (MWh),2015
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2016-04-01T00:00:00Z,112598890.0,April to June (MWh),2016
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2017-04-01T00:00:00Z,120188300.0,April to June (MWh),2017
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2018-04-01T00:00:00Z,111859250.0,April to June (MWh),2018
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2019-04-01T00:00:00Z,105839620.0,April to June (MWh),2019
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2020-04-01T00:00:00Z,116044900.0,April to June (MWh),2020
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2021-04-01T00:00:00Z,69078920.0,April to June (MWh),2021
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2022-04-01T00:00:00Z,106867330.0,April to June (MWh),2022
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2023-04-01T00:00:00Z,97577280.0,April to June (MWh),2023
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2024-04-01T00:00:00Z,80213890.0,April to June (MWh),2024
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2025-04-01T00:00:00Z,83096310.0,April to June (MWh),2025
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2026-04-01T00:00:00Z,77679170.0,April to June (MWh),2026

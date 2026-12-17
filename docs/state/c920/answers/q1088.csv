@@ -1,0 +1,19 @@
+# Chain 920, q1088: How much electricity did Glen Canyon Dam make in the water year to September 2025, against each water year held?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:11:54Z
+# Careful: Reclamation's monthly net generation (MWh) at Glen Canyon, summed over water years (October to September) holding all twelve months; the table runs from October 2013 to September 2025 for this plant.
+# usbr_hydropower_monthly: Retrieved: 20261023T162801Z (UTC) by warehouse/connectors/usbr_power.py; the workbook retrieved 2026-10-23T15:16:02Z, last modified 2025-11-12T17:25:40Z
+# usbr_hydropower_monthly: Source: usbr:power_plant_data U.S. Bureau of Reclamation, Power Resources Office, Reports and Data, https://www.usbr.gov/power/data/data.html
+# usbr_hydropower_monthly: File holds 31702 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+usbr_hydropower_monthly,usbr_plant:glen_canyon,"net_generation, water year",2013-10-01T00:00:00Z,3109517.9110000003,October to September (MWh),2014
+usbr_hydropower_monthly,usbr_plant:glen_canyon,"net_generation, water year",2014-10-01T00:00:00Z,3863803.41,October to September (MWh),2015
+usbr_hydropower_monthly,usbr_plant:glen_canyon,"net_generation, water year",2015-10-01T00:00:00Z,3971662.8249999997,October to September (MWh),2016
+usbr_hydropower_monthly,usbr_plant:glen_canyon,"net_generation, water year",2016-10-01T00:00:00Z,3969624.936,October to September (MWh),2017
+usbr_hydropower_monthly,usbr_plant:glen_canyon,"net_generation, water year",2017-10-01T00:00:00Z,4050660.932,October to September (MWh),2018
+usbr_hydropower_monthly,usbr_plant:glen_canyon,"net_generation, water year",2018-10-01T00:00:00Z,3823965.6650000005,October to September (MWh),2019
+usbr_hydropower_monthly,usbr_plant:glen_canyon,"net_generation, water year",2019-10-01T00:00:00Z,3639847.9890000005,October to September (MWh),2020
+usbr_hydropower_monthly,usbr_plant:glen_canyon,"net_generation, water year",2020-10-01T00:00:00Z,3344868.999,October to September (MWh),2021
+usbr_hydropower_monthly,usbr_plant:glen_canyon,"net_generation, water year",2021-10-01T00:00:00Z,2582709.492,October to September (MWh),2022
+usbr_hydropower_monthly,usbr_plant:glen_canyon,"net_generation, water year",2022-10-01T00:00:00Z,3268207.2279999997,October to September (MWh),2023
+usbr_hydropower_monthly,usbr_plant:glen_canyon,"net_generation, water year",2023-10-01T00:00:00Z,2777386.2600000002,October to September (MWh),2024
+usbr_hydropower_monthly,usbr_plant:glen_canyon,"net_generation, water year",2024-10-01T00:00:00Z,2792333.829,October to September (MWh),2025

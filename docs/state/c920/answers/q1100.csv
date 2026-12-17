@@ -1,0 +1,12 @@
+# Chain 920, q1100: Which state gained the most energy jobs from 2024 to 2025, and which lost the most?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:11:54Z
+# Careful: Answered in part: the US Energy and Employment Report's state figures held are for 2025 only; the US is held for 2024 and 2025. Energy jobs are the sum of the five sectors (fuels, electric power generation, transmission distribution and storage, energy efficiency, motor vehicles).
+# doe_useer_employment: Retrieved: 20261023T162241Z (UTC) by warehouse/connectors/doe_useer.py; the workbook retrieved 2026-10-23T15:04:44Z, last modified 2026-09-02T15:54:14Z
+# doe_useer_employment: Source: doe:useer_2026_public_data U.S. Department of Energy, U.S. Energy and Employment Report, https://www.energy.gov/policy/us-energy-employment-jobs-report-useer
+# doe_useer_employment: File holds 3311 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+doe_useer_employment,useer2026:US-TX,"jobs, five sectors",2025-01-01T00:00:00Z,990063.0946933597,2025 (jobs),TX
+doe_useer_employment,useer2026:US-CA,"jobs, five sectors",2025-01-01T00:00:00Z,911008.7525045483,2025 (jobs),CA
+doe_useer_employment,useer2026:US-MI,"jobs, five sectors",2025-01-01T00:00:00Z,387879.2199536682,2025 (jobs),MI
+doe_useer_employment,useer2026:US,"jobs, six national sectors",2024-01-01T00:00:00Z,8466699.264777534,2024 (jobs),2024
+doe_useer_employment,useer2026:US,"jobs, six national sectors",2025-01-01T00:00:00Z,8380422.3477616515,2025 (jobs),2025
