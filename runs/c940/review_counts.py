@@ -120,6 +120,9 @@ def main():
     rnd = sorted({int(re.search(r"mend_reader(\d+)", f).group(1)) for f in os.listdir(HERE) if re.fullmatch(r"mend_reader\d+[a-z]?\.py", f)} | {1})
     add("rounds of mends to the reader (mend_reader.py is round 1)", len(rnd), "runs/c940/mend_reader*.py, a letter suffix the same round")
     add("rounds of mends before table11", sum(1 for n in rnd if n <= 12), "rounds 1 to 12")
+    nk = sorted({int(re.search(r"mend_reader(\d+)", f).group(1)) for f in os.listdir(HERE) if re.fullmatch(r"mend_reader\d+[a-z]?\.py", f)
+                 and re.search(r"^NOT KEPT", open(os.path.join(HERE, f), encoding="utf-8").read().split('"""')[1], re.M)})  # session 26023: a docstring line
+    add("rounds of mends not kept (the reader restored)", len(nk), "rounds " + ", ".join(map(str, nk)) + ": a docstring line begins NOT KEPT")
     pq = rows(os.path.join(STATE, "part_d_by_quarter.csv"))
     add("Part D: Southern's under agreement by quarter filed", " ".join(f"{q['quarter']}:{float(q['largest_single_mw']):g}" for q in pq if q["slug"] == "southern" and q["stage"] == "under agreement"),
         "docs/state/c940/part_d_by_quarter.csv")

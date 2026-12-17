@@ -45,6 +45,7 @@ eye11: dropped sentences right,59 of 60,"runs/c940/eye11/dropped_60.csv, verdict
 eye12: kept rows right,54 of 60,"runs/c940/eye12/kept_60.csv, verdict == right, of those judged"
 eye12: dropped sentences right,10 of 10,"runs/c940/eye12/dropped_60.csv, verdict == right, of those judged"
 eye13: kept rows right,56 of 60,"runs/c940/eye13/kept_60.csv, verdict == right, of those judged"
+eye14: kept rows right,54 of 60,"runs/c940/eye14/kept_60.csv, verdict == right, of those judged"
 eye2: kept rows right,36 of 60,"runs/c940/eye2/kept_60.csv, verdict == right, of those judged"
 eye2: dropped sentences right,59 of 60,"runs/c940/eye2/dropped_60.csv, verdict == right, of those judged"
 eye3: kept rows right,36 of 60,"runs/c940/eye3/kept_60.csv, verdict == right, of those judged"
@@ -109,8 +110,9 @@ Part F: checks,246,rows of docs/state/c940/part_f_check_sheet.csv
 "rows of Exelon's 'high probability load', status not stated",6,"the table, those words in measure, stage or text"
 AEP's Piketon campus figure 10400 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
 AEP's Piketon campus figure 800 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
-rounds of mends to the reader (mend_reader.py is round 1),53,"runs/c940/mend_reader*.py, a letter suffix the same round"
+rounds of mends to the reader (mend_reader.py is round 1),54,"runs/c940/mend_reader*.py, a letter suffix the same round"
 rounds of mends before table11,12,rounds 1 to 12
+rounds of mends not kept (the reader restored),2,"rounds 47, 54: a docstring line begins NOT KEPT"
 Part D: Southern's under agreement by quarter filed,2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000,docs/state/c940/part_d_by_quarter.csv
 Part D: Pinnacle West Capital Corp's first figure,"640 MW, not stated, filed 2022-01-12",https://www.sec.gov/Archives/edgar/data/764622/000076462222000003/a2022januaryinvestordeck.htm
 Part D: IDACORP Inc's first figure,"2000 MW, asked, filed 2022-02-17",https://www.sec.gov/Archives/edgar/data/1057877/000105787722000014/ida-20211231.htm
