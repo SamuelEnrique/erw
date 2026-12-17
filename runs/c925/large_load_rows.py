@@ -247,6 +247,8 @@ def negated(text, mm):
         return True  # session 26023 (top_read T6, T32): "growth opportunities with a total of 7.6 GW ... secured under ESAs"
     if re.fullmatch(r"stud(?:y|ies|ied)", mm.group(0), re.I) and re.match(r"\s+Load\s*:", text[mm.end():mm.end() + 10]):
         return True  # session 26023 (T53): "Study Load: 75 MW" labels a size (NorthWestern)
+    if re.fullmatch(r"stud(?:y|ies|ied)", mm.group(0), re.I) and re.search(r"\bbase(?: load)? or\s+$", pre, re.I):
+        return True  # session 26023 (stage_read S1): "eligible as base load or studied load" is a class, not a study
     return bool(NEG.search(pre)) or (bool(FUTURE.search(pre)) and bool(STAGES[0][1].fullmatch(mm.group(0))))
 
 

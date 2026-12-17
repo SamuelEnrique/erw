@@ -12,12 +12,15 @@ Review page for Samuel: `docs/reviews/review-2026-12-17-large-load.md`.
 **If this window stops here:** the next window fetches, takes the worktree `erw-c940` (or makes it again from
 `origin/wip/c940-large-load`), reads this file's newest line and goes on with the Part it names. The kept SEC text is
 in `../erw-c925f/runs/c925/raw/` (77 MB, not in git; a copy in this worktree's `runs/c925/raw/`); the internal table
-was written under the lock at 10:16 UTC (C925-2 done) and again at 10:32 UTC (table15, mend 15) 10:38 UTC (table16, mend 16) 10:41 UTC (table17, mend 17), 10:44 UTC (table18, mend 18), 10:48 UTC (table19, mend 19), 10:50 UTC (table20, mend 20), 10:53 UTC (table21, mend 21), 10:56 UTC (table22, mend 22), 11:00 UTC (table23, mend 23), 11:02 UTC (table24, mend 24), 11:04 UTC (table25, mend 25), 11:08 UTC (table26, mend 26) and 11:12 UTC (table27, mend 27); do not write it again unless the table changes. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
-build is `runs/c940/table27/` (written) (not in git; `runs/c940/table27.build.out`; build with `--pge` naming the main checkout's
+was written under the lock at 10:16 UTC (C925-2 done) and again at 10:32 UTC (table15, mend 15) 10:38 UTC (table16, mend 16) 10:41 UTC (table17, mend 17), 10:44 UTC (table18, mend 18), 10:48 UTC (table19, mend 19), 10:50 UTC (table20, mend 20), 10:53 UTC (table21, mend 21), 10:56 UTC (table22, mend 22), 11:00 UTC (table23, mend 23), 11:02 UTC (table24, mend 24), 11:04 UTC (table25, mend 25), 11:08 UTC (table26, mend 26), 11:12 UTC (table27, mend 27) and 11:15 UTC (table28, mend 28); do not write it again unless the table changes. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
+build is `runs/c940/table28/` (written) (not in git; `runs/c940/table28.build.out`; build with `--pge` naming the main checkout's
 `warehouse/output/analysis_internal/pge_data_center_pipeline.csv`, or PG&E's 38 rows from chain 900's slides drop out). If Part D's fetch was cut off, run it again the same way (`runs/c925/sec_fetch.py --worklist runs/c940/partd/worklist_d.csv`, SEC_USER_AGENT from the main checkout's `.env` in the environment): it resumes from `runs/c925/extract/manifest.csv`.
 
 ## State, newest first
 
+- 11:16 UTC (session 26023): every "in study" row read (44; 38 right); mend 28 (1 rule, 2 tests; 143 pass); table28
+  (1,021 rows, 782 found again, PASS) written under the lock at 11:15 UTC; review C940-35; landing row C940-15. Next:
+  every "in service" row read (19), then the "under agreement" rows whose stage words are not an agreement word.
 - 11:13 UTC (session 26023): eye read 10 (seed 94010, table26): kept 55 of 60 right, left out 58 of 60; mend 27 (3
   rules, 3 tests; 141 pass); table27 (1,022 rows, 783 found again, PASS) written under the lock at 11:12 UTC; review
   C940-33, C940-34; method draft gains the headline read and the fifth draw; landing row C940-14. Next: the "in study"

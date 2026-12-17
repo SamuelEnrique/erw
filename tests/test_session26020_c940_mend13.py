@@ -292,5 +292,19 @@ class TestMendTwentySeven(unittest.TestCase):  # session 26023, the tenth eye re
         self.assertEqual(r["12"]["status"], "under agreement")
 
 
+class TestMendTwentyEight(unittest.TestCase):  # session 26023, every "in study" row read (runs/c940/stage_read_in_study.csv)
+    def test_base_load_or_studied_load_is_a_class(self):  # CenterPoint, 28 July 2026 (S1) and 27 October 2026 (S3)
+        r, _ = read(find("centerpoint", "of which approximately 14 gigawatts are expected", filed="2026-07-28"))
+        self.assertEqual(r["14"]["status"], "asked")
+        r, _ = read(find("centerpoint", "these approximately 14 gigawatts", filed="2026-07-28"))
+        self.assertEqual(r["14"]["status"], "asked")
+        r, _ = read(find("centerpoint", "comprised of 12 GWs", filed="2026-10-27"))
+        self.assertEqual(r["12"]["status"], "asked")
+
+    def test_a_studied_load_figure_stays_in_study(self):  # Oncor, 6 August 2026 (S39)
+        r, _ = read(find("sempra", "approximately 17 gigawatts of studied load", filed="2026-08-06"))
+        self.assertEqual(r["17"]["status"], "in study")
+
+
 if __name__ == "__main__":
     unittest.main()

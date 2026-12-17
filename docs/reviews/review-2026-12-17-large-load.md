@@ -1,8 +1,8 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,022 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 1,004 figures: asked 397, in study 44, under agreement 363, in service 19, not stated 181; and 18 "none named".
-   - Written internal under the data lock at 11:12 UTC. Validator PASS. All 783 of the generic reader's rows found again in the filing's text.
+1. **Rows:** 1,021 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 1,003 figures: asked 399, in study 41, under agreement 363, in service 19, not stated 181; and 18 "none named".
+   - Written internal under the data lock at 11:15 UTC. Validator PASS. All 782 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 33 have rows (63 companies named); 18 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -29,6 +29,14 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 11:15 UTC
+
+- **C940-35, every "in study" row read, mend 28 and the table written again** (table28):
+  - The 44 "in study" rows of table27, each with its words (`runs/c940/stage_read_in_study.csv`): 38 right. Every Exelon, FirstEnergy, PG&E and Dominion row is right; the six not right are CenterPoint's and Oncor's Batch Zero slides and Portland's wind label.
+  - One narrow rule: "studied" in "eligible as base load or studied load" names a class, not a study. CenterPoint's 14 GW (28 July 2026) and 12 GW of Batch Zero demand (27 October 2026) now read as asked, "eligible", like the slide's other Batch Zero figures; a 2 GW of distribution-level demand read as in study is gone (the slide's 2 GW eligible as studied load stays). 2 tests (one a guard that Oncor's 17 GW of studied load stays in study); 143 pass.
+  - Not mended, already in Known limits: Oncor's quarter grids (Q3's 10 GW energized and Q2's 44 GW total read as studied) and Portland's wind label.
+  - Diff to table27: 1 row gone, 2 with another stage. Table28: 1,021 rows, 782 found again, PASS. Written under the data lock at 11:15:08 to 11:15:13 UTC (sha256 in `runs/c940/table28.sha256`). Sheets built again: Part F 240 checks.
 
 ## 11:12 UTC
 
@@ -248,11 +256,11 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
   - Check keys, and the method link.
 - **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
-- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 245 checks on table27, facts and links only):
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 240 checks on table28, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
   - EIA-861: 17 figures not yet served exceed the company's 2025 retail sales run every hour of the year; 24 do not.
-  - The datacenter tracker holds facilities in the state for 75 figures, and none for 5.
+  - The datacenter tracker holds facilities in the state for 74 figures, and none for 5.
 
 ## 10:02 UTC
 
@@ -269,7 +277,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 141 now, with mends 15 to 27).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 143 now, with mends 15 to 28).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
