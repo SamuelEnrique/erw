@@ -1,0 +1,42 @@
+# Chain 920, q1138: How much electricity did Finland's wind turbines make from January to June 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Careful: Statistics Finland's monthly electricity supply (table 12su), wind power and total generation (MWh), January to June of each year from 1992.
+# statfi_finland_electricity_monthly: Retrieved: 20261024T041229Z (UTC) by warehouse/connectors/statfi_electricity.py; the query answered 2026-10-24T04:09:36Z; updated 2026-09-23T05:00:00Z
+# statfi_finland_electricity_monthly: Source: statfi:12su Statistics Finland, StatFin, table 12su, https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ehk/statfin_ehk_pxt_12su.px/
+# statfi_finland_electricity_monthly: File holds 6350 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statfi_finland_electricity_monthly,statfi:fi,wind_power,1992-01-01T00:00:00Z,0.0,"wind power, January to June (MWh)",1992
+statfi_finland_electricity_monthly,statfi:fi,wind_power,1993-01-01T00:00:00Z,0.0,"wind power, January to June (MWh)",1993
+statfi_finland_electricity_monthly,statfi:fi,wind_power,1994-01-01T00:00:00Z,3000.0,"wind power, January to June (MWh)",1994
+statfi_finland_electricity_monthly,statfi:fi,wind_power,1995-01-01T00:00:00Z,5000.0,"wind power, January to June (MWh)",1995
+statfi_finland_electricity_monthly,statfi:fi,wind_power,1996-01-01T00:00:00Z,5000.0,"wind power, January to June (MWh)",1996
+statfi_finland_electricity_monthly,statfi:fi,wind_power,1997-01-01T00:00:00Z,9000.0,"wind power, January to June (MWh)",1997
+statfi_finland_electricity_monthly,statfi:fi,wind_power,1998-01-01T00:00:00Z,11000.0,"wind power, January to June (MWh)",1998
+statfi_finland_electricity_monthly,statfi:fi,wind_power,1999-01-01T00:00:00Z,15000.0,"wind power, January to June (MWh)",1999
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2000-01-01T00:00:00Z,44000.0,"wind power, January to June (MWh)",2000
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2001-01-01T00:00:00Z,32000.0,"wind power, January to June (MWh)",2001
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2002-01-01T00:00:00Z,34000.0,"wind power, January to June (MWh)",2002
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2003-01-01T00:00:00Z,43000.0,"wind power, January to June (MWh)",2003
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2004-01-01T00:00:00Z,43000.0,"wind power, January to June (MWh)",2004
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2005-01-01T00:00:00Z,80000.0,"wind power, January to June (MWh)",2005
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2006-01-01T00:00:00Z,66000.0,"wind power, January to June (MWh)",2006
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2007-01-01T00:00:00Z,77000.0,"wind power, January to June (MWh)",2007
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2008-01-01T00:00:00Z,123000.0,"wind power, January to June (MWh)",2008
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2009-01-01T00:00:00Z,132000.0,"wind power, January to June (MWh)",2009
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2010-01-01T00:00:00Z,127000.0,"wind power, January to June (MWh)",2010
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2011-01-01T00:00:00Z,231000.0,"wind power, January to June (MWh)",2011
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2012-01-01T00:00:00Z,245000.0,"wind power, January to June (MWh)",2012
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2013-01-01T00:00:00Z,298000.0,"wind power, January to June (MWh)",2013
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2014-01-01T00:00:00Z,501000.0,"wind power, January to June (MWh)",2014
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2015-01-01T00:00:00Z,1106000.0,"wind power, January to June (MWh)",2015
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2016-01-01T00:00:00Z,1221000.0,"wind power, January to June (MWh)",2016
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2017-01-01T00:00:00Z,2280000.0,"wind power, January to June (MWh)",2017
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2018-01-01T00:00:00Z,2709000.0,"wind power, January to June (MWh)",2018
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2019-01-01T00:00:00Z,3216000.0,"wind power, January to June (MWh)",2019
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2020-01-01T00:00:00Z,4060000.0,"wind power, January to June (MWh)",2020
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2021-01-01T00:00:00Z,3634000.0,"wind power, January to June (MWh)",2021
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2022-01-01T00:00:00Z,5720000.0,"wind power, January to June (MWh)",2022
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2023-01-01T00:00:00Z,7730000.0,"wind power, January to June (MWh)",2023
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2024-01-01T00:00:00Z,8820000.0,"wind power, January to June (MWh)",2024
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2025-01-01T00:00:00Z,11230000.0,"wind power, January to June (MWh)",2025
+statfi_finland_electricity_monthly,statfi:fi,wind_power,2026-01-01T00:00:00Z,10515000.0,"wind power, January to June (MWh)",2026

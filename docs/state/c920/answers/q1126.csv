@@ -1,0 +1,21 @@
+# Chain 920, q1126: Which state's nuclear plants reported the most events to the NRC from 7 May 2025 to 16 October 2026?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Careful: The NRC's event notification reports for power reactors as the ERW holds them: the reports of the months it has read (named below), not every report of the span. A report about two units is counted once, by its event number.
+# nrc_event_notifications: Retrieved: 20261023T193537Z (UTC) by warehouse/connectors/nrc_event_reports.py; per row, retrieved_at and source_url
+# nrc_event_notifications: Source: nrc:event_notification_reports U.S. Nuclear Regulatory Commission, Operations Center, Event Notification Reports, https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports
+# nrc_event_notifications: File holds 25 rows, one snapshot; the previous file held 25 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nrc_event_notifications,nrc:events,reports,2025-05-07T00:00:00Z,2.0,"event reports held, by state",AL
+nrc_event_notifications,nrc:events,reports,2025-05-07T00:00:00Z,1.0,"event reports held, by state",CT
+nrc_event_notifications,nrc:events,reports,2025-05-07T00:00:00Z,1.0,"event reports held, by state",GA
+nrc_event_notifications,nrc:events,reports,2025-05-07T00:00:00Z,1.0,"event reports held, by state",IL
+nrc_event_notifications,nrc:events,reports,2025-05-07T00:00:00Z,2.0,"event reports held, by state",LA
+nrc_event_notifications,nrc:events,reports,2025-05-07T00:00:00Z,1.0,"event reports held, by state",MD
+nrc_event_notifications,nrc:events,reports,2025-05-07T00:00:00Z,2.0,"event reports held, by state",MI
+nrc_event_notifications,nrc:events,reports,2025-05-07T00:00:00Z,2.0,"event reports held, by state",MN
+nrc_event_notifications,nrc:events,reports,2025-05-07T00:00:00Z,1.0,"event reports held, by state",MS
+nrc_event_notifications,nrc:events,reports,2025-05-07T00:00:00Z,1.0,"event reports held, by state",NE
+nrc_event_notifications,nrc:events,reports,2025-05-07T00:00:00Z,1.0,"event reports held, by state",PA
+nrc_event_notifications,nrc:events,reports,2025-05-07T00:00:00Z,1.0,"event reports held, by state",SC
+nrc_event_notifications,nrc:events,reports,2025-05-07T00:00:00Z,2.0,"event reports held, by state",TN
+nrc_event_notifications,nrc:events,reports,2025-05-07T00:00:00Z,1.0,"event reports held, by state",VA

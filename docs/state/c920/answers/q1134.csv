@@ -1,0 +1,12 @@
+# Chain 920, q1134: How many acres of federal land in California are authorized for solar, against wind, in BLM's list of October 2026, and how many acres are pending?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Careful: BLM California's renewable energy projects layer (verified and preliminary), rights of way for solar and wind: the BLM acres of each, by disposition (authorized, pending, closed). The project acres include land not BLM's; three rows give no BLM acres.
+# blm_ca_renewable_rows: Retrieved: 20261023T124332Z (UTC) by warehouse/connectors/blm_renewable.py; the layers retrieved 2026-10-23T12:41:42Z
+# blm_ca_renewable_rows: Source: blm:ca_renewable_energy_projects U.S. Department of the Interior, Bureau of Land Management, California State Office, BLM CA Renewable Energy Projects, https://gis.blm.gov/caarcgis/rest/services/RenewableEnergy/BLM_CA_Renewable_Energy_Projects/FeatureServer
+# blm_ca_renewable_rows: File holds 57 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+blm_ca_renewable_rows,blm:ca_rows,blm_acres,2026-10-01T00:00:00Z,26219.0,BLM acres of the rights of way,authorized_solar
+blm_ca_renewable_rows,blm:ca_rows,blm_acres,2026-10-01T00:00:00Z,96153.0,BLM acres of the rights of way,authorized_wind
+blm_ca_renewable_rows,blm:ca_rows,blm_acres,2026-10-01T00:00:00Z,2736.0,BLM acres of the rights of way,closed_wind
+blm_ca_renewable_rows,blm:ca_rows,blm_acres,2026-10-01T00:00:00Z,27575.0,BLM acres of the rights of way,pending_solar
+blm_ca_renewable_rows,blm:ca_rows,blm_acres,2026-10-01T00:00:00Z,224190.0,BLM acres of the rights of way,pending_wind

@@ -1,0 +1,45 @@
+# Chain 920, q1140: How much electricity did Norway sell abroad, net of what it bought, from January to September 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Careful: Statistics Norway's monthly electricity balance (table 14091): exports less imports (MWh), January to September of each year from 1993. A physical flow, not a sale price: the balance counts electricity crossing the border.
+# ssb_norway_electricity_monthly: Retrieved: 20261024T023926Z (UTC) by warehouse/connectors/ssb_electricity.py; the query answered 2026-10-24T02:25:07Z
+# ssb_norway_electricity_monthly: Source: ssb:14091 Statistics Norway, table 14091, https://www.ssb.no/en/statbank/table/14091
+# ssb_norway_electricity_monthly: File holds 5550 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ssb_norway_electricity_monthly,ssb:norway,export - import,1993-01-01T00:00:00Z,5658975.0,"net exports, January to September (MWh)",1993
+ssb_norway_electricity_monthly,ssb:norway,export - import,1994-01-01T00:00:00Z,-161271.0,"net exports, January to September (MWh)",1994
+ssb_norway_electricity_monthly,ssb:norway,export - import,1995-01-01T00:00:00Z,4089052.0,"net exports, January to September (MWh)",1995
+ssb_norway_electricity_monthly,ssb:norway,export - import,1996-01-01T00:00:00Z,-4633261.0,"net exports, January to September (MWh)",1996
+ssb_norway_electricity_monthly,ssb:norway,export - import,1997-01-01T00:00:00Z,-3930688.0,"net exports, January to September (MWh)",1997
+ssb_norway_electricity_monthly,ssb:norway,export - import,1998-01-01T00:00:00Z,-2298580.0,"net exports, January to September (MWh)",1998
+ssb_norway_electricity_monthly,ssb:norway,export - import,1999-01-01T00:00:00Z,1635709.0,"net exports, January to September (MWh)",1999
+ssb_norway_electricity_monthly,ssb:norway,export - import,2000-01-01T00:00:00Z,15202578.0,"net exports, January to September (MWh)",2000
+ssb_norway_electricity_monthly,ssb:norway,export - import,2001-01-01T00:00:00Z,-5432710.0,"net exports, January to September (MWh)",2001
+ssb_norway_electricity_monthly,ssb:norway,export - import,2002-01-01T00:00:00Z,9209374.0,"net exports, January to September (MWh)",2002
+ssb_norway_electricity_monthly,ssb:norway,export - import,2003-01-01T00:00:00Z,-6332395.0,"net exports, January to September (MWh)",2003
+ssb_norway_electricity_monthly,ssb:norway,export - import,2004-01-01T00:00:00Z,-8153970.0,"net exports, January to September (MWh)",2004
+ssb_norway_electricity_monthly,ssb:norway,export - import,2005-01-01T00:00:00Z,7928595.0,"net exports, January to September (MWh)",2005
+ssb_norway_electricity_monthly,ssb:norway,export - import,2006-01-01T00:00:00Z,1930791.0,"net exports, January to September (MWh)",2006
+ssb_norway_electricity_monthly,ssb:norway,export - import,2007-01-01T00:00:00Z,8961770.0,"net exports, January to September (MWh)",2007
+ssb_norway_electricity_monthly,ssb:norway,export - import,2008-01-01T00:00:00Z,10523914.0,"net exports, January to September (MWh)",2008
+ssb_norway_electricity_monthly,ssb:norway,export - import,2009-01-01T00:00:00Z,5558919.0,"net exports, January to September (MWh)",2009
+ssb_norway_electricity_monthly,ssb:norway,export - import,2010-01-01T00:00:00Z,-6794739.0,"net exports, January to September (MWh)",2010
+ssb_norway_electricity_monthly,ssb:norway,export - import,2011-01-01T00:00:00Z,-1085891.0,"net exports, January to September (MWh)",2011
+ssb_norway_electricity_monthly,ssb:norway,export - import,2012-01-01T00:00:00Z,15893119.0,"net exports, January to September (MWh)",2012
+ssb_norway_electricity_monthly,ssb:norway,export - import,2013-01-01T00:00:00Z,3751190.0,"net exports, January to September (MWh)",2013
+ssb_norway_electricity_monthly,ssb:norway,export - import,2014-01-01T00:00:00Z,11854933.0,"net exports, January to September (MWh)",2014
+ssb_norway_electricity_monthly,ssb:norway,export - import,2015-01-01T00:00:00Z,11076381.0,"net exports, January to September (MWh)",2015
+ssb_norway_electricity_monthly,ssb:norway,export - import,2016-01-01T00:00:00Z,13863995.0,"net exports, January to September (MWh)",2016
+ssb_norway_electricity_monthly,ssb:norway,export - import,2017-01-01T00:00:00Z,11843051.0,"net exports, January to September (MWh)",2017
+ssb_norway_electricity_monthly,ssb:norway,export - import,2018-01-01T00:00:00Z,7045650.0,"net exports, January to September (MWh)",2018
+ssb_norway_electricity_monthly,ssb:norway,export - import,2019-01-01T00:00:00Z,1285027.0,"net exports, January to September (MWh)",2019
+ssb_norway_electricity_monthly,ssb:norway,export - import,2020-01-01T00:00:00Z,13604991.0,"net exports, January to September (MWh)",2020
+ssb_norway_electricity_monthly,ssb:norway,export - import,2021-01-01T00:00:00Z,12636300.0,"net exports, January to September (MWh)",2021
+ssb_norway_electricity_monthly,ssb:norway,export - import,2022-01-01T00:00:00Z,8776960.0,"net exports, January to September (MWh)",2022
+ssb_norway_electricity_monthly,ssb:norway,export - import,2023-01-01T00:00:00Z,16075985.0,"net exports, January to September (MWh)",2023
+ssb_norway_electricity_monthly,ssb:norway,export - import,2024-01-01T00:00:00Z,12936237.0,"net exports, January to September (MWh)",2024
+ssb_norway_electricity_monthly,ssb:norway,export - import,2025-01-01T00:00:00Z,17325403.0,"net exports, January to September (MWh)",2025
+ssb_norway_electricity_monthly,ssb:norway,export - import,2026-01-01T00:00:00Z,3806329.0,"net exports, January to September (MWh)",2026
+ssb_norway_electricity_monthly,ssb:norway,export,2025-01-01T00:00:00Z,25255745.0,"exports, January to September (MWh)",2025
+ssb_norway_electricity_monthly,ssb:norway,import,2025-01-01T00:00:00Z,7930342.0,"imports, January to September (MWh)",2025
+ssb_norway_electricity_monthly,ssb:norway,export,2026-01-01T00:00:00Z,17270952.0,"exports, January to September (MWh)",2026
+ssb_norway_electricity_monthly,ssb:norway,import,2026-01-01T00:00:00Z,13464623.0,"imports, January to September (MWh)",2026

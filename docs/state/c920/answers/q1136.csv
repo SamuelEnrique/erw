@@ -1,0 +1,18 @@
+# Chain 920, q1136: How much of Germany's net electricity in July 2026 came from combined heat and power plants, and from which fuels?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Careful: Destatis' monthly report on electricity and heat generation, general supply (allgemeine Versorgung: the plants that supply the public, not industry's own), July 2026, provisional: net generation and its part made in combined heat and power (CHP), by energy source. The parts fall short of the total by the cells Destatis withholds.
+# destatis_de_electricity_monthly: Retrieved: 20261026T044655Z (UTC) by warehouse/connectors/destatis_electricity_monthly.py; the page retrieved 2026-10-26T04:45:04Z
+# destatis_de_electricity_monthly: Source: destatis:monatsbericht_elektrizitaet_waerme Statistisches Bundesamt (Destatis), Elektrizitaets- und Waermeerzeugung nach Energietraegern (Monatsbericht), https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Energie/Erzeugung/Tabellen/elekrizitaet-waermeerzeugung-energietraeger-monatsbericht.html
+# destatis_de_electricity_monthly: File holds 123 rows, 2026-07-01T00:00:00Z to 2026-07-01T00:00:00Z. This run wrote 123 rows: 123 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+destatis_de_electricity_monthly,destatis:de:abfall_hausmuell_siedlungsabfaelle,net_generation_chp,2026-07-01T00:00:00Z,213130.0,"net generation in CHP, July 2026 (MWh)",abfall_hausmuell_siedlungsabfaelle
+destatis_de_electricity_monthly,destatis:de:biogas,net_generation_chp,2026-07-01T00:00:00Z,161596.0,"net generation in CHP, July 2026 (MWh)",biogas
+destatis_de_electricity_monthly,destatis:de:biomethan_bioerdgas,net_generation_chp,2026-07-01T00:00:00Z,40183.0,"net generation in CHP, July 2026 (MWh)",biomethan_bioerdgas
+destatis_de_electricity_monthly,destatis:de:braunkohlen_insgesamt,net_generation_chp,2026-07-01T00:00:00Z,34096.0,"net generation in CHP, July 2026 (MWh)",braunkohlen_insgesamt
+destatis_de_electricity_monthly,destatis:de:deponiegas,net_generation_chp,2026-07-01T00:00:00Z,2041.0,"net generation in CHP, July 2026 (MWh)",deponiegas
+destatis_de_electricity_monthly,destatis:de:erdgas_erdoelgas,net_generation_chp,2026-07-01T00:00:00Z,1029403.0,"net generation in CHP, July 2026 (MWh)",erdgas_erdoelgas
+destatis_de_electricity_monthly,destatis:de:feste_biogene_stoffe,net_generation_chp,2026-07-01T00:00:00Z,104138.0,"net generation in CHP, July 2026 (MWh)",feste_biogene_stoffe
+destatis_de_electricity_monthly,destatis:de:heizoel_leicht,net_generation_chp,2026-07-01T00:00:00Z,1241.0,"net generation in CHP, July 2026 (MWh)",heizoel_leicht
+destatis_de_electricity_monthly,destatis:de:industrieabfall,net_generation_chp,2026-07-01T00:00:00Z,5836.0,"net generation in CHP, July 2026 (MWh)",industrieabfall
+destatis_de_electricity_monthly,destatis:de,net_generation,2026-07-01T00:00:00Z,11081937.0,"net generation, general supply, July 2026 (MWh)",all
+destatis_de_electricity_monthly,destatis:de,net_generation_chp,2026-07-01T00:00:00Z,1710589.0,"net generation in CHP, general supply, July 2026 (MWh)",all

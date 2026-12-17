@@ -1,0 +1,9 @@
+# Chain 920, q1128: What kinds of reactor, and how many units, do the applications to build new reactors received from March 2025 to May 2026 propose?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Careful: The NRC's pages of advanced reactor application projects as the ERW holds them (read October 2026): each application, its kind, reactor type and power as the NRC's page writes them. Pages that name no reactor type or power leave those blank; the number of units is the page's words where it gives one.
+# nrc_new_reactor_applications: Retrieved: 20261023T162442Z (UTC) by warehouse/connectors/nrc_new_reactors.py
+# nrc_new_reactor_applications: Source: nrc:new_reactors U.S. Nuclear Regulatory Commission, Advanced Reactors: Who We're Working With, https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with
+# nrc_new_reactor_applications: File holds 6 rows, one snapshot; the previous file held 6 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nrc_new_reactor_applications,nrc:new_reactor_applications,applications,2025-03-31T00:00:00Z,6.0,"applications held, March 2025 to May 2026",all
+nrc_new_reactor_applications,nrc:new_reactor_applications,mw,2025-03-31T00:00:00Z,320.0,MWe stated (Long Mott's four-module Xe-100 plant),Long Mott

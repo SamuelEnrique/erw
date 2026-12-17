@@ -1,0 +1,16 @@
+# Chain 920, q1129: How many of the companies in pre-application talks with the NRC in October 2026 propose microreactors, and how many of the projects are inactive?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Careful: The NRC's table of pre-application activities for advanced reactors (read October 2026): one row a company or project, its technology column, the table's mark for a microreactor and its list of inactive projects.
+# nrc_advanced_reactor_preapplicants: Retrieved: 20261023T162442Z (UTC) by warehouse/connectors/nrc_new_reactors.py
+# nrc_advanced_reactor_preapplicants: Source: nrc:new_reactors U.S. Nuclear Regulatory Commission, Advanced Reactors: Who We're Working With, https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with
+# nrc_advanced_reactor_preapplicants: File holds 43 rows, one snapshot; the previous file held 43 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nrc_advanced_reactor_preapplicants,nrc:preapplicants,active entries,2026-10-01T00:00:00Z,11.0,"active pre-application entries, by technology",High Temperature Gas Reactors
+nrc_advanced_reactor_preapplicants,nrc:preapplicants,active entries,2026-10-01T00:00:00Z,10.0,"active pre-application entries, by technology",Light Water Reactors
+nrc_advanced_reactor_preapplicants,nrc:preapplicants,active entries,2026-10-01T00:00:00Z,9.0,"active pre-application entries, by technology",Other Designs/ Not Specified
+nrc_advanced_reactor_preapplicants,nrc:preapplicants,active entries,2026-10-01T00:00:00Z,6.0,"active pre-application entries, by technology",Liquid Metal Cooled Reactors
+nrc_advanced_reactor_preapplicants,nrc:preapplicants,active entries,2026-10-01T00:00:00Z,5.0,"active pre-application entries, by technology",Molten Salt Reactors / Molten Chloride Fast Reactors
+nrc_advanced_reactor_preapplicants,nrc:preapplicants,active microreactor entries,2026-10-01T00:00:00Z,5.0,"active microreactor entries, by technology",High Temperature Gas Reactors
+nrc_advanced_reactor_preapplicants,nrc:preapplicants,active microreactor entries,2026-10-01T00:00:00Z,2.0,"active microreactor entries, by technology",Liquid Metal Cooled Reactors
+nrc_advanced_reactor_preapplicants,nrc:preapplicants,active microreactor entries,2026-10-01T00:00:00Z,1.0,"active microreactor entries, by technology",Other Designs/ Not Specified
+nrc_advanced_reactor_preapplicants,nrc:preapplicants,active microreactor entries,2026-10-01T00:00:00Z,1.0,"active microreactor entries, by technology",Light Water Reactors

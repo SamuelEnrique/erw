@@ -1,0 +1,16 @@
+# Chain 920, q1124: What was the most power Texas's batteries drew to charge in a single hour from 1 February to 27 August 2026, and when?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Careful: ERCOT's 60-day SCED disclosure for energy storage resources (NP3-965-ER), each resource's net output in the hour (MWh: below zero it charges), summed over the resources each hour; Central days 1 February to 27 August 2026. The fleet's net is what the batteries drew less what some of them gave in the same hour.
+# ercot_sced_esr_hourly: Retrieved: 20261215T043734Z (UTC) by warehouse/connectors/ercot_sced_esr.py; each row's retrieved_at is when its zip was downloaded, vintage the day ERCOT published it (the operating day plus 60 days), source_url the zip. The zips are kept under warehouse/raw/ercot_60d_sced/zips/ with a manifest.
+# ercot_sced_esr_hourly: Source: ercot:NP3-965-ER ERCOT, 60-Day SCED Disclosure Reports (report type 13052), https://www.ercot.com/mp/data-products/data-product-details?id=NP3-965-ER; document list https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13052
+# ercot_sced_esr_hourly: File holds 1,637,727 rows; the approved ceiling is 9,000,000 stored rows in all. 3 resources have no settlement point in ercot_dam_esr_awards.
+table,entity,variable,ts_utc,value,role,label
+ercot_sced_esr_hourly,ercot:esr,"net_output_mwh, the month's lowest hour",2026-02-01T00:00:00Z,-6122.113038,the fleet's net output in the month's hour of most charging (MWh),2026-02
+ercot_sced_esr_hourly,ercot:esr,"net_output_mwh, the month's lowest hour",2026-03-01T00:00:00Z,-6621.223948,the fleet's net output in the month's hour of most charging (MWh),2026-03
+ercot_sced_esr_hourly,ercot:esr,"net_output_mwh, the month's lowest hour",2026-04-01T00:00:00Z,-5351.346635,the fleet's net output in the month's hour of most charging (MWh),2026-04
+ercot_sced_esr_hourly,ercot:esr,"net_output_mwh, the month's lowest hour",2026-05-01T00:00:00Z,-7157.957012,the fleet's net output in the month's hour of most charging (MWh),2026-05
+ercot_sced_esr_hourly,ercot:esr,"net_output_mwh, the month's lowest hour",2026-06-01T00:00:00Z,-7177.709148,the fleet's net output in the month's hour of most charging (MWh),2026-06
+ercot_sced_esr_hourly,ercot:esr,"net_output_mwh, the month's lowest hour",2026-07-01T00:00:00Z,-10000.935705,the fleet's net output in the month's hour of most charging (MWh),2026-07
+ercot_sced_esr_hourly,ercot:esr,"net_output_mwh, the month's lowest hour",2026-08-01T00:00:00Z,-10134.924434,the fleet's net output in the month's hour of most charging (MWh),2026-08
+ercot_sced_esr_hourly,ercot:esr,net_output_mwh,2026-08-16T14:00:00Z,-10134.924434,the fleet's net output in the hour of most charging (MWh),2026-08-16 09:00
+ercot_sced_esr_hourly,ercot:esr,net_output_mwh,2026-08-24T00:00:00Z,11580.860007,the fleet's net output in the hour of most discharging (MWh),2026-08-23 19:00

@@ -1,0 +1,15 @@
+# Chain 920, q1130: Which state holds the most uranium mill and in-situ recovery capacity in EIA's list of 2026, and how much of it is operating?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Careful: EIA's Domestic Uranium Production Report, its tables of in-situ recovery plants (capacity in pounds of U3O8 a year) and of mills (short tons of ore a day), status at the end of the second quarter of 2026. The two units cannot be added, so the in-situ plants are counted by state and the mills named apart.
+# eia_uranium_facilities: Retrieved: 20261023T125503Z (UTC) by warehouse/connectors/eia_uranium_production.py; the workbooks retrieved 2026-10-23T12:52:16Z
+# eia_uranium_facilities: Source: eia:uranium_production_quarterly U.S. Energy Information Administration, Domestic Uranium Production Report (Quarterly), Forms EIA-851Q and EIA-851A, https://www.eia.gov/uranium/production/quarterly/ (Release Date: August 2026)
+# eia_uranium_facilities: File holds 24 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_uranium_facilities,eia:uranium_isr,"capacity, pounds U3O8 a year",2026-04-01T00:00:00Z,1000000.0,"in-situ recovery capacity, all statuses",NE
+eia_uranium_facilities,eia:uranium_isr,"capacity, pounds U3O8 a year, operating",2026-04-01T00:00:00Z,0.0,"in-situ recovery capacity, operating, second quarter 2026",NE
+eia_uranium_facilities,eia:uranium_isr,"capacity, pounds U3O8 a year",2026-04-01T00:00:00Z,1000000.0,"in-situ recovery capacity, all statuses",SD
+eia_uranium_facilities,eia:uranium_isr,"capacity, pounds U3O8 a year, operating",2026-04-01T00:00:00Z,0.0,"in-situ recovery capacity, operating, second quarter 2026",SD
+eia_uranium_facilities,eia:uranium_isr,"capacity, pounds U3O8 a year",2026-04-01T00:00:00Z,9300000.0,"in-situ recovery capacity, all statuses",TX
+eia_uranium_facilities,eia:uranium_isr,"capacity, pounds U3O8 a year, operating",2026-04-01T00:00:00Z,6500000.0,"in-situ recovery capacity, operating, second quarter 2026",TX
+eia_uranium_facilities,eia:uranium_isr,"capacity, pounds U3O8 a year",2026-04-01T00:00:00Z,24300000.0,"in-situ recovery capacity, all statuses",WY
+eia_uranium_facilities,eia:uranium_isr,"capacity, pounds U3O8 a year, operating",2026-04-01T00:00:00Z,11800000.0,"in-situ recovery capacity, operating, second quarter 2026",WY

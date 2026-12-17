@@ -1,0 +1,27 @@
+# Chain 920, q1133: How many of America's utilities own or operate transmission, by kind of owner, in EIA's list of October 2026?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Careful: EIA-861's utility data, data year 2025 (read October 2026) and 2015: each utility's row (EIA lists a utility once a year under one state), its ownership, and its mark for transmission among its activities. EIA's activity is owning or operating transmission; the form does not split the two.
+# eia861_utility_data: Retrieved: 20261023T030550Z (UTC) by warehouse/connectors/eia861_utility_data.py (the zips as saved by earlier runs)
+# eia861_utility_data: Source: eia:eia861:utility_data U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Utility_Data_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_utility_data: File holds 22716 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861_utility_data,eia861:utilities,utilities with transmission,2015-01-01T00:00:00Z,118.0,"utilities marking transmission, data year 2015",Investor Owned
+eia861_utility_data,eia861:utilities,utilities with transmission,2015-01-01T00:00:00Z,82.0,"utilities marking transmission, data year 2015",Municipal
+eia861_utility_data,eia861:utilities,utilities with transmission,2015-01-01T00:00:00Z,80.0,"utilities marking transmission, data year 2015",Cooperative
+eia861_utility_data,eia861:utilities,utilities with transmission,2015-01-01T00:00:00Z,26.0,"utilities marking transmission, data year 2015",Political Subdivision
+eia861_utility_data,eia861:utilities,utilities with transmission,2015-01-01T00:00:00Z,15.0,"utilities marking transmission, data year 2015",Transmission
+eia861_utility_data,eia861:utilities,utilities with transmission,2015-01-01T00:00:00Z,9.0,"utilities marking transmission, data year 2015",State
+eia861_utility_data,eia861:utilities,utilities with transmission,2015-01-01T00:00:00Z,7.0,"utilities marking transmission, data year 2015",Municipal Mktg Authority
+eia861_utility_data,eia861:utilities,utilities with transmission,2015-01-01T00:00:00Z,4.0,"utilities marking transmission, data year 2015",Federal
+eia861_utility_data,eia861:utilities,utilities with transmission,2015-01-01T00:00:00Z,1.0,"utilities marking transmission, data year 2015",Retail Power Marketer
+eia861_utility_data,eia861:utilities,utilities with transmission,2015-01-01T00:00:00Z,1.0,"utilities marking transmission, data year 2015",Wholesale Power Marketer
+eia861_utility_data,eia861:utilities,utilities with transmission,2025-01-01T00:00:00Z,111.0,"utilities marking transmission, data year 2025",Investor Owned
+eia861_utility_data,eia861:utilities,utilities with transmission,2025-01-01T00:00:00Z,103.0,"utilities marking transmission, data year 2025",Cooperative
+eia861_utility_data,eia861:utilities,utilities with transmission,2025-01-01T00:00:00Z,83.0,"utilities marking transmission, data year 2025",Municipal
+eia861_utility_data,eia861:utilities,utilities with transmission,2025-01-01T00:00:00Z,39.0,"utilities marking transmission, data year 2025",Political Subdivision
+eia861_utility_data,eia861:utilities,utilities with transmission,2025-01-01T00:00:00Z,29.0,"utilities marking transmission, data year 2025",Transmission
+eia861_utility_data,eia861:utilities,utilities with transmission,2025-01-01T00:00:00Z,11.0,"utilities marking transmission, data year 2025",State
+eia861_utility_data,eia861:utilities,utilities with transmission,2025-01-01T00:00:00Z,4.0,"utilities marking transmission, data year 2025",Municipal Mktg Authority
+eia861_utility_data,eia861:utilities,utilities with transmission,2025-01-01T00:00:00Z,4.0,"utilities marking transmission, data year 2025",Federal
+eia861_utility_data,eia861:utilities,utilities with transmission,2025-01-01T00:00:00Z,2.0,"utilities marking transmission, data year 2025",Wholesale Power Marketer
+eia861_utility_data,eia861:utilities,utilities with transmission,2025-01-01T00:00:00Z,1.0,"utilities marking transmission, data year 2025",Retail Power Marketer

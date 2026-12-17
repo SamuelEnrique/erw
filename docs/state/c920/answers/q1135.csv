@@ -1,0 +1,29 @@
+# Chain 920, q1135: How many wood pellet mills did America have in May 2026, against May of each year since 2016, and how many people did they employ?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Careful: EIA's Monthly Densified Biomass Fuel Report: the number of facilities reporting and their full-time-equivalent employees, the US total, each May. EIA gives May 2019's employees as 0, which is not a count of people.
+# eia_wood_pellets_monthly: Retrieved: 20261021T235746Z (UTC) by warehouse/connectors/eia_wood_pellets.py; 0 requests of 13
+# eia_wood_pellets_monthly: Source: eia:densified-biomass U.S. Energy Information Administration, Monthly Densified Biomass Fuel Report (API v2, routes densified-biomass/sales-and-price-by-region, export-sales-and-price, capacity-by-region), https://www.eia.gov/biofuels/biomass/
+# eia_wood_pellets_monthly: File holds 2090 rows, one snapshot; the previous file held 1613 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,facilities,2016-05-01T00:00:00Z,87.0,"facilities, May",2016
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,facilities,2017-05-01T00:00:00Z,88.0,"facilities, May",2017
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,facilities,2018-05-01T00:00:00Z,85.0,"facilities, May",2018
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,facilities,2019-05-01T00:00:00Z,85.0,"facilities, May",2019
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,facilities,2020-05-01T00:00:00Z,84.0,"facilities, May",2020
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,facilities,2021-05-01T00:00:00Z,80.0,"facilities, May",2021
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,facilities,2022-05-01T00:00:00Z,80.0,"facilities, May",2022
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,facilities,2023-05-01T00:00:00Z,76.0,"facilities, May",2023
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,facilities,2024-05-01T00:00:00Z,77.0,"facilities, May",2024
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,facilities,2025-05-01T00:00:00Z,75.0,"facilities, May",2025
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,facilities,2026-05-01T00:00:00Z,74.0,"facilities, May",2026
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,fte_employees,2016-05-01T00:00:00Z,2006.0,"full-time-equivalent employees, May",2016
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,fte_employees,2017-05-01T00:00:00Z,1992.0,"full-time-equivalent employees, May",2017
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,fte_employees,2018-05-01T00:00:00Z,2034.0,"full-time-equivalent employees, May",2018
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,fte_employees,2019-05-01T00:00:00Z,0.0,"full-time-equivalent employees, May",2019
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,fte_employees,2020-05-01T00:00:00Z,2203.0,"full-time-equivalent employees, May",2020
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,fte_employees,2021-05-01T00:00:00Z,2334.0,"full-time-equivalent employees, May",2021
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,fte_employees,2022-05-01T00:00:00Z,2455.0,"full-time-equivalent employees, May",2022
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,fte_employees,2023-05-01T00:00:00Z,2488.0,"full-time-equivalent employees, May",2023
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,fte_employees,2024-05-01T00:00:00Z,2429.0,"full-time-equivalent employees, May",2024
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,fte_employees,2025-05-01T00:00:00Z,2417.0,"full-time-equivalent employees, May",2025
+eia_wood_pellets_monthly,eia_wood_pellets:capacity:US-TOTAL,fte_employees,2026-05-01T00:00:00Z,2510.0,"full-time-equivalent employees, May",2026

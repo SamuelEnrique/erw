@@ -1,0 +1,37 @@
+# Chain 920, q1139: How much electricity did Sweden's wind turbines make from January to August 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Careful: Statistics Sweden's monthly electricity supply (TAB1011), wind, hydro and nuclear power, net (MWh), January to August of each year that holds all eight months (wind from 1997).
+# scb_sweden_electricity_monthly: Retrieved: 20261024T030141Z (UTC) by warehouse/connectors/scb_electricity.py; the data retrieved 2026-10-24T03:00:52Z; SCB's updated 2026-10-09T06:00:00Z
+# scb_sweden_electricity_monthly: Source: scb:TAB1011 Swedish Energy Agency, via Statistics Sweden, table TAB1011, https://www.statistikdatabasen.scb.se/pxweb/en/ssd/START__EN__EN0108/
+# scb_sweden_electricity_monthly: File holds 6059 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+scb_sweden_electricity_monthly,scb:se,wind,1997-01-01T00:00:00Z,137000.0,"wind power, January to August (MWh)",1997
+scb_sweden_electricity_monthly,scb:se,wind,1998-01-01T00:00:00Z,185000.0,"wind power, January to August (MWh)",1998
+scb_sweden_electricity_monthly,scb:se,wind,1999-01-01T00:00:00Z,198000.0,"wind power, January to August (MWh)",1999
+scb_sweden_electricity_monthly,scb:se,wind,2000-01-01T00:00:00Z,290000.0,"wind power, January to August (MWh)",2000
+scb_sweden_electricity_monthly,scb:se,wind,2001-01-01T00:00:00Z,268000.0,"wind power, January to August (MWh)",2001
+scb_sweden_electricity_monthly,scb:se,wind,2002-01-01T00:00:00Z,416000.0,"wind power, January to August (MWh)",2002
+scb_sweden_electricity_monthly,scb:se,wind,2003-01-01T00:00:00Z,385000.0,"wind power, January to August (MWh)",2003
+scb_sweden_electricity_monthly,scb:se,wind,2004-01-01T00:00:00Z,496000.0,"wind power, January to August (MWh)",2004
+scb_sweden_electricity_monthly,scb:se,wind,2005-01-01T00:00:00Z,580000.0,"wind power, January to August (MWh)",2005
+scb_sweden_electricity_monthly,scb:se,wind,2006-01-01T00:00:00Z,512000.0,"wind power, January to August (MWh)",2006
+scb_sweden_electricity_monthly,scb:se,wind,2007-01-01T00:00:00Z,871000.0,"wind power, January to August (MWh)",2007
+scb_sweden_electricity_monthly,scb:se,wind,2008-01-01T00:00:00Z,1220000.0,"wind power, January to August (MWh)",2008
+scb_sweden_electricity_monthly,scb:se,wind,2009-01-01T00:00:00Z,1393000.0,"wind power, January to August (MWh)",2009
+scb_sweden_electricity_monthly,scb:se,wind,2010-01-01T00:00:00Z,1844000.0,"wind power, January to August (MWh)",2010
+scb_sweden_electricity_monthly,scb:se,wind,2011-01-01T00:00:00Z,3436000.0,"wind power, January to August (MWh)",2011
+scb_sweden_electricity_monthly,scb:se,wind,2012-01-01T00:00:00Z,4304000.0,"wind power, January to August (MWh)",2012
+scb_sweden_electricity_monthly,scb:se,wind,2013-01-01T00:00:00Z,5493000.0,"wind power, January to August (MWh)",2013
+scb_sweden_electricity_monthly,scb:se,wind,2014-01-01T00:00:00Z,6758000.0,"wind power, January to August (MWh)",2014
+scb_sweden_electricity_monthly,scb:se,wind,2015-01-01T00:00:00Z,10293000.0,"wind power, January to August (MWh)",2015
+scb_sweden_electricity_monthly,scb:se,wind,2016-01-01T00:00:00Z,8838000.0,"wind power, January to August (MWh)",2016
+scb_sweden_electricity_monthly,scb:se,wind,2017-01-01T00:00:00Z,11083000.0,"wind power, January to August (MWh)",2017
+scb_sweden_electricity_monthly,scb:se,wind,2018-01-01T00:00:00Z,9400000.0,"wind power, January to August (MWh)",2018
+scb_sweden_electricity_monthly,scb:se,wind,2019-01-01T00:00:00Z,12645000.0,"wind power, January to August (MWh)",2019
+scb_sweden_electricity_monthly,scb:se,wind,2020-01-01T00:00:00Z,17837000.0,"wind power, January to August (MWh)",2020
+scb_sweden_electricity_monthly,scb:se,wind,2021-01-01T00:00:00Z,16059000.0,"wind power, January to August (MWh)",2021
+scb_sweden_electricity_monthly,scb:se,wind,2022-01-01T00:00:00Z,22229000.0,"wind power, January to August (MWh)",2022
+scb_sweden_electricity_monthly,scb:se,wind,2023-01-01T00:00:00Z,22066000.0,"wind power, January to August (MWh)",2023
+scb_sweden_electricity_monthly,scb:se,wind,2024-01-01T00:00:00Z,23838000.0,"wind power, January to August (MWh)",2024
+scb_sweden_electricity_monthly,scb:se,wind,2025-01-01T00:00:00Z,25253000.0,"wind power, January to August (MWh)",2025
+scb_sweden_electricity_monthly,scb:se,wind,2026-01-01T00:00:00Z,25917000.0,"wind power, January to August (MWh)",2026

@@ -1,0 +1,33 @@
+# Chain 920, q1122: Which kind of notice has California's grid operator issued most often from 1998 to 7 October 2026, and in which months of the year do its notices fall?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:07:17Z
+# Careful: CAISO's Grid Emergencies History report (1998 to the present) as the ERW reads it: one row a notice and the day it covers. Kinds as CAISO names them: RMO is a Restricted Maintenance Operations notice (no routine maintenance that would cut supply), Alert and Warning the steps before an emergency, Stages 1 to 3 the emergencies of the years to 2020, EEA Watch and EEA 1 to 3 their successors, Flex Alert the call on the public to save power. Days counted once.
+# caiso_grid_emergencies: Retrieved: 20261216T185004Z (UTC) by warehouse/connectors/caiso_emergencies.py; the report's revision date 10/09/2026
+# caiso_grid_emergencies: Source: caiso:grid_emergencies_history California ISO, Grid Emergencies History Report (1998 to present), https://www.caiso.com/documents/grid-emergencies-history-report-1998-to-present.pdf
+# caiso_grid_emergencies: File holds 1906 rows, 1998-05-30 to 2026-10-08. This run wrote 1906 rows: 1906 new, 0 replacing earlier rows with the same (event_id); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+caiso_grid_emergencies,caiso:grid_emergencies,notice-days,1998-05-30T00:00:00Z,765.0,"notice-days, by kind, 1998 to 7 October 2026",rmo
+caiso_grid_emergencies,caiso:grid_emergencies,notice-days,1998-05-30T00:00:00Z,320.0,"notice-days, by kind, 1998 to 7 October 2026",warning
+caiso_grid_emergencies,caiso:grid_emergencies,notice-days,1998-05-30T00:00:00Z,245.0,"notice-days, by kind, 1998 to 7 October 2026",alert
+caiso_grid_emergencies,caiso:grid_emergencies,notice-days,1998-05-30T00:00:00Z,155.0,"notice-days, by kind, 1998 to 7 October 2026",flex_alert
+caiso_grid_emergencies,caiso:grid_emergencies,notice-days,1998-05-30T00:00:00Z,146.0,"notice-days, by kind, 1998 to 7 October 2026",stage1
+caiso_grid_emergencies,caiso:grid_emergencies,notice-days,1998-05-30T00:00:00Z,118.0,"notice-days, by kind, 1998 to 7 October 2026",stage2
+caiso_grid_emergencies,caiso:grid_emergencies,notice-days,1998-05-30T00:00:00Z,82.0,"notice-days, by kind, 1998 to 7 October 2026",transmission_emergency
+caiso_grid_emergencies,caiso:grid_emergencies,notice-days,1998-05-30T00:00:00Z,41.0,"notice-days, by kind, 1998 to 7 October 2026",stage3
+caiso_grid_emergencies,caiso:grid_emergencies,notice-days,1998-05-30T00:00:00Z,12.0,"notice-days, by kind, 1998 to 7 October 2026",eea_watch
+caiso_grid_emergencies,caiso:grid_emergencies,notice-days,1998-05-30T00:00:00Z,8.0,"notice-days, by kind, 1998 to 7 October 2026",vlrp
+caiso_grid_emergencies,caiso:grid_emergencies,notice-days,1998-05-30T00:00:00Z,7.0,"notice-days, by kind, 1998 to 7 October 2026",eea1
+caiso_grid_emergencies,caiso:grid_emergencies,notice-days,1998-05-30T00:00:00Z,4.0,"notice-days, by kind, 1998 to 7 October 2026",eea2
+caiso_grid_emergencies,caiso:grid_emergencies,notice-days,1998-05-30T00:00:00Z,1.0,"notice-days, by kind, 1998 to 7 October 2026",load_interruption
+caiso_grid_emergencies,caiso:grid_emergencies,notice-days,1998-05-30T00:00:00Z,1.0,"notice-days, by kind, 1998 to 7 October 2026",eea3
+caiso_grid_emergencies,caiso:grid_emergencies,days with a notice,1998-01-01T00:00:00Z,46.0,"days with a notice, by month of the year",January
+caiso_grid_emergencies,caiso:grid_emergencies,days with a notice,1998-02-01T00:00:00Z,80.0,"days with a notice, by month of the year",February
+caiso_grid_emergencies,caiso:grid_emergencies,days with a notice,1998-03-01T00:00:00Z,82.0,"days with a notice, by month of the year",March
+caiso_grid_emergencies,caiso:grid_emergencies,days with a notice,1998-04-01T00:00:00Z,68.0,"days with a notice, by month of the year",April
+caiso_grid_emergencies,caiso:grid_emergencies,days with a notice,1998-05-01T00:00:00Z,76.0,"days with a notice, by month of the year",May
+caiso_grid_emergencies,caiso:grid_emergencies,days with a notice,1998-06-01T00:00:00Z,69.0,"days with a notice, by month of the year",June
+caiso_grid_emergencies,caiso:grid_emergencies,days with a notice,1998-07-01T00:00:00Z,115.0,"days with a notice, by month of the year",July
+caiso_grid_emergencies,caiso:grid_emergencies,days with a notice,1998-08-01T00:00:00Z,103.0,"days with a notice, by month of the year",August
+caiso_grid_emergencies,caiso:grid_emergencies,days with a notice,1998-09-01T00:00:00Z,71.0,"days with a notice, by month of the year",September
+caiso_grid_emergencies,caiso:grid_emergencies,days with a notice,1998-10-01T00:00:00Z,26.0,"days with a notice, by month of the year",October
+caiso_grid_emergencies,caiso:grid_emergencies,days with a notice,1998-11-01T00:00:00Z,24.0,"days with a notice, by month of the year",November
+caiso_grid_emergencies,caiso:grid_emergencies,days with a notice,1998-12-01T00:00:00Z,53.0,"days with a notice, by month of the year",December
