@@ -39,7 +39,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## 17:54 UTC
 
 - **C940-239, every row's MW against its figure as the filing wrote it (`runs/c940/mw_as_written.py`, table120): 959 of 959 match; no change.**
-  - Units as written: MW 386, GW 315, gigawatts 108, GWs 62, megawatts 57, MWs 19, gigawatt 9, megawatt 3. Number words ("five gigawatts", "two gigawatts") and fractions ("1½") read as their numbers.
+  - Units as written: MW 386, GW 315, gigawatts 108, GWs 62, megawatts 57, MWs 19, gigawatt 9, megawatt 3. Seven figures are number words, each read as its number: Southern's four, five, eight and nine, AEP's six, CenterPoint's two and Black Hills's one (gigawatts).
 
 ## 17:54 UTC
 
