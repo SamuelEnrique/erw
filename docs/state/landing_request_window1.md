@@ -1662,3 +1662,10 @@ UTC: table67, 997 rows, 757 found again, PASS; sha256 in `runs/c940/table67.sha2
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-47 | `wip/c940-large-load` at 8bd2feaca or later | The same docs as C940-46 (which this row replaces), now on table67, with review C940-97 to C940-99 (Part E's last eight states, eye reads 23 and 24, mend 67, Known limits read again), AF-C940-2 and 5 brought up to date, and the method note's last draw | chain 925's and 940's 207 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 69, under `lock.py run` from 13:40:04 to 13:40:10
+UTC: table69, 997 rows, 757 found again, PASS; sha256 in `runs/c940/table69.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-48 | `wip/c940-large-load` at deffa684a or later | The same docs as C940-47 (which this row replaces), now on table69, with review C940-100 to C940-102 (mend 68 not kept, Part E rows 50 and 51, eye read 25 and mend 69) and Known limits brought to table69 | chain 925's and 940's 209 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
