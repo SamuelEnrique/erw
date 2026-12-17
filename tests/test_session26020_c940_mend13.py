@@ -180,7 +180,10 @@ class TestMendTwentyOne(unittest.TestCase):  # session 26023, the not-stated row
 
     def test_a_growth_pair_shares_its_stage(self):  # NorthWestern's slides of 13 February 2025 (N19)
         r, _ = read(find("northwestern", "Load: 50 MW expected to grow to 250 MW", filed="2025-02-13"))
-        self.assertEqual((r["50"]["status"], r["50"]["x_stage_basis"]), ("asked", "the figure after it"))
+        # session 26023 (mend 26): the entry's own "Agreement Status: Letter of Intent" now gives the stage first; the
+        # growth-pair rule of mend 21 reaches no row of table26
+        self.assertEqual(r["50"]["status"], "asked")
+        self.assertIn(r["50"]["x_stage_basis"], ("the figure after it", "the sentence"))
         self.assertEqual(r["250"]["status"], "asked")
 
 
@@ -243,6 +246,34 @@ class TestMendTwentyFive(unittest.TestCase):  # session 26023, rows marked anoth
         r, sk = read(find("sempra", "Update to ERCOT Load Forecast", filed="2024-05-07"))
         self.assertEqual(r, {})
         self.assertIn("another body's forecast, not the company's load", sk.values())
+
+
+class TestMendTwentySix(unittest.TestCase):  # session 26023, the figure each parent shows per stage (runs/c940/top_read.csv)
+    def test_a_headings_opportunities_is_not_the_stage(self):  # Duke, 5 May 2026 (T32); Ameren, 6 November 2026 (T6)
+        r, _ = read(find("duke", "secured under Electric Service Agreements", filed="2026-05-05"))
+        self.assertEqual(r["7.6"]["status"], "under agreement")
+        r, _ = read(find("ameren", "based on the 2.8 gigawatts of demand", filed="2026-11-06"))
+        self.assertEqual(r["2.8"]["status"], "under agreement")
+
+    def test_online_just_after_a_figure(self):  # CMS's slides of 27 October 2026 (T18)
+        r, _ = read(find("cms", "450 MW Onlineb", filed="2026-10-27"))
+        self.assertEqual(r["450"]["status"], "in service")
+
+    def test_an_entrys_agreement_status_is_its_stage(self):  # NorthWestern's slides of 6 November 2026 (T53)
+        r, _ = read(find("northwestern", "Study Load: 75 MW ramping to 150 MW", filed="2026-11-06"))
+        self.assertEqual((r["75"]["status"], r["75"]["x_stage_words"]), ("under agreement", "Development Agreement"))
+
+    def test_a_load_growth_forecast_has_no_stage(self):  # CenterPoint's slides of 27 October 2026 (T19)
+        r, _ = read(find("centerpoint", "2030E load growth remains at 14 GWs", filed="2026-10-27"))
+        self.assertEqual(r["14"]["status"], "not stated")
+
+    def test_a_peak_a_threshold_and_a_capacity_auction(self):  # Con Edison (T25), Evergy (T35), PSEG (T70)
+        r, _ = read(find("coned", "CECONY 12,610 MW", filed="2025-02-20"))
+        self.assertNotIn("12,610", r)
+        r, _ = read(find("evergy", "adding load in excess of 75 MWs", filed="2026-02-19"))
+        self.assertNotIn("75", r)
+        r, _ = read(find("pseg", "$270/MW-Day 3,500 MW", filed="2026-11-06"))
+        self.assertNotIn("3,500", r)
 
 
 if __name__ == "__main__":

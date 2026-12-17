@@ -1,11 +1,11 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,025 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 1,007 figures: asked 410, in study 59, under agreement 341, in service 17, not stated 180; and 18 "none named".
-   - Written internal under the data lock at 11:04 UTC. Validator PASS. All 786 of the generic reader's rows found again in the filing's text.
-2. **Utilities:** 52 parents on the list. 33 have rows (64 companies named); 18 name no large load with a figure; 1 not read.
+1. **Rows:** 1,020 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 1,002 figures: asked 398, in study 44, under agreement 364, in service 19, not stated 177; and 18 "none named".
+   - Written internal under the data lock at 11:08 UTC. Validator PASS. All 781 of the generic reader's rows found again in the filing's text.
+2. **Utilities:** 52 parents on the list. 33 have rows (63 companies named); 18 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
-   - **Duke:** asked 7,600 (5 May 2026); no other stage in its SEC filings.
+   - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
    - **Exelon:** asked 23,000 (30 October 2026); in study 16,000 (31 July 2025); under agreement 1,000 (ComEd, 30 July 2026); not stated 11,000, "high probability load" (30 October 2026).
    - **Southern:** under agreement 20,000 (10-Q, 5 November 2026); no other stage.
 4. **Could not be read:**
@@ -29,6 +29,21 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 11:08 UTC
+
+- **C940-32, mend 26 and the table written again** (table26):
+  - Eight narrow rules, 5 tests that fail before them; 138 pass:
+    - "opportunities" followed by "with" or "based on" is a heading's word, not the figure's stage (Duke's 7.6 GW and Ameren's 2.8 GW, both under ESAs, read as asked before);
+    - "Online" just after a figure, even with a footnote letter on it, is in service (CMS's 450 MW);
+    - "Study Load:" labels a size, and a slide entry's own "Agreement Status:" gives its stage (NorthWestern's entries, 23 rows to under agreement);
+    - "2030E load growth totals" is a forecast (CenterPoint's 14 GW);
+    - Con Edison's projected hourly peak, Evergy's "load in excess of 75 MWs" and PSEG's capacity auction figure are not load.
+  - Mend 21's NorthWestern test now meets the entry's own status first; the growth-pair rule reaches no row of table26.
+  - Diff to table25: 5 rows gone, 28 with another stage, nothing else. Table26: 1,020 rows, 781 found again, PASS. Written under the data lock at 11:08:26 to 11:08:31 UTC (sha256 in `runs/c940/table26.sha256`). Sheets built again: Part F 242 checks.
+- **C940-31, the figure each parent shows per stage:** the latest filing's largest single figure, 78 parent-stage pairs, read by eye (`runs/c940/top_read.csv`): 61 right.
+  - Mended (9, C940-32), among them Duke's and Ameren's headline figures.
+  - Not mended (8): an option to expand (Black Hills), the merged NextEra and Dominion pipeline named to Dominion, FPL's 8 GW named to Dominion SC, Portland's wind label, Con Edison's customer growth read as a request, SCE's 10-year forecast, and two Oncor slide stages.
 
 ## 11:04 UTC
 
@@ -221,11 +236,11 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
   - Check keys, and the method link.
 - **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
-- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 250 checks on table25, facts and links only):
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 242 checks on table26, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
-  - EIA-861: 18 figures not yet served exceed the company's 2025 retail sales run every hour of the year; 26 do not.
-  - The datacenter tracker holds facilities in the state for 76 figures, and none for 5.
+  - EIA-861: 17 figures not yet served exceed the company's 2025 retail sales run every hour of the year; 24 do not.
+  - The datacenter tracker holds facilities in the state for 74 figures, and none for 5.
 
 ## 10:02 UTC
 
@@ -242,7 +257,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 133 now, with mends 15 to 25).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 138 now, with mends 15 to 26).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).

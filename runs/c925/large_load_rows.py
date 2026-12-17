@@ -39,7 +39,8 @@ QUAL = re.compile(r"(approximately|about|around|roughly|nearly|almost|over|more 
 STAGES = [  # (class, pattern); the nearest match to the figure wins
     ("in service", r"energi[sz]ed|placed in service|in service(?![- ]dates?)|currently served|currently serv(?:e|es|ing)|"
                    r"now serv(?:e|es|ing)|began (?:to )?(?:provide|providing|serve|serving|deliver\w*) (?:power|service|electricity)|already (?:connected|interconnected|energized)|existing (?:interconnected )?large load|"
-                   r"(?:came|brought) online|(?:is|are|currently|now|already) online|operational"),
+                   r"(?:came|brought) online|(?:is|are|currently|now|already) online|operational|"
+                   r"(?:^\s*|(?<=MW ))online[a-d]?\b"),  # session 26023 (top_read T18: "450 MW Onlineb", CMS: the word just after the figure)
     ("under agreement", r"(?:signed|executed|contracted|definitive|binding)(?: \w+){0,3} (?:agreements?|contracts?|ESAs?|LOAs?)|"
                         r"electric service agreements?|energy (?:supply )?(?:service )?agreements?|\bE?S?S?As?\b(?=\W)|"
                         r"letters? of agreement|\bLOAs?\b|transmission security agreements?|\bTSAs?\b|development agreements?|"
@@ -242,6 +243,10 @@ def negated(text, mm):
                                                          r"(?:(?:the\s+)?(?:completion|execution|signing) of\s+)?(?:\w+\s+)?$",
                                                          text[max(0, mm.start() - 70):mm.start()], re.I):
         return True  # session 26023 (eye7 K41): "progress toward definitive agreements" (Black Hills)
+    if re.match(r"opportunit", mm.group(0), re.I) and re.match(r"\s+(?:with|based on)\b", text[mm.end():mm.end() + 12], re.I):
+        return True  # session 26023 (top_read T6, T32): "growth opportunities with a total of 7.6 GW ... secured under ESAs"
+    if re.fullmatch(r"stud(?:y|ies|ied)", mm.group(0), re.I) and re.match(r"\s+Load\s*:", text[mm.end():mm.end() + 10]):
+        return True  # session 26023 (T53): "Study Load: 75 MW" labels a size (NorthWestern)
     return bool(NEG.search(pre)) or (bool(FUTURE.search(pre)) and bool(STAGES[0][1].fullmatch(mm.group(0))))
 
 
@@ -388,6 +393,12 @@ def is_load(words, before, after, prev=False):
         return False, "another body's forecast, not the company's load"  # session 26023 (W15, W17)
     if re.search(r"\b(?:double|triple|quadruple)\b[^.;]{0,10}\bthe current\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
         return False, "an earlier value the filing compares with"  # session 26023 (W14: "nearly double the current 24 GW")
+    if re.search(r"\bload in excess of\s*$", before, re.I):
+        return False, "a threshold, not load"  # session 26023 (top_read T35: "adding load in excess of 75 MWs", Evergy)
+    if re.search(r"/MW-Day\s*$", before, re.I):
+        return False, "not load: capacity cleared in an auction"  # session 26023 (T70: "$270/MW-Day 3,500 MW", PSEG)
+    if re.search(r"\bProjected (?:Hourly )?Peak (?:Day )?Demand\b[^.;]{0,120}$", before, re.I):
+        return False, "a peak, not large load"  # session 26023 (T25: "Projected Hourly Peak Demand CECONY 12,610 MW")
     if REACH.search(before):  # "generation additions ... capable of supporting about 2.4 GW of this demand" (K16)
         return False, "what generation can serve, not load"
     if SENSITIVITY.match(after) or re.search(r"\b(?:benefits?|savings?|reductions?)\b[^.;]{0,80}\bassociated with (?:connecting|adding|serving)\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
@@ -630,8 +641,18 @@ def rows_of(rec, ops, ul, par):
         if cls == "asked" and re.fullmatch(r"requests?", stage_words, re.I) and re.search(r"agreement\s+$", before[:before.rfind(stage_words)] if stage_words in before else "") \
                 and re.search(r"\b(?:was|were) approved\b", after):
             cls, stage_words = "under agreement", "approved"  # "an electric service agreement request ..., which was approved" (MDU, K2)
+        ent = s[b:].split("\u2713")[0]  # session 26023 (T53): a slide entry's own "Agreement Status:" is its stage (NorthWestern)
+        st = re.search(r"Agreement Status:\s*([^\u25aa\u2713]{0,80})", ent)
+        if st:
+            for c, p in STAGES:
+                sm = p.search(st.group(1))
+                if sm:
+                    cls, stage_words, stage_basis = c, sm.group(0), "the sentence"
+                    break
         prev_stage = (cls, stage_words, stage_basis)
         # (after prev_stage: the next figure does not take this stage, "~3 GW" of further opportunities)
+        if re.search(r"\b20\d\dE? load growth (?:remains at|totals)\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
+            cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (T19, T20): a forecast (CenterPoint)
         if cls != "under agreement" and re.search(r"\bapproved\s+(?:~\s*)?$", before) and re.match(r"\s*(?:[\w&.-]+\s+){0,2}(?:agreement|contract)s?\b", after, re.I):
             cls, stage_words, stage_basis = "under agreement", "approved", "the sentence"  # 26023: "the approved 1.4 GW Oracle agreement" (DTE)
         date_words = year = ""

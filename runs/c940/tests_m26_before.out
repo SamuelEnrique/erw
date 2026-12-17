@@ -1,0 +1,72 @@
+FFFFF                                                                    [100%]
+================================== FAILURES ===================================
+______ TestMendTwentySix.test_a_headings_opportunities_is_not_the_stage _______
+
+self = <test_session26020_c940_mend13.TestMendTwentySix testMethod=test_a_headings_opportunities_is_not_the_stage>
+
+    def test_a_headings_opportunities_is_not_the_stage(self):  # Duke, 5 May 2026 (T32); Ameren, 6 November 2026 (T6)
+        r, _ = read(find("duke", "secured under Electric Service Agreements", filed="2026-05-05"))
+>       self.assertEqual(r["7.6"]["status"], "under agreement")
+E       AssertionError: 'asked' != 'under agreement'
+E       - asked
+E       + under agreement
+
+tests\test_session26020_c940_mend13.py:251: AssertionError
+_________ TestMendTwentySix.test_a_load_growth_forecast_has_no_stage __________
+
+self = <test_session26020_c940_mend13.TestMendTwentySix testMethod=test_a_load_growth_forecast_has_no_stage>
+
+    def test_a_load_growth_forecast_has_no_stage(self):  # CenterPoint's slides of 27 October 2026 (T19)
+        r, _ = read(find("centerpoint", "2030E load growth remains at 14 GWs", filed="2026-10-27"))
+>       self.assertEqual(r["14"]["status"], "not stated")
+E       AssertionError: 'asked' != 'not stated'
+E       - asked
+E       + not stated
+
+tests\test_session26020_c940_mend13.py:265: AssertionError
+______ TestMendTwentySix.test_a_peak_a_threshold_and_a_capacity_auction _______
+
+self = <test_session26020_c940_mend13.TestMendTwentySix testMethod=test_a_peak_a_threshold_and_a_capacity_auction>
+
+    def test_a_peak_a_threshold_and_a_capacity_auction(self):  # Con Edison (T25), Evergy (T35), PSEG (T70)
+        r, _ = read(find("coned", "CECONY 12,610 MW", filed="2025-02-20"))
+>       self.assertNotIn("12,610", r)
+E       AssertionError: '12,610' unexpectedly found in {'12,610': {'event_id': 'c925:8195a42d03294ece', 'event_date': '2025-02-20', 'event_type': 'filing', 'parties': 'Consolidated Edison Co-NY Inc', 'entity_ids': '', 'mw': '12610', 'status': 'not stated', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/1047862/000104786225000014/a4q2024earningsreleasepr.htm', 'x_parent': 'Consolidated Edison Inc', 'x_parent_cik': '1047862', 'x_slug': 'coned', 'x_utility_basis': 'named', 'x_state': 'NY', 'x_state_basis': "the named company's one state in EIA-861", 'x_grid': 'NYIS', 'x_grid_basis': "the named company's balancing authority in EIA-861", 'x_value_as_written': '12,610', 'x_unit_as_written': 'MW', 'x_qualifier': '', 'x_measure_words': 'Day Demand Steam Projected Hourly Peak Demand CECONY', 'x_stage_words': '', 'x_stage_basis': '', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0001047862-25-000014', 'x_period': '2025-02-20', 'x_text': 'table or slide', 'x_load_kind': 'large load; the sentence names data centers', 'x_whose': "the company's", 'x_sentence_sha1': 'd0bcda3c57d0a5cee439d5b3d234043be6dc699b', 'x_found_again': 'yes'}, '1,600': {'event_id': 'c925:38e2aa2bedccaa14', 'event_date': '2025-02-20', 'event_type': 'filing', 'parties': 'Consolidated Edison Co-NY Inc', 'entity_ids': '', 'mw': '1600', 'status': 'not stated', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/1047862/000104786225000014/a4q2024earningsreleasepr.htm', 'x_parent': 'Consolidated Edison Inc', 'x_parent_cik': '1047862', 'x_slug': 'coned', 'x_utility_basis': 'named', 'x_state': 'NY', 'x_state_basis': "the named company's one state in EIA-861", 'x_grid': 'NYIS', 'x_grid_basis': "the named company's balancing authority in EIA-861", 'x_value_as_written': '1,600', 'x_unit_as_written': 'MW', 'x_qualifier': '', 'x_measure_words': '(continues the figure before it) MDt MMlb O&R', 'x_stage_words': '', 'x_stage_basis': '', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0001047862-25-000014', 'x_period': '2025-02-20', 'x_text': 'table or slide', 'x_load_kind': 'large load; the sentence names data centers', 'x_whose': "the company's", 'x_sentence_sha1': 'd0bcda3c57d0a5cee439d5b3d234043be6dc699b', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:269: AssertionError
+_______ TestMendTwentySix.test_an_entrys_agreement_status_is_its_stage ________
+
+self = <test_session26020_c940_mend13.TestMendTwentySix testMethod=test_an_entrys_agreement_status_is_its_stage>
+
+    def test_an_entrys_agreement_status_is_its_stage(self):  # NorthWestern's slides of 6 November 2026 (T53)
+        r, _ = read(find("northwestern", "Study Load: 75 MW ramping to 150 MW", filed="2026-11-06"))
+>       self.assertEqual((r["75"]["status"], r["75"]["x_stage_words"]), ("under agreement", "Development Agreement"))
+E       AssertionError: Tuples differ: ('in study', 'Study') != ('under agreement', 'Development Agreement')
+E       
+E       First differing element 0:
+E       'in study'
+E       'under agreement'
+E       
+E       - ('in study', 'Study')
+E       + ('under agreement', 'Development Agreement')
+
+tests\test_session26020_c940_mend13.py:261: AssertionError
+______________ TestMendTwentySix.test_online_just_after_a_figure ______________
+
+self = <test_session26020_c940_mend13.TestMendTwentySix testMethod=test_online_just_after_a_figure>
+
+    def test_online_just_after_a_figure(self):  # CMS's slides of 27 October 2026 (T18)
+        r, _ = read(find("cms", "450 MW Onlineb", filed="2026-10-27"))
+>       self.assertEqual(r["450"]["status"], "in service")
+E       AssertionError: 'under agreement' != 'in service'
+E       - under agreement
+E       + in service
+
+tests\test_session26020_c940_mend13.py:257: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentySix::test_a_headings_opportunities_is_not_the_stage
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentySix::test_a_load_growth_forecast_has_no_stage
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentySix::test_a_peak_a_threshold_and_a_capacity_auction
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentySix::test_an_entrys_agreement_status_is_its_stage
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentySix::test_online_just_after_a_figure
+5 failed, 39 deselected in 0.31s
