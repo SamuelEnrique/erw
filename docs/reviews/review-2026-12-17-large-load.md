@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:40 UTC
+
+- **C940-226, every row changed since the "in study" and "in service" rows were last read whole (table104 to table120; `runs/c940/probe_ns/since104.out`): 18, each from a recorded mend; no change.**
+  - In study: one new, PG&E's 4.6 GW in final engineering of 23 April 2026 (mend 119, C940-223). In service: one new, PG&E's 40 MW energized of 12 February 2026 (mend 119); Oncor's 8 GW "Energized" of 5 November 2026 left since mend 104 (the chart's earlier quarter).
+  - The rest: AES's sub-bullets under "Signed or awarded ... contracts" (900, 310, 310 and 2,100 MW, mend 117); CMS's 100 and 195 MW signed (mend 109); DTE's ~2,100 MW of 13 February 2025 (mend 110); PG&E's 10 GW asked and 1.8 GW not stated (mend 119); Exelon's 17 GW pipeline (mend 120); the repeats joined by mend 107 (Black Hills's 600 MW, NorthWestern's 500 MW, WEC's two 3.2 GW); CenterPoint's 8 GW "expected to be energized" (mend 106, Known limits).
+
 ## 17:39 UTC
 
 - **C940-225, the 159 "not stated" rows read again by group (`runs/c940/notstated_group.py`, table120; 79 groups; 181 rows at table72, C940-106): no change.**
