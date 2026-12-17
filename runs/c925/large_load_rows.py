@@ -658,6 +658,7 @@ def place(s, ctx, pos, slug, ops, ul):
     """The operating company named nearest the figure (in the sentence, else the sentences before), its state and grid."""
     best, far = None, False
     hits = []  # session 26023: every company name found in the figure's own sentence, for mend 40
+    chits, bwhere, bstart = [], "", -1  # session 26023 (mend 123): the names in the text before, where the nearest is
     # session 24116: a slide's text runs its bullets together; a company counts only inside the figure's own bullet
     bl = [m.end() for m in BULLET.finditer(s)]
     labels = list(LIST_LABEL.finditer(s)) if len(LIST_LABEL.findall(s)) >= 2 else []  # mend 57: a list of news items by state
@@ -678,9 +679,12 @@ def place(s, ctx, pos, slug, ops, ul):
                 for mm in re.finditer(r"(?<![\w&])" + re.escape(w) + r"(?![\w&])", txt):
                     if where == "s":
                         hits.append((mm.start(), mm.end(), name, txt))
+                    else:
+                        chits.append((mm.start(), mm.end(), name, txt))
                     d = abs(mm.start() - p)
                     if best is None or d < best[0]:
                         best = (d, (name, w, st, ba), txt[max(0, p - 150):p])
+                        bwhere, bstart = where, mm.start()
                         far = where == "s" and mm.start() - p > 150  # mend 88: named only well after the figure
         if best:
             break
@@ -693,8 +697,11 @@ def place(s, ctx, pos, slug, ops, ul):
             named = None
     joint = []  # session 26023 (mend 99): the companies named together, kept for their shared state
     if named:  # session 26023: two of the parent's companies named together own the figure together
-        own = [h for h in hits if h[2] == named[0]]
-        oth = [h for h in hits if h[2] != named[0]]
+        src = hits
+        if bwhere == "c":  # mend 123: named only in the text before ("... Louisville Gas and Electric and Kentucky Utilities'
+            src = [h for h in chits if h[2] != named[0] or h[0] == bstart]  # service territories"): there, at its nearest naming
+        own = [h for h in src if h[2] == named[0]]
+        oth = [h for h in src if h[2] != named[0]]
         for a1 in own:
             mt = [b1 for b1 in oth if (a1[1] <= b1[0] or b1[1] <= a1[0])
                   and re.fullmatch(r"[^.;\u2022]{0,40}\band\b[^.;\u2022]{0,40}", a1[3][min(a1[1], b1[1]):max(a1[0], b1[0])])]

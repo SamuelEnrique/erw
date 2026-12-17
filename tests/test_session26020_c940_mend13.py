@@ -1369,5 +1369,15 @@ class TestMendHundredTwentyTwo(unittest.TestCase):  # session 26023, C940-243: t
         self.assertEqual(self.B.exelon_party(""), ("Exelon Corp", "the parent"))
 
 
+class TestMendHundredTwentyThree(unittest.TestCase):  # session 26023, C940-245 (eye read 74, K57): companies named together before
+    def test_two_companies_named_together_in_the_sentence_before_give_the_parent(self):  # PPL's release of 6 November 2026
+        r, _ = read(find("ppl", "2.3 GW of this load is now under signed reimbursement agreements", filed="2026-11-06"))
+        self.assertEqual((r["2.3"]["parties"], r["2.3"]["x_state"], r["2.3"]["x_grid"]), ("PPL Corp", "KY", "LGEE"))
+
+    def test_one_company_named_before_stays_named(self):  # guard: Alliant's 10-Q of 1 May 2026, "in IPL's service territory"
+        r, _ = read(find("alliant", "includes contracted peak demand of approximately 370 MW", filed="2026-05-01"))
+        self.assertEqual(r["370"]["parties"], "Interstate Power and Light Co")
+
+
 if __name__ == "__main__":
     unittest.main()
