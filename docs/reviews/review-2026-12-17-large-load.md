@@ -33,6 +33,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 13:00 UTC
+
+- **C940-87, the after-freeze rows read against table60** (`docs/state/after_freeze.md`, AF-C940-1 to 5):
+  - AF-C940-2's balancing authorities outside the view's grid keys are now AZPS, SOCO, PGE, AVA, TEPC, IPCO, FPL and LGEE (63 rows). 229 rows have no grid.
+  - NWMT, SCEG and PNM are gone since table48: Colstrip's rows (mend 58), another body's figures (mend 56), and PNM names none (mend 14).
+  - The other four rows hold as written.
+
 ## 12:59 UTC
 
 - **C940-86, Part E, North and South Dakota** (the last two states whose robots allow; 9 requests, 86 of 90 now; `docs/state/c940/part_e_sites.csv`):
