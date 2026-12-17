@@ -486,6 +486,8 @@ def is_load(words, before, after, prev=False):
         return False, "not load: ownership of a resource"
     if re.search(r"NextEra Energy Resources(?:'s?)?\s+(?:\w+\s+){0,4}$", before):  # session 26008
         return False, "not load: a generation developer's capacity"
+    if re.match(r"\s*[A-Z][\w-]*\b[^.;\u2022]{0,45}\b(?:Solar|Wind) Energy Center\b", after):
+        return False, "a generation project, not load"  # session 26023 (eye read 11: Oncor's Samson Solar)
     if re.match(r"\s*of other innovative structures\b", after, re.I):
         return False, "power sold, not load"  # session 26023 (AES's 10-K of 2022, a Known limit)
     if re.search(r"(?:\bgigawatts?|^)\s*of (?:wind|solar) energy\b[^.;]{0,40}$", before, re.I):  # the figure before ends the before-text

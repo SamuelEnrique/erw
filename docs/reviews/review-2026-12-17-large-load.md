@@ -1,8 +1,8 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,009 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 991 figures: asked 376, in study 43, under agreement 360, in service 24, not stated 188; and 18 "none named".
-   - Written internal under the data lock at 11:45 UTC. Validator PASS. All 770 of the generic reader's rows found again in the filing's text.
+1. **Rows:** 1,008 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 990 figures: asked 375, in study 43, under agreement 360, in service 24, not stated 188; and 18 "none named".
+   - Written internal under the data lock at 11:48 UTC. Validator PASS. All 769 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 33 have rows (63 companies named); 18 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -30,6 +30,15 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 11:49 UTC
+
+- **C940-49, eye read 11 (a fresh draw, seed 94011, of table37; none of the earlier ten draws' rows or sentences), mend 38, and the table written again** (table38):
+  - Kept rows: 54 of 60 right (eye read 10: 55). All 5 wrong are Known limits: the merged NextEra and Dominion pipeline named to Dominion, Oncor's Samson Solar Energy Center (1,310 MW, mended now), BGE's substations named to ComEd, Oncor's quarter grid, NorthWestern's Colstrip slide. Not sure: AES's 310 MW of retail supply to data centers in Ohio (whose load is not said).
+  - Dropped sentences: 59 of 60 rightly left out (eye read 10: 58). Not sure: Idaho Power's Lamb Weston service "to exceed 20 MW", read as a threshold.
+  - Mend 38: a figure followed within a few words by a Solar or Wind Energy Center is a generation project, not load (1 test that fails before; 166 pass). It reaches only that row.
+  - Table38: 1,008 rows, 769 found again, PASS. Written under the data lock at 11:48:38 to 11:48:43 UTC (sha256 in `runs/c940/table38.sha256`).
+  - Verdicts: `runs/c940/eye11/kept_60.csv` and `dropped_60.csv`.
 
 ## 11:46 UTC
 
@@ -408,7 +417,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 165 now, with mends 15 to 37).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 166 now, with mends 15 to 38).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).

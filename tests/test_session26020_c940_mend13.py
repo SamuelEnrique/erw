@@ -418,5 +418,11 @@ class TestMendThirtySeven(unittest.TestCase):  # session 26023, two Known limits
         self.assertNotIn("1", r)
 
 
+class TestMendThirtyEight(unittest.TestCase):  # session 26023, eye read 11 (seed 94011)
+    def test_a_solar_energy_center_is_not_load(self):  # Sempra's slides of 2 April 2024 (Oncor)
+        _, s = read(find("sempra", "Home to the 1,310 MW Samson", filed="2024-04-02"))
+        self.assertEqual(s["1,310 MW"], "a generation project, not load")
+
+
 if __name__ == "__main__":
     unittest.main()
