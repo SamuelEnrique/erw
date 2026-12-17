@@ -36,7 +36,7 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
-## 19:38 UTC
+## 19:31 UTC
 
 - **C940-282, figures given more than once in a document whose copies read differently (`runs/c940/repeat_copies_scan.py`; `runs/c940/probe_ns/repeat_copies_scan.out`, `repeat_copies_conflict.out`; table130): no mend.**
   - Why: mend 130's row was the wrong one of two copies of the same figure. Each kept sentence was read alone, without the rule that keeps one copy of a figure a document repeats; then, for each figure the table keeps, its copies were compared.
