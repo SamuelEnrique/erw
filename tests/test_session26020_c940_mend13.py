@@ -776,5 +776,17 @@ class TestMendSeventyNine(unittest.TestCase):  # session 26023, the "no load wor
         self.assertNotIn("6.5", r)
 
 
+class TestMendEighty(unittest.TestCase):  # session 26023, the "not load" figures of sentences with rows (S11)
+    def test_contracted_after_the_figure_is_load(self):  # CMS's deck of 31 July 2025
+        r, _ = read(find("cms", "Switch ~230 MW contracted", filed="2025-07-31"))
+        self.assertEqual(r["230"]["status"], "under agreement")
+
+    def test_a_resource_word_right_before_still_decides(self):
+        rec = dict(find("cms", "Switch ~230 MW contracted", filed="2025-07-31"))
+        rec["sentence"] = "Heartland wind farm ~230 MW contracted"
+        r, skipped = read(rec)
+        self.assertNotIn("230", r)
+
+
 if __name__ == "__main__":
     unittest.main()

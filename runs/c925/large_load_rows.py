@@ -592,6 +592,9 @@ def is_load(words, before, after, prev=False):
     if ld:
         return True, ""
     near_before = " ".join(re.findall(r"[A-Za-z&'-]+", before)[-12:])
+    if re.match(r"\s*(?:contracted|under contract|signed)\b", after, re.I) and \
+            not NOT_LOAD.search(" ".join(re.findall(r"[A-Za-z&'-]+", before)[-4:])) and not NOT_LOAD.search(after[:40]):
+        return True, ""  # session 26023 (mend 80): "Switch ~230 MW contracted", not the battery park two bullets before
     if RESOURCE_NOUN.search(" ".join(re.findall(r"[A-Za-z&'-]+", before)[-6:])):
         return False, "not load: a resource project"  # "Proposed battery storage project up to 500 MW" (Exelon)
     nb, lb = list(NOT_LOAD.finditer(near_before)), list(LOAD.finditer(near_before))

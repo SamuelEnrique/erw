@@ -1,4 +1,4 @@
-# Chain 940, Part D: the largest single figure of each stage in each quarter's filings (by date filed), never a sum; from runs\c940\table79 and runs/c925/extract/manifest.csv (filings of 2022 to 2026). Built by runs/c940/partd/first_and_growth.py; no request. Internal.
+# Chain 940, Part D: the largest single figure of each stage in each quarter's filings (by date filed), never a sum; from runs\c940\table80 and runs/c925/extract/manifest.csv (filings of 2022 to 2026). Built by runs/c940/partd/first_and_growth.py; no request. Internal.
 slug,parent,quarter,stage,largest_single_mw,company,filed,form,link,measure_words
 aep,American Electric Power Co Inc,2024Q3,under agreement,15000,American Electric Power Co Inc,2024-07-30,8-K,https://www.sec.gov/Archives/edgar/data/4904/000000490424000080/a2q20248kpressreleaseex991.htm,incremental load by the end of the decade
 aep,American Electric Power Co Inc,2024Q4,under agreement,20000,American Electric Power Co Inc,2024-11-06,8-K,https://www.sec.gov/Archives/edgar/data/4904/000000490424000099/a3q20248kpressreleaseex991.htm,commercial and industrial load additions through the end
@@ -78,7 +78,9 @@ cleco,Cleco Corporate Holdings LLC,2026Q4,under agreement,430,Cleco Power LLC,20
 cms,CMS Energy Corp,2023Q1,not stated,230,CMS Energy Corp,2023-02-02,8-K,https://www.sec.gov/Archives/edgar/data/811156/000110465923009563/tm235219d1_ex99-2.htm,incremental load
 cms,CMS Energy Corp,2024Q1,not stated,360,CMS Energy Corp,2024-02-01,8-K,https://www.sec.gov/Archives/edgar/data/811156/000110465924009113/tm244795d1_ex99-2.htm,incremental load
 cms,CMS Energy Corp,2024Q4,under agreement,1350,CMS Energy Corp,2024-10-31,8-K,https://www.sec.gov/Archives/edgar/data/811156/000110465924112839/tm2427163d1_ex99-2.htm,Contracted Load MW Data Center Manufacturing All Other
+cms,CMS Energy Corp,2025Q1,under agreement,230,CMS Energy Corp,2025-02-06,8-K,https://www.sec.gov/Archives/edgar/data/811156/000110465925009870/tm255658d1_ex99-2.htm,investment jobs Corewell Health M investment jobs Switch
 cms,CMS Energy Corp,2025Q1,not stated,360,Consumers Energy Co - (MI),2025-02-06,8-K,https://www.sec.gov/Archives/edgar/data/811156/000110465925009870/tm255658d1_ex99-1.htm,new load through our economic development efforts
+cms,CMS Energy Corp,2025Q2,under agreement,230,CMS Energy Corp,2025-04-24,8-K,https://www.sec.gov/Archives/edgar/data/811156/000110465925038300/tm2513034d1_ex99-2.htm,investment jobs Corewell Health M investment jobs Switch
 cms,CMS Energy Corp,2025Q3,asked,9000,CMS Energy Corp,2025-07-31,8-K,https://www.sec.gov/Archives/edgar/data/811156/000110465925072445/tm2522139d1_ex99-2.htm,sales growth with upward pressure from growing demand
 cms,CMS Energy Corp,2025Q3,under agreement,1000,Consumers Energy Co - (MI),2025-07-31,8-K,https://www.sec.gov/Archives/edgar/data/811156/000110465925072445/tm2522139d1_ex99-1.htm,load growth in our service territory
 cms,CMS Energy Corp,2025Q4,asked,9000,CMS Energy Corp,2025-10-30,8-K,https://www.sec.gov/Archives/edgar/data/811156/000110465925103975/tm2529773d1_ex99-2.htm,drive diversified growth across Michigan while maintaining affordability
