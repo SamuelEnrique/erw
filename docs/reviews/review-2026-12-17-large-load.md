@@ -37,6 +37,11 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 21:32 UTC
+
+- **C940-335, periods against forms and filing dates (`runs/c940/period_check.py`, `runs/c940/probe_ns/period_check.out`; table137): 812 rows with a dated period, no change.**
+  - Each 10-Q's period is a quarter's end at most 60 days before it was filed, each 10-K's 31 December at most 100 days before, and each 8-K's within 7 days before, but 43. 42 are chain 900's PG&E slide rows, whose period is the date the deck reports for its column ("As of 2/4/2025", or the quarter before that a deck repeats), as the method note says of chain 900's readers. 1 is Fortis's 6-K of 3 November 2026, a quarterly report whose period is 30 September (a "none named" row of Central Hudson).
+
 ## 21:31 UTC
 
 - **C940-334, eye read 118 (table137, seed 94118; `runs/c940/eye118/`), first pass blind: no change.**
