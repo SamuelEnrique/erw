@@ -189,6 +189,13 @@ figure's only. A seventh fresh draw after those: 54 of 60 rows right (each of th
 readers are told of, or mended), and the last 10 sentences that gave no row and no draw had read, all rightly left
 out: every sentence of the extract that gives no row (545 of 957) has now been read by eye.
 
+Then two more fields read whole. The service date of every row that has one (212 distinct; 207 right): a date
+followed only by "to" and the next figure is that figure's, a date after "its peak demand" is the peak's, and a date
+after "passed" is a law's; none of these is a figure's date now. The load kind of every row that names other load
+(43 distinct; 28 right): on the words before a figure, data centers named nearer the figure than other load make it
+the data centers' figure, and other load that an "excludes" leaves out is not the figure's kind. Slide cells that run
+into the next cell's label remain the main source of a wrong kind.
+
 ## What it is not
 
 - **Not a sum.** No figure is added to another: not across utilities, not across stages, not across quarters (Samuel's
