@@ -1636,3 +1636,7 @@ UTC: table60, 997 rows, 758 found again, PASS; sha256 in `runs/c940/table60.sha2
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-43 | `wip/c940-large-load` at e520dc989 or later | The same docs as C940-42 (which this row replaces), now on table60 | chain 925's and 940's 199 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-44 | `wip/c940-large-load` at f21b02d9d or later | The same docs as C940-43 (which this row replaces), with review C940-84 to C940-88 (reads 17 to 20, Part E's North and South Dakota, AF-C940-2 and 5 on table60) and the method note's last two paragraphs; the table is still table60 | chain 925's and 940's 199 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
