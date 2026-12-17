@@ -42,6 +42,11 @@ def main():
     gen = [r for r in t if r["x_reader"].startswith("runs/c925/large_load_rows.py")]
     add("rows of the generic reader", len(gen), "x_reader starts with runs/c925/large_load_rows.py")
     add("rows found again: yes", sum(1 for r in t if r["x_found_again"] == "yes"), "x_found_again == yes")
+    vo = os.path.join(ROOT, tn + ".verify.out")
+    if os.path.exists(vo):
+        m = re.search(r"found again: (\d+); failed: (\d+)", open(vo, encoding="utf-8").read())
+        add("generic reader's rows found again in the kept text", m.group(1) if m else "", f"{tn}.verify.out (verify_rows.py)")
+        add("generic reader's rows not found again", m.group(2) if m else "", f"{tn}.verify.out (verify_rows.py)")
     cov = rows(os.path.join(tdir, "coverage.csv"))
     for k, v in sorted(collections.Counter(c["state"] for c in cov).items()):
         add(f"parents, coverage state {k}", v, "coverage.csv by state")
@@ -66,7 +71,8 @@ def main():
         for fn, what in (("kept_60.csv", "kept rows right"), ("dropped_60.csv", "dropped sentences right")):
             rr = rows(os.path.join(HERE, d, fn))
             if rr and all(r.get("verdict") for r in rr):
-                add(f"{d}: {what}", f"{sum(1 for r in rr if r['verdict'] == 'right')} of {len(rr)}", f"runs/c940/{d}/{fn}, verdict == right")
+                judged = [r for r in rr if r["verdict"] != "not judged"]
+                add(f"{d}: {what}", f"{sum(1 for r in judged if r['verdict'] == 'right')} of {len(judged)}", f"runs/c940/{d}/{fn}, verdict == right, of those judged")
     # Part B
     mf = rows(os.path.join(HERE, "partb", "missed_filings.csv"))
     add("Part B: filings from 2024 not in chain 925's work list", len(mf), "rows of runs/c940/partb/missed_filings.csv")

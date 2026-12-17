@@ -1321,3 +1321,17 @@ on the data machine, from the main checkout with that head merged (no push to ma
 - Since session 24115 the build also takes chain 900's `warehouse/output/analysis_internal/pge_data_center_pipeline.csv`
   when it is there (only on the data machine): PG&E's slides print MW without a unit, which the generic reader cannot
   read. The coverage sheet says "not on this machine" when it is absent.
+
+## Chain 940 (lab-desktop, the large-load dataset finished): one record and one docs row (session 26022, 17 December 2026)
+
+**C925-2 is done (a record, nothing to do).** On the data machine, from the worktree `erw-c940` (branch
+`wip/c940-large-load`), under `lock.py run` from 10:16:50 to 10:16:55 UTC (the lock was free and released after):
+`runs/c940/write_internal.sh` built the table, found every generic row again in the kept text (827, none failed),
+validated it (PASS, 0 errors, 0 warnings) and copied the one file to
+`warehouse/output/analysis_internal/large_load_utility_filings.csv` (1,066 rows; sha256 in `runs/c940/table14.sha256`).
+Internal: ignored by git, outside coverage (`build_coverage.py` reads only `warehouse/output/*.csv`), the live set and
+every release; no page reads it. Nothing else under `warehouse/` was written; the main checkout's git status is as before.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-1 | `wip/c940-large-load` at the head this row names in its commit (3db961ee9 or later) | Docs only, for after the freeze: `docs/reviews/review-2026-12-17-large-load.md`, `docs/state/c940/` (coverage sheet, Part B notes, Part D, E and F sheets, the second count), `docs/state/progress_c940.md`, the method draft `docs/state/c925/method_large_load_utility_filings_draft.md`, rows AF-C940-1 to 5 of `docs/state/after_freeze.md`. Not `runs/`, not `tests/` (the tests read `runs/c925/`, which main does not hold) | chain 925's and 940's 105 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |

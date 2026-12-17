@@ -1,0 +1,88 @@
+                                    1066  table rows
+                                     428  table rows, status asked
+                                      64  table rows, status in study
+                                     331  table rows, status under agreement
+                                      18  table rows, status in service
+                                     207  table rows, status not stated
+                                      18  table rows, status none named
+                                      65  utilities named in rows with a figure
+                                      33  parents with rows
+                                      30  rows filed 2022 or 2023
+                                    1018  rows filed 2024 to 2026
+                                     845  rows of the generic reader
+                                    1047  rows found again: yes
+                                     827  generic reader's rows found again in the kept text
+                                       0  generic reader's rows not found again
+                                      18  parents, coverage state none named
+                                       1  parents, coverage state not read
+                                      33  parents, coverage state rows
+                                       0  parents with quarters listed and not read
+                                    3910  documents read
+                                    1576  figures not taken
+7600 MW, filed 2026-05-05, Duke Energy Corp  Duke Energy Corp: asked
+                                    none  Duke Energy Corp: in study
+                                    none  Duke Energy Corp: under agreement
+                                    none  Duke Energy Corp: in service
+                                    none  Duke Energy Corp: not stated
+      23000 MW, filed 2026-10-30, Exelon  Exelon Corp: asked
+      16000 MW, filed 2025-07-31, Exelon  Exelon Corp: in study
+1000 MW, filed 2026-07-30, Commonwealth Edison Co  Exelon Corp: under agreement
+                                    none  Exelon Corp: in service
+      11000 MW, filed 2026-10-30, Exelon  Exelon Corp: not stated
+                                    none  Southern Co: asked
+                                    none  Southern Co: in study
+ 20000 MW, filed 2026-11-05, Southern Co  Southern Co: under agreement
+                                    none  Southern Co: in service
+                                    none  Southern Co: not stated
+                                39 of 60  eye: kept rows right
+                                54 of 60  eye: dropped sentences right
+                                36 of 60  eye2: kept rows right
+                                59 of 60  eye2: dropped sentences right
+                                36 of 60  eye3: kept rows right
+                                56 of 60  eye3: dropped sentences right
+                                27 of 60  eye4: kept rows right
+                                60 of 60  eye4: dropped sentences right
+                                46 of 60  eye5: kept rows right
+                                59 of 60  eye5: dropped sentences right
+                                50 of 60  eye6: kept rows right
+                                56 of 59  eye6: dropped sentences right
+                                     563  Part B: filings from 2024 not in chain 925's work list
+                                     555  Part B: second work list, the parents, kind event
+                                       8  Part B: second work list, the parents, kind periodic
+                                       3  Part B: second work list, Fortis for Central Hudson, kind event
+                                      20  Part B: second work list, Fortis for Central Hudson, kind fd
+                                       3  Part B: second work list, Fortis for Central Hudson, kind periodic
+                                    1335  Part B: requests to the SEC
+                                    1066  Part D: filings of 2022 and 2023 listed
+                                      51  Part D: parents with filings listed
+                                    1877  Part D: requests to the SEC
+                                      44  Part D: parents whose first filing naming data centers or large load is of 2022
+                                       1  Part D: parents whose first filing naming data centers or large load is of 2023
+                                       5  Part D: parents whose first filing naming data centers or large load is of 2024
+                                       6  Part D: parents whose first figure is of 2022
+                                       2  Part D: parents whose first figure is of 2023
+                                       8  Part D: parents whose first figure is of 2024
+                                      13  Part D: parents whose first figure is of 2025
+                                       4  Part D: parents whose first figure is of 2026
+                                       5  Part E: commissions, not read
+                                       5  Part E: commissions, read
+                                       1  Part E: commissions, read from held rows
+                                      61  Part E: commission figures
+                                       1  Part E: commission figures, CA
+                                      16  Part E: commission figures, GA
+                                       5  Part E: commission figures, NY
+                                       6  Part E: commission figures, PA
+                                      33  Part E: commission figures, TX
+                                      15  Part E: beside the SEC table, another figure
+                                      46  Part E: beside the SEC table, no SEC figure of this stage
+                                     262  Part F: checks
+                                      26  Part F: EIA-861 2025 retail sales, no
+                                      82  Part F: EIA-861 2025 retail sales, not set beside
+                                      18  Part F: EIA-861 2025 retail sales, yes
+                                       1  Part F: ERCOT approved to energize, disagrees
+                                       8  Part F: ERCOT large load, no like figure
+                                       1  Part F: Oncor LC&I queue, agrees
+                                      78  Part F: datacenter tracker, agrees
+                                      42  Part F: datacenter tracker, not set beside
+                                       6  Part F: datacenter tracker, the tracker holds none in the state
+                                     105  tests passed (chain 925's and 940's)

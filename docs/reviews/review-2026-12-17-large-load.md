@@ -1,0 +1,76 @@
+# The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
+
+1. **Rows:** 1,066 in `large_load_utility_filings` (1,048 figures and 18 "none named"; asked 428, in study 64, under agreement 331, in service 18, not stated 207), from SEC filings of 2022 to 2026. Written internal under the data lock at 10:16 UTC; validator PASS; all 827 of the generic reader's rows were found again in the filing's text.
+2. **Utilities:** 52 parents on the list. 33 have rows (65 companies named), 18 name no data-center or large load with a figure, and 1 was not read.
+3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
+   - **Duke:** asked 7,600 (5 May 2026); its SEC filings give no other stage.
+   - **Exelon:** asked 23,000 (30 October 2026); in study 16,000 (31 July 2025); under agreement 1,000 (ComEd, 30 July 2026); not stated 11,000, "high probability load" (30 October 2026).
+   - **Southern:** under agreement 20,000 (10-Q, 5 November 2026); no other stage.
+4. **Could not be read:**
+   - El Paso Electric files nothing with the SEC from 2024.
+   - Five commissions: Ohio (its robots file names ClaudeBot), Illinois (all agents), Kentucky (Python clients), Florida (no robots file, script pages) and Michigan (refuses this client).
+   - New Jersey's document search refused its one form post.
+   - Figures inside charts and images.
+5. **Waits for you** (each default holds after 24 hours):
+   - (Q1) May the table leave internal for the Datacenters page's grid view after the freeze (AF-C940-1 to 5)? Default: it stays internal.
+   - (Q2) Duke files almost none of its data-center figures with the SEC (one figure in 93 documents). Should Duke's own investor site be read, as a new source with its license read first? Default: no, SEC filings only.
+   - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
+
+Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 10:20 UTC
+
+- **C940-12, landing row:** one row for chain 900 in the landing file, on this branch: C925-2 is done, and the docs (this page, `docs/state/c940/`, the method draft, the after-freeze rows) may land after the freeze. No code lands.
+- **C940-11, the table written:** `warehouse/output/analysis_internal/large_load_utility_filings.csv` on the data machine, by `runs/c940/write_internal.sh` under `lock.py run` (10:16:50 to 10:16:55 UTC). The steps were build, found again, validate, then one copy. The sha256 is in `runs/c940/table14.sha256`. Nothing else under `warehouse/` was written. The main checkout's git status is unchanged.
+- **C940-10, mend 14:** from reading every 2022 and 2023 row by eye. Five things were taken for load and are not:
+  - generation bought for a data center (PNM's solar for Meta);
+  - storage, and demand-side resources (CMS);
+  - a facility's commercial operation;
+  - size rules: Idaho Power's 20 MW special-contract rule, and APS's "projects (over 25 MW)".
+  
+  48 rows went, all of them wrong. PNM (TXNM) now names none: its figures are all generation. 3 tests.
+- **C940-9, table13:** 1,066 rows; 33 parents with rows, 18 none named, 1 not read; validator PASS.
+- **C940-8, Part D, back in time:** 1,066 filings of 2022 and 2023 (51 parents) fetched: 1,877 requests in 869 s, none refused.
+  - The first figure the reader takes as load is from 2022 for 6 parents, 2023 for 2, 2024 for 8, 2025 for 13 and 2026 for 4 (`docs/state/c940/part_d_first.csv`).
+  - The 2022 ones are small or of another kind: APS's forecast of 640 MW of data-center capacity needs by 2035, Otter Tail's 100 MW new customer, ALLETE's 10 MW customer, Idaho Power's 2,000 MW of crypto-mining interest and AES's 2 GW (generation; see Known limits). Black Hills's 75 MW crypto-mining option is from August 2022.
+  - The "first named" column uses the filter's wide words (large customers, new load), so it says little: 44 parents show it in 2022.
+  - Quarter by quarter (`part_d_by_quarter.csv`), by the quarter filed, each stage's largest single figure, never added. For example, Southern's Large Load Contracts: 8,000 MW (2025 Q4), 9,000, 11,000, 16,000, 20,000 (2026 Q4). The largest figure of a stage can change measure from quarter to quarter (Sempra's asked figure is sometimes Oncor's whole queue, sometimes its data-center part), so each line is read with its measure words.
+- **C940-7, eye read 6** (fresh draw, seed 9406): kept rows 50 of 60 right (56 are load), dropped sentences 56 of 59 right (one, fetched after the build, not judged).
+  - Mend 13 came from it: "load commitments" is under agreement; "contracted peak demand" is load; "a pipeline exceeding 1 GW" is a pipeline; equipment, an acquisition of capacity and a PPA backlog are not load; a date past a slide's bullet is the next bullet's. 8 tests.
+- **C940-6, Part G:** five rows in `docs/state/after_freeze.md` (AF-C940-1 to 5), no site file.
+  - The grid view would show each utility's latest filing's largest single figure per stage, with its link, under the grid its EIA-861 balancing authority maps to.
+  - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
+  - Check keys, and the method link.
+- **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 262 checks, facts and links only):
+  - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
+  - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
+  - EIA-861: 18 figures not yet served exceed the company's 2025 retail sales run every hour of the year; 26 do not.
+  - The datacenter tracker holds facilities in the state for 78 figures, and none for 6.
+
+## 10:02 UTC
+
+- **C940-3, Part E, the commissions:**
+  - Read first: robots and terms of 11 commissions (`docs/state/c940/part_e_sites.csv`). Five are not read (point 4).
+  - In their places, by MW: New York, California, New Jersey and Georgia.
+  - 61 commission figures: TX 33, GA 16, PA 6, NY 5, CA 1 (`part_e_commission_facts.csv`). Beside the SEC table, 15 are another figure for the same company and stage, and 46 have no SEC figure of that stage.
+- **C940-2, Part B, the holes:**
+  - The SEC's bulk file lists 563 filings from 2024 that chain 925's list did not hold: 555 Item 8.01 8-Ks and 8 amendments, mostly debt.
+  - Central Hudson files nothing from 2024, so Fortis's 40-Fs and 6-Ks were read for it; a figure counts only where Central Hudson is named, and none is. Central Hudson is "none named".
+  - 589 filings fetched (1,335 requests, none refused); they gave 8 rows.
+  - No quarter listed for a parent is left unread.
+  - Each parent with no rows has a note on the coverage sheet (`docs/state/c940/coverage_large_load_utility_filings.csv`).
+
+## 09:39 UTC
+
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests pass now).
+  - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59.
+  - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
+  - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
+
+## Known limits
+
+- Slides whose text runs together can give a figure another bullet's stage (eye read 6: Sempra's 26 GW by 2040, Oncor's 15 GW chart). The row keeps its address.
+- AES's 2022 "2 GW of other innovative structures with various customers" is generation sold, taken as load.
+- A figure with no stage of its own can take one from the sentence before, and its row says so. Black Hills's "600 MW by 2030" in its plan reads as asked, from "pipeline" the sentence before.
+- Each company names its own measure; a class is a reading of words, not a common definition.
