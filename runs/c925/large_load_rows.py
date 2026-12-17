@@ -382,6 +382,12 @@ def is_load(words, before, after, prev=False):
         return False, "what transmission can carry, not load"  # session 26023 (inherit_read I47, I49; eye8 K33)
     if re.search(r"\bpeak (?:hourly )?(?:load|demand) record (?:of|at)\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
         return False, "a peak, not large load"  # session 26023 (inherit_read I44, I48): "peak demand record of 85 GW"
+    if re.search(r"\brecord (?:of|at)\s*(?:approximately\s+|about\s+|~\s*)?$|\bpeak (?:load|demand)\b[^.;]{0,30}\bto\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
+        return False, "a peak, not large load"  # session 26023 (whose_read W13, W21, W22: a record; "peak load to quadruple to")
+    if re.search(r"\bERCOT\b[^.;]{0,40}\bload increasing to\b[^.;]{0,20}$", before):
+        return False, "another body's forecast, not the company's load"  # session 26023 (W15, W17)
+    if re.search(r"\b(?:double|triple|quadruple)\b[^.;]{0,10}\bthe current\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
+        return False, "an earlier value the filing compares with"  # session 26023 (W14: "nearly double the current 24 GW")
     if REACH.search(before):  # "generation additions ... capable of supporting about 2.4 GW of this demand" (K16)
         return False, "what generation can serve, not load"
     if SENSITIVITY.match(after) or re.search(r"\b(?:benefits?|savings?|reductions?)\b[^.;]{0,80}\bassociated with (?:connecting|adding|serving)\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
@@ -597,6 +603,8 @@ def rows_of(rec, ops, ul, par):
             judged[i] = (True, "", ("(a total; the parts given beside it are rows of their own) " + judged[i][2][0], judged[i][2][1]))
         if judged[i][0] and judged[i + 1][1].startswith("not load") and re.fullmatch(r"\s*(?:\([^)]{0,8}\)\s*)?(?:to|-|\u2013)\s*", gap):
             judged[i] = (False, judged[i + 1][1], judged[i][2])
+    if re.search(r"\bUpdate to ERCOT Load Forecast\b", s):  # session 26023 (whose_read W13 to W17): a slide of ERCOT's figures
+        judged = [(False, "another body's forecast, not the company's load", w) for (_, _, w) in judged]
     taken = [i for i, (ok, _, _) in enumerate(judged) if ok]
     spans = []  # session 26023: each row's figure, for the growth pairs below
     for i, m in enumerate(figs):

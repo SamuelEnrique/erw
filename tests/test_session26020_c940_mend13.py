@@ -230,5 +230,20 @@ class TestMendTwentyFour(unittest.TestCase):  # session 26023, slide rows in stu
         self.assertTrue(sk["10 gigawatts"].startswith("a sensitivity"))
 
 
+class TestMendTwentyFive(unittest.TestCase):  # session 26023, rows marked another body's (runs/c940/whose_read.out)
+    def test_a_record_is_a_peak(self):  # Sempra's 10-K of 25 February 2025 (W22)
+        r, _ = read(find("sempra", "compared to the current record of 85,508 MW", filed="2025-02-25"))
+        self.assertNotIn("85,508", r)
+
+    def test_a_peak_load_to_quadruple_to_is_a_peak(self):  # Sempra's slides of 6 November 2024 (W21)
+        r, _ = read(find("sempra", "Permian Basin peak load to quadruple to 26.4 GW", filed="2024-11-06"))
+        self.assertNotIn("26.4", r)
+
+    def test_a_slide_of_ercots_forecast_holds_no_company_load(self):  # Sempra's slides of 7 May 2024 (W13 to W17)
+        r, sk = read(find("sempra", "Update to ERCOT Load Forecast", filed="2024-05-07"))
+        self.assertEqual(r, {})
+        self.assertIn("another body's forecast, not the company's load", sk.values())
+
+
 if __name__ == "__main__":
     unittest.main()
