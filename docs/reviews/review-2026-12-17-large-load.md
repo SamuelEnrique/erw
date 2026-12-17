@@ -36,6 +36,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:24 UTC
+
+- **C940-257, service years again on the written table124 (`runs/c940/service_year_check.py`); no change.** 333 rows with date words: 330 take the year their words give. The same 3 as C940-196 do not: FirstEnergy's "beyond 2029F" (2 rows, an open end) and Oncor's "in 2023" of 2 April 2024 (a Known limit). 646 rows give no date.
+
 ## 18:23 UTC
 
 - **C940-256, mend 124: the table's header says when the documents were fetched; table124 written.** Rule 5 asks each file's header for the source and when it was retrieved. The header's "Retrieved:" line gave the time the table was built (18:16 UTC on table123), not the fetch.
