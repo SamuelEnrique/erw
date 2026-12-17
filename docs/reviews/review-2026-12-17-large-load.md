@@ -38,6 +38,10 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 17:18 UTC
 
+- **C940-218, every figure left out as a repeat in its document has a kept row (`runs/c940/repeat_kept.py`, table117): 154 of 154; no change.** For each, a row of the same slug and document with the same value in MW is in the table ("1.0 GW" beside a row of "1 GW", "one gigawatt", "3.2 GW" beside "3,200 MW"). A repeat whose kept copy a later rule had dropped would show here; none does. Whether the kept copy is the better-worded one is another matter: AES's 900 MW of 31 October 2024 is now kept as its sub-bullet (C940-207), with the same value and stage.
+
+## 17:18 UTC
+
 - **C940-217, every figure left out as a threshold (`runs/c940/threshold_read.py`, table117): 219 figures, 79 distinct; all rightly left out; no change.** C940-125 had read only the 10 in sentences that also gave rows.
   - Tariff and rule thresholds of 1 MW (OG&E's one megawatt exception) to 500 MW (WEC's very large customer tariff): AEP's tariff table (25 to 200 MW by state), Alliant, Ameren, Berkshire Hathaway Energy, Black Hills (13 MW), CMS, Dominion, Duke, Evergy, Exelon, FirstEnergy, Idaho Power (20 MW special contracts; crypto mining under 20 MW), NextEra, NorthWestern (5 and 49 MW), OG&E, Pinnacle West (over 25 MW), Portland, Southern, TXNM and Xcel.
   - Study and queue thresholds: FirstEnergy's "Large load studies > 500MW", Oncor's "requests over 100MW" and "each seeking 100 megawatts or more", ERCOT's "loads of 75 MW or greater", CenterPoint's "(<75MW)".
