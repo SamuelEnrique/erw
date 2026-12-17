@@ -262,8 +262,12 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 - 00:20 to 00:23 UTC. Round Y55 tallied (`round_y55.md`): valid (Thanksgiving R4 3/3, the negative control 0); none survives R0, none meets the trade rule; nothing kept. Closest T6 (q1100, energy jobs: every professional stopped in two draws or more, one pass-on) and T8 (q1087, batteries: every investor stopped and passed it on, one engineer). The readers were right on five counts (`faults_y55.py`): motor vehicles are 58.3% of the jobs lost (0.62% without them); Britain's own gas covered 64.0% of spring's demand but 48.8% of 2025's; Austria's solar 16.3% of January to July's use but 14.7% of 2025's; the refineries tied 2018 on 3.0% less capacity; the post misdescribed the grids' population-weighted temperature.
 
+- 00:24 to 00:27 UTC. Landing row C920-27 appended on the branch (`96ae29525`, head `edeb65018`: Parts BA to BE, rounds Y51 to Y55, Y45 and Y46 specs; origin/main `8e0bd09d6` merged cleanly; tree-walking tests 937 pass, the same five fail); chain 900 told by message.
+
+- 00:28 to 00:50 UTC. Part BF (q1101 to q1120): questions committed before any table was opened (`c5b680218`); route 2 (`de8e1867d`); route 1 (`556f21cf5`, 390 figures, 0 differ); both routes extended for the posts (`643d4d5ea`, 423 figures, 0 differ); q1101 mended before any reader (`daf80af22`: GFZ's 8.667 is Kp 9-, not 8+). Reprints 0 bad; held_public nothing new. Refused as asked: q1116, q1118, q1120; in part: EIA-860's 2025 lists, LBNL to 2024. Faults found first (`runs/c920/faults_bf1.py`): Moldova's supply moved from one row to another in 2025 (q1119 not sent); q1111 repeats q173 (Whiting). Round Y56 registered (`12bd9fa3a`, check_batch56 10 checks 0 differ); nine readers launched at 00:46.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
-- Part BF (q1101 to q1120), then round Y56.
-- Landing row C920-27 on the branch, then a note to chain 900.
+- Round Y56: tally when the nine readers return, check every fault they name, then `round_y56.md` and candidates.md.
+- Part BG (q1121 to q1140), then round Y57.
