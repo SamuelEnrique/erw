@@ -276,7 +276,8 @@ def stage_of(before, after, s, ctx, pos=None, others=(), prev_fig=False, next_fi
         return inherit[0], inherit[1], ("the sentence before" if inherit[2] == "the sentence before" else "the figure before it")
     hits = [(mm.start(), cls, mm.group(0)) for cls, p in STAGES if cls not in exclude for mm in p.finditer(s) if not negated(s, mm)
             # session 24113: stage words nearer another figure of the sentence are that figure's, not this one's
-            and (pos is None or all(abs(mm.start() - pos) < abs(mm.start() - o) for o in others))
+            and (pos is None or all(abs(mm.start() - pos) < abs(mm.start() - o)
+                                  or any(min(mm.start(), o) < f < max(mm.start(), o) for f in fb) for o in others))  # session 26013
             and not (pos is not None and cut_b and mm.start() < pos - len(before) + cut_b[-1])  # session 26010
             and (pos is None or (abs(mm.start() - pos) <= 250  # session 26002; and not across a footnote's marker (26005)
                                  and not any(min(mm.start(), pos) < f.start() < max(mm.start(), pos) for f in FOOTNOTE.finditer(s))

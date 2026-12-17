@@ -66,6 +66,10 @@ class TestPartBMends(unittest.TestCase):  # sessions 26011 and 26012
         _, s = read(find("firstenergy", "by 2050 initiative to support the next generation of the WV economy", filed="2026-07-28"))
         self.assertTrue(s["50 GW"].startswith("not load"))
 
+    def test_stage_words_not_claimed_across_a_figure_bullet(self):  # FirstEnergy's EEI slides of 8 November 2024
+        r, _ = read(find("firstenergy", "42 large load studies >500MW in 2024 estimated at +30,000MW", filed="2024-11-08"))
+        self.assertEqual((r["30,000"]["status"], r["30,000"]["x_stage_words"]), ("in study", "studies"))
+
     def test_fortis_figure_is_central_hudsons_only_when_named(self):
         rec = dict(slug="cenhud", form="6-K", accession="x", filed="2026-11-03", period="2026-09-30",
                    doc_url="https://www.sec.gov/Archives/edgar/data/1666175/x/ex.htm",
