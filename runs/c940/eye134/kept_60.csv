@@ -1,0 +1,61 @@
+n,verdict,note
+1,right,
+2,known limits,"AES Indiana's 390 MW, listed (C940-317) (first pass: right)"
+3,right,
+4,right,
+5,right,
+6,right,
+7,right,
+8,known limits,no state named
+9,right,
+10,right,
+11,known limits,WEC I-94 2.6 GW (C940-323)
+12,right,
+13,right,already energized load is in service; seven reads agree (first pass: known limits)
+14,right,
+15,right,
+16,known limits,"WEC's Microsoft 500 MW, a company named without data center (listed) (first pass: right)"
+17,right,
+18,right,
+19,right,
+20,right,"Letter of Intent reads asked, outside Q4; four reads agree (first pass: not sure)"
+21,right,
+22,known limits,no state given; five reads agree (first pass: right)
+23,known limits,"Batch Zero classes (C940-316, listed) (first pass: right)"
+24,not sure,Q6
+25,right,
+26,right,
+27,right,
+28,known limits,"Vantage, no state"
+29,right,
+30,not sure,Q4
+31,right,
+32,known limits,"CMS's chart, values with no label"
+33,right,
+34,right,
+35,right,
+36,not sure,Q4
+37,right,
+38,right,
+39,right,
+40,right,
+41,known limits,NorthWestern slide naming no state
+42,right,
+43,right,
+44,right,
+45,right,
+46,right,
+47,right,
+48,right,
+49,right,
+50,right,
+51,right,
+52,not sure,Q4
+53,right,
+54,known limits,"CenterPoint's Houston figures, no state (C940-315, listed) (first pass: right)"
+55,not sure,Q4
+56,known limits,a slide naming no state (listed) (first pass: right)
+57,right,
+58,right,
+59,right,
+60,right,

@@ -1,4 +1,4 @@
-dropped sentences drawn and read: 607; reads 6256; settled {'right': 568, 'mended': 17, 'a row now': 10, 'known limits': 12}
+dropped sentences drawn and read: 607; reads 6316; settled {'right': 568, 'mended': 17, 'a row now': 10, 'known limits': 12}
   131cff06d546b8d2 aes 2024-08-01 -> mended | the newest read (eye), wrong; the sentence gives a row on table138 | eye:wrong
   471a078768dd49bc aes 2024-10-31 -> a row now | the newest read (eye57), right on an earlier table; the sentence gives a row on table138, read with the kept r | eye57:right
   ce8b5ac6e36494b6 alliant 2025-05-09 -> mended | the newest read (eye3), wrong; the sentence gives a row on table138 | eye3:wrong
@@ -38,6 +38,6 @@ dropped sentences drawn and read: 607; reads 6256; settled {'right': 568, 'mende
   277e95aaf262c1ab pge 2026-10-22 -> a row now | the newest read (eye42), right on an earlier table; the sentence gives a row on table138, read with the kept r | eye3:right; eye25:right; eye33:right; eye36:right; eye42:right
   5aaf6486174e2bef pinnacle 2022-11-10 -> mended | the newest read (eye6), not judged; the sentence gives a row on table138 | eye6:not judged
   ca8c3a353bc41a26 ppl 2026-11-06 -> mended | the newest read (eye10), wrong; the sentence gives a row on table138 | eye4:right; eye10:wrong
-  2839572435729aa4 pseg 2025-08-05 -> known limits | settled by hand: listed: PSE&G's slides of 5 August 2025 run two columns together, so the 9,400 MW is dropped  | eye:wrong; eye9:right; eye44:right; eye47:right; eye60:right; eye71:right; eye81:right; eye96:known limits; eye99:right
+  2839572435729aa4 pseg 2025-08-05 -> known limits | settled by hand: listed: PSE&G's slides of 5 August 2025 run two columns together, so the 9,400 MW is dropped  | eye:wrong; eye9:right; eye44:right; eye47:right; eye60:right; eye71:right; eye81:right; eye96:known limits; eye99:right; eye134:known limits
   2a2bfb192bd8a73b pseg 2025-08-05 -> mended | the newest read (eye), wrong; the sentence gives a row on table138 | eye:wrong
   fd4e38c37f7b7fd9 wec 2026-02-20 -> mended | the newest read (eye), wrong; the sentence gives a row on table138 | eye:wrong
