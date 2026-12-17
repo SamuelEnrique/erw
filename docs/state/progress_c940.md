@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 22:23 UTC: landing row C940-78 (reviews C940-353 to C940-361) requested; 358 chain tests and 137 landing-file tests pass (2 skipped). If this window stops here: table138 is written; landing rows C940-70 to C940-78 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94136, closed by close_eye.py) on table138.
 - 22:22 UTC: C940-361: eye read 135, kept 60/60, dropped 58/60, both blind; C940-360's Fortis line corrected (TEP 3, ITC 6). If this window stops here: table138 is written; landing rows C940-70 to C940-77 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94136, closed by close_eye.py) on table138.
 - 22:20 UTC: C940-360: settled Known-limits rows against the section; CMS's charts entry widened. If this window stops here: table138 is written; landing rows C940-70 to C940-77 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94135, closed by close_eye.py) on table138.
 - 22:18 UTC: C940-359: verdict_likes.py, the word-matched probe kept as a script; 9 groups, all explained. If this window stops here: table138 is written; landing rows C940-70 to C940-77 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94135, closed by close_eye.py) on table138.
