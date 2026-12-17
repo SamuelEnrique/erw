@@ -272,8 +272,10 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 - 01:12 to 01:17 UTC. Round Y57 tallied (`round_y57.md`): valid (Thanksgiving R4 3/3, the negative control 0); none survives R0; two kept for the trade after their faults were checked: Y50 (q1124, Texas's batteries drew 10.1 GW in the hour from 9 am on 16 August 2026; the most net charging in an hour rose from 6.1 GW in February), Y51 (q1125, a day ahead they bought 20% of the 6.11 TWh they drew and sold 35% of the 4.97 TWh they gave back, 1 February to 27 August; the readers' efficiency fault was right and the real-time figures replace the ratio). Found by a reader: Sweden's nuclear made the least since 2000 (26.9 TWh, January to August). Both routes extended (657 figures, 0 differ).
 
+- 01:17 to 01:40 UTC. Specs of Y50 and Y51 (`build_specs_bg.py`, 232 checks, 0 differ): battcharge_month_bars, battcharge_week_run, battdam_share_bars, battdam_month_bars; route rows added for them (878 figures, 0 differ). Render gate: DATALOCK.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
 - Specs for Y47 to Y49 (`build_specs_bf.py`: psh_status_bars, psh_state_map, battdur_pairs, battdur_map, nygas_share_bars, nygas_map), checked against the tables; renders only at render_gate exit 0.
-- Specs of Y50 and Y51 (`build_specs_bg.py`); then Part BH (q1141 to q1160) and round Y58.
+- Part BH (q1141 to q1160), questions before any table, then both routes and round Y58.

@@ -3140,7 +3140,7 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y57.md`. The round is 
   - The disclosure is 60 days late, so the span ends in August.
   - Net output: in the record hours charging and discharging hardly overlap, but in other hours they can.
   - The fleet grew through the span.
-- **Two charts:**
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bg.py`):
   - `battcharge_month_bars`: the most net charging in one hour of each month, February to August 2026; the axis from 0.
   - `battcharge_week_run`: the fleet's net output each hour from 16 to 23 August 2026, charging below zero, both record hours marked.
   - No map: one grid.
@@ -3163,9 +3163,9 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y57.md`. The round is 
   - A day-ahead award is a financial commitment settled again in real time, not a separate delivery.
   - Real-time energy is each resource's net output in its hours below or above zero.
   - Ancillary services are not counted.
-- **Two charts:**
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bg.py`, 232 checks, 0 differ):
   - `battdam_share_bars`: two pairs of bars, drawn and bought a day ahead, given and sold a day ahead; the axis from 0.
-  - `battdam_month_bars`: month by month, the day-ahead purchases against the real-time charging, February to August 2026.
+  - `battdam_month_bars`: month by month, the share of the energy drawn to charge that was bought a day ahead, February to August 2026 (15% to 24%); the axis from 0 to 100%.
   - No map: one grid.
 - **Dead in Part BG.**
   - **Failed the panel:**
