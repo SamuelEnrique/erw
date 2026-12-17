@@ -1,5 +1,5 @@
 # Chain 920, q1187: How much electricity did utilities' efficiency programs save in 2025, against 2015, and what did each MWh saved cost?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
 # Careful: EIA-861's energy efficiency file, every sector: the year's incremental savings (the new programs' first-year savings, MWh) and the same programs' savings over their life; the year's cost is customer incentives plus other costs, dollars as paid; EIA's state adjustments left out. Cost a MWh is given both ways. 2024's costs are far above the years around it, as reported.
 # eia861_energy_efficiency: Retrieved: 20261023T042716Z (UTC) by warehouse/connectors/eia861_efficiency.py (the zips as saved by earlier runs)
 # eia861_energy_efficiency: Source: eia:eia861:energy_efficiency U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Energy_Efficiency_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

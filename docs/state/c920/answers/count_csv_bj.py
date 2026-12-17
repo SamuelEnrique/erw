@@ -26,7 +26,8 @@ By rule:
   to 2024 (2025 holds the extraction loss only), so the newest year is 2024, answered in part.
 - q1193: EIA's US coal production by mine type: surface, underground and refuse recovery (all ranks).
 - q1194: refused by name: Berkeley Lab's O&M cost points are not in the table (no project, no date).
-- q1195: EIA's US pipeline and distribution use of natural gas (MMcf), 2001 to 2025; beside it the gas delivered to consumers.
+- q1195: EIA's US pipeline and distribution use of natural gas (MMcf), 2001 to 2025; beside it the gas delivered to consumers, and
+  (after round Y60's readers named the exports left out) the US dry production from EIA's supply and disposition table.
 - q1196: the World Bank's access to electricity, % of people, each economy; no aggregates and no population are held, so
   the world's share is refused by name; counts of economies and each economy's gain in points.
 - q1197: Eurostat's net solar photovoltaic capacity (RA420, net_capacity), the 27 EU countries and EU27_2020; additions are
@@ -342,6 +343,11 @@ def q1195():
         put("q1195", f"pipeline_mmcf_{y}", p[y]); put("q1195", f"pipeline_over_delivered_pct_{y}", 100 * p[y] / t[y])
     put("q1195", "change_pct", pct(p["2025"], p["2015"])); put("q1195", "max_year", top(p)); put("q1195", "min_year", top(p, False))
     put("q1195", "years", len(p)); put("q1195", "delivered_2025", t["2025"])
+    dp = {r["ts_utc"][:4]: float(r["value"]) for r in rows("eia_gas_balance_annual") if r["entity"] == "eia_gas_balance:FPD:NUS"}
+    for y in sorted(p):
+        if y in dp:
+            put("q1195", f"pipeline_over_production_pct_{y}", 100 * p[y] / dp[y])
+    put("q1195", "production_2015", dp["2015"]); put("q1195", "production_2025", dp["2025"]); put("q1195", "production_change_pct", pct(dp["2025"], dp["2015"]))
 
 
 # ---------------- BJ4. Abroad

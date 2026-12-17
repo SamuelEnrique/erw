@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T02:16:40Z",
+ "built": "2026-12-17T02:21:31Z",
  "tables": {
   "noaa_grid_weather_hourly": [
    "# Retrieved: 20261215T045043Z (UTC) by warehouse/connectors/noaa_grid_weather.py",
@@ -76,6 +76,11 @@
    "# Retrieved: 20261024T010033Z (UTC) by warehouse/connectors/eia_gas_other_uses_state.py; 0 requests of 15",
    "# Source: eia:natural-gas/cons/sum:annual U.S. Energy Information Administration, Natural Gas Annual, consumption by end use and state (API v2, route natural-gas/cons/sum), https://www.eia.gov/naturalgas/annual/",
    "# File holds 3838 rows, one snapshot; the previous file held 3838 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_gas_balance_annual": [
+   "# Retrieved: 20261021T232138Z (UTC) by warehouse/connectors/eia_gas_balance.py; 0 requests of 16",
+   "# Source: eia:natural-gas/sum/snd U.S. Energy Information Administration, Natural Gas Annual, supply and disposition (API v2, route natural-gas/sum/snd), https://www.eia.gov/naturalgas/annual/",
+   "# File holds 11274 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
   ],
   "wb_electricity_access_annual": [
    "# Retrieved: 20261023T234520Z (UTC) by warehouse/connectors/wb_wdi_electricity.py",
@@ -1372,13 +1377,42 @@
     "max_year": "2025",
     "min_year": "2004",
     "years": 25,
-    "delivered_2025": 30181736.0
+    "delivered_2025": 30181736.0,
+    "pipeline_over_production_pct_2001": 3.1859405165425856,
+    "pipeline_over_production_pct_2002": 3.5234967762741216,
+    "pipeline_over_production_pct_2003": 3.0970528433999993,
+    "pipeline_over_production_pct_2004": 3.045507609075864,
+    "pipeline_over_production_pct_2005": 3.2354939154924396,
+    "pipeline_over_production_pct_2006": 3.157292862661087,
+    "pipeline_over_production_pct_2007": 3.225179909961712,
+    "pipeline_over_production_pct_2008": 3.2142903560475076,
+    "pipeline_over_production_pct_2009": 3.2495090393871098,
+    "pipeline_over_production_pct_2010": 3.1625989473297538,
+    "pipeline_over_production_pct_2011": 3.0031771628869404,
+    "pipeline_over_production_pct_2012": 3.040743609295549,
+    "pipeline_over_production_pct_2013": 3.4416153701781202,
+    "pipeline_over_production_pct_2014": 2.704367254734091,
+    "pipeline_over_production_pct_2015": 2.50571392468482,
+    "pipeline_over_production_pct_2016": 2.5824647644611947,
+    "pipeline_over_production_pct_2017": 2.6409422213125446,
+    "pipeline_over_production_pct_2018": 2.848271903993576,
+    "pipeline_over_production_pct_2019": 3.0033168214503894,
+    "pipeline_over_production_pct_2020": 3.017822918601742,
+    "pipeline_over_production_pct_2021": 3.2768483185109356,
+    "pipeline_over_production_pct_2022": 3.4541552983314663,
+    "pipeline_over_production_pct_2023": 3.315575474820515,
+    "pipeline_over_production_pct_2024": 3.386911430003676,
+    "pipeline_over_production_pct_2025": 3.297436240860121,
+    "production_2015": 27065460.0,
+    "production_2025": 39287583.0,
+    "production_change_pct": 45.15764003272067
    },
    "spec": [],
    "tables": [
-    "eia_gas_other_uses_state_annual"
+    "eia_gas_other_uses_state_annual",
+    "eia_gas_balance_annual"
    ],
-   "careful": "EIA's natural gas consumption by end use: pipeline and distribution use, the US, MMcf (the gas burned in compressors to move gas, and used in distribution), 2001 to 2025; beside it the gas delivered to consumers. 2025 is EIA's newest annual figure.",
+   "careful": "EIA's natural gas consumption by end use: pipeline and distribution use, the US, MMcf (the gas burned in compressors to move gas, and used in distribution), 2001 to 2025; beside it the gas delivered to consumers. 2025 is EIA's newest annual figure. Beside it, US dry production (EIA's supply and disposition table), for the share of the gas produced: delivered to consumers leaves out exports, and gas moved to export terminals is moved by the same pipelines.",
    "note": ""
   },
   {

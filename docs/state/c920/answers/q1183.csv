@@ -1,5 +1,5 @@
 # Chain 920, q1183: How hard did America's combined-cycle gas plants run in 2025 against its coal plants, and in which year since 2015 did the gap open widest?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
 # Careful: EIA's Electric Power Annual, Tables 4.8.A and 4.8.B: capacity factors of utility-scale generators a year (the energy made over what the capacity could make running all year), natural gas combined cycle against coal, 2015 to 2025.
 # eia_capacity_factors_annual: Retrieved: 20261023T140941Z (UTC) by warehouse/connectors/eia_epa_tables.py; the workbooks retrieved 2026-10-23T14:07:24Z, last modified 2026-10-19T22:48:21Z
 # eia_capacity_factors_annual: Source: eia:electric_power_annual U.S. Energy Information Administration, Electric Power Annual, https://www.eia.gov/electricity/annual/

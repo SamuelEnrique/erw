@@ -1,9 +1,12 @@
 # Chain 920, q1195: How much natural gas did America's pipelines burn to move gas in 2025, against 2015?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
-# Careful: EIA's natural gas consumption by end use: pipeline and distribution use, the US, MMcf (the gas burned in compressors to move gas, and used in distribution), 2001 to 2025; beside it the gas delivered to consumers. 2025 is EIA's newest annual figure.
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
+# Careful: EIA's natural gas consumption by end use: pipeline and distribution use, the US, MMcf (the gas burned in compressors to move gas, and used in distribution), 2001 to 2025; beside it the gas delivered to consumers. 2025 is EIA's newest annual figure. Beside it, US dry production (EIA's supply and disposition table), for the share of the gas produced: delivered to consumers leaves out exports, and gas moved to export terminals is moved by the same pipelines.
 # eia_gas_other_uses_state_annual: Retrieved: 20261024T010033Z (UTC) by warehouse/connectors/eia_gas_other_uses_state.py; 0 requests of 15
 # eia_gas_other_uses_state_annual: Source: eia:natural-gas/cons/sum:annual U.S. Energy Information Administration, Natural Gas Annual, consumption by end use and state (API v2, route natural-gas/cons/sum), https://www.eia.gov/naturalgas/annual/
 # eia_gas_other_uses_state_annual: File holds 3838 rows, one snapshot; the previous file held 3838 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia_gas_balance_annual: Retrieved: 20261021T232138Z (UTC) by warehouse/connectors/eia_gas_balance.py; 0 requests of 16
+# eia_gas_balance_annual: Source: eia:natural-gas/sum/snd U.S. Energy Information Administration, Natural Gas Annual, supply and disposition (API v2, route natural-gas/sum/snd), https://www.eia.gov/naturalgas/annual/
+# eia_gas_balance_annual: File holds 11274 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
 table,entity,variable,ts_utc,value,role,label
 eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2001-01-01T00:00:00Z,20495108.0,US delivered to consumers (MMcf),2001
 eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2001-01-01T00:00:00Z,624964.0,US consumption pipeline fuel (MMcf),2001
@@ -55,3 +58,32 @@ eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumer
 eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2024-01-01T00:00:00Z,1277710.0,US consumption pipeline fuel (MMcf),2024
 eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2025-01-01T00:00:00Z,30181736.0,US delivered to consumers (MMcf),2025
 eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2025-01-01T00:00:00Z,1295483.0,US consumption pipeline fuel (MMcf),2025
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,1997-01-01T00:00:00Z,18902389.0,US dry natural gas production (MMcf),1997
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,1998-01-01T00:00:00Z,19023564.0,US dry natural gas production (MMcf),1998
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,1999-01-01T00:00:00Z,18832232.0,US dry natural gas production (MMcf),1999
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2000-01-01T00:00:00Z,19181980.0,US dry natural gas production (MMcf),2000
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2001-01-01T00:00:00Z,19616311.0,US dry natural gas production (MMcf),2001
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2002-01-01T00:00:00Z,18927788.0,US dry natural gas production (MMcf),2002
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2003-01-01T00:00:00Z,19098544.0,US dry natural gas production (MMcf),2003
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2004-01-01T00:00:00Z,18590891.0,US dry natural gas production (MMcf),2004
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2005-01-01T00:00:00Z,18050598.0,US dry natural gas production (MMcf),2005
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2006-01-01T00:00:00Z,18503605.0,US dry natural gas production (MMcf),2006
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2007-01-01T00:00:00Z,19266026.0,US dry natural gas production (MMcf),2007
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2008-01-01T00:00:00Z,20158602.0,US dry natural gas production (MMcf),2008
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2009-01-01T00:00:00Z,20623854.0,US dry natural gas production (MMcf),2009
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2010-01-01T00:00:00Z,21315507.0,US dry natural gas production (MMcf),2010
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2011-01-01T00:00:00Z,22901879.0,US dry natural gas production (MMcf),2011
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2012-01-01T00:00:00Z,24033266.0,US dry natural gas production (MMcf),2012
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2013-01-01T00:00:00Z,24205523.0,US dry natural gas production (MMcf),2013
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2014-01-01T00:00:00Z,25889605.0,US dry natural gas production (MMcf),2014
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2015-01-01T00:00:00Z,27065460.0,US dry natural gas production (MMcf),2015
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2016-01-01T00:00:00Z,26592115.0,US dry natural gas production (MMcf),2016
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2017-01-01T00:00:00Z,27340583.0,US dry natural gas production (MMcf),2017
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2018-01-01T00:00:00Z,30774274.0,US dry natural gas production (MMcf),2018
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2019-01-01T00:00:00Z,33899021.0,US dry natural gas production (MMcf),2019
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2020-01-01T00:00:00Z,33811129.0,US dry natural gas production (MMcf),2020
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2021-01-01T00:00:00Z,34529276.0,US dry natural gas production (MMcf),2021
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2022-01-01T00:00:00Z,36254942.0,US dry natural gas production (MMcf),2022
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2023-01-01T00:00:00Z,37652438.0,US dry natural gas production (MMcf),2023
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2024-01-01T00:00:00Z,37724931.0,US dry natural gas production (MMcf),2024
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2025-01-01T00:00:00Z,39287583.0,US dry natural gas production (MMcf),2025

@@ -1,5 +1,5 @@
 # Chain 920, q1196: What share of the world's people had electricity in 2024, against 2000, and which country gained the most?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
 # Careful: The World Bank's World Development Indicators, access to electricity (% of the population), each economy, 2000 to 2024; the table holds no aggregates and no population, so the world's share is not given. Gains are in percentage points, 2000 to 2024, for the 211 economies holding both years.
 # wb_electricity_access_annual: Retrieved: 20261023T234520Z (UTC) by warehouse/connectors/wb_wdi_electricity.py
 # wb_electricity_access_annual: Source: worldbank:wdi_electricity_access The World Bank, World Development Indicators (Indicators API v2), https://api.worldbank.org/v2/

@@ -1058,6 +1058,34 @@ q1195 pipeline_over_delivered_pct_2022: route 2 4.294546356644101  route 1 4.294
 q1195 pipeline_over_delivered_pct_2023: route 2 4.2449333640721605  route 1 4.2449333640721605  equal
 q1195 pipeline_over_delivered_pct_2024: route 2 4.28377628234763  route 1 4.28377628234763  equal
 q1195 pipeline_over_delivered_pct_2025: route 2 4.292274639205644  route 1 4.292274639205644  equal
+q1195 pipeline_over_production_pct_2001: route 2 3.1859405165425856  route 1 3.1859405165425856  equal
+q1195 pipeline_over_production_pct_2002: route 2 3.5234967762741216  route 1 3.5234967762741216  equal
+q1195 pipeline_over_production_pct_2003: route 2 3.0970528433999993  route 1 3.0970528433999993  equal
+q1195 pipeline_over_production_pct_2004: route 2 3.045507609075864  route 1 3.045507609075864  equal
+q1195 pipeline_over_production_pct_2005: route 2 3.2354939154924396  route 1 3.2354939154924396  equal
+q1195 pipeline_over_production_pct_2006: route 2 3.157292862661087  route 1 3.157292862661087  equal
+q1195 pipeline_over_production_pct_2007: route 2 3.225179909961712  route 1 3.225179909961712  equal
+q1195 pipeline_over_production_pct_2008: route 2 3.2142903560475076  route 1 3.2142903560475076  equal
+q1195 pipeline_over_production_pct_2009: route 2 3.2495090393871098  route 1 3.2495090393871098  equal
+q1195 pipeline_over_production_pct_2010: route 2 3.1625989473297538  route 1 3.1625989473297538  equal
+q1195 pipeline_over_production_pct_2011: route 2 3.0031771628869404  route 1 3.0031771628869404  equal
+q1195 pipeline_over_production_pct_2012: route 2 3.040743609295549  route 1 3.040743609295549  equal
+q1195 pipeline_over_production_pct_2013: route 2 3.4416153701781202  route 1 3.4416153701781202  equal
+q1195 pipeline_over_production_pct_2014: route 2 2.704367254734091  route 1 2.704367254734091  equal
+q1195 pipeline_over_production_pct_2015: route 2 2.50571392468482  route 1 2.50571392468482  equal
+q1195 pipeline_over_production_pct_2016: route 2 2.5824647644611947  route 1 2.5824647644611947  equal
+q1195 pipeline_over_production_pct_2017: route 2 2.6409422213125446  route 1 2.6409422213125446  equal
+q1195 pipeline_over_production_pct_2018: route 2 2.848271903993576  route 1 2.848271903993576  equal
+q1195 pipeline_over_production_pct_2019: route 2 3.0033168214503894  route 1 3.0033168214503894  equal
+q1195 pipeline_over_production_pct_2020: route 2 3.017822918601742  route 1 3.017822918601742  equal
+q1195 pipeline_over_production_pct_2021: route 2 3.2768483185109356  route 1 3.2768483185109356  equal
+q1195 pipeline_over_production_pct_2022: route 2 3.4541552983314663  route 1 3.4541552983314663  equal
+q1195 pipeline_over_production_pct_2023: route 2 3.315575474820515  route 1 3.315575474820515  equal
+q1195 pipeline_over_production_pct_2024: route 2 3.386911430003676  route 1 3.386911430003676  equal
+q1195 pipeline_over_production_pct_2025: route 2 3.297436240860121  route 1 3.297436240860121  equal
+q1195 production_2015: route 2 27065460.0  route 1 27065460.0  equal
+q1195 production_2025: route 2 39287583.0  route 1 39287583.0  equal
+q1195 production_change_pct: route 2 45.15764003272067  route 1 45.15764003272067  equal
 q1195 years: route 2 25  route 1 25  equal
 q1196 economies_2024: route 2 215  route 1 215  equal
 q1196 economies_both: route 2 211  route 1 211  equal
@@ -1189,4 +1217,4 @@ q1200 rank7: route 2 'ireland_northern_ireland'  route 1 'ireland_northern_irela
 q1200 top_share_pct: route 2 51.49261710378372  route 1 51.49261710378372  equal
 q1200 uk_imports_2025: route 2 43929487.9  route 1 43929487.9  equal
 q1200 uk_net_2025: route 2 29729757.1  route 1 29729757.1  equal
-1191 figures recounted, 0 differ
+1219 figures recounted, 0 differ

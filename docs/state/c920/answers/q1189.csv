@@ -1,5 +1,5 @@
 # Chain 920, q1189: How many American homes bought their electricity from a company other than their utility in 2025, and did that number grow or fall since 2020?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
 # Careful: EIA-861's delivery-only companies: Texas's transmission and distribution companies in ERCOT's competitive area, whose homes buy their electricity from retail providers; homes counted by the company that delivers. Homes buying from another company in other states are not in this table.
 # eia861_delivery_only: Retrieved: 20261023T023345Z (UTC) by warehouse/connectors/eia861_delivery.py (the zips as saved by earlier runs)
 # eia861_delivery_only: Source: eia:eia861:delivery_companies U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Delivery_Companies_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

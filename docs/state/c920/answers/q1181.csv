@@ -1,5 +1,5 @@
 # Chain 920, q1181: In which grid's area was December 2025 colder than the Decembers of 2019 to 2024, by the month's mean temperature, and by how much?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
 # Careful: NOAA's hourly readings (ISD-Lite) at five airports a grid, weighted as the ERW weights them, degrees F; December's mean over its hours held (UTC hours), 2019 to 2025; 2025 against the mean of the six Decembers before. Five airports stand for each grid's area, not every place in it. December 2026 is not complete and is not compared.
 # noaa_grid_weather_hourly: Retrieved: 20261215T045043Z (UTC) by warehouse/connectors/noaa_grid_weather.py
 # noaa_grid_weather_hourly: Source: noaa:isd_lite NOAA National Centers for Environmental Information, Integrated Surface Database, ISD-Lite, https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database

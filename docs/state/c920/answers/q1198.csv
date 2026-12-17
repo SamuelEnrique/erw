@@ -1,5 +1,5 @@
 # Chain 920, q1198: How much electricity did Mauritius use in 2025, against 2017, and in which year the least?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
 # Careful: Statistics Mauritius, Energy and Water Statistics: electricity sold (MWh) as the electricity used, and generated, the Republic of Mauritius, 2017 to 2025.
 # statsmu_mauritius_electricity_annual: Retrieved: 20261024T114857Z (UTC) by warehouse/connectors/statsmu_mauritius.py; the workbooks retrieved 2026-10-24T10:33:57Z, 2026-10-24T10:33:20Z
 # statsmu_mauritius_electricity_annual: Source: statsmu:energy_water_statistics Statistics Mauritius, Economic and Social Indicators, Energy and Water Statistics 2025 (Issue 1929) and 2023 (Issue 1791), Tables 1, 7 and 8, https://statsmauritius.govmu.org/Pages/Statistics/ESI/Energy_Water/Energy_Water_Yr25.aspx

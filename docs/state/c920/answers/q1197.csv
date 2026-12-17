@@ -1,5 +1,5 @@
 # Chain 920, q1197: Which EU country added the most solar capacity in 2024, and how much did the EU add, against 2023?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
 # Careful: Eurostat's electricity production capacities for renewables (nrg_inf_epcrw), solar photovoltaic net capacity, MW at each year's end; additions are a year's capacity less the year before's (net of any retired). The EU is Eurostat's EU27_2020.
 # eurostat_renewable_capacity_annual: Retrieved: 20261023T225654Z (UTC) by warehouse/connectors/eurostat_res_capacity.py; the data retrieved 2026-10-23T22:50:58Z; Eurostat's last update 09/10/26 23:00:00
 # eurostat_renewable_capacity_annual: Source: eurostat:nrg_inf_epcrw Eurostat, Electricity production capacities for renewables and wastes (nrg_inf_epcrw), https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epcrw/default/table

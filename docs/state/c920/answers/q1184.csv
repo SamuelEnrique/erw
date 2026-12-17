@@ -1,5 +1,5 @@
 # Chain 920, q1184: What did it cost to run and maintain a nuclear plant for each MWh in 2025, fuel apart, against 2015 and against a gas plant?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
 # Careful: EIA's Electric Power Annual, Table 8.4: average power plant operating expenses of the major investor-owned utilities, dollars a MWh as paid (not adjusted for inflation): operation plus maintenance, fuel apart. Gas plants are EIA's 'gas turbine and small scale' group; fossil steam is coal, gas and oil steam plants. Plants of other owners are not here.
 # eia_power_costs_annual: Retrieved: 20261023T065738Z (UTC) by warehouse/connectors/eia_epa_costs.py
 # eia_power_costs_annual: Source: eia:electric_power_annual:chapter8 U.S. Energy Information Administration, Electric Power Annual, tables 8.1 to 8.4, https://www.eia.gov/electricity/annual/

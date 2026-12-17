@@ -427,6 +427,17 @@ def main():
         set_("q1195", f, f"pipeline_mmcf_{y}", p[y]); set_("q1195", f, f"pipeline_over_delivered_pct_{y}", 100 * p[y] / t[y])
     set_("q1195", f, "change_pct", pc(p["2025"], p["2015"])); set_("q1195", f, "max_year", first_max(p)); set_("q1195", f, "min_year", first_min(p))
     set_("q1195", f, "years", len(p)); set_("q1195", f, "delivered_2025", t["2025"])
+    T2 = "eia_gas_balance_annual"
+    g = read(T2, usecols=SER); g = g[g.entity == "eia_gas_balance:FPD:NUS"].copy(); g["y"] = g.ts_utc.str[:4]
+    rows += [row(T2, r.entity, "dry_production", r.ts_utc, r.value, "US dry natural gas production (MMcf)", r.y) for r in g.itertuples()]
+    A["q1195"]["tables"] = [T, T2]
+    A["q1195"]["careful"] += (" Beside it, US dry production (EIA's supply and disposition table), for the share of the gas produced: delivered to consumers leaves out "
+                              "exports, and gas moved to export terminals is moved by the same pipelines.")
+    dp = dict(zip(g.y, g.value.astype(float)))
+    for y in sorted(p):
+        if y in dp:
+            set_("q1195", f, f"pipeline_over_production_pct_{y}", 100 * p[y] / dp[y])
+    set_("q1195", f, "production_2015", dp["2015"]); set_("q1195", f, "production_2025", dp["2025"]); set_("q1195", f, "production_change_pct", pc(dp["2025"], dp["2015"]))
     A["q1195"]["sentence"] = (f"America's pipelines burned {f['pipeline_mmcf_2025'] / 1e6:.2f} trillion cubic feet of gas moving gas in 2025, {f['change_pct']:+.0f}% on 2015 "
                               f"({f['pipeline_mmcf_2015'] / 1e6:.2f}) and the most of the {f['years']} years held: {f['pipeline_over_delivered_pct_2025']:.1f}% of the gas delivered to consumers, "
                               f"against {f['pipeline_over_delivered_pct_2015']:.1f}%.")

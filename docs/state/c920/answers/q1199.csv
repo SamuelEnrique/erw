@@ -1,5 +1,5 @@
 # Chain 920, q1199: How much of Oman's electricity went to homes in 2025, against industry, and against 2023?
-# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:16:40Z
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
 # Careful: NCSI, Oman's Energy Statistics 2026, tables 11 and 12: electricity distributed and connections by governorate, production by source, 2023 to 2025; the tables hold no split by customer, so homes against industry is not given.
 # ncsi_oman_electricity_annual: Retrieved: 20261024T181930Z (UTC) by warehouse/connectors/ncsi_oman_electricity.py; the bulletin retrieved 2026-10-24T17:36:17Z; last modified 2026-07-08T09:48:59Z
 # ncsi_oman_electricity_annual: Source: ncsi:energy_statistics National Centre for Statistics and Information (NCSI), Sultanate of Oman, Energy Statistics 2026 (Fifth Edition, data 2025), tables 11 and 12 (source: Public Services Regulatory Authority)
