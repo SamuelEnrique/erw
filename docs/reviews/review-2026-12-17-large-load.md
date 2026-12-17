@@ -38,6 +38,11 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 17:54 UTC
 
+- **C940-239, every row's MW against its figure as the filing wrote it (`runs/c940/mw_as_written.py`, table120): 959 of 959 match; no change.**
+  - Units as written: MW 386, GW 315, gigawatts 108, GWs 62, megawatts 57, MWs 19, gigawatt 9, megawatt 3. Number words ("five gigawatts", "two gigawatts") and fractions ("1½") read as their numbers.
+
+## 17:54 UTC
+
 - **C940-238, how often the Known limits come up in random draws (`runs/c940/eye_known_share.py`): eye reads 64 to 72, 540 kept rows, 57 (about 11%) a Known limit, 1 not sure (Q5), the rest right.**
   - By kind: WEC's copies with no state 22 (Port Washington, the I-94 corridor, Cloverleaf); CenterPoint's charts and slides 12; CMS's charts 8; Oncor's slides and Batch Zero classes 7; WEC's footnote naming companies 3; others 5 (NorthWestern's slides with no state 3, FirstEnergy's studies read as data centers 1, NextEra's 130+ GW named to FPL 1).
   - The verdict files of eye reads before 64 do not name the kind, so they are not counted.
