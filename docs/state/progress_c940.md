@@ -13,7 +13,7 @@ Review page for Samuel: `docs/reviews/review-2026-12-17-large-load.md`.
 `origin/wip/c940-large-load`), reads this file's newest line and goes on with the Part it names. The kept SEC text is
 in `../erw-c925f/runs/c925/raw/` (77 MB, not in git; a copy in this worktree's `runs/c925/raw/`); nothing has been
 written under `warehouse/` yet. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
-build is `runs/c940/table10/` (not in git; `runs/c940/build10.out` says how it was made).
+build is `runs/c940/table10/` (not in git; `runs/c940/build10.out` says how it was made). If the Part B fetch was cut off, run it again the same way (`runs/c925/sec_fetch.py --worklist runs/c940/partb/worklist_b.csv`, SEC_USER_AGENT from the main checkout's `.env` in the environment): it resumes from `runs/c925/extract/manifest.csv`.
 
 ## State, newest first
 
@@ -24,6 +24,16 @@ build is `runs/c940/table10/` (not in git; `runs/c940/build10.out` says how it w
   kept rows are load, 46 of 60 have every field right; slides are the weak part. Table10 (after the seventh): 1,036
   rows of 33 parents, 17 "none named" (OG&E joins: its only figure was a rule's one megawatt), 798 generic rows found
   again. Next: Part B, the holes.
+- 09:55 UTC (sessions 26011 and 26012): Part B under way. What chain 925's work list did not hold, from the SEC's
+  bulk submissions file (no request): 555 Item 8.01 8-Ks and 8 amendments (`runs/c940/partb/missed_filings.csv`);
+  Central Hudson files nothing with the SEC from 2024, so its parent Fortis's three 40-Fs and 23 quarterly 6-Ks are
+  read for it (a figure counts only where Central Hudson is named); El Paso Electric files nothing from 2024; ALLETE
+  (Form 15 of 29 December 2025) and Avangrid (2 January 2025) are read to their last filings. The second work list
+  (`runs/c940/partb/worklist_b.csv`, 589 filings) is being fetched by `runs/c925/sec_fetch.py --worklist` from this
+  machine (kind "event": an 8.01 filing's body and exhibit 99 only, test 26011). Part D's list is made:
+  `runs/c940/partd/worklist_d.csv`, 1,066 filings of 51 parents for 2022 and 2023. A mend found while ranking Part E's
+  states: West Virginia's "50 GW by 2050 initiative" is not load (it had ranked the state third). 90 tests pass.
+  Next: when the fetch ends, rebuild, verify, diff; then Part D's fetch, Part C's write, Part E.
 - 09:24 UTC (sessions 26001 to 26007): Part A under way. The table builds from `runs/c925/extract` (1,072 rows of 34
   parents, 16 "none named", 2 not read; every one of the generic reader's 835 rows found again in its own sentence by
   `verify_rows.py`). Eye read 1 (60 kept rows, 60 dropped sentences, `runs/c940/eye/`): 39 and 54 right. Four rounds

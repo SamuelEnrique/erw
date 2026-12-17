@@ -70,7 +70,7 @@ NOT_LOAD = re.compile(r"generat\w*|solar|wind|batter\w*|storage|nuclear|natural 
                       r"nameplate|PPA|power purchase|capacity (?:of|from)|reactor|SMR|fuel cell|"
                       r"threshold|minimum|demand response|\bCCGTs?\b|\bRFPs?\b|requests? for proposals|backlog|"
                       r"combined heat and power|\bCHP\b|\bTEEEF\b|emergency (?:electric )?energy facilit\w*|charging|"
-                      r"NextEra Energy Resources|new projects placed (?:into|in) service|\bownership\b|existing capacity", re.I)
+                      r"NextEra Energy Resources|new projects placed (?:into|in) service|\bownership\b|existing capacity|\binitiative\b", re.I)
 THRESH_AFTER = re.compile(r"\s*(?:\(\s*(?:MW|GW)s?\s*\))?\s*(?:or|and) (?:greater|more|larger|above|higher)\b", re.I)
 THRESH_BEFORE = re.compile(r"(?:demanding|exceeding|threshold of|defined as|definition of|loads? (?:over|above)|(?:greater|larger) than)\b[^.]{0,15}$", re.I)
 THRESH_NOUN = re.compile(r"(?:loads?|customers?|projects?|facilit\w+|requests?|sites?)\s+(?:(?:of|over|above|at|with|using|requiring|needing)\s*)?$", re.I)
@@ -489,6 +489,13 @@ def rows_of(rec, ops, ul, par):
     s, ctx, slug = rec["sentence"], rec.get("context", ""), rec["slug"]
     out, skipped = [], []
     figs = list(FIG.finditer(s))
+    # chain 940 (session 26011): Central Hudson files nothing with the SEC from 2024; its parent Fortis's 40-F and 6-Ks are
+    # read for it, and a figure there is Central Hudson's only when the sentence or the text before it names Central Hudson
+    if slug == "cenhud" and "/1666175/" in rec.get("doc_url", "") and not re.search(r"Central Hudson", s + " " + ctx):
+        for m in figs:
+            skipped.append(dict(slug=slug, filed=rec["filed"], doc_url=rec["doc_url"], figure=m.group(0),
+                                why="Fortis's filing: another Fortis company's (Central Hudson not named)"))
+        return out, skipped
     kind = text_kind(s)
     _FILED[0] = int(rec["filed"][:4]) if re.match(r"\d{4}", rec.get("filed", "")) else 9999
     prev_taken, prev_stage = False, None

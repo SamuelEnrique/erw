@@ -54,9 +54,10 @@ def pdf_text(b):
         return "\n".join((p.extract_text() or "") for p in pdf.pages)
 
 
-def worklist(slugs):
+def worklist(slugs, path=None):
     order = [r["slug"] for r in csv.DictReader(ln for ln in open(os.path.join(ROOT, "docs", "state", "c925", "utility_list.csv"), encoding="utf-8") if not ln.startswith("#"))]
-    fl = [r for r in csv.DictReader(ln for ln in open(os.path.join(HERE, "filings_worklist.csv"), encoding="utf-8") if not ln.startswith("#"))]
+    # chain 940 (session 26011): --worklist PATH reads a second list of the same columns (Part B's filings)
+    fl = [r for r in csv.DictReader(ln for ln in open(path or os.path.join(HERE, "filings_worklist.csv"), encoding="utf-8") if not ln.startswith("#"))]
     if slugs:
         fl = [r for r in fl if r["slug"] in slugs]
     return sorted(fl, key=lambda r: (order.index(r["slug"]) if r["slug"] in order else 999, r["filed"], r["accession"]))
@@ -73,6 +74,7 @@ def keep(slug, name, raw, text):
 def main():
     args = sys.argv[1:]
     slugs = set(args[args.index("--slugs") + 1].split(",")) if "--slugs" in args else None
+    wl_path = args[args.index("--worklist") + 1] if "--worklist" in args else None
     from_raw = "--from-raw" in args
     os.makedirs(EXTRACT, exist_ok=True)
     mpath = os.path.join(EXTRACT, "manifest.csv")
@@ -94,7 +96,7 @@ def main():
             w.writeheader()
             w.writerows(sorted(done.values(), key=lambda r: (r["slug"], r["filed"], r["doc_url"])))
     t0 = time.time()
-    for x in worklist(slugs):
+    for x in (worklist(slugs, wl_path) if wl_path else worklist(slugs)):
         base = x["url"].rsplit("/", 1)[0]
         docs = []
         if x["kind"] == "periodic":
@@ -112,6 +114,10 @@ def main():
                     raise SystemExit(f"five answers in a row were not 200 (the last {ix.status_code} for {key}); stopped")
                 docs = [f"{base}/{n}" for n in names if n.lower().endswith((".htm", ".html", ".pdf")) and (
                     EXHIBIT.search(n) if x["kind"] == "earnings" else  # an Item 7.01 filing names its slides as it likes
+                    # chain 940 (session 26011): an Item 8.01 filing ("event"): its own body and its exhibit 99 (a release),
+                    # not the underwriting agreements, indentures and opinions of a debt offering
+                    ((n == x.get("primary_doc") or EXHIBIT.search(n)) and not re.search(r"-index|R\d+\.htm$|FilingSummary", n, re.I))
+                    if x["kind"] == "event" else
                     (n != x.get("primary_doc") and not re.search(r"-index|R\d+\.htm$|FilingSummary", n, re.I)))]
                 done[key] = dict(slug=x["slug"], form=x["form"], kind="index", accession=x["accession"], filed=x["filed"], period=x["period"],
                                  doc_url=key, status=str(ix.status_code), bytes=str(len(ix.content)), sha256="", exhibits=json.dumps(docs),

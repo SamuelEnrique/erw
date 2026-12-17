@@ -61,5 +61,18 @@ class TestRoundSeven(unittest.TestCase):
         self.assertEqual(r["788"]["status"], "not stated")
 
 
+class TestPartBMends(unittest.TestCase):  # sessions 26011 and 26012
+    def test_a_states_initiative_is_not_load(self):  # FirstEnergy's slides of 28 July 2026
+        _, s = read(find("firstenergy", "by 2050 initiative to support the next generation of the WV economy", filed="2026-07-28"))
+        self.assertTrue(s["50 GW"].startswith("not load"))
+
+    def test_fortis_figure_is_central_hudsons_only_when_named(self):
+        rec = dict(slug="cenhud", form="6-K", accession="x", filed="2026-11-03", period="2026-09-30",
+                   doc_url="https://www.sec.gov/Archives/edgar/data/1666175/x/ex.htm",
+                   sentence="TEP signed an energy supply agreement for 286 MW of data center load.", context="")
+        out, sk = R.rows_of(rec, OPS, UL, PAR)
+        self.assertEqual((out, sk[0]["why"]), ([], "Fortis's filing: another Fortis company's (Central Hudson not named)"))
+
+
 if __name__ == "__main__":
     unittest.main()

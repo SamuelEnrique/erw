@@ -264,6 +264,12 @@ def main():
     cov = []
     wlp = os.path.join(HERE, "filings_worklist.csv")
     wl = R.read_csv(wlp) if os.path.exists(wlp) else []
+    # chain 940 (session 26011): Part B's second work list and its note for each parent (what was checked, and why a
+    # parent has no rows or was not read)
+    wlb = os.path.join(ROOT, "runs", "c940", "partb", "worklist_b.csv")
+    wl += R.read_csv(wlb) if os.path.exists(wlb) else []
+    nb = os.path.join(ROOT, "docs", "state", "c940", "partb_notes.csv")
+    notes = {r["slug"]: r["note"] for r in R.read_csv(nb)} if os.path.exists(nb) else {}
     for u in R.read_csv(os.path.join(ROOT, "docs", "state", "c925", "utility_list.csv")):
         s = u["slug"]
         dd = [x for x in docs if x["slug"] == s and x.get("kind") != "index"]
@@ -279,7 +285,7 @@ def main():
                         periodic_periods_read=";".join(qs), periodic_periods_not_read=";".join(q for q in listed if q not in qs), first_filed=min((x["filed"] for x in ok), default=""),
                         last_filed=max((x["filed"] for x in ok), default=""), rows=len(rr),
                         rows_by_status=";".join(f"{k} {sum(1 for x in rr if x['status'] == k)}" for k in ("asked", "in study", "under agreement", "in service", "not stated") if any(x["status"] == k for x in rr)),
-                        chain900_reader=bespoke, state=state))
+                        chain900_reader=bespoke, state=state, note=notes.get(s, "")))
     with open(os.path.join(outdir, "coverage.csv"), "w", newline="", encoding="utf-8") as f:
         f.write(f"# Chain 925: what large_load_utility_filings read for each parent of docs/state/c925/utility_list.csv (built {now}). state: rows, none named (read, no data-center or large load with a figure), rows from passages (sentences quoted elsewhere, the documents not read whole), or not read.\n")
         w = csv.DictWriter(f, fieldnames=list(cov[0].keys()), lineterminator="\n")
