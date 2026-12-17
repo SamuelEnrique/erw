@@ -33,6 +33,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 12:57 UTC
+
+- **C940-85, the review's standing lines read again against table60** (no change to the table):
+  - Part E beside the SEC table now: of the 93 commission figures, 4 are the same figure, 18 another figure for the same company and stage, and 71 have no SEC figure of that stage (`runs/c940/parte/commission_facts.out`). C940-17 gave 4, 24 and 65 on table15. The mends since moved some SEC figures to another stage. C940-3, C940-14 and C940-17 now say "then" and point here.
+  - Still true on table60: Exelon's "high probability load" not stated (6 rows, C940-1); Oncor's 293 GW asked and its 10,000 MW in service (C940-4); Part F's EIA-861 line (35 set beside: 15 and 20; 81 not).
+  - The method note gains the reading of chain 900's 221 rows; repeats unchanged (29 and 27; `runs/c940/repeats_count60.out`).
+
 ## 12:55 UTC
 
 - **C940-84, the opening read again against table60; reads 17 to 19 counted** (no change to the table):
@@ -623,7 +630,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Colorado: the commission's site disallows all agents; its e-filing host allows. From the one testimony the ERW holds: 944 MW of large load modeled in the Large Load Tariff study, held already. Its 2,000, 1,056 and 352 MW are hypothetical study loads, left out.
   - Louisiana: of the two Entergy Louisiana filings held, one has no readable text and the other redacts its load figure. No figure.
   - Minnesota disallows its documents. Montana's certificate fails. North Dakota and South Dakota allow, but no document is held, and they were not pressed.
-  - 93 commission figures now: TX 33, GA 16, MO 16, IN 15, PA 6, NY 5, CA 1, CO 1. Beside the SEC table, 4 are the same figure, 24 another figure, and 65 have no SEC figure of that stage.
+  - 93 commission figures: TX 33, GA 16, MO 16, IN 15, PA 6, NY 5, CA 1, CO 1. Beside the SEC table of then (table15), 4 were the same figure, 24 another figure, and 65 had no SEC figure of that stage; on table60, 4, 18 and 71 (C940-85).
   - Decision: Part E's request guard in `runs/c940/parte/probe.py` was raised from 60 to 90, for robots files. 63 requests in all.
 
 ## 10:33 UTC
@@ -653,7 +660,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Wyoming's documents open through a public-user session page, and are not pressed.
   - Oregon (terms public, robots allow) gave no figure: its docket page takes an internal id, and one request found nothing.
   - Indiana, from documents the ERW already holds: one figure read by eye (I&M's Transmission Letters of Agreement, about 3,700 MW, in the IURC order of 19 February 2025), beside the 14 Indiana rows held. NIPSCO's 2,400 MW under agreement is the same figure as the SEC table's.
-  - 92 commission figures now: TX 33, GA 16, MO 16, IN 15, PA 6, NY 5, CA 1. Beside the SEC table, 4 are the same figure, 24 another figure, and 64 have no SEC figure of that stage.
+  - 92 commission figures then: TX 33, GA 16, MO 16, IN 15, PA 6, NY 5, CA 1. Beside the SEC table of then, 4 were the same figure, 24 another figure, and 64 had no SEC figure of that stage. The count on table60 is in C940-85.
 
 ## 10:25 UTC
 
@@ -691,7 +698,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 242 checks on table60 for 116 figures, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
-  - EIA-861: of the 35 figures set beside a single company's 2025 retail sales, 15 exceed those sales run every hour of the year and 20 do not; 81 are not set beside (this line was last counted on table26 and is now counted again).
+  - EIA-861: of the 35 figures set beside a single company's 2025 retail sales, 15 exceed those sales run every hour of the year and 20 do not; 81 are not set beside (table60).
   - The datacenter tracker holds facilities in the state for 71 figures, and none for 3; 42 figures have no state to set it beside (table60).
 
 ## 10:02 UTC
@@ -699,7 +706,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - **C940-3, Part E, the commissions:**
   - Read first: robots and terms of 11 commissions (`docs/state/c940/part_e_sites.csv`). Five are not read (point 4).
   - In their places, by MW: New York, California, New Jersey and Georgia.
-  - 61 commission figures then: TX 33, GA 16, PA 6, NY 5, CA 1 (`part_e_commission_facts.csv`). Beside the SEC table, 15 were another figure for the same company and stage, and 46 had no SEC figure of that stage. The count now is in C940-17.
+  - 61 commission figures then: TX 33, GA 16, PA 6, NY 5, CA 1 (`part_e_commission_facts.csv`). Beside the SEC table, 15 were another figure for the same company and stage, and 46 had no SEC figure of that stage. The count on table60 is in C940-85.
 - **C940-2, Part B, the holes:**
   - The SEC's bulk file lists 563 filings from 2024 that chain 925's list did not hold: 555 Item 8.01 8-Ks and 8 amendments, mostly debt.
   - Central Hudson files nothing from 2024, so Fortis's 40-Fs and 6-Ks were read for it; a figure counts only where Central Hudson is named, and none is. Central Hudson is "none named".
