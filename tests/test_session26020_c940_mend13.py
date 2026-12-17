@@ -523,5 +523,11 @@ class TestMendFifty(unittest.TestCase):  # session 26023, eye read 13 (K51)
         self.assertEqual((r["430"]["status"], r["1.7"]["status"]), ("under agreement", "asked"))
 
 
+class TestMendFiftyOne(unittest.TestCase):  # session 26023, the asked rows over 10 GW read whole
+    def test_forecast_data_submitted_to_a_planner(self):  # Oncor's earnings release (8-K) of 7 May 2026
+        r, _ = read(find("sempra", "Oncor submitted 122 gigawatts of large load forecast data", filed="2026-05-07"))
+        self.assertEqual((r["122"]["status"], r["5.2"]["status"]), ("not stated", "not stated"))
+
+
 if __name__ == "__main__":
     unittest.main()

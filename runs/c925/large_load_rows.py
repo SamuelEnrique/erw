@@ -761,6 +761,8 @@ def rows_of(rec, ops, ul, par):
         if re.search(r"\bload growth forecast\b", s[max(0, a - 300):a], re.I) and \
                 re.search(r"\bDistribution System Plan\s*(?:\+[\d.]+\s*GW\s*)?\+?\s*$", s[max(0, a - 60):a]):
             cls, stage_words, stage_basis = "not stated", "", ""  # 26023 (Part F F106): SCE's 10-year load growth forecast
+        if cls == "asked" and stage_words.lower() == "submitted" and re.match(r"\s*(?:of\s+)?(?:[\w-]+\s+){0,3}forecast data\b", after, re.I):
+            cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (mend 51): forecast data submitted to a planner
         if re.search(r"\bgrowing from [\d,.]+ to\s*$", before, re.I) and stage_basis == "the sentence before":
             cls, stage_words, stage_basis = "not stated", "", ""  # 26023 (Part D first figures): Con Edison's "growing from 5 to 47 MW"
         if re.search(r"\b(?:West Virginia|Ohio|Pennsylvania|Maryland|New Jersey|WV|OH|PA|MD|NJ) demand up \d+%\s*to\s*(?:~\s*)?$", before):

@@ -199,7 +199,8 @@ body's, such as a grid operator's forecast) and a grid operator named in the tex
 clause, not the whole sentence; a sub-item that begins "Includes" is read with the clause above it. A figure the text
 places "at" another parent's operating company (a merger slide's "8 GW of large load at FPL" in Dominion's copy) is
 marked as that company's, with its state and grid, and is left out of every count of the filer's own figures. A new
-load the regulator approved for a named customer is under agreement.
+load the regulator approved for a named customer is under agreement. Forecast data a utility submits to a grid
+planner (Oncor's 122 GW for ERCOT's 2026 Regional Transmission Plan) is a forecast, not a request: not stated.
 
 ## What it is not
 
