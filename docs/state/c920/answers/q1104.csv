@@ -1,0 +1,53 @@
+# Chain 920, q1104: How much crude oil did America hold in its tank farms and pipelines at the end of July 2026, against the end of July of each year since 1981?
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:52:09Z
+# Careful: EIA's monthly US crude oil stocks at tank farms and pipelines (MCRSFUS1, thousand barrels), end of July of each year from 1981. Refinery stocks, lease stocks and the Strategic Petroleum Reserve are not in this series.
+# eia_crude_tank_farm_stocks_monthly: Retrieved: 20261024T052216Z (UTC) by warehouse/connectors/eia_crude_tank_farm_stocks.py; 0 requests of 10
+# eia_crude_tank_farm_stocks_monthly: Source: eia:petroleum/stoc/cu U.S. Energy Information Administration, Petroleum Supply Monthly, crude oil stocks at tank farms and pipelines (API v2, route petroleum/stoc/cu), https://api.eia.gov/v2/petroleum/stoc/cu/
+# eia_crude_tank_farm_stocks_monthly: File holds 3553 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1981-07-01T00:00:00Z,216101.0,end of July (thousand barrels),1981
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1982-07-01T00:00:00Z,194588.0,end of July (thousand barrels),1982
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1983-07-01T00:00:00Z,185947.0,end of July (thousand barrels),1983
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1984-07-01T00:00:00Z,196094.0,end of July (thousand barrels),1984
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1985-07-01T00:00:00Z,183290.0,end of July (thousand barrels),1985
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1986-07-01T00:00:00Z,193138.0,end of July (thousand barrels),1986
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1987-07-01T00:00:00Z,177772.0,end of July (thousand barrels),1987
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1988-07-01T00:00:00Z,205743.0,end of July (thousand barrels),1988
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1989-07-01T00:00:00Z,189934.0,end of July (thousand barrels),1989
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1990-07-01T00:00:00Z,226735.0,end of July (thousand barrels),1990
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1991-07-01T00:00:00Z,200302.0,end of July (thousand barrels),1991
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1992-07-01T00:00:00Z,195789.0,end of July (thousand barrels),1992
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1993-07-01T00:00:00Z,216770.0,end of July (thousand barrels),1993
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1994-07-01T00:00:00Z,186202.0,end of July (thousand barrels),1994
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1995-07-01T00:00:00Z,180611.0,end of July (thousand barrels),1995
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1996-07-01T00:00:00Z,177285.0,end of July (thousand barrels),1996
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1997-07-01T00:00:00Z,183668.0,end of July (thousand barrels),1997
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1998-07-01T00:00:00Z,205819.0,end of July (thousand barrels),1998
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,1999-07-01T00:00:00Z,197699.0,end of July (thousand barrels),1999
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2000-07-01T00:00:00Z,158844.0,end of July (thousand barrels),2000
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2001-07-01T00:00:00Z,183313.0,end of July (thousand barrels),2001
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2002-07-01T00:00:00Z,175316.0,end of July (thousand barrels),2002
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2003-07-01T00:00:00Z,160247.0,end of July (thousand barrels),2003
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2004-07-01T00:00:00Z,175621.0,end of July (thousand barrels),2004
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2005-07-01T00:00:00Z,195303.0,end of July (thousand barrels),2005
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2006-07-01T00:00:00Z,211722.0,end of July (thousand barrels),2006
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2007-07-01T00:00:00Z,215062.0,end of July (thousand barrels),2007
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2008-07-01T00:00:00Z,179230.0,end of July (thousand barrels),2008
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2009-07-01T00:00:00Z,230347.0,end of July (thousand barrels),2009
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2010-07-01T00:00:00Z,238214.0,end of July (thousand barrels),2010
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2011-07-01T00:00:00Z,226776.0,end of July (thousand barrels),2011
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2012-07-01T00:00:00Z,248054.0,end of July (thousand barrels),2012
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2013-07-01T00:00:00Z,244258.0,end of July (thousand barrels),2013
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2014-07-01T00:00:00Z,241787.0,end of July (thousand barrels),2014
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2015-07-01T00:00:00Z,323037.0,end of July (thousand barrels),2015
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2016-07-01T00:00:00Z,385674.0,end of July (thousand barrels),2016
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2017-07-01T00:00:00Z,380246.0,end of July (thousand barrels),2017
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2018-07-01T00:00:00Z,307900.0,end of July (thousand barrels),2018
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2019-07-01T00:00:00Z,344535.0,end of July (thousand barrels),2019
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2020-07-01T00:00:00Z,423582.0,end of July (thousand barrels),2020
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2021-07-01T00:00:00Z,346031.0,end of July (thousand barrels),2021
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2022-07-01T00:00:00Z,329414.0,end of July (thousand barrels),2022
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2023-07-01T00:00:00Z,350777.0,end of July (thousand barrels),2023
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2024-07-01T00:00:00Z,334012.0,end of July (thousand barrels),2024
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2025-07-01T00:00:00Z,329715.0,end of July (thousand barrels),2025
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRSFUS1,tank_farm_pipeline_stocks,2026-07-01T00:00:00Z,320569.0,end of July (thousand barrels),2026

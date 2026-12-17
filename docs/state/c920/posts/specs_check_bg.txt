@@ -1,0 +1,232 @@
+ok   battcharge: 2026-02 most net charging as route 1: said -6122.113038, figure -6122.113038
+ok   battcharge: 2026-03 most net charging as route 1: said -6621.223948, figure -6621.223948
+ok   battcharge: 2026-04 most net charging as route 1: said -5351.346635, figure -5351.346635
+ok   battcharge: 2026-05 most net charging as route 1: said -7157.957012, figure -7157.957012
+ok   battcharge: 2026-06 most net charging as route 1: said -7177.709148, figure -7177.709148
+ok   battcharge: 2026-07 most net charging as route 1: said -10000.935705, figure -10000.935705
+ok   battcharge: 2026-08 most net charging as route 1: said -10134.924434, figure -10134.924434
+ok   battcharge: the months: said ['2026-02', '2026-03', '2026-04', '2026-05', '2026-06', '2026-07', '2026-08'], figure ['2026-02', '2026-03', '2026-04', '2026-05', '2026-06', '2026-07', '2026-08']
+ok   battcharge: said: 10.1 GW in the hour from 9 am 16 August; 6.1 GW in February; 11.6 GW given back, 7 pm 23 August; drawn 10.1 gross: said (10.1, '2026-08-16 09:00', 6.1, 11.6, '2026-08-23 19:00', 10.1), figure (10.1, '2026-08-16 09:00', 6.1, 11.6, '2026-08-23 19:00', 10.1)
+ok   battcharge: monthly said in candidates.md: said [6.1, 6.6, 5.4, 7.2, 7.2, 10.0, 10.1], figure [6.1, 6.6, 5.4, 7.2, 7.2, 10.0, 10.1]
+ok   battcharge: August is the most: said '2026-08', figure '2026-08'
+ok   battcharge week: 192 hours, as route 1: said 192, figure 192
+ok   battcharge week: 2026-08-16T05:00:00Z as route 1: said 445.740328, figure 445.740328
+ok   battcharge week: 2026-08-16T06:00:00Z as route 1: said -61.61563499999999, figure -61.61563499999999
+ok   battcharge week: 2026-08-16T07:00:00Z as route 1: said -298.429964, figure -298.429964
+ok   battcharge week: 2026-08-16T08:00:00Z as route 1: said -368.200454, figure -368.200454
+ok   battcharge week: 2026-08-16T09:00:00Z as route 1: said -445.204277, figure -445.204277
+ok   battcharge week: 2026-08-16T10:00:00Z as route 1: said -70.39441599999999, figure -70.39441599999999
+ok   battcharge week: 2026-08-16T11:00:00Z as route 1: said -15.130861999999997, figure -15.130861999999997
+ok   battcharge week: 2026-08-16T12:00:00Z as route 1: said -753.192241, figure -753.192241
+ok   battcharge week: 2026-08-16T13:00:00Z as route 1: said -5418.904769, figure -5418.904769
+ok   battcharge week: 2026-08-16T14:00:00Z as route 1: said -10134.924434, figure -10134.924434
+ok   battcharge week: 2026-08-16T15:00:00Z as route 1: said -7951.374763, figure -7951.374763
+ok   battcharge week: 2026-08-16T16:00:00Z as route 1: said -3734.607815, figure -3734.607815
+ok   battcharge week: 2026-08-16T17:00:00Z as route 1: said -998.49805, figure -998.49805
+ok   battcharge week: 2026-08-16T18:00:00Z as route 1: said -528.332707, figure -528.332707
+ok   battcharge week: 2026-08-16T19:00:00Z as route 1: said -413.256441, figure -413.256441
+ok   battcharge week: 2026-08-16T20:00:00Z as route 1: said -566.191264, figure -566.191264
+ok   battcharge week: 2026-08-16T21:00:00Z as route 1: said -726.230354, figure -726.230354
+ok   battcharge week: 2026-08-16T22:00:00Z as route 1: said -668.736499, figure -668.736499
+ok   battcharge week: 2026-08-16T23:00:00Z as route 1: said 376.403146, figure 376.403146
+ok   battcharge week: 2026-08-17T00:00:00Z as route 1: said 8628.133267, figure 8628.133267
+ok   battcharge week: 2026-08-17T01:00:00Z as route 1: said 10262.623175, figure 10262.623175
+ok   battcharge week: 2026-08-17T02:00:00Z as route 1: said 5183.103451, figure 5183.103451
+ok   battcharge week: 2026-08-17T03:00:00Z as route 1: said 1006.749713, figure 1006.749713
+ok   battcharge week: 2026-08-17T04:00:00Z as route 1: said -446.521453, figure -446.521453
+ok   battcharge week: 2026-08-17T05:00:00Z as route 1: said -1197.2480659999999, figure -1197.2480659999999
+ok   battcharge week: 2026-08-17T06:00:00Z as route 1: said -1629.3363729999999, figure -1629.3363729999999
+ok   battcharge week: 2026-08-17T07:00:00Z as route 1: said -2244.852745, figure -2244.852745
+ok   battcharge week: 2026-08-17T08:00:00Z as route 1: said -1796.001957, figure -1796.001957
+ok   battcharge week: 2026-08-17T09:00:00Z as route 1: said -1340.6714, figure -1340.6714
+ok   battcharge week: 2026-08-17T10:00:00Z as route 1: said -384.679751, figure -384.679751
+ok   battcharge week: 2026-08-17T11:00:00Z as route 1: said 1356.909771, figure 1356.909771
+ok   battcharge week: 2026-08-17T12:00:00Z as route 1: said 96.36135900000001, figure 96.36135900000001
+ok   battcharge week: 2026-08-17T13:00:00Z as route 1: said -6476.948726, figure -6476.948726
+ok   battcharge week: 2026-08-17T14:00:00Z as route 1: said -7960.883934, figure -7960.883934
+ok   battcharge week: 2026-08-17T15:00:00Z as route 1: said -5131.936427, figure -5131.936427
+ok   battcharge week: 2026-08-17T16:00:00Z as route 1: said -1593.954973, figure -1593.954973
+ok   battcharge week: 2026-08-17T17:00:00Z as route 1: said -445.052501, figure -445.052501
+ok   battcharge week: 2026-08-17T18:00:00Z as route 1: said -371.05835, figure -371.05835
+ok   battcharge week: 2026-08-17T19:00:00Z as route 1: said -784.540001, figure -784.540001
+ok   battcharge week: 2026-08-17T20:00:00Z as route 1: said -1062.131062, figure -1062.131062
+ok   battcharge week: 2026-08-17T21:00:00Z as route 1: said -893.957845, figure -893.957845
+ok   battcharge week: 2026-08-17T22:00:00Z as route 1: said -389.015438, figure -389.015438
+ok   battcharge week: 2026-08-17T23:00:00Z as route 1: said 1077.205497, figure 1077.205497
+ok   battcharge week: 2026-08-18T00:00:00Z as route 1: said 8540.731103, figure 8540.731103
+ok   battcharge week: 2026-08-18T01:00:00Z as route 1: said 9995.637623, figure 9995.637623
+ok   battcharge week: 2026-08-18T02:00:00Z as route 1: said 5689.796024, figure 5689.796024
+ok   battcharge week: 2026-08-18T03:00:00Z as route 1: said 2013.1000649999999, figure 2013.1000649999999
+ok   battcharge week: 2026-08-18T04:00:00Z as route 1: said -347.916495, figure -347.916495
+ok   battcharge week: 2026-08-18T05:00:00Z as route 1: said -431.327867, figure -431.327867
+ok   battcharge week: 2026-08-18T06:00:00Z as route 1: said -1508.001259, figure -1508.001259
+ok   battcharge week: 2026-08-18T07:00:00Z as route 1: said -2366.493863, figure -2366.493863
+ok   battcharge week: 2026-08-18T08:00:00Z as route 1: said -2467.144415, figure -2467.144415
+ok   battcharge week: 2026-08-18T09:00:00Z as route 1: said -1815.782479, figure -1815.782479
+ok   battcharge week: 2026-08-18T10:00:00Z as route 1: said -368.761683, figure -368.761683
+ok   battcharge week: 2026-08-18T11:00:00Z as route 1: said 1029.608143, figure 1029.608143
+ok   battcharge week: 2026-08-18T12:00:00Z as route 1: said -520.940104, figure -520.940104
+ok   battcharge week: 2026-08-18T13:00:00Z as route 1: said -5961.838594, figure -5961.838594
+ok   battcharge week: 2026-08-18T14:00:00Z as route 1: said -8334.802536, figure -8334.802536
+ok   battcharge week: 2026-08-18T15:00:00Z as route 1: said -6022.474209, figure -6022.474209
+ok   battcharge week: 2026-08-18T16:00:00Z as route 1: said -1514.062977, figure -1514.062977
+ok   battcharge week: 2026-08-18T17:00:00Z as route 1: said -437.656918, figure -437.656918
+ok   battcharge week: 2026-08-18T18:00:00Z as route 1: said -560.145576, figure -560.145576
+ok   battcharge week: 2026-08-18T19:00:00Z as route 1: said -1116.155372, figure -1116.155372
+ok   battcharge week: 2026-08-18T20:00:00Z as route 1: said -783.801465, figure -783.801465
+ok   battcharge week: 2026-08-18T21:00:00Z as route 1: said -404.250232, figure -404.250232
+ok   battcharge week: 2026-08-18T22:00:00Z as route 1: said -404.714267, figure -404.714267
+ok   battcharge week: 2026-08-18T23:00:00Z as route 1: said 1205.0817710000001, figure 1205.0817710000001
+ok   battcharge week: 2026-08-19T00:00:00Z as route 1: said 9202.716907, figure 9202.716907
+ok   battcharge week: 2026-08-19T01:00:00Z as route 1: said 10393.951816, figure 10393.951816
+ok   battcharge week: 2026-08-19T02:00:00Z as route 1: said 4588.773533, figure 4588.773533
+ok   battcharge week: 2026-08-19T03:00:00Z as route 1: said 415.782579, figure 415.782579
+ok   battcharge week: 2026-08-19T04:00:00Z as route 1: said -1206.063673, figure -1206.063673
+ok   battcharge week: 2026-08-19T05:00:00Z as route 1: said -905.240945, figure -905.240945
+ok   battcharge week: 2026-08-19T06:00:00Z as route 1: said -1270.2283869999999, figure -1270.2283869999999
+ok   battcharge week: 2026-08-19T07:00:00Z as route 1: said -1558.541677, figure -1558.541677
+ok   battcharge week: 2026-08-19T08:00:00Z as route 1: said -1453.469241, figure -1453.469241
+ok   battcharge week: 2026-08-19T09:00:00Z as route 1: said -1031.163503, figure -1031.163503
+ok   battcharge week: 2026-08-19T10:00:00Z as route 1: said -791.521272, figure -791.521272
+ok   battcharge week: 2026-08-19T11:00:00Z as route 1: said 747.403304, figure 747.403304
+ok   battcharge week: 2026-08-19T12:00:00Z as route 1: said 729.4686879999999, figure 729.4686879999999
+ok   battcharge week: 2026-08-19T13:00:00Z as route 1: said -5345.437412, figure -5345.437412
+ok   battcharge week: 2026-08-19T14:00:00Z as route 1: said -8206.774554, figure -8206.774554
+ok   battcharge week: 2026-08-19T15:00:00Z as route 1: said -5651.233775, figure -5651.233775
+ok   battcharge week: 2026-08-19T16:00:00Z as route 1: said -2517.135332, figure -2517.135332
+ok   battcharge week: 2026-08-19T17:00:00Z as route 1: said -1386.65704, figure -1386.65704
+ok   battcharge week: 2026-08-19T18:00:00Z as route 1: said -523.221797, figure -523.221797
+ok   battcharge week: 2026-08-19T19:00:00Z as route 1: said -658.707411, figure -658.707411
+ok   battcharge week: 2026-08-19T20:00:00Z as route 1: said -842.680967, figure -842.680967
+ok   battcharge week: 2026-08-19T21:00:00Z as route 1: said -708.488207, figure -708.488207
+ok   battcharge week: 2026-08-19T22:00:00Z as route 1: said -529.135888, figure -529.135888
+ok   battcharge week: 2026-08-19T23:00:00Z as route 1: said 1253.926055, figure 1253.926055
+ok   battcharge week: 2026-08-20T00:00:00Z as route 1: said 7757.138218, figure 7757.138218
+ok   battcharge week: 2026-08-20T01:00:00Z as route 1: said 10128.121313, figure 10128.121313
+ok   battcharge week: 2026-08-20T02:00:00Z as route 1: said 4993.710769, figure 4993.710769
+ok   battcharge week: 2026-08-20T03:00:00Z as route 1: said 1592.2538610000001, figure 1592.2538610000001
+ok   battcharge week: 2026-08-20T04:00:00Z as route 1: said -286.559147, figure -286.559147
+ok   battcharge week: 2026-08-20T05:00:00Z as route 1: said -716.6406870000001, figure -716.6406870000001
+ok   battcharge week: 2026-08-20T06:00:00Z as route 1: said -1215.12965, figure -1215.12965
+ok   battcharge week: 2026-08-20T07:00:00Z as route 1: said -1445.597807, figure -1445.597807
+ok   battcharge week: 2026-08-20T08:00:00Z as route 1: said -1882.139421, figure -1882.139421
+ok   battcharge week: 2026-08-20T09:00:00Z as route 1: said -664.005898, figure -664.005898
+ok   battcharge week: 2026-08-20T10:00:00Z as route 1: said -294.338616, figure -294.338616
+ok   battcharge week: 2026-08-20T11:00:00Z as route 1: said 865.6814320000001, figure 865.6814320000001
+ok   battcharge week: 2026-08-20T12:00:00Z as route 1: said -277.02572299999997, figure -277.02572299999997
+ok   battcharge week: 2026-08-20T13:00:00Z as route 1: said -4947.257833, figure -4947.257833
+ok   battcharge week: 2026-08-20T14:00:00Z as route 1: said -8015.907863, figure -8015.907863
+ok   battcharge week: 2026-08-20T15:00:00Z as route 1: said -6677.359096, figure -6677.359096
+ok   battcharge week: 2026-08-20T16:00:00Z as route 1: said -2689.560578, figure -2689.560578
+ok   battcharge week: 2026-08-20T17:00:00Z as route 1: said -948.38805, figure -948.38805
+ok   battcharge week: 2026-08-20T18:00:00Z as route 1: said -298.459674, figure -298.459674
+ok   battcharge week: 2026-08-20T19:00:00Z as route 1: said -763.391517, figure -763.391517
+ok   battcharge week: 2026-08-20T20:00:00Z as route 1: said -1179.919322, figure -1179.919322
+ok   battcharge week: 2026-08-20T21:00:00Z as route 1: said -925.227586, figure -925.227586
+ok   battcharge week: 2026-08-20T22:00:00Z as route 1: said -354.920469, figure -354.920469
+ok   battcharge week: 2026-08-20T23:00:00Z as route 1: said 724.972588, figure 724.972588
+ok   battcharge week: 2026-08-21T00:00:00Z as route 1: said 8017.816648, figure 8017.816648
+ok   battcharge week: 2026-08-21T01:00:00Z as route 1: said 10608.466213, figure 10608.466213
+ok   battcharge week: 2026-08-21T02:00:00Z as route 1: said 5736.684766, figure 5736.684766
+ok   battcharge week: 2026-08-21T03:00:00Z as route 1: said 1190.156413, figure 1190.156413
+ok   battcharge week: 2026-08-21T04:00:00Z as route 1: said 241.848069, figure 241.848069
+ok   battcharge week: 2026-08-21T05:00:00Z as route 1: said -51.418772999999995, figure -51.418772999999995
+ok   battcharge week: 2026-08-21T06:00:00Z as route 1: said -449.736912, figure -449.736912
+ok   battcharge week: 2026-08-21T07:00:00Z as route 1: said -1181.440534, figure -1181.440534
+ok   battcharge week: 2026-08-21T08:00:00Z as route 1: said -1572.46406, figure -1572.46406
+ok   battcharge week: 2026-08-21T09:00:00Z as route 1: said -975.613195, figure -975.613195
+ok   battcharge week: 2026-08-21T10:00:00Z as route 1: said -291.552404, figure -291.552404
+ok   battcharge week: 2026-08-21T11:00:00Z as route 1: said 1052.24187, figure 1052.24187
+ok   battcharge week: 2026-08-21T12:00:00Z as route 1: said -144.842333, figure -144.842333
+ok   battcharge week: 2026-08-21T13:00:00Z as route 1: said -4999.972697, figure -4999.972697
+ok   battcharge week: 2026-08-21T14:00:00Z as route 1: said -8713.675498, figure -8713.675498
+ok   battcharge week: 2026-08-21T15:00:00Z as route 1: said -8238.983858, figure -8238.983858
+ok   battcharge week: 2026-08-21T16:00:00Z as route 1: said -3716.928145, figure -3716.928145
+ok   battcharge week: 2026-08-21T17:00:00Z as route 1: said -1106.201458, figure -1106.201458
+ok   battcharge week: 2026-08-21T18:00:00Z as route 1: said -487.11323300000004, figure -487.11323300000004
+ok   battcharge week: 2026-08-21T19:00:00Z as route 1: said -1029.13586, figure -1029.13586
+ok   battcharge week: 2026-08-21T20:00:00Z as route 1: said -532.905029, figure -532.905029
+ok   battcharge week: 2026-08-21T21:00:00Z as route 1: said -425.083928, figure -425.083928
+ok   battcharge week: 2026-08-21T22:00:00Z as route 1: said -582.965106, figure -582.965106
+ok   battcharge week: 2026-08-21T23:00:00Z as route 1: said 1320.50768, figure 1320.50768
+ok   battcharge week: 2026-08-22T00:00:00Z as route 1: said 7910.382831, figure 7910.382831
+ok   battcharge week: 2026-08-22T01:00:00Z as route 1: said 10106.48715, figure 10106.48715
+ok   battcharge week: 2026-08-22T02:00:00Z as route 1: said 4550.790816, figure 4550.790816
+ok   battcharge week: 2026-08-22T03:00:00Z as route 1: said 1658.706504, figure 1658.706504
+ok   battcharge week: 2026-08-22T04:00:00Z as route 1: said 255.937514, figure 255.937514
+ok   battcharge week: 2026-08-22T05:00:00Z as route 1: said -110.684388, figure -110.684388
+ok   battcharge week: 2026-08-22T06:00:00Z as route 1: said -679.107073, figure -679.107073
+ok   battcharge week: 2026-08-22T07:00:00Z as route 1: said -548.544517, figure -548.544517
+ok   battcharge week: 2026-08-22T08:00:00Z as route 1: said -465.860521, figure -465.860521
+ok   battcharge week: 2026-08-22T09:00:00Z as route 1: said -1032.8484369999999, figure -1032.8484369999999
+ok   battcharge week: 2026-08-22T10:00:00Z as route 1: said -621.356767, figure -621.356767
+ok   battcharge week: 2026-08-22T11:00:00Z as route 1: said 99.01677099999998, figure 99.01677099999998
+ok   battcharge week: 2026-08-22T12:00:00Z as route 1: said -1021.34593, figure -1021.34593
+ok   battcharge week: 2026-08-22T13:00:00Z as route 1: said -6092.678857, figure -6092.678857
+ok   battcharge week: 2026-08-22T14:00:00Z as route 1: said -9605.70769, figure -9605.70769
+ok   battcharge week: 2026-08-22T15:00:00Z as route 1: said -7052.915423, figure -7052.915423
+ok   battcharge week: 2026-08-22T16:00:00Z as route 1: said -2354.571599, figure -2354.571599
+ok   battcharge week: 2026-08-22T17:00:00Z as route 1: said -631.154992, figure -631.154992
+ok   battcharge week: 2026-08-22T18:00:00Z as route 1: said -181.66192, figure -181.66192
+ok   battcharge week: 2026-08-22T19:00:00Z as route 1: said -97.76385800000001, figure -97.76385800000001
+ok   battcharge week: 2026-08-22T20:00:00Z as route 1: said -677.465655, figure -677.465655
+ok   battcharge week: 2026-08-22T21:00:00Z as route 1: said -306.060743, figure -306.060743
+ok   battcharge week: 2026-08-22T22:00:00Z as route 1: said -151.395691, figure -151.395691
+ok   battcharge week: 2026-08-22T23:00:00Z as route 1: said 2281.077195, figure 2281.077195
+ok   battcharge week: 2026-08-23T00:00:00Z as route 1: said 9671.104934, figure 9671.104934
+ok   battcharge week: 2026-08-23T01:00:00Z as route 1: said 9240.945363, figure 9240.945363
+ok   battcharge week: 2026-08-23T02:00:00Z as route 1: said 4128.543037, figure 4128.543037
+ok   battcharge week: 2026-08-23T03:00:00Z as route 1: said 1901.521866, figure 1901.521866
+ok   battcharge week: 2026-08-23T04:00:00Z as route 1: said 279.995997, figure 279.995997
+ok   battcharge week: 2026-08-23T05:00:00Z as route 1: said 22.639795000000003, figure 22.639795000000003
+ok   battcharge week: 2026-08-23T06:00:00Z as route 1: said -178.860853, figure -178.860853
+ok   battcharge week: 2026-08-23T07:00:00Z as route 1: said -260.34469, figure -260.34469
+ok   battcharge week: 2026-08-23T08:00:00Z as route 1: said -665.60058, figure -665.60058
+ok   battcharge week: 2026-08-23T09:00:00Z as route 1: said -872.920982, figure -872.920982
+ok   battcharge week: 2026-08-23T10:00:00Z as route 1: said -401.909036, figure -401.909036
+ok   battcharge week: 2026-08-23T11:00:00Z as route 1: said -9.396862999999973, figure -9.396862999999973
+ok   battcharge week: 2026-08-23T12:00:00Z as route 1: said -560.992854, figure -560.992854
+ok   battcharge week: 2026-08-23T13:00:00Z as route 1: said -4904.29549, figure -4904.29549
+ok   battcharge week: 2026-08-23T14:00:00Z as route 1: said -9688.391476, figure -9688.391476
+ok   battcharge week: 2026-08-23T15:00:00Z as route 1: said -9360.249649, figure -9360.249649
+ok   battcharge week: 2026-08-23T16:00:00Z as route 1: said -4622.903597, figure -4622.903597
+ok   battcharge week: 2026-08-23T17:00:00Z as route 1: said -1353.104582, figure -1353.104582
+ok   battcharge week: 2026-08-23T18:00:00Z as route 1: said -374.79215800000003, figure -374.79215800000003
+ok   battcharge week: 2026-08-23T19:00:00Z as route 1: said 141.521129, figure 141.521129
+ok   battcharge week: 2026-08-23T20:00:00Z as route 1: said -466.931417, figure -466.931417
+ok   battcharge week: 2026-08-23T21:00:00Z as route 1: said -942.528575, figure -942.528575
+ok   battcharge week: 2026-08-23T22:00:00Z as route 1: said -216.35562, figure -216.35562
+ok   battcharge week: 2026-08-23T23:00:00Z as route 1: said 2381.527246, figure 2381.527246
+ok   battcharge week: 2026-08-24T00:00:00Z as route 1: said 11580.860007, figure 11580.860007
+ok   battcharge week: 2026-08-24T01:00:00Z as route 1: said 10127.764348, figure 10127.764348
+ok   battcharge week: 2026-08-24T02:00:00Z as route 1: said 2648.878675, figure 2648.878675
+ok   battcharge week: 2026-08-24T03:00:00Z as route 1: said -493.13863200000003, figure -493.13863200000003
+ok   battcharge week: 2026-08-24T04:00:00Z as route 1: said -1009.342201, figure -1009.342201
+ok   battcharge week: the record hours fall in the week: said (-10.1349, 11.5809), figure (-10.1349, 11.5809)
+ok   battcharge week: lowest and highest of the week are the records: said (-10.1349, 11.5809), figure (-10.1349, 11.5809)
+ok   battcharge week: eight midnights, Central: said 8, figure 8
+ok   battdam: bought as route 1: said 1218632.5, figure 1218632.5
+ok   battdam: sold as route 1: said 1728490.3, figure 1728490.3
+ok   battdam: drawn as route 1: said 6114014.295449001, figure 6114014.295449001
+ok   battdam: given as route 1: said 4973089.140070001, figure 4973089.140070001
+ok   battdam: said: drew 6.11 TWh, gave back 4.97; bought 1.22 a day ahead (20%), sold 1.73 (35%): said (6.11, 4.97, 1.22, 20.0, 1.73, 35.0), figure (6.11, 4.97, 1.22, 20.0, 1.73, 35.0)
+ok   battdam: said: 6 December to 2 September, 1.51 bought and 2.10 sold: said (1.51, 2.1), figure (1.51, 2.1)
+ok   battdam month: the same months: said ['2026-02', '2026-03', '2026-04', '2026-05', '2026-06', '2026-07', '2026-08'], figure ['2026-02', '2026-03', '2026-04', '2026-05', '2026-06', '2026-07', '2026-08']
+ok   battdam month: 2026-02 bought as route 1: said 118648.2, figure 118648.2
+ok   battdam month: 2026-02 drawn as route 1: said 742114.422966, figure 742114.422966
+ok   battdam month: 2026-03 bought as route 1: said 133581.3, figure 133581.3
+ok   battdam month: 2026-03 drawn as route 1: said 868089.371163, figure 868089.371163
+ok   battdam month: 2026-04 bought as route 1: said 144036.9, figure 144036.9
+ok   battdam month: 2026-04 drawn as route 1: said 838237.184327, figure 838237.184327
+ok   battdam month: 2026-05 bought as route 1: said 196592.9, figure 196592.9
+ok   battdam month: 2026-05 drawn as route 1: said 849002.564127, figure 849002.564127
+ok   battdam month: 2026-06 bought as route 1: said 178252.2, figure 178252.2
+ok   battdam month: 2026-06 drawn as route 1: said 847231.773722, figure 847231.773722
+ok   battdam month: 2026-07 bought as route 1: said 242249.5, figure 242249.5
+ok   battdam month: 2026-07 drawn as route 1: said 999470.790319, figure 999470.790319
+ok   battdam month: 2026-08 bought as route 1: said 205271.5, figure 205271.5
+ok   battdam month: 2026-08 drawn as route 1: said 969868.188825, figure 969868.188825
+ok   battdam month: months sum to the span (bought): said 1218632.5, figure 1218632.5
+ok   battdam month: months sum to the span (drawn): said 6114014.295, figure 6114014.295
+note battdam month: share bought a day ahead by month: Feb 16.0%, Mar 15.4%, Apr 17.2%, May 23.2%, Jun 21.0%, Jul 24.2%, Aug 21.2%
+ok   battdam month: every month under a quarter: said True, figure True

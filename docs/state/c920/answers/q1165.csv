@@ -1,0 +1,19 @@
+# Chain 920, q1165: In which months of 2025 did Canada send the US the most and the least natural gas, and how much more in winter than in summer?
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T02:03:31Z
+# Careful: The Canada Energy Regulator's Natural Gas Trade Summary, pipeline exports to the US, thousand cubic feet (Mcf) a month, 2025; a day's average divides by the month's days. Winter is January, February and December 2025; summer June to August 2025.
+# cer_gas_trade: Retrieved: 20261023T080430Z (UTC) by warehouse/connectors/cer_gas_trade.py (the workbook retrieved 2026-10-23T08:01:13Z, last modified 2026-04-01T18:56:47Z)
+# cer_gas_trade: Source: cer:natural_gas_trade_summary Canada Energy Regulator, Natural Gas Trade Summary (compiled from the CER's monthly Commodity Statistics), https://www.cer-rec.gc.ca/en/data-analysis/energy-commodities/natural-gas/statistics/natural-gas-trade-summary/index.html
+# cer_gas_trade: File holds 1427 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+cer_gas_trade,cer_gas_trade:CA,exports,2025-01-01T00:00:00Z,330692500.7400141,pipeline exports to the US in the month (Mcf),2025-01
+cer_gas_trade,cer_gas_trade:CA,exports,2025-02-01T00:00:00Z,294363678.26999867,pipeline exports to the US in the month (Mcf),2025-02
+cer_gas_trade,cer_gas_trade:CA,exports,2025-03-01T00:00:00Z,269819151.57947093,pipeline exports to the US in the month (Mcf),2025-03
+cer_gas_trade,cer_gas_trade:CA,exports,2025-04-01T00:00:00Z,246700344.4631853,pipeline exports to the US in the month (Mcf),2025-04
+cer_gas_trade,cer_gas_trade:CA,exports,2025-05-01T00:00:00Z,249045472.8384868,pipeline exports to the US in the month (Mcf),2025-05
+cer_gas_trade,cer_gas_trade:CA,exports,2025-06-01T00:00:00Z,255323432.31337088,pipeline exports to the US in the month (Mcf),2025-06
+cer_gas_trade,cer_gas_trade:CA,exports,2025-07-01T00:00:00Z,270097444.62426364,pipeline exports to the US in the month (Mcf),2025-07
+cer_gas_trade,cer_gas_trade:CA,exports,2025-08-01T00:00:00Z,244737280.1190984,pipeline exports to the US in the month (Mcf),2025-08
+cer_gas_trade,cer_gas_trade:CA,exports,2025-09-01T00:00:00Z,228413837.42795077,pipeline exports to the US in the month (Mcf),2025-09
+cer_gas_trade,cer_gas_trade:CA,exports,2025-10-01T00:00:00Z,235982990.69883195,pipeline exports to the US in the month (Mcf),2025-10
+cer_gas_trade,cer_gas_trade:CA,exports,2025-11-01T00:00:00Z,266836960.96670276,pipeline exports to the US in the month (Mcf),2025-11
+cer_gas_trade,cer_gas_trade:CA,exports,2025-12-01T00:00:00Z,308273583.0903804,pipeline exports to the US in the month (Mcf),2025-12

@@ -1,0 +1,127 @@
+# Chain 920, q1102: Which of the climate reference stations held had its sunniest January to September in 2026, against the same months of each year it holds?
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:52:09Z
+# Careful: NOAA's US Climate Reference Network, monthly mean daily solar radiation (MJ per square metre a day): for each station and year, the mean of January to September weighted by the days of each month, years holding all nine months; stations holding 2026 and at least five such years.
+# noaa_uscrn_solar_monthly: Retrieved: 20261023T225951Z (UTC) by warehouse/connectors/noaa_uscrn.py; the latest file retrieved 2026-10-23T21:31:03Z
+# noaa_uscrn_solar_monthly: Source: noaa:uscrn_monthly01 National Oceanic and Atmospheric Administration, National Centers for Environmental Information, U.S. Climate Reference Network, monthly01 product, https://www.ncei.noaa.gov/pub/data/uscrn/products/monthly01/
+# noaa_uscrn_solar_monthly: File holds 2025 rows, one snapshot; the previous file held 2025 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2005-01-01T00:00:00Z,21.883150183150185,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2005
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2006-01-01T00:00:00Z,22.431501831501834,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2006
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2008-01-01T00:00:00Z,12.726642335766424,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2008
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2009-01-01T00:00:00Z,20.606593406593408,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2009
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2010-01-01T00:00:00Z,20.154578754578754,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2010
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2011-01-01T00:00:00Z,23.01098901098901,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2011
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2012-01-01T00:00:00Z,21.153284671532848,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2012
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2013-01-01T00:00:00Z,21.927472527472528,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2013
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2014-01-01T00:00:00Z,21.375824175824178,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2014
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2015-01-01T00:00:00Z,20.804395604395605,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2015
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2016-01-01T00:00:00Z,20.696350364963504,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2016
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2017-01-01T00:00:00Z,20.751648351648353,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2017
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2018-01-01T00:00:00Z,20.244322344322345,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2018
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2019-01-01T00:00:00Z,19.753846153846155,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2019
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2020-01-01T00:00:00Z,21.025912408759126,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2020
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2021-01-01T00:00:00Z,20.893406593406592,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2021
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2022-01-01T00:00:00Z,22.293040293040292,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2022
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2023-01-01T00:00:00Z,20.767399267399266,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2023
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2024-01-01T00:00:00Z,20.467518248175185,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2024
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2025-01-01T00:00:00Z,20.24029304029304,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2025
+noaa_uscrn_solar_monthly,uscrn:03047,"solar_radiation, January to September",2026-01-01T00:00:00Z,20.554212454212454,"mean daily radiation, January to September (MJ/m2-day)",TX Monahans 6 ENE 2026
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2007-01-01T00:00:00Z,18.052014652014652,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2007
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2008-01-01T00:00:00Z,20.443795620437957,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2008
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2009-01-01T00:00:00Z,19.86080586080586,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2009
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2010-01-01T00:00:00Z,17.375091575091574,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2010
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2011-01-01T00:00:00Z,21.2021978021978,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2011
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2012-01-01T00:00:00Z,19.44160583941606,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2012
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2013-01-01T00:00:00Z,20.673992673992675,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2013
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2014-01-01T00:00:00Z,20.146520146520146,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2014
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2015-01-01T00:00:00Z,18.927472527472528,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2015
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2016-01-01T00:00:00Z,19.668978102189783,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2016
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2017-01-01T00:00:00Z,19.358974358974358,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2017
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2018-01-01T00:00:00Z,19.13186813186813,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2018
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2019-01-01T00:00:00Z,18.31794871794872,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2019
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2020-01-01T00:00:00Z,18.892335766423358,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2020
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2021-01-01T00:00:00Z,18.434065934065934,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2021
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2022-01-01T00:00:00Z,20.08315018315018,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2022
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2023-01-01T00:00:00Z,18.965567765567766,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2023
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2024-01-01T00:00:00Z,18.69087591240876,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2024
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2025-01-01T00:00:00Z,18.88131868131868,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2025
+noaa_uscrn_solar_monthly,uscrn:03072,"solar_radiation, January to September",2026-01-01T00:00:00Z,18.78095238095238,"mean daily radiation, January to September (MJ/m2-day)",TX Bronte 11 NNE 2026
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2004-01-01T00:00:00Z,20.334306569343063,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2004
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2005-01-01T00:00:00Z,19.173992673992675,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2005
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2006-01-01T00:00:00Z,18.571428571428573,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2006
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2007-01-01T00:00:00Z,20.67142857142857,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2007
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2008-01-01T00:00:00Z,20.029927007299268,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2008
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2009-01-01T00:00:00Z,20.97032967032967,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2009
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2010-01-01T00:00:00Z,19.22564102564103,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2010
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2011-01-01T00:00:00Z,19.391575091575092,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2011
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2012-01-01T00:00:00Z,19.732846715328467,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2012
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2013-01-01T00:00:00Z,20.495604395604396,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2013
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2014-01-01T00:00:00Z,20.016849816849817,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2014
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2015-01-01T00:00:00Z,19.503663003663004,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2015
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2016-01-01T00:00:00Z,19.51204379562044,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2016
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2017-01-01T00:00:00Z,19.043956043956044,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2017
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2019-01-01T00:00:00Z,17.455677655677654,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2019
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2020-01-01T00:00:00Z,18.64744525547445,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2020
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2021-01-01T00:00:00Z,19.216483516483517,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2021
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2022-01-01T00:00:00Z,20.37142857142857,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2022
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2023-01-01T00:00:00Z,18.064468864468864,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2023
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2024-01-01T00:00:00Z,18.2963503649635,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2024
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2025-01-01T00:00:00Z,19.13113553113553,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2025
+noaa_uscrn_solar_monthly,uscrn:04222,"solar_radiation, January to September",2026-01-01T00:00:00Z,18.886446886446887,"mean daily radiation, January to September (MJ/m2-day)",CA Redding 12 WNW 2026
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2009-01-01T00:00:00Z,18.673260073260074,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2009
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2010-01-01T00:00:00Z,18.777655677655677,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2010
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2011-01-01T00:00:00Z,20.515750915750917,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2011
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2012-01-01T00:00:00Z,18.601824817518246,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2012
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2013-01-01T00:00:00Z,18.393406593406592,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2013
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2014-01-01T00:00:00Z,18.14871794871795,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2014
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2015-01-01T00:00:00Z,17.285347985347983,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2015
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2016-01-01T00:00:00Z,18.46021897810219,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2016
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2017-01-01T00:00:00Z,18.06886446886447,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2017
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2018-01-01T00:00:00Z,17.70732600732601,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2018
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2019-01-01T00:00:00Z,17.17948717948718,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2019
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2020-01-01T00:00:00Z,17.28978102189781,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2020
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2021-01-01T00:00:00Z,17.064835164835163,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2021
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2022-01-01T00:00:00Z,18.94981684981685,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2022
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2023-01-01T00:00:00Z,17.7978021978022,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2023
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2024-01-01T00:00:00Z,16.942700729927008,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2024
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2025-01-01T00:00:00Z,17.9,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2025
+noaa_uscrn_solar_monthly,uscrn:23907,"solar_radiation, January to September",2026-01-01T00:00:00Z,17.96923076923077,"mean daily radiation, January to September (MJ/m2-day)",TX Austin 33 NW 2026
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2006-01-01T00:00:00Z,22.240293040293043,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2006
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2007-01-01T00:00:00Z,22.412820512820513,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2007
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2008-01-01T00:00:00Z,22.756204379562043,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2008
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2009-01-01T00:00:00Z,22.002930402930403,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2009
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2010-01-01T00:00:00Z,21.506593406593407,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2010
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2011-01-01T00:00:00Z,21.994505494505493,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2011
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2012-01-01T00:00:00Z,21.904379562043797,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2012
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2013-01-01T00:00:00Z,21.897069597069596,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2013
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2014-01-01T00:00:00Z,22.24798534798535,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2014
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2015-01-01T00:00:00Z,21.097435897435897,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2015
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2016-01-01T00:00:00Z,21.444160583941606,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2016
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2017-01-01T00:00:00Z,20.985714285714288,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2017
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2018-01-01T00:00:00Z,20.993040293040295,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2018
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2019-01-01T00:00:00Z,20.805494505494504,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2019
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2020-01-01T00:00:00Z,20.873722627737227,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2020
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2021-01-01T00:00:00Z,20.76153846153846,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2021
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2022-01-01T00:00:00Z,21.279120879120878,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2022
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2023-01-01T00:00:00Z,20.562271062271062,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2023
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2024-01-01T00:00:00Z,20.81970802919708,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2024
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2025-01-01T00:00:00Z,20.61941391941392,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2025
+noaa_uscrn_solar_monthly,uscrn:53139,"solar_radiation, January to September",2026-01-01T00:00:00Z,21.012820512820515,"mean daily radiation, January to September (MJ/m2-day)",CA Stovepipe Wells 1 SW 2026
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2009-01-01T00:00:00Z,21.291208791208792,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2009
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2010-01-01T00:00:00Z,20.536263736263738,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2010
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2011-01-01T00:00:00Z,21.657509157509157,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2011
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2012-01-01T00:00:00Z,12.058029197080293,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2012
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2013-01-01T00:00:00Z,20.536263736263734,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2013
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2014-01-01T00:00:00Z,22.172527472527474,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2014
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2015-01-01T00:00:00Z,21.195238095238096,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2015
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2016-01-01T00:00:00Z,20.872627737226278,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2016
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2017-01-01T00:00:00Z,20.34908424908425,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2017
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2018-01-01T00:00:00Z,20.365567765567768,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2018
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2019-01-01T00:00:00Z,19.497069597069597,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2019
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2020-01-01T00:00:00Z,20.162408759124087,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2020
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2021-01-01T00:00:00Z,19.78937728937729,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2021
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2022-01-01T00:00:00Z,20.528205128205126,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2022
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2023-01-01T00:00:00Z,18.28205128205128,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2023
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2024-01-01T00:00:00Z,19.67080291970803,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2024
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2025-01-01T00:00:00Z,19.56996336996337,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2025
+noaa_uscrn_solar_monthly,uscrn:53151,"solar_radiation, January to September",2026-01-01T00:00:00Z,20.25238095238095,"mean daily radiation, January to September (MJ/m2-day)",CA Fallbrook 5 NE 2026

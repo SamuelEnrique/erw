@@ -1,0 +1,49 @@
+# Chain 920, q1230: Which of America's balancing areas made less electricity in 2025 than in 2023, and by how much?
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T03:02:12Z
+# Careful: The ERW's sums of Form EIA-923's plant rows by their balancing authority code, net generation, MWh (2025 is EIA's final data); plants with no code left out. Generation in an area is not its use: an area that makes less can buy more from its neighbours.
+# eia_annual_generation_ba: Retrieved: 20261019T225937Z (UTC) by warehouse/connectors/eia923_annual_ba.py from the files saved in warehouse/raw/eia923_annual/s323
+# eia_annual_generation_ba: Source: eia:eia923_annual U.S. Energy Information Administration, Form EIA-923 Power Plant Operations Report, annual files, https://www.eia.gov/electricity/data/eia923/
+# eia_annual_generation_ba: File holds 515 rows, 2023-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 515 rows: 515 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia_annual_generation_ba,eia923:CISO,net_generation_mwh,2023-01-01T00:00:00Z,187631386.27,CISO: net generation (MWh),CISO 2023
+eia_annual_generation_ba,eia923:CISO,net_generation_mwh,2025-01-01T00:00:00Z,178484475.959,CISO: net generation (MWh),CISO 2025
+eia_annual_generation_ba,eia923:WALC,net_generation_mwh,2023-01-01T00:00:00Z,16415918.97,WALC: net generation (MWh),WALC 2023
+eia_annual_generation_ba,eia923:WALC,net_generation_mwh,2025-01-01T00:00:00Z,13153575.71,WALC: net generation (MWh),WALC 2025
+eia_annual_generation_ba,eia923:PSEI,net_generation_mwh,2023-01-01T00:00:00Z,13511345.001,PSEI: net generation (MWh),PSEI 2023
+eia_annual_generation_ba,eia923:PSEI,net_generation_mwh,2025-01-01T00:00:00Z,10860083.015,PSEI: net generation (MWh),PSEI 2025
+eia_annual_generation_ba,eia923:WACM,net_generation_mwh,2023-01-01T00:00:00Z,37487777.916,WACM: net generation (MWh),WACM 2023
+eia_annual_generation_ba,eia923:WACM,net_generation_mwh,2025-01-01T00:00:00Z,35631267.171,WACM: net generation (MWh),WACM 2025
+eia_annual_generation_ba,eia923:PNM,net_generation_mwh,2023-01-01T00:00:00Z,16936645.765,PNM: net generation (MWh),PNM 2023
+eia_annual_generation_ba,eia923:PNM,net_generation_mwh,2025-01-01T00:00:00Z,15999658.085,PNM: net generation (MWh),PNM 2025
+eia_annual_generation_ba,eia923:GRID,net_generation_mwh,2023-01-01T00:00:00Z,3918106.2,GRID: net generation (MWh),GRID 2023
+eia_annual_generation_ba,eia923:GRID,net_generation_mwh,2025-01-01T00:00:00Z,2988998.0,GRID: net generation (MWh),GRID 2025
+eia_annual_generation_ba,eia923:LDWP,net_generation_mwh,2023-01-01T00:00:00Z,16925983.092,LDWP: net generation (MWh),LDWP 2023
+eia_annual_generation_ba,eia923:LDWP,net_generation_mwh,2025-01-01T00:00:00Z,16302333.302,LDWP: net generation (MWh),LDWP 2025
+eia_annual_generation_ba,eia923:TEPC,net_generation_mwh,2023-01-01T00:00:00Z,12697132.574,TEPC: net generation (MWh),TEPC 2023
+eia_annual_generation_ba,eia923:TEPC,net_generation_mwh,2025-01-01T00:00:00Z,12122325.505,TEPC: net generation (MWh),TEPC 2025
+eia_annual_generation_ba,eia923:NWMT,net_generation_mwh,2023-01-01T00:00:00Z,17737247.675,NWMT: net generation (MWh),NWMT 2023
+eia_annual_generation_ba,eia923:NWMT,net_generation_mwh,2025-01-01T00:00:00Z,17429242.025,NWMT: net generation (MWh),NWMT 2025
+eia_annual_generation_ba,eia923:TIDC,net_generation_mwh,2023-01-01T00:00:00Z,2321095.0,TIDC: net generation (MWh),TIDC 2023
+eia_annual_generation_ba,eia923:TIDC,net_generation_mwh,2025-01-01T00:00:00Z,2042545.0,TIDC: net generation (MWh),TIDC 2025
+eia_annual_generation_ba,eia923:WAUW,net_generation_mwh,2023-01-01T00:00:00Z,3376550.0,WAUW: net generation (MWh),WAUW 2023
+eia_annual_generation_ba,eia923:WAUW,net_generation_mwh,2025-01-01T00:00:00Z,3135924.0,WAUW: net generation (MWh),WAUW 2025
+eia_annual_generation_ba,eia923:PACW,net_generation_mwh,2023-01-01T00:00:00Z,8618761.003,PACW: net generation (MWh),PACW 2023
+eia_annual_generation_ba,eia923:PACW,net_generation_mwh,2025-01-01T00:00:00Z,8423553.002,PACW: net generation (MWh),PACW 2025
+eia_annual_generation_ba,eia923:YAD,net_generation_mwh,2023-01-01T00:00:00Z,825435.0,YAD: net generation (MWh),YAD 2023
+eia_annual_generation_ba,eia923:YAD,net_generation_mwh,2025-01-01T00:00:00Z,651630.0,YAD: net generation (MWh),YAD 2025
+eia_annual_generation_ba,eia923:IID,net_generation_mwh,2023-01-01T00:00:00Z,6150746.488,IID: net generation (MWh),IID 2023
+eia_annual_generation_ba,eia923:IID,net_generation_mwh,2025-01-01T00:00:00Z,5977800.55,IID: net generation (MWh),IID 2025
+eia_annual_generation_ba,eia923:DEAA,net_generation_mwh,2023-01-01T00:00:00Z,3496839.0,DEAA: net generation (MWh),DEAA 2023
+eia_annual_generation_ba,eia923:DEAA,net_generation_mwh,2025-01-01T00:00:00Z,3345489.0,DEAA: net generation (MWh),DEAA 2025
+eia_annual_generation_ba,eia923:FMPP,net_generation_mwh,2023-01-01T00:00:00Z,13630172.249,FMPP: net generation (MWh),FMPP 2023
+eia_annual_generation_ba,eia923:FMPP,net_generation_mwh,2025-01-01T00:00:00Z,13577243.948,FMPP: net generation (MWh),FMPP 2025
+eia_annual_generation_ba,eia923:GWA,net_generation_mwh,2023-01-01T00:00:00Z,456345.0,GWA: net generation (MWh),GWA 2023
+eia_annual_generation_ba,eia923:GWA,net_generation_mwh,2025-01-01T00:00:00Z,412584.0,GWA: net generation (MWh),GWA 2025
+eia_annual_generation_ba,eia923:WWA,net_generation_mwh,2023-01-01T00:00:00Z,563641.0,WWA: net generation (MWh),WWA 2023
+eia_annual_generation_ba,eia923:WWA,net_generation_mwh,2025-01-01T00:00:00Z,525495.0,WWA: net generation (MWh),WWA 2025
+eia_annual_generation_ba,eia923:GRIS,net_generation_mwh,2023-01-01T00:00:00Z,1232745.0,GRIS: net generation (MWh),GRIS 2023
+eia_annual_generation_ba,eia923:GRIS,net_generation_mwh,2025-01-01T00:00:00Z,1200208.0,GRIS: net generation (MWh),GRIS 2025
+eia_annual_generation_ba,eia923:TAL,net_generation_mwh,2023-01-01T00:00:00Z,3162847.002,TAL: net generation (MWh),TAL 2023
+eia_annual_generation_ba,eia923:TAL,net_generation_mwh,2025-01-01T00:00:00Z,3156053.001,TAL: net generation (MWh),TAL 2025
+eia_annual_generation_ba,eia923:HST,net_generation_mwh,2023-01-01T00:00:00Z,-3965.0,HST: net generation (MWh),HST 2023
+eia_annual_generation_ba,eia923:HST,net_generation_mwh,2025-01-01T00:00:00Z,-4346.0,HST: net generation (MWh),HST 2025

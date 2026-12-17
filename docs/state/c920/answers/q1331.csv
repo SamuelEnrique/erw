@@ -1,0 +1,83 @@
+# Chain 920, q1331: In how many states were 1 GW or more of batteries in service in EIA's list of October 2026, against the end of 2020?
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:50:09Z
+# Careful: EIA-860's batteries as listed in October 2026: nameplate MW of each battery operating. The end of 2020 is read from the same list: batteries that began operating by 2020 and are still listed as operable, or retired after 2020; a battery retired and dropped from EIA's list before then is not in it. Power (MW), not hours of storage; small home batteries are not in EIA-860.
+# eia860_storage_generators: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
+# eia860_storage_generators: Source: eia:eia860:energy_storage U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_4_Energy_Storage_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/
+# eia860_storage_generators: File holds 1782 rows, one snapshot; the previous file held 1782 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia860_storage_generators,eia860_storage:AK,battery_mw_operating,2026-10-01T00:00:00Z,131.7,"Alaska: batteries operating, October 2026 (MW)",AK 2026
+eia860_storage_generators,eia860_storage:AL,battery_mw_operating,2026-10-01T00:00:00Z,1.0,"Alabama: batteries operating, October 2026 (MW)",AL 2026
+eia860_storage_generators,eia860_storage:AR,battery_mw_operating,2026-10-01T00:00:00Z,28.2,"Arkansas: batteries operating, October 2026 (MW)",AR 2026
+eia860_storage_generators,eia860_storage:AZ,battery_mw_operating,2026-10-01T00:00:00Z,4940.8,"Arizona: batteries operating, October 2026 (MW)",AZ 2026
+eia860_storage_generators,eia860_storage:CA,battery_mw_operating,2026-10-01T00:00:00Z,14683.8,"California: batteries operating, October 2026 (MW)",CA 2026
+eia860_storage_generators,eia860_storage:CO,battery_mw_operating,2026-10-01T00:00:00Z,470.4,"Colorado: batteries operating, October 2026 (MW)",CO 2026
+eia860_storage_generators,eia860_storage:CT,battery_mw_operating,2026-10-01T00:00:00Z,1.6,"Connecticut: batteries operating, October 2026 (MW)",CT 2026
+eia860_storage_generators,eia860_storage:FL,battery_mw_operating,2026-10-01T00:00:00Z,1182.2,"Florida: batteries operating, October 2026 (MW)",FL 2026
+eia860_storage_generators,eia860_storage:GA,battery_mw_operating,2026-10-01T00:00:00Z,146.2,"Georgia: batteries operating, October 2026 (MW)",GA 2026
+eia860_storage_generators,eia860_storage:HI,battery_mw_operating,2026-10-01T00:00:00Z,514.9,"Hawaii: batteries operating, October 2026 (MW)",HI 2026
+eia860_storage_generators,eia860_storage:IA,battery_mw_operating,2026-10-01T00:00:00Z,10.700000000000001,"Iowa: batteries operating, October 2026 (MW)",IA 2026
+eia860_storage_generators,eia860_storage:ID,battery_mw_operating,2026-10-01T00:00:00Z,459.0,"Idaho: batteries operating, October 2026 (MW)",ID 2026
+eia860_storage_generators,eia860_storage:IL,battery_mw_operating,2026-10-01T00:00:00Z,80.3,"Illinois: batteries operating, October 2026 (MW)",IL 2026
+eia860_storage_generators,eia860_storage:IN,battery_mw_operating,2026-10-01T00:00:00Z,337.3,"Indiana: batteries operating, October 2026 (MW)",IN 2026
+eia860_storage_generators,eia860_storage:MA,battery_mw_operating,2026-10-01T00:00:00Z,488.7,"Massachusetts: batteries operating, October 2026 (MW)",MA 2026
+eia860_storage_generators,eia860_storage:MD,battery_mw_operating,2026-10-01T00:00:00Z,12.3,"Maryland: batteries operating, October 2026 (MW)",MD 2026
+eia860_storage_generators,eia860_storage:ME,battery_mw_operating,2026-10-01T00:00:00Z,239.0,"Maine: batteries operating, October 2026 (MW)",ME 2026
+eia860_storage_generators,eia860_storage:MI,battery_mw_operating,2026-10-01T00:00:00Z,120.30000000000001,"Michigan: batteries operating, October 2026 (MW)",MI 2026
+eia860_storage_generators,eia860_storage:MN,battery_mw_operating,2026-10-01T00:00:00Z,21.0,"Minnesota: batteries operating, October 2026 (MW)",MN 2026
+eia860_storage_generators,eia860_storage:MS,battery_mw_operating,2026-10-01T00:00:00Z,101.5,"Mississippi: batteries operating, October 2026 (MW)",MS 2026
+eia860_storage_generators,eia860_storage:NC,battery_mw_operating,2026-10-01T00:00:00Z,309.8,"North Carolina: batteries operating, October 2026 (MW)",NC 2026
+eia860_storage_generators,eia860_storage:NE,battery_mw_operating,2026-10-01T00:00:00Z,6.0,"Nebraska: batteries operating, October 2026 (MW)",NE 2026
+eia860_storage_generators,eia860_storage:NH,battery_mw_operating,2026-10-01T00:00:00Z,14.0,"New Hampshire: batteries operating, October 2026 (MW)",NH 2026
+eia860_storage_generators,eia860_storage:NJ,battery_mw_operating,2026-10-01T00:00:00Z,120.10000000000001,"New Jersey: batteries operating, October 2026 (MW)",NJ 2026
+eia860_storage_generators,eia860_storage:NM,battery_mw_operating,2026-10-01T00:00:00Z,1034.2,"New Mexico: batteries operating, October 2026 (MW)",NM 2026
+eia860_storage_generators,eia860_storage:NV,battery_mw_operating,2026-10-01T00:00:00Z,1704.0,"Nevada: batteries operating, October 2026 (MW)",NV 2026
+eia860_storage_generators,eia860_storage:NY,battery_mw_operating,2026-10-01T00:00:00Z,236.2,"New York: batteries operating, October 2026 (MW)",NY 2026
+eia860_storage_generators,eia860_storage:OH,battery_mw_operating,2026-10-01T00:00:00Z,38.8,"Ohio: batteries operating, October 2026 (MW)",OH 2026
+eia860_storage_generators,eia860_storage:OK,battery_mw_operating,2026-10-01T00:00:00Z,432.0,"Oklahoma: batteries operating, October 2026 (MW)",OK 2026
+eia860_storage_generators,eia860_storage:OR,battery_mw_operating,2026-10-01T00:00:00Z,523.0,"Oregon: batteries operating, October 2026 (MW)",OR 2026
+eia860_storage_generators,eia860_storage:PA,battery_mw_operating,2026-10-01T00:00:00Z,34.6,"Pennsylvania: batteries operating, October 2026 (MW)",PA 2026
+eia860_storage_generators,eia860_storage:RI,battery_mw_operating,2026-10-01T00:00:00Z,3.0,"Rhode Island: batteries operating, October 2026 (MW)",RI 2026
+eia860_storage_generators,eia860_storage:SC,battery_mw_operating,2026-10-01T00:00:00Z,88.0,"South Carolina: batteries operating, October 2026 (MW)",SC 2026
+eia860_storage_generators,eia860_storage:SD,battery_mw_operating,2026-10-01T00:00:00Z,0.8,"South Dakota: batteries operating, October 2026 (MW)",SD 2026
+eia860_storage_generators,eia860_storage:TX,battery_mw_operating,2026-10-01T00:00:00Z,13909.3,"Texas: batteries operating, October 2026 (MW)",TX 2026
+eia860_storage_generators,eia860_storage:UT,battery_mw_operating,2026-10-01T00:00:00Z,200.0,"Utah: batteries operating, October 2026 (MW)",UT 2026
+eia860_storage_generators,eia860_storage:VA,battery_mw_operating,2026-10-01T00:00:00Z,80.6,"Virginia: batteries operating, October 2026 (MW)",VA 2026
+eia860_storage_generators,eia860_storage:VT,battery_mw_operating,2026-10-01T00:00:00Z,20.9,"Vermont: batteries operating, October 2026 (MW)",VT 2026
+eia860_storage_generators,eia860_storage:WA,battery_mw_operating,2026-10-01T00:00:00Z,4.0,"Washington: batteries operating, October 2026 (MW)",WA 2026
+eia860_storage_generators,eia860_storage:WI,battery_mw_operating,2026-10-01T00:00:00Z,293.9,"Wisconsin: batteries operating, October 2026 (MW)",WI 2026
+eia860_storage_generators,eia860_storage:WV,battery_mw_operating,2026-10-01T00:00:00Z,110.5,"West Virginia: batteries operating, October 2026 (MW)",WV 2026
+eia860_storage_generators,eia860_storage:AK,battery_mw_end_2020,2020-12-31T00:00:00Z,45.2,Alaska: batteries of the list operating at the end of 2020 (MW),AK 2020
+eia860_storage_generators,eia860_storage:AL,battery_mw_end_2020,2020-12-31T00:00:00Z,1.0,Alabama: batteries of the list operating at the end of 2020 (MW),AL 2020
+eia860_storage_generators,eia860_storage:AR,battery_mw_end_2020,2020-12-31T00:00:00Z,18.2,Arkansas: batteries of the list operating at the end of 2020 (MW),AR 2020
+eia860_storage_generators,eia860_storage:AZ,battery_mw_end_2020,2020-12-31T00:00:00Z,40.0,Arizona: batteries of the list operating at the end of 2020 (MW),AZ 2020
+eia860_storage_generators,eia860_storage:CA,battery_mw_end_2020,2020-12-31T00:00:00Z,619.2,California: batteries of the list operating at the end of 2020 (MW),CA 2020
+eia860_storage_generators,eia860_storage:CO,battery_mw_end_2020,2020-12-31T00:00:00Z,9.2,Colorado: batteries of the list operating at the end of 2020 (MW),CO 2020
+eia860_storage_generators,eia860_storage:CT,battery_mw_end_2020,2020-12-31T00:00:00Z,1.6,Connecticut: batteries of the list operating at the end of 2020 (MW),CT 2020
+eia860_storage_generators,eia860_storage:FL,battery_mw_end_2020,2020-12-31T00:00:00Z,41.6,Florida: batteries of the list operating at the end of 2020 (MW),FL 2020
+eia860_storage_generators,eia860_storage:GA,battery_mw_end_2020,2020-12-31T00:00:00Z,2.2,Georgia: batteries of the list operating at the end of 2020 (MW),GA 2020
+eia860_storage_generators,eia860_storage:HI,battery_mw_end_2020,2020-12-31T00:00:00Z,62.0,Hawaii: batteries of the list operating at the end of 2020 (MW),HI 2020
+eia860_storage_generators,eia860_storage:IA,battery_mw_end_2020,2020-12-31T00:00:00Z,1.4000000000000001,Iowa: batteries of the list operating at the end of 2020 (MW),IA 2020
+eia860_storage_generators,eia860_storage:IL,battery_mw_end_2020,2020-12-31T00:00:00Z,96.3,Illinois: batteries of the list operating at the end of 2020 (MW),IL 2020
+eia860_storage_generators,eia860_storage:IN,battery_mw_end_2020,2020-12-31T00:00:00Z,38.0,Indiana: batteries of the list operating at the end of 2020 (MW),IN 2020
+eia860_storage_generators,eia860_storage:LA,battery_mw_end_2020,2020-12-31T00:00:00Z,0.5,Louisiana: batteries of the list operating at the end of 2020 (MW),LA 2020
+eia860_storage_generators,eia860_storage:MA,battery_mw_end_2020,2020-12-31T00:00:00Z,71.2,Massachusetts: batteries of the list operating at the end of 2020 (MW),MA 2020
+eia860_storage_generators,eia860_storage:ME,battery_mw_end_2020,2020-12-31T00:00:00Z,43.1,Maine: batteries of the list operating at the end of 2020 (MW),ME 2020
+eia860_storage_generators,eia860_storage:MI,battery_mw_end_2020,2020-12-31T00:00:00Z,1.1,Michigan: batteries of the list operating at the end of 2020 (MW),MI 2020
+eia860_storage_generators,eia860_storage:MN,battery_mw_end_2020,2020-12-31T00:00:00Z,15.0,Minnesota: batteries of the list operating at the end of 2020 (MW),MN 2020
+eia860_storage_generators,eia860_storage:MO,battery_mw_end_2020,2020-12-31T00:00:00Z,2.2,Missouri: batteries of the list operating at the end of 2020 (MW),MO 2020
+eia860_storage_generators,eia860_storage:NC,battery_mw_end_2020,2020-12-31T00:00:00Z,10.3,North Carolina: batteries of the list operating at the end of 2020 (MW),NC 2020
+eia860_storage_generators,eia860_storage:NE,battery_mw_end_2020,2020-12-31T00:00:00Z,1.5,Nebraska: batteries of the list operating at the end of 2020 (MW),NE 2020
+eia860_storage_generators,eia860_storage:NJ,battery_mw_end_2020,2020-12-31T00:00:00Z,43.2,New Jersey: batteries of the list operating at the end of 2020 (MW),NJ 2020
+eia860_storage_generators,eia860_storage:NM,battery_mw_end_2020,2020-12-31T00:00:00Z,1.8,New Mexico: batteries of the list operating at the end of 2020 (MW),NM 2020
+eia860_storage_generators,eia860_storage:NY,battery_mw_end_2020,2020-12-31T00:00:00Z,69.8,New York: batteries of the list operating at the end of 2020 (MW),NY 2020
+eia860_storage_generators,eia860_storage:OH,battery_mw_end_2020,2020-12-31T00:00:00Z,27.0,Ohio: batteries of the list operating at the end of 2020 (MW),OH 2020
+eia860_storage_generators,eia860_storage:OK,battery_mw_end_2020,2020-12-31T00:00:00Z,10.0,Oklahoma: batteries of the list operating at the end of 2020 (MW),OK 2020
+eia860_storage_generators,eia860_storage:OR,battery_mw_end_2020,2020-12-31T00:00:00Z,5.0,Oregon: batteries of the list operating at the end of 2020 (MW),OR 2020
+eia860_storage_generators,eia860_storage:PA,battery_mw_end_2020,2020-12-31T00:00:00Z,28.4,Pennsylvania: batteries of the list operating at the end of 2020 (MW),PA 2020
+eia860_storage_generators,eia860_storage:SC,battery_mw_end_2020,2020-12-31T00:00:00Z,4.0,South Carolina: batteries of the list operating at the end of 2020 (MW),SC 2020
+eia860_storage_generators,eia860_storage:SD,battery_mw_end_2020,2020-12-31T00:00:00Z,0.8,South Dakota: batteries of the list operating at the end of 2020 (MW),SD 2020
+eia860_storage_generators,eia860_storage:TX,battery_mw_end_2020,2020-12-31T00:00:00Z,221.4,Texas: batteries of the list operating at the end of 2020 (MW),TX 2020
+eia860_storage_generators,eia860_storage:UT,battery_mw_end_2020,2020-12-31T00:00:00Z,1.0,Utah: batteries of the list operating at the end of 2020 (MW),UT 2020
+eia860_storage_generators,eia860_storage:VT,battery_mw_end_2020,2020-12-31T00:00:00Z,10.9,Vermont: batteries of the list operating at the end of 2020 (MW),VT 2020
+eia860_storage_generators,eia860_storage:WA,battery_mw_end_2020,2020-12-31T00:00:00Z,5.0,Washington: batteries of the list operating at the end of 2020 (MW),WA 2020
+eia860_storage_generators,eia860_storage:WV,battery_mw_end_2020,2020-12-31T00:00:00Z,49.5,West Virginia: batteries of the list operating at the end of 2020 (MW),WV 2020

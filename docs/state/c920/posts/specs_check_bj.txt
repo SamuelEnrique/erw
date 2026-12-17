@@ -1,0 +1,158 @@
+ok   storage: pumped storage 1996 as route 1: said 1556000.0, figure 1556000.0
+ok   storage: pumped storage 1997 as route 1: said 1486000.0, figure 1486000.0
+ok   storage: pumped storage 1998 as route 1: said 1624000.0, figure 1624000.0
+ok   storage: pumped storage 1999 as route 1: said 2902496.0, figure 2902496.0
+ok   storage: pumped storage 2000 as route 1: said 2694427.9, figure 2694427.9
+ok   storage: pumped storage 2001 as route 1: said 2422050.2, figure 2422050.2
+ok   storage: pumped storage 2002 as route 1: said 2651654.8, figure 2651654.8
+ok   storage: pumped storage 2003 as route 1: said 2733878.4, figure 2733878.4
+ok   storage: pumped storage 2004 as route 1: said 2648549.0, figure 2648549.0
+ok   storage: pumped storage 2005 as route 1: said 2929758.5, figure 2929758.5
+ok   storage: pumped storage 2006 as route 1: said 3852602.2, figure 3852602.2
+ok   storage: pumped storage 2007 as route 1: said 3859226.2, figure 3859226.2
+ok   storage: pumped storage 2008 as route 1: said 4088941.4, figure 4088941.4
+ok   storage: pumped storage 2009 as route 1: said 3685276.5, figure 3685276.5
+ok   storage: pumped storage 2010 as route 1: said 3150428.0, figure 3150428.0
+ok   storage: pumped storage 2011 as route 1: said 2905560.9, figure 2905560.9
+ok   storage: pumped storage 2012 as route 1: said 2966461.6, figure 2966461.6
+ok   storage: pumped storage 2013 as route 1: said 2903886.4, figure 2903886.4
+ok   storage: pumped storage 2014 as route 1: said 2883483.5, figure 2883483.5
+ok   storage: pumped storage 2015 as route 1: said 2739415.5, figure 2739415.5
+ok   storage: pumped storage 2016 as route 1: said 2959215.3, figure 2959215.3
+ok   storage: pumped storage 2017 as route 1: said 2872483.8, figure 2872483.8
+ok   storage: pumped storage 2018 as route 1: said 2498450.2, figure 2498450.2
+ok   storage: pumped storage 2019 as route 1: said 1838336.8, figure 1838336.8
+ok   storage: pumped storage 2020 as route 1: said 1567132.5, figure 1567132.5
+ok   storage: pumped storage 2021 as route 1: said 1893490.5, figure 1893490.5
+ok   storage: pumped storage 2022 as route 1: said 1990883.1, figure 1990883.1
+ok   storage: pumped storage 2023 as route 1: said 1823340.6, figure 1823340.6
+ok   storage: pumped storage 2024 as route 1: said 2059879.4, figure 2059879.4
+ok   storage: pumped storage 2025 as route 1: said 1437354.9, figure 1437354.9
+ok   storage: batteries 1996 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 1997 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 1998 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 1999 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2000 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2001 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2002 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2003 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2004 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2005 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2006 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2007 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2008 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2009 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2010 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2011 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2012 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2013 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2014 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2015 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2016 as route 1: said 0.0, figure 0.0
+ok   storage: batteries 2017 as route 1: said 453.9, figure 453.9
+ok   storage: batteries 2018 as route 1: said 35981.1, figure 35981.1
+ok   storage: batteries 2019 as route 1: said 81925.7, figure 81925.7
+ok   storage: batteries 2020 as route 1: said 113221.8, figure 113221.8
+ok   storage: batteries 2021 as route 1: said 93839.4, figure 93839.4
+ok   storage: batteries 2022 as route 1: said 194503.1, figure 194503.1
+ok   storage: batteries 2023 as route 1: said 765215.2, figure 765215.2
+ok   storage: batteries 2024 as route 1: said 1455172.6, figure 1455172.6
+ok   storage: batteries 2025 as route 1: said 2273655.2, figure 2273655.2
+ok   storage: said: batteries 2.27 TWh against pumped 1.44 in 2025, the first year (of 30 held); pumped's least of 30; its 2015 to 2024 mean 2.22, 35% above 2025; batteries above every pumped year from 2019; capacity 7.5 GW against 2.7 GW, pumped the same every year from 2015: said (2.27, 1.44, '2025', 30, '2025', 2.22, 35.0, True, 7.5, 2.7, 1), figure (2.27, 1.44, '2025', 30, '2025', 2.22, 35.0, True, 7.5, 2.7, 1)
+ok   pipefuel: 2001 as route 1: said 624964.0, figure 624964.0
+ok   pipefuel: 2002 as route 1: said 666920.0, figure 666920.0
+ok   pipefuel: 2003 as route 1: said 591492.0, figure 591492.0
+ok   pipefuel: 2004 as route 1: said 566187.0, figure 566187.0
+ok   pipefuel: 2005 as route 1: said 584026.0, figure 584026.0
+ok   pipefuel: 2006 as route 1: said 584213.0, figure 584213.0
+ok   pipefuel: 2007 as route 1: said 621364.0, figure 621364.0
+ok   pipefuel: 2008 as route 1: said 647956.0, figure 647956.0
+ok   pipefuel: 2009 as route 1: said 670174.0, figure 670174.0
+ok   pipefuel: 2010 as route 1: said 674124.0, figure 674124.0
+ok   pipefuel: 2011 as route 1: said 687784.0, figure 687784.0
+ok   pipefuel: 2012 as route 1: said 730790.0, figure 730790.0
+ok   pipefuel: 2013 as route 1: said 833061.0, figure 833061.0
+ok   pipefuel: 2014 as route 1: said 700150.0, figure 700150.0
+ok   pipefuel: 2015 as route 1: said 678183.0, figure 678183.0
+ok   pipefuel: 2016 as route 1: said 686732.0, figure 686732.0
+ok   pipefuel: 2017 as route 1: said 722049.0, figure 722049.0
+ok   pipefuel: 2018 as route 1: said 876535.0, figure 876535.0
+ok   pipefuel: 2019 as route 1: said 1018095.0, figure 1018095.0
+ok   pipefuel: 2020 as route 1: said 1020360.0, figure 1020360.0
+ok   pipefuel: 2021 as route 1: said 1131472.0, figure 1131472.0
+ok   pipefuel: 2022 as route 1: said 1252302.0, figure 1252302.0
+ok   pipefuel: 2023 as route 1: said 1248395.0, figure 1248395.0
+ok   pipefuel: 2024 as route 1: said 1277710.0, figure 1277710.0
+ok   pipefuel: 2025 as route 1: said 1295483.0, figure 1295483.0
+ok   pipefuel: share of production 2001 as route 1: said 3.1859405165425856, figure 3.1859405165425856
+ok   pipefuel: share of production 2002 as route 1: said 3.5234967762741216, figure 3.5234967762741216
+ok   pipefuel: share of production 2003 as route 1: said 3.0970528433999993, figure 3.0970528433999993
+ok   pipefuel: share of production 2004 as route 1: said 3.045507609075864, figure 3.045507609075864
+ok   pipefuel: share of production 2005 as route 1: said 3.2354939154924396, figure 3.2354939154924396
+ok   pipefuel: share of production 2006 as route 1: said 3.157292862661087, figure 3.157292862661087
+ok   pipefuel: share of production 2007 as route 1: said 3.225179909961712, figure 3.225179909961712
+ok   pipefuel: share of production 2008 as route 1: said 3.2142903560475076, figure 3.2142903560475076
+ok   pipefuel: share of production 2009 as route 1: said 3.2495090393871098, figure 3.2495090393871098
+ok   pipefuel: share of production 2010 as route 1: said 3.1625989473297538, figure 3.1625989473297538
+ok   pipefuel: share of production 2011 as route 1: said 3.0031771628869404, figure 3.0031771628869404
+ok   pipefuel: share of production 2012 as route 1: said 3.040743609295549, figure 3.040743609295549
+ok   pipefuel: share of production 2013 as route 1: said 3.4416153701781202, figure 3.4416153701781202
+ok   pipefuel: share of production 2014 as route 1: said 2.704367254734091, figure 2.704367254734091
+ok   pipefuel: share of production 2015 as route 1: said 2.50571392468482, figure 2.50571392468482
+ok   pipefuel: share of production 2016 as route 1: said 2.5824647644611947, figure 2.5824647644611947
+ok   pipefuel: share of production 2017 as route 1: said 2.6409422213125446, figure 2.6409422213125446
+ok   pipefuel: share of production 2018 as route 1: said 2.848271903993576, figure 2.848271903993576
+ok   pipefuel: share of production 2019 as route 1: said 3.0033168214503894, figure 3.0033168214503894
+ok   pipefuel: share of production 2020 as route 1: said 3.017822918601742, figure 3.017822918601742
+ok   pipefuel: share of production 2021 as route 1: said 3.2768483185109356, figure 3.2768483185109356
+ok   pipefuel: share of production 2022 as route 1: said 3.4541552983314663, figure 3.4541552983314663
+ok   pipefuel: share of production 2023 as route 1: said 3.315575474820515, figure 3.315575474820515
+ok   pipefuel: share of production 2024 as route 1: said 3.386911430003676, figure 3.386911430003676
+ok   pipefuel: share of production 2025 as route 1: said 3.297436240860121, figure 3.297436240860121
+ok   pipefuel: said: 1.30 tcf 2025, the most of 25; +91% on 2015 (0.68); production +45%; share of production 3.3% 2025, 2.5% 2015 (the low), 3.5% 2002 and 2022, 3.4% 2013: said (1.3, '2025', 25, 91.0, 0.68, 45.0, 3.3, 2.5, '2015', 3.5, 3.4, 3.5), figure (1.3, '2025', 25, 91.0, 0.68, 45.0, 3.3, 2.5, '2015', 3.5, 3.4, 3.5)
+ok   plantcost: nuclear total 2015 as route 1: said 26.54, figure 26.54
+ok   plantcost: nuclear total 2016 as route 1: said 25.23, figure 25.23
+ok   plantcost: nuclear total 2017 as route 1: said 24.47, figure 24.47
+ok   plantcost: nuclear total 2018 as route 1: said 23.87, figure 23.87
+ok   plantcost: nuclear total 2019 as route 1: said 24.81, figure 24.81
+ok   plantcost: nuclear total 2020 as route 1: said 22.77, figure 22.77
+ok   plantcost: nuclear total 2021 as route 1: said 22.77, figure 22.77
+ok   plantcost: nuclear total 2022 as route 1: said 22.64, figure 22.64
+ok   plantcost: nuclear total 2023 as route 1: said 23.02, figure 23.02
+ok   plantcost: nuclear total 2024 as route 1: said 22.83, figure 22.83
+ok   plantcost: nuclear total 2025 as route 1: said 23.89, figure 23.89
+ok   plantcost: gas_turbine_and_small_scale total 2015 as route 1: said 33.33, figure 33.33
+ok   plantcost: gas_turbine_and_small_scale total 2016 as route 1: said 30.18, figure 30.18
+ok   plantcost: gas_turbine_and_small_scale total 2017 as route 1: said 31.75, figure 31.75
+ok   plantcost: gas_turbine_and_small_scale total 2018 as route 1: said 32.41, figure 32.41
+ok   plantcost: gas_turbine_and_small_scale total 2019 as route 1: said 28.37, figure 28.37
+ok   plantcost: gas_turbine_and_small_scale total 2020 as route 1: said 24.54, figure 24.54
+ok   plantcost: gas_turbine_and_small_scale total 2021 as route 1: said 30.19, figure 30.19
+ok   plantcost: gas_turbine_and_small_scale total 2022 as route 1: said 43.3, figure 43.3
+ok   plantcost: gas_turbine_and_small_scale total 2023 as route 1: said 26.46, figure 26.46
+ok   plantcost: gas_turbine_and_small_scale total 2024 as route 1: said 22.94, figure 22.94
+ok   plantcost: gas_turbine_and_small_scale total 2025 as route 1: said 28.22, figure 28.22
+ok   plantcost: fossil_steam total 2015 as route 1: said 37.17, figure 37.17
+ok   plantcost: fossil_steam total 2016 as route 1: said 36.06, figure 36.06
+ok   plantcost: fossil_steam total 2017 as route 1: said 35.4, figure 35.4
+ok   plantcost: fossil_steam total 2018 as route 1: said 35.88, figure 35.88
+ok   plantcost: fossil_steam total 2019 as route 1: said 36.29, figure 36.29
+ok   plantcost: fossil_steam total 2020 as route 1: said 34.83, figure 34.83
+ok   plantcost: fossil_steam total 2021 as route 1: said 35.84, figure 35.84
+ok   plantcost: fossil_steam total 2022 as route 1: said 43.88, figure 43.88
+ok   plantcost: fossil_steam total 2023 as route 1: said 42.67, figure 42.67
+ok   plantcost: fossil_steam total 2024 as route 1: said 41.32, figure 41.32
+ok   plantcost: fossil_steam total 2025 as route 1: said 42.12, figure 42.12
+ok   plantcost: hydro_electric total 2015 as route 1: said 13.9, figure 13.9
+ok   plantcost: hydro_electric total 2016 as route 1: said 12.01, figure 12.01
+ok   plantcost: hydro_electric total 2017 as route 1: said 10.55, figure 10.55
+ok   plantcost: hydro_electric total 2018 as route 1: said 10.82, figure 10.82
+ok   plantcost: hydro_electric total 2019 as route 1: said 10.74, figure 10.74
+ok   plantcost: hydro_electric total 2020 as route 1: said 12.13, figure 12.13
+ok   plantcost: hydro_electric total 2021 as route 1: said 15.03, figure 15.03
+ok   plantcost: hydro_electric total 2022 as route 1: said 15.97, figure 15.97
+ok   plantcost: hydro_electric total 2023 as route 1: said 14.38, figure 14.38
+ok   plantcost: hydro_electric total 2024 as route 1: said 15.43, figure 15.43
+ok   plantcost: hydro_electric total 2025 as route 1: said 16.43, figure 16.43
+ok   plantcost: said: 2025 with fuel nuclear 23.89, gas turbine and small scale 28.22; fuel apart 17.24 against 3.60; fossil steam 42.12, hydro 16.43; nuclear below the gas group in years: said (23.89, 28.22, 17.24, 3.6, 42.12, 16.43, ['2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025']), figure (23.89, 28.22, 17.24, 3.6, 42.12, 16.43, ['2015', '2016', '2017', '2018', '2019', '2020', '2021', '2022', '2023', '2024', '2025'])
+note plantcost: years nuclear below the gas group: 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025

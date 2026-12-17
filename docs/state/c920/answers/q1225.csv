@@ -1,0 +1,16 @@
+# Chain 920, q1225: In which month from December 2025 to August 2026 did Texas's batteries sell the most energy a day ahead, and how much against December 2025?
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T03:02:12Z
+# Careful: The ERW's monthly sums of ERCOT's 60-day day-ahead market disclosure, energy storage resources' awards to sell, MWh, the whole fleet. December 2025 holds 26 days (from 6 December), so the daily mean is given beside the totals. An award is energy sold a day ahead, not energy discharged.
+# ercot_storage_dam_awards_monthly: Retrieved: 20261216T182216Z (UTC) by warehouse/derived/ercot_storage_dam_awards.py, from 2,058,357 rows of ercot_dam_esr_awards
+# ercot_storage_dam_awards_monthly: Source: erw:ercot_storage_dam_awards ERW derived table, ERCOT storage resources' day-ahead awards by month (docs/methods/ercot_storage_dam_awards.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_storage_dam_awards.md
+# ercot_storage_dam_awards_monthly: File holds 1384 rows, rewritten whole by this run.
+table,entity,variable,ts_utc,value,role,label
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2025-12-01T00:00:00Z,126494.5,"ERCOT batteries, energy awarded to sell in the day-ahead market (MWh)",2025-12
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-01-01T00:00:00Z,181770.8,"ERCOT batteries, energy awarded to sell in the day-ahead market (MWh)",2026-01
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-02-01T00:00:00Z,191723.9,"ERCOT batteries, energy awarded to sell in the day-ahead market (MWh)",2026-02
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-03-01T00:00:00Z,262066.0,"ERCOT batteries, energy awarded to sell in the day-ahead market (MWh)",2026-03
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-04-01T00:00:00Z,234785.7,"ERCOT batteries, energy awarded to sell in the day-ahead market (MWh)",2026-04
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-05-01T00:00:00Z,233871.1,"ERCOT batteries, energy awarded to sell in the day-ahead market (MWh)",2026-05
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-06-01T00:00:00Z,228516.7,"ERCOT batteries, energy awarded to sell in the day-ahead market (MWh)",2026-06
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-07-01T00:00:00Z,280537.3,"ERCOT batteries, energy awarded to sell in the day-ahead market (MWh)",2026-07
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-08-01T00:00:00Z,339951.7,"ERCOT batteries, energy awarded to sell in the day-ahead market (MWh)",2026-08

@@ -1,0 +1,21 @@
+# Chain 920, q1207: How many American power plants put out a million tonnes of CO2 or more in 2023, against 2010?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
+# Careful: EPA's Greenhouse Gas Reporting Program, power plants reporting under subpart D, their fossil (non-biogenic) CO2 a year, metric tons; a plant is a GHGRP facility. Only plants that report (25,000 tonnes CO2e or more) are held.
+# epa_ghgrp_power_co2: Retrieved: 20261021T183252Z (UTC) by warehouse/connectors/ghgrp_power.py
+# epa_ghgrp_power_co2: Source: epa:ghgrp U.S. Environmental Protection Agency, Greenhouse Gas Reporting Program, data summary spreadsheets (2023), https://www.epa.gov/ghgreporting/data-sets
+# epa_ghgrp_power_co2: File holds 17035 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+epa_ghgrp_power_co2,ghgrp:plants_1mt,count,2010-01-01T00:00:00Z,457.0,"plants with 1,000,000 t CO2 or more",2010
+epa_ghgrp_power_co2,ghgrp:plants_1mt,count,2011-01-01T00:00:00Z,453.0,"plants with 1,000,000 t CO2 or more",2011
+epa_ghgrp_power_co2,ghgrp:plants_1mt,count,2012-01-01T00:00:00Z,463.0,"plants with 1,000,000 t CO2 or more",2012
+epa_ghgrp_power_co2,ghgrp:plants_1mt,count,2013-01-01T00:00:00Z,440.0,"plants with 1,000,000 t CO2 or more",2013
+epa_ghgrp_power_co2,ghgrp:plants_1mt,count,2014-01-01T00:00:00Z,444.0,"plants with 1,000,000 t CO2 or more",2014
+epa_ghgrp_power_co2,ghgrp:plants_1mt,count,2015-01-01T00:00:00Z,458.0,"plants with 1,000,000 t CO2 or more",2015
+epa_ghgrp_power_co2,ghgrp:plants_1mt,count,2016-01-01T00:00:00Z,442.0,"plants with 1,000,000 t CO2 or more",2016
+epa_ghgrp_power_co2,ghgrp:plants_1mt,count,2017-01-01T00:00:00Z,415.0,"plants with 1,000,000 t CO2 or more",2017
+epa_ghgrp_power_co2,ghgrp:plants_1mt,count,2018-01-01T00:00:00Z,432.0,"plants with 1,000,000 t CO2 or more",2018
+epa_ghgrp_power_co2,ghgrp:plants_1mt,count,2019-01-01T00:00:00Z,437.0,"plants with 1,000,000 t CO2 or more",2019
+epa_ghgrp_power_co2,ghgrp:plants_1mt,count,2020-01-01T00:00:00Z,412.0,"plants with 1,000,000 t CO2 or more",2020
+epa_ghgrp_power_co2,ghgrp:plants_1mt,count,2021-01-01T00:00:00Z,411.0,"plants with 1,000,000 t CO2 or more",2021
+epa_ghgrp_power_co2,ghgrp:plants_1mt,count,2022-01-01T00:00:00Z,431.0,"plants with 1,000,000 t CO2 or more",2022
+epa_ghgrp_power_co2,ghgrp:plants_1mt,count,2023-01-01T00:00:00Z,432.0,"plants with 1,000,000 t CO2 or more",2023

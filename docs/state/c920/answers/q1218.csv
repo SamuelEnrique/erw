@@ -1,0 +1,31 @@
+# Chain 920, q1218: How much of Belgium's electricity came from the sun in 2025, against 2018?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
+# Careful: Statbel, gross electricity production by energy product, solar photovoltaic over the total, MWh (GWh times 1,000), 2018 to 2025. Gross production counts what plants use themselves; rooftop panels are as Statbel counts them.
+# statbel_be_electricity_production_annual: Retrieved: 20261026T000615Z (UTC) by warehouse/connectors/statbel_electricity_production.py; the export retrieved 2026-10-26T00:03:53Z
+# statbel_be_electricity_production_annual: Source: statbel:bestat_gross_electricity_production Statbel (Directorate-General Statistics, Statistics Belgium), beSTAT, Evolution Gross electricity production 2025
+# statbel_be_electricity_production_annual: File holds 200 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statbel_be_electricity_production_annual,statbel_gep:be:nuclear_energy:nuclear_energy,gross_electricity_production,2018-01-01T00:00:00Z,28597000.0,"gross production, nuclear energy (MWh)",2018
+statbel_be_electricity_production_annual,statbel_gep:be:nuclear_energy:nuclear_energy,gross_electricity_production,2019-01-01T00:00:00Z,43523600.0,"gross production, nuclear energy (MWh)",2019
+statbel_be_electricity_production_annual,statbel_gep:be:nuclear_energy:nuclear_energy,gross_electricity_production,2020-01-01T00:00:00Z,34434700.0,"gross production, nuclear energy (MWh)",2020
+statbel_be_electricity_production_annual,statbel_gep:be:nuclear_energy:nuclear_energy,gross_electricity_production,2021-01-01T00:00:00Z,50326200.0,"gross production, nuclear energy (MWh)",2021
+statbel_be_electricity_production_annual,statbel_gep:be:nuclear_energy:nuclear_energy,gross_electricity_production,2022-01-01T00:00:00Z,43879100.0,"gross production, nuclear energy (MWh)",2022
+statbel_be_electricity_production_annual,statbel_gep:be:nuclear_energy:nuclear_energy,gross_electricity_production,2023-01-01T00:00:00Z,32927900.0,"gross production, nuclear energy (MWh)",2023
+statbel_be_electricity_production_annual,statbel_gep:be:nuclear_energy:nuclear_energy,gross_electricity_production,2024-01-01T00:00:00Z,31254600.0,"gross production, nuclear energy (MWh)",2024
+statbel_be_electricity_production_annual,statbel_gep:be:nuclear_energy:nuclear_energy,gross_electricity_production,2025-01-01T00:00:00Z,23835300.0,"gross production, nuclear energy (MWh)",2025
+statbel_be_electricity_production_annual,statbel_gep:be:renewables_and_biofuels:solar_photovoltaic,gross_electricity_production,2018-01-01T00:00:00Z,3903500.0,"gross production, solar photovoltaic (MWh)",2018
+statbel_be_electricity_production_annual,statbel_gep:be:renewables_and_biofuels:solar_photovoltaic,gross_electricity_production,2019-01-01T00:00:00Z,4252400.0,"gross production, solar photovoltaic (MWh)",2019
+statbel_be_electricity_production_annual,statbel_gep:be:renewables_and_biofuels:solar_photovoltaic,gross_electricity_production,2020-01-01T00:00:00Z,5112700.0,"gross production, solar photovoltaic (MWh)",2020
+statbel_be_electricity_production_annual,statbel_gep:be:renewables_and_biofuels:solar_photovoltaic,gross_electricity_production,2021-01-01T00:00:00Z,5623000.0,"gross production, solar photovoltaic (MWh)",2021
+statbel_be_electricity_production_annual,statbel_gep:be:renewables_and_biofuels:solar_photovoltaic,gross_electricity_production,2022-01-01T00:00:00Z,6880600.0,"gross production, solar photovoltaic (MWh)",2022
+statbel_be_electricity_production_annual,statbel_gep:be:renewables_and_biofuels:solar_photovoltaic,gross_electricity_production,2023-01-01T00:00:00Z,7834500.0,"gross production, solar photovoltaic (MWh)",2023
+statbel_be_electricity_production_annual,statbel_gep:be:renewables_and_biofuels:solar_photovoltaic,gross_electricity_production,2024-01-01T00:00:00Z,8562100.0,"gross production, solar photovoltaic (MWh)",2024
+statbel_be_electricity_production_annual,statbel_gep:be:renewables_and_biofuels:solar_photovoltaic,gross_electricity_production,2025-01-01T00:00:00Z,10460000.0,"gross production, solar photovoltaic (MWh)",2025
+statbel_be_electricity_production_annual,statbel_gep:be:total,gross_electricity_production,2018-01-01T00:00:00Z,75039900.0,"gross production, total (MWh)",2018
+statbel_be_electricity_production_annual,statbel_gep:be:total,gross_electricity_production,2019-01-01T00:00:00Z,93644300.0,"gross production, total (MWh)",2019
+statbel_be_electricity_production_annual,statbel_gep:be:total,gross_electricity_production,2020-01-01T00:00:00Z,89453600.0,"gross production, total (MWh)",2020
+statbel_be_electricity_production_annual,statbel_gep:be:total,gross_electricity_production,2021-01-01T00:00:00Z,100481800.0,"gross production, total (MWh)",2021
+statbel_be_electricity_production_annual,statbel_gep:be:total,gross_electricity_production,2022-01-01T00:00:00Z,95950300.0,"gross production, total (MWh)",2022
+statbel_be_electricity_production_annual,statbel_gep:be:total,gross_electricity_production,2023-01-01T00:00:00Z,83663000.0,"gross production, total (MWh)",2023
+statbel_be_electricity_production_annual,statbel_gep:be:total,gross_electricity_production,2024-01-01T00:00:00Z,77156800.0,"gross production, total (MWh)",2024
+statbel_be_electricity_production_annual,statbel_gep:be:total,gross_electricity_production,2025-01-01T00:00:00Z,73054100.0,"gross production, total (MWh)",2025

@@ -1,0 +1,111 @@
+# Chain 920, q1347: In how many states was natural gas half or more of power plant capacity in 2024, against 2004?
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:18:31Z
+# Careful: EIA's net summer capacity of power plants by state and energy source, all producers (utilities, independent producers and the plants of businesses and factories): natural gas over all sources. Capacity is what plants can make on a summer afternoon, not what they make over a year.
+# eia_state_capacity_annual: Retrieved: 20261021T211401Z (UTC) by warehouse/connectors/eia_state_capacity.py; 0 requests of 20
+# eia_state_capacity_annual: Source: eia:electricity/state-electricity-profiles/capability U.S. Energy Information Administration, State Electricity Profiles, net summer capacity (API v2, route electricity/state-electricity-profiles/capability), https://www.eia.gov/electricity/state/
+# eia_state_capacity_annual: File holds 56719 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_state_capacity_annual,eia_state_capacity:AK:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,43.490005402485146,"Alaska: natural gas, share of power plant capacity (%)",AK 2004
+eia_state_capacity_annual,eia_state_capacity:AK:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,44.07023200392514,"Alaska: natural gas, share of power plant capacity (%)",AK 2024
+eia_state_capacity_annual,eia_state_capacity:AL:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,33.63461350213724,"Alabama: natural gas, share of power plant capacity (%)",AL 2004
+eia_state_capacity_annual,eia_state_capacity:AL:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,52.26402371941914,"Alabama: natural gas, share of power plant capacity (%)",AL 2024
+eia_state_capacity_annual,eia_state_capacity:AR:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,45.94015515330624,"Arkansas: natural gas, share of power plant capacity (%)",AR 2004
+eia_state_capacity_annual,eia_state_capacity:AR:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,37.80961601327734,"Arkansas: natural gas, share of power plant capacity (%)",AR 2024
+eia_state_capacity_annual,eia_state_capacity:AZ:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,49.534787978592014,"Arizona: natural gas, share of power plant capacity (%)",AZ 2004
+eia_state_capacity_annual,eia_state_capacity:AZ:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,44.24497741547914,"Arizona: natural gas, share of power plant capacity (%)",AZ 2024
+eia_state_capacity_annual,eia_state_capacity:CA:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,57.23103448275862,"California: natural gas, share of power plant capacity (%)",CA 2004
+eia_state_capacity_annual,eia_state_capacity:CA:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,37.540455415342265,"California: natural gas, share of power plant capacity (%)",CA 2024
+eia_state_capacity_annual,eia_state_capacity:CO:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,40.62810215684505,"Colorado: natural gas, share of power plant capacity (%)",CO 2004
+eia_state_capacity_annual,eia_state_capacity:CO:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,32.92138913839912,"Colorado: natural gas, share of power plant capacity (%)",CO 2024
+eia_state_capacity_annual,eia_state_capacity:CT:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,26.913860512044394,"Connecticut: natural gas, share of power plant capacity (%)",CT 2004
+eia_state_capacity_annual,eia_state_capacity:CT:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,50.662891105752394,"Connecticut: natural gas, share of power plant capacity (%)",CT 2024
+eia_state_capacity_annual,eia_state_capacity:DC:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,0.0,"the District of Columbia: natural gas, share of power plant capacity (%)",DC 2004
+eia_state_capacity_annual,eia_state_capacity:DC:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,33.333333333333336,"the District of Columbia: natural gas, share of power plant capacity (%)",DC 2024
+eia_state_capacity_annual,eia_state_capacity:DE:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,39.58576429404901,"Delaware: natural gas, share of power plant capacity (%)",DE 2004
+eia_state_capacity_annual,eia_state_capacity:DE:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,76.71207992733879,"Delaware: natural gas, share of power plant capacity (%)",DE 2024
+eia_state_capacity_annual,eia_state_capacity:FL:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,45.68839578315632,"Florida: natural gas, share of power plant capacity (%)",FL 2004
+eia_state_capacity_annual,eia_state_capacity:FL:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,69.86261992809523,"Florida: natural gas, share of power plant capacity (%)",FL 2024
+eia_state_capacity_annual,eia_state_capacity:GA:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,34.98074090857596,"Georgia: natural gas, share of power plant capacity (%)",GA 2004
+eia_state_capacity_annual,eia_state_capacity:GA:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,41.229306093694966,"Georgia: natural gas, share of power plant capacity (%)",GA 2024
+eia_state_capacity_annual,eia_state_capacity:HI:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,0.0,"Hawaii: natural gas, share of power plant capacity (%)",HI 2004
+eia_state_capacity_annual,eia_state_capacity:HI:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,0.0,"Hawaii: natural gas, share of power plant capacity (%)",HI 2024
+eia_state_capacity_annual,eia_state_capacity:IA:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,21.944265612066587,"Iowa: natural gas, share of power plant capacity (%)",IA 2004
+eia_state_capacity_annual,eia_state_capacity:IA:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,16.27164033875391,"Iowa: natural gas, share of power plant capacity (%)",IA 2024
+eia_state_capacity_annual,eia_state_capacity:ID:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,16.108506363027463,"Idaho: natural gas, share of power plant capacity (%)",ID 2004
+eia_state_capacity_annual,eia_state_capacity:ID:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,19.934746557069726,"Idaho: natural gas, share of power plant capacity (%)",ID 2024
+eia_state_capacity_annual,eia_state_capacity:IL:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,32.169712545212256,"Illinois: natural gas, share of power plant capacity (%)",IL 2004
+eia_state_capacity_annual,eia_state_capacity:IL:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,34.98958495393179,"Illinois: natural gas, share of power plant capacity (%)",IL 2024
+eia_state_capacity_annual,eia_state_capacity:IN:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,21.463305154484924,"Indiana: natural gas, share of power plant capacity (%)",IN 2004
+eia_state_capacity_annual,eia_state_capacity:IN:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,29.556411343339345,"Indiana: natural gas, share of power plant capacity (%)",IN 2024
+eia_state_capacity_annual,eia_state_capacity:KS:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,34.645161290322584,"Kansas: natural gas, share of power plant capacity (%)",KS 2004
+eia_state_capacity_annual,eia_state_capacity:KS:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,19.72938483873134,"Kansas: natural gas, share of power plant capacity (%)",KS 2024
+eia_state_capacity_annual,eia_state_capacity:KY:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,22.744178937178376,"Kentucky: natural gas, share of power plant capacity (%)",KY 2004
+eia_state_capacity_annual,eia_state_capacity:KY:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,44.093708515592695,"Kentucky: natural gas, share of power plant capacity (%)",KY 2024
+eia_state_capacity_annual,eia_state_capacity:LA:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,75.45306029406177,"Louisiana: natural gas, share of power plant capacity (%)",LA 2004
+eia_state_capacity_annual,eia_state_capacity:LA:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,70.83867938656317,"Louisiana: natural gas, share of power plant capacity (%)",LA 2024
+eia_state_capacity_annual,eia_state_capacity:MA:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,44.00686155385605,"Massachusetts: natural gas, share of power plant capacity (%)",MA 2004
+eia_state_capacity_annual,eia_state_capacity:MA:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,43.60561127818242,"Massachusetts: natural gas, share of power plant capacity (%)",MA 2024
+eia_state_capacity_annual,eia_state_capacity:MD:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,12.3049843987519,"Maryland: natural gas, share of power plant capacity (%)",MD 2004
+eia_state_capacity_annual,eia_state_capacity:MD:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,48.03847105710068,"Maryland: natural gas, share of power plant capacity (%)",MD 2024
+eia_state_capacity_annual,eia_state_capacity:ME:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,39.58930276981853,"Maine: natural gas, share of power plant capacity (%)",ME 2004
+eia_state_capacity_annual,eia_state_capacity:ME:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,28.358663158083168,"Maine: natural gas, share of power plant capacity (%)",ME 2024
+eia_state_capacity_annual,eia_state_capacity:MI:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,33.88179544557062,"Michigan: natural gas, share of power plant capacity (%)",MI 2004
+eia_state_capacity_annual,eia_state_capacity:MI:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,42.876967211584535,"Michigan: natural gas, share of power plant capacity (%)",MI 2024
+eia_state_capacity_annual,eia_state_capacity:MN:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,22.871741577899023,"Minnesota: natural gas, share of power plant capacity (%)",MN 2004
+eia_state_capacity_annual,eia_state_capacity:MN:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,30.371281420555004,"Minnesota: natural gas, share of power plant capacity (%)",MN 2024
+eia_state_capacity_annual,eia_state_capacity:MO:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,26.299603174603174,"Missouri: natural gas, share of power plant capacity (%)",MO 2004
+eia_state_capacity_annual,eia_state_capacity:MO:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,27.161957000832558,"Missouri: natural gas, share of power plant capacity (%)",MO 2024
+eia_state_capacity_annual,eia_state_capacity:MS:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,74.94475303111749,"Mississippi: natural gas, share of power plant capacity (%)",MS 2004
+eia_state_capacity_annual,eia_state_capacity:MS:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,71.16238855717964,"Mississippi: natural gas, share of power plant capacity (%)",MS 2024
+eia_state_capacity_annual,eia_state_capacity:MT:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,1.9095869056897896,"Montana: natural gas, share of power plant capacity (%)",MT 2004
+eia_state_capacity_annual,eia_state_capacity:MT:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,7.707622694048033,"Montana: natural gas, share of power plant capacity (%)",MT 2024
+eia_state_capacity_annual,eia_state_capacity:NC:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,23.01072131864926,"North Carolina: natural gas, share of power plant capacity (%)",NC 2004
+eia_state_capacity_annual,eia_state_capacity:NC:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,41.97475823274605,"North Carolina: natural gas, share of power plant capacity (%)",NC 2024
+eia_state_capacity_annual,eia_state_capacity:ND:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,0.20946795140343527,"North Dakota: natural gas, share of power plant capacity (%)",ND 2004
+eia_state_capacity_annual,eia_state_capacity:ND:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,7.704779214341773,"North Dakota: natural gas, share of power plant capacity (%)",ND 2024
+eia_state_capacity_annual,eia_state_capacity:NE:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,20.421490056396557,"Nebraska: natural gas, share of power plant capacity (%)",NE 2004
+eia_state_capacity_annual,eia_state_capacity:NE:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,18.00666163670157,"Nebraska: natural gas, share of power plant capacity (%)",NE 2024
+eia_state_capacity_annual,eia_state_capacity:NH:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,31.79150035219535,"New Hampshire: natural gas, share of power plant capacity (%)",NH 2004
+eia_state_capacity_annual,eia_state_capacity:NH:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,36.51880187012057,"New Hampshire: natural gas, share of power plant capacity (%)",NH 2024
+eia_state_capacity_annual,eia_state_capacity:NJ:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,47.39827102031826,"New Jersey: natural gas, share of power plant capacity (%)",NJ 2004
+eia_state_capacity_annual,eia_state_capacity:NJ:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,65.5981644967421,"New Jersey: natural gas, share of power plant capacity (%)",NJ 2024
+eia_state_capacity_annual,eia_state_capacity:NM:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,31.03119032463399,"New Mexico: natural gas, share of power plant capacity (%)",NM 2004
+eia_state_capacity_annual,eia_state_capacity:NM:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,26.8780389319784,"New Mexico: natural gas, share of power plant capacity (%)",NM 2024
+eia_state_capacity_annual,eia_state_capacity:NV:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,55.121107266435985,"Nevada: natural gas, share of power plant capacity (%)",NV 2004
+eia_state_capacity_annual,eia_state_capacity:NV:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,46.532178987396264,"Nevada: natural gas, share of power plant capacity (%)",NV 2024
+eia_state_capacity_annual,eia_state_capacity:NY:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,40.515663545452135,"New York: natural gas, share of power plant capacity (%)",NY 2004
+eia_state_capacity_annual,eia_state_capacity:NY:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,53.963044684010015,"New York: natural gas, share of power plant capacity (%)",NY 2024
+eia_state_capacity_annual,eia_state_capacity:OH:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,24.023592241556383,"Ohio: natural gas, share of power plant capacity (%)",OH 2004
+eia_state_capacity_annual,eia_state_capacity:OH:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,53.67210329707091,"Ohio: natural gas, share of power plant capacity (%)",OH 2024
+eia_state_capacity_annual,eia_state_capacity:OK:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,65.0048976645873,"Oklahoma: natural gas, share of power plant capacity (%)",OK 2004
+eia_state_capacity_annual,eia_state_capacity:OK:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,45.51001987049702,"Oklahoma: natural gas, share of power plant capacity (%)",OK 2024
+eia_state_capacity_annual,eia_state_capacity:OR:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,22.93236195049259,"Oregon: natural gas, share of power plant capacity (%)",OR 2004
+eia_state_capacity_annual,eia_state_capacity:OR:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,21.266469587433654,"Oregon: natural gas, share of power plant capacity (%)",OR 2024
+eia_state_capacity_annual,eia_state_capacity:PA:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,19.515544449697217,"Pennsylvania: natural gas, share of power plant capacity (%)",PA 2004
+eia_state_capacity_annual,eia_state_capacity:PA:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,54.90290795137518,"Pennsylvania: natural gas, share of power plant capacity (%)",PA 2024
+eia_state_capacity_annual,eia_state_capacity:RI:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,97.24137931034483,"Rhode Island: natural gas, share of power plant capacity (%)",RI 2004
+eia_state_capacity_annual,eia_state_capacity:RI:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,76.36645561442047,"Rhode Island: natural gas, share of power plant capacity (%)",RI 2024
+eia_state_capacity_annual,eia_state_capacity:SC:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,23.170841593079835,"South Carolina: natural gas, share of power plant capacity (%)",SC 2004
+eia_state_capacity_annual,eia_state_capacity:SC:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,26.636066316948387,"South Carolina: natural gas, share of power plant capacity (%)",SC 2024
+eia_state_capacity_annual,eia_state_capacity:SD:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,14.479127491538172,"South Dakota: natural gas, share of power plant capacity (%)",SD 2004
+eia_state_capacity_annual,eia_state_capacity:SD:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,17.659839468585663,"South Dakota: natural gas, share of power plant capacity (%)",SD 2024
+eia_state_capacity_annual,eia_state_capacity:TN:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,20.39060233974669,"Tennessee: natural gas, share of power plant capacity (%)",TN 2004
+eia_state_capacity_annual,eia_state_capacity:TN:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,29.089259021994447,"Tennessee: natural gas, share of power plant capacity (%)",TN 2024
+eia_state_capacity_annual,eia_state_capacity:TX:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,72.2832892722972,"Texas: natural gas, share of power plant capacity (%)",TX 2004
+eia_state_capacity_annual,eia_state_capacity:TX:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,43.158395047425536,"Texas: natural gas, share of power plant capacity (%)",TX 2024
+eia_state_capacity_annual,eia_state_capacity:US:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,38.42229383254637,"the US: natural gas, share of power plant capacity (%)",US 2004
+eia_state_capacity_annual,eia_state_capacity:US:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,41.15446129899287,"the US: natural gas, share of power plant capacity (%)",US 2024
+eia_state_capacity_annual,eia_state_capacity:UT:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,14.349258649093905,"Utah: natural gas, share of power plant capacity (%)",UT 2004
+eia_state_capacity_annual,eia_state_capacity:UT:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,26.243529365975167,"Utah: natural gas, share of power plant capacity (%)",UT 2024
+eia_state_capacity_annual,eia_state_capacity:VA:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,30.043147546817313,"Virginia: natural gas, share of power plant capacity (%)",VA 2004
+eia_state_capacity_annual,eia_state_capacity:VA:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,47.04818760400048,"Virginia: natural gas, share of power plant capacity (%)",VA 2024
+eia_state_capacity_annual,eia_state_capacity:VT:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,0.0,"Vermont: natural gas, share of power plant capacity (%)",VT 2004
+eia_state_capacity_annual,eia_state_capacity:VT:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,0.0,"Vermont: natural gas, share of power plant capacity (%)",VT 2024
+eia_state_capacity_annual,eia_state_capacity:WA:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,10.94879901159199,"Washington: natural gas, share of power plant capacity (%)",WA 2004
+eia_state_capacity_annual,eia_state_capacity:WA:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,10.929353388022069,"Washington: natural gas, share of power plant capacity (%)",WA 2024
+eia_state_capacity_annual,eia_state_capacity:WI:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,30.086873897108728,"Wisconsin: natural gas, share of power plant capacity (%)",WI 2004
+eia_state_capacity_annual,eia_state_capacity:WI:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,41.93181948572018,"Wisconsin: natural gas, share of power plant capacity (%)",WI 2024
+eia_state_capacity_annual,eia_state_capacity:WV:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,7.838581473555488,"West Virginia: natural gas, share of power plant capacity (%)",WV 2004
+eia_state_capacity_annual,eia_state_capacity:WV:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,7.957219534121256,"West Virginia: natural gas, share of power plant capacity (%)",WV 2024
+eia_state_capacity_annual,eia_state_capacity:WY:TOT:NG,gas_share_of_capacity,2004-01-01T00:00:00Z,1.8609658566594893,"Wyoming: natural gas, share of power plant capacity (%)",WY 2004
+eia_state_capacity_annual,eia_state_capacity:WY:TOT:NG,gas_share_of_capacity,2024-01-01T00:00:00Z,15.408233829698954,"Wyoming: natural gas, share of power plant capacity (%)",WY 2024

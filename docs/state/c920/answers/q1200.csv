@@ -1,0 +1,43 @@
+# Chain 920, q1200: Which of Britain's neighbours sent it the most electricity in 2025, and how did Norway's flow compare with 2022?
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
+# Careful: DESNZ, DUKES 2026, table 5.13: the UK's imports, exports and net imports over each interconnector, MWh (the sheet's GWh), 1998 to 2025; Ireland's two links (to Wales and to Northern Ireland) are counted apart; the link to Norway opened in 2021.
+# desnz_uk_interconnector_flows_annual: Retrieved: 20261025T182339Z (UTC) by warehouse/connectors/desnz_dukes_interconnectors.py; the workbook retrieved 2026-10-25T17:13:14Z; last modified 2026-07-29T17:20:53Z
+# desnz_uk_interconnector_flows_annual: Source: desnz:dukes_5_13_interconnectors Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.13, Net imports and utilisation of interconnectors
+# desnz_uk_interconnector_flows_annual: File holds 642 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_interconnector_flows_annual,desnz_ic:belgium,exports,2025-01-01T00:00:00Z,1752278.5,the UK's exports over the belgium interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:belgium,imports,2025-01-01T00:00:00Z,3742477.0,the UK's imports over the belgium interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:belgium,net_imports,2025-01-01T00:00:00Z,1990198.5,the UK's net imports over the belgium interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:denmark,exports,2025-01-01T00:00:00Z,2211547.5,the UK's exports over the denmark interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:denmark,imports,2025-01-01T00:00:00Z,4753759.0,the UK's imports over the denmark interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:denmark,net_imports,2025-01-01T00:00:00Z,2542211.5,the UK's net imports over the denmark interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:france,exports,2025-01-01T00:00:00Z,683998.5,the UK's exports over the france interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:france,imports,2025-01-01T00:00:00Z,22620443.0,the UK's imports over the france interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:france,net_imports,2025-01-01T00:00:00Z,21936444.5,the UK's net imports over the france interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:ireland_northern_ireland,exports,2025-01-01T00:00:00Z,1769201.8,the UK's exports over the ireland_northern_ireland interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:ireland_northern_ireland,imports,2025-01-01T00:00:00Z,128318.4,the UK's imports over the ireland_northern_ireland interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:ireland_northern_ireland,net_imports,2025-01-01T00:00:00Z,-1640883.4,the UK's net imports over the ireland_northern_ireland interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:ireland_wales,exports,2025-01-01T00:00:00Z,4844782.0,the UK's exports over the ireland_wales interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:ireland_wales,imports,2025-01-01T00:00:00Z,345358.0,the UK's imports over the ireland_wales interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:ireland_wales,net_imports,2025-01-01T00:00:00Z,-4499424.0,the UK's net imports over the ireland_wales interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:netherlands,exports,2025-01-01T00:00:00Z,2468684.5,the UK's exports over the netherlands interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:netherlands,imports,2025-01-01T00:00:00Z,2909631.0,the UK's imports over the netherlands interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:netherlands,net_imports,2025-01-01T00:00:00Z,440946.5,the UK's net imports over the netherlands interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,exports,2021-01-01T00:00:00Z,44426.5,the UK's exports over the norway interconnector (MWh),2021
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,exports,2022-01-01T00:00:00Z,1761673.5,the UK's exports over the norway interconnector (MWh),2022
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,exports,2023-01-01T00:00:00Z,414173.5,the UK's exports over the norway interconnector (MWh),2023
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,exports,2024-01-01T00:00:00Z,282282.5,the UK's exports over the norway interconnector (MWh),2024
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,exports,2025-01-01T00:00:00Z,469238.0,the UK's exports over the norway interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,imports,2021-01-01T00:00:00Z,1456429.5,the UK's imports over the norway interconnector (MWh),2021
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,imports,2022-01-01T00:00:00Z,4546975.5,the UK's imports over the norway interconnector (MWh),2022
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,imports,2023-01-01T00:00:00Z,8945305.0,the UK's imports over the norway interconnector (MWh),2023
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,imports,2024-01-01T00:00:00Z,9903339.0,the UK's imports over the norway interconnector (MWh),2024
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,imports,2025-01-01T00:00:00Z,9429501.5,the UK's imports over the norway interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,net_imports,2021-01-01T00:00:00Z,1412003.0,the UK's net imports over the norway interconnector (MWh),2021
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,net_imports,2022-01-01T00:00:00Z,2785302.0,the UK's net imports over the norway interconnector (MWh),2022
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,net_imports,2023-01-01T00:00:00Z,8531131.5,the UK's net imports over the norway interconnector (MWh),2023
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,net_imports,2024-01-01T00:00:00Z,9621056.5,the UK's net imports over the norway interconnector (MWh),2024
+desnz_uk_interconnector_flows_annual,desnz_ic:norway,net_imports,2025-01-01T00:00:00Z,8960263.5,the UK's net imports over the norway interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:uk_total,exports,2025-01-01T00:00:00Z,14199730.8,the UK's exports over the uk_total interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:uk_total,imports,2025-01-01T00:00:00Z,43929487.9,the UK's imports over the uk_total interconnector (MWh),2025
+desnz_uk_interconnector_flows_annual,desnz_ic:uk_total,net_imports,2025-01-01T00:00:00Z,29729757.1,the UK's net imports over the uk_total interconnector (MWh),2025

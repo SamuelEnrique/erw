@@ -1,0 +1,85 @@
+# Chain 920, q1333: In how many states did oil wells produce more crude oil from January to July 2026 than in the same months of 2019?
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:50:09Z
+# Careful: EIA's crude oil field production by state, thousand barrels, January to July; federal offshore waters (the Gulf of America and the Pacific) are counted apart from any state. EIA revises its latest months, and its newest state figures are partly estimated.
+# eia_crude_production_state_monthly: Retrieved: 20261021T211411Z (UTC) by warehouse/connectors/eia_crude_production_state.py; 0 requests of 20
+# eia_crude_production_state_monthly: Source: eia:petroleum/crd/crpdn U.S. Energy Information Administration, Petroleum Supply Monthly, crude oil field production (API v2, route petroleum/crd/crpdn), https://www.eia.gov/petroleum/supply/monthly/
+# eia_crude_production_state_monthly: File holds 25644 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_crude_production_state_monthly,eia_crude_production:AK,field_production_jan_jul,2019-01-01T00:00:00Z,100.533,"Alaska: crude oil produced, January to July (million barrels)",AK 2019
+eia_crude_production_state_monthly,eia_crude_production:AK,field_production_jan_jul,2026-01-01T00:00:00Z,88.849,"Alaska: crude oil produced, January to July (million barrels)",AK 2026
+eia_crude_production_state_monthly,eia_crude_production:AL,field_production_jan_jul,2019-01-01T00:00:00Z,2.896,"Alabama: crude oil produced, January to July (million barrels)",AL 2019
+eia_crude_production_state_monthly,eia_crude_production:AL,field_production_jan_jul,2026-01-01T00:00:00Z,1.776,"Alabama: crude oil produced, January to July (million barrels)",AL 2026
+eia_crude_production_state_monthly,eia_crude_production:AR,field_production_jan_jul,2019-01-01T00:00:00Z,2.784,"Arkansas: crude oil produced, January to July (million barrels)",AR 2019
+eia_crude_production_state_monthly,eia_crude_production:AR,field_production_jan_jul,2026-01-01T00:00:00Z,2.091,"Arkansas: crude oil produced, January to July (million barrels)",AR 2026
+eia_crude_production_state_monthly,eia_crude_production:AZ,field_production_jan_jul,2019-01-01T00:00:00Z,0.004,"Arizona: crude oil produced, January to July (million barrels)",AZ 2019
+eia_crude_production_state_monthly,eia_crude_production:AZ,field_production_jan_jul,2026-01-01T00:00:00Z,0.002,"Arizona: crude oil produced, January to July (million barrels)",AZ 2026
+eia_crude_production_state_monthly,eia_crude_production:CA,field_production_jan_jul,2019-01-01T00:00:00Z,92.045,"California: crude oil produced, January to July (million barrels)",CA 2019
+eia_crude_production_state_monthly,eia_crude_production:CA,field_production_jan_jul,2026-01-01T00:00:00Z,51.992,"California: crude oil produced, January to July (million barrels)",CA 2026
+eia_crude_production_state_monthly,eia_crude_production:CO,field_production_jan_jul,2019-01-01T00:00:00Z,107.486,"Colorado: crude oil produced, January to July (million barrels)",CO 2019
+eia_crude_production_state_monthly,eia_crude_production:CO,field_production_jan_jul,2026-01-01T00:00:00Z,95.661,"Colorado: crude oil produced, January to July (million barrels)",CO 2026
+eia_crude_production_state_monthly,eia_crude_production:FL,field_production_jan_jul,2019-01-01T00:00:00Z,1.112,"Florida: crude oil produced, January to July (million barrels)",FL 2019
+eia_crude_production_state_monthly,eia_crude_production:FL,field_production_jan_jul,2026-01-01T00:00:00Z,0.494,"Florida: crude oil produced, January to July (million barrels)",FL 2026
+eia_crude_production_state_monthly,eia_crude_production:IL,field_production_jan_jul,2019-01-01T00:00:00Z,4.702,"Illinois: crude oil produced, January to July (million barrels)",IL 2019
+eia_crude_production_state_monthly,eia_crude_production:IL,field_production_jan_jul,2026-01-01T00:00:00Z,3.682,"Illinois: crude oil produced, January to July (million barrels)",IL 2026
+eia_crude_production_state_monthly,eia_crude_production:IN,field_production_jan_jul,2019-01-01T00:00:00Z,0.887,"Indiana: crude oil produced, January to July (million barrels)",IN 2019
+eia_crude_production_state_monthly,eia_crude_production:IN,field_production_jan_jul,2026-01-01T00:00:00Z,0.753,"Indiana: crude oil produced, January to July (million barrels)",IN 2026
+eia_crude_production_state_monthly,eia_crude_production:KS,field_production_jan_jul,2019-01-01T00:00:00Z,19.553,"Kansas: crude oil produced, January to July (million barrels)",KS 2019
+eia_crude_production_state_monthly,eia_crude_production:KS,field_production_jan_jul,2026-01-01T00:00:00Z,14.428,"Kansas: crude oil produced, January to July (million barrels)",KS 2026
+eia_crude_production_state_monthly,eia_crude_production:KY,field_production_jan_jul,2019-01-01T00:00:00Z,1.333,"Kentucky: crude oil produced, January to July (million barrels)",KY 2019
+eia_crude_production_state_monthly,eia_crude_production:KY,field_production_jan_jul,2026-01-01T00:00:00Z,0.96,"Kentucky: crude oil produced, January to July (million barrels)",KY 2026
+eia_crude_production_state_monthly,eia_crude_production:LA,field_production_jan_jul,2019-01-01T00:00:00Z,26.521,"Louisiana: crude oil produced, January to July (million barrels)",LA 2019
+eia_crude_production_state_monthly,eia_crude_production:LA,field_production_jan_jul,2026-01-01T00:00:00Z,14.011,"Louisiana: crude oil produced, January to July (million barrels)",LA 2026
+eia_crude_production_state_monthly,eia_crude_production:MO,field_production_jan_jul,2019-01-01T00:00:00Z,0.053,"Missouri: crude oil produced, January to July (million barrels)",MO 2019
+eia_crude_production_state_monthly,eia_crude_production:MO,field_production_jan_jul,2026-01-01T00:00:00Z,0.027,"Missouri: crude oil produced, January to July (million barrels)",MO 2026
+eia_crude_production_state_monthly,eia_crude_production:MS,field_production_jan_jul,2019-01-01T00:00:00Z,9.844,"Mississippi: crude oil produced, January to July (million barrels)",MS 2019
+eia_crude_production_state_monthly,eia_crude_production:MS,field_production_jan_jul,2026-01-01T00:00:00Z,5.201,"Mississippi: crude oil produced, January to July (million barrels)",MS 2026
+eia_crude_production_state_monthly,eia_crude_production:MT,field_production_jan_jul,2019-01-01T00:00:00Z,13.348,"Montana: crude oil produced, January to July (million barrels)",MT 2019
+eia_crude_production_state_monthly,eia_crude_production:MT,field_production_jan_jul,2026-01-01T00:00:00Z,16.109,"Montana: crude oil produced, January to July (million barrels)",MT 2026
+eia_crude_production_state_monthly,eia_crude_production:ND,field_production_jan_jul,2019-01-01T00:00:00Z,296.762,"North Dakota: crude oil produced, January to July (million barrels)",ND 2019
+eia_crude_production_state_monthly,eia_crude_production:ND,field_production_jan_jul,2026-01-01T00:00:00Z,240.73,"North Dakota: crude oil produced, January to July (million barrels)",ND 2026
+eia_crude_production_state_monthly,eia_crude_production:NE,field_production_jan_jul,2019-01-01T00:00:00Z,1.081,"Nebraska: crude oil produced, January to July (million barrels)",NE 2019
+eia_crude_production_state_monthly,eia_crude_production:NE,field_production_jan_jul,2026-01-01T00:00:00Z,0.8,"Nebraska: crude oil produced, January to July (million barrels)",NE 2026
+eia_crude_production_state_monthly,eia_crude_production:NM,field_production_jan_jul,2019-01-01T00:00:00Z,183.133,"New Mexico: crude oil produced, January to July (million barrels)",NM 2019
+eia_crude_production_state_monthly,eia_crude_production:NM,field_production_jan_jul,2026-01-01T00:00:00Z,492.84,"New Mexico: crude oil produced, January to July (million barrels)",NM 2026
+eia_crude_production_state_monthly,eia_crude_production:NV,field_production_jan_jul,2019-01-01T00:00:00Z,0.155,"Nevada: crude oil produced, January to July (million barrels)",NV 2019
+eia_crude_production_state_monthly,eia_crude_production:NV,field_production_jan_jul,2026-01-01T00:00:00Z,0.072,"Nevada: crude oil produced, January to July (million barrels)",NV 2026
+eia_crude_production_state_monthly,eia_crude_production:NY,field_production_jan_jul,2019-01-01T00:00:00Z,0.163,"New York: crude oil produced, January to July (million barrels)",NY 2019
+eia_crude_production_state_monthly,eia_crude_production:NY,field_production_jan_jul,2026-01-01T00:00:00Z,0.09,"New York: crude oil produced, January to July (million barrels)",NY 2026
+eia_crude_production_state_monthly,eia_crude_production:OH,field_production_jan_jul,2019-01-01T00:00:00Z,15.08,"Ohio: crude oil produced, January to July (million barrels)",OH 2019
+eia_crude_production_state_monthly,eia_crude_production:OH,field_production_jan_jul,2026-01-01T00:00:00Z,30.17,"Ohio: crude oil produced, January to July (million barrels)",OH 2026
+eia_crude_production_state_monthly,eia_crude_production:OK,field_production_jan_jul,2019-01-01T00:00:00Z,125.333,"Oklahoma: crude oil produced, January to July (million barrels)",OK 2019
+eia_crude_production_state_monthly,eia_crude_production:OK,field_production_jan_jul,2026-01-01T00:00:00Z,82.453,"Oklahoma: crude oil produced, January to July (million barrels)",OK 2026
+eia_crude_production_state_monthly,eia_crude_production:PA,field_production_jan_jul,2019-01-01T00:00:00Z,3.73,"Pennsylvania: crude oil produced, January to July (million barrels)",PA 2019
+eia_crude_production_state_monthly,eia_crude_production:PA,field_production_jan_jul,2026-01-01T00:00:00Z,3.332,"Pennsylvania: crude oil produced, January to July (million barrels)",PA 2026
+eia_crude_production_state_monthly,eia_crude_production:R10,field_production_jan_jul,2019-01-01T00:00:00Z,13.834,"R10: crude oil produced, January to July (million barrels)",R10 2019
+eia_crude_production_state_monthly,eia_crude_production:R10,field_production_jan_jul,2026-01-01T00:00:00Z,12.33,"R10: crude oil produced, January to July (million barrels)",R10 2026
+eia_crude_production_state_monthly,eia_crude_production:R20,field_production_jan_jul,2019-01-01T00:00:00Z,468.664,"R20: crude oil produced, January to July (million barrels)",R20 2019
+eia_crude_production_state_monthly,eia_crude_production:R20,field_production_jan_jul,2026-01-01T00:00:00Z,376.626,"R20: crude oil produced, January to July (million barrels)",R20 2026
+eia_crude_production_state_monthly,eia_crude_production:R30,field_production_jan_jul,2019-01-01T00:00:00Z,1667.238,"R30: crude oil produced, January to July (million barrels)",R30 2019
+eia_crude_production_state_monthly,eia_crude_production:R30,field_production_jan_jul,2026-01-01T00:00:00Z,2166.936,"R30: crude oil produced, January to July (million barrels)",R30 2026
+eia_crude_production_state_monthly,eia_crude_production:R3FM,field_production_jan_jul,2019-01-01T00:00:00Z,391.268,"R3FM: crude oil produced, January to July (million barrels)",R3FM 2019
+eia_crude_production_state_monthly,eia_crude_production:R3FM,field_production_jan_jul,2026-01-01T00:00:00Z,430.116,"R3FM: crude oil produced, January to July (million barrels)",R3FM 2026
+eia_crude_production_state_monthly,eia_crude_production:R40,field_production_jan_jul,2019-01-01T00:00:00Z,200.031,"R40: crude oil produced, January to July (million barrels)",R40 2019
+eia_crude_production_state_monthly,eia_crude_production:R40,field_production_jan_jul,2026-01-01T00:00:00Z,214.103,"R40: crude oil produced, January to July (million barrels)",R40 2026
+eia_crude_production_state_monthly,eia_crude_production:R50,field_production_jan_jul,2019-01-01T00:00:00Z,195.138,"R50: crude oil produced, January to July (million barrels)",R50 2019
+eia_crude_production_state_monthly,eia_crude_production:R50,field_production_jan_jul,2026-01-01T00:00:00Z,147.109,"R50: crude oil produced, January to July (million barrels)",R50 2026
+eia_crude_production_state_monthly,eia_crude_production:R5F,field_production_jan_jul,2019-01-01T00:00:00Z,2.403,"R5F: crude oil produced, January to July (million barrels)",R5F 2019
+eia_crude_production_state_monthly,eia_crude_production:R5F,field_production_jan_jul,2026-01-01T00:00:00Z,6.195,"R5F: crude oil produced, January to July (million barrels)",R5F 2026
+eia_crude_production_state_monthly,eia_crude_production:RAKS,field_production_jan_jul,2019-01-01T00:00:00Z,3.098,"RAKS: crude oil produced, January to July (million barrels)",RAKS 2019
+eia_crude_production_state_monthly,eia_crude_production:RAKS,field_production_jan_jul,2026-01-01T00:00:00Z,1.519,"RAKS: crude oil produced, January to July (million barrels)",RAKS 2026
+eia_crude_production_state_monthly,eia_crude_production:SD,field_production_jan_jul,2019-01-01T00:00:00Z,0.689,"South Dakota: crude oil produced, January to July (million barrels)",SD 2019
+eia_crude_production_state_monthly,eia_crude_production:SD,field_production_jan_jul,2026-01-01T00:00:00Z,0.479,"South Dakota: crude oil produced, January to July (million barrels)",SD 2026
+eia_crude_production_state_monthly,eia_crude_production:TN,field_production_jan_jul,2019-01-01T00:00:00Z,0.122,"Tennessee: crude oil produced, January to July (million barrels)",TN 2019
+eia_crude_production_state_monthly,eia_crude_production:TN,field_production_jan_jul,2026-01-01T00:00:00Z,0.097,"Tennessee: crude oil produced, January to July (million barrels)",TN 2026
+eia_crude_production_state_monthly,eia_crude_production:TX,field_production_jan_jul,2019-01-01T00:00:00Z,1050.794,"Texas: crude oil produced, January to July (million barrels)",TX 2019
+eia_crude_production_state_monthly,eia_crude_production:TX,field_production_jan_jul,2026-01-01T00:00:00Z,1220.902,"Texas: crude oil produced, January to July (million barrels)",TX 2026
+eia_crude_production_state_monthly,eia_crude_production:US,field_production_jan_jul,2019-01-01T00:00:00Z,2544.906,"the US: crude oil produced, January to July (million barrels)",US 2019
+eia_crude_production_state_monthly,eia_crude_production:US,field_production_jan_jul,2026-01-01T00:00:00Z,2917.106,"the US: crude oil produced, January to July (million barrels)",US 2026
+eia_crude_production_state_monthly,eia_crude_production:UT,field_production_jan_jul,2019-01-01T00:00:00Z,21.82,"Utah: crude oil produced, January to July (million barrels)",UT 2019
+eia_crude_production_state_monthly,eia_crude_production:UT,field_production_jan_jul,2026-01-01T00:00:00Z,40.479,"Utah: crude oil produced, January to July (million barrels)",UT 2026
+eia_crude_production_state_monthly,eia_crude_production:VA,field_production_jan_jul,2019-01-01T00:00:00Z,0.002,"Virginia: crude oil produced, January to July (million barrels)",VA 2019
+eia_crude_production_state_monthly,eia_crude_production:VA,field_production_jan_jul,2026-01-01T00:00:00Z,0.002,"Virginia: crude oil produced, January to July (million barrels)",VA 2026
+eia_crude_production_state_monthly,eia_crude_production:WV,field_production_jan_jul,2019-01-01T00:00:00Z,8.826,"West Virginia: crude oil produced, January to July (million barrels)",WV 2019
+eia_crude_production_state_monthly,eia_crude_production:WV,field_production_jan_jul,2026-01-01T00:00:00Z,8.414,"West Virginia: crude oil produced, January to July (million barrels)",WV 2026
+eia_crude_production_state_monthly,eia_crude_production:WY,field_production_jan_jul,2019-01-01T00:00:00Z,57.362,"Wyoming: crude oil produced, January to July (million barrels)",WY 2019
+eia_crude_production_state_monthly,eia_crude_production:WY,field_production_jan_jul,2026-01-01T00:00:00Z,61.848,"Wyoming: crude oil produced, January to July (million barrels)",WY 2026

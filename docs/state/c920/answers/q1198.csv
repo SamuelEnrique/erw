@@ -1,0 +1,34 @@
+# Chain 920, q1198: How much electricity did Mauritius use in 2025, against 2017, and in which year the least?
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
+# Careful: Statistics Mauritius, Energy and Water Statistics: electricity sold (MWh) as the electricity used, and generated, the Republic of Mauritius, 2017 to 2025.
+# statsmu_mauritius_electricity_annual: Retrieved: 20261024T114857Z (UTC) by warehouse/connectors/statsmu_mauritius.py; the workbooks retrieved 2026-10-24T10:33:57Z, 2026-10-24T10:33:20Z
+# statsmu_mauritius_electricity_annual: Source: statsmu:energy_water_statistics Statistics Mauritius, Economic and Social Indicators, Energy and Water Statistics 2025 (Issue 1929) and 2023 (Issue 1791), Tables 1, 7 and 8, https://statsmauritius.govmu.org/Pages/Statistics/ESI/Energy_Water/Energy_Water_Yr25.aspx
+# statsmu_mauritius_electricity_annual: File holds 79 rows, 2017-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 79 rows: 0 new, 79 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+statsmu_mauritius_electricity_annual,statsmu:MU,electricity_sold,2017-01-01T00:00:00Z,2618122.77,Mauritius: electricity sold,2017
+statsmu_mauritius_electricity_annual,statsmu:MU,electricity_sold,2018-01-01T00:00:00Z,2650245.509,Mauritius: electricity sold,2018
+statsmu_mauritius_electricity_annual,statsmu:MU,electricity_sold,2019-01-01T00:00:00Z,2754021.812,Mauritius: electricity sold,2019
+statsmu_mauritius_electricity_annual,statsmu:MU,electricity_sold,2020-01-01T00:00:00Z,2448241.295,Mauritius: electricity sold,2020
+statsmu_mauritius_electricity_annual,statsmu:MU,electricity_sold,2021-01-01T00:00:00Z,2524276.304,Mauritius: electricity sold,2021
+statsmu_mauritius_electricity_annual,statsmu:MU,electricity_sold,2022-01-01T00:00:00Z,2698146.961,Mauritius: electricity sold,2022
+statsmu_mauritius_electricity_annual,statsmu:MU,electricity_sold,2023-01-01T00:00:00Z,2813689.062,Mauritius: electricity sold,2023
+statsmu_mauritius_electricity_annual,statsmu:MU,electricity_sold,2024-01-01T00:00:00Z,2931514.018,Mauritius: electricity sold,2024
+statsmu_mauritius_electricity_annual,statsmu:MU,electricity_sold,2025-01-01T00:00:00Z,3069838.29,Mauritius: electricity sold,2025
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_total,2017-01-01T00:00:00Z,3119711.812,Mauritius: generation total,2017
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_total,2018-01-01T00:00:00Z,3131640.908,Mauritius: generation total,2018
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_total,2019-01-01T00:00:00Z,3236583.928,Mauritius: generation total,2019
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_total,2020-01-01T00:00:00Z,2882400.945,Mauritius: generation total,2020
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_total,2021-01-01T00:00:00Z,2992091.384,Mauritius: generation total,2021
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_total,2022-01-01T00:00:00Z,3119225.643,Mauritius: generation total,2022
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_total,2023-01-01T00:00:00Z,3265465.975,Mauritius: generation total,2023
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_total,2024-01-01T00:00:00Z,3417638.739,Mauritius: generation total,2024
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_total,2025-01-01T00:00:00Z,3551556.36,Mauritius: generation total,2025
+statsmu_mauritius_electricity_annual,statsmu:MU,renewable_share,2017-01-01T00:00:00Z,20.0,Mauritius: renewable share,2017
+statsmu_mauritius_electricity_annual,statsmu:MU,renewable_share,2018-01-01T00:00:00Z,20.7,Mauritius: renewable share,2018
+statsmu_mauritius_electricity_annual,statsmu:MU,renewable_share,2019-01-01T00:00:00Z,21.7,Mauritius: renewable share,2019
+statsmu_mauritius_electricity_annual,statsmu:MU,renewable_share,2020-01-01T00:00:00Z,23.9,Mauritius: renewable share,2020
+statsmu_mauritius_electricity_annual,statsmu:MU,renewable_share,2021-01-01T00:00:00Z,21.5,Mauritius: renewable share,2021
+statsmu_mauritius_electricity_annual,statsmu:MU,renewable_share,2022-01-01T00:00:00Z,19.2,Mauritius: renewable share,2022
+statsmu_mauritius_electricity_annual,statsmu:MU,renewable_share,2023-01-01T00:00:00Z,17.6,Mauritius: renewable share,2023
+statsmu_mauritius_electricity_annual,statsmu:MU,renewable_share,2024-01-01T00:00:00Z,18.2,Mauritius: renewable share,2024
+statsmu_mauritius_electricity_annual,statsmu:MU,renewable_share,2025-01-01T00:00:00Z,17.8,Mauritius: renewable share,2025

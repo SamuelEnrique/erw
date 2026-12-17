@@ -1,0 +1,195 @@
+{
+ "id": "plantcost_run",
+ "kind": "run",
+ "title": "What it cost the big utilities to run a nuclear plant and a gas turbine plant, fuel included, for each MWh, 2015 to 2025",
+ "titleLines": 3,
+ "source": "Operating expenses only (operation, maintenance and fuel), no capital; the major investor-owned utilities' plants, dollars as paid. Source: EIA, Electric Power Annual, table 8.4, 2015 to 2025, via ERW (eia_power_costs_annual). Gas turbine is EIA's group 'gas turbine and small scale'.",
+ "x": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2015"
+  },
+  {
+   "i": 2,
+   "label": "2017"
+  },
+  {
+   "i": 4,
+   "label": "2019"
+  },
+  {
+   "i": 6,
+   "label": "2021"
+  },
+  {
+   "i": 8,
+   "label": "2023"
+  },
+  {
+   "i": 10,
+   "label": "2025"
+  }
+ ],
+ "yMax": 40,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 30,
+   "label": "30"
+  },
+  {
+   "v": 40,
+   "label": "$40 a MWh"
+  }
+ ],
+ "series": [
+  {
+   "name": "nuclear",
+   "tone": "cardinal",
+   "values": [
+    26.54,
+    25.23,
+    24.47,
+    23.87,
+    24.81,
+    22.77,
+    22.77,
+    22.64,
+    23.02,
+    22.83,
+    23.89
+   ],
+   "nameI": 3
+  },
+  {
+   "name": "gas turbine and small scale",
+   "tone": "mark",
+   "values": [
+    33.33,
+    30.18,
+    31.75,
+    32.41,
+    28.37,
+    24.54,
+    30.19,
+    43.3,
+    26.46,
+    22.94,
+    28.22
+   ],
+   "nameI": 7
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a MWh to run a nuclear plant, fuel included,"
+ },
+ "notes": [
+  {
+   "i": 10,
+   "dx": -8,
+   "dy": 14,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "2025: nuclear $23.89,",
+    "gas turbine $28.22"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1184",
+  "total_usd_mwh": {
+   "nuclear": {
+    "2015": 26.54,
+    "2016": 25.23,
+    "2017": 24.47,
+    "2018": 23.87,
+    "2019": 24.81,
+    "2020": 22.77,
+    "2021": 22.77,
+    "2022": 22.64,
+    "2023": 23.02,
+    "2024": 22.83,
+    "2025": 23.89
+   },
+   "gas turbine and small scale": {
+    "2015": 33.33,
+    "2016": 30.18,
+    "2017": 31.75,
+    "2018": 32.41,
+    "2019": 28.37,
+    "2020": 24.54,
+    "2021": 30.19,
+    "2022": 43.3,
+    "2023": 26.46,
+    "2024": 22.94,
+    "2025": 28.22
+   },
+   "fossil steam": {
+    "2015": 37.17,
+    "2016": 36.06,
+    "2017": 35.4,
+    "2018": 35.88,
+    "2019": 36.29,
+    "2020": 34.83,
+    "2021": 35.84,
+    "2022": 43.88,
+    "2023": 42.67,
+    "2024": 41.32,
+    "2025": 42.12
+   },
+   "hydro": {
+    "2015": 13.9,
+    "2016": 12.01,
+    "2017": 10.55,
+    "2018": 10.82,
+    "2019": 10.74,
+    "2020": 12.13,
+    "2021": 15.03,
+    "2022": 15.97,
+    "2023": 14.38,
+    "2024": 15.43,
+    "2025": 16.43
+   }
+  }
+ },
+ "frames": 300
+}

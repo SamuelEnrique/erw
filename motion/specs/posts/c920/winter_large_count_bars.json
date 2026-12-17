@@ -1,0 +1,217 @@
+{
+ "id": "winter_large_count_bars",
+ "kind": "bars",
+ "title": "Large grid operators whose busiest winter day used more electricity than their busiest day of the summer before, each winter from 2019 to 2026",
+ "titleLines": 3,
+ "source": "The busiest day: a grid operator's demand totalled over the day, MWh, as EIA sums its hours; winter is December to February, summer June to August before it; the large operators are those whose summer's busiest day was 100,000 MWh or more. Source: U.S. Energy Information Administration, Hourly Electric Grid Monitor (Form EIA-930), via ERW (eia930_daily_demand).",
+ "rows": [
+  {
+   "label": "Winter 19-20",
+   "value": 2,
+   "display": "2 of 21",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 2019 to 2020: 2 of 21 large operators busier in winter"
+  },
+  {
+   "label": "Winter 20-21",
+   "value": 6,
+   "display": "6 of 21",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 2020 to 2021: 6 of 21 large operators busier in winter"
+  },
+  {
+   "label": "Winter 21-22",
+   "value": 6,
+   "display": "6 of 20",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 2021 to 2022: 6 of 20 large operators busier in winter"
+  },
+  {
+   "label": "Winter 22-23",
+   "value": 9,
+   "display": "9 of 20",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 2022 to 2023: 9 of 20 large operators busier in winter"
+  },
+  {
+   "label": "Winter 23-24",
+   "value": 10,
+   "display": "10 of 21",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 2023 to 2024: 10 of 21 large operators busier in winter"
+  },
+  {
+   "label": "Winter 24-25",
+   "value": 10,
+   "display": "10 of 21",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 2024 to 2025: 10 of 21 large operators busier in winter"
+  },
+  {
+   "label": "Winter 25-26",
+   "value": 8,
+   "display": "8 of 20",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "winter 2025 to 2026: 8 of 20 large operators busier in winter"
+  }
+ ],
+ "yMax": 12,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 4,
+   "label": "4"
+  },
+  {
+   "v": 8,
+   "label": "8"
+  },
+  {
+   "v": 12,
+   "label": "12 operators"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "large operators busier in winter,"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 0,
+   "dy": -10,
+   "tone": "mark",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "2 of 21"
+   ]
+  },
+  {
+   "i": 6,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "8 of 20"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1368",
+  "large_busier_in_winter": {
+   "2019": [
+    "BPAT",
+    "TVA"
+   ],
+   "2020": [
+    "BPAT",
+    "ERCO",
+    "LGEE",
+    "MISO",
+    "SWPP",
+    "TVA"
+   ],
+   "2021": [
+    "BPAT",
+    "CPLE",
+    "DUK",
+    "ERCO",
+    "FPC",
+    "TVA"
+   ],
+   "2022": [
+    "BPAT",
+    "CPLE",
+    "DUK",
+    "ERCO",
+    "FPC",
+    "LGEE",
+    "PJM",
+    "SOCO",
+    "TVA"
+   ],
+   "2023": [
+    "BPAT",
+    "CPLE",
+    "DUK",
+    "ERCO",
+    "LGEE",
+    "PJM",
+    "SOCO",
+    "SWPP",
+    "TVA",
+    "WACM"
+   ],
+   "2024": [
+    "BPAT",
+    "CPLE",
+    "DUK",
+    "ERCO",
+    "FPC",
+    "LGEE",
+    "MISO",
+    "PJM",
+    "SOCO",
+    "TVA"
+   ],
+   "2025": [
+    "BPAT",
+    "CPLE",
+    "DUK",
+    "ERCO",
+    "FPC",
+    "LGEE",
+    "SOCO",
+    "TVA"
+   ]
+  },
+  "large_held": {
+   "2019": 21,
+   "2020": 21,
+   "2021": 20,
+   "2022": 20,
+   "2023": 21,
+   "2024": 21,
+   "2025": 20
+  },
+  "names_2025_26": [
+   "Bonneville Power Administration",
+   "Duke Energy Progress East",
+   "Duke Energy Carolinas",
+   "ERCOT",
+   "Duke Energy Florida",
+   "LG&E and KU",
+   "Southern Company",
+   "Tennessee Valley Authority"
+  ],
+  "hourly_check": "16 of the 23 operators with a busier winter day of 2025 to 2026 also had a higher winter hour; ERCOT did not"
+ }
+}

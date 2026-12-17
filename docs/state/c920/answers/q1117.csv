@@ -1,0 +1,20 @@
+# Chain 920, q1117: How much of America's coal power is fitted to scrub sulphur from its smoke, in EIA's list of October 2026, and in which state the most?
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:52:09Z
+# Careful: Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. Coal generators operating in EIA-860M of October 2026 (nameplate MW), linked by plant and generator to the coal boilers operating in EIA-860 for 2025, and through each boiler's SO2 control ids to the operating SO2 controls. A scrubber is EIA's flue gas desulfurization: codes SP, SD, TR, VE, CD, JB, PA, MA; other SO2 controls (dry sorbent injection and the like) are counted apart. A generator with several boilers takes its best-fitted boiler.
+# eia860_emission_controls: Retrieved: 20261023T062130Z (UTC) by warehouse/connectors/eia860_environment.py (the zip retrieved 2026-10-23T03:33:49Z)
+# eia860_emission_controls: Source: eia:eia860:emission_controls U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, environmental schedules, https://www.eia.gov/electricity/data/eia860/
+# eia860_emission_controls: File holds 5375 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia860_boilers: Retrieved: 20261023T062130Z (UTC) by warehouse/connectors/eia860_environment.py (the zip retrieved 2026-10-23T03:33:49Z)
+# eia860_boilers: Source: eia:eia860:boilers U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, environmental schedules, https://www.eia.gov/electricity/data/eia860/
+# eia860_boilers: File holds 4384 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+table,entity,variable,ts_utc,value,role,label
+eia860m_operating_generators,eia860m:coal:US,"nameplate_mw, scrubber",2026-10-01T00:00:00Z,140311.3,coal MW by SO2 control,scrubber
+eia860m_operating_generators,eia860m:coal:US,"nameplate_mw, other_so2",2026-10-01T00:00:00Z,10958.9,coal MW by SO2 control,other_so2
+eia860m_operating_generators,eia860m:coal:US,"nameplate_mw, none",2026-10-01T00:00:00Z,25579.4,coal MW by SO2 control,none
+eia860m_operating_generators,eia860m:coal:US,"nameplate_mw, unlinked",2026-10-01T00:00:00Z,5308.400000000001,coal MW by SO2 control,unlinked
+eia860m_operating_generators,eia860m:coal:WV,"nameplate_mw, scrubber",2026-10-01T00:00:00Z,12907.1,"coal MW with a scrubber, by state",WV
+eia860m_operating_generators,eia860m:coal:TX,"nameplate_mw, scrubber",2026-10-01T00:00:00Z,10267.3,"coal MW with a scrubber, by state",TX
+eia860m_operating_generators,eia860m:coal:IN,"nameplate_mw, scrubber",2026-10-01T00:00:00Z,10115.7,"coal MW with a scrubber, by state",IN

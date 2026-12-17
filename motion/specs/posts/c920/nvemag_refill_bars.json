@@ -1,0 +1,359 @@
+{
+ "id": "nvemag_refill_bars",
+ "kind": "bars",
+ "title": "The fullest Norway's hydropower lakes got between April and mid-October, each year since 1995",
+ "titleLines": 3,
+ "source": "The highest weekly filling from week 14 to week 42. Source: NVE, reservoir statistics, all Norway's reservoirs, filling in percent of capacity, by ISO week, 1995 to week 42 of 2026 (the week to 18 October, the newest the ERW holds), via ERW (nve_norway_reservoirs_weekly).",
+ "rows": [
+  {
+   "label": "1995",
+   "value": 94.764,
+   "display": "95%",
+   "tone": "mark",
+   "tick": true,
+   "name": "1995"
+  },
+  {
+   "label": "1996",
+   "value": 63.754,
+   "display": "64%",
+   "tone": "ink",
+   "tick": false,
+   "name": "1996"
+  },
+  {
+   "label": "1997",
+   "value": 90.056,
+   "display": "90%",
+   "tone": "mark",
+   "tick": false,
+   "name": "1997"
+  },
+  {
+   "label": "1998",
+   "value": 92.673,
+   "display": "93%",
+   "tone": "mark",
+   "tick": false,
+   "name": "1998"
+  },
+  {
+   "label": "1999",
+   "value": 90.163,
+   "display": "90%",
+   "tone": "mark",
+   "tick": false,
+   "name": "1999"
+  },
+  {
+   "label": "2000",
+   "value": 94.618,
+   "display": "95%",
+   "tone": "mark",
+   "tick": true,
+   "name": "2000"
+  },
+  {
+   "label": "2001",
+   "value": 87.074,
+   "display": "87%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2001"
+  },
+  {
+   "label": "2002",
+   "value": 88.003,
+   "display": "88%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2002"
+  },
+  {
+   "label": "2003",
+   "value": 73.375,
+   "display": "73%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2003"
+  },
+  {
+   "label": "2004",
+   "value": 80.755,
+   "display": "81%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2004"
+  },
+  {
+   "label": "2005",
+   "value": 89.385,
+   "display": "89%",
+   "tone": "mark",
+   "tick": true,
+   "name": "2005"
+  },
+  {
+   "label": "2006",
+   "value": 64.285,
+   "display": "64%",
+   "tone": "ink",
+   "tick": false,
+   "name": "2006"
+  },
+  {
+   "label": "2007",
+   "value": 93.983,
+   "display": "94%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2007"
+  },
+  {
+   "label": "2008",
+   "value": 86.894,
+   "display": "87%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2008"
+  },
+  {
+   "label": "2009",
+   "value": 89.245,
+   "display": "89%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2009"
+  },
+  {
+   "label": "2010",
+   "value": 71.591,
+   "display": "72%",
+   "tone": "mark",
+   "tick": true,
+   "name": "2010"
+  },
+  {
+   "label": "2011",
+   "value": 87.918,
+   "display": "88%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2011"
+  },
+  {
+   "label": "2012",
+   "value": 92.245,
+   "display": "92%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2012"
+  },
+  {
+   "label": "2013",
+   "value": 77.919,
+   "display": "78%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2013"
+  },
+  {
+   "label": "2014",
+   "value": 81.214,
+   "display": "81%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2014"
+  },
+  {
+   "label": "2015",
+   "value": 92.805,
+   "display": "93%",
+   "tone": "mark",
+   "tick": true,
+   "name": "2015"
+  },
+  {
+   "label": "2016",
+   "value": 86.252,
+   "display": "86%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2016"
+  },
+  {
+   "label": "2017",
+   "value": 86.244,
+   "display": "86%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2017"
+  },
+  {
+   "label": "2018",
+   "value": 81.332,
+   "display": "81%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2018"
+  },
+  {
+   "label": "2019",
+   "value": 82.788,
+   "display": "83%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2019"
+  },
+  {
+   "label": "2020",
+   "value": 94.983,
+   "display": "95%",
+   "tone": "mark",
+   "tick": true,
+   "name": "2020"
+  },
+  {
+   "label": "2021",
+   "value": 69.5,
+   "display": "70%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2021"
+  },
+  {
+   "label": "2022",
+   "value": 75.354,
+   "display": "75%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2022"
+  },
+  {
+   "label": "2023",
+   "value": 86.693,
+   "display": "87%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2023"
+  },
+  {
+   "label": "2024",
+   "value": 84.097,
+   "display": "84%",
+   "tone": "mark",
+   "tick": false,
+   "name": "2024"
+  },
+  {
+   "label": "2025",
+   "value": 81.384,
+   "display": "81%",
+   "tone": "mark",
+   "tick": true,
+   "name": "2025"
+  },
+  {
+   "label": "2026",
+   "value": 69.259,
+   "display": "69%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026"
+  }
+ ],
+ "lead": 1,
+ "yMax": 100,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 25,
+   "label": "25"
+  },
+  {
+   "v": 50,
+   "label": "50"
+  },
+  {
+   "v": 75,
+   "label": "75"
+  },
+  {
+   "v": 100,
+   "label": "100% full"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "full at most, April to mid-October,"
+ },
+ "notes": [
+  {
+   "i": 31,
+   "dx": -6,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "2026: 69%,",
+    "third lowest of 32"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1142",
+  "refill_highest_pct": {
+   "1996": 63.75397,
+   "2006": 64.28528,
+   "2026": 69.25853,
+   "2021": 69.500494,
+   "2010": 71.59096,
+   "2003": 73.375046,
+   "2022": 75.35362,
+   "2013": 77.919275,
+   "2004": 80.755043,
+   "2014": 81.21365,
+   "2018": 81.331587,
+   "2025": 81.383866,
+   "2019": 82.78803,
+   "2024": 84.097105,
+   "2017": 86.243516,
+   "2016": 86.25184,
+   "2023": 86.693335,
+   "2008": 86.894435,
+   "2001": 87.0737,
+   "2011": 87.917924,
+   "2002": 88.00305,
+   "2009": 89.24484,
+   "2005": 89.38496,
+   "1997": 90.056115,
+   "1999": 90.1629,
+   "2012": 92.24459,
+   "1998": 92.67275,
+   "2015": 92.80495,
+   "2007": 93.98316,
+   "2000": 94.61816,
+   "1995": 94.763875,
+   "2020": 94.983155
+  }
+ }
+}

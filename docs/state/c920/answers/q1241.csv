@@ -1,0 +1,19 @@
+# Chain 920, q1241: Which state's power plants held the most fuel oil at the end of July 2026, against the end of July 2019?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
+# Careful: EIA's fuel stocks at power plants, the electric power sector, petroleum liquids (fuel oil and other liquids), thousand barrels at the month's end; the states, Puerto Rico among them. Stocks at the end of July are what plants hold going into the second half of the year; the table does not say how long they would last.
+# eia_power_fuel_stocks_monthly: Retrieved: 20261023T100529Z (UTC) by warehouse/connectors/eia_power_fuel_stocks.py; 0 requests of 14
+# eia_power_fuel_stocks_monthly: Source: eia:electricity/electric-power-operational-data:stocks U.S. Energy Information Administration, Form EIA-923, electric power operational data (API v2), https://www.eia.gov/electricity/data/browser/
+# eia_power_fuel_stocks_monthly: File holds 48702 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_power_fuel_stocks_monthly,eia_power_stocks:FL:98:PEL,stocks,2019-07-01T00:00:00Z,3935.294,"FL: petroleum liquids at electric power plants, the end of July (thousand barrels)",FL 2019
+eia_power_fuel_stocks_monthly,eia_power_stocks:FL:98:PEL,stocks,2026-07-01T00:00:00Z,3329.307,"FL: petroleum liquids at electric power plants, the end of July (thousand barrels)",FL 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:NY:98:PEL,stocks,2019-07-01T00:00:00Z,3026.448,"NY: petroleum liquids at electric power plants, the end of July (thousand barrels)",NY 2019
+eia_power_fuel_stocks_monthly,eia_power_stocks:NY:98:PEL,stocks,2026-07-01T00:00:00Z,2219.521,"NY: petroleum liquids at electric power plants, the end of July (thousand barrels)",NY 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:PR:98:PEL,stocks,2019-07-01T00:00:00Z,1753.232,"PR: petroleum liquids at electric power plants, the end of July (thousand barrels)",PR 2019
+eia_power_fuel_stocks_monthly,eia_power_stocks:PR:98:PEL,stocks,2026-07-01T00:00:00Z,1669.013,"PR: petroleum liquids at electric power plants, the end of July (thousand barrels)",PR 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:TX:98:PEL,stocks,2019-07-01T00:00:00Z,855.054,"TX: petroleum liquids at electric power plants, the end of July (thousand barrels)",TX 2019
+eia_power_fuel_stocks_monthly,eia_power_stocks:TX:98:PEL,stocks,2026-07-01T00:00:00Z,1620.417,"TX: petroleum liquids at electric power plants, the end of July (thousand barrels)",TX 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:VA:98:PEL,stocks,2019-07-01T00:00:00Z,2559.603,"VA: petroleum liquids at electric power plants, the end of July (thousand barrels)",VA 2019
+eia_power_fuel_stocks_monthly,eia_power_stocks:VA:98:PEL,stocks,2026-07-01T00:00:00Z,1104.831,"VA: petroleum liquids at electric power plants, the end of July (thousand barrels)",VA 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:PEL,stocks,2019-07-01T00:00:00Z,25827.461,"US: petroleum liquids at electric power plants, the end of July (thousand barrels)",US 2019
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:PEL,stocks,2026-07-01T00:00:00Z,19683.033,"US: petroleum liquids at electric power plants, the end of July (thousand barrels)",US 2026

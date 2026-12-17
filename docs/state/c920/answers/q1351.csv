@@ -1,0 +1,109 @@
+# Chain 920, q1351: In how many states did 100,000 homes or more have net-metered systems (nearly all rooftop solar) in 2024, against 2014?
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:18:31Z
+# Careful: EIA's net-metering customers by state, residential, all technologies: homes whose own generator (nearly always rooftop solar) sends power back to the grid for a credit. The split by technology ends in 2019. A home with solar on a tariff that is not net metering is not counted.
+# eia_net_metering_state_annual: Retrieved: 20261021T214823Z (UTC) by warehouse/connectors/eia_net_metering.py; 0 requests of 6
+# eia_net_metering_state_annual: Source: eia:electricity/state-electricity-profiles/net-metering U.S. Energy Information Administration, State Electricity Profiles, net metering (API v2, route electricity/state-electricity-profiles/net-metering), https://www.eia.gov/electricity/state/
+# eia_net_metering_state_annual: File holds 16226 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_net_metering_state_annual,eia_net_metering:AK:all_technologies:RES,customers,2014-01-01T00:00:00Z,160.0,Alaska: homes with net metering,AK 2014
+eia_net_metering_state_annual,eia_net_metering:AK:all_technologies:RES,customers,2024-01-01T00:00:00Z,2771.0,Alaska: homes with net metering,AK 2024
+eia_net_metering_state_annual,eia_net_metering:AL:all_technologies:RES,customers,2014-01-01T00:00:00Z,71.0,Alabama: homes with net metering,AL 2014
+eia_net_metering_state_annual,eia_net_metering:AL:all_technologies:RES,customers,2024-01-01T00:00:00Z,77.0,Alabama: homes with net metering,AL 2024
+eia_net_metering_state_annual,eia_net_metering:AR:all_technologies:RES,customers,2014-01-01T00:00:00Z,378.0,Arkansas: homes with net metering,AR 2014
+eia_net_metering_state_annual,eia_net_metering:AR:all_technologies:RES,customers,2024-01-01T00:00:00Z,19659.0,Arkansas: homes with net metering,AR 2024
+eia_net_metering_state_annual,eia_net_metering:AZ:all_technologies:RES,customers,2014-01-01T00:00:00Z,51475.0,Arizona: homes with net metering,AZ 2014
+eia_net_metering_state_annual,eia_net_metering:AZ:all_technologies:RES,customers,2024-01-01T00:00:00Z,317286.0,Arizona: homes with net metering,AZ 2024
+eia_net_metering_state_annual,eia_net_metering:CA:all_technologies:RES,customers,2014-01-01T00:00:00Z,325178.0,California: homes with net metering,CA 2014
+eia_net_metering_state_annual,eia_net_metering:CA:all_technologies:RES,customers,2024-01-01T00:00:00Z,2100679.0,California: homes with net metering,CA 2024
+eia_net_metering_state_annual,eia_net_metering:CO:all_technologies:RES,customers,2014-01-01T00:00:00Z,25362.0,Colorado: homes with net metering,CO 2014
+eia_net_metering_state_annual,eia_net_metering:CO:all_technologies:RES,customers,2024-01-01T00:00:00Z,182390.0,Colorado: homes with net metering,CO 2024
+eia_net_metering_state_annual,eia_net_metering:CT:all_technologies:RES,customers,2014-01-01T00:00:00Z,7226.0,Connecticut: homes with net metering,CT 2014
+eia_net_metering_state_annual,eia_net_metering:CT:all_technologies:RES,customers,2024-01-01T00:00:00Z,103856.0,Connecticut: homes with net metering,CT 2024
+eia_net_metering_state_annual,eia_net_metering:DC:all_technologies:RES,customers,2014-01-01T00:00:00Z,1425.0,the District of Columbia: homes with net metering,DC 2014
+eia_net_metering_state_annual,eia_net_metering:DC:all_technologies:RES,customers,2024-01-01T00:00:00Z,28371.0,the District of Columbia: homes with net metering,DC 2024
+eia_net_metering_state_annual,eia_net_metering:DE:all_technologies:RES,customers,2014-01-01T00:00:00Z,1971.0,Delaware: homes with net metering,DE 2014
+eia_net_metering_state_annual,eia_net_metering:DE:all_technologies:RES,customers,2024-01-01T00:00:00Z,14174.0,Delaware: homes with net metering,DE 2024
+eia_net_metering_state_annual,eia_net_metering:FL:all_technologies:RES,customers,2014-01-01T00:00:00Z,6790.0,Florida: homes with net metering,FL 2014
+eia_net_metering_state_annual,eia_net_metering:FL:all_technologies:RES,customers,2024-01-01T00:00:00Z,290580.0,Florida: homes with net metering,FL 2024
+eia_net_metering_state_annual,eia_net_metering:GA:all_technologies:RES,customers,2014-01-01T00:00:00Z,534.0,Georgia: homes with net metering,GA 2014
+eia_net_metering_state_annual,eia_net_metering:GA:all_technologies:RES,customers,2024-01-01T00:00:00Z,22579.0,Georgia: homes with net metering,GA 2024
+eia_net_metering_state_annual,eia_net_metering:HI:all_technologies:RES,customers,2014-01-01T00:00:00Z,49976.0,Hawaii: homes with net metering,HI 2014
+eia_net_metering_state_annual,eia_net_metering:HI:all_technologies:RES,customers,2024-01-01T00:00:00Z,98447.0,Hawaii: homes with net metering,HI 2024
+eia_net_metering_state_annual,eia_net_metering:IA:all_technologies:RES,customers,2014-01-01T00:00:00Z,1109.0,Iowa: homes with net metering,IA 2014
+eia_net_metering_state_annual,eia_net_metering:IA:all_technologies:RES,customers,2024-01-01T00:00:00Z,18554.0,Iowa: homes with net metering,IA 2024
+eia_net_metering_state_annual,eia_net_metering:ID:all_technologies:RES,customers,2014-01-01T00:00:00Z,583.0,Idaho: homes with net metering,ID 2014
+eia_net_metering_state_annual,eia_net_metering:ID:all_technologies:RES,customers,2024-01-01T00:00:00Z,23062.0,Idaho: homes with net metering,ID 2024
+eia_net_metering_state_annual,eia_net_metering:IL:all_technologies:RES,customers,2014-01-01T00:00:00Z,896.0,Illinois: homes with net metering,IL 2014
+eia_net_metering_state_annual,eia_net_metering:IL:all_technologies:RES,customers,2024-01-01T00:00:00Z,136536.0,Illinois: homes with net metering,IL 2024
+eia_net_metering_state_annual,eia_net_metering:IN:all_technologies:RES,customers,2014-01-01T00:00:00Z,743.0,Indiana: homes with net metering,IN 2014
+eia_net_metering_state_annual,eia_net_metering:IN:all_technologies:RES,customers,2024-01-01T00:00:00Z,11166.0,Indiana: homes with net metering,IN 2024
+eia_net_metering_state_annual,eia_net_metering:KS:all_technologies:RES,customers,2014-01-01T00:00:00Z,366.0,Kansas: homes with net metering,KS 2014
+eia_net_metering_state_annual,eia_net_metering:KS:all_technologies:RES,customers,2024-01-01T00:00:00Z,9665.0,Kansas: homes with net metering,KS 2024
+eia_net_metering_state_annual,eia_net_metering:KY:all_technologies:RES,customers,2014-01-01T00:00:00Z,375.0,Kentucky: homes with net metering,KY 2014
+eia_net_metering_state_annual,eia_net_metering:KY:all_technologies:RES,customers,2024-01-01T00:00:00Z,10137.0,Kentucky: homes with net metering,KY 2024
+eia_net_metering_state_annual,eia_net_metering:LA:all_technologies:RES,customers,2014-01-01T00:00:00Z,15702.0,Louisiana: homes with net metering,LA 2014
+eia_net_metering_state_annual,eia_net_metering:LA:all_technologies:RES,customers,2024-01-01T00:00:00Z,34424.0,Louisiana: homes with net metering,LA 2024
+eia_net_metering_state_annual,eia_net_metering:MA:all_technologies:RES,customers,2014-01-01T00:00:00Z,19485.0,Massachusetts: homes with net metering,MA 2014
+eia_net_metering_state_annual,eia_net_metering:MA:all_technologies:RES,customers,2024-01-01T00:00:00Z,189826.0,Massachusetts: homes with net metering,MA 2024
+eia_net_metering_state_annual,eia_net_metering:MD:all_technologies:RES,customers,2014-01-01T00:00:00Z,10753.0,Maryland: homes with net metering,MD 2014
+eia_net_metering_state_annual,eia_net_metering:MD:all_technologies:RES,customers,2024-01-01T00:00:00Z,117422.0,Maryland: homes with net metering,MD 2024
+eia_net_metering_state_annual,eia_net_metering:ME:all_technologies:RES,customers,2014-01-01T00:00:00Z,1801.0,Maine: homes with net metering,ME 2014
+eia_net_metering_state_annual,eia_net_metering:ME:all_technologies:RES,customers,2024-01-01T00:00:00Z,15328.0,Maine: homes with net metering,ME 2024
+eia_net_metering_state_annual,eia_net_metering:MI:all_technologies:RES,customers,2014-01-01T00:00:00Z,1565.0,Michigan: homes with net metering,MI 2014
+eia_net_metering_state_annual,eia_net_metering:MI:all_technologies:RES,customers,2024-01-01T00:00:00Z,26544.0,Michigan: homes with net metering,MI 2024
+eia_net_metering_state_annual,eia_net_metering:MN:all_technologies:RES,customers,2014-01-01T00:00:00Z,1439.0,Minnesota: homes with net metering,MN 2014
+eia_net_metering_state_annual,eia_net_metering:MN:all_technologies:RES,customers,2024-01-01T00:00:00Z,23858.0,Minnesota: homes with net metering,MN 2024
+eia_net_metering_state_annual,eia_net_metering:MO:all_technologies:RES,customers,2014-01-01T00:00:00Z,3676.0,Missouri: homes with net metering,MO 2014
+eia_net_metering_state_annual,eia_net_metering:MO:all_technologies:RES,customers,2024-01-01T00:00:00Z,30816.0,Missouri: homes with net metering,MO 2024
+eia_net_metering_state_annual,eia_net_metering:MS:all_technologies:RES,customers,2014-01-01T00:00:00Z,23.0,Mississippi: homes with net metering,MS 2014
+eia_net_metering_state_annual,eia_net_metering:MS:all_technologies:RES,customers,2024-01-01T00:00:00Z,1790.0,Mississippi: homes with net metering,MS 2024
+eia_net_metering_state_annual,eia_net_metering:MT:all_technologies:RES,customers,2014-01-01T00:00:00Z,1215.0,Montana: homes with net metering,MT 2014
+eia_net_metering_state_annual,eia_net_metering:MT:all_technologies:RES,customers,2024-01-01T00:00:00Z,9735.0,Montana: homes with net metering,MT 2024
+eia_net_metering_state_annual,eia_net_metering:NC:all_technologies:RES,customers,2014-01-01T00:00:00Z,2005.0,North Carolina: homes with net metering,NC 2014
+eia_net_metering_state_annual,eia_net_metering:NC:all_technologies:RES,customers,2024-01-01T00:00:00Z,58743.0,North Carolina: homes with net metering,NC 2024
+eia_net_metering_state_annual,eia_net_metering:ND:all_technologies:RES,customers,2014-01-01T00:00:00Z,54.0,North Dakota: homes with net metering,ND 2014
+eia_net_metering_state_annual,eia_net_metering:ND:all_technologies:RES,customers,2024-01-01T00:00:00Z,250.0,North Dakota: homes with net metering,ND 2024
+eia_net_metering_state_annual,eia_net_metering:NE:all_technologies:RES,customers,2014-01-01T00:00:00Z,152.0,Nebraska: homes with net metering,NE 2014
+eia_net_metering_state_annual,eia_net_metering:NE:all_technologies:RES,customers,2024-01-01T00:00:00Z,3697.0,Nebraska: homes with net metering,NE 2024
+eia_net_metering_state_annual,eia_net_metering:NH:all_technologies:RES,customers,2014-01-01T00:00:00Z,1722.0,New Hampshire: homes with net metering,NH 2014
+eia_net_metering_state_annual,eia_net_metering:NH:all_technologies:RES,customers,2024-01-01T00:00:00Z,22585.0,New Hampshire: homes with net metering,NH 2024
+eia_net_metering_state_annual,eia_net_metering:NJ:all_technologies:RES,customers,2014-01-01T00:00:00Z,28524.0,New Jersey: homes with net metering,NJ 2014
+eia_net_metering_state_annual,eia_net_metering:NJ:all_technologies:RES,customers,2024-01-01T00:00:00Z,201596.0,New Jersey: homes with net metering,NJ 2024
+eia_net_metering_state_annual,eia_net_metering:NM:all_technologies:RES,customers,2014-01-01T00:00:00Z,7339.0,New Mexico: homes with net metering,NM 2014
+eia_net_metering_state_annual,eia_net_metering:NM:all_technologies:RES,customers,2024-01-01T00:00:00Z,62069.0,New Mexico: homes with net metering,NM 2024
+eia_net_metering_state_annual,eia_net_metering:NV:all_technologies:RES,customers,2014-01-01T00:00:00Z,4258.0,Nevada: homes with net metering,NV 2014
+eia_net_metering_state_annual,eia_net_metering:NV:all_technologies:RES,customers,2024-01-01T00:00:00Z,134326.0,Nevada: homes with net metering,NV 2024
+eia_net_metering_state_annual,eia_net_metering:NY:all_technologies:RES,customers,2014-01-01T00:00:00Z,25941.0,New York: homes with net metering,NY 2014
+eia_net_metering_state_annual,eia_net_metering:NY:all_technologies:RES,customers,2024-01-01T00:00:00Z,227703.0,New York: homes with net metering,NY 2024
+eia_net_metering_state_annual,eia_net_metering:OH:all_technologies:RES,customers,2014-01-01T00:00:00Z,1683.0,Ohio: homes with net metering,OH 2014
+eia_net_metering_state_annual,eia_net_metering:OH:all_technologies:RES,customers,2024-01-01T00:00:00Z,27793.0,Ohio: homes with net metering,OH 2024
+eia_net_metering_state_annual,eia_net_metering:OK:all_technologies:RES,customers,2014-01-01T00:00:00Z,483.0,Oklahoma: homes with net metering,OK 2014
+eia_net_metering_state_annual,eia_net_metering:OK:all_technologies:RES,customers,2024-01-01T00:00:00Z,19894.0,Oklahoma: homes with net metering,OK 2024
+eia_net_metering_state_annual,eia_net_metering:OR:all_technologies:RES,customers,2014-01-01T00:00:00Z,8154.0,Oregon: homes with net metering,OR 2014
+eia_net_metering_state_annual,eia_net_metering:OR:all_technologies:RES,customers,2024-01-01T00:00:00Z,52939.0,Oregon: homes with net metering,OR 2024
+eia_net_metering_state_annual,eia_net_metering:PA:all_technologies:RES,customers,2014-01-01T00:00:00Z,8241.0,Pennsylvania: homes with net metering,PA 2014
+eia_net_metering_state_annual,eia_net_metering:PA:all_technologies:RES,customers,2024-01-01T00:00:00Z,81937.0,Pennsylvania: homes with net metering,PA 2024
+eia_net_metering_state_annual,eia_net_metering:RI:all_technologies:RES,customers,2014-01-01T00:00:00Z,335.0,Rhode Island: homes with net metering,RI 2014
+eia_net_metering_state_annual,eia_net_metering:RI:all_technologies:RES,customers,2024-01-01T00:00:00Z,17335.0,Rhode Island: homes with net metering,RI 2024
+eia_net_metering_state_annual,eia_net_metering:SC:all_technologies:RES,customers,2014-01-01T00:00:00Z,637.0,South Carolina: homes with net metering,SC 2014
+eia_net_metering_state_annual,eia_net_metering:SC:all_technologies:RES,customers,2024-01-01T00:00:00Z,40305.0,South Carolina: homes with net metering,SC 2024
+eia_net_metering_state_annual,eia_net_metering:SD:all_technologies:RES,customers,2014-01-01T00:00:00Z,44.0,South Dakota: homes with net metering,SD 2014
+eia_net_metering_state_annual,eia_net_metering:SD:all_technologies:RES,customers,2024-01-01T00:00:00Z,489.0,South Dakota: homes with net metering,SD 2024
+eia_net_metering_state_annual,eia_net_metering:TN:all_technologies:RES,customers,2014-01-01T00:00:00Z,8.0,Tennessee: homes with net metering,TN 2014
+eia_net_metering_state_annual,eia_net_metering:TN:all_technologies:RES,customers,2024-01-01T00:00:00Z,87.0,Tennessee: homes with net metering,TN 2024
+eia_net_metering_state_annual,eia_net_metering:TX:all_technologies:RES,customers,2014-01-01T00:00:00Z,10682.0,Texas: homes with net metering,TX 2014
+eia_net_metering_state_annual,eia_net_metering:TX:all_technologies:RES,customers,2024-01-01T00:00:00Z,137209.0,Texas: homes with net metering,TX 2024
+eia_net_metering_state_annual,eia_net_metering:UT:all_technologies:RES,customers,2014-01-01T00:00:00Z,3635.0,Utah: homes with net metering,UT 2014
+eia_net_metering_state_annual,eia_net_metering:UT:all_technologies:RES,customers,2024-01-01T00:00:00Z,81212.0,Utah: homes with net metering,UT 2024
+eia_net_metering_state_annual,eia_net_metering:VA:all_technologies:RES,customers,2014-01-01T00:00:00Z,1986.0,Virginia: homes with net metering,VA 2014
+eia_net_metering_state_annual,eia_net_metering:VA:all_technologies:RES,customers,2024-01-01T00:00:00Z,69622.0,Virginia: homes with net metering,VA 2024
+eia_net_metering_state_annual,eia_net_metering:VT:all_technologies:RES,customers,2014-01-01T00:00:00Z,3764.0,Vermont: homes with net metering,VT 2014
+eia_net_metering_state_annual,eia_net_metering:VT:all_technologies:RES,customers,2024-01-01T00:00:00Z,9466.0,Vermont: homes with net metering,VT 2024
+eia_net_metering_state_annual,eia_net_metering:WA:all_technologies:RES,customers,2014-01-01T00:00:00Z,6193.0,Washington: homes with net metering,WA 2014
+eia_net_metering_state_annual,eia_net_metering:WA:all_technologies:RES,customers,2024-01-01T00:00:00Z,61047.0,Washington: homes with net metering,WA 2024
+eia_net_metering_state_annual,eia_net_metering:WI:all_technologies:RES,customers,2014-01-01T00:00:00Z,1559.0,Wisconsin: homes with net metering,WI 2014
+eia_net_metering_state_annual,eia_net_metering:WI:all_technologies:RES,customers,2024-01-01T00:00:00Z,19222.0,Wisconsin: homes with net metering,WI 2024
+eia_net_metering_state_annual,eia_net_metering:WV:all_technologies:RES,customers,2014-01-01T00:00:00Z,365.0,West Virginia: homes with net metering,WV 2014
+eia_net_metering_state_annual,eia_net_metering:WV:all_technologies:RES,customers,2024-01-01T00:00:00Z,3648.0,West Virginia: homes with net metering,WV 2024
+eia_net_metering_state_annual,eia_net_metering:WY:all_technologies:RES,customers,2014-01-01T00:00:00Z,471.0,Wyoming: homes with net metering,WY 2014
+eia_net_metering_state_annual,eia_net_metering:WY:all_technologies:RES,customers,2024-01-01T00:00:00Z,3119.0,Wyoming: homes with net metering,WY 2024

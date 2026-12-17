@@ -1,0 +1,27 @@
+# Chain 920, q1417: In how many of Canada's provinces did deliveries of electricity to the United States fall from January to July 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:41:36Z
+# Careful: Statistics Canada, table 25-10-0016-01: each province's deliveries of electricity to the United States (MWh), January to July; provinces with deliveries in 2025 and all seven months in both years. Canada's total is its trade with the United States.
+# statcan_electricity_trade_monthly: Retrieved: 20261024T074632Z (UTC) by warehouse/connectors/statcan_electricity_trade.py; the file retrieved 2026-10-24T07:22:19Z
+# statcan_electricity_trade_monthly: Source: statcan:25-10-0016-01 Statistics Canada, Table 25-10-0016-01, Electric power generation, monthly receipts, deliveries and availability, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001601
+# statcan_electricity_trade_monthly: File holds 25215 rows, one snapshot; the previous file held 25215 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statcan_electricity_trade_monthly,statcan_trade:ab,deliveries_us,2025-01-01T00:00:00Z,505315.0,"Alberta: electricity delivered to the US, January to July 2025 (MWh)",ab 2025
+statcan_electricity_trade_monthly,statcan_trade:ab,deliveries_us,2026-01-01T00:00:00Z,280002.0,"Alberta: electricity delivered to the US, January to July 2026 (MWh)",ab 2026
+statcan_electricity_trade_monthly,statcan_trade:bc,deliveries_us,2025-01-01T00:00:00Z,3434031.0,"British Columbia: electricity delivered to the US, January to July 2025 (MWh)",bc 2025
+statcan_electricity_trade_monthly,statcan_trade:bc,deliveries_us,2026-01-01T00:00:00Z,7415788.0,"British Columbia: electricity delivered to the US, January to July 2026 (MWh)",bc 2026
+statcan_electricity_trade_monthly,statcan_trade:ca,deliveries_us,2025-01-01T00:00:00Z,21676173.0,"Canada: electricity delivered to the US, January to July 2025 (MWh)",ca 2025
+statcan_electricity_trade_monthly,statcan_trade:ca,deliveries_us,2026-01-01T00:00:00Z,28900562.0,"Canada: electricity delivered to the US, January to July 2026 (MWh)",ca 2026
+statcan_electricity_trade_monthly,statcan_trade:mb,deliveries_us,2025-01-01T00:00:00Z,2523513.0,"Manitoba: electricity delivered to the US, January to July 2025 (MWh)",mb 2025
+statcan_electricity_trade_monthly,statcan_trade:mb,deliveries_us,2026-01-01T00:00:00Z,4049191.0,"Manitoba: electricity delivered to the US, January to July 2026 (MWh)",mb 2026
+statcan_electricity_trade_monthly,statcan_trade:nb,deliveries_us,2025-01-01T00:00:00Z,1400095.0,"New Brunswick: electricity delivered to the US, January to July 2025 (MWh)",nb 2025
+statcan_electricity_trade_monthly,statcan_trade:nb,deliveries_us,2026-01-01T00:00:00Z,1278777.0,"New Brunswick: electricity delivered to the US, January to July 2026 (MWh)",nb 2026
+statcan_electricity_trade_monthly,statcan_trade:nl,deliveries_us,2025-01-01T00:00:00Z,698869.0,"Newfoundland and Labrador: electricity delivered to the US, January to July 2025 (MWh)",nl 2025
+statcan_electricity_trade_monthly,statcan_trade:nl,deliveries_us,2026-01-01T00:00:00Z,413359.0,"Newfoundland and Labrador: electricity delivered to the US, January to July 2026 (MWh)",nl 2026
+statcan_electricity_trade_monthly,statcan_trade:ns,deliveries_us,2025-01-01T00:00:00Z,0.0,"Nova Scotia: electricity delivered to the US, January to July 2025 (MWh)",ns 2025
+statcan_electricity_trade_monthly,statcan_trade:ns,deliveries_us,2026-01-01T00:00:00Z,0.0,"Nova Scotia: electricity delivered to the US, January to July 2026 (MWh)",ns 2026
+statcan_electricity_trade_monthly,statcan_trade:on,deliveries_us,2025-01-01T00:00:00Z,8946414.0,"Ontario: electricity delivered to the US, January to July 2025 (MWh)",on 2025
+statcan_electricity_trade_monthly,statcan_trade:on,deliveries_us,2026-01-01T00:00:00Z,8863162.0,"Ontario: electricity delivered to the US, January to July 2026 (MWh)",on 2026
+statcan_electricity_trade_monthly,statcan_trade:qc,deliveries_us,2025-01-01T00:00:00Z,3585244.0,"Quebec: electricity delivered to the US, January to July 2025 (MWh)",qc 2025
+statcan_electricity_trade_monthly,statcan_trade:qc,deliveries_us,2026-01-01T00:00:00Z,5386609.0,"Quebec: electricity delivered to the US, January to July 2026 (MWh)",qc 2026
+statcan_electricity_trade_monthly,statcan_trade:sk,deliveries_us,2025-01-01T00:00:00Z,582692.0,"Saskatchewan: electricity delivered to the US, January to July 2025 (MWh)",sk 2025
+statcan_electricity_trade_monthly,statcan_trade:sk,deliveries_us,2026-01-01T00:00:00Z,1213674.0,"Saskatchewan: electricity delivered to the US, January to July 2026 (MWh)",sk 2026

@@ -1,0 +1,105 @@
+{
+ "id": "tx_solar_coal_bars",
+ "kind": "bars",
+ "title": "Electricity Texas made from coal and from solar farms, January to September, 2019 against 2026",
+ "titleLines": 3,
+ "source": "Net generation, January to September of each year, terawatt-hours: solar farms (utility-scale; rooftop solar left out) and coal; 2026's months are EIA's first figures. Source: U.S. Energy Information Administration, Electric Power Monthly, via ERW (eia_state_generation_monthly).",
+ "rows": [
+  {
+   "label": "Coal, 2019",
+   "value": 71.75040351999999,
+   "display": "71.8",
+   "tone": "mark",
+   "tick": true,
+   "name": "Coal, 2019: 71.8 TWh"
+  },
+  {
+   "label": "Solar farms, 2019",
+   "value": 3.42151946,
+   "display": "3.4",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Solar farms, 2019: 3.4 TWh"
+  },
+  {
+   "label": "Coal, 2026",
+   "value": 50.21972167,
+   "display": "50.2",
+   "tone": "mark",
+   "tick": true,
+   "name": "Coal, 2026: 50.2 TWh"
+  },
+  {
+   "label": "Solar farms, 2026",
+   "value": 64.84465383,
+   "display": "64.8",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Solar farms, 2026: 64.8 TWh"
+  }
+ ],
+ "yMax": 80,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 40,
+   "label": "40"
+  },
+  {
+   "v": 60,
+   "label": "60"
+  },
+  {
+   "v": 80,
+   "label": "80 TWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " TWh",
+  "series": 0,
+  "words": "January to September"
+ },
+ "notes": [
+  {
+   "i": 3,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "more than coal"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1393",
+  "bars_twh": {
+   "Coal, 2019": 71.75040351999999,
+   "Solar farms, 2019": 3.42151946,
+   "Coal, 2026": 50.21972167,
+   "Solar farms, 2026": 64.84465383
+  }
+ }
+}

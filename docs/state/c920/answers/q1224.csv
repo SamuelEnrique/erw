@@ -1,0 +1,57 @@
+# Chain 920, q1224: Which American utility's sales to businesses grew the most from January to July 2019 to the same months of 2026?
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T03:02:12Z
+# Careful: Form EIA-861M, each sampled utility's commercial sales (EIA's commercial sector: businesses, offices, stores and the like, not factories), MWh, summed over its states and over January to July; utilities in the sample in both years. EIA's 2026 months are early figures. The table does not say who the new customers are.
+# eia861m_utility_sales_monthly: Retrieved: 20261023T001808Z (UTC) by warehouse/connectors/eia861m_sales.py; files' Last-Modified 2017: Tue, 29 Jan 2019 17:09:19 GMT; 2018: Tue, 29 Oct 2019 13:27:31 GMT; 2019: Thu, 29 Oct 2020 17:20:25 GMT; 2020: Mon, 29 Nov 2021 19:11:20 GMT; 2021: Wed, 23 Nov 2022 16:44:36 GMT; 2022: Wed, 01 Nov 2023 13:37:25 GMT; 2023: Mon, 25 Nov 2024 18:08:15 GMT; 2024: Mon, 27 Oct 2025 14:30:51 GMT; 2025:
+# eia861m_utility_sales_monthly: Source: eia:eia861m U.S. Energy Information Administration, Form EIA-861M, sales to ultimate customers, https://www.eia.gov/electricity/data/eia861m/
+# eia861m_utility_sales_monthly: File holds 1051488 rows, one snapshot; the previous file held 1145088 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861m_utility_sales_monthly,eia861m:19876:*,commercial_sales,2019-01-01T00:00:00Z,26235780.802,"Virginia Electric & Power Co: commercial sales, January to July, all its states (MWh)",19876 2019
+eia861m_utility_sales_monthly,eia861m:19876:*,commercial_sales,2026-01-01T00:00:00Z,37926447.835999995,"Virginia Electric & Power Co: commercial sales, January to July, all its states (MWh)",19876 2026
+eia861m_utility_sales_monthly,eia861m:803:*,commercial_sales,2019-01-01T00:00:00Z,7041661.587,"Arizona Public Service Co: commercial sales, January to July, all its states (MWh)",803 2019
+eia861m_utility_sales_monthly,eia861m:803:*,commercial_sales,2026-01-01T00:00:00Z,11378196.34,"Arizona Public Service Co: commercial sales, January to July, all its states (MWh)",803 2026
+eia861m_utility_sales_monthly,eia861m:6452:*,commercial_sales,2019-01-01T00:00:00Z,28039043.0,"Florida Power & Light Co: commercial sales, January to July, all its states (MWh)",6452 2019
+eia861m_utility_sales_monthly,eia861m:6452:*,commercial_sales,2026-01-01T00:00:00Z,31846636.34,"Florida Power & Light Co: commercial sales, January to July, all its states (MWh)",6452 2026
+eia861m_utility_sales_monthly,eia861m:14354:*,commercial_sales,2019-01-01T00:00:00Z,10452842.76,"PacifiCorp: commercial sales, January to July, all its states (MWh)",14354 2019
+eia861m_utility_sales_monthly,eia861m:14354:*,commercial_sales,2026-01-01T00:00:00Z,13916854.923999999,"PacifiCorp: commercial sales, January to July, all its states (MWh)",14354 2026
+eia861m_utility_sales_monthly,eia861m:14127:*,commercial_sales,2019-01-01T00:00:00Z,2153611.0,"Omaha Public Power District: commercial sales, January to July, all its states (MWh)",14127 2019
+eia861m_utility_sales_monthly,eia861m:14127:*,commercial_sales,2026-01-01T00:00:00Z,5563948.0,"Omaha Public Power District: commercial sales, January to July, all its states (MWh)",14127 2026
+eia861m_utility_sales_monthly,eia861m:19876:*,commercial_sales,2017-01-01T00:00:00Z,24582983.605,"Virginia Electric & Power Co: commercial sales, January to July, all its states (MWh)",19876 2017
+eia861m_utility_sales_monthly,eia861m:19876:*,commercial_sales,2018-01-01T00:00:00Z,25250742.0,"Virginia Electric & Power Co: commercial sales, January to July, all its states (MWh)",19876 2018
+eia861m_utility_sales_monthly,eia861m:19876:*,commercial_sales,2020-01-01T00:00:00Z,25206357.591,"Virginia Electric & Power Co: commercial sales, January to July, all its states (MWh)",19876 2020
+eia861m_utility_sales_monthly,eia861m:19876:*,commercial_sales,2021-01-01T00:00:00Z,26109879.245,"Virginia Electric & Power Co: commercial sales, January to July, all its states (MWh)",19876 2021
+eia861m_utility_sales_monthly,eia861m:19876:*,commercial_sales,2022-01-01T00:00:00Z,28653878.273000002,"Virginia Electric & Power Co: commercial sales, January to July, all its states (MWh)",19876 2022
+eia861m_utility_sales_monthly,eia861m:19876:*,commercial_sales,2023-01-01T00:00:00Z,30619807.34,"Virginia Electric & Power Co: commercial sales, January to July, all its states (MWh)",19876 2023
+eia861m_utility_sales_monthly,eia861m:19876:*,commercial_sales,2024-01-01T00:00:00Z,32819235.661000002,"Virginia Electric & Power Co: commercial sales, January to July, all its states (MWh)",19876 2024
+eia861m_utility_sales_monthly,eia861m:19876:*,commercial_sales,2025-01-01T00:00:00Z,34875547.57,"Virginia Electric & Power Co: commercial sales, January to July, all its states (MWh)",19876 2025
+eia861m_utility_sales_monthly,eia861m:803:*,commercial_sales,2017-01-01T00:00:00Z,7111299.0,"Arizona Public Service Co: commercial sales, January to July, all its states (MWh)",803 2017
+eia861m_utility_sales_monthly,eia861m:803:*,commercial_sales,2018-01-01T00:00:00Z,7179090.0,"Arizona Public Service Co: commercial sales, January to July, all its states (MWh)",803 2018
+eia861m_utility_sales_monthly,eia861m:803:*,commercial_sales,2020-01-01T00:00:00Z,6888854.278,"Arizona Public Service Co: commercial sales, January to July, all its states (MWh)",803 2020
+eia861m_utility_sales_monthly,eia861m:803:*,commercial_sales,2021-01-01T00:00:00Z,7247531.4180000005,"Arizona Public Service Co: commercial sales, January to July, all its states (MWh)",803 2021
+eia861m_utility_sales_monthly,eia861m:803:*,commercial_sales,2022-01-01T00:00:00Z,7760010.596,"Arizona Public Service Co: commercial sales, January to July, all its states (MWh)",803 2022
+eia861m_utility_sales_monthly,eia861m:803:*,commercial_sales,2023-01-01T00:00:00Z,8053055.163,"Arizona Public Service Co: commercial sales, January to July, all its states (MWh)",803 2023
+eia861m_utility_sales_monthly,eia861m:803:*,commercial_sales,2024-01-01T00:00:00Z,9014820.47,"Arizona Public Service Co: commercial sales, January to July, all its states (MWh)",803 2024
+eia861m_utility_sales_monthly,eia861m:803:*,commercial_sales,2025-01-01T00:00:00Z,9669374.458,"Arizona Public Service Co: commercial sales, January to July, all its states (MWh)",803 2025
+eia861m_utility_sales_monthly,eia861m:6452:*,commercial_sales,2017-01-01T00:00:00Z,27596628.0,"Florida Power & Light Co: commercial sales, January to July, all its states (MWh)",6452 2017
+eia861m_utility_sales_monthly,eia861m:6452:*,commercial_sales,2018-01-01T00:00:00Z,27302071.0,"Florida Power & Light Co: commercial sales, January to July, all its states (MWh)",6452 2018
+eia861m_utility_sales_monthly,eia861m:6452:*,commercial_sales,2020-01-01T00:00:00Z,26811669.0,"Florida Power & Light Co: commercial sales, January to July, all its states (MWh)",6452 2020
+eia861m_utility_sales_monthly,eia861m:6452:*,commercial_sales,2021-01-01T00:00:00Z,27119492.0,"Florida Power & Light Co: commercial sales, January to July, all its states (MWh)",6452 2021
+eia861m_utility_sales_monthly,eia861m:6452:*,commercial_sales,2022-01-01T00:00:00Z,30264269.0,"Florida Power & Light Co: commercial sales, January to July, all its states (MWh)",6452 2022
+eia861m_utility_sales_monthly,eia861m:6452:*,commercial_sales,2023-01-01T00:00:00Z,30447437.05,"Florida Power & Light Co: commercial sales, January to July, all its states (MWh)",6452 2023
+eia861m_utility_sales_monthly,eia861m:6452:*,commercial_sales,2024-01-01T00:00:00Z,31071948.67,"Florida Power & Light Co: commercial sales, January to July, all its states (MWh)",6452 2024
+eia861m_utility_sales_monthly,eia861m:6452:*,commercial_sales,2025-01-01T00:00:00Z,31427480.67,"Florida Power & Light Co: commercial sales, January to July, all its states (MWh)",6452 2025
+eia861m_utility_sales_monthly,eia861m:14354:*,commercial_sales,2017-01-01T00:00:00Z,10222637.953,"PacifiCorp: commercial sales, January to July, all its states (MWh)",14354 2017
+eia861m_utility_sales_monthly,eia861m:14354:*,commercial_sales,2018-01-01T00:00:00Z,10343480.084,"PacifiCorp: commercial sales, January to July, all its states (MWh)",14354 2018
+eia861m_utility_sales_monthly,eia861m:14354:*,commercial_sales,2020-01-01T00:00:00Z,10014210.356,"PacifiCorp: commercial sales, January to July, all its states (MWh)",14354 2020
+eia861m_utility_sales_monthly,eia861m:14354:*,commercial_sales,2021-01-01T00:00:00Z,10900166.496,"PacifiCorp: commercial sales, January to July, all its states (MWh)",14354 2021
+eia861m_utility_sales_monthly,eia861m:14354:*,commercial_sales,2022-01-01T00:00:00Z,11071805.924,"PacifiCorp: commercial sales, January to July, all its states (MWh)",14354 2022
+eia861m_utility_sales_monthly,eia861m:14354:*,commercial_sales,2023-01-01T00:00:00Z,11793772.173,"PacifiCorp: commercial sales, January to July, all its states (MWh)",14354 2023
+eia861m_utility_sales_monthly,eia861m:14354:*,commercial_sales,2024-01-01T00:00:00Z,12372484.779,"PacifiCorp: commercial sales, January to July, all its states (MWh)",14354 2024
+eia861m_utility_sales_monthly,eia861m:14354:*,commercial_sales,2025-01-01T00:00:00Z,13024858.401,"PacifiCorp: commercial sales, January to July, all its states (MWh)",14354 2025
+eia861m_utility_sales_monthly,eia861m:14127:*,commercial_sales,2017-01-01T00:00:00Z,2083548.0,"Omaha Public Power District: commercial sales, January to July, all its states (MWh)",14127 2017
+eia861m_utility_sales_monthly,eia861m:14127:*,commercial_sales,2018-01-01T00:00:00Z,2173513.0,"Omaha Public Power District: commercial sales, January to July, all its states (MWh)",14127 2018
+eia861m_utility_sales_monthly,eia861m:14127:*,commercial_sales,2020-01-01T00:00:00Z,2021071.0,"Omaha Public Power District: commercial sales, January to July, all its states (MWh)",14127 2020
+eia861m_utility_sales_monthly,eia861m:14127:*,commercial_sales,2021-01-01T00:00:00Z,2067375.0,"Omaha Public Power District: commercial sales, January to July, all its states (MWh)",14127 2021
+eia861m_utility_sales_monthly,eia861m:14127:*,commercial_sales,2022-01-01T00:00:00Z,2173191.0,"Omaha Public Power District: commercial sales, January to July, all its states (MWh)",14127 2022
+eia861m_utility_sales_monthly,eia861m:14127:*,commercial_sales,2023-01-01T00:00:00Z,2185587.0,"Omaha Public Power District: commercial sales, January to July, all its states (MWh)",14127 2023
+eia861m_utility_sales_monthly,eia861m:14127:*,commercial_sales,2024-01-01T00:00:00Z,3579096.0,"Omaha Public Power District: commercial sales, January to July, all its states (MWh)",14127 2024
+eia861m_utility_sales_monthly,eia861m:14127:*,commercial_sales,2025-01-01T00:00:00Z,4352808.0,"Omaha Public Power District: commercial sales, January to July, all its states (MWh)",14127 2025

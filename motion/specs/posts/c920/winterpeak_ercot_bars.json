@@ -1,0 +1,112 @@
+{
+ "id": "winterpeak_ercot_bars",
+ "kind": "bars",
+ "title": "Texas's highest hour of winter, as a share of its highest hour of summer, 2022 to 2026",
+ "titleLines": 3,
+ "source": "Each grid's highest hour of demand: winter is December of the year before to February, summer June to September; metered demand, load shed not counted. Source: EIA, Form EIA-930 (Hourly Electric Grid Monitor), the winters of 2022 to 2026, via ERW (eia930_demand_weather). The winter of 2026 is December 2025 to February 2026.",
+ "rows": [
+  {
+   "label": "2022",
+   "value": 86.261,
+   "display": "86%",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter of 2022: 68.9 GW on 4 Feb 2022, against 79.8 GW in summer"
+  },
+  {
+   "label": "2023",
+   "value": 86.591,
+   "display": "87%",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter of 2023: 74.0 GW on 23 Dec 2022, against 85.4 GW in summer"
+  },
+  {
+   "label": "2024",
+   "value": 91.362,
+   "display": "91%",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter of 2024: 78.2 GW on 16 Jan 2024, against 85.5 GW in summer"
+  },
+  {
+   "label": "2025",
+   "value": 95.877,
+   "display": "96%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "winter of 2025: 80.2 GW on 20 Feb 2025, against 83.6 GW in summer"
+  },
+  {
+   "label": "2026",
+   "value": 83.007,
+   "display": "83%",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter of 2026: 75.6 GW on 26 Jan 2026, against 91.1 GW in summer"
+  }
+ ],
+ "holdRow": 3,
+ "yMax": 110,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 50,
+   "label": "50"
+  },
+  {
+   "v": 100,
+   "label": "100%"
+  }
+ ],
+ "ref": {
+  "v": 100,
+  "label": "as high as the summer's peak"
+ },
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "of the summer's peak, ERCOT's winter peak,"
+ },
+ "notes": [
+  {
+   "i": 3,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "2025: 80.2 GW,",
+    "96% of 83.6 GW"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1161",
+  "ercot_winter_pct_of_summer": {
+   "2022": 86.26080420894401,
+   "2023": 86.5905047289072,
+   "2024": 91.36233984849902,
+   "2025": 95.87664629113485,
+   "2026": 83.00741147405984
+  }
+ }
+}

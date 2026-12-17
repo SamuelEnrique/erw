@@ -1,0 +1,116 @@
+{
+ "id": "vepco_rise_bars",
+ "kind": "bars",
+ "title": "The five American utilities whose sales to businesses rose the most, January to July 2026 against the same months of 2019",
+ "titleLines": 3,
+ "source": "Commercial sales (businesses, offices, stores; not factories), January to July of each year, summed over each utility's states; EIA's 2026 months are early figures. Source: EIA, Form EIA-861M, the utilities of EIA's monthly sample, via ERW (eia861m_utility_sales_monthly).",
+ "rows": [
+  {
+   "label": "Virginia Electric & Power",
+   "value": 11.6907,
+   "display": "+11.7",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Virginia Electric & Power: 11.7 TWh more, January to July 2026 against 2019"
+  },
+  {
+   "label": "Arizona Public Service",
+   "value": 4.3365,
+   "display": "+4.3",
+   "tone": "mark",
+   "tick": true,
+   "name": "Arizona Public Service: 4.3 TWh more, January to July 2026 against 2019"
+  },
+  {
+   "label": "Florida Power & Light",
+   "value": 3.8076,
+   "display": "+3.8",
+   "tone": "mark",
+   "tick": true,
+   "name": "Florida Power & Light: 3.8 TWh more, January to July 2026 against 2019"
+  },
+  {
+   "label": "PacifiCorp",
+   "value": 3.464,
+   "display": "+3.5",
+   "tone": "mark",
+   "tick": true,
+   "name": "PacifiCorp: 3.5 TWh more, January to July 2026 against 2019"
+  },
+  {
+   "label": "Omaha Public Power District",
+   "value": 3.4103,
+   "display": "+3.4",
+   "tone": "mark",
+   "tick": true,
+   "name": "Omaha Public Power District: 3.4 TWh more, January to July 2026 against 2019"
+  }
+ ],
+ "holdRow": 0,
+ "yMax": 12,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 3,
+   "label": "3"
+  },
+  {
+   "v": 6,
+   "label": "6"
+  },
+  {
+   "v": 9,
+   "label": "9"
+  },
+  {
+   "v": 12,
+   "label": "12 TWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "+",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "TWh more sold to businesses,"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "+11.7 TWh, 45%"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1224",
+  "gain_twh": {
+   "Virginia Electric & Power": 11.690667033999995,
+   "Arizona Public Service": 4.336534753,
+   "Florida Power & Light": 3.80759334,
+   "PacifiCorp": 3.464012163999999,
+   "Omaha Public Power District": 3.410337
+  },
+  "utilities_both": 346
+ }
+}

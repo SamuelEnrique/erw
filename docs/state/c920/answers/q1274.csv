@@ -1,0 +1,9 @@
+# Chain 920, q1274: How large was the average large solar farm that entered service in 2025, against one of 2015, in the US solar facilities database of October 2026?
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:40:12Z
+# Careful: The US Large-Scale Solar Photovoltaic Database (USGS, Berkeley Lab), facilities of 1 MW and more, AC capacity, by the year each was completed; 2025's are those the database had mapped by its October 2026 release, so 2025 may be incomplete.
+# uspvdb_solar_facilities: Retrieved: 20261023T053532Z (UTC) by warehouse/connectors/uspvdb.py; 1 pages of 10
+# uspvdb_solar_facilities: Source: usgs:uspvdb U.S. Geological Survey and Lawrence Berkeley National Laboratory, U.S. Large-Scale Solar Photovoltaic Database (API v1), https://energy.usgs.gov/uspvdb/
+# uspvdb_solar_facilities: File holds 6611 rows, one snapshot; the previous file held 6611 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+uspvdb_solar_facilities,uspvdb:2015,capacity_ac_mw_mean,2015-01-01T00:00:00Z,11.613387978142077,large solar facilities whose project year is 2015: mean AC capacity (MW),2015
+uspvdb_solar_facilities,uspvdb:2025,capacity_ac_mw_mean,2025-01-01T00:00:00Z,51.90829493087557,large solar facilities whose project year is 2025: mean AC capacity (MW),2025

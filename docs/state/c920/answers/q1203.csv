@@ -1,0 +1,19 @@
+# Chain 920, q1203: In which month of 2025 did America's power plants burn the most natural gas, and how much more than in the month with the least?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
+# Careful: EIA-923 (final 2025), each plant's fuel consumed a month, natural gas (fuel code NG), TBtu, every plant reporting, combined heat and power plants' whole burn included (fuel_consumed_electric, the part for electricity, given beside). A month's total depends on its days; the daily mean is given beside.
+# eia923_plant_fuel_monthly: Retrieved: 20261023T063207Z (UTC) by warehouse/connectors/eia923_monthly.py
+# eia923_plant_fuel_monthly: Source: eia:eia923:monthly U.S. Energy Information Administration, Form EIA-923, Schedules 2, 3, 4 and 5, page 1, https://www.eia.gov/electricity/data/eia923/
+# eia923_plant_fuel_monthly: File holds 660531 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia923_plant_fuel_monthly,eia923m:all:NG,fuel_consumed,2025-01-01T00:00:00Z,1311.3699649999999,natural gas burned by all plants (TBtu),2025-01
+eia923_plant_fuel_monthly,eia923m:all:NG,fuel_consumed,2025-02-01T00:00:00Z,1088.7268119999999,natural gas burned by all plants (TBtu),2025-02
+eia923_plant_fuel_monthly,eia923m:all:NG,fuel_consumed,2025-03-01T00:00:00Z,981.4933729999999,natural gas burned by all plants (TBtu),2025-03
+eia923_plant_fuel_monthly,eia923m:all:NG,fuel_consumed,2025-04-01T00:00:00Z,970.627934,natural gas burned by all plants (TBtu),2025-04
+eia923_plant_fuel_monthly,eia923m:all:NG,fuel_consumed,2025-05-01T00:00:00Z,1124.208375,natural gas burned by all plants (TBtu),2025-05
+eia923_plant_fuel_monthly,eia923m:all:NG,fuel_consumed,2025-06-01T00:00:00Z,1378.557842,natural gas burned by all plants (TBtu),2025-06
+eia923_plant_fuel_monthly,eia923m:all:NG,fuel_consumed,2025-07-01T00:00:00Z,1697.112336,natural gas burned by all plants (TBtu),2025-07
+eia923_plant_fuel_monthly,eia923m:all:NG,fuel_consumed,2025-08-01T00:00:00Z,1606.508408,natural gas burned by all plants (TBtu),2025-08
+eia923_plant_fuel_monthly,eia923m:all:NG,fuel_consumed,2025-09-01T00:00:00Z,1388.460044,natural gas burned by all plants (TBtu),2025-09
+eia923_plant_fuel_monthly,eia923m:all:NG,fuel_consumed,2025-10-01T00:00:00Z,1199.276163,natural gas burned by all plants (TBtu),2025-10
+eia923_plant_fuel_monthly,eia923m:all:NG,fuel_consumed,2025-11-01T00:00:00Z,1096.4940809999998,natural gas burned by all plants (TBtu),2025-11
+eia923_plant_fuel_monthly,eia923m:all:NG,fuel_consumed,2025-12-01T00:00:00Z,1219.509276,natural gas burned by all plants (TBtu),2025-12

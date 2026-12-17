@@ -1,0 +1,82 @@
+# Chain 920, q1287: In how many states were January to September 2026 warmer than the same months of every year held?
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T04:03:25Z
+# Careful: NOAA's statewide average temperatures (climate divisional data), the plain mean of the nine months, the 48 contiguous states and the contiguous US; the table holds the years from 2000, so 'every year held' is 27 years, not NOAA's record from 1895.
+# noaa_climdiv_state_monthly: Retrieved: 20261023T185222Z (UTC) by warehouse/connectors/noaa_climdiv_states.py; the files: climdiv-norm-pcpnst-v1.0.0-20261006, climdiv-norm-tmpcst-v1.0.0-20261006, climdiv-pcpnst-v1.0.0-20261006, climdiv-tmpcst-v1.0.0-20261006
+# noaa_climdiv_state_monthly: Source: noaa:climdiv NOAA National Centers for Environmental Information, nClimDiv (Vose et al. 2014), statewide files, https://www.ncei.noaa.gov/pub/data/cirs/climdiv/
+# noaa_climdiv_state_monthly: File holds 31458 rows, 2000-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 31458 rows: 31458 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2000-01-01T00:00:00Z,57.49777777777778,"Contiguous United States: mean temperature, January to September (degrees F)",US 2000
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2001-01-01T00:00:00Z,56.25444444444444,"Contiguous United States: mean temperature, January to September (degrees F)",US 2001
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2002-01-01T00:00:00Z,56.61,"Contiguous United States: mean temperature, January to September (degrees F)",US 2002
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2003-01-01T00:00:00Z,56.083333333333336,"Contiguous United States: mean temperature, January to September (degrees F)",US 2003
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2004-01-01T00:00:00Z,55.843333333333334,"Contiguous United States: mean temperature, January to September (degrees F)",US 2004
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2005-01-01T00:00:00Z,56.715555555555554,"Contiguous United States: mean temperature, January to September (degrees F)",US 2005
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2006-01-01T00:00:00Z,57.516666666666666,"Contiguous United States: mean temperature, January to September (degrees F)",US 2006
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2007-01-01T00:00:00Z,56.64666666666667,"Contiguous United States: mean temperature, January to September (degrees F)",US 2007
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2008-01-01T00:00:00Z,55.291111111111114,"Contiguous United States: mean temperature, January to September (degrees F)",US 2008
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2009-01-01T00:00:00Z,55.84,"Contiguous United States: mean temperature, January to September (degrees F)",US 2009
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2010-01-01T00:00:00Z,56.08888888888889,"Contiguous United States: mean temperature, January to September (degrees F)",US 2010
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2011-01-01T00:00:00Z,55.98444444444445,"Contiguous United States: mean temperature, January to September (degrees F)",US 2011
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2012-01-01T00:00:00Z,58.82888888888889,"Contiguous United States: mean temperature, January to September (degrees F)",US 2012
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2013-01-01T00:00:00Z,55.876666666666665,"Contiguous United States: mean temperature, January to September (degrees F)",US 2013
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2014-01-01T00:00:00Z,55.263333333333335,"Contiguous United States: mean temperature, January to September (degrees F)",US 2014
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2015-01-01T00:00:00Z,56.903333333333336,"Contiguous United States: mean temperature, January to September (degrees F)",US 2015
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2016-01-01T00:00:00Z,57.80222222222223,"Contiguous United States: mean temperature, January to September (degrees F)",US 2016
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2017-01-01T00:00:00Z,57.71666666666667,"Contiguous United States: mean temperature, January to September (degrees F)",US 2017
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2018-01-01T00:00:00Z,56.98555555555556,"Contiguous United States: mean temperature, January to September (degrees F)",US 2018
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2019-01-01T00:00:00Z,55.824444444444445,"Contiguous United States: mean temperature, January to September (degrees F)",US 2019
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2020-01-01T00:00:00Z,57.33222222222222,"Contiguous United States: mean temperature, January to September (degrees F)",US 2020
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2021-01-01T00:00:00Z,56.95666666666667,"Contiguous United States: mean temperature, January to September (degrees F)",US 2021
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2022-01-01T00:00:00Z,56.81,"Contiguous United States: mean temperature, January to September (degrees F)",US 2022
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2023-01-01T00:00:00Z,56.92666666666667,"Contiguous United States: mean temperature, January to September (degrees F)",US 2023
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2024-01-01T00:00:00Z,58.173333333333325,"Contiguous United States: mean temperature, January to September (degrees F)",US 2024
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2025-01-01T00:00:00Z,57.104444444444454,"Contiguous United States: mean temperature, January to September (degrees F)",US 2025
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_avg_jan_sep,2026-01-01T00:00:00Z,59.24555555555556,"Contiguous United States: mean temperature, January to September (degrees F)",US 2026
+noaa_climdiv_state_monthly,noaa_climdiv:001,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"Alabama: 2026's rank among the years held, January to September (1 the warmest)",Alabama
+noaa_climdiv_state_monthly,noaa_climdiv:002,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"Arizona: 2026's rank among the years held, January to September (1 the warmest)",Arizona
+noaa_climdiv_state_monthly,noaa_climdiv:003,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"Arkansas: 2026's rank among the years held, January to September (1 the warmest)",Arkansas
+noaa_climdiv_state_monthly,noaa_climdiv:004,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"California: 2026's rank among the years held, January to September (1 the warmest)",California
+noaa_climdiv_state_monthly,noaa_climdiv:005,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"Colorado: 2026's rank among the years held, January to September (1 the warmest)",Colorado
+noaa_climdiv_state_monthly,noaa_climdiv:006,rank_2026_jan_sep,2026-01-01T00:00:00Z,18.0,"Connecticut: 2026's rank among the years held, January to September (1 the warmest)",Connecticut
+noaa_climdiv_state_monthly,noaa_climdiv:007,rank_2026_jan_sep,2026-01-01T00:00:00Z,14.0,"Delaware: 2026's rank among the years held, January to September (1 the warmest)",Delaware
+noaa_climdiv_state_monthly,noaa_climdiv:008,rank_2026_jan_sep,2026-01-01T00:00:00Z,6.0,"Florida: 2026's rank among the years held, January to September (1 the warmest)",Florida
+noaa_climdiv_state_monthly,noaa_climdiv:009,rank_2026_jan_sep,2026-01-01T00:00:00Z,3.0,"Georgia: 2026's rank among the years held, January to September (1 the warmest)",Georgia
+noaa_climdiv_state_monthly,noaa_climdiv:010,rank_2026_jan_sep,2026-01-01T00:00:00Z,2.0,"Idaho: 2026's rank among the years held, January to September (1 the warmest)",Idaho
+noaa_climdiv_state_monthly,noaa_climdiv:011,rank_2026_jan_sep,2026-01-01T00:00:00Z,3.0,"Illinois: 2026's rank among the years held, January to September (1 the warmest)",Illinois
+noaa_climdiv_state_monthly,noaa_climdiv:012,rank_2026_jan_sep,2026-01-01T00:00:00Z,4.0,"Indiana: 2026's rank among the years held, January to September (1 the warmest)",Indiana
+noaa_climdiv_state_monthly,noaa_climdiv:013,rank_2026_jan_sep,2026-01-01T00:00:00Z,2.0,"Iowa: 2026's rank among the years held, January to September (1 the warmest)",Iowa
+noaa_climdiv_state_monthly,noaa_climdiv:014,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"Kansas: 2026's rank among the years held, January to September (1 the warmest)",Kansas
+noaa_climdiv_state_monthly,noaa_climdiv:015,rank_2026_jan_sep,2026-01-01T00:00:00Z,2.0,"Kentucky: 2026's rank among the years held, January to September (1 the warmest)",Kentucky
+noaa_climdiv_state_monthly,noaa_climdiv:016,rank_2026_jan_sep,2026-01-01T00:00:00Z,2.0,"Louisiana: 2026's rank among the years held, January to September (1 the warmest)",Louisiana
+noaa_climdiv_state_monthly,noaa_climdiv:017,rank_2026_jan_sep,2026-01-01T00:00:00Z,15.0,"Maine: 2026's rank among the years held, January to September (1 the warmest)",Maine
+noaa_climdiv_state_monthly,noaa_climdiv:018,rank_2026_jan_sep,2026-01-01T00:00:00Z,10.0,"Maryland: 2026's rank among the years held, January to September (1 the warmest)",Maryland
+noaa_climdiv_state_monthly,noaa_climdiv:019,rank_2026_jan_sep,2026-01-01T00:00:00Z,16.0,"Massachusetts: 2026's rank among the years held, January to September (1 the warmest)",Massachusetts
+noaa_climdiv_state_monthly,noaa_climdiv:020,rank_2026_jan_sep,2026-01-01T00:00:00Z,12.0,"Michigan: 2026's rank among the years held, January to September (1 the warmest)",Michigan
+noaa_climdiv_state_monthly,noaa_climdiv:021,rank_2026_jan_sep,2026-01-01T00:00:00Z,6.0,"Minnesota: 2026's rank among the years held, January to September (1 the warmest)",Minnesota
+noaa_climdiv_state_monthly,noaa_climdiv:022,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"Mississippi: 2026's rank among the years held, January to September (1 the warmest)",Mississippi
+noaa_climdiv_state_monthly,noaa_climdiv:023,rank_2026_jan_sep,2026-01-01T00:00:00Z,2.0,"Missouri: 2026's rank among the years held, January to September (1 the warmest)",Missouri
+noaa_climdiv_state_monthly,noaa_climdiv:024,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"Montana: 2026's rank among the years held, January to September (1 the warmest)",Montana
+noaa_climdiv_state_monthly,noaa_climdiv:025,rank_2026_jan_sep,2026-01-01T00:00:00Z,2.0,"Nebraska: 2026's rank among the years held, January to September (1 the warmest)",Nebraska
+noaa_climdiv_state_monthly,noaa_climdiv:026,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"Nevada: 2026's rank among the years held, January to September (1 the warmest)",Nevada
+noaa_climdiv_state_monthly,noaa_climdiv:027,rank_2026_jan_sep,2026-01-01T00:00:00Z,15.0,"New Hampshire: 2026's rank among the years held, January to September (1 the warmest)",New Hampshire
+noaa_climdiv_state_monthly,noaa_climdiv:028,rank_2026_jan_sep,2026-01-01T00:00:00Z,17.0,"New Jersey: 2026's rank among the years held, January to September (1 the warmest)",New Jersey
+noaa_climdiv_state_monthly,noaa_climdiv:029,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"New Mexico: 2026's rank among the years held, January to September (1 the warmest)",New Mexico
+noaa_climdiv_state_monthly,noaa_climdiv:030,rank_2026_jan_sep,2026-01-01T00:00:00Z,17.0,"New York: 2026's rank among the years held, January to September (1 the warmest)",New York
+noaa_climdiv_state_monthly,noaa_climdiv:031,rank_2026_jan_sep,2026-01-01T00:00:00Z,4.0,"North Carolina: 2026's rank among the years held, January to September (1 the warmest)",North Carolina
+noaa_climdiv_state_monthly,noaa_climdiv:032,rank_2026_jan_sep,2026-01-01T00:00:00Z,5.0,"North Dakota: 2026's rank among the years held, January to September (1 the warmest)",North Dakota
+noaa_climdiv_state_monthly,noaa_climdiv:033,rank_2026_jan_sep,2026-01-01T00:00:00Z,8.0,"Ohio: 2026's rank among the years held, January to September (1 the warmest)",Ohio
+noaa_climdiv_state_monthly,noaa_climdiv:034,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"Oklahoma: 2026's rank among the years held, January to September (1 the warmest)",Oklahoma
+noaa_climdiv_state_monthly,noaa_climdiv:035,rank_2026_jan_sep,2026-01-01T00:00:00Z,2.0,"Oregon: 2026's rank among the years held, January to September (1 the warmest)",Oregon
+noaa_climdiv_state_monthly,noaa_climdiv:036,rank_2026_jan_sep,2026-01-01T00:00:00Z,13.0,"Pennsylvania: 2026's rank among the years held, January to September (1 the warmest)",Pennsylvania
+noaa_climdiv_state_monthly,noaa_climdiv:037,rank_2026_jan_sep,2026-01-01T00:00:00Z,18.0,"Rhode Island: 2026's rank among the years held, January to September (1 the warmest)",Rhode Island
+noaa_climdiv_state_monthly,noaa_climdiv:038,rank_2026_jan_sep,2026-01-01T00:00:00Z,5.0,"South Carolina: 2026's rank among the years held, January to September (1 the warmest)",South Carolina
+noaa_climdiv_state_monthly,noaa_climdiv:039,rank_2026_jan_sep,2026-01-01T00:00:00Z,2.0,"South Dakota: 2026's rank among the years held, January to September (1 the warmest)",South Dakota
+noaa_climdiv_state_monthly,noaa_climdiv:040,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"Tennessee: 2026's rank among the years held, January to September (1 the warmest)",Tennessee
+noaa_climdiv_state_monthly,noaa_climdiv:041,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"Texas: 2026's rank among the years held, January to September (1 the warmest)",Texas
+noaa_climdiv_state_monthly,noaa_climdiv:042,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"Utah: 2026's rank among the years held, January to September (1 the warmest)",Utah
+noaa_climdiv_state_monthly,noaa_climdiv:043,rank_2026_jan_sep,2026-01-01T00:00:00Z,16.0,"Vermont: 2026's rank among the years held, January to September (1 the warmest)",Vermont
+noaa_climdiv_state_monthly,noaa_climdiv:044,rank_2026_jan_sep,2026-01-01T00:00:00Z,4.0,"Virginia: 2026's rank among the years held, January to September (1 the warmest)",Virginia
+noaa_climdiv_state_monthly,noaa_climdiv:045,rank_2026_jan_sep,2026-01-01T00:00:00Z,3.0,"Washington: 2026's rank among the years held, January to September (1 the warmest)",Washington
+noaa_climdiv_state_monthly,noaa_climdiv:046,rank_2026_jan_sep,2026-01-01T00:00:00Z,5.0,"West Virginia: 2026's rank among the years held, January to September (1 the warmest)",West Virginia
+noaa_climdiv_state_monthly,noaa_climdiv:047,rank_2026_jan_sep,2026-01-01T00:00:00Z,6.0,"Wisconsin: 2026's rank among the years held, January to September (1 the warmest)",Wisconsin
+noaa_climdiv_state_monthly,noaa_climdiv:048,rank_2026_jan_sep,2026-01-01T00:00:00Z,1.0,"Wyoming: 2026's rank among the years held, January to September (1 the warmest)",Wyoming

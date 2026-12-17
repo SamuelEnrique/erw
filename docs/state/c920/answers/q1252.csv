@@ -1,0 +1,40 @@
+# Chain 920, q1252: What did America's liquefied natural gas sell for in September 2026, against September 2025?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
+# Careful: EIA's LNG exports by terminal, price (dollars per thousand cubic feet, at the terminal) and volume (MMcf); the US price here is each terminal's price weighted by its volume, over the terminals with both. Dollars as paid.
+# eia_lng_exports_monthly: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_lng_exports_monthly: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_lng_exports_monthly: Source: eia:natural-gas/move/poe2 U.S. Natural Gas Exports and Re-Exports by Point of Exit (LNG), https://www.eia.gov/dnav/ng/ng_move_poe2_a_EPG0_ENG_Mmcf_m.htm
+table,entity,variable,ts_utc,value,role,label
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,55377.0,terminal CAM: export_volume (MMcf),CAM 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,43103.0,terminal CCPL: export_volume (MMcf),CCPL 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,14877.0,terminal CPT: export_volume (MMcf),CPT 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,70072.0,terminal CRP: export_volume (MMcf),CRP 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,9989.0,terminal ELBA: export_volume (MMcf),ELBA 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,59967.0,terminal FPT: export_volume (MMcf),FPT 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,78594.0,terminal PLAQ: export_volume (MMcf),PLAQ 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,116188.0,terminal SPL: export_volume (MMcf),SPL 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YCAM-Z00_DMCF,export_price,2025-09-01T00:00:00Z,6.48,terminal CAM: export_price (USD per thousand cubic feet),CAM 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YCCPL-Z00_DMCF,export_price,2025-09-01T00:00:00Z,5.48,terminal CCPL: export_price (USD per thousand cubic feet),CCPL 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YCPT-Z00_DMCF,export_price,2025-09-01T00:00:00Z,7.21,terminal CPT: export_price (USD per thousand cubic feet),CPT 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YCRP-Z00_DMCF,export_price,2025-09-01T00:00:00Z,6.64,terminal CRP: export_price (USD per thousand cubic feet),CRP 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YELBA-Z00_DMCF,export_price,2025-09-01T00:00:00Z,3.65,terminal ELBA: export_price (USD per thousand cubic feet),ELBA 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YFPT-Z00_DMCF,export_price,2025-09-01T00:00:00Z,6.99,terminal FPT: export_price (USD per thousand cubic feet),FPT 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YPLAQ-Z00_DMCF,export_price,2025-09-01T00:00:00Z,10.35,terminal PLAQ: export_price (USD per thousand cubic feet),PLAQ 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YSPL-Z00_DMCF,export_price,2025-09-01T00:00:00Z,6.33,terminal SPL: export_price (USD per thousand cubic feet),SPL 2025
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,57460.0,terminal CAM: export_volume (MMcf),CAM 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,43572.0,terminal CCPL: export_volume (MMcf),CCPL 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,16559.0,terminal CPT: export_volume (MMcf),CPT 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,98574.0,terminal CRP: export_volume (MMcf),CRP 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,7864.0,terminal ELBA: export_volume (MMcf),ELBA 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,68926.0,terminal FPT: export_volume (MMcf),FPT 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YGPT-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,6827.0,terminal GPT: export_volume (MMcf),GPT 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,109485.0,terminal PLAQ: export_volume (MMcf),PLAQ 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,123156.0,terminal SPL: export_volume (MMcf),SPL 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YCAM-Z00_DMCF,export_price,2026-09-01T00:00:00Z,7.17,terminal CAM: export_price (USD per thousand cubic feet),CAM 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YCCPL-Z00_DMCF,export_price,2026-09-01T00:00:00Z,5.4,terminal CCPL: export_price (USD per thousand cubic feet),CCPL 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YCPT-Z00_DMCF,export_price,2026-09-01T00:00:00Z,7.77,terminal CPT: export_price (USD per thousand cubic feet),CPT 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YCRP-Z00_DMCF,export_price,2026-09-01T00:00:00Z,8.86,terminal CRP: export_price (USD per thousand cubic feet),CRP 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YELBA-Z00_DMCF,export_price,2026-09-01T00:00:00Z,6.81,terminal ELBA: export_price (USD per thousand cubic feet),ELBA 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YFPT-Z00_DMCF,export_price,2026-09-01T00:00:00Z,11.27,terminal FPT: export_price (USD per thousand cubic feet),FPT 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YPLAQ-Z00_DMCF,export_price,2026-09-01T00:00:00Z,13.28,terminal PLAQ: export_price (USD per thousand cubic feet),PLAQ 2026
+eia_lng_exports_monthly,eia:NGM_EPG0_PNG_YSPL-Z00_DMCF,export_price,2026-09-01T00:00:00Z,6.95,terminal SPL: export_price (USD per thousand cubic feet),SPL 2026

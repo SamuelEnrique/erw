@@ -1,0 +1,42 @@
+# Chain 920, q1219: How much electricity was sold on Åland in 2025, against 1980, and in which year the most?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
+# Careful: Statistics and Research Aland (ASUB), table MI010: electricity sold by Aland's distributors, all sectors, MWh (GWh times 1,000); held for 1980, 1985, 1990 and every year from 1994. Exports apart.
+# asub_aland_electricity_sales_annual: Retrieved: 20261025T104743Z (UTC) by warehouse/connectors/asub_aland_sales.py; the answer retrieved 2026-10-25T10:46:02Z
+# asub_aland_electricity_sales_annual: Source: asub_ax:MI010 Statistics and Research Aland (ASUB), Elforsaljningen efter ar, region, sald effekt och bransch
+# asub_aland_electricity_sales_annual: File holds 603 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,1980-01-01T00:00:00Z,87000.0,"electricity sold on Aland, all distributors (MWh)",1980
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,1985-01-01T00:00:00Z,138000.0,"electricity sold on Aland, all distributors (MWh)",1985
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,1990-01-01T00:00:00Z,164000.0,"electricity sold on Aland, all distributors (MWh)",1990
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,1994-01-01T00:00:00Z,189000.0,"electricity sold on Aland, all distributors (MWh)",1994
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,1995-01-01T00:00:00Z,187000.0,"electricity sold on Aland, all distributors (MWh)",1995
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,1996-01-01T00:00:00Z,201000.0,"electricity sold on Aland, all distributors (MWh)",1996
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,1997-01-01T00:00:00Z,202000.0,"electricity sold on Aland, all distributors (MWh)",1997
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,1998-01-01T00:00:00Z,208000.0,"electricity sold on Aland, all distributors (MWh)",1998
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,1999-01-01T00:00:00Z,216000.0,"electricity sold on Aland, all distributors (MWh)",1999
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2000-01-01T00:00:00Z,209000.0,"electricity sold on Aland, all distributors (MWh)",2000
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2001-01-01T00:00:00Z,227000.0,"electricity sold on Aland, all distributors (MWh)",2001
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2002-01-01T00:00:00Z,231000.0,"electricity sold on Aland, all distributors (MWh)",2002
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2003-01-01T00:00:00Z,243000.0,"electricity sold on Aland, all distributors (MWh)",2003
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2004-01-01T00:00:00Z,234000.0,"electricity sold on Aland, all distributors (MWh)",2004
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2005-01-01T00:00:00Z,241000.0,"electricity sold on Aland, all distributors (MWh)",2005
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2006-01-01T00:00:00Z,246000.0,"electricity sold on Aland, all distributors (MWh)",2006
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2007-01-01T00:00:00Z,245000.0,"electricity sold on Aland, all distributors (MWh)",2007
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2008-01-01T00:00:00Z,241000.0,"electricity sold on Aland, all distributors (MWh)",2008
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2009-01-01T00:00:00Z,250000.0,"electricity sold on Aland, all distributors (MWh)",2009
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2010-01-01T00:00:00Z,272000.0,"electricity sold on Aland, all distributors (MWh)",2010
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2011-01-01T00:00:00Z,260000.0,"electricity sold on Aland, all distributors (MWh)",2011
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2012-01-01T00:00:00Z,268000.0,"electricity sold on Aland, all distributors (MWh)",2012
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2013-01-01T00:00:00Z,268000.0,"electricity sold on Aland, all distributors (MWh)",2013
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2014-01-01T00:00:00Z,264000.0,"electricity sold on Aland, all distributors (MWh)",2014
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2015-01-01T00:00:00Z,264000.0,"electricity sold on Aland, all distributors (MWh)",2015
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2016-01-01T00:00:00Z,279000.0,"electricity sold on Aland, all distributors (MWh)",2016
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2017-01-01T00:00:00Z,281000.0,"electricity sold on Aland, all distributors (MWh)",2017
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2018-01-01T00:00:00Z,287000.0,"electricity sold on Aland, all distributors (MWh)",2018
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2019-01-01T00:00:00Z,285000.0,"electricity sold on Aland, all distributors (MWh)",2019
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2020-01-01T00:00:00Z,274000.0,"electricity sold on Aland, all distributors (MWh)",2020
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2021-01-01T00:00:00Z,297000.0,"electricity sold on Aland, all distributors (MWh)",2021
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2022-01-01T00:00:00Z,271000.0,"electricity sold on Aland, all distributors (MWh)",2022
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2023-01-01T00:00:00Z,260000.0,"electricity sold on Aland, all distributors (MWh)",2023
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2024-01-01T00:00:00Z,280000.0,"electricity sold on Aland, all distributors (MWh)",2024
+asub_aland_electricity_sales_annual,asub:ax:aland:total,sales,2025-01-01T00:00:00Z,276000.0,"electricity sold on Aland, all distributors (MWh)",2025

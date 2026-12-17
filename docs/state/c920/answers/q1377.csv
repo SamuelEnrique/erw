@@ -1,0 +1,105 @@
+# Chain 920, q1377: In how many states were batteries the largest part, by megawatts, of the generators that began operating from January to October 2026, in EIA's list of October 2026?
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:40:03Z
+# Careful: EIA-860M's list of operating generators, October 2026: nameplate MW of generators whose operating year is 2026 (to October), by state and technology group; storage is batteries. The largest group by MW in each state.
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+table,entity,variable,ts_utc,value,role,label
+eia860m_operating_generators,eia860m:state:AK,mw_2026_petroleum,2026-10-01T00:00:00Z,0.4,Alaska: petroleum MW of generators with operating year 2026,AK petroleum
+eia860m_operating_generators,eia860m:state:AL,mw_2026_solar,2026-10-01T00:00:00Z,240.0,Alabama: solar MW of generators with operating year 2026,AL solar
+eia860m_operating_generators,eia860m:state:AR,mw_2026_natural_gas,2026-10-01T00:00:00Z,71.2,Arkansas: natural_gas MW of generators with operating year 2026,AR natural_gas
+eia860m_operating_generators,eia860m:state:AR,mw_2026_solar,2026-10-01T00:00:00Z,254.2,Arkansas: solar MW of generators with operating year 2026,AR solar
+eia860m_operating_generators,eia860m:state:AR,mw_2026_wind,2026-10-01T00:00:00Z,183.0,Arkansas: wind MW of generators with operating year 2026,AR wind
+eia860m_operating_generators,eia860m:state:AZ,mw_2026_natural_gas,2026-10-01T00:00:00Z,297.0,Arizona: natural_gas MW of generators with operating year 2026,AZ natural_gas
+eia860m_operating_generators,eia860m:state:AZ,mw_2026_solar,2026-10-01T00:00:00Z,2826.5,Arizona: solar MW of generators with operating year 2026,AZ solar
+eia860m_operating_generators,eia860m:state:AZ,mw_2026_storage,2026-10-01T00:00:00Z,1937.0,Arizona: storage MW of generators with operating year 2026,AZ storage
+eia860m_operating_generators,eia860m:state:AZ,mw_2026_wind,2026-10-01T00:00:00Z,500.0,Arizona: wind MW of generators with operating year 2026,AZ wind
+eia860m_operating_generators,eia860m:state:CA,mw_2026_biomass,2026-10-01T00:00:00Z,2.0,California: biomass MW of generators with operating year 2026,CA biomass
+eia860m_operating_generators,eia860m:state:CA,mw_2026_natural_gas,2026-10-01T00:00:00Z,56.400000000000006,California: natural_gas MW of generators with operating year 2026,CA natural_gas
+eia860m_operating_generators,eia860m:state:CA,mw_2026_solar,2026-10-01T00:00:00Z,1171.4,California: solar MW of generators with operating year 2026,CA solar
+eia860m_operating_generators,eia860m:state:CA,mw_2026_storage,2026-10-01T00:00:00Z,1565.8,California: storage MW of generators with operating year 2026,CA storage
+eia860m_operating_generators,eia860m:state:CA,mw_2026_wind,2026-10-01T00:00:00Z,132.8,California: wind MW of generators with operating year 2026,CA wind
+eia860m_operating_generators,eia860m:state:CO,mw_2026_natural_gas,2026-10-01T00:00:00Z,156.60000000000002,Colorado: natural_gas MW of generators with operating year 2026,CO natural_gas
+eia860m_operating_generators,eia860m:state:CO,mw_2026_solar,2026-10-01T00:00:00Z,548.7,Colorado: solar MW of generators with operating year 2026,CO solar
+eia860m_operating_generators,eia860m:state:CO,mw_2026_storage,2026-10-01T00:00:00Z,200.0,Colorado: storage MW of generators with operating year 2026,CO storage
+eia860m_operating_generators,eia860m:state:CO,mw_2026_wind,2026-10-01T00:00:00Z,502.0,Colorado: wind MW of generators with operating year 2026,CO wind
+eia860m_operating_generators,eia860m:state:CT,mw_2026_solar,2026-10-01T00:00:00Z,8.8,Connecticut: solar MW of generators with operating year 2026,CT solar
+eia860m_operating_generators,eia860m:state:DE,mw_2026_solar,2026-10-01T00:00:00Z,20.3,Delaware: solar MW of generators with operating year 2026,DE solar
+eia860m_operating_generators,eia860m:state:FL,mw_2026_solar,2026-10-01T00:00:00Z,1193.6,Florida: solar MW of generators with operating year 2026,FL solar
+eia860m_operating_generators,eia860m:state:FL,mw_2026_storage,2026-10-01T00:00:00Z,20.0,Florida: storage MW of generators with operating year 2026,FL storage
+eia860m_operating_generators,eia860m:state:GA,mw_2026_solar,2026-10-01T00:00:00Z,82.2,Georgia: solar MW of generators with operating year 2026,GA solar
+eia860m_operating_generators,eia860m:state:GA,mw_2026_storage,2026-10-01T00:00:00Z,775.0,Georgia: storage MW of generators with operating year 2026,GA storage
+eia860m_operating_generators,eia860m:state:IA,mw_2026_solar,2026-10-01T00:00:00Z,150.0,Iowa: solar MW of generators with operating year 2026,IA solar
+eia860m_operating_generators,eia860m:state:IA,mw_2026_storage,2026-10-01T00:00:00Z,99.0,Iowa: storage MW of generators with operating year 2026,IA storage
+eia860m_operating_generators,eia860m:state:ID,mw_2026_natural_gas,2026-10-01T00:00:00Z,17.5,Idaho: natural_gas MW of generators with operating year 2026,ID natural_gas
+eia860m_operating_generators,eia860m:state:ID,mw_2026_solar,2026-10-01T00:00:00Z,125.0,Idaho: solar MW of generators with operating year 2026,ID solar
+eia860m_operating_generators,eia860m:state:ID,mw_2026_storage,2026-10-01T00:00:00Z,200.0,Idaho: storage MW of generators with operating year 2026,ID storage
+eia860m_operating_generators,eia860m:state:IL,mw_2026_natural_gas,2026-10-01T00:00:00Z,8.0,Illinois: natural_gas MW of generators with operating year 2026,IL natural_gas
+eia860m_operating_generators,eia860m:state:IL,mw_2026_solar,2026-10-01T00:00:00Z,1633.9,Illinois: solar MW of generators with operating year 2026,IL solar
+eia860m_operating_generators,eia860m:state:IL,mw_2026_storage,2026-10-01T00:00:00Z,2.0,Illinois: storage MW of generators with operating year 2026,IL storage
+eia860m_operating_generators,eia860m:state:IL,mw_2026_wind,2026-10-01T00:00:00Z,200.0,Illinois: wind MW of generators with operating year 2026,IL wind
+eia860m_operating_generators,eia860m:state:IN,mw_2026_natural_gas,2026-10-01T00:00:00Z,1.0,Indiana: natural_gas MW of generators with operating year 2026,IN natural_gas
+eia860m_operating_generators,eia860m:state:IN,mw_2026_solar,2026-10-01T00:00:00Z,700.0,Indiana: solar MW of generators with operating year 2026,IN solar
+eia860m_operating_generators,eia860m:state:IN,mw_2026_storage,2026-10-01T00:00:00Z,250.0,Indiana: storage MW of generators with operating year 2026,IN storage
+eia860m_operating_generators,eia860m:state:KS,mw_2026_petroleum,2026-10-01T00:00:00Z,16.0,Kansas: petroleum MW of generators with operating year 2026,KS petroleum
+eia860m_operating_generators,eia860m:state:KS,mw_2026_solar,2026-10-01T00:00:00Z,357.6,Kansas: solar MW of generators with operating year 2026,KS solar
+eia860m_operating_generators,eia860m:state:KY,mw_2026_solar,2026-10-01T00:00:00Z,236.0,Kentucky: solar MW of generators with operating year 2026,KY solar
+eia860m_operating_generators,eia860m:state:LA,mw_2026_solar,2026-10-01T00:00:00Z,203.5,Louisiana: solar MW of generators with operating year 2026,LA solar
+eia860m_operating_generators,eia860m:state:MA,mw_2026_natural_gas,2026-10-01T00:00:00Z,3.0,Massachusetts: natural_gas MW of generators with operating year 2026,MA natural_gas
+eia860m_operating_generators,eia860m:state:MA,mw_2026_solar,2026-10-01T00:00:00Z,9.0,Massachusetts: solar MW of generators with operating year 2026,MA solar
+eia860m_operating_generators,eia860m:state:MA,mw_2026_storage,2026-10-01T00:00:00Z,250.0,Massachusetts: storage MW of generators with operating year 2026,MA storage
+eia860m_operating_generators,eia860m:state:MA,mw_2026_wind,2026-10-01T00:00:00Z,800.0,Massachusetts: wind MW of generators with operating year 2026,MA wind
+eia860m_operating_generators,eia860m:state:MD,mw_2026_solar,2026-10-01T00:00:00Z,249.9,Maryland: solar MW of generators with operating year 2026,MD solar
+eia860m_operating_generators,eia860m:state:ME,mw_2026_solar,2026-10-01T00:00:00Z,1.0,Maine: solar MW of generators with operating year 2026,ME solar
+eia860m_operating_generators,eia860m:state:MI,mw_2026_solar,2026-10-01T00:00:00Z,1513.2,Michigan: solar MW of generators with operating year 2026,MI solar
+eia860m_operating_generators,eia860m:state:MN,mw_2026_hydro,2026-10-01T00:00:00Z,4.4,Minnesota: hydro MW of generators with operating year 2026,MN hydro
+eia860m_operating_generators,eia860m:state:MN,mw_2026_solar,2026-10-01T00:00:00Z,254.5,Minnesota: solar MW of generators with operating year 2026,MN solar
+eia860m_operating_generators,eia860m:state:MO,mw_2026_solar,2026-10-01T00:00:00Z,485.9,Missouri: solar MW of generators with operating year 2026,MO solar
+eia860m_operating_generators,eia860m:state:MS,mw_2026_solar,2026-10-01T00:00:00Z,204.8,Mississippi: solar MW of generators with operating year 2026,MS solar
+eia860m_operating_generators,eia860m:state:MS,mw_2026_storage,2026-10-01T00:00:00Z,50.0,Mississippi: storage MW of generators with operating year 2026,MS storage
+eia860m_operating_generators,eia860m:state:NC,mw_2026_solar,2026-10-01T00:00:00Z,234.9,North Carolina: solar MW of generators with operating year 2026,NC solar
+eia860m_operating_generators,eia860m:state:NC,mw_2026_storage,2026-10-01T00:00:00Z,82.3,North Carolina: storage MW of generators with operating year 2026,NC storage
+eia860m_operating_generators,eia860m:state:ND,mw_2026_wind,2026-10-01T00:00:00Z,250.0,North Dakota: wind MW of generators with operating year 2026,ND wind
+eia860m_operating_generators,eia860m:state:NE,mw_2026_storage,2026-10-01T00:00:00Z,3.0,Nebraska: storage MW of generators with operating year 2026,NE storage
+eia860m_operating_generators,eia860m:state:NH,mw_2026_solar,2026-10-01T00:00:00Z,4.0,New Hampshire: solar MW of generators with operating year 2026,NH solar
+eia860m_operating_generators,eia860m:state:NJ,mw_2026_solar,2026-10-01T00:00:00Z,68.5,New Jersey: solar MW of generators with operating year 2026,NJ solar
+eia860m_operating_generators,eia860m:state:NJ,mw_2026_storage,2026-10-01T00:00:00Z,23.2,New Jersey: storage MW of generators with operating year 2026,NJ storage
+eia860m_operating_generators,eia860m:state:NM,mw_2026_solar,2026-10-01T00:00:00Z,388.0,New Mexico: solar MW of generators with operating year 2026,NM solar
+eia860m_operating_generators,eia860m:state:NM,mw_2026_storage,2026-10-01T00:00:00Z,476.0,New Mexico: storage MW of generators with operating year 2026,NM storage
+eia860m_operating_generators,eia860m:state:NM,mw_2026_wind,2026-10-01T00:00:00Z,3650.2,New Mexico: wind MW of generators with operating year 2026,NM wind
+eia860m_operating_generators,eia860m:state:NV,mw_2026_storage,2026-10-01T00:00:00Z,400.0,Nevada: storage MW of generators with operating year 2026,NV storage
+eia860m_operating_generators,eia860m:state:NY,mw_2026_solar,2026-10-01T00:00:00Z,99.3,New York: solar MW of generators with operating year 2026,NY solar
+eia860m_operating_generators,eia860m:state:NY,mw_2026_storage,2026-10-01T00:00:00Z,13.5,New York: storage MW of generators with operating year 2026,NY storage
+eia860m_operating_generators,eia860m:state:NY,mw_2026_wind,2026-10-01T00:00:00Z,113.2,New York: wind MW of generators with operating year 2026,NY wind
+eia860m_operating_generators,eia860m:state:OH,mw_2026_biomass,2026-10-01T00:00:00Z,2.8,Ohio: biomass MW of generators with operating year 2026,OH biomass
+eia860m_operating_generators,eia860m:state:OH,mw_2026_natural_gas,2026-10-01T00:00:00Z,977.4,Ohio: natural_gas MW of generators with operating year 2026,OH natural_gas
+eia860m_operating_generators,eia860m:state:OH,mw_2026_solar,2026-10-01T00:00:00Z,591.0,Ohio: solar MW of generators with operating year 2026,OH solar
+eia860m_operating_generators,eia860m:state:OH,mw_2026_storage,2026-10-01T00:00:00Z,15.6,Ohio: storage MW of generators with operating year 2026,OH storage
+eia860m_operating_generators,eia860m:state:OH,mw_2026_wind,2026-10-01T00:00:00Z,140.3,Ohio: wind MW of generators with operating year 2026,OH wind
+eia860m_operating_generators,eia860m:state:OK,mw_2026_natural_gas,2026-10-01T00:00:00Z,690.2,Oklahoma: natural_gas MW of generators with operating year 2026,OK natural_gas
+eia860m_operating_generators,eia860m:state:OK,mw_2026_solar,2026-10-01T00:00:00Z,911.4,Oklahoma: solar MW of generators with operating year 2026,OK solar
+eia860m_operating_generators,eia860m:state:OK,mw_2026_wind,2026-10-01T00:00:00Z,147.5,Oklahoma: wind MW of generators with operating year 2026,OK wind
+eia860m_operating_generators,eia860m:state:OR,mw_2026_petroleum,2026-10-01T00:00:00Z,3.0,Oregon: petroleum MW of generators with operating year 2026,OR petroleum
+eia860m_operating_generators,eia860m:state:OR,mw_2026_solar,2026-10-01T00:00:00Z,167.5,Oregon: solar MW of generators with operating year 2026,OR solar
+eia860m_operating_generators,eia860m:state:PA,mw_2026_solar,2026-10-01T00:00:00Z,120.3,Pennsylvania: solar MW of generators with operating year 2026,PA solar
+eia860m_operating_generators,eia860m:state:PA,mw_2026_wind,2026-10-01T00:00:00Z,114.0,Pennsylvania: wind MW of generators with operating year 2026,PA wind
+eia860m_operating_generators,eia860m:state:RI,mw_2026_wind,2026-10-01T00:00:00Z,715.0,Rhode Island: wind MW of generators with operating year 2026,RI wind
+eia860m_operating_generators,eia860m:state:SC,mw_2026_solar,2026-10-01T00:00:00Z,117.7,South Carolina: solar MW of generators with operating year 2026,SC solar
+eia860m_operating_generators,eia860m:state:SD,mw_2026_solar,2026-10-01T00:00:00Z,4.9,South Dakota: solar MW of generators with operating year 2026,SD solar
+eia860m_operating_generators,eia860m:state:TN,mw_2026_solar,2026-10-01T00:00:00Z,424.20000000000005,Tennessee: solar MW of generators with operating year 2026,TN solar
+eia860m_operating_generators,eia860m:state:TX,mw_2026_natural_gas,2026-10-01T00:00:00Z,2479.1,Texas: natural_gas MW of generators with operating year 2026,TX natural_gas
+eia860m_operating_generators,eia860m:state:TX,mw_2026_petroleum,2026-10-01T00:00:00Z,9.9,Texas: petroleum MW of generators with operating year 2026,TX petroleum
+eia860m_operating_generators,eia860m:state:TX,mw_2026_solar,2026-10-01T00:00:00Z,4312.4,Texas: solar MW of generators with operating year 2026,TX solar
+eia860m_operating_generators,eia860m:state:TX,mw_2026_storage,2026-10-01T00:00:00Z,5695.6,Texas: storage MW of generators with operating year 2026,TX storage
+eia860m_operating_generators,eia860m:state:TX,mw_2026_wind,2026-10-01T00:00:00Z,750.0,Texas: wind MW of generators with operating year 2026,TX wind
+eia860m_operating_generators,eia860m:state:UT,mw_2026_geothermal,2026-10-01T00:00:00Z,43.0,Utah: geothermal MW of generators with operating year 2026,UT geothermal
+eia860m_operating_generators,eia860m:state:UT,mw_2026_natural_gas,2026-10-01T00:00:00Z,24.4,Utah: natural_gas MW of generators with operating year 2026,UT natural_gas
+eia860m_operating_generators,eia860m:state:UT,mw_2026_solar,2026-10-01T00:00:00Z,403.7,Utah: solar MW of generators with operating year 2026,UT solar
+eia860m_operating_generators,eia860m:state:UT,mw_2026_storage,2026-10-01T00:00:00Z,870.0,Utah: storage MW of generators with operating year 2026,UT storage
+eia860m_operating_generators,eia860m:state:VA,mw_2026_solar,2026-10-01T00:00:00Z,125.0,Virginia: solar MW of generators with operating year 2026,VA solar
+eia860m_operating_generators,eia860m:state:VA,mw_2026_storage,2026-10-01T00:00:00Z,150.0,Virginia: storage MW of generators with operating year 2026,VA storage
+eia860m_operating_generators,eia860m:state:VA,mw_2026_wind,2026-10-01T00:00:00Z,78.0,Virginia: wind MW of generators with operating year 2026,VA wind
+eia860m_operating_generators,eia860m:state:WA,mw_2026_solar,2026-10-01T00:00:00Z,80.0,Washington: solar MW of generators with operating year 2026,WA solar
+eia860m_operating_generators,eia860m:state:WI,mw_2026_natural_gas,2026-10-01T00:00:00Z,249.1,Wisconsin: natural_gas MW of generators with operating year 2026,WI natural_gas
+eia860m_operating_generators,eia860m:state:WI,mw_2026_solar,2026-10-01T00:00:00Z,15.9,Wisconsin: solar MW of generators with operating year 2026,WI solar
+eia860m_operating_generators,eia860m:state:WI,mw_2026_storage,2026-10-01T00:00:00Z,21.0,Wisconsin: storage MW of generators with operating year 2026,WI storage

@@ -1,0 +1,164 @@
+{
+ "id": "busiest_day_iso_bars",
+ "kind": "bars",
+ "title": "The busiest day of 2026 for the seven largest grid operators, where each one's busiest day of 2019 to 2025 is 100",
+ "titleLines": 3,
+ "source": "The busiest day: a grid operator's demand totalled over the day, MWh, as EIA sums its hours (a wrong hour an operator reports is in it); 2026 to 13 December, the newest day held. Source: U.S. Energy Information Administration, Hourly Electric Grid Monitor (Form EIA-930), via ERW (eia930_daily_demand).",
+ "rows": [
+  {
+   "label": "ERCOT (Texas)",
+   "value": 105.15203627524092,
+   "display": "105.2",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "ERCOT (Texas): busiest day of 2026 +5.2% against its busiest of 2019 to 2025"
+  },
+  {
+   "label": "PJM (13 states and DC)",
+   "value": 102.32015834592536,
+   "display": "102.3",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "PJM (13 states and DC): busiest day of 2026 +2.3% against its busiest of 2019 to 2025"
+  },
+  {
+   "label": "MISO (Midwest)",
+   "value": 102.19602795235909,
+   "display": "102.2",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "MISO (Midwest): busiest day of 2026 +2.2% against its busiest of 2019 to 2025"
+  },
+  {
+   "label": "California ISO",
+   "value": 100.80494082173163,
+   "display": "100.8",
+   "tone": "mark",
+   "tick": true,
+   "name": "California ISO: busiest day of 2026 +0.8% against its busiest of 2019 to 2025"
+  },
+  {
+   "label": "Southwest Power Pool",
+   "value": 100.74247993951242,
+   "display": "100.7",
+   "tone": "mark",
+   "tick": true,
+   "name": "Southwest Power Pool: busiest day of 2026 +0.7% against its busiest of 2019 to 2025"
+  },
+  {
+   "label": "New York ISO",
+   "value": 98.45178420413582,
+   "display": "98.5",
+   "tone": "mark",
+   "tick": true,
+   "name": "New York ISO: busiest day of 2026 -1.5% against its busiest of 2019 to 2025"
+  },
+  {
+   "label": "ISO New England",
+   "value": 97.508744648315,
+   "display": "97.5",
+   "tone": "mark",
+   "tick": true,
+   "name": "ISO New England: busiest day of 2026 -2.5% against its busiest of 2019 to 2025"
+  }
+ ],
+ "barYMin": 90,
+ "yMax": 110,
+ "yTicks": [
+  {
+   "v": 90,
+   "label": "90"
+  },
+  {
+   "v": 95,
+   "label": "95"
+  },
+  {
+   "v": 100,
+   "label": "100, the busiest day before"
+  },
+  {
+   "v": 105,
+   "label": "105"
+  },
+  {
+   "v": 110,
+   "label": "110"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "the busiest day of 2026,\nthe busiest before = 100"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "ERCOT 105.2, 24 August"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1341",
+  "vs_old_pct": {
+   "ERCO": 5.152036275240923,
+   "PJM": 2.3201583459253605,
+   "MISO": 2.196027952359092,
+   "CISO": 0.8049408217316367,
+   "SWPP": 0.7424799395124193,
+   "NYIS": -1.548215795864183,
+   "ISNE": -2.4912553516849956
+  },
+  "days": {
+   "ERCO": {
+    "2026": "2026-08-24",
+    "before": "2024-01-15"
+   },
+   "PJM": {
+    "2026": "2026-07-02",
+    "before": "2025-06-24"
+   },
+   "MISO": {
+    "2026": "2026-06-30",
+    "before": "2023-08-24"
+   },
+   "CISO": {
+    "2026": "2026-09-10",
+    "before": "2022-09-07"
+   },
+   "SWPP": {
+    "2026": "2026-07-27",
+    "before": "2025-07-11"
+   },
+   "NYIS": {
+    "2026": "2026-07-02",
+    "before": "2025-06-24"
+   },
+   "ISNE": {
+    "2026": "2026-07-02",
+    "before": "2021-06-29"
+   }
+  },
+  "operators_by_1pct": "AZPS CPLE EPE ERCO FPC FPL HST MISO NEVP PACE PJM PNM PSCO SC SRP"
+ }
+}

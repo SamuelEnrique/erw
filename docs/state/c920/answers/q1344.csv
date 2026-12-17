@@ -1,0 +1,173 @@
+# Chain 920, q1344: In how many states did businesses (shops, offices, data centres and the like) buy more electricity than homes from January to September 2026, against the same months of 2019?
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:18:31Z
+# Careful: EIA's retail sales by state, January to September: commercial (shops, offices, schools, hospitals, data centres and other businesses that are not factories) against residential. States with all nine months of both sectors; Colorado and New Mexico lack residential months of 2026 in the table.
+# eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_sales_monthly: Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/
+table,entity,variable,ts_utc,value,role,label
+eia_retail_sales_monthly,eia:retail_sales:AK:COM,com_over_res,2019-01-01T00:00:00Z,1.3993580313585532,"Alaska: business over home sales, January to September",AK 2019
+eia_retail_sales_monthly,eia:retail_sales:AL:COM,com_over_res,2019-01-01T00:00:00Z,0.7055119553236685,"Alabama: business over home sales, January to September",AL 2019
+eia_retail_sales_monthly,eia:retail_sales:AR:COM,com_over_res,2019-01-01T00:00:00Z,0.6335845638871446,"Arkansas: business over home sales, January to September",AR 2019
+eia_retail_sales_monthly,eia:retail_sales:AZ:COM,com_over_res,2019-01-01T00:00:00Z,0.8110011489284926,"Arizona: business over home sales, January to September",AZ 2019
+eia_retail_sales_monthly,eia:retail_sales:CA:COM,com_over_res,2019-01-01T00:00:00Z,1.2891039938184161,"California: business over home sales, January to September",CA 2019
+eia_retail_sales_monthly,eia:retail_sales:CO:COM,com_over_res,2019-01-01T00:00:00Z,1.0713329627591188,"Colorado: business over home sales, January to September",CO 2019
+eia_retail_sales_monthly,eia:retail_sales:CT:COM,com_over_res,2019-01-01T00:00:00Z,0.9622652796287173,"Connecticut: business over home sales, January to September",CT 2019
+eia_retail_sales_monthly,eia:retail_sales:DC:COM,com_over_res,2019-01-01T00:00:00Z,3.0380561289605335,"the District of Columbia: business over home sales, January to September",DC 2019
+eia_retail_sales_monthly,eia:retail_sales:DE:COM,com_over_res,2019-01-01T00:00:00Z,0.8620046735126778,"Delaware: business over home sales, January to September",DE 2019
+eia_retail_sales_monthly,eia:retail_sales:FL:COM,com_over_res,2019-01-01T00:00:00Z,0.7492405360071479,"Florida: business over home sales, January to September",FL 2019
+eia_retail_sales_monthly,eia:retail_sales:GA:COM,com_over_res,2019-01-01T00:00:00Z,0.7865291862867846,"Georgia: business over home sales, January to September",GA 2019
+eia_retail_sales_monthly,eia:retail_sales:HI:COM,com_over_res,2019-01-01T00:00:00Z,1.1187424914558766,"Hawaii: business over home sales, January to September",HI 2019
+eia_retail_sales_monthly,eia:retail_sales:IA:COM,com_over_res,2019-01-01T00:00:00Z,0.8297313989091084,"Iowa: business over home sales, January to September",IA 2019
+eia_retail_sales_monthly,eia:retail_sales:ID:COM,com_over_res,2019-01-01T00:00:00Z,0.7593818728915582,"Idaho: business over home sales, January to September",ID 2019
+eia_retail_sales_monthly,eia:retail_sales:IL:COM,com_over_res,2019-01-01T00:00:00Z,1.0690957514039987,"Illinois: business over home sales, January to September",IL 2019
+eia_retail_sales_monthly,eia:retail_sales:IN:COM,com_over_res,2019-01-01T00:00:00Z,0.702237246091402,"Indiana: business over home sales, January to September",IN 2019
+eia_retail_sales_monthly,eia:retail_sales:KS:COM,com_over_res,2019-01-01T00:00:00Z,1.137545723724557,"Kansas: business over home sales, January to September",KS 2019
+eia_retail_sales_monthly,eia:retail_sales:KY:COM,com_over_res,2019-01-01T00:00:00Z,0.7293515575005242,"Kentucky: business over home sales, January to September",KY 2019
+eia_retail_sales_monthly,eia:retail_sales:LA:COM,com_over_res,2019-01-01T00:00:00Z,0.7674034106103713,"Louisiana: business over home sales, January to September",LA 2019
+eia_retail_sales_monthly,eia:retail_sales:MA:COM,com_over_res,2019-01-01T00:00:00Z,1.2864123006273671,"Massachusetts: business over home sales, January to September",MA 2019
+eia_retail_sales_monthly,eia:retail_sales:MD:COM,com_over_res,2019-01-01T00:00:00Z,1.0359679564437212,"Maryland: business over home sales, January to September",MD 2019
+eia_retail_sales_monthly,eia:retail_sales:ME:COM,com_over_res,2019-01-01T00:00:00Z,0.8740665195120291,"Maine: business over home sales, January to September",ME 2019
+eia_retail_sales_monthly,eia:retail_sales:MI:COM,com_over_res,2019-01-01T00:00:00Z,1.1288456353992093,"Michigan: business over home sales, January to September",MI 2019
+eia_retail_sales_monthly,eia:retail_sales:MN:COM,com_over_res,2019-01-01T00:00:00Z,1.0298131346889732,"Minnesota: business over home sales, January to September",MN 2019
+eia_retail_sales_monthly,eia:retail_sales:MO:COM,com_over_res,2019-01-01T00:00:00Z,0.8397249918419722,"Missouri: business over home sales, January to September",MO 2019
+eia_retail_sales_monthly,eia:retail_sales:MS:COM,com_over_res,2019-01-01T00:00:00Z,0.7555806794459099,"Mississippi: business over home sales, January to September",MS 2019
+eia_retail_sales_monthly,eia:retail_sales:MT:COM,com_over_res,2019-01-01T00:00:00Z,0.9452958487282143,"Montana: business over home sales, January to September",MT 2019
+eia_retail_sales_monthly,eia:retail_sales:NC:COM,com_over_res,2019-01-01T00:00:00Z,0.8150552721762995,"North Carolina: business over home sales, January to September",NC 2019
+eia_retail_sales_monthly,eia:retail_sales:ND:COM,com_over_res,2019-01-01T00:00:00Z,1.3928776875545337,"North Dakota: business over home sales, January to September",ND 2019
+eia_retail_sales_monthly,eia:retail_sales:NE:COM,com_over_res,2019-01-01T00:00:00Z,0.911050992814141,"Nebraska: business over home sales, January to September",NE 2019
+eia_retail_sales_monthly,eia:retail_sales:NH:COM,com_over_res,2019-01-01T00:00:00Z,0.9451077759699841,"New Hampshire: business over home sales, January to September",NH 2019
+eia_retail_sales_monthly,eia:retail_sales:NJ:COM,com_over_res,2019-01-01T00:00:00Z,1.279694835285052,"New Jersey: business over home sales, January to September",NJ 2019
+eia_retail_sales_monthly,eia:retail_sales:NM:COM,com_over_res,2019-01-01T00:00:00Z,1.2999742446807905,"New Mexico: business over home sales, January to September",NM 2019
+eia_retail_sales_monthly,eia:retail_sales:NV:COM,com_over_res,2019-01-01T00:00:00Z,0.8718529447294706,"Nevada: business over home sales, January to September",NV 2019
+eia_retail_sales_monthly,eia:retail_sales:NY:COM,com_over_res,2019-01-01T00:00:00Z,1.4709501739641404,"New York: business over home sales, January to September",NY 2019
+eia_retail_sales_monthly,eia:retail_sales:OH:COM,com_over_res,2019-01-01T00:00:00Z,0.8727473478484472,"Ohio: business over home sales, January to September",OH 2019
+eia_retail_sales_monthly,eia:retail_sales:OK:COM,com_over_res,2019-01-01T00:00:00Z,0.8321664215633816,"Oklahoma: business over home sales, January to September",OK 2019
+eia_retail_sales_monthly,eia:retail_sales:OR:COM,com_over_res,2019-01-01T00:00:00Z,0.8809972453585961,"Oregon: business over home sales, January to September",OR 2019
+eia_retail_sales_monthly,eia:retail_sales:PA:COM,com_over_res,2019-01-01T00:00:00Z,0.7423203356818677,"Pennsylvania: business over home sales, January to September",PA 2019
+eia_retail_sales_monthly,eia:retail_sales:RI:COM,com_over_res,2019-01-01T00:00:00Z,1.194031941672529,"Rhode Island: business over home sales, January to September",RI 2019
+eia_retail_sales_monthly,eia:retail_sales:SC:COM,com_over_res,2019-01-01T00:00:00Z,0.7059824722607188,"South Carolina: business over home sales, January to September",SC 2019
+eia_retail_sales_monthly,eia:retail_sales:SD:COM,com_over_res,2019-01-01T00:00:00Z,0.9730915354887314,"South Dakota: business over home sales, January to September",SD 2019
+eia_retail_sales_monthly,eia:retail_sales:TN:COM,com_over_res,2019-01-01T00:00:00Z,0.8413519818344307,"Tennessee: business over home sales, January to September",TN 2019
+eia_retail_sales_monthly,eia:retail_sales:TX:COM,com_over_res,2019-01-01T00:00:00Z,0.8905760415585711,"Texas: business over home sales, January to September",TX 2019
+eia_retail_sales_monthly,eia:retail_sales:UT:COM,com_over_res,2019-01-01T00:00:00Z,1.2044834614886641,"Utah: business over home sales, January to September",UT 2019
+eia_retail_sales_monthly,eia:retail_sales:VA:COM,com_over_res,2019-01-01T00:00:00Z,1.1406852821815514,"Virginia: business over home sales, January to September",VA 2019
+eia_retail_sales_monthly,eia:retail_sales:VT:COM,com_over_res,2019-01-01T00:00:00Z,0.9402757092281917,"Vermont: business over home sales, January to September",VT 2019
+eia_retail_sales_monthly,eia:retail_sales:WA:COM,com_over_res,2019-01-01T00:00:00Z,0.8235566996549407,"Washington: business over home sales, January to September",WA 2019
+eia_retail_sales_monthly,eia:retail_sales:WI:COM,com_over_res,2019-01-01T00:00:00Z,1.07427564779362,"Wisconsin: business over home sales, January to September",WI 2019
+eia_retail_sales_monthly,eia:retail_sales:WV:COM,com_over_res,2019-01-01T00:00:00Z,0.688670817551928,"West Virginia: business over home sales, January to September",WV 2019
+eia_retail_sales_monthly,eia:retail_sales:WY:COM,com_over_res,2019-01-01T00:00:00Z,1.2884779542058857,"Wyoming: business over home sales, January to September",WY 2019
+eia_retail_sales_monthly,eia:retail_sales:AK:COM,com_over_res,2026-01-01T00:00:00Z,1.2636896161278321,"Alaska: business over home sales, January to September",AK 2026
+eia_retail_sales_monthly,eia:retail_sales:AL:COM,com_over_res,2026-01-01T00:00:00Z,0.6766093144080995,"Alabama: business over home sales, January to September",AL 2026
+eia_retail_sales_monthly,eia:retail_sales:AR:COM,com_over_res,2026-01-01T00:00:00Z,0.6036326959955974,"Arkansas: business over home sales, January to September",AR 2026
+eia_retail_sales_monthly,eia:retail_sales:AZ:COM,com_over_res,2026-01-01T00:00:00Z,0.9740910321381889,"Arizona: business over home sales, January to September",AZ 2026
+eia_retail_sales_monthly,eia:retail_sales:CA:COM,com_over_res,2026-01-01T00:00:00Z,1.2548242380519086,"California: business over home sales, January to September",CA 2026
+eia_retail_sales_monthly,eia:retail_sales:CT:COM,com_over_res,2026-01-01T00:00:00Z,0.8511644262972827,"Connecticut: business over home sales, January to September",CT 2026
+eia_retail_sales_monthly,eia:retail_sales:DC:COM,com_over_res,2026-01-01T00:00:00Z,2.760805252362749,"the District of Columbia: business over home sales, January to September",DC 2026
+eia_retail_sales_monthly,eia:retail_sales:DE:COM,com_over_res,2026-01-01T00:00:00Z,0.7640059637457371,"Delaware: business over home sales, January to September",DE 2026
+eia_retail_sales_monthly,eia:retail_sales:FL:COM,com_over_res,2026-01-01T00:00:00Z,0.6971982943066682,"Florida: business over home sales, January to September",FL 2026
+eia_retail_sales_monthly,eia:retail_sales:GA:COM,com_over_res,2026-01-01T00:00:00Z,0.9184916660567193,"Georgia: business over home sales, January to September",GA 2026
+eia_retail_sales_monthly,eia:retail_sales:HI:COM,com_over_res,2026-01-01T00:00:00Z,0.9939543913739625,"Hawaii: business over home sales, January to September",HI 2026
+eia_retail_sales_monthly,eia:retail_sales:IA:COM,com_over_res,2026-01-01T00:00:00Z,0.8806922652622744,"Iowa: business over home sales, January to September",IA 2026
+eia_retail_sales_monthly,eia:retail_sales:ID:COM,com_over_res,2026-01-01T00:00:00Z,0.747075747287537,"Idaho: business over home sales, January to September",ID 2026
+eia_retail_sales_monthly,eia:retail_sales:IL:COM,com_over_res,2026-01-01T00:00:00Z,0.9711061674029446,"Illinois: business over home sales, January to September",IL 2026
+eia_retail_sales_monthly,eia:retail_sales:IN:COM,com_over_res,2026-01-01T00:00:00Z,0.8201047291150192,"Indiana: business over home sales, January to September",IN 2026
+eia_retail_sales_monthly,eia:retail_sales:KS:COM,com_over_res,2026-01-01T00:00:00Z,1.10602625883408,"Kansas: business over home sales, January to September",KS 2026
+eia_retail_sales_monthly,eia:retail_sales:KY:COM,com_over_res,2026-01-01T00:00:00Z,0.7455905734974032,"Kentucky: business over home sales, January to September",KY 2026
+eia_retail_sales_monthly,eia:retail_sales:LA:COM,com_over_res,2026-01-01T00:00:00Z,0.730574928074193,"Louisiana: business over home sales, January to September",LA 2026
+eia_retail_sales_monthly,eia:retail_sales:MA:COM,com_over_res,2026-01-01T00:00:00Z,1.111427475177548,"Massachusetts: business over home sales, January to September",MA 2026
+eia_retail_sales_monthly,eia:retail_sales:MD:COM,com_over_res,2026-01-01T00:00:00Z,0.9643752869893274,"Maryland: business over home sales, January to September",MD 2026
+eia_retail_sales_monthly,eia:retail_sales:ME:COM,com_over_res,2026-01-01T00:00:00Z,0.8422721657699638,"Maine: business over home sales, January to September",ME 2026
+eia_retail_sales_monthly,eia:retail_sales:MI:COM,com_over_res,2026-01-01T00:00:00Z,1.0757104139837281,"Michigan: business over home sales, January to September",MI 2026
+eia_retail_sales_monthly,eia:retail_sales:MN:COM,com_over_res,2026-01-01T00:00:00Z,0.9971528400510892,"Minnesota: business over home sales, January to September",MN 2026
+eia_retail_sales_monthly,eia:retail_sales:MO:COM,com_over_res,2026-01-01T00:00:00Z,0.8351379990357521,"Missouri: business over home sales, January to September",MO 2026
+eia_retail_sales_monthly,eia:retail_sales:MS:COM,com_over_res,2026-01-01T00:00:00Z,0.7339479773686362,"Mississippi: business over home sales, January to September",MS 2026
+eia_retail_sales_monthly,eia:retail_sales:MT:COM,com_over_res,2026-01-01T00:00:00Z,0.9082879041208306,"Montana: business over home sales, January to September",MT 2026
+eia_retail_sales_monthly,eia:retail_sales:NC:COM,com_over_res,2026-01-01T00:00:00Z,0.7669045682517358,"North Carolina: business over home sales, January to September",NC 2026
+eia_retail_sales_monthly,eia:retail_sales:ND:COM,com_over_res,2026-01-01T00:00:00Z,2.2424767547034485,"North Dakota: business over home sales, January to September",ND 2026
+eia_retail_sales_monthly,eia:retail_sales:NE:COM,com_over_res,2026-01-01T00:00:00Z,1.6032493525767386,"Nebraska: business over home sales, January to September",NE 2026
+eia_retail_sales_monthly,eia:retail_sales:NH:COM,com_over_res,2026-01-01T00:00:00Z,0.8326976344221582,"New Hampshire: business over home sales, January to September",NH 2026
+eia_retail_sales_monthly,eia:retail_sales:NJ:COM,com_over_res,2026-01-01T00:00:00Z,1.1578714942866997,"New Jersey: business over home sales, January to September",NJ 2026
+eia_retail_sales_monthly,eia:retail_sales:NV:COM,com_over_res,2026-01-01T00:00:00Z,0.9590095385862004,"Nevada: business over home sales, January to September",NV 2026
+eia_retail_sales_monthly,eia:retail_sales:NY:COM,com_over_res,2026-01-01T00:00:00Z,1.331989141735737,"New York: business over home sales, January to September",NY 2026
+eia_retail_sales_monthly,eia:retail_sales:OH:COM,com_over_res,2026-01-01T00:00:00Z,1.1839951012644634,"Ohio: business over home sales, January to September",OH 2026
+eia_retail_sales_monthly,eia:retail_sales:OK:COM,com_over_res,2026-01-01T00:00:00Z,1.0711004311005832,"Oklahoma: business over home sales, January to September",OK 2026
+eia_retail_sales_monthly,eia:retail_sales:OR:COM,com_over_res,2026-01-01T00:00:00Z,1.5178245301586601,"Oregon: business over home sales, January to September",OR 2026
+eia_retail_sales_monthly,eia:retail_sales:PA:COM,com_over_res,2026-01-01T00:00:00Z,0.7165490149821543,"Pennsylvania: business over home sales, January to September",PA 2026
+eia_retail_sales_monthly,eia:retail_sales:RI:COM,com_over_res,2026-01-01T00:00:00Z,1.120233814940155,"Rhode Island: business over home sales, January to September",RI 2026
+eia_retail_sales_monthly,eia:retail_sales:SC:COM,com_over_res,2026-01-01T00:00:00Z,0.7842120674290828,"South Carolina: business over home sales, January to September",SC 2026
+eia_retail_sales_monthly,eia:retail_sales:SD:COM,com_over_res,2026-01-01T00:00:00Z,1.0162639803588918,"South Dakota: business over home sales, January to September",SD 2026
+eia_retail_sales_monthly,eia:retail_sales:TN:COM,com_over_res,2026-01-01T00:00:00Z,0.7866703610743377,"Tennessee: business over home sales, January to September",TN 2026
+eia_retail_sales_monthly,eia:retail_sales:TX:COM,com_over_res,2026-01-01T00:00:00Z,1.0266527877677567,"Texas: business over home sales, January to September",TX 2026
+eia_retail_sales_monthly,eia:retail_sales:UT:COM,com_over_res,2026-01-01T00:00:00Z,1.240867105544157,"Utah: business over home sales, January to September",UT 2026
+eia_retail_sales_monthly,eia:retail_sales:VA:COM,com_over_res,2026-01-01T00:00:00Z,1.8349427971093224,"Virginia: business over home sales, January to September",VA 2026
+eia_retail_sales_monthly,eia:retail_sales:VT:COM,com_over_res,2026-01-01T00:00:00Z,0.9049578138624658,"Vermont: business over home sales, January to September",VT 2026
+eia_retail_sales_monthly,eia:retail_sales:WA:COM,com_over_res,2026-01-01T00:00:00Z,0.9048758223958329,"Washington: business over home sales, January to September",WA 2026
+eia_retail_sales_monthly,eia:retail_sales:WI:COM,com_over_res,2026-01-01T00:00:00Z,1.0436848599734303,"Wisconsin: business over home sales, January to September",WI 2026
+eia_retail_sales_monthly,eia:retail_sales:WV:COM,com_over_res,2026-01-01T00:00:00Z,0.7530112668586807,"West Virginia: business over home sales, January to September",WV 2026
+eia_retail_sales_monthly,eia:retail_sales:WY:COM,com_over_res,2026-01-01T00:00:00Z,2.0638034075001306,"Wyoming: business over home sales, January to September",WY 2026
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2001-01-01T00:00:00Z,1083.068516,the US: businesses' electricity bought in the year (TWh),US COM year 2001
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2001-01-01T00:00:00Z,1201.60659299,the US: homes' electricity bought in the year (TWh),US RES year 2001
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2002-01-01T00:00:00Z,1104.49660701,the US: businesses' electricity bought in the year (TWh),US COM year 2002
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2002-01-01T00:00:00Z,1265.179869,the US: homes' electricity bought in the year (TWh),US RES year 2002
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2003-01-01T00:00:00Z,1198.72760101,the US: businesses' electricity bought in the year (TWh),US COM year 2003
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2003-01-01T00:00:00Z,1275.82391,the US: homes' electricity bought in the year (TWh),US RES year 2003
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2004-01-01T00:00:00Z,1230.424731,the US: businesses' electricity bought in the year (TWh),US COM year 2004
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2004-01-01T00:00:00Z,1291.981578,the US: homes' electricity bought in the year (TWh),US RES year 2004
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2005-01-01T00:00:00Z,1275.07902,the US: businesses' electricity bought in the year (TWh),US COM year 2005
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2005-01-01T00:00:00Z,1359.22710701,the US: homes' electricity bought in the year (TWh),US RES year 2005
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2006-01-01T00:00:00Z,1299.74369501,the US: businesses' electricity bought in the year (TWh),US COM year 2006
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2006-01-01T00:00:00Z,1351.520036,the US: homes' electricity bought in the year (TWh),US RES year 2006
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2007-01-01T00:00:00Z,1336.31519601,the US: businesses' electricity bought in the year (TWh),US COM year 2007
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2007-01-01T00:00:00Z,1392.24099601,the US: homes' electricity bought in the year (TWh),US RES year 2007
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2008-01-01T00:00:00Z,1336.1334850599999,the US: businesses' electricity bought in the year (TWh),US COM year 2008
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2008-01-01T00:00:00Z,1380.66174495,the US: homes' electricity bought in the year (TWh),US RES year 2008
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2009-01-01T00:00:00Z,1306.85252392,the US: businesses' electricity bought in the year (TWh),US COM year 2009
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2009-01-01T00:00:00Z,1364.75815298,the US: homes' electricity bought in the year (TWh),US RES year 2009
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2010-01-01T00:00:00Z,1330.1993639500001,the US: businesses' electricity bought in the year (TWh),US COM year 2010
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2010-01-01T00:00:00Z,1445.7084029300001,the US: homes' electricity bought in the year (TWh),US RES year 2010
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2011-01-01T00:00:00Z,1328.05743904,the US: businesses' electricity bought in the year (TWh),US COM year 2011
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2011-01-01T00:00:00Z,1422.801093,the US: homes' electricity bought in the year (TWh),US RES year 2011
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2012-01-01T00:00:00Z,1327.10119566,the US: businesses' electricity bought in the year (TWh),US COM year 2012
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2012-01-01T00:00:00Z,1374.51470797,the US: homes' electricity bought in the year (TWh),US RES year 2012
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2013-01-01T00:00:00Z,1337.0787771199998,the US: businesses' electricity bought in the year (TWh),US COM year 2013
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2013-01-01T00:00:00Z,1394.81212893,the US: homes' electricity bought in the year (TWh),US RES year 2013
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2014-01-01T00:00:00Z,1352.15826309,the US: businesses' electricity bought in the year (TWh),US COM year 2014
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2014-01-01T00:00:00Z,1407.208311,the US: homes' electricity bought in the year (TWh),US RES year 2014
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2015-01-01T00:00:00Z,1360.7515266500002,the US: businesses' electricity bought in the year (TWh),US COM year 2015
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2015-01-01T00:00:00Z,1404.09649874,the US: homes' electricity bought in the year (TWh),US RES year 2015
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2016-01-01T00:00:00Z,1367.19138589,the US: businesses' electricity bought in the year (TWh),US COM year 2016
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2016-01-01T00:00:00Z,1411.058153,the US: homes' electricity bought in the year (TWh),US RES year 2016
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2017-01-01T00:00:00Z,1352.8876939000002,the US: businesses' electricity bought in the year (TWh),US COM year 2017
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2017-01-01T00:00:00Z,1378.6477421,the US: homes' electricity bought in the year (TWh),US RES year 2017
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2018-01-01T00:00:00Z,1381.75484497,the US: businesses' electricity bought in the year (TWh),US COM year 2018
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2018-01-01T00:00:00Z,1469.09305895,the US: homes' electricity bought in the year (TWh),US RES year 2018
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2019-01-01T00:00:00Z,1360.87655505,the US: businesses' electricity bought in the year (TWh),US COM year 2019
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2019-01-01T00:00:00Z,1440.288909,the US: homes' electricity bought in the year (TWh),US RES year 2019
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2020-01-01T00:00:00Z,1287.43958313,the US: businesses' electricity bought in the year (TWh),US COM year 2020
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2020-01-01T00:00:00Z,1464.6050457899998,the US: homes' electricity bought in the year (TWh),US RES year 2020
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2021-01-01T00:00:00Z,1328.43949816,the US: businesses' electricity bought in the year (TWh),US COM year 2021
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2021-01-01T00:00:00Z,1470.48688206,the US: homes' electricity bought in the year (TWh),US RES year 2021
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2022-01-01T00:00:00Z,1390.87281288,the US: businesses' electricity bought in the year (TWh),US COM year 2022
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2022-01-01T00:00:00Z,1509.23316235,the US: homes' electricity bought in the year (TWh),US RES year 2022
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2023-01-01T00:00:00Z,1408.1087551399999,the US: businesses' electricity bought in the year (TWh),US COM year 2023
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2023-01-01T00:00:00Z,1450.0251839100001,the US: homes' electricity bought in the year (TWh),US RES year 2023
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2024-01-01T00:00:00Z,1450.9412160900001,the US: businesses' electricity bought in the year (TWh),US COM year 2024
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2024-01-01T00:00:00Z,1482.87358588,the US: homes' electricity bought in the year (TWh),US RES year 2024
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_year,2025-01-01T00:00:00Z,1503.3099908499998,the US: businesses' electricity bought in the year (TWh),US COM year 2025
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_year,2025-01-01T00:00:00Z,1519.1509690999999,the US: homes' electricity bought in the year (TWh),US RES year 2025
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2019-01-01T00:00:00Z,1034.73016312,"the US: businesses' electricity bought, January to September (TWh)",US COM 2019
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2019-01-01T00:00:00Z,1108.7607020799999,"the US: homes' electricity bought, January to September (TWh)",US RES 2019
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2020-01-01T00:00:00Z,975.6185706800001,"the US: businesses' electricity bought, January to September (TWh)",US COM 2020
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2020-01-01T00:00:00Z,1129.66941481,"the US: homes' electricity bought, January to September (TWh)",US RES 2020
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2021-01-01T00:00:00Z,1006.17137697,"the US: businesses' electricity bought, January to September (TWh)",US COM 2021
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2021-01-01T00:00:00Z,1148.20819618,"the US: homes' electricity bought, January to September (TWh)",US RES 2021
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2022-01-01T00:00:00Z,1058.23404026,"the US: businesses' electricity bought, January to September (TWh)",US COM 2022
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2022-01-01T00:00:00Z,1174.8871909700001,"the US: homes' electricity bought, January to September (TWh)",US RES 2022
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2023-01-01T00:00:00Z,1068.6325926900001,"the US: businesses' electricity bought, January to September (TWh)",US COM 2023
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2023-01-01T00:00:00Z,1125.88786192,"the US: homes' electricity bought, January to September (TWh)",US RES 2023
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2024-01-01T00:00:00Z,1100.79977571,"the US: businesses' electricity bought, January to September (TWh)",US COM 2024
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2024-01-01T00:00:00Z,1152.50469012,"the US: homes' electricity bought, January to September (TWh)",US RES 2024
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2025-01-01T00:00:00Z,1138.23851193,"the US: businesses' electricity bought, January to September (TWh)",US COM 2025
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2025-01-01T00:00:00Z,1179.67480715,"the US: homes' electricity bought, January to September (TWh)",US RES 2025
+eia_retail_sales_monthly,eia:retail_sales:US:COM,retail_sales_jan_sep,2026-01-01T00:00:00Z,1184.24996617,"the US: businesses' electricity bought, January to September (TWh)",US COM 2026
+eia_retail_sales_monthly,eia:retail_sales:US:RES,retail_sales_jan_sep,2026-01-01T00:00:00Z,1204.880777,"the US: homes' electricity bought, January to September (TWh)",US RES 2026

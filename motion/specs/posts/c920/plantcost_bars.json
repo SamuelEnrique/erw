@@ -1,0 +1,110 @@
+{
+ "id": "plantcost_bars",
+ "kind": "bars",
+ "title": "What it cost the big utilities to run each kind of plant in 2025, fuel included, for each MWh",
+ "titleLines": 3,
+ "source": "Operating expenses only (operation, maintenance and fuel), no capital; the major investor-owned utilities' plants, dollars as paid. Source: EIA, Electric Power Annual, table 8.4, 2015 to 2025, via ERW (eia_power_costs_annual).",
+ "rows": [
+  {
+   "label": "hydro",
+   "value": 16.43,
+   "display": "$16.43",
+   "tone": "mark",
+   "tick": true,
+   "name": "hydro, 2025: $16.43 a MWh, fuel included"
+  },
+  {
+   "label": "nuclear",
+   "value": 23.89,
+   "display": "$23.89",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "nuclear, 2025: $23.89 a MWh, fuel included"
+  },
+  {
+   "label": "gas turbine and small scale",
+   "value": 28.22,
+   "display": "$28.22",
+   "tone": "mark",
+   "tick": true,
+   "name": "gas turbine and small scale, 2025: $28.22 a MWh, fuel included"
+  },
+  {
+   "label": "fossil steam",
+   "value": 42.12,
+   "display": "$42.12",
+   "tone": "mark",
+   "tick": true,
+   "name": "fossil steam, 2025: $42.12 a MWh, fuel included"
+  }
+ ],
+ "holdRow": 1,
+ "yMax": 50,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 30,
+   "label": "30"
+  },
+  {
+   "v": 40,
+   "label": "40"
+  },
+  {
+   "v": 50,
+   "label": "$50 a MWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a MWh to run the plant, fuel included,"
+ },
+ "notes": [
+  {
+   "i": 1,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "nuclear: $23.89"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1184",
+  "total_usd_mwh_2025": {
+   "hydro": 16.43,
+   "nuclear": 23.89,
+   "gas turbine and small scale": 28.22,
+   "fossil steam": 42.12
+  }
+ }
+}

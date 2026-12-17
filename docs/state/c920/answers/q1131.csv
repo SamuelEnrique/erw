@@ -1,0 +1,17 @@
+# Chain 920, q1131: What kind of cooling did the cooling systems that entered service since 2010 use, against those from before 1980, in EIA's list of October 2026?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:17:48Z
+# Careful: Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. EIA-860's cooling systems in operation, by the year each entered service and its first cooling type, grouped: towers (recirculating, induced, natural or forced draft), once-through (with or without a pond), recirculating pond, dry (air) cooling, hybrid. Counted as systems, not by the water or the power they serve.
+# eia860_cooling_systems: Retrieved: 20261023T062130Z (UTC) by warehouse/connectors/eia860_environment.py (the zip retrieved 2026-10-23T03:33:49Z)
+# eia860_cooling_systems: Source: eia:eia860:cooling U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, environmental schedules, https://www.eia.gov/electricity/data/eia860/
+# eia860_cooling_systems: File holds 1797 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia860_cooling_systems,eia860:cooling,systems,2025-01-01T00:00:00Z,112.0,"operating cooling systems, in service 2010 on",tower
+eia860_cooling_systems,eia860:cooling,systems,2025-01-01T00:00:00Z,48.0,"operating cooling systems, in service 2010 on",dry
+eia860_cooling_systems,eia860:cooling,systems,2025-01-01T00:00:00Z,7.0,"operating cooling systems, in service 2010 on",once_through
+eia860_cooling_systems,eia860:cooling,systems,2025-01-01T00:00:00Z,5.0,"operating cooling systems, in service 2010 on",hybrid
+eia860_cooling_systems,eia860:cooling,systems,2025-01-01T00:00:00Z,3.0,"operating cooling systems, in service 2010 on",pond
+eia860_cooling_systems,eia860:cooling,systems,2025-01-01T00:00:00Z,305.0,"operating cooling systems, in service before 1980",once_through
+eia860_cooling_systems,eia860:cooling,systems,2025-01-01T00:00:00Z,170.0,"operating cooling systems, in service before 1980",tower
+eia860_cooling_systems,eia860:cooling,systems,2025-01-01T00:00:00Z,45.0,"operating cooling systems, in service before 1980",pond
+eia860_cooling_systems,eia860:cooling,systems,2025-01-01T00:00:00Z,1.0,"operating cooling systems, in service before 1980",other
+eia860_cooling_systems,eia860:cooling,systems,2025-01-01T00:00:00Z,1.0,"operating cooling systems, in service before 1980",dry

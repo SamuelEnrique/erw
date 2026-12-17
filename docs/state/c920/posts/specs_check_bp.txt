@@ -1,0 +1,62 @@
+ok   bill150: states at $150 2019 as route 1: said 2, figure 2
+ok   bill150: states held 2019 as route 1: said 48, figure 48
+ok   bill150: US 2019 as route 1: said 119.25127348088452, figure 119.25127348088452
+ok   bill150: states at $150 2020 as route 1: said 1, figure 1
+ok   bill150: states held 2020 as route 1: said 48, figure 48
+ok   bill150: US 2020 as route 1: said 120.84881748068015, figure 120.84881748068015
+ok   bill150: states at $150 2021 as route 1: said 2, figure 2
+ok   bill150: states held 2021 as route 1: said 48, figure 48
+ok   bill150: US 2021 as route 1: said 125.40762387684448, figure 125.40762387684448
+ok   bill150: states at $150 2022 as route 1: said 12, figure 12
+ok   bill150: states held 2022 as route 1: said 48, figure 48
+ok   bill150: US 2022 as route 1: said 139.49968621681649, figure 139.49968621681649
+ok   bill150: states at $150 2023 as route 1: said 11, figure 11
+ok   bill150: states held 2023 as route 1: said 48, figure 48
+ok   bill150: US 2023 as route 1: said 141.58305774998087, figure 141.58305774998087
+ok   bill150: states at $150 2024 as route 1: said 16, figure 16
+ok   bill150: states held 2024 as route 1: said 48, figure 48
+ok   bill150: US 2024 as route 1: said 147.0797088827084, figure 147.0797088827084
+ok   bill150: states at $150 2025 as route 1: said 23, figure 23
+ok   bill150: states held 2025 as route 1: said 48, figure 48
+ok   bill150: US 2025 as route 1: said 155.4721861668703, figure 155.4721861668703
+ok   bill150: states at $150 2026 as route 1: said 29, figure 29
+ok   bill150: states held 2026 as route 1: said 46, figure 46
+ok   bill150: US 2026 as route 1: said 167.6111850188133, figure 167.6111850188133
+ok   bill150: said: 29 of 46 in 2026, 2 of 48 in 2019 (AL CT); the run 2 1 2 12 11 16 23 29; US $168, $155 (2025), $119; use +1% (922 against 912 kWh), price +39% (18.19 against 13.07 cents); $125: 15 and 42; $175: 0 and 16; Hawaii $237 the most, Utah $111 the least; CO and NM missing: said (29, 46, 2, 48, ['AL', 'CT'], [2, 1, 2, 12, 11, 16, 23, 29], 168.0, 155.0, 119.0, 1.0, 922.0, 912.0, 39.0, 18.19, 13.07, 15, 42, 0, 16, 'HI', 237.0, 'UT', 111.0, ['CO', 'NM']), figure (29, 46, 2, 48, ['AL', 'CT'], [2, 1, 2, 12, 11, 16, 23, 29], 168.0, 155.0, 119.0, 1.0, 922.0, 912.0, 39.0, 18.19, 13.07, 15, 42, 0, 16, 'HI', 237.0, 'UT', 111.0, ['CO', 'NM'])
+ok   bill150: the 29 as route 1: said 'AL AR AZ CA CT DE FL GA IN KY LA MA MD ME MO MS NC NH NJ NY OH OK PA RI SC TN TX VA WV', figure 'AL AR AZ CA CT DE FL GA IN KY LA MA MD ME MO MS NC NH NJ NY OH OK PA RI SC TN TX VA WV'
+note bill150 map: three measures proposed: (1) the average home's monthly bill, January to September 2026, by state; (2) the dollars a month added since 2019; (3) the kWh a home used a month. (1) and (2) are drawn: (3) is not among q1302's rows by state. Colorado and New Mexico lack a month of 2026 and are grey. Hawaii ($237) sits off the colour scale's top, which stops at $200, and the legend says so.
+ok   bill150 added map: every state held paid more than in 2019; the same states as the bill map: said (True, True), figure (True, True)
+note bill150 added map: most added MD $78.12, least IA $15.49; US $48.36
+ok   util25: utilities 2026 as route 1: said 137, figure 137
+ok   util25: at 25 cents 2026 as route 1: said 19, figure 19
+ok   util25: utilities 2019 as route 1: said 134, figure 134
+ok   util25: at 25 cents 2019 as route 1: said 3, figure 3
+ok   util25: said: 19 of 137 against 3 of 134 (HECO, UI, Con Ed); Hawaiian Electric 47.5 against 32.2; the 19 named: said (19, 137, 3, 134, ['19497', '19547', '4226'], '19547', 47.5, 32.2, True), figure (19, 137, 3, 134, ['19497', '19547', '4226'], '19547', 47.5, 32.2, True)
+note util25: Hawaiian Electric 47.5 cents in 2026, 32.2 in 2019
+note util25: San Diego G&E 46.9 cents in 2026, 24.5 in 2019
+note util25: Con Edison 39.4 cents in 2026, 25.3 in 2019
+note util25: PG&E 37.0 cents in 2026, 22.8 in 2019
+note util25: Versant 34.5 cents in 2026, 19.5 in 2019
+note util25: Mass. Electric 34.2 cents in 2026, 24.0 in 2019
+note util25: United Illuminating 33.1 cents in 2026, 26.7 in 2019
+note util25: Central Hudson 31.2 cents in 2026, 16.6 in 2019
+note util25: Central Maine 29.4 cents in 2026, 17.2 in 2019
+note util25: Narragansett 28.8 cents in 2026, 21.3 in 2019
+note util25: Long Island PA 28.7 cents in 2026, 20.1 in 2019
+note util25: Atlantic City El. 27.9 cents in 2026, 17.3 in 2019
+note util25: Orange & Rockland 27.9 cents in 2026, 18.1 in 2019
+note util25: Conn. Light & Power 27.7 cents in 2026, 21.7 in 2019
+note util25: LA Water & Power 27.5 cents in 2026, 19.2 in 2019
+note util25: PSE&G 26.4 cents in 2026, 17.2 in 2019
+note util25: NYSEG 26.4 cents in 2026, 11.6 in 2019
+note util25: PS New Hampshire 25.9 cents in 2026, 19.8 in 2019
+note util25: Duquesne 25.8 cents in 2026, 16.0 in 2019
+ok   util25 bands: each year's bands add to its utilities: said (134, 137), figure (134, 137)
+note util25 bands: 2019 [106, 17, 8, 3], 2026 [50, 49, 19, 19]
+ok   bat2027: batteries' MW summed over places as route 1: said 26847.5, figure 26847.5
+ok   bat2027: every kind's MW summed over places as route 1: said 92519.2, figure 92519.2
+ok   bat2027: the statuses add to the batteries' MW: said 26847.5, figure 26847.5
+ok   bat2027: said: 26.8 of 92.5 GW; 11.4 GW under construction (8.1 up to half, 3.4 over); 0.8 built; 1.4 approved; 6.9 awaiting; 6.3 not sought; 8 states led by batteries with their MW; solar 29 states and PR; wind 5; gas 4; AK hydro; HI biomass: said (26.8, 92.5, 11.4, 8.1, 3.4, 0.8, 1.4, 6.9, 6.3, {'AZ': 2954.0, 'CA': 4215.3, 'CT': 295.0, 'MA': 475.7, 'MN': 816.5, 'MT': 250.0, 'NJ': 49.8, 'WV': 150.0}, 29, 'SUN', 5, 4, 'AK:WAT HI:OBS'), figure (26.8, 92.5, 11.4, 8.1, 3.4, 0.8, 1.4, 6.9, 6.3, {'AZ': 2954.0, 'CA': 4215.3, 'CT': 295.0, 'MA': 475.7, 'MN': 816.5, 'MT': 250.0, 'NJ': 49.8, 'WV': 150.0}, 29, 'SUN', 5, 4, 'AK:WAT HI:OBS')
+ok   bat2027 map: places with a plan: 48 states and Puerto Rico; none in DC, NH, RI: said (48, True, ['DC', 'NH', 'RI']), figure (48, True, ['DC', 'NH', 'RI'])
+note bat2027 map: three measures proposed: (1) battery MW planned for 2027, by state; (2) batteries' share of each state's 2027 plan; (3) the largest kind planned. (1) and (2) are drawn: (3) is said in words, as kinds are not a scale. Puerto Rico (batteries 0 MW of 20) has no tile on the grid and is named in the legend; DC, New Hampshire and Rhode Island have no plan for 2027 and are grey.
+note bat2027 share map: the eight led by batteries: AZ 48%, CA 53%, CT 77%, MA 92%, MN 75%, MT 56%, NJ 100%, WV 95%; the highest shares: NJ 100%, WV 95%, MA 92%, CT 77%, MN 75%, MT 56%, CA 53%, ME 48%, AZ 48%, NV 42%

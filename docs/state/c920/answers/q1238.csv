@@ -1,0 +1,17 @@
+# Chain 920, q1238: Which Brazilian region used the most more electricity in 2025 than in 2015?
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T03:02:12Z
+# Careful: EPE's Statistical Yearbook of Electricity, monthly consumption by state, captive and free markets and every sector, summed by Brazil's five regions (IBGE's grouping of the states), MWh. A rise in MWh and a rise in percent can point to different regions; both are given.
+# epe_brazil_consumption_monthly: Retrieved: 20261024T115620Z (UTC) by warehouse/connectors/epe_brazil_electricity.py; the workbook retrieved 2026-10-24T11:53:13Z; last modified 2026-06-03T16:54:55Z
+# epe_brazil_consumption_monthly: Source: epe:anuario_dados_brutos EPE, Dados do Anuario Estatistico de Energia Eletrica, Dados Brutos, https://www.epe.gov.br/pt/publicacoes-dados-abertos/dados-abertos/dados-do-anuario-estatistico-de-energia-eletrica
+# epe_brazil_consumption_monthly: File holds 105032 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+epe_brazil_consumption_monthly,epe:br:N,consumption,2015-01-01T00:00:00Z,33709263.366,"the North: consumption, all states, classes and sectors (MWh)",N 2015
+epe_brazil_consumption_monthly,epe:br:N,consumption,2025-01-01T00:00:00Z,45124601.288,"the North: consumption, all states, classes and sectors (MWh)",N 2025
+epe_brazil_consumption_monthly,epe:br:NE,consumption,2015-01-01T00:00:00Z,79306103.092,"the Northeast: consumption, all states, classes and sectors (MWh)",NE 2015
+epe_brazil_consumption_monthly,epe:br:NE,consumption,2025-01-01T00:00:00Z,101308470.921,"the Northeast: consumption, all states, classes and sectors (MWh)",NE 2025
+epe_brazil_consumption_monthly,epe:br:CO,consumption,2015-01-01T00:00:00Z,34511964.53,"the Centre-West: consumption, all states, classes and sectors (MWh)",CO 2015
+epe_brazil_consumption_monthly,epe:br:CO,consumption,2025-01-01T00:00:00Z,45917844.707,"the Centre-West: consumption, all states, classes and sectors (MWh)",CO 2025
+epe_brazil_consumption_monthly,epe:br:SE,consumption,2015-01-01T00:00:00Z,235775407.454,"the Southeast: consumption, all states, classes and sectors (MWh)",SE 2015
+epe_brazil_consumption_monthly,epe:br:SE,consumption,2025-01-01T00:00:00Z,268062718.209,"the Southeast: consumption, all states, classes and sectors (MWh)",SE 2025
+epe_brazil_consumption_monthly,epe:br:S,consumption,2015-01-01T00:00:00Z,82220125.349,"the South: consumption, all states, classes and sectors (MWh)",S 2015
+epe_brazil_consumption_monthly,epe:br:S,consumption,2025-01-01T00:00:00Z,106335363.474,"the South: consumption, all states, classes and sectors (MWh)",S 2025

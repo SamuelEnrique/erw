@@ -1,0 +1,60 @@
+# Chain 920, q1409: In how many states did the federal government collect less in royalties on oil and gas from federal onshore land in the twelve months September 2025 to August 2026 than in the twelve months before?
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:41:36Z
+# Careful: ONRR's revenue: federal land, onshore, royalties, on oil, gas and natural gas liquids, by state, September 2025 to August 2026 against September 2024 to August 2025; states with royalties above zero in the earlier twelve months. Dollars as collected; ONRR revises months.
+# onrr_revenue_monthly: Retrieved: 20261023T121618Z (UTC) by warehouse/connectors/onrr.py; the file retrieved 2026-10-23T12:11:31Z, last modified 2026-10-21T17:11:24Z
+# onrr_revenue_monthly: Source: onrr:revenue_data U.S. Department of the Interior, Office of Natural Resources Revenue, Natural Resources Revenue Data, downloads, https://revenuedata.doi.gov/downloads/
+# onrr_revenue_monthly: File holds 413554 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+onrr_revenue_monthly,onrr:AK,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,42314196.83,"Alaska: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",AK a
+onrr_revenue_monthly,onrr:AK,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,57039632.53,"Alaska: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",AK b
+onrr_revenue_monthly,onrr:AL,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,191180.71,"Alabama: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",AL a
+onrr_revenue_monthly,onrr:AL,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,205664.24,"Alabama: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",AL b
+onrr_revenue_monthly,onrr:AR,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,2605544.23,"Arkansas: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",AR a
+onrr_revenue_monthly,onrr:AR,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,2291678.44,"Arkansas: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",AR b
+onrr_revenue_monthly,onrr:CA,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,61627929.93,"California: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",CA a
+onrr_revenue_monthly,onrr:CA,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,64434098.9,"California: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",CA b
+onrr_revenue_monthly,onrr:CO,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,142179561.66,"Colorado: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",CO a
+onrr_revenue_monthly,onrr:CO,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,154790481.21,"Colorado: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",CO b
+onrr_revenue_monthly,onrr:ID,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,766.5,"Idaho: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",ID b
+onrr_revenue_monthly,onrr:IL,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,109325.28,"Illinois: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",IL a
+onrr_revenue_monthly,onrr:IL,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,96964.36,"Illinois: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",IL b
+onrr_revenue_monthly,onrr:KS,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,1745222.8699999999,"Kansas: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",KS a
+onrr_revenue_monthly,onrr:KS,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,1641868.89,"Kansas: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",KS b
+onrr_revenue_monthly,onrr:KY,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,52967.43,"Kentucky: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",KY a
+onrr_revenue_monthly,onrr:KY,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,53765.65,"Kentucky: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",KY b
+onrr_revenue_monthly,onrr:LA,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,20500309.67,"Louisiana: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",LA a
+onrr_revenue_monthly,onrr:LA,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,20688865.95,"Louisiana: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",LA b
+onrr_revenue_monthly,onrr:MI,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,282751.62,"Michigan: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",MI a
+onrr_revenue_monthly,onrr:MI,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,281317.55,"Michigan: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",MI b
+onrr_revenue_monthly,onrr:MS,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,1454954.37,"Mississippi: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",MS a
+onrr_revenue_monthly,onrr:MS,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,1640737.21,"Mississippi: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",MS b
+onrr_revenue_monthly,onrr:MT,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,14134117.27,"Montana: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",MT a
+onrr_revenue_monthly,onrr:MT,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,17764569.53,"Montana: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",MT b
+onrr_revenue_monthly,onrr:ND,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,339106427.42,"North Dakota: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",ND a
+onrr_revenue_monthly,onrr:ND,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,334793090.14,"North Dakota: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",ND b
+onrr_revenue_monthly,onrr:NE,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,185228.09,"Nebraska: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",NE a
+onrr_revenue_monthly,onrr:NE,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,178410.67,"Nebraska: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",NE b
+onrr_revenue_monthly,onrr:NM,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,6457050556.13,"New Mexico: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",NM a
+onrr_revenue_monthly,onrr:NM,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,5559295769.67,"New Mexico: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",NM b
+onrr_revenue_monthly,onrr:NV,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,1263664.67,"Nevada: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",NV a
+onrr_revenue_monthly,onrr:NV,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,1244301.51,"Nevada: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",NV b
+onrr_revenue_monthly,onrr:NY,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,107.94,"New York: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",NY a
+onrr_revenue_monthly,onrr:NY,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,401.4,"New York: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",NY b
+onrr_revenue_monthly,onrr:OH,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,795878.32,"Ohio: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",OH a
+onrr_revenue_monthly,onrr:OH,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,781365.84,"Ohio: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",OH b
+onrr_revenue_monthly,onrr:OK,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,14256385.2,"Oklahoma: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",OK a
+onrr_revenue_monthly,onrr:OK,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,11590610.8,"Oklahoma: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",OK b
+onrr_revenue_monthly,onrr:PA,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,12085.1,"Pennsylvania: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",PA a
+onrr_revenue_monthly,onrr:PA,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,8894.47,"Pennsylvania: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",PA b
+onrr_revenue_monthly,onrr:SD,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,834254.48,"South Dakota: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",SD a
+onrr_revenue_monthly,onrr:SD,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,776979.69,"South Dakota: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",SD b
+onrr_revenue_monthly,onrr:TX,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,30906467.18,"Texas: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",TX a
+onrr_revenue_monthly,onrr:TX,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,18474250.68,"Texas: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",TX b
+onrr_revenue_monthly,onrr:UT,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,127566483.62,"Utah: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",UT a
+onrr_revenue_monthly,onrr:UT,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,119841094.83,"Utah: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",UT b
+onrr_revenue_monthly,onrr:VA,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,77639.81,"Virginia: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",VA a
+onrr_revenue_monthly,onrr:VA,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,48374.11,"Virginia: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",VA b
+onrr_revenue_monthly,onrr:WV,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,8300.27,"West Virginia: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",WV a
+onrr_revenue_monthly,onrr:WV,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,9605.63,"West Virginia: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",WV b
+onrr_revenue_monthly,onrr:WY,royalties_oil_gas_onshore,2026-08-01T00:00:00Z,756551161.25,"Wyoming: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2026 (USD)",WY a
+onrr_revenue_monthly,onrr:WY,royalties_oil_gas_onshore,2025-08-01T00:00:00Z,736318668.47,"Wyoming: federal onshore royalties on oil, gas and gas liquids, twelve months to August 2025 (USD)",WY b

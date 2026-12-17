@@ -1,0 +1,128 @@
+{
+ "id": "generation_added_bars",
+ "kind": "bars",
+ "title": "How much more electricity each country generated in 2024 than in 2014: the six that added the most",
+ "titleLines": 3,
+ "source": "Electricity generated in a year (net generation), by country, terawatt-hours (a TWh is a billion kilowatt-hours); EIA's newest year is 2024. Source: U.S. Energy Information Administration, International Energy Statistics, via ERW (eia_world_electricity_annual).",
+ "rows": [
+  {
+   "label": "China",
+   "value": 4375.4334610000005,
+   "display": "4,375",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "China: 4,375 TWh more in 2024 than in 2014"
+  },
+  {
+   "label": "India",
+   "value": 724.377552148,
+   "display": "724",
+   "tone": "mark",
+   "tick": true,
+   "name": "India: 724 TWh more in 2024 than in 2014"
+  },
+  {
+   "label": "United States",
+   "value": 287.75554491,
+   "display": "288",
+   "tone": "ink",
+   "tick": true,
+   "name": "United States: 288 TWh more in 2024 than in 2014"
+  },
+  {
+   "label": "Indonesia",
+   "value": 179.65658000000002,
+   "display": "180",
+   "tone": "mark",
+   "tick": true,
+   "name": "Indonesia: 180 TWh more in 2024 than in 2014"
+  },
+  {
+   "label": "Vietnam",
+   "value": 178.09969859600002,
+   "display": "178",
+   "tone": "mark",
+   "tick": true,
+   "name": "Vietnam: 178 TWh more in 2024 than in 2014"
+  },
+  {
+   "label": "Brazil",
+   "value": 141.73347,
+   "display": "142",
+   "tone": "mark",
+   "tick": true,
+   "name": "Brazil: 142 TWh more in 2024 than in 2014"
+  }
+ ],
+ "yMax": 5000,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 1000,
+   "label": "1,000"
+  },
+  {
+   "v": 2000,
+   "label": "2,000"
+  },
+  {
+   "v": 3000,
+   "label": "3,000"
+  },
+  {
+   "v": 4000,
+   "label": "4,000"
+  },
+  {
+   "v": 5000,
+   "label": "5,000 TWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "+",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "TWh added,"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "China +4,375: about all the US made in 2024 (4,393)"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1358",
+  "added_2014_2024": {
+   "CHN": 4375.4334610000005,
+   "IND": 724.377552148,
+   "USA": 287.75554491,
+   "IDN": 179.65658000000002,
+   "VNM": 178.09969859600002,
+   "BRA": 141.73347
+  },
+  "us_2024_twh": 4392.55234623
+ }
+}

@@ -1,0 +1,37 @@
+# Chain 920, q1289: How many hybrid cars (not plug-in) were registered in America in 2025, against 2020, and against battery-electric cars?
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T04:03:25Z
+# Careful: The Alternative Fuels Data Center's vehicle registrations (Experian's counts, rounded to the hundred), the US row: hybrid electric vehicles (not plug-in), battery-electric and plug-in hybrid; light-duty vehicles in operation, not sales.
+# afdc_vehicle_registrations_annual: Retrieved: 20261023T195027Z (UTC) by warehouse/connectors/afdc_registrations.py
+# afdc_vehicle_registrations_annual: Source: doe:afdc_vehicle_registrations U.S. Department of Energy, Alternative Fuels Data Center, Vehicle Registration Counts by State, https://afdc.energy.gov/vehicle-registration
+# afdc_vehicle_registrations_annual: File holds 6240 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_hev,2016-01-01T00:00:00Z,3741600.0,US vehicles registered: hev,hev 2016
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_hev,2017-01-01T00:00:00Z,4036000.0,US vehicles registered: hev,hev 2017
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_hev,2018-01-01T00:00:00Z,4242400.0,US vehicles registered: hev,hev 2018
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_hev,2019-01-01T00:00:00Z,4512900.0,US vehicles registered: hev,hev 2019
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_hev,2020-01-01T00:00:00Z,4813700.0,US vehicles registered: hev,hev 2020
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_hev,2021-01-01T00:00:00Z,5491800.0,US vehicles registered: hev,hev 2021
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_hev,2022-01-01T00:00:00Z,6291800.0,US vehicles registered: hev,hev 2022
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_hev,2023-01-01T00:00:00Z,7392300.0,US vehicles registered: hev,hev 2023
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_hev,2024-01-01T00:00:00Z,8502600.0,US vehicles registered: hev,hev 2024
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_hev,2025-01-01T00:00:00Z,13929600.0,US vehicles registered: hev,hev 2025
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_ev,2016-01-01T00:00:00Z,280300.0,US vehicles registered: ev,ev 2016
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_ev,2017-01-01T00:00:00Z,377100.0,US vehicles registered: ev,ev 2017
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_ev,2018-01-01T00:00:00Z,572600.0,US vehicles registered: ev,ev 2018
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_ev,2019-01-01T00:00:00Z,783600.0,US vehicles registered: ev,ev 2019
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_ev,2020-01-01T00:00:00Z,1018900.0,US vehicles registered: ev,ev 2020
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_ev,2021-01-01T00:00:00Z,1454400.0,US vehicles registered: ev,ev 2021
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_ev,2022-01-01T00:00:00Z,2442300.0,US vehicles registered: ev,ev 2022
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_ev,2023-01-01T00:00:00Z,3555900.0,US vehicles registered: ev,ev 2023
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_ev,2024-01-01T00:00:00Z,4503700.0,US vehicles registered: ev,ev 2024
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_ev,2025-01-01T00:00:00Z,5689100.0,US vehicles registered: ev,ev 2025
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_phev,2016-01-01T00:00:00Z,254000.0,US vehicles registered: phev,phev 2016
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_phev,2017-01-01T00:00:00Z,344600.0,US vehicles registered: phev,phev 2017
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_phev,2018-01-01T00:00:00Z,461300.0,US vehicles registered: phev,phev 2018
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_phev,2019-01-01T00:00:00Z,536600.0,US vehicles registered: phev,phev 2019
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_phev,2020-01-01T00:00:00Z,594400.0,US vehicles registered: phev,phev 2020
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_phev,2021-01-01T00:00:00Z,786800.0,US vehicles registered: phev,phev 2021
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_phev,2022-01-01T00:00:00Z,1012400.0,US vehicles registered: phev,phev 2022
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_phev,2023-01-01T00:00:00Z,1307200.0,US vehicles registered: phev,phev 2023
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_phev,2024-01-01T00:00:00Z,1520800.0,US vehicles registered: phev,phev 2024
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_phev,2025-01-01T00:00:00Z,1765700.0,US vehicles registered: phev,phev 2025

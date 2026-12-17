@@ -1,0 +1,28 @@
+ok   prsolar: CA 2021 as route 1: said 1401087.0, figure 1401087.0
+ok   prsolar: CA 2022 as route 1: said 1648391.0, figure 1648391.0
+ok   prsolar: CA 2023 as route 1: said 1926459.0, figure 1926459.0
+ok   prsolar: CA 2024 as route 1: said 2090983.0, figure 2090983.0
+ok   prsolar: CA 2025 as route 1: said 2241381.0, figure 2241381.0
+ok   prsolar: PR 2021 as route 1: said 39082.0, figure 39082.0
+ok   prsolar: PR 2022 as route 1: said 66484.0, figure 66484.0
+ok   prsolar: PR 2023 as route 1: said 107504.0, figure 107504.0
+ok   prsolar: PR 2024 as route 1: said 141955.0, figure 141955.0
+ok   prsolar: PR 2025 as route 1: said 187527.0, figure 187527.0
+ok   prsolar: FL 2021 as route 1: said 128072.0, figure 128072.0
+ok   prsolar: FL 2022 as route 1: said 189149.0, figure 189149.0
+ok   prsolar: FL 2023 as route 1: said 250628.0, figure 250628.0
+ok   prsolar: FL 2024 as route 1: said 289774.0, figure 289774.0
+ok   prsolar: FL 2025 as route 1: said 319411.0, figure 319411.0
+ok   prsolar: five places in the file: said 5, figure 5
+ok   prsolar: rank 1 as route 1: said 150398.0, figure 150398.0
+ok   prsolar: rank 2 as route 1: said 45572.0, figure 45572.0
+ok   prsolar: rank 3 as route 1: said 29637.0, figure 29637.0
+ok   prsolar: PR added 2022 as route 1: said 27402.0, figure 27402.0
+ok   prsolar: PR added 2023 as route 1: said 41020.0, figure 41020.0
+ok   prsolar: PR added 2024 as route 1: said 34451.0, figure 34451.0
+ok   prsolar: PR added 2025 as route 1: said 45572.0, figure 45572.0
+ok   prsolar: FL added 2022 as route 1: said 61077.0, figure 61077.0
+ok   prsolar: FL added 2023 as route 1: said 61479.0, figure 61479.0
+ok   prsolar: FL added 2024 as route 1: said 39146.0, figure 39146.0
+ok   prsolar: FL added 2025 as route 1: said 29637.0, figure 29637.0
+ok   prsolar: said: PR 45,572 second to CA 150,398, above FL 29,637; first year above Florida of 2022 to 2025; 187,527 in 2025 against 39,082 in 2021 (4.8 times); 413 MW added, second, against Florida's 318 and California's 1,079; one reporter: said (['CA', 'PR', 'FL'], 45572.0, 150398.0, 29637.0, ['2025'], 187527.0, 39082.0, 4.8, 413.0, 2, 318.0, 1079.0, 'CA', 'PR'), figure (['CA', 'PR', 'FL'], 45572.0, 150398.0, 29637.0, ['2025'], 187527.0, 39082.0, 4.8, 413.0, 2, 318.0, 1079.0, 'CA', 'PR')

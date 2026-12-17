@@ -1,0 +1,15 @@
+# Chain 920, q1132: How many of America's power plants are in each grid operator's market, in EIA's list of October 2026, and how many in none?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:17:48Z
+# Careful: Answered for EIA-860's data year 2025 (the annual read in October 2026), not a list of October 2026: EIA-860's lists held are its annual for 2025. EIA-860's plants (every plant reported, operating or not, as its plant file lists them), by balancing authority: a plant is in a grid operator's market when its balancing authority is CAISO (CISO), ERCOT (ERCO), PJM, MISO, NYISO (NYIS), ISO New England (ISNE) or SPP (SWPP). Counted as plants, not capacity; a plant in SPP's or MISO's footprint whose balancing authority is a utility of its own is counted as in none.
+# eia860_plants_annual: Retrieved: 20261023T033416Z (UTC) by warehouse/connectors/eia860_plants.py (the zip retrieved 2026-10-23T03:33:49Z)
+# eia860_plants_annual: Source: eia:eia860:plant U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, plant file, https://www.eia.gov/electricity/data/eia860/
+# eia860_plants_annual: File holds 17349 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia860_plants_annual,eia860:plants,plants,2025-01-01T00:00:00Z,4780.0,"plants, by grid operator's market",none
+eia860_plants_annual,eia860:plants,plants,2025-01-01T00:00:00Z,2897.0,"plants, by grid operator's market",MISO
+eia860_plants_annual,eia860:plants,plants,2025-01-01T00:00:00Z,2557.0,"plants, by grid operator's market",PJM
+eia860_plants_annual,eia860:plants,plants,2025-01-01T00:00:00Z,1998.0,"plants, by grid operator's market",CAISO
+eia860_plants_annual,eia860:plants,plants,2025-01-01T00:00:00Z,1588.0,"plants, by grid operator's market",ISO-NE
+eia860_plants_annual,eia860:plants,plants,2025-01-01T00:00:00Z,1405.0,"plants, by grid operator's market",ERCOT
+eia860_plants_annual,eia860:plants,plants,2025-01-01T00:00:00Z,1283.0,"plants, by grid operator's market",NYISO
+eia860_plants_annual,eia860:plants,plants,2025-01-01T00:00:00Z,841.0,"plants, by grid operator's market",SPP

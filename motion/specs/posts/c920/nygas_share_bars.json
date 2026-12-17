@@ -1,0 +1,133 @@
+{
+ "id": "nygas_share_bars",
+ "kind": "bars",
+ "title": "Share of each state's gas power capacity that came on line in 1975 or before, October 2026",
+ "titleLines": 2,
+ "source": "Nameplate capacity of generators in EIA's natural gas group running in October 2026, by their first year in operation. Source: EIA, Form EIA-860M, operating generators, October 2026, via ERW (eia860m_operating_generators). States with 5 GW of gas or more.",
+ "rows": [
+  {
+   "label": "NY",
+   "value": 42.781,
+   "display": "43%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "New York: 10.4 of 24.2 GW"
+  },
+  {
+   "label": "OK",
+   "value": 28.332,
+   "display": "28%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Oklahoma: 4.9 of 17.2 GW"
+  },
+  {
+   "label": "LA",
+   "value": 26.823,
+   "display": "27%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Louisiana: 5.6 of 20.9 GW"
+  },
+  {
+   "label": "NC",
+   "value": 21.579,
+   "display": "22%",
+   "tone": "ink",
+   "tick": true,
+   "name": "North Carolina: 4.2 of 19.3 GW"
+  },
+  {
+   "label": "PA",
+   "value": 20.538,
+   "display": "21%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Pennsylvania: 6.1 of 29.9 GW"
+  },
+  {
+   "label": "TX",
+   "value": 18.39,
+   "display": "18%",
+   "tone": "ink",
+   "tick": true,
+   "name": "Texas: 15.5 of 84.1 GW"
+  },
+  {
+   "label": "US",
+   "value": 14.162,
+   "display": "14%",
+   "tone": "mark",
+   "tick": true,
+   "name": "United States: 82.6 of 583.4 GW"
+  }
+ ],
+ "yMax": 50,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 30,
+   "label": "30"
+  },
+  {
+   "v": 40,
+   "label": "40%"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "on line 1975 or before:"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 6,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "New York: 10.4 of",
+    "its 24.2 GW"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1112",
+  "share_pct": {
+   "NY": 42.78126987535826,
+   "OK": 28.331760511691314,
+   "LA": 26.82260068007309,
+   "NC": 21.57891197632977,
+   "PA": 20.537861330639902,
+   "TX": 18.38996850300113
+  },
+  "us_pct": 14.162400743911792
+ }
+}

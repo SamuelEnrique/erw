@@ -1,0 +1,5 @@
+* Reprint the figures of question q1159 of chain 920 from q1159.csv (Stata; not run here).
+* How much electricity did Tajikistan make in 2025, against 1991, and in which year the least?
+* The csv's first 6 lines are its provenance comment; its header is line 7.
+import delimited using "q1159.csv", clear varnames(7) rowrange(8) stringcols(1 2 3 4 6 7) asdouble encoding(utf-8)
+destring value, replace force

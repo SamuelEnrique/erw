@@ -1,0 +1,176 @@
+{
+ "id": "prices_marsep_bars",
+ "kind": "bars",
+ "title": "How much energy prices changed, March to September 2026 against the same months of 2025",
+ "titleLines": 3,
+ "source": "Monthly average prices in nominal dollars, the mean of March to September of each year: crude oil a barrel, coal a tonne, natural gas and LNG a million Btu. Source: World Bank, Commodity Price Data (the Pink Sheet), via ERW (wb_commodity_prices_monthly). The World Bank's average of three crudes is left out.",
+ "rows": [
+  {
+   "label": "Gas in Europe",
+   "value": 56.193,
+   "display": "+56%",
+   "tone": "mark",
+   "tick": false,
+   "name": "Gas in Europe: +56.2%"
+  },
+  {
+   "label": "Brent crude",
+   "value": 46.544,
+   "display": "+47%",
+   "tone": "mark",
+   "tick": false,
+   "name": "Brent crude: +46.5%"
+  },
+  {
+   "label": "WTI crude",
+   "value": 38.539,
+   "display": "+39%",
+   "tone": "mark",
+   "tick": false,
+   "name": "WTI crude: +38.5%"
+  },
+  {
+   "label": "Australian coal",
+   "value": 28.325,
+   "display": "+28%",
+   "tone": "mark",
+   "tick": false,
+   "name": "Australian coal: +28.3%"
+  },
+  {
+   "label": "Dubai crude",
+   "value": 27.726,
+   "display": "+28%",
+   "tone": "mark",
+   "tick": false,
+   "name": "Dubai crude: +27.7%"
+  },
+  {
+   "label": "LNG in Japan",
+   "value": 12.039,
+   "display": "+12%",
+   "tone": "mark",
+   "tick": false,
+   "name": "LNG in Japan: +12.0%"
+  },
+  {
+   "label": "South African coal",
+   "value": 1.649,
+   "display": "+2%",
+   "tone": "mark",
+   "tick": false,
+   "name": "South African coal: +1.6%"
+  },
+  {
+   "label": "Natural gas in the US",
+   "value": -9.763,
+   "display": "-10%",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "Natural gas in the US: -9.8%"
+  }
+ ],
+ "barYMin": -20,
+ "yMax": 60,
+ "yTicks": [
+  {
+   "v": -20,
+   "label": "-20%"
+  },
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "+20%"
+  },
+  {
+   "v": 40,
+   "label": "+40%"
+  },
+  {
+   "v": 60,
+   "label": "+60% on 2025"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "change on 2025:"
+ },
+ "notes": [
+  {
+   "i": 7,
+   "dx": 0,
+   "dy": 14,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "the one lower"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1412",
+  "change_pct_mar_sep": {
+   "Gas in Europe": 56.19335347432026,
+   "Brent crude": 46.54387417218544,
+   "WTI crude": 38.53937527496698,
+   "Australian coal": 28.324859512978318,
+   "Dubai crude": 27.726315789473688,
+   "LNG in Japan": 12.039109435740357,
+   "South African coal": 1.6492661522166774,
+   "Natural gas in the US": -9.762532981530347
+  },
+  "mean_mar_sep": {
+   "Gas in Europe": {
+    "2025": 11.821428571428571,
+    "2026": 18.464285714285715
+   },
+   "Brent crude": {
+    "2025": 69.02857142857142,
+    "2026": 101.15714285714286
+   },
+   "WTI crude": {
+    "2025": 64.94285714285715,
+    "2026": 89.97142857142856
+   },
+   "Australian coal": {
+    "2025": 106.77142857142857,
+    "2026": 137.0142857142857
+   },
+   "Dubai crude": {
+    "2025": 67.85714285714286,
+    "2026": 86.67142857142858
+   },
+   "LNG in Japan": {
+    "2025": 12.127142857142857,
+    "2026": 13.587142857142856
+   },
+   "South African coal": {
+    "2025": 94.41428571428571,
+    "2026": 95.97142857142856
+   },
+   "Natural gas in the US": {
+    "2025": 3.2485714285714287,
+    "2026": 2.9314285714285715
+   }
+  }
+ }
+}

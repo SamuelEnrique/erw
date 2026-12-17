@@ -1,0 +1,621 @@
+ok   heatoil: weeks held as route 1: said 383, figure 383
+ok   heatoil: 2012-01-02 as route 1: said 3.854, figure 3.854
+ok   heatoil: 2012-01-09 as route 1: said 3.946, figure 3.946
+ok   heatoil: 2012-01-16 as route 1: said 3.964, figure 3.964
+ok   heatoil: 2012-01-23 as route 1: said 3.955, figure 3.955
+ok   heatoil: 2012-01-30 as route 1: said 3.969, figure 3.969
+ok   heatoil: 2012-02-06 as route 1: said 3.988, figure 3.988
+ok   heatoil: 2012-02-13 as route 1: said 4.049, figure 4.049
+ok   heatoil: 2012-02-20 as route 1: said 4.062, figure 4.062
+ok   heatoil: 2012-02-27 as route 1: said 4.125, figure 4.125
+ok   heatoil: 2012-03-05 as route 1: said 4.114, figure 4.114
+ok   heatoil: 2012-03-12 as route 1: said 4.118, figure 4.118
+ok   heatoil: 2012-03-19 as route 1: said 4.123, figure 4.123
+ok   heatoil: 2012-10-01 as route 1: said 3.969, figure 3.969
+ok   heatoil: 2012-10-08 as route 1: said 3.994, figure 3.994
+ok   heatoil: 2012-10-15 as route 1: said 4.052, figure 4.052
+ok   heatoil: 2012-10-22 as route 1: said 4.048, figure 4.048
+ok   heatoil: 2012-10-29 as route 1: said 4.009, figure 4.009
+ok   heatoil: 2012-11-05 as route 1: said 4.008, figure 4.008
+ok   heatoil: 2012-11-12 as route 1: said 4.008, figure 4.008
+ok   heatoil: 2012-11-19 as route 1: said 4.0, figure 4.0
+ok   heatoil: 2012-11-26 as route 1: said 4.03, figure 4.03
+ok   heatoil: 2012-12-03 as route 1: said 4.027, figure 4.027
+ok   heatoil: 2012-12-10 as route 1: said 3.982, figure 3.982
+ok   heatoil: 2012-12-17 as route 1: said 3.96, figure 3.96
+ok   heatoil: 2012-12-24 as route 1: said 3.976, figure 3.976
+ok   heatoil: 2012-12-31 as route 1: said 3.987, figure 3.987
+ok   heatoil: 2013-01-07 as route 1: said 4.003, figure 4.003
+ok   heatoil: 2013-01-14 as route 1: said 4.004, figure 4.004
+ok   heatoil: 2013-01-21 as route 1: said 4.014, figure 4.014
+ok   heatoil: 2013-01-28 as route 1: said 4.045, figure 4.045
+ok   heatoil: 2013-02-04 as route 1: said 4.092, figure 4.092
+ok   heatoil: 2013-02-11 as route 1: said 4.161, figure 4.161
+ok   heatoil: 2013-02-18 as route 1: said 4.175, figure 4.175
+ok   heatoil: 2013-02-25 as route 1: said 4.153, figure 4.153
+ok   heatoil: 2013-03-04 as route 1: said 4.077, figure 4.077
+ok   heatoil: 2013-03-11 as route 1: said 4.059, figure 4.059
+ok   heatoil: 2013-03-18 as route 1: said 4.029, figure 4.029
+ok   heatoil: 2013-10-07 as route 1: said 3.813, figure 3.813
+ok   heatoil: 2013-10-14 as route 1: said 3.842, figure 3.842
+ok   heatoil: 2013-10-21 as route 1: said 3.855, figure 3.855
+ok   heatoil: 2013-10-28 as route 1: said 3.819, figure 3.819
+ok   heatoil: 2013-11-04 as route 1: said 3.824, figure 3.824
+ok   heatoil: 2013-11-11 as route 1: said 3.815, figure 3.815
+ok   heatoil: 2013-11-18 as route 1: said 3.822, figure 3.822
+ok   heatoil: 2013-11-25 as route 1: said 3.888, figure 3.888
+ok   heatoil: 2013-12-02 as route 1: said 3.917, figure 3.917
+ok   heatoil: 2013-12-09 as route 1: said 3.956, figure 3.956
+ok   heatoil: 2013-12-16 as route 1: said 3.953, figure 3.953
+ok   heatoil: 2013-12-23 as route 1: said 3.982, figure 3.982
+ok   heatoil: 2013-12-30 as route 1: said 4.037, figure 4.037
+ok   heatoil: 2014-01-06 as route 1: said 4.02, figure 4.02
+ok   heatoil: 2014-01-13 as route 1: said 4.011, figure 4.011
+ok   heatoil: 2014-01-20 as route 1: said 4.055, figure 4.055
+ok   heatoil: 2014-01-27 as route 1: said 4.176, figure 4.176
+ok   heatoil: 2014-02-03 as route 1: said 4.241, figure 4.241
+ok   heatoil: 2014-02-10 as route 1: said 4.245, figure 4.245
+ok   heatoil: 2014-02-17 as route 1: said 4.226, figure 4.226
+ok   heatoil: 2014-02-24 as route 1: said 4.242, figure 4.242
+ok   heatoil: 2014-03-03 as route 1: said 4.226, figure 4.226
+ok   heatoil: 2014-03-10 as route 1: said 4.195, figure 4.195
+ok   heatoil: 2014-03-17 as route 1: said 4.123, figure 4.123
+ok   heatoil: 2014-10-13 as route 1: said 3.522, figure 3.522
+ok   heatoil: 2014-10-20 as route 1: said 3.482, figure 3.482
+ok   heatoil: 2014-10-27 as route 1: said 3.453, figure 3.453
+ok   heatoil: 2014-11-03 as route 1: said 3.436, figure 3.436
+ok   heatoil: 2014-11-10 as route 1: said 3.416, figure 3.416
+ok   heatoil: 2014-11-17 as route 1: said 3.383, figure 3.383
+ok   heatoil: 2014-11-24 as route 1: said 3.364, figure 3.364
+ok   heatoil: 2014-12-01 as route 1: said 3.325, figure 3.325
+ok   heatoil: 2014-12-08 as route 1: said 3.22, figure 3.22
+ok   heatoil: 2014-12-15 as route 1: said 3.142, figure 3.142
+ok   heatoil: 2014-12-22 as route 1: said 3.079, figure 3.079
+ok   heatoil: 2014-12-29 as route 1: said 3.043, figure 3.043
+ok   heatoil: 2015-01-05 as route 1: said 2.97, figure 2.97
+ok   heatoil: 2015-01-12 as route 1: said 2.91, figure 2.91
+ok   heatoil: 2015-01-19 as route 1: said 2.835, figure 2.835
+ok   heatoil: 2015-01-26 as route 1: said 2.817, figure 2.817
+ok   heatoil: 2015-02-02 as route 1: said 2.8, figure 2.8
+ok   heatoil: 2015-02-09 as route 1: said 2.911, figure 2.911
+ok   heatoil: 2015-02-16 as route 1: said 3.038, figure 3.038
+ok   heatoil: 2015-02-23 as route 1: said 3.186, figure 3.186
+ok   heatoil: 2015-03-02 as route 1: said 3.288, figure 3.288
+ok   heatoil: 2015-03-09 as route 1: said 3.207, figure 3.207
+ok   heatoil: 2015-03-16 as route 1: said 3.033, figure 3.033
+ok   heatoil: 2015-03-23 as route 1: said 2.928, figure 2.928
+ok   heatoil: 2015-03-30 as route 1: said 2.887, figure 2.887
+ok   heatoil: 2015-10-05 as route 1: said 2.422, figure 2.422
+ok   heatoil: 2015-10-12 as route 1: said 2.44, figure 2.44
+ok   heatoil: 2015-10-19 as route 1: said 2.429, figure 2.429
+ok   heatoil: 2015-10-26 as route 1: said 2.422, figure 2.422
+ok   heatoil: 2015-11-02 as route 1: said 2.425, figure 2.425
+ok   heatoil: 2015-11-09 as route 1: said 2.429, figure 2.429
+ok   heatoil: 2015-11-16 as route 1: said 2.398, figure 2.398
+ok   heatoil: 2015-11-23 as route 1: said 2.375, figure 2.375
+ok   heatoil: 2015-11-30 as route 1: said 2.361, figure 2.361
+ok   heatoil: 2015-12-07 as route 1: said 2.332, figure 2.332
+ok   heatoil: 2015-12-14 as route 1: said 2.255, figure 2.255
+ok   heatoil: 2015-12-21 as route 1: said 2.21, figure 2.21
+ok   heatoil: 2015-12-28 as route 1: said 2.175, figure 2.175
+ok   heatoil: 2016-01-04 as route 1: said 2.182, figure 2.182
+ok   heatoil: 2016-01-11 as route 1: said 2.164, figure 2.164
+ok   heatoil: 2016-01-18 as route 1: said 2.114, figure 2.114
+ok   heatoil: 2016-01-25 as route 1: said 2.066, figure 2.066
+ok   heatoil: 2016-02-01 as route 1: said 2.082, figure 2.082
+ok   heatoil: 2016-02-08 as route 1: said 2.092, figure 2.092
+ok   heatoil: 2016-02-15 as route 1: said 2.103, figure 2.103
+ok   heatoil: 2016-02-22 as route 1: said 2.094, figure 2.094
+ok   heatoil: 2016-02-29 as route 1: said 2.089, figure 2.089
+ok   heatoil: 2016-03-07 as route 1: said 2.096, figure 2.096
+ok   heatoil: 2016-03-14 as route 1: said 2.122, figure 2.122
+ok   heatoil: 2016-03-21 as route 1: said 2.132, figure 2.132
+ok   heatoil: 2016-03-28 as route 1: said 2.131, figure 2.131
+ok   heatoil: 2016-10-03 as route 1: said 2.301, figure 2.301
+ok   heatoil: 2016-10-10 as route 1: said 2.366, figure 2.366
+ok   heatoil: 2016-10-17 as route 1: said 2.38, figure 2.38
+ok   heatoil: 2016-10-24 as route 1: said 2.394, figure 2.394
+ok   heatoil: 2016-10-31 as route 1: said 2.399, figure 2.399
+ok   heatoil: 2016-11-07 as route 1: said 2.386, figure 2.386
+ok   heatoil: 2016-11-14 as route 1: said 2.378, figure 2.378
+ok   heatoil: 2016-11-21 as route 1: said 2.384, figure 2.384
+ok   heatoil: 2016-11-28 as route 1: said 2.401, figure 2.401
+ok   heatoil: 2016-12-05 as route 1: said 2.491, figure 2.491
+ok   heatoil: 2016-12-12 as route 1: said 2.531, figure 2.531
+ok   heatoil: 2016-12-19 as route 1: said 2.57, figure 2.57
+ok   heatoil: 2016-12-26 as route 1: said 2.587, figure 2.587
+ok   heatoil: 2017-01-02 as route 1: said 2.632, figure 2.632
+ok   heatoil: 2017-01-09 as route 1: said 2.642, figure 2.642
+ok   heatoil: 2017-01-16 as route 1: said 2.636, figure 2.636
+ok   heatoil: 2017-01-23 as route 1: said 2.631, figure 2.631
+ok   heatoil: 2017-01-30 as route 1: said 2.631, figure 2.631
+ok   heatoil: 2017-02-06 as route 1: said 2.642, figure 2.642
+ok   heatoil: 2017-02-13 as route 1: said 2.642, figure 2.642
+ok   heatoil: 2017-02-20 as route 1: said 2.645, figure 2.645
+ok   heatoil: 2017-02-27 as route 1: said 2.648, figure 2.648
+ok   heatoil: 2017-03-06 as route 1: said 2.629, figure 2.629
+ok   heatoil: 2017-03-13 as route 1: said 2.615, figure 2.615
+ok   heatoil: 2017-03-20 as route 1: said 2.6, figure 2.6
+ok   heatoil: 2017-03-27 as route 1: said 2.586, figure 2.586
+ok   heatoil: 2017-10-02 as route 1: said 2.67, figure 2.67
+ok   heatoil: 2017-10-09 as route 1: said 2.65, figure 2.65
+ok   heatoil: 2017-10-16 as route 1: said 2.658, figure 2.658
+ok   heatoil: 2017-10-23 as route 1: said 2.669, figure 2.669
+ok   heatoil: 2017-10-30 as route 1: said 2.696, figure 2.696
+ok   heatoil: 2017-11-06 as route 1: said 2.739, figure 2.739
+ok   heatoil: 2017-11-13 as route 1: said 2.803, figure 2.803
+ok   heatoil: 2017-11-20 as route 1: said 2.823, figure 2.823
+ok   heatoil: 2017-11-27 as route 1: said 2.846, figure 2.846
+ok   heatoil: 2017-12-04 as route 1: said 2.869, figure 2.869
+ok   heatoil: 2017-12-11 as route 1: said 2.88, figure 2.88
+ok   heatoil: 2017-12-18 as route 1: said 2.887, figure 2.887
+ok   heatoil: 2017-12-25 as route 1: said 2.92, figure 2.92
+ok   heatoil: 2018-01-01 as route 1: said 3.083, figure 3.083
+ok   heatoil: 2018-01-08 as route 1: said 3.174, figure 3.174
+ok   heatoil: 2018-01-15 as route 1: said 3.214, figure 3.214
+ok   heatoil: 2018-01-22 as route 1: said 3.212, figure 3.212
+ok   heatoil: 2018-01-29 as route 1: said 3.221, figure 3.221
+ok   heatoil: 2018-02-05 as route 1: said 3.201, figure 3.201
+ok   heatoil: 2018-02-12 as route 1: said 3.133, figure 3.133
+ok   heatoil: 2018-02-19 as route 1: said 3.102, figure 3.102
+ok   heatoil: 2018-02-26 as route 1: said 3.095, figure 3.095
+ok   heatoil: 2018-03-05 as route 1: said 3.078, figure 3.078
+ok   heatoil: 2018-03-12 as route 1: said 3.064, figure 3.064
+ok   heatoil: 2018-03-19 as route 1: said 3.059, figure 3.059
+ok   heatoil: 2018-03-26 as route 1: said 3.095, figure 3.095
+ok   heatoil: 2018-10-01 as route 1: said 3.288, figure 3.288
+ok   heatoil: 2018-10-08 as route 1: said 3.352, figure 3.352
+ok   heatoil: 2018-10-15 as route 1: said 3.364, figure 3.364
+ok   heatoil: 2018-10-22 as route 1: said 3.372, figure 3.372
+ok   heatoil: 2018-10-29 as route 1: said 3.372, figure 3.372
+ok   heatoil: 2018-11-05 as route 1: said 3.356, figure 3.356
+ok   heatoil: 2018-11-12 as route 1: said 3.35, figure 3.35
+ok   heatoil: 2018-11-19 as route 1: said 3.316, figure 3.316
+ok   heatoil: 2018-11-26 as route 1: said 3.274, figure 3.274
+ok   heatoil: 2018-12-03 as route 1: said 3.203, figure 3.203
+ok   heatoil: 2018-12-10 as route 1: said 3.199, figure 3.199
+ok   heatoil: 2018-12-17 as route 1: said 3.187, figure 3.187
+ok   heatoil: 2018-12-24 as route 1: said 3.13, figure 3.13
+ok   heatoil: 2018-12-31 as route 1: said 3.101, figure 3.101
+ok   heatoil: 2019-01-07 as route 1: said 3.092, figure 3.092
+ok   heatoil: 2019-01-14 as route 1: said 3.139, figure 3.139
+ok   heatoil: 2019-01-21 as route 1: said 3.167, figure 3.167
+ok   heatoil: 2019-01-28 as route 1: said 3.171, figure 3.171
+ok   heatoil: 2019-02-04 as route 1: said 3.182, figure 3.182
+ok   heatoil: 2019-02-11 as route 1: said 3.181, figure 3.181
+ok   heatoil: 2019-02-18 as route 1: said 3.225, figure 3.225
+ok   heatoil: 2019-02-25 as route 1: said 3.23, figure 3.23
+ok   heatoil: 2019-03-04 as route 1: said 3.23, figure 3.23
+ok   heatoil: 2019-03-11 as route 1: said 3.229, figure 3.229
+ok   heatoil: 2019-03-18 as route 1: said 3.219, figure 3.219
+ok   heatoil: 2019-03-25 as route 1: said 3.219, figure 3.219
+ok   heatoil: 2019-10-07 as route 1: said 2.951, figure 2.951
+ok   heatoil: 2019-10-14 as route 1: said 2.955, figure 2.955
+ok   heatoil: 2019-10-21 as route 1: said 2.966, figure 2.966
+ok   heatoil: 2019-10-28 as route 1: said 2.969, figure 2.969
+ok   heatoil: 2019-11-04 as route 1: said 2.973, figure 2.973
+ok   heatoil: 2019-11-11 as route 1: said 2.972, figure 2.972
+ok   heatoil: 2019-11-18 as route 1: said 2.985, figure 2.985
+ok   heatoil: 2019-11-25 as route 1: said 2.994, figure 2.994
+ok   heatoil: 2019-12-02 as route 1: said 3.003, figure 3.003
+ok   heatoil: 2019-12-09 as route 1: said 3.013, figure 3.013
+ok   heatoil: 2019-12-16 as route 1: said 3.026, figure 3.026
+ok   heatoil: 2019-12-23 as route 1: said 3.055, figure 3.055
+ok   heatoil: 2019-12-30 as route 1: said 3.077, figure 3.077
+ok   heatoil: 2020-01-06 as route 1: said 3.119, figure 3.119
+ok   heatoil: 2020-01-13 as route 1: said 3.097, figure 3.097
+ok   heatoil: 2020-01-20 as route 1: said 3.075, figure 3.075
+ok   heatoil: 2020-01-27 as route 1: said 2.996, figure 2.996
+ok   heatoil: 2020-02-03 as route 1: said 2.934, figure 2.934
+ok   heatoil: 2020-02-10 as route 1: said 2.909, figure 2.909
+ok   heatoil: 2020-02-17 as route 1: said 2.899, figure 2.899
+ok   heatoil: 2020-02-24 as route 1: said 2.892, figure 2.892
+ok   heatoil: 2020-03-02 as route 1: said 2.821, figure 2.821
+ok   heatoil: 2020-03-09 as route 1: said 2.751, figure 2.751
+ok   heatoil: 2020-03-16 as route 1: said 2.595, figure 2.595
+ok   heatoil: 2020-03-23 as route 1: said 2.447, figure 2.447
+ok   heatoil: 2020-03-30 as route 1: said 2.421, figure 2.421
+ok   heatoil: 2020-10-05 as route 1: said 2.129, figure 2.129
+ok   heatoil: 2020-10-12 as route 1: said 2.136, figure 2.136
+ok   heatoil: 2020-10-19 as route 1: said 2.147, figure 2.147
+ok   heatoil: 2020-10-26 as route 1: said 2.142, figure 2.142
+ok   heatoil: 2020-11-02 as route 1: said 2.131, figure 2.131
+ok   heatoil: 2020-11-09 as route 1: said 2.142, figure 2.142
+ok   heatoil: 2020-11-16 as route 1: said 2.177, figure 2.177
+ok   heatoil: 2020-11-23 as route 1: said 2.202, figure 2.202
+ok   heatoil: 2020-11-30 as route 1: said 2.264, figure 2.264
+ok   heatoil: 2020-12-07 as route 1: said 2.294, figure 2.294
+ok   heatoil: 2020-12-14 as route 1: said 2.339, figure 2.339
+ok   heatoil: 2020-12-21 as route 1: said 2.423, figure 2.423
+ok   heatoil: 2020-12-28 as route 1: said 2.439, figure 2.439
+ok   heatoil: 2021-01-04 as route 1: said 2.458, figure 2.458
+ok   heatoil: 2021-01-11 as route 1: said 2.504, figure 2.504
+ok   heatoil: 2021-01-18 as route 1: said 2.558, figure 2.558
+ok   heatoil: 2021-01-25 as route 1: said 2.569, figure 2.569
+ok   heatoil: 2021-02-01 as route 1: said 2.602, figure 2.602
+ok   heatoil: 2021-02-08 as route 1: said 2.667, figure 2.667
+ok   heatoil: 2021-02-15 as route 1: said 2.744, figure 2.744
+ok   heatoil: 2021-02-22 as route 1: said 2.808, figure 2.808
+ok   heatoil: 2021-03-01 as route 1: said 2.852, figure 2.852
+ok   heatoil: 2021-03-08 as route 1: said 2.884, figure 2.884
+ok   heatoil: 2021-03-15 as route 1: said 2.903, figure 2.903
+ok   heatoil: 2021-03-22 as route 1: said 2.88, figure 2.88
+ok   heatoil: 2021-03-29 as route 1: said 2.863, figure 2.863
+ok   heatoil: 2021-10-04 as route 1: said 3.175, figure 3.175
+ok   heatoil: 2021-10-11 as route 1: said 3.284, figure 3.284
+ok   heatoil: 2021-10-18 as route 1: said 3.366, figure 3.366
+ok   heatoil: 2021-10-25 as route 1: said 3.397, figure 3.397
+ok   heatoil: 2021-11-01 as route 1: said 3.395, figure 3.395
+ok   heatoil: 2021-11-08 as route 1: said 3.405, figure 3.405
+ok   heatoil: 2021-11-15 as route 1: said 3.408, figure 3.408
+ok   heatoil: 2021-11-22 as route 1: said 3.384, figure 3.384
+ok   heatoil: 2021-11-29 as route 1: said 3.363, figure 3.363
+ok   heatoil: 2021-12-06 as route 1: said 3.321, figure 3.321
+ok   heatoil: 2021-12-13 as route 1: said 3.35, figure 3.35
+ok   heatoil: 2021-12-20 as route 1: said 3.344, figure 3.344
+ok   heatoil: 2021-12-27 as route 1: said 3.366, figure 3.366
+ok   heatoil: 2022-01-03 as route 1: said 3.39, figure 3.39
+ok   heatoil: 2022-01-10 as route 1: said 3.46, figure 3.46
+ok   heatoil: 2022-01-17 as route 1: said 3.6, figure 3.6
+ok   heatoil: 2022-01-24 as route 1: said 3.671, figure 3.671
+ok   heatoil: 2022-01-31 as route 1: said 3.776, figure 3.776
+ok   heatoil: 2022-02-07 as route 1: said 3.891, figure 3.891
+ok   heatoil: 2022-02-14 as route 1: said 3.956, figure 3.956
+ok   heatoil: 2022-02-21 as route 1: said 3.956, figure 3.956
+ok   heatoil: 2022-02-28 as route 1: said 4.054, figure 4.054
+ok   heatoil: 2022-03-07 as route 1: said 4.922, figure 4.922
+ok   heatoil: 2022-03-14 as route 1: said 4.935, figure 4.935
+ok   heatoil: 2022-03-21 as route 1: said 4.886, figure 4.886
+ok   heatoil: 2022-03-28 as route 1: said 5.127, figure 5.127
+ok   heatoil: 2022-10-03 as route 1: said 4.705, figure 4.705
+ok   heatoil: 2022-10-10 as route 1: said 5.345, figure 5.345
+ok   heatoil: 2022-10-17 as route 1: said 5.722, figure 5.722
+ok   heatoil: 2022-10-24 as route 1: said 5.699, figure 5.699
+ok   heatoil: 2022-10-31 as route 1: said 5.836, figure 5.836
+ok   heatoil: 2022-11-07 as route 1: said 5.902, figure 5.902
+ok   heatoil: 2022-11-14 as route 1: said 5.783, figure 5.783
+ok   heatoil: 2022-11-21 as route 1: said 5.431, figure 5.431
+ok   heatoil: 2022-11-28 as route 1: said 5.142, figure 5.142
+ok   heatoil: 2022-12-05 as route 1: said 4.855, figure 4.855
+ok   heatoil: 2022-12-12 as route 1: said 4.545, figure 4.545
+ok   heatoil: 2022-12-19 as route 1: said 4.597, figure 4.597
+ok   heatoil: 2022-12-26 as route 1: said 4.638, figure 4.638
+ok   heatoil: 2023-01-02 as route 1: said 4.663, figure 4.663
+ok   heatoil: 2023-01-09 as route 1: said 4.546, figure 4.546
+ok   heatoil: 2023-01-16 as route 1: said 4.598, figure 4.598
+ok   heatoil: 2023-01-23 as route 1: said 4.701, figure 4.701
+ok   heatoil: 2023-01-30 as route 1: said 4.657, figure 4.657
+ok   heatoil: 2023-02-06 as route 1: said 4.463, figure 4.463
+ok   heatoil: 2023-02-13 as route 1: said 4.388, figure 4.388
+ok   heatoil: 2023-02-20 as route 1: said 4.263, figure 4.263
+ok   heatoil: 2023-02-27 as route 1: said 4.23, figure 4.23
+ok   heatoil: 2023-03-06 as route 1: said 4.245, figure 4.245
+ok   heatoil: 2023-03-13 as route 1: said 4.184, figure 4.184
+ok   heatoil: 2023-03-20 as route 1: said 4.133, figure 4.133
+ok   heatoil: 2023-03-27 as route 1: said 4.073, figure 4.073
+ok   heatoil: 2023-10-02 as route 1: said 4.387, figure 4.387
+ok   heatoil: 2023-10-09 as route 1: said 4.321, figure 4.321
+ok   heatoil: 2023-10-16 as route 1: said 4.279, figure 4.279
+ok   heatoil: 2023-10-23 as route 1: said 4.291, figure 4.291
+ok   heatoil: 2023-10-30 as route 1: said 4.249, figure 4.249
+ok   heatoil: 2023-11-06 as route 1: said 4.226, figure 4.226
+ok   heatoil: 2023-11-13 as route 1: said 4.163, figure 4.163
+ok   heatoil: 2023-11-20 as route 1: said 4.149, figure 4.149
+ok   heatoil: 2023-11-27 as route 1: said 4.173, figure 4.173
+ok   heatoil: 2023-12-04 as route 1: said 4.129, figure 4.129
+ok   heatoil: 2023-12-11 as route 1: said 4.022, figure 4.022
+ok   heatoil: 2023-12-18 as route 1: said 3.978, figure 3.978
+ok   heatoil: 2023-12-25 as route 1: said 3.998, figure 3.998
+ok   heatoil: 2024-01-01 as route 1: said 3.961, figure 3.961
+ok   heatoil: 2024-01-08 as route 1: said 3.957, figure 3.957
+ok   heatoil: 2024-01-15 as route 1: said 3.998, figure 3.998
+ok   heatoil: 2024-01-22 as route 1: said 3.997, figure 3.997
+ok   heatoil: 2024-01-29 as route 1: said 4.044, figure 4.044
+ok   heatoil: 2024-02-05 as route 1: said 4.041, figure 4.041
+ok   heatoil: 2024-02-12 as route 1: said 4.144, figure 4.144
+ok   heatoil: 2024-02-19 as route 1: said 4.124, figure 4.124
+ok   heatoil: 2024-02-26 as route 1: said 4.088, figure 4.088
+ok   heatoil: 2024-03-04 as route 1: said 4.063, figure 4.063
+ok   heatoil: 2024-03-11 as route 1: said 4.038, figure 4.038
+ok   heatoil: 2024-03-18 as route 1: said 4.041, figure 4.041
+ok   heatoil: 2024-03-25 as route 1: said 4.034, figure 4.034
+ok   heatoil: 2024-04-08 as route 1: said 4.01, figure 4.01
+ok   heatoil: 2024-05-13 as route 1: said 3.806, figure 3.806
+ok   heatoil: 2024-06-10 as route 1: said 3.663, figure 3.663
+ok   heatoil: 2024-07-08 as route 1: said 3.711, figure 3.711
+ok   heatoil: 2024-08-12 as route 1: said 3.59, figure 3.59
+ok   heatoil: 2024-09-09 as route 1: said 3.457, figure 3.457
+ok   heatoil: 2024-10-07 as route 1: said 3.489, figure 3.489
+ok   heatoil: 2024-10-14 as route 1: said 3.524, figure 3.524
+ok   heatoil: 2024-10-21 as route 1: said 3.481, figure 3.481
+ok   heatoil: 2024-10-28 as route 1: said 3.482, figure 3.482
+ok   heatoil: 2024-11-04 as route 1: said 3.486, figure 3.486
+ok   heatoil: 2024-11-11 as route 1: said 3.488, figure 3.488
+ok   heatoil: 2024-11-18 as route 1: said 3.473, figure 3.473
+ok   heatoil: 2024-11-25 as route 1: said 3.499, figure 3.499
+ok   heatoil: 2024-12-02 as route 1: said 3.491, figure 3.491
+ok   heatoil: 2024-12-09 as route 1: said 3.503, figure 3.503
+ok   heatoil: 2024-12-16 as route 1: said 3.534, figure 3.534
+ok   heatoil: 2024-12-23 as route 1: said 3.55, figure 3.55
+ok   heatoil: 2024-12-30 as route 1: said 3.566, figure 3.566
+ok   heatoil: 2025-01-06 as route 1: said 3.657, figure 3.657
+ok   heatoil: 2025-01-13 as route 1: said 3.796, figure 3.796
+ok   heatoil: 2025-01-20 as route 1: said 3.936, figure 3.936
+ok   heatoil: 2025-01-27 as route 1: said 3.925, figure 3.925
+ok   heatoil: 2025-02-03 as route 1: said 3.919, figure 3.919
+ok   heatoil: 2025-02-10 as route 1: said 3.92, figure 3.92
+ok   heatoil: 2025-02-17 as route 1: said 3.927, figure 3.927
+ok   heatoil: 2025-02-24 as route 1: said 3.92, figure 3.92
+ok   heatoil: 2025-03-03 as route 1: said 3.857, figure 3.857
+ok   heatoil: 2025-03-10 as route 1: said 3.778, figure 3.778
+ok   heatoil: 2025-03-17 as route 1: said 3.704, figure 3.704
+ok   heatoil: 2025-03-24 as route 1: said 3.681, figure 3.681
+ok   heatoil: 2025-03-31 as route 1: said 3.67, figure 3.67
+ok   heatoil: 2025-04-14 as route 1: said 3.545, figure 3.545
+ok   heatoil: 2025-05-12 as route 1: said 3.444, figure 3.444
+ok   heatoil: 2025-10-06 as route 1: said 3.555, figure 3.555
+ok   heatoil: 2025-10-13 as route 1: said 3.543, figure 3.543
+ok   heatoil: 2025-10-20 as route 1: said 3.526, figure 3.526
+ok   heatoil: 2025-10-27 as route 1: said 3.597, figure 3.597
+ok   heatoil: 2025-11-03 as route 1: said 3.632, figure 3.632
+ok   heatoil: 2025-11-10 as route 1: said 3.721, figure 3.721
+ok   heatoil: 2025-11-17 as route 1: said 3.764, figure 3.764
+ok   heatoil: 2025-11-24 as route 1: said 3.788, figure 3.788
+ok   heatoil: 2025-12-01 as route 1: said 3.74, figure 3.74
+ok   heatoil: 2025-12-08 as route 1: said 3.735, figure 3.735
+ok   heatoil: 2025-12-15 as route 1: said 3.696, figure 3.696
+ok   heatoil: 2025-12-22 as route 1: said 3.647, figure 3.647
+ok   heatoil: 2025-12-29 as route 1: said 3.647, figure 3.647
+ok   heatoil: 2026-01-05 as route 1: said 3.64, figure 3.64
+ok   heatoil: 2026-01-12 as route 1: said 3.624, figure 3.624
+ok   heatoil: 2026-01-19 as route 1: said 3.665, figure 3.665
+ok   heatoil: 2026-01-26 as route 1: said 3.842, figure 3.842
+ok   heatoil: 2026-02-02 as route 1: said 4.052, figure 4.052
+ok   heatoil: 2026-02-09 as route 1: said 4.073, figure 4.073
+ok   heatoil: 2026-02-16 as route 1: said 4.074, figure 4.074
+ok   heatoil: 2026-02-23 as route 1: said 4.103, figure 4.103
+ok   heatoil: 2026-03-02 as route 1: said 4.268, figure 4.268
+ok   heatoil: 2026-03-09 as route 1: said 5.091, figure 5.091
+ok   heatoil: 2026-03-16 as route 1: said 5.169, figure 5.169
+ok   heatoil: 2026-03-23 as route 1: said 5.566, figure 5.566
+ok   heatoil: 2026-03-30 as route 1: said 5.535, figure 5.535
+ok   heatoil: 2026-10-05 as route 1: said 6.05, figure 6.05
+ok   heatoil: 2026-10-12 as route 1: said 6.138, figure 6.138
+ok   heatoil: 2026-10-19 as route 1: said 6.19, figure 6.19
+ok   heatoil: said: $6.19 against $3.53, +76%; the most of every week held; before: $5.90, week of 7 November 2022; wholesale $5.32 against $2.34, +128%: said (6.19, 3.53, 76.0, '2026-10-19', 5.9, '2022-11-07', 5.32, 2.34, 128.0), figure (6.19, 3.53, 76.0, '2026-10-19', 5.9, '2022-11-07', 5.32, 2.34, 128.0)
+ok   heatoil oct: 15 years, 2012 to 2026, one week each: said (15, '2012', '2026'), figure (15, '2012', '2026')
+ok   heatoil oct: 2012 week as route 1: said '2012-10-22', figure '2012-10-22'
+ok   heatoil oct: 2012 price as route 1: said 4.048, figure 4.048
+ok   heatoil oct: 2013 week as route 1: said '2013-10-21', figure '2013-10-21'
+ok   heatoil oct: 2013 price as route 1: said 3.855, figure 3.855
+ok   heatoil oct: 2014 week as route 1: said '2014-10-20', figure '2014-10-20'
+ok   heatoil oct: 2014 price as route 1: said 3.482, figure 3.482
+ok   heatoil oct: 2015 week as route 1: said '2015-10-19', figure '2015-10-19'
+ok   heatoil oct: 2015 price as route 1: said 2.429, figure 2.429
+ok   heatoil oct: 2016 week as route 1: said '2016-10-17', figure '2016-10-17'
+ok   heatoil oct: 2016 price as route 1: said 2.38, figure 2.38
+ok   heatoil oct: 2017 week as route 1: said '2017-10-16', figure '2017-10-16'
+ok   heatoil oct: 2017 price as route 1: said 2.658, figure 2.658
+ok   heatoil oct: 2018 week as route 1: said '2018-10-22', figure '2018-10-22'
+ok   heatoil oct: 2018 price as route 1: said 3.372, figure 3.372
+ok   heatoil oct: 2019 week as route 1: said '2019-10-21', figure '2019-10-21'
+ok   heatoil oct: 2019 price as route 1: said 2.966, figure 2.966
+ok   heatoil oct: 2020 week as route 1: said '2020-10-19', figure '2020-10-19'
+ok   heatoil oct: 2020 price as route 1: said 2.147, figure 2.147
+ok   heatoil oct: 2021 week as route 1: said '2021-10-18', figure '2021-10-18'
+ok   heatoil oct: 2021 price as route 1: said 3.366, figure 3.366
+ok   heatoil oct: 2022 week as route 1: said '2022-10-17', figure '2022-10-17'
+ok   heatoil oct: 2022 price as route 1: said 5.722, figure 5.722
+ok   heatoil oct: 2023 week as route 1: said '2023-10-16', figure '2023-10-16'
+ok   heatoil oct: 2023 price as route 1: said 4.279, figure 4.279
+ok   heatoil oct: 2024 week as route 1: said '2024-10-21', figure '2024-10-21'
+ok   heatoil oct: 2024 price as route 1: said 3.481, figure 3.481
+ok   heatoil oct: 2025 week as route 1: said '2025-10-20', figure '2025-10-20'
+ok   heatoil oct: 2025 price as route 1: said 3.526, figure 3.526
+ok   heatoil oct: 2026 week as route 1: said '2026-10-19', figure '2026-10-19'
+ok   heatoil oct: 2026 price as route 1: said 6.19, figure 6.19
+ok   heatoil oct: said: 2026 the most, 2022 next ($5.72): said ('2026', '2022', 5.72), figure ('2026', '2022', 5.72)
+ok   heatoil week: the newest week is the last and the most: said (382, 6.19), figure (382, 6.19)
+ok   nvemag: 2026 weeks 1 to 42; median weeks 1 to 52: said ([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52]), figure ([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42], [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52])
+ok   nvemag: 2026 week 1 as route 1: said 69.464934, figure 69.464934
+ok   nvemag: 2026 week 2 as route 1: said 65.708065, figure 65.708065
+ok   nvemag: 2026 week 3 as route 1: said 62.151384, figure 62.151384
+ok   nvemag: 2026 week 4 as route 1: said 58.37499, figure 58.37499
+ok   nvemag: 2026 week 5 as route 1: said 54.51211, figure 54.51211
+ok   nvemag: 2026 week 6 as route 1: said 51.06277, figure 51.06277
+ok   nvemag: 2026 week 7 as route 1: said 47.483885, figure 47.483885
+ok   nvemag: 2026 week 8 as route 1: said 44.483963, figure 44.483963
+ok   nvemag: 2026 week 9 as route 1: said 42.19059, figure 42.19059
+ok   nvemag: 2026 week 10 as route 1: said 39.683264, figure 39.683264
+ok   nvemag: 2026 week 11 as route 1: said 38.086843, figure 38.086843
+ok   nvemag: 2026 week 12 as route 1: said 36.70319, figure 36.70319
+ok   nvemag: 2026 week 13 as route 1: said 35.527745, figure 35.527745
+ok   nvemag: 2026 week 14 as route 1: said 34.17435, figure 34.17435
+ok   nvemag: 2026 week 15 as route 1: said 32.839224, figure 32.839224
+ok   nvemag: 2026 week 16 as route 1: said 31.825143, figure 31.825143
+ok   nvemag: 2026 week 17 as route 1: said 32.33697, figure 32.33697
+ok   nvemag: 2026 week 18 as route 1: said 32.88657, figure 32.88657
+ok   nvemag: 2026 week 19 as route 1: said 32.439142, figure 32.439142
+ok   nvemag: 2026 week 20 as route 1: said 32.43583, figure 32.43583
+ok   nvemag: 2026 week 21 as route 1: said 37.456557, figure 37.456557
+ok   nvemag: 2026 week 22 as route 1: said 43.616304, figure 43.616304
+ok   nvemag: 2026 week 23 as route 1: said 51.727355, figure 51.727355
+ok   nvemag: 2026 week 24 as route 1: said 57.45539, figure 57.45539
+ok   nvemag: 2026 week 25 as route 1: said 60.18022, figure 60.18022
+ok   nvemag: 2026 week 26 as route 1: said 61.87181, figure 61.87181
+ok   nvemag: 2026 week 27 as route 1: said 63.05877, figure 63.05877
+ok   nvemag: 2026 week 28 as route 1: said 62.8454, figure 62.8454
+ok   nvemag: 2026 week 29 as route 1: said 62.05158, figure 62.05158
+ok   nvemag: 2026 week 30 as route 1: said 61.82537, figure 61.82537
+ok   nvemag: 2026 week 31 as route 1: said 62.81369, figure 62.81369
+ok   nvemag: 2026 week 32 as route 1: said 64.144284, figure 64.144284
+ok   nvemag: 2026 week 33 as route 1: said 64.78905, figure 64.78905
+ok   nvemag: 2026 week 34 as route 1: said 63.95198, figure 63.95198
+ok   nvemag: 2026 week 35 as route 1: said 63.438076, figure 63.438076
+ok   nvemag: 2026 week 36 as route 1: said 63.62067, figure 63.62067
+ok   nvemag: 2026 week 37 as route 1: said 64.290357, figure 64.290357
+ok   nvemag: 2026 week 38 as route 1: said 66.63861, figure 66.63861
+ok   nvemag: 2026 week 39 as route 1: said 67.855227, figure 67.855227
+ok   nvemag: 2026 week 40 as route 1: said 67.885876, figure 67.885876
+ok   nvemag: 2026 week 41 as route 1: said 68.9574, figure 68.9574
+ok   nvemag: 2026 week 42 as route 1: said 69.25853, figure 69.25853
+ok   nvemag: median week 1 as route 1: said 67.18728, figure 67.18728
+ok   nvemag: median week 2 as route 1: said 65.319616, figure 65.319616
+ok   nvemag: median week 3 as route 1: said 62.83446, figure 62.83446
+ok   nvemag: median week 4 as route 1: said 59.85733, figure 59.85733
+ok   nvemag: median week 5 as route 1: said 56.732786, figure 56.732786
+ok   nvemag: median week 6 as route 1: said 53.14368, figure 53.14368
+ok   nvemag: median week 7 as route 1: said 50.472647, figure 50.472647
+ok   nvemag: median week 8 as route 1: said 47.889504, figure 47.889504
+ok   nvemag: median week 9 as route 1: said 45.873976, figure 45.873976
+ok   nvemag: median week 10 as route 1: said 43.943617, figure 43.943617
+ok   nvemag: median week 11 as route 1: said 41.20166, figure 41.20166
+ok   nvemag: median week 12 as route 1: said 38.263258, figure 38.263258
+ok   nvemag: median week 13 as route 1: said 36.01022, figure 36.01022
+ok   nvemag: median week 14 as route 1: said 34.492314, figure 34.492314
+ok   nvemag: median week 15 as route 1: said 33.305776, figure 33.305776
+ok   nvemag: median week 16 as route 1: said 31.580195, figure 31.580195
+ok   nvemag: median week 17 as route 1: said 31.244844, figure 31.244844
+ok   nvemag: median week 18 as route 1: said 32.201156, figure 32.201156
+ok   nvemag: median week 19 as route 1: said 34.65585, figure 34.65585
+ok   nvemag: median week 20 as route 1: said 39.32466, figure 39.32466
+ok   nvemag: median week 21 as route 1: said 45.2274, figure 45.2274
+ok   nvemag: median week 22 as route 1: said 48.026347, figure 48.026347
+ok   nvemag: median week 23 as route 1: said 52.978885, figure 52.978885
+ok   nvemag: median week 24 as route 1: said 58.46526, figure 58.46526
+ok   nvemag: median week 25 as route 1: said 62.94608, figure 62.94608
+ok   nvemag: median week 26 as route 1: said 67.573375, figure 67.573375
+ok   nvemag: median week 27 as route 1: said 70.14534, figure 70.14534
+ok   nvemag: median week 28 as route 1: said 71.90594, figure 71.90594
+ok   nvemag: median week 29 as route 1: said 73.395056, figure 73.395056
+ok   nvemag: median week 30 as route 1: said 74.68049, figure 74.68049
+ok   nvemag: median week 31 as route 1: said 77.69351, figure 77.69351
+ok   nvemag: median week 32 as route 1: said 77.919334, figure 77.919334
+ok   nvemag: median week 33 as route 1: said 79.97835, figure 79.97835
+ok   nvemag: median week 34 as route 1: said 81.000024, figure 81.000024
+ok   nvemag: median week 35 as route 1: said 81.77013, figure 81.77013
+ok   nvemag: median week 36 as route 1: said 82.11073, figure 82.11073
+ok   nvemag: median week 37 as route 1: said 84.09108, figure 84.09108
+ok   nvemag: median week 38 as route 1: said 83.055294, figure 83.055294
+ok   nvemag: median week 39 as route 1: said 82.81519, figure 82.81519
+ok   nvemag: median week 40 as route 1: said 84.06025, figure 84.06025
+ok   nvemag: median week 41 as route 1: said 83.05393, figure 83.05393
+ok   nvemag: median week 42 as route 1: said 83.5025, figure 83.5025
+ok   nvemag: median week 43 as route 1: said 84.6344, figure 84.6344
+ok   nvemag: median week 44 as route 1: said 84.682536, figure 84.682536
+ok   nvemag: median week 45 as route 1: said 82.962626, figure 82.962626
+ok   nvemag: median week 46 as route 1: said 82.423526, figure 82.423526
+ok   nvemag: median week 47 as route 1: said 80.57503, figure 80.57503
+ok   nvemag: median week 48 as route 1: said 78.57338, figure 78.57338
+ok   nvemag: median week 49 as route 1: said 75.78192, figure 75.78192
+ok   nvemag: median week 50 as route 1: said 73.66734, figure 73.66734
+ok   nvemag: median week 51 as route 1: said 72.280556, figure 72.280556
+ok   nvemag: median week 52 as route 1: said 69.954413, figure 69.954413
+ok   nvemag: said: week 42 69.3% against 83.5%; 69.5% against 67.2% in week 1; low 31.8% in week 16 against 31.6%; week 28 62.8% against 71.9%: said (69.3, 83.5, 69.5, 67.2, 16, 31.8, 31.6, 62.8, 71.9), figure (69.3, 83.5, 69.5, 67.2, 16, 31.8, 31.6, 62.8, 71.9)
+ok   nvemag refill: 32 years, 1995 to 2026: said (32, '1995', '2026'), figure (32, '1995', '2026')
+ok   nvemag refill: 1995 as route 1: said 94.763875, figure 94.763875
+ok   nvemag refill: 1996 as route 1: said 63.75397, figure 63.75397
+ok   nvemag refill: 1997 as route 1: said 90.056115, figure 90.056115
+ok   nvemag refill: 1998 as route 1: said 92.67275, figure 92.67275
+ok   nvemag refill: 1999 as route 1: said 90.1629, figure 90.1629
+ok   nvemag refill: 2000 as route 1: said 94.61816, figure 94.61816
+ok   nvemag refill: 2001 as route 1: said 87.0737, figure 87.0737
+ok   nvemag refill: 2002 as route 1: said 88.00305, figure 88.00305
+ok   nvemag refill: 2003 as route 1: said 73.375046, figure 73.375046
+ok   nvemag refill: 2004 as route 1: said 80.755043, figure 80.755043
+ok   nvemag refill: 2005 as route 1: said 89.38496, figure 89.38496
+ok   nvemag refill: 2006 as route 1: said 64.28528, figure 64.28528
+ok   nvemag refill: 2007 as route 1: said 93.98316, figure 93.98316
+ok   nvemag refill: 2008 as route 1: said 86.894435, figure 86.894435
+ok   nvemag refill: 2009 as route 1: said 89.24484, figure 89.24484
+ok   nvemag refill: 2010 as route 1: said 71.59096, figure 71.59096
+ok   nvemag refill: 2011 as route 1: said 87.917924, figure 87.917924
+ok   nvemag refill: 2012 as route 1: said 92.24459, figure 92.24459
+ok   nvemag refill: 2013 as route 1: said 77.919275, figure 77.919275
+ok   nvemag refill: 2014 as route 1: said 81.21365, figure 81.21365
+ok   nvemag refill: 2015 as route 1: said 92.80495, figure 92.80495
+ok   nvemag refill: 2016 as route 1: said 86.25184, figure 86.25184
+ok   nvemag refill: 2017 as route 1: said 86.243516, figure 86.243516
+ok   nvemag refill: 2018 as route 1: said 81.331587, figure 81.331587
+ok   nvemag refill: 2019 as route 1: said 82.78803, figure 82.78803
+ok   nvemag refill: 2020 as route 1: said 94.983155, figure 94.983155
+ok   nvemag refill: 2021 as route 1: said 69.500494, figure 69.500494
+ok   nvemag refill: 2022 as route 1: said 75.35362, figure 75.35362
+ok   nvemag refill: 2023 as route 1: said 86.693335, figure 86.693335
+ok   nvemag refill: 2024 as route 1: said 84.097105, figure 84.097105
+ok   nvemag refill: 2025 as route 1: said 81.383866, figure 81.383866
+ok   nvemag refill: 2026 as route 1: said 69.25853, figure 69.25853
+ok   nvemag refill: said: 2026 69.3%, the third lowest; 1996 63.8%, 2006 64.3%; the median 86.7%: said (69.3, 3, '1996', 63.8, '2006', 64.3, 86.7), figure (69.3, 3, '1996', 63.8, '2006', 64.3, 86.7)
+ok   demand: SWPP 2019 as route 1: said 30763.9, figure 30763.9
+ok   demand: ERCO 2019 as route 1: said 43797.6, figure 43797.6
+ok   demand: ERCO 2025 as route 1: said 55717.2, figure 55717.2
+ok   demand: ISNE 2019 as route 1: said 13502.8, figure 13502.8
+ok   demand: MISO 2025 as route 1: said 75780.0, figure 75780.0
+ok   demand: MISO 2019 as route 1: said 74147.0, figure 74147.0
+ok   demand: NYIS 2019 as route 1: said 17789.4, figure 17789.4
+ok   demand: NYIS 2025 as route 1: said 17304.1, figure 17304.1
+ok   demand: PJM 2019 as route 1: said 91353.9, figure 91353.9
+ok   demand: US48 2019 as route 1: said 458599.1, figure 458599.1
+ok   demand: CISO 2019 as route 1: said 24475.8, figure 24475.8
+ok   demand: PJM 2025 as route 1: said 96257.2, figure 96257.2
+ok   demand: ISNE 2025 as route 1: said 13159.8, figure 13159.8
+ok   demand: US48 2025 as route 1: said 490819.4, figure 490819.4
+ok   demand: CISO 2025 as route 1: said 25565.1, figure 25565.1
+ok   demand: SWPP 2025 as route 1: said 34190.8, figure 34190.8
+ok   demand: CISO 2020 as route 1: said 24816.6, figure 24816.6
+ok   demand: CISO 2021 as route 1: said 25021.2, figure 25021.2
+ok   demand: CISO 2022 as route 1: said 25532.2, figure 25532.2
+ok   demand: CISO 2023 as route 1: said 24905.8, figure 24905.8
+ok   demand: CISO 2024 as route 1: said 25505.1, figure 25505.1
+ok   demand: ERCO 2020 as route 1: said 43376.7, figure 43376.7
+ok   demand: ERCO 2021 as route 1: said 44808.2, figure 44808.2
+ok   demand: ERCO 2022 as route 1: said 49156.2, figure 49156.2
+ok   demand: ERCO 2023 as route 1: said 51007.2, figure 51007.2
+ok   demand: ERCO 2024 as route 1: said 52779.8, figure 52779.8
+ok   demand: ISNE 2020 as route 1: said 13161.0, figure 13161.0
+ok   demand: ISNE 2021 as route 1: said 13369.5, figure 13369.5
+ok   demand: ISNE 2022 as route 1: said 13347.5, figure 13347.5
+ok   demand: ISNE 2023 as route 1: said 12785.7, figure 12785.7
+ok   demand: ISNE 2024 as route 1: said 13026.9, figure 13026.9
+ok   demand: MISO 2020 as route 1: said 71055.6, figure 71055.6
+ok   demand: MISO 2021 as route 1: said 73319.1, figure 73319.1
+ok   demand: MISO 2022 as route 1: said 74565.7, figure 74565.7
+ok   demand: MISO 2023 as route 1: said 73172.7, figure 73172.7
+ok   demand: MISO 2024 as route 1: said 73602.6, figure 73602.6
+ok   demand: NYIS 2020 as route 1: said 17099.0, figure 17099.0
+ok   demand: NYIS 2021 as route 1: said 17349.2, figure 17349.2
+ok   demand: NYIS 2022 as route 1: said 17429.4, figure 17429.4
+ok   demand: NYIS 2023 as route 1: said 16786.5, figure 16786.5
+ok   demand: NYIS 2024 as route 1: said 17182.6, figure 17182.6
+ok   demand: PJM 2020 as route 1: said 87690.5, figure 87690.5
+ok   demand: PJM 2021 as route 1: said 90886.0, figure 90886.0
+ok   demand: PJM 2022 as route 1: said 92495.5, figure 92495.5
+ok   demand: PJM 2023 as route 1: said 89606.5, figure 89606.5
+ok   demand: PJM 2024 as route 1: said 92792.2, figure 92792.2
+ok   demand: SWPP 2020 as route 1: said 29835.1, figure 29835.1
+ok   demand: SWPP 2021 as route 1: said 30541.6, figure 30541.6
+ok   demand: SWPP 2022 as route 1: said 32248.4, figure 32248.4
+ok   demand: SWPP 2023 as route 1: said 32032.6, figure 32032.6
+ok   demand: SWPP 2024 as route 1: said 33019.9, figure 33019.9
+ok   demand: US48 2020 as route 1: said 443460.0, figure 443460.0
+ok   demand: US48 2021 as route 1: said 457916.0, figure 457916.0
+ok   demand: US48 2022 as route 1: said 472830.7, figure 472830.7
+ok   demand: US48 2023 as route 1: said 465583.3, figure 465583.3
+ok   demand: US48 2024 as route 1: said 477769.7, figure 477769.7
+ok   demand: every area 2019 to 2025: said ['2019', '2020', '2021', '2022', '2023', '2024', '2025'], figure ['2019', '2020', '2021', '2022', '2023', '2024', '2025']
+ok   demand: ERCO 2025 against 2019 as route 1: said 27.215189873417728, figure 27.21518987341771
+ok   demand: SWPP 2025 against 2019 as route 1: said 11.139354893235264, figure 11.139354893235254
+ok   demand: PJM 2025 against 2019 as route 1: said 5.367368005087911, figure 5.3673680050879025
+ok   demand: CISO 2025 against 2019 as route 1: said 4.450518471306353, figure 4.450518471306353
+ok   demand: MISO 2025 against 2019 as route 1: said 2.202381755162037, figure 2.202381755162053
+ok   demand: ISNE 2025 against 2019 as route 1: said -2.5402138815652933, figure -2.540213881565301
+ok   demand: NYIS 2025 against 2019 as route 1: said -2.7280290510079226, figure -2.7280290510079186
+ok   demand: US48 2025 against 2019 as route 1: said 7.025809688680155, figure 7.025809688680162
+ok   demand: said: ERCOT +27.2% (55.7 GW, 43.8), SPP +11.1, PJM +5.4, CAISO +4.5, MISO +2.2, ISO-NE -2.5, NYISO -2.7, lower 48 +7.0: said [('ERCOT', 27.2), ('SPP', 11.1), ('PJM', 5.4), ('CAISO', 4.5), ('MISO', 2.2), ('ISO-NE', -2.5), ('NYISO', -2.7), ('Lower 48', 7.0), 55.7, 43.8], figure [('ERCOT', 27.2), ('SPP', 11.1), ('PJM', 5.4), ('CAISO', 4.5), ('MISO', 2.2), ('ISO-NE', -2.5), ('NYISO', -2.7), ('Lower 48', 7.0), 55.7, 43.8]
+ok   demand ercot: 2020 on the year before as route 1: said -0.9610115622773918, figure -0.9610115622773918
+ok   demand ercot: 2021 on the year before as route 1: said 3.300158841036782, figure 3.300158841036782
+ok   demand ercot: 2022 on the year before as route 1: said 9.703581040970178, figure 9.703581040970178
+ok   demand ercot: 2023 on the year before as route 1: said 3.765547377543421, figure 3.765547377543421
+ok   demand ercot: 2024 on the year before as route 1: said 3.4751956586521304, figure 3.4751956586521304
+ok   demand ercot: 2025 on the year before as route 1: said 5.56538675781264, figure 5.56538675781264
+ok   demand ercot: said: GW 43.8 43.4 44.8 49.2 51.0 52.8 55.7; grew in 5 of 6; 2020 -1.0%: said ([43.8, 43.4, 44.8, 49.2, 51.0, 52.8, 55.7], 5, -1.0, 5), figure ([43.8, 43.4, 44.8, 49.2, 51.0, 52.8, 55.7], 5, -1.0, 5)

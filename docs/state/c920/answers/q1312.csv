@@ -1,0 +1,154 @@
+# Chain 920, q1312: In how many states are batteries the largest kind of capacity planned to start running in 2027, in EIA's list of September 2026?
+# Built by docs/state/c920/answers/build_bp.py, 2026-12-17T04:28:53Z
+# Careful: EIA-860M's planned generators (the September 2026 file), MW planned to start in 2027, by state and energy source, every status from planned to under construction; a plan, not a promise. MWH is battery storage, SUN solar, NG natural gas, WND wind.
+# generator_pipeline_by_grid: Retrieved: 20261106T082013Z (UTC), computed from the tables and files held; no request was made.
+# generator_pipeline_by_grid: Source: eia:860m U.S. Energy Information Administration, EIA-860M Monthly Update to the Annual Electric Generator Report
+# generator_pipeline_by_grid: File holds 5147 rows, one snapshot; the previous file held 5147 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+generator_pipeline_by_grid,eia860m_pipeline:AK:WAT,planned_mw_2027,2026-09-01T00:00:00Z,9.6,"AK: the largest kind planned to start in 2027, WAT (MW)",AK
+generator_pipeline_by_grid,eia860m_pipeline:AL:SUN,planned_mw_2027,2026-09-01T00:00:00Z,590.8,"AL: the largest kind planned to start in 2027, SUN (MW)",AL
+generator_pipeline_by_grid,eia860m_pipeline:AR:SUN,planned_mw_2027,2026-09-01T00:00:00Z,1094.4,"AR: the largest kind planned to start in 2027, SUN (MW)",AR
+generator_pipeline_by_grid,eia860m_pipeline:AZ:MWH,planned_mw_2027,2026-09-01T00:00:00Z,2954.0,"AZ: the largest kind planned to start in 2027, MWH (MW)",AZ
+generator_pipeline_by_grid,eia860m_pipeline:CA:MWH,planned_mw_2027,2026-09-01T00:00:00Z,4215.3,"CA: the largest kind planned to start in 2027, MWH (MW)",CA
+generator_pipeline_by_grid,eia860m_pipeline:CO:SUN,planned_mw_2027,2026-09-01T00:00:00Z,1284.8,"CO: the largest kind planned to start in 2027, SUN (MW)",CO
+generator_pipeline_by_grid,eia860m_pipeline:CT:MWH,planned_mw_2027,2026-09-01T00:00:00Z,295.0,"CT: the largest kind planned to start in 2027, MWH (MW)",CT
+generator_pipeline_by_grid,eia860m_pipeline:DE:SUN,planned_mw_2027,2026-09-01T00:00:00Z,65.5,"DE: the largest kind planned to start in 2027, SUN (MW)",DE
+generator_pipeline_by_grid,eia860m_pipeline:FL:SUN,planned_mw_2027,2026-09-01T00:00:00Z,1193.2,"FL: the largest kind planned to start in 2027, SUN (MW)",FL
+generator_pipeline_by_grid,eia860m_pipeline:GA:NG,planned_mw_2027,2026-09-01T00:00:00Z,1454.4,"GA: the largest kind planned to start in 2027, NG (MW)",GA
+generator_pipeline_by_grid,eia860m_pipeline:HI:OBS,planned_mw_2027,2026-09-01T00:00:00Z,36.0,"HI: the largest kind planned to start in 2027, OBS (MW)",HI
+generator_pipeline_by_grid,eia860m_pipeline:IA:SUN,planned_mw_2027,2026-09-01T00:00:00Z,100.0,"IA: the largest kind planned to start in 2027, SUN (MW)",IA
+generator_pipeline_by_grid,eia860m_pipeline:ID:SUN,planned_mw_2027,2026-09-01T00:00:00Z,500.0,"ID: the largest kind planned to start in 2027, SUN (MW)",ID
+generator_pipeline_by_grid,eia860m_pipeline:IL:WND,planned_mw_2027,2026-09-01T00:00:00Z,975.0,"IL: the largest kind planned to start in 2027, WND (MW)",IL
+generator_pipeline_by_grid,eia860m_pipeline:IN:SUN,planned_mw_2027,2026-09-01T00:00:00Z,1260.0,"IN: the largest kind planned to start in 2027, SUN (MW)",IN
+generator_pipeline_by_grid,eia860m_pipeline:KS:WND,planned_mw_2027,2026-09-01T00:00:00Z,453.6,"KS: the largest kind planned to start in 2027, WND (MW)",KS
+generator_pipeline_by_grid,eia860m_pipeline:KY:NG,planned_mw_2027,2026-09-01T00:00:00Z,815.2,"KY: the largest kind planned to start in 2027, NG (MW)",KY
+generator_pipeline_by_grid,eia860m_pipeline:LA:SUN,planned_mw_2027,2026-09-01T00:00:00Z,961.1,"LA: the largest kind planned to start in 2027, SUN (MW)",LA
+generator_pipeline_by_grid,eia860m_pipeline:MA:MWH,planned_mw_2027,2026-09-01T00:00:00Z,475.7,"MA: the largest kind planned to start in 2027, MWH (MW)",MA
+generator_pipeline_by_grid,eia860m_pipeline:MD:SUN,planned_mw_2027,2026-09-01T00:00:00Z,6.3,"MD: the largest kind planned to start in 2027, SUN (MW)",MD
+generator_pipeline_by_grid,eia860m_pipeline:ME:SUN,planned_mw_2027,2026-09-01T00:00:00Z,16.4,"ME: the largest kind planned to start in 2027, SUN (MW)",ME
+generator_pipeline_by_grid,eia860m_pipeline:MI:SUN,planned_mw_2027,2026-09-01T00:00:00Z,1111.0,"MI: the largest kind planned to start in 2027, SUN (MW)",MI
+generator_pipeline_by_grid,eia860m_pipeline:MN:MWH,planned_mw_2027,2026-09-01T00:00:00Z,816.5,"MN: the largest kind planned to start in 2027, MWH (MW)",MN
+generator_pipeline_by_grid,eia860m_pipeline:MO:NG,planned_mw_2027,2026-09-01T00:00:00Z,1230.2,"MO: the largest kind planned to start in 2027, NG (MW)",MO
+generator_pipeline_by_grid,eia860m_pipeline:MS:SUN,planned_mw_2027,2026-09-01T00:00:00Z,505.0,"MS: the largest kind planned to start in 2027, SUN (MW)",MS
+generator_pipeline_by_grid,eia860m_pipeline:MT:MWH,planned_mw_2027,2026-09-01T00:00:00Z,250.0,"MT: the largest kind planned to start in 2027, MWH (MW)",MT
+generator_pipeline_by_grid,eia860m_pipeline:NC:SUN,planned_mw_2027,2026-09-01T00:00:00Z,895.4,"NC: the largest kind planned to start in 2027, SUN (MW)",NC
+generator_pipeline_by_grid,eia860m_pipeline:ND:WND,planned_mw_2027,2026-09-01T00:00:00Z,202.0,"ND: the largest kind planned to start in 2027, WND (MW)",ND
+generator_pipeline_by_grid,eia860m_pipeline:NE:SUN,planned_mw_2027,2026-09-01T00:00:00Z,100.0,"NE: the largest kind planned to start in 2027, SUN (MW)",NE
+generator_pipeline_by_grid,eia860m_pipeline:NJ:MWH,planned_mw_2027,2026-09-01T00:00:00Z,49.8,"NJ: the largest kind planned to start in 2027, MWH (MW)",NJ
+generator_pipeline_by_grid,eia860m_pipeline:NM:SUN,planned_mw_2027,2026-09-01T00:00:00Z,855.6,"NM: the largest kind planned to start in 2027, SUN (MW)",NM
+generator_pipeline_by_grid,eia860m_pipeline:NV:SUN,planned_mw_2027,2026-09-01T00:00:00Z,1542.0,"NV: the largest kind planned to start in 2027, SUN (MW)",NV
+generator_pipeline_by_grid,eia860m_pipeline:NY:WND,planned_mw_2027,2026-09-01T00:00:00Z,1837.2,"NY: the largest kind planned to start in 2027, WND (MW)",NY
+generator_pipeline_by_grid,eia860m_pipeline:OH:SUN,planned_mw_2027,2026-09-01T00:00:00Z,1449.5,"OH: the largest kind planned to start in 2027, SUN (MW)",OH
+generator_pipeline_by_grid,eia860m_pipeline:OK:SUN,planned_mw_2027,2026-09-01T00:00:00Z,738.0,"OK: the largest kind planned to start in 2027, SUN (MW)",OK
+generator_pipeline_by_grid,eia860m_pipeline:OR:SUN,planned_mw_2027,2026-09-01T00:00:00Z,1971.0,"OR: the largest kind planned to start in 2027, SUN (MW)",OR
+generator_pipeline_by_grid,eia860m_pipeline:PA:SUN,planned_mw_2027,2026-09-01T00:00:00Z,877.0,"PA: the largest kind planned to start in 2027, SUN (MW)",PA
+generator_pipeline_by_grid,eia860m_pipeline:PR:SUN,planned_mw_2027,2026-09-01T00:00:00Z,20.0,"PR: the largest kind planned to start in 2027, SUN (MW)",PR
+generator_pipeline_by_grid,eia860m_pipeline:SC:SUN,planned_mw_2027,2026-09-01T00:00:00Z,636.2,"SC: the largest kind planned to start in 2027, SUN (MW)",SC
+generator_pipeline_by_grid,eia860m_pipeline:SD:SUN,planned_mw_2027,2026-09-01T00:00:00Z,99.0,"SD: the largest kind planned to start in 2027, SUN (MW)",SD
+generator_pipeline_by_grid,eia860m_pipeline:TN:NG,planned_mw_2027,2026-09-01T00:00:00Z,1830.6,"TN: the largest kind planned to start in 2027, NG (MW)",TN
+generator_pipeline_by_grid,eia860m_pipeline:TX:SUN,planned_mw_2027,2026-09-01T00:00:00Z,12438.2,"TX: the largest kind planned to start in 2027, SUN (MW)",TX
+generator_pipeline_by_grid,eia860m_pipeline:UT:SUN,planned_mw_2027,2026-09-01T00:00:00Z,709.0,"UT: the largest kind planned to start in 2027, SUN (MW)",UT
+generator_pipeline_by_grid,eia860m_pipeline:VA:WND,planned_mw_2027,2026-09-01T00:00:00Z,2640.0,"VA: the largest kind planned to start in 2027, WND (MW)",VA
+generator_pipeline_by_grid,eia860m_pipeline:VT:SUN,planned_mw_2027,2026-09-01T00:00:00Z,2.0,"VT: the largest kind planned to start in 2027, SUN (MW)",VT
+generator_pipeline_by_grid,eia860m_pipeline:WA:SUN,planned_mw_2027,2026-09-01T00:00:00Z,400.0,"WA: the largest kind planned to start in 2027, SUN (MW)",WA
+generator_pipeline_by_grid,eia860m_pipeline:WI:SUN,planned_mw_2027,2026-09-01T00:00:00Z,911.4,"WI: the largest kind planned to start in 2027, SUN (MW)",WI
+generator_pipeline_by_grid,eia860m_pipeline:WV:MWH,planned_mw_2027,2026-09-01T00:00:00Z,150.0,"WV: the largest kind planned to start in 2027, MWH (MW)",WV
+generator_pipeline_by_grid,eia860m_pipeline:WY:SUN,planned_mw_2027,2026-09-01T00:00:00Z,365.0,"WY: the largest kind planned to start in 2027, SUN (MW)",WY
+generator_pipeline_by_grid,eia860m_pipeline:AK:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,0.0,AK: batteries planned to start in 2027 (MW),AK batteries
+generator_pipeline_by_grid,eia860m_pipeline:AK:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,9.6,AK: every kind planned to start in 2027 (MW),AK all
+generator_pipeline_by_grid,eia860m_pipeline:AL:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,0.0,AL: batteries planned to start in 2027 (MW),AL batteries
+generator_pipeline_by_grid,eia860m_pipeline:AL:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,590.8,AL: every kind planned to start in 2027 (MW),AL all
+generator_pipeline_by_grid,eia860m_pipeline:AR:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,0.0,AR: batteries planned to start in 2027 (MW),AR batteries
+generator_pipeline_by_grid,eia860m_pipeline:AR:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,1094.4,AR: every kind planned to start in 2027 (MW),AR all
+generator_pipeline_by_grid,eia860m_pipeline:AZ:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,2954.0,AZ: batteries planned to start in 2027 (MW),AZ batteries
+generator_pipeline_by_grid,eia860m_pipeline:AZ:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,6216.6,AZ: every kind planned to start in 2027 (MW),AZ all
+generator_pipeline_by_grid,eia860m_pipeline:CA:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,4215.3,CA: batteries planned to start in 2027 (MW),CA batteries
+generator_pipeline_by_grid,eia860m_pipeline:CA:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,7986.8,CA: every kind planned to start in 2027 (MW),CA all
+generator_pipeline_by_grid,eia860m_pipeline:CO:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,749.6,CO: batteries planned to start in 2027 (MW),CO batteries
+generator_pipeline_by_grid,eia860m_pipeline:CO:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,3553.4,CO: every kind planned to start in 2027 (MW),CO all
+generator_pipeline_by_grid,eia860m_pipeline:CT:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,295.0,CT: batteries planned to start in 2027 (MW),CT batteries
+generator_pipeline_by_grid,eia860m_pipeline:CT:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,384.0,CT: every kind planned to start in 2027 (MW),CT all
+generator_pipeline_by_grid,eia860m_pipeline:DE:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,12.5,DE: batteries planned to start in 2027 (MW),DE batteries
+generator_pipeline_by_grid,eia860m_pipeline:DE:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,78.0,DE: every kind planned to start in 2027 (MW),DE all
+generator_pipeline_by_grid,eia860m_pipeline:FL:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,120.0,FL: batteries planned to start in 2027 (MW),FL batteries
+generator_pipeline_by_grid,eia860m_pipeline:FL:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,1330.2,FL: every kind planned to start in 2027 (MW),FL all
+generator_pipeline_by_grid,eia860m_pipeline:GA:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,76.0,GA: batteries planned to start in 2027 (MW),GA batteries
+generator_pipeline_by_grid,eia860m_pipeline:GA:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,2432.4,GA: every kind planned to start in 2027 (MW),GA all
+generator_pipeline_by_grid,eia860m_pipeline:HI:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,30.0,HI: batteries planned to start in 2027 (MW),HI batteries
+generator_pipeline_by_grid,eia860m_pipeline:HI:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,74.1,HI: every kind planned to start in 2027 (MW),HI all
+generator_pipeline_by_grid,eia860m_pipeline:IA:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,0.0,IA: batteries planned to start in 2027 (MW),IA batteries
+generator_pipeline_by_grid,eia860m_pipeline:IA:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,135.0,IA: every kind planned to start in 2027 (MW),IA all
+generator_pipeline_by_grid,eia860m_pipeline:ID:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,100.0,ID: batteries planned to start in 2027 (MW),ID batteries
+generator_pipeline_by_grid,eia860m_pipeline:ID:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,753.0,ID: every kind planned to start in 2027 (MW),ID all
+generator_pipeline_by_grid,eia860m_pipeline:IL:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,10.5,IL: batteries planned to start in 2027 (MW),IL batteries
+generator_pipeline_by_grid,eia860m_pipeline:IL:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,1783.3,IL: every kind planned to start in 2027 (MW),IL all
+generator_pipeline_by_grid,eia860m_pipeline:IN:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,20.0,IN: batteries planned to start in 2027 (MW),IN batteries
+generator_pipeline_by_grid,eia860m_pipeline:IN:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,1944.8,IN: every kind planned to start in 2027 (MW),IN all
+generator_pipeline_by_grid,eia860m_pipeline:KS:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,0.0,KS: batteries planned to start in 2027 (MW),KS batteries
+generator_pipeline_by_grid,eia860m_pipeline:KS:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,521.6,KS: every kind planned to start in 2027 (MW),KS all
+generator_pipeline_by_grid,eia860m_pipeline:KY:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,125.0,KY: batteries planned to start in 2027 (MW),KY batteries
+generator_pipeline_by_grid,eia860m_pipeline:KY:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,1659.8,KY: every kind planned to start in 2027 (MW),KY all
+generator_pipeline_by_grid,eia860m_pipeline:LA:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,7.7,LA: batteries planned to start in 2027 (MW),LA batteries
+generator_pipeline_by_grid,eia860m_pipeline:LA:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,968.8,LA: every kind planned to start in 2027 (MW),LA all
+generator_pipeline_by_grid,eia860m_pipeline:MA:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,475.7,MA: batteries planned to start in 2027 (MW),MA batteries
+generator_pipeline_by_grid,eia860m_pipeline:MA:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,517.7,MA: every kind planned to start in 2027 (MW),MA all
+generator_pipeline_by_grid,eia860m_pipeline:MD:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,0.0,MD: batteries planned to start in 2027 (MW),MD batteries
+generator_pipeline_by_grid,eia860m_pipeline:MD:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,6.3,MD: every kind planned to start in 2027 (MW),MD all
+generator_pipeline_by_grid,eia860m_pipeline:ME:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,15.0,ME: batteries planned to start in 2027 (MW),ME batteries
+generator_pipeline_by_grid,eia860m_pipeline:ME:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,31.4,ME: every kind planned to start in 2027 (MW),ME all
+generator_pipeline_by_grid,eia860m_pipeline:MI:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,420.0,MI: batteries planned to start in 2027 (MW),MI batteries
+generator_pipeline_by_grid,eia860m_pipeline:MI:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,1532.6,MI: every kind planned to start in 2027 (MW),MI all
+generator_pipeline_by_grid,eia860m_pipeline:MN:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,816.5,MN: batteries planned to start in 2027 (MW),MN batteries
+generator_pipeline_by_grid,eia860m_pipeline:MN:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,1084.0,MN: every kind planned to start in 2027 (MW),MN all
+generator_pipeline_by_grid,eia860m_pipeline:MO:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,431.0,MO: batteries planned to start in 2027 (MW),MO batteries
+generator_pipeline_by_grid,eia860m_pipeline:MO:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,2570.1,MO: every kind planned to start in 2027 (MW),MO all
+generator_pipeline_by_grid,eia860m_pipeline:MS:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,225.0,MS: batteries planned to start in 2027 (MW),MS batteries
+generator_pipeline_by_grid,eia860m_pipeline:MS:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,745.8,MS: every kind planned to start in 2027 (MW),MS all
+generator_pipeline_by_grid,eia860m_pipeline:MT:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,250.0,MT: batteries planned to start in 2027 (MW),MT batteries
+generator_pipeline_by_grid,eia860m_pipeline:MT:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,450.0,MT: every kind planned to start in 2027 (MW),MT all
+generator_pipeline_by_grid,eia860m_pipeline:NC:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,273.0,NC: batteries planned to start in 2027 (MW),NC batteries
+generator_pipeline_by_grid,eia860m_pipeline:NC:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,1168.4,NC: every kind planned to start in 2027 (MW),NC all
+generator_pipeline_by_grid,eia860m_pipeline:ND:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,0.0,ND: batteries planned to start in 2027 (MW),ND batteries
+generator_pipeline_by_grid,eia860m_pipeline:ND:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,202.0,ND: every kind planned to start in 2027 (MW),ND all
+generator_pipeline_by_grid,eia860m_pipeline:NE:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,0.0,NE: batteries planned to start in 2027 (MW),NE batteries
+generator_pipeline_by_grid,eia860m_pipeline:NE:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,104.2,NE: every kind planned to start in 2027 (MW),NE all
+generator_pipeline_by_grid,eia860m_pipeline:NJ:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,49.8,NJ: batteries planned to start in 2027 (MW),NJ batteries
+generator_pipeline_by_grid,eia860m_pipeline:NJ:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,49.8,NJ: every kind planned to start in 2027 (MW),NJ all
+generator_pipeline_by_grid,eia860m_pipeline:NM:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,360.0,NM: batteries planned to start in 2027 (MW),NM batteries
+generator_pipeline_by_grid,eia860m_pipeline:NM:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,1231.6,NM: every kind planned to start in 2027 (MW),NM all
+generator_pipeline_by_grid,eia860m_pipeline:NV:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,1149.5,NV: batteries planned to start in 2027 (MW),NV batteries
+generator_pipeline_by_grid,eia860m_pipeline:NV:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,2718.0,NV: every kind planned to start in 2027 (MW),NV all
+generator_pipeline_by_grid,eia860m_pipeline:NY:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,106.7,NY: batteries planned to start in 2027 (MW),NY batteries
+generator_pipeline_by_grid,eia860m_pipeline:NY:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,3106.0,NY: every kind planned to start in 2027 (MW),NY all
+generator_pipeline_by_grid,eia860m_pipeline:OH:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,212.5,OH: batteries planned to start in 2027 (MW),OH batteries
+generator_pipeline_by_grid,eia860m_pipeline:OH:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,1959.0,OH: every kind planned to start in 2027 (MW),OH all
+generator_pipeline_by_grid,eia860m_pipeline:OK:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,150.0,OK: batteries planned to start in 2027 (MW),OK batteries
+generator_pipeline_by_grid,eia860m_pipeline:OK:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,1307.0,OK: every kind planned to start in 2027 (MW),OK all
+generator_pipeline_by_grid,eia860m_pipeline:OR:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,1652.0,OR: batteries planned to start in 2027 (MW),OR batteries
+generator_pipeline_by_grid,eia860m_pipeline:OR:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,3923.0,OR: every kind planned to start in 2027 (MW),OR all
+generator_pipeline_by_grid,eia860m_pipeline:PA:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,21.0,PA: batteries planned to start in 2027 (MW),PA batteries
+generator_pipeline_by_grid,eia860m_pipeline:PA:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,903.3,PA: every kind planned to start in 2027 (MW),PA all
+generator_pipeline_by_grid,eia860m_pipeline:PR:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,0.0,PR: batteries planned to start in 2027 (MW),PR batteries
+generator_pipeline_by_grid,eia860m_pipeline:PR:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,20.0,PR: every kind planned to start in 2027 (MW),PR all
+generator_pipeline_by_grid,eia860m_pipeline:SC:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,374.9,SC: batteries planned to start in 2027 (MW),SC batteries
+generator_pipeline_by_grid,eia860m_pipeline:SC:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,1125.1000000000001,SC: every kind planned to start in 2027 (MW),SC all
+generator_pipeline_by_grid,eia860m_pipeline:SD:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,0.0,SD: batteries planned to start in 2027 (MW),SD batteries
+generator_pipeline_by_grid,eia860m_pipeline:SD:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,99.0,SD: every kind planned to start in 2027 (MW),SD all
+generator_pipeline_by_grid,eia860m_pipeline:TN:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,0.0,TN: batteries planned to start in 2027 (MW),TN batteries
+generator_pipeline_by_grid,eia860m_pipeline:TN:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,2321.4,TN: every kind planned to start in 2027 (MW),TN all
+generator_pipeline_by_grid,eia860m_pipeline:TX:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,10162.3,TX: batteries planned to start in 2027 (MW),TX batteries
+generator_pipeline_by_grid,eia860m_pipeline:TX:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,27000.6,TX: every kind planned to start in 2027 (MW),TX all
+generator_pipeline_by_grid,eia860m_pipeline:UT:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,198.0,UT: batteries planned to start in 2027 (MW),UT batteries
+generator_pipeline_by_grid,eia860m_pipeline:UT:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,993.0,UT: every kind planned to start in 2027 (MW),UT all
+generator_pipeline_by_grid,eia860m_pipeline:VA:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,80.0,VA: batteries planned to start in 2027 (MW),VA batteries
+generator_pipeline_by_grid,eia860m_pipeline:VA:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,3370.3,VA: every kind planned to start in 2027 (MW),VA all
+generator_pipeline_by_grid,eia860m_pipeline:VT:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,0.0,VT: batteries planned to start in 2027 (MW),VT batteries
+generator_pipeline_by_grid,eia860m_pipeline:VT:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,2.0,VT: every kind planned to start in 2027 (MW),VT all
+generator_pipeline_by_grid,eia860m_pipeline:WA:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,260.0,WA: batteries planned to start in 2027 (MW),WA batteries
+generator_pipeline_by_grid,eia860m_pipeline:WA:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,660.0,WA: every kind planned to start in 2027 (MW),WA all
+generator_pipeline_by_grid,eia860m_pipeline:WI:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,99.0,WI: batteries planned to start in 2027 (MW),WI batteries
+generator_pipeline_by_grid,eia860m_pipeline:WI:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,1077.6,WI: every kind planned to start in 2027 (MW),WI all
+generator_pipeline_by_grid,eia860m_pipeline:WV:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,150.0,WV: batteries planned to start in 2027 (MW),WV batteries
+generator_pipeline_by_grid,eia860m_pipeline:WV:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,158.4,WV: every kind planned to start in 2027 (MW),WV all
+generator_pipeline_by_grid,eia860m_pipeline:WY:MWH,planned_mw_2027_batteries,2026-09-01T00:00:00Z,200.0,WY: batteries planned to start in 2027 (MW),WY batteries
+generator_pipeline_by_grid,eia860m_pipeline:WY:ALL,planned_mw_2027_all,2026-09-01T00:00:00Z,565.0,WY: every kind planned to start in 2027 (MW),WY all

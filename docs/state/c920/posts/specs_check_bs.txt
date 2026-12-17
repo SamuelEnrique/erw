@@ -1,0 +1,96 @@
+ok   homeprice: US on the year 2025-01 as route 1: said 3.3095392602206397, figure 3.3095392602206397
+ok   homeprice: US on the year 2025-02 as route 1: said 1.8633540372670732, figure 1.8633540372670732
+ok   homeprice: US on the year 2025-03 as route 1: said 2.159568086382735, figure 2.159568086382735
+ok   homeprice: US on the year 2025-04 as route 1: said 2.016607354685651, figure 2.016607354685651
+ok   homeprice: US on the year 2025-05 as route 1: said 5.670731707317089, figure 5.670731707317089
+ok   homeprice: US on the year 2025-06 as route 1: said 6.4713064713064705, figure 6.4713064713064705
+ok   homeprice: US on the year 2025-07 as route 1: said 4.632972322503015, figure 4.632972322503015
+ok   homeprice: US on the year 2025-08 as route 1: said 5.843373493975901, figure 5.843373493975901
+ok   homeprice: US on the year 2025-09 as route 1: said 7.312722948870398, figure 7.312722948870398
+ok   homeprice: US on the year 2025-10 as route 1: said 5.0321825629022765, figure 5.0321825629022765
+ok   homeprice: US on the year 2025-11 as route 1: said 5.459940652818984, figure 5.459940652818984
+ok   homeprice: US on the year 2025-12 as route 1: said 5.16287645974185, figure 5.16287645974185
+ok   homeprice: US on the year 2026-01 as route 1: said 9.610552763819102, figure 9.610552763819102
+ok   homeprice: US on the year 2026-02 as route 1: said 7.621951219512191, figure 7.621951219512191
+ok   homeprice: US on the year 2026-03 as route 1: said 9.219025249559598, figure 9.219025249559598
+ok   homeprice: US on the year 2026-04 as route 1: said 9.651162790697665, figure 9.651162790697665
+ok   homeprice: US on the year 2026-05 as route 1: said 6.405077899596079, figure 6.405077899596079
+ok   homeprice: US on the year 2026-06 as route 1: said 5.2178899082568675, figure 5.2178899082568675
+ok   homeprice: US on the year 2026-07 as route 1: said 5.290396779758466, figure 5.290396779758466
+ok   homeprice: US on the year 2026-08 as route 1: said 3.3579965850882187, figure 3.3579965850882187
+ok   homeprice: US on the year 2026-09 as route 1: said 0.6648199445983272, figure 0.6648199445983272
+ok   homeprice: AK twelve months as route 1: said 4.844433025172901, figure 4.844433025172901
+ok   homeprice: AL twelve months as route 1: said 3.5399012509156114, figure 3.5399012509156114
+ok   homeprice: AR twelve months as route 1: said 7.137683653913096, figure 7.137683653913096
+ok   homeprice: AZ twelve months as route 1: said 1.1987391985504248, figure 1.1987391985504248
+ok   homeprice: CA twelve months as route 1: said 3.3050621130053637, figure 3.3050621130053637
+ok   homeprice: CT twelve months as route 1: said -9.164089447451474, figure -9.164089447451474
+ok   homeprice: DC twelve months as route 1: said 18.16461353602532, figure 18.16461353602532
+ok   homeprice: DE twelve months as route 1: said 5.857161489929341, figure 5.857161489929341
+ok   homeprice: FL twelve months as route 1: said 2.570926427838338, figure 2.570926427838338
+ok   homeprice: GA twelve months as route 1: said 4.074589629422509, figure 4.074589629422509
+ok   homeprice: HI twelve months as route 1: said 11.074405296645251, figure 11.074405296645251
+ok   homeprice: IA twelve months as route 1: said 4.796485779125503, figure 4.796485779125503
+ok   homeprice: ID twelve months as route 1: said 10.81847346149425, figure 10.81847346149425
+ok   homeprice: IL twelve months as route 1: said 9.052990035597075, figure 9.052990035597075
+ok   homeprice: IN twelve months as route 1: said 7.725774450485012, figure 7.725774450485012
+ok   homeprice: KS twelve months as route 1: said 6.182903781843674, figure 6.182903781843674
+ok   homeprice: KY twelve months as route 1: said 6.226027978632098, figure 6.226027978632098
+ok   homeprice: LA twelve months as route 1: said 5.884062463467177, figure 5.884062463467177
+ok   homeprice: MA twelve months as route 1: said 0.7115133521439665, figure 0.7115133521439665
+ok   homeprice: MD twelve months as route 1: said 11.713851792530194, figure 11.713851792530194
+ok   homeprice: ME twelve months as route 1: said 10.166772898001275, figure 10.166772898001275
+ok   homeprice: MI twelve months as route 1: said 8.29745587801769, figure 8.29745587801769
+ok   homeprice: MN twelve months as route 1: said 4.037771280611668, figure 4.037771280611668
+ok   homeprice: MO twelve months as route 1: said 6.000919864031706, figure 6.000919864031706
+ok   homeprice: MS twelve months as route 1: said 7.468089179194393, figure 7.468089179194393
+ok   homeprice: MT twelve months as route 1: said 9.3336218592726, figure 9.3336218592726
+ok   homeprice: NC twelve months as route 1: said 5.677924128698231, figure 5.677924128698231
+ok   homeprice: ND twelve months as route 1: said 6.488081978416149, figure 6.488081978416149
+ok   homeprice: NE twelve months as route 1: said 7.179543703462743, figure 7.179543703462743
+ok   homeprice: NH twelve months as route 1: said 13.300208403060921, figure 13.300208403060921
+ok   homeprice: NJ twelve months as route 1: said 9.208024435968266, figure 9.208024435968266
+ok   homeprice: NV twelve months as route 1: said -0.18546754903802087, figure -0.18546754903802087
+ok   homeprice: NY twelve months as route 1: said 10.815331562181619, figure 10.815331562181619
+ok   homeprice: OH twelve months as route 1: said 11.50856994300029, figure 11.50856994300029
+ok   homeprice: OK twelve months as route 1: said 6.092681023262392, figure 6.092681023262392
+ok   homeprice: OR twelve months as route 1: said 1.722251317828638, figure 1.722251317828638
+ok   homeprice: PA twelve months as route 1: said 11.896248345075922, figure 11.896248345075922
+ok   homeprice: RI twelve months as route 1: said 1.6398673961657062, figure 1.6398673961657062
+ok   homeprice: SC twelve months as route 1: said 5.732075796847735, figure 5.732075796847735
+ok   homeprice: SD twelve months as route 1: said 8.710595659417763, figure 8.710595659417763
+ok   homeprice: TN twelve months as route 1: said 3.005681515005909, figure 3.005681515005909
+ok   homeprice: TX twelve months as route 1: said 4.43266849390338, figure 4.43266849390338
+ok   homeprice: UT twelve months as route 1: said 2.7570937321056865, figure 2.7570937321056865
+ok   homeprice: VA twelve months as route 1: said 11.426991395366247, figure 11.426991395366247
+ok   homeprice: VT twelve months as route 1: said 5.9123017637137565, figure 5.9123017637137565
+ok   homeprice: WA twelve months as route 1: said 11.659411862976654, figure 11.659411862976654
+ok   homeprice: WI twelve months as route 1: said 6.069903259902021, figure 6.069903259902021
+ok   homeprice: WV twelve months as route 1: said 0.947949185277519, figure 0.947949185277519
+ok   homeprice: WY twelve months as route 1: said 7.024837465632738, figure 7.024837465632738
+ok   homeprice: the 11 at a tenth or more over twelve months as route 1: said 'DC HI ID MD ME NH NY OH PA VA WA', figure 'DC HI ID MD ME NH NY OH PA VA WA'
+ok   homeprice: said: on the year +9.6 (Jan 2026) +7.6 +9.2 +9.7 +6.4 +5.2 +5.3 +3.4 +0.7 (Sep); 2025 from +1.9 to +7.3; states up a tenth 20 20 20 18 12 9 14 10 4; twelve months +5.9 (+4.3 the year before), 10 states and DC, 2 fell (CT NV), CO NM missing; Ohio 19.09 against 17.53 and +11.5 over twelve months: said ([9.6, 7.6, 9.2, 9.7, 6.4, 5.2, 5.3, 3.4, 0.7], 1.9, 7.3, [20, 20, 20, 18, 12, 9, 14, 10, 4], 5.9, 4.3, 11, True, 'CT NV', 'CO NM', 19.09, 17.53, 11.5), figure ([9.6, 7.6, 9.2, 9.7, 6.4, 5.2, 5.3, 3.4, 0.7], 1.9, 7.3, [20, 20, 20, 18, 12, 9, 14, 10, 4], 5.9, 4.3, 11, True, 'CT NV', 'CO NM', 19.09, 17.53, 11.5)
+note homeprice maps: three measures proposed: (1) the change over the twelve months October 2025 to September 2026 against the twelve before; (2) September 2026 against September 2025; (3) the cents a kilowatt-hour in the twelve months. (1) and (2) are drawn: (1) is the finding, (2) shows how one month misleads; (3) is a level, Y64's. Tiles stop at 0 and at 15%; below 0: NV, CT (twelve months), AZ, CA, CT, FL, NV, OR, TN, UT, WY (September); grey: CO, NM.
+ok   winter: large held 2019 as route 1: said 21, figure 21
+ok   winter: the large with a busier winter 2019 as route 1: said 'BPAT TVA', figure 'BPAT TVA'
+ok   winter: the lower 48 2019 as route 1: said -14.189977014554259, figure -14.189977014554255
+ok   winter: large held 2020 as route 1: said 21, figure 21
+ok   winter: the large with a busier winter 2020 as route 1: said 'BPAT ERCO LGEE MISO SWPP TVA', figure 'BPAT ERCO LGEE MISO SWPP TVA'
+ok   winter: the lower 48 2020 as route 1: said -7.886292936146958, figure -7.886292936146965
+ok   winter: large held 2021 as route 1: said 20, figure 20
+ok   winter: the large with a busier winter 2021 as route 1: said 'BPAT CPLE DUK ERCO FPC TVA', figure 'BPAT CPLE DUK ERCO FPC TVA'
+ok   winter: the lower 48 2021 as route 1: said -8.214504639709148, figure -8.21450463970914
+ok   winter: large held 2022 as route 1: said 20, figure 20
+ok   winter: the large with a busier winter 2022 as route 1: said 'BPAT CPLE DUK ERCO FPC LGEE PJM SOCO TVA', figure 'BPAT CPLE DUK ERCO FPC LGEE PJM SOCO TVA'
+ok   winter: the lower 48 2022 as route 1: said -5.228899412378439, figure -5.228899412378429
+ok   winter: large held 2023 as route 1: said 21, figure 21
+ok   winter: the large with a busier winter 2023 as route 1: said 'BPAT CPLE DUK ERCO LGEE PJM SOCO SWPP TVA WACM', figure 'BPAT CPLE DUK ERCO LGEE PJM SOCO SWPP TVA WACM'
+ok   winter: the lower 48 2023 as route 1: said -3.288386783860517, figure -3.2883867838605196
+ok   winter: large held 2024 as route 1: said 21, figure 21
+ok   winter: the large with a busier winter 2024 as route 1: said 'BPAT CPLE DUK ERCO FPC LGEE MISO PJM SOCO TVA', figure 'BPAT CPLE DUK ERCO FPC LGEE MISO PJM SOCO TVA'
+ok   winter: the lower 48 2024 as route 1: said 2.0419314390256034, figure 2.0419314390256016
+ok   winter: large held 2025 as route 1: said 20, figure 20
+ok   winter: the large with a busier winter 2025 as route 1: said 'BPAT CPLE DUK ERCO FPC LGEE SOCO TVA', figure 'BPAT CPLE DUK ERCO FPC LGEE SOCO TVA'
+ok   winter: the lower 48 2025 as route 1: said -5.537079852756975, figure -5.537079852756966
+ok   winter: said: large 2 6 6 9 10 10 8 of 21 21 20 20 21 21 20; all operators 17 23 17 28 24 27 23; the lower 48 -14.2 -7.9 -8.2 -5.2 -3.3 +2.0 -5.5; 2025-26 the eight named: said ([2, 6, 6, 9, 10, 10, 8], [21, 21, 20, 20, 21, 21, 20], [17, 23, 17, 28, 24, 27, 23], [-14.2, -7.9, -8.2, -5.2, -3.3, 2.0, -5.5], ['BPAT', 'CPLE', 'DUK', 'ERCO', 'FPC', 'LGEE', 'SOCO', 'TVA']), figure ([2, 6, 6, 9, 10, 10, 8], [21, 21, 20, 20, 21, 21, 20], [17, 23, 17, 28, 24, 27, 23], [-14.2, -7.9, -8.2, -5.2, -3.3, 2.0, -5.5], ['BPAT', 'CPLE', 'DUK', 'ERCO', 'FPC', 'LGEE', 'SOCO', 'TVA'])
+ok   winter: the notes 85.8, 102.0, 94.5: said [85.8, 102.0, 94.5], figure [85.8, 102.0, 94.5]

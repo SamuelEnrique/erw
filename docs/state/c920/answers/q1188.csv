@@ -1,0 +1,51 @@
+# Chain 920, q1188: How many new homes were permitted in America in 2025, against 2015, and what share were in buildings of five homes or more?
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
+# Careful: The Census Bureau's Building Permits Survey, new housing units authorized by permits, the Bureau's estimates (with imputation), the 50 states and DC; by structure type: one unit, two, three or four, and five or more. A permit is not a start or a completion.
+# census_bps_state_annual: Retrieved: 20261024T002021Z (UTC) by warehouse/connectors/census_bps.py; the latest file retrieved 2026-10-23T23:55:56Z
+# census_bps_state_annual: Source: census:bps_state_annual U.S. Census Bureau, Building Permits Survey, annual state files, https://www2.census.gov/econ/bps/State/
+# census_bps_state_annual: File holds 6732 rows, one snapshot; the previous file held 6984 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+census_bps_state_annual,census_bps:us,units_1_unit,2015-01-01T00:00:00Z,695998.0,"housing units permitted, the states and DC summed",1_unit 2015
+census_bps_state_annual,census_bps:us,units_1_unit,2016-01-01T00:00:00Z,750796.0,"housing units permitted, the states and DC summed",1_unit 2016
+census_bps_state_annual,census_bps:us,units_1_unit,2017-01-01T00:00:00Z,819976.0,"housing units permitted, the states and DC summed",1_unit 2017
+census_bps_state_annual,census_bps:us,units_1_unit,2018-01-01T00:00:00Z,855332.0,"housing units permitted, the states and DC summed",1_unit 2018
+census_bps_state_annual,census_bps:us,units_1_unit,2019-01-01T00:00:00Z,862084.0,"housing units permitted, the states and DC summed",1_unit 2019
+census_bps_state_annual,census_bps:us,units_1_unit,2020-01-01T00:00:00Z,979360.0,"housing units permitted, the states and DC summed",1_unit 2020
+census_bps_state_annual,census_bps:us,units_1_unit,2021-01-01T00:00:00Z,1115360.0,"housing units permitted, the states and DC summed",1_unit 2021
+census_bps_state_annual,census_bps:us,units_1_unit,2022-01-01T00:00:00Z,973851.0,"housing units permitted, the states and DC summed",1_unit 2022
+census_bps_state_annual,census_bps:us,units_1_unit,2023-01-01T00:00:00Z,919973.0,"housing units permitted, the states and DC summed",1_unit 2023
+census_bps_state_annual,census_bps:us,units_1_unit,2024-01-01T00:00:00Z,981911.0,"housing units permitted, the states and DC summed",1_unit 2024
+census_bps_state_annual,census_bps:us,units_1_unit,2025-01-01T00:00:00Z,911903.0,"housing units permitted, the states and DC summed",1_unit 2025
+census_bps_state_annual,census_bps:us,units_2_units,2015-01-01T00:00:00Z,16982.0,"housing units permitted, the states and DC summed",2_units 2015
+census_bps_state_annual,census_bps:us,units_2_units,2016-01-01T00:00:00Z,18822.0,"housing units permitted, the states and DC summed",2_units 2016
+census_bps_state_annual,census_bps:us,units_2_units,2017-01-01T00:00:00Z,19106.0,"housing units permitted, the states and DC summed",2_units 2017
+census_bps_state_annual,census_bps:us,units_2_units,2018-01-01T00:00:00Z,22194.0,"housing units permitted, the states and DC summed",2_units 2018
+census_bps_state_annual,census_bps:us,units_2_units,2019-01-01T00:00:00Z,23864.0,"housing units permitted, the states and DC summed",2_units 2019
+census_bps_state_annual,census_bps:us,units_2_units,2020-01-01T00:00:00Z,28324.0,"housing units permitted, the states and DC summed",2_units 2020
+census_bps_state_annual,census_bps:us,units_2_units,2021-01-01T00:00:00Z,31760.0,"housing units permitted, the states and DC summed",2_units 2021
+census_bps_state_annual,census_bps:us,units_2_units,2022-01-01T00:00:00Z,31920.0,"housing units permitted, the states and DC summed",2_units 2022
+census_bps_state_annual,census_bps:us,units_2_units,2023-01-01T00:00:00Z,34224.0,"housing units permitted, the states and DC summed",2_units 2023
+census_bps_state_annual,census_bps:us,units_2_units,2024-01-01T00:00:00Z,34568.0,"housing units permitted, the states and DC summed",2_units 2024
+census_bps_state_annual,census_bps:us,units_2_units,2025-01-01T00:00:00Z,36748.0,"housing units permitted, the states and DC summed",2_units 2025
+census_bps_state_annual,census_bps:us,units_3_4_units,2015-01-01T00:00:00Z,15095.0,"housing units permitted, the states and DC summed",3_4_units 2015
+census_bps_state_annual,census_bps:us,units_3_4_units,2016-01-01T00:00:00Z,15960.0,"housing units permitted, the states and DC summed",3_4_units 2016
+census_bps_state_annual,census_bps:us,units_3_4_units,2017-01-01T00:00:00Z,18089.0,"housing units permitted, the states and DC summed",3_4_units 2017
+census_bps_state_annual,census_bps:us,units_3_4_units,2018-01-01T00:00:00Z,17502.0,"housing units permitted, the states and DC summed",3_4_units 2018
+census_bps_state_annual,census_bps:us,units_3_4_units,2019-01-01T00:00:00Z,18729.0,"housing units permitted, the states and DC summed",3_4_units 2019
+census_bps_state_annual,census_bps:us,units_3_4_units,2020-01-01T00:00:00Z,18918.0,"housing units permitted, the states and DC summed",3_4_units 2020
+census_bps_state_annual,census_bps:us,units_3_4_units,2021-01-01T00:00:00Z,21093.0,"housing units permitted, the states and DC summed",3_4_units 2021
+census_bps_state_annual,census_bps:us,units_3_4_units,2022-01-01T00:00:00Z,23295.0,"housing units permitted, the states and DC summed",3_4_units 2022
+census_bps_state_annual,census_bps:us,units_3_4_units,2023-01-01T00:00:00Z,20492.0,"housing units permitted, the states and DC summed",3_4_units 2023
+census_bps_state_annual,census_bps:us,units_3_4_units,2024-01-01T00:00:00Z,19900.0,"housing units permitted, the states and DC summed",3_4_units 2024
+census_bps_state_annual,census_bps:us,units_3_4_units,2025-01-01T00:00:00Z,18993.0,"housing units permitted, the states and DC summed",3_4_units 2025
+census_bps_state_annual,census_bps:us,units_5_plus_units,2015-01-01T00:00:00Z,454507.0,"housing units permitted, the states and DC summed",5_plus_units 2015
+census_bps_state_annual,census_bps:us,units_5_plus_units,2016-01-01T00:00:00Z,421064.0,"housing units permitted, the states and DC summed",5_plus_units 2016
+census_bps_state_annual,census_bps:us,units_5_plus_units,2017-01-01T00:00:00Z,424806.0,"housing units permitted, the states and DC summed",5_plus_units 2017
+census_bps_state_annual,census_bps:us,units_5_plus_units,2018-01-01T00:00:00Z,433799.0,"housing units permitted, the states and DC summed",5_plus_units 2018
+census_bps_state_annual,census_bps:us,units_5_plus_units,2019-01-01T00:00:00Z,481371.0,"housing units permitted, the states and DC summed",5_plus_units 2019
+census_bps_state_annual,census_bps:us,units_5_plus_units,2020-01-01T00:00:00Z,444539.0,"housing units permitted, the states and DC summed",5_plus_units 2020
+census_bps_state_annual,census_bps:us,units_5_plus_units,2021-01-01T00:00:00Z,568769.0,"housing units permitted, the states and DC summed",5_plus_units 2021
+census_bps_state_annual,census_bps:us,units_5_plus_units,2022-01-01T00:00:00Z,651302.0,"housing units permitted, the states and DC summed",5_plus_units 2022
+census_bps_state_annual,census_bps:us,units_5_plus_units,2023-01-01T00:00:00Z,536413.0,"housing units permitted, the states and DC summed",5_plus_units 2023
+census_bps_state_annual,census_bps:us,units_5_plus_units,2024-01-01T00:00:00Z,441621.0,"housing units permitted, the states and DC summed",5_plus_units 2024
+census_bps_state_annual,census_bps:us,units_5_plus_units,2025-01-01T00:00:00Z,463972.0,"housing units permitted, the states and DC summed",5_plus_units 2025

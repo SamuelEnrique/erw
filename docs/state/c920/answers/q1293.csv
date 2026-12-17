@@ -1,0 +1,31 @@
+# Chain 920, q1293: How much natural gas did the US take from Canada by pipeline from January to September 2026, against what it sent to Canada, and against the same months of 2019?
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T04:03:25Z
+# Careful: EIA's US natural gas pipeline imports from Canada and exports to Canada, million cubic feet, January to September; 2026's months are preliminary. Much of what crosses comes back the other way at another point, so the net is the measure of what Canada supplies.
+# eia_gas_trade_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows
+# eia_gas_trade_monthly: Retrieved: 20261205T152804Z (UTC) by warehouse/connectors/eia_supply.py
+# eia_gas_trade_monthly: Source: eia:natural-gas/move/poe2:supply EIA, U.S. Natural Gas Exports and Re-Exports by Point of Exit, https://www.eia.gov/dnav/ng/ng_move_poe2_a_EPG0_ENP_Mmcf_m.htm
+table,entity,variable,ts_utc,value,role,label
+eia_gas_trade_monthly,eia:N9102CN2,imports_jan_sep,2015-01-01T00:00:00Z,1975683.0,"US natural gas pipeline imports from Canada, January to September (MMcf)",imports_jan_sep 2015
+eia_gas_trade_monthly,eia:N9102CN2,imports_jan_sep,2016-01-01T00:00:00Z,2197555.0,"US natural gas pipeline imports from Canada, January to September (MMcf)",imports_jan_sep 2016
+eia_gas_trade_monthly,eia:N9102CN2,imports_jan_sep,2017-01-01T00:00:00Z,2217836.0,"US natural gas pipeline imports from Canada, January to September (MMcf)",imports_jan_sep 2017
+eia_gas_trade_monthly,eia:N9102CN2,imports_jan_sep,2018-01-01T00:00:00Z,2147913.0,"US natural gas pipeline imports from Canada, January to September (MMcf)",imports_jan_sep 2018
+eia_gas_trade_monthly,eia:N9102CN2,imports_jan_sep,2019-01-01T00:00:00Z,2016222.0,"US natural gas pipeline imports from Canada, January to September (MMcf)",imports_jan_sep 2019
+eia_gas_trade_monthly,eia:N9102CN2,imports_jan_sep,2020-01-01T00:00:00Z,1831072.0,"US natural gas pipeline imports from Canada, January to September (MMcf)",imports_jan_sep 2020
+eia_gas_trade_monthly,eia:N9102CN2,imports_jan_sep,2021-01-01T00:00:00Z,2064843.0,"US natural gas pipeline imports from Canada, January to September (MMcf)",imports_jan_sep 2021
+eia_gas_trade_monthly,eia:N9102CN2,imports_jan_sep,2022-01-01T00:00:00Z,2223677.0,"US natural gas pipeline imports from Canada, January to September (MMcf)",imports_jan_sep 2022
+eia_gas_trade_monthly,eia:N9102CN2,imports_jan_sep,2023-01-01T00:00:00Z,2155766.0,"US natural gas pipeline imports from Canada, January to September (MMcf)",imports_jan_sep 2023
+eia_gas_trade_monthly,eia:N9102CN2,imports_jan_sep,2024-01-01T00:00:00Z,2296093.0,"US natural gas pipeline imports from Canada, January to September (MMcf)",imports_jan_sep 2024
+eia_gas_trade_monthly,eia:N9102CN2,imports_jan_sep,2025-01-01T00:00:00Z,2331894.0,"US natural gas pipeline imports from Canada, January to September (MMcf)",imports_jan_sep 2025
+eia_gas_trade_monthly,eia:N9102CN2,imports_jan_sep,2026-01-01T00:00:00Z,2205665.0,"US natural gas pipeline imports from Canada, January to September (MMcf)",imports_jan_sep 2026
+eia_gas_trade_monthly,eia:N9132CN2,exports_jan_sep,2015-01-01T00:00:00Z,523353.0,"US natural gas pipeline exports to Canada, January to September (MMcf)",exports_jan_sep 2015
+eia_gas_trade_monthly,eia:N9132CN2,exports_jan_sep,2016-01-01T00:00:00Z,555899.0,"US natural gas pipeline exports to Canada, January to September (MMcf)",exports_jan_sep 2016
+eia_gas_trade_monthly,eia:N9132CN2,exports_jan_sep,2017-01-01T00:00:00Z,693456.0,"US natural gas pipeline exports to Canada, January to September (MMcf)",exports_jan_sep 2017
+eia_gas_trade_monthly,eia:N9132CN2,exports_jan_sep,2018-01-01T00:00:00Z,581368.0,"US natural gas pipeline exports to Canada, January to September (MMcf)",exports_jan_sep 2018
+eia_gas_trade_monthly,eia:N9132CN2,exports_jan_sep,2019-01-01T00:00:00Z,693824.0,"US natural gas pipeline exports to Canada, January to September (MMcf)",exports_jan_sep 2019
+eia_gas_trade_monthly,eia:N9132CN2,exports_jan_sep,2020-01-01T00:00:00Z,665024.0,"US natural gas pipeline exports to Canada, January to September (MMcf)",exports_jan_sep 2020
+eia_gas_trade_monthly,eia:N9132CN2,exports_jan_sep,2021-01-01T00:00:00Z,680955.0,"US natural gas pipeline exports to Canada, January to September (MMcf)",exports_jan_sep 2021
+eia_gas_trade_monthly,eia:N9132CN2,exports_jan_sep,2022-01-01T00:00:00Z,697995.0,"US natural gas pipeline exports to Canada, January to September (MMcf)",exports_jan_sep 2022
+eia_gas_trade_monthly,eia:N9132CN2,exports_jan_sep,2023-01-01T00:00:00Z,757841.0,"US natural gas pipeline exports to Canada, January to September (MMcf)",exports_jan_sep 2023
+eia_gas_trade_monthly,eia:N9132CN2,exports_jan_sep,2024-01-01T00:00:00Z,729184.0,"US natural gas pipeline exports to Canada, January to September (MMcf)",exports_jan_sep 2024
+eia_gas_trade_monthly,eia:N9132CN2,exports_jan_sep,2025-01-01T00:00:00Z,737188.0,"US natural gas pipeline exports to Canada, January to September (MMcf)",exports_jan_sep 2025
+eia_gas_trade_monthly,eia:N9132CN2,exports_jan_sep,2026-01-01T00:00:00Z,825008.0,"US natural gas pipeline exports to Canada, January to September (MMcf)",exports_jan_sep 2026

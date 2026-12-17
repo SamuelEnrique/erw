@@ -1,0 +1,151 @@
+# Chain 920, q1372: In how many of the 48 contiguous states did homes need more cooling from 1 January to 21 October 2026 than in the same days of 2025?
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:40:03Z
+# Careful: NOAA Climate Prediction Center's population-weighted cooling degree days by state (each day's mean temperature above 65 degrees F, summed), 1 January to 21 October, the newest day held; 29 February 2024 left out so each year counts 294 days; the 48 contiguous states.
+# noaa_cpc_degree_days_daily: Retrieved: 20261023T163023Z (UTC) by warehouse/connectors/noaa_cpc_degree_days.py; the latest file retrieved 2026-10-23T15:22:04Z
+# noaa_cpc_degree_days_daily: Source: noaa:cpc_degree_days NOAA Climate Prediction Center, Degree Days Statistics, https://ftp.cpc.ncep.noaa.gov/htdocs/degree_days/weighted/daily_data/
+# noaa_cpc_degree_days_daily: File holds 118900 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+noaa_cpc_degree_days_daily,cpc_dd:AL,cdd_jan1_oct21,2024-01-01T00:00:00Z,2044.0,"Alabama: cooling degree days, 1 January to 21 October 2024",AL 2024
+noaa_cpc_degree_days_daily,cpc_dd:AL,cdd_jan1_oct21,2025-01-01T00:00:00Z,1986.0,"Alabama: cooling degree days, 1 January to 21 October 2025",AL 2025
+noaa_cpc_degree_days_daily,cpc_dd:AL,cdd_jan1_oct21,2026-01-01T00:00:00Z,2264.0,"Alabama: cooling degree days, 1 January to 21 October 2026",AL 2026
+noaa_cpc_degree_days_daily,cpc_dd:AR,cdd_jan1_oct21,2024-01-01T00:00:00Z,1892.0,"Arkansas: cooling degree days, 1 January to 21 October 2024",AR 2024
+noaa_cpc_degree_days_daily,cpc_dd:AR,cdd_jan1_oct21,2025-01-01T00:00:00Z,1943.0,"Arkansas: cooling degree days, 1 January to 21 October 2025",AR 2025
+noaa_cpc_degree_days_daily,cpc_dd:AR,cdd_jan1_oct21,2026-01-01T00:00:00Z,2385.0,"Arkansas: cooling degree days, 1 January to 21 October 2026",AR 2026
+noaa_cpc_degree_days_daily,cpc_dd:AZ,cdd_jan1_oct21,2024-01-01T00:00:00Z,2739.0,"Arizona: cooling degree days, 1 January to 21 October 2024",AZ 2024
+noaa_cpc_degree_days_daily,cpc_dd:AZ,cdd_jan1_oct21,2025-01-01T00:00:00Z,2464.0,"Arizona: cooling degree days, 1 January to 21 October 2025",AZ 2025
+noaa_cpc_degree_days_daily,cpc_dd:AZ,cdd_jan1_oct21,2026-01-01T00:00:00Z,2711.0,"Arizona: cooling degree days, 1 January to 21 October 2026",AZ 2026
+noaa_cpc_degree_days_daily,cpc_dd:CA,cdd_jan1_oct21,2024-01-01T00:00:00Z,1069.0,"California: cooling degree days, 1 January to 21 October 2024",CA 2024
+noaa_cpc_degree_days_daily,cpc_dd:CA,cdd_jan1_oct21,2025-01-01T00:00:00Z,798.0,"California: cooling degree days, 1 January to 21 October 2025",CA 2025
+noaa_cpc_degree_days_daily,cpc_dd:CA,cdd_jan1_oct21,2026-01-01T00:00:00Z,1070.0,"California: cooling degree days, 1 January to 21 October 2026",CA 2026
+noaa_cpc_degree_days_daily,cpc_dd:CO,cdd_jan1_oct21,2024-01-01T00:00:00Z,404.0,"Colorado: cooling degree days, 1 January to 21 October 2024",CO 2024
+noaa_cpc_degree_days_daily,cpc_dd:CO,cdd_jan1_oct21,2025-01-01T00:00:00Z,342.0,"Colorado: cooling degree days, 1 January to 21 October 2025",CO 2025
+noaa_cpc_degree_days_daily,cpc_dd:CO,cdd_jan1_oct21,2026-01-01T00:00:00Z,587.0,"Colorado: cooling degree days, 1 January to 21 October 2026",CO 2026
+noaa_cpc_degree_days_daily,cpc_dd:CT,cdd_jan1_oct21,2024-01-01T00:00:00Z,701.0,"Connecticut: cooling degree days, 1 January to 21 October 2024",CT 2024
+noaa_cpc_degree_days_daily,cpc_dd:CT,cdd_jan1_oct21,2025-01-01T00:00:00Z,689.0,"Connecticut: cooling degree days, 1 January to 21 October 2025",CT 2025
+noaa_cpc_degree_days_daily,cpc_dd:CT,cdd_jan1_oct21,2026-01-01T00:00:00Z,661.0,"Connecticut: cooling degree days, 1 January to 21 October 2026",CT 2026
+noaa_cpc_degree_days_daily,cpc_dd:DE,cdd_jan1_oct21,2024-01-01T00:00:00Z,1220.0,"Delaware: cooling degree days, 1 January to 21 October 2024",DE 2024
+noaa_cpc_degree_days_daily,cpc_dd:DE,cdd_jan1_oct21,2025-01-01T00:00:00Z,1117.0,"Delaware: cooling degree days, 1 January to 21 October 2025",DE 2025
+noaa_cpc_degree_days_daily,cpc_dd:DE,cdd_jan1_oct21,2026-01-01T00:00:00Z,1291.0,"Delaware: cooling degree days, 1 January to 21 October 2026",DE 2026
+noaa_cpc_degree_days_daily,cpc_dd:FL,cdd_jan1_oct21,2024-01-01T00:00:00Z,2887.0,"Florida: cooling degree days, 1 January to 21 October 2024",FL 2024
+noaa_cpc_degree_days_daily,cpc_dd:FL,cdd_jan1_oct21,2025-01-01T00:00:00Z,2818.0,"Florida: cooling degree days, 1 January to 21 October 2025",FL 2025
+noaa_cpc_degree_days_daily,cpc_dd:FL,cdd_jan1_oct21,2026-01-01T00:00:00Z,2948.0,"Florida: cooling degree days, 1 January to 21 October 2026",FL 2026
+noaa_cpc_degree_days_daily,cpc_dd:GA,cdd_jan1_oct21,2024-01-01T00:00:00Z,1904.0,"Georgia: cooling degree days, 1 January to 21 October 2024",GA 2024
+noaa_cpc_degree_days_daily,cpc_dd:GA,cdd_jan1_oct21,2025-01-01T00:00:00Z,1830.0,"Georgia: cooling degree days, 1 January to 21 October 2025",GA 2025
+noaa_cpc_degree_days_daily,cpc_dd:GA,cdd_jan1_oct21,2026-01-01T00:00:00Z,2092.0,"Georgia: cooling degree days, 1 January to 21 October 2026",GA 2026
+noaa_cpc_degree_days_daily,cpc_dd:IA,cdd_jan1_oct21,2024-01-01T00:00:00Z,766.0,"Iowa: cooling degree days, 1 January to 21 October 2024",IA 2024
+noaa_cpc_degree_days_daily,cpc_dd:IA,cdd_jan1_oct21,2025-01-01T00:00:00Z,919.0,"Iowa: cooling degree days, 1 January to 21 October 2025",IA 2025
+noaa_cpc_degree_days_daily,cpc_dd:IA,cdd_jan1_oct21,2026-01-01T00:00:00Z,1000.0,"Iowa: cooling degree days, 1 January to 21 October 2026",IA 2026
+noaa_cpc_degree_days_daily,cpc_dd:ID,cdd_jan1_oct21,2024-01-01T00:00:00Z,497.0,"Idaho: cooling degree days, 1 January to 21 October 2024",ID 2024
+noaa_cpc_degree_days_daily,cpc_dd:ID,cdd_jan1_oct21,2025-01-01T00:00:00Z,475.0,"Idaho: cooling degree days, 1 January to 21 October 2025",ID 2025
+noaa_cpc_degree_days_daily,cpc_dd:ID,cdd_jan1_oct21,2026-01-01T00:00:00Z,514.0,"Idaho: cooling degree days, 1 January to 21 October 2026",ID 2026
+noaa_cpc_degree_days_daily,cpc_dd:IL,cdd_jan1_oct21,2024-01-01T00:00:00Z,975.0,"Illinois: cooling degree days, 1 January to 21 October 2024",IL 2024
+noaa_cpc_degree_days_daily,cpc_dd:IL,cdd_jan1_oct21,2025-01-01T00:00:00Z,1062.0,"Illinois: cooling degree days, 1 January to 21 October 2025",IL 2025
+noaa_cpc_degree_days_daily,cpc_dd:IL,cdd_jan1_oct21,2026-01-01T00:00:00Z,1064.0,"Illinois: cooling degree days, 1 January to 21 October 2026",IL 2026
+noaa_cpc_degree_days_daily,cpc_dd:IN,cdd_jan1_oct21,2024-01-01T00:00:00Z,924.0,"Indiana: cooling degree days, 1 January to 21 October 2024",IN 2024
+noaa_cpc_degree_days_daily,cpc_dd:IN,cdd_jan1_oct21,2025-01-01T00:00:00Z,1010.0,"Indiana: cooling degree days, 1 January to 21 October 2025",IN 2025
+noaa_cpc_degree_days_daily,cpc_dd:IN,cdd_jan1_oct21,2026-01-01T00:00:00Z,1056.0,"Indiana: cooling degree days, 1 January to 21 October 2026",IN 2026
+noaa_cpc_degree_days_daily,cpc_dd:KS,cdd_jan1_oct21,2024-01-01T00:00:00Z,1457.0,"Kansas: cooling degree days, 1 January to 21 October 2024",KS 2024
+noaa_cpc_degree_days_daily,cpc_dd:KS,cdd_jan1_oct21,2025-01-01T00:00:00Z,1387.0,"Kansas: cooling degree days, 1 January to 21 October 2025",KS 2025
+noaa_cpc_degree_days_daily,cpc_dd:KS,cdd_jan1_oct21,2026-01-01T00:00:00Z,1864.0,"Kansas: cooling degree days, 1 January to 21 October 2026",KS 2026
+noaa_cpc_degree_days_daily,cpc_dd:KY,cdd_jan1_oct21,2024-01-01T00:00:00Z,1279.0,"Kentucky: cooling degree days, 1 January to 21 October 2024",KY 2024
+noaa_cpc_degree_days_daily,cpc_dd:KY,cdd_jan1_oct21,2025-01-01T00:00:00Z,1303.0,"Kentucky: cooling degree days, 1 January to 21 October 2025",KY 2025
+noaa_cpc_degree_days_daily,cpc_dd:KY,cdd_jan1_oct21,2026-01-01T00:00:00Z,1487.0,"Kentucky: cooling degree days, 1 January to 21 October 2026",KY 2026
+noaa_cpc_degree_days_daily,cpc_dd:LA,cdd_jan1_oct21,2024-01-01T00:00:00Z,2257.0,"Louisiana: cooling degree days, 1 January to 21 October 2024",LA 2024
+noaa_cpc_degree_days_daily,cpc_dd:LA,cdd_jan1_oct21,2025-01-01T00:00:00Z,2385.0,"Louisiana: cooling degree days, 1 January to 21 October 2025",LA 2025
+noaa_cpc_degree_days_daily,cpc_dd:LA,cdd_jan1_oct21,2026-01-01T00:00:00Z,2545.0,"Louisiana: cooling degree days, 1 January to 21 October 2026",LA 2026
+noaa_cpc_degree_days_daily,cpc_dd:MA,cdd_jan1_oct21,2024-01-01T00:00:00Z,572.0,"Massachusetts: cooling degree days, 1 January to 21 October 2024",MA 2024
+noaa_cpc_degree_days_daily,cpc_dd:MA,cdd_jan1_oct21,2025-01-01T00:00:00Z,524.0,"Massachusetts: cooling degree days, 1 January to 21 October 2025",MA 2025
+noaa_cpc_degree_days_daily,cpc_dd:MA,cdd_jan1_oct21,2026-01-01T00:00:00Z,542.0,"Massachusetts: cooling degree days, 1 January to 21 October 2026",MA 2026
+noaa_cpc_degree_days_daily,cpc_dd:MD,cdd_jan1_oct21,2024-01-01T00:00:00Z,1308.0,"Maryland: cooling degree days, 1 January to 21 October 2024",MD 2024
+noaa_cpc_degree_days_daily,cpc_dd:MD,cdd_jan1_oct21,2025-01-01T00:00:00Z,1193.0,"Maryland: cooling degree days, 1 January to 21 October 2025",MD 2025
+noaa_cpc_degree_days_daily,cpc_dd:MD,cdd_jan1_oct21,2026-01-01T00:00:00Z,1411.0,"Maryland: cooling degree days, 1 January to 21 October 2026",MD 2026
+noaa_cpc_degree_days_daily,cpc_dd:ME,cdd_jan1_oct21,2024-01-01T00:00:00Z,338.0,"Maine: cooling degree days, 1 January to 21 October 2024",ME 2024
+noaa_cpc_degree_days_daily,cpc_dd:ME,cdd_jan1_oct21,2025-01-01T00:00:00Z,279.0,"Maine: cooling degree days, 1 January to 21 October 2025",ME 2025
+noaa_cpc_degree_days_daily,cpc_dd:ME,cdd_jan1_oct21,2026-01-01T00:00:00Z,262.0,"Maine: cooling degree days, 1 January to 21 October 2026",ME 2026
+noaa_cpc_degree_days_daily,cpc_dd:MI,cdd_jan1_oct21,2024-01-01T00:00:00Z,558.0,"Michigan: cooling degree days, 1 January to 21 October 2024",MI 2024
+noaa_cpc_degree_days_daily,cpc_dd:MI,cdd_jan1_oct21,2025-01-01T00:00:00Z,623.0,"Michigan: cooling degree days, 1 January to 21 October 2025",MI 2025
+noaa_cpc_degree_days_daily,cpc_dd:MI,cdd_jan1_oct21,2026-01-01T00:00:00Z,635.0,"Michigan: cooling degree days, 1 January to 21 October 2026",MI 2026
+noaa_cpc_degree_days_daily,cpc_dd:MN,cdd_jan1_oct21,2024-01-01T00:00:00Z,377.0,"Minnesota: cooling degree days, 1 January to 21 October 2024",MN 2024
+noaa_cpc_degree_days_daily,cpc_dd:MN,cdd_jan1_oct21,2025-01-01T00:00:00Z,489.0,"Minnesota: cooling degree days, 1 January to 21 October 2025",MN 2025
+noaa_cpc_degree_days_daily,cpc_dd:MN,cdd_jan1_oct21,2026-01-01T00:00:00Z,553.0,"Minnesota: cooling degree days, 1 January to 21 October 2026",MN 2026
+noaa_cpc_degree_days_daily,cpc_dd:MO,cdd_jan1_oct21,2024-01-01T00:00:00Z,1293.0,"Missouri: cooling degree days, 1 January to 21 October 2024",MO 2024
+noaa_cpc_degree_days_daily,cpc_dd:MO,cdd_jan1_oct21,2025-01-01T00:00:00Z,1383.0,"Missouri: cooling degree days, 1 January to 21 October 2025",MO 2025
+noaa_cpc_degree_days_daily,cpc_dd:MO,cdd_jan1_oct21,2026-01-01T00:00:00Z,1668.0,"Missouri: cooling degree days, 1 January to 21 October 2026",MO 2026
+noaa_cpc_degree_days_daily,cpc_dd:MS,cdd_jan1_oct21,2024-01-01T00:00:00Z,2330.0,"Mississippi: cooling degree days, 1 January to 21 October 2024",MS 2024
+noaa_cpc_degree_days_daily,cpc_dd:MS,cdd_jan1_oct21,2025-01-01T00:00:00Z,2402.0,"Mississippi: cooling degree days, 1 January to 21 October 2025",MS 2025
+noaa_cpc_degree_days_daily,cpc_dd:MS,cdd_jan1_oct21,2026-01-01T00:00:00Z,2688.0,"Mississippi: cooling degree days, 1 January to 21 October 2026",MS 2026
+noaa_cpc_degree_days_daily,cpc_dd:MT,cdd_jan1_oct21,2024-01-01T00:00:00Z,237.0,"Montana: cooling degree days, 1 January to 21 October 2024",MT 2024
+noaa_cpc_degree_days_daily,cpc_dd:MT,cdd_jan1_oct21,2025-01-01T00:00:00Z,147.0,"Montana: cooling degree days, 1 January to 21 October 2025",MT 2025
+noaa_cpc_degree_days_daily,cpc_dd:MT,cdd_jan1_oct21,2026-01-01T00:00:00Z,259.0,"Montana: cooling degree days, 1 January to 21 October 2026",MT 2026
+noaa_cpc_degree_days_daily,cpc_dd:NC,cdd_jan1_oct21,2024-01-01T00:00:00Z,1618.0,"North Carolina: cooling degree days, 1 January to 21 October 2024",NC 2024
+noaa_cpc_degree_days_daily,cpc_dd:NC,cdd_jan1_oct21,2025-01-01T00:00:00Z,1572.0,"North Carolina: cooling degree days, 1 January to 21 October 2025",NC 2025
+noaa_cpc_degree_days_daily,cpc_dd:NC,cdd_jan1_oct21,2026-01-01T00:00:00Z,1844.0,"North Carolina: cooling degree days, 1 January to 21 October 2026",NC 2026
+noaa_cpc_degree_days_daily,cpc_dd:ND,cdd_jan1_oct21,2024-01-01T00:00:00Z,324.0,"North Dakota: cooling degree days, 1 January to 21 October 2024",ND 2024
+noaa_cpc_degree_days_daily,cpc_dd:ND,cdd_jan1_oct21,2025-01-01T00:00:00Z,323.0,"North Dakota: cooling degree days, 1 January to 21 October 2025",ND 2025
+noaa_cpc_degree_days_daily,cpc_dd:ND,cdd_jan1_oct21,2026-01-01T00:00:00Z,453.0,"North Dakota: cooling degree days, 1 January to 21 October 2026",ND 2026
+noaa_cpc_degree_days_daily,cpc_dd:NE,cdd_jan1_oct21,2024-01-01T00:00:00Z,907.0,"Nebraska: cooling degree days, 1 January to 21 October 2024",NE 2024
+noaa_cpc_degree_days_daily,cpc_dd:NE,cdd_jan1_oct21,2025-01-01T00:00:00Z,1002.0,"Nebraska: cooling degree days, 1 January to 21 October 2025",NE 2025
+noaa_cpc_degree_days_daily,cpc_dd:NE,cdd_jan1_oct21,2026-01-01T00:00:00Z,1152.0,"Nebraska: cooling degree days, 1 January to 21 October 2026",NE 2026
+noaa_cpc_degree_days_daily,cpc_dd:NH,cdd_jan1_oct21,2024-01-01T00:00:00Z,503.0,"New Hampshire: cooling degree days, 1 January to 21 October 2024",NH 2024
+noaa_cpc_degree_days_daily,cpc_dd:NH,cdd_jan1_oct21,2025-01-01T00:00:00Z,449.0,"New Hampshire: cooling degree days, 1 January to 21 October 2025",NH 2025
+noaa_cpc_degree_days_daily,cpc_dd:NH,cdd_jan1_oct21,2026-01-01T00:00:00Z,358.0,"New Hampshire: cooling degree days, 1 January to 21 October 2026",NH 2026
+noaa_cpc_degree_days_daily,cpc_dd:NJ,cdd_jan1_oct21,2024-01-01T00:00:00Z,969.0,"New Jersey: cooling degree days, 1 January to 21 October 2024",NJ 2024
+noaa_cpc_degree_days_daily,cpc_dd:NJ,cdd_jan1_oct21,2025-01-01T00:00:00Z,906.0,"New Jersey: cooling degree days, 1 January to 21 October 2025",NJ 2025
+noaa_cpc_degree_days_daily,cpc_dd:NJ,cdd_jan1_oct21,2026-01-01T00:00:00Z,1018.0,"New Jersey: cooling degree days, 1 January to 21 October 2026",NJ 2026
+noaa_cpc_degree_days_daily,cpc_dd:NM,cdd_jan1_oct21,2024-01-01T00:00:00Z,913.0,"New Mexico: cooling degree days, 1 January to 21 October 2024",NM 2024
+noaa_cpc_degree_days_daily,cpc_dd:NM,cdd_jan1_oct21,2025-01-01T00:00:00Z,813.0,"New Mexico: cooling degree days, 1 January to 21 October 2025",NM 2025
+noaa_cpc_degree_days_daily,cpc_dd:NM,cdd_jan1_oct21,2026-01-01T00:00:00Z,1129.0,"New Mexico: cooling degree days, 1 January to 21 October 2026",NM 2026
+noaa_cpc_degree_days_daily,cpc_dd:NV,cdd_jan1_oct21,2024-01-01T00:00:00Z,2040.0,"Nevada: cooling degree days, 1 January to 21 October 2024",NV 2024
+noaa_cpc_degree_days_daily,cpc_dd:NV,cdd_jan1_oct21,2025-01-01T00:00:00Z,1980.0,"Nevada: cooling degree days, 1 January to 21 October 2025",NV 2025
+noaa_cpc_degree_days_daily,cpc_dd:NV,cdd_jan1_oct21,2026-01-01T00:00:00Z,2281.0,"Nevada: cooling degree days, 1 January to 21 October 2026",NV 2026
+noaa_cpc_degree_days_daily,cpc_dd:NY,cdd_jan1_oct21,2024-01-01T00:00:00Z,673.0,"New York: cooling degree days, 1 January to 21 October 2024",NY 2024
+noaa_cpc_degree_days_daily,cpc_dd:NY,cdd_jan1_oct21,2025-01-01T00:00:00Z,639.0,"New York: cooling degree days, 1 January to 21 October 2025",NY 2025
+noaa_cpc_degree_days_daily,cpc_dd:NY,cdd_jan1_oct21,2026-01-01T00:00:00Z,637.0,"New York: cooling degree days, 1 January to 21 October 2026",NY 2026
+noaa_cpc_degree_days_daily,cpc_dd:OH,cdd_jan1_oct21,2024-01-01T00:00:00Z,863.0,"Ohio: cooling degree days, 1 January to 21 October 2024",OH 2024
+noaa_cpc_degree_days_daily,cpc_dd:OH,cdd_jan1_oct21,2025-01-01T00:00:00Z,848.0,"Ohio: cooling degree days, 1 January to 21 October 2025",OH 2025
+noaa_cpc_degree_days_daily,cpc_dd:OH,cdd_jan1_oct21,2026-01-01T00:00:00Z,889.0,"Ohio: cooling degree days, 1 January to 21 October 2026",OH 2026
+noaa_cpc_degree_days_daily,cpc_dd:OK,cdd_jan1_oct21,2024-01-01T00:00:00Z,2082.0,"Oklahoma: cooling degree days, 1 January to 21 October 2024",OK 2024
+noaa_cpc_degree_days_daily,cpc_dd:OK,cdd_jan1_oct21,2025-01-01T00:00:00Z,1875.0,"Oklahoma: cooling degree days, 1 January to 21 October 2025",OK 2025
+noaa_cpc_degree_days_daily,cpc_dd:OK,cdd_jan1_oct21,2026-01-01T00:00:00Z,2575.0,"Oklahoma: cooling degree days, 1 January to 21 October 2026",OK 2026
+noaa_cpc_degree_days_daily,cpc_dd:OR,cdd_jan1_oct21,2024-01-01T00:00:00Z,295.0,"Oregon: cooling degree days, 1 January to 21 October 2024",OR 2024
+noaa_cpc_degree_days_daily,cpc_dd:OR,cdd_jan1_oct21,2025-01-01T00:00:00Z,297.0,"Oregon: cooling degree days, 1 January to 21 October 2025",OR 2025
+noaa_cpc_degree_days_daily,cpc_dd:OR,cdd_jan1_oct21,2026-01-01T00:00:00Z,189.0,"Oregon: cooling degree days, 1 January to 21 October 2026",OR 2026
+noaa_cpc_degree_days_daily,cpc_dd:PA,cdd_jan1_oct21,2024-01-01T00:00:00Z,828.0,"Pennsylvania: cooling degree days, 1 January to 21 October 2024",PA 2024
+noaa_cpc_degree_days_daily,cpc_dd:PA,cdd_jan1_oct21,2025-01-01T00:00:00Z,773.0,"Pennsylvania: cooling degree days, 1 January to 21 October 2025",PA 2025
+noaa_cpc_degree_days_daily,cpc_dd:PA,cdd_jan1_oct21,2026-01-01T00:00:00Z,833.0,"Pennsylvania: cooling degree days, 1 January to 21 October 2026",PA 2026
+noaa_cpc_degree_days_daily,cpc_dd:RI,cdd_jan1_oct21,2024-01-01T00:00:00Z,598.0,"Rhode Island: cooling degree days, 1 January to 21 October 2024",RI 2024
+noaa_cpc_degree_days_daily,cpc_dd:RI,cdd_jan1_oct21,2025-01-01T00:00:00Z,567.0,"Rhode Island: cooling degree days, 1 January to 21 October 2025",RI 2025
+noaa_cpc_degree_days_daily,cpc_dd:RI,cdd_jan1_oct21,2026-01-01T00:00:00Z,624.0,"Rhode Island: cooling degree days, 1 January to 21 October 2026",RI 2026
+noaa_cpc_degree_days_daily,cpc_dd:SC,cdd_jan1_oct21,2024-01-01T00:00:00Z,2004.0,"South Carolina: cooling degree days, 1 January to 21 October 2024",SC 2024
+noaa_cpc_degree_days_daily,cpc_dd:SC,cdd_jan1_oct21,2025-01-01T00:00:00Z,1938.0,"South Carolina: cooling degree days, 1 January to 21 October 2025",SC 2025
+noaa_cpc_degree_days_daily,cpc_dd:SC,cdd_jan1_oct21,2026-01-01T00:00:00Z,2231.0,"South Carolina: cooling degree days, 1 January to 21 October 2026",SC 2026
+noaa_cpc_degree_days_daily,cpc_dd:SD,cdd_jan1_oct21,2024-01-01T00:00:00Z,607.0,"South Dakota: cooling degree days, 1 January to 21 October 2024",SD 2024
+noaa_cpc_degree_days_daily,cpc_dd:SD,cdd_jan1_oct21,2025-01-01T00:00:00Z,685.0,"South Dakota: cooling degree days, 1 January to 21 October 2025",SD 2025
+noaa_cpc_degree_days_daily,cpc_dd:SD,cdd_jan1_oct21,2026-01-01T00:00:00Z,843.0,"South Dakota: cooling degree days, 1 January to 21 October 2026",SD 2026
+noaa_cpc_degree_days_daily,cpc_dd:TN,cdd_jan1_oct21,2024-01-01T00:00:00Z,1469.0,"Tennessee: cooling degree days, 1 January to 21 October 2024",TN 2024
+noaa_cpc_degree_days_daily,cpc_dd:TN,cdd_jan1_oct21,2025-01-01T00:00:00Z,1478.0,"Tennessee: cooling degree days, 1 January to 21 October 2025",TN 2025
+noaa_cpc_degree_days_daily,cpc_dd:TN,cdd_jan1_oct21,2026-01-01T00:00:00Z,1764.0,"Tennessee: cooling degree days, 1 January to 21 October 2026",TN 2026
+noaa_cpc_degree_days_daily,cpc_dd:TX,cdd_jan1_oct21,2024-01-01T00:00:00Z,2872.0,"Texas: cooling degree days, 1 January to 21 October 2024",TX 2024
+noaa_cpc_degree_days_daily,cpc_dd:TX,cdd_jan1_oct21,2025-01-01T00:00:00Z,2844.0,"Texas: cooling degree days, 1 January to 21 October 2025",TX 2025
+noaa_cpc_degree_days_daily,cpc_dd:TX,cdd_jan1_oct21,2026-01-01T00:00:00Z,3178.0,"Texas: cooling degree days, 1 January to 21 October 2026",TX 2026
+noaa_cpc_degree_days_daily,cpc_dd:UT,cdd_jan1_oct21,2024-01-01T00:00:00Z,603.0,"Utah: cooling degree days, 1 January to 21 October 2024",UT 2024
+noaa_cpc_degree_days_daily,cpc_dd:UT,cdd_jan1_oct21,2025-01-01T00:00:00Z,556.0,"Utah: cooling degree days, 1 January to 21 October 2025",UT 2025
+noaa_cpc_degree_days_daily,cpc_dd:UT,cdd_jan1_oct21,2026-01-01T00:00:00Z,706.0,"Utah: cooling degree days, 1 January to 21 October 2026",UT 2026
+noaa_cpc_degree_days_daily,cpc_dd:VA,cdd_jan1_oct21,2024-01-01T00:00:00Z,1267.0,"Virginia: cooling degree days, 1 January to 21 October 2024",VA 2024
+noaa_cpc_degree_days_daily,cpc_dd:VA,cdd_jan1_oct21,2025-01-01T00:00:00Z,1208.0,"Virginia: cooling degree days, 1 January to 21 October 2025",VA 2025
+noaa_cpc_degree_days_daily,cpc_dd:VA,cdd_jan1_oct21,2026-01-01T00:00:00Z,1437.0,"Virginia: cooling degree days, 1 January to 21 October 2026",VA 2026
+noaa_cpc_degree_days_daily,cpc_dd:VT,cdd_jan1_oct21,2024-01-01T00:00:00Z,354.0,"Vermont: cooling degree days, 1 January to 21 October 2024",VT 2024
+noaa_cpc_degree_days_daily,cpc_dd:VT,cdd_jan1_oct21,2025-01-01T00:00:00Z,329.0,"Vermont: cooling degree days, 1 January to 21 October 2025",VT 2025
+noaa_cpc_degree_days_daily,cpc_dd:VT,cdd_jan1_oct21,2026-01-01T00:00:00Z,241.0,"Vermont: cooling degree days, 1 January to 21 October 2026",VT 2026
+noaa_cpc_degree_days_daily,cpc_dd:WA,cdd_jan1_oct21,2024-01-01T00:00:00Z,203.0,"Washington: cooling degree days, 1 January to 21 October 2024",WA 2024
+noaa_cpc_degree_days_daily,cpc_dd:WA,cdd_jan1_oct21,2025-01-01T00:00:00Z,218.0,"Washington: cooling degree days, 1 January to 21 October 2025",WA 2025
+noaa_cpc_degree_days_daily,cpc_dd:WA,cdd_jan1_oct21,2026-01-01T00:00:00Z,143.0,"Washington: cooling degree days, 1 January to 21 October 2026",WA 2026
+noaa_cpc_degree_days_daily,cpc_dd:WI,cdd_jan1_oct21,2024-01-01T00:00:00Z,505.0,"Wisconsin: cooling degree days, 1 January to 21 October 2024",WI 2024
+noaa_cpc_degree_days_daily,cpc_dd:WI,cdd_jan1_oct21,2025-01-01T00:00:00Z,596.0,"Wisconsin: cooling degree days, 1 January to 21 October 2025",WI 2025
+noaa_cpc_degree_days_daily,cpc_dd:WI,cdd_jan1_oct21,2026-01-01T00:00:00Z,611.0,"Wisconsin: cooling degree days, 1 January to 21 October 2026",WI 2026
+noaa_cpc_degree_days_daily,cpc_dd:WV,cdd_jan1_oct21,2024-01-01T00:00:00Z,971.0,"West Virginia: cooling degree days, 1 January to 21 October 2024",WV 2024
+noaa_cpc_degree_days_daily,cpc_dd:WV,cdd_jan1_oct21,2025-01-01T00:00:00Z,948.0,"West Virginia: cooling degree days, 1 January to 21 October 2025",WV 2025
+noaa_cpc_degree_days_daily,cpc_dd:WV,cdd_jan1_oct21,2026-01-01T00:00:00Z,992.0,"West Virginia: cooling degree days, 1 January to 21 October 2026",WV 2026
+noaa_cpc_degree_days_daily,cpc_dd:WY,cdd_jan1_oct21,2024-01-01T00:00:00Z,286.0,"Wyoming: cooling degree days, 1 January to 21 October 2024",WY 2024
+noaa_cpc_degree_days_daily,cpc_dd:WY,cdd_jan1_oct21,2025-01-01T00:00:00Z,219.0,"Wyoming: cooling degree days, 1 January to 21 October 2025",WY 2025
+noaa_cpc_degree_days_daily,cpc_dd:WY,cdd_jan1_oct21,2026-01-01T00:00:00Z,342.0,"Wyoming: cooling degree days, 1 January to 21 October 2026",WY 2026

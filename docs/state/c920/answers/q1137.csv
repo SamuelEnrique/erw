@@ -1,0 +1,33 @@
+# Chain 920, q1137: How much electricity did Botswana distribute from January to June 2026, against the same months of each year since 2016?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:17:48Z
+# Careful: Statistics Botswana's quarterly Electricity Generation and Distribution brief, monthly tables (MWh): distribution, local generation and imports. February 2026's distribution is not held (the ERW's reader does not take a month that fails the brief's own sum), so distribution is given for March to June of each year, and supply (generation and imports) for January to June.
+# statsbots_botswana_electricity_monthly: Retrieved: 20261024T111816Z (UTC) by warehouse/connectors/statsbots_botswana.py; the brief retrieved 2026-10-24T10:49:35Z
+# statsbots_botswana_electricity_monthly: Source: statsbots:electricity_stats_brief Statistics Botswana, Electricity Generation and Distribution Stats Brief (tables 2, 3, 7, 10 and 11), linked from https://www.statsbots.org.bw/
+# statsbots_botswana_electricity_monthly: File holds 383 rows, 2016-01-01T00:00:00Z to 2026-06-01T00:00:00Z. This run wrote 383 rows: 0 new, 383 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,distribution,2016-03-01T00:00:00Z,1281573.0,"distribution, March to June (MWh)",2016
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,distribution,2017-03-01T00:00:00Z,1210376.0,"distribution, March to June (MWh)",2017
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,distribution,2018-03-01T00:00:00Z,1313170.0,"distribution, March to June (MWh)",2018
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,distribution,2019-03-01T00:00:00Z,1262118.0,"distribution, March to June (MWh)",2019
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,distribution,2020-03-01T00:00:00Z,1193726.0,"distribution, March to June (MWh)",2020
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,distribution,2021-03-01T00:00:00Z,1297551.0,"distribution, March to June (MWh)",2021
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,distribution,2022-03-01T00:00:00Z,1449079.0,"distribution, March to June (MWh)",2022
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,distribution,2023-03-01T00:00:00Z,1506239.0,"distribution, March to June (MWh)",2023
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,distribution,2024-03-01T00:00:00Z,1595009.0,"distribution, March to June (MWh)",2024
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,distribution,2025-03-01T00:00:00Z,1460281.0,"distribution, March to June (MWh)",2025
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,distribution,2026-03-01T00:00:00Z,1591571.0,"distribution, March to June (MWh)",2026
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,generation + imports,2016-01-01T00:00:00Z,1922404.0,"supply, January to June (MWh)",2016
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,generation + imports,2017-01-01T00:00:00Z,1786868.0,"supply, January to June (MWh)",2017
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,generation + imports,2018-01-01T00:00:00Z,1951863.0,"supply, January to June (MWh)",2018
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,generation + imports,2019-01-01T00:00:00Z,1891315.5,"supply, January to June (MWh)",2019
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,generation + imports,2020-01-01T00:00:00Z,1864972.2000000002,"supply, January to June (MWh)",2020
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,generation + imports,2021-01-01T00:00:00Z,1911631.3,"supply, January to June (MWh)",2021
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,generation + imports,2022-01-01T00:00:00Z,2105438.6,"supply, January to June (MWh)",2022
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,generation + imports,2023-01-01T00:00:00Z,2290584.3,"supply, January to June (MWh)",2023
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,generation + imports,2024-01-01T00:00:00Z,2382573.0,"supply, January to June (MWh)",2024
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,generation + imports,2025-01-01T00:00:00Z,2186445.0,"supply, January to June (MWh)",2025
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,generation + imports,2026-01-01T00:00:00Z,2299921.0,"supply, January to June (MWh)",2026
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,generation,2025-01-01T00:00:00Z,1157225.0,"local generation, January to June (MWh)",2025
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,imports,2025-01-01T00:00:00Z,1029220.0,"imports, January to June (MWh)",2025
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,generation,2026-01-01T00:00:00Z,1896425.0,"local generation, January to June (MWh)",2026
+statsbots_botswana_electricity_monthly,statsbots_bw:BW,imports,2026-01-01T00:00:00Z,403496.0,"imports, January to June (MWh)",2026

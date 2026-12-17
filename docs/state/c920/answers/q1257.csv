@@ -1,0 +1,13 @@
+# Chain 920, q1257: Which of Malaysia's sectors used the most more electricity from January to June 2026 than in the same months of 2019, in percent?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
+# Careful: DOSM's electricity consumption a month by sector: local consumption, which the table splits into commercial and domestic only (the two add to it), MWh, January to June. DOSM's commercial is every user that is not a home; the table does not split out industry or data centres.
+# dosm_malaysia_electricity_monthly: Retrieved: 20261024T073924Z (UTC) by warehouse/connectors/dosm_malaysia_electricity.py; the files retrieved supply 2026-10-24T06:31:10Z; consumption 2026-10-24T06:31:11Z
+# dosm_malaysia_electricity_monthly: Source: dosm:electricity_supply_consumption Department of Statistics Malaysia, Monthly Electricity Supply and Monthly Electricity Consumption (compiled from TNB, SESB, Sarawak Energy and the Energy Commission), https://data.gov.my/data-catalogue/electricity_supply
+# dosm_malaysia_electricity_monthly: File holds 1224 rows, 2018-01-01T00:00:00Z to 2026-06-01T00:00:00Z. This run wrote 1224 rows: 0 new, 1224 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+dosm_malaysia_electricity_monthly,dosm:MY,consumption_local,2019-01-01T00:00:00Z,74756985.48616287,"Malaysia: consumption_local, January to June (MWh)",consumption_local 2019
+dosm_malaysia_electricity_monthly,dosm:MY,consumption_local,2026-01-01T00:00:00Z,94090158.53137088,"Malaysia: consumption_local, January to June (MWh)",consumption_local 2026
+dosm_malaysia_electricity_monthly,dosm:MY,consumption_local_commercial,2019-01-01T00:00:00Z,57836718.88379142,"Malaysia: consumption_local_commercial, January to June (MWh)",consumption_local_commercial 2019
+dosm_malaysia_electricity_monthly,dosm:MY,consumption_local_commercial,2026-01-01T00:00:00Z,70390131.176086,"Malaysia: consumption_local_commercial, January to June (MWh)",consumption_local_commercial 2026
+dosm_malaysia_electricity_monthly,dosm:MY,consumption_local_domestic,2019-01-01T00:00:00Z,16920266.602371447,"Malaysia: consumption_local_domestic, January to June (MWh)",consumption_local_domestic 2019
+dosm_malaysia_electricity_monthly,dosm:MY,consumption_local_domestic,2026-01-01T00:00:00Z,23700027.35528488,"Malaysia: consumption_local_domestic, January to June (MWh)",consumption_local_domestic 2026

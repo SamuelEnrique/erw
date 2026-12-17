@@ -1,0 +1,330 @@
+# Chain 920, q1416: In how many European Union countries did any crude oil arrive from Russia from January to September 2026, against the same months of 2021?
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:41:36Z
+# Careful: The same table: crude oil whose partner is Russia, January to June; the EU countries holding all six months of their total imports. The EU's embargo on Russian seaborne crude began in December 2022; pipeline crude was exempted.
+# eurostat_crude_imports_monthly: Retrieved: 20261024T115201Z (UTC) by warehouse/connectors/eurostat_crude_imports.py; the answer retrieved 2026-10-24T09:40:02Z; Eurostat's update 2026-10-23T23:00:00+0200
+# eurostat_crude_imports_monthly: Source: eurostat:nrg_ti_oilm_crude Eurostat, Oil and petroleum products imports - monthly data (nrg_ti_oilm), crude oil (O4100_TOT), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_oilm/default/table
+# eurostat_crude_imports_monthly: File holds 565941 rows, 2016-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 565941 rows: 0 new, 565941 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_crude_imports_monthly,eurostat_crude_imp:AT:RU,imports,2019-01-01T00:00:00Z,178000.0,"Austria: crude oil from RU, January to June 2019 (t)",AT RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:AT:RU,imports,2021-01-01T00:00:00Z,302265.0,"Austria: crude oil from RU, January to June 2021 (t)",AT RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:AT:RU,imports,2025-01-01T00:00:00Z,0.0,"Austria: crude oil from RU, January to June 2025 (t)",AT RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:AT:RU,imports,2026-01-01T00:00:00Z,0.0,"Austria: crude oil from RU, January to June 2026 (t)",AT RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:AT:US,imports,2019-01-01T00:00:00Z,67000.0,"Austria: crude oil from US, January to June 2019 (t)",AT US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:AT:US,imports,2021-01-01T00:00:00Z,0.0,"Austria: crude oil from US, January to June 2021 (t)",AT US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:AT:US,imports,2025-01-01T00:00:00Z,39368.0,"Austria: crude oil from US, January to June 2025 (t)",AT US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:AT:US,imports,2026-01-01T00:00:00Z,344567.0,"Austria: crude oil from US, January to June 2026 (t)",AT US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:BE:RU,imports,2019-01-01T00:00:00Z,5872000.0,"Belgium: crude oil from RU, January to June 2019 (t)",BE RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:BE:RU,imports,2021-01-01T00:00:00Z,4090000.0,"Belgium: crude oil from RU, January to June 2021 (t)",BE RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:BE:RU,imports,2025-01-01T00:00:00Z,0.0,"Belgium: crude oil from RU, January to June 2025 (t)",BE RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:BE:RU,imports,2026-01-01T00:00:00Z,0.0,"Belgium: crude oil from RU, January to June 2026 (t)",BE RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:BE:US,imports,2019-01-01T00:00:00Z,1940000.0,"Belgium: crude oil from US, January to June 2019 (t)",BE US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:BE:US,imports,2021-01-01T00:00:00Z,1285700.0,"Belgium: crude oil from US, January to June 2021 (t)",BE US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:BE:US,imports,2025-01-01T00:00:00Z,2386800.0,"Belgium: crude oil from US, January to June 2025 (t)",BE US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:BE:US,imports,2026-01-01T00:00:00Z,2376300.0,"Belgium: crude oil from US, January to June 2026 (t)",BE US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:BG:RU,imports,2019-01-01T00:00:00Z,2299000.0,"Bulgaria: crude oil from RU, January to June 2019 (t)",BG RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:BG:RU,imports,2021-01-01T00:00:00Z,0.0,"Bulgaria: crude oil from RU, January to June 2021 (t)",BG RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:BG:RU,imports,2025-01-01T00:00:00Z,0.0,"Bulgaria: crude oil from RU, January to June 2025 (t)",BG RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:BG:RU,imports,2026-01-01T00:00:00Z,0.0,"Bulgaria: crude oil from RU, January to June 2026 (t)",BG RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:BG:US,imports,2019-01-01T00:00:00Z,0.0,"Bulgaria: crude oil from US, January to June 2019 (t)",BG US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:BG:US,imports,2021-01-01T00:00:00Z,0.0,"Bulgaria: crude oil from US, January to June 2021 (t)",BG US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:BG:US,imports,2025-01-01T00:00:00Z,0.0,"Bulgaria: crude oil from US, January to June 2025 (t)",BG US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:BG:US,imports,2026-01-01T00:00:00Z,0.0,"Bulgaria: crude oil from US, January to June 2026 (t)",BG US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:CY:RU,imports,2019-01-01T00:00:00Z,0.0,"Cyprus: crude oil from RU, January to June 2019 (t)",CY RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:CY:RU,imports,2021-01-01T00:00:00Z,0.0,"Cyprus: crude oil from RU, January to June 2021 (t)",CY RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:CY:RU,imports,2025-01-01T00:00:00Z,0.0,"Cyprus: crude oil from RU, January to June 2025 (t)",CY RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:CY:RU,imports,2026-01-01T00:00:00Z,0.0,"Cyprus: crude oil from RU, January to June 2026 (t)",CY RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:CY:US,imports,2019-01-01T00:00:00Z,0.0,"Cyprus: crude oil from US, January to June 2019 (t)",CY US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:CY:US,imports,2021-01-01T00:00:00Z,0.0,"Cyprus: crude oil from US, January to June 2021 (t)",CY US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:CY:US,imports,2025-01-01T00:00:00Z,0.0,"Cyprus: crude oil from US, January to June 2025 (t)",CY US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:CY:US,imports,2026-01-01T00:00:00Z,0.0,"Cyprus: crude oil from US, January to June 2026 (t)",CY US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:CZ:RU,imports,2019-01-01T00:00:00Z,1452000.0,"Czechia: crude oil from RU, January to June 2019 (t)",CZ RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:CZ:RU,imports,2021-01-01T00:00:00Z,1540000.0,"Czechia: crude oil from RU, January to June 2021 (t)",CZ RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:CZ:RU,imports,2025-01-01T00:00:00Z,527000.0,"Czechia: crude oil from RU, January to June 2025 (t)",CZ RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:CZ:RU,imports,2026-01-01T00:00:00Z,0.0,"Czechia: crude oil from RU, January to June 2026 (t)",CZ RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:CZ:US,imports,2019-01-01T00:00:00Z,88000.0,"Czechia: crude oil from US, January to June 2019 (t)",CZ US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:CZ:US,imports,2021-01-01T00:00:00Z,252000.0,"Czechia: crude oil from US, January to June 2021 (t)",CZ US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:CZ:US,imports,2025-01-01T00:00:00Z,0.0,"Czechia: crude oil from US, January to June 2025 (t)",CZ US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:CZ:US,imports,2026-01-01T00:00:00Z,94000.0,"Czechia: crude oil from US, January to June 2026 (t)",CZ US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:DE:RU,imports,2019-01-01T00:00:00Z,12848144.0,"Germany: crude oil from RU, January to June 2019 (t)",DE RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:DE:RU,imports,2021-01-01T00:00:00Z,12655065.0,"Germany: crude oil from RU, January to June 2021 (t)",DE RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:DE:RU,imports,2025-01-01T00:00:00Z,0.0,"Germany: crude oil from RU, January to June 2025 (t)",DE RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:DE:RU,imports,2026-01-01T00:00:00Z,0.0,"Germany: crude oil from RU, January to June 2026 (t)",DE RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:DE:US,imports,2019-01-01T00:00:00Z,2436502.0,"Germany: crude oil from US, January to June 2019 (t)",DE US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:DE:US,imports,2021-01-01T00:00:00Z,5040818.0,"Germany: crude oil from US, January to June 2021 (t)",DE US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:DE:US,imports,2025-01-01T00:00:00Z,5712194.0,"Germany: crude oil from US, January to June 2025 (t)",DE US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:DE:US,imports,2026-01-01T00:00:00Z,7947071.0,"Germany: crude oil from US, January to June 2026 (t)",DE US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:DK:RU,imports,2019-01-01T00:00:00Z,177000.0,"Denmark: crude oil from RU, January to June 2019 (t)",DK RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:DK:RU,imports,2021-01-01T00:00:00Z,516000.0,"Denmark: crude oil from RU, January to June 2021 (t)",DK RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:DK:RU,imports,2025-01-01T00:00:00Z,0.0,"Denmark: crude oil from RU, January to June 2025 (t)",DK RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:DK:RU,imports,2026-01-01T00:00:00Z,0.0,"Denmark: crude oil from RU, January to June 2026 (t)",DK RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:DK:US,imports,2019-01-01T00:00:00Z,483000.0,"Denmark: crude oil from US, January to June 2019 (t)",DK US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:DK:US,imports,2021-01-01T00:00:00Z,461000.0,"Denmark: crude oil from US, January to June 2021 (t)",DK US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:DK:US,imports,2025-01-01T00:00:00Z,1190000.0,"Denmark: crude oil from US, January to June 2025 (t)",DK US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:DK:US,imports,2026-01-01T00:00:00Z,1170425.0,"Denmark: crude oil from US, January to June 2026 (t)",DK US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:EE:RU,imports,2019-01-01T00:00:00Z,0.0,"Estonia: crude oil from RU, January to June 2019 (t)",EE RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:EE:RU,imports,2021-01-01T00:00:00Z,0.0,"Estonia: crude oil from RU, January to June 2021 (t)",EE RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:EE:RU,imports,2025-01-01T00:00:00Z,0.0,"Estonia: crude oil from RU, January to June 2025 (t)",EE RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:EE:RU,imports,2026-01-01T00:00:00Z,0.0,"Estonia: crude oil from RU, January to June 2026 (t)",EE RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:EE:US,imports,2019-01-01T00:00:00Z,0.0,"Estonia: crude oil from US, January to June 2019 (t)",EE US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:EE:US,imports,2021-01-01T00:00:00Z,0.0,"Estonia: crude oil from US, January to June 2021 (t)",EE US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:EE:US,imports,2025-01-01T00:00:00Z,0.0,"Estonia: crude oil from US, January to June 2025 (t)",EE US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:EE:US,imports,2026-01-01T00:00:00Z,0.0,"Estonia: crude oil from US, January to June 2026 (t)",EE US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:EL:RU,imports,2019-01-01T00:00:00Z,959000.0,"Greece: crude oil from RU, January to June 2019 (t)",EL RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:EL:RU,imports,2021-01-01T00:00:00Z,1848756.0,"Greece: crude oil from RU, January to June 2021 (t)",EL RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:EL:RU,imports,2025-01-01T00:00:00Z,0.0,"Greece: crude oil from RU, January to June 2025 (t)",EL RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:EL:RU,imports,2026-01-01T00:00:00Z,0.0,"Greece: crude oil from RU, January to June 2026 (t)",EL RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:EL:US,imports,2019-01-01T00:00:00Z,0.0,"Greece: crude oil from US, January to June 2019 (t)",EL US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:EL:US,imports,2021-01-01T00:00:00Z,0.0,"Greece: crude oil from US, January to June 2021 (t)",EL US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:EL:US,imports,2025-01-01T00:00:00Z,0.0,"Greece: crude oil from US, January to June 2025 (t)",EL US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:EL:US,imports,2026-01-01T00:00:00Z,884606.0,"Greece: crude oil from US, January to June 2026 (t)",EL US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:ES:RU,imports,2019-01-01T00:00:00Z,1083000.0,"Spain: crude oil from RU, January to June 2019 (t)",ES RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:ES:RU,imports,2021-01-01T00:00:00Z,1372505.0,"Spain: crude oil from RU, January to June 2021 (t)",ES RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:ES:RU,imports,2025-01-01T00:00:00Z,0.0,"Spain: crude oil from RU, January to June 2025 (t)",ES RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:ES:RU,imports,2026-01-01T00:00:00Z,0.0,"Spain: crude oil from RU, January to June 2026 (t)",ES RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:ES:US,imports,2019-01-01T00:00:00Z,547000.0,"Spain: crude oil from US, January to June 2019 (t)",ES US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:ES:US,imports,2021-01-01T00:00:00Z,1538510.0,"Spain: crude oil from US, January to June 2021 (t)",ES US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:ES:US,imports,2025-01-01T00:00:00Z,4113992.0,"Spain: crude oil from US, January to June 2025 (t)",ES US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:ES:US,imports,2026-01-01T00:00:00Z,4068890.0,"Spain: crude oil from US, January to June 2026 (t)",ES US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:FI:RU,imports,2019-01-01T00:00:00Z,5248000.0,"Finland: crude oil from RU, January to June 2019 (t)",FI RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:FI:RU,imports,2021-01-01T00:00:00Z,2904000.0,"Finland: crude oil from RU, January to June 2021 (t)",FI RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:FI:RU,imports,2025-01-01T00:00:00Z,0.0,"Finland: crude oil from RU, January to June 2025 (t)",FI RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:FI:RU,imports,2026-01-01T00:00:00Z,0.0,"Finland: crude oil from RU, January to June 2026 (t)",FI RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:FI:US,imports,2019-01-01T00:00:00Z,0.0,"Finland: crude oil from US, January to June 2019 (t)",FI US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:FI:US,imports,2021-01-01T00:00:00Z,95000.0,"Finland: crude oil from US, January to June 2021 (t)",FI US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:FI:US,imports,2025-01-01T00:00:00Z,0.0,"Finland: crude oil from US, January to June 2025 (t)",FI US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:FI:US,imports,2026-01-01T00:00:00Z,91000.0,"Finland: crude oil from US, January to June 2026 (t)",FI US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:FR:RU,imports,2019-01-01T00:00:00Z,3703000.0,"France: crude oil from RU, January to June 2019 (t)",FR RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:FR:RU,imports,2021-01-01T00:00:00Z,1195000.0,"France: crude oil from RU, January to June 2021 (t)",FR RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:FR:RU,imports,2025-01-01T00:00:00Z,0.0,"France: crude oil from RU, January to June 2025 (t)",FR RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:FR:RU,imports,2026-01-01T00:00:00Z,0.0,"France: crude oil from RU, January to June 2026 (t)",FR RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:FR:US,imports,2019-01-01T00:00:00Z,1435000.0,"France: crude oil from US, January to June 2019 (t)",FR US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:FR:US,imports,2021-01-01T00:00:00Z,1751000.0,"France: crude oil from US, January to June 2021 (t)",FR US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:FR:US,imports,2025-01-01T00:00:00Z,4615000.0,"France: crude oil from US, January to June 2025 (t)",FR US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:FR:US,imports,2026-01-01T00:00:00Z,6327000.0,"France: crude oil from US, January to June 2026 (t)",FR US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:HR:RU,imports,2019-01-01T00:00:00Z,80000.0,"Croatia: crude oil from RU, January to June 2019 (t)",HR RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:HR:RU,imports,2021-01-01T00:00:00Z,0.0,"Croatia: crude oil from RU, January to June 2021 (t)",HR RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:HR:RU,imports,2025-01-01T00:00:00Z,0.0,"Croatia: crude oil from RU, January to June 2025 (t)",HR RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:HR:RU,imports,2026-01-01T00:00:00Z,0.0,"Croatia: crude oil from RU, January to June 2026 (t)",HR RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:HR:US,imports,2019-01-01T00:00:00Z,0.0,"Croatia: crude oil from US, January to June 2019 (t)",HR US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:HR:US,imports,2021-01-01T00:00:00Z,0.0,"Croatia: crude oil from US, January to June 2021 (t)",HR US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:HR:US,imports,2025-01-01T00:00:00Z,0.0,"Croatia: crude oil from US, January to June 2025 (t)",HR US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:HR:US,imports,2026-01-01T00:00:00Z,0.0,"Croatia: crude oil from US, January to June 2026 (t)",HR US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:HU:RU,imports,2019-01-01T00:00:00Z,1988000.0,"Hungary: crude oil from RU, January to June 2019 (t)",HU RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:HU:RU,imports,2021-01-01T00:00:00Z,1433000.0,"Hungary: crude oil from RU, January to June 2021 (t)",HU RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:HU:RU,imports,2025-01-01T00:00:00Z,2165800.0,"Hungary: crude oil from RU, January to June 2025 (t)",HU RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:HU:RU,imports,2026-01-01T00:00:00Z,738300.0,"Hungary: crude oil from RU, January to June 2026 (t)",HU RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:HU:US,imports,2019-01-01T00:00:00Z,158000.0,"Hungary: crude oil from US, January to June 2019 (t)",HU US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:HU:US,imports,2021-01-01T00:00:00Z,0.0,"Hungary: crude oil from US, January to June 2021 (t)",HU US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:HU:US,imports,2025-01-01T00:00:00Z,0.0,"Hungary: crude oil from US, January to June 2025 (t)",HU US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:HU:US,imports,2026-01-01T00:00:00Z,0.0,"Hungary: crude oil from US, January to June 2026 (t)",HU US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:IE:RU,imports,2019-01-01T00:00:00Z,0.0,"Ireland: crude oil from RU, January to June 2019 (t)",IE RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:IE:RU,imports,2021-01-01T00:00:00Z,0.0,"Ireland: crude oil from RU, January to June 2021 (t)",IE RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:IE:RU,imports,2025-01-01T00:00:00Z,0.0,"Ireland: crude oil from RU, January to June 2025 (t)",IE RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:IE:RU,imports,2026-01-01T00:00:00Z,0.0,"Ireland: crude oil from RU, January to June 2026 (t)",IE RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:IE:US,imports,2019-01-01T00:00:00Z,709000.0,"Ireland: crude oil from US, January to June 2019 (t)",IE US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:IE:US,imports,2021-01-01T00:00:00Z,606993.0,"Ireland: crude oil from US, January to June 2021 (t)",IE US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:IE:US,imports,2025-01-01T00:00:00Z,661451.0,"Ireland: crude oil from US, January to June 2025 (t)",IE US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:IE:US,imports,2026-01-01T00:00:00Z,1074675.0,"Ireland: crude oil from US, January to June 2026 (t)",IE US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:IT:RU,imports,2019-01-01T00:00:00Z,3342000.0,"Italy: crude oil from RU, January to June 2019 (t)",IT RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:IT:RU,imports,2021-01-01T00:00:00Z,2586381.0,"Italy: crude oil from RU, January to June 2021 (t)",IT RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:IT:RU,imports,2025-01-01T00:00:00Z,0.0,"Italy: crude oil from RU, January to June 2025 (t)",IT RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:IT:RU,imports,2026-01-01T00:00:00Z,0.0,"Italy: crude oil from RU, January to June 2026 (t)",IT RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:IT:US,imports,2019-01-01T00:00:00Z,569000.0,"Italy: crude oil from US, January to June 2019 (t)",IT US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:IT:US,imports,2021-01-01T00:00:00Z,930029.0,"Italy: crude oil from US, January to June 2021 (t)",IT US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:IT:US,imports,2025-01-01T00:00:00Z,1885264.0,"Italy: crude oil from US, January to June 2025 (t)",IT US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:IT:US,imports,2026-01-01T00:00:00Z,2903489.0,"Italy: crude oil from US, January to June 2026 (t)",IT US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:LT:RU,imports,2019-01-01T00:00:00Z,3183000.0,"Lithuania: crude oil from RU, January to June 2019 (t)",LT RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:LT:RU,imports,2021-01-01T00:00:00Z,2677600.0,"Lithuania: crude oil from RU, January to June 2021 (t)",LT RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:LT:RU,imports,2025-01-01T00:00:00Z,0.0,"Lithuania: crude oil from RU, January to June 2025 (t)",LT RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:LT:RU,imports,2026-01-01T00:00:00Z,0.0,"Lithuania: crude oil from RU, January to June 2026 (t)",LT RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:LT:US,imports,2019-01-01T00:00:00Z,85000.0,"Lithuania: crude oil from US, January to June 2019 (t)",LT US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:LT:US,imports,2021-01-01T00:00:00Z,381500.0,"Lithuania: crude oil from US, January to June 2021 (t)",LT US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:LT:US,imports,2025-01-01T00:00:00Z,94600.0,"Lithuania: crude oil from US, January to June 2025 (t)",LT US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:LT:US,imports,2026-01-01T00:00:00Z,437400.0,"Lithuania: crude oil from US, January to June 2026 (t)",LT US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:LU:RU,imports,2019-01-01T00:00:00Z,0.0,"Luxembourg: crude oil from RU, January to June 2019 (t)",LU RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:LU:RU,imports,2021-01-01T00:00:00Z,0.0,"Luxembourg: crude oil from RU, January to June 2021 (t)",LU RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:LU:RU,imports,2025-01-01T00:00:00Z,0.0,"Luxembourg: crude oil from RU, January to June 2025 (t)",LU RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:LU:RU,imports,2026-01-01T00:00:00Z,0.0,"Luxembourg: crude oil from RU, January to June 2026 (t)",LU RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:LU:US,imports,2019-01-01T00:00:00Z,0.0,"Luxembourg: crude oil from US, January to June 2019 (t)",LU US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:LU:US,imports,2021-01-01T00:00:00Z,0.0,"Luxembourg: crude oil from US, January to June 2021 (t)",LU US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:LU:US,imports,2025-01-01T00:00:00Z,0.0,"Luxembourg: crude oil from US, January to June 2025 (t)",LU US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:LU:US,imports,2026-01-01T00:00:00Z,0.0,"Luxembourg: crude oil from US, January to June 2026 (t)",LU US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:LV:RU,imports,2019-01-01T00:00:00Z,0.0,"Latvia: crude oil from RU, January to June 2019 (t)",LV RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:LV:RU,imports,2021-01-01T00:00:00Z,0.0,"Latvia: crude oil from RU, January to June 2021 (t)",LV RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:LV:RU,imports,2025-01-01T00:00:00Z,0.0,"Latvia: crude oil from RU, January to June 2025 (t)",LV RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:LV:RU,imports,2026-01-01T00:00:00Z,0.0,"Latvia: crude oil from RU, January to June 2026 (t)",LV RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:LV:US,imports,2019-01-01T00:00:00Z,0.0,"Latvia: crude oil from US, January to June 2019 (t)",LV US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:LV:US,imports,2021-01-01T00:00:00Z,0.0,"Latvia: crude oil from US, January to June 2021 (t)",LV US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:LV:US,imports,2025-01-01T00:00:00Z,0.0,"Latvia: crude oil from US, January to June 2025 (t)",LV US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:LV:US,imports,2026-01-01T00:00:00Z,0.0,"Latvia: crude oil from US, January to June 2026 (t)",LV US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:MT:RU,imports,2019-01-01T00:00:00Z,0.0,"Malta: crude oil from RU, January to June 2019 (t)",MT RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:MT:RU,imports,2021-01-01T00:00:00Z,0.0,"Malta: crude oil from RU, January to June 2021 (t)",MT RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:MT:RU,imports,2025-01-01T00:00:00Z,0.0,"Malta: crude oil from RU, January to June 2025 (t)",MT RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:MT:RU,imports,2026-01-01T00:00:00Z,0.0,"Malta: crude oil from RU, January to June 2026 (t)",MT RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:MT:US,imports,2019-01-01T00:00:00Z,0.0,"Malta: crude oil from US, January to June 2019 (t)",MT US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:MT:US,imports,2021-01-01T00:00:00Z,0.0,"Malta: crude oil from US, January to June 2021 (t)",MT US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:MT:US,imports,2025-01-01T00:00:00Z,0.0,"Malta: crude oil from US, January to June 2025 (t)",MT US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:MT:US,imports,2026-01-01T00:00:00Z,0.0,"Malta: crude oil from US, January to June 2026 (t)",MT US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:NL:RU,imports,2019-01-01T00:00:00Z,11181000.0,"the Netherlands: crude oil from RU, January to June 2019 (t)",NL RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:NL:RU,imports,2021-01-01T00:00:00Z,8072241.0,"the Netherlands: crude oil from RU, January to June 2021 (t)",NL RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:NL:RU,imports,2025-01-01T00:00:00Z,0.0,"the Netherlands: crude oil from RU, January to June 2025 (t)",NL RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:NL:RU,imports,2026-01-01T00:00:00Z,0.0,"the Netherlands: crude oil from RU, January to June 2026 (t)",NL RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:NL:US,imports,2019-01-01T00:00:00Z,123000.0,"the Netherlands: crude oil from US, January to June 2019 (t)",NL US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:NL:US,imports,2021-01-01T00:00:00Z,3693414.0,"the Netherlands: crude oil from US, January to June 2021 (t)",NL US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:NL:US,imports,2025-01-01T00:00:00Z,5423178.0,"the Netherlands: crude oil from US, January to June 2025 (t)",NL US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:NL:US,imports,2026-01-01T00:00:00Z,6668394.0,"the Netherlands: crude oil from US, January to June 2026 (t)",NL US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:PL:RU,imports,2019-01-01T00:00:00Z,7959000.0,"Poland: crude oil from RU, January to June 2019 (t)",PL RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:PL:RU,imports,2021-01-01T00:00:00Z,6917628.0,"Poland: crude oil from RU, January to June 2021 (t)",PL RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:PL:RU,imports,2025-01-01T00:00:00Z,0.0,"Poland: crude oil from RU, January to June 2025 (t)",PL RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:PL:US,imports,2019-01-01T00:00:00Z,186000.0,"Poland: crude oil from US, January to June 2019 (t)",PL US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:PL:US,imports,2021-01-01T00:00:00Z,0.0,"Poland: crude oil from US, January to June 2021 (t)",PL US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:PL:US,imports,2025-01-01T00:00:00Z,557363.0,"Poland: crude oil from US, January to June 2025 (t)",PL US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:PL:US,imports,2026-01-01T00:00:00Z,365814.0,"Poland: crude oil from US, January to June 2026 (t)",PL US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:PT:RU,imports,2019-01-01T00:00:00Z,1007000.0,"Portugal: crude oil from RU, January to June 2019 (t)",PT RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:PT:RU,imports,2021-01-01T00:00:00Z,0.0,"Portugal: crude oil from RU, January to June 2021 (t)",PT RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:PT:RU,imports,2025-01-01T00:00:00Z,0.0,"Portugal: crude oil from RU, January to June 2025 (t)",PT RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:PT:RU,imports,2026-01-01T00:00:00Z,0.0,"Portugal: crude oil from RU, January to June 2026 (t)",PT RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:PT:US,imports,2019-01-01T00:00:00Z,0.0,"Portugal: crude oil from US, January to June 2019 (t)",PT US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:PT:US,imports,2021-01-01T00:00:00Z,471850.0,"Portugal: crude oil from US, January to June 2021 (t)",PT US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:PT:US,imports,2025-01-01T00:00:00Z,388537.0,"Portugal: crude oil from US, January to June 2025 (t)",PT US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:PT:US,imports,2026-01-01T00:00:00Z,451767.0,"Portugal: crude oil from US, January to June 2026 (t)",PT US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:RO:RU,imports,2019-01-01T00:00:00Z,1745000.0,"Romania: crude oil from RU, January to June 2019 (t)",RO RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:RO:RU,imports,2021-01-01T00:00:00Z,1098000.0,"Romania: crude oil from RU, January to June 2021 (t)",RO RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:RO:RU,imports,2025-01-01T00:00:00Z,0.0,"Romania: crude oil from RU, January to June 2025 (t)",RO RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:RO:RU,imports,2026-01-01T00:00:00Z,0.0,"Romania: crude oil from RU, January to June 2026 (t)",RO RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:RO:US,imports,2019-01-01T00:00:00Z,0.0,"Romania: crude oil from US, January to June 2019 (t)",RO US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:RO:US,imports,2021-01-01T00:00:00Z,0.0,"Romania: crude oil from US, January to June 2021 (t)",RO US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:RO:US,imports,2025-01-01T00:00:00Z,0.0,"Romania: crude oil from US, January to June 2025 (t)",RO US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:RO:US,imports,2026-01-01T00:00:00Z,0.0,"Romania: crude oil from US, January to June 2026 (t)",RO US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:SE:RU,imports,2019-01-01T00:00:00Z,2903000.0,"Sweden: crude oil from RU, January to June 2019 (t)",SE RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:SE:RU,imports,2021-01-01T00:00:00Z,626532.0,"Sweden: crude oil from RU, January to June 2021 (t)",SE RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:SE:RU,imports,2025-01-01T00:00:00Z,0.0,"Sweden: crude oil from RU, January to June 2025 (t)",SE RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:SE:RU,imports,2026-01-01T00:00:00Z,0.0,"Sweden: crude oil from RU, January to June 2026 (t)",SE RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:SE:US,imports,2019-01-01T00:00:00Z,95000.0,"Sweden: crude oil from US, January to June 2019 (t)",SE US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:SE:US,imports,2021-01-01T00:00:00Z,570186.0,"Sweden: crude oil from US, January to June 2021 (t)",SE US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:SE:US,imports,2025-01-01T00:00:00Z,1091488.0,"Sweden: crude oil from US, January to June 2025 (t)",SE US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:SE:US,imports,2026-01-01T00:00:00Z,2309787.0,"Sweden: crude oil from US, January to June 2026 (t)",SE US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:SI:RU,imports,2019-01-01T00:00:00Z,0.0,"Slovenia: crude oil from RU, January to June 2019 (t)",SI RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:SI:RU,imports,2021-01-01T00:00:00Z,0.0,"Slovenia: crude oil from RU, January to June 2021 (t)",SI RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:SI:RU,imports,2025-01-01T00:00:00Z,0.0,"Slovenia: crude oil from RU, January to June 2025 (t)",SI RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:SI:RU,imports,2026-01-01T00:00:00Z,0.0,"Slovenia: crude oil from RU, January to June 2026 (t)",SI RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:SI:US,imports,2019-01-01T00:00:00Z,0.0,"Slovenia: crude oil from US, January to June 2019 (t)",SI US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:SI:US,imports,2021-01-01T00:00:00Z,0.0,"Slovenia: crude oil from US, January to June 2021 (t)",SI US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:SI:US,imports,2025-01-01T00:00:00Z,0.0,"Slovenia: crude oil from US, January to June 2025 (t)",SI US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:SI:US,imports,2026-01-01T00:00:00Z,0.0,"Slovenia: crude oil from US, January to June 2026 (t)",SI US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:SK:RU,imports,2019-01-01T00:00:00Z,2267000.0,"Slovakia: crude oil from RU, January to June 2019 (t)",SK RU 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:SK:RU,imports,2021-01-01T00:00:00Z,2581550.0,"Slovakia: crude oil from RU, January to June 2021 (t)",SK RU 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:SK:RU,imports,2025-01-01T00:00:00Z,2683126.0,"Slovakia: crude oil from RU, January to June 2025 (t)",SK RU 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:SK:RU,imports,2026-01-01T00:00:00Z,1491702.0,"Slovakia: crude oil from RU, January to June 2026 (t)",SK RU 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:SK:US,imports,2019-01-01T00:00:00Z,0.0,"Slovakia: crude oil from US, January to June 2019 (t)",SK US 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:SK:US,imports,2021-01-01T00:00:00Z,0.0,"Slovakia: crude oil from US, January to June 2021 (t)",SK US 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:SK:US,imports,2025-01-01T00:00:00Z,0.0,"Slovakia: crude oil from US, January to June 2025 (t)",SK US 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:SK:US,imports,2026-01-01T00:00:00Z,0.0,"Slovakia: crude oil from US, January to June 2026 (t)",SK US 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:AT:TOTAL,imports,2019-01-01T00:00:00Z,4307000.0,"Austria: crude oil from all partners, January to June 2019 (t)",AT TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:AT:TOTAL,imports,2021-01-01T00:00:00Z,3715279.0,"Austria: crude oil from all partners, January to June 2021 (t)",AT TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:AT:TOTAL,imports,2025-01-01T00:00:00Z,4149963.0,"Austria: crude oil from all partners, January to June 2025 (t)",AT TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:AT:TOTAL,imports,2026-01-01T00:00:00Z,3696944.0,"Austria: crude oil from all partners, January to June 2026 (t)",AT TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:BE:TOTAL,imports,2019-01-01T00:00:00Z,17592000.0,"Belgium: crude oil from all partners, January to June 2019 (t)",BE TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:BE:TOTAL,imports,2021-01-01T00:00:00Z,14457600.0,"Belgium: crude oil from all partners, January to June 2021 (t)",BE TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:BE:TOTAL,imports,2025-01-01T00:00:00Z,15169200.0,"Belgium: crude oil from all partners, January to June 2025 (t)",BE TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:BE:TOTAL,imports,2026-01-01T00:00:00Z,14138000.0,"Belgium: crude oil from all partners, January to June 2026 (t)",BE TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:BG:TOTAL,imports,2019-01-01T00:00:00Z,3384000.0,"Bulgaria: crude oil from all partners, January to June 2019 (t)",BG TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:BG:TOTAL,imports,2021-01-01T00:00:00Z,2384318.0,"Bulgaria: crude oil from all partners, January to June 2021 (t)",BG TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:BG:TOTAL,imports,2025-01-01T00:00:00Z,1977120.0,"Bulgaria: crude oil from all partners, January to June 2025 (t)",BG TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:BG:TOTAL,imports,2026-01-01T00:00:00Z,3083084.0,"Bulgaria: crude oil from all partners, January to June 2026 (t)",BG TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:CY:TOTAL,imports,2019-01-01T00:00:00Z,0.0,"Cyprus: crude oil from all partners, January to June 2019 (t)",CY TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:CY:TOTAL,imports,2021-01-01T00:00:00Z,0.0,"Cyprus: crude oil from all partners, January to June 2021 (t)",CY TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:CY:TOTAL,imports,2025-01-01T00:00:00Z,0.0,"Cyprus: crude oil from all partners, January to June 2025 (t)",CY TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:CY:TOTAL,imports,2026-01-01T00:00:00Z,0.0,"Cyprus: crude oil from all partners, January to June 2026 (t)",CY TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:CZ:TOTAL,imports,2019-01-01T00:00:00Z,3435000.0,"Czechia: crude oil from all partners, January to June 2019 (t)",CZ TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:CZ:TOTAL,imports,2021-01-01T00:00:00Z,3044000.0,"Czechia: crude oil from all partners, January to June 2021 (t)",CZ TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:CZ:TOTAL,imports,2025-01-01T00:00:00Z,3177000.0,"Czechia: crude oil from all partners, January to June 2025 (t)",CZ TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:CZ:TOTAL,imports,2026-01-01T00:00:00Z,3209000.0,"Czechia: crude oil from all partners, January to June 2026 (t)",CZ TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:DE:TOTAL,imports,2019-01-01T00:00:00Z,41729550.0,"Germany: crude oil from all partners, January to June 2019 (t)",DE TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:DE:TOTAL,imports,2021-01-01T00:00:00Z,37706477.0,"Germany: crude oil from all partners, January to June 2021 (t)",DE TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:DE:TOTAL,imports,2025-01-01T00:00:00Z,39453349.0,"Germany: crude oil from all partners, January to June 2025 (t)",DE TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:DE:TOTAL,imports,2026-01-01T00:00:00Z,39555599.0,"Germany: crude oil from all partners, January to June 2026 (t)",DE TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:DK:TOTAL,imports,2019-01-01T00:00:00Z,2460000.0,"Denmark: crude oil from all partners, January to June 2019 (t)",DK TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:DK:TOTAL,imports,2021-01-01T00:00:00Z,2742000.0,"Denmark: crude oil from all partners, January to June 2021 (t)",DK TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:DK:TOTAL,imports,2025-01-01T00:00:00Z,2426000.0,"Denmark: crude oil from all partners, January to June 2025 (t)",DK TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:DK:TOTAL,imports,2026-01-01T00:00:00Z,2607040.0,"Denmark: crude oil from all partners, January to June 2026 (t)",DK TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:EE:TOTAL,imports,2019-01-01T00:00:00Z,0.0,"Estonia: crude oil from all partners, January to June 2019 (t)",EE TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:EE:TOTAL,imports,2021-01-01T00:00:00Z,0.0,"Estonia: crude oil from all partners, January to June 2021 (t)",EE TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:EE:TOTAL,imports,2025-01-01T00:00:00Z,0.0,"Estonia: crude oil from all partners, January to June 2025 (t)",EE TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:EE:TOTAL,imports,2026-01-01T00:00:00Z,0.0,"Estonia: crude oil from all partners, January to June 2026 (t)",EE TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:EL:TOTAL,imports,2019-01-01T00:00:00Z,11306000.0,"Greece: crude oil from all partners, January to June 2019 (t)",EL TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:EL:TOTAL,imports,2021-01-01T00:00:00Z,11322233.0,"Greece: crude oil from all partners, January to June 2021 (t)",EL TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:EL:TOTAL,imports,2025-01-01T00:00:00Z,8727371.0,"Greece: crude oil from all partners, January to June 2025 (t)",EL TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:EL:TOTAL,imports,2026-01-01T00:00:00Z,11819737.0,"Greece: crude oil from all partners, January to June 2026 (t)",EL TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:ES:TOTAL,imports,2019-01-01T00:00:00Z,33847000.0,"Spain: crude oil from all partners, January to June 2019 (t)",ES TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:ES:TOTAL,imports,2021-01-01T00:00:00Z,26473618.0,"Spain: crude oil from all partners, January to June 2021 (t)",ES TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:ES:TOTAL,imports,2025-01-01T00:00:00Z,29282889.0,"Spain: crude oil from all partners, January to June 2025 (t)",ES TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:ES:TOTAL,imports,2026-01-01T00:00:00Z,24555205.0,"Spain: crude oil from all partners, January to June 2026 (t)",ES TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:FI:TOTAL,imports,2019-01-01T00:00:00Z,5885000.0,"Finland: crude oil from all partners, January to June 2019 (t)",FI TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:FI:TOTAL,imports,2021-01-01T00:00:00Z,3232000.0,"Finland: crude oil from all partners, January to June 2021 (t)",FI TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:FI:TOTAL,imports,2025-01-01T00:00:00Z,1456000.0,"Finland: crude oil from all partners, January to June 2025 (t)",FI TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:FI:TOTAL,imports,2026-01-01T00:00:00Z,860000.0,"Finland: crude oil from all partners, January to June 2026 (t)",FI TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:FR:TOTAL,imports,2019-01-01T00:00:00Z,25910000.0,"France: crude oil from all partners, January to June 2019 (t)",FR TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:FR:TOTAL,imports,2021-01-01T00:00:00Z,15373000.0,"France: crude oil from all partners, January to June 2021 (t)",FR TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:FR:TOTAL,imports,2025-01-01T00:00:00Z,20558000.0,"France: crude oil from all partners, January to June 2025 (t)",FR TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:FR:TOTAL,imports,2026-01-01T00:00:00Z,22673000.0,"France: crude oil from all partners, January to June 2026 (t)",FR TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:HR:TOTAL,imports,2019-01-01T00:00:00Z,504000.0,"Croatia: crude oil from all partners, January to June 2019 (t)",HR TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:HR:TOTAL,imports,2021-01-01T00:00:00Z,1164697.0,"Croatia: crude oil from all partners, January to June 2021 (t)",HR TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:HR:TOTAL,imports,2025-01-01T00:00:00Z,1403200.0,"Croatia: crude oil from all partners, January to June 2025 (t)",HR TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:HR:TOTAL,imports,2026-01-01T00:00:00Z,1109100.0,"Croatia: crude oil from all partners, January to June 2026 (t)",HR TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:HU:TOTAL,imports,2019-01-01T00:00:00Z,3076000.0,"Hungary: crude oil from all partners, January to June 2019 (t)",HU TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:HU:TOTAL,imports,2021-01-01T00:00:00Z,2604000.0,"Hungary: crude oil from all partners, January to June 2021 (t)",HU TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:HU:TOTAL,imports,2025-01-01T00:00:00Z,2381200.0,"Hungary: crude oil from all partners, January to June 2025 (t)",HU TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:HU:TOTAL,imports,2026-01-01T00:00:00Z,1211200.0,"Hungary: crude oil from all partners, January to June 2026 (t)",HU TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:IE:TOTAL,imports,2019-01-01T00:00:00Z,964000.0,"Ireland: crude oil from all partners, January to June 2019 (t)",IE TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:IE:TOTAL,imports,2021-01-01T00:00:00Z,1598048.0,"Ireland: crude oil from all partners, January to June 2021 (t)",IE TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:IE:TOTAL,imports,2025-01-01T00:00:00Z,1416213.0,"Ireland: crude oil from all partners, January to June 2025 (t)",IE TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:IE:TOTAL,imports,2026-01-01T00:00:00Z,1434187.0,"Ireland: crude oil from all partners, January to June 2026 (t)",IE TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:IT:TOTAL,imports,2019-01-01T00:00:00Z,30089000.0,"Italy: crude oil from all partners, January to June 2019 (t)",IT TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:IT:TOTAL,imports,2021-01-01T00:00:00Z,26508198.0,"Italy: crude oil from all partners, January to June 2021 (t)",IT TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:IT:TOTAL,imports,2025-01-01T00:00:00Z,27128894.0,"Italy: crude oil from all partners, January to June 2025 (t)",IT TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:IT:TOTAL,imports,2026-01-01T00:00:00Z,27956038.0,"Italy: crude oil from all partners, January to June 2026 (t)",IT TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:LT:TOTAL,imports,2019-01-01T00:00:00Z,4700000.0,"Lithuania: crude oil from all partners, January to June 2019 (t)",LT TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:LT:TOTAL,imports,2021-01-01T00:00:00Z,3324500.0,"Lithuania: crude oil from all partners, January to June 2021 (t)",LT TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:LT:TOTAL,imports,2025-01-01T00:00:00Z,4623100.0,"Lithuania: crude oil from all partners, January to June 2025 (t)",LT TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:LT:TOTAL,imports,2026-01-01T00:00:00Z,4661400.0,"Lithuania: crude oil from all partners, January to June 2026 (t)",LT TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:LU:TOTAL,imports,2019-01-01T00:00:00Z,0.0,"Luxembourg: crude oil from all partners, January to June 2019 (t)",LU TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:LU:TOTAL,imports,2021-01-01T00:00:00Z,0.0,"Luxembourg: crude oil from all partners, January to June 2021 (t)",LU TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:LU:TOTAL,imports,2025-01-01T00:00:00Z,0.0,"Luxembourg: crude oil from all partners, January to June 2025 (t)",LU TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:LU:TOTAL,imports,2026-01-01T00:00:00Z,0.0,"Luxembourg: crude oil from all partners, January to June 2026 (t)",LU TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:LV:TOTAL,imports,2019-01-01T00:00:00Z,0.0,"Latvia: crude oil from all partners, January to June 2019 (t)",LV TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:LV:TOTAL,imports,2021-01-01T00:00:00Z,0.0,"Latvia: crude oil from all partners, January to June 2021 (t)",LV TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:LV:TOTAL,imports,2025-01-01T00:00:00Z,0.0,"Latvia: crude oil from all partners, January to June 2025 (t)",LV TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:LV:TOTAL,imports,2026-01-01T00:00:00Z,0.0,"Latvia: crude oil from all partners, January to June 2026 (t)",LV TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:MT:TOTAL,imports,2019-01-01T00:00:00Z,0.0,"Malta: crude oil from all partners, January to June 2019 (t)",MT TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:MT:TOTAL,imports,2021-01-01T00:00:00Z,0.0,"Malta: crude oil from all partners, January to June 2021 (t)",MT TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:MT:TOTAL,imports,2025-01-01T00:00:00Z,0.0,"Malta: crude oil from all partners, January to June 2025 (t)",MT TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:MT:TOTAL,imports,2026-01-01T00:00:00Z,0.0,"Malta: crude oil from all partners, January to June 2026 (t)",MT TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:NL:TOTAL,imports,2019-01-01T00:00:00Z,27782000.0,"the Netherlands: crude oil from all partners, January to June 2019 (t)",NL TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:NL:TOTAL,imports,2021-01-01T00:00:00Z,26552353.0,"the Netherlands: crude oil from all partners, January to June 2021 (t)",NL TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:NL:TOTAL,imports,2025-01-01T00:00:00Z,25032002.0,"the Netherlands: crude oil from all partners, January to June 2025 (t)",NL TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:NL:TOTAL,imports,2026-01-01T00:00:00Z,27010866.0,"the Netherlands: crude oil from all partners, January to June 2026 (t)",NL TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:PL:TOTAL,imports,2019-01-01T00:00:00Z,12662000.0,"Poland: crude oil from all partners, January to June 2019 (t)",PL TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:PL:TOTAL,imports,2021-01-01T00:00:00Z,10294146.0,"Poland: crude oil from all partners, January to June 2021 (t)",PL TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:PL:TOTAL,imports,2025-01-01T00:00:00Z,11860498.0,"Poland: crude oil from all partners, January to June 2025 (t)",PL TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:PL:TOTAL,imports,2026-01-01T00:00:00Z,11198111.0,"Poland: crude oil from all partners, January to June 2026 (t)",PL TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:PT:TOTAL,imports,2019-01-01T00:00:00Z,5795000.0,"Portugal: crude oil from all partners, January to June 2019 (t)",PT TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:PT:TOTAL,imports,2021-01-01T00:00:00Z,5286906.0,"Portugal: crude oil from all partners, January to June 2021 (t)",PT TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:PT:TOTAL,imports,2025-01-01T00:00:00Z,5147200.0,"Portugal: crude oil from all partners, January to June 2025 (t)",PT TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:PT:TOTAL,imports,2026-01-01T00:00:00Z,5074443.0,"Portugal: crude oil from all partners, January to June 2026 (t)",PT TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:RO:TOTAL,imports,2019-01-01T00:00:00Z,4120000.0,"Romania: crude oil from all partners, January to June 2019 (t)",RO TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:RO:TOTAL,imports,2021-01-01T00:00:00Z,3899000.0,"Romania: crude oil from all partners, January to June 2021 (t)",RO TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:RO:TOTAL,imports,2025-01-01T00:00:00Z,4372000.0,"Romania: crude oil from all partners, January to June 2025 (t)",RO TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:RO:TOTAL,imports,2026-01-01T00:00:00Z,3220000.0,"Romania: crude oil from all partners, January to June 2026 (t)",RO TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:SE:TOTAL,imports,2019-01-01T00:00:00Z,8399000.0,"Sweden: crude oil from all partners, January to June 2019 (t)",SE TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:SE:TOTAL,imports,2021-01-01T00:00:00Z,8914778.0,"Sweden: crude oil from all partners, January to June 2021 (t)",SE TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:SE:TOTAL,imports,2025-01-01T00:00:00Z,8406894.0,"Sweden: crude oil from all partners, January to June 2025 (t)",SE TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:SE:TOTAL,imports,2026-01-01T00:00:00Z,9604577.0,"Sweden: crude oil from all partners, January to June 2026 (t)",SE TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:SI:TOTAL,imports,2019-01-01T00:00:00Z,0.0,"Slovenia: crude oil from all partners, January to June 2019 (t)",SI TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:SI:TOTAL,imports,2021-01-01T00:00:00Z,0.0,"Slovenia: crude oil from all partners, January to June 2021 (t)",SI TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:SI:TOTAL,imports,2025-01-01T00:00:00Z,0.0,"Slovenia: crude oil from all partners, January to June 2025 (t)",SI TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:SI:TOTAL,imports,2026-01-01T00:00:00Z,0.0,"Slovenia: crude oil from all partners, January to June 2026 (t)",SI TOTAL 2026
+eurostat_crude_imports_monthly,eurostat_crude_imp:SK:TOTAL,imports,2019-01-01T00:00:00Z,2361000.0,"Slovakia: crude oil from all partners, January to June 2019 (t)",SK TOTAL 2019
+eurostat_crude_imports_monthly,eurostat_crude_imp:SK:TOTAL,imports,2021-01-01T00:00:00Z,2659686.0,"Slovakia: crude oil from all partners, January to June 2021 (t)",SK TOTAL 2021
+eurostat_crude_imports_monthly,eurostat_crude_imp:SK:TOTAL,imports,2025-01-01T00:00:00Z,2908317.0,"Slovakia: crude oil from all partners, January to June 2025 (t)",SK TOTAL 2025
+eurostat_crude_imports_monthly,eurostat_crude_imp:SK:TOTAL,imports,2026-01-01T00:00:00Z,2595091.0,"Slovakia: crude oil from all partners, January to June 2026 (t)",SK TOTAL 2026
