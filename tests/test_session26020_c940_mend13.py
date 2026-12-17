@@ -349,5 +349,23 @@ class TestMendThirtyOne(unittest.TestCase):  # session 26023, the strong "asked"
         self.assertEqual((r["30"]["status"], r["2,700"]["status"]), ("in service", "in study"))
 
 
+class TestMendThirtyTwo(unittest.TestCase):  # session 26023, the "asked" pipeline rows read (runs/c940/stage_read_asked_pipeline.out)
+    def test_online_after_a_footnote_letter(self):  # CMS's slides of 30 October 2025 (S18): "Corning Inc. ~450 MW a Online"
+        r, _ = read(find("cms", "Corning Inc. ~450 MW a Online", filed="2025-10-30"))
+        self.assertEqual(r["450"]["status"], "in service")
+
+    def test_upside_to_plan_is_not_the_next_labels_pipeline(self):  # DTE, 23 March 2026 (S32)
+        r, _ = read(find("dte", "Google 1.0 GW (upside to plan)", filed="2026-03-23"))
+        self.assertEqual(r["1.0"]["status"], "not stated")
+
+    def test_the_pipelines_own_range_keeps_its_stage(self):  # guard: "Additional Pipeline 5-6 GW (upside to plan)" (S41)
+        r, _ = read(find("dte", "Additional Pipeline 5-6 GW (upside to plan)", filed="2026-09-28"))
+        self.assertEqual(r["6"]["status"], "asked")
+
+    def test_contracts_submitted_after_the_figure(self):  # DTE, 23 March 2026
+        r, _ = read(find("dte", "Executed agreement with Google to serve 1 GW", filed="2026-03-23"))
+        self.assertEqual(r["1"]["status"], "under agreement")
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -40,7 +40,7 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
     ("in service", r"energi[sz]ed|placed in service|in service(?![- ]dates?)|currently served|currently serv(?:e|es|ing)|"
                    r"now serv(?:e|es|ing)|began (?:to )?(?:provide|providing|serve|serving|deliver\w*) (?:power|service|electricity)|already (?:connected|interconnected|energized)|existing (?:interconnected )?large load|"
                    r"(?:came|brought) online|(?:is|are|currently|now|already) online|operational|"
-                   r"(?:^\s*|(?<=MW ))online[a-d]?\b"),  # session 26023 (top_read T18: "450 MW Onlineb", CMS: the word just after the figure)
+                   r"(?:^\s*|(?<=MW ))(?:[a-d]\s+)?online[a-d]?\b"),  # session 26023 (top_read T18: "450 MW Onlineb", CMS: the word just after the figure)
     ("under agreement", r"(?:signed|executed|contracted|definitive|binding)(?: \w+){0,3} (?:agreements?|contracts?|ESAs?|LOAs?)|"
                         r"electric service agreements?|energy (?:supply )?(?:service )?agreements?|\bE?S?S?As?\b(?=\W)|"
                         r"letters? of agreement|\bLOAs?\b|transmission security agreements?|\bTSAs?\b|development agreements?|"
@@ -673,7 +673,10 @@ def rows_of(rec, ops, ul, par):
             cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (eye10 K7): "load forecast, now expecting to energize 8 gigawatts"
         if re.search(r"\bCurrent plan includes:?\s+Data center load of\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
             cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (stage_read S5, S6): the plan's own load (Black Hills)
-        sc = re.search(r"\bsubmitted (?:\w+ ){0,2}contracts?\b", s[max(0, a - 200):a], re.I)
+        sc = re.search(r"\bsubmitted (?:\w+ ){0,2}contracts?\b", s[max(0, a - 200):a], re.I) or \
+            re.search(r"\bcontracts? submitted\b", s[b:b + 250], re.I)  # 26023: "Executed agreement with Google to serve 1 GW ...; contracts submitted to MPSC"
+        if re.match(r"\s*\(upside to plan\)", after, re.I) and not re.search(r"pipeline\s*~?\s*(?:\d+(?:\.\d+)?\s*[-\u2013]\s*)?$", before, re.I):
+            cls, stage_words, stage_basis = "not stated", "", ""  # session 26023 (stage_read pipeline S32): DTE's "Google 1.0 GW (upside to plan)"
         if stage_words.lower() == "submitted" and sc:
             cls, stage_words, stage_basis = "under agreement", sc.group(0), "the sentence"  # 26023 (S45): DTE, Google
         if re.match(r"\s*(?:\(not shown\)\s*)?of requests for detailed engineering\b", after, re.I):

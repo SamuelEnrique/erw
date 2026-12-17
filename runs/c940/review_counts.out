@@ -1,9 +1,9 @@
                                     1015  table rows
-                                     389  table rows, status asked
+                                     383  table rows, status asked
                                       44  table rows, status in study
                                      365  table rows, status under agreement
-                                      23  table rows, status in service
-                                     176  table rows, status not stated
+                                      24  table rows, status in service
+                                     181  table rows, status not stated
                                       18  table rows, status none named
                                       63  utilities named in rows with a figure
                                       33  parents with rows
@@ -102,7 +102,7 @@
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      31  rounds of mends to the reader (mend_reader.py is round 1)
+                                      32  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
     640 MW, not stated, filed 2022-01-12  Part D: Pinnacle West Capital Corp's first figure
@@ -131,6 +131,7 @@
                                        3  mend 29: rows of table28 not in table29
                                        4  mend 30: rows of table29 not in table30
                                        9  mend 31: rows of table30 not in table31
+                                       8  mend 32: rows of table31 not in table32
                                        8  rows of chain 900's readers whose first id repeats (the validator's block)
                               none named  coverage state of Central Hudson Gas & Electric Corp
                                 not read  coverage state of El Paso Electric Co
@@ -157,4 +158,5 @@
                                        2  tests of mend 29
                                        2  tests of mend 30
                                        4  tests of mend 31
-                                     151  tests passed (chain 925's and 940's)
+                                       4  tests of mend 32
+                                     155  tests passed (chain 925's and 940's)

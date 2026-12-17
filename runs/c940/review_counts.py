@@ -149,7 +149,8 @@ def main():
                          ("table27", "table28", "mend 28: rows of table27 not in table28"),
                          ("table28", "table29", "mend 29: rows of table28 not in table29"),
                          ("table29", "table30", "mend 30: rows of table29 not in table30"),
-                         ("table30", "table31", "mend 31: rows of table30 not in table31")):
+                         ("table30", "table31", "mend 31: rows of table30 not in table31"),
+                         ("table31", "table32", "mend 32: rows of table31 not in table32")):
         pa, pb = (os.path.join(HERE, x, "large_load_utility_filings.csv") for x in (a_, b_))
         if os.path.exists(pa) and os.path.exists(pb):
             ka, kb = keyset(pa), keyset(pb)
@@ -202,7 +203,9 @@ def main():
         add("tests of mend 29", a29, f"tests/{tf}, class TestMendTwentyNine")
         a30 = src.split("class TestMendThirtyOne")[0].count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29
         add("tests of mend 30", a30, f"tests/{tf}, class TestMendThirty")
-        add("tests of mend 31", src.count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30, f"tests/{tf}, class TestMendThirtyOne")
+        a31 = src.split("class TestMendThirtyTwo")[0].count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30
+        add("tests of mend 31", a31, f"tests/{tf}, class TestMendThirtyOne")
+        add("tests of mend 32", src.count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31, f"tests/{tf}, class TestMendThirtyTwo")
     # tests
     tt = open(os.path.join(HERE, "tests_final.out"), encoding="utf-8").read() if os.path.exists(os.path.join(HERE, "tests_final.out")) else ""
     m = re.search(r"(\d+) passed", tt)

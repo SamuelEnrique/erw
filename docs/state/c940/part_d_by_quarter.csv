@@ -1,4 +1,4 @@
-# Chain 940, Part D: the largest single figure of each stage in each quarter's filings (by date filed), never a sum; from runs\c940\table31 and runs/c925/extract/manifest.csv (filings of 2022 to 2026). Built by runs/c940/partd/first_and_growth.py; no request. Internal.
+# Chain 940, Part D: the largest single figure of each stage in each quarter's filings (by date filed), never a sum; from runs\c940\table32 and runs/c925/extract/manifest.csv (filings of 2022 to 2026). Built by runs/c940/partd/first_and_growth.py; no request. Internal.
 slug,parent,quarter,stage,largest_single_mw,company,filed,form,link,measure_words
 aep,American Electric Power Co Inc,2024Q3,under agreement,15000,American Electric Power Co Inc,2024-07-30,8-K,https://www.sec.gov/Archives/edgar/data/4904/000000490424000080/a2q20248kpressreleaseex991.htm,incremental load by the end of the decade
 aep,American Electric Power Co Inc,2025Q1,not stated,20000,American Electric Power Co Inc,2025-02-13,8-K,https://www.sec.gov/Archives/edgar/data/4904/000000490425000025/a4q20248kpressreleaseex991.htm,new load by the end of the decade
@@ -84,6 +84,7 @@ cms,CMS Energy Corp,2025Q3,asked,9000,CMS Energy Corp,2025-07-31,8-K,https://www
 cms,CMS Energy Corp,2025Q3,under agreement,1000,Consumers Energy Co - (MI),2025-07-31,8-K,https://www.sec.gov/Archives/edgar/data/811156/000110465925072445/tm2522139d1_ex99-1.htm,load growth in our service territory
 cms,CMS Energy Corp,2025Q4,asked,9000,CMS Energy Corp,2025-10-30,8-K,https://www.sec.gov/Archives/edgar/data/811156/000110465925103975/tm2529773d1_ex99-2.htm,drive diversified growth across Michigan while maintaining affordability
 cms,CMS Energy Corp,2025Q4,under agreement,1000,CMS Energy Corp,2025-10-30,10-Q,https://www.sec.gov/Archives/edgar/data/811156/000081115625000077/cms-20250930.htm,incremental load growth in our service territory
+cms,CMS Energy Corp,2025Q4,in service,450,CMS Energy Corp,2025-10-30,8-K,https://www.sec.gov/Archives/edgar/data/811156/000110465925103975/tm2529773d1_ex99-2.htm,(continues the figure before it) Corning Inc
 cms,CMS Energy Corp,2026Q1,under agreement,1000,CMS Energy Corp,2026-02-10,10-K,https://www.sec.gov/Archives/edgar/data/811156/000081115626000004/cms-20251231.htm,incremental load growth in our service territory
 cms,CMS Energy Corp,2026Q2,asked,9000,CMS Energy Corp,2026-04-28,8-K,https://www.sec.gov/Archives/edgar/data/811156/000110465926049718/tm2612873d1_ex99-2.htm,Economic Development Pipeline drives numerous benefits
 cms,CMS Energy Corp,2026Q2,under agreement,1000,CMS Energy Corp,2026-04-28,10-Q,https://www.sec.gov/Archives/edgar/data/811156/000081115626000024/cms-20260331.htm,incremental load growth in our service territory
@@ -106,10 +107,13 @@ dte,DTE Energy Co,2025Q4,asked,6000,DTE Energy Co,2025-10-30,8-K,https://www.sec
 dte,DTE Energy Co,2025Q4,under agreement,1400,DTE Energy Co,2025-10-30,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634025000219/exhibit991-093025.htm,Executed
 dte,DTE Energy Co,2026Q1,asked,6000,DTE Energy Co,2026-02-17,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634026000051/ex992q425presentationfin.htm,underway Energy storage investments begin ramping up in
 dte,DTE Energy Co,2026Q1,under agreement,1400,DTE Energy Co,2026-02-17,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634026000051/ex992q425presentationfin.htm,demand ramping up over next 2 to 3
+dte,DTE Energy Co,2026Q1,not stated,1000,DTE Energy Co,2026-03-23,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634026000071/presentationfinal8k32326.htm,approved and in plan Google
 dte,DTE Energy Co,2026Q2,asked,5000,DTE Energy Co,2026-04-30,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634026000079/q126presentationfinal8k.htm,upside to plan Additional Pipeline
 dte,DTE Energy Co,2026Q2,under agreement,1400,DTE Energy Co,2026-04-30,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634026000079/q126presentationfinal8k.htm,existing customers Data center opportunities continue to progress
+dte,DTE Energy Co,2026Q2,not stated,1000,DTE Energy Co,2026-04-30,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634026000079/q126presentationfinal8k.htm,approved and in plan Google
 dte,DTE Energy Co,2026Q3,asked,6000,DTE Energy Co,2026-07-28,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634026000144/q226presentationfinal8k.htm,additional opportunities
 dte,DTE Energy Co,2026Q3,under agreement,2400,DTE Energy Co,2026-07-28,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634026000144/q226presentationfinal8k.htm,executed agreements today
+dte,DTE Energy Co,2026Q3,not stated,1000,DTE Energy Co,2026-07-28,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634026000144/q226presentationfinal8k.htm,approved and in plan Google
 dte,DTE Energy Co,2026Q4,asked,6000,DTE Energy Co,2026-11-05,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634026000166/q326presentationfinal8k.htm,in place ensure benefits are realized Strong -
 dte,DTE Energy Co,2026Q4,under agreement,2400,DTE Electric Company,2026-11-05,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634026000166/q326presentationfinal8k.htm,executed agreements today
 duke,Duke Energy Corp,2026Q2,under agreement,7600,Duke Energy Corp,2026-05-05,8-K,https://www.sec.gov/Archives/edgar/data/1326160/000132616026000022/er-20260331xearningsreleas.htm,economic development projects secured under Electric Service Agreements
