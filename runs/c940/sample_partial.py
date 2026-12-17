@@ -3,7 +3,7 @@ row. The eye reads drew kept rows and sentences that give no row; a figure such 
 row. This runs the reader (runs/c925/large_load_rows.py, rows_of) on every kept sentence of runs/c925/extract that gives a
 row on the table named, lists each figure it skips with its reason, and draws up to 60 with a fixed seed, printed with
 the words around the figure, to be read by eye. No request, no model.
-    python -I runs/c940/sample_partial.py TABLE_DIR EYE_DIR SEED
+    python -I runs/c940/sample_partial.py TABLE_DIR EYE_DIR SEED [--exclude EYE1,EYE2]
 writes EYE_DIR/partial_60_sample.csv and EYE_DIR/partial_print.txt, and prints the counts by reason.
 """
 import collections, csv, glob, hashlib, importlib.util, json, os, random, re, sys
@@ -17,6 +17,10 @@ spec.loader.exec_module(R)
 OPS, UL, PAR = R.companies()
 
 t, eye, seed = sys.argv[1], sys.argv[2], int(sys.argv[3])
+done = set()  # --exclude EYE1,EYE2: leave out the figures earlier draws took (by sentence sha1 and the figure's place k)
+if "--exclude" in sys.argv:
+    for d in sys.argv[sys.argv.index("--exclude") + 1].split(","):
+        done |= {(r["sha1"], r["k"]) for r in csv.DictReader(open(os.path.join(d, "partial_60_sample.csv"), encoding="utf-8"))}
 rows = [r for r in csv.DictReader(l for l in open(os.path.join(t, "large_load_utility_filings.csv"), encoding="utf-8") if not l.startswith("#"))]
 used = {r["x_sentence_sha1"] for r in rows if r["x_reader"].startswith("runs/c925/large_load_rows.py") and r["x_sentence_sha1"]}
 seen = set()
@@ -37,7 +41,9 @@ by = collections.Counter(re.sub(r"\s*\(.*", "", i["why"])[:60] for i in items)
 print(f"sentences that give a row: {len(seen)}; figures they leave out: {len(items)}")
 for k, n in by.most_common():
     print(f"{n:5d} {k}")
-pick = random.Random(seed).sample(items, min(60, len(items)))
+left = [i for i in items if (i["sha1"], str(i["k"])) not in done]
+print(f"left after the draws excluded: {len(left)}")
+pick = random.Random(seed).sample(left, min(60, len(left)))
 os.makedirs(eye, exist_ok=True)
 with open(os.path.join(eye, "partial_60_sample.csv"), "w", encoding="utf-8", newline="") as fh:
     w = csv.writer(fh)

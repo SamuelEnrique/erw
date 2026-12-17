@@ -18,6 +18,7 @@ build is `runs/c940/table132/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 21:39 UTC: C940-338: eye read 121, 60 more figures left out beside rows: 57 right, 3 KL (listed); eye 120's P22 corrected to KL. 46 of the 166 left to draw. If this window stops here: table137 is written; landing rows C940-70 to C940-74 requested; Part A goes on: the last 46 figures left out beside rows (sample_partial.py --exclude eye120,eye121, seed 94122), then probes and fresh eye reads on table137.
 - 21:38 UTC: C940-337: eye read 120, a new population: 60 of the 166 figures left out of sentences that give a row (sample_partial.py); 58 right, 2 KL (NextEra's copy of the merger chart); two list entries amended. If this window stops here: table137 is written; landing rows C940-70 to C940-74 requested; Part A goes on with probes and fresh eye reads (next seed 94121) on table137.
 - 21:33 UTC: C940-336: eye read 119 blind (59/60 as settled); one dropped sentence never drawn before, right; settled dropped 607. If this window stops here: table137 is written; landing rows C940-70 to C940-74 requested; Part A goes on with probes and fresh eye reads (next seed 94120) on table137.
 - 21:32 UTC: C940-335: periods against forms and filing dates: no change. If this window stops here: table137 is written; landing rows C940-70 to C940-74 requested; Part A goes on with probes and fresh eye reads (next seed 94119) on table137.

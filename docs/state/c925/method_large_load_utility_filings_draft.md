@@ -291,7 +291,7 @@ right, then mended (two companies named together in the sentence before give the
 were rightly left out. 4 hold figures of one PG&E deck that the slide reader does not read, and 1 was a figure then
 mended (PG&E's 10 GW of interest before application).
 
-Every kept row those and the later draws took (17 December 2026, 43 draws to 20:06 UTC, the last of the 45 rows no draw had taken, and 15 more to 21:38 UTC), given one verdict on the table
+Every kept row those and the later draws took (17 December 2026, 43 draws to 20:06 UTC, the last of the 45 rows no draw had taken, and 16 more to 21:39 UTC), given one verdict on the table
 of mends 85 to 133 (whose rows mends 134 and 135 leave as they are): all 751 of the generic reader's rows. A verdict counts only for a row whose fields have not changed
 since it was given; since a blind second read of the rows one draw alone had taken (eye reads 100 and 102, which agreed on 117 of 121; the
 4 others were each a kind the readers are told of), every row has at least two (the 751st, a row since mend 131, has eye read 110's and the one of
@@ -309,7 +309,7 @@ from probes that set the verdicts of copies of one figure side by side, and each
 of the list that name its figure).
 The dropped sentences the draws took (607, in 5,596 reads) are settled the same way, one verdict each: 568 rightly
 give no row, 12 are kinds the list holds, 17 give the figure a read found missed since its mend, and 10 give a row now
-(`runs/c940/settle_dropped.py`, `docs/state/c940/settled_dropped.csv`, C940-321). A figure left out of a sentence that gives another row is a third population: of the 166 on table137, a draw of 60 found 58 rightly left out and 2 of a kind the list holds, the merger slide's values in NextEra's copy (`runs/c940/sample_partial.py`, C940-337).
+(`runs/c940/settle_dropped.py`, `docs/state/c940/settled_dropped.csv`, C940-321). A figure left out of a sentence that gives another row is a third population: of the 166 on table137, two draws of 60 found 114 rightly left out and 6 of kinds the list holds (the merger slide's values in NextEra's copy, CenterPoint's chart of cumulative energization) (`runs/c940/sample_partial.py`, C940-337, C940-338).
 
 ## What it is not
 
