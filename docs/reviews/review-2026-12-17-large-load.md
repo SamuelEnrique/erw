@@ -34,6 +34,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:07 UTC
+
+- **C940-172, every MDU row read (table110: 50 rows in 15 groups); no change** (`runs/c940/probe_ns/mdu_rows110.out`):
+  - All 15 groups right. Applied Digital's first campus, 180 MW, reads under agreement through February 2025 and in service from May 2025 ("began to provide power"); the second, 225 MW asked of the NDPSC in October 2023 and raised to 350 MW, under agreement, then 50, 60 and 280 MW "currently online" (in service), with the 100 MW parts "expected to be online" keeping the agreement's stage; the 430 MW HPC campus (August 2026) under agreement; the 50 MW data center near Leola, SD, under agreement in twelve filings.
+  - The 10-Qs of 7 November 2024 and 20 February 2025 give both the 225 MW request and its raise to 350 MW; both are rows, each a sentence of its own (the rule on a figure a sentence changes holds within one sentence).
+
 ## 16:06 UTC
 
 - **C940-171, every Sempra (Oncor) row read (table110: 80 rows in 63 groups); no change** (`runs/c940/probe_ns/sempra_rows110.out`):
