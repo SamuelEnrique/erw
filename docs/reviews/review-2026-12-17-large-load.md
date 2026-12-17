@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:38 UTC
+
+- **C940-272, every row whose reading moved from table117 to table124, against the eye reads since (`runs/c940/changed_rows_read.py`, `runs/c940/probe_ns/changed_rows117_124.out`): each accounted for; no mend.**
+  - Table117 was the table of eye read 64. Compared on the fields a mend can move (stage, state, grid, kind, company, qualifier, service date, measure words): 4 rows are new and 23 changed; none went.
+  - The 4 new rows are PG&E's (the 40 MW in service, 4.6 GW in study, 10 GW asked and 1.8 GW not stated); PPL's 2.3 GW is the changed row the draws took. Eye reads drew each after its change, 1 to 4 times.
+  - The other 22 are rows of chain 900's Exelon deck reader, which the draws do not take. Their company changed by mend 122 (C940-243: "Exelon" written "Exelon Corp", "Mid-Atlantic" "Exelon Corp (Mid-Atlantic)"); one of them, the 17 GW of 12 February 2025, is also asked since C940-222. Nothing else in them moved.
+
 ## 18:37 UTC
 
 - **C940-271, eye read 85 (table124, seed 94085, `runs/c940/eye85/`): no mend.**
