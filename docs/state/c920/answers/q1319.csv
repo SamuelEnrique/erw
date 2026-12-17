@@ -1,5 +1,5 @@
 # Chain 920, q1319: In how many European Union countries did the sun make more electricity than the wind from January to August 2026, against the same months of 2019?
-# Built by docs/state/c920/answers/build_bp.py, 2026-12-17T04:18:40Z
+# Built by docs/state/c920/answers/build_bp.py, 2026-12-17T04:21:08Z
 # Careful: Eurostat's monthly electricity statistics (nrg_cb_pem), net production from the sun (RA400) and from the wind (RA300), January to August; the EU countries with all sixteen months of both. Nine countries lack a month of 2026 in Eurostat's file so far and are left out of 2026's count.
 # eurostat_electricity_monthly: Retrieved: 20261024T021336Z (UTC) by warehouse/connectors/eurostat_electricity_monthly.py; nrg_cb_pem retrieved 2026-10-24T02:05:57Z, nrg_cb_em 2026-10-24T02:05:25Z; Eurostat's last update 23/10/26 23:00:00
 # eurostat_electricity_monthly: Source: eurostat:nrg_cb_pem_nrg_cb_em Eurostat, Net electricity generation by type of fuel, monthly data (nrg_cb_pem) and Supply, transformation and consumption of electricity, monthly data (nrg_cb_em), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table

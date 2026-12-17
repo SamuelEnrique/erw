@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T04:18:40Z",
+ "built": "2026-12-17T04:21:08Z",
  "tables": {
   "eia_gas_prices_state_monthly": [
    "# Retrieved: 20261021T201723Z (UTC) by warehouse/connectors/eia_gas_prices_state.py; 0 requests of 30",
@@ -462,7 +462,7 @@
    "id": "q1312",
    "question": "In how many states are batteries the largest kind of capacity planned to start running in 2027, in EIA's list of September 2026?",
    "status": "answered",
-   "sentence": "Batteries are the largest kind of capacity planned to start running in 2027 in 8 of the 49 states with any, in EIA's list of September 2026: Arizona, California, Connecticut, Massachusetts, Minnesota, Montana, New Jersey and West Virginia. Solar leads in 30, wind in 5, gas in 4. Batteries are 26.8 GW of the 92.5 GW planned.",
+   "sentence": "Batteries are the largest kind of capacity planned to start running in 2027 in 8 of the 48 states with any and Puerto Rico (none in Puerto Rico), in EIA's list of September 2026: Arizona, California, Connecticut, Massachusetts, Minnesota, Montana, New Jersey and West Virginia. Solar leads in 30, wind in 5, gas in 4. Batteries are 26.8 GW of the 92.5 GW planned.",
    "figures": {
     "states": 49,
     "count_batteries": 8,

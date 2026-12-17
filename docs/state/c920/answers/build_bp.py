@@ -384,10 +384,11 @@ def main():
                "EIA-860M's planned generators (the September 2026 file), MW planned to start in 2027, by state and energy source, every status from planned to under "
                "construction; a plan, not a promise. MWH is battery storage, SUN solar, NG natural gas, WND wind.")
     bat = sorted(s for s in big if big[s] == "MWH")
+    assert "PR" in big and big["PR"] != "MWH" and not any(x in big for x in ("DC", "NH", "RI"))
     set_("q1312", f, "states", len(big)); set_("q1312", f, "count_batteries", len(bat)); set_("q1312", f, "list_batteries", " ".join(bat))
     set_("q1312", f, "count_solar", sum(1 for s in big if big[s] == "SUN")); set_("q1312", f, "count_gas", sum(1 for s in big if big[s] == "NG")); set_("q1312", f, "count_wind", sum(1 for s in big if big[s] == "WND"))
     set_("q1312", f, "batteries_mw", float(d[d.src == "MWH"].v.sum())); set_("q1312", f, "all_mw", float(d.v.sum()))
-    A["q1312"]["sentence"] = (f"Batteries are the largest kind of capacity planned to start running in 2027 in {len(bat)} of the {len(big)} states with any, in EIA's list of September "
+    A["q1312"]["sentence"] = (f"Batteries are the largest kind of capacity planned to start running in 2027 in {len(bat)} of the {len(big) - 1} states with any and Puerto Rico (none in Puerto Rico), in EIA's list of September "
                               f"2026: Arizona, California, Connecticut, Massachusetts, Minnesota, Montana, New Jersey and West Virginia. Solar leads in {f['count_solar']}, wind in "
                               f"{f['count_wind']}, gas in {f['count_gas']}. Batteries are {f['batteries_mw'] / 1000:.1f} GW of the {f['all_mw'] / 1000:.1f} GW planned.")
 

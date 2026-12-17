@@ -1,5 +1,5 @@
 # Chain 920, q1302: In how many of the 48 contiguous states was the average home's electricity bill $150 a month or more from January to September 2026, against the same months of 2019?
-# Built by docs/state/c920/answers/build_bp.py, 2026-12-17T04:18:40Z
+# Built by docs/state/c920/answers/build_bp.py, 2026-12-17T04:21:08Z
 # Careful: EIA's residential price (revenue over sales) times residential sales, January to September, over the mean of the nine months' residential customers, over nine: dollars a month as paid, every charge on the bill. The 48 contiguous states with every month of the three series (Colorado and New Mexico lack a month of 2026). Use per home moves with the weather and the price with the rates.
 # eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
