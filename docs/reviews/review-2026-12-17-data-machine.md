@@ -4,6 +4,23 @@ Samuel's word of 17 December, 00:40 PST, part (3): (a) the stale IEA row in Supa
 failures that kept the data machine's page files off main. This page says what was found and what changed. Items marked
 **For Samuel** wait on a ruling.
 
+**Update, 19:30 UTC 17 December:**
+
+- **The mends landed** in landing AJ (merge `568fa96bb`, 10:23 UTC, 0 differences on the 29 pages).
+- **The main checkout was brought up to that merge before 17:00 UTC.** The daily task's bash opens the run script
+  before its sync pulls main, so it had to be on disk beforehand.
+- **But the data machine's run of 17 December did not run.** Its task waits 60 minutes for the data lock (`--wait
+  60`), and GitHub's daily of 14:00 UTC (run 50070090725) held the lock from 14:34 to after 18:00:
+  - its step "Pull, validate, rebuild coverage" took 3 h 6 min (14:34 to 17:40);
+  - its commit `0ea22b88e` reached main at 17:40, and the run ended in success at 18:45.
+- **What the data machine's task did:** it wrote "not taken" at 18:00 and ended. `docs/machines.md` says a missed run
+  is not started late, so it was not started by hand.
+- **What waits for the run of 18 December, 17:00 UTC:** the mends first run there, with the weekly files rebuilt. The
+  IEA prune and the live-set load (section 2) wait for that run's page files to reach main.
+
+**For Samuel:** if GitHub's daily keeps taking that long, the data machine misses again. A longer wait would also need
+the task's six-hour stop moved, so it is yours to set.
+
 ## 1. The four push-guard failures: what was wrong, and what changed
 
 The data machine's daily run commits its page files and pushes them to main only when the whole suite passes on the
