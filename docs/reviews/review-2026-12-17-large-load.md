@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:29 UTC
+
+- **C940-264, eye read 81 (table124, seed 94081, `runs/c940/eye81/`): no mend.**
+  - Kept rows: 55 of 60 right; 5 Known limits, each listed. WEC's copies with no state (K9, K11, K24, K27); CenterPoint's Batch Zero slide with no state (K46).
+  - Right, read in full: CenterPoint's slide of 23 April 2026, "10 gigawatts of new industrial load will provide ~$4 billion in anticipated savings for Texas residential & commercial customers", is a not-stated row in Texas. Its footnote's "connecting 10 gigawatts" is left out as a sensitivity (eye read 79 D22), so the figure stands once in the document (K32). Oncor's own 8-K and Sempra's of 5 November 2025 each give "over 16 gigawatts of load from various other industrial sectors", two filings (K41, K50). FirstEnergy's West Virginia and Maryland panel names two states, so it has none (K40).
+  - Dropped sentences: 59 of 60 right; 1 Known limit, PG&E's deck of 24 April 2025 (D53, C940-222). PSE&G's slide copy of "9,400 megawatts" of inquiries has its row from the release of the same filing (D42).
+
 ## 18:28 UTC
 
 - **C940-263, eye reads 64 to 80 together (17 reads, `runs/c940/probe_ns/eye_known_share80.out`, `eye_verdicts64_80.out`).** C940-238 counted reads 64 to 72.
