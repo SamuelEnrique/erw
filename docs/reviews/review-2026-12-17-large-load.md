@@ -36,6 +36,14 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 13:54 UTC
 
+- **C940-112, eye read 33 (a draw of all of table73, seed 94033): no mend** (`runs/c940/eye33/`):
+  - Kept rows: 58 of 60 right.
+    - K31 not right: Oncor's Batch Zero chart, a Known limits kind.
+    - K22 not sure: CenterPoint's slide "10 gigawatts of new industrial load will provide ~$4 billion in anticipated savings" (23 April 2026) is kept as not stated, but the same filing's footnote on "connecting 10 gigawatts" is left out as a sensitivity (eye read 30 D18). Either reading fits the words. The row stays.
+  - Dropped sentences: 60 of 60 right.
+
+## 13:54 UTC
+
 - **C940-111, eye read 32 (a draw of all of table73, seed 94032): no mend** (`runs/c940/eye32/`):
   - Kept rows: 58 of 60 right. Both not right are Known limits kinds:
     - K18: the merged slide's 21 GW named to Dominion. NextEra's footnote shows it is FPL's share.

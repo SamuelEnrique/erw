@@ -18,6 +18,7 @@ build is `runs/c940/table73/` (written) (not in git; `runs/c940/table73.build.ou
 
 ## State, newest first
 
+- 13:54 UTC (session 26023): eye read 33 on table73 (58 of 60 and 60 of 60, no mend); review C940-112. Next: eye read 34.
 - 13:54 UTC (session 26023): eye read 32 on table73 (58 of 60 kept, 59 of 60 dropped and 1 not sure; no mend; a Known limits line); review C940-111. Next: eye read 33.
 - 13:53 UTC (session 26023): the three largest utilities' 46 rows read, opening holds (review C940-110). Next: eye read 32.
 - 13:52 UTC (session 26023): eye read 31 on table73 (58 and 60 of 60, no mend); review C940-109. Next: eye read 32.
