@@ -18,6 +18,9 @@ build is `runs/c940/table66/` (written) (not in git; `runs/c940/table66.build.ou
 
 ## State, newest first
 
+- 13:27 UTC (session 26023): Known limits read again on table66 (one mended item out, one double item merged, the rest
+  hold); method note paragraph on the reads by reason. Next: Part G's rows checked against table66, then Part F's
+  sheet's new rows read.
 - 13:26 UTC (session 26023): eye read 22 on table64 (kept 56 of 60, dropped 59 of 60); mend 65 (SCE's 10-year system
   forecast out; Edison none named) and mend 66 (FPL's 12 GW in advanced discussions); table66 written at 13:26 UTC
   (997 rows); 205 pass; review C940-96; landing row C940-46. Next: method note, then Known limits read again on table66.
