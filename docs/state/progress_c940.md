@@ -18,6 +18,7 @@ build is `runs/c940/table131/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 19:50 UTC: C940-295: every row that differs between table113 (read whole) and table131 read (19 changed rows, each by a recorded mend; 22 new rows right), no mend. If this window stops here: table131 is written; landing row C940-67 requested; Part A goes on with eye reads (next seed 94098) and probes on table131.
 - 19:49 UTC: C940-294: eye read 97 on table131 (42 of 60 rows right, 13 Known limits, 5 Q4; dropped 60 of 60), no mend. If this window stops here: table131 is written; landing row C940-67 requested; Part A goes on with eye reads (next seed 94098) and probes on table131.
 - 19:48 UTC: C940-293: any dropped figure kept nowhere that day with load and stage words just before (51, each left out by a written rule), no mend. If this window stops here: table131 is written; landing row C940-67 requested; Part A goes on with eye reads (next seed 94097) and probes on table131.
 - 19:47 UTC: C940-292: figures dropped with no load word beside them and kept nowhere that day (23, all right to leave out), no mend. If this window stops here: table131 is written; landing row C940-67 requested; Part A goes on with eye reads (next seed 94097) and probes on table131.

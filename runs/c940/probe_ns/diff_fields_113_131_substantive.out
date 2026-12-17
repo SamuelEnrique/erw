@@ -1,0 +1,57 @@
+dte 2026-09-28 4000 asked (dtebusinessupdate92826fi.htm)
+     x_stage_words: 'Opportunities' -> 'discussions'
+     x_stage_basis: 'the sentence' -> 'the figure before it'
+aes 2025-02-28 310 under agreement (q42024earningsreleaseexs.htm)
+     status: 'not stated' -> 'under agreement'
+     x_stage_words: '' -> 'Signed or awarded 6.8 GW of new contracts'
+     x_stage_basis: '' -> 'the sentence before'
+ppl 2026-11-06 2300 under agreement (ppl-9302026exhibit991.htm)
+     x_state_basis: 'the text read before it names the state' -> 'the companies named together, their one shared state in EIA-861'
+     x_grid_basis: "the named company's balancing authority in EIA-861" -> 'the companies named together, their one balancing authority in EIA-861'
+aes 2025-03-11 2100 under agreement (aes-20241231.htm)
+     status: 'not stated' -> 'under agreement'
+     x_stage_words: '' -> 'signed 6.8 GW of new contracts'
+     x_stage_basis: '' -> 'the sentence before'
+dte 2026-03-23 4000 asked (presentationfinal8k32326.htm)
+     x_stage_words: 'Opportunities' -> 'discussions'
+     x_stage_basis: 'the sentence' -> 'the figure before it'
+sempra 2024-04-02 26000 not stated (d819603dex991.htm)
+     status: 'asked' -> 'not stated'
+     x_stage_words: 'pipeline' -> ''
+     x_stage_basis: 'the sentence' -> ''
+dominion 2026-05-18 21000 asked (d158175dex992.htm)
+     x_whose: "the company's" -> "another body's, by the sentence: a chart of the combined companies (NextEra Energy Resourc"
+sempra 2024-04-02 2600 asked (d819603dex991.htm)
+     x_stage_words: 'pipeline' -> 'queue'
+     x_stage_basis: 'the figure before it' -> 'the sentence'
+ameren 2026-09-28 3900 not stated (tm2626189d1_8k.htm)
+     x_qualifier: '' -> 'range from 2.9 (the upper figure taken)'
+dte 2026-11-05 4000 asked (q326presentationfinal8k.htm)
+     x_stage_words: 'Opportunities' -> 'discussions'
+     x_stage_basis: 'the sentence' -> 'the figure before it'
+aes 2025-03-11 310 under agreement (aes-20241231.htm)
+     status: 'not stated' -> 'under agreement'
+     x_stage_words: '' -> 'signed 6.8 GW of new contracts'
+     x_stage_basis: '' -> 'the sentence before'
+dte 2025-11-07 4000 asked (a2025eeipresentationfina.htm)
+     x_stage_words: 'queue' -> 'opportunities'
+     x_stage_basis: 'the sentence' -> 'the figure before it'
+dte 2026-04-30 4000 asked (q126presentationfinal8k.htm)
+     x_stage_words: 'Opportunities' -> 'discussions'
+     x_stage_basis: 'the sentence' -> 'the figure before it'
+ameren 2026-09-28 6000 not stated (tm2626189d1_8k.htm)
+     x_qualifier: '' -> 'range from 5 (the upper figure taken)'
+dominion 2026-05-18 132000 asked (d158175dex992.htm)
+     x_whose: "the company's" -> "another body's, by the sentence: a chart of the combined companies (NextEra Energy Resourc"
+brighthorizon 2022-08-03 75 under agreement (ex-99q22022earningsrelease.htm)
+     x_load_kind: 'large load; data centers not named in the sentence or the text read before it' -> 'not data centers (the figure it continues)'
+exelon 2025-02-12 17000 asked (exc-20250212ex992.htm)
+     status: 'not stated' -> 'asked'
+     x_stage_words: '' -> 'pipeline'
+     x_stage_basis: "the reader's measure" -> 'another sentence of the same document, as the generic reader reads it'
+ameren 2026-09-28 9000 not stated (tm2626189d1_8k.htm)
+     x_qualifier: '' -> 'range from 6 (the upper figure taken)'
+dte 2026-05-15 4000 asked (a2026agapresentationfina.htm)
+     x_stage_words: 'Opportunities' -> 'discussions'
+     x_stage_basis: 'the sentence' -> 'the figure before it'
+rows with a substantive change: 19

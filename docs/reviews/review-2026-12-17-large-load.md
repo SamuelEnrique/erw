@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:50 UTC
+
+- **C940-295, every row that differs between table113 (whose rows were all read whole, C940-175 and C940-176) and table131 (`runs/c940/diff_tables.py`, `runs/c940/diff_fields.py`; `runs/c940/probe_ns/diff113_131.out`, `diff_fields_113_131.out`, `diff_fields_113_131_substantive.out`): no mend.**
+  - 5 rows gone, 22 new, and of the 969 rows in both, 239 with a column changed. 221 of those changes only fill in the accession, and 23 the parties and utility basis, of chain 900's readers' rows ("Exelon" to "Exelon Corp", "Mid-Atlantic" to "Exelon Corp (Mid-Atlantic)", mend 122).
+  - 19 rows changed in class, stage, kind, owner, qualifier or state basis, each by a mend this review records: AES's 310 MW and 2.1 GW under "signed 6.8 GW of new contracts" (mend 117); Sempra's 26 GW of 2 April 2024 (mend 129) and its 2.6 GW's stage words; the merger slide's 132 GW and 21 GW, another body's (mend 116); DTE's 4 GW of "3-4 GW", whose stage word moved to "discussions" (the Known limit on a range's upper figure); Ameren's ranges of 28 September 2026, now with the qualifier "the upper figure taken"; Black Hills's option to 75 MW (mend 114); Exelon's 17 GW of 12 February 2025, asked (mend 120); PPL's 2.3 GW, whose state now comes from the companies named together.
+  - The 22 new rows are mends 117 to 131's, each read when made, and two read now: CMS's "105 MW of new or expanding load - estimated to create ~4,000 jobs" (3 February 2022), not stated, MI; PG&E's "Energized first 40 MW data center under historic San Jose Implementation Agreement" (12 February 2026), in service, CA. Both right.
+
 ## 19:49 UTC
 
 - **C940-294, eye read 97 on table131 (seed 94097, `runs/c940/eye97/`): no mend.**
