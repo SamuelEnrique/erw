@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:11 UTC
+
+- **C940-250, eye read 75 (table123, seed 94075, `runs/c940/eye75/`): no mend.**
+  - Kept rows: 50 of 60 right; 10 Known limits, each listed. CMS's charts (K2, K40); WEC's I-94 copy with no state (K3); CenterPoint's ~4.2 GW slide segment (K5); the merger deck's template text (K6); NorthWestern's slides naming no state (K9, K29, K42); FirstEnergy's 30,000 MW of studies read as data centers (K43); Black Hills's "3 GW+" taking WY from a project's name (K53). Alliant's 900 MW "for the QTS Madison site" falls to Alliant, as C940-211 decided.
+  - Dropped sentences: 60 of 60 right. CenterPoint's "~14 GWs of expected Batch Zero eligible submissions" (28 July 2026) is a repeat whose row stands; it also carries "not load: natural gas" from the bullet before ("Ohio natural gas LDC sale"), which loses nothing here. West Virginia's "50 GW by 2050 initiative" in FirstEnergy's decks is the state's goal.
+
 ## 18:10 UTC
 
 - **C940-249, stage bases on table123: the rare ones read whole; no change.** The sentence 484, the reader's measure (chain 900's) 162, the figure before 65 (C940-209), the sentence before 42 (C940-208), PG&E's deck stage labels 42, none (not stated and none named) 169. The 14 others, all right:
