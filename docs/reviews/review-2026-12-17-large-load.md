@@ -34,6 +34,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:05 UTC
+
+- **C940-169, every NorthWestern row read (table110: 94 rows in 46 groups); no change** (`runs/c940/probe_ns/northwestern_rows110.out`):
+  - All 46 groups right. The slides' three Montana customers read in order: Sabey Data Centers 50 MW growing to 250 MW, then 200 MW (letter of intent, then development agreement, terminated by 5 November 2026); Atlas Power 75 MW to 150 MW; Quantica 175 MW to 500 MW by 2030 (letter of intent), then 25 MW to 1,100 MW (development agreement). The 10-Qs' and releases' combined figures follow: 75 to 400 MW (letters of intent), 175 to 1,100 MW, 150 to 1,500 MW (development agreements), 75 to 1,250 MW (the remaining agreements).
+  - Each combined figure is two rows on its day, the release (chain 900's sentences, read by the generic reader) and the 10-Q, as the method note keeps one sentence in two documents. The release's copies name no state, as their sentences name none (but 31 July 2025's, "in Montana"); the 10-Qs' take Montana from the sentence before, except 5 November 2026, whose two sentences before name none. NorthWestern's slides of 5 June and 3 September 2025 give their items no state: they sit under a heading that names none (already read in eye reads 48 and 49, C940-145 and C940-147).
+
 ## 16:04 UTC
 
 - **C940-168, every DTE row read (table110: 81 rows in 43 groups of figure, stage, state, date and kind); no change** (`runs/c940/company_read.py`, `runs/c940/probe_ns/dte_rows110.out`):
