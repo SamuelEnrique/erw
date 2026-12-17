@@ -1,0 +1,31 @@
+# Chain 920, q1497: Of the requests that entered America's interconnection queues in 2015, what share had begun operating by the end of 2025, against those of 2010 and of 2018?
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
+# Careful: Berkeley Lab's Queued Up file, interconnection requests through the end of 2025 in the seven ISOs and the non-ISO West and Southeast: each request by the year it entered a queue, and its status at the end of 2025 (operational, withdrawn, active, suspended). A request is one project's ask to connect; a project may file more than one, and capacity is the MW asked for.
+# lbnl_interconnection_queue: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261004T023527Z-local (2026-10-04T02:35:27Z); that run's own header of the table follows
+# lbnl_interconnection_queue: Retrieved: 2026-10-02T09:16:25Z (UTC) from https://eta-publications.lbl.gov/sites/default/files/2026-05/lbnl_ix_queue_data_file_thru2025.xlsx (Last-Modified Thu, 07 May 2026 18:07:07 GMT); written by warehouse/connectors/lbnl_queues.py, run 20261002T091835Z
+# lbnl_interconnection_queue: Source: lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up: 2026 Edition data file, https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics
+table,entity,variable,ts_utc,value,role,label
+lbnl_interconnection_queue,lbnl:entered_2010,requests_active,2010-01-01T00:00:00Z,10.0,"Requests entered in 2010, active at the end of 2025 (count)",2010 active
+lbnl_interconnection_queue,lbnl:entered_2010,mw_active,2010-01-01T00:00:00Z,1601.5,"Requests entered in 2010, active at the end of 2025 (MW)",2010 active MW
+lbnl_interconnection_queue,lbnl:entered_2010,requests_operational,2010-01-01T00:00:00Z,235.0,"Requests entered in 2010, operational at the end of 2025 (count)",2010 operational
+lbnl_interconnection_queue,lbnl:entered_2010,mw_operational,2010-01-01T00:00:00Z,15847.973003147124,"Requests entered in 2010, operational at the end of 2025 (MW)",2010 operational MW
+lbnl_interconnection_queue,lbnl:entered_2010,requests_suspended,2010-01-01T00:00:00Z,3.0,"Requests entered in 2010, suspended at the end of 2025 (count)",2010 suspended
+lbnl_interconnection_queue,lbnl:entered_2010,mw_suspended,2010-01-01T00:00:00Z,1050.0,"Requests entered in 2010, suspended at the end of 2025 (MW)",2010 suspended MW
+lbnl_interconnection_queue,lbnl:entered_2010,requests_withdrawn,2010-01-01T00:00:00Z,1018.0,"Requests entered in 2010, withdrawn at the end of 2025 (count)",2010 withdrawn
+lbnl_interconnection_queue,lbnl:entered_2010,mw_withdrawn,2010-01-01T00:00:00Z,101504.04400007629,"Requests entered in 2010, withdrawn at the end of 2025 (MW)",2010 withdrawn MW
+lbnl_interconnection_queue,lbnl:entered_2015,requests_active,2015-01-01T00:00:00Z,63.0,"Requests entered in 2015, active at the end of 2025 (count)",2015 active
+lbnl_interconnection_queue,lbnl:entered_2015,mw_active,2015-01-01T00:00:00Z,14389.883000006676,"Requests entered in 2015, active at the end of 2025 (MW)",2015 active MW
+lbnl_interconnection_queue,lbnl:entered_2015,requests_operational,2015-01-01T00:00:00Z,272.0,"Requests entered in 2015, operational at the end of 2025 (count)",2015 operational
+lbnl_interconnection_queue,lbnl:entered_2015,mw_operational,2015-01-01T00:00:00Z,37230.62000053119,"Requests entered in 2015, operational at the end of 2025 (MW)",2015 operational MW
+lbnl_interconnection_queue,lbnl:entered_2015,requests_suspended,2015-01-01T00:00:00Z,10.0,"Requests entered in 2015, suspended at the end of 2025 (count)",2015 suspended
+lbnl_interconnection_queue,lbnl:entered_2015,mw_suspended,2015-01-01T00:00:00Z,1448.3,"Requests entered in 2015, suspended at the end of 2025 (MW)",2015 suspended MW
+lbnl_interconnection_queue,lbnl:entered_2015,requests_withdrawn,2015-01-01T00:00:00Z,800.0,"Requests entered in 2015, withdrawn at the end of 2025 (count)",2015 withdrawn
+lbnl_interconnection_queue,lbnl:entered_2015,mw_withdrawn,2015-01-01T00:00:00Z,95554.18438673916,"Requests entered in 2015, withdrawn at the end of 2025 (MW)",2015 withdrawn MW
+lbnl_interconnection_queue,lbnl:entered_2018,requests_active,2018-01-01T00:00:00Z,289.0,"Requests entered in 2018, active at the end of 2025 (count)",2018 active
+lbnl_interconnection_queue,lbnl:entered_2018,mw_active,2018-01-01T00:00:00Z,57372.18900238037,"Requests entered in 2018, active at the end of 2025 (MW)",2018 active MW
+lbnl_interconnection_queue,lbnl:entered_2018,requests_operational,2018-01-01T00:00:00Z,272.0,"Requests entered in 2018, operational at the end of 2025 (count)",2018 operational
+lbnl_interconnection_queue,lbnl:entered_2018,mw_operational,2018-01-01T00:00:00Z,25553.466997666357,"Requests entered in 2018, operational at the end of 2025 (MW)",2018 operational MW
+lbnl_interconnection_queue,lbnl:entered_2018,requests_suspended,2018-01-01T00:00:00Z,59.0,"Requests entered in 2018, suspended at the end of 2025 (count)",2018 suspended
+lbnl_interconnection_queue,lbnl:entered_2018,mw_suspended,2018-01-01T00:00:00Z,9735.949999999999,"Requests entered in 2018, suspended at the end of 2025 (MW)",2018 suspended MW
+lbnl_interconnection_queue,lbnl:entered_2018,requests_withdrawn,2018-01-01T00:00:00Z,1424.0,"Requests entered in 2018, withdrawn at the end of 2025 (count)",2018 withdrawn
+lbnl_interconnection_queue,lbnl:entered_2018,mw_withdrawn,2018-01-01T00:00:00Z,226470.66624442747,"Requests entered in 2018, withdrawn at the end of 2025 (MW)",2018 withdrawn MW

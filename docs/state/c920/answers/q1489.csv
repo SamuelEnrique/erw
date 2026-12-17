@@ -1,0 +1,300 @@
+# Chain 920, q1489: In how many states did coal make more electricity than natural gas from January to September 2026, against the same months of 2008 and of 2016?
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
+# Careful: EIA-923's net generation by state, January to September, as the ERW groups it: coal (EIA's COW) against natural gas (NG); the 50 states and the District of Columbia; a state with no row for a fuel counts it as zero. 2026's months are EIA's preliminary figures. Net generation is by where the plant stands, not where its power is used; rooftop solar is not in the table.
+# state_generation_mix_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# state_generation_mix_monthly: Retrieved: 20261128T145958Z (UTC) by warehouse/derived/generation_mix.py
+# state_generation_mix_monthly: Source: erw:generation_mix ERW derived table, generation mix method (docs/methods/generation_mix.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/generation_mix.md
+table,entity,variable,ts_utc,value,role,label
+state_generation_mix_monthly,eia:AK,net_generation_coal_mwh,2008-01-01T00:00:00Z,459774.04,"Alaska: net_generation_coal_mwh, January to September 2008 (MWh)",AK 2008 coal
+state_generation_mix_monthly,eia:AK,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,2918873.16,"Alaska: net_generation_natural_gas_mwh, January to September 2008 (MWh)",AK 2008 natural_gas
+state_generation_mix_monthly,eia:AK,net_generation_coal_mwh,2016-01-01T00:00:00Z,452050.88,"Alaska: net_generation_coal_mwh, January to September 2016 (MWh)",AK 2016 coal
+state_generation_mix_monthly,eia:AK,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,2317530.87,"Alaska: net_generation_natural_gas_mwh, January to September 2016 (MWh)",AK 2016 natural_gas
+state_generation_mix_monthly,eia:AK,net_generation_coal_mwh,2026-01-01T00:00:00Z,577092.49,"Alaska: net_generation_coal_mwh, January to September 2026 (MWh)",AK 2026 coal
+state_generation_mix_monthly,eia:AK,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,2390735.98,"Alaska: net_generation_natural_gas_mwh, January to September 2026 (MWh)",AK 2026 natural_gas
+state_generation_mix_monthly,eia:AL,net_generation_coal_mwh,2008-01-01T00:00:00Z,57661945.53,"Alabama: net_generation_coal_mwh, January to September 2008 (MWh)",AL 2008 coal
+state_generation_mix_monthly,eia:AL,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,16880661.7,"Alabama: net_generation_natural_gas_mwh, January to September 2008 (MWh)",AL 2008 natural_gas
+state_generation_mix_monthly,eia:AL,net_generation_coal_mwh,2016-01-01T00:00:00Z,25618112.22,"Alabama: net_generation_coal_mwh, January to September 2016 (MWh)",AL 2016 coal
+state_generation_mix_monthly,eia:AL,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,44587055.87,"Alabama: net_generation_natural_gas_mwh, January to September 2016 (MWh)",AL 2016 natural_gas
+state_generation_mix_monthly,eia:AL,net_generation_coal_mwh,2026-01-01T00:00:00Z,15802311.33,"Alabama: net_generation_coal_mwh, January to September 2026 (MWh)",AL 2026 coal
+state_generation_mix_monthly,eia:AL,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,50917068.79,"Alabama: net_generation_natural_gas_mwh, January to September 2026 (MWh)",AL 2026 natural_gas
+state_generation_mix_monthly,eia:AR,net_generation_coal_mwh,2008-01-01T00:00:00Z,19191273.43,"Arkansas: net_generation_coal_mwh, January to September 2008 (MWh)",AR 2008 coal
+state_generation_mix_monthly,eia:AR,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,6672057.970000001,"Arkansas: net_generation_natural_gas_mwh, January to September 2008 (MWh)",AR 2008 natural_gas
+state_generation_mix_monthly,eia:AR,net_generation_coal_mwh,2016-01-01T00:00:00Z,16992971.22,"Arkansas: net_generation_coal_mwh, January to September 2016 (MWh)",AR 2016 coal
+state_generation_mix_monthly,eia:AR,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,14472262.33,"Arkansas: net_generation_natural_gas_mwh, January to September 2016 (MWh)",AR 2016 natural_gas
+state_generation_mix_monthly,eia:AR,net_generation_coal_mwh,2026-01-01T00:00:00Z,13681301.78,"Arkansas: net_generation_coal_mwh, January to September 2026 (MWh)",AR 2026 coal
+state_generation_mix_monthly,eia:AR,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,19021870.96,"Arkansas: net_generation_natural_gas_mwh, January to September 2026 (MWh)",AR 2026 natural_gas
+state_generation_mix_monthly,eia:AZ,net_generation_coal_mwh,2008-01-01T00:00:00Z,33107913.77,"Arizona: net_generation_coal_mwh, January to September 2008 (MWh)",AZ 2008 coal
+state_generation_mix_monthly,eia:AZ,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,30556713.32,"Arizona: net_generation_natural_gas_mwh, January to September 2008 (MWh)",AZ 2008 natural_gas
+state_generation_mix_monthly,eia:AZ,net_generation_coal_mwh,2016-01-01T00:00:00Z,22220911.63,"Arizona: net_generation_coal_mwh, January to September 2016 (MWh)",AZ 2016 coal
+state_generation_mix_monthly,eia:AZ,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,28623459.35,"Arizona: net_generation_natural_gas_mwh, January to September 2016 (MWh)",AZ 2016 natural_gas
+state_generation_mix_monthly,eia:AZ,net_generation_coal_mwh,2026-01-01T00:00:00Z,5853824.8100000005,"Arizona: net_generation_coal_mwh, January to September 2026 (MWh)",AZ 2026 coal
+state_generation_mix_monthly,eia:AZ,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,40921870.01,"Arizona: net_generation_natural_gas_mwh, January to September 2026 (MWh)",AZ 2026 natural_gas
+state_generation_mix_monthly,eia:CA,net_generation_coal_mwh,2008-01-01T00:00:00Z,1682568.18,"California: net_generation_coal_mwh, January to September 2008 (MWh)",CA 2008 coal
+state_generation_mix_monthly,eia:CA,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,89328061.46,"California: net_generation_natural_gas_mwh, January to September 2008 (MWh)",CA 2008 natural_gas
+state_generation_mix_monthly,eia:CA,net_generation_coal_mwh,2016-01-01T00:00:00Z,238660.8,"California: net_generation_coal_mwh, January to September 2016 (MWh)",CA 2016 coal
+state_generation_mix_monthly,eia:CA,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,72511002.4,"California: net_generation_natural_gas_mwh, January to September 2016 (MWh)",CA 2016 natural_gas
+state_generation_mix_monthly,eia:CA,net_generation_coal_mwh,2026-01-01T00:00:00Z,13728.460000000001,"California: net_generation_coal_mwh, January to September 2026 (MWh)",CA 2026 coal
+state_generation_mix_monthly,eia:CA,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,47756553.18,"California: net_generation_natural_gas_mwh, January to September 2026 (MWh)",CA 2026 natural_gas
+state_generation_mix_monthly,eia:CO,net_generation_coal_mwh,2008-01-01T00:00:00Z,26429612.83,"Colorado: net_generation_coal_mwh, January to September 2008 (MWh)",CO 2008 coal
+state_generation_mix_monthly,eia:CO,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,9977011.870000001,"Colorado: net_generation_natural_gas_mwh, January to September 2008 (MWh)",CO 2008 natural_gas
+state_generation_mix_monthly,eia:CO,net_generation_coal_mwh,2016-01-01T00:00:00Z,22108917.48,"Colorado: net_generation_coal_mwh, January to September 2016 (MWh)",CO 2016 coal
+state_generation_mix_monthly,eia:CO,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,10243776.3,"Colorado: net_generation_natural_gas_mwh, January to September 2016 (MWh)",CO 2016 natural_gas
+state_generation_mix_monthly,eia:CO,net_generation_coal_mwh,2026-01-01T00:00:00Z,6380203.05,"Colorado: net_generation_coal_mwh, January to September 2026 (MWh)",CO 2026 coal
+state_generation_mix_monthly,eia:CO,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,14874741.620000001,"Colorado: net_generation_natural_gas_mwh, January to September 2026 (MWh)",CO 2026 natural_gas
+state_generation_mix_monthly,eia:CT,net_generation_coal_mwh,2008-01-01T00:00:00Z,3287457.16,"Connecticut: net_generation_coal_mwh, January to September 2008 (MWh)",CT 2008 coal
+state_generation_mix_monthly,eia:CT,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,6021914.49,"Connecticut: net_generation_natural_gas_mwh, January to September 2008 (MWh)",CT 2008 natural_gas
+state_generation_mix_monthly,eia:CT,net_generation_coal_mwh,2016-01-01T00:00:00Z,91584.61,"Connecticut: net_generation_coal_mwh, January to September 2016 (MWh)",CT 2016 coal
+state_generation_mix_monthly,eia:CT,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,13668153.26,"Connecticut: net_generation_natural_gas_mwh, January to September 2016 (MWh)",CT 2016 natural_gas
+state_generation_mix_monthly,eia:CT,net_generation_coal_mwh,2026-01-01T00:00:00Z,0.0,"Connecticut: net_generation_coal_mwh, January to September 2026 (MWh)",CT 2026 coal
+state_generation_mix_monthly,eia:CT,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,19691348.68,"Connecticut: net_generation_natural_gas_mwh, January to September 2026 (MWh)",CT 2026 natural_gas
+state_generation_mix_monthly,eia:DC,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,17846.77,"the District of Columbia: net_generation_natural_gas_mwh, January to September 2016 (MWh)",DC 2016 natural_gas
+state_generation_mix_monthly,eia:DC,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,60639.31,"the District of Columbia: net_generation_natural_gas_mwh, January to September 2026 (MWh)",DC 2026 natural_gas
+state_generation_mix_monthly,eia:DE,net_generation_coal_mwh,2008-01-01T00:00:00Z,3965843.5500000003,"Delaware: net_generation_coal_mwh, January to September 2008 (MWh)",DE 2008 coal
+state_generation_mix_monthly,eia:DE,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,1164123.35,"Delaware: net_generation_natural_gas_mwh, January to September 2008 (MWh)",DE 2008 natural_gas
+state_generation_mix_monthly,eia:DE,net_generation_coal_mwh,2016-01-01T00:00:00Z,471105.61,"Delaware: net_generation_coal_mwh, January to September 2016 (MWh)",DE 2016 coal
+state_generation_mix_monthly,eia:DE,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,6165500.53,"Delaware: net_generation_natural_gas_mwh, January to September 2016 (MWh)",DE 2016 natural_gas
+state_generation_mix_monthly,eia:DE,net_generation_coal_mwh,2026-01-01T00:00:00Z,0.0,"Delaware: net_generation_coal_mwh, January to September 2026 (MWh)",DE 2026 coal
+state_generation_mix_monthly,eia:DE,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,3222755.7,"Delaware: net_generation_natural_gas_mwh, January to September 2026 (MWh)",DE 2026 natural_gas
+state_generation_mix_monthly,eia:FL,net_generation_coal_mwh,2008-01-01T00:00:00Z,50416367.02,"Florida: net_generation_coal_mwh, January to September 2008 (MWh)",FL 2008 coal
+state_generation_mix_monthly,eia:FL,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,80866727.05,"Florida: net_generation_natural_gas_mwh, January to September 2008 (MWh)",FL 2008 natural_gas
+state_generation_mix_monthly,eia:FL,net_generation_coal_mwh,2016-01-01T00:00:00Z,29601523.09,"Florida: net_generation_coal_mwh, January to September 2016 (MWh)",FL 2016 coal
+state_generation_mix_monthly,eia:FL,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,124035464.48,"Florida: net_generation_natural_gas_mwh, January to September 2016 (MWh)",FL 2016 natural_gas
+state_generation_mix_monthly,eia:FL,net_generation_coal_mwh,2026-01-01T00:00:00Z,9709076.73,"Florida: net_generation_coal_mwh, January to September 2026 (MWh)",FL 2026 coal
+state_generation_mix_monthly,eia:FL,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,154239667.67000002,"Florida: net_generation_natural_gas_mwh, January to September 2026 (MWh)",FL 2026 natural_gas
+state_generation_mix_monthly,eia:GA,net_generation_coal_mwh,2008-01-01T00:00:00Z,67314307.1,"Georgia: net_generation_coal_mwh, January to September 2008 (MWh)",GA 2008 coal
+state_generation_mix_monthly,eia:GA,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,10223250.73,"Georgia: net_generation_natural_gas_mwh, January to September 2008 (MWh)",GA 2008 natural_gas
+state_generation_mix_monthly,eia:GA,net_generation_coal_mwh,2016-01-01T00:00:00Z,29841626.880000003,"Georgia: net_generation_coal_mwh, January to September 2016 (MWh)",GA 2016 coal
+state_generation_mix_monthly,eia:GA,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,41871201.269999996,"Georgia: net_generation_natural_gas_mwh, January to September 2016 (MWh)",GA 2016 natural_gas
+state_generation_mix_monthly,eia:GA,net_generation_coal_mwh,2026-01-01T00:00:00Z,17531831.59,"Georgia: net_generation_coal_mwh, January to September 2026 (MWh)",GA 2026 coal
+state_generation_mix_monthly,eia:GA,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,46225126.34,"Georgia: net_generation_natural_gas_mwh, January to September 2026 (MWh)",GA 2026 natural_gas
+state_generation_mix_monthly,eia:HI,net_generation_coal_mwh,2008-01-01T00:00:00Z,1237699.97,"Hawaii: net_generation_coal_mwh, January to September 2008 (MWh)",HI 2008 coal
+state_generation_mix_monthly,eia:HI,net_generation_coal_mwh,2016-01-01T00:00:00Z,1118133.83,"Hawaii: net_generation_coal_mwh, January to September 2016 (MWh)",HI 2016 coal
+state_generation_mix_monthly,eia:IA,net_generation_coal_mwh,2008-01-01T00:00:00Z,30070724.69,"Iowa: net_generation_coal_mwh, January to September 2008 (MWh)",IA 2008 coal
+state_generation_mix_monthly,eia:IA,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,1527767.75,"Iowa: net_generation_natural_gas_mwh, January to September 2008 (MWh)",IA 2008 natural_gas
+state_generation_mix_monthly,eia:IA,net_generation_coal_mwh,2016-01-01T00:00:00Z,19166447.14,"Iowa: net_generation_coal_mwh, January to September 2016 (MWh)",IA 2016 coal
+state_generation_mix_monthly,eia:IA,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,2549418.93,"Iowa: net_generation_natural_gas_mwh, January to September 2016 (MWh)",IA 2016 natural_gas
+state_generation_mix_monthly,eia:IA,net_generation_coal_mwh,2026-01-01T00:00:00Z,16060272.46,"Iowa: net_generation_coal_mwh, January to September 2026 (MWh)",IA 2026 coal
+state_generation_mix_monthly,eia:IA,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,6354654.06,"Iowa: net_generation_natural_gas_mwh, January to September 2026 (MWh)",IA 2026 natural_gas
+state_generation_mix_monthly,eia:ID,net_generation_coal_mwh,2008-01-01T00:00:00Z,59199.82,"Idaho: net_generation_coal_mwh, January to September 2008 (MWh)",ID 2008 coal
+state_generation_mix_monthly,eia:ID,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,1266026.74,"Idaho: net_generation_natural_gas_mwh, January to September 2008 (MWh)",ID 2008 natural_gas
+state_generation_mix_monthly,eia:ID,net_generation_coal_mwh,2016-01-01T00:00:00Z,19061.19,"Idaho: net_generation_coal_mwh, January to September 2016 (MWh)",ID 2016 coal
+state_generation_mix_monthly,eia:ID,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,2771467.3200000003,"Idaho: net_generation_natural_gas_mwh, January to September 2016 (MWh)",ID 2016 natural_gas
+state_generation_mix_monthly,eia:ID,net_generation_coal_mwh,2026-01-01T00:00:00Z,0.0,"Idaho: net_generation_coal_mwh, January to September 2026 (MWh)",ID 2026 coal
+state_generation_mix_monthly,eia:ID,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,4488373.75,"Idaho: net_generation_natural_gas_mwh, January to September 2026 (MWh)",ID 2026 natural_gas
+state_generation_mix_monthly,eia:IL,net_generation_coal_mwh,2008-01-01T00:00:00Z,72488482.52,"Illinois: net_generation_coal_mwh, January to September 2008 (MWh)",IL 2008 coal
+state_generation_mix_monthly,eia:IL,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,3551978.07,"Illinois: net_generation_natural_gas_mwh, January to September 2008 (MWh)",IL 2008 natural_gas
+state_generation_mix_monthly,eia:IL,net_generation_coal_mwh,2016-01-01T00:00:00Z,45513529.28,"Illinois: net_generation_coal_mwh, January to September 2016 (MWh)",IL 2016 coal
+state_generation_mix_monthly,eia:IL,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,13974677.14,"Illinois: net_generation_natural_gas_mwh, January to September 2016 (MWh)",IL 2016 natural_gas
+state_generation_mix_monthly,eia:IL,net_generation_coal_mwh,2026-01-01T00:00:00Z,21824156.79,"Illinois: net_generation_coal_mwh, January to September 2026 (MWh)",IL 2026 coal
+state_generation_mix_monthly,eia:IL,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,26736570.07,"Illinois: net_generation_natural_gas_mwh, January to September 2026 (MWh)",IL 2026 natural_gas
+state_generation_mix_monthly,eia:IN,net_generation_coal_mwh,2008-01-01T00:00:00Z,92049199.83,"Indiana: net_generation_coal_mwh, January to September 2008 (MWh)",IN 2008 coal
+state_generation_mix_monthly,eia:IN,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,2989965.19,"Indiana: net_generation_natural_gas_mwh, January to September 2008 (MWh)",IN 2008 natural_gas
+state_generation_mix_monthly,eia:IN,net_generation_coal_mwh,2016-01-01T00:00:00Z,55049821.42,"Indiana: net_generation_coal_mwh, January to September 2016 (MWh)",IN 2016 coal
+state_generation_mix_monthly,eia:IN,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,14920587.95,"Indiana: net_generation_natural_gas_mwh, January to September 2016 (MWh)",IN 2016 natural_gas
+state_generation_mix_monthly,eia:IN,net_generation_coal_mwh,2026-01-01T00:00:00Z,34929481.18,"Indiana: net_generation_coal_mwh, January to September 2026 (MWh)",IN 2026 coal
+state_generation_mix_monthly,eia:IN,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,31045812.810000002,"Indiana: net_generation_natural_gas_mwh, January to September 2026 (MWh)",IN 2026 natural_gas
+state_generation_mix_monthly,eia:KS,net_generation_coal_mwh,2008-01-01T00:00:00Z,25803456.009999998,"Kansas: net_generation_coal_mwh, January to September 2008 (MWh)",KS 2008 coal
+state_generation_mix_monthly,eia:KS,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,1699389.58,"Kansas: net_generation_natural_gas_mwh, January to September 2008 (MWh)",KS 2008 natural_gas
+state_generation_mix_monthly,eia:KS,net_generation_coal_mwh,2016-01-01T00:00:00Z,17420228.78,"Kansas: net_generation_coal_mwh, January to September 2016 (MWh)",KS 2016 coal
+state_generation_mix_monthly,eia:KS,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,1660064.22,"Kansas: net_generation_natural_gas_mwh, January to September 2016 (MWh)",KS 2016 natural_gas
+state_generation_mix_monthly,eia:KS,net_generation_coal_mwh,2026-01-01T00:00:00Z,13968072.32,"Kansas: net_generation_coal_mwh, January to September 2026 (MWh)",KS 2026 coal
+state_generation_mix_monthly,eia:KS,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,3348091.4000000004,"Kansas: net_generation_natural_gas_mwh, January to September 2026 (MWh)",KS 2026 natural_gas
+state_generation_mix_monthly,eia:KY,net_generation_coal_mwh,2008-01-01T00:00:00Z,68607409.28,"Kentucky: net_generation_coal_mwh, January to September 2008 (MWh)",KY 2008 coal
+state_generation_mix_monthly,eia:KY,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,902742.9299999999,"Kentucky: net_generation_natural_gas_mwh, January to September 2008 (MWh)",KY 2008 natural_gas
+state_generation_mix_monthly,eia:KY,net_generation_coal_mwh,2016-01-01T00:00:00Z,50876966.14,"Kentucky: net_generation_coal_mwh, January to September 2016 (MWh)",KY 2016 coal
+state_generation_mix_monthly,eia:KY,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,6480044.05,"Kentucky: net_generation_natural_gas_mwh, January to September 2016 (MWh)",KY 2016 natural_gas
+state_generation_mix_monthly,eia:KY,net_generation_coal_mwh,2026-01-01T00:00:00Z,34838052.56,"Kentucky: net_generation_coal_mwh, January to September 2026 (MWh)",KY 2026 coal
+state_generation_mix_monthly,eia:KY,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,15738090.77,"Kentucky: net_generation_natural_gas_mwh, January to September 2026 (MWh)",KY 2026 natural_gas
+state_generation_mix_monthly,eia:LA,net_generation_coal_mwh,2008-01-01T00:00:00Z,18394319.03,"Louisiana: net_generation_coal_mwh, January to September 2008 (MWh)",LA 2008 coal
+state_generation_mix_monthly,eia:LA,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,35261771.13,"Louisiana: net_generation_natural_gas_mwh, January to September 2008 (MWh)",LA 2008 natural_gas
+state_generation_mix_monthly,eia:LA,net_generation_coal_mwh,2016-01-01T00:00:00Z,9360679.61,"Louisiana: net_generation_coal_mwh, January to September 2016 (MWh)",LA 2016 coal
+state_generation_mix_monthly,eia:LA,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,52316114.510000005,"Louisiana: net_generation_natural_gas_mwh, January to September 2016 (MWh)",LA 2016 natural_gas
+state_generation_mix_monthly,eia:LA,net_generation_coal_mwh,2026-01-01T00:00:00Z,4382000.91,"Louisiana: net_generation_coal_mwh, January to September 2026 (MWh)",LA 2026 coal
+state_generation_mix_monthly,eia:LA,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,58789502.58,"Louisiana: net_generation_natural_gas_mwh, January to September 2026 (MWh)",LA 2026 natural_gas
+state_generation_mix_monthly,eia:MA,net_generation_coal_mwh,2008-01-01T00:00:00Z,7626642.74,"Massachusetts: net_generation_coal_mwh, January to September 2008 (MWh)",MA 2008 coal
+state_generation_mix_monthly,eia:MA,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,16073933.68,"Massachusetts: net_generation_natural_gas_mwh, January to September 2008 (MWh)",MA 2008 natural_gas
+state_generation_mix_monthly,eia:MA,net_generation_coal_mwh,2016-01-01T00:00:00Z,1449770.74,"Massachusetts: net_generation_coal_mwh, January to September 2016 (MWh)",MA 2016 coal
+state_generation_mix_monthly,eia:MA,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,17534058.259999998,"Massachusetts: net_generation_natural_gas_mwh, January to September 2016 (MWh)",MA 2016 natural_gas
+state_generation_mix_monthly,eia:MA,net_generation_coal_mwh,2026-01-01T00:00:00Z,0.0,"Massachusetts: net_generation_coal_mwh, January to September 2026 (MWh)",MA 2026 coal
+state_generation_mix_monthly,eia:MA,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,9195104.52,"Massachusetts: net_generation_natural_gas_mwh, January to September 2026 (MWh)",MA 2026 natural_gas
+state_generation_mix_monthly,eia:MD,net_generation_coal_mwh,2008-01-01T00:00:00Z,21095503.22,"Maryland: net_generation_coal_mwh, January to September 2008 (MWh)",MD 2008 coal
+state_generation_mix_monthly,eia:MD,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,1477578.78,"Maryland: net_generation_natural_gas_mwh, January to September 2008 (MWh)",MD 2008 natural_gas
+state_generation_mix_monthly,eia:MD,net_generation_coal_mwh,2016-01-01T00:00:00Z,11003169.19,"Maryland: net_generation_coal_mwh, January to September 2016 (MWh)",MD 2016 coal
+state_generation_mix_monthly,eia:MD,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,4897791.64,"Maryland: net_generation_natural_gas_mwh, January to September 2016 (MWh)",MD 2016 natural_gas
+state_generation_mix_monthly,eia:MD,net_generation_coal_mwh,2026-01-01T00:00:00Z,2931892.59,"Maryland: net_generation_coal_mwh, January to September 2026 (MWh)",MD 2026 coal
+state_generation_mix_monthly,eia:MD,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,12467490.56,"Maryland: net_generation_natural_gas_mwh, January to September 2026 (MWh)",MD 2026 natural_gas
+state_generation_mix_monthly,eia:ME,net_generation_coal_mwh,2008-01-01T00:00:00Z,318079.74,"Maine: net_generation_coal_mwh, January to September 2008 (MWh)",ME 2008 coal
+state_generation_mix_monthly,eia:ME,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,5299955.02,"Maine: net_generation_natural_gas_mwh, January to September 2008 (MWh)",ME 2008 natural_gas
+state_generation_mix_monthly,eia:ME,net_generation_coal_mwh,2016-01-01T00:00:00Z,50202.16,"Maine: net_generation_coal_mwh, January to September 2016 (MWh)",ME 2016 coal
+state_generation_mix_monthly,eia:ME,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,2912606.1100000003,"Maine: net_generation_natural_gas_mwh, January to September 2016 (MWh)",ME 2016 natural_gas
+state_generation_mix_monthly,eia:ME,net_generation_coal_mwh,2026-01-01T00:00:00Z,16270.64,"Maine: net_generation_coal_mwh, January to September 2026 (MWh)",ME 2026 coal
+state_generation_mix_monthly,eia:ME,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,3853032.44,"Maine: net_generation_natural_gas_mwh, January to September 2026 (MWh)",ME 2026 natural_gas
+state_generation_mix_monthly,eia:MI,net_generation_coal_mwh,2008-01-01T00:00:00Z,52803423.37,"Michigan: net_generation_coal_mwh, January to September 2008 (MWh)",MI 2008 coal
+state_generation_mix_monthly,eia:MI,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,8101674.58,"Michigan: net_generation_natural_gas_mwh, January to September 2008 (MWh)",MI 2008 natural_gas
+state_generation_mix_monthly,eia:MI,net_generation_coal_mwh,2016-01-01T00:00:00Z,31115826.42,"Michigan: net_generation_coal_mwh, January to September 2016 (MWh)",MI 2016 coal
+state_generation_mix_monthly,eia:MI,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,23195013.84,"Michigan: net_generation_natural_gas_mwh, January to September 2016 (MWh)",MI 2016 natural_gas
+state_generation_mix_monthly,eia:MI,net_generation_coal_mwh,2026-01-01T00:00:00Z,16528922.45,"Michigan: net_generation_coal_mwh, January to September 2026 (MWh)",MI 2026 coal
+state_generation_mix_monthly,eia:MI,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,43248373.07,"Michigan: net_generation_natural_gas_mwh, January to September 2026 (MWh)",MI 2026 natural_gas
+state_generation_mix_monthly,eia:MN,net_generation_coal_mwh,2008-01-01T00:00:00Z,24436009.82,"Minnesota: net_generation_coal_mwh, January to September 2008 (MWh)",MN 2008 coal
+state_generation_mix_monthly,eia:MN,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,2072838.25,"Minnesota: net_generation_natural_gas_mwh, January to September 2008 (MWh)",MN 2008 natural_gas
+state_generation_mix_monthly,eia:MN,net_generation_coal_mwh,2016-01-01T00:00:00Z,16874057.97,"Minnesota: net_generation_coal_mwh, January to September 2016 (MWh)",MN 2016 coal
+state_generation_mix_monthly,eia:MN,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,7632486.67,"Minnesota: net_generation_natural_gas_mwh, January to September 2016 (MWh)",MN 2016 natural_gas
+state_generation_mix_monthly,eia:MN,net_generation_coal_mwh,2026-01-01T00:00:00Z,9448473.83,"Minnesota: net_generation_coal_mwh, January to September 2026 (MWh)",MN 2026 coal
+state_generation_mix_monthly,eia:MN,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,8427255.22,"Minnesota: net_generation_natural_gas_mwh, January to September 2026 (MWh)",MN 2026 natural_gas
+state_generation_mix_monthly,eia:MO,net_generation_coal_mwh,2008-01-01T00:00:00Z,56705513.78,"Missouri: net_generation_coal_mwh, January to September 2008 (MWh)",MO 2008 coal
+state_generation_mix_monthly,eia:MO,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,3526708.3899999997,"Missouri: net_generation_natural_gas_mwh, January to September 2008 (MWh)",MO 2008 natural_gas
+state_generation_mix_monthly,eia:MO,net_generation_coal_mwh,2016-01-01T00:00:00Z,47125950.28,"Missouri: net_generation_coal_mwh, January to September 2016 (MWh)",MO 2016 coal
+state_generation_mix_monthly,eia:MO,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,4984764.8100000005,"Missouri: net_generation_natural_gas_mwh, January to September 2016 (MWh)",MO 2016 natural_gas
+state_generation_mix_monthly,eia:MO,net_generation_coal_mwh,2026-01-01T00:00:00Z,29690912.37,"Missouri: net_generation_coal_mwh, January to September 2026 (MWh)",MO 2026 coal
+state_generation_mix_monthly,eia:MO,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,8362919.59,"Missouri: net_generation_natural_gas_mwh, January to September 2026 (MWh)",MO 2026 natural_gas
+state_generation_mix_monthly,eia:MS,net_generation_coal_mwh,2008-01-01T00:00:00Z,13551274.83,"Mississippi: net_generation_coal_mwh, January to September 2008 (MWh)",MS 2008 coal
+state_generation_mix_monthly,eia:MS,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,16199650.07,"Mississippi: net_generation_natural_gas_mwh, January to September 2008 (MWh)",MS 2008 natural_gas
+state_generation_mix_monthly,eia:MS,net_generation_coal_mwh,2016-01-01T00:00:00Z,4136743.75,"Mississippi: net_generation_coal_mwh, January to September 2016 (MWh)",MS 2016 coal
+state_generation_mix_monthly,eia:MS,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,39760493.33,"Mississippi: net_generation_natural_gas_mwh, January to September 2016 (MWh)",MS 2016 natural_gas
+state_generation_mix_monthly,eia:MS,net_generation_coal_mwh,2026-01-01T00:00:00Z,2490972.61,"Mississippi: net_generation_coal_mwh, January to September 2026 (MWh)",MS 2026 coal
+state_generation_mix_monthly,eia:MS,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,47106610.07,"Mississippi: net_generation_natural_gas_mwh, January to September 2026 (MWh)",MS 2026 natural_gas
+state_generation_mix_monthly,eia:MT,net_generation_coal_mwh,2008-01-01T00:00:00Z,13305693.99,"Montana: net_generation_coal_mwh, January to September 2008 (MWh)",MT 2008 coal
+state_generation_mix_monthly,eia:MT,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,50004.84,"Montana: net_generation_natural_gas_mwh, January to September 2008 (MWh)",MT 2008 natural_gas
+state_generation_mix_monthly,eia:MT,net_generation_coal_mwh,2016-01-01T00:00:00Z,10214220.72,"Montana: net_generation_coal_mwh, January to September 2016 (MWh)",MT 2016 coal
+state_generation_mix_monthly,eia:MT,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,382521.46,"Montana: net_generation_natural_gas_mwh, January to September 2016 (MWh)",MT 2016 natural_gas
+state_generation_mix_monthly,eia:MT,net_generation_coal_mwh,2026-01-01T00:00:00Z,5930481.17,"Montana: net_generation_coal_mwh, January to September 2026 (MWh)",MT 2026 coal
+state_generation_mix_monthly,eia:MT,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,864616.03,"Montana: net_generation_natural_gas_mwh, January to September 2026 (MWh)",MT 2026 natural_gas
+state_generation_mix_monthly,eia:NC,net_generation_coal_mwh,2008-01-01T00:00:00Z,59383424.82,"North Carolina: net_generation_coal_mwh, January to September 2008 (MWh)",NC 2008 coal
+state_generation_mix_monthly,eia:NC,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,3206913.26,"North Carolina: net_generation_natural_gas_mwh, January to September 2008 (MWh)",NC 2008 natural_gas
+state_generation_mix_monthly,eia:NC,net_generation_coal_mwh,2016-01-01T00:00:00Z,29726815.07,"North Carolina: net_generation_coal_mwh, January to September 2016 (MWh)",NC 2016 coal
+state_generation_mix_monthly,eia:NC,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,30819744.14,"North Carolina: net_generation_natural_gas_mwh, January to September 2016 (MWh)",NC 2016 natural_gas
+state_generation_mix_monthly,eia:NC,net_generation_coal_mwh,2026-01-01T00:00:00Z,15827274.61,"North Carolina: net_generation_coal_mwh, January to September 2026 (MWh)",NC 2026 coal
+state_generation_mix_monthly,eia:NC,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,46354496.230000004,"North Carolina: net_generation_natural_gas_mwh, January to September 2026 (MWh)",NC 2026 natural_gas
+state_generation_mix_monthly,eia:ND,net_generation_coal_mwh,2008-01-01T00:00:00Z,21768520.41,"North Dakota: net_generation_coal_mwh, January to September 2008 (MWh)",ND 2008 coal
+state_generation_mix_monthly,eia:ND,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,-30.720000000000002,"North Dakota: net_generation_natural_gas_mwh, January to September 2008 (MWh)",ND 2008 natural_gas
+state_generation_mix_monthly,eia:ND,net_generation_coal_mwh,2016-01-01T00:00:00Z,19761375.02,"North Dakota: net_generation_coal_mwh, January to September 2016 (MWh)",ND 2016 coal
+state_generation_mix_monthly,eia:ND,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,746520.3,"North Dakota: net_generation_natural_gas_mwh, January to September 2016 (MWh)",ND 2016 natural_gas
+state_generation_mix_monthly,eia:ND,net_generation_coal_mwh,2026-01-01T00:00:00Z,17872650.32,"North Dakota: net_generation_coal_mwh, January to September 2026 (MWh)",ND 2026 coal
+state_generation_mix_monthly,eia:ND,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,2107568.3,"North Dakota: net_generation_natural_gas_mwh, January to September 2026 (MWh)",ND 2026 natural_gas
+state_generation_mix_monthly,eia:NE,net_generation_coal_mwh,2008-01-01T00:00:00Z,16645726.66,"Nebraska: net_generation_coal_mwh, January to September 2008 (MWh)",NE 2008 coal
+state_generation_mix_monthly,eia:NE,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,573112.38,"Nebraska: net_generation_natural_gas_mwh, January to September 2008 (MWh)",NE 2008 natural_gas
+state_generation_mix_monthly,eia:NE,net_generation_coal_mwh,2016-01-01T00:00:00Z,16088826.57,"Nebraska: net_generation_coal_mwh, January to September 2016 (MWh)",NE 2016 coal
+state_generation_mix_monthly,eia:NE,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,413506.44,"Nebraska: net_generation_natural_gas_mwh, January to September 2016 (MWh)",NE 2016 natural_gas
+state_generation_mix_monthly,eia:NE,net_generation_coal_mwh,2026-01-01T00:00:00Z,13667576.62,"Nebraska: net_generation_coal_mwh, January to September 2026 (MWh)",NE 2026 coal
+state_generation_mix_monthly,eia:NE,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,1566700.8800000001,"Nebraska: net_generation_natural_gas_mwh, January to September 2026 (MWh)",NE 2026 natural_gas
+state_generation_mix_monthly,eia:NH,net_generation_coal_mwh,2008-01-01T00:00:00Z,2490714.4499999997,"New Hampshire: net_generation_coal_mwh, January to September 2008 (MWh)",NH 2008 coal
+state_generation_mix_monthly,eia:NH,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,5331087.5,"New Hampshire: net_generation_natural_gas_mwh, January to September 2008 (MWh)",NH 2008 natural_gas
+state_generation_mix_monthly,eia:NH,net_generation_coal_mwh,2016-01-01T00:00:00Z,264840.35,"New Hampshire: net_generation_coal_mwh, January to September 2016 (MWh)",NH 2016 coal
+state_generation_mix_monthly,eia:NH,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,3671524.91,"New Hampshire: net_generation_natural_gas_mwh, January to September 2016 (MWh)",NH 2016 natural_gas
+state_generation_mix_monthly,eia:NH,net_generation_coal_mwh,2026-01-01T00:00:00Z,0.0,"New Hampshire: net_generation_coal_mwh, January to September 2026 (MWh)",NH 2026 coal
+state_generation_mix_monthly,eia:NH,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,4597429.0200000005,"New Hampshire: net_generation_natural_gas_mwh, January to September 2026 (MWh)",NH 2026 natural_gas
+state_generation_mix_monthly,eia:NJ,net_generation_coal_mwh,2008-01-01T00:00:00Z,7276330.399999999,"New Jersey: net_generation_coal_mwh, January to September 2008 (MWh)",NJ 2008 coal
+state_generation_mix_monthly,eia:NJ,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,16906119.56,"New Jersey: net_generation_natural_gas_mwh, January to September 2008 (MWh)",NJ 2008 natural_gas
+state_generation_mix_monthly,eia:NJ,net_generation_coal_mwh,2016-01-01T00:00:00Z,1014648.1900000001,"New Jersey: net_generation_coal_mwh, January to September 2016 (MWh)",NJ 2016 coal
+state_generation_mix_monthly,eia:NJ,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,34493315.12,"New Jersey: net_generation_natural_gas_mwh, January to September 2016 (MWh)",NJ 2016 natural_gas
+state_generation_mix_monthly,eia:NJ,net_generation_coal_mwh,2026-01-01T00:00:00Z,0.0,"New Jersey: net_generation_coal_mwh, January to September 2026 (MWh)",NJ 2026 coal
+state_generation_mix_monthly,eia:NJ,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,22402433.81,"New Jersey: net_generation_natural_gas_mwh, January to September 2026 (MWh)",NJ 2026 natural_gas
+state_generation_mix_monthly,eia:NM,net_generation_coal_mwh,2008-01-01T00:00:00Z,19467512.35,"New Mexico: net_generation_coal_mwh, January to September 2008 (MWh)",NM 2008 coal
+state_generation_mix_monthly,eia:NM,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,5791509.390000001,"New Mexico: net_generation_natural_gas_mwh, January to September 2008 (MWh)",NM 2008 natural_gas
+state_generation_mix_monthly,eia:NM,net_generation_coal_mwh,2016-01-01T00:00:00Z,12485177.65,"New Mexico: net_generation_coal_mwh, January to September 2016 (MWh)",NM 2016 coal
+state_generation_mix_monthly,eia:NM,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,7761268.59,"New Mexico: net_generation_natural_gas_mwh, January to September 2016 (MWh)",NM 2016 natural_gas
+state_generation_mix_monthly,eia:NM,net_generation_coal_mwh,2026-01-01T00:00:00Z,6942138.19,"New Mexico: net_generation_coal_mwh, January to September 2026 (MWh)",NM 2026 coal
+state_generation_mix_monthly,eia:NM,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,9089481.42,"New Mexico: net_generation_natural_gas_mwh, January to September 2026 (MWh)",NM 2026 natural_gas
+state_generation_mix_monthly,eia:NV,net_generation_coal_mwh,2008-01-01T00:00:00Z,5608290.15,"Nevada: net_generation_coal_mwh, January to September 2008 (MWh)",NV 2008 coal
+state_generation_mix_monthly,eia:NV,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,18045738.08,"Nevada: net_generation_natural_gas_mwh, January to September 2008 (MWh)",NV 2008 natural_gas
+state_generation_mix_monthly,eia:NV,net_generation_coal_mwh,2016-01-01T00:00:00Z,1894455.69,"Nevada: net_generation_coal_mwh, January to September 2016 (MWh)",NV 2016 coal
+state_generation_mix_monthly,eia:NV,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,22403734.009999998,"Nevada: net_generation_natural_gas_mwh, January to September 2016 (MWh)",NV 2016 natural_gas
+state_generation_mix_monthly,eia:NV,net_generation_coal_mwh,2026-01-01T00:00:00Z,801202.38,"Nevada: net_generation_coal_mwh, January to September 2026 (MWh)",NV 2026 coal
+state_generation_mix_monthly,eia:NV,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,20815818.61,"Nevada: net_generation_natural_gas_mwh, January to September 2026 (MWh)",NV 2026 natural_gas
+state_generation_mix_monthly,eia:NY,net_generation_coal_mwh,2008-01-01T00:00:00Z,14894540.88,"New York: net_generation_coal_mwh, January to September 2008 (MWh)",NY 2008 coal
+state_generation_mix_monthly,eia:NY,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,33687490.26,"New York: net_generation_natural_gas_mwh, January to September 2008 (MWh)",NY 2008 natural_gas
+state_generation_mix_monthly,eia:NY,net_generation_coal_mwh,2016-01-01T00:00:00Z,1578754.8299999998,"New York: net_generation_coal_mwh, January to September 2016 (MWh)",NY 2016 coal
+state_generation_mix_monthly,eia:NY,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,45188411.25,"New York: net_generation_natural_gas_mwh, January to September 2016 (MWh)",NY 2016 natural_gas
+state_generation_mix_monthly,eia:NY,net_generation_coal_mwh,2026-01-01T00:00:00Z,0.0,"New York: net_generation_coal_mwh, January to September 2026 (MWh)",NY 2026 coal
+state_generation_mix_monthly,eia:NY,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,50889835.62,"New York: net_generation_natural_gas_mwh, January to September 2026 (MWh)",NY 2026 natural_gas
+state_generation_mix_monthly,eia:OH,net_generation_coal_mwh,2008-01-01T00:00:00Z,98957334.25,"Ohio: net_generation_coal_mwh, January to September 2008 (MWh)",OH 2008 coal
+state_generation_mix_monthly,eia:OH,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,2164539.98,"Ohio: net_generation_natural_gas_mwh, January to September 2008 (MWh)",OH 2008 natural_gas
+state_generation_mix_monthly,eia:OH,net_generation_coal_mwh,2016-01-01T00:00:00Z,52236509.08,"Ohio: net_generation_coal_mwh, January to September 2016 (MWh)",OH 2016 coal
+state_generation_mix_monthly,eia:OH,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,23240569.97,"Ohio: net_generation_natural_gas_mwh, January to September 2016 (MWh)",OH 2016 natural_gas
+state_generation_mix_monthly,eia:OH,net_generation_coal_mwh,2026-01-01T00:00:00Z,25570683.57,"Ohio: net_generation_coal_mwh, January to September 2026 (MWh)",OH 2026 coal
+state_generation_mix_monthly,eia:OH,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,69130599.38,"Ohio: net_generation_natural_gas_mwh, January to September 2026 (MWh)",OH 2026 natural_gas
+state_generation_mix_monthly,eia:OK,net_generation_coal_mwh,2008-01-01T00:00:00Z,27205877.32,"Oklahoma: net_generation_coal_mwh, January to September 2008 (MWh)",OK 2008 coal
+state_generation_mix_monthly,eia:OK,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,25913815.06,"Oklahoma: net_generation_natural_gas_mwh, January to September 2008 (MWh)",OK 2008 natural_gas
+state_generation_mix_monthly,eia:OK,net_generation_coal_mwh,2016-01-01T00:00:00Z,13183289.700000001,"Oklahoma: net_generation_coal_mwh, January to September 2016 (MWh)",OK 2016 coal
+state_generation_mix_monthly,eia:OK,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,29034599.43,"Oklahoma: net_generation_natural_gas_mwh, January to September 2016 (MWh)",OK 2016 natural_gas
+state_generation_mix_monthly,eia:OK,net_generation_coal_mwh,2026-01-01T00:00:00Z,5053157.07,"Oklahoma: net_generation_coal_mwh, January to September 2026 (MWh)",OK 2026 coal
+state_generation_mix_monthly,eia:OK,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,34015800.47,"Oklahoma: net_generation_natural_gas_mwh, January to September 2026 (MWh)",OK 2026 natural_gas
+state_generation_mix_monthly,eia:OR,net_generation_coal_mwh,2008-01-01T00:00:00Z,2806844.7199999997,"Oregon: net_generation_coal_mwh, January to September 2008 (MWh)",OR 2008 coal
+state_generation_mix_monthly,eia:OR,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,12366200.870000001,"Oregon: net_generation_natural_gas_mwh, January to September 2008 (MWh)",OR 2008 natural_gas
+state_generation_mix_monthly,eia:OR,net_generation_coal_mwh,2016-01-01T00:00:00Z,1376945.37,"Oregon: net_generation_coal_mwh, January to September 2016 (MWh)",OR 2016 coal
+state_generation_mix_monthly,eia:OR,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,11242262.28,"Oregon: net_generation_natural_gas_mwh, January to September 2016 (MWh)",OR 2016 natural_gas
+state_generation_mix_monthly,eia:OR,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,15789269.729999999,"Oregon: net_generation_natural_gas_mwh, January to September 2026 (MWh)",OR 2026 natural_gas
+state_generation_mix_monthly,eia:PA,net_generation_coal_mwh,2008-01-01T00:00:00Z,88982334.17,"Pennsylvania: net_generation_coal_mwh, January to September 2008 (MWh)",PA 2008 coal
+state_generation_mix_monthly,eia:PA,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,14098899.2,"Pennsylvania: net_generation_natural_gas_mwh, January to September 2008 (MWh)",PA 2008 natural_gas
+state_generation_mix_monthly,eia:PA,net_generation_coal_mwh,2016-01-01T00:00:00Z,42018586.94,"Pennsylvania: net_generation_coal_mwh, January to September 2016 (MWh)",PA 2016 coal
+state_generation_mix_monthly,eia:PA,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,51850647.79,"Pennsylvania: net_generation_natural_gas_mwh, January to September 2016 (MWh)",PA 2016 natural_gas
+state_generation_mix_monthly,eia:PA,net_generation_coal_mwh,2026-01-01T00:00:00Z,12981566.92,"Pennsylvania: net_generation_coal_mwh, January to September 2026 (MWh)",PA 2026 coal
+state_generation_mix_monthly,eia:PA,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,110135614.74,"Pennsylvania: net_generation_natural_gas_mwh, January to September 2026 (MWh)",PA 2026 natural_gas
+state_generation_mix_monthly,eia:RI,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,5497564.74,"Rhode Island: net_generation_natural_gas_mwh, January to September 2008 (MWh)",RI 2008 natural_gas
+state_generation_mix_monthly,eia:RI,net_generation_coal_mwh,2016-01-01T00:00:00Z,0.0,"Rhode Island: net_generation_coal_mwh, January to September 2016 (MWh)",RI 2016 coal
+state_generation_mix_monthly,eia:RI,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,5081046.66,"Rhode Island: net_generation_natural_gas_mwh, January to September 2016 (MWh)",RI 2016 natural_gas
+state_generation_mix_monthly,eia:RI,net_generation_coal_mwh,2026-01-01T00:00:00Z,0.0,"Rhode Island: net_generation_coal_mwh, January to September 2026 (MWh)",RI 2026 coal
+state_generation_mix_monthly,eia:RI,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,5572398.42,"Rhode Island: net_generation_natural_gas_mwh, January to September 2026 (MWh)",RI 2026 natural_gas
+state_generation_mix_monthly,eia:SC,net_generation_coal_mwh,2008-01-01T00:00:00Z,32944916.18,"South Carolina: net_generation_coal_mwh, January to September 2008 (MWh)",SC 2008 coal
+state_generation_mix_monthly,eia:SC,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,4368088.12,"South Carolina: net_generation_natural_gas_mwh, January to September 2008 (MWh)",SC 2008 natural_gas
+state_generation_mix_monthly,eia:SC,net_generation_coal_mwh,2016-01-01T00:00:00Z,16939732.29,"South Carolina: net_generation_coal_mwh, January to September 2016 (MWh)",SC 2016 coal
+state_generation_mix_monthly,eia:SC,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,12393725.73,"South Carolina: net_generation_natural_gas_mwh, January to September 2016 (MWh)",SC 2016 natural_gas
+state_generation_mix_monthly,eia:SC,net_generation_coal_mwh,2026-01-01T00:00:00Z,14388846.32,"South Carolina: net_generation_coal_mwh, January to September 2026 (MWh)",SC 2026 coal
+state_generation_mix_monthly,eia:SC,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,18889575.25,"South Carolina: net_generation_natural_gas_mwh, January to September 2026 (MWh)",SC 2026 natural_gas
+state_generation_mix_monthly,eia:SD,net_generation_coal_mwh,2008-01-01T00:00:00Z,2704068.8,"South Dakota: net_generation_coal_mwh, January to September 2008 (MWh)",SD 2008 coal
+state_generation_mix_monthly,eia:SD,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,213084.97,"South Dakota: net_generation_natural_gas_mwh, January to September 2008 (MWh)",SD 2008 natural_gas
+state_generation_mix_monthly,eia:SD,net_generation_coal_mwh,2016-01-01T00:00:00Z,1646940.27,"South Dakota: net_generation_coal_mwh, January to September 2016 (MWh)",SD 2016 coal
+state_generation_mix_monthly,eia:SD,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,751014.34,"South Dakota: net_generation_natural_gas_mwh, January to September 2016 (MWh)",SD 2016 natural_gas
+state_generation_mix_monthly,eia:SD,net_generation_coal_mwh,2026-01-01T00:00:00Z,1179610.73,"South Dakota: net_generation_coal_mwh, January to September 2026 (MWh)",SD 2026 coal
+state_generation_mix_monthly,eia:SD,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,1863791.96,"South Dakota: net_generation_natural_gas_mwh, January to September 2026 (MWh)",SD 2026 natural_gas
+state_generation_mix_monthly,eia:TN,net_generation_coal_mwh,2008-01-01T00:00:00Z,44228645.7,"Tennessee: net_generation_coal_mwh, January to September 2008 (MWh)",TN 2008 coal
+state_generation_mix_monthly,eia:TN,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,411690.54,"Tennessee: net_generation_natural_gas_mwh, January to September 2008 (MWh)",TN 2008 natural_gas
+state_generation_mix_monthly,eia:TN,net_generation_coal_mwh,2016-01-01T00:00:00Z,24390069.62,"Tennessee: net_generation_coal_mwh, January to September 2016 (MWh)",TN 2016 coal
+state_generation_mix_monthly,eia:TN,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,8918329.71,"Tennessee: net_generation_natural_gas_mwh, January to September 2016 (MWh)",TN 2016 natural_gas
+state_generation_mix_monthly,eia:TN,net_generation_coal_mwh,2026-01-01T00:00:00Z,14651449.64,"Tennessee: net_generation_coal_mwh, January to September 2026 (MWh)",TN 2026 coal
+state_generation_mix_monthly,eia:TN,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,14168839.73,"Tennessee: net_generation_natural_gas_mwh, January to September 2026 (MWh)",TN 2026 natural_gas
+state_generation_mix_monthly,eia:TX,net_generation_coal_mwh,2008-01-01T00:00:00Z,112096738.13,"Texas: net_generation_coal_mwh, January to September 2008 (MWh)",TX 2008 coal
+state_generation_mix_monthly,eia:TX,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,155346459.63,"Texas: net_generation_natural_gas_mwh, January to September 2008 (MWh)",TX 2008 natural_gas
+state_generation_mix_monthly,eia:TX,net_generation_coal_mwh,2016-01-01T00:00:00Z,87461971.15,"Texas: net_generation_coal_mwh, January to September 2016 (MWh)",TX 2016 coal
+state_generation_mix_monthly,eia:TX,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,180890858.81,"Texas: net_generation_natural_gas_mwh, January to September 2016 (MWh)",TX 2016 natural_gas
+state_generation_mix_monthly,eia:TX,net_generation_coal_mwh,2026-01-01T00:00:00Z,50219721.67,"Texas: net_generation_coal_mwh, January to September 2026 (MWh)",TX 2026 coal
+state_generation_mix_monthly,eia:TX,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,229133571.75,"Texas: net_generation_natural_gas_mwh, January to September 2026 (MWh)",TX 2026 natural_gas
+state_generation_mix_monthly,eia:UT,net_generation_coal_mwh,2008-01-01T00:00:00Z,28342011.41,"Utah: net_generation_coal_mwh, January to September 2008 (MWh)",UT 2008 coal
+state_generation_mix_monthly,eia:UT,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,5581187.51,"Utah: net_generation_natural_gas_mwh, January to September 2008 (MWh)",UT 2008 natural_gas
+state_generation_mix_monthly,eia:UT,net_generation_coal_mwh,2016-01-01T00:00:00Z,18648052.68,"Utah: net_generation_coal_mwh, January to September 2016 (MWh)",UT 2016 coal
+state_generation_mix_monthly,eia:UT,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,6972983.9,"Utah: net_generation_natural_gas_mwh, January to September 2016 (MWh)",UT 2016 natural_gas
+state_generation_mix_monthly,eia:UT,net_generation_coal_mwh,2026-01-01T00:00:00Z,9594045.86,"Utah: net_generation_coal_mwh, January to September 2026 (MWh)",UT 2026 coal
+state_generation_mix_monthly,eia:UT,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,12334825.68,"Utah: net_generation_natural_gas_mwh, January to September 2026 (MWh)",UT 2026 natural_gas
+state_generation_mix_monthly,eia:VA,net_generation_coal_mwh,2008-01-01T00:00:00Z,24591320.38,"Virginia: net_generation_coal_mwh, January to September 2008 (MWh)",VA 2008 coal
+state_generation_mix_monthly,eia:VA,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,7557627.41,"Virginia: net_generation_natural_gas_mwh, January to September 2008 (MWh)",VA 2008 natural_gas
+state_generation_mix_monthly,eia:VA,net_generation_coal_mwh,2016-01-01T00:00:00Z,13178627.780000001,"Virginia: net_generation_coal_mwh, January to September 2016 (MWh)",VA 2016 coal
+state_generation_mix_monthly,eia:VA,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,32270706.66,"Virginia: net_generation_natural_gas_mwh, January to September 2016 (MWh)",VA 2016 natural_gas
+state_generation_mix_monthly,eia:VA,net_generation_coal_mwh,2026-01-01T00:00:00Z,2283119.77,"Virginia: net_generation_coal_mwh, January to September 2026 (MWh)",VA 2026 coal
+state_generation_mix_monthly,eia:VA,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,45801775.92,"Virginia: net_generation_natural_gas_mwh, January to September 2026 (MWh)",VA 2026 natural_gas
+state_generation_mix_monthly,eia:VT,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,1591.28,"Vermont: net_generation_natural_gas_mwh, January to September 2008 (MWh)",VT 2008 natural_gas
+state_generation_mix_monthly,eia:VT,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,1377.62,"Vermont: net_generation_natural_gas_mwh, January to September 2016 (MWh)",VT 2016 natural_gas
+state_generation_mix_monthly,eia:VT,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,1011.52,"Vermont: net_generation_natural_gas_mwh, January to September 2026 (MWh)",VT 2026 natural_gas
+state_generation_mix_monthly,eia:WA,net_generation_coal_mwh,2008-01-01T00:00:00Z,5893446.33,"Washington: net_generation_coal_mwh, January to September 2008 (MWh)",WA 2008 coal
+state_generation_mix_monthly,eia:WA,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,7603407.57,"Washington: net_generation_natural_gas_mwh, January to September 2008 (MWh)",WA 2008 natural_gas
+state_generation_mix_monthly,eia:WA,net_generation_coal_mwh,2016-01-01T00:00:00Z,2784152.09,"Washington: net_generation_coal_mwh, January to September 2016 (MWh)",WA 2016 coal
+state_generation_mix_monthly,eia:WA,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,8771337.19,"Washington: net_generation_natural_gas_mwh, January to September 2016 (MWh)",WA 2016 natural_gas
+state_generation_mix_monthly,eia:WA,net_generation_coal_mwh,2026-01-01T00:00:00Z,7129.83,"Washington: net_generation_coal_mwh, January to September 2026 (MWh)",WA 2026 coal
+state_generation_mix_monthly,eia:WA,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,8573189.67,"Washington: net_generation_natural_gas_mwh, January to September 2026 (MWh)",WA 2026 natural_gas
+state_generation_mix_monthly,eia:WI,net_generation_coal_mwh,2008-01-01T00:00:00Z,31304396.490000002,"Wisconsin: net_generation_coal_mwh, January to September 2008 (MWh)",WI 2008 coal
+state_generation_mix_monthly,eia:WI,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,4087530.3200000003,"Wisconsin: net_generation_natural_gas_mwh, January to September 2008 (MWh)",WI 2008 natural_gas
+state_generation_mix_monthly,eia:WI,net_generation_coal_mwh,2016-01-01T00:00:00Z,25225710.5,"Wisconsin: net_generation_coal_mwh, January to September 2016 (MWh)",WI 2016 coal
+state_generation_mix_monthly,eia:WI,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,13134495.25,"Wisconsin: net_generation_natural_gas_mwh, January to September 2016 (MWh)",WI 2016 natural_gas
+state_generation_mix_monthly,eia:WI,net_generation_coal_mwh,2026-01-01T00:00:00Z,16343959.84,"Wisconsin: net_generation_coal_mwh, January to September 2026 (MWh)",WI 2026 coal
+state_generation_mix_monthly,eia:WI,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,17427542.04,"Wisconsin: net_generation_natural_gas_mwh, January to September 2026 (MWh)",WI 2026 natural_gas
+state_generation_mix_monthly,eia:WV,net_generation_coal_mwh,2008-01-01T00:00:00Z,69575677.28,"West Virginia: net_generation_coal_mwh, January to September 2008 (MWh)",WV 2008 coal
+state_generation_mix_monthly,eia:WV,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,145289.42,"West Virginia: net_generation_natural_gas_mwh, January to September 2008 (MWh)",WV 2008 natural_gas
+state_generation_mix_monthly,eia:WV,net_generation_coal_mwh,2016-01-01T00:00:00Z,54557749.25,"West Virginia: net_generation_coal_mwh, January to September 2016 (MWh)",WV 2016 coal
+state_generation_mix_monthly,eia:WV,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,894841.53,"West Virginia: net_generation_natural_gas_mwh, January to September 2016 (MWh)",WV 2016 natural_gas
+state_generation_mix_monthly,eia:WV,net_generation_coal_mwh,2026-01-01T00:00:00Z,37333429.31,"West Virginia: net_generation_coal_mwh, January to September 2026 (MWh)",WV 2026 coal
+state_generation_mix_monthly,eia:WV,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,2873637.27,"West Virginia: net_generation_natural_gas_mwh, January to September 2026 (MWh)",WV 2026 natural_gas
+state_generation_mix_monthly,eia:WY,net_generation_coal_mwh,2008-01-01T00:00:00Z,32655236.66,"Wyoming: net_generation_coal_mwh, January to September 2008 (MWh)",WY 2008 coal
+state_generation_mix_monthly,eia:WY,net_generation_natural_gas_mwh,2008-01-01T00:00:00Z,369119.76,"Wyoming: net_generation_natural_gas_mwh, January to September 2008 (MWh)",WY 2008 natural_gas
+state_generation_mix_monthly,eia:WY,net_generation_coal_mwh,2016-01-01T00:00:00Z,29671903.419999998,"Wyoming: net_generation_coal_mwh, January to September 2016 (MWh)",WY 2016 coal
+state_generation_mix_monthly,eia:WY,net_generation_natural_gas_mwh,2016-01-01T00:00:00Z,573852.94,"Wyoming: net_generation_natural_gas_mwh, January to September 2016 (MWh)",WY 2016 natural_gas
+state_generation_mix_monthly,eia:WY,net_generation_coal_mwh,2026-01-01T00:00:00Z,15586834.08,"Wyoming: net_generation_coal_mwh, January to September 2026 (MWh)",WY 2026 coal
+state_generation_mix_monthly,eia:WY,net_generation_natural_gas_mwh,2026-01-01T00:00:00Z,5078845.83,"Wyoming: net_generation_natural_gas_mwh, January to September 2026 (MWh)",WY 2026 natural_gas

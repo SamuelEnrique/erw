@@ -1,0 +1,112 @@
+# Chain 920, q1491: Which states spent the most and the least on energy for each resident in 2024?
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
+# Careful: EIA's State Energy Data System: total energy expenditures, all sectors (homes, businesses, industry and transport, fuel bought for vehicles included), 2024, nominal dollars, over the Census Bureau's population estimate of 1 July 2024, the counties summed. Spending by industry and by trucks and planes is in the total, so a state with heavy industry or long hauls spends more per resident than its homes do.
+# eia_seds_state_energy: Retrieved: 20261021T215413Z (UTC) by warehouse/connectors/eia_seds.py; 0 requests of 20
+# eia_seds_state_energy: Source: eia:seds U.S. Energy Information Administration, State Energy Data System (API v2, route seds), https://www.eia.gov/state/seds/
+# eia_seds_state_energy: File holds 49140 rows, one snapshot; the previous file held 23660 rows. Per row, source, source_url and retrieved_at say where it came from.
+# census_county_population: Retrieved: 20261118T012649Z (UTC) by warehouse/connectors/census_county_population.py
+# census_county_population: Source: census:popest/intercensal_county_2010_2020 2010-2020 Intercensal County Population Estimates (by age group and sex), https://www.census.gov/data/datasets/time-series/demo/popest/intercensal-2010-2020-counties.html
+# census_county_population: Source: census:popest/co-est2025-alldata County Population Totals, Vintage 2025 (co-est2025-alldata.csv), https://www.census.gov/data/datasets/time-series/demo/popest/2020s-counties-total.html
+table,entity,variable,ts_utc,value,role,label
+eia_seds_state_energy,eia_seds:TETCV:AK,value,2024-01-01T00:00:00Z,8334200000.000001,"Alaska: total energy expenditures, 2024 (USD)",AK spend
+eia_seds_state_energy,eia_seds:TETCV:AL,value,2024-01-01T00:00:00Z,27120300000.0,"Alabama: total energy expenditures, 2024 (USD)",AL spend
+eia_seds_state_energy,eia_seds:TETCV:AR,value,2024-01-01T00:00:00Z,14722400000.0,"Arkansas: total energy expenditures, 2024 (USD)",AR spend
+eia_seds_state_energy,eia_seds:TETCV:AZ,value,2024-01-01T00:00:00Z,30963800000.0,"Arizona: total energy expenditures, 2024 (USD)",AZ spend
+eia_seds_state_energy,eia_seds:TETCV:CA,value,2024-01-01T00:00:00Z,192641800000.0,"California: total energy expenditures, 2024 (USD)",CA spend
+eia_seds_state_energy,eia_seds:TETCV:CO,value,2024-01-01T00:00:00Z,21963200000.0,"Colorado: total energy expenditures, 2024 (USD)",CO spend
+eia_seds_state_energy,eia_seds:TETCV:CT,value,2024-01-01T00:00:00Z,16731400000.000002,"Connecticut: total energy expenditures, 2024 (USD)",CT spend
+eia_seds_state_energy,eia_seds:TETCV:DC,value,2024-01-01T00:00:00Z,2589500000.0,"the District of Columbia: total energy expenditures, 2024 (USD)",DC spend
+eia_seds_state_energy,eia_seds:TETCV:DE,value,2024-01-01T00:00:00Z,4387200000.0,"Delaware: total energy expenditures, 2024 (USD)",DE spend
+eia_seds_state_energy,eia_seds:TETCV:FL,value,2024-01-01T00:00:00Z,81145600000.0,"Florida: total energy expenditures, 2024 (USD)",FL spend
+eia_seds_state_energy,eia_seds:TETCV:GA,value,2024-01-01T00:00:00Z,45981000000.0,"Georgia: total energy expenditures, 2024 (USD)",GA spend
+eia_seds_state_energy,eia_seds:TETCV:HI,value,2024-01-01T00:00:00Z,8005400000.0,"Hawaii: total energy expenditures, 2024 (USD)",HI spend
+eia_seds_state_energy,eia_seds:TETCV:IA,value,2024-01-01T00:00:00Z,17709300000.0,"Iowa: total energy expenditures, 2024 (USD)",IA spend
+eia_seds_state_energy,eia_seds:TETCV:ID,value,2024-01-01T00:00:00Z,8277299999.999999,"Idaho: total energy expenditures, 2024 (USD)",ID spend
+eia_seds_state_energy,eia_seds:TETCV:IL,value,2024-01-01T00:00:00Z,49440300000.0,"Illinois: total energy expenditures, 2024 (USD)",IL spend
+eia_seds_state_energy,eia_seds:TETCV:IN,value,2024-01-01T00:00:00Z,32919500000.0,"Indiana: total energy expenditures, 2024 (USD)",IN spend
+eia_seds_state_energy,eia_seds:TETCV:KS,value,2024-01-01T00:00:00Z,14278600000.0,"Kansas: total energy expenditures, 2024 (USD)",KS spend
+eia_seds_state_energy,eia_seds:TETCV:KY,value,2024-01-01T00:00:00Z,22302100000.0,"Kentucky: total energy expenditures, 2024 (USD)",KY spend
+eia_seds_state_energy,eia_seds:TETCV:LA,value,2024-01-01T00:00:00Z,33616100000.0,"Louisiana: total energy expenditures, 2024 (USD)",LA spend
+eia_seds_state_energy,eia_seds:TETCV:MA,value,2024-01-01T00:00:00Z,31079900000.0,"Massachusetts: total energy expenditures, 2024 (USD)",MA spend
+eia_seds_state_energy,eia_seds:TETCV:MD,value,2024-01-01T00:00:00Z,23067900000.0,"Maryland: total energy expenditures, 2024 (USD)",MD spend
+eia_seds_state_energy,eia_seds:TETCV:ME,value,2024-01-01T00:00:00Z,7311100000.0,"Maine: total energy expenditures, 2024 (USD)",ME spend
+eia_seds_state_energy,eia_seds:TETCV:MI,value,2024-01-01T00:00:00Z,40286100000.0,"Michigan: total energy expenditures, 2024 (USD)",MI spend
+eia_seds_state_energy,eia_seds:TETCV:MN,value,2024-01-01T00:00:00Z,24717700000.0,"Minnesota: total energy expenditures, 2024 (USD)",MN spend
+eia_seds_state_energy,eia_seds:TETCV:MO,value,2024-01-01T00:00:00Z,26950000000.0,"Missouri: total energy expenditures, 2024 (USD)",MO spend
+eia_seds_state_energy,eia_seds:TETCV:MS,value,2024-01-01T00:00:00Z,14886200000.0,"Mississippi: total energy expenditures, 2024 (USD)",MS spend
+eia_seds_state_energy,eia_seds:TETCV:MT,value,2024-01-01T00:00:00Z,5881400000.0,"Montana: total energy expenditures, 2024 (USD)",MT spend
+eia_seds_state_energy,eia_seds:TETCV:NC,value,2024-01-01T00:00:00Z,43631900000.0,"North Carolina: total energy expenditures, 2024 (USD)",NC spend
+eia_seds_state_energy,eia_seds:TETCV:ND,value,2024-01-01T00:00:00Z,6850000000.0,"North Dakota: total energy expenditures, 2024 (USD)",ND spend
+eia_seds_state_energy,eia_seds:TETCV:NE,value,2024-01-01T00:00:00Z,10480000000.0,"Nebraska: total energy expenditures, 2024 (USD)",NE spend
+eia_seds_state_energy,eia_seds:TETCV:NH,value,2024-01-01T00:00:00Z,6708200000.0,"New Hampshire: total energy expenditures, 2024 (USD)",NH spend
+eia_seds_state_energy,eia_seds:TETCV:NJ,value,2024-01-01T00:00:00Z,35976700000.0,"New Jersey: total energy expenditures, 2024 (USD)",NJ spend
+eia_seds_state_energy,eia_seds:TETCV:NM,value,2024-01-01T00:00:00Z,9511600000.0,"New Mexico: total energy expenditures, 2024 (USD)",NM spend
+eia_seds_state_energy,eia_seds:TETCV:NV,value,2024-01-01T00:00:00Z,14557900000.0,"Nevada: total energy expenditures, 2024 (USD)",NV spend
+eia_seds_state_energy,eia_seds:TETCV:NY,value,2024-01-01T00:00:00Z,71851300000.0,"New York: total energy expenditures, 2024 (USD)",NY spend
+eia_seds_state_energy,eia_seds:TETCV:OH,value,2024-01-01T00:00:00Z,50803800000.0,"Ohio: total energy expenditures, 2024 (USD)",OH spend
+eia_seds_state_energy,eia_seds:TETCV:OK,value,2024-01-01T00:00:00Z,20129700000.0,"Oklahoma: total energy expenditures, 2024 (USD)",OK spend
+eia_seds_state_energy,eia_seds:TETCV:OR,value,2024-01-01T00:00:00Z,18935400000.0,"Oregon: total energy expenditures, 2024 (USD)",OR spend
+eia_seds_state_energy,eia_seds:TETCV:PA,value,2024-01-01T00:00:00Z,53720900000.0,"Pennsylvania: total energy expenditures, 2024 (USD)",PA spend
+eia_seds_state_energy,eia_seds:TETCV:RI,value,2024-01-01T00:00:00Z,4752100000.0,"Rhode Island: total energy expenditures, 2024 (USD)",RI spend
+eia_seds_state_energy,eia_seds:TETCV:SC,value,2024-01-01T00:00:00Z,23757300000.0,"South Carolina: total energy expenditures, 2024 (USD)",SC spend
+eia_seds_state_energy,eia_seds:TETCV:SD,value,2024-01-01T00:00:00Z,4953500000.0,"South Dakota: total energy expenditures, 2024 (USD)",SD spend
+eia_seds_state_energy,eia_seds:TETCV:TN,value,2024-01-01T00:00:00Z,30862700000.0,"Tennessee: total energy expenditures, 2024 (USD)",TN spend
+eia_seds_state_energy,eia_seds:TETCV:TX,value,2024-01-01T00:00:00Z,169409000000.0,"Texas: total energy expenditures, 2024 (USD)",TX spend
+eia_seds_state_energy,eia_seds:TETCV:UT,value,2024-01-01T00:00:00Z,13423600000.0,"Utah: total energy expenditures, 2024 (USD)",UT spend
+eia_seds_state_energy,eia_seds:TETCV:VA,value,2024-01-01T00:00:00Z,38217500000.0,"Virginia: total energy expenditures, 2024 (USD)",VA spend
+eia_seds_state_energy,eia_seds:TETCV:VT,value,2024-01-01T00:00:00Z,3096600000.0,"Vermont: total energy expenditures, 2024 (USD)",VT spend
+eia_seds_state_energy,eia_seds:TETCV:WA,value,2024-01-01T00:00:00Z,30937200000.0,"Washington: total energy expenditures, 2024 (USD)",WA spend
+eia_seds_state_energy,eia_seds:TETCV:WI,value,2024-01-01T00:00:00Z,25129000000.0,"Wisconsin: total energy expenditures, 2024 (USD)",WI spend
+eia_seds_state_energy,eia_seds:TETCV:WV,value,2024-01-01T00:00:00Z,9609300000.0,"West Virginia: total energy expenditures, 2024 (USD)",WV spend
+eia_seds_state_energy,eia_seds:TETCV:WY,value,2024-01-01T00:00:00Z,5535000000.0,"Wyoming: total energy expenditures, 2024 (USD)",WY spend
+census_county_population,census:state:AK,population_estimate,2024-07-01T00:00:00Z,736537.0,"Alaska: population, 1 July 2024 (counties summed)",AK pop
+census_county_population,census:state:AL,population_estimate,2024-07-01T00:00:00Z,5163055.0,"Alabama: population, 1 July 2024 (counties summed)",AL pop
+census_county_population,census:state:AR,population_estimate,2024-07-01T00:00:00Z,3096080.0,"Arkansas: population, 1 July 2024 (counties summed)",AR pop
+census_county_population,census:state:AZ,population_estimate,2024-07-01T00:00:00Z,7556424.0,"Arizona: population, 1 July 2024 (counties summed)",AZ pop
+census_county_population,census:state:CA,population_estimate,2024-07-01T00:00:00Z,39364774.0,"California: population, 1 July 2024 (counties summed)",CA pop
+census_county_population,census:state:CO,population_estimate,2024-07-01T00:00:00Z,5988502.0,"Colorado: population, 1 July 2024 (counties summed)",CO pop
+census_county_population,census:state:CT,population_estimate,2024-07-01T00:00:00Z,3674449.0,"Connecticut: population, 1 July 2024 (counties summed)",CT pop
+census_county_population,census:state:DC,population_estimate,2024-07-01T00:00:00Z,691310.0,"the District of Columbia: population, 1 July 2024 (counties summed)",DC pop
+census_county_population,census:state:DE,population_estimate,2024-07-01T00:00:00Z,1050123.0,"Delaware: population, 1 July 2024 (counties summed)",DE pop
+census_county_population,census:state:FL,population_estimate,2024-07-01T00:00:00Z,23265838.0,"Florida: population, 1 July 2024 (counties summed)",FL pop
+census_county_population,census:state:GA,population_estimate,2024-07-01T00:00:00Z,11204208.0,"Georgia: population, 1 July 2024 (counties summed)",GA pop
+census_county_population,census:state:HI,population_estimate,2024-07-01T00:00:00Z,1434952.0,"Hawaii: population, 1 July 2024 (counties summed)",HI pop
+census_county_population,census:state:IA,population_estimate,2024-07-01T00:00:00Z,3230454.0,"Iowa: population, 1 July 2024 (counties summed)",IA pop
+census_county_population,census:state:ID,population_estimate,2024-07-01T00:00:00Z,2000872.0,"Idaho: population, 1 July 2024 (counties summed)",ID pop
+census_county_population,census:state:IL,population_estimate,2024-07-01T00:00:00Z,12703033.0,"Illinois: population, 1 July 2024 (counties summed)",IL pop
+census_county_population,census:state:IN,population_estimate,2024-07-01T00:00:00Z,6934754.0,"Indiana: population, 1 July 2024 (counties summed)",IN pop
+census_county_population,census:state:KS,population_estimate,2024-07-01T00:00:00Z,2965252.0,"Kansas: population, 1 July 2024 (counties summed)",KS pop
+census_county_population,census:state:KY,population_estimate,2024-07-01T00:00:00Z,4584046.0,"Kentucky: population, 1 July 2024 (counties summed)",KY pop
+census_county_population,census:state:LA,population_estimate,2024-07-01T00:00:00Z,4614878.0,"Louisiana: population, 1 July 2024 (counties summed)",LA pop
+census_county_population,census:state:MA,population_estimate,2024-07-01T00:00:00Z,7138560.0,"Massachusetts: population, 1 July 2024 (counties summed)",MA pop
+census_county_population,census:state:MD,population_estimate,2024-07-01T00:00:00Z,6245314.0,"Maryland: population, 1 July 2024 (counties summed)",MD pop
+census_county_population,census:state:ME,population_estimate,2024-07-01T00:00:00Z,1408438.0,"Maine: population, 1 July 2024 (counties summed)",ME pop
+census_county_population,census:state:MI,population_estimate,2024-07-01T00:00:00Z,10099962.0,"Michigan: population, 1 July 2024 (counties summed)",MI pop
+census_county_population,census:state:MN,population_estimate,2024-07-01T00:00:00Z,5797405.0,"Minnesota: population, 1 July 2024 (counties summed)",MN pop
+census_county_population,census:state:MO,population_estimate,2024-07-01T00:00:00Z,6243544.0,"Missouri: population, 1 July 2024 (counties summed)",MO pop
+census_county_population,census:state:MS,population_estimate,2024-07-01T00:00:00Z,2950172.0,"Mississippi: population, 1 July 2024 (counties summed)",MS pop
+census_county_population,census:state:MT,population_estimate,2024-07-01T00:00:00Z,1137557.0,"Montana: population, 1 July 2024 (counties summed)",MT pop
+census_county_population,census:state:NC,population_estimate,2024-07-01T00:00:00Z,11052061.0,"North Carolina: population, 1 July 2024 (counties summed)",NC pop
+census_county_population,census:state:ND,population_estimate,2024-07-01T00:00:00Z,793387.0,"North Dakota: population, 1 July 2024 (counties summed)",ND pop
+census_county_population,census:state:NE,population_estimate,2024-07-01T00:00:00Z,2005591.0,"Nebraska: population, 1 July 2024 (counties summed)",NE pop
+census_county_population,census:state:NH,population_estimate,2024-07-01T00:00:00Z,1408518.0,"New Hampshire: population, 1 July 2024 (counties summed)",NH pop
+census_county_population,census:state:NJ,population_estimate,2024-07-01T00:00:00Z,9506354.0,"New Jersey: population, 1 July 2024 (counties summed)",NJ pop
+census_county_population,census:state:NM,population_estimate,2024-07-01T00:00:00Z,2126774.0,"New Mexico: population, 1 July 2024 (counties summed)",NM pop
+census_county_population,census:state:NV,population_estimate,2024-07-01T00:00:00Z,3253543.0,"Nevada: population, 1 July 2024 (counties summed)",NV pop
+census_county_population,census:state:NY,population_estimate,2024-07-01T00:00:00Z,20001419.0,"New York: population, 1 July 2024 (counties summed)",NY pop
+census_county_population,census:state:OH,population_estimate,2024-07-01T00:00:00Z,11860621.0,"Ohio: population, 1 July 2024 (counties summed)",OH pop
+census_county_population,census:state:OK,population_estimate,2024-07-01T00:00:00Z,4097758.0,"Oklahoma: population, 1 July 2024 (counties summed)",OK pop
+census_county_population,census:state:OR,population_estimate,2024-07-01T00:00:00Z,4265324.0,"Oregon: population, 1 July 2024 (counties summed)",OR pop
+census_county_population,census:state:PA,population_estimate,2024-07-01T00:00:00Z,13045848.0,"Pennsylvania: population, 1 July 2024 (counties summed)",PA pop
+census_county_population,census:state:RI,population_estimate,2024-07-01T00:00:00Z,1110415.0,"Rhode Island: population, 1 July 2024 (counties summed)",RI pop
+census_county_population,census:state:SC,population_estimate,2024-07-01T00:00:00Z,5490316.0,"South Carolina: population, 1 July 2024 (counties summed)",SC pop
+census_county_population,census:state:SD,population_estimate,2024-07-01T00:00:00Z,927110.0,"South Dakota: population, 1 July 2024 (counties summed)",SD pop
+census_county_population,census:state:TN,population_estimate,2024-07-01T00:00:00Z,7251291.0,"Tennessee: population, 1 July 2024 (counties summed)",TN pop
+census_county_population,census:state:TX,population_estimate,2024-07-01T00:00:00Z,31318578.0,"Texas: population, 1 July 2024 (counties summed)",TX pop
+census_county_population,census:state:UT,population_estimate,2024-07-01T00:00:00Z,3502983.0,"Utah: population, 1 July 2024 (counties summed)",UT pop
+census_county_population,census:state:VA,population_estimate,2024-07-01T00:00:00Z,8819642.0,"Virginia: population, 1 July 2024 (counties summed)",VA pop
+census_county_population,census:state:VT,population_estimate,2024-07-01T00:00:00Z,646521.0,"Vermont: population, 1 July 2024 (counties summed)",VT pop
+census_county_population,census:state:WA,population_estimate,2024-07-01T00:00:00Z,7927958.0,"Washington: population, 1 July 2024 (counties summed)",WA pop
+census_county_population,census:state:WI,population_estimate,2024-07-01T00:00:00Z,5957168.0,"Wisconsin: population, 1 July 2024 (counties summed)",WI pop
+census_county_population,census:state:WV,population_estimate,2024-07-01T00:00:00Z,1767402.0,"West Virginia: population, 1 July 2024 (counties summed)",WV pop
+census_county_population,census:state:WY,population_estimate,2024-07-01T00:00:00Z,586722.0,"Wyoming: population, 1 July 2024 (counties summed)",WY pop

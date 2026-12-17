@@ -1,0 +1,158 @@
+{
+ "id": "ercot_esr_class_month_run",
+ "kind": "run",
+ "title": "What ERCOT's batteries took in per MW of power each month of 2026, by hours of storage",
+ "titleLines": 3,
+ "source": "Energy and reserve sales in ERCOT's markets, with real-time energy valued at the hub average's price, not each battery's own node; contracts outside the market and most settlement charges are left out, so it is not what any battery was paid. Per MW: over the months' average MW. A battery's class is a floor on the hours it was seen to hold; the class of 4 hours and over (6 batteries, 10 to 570 MW) is left out. Source: ERCOT, 60-day disclosure reports, the ERW's sums, via ERW (ercot_storage_rt_monthly).",
+ "x": [
+  "February 2026",
+  "March 2026",
+  "April 2026",
+  "May 2026",
+  "June 2026",
+  "July 2026",
+  "August 2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "Feb"
+  },
+  {
+   "i": 1,
+   "label": "Mar"
+  },
+  {
+   "i": 2,
+   "label": "Apr"
+  },
+  {
+   "i": 3,
+   "label": "May"
+  },
+  {
+   "i": 4,
+   "label": "Jun"
+  },
+  {
+   "i": 5,
+   "label": "Jul"
+  },
+  {
+   "i": 6,
+   "label": "Aug"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 3000,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 1000,
+   "label": "1,000"
+  },
+  {
+   "v": 2000,
+   "label": "2,000"
+  },
+  {
+   "v": 3000,
+   "label": "$3,000"
+  }
+ ],
+ "series": [
+  {
+   "name": "Under 2 hours",
+   "tone": "mark",
+   "values": [
+    699.7567799276388,
+    1074.8559269755488,
+    2017.9965886661128,
+    1024.7303492196063,
+    604.0457687367834,
+    858.0163448829597,
+    1393.8312645719996
+   ],
+   "nameI": 5
+  },
+  {
+   "name": "2 to 4 hours",
+   "tone": "cardinal",
+   "values": [
+    995.2535632137525,
+    1539.4856104545784,
+    2369.5950107277267,
+    1182.6225769179093,
+    753.8848250896427,
+    1427.2309989461135,
+    2395.1572134404423
+   ],
+   "nameI": 3
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 1,
+  "words": "per MW in the month,\n2 to 4 hours"
+ },
+ "notes": [
+  {
+   "i": 6,
+   "dx": -8,
+   "dy": -14,
+   "tone": "cardinal",
+   "series": 1,
+   "anchor": "right",
+   "text": [
+    "$10,733 in the seven months"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3
+  }
+ },
+ "facts": {
+  "question": "q1498",
+  "usd_per_mw_month": {
+   "esr_class_under_2h": {
+    "2026-02": 699.7567799276388,
+    "2026-03": 1074.8559269755488,
+    "2026-04": 2017.9965886661128,
+    "2026-05": 1024.7303492196063,
+    "2026-06": 604.0457687367834,
+    "2026-07": 858.0163448829597,
+    "2026-08": 1393.8312645719996
+   },
+   "esr_class_2_to_4h": {
+    "2026-02": 995.2535632137525,
+    "2026-03": 1539.4856104545784,
+    "2026-04": 2369.5950107277267,
+    "2026-05": 1182.6225769179093,
+    "2026-06": 753.8848250896427,
+    "2026-07": 1427.2309989461135,
+    "2026-08": 2395.1572134404423
+   },
+   "esr_fleet": {
+    "2026-02": 857.3676167045667,
+    "2026-03": 1326.8500917228073,
+    "2026-04": 2124.6115653110824,
+    "2026-05": 1069.7041616350225,
+    "2026-06": 666.5356950707549,
+    "2026-07": 1123.6896944081705,
+    "2026-08": 1893.8501066934375
+   }
+  }
+ },
+ "frames": 300
+}

@@ -1,0 +1,93 @@
+{
+ "id": "ercot_esr_class_per_mw_bars",
+ "kind": "bars",
+ "title": "What ERCOT's batteries took in per MW of power in Texas's markets, February to August 2026 together, by hours of storage",
+ "titleLines": 3,
+ "source": "Energy and reserve sales in ERCOT's markets, with real-time energy valued at the hub average's price, not each battery's own node; contracts outside the market and most settlement charges are left out, so it is not what any battery was paid. Per MW: over the months' average MW. A battery's class is a floor on the hours it was seen to hold; the class of 4 hours and over (6 batteries, 10 to 570 MW) is left out. Source: ERCOT, 60-day disclosure reports, the ERW's sums, via ERW (ercot_storage_rt_monthly).",
+ "rows": [
+  {
+   "label": "Under 2 hours",
+   "value": 7680.550226286696,
+   "display": "$7,681",
+   "tone": "mark",
+   "tick": true,
+   "name": "Under 2 hours: 7,784 MW on average"
+  },
+  {
+   "label": "2 to 4 hours",
+   "value": 10732.595464420783,
+   "display": "$10,733",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2 to 4 hours: 11,185 MW on average"
+  },
+  {
+   "label": "Whole fleet",
+   "value": 9125.561904277854,
+   "display": "$9,126",
+   "tone": "ink",
+   "tick": true,
+   "name": "Whole fleet: 19,956 MW on average"
+  }
+ ],
+ "yMax": 12000,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 4000,
+   "label": "4,000"
+  },
+  {
+   "v": 8000,
+   "label": "8,000"
+  },
+  {
+   "v": 12000,
+   "label": "$12,000"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "per MW, February to August\n2026 together,"
+ },
+ "notes": [
+  {
+   "i": 1,
+   "dx": 0,
+   "dy": -44,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "40% more"
+   ]
+  }
+ ],
+ "holdRow": 1,
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1498",
+  "usd_per_mw": {
+   "esr_class_under_2h": 7680.550226286696,
+   "esr_class_2_to_4h": 10732.595464420783,
+   "esr_fleet": 9125.561904277854
+  }
+ }
+}
