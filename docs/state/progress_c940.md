@@ -18,6 +18,8 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- **17:16 UTC.** C940-208 to C940-214: stages from the sentence before (42) and from the figure before (65) read in full; eye read 63 (56 and 60 of 60); parent rows with a company named near (14); figures left out for totals, changes, peaks, resources and others (215 read), all right; the "for a total of" rule written into the method. table117 stands as the table to write. **If this window stops here:** as at 17:09, write table117.
+
 - **17:09 UTC.** C940-206 (every "Known limits" claim of the eye reads against the section: 3 cases listed), C940-207 (every "not sure" case read; mend 117, a sub-bullet reads its lead-in; AES's 2.1 GW and 310 MW of 2025 under agreement). table117 built: 974 rows, 734 found again, 310 tests pass. **If this window stops here:** write table117 (not table115 or 116) outside 17:00 to ~23:00 UTC with `lock.py run ... -- bash runs/c940/write_internal.sh runs/c940/table117`, then the sheets and a new landing row C940-61 on table117.
 
 - **16:59 UTC.** C940-204 (company against nearer siblings, none), C940-205 (eye read 62; mend 116, the merger slide's 132 GW and 21 GW in Dominion's copy are another body's). table116 built: 974 rows, 734 found again, 308 tests pass. Lock held by the daily run (expires by 19:54). **If this window stops here:** write table116 (not table115) outside 17:00 to ~23:00 UTC with `lock.py run ... -- bash runs/c940/write_internal.sh runs/c940/table116`, then the sheets and a new landing row C940-61 on table116.
