@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:52 UTC
+
+- **C940-236, rows that continue the figure before, against their whole read at table86 (C940-137): 79 now, 85 then; 1 new, 7 changed, each from a mend; no change.**
+  - New: CMS's "450 MW Online" of 27 October 2026, read since mend 109's footnote letters (a Known limit: the chart does not say whose project it is).
+  - No longer continuing: Oncor's labelled table rows of 5 November 2025 (mends 97 and 98: each takes its own label); Oncor's 21 GW in study and 8 GW energized of 5 November 2026 (mend 104: the 8 GW is the earlier quarter, the 21 GW keeps its studied words); Black Hills's 600 MW (mend 107, a repeat); FirstEnergy's second 1.5 GW of 28 July 2026, whose WV state mend 101 took away, so it joined the copy with its own words ("expect 1.5 GW to be contracted").
+
 ## 17:51 UTC
 
 - **C940-235, eye read 71 (table120, seed 94071, `runs/c940/eye71/`): no mend.**
