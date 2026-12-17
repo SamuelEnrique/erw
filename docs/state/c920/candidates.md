@@ -3767,3 +3767,98 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y65.md`. The round is 
 - **Not sent to the panel:**
   - q1289, q1291 and q1300 (above); q1284 and q1297 (refused);
   - q1285, q1288, q1292, q1293, q1298 and q1299 (weak, or near earlier findings).
+
+## Part BP: the 20 answers (q1301 to q1320)
+
+- **Answers:** questions in `questions_bp.md`, written before any table was opened for this part; seventeen ask "in how many" or "at how many", so a reader finds their own state or country in the list. Four groups: the home's bills, state by state; the weather and the car; plants, state by state; prices and the world at the year's end. Answers in `answers/q1301` to `q1320` (CSV, Python, Stata), `answersBP.json`.
+- **Route 2:** `count_csv_bp.py`, written and committed before route 1's code: 274 figures, 0 differ (311 after round Y66's faults added figures to q1302 and q1312).
+- **Refused by name, licence:** q1309 (`nyiso_zone_load_hourly`), q1315 (`iso_dam_hub_prices`) and q1316 (`scarcity_hours_by_grid`): their verdicts in docs/licenses.md are unsettled, not public. Route 1's reader stopped at the first; route 2 was amended to read none of the three.
+- **Refused by name, not held:** q1317 (Ember's table as held has demand and emissions only, no generation by source); q1318 (Eurostat's households' table holds use by purpose, no prices).
+- **Scored for round Y66:** q1302, q1306, q1308, q1311, q1303, q1312, q1313, q1307 and q1314.
+- **Not sent:** q1301 (36 states held in 2026 against 51 in 2019); q1319 and q1320 (18 EU countries held in 2026 against 26 and 27); q1304 (near q1282); q1305 and q1310 (weather leads them).
+
+## Round Y66: one kept for every reader, two for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y66.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- T1 (the states where the average home's bill came to $150 a month or more) survives R0: all nine readings stopped, eight passed it on. Every outsider stopped for their own state in the list.
+- T7 (utilities charging homes 25 cents or more) meets the trade rule: every professional stopped in all three draws, five passed it on. The batch's "serving" was wrong: a utility's rows are the homes buying power from it.
+- T8 (batteries in the plants planned for 2027) meets the trade rule: every professional stopped in all three draws, two passed it on. The batch's solar count held Puerto Rico; the kept finding counts 29 states and Puerto Rico.
+
+### Y66 (q1302): the states where the average home's electricity bill is $150 a month or more
+
+- **The one sentence:** From January to September 2026 the average home's electricity bill came to $150 a month or more in 29 of the 46 contiguous states held, against 2 in the same months of 2019, in dollars as paid.
+- **The one number:** 29 states (of 46), against 2 (of 48) in 2019.
+- **The numbers:**
+  - States at $150 or more, January to September (contiguous, every month held): 2 (2019), 1, 2, 12, 11, 16, 23, 29 (2026).
+  - The 2026 list: Alabama, Arizona, Arkansas, California, Connecticut, Delaware, Florida, Georgia, Indiana, Kentucky, Louisiana, Maine, Maryland, Massachusetts, Mississippi, Missouri, New Hampshire, New Jersey, New York, North Carolina, Ohio, Oklahoma, Pennsylvania, Rhode Island, South Carolina, Tennessee, Texas, Virginia, West Virginia. In 2019: Alabama, Connecticut.
+  - The country: $168 a month in 2026, $155 in 2025, $119 in 2019 (dollars as paid). Use per home 922 kWh a month against 912 in 2019 (+1%); the price 18.19 cents a kWh against 13.07 (+39%).
+  - Other lines: at $125, 15 states in 2019 and 42 in 2026; at $175, none and 16.
+  - 18 of the 29 paid less a kilowatt-hour than the country and are on the list by their homes' use.
+  - Hawaii $237 the most, Utah $111 the least (2026, every state held).
+- **What the readers got right:**
+  - Dollars as paid: inflation is in the rise, and no price index is held to take it out.
+  - A bill is price times use: air-conditioned states with cheaper power are on the list by use.
+  - $150 is a round line; the counts at $125 and $175 run the same way.
+- **Why now:** the household bill at the year's end, with winter's bills ahead; September 2026 is the newest month held.
+- **Source line:** "Source: U.S. Energy Information Administration, Electric Power Monthly, residential price (revenue over sales, every charge on the bill), sales and customers by state, January to September; the bill is price times sales over the homes served, a month, in dollars as paid; 2026 preliminary; Colorado and New Mexico lack a month of 2026; via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly)."
+- **Be careful about:**
+  - Dollars as paid, not adjusted for inflation.
+  - Price and use both move a bill; the rise since 2019 is price (use per home +1%).
+  - Two states are left out in 2026.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bp.py`):
+  - `bill150_count_run`: the count of contiguous states at $150 a month or more, January to September of each year 2019 to 2026; the axis from 0.
+  - `bill150_map` and `bill150_added_map`: the map proposes three measures (the bill in 2026; the dollars added since 2019; the kWh a home used) and draws the first two; the third needs the use rows, which the answer does not carry by state.
+
+### Y67 (q1303): the large utilities charging homes 25 cents or more
+
+- **The one sentence:** From January to July 2026, 19 of the 137 American utilities selling electricity to 100,000 homes or more charged them 25 cents or more for a kilowatt-hour, against 3 of 134 in the same months of 2019.
+- **The one number:** 19 utilities, against 3.
+- **The numbers (cents a kWh, January to July 2026 against 2019; kWh a home a month in 2026):**
+  - Hawaiian Electric 47.5 (32.2; 446 kWh); San Diego Gas & Electric 46.9 (24.5; 331); Con Edison 39.4 (25.3; 388); Pacific Gas & Electric 37.0 (22.8; 411); Versant Power 34.5 (19.5; 481); Massachusetts Electric 34.2 (24.0; 504); United Illuminating 33.1 (26.7; 536); Central Hudson 31.2 (16.6; 721); Central Maine Power 29.4 (17.2; 562); Narragansett Electric 28.8 (21.3; 571).
+  - Long Island Power Authority 28.7 (20.1; 760, a state authority); Atlantic City Electric 27.9 (17.3; 643); Orange & Rockland 27.9 (18.1; 715); Connecticut Light & Power 27.7 (21.7; 700); Los Angeles Department of Water & Power 27.5 (19.2; 424, a city's); PSE&G 26.4 (17.2; 592); NYSEG 26.4 (11.6; 746); Public Service of New Hampshire 25.9 (19.8; 635); Duquesne Light 25.8 (16.0; 599).
+  - In 2019: Hawaiian Electric, United Illuminating, Con Edison.
+- **What the readers got right:**
+  - Nominal cents.
+  - Fixed charges raise the cents where homes use little (San Diego, Con Edison, Los Angeles, Hawaii).
+  - Where homes choose a supplier, a utility's rows are the homes buying power from it: San Diego's fell from 1.30 million to 285,000.
+- **Why now:** rate cases and the year's end; July 2026 is the newest month the monthly survey holds.
+- **Source line:** "Source: U.S. Energy Information Administration, Form EIA-861M, each utility's revenue from homes over the kilowatt-hours it sold them, January to July, summed over its states; homes buying their electricity from the utility; dollars as paid; 2026 preliminary; via ERW (eia861m_utility_sales_monthly)."
+- **Be careful about:**
+  - Homes that buy power from another supplier are not in a utility's figure.
+  - Seven months, not the year; July is the one summer month.
+  - Two of the 19 are public (Long Island, Los Angeles).
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bp.py`):
+  - `util25_bars`: the 19 utilities' cents a kWh, January to July 2026, a bar each, the three of 2019 marked.
+  - `util25_bands`: the utilities selling to 100,000 homes or more, by band of cents (under 15, 15 to 20, 20 to 25, 25 or more), 2019 against 2026.
+  - No map: utilities, not states.
+
+### Y68 (q1312): batteries in the plants planned for 2027
+
+- **The one sentence:** Batteries are 26.8 GW of the 92.5 GW of power plants planned to start running in America in 2027, in EIA's list of September 2026, and 11.4 GW of them were already under construction.
+- **The one number:** 26.8 GW of 92.5 (29%).
+- **The numbers:**
+  - Batteries by EIA's status: 8.1 GW under construction (up to half built), 3.4 GW more than half built, 0.8 GW built but not yet running, 1.4 GW approved, 6.9 GW awaiting approval, 6.3 GW not yet seeking it.
+  - The largest kind planned, by place: batteries in 8 states (Arizona 2,954 MW, California 4,215, Connecticut 295, Massachusetts 476, Minnesota 817, Montana 250, New Jersey 49.8, West Virginia 150); solar in 29 states and Puerto Rico; wind in 5; gas in 4; hydro in Alaska; other solid biomass in Hawaii.
+- **What the readers got right:**
+  - Plans slip; EIA's status says how far each is.
+  - Some of the eight are small (New Jersey and West Virginia one generator each).
+  - The batch's counts did not add up: solar's held Puerto Rico.
+- **Why now:** the year's end, a year before these are due; the September 2026 list is the newest held.
+- **Source line:** "Source: U.S. Energy Information Administration, Form EIA-860M (Preliminary Monthly Electric Generator Inventory), planned generators, September 2026, MW planned to start in 2027, every status, as the ERW sums them; a plan, not a promise; via ERW (generator_pipeline_by_grid)."
+- **Be careful about:**
+  - A plan, not a promise.
+  - Battery MW is power, not the hours it can run.
+  - Counting states gives a small state's plan a large state's weight; the map draws MW.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bp.py`):
+  - `bat2027_status_bars`: the 26.8 GW of batteries by EIA's status, from built to not yet sought.
+  - `bat2027_map` and `bat2027_share_map`: the map proposes three measures (battery MW by state; the battery share of each state's 2027 plan; the largest kind) and draws the first two; Puerto Rico has no tile and is named in the legend.
+
+### Dead in Part BP
+
+- **Failed the panel:**
+  - q1306 (every outsider, one engineer, no pass-on; "a century baseline"), q1307 (two outsiders, for Ohio named);
+  - q1311 (two engineers; "DC's solar", "known"), q1308 (one engineer; "1 in 50 arbitrary");
+  - q1313 (no stop; "net-metered" lost the outsider), q1314 (no stop; "old news").
+- **Not sent to the panel:**
+  - q1301, q1304, q1305, q1310, q1319 and q1320 (above);
+  - q1309, q1315, q1316, q1317 and q1318 (refused).

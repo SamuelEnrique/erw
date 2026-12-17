@@ -1,0 +1,197 @@
+{
+ "id": "bill150_count_run",
+ "kind": "run",
+ "title": "States where the average home's electricity bill came to $150 a month or more, January to September of each year from 2019 to 2026",
+ "titleLines": 3,
+ "source": "The average home's electricity bill, January to September of each year: EIA's residential price (revenue over sales, every charge on the bill) times the homes' sales, over the homes served, a month; dollars as paid (not adjusted for inflation); 2026 preliminary; Colorado and New Mexico lack a month of 2026. Source: U.S. Energy Information Administration, Electric Power Monthly, via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly).",
+ "x": [
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2019"
+  },
+  {
+   "i": 1,
+   "label": "2020"
+  },
+  {
+   "i": 2,
+   "label": "2021"
+  },
+  {
+   "i": 3,
+   "label": "2022"
+  },
+  {
+   "i": 4,
+   "label": "2023"
+  },
+  {
+   "i": 5,
+   "label": "2024"
+  },
+  {
+   "i": 6,
+   "label": "2025"
+  },
+  {
+   "i": 7,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 40,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 30,
+   "label": "30"
+  },
+  {
+   "v": 40,
+   "label": "40 states"
+  }
+ ],
+ "series": [
+  {
+   "name": "States at $150 a month or more, of the 48 contiguous",
+   "tone": "cardinal",
+   "values": [
+    2,
+    1,
+    2,
+    12,
+    11,
+    16,
+    23,
+    29
+   ],
+   "nameI": 3
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "states at $150 a month or more,"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 6,
+   "dy": 14,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "2 in 2019"
+   ]
+  },
+  {
+   "i": 7,
+   "dx": -8,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "29 in 2026"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1302",
+  "states_150": {
+   "2019": 2,
+   "2020": 1,
+   "2021": 2,
+   "2022": 12,
+   "2023": 11,
+   "2024": 16,
+   "2025": 23,
+   "2026": 29
+  },
+  "states_held": {
+   "2019": 48,
+   "2020": 48,
+   "2021": 48,
+   "2022": 48,
+   "2023": 48,
+   "2024": 48,
+   "2025": 48,
+   "2026": 46
+  },
+  "list_2026": [
+   "AL",
+   "AR",
+   "AZ",
+   "CA",
+   "CT",
+   "DE",
+   "FL",
+   "GA",
+   "IN",
+   "KY",
+   "LA",
+   "MA",
+   "MD",
+   "ME",
+   "MO",
+   "MS",
+   "NC",
+   "NH",
+   "NJ",
+   "NY",
+   "OH",
+   "OK",
+   "PA",
+   "RI",
+   "SC",
+   "TN",
+   "TX",
+   "VA",
+   "WV"
+  ],
+  "us_usd_month": {
+   "2019": 119.25127348088452,
+   "2020": 120.84881748068015,
+   "2021": 125.40762387684448,
+   "2022": 139.49968621681649,
+   "2023": 141.58305774998087,
+   "2024": 147.0797088827084,
+   "2025": 155.4721861668703,
+   "2026": 167.6111850188133
+  }
+ },
+ "frames": 300
+}

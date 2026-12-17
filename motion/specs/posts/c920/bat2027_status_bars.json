@@ -1,0 +1,117 @@
+{
+ "id": "bat2027_status_bars",
+ "kind": "bars",
+ "title": "Batteries planned to start running in America in 2027, by how far along they were in September 2026",
+ "titleLines": 3,
+ "source": "Planned generators in EIA's list of September 2026, MW planned to start in 2027, every status from not yet seeking approval to built but not yet running, as the ERW sums them; a plan, not a promise; battery MW is power, not the hours it can run. Source: U.S. Energy Information Administration, Form EIA-860M (Preliminary Monthly Electric Generator Inventory), via ERW (generator_pipeline_by_grid).",
+ "rows": [
+  {
+   "label": "Built, not yet running",
+   "value": 0.81,
+   "display": "0.8",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Built, not yet running: 0.8 GW of batteries planned to start in 2027"
+  },
+  {
+   "label": "Over half built",
+   "value": 3.3564000000000003,
+   "display": "3.4",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Over half built: 3.4 GW of batteries planned to start in 2027"
+  },
+  {
+   "label": "Up to half built",
+   "value": 8.0662,
+   "display": "8.1",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Up to half built: 8.1 GW of batteries planned to start in 2027"
+  },
+  {
+   "label": "Approved, not started",
+   "value": 1.395,
+   "display": "1.4",
+   "tone": "mark",
+   "tick": true,
+   "name": "Approved, not started: 1.4 GW of batteries planned to start in 2027"
+  },
+  {
+   "label": "Awaiting approval",
+   "value": 6.8837,
+   "display": "6.9",
+   "tone": "mark",
+   "tick": true,
+   "name": "Awaiting approval: 6.9 GW of batteries planned to start in 2027"
+  },
+  {
+   "label": "Approval not yet sought",
+   "value": 6.3362,
+   "display": "6.3",
+   "tone": "mark",
+   "tick": true,
+   "name": "Approval not yet sought: 6.3 GW of batteries planned to start in 2027"
+  }
+ ],
+ "yMax": 10,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10 GW"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "GW of batteries,"
+ },
+ "notes": [
+  {
+   "i": 1,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "11.4 GW under construction"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1312",
+  "batteries_gw_by_status": {
+   "Built, not yet running": 0.81,
+   "Over half built": 3.3564000000000003,
+   "Up to half built": 8.0662,
+   "Approved, not started": 1.395,
+   "Awaiting approval": 6.8837,
+   "Approval not yet sought": 6.3362
+  },
+  "batteries_gw": 26.8475,
+  "all_gw": 92.5192
+ }
+}
