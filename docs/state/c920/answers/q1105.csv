@@ -1,5 +1,5 @@
 # Chain 920, q1105: What did the central plains' grid (SPP) pay on average for an hour of regulation reserve in September 2026, against September 2025?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:43:58Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:49:14Z
 # Careful: SPP's day-ahead market clearing prices for operating reserve (USD per MW of capacity held for an hour), the mean of the hours of September in Central time; the region SPP, and apart from it the region SWPW, which is in SPP's files from April 2026 (the file does not say what it stands for).
 # spp_as_prices: Retrieved: 20261004T040948Z (UTC) by warehouse/connectors/spp_as_prices.py
 # spp_as_prices: Source: spp:DA-MCP SPP, Day-Ahead Market Clearing Prices (MCP) for operating reserve, https://portal.spp.org/pages/da-mcp

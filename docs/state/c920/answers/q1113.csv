@@ -1,5 +1,5 @@
 # Chain 920, q1113: Which state has the most pumped storage hydropower in development, in Oak Ridge National Laboratory's list of 2026?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:43:58Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:49:14Z
 # Careful: Oak Ridge National Laboratory's US hydropower development pipeline (2026), the pumped storage projects, MW as proposed; most hold a preliminary permit, which reserves a site for study and is not a decision to build. Beside it, EIA-860M's pumped storage running in October 2026, nameplate MW.
 # ornl_hydropower_pipeline: Retrieved: 20261023T083511Z (UTC) by warehouse/connectors/ornl_hydro_pipeline.py; the workbook retrieved 2026-10-23T08:33:21Z, last modified 2026-04-20T17:05:22Z
 # ornl_hydropower_pipeline: Source: ornl:hydro_pipeline M.M. Johnson and R. Uria-Martinez, U.S. Hydropower Development Pipeline Data, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/HMR_PipelineFY26/3025030, https://hydrosource.ornl.gov/data/datasets/us-hydropower-development-pipeline-data-2026/

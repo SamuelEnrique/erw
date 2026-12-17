@@ -1,5 +1,5 @@
 # Chain 920, q1116: Which utility's service territory covers the most ground, in EIA's map of October 2026?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:43:58Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:49:14Z
 # Careful: Refused as asked: EIA-861's service territory table (data year 2025, read October 2026) lists the counties each utility serves, not their area. The utilities serving the most counties are given instead; a utility may serve part of a county.
 # utility_service_territories: Retrieved: 20261022T094654Z (UTC) by warehouse/connectors/eia861_territories.py (the zip as saved by an earlier run: 2026-10-21T16:56:34Z)
 # utility_service_territories: Source: eia:eia861_territory U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Service_Territory_2025.xlsx), https://www.eia.gov/electricity/data/eia861/

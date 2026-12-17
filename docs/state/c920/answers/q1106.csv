@@ -1,5 +1,5 @@
 # Chain 920, q1106: How much reserve power did Texas's grid buy on average each hour from 3 September to 12 October 2026, by service?
-# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:43:58Z
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:49:14Z
 # Careful: ERCOT's day-ahead ancillary service plan (MW each hour, report NP4-33-CD), 3 September to 12 October 2026 in Central time: ECRS (ERCOT contingency reserve), NSPIN (non-spinning reserve), RRS (responsive reserve), REGUP and REGDN (regulation). The plan is the quantity ERCOT procures, not a price.
 # ercot_as_quantities: Retrieved: 20261011T200229Z (UTC) by warehouse/connectors/ercot_as_quantities.py
 # ercot_as_quantities: Source: ercot:np4-33-cd ERCOT, DAM Ancillary Service Plan, NP4-33-CD (https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=12316)

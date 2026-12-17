@@ -405,6 +405,23 @@ def main():
         set_("q1112", f, f"top{i + 1}_state", k); set_("q1112", f, f"top{i + 1}_old_mw", float(st[k])); set_("q1112", f, f"top{i + 1}_old_pct_of_state", 100 * float(st[k]) / float(al[k])); set_("q1112", f, f"top{i + 1}_all_mw", float(al[k]))
         rows.append(row(T, "epa_needs:" + k, "capacity_mw, gas, on line 1975 or before", "2025-12-15T00:00:00Z", st[k], "MW by state", k))
         rows.append(row(T, "epa_needs:" + k, "capacity_mw, gas, all", "2025-12-15T00:00:00Z", al[k], "MW by state, all gas", k))
+    T3 = "eia860m_operating_generators"
+    G = S(read(T3, usecols=["state", "technology_group", "energy_source", "nameplate_mw", "operating_year"]), ["state", "technology_group", "energy_source"])
+    G = G[G.technology_group == "natural_gas"].copy(); G["c"] = G.nameplate_mw.fillna(0).astype(float); G["oy"] = num(G.operating_year)
+    Go = G[G.oy <= 1975]; a2 = G.groupby("state").c.sum(); o2 = Go.groupby("state").c.sum()
+    for s_ in ("NY", "TX"):
+        set_("q1112", f, f"m860_{s_}_old_mw", float(o2[s_])); set_("q1112", f, f"m860_{s_}_all_mw", float(a2[s_])); set_("q1112", f, f"m860_{s_}_old_pct", 100 * float(o2[s_]) / float(a2[s_]))
+        rows.append(row(T3, "eia860m:natural_gas:" + s_, "nameplate_mw, on line 1975 or before", "2026-10-01T00:00:00Z", o2[s_], "MW running October 2026, on line 1975 or before", s_))
+        rows.append(row(T3, "eia860m:natural_gas:" + s_, "nameplate_mw, all", "2026-10-01T00:00:00Z", a2[s_], "MW running October 2026, all", s_))
+    set_("q1112", f, "m860_us_old_mw", float(Go.c.sum())); set_("q1112", f, "m860_us_all_mw", float(G.c.sum())); set_("q1112", f, "m860_us_old_pct", 100 * float(Go.c.sum()) / float(G.c.sum()))
+    set_("q1112", f, "m860_NY_old_ng_primary_mw", float(Go[(Go.state == "NY") & (Go.energy_source == "NG")].c.sum()))
+    e2 = S(read(T, usecols=["geo", "capacity_mw", "x_needs_sheet", "x_fuels", "x_online_year", "x_plant_type"]), ["geo", "x_needs_sheet", "x_fuels", "x_plant_type"])
+    e2 = e2[(e2.x_needs_sheet == "active") & (e2.geo == "US-NY") & e2.x_fuels.str.contains("Natural Gas", regex=False) & e2.x_fuels.str.contains("Oil", regex=False)
+            & (e2.x_plant_type == "O/G Steam") & (num(e2.x_online_year) <= 1975)]
+    set_("q1112", f, "NY_old_steam_listing_oil_mw", float(e2.capacity_mw.fillna(0).astype(float).sum()))
+    A["q1112"]["tables"].append(T3)
+    A["q1112"]["careful"] += (" Beside it, EIA-860M's generators running in October 2026 in its natural gas group (primary energy source gas), nameplate MW, on line 1975 or before; "
+                              "and NEEDS' New York steam units of 1975 or before whose fuels list oil beside gas.")
     A["q1112"]["sentence"] = (f"In EPA's list of units for 2025, Texas has the most gas capacity on line since 1975 or before, {f['top1_old_mw'] / 1e3:.1f} GW, {f['top1_old_pct_of_state']:.0f}% of its gas; "
                               f"New York's {f['top2_old_mw'] / 1e3:.1f} GW is {f['top2_old_pct_of_state']:.0f}% of its own; across America {f['us_old_gas_mw'] / 1e3:.1f} GW, {f['us_old_pct']:.0f}%.")
     assert f["top1_state"] == "TX" and f["top2_state"] == "NY"

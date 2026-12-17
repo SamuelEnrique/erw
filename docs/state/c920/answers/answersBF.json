@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T00:43:58Z",
+ "built": "2026-12-17T00:49:14Z",
  "tables": {
   "gfz_kp_index_3h": [
    "# Retrieved: 20261023T233741Z (UTC) by warehouse/connectors/gfz_kp_index.py; the file retrieved 2026-10-23T23:17:02Z",
@@ -534,13 +534,25 @@
     "top3_state": "FL",
     "top3_old_mw": 4505.7,
     "top3_old_pct_of_state": 9.146790797382861,
-    "top3_all_mw": 49259.9
+    "top3_all_mw": 49259.9,
+    "m860_NY_old_mw": 10358.8,
+    "m860_NY_all_mw": 24213.4,
+    "m860_NY_old_pct": 42.78126987535826,
+    "m860_TX_old_mw": 15472.4,
+    "m860_TX_all_mw": 84135.0,
+    "m860_TX_old_pct": 18.38996850300113,
+    "m860_us_old_mw": 82623.79999999999,
+    "m860_us_all_mw": 583402.5,
+    "m860_us_old_pct": 14.162400743911792,
+    "m860_NY_old_ng_primary_mw": 10358.800000000001,
+    "NY_old_steam_listing_oil_mw": 3874.0
    },
    "spec": [],
    "tables": [
-    "epa_needs_units"
+    "epa_needs_units",
+    "eia860m_operating_generators"
    ],
-   "careful": "EPA's National Electric Energy Data System (NEEDS) for its 2025 reference case, the active units whose fuels include natural gas, capacity MW as NEEDS gives it. Older than 50 years means on line in 1975 or before.",
+   "careful": "EPA's National Electric Energy Data System (NEEDS) for its 2025 reference case, the active units whose fuels include natural gas, capacity MW as NEEDS gives it. Older than 50 years means on line in 1975 or before. Beside it, EIA-860M's generators running in October 2026 in its natural gas group (primary energy source gas), nameplate MW, on line 1975 or before; and NEEDS' New York steam units of 1975 or before whose fuels list oil beside gas.",
    "note": ""
   },
   {

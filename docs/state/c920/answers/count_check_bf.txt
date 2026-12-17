@@ -229,6 +229,17 @@ q1111 plants_1926_or_before: route 2 461  route 1 461  equal
 q1111 units: route 2 5362  route 1 5362  equal
 q1111 units_1926_or_before: route 2 1189  route 1 1189  equal
 q1111 units_with_year: route 2 5219  route 1 5219  equal
+q1112 NY_old_steam_listing_oil_mw: route 2 3874.0  route 1 3874.0  equal
+q1112 m860_NY_all_mw: route 2 24213.400000000005  route 1 24213.4  equal
+q1112 m860_NY_old_mw: route 2 10358.8  route 1 10358.8  equal
+q1112 m860_NY_old_ng_primary_mw: route 2 10358.8  route 1 10358.800000000001  equal
+q1112 m860_NY_old_pct: route 2 42.78126987535826  route 1 42.78126987535826  equal
+q1112 m860_TX_all_mw: route 2 84134.9999999998  route 1 84135.0  equal
+q1112 m860_TX_old_mw: route 2 15472.399999999998  route 1 15472.4  equal
+q1112 m860_TX_old_pct: route 2 18.38996850300117  route 1 18.38996850300113  equal
+q1112 m860_us_all_mw: route 2 583402.4999999998  route 1 583402.5  equal
+q1112 m860_us_old_mw: route 2 82623.8  route 1 82623.79999999999  equal
+q1112 m860_us_old_pct: route 2 14.1624007439118  route 1 14.162400743911792  equal
 q1112 top1_all_mw: route 2 65561.7000000006  route 1 65561.7  equal
 q1112 top1_old_mw: route 2 11817.400000000003  route 1 11817.4  equal
 q1112 top1_old_pct_of_state: route 2 18.024852924801973  route 1 18.024852924802133  equal
@@ -421,4 +432,4 @@ q1120 local_jan_jun_mwh_2026: route 2 94090158.53137088  route 1 94090158.531370
 q1120 local_minus_domestic_commercial_2026: route 2 0.0  route 1 0.0  equal
 q1120 rank_2026_high: route 2 1  route 1 1  equal
 q1120 years: route 2 9  route 1 9  equal
-423 figures recounted, 0 differ
+434 figures recounted, 0 differ

@@ -338,6 +338,24 @@ def q1112():
     top = sorted(old, key=lambda s: (-old[s], s))
     for i, s in enumerate(top[:3]):
         put("q1112", f"top{i + 1}_state", s); put("q1112", f"top{i + 1}_old_mw", old[s]); put("q1112", f"top{i + 1}_old_pct_of_state", 100 * old[s] / allg[s]); put("q1112", f"top{i + 1}_all_mw", allg[s])
+    o2 = collections.Counter(); a2 = collections.Counter(); st2 = collections.Counter()
+    for r in rows("eia860m_operating_generators"):
+        if r["technology_group"] == "natural_gas":
+            c = float(r["nameplate_mw"] or 0); a2[r["state"]] += c
+            if r["operating_year"] and int(r["operating_year"]) <= 1975:
+                o2[r["state"]] += c
+                if r["state"] == "NY":
+                    st2[r["energy_source"]] += c
+    for s in ("NY", "TX"):
+        put("q1112", f"m860_{s}_old_mw", o2[s]); put("q1112", f"m860_{s}_all_mw", a2[s]); put("q1112", f"m860_{s}_old_pct", 100 * o2[s] / a2[s])
+    put("q1112", "m860_us_old_mw", sum(o2.values())); put("q1112", "m860_us_all_mw", sum(a2.values())); put("q1112", "m860_us_old_pct", 100 * sum(o2.values()) / sum(a2.values()))
+    put("q1112", "m860_NY_old_ng_primary_mw", st2["NG"])
+    oil = 0.0
+    for r in rows("epa_needs_units"):
+        if r["x_needs_sheet"] == "active" and r["geo"] == "US-NY" and "Natural Gas" in r["x_fuels"] and "Oil" in r["x_fuels"] and r["x_plant_type"] == "O/G Steam" \
+                and flt(r["x_online_year"]) and int(float(r["x_online_year"])) <= 1975:
+            oil += float(r["capacity_mw"] or 0)
+    put("q1112", "NY_old_steam_listing_oil_mw", oil)
 
 
 # ---------------- BF3. What could be built, and who serves whom

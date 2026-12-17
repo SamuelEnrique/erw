@@ -3028,3 +3028,81 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y55.md`. The round is 
 - **Dead in Part BE.**
   - **Failed the panel:** q1100 (one pass-on; motor vehicles lead the fall), q1087 (one engineer; the ERW's own table named in the source line), q1082 (every engineer, no investor; eight years, and the post misdescribed the population weighting), q1085 (a tie with 2018 called second; capacity 3.0% lower), q1097 (a spring quarter's share), q1095 (January to July's share; 14.7% over 2025), q1096, q1089, q1099 (few or no stops).
   - **Not sent to the panel:** q1083 (repeat), q1084, q1086, q1092, q1081 (faults or weak), q1090, q1091 (refused), q1093, q1094, q1098 (in part, old figures), q1088 (its table ends in September 2025).
+
+## Part BF: the 20 answers (q1101 to q1120)
+
+- **Answers:** questions in `questions_bf.md`, written before any table was opened; each names its span. Four groups: the sky, the cold and the oil in store; the plants that keep the lights on; what could be built, and who serves whom; abroad. Answers in `answers/q1101` to `q1120` (CSV, Python and Stata) and `answersBF.json`, built by `build_bf.py`.
+- **Route 2:** `count_csv_bf.py`, committed before route 1's code was written. After the extensions for round Y56 and its mends: 434 figures, 0 differ.
+- **Faults found before any reader** (`runs/c920/faults_bf1.py` and its output):
+  - q1101: GFZ gives Kp in thirds as decimals; 8.667 is 9-, not 8+. Mended before the batch.
+  - q1119: Moldova's imports were 80% of its use from January to August 2026 against 16% in 2024, but its balance moved supply between rows: "acquired from other sources" gave 73.5% of its use in 2024 and nothing since; imports and that row together were 76% to 91% of use in every year since 2015. Not sent.
+  - q1111 (Whiting, Wisconsin, nine units of 1891) repeats q173 (the oldest generator running): not sent; the subject check had looked for other words.
+  - q1114: Oak Ridge's non-powered dam assessment is its file of fiscal 2011: not sent.
+  - SPP's operating reserve prices carry a second region, SWPW, from April 2026; q1105 keeps the two apart.
+- **Refused as asked:** q1116 (counties, not area; WAPA serves the most counties, 276 in 16 states), q1118 (the months hold Canada as a whole; Canada's trade with the US given), q1120 (no industry row; Malaysia's use, its homes' and commerce's given: the two sum to the whole).
+- **Answered in part, each by name:** q1107 to q1110 and q1117 (EIA-860's lists are its annual for 2025), q1115 (LBNL ends with 2024).
+- **Checked against the kept findings' bodies before sending:** q285 (Q5) kept battery power by state; T3 adds the energy. q214 (M4) kept batteries against pumped storage running; T1 is pumped storage proposed.
+- **Scored for round Y56:** q1113, q1108, q1112, q1115, q1118, q1107, q1117, q1110 and q1101.
+
+## Round Y56: three kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y56.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). None survives R0. T1, T3 and T4 meet the trade rule and are kept, each after the faults the readers named were checked: T1's lead mended, T3's "at once" mended (its MWh fault does not hold), T4 led by EIA-860M's primary fuel (its dual-fuel fault partly right).
+
+### Y47 (q1113): pumped storage in development, and what is being built
+
+- **The one sentence:** Of the 59.3 GW of pumped storage hydropower proposed in America, 0.05 MW is under construction.
+- **The one number:** 0.05 MW under construction, of 59,350 MW in 68 projects.
+- **The numbers:**
+  - By permit status: under construction 1 project (0.05 MW, in California); licence issued 4 (3,293 MW); licence pending 4 (2,680 MW); preliminary permit issued 51 (47,402 MW, 79.9%); preliminary permit pending 7 (5,974 MW); exemption 1 (0.2 MW).
+  - By state: California 19 projects, 25.7 GW (43.4%); Arizona 5, 6.4 GW; Nevada 4, 4.1 GW.
+  - Running, for scale: 22.2 GW of pumped storage in 150 generators (EIA-860M, October 2026).
+- **What the readers got right:** the lead "2.7 times what is running" set permits against plants; the kept form leads with what is being built.
+- **Why now:** the year-end outlooks for long-duration storage; the 2026 list is the newest.
+- **Source line:** "Source: Oak Ridge National Laboratory, US Hydropower Development Pipeline Data 2026, pumped storage projects by permit status, via ERW (ornl_hydropower_pipeline); pumped storage running from EIA, Form EIA-860M, October 2026 (eia860m_operating_generators). MW as proposed."
+- **Be careful about:**
+  - A preliminary permit reserves a site for study; it is not a decision to build.
+  - MW as each project proposes them.
+  - The one project under construction is 0.05 MW; the post says 0.05 MW, not "one project".
+- **Two charts:**
+  - `psh_status_bars`: MW by permit status, one bar each, with pumped storage running beside them in grey; the axis from 0.
+  - `psh_state_map`: a map of the states. It proposes three measures: MW in development, projects, and MW with a licence issued or pending. It draws the first two.
+
+### Y48 (q1108): Texas's and California's batteries, power against energy
+
+- **The one sentence:** Texas's batteries have more power than California's, but hold 41% less energy.
+- **The one number:** 1.7 hours at full power in Texas, against 3.4 in California.
+- **The numbers:**
+  - EIA-860M, October 2026: Texas 19,805 MW and 33,221 MWh (271 batteries); California 16,508 MW and 56,503 MWh (313); Arizona 6,888 MW and 25,020 MWh (3.6 hours); America 56,772 MW and 156,494 MWh.
+  - Texas's power 20% more than California's; its energy 41% less. The two states: 64% of America's power, 57% of its energy.
+  - EIA-860 for 2025 gives the same order: Texas 14.1 GW and 21.8 GWh, California 14.9 GW and 50.6 GWh.
+- **What the readers got right:** "could deliver 19.8 GW at once" claimed more than nameplate holds; the kept form says nameplate power.
+- **Why now:** the year-end battery reviews; the two states hold most of America's batteries.
+- **Source line:** "Source: EIA, Form EIA-860M, operating generators, October 2026, batteries' nameplate power (MW) and energy (MWh) as their owners report them, via ERW (eia860m_operating_generators)."
+- **Be careful about:**
+  - The states, not the grids (ERCOT is most of Texas, CAISO most of California).
+  - Nameplate, not what the batteries give in a given hour.
+  - Hours at full power is energy over power for the whole fleet.
+- **Two charts:**
+  - `battdur_pairs`: two pairs of bars, power (GW) and energy (GWh), Texas and California; the axis from 0.
+  - `battdur_map`: a map of the states. It proposes three measures: hours at full power, energy (GWh) and power (GW). It draws hours and energy.
+
+### Y49 (q1112): New York's old gas plants
+
+- **The one sentence:** More than two fifths of New York's natural gas capacity came on line in 1975 or before.
+- **The one number:** 42.8% (10.4 of 24.2 GW).
+- **The numbers:**
+  - EIA-860M, October 2026, the natural gas group, nameplate, on line 1975 or before: New York 10,359 of 24,213 MW (42.8%), all with natural gas as primary energy source; Texas 15,472 of 84,135 MW (18.4%); America 82,624 of 583,403 MW (14.2%).
+  - EPA's NEEDS for 2025, units whose fuels include natural gas: New York 9.4 of 21.7 GW (43.6%), of it 3.9 GW steam units that list oil beside gas; Texas 11.8 of 65.6 GW (18.0%); America 59.0 of 479.6 GW (12.3%).
+- **What the readers got right:** NEEDS' "fuels include natural gas" takes in dual-fuel steam units; the kept form leads with EIA-860M's primary fuel and names the oil-listing units.
+- **Why now:** winter, the season these units are leaned on.
+- **Source line:** "Source: EIA, Form EIA-860M, operating generators, October 2026, the natural gas group, nameplate MW by year in operation, via ERW (eia860m_operating_generators); beside it EPA, National Electric Energy Data System (NEEDS) for the 2025 reference case (epa_needs_units)."
+- **Be careful about:**
+  - A generator's year in operation is its first; a refurbished unit keeps it.
+  - The group holds steam turbines, combustion turbines and engines.
+  - Primary energy source as EIA lists it; some of these units can burn oil.
+- **Two charts:**
+  - `nygas_share_bars`: the share of gas capacity on line 1975 or before, New York, Texas and America; the axis from 0.
+  - `nygas_map`: a map of the states. It proposes three measures: the share on line 1975 or before, the MW on line 1975 or before, and all gas MW. It draws the first two.
+- **Dead in Part BF.**
+  - **Failed the panel:** q1107 (engineers only, one pass-on; ability is not oil in store), q1118 (engineers only; July is old in December), q1117 (one engineer), q1115 (no stops; 2022 skipped; ends 2024), q1110 (a floor from 501 answers), q1101 (no stops; "one third below the top").
+  - **Not sent to the panel:** q1111 (repeat of q173), q1119, q1114 (faults), q1102, q1103, q1104, q1105, q1106, q1109 (weak), q1116, q1120 (refused).
