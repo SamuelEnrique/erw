@@ -1,0 +1,18 @@
+# Chain 920, q1295: How much crude oil did Canada export from January to August 2026, against the same months of 2019?
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:54:31Z
+# Careful: Statistics Canada, table 25-10-0063-01 (crude oil and equivalent supply and disposition), Canada, exports, cubic metres; the table holds 2026 to July, so the months are January to July. A cubic metre is about 6.3 barrels (a conversion, not the table's).
+# statcan_oil_gas_supply_monthly: Retrieved: 20261024T023308Z (UTC) by warehouse/connectors/statcan_oil_gas.py; the files retrieved 25-10-0063-01 2026-10-24T01:35:55Z, 25-10-0086-01 2026-10-24T01:37:35Z
+# statcan_oil_gas_supply_monthly: Source: statcan:25-10-0063-01 Statistics Canada, Table 25-10-0063-01, Supply and disposition of crude oil and equivalent, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510006301
+# statcan_oil_gas_supply_monthly: Source: statcan:25-10-0086-01 Statistics Canada, Table 25-10-0086-01, Natural gas supply and disposition, monthly, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510008601
+table,entity,variable,ts_utc,value,role,label
+statcan_oil_gas_supply_monthly,statcan_oil:ca,exports_jan_jul,2016-01-01T00:00:00Z,101878441.0,"Canada: crude oil exports, January to July (cubic metres)",2016
+statcan_oil_gas_supply_monthly,statcan_oil:ca,exports_jan_jul,2017-01-01T00:00:00Z,113488195.0,"Canada: crude oil exports, January to July (cubic metres)",2017
+statcan_oil_gas_supply_monthly,statcan_oil:ca,exports_jan_jul,2018-01-01T00:00:00Z,122337513.0,"Canada: crude oil exports, January to July (cubic metres)",2018
+statcan_oil_gas_supply_monthly,statcan_oil:ca,exports_jan_jul,2019-01-01T00:00:00Z,128657756.0,"Canada: crude oil exports, January to July (cubic metres)",2019
+statcan_oil_gas_supply_monthly,statcan_oil:ca,exports_jan_jul,2020-01-01T00:00:00Z,124545595.0,"Canada: crude oil exports, January to July (cubic metres)",2020
+statcan_oil_gas_supply_monthly,statcan_oil:ca,exports_jan_jul,2021-01-01T00:00:00Z,125884541.0,"Canada: crude oil exports, January to July (cubic metres)",2021
+statcan_oil_gas_supply_monthly,statcan_oil:ca,exports_jan_jul,2022-01-01T00:00:00Z,129825830.0,"Canada: crude oil exports, January to July (cubic metres)",2022
+statcan_oil_gas_supply_monthly,statcan_oil:ca,exports_jan_jul,2023-01-01T00:00:00Z,131438574.0,"Canada: crude oil exports, January to July (cubic metres)",2023
+statcan_oil_gas_supply_monthly,statcan_oil:ca,exports_jan_jul,2024-01-01T00:00:00Z,140227192.0,"Canada: crude oil exports, January to July (cubic metres)",2024
+statcan_oil_gas_supply_monthly,statcan_oil:ca,exports_jan_jul,2025-01-01T00:00:00Z,144051212.0,"Canada: crude oil exports, January to July (cubic metres)",2025
+statcan_oil_gas_supply_monthly,statcan_oil:ca,exports_jan_jul,2026-01-01T00:00:00Z,150133796.0,"Canada: crude oil exports, January to July (cubic metres)",2026

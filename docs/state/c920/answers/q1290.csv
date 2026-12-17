@@ -1,0 +1,35 @@
+# Chain 920, q1290: Which American grid has the most power plants planned to start running in 2027, in EIA's list of September 2026, and of which kind?
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:54:31Z
+# Careful: EIA-860M's planned generators (the September 2026 file), MW planned to start in 2027 by balancing authority and energy source, every status from planned to under construction; a plan, not a promise: many slip or are cancelled. MWH is battery storage, SUN solar, NG natural gas.
+# generator_pipeline_by_grid: Retrieved: 20261106T082013Z (UTC), computed from the tables and files held; no request was made.
+# generator_pipeline_by_grid: Source: eia:860m U.S. Energy Information Administration, EIA-860M Monthly Update to the Annual Electric Generator Report
+# generator_pipeline_by_grid: File holds 5147 rows, one snapshot; the previous file held 5147 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+generator_pipeline_by_grid,eia860m_pipeline:ERCO,planned_mw_2027,2026-09-01T00:00:00Z,25378.6,"ERCO: generators planned to start in 2027, every status (MW)",ERCO
+generator_pipeline_by_grid,eia860m_pipeline:MISO,planned_mw_2027,2026-09-01T00:00:00Z,11072.2,"MISO: generators planned to start in 2027, every status (MW)",MISO
+generator_pipeline_by_grid,eia860m_pipeline:CISO,planned_mw_2027,2026-09-01T00:00:00Z,8864.9,"CISO: generators planned to start in 2027, every status (MW)",CISO
+generator_pipeline_by_grid,eia860m_pipeline:PJM,planned_mw_2027,2026-09-01T00:00:00Z,8337.8,"PJM: generators planned to start in 2027, every status (MW)",PJM
+generator_pipeline_by_grid,eia860m_pipeline:BPAT,planned_mw_2027,2026-09-01T00:00:00Z,4066.0,"BPAT: generators planned to start in 2027, every status (MW)",BPAT
+generator_pipeline_by_grid,eia860m_pipeline:AZPS,planned_mw_2027,2026-09-01T00:00:00Z,3487.0,"AZPS: generators planned to start in 2027, every status (MW)",AZPS
+generator_pipeline_by_grid,eia860m_pipeline:TVA,planned_mw_2027,2026-09-01T00:00:00Z,3191.1,"TVA: generators planned to start in 2027, every status (MW)",TVA
+generator_pipeline_by_grid,eia860m_pipeline:NYIS,planned_mw_2027,2026-09-01T00:00:00Z,3150.8,"NYIS: generators planned to start in 2027, every status (MW)",NYIS
+generator_pipeline_by_grid,eia860m_pipeline:SWPP,planned_mw_2027,2026-09-01T00:00:00Z,2885.8,"SWPP: generators planned to start in 2027, every status (MW)",SWPP
+generator_pipeline_by_grid,eia860m_pipeline:PSCO,planned_mw_2027,2026-09-01T00:00:00Z,2838.6,"PSCO: generators planned to start in 2027, every status (MW)",PSCO
+generator_pipeline_by_grid,eia860m_pipeline:ERCO:DFO,planned_mw_2027,2026-09-01T00:00:00Z,9.9,"ERCO, DFO: planned to start in 2027 (MW)",ERCO DFO
+generator_pipeline_by_grid,eia860m_pipeline:ERCO:MWH,planned_mw_2027,2026-09-01T00:00:00Z,9642.3,"ERCO, MWH: planned to start in 2027 (MW)",ERCO MWH
+generator_pipeline_by_grid,eia860m_pipeline:ERCO:NG,planned_mw_2027,2026-09-01T00:00:00Z,2367.5,"ERCO, NG: planned to start in 2027 (MW)",ERCO NG
+generator_pipeline_by_grid,eia860m_pipeline:ERCO:SUN,planned_mw_2027,2026-09-01T00:00:00Z,11986.0,"ERCO, SUN: planned to start in 2027 (MW)",ERCO SUN
+generator_pipeline_by_grid,eia860m_pipeline:ERCO:WND,planned_mw_2027,2026-09-01T00:00:00Z,1372.9,"ERCO, WND: planned to start in 2027 (MW)",ERCO WND
+generator_pipeline_by_grid,eia860m_pipeline:MISO:DFO,planned_mw_2027,2026-09-01T00:00:00Z,19.5,"MISO, DFO: planned to start in 2027 (MW)",MISO DFO
+generator_pipeline_by_grid,eia860m_pipeline:MISO:LFG,planned_mw_2027,2026-09-01T00:00:00Z,1.6,"MISO, LFG: planned to start in 2027 (MW)",MISO LFG
+generator_pipeline_by_grid,eia860m_pipeline:MISO:MWH,planned_mw_2027,2026-09-01T00:00:00Z,1973.2,"MISO, MWH: planned to start in 2027 (MW)",MISO MWH
+generator_pipeline_by_grid,eia860m_pipeline:MISO:NG,planned_mw_2027,2026-09-01T00:00:00Z,1187.4,"MISO, NG: planned to start in 2027 (MW)",MISO NG
+generator_pipeline_by_grid,eia860m_pipeline:MISO:SUN,planned_mw_2027,2026-09-01T00:00:00Z,6680.2,"MISO, SUN: planned to start in 2027 (MW)",MISO SUN
+generator_pipeline_by_grid,eia860m_pipeline:MISO:WAT,planned_mw_2027,2026-09-01T00:00:00Z,10.4,"MISO, WAT: planned to start in 2027 (MW)",MISO WAT
+generator_pipeline_by_grid,eia860m_pipeline:MISO:WND,planned_mw_2027,2026-09-01T00:00:00Z,1199.9,"MISO, WND: planned to start in 2027 (MW)",MISO WND
+generator_pipeline_by_grid,eia860m_pipeline:CISO:AB,planned_mw_2027,2026-09-01T00:00:00Z,5.0,"CISO, AB: planned to start in 2027 (MW)",CISO AB
+generator_pipeline_by_grid,eia860m_pipeline:CISO:LFG,planned_mw_2027,2026-09-01T00:00:00Z,9.4,"CISO, LFG: planned to start in 2027 (MW)",CISO LFG
+generator_pipeline_by_grid,eia860m_pipeline:CISO:MWH,planned_mw_2027,2026-09-01T00:00:00Z,4427.2,"CISO, MWH: planned to start in 2027 (MW)",CISO MWH
+generator_pipeline_by_grid,eia860m_pipeline:CISO:SUN,planned_mw_2027,2026-09-01T00:00:00Z,3691.8,"CISO, SUN: planned to start in 2027 (MW)",CISO SUN
+generator_pipeline_by_grid,eia860m_pipeline:CISO:WAT,planned_mw_2027,2026-09-01T00:00:00Z,600.0,"CISO, WAT: planned to start in 2027 (MW)",CISO WAT
+generator_pipeline_by_grid,eia860m_pipeline:CISO:WND,planned_mw_2027,2026-09-01T00:00:00Z,131.5,"CISO, WND: planned to start in 2027 (MW)",CISO WND

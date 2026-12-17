@@ -1,0 +1,61 @@
+# Chain 920, q1291: How much crude oil did the US import from Mexico from January to September 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:54:31Z
+# Careful: EIA's US crude oil imports by country of origin, thousand barrels a day, the day-weighted mean of January to September of each year from 1973; 2026's months are preliminary.
+# eia_crude_imports_by_country: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_crude_imports_by_country: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_crude_imports_by_country: Source: eia:petroleum/move/impcus U.S. Imports by Country of Origin (crude oil), https://www.eia.gov/dnav/pet/pet_move_impcus_a2_nus_ep00_im0_mbbl_m.htm
+table,entity,variable,ts_utc,value,role,label
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1973-01-01T00:00:00Z,1.7582417582417582,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1973
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1974-01-01T00:00:00Z,0.0,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1974
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1975-01-01T00:00:00Z,60.62271062271062,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1975
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1976-01-01T00:00:00Z,84.71897810218978,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1976
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1977-01-01T00:00:00Z,162.66300366300365,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1977
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1978-01-01T00:00:00Z,289.996336996337,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1978
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1979-01-01T00:00:00Z,426.7985347985348,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1979
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1980-01-01T00:00:00Z,517.0985401459855,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1980
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1981-01-01T00:00:00Z,438.8241758241758,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1981
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1982-01-01T00:00:00Z,615.8021978021978,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1982
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1983-01-01T00:00:00Z,809.8388278388278,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1983
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1984-01-01T00:00:00Z,658.5656934306569,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1984
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1985-01-01T00:00:00Z,720.2014652014652,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1985
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1986-01-01T00:00:00Z,630.4652014652015,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1986
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1987-01-01T00:00:00Z,605.7179487179487,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1987
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1988-01-01T00:00:00Z,671.021897810219,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1988
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1989-01-01T00:00:00Z,727.92673992674,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1989
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1990-01-01T00:00:00Z,685.5860805860806,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1990
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1991-01-01T00:00:00Z,776.3186813186813,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1991
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1992-01-01T00:00:00Z,786.0401459854014,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1992
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1993-01-01T00:00:00Z,836.2087912087912,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1993
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1994-01-01T00:00:00Z,939.8608058608058,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1994
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1995-01-01T00:00:00Z,1048.0,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1995
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1996-01-01T00:00:00Z,1208.5693430656934,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1996
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1997-01-01T00:00:00Z,1352.4908424908424,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1997
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1998-01-01T00:00:00Z,1337.7106227106226,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1998
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,1999-01-01T00:00:00Z,1281.820512820513,"US crude oil imports from Mexico, January to September (thousand barrels a day)",1999
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2000-01-01T00:00:00Z,1318.5693430656934,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2000
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2001-01-01T00:00:00Z,1338.923076923077,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2001
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2002-01-01T00:00:00Z,1466.901098901099,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2002
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2003-01-01T00:00:00Z,1538.871794871795,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2003
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2004-01-01T00:00:00Z,1589.014598540146,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2004
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2005-01-01T00:00:00Z,1538.179487179487,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2005
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2006-01-01T00:00:00Z,1638.14652014652,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2006
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2007-01-01T00:00:00Z,1429.989010989011,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2007
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2008-01-01T00:00:00Z,1173.6386861313867,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2008
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2009-01-01T00:00:00Z,1119.4468864468865,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2009
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2010-01-01T00:00:00Z,1131.7875457875457,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2010
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2011-01-01T00:00:00Z,1115.1868131868132,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2011
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2012-01-01T00:00:00Z,969.3503649635037,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2012
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2013-01-01T00:00:00Z,825.5238095238095,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2013
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2014-01-01T00:00:00Z,778.3406593406594,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2014
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2015-01-01T00:00:00Z,692.2820512820513,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2015
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2016-01-01T00:00:00Z,588.4525547445255,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2016
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2017-01-01T00:00:00Z,571.5897435897435,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2017
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2018-01-01T00:00:00Z,684.6923076923077,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2018
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2019-01-01T00:00:00Z,615.7948717948718,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2019
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2020-01-01T00:00:00Z,688.8065693430657,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2020
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2021-01-01T00:00:00Z,608.3663003663004,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2021
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2022-01-01T00:00:00Z,654.7362637362637,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2022
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2023-01-01T00:00:00Z,731.7509157509157,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2023
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2024-01-01T00:00:00Z,475.7189781021898,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2024
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2025-01-01T00:00:00Z,394.959706959707,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2025
+eia_crude_imports_by_country,eia:MCRIMUSMX2,imports_jan_sep_kbd,2026-01-01T00:00:00Z,283.7106227106227,"US crude oil imports from Mexico, January to September (thousand barrels a day)",2026

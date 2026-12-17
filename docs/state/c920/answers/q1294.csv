@@ -1,0 +1,15 @@
+# Chain 920, q1294: What did a California carbon allowance sell for at the November 2026 auction, against the November auction of each year from 2019?
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:54:31Z
+# Careful: CARB's quarterly cap-and-trade auctions (joint with Quebec), the current-vintage settlement price, dollars a tonne of CO2 as paid; one allowance is a tonne.
+# carb_auction_allowance_prices: Retrieved: 20261216T183930Z (UTC) by warehouse/connectors/carbon_auctions.py
+# carb_auction_allowance_prices: Source: carb:auction-results-summary California Air Resources Board, Summary of Joint Auction Settlement Prices and Results (PDF, Last updated November 2026; linked from https://ww2.arb.ca.gov/our-work/programs/cap-and-trade-program/auction-information), https://ww2.arb.ca.gov/sites/default/files/2020-08/results_summary.pdf
+# carb_auction_allowance_prices: File holds 342 rows, 2012-11-01T00:00:00Z to 2026-11-01T00:00:00Z. This run wrote 342 rows: 0 new, 342 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2019-11-01T00:00:00Z,17.0,"California-Quebec joint auction, current vintage: settlement price (USD a tonne of CO2)",2019
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2020-11-01T00:00:00Z,16.93,"California-Quebec joint auction, current vintage: settlement price (USD a tonne of CO2)",2020
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2021-11-01T00:00:00Z,28.26,"California-Quebec joint auction, current vintage: settlement price (USD a tonne of CO2)",2021
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2022-11-01T00:00:00Z,26.8,"California-Quebec joint auction, current vintage: settlement price (USD a tonne of CO2)",2022
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2023-11-01T00:00:00Z,38.73,"California-Quebec joint auction, current vintage: settlement price (USD a tonne of CO2)",2023
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2024-11-01T00:00:00Z,31.91,"California-Quebec joint auction, current vintage: settlement price (USD a tonne of CO2)",2024
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2025-11-01T00:00:00Z,28.32,"California-Quebec joint auction, current vintage: settlement price (USD a tonne of CO2)",2025
+carb_auction_allowance_prices,carb:current_auction,settlement_price,2026-11-01T00:00:00Z,32.88,"California-Quebec joint auction, current vintage: settlement price (USD a tonne of CO2)",2026

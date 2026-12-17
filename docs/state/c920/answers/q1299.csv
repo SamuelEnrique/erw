@@ -1,0 +1,21 @@
+# Chain 920, q1299: Which European Union country made the most more electricity from nuclear from January to August 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:54:31Z
+# Careful: Eurostat's monthly electricity statistics (nrg_cb_pem), net production from nuclear fuels and other fuels not elsewhere classified, January to August; the EU countries with nuclear and all sixteen months held. Some countries' 2026 months are not yet in Eurostat's file.
+# eurostat_electricity_monthly: Retrieved: 20261024T021336Z (UTC) by warehouse/connectors/eurostat_electricity_monthly.py; nrg_cb_pem retrieved 2026-10-24T02:05:57Z, nrg_cb_em 2026-10-24T02:05:25Z; Eurostat's last update 23/10/26 23:00:00
+# eurostat_electricity_monthly: Source: eurostat:nrg_cb_pem_nrg_cb_em Eurostat, Net electricity generation by type of fuel, monthly data (nrg_cb_pem) and Supply, transformation and consumption of electricity, monthly data (nrg_cb_em), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table
+# eurostat_electricity_monthly: File holds 130025 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eurostat_electricity_monthly,eurostat_elec:FR,nuclear_jan_aug,2025-01-01T00:00:00Z,239994153.0,"FR: net electricity from nuclear, January to August (MWh)",FR 2025
+eurostat_electricity_monthly,eurostat_elec:FR,nuclear_jan_aug,2026-01-01T00:00:00Z,245882709.0,"FR: net electricity from nuclear, January to August (MWh)",FR 2026
+eurostat_electricity_monthly,eurostat_elec:FI,nuclear_jan_aug,2025-01-01T00:00:00Z,19930000.0,"FI: net electricity from nuclear, January to August (MWh)",FI 2025
+eurostat_electricity_monthly,eurostat_elec:FI,nuclear_jan_aug,2026-01-01T00:00:00Z,22121000.0,"FI: net electricity from nuclear, January to August (MWh)",FI 2026
+eurostat_electricity_monthly,eurostat_elec:SK,nuclear_jan_aug,2025-01-01T00:00:00Z,11421000.0,"SK: net electricity from nuclear, January to August (MWh)",SK 2025
+eurostat_electricity_monthly,eurostat_elec:SK,nuclear_jan_aug,2026-01-01T00:00:00Z,11959000.0,"SK: net electricity from nuclear, January to August (MWh)",SK 2026
+eurostat_electricity_monthly,eurostat_elec:BG,nuclear_jan_aug,2025-01-01T00:00:00Z,9922018.0,"BG: net electricity from nuclear, January to August (MWh)",BG 2025
+eurostat_electricity_monthly,eurostat_elec:BG,nuclear_jan_aug,2026-01-01T00:00:00Z,9967889.0,"BG: net electricity from nuclear, January to August (MWh)",BG 2026
+eurostat_electricity_monthly,eurostat_elec:ES,nuclear_jan_aug,2025-01-01T00:00:00Z,35105251.0,"ES: net electricity from nuclear, January to August (MWh)",ES 2025
+eurostat_electricity_monthly,eurostat_elec:ES,nuclear_jan_aug,2026-01-01T00:00:00Z,35038323.0,"ES: net electricity from nuclear, January to August (MWh)",ES 2026
+eurostat_electricity_monthly,eurostat_elec:HU,nuclear_jan_aug,2025-01-01T00:00:00Z,10055889.0,"HU: net electricity from nuclear, January to August (MWh)",HU 2025
+eurostat_electricity_monthly,eurostat_elec:HU,nuclear_jan_aug,2026-01-01T00:00:00Z,9262499.0,"HU: net electricity from nuclear, January to August (MWh)",HU 2026
+eurostat_electricity_monthly,eurostat_elec:SE,nuclear_jan_aug,2025-01-01T00:00:00Z,30134354.0,"SE: net electricity from nuclear, January to August (MWh)",SE 2025
+eurostat_electricity_monthly,eurostat_elec:SE,nuclear_jan_aug,2026-01-01T00:00:00Z,26943817.0,"SE: net electricity from nuclear, January to August (MWh)",SE 2026

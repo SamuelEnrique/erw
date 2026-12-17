@@ -1,0 +1,111 @@
+# Chain 920, q1282: In how many states did a kilowatt-hour cost homes 20 cents or more in September 2026, against September 2019?
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:54:31Z
+# Careful: EIA's average retail price of electricity to the residential sector by state (revenue over sales: every charge on the bill), cents a kWh, in dollars as paid; September 2026 is preliminary. The 50 states and DC.
+# eia_retail_electricity_prices: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_retail_electricity_prices: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_electricity_prices: Source: eia:electricity/retail-sales Electric Power Monthly: average retail price of electricity (retail-sales), https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a
+table,entity,variable,ts_utc,value,role,label
+eia_retail_electricity_prices,eia:retail_price:AK:RES,retail_price_cents,2019-09-01T00:00:00Z,23.94,"Alaska: homes' average price, September (cents a kWh)",AK 2019
+eia_retail_electricity_prices,eia:retail_price:AK:RES,retail_price_cents,2026-09-01T00:00:00Z,28.0,"Alaska: homes' average price, September (cents a kWh)",AK 2026
+eia_retail_electricity_prices,eia:retail_price:AL:RES,retail_price_cents,2019-09-01T00:00:00Z,12.61,"Alabama: homes' average price, September (cents a kWh)",AL 2019
+eia_retail_electricity_prices,eia:retail_price:AL:RES,retail_price_cents,2026-09-01T00:00:00Z,16.64,"Alabama: homes' average price, September (cents a kWh)",AL 2026
+eia_retail_electricity_prices,eia:retail_price:AR:RES,retail_price_cents,2019-09-01T00:00:00Z,10.040000000000001,"Arkansas: homes' average price, September (cents a kWh)",AR 2019
+eia_retail_electricity_prices,eia:retail_price:AR:RES,retail_price_cents,2026-09-01T00:00:00Z,14.540000000000001,"Arkansas: homes' average price, September (cents a kWh)",AR 2026
+eia_retail_electricity_prices,eia:retail_price:AZ:RES,retail_price_cents,2019-09-01T00:00:00Z,12.32,"Arizona: homes' average price, September (cents a kWh)",AZ 2019
+eia_retail_electricity_prices,eia:retail_price:AZ:RES,retail_price_cents,2026-09-01T00:00:00Z,14.919999999999998,"Arizona: homes' average price, September (cents a kWh)",AZ 2026
+eia_retail_electricity_prices,eia:retail_price:CA:RES,retail_price_cents,2019-09-01T00:00:00Z,20.65,"California: homes' average price, September (cents a kWh)",CA 2019
+eia_retail_electricity_prices,eia:retail_price:CA:RES,retail_price_cents,2026-09-01T00:00:00Z,30.860000000000003,"California: homes' average price, September (cents a kWh)",CA 2026
+eia_retail_electricity_prices,eia:retail_price:CO:RES,retail_price_cents,2019-09-01T00:00:00Z,12.8,"Colorado: homes' average price, September (cents a kWh)",CO 2019
+eia_retail_electricity_prices,eia:retail_price:CO:RES,retail_price_cents,2026-09-01T00:00:00Z,17.880000000000003,"Colorado: homes' average price, September (cents a kWh)",CO 2026
+eia_retail_electricity_prices,eia:retail_price:CT:RES,retail_price_cents,2019-09-01T00:00:00Z,21.53,"Connecticut: homes' average price, September (cents a kWh)",CT 2019
+eia_retail_electricity_prices,eia:retail_price:CT:RES,retail_price_cents,2026-09-01T00:00:00Z,27.089999999999996,"Connecticut: homes' average price, September (cents a kWh)",CT 2026
+eia_retail_electricity_prices,eia:retail_price:DC:RES,retail_price_cents,2019-09-01T00:00:00Z,12.790000000000001,"the District of Columbia: homes' average price, September (cents a kWh)",DC 2019
+eia_retail_electricity_prices,eia:retail_price:DC:RES,retail_price_cents,2026-09-01T00:00:00Z,25.82,"the District of Columbia: homes' average price, September (cents a kWh)",DC 2026
+eia_retail_electricity_prices,eia:retail_price:DE:RES,retail_price_cents,2019-09-01T00:00:00Z,12.690000000000001,"Delaware: homes' average price, September (cents a kWh)",DE 2019
+eia_retail_electricity_prices,eia:retail_price:DE:RES,retail_price_cents,2026-09-01T00:00:00Z,18.89,"Delaware: homes' average price, September (cents a kWh)",DE 2026
+eia_retail_electricity_prices,eia:retail_price:FL:RES,retail_price_cents,2019-09-01T00:00:00Z,11.82,"Florida: homes' average price, September (cents a kWh)",FL 2019
+eia_retail_electricity_prices,eia:retail_price:FL:RES,retail_price_cents,2026-09-01T00:00:00Z,14.74,"Florida: homes' average price, September (cents a kWh)",FL 2026
+eia_retail_electricity_prices,eia:retail_price:GA:RES,retail_price_cents,2019-09-01T00:00:00Z,11.98,"Georgia: homes' average price, September (cents a kWh)",GA 2019
+eia_retail_electricity_prices,eia:retail_price:GA:RES,retail_price_cents,2026-09-01T00:00:00Z,16.27,"Georgia: homes' average price, September (cents a kWh)",GA 2026
+eia_retail_electricity_prices,eia:retail_price:HI:RES,retail_price_cents,2019-09-01T00:00:00Z,31.169999999999998,"Hawaii: homes' average price, September (cents a kWh)",HI 2019
+eia_retail_electricity_prices,eia:retail_price:HI:RES,retail_price_cents,2026-09-01T00:00:00Z,48.31,"Hawaii: homes' average price, September (cents a kWh)",HI 2026
+eia_retail_electricity_prices,eia:retail_price:IA:RES,retail_price_cents,2019-09-01T00:00:00Z,13.419999999999998,"Iowa: homes' average price, September (cents a kWh)",IA 2019
+eia_retail_electricity_prices,eia:retail_price:IA:RES,retail_price_cents,2026-09-01T00:00:00Z,14.99,"Iowa: homes' average price, September (cents a kWh)",IA 2026
+eia_retail_electricity_prices,eia:retail_price:ID:RES,retail_price_cents,2019-09-01T00:00:00Z,9.86,"Idaho: homes' average price, September (cents a kWh)",ID 2019
+eia_retail_electricity_prices,eia:retail_price:ID:RES,retail_price_cents,2026-09-01T00:00:00Z,14.39,"Idaho: homes' average price, September (cents a kWh)",ID 2026
+eia_retail_electricity_prices,eia:retail_price:IL:RES,retail_price_cents,2019-09-01T00:00:00Z,12.690000000000001,"Illinois: homes' average price, September (cents a kWh)",IL 2019
+eia_retail_electricity_prices,eia:retail_price:IL:RES,retail_price_cents,2026-09-01T00:00:00Z,19.14,"Illinois: homes' average price, September (cents a kWh)",IL 2026
+eia_retail_electricity_prices,eia:retail_price:IN:RES,retail_price_cents,2019-09-01T00:00:00Z,12.53,"Indiana: homes' average price, September (cents a kWh)",IN 2019
+eia_retail_electricity_prices,eia:retail_price:IN:RES,retail_price_cents,2026-09-01T00:00:00Z,17.05,"Indiana: homes' average price, September (cents a kWh)",IN 2026
+eia_retail_electricity_prices,eia:retail_price:KS:RES,retail_price_cents,2019-09-01T00:00:00Z,12.819999999999999,"Kansas: homes' average price, September (cents a kWh)",KS 2019
+eia_retail_electricity_prices,eia:retail_price:KS:RES,retail_price_cents,2026-09-01T00:00:00Z,15.830000000000002,"Kansas: homes' average price, September (cents a kWh)",KS 2026
+eia_retail_electricity_prices,eia:retail_price:KY:RES,retail_price_cents,2019-09-01T00:00:00Z,10.709999999999999,"Kentucky: homes' average price, September (cents a kWh)",KY 2019
+eia_retail_electricity_prices,eia:retail_price:KY:RES,retail_price_cents,2026-09-01T00:00:00Z,13.540000000000001,"Kentucky: homes' average price, September (cents a kWh)",KY 2026
+eia_retail_electricity_prices,eia:retail_price:LA:RES,retail_price_cents,2019-09-01T00:00:00Z,9.940000000000001,"Louisiana: homes' average price, September (cents a kWh)",LA 2019
+eia_retail_electricity_prices,eia:retail_price:LA:RES,retail_price_cents,2026-09-01T00:00:00Z,13.330000000000002,"Louisiana: homes' average price, September (cents a kWh)",LA 2026
+eia_retail_electricity_prices,eia:retail_price:MA:RES,retail_price_cents,2019-09-01T00:00:00Z,22.03,"Massachusetts: homes' average price, September (cents a kWh)",MA 2019
+eia_retail_electricity_prices,eia:retail_price:MA:RES,retail_price_cents,2026-09-01T00:00:00Z,30.97,"Massachusetts: homes' average price, September (cents a kWh)",MA 2026
+eia_retail_electricity_prices,eia:retail_price:MD:RES,retail_price_cents,2019-09-01T00:00:00Z,12.819999999999999,"Maryland: homes' average price, September (cents a kWh)",MD 2019
+eia_retail_electricity_prices,eia:retail_price:MD:RES,retail_price_cents,2026-09-01T00:00:00Z,21.54,"Maryland: homes' average price, September (cents a kWh)",MD 2026
+eia_retail_electricity_prices,eia:retail_price:ME:RES,retail_price_cents,2019-09-01T00:00:00Z,18.119999999999997,"Maine: homes' average price, September (cents a kWh)",ME 2019
+eia_retail_electricity_prices,eia:retail_price:ME:RES,retail_price_cents,2026-09-01T00:00:00Z,31.29,"Maine: homes' average price, September (cents a kWh)",ME 2026
+eia_retail_electricity_prices,eia:retail_price:MI:RES,retail_price_cents,2019-09-01T00:00:00Z,16.28,"Michigan: homes' average price, September (cents a kWh)",MI 2019
+eia_retail_electricity_prices,eia:retail_price:MI:RES,retail_price_cents,2026-09-01T00:00:00Z,23.169999999999998,"Michigan: homes' average price, September (cents a kWh)",MI 2026
+eia_retail_electricity_prices,eia:retail_price:MN:RES,retail_price_cents,2019-09-01T00:00:00Z,13.8,"Minnesota: homes' average price, September (cents a kWh)",MN 2019
+eia_retail_electricity_prices,eia:retail_price:MN:RES,retail_price_cents,2026-09-01T00:00:00Z,17.369999999999997,"Minnesota: homes' average price, September (cents a kWh)",MN 2026
+eia_retail_electricity_prices,eia:retail_price:MO:RES,retail_price_cents,2019-09-01T00:00:00Z,11.48,"Missouri: homes' average price, September (cents a kWh)",MO 2019
+eia_retail_electricity_prices,eia:retail_price:MO:RES,retail_price_cents,2026-09-01T00:00:00Z,16.009999999999998,"Missouri: homes' average price, September (cents a kWh)",MO 2026
+eia_retail_electricity_prices,eia:retail_price:MS:RES,retail_price_cents,2019-09-01T00:00:00Z,10.9,"Mississippi: homes' average price, September (cents a kWh)",MS 2019
+eia_retail_electricity_prices,eia:retail_price:MS:RES,retail_price_cents,2026-09-01T00:00:00Z,14.469999999999999,"Mississippi: homes' average price, September (cents a kWh)",MS 2026
+eia_retail_electricity_prices,eia:retail_price:MT:RES,retail_price_cents,2019-09-01T00:00:00Z,11.8,"Montana: homes' average price, September (cents a kWh)",MT 2019
+eia_retail_electricity_prices,eia:retail_price:MT:RES,retail_price_cents,2026-09-01T00:00:00Z,15.690000000000001,"Montana: homes' average price, September (cents a kWh)",MT 2026
+eia_retail_electricity_prices,eia:retail_price:NC:RES,retail_price_cents,2019-09-01T00:00:00Z,11.629999999999999,"North Carolina: homes' average price, September (cents a kWh)",NC 2019
+eia_retail_electricity_prices,eia:retail_price:NC:RES,retail_price_cents,2026-09-01T00:00:00Z,15.41,"North Carolina: homes' average price, September (cents a kWh)",NC 2026
+eia_retail_electricity_prices,eia:retail_price:ND:RES,retail_price_cents,2019-09-01T00:00:00Z,12.34,"North Dakota: homes' average price, September (cents a kWh)",ND 2019
+eia_retail_electricity_prices,eia:retail_price:ND:RES,retail_price_cents,2026-09-01T00:00:00Z,14.290000000000001,"North Dakota: homes' average price, September (cents a kWh)",ND 2026
+eia_retail_electricity_prices,eia:retail_price:NE:RES,retail_price_cents,2019-09-01T00:00:00Z,12.24,"Nebraska: homes' average price, September (cents a kWh)",NE 2019
+eia_retail_electricity_prices,eia:retail_price:NE:RES,retail_price_cents,2026-09-01T00:00:00Z,13.87,"Nebraska: homes' average price, September (cents a kWh)",NE 2026
+eia_retail_electricity_prices,eia:retail_price:NH:RES,retail_price_cents,2019-09-01T00:00:00Z,20.240000000000002,"New Hampshire: homes' average price, September (cents a kWh)",NH 2019
+eia_retail_electricity_prices,eia:retail_price:NH:RES,retail_price_cents,2026-09-01T00:00:00Z,29.169999999999998,"New Hampshire: homes' average price, September (cents a kWh)",NH 2026
+eia_retail_electricity_prices,eia:retail_price:NJ:RES,retail_price_cents,2019-09-01T00:00:00Z,15.45,"New Jersey: homes' average price, September (cents a kWh)",NJ 2019
+eia_retail_electricity_prices,eia:retail_price:NJ:RES,retail_price_cents,2026-09-01T00:00:00Z,24.64,"New Jersey: homes' average price, September (cents a kWh)",NJ 2026
+eia_retail_electricity_prices,eia:retail_price:NM:RES,retail_price_cents,2019-09-01T00:00:00Z,12.78,"New Mexico: homes' average price, September (cents a kWh)",NM 2019
+eia_retail_electricity_prices,eia:retail_price:NM:RES,retail_price_cents,2026-09-01T00:00:00Z,16.96,"New Mexico: homes' average price, September (cents a kWh)",NM 2026
+eia_retail_electricity_prices,eia:retail_price:NV:RES,retail_price_cents,2019-09-01T00:00:00Z,12.120000000000001,"Nevada: homes' average price, September (cents a kWh)",NV 2019
+eia_retail_electricity_prices,eia:retail_price:NV:RES,retail_price_cents,2026-09-01T00:00:00Z,13.25,"Nevada: homes' average price, September (cents a kWh)",NV 2026
+eia_retail_electricity_prices,eia:retail_price:NY:RES,retail_price_cents,2019-09-01T00:00:00Z,18.72,"New York: homes' average price, September (cents a kWh)",NY 2019
+eia_retail_electricity_prices,eia:retail_price:NY:RES,retail_price_cents,2026-09-01T00:00:00Z,28.419999999999998,"New York: homes' average price, September (cents a kWh)",NY 2026
+eia_retail_electricity_prices,eia:retail_price:OH:RES,retail_price_cents,2019-09-01T00:00:00Z,12.08,"Ohio: homes' average price, September (cents a kWh)",OH 2019
+eia_retail_electricity_prices,eia:retail_price:OH:RES,retail_price_cents,2026-09-01T00:00:00Z,19.09,"Ohio: homes' average price, September (cents a kWh)",OH 2026
+eia_retail_electricity_prices,eia:retail_price:OK:RES,retail_price_cents,2019-09-01T00:00:00Z,10.73,"Oklahoma: homes' average price, September (cents a kWh)",OK 2019
+eia_retail_electricity_prices,eia:retail_price:OK:RES,retail_price_cents,2026-09-01T00:00:00Z,15.219999999999999,"Oklahoma: homes' average price, September (cents a kWh)",OK 2026
+eia_retail_electricity_prices,eia:retail_price:OR:RES,retail_price_cents,2019-09-01T00:00:00Z,11.3,"Oregon: homes' average price, September (cents a kWh)",OR 2019
+eia_retail_electricity_prices,eia:retail_price:OR:RES,retail_price_cents,2026-09-01T00:00:00Z,15.73,"Oregon: homes' average price, September (cents a kWh)",OR 2026
+eia_retail_electricity_prices,eia:retail_price:PA:RES,retail_price_cents,2019-09-01T00:00:00Z,14.05,"Pennsylvania: homes' average price, September (cents a kWh)",PA 2019
+eia_retail_electricity_prices,eia:retail_price:PA:RES,retail_price_cents,2026-09-01T00:00:00Z,22.2,"Pennsylvania: homes' average price, September (cents a kWh)",PA 2026
+eia_retail_electricity_prices,eia:retail_price:RI:RES,retail_price_cents,2019-09-01T00:00:00Z,22.64,"Rhode Island: homes' average price, September (cents a kWh)",RI 2019
+eia_retail_electricity_prices,eia:retail_price:RI:RES,retail_price_cents,2026-09-01T00:00:00Z,29.93,"Rhode Island: homes' average price, September (cents a kWh)",RI 2026
+eia_retail_electricity_prices,eia:retail_price:SC:RES,retail_price_cents,2019-09-01T00:00:00Z,13.11,"South Carolina: homes' average price, September (cents a kWh)",SC 2019
+eia_retail_electricity_prices,eia:retail_price:SC:RES,retail_price_cents,2026-09-01T00:00:00Z,16.5,"South Carolina: homes' average price, September (cents a kWh)",SC 2026
+eia_retail_electricity_prices,eia:retail_price:SD:RES,retail_price_cents,2019-09-01T00:00:00Z,12.86,"South Dakota: homes' average price, September (cents a kWh)",SD 2019
+eia_retail_electricity_prices,eia:retail_price:SD:RES,retail_price_cents,2026-09-01T00:00:00Z,16.31,"South Dakota: homes' average price, September (cents a kWh)",SD 2026
+eia_retail_electricity_prices,eia:retail_price:TN:RES,retail_price_cents,2019-09-01T00:00:00Z,10.59,"Tennessee: homes' average price, September (cents a kWh)",TN 2019
+eia_retail_electricity_prices,eia:retail_price:TN:RES,retail_price_cents,2026-09-01T00:00:00Z,13.290000000000001,"Tennessee: homes' average price, September (cents a kWh)",TN 2026
+eia_retail_electricity_prices,eia:retail_price:TX:RES,retail_price_cents,2019-09-01T00:00:00Z,11.809999999999999,"Texas: homes' average price, September (cents a kWh)",TX 2019
+eia_retail_electricity_prices,eia:retail_price:TX:RES,retail_price_cents,2026-09-01T00:00:00Z,15.91,"Texas: homes' average price, September (cents a kWh)",TX 2026
+eia_retail_electricity_prices,eia:retail_price:UT:RES,retail_price_cents,2019-09-01T00:00:00Z,10.73,"Utah: homes' average price, September (cents a kWh)",UT 2019
+eia_retail_electricity_prices,eia:retail_price:UT:RES,retail_price_cents,2026-09-01T00:00:00Z,13.41,"Utah: homes' average price, September (cents a kWh)",UT 2026
+eia_retail_electricity_prices,eia:retail_price:VA:RES,retail_price_cents,2019-09-01T00:00:00Z,12.14,"Virginia: homes' average price, September (cents a kWh)",VA 2019
+eia_retail_electricity_prices,eia:retail_price:VA:RES,retail_price_cents,2026-09-01T00:00:00Z,17.740000000000002,"Virginia: homes' average price, September (cents a kWh)",VA 2026
+eia_retail_electricity_prices,eia:retail_price:VT:RES,retail_price_cents,2019-09-01T00:00:00Z,17.09,"Vermont: homes' average price, September (cents a kWh)",VT 2019
+eia_retail_electricity_prices,eia:retail_price:VT:RES,retail_price_cents,2026-09-01T00:00:00Z,24.830000000000002,"Vermont: homes' average price, September (cents a kWh)",VT 2026
+eia_retail_electricity_prices,eia:retail_price:WA:RES,retail_price_cents,2019-09-01T00:00:00Z,10.0,"Washington: homes' average price, September (cents a kWh)",WA 2019
+eia_retail_electricity_prices,eia:retail_price:WA:RES,retail_price_cents,2026-09-01T00:00:00Z,15.0,"Washington: homes' average price, September (cents a kWh)",WA 2026
+eia_retail_electricity_prices,eia:retail_price:WI:RES,retail_price_cents,2019-09-01T00:00:00Z,14.580000000000002,"Wisconsin: homes' average price, September (cents a kWh)",WI 2019
+eia_retail_electricity_prices,eia:retail_price:WI:RES,retail_price_cents,2026-09-01T00:00:00Z,19.419999999999998,"Wisconsin: homes' average price, September (cents a kWh)",WI 2026
+eia_retail_electricity_prices,eia:retail_price:WV:RES,retail_price_cents,2019-09-01T00:00:00Z,11.8,"West Virginia: homes' average price, September (cents a kWh)",WV 2019
+eia_retail_electricity_prices,eia:retail_price:WV:RES,retail_price_cents,2026-09-01T00:00:00Z,16.23,"West Virginia: homes' average price, September (cents a kWh)",WV 2026
+eia_retail_electricity_prices,eia:retail_price:WY:RES,retail_price_cents,2019-09-01T00:00:00Z,12.03,"Wyoming: homes' average price, September (cents a kWh)",WY 2019
+eia_retail_electricity_prices,eia:retail_price:WY:RES,retail_price_cents,2026-09-01T00:00:00Z,14.959999999999999,"Wyoming: homes' average price, September (cents a kWh)",WY 2026
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price_cents,2019-09-01T00:00:00Z,13.16,"the US: homes' average price, September (cents a kWh)",US 2019
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price_cents,2026-09-01T00:00:00Z,18.169999999999998,"the US: homes' average price, September (cents a kWh)",US 2026
