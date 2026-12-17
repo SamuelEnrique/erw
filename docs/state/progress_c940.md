@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 22:29 UTC: C940-364: eye read 137, kept 60/60, dropped 60/60, both blind. If this window stops here: table138 is written; landing rows C940-70 to C940-78 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94138, closed by close_eye.py) on table138.
 - 22:28 UTC: C940-363: the 27 mended and a-row-now sentences all hold on table138. If this window stops here: table138 is written; landing rows C940-70 to C940-78 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94137, closed by close_eye.py) on table138.
 - 22:27 UTC: C940-362: eye read 136, kept 58/60, dropped 60/60, both blind. If this window stops here: table138 is written; landing rows C940-70 to C940-78 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94137, closed by close_eye.py) on table138.
 - 22:23 UTC: landing row C940-78 (reviews C940-353 to C940-361) requested; 358 chain tests and 137 landing-file tests pass (2 skipped). If this window stops here: table138 is written; landing rows C940-70 to C940-78 requested; Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next seed 94136, closed by close_eye.py) on table138.
