@@ -101,6 +101,8 @@ eye125: kept rows right,47 of 60,"runs/c940/eye125/kept_60.csv, verdict == right
 eye125: dropped sentences right,59 of 60,"runs/c940/eye125/dropped_60.csv, verdict == right, of those judged"
 eye126: kept rows right,44 of 60,"runs/c940/eye126/kept_60.csv, verdict == right, of those judged"
 eye126: dropped sentences right,58 of 60,"runs/c940/eye126/dropped_60.csv, verdict == right, of those judged"
+eye127: kept rows right,47 of 60,"runs/c940/eye127/kept_60.csv, verdict == right, of those judged"
+eye127: dropped sentences right,58 of 60,"runs/c940/eye127/dropped_60.csv, verdict == right, of those judged"
 eye13: kept rows right,56 of 60,"runs/c940/eye13/kept_60.csv, verdict == right, of those judged"
 eye14: kept rows right,54 of 60,"runs/c940/eye14/kept_60.csv, verdict == right, of those judged"
 eye15: kept rows right,53 of 60,"runs/c940/eye15/kept_60.csv, verdict == right, of those judged"
