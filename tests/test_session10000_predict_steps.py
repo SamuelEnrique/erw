@@ -35,13 +35,16 @@ class TheTwoSteps(unittest.TestCase):
     def test_the_longer_backtest_on_sundays(self):
         # the second predict data request 15: long_backtest.py once a week, after the forecasts two to seven days ahead
         s = self.s
-        self.assertIn('if [ "$RUN_WEEKDAY" = "7" ]; then soft_step dm_predict_long_backtest "$PYTHON" '
-                      'warehouse/predict/long_backtest.py; fi', s)
+        # chain 900 (session 21037, Samuel's word of 17 December 2026): on Sundays, and on any day the copy on disk was
+        # built more than 7 days ago (warehouse/predict/weekly_due.py), so a Sunday build the push guard refused is made
+        # again the next day instead of leaving main's older copy for a week
+        self.assertIn('if "$PYTHON" warehouse/predict/weekly_due.py site/data/predict/long_backtest.json "$RUN_WEEKDAY"; '
+                      'then soft_step dm_predict_long_backtest "$PYTHON" warehouse/predict/long_backtest.py; fi', s)
         self.assertLess(s.index("soft_step dm_predict_ahead "), s.index("soft_step dm_predict_long_backtest "))
         self.assertTrue(os.path.exists(os.path.join(ROOT, "warehouse", "predict", "long_backtest.py")))
         # predict data request 16: long_price.py beside it
-        self.assertIn('if [ "$RUN_WEEKDAY" = "7" ]; then soft_step dm_predict_long_price "$PYTHON" '
-                      'warehouse/predict/long_price.py; fi', s)
+        self.assertIn('if "$PYTHON" warehouse/predict/weekly_due.py site/data/predict/long_price.json "$RUN_WEEKDAY"; '
+                      'then soft_step dm_predict_long_price "$PYTHON" warehouse/predict/long_price.py; fi', s)
         self.assertLess(s.index("soft_step dm_predict_long_backtest "), s.index("soft_step dm_predict_long_price "))
         self.assertTrue(os.path.exists(os.path.join(ROOT, "warehouse", "predict", "long_price.py")))
         # predict data request 18: ahead.py --more beside them

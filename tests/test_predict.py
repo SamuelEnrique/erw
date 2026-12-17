@@ -298,9 +298,21 @@ class TheLongerBacktest(unittest.TestCase):
             # which the regression reads for the days after) ends earlier in it, and its place file can then jump past that
             # week in one run once the bad days leave the regression's inputs (chain 800: 24 November to 3 December). So:
             # the place file within a week of the weekly file's latest day, and never behind its own row there
-            place_last = dt.date.fromisoformat(pf["summary"]["backtest"]["last_day"])
+            # chain 900 (session 21037, Samuel's word of 17 December 2026): the place file's backtest counts only the hours
+            # the operator's screened forecast also holds, and this file leaves the operator out, so it may run past the
+            # place file's backtest by the days the operator's filing lags (region-cal and ba-iid one day, region-car 11
+            # days, on the Sunday build of 13 December 2026, which the push guard refused). Both rules are read against
+            # the last day the place file's own history holds the ERW methods and the outcome on
+            hc = pf["history_columns"]
+            rows = [dict(zip(hc, r)) for r in pf["history"]]
+            held = [r["local_day"] for r in rows if r["kind"] == "backtest" and None not in (r["erw"], r["actual"], r["yesterday"], r["week_ago"])]
+            place_last = dt.date.fromisoformat(max(held + [pf["summary"]["backtest"]["last_day"]]))
             gap = abs((place_last - long_last).days)
-            self.assertLessEqual(gap, 7, p["place"])
+            if gap > 7:
+                # a place whose own inputs stop at EIA (region-car with its member SC, whose demand ends at 04:00 UTC on 4
+                # December 2026 in EIA's six-month file) is behind every other place in both files; its place file then
+                # makes no forecast and says so, and the rule below still holds it to its own row
+                self.assertTrue(str(pf.get("tomorrow_held") or "").startswith("no data"), (p["place"], gap))
             self.assertLessEqual(dt.date.fromisoformat(p["all"]["last_day"]), place_last, p["place"])
 
 
@@ -545,9 +557,19 @@ class TheFiles(unittest.TestCase):
         self.assertFalse(set(added) & set(run.CORE_PLACES))
         last = max(self.places[p]["series"]["demand"]["summary"]["backtest"]["last_day"] for p in run.CORE_PLACES)
         for p in added:
-            b = self.places[p]["series"]["demand"]["summary"]["backtest"]
+            s = self.places[p]["series"]["demand"]
+            b = s["summary"]["backtest"]
             gap = (dt.date.fromisoformat(last) - dt.date.fromisoformat(b["last_day"])).days
-            self.assertLessEqual(gap, 7, p)   # a filing a few days late is ordinary (SCEG, two days on 28 November); a week is not
+            if gap > 7:
+                # chain 900 (session 21037, Samuel's word of 17 December 2026): a filing a few days late is ordinary (SCEG,
+                # two days on 28 November); a week is not, unless EIA itself holds nothing later. The South Carolina Public
+                # Service Authority (SC) stopped at 04:00 UTC on 4 December 2026 in EIA's six-month file, so its file was
+                # 11 days behind on 16 December through no fault of the build. Then the place file must run to the last
+                # whole day of its own inputs (the inputs' UTC day less one at most) and say it makes no forecast.
+                through = dt.date.fromisoformat(s["inputs_through_utc"][:10])
+                self.assertGreaterEqual(dt.date.fromisoformat(b["last_day"]), through - dt.timedelta(days=1), p)
+                self.assertTrue(str(s.get("tomorrow_held") or "").startswith("no data"), p)
+                self.assertFalse(s.get("tomorrow"), p)
             span = (dt.date.fromisoformat(b["last_day"]) - dt.date.fromisoformat(b["first_day"])).days
             self.assertGreaterEqual(span, 730, p)
 
