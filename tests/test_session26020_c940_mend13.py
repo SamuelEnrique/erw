@@ -1245,5 +1245,17 @@ class TestMendHundredFifteen(unittest.TestCase):  # session 26023, C940-193: Ame
         self.assertEqual(r["47"]["x_qualifier"], "")
 
 
+class TestMendHundredSixteen(unittest.TestCase):  # session 26023, C940-205: the merger slide in Dominion's copy
+    def setUp(self):
+        self.r, _ = read(find("dominion", "Keep bold and remove bullet to make a 132 GW", filed="2026-05-18"))
+
+    def test_the_combined_total_is_another_bodys(self):
+        self.assertTrue(self.r["132"]["x_whose"].startswith("another body's, by the sentence: a chart of the combined companies"))
+        self.assertTrue(self.r["21"]["x_whose"].startswith("another body's"))
+
+    def test_dominion_vas_own_figure_stays_its_own(self):  # guard
+        self.assertEqual(self.r["51"]["x_whose"], "the company's")
+
+
 if __name__ == "__main__":
     unittest.main()

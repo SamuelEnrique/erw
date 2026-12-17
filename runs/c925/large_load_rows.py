@@ -96,6 +96,8 @@ OTHER = re.compile(r"(?:\b(?:PJM|ERCOT|MISO|SPP|CAISO|NYISO|ISO-NE|EPRI|EIA|DOE|
                    r"across the (?:country|United States|U\.S\.)|in the United States|U\.S\. data cent|"
                    r"the combined company|Combining the coast\s*-\s*to\s*-\s*coast|NextEra Energy \+ Dominion)", re.I)
 YEARF = re.compile(r"\b((?:20)\d\d)F\b")
+# session 26023 (mend 116): a chart legend naming two parents' companies together, the merger slide's
+COMBINED_LEGEND = re.compile(r"\bNextEra Energy Resources\s+Dominion VA\s+FPL\b")
 CLAUSE_END = re.compile("[;\u25a0\u27a2\u2022\u25aa\u25e6\u25cf\u2023]|\\.(?=\\s+[A-Z])")
 
 
@@ -1070,6 +1072,8 @@ def rows_of(rec, ops, ul, par):
         if stage_basis == "the sentence before" and stage_words not in ctx:
             miss.append("stage")
         whose = at_other or whose_of(s, a, b)
+        if not at_other and ub == "the parent" and COMBINED_LEGEND.search(s):  # session 26023 (mend 116)
+            whose = "another body's, by the sentence: a chart of the combined companies (NextEra Energy Resources, Dominion VA, FPL)"
         if whose.startswith("another body's"):  # session 26023 (mend 56): the combined company's 130 GW is not FPL's
             if "EIA-861" in sb:
                 state, sb = "", "not stated (another body's figure)"
