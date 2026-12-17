@@ -6,7 +6,7 @@ when it holds no figure of load that a reader should take, or when its figure is
 or from chain 900's readers.
     python -I runs/c940/verdicts.py
 """
-import csv, os, sys
+import csv, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 WRONG = {  # draw -> {kept n: note}, {dropped n: note}
     "eye": ({2: "an ESA request the sentence says was approved: under agreement", 4: "a sensitivity (+1 GW of new load reduces ...)",
@@ -41,6 +41,22 @@ WRONG = {  # draw -> {kept n: note}, {dropped n: note}
               57: "slide: a project's TSA status not read with certainty", 58: "a system's projected peak (table)"},
              {9: "CMS's 'Switch ~230 MW contracted' missed", 15: "MDU's ESA increased 'from 225 MW to 350 MW': 350 missed",
               30: "Alliant's '2.1 gigawatts of contracted peak data center demand' missed", 43: "NiSource's Alphabet contract 'increasing to 300 MW' missed"}),
+    "eye4": ({1: "a region's load (ERCOT's Permian), slide", 5: "service date of another clause (the total's 'through 2030')",
+              6: "a pipeline total that includes projects under agreement, read as asked", 8: "a change ('Additional 1.35 GWs ... since 1Q26')",
+              9: "TEEEF generation units (first of a range)", 13: "a system's load growth forecast (EV and non-EV)",
+              14: "'submitted' is Oncor's forecast data to ERCOT, not a request", 15: "a system's forecast peak (slide axis)",
+              16: "'with over 2GWs under agreement' read as in study", 17: "slide: not read with certainty",
+              18: "a slide template's combined-company pipeline", 21: "a demand reduction in a heat event",
+              22: "stage of the next bullet ('large load studies')", 23: "kind: data centers and other large load read as not data centers",
+              25: "whose: Dominion VA's own figure marked another body's (merger slide footer)", 26: "generation ownership (Colstrip)",
+              27: "'load commitments signed': under agreement", 28: "stage from the sentence before; the data center is served",
+              31: "slide: not read with certainty", 32: "a system's peak ('prior system peak of')", 33: "stage of the next bullet",
+              36: "stage inherited from Oracle's figure; the sentence gives Google's none", 38: "stage from the sentence before",
+              39: "a projected total that includes load under agreement", 43: "a pipeline total that includes signed and under construction, read as asked",
+              45: "a threshold ('customers of less than 20 MW')", 47: "'reached an agreement' read as in service",
+              48: "kind: data centers and other large load", 49: "nuclear output and capacity prices", 52: "'reached an agreement to serve': under agreement",
+              53: "a total of stages (slide)", 56: "whose: 'PJM's ... and expect' read as another body's", 58: "kind: data centers and manufacturing"},
+             {}),
 }
 rd = lambda p: [r for r in csv.DictReader(ln for ln in open(p, encoding="utf-8") if not ln.startswith("#"))]
 for d, (kw, dw) in WRONG.items():
@@ -56,7 +72,7 @@ for d, (kw, dw) in WRONG.items():
             w.writerows(rows)
         print(f"{d}/{fn}: {sum(r['verdict'] == 'right' for r in rows)} of {len(rows)} right")
 # the share by text kind, for each draw's kept rows, from the table it was drawn from
-for d, t in (("eye", "table0"), ("eye2", "table5"), ("eye3", "table6")):
+for d, t in (("eye", "table0"), ("eye2", "table5"), ("eye3", "table6"), ("eye4", "table8")):
     tab = {r["event_id"]: r for r in rd(os.path.join(HERE, t, "large_load_utility_filings.csv"))}
     by = {}
     for r in csv.DictReader(open(os.path.join(HERE, d, "kept_60.csv"), encoding="utf-8")):
@@ -65,3 +81,12 @@ for d, t in (("eye", "table0"), ("eye2", "table5"), ("eye3", "table6")):
         by[k][0] += r["verdict"] == "right"
         by[k][1] += 1
     print(d, "; ".join(f"{k}: {a} of {b} right" for k, (a, b) in sorted(by.items())))
+# session 26009: a wrong kept row is either not load at all (a peak, a threshold, generation, a change, ...) or load with a
+# wrong field (stage, kind, whose, date); the note says which, by these words
+FIELD = re.compile(r"stage|kind:|whose|service date|date of|read as|: under agreement|state from|inherited|not yet under agreement|"
+                   r"'submitted'|the sentence before|slide: the LOI|not read with certainty", re.I)
+for d in WRONG:
+    rows = list(csv.DictReader(open(os.path.join(HERE, d, "kept_60.csv"), encoding="utf-8")))
+    nl = sum(r["verdict"] == "wrong" and not FIELD.search(r["note"]) for r in rows)
+    fw = sum(r["verdict"] == "wrong" and bool(FIELD.search(r["note"])) for r in rows)
+    print(f"{d}: kept rows that are load: {len(rows) - nl} of {len(rows)}; of those, every field right: {len(rows) - nl - fw}")

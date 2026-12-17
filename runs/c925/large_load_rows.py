@@ -49,12 +49,14 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
                         r"approved and (?:in plan|moving forward)|(?:agreements?|contracts?|ESAs?) (?:\w+ ){0,3}approved|"
                         r"(?:retail|power) supply agreements?|"
                         # session 26008: eye read 3
-                        r"(?:load|service|supply|customer) (?:agreements?|contracts?) (?:\w+ ){0,2}signed|\bsigned (?=in (?:19|20)\d\d|YTD)|"
+                        r"(?:load|service|supply|customer) (?:agreements?|contracts?|commitments?) (?:\w+ ){0,2}signed|"
+                        r"under agreement|reached an agreement|\bsigned (?=in (?:19|20)\d\d|YTD)|"
                         r"large[- ]load contracts?|backed by (?:\w+ ){0,2}(?:agreements?|contracts?)|"
                         r"approved (?:\w+ )?(?:agreements?|contracts?)|data cent\w* contracts?|"
                         r"agreements? in (?:\w+ ){0,2}approval process|(?:have|has) contracts? with"),
     ("in study", r"stud(?:y|ies|ied)|engineering|being evaluated|under evaluation|analysis and design|cluster"),
-    ("asked", r"requests?|requested|requesting|seeking|inquir\w+|pipeline|interest|negotiat\w+|discussions|applications?|prospective|potential|"
+    ("asked", r"requests?|requested|requesting|seeking|inquir\w+|pipeline|interest|negotiat\w+|discussions|applications?|prospective|"
+              r"potential(?! (?:power )?(?:demand|load) of)|"
               r"letters? of intent|\bLOIs?\b|memorand\w+ of understanding|\bMOUs?\b|queue|opportunit\w+|advanced stages of planning|"
               r"eligible|submitted|non-?binding (?:\w+ ){0,2}agreements?|"
               r"proposed(?= (?:[\d.,]+\s*(?:MW|GW|megawatts?|gigawatts?)|data|campus|project|facilit|load))"),
@@ -80,9 +82,9 @@ DATE = re.compile(r"\b(by|beginning in|beginning|starting in|starting|begin in|i
                   r"first half of|second half of|the (?:first|second|third|fourth) quarter of|(?:first|second|third|fourth) quarter of)[- ]|Q[1-4] )?"
                   r"((?:19|20)\d\d))\b", re.I)
 OTHER = re.compile(r"(?:\b(?:PJM|ERCOT|MISO|SPP|CAISO|NYISO|ISO-NE|EPRI|EIA|DOE|NERC|FERC|LBNL|Berkeley Lab|McKinsey|Goldman|BloombergNEF|analysts?|the industry|industry)"
-                   r"\b[^.;]{0,40}?\b(?:forecast|project|estimat|expect|report|predict|anticipat)\w*|according to|nationwide|nationally|"
+                   r"(?:'s)?\s+(?:[\w-]+\s+){0,3}?(?:forecast|project|estimat|expect|report|predict|anticipat)\w*|according to|nationwide|nationally|"
                    r"across the (?:country|United States|U\.S\.)|in the United States|U\.S\. data cent|"
-                   r"the combined company|NextEra Energy \+ Dominion|Combining the coast-to-coast)", re.I)
+                   r"the combined company|Combining the coast\s*-\s*to\s*-\s*coast|NextEra Energy \+ Dominion)", re.I)
 YEARF = re.compile(r"\b((?:20)\d\d)F\b")
 ISO = [("PJM", r"\bPJM\b"), ("ERCOT", r"\bERCOT\b"), ("MISO", r"\bMISO\b"), ("SPP", r"\bSPP\b|Southwest Power Pool"),
        ("CAISO", r"\bCAISO\b|California ISO"), ("NYISO", r"\bNYISO\b"), ("ISO-NE", r"ISO[- ]NE\b|ISO New England")]
@@ -195,6 +197,9 @@ def load_kind(before, after, s, ctx):
     """Which load the figure is, by its own words: the words after it first (100 characters), then before it, then the
     sentence. Other load is looked for before data centers, so 'non-data center customers' is not read as data centers."""
     for side, t in (("after", after[:100]), ("before", before[-100:])):
+        nd, dc = NONDC.search(t), DC.search(t)
+        if nd and dc and not nd.group(0).lower().startswith("non"):  # session 26008
+            return f"data centers and other load (the words {side} it)"
         if NONDC.search(t):
             return f"not data centers (the words {side} it: {NONDC.search(t).group(0)})"
         if DC.search(t):
@@ -233,16 +238,32 @@ def negated(text, mm):
 SEP = re.compile(r",|;|\band\b|\bincluding\b|\bwith\b|\bwhile\b|\bwhereas\b", re.I)
 
 
-def stage_of(before, after, s, ctx, pos=None, others=(), prev_fig=False, next_fig=False, inherit=None):
+def fig_bullets(s):
+    """session 26009: where a slide's bullet begins another figure's item (a number first, a MW or GW figure in it)."""
+    out = []
+    bs = list(re.finditer("(?:" + BULLET.pattern + ")", s))
+    for k, b in enumerate(bs):
+        end = bs[k + 1].start() if k + 1 < len(bs) else min(len(s), b.end() + 200)
+        if re.match(r"\s*[\d~+$]", s[b.end():]) and FIG.search(s[b.end():end]):
+            out.append(b.start())
+    return out
+
+
+def stage_of(before, after, s, ctx, pos=None, others=(), prev_fig=False, next_fig=False, inherit=None, exclude=()):
     """The stage words that belong to the figure: the closer of the first after it and the last before it, both inside
     its own segment (after it on a tie); else the nearest in the sentence; else the last in the sentences before it."""
     # words between two figures: the earlier figure's up to the last separator, the later one's after it
     # ("11.4 GW under signed ESAs and 8.5 GW", "10 GW of already energized load, and 21 GW", "in 2027, with signed ESAs for 400 MW")
+    fb = fig_bullets(s)  # session 26009
+    a0 = s.find(after, pos or 0) if after else -1
+    cuts = [b - a0 for b in fb if a0 >= 0 and a0 <= b < a0 + len(after)]
+    if cuts:
+        after = after[:min(cuts)]
     cut_a = [mm.start() for mm in SEP.finditer(after)] if next_fig else []
     cut_b = [mm.end() for mm in SEP.finditer(before)] if prev_fig else []
-    aft = [(mm.start(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(after) if not negated(after, mm)
+    aft = [(mm.start(), cls, mm.group(0)) for cls, p in STAGES if cls not in exclude for mm in p.finditer(after) if not negated(after, mm)
            and not (cut_a and mm.start() >= cut_a[-1])]
-    bef = [(len(before) - mm.end(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(before) if not negated(before, mm)
+    bef = [(len(before) - mm.end(), cls, mm.group(0)) for cls, p in STAGES if cls not in exclude for mm in p.finditer(before) if not negated(before, mm)
            and not (cut_b and mm.start() < cut_b[-1]) and not (prev_fig and not cut_b)]
     a, b = (min(aft) if aft else None), (min(bef) if bef else None)
     if a or b:
@@ -252,15 +273,16 @@ def stage_of(before, after, s, ctx, pos=None, others=(), prev_fig=False, next_fi
     if inherit and inherit[0] != "not stated" and \
             not re.search(r"\b(?:load|demand)\b[^.;]{0,40}\b(?:is|are|will|expected)\b", tail, re.I):  # session 26008  # "175 MW ... with growth of up to 1,100 MW": the figure before it's stage
         return inherit[0], inherit[1], ("the sentence before" if inherit[2] == "the sentence before" else "the figure before it")
-    hits = [(mm.start(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(s) if not negated(s, mm)
+    hits = [(mm.start(), cls, mm.group(0)) for cls, p in STAGES if cls not in exclude for mm in p.finditer(s) if not negated(s, mm)
             # session 24113: stage words nearer another figure of the sentence are that figure's, not this one's
             and (pos is None or all(abs(mm.start() - pos) < abs(mm.start() - o) for o in others))
             and (pos is None or (abs(mm.start() - pos) <= 250  # session 26002; and not across a footnote's marker (26005)
-                                 and not any(min(mm.start(), pos) < f.start() < max(mm.start(), pos) for f in FOOTNOTE.finditer(s))))]
+                                 and not any(min(mm.start(), pos) < f.start() < max(mm.start(), pos) for f in FOOTNOTE.finditer(s))
+                                 and not any(min(mm.start(), pos) < f < max(mm.start(), pos) for f in fb)))]  # session 26009
     if hits:
         h = min(hits, key=lambda h: abs(h[0] - pos)) if pos is not None else min(hits)  # the nearest
         return h[1], h[2], "the sentence"
-    hits = [(mm.end(), cls, mm.group(0)) for cls, p in STAGES for mm in p.finditer(ctx) if not negated(ctx, mm)]
+    hits = [(mm.end(), cls, mm.group(0)) for cls, p in STAGES if cls not in exclude for mm in p.finditer(ctx) if not negated(ctx, mm)]
     if hits:
         h = max(hits)
         return h[1], h[2], "the sentence before"
@@ -294,7 +316,9 @@ RESOURCE_NOUN = re.compile(r"(?:generat\w*|solar|wind|batter\w*|storage|nuclear|
 LESS = re.compile(r"\bless\s+(?:approximately\s+|about\s+|~\s*)?$", re.I)
 PEAK = re.compile(r"\bpeak (?:system )?(?:load|demand)\s*(?:(?:is|was)\s+)?(?:(?:to reach|of|reached|reaching|at|to)\s*)?"
                   r"(?:approximately|about|nearly|over|more than|~)?\s*$", re.I)
-PEAK_AFTER = re.compile(r"\s*(?:\S+\s+){0,2}?(?:Current |Forecasted |Projected )?Peak (?:Load|Demand)\b")
+PEAK_AFTER = re.compile(r"\s*(?:[-\d.,\s~]*\s)?(?:\S+\s+){0,2}?(?:Current |Forecasted |Projected )?Peak (?:Load|Demand)\b")
+PEAK2 = re.compile(r"\b(?:system|record|all-time) peak(?: (?:load|demand))?\s*(?:(?:is|was)|(?:(?:is|was)\s+)?(?:of|at|to|reached))\s*"
+                   r"(?:approximately|about|nearly|over|more than|~)?\s*$", re.I)
 RUN_GAP = re.compile(r"[\s~\'E\d]{0,16}")  # between two figures of one slide row: years, "E", "~"
 EXTRA_LARGE = re.compile(r"(?:projects?|customers?|users?|loads?|facilit\w+) of (?:over|above|more than|greater than)\s*$", re.I)
 SENSITIVITY = re.compile(r"^\s*(?:=|(?:\(\s*(?:MW|GW)s?\s*\)\s*)?of (?:new |incremental |additional )?(?:data center )?load "
@@ -318,6 +342,10 @@ def is_load(words, before, after, prev=False):
             or (re.match(r"\s*\+", after) and re.search(r"(?:requests?|stud(?:y|ies)|customers?|loads?) of\s*$", before, re.I)):
         # session 26007: "future extra-large projects of over 25 MW." (APS, eye2 K30)
         return False, "a threshold, not load"
+    if re.search(r"(?:customers?|loads?|users?|facilit\w+) (?:of )?(?:less|fewer|smaller) than\s*$", before, re.I):
+        return False, "a threshold, not load"  # session 26009
+    if re.search(r"\b(?:reduced|lowered|cut|curtailed|decreased)\b[^.;]{0,30}\bby\s*(?:approximately |about |~)?$", before, re.I):
+        return False, "a change from an earlier figure"  # session 26009
     if LESS.search(before):  # "ESA of 10.4 GW ..., less ~6 GW coincident demand" (K28)
         return False, "a figure the filing subtracts"
     if PER.search(before):  # "~$250M of transmission network upgrades for each 1 GW" (FirstEnergy)
@@ -326,7 +354,7 @@ def is_load(words, before, after, prev=False):
         return False, "what generation can serve, not load"
     if SENSITIVITY.match(after):  # "+1 GW of new load reduces the average customer ... CAGR" (K4)
         return False, "a sensitivity (what a quantity of load would do), not load stated"
-    pk = PEAK.search(before)
+    pk = PEAK.search(before) or PEAK2.search(before)
     if PEAK_AFTER.match(after) and not re.search(r"data[- ]cent|large[- ]load", before[-40:], re.I):
         return False, "a peak, not large load"  # "~42GW Current Peak Load" (CenterPoint's slides)
     # the peak of data centers, large loads or customers, or an added peak, is load; a slide's "Data Centers Current Peak
@@ -483,6 +511,14 @@ def rows_of(rec, ops, ul, par):
                 if 0 <= j < len(figs) and judged[j][1] == "a peak, not large load" and judged[i][1] != "a peak, not large load" and \
                         RUN_GAP.fullmatch(s[min(figs[i].end(), figs[j].end()):max(figs[i].start(), figs[j].start())]):
                     judged[i] = (False, "a peak, not large load", judged[i][2])
+    for i in range(len(figs) - 1):  # session 26009
+        gap = s[figs[i].end():figs[i + 1].start()]
+        if judged[i][0] and re.fullmatch(r"[^.;]{0,90}?\b(?:including|with|of which)\s+(?:over\s+|approximately\s+|about\s+|nearly\s+|~\s*|\+\s*)?", gap, re.I) \
+                and re.match(r"\s*(?:[\w-]+\s+){0,2}?(?:under (?:signed|agreement|agr|construction|contract)|contracted|signed|executed)",
+                             s[figs[i + 1].end():figs[i + 1].end() + 60], re.I):
+            judged[i] = (True, "", ("(a total; the parts given beside it are rows of their own) " + judged[i][2][0], judged[i][2][1]))
+        if judged[i][0] and judged[i + 1][1].startswith("not load") and re.fullmatch(r"\s*(?:\([^)]{0,8}\)\s*)?(?:to|-|\u2013)\s*", gap):
+            judged[i] = (False, judged[i + 1][1], judged[i][2])
     taken = [i for i, (ok, _, _) in enumerate(judged) if ok]
     for i, m in enumerate(figs):
         a, b = m.start(), m.end()
@@ -503,7 +539,7 @@ def rows_of(rec, ops, ul, par):
             before, after, s, ctx, a, [figs[j].start() for j in taken if j != i],  # a figure not taken claims no words
             prev_fig=i > 0 and judged[i - 1][0] and a - figs[i - 1].end() <= 200,
             next_fig=i + 1 < len(figs) and judged[i + 1][0] and figs[i + 1].start() - b <= 200,
-            inherit=prev_stage)
+            inherit=prev_stage, exclude=("under agreement",) if words[0].startswith("(a total;") else ())
         if cls == "asked" and re.fullmatch(r"requests?", stage_words, re.I) and re.search(r"agreement\s+$", before[:before.rfind(stage_words)] if stage_words in before else "") \
                 and re.search(r"\b(?:was|were) approved\b", after):
             cls, stage_words = "under agreement", "approved"  # "an electric service agreement request ..., which was approved" (MDU, K2)
