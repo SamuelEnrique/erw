@@ -1360,3 +1360,11 @@ written.
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-4 | `wip/c940-large-load` at 72878bc2c or later | The same docs as C940-3 (which this row replaces), now on table17 | chain 925's and 940's 111 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 18 (two rows added: PPL's Kentucky pipeline), under
+`lock.py run` from 10:44:49 to 10:44:54 UTC: table18, 1,063 rows, 824 found again, PASS; sha256 in
+`runs/c940/table18.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-5 | `wip/c940-large-load` at 9ceed2685 or later | The same docs as C940-4 (which this row replaces), now on table18 | chain 925's and 940's 112 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
