@@ -196,12 +196,24 @@ def drop_repeats(rows, skipped):
     """Session 26005: a figure a document repeats (same MW, stage, state, date words, period and reader) is one row; the
     repeats go to skipped. Session 26023 (mend 98): two figures whose kinds come from table labels right before them,
     with different first words ("Oil + Gas 101 4 GW", "Other 27 4 GW"), are two rows."""
+    def first_label(x):
+        lab = re.search(r"\(the label right before it: (\w+)", x.get("x_load_kind", ""))
+        return lab.group(1).lower() if lab else ""
+
+    def base(x):
+        return (x["source_url"], x["mw"], x["status"], x.get("x_service_date_words", ""), x.get("x_period", ""), x.get("x_reader", "")[:40])
+
+    stated = collections.defaultdict(lambda: collections.defaultdict(set))  # mend 102: the states each figure is given
+    for x in rows:
+        if x.get("x_state", "") and x["status"] != "none named" and x["mw"]:
+            stated[base(x)][x["x_state"]].add(first_label(x))
     seen_fig, kept = {}, []
     for x in rows:
         k = (x["source_url"], x["mw"], x["status"], x.get("x_state", ""), x.get("x_service_date_words", ""), x.get("x_period", ""), x.get("x_reader", "")[:40])
-        lab = re.search(r"\(the label right before it: (\w+)", x.get("x_load_kind", ""))
-        first = lab.group(1).lower() if lab else ""
+        first = first_label(x)
         labs = seen_fig.get(k)
+        if not x.get("x_state", "") and len(stated.get(base(x), {})) == 1:  # mend 102: the copy that names no state
+            labs = set().union(*stated[base(x)].values()) | (labs or set())
         if x["status"] != "none named" and x["mw"] and labs is not None and (not first or "" in labs or first in labs):
             skipped.append(dict(slug=x["x_slug"], filed=x["event_date"], doc_url=x["source_url"],
                                 figure=f"{x['x_value_as_written']} {x['x_unit_as_written']}", why="a repeat of the same figure in the same document"))

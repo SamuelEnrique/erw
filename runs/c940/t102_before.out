@@ -1,0 +1,28 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+_________ TestMendHundredTwo.test_the_copy_with_no_state_is_a_repeat __________
+
+self = <test_session26020_c940_mend13.TestMendHundredTwo testMethod=test_the_copy_with_no_state_is_a_repeat>
+
+    def test_the_copy_with_no_state_is_a_repeat(self):
+        kept = drop_repeats()([_row(), _row(x_state="TX")], [])
+>       self.assertEqual([x["x_state"] for x in kept], ["TX"])
+E       AssertionError: Lists differ: ['', 'TX'] != ['TX']
+E       
+E       First differing element 0:
+E       ''
+E       'TX'
+E       
+E       First list contains 1 additional elements.
+E       First extra element 1:
+E       'TX'
+E       
+E       - ['', 'TX']
+E       ?  ----
+E       
+E       + ['TX']
+
+tests\test_session26020_c940_mend13.py:1070: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredTwo::test_the_copy_with_no_state_is_a_repeat
+1 failed, 1 passed, 180 deselected in 0.29s

@@ -1,0 +1,24 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+__ TestMendHundredOne.test_a_state_in_the_next_top_bullet_is_not_the_figures __
+
+self = <test_session26020_c940_mend13.TestMendHundredOne testMethod=test_a_state_in_the_next_top_bullet_is_not_the_figures>
+
+    def test_a_state_in_the_next_top_bullet_is_not_the_figures(self):
+        r, _ = read(find("firstenergy", self.NEEDLE, filed="2026-07-28"))
+>       self.assertEqual((r["6.4"]["x_state"], r["1.5"]["x_state"]), ("", ""))
+E       AssertionError: Tuples differ: ('WV', 'WV') != ('', '')
+E       
+E       First differing element 0:
+E       'WV'
+E       ''
+E       
+E       - ('WV', 'WV')
+E       ?   --    --
+E       
+E       + ('', '')
+
+tests\test_session26020_c940_mend13.py:1051: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredOne::test_a_state_in_the_next_top_bullet_is_not_the_figures
+1 failed, 1 passed, 180 deselected in 0.37s

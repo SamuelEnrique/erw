@@ -1031,5 +1031,48 @@ class TestMendNinetyNine(unittest.TestCase):  # session 26023, eye read 50 (K28)
         self.assertEqual(r["900"]["x_state"], "")
 
 
+class TestMendHundred(unittest.TestCase):  # session 26023, the read of rows with no state
+    def test_the_grid_named_gives_its_one_state(self):  # CenterPoint, 28 July 2026: ERCOT is only Houston Electric's
+        r, _ = read(find("centerpoint", "submitted over 17 gigawatts of large load projects through ERCOT's Batch Zero", filed="2026-07-28"))
+        self.assertEqual((r["17"]["x_state"], r["17"]["x_grid"]), ("TX", "ERCOT"))
+        self.assertEqual(r["17"]["x_state_basis"], "the parent's companies in the grid named, their one state in EIA-861")
+
+    def test_a_grid_of_several_states_gives_none(self):  # guard: Ameren in MISO (Illinois and Missouri)
+        rec = find("centerpoint", "submitted over 17 gigawatts of large load projects through ERCOT's Batch Zero", filed="2026-07-28")
+        out, _ = R.rows_of(dict(rec, slug="ameren", sentence=rec["sentence"].replace("ERCOT", "MISO")), OPS, UL, PAR)
+        self.assertEqual({x["x_state"] for x in out if x["x_value_as_written"] == "17"}, {""})
+
+
+class TestMendHundredOne(unittest.TestCase):  # session 26023, FirstEnergy's deck of 28 July 2026
+    NEEDLE = "Contracted data center demand of 6.4 GW, ~50% increase since 1Q26"
+
+    def test_a_state_in_the_next_top_bullet_is_not_the_figures(self):
+        r, _ = read(find("firstenergy", self.NEEDLE, filed="2026-07-28"))
+        self.assertEqual((r["6.4"]["x_state"], r["1.5"]["x_state"]), ("", ""))
+
+    def test_the_bullet_that_names_it_keeps_it(self):  # guard: the same text with the state moved into the figure's bullet
+        rec = find("firstenergy", self.NEEDLE, filed="2026-07-28")
+        s = rec["sentence"].replace("Contracted data center demand of 6.4 GW", "Contracted data center demand in West Virginia of 6.4 GW")
+        out, _ = R.rows_of(dict(rec, sentence=s), OPS, UL, PAR)
+        self.assertEqual({x["x_state"] for x in out if x["x_value_as_written"] == "6.4"}, {"WV"})
+
+
+def _row(**kw):
+    x = dict(source_url="u", mw="14000", status="not stated", x_state="", x_service_date_words="", x_period="", x_reader="r",
+             x_load_kind="large load", x_slug="centerpoint", event_date="2026-10-27", x_value_as_written="14", x_unit_as_written="GWs")
+    x.update(kw)
+    return x
+
+
+class TestMendHundredTwo(unittest.TestCase):  # session 26023: CenterPoint's "14 GWs" of 2030E load growth, twice
+    def test_the_copy_with_no_state_is_a_repeat(self):
+        kept = drop_repeats()([_row(), _row(x_state="TX")], [])
+        self.assertEqual([x["x_state"] for x in kept], ["TX"])
+
+    def test_two_states_keep_the_copy_with_none(self):  # guard: which of two states it is, is not known
+        kept = drop_repeats()([_row(), _row(x_state="TX"), _row(x_state="IN")], [])
+        self.assertEqual(sorted(x["x_state"] for x in kept), ["", "IN", "TX"])
+
+
 if __name__ == "__main__":
     unittest.main()

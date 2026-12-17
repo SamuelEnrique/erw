@@ -34,6 +34,18 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:34 UTC
+
+- **C940-153, rows with no state; mends 100, 101 and 102** (table99 to table102; `runs/c940/nostate_read.out`, `runs/c940/repeat_nostate100.out`):
+  - Rows with a figure and no state: 285 of 985 in table99. Most are parents' totals over several states (AEP, FirstEnergy, Exelon, WEC's corridor, Ameren's IRP forecasts, Black Hills's pipeline), rightly with none.
+  - **Mend 100:** CenterPoint's 8-K of 28 July 2026, "submitted over 17 gigawatts of large load projects through ERCOT's Batch Zero process". ERCOT is named, and of CenterPoint's companies in EIA-861 only Houston Electric is in ERCOT (Texas). When the sentence names the grid and the parent's companies in that grid share exactly one state, the row takes it. 7 CenterPoint rows gain TX.
+  - The read of figures a document states twice, once with a state and once without (14 groups in table100):
+    - **Mend 101:** FirstEnergy's deck of 28 July 2026 gave its contracted 6.4 GW and its expected 1.5 GW WV. West Virginia is in the next top-level bullet ("■ Substantial Generation opportunities to support increasing data center demand in West Virginia"). In a sentence set out with ■ bullets, a state counts only inside the figure's own ■ section. Both rows join their copies in the same deck, which name no state.
+    - **Mend 102:** the repeat rule's key holds the state, so CenterPoint's "2030E load growth totals 14 GWs" (TX, its footnote names ERCOT) and "remains at 14 GWs" (none) were two rows; so were Ameren Missouri's 2.8 GW and 10 more. The copy with no state is now a repeat when the same figure of the same document has exactly one state; with two states it stays. 12 rows leave.
+    - Of the 12 states kept: Ameren MO, CenterPoint TX, Black Hills's 600 MW and 1.8 GW WY are right. Black Hills's 3 GW pipeline takes WY from the 600 MW's "tariff in Wyoming" (Known limits: a state named beside another figure). Dominion's 130+ GW takes VA from the company name "Dominion Energy Virginia" in the merger deck's template text, though the slide gives the pipeline "(FL, VA, NC, SC - and across America)" (Known limits, one row).
+  - Tests: two in each of `TestMendHundred`, `TestMendHundredOne` and `TestMendHundredTwo`; each class fails on the code before its mend. 276 pass; the tree-walking tests give 40 passed, 6 skipped.
+  - Table102: 991 rows; all 751 of the generic reader's rows found again, 0 failed. Built and verified; it waits for the lock.
+
 ## 15:28 UTC
 
 - **C940-152, eye read 50 (table98, seed 94050), mend 99** (`runs/c940/eye50/`):
@@ -1518,6 +1530,8 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
 
 ## Known limits
+
+- A state taken from a company's name: Dominion's 130+ GW of the merger deck of 18 May 2026 reads VA from "Dominion Energy Virginia" in the slide's template text, though the pipeline is the combined company's in several states (C940-153).
 
 - Two items of one chart or slide with the same value can be one row: the repeat rule joins a figure a document gives twice, and a chart that sets its labels apart from its values cannot say the two are different (Oncor's crypto and utility 3 GW of 3 March 2025; CMS's two "100 MW signed YTD"; C940-151). Oncor's "Active Requests Load" table, whose rows carry their labels, is read row by row.
 

@@ -695,6 +695,11 @@ def place(s, ctx, pos, slug, ops, ul):
     for m42 in re.finditer(r"\b(?:[A-Z][a-z]+ )?[A-Z][a-z]+ demand up \d+%\s*to\s*~?\s*[\d.,]+", s_st):  # 26023: mend 42
         if not m42.start() <= pos <= m42.end() + 1:
             s_st = s_st[:m42.start()] + " " * (m42.end() - m42.start()) + s_st[m42.end():]
+    if "\u25a0" in s_st:  # session 26023 (mend 101): a state counts only inside the figure's own top-level bullet
+        sq = [i for i, c in enumerate(s_st) if c == "\u25a0"]
+        lo = max([0] + [i for i in sq if i <= pos])
+        hi = min([len(s_st)] + [i for i in sq if i > pos])
+        s_st = " " * lo + s_st[lo:hi] + " " * (len(s_st) - hi)
     sts = [code for nm, code in STATES.items() if re.search(r"(?<!West )\b" + nm + r"\b(?! Power| Electric| Public| Energy| Gas| Utilities| Edison)", s_st)]
     sts += ["WA"] if WA_NAME.search(s_st) else []  # mend 95
     par = ul.get(slug, {})
@@ -1035,6 +1040,11 @@ def rows_of(rec, ops, ul, par):
             sba = sorted({x for name, al, st, ba, *_ in ops.get(slug, []) if state in st for x in ba})
             if len(sba) == 1:
                 grid, gb = sba[0], "the parent's companies in the state, their one balancing authority in EIA-861"
+        if not state and grid and gb == "named in the sentence" and not at_other and not whose.startswith("another body's"):  # mend 100
+            gst = [set(st) for name, al, st, ba, *_ in ops.get(slug, []) if grid in ba]
+            gst = set.intersection(*gst) if gst else set()
+            if len(gst) == 1 and sb == "not stated":
+                state, sb = next(iter(gst)), "the parent's companies in the grid named, their one state in EIA-861"
         eid = hashlib.sha1("|".join([rec["doc_url"], s, str(a)]).encode()).hexdigest()[:16]
         spans.append((a, b))
         out.append(dict(
