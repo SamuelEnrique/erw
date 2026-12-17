@@ -1,4 +1,4 @@
-# Chain 920, Part BE: twenty questions (q1081 to q1100), written before any table was opened for them (17 December 2026, about 00:05 UTC)
+# Chain 920, Part BE: twenty questions (q1081 to q1100), written before any table was opened for them (17 December 2026, about 00:01 UTC)
 
 The next twenty, in the way of Parts A to BD. They are questions a reader of December, the holidays and the turn of the year might ask, written down before any of their tables was opened.
 
