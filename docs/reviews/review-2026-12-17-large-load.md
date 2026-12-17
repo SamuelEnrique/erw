@@ -37,6 +37,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 21:20 UTC
+
+- **C940-329, rows of one sentence and one figure in several filings whose fields differ (`runs/c940/same_sentence_fields.py`, `runs/c940/probe_ns/same_sentence_fields.out`; table135): 13 groups of 99, no change.**
+  - 8 differ in the company only: WEC Energy Group's and Wisconsin Electric's joint 10-K and 10-Qs (7 groups), and the merger deck both Dominion and NextEra filed (18 May 2026).
+  - 2 are two figures of equal value in one sentence, each its own row: MDU's "Approximately 50 MW ... currently online with an additional 50 MW expected" (in service, and under the agreement of the sentence before), and Oncor's "Oil + Gas" and "Other" 4 GW of 5 November 2025.
+  - 2 differ by the text read before the sentence, each as its own filing gives it: Ameren's "Construction agreements have been signed with developers representing 3.4 gigawatts" reads data centers named before it in the 10-K of 18 February and the 10-Q of 8 May 2026, and not in the 10-Q of 3 August, whose window before it names none; Otter Tail's "Demand from this new customer is expected to be 100 MW" follows "regulatory approval ... crypto mining" on 15 February 2022 (under agreement, not data centers) and "added new load with a customer that is a builder and operator of next-generation data centers" on 3 May 2022 (not stated, data centers named).
+  - 1 is WEC's "potential to add an incremental 2.2 GWs" (8 rows): WI on six, no state on WEC Energy Group's rows of 4 August and 30 October 2026, which are in the Known limit for WEC's rows with no state.
+
 ## 21:19 UTC
 
 - **C940-328, tests for the settlement of dropped sentences (`tests/test_session26023_c940_settle_dropped.py`, 9 tests): no change to any verdict.**
