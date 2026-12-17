@@ -3,7 +3,7 @@
 1. **Rows:** 988 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 969 figures: asked 358, in study 45, under agreement 369, in service 27, not stated 170; and 19 "none named".
    - Written internal under the data lock at 20:46 UTC. Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
-   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 576 right, 128 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-345). Every sentence of the extract that gave no row has been read too, and every row of chain 900's readers at least once (C940-312, C940-313).
+   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 576 right, 128 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-346). Every sentence of the extract that gave no row has been read too, and every row of chain 900's readers at least once (C940-312, C940-313).
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -36,6 +36,14 @@
    - (Q7) Fortis's 6-K of 1 August 2025 says of TEP's data-center customer: "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW". TEP's own filings give its ~300 MW agreement but not the 600 MW. Fortis's filings are read for Central Hudson only. In all, 23 figures are left out on this ground (C940-215): for TEP also "500 MW to 700 MW at a second site"; for ITC, a transmission company, Big Cedar's 1,600 MW in two phases of 800 MW, "another 1,600 MW" for the Big Cedar Load Expansion (6 May 2026) and a substation "to support 300 megawatts" (March 2026). Big Cedar's load is that of IPL's customers there, which Alliant's own filings report (1.9 GW of agreements). Should a parent's figure for a company that files its own reports be taken, named to that company? Default: no; it is a Known limit (C940-194).
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
+
+## 21:57 UTC
+
+- **C940-346, eye read 126 (table138, seed 94126; `runs/c940/eye126/`), stage words against status, and checks for the landing: no change.**
+  - First pass (`kept_60_firstpass.csv`): 58 of 60 as settled. Both others were the reader's of this pass, listed kinds it missed: CenterPoint's "we will deliver 10 gigawatts of new load by the end of 2029" (19 February 2026) names only Houston in the text read before it, so no state (C940-229, C940-315); CMS's "~100 MW signed" (30 October 2025) is one of the chart's two like items joined into one row. Kept rows after the full read: 44 right, 14 Known limits, 2 not sure (Q4, Q5). Dropped sentences: 57 right and 3 Known limits (Fortis's reports, Q7's default), all settled before.
+  - Each stage word against the statuses its rows read (`runs/c940/probe_ids/stage_status.py`): 119 stage words, none reading two statuses.
+  - For the landing rows: the nine tests that read `docs/state/landing_request_window1.md` (sessions 12210 to 15008) pass on the branch, 137 passed and 2 skipped (`runs/c940/tests_landing_c346.out`); no other test or site script names a file the branch changes, apart from the chain's own tests; none of the 3,001 files the branch changes against origin/main holds an em dash. Nothing else was building, so the whole suite was not needed for these checks and was not run.
+  - Settled, unchanged: 751 rows; dropped, 607 sentences in 5,836 reads.
 
 ## 21:52 UTC
 
