@@ -34,6 +34,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:05 UTC
+
+- **C940-142, mend 94: NorthWestern's list heading names Montana** (table94 as built):
+  - Since November 2025, NorthWestern's slides put the data-center items under "Large-Load Customers Montana Large-Load Opportunities ✓ Announced: ...". The slide's text also names South Dakota (its own section), so the items had no state, while the same items on the slides of February and March 2025 had MT.
+  - A row with no state now takes the state of a heading naming one state's large-load list before the figure ("Montana Large-Load Opportunities", "<State> Large Load Customers"). The basis reads "the list's heading names the state".
+  - Rows changed: 46, all NorthWestern items of eight filings (November 2025 to November 2026), which gain MT. The slides of June and September 2025 head their items "Large Load Customers" with no state, and keep none. Q4's count of development-agreement rows is unchanged (48).
+  - Tests: two in `TestMendNinetyFour`; one fails on the reader before the mend. 257 tests pass; the tree-walking tests give 40 passed, 6 skipped.
+  - Table94 is built and verified (1,002 rows; all 762 found again, 0 failed). It waits for the lock.
+
 ## 15:04 UTC
 
 - **C940-141, eye read 46 and mends 92 and 93** (table91 as built, seed 94046, the whole table; `runs/c940/eye46/`):
