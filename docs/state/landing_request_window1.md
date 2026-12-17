@@ -1690,3 +1690,10 @@ UTC: table73, 996 rows, 756 found again, PASS; sha256 in `runs/c940/table73.sha2
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-51 | `wip/c940-large-load` at 0ffef6e7a or later | The same docs as C940-50 (which this row replaces), now on table73, with reviews C940-105 to C940-108 (eye reads 28 to 30, the not-stated rows read, mend 73) and a Known limits line on charts | chain 925's and 940's 215 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 74, under `lock.py run` from 13:58:23 to 13:58:29
+UTC: table74, 996 rows, 756 found again, PASS; sha256 in `runs/c940/table74.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-52 | `wip/c940-large-load` at b8e852ac4 or later | The same docs as C940-51 (which this row replaces), now on table74: reviews C940-109 to C940-113 (eye reads 31 to 33, the three largest utilities' rows read, mend 74), the opening's counts (asked 362, in service 26, not stated 182) and two Known limits lines | chain 925's and 940's 217 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
