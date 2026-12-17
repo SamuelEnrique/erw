@@ -36,6 +36,13 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 13:49 UTC
 
+- **C940-107, eye read 29 (a draw of all of table72, seed 94029): no mend** (`runs/c940/eye29/`):
+  - Kept rows: 59 of 60 right. K58 is not right, a kind already in Known limits: Black Hills's 600 MW of data center demand (Wyoming's) reads Colorado from a storage bullet on the same slide.
+  - Dropped sentences: 60 of 60 right.
+  - Over the last five draws (25 to 29): 290 of 300 rows and 300 of 300 sentences right.
+
+## 13:49 UTC
+
 - **C940-106, the 181 "not stated" rows of table72 read by group: no change** (`runs/c940/notstated_72.out`, 95 groups of the same company, MW and words):
   - Most are forecasts or projections with no stage: Ameren's load growth by 2032 and 2040, WEC's demand forecast through 2029 to 2031, Pinnacle West's 640 MW of data center capacity needs by 2035, Exelon's high probability load (a default that stands), FirstEnergy's "could be up to 16,985 MWs".
   - Five groups were read whole, and each stays not stated:
