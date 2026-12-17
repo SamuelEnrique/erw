@@ -3991,3 +3991,66 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y68.md`. The round is 
   - q1343 (every engineer, two investors, one pass-on; "not weather-adjusted"), q1355 (one investor; "the day count buries the 38% higher average");
   - q1351 (no stop; "stale 2024; California's net billing"), q1357 (no stop), q1346 (no stop; "accounts, not homes").
 - **Not sent to the panel:** q1342, q1347 to q1350, q1352 to q1354, q1356, q1359 and q1360 (above).
+
+## Part BS: the 20 answers (q1361 to q1380)
+
+- **Answers:** questions in `questions_bs.md`, written before any table was opened for this part; every one asks "in how many" or "on how many". Answers in `answers/q1361` to `q1380` (CSV, Python, Stata), `answersBS.json`, built by `build_bs.py`.
+- **Route 2:** `count_csv_bs.py`, written and committed before route 1's code: 398 figures, 0 differ (523 after round Y69's faults added the runs).
+- **Refused by name:** q1378 and q1379 (coal's and hydropower's share by country): the Ember table as held has two variables, demand and emissions. Part BP's q1317 had found the same. The lesson: list a table's variables, not only its span.
+- **Causes taken out before any post:** route 1 had first written that Christmas 2022 was a cold snap, that a cold late November outweighed Thanksgiving, and that 2024 was the year of three named hurricanes; the tables give none of these.
+- **Scored for round Y69:** q1364, q1366, q1369, q1371, q1361, q1368, q1377, q1374 and q1376.
+- **Not sent:** q1362 (a plain mean of gas prices with no volumes, 15 states missing); q1363 (3 states paid less than in 2023); q1365 (weeks under 3 dollars); q1367 (Thanksgiving the quietest November day at no operator in 2026); q1370 (customers out more than twice); q1372 (cooling against one year); q1373 (turbines still standing); q1375 (reactors at zero, 140 days against 131); q1380 (12 of 27 EU countries held).
+
+## Round Y69: two kept for the trade, both mended
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y69.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0. Two meet the trade rule, and each fault the readers named, checked against the tables, changed the finding's words and made it stronger. Specs: `docs/state/c920/posts/build_specs_bs.py` (96 checks, 0 differ). The next finding number is Y75.
+- Every outsider stopped for T1 (gasoline dearer than a year before in every region) and would pass it on; the trade did not. R4 alone keeps nothing.
+
+### Y73 (q1361): homes' price rises slowed through 2026
+
+- **The one sentence:** What American homes paid for a kilowatt-hour rose 9.6% on the year in January 2026 and only 0.7% in September, though over the twelve months to September they still paid 5.9% more than the twelve before.
+- **The one number:** +0.7% in September 2026 on the year, from +9.6% in January.
+- **The numbers:**
+  - The US price to homes against the same month a year before, 2026: +9.6% (January), +7.6%, +9.2%, +9.7%, +6.4%, +5.2%, +5.3%, +3.4%, +0.7% (September); 2025's months ran from +1.9% to +7.3%.
+  - States (DC counted) up a tenth on the year: 20 in January 2026, 20, 20, 18, 12, 9, 14, 10, 4 in September (Hawaii, Idaho, Maine, South Dakota); 9 paid less in September than a year before.
+  - Twelve months, October 2025 to September 2026, weighted by what homes bought: +5.9% (+4.3% the year before); a tenth or more in 10 states and DC (DC, Hawaii, Idaho, Maryland, Maine, New Hampshire, New York, Ohio, Pennsylvania, Virginia, Washington); less in Connecticut and Nevada; Colorado and New Mexico lack months.
+  - Ohio: 19.09 cents in September 2026 against 17.53; +11.5% over twelve months.
+- **What the readers got right:**
+  - One month against one month is noisy: the run and the twelve months carry the claim, and the twelve months show prices still rising.
+  - Dollars as paid; a change on the year carries little inflation.
+  - No cause: the tables give none for Hawaii or Connecticut.
+- **Why now:** the affordability debate at the year's end; September 2026 is the newest month held.
+- **Source line:** "Source: U.S. Energy Information Administration, Electric Power Monthly, average price of electricity to homes (revenue over sales), dollars as paid, each month against the same month a year before; twelve months weighted by sales; 2026 preliminary; via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly)."
+- **Be careful about:** part of the slowing is the base (2025's rises came from May on); the twelve months still rose; 2026 preliminary.
+- **Two charts:**
+  - `homeprice_yoy_run`: the US change on the year each month, January 2025 to September 2026; the axis from 0.
+  - `homeprice_twelve_map` and `homeprice_sept_map`: the map proposes three measures (the twelve-month change; September on the year; the price over twelve months, a level as Y64) and draws the first two, side by side, so a reader sees how one month misleads.
+
+### Y74 (q1368): winter's busiest day against summer's
+
+- **The one sentence:** At 8 of the 20 largest grid operators, the busiest day of last winter used more electricity than the busiest day of the summer before, against 2 of 21 in the winter of 2019 to 2020.
+- **The one number:** 8 of 20 (2 of 21 in 2019 to 2020).
+- **The numbers:**
+  - Large operators (a summer's busiest day of 100,000 MWh or more) busier in winter, each winter from 2019 to 2020: 2, 6, 6, 9, 10, 10, 8.
+  - 2025 to 2026: the Bonneville Power Administration, Duke Energy Progress East, Duke Energy Carolinas, ERCOT, Duke Energy Florida, LG&E and KU, Southern Company and the Tennessee Valley Authority.
+  - The lower 48's busiest winter day against summer's: -14.2%, -7.9%, -8.2%, -5.2%, -3.3%, +2.0% (2024 to 2025), -5.5%.
+  - All operators: 17, 23, 17, 28, 24, 27, 23 busier in winter.
+  - By the hour (2025 to 2026): 6 of the 8 large also peaked higher in winter; ERCOT (its winter hour 9.6% below summer's) and LG&E and KU did not.
+- **What the readers got right:**
+  - A day's total is not the peak hour: the hour is checked beside, and the exceptions named.
+  - One cold snap: the run of seven winters answers it.
+  - Tiny operators count as much as TVA: the finding counts the 20 large.
+- **Why now:** winter has begun, and winter reliability is the season's question.
+- **Source line:** "Source: U.S. Energy Information Administration, Hourly Electric Grid Monitor (Form EIA-930), demand totalled over the day, MWh; winter December to February, summer June to August before it; via ERW (eia930_daily_demand)."
+- **Be careful about:** days, not hours; one cold spell (22 January to 1 February 2026) holds 22 of the 23 winter days of 2026; the hourly table holds faulty hours.
+- **Two charts:**
+  - `winter_large_count_bars`: the count of large operators busier in winter, each winter 2019 to 2026, with how many were held.
+  - `us48_winter_summer_run`: the lower 48's busiest winter day as an index of summer's (= 100), the axis from 80, the tick at 100 named.
+
+### Dead in Part BS
+
+- **Failed the panel:**
+  - q1364 (every outsider stopped and would pass it on; one engineer; "one week against one week": 41 of 50 weeks of 2026 were dearer), q1366 (no stop; "Winter Storm Elliott not named");
+  - q1369 (every professional, no pass-on; "SAIDI is a mean; hurricane luck"), q1371 (two engineers, two outsiders; "starting at 2000");
+  - q1377 (every investor, two engineers, one pass-on; "nameplate MW"), q1374 (no stop), q1376 (every outsider, no pass-on; "small bases").
+- **Not sent to the panel:** q1362, q1363, q1365, q1367, q1370, q1372, q1373, q1375 and q1380 (above); q1378 and q1379 (refused).

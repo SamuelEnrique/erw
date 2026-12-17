@@ -1,5 +1,5 @@
 # Chain 920, q1370: In how many states did the average customer lose power more than twice in 2025, counting major storms, against 2015?
-# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:38:52Z
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:40:03Z
 # Careful: EIA-861's reliability reports under the IEEE standard: interruptions a customer in the year (SAIFI), major event days counted, each utility weighted by its customers in the state; utilities under another standard or none are not counted (114 million customers in 2015, 131 million in 2025).
 # eia861_utility_reliability: Retrieved: 20261023T004410Z (UTC) by warehouse/connectors/eia861_reliability.py (the zips as saved by earlier runs)
 # eia861_utility_reliability: Source: eia:eia861:reliability U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Reliability_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

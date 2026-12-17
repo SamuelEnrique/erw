@@ -1,5 +1,5 @@
 # Chain 920, q1368: At how many of the grid operators EIA reports was the busiest day of the winter of 2025 to 2026 (December to February) busier than the busiest day of the summer of 2025 (June to August)?
-# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:38:52Z
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:40:03Z
 # Careful: EIA-930's daily demand, MWh over the day: each operator's busiest day of December 2025 to February 2026 against its busiest of June to August 2025; operators holding every day of both. A day's total, not the peak hour.
 # eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # eia930_daily_demand: Retrieved: 20261216T090300Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (332 rows pulled this run and merged; the earlier days as the earlier runs wrote them)

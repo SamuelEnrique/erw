@@ -333,6 +333,13 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - `build_specs_br.py`: china_us_generation_run, generation_added_bars, homes_business_run, homes_business_gap_bars, busiest_day_iso_bars (an index, the old record = 100, since bars rise from the axis line), us48_busiest_day_run, ind10c_count_run, ind_price_map, ind_rise_map; 179 checks, 0 differ. `round_y68.md`, candidates.md Part BR and Round Y68. The next finding is Y73.
 - Lessons for Y69: the trade stops for a contrast of scale and for a line about to be crossed; a fixed price line draws the inflation fault (give the run); "busiest day" is read as peak hour; margins against padded counts; the outsider stopped for nothing in TWh or MWh; a count that takes DC says so.
 
+### 17 December 2026, 05:22 to 05:50 UTC: Part BS and round Y69, two kept for the trade (Y73, Y74)
+
+- Part BT (q1381 to q1400), questions before any table, each table's variables listed first (not only its span), repeats checked by subject words; then both routes and round Y70 (Y69's lessons: the pump price and the home reach the outsider; twelve months and the run for any price; every year for a season against a season; the large and the hour beside the day; name the reader's state).
+- Round Y69: nine from Part BS. Valid (Thanksgiving 3 of 3, negative 0). No R0 survivor. Two kept for the trade, both mended after their faults were checked: Y73 (q1361, homes' price on the year slid from +9.6% in January 2026 to +0.7% in September; twelve months +5.9%, a tenth or more in 10 states and DC), Y74 (q1368, 8 of the 20 largest grid operators had a busier winter day than summer's, against 2 of 21 in 2019 to 2020; the run of seven winters answers "one cold snap", the hourly check is given beside). Every outsider stopped for gasoline at Christmas (T1) and would pass it on; the trade did not.
+- `build_specs_bs.py`: homeprice_yoy_run, homeprice_twelve_map, homeprice_sept_map, winter_large_count_bars, us48_winter_summer_run; 96 checks, 0 differ. `round_y69.md`, candidates.md Part BS and Round Y69. The next finding is Y75.
+- Lessons for Y70: the pump price at Christmas reaches the outsider; prices and bills draw the trade, which asks for twelve months and the run; a season against a season needs every year; count the large and give the hour beside the day; name the reader's state when no map is in the post.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
@@ -344,4 +351,5 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Specs of Y66 to Y68 (`build_specs_bp.py`) wait for the render gate with the rest.
 - Spec `outage_average_map` (`build_specs_bq.py`, an addition to H1) waits for the render gate with the rest.
 - Specs of Y69 to Y72 (`build_specs_br.py`) wait for the render gate with the rest.
+- Specs of Y73 and Y74 (`build_specs_bs.py`) wait for the render gate with the rest.
 - Part BS (q1361 to q1380), questions before any table, each variable's span read first, repeats checked by subject words against every part and the kept findings; then both routes and round Y69 (Y68's lessons: the run beside any fixed price line; days are not hours; a margin against padded counts; words the outsider can hold, dollars and homes rather than TWh; say when DC is counted).

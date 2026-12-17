@@ -1,5 +1,5 @@
 # Chain 920, q1377: In how many states were batteries the largest part, by megawatts, of the generators that began operating from January to October 2026, in EIA's list of October 2026?
-# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:38:52Z
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:40:03Z
 # Careful: EIA-860M's list of operating generators, October 2026: nameplate MW of generators whose operating year is 2026 (to October), by state and technology group; storage is batteries. The largest group by MW in each state.
 # eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # eia860m_operating_generators: Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py

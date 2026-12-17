@@ -241,6 +241,8 @@ def main():
             if ("US", k) in RP and ("US", k0) in RP:
                 set_("q1361", f, f"us_yoy_{k}", pc(RP[("US", k)], RP[("US", k0)]))
                 CSVROWS["q1361"].append(row(T, "eia:retail_price:US:RES", "retail_price", f"{k}-01T00:00:00Z", RP[("US", k)], f"the US: price to homes, {MONTH[m - 1]} {y} (USD/MWh)", f"US {k}"))
+                if y == 2025:
+                    CSVROWS["q1361"].append(row(T, "eia:retail_price:US:RES", "retail_price", f"{k0}-01T00:00:00Z", RP[("US", k0)], f"the US: price to homes, {MONTH[m - 1]} {y - 1} (USD/MWh)", f"US {k0}"))
             if y == 2026 and m <= 9:
                 set_("q1361", f, f"count10_{k}", sum(1 for s in ST51 if (s, k) in RP and (s, k0) in RP and pc(RP[(s, k)], RP[(s, k0)]) >= 10))
     T2 = "eia_retail_sales_monthly"

@@ -1,5 +1,5 @@
 # Chain 920, q1363: In how many states (DC counted) did homes pay less for a kilowatt-hour of electricity in September 2026 than in September 2023, in dollars as paid?
-# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:38:52Z
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:40:03Z
 # Careful: EIA's average price of electricity to homes, September 2026 against September 2023, dollars as paid, not adjusted for inflation; September 2026 is preliminary.
 # eia_retail_electricity_prices: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
 # eia_retail_electricity_prices: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

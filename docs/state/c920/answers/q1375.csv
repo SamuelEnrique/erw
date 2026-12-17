@@ -1,5 +1,5 @@
 # Chain 920, q1375: On how many days from 1 January to 11 December 2026 were 10 or more of America's reactors at zero power, against the same days of 2025?
-# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:38:52Z
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:40:03Z
 # Careful: The NRC's daily power reactor status report: each reactor's power that morning as a percent of full; a reactor at 0% is shut down (refuelling, maintenance or a trip). 1 January to 11 December of each year.
 # nrc_reactor_status: Retrieved: 20261216T184827Z (UTC) by warehouse/connectors/nrc_reactor_status.py
 # nrc_reactor_status: Source: nrc:power_reactor_status U.S. Nuclear Regulatory Commission, Power Reactor Status Reports, https://www.nrc.gov/reading-rm/doc-collections/event-status/reactor-status/index
