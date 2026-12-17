@@ -207,8 +207,27 @@ def drop_repeats(rows, skipped):
     for x in rows:
         if x.get("x_state", "") and x["status"] != "none named" and x["mw"]:
             stated[base(x)][x["x_state"]].add(first_label(x))
+    staged = collections.defaultdict(list)  # mend 103: the generic reader's copies that give a stage
+    for x in rows:
+        if x.get("x_reader", "") == "runs/c925/large_load_rows.py" and x["status"] not in ("none named", "not stated") and x["mw"]:
+            staged[(x["source_url"], x["mw"], x.get("x_period", ""))].append(x)
+
+    def staged_copy(x):
+        if x.get("x_reader", "") != "runs/c925/large_load_rows.py" or x["status"] != "not stated" or not x["mw"]:
+            return False
+        for y in staged.get((x["source_url"], x["mw"], x.get("x_period", "")), []):
+            if all(not x.get(c, "") or x.get(c, "") == y.get(c, "") or not y.get(c, "") for c in ("x_state", "x_service_date_words")) \
+                    and (not first_label(x) or first_label(x) == first_label(y)):
+                return True
+        return False
+
     seen_fig, kept = {}, []
     for x in rows:
+        if staged_copy(x):
+            skipped.append(dict(slug=x["x_slug"], filed=x["event_date"], doc_url=x["source_url"],
+                                figure=f"{x['x_value_as_written']} {x['x_unit_as_written']}",
+                                why="a repeat of the same figure in the same document (another copy gives its stage)"))
+            continue
         k = (x["source_url"], x["mw"], x["status"], x.get("x_state", ""), x.get("x_service_date_words", ""), x.get("x_period", ""), x.get("x_reader", "")[:40])
         first = first_label(x)
         labs = seen_fig.get(k)

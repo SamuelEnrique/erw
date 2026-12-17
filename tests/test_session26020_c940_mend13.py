@@ -1074,5 +1074,26 @@ class TestMendHundredTwo(unittest.TestCase):  # session 26023: CenterPoint's "14
         self.assertEqual(sorted(x["x_state"] for x in kept), ["", "IN", "TX"])
 
 
+GEN = "runs/c925/large_load_rows.py"
+
+
+class TestMendHundredThree(unittest.TestCase):  # session 26023: AEP's 69 GW of 30 July 2026, with and without its stage
+    def test_the_copy_with_no_stage_is_a_repeat(self):
+        rows = [_row(mw="69000", x_reader=GEN, x_service_date_words="through 2030"), _row(mw="69000", x_reader=GEN, status="under agreement")]
+        sk = []
+        kept = drop_repeats()(rows, sk)
+        self.assertEqual([x["status"] for x in kept], ["under agreement"])
+        self.assertEqual(sk[0]["why"], "a repeat of the same figure in the same document (another copy gives its stage)")
+
+    def test_another_readers_two_figures_stay(self):  # guard: Exelon's "future pipeline" and "high probability load", 9 GW each
+        rd = "runs/c900/sec_pipe/exelon_pipeline.py (chain 900)"
+        kept = drop_repeats()([_row(mw="9000", x_reader=rd), _row(mw="9000", x_reader=rd, status="asked")], [])
+        self.assertEqual(len(kept), 2)
+
+    def test_two_states_are_two_figures(self):  # guard: MDU's 50 MW online in North Dakota and 50 MW near Leola
+        kept = drop_repeats()([_row(mw="50", x_reader=GEN, x_state="SD"), _row(mw="50", x_reader=GEN, x_state="ND", status="in service")], [])
+        self.assertEqual(len(kept), 2)
+
+
 if __name__ == "__main__":
     unittest.main()

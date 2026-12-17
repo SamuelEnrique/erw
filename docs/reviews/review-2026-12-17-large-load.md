@@ -34,6 +34,16 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:37 UTC
+
+- **C940-155, one figure with and without its stage; mend 103** (table102 to table103; `runs/c940/same_fig_two_stages.out`):
+  - Same document, same MW, different stages: 15 groups in table102.
+  - 12 are one figure given twice, once with its stage words and once without. Examples: AEP's "total contracted load growth through 2030 to 69 GW" and "Expands new load additions to 69 gigawatts"; DTE's Google 1 GW ("Executed agreement with Google", "approved and in plan Google") on five decks; AES Ohio's 900 MW and 2.1 GW; Black Hills's one gigawatt pipeline; CenterPoint's 12 GWs of Batch Zero demand.
+  - **Mend 103:** for the generic reader only, the copy with no stage is a repeat when another copy of the same document gives the stage, and their states, date words and table labels agree (equal, or the copy's empty). 13 rows leave, now in not_taken.csv as "a repeat of the same figure in the same document (another copy gives its stage)".
+    - Black Hills's 600 MW of 4 February 2026 stands as the pipeline row (asked, no state). Its two "not stated" copies, WY (right: the Wyoming tariff) and CO (the Known limit of a state named before another figure), are repeats now, so WY is no longer in the table for it.
+  - Left as they are (3): Exelon's two 9 GW of 30 October 2026 ("future pipeline", "high probability load") and its 6 GW of 1 August 2024 are different figures of its own reader; MDU's 50 MW online in North Dakota and 50 MW near Leola are two sites.
+  - Tests: three in `TestMendHundredThree`, failing on the code before; 279 pass. Table103: 978 rows (asked 356, in study 46, under agreement 366, in service 27, not stated 164, none named 19); all 738 of the generic reader's rows found again, 0 failed. Waits for the lock.
+
 ## 15:35 UTC
 
 - **C940-154, eye read 51 (table102, seed 94051)** (`runs/c940/eye51/`):

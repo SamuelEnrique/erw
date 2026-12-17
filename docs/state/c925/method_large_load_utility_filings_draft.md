@@ -257,7 +257,8 @@ longer read as other load. A slide's "Government: 4 requests totaling" label mak
   quarters is four rows, and the same sentence in a 10-Q and in the release beside it is two. Within one document, a
   figure repeated with the same MW, stage, state and service date is one row, unless both take their kind from
   table row labels that differ ("Oil + Gas 101 4 GW", "Other 27 4 GW"). A copy that names no state is a
-  repeat of the same figure in the same document given one state. A repeat that differs in one of these is a
+  repeat of the same figure in the same document given one state. A copy with no stage words is a repeat of the same figure in the same
+  document given its stage, where their states and dates agree. A repeat that differs in one of these is a
   row of its own: of the 985 figures, 29 repeat a figure of the same document with the same company and stage but
   another service date (13), another state (10) or both (6); 27 more, from the chart readers, repeat one under another
   year or quarter (counted by `runs/c940/repeats_count.py` on the table written at 12:46 UTC, then 979 figures; the
