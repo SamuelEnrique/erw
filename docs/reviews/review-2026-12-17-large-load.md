@@ -40,7 +40,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## 20:35 UTC
 
 - **C940-310, Part F's check sheet on table133 against the one C940-181 read line by line on table113: every change by a recorded mend; no change made.** One figure a utility and stage, 116 then and 111 now (`docs/state/c940/part_f_check_sheet.csv` against `runs/c940/preview113/part_f_check_sheet.csv`):
-  - Exelon's columns are now the parent's ("Exelon" and "Mid-Atlantic" become "Exelon Corp" and "Exelon Corp (Mid-Atlantic)", C940-243), so its asked, in-study, not-stated and under-agreement lines are the parent's largest (23,000, 16,000, 11,000 and 18,000 MW) and Mid-Atlantic keeps its 9,000 and 2,000 MW.
+  - Exelon's columns are now the parent's ("Exelon" and "Mid-Atlantic" become "Exelon Corp" and "Exelon Corp (Mid-Atlantic)", mend 122, C940-243), so its asked, in-study, not-stated and under-agreement lines are the parent's largest (23,000, 16,000, 11,000 and 18,000 MW) and Mid-Atlantic keeps its 9,000 and 2,000 MW.
   - AES's 310 MW and Dayton Power & Light's 2.1 GW take their stage from "signed 6.8 GW of new contracts" (mend 117, C940-207): AES's under-agreement line is the 310 MW and its not-stated line the 1,200 MW of August 2024.
   - Dominion's asked 132 GW leaves (the merger slide's combined figure is another body's, mend 116, C940-205).
   - Cheyenne Light's crypto customer, 75 MW under agreement, leaves: the option figure takes the kind of the 45 MW it continues, not data centers (mend 114, C940-191).
