@@ -954,5 +954,20 @@ class TestMendNinetyFour(unittest.TestCase):  # session 26023, eye read 46 (K41)
         self.assertEqual(r["50"]["x_state"], "")
 
 
+class TestMendNinetyFive(unittest.TestCase):  # session 26023, eye read 47 (K43)
+    def test_washington_the_state_in_the_text_before(self):  # Avista's 8-K of 2 June 2026
+        r, _ = read(find("avista", "The Customer is seeking an initial load demand of 125 megawatts", filed="2026-06-02"))
+        self.assertEqual((r["125"]["x_state"], r["125"]["x_state_basis"]), ("WA", "the text read before it names the state"))
+
+    def test_port_washington_is_not_the_state(self):  # guard: WEC's slides of 6 February 2026, Vantage in Port Washington
+        r, _ = read(find("wec", "1.3 GW of Demand Forecasted through 2030 Vantage Data Centers", filed="2026-02-06"))
+        self.assertEqual(r["1.3"]["x_state"], "")
+
+    def test_other_washingtons_are_not_the_state(self):  # guard: Entergy's Washington Parish; the capital
+        for t in ("in Washington Parish.", "in Washington, D.C.", "in Port Washington", "George Washington"):
+            self.assertIsNone(R.WA_NAME.search(t), t)
+        self.assertIsNotNone(R.WA_NAME.search("in our Washington service territory."))
+
+
 if __name__ == "__main__":
     unittest.main()

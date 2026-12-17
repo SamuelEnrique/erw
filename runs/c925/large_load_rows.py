@@ -130,6 +130,8 @@ STATES = {"Alabama": "AL", "Arizona": "AZ", "Arkansas": "AR", "California": "CA"
           "North Carolina": "NC", "North Dakota": "ND", "Ohio": "OH", "Oklahoma": "OK", "Oregon": "OR", "Pennsylvania": "PA",
           "Rhode Island": "RI", "South Carolina": "SC", "South Dakota": "SD", "Tennessee": "TN", "Texas": "TX", "Utah": "UT",
           "Vermont": "VT", "Virginia": "VA", "West Virginia": "WV", "Wisconsin": "WI", "Wyoming": "WY"}
+# session 26023 (mend 95): Washington the state, not Port Washington, Washington Parish or County, or Washington, D.C.
+WA_NAME = re.compile(r"(?<!Port )(?<!George )(?<!Mount )\bWashington\b(?!\s+(?:Parish|County|Post|Gas|Water|Street|Avenue)\b|,?\s*D\.?\s?C\b)")
 # the names a filing uses for an operating company, beside EIA-861's (utility number -> words); written by hand
 ALIASES = {"4110": ["ComEd", "Commonwealth Edison"], "14940": ["PECO"], "1167": ["BGE", "Baltimore Gas and Electric"],
            "15270": ["Pepco", "Potomac Electric Power"], "5027": ["Delmarva", "DPL"], "963": ["ACE", "Atlantic City Electric"],
@@ -688,6 +690,7 @@ def place(s, ctx, pos, slug, ops, ul):
         if not m42.start() <= pos <= m42.end() + 1:
             s_st = s_st[:m42.start()] + " " * (m42.end() - m42.start()) + s_st[m42.end():]
     sts = [code for nm, code in STATES.items() if re.search(r"(?<!West )\b" + nm + r"\b(?! Power| Electric| Public| Energy| Gas| Utilities| Edison)", s_st)]
+    sts += ["WA"] if WA_NAME.search(s_st) else []  # mend 95
     par = ul.get(slug, {})
     pst = [x for x in par.get("states", "").split(";") if x]
     cms = sorted({st for c, st in COMMISSION.items() if re.search(r"\b" + c + r"\b", s)})
@@ -723,6 +726,7 @@ def place(s, ctx, pos, slug, ops, ul):
         state, sb = "", "not stated" if not sts else "several named: " + ";".join(sts)
         if not sts and not hits and not re.search(r"\b(?:operating|utility) companies\b|\b(?:our|its|the) utilities\b", s):  # mend 92
             cst = {code for nm, code in STATES.items() if re.search(r"(?<!West )\b" + nm + r"\b(?! Power| Electric| Public| Energy| Gas| Utilities| Edison)", ctx)}
+            cst |= {"WA"} if WA_NAME.search(ctx) else set()  # mend 95
             cst |= {st for c, st in COMMISSION.items() if re.search(r"\b" + c + r"\b", ctx)}
             cst |= {m.group(1) for m in re.finditer(r"\b(?:in|near|at)\s+[A-Z][a-z]+(?:\s[A-Z][a-z]+)?,\s([A-Z]{2})\b", ctx)
                     if m.group(1) in set(STATES.values())}
