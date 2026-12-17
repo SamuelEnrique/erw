@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:44 UTC
+
+- **C940-289, eye read 95 on table131 (seed 94095, `runs/c940/eye95/`): no mend.**
+  - Kept rows: 54 of 60 right; 3 Known limits, each listed: WEC's copy of Vantage's campus with no state (K7); Oncor's "15 GW 25 GW interconnection and premise count" (K21); CMS's "1½ - 2 GW" at its top (K22). 3 not sure: Q4 (K6, K37) and Q6, AES's 310 MW retail supply agreement (K33).
+  - Right, read in full: ComEd's "New TSAs of 6.5+ GW", under agreement, IL (K8, K12); CenterPoint's "2030E load growth totals 14 GWs", not stated (K34); Avista's developer "seeking an initial load demand of 125 MW starting in 2029, with a pathway to expand to 500 MW by 2032", both asked (K17, K60); FirstEnergy's release of 28 July 2026, "West Virginia demand up 137% to 4.3 GW", not stated, as C940-225 decided, while the deck's "(contracted + pipeline) increased to 4.3 GW" is dropped as two stages (K27, D8).
+  - Dropped sentences: 59 of 60 right, 1 Known limit: ConEd's Etihad Park, 6 to 50 MW (D38, listed). FirstEnergy's 11.7, 3.8 and 38 GW of 22 October 2025, Exelon's 6 GW of 1 August 2024 and PG&E's pipeline stages of 13 February 2025 are rows of chain 900's readers (D18, D39, D52).
+
 ## 19:43 UTC
 
 - **C940-288, rows whose kind reads "data centers not named" beside a data-center company's name (`runs/c940/dc_company_kind_scan.py`, `runs/c940/probe_ns/dc_company_kind_scan.out`; table131): no mend, a Known limit.**
