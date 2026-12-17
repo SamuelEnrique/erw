@@ -38,6 +38,10 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 16:49 UTC
 
+- **C940-200, Edison's "none named" read (table115); no change.** 18 of the 19 "none named" parents were read in C940-43 and C940-70. Edison became the 19th with mend 65. Its 93 figures left out are storage (72), "no load word" (15) and its Distribution System Plan's system forecast (6). The only Edison figures within 80 characters of a data-center, large-load, new-load or load-growth word are that forecast's "+4.2 GW +5.6 GW EV Load Non-EV Load" (25 July 2024), the growth of all load, not large load. Its "none named" stands.
+
+## 16:49 UTC
+
 - **C940-199, figures left out for "no load word" with a data-center or large-load word within 60 characters (`runs/c940/noloadword_dc.py`, table115): 19, none missed; no change.** Of 165 such figures, 19 have one of those words close by. Each of AEP's Piketon 10.4 GW, CenterPoint's 17 GW, DTE's 1.4 and ~3 GW, Oncor's 38 and 44 GW, and the joint deck's FPL 8 GW is a row of the same filing from another sentence or copy (checked in table115). The rest are generation (AES's "Signed 2.5 GW of new agreements, including 2.2 GW directly with data center" companies, PPAs; DTE's resource table) or chart values read before (CenterPoint's 5 GWs, the joint deck's 21 GW). All were among those read in C940-123 and C940-135.
 
 ## 16:48 UTC
