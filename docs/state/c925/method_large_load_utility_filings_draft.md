@@ -172,6 +172,14 @@ together, is not stated; an average data-center size is not load; and agreements
 companies, beside a power purchase backlog, are not load. Each of the 18 parents that name none was checked against
 every document read for it: none gives a figure of its own load.
 
+Then each parent's first figure read again, and the figure each utility and stage shows beside other sources (114),
+which brought six narrow changes: a term sheet under negotiation, named in the bullet above a figure, is asked; a
+customer's load growing to a figure is not stated; a utility's 10-year forecast of all load growth beside its
+distribution plan is not stated; storage beside a plan's "not included" or "beyond the plan" is not load; power sold
+under "innovative structures", a slide's label of wind output and a named solar energy center are not load. A sixth
+fresh draw after those: 54 of 60 rows right (the five not right are each a slide or a merger page of a kind the
+table's readers are told of, and one is not sure), and 59 of 60 sentences rightly left out.
+
 ## What it is not
 
 - **Not a sum.** No figure is added to another: not across utilities, not across stages, not across quarters (Samuel's
