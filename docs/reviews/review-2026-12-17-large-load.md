@@ -8,7 +8,7 @@
    - **Southern:** under agreement 20,000 (10-Q, 5 November 2026); no other stage.
 4. **Could not be read:**
    - El Paso Electric files nothing with the SEC from 2024.
-   - Nine commissions: Ohio, West Virginia, Wisconsin and Maryland (their robots files name ClaudeBot), Illinois and Iowa (all agents), Kentucky (Python clients), Florida (no robots file, script pages) and Michigan (refuses this client).
+   - Ten commissions: Ohio, West Virginia, Wisconsin and Maryland (their robots files name ClaudeBot), Illinois and Iowa (all agents), Kentucky (Python clients), Florida (no robots file, script pages), Michigan (refuses this client) and Wyoming (a session page).
    - New Jersey's document search refused its one form post.
    - Figures inside charts and images.
 5. **Waits for you** (each default holds after 24 hours):
