@@ -38,6 +38,10 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 18:29 UTC
 
+- **C940-265, rows alike within one document on table124: none left unjoined; no change.** No two rows of one document share MW, stage, company, state, service year, period and kind. One pair shares all but the kind: Oncor's table of 5 November 2025, "Oil + Gas" and "Other", each 4 GW. These are two rows of the table, the exception the method note states.
+
+## 18:29 UTC
+
 - **C940-264, eye read 81 (table124, seed 94081, `runs/c940/eye81/`): no mend.**
   - Kept rows: 55 of 60 right; 5 Known limits, each listed. WEC's copies with no state (K9, K11, K24, K27); CenterPoint's Batch Zero slide with no state (K46).
   - Right, read in full: CenterPoint's slide of 23 April 2026, "10 gigawatts of new industrial load will provide ~$4 billion in anticipated savings for Texas residential & commercial customers", is a not-stated row in Texas. Its footnote's "connecting 10 gigawatts" is left out as a sensitivity (eye read 79 D22), so the figure stands once in the document (K32). Oncor's own 8-K and Sempra's of 5 November 2025 each give "over 16 gigawatts of load from various other industrial sectors", two filings (K41, K50). FirstEnergy's West Virginia and Maryland panel names two states, so it has none (K40).
