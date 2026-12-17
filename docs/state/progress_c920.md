@@ -283,6 +283,15 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 - 02:27 to 02:45 UTC. Part BK (q1201 to q1220): questions committed before any table was opened; route 2 first (`count_csv_bk.py`, committed before route 1), then route 1 (`build_bk.py`): 618 figures, 0 differ; reprints 0 bad; held_public nothing new. Refused by name: q1205 (DUKES 5.7 has no battery line). Answered in part by name: q1201 (2025 not held), q1202 (buildings, not floor space), q1204 (wood not split from other renewables), q1214 (lithium 2024 and 2025 only). q1210 answered from a second table (EIA-923 places Berkeley Lab's plants in states). Round Y61 (nine readers, `batch61.md`, `preregistered_y61.md`, check_batch61 10 checks 0 differ; q1206 and q1208 dropped before the batch as repeats of dead q475 and q487, q1211 as a repeat of q392): valid (Thanksgiving 2/3, negative 0); none survives R0, none meets the trade rule, nothing kept (`round_y61.md`). Faults checked: Réunion's rise is a fuel switch to bioenergy; half of WAPA's fall is the Central Arizona Project's sales ending; the Plains' younger fleets explain part of their capacity factors. Lessons for Y62 written in the round file. Render gate: DATALOCK.
 
+### 17 December 2026, 02:47 to 03:12 UTC: Part BL and round Y62, two kept (Y60, Y61)
+
+- Part BL (q1221 to q1240): questions committed before any table was opened; route 2 (`count_csv_bl.py`) committed before route 1; 397 figures, 0 differ; reprints ok; held_public nothing new.
+- Refused by name: q1223 (no homes' use in ET 5.1), q1229 (no pellet tonnages), q1232 (bands' shares, not prices), q1233 (no coal tonnages).
+- Round Y62 (`round_y62.md`): valid (Thanksgiving 3 of 3, the negative control 0). T1 (q1228, what cut power in 2025) survives R0 and is kept for every reader as Y60; T4 (q1224, Virginia Electric & Power's sales to businesses, +45% on 2019) meets the trade rule and is kept as Y61.
+- Faults checked: the attack total rests on three reports of 14 and 15 October 2025 (690,000 of 832,003); DOE's names for the kinds of event changed since 2016, so 2016 is dropped; VEPCO's rise is not a move from industrial (which fell 1.24 TWh) and ran every year from 2020.
+- Specs: `build_specs_bl.py` (oe417_cause_bars, oe417_month_run, vepco_rise_bars, vepco_sales_run), 56 checks, 0 differ; q1224's and q1228's answer files carry the rows the charts draw (route 2 unchanged, 0 differ).
+- The render gate said DATALOCK (exit 5) at 02:59; no render.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
@@ -290,4 +299,5 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Specs of Y52 to Y54 (`build_specs_bh.py`) wait for the render gate with the rest.
 - Specs of Y55 and Y56 (`build_specs_bi.py`) wait for the render gate with the rest.
 - Specs of Y57 to Y59 (`build_specs_bj.py`) wait for the render gate with the rest.
-- Part BL (q1221 to q1240), questions before any table, then both routes and round Y62 (round Y61's lessons applied).
+- Specs of Y60 and Y61 (`build_specs_bl.py`) wait for the render gate with the rest.
+- Part BM (q1241 to q1260), questions before any table, then both routes and round Y63 (round Y62's lessons applied).

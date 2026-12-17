@@ -1,0 +1,143 @@
+{
+ "id": "oe417_cause_bars",
+ "kind": "bars",
+ "title": "American customers affected in the grid's emergency reports of 2025, by the kind of event",
+ "titleLines": 3,
+ "source": "Customers affected as each emergency report gives them, counted under the first kind of event the report lists; one event can be reported more than once. Source: DOE, Electric Emergency Incident and Disturbance Reports (Form OE-417), 2025, via ERW (doe_oe417_events).",
+ "rows": [
+  {
+   "label": "weather or natural disaster",
+   "value": 4.7349,
+   "display": "4.73",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "weather or natural disaster, 2025: 4,734,878 customers"
+  },
+  {
+   "label": "physical attack",
+   "value": 0.832,
+   "display": "0.83",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "physical attack, 2025: 832,003 customers"
+  },
+  {
+   "label": "a generator lost or failing",
+   "value": 0.1823,
+   "display": "0.18",
+   "tone": "mark",
+   "tick": true,
+   "name": "a generator lost or failing, 2025: 182,320 customers"
+  },
+  {
+   "label": "a substation failing",
+   "value": 0.1589,
+   "display": "0.16",
+   "tone": "mark",
+   "tick": true,
+   "name": "a substation failing, 2025: 158,895 customers"
+  },
+  {
+   "label": "unknown",
+   "value": 0.1423,
+   "display": "0.14",
+   "tone": "mark",
+   "tick": true,
+   "name": "unknown, 2025: 142,257 customers"
+  },
+  {
+   "label": "all other kinds",
+   "value": 0.1022,
+   "display": "0.10",
+   "tone": "mark",
+   "tick": true,
+   "name": "all other kinds, 2025: 102,234 customers"
+  }
+ ],
+ "holdRow": 1,
+ "yMax": 5,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 1,
+   "label": "1"
+  },
+  {
+   "v": 2,
+   "label": "2"
+  },
+  {
+   "v": 3,
+   "label": "3"
+  },
+  {
+   "v": 4,
+   "label": "4"
+  },
+  {
+   "v": 5,
+   "label": "5 million"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "million customers affected,"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "4.73 million, 77%"
+   ]
+  },
+  {
+   "i": 1,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "832,003"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1228",
+  "customers_2025": {
+   "weather_or_natural_disaster": 4734878.0,
+   "physical_attack": 832003.0,
+   "generator_loss_or_failure_not_due_to_fuel_supply_interruption_or_deficiency_or_transmission_failure": 182320.0,
+   "failure_at_high_voltage_substation_or_switchyard": 158895.0,
+   "unknown": 142257.0,
+   "threat_of_physical_attack": 50000.0,
+   "other": 36504.0,
+   "not_given": 15700.0,
+   "vandalism": 30.0
+  },
+  "reports_2025": 426
+ }
+}

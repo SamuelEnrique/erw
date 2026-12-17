@@ -1,5 +1,5 @@
 # Chain 920, q1221: How much did a gallon of propane cost America's homes in the week of 19 October 2026, against the same week of each year since 2012?
-# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T02:54:50Z
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T03:02:12Z
 # Careful: EIA's weekly heating fuel price survey, US residential propane (series W_EPLLPA_PRS_NUS_DPG), USD a gallon, taxes included as EIA collects them; the survey runs in the heating season only, from October, so each year's week is the October week nearest the 19th. Prices are not adjusted for inflation.
 # eia_heating_fuel_prices_weekly: Retrieved: 20261022T005142Z (UTC) by warehouse/connectors/eia_heating_fuel_prices.py; 0 requests of 13
 # eia_heating_fuel_prices_weekly: Source: eia:petroleum/pri/wfr U.S. Energy Information Administration, Heating Oil and Propane Update (API v2, route petroleum/pri/wfr), https://www.eia.gov/petroleum/heatingoilpropane/

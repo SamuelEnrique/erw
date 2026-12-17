@@ -1,5 +1,5 @@
 # Chain 920, q1236: How much electricity did Scotland send to the rest of the UK in 2025, against 2010?
-# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T02:54:50Z
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T03:02:12Z
 # Careful: DESNZ's electricity generation and supply in Scotland, Wales, Northern Ireland and England: electricity transferred from Scotland to England net of what came back, and to Northern Ireland, MWh (GWh times 1,000); Scotland's total consumption beside. 2025's figures are DESNZ's first.
 # desnz_uk_nations_electricity_annual: Retrieved: 20261025T115017Z (UTC) by warehouse/connectors/desnz_uk_nations_electricity.py; the workbook retrieved 2026-10-25T11:46:03Z; last modified 2026-09-28T13:31:54Z
 # desnz_uk_nations_electricity_annual: Source: desnz:electricity_generation_supply_nations_2026 Department for Energy Security and Net Zero, Electricity generation and supply in Scotland, Wales, Northern Ireland and England, 2004 to 2025: data tables (Energy Trends, September 2026)

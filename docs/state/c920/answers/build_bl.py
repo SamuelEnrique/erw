@@ -172,12 +172,17 @@ def main():
     T = "eia861m_utility_sales_monthly"
     parts = []
     for c_ in read(T, usecols=SER + ["node"], chunks=True):
-        parts.append(c_[(c_.variable == "commercial_sales") & c_.ts_utc.str[:4].isin(["2019", "2026"]) & (c_.ts_utc.str[5:7] <= "07")])
-    d = pd.concat(parts); d["u"] = d.entity.str.split(":").str[1]; d["y"] = d.ts_utc.str[:4]; d["value"] = d.value.astype(float)
+        parts.append(c_[(c_.variable == "commercial_sales") & (c_.ts_utc.str[5:7] <= "07")])
+    dall = pd.concat(parts); dall["u"] = dall.entity.str.split(":").str[1]; dall["y"] = dall.ts_utc.str[:4]; dall["value"] = dall.value.astype(float)
+    d = dall[dall.y.isin(["2019", "2026"])]
     s = d.groupby(["u", "y"]).value.sum().unstack().dropna(); nm = d.groupby("u").node.last()
+    sy = dall.groupby(["u", "y"]).value.sum()
     gain = dict(s["2026"] - s["2019"]); o = order(gain)
     rows = [row(T, f"eia861m:{u}:*", "commercial_sales", f"{y}-01-01T00:00:00Z", s.loc[u, y], f"{nm[u]}: commercial sales, January to July, all its states (MWh)", f"{u} {y}")
             for u in o[:5] for y in ("2019", "2026")]
+    yrs = sorted(dall.y.unique())
+    rows += [row(T, f"eia861m:{u}:*", "commercial_sales", f"{y}-01-01T00:00:00Z", sy[(u, y)], f"{nm[u]}: commercial sales, January to July, all its states (MWh)", f"{u} {y}")
+             for u in o[:5] for y in yrs if y not in ("2019", "2026") and (u, y) in sy.index]
     f = answer("q1224", "Which American utility's sales to businesses grew the most from January to July 2019 to the same months of 2026?", "", [], rows, [T],
                "Form EIA-861M, each sampled utility's commercial sales (EIA's commercial sector: businesses, offices, stores and the like, not factories), MWh, summed over its "
                "states and over January to July; utilities in the sample in both years. EIA's 2026 months are early figures. The table does not say who the new customers are.")
@@ -186,6 +191,9 @@ def main():
         set_("q1224", f, f"rank{i + 1}_mwh_2026", float(s.loc[u, "2026"])); set_("q1224", f, f"rank{i + 1}_gain_mwh", gain[u]); set_("q1224", f, f"rank{i + 1}_gain_pct", pc(s.loc[u, "2026"], s.loc[u, "2019"]))
     set_("q1224", f, "utilities_both", len(s)); set_("q1224", f, "top_fall", o[-1]); set_("q1224", f, "top_fall_mwh", gain[o[-1]])
     set_("q1224", f, "all_2019", float(s["2019"].sum())); set_("q1224", f, "all_2026", float(s["2026"].sum()))
+    for y in yrs:
+        if (o[0], y) in sy.index:
+            set_("q1224", f, f"rank1_mwh_{y}", float(sy[(o[0], y)]))
     A["q1224"]["sentence"] = (f"Virginia Electric & Power sold {s.loc[o[0], '2026'] / 1e6:.1f} TWh to businesses from January to July 2026, "
                               f"{gain[o[0]] / 1e6:.1f} TWh ({f['rank1_gain_pct']:.0f}%) more than in the same months of 2019: the largest rise of {len(s)} utilities. Next came Arizona "
                               f"Public Service ({gain[o[1]] / 1e6:.1f} TWh more, {f['rank2_gain_pct']:.0f}%) and Florida Power & Light ({gain[o[2]] / 1e6:.1f} TWh, "
@@ -255,7 +263,7 @@ def main():
 
     # ---------------- q1228
     T = "doe_oe417_events"
-    d = read(T, usecols=["event_date", "event_type", "x_customers_affected"]); d["y"] = d.event_date.astype(str).str[:4]; d = d[d.y.isin(["2016", "2025"])].copy()
+    d = read(T, usecols=["event_id", "event_date", "event_type", "x_customers_affected", "x_area_affected", "x_alert_criteria"]); d["y"] = d.event_date.astype(str).str[:4]; d = d[d.y.isin(["2016", "2025"])].copy()
     d["c"] = num(d.x_customers_affected).fillna(0)
     rows = []
     f = answer("q1228", "Which kind of event cut power to the most American customers in 2025, against 2016?", "", [], rows, [T],
@@ -268,6 +276,22 @@ def main():
             set_("q1228", f, f"rank{i + 1}_{y}", t); set_("q1228", f, f"rank{i + 1}_customers_{y}", float(s[t]))
             rows.append(row(T, f"oe417:{y}:{t}", "customers_affected", f"{y}-01-01T00:00:00Z", s[t], f"customers affected, reports of {y} whose first type is {t}", f"{y} {t}"))
         set_("q1228", f, f"top_share_{y}", float(100 * s[o[0]] / s.sum()))
+        for t in o[3:]:
+            set_("q1228", f, f"customers_{y}_{t}", float(s[t]))
+            rows.append(row(T, f"oe417:{y}:{t}", "customers_affected", f"{y}-01-01T00:00:00Z", s[t], f"customers affected, reports of {y} whose first type is {t}", f"{y} {t}"))
+    x = d[(d.y == "2025") & (d.c != 0)].copy(); x["m"] = x.event_date.astype(str).str[:7]
+    for t in ("weather_or_natural_disaster", "physical_attack"):
+        mm = x[x.event_type == t].groupby("m").c.sum()
+        for m in [f"2025-{k:02d}" for k in range(1, 13)]:
+            v_ = float(mm.get(m, 0.0))
+            set_("q1228", f, f"month_{t}_{m}", v_)
+            rows.append(row(T, f"oe417:2025:{t}", "customers_affected_month", f"{m}-01T00:00:00Z", v_, f"customers affected a month, reports of 2025 whose first type is {t} (0: none)", f"{t} {m}"))
+    pa = x[x.event_type == "physical_attack"].sort_values(["c", "event_date"], ascending=[False, True])
+    for r in pa.itertuples():
+        rows.append(row(T, f"oe417:{r.event_id}", "customers_affected_report", f"{str(r.event_date)[:10]}T00:00:00Z", r.c,
+                        f"a 2025 report whose first type is physical_attack: {r.x_area_affected}; DOE's criterion: {r.x_alert_criteria}", str(r.event_date)[:10]))
+    set_("q1228", f, "attack_reports_with_customers_2025", len(pa)); set_("q1228", f, "attack_top3_2025", float(pa.c.iloc[:3].sum()))
+    set_("q1228", f, "attack_reports_2025", int((d[d.y == "2025"].event_type == "physical_attack").sum()))
     A["q1228"]["sentence"] = (f"Weather and natural disasters cut power to the most American customers in 2025 in DOE's emergency reports: {f['rank1_customers_2025'] / 1e6:.2f} million, "
                               f"{f['top_share_2025']:.0f}% of the {f['customers_all_2025'] / 1e6:.2f} million in all {f['reports_2025']} reports. Physical attacks came second "
                               f"({f['rank2_customers_2025'] / 1e3:,.0f} thousand). In 2016 severe weather came first too, with {f['rank1_customers_2016'] / 1e6:.2f} million, "

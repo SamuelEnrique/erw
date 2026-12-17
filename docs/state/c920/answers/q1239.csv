@@ -1,5 +1,5 @@
 # Chain 920, q1239: How much of the Netherlands' electricity came from natural gas from January to July 2026, against the same months of 2016?
-# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T02:54:50Z
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T03:02:12Z
 # Careful: Statistics Netherlands (CBS) table 84575NED, the electricity balance: net production from natural gas over all net production, MWh, January to July. 2026's months are provisional. Electricity made in the Netherlands, not imported.
 # cbs_netherlands_electricity_monthly: Retrieved: 20261024T025350Z (UTC) by warehouse/connectors/cbs_electricity.py; the zip retrieved 2026-10-24T02:51:52Z
 # cbs_netherlands_electricity_monthly: Source: cbs:84575NED Statistics Netherlands (CBS), table 84575NED, https://dataportal.cbs.nl/detail/CBS/84575NED

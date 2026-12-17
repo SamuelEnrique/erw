@@ -1,5 +1,5 @@
 # Chain 920, q1227: What was the oldest generator America retired in 2025, and how many years had it run?
-# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T02:54:50Z
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T03:02:12Z
 # Careful: EIA-860M (August 2026 vintage), generators retired, by the month EIA gives as the retirement date; the oldest by the year it entered service (then the month). Years run are the retirement year less the first year of service; the table does not say whether a unit ran every year.
 # eia860m_retired_generators_all: Retrieved: 20261006T095425Z (UTC) by warehouse/connectors/eia860m_retired_all.py
 # eia860m_retired_generators_all: Source: eia:860m:retired EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Retired, Retired_PR (Inventory of Retired Generators as of August 2026; Inventory of Retired Generators as of August 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx

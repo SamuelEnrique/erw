@@ -1,5 +1,5 @@
 # Chain 920, q1237: Which part of Britain made the most electricity from the sun in 2025, against 2015?
-# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T02:54:50Z
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T03:02:12Z
 # Careful: DESNZ's regional renewable statistics, solar photovoltaic generation by region (England's nine regions, Scotland, Wales and Northern Ireland; the UK includes Northern Ireland), MWh (GWh times 1,000). 2025 is DESNZ's first figure.
 # desnz_regional_renewables_annual: Retrieved: 20261025T120249Z (UTC) by warehouse/connectors/desnz_regional_renewables.py; the workbook retrieved 2026-10-25T12:00:30Z; last modified 2026-09-28T13:43:18Z
 # desnz_regional_renewables_annual: Source: desnz:regional_renewable_generation_2003_2025 Department for Energy Security and Net Zero, Regional Renewable Statistics: Regional generation GWh 2003-2025

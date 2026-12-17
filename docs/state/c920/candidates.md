@@ -3515,3 +3515,81 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y61.md`. The round is 
   - q1206 and q1208 (repeats of dead q475 and q487), q1211 (q392, failed);
   - q1201, q1202 (answered in part), q1205 (refused);
   - q1207, q1212, q1213, q1217 and q1219 (weak).
+
+## Part BL: the 20 answers (q1221 to q1240)
+
+- **Answers:** questions in `questions_bl.md`, written before any table was opened; each names its span. Four groups: winter, the holidays and the home; plants, outages and fuel; data, money and trade; abroad. Answers in `answers/q1221` to `q1240` (CSV, Python, Stata), `answersBL.json`.
+- **Route 2:** `count_csv_bl.py`, written and committed before route 1's code: 397 figures, 0 differ.
+- **Refused by name:**
+  - q1223: Energy Trends table 5.1 holds electricity generated and supplied by fuel, not homes' use.
+  - q1229: the pellet table takes prices, plants and employees, not EIA's tonnages.
+  - q1232: the bands table holds each band's share of consumption, not prices.
+  - q1233: the coal trade table takes prices by country, not tonnages.
+- **Scored for round Y62:** q1228, q1240, q1224, q1236, q1239, q1227, q1230, q1222 and q1225.
+- **Repeats, not sent:** q1234 (Canada's electricity sold to the US: Y20, q684, kept; q1077 in round Y54), q1221 (propane in October: q90 and Y52, kept; October called stale) and q1235 (Canada's wind: q574).
+
+## Round Y62: one kept for every reader, one for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y62.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- T1 (what cut power in 2025) survives R0: every reader of every draw stopped, and one passed it on.
+- T4 (Virginia Electric & Power's sales to businesses) meets the trade rule: every professional stopped in all three draws, and six passed it on.
+- Each is kept after the faults the readers named were checked:
+  - T1's attack figure rests on three reports of 14 and 15 October 2025 (690,000 of 832,003 customers); the kept finding names them, says "affected", and drops 2016, whose weather was split across three of DOE's names.
+  - T4 names no customer: the table gives sectors only. Its industrial sales fell 1.24 TWh, so the rise is not a move between sectors, and its commercial sales rose every year from 2020.
+
+### Y60 (q1228): what cut power in 2025
+
+- **The one sentence:** Weather was behind three of every four American customers counted in the grid's emergency reports of 2025; attacks on the grid came second.
+- **The one number:** 77%: 4.73 million of the 6.15 million customers affected in DOE's 426 emergency reports of 2025.
+- **The numbers:**
+  - By the first kind of event each report lists, 2025: weather or natural disaster 4,734,878 customers; physical attack 832,003; a generator lost or failing 182,320; a substation failing 158,895; unknown 142,257; all other kinds 102,234.
+  - The physical attacks: 57 reports, 10 of them giving customers; three reports of 14 and 15 October gave 690,000 (El Paso County, Colorado, 280,000; Pima County, Arizona, 250,000; Creek County, Oklahoma, 160,000), and one of 19 November (Oregon and Utah) 123,408.
+  - Weather by month, 2025: the most in March (0.91 million), then July (0.80 million) and December (0.62 million).
+- **What the readers got right:**
+  - The attack figure rests on a few reports; it is named report by report.
+  - Reports a year changed (141 in 2016, 622 in 2024, 426 in 2025), and so did DOE's names for the kinds of event: 2016 is left out.
+  - One event can be reported more than once.
+- **Why now:** winter storms are the season's outages, and December 2025's weather reports alone counted 0.62 million customers; the year's figures are complete.
+- **Source line:** "Source: DOE, Electric Emergency Incident and Disturbance Reports (Form OE-417), 2025: customers affected as each report gives them, counted under the first kind of event the report lists; one event can be reported more than once, via ERW (doe_oe417_events)."
+- **Be careful about:**
+  - "Affected", not "lost power": one of the three October reports was filed under DOE's criterion of an attack that could potentially affect the grid.
+  - The customers are the reports' own figures; the table gives no duration.
+  - No cause or culprit beyond DOE's kind of event.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bl.py`):
+  - `oe417_cause_bars`: customers affected in 2025 by the kind of event, the two largest marked; the axis from 0.
+  - `oe417_month_run`: customers affected each month of 2025, weather against physical attacks; October's three reports marked.
+  - No map: a report's area is free text, often several states.
+
+### Y61 (q1224): the utility whose sales to businesses grew most
+
+- **The one sentence:** Virginia Electric & Power sold 45% more electricity to businesses in the first seven months of 2026 than in the same months of 2019, the largest rise of any utility in EIA's monthly sample.
+- **The one number:** +11.7 TWh, +45% (37.9 TWh from January to July 2026, against 26.2 TWh in 2019).
+- **The numbers:**
+  - The largest rises, January to July 2026 against 2019: Virginia Electric & Power +11.7 TWh (45%); Arizona Public Service +4.3 TWh (62%); Florida Power & Light +3.8 TWh (14%); PacifiCorp +3.5 TWh (33%); Omaha Public Power District +3.4 TWh (158%).
+  - Virginia Electric & Power, January to July (TWh): 2017 24.6, 2018 25.3, 2019 26.2, 2020 25.2, 2021 26.1, 2022 28.7, 2023 30.6, 2024 32.8, 2025 34.9, 2026 37.9; a rise every year from 2020.
+  - All 346 utilities held both years: 511.8 TWh against 468.1 (+9.3%).
+- **What the readers got right:**
+  - The post never says what the new customers are, and the table cannot: it gives sectors only. The finding names none.
+  - EIA's monthly sample is not every utility; the rank is among the 346 held both years.
+- **Why now:** the first seven months of 2026 are the newest held, and the rise has run every year since 2020.
+- **Source line:** "Source: EIA, Form EIA-861M, commercial sales (businesses, offices, stores; not factories) of each utility in EIA's monthly sample, January to July, summed over its states; 2026's months are early figures, via ERW (eia861m_utility_sales_monthly)."
+- **Be careful about:**
+  - Commercial is EIA's sector, not every business: factories are industrial.
+  - Virginia Electric & Power also sells in North Carolina (0.57 TWh of the 37.9).
+  - No customer, data centre or other, is named: the table holds none.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bl.py`):
+  - `vepco_rise_bars`: the five largest rises in TWh, Virginia Electric & Power marked; the axis from 0.
+  - `vepco_sales_run`: Virginia Electric & Power's January to July sales to businesses, 2017 to 2026; 2019 and 2026 marked.
+  - No map: a utility is not a place.
+
+### Dead in Part BL
+
+- **Failed the panel:**
+  - q1240, q1236 and q1222 (no stop, or the outsider only lost; called old news, flat since 2020, or a 2 a.m. share);
+  - q1239 and q1230 (engineers only; "where did the extra go", "a wet hydro base year");
+  - q1227 (R4 in every draw, no investor; trivia);
+  - q1225 (August against December called the season).
+- **Not sent to the panel:**
+  - q1234, q1221 and q1235 (repeats);
+  - q1223, q1229, q1232 and q1233 (refused);
+  - q1226, q1231, q1237 and q1238 (weak).

@@ -1,5 +1,5 @@
 # Chain 920, q1231: Which state had the most very large new loads, such as data centres, made public from May 2024 to September 2026, and how many megawatts did they ask for?
-# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T02:54:50Z
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T03:02:12Z
 # Careful: The ERW's public large-load statements: one row a megawatt figure a public document states (utilities', grid operators' and regulators' filings, SEC filings), May 2024 to September 2026, by the state the row names; rows naming several states apart. A statement is often a queue or a forecast, not one load; the same load can be stated by more than one entity, so each entity's largest figure is summed, and that sum is what was asked of grids, not what will be built.
 # large_load_public: Retrieved: 20261014T094252Z (UTC) by warehouse/derived/large_load_public.py; no request to anyone
 # large_load_public: Source: erw:large_load_public ERW derived table, docs/methods/large_load_public.md, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/large_load_public.md; each row's source_url is the regulator's, the SEC's or the publisher's own copy of the document
