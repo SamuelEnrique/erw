@@ -75,7 +75,7 @@ with the SEC connector's contact string to read.
    February 2025 (2.9 GW)", "11,130 MW vs. 6,115 MW", "up from 6+ GW").
    A figure with no word of its own that follows a taken figure in the same sentence ("with a pathway to expand to
    500 MW by 2032") is taken with it. Every figure not taken is
-   listed with the reason (`not_taken.csv`).
+   listed with the reason (`not_taken.csv`), a figure left out because it is another reader's included (since mend 139).
 3. **The figure.** `mw` is the figure as written (in digits, or a number word up to twelve: "two gigawatts"), GW
    times 1,000; the figure and unit as written are kept, and words
    such as "approximately", "over", "up to" and "~" in `x_qualifier`, also when "another" or "an additional" stands

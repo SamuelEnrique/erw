@@ -11,14 +11,21 @@ for f in glob.glob(os.path.join(HERE, "..", "c925", "extract", "*.jsonl")):
         rec = json.loads(ln)
         sent.setdefault(hashlib.sha1(rec["sentence"].encode("utf-8")).hexdigest(), rec)
 why = {}
+
+
+def norm(f):  # C940-379: "17+ GW" and "2.6GW" are listed as "17 GW" and "2.6 GW" (the "+" in x_qualifier)
+    return re.sub(r"[\s+]", "", f).lower()
+
+
 for r in csv.DictReader(ln for ln in open(os.path.join(t, "not_taken.csv"), encoding="utf-8") if not ln.startswith("#")):
     why.setdefault((r["doc_url"], r["figure"]), set()).add(r["why"][:70])
+    why.setdefault((r["doc_url"], norm(r["figure"])), set()).add(r["why"][:70])
 FIG = re.compile(r"(?<![\w.,$])[\d][\d.,]*\+?\s*(?:GW|MW|gigawatts?|megawatts?|GWs|MWs)\b|\b(?:one|two|three|four|five|six|seven|eight|nine|ten)\s+(?:gigawatts?|megawatts?|GWs?|MWs?)\b", re.I)
 for d in csv.DictReader(open(os.path.join(eye, "dropped_60_sample.csv"), encoding="utf-8")):
     rec = sent.get(d["sha1"], {}); s = re.sub(r"\s+", " ", rec.get("sentence", ""))
     figs = [m.group(0) for m in FIG.finditer(s)]
     print(f"D{d['n']} {d['slug']} {d['filed']} {rec.get('form')} figs={figs[:8]}")
     for f in dict.fromkeys(figs[:8]):
-        print("    ", f, "->", "; ".join(sorted(why.get((d["doc_url"], f), {"(no reason recorded)"}))))
+        print("    ", f, "->", "; ".join(sorted(why.get((d["doc_url"], f)) or why.get((d["doc_url"], norm(f)), {"(no reason recorded)"}))))
     m = FIG.search(s); j = m.start() if m else 0
     print("   W:", s[max(0, j - 220):j + 200])

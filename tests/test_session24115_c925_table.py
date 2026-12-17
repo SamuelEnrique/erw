@@ -118,6 +118,38 @@ class TestTable(unittest.TestCase):
         self.assertEqual((c["mge"]["documents_read"], c["mge"]["documents_failed"]), ("1", "1"))
         self.assertEqual(c["ppl"]["documents_failed"], "0")
 
+    def test_left_out_for_chain_900_is_listed(self):
+        # session 26023 (mend 139, C940-379): a generic row left out because the figure is chain 900's (an Exelon deck figure its
+        # reader takes, a PG&E deck figure its table gives, a PG&E deck its table does not read) is listed in not_taken.csv with
+        # that reason; it had been left out with none (8 PG&E deck figures of 5 decks, and chain 900's taken figures)
+        exc = "https://www.sec.gov/Archives/edgar/data/1109357/000110935724000050/exc-20240221ex992.htm"  # 6 GW in chain 900's table
+        other = "https://example.invalid/pcg-q1earningspresentation.htm"  # a PG&E deck chain 900's table does not read
+        read_deck = "https://example.invalid/pcg-earningspresentation.htm"
+        with open(os.path.join(self.ext, "manifest.csv"), "a", newline="", encoding="utf-8") as f:
+            f.write(f"exelon,8-K,earnings,0000000000-99-000005,2099-08-05,2099-08-05,{exc},200,1,e,,1,1\n")
+            f.write(f"pge,8-K,earnings,0000000000-99-000006,2099-08-06,2099-08-06,{other},200,1,o,,1,1\n")
+        with open(os.path.join(self.ext, "exelon.jsonl"), "w", encoding="utf-8") as f:
+            f.write(json.dumps(dict(slug="exelon", form="8-K", accession="0000000000-99-000005", filed="2099-08-05", period="2099-08-05",
+                                    doc_url=exc, context="", sentence="Data center pipeline of 6 GW in advanced stages.")) + "\n")
+        with open(os.path.join(self.ext, "pge.jsonl"), "a", encoding="utf-8") as f:
+            for url, acc, s in ((other, "0000000000-99-000006", "Data center pipeline of 5.5 GW in applications."),
+                                (read_deck, "0000000000-99-000003", "Data center pipeline of 3.88 GW in applications.")):
+                f.write(json.dumps(dict(slug="pge", form="8-K", accession=acc, filed="2099-08-06", period="2099-08-06",
+                                        doc_url=url, context="", sentence=s)) + "\n")
+        t, cov, nt = self.run_main("--pge", self.pge)
+        why = {(r["doc_url"], r["figure"]): r["why"] for r in nt}
+        self.assertEqual(why.get((exc, "6 GW")), "a figure chain 900's reader of this deck takes (its row)")
+        self.assertEqual(why.get((other, "5.5 GW")), "a PG&E deck chain 900's table does not read")
+        self.assertEqual(why.get((read_deck, "3.88 GW")), "a PG&E deck figure chain 900's table gives, or one continuing the figure before it")
+        # the rows themselves are as before: none of the three is a generic row, and the 10 GW the table does not give stays one
+        gen = [(r["source_url"], r["mw"]) for r in t if r["x_reader"].startswith("runs/c925/large_load_rows.py")]
+        self.assertNotIn((exc, "6000"), gen)
+        self.assertNotIn((other, "5500"), gen)
+        self.assertNotIn((read_deck, "3880"), gen)
+        self.assertIn((read_deck, "10000"), gen)
+        # once a document and figure
+        self.assertEqual(sum(1 for r in nt if (r["doc_url"], r["figure"]) == (other, "5.5 GW")), 1)
+
     def test_without_pge_table(self):
         t, cov, nt = self.run_main("--pge", os.path.join(self.tmp, "absent.csv"))
         pg = [r for r in t if r["x_slug"] == "pge"]

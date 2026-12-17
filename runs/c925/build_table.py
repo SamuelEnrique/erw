@@ -192,6 +192,15 @@ def pge_generic_kept(x, pge900):
             and not x["x_measure_words"].startswith("(continues the figure before it)"))
 
 
+def not_taken_900(skipped, x, why):
+    """session 26023 (mend 139, C940-379): a generic row left out because the figure is chain 900's readers' (or a PG&E
+    deck's) is listed in not_taken.csv with that reason, once a document and figure; it had been left out with none."""
+    d = dict(slug=x["x_slug"], filed=x["event_date"], doc_url=x["source_url"],
+             figure=f"{x['x_value_as_written']} {x['x_unit_as_written']}", why=why)
+    if d not in skipped:
+        skipped.append(d)
+
+
 def staged_copy(x):
     """session 26023 (mend 120): the stage a generic row dropped for chain 900's copy offers it: its status and stage
     words when the stage word is in the figure's own measure words, else None."""
@@ -370,12 +379,16 @@ def main():
             if x["x_slug"] != "northwestern" and (x["source_url"], float(x["mw"])) in taken900 and staged_copy(x):
                 staged900.setdefault((x["source_url"], float(x["mw"])), set()).add(staged_copy(x))  # mend 120
             if x["x_slug"] == "northwestern" or (x["source_url"], float(x["mw"])) in taken900:
+                not_taken_900(skipped, x, "NorthWestern's releases are chain 900's reader's" if x["x_slug"] == "northwestern"
+                              else "a figure chain 900's reader of this deck takes (its row)")  # mend 139
                 continue  # session 24117: the figures chain 900's readers took are theirs
             note_900 = " (a figure of a deck chain 900's reader read but did not take)"
         else:
             note_900 = ""
         if x["x_slug"] == "pge" and os.path.exists(pge_path) and re.search(r"presentation", x["source_url"], re.I):
             if not pge_generic_kept(x, pge900):
+                not_taken_900(skipped, x, ("a PG&E deck figure chain 900's table gives, or one continuing the figure before it"
+                                           if x["source_url"] in pge900 else "a PG&E deck chain 900's table does not read"))  # mend 139
                 continue  # PG&E's slides are chain 900's table's
             note_900 = " (a figure of a PG&E deck that chain 900's table does not give)"  # mend 119
         x["x_reader"] = "runs/c925/large_load_rows.py" + (" over " + note if note else "") + note_900
