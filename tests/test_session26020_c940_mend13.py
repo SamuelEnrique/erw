@@ -677,5 +677,19 @@ class TestMendSixtyNine(unittest.TestCase):  # session 26023, eye read 25 K18 (m
         self.assertFalse(R.load_kind("Non-Data Center 120 ", " GW", "", "").startswith("data centers"))
 
 
+class TestMendSeventy(unittest.TestCase):  # session 26023, eye read 26 K13
+    def test_a_date_right_before_the_figure(self):  # FirstEnergy's Ohio slide of 8 November 2024
+        r, _ = read(find("firstenergy", "Projected data center growth through 2033 of +4,000MW", filed="2024-11-08"))
+        self.assertEqual(r["4,000"]["x_service_date_words"], "through 2033")
+        self.assertEqual(r["4,000"]["x_service_year"], "2033")
+
+
+class TestMendSeventyOne(unittest.TestCase):  # session 26023, eye read 26 K39
+    def test_an_increase_is_not_load(self):  # FirstEnergy's slide of 28 July 2026
+        r, skipped = read(find("firstenergy", "WV Data Center demand(1) increased 137%, or 2.5 GW", filed="2026-07-28"))
+        self.assertNotIn("2.5", r)
+        self.assertTrue(skipped.get("2.5 GW", "").startswith("not load: a change"))
+
+
 if __name__ == "__main__":
     unittest.main()

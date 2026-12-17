@@ -694,6 +694,8 @@ def rows_of(rec, ops, ul, par):
             ok, why = False, "not load: a plant's ownership share"  # session 26023 (mend 58): Colstrip's 222 MW and 370 MW
         if ok and re.match(r"\s*EV Load\b", s[m.end():]):  # session 26023 (mend 65): Edison's "+5.6 GW EV Load Non-EV Load"
             ok, why = False, "not load: a system load forecast (EV and non-EV load)"
+        if ok and re.search(r"\b(?:increased|grew|rose|up)\b[^.;]{0,20}?\d+(?:\.\d+)?\s?%,?\s*or\s*[~+]?\s*$", s[max(0, m.start() - 60):m.start()], re.I):
+            ok, why = False, "not load: a change ('increased N%, or' the figure)"  # session 26023 (mend 71)
         if not ok and why == "no load word beside the figure" and ADD_BEFORE.search(before) and \
                 not NOT_LOAD.search(" ".join(re.findall(r"[A-Za-z&'-]+", after)[:6])) and \
                 (textutil.KEY.search(s) or textutil.KEY.search(ctx)):
@@ -839,6 +841,10 @@ def rows_of(rec, ops, ul, par):
             yf = YEARF.search(after)
             if yf and yf.start() < 40 and not BULLET_SYM.search(after, 0, yf.start()):
                 date_words, year = yf.group(0), yf.group(1)
+        if not date_words:  # session 26023 (mend 70): "growth through 2033 of +4,000MW"
+            pd = re.search(r"\b((?:by|through)\s+((?:19|20)\d\d))\s+of\s*[+~]?\s*$", before[-40:], re.I)
+            if pd:
+                date_words, year = pd.group(1), pd.group(2)
         utility, ub, state, sb, grid, gb = place(s, ctx, a, slug, ops, ul)
         at_other = ""  # session 26023 (mend 49): "8 GW of large load at FPL" in Dominion's slides
         mo = re.match(r"\s*(?:[\w-]+\s+){0,5}?at ([A-Z][\w&.-]+(?: [A-Z][\w&.-]+){0,3})", s[b:b + 80])

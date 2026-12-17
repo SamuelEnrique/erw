@@ -1,7 +1,7 @@
 # Chain 940: every figure of docs/reviews/review-2026-12-17-large-load.md, counted again from CSV files by runs/c940/review_counts.py; 'how' names the file and the count.
 figure,value,how
-table rows,997,rows of runs/c940/table69/large_load_utility_filings.csv
-"table rows, status asked",366,by status
+table rows,996,rows of runs/c940/table71/large_load_utility_filings.csv
+"table rows, status asked",365,by status
 "table rows, status in study",45,by status
 "table rows, status under agreement",362,by status
 "table rows, status in service",24,by status
@@ -10,17 +10,17 @@ table rows,997,rows of runs/c940/table69/large_load_utility_filings.csv
 utilities named in rows with a figure,57,distinct parties of rows whose status is not 'none named'
 parents with rows,32,distinct x_slug of those rows
 rows filed 2022 or 2023,30,event_date's year
-rows filed 2024 to 2026,948,event_date's year
-rows of the generic reader,776,x_reader starts with runs/c925/large_load_rows.py
-rows found again: yes,977,x_found_again == yes
-generic reader's rows found again in the kept text,757,runs/c940/table69.verify.out (verify_rows.py)
-generic reader's rows not found again,0,runs/c940/table69.verify.out (verify_rows.py)
+rows filed 2024 to 2026,947,event_date's year
+rows of the generic reader,775,x_reader starts with runs/c925/large_load_rows.py
+rows found again: yes,976,x_found_again == yes
+generic reader's rows found again in the kept text,756,runs/c940/table71.verify.out (verify_rows.py)
+generic reader's rows not found again,0,runs/c940/table71.verify.out (verify_rows.py)
 "parents, coverage state none named",19,coverage.csv by state
 "parents, coverage state not read",1,coverage.csv by state
 "parents, coverage state rows",32,coverage.csv by state
 parents with quarters listed and not read,0,coverage.csv periodic_periods_not_read not empty
 documents read,3910,"coverage.csv documents_read, added over parents (a count of documents)"
-figures not taken,1646,rows of not_taken.csv
+figures not taken,1647,rows of not_taken.csv
 Duke Energy Corp: asked,none,no row of the company's own of this stage
 Duke Energy Corp: in study,none,no row of the company's own of this stage
 Duke Energy Corp: under agreement,"7600 MW, filed 2026-05-05, Duke Energy Corp",the latest filing's largest single figure of this stage; https://www.sec.gov/Archives/edgar/data/1326160/000132616026000022/er-20260331xearningsreleas.htm
@@ -63,6 +63,8 @@ eye24: kept rows right,57 of 60,"runs/c940/eye24/kept_60.csv, verdict == right, 
 eye24: dropped sentences right,60 of 60,"runs/c940/eye24/dropped_60.csv, verdict == right, of those judged"
 eye25: kept rows right,59 of 60,"runs/c940/eye25/kept_60.csv, verdict == right, of those judged"
 eye25: dropped sentences right,60 of 60,"runs/c940/eye25/dropped_60.csv, verdict == right, of those judged"
+eye26: kept rows right,57 of 60,"runs/c940/eye26/kept_60.csv, verdict == right, of those judged"
+eye26: dropped sentences right,60 of 60,"runs/c940/eye26/dropped_60.csv, verdict == right, of those judged"
 eye3: kept rows right,36 of 60,"runs/c940/eye3/kept_60.csv, verdict == right, of those judged"
 eye3: dropped sentences right,56 of 60,"runs/c940/eye3/dropped_60.csv, verdict == right, of those judged"
 eye4: kept rows right,27 of 60,"runs/c940/eye4/kept_60.csv, verdict == right, of those judged"
@@ -125,7 +127,7 @@ Part F: checks,246,rows of docs/state/c940/part_f_check_sheet.csv
 "rows of Exelon's 'high probability load', status not stated",6,"the table, those words in measure, stage or text"
 AEP's Piketon campus figure 10400 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
 AEP's Piketon campus figure 800 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
-rounds of mends to the reader (mend_reader.py is round 1),69,"runs/c940/mend_reader*.py, a letter suffix the same round"
+rounds of mends to the reader (mend_reader.py is round 1),71,"runs/c940/mend_reader*.py, a letter suffix the same round"
 rounds of mends before table11,12,rounds 1 to 12
 rounds of mends not kept (the reader restored),6,"rounds 47, 54, 61, 62, 63, 68: a docstring line begins NOT KEPT"
 Part D: Southern's under agreement by quarter filed,2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000,docs/state/c940/part_d_by_quarter.csv
@@ -186,6 +188,8 @@ mend 65: rows of table64 not in table65,6,"runs/c940/table64 and table65 (not in
 mend 66: rows of table65 not in table66,0,"runs/c940/table65 and table66 (not in git), rows by parent, date, MW, status and measure words"
 mend 67: rows of table66 not in table67,0,"runs/c940/table66 and table67 (not in git), rows by parent, date, MW, status and measure words"
 mend 69: rows of table67 not in table69 (mend 68 not kept),0,"runs/c940/table67 and table69 (not in git), rows by parent, date, MW, status and measure words"
+mend 70: rows of table69 not in table70,0,"runs/c940/table69 and table70 (not in git), rows by parent, date, MW, status and measure words"
+mend 71: rows of table70 not in table71,1,"runs/c940/table70 and table71 (not in git), rows by parent, date, MW, status and measure words"
 rows of chain 900's readers whose first id repeats (the validator's block),8,"the id rule before session 26019, recomputed"
 coverage state of Central Hudson Gas & Electric Corp,none named,coverage.csv
 coverage state of El Paso Electric Co,not read,coverage.csv
@@ -244,4 +248,6 @@ tests of mend 65,1,"tests/test_session26020_c940_mend13.py, class TestMendSixtyF
 tests of mend 66,1,"tests/test_session26020_c940_mend13.py, class TestMendSixtySix"
 tests of mend 67,2,"tests/test_session26020_c940_mend13.py, class TestMendSixtySeven"
 tests of mend 69 (mend 68 not kept),2,"tests/test_session26020_c940_mend13.py, class TestMendSixtyNine"
-tests passed (chain 925's and 940's),209,runs/c940/tests_final.out
+tests of mend 70,1,"tests/test_session26020_c940_mend13.py, class TestMendSeventy"
+tests of mend 71,1,"tests/test_session26020_c940_mend13.py, class TestMendSeventyOne"
+tests passed (chain 925's and 940's),211,runs/c940/tests_final.out

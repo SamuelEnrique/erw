@@ -1,8 +1,8 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 997 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 978 figures: asked 366, in study 45, under agreement 362, in service 24, not stated 181; and 19 "none named".
-   - Written internal under the data lock at 13:40 UTC. Validator PASS. All 757 of the generic reader's rows found again in the filing's text.
+1. **Rows:** 996 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
+   - 977 figures: asked 365, in study 45, under agreement 362, in service 24, not stated 181; and 19 "none named".
+   - Written internal under the data lock at 13:43 UTC. Validator PASS. All 756 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -33,6 +33,17 @@
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 13:43 UTC
+
+- **C940-103, eye read 26 (a draw of all of table69, seed 94026) and mends 70 and 71** (table71 written at 13:43 UTC; 996 rows; 211 tests pass; `runs/c940/eye26/`):
+  - Kept rows: 57 of 60 right.
+    - K13 not right, mended: FirstEnergy's "Projected data center growth through 2033 of +4,000MW" (8 November 2024) had no date.
+    - K39 not right, mended: FirstEnergy's "WV Data Center demand increased 137%, or 2.5 GW, since 1Q26" (28 July 2026) is an increase, not load.
+    - K5 not right, a Known limits kind: NextEra's 130+ GW data center opportunity is named to FPL, the company its footnote names first. A row of the same figure is named to NextEra.
+  - Dropped sentences: 60 of 60 right.
+  - Mend 70: "by" or "through" and a year, then "of", right before a figure is its date when none follows. Two rows: FirstEnergy's Ohio and WV/MD slides, "through 2033".
+  - Mend 71: a figure right after "increased (grew, rose) N%, or" is a change and is left out. One row: the 2.5 GW above. Nothing else moved.
 
 ## 13:40 UTC
 
@@ -853,7 +864,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 209 now, with mends 15 to 69; mends 47, 54, 61 to 63 and 68 were not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 211 now, with mends 15 to 71; mends 47, 54, 61 to 63 and 68 were not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).

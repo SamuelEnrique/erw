@@ -1,5 +1,5 @@
-                                     997  table rows
-                                     366  table rows, status asked
+                                     996  table rows
+                                     365  table rows, status asked
                                       45  table rows, status in study
                                      362  table rows, status under agreement
                                       24  table rows, status in service
@@ -8,17 +8,17 @@
                                       57  utilities named in rows with a figure
                                       32  parents with rows
                                       30  rows filed 2022 or 2023
-                                     948  rows filed 2024 to 2026
-                                     776  rows of the generic reader
-                                     977  rows found again: yes
-                                     757  generic reader's rows found again in the kept text
+                                     947  rows filed 2024 to 2026
+                                     775  rows of the generic reader
+                                     976  rows found again: yes
+                                     756  generic reader's rows found again in the kept text
                                        0  generic reader's rows not found again
                                       19  parents, coverage state none named
                                        1  parents, coverage state not read
                                       32  parents, coverage state rows
                                        0  parents with quarters listed and not read
                                     3910  documents read
-                                    1646  figures not taken
+                                    1647  figures not taken
                                     none  Duke Energy Corp: asked
                                     none  Duke Energy Corp: in study
 7600 MW, filed 2026-05-05, Duke Energy Corp  Duke Energy Corp: under agreement
@@ -61,6 +61,8 @@
                                 60 of 60  eye24: dropped sentences right
                                 59 of 60  eye25: kept rows right
                                 60 of 60  eye25: dropped sentences right
+                                57 of 60  eye26: kept rows right
+                                60 of 60  eye26: dropped sentences right
                                 36 of 60  eye3: kept rows right
                                 56 of 60  eye3: dropped sentences right
                                 27 of 60  eye4: kept rows right
@@ -123,7 +125,7 @@
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      69  rounds of mends to the reader (mend_reader.py is round 1)
+                                      71  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
                                        6  rounds of mends not kept (the reader restored)
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
@@ -184,6 +186,8 @@
                                        0  mend 66: rows of table65 not in table66
                                        0  mend 67: rows of table66 not in table67
                                        0  mend 69: rows of table67 not in table69 (mend 68 not kept)
+                                       0  mend 70: rows of table69 not in table70
+                                       1  mend 71: rows of table70 not in table71
                                        8  rows of chain 900's readers whose first id repeats (the validator's block)
                               none named  coverage state of Central Hudson Gas & Electric Corp
                                 not read  coverage state of El Paso Electric Co
@@ -242,4 +246,6 @@
                                        1  tests of mend 66
                                        2  tests of mend 67
                                        2  tests of mend 69 (mend 68 not kept)
-                                     209  tests passed (chain 925's and 940's)
+                                       1  tests of mend 70
+                                       1  tests of mend 71
+                                     211  tests passed (chain 925's and 940's)
