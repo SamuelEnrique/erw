@@ -38,6 +38,10 @@ codes (EL for Greece); EU27_2020 is Eurostat's own aggregate. By rule:
 - q1459: the ERW's daily CO2 intensity of the lower 48's generation (US48), 1 to 29 November; the plain mean of days held.
 - q1460: CAISO's total batteries (batteries_mw), five-minute; 1 September 00:00 to 1 December 00:00 Pacific (07:00 to 08:00
   UTC); discharge is the positive MW times 5/60, charging the negative; intervals held against the 26,220 the span holds.
+Added after route 2's first run, before route 1 was written: q1457's missing days and the mean net import a day over the days
+held (2026 holds 13 of the 14 days, 2023 12); q1460's Pacific days with no interval (each year holds 25,920 of 26,220).
+Added after route 1's first run: q1446's last year of each country's mixed or dual fired line above zero (DESNZ keeps plants that
+can burn coal and another fuel there, apart from coal_fired).
 """
 import calendar, collections, csv, datetime, json, os, re, statistics, sys, zoneinfo
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -238,6 +242,8 @@ def q1446():
         put("q1446", f"last_coal_year_{c}", ys[-1] if ys else "none")
         if ys:
             put("q1446", f"coal_mw_{c}_{ys[-1]}", d[(c, "coal_fired", ys[-1])])
+        ym = sorted(y for (cc, it, y), v in d.items() if cc == c and it == "mixed_or_dual_fired" and v > 0)
+        put("q1446", f"last_mixed_year_{c}", ym[-1] if ym else "none")
 
 
 # ---------------- BW3. America's plants, emissions and utilities
@@ -423,6 +429,9 @@ def q1457():
         ds = [f"{y}-12-{k:02d}" for k in range(1, 15)]
         held = [k for k in ds if k in d]
         put("q1457", f"days_{y}", len(held))
+        put("q1457", f"missing_{y}", " ".join(k[5:] for k in ds if k not in d))
+        if held:
+            put("q1457", f"mean_import_mwh_{y}", -sum(d[k] for k in held) / len(held))
         if len(held) == 14:
             put("q1457", f"net_import_mwh_{y}", -sum(d[k] for k in held))
             put("q1457", f"import_days_{y}", len([k for k in held if d[k] < 0]))
@@ -450,6 +459,7 @@ def q1459():
 
 def q1460():
     dis = collections.defaultdict(float); chg = collections.defaultdict(float); n = collections.Counter()
+    pdays = collections.defaultdict(set)
     span = {"2025": ("2025-09-01T07:00", "2025-12-01T08:00"), "2026": ("2026-09-01T07:00", "2026-12-01T08:00")}
     for r in rows("caiso_battery_storage"):
         if r["variable"] != "batteries_mw" or flt(r["value"]) is None:
@@ -458,10 +468,15 @@ def q1460():
         for y, (a, b) in span.items():
             if a <= t < b:
                 v = float(r["value"]); n[y] += 1
+                pdays[y].add(datetime.datetime.fromisoformat(r["ts_utc"].replace("Z", "+00:00")).astimezone(zoneinfo.ZoneInfo("America/Los_Angeles")).date().isoformat())
                 if v > 0:
                     dis[y] += v * 5 / 60
                 else:
                     chg[y] += -v * 5 / 60
+    for y in span:
+        tz = zoneinfo.ZoneInfo("America/Los_Angeles")
+        want = [(datetime.date(int(y), 9, 1) + datetime.timedelta(days=i)).isoformat() for i in range(91)]
+        put("q1460", f"missing_days_{y}", " ".join(k[5:] for k in want if k not in pdays[y]))
     for y in span:
         put("q1460", f"intervals_{y}", n[y]); put("q1460", f"discharge_mwh_{y}", dis[y]); put("q1460", f"charge_mwh_{y}", chg[y])
     put("q1460", "expected_intervals", (91 * 24 + 1) * 12)

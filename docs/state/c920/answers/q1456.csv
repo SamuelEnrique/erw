@@ -1,0 +1,31 @@
+# Chain 920, q1456: How many American power plants made electricity from distillate fuel oil in 2024, and how much, against 2014?
+# Built by docs/state/c920/answers/build_bw.py, 2026-12-17T07:21:43Z
+# Careful: EIA-923: each plant's net generation from distillate fuel oil (DFO), summed over the plant's lines of that fuel; a plant counts when the sum is above zero. A plant that burns the fuel only to start up or as a backup counts as well. 2024 is the newest year.
+# eia923_plant_fuel_annual: Retrieved: 20261021T211302Z (UTC) by warehouse/connectors/eia923_plant_fuel.py; 0 requests of 130
+# eia923_plant_fuel_annual: Source: eia:electricity/facility-fuel U.S. Energy Information Administration, Form EIA-923 (API v2, route electricity/facility-fuel), https://www.eia.gov/electricity/data/eia923/
+# eia923_plant_fuel_annual: File holds 872492 rows, one snapshot; the previous file held 268344 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2001-01-01T00:00:00Z,15432862.61,"plants making electricity from distillate fuel oil (DFO): 1369 plants, net generation summed, 2001 (MWh)",2001
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2002-01-01T00:00:00Z,11859600.03,"plants making electricity from distillate fuel oil (DFO): 1398 plants, net generation summed, 2002 (MWh)",2002
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2003-01-01T00:00:00Z,15183349.8,"plants making electricity from distillate fuel oil (DFO): 1486 plants, net generation summed, 2003 (MWh)",2003
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2004-01-01T00:00:00Z,10951133.459999999,"plants making electricity from distillate fuel oil (DFO): 1470 plants, net generation summed, 2004 (MWh)",2004
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2005-01-01T00:00:00Z,10651474.21,"plants making electricity from distillate fuel oil (DFO): 1507 plants, net generation summed, 2005 (MWh)",2005
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2006-01-01T00:00:00Z,7056864.77,"plants making electricity from distillate fuel oil (DFO): 1494 plants, net generation summed, 2006 (MWh)",2006
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2007-01-01T00:00:00Z,8152246.39,"plants making electricity from distillate fuel oil (DFO): 1466 plants, net generation summed, 2007 (MWh)",2007
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2008-01-01T00:00:00Z,6895621.07,"plants making electricity from distillate fuel oil (DFO): 1423 plants, net generation summed, 2008 (MWh)",2008
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2009-01-01T00:00:00Z,6777188.65,"plants making electricity from distillate fuel oil (DFO): 1386 plants, net generation summed, 2009 (MWh)",2009
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2010-01-01T00:00:00Z,7453323.1,"plants making electricity from distillate fuel oil (DFO): 1404 plants, net generation summed, 2010 (MWh)",2010
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2011-01-01T00:00:00Z,6039686.47,"plants making electricity from distillate fuel oil (DFO): 1378 plants, net generation summed, 2011 (MWh)",2011
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2012-01-01T00:00:00Z,5022498.34,"plants making electricity from distillate fuel oil (DFO): 1337 plants, net generation summed, 2012 (MWh)",2012
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2013-01-01T00:00:00Z,5378914.42,"plants making electricity from distillate fuel oil (DFO): 1356 plants, net generation summed, 2013 (MWh)",2013
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2014-01-01T00:00:00Z,7946834.56,"plants making electricity from distillate fuel oil (DFO): 1351 plants, net generation summed, 2014 (MWh)",2014
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2015-01-01T00:00:00Z,6991146.94,"plants making electricity from distillate fuel oil (DFO): 1284 plants, net generation summed, 2015 (MWh)",2015
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2016-01-01T00:00:00Z,5486916.17,"plants making electricity from distillate fuel oil (DFO): 1288 plants, net generation summed, 2016 (MWh)",2016
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2017-01-01T00:00:00Z,5979540.22,"plants making electricity from distillate fuel oil (DFO): 1278 plants, net generation summed, 2017 (MWh)",2017
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2018-01-01T00:00:00Z,9841467.95,"plants making electricity from distillate fuel oil (DFO): 1313 plants, net generation summed, 2018 (MWh)",2018
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2019-01-01T00:00:00Z,7544662.19,"plants making electricity from distillate fuel oil (DFO): 1277 plants, net generation summed, 2019 (MWh)",2019
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2020-01-01T00:00:00Z,6253292.51,"plants making electricity from distillate fuel oil (DFO): 1244 plants, net generation summed, 2020 (MWh)",2020
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2021-01-01T00:00:00Z,7410940.68,"plants making electricity from distillate fuel oil (DFO): 1310 plants, net generation summed, 2021 (MWh)",2021
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2022-01-01T00:00:00Z,9588034.41,"plants making electricity from distillate fuel oil (DFO): 1302 plants, net generation summed, 2022 (MWh)",2022
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2023-01-01T00:00:00Z,6344007.59,"plants making electricity from distillate fuel oil (DFO): 1242 plants, net generation summed, 2023 (MWh)",2023
+eia923_plant_fuel_annual,eia923:sum:distillate fuel oil,net_generation,2024-01-01T00:00:00Z,6954497.85,"plants making electricity from distillate fuel oil (DFO): 1227 plants, net generation summed, 2024 (MWh)",2024

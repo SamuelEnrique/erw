@@ -1,0 +1,22 @@
+# Chain 920, q1449: With electricity's emissions given to the sectors that use it, which sector's greenhouse gas fell the most from 2005 to 2022: homes, businesses, industry, transport or farming?
+# Built by docs/state/c920/answers/build_bw.py, 2026-12-17T07:21:43Z
+# Careful: EPA's Inventory of U.S. Greenhouse Gas Emissions and Sinks 1990-2022, Table 2-12: each economic sector's emissions with the electric power industry's emissions given to the sectors that use its electricity (distributed:total), tonnes CO2-equivalent. U.S. territories are left out. 2022 is the inventory's newest year in the table.
+# epa_ghg_inventory_annual: Retrieved: 20261023T233011Z (UTC) by warehouse/connectors/epa_ghg_inventory.py; the zip retrieved 2026-10-23T23:21:15Z
+# epa_ghg_inventory_annual: Source: epa:ghg_inventory_1990_2022 EPA, Inventory of U.S. Greenhouse Gas Emissions and Sinks: 1990-2022, https://www.epa.gov/ghgemissions/inventory-us-greenhouse-gas-emissions-and-sinks-1990-2022
+# epa_ghg_inventory_annual: File holds 5016 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+epa_ghg_inventory_annual,epa_ghgi:residential,distributed:total,1990-01-01T00:00:00Z,958000000.0,"residential, emissions with electricity's distributed, 1990 (tCO2e)",residential 1990
+epa_ghg_inventory_annual,epa_ghgi:residential,distributed:total,2005-01-01T00:00:00Z,1247700000.0,"residential, emissions with electricity's distributed, 2005 (tCO2e)",residential 2005
+epa_ghg_inventory_annual,epa_ghgi:residential,distributed:total,2022-01-01T00:00:00Z,973500000.0,"residential, emissions with electricity's distributed, 2022 (tCO2e)",residential 2022
+epa_ghg_inventory_annual,epa_ghgi:commercial,distributed:total,1990-01-01T00:00:00Z,1002500000.0,"commercial, emissions with electricity's distributed, 1990 (tCO2e)",commercial 1990
+epa_ghg_inventory_annual,epa_ghgi:commercial,distributed:total,2005-01-01T00:00:00Z,1241100000.0,"commercial, emissions with electricity's distributed, 2005 (tCO2e)",commercial 2005
+epa_ghg_inventory_annual,epa_ghgi:commercial,distributed:total,2022-01-01T00:00:00Z,1002600000.0,"commercial, emissions with electricity's distributed, 2022 (tCO2e)",commercial 2022
+epa_ghg_inventory_annual,epa_ghgi:industry,distributed:total,1990-01-01T00:00:00Z,2397300000.0,"industry, emissions with electricity's distributed, 1990 (tCO2e)",industry 1990
+epa_ghg_inventory_annual,epa_ghgi:industry,distributed:total,2005-01-01T00:00:00Z,2302900000.0,"industry, emissions with electricity's distributed, 2005 (tCO2e)",industry 2005
+epa_ghg_inventory_annual,epa_ghgi:industry,distributed:total,2022-01-01T00:00:00Z,1872900000.0,"industry, emissions with electricity's distributed, 2022 (tCO2e)",industry 2022
+epa_ghg_inventory_annual,epa_ghgi:transportation,distributed:total,1990-01-01T00:00:00Z,1524600000.0,"transportation, emissions with electricity's distributed, 1990 (tCO2e)",transportation 1990
+epa_ghg_inventory_annual,epa_ghgi:transportation,distributed:total,2005-01-01T00:00:00Z,1970800000.0,"transportation, emissions with electricity's distributed, 2005 (tCO2e)",transportation 2005
+epa_ghg_inventory_annual,epa_ghgi:transportation,distributed:total,2022-01-01T00:00:00Z,1807800000.0,"transportation, emissions with electricity's distributed, 2022 (tCO2e)",transportation 2022
+epa_ghg_inventory_annual,epa_ghgi:agriculture,distributed:total,1990-01-01T00:00:00Z,631100000.0,"agriculture, emissions with electricity's distributed, 1990 (tCO2e)",agriculture 1990
+epa_ghg_inventory_annual,epa_ghgi:agriculture,distributed:total,2005-01-01T00:00:00Z,672600000.0,"agriculture, emissions with electricity's distributed, 2005 (tCO2e)",agriculture 2005
+epa_ghg_inventory_annual,epa_ghgi:agriculture,distributed:total,2022-01-01T00:00:00Z,663600000.0,"agriculture, emissions with electricity's distributed, 2022 (tCO2e)",agriculture 2022

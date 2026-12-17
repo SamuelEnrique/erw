@@ -1,0 +1,31 @@
+# Chain 920, q1453: How much did America's data processing and hosting firms take in during the last quarter of 2024, against its electric power firms, and against the same quarter of 2014?
+# Built by docs/state/c920/answers/build_bw.py, 2026-12-17T07:21:43Z
+# Careful: The Census Bureau's Quarterly Services Survey, 2024 benchmark: total revenue, not seasonally adjusted, of data processing and hosting (NAICS 518) and electric power (NAICS 2211), USD a quarter, in current dollars. The benchmark ends with the quarter from October 2024; later quarters are in the current release, not here. Revenue is not electricity used.
+# census_qss_utilities_hosting_quarterly: Retrieved: 20261024T045158Z (UTC) by warehouse/connectors/census_qss.py; the dataset retrieved 2026-10-24T04:42:06Z
+# census_qss_utilities_hosting_quarterly: Source: census:qss_benchmark U.S. Census Bureau, Quarterly Services Survey, Historical Annual Benchmark Dataset (2024), https://www.census.gov/services/qss/benchmark.html
+# census_qss_utilities_hosting_quarterly: File holds 784 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2014-01-01T00:00:00Z,119883000000.0,"electric power (2211): revenue, quarter from 2014-01 (USD)",2211 2014-01
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2014-04-01T00:00:00Z,111342000000.0,"electric power (2211): revenue, quarter from 2014-04 (USD)",2211 2014-04
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2014-07-01T00:00:00Z,128476000000.0,"electric power (2211): revenue, quarter from 2014-07 (USD)",2211 2014-07
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2014-10-01T00:00:00Z,111013000000.0,"electric power (2211): revenue, quarter from 2014-10 (USD)",2211 2014-10
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2019-01-01T00:00:00Z,113002000000.0,"electric power (2211): revenue, quarter from 2019-01 (USD)",2211 2019-01
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2019-04-01T00:00:00Z,112062000000.0,"electric power (2211): revenue, quarter from 2019-04 (USD)",2211 2019-04
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2019-07-01T00:00:00Z,135584000000.0,"electric power (2211): revenue, quarter from 2019-07 (USD)",2211 2019-07
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2019-10-01T00:00:00Z,111060000000.0,"electric power (2211): revenue, quarter from 2019-10 (USD)",2211 2019-10
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2024-01-01T00:00:00Z,138006000000.0,"electric power (2211): revenue, quarter from 2024-01 (USD)",2211 2024-01
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2024-04-01T00:00:00Z,138704000000.0,"electric power (2211): revenue, quarter from 2024-04 (USD)",2211 2024-04
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2024-07-01T00:00:00Z,166188000000.0,"electric power (2211): revenue, quarter from 2024-07 (USD)",2211 2024-07
+census_qss_utilities_hosting_quarterly,census_qss:2211,total_revenue,2024-10-01T00:00:00Z,136368000000.0,"electric power (2211): revenue, quarter from 2024-10 (USD)",2211 2024-10
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2014-01-01T00:00:00Z,29158000000.0,"data processing and hosting (518): revenue, quarter from 2014-01 (USD)",518 2014-01
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2014-04-01T00:00:00Z,29761000000.0,"data processing and hosting (518): revenue, quarter from 2014-04 (USD)",518 2014-04
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2014-07-01T00:00:00Z,29993000000.0,"data processing and hosting (518): revenue, quarter from 2014-07 (USD)",518 2014-07
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2014-10-01T00:00:00Z,32080000000.0,"data processing and hosting (518): revenue, quarter from 2014-10 (USD)",518 2014-10
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2019-01-01T00:00:00Z,46773000000.0,"data processing and hosting (518): revenue, quarter from 2019-01 (USD)",518 2019-01
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2019-04-01T00:00:00Z,48823000000.0,"data processing and hosting (518): revenue, quarter from 2019-04 (USD)",518 2019-04
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2019-07-01T00:00:00Z,51617000000.0,"data processing and hosting (518): revenue, quarter from 2019-07 (USD)",518 2019-07
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2019-10-01T00:00:00Z,54339000000.0,"data processing and hosting (518): revenue, quarter from 2019-10 (USD)",518 2019-10
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2024-01-01T00:00:00Z,87920000000.0,"data processing and hosting (518): revenue, quarter from 2024-01 (USD)",518 2024-01
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2024-04-01T00:00:00Z,91832000000.0,"data processing and hosting (518): revenue, quarter from 2024-04 (USD)",518 2024-04
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2024-07-01T00:00:00Z,95368000000.0,"data processing and hosting (518): revenue, quarter from 2024-07 (USD)",518 2024-07
+census_qss_utilities_hosting_quarterly,census_qss:518,total_revenue,2024-10-01T00:00:00Z,99816000000.0,"data processing and hosting (518): revenue, quarter from 2024-10 (USD)",518 2024-10

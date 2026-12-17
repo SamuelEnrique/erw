@@ -1,0 +1,88 @@
+# Chain 920, q1447: Which of eGRID's subregions had the highest and the lowest CO2 per MWh generated in 2023, and in how many was it above 500 kg?
+# Built by docs/state/c920/answers/build_bw.py, 2026-12-17T07:21:43Z
+# Careful: EPA's eGRID2023: each subregion's CO2 output emission rate, kg per MWh its plants generated (eGRID's pounds converted). A subregion's rate is of the plants inside it, not of the power its homes use, which flows across subregions. The national rate is the subregions' CO2 summed over their generation summed. 2023 is the table's only year. The plain names are the ERW's for eGRID's codes.
+# egrid_subregions_annual: Retrieved: 20261023T162042Z (UTC) by warehouse/connectors/egrid_subregions.py; the workbook retrieved 2026-10-21T16:59:48Z, last modified 2025-06-16T15:33:55Z
+# egrid_subregions_annual: Source: epa:egrid_subregions U.S. Environmental Protection Agency, Emissions & Generation Resource Integrated Database (eGRID2023), subregion sheet SRL23, https://www.epa.gov/egrid/download-data
+# egrid_subregions_annual: File holds 540 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+egrid_subregions_annual,egrid:AKGD,co2_emissions,2023-01-01T00:00:00Z,2079864.766222,"Alaska's grid (AKGD): co2_emissions, 2023",AKGD
+egrid_subregions_annual,egrid:AKGD,co2_rate,2023-01-01T00:00:00Z,408.066665,"Alaska's grid (AKGD): co2_rate, 2023",AKGD
+egrid_subregions_annual,egrid:AKGD,net_generation,2023-01-01T00:00:00Z,5096872.779,"Alaska's grid (AKGD): net_generation, 2023",AKGD
+egrid_subregions_annual,egrid:AKMS,co2_emissions,2023-01-01T00:00:00Z,373497.510113,"Alaska's isolated systems (AKMS): co2_emissions, 2023",AKMS
+egrid_subregions_annual,egrid:AKMS,co2_rate,2023-01-01T00:00:00Z,236.087118,"Alaska's isolated systems (AKMS): co2_rate, 2023",AKMS
+egrid_subregions_annual,egrid:AKMS,net_generation,2023-01-01T00:00:00Z,1582032.382,"Alaska's isolated systems (AKMS): net_generation, 2023",AKMS
+egrid_subregions_annual,egrid:AZNM,co2_emissions,2023-01-01T00:00:00Z,56036056.749886,"Arizona and New Mexico (AZNM): co2_emissions, 2023",AZNM
+egrid_subregions_annual,egrid:AZNM,co2_rate,2023-01-01T00:00:00Z,319.194312,"Arizona and New Mexico (AZNM): co2_rate, 2023",AZNM
+egrid_subregions_annual,egrid:AZNM,net_generation,2023-01-01T00:00:00Z,175554659.519,"Arizona and New Mexico (AZNM): net_generation, 2023",AZNM
+egrid_subregions_annual,egrid:CAMX,co2_emissions,2023-01-01T00:00:00Z,42948381.349094,"California (CAMX): co2_emissions, 2023",CAMX
+egrid_subregions_annual,egrid:CAMX,co2_rate,2023-01-01T00:00:00Z,194.348001,"California (CAMX): co2_rate, 2023",CAMX
+egrid_subregions_annual,egrid:CAMX,net_generation,2023-01-01T00:00:00Z,220986983.331,"California (CAMX): net_generation, 2023",CAMX
+egrid_subregions_annual,egrid:ERCT,co2_emissions,2023-01-01T00:00:00Z,158826757.981992,"Texas (ERCOT) (ERCT): co2_emissions, 2023",ERCT
+egrid_subregions_annual,egrid:ERCT,co2_rate,2023-01-01T00:00:00Z,332.874204,"Texas (ERCOT) (ERCT): co2_rate, 2023",ERCT
+egrid_subregions_annual,egrid:ERCT,net_generation,2023-01-01T00:00:00Z,477137386.101,"Texas (ERCOT) (ERCT): net_generation, 2023",ERCT
+egrid_subregions_annual,egrid:FRCC,co2_emissions,2023-01-01T00:00:00Z,88726758.146011,"Florida (FRCC): co2_emissions, 2023",FRCC
+egrid_subregions_annual,egrid:FRCC,co2_rate,2023-01-01T00:00:00Z,354.828075,"Florida (FRCC): co2_rate, 2023",FRCC
+egrid_subregions_annual,egrid:FRCC,net_generation,2023-01-01T00:00:00Z,250055523.983,"Florida (FRCC): net_generation, 2023",FRCC
+egrid_subregions_annual,egrid:HIMS,co2_emissions,2023-01-01T00:00:00Z,1330754.172131,"Hawaii's smaller islands (HIMS): co2_emissions, 2023",HIMS
+egrid_subregions_annual,egrid:HIMS,co2_rate,2023-01-01T00:00:00Z,509.552514,"Hawaii's smaller islands (HIMS): co2_rate, 2023",HIMS
+egrid_subregions_annual,egrid:HIMS,net_generation,2023-01-01T00:00:00Z,2611612.997,"Hawaii's smaller islands (HIMS): net_generation, 2023",HIMS
+egrid_subregions_annual,egrid:HIOA,co2_emissions,2023-01-01T00:00:00Z,4423467.124646,"Oahu (HIOA): co2_emissions, 2023",HIOA
+egrid_subregions_annual,egrid:HIOA,co2_rate,2023-01-01T00:00:00Z,675.647608,"Oahu (HIOA): co2_rate, 2023",HIOA
+egrid_subregions_annual,egrid:HIOA,net_generation,2023-01-01T00:00:00Z,6547004.736,"Oahu (HIOA): net_generation, 2023",HIOA
+egrid_subregions_annual,egrid:MROE,co2_emissions,2023-01-01T00:00:00Z,15541650.18377,"eastern Wisconsin (MROE): co2_emissions, 2023",MROE
+egrid_subregions_annual,egrid:MROE,co2_rate,2023-01-01T00:00:00Z,633.810515,"eastern Wisconsin (MROE): co2_rate, 2023",MROE
+egrid_subregions_annual,egrid:MROE,net_generation,2023-01-01T00:00:00Z,24520967.706,"eastern Wisconsin (MROE): net_generation, 2023",MROE
+egrid_subregions_annual,egrid:MROW,co2_emissions,2023-01-01T00:00:00Z,100557400.347317,"the upper Midwest (MROW): co2_emissions, 2023",MROW
+egrid_subregions_annual,egrid:MROW,co2_rate,2023-01-01T00:00:00Z,417.363947,"the upper Midwest (MROW): co2_rate, 2023",MROW
+egrid_subregions_annual,egrid:MROW,net_generation,2023-01-01T00:00:00Z,240934538.663,"the upper Midwest (MROW): net_generation, 2023",MROW
+egrid_subregions_annual,egrid:NEWE,co2_emissions,2023-01-01T00:00:00Z,25125680.628074,"New England (NEWE): co2_emissions, 2023",NEWE
+egrid_subregions_annual,egrid:NEWE,co2_rate,2023-01-01T00:00:00Z,244.611025,"New England (NEWE): co2_rate, 2023",NEWE
+egrid_subregions_annual,egrid:NEWE,net_generation,2023-01-01T00:00:00Z,102716862.75,"New England (NEWE): net_generation, 2023",NEWE
+egrid_subregions_annual,egrid:NWPP,co2_emissions,2023-01-01T00:00:00Z,77154484.523686,"the Northwest (NWPP): co2_emissions, 2023",NWPP
+egrid_subregions_annual,egrid:NWPP,co2_rate,2023-01-01T00:00:00Z,286.550176,"the Northwest (NWPP): co2_rate, 2023",NWPP
+egrid_subregions_annual,egrid:NWPP,net_generation,2023-01-01T00:00:00Z,269253053.412,"the Northwest (NWPP): net_generation, 2023",NWPP
+egrid_subregions_annual,egrid:NYCW,co2_emissions,2023-01-01T00:00:00Z,13568122.024855,"New York City and Westchester (NYCW): co2_emissions, 2023",NYCW
+egrid_subregions_annual,egrid:NYCW,co2_rate,2023-01-01T00:00:00Z,392.116543,"New York City and Westchester (NYCW): co2_rate, 2023",NYCW
+egrid_subregions_annual,egrid:NYCW,net_generation,2023-01-01T00:00:00Z,34602268.097,"New York City and Westchester (NYCW): net_generation, 2023",NYCW
+egrid_subregions_annual,egrid:NYLI,co2_emissions,2023-01-01T00:00:00Z,5260894.162591,"Long Island (NYLI): co2_emissions, 2023",NYLI
+egrid_subregions_annual,egrid:NYLI,co2_rate,2023-01-01T00:00:00Z,535.543811,"Long Island (NYLI): co2_rate, 2023",NYLI
+egrid_subregions_annual,egrid:NYLI,net_generation,2023-01-01T00:00:00Z,9823461.808,"Long Island (NYLI): net_generation, 2023",NYLI
+egrid_subregions_annual,egrid:NYUP,co2_emissions,2023-01-01T00:00:00Z,9364914.699408,"upstate New York (NYUP): co2_emissions, 2023",NYUP
+egrid_subregions_annual,egrid:NYUP,co2_rate,2023-01-01T00:00:00Z,109.809723,"upstate New York (NYUP): co2_rate, 2023",NYUP
+egrid_subregions_annual,egrid:NYUP,net_generation,2023-01-01T00:00:00Z,85283183.254,"upstate New York (NYUP): net_generation, 2023",NYUP
+egrid_subregions_annual,egrid:PRMS,co2_emissions,2023-01-01T00:00:00Z,12249518.213395,"Puerto Rico (PRMS): co2_emissions, 2023",PRMS
+egrid_subregions_annual,egrid:PRMS,co2_rate,2023-01-01T00:00:00Z,699.926139,"Puerto Rico (PRMS): co2_rate, 2023",PRMS
+egrid_subregions_annual,egrid:PRMS,net_generation,2023-01-01T00:00:00Z,17501153.122,"Puerto Rico (PRMS): net_generation, 2023",PRMS
+egrid_subregions_annual,egrid:RFCE,co2_emissions,2023-01-01T00:00:00Z,77129987.964745,"the Mid-Atlantic coast (RFCE): co2_emissions, 2023",RFCE
+egrid_subregions_annual,egrid:RFCE,co2_rate,2023-01-01T00:00:00Z,270.7511,"the Mid-Atlantic coast (RFCE): co2_rate, 2023",RFCE
+egrid_subregions_annual,egrid:RFCE,net_generation,2023-01-01T00:00:00Z,284874108.51,"the Mid-Atlantic coast (RFCE): net_generation, 2023",RFCE
+egrid_subregions_annual,egrid:RFCM,co2_emissions,2023-01-01T00:00:00Z,40341188.750671,"Michigan (RFCM): co2_emissions, 2023",RFCM
+egrid_subregions_annual,egrid:RFCM,co2_rate,2023-01-01T00:00:00Z,440.264465,"Michigan (RFCM): co2_rate, 2023",RFCM
+egrid_subregions_annual,egrid:RFCM,net_generation,2023-01-01T00:00:00Z,91629481.603,"Michigan (RFCM): net_generation, 2023",RFCM
+egrid_subregions_annual,egrid:RFCW,co2_emissions,2023-01-01T00:00:00Z,216775102.845144,"the Ohio Valley (RFCW): co2_emissions, 2023",RFCW
+egrid_subregions_annual,egrid:RFCW,co2_rate,2023-01-01T00:00:00Z,413.414972,"the Ohio Valley (RFCW): co2_rate, 2023",RFCW
+egrid_subregions_annual,egrid:RFCW,net_generation,2023-01-01T00:00:00Z,524352082.167,"the Ohio Valley (RFCW): net_generation, 2023",RFCW
+egrid_subregions_annual,egrid:RMPA,co2_emissions,2023-01-01T00:00:00Z,31820303.068092,"the Rockies (RMPA): co2_emissions, 2023",RMPA
+egrid_subregions_annual,egrid:RMPA,co2_rate,2023-01-01T00:00:00Z,470.194304,"the Rockies (RMPA): co2_rate, 2023",RMPA
+egrid_subregions_annual,egrid:RMPA,net_generation,2023-01-01T00:00:00Z,67674810.481,"the Rockies (RMPA): net_generation, 2023",RMPA
+egrid_subregions_annual,egrid:SPNO,co2_emissions,2023-01-01T00:00:00Z,28722167.330797,"Kansas and western Missouri (SPNO): co2_emissions, 2023",SPNO
+egrid_subregions_annual,egrid:SPNO,co2_rate,2023-01-01T00:00:00Z,390.996169,"Kansas and western Missouri (SPNO): co2_rate, 2023",SPNO
+egrid_subregions_annual,egrid:SPNO,net_generation,2023-01-01T00:00:00Z,73458953.049,"Kansas and western Missouri (SPNO): net_generation, 2023",SPNO
+egrid_subregions_annual,egrid:SPSO,co2_emissions,2023-01-01T00:00:00Z,62526787.997123,"Oklahoma and the Texas Panhandle (SPSO): co2_emissions, 2023",SPSO
+egrid_subregions_annual,egrid:SPSO,co2_rate,2023-01-01T00:00:00Z,395.551598,"Oklahoma and the Texas Panhandle (SPSO): co2_rate, 2023",SPSO
+egrid_subregions_annual,egrid:SPSO,net_generation,2023-01-01T00:00:00Z,158074959.653,"Oklahoma and the Texas Panhandle (SPSO): net_generation, 2023",SPSO
+egrid_subregions_annual,egrid:SRMV,co2_emissions,2023-01-01T00:00:00Z,59174053.142302,"the lower Mississippi (SRMV): co2_emissions, 2023",SRMV
+egrid_subregions_annual,egrid:SRMV,co2_rate,2023-01-01T00:00:00Z,335.531348,"the lower Mississippi (SRMV): co2_rate, 2023",SRMV
+egrid_subregions_annual,egrid:SRMV,net_generation,2023-01-01T00:00:00Z,176359169.826,"the lower Mississippi (SRMV): net_generation, 2023",SRMV
+egrid_subregions_annual,egrid:SRMW,co2_emissions,2023-01-01T00:00:00Z,59270472.964857,"Illinois and eastern Missouri (SRMW): co2_emissions, 2023",SRMW
+egrid_subregions_annual,egrid:SRMW,co2_rate,2023-01-01T00:00:00Z,562.38151,"Illinois and eastern Missouri (SRMW): co2_rate, 2023",SRMW
+egrid_subregions_annual,egrid:SRMW,net_generation,2023-01-01T00:00:00Z,105391939.282,"Illinois and eastern Missouri (SRMW): net_generation, 2023",SRMW
+egrid_subregions_annual,egrid:SRSO,co2_emissions,2023-01-01T00:00:00Z,97866263.609809,"the Southeast (SRSO): co2_emissions, 2023",SRSO
+egrid_subregions_annual,egrid:SRSO,co2_rate,2023-01-01T00:00:00Z,382.074007,"the Southeast (SRSO): co2_rate, 2023",SRSO
+egrid_subregions_annual,egrid:SRSO,net_generation,2023-01-01T00:00:00Z,256144699.488,"the Southeast (SRSO): net_generation, 2023",SRSO
+egrid_subregions_annual,egrid:SRTV,co2_emissions,2023-01-01T00:00:00Z,85270737.752094,"the Tennessee Valley (SRTV): co2_emissions, 2023",SRTV
+egrid_subregions_annual,egrid:SRTV,co2_rate,2023-01-01T00:00:00Z,407.361782,"the Tennessee Valley (SRTV): co2_rate, 2023",SRTV
+egrid_subregions_annual,egrid:SRTV,net_generation,2023-01-01T00:00:00Z,209324307.73,"the Tennessee Valley (SRTV): net_generation, 2023",SRTV
+egrid_subregions_annual,egrid:SRVC,co2_emissions,2023-01-01T00:00:00Z,85994170.81687,"Virginia and the Carolinas (SRVC): co2_emissions, 2023",SRVC
+egrid_subregions_annual,egrid:SRVC,co2_rate,2023-01-01T00:00:00Z,269.170331,"Virginia and the Carolinas (SRVC): co2_rate, 2023",SRVC
+egrid_subregions_annual,egrid:SRVC,net_generation,2023-01-01T00:00:00Z,319478860.928,"Virginia and the Carolinas (SRVC): net_generation, 2023",SRVC
