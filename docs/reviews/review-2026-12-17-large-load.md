@@ -41,7 +41,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - **C940-275, eye read 87, the first on table125 (seed 94087, `runs/c940/eye87/`): no mend.**
   - Kept rows: 58 of 60 right; 2 Known limits: the merger deck's FPL 8 GW with no state (K23, C940-159) and a NorthWestern slide naming no state (K29).
   - Right, read in full: FirstEnergy's 10-K risk factor, "could be up to 5,575 MWs through 2029", not stated (K16). Avista's customer, "an initial load demand of 125 megawatts (MW) starting in 2029, with a pathway to expand to 500 MW by 2032", asked (K25). AEP's "incremental load is expected to grow to 63 GW by 2030", not stated (K51). AEP Texas's "36 GW all backed by signed letters of agreement", under agreement (K54).
-  - Dropped sentences: 60 of 60 right. WEC's 2.6 GW of 1 April 2026 is the repeat of the same deck's slide 12 copy, as mend 125 left it (D53). WEC's "500 MW or more of forecasted new load" is its tariff's threshold (D9).
+  - Dropped sentences: 60 of 60 right. WEC's 2.6 GW of 1 April 2026 (slide 16) is the repeat of the same deck's "Demand Update" copy (slide 14), as mend 125 left it (D53). WEC's "500 MW or more of forecasted new load" is its tariff's threshold (D9).
 
 ## 18:57 UTC
 
