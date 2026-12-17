@@ -1,0 +1,23 @@
+# Chain 920, q1155: How many of America's grids used more electricity in 2025 than in 2019, and which grew the most over the six years?
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:29:56Z
+# Careful: The ERW's demand growth table, built from EIA-930's hourly demand of each balancing authority: the average demand of the year (MW), 2019 against 2025, for the seven grid operators' areas (CAISO, ERCOT, ISO-NE, MISO, NYISO, PJM, SPP) and the lower 48 in all. Average demand is energy over the year's hours.
+# eia930_demand_growth: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261203T165327Z-github (2026-12-03T16:53:27Z); that run's own header of the table follows
+# eia930_demand_growth: Retrieved: 20261203T163926Z (UTC) by warehouse/derived/demand_growth.py
+# eia930_demand_growth: Source: erw:demand_growth from EIA Form EIA-930 (Hourly Electric Grid Monitor), hourly demand by balancing authority and for the Lower 48, the per-area workbooks (https://www.eia.gov/electricity/gridmonitor/knownissues/xls/<BA>.xlsx); read by this run from warehouse/raw/eia930_emissions/20261203T145305Z/20261203T145335.273310Z_00004_ERCO.xlsx; warehouse/raw/eia930_emissions/20261203T145305Z/2026
+table,entity,variable,ts_utc,value,role,label
+eia930_demand_growth,eia930:SWPP,avg_demand_mw,2019-01-01T00:00:00Z,30763.9,average demand in the year (MW),SWPP 2019
+eia930_demand_growth,eia930:ERCO,avg_demand_mw,2019-01-01T00:00:00Z,43797.6,average demand in the year (MW),ERCO 2019
+eia930_demand_growth,eia930:ERCO,avg_demand_mw,2025-01-01T00:00:00Z,55717.2,average demand in the year (MW),ERCO 2025
+eia930_demand_growth,eia930:ISNE,avg_demand_mw,2019-01-01T00:00:00Z,13502.8,average demand in the year (MW),ISNE 2019
+eia930_demand_growth,eia930:MISO,avg_demand_mw,2025-01-01T00:00:00Z,75780.0,average demand in the year (MW),MISO 2025
+eia930_demand_growth,eia930:MISO,avg_demand_mw,2019-01-01T00:00:00Z,74147.0,average demand in the year (MW),MISO 2019
+eia930_demand_growth,eia930:NYIS,avg_demand_mw,2019-01-01T00:00:00Z,17789.4,average demand in the year (MW),NYIS 2019
+eia930_demand_growth,eia930:NYIS,avg_demand_mw,2025-01-01T00:00:00Z,17304.1,average demand in the year (MW),NYIS 2025
+eia930_demand_growth,eia930:PJM,avg_demand_mw,2019-01-01T00:00:00Z,91353.9,average demand in the year (MW),PJM 2019
+eia930_demand_growth,eia930:US48,avg_demand_mw,2019-01-01T00:00:00Z,458599.1,average demand in the year (MW),US48 2019
+eia930_demand_growth,eia930:CISO,avg_demand_mw,2019-01-01T00:00:00Z,24475.8,average demand in the year (MW),CISO 2019
+eia930_demand_growth,eia930:PJM,avg_demand_mw,2025-01-01T00:00:00Z,96257.2,average demand in the year (MW),PJM 2025
+eia930_demand_growth,eia930:ISNE,avg_demand_mw,2025-01-01T00:00:00Z,13159.8,average demand in the year (MW),ISNE 2025
+eia930_demand_growth,eia930:US48,avg_demand_mw,2025-01-01T00:00:00Z,490819.4,average demand in the year (MW),US48 2025
+eia930_demand_growth,eia930:CISO,avg_demand_mw,2025-01-01T00:00:00Z,25565.1,average demand in the year (MW),CISO 2025
+eia930_demand_growth,eia930:SWPP,avg_demand_mw,2025-01-01T00:00:00Z,34190.8,average demand in the year (MW),SWPP 2025

@@ -1,0 +1,70 @@
+# Chain 920, q1141: In the newest week held (to 19 October 2026), in which states did homes pay the most and the least for heating oil and for propane, and how wide is each gap?
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:29:56Z
+# Careful: EIA's weekly heating oil and propane prices, the residential price in dollars a gallon, the week of 19 October 2026 (the newest held); EIA surveys heating oil in 21 states and propane in 38, mostly those that heat with them. Regions (PADDs) are left out of the states; the US price is EIA's own.
+# eia_heating_fuel_prices_weekly: Retrieved: 20261022T005142Z (UTC) by warehouse/connectors/eia_heating_fuel_prices.py; 0 requests of 13
+# eia_heating_fuel_prices_weekly: Source: eia:petroleum/pri/wfr U.S. Energy Information Administration, Heating Oil and Propane Update (API v2, route petroleum/pri/wfr), https://www.eia.gov/petroleum/heatingoilpropane/
+# eia_heating_fuel_prices_weekly: File holds 48534 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,6.154,"residential oil price, the week of 19 October 2026 (USD a gallon)",CT
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,6.431,"residential oil price, the week of 19 October 2026 (USD a gallon)",DE
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,5.817,"residential oil price, the week of 19 October 2026 (USD a gallon)",IA
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,6.053,"residential oil price, the week of 19 October 2026 (USD a gallon)",IN
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,5.89,"residential oil price, the week of 19 October 2026 (USD a gallon)",KY
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,6.115,"residential oil price, the week of 19 October 2026 (USD a gallon)",MA
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,6.371,"residential oil price, the week of 19 October 2026 (USD a gallon)",MD
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,6.026,"residential oil price, the week of 19 October 2026 (USD a gallon)",ME
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,5.808,"residential oil price, the week of 19 October 2026 (USD a gallon)",MI
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,5.916,"residential oil price, the week of 19 October 2026 (USD a gallon)",MN
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,5.828,"residential oil price, the week of 19 October 2026 (USD a gallon)",NC
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,5.63,"residential oil price, the week of 19 October 2026 (USD a gallon)",NE
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,6.033,"residential oil price, the week of 19 October 2026 (USD a gallon)",NH
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,6.382,"residential oil price, the week of 19 October 2026 (USD a gallon)",NJ
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,6.417,"residential oil price, the week of 19 October 2026 (USD a gallon)",NY
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,6.031,"residential oil price, the week of 19 October 2026 (USD a gallon)",OH
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,6.066,"residential oil price, the week of 19 October 2026 (USD a gallon)",PA
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,6.38,"residential oil price, the week of 19 October 2026 (USD a gallon)",RI
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,6.003,"residential oil price, the week of 19 October 2026 (USD a gallon)",VA
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,6.097,"residential oil price, the week of 19 October 2026 (USD a gallon)",VT
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, oil",2026-10-19T00:00:00Z,5.786,"residential oil price, the week of 19 October 2026 (USD a gallon)",WI
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPD2F_PRS_NUS_DPG,"residential_price, oil",2025-10-20T00:00:00Z,3.526,US residential oil price (USD a gallon),2025-10-20
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPD2F_PRS_NUS_DPG,"residential_price, oil",2026-10-19T00:00:00Z,6.19,US residential oil price (USD a gallon),2026-10-19
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.573,"residential propane price, the week of 19 October 2026 (USD a gallon)",AL
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,2.596,"residential propane price, the week of 19 October 2026 (USD a gallon)",AR
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,2.362,"residential propane price, the week of 19 October 2026 (USD a gallon)",CO
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,4.226,"residential propane price, the week of 19 October 2026 (USD a gallon)",CT
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.755,"residential propane price, the week of 19 October 2026 (USD a gallon)",DE
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,4.928,"residential propane price, the week of 19 October 2026 (USD a gallon)",FL
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.212,"residential propane price, the week of 19 October 2026 (USD a gallon)",GA
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,1.704,"residential propane price, the week of 19 October 2026 (USD a gallon)",IA
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,2.586,"residential propane price, the week of 19 October 2026 (USD a gallon)",ID
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,1.943,"residential propane price, the week of 19 October 2026 (USD a gallon)",IL
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,2.559,"residential propane price, the week of 19 October 2026 (USD a gallon)",IN
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,2.074,"residential propane price, the week of 19 October 2026 (USD a gallon)",KS
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,2.844,"residential propane price, the week of 19 October 2026 (USD a gallon)",KY
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.659,"residential propane price, the week of 19 October 2026 (USD a gallon)",MA
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.799,"residential propane price, the week of 19 October 2026 (USD a gallon)",MD
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.709,"residential propane price, the week of 19 October 2026 (USD a gallon)",ME
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,2.434,"residential propane price, the week of 19 October 2026 (USD a gallon)",MI
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,2.014,"residential propane price, the week of 19 October 2026 (USD a gallon)",MN
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,2.181,"residential propane price, the week of 19 October 2026 (USD a gallon)",MO
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.137,"residential propane price, the week of 19 October 2026 (USD a gallon)",MS
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,2.168,"residential propane price, the week of 19 October 2026 (USD a gallon)",MT
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.612,"residential propane price, the week of 19 October 2026 (USD a gallon)",NC
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,1.651,"residential propane price, the week of 19 October 2026 (USD a gallon)",ND
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,1.783,"residential propane price, the week of 19 October 2026 (USD a gallon)",NE
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.843,"residential propane price, the week of 19 October 2026 (USD a gallon)",NH
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,4.075,"residential propane price, the week of 19 October 2026 (USD a gallon)",NJ
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.727,"residential propane price, the week of 19 October 2026 (USD a gallon)",NY
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,2.647,"residential propane price, the week of 19 October 2026 (USD a gallon)",OH
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,2.352,"residential propane price, the week of 19 October 2026 (USD a gallon)",OK
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.163,"residential propane price, the week of 19 October 2026 (USD a gallon)",PA
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,4.167,"residential propane price, the week of 19 October 2026 (USD a gallon)",RI
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,1.87,"residential propane price, the week of 19 October 2026 (USD a gallon)",SD
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.219,"residential propane price, the week of 19 October 2026 (USD a gallon)",TN
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.137,"residential propane price, the week of 19 October 2026 (USD a gallon)",TX
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,2.329,"residential propane price, the week of 19 October 2026 (USD a gallon)",UT
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.76,"residential propane price, the week of 19 October 2026 (USD a gallon)",VA
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,3.881,"residential propane price, the week of 19 October 2026 (USD a gallon)",VT
+eia_heating_fuel_prices_weekly,eia_heating_price,"residential_price, propane",2026-10-19T00:00:00Z,1.94,"residential propane price, the week of 19 October 2026 (USD a gallon)",WI
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,"residential_price, propane",2025-10-20T00:00:00Z,2.433,US residential propane price (USD a gallon),2025-10-20
+eia_heating_fuel_prices_weekly,eia_heating_price:W_EPLLPA_PRS_NUS_DPG,"residential_price, propane",2026-10-19T00:00:00Z,2.689,US residential propane price (USD a gallon),2026-10-19

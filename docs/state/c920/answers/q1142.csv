@@ -1,0 +1,102 @@
+# Chain 920, q1142: In which week of the year are Norway's hydropower lakes usually fullest (1995 to 2025), and was 2026's highest filling to mid-October lower than every year's held?
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:29:56Z
+# Careful: NVE's reservoir statistics, the filling of all Norway's reservoirs in percent of their capacity, by ISO week, 1995 to week 42 of 2026 (the week to 18 October 2026, the newest held). Each year is compared with 2026 over the same weeks, 1 to the newest, and at the newest week itself.
+# nve_norway_reservoirs_weekly: Retrieved: 20261024T182250Z (UTC) by warehouse/connectors/nve_norway_reservoirs.py; the answer retrieved 2026-10-24T17:57:48Z
+# nve_norway_reservoirs_weekly: Source: nve:magasinstatistikk NVE, reservoir statistics (magasinstatistikk), https://api.nve.no/doc/magasinstatistikk/
+# nve_norway_reservoirs_weekly: File holds 44793 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",1995-01-01T00:00:00Z,96.66103,the year's highest weekly filling (%),1995 week 43
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,1995-10-22T00:00:00Z,94.763875,filling in week 42 (%),1995
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",1995-01-01T00:00:00Z,94.763875,the highest weekly filling in weeks 1 to 42 (%),1995
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",1996-01-01T00:00:00Z,69.97453,the year's highest weekly filling (%),1996 week 1
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,1996-10-20T00:00:00Z,63.75397,filling in week 42 (%),1996
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",1996-01-01T00:00:00Z,69.97453,the highest weekly filling in weeks 1 to 42 (%),1996
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",1997-01-01T00:00:00Z,90.056115,the year's highest weekly filling (%),1997 week 41
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,1997-10-19T00:00:00Z,89.83243,filling in week 42 (%),1997
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",1997-01-01T00:00:00Z,90.056115,the highest weekly filling in weeks 1 to 42 (%),1997
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",1998-01-01T00:00:00Z,92.67275,the year's highest weekly filling (%),1998 week 38
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,1998-10-18T00:00:00Z,88.86439,filling in week 42 (%),1998
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",1998-01-01T00:00:00Z,92.67275,the highest weekly filling in weeks 1 to 42 (%),1998
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",1999-01-01T00:00:00Z,90.659356,the year's highest weekly filling (%),1999 week 44
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,1999-10-24T00:00:00Z,88.517016,filling in week 42 (%),1999
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",1999-01-01T00:00:00Z,90.1629,the highest weekly filling in weeks 1 to 42 (%),1999
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2000-01-01T00:00:00Z,94.61816,the year's highest weekly filling (%),2000 week 36
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2000-10-22T00:00:00Z,93.73971,filling in week 42 (%),2000
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2000-01-01T00:00:00Z,94.61816,the highest weekly filling in weeks 1 to 42 (%),2000
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2001-01-01T00:00:00Z,88.412815,the year's highest weekly filling (%),2001 week 44
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2001-10-21T00:00:00Z,87.0737,filling in week 42 (%),2001
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2001-01-01T00:00:00Z,87.0737,the highest weekly filling in weeks 1 to 42 (%),2001
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2002-01-01T00:00:00Z,88.00305,the year's highest weekly filling (%),2002 week 31
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2002-10-20T00:00:00Z,75.81227,filling in week 42 (%),2002
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2002-01-01T00:00:00Z,88.00305,the highest weekly filling in weeks 1 to 42 (%),2002
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2003-01-01T00:00:00Z,73.375046,the year's highest weekly filling (%),2003 week 40
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2003-10-19T00:00:00Z,71.63529,filling in week 42 (%),2003
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2003-01-01T00:00:00Z,73.375046,the highest weekly filling in weeks 1 to 42 (%),2003
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2004-01-01T00:00:00Z,80.755043,the year's highest weekly filling (%),2004 week 41
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2004-10-17T00:00:00Z,79.831254,filling in week 42 (%),2004
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2004-01-01T00:00:00Z,80.755043,the highest weekly filling in weeks 1 to 42 (%),2004
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2005-01-01T00:00:00Z,92.101467,the year's highest weekly filling (%),2005 week 45
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2005-10-23T00:00:00Z,87.103736,filling in week 42 (%),2005
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2005-01-01T00:00:00Z,89.38496,the highest weekly filling in weeks 1 to 42 (%),2005
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2006-01-01T00:00:00Z,73.51425,the year's highest weekly filling (%),2006 week 1
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2006-10-22T00:00:00Z,64.18634,filling in week 42 (%),2006
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2006-01-01T00:00:00Z,73.51425,the highest weekly filling in weeks 1 to 42 (%),2006
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2007-01-01T00:00:00Z,93.98316,the year's highest weekly filling (%),2007 week 39
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2007-10-21T00:00:00Z,91.5917,filling in week 42 (%),2007
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2007-01-01T00:00:00Z,93.98316,the highest weekly filling in weeks 1 to 42 (%),2007
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2008-01-01T00:00:00Z,86.894435,the year's highest weekly filling (%),2008 week 33
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2008-10-19T00:00:00Z,83.5025,filling in week 42 (%),2008
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2008-01-01T00:00:00Z,86.894435,the highest weekly filling in weeks 1 to 42 (%),2008
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2009-01-01T00:00:00Z,89.24484,the year's highest weekly filling (%),2009 week 40
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2009-10-18T00:00:00Z,86.663324,filling in week 42 (%),2009
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2009-01-01T00:00:00Z,89.24484,the highest weekly filling in weeks 1 to 42 (%),2009
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2010-01-01T00:00:00Z,71.59096,the year's highest weekly filling (%),2010 week 40
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2010-10-24T00:00:00Z,68.74716,filling in week 42 (%),2010
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2010-01-01T00:00:00Z,71.59096,the highest weekly filling in weeks 1 to 42 (%),2010
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2011-01-01T00:00:00Z,88.21809,the year's highest weekly filling (%),2011 week 44
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2011-10-23T00:00:00Z,87.4213,filling in week 42 (%),2011
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2011-01-01T00:00:00Z,87.917924,the highest weekly filling in weeks 1 to 42 (%),2011
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2012-01-01T00:00:00Z,92.24459,the year's highest weekly filling (%),2012 week 38
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2012-10-21T00:00:00Z,89.890313,filling in week 42 (%),2012
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2012-01-01T00:00:00Z,92.24459,the highest weekly filling in weeks 1 to 42 (%),2012
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2013-01-01T00:00:00Z,77.919275,the year's highest weekly filling (%),2013 week 34
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2013-10-20T00:00:00Z,74.64528,filling in week 42 (%),2013
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2013-01-01T00:00:00Z,77.919275,the highest weekly filling in weeks 1 to 42 (%),2013
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2014-01-01T00:00:00Z,84.69255,the year's highest weekly filling (%),2014 week 44
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2014-10-19T00:00:00Z,78.73509,filling in week 42 (%),2014
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2014-01-01T00:00:00Z,81.21365,the highest weekly filling in weeks 1 to 42 (%),2014
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2015-01-01T00:00:00Z,92.80495,the year's highest weekly filling (%),2015 week 40
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2015-10-18T00:00:00Z,89.86103,filling in week 42 (%),2015
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2015-01-01T00:00:00Z,92.80495,the highest weekly filling in weeks 1 to 42 (%),2015
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2016-01-01T00:00:00Z,86.25184,the year's highest weekly filling (%),2016 week 39
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2016-10-23T00:00:00Z,80.57332,filling in week 42 (%),2016
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2016-01-01T00:00:00Z,86.25184,the highest weekly filling in weeks 1 to 42 (%),2016
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2017-01-01T00:00:00Z,86.665905,the year's highest weekly filling (%),2017 week 43
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2017-10-22T00:00:00Z,86.243516,filling in week 42 (%),2017
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2017-01-01T00:00:00Z,86.243516,the highest weekly filling in weeks 1 to 42 (%),2017
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2018-01-01T00:00:00Z,81.331587,the year's highest weekly filling (%),2018 week 42
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2018-10-21T00:00:00Z,81.331587,filling in week 42 (%),2018
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2018-01-01T00:00:00Z,81.331587,the highest weekly filling in weeks 1 to 42 (%),2018
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2019-01-01T00:00:00Z,82.78803,the year's highest weekly filling (%),2019 week 38
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2019-10-20T00:00:00Z,80.820346,filling in week 42 (%),2019
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2019-01-01T00:00:00Z,82.78803,the highest weekly filling in weeks 1 to 42 (%),2019
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2020-01-01T00:00:00Z,95.724815,the year's highest weekly filling (%),2020 week 47
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2020-10-18T00:00:00Z,93.35173,filling in week 42 (%),2020
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2020-01-01T00:00:00Z,94.983155,the highest weekly filling in weeks 1 to 42 (%),2020
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2021-01-01T00:00:00Z,78.17326,the year's highest weekly filling (%),2021 week 1
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2021-10-24T00:00:00Z,68.32935,filling in week 42 (%),2021
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2021-01-01T00:00:00Z,78.17326,the highest weekly filling in weeks 1 to 42 (%),2021
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2022-01-01T00:00:00Z,81.975764,the year's highest weekly filling (%),2022 week 45
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2022-10-23T00:00:00Z,75.35362,filling in week 42 (%),2022
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2022-01-01T00:00:00Z,75.35362,the highest weekly filling in weeks 1 to 42 (%),2022
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2023-01-01T00:00:00Z,86.693335,the year's highest weekly filling (%),2023 week 41
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2023-10-22T00:00:00Z,85.99374,filling in week 42 (%),2023
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2023-01-01T00:00:00Z,86.693335,the highest weekly filling in weeks 1 to 42 (%),2023
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2024-01-01T00:00:00Z,87.405,the year's highest weekly filling (%),2024 week 44
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2024-10-20T00:00:00Z,82.048154,filling in week 42 (%),2024
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2024-01-01T00:00:00Z,84.097105,the highest weekly filling in weeks 1 to 42 (%),2024
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, the year's highest",2025-01-01T00:00:00Z,81.383866,the year's highest weekly filling (%),2025 week 41
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2025-10-19T00:00:00Z,80.82479,filling in week 42 (%),2025
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2025-01-01T00:00:00Z,81.383866,the highest weekly filling in weeks 1 to 42 (%),2025
+nve_norway_reservoirs_weekly,nve:no:no,filling_share,2026-10-18T00:00:00Z,69.25853,filling in week 42 (%),2026
+nve_norway_reservoirs_weekly,nve:no:no,"filling_share, highest to the newest week",2026-01-01T00:00:00Z,69.464934,the highest weekly filling in weeks 1 to 42 (%),2026

@@ -1,0 +1,36 @@
+# Chain 920, q1144: How much natural gas did America's homes burn in 2025, against its power plants, and in which year did power plants first burn more than homes?
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:29:56Z
+# Careful: EIA's natural gas supply and disposition by state, annual, million cubic feet. Answered in part: the table holds total consumption, not consumption by sector, so homes against power plants are refused by name; the total is given.
+# eia_gas_balance_annual: Retrieved: 20261021T232138Z (UTC) by warehouse/connectors/eia_gas_balance.py; 0 requests of 16
+# eia_gas_balance_annual: Source: eia:natural-gas/sum/snd U.S. Energy Information Administration, Natural Gas Annual, supply and disposition (API v2, route natural-gas/sum/snd), https://www.eia.gov/naturalgas/annual/
+# eia_gas_balance_annual: File holds 11274 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,1997-01-01T00:00:00Z,22737342.0,US total consumption (MMcf),1997
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,1998-01-01T00:00:00Z,22245956.0,US total consumption (MMcf),1998
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,1999-01-01T00:00:00Z,22405151.0,US total consumption (MMcf),1999
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2000-01-01T00:00:00Z,23333121.0,US total consumption (MMcf),2000
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2001-01-01T00:00:00Z,22238624.0,US total consumption (MMcf),2001
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2002-01-01T00:00:00Z,23027021.0,US total consumption (MMcf),2002
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2003-01-01T00:00:00Z,22276502.0,US total consumption (MMcf),2003
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2004-01-01T00:00:00Z,22402546.0,US total consumption (MMcf),2004
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2005-01-01T00:00:00Z,22014434.0,US total consumption (MMcf),2005
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2006-01-01T00:00:00Z,21699071.0,US total consumption (MMcf),2006
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2007-01-01T00:00:00Z,23103793.0,US total consumption (MMcf),2007
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2008-01-01T00:00:00Z,23277008.0,US total consumption (MMcf),2008
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2009-01-01T00:00:00Z,22910078.0,US total consumption (MMcf),2009
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2010-01-01T00:00:00Z,24086797.0,US total consumption (MMcf),2010
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2011-01-01T00:00:00Z,24477425.0,US total consumption (MMcf),2011
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2012-01-01T00:00:00Z,25538487.0,US total consumption (MMcf),2012
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2013-01-01T00:00:00Z,26155071.0,US total consumption (MMcf),2013
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2014-01-01T00:00:00Z,26593375.0,US total consumption (MMcf),2014
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2015-01-01T00:00:00Z,27243858.0,US total consumption (MMcf),2015
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2016-01-01T00:00:00Z,27444220.0,US total consumption (MMcf),2016
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2017-01-01T00:00:00Z,27139699.0,US total consumption (MMcf),2017
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2018-01-01T00:00:00Z,30138930.0,US total consumption (MMcf),2018
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2019-01-01T00:00:00Z,31132041.0,US total consumption (MMcf),2019
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2020-01-01T00:00:00Z,30602565.0,US total consumption (MMcf),2020
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2021-01-01T00:00:00Z,30645707.0,US total consumption (MMcf),2021
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2022-01-01T00:00:00Z,32291914.0,US total consumption (MMcf),2022
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2023-01-01T00:00:00Z,32591944.0,US total consumption (MMcf),2023
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2024-01-01T00:00:00Z,33055901.0,US total consumption (MMcf),2024
+eia_gas_balance_annual,eia_gas_balance:VC0:NUS,total_consumption,2025-01-01T00:00:00Z,33515700.0,US total consumption (MMcf),2025

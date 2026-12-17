@@ -1,0 +1,111 @@
+# Chain 920, q1153: Which of America's nuclear plants had the most inspection findings from 2015 to 2024, and how many of them were more serious than green?
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:29:56Z
+# Careful: The NRC's Reactor Oversight Process findings and violations, issued 2015 to 2024, by site as the NRC names it; green is the least serious; white, yellow, red and 'greater than green' are counted as more serious. A site may hold several reactors, and the count says nothing of a finding's weight beyond its colour.
+# nrc_rop_findings: Retrieved: 20261024T023813Z (UTC) by warehouse/connectors/nrc_rop_findings.py; the workbook retrieved 2026-10-24T01:29:36Z
+# nrc_rop_findings: Source: nrc:rop_findings_violations U.S. Nuclear Regulatory Commission, NRC Data, Reactor Oversight Process: Findings and Violations, https://www.nrc.gov/documents-reports/nrc-data
+# nrc_rop_findings: File holds 18240 rows, one snapshot; the previous file held 18240 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nrc_rop_findings,nrc_rop:Arkansas Nuclear One,findings,2015-01-01T00:00:00Z,140.0,findings issued 2015 to 2024,Arkansas Nuclear One
+nrc_rop_findings,nrc_rop:Beaver Valley,findings,2015-01-01T00:00:00Z,62.0,findings issued 2015 to 2024,Beaver Valley
+nrc_rop_findings,nrc_rop:Braidwood,findings,2015-01-01T00:00:00Z,65.0,findings issued 2015 to 2024,Braidwood
+nrc_rop_findings,nrc_rop:Browns Ferry,findings,2015-01-01T00:00:00Z,107.0,findings issued 2015 to 2024,Browns Ferry
+nrc_rop_findings,nrc_rop:Brunswick,findings,2015-01-01T00:00:00Z,64.0,findings issued 2015 to 2024,Brunswick
+nrc_rop_findings,nrc_rop:Byron,findings,2015-01-01T00:00:00Z,69.0,findings issued 2015 to 2024,Byron
+nrc_rop_findings,nrc_rop:Callaway,findings,2015-01-01T00:00:00Z,89.0,findings issued 2015 to 2024,Callaway
+nrc_rop_findings,nrc_rop:Calvert Cliffs,findings,2015-01-01T00:00:00Z,59.0,findings issued 2015 to 2024,Calvert Cliffs
+nrc_rop_findings,nrc_rop:Catawba,findings,2015-01-01T00:00:00Z,45.0,findings issued 2015 to 2024,Catawba
+nrc_rop_findings,nrc_rop:Clinton,findings,2015-01-01T00:00:00Z,119.0,findings issued 2015 to 2024,Clinton
+nrc_rop_findings,nrc_rop:Columbia Generating Station,findings,2015-01-01T00:00:00Z,105.0,findings issued 2015 to 2024,Columbia Generating Station
+nrc_rop_findings,nrc_rop:Comanche Peak,findings,2015-01-01T00:00:00Z,160.0,findings issued 2015 to 2024,Comanche Peak
+nrc_rop_findings,nrc_rop:Cooper,findings,2015-01-01T00:00:00Z,104.0,findings issued 2015 to 2024,Cooper
+nrc_rop_findings,nrc_rop:D.C. Cook,findings,2015-01-01T00:00:00Z,103.0,findings issued 2015 to 2024,D.C. Cook
+nrc_rop_findings,nrc_rop:Davis-Besse,findings,2015-01-01T00:00:00Z,81.0,findings issued 2015 to 2024,Davis-Besse
+nrc_rop_findings,nrc_rop:Diablo Canyon,findings,2015-01-01T00:00:00Z,90.0,findings issued 2015 to 2024,Diablo Canyon
+nrc_rop_findings,nrc_rop:Dresden,findings,2015-01-01T00:00:00Z,77.0,findings issued 2015 to 2024,Dresden
+nrc_rop_findings,nrc_rop:Duane Arnold,findings,2015-01-01T00:00:00Z,46.0,findings issued 2015 to 2024,Duane Arnold
+nrc_rop_findings,nrc_rop:Farley,findings,2015-01-01T00:00:00Z,81.0,findings issued 2015 to 2024,Farley
+nrc_rop_findings,nrc_rop:Fermi,findings,2015-01-01T00:00:00Z,149.0,findings issued 2015 to 2024,Fermi
+nrc_rop_findings,nrc_rop:FitzPatrick,findings,2015-01-01T00:00:00Z,74.0,findings issued 2015 to 2024,FitzPatrick
+nrc_rop_findings,nrc_rop:Fort Calhoun,findings,2015-01-01T00:00:00Z,53.0,findings issued 2015 to 2024,Fort Calhoun
+nrc_rop_findings,nrc_rop:Ginna,findings,2015-01-01T00:00:00Z,40.0,findings issued 2015 to 2024,Ginna
+nrc_rop_findings,nrc_rop:Grand Gulf,findings,2015-01-01T00:00:00Z,202.0,findings issued 2015 to 2024,Grand Gulf
+nrc_rop_findings,nrc_rop:Harris,findings,2015-01-01T00:00:00Z,53.0,findings issued 2015 to 2024,Harris
+nrc_rop_findings,nrc_rop:Hatch,findings,2015-01-01T00:00:00Z,67.0,findings issued 2015 to 2024,Hatch
+nrc_rop_findings,nrc_rop:Hope Creek,findings,2015-01-01T00:00:00Z,85.0,findings issued 2015 to 2024,Hope Creek
+nrc_rop_findings,nrc_rop:Indian Point,findings,2015-01-01T00:00:00Z,74.0,findings issued 2015 to 2024,Indian Point
+nrc_rop_findings,nrc_rop:LaSalle,findings,2015-01-01T00:00:00Z,98.0,findings issued 2015 to 2024,LaSalle
+nrc_rop_findings,nrc_rop:Limerick,findings,2015-01-01T00:00:00Z,57.0,findings issued 2015 to 2024,Limerick
+nrc_rop_findings,nrc_rop:McGuire,findings,2015-01-01T00:00:00Z,41.0,findings issued 2015 to 2024,McGuire
+nrc_rop_findings,nrc_rop:Millstone,findings,2015-01-01T00:00:00Z,124.0,findings issued 2015 to 2024,Millstone
+nrc_rop_findings,nrc_rop:Monticello,findings,2015-01-01T00:00:00Z,61.0,findings issued 2015 to 2024,Monticello
+nrc_rop_findings,nrc_rop:Nine Mile Point,findings,2015-01-01T00:00:00Z,54.0,findings issued 2015 to 2024,Nine Mile Point
+nrc_rop_findings,nrc_rop:North Anna,findings,2015-01-01T00:00:00Z,44.0,findings issued 2015 to 2024,North Anna
+nrc_rop_findings,nrc_rop:Oconee,findings,2015-01-01T00:00:00Z,79.0,findings issued 2015 to 2024,Oconee
+nrc_rop_findings,nrc_rop:Oyster Creek,findings,2015-01-01T00:00:00Z,35.0,findings issued 2015 to 2024,Oyster Creek
+nrc_rop_findings,nrc_rop:Palisades,findings,2015-01-01T00:00:00Z,50.0,findings issued 2015 to 2024,Palisades
+nrc_rop_findings,nrc_rop:Palo Verde,findings,2015-01-01T00:00:00Z,95.0,findings issued 2015 to 2024,Palo Verde
+nrc_rop_findings,nrc_rop:Peach Bottom,findings,2015-01-01T00:00:00Z,69.0,findings issued 2015 to 2024,Peach Bottom
+nrc_rop_findings,nrc_rop:Perry,findings,2015-01-01T00:00:00Z,81.0,findings issued 2015 to 2024,Perry
+nrc_rop_findings,nrc_rop:Pilgrim,findings,2015-01-01T00:00:00Z,105.0,findings issued 2015 to 2024,Pilgrim
+nrc_rop_findings,nrc_rop:Point Beach,findings,2015-01-01T00:00:00Z,69.0,findings issued 2015 to 2024,Point Beach
+nrc_rop_findings,nrc_rop:Prairie Island,findings,2015-01-01T00:00:00Z,82.0,findings issued 2015 to 2024,Prairie Island
+nrc_rop_findings,nrc_rop:Quad Cities,findings,2015-01-01T00:00:00Z,78.0,findings issued 2015 to 2024,Quad Cities
+nrc_rop_findings,nrc_rop:River Bend,findings,2015-01-01T00:00:00Z,175.0,findings issued 2015 to 2024,River Bend
+nrc_rop_findings,nrc_rop:Robinson,findings,2015-01-01T00:00:00Z,34.0,findings issued 2015 to 2024,Robinson
+nrc_rop_findings,nrc_rop:Saint Lucie,findings,2015-01-01T00:00:00Z,66.0,findings issued 2015 to 2024,Saint Lucie
+nrc_rop_findings,nrc_rop:Salem,findings,2015-01-01T00:00:00Z,107.0,findings issued 2015 to 2024,Salem
+nrc_rop_findings,nrc_rop:Seabrook,findings,2015-01-01T00:00:00Z,55.0,findings issued 2015 to 2024,Seabrook
+nrc_rop_findings,nrc_rop:Sequoyah,findings,2015-01-01T00:00:00Z,78.0,findings issued 2015 to 2024,Sequoyah
+nrc_rop_findings,nrc_rop:South Texas Project,findings,2015-01-01T00:00:00Z,109.0,findings issued 2015 to 2024,South Texas Project
+nrc_rop_findings,nrc_rop:Summer,findings,2015-01-01T00:00:00Z,59.0,findings issued 2015 to 2024,Summer
+nrc_rop_findings,nrc_rop:Surry,findings,2015-01-01T00:00:00Z,69.0,findings issued 2015 to 2024,Surry
+nrc_rop_findings,nrc_rop:Susquehanna,findings,2015-01-01T00:00:00Z,97.0,findings issued 2015 to 2024,Susquehanna
+nrc_rop_findings,nrc_rop:Three Mile Island,findings,2015-01-01T00:00:00Z,16.0,findings issued 2015 to 2024,Three Mile Island
+nrc_rop_findings,nrc_rop:Turkey Point,findings,2015-01-01T00:00:00Z,105.0,findings issued 2015 to 2024,Turkey Point
+nrc_rop_findings,nrc_rop:Vermont Yankee,findings,2015-01-01T00:00:00Z,4.0,findings issued 2015 to 2024,Vermont Yankee
+nrc_rop_findings,nrc_rop:Vogtle,findings,2015-01-01T00:00:00Z,75.0,findings issued 2015 to 2024,Vogtle
+nrc_rop_findings,nrc_rop:Vogtle AP 1000,findings,2015-01-01T00:00:00Z,20.0,findings issued 2015 to 2024,Vogtle AP 1000
+nrc_rop_findings,nrc_rop:Waterford,findings,2015-01-01T00:00:00Z,126.0,findings issued 2015 to 2024,Waterford
+nrc_rop_findings,nrc_rop:Watts Bar,findings,2015-01-01T00:00:00Z,130.0,findings issued 2015 to 2024,Watts Bar
+nrc_rop_findings,nrc_rop:Wolf Creek,findings,2015-01-01T00:00:00Z,130.0,findings issued 2015 to 2024,Wolf Creek
+nrc_rop_findings,nrc_rop:Arkansas Nuclear One,findings more serious than green,2015-01-01T00:00:00Z,12.0,"findings more serious than green, 2015 to 2024",Arkansas Nuclear One
+nrc_rop_findings,nrc_rop:Browns Ferry,findings more serious than green,2015-01-01T00:00:00Z,7.0,"findings more serious than green, 2015 to 2024",Browns Ferry
+nrc_rop_findings,nrc_rop:Calvert Cliffs,findings more serious than green,2015-01-01T00:00:00Z,5.0,"findings more serious than green, 2015 to 2024",Calvert Cliffs
+nrc_rop_findings,nrc_rop:Catawba,findings more serious than green,2015-01-01T00:00:00Z,4.0,"findings more serious than green, 2015 to 2024",Catawba
+nrc_rop_findings,nrc_rop:Clinton,findings more serious than green,2015-01-01T00:00:00Z,12.0,"findings more serious than green, 2015 to 2024",Clinton
+nrc_rop_findings,nrc_rop:Columbia Generating Station,findings more serious than green,2015-01-01T00:00:00Z,3.0,"findings more serious than green, 2015 to 2024",Columbia Generating Station
+nrc_rop_findings,nrc_rop:Comanche Peak,findings more serious than green,2015-01-01T00:00:00Z,3.0,"findings more serious than green, 2015 to 2024",Comanche Peak
+nrc_rop_findings,nrc_rop:Davis-Besse,findings more serious than green,2015-01-01T00:00:00Z,14.0,"findings more serious than green, 2015 to 2024",Davis-Besse
+nrc_rop_findings,nrc_rop:Diablo Canyon,findings more serious than green,2015-01-01T00:00:00Z,4.0,"findings more serious than green, 2015 to 2024",Diablo Canyon
+nrc_rop_findings,nrc_rop:Dresden,findings more serious than green,2015-01-01T00:00:00Z,9.0,"findings more serious than green, 2015 to 2024",Dresden
+nrc_rop_findings,nrc_rop:Duane Arnold,findings more serious than green,2015-01-01T00:00:00Z,2.0,"findings more serious than green, 2015 to 2024",Duane Arnold
+nrc_rop_findings,nrc_rop:Farley,findings more serious than green,2015-01-01T00:00:00Z,4.0,"findings more serious than green, 2015 to 2024",Farley
+nrc_rop_findings,nrc_rop:Fermi,findings more serious than green,2015-01-01T00:00:00Z,3.0,"findings more serious than green, 2015 to 2024",Fermi
+nrc_rop_findings,nrc_rop:FitzPatrick,findings more serious than green,2015-01-01T00:00:00Z,3.0,"findings more serious than green, 2015 to 2024",FitzPatrick
+nrc_rop_findings,nrc_rop:Ginna,findings more serious than green,2015-01-01T00:00:00Z,3.0,"findings more serious than green, 2015 to 2024",Ginna
+nrc_rop_findings,nrc_rop:Grand Gulf,findings more serious than green,2015-01-01T00:00:00Z,2.0,"findings more serious than green, 2015 to 2024",Grand Gulf
+nrc_rop_findings,nrc_rop:Harris,findings more serious than green,2015-01-01T00:00:00Z,2.0,"findings more serious than green, 2015 to 2024",Harris
+nrc_rop_findings,nrc_rop:Hope Creek,findings more serious than green,2015-01-01T00:00:00Z,2.0,"findings more serious than green, 2015 to 2024",Hope Creek
+nrc_rop_findings,nrc_rop:Limerick,findings more serious than green,2015-01-01T00:00:00Z,1.0,"findings more serious than green, 2015 to 2024",Limerick
+nrc_rop_findings,nrc_rop:Millstone,findings more serious than green,2015-01-01T00:00:00Z,7.0,"findings more serious than green, 2015 to 2024",Millstone
+nrc_rop_findings,nrc_rop:Monticello,findings more serious than green,2015-01-01T00:00:00Z,6.0,"findings more serious than green, 2015 to 2024",Monticello
+nrc_rop_findings,nrc_rop:North Anna,findings more serious than green,2015-01-01T00:00:00Z,1.0,"findings more serious than green, 2015 to 2024",North Anna
+nrc_rop_findings,nrc_rop:Oconee,findings more serious than green,2015-01-01T00:00:00Z,2.0,"findings more serious than green, 2015 to 2024",Oconee
+nrc_rop_findings,nrc_rop:Oyster Creek,findings more serious than green,2015-01-01T00:00:00Z,12.0,"findings more serious than green, 2015 to 2024",Oyster Creek
+nrc_rop_findings,nrc_rop:Palisades,findings more serious than green,2015-01-01T00:00:00Z,2.0,"findings more serious than green, 2015 to 2024",Palisades
+nrc_rop_findings,nrc_rop:Peach Bottom,findings more serious than green,2015-01-01T00:00:00Z,2.0,"findings more serious than green, 2015 to 2024",Peach Bottom
+nrc_rop_findings,nrc_rop:Perry,findings more serious than green,2015-01-01T00:00:00Z,2.0,"findings more serious than green, 2015 to 2024",Perry
+nrc_rop_findings,nrc_rop:Pilgrim,findings more serious than green,2015-01-01T00:00:00Z,8.0,"findings more serious than green, 2015 to 2024",Pilgrim
+nrc_rop_findings,nrc_rop:Point Beach,findings more serious than green,2015-01-01T00:00:00Z,1.0,"findings more serious than green, 2015 to 2024",Point Beach
+nrc_rop_findings,nrc_rop:Quad Cities,findings more serious than green,2015-01-01T00:00:00Z,2.0,"findings more serious than green, 2015 to 2024",Quad Cities
+nrc_rop_findings,nrc_rop:River Bend,findings more serious than green,2015-01-01T00:00:00Z,6.0,"findings more serious than green, 2015 to 2024",River Bend
+nrc_rop_findings,nrc_rop:Saint Lucie,findings more serious than green,2015-01-01T00:00:00Z,4.0,"findings more serious than green, 2015 to 2024",Saint Lucie
+nrc_rop_findings,nrc_rop:Sequoyah,findings more serious than green,2015-01-01T00:00:00Z,5.0,"findings more serious than green, 2015 to 2024",Sequoyah
+nrc_rop_findings,nrc_rop:South Texas Project,findings more serious than green,2015-01-01T00:00:00Z,2.0,"findings more serious than green, 2015 to 2024",South Texas Project
+nrc_rop_findings,nrc_rop:Summer,findings more serious than green,2015-01-01T00:00:00Z,5.0,"findings more serious than green, 2015 to 2024",Summer
+nrc_rop_findings,nrc_rop:Surry,findings more serious than green,2015-01-01T00:00:00Z,2.0,"findings more serious than green, 2015 to 2024",Surry
+nrc_rop_findings,nrc_rop:Susquehanna,findings more serious than green,2015-01-01T00:00:00Z,2.0,"findings more serious than green, 2015 to 2024",Susquehanna
+nrc_rop_findings,nrc_rop:Vogtle,findings more serious than green,2015-01-01T00:00:00Z,8.0,"findings more serious than green, 2015 to 2024",Vogtle
+nrc_rop_findings,nrc_rop:Waterford,findings more serious than green,2015-01-01T00:00:00Z,5.0,"findings more serious than green, 2015 to 2024",Waterford
+nrc_rop_findings,nrc_rop:Watts Bar,findings more serious than green,2015-01-01T00:00:00Z,4.0,"findings more serious than green, 2015 to 2024",Watts Bar
+nrc_rop_findings,nrc_rop:Wolf Creek,findings more serious than green,2015-01-01T00:00:00Z,6.0,"findings more serious than green, 2015 to 2024",Wolf Creek

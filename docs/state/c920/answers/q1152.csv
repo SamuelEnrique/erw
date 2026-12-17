@@ -1,0 +1,19 @@
+# Chain 920, q1152: In which months of the year did America's offshore oil and gas platforms report the most incidents, 2018 to 2024, and how quiet is December?
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:29:56Z
+# Careful: BSEE's offshore incident statistics, every incident reported (fires, injuries, lifting, gas releases, collisions and others), by the month of the year it happened. The table holds 2018 and 2020 to 2024 (2019 is not held); per day divides by the days of that month over the six years.
+# bsee_offshore_incidents: Retrieved: 20261024T023320Z (UTC) by warehouse/connectors/bsee_incidents.py
+# bsee_offshore_incidents: Source: bsee:offshore_incidents Bureau of Safety and Environmental Enforcement, Offshore Incident Statistics, https://www.bsee.gov/stats-facts/offshore-incident-statistics
+# bsee_offshore_incidents: File holds 4818 rows, one snapshot; the previous file held 4818 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+bsee_offshore_incidents,bsee:incidents,incidents,2018-01-01T00:00:00Z,373.0,"incidents begun in the month of the year, 2018 and 2020 to 2024",01
+bsee_offshore_incidents,bsee:incidents,incidents,2018-02-01T00:00:00Z,434.0,"incidents begun in the month of the year, 2018 and 2020 to 2024",02
+bsee_offshore_incidents,bsee:incidents,incidents,2018-03-01T00:00:00Z,429.0,"incidents begun in the month of the year, 2018 and 2020 to 2024",03
+bsee_offshore_incidents,bsee:incidents,incidents,2018-04-01T00:00:00Z,412.0,"incidents begun in the month of the year, 2018 and 2020 to 2024",04
+bsee_offshore_incidents,bsee:incidents,incidents,2018-05-01T00:00:00Z,383.0,"incidents begun in the month of the year, 2018 and 2020 to 2024",05
+bsee_offshore_incidents,bsee:incidents,incidents,2018-06-01T00:00:00Z,401.0,"incidents begun in the month of the year, 2018 and 2020 to 2024",06
+bsee_offshore_incidents,bsee:incidents,incidents,2018-07-01T00:00:00Z,429.0,"incidents begun in the month of the year, 2018 and 2020 to 2024",07
+bsee_offshore_incidents,bsee:incidents,incidents,2018-08-01T00:00:00Z,406.0,"incidents begun in the month of the year, 2018 and 2020 to 2024",08
+bsee_offshore_incidents,bsee:incidents,incidents,2018-09-01T00:00:00Z,427.0,"incidents begun in the month of the year, 2018 and 2020 to 2024",09
+bsee_offshore_incidents,bsee:incidents,incidents,2018-10-01T00:00:00Z,393.0,"incidents begun in the month of the year, 2018 and 2020 to 2024",10
+bsee_offshore_incidents,bsee:incidents,incidents,2018-11-01T00:00:00Z,391.0,"incidents begun in the month of the year, 2018 and 2020 to 2024",11
+bsee_offshore_incidents,bsee:incidents,incidents,2018-12-01T00:00:00Z,340.0,"incidents begun in the month of the year, 2018 and 2020 to 2024",12
