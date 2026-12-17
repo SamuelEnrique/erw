@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:34 UTC
+
+- **C940-269, eye read 84 (table124, seed 94084, `runs/c940/eye84/`): no mend.**
+  - Kept rows: 57 of 60 right; 3 Known limits: CenterPoint's cumulative energization chart (K2) and WEC's Port Washington copies with no state (K28, K44).
+  - Right, read in full: Ameren's "estimated total load growth" (K3, K10, K16), not stated, as C940-173 found. FirstEnergy's WV/MD panel of 8 November 2024, "Projected data center growth through 2033 of +3,000MW", names two states and so takes none (K13). Black Hills's "600 MW in our five-year plan by 2030", whose sentence names Wyoming (K22). WEC's "1,400 MW of Additional Load through 2028", Wisconsin named (K31). FirstEnergy's "additional interest of 6+ GWs not yet in pipeline", asked (K48).
+  - Dropped sentences: 60 of 60 right. PSEG's 3,600 MW is capacity cleared in an auction (D33). The 2 Fortis figures are Q7 (D39, D41).
+
 ## 18:32 UTC
 
 - **C940-268, eye read 83 (table124, seed 94083, `runs/c940/eye83/`): no mend.**
