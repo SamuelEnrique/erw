@@ -1,5 +1,5 @@
 # Chain 920, q1350: In how many states was solar a tenth or more of power plant capacity in 2024, against 2019?
-# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:15:18Z
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:17:33Z
 # Careful: EIA's net summer capacity by state, all producers: solar (photovoltaic and solar thermal, plants of 1 MW or more; rooftop panels are not in it) over all sources. A solar farm's capacity counts its full output, which it reaches only around midday in sun.
 # eia_state_capacity_annual: Retrieved: 20261021T211401Z (UTC) by warehouse/connectors/eia_state_capacity.py; 0 requests of 20
 # eia_state_capacity_annual: Source: eia:electricity/state-electricity-profiles/capability U.S. Energy Information Administration, State Electricity Profiles, net summer capacity (API v2, route electricity/state-electricity-profiles/capability), https://www.eia.gov/electricity/state/

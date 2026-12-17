@@ -236,6 +236,11 @@ def main():
     set_("q1341", f, "count_rise_over_10", sum(1 for b in hit if pc(rec[b][3], rec[b][1]) >= 10))
     h1 = [b for b in hit if pc(rec[b][3], rec[b][1]) >= 1]
     set_("q1341", f, "count_1pct", len(h1)); set_("q1341", f, "list_1pct", " ".join(h1))
+    u48 = d[(d.b == "US48") & (d.y >= "2019") & (d.day <= "2026-12-13")]
+    for y in range(2019, 2027):
+        uu = dict(zip(u48[u48.y == str(y)].day, u48[u48.y == str(y)].v))
+        set_("q1341", f, f"us48_max_{y}", uu[first_max(uu)]); set_("q1341", f, f"us48_max_day_{y}", first_max(uu))
+        CSVROWS["q1341"].append(row(T, "eia930:US48", "demand_mwh_year_max", f"{first_max(uu)}T00:00:00Z", uu[first_max(uu)], f"the lower 48: busiest day of {y}{' to 13 December' if y == 2026 else ''} (MWh)", f"US48 max {y}"))
     big = [b for b in order({b: rec[b][3] for b in hit})[:6]]
     winter = [b for b in hit if rec[b][2][5:7] in ("01", "02", "12")]
     A["q1341"]["sentence"] = (f"Of the {f['held']} grid operators EIA has reported every year since 2019, {f['count']} had a busier day in 2026 (to 13 December) than any "
@@ -606,6 +611,16 @@ def main():
     set_("q1358", f, "USA_pct", pc(W[("USA", "2", "2024")], W[("USA", "2", "2014")])); set_("q1358", f, "USA_twh_2024", W[("USA", "2", "2024")] / 1e6)
     for y in range(2014, 2025):
         set_("q1358", f, f"CHN_run_{y}", W[("CHN", "2", str(y))] / 1e6); set_("q1358", f, f"USA_run_{y}", W[("USA", "2", str(y))] / 1e6)
+    add = {c: (W[(c, "2", "2024")] - W[(c, "2", "2014")]) / 1e6 for c in st}
+    set_("q1358", f, "added_top6", " ".join(order(add)[:6]))
+    for c in order(add)[:6]:
+        set_("q1358", f, f"{c}_added_twh", add[c])
+    for c in st:
+        for y in ("2014", "2024"):
+            CSVROWS["q1358"].append(row(T, f"eia_intl:{c}:2", "generation_twh", f"{y}-01-01T00:00:00Z", W[(c, "2", y)] / 1e6, f"{WN[c]}: electricity generated (TWh)", f"{c} {y}"))
+    for c in ("CHN", "USA"):
+        for y in range(2015, 2024):
+            CSVROWS["q1358"].append(row(T, f"eia_intl:{c}:2", "generation_twh", f"{y}-01-01T00:00:00Z", W[(c, "2", str(y))] / 1e6, f"{WN[c]}: electricity generated (TWh)", f"{c} {y}"))
     set_("q1358", f, "CHN_twh_2014", W[("CHN", "2", "2014")] / 1e6); set_("q1358", f, "CHN_twh_2024", W[("CHN", "2", "2024")] / 1e6)
     A["q1358"]["sentence"] = (f"Of the {f['held']} countries that generated 10 TWh or more in 2014, {f['count']} made half as much again or more in 2024 "
                               f"({cn_(hit)}), all in Asia but Colombia, Ghana and Morocco; {f['count_double']} doubled it. China added "

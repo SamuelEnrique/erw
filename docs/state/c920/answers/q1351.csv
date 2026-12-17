@@ -1,5 +1,5 @@
 # Chain 920, q1351: In how many states did 100,000 homes or more have net-metered systems (nearly all rooftop solar) in 2024, against 2014?
-# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:15:18Z
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:17:33Z
 # Careful: EIA's net-metering customers by state, residential, all technologies: homes whose own generator (nearly always rooftop solar) sends power back to the grid for a credit. The split by technology ends in 2019. A home with solar on a tariff that is not net metering is not counted.
 # eia_net_metering_state_annual: Retrieved: 20261021T214823Z (UTC) by warehouse/connectors/eia_net_metering.py; 0 requests of 6
 # eia_net_metering_state_annual: Source: eia:electricity/state-electricity-profiles/net-metering U.S. Energy Information Administration, State Electricity Profiles, net metering (API v2, route electricity/state-electricity-profiles/net-metering), https://www.eia.gov/electricity/state/

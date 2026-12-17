@@ -190,6 +190,9 @@ def q1341():
     put("q1341", "count_rise_over_10", sum(1 for b in hit if R2["q1341"][f"{b}_rise_pct"] >= 10))
     h1 = [b for b in hit if R2["q1341"][f"{b}_rise_pct"] >= 1]
     put("q1341", "count_1pct", len(h1)); put("q1341", "list_1pct", " ".join(h1))
+    for y in range(2019, 2027):
+        u = {day: v for (bb, day), v in d.items() if bb == "US48" and day[:4] == str(y) and day <= "2026-12-13"}
+        put("q1341", f"us48_max_{y}", max(u.values())); put("q1341", f"us48_max_day_{y}", top(u))
 
 
 def q1342():
@@ -519,6 +522,10 @@ def q1358():
     put("q1358", "USA_pct", pct(g[("USA", "2", "2024")], g[("USA", "2", "2014")])); put("q1358", "USA_twh_2024", g[("USA", "2", "2024")] / 1e6)
     for y in range(2014, 2025):
         put("q1358", f"CHN_run_{y}", g[("CHN", "2", str(y))] / 1e6); put("q1358", f"USA_run_{y}", g[("USA", "2", str(y))] / 1e6)
+    add = {c: (g[(c, "2", "2024")] - g[(c, "2", "2014")]) / 1e6 for c in st}
+    put("q1358", "added_top6", " ".join(order(add)[:6]))
+    for c in order(add)[:6]:
+        put("q1358", f"{c}_added_twh", add[c])
     put("q1358", "CHN_twh_2014", g[("CHN", "2", "2014")] / 1e6); put("q1358", "CHN_twh_2024", g[("CHN", "2", "2024")] / 1e6)
 
 

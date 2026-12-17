@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T05:15:18Z",
+ "built": "2026-12-17T05:17:33Z",
  "tables": {
   "eia930_daily_demand": [
    "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows",
@@ -187,7 +187,23 @@
     "count_jul_aug": 11,
     "count_rise_over_10": 2,
     "count_1pct": 15,
-    "list_1pct": "AZPS CPLE EPE ERCO FPC FPL HST MISO NEVP PACE PJM PNM PSCO SC SRP"
+    "list_1pct": "AZPS CPLE EPE ERCO FPC FPL HST MISO NEVP PACE PJM PNM PSCO SC SRP",
+    "us48_max_2019": 14183758.0,
+    "us48_max_day_2019": "2019-07-19",
+    "us48_max_2020": 13690970.0,
+    "us48_max_day_2020": "2020-07-20",
+    "us48_max_2021": 14192700.0,
+    "us48_max_day_2021": "2021-08-12",
+    "us48_max_2022": 14798640.0,
+    "us48_max_day_2022": "2022-07-20",
+    "us48_max_2023": 14768579.0,
+    "us48_max_day_2023": "2023-07-27",
+    "us48_max_2024": 14842467.0,
+    "us48_max_day_2024": "2024-07-15",
+    "us48_max_2025": 15349589.0,
+    "us48_max_day_2025": "2025-07-29",
+    "us48_max_2026": 15289292.0,
+    "us48_max_day_2026": "2026-07-02"
    },
    "spec": [],
    "tables": [
@@ -900,6 +916,13 @@
     "USA_run_2023": 4256.67683208,
     "CHN_run_2024": 10161.504461,
     "USA_run_2024": 4392.55234623,
+    "added_top6": "CHN IND USA IDN VNM BRA",
+    "CHN_added_twh": 4375.433461,
+    "IND_added_twh": 724.377552148,
+    "USA_added_twh": 287.75554490999934,
+    "IDN_added_twh": 179.65658,
+    "VNM_added_twh": 178.09969859600002,
+    "BRA_added_twh": 141.73347,
     "CHN_twh_2014": 5786.071,
     "CHN_twh_2024": 10161.504461
    },
