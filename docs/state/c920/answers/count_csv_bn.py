@@ -118,11 +118,12 @@ def q1261():
     rev = collections.defaultdict(float); sal = collections.defaultdict(float); cus = collections.defaultdict(float); nm = {}; ms = collections.defaultdict(set)
     for r in rows("eia861m_utility_sales_monthly"):
         y = r["ts_utc"][:4]; m = r["ts_utc"][5:7]; u = r["x_utility_number"]
-        if y in ("2019", "2026") and m <= "07" and r["variable"] in ("residential_revenue", "residential_sales"):
+        if "2017" <= y <= "2026" and m <= "07" and r["variable"] in ("residential_revenue", "residential_sales"):
             v = flt(r["value"])
             if v is None:
                 continue
             (rev if r["variable"] == "residential_revenue" else sal)[(u, y)] += v; ms[(u, y)].add(m)
+            (rev if r["variable"] == "residential_revenue" else sal)[("ALL", y)] += v
         if r["ts_utc"][:7] == "2026-07" and r["variable"] == "residential_customers" and flt(r["value"]) is not None:
             cus[u] += float(r["value"]); nm[u] = r["node"]
     big = [u for u in cus if cus[u] >= 1e6 and len(ms[(u, "2026")]) == 7 and len(ms[(u, "2019")]) == 7 and sal[(u, "2026")] > 0 and sal[(u, "2019")] > 0]
@@ -133,6 +134,12 @@ def q1261():
         put("q1261", f"rank{i + 1}", u); put("q1261", f"rank{i + 1}_name", nm[u]); put("q1261", f"rank{i + 1}_cents_2026", p26[u]); put("q1261", f"rank{i + 1}_cents_2019", p19[u])
         put("q1261", f"rank{i + 1}_change_pct", pct(p26[u], p19[u])); put("q1261", f"rank{i + 1}_homes_2026_07", cus[u])
     put("q1261", "lowest", o[-1]); put("q1261", "lowest_name", nm[o[-1]]); put("q1261", "lowest_cents_2026", p26[o[-1]])
+    for y in range(2017, 2027):
+        y = str(y)
+        put("q1261", f"us_cents_{y}", rev[("ALL", y)] / sal[("ALL", y)] / 10)
+        for i, u in enumerate(o[:2]):
+            put("q1261", f"rank{i + 1}_cents_{y}", rev[(u, y)] / sal[(u, y)] / 10)
+            put("q1261", f"rank{i + 1}_times_us_{y}", R2["q1261"][f"rank{i + 1}_cents_{y}"] / R2["q1261"][f"us_cents_{y}"])
     g = {u: pct(p26[u], p19[u]) for u in big}
     put("q1261", "most_risen", top(g)); put("q1261", "most_risen_name", nm[top(g)]); put("q1261", "most_risen_pct", g[top(g)])
 

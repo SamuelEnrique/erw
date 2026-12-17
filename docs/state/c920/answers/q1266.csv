@@ -1,5 +1,5 @@
 # Chain 920, q1266: In the week of 7 December 2026, how much more did a gallon of diesel cost than a gallon of regular gasoline in each region, against the same week of 2019?
-# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:32:14Z
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:34:10Z
 # Careful: EIA's weekly retail prices, on-highway diesel and regular gasoline, dollars a gallon, taxes included, the weeks of 7 December 2026 and 9 December 2019 (the same week of the year); the regions EIA gives both fuels for.
 # eia_regional_retail_fuel_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # eia_regional_retail_fuel_prices: Retrieved: 20261216T085310Z (UTC) by warehouse/connectors/eia_board.py

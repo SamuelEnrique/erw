@@ -1,5 +1,5 @@
 # Chain 920, q1265: Which large American utility's customers saw their yearly hours without power rise the most from 2015 to 2025?
-# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:32:14Z
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:34:10Z
 # Careful: EIA-861 reliability, SAIDI by the IEEE standard with major event days included: the minutes a customer was without power in the year. Each utility's report for a state, with a million customers or more in 2025 and both years held. A year's figure moves with its storms.
 # eia861_utility_reliability: Retrieved: 20261023T004410Z (UTC) by warehouse/connectors/eia861_reliability.py (the zips as saved by earlier runs)
 # eia861_utility_reliability: Source: eia:eia861:reliability U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Reliability_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

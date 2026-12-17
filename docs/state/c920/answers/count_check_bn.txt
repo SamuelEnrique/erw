@@ -5,23 +5,69 @@ q1261 most_risen: route 2 '15500'  route 1 '15500'  equal
 q1261 most_risen_name: route 2 'Puget Sound Energy Inc'  route 1 'Puget Sound Energy Inc'  equal
 q1261 most_risen_pct: route 2 92.87945559645874  route 1 92.8794555964588  equal
 q1261 rank1: route 2 '4226'  route 1 '4226'  equal
+q1261 rank1_cents_2017: route 2 25.677490071121106  route 1 25.677490071121106  equal
+q1261 rank1_cents_2018: route 2 26.776626189519753  route 1 26.776626189519753  equal
 q1261 rank1_cents_2019: route 2 25.267238848944395  route 1 25.267238848944395  equal
+q1261 rank1_cents_2020: route 2 26.36356193296366  route 1 26.36356193296366  equal
+q1261 rank1_cents_2021: route 2 27.662532601205726  route 1 27.662532601205726  equal
+q1261 rank1_cents_2022: route 2 29.489809719016545  route 1 29.489809719016545  equal
+q1261 rank1_cents_2023: route 2 31.625004743637668  route 1 31.625004743637668  equal
+q1261 rank1_cents_2024: route 2 36.40295492338124  route 1 36.40295492338124  equal
+q1261 rank1_cents_2025: route 2 36.974387810545046  route 1 36.974387810545046  equal
 q1261 rank1_cents_2026: route 2 39.353073054113146  route 1 39.353073054113146  equal
 q1261 rank1_change_pct: route 2 55.747421747894  route 1 55.747421747894  equal
 q1261 rank1_homes_2026_07: route 2 2942969.0  route 1 2942969.0  equal
 q1261 rank1_name: route 2 'Consolidated Edison Co-NY Inc'  route 1 'Consolidated Edison Co-NY Inc'  equal
+q1261 rank1_times_us_2017: route 2 1.9584727433535776  route 1 1.9584727433535782  equal
+q1261 rank1_times_us_2018: route 2 2.0494936355200988  route 1 2.049493635520097  equal
+q1261 rank1_times_us_2019: route 2 1.9329197207040618  route 1 1.9329197207040663  equal
+q1261 rank1_times_us_2020: route 2 2.0091867025337855  route 1 2.009186702533784  equal
+q1261 rank1_times_us_2021: route 2 2.0401081043947755  route 1 2.040108104394771  equal
+q1261 rank1_times_us_2022: route 2 1.9813760822077466  route 1 1.9813760822077504  equal
+q1261 rank1_times_us_2023: route 2 1.9628301537170552  route 1 1.9628301537170532  equal
+q1261 rank1_times_us_2024: route 2 2.2166109480885057  route 1 2.216610948088508  equal
+q1261 rank1_times_us_2025: route 2 2.159312420308634  route 1 2.159312420308632  equal
+q1261 rank1_times_us_2026: route 2 2.1536115126415387  route 1 2.153611512641537  equal
 q1261 rank2: route 2 '14328'  route 1 '14328'  equal
+q1261 rank2_cents_2017: route 2 21.51198995152162  route 1 21.51198995152162  equal
+q1261 rank2_cents_2018: route 2 22.354496335634437  route 1 22.354496335634437  equal
 q1261 rank2_cents_2019: route 2 22.832826050144128  route 1 22.832826050144128  equal
+q1261 rank2_cents_2020: route 2 23.73288124804353  route 1 23.73288124804353  equal
+q1261 rank2_cents_2021: route 2 26.664594108332096  route 1 26.664594108332096  equal
+q1261 rank2_cents_2022: route 2 31.957433001764496  route 1 31.957433001764496  equal
+q1261 rank2_cents_2023: route 2 34.001387695890024  route 1 34.001387695890024  equal
+q1261 rank2_cents_2024: route 2 41.97317510819947  route 1 41.97317510819947  equal
+q1261 rank2_cents_2025: route 2 43.49311070109181  route 1 43.49311070109181  equal
 q1261 rank2_cents_2026: route 2 36.98809007188457  route 1 36.98809007188457  equal
 q1261 rank2_change_pct: route 2 61.99523436412766  route 1 61.99523436412766  equal
 q1261 rank2_homes_2026_07: route 2 1845822.0  route 1 1845822.0  equal
 q1261 rank2_name: route 2 'Pacific Gas & Electric Co.'  route 1 'Pacific Gas & Electric Co.'  equal
+q1261 rank2_times_us_2017: route 2 1.6407618446607648  route 1 1.6407618446607655  equal
+q1261 rank2_times_us_2018: route 2 1.7110220548648538  route 1 1.7110220548648523  equal
+q1261 rank2_times_us_2019: route 2 1.7466894588512913  route 1 1.7466894588512956  equal
+q1261 rank2_times_us_2020: route 2 1.8087005670034708  route 1 1.80870056700347  equal
+q1261 rank2_times_us_2021: route 2 1.966510273120633  route 1 1.966510273120629  equal
+q1261 rank2_times_us_2022: route 2 2.1471719892997783  route 1 2.1471719892997823  equal
+q1261 rank2_times_us_2023: route 2 2.1103221826755165  route 1 2.1103221826755143  equal
+q1261 rank2_times_us_2024: route 2 2.5557870141776164  route 1 2.5557870141776187  equal
+q1261 rank2_times_us_2025: route 2 2.540007277901202  route 1 2.5400072779011995  equal
+q1261 rank2_times_us_2026: route 2 2.0241869421454757  route 1 2.024186942145474  equal
 q1261 rank3: route 2 '11171'  route 1 '11171'  equal
 q1261 rank3_cents_2019: route 2 20.051113855478974  route 1 20.051113855478974  equal
 q1261 rank3_cents_2026: route 2 28.697124436874965  route 1 28.697124436874965  equal
 q1261 rank3_change_pct: route 2 43.11985181328699  route 1 43.11985181328699  equal
 q1261 rank3_homes_2026_07: route 2 1036690.0  route 1 1036690.0  equal
 q1261 rank3_name: route 2 'Long Island Power Authority'  route 1 'Long Island Power Authority'  equal
+q1261 us_cents_2017: route 2 13.110976478106318  route 1 13.110976478106313  equal
+q1261 us_cents_2018: route 2 13.064996019236071  route 1 13.064996019236082  equal
+q1261 us_cents_2019: route 2 13.072058077891025  route 1 13.072058077890995  equal
+q1261 us_cents_2020: route 2 13.121509265274636  route 1 13.121509265274643  equal
+q1261 us_cents_2021: route 2 13.559346458952565  route 1 13.559346458952593  equal
+q1261 us_cents_2022: route 2 14.883499394096626  route 1 14.883499394096598  equal
+q1261 us_cents_2023: route 2 16.111941567510918  route 1 16.111941567510936  equal
+q1261 us_cents_2024: route 2 16.422798486479245  route 1 16.42279848647923  equal
+q1261 us_cents_2025: route 2 17.12322286612895  route 1 17.123222866128966  equal
+q1261 us_cents_2026: route 2 18.273060309676815  route 1 18.27306030967683  equal
 q1261 utilities: route 2 28  route 1 28  equal
 q1262 ca_2024: route 2 2090983.0  route 1 2090983.0  equal
 q1262 ca_2025: route 2 2241381.0  route 1 2241381.0  equal
@@ -393,4 +439,4 @@ q1280 rank5: route 2 'cer_pipe:maritimes_northeast_pipeline_m_np_system:baileyvi
 q1280 rank5_days_2026: route 2 181  route 1 181  equal
 q1280 rank5_m3d_2019: route 2 4262801.104972376  route 1 4262801.104972376  equal
 q1280 rank5_m3d_2026: route 2 4813464.08839779  route 1 4813464.08839779  equal
-395 figures recounted, 0 differ
+441 figures recounted, 0 differ

@@ -1,5 +1,5 @@
 # Chain 920, q1262: Which state added the most homes sending power from their own solar panels back to the grid in 2025, against 2024?
-# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:32:14Z
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:34:09Z
 # Careful: EIA-861's net metering table, residential photovoltaic installations by state, summed over the utilities reporting; EIA counts installations from 2021 (customers before), so 2024 and 2025 are counted alike. An installation is close to a home, not exactly one.
 # eia861_net_metering: Retrieved: 20261023T032005Z (UTC) by warehouse/connectors/eia861_meters_netmetering.py (the zips as saved by earlier runs)
 # eia861_net_metering: Source: eia:eia861:net_metering U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Net_Metering_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

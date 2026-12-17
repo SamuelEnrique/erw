@@ -1,5 +1,5 @@
 # Chain 920, q1267: Which state added the most fast-charging ports for electric cars in 2025, against 2024?
-# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:32:14Z
+# Built by docs/state/c920/answers/build_bn.py, 2026-12-17T03:34:10Z
 # Careful: The Alternative Fuels Data Center's count of public charging ports by state, DC fast ports, near the end of each December. A port is one car charging at once.
 # afdc_ev_charging_state_annual: Retrieved: 20261024T000246Z (UTC) by warehouse/connectors/afdc_ev_charging.py; the workbook retrieved 2026-10-24T00:01:46Z
 # afdc_ev_charging_state_annual: Source: afdc:historical_station_counts U.S. Department of Energy, Alternative Fuels Data Center, Historical Alternative Fueling Station Counts, https://afdc.energy.gov/stations/states

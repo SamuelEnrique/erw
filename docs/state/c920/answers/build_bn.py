@@ -123,7 +123,7 @@ def main():
     parts = []
     for c in read(T, usecols=SER + ["node", "x_utility_number"], chunks=True):
         c = c[c.variable.isin(["residential_revenue", "residential_sales", "residential_customers"])]
-        parts.append(c[(c.ts_utc.str[:4].isin(["2019", "2026"]) & (c.ts_utc.str[5:7] <= "07"))])
+        parts.append(c[((c.ts_utc.str[:4] >= "2017") & (c.ts_utc.str[:4] <= "2026") & (c.ts_utc.str[5:7] <= "07"))])
     d = pd.concat(parts); d["u"] = d.x_utility_number.astype(str); d["y"] = d.ts_utc.str[:4]; d["m"] = d.ts_utc.str[5:7]; d["v"] = num(d.value)
     d = d[d.v.notna()]
     cu = d[(d.variable == "residential_customers") & (d.ts_utc.str[:7] == "2026-07")].groupby("u").v.sum()
@@ -146,12 +146,24 @@ def main():
         set_("q1261", f, f"rank{i + 1}", u); set_("q1261", f, f"rank{i + 1}_name", nm[u]); set_("q1261", f, f"rank{i + 1}_cents_2026", p26[u]); set_("q1261", f, f"rank{i + 1}_cents_2019", p19[u])
         set_("q1261", f, f"rank{i + 1}_change_pct", pc(p26[u], p19[u])); set_("q1261", f, f"rank{i + 1}_homes_2026_07", float(cu[u]))
     set_("q1261", f, "lowest", o[-1]); set_("q1261", f, "lowest_name", nm[o[-1]]); set_("q1261", f, "lowest_cents_2026", p26[o[-1]])
+    s_all = rs.groupby(["y", "variable"]).v.sum()
+    for y in map(str, range(2017, 2027)):
+        usc = float(s_all[(y, "residential_revenue")] / s_all[(y, "residential_sales")] / 10)
+        set_("q1261", f, f"us_cents_{y}", usc)
+        rows.append(row(T, "eia861m:all", "residential_cents_per_kwh_jan_jul", f"{y}-01-01T00:00:00Z", usc, "every utility EIA-861M lists: residential revenue over residential sales, January to July (cents a kWh)", f"all {y}"))
+        for i, u in enumerate(o[:2]):
+            cy = float(s[(u, y, "residential_revenue")] / s[(u, y, "residential_sales")] / 10)
+            set_("q1261", f, f"rank{i + 1}_cents_{y}", cy); set_("q1261", f, f"rank{i + 1}_times_us_{y}", cy / usc)
+            if y not in ("2019", "2026"):
+                rows.append(row(T, f"eia861m:{u}", "residential_cents_per_kwh_jan_jul", f"{y}-01-01T00:00:00Z", cy, f"{nm[u]}: residential revenue over residential sales, January to July (cents a kWh)", f"{u} {y}"))
     g = {u: pc(p26[u], p19[u]) for u in big}
     set_("q1261", f, "most_risen", first_max(g)); set_("q1261", f, "most_risen_name", nm[first_max(g)]); set_("q1261", f, "most_risen_pct", g[first_max(g)])
     A["q1261"]["sentence"] = (f"Of the {len(big)} American utilities serving a million homes or more, Consolidated Edison's homes in New York paid the most for a kilowatt-hour from January "
                               f"to July 2026: {p26[o[0]]:.1f} cents, {f['rank1_change_pct']:.0f}% more than in the same months of 2019 ({p19[o[0]]:.1f} cents). Pacific Gas & Electric's "
                               f"homes came next ({p26[o[1]]:.1f} cents, from {p19[o[1]]:.1f}), then the Long Island Power Authority's ({p26[o[2]]:.1f}). Union Electric's homes in "
-                              f"Missouri paid the least, {p26[o[-1]]:.1f} cents; Puget Sound Energy's price rose the most, {g[first_max(g)]:.0f}%.")
+                              f"Missouri paid the least, {p26[o[-1]]:.1f} cents; Puget Sound Energy's price rose the most, {g[first_max(g)]:.0f}%. Con Edison's homes paid "
+                              f"{f['rank1_times_us_2026']:.2f} times the average of the utilities EIA-861M lists ({f['us_cents_2026']:.1f} cents), against {f['rank1_times_us_2019']:.2f} "
+                              f"times in 2019.")
     assert nm[o[0]] == "Consolidated Edison Co-NY Inc" and nm[o[-1]] == "Union Electric Co - (MO)" and nm[first_max(g)] == "Puget Sound Energy Inc"
 
     # ---------------- q1262
