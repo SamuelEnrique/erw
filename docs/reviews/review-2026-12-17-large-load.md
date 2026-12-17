@@ -36,6 +36,11 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:48 UTC
+
+- **C940-293, figures dropped for any reason that no document of the same company and day keeps, with load and stage words in the 60 characters before and no resource word within 60 characters (`runs/c940/anydrop_near_scan.py`, `runs/c940/probe_ns/anydrop_near_scan.out`; table131): no mend.**
+  - 51, each left out by a rule the method note gives: 23 thresholds (FirstEnergy's "Load study requests of 500MW+", Ameren Missouri's "customers requesting 75 MWs or more", Oncor's "requests over 100MW"); 8 sensitivities (PG&E's "1 GW = 1%-2% Electric Bill Reduction"); 11 earlier values a filing compares with (Black Hills's "previously disclosed pipeline of more than 1 GW", Exelon's "from 6+ GW to 17+ GW", FirstEnergy's "(12.9 GW)", "(4.1 GW)" and "(2.9 GW)", Oncor's chart's earlier quarter); 5 totals of two stages (FirstEnergy's "Total contracted and pipeline demand of 1.8 GW", "Total (pipeline + contracted) data center demand of 24.8 GW", the 27 GW total); FirstEnergy's "Notable Increases vs. 1Q26", whose "+2,475 MW" and "+1,550 MW" are increases (read as two stages, left out either way); PG&E's "Increased by 100 MWs during Q3", a change; Exelon's storage of 30 October 2026 (500 MW, 1.5-3.5 GW); NiSource's option to halve its contract.
+
 ## 19:47 UTC
 
 - **C940-292, figures dropped with "no load word beside the figure" that no document of the same company and day keeps, with load and stage words in the 200 characters before (`runs/c940/noloadword_far_scan.py`, `runs/c940/probe_ns/noloadword_far_scan.out`; table131): no mend.**
