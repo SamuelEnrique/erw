@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:51 UTC
+
+- **C940-235, eye read 71 (table120, seed 94071, `runs/c940/eye71/`): no mend.**
+  - Kept rows: 53 of 60 right; 7 Known limits, each listed: CenterPoint's chart (K2); Oncor's slide of 2 April 2024 (K12); WEC's copies with no state (K23, K32) and its Oracle footnote (K42); CMS's pipeline chart (K46); a NorthWestern slide naming no state (K59).
+  - Dropped sentences: 59 of 60 right; D50 is PG&E's deck of 24 April 2025 (C940-222). AEP's "balance of the approximately 10.4 GW" (28 October 2026) is a row from another sentence of the 10-Q; Fortis's "500 MW to 700 MW at a second site" is Q7.
+
 ## 17:50 UTC
 
 - **C940-234, eye read 70 (table120, seed 94070, `runs/c940/eye70/`): no mend; one Known limit counted exactly.**
