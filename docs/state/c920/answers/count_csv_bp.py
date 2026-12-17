@@ -31,6 +31,9 @@ By rule:
   energy source, every status; the states whose largest source is batteries (MWH).
 - q1313: EIA's state profiles, net metering, residential capacity, all technologies (the table splits technologies only to
   2019, when photovoltaic was 99.0% of the national figure), each year from 2019; the count above 1,000 MW (1 GW).
+- Added after round Y66, its readers' faults (count_csv_bp.py's first version is in git): q1302 the country's use per home (kWh a
+  month) and price (sales-weighted, cents a kWh) for 2019, 2025 and 2026, and the count at $125 and at $175 each year; q1312
+  solar's count without Puerto Rico, the places led by another kind, and the MW of batteries and of every kind by EIA's status.
 - q1314: EIA's coal production by state, all coal and all mining, 2001 and 2024; the states with any.
 - q1315: refused by name: iso_dam_hub_prices's verdict in docs/licenses.md is unsettled, not public; nothing is read.
 - q1316: refused by name: scarcity_hours_by_grid's verdict in docs/licenses.md is unsettled, not public; nothing is read.
@@ -180,6 +183,14 @@ def q1302():
     d = {k[0]: v for k, v in per.items() if k[1] == "2026" and k[0] in STATES51}
     put("q1302", "most_2026", top(d)); put("q1302", "most_2026_usd", d[top(d)]); put("q1302", "least_2026", top(d, False)); put("q1302", "least_2026_usd", d[top(d, False)])
     put("q1302", "us_change_pct", pct(per[("US", "2026")], per[("US", "2019")]))
+    # added after round Y66 (its faults): the country's use per home and price, and the count at two other lines
+    for y in ("2019", "2025", "2026"):
+        ks = [f"{y}-{mm:02d}" for mm in range(1, 10)]
+        put("q1302", f"us_use_kwh_month_{y}", sum(s["US"][k] for k in ks) * 1000 / statistics.mean(c["US"][k] for k in ks) / 9)
+        put("q1302", f"us_price_cents_{y}", sum(p["US"][k] * s["US"][k] for k in ks) / sum(s["US"][k] for k in ks) / 10)
+    for y in [str(x) for x in range(2019, 2027)]:
+        for line in (125, 175):
+            put("q1302", f"count{line}_{y}", sum(1 for (st, yy), v in per.items() if yy == y and st in LOWER48 and v >= line))
 
 
 def q1303():
@@ -334,16 +345,23 @@ def q1311():
 
 
 def q1312():
-    mw = collections.defaultdict(lambda: collections.defaultdict(float))
+    mw = collections.defaultdict(lambda: collections.defaultdict(float)); bst = collections.defaultdict(float); ast = collections.defaultdict(float)
     for r in rows("generator_pipeline_by_grid"):
         a = r["entity"].split(":")
         if r["ts_utc"][:7] == "2026-09" and len(a) == 6 and a[5] == "2027" and r["variable"] == "planned_mw" and flt(r["value"]) is not None:
-            mw[a[2]][a[3]] += float(r["value"])
+            mw[a[2]][a[3]] += float(r["value"]); ast[a[4]] += float(r["value"])
+            if a[3] == "MWH":
+                bst[a[4]] += float(r["value"])
     big = {s: top(d) for s, d in mw.items() if sum(d.values()) > 0}
     bat = sorted(s for s in big if big[s] == "MWH")
     put("q1312", "states", len(big)); put("q1312", "count_batteries", len(bat)); put("q1312", "list_batteries", " ".join(bat))
     put("q1312", "count_solar", sum(1 for s in big if big[s] == "SUN")); put("q1312", "count_gas", sum(1 for s in big if big[s] == "NG")); put("q1312", "count_wind", sum(1 for s in big if big[s] == "WND"))
     put("q1312", "batteries_mw", sum(d.get("MWH", 0) for d in mw.values())); put("q1312", "all_mw", sum(sum(d.values()) for d in mw.values()))
+    # added after round Y66 (its faults): Puerto Rico apart, and the MW by EIA's status
+    put("q1312", "count_solar_states", sum(1 for s in big if big[s] == "SUN" and s != "PR")); put("q1312", "pr_largest", big["PR"])
+    put("q1312", "other_largest", " ".join(f"{s}:{big[s]}" for s in sorted(big) if big[s] not in ("MWH", "SUN", "NG", "WND")))
+    for k in sorted(ast):
+        put("q1312", f"batteries_mw_status_{k}", bst.get(k, 0.0)); put("q1312", f"all_mw_status_{k}", ast[k])
 
 
 def q1313():

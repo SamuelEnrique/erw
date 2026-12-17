@@ -31,6 +31,22 @@ q1301 us_2024: route 2 16.31142857142857  route 1 16.31142857142857  equal
 q1301 us_2025: route 2 17.73  route 1 17.73  equal
 q1301 us_2026: route 2 19.054285714285715  route 1 19.054285714285715  equal
 q1301 us_change_pct: route 2 56.678021848936936  route 1 56.678021848936936  equal
+q1302 count125_2019: route 2 15  route 1 15  equal
+q1302 count125_2020: route 2 13  route 1 13  equal
+q1302 count125_2021: route 2 24  route 1 24  equal
+q1302 count125_2022: route 2 30  route 1 30  equal
+q1302 count125_2023: route 2 31  route 1 31  equal
+q1302 count125_2024: route 2 33  route 1 33  equal
+q1302 count125_2025: route 2 35  route 1 35  equal
+q1302 count125_2026: route 2 42  route 1 42  equal
+q1302 count175_2019: route 2 0  route 1 0  equal
+q1302 count175_2020: route 2 0  route 1 0  equal
+q1302 count175_2021: route 2 0  route 1 0  equal
+q1302 count175_2022: route 2 2  route 1 2  equal
+q1302 count175_2023: route 2 4  route 1 4  equal
+q1302 count175_2024: route 2 2  route 1 2  equal
+q1302 count175_2025: route 2 6  route 1 6  equal
+q1302 count175_2026: route 2 16  route 1 16  equal
 q1302 count_2019: route 2 2  route 1 2  equal
 q1302 count_2020: route 2 1  route 1 1  equal
 q1302 count_2021: route 2 2  route 1 2  equal
@@ -68,6 +84,12 @@ q1302 us_2024: route 2 147.0797088827084  route 1 147.0797088827084  equal
 q1302 us_2025: route 2 155.4721861668703  route 1 155.4721861668703  equal
 q1302 us_2026: route 2 167.6111850188133  route 1 167.6111850188133  equal
 q1302 us_change_pct: route 2 40.552951869047064  route 1 40.552951869047064  equal
+q1302 us_price_cents_2019: route 2 13.06932123158921  route 1 13.06932123158921  equal
+q1302 us_price_cents_2025: route 2 17.138668362669968  route 1 17.138668362669968  equal
+q1302 us_price_cents_2026: route 2 18.185691282153634  route 1 18.185691282153634  equal
+q1302 us_use_kwh_month_2019: route 2 912.4519274394156  route 1 912.4519274394156  equal
+q1302 us_use_kwh_month_2025: route 2 907.1427422302365  route 1 907.1427422302365  equal
+q1302 us_use_kwh_month_2026: route 2 921.6651840081385  route 1 921.6651840081385  equal
 q1303 count_2019: route 2 3  route 1 3  equal
 q1303 count_2026: route 2 19  route 1 19  equal
 q1303 dearest_2019: route 2 'Hawaiian Electric Co Inc'  route 1 'Hawaiian Electric Co Inc'  equal
@@ -203,12 +225,27 @@ q1311 list_2024: route 2 'DC:SOL IA:WND KS:WND ND:WND NM:WND SD:WND'  route 1 'D
 q1311 states_2014: route 2 51  route 1 51  equal
 q1311 states_2024: route 2 51  route 1 51  equal
 q1312 all_mw: route 2 92519.2  route 1 92519.2  equal
+q1312 all_mw_status_L: route 2 18785.3  route 1 18785.3  equal
+q1312 all_mw_status_P: route 2 22058.499999999996  route 1 22058.5  equal
+q1312 all_mw_status_T: route 2 9230.800000000001  route 1 9230.8  equal
+q1312 all_mw_status_TS: route 2 1407.7  route 1 1407.7  equal
+q1312 all_mw_status_U: route 2 29299.199999999997  route 1 29299.2  equal
+q1312 all_mw_status_V: route 2 11737.699999999995  route 1 11737.7  equal
 q1312 batteries_mw: route 2 26847.5  route 1 26847.5  equal
+q1312 batteries_mw_status_L: route 2 6883.7  route 1 6883.7  equal
+q1312 batteries_mw_status_P: route 2 6336.2  route 1 6336.2  equal
+q1312 batteries_mw_status_T: route 2 1395.0  route 1 1395.0  equal
+q1312 batteries_mw_status_TS: route 2 810.0  route 1 810.0  equal
+q1312 batteries_mw_status_U: route 2 8066.2  route 1 8066.2  equal
+q1312 batteries_mw_status_V: route 2 3356.4000000000005  route 1 3356.4  equal
 q1312 count_batteries: route 2 8  route 1 8  equal
 q1312 count_gas: route 2 4  route 1 4  equal
 q1312 count_solar: route 2 30  route 1 30  equal
+q1312 count_solar_states: route 2 29  route 1 29  equal
 q1312 count_wind: route 2 5  route 1 5  equal
 q1312 list_batteries: route 2 'AZ CA CT MA MN MT NJ WV'  route 1 'AZ CA CT MA MN MT NJ WV'  equal
+q1312 other_largest: route 2 'AK:WAT HI:OBS'  route 1 'AK:WAT HI:OBS'  equal
+q1312 pr_largest: route 2 'SUN'  route 1 'SUN'  equal
 q1312 states: route 2 49  route 1 49  equal
 q1313 count_2019: route 2 2  route 1 2  equal
 q1313 count_2020: route 2 2  route 1 2  equal
@@ -272,4 +309,4 @@ q1320 most_net_importer_2019: route 2 'IT'  route 1 'IT'  equal
 q1320 most_net_importer_2019_twh: route 2 25.166  route 1 25.166  equal
 q1320 most_net_importer_2026: route 2 'IT'  route 1 'IT'  equal
 q1320 most_net_importer_2026_twh: route 2 34.549  route 1 34.549  equal
-274 figures recounted, 0 differ
+311 figures recounted, 0 differ

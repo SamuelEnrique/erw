@@ -1,5 +1,5 @@
 # Chain 920, q1314: In how many states was coal mined in 2024, against 2001, and which states stopped?
-# Built by docs/state/c920/answers/build_bp.py, 2026-12-17T04:21:08Z
+# Built by docs/state/c920/answers/build_bp.py, 2026-12-17T04:28:53Z
 # Careful: EIA's coal production by state, all coal and all mining (surface and underground), short tons, 2001 and 2024.
 # eia_coal_production_annual: Retrieved: 20261022T105147Z (UTC) by warehouse/connectors/eia_coal_production.py; 0 requests of 8
 # eia_coal_production_annual: Source: eia:coal/aggregate-production U.S. Energy Information Administration, Annual Coal Report, state aggregates (Form EIA-7A and MSHA Form 7000-2; API v2, route coal/aggregate-production), https://www.eia.gov/coal/annual/

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T04:21:08Z",
+ "built": "2026-12-17T04:28:53Z",
  "tables": {
   "eia_gas_prices_state_monthly": [
    "# Retrieved: 20261021T201723Z (UTC) by warehouse/connectors/eia_gas_prices_state.py; 0 requests of 30",
@@ -189,7 +189,29 @@
     "most_2026_usd": 237.0302735465279,
     "least_2026": "UT",
     "least_2026_usd": 111.37691412879047,
-    "us_change_pct": 40.552951869047064
+    "us_change_pct": 40.552951869047064,
+    "us_use_kwh_month_2019": 912.4519274394156,
+    "us_price_cents_2019": 13.06932123158921,
+    "us_use_kwh_month_2025": 907.1427422302365,
+    "us_price_cents_2025": 17.138668362669968,
+    "us_use_kwh_month_2026": 921.6651840081385,
+    "us_price_cents_2026": 18.185691282153634,
+    "count125_2019": 15,
+    "count175_2019": 0,
+    "count125_2020": 13,
+    "count175_2020": 0,
+    "count125_2021": 24,
+    "count175_2021": 0,
+    "count125_2022": 30,
+    "count175_2022": 2,
+    "count125_2023": 31,
+    "count175_2023": 4,
+    "count125_2024": 33,
+    "count175_2024": 2,
+    "count125_2025": 35,
+    "count175_2025": 6,
+    "count125_2026": 42,
+    "count175_2026": 16
    },
    "spec": [],
    "tables": [
@@ -462,7 +484,7 @@
    "id": "q1312",
    "question": "In how many states are batteries the largest kind of capacity planned to start running in 2027, in EIA's list of September 2026?",
    "status": "answered",
-   "sentence": "Batteries are the largest kind of capacity planned to start running in 2027 in 8 of the 48 states with any and Puerto Rico (none in Puerto Rico), in EIA's list of September 2026: Arizona, California, Connecticut, Massachusetts, Minnesota, Montana, New Jersey and West Virginia. Solar leads in 30, wind in 5, gas in 4. Batteries are 26.8 GW of the 92.5 GW planned.",
+   "sentence": "Batteries are the largest kind of capacity planned to start running in 2027 in 8 of the 48 states with any and Puerto Rico (none in Puerto Rico), in EIA's list of September 2026: Arizona, California, Connecticut, Massachusetts, Minnesota, Montana, New Jersey and West Virginia. Solar leads in 29 states and Puerto Rico, wind in 5, gas in 4, hydro in Alaska and other solid biomass in Hawaii. Batteries are 26.8 GW of the 92.5 GW planned; 11.4 GW of them were under construction.",
    "figures": {
     "states": 49,
     "count_batteries": 8,
@@ -471,7 +493,22 @@
     "count_gas": 4,
     "count_wind": 5,
     "batteries_mw": 26847.5,
-    "all_mw": 92519.2
+    "all_mw": 92519.2,
+    "count_solar_states": 29,
+    "pr_largest": "SUN",
+    "other_largest": "AK:WAT HI:OBS",
+    "batteries_mw_status_L": 6883.7,
+    "all_mw_status_L": 18785.3,
+    "batteries_mw_status_P": 6336.2,
+    "all_mw_status_P": 22058.5,
+    "batteries_mw_status_T": 1395.0,
+    "all_mw_status_T": 9230.8,
+    "batteries_mw_status_TS": 810.0,
+    "all_mw_status_TS": 1407.7,
+    "batteries_mw_status_U": 8066.2,
+    "all_mw_status_U": 29299.2,
+    "batteries_mw_status_V": 3356.4,
+    "all_mw_status_V": 11737.7
    },
    "spec": [],
    "tables": [

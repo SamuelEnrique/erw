@@ -189,6 +189,13 @@ def main():
     dd = {k[0]: v for k, v in per.items() if k[1] == "2026" and k[0] in ST51}
     set_("q1302", f, "most_2026", first_max(dd)); set_("q1302", f, "most_2026_usd", dd[first_max(dd)]); set_("q1302", f, "least_2026", first_min(dd)); set_("q1302", f, "least_2026_usd", dd[first_min(dd)])
     set_("q1302", f, "us_change_pct", pc(per[("US", "2026")], per[("US", "2019")]))
+    # added after round Y66 (its faults): the country's use per home and price, and the count at two other lines
+    us = m[(m.st == "US") & m.y.isin(["2019", "2025", "2026"])].groupby("y").agg(mwh=("mwh", "sum"), cust=("cust", "mean"), usd=("usd", "sum"))
+    for y, r in us.iterrows():
+        set_("q1302", f, f"us_use_kwh_month_{y}", float(r.mwh * 1000 / r.cust / 9)); set_("q1302", f, f"us_price_cents_{y}", float(r.usd / r.mwh / 10))
+    for y in YS19:
+        for line in (125, 175):
+            set_("q1302", f, f"count{line}_{y}", sum(1 for (st_, yy), v in per.items() if yy == y and st_ in L48 and v >= line))
     A["q1302"]["sentence"] = (f"In {f['count_2026']} of the {f['held_2026']} contiguous states with every month held, the average home's electricity bill came to $150 a month or more from "
                               f"January to September 2026, against {f['count_2019']} of {f['held_2019']} in the same months of 2019 (Alabama and Connecticut). Across the country it came "
                               f"to ${per[('US', '2026')]:.0f} a month, {f['us_change_pct']:.0f}% more than in 2019 (${per[('US', '2019')]:.0f}), dollars as paid; the count was "
@@ -388,9 +395,25 @@ def main():
     set_("q1312", f, "states", len(big)); set_("q1312", f, "count_batteries", len(bat)); set_("q1312", f, "list_batteries", " ".join(bat))
     set_("q1312", f, "count_solar", sum(1 for s in big if big[s] == "SUN")); set_("q1312", f, "count_gas", sum(1 for s in big if big[s] == "NG")); set_("q1312", f, "count_wind", sum(1 for s in big if big[s] == "WND"))
     set_("q1312", f, "batteries_mw", float(d[d.src == "MWH"].v.sum())); set_("q1312", f, "all_mw", float(d.v.sum()))
+    # added after round Y66 (its faults): Puerto Rico apart, the MW by EIA's status, and each place's battery MW as rows
+    set_("q1312", f, "count_solar_states", sum(1 for s in big if big[s] == "SUN" and s != "PR")); set_("q1312", f, "pr_largest", big["PR"])
+    set_("q1312", f, "other_largest", " ".join(f"{s}:{big[s]}" for s in sorted(big) if big[s] not in ("MWH", "SUN", "NG", "WND")))
+    d["stt"] = d.entity.str.split(":").str[4]
+    ast = d.groupby("stt").v.sum(); bst = d[d.src == "MWH"].groupby("stt").v.sum()
+    for k in sorted(ast.index):
+        set_("q1312", f, f"batteries_mw_status_{k}", float(bst.get(k, 0.0))); set_("q1312", f, f"all_mw_status_{k}", float(ast[k]))
+    tot = d.groupby("st").v.sum()
+    for s in sorted(big):
+        rows.append(row(T, f"eia860m_pipeline:{s}:MWH", "planned_mw_2027_batteries", "2026-09-01T00:00:00Z", float(g.get((s, "MWH"), 0.0)),
+                                      f"{s}: batteries planned to start in 2027 (MW)", f"{s} batteries"))
+        rows.append(row(T, f"eia860m_pipeline:{s}:ALL", "planned_mw_2027_all", "2026-09-01T00:00:00Z", float(tot[s]),
+                                      f"{s}: every kind planned to start in 2027 (MW)", f"{s} all"))
     A["q1312"]["sentence"] = (f"Batteries are the largest kind of capacity planned to start running in 2027 in {len(bat)} of the {len(big) - 1} states with any and Puerto Rico (none in Puerto Rico), in EIA's list of September "
-                              f"2026: Arizona, California, Connecticut, Massachusetts, Minnesota, Montana, New Jersey and West Virginia. Solar leads in {f['count_solar']}, wind in "
-                              f"{f['count_wind']}, gas in {f['count_gas']}. Batteries are {f['batteries_mw'] / 1000:.1f} GW of the {f['all_mw'] / 1000:.1f} GW planned.")
+                              f"2026: Arizona, California, Connecticut, Massachusetts, Minnesota, Montana, New Jersey and West Virginia. Solar leads in {f['count_solar_states']} states and Puerto "
+                              f"Rico, wind in {f['count_wind']}, gas in {f['count_gas']}, hydro in Alaska and other solid biomass in Hawaii. Batteries are "
+                              f"{f['batteries_mw'] / 1000:.1f} GW of the {f['all_mw'] / 1000:.1f} GW planned; "
+                              f"{(f['batteries_mw_status_U'] + f['batteries_mw_status_V']) / 1000:.1f} GW of them were under construction.")
+    assert f["other_largest"] == "AK:WAT HI:OBS" and f["pr_largest"] == "SUN"
 
     # ---------------- q1313
     T = "eia_net_metering_state_annual"
