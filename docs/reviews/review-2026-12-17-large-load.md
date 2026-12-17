@@ -39,12 +39,12 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 22:30 UTC
 
-- **C940-365, every quotation of C940-309 to C940-364 looked for in the documents (`runs/c940/quote_check.py` from the section of 22:29 UTC to that of 20:32 UTC; `runs/c940/probe_ns/quote_check_c364.out`): 5 quotations corrected to their documents' words; no table change.**
+- **C940-365, every quotation of C940-309 to C940-364 looked for in the documents (`runs/c940/quote_check.py` from the section of 22:29 UTC to that of 20:32 UTC; `runs/c940/probe_ns/quote_check_c364.out`): 4 quotations corrected to their documents' words; no table change.**
   - C940-308 checked every quotation then on the page; the 56 items written since had not been checked. 205 quotations; 28 not found as written. 23 of these quote no document: field values and bases ("named in the text read before it", "Exelon Corp (Mid-Atlantic)"), headings of the method note and of the Known limits section, open questions, and this page's own words.
-  - 5 quoted a document loosely, each now written as the document gives it:
+  - 5 looked loose; 4 were, each now written as the document gives it:
     - CMS's chart of 30 October 2025: "100 MW signed YTD", not "~100 MW signed" (C940-346's line).
-    - CMS's chart of 28 April 2026: "~110 MW b signed YTD", its footnote letter kept (C940-341's line).
-    - Oncor's slide: "range in ... size from 300 MW to 2.6 GW", the gap holding another bullet's words ("• Tyler Texas saw largest growth of"), as the Known limits section already wrote it.
+    - CMS's chart of 28 April 2026, "~110 MW signed YTD" (C940-341's line), was not: its text's "b" is a footnote mark, which this page's quotations leave out (the note at its head). It was first changed to keep the mark, then put back.
+    - Oncor's slide: "range in ... size from 300 MW to 2.6 GW", the gap holding another bullet's words ("Tyler Texas saw largest growth of"), as the Known limits section already wrote it.
     - ConEd's release of 5 November 2026: "Kennedy (JFK) International Airport construction and modernization, growing from 73 to 166 MW".
     - Oncor's slide of 5 November 2026: "Eligible Load Conditional Load 19 GW 14 GW Base Load"; "19 GW Base Load" does not stand together in it.
   - No figure, count or verdict changes: each is a figure's words, not the figure.
@@ -215,7 +215,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## 21:47 UTC
 
 - **C940-341, eye read 123 (table138, seed 94123; `runs/c940/eye123/`), first pass blind: no change.**
-  - First pass (`kept_60_firstpass.csv`): 58 of 60 as settled. Both others were the reader's of this pass: Oncor's 24 GW in the Permian (6 August 2024), written right, reads data centers from "Hyperscalers" beside it, a listed kind the pass missed (Known limit, as three reads had it); CMS's "~110 MW b signed YTD" (28 April 2026), written a Known limit as a chart value, has its own words after it (right, as three reads had it).
+  - First pass (`kept_60_firstpass.csv`): 58 of 60 as settled. Both others were the reader's of this pass: Oncor's 24 GW in the Permian (6 August 2024), written right, reads data centers from "Hyperscalers" beside it, a listed kind the pass missed (Known limit, as three reads had it); CMS's "~110 MW signed YTD" (28 April 2026), written a Known limit as a chart value, has its own words after it (right, as three reads had it).
   - Kept rows after the full read: 44 right, 12 Known limits, 4 not sure (Q4, Q6). Dropped sentences: 60 of 60 right, all settled before.
   - Settled, unchanged: 751 rows (576 right, 128 Known limits, 47 not sure); dropped, 607 sentences.
 
