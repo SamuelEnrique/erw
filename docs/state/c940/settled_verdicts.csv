@@ -100,7 +100,7 @@ c925:dbdfa5a5a331605f,avista,2026-08-03,125,asked,right,2 eye read(s) agree,eye6
 c925:89994a2620f83cb3,avista,2026-11-04,500,asked,right,2 eye read(s) agree,eye99:right eye100:right
 c925:8ff6fb1ced349adc,avista,2026-11-04,125,asked,right,5 eye read(s) agree,eye70:right eye78:right eye90:right eye95:right eye97:right
 c925:69c48a2789681174,brighthorizon,2022-08-03,45,under agreement,right,6 eye read(s) agree,eye60:right eye73:right eye84:right eye89:right eye94:right eye110:right
-c925:e3953af2d1e8c75c,brighthorizon,2022-08-03,75,under agreement,right,3 eye read(s) agree,eye99:right eye100:right eye101:right
+c925:e3953af2d1e8c75c,brighthorizon,2022-08-03,75,under agreement,known limits,"settled by hand: listed (C940-318): Black Hills's 2022 option to expand to 75 MW, under agreement from the agreement that holds it, the list's own entry (C940-191); reads before C940-318 called it right",eye99:right eye100:right eye101:right
 c925:978622b9edcef19f,brighthorizon,2025-02-05,500,asked,right,2 eye read(s) agree,eye83:right eye98:right
 c925:bc03bf872afe6a5b,brighthorizon,2025-02-05,1000,asked,right,4 eye read(s) agree,eye63:right eye73:right eye91:right eye97:right
 c925:8545ace332c1f739,brighthorizon,2025-05-08,500,not stated,right,7 eye read(s) agree,eye59:right eye78:right eye83:right eye90:right eye95:right eye105:right eye111:right
@@ -292,7 +292,7 @@ c925:e0934b18bf09a78e,evergy,2026-05-07,2500,under agreement,right,3 eye read(s)
 c925:0ffa84a4f93237f5,evergy,2026-08-06,2600,under agreement,right,6 eye read(s) agree,eye57:right eye60:right eye61:right eye69:right eye81:right eye105:right
 c925:1901410796124705,evergy,2026-11-05,250,under agreement,right,5 eye read(s) agree,eye61:right eye63:right eye74:right eye77:right eye101:right
 c925:60166859c85d023c,evergy,2026-11-05,2600,under agreement,right,2 eye read(s) agree,eye80:right eye100:right
-c925:fa79d60566023f46,evergy,2026-11-05,1400,asked,right,3 eye read(s) agree,eye75:right eye76:right eye89:right
+c925:fa79d60566023f46,evergy,2026-11-05,1400,asked,known limits,"settled by hand: listed (C940-318): Evergy's 'letter of intent signed with Digital Realty for a 1.4 gigawatt expansion' (5 November 2026), large load with data centers not named, named in the list's two entries on data-center companies (C940-170, C940-288); reads before C940-318 called it right",eye75:right eye76:right eye89:right
 c925:2acaf3d995835cc5,exelon,2025-07-31,17000,asked,right,3 eye read(s) agree,eye57:right eye88:right eye106:right
 c925:388d02c652505736,exelon,2026-02-12,6500,under agreement,right,3 eye read(s) agree,eye57:right eye95:right eye111:right
 c925:bf7205d97bd8c3b1,exelon,2026-02-12,18000,under agreement,right,4 eye read(s) agree,eye66:right eye78:right eye90:right eye94:right
@@ -318,7 +318,7 @@ c925:ced9fbfcf227bada,firstenergy,2024-11-08,3000,not stated,right,6 eye read(s)
 c925:891691295c8a0123,firstenergy,2025-02-27,5575,not stated,right,4 eye read(s) agree,eye65:right eye70:right eye87:right eye101:right
 c925:5a95dfbc2a3978d2,firstenergy,2025-07-30,14365,not stated,known limits,"settled by hand: listed since C940-297: a figure after a legend of two stage labels is not stated (FirstEnergy's 14,365 MW, C940-72; the deck's bars say pipeline)",eye67:right eye73:known limits eye94:known limits eye96:known limits eye97:known limits
 c925:935939b1d2282aae,firstenergy,2025-07-30,11000,asked,right,2 eye read(s) agree,eye56:right eye100:right
-c925:b2d117115e748df2,firstenergy,2025-07-30,95000,in study,right,3 eye read(s) agree,eye80:right eye85:right eye110:right
+c925:b2d117115e748df2,firstenergy,2025-07-30,95000,in study,known limits,"settled by hand: listed (C940-318): FirstEnergy's '~95GWs in large load studies Cumulative Data Center Demand' (30 July 2025), data centers from the next item on the slide (C940-163), as its +17,500MW is settled; reads before C940-318 called it right",eye80:right eye85:right eye110:right
 c925:1379256c9179a169,firstenergy,2026-02-17,13000,asked,right,4 eye read(s) agree,eye59:right eye82:right eye101:right eye111:right
 c925:4e024bdeee014e4a,firstenergy,2026-02-17,12900,asked,right,2 eye read(s) agree,eye92:right eye100:right
 c925:595af63efe5aa766,firstenergy,2026-02-17,4100,under agreement,right,4 eye read(s) agree,eye59:right eye76:right eye90:right eye111:right

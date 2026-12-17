@@ -16,8 +16,8 @@ rows found again: yes,968,x_found_again == yes
 settled verdicts: rows,751,rows of docs/state/c940/settled_verdicts.csv
 settled verdicts: rows of the generic reader in the table,751,"of those, event_id among the table's generic rows"
 settled verdicts: rows read at least twice,750,eye_reads names two or more eye reads (eyeN:)
-settled verdicts: right,583,verdict == right
-settled verdicts: known limits,121,verdict == known limits
+settled verdicts: right,580,verdict == right
+settled verdicts: known limits,124,verdict == known limits
 settled verdicts: not sure,47,verdict == not sure
 settled verdicts: not right,0,verdict == not right
 generic reader's rows found again in the kept text,751,runs/c940/table135.verify.out (verify_rows.py)

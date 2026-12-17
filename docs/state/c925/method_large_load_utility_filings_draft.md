@@ -293,16 +293,18 @@ Every kept row those and the later draws took (17 December 2026, 43 draws to 20:
 of mends 85 to 133 (whose rows mends 134 and 135 leave as they are): all 751 of the generic reader's rows. A verdict counts only for a row whose fields have not changed
 since it was given; since a blind second read of the rows one draw alone had taken (eye reads 100 and 102, which agreed on 117 of 121; the
 4 others were each a kind the readers are told of), every row has at least two (the 751st, a row since mend 131, has eye read 110's and the one of
-eye read 108, which took the rows no draw had). 583 are right, 121 are of the kinds
+eye read 108, which took the rows no draw had). 580 are right, 124 are of the kinds
 the table's readers are told of, and 47 are not sure: one company's development
 agreements, read as under agreement; a retail supply agreement whose load is not said; and a federal hub agreement whose
 figure the sentence does not call load or generation. None is not right; the 751st row was, and is mended. 101 rows had been judged differently from
 one draw to another. Most of these were questions raised partway or a kind of fault judged one way and then the other.
 Each is settled by the list of kinds and the open questions (`runs/c940/settle_verdicts.py`, `runs/c940/settle_hand.py`).
-Eleven rows whose reads had agreed they were right were later found to be kinds the list holds (three figures
+Fourteen rows whose reads had agreed they were right were later found to be kinds the list holds (three figures
 of Houston with no state, a sub-bullet whose lead-in was not kept, three of Oncor's base load figures, a copy of WEC's
-Microsoft footnote and AES Indiana's 390 MW in three filings), and two settled as a listed kind read their own stage word; each is settled so (C940-315 to C940-317,
-from a probe that sets the verdicts of copies of one figure side by side).
+Microsoft footnote, AES Indiana's 390 MW in three filings, Evergy's Digital Realty expansion, FirstEnergy's ~95 GW
+of studies and Black Hills's option to 75 MW), and two settled as a listed kind read their own stage word; each is settled so (C940-315 to C940-318,
+from probes that set the verdicts of copies of one figure side by side, and each row settled right beside the entries
+of the list that name its figure).
 
 ## What it is not
 

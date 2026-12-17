@@ -61,6 +61,13 @@ GROUPS = [
      "7a400d07db283ebf 0135840eb8d18ca2 9b8e89a6173dc62f"),
     ("known limits", "listed (C940-316): a data-center company named without 'data center' (WEC's footnote 'Microsoft/SE WI 3,200 MW' of 6 November 2026, "
      "the same footnote whose copy of 4 December 2026 was settled so)", "86c49e22f6ed0613"),
+    ("known limits", "listed (C940-318): Evergy's 'letter of intent signed with Digital Realty for a 1.4 gigawatt expansion' (5 November 2026), "
+     "large load with data centers not named, named in the list's two entries on data-center companies (C940-170, C940-288); reads before C940-318 called it right",
+     "fa79d60566023f46"),
+    ("known limits", "listed (C940-318): FirstEnergy's '~95GWs in large load studies Cumulative Data Center Demand' (30 July 2025), data centers "
+     "from the next item on the slide (C940-163), as its +17,500MW is settled; reads before C940-318 called it right", "b2d117115e748df2"),
+    ("known limits", "listed (C940-318): Black Hills's 2022 option to expand to 75 MW, under agreement from the agreement that holds it, the list's "
+     "own entry (C940-191); reads before C940-318 called it right", "e3953af2d1e8c75c"),
     ("known limits", "listed (C940-317): AES Indiana's generation 'sufficient to provide 390 MW of new load', kept as load not stated, what the "
      "generation would serve (the list's own entry, three filings; read as a Known limit in C940-96's reading of the list); reads before C940-317 called it right",
      "306ed9b80afd70eb d16c72079121aac1 9e3f9d1afeb1d0fb"),
