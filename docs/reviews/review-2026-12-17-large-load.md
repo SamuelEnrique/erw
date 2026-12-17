@@ -57,7 +57,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## 18:30 UTC
 
 - **C940-266, eye read 82 (table124, seed 94082, `runs/c940/eye82/`): no mend.**
-  - Kept rows: 51 of 60 right; 8 Known limits, each listed; 1 not sure (AES's 310 MW, K41: Q6). The Known limits: CenterPoint's cumulative energization chart (K6, K14) and its slide segments with no state (K42, K58); WEC's copies with no state (K53, K56); a NorthWestern slide naming no state (K19); CMS's chart, Corning's "~100 MW signed in 2025" (K38).
+  - Kept rows: 51 of 60 right; 8 Known limits, each listed; 1 not sure (AES's 310 MW, K41: Q6). The Known limits: CenterPoint's cumulative energization chart (K6, K14) and its slide segments with no state (K42, K58); WEC's copies with no state (K53, K56); a NorthWestern slide naming no state (K19); CMS's chart of 28 April 2026, whose "~100 MW b signed in 2025" follows "Corning Inc. ~660 MW b" and is no one's by its words (K38).
   - Right, read in full: CMS's "over 360 megawatts of new load" of 6 February 2025 is Consumers Energy's in the release, which names it, and CMS's in the slides (K4). AEP's "initial 800 MWs" of the Piketon campus is asked, the default (K30). AES's "1.2 GW of new data center load at US utilities" is the parent's (K39).
   - Dropped sentences: 60 of 60 right. The merger deck's footnote ("Includes 8 GW at FPL less 1.9 GW ... less ~6 GW coincident demand") gives no row of its own, as decided.
 
