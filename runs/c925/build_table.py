@@ -174,6 +174,21 @@ def nwe_rows(par, ops, ul):
     return out, skipped
 
 
+def bespoke_mw():
+    """{(url, MW)} of every figure chain 900's Exelon and FirstEnergy readers took, totals and percents included (a
+    figure they read and left out on purpose stays out)."""
+    out = set()
+    for f in (BESPOKE["exelon"], BESPOKE["firstenergy"]):
+        for r in read_csv(os.path.join(C900, f)):
+            try:
+                v = float(str(r["value"]).replace(",", ""))
+            except ValueError:
+                continue
+            out.add((r["source_url"], v * (1000 if r["unit"] == "GW" else 1)))
+            out.add((r["source_url"], v))  # a percent or count printed beside a MW figure of the same number
+    return out
+
+
 def main():
     a = sys.argv[1:]
     d = a[a.index("--dir") + 1] if "--dir" in a else os.path.join(HERE, "extract")
@@ -184,13 +199,20 @@ def main():
     ops, ul, par = R.companies()
     generic, skipped, docs = R.build(d) if os.path.isdir(d) else ([], [], [])
     bespoke_urls = {r["source_url"] for f in BESPOKE.values() for r in read_csv(os.path.join(C900, f))}
+    taken900 = bespoke_mw()  # session 26003: (url, MW) of each figure chain 900's deck readers took
     rows = []
     for x in generic:
-        if x["x_slug"] in BESPOKE and (x["source_url"] in bespoke_urls or x["status"] == "none named"):
-            continue  # session 24117: only the documents chain 900's readers read are theirs
+        if x["x_slug"] in BESPOKE and x["status"] == "none named":
+            continue
+        if x["x_slug"] in BESPOKE and x["source_url"] in bespoke_urls:
+            if x["x_slug"] == "northwestern" or (x["source_url"], float(x["mw"])) in taken900:
+                continue  # session 24117: the figures chain 900's readers took are theirs
+            note_900 = " (a figure of a deck chain 900's reader read but did not take)"
+        else:
+            note_900 = ""
         if x["x_slug"] == "pge" and os.path.exists(pge_path) and re.search(r"presentation", x["source_url"], re.I):
             continue  # PG&E's slides are chain 900's table's
-        x["x_reader"] = "runs/c925/large_load_rows.py" + (" over " + note if note else "")
+        x["x_reader"] = "runs/c925/large_load_rows.py" + (" over " + note if note else "") + note_900
         rows.append(x)
     for f in (exelon_rows, fe_rows):
         rs, sk = f(par)
@@ -208,6 +230,17 @@ def main():
         if not x.get("event_id"):
             x["event_id"] = "c925:" + hashlib.sha1("|".join([x["source_url"], x["x_measure_words"], x["x_value_as_written"], x.get("x_state", ""),
                                                               x.get("x_service_date_words", "")]).encode()).hexdigest()[:16]
+    # session 26005: a figure a document repeats (same MW, stage, state, date words and reader) is one row
+    seen_fig, kept = set(), []
+    for x in rows:
+        k = (x["source_url"], x["mw"], x["status"], x.get("x_state", ""), x.get("x_service_date_words", ""), x.get("x_period", ""), x.get("x_reader", "")[:40])
+        if x["status"] != "none named" and x["mw"] and k in seen_fig:
+            skipped.append(dict(slug=x["x_slug"], filed=x["event_date"], doc_url=x["source_url"],
+                                figure=f"{x['x_value_as_written']} {x['x_unit_as_written']}", why="a repeat of the same figure in the same document"))
+            continue
+        seen_fig.add(k)
+        kept.append(x)
+    rows = kept
     # a "none named" row stands only where no reader found a row for the parent
     have = {x["x_slug"] for x in rows if x["status"] != "none named"}
     rows = [x for x in rows if x["status"] != "none named" or x["x_slug"] not in have]
