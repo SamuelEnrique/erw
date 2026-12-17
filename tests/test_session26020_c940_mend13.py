@@ -1354,5 +1354,20 @@ class TestMendHundredTwentyOne(unittest.TestCase):  # session 26023, C940-240: t
         self.assertEqual(self.B.accession_of(""), "")
 
 
+class TestMendHundredTwentyTwo(unittest.TestCase):  # session 26023, C940-243: the company of an Exelon deck's column
+    def setUp(self):
+        spec_b = importlib.util.spec_from_file_location("c925_build_c940m122", os.path.join(C925, "build_table.py"))
+        self.B = importlib.util.module_from_spec(spec_b)
+        spec_b.loader.exec_module(self.B)
+
+    def test_the_parent_and_a_segment_are_written_as_the_parent(self):  # the decks of 30 July and 30 October 2026
+        self.assertEqual(self.B.exelon_party("Exelon"), ("Exelon Corp", "the parent"))
+        self.assertEqual(self.B.exelon_party("Mid-Atlantic"), ("Exelon Corp (Mid-Atlantic)", "the parent (the deck's Mid-Atlantic column)"))
+
+    def test_comed_stays_named(self):  # guard
+        self.assertEqual(self.B.exelon_party("ComEd"), ("Commonwealth Edison Co", "named"))
+        self.assertEqual(self.B.exelon_party(""), ("Exelon Corp", "the parent"))
+
+
 if __name__ == "__main__":
     unittest.main()

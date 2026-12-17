@@ -36,6 +36,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:03 UTC
+
+- **C940-243, each row's company against its parent, and each grid by company and state (table121, `runs/c940/probe_ns/grid_by_company121.out`): mend 122 (table122, not written yet).**
+  - Grids: no change. The rows with a state and no grid are as ruled before: MDU's ND and SD rows (Montana-Dakota has three balancing authorities, mend 96), Dominion's 130 GW of the merged company and NextEra's 15 GW of large load hubs (C940-144).
+  - Companies: 32 parents write a company other than their own name, each one a subsidiary named or the filer, but for Exelon's decks: chain 900's columns gave "Exelon" (18 rows) and "Mid-Atlantic" (4), a name no other row uses and a segment that is not a company.
+  - **Mend 122:** an Exelon deck's column "Exelon" is written "Exelon Corp", the parent, and "Mid-Atlantic" "Exelon Corp (Mid-Atlantic)", as FirstEnergy's state columns are ("FirstEnergy Corp (OH)"); ComEd's stays Commonwealth Edison Co. 22 rows change, the company and its basis only. The method note says so.
+  - Part F's sheet now takes Exelon's parent figures together: 111 utility-stage figures where there were 114, each of the 22 noted "a parent's figure" where it read "a wires company". The opening's Exelon line is as before. Part D's sheets change the company's name only; Part E's not at all (`runs/c940/preview122/`).
+  - Test class `TestMendHundredTwentyTwo` (2 tests: fails before, passes after); 320 tests pass; tests 78 and 103: 40 passed, 6 skipped; found again 738, 0 failed (`runs/c940/table122.verify.out`). Table122 is the one to write.
+
 ## 18:00 UTC
 
 - **C940-242, eye read 73 (table121, seed 94073, `runs/c940/eye73/`): no mend.**

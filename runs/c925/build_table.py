@@ -68,6 +68,17 @@ def stage_from(measure):
     return cls, words
 
 
+def exelon_party(scope):
+    """session 26023 (mend 122, C940-243): the company of an Exelon deck's column. ComEd is named; "Exelon" (or none) is
+    the parent, written as the parent's name; any other column (Mid-Atlantic, its utilities together) is the parent with
+    the column beside it, as FirstEnergy's state columns are written."""
+    if scope == "ComEd":
+        return "Commonwealth Edison Co", "named"
+    if scope in ("", "Exelon"):
+        return "Exelon Corp", "the parent"
+    return f"Exelon Corp ({scope})", f"the parent (the deck's {scope} column)"
+
+
 def exelon_rows(par):
     out, skipped = [], []
     for r in read_csv(os.path.join(C900, BESPOKE["exelon"])):
@@ -81,8 +92,9 @@ def exelon_rows(par):
         v = float(r["value"])
         x = base_row("exelon", par, r["deck_filed"], r["source_url"])
         named = {"ComEd": "Commonwealth Edison Co"}.get(r["scope"], "")
-        x.update(parties=named or r["scope"] or "Exelon Corp", mw=f"{v * (1000 if r['unit'] == 'GW' else 1):g}", status=cls,
-                 x_utility_basis="named" if named else "as the deck names it", x_state="IL" if named else "",
+        party, basis = exelon_party(r["scope"])  # mend 122
+        x.update(parties=party, mw=f"{v * (1000 if r['unit'] == 'GW' else 1):g}", status=cls,
+                 x_utility_basis=basis, x_state="IL" if named else "",
                  x_state_basis="the named company's one state in EIA-861" if named else "not stated",
                  x_grid="PJM", x_grid_basis="the parent's operating companies' one balancing authority in EIA-861",
                  x_value_as_written=r["value"], x_unit_as_written=r["unit"], x_qualifier=r["bound"], x_measure_words=r["measure"][:80],
