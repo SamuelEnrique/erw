@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:46 UTC
+
+- **C940-230, eye read 68 (table120, seed 94068, `runs/c940/eye68/`) and the same figure read to two statuses in one document: no mend.**
+  - Kept rows: 56 of 60 right; 4 Known limits, each listed. CenterPoint's ~4.2 GW slide segment (K25, C940-219) and its cumulative energization chart (K52). WEC's Cloverleaf copy with no state (K45). FirstEnergy's 30,000 MW of studies read as data centers (K57).
+  - Dropped sentences: 60 of 60 right. Exelon's 16, 18 and 19 GW and NextEra's 130+ GW are rows from other copies. The merger deck's footnote ("Includes 8 GW at FPL less 1.9 GW ... ESA of 10.4 GW ... less ~6 GW coincident demand") gives no row of its own.
+  - One document, one MW, two statuses (`runs/c940/probe_ns/samedoc_status120.out`): 3, each two figures, the three C940-155 left as they are. Exelon's two 9 GW of 30 October 2026 and its two 6 GW of 1 August 2024 (chain 900's reader). MDU's 50 MW "currently online" and "an additional 50 MW expected to be fully online" under the agreement of the sentence before (7 May 2026).
+
 ## 17:44 UTC
 
 - **C940-229, eye read 67 (table120, seed 94067, `runs/c940/eye67/`): no mend; one Known limit extended.**
