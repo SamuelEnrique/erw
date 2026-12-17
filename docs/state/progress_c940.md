@@ -18,46 +18,46 @@ build is `runs/c940/table50/` (written) (not in git; `runs/c940/table50.build.ou
 
 ## State, newest first
 
-- 12:42 UTC (session 26023): Part D's first figures read again, table35 to table50 (nine parents changed, each by a
+- 12:23 UTC (session 26023): Part D's first figures read again, table35 to table50 (nine parents changed, each by a
   mend). Review C940-68. Next: the review page's opening five lines checked against review_counts.csv (the second
   count) once more, then the coverage sheet read.
-- 12:39 UTC (session 26023): Batch Zero rows read for consistency (31 rows); classes follow the nearest words and
+- 12:22 UTC (session 26023): Batch Zero rows read for consistency (31 rows); classes follow the nearest words and
   differ across like figures; added to Known limits, not mended. Review C940-67. Next: Part D's first figures and
   growth sheet re-read against table50 (what moved since table13).
-- 12:36 UTC (session 26023): eye read 13 (56 of 60 right); mend 50 (the same figure in the sentence before; 1 test;
+- 12:22 UTC (session 26023): eye read 13 (56 of 60 right); mend 50 (the same figure in the sentence before; 1 test;
   185 pass); table50 (1,006 rows, 767 found again, PASS) written under the lock at 12:21 UTC; method note's repeats
   line corrected; review C940-66; landing row C940-35. Next: CenterPoint's "Eligible as Studied Load" against Oncor's
   studied load (a consistency read of Batch Zero classes across Texas utilities).
-- 12:31 UTC (session 26023): Part E's 22 paired rows read (C940-64); mend 49 (a figure "at" another parent's company:
+- 12:19 UTC (session 26023): Part E's 22 paired rows read (C940-64); mend 49 (a figure "at" another parent's company:
   Dominion's copy of FPL's 8 GW; 2 tests; 184 pass); table49 (1,007 rows, 768 found again, PASS) written under the
   lock at 12:18 UTC; review C940-65; landing row C940-34. Next: the method note brought to mends 45 to 49.
-- 12:27 UTC (session 26023): every row's filing checked against the work lists (all agree; C940-63); AF-C940-2's list
+- 12:16 UTC (session 26023): every row's filing checked against the work lists (all agree; C940-63); AF-C940-2's list
   of balancing authorities outside the view's keys gains SCEG (mend 46). Next: Part E's commission facts sheet read
   whole against table48.
-- 12:22 UTC (session 26023): units (0 of 989 differ) and repeats (28 restated rows within one document; none twice
+- 12:15 UTC (session 26023): units (0 of 989 differ) and repeats (28 restated rows within one document; none twice
   from one sentence) checked; method note states the 28. Review C940-62. Next: the event dates and forms checked
   against EDGAR's index as the extract holds it (filed date, form, accession for every row).
-- 12:19 UTC (session 26023): stage words read by distinct words (asked 43, under agreement 75); NorthWestern's
+- 12:14 UTC (session 26023): stage words read by distinct words (asked 43, under agreement 75); NorthWestern's
   "development agreement" (48 rows) raised as Q4 with the default "under agreement". Review C940-61. Next: the
   units and multiplied values checked whole (MW from GW, "thousand", ranges).
-- 12:17 UTC (session 26023): "not stated" read whole (116 distinct); mend 48 (Otter Tail's approved new load, 1 row;
+- 12:14 UTC (session 26023): "not stated" read whole (116 distinct); mend 48 (Otter Tail's approved new load, 1 row;
   1 test; 182 pass); table48 (1,007 rows, 768 found again, PASS) written under the lock at 12:13 UTC; review C940-60;
   landing row C940-33. Next: the "asked" rows' stage words read for the distinct words (not every row).
-- 12:15 UTC (session 26023): "in study" (35 distinct, 33 right) and "in service" (20 distinct, all right) read whole;
+- 12:12 UTC (session 26023): "in study" (35 distinct, 33 right) and "in service" (20 distinct, all right) read whole;
   no change. Review C940-59. Next: the "not stated" rows read for stage words the reader missed.
-- 12:13 UTC (session 26023): grid read for the 93 rows named in the sentence (right but one not sure); a state rule
+- 12:11 UTC (session 26023): grid read for the 93 rows named in the sentence (right but one not sure); a state rule
   like mend 46 tried and not kept (no row changed); the reader is as after mend 46 (table46). Review C940-58.
   Next: the stage of the 43 "in study" rows read whole.
-- 12:11 UTC (session 26023): method note brought to mends 43 and 44; "whose" read whole (14 rows marked another
+- 12:10 UTC (session 26023): method note brought to mends 43 and 44; "whose" read whole (14 rows marked another
   body's, 8 not right); mend 45 (another body's words only in the figure's clause; 3 tests); mend 46 (an ISO in
   another clause gives way to the named company's BA; 1 test); 181 pass; table45 and table46 written under the lock
   at 12:08 and 12:09 UTC; Part F 118 figures, 246 checks; review C940-56, C940-57; landing row C940-32. Next: the
   grid field read whole for rows whose grid is "named in the sentence".
-- 12:07 UTC (session 26023): load kind read for 43 distinct rows naming other load (28 right, 8 not, 5 of them mended, 7 not sure);
+- 12:05 UTC (session 26023): load kind read for 43 distinct rows naming other load (28 right, 8 not, 5 of them mended, 7 not sure);
   mend 44 (data centers named nearest before; "excludes other load"; 2 tests, 177 pass); table44 (1,007 rows, 768
   found again, PASS) written under the lock at 12:05 UTC; review C940-55; landing row C940-31. Next: the method note
   brought to mends 43 and 44; then the "whose" field (another body's) read whole.
-- 12:05 UTC (session 26023): method note brought to mend 42 and eye read 12; service dates read whole (212 distinct,
+- 12:03 UTC (session 26023): method note brought to mend 42 and eye read 12; service dates read whole (212 distinct,
   207 right); mend 43 (a date of the next figure, of a peak, of a law; 3 tests, 175 pass); table43 (1,007 rows,
   768 found again, PASS) written under the lock at 12:03 UTC; review C940-54; landing row C940-30. Next: the load kind
   field ("data centers" or not) read whole for the rows that say "not data centers".

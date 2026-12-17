@@ -32,20 +32,19 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
-## 12:42 UTC
+## 12:23 UTC
 
+- Section times from 12:03 to 12:23 UTC are the times of their commits. They were first written ahead of the clock (12:04 to 12:42) and are corrected here; the write times inside each item were read from the clock and stand.
 - **C940-68, Part D's first figures read again: what moved from table35 to table50** (`docs/state/c940/part_d_first.csv`; no change to the table). Nine parents changed; each change is a mend's:
   - First figure: AES's moved from 2,000 MW not stated (10-K, 28 February 2022) to 3,000 MW asked (1 August 2024): mend 37 took out the 2 GW, a label of generation output. Edison's 5,600 MW (25 July 2024) went from asked to not stated (mend 36: a load growth forecast). NextEra's moved from FPL's 21,000 MW asked (24 July 2026) to NextEra's 15,000 MW not stated (18 May 2026), once the merger slides' own figures counted as NextEra's (mend 45). Otter Tail's 100 MW went to under agreement (mend 48).
   - Row counts: Exelon 35 to 33 (mend 36) to 34 (mend 45); Southern 11 to 10 (mend 40); Dominion 4 to 6 (mend 45) to 5 (mend 49); NextEra 2 to 4 and Oncor (Sempra) 55 to 57 (mend 45); Portland 9 to 8 (mend 50); AES 18 to 17 (mend 37).
   - The year of each parent's first figure, now (table50, by the second count): 2022 for 5 parents, 2023 for 2, 2024 for 9, 2025 for 10, 2026 for 7. C940-8 gave 6, 2, 8, 13 and 4 on table13; AES's 2 GW of 2022 is no longer among them.
 
-## 12:39 UTC
+## 12:22 UTC
 
 - **C940-67, ERCOT Batch Zero rows read for consistency** (31 rows of Oncor, CenterPoint and AEP whose text names Batch Zero, base load or studied load; `runs/c940/batch_zero_read.out`; no change):
   - Each row follows its nearest words, and the classes differ across like figures: "studied load" in a sentence reads in study (Oncor 17 GW, 21 GW); "Eligible as Studied Load" reads asked (CenterPoint ~4 GW, ~2 GW); "base load" reads asked (Oncor 27 GW, 24 GW); AEP's "prospective load seeking consideration for participation in the Batch Zero process" reads asked.
   - Added to Known limits. Not mended: which stage a Batch Zero class is depends on ERCOT's process, not on the filing's words.
-
-## 12:36 UTC
 
 - **C940-66, eye read 13; mend 50; the table written again** (table50):
   - Eye read 13 (`runs/c940/eye13/kept_60.csv`): 60 kept rows of table49 not drawn before (seed 9413); no dropped sentence is left unread. 56 right, 2 not right, 2 not sure. Five of the right are NorthWestern's development agreements, right under Q4's default.
@@ -55,7 +54,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - 1 test that fails before; 185 pass. Table50: 1,006 rows (988 figures, asked 374), 767 found again, PASS. Written under the data lock at 12:21:36 to 12:21:41 UTC (sha256 in `runs/c940/table50.sha256`). Part F unchanged: 118 figures, 246 checks.
   - The method note draft's line on repeats corrected: a figure repeated with the same MW, stage, state and service date is one row (session 26005's rule); the 28 restated rows of C940-62 differ in service date (13), state (9) or both (6).
 
-## 12:31 UTC
+## 12:19 UTC
 
 - **C940-65, mend 49: a figure at another parent's company; the table written again** (table49):
   - Dominion's merger slides (18 May 2026): "includes 8 GW of large load at FPL through 2032". The reader named it to Dominion Energy South Carolina; after mend 45 it read as Dominion's own.
@@ -64,24 +63,22 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 - **C940-64, Part E's 22 paired rows read** (commission figure beside an SEC figure; no change): every pair is a fact pair as the sheet's note says ("the two count what their words say"). Two things a reader should know: Oncor's commission figures "under construction or energized" (5,846 and 2,551 MW, September 2025) are set beside the SEC's in-service 8 GW, a narrower class; and Oncor's 265 MW is set beside the SEC's 4 GW "Oil + Gas" cell of February 2026, the nearest not-stated figure by date.
 
-## 12:25 UTC
+## 12:16 UTC
 
 - **C940-63, every row's filing checked against the work lists** (`runs/c940/filing_check.out`; no change to the table): all 1,007 rows' addresses are filings of the three work lists (Part A's 967, Part D's 2022 and 2023 filings 30, Part B's holes 10). Date, form and CIK agree with the list in every row.
 
-## 12:22 UTC
+## 12:15 UTC
 
 - **C940-62, units and repeats checked whole on table48** (no change to the table):
   - Units: all 989 figures give their MW from the value and unit as written (MW 393, GW 332, gigawatts 113, GWs 60, megawatts 57, MWs 20, gigawatt 10, megawatt 4); 0 differ (`runs/c940/units_check.out`). Largest: Oncor's 298 GW queue (6 August 2026); smallest: NorthWestern's 5 MW (31 July 2025).
   - Repeats (`runs/c940/dup_check.out`): no event id twice; no figure taken twice from one sentence. Within one document, 27 figures are restated in a second sentence with the same company and stage (28 rows), as the method note's "not a sum" allows; chain 900's readers give 27 more rows that repeat a figure under another year, measure or quarter of the same slide (PG&E's slides show two quarters side by side).
   - The method note draft now states the 28 and the 27.
 
-## 12:19 UTC
+## 12:14 UTC
 
 - **C940-61, the stage words of "asked" and "under agreement" read by distinct words** (`runs/c940/stage_words.out`: 43 distinct for asked, 75 for under agreement; no change to the table):
   - The words are stage words in every case read. One question raised: "development agreement" (48 rows, all NorthWestern's Montana slides and 10-Qs) reads as under agreement; whether it should is now Q4 above, with its default.
   - "contracts submitted" and "submitted energy contracts" (signed contracts filed for approval) read as under agreement; "eligible" (Batch Zero) as asked.
-
-## 12:17 UTC
 
 - **C940-60, the "not stated" rows read whole; mend 48; the table written again** (table48):
   - Read: 188 rows, 116 distinct (`runs/c940/notstated_read.out`). Nearly all are forecasts or plans with no stage (AEP's 69 GW of load additions, Ameren's and WEC's demand forecasts, Black Hills's 600 MW plan, FirstEnergy's risk-factor "up to 16,985 MWs"), rightly not stated. Already in Known limits: AES Indiana's 390 MW, CenterPoint's 8 GW, FPL's 8 GW named to Dominion Energy South Carolina, Tract's 1 GW named to BGE.
@@ -89,13 +86,13 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Not sure: Black Hills's 1.8 GW ("Progressing toward completion of multiple definitive agreements", 5 August 2026); CMS's ~200 MW of 2022 new load beside ">80 agreements" on a slide.
   - 1 test that fails before; 182 pass. Table48 (table47 was the state rule not kept): 1,007 rows, 768 found again, PASS. Written under the data lock at 12:13:32 to 12:13:37 UTC (sha256 in `runs/c940/table48.sha256`). Part F: 119 figures, 248 checks (Otter Tail's 100 MW under agreement is a new figure).
 
-## 12:15 UTC
+## 12:12 UTC
 
 - **C940-59, the "in study" and "in service" rows read whole** (no change to the table):
   - In study: 43 rows, 35 distinct (`runs/c940/instudy_read.out`). 33 right. Not right: Oncor's 10 GW on the slide of 5 November 2026 ("17 GW 8 GW 21 GW 10 GW Studied Load Energized Studied Load Energized") is energized, not studied. Not sure: Oncor's 44 GW of Batch Zero eligible load on the same slide, given "Studied" from the figure before. Both are slide grids (Known limits).
   - In service: 24 rows, 20 distinct (`runs/c940/inservice_read.out`). All 20 right on stage. On CMS's slides (30 October 2025, 28 April and 27 October 2026), which project the "450 MW Online" belongs to is not clear from the text; the row is at the parent.
 
-## 12:12 UTC
+## 12:11 UTC
 
 - **C940-58, the grid field read for rows whose grid is named in the sentence** (93 rows; no change to the table):
   - The ISOs named: ERCOT 56 (Oncor, CenterPoint's Batch Zero, AEP Texas), MISO 26 (MDU, DTE, CMS), PJM 8, SPP 3. Read the ones that could be wrong (AEP, CenterPoint outside Texas, Evergy, MDU, NorthWestern): all right but one not sure, NorthWestern's "500+ megawatt data center" letter of intent with Quantica reading SPP (its state is not stated in the slide).
@@ -115,7 +112,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Mended: another body's words count only within the figure's own clause (from the last ";", sentence end or bullet before it to the first after it, at most 200 characters each side); a clause that begins "Includes" is read with the one above it. 8 rows changed, all 8 now right. The test of 9 December that pinned Dominion VA's 29.5 GW as another body's (a known limit then) now says the company's.
   - 3 tests (2 fail before); 180 pass. Table45: 1,007 rows, 768 found again, PASS. Written under the data lock at 12:08:19 to 12:08:24 UTC (sha256 in `runs/c940/table45.sha256`). Part F grew to 118 figures, 246 checks: rows another body's no longer are now set beside.
 
-## 12:06 UTC
+## 12:05 UTC
 
 - **C940-55, the load kind read whole for rows naming other load; mend 44; the table written again** (table44):
   - Read: the 46 rows whose kind is "not data centers" or "data centers and other load" (43 distinct; `runs/c940/kind_read.out`). 28 right, 8 not right (5 mended, 3 not), 7 not sure.
@@ -124,7 +121,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - 2 tests that fail before; 177 pass. Only those six rows changed, and only their kind.
   - Table44: 1,007 rows, 768 found again, PASS. Written under the data lock at 12:05:16 to 12:05:21 UTC (sha256 in `runs/c940/table44.sha256`).
 
-## 12:04 UTC
+## 12:03 UTC
 
 - **C940-54, the service dates read whole; mend 43; the table written again** (table43):
   - Read: every row with a service date (304 rows, 212 distinct by figure and words; `runs/c940/date_read.out`). Chain 900's FirstEnergy chart rows carry their chart's forecast year by design. 207 right, 4 not right, 1 not sure.
