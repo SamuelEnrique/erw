@@ -33,9 +33,10 @@ STATE = {"pa_puc": "PA", "pgande": "CA", "texas": "TX"}
 # session 26023: Part E's next states (Missouri and Arizona; West Virginia, Wisconsin and Maryland not read), with
 # --next: the held documents of Missouri's EFIS and Arizona's eDocket; the filer read from the title when the row of
 # documents.csv names two companies
-STATE_NEXT = {"missouri": "MO", "evergy": "MO", "aps": "AZ"}
+STATE_NEXT = {"missouri": "MO", "evergy": "MO", "aps": "AZ", "im": "IN"}  # Indiana added later in session 26023
 FILER_NEXT = [(r"\bAmeren\b", "ameren", "Union Electric Co - (MO)"), (r"\bEvergy\b", "evergy", "Evergy Metro Inc"),
-              (r"^Arizona Public Service", "pinnacle", "Arizona Public Service Co")]
+              (r"^Arizona Public Service", "pinnacle", "Arizona Public Service Co"),
+              (r"^Indiana Michigan Power", "aep", "Indiana Michigan Power Co")]
 
 
 def main():
@@ -45,7 +46,8 @@ def main():
     if nxt:
         STATE = STATE_NEXT
     docs = {}
-    for r in csv.DictReader(open(os.path.join(w3, "documents.csv"), encoding="utf-8")):
+    alld = list(csv.DictReader(open(os.path.join(w3, "documents.csv"), encoding="utf-8")))  # IURC's addresses share a last part
+    for r in alld:
         u = r["document_url"]
         key = u.rsplit("/", 1)[-1].split("?")[0].lower()
         docs[key] = r
@@ -58,8 +60,15 @@ def main():
         name = fn.split("__", 1)[1][:-4]  # the document's own file name
         key = re.sub(r"^(?:cpuc_supdoc_|cpuc_)", "", name).lower()
         if nxt:
-            key = re.sub(r"^(?:efis_|azcc_)", "", key)
+            key = re.sub(r"^(?:efis_|azcc_|iurc_)", "", key)
             key = key[:-4] if key.startswith(tuple("0123456789")) and key.endswith(".pdf") else key
+            # IURC's portal addresses are SharePoint ids: the text file is matched to documents.csv by its title
+            byt = {"46097_public_ex1": "46097: Public Exhibit No. 1", "46097_semiannual_feb2026": "large load customers, February 2026",
+                   "46217_petitioners_ex8": "Exhibit No. 8"}
+            if key in byt:
+                hit = next((v for v in alld if byt[key] in v["document_title"]), None)
+                if hit is not None:
+                    docs[key] = hit
         d = docs.get(key) or next((v for k, v in docs.items() if k.endswith(key)), None)
         if d is None:
             print("no address for", fn)

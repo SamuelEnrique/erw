@@ -8,7 +8,7 @@
    - **Southern:** under agreement 20,000 (10-Q, 5 November 2026); no other stage.
 4. **Could not be read:**
    - El Paso Electric files nothing with the SEC from 2024.
-   - Eight commissions: Ohio, West Virginia, Wisconsin and Maryland (their robots files name ClaudeBot), Illinois (all agents), Kentucky (Python clients), Florida (no robots file, script pages) and Michigan (refuses this client).
+   - Nine commissions: Ohio, West Virginia, Wisconsin and Maryland (their robots files name ClaudeBot), Illinois and Iowa (all agents), Kentucky (Python clients), Florida (no robots file, script pages) and Michigan (refuses this client).
    - New Jersey's document search refused its one form post.
    - Figures inside charts and images.
 5. **Waits for you** (each default holds after 24 hours):
@@ -18,6 +18,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 10:30 UTC
+
+- **C940-14, Part E, four more states** (Iowa, Wyoming, Indiana, Oregon):
+  - Iowa is not read: its filing system disallows every agent.
+  - Wyoming's documents open through a public-user session page, and are not pressed.
+  - Oregon (terms public, robots allow) gave no figure: its docket page takes an internal id, and one request found nothing.
+  - Indiana, from documents the ERW already holds: one figure read by eye (I&M's Transmission Letters of Agreement, about 3,700 MW, in the IURC order of 19 February 2025), beside the 14 Indiana rows held. NIPSCO's 2,400 MW under agreement is the same figure as the SEC table's.
+  - 92 commission figures now: TX 33, GA 16, MO 16, IN 15, PA 6, NY 5, CA 1. Beside the SEC table, 4 are the same figure, 24 another figure, and 64 have no SEC figure of that stage.
+
 ## 10:25 UTC
 
 - **C940-13, Part E, the next states** (by MW after Georgia: Missouri, West Virginia, Arizona, Wisconsin, Maryland). Robots files and terms were read first.
@@ -25,7 +34,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Missouri: its robots file allows, and its terms are a privacy policy with no reuse rule. From the Ameren Missouri and Evergy testimonies the ERW already holds, 8 figures were read by eye, beside the 8 it held.
   - Three Missouri figures are the same as the SEC table's: Ameren Missouri's 2,300, 2,800 and 3,400 MW under agreement.
   - Arizona: the two documents held give no load figure. Its docket search is a script application.
-  - 77 commission figures now: TX 33, GA 16, MO 16, PA 6, NY 5, CA 1. Beside the SEC table, 3 are the same figure, 22 another figure, and 52 have no SEC figure of that stage.
+  - Then 77 commission figures (TX 33, GA 16, MO 16, PA 6, NY 5, CA 1); see C940-14 for the count now.
 
 ## 10:20 UTC
 
