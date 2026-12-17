@@ -3478,3 +3478,40 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y60.md`. The round is 
   - q1182 (barely moved in ten years);
   - q1189, q1192 and q1199 (answered in part);
   - q1187, q1188, q1193 and q1198 (weak); q1194 (refused).
+
+## Part BK: the 20 answers (q1201 to q1220)
+
+- **Answers:** questions in `questions_bk.md`, written before any table was opened; each names its span. Four groups: winter, heat and the home; plants, fuel and emissions; data, factories and federal power; abroad. Answers in `answers/q1201` to `q1220` (CSV, Python and Stata) and `answersBK.json`, built by `build_bk.py`.
+- **Route 2:** `count_csv_bk.py`, written and committed before route 1's code: 618 figures, 0 differ.
+- **Refused by name:** q1205 (DUKES table 5.7, the UK's de-rated capacity, has no battery line).
+- **Answered from a second table:** q1210 (Berkeley Lab's capacity factors carry no state; each plant is placed by its EIA plant code in EIA-923).
+- **Answered in part, each by name:**
+  - q1201: households' electricity is held to 2024; 2025 is not held.
+  - q1202: CBECS counts buildings, not floor space.
+  - q1204: wood and plant fuel are not split from DESNZ's 'other renewables'.
+  - q1214: lithium is held for 2024 and 2025 only; 2021 is not.
+- **Scored for round Y61:** q1203, q1214, q1220, q1209, q1215, q1218, q1216, q1204 and q1210.
+- **Dead already or failed already, not sent:** q1206 (transport's CO2 against electricity's: q475, dead), q1208 (Wyoming's coal: q487, dead) and q1211 (data hosting: q392, failed for the trade).
+
+## Round Y61: nothing kept
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y61.md`. The round is valid (Thanksgiving 2 of 3, the negative control 0).
+- No candidate survives R0: the outsider of draw 1 stopped for no candidate.
+- None meets the trade rule. T3 (the world's lithium) had every professional stop in two draws or more, but no pass-on; T4 (Réunion) two pass-ons, from engineers, and no investor stop; T12 (South Dakota's wind) no pass-on.
+- The faults the readers named hold in part, checked against the tables:
+  - T4's rise is a fuel switch: Réunion's bioenergy went from 7.1% of supply to 67.5% as coal fell from 35.9% to 1.3%; hydro, solar and wind together fell from 29.3% to 25.0%.
+  - Half of T7's fall is one project: of the 8.63 TWh lost from FY 2008 to FY 2025, the Central Arizona Project's sales were 4.44 TWh in FY 2008 and none in FY 2022 or 2025.
+  - T12's states have younger fleets (South Dakota's median plant from 2019, the country's from 2015), but among plants from 2015 on South Dakota still ran at 45.4% against 37.9%.
+
+### Dead in Part BK
+
+- **Failed the panel:**
+  - q1203, q1209, q1215, q1218 and q1216 (no professional stopped; summer gas burn and Europe's coal called old news);
+  - q1214 (stopped by every professional in two draws or more, no pass-on; stale by December);
+  - q1220 (engineers only; a fuel switch sold as a renewable share);
+  - q1204 (one stop; a share of fuel, not of electricity);
+  - q1210 (no pass-on; fleet age and revenue named).
+- **Not sent to the panel:**
+  - q1206 and q1208 (repeats of dead q475 and q487), q1211 (q392, failed);
+  - q1201, q1202 (answered in part), q1205 (refused);
+  - q1207, q1212, q1213, q1217 and q1219 (weak).
