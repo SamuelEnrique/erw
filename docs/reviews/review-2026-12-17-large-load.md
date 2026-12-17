@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:42 UTC
+
+- **C940-287, eye read 94 on table131 (seed 94094, `runs/c940/eye94/`): no mend.**
+  - Kept rows: 54 of 60 right; 3 Known limits, each listed: NextEra's 15 GW of large load hubs with VA from elsewhere on the slide (K18); WEC's copy of Vantage's site with no state (K40); FirstEnergy's 14,365 MW (K58, C940-72). 3 not sure, Q4 (K11, K17, K32).
+  - Right, read in full: AEP Ohio's 10-Q of 28 October 2026, "The initial 800 MWs of load is expected to be served utilizing existing transmission capacity", after "a proposed 10.4 GW data center campus in Piketon, Ohio": asked, as Samuel's ruling on "proposed" reads (K1); Pinnacle West's "~0.9 GW Currently Served", in service (K45); Exelon's "IL: Tract plans for 1GW Data Center", not stated, IL (K42).
+  - Dropped sentences: 59 of 60 right, 1 Known limit: ConEd's "Etihad Park ... growing from 6 to 50 MW" (D57, listed). NorthWestern's "Signed third letter of intent with Quantica for a 500+ megawatt data center" repeats the deck's 500 MW row (D46).
+
 ## 19:41 UTC
 
 - **C940-286, eye read 93, the first on table131 (seed 94093, `runs/c940/eye93/`), and three probes of words read across a bullet or a footnote mark: no mend.**
