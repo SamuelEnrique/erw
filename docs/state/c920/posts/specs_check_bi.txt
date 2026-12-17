@@ -1,0 +1,83 @@
+ok   winterpeak: CISO 2022 share as route 1: said 61.10284909204759, figure 61.10284909204759
+ok   winterpeak: CISO 2023 share as route 1: said 68.27322925898153, figure 68.27322925898153
+ok   winterpeak: CISO 2024 share as route 1: said 60.797544722625126, figure 60.797544722625126
+ok   winterpeak: CISO 2025 share as route 1: said 68.31053351573188, figure 68.31053351573188
+ok   winterpeak: CISO 2026 share as route 1: said 61.63454032306491, figure 61.63454032306491
+ok   winterpeak: ERCO 2022 share as route 1: said 86.26080420894401, figure 86.26080420894401
+ok   winterpeak: ERCO 2023 share as route 1: said 86.5905047289072, figure 86.5905047289072
+ok   winterpeak: ERCO 2024 share as route 1: said 91.36233984849902, figure 91.36233984849902
+ok   winterpeak: ERCO 2025 share as route 1: said 95.87664629113485, figure 95.87664629113485
+ok   winterpeak: ERCO 2026 share as route 1: said 83.00741147405984, figure 83.00741147405984
+ok   winterpeak: ISNE 2022 share as route 1: said 80.89794907770396, figure 80.89794907770396
+ok   winterpeak: ISNE 2023 share as route 1: said 83.01171458998935, figure 83.01171458998935
+ok   winterpeak: ISNE 2024 share as route 1: said 75.35353535353535, figure 75.35353535353535
+ok   winterpeak: MISO 2022 share as route 1: said 82.23761083235961, figure 82.23761083235961
+ok   winterpeak: MISO 2023 share as route 1: said 84.06371863124167, figure 84.06371863124167
+ok   winterpeak: MISO 2024 share as route 1: said 86.5014540397016, figure 86.5014540397016
+ok   winterpeak: MISO 2025 share as route 1: said 86.7802863481881, figure 86.7802863481881
+ok   winterpeak: MISO 2026 share as route 1: said 83.12869299010814, figure 83.12869299010814
+ok   winterpeak: NYIS 2022 share as route 1: said 76.1743976397312, figure 76.1743976397312
+ok   winterpeak: NYIS 2023 share as route 1: said 77.36542408792955, figure 77.36542408792955
+ok   winterpeak: NYIS 2024 share as route 1: said 78.364953432218, figure 78.364953432218
+ok   winterpeak: NYIS 2025 share as route 1: said 73.83306651599335, figure 73.83306651599335
+ok   winterpeak: NYIS 2026 share as route 1: said 78.19725375438145, figure 78.19725375438145
+ok   winterpeak: PJM 2022 share as route 1: said 87.4542173866207, figure 87.4542173866207
+ok   winterpeak: PJM 2023 share as route 1: said 91.68253107957048, figure 91.68253107957048
+ok   winterpeak: PJM 2024 share as route 1: said 87.47918312968176, figure 87.47918312968176
+ok   winterpeak: PJM 2025 share as route 1: said 89.94768310911809, figure 89.94768310911809
+ok   winterpeak: PJM 2026 share as route 1: said 85.71270473660913, figure 85.71270473660913
+ok   winterpeak: SWPP 2022 share as route 1: said 77.59355666213973, figure 77.59355666213973
+ok   winterpeak: SWPP 2023 share as route 1: said 83.96000714158185, figure 83.96000714158185
+ok   winterpeak: SWPP 2024 share as route 1: said 94.04575368223128, figure 94.04575368223128
+ok   winterpeak: SWPP 2025 share as route 1: said 88.11821139107902, figure 88.11821139107902
+ok   winterpeak: SWPP 2026 share as route 1: said 86.1293216479194, figure 86.1293216479194
+ok   winterpeak: 33 grid years; New England 3 (2022 to 2024), the six others 5: said (33, 3, ['2022', '2023', '2024', '2025', '2026']), figure (33, 3, ['2022', '2023', '2024', '2025', '2026'])
+ok   winterpeak: winter above summer in none: said 0, figure 0
+ok   winterpeak: said: 80.2 GW at 7 am (13:00 UTC) on 20 February 2025, 83.6 GW on 18 August 2025, 96%; 86, 87, 91, 96, 83: said (80.2, '2025-02-20T13:00:00Z', 83.6, '2025-08-18', [86.0, 87.0, 91.0, 96.0, 83.0], '2025'), figure (80.2, '2025-02-20T13:00:00Z', 83.6, '2025-08-18', [86.0, 87.0, 91.0, 96.0, 83.0], '2025')
+ok   winterpeak grids: said: 2025, six grids: ERCOT 96, PJM 90, SPP 88, MISO 87, NYISO 74, CAISO 68: said [('ERCOT', 96.0), ('PJM', 90.0), ('SPP', 88.0), ('MISO', 87.0), ('NYISO', 74.0), ('CAISO', 68.0)], figure [('ERCOT', 96.0), ('PJM', 90.0), ('SPP', 88.0), ('MISO', 87.0), ('NYISO', 74.0), ('CAISO', 68.0)]
+ok   dr: potential 2015 as route 1: said 32864.6, figure 32864.6
+ok   dr: actual 2015 as route 1: said 13052.8, figure 13052.8
+ok   dr: customers 2015 as route 1: said 9076391.0, figure 9076391.0
+ok   dr: potential 2016 as route 1: said 35901.6, figure 35901.6
+ok   dr: actual 2016 as route 1: said 11815.4, figure 11815.4
+ok   dr: customers 2016 as route 1: said 9818771.0, figure 9818771.0
+ok   dr: potential 2017 as route 1: said 31528.7, figure 31528.7
+ok   dr: actual 2017 as route 1: said 12261.4, figure 12261.4
+ok   dr: customers 2017 as route 1: said 9440956.0, figure 9440956.0
+ok   dr: potential 2018 as route 1: said 30919.2, figure 30919.2
+ok   dr: actual 2018 as route 1: said 12536.6, figure 12536.6
+ok   dr: customers 2018 as route 1: said 9752256.0, figure 9752256.0
+ok   dr: potential 2019 as route 1: said 31019.547, figure 31019.547
+ok   dr: actual 2019 as route 1: said 11334.09, figure 11334.09
+ok   dr: customers 2019 as route 1: said 10932863.0, figure 10932863.0
+ok   dr: potential 2020 as route 1: said 29470.188000000002, figure 29470.188000000002
+ok   dr: actual 2020 as route 1: said 10387.09, figure 10387.09
+ok   dr: customers 2020 as route 1: said 11665681.0, figure 11665681.0
+ok   dr: potential 2021 as route 1: said 29222.201, figure 29222.201
+ok   dr: actual 2021 as route 1: said 12211.484, figure 12211.484
+ok   dr: customers 2021 as route 1: said 10492602.0, figure 10492602.0
+ok   dr: potential 2022 as route 1: said 30447.582, figure 30447.582
+ok   dr: actual 2022 as route 1: said 13826.781, figure 13826.781
+ok   dr: customers 2022 as route 1: said 10319793.0, figure 10319793.0
+ok   dr: potential 2023 as route 1: said 30541.981, figure 30541.981
+ok   dr: actual 2023 as route 1: said 10752.476, figure 10752.476
+ok   dr: customers 2023 as route 1: said 10567272.0, figure 10567272.0
+ok   dr: potential 2024 as route 1: said 31490.941, figure 31490.941
+ok   dr: actual 2024 as route 1: said 12322.307999999999, figure 12322.307999999999
+ok   dr: customers 2024 as route 1: said 10950846.0, figure 10950846.0
+ok   dr: potential 2025 as route 1: said 31959.951, figure 31959.951
+ok   dr: actual 2025 as route 1: said 13396.237000000001, figure 13396.237000000001
+ok   dr: customers 2025 as route 1: said 11742703.0, figure 11742703.0
+ok   dr: said: 32.0 GW 2025, -3% on 32.9 (2015); the most 35.9 in 2016; cut 13.4 when called; 33% to 45%; customers 11.7 M against 9.1 M, +29%: said (32.0, -3.0, 32.9, '2016', 35.9, 13.4, 33.0, 45.0, 11.7, 9.1, 29.0), figure (32.0, -3.0, 32.9, '2016', 35.9, 13.4, 33.0, 45.0, 11.7, 9.1, 29.0)
+ok   dr: said: the yearly potentials 32.9 35.9 31.5 30.9 31.0 29.5 29.2 30.4 30.5 31.5 32.0: said [32.9, 35.9, 31.5, 30.9, 31.0, 29.5, 29.2, 30.4, 30.5, 31.5, 32.0], figure [32.9, 35.9, 31.5, 30.9, 31.0, 29.5, 29.2, 30.4, 30.5, 31.5, 32.0]
+ok   dr states: FL as route 1: said 3288.114, figure 3288.114
+ok   dr states: AL as route 1: said 2273.328, figure 2273.328
+ok   dr states: MN as route 1: said 2012.748, figure 2012.748
+ok   dr states: GA as route 1: said 1674.157, figure 1674.157
+ok   dr states: NC as route 1: said 1575.456, figure 1575.456
+ok   dr states: MI as route 1: said 1424.143, figure 1424.143
+ok   dr states: SC as route 1: said 1221.505, figure 1221.505
+ok   dr states: NY as route 1: said 1152.2, figure 1152.2
+ok   dr states: IL as route 1: said 1151.6390000000001, figure 1151.6390000000001
+ok   dr states: CA as route 1: said 1112.576, figure 1112.576
+ok   dr states: said: Florida 3.3 GW, Alabama 2.3, Minnesota 2.0: said [('FL', 3.3), ('AL', 2.3), ('MN', 2.0)], figure [('FL', 3.3), ('AL', 2.3), ('MN', 2.0)]

@@ -1,0 +1,166 @@
+{
+ "id": "dr_run",
+ "kind": "run",
+ "title": "What America's utilities could cut from the peak with demand response, and what they cut when called, 2015 to 2025",
+ "titleLines": 3,
+ "source": "The utilities' own programs, every utility summed; demand response sold in the grid operators' markets by others is not counted. Source: EIA, Form EIA-861, demand response programs, peak savings (MW), 2015 to 2025, via ERW (eia861_demand_response).",
+ "x": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2015"
+  },
+  {
+   "i": 2,
+   "label": "2017"
+  },
+  {
+   "i": 4,
+   "label": "2019"
+  },
+  {
+   "i": 6,
+   "label": "2021"
+  },
+  {
+   "i": 8,
+   "label": "2023"
+  },
+  {
+   "i": 10,
+   "label": "2025"
+  }
+ ],
+ "yMax": 40,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 30,
+   "label": "30"
+  },
+  {
+   "v": 40,
+   "label": "40 GW"
+  }
+ ],
+ "series": [
+  {
+   "name": "could cut",
+   "tone": "cardinal",
+   "values": [
+    32.8646,
+    35.9016,
+    31.5287,
+    30.9192,
+    31.0195,
+    29.4702,
+    29.2222,
+    30.4476,
+    30.542,
+    31.4909,
+    31.96
+   ]
+  },
+  {
+   "name": "cut when called",
+   "tone": "mark",
+   "values": [
+    13.0528,
+    11.8154,
+    12.2614,
+    12.5366,
+    11.3341,
+    10.3871,
+    12.2115,
+    13.8268,
+    10.7525,
+    12.3223,
+    13.3962
+   ],
+   "nameI": 5
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "GW the utilities could cut,"
+ },
+ "notes": [
+  {
+   "i": 10,
+   "dx": -8,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "32.0 GW in 2025,",
+    "32.9 GW in 2015"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1167",
+  "potential_gw": {
+   "2015": 32.864599999999996,
+   "2016": 35.9016,
+   "2017": 31.5287,
+   "2018": 30.9192,
+   "2019": 31.019547,
+   "2020": 29.470188,
+   "2021": 29.222201000000002,
+   "2022": 30.447581999999997,
+   "2023": 30.541981,
+   "2024": 31.490941,
+   "2025": 31.959951
+  },
+  "actual_gw": {
+   "2015": 13.0528,
+   "2016": 11.8154,
+   "2017": 12.2614,
+   "2018": 12.5366,
+   "2019": 11.33409,
+   "2020": 10.38709,
+   "2021": 12.211484,
+   "2022": 13.826781,
+   "2023": 10.752476,
+   "2024": 12.322308,
+   "2025": 13.396237000000001
+  }
+ },
+ "frames": 300
+}

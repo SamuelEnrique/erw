@@ -1,5 +1,5 @@
 # Chain 920, q1170: How much less gas did a home in each region of Great Britain burn in 2024 than in 2005?
-# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:05Z
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T02:03:31Z
 # Careful: DESNZ's subnational gas consumption statistics, weather corrected: domestic consumption over domestic meters, kWh a home, 2005 against 2024 (gas years: 2024 is mid-May 2024 to mid-May 2025, 2005 October 2004 to September 2005). From 2015 DESNZ gives Scotland and Great Britain with the gas it cannot place; the 2024 figures for them use that.
 # desnz_gb_regional_gas_consumption_annual: Retrieved: 20261025T131751Z (UTC) by warehouse/connectors/desnz_subnational_gas_consumption.py; the workbook retrieved 2026-10-25T13:14:17Z; last modified 2026-05-05T09:57:52Z
 # desnz_gb_regional_gas_consumption_annual: Source: desnz:subnational_gas_consumption_2005_2024 Department for Energy Security and Net Zero, Subnational gas consumption statistics, 2005 to 2024 (weather corrected)

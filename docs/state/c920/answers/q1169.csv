@@ -1,5 +1,5 @@
 # Chain 920, q1169: How large was the typical home solar system installed in America in 2024, against 2010, and in which state the largest?
-# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:05Z
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T02:03:31Z
 # Careful: Berkeley Lab's Tracking the Sun, the 2024 public data file, the residential segment: DC capacity over the number of systems (a mean, not a median) in the states the file holds that year (22 in 2010, 15 in 2024 of its 27); a state's size where it holds 100 systems or more. Systems with no size are left out of the capacity, not of the count.
 # lbnl_tracking_the_sun: Retrieved: 20261023T185321Z (UTC) by warehouse/connectors/lbnl_tracking_the_sun.py; the latest file retrieved 2026-10-23T18:50:50Z
 # lbnl_tracking_the_sun: Source: lbnl:tracking_the_sun Lawrence Berkeley National Laboratory, Tracking the Sun, public data file, on the Open Energy Data Initiative, https://data.openei.org/submissions/3

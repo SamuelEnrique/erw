@@ -3284,3 +3284,87 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y58.md`. The round is 
 - **Not sent to the panel:**
   - q1144, q1146, q1148 (faults or refusals);
   - q1150, q1151, q1153, q1154, q1157, q1158, q1159, q1160 (weak).
+
+## Part BI: the 20 answers (q1161 to q1180)
+
+- **Answers:** questions in `questions_bi.md`, written before any table was opened; each names its span. Four groups: winter on the grid; homes, meters and bills; fuel, mines, dams and buses; abroad. Answers in `answers/q1161` to `q1180` (CSV, Python and Stata) and `answersBI.json`, built by `build_bi.py`.
+- **Route 2:** `count_csv_bi.py`, written and committed before route 1's code: 1,094 figures, 0 differ.
+- **Answered in part, each by name:**
+  - q1161: the table holds each season's highest hour, not each day's use.
+  - q1166: EIA counts the dynamic pricing programs together; time-of-use alone is not held.
+  - q1173: the power sector's coal price is held from 2001, not 2000.
+  - q1178: Kenya's year to June 2023 is not held.
+  - q1179: Fiji's table holds no fuels.
+  - q1180: Liechtenstein's production is one figure; its solar is not held.
+- **Scored for round Y59:** q1176, q1165, q1170, q1161, q1177, q1172, q1174, q1168 and q1167.
+- **Kept already, not sent:** q1163 (California's curtailment: Y12, q561, and Y39, q895) and q1166 (homes on time-varying prices: T2, q348).
+
+## Round Y59: two kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y59.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0).
+- No candidate survives R0: the outsider of draw 1 stopped for none.
+- T6 (Texas's winter peak) and T12 (demand response) meet the trade rule.
+- Each is kept after the faults the readers named were checked:
+  - T6's "winter is catching up" is dropped: the five winters rise to 2025 and fall back in 2026. All five are shown, and the 33 grid years explained.
+  - T12 names the utilities' own programs, says what is not counted, and gives the cut as what the programs did when called, not as a shortfall.
+
+### Y55 (q1161): Texas's winter peak against its summer peak
+
+- **The one sentence:** In February 2025 Texas's grid came within 4% of its summer peak, the closest of the five winters held.
+- **The one number:** 96% (80.2 GW at 7 am on 20 February 2025, against 83.6 GW on 18 August 2025).
+- **The numbers:**
+  - ERCOT's highest winter hour as a share of the same year's highest summer hour: 2022 86%, 2023 87%, 2024 91%, 2025 96%, 2026 83% (the winter of December 2025 to February 2026).
+  - 2025, the six grids held for both seasons: ERCOT 96%, PJM 90%, SPP 88%, MISO 87%, NYISO 74%, CAISO 68%.
+  - In none of the 33 grid years held (seven grids, 2022 to 2026; New England's summers of 2025 and 2026 not held) did winter's highest hour pass summer's.
+- **What the readers got right:**
+  - "Catching up" is not what the five winters show; 2026 fell back.
+  - The post gave four of the five years.
+  - 33, not 35, needed its reason.
+- **Why now:** this winter's highest hour in Texas is ahead; in February 2025 the winter came within 4% of the summer's.
+- **Source line:** "Source: EIA, Form EIA-930 (Hourly Electric Grid Monitor), each balancing authority's highest hour of demand, winter (December to February) and summer (June to September), the winters of 2022 to 2026; metered demand, load shed not counted; via ERW (eia930_demand_weather)."
+- **Be careful about:**
+  - The highest hour, not the day's use.
+  - Weather drives each winter's peak; no trend is claimed.
+  - February 2021 is not in the span held.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bi.py`):
+  - `winterpeak_ercot_bars`: ERCOT's winter peak as a share of its summer peak, the five winters 2022 to 2026, with a line at 100% (as high as the summer's); the axis from 0.
+  - `winterpeak_grids_bars`: the same share in 2025 for the six grids held for both seasons, with the line at 100%; the axis from 0.
+  - Map, three measures proposed: the 2025 share, the five winters' highest share, and the winter peak in GW. The best two are the 2025 share and the highest share. The map waits for a map of the grid areas in the ERW's map kit; until then the bars carry it.
+
+### Y56 (q1167): the utilities' demand response
+
+- **The one sentence:** America's utilities could cut 32.0 GW from the peak with their demand response programs in 2025, a little less than in 2015, though 29% more customers had signed up.
+- **The one number:** 32.0 GW (2015: 32.9 GW; the most, 35.9 GW in 2016).
+- **The numbers:**
+  - What the programs could cut at the peak (potential peak savings), every utility summed: 2015 32.9 GW, 2016 35.9, 2017 31.5, 2018 30.9, 2019 31.0, 2020 29.5, 2021 29.2, 2022 30.4, 2023 30.5, 2024 31.5, 2025 32.0.
+  - What they cut when called (actual peak savings): 13.4 GW in 2025; from 33% to 45% of what could be cut over 2015 to 2025, with no steady direction.
+  - Customers enrolled: 11.7 million in 2025, against 9.1 million in 2015 (+29%).
+  - By state, 2025: Florida's utilities 3.3 GW, Alabama's 2.3, Minnesota's 2.0.
+- **What the readers got right:**
+  - The table holds the utilities' own programs, not demand response sold in the grid operators' markets by others.
+  - What was cut depends on how often the programs were called.
+- **Why now:** the year's end, with every grid planning for faster load growth; the flexible load the utilities hold has not grown in eleven years.
+- **Source line:** "Source: EIA, Form EIA-861, demand response programs, potential and actual peak savings (MW) and customers enrolled, every utility's own programs summed, 2015 to 2025; EIA's state adjustments left out; via ERW (eia861_demand_response)."
+- **Be careful about:**
+  - Utilities' programs only; market-run and third-party demand response are not here.
+  - The cut when called is not a shortfall.
+  - A utility reports what it runs; one that stops reporting a program drops out of the sum.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bi.py`, 83 checks over the two findings, 0 differ):
+  - `dr_run`: what the programs could cut and what they did cut when called, each year 2015 to 2025, in GW; two lines; the axis from 0.
+  - `dr_states_bars`: the ten states whose utilities could cut the most in 2025, in GW; the axis from 0.
+  - Map, three measures proposed: each state's potential peak savings, its actual savings, and its customers enrolled. The best two are the potential and the actual. The map waits for the state figures of every state in both routes; until then the bars carry it.
+
+### Dead in Part BI
+
+- **Failed the panel:**
+  - q1176 (no stops);
+  - q1165 (no stops; "winter" was one calendar year's months);
+  - q1170 (a home is a meter; no pass-on);
+  - q1177 (two stops, no pass-on);
+  - q1172 (two in three gone is a net count; no pass-on);
+  - q1174 (every engineer stopped, no investor; no pass-on);
+  - q1168 (no stops).
+- **Not sent to the panel:**
+  - q1163 and q1166 (kept already);
+  - q1173, q1178, q1179 and q1180 (answered in part);
+  - q1162, q1164, q1169, q1171 and q1175 (weak).

@@ -583,6 +583,8 @@ q1167 actual_mw_2022: route 2 13826.781  route 1 13826.781  equal
 q1167 actual_mw_2023: route 2 10752.475999999999  route 1 10752.476  equal
 q1167 actual_mw_2024: route 2 12322.307999999999  route 1 12322.307999999999  equal
 q1167 actual_mw_2025: route 2 13396.236999999992  route 1 13396.237000000001  equal
+q1167 actual_of_potential_max_pct: route 2 45.41175387917504  route 1 45.41175387917504  equal
+q1167 actual_of_potential_min_pct: route 2 32.91051095215813  route 1 32.91051095215812  equal
 q1167 customers_2015: route 2 9076391.0  route 1 9076391.0  equal
 q1167 customers_2016: route 2 9818771.0  route 1 9818771.0  equal
 q1167 customers_2017: route 2 9440956.0  route 1 9440956.0  equal
@@ -594,7 +596,9 @@ q1167 customers_2022: route 2 10319793.0  route 1 10319793.0  equal
 q1167 customers_2023: route 2 10567272.0  route 1 10567272.0  equal
 q1167 customers_2024: route 2 10950846.0  route 1 10950846.0  equal
 q1167 customers_2025: route 2 11742703.0  route 1 11742703.0  equal
+q1167 customers_change_pct: route 2 29.376345730367937  route 1 29.376345730367937  equal
 q1167 potential_change_pct: route 2 -2.7526548322511113  route 1 -2.7526548322511113  equal
+q1167 potential_max_year: route 2 '2016'  route 1 '2016'  equal
 q1167 potential_mw_2015: route 2 32864.6  route 1 32864.6  equal
 q1167 potential_mw_2016: route 2 35901.6  route 1 35901.6  equal
 q1167 potential_mw_2017: route 2 31528.7  route 1 31528.7  equal
@@ -1092,4 +1096,4 @@ q1180 production_1985: route 2 48878.0  route 1 48878.0  equal
 q1180 production_2025: route 2 136358.697  route 1 136358.697  equal
 q1180 production_change_pct: route 2 178.97765252260726  route 1 178.97765252260726  equal
 q1180 production_max_year: route 2 '2024'  route 1 '2024'  equal
-1094 figures recounted, 0 differ
+1098 figures recounted, 0 differ

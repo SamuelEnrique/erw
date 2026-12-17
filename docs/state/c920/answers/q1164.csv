@@ -1,5 +1,5 @@
 # Chain 920, q1164: How much of Alaska's electricity came from oil in 2021, against 2001, and in which month of 2021 the most?
-# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:05Z
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T02:03:31Z
 # Careful: The Alaska Energy Data Gateway (ACEP, University of Alaska Fairbanks), generation a month by service area and fuel, 2001 to 2021; oil is distillate, jet fuel, waste oil and residual oil; negatives (storage) as published. Not all of Alaska: the gateway's 2021 sum is 5.1 TWh, EIA's total 6.6 TWh.
 # aedg_alaska_generation_monthly: Retrieved: 20261025T103939Z (UTC) by warehouse/connectors/aedg_alaska_generation.py; the answer retrieved 2026-10-25T10:36:35Z
 # aedg_alaska_generation_monthly: Source: aedg_ak:public_monthly_generation_v3 Alaska Center for Energy and Power (ACEP) at the University of Alaska Fairbanks (UAF). Monthly Electrical Generation By Community. Version v3.0. Alaska Energy Data Gateway, 2026

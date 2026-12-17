@@ -1,5 +1,5 @@
 # Chain 920, q1166: In which states did the most homes pay time-of-use prices for electricity in 2025, and how many homes in all, against 2020?
-# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:05Z
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T02:03:31Z
 # Careful: EIA-861's dynamic pricing file: homes (residential customers) enrolled in a utility's dynamic pricing programs, which EIA counts together (time-of-use, real-time, variable peak, critical peak pricing and critical peak rebates); summed over each state's utilities. EIA's time-of-use flag marks a utility that offers it, not the homes on it.
 # eia861_dynamic_pricing: Retrieved: 20261023T031259Z (UTC) by warehouse/connectors/eia861_programs.py (the zips as saved by earlier runs)
 # eia861_dynamic_pricing: Source: eia:eia861:dynamic_pricing U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Dynamic_Pricing_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/

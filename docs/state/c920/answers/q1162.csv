@@ -1,5 +1,5 @@
 # Chain 920, q1162: In which month of 2025 did America's wind farms run hardest, and its solar farms least, and how hard did each run in December 2025?
-# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:05Z
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T02:03:31Z
 # Careful: EIA's Electric Power Annual, tables 4.8.A and 4.8.B: the capacity factor of utility-scale generators a month (the energy made over what the capacity could have made running the whole month), wind (all) and solar photovoltaic, 2023 to 2025.
 # eia_capacity_factors_monthly: Retrieved: 20261023T140950Z (UTC) by warehouse/connectors/eia_epa_tables.py; the workbooks retrieved 2026-10-23T14:07:24Z, last modified 2026-10-19T22:48:21Z
 # eia_capacity_factors_monthly: Source: eia:electric_power_annual U.S. Energy Information Administration, Electric Power Annual, https://www.eia.gov/electricity/annual/

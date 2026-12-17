@@ -1,5 +1,5 @@
 # Chain 920, q1167: Which states' utilities could cut the most peak demand with demand response in 2025, and how much in all, against 2015?
-# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:05Z
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T02:03:31Z
 # Careful: EIA-861's demand response file: potential peak savings (MW, what the programs could cut at the peak) and actual peak savings (what they did cut), every sector, summed over each state's utilities; customers enrolled beside. A utility reports what it runs; programs run by a grid operator alone are not here.
 # eia861_demand_response: Retrieved: 20261023T031259Z (UTC) by warehouse/connectors/eia861_programs.py (the zips as saved by earlier runs)
 # eia861_demand_response: Source: eia:eia861:demand_response U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Demand_Response_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
@@ -65,3 +65,25 @@ eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2022-01-01T00:0
 eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2023-01-01T00:00:00Z,30541.981,"potential peak savings, every utility (MW)",2023
 eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2024-01-01T00:00:00Z,31490.941,"potential peak savings, every utility (MW)",2024
 eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2025-01-01T00:00:00Z,31959.951,"potential peak savings, every utility (MW)",2025
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2015-01-01T00:00:00Z,13052.8,"actual peak savings, every utility (MW)",2015
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2016-01-01T00:00:00Z,11815.4,"actual peak savings, every utility (MW)",2016
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2017-01-01T00:00:00Z,12261.4,"actual peak savings, every utility (MW)",2017
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2018-01-01T00:00:00Z,12536.6,"actual peak savings, every utility (MW)",2018
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2019-01-01T00:00:00Z,11334.09,"actual peak savings, every utility (MW)",2019
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2020-01-01T00:00:00Z,10387.09,"actual peak savings, every utility (MW)",2020
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2021-01-01T00:00:00Z,12211.484,"actual peak savings, every utility (MW)",2021
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2022-01-01T00:00:00Z,13826.781,"actual peak savings, every utility (MW)",2022
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2023-01-01T00:00:00Z,10752.476,"actual peak savings, every utility (MW)",2023
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2024-01-01T00:00:00Z,12322.307999999999,"actual peak savings, every utility (MW)",2024
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2025-01-01T00:00:00Z,13396.237000000001,"actual peak savings, every utility (MW)",2025
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2015-01-01T00:00:00Z,9076391.0,"customers enrolled, every utility",2015
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2016-01-01T00:00:00Z,9818771.0,"customers enrolled, every utility",2016
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2017-01-01T00:00:00Z,9440956.0,"customers enrolled, every utility",2017
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2018-01-01T00:00:00Z,9752256.0,"customers enrolled, every utility",2018
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2019-01-01T00:00:00Z,10932863.0,"customers enrolled, every utility",2019
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2020-01-01T00:00:00Z,11665681.0,"customers enrolled, every utility",2020
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2021-01-01T00:00:00Z,10492602.0,"customers enrolled, every utility",2021
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2022-01-01T00:00:00Z,10319793.0,"customers enrolled, every utility",2022
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2023-01-01T00:00:00Z,10567272.0,"customers enrolled, every utility",2023
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2024-01-01T00:00:00Z,10950846.0,"customers enrolled, every utility",2024
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2025-01-01T00:00:00Z,11742703.0,"customers enrolled, every utility",2025

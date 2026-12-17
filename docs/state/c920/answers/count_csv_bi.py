@@ -253,6 +253,11 @@ def q1167():
     put("q1167", "top_share_pct", 100 * s[o[0]] / sum(s.values()))
     put("q1167", "potential_change_pct", pct(sum(pot["2025"].values()), sum(pot["2015"].values())))
     put("q1167", "actual_change_pct", pct(act["2025"], act["2015"]))
+    put("q1167", "customers_change_pct", pct(cus["2025"], cus["2015"]))
+    pt = {y: sum(pot[y].values()) for y in pot}
+    put("q1167", "potential_max_year", top(pt))
+    shr = [100 * act[y] / pt[y] for y in pt]
+    put("q1167", "actual_of_potential_min_pct", min(shr)); put("q1167", "actual_of_potential_max_pct", max(shr))
 
 
 def q1168():

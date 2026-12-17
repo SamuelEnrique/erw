@@ -1,0 +1,120 @@
+{
+ "id": "winterpeak_grids_bars",
+ "kind": "bars",
+ "title": "Each grid's highest hour of winter 2025, as a share of its highest hour of summer 2025",
+ "titleLines": 3,
+ "source": "Each grid's highest hour of demand: winter is December of the year before to February, summer June to September; metered demand, load shed not counted. Source: EIA, Form EIA-930 (Hourly Electric Grid Monitor), the winters of 2022 to 2026, via ERW (eia930_demand_weather). New England's summer of 2025 is not held.",
+ "rows": [
+  {
+   "label": "ERCOT",
+   "value": 95.877,
+   "display": "96%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "ERCOT (Texas): 80.2 GW in winter, 83.6 GW in summer"
+  },
+  {
+   "label": "PJM",
+   "value": 89.948,
+   "display": "90%",
+   "tone": "mark",
+   "tick": true,
+   "name": "PJM (mid-Atlantic): 144.4 GW in winter, 160.6 GW in summer"
+  },
+  {
+   "label": "SPP",
+   "value": 88.118,
+   "display": "88%",
+   "tone": "mark",
+   "tick": true,
+   "name": "SPP (central plains): 47.9 GW in winter, 54.4 GW in summer"
+  },
+  {
+   "label": "MISO",
+   "value": 86.78,
+   "display": "87%",
+   "tone": "mark",
+   "tick": true,
+   "name": "MISO (Midwest): 104.4 GW in winter, 120.3 GW in summer"
+  },
+  {
+   "label": "NYISO",
+   "value": 73.833,
+   "display": "74%",
+   "tone": "mark",
+   "tick": true,
+   "name": "NYISO (New York): 23.5 GW in winter, 31.9 GW in summer"
+  },
+  {
+   "label": "CAISO",
+   "value": 68.311,
+   "display": "68%",
+   "tone": "mark",
+   "tick": true,
+   "name": "CAISO (California): 30.0 GW in winter, 43.9 GW in summer"
+  }
+ ],
+ "holdRow": 0,
+ "yMax": 110,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 50,
+   "label": "50"
+  },
+  {
+   "v": 100,
+   "label": "100%"
+  }
+ ],
+ "ref": {
+  "v": 100,
+  "label": "as high as the summer's peak"
+ },
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "of the summer's peak, in winter 2025,"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 6,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "ERCOT: 96%"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1161",
+  "winter_pct_of_summer_2025": {
+   "CISO": 68.31053351573188,
+   "ERCO": 95.87664629113485,
+   "MISO": 86.7802863481881,
+   "NYIS": 73.83306651599335,
+   "PJM": 89.94768310911809,
+   "SWPP": 88.11821139107902
+  }
+ }
+}

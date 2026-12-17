@@ -1,5 +1,5 @@
 # Chain 920, q1176: In which year from 1996 to 2025 was Britain's electricity cleanest per kilowatt-hour, and how much cleaner than in 2012?
-# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:06Z
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T02:03:31Z
 # Careful: DESNZ, DUKES 2026 table 5.14: the estimated CO2 intensity of the UK's electricity supplied, all fuels (nuclear and renewables included), kgCO2 a MWh, 1996 to 2025; 2025's emissions are provisional. The table is the UK's, Northern Ireland included.
 # desnz_uk_co2_intensity_annual: Retrieved: 20261025T193527Z (UTC) by warehouse/connectors/desnz_dukes_co2_intensity.py; the workbook retrieved 2026-10-25T19:33:21Z; last modified 2026-07-29T17:21:08Z
 # desnz_uk_co2_intensity_annual: Source: desnz:dukes_5_14_co2_intensity Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.14, Estimated carbon dioxide intensity of electricity supplied

@@ -125,7 +125,7 @@ def main():
     rows = [row(T, r.entity, r.variable, r.ts_utc, r.value, f"the {r.s}'s highest hour (MW)", f"{r.ba} {r.y} {r.x_at}") for r in d.itertuples()]
     f = answer("q1161", "In which of America's grids did a cold winter day add more electricity use than a hot summer day, in 2025?", "", [], rows, [T],
                "The ERW's demand and weather table, from EIA-930's hourly demand: each grid operator's highest hour of winter (December of the year before to February) and of summer "
-               "(June to September) in each local year; the years that hold both, 2022 to 2026. Peaks are hours, not days; New England's summer peak of 2025 is not held.")
+               "(June to September) in each local year; the years that hold both, 2022 to 2026. Peaks are hours, not days; New England's summer peaks of 2025 and 2026 are not held.")
     for (ba, y), r in p.iterrows():
         set_("q1161", f, f"winter_mw_{ba}_{y}", float(r.winter)); set_("q1161", f, f"summer_mw_{ba}_{y}", float(r.summer))
         set_("q1161", f, f"winter_over_summer_pct_{ba}_{y}", float(100 * r.winter / r.summer))
@@ -291,6 +291,8 @@ def main():
     pt = pot.groupby(level="y").sum()
     rows = [row(T, "eia861_dr:" + s, "potential_peak_savings_total", "2025-01-01T00:00:00Z", v, "potential peak savings, the state's utilities summed (MW)", s) for s, v in pot.xs("2025").items()]
     rows += [row(T, "eia861_dr:US", "potential_peak_savings_total", f"{y}-01-01T00:00:00Z", v, "potential peak savings, every utility (MW)", y) for y, v in pt.items()]
+    rows += [row(T, "eia861_dr:US", "actual_peak_savings_total", f"{y}-01-01T00:00:00Z", v, "actual peak savings, every utility (MW)", y) for y, v in act.items()]
+    rows += [row(T, "eia861_dr:US", "customers_enrolled_total", f"{y}-01-01T00:00:00Z", v, "customers enrolled, every utility", y) for y, v in cus.items()]
     f = answer("q1167", "Which states' utilities could cut the most peak demand with demand response in 2025, and how much in all, against 2015?", "", [], rows, [T],
                "EIA-861's demand response file: potential peak savings (MW, what the programs could cut at the peak) and actual peak savings (what they did cut), every sector, summed "
                "over each state's utilities; customers enrolled beside. A utility reports what it runs; programs run by a grid operator alone are not here.")
@@ -302,6 +304,9 @@ def main():
     set_("q1167", f, "top_state", o[0]); set_("q1167", f, "second_state", o[1]); set_("q1167", f, "third_state", o[2])
     set_("q1167", f, "top_share_pct", float(100 * s25[o[0]] / sum(s25.values())))
     set_("q1167", f, "potential_change_pct", pc(pt["2025"], pt["2015"])); set_("q1167", f, "actual_change_pct", pc(act["2025"], act["2015"]))
+    set_("q1167", f, "customers_change_pct", pc(cus["2025"], cus["2015"])); set_("q1167", f, "potential_max_year", first_max(pt.to_dict()))
+    shr = {y: float(100 * act[y] / pt[y]) for y in pt.index}
+    set_("q1167", f, "actual_of_potential_min_pct", min(shr.values())); set_("q1167", f, "actual_of_potential_max_pct", max(shr.values()))
     A["q1167"]["sentence"] = (f"Florida's utilities could cut the most, {f['potential_mw_FL_2025'] / 1e3:.1f} GW at the peak ({f['top_share_pct']:.0f}% of the US), then Alabama's "
                               f"({f['potential_mw_AL_2025'] / 1e3:.1f} GW) and Minnesota's ({f['potential_mw_MN_2025'] / 1e3:.1f}). In all {f['potential_mw_2025'] / 1e3:.1f} GW in 2025, "
                               f"{f['potential_change_pct']:+.0f}% on 2015 ({f['potential_mw_2015'] / 1e3:.1f}); they cut {f['actual_mw_2025'] / 1e3:.1f} GW in fact.")
