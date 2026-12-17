@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:49 UTC
+
+- **C940-233, every row read "not data centers" or "data centers and other load" (table120; `runs/c940/probe_ns/kind_other120.out`): 43 rows, 31 distinct; all right or already listed; no change.**
+  - Not data centers (34 rows): crypto mining (Black Hills's 45 and 75 MW in Cheyenne, Otter Tail's 100 MW, Idaho Power's 2,000 MW of interest, Oncor's 4 GW of crypto-mining facilities); Oncor's other industrial sectors (16 to 22 GW each quarter) and its table's labelled rows (Oil + Gas, Manufacturing, Utility + Government, Other); CMS's ~200 MW of manufacturing new load (2022); ConEd's Port Authority Bus Terminal, 5 to 47 MW; Exelon's "other large load projects excluded from it" (chain 900's reader).
+  - Data centers and other load (9 rows): Southern's contracts "with new data centers and other large load customers" (nine and 11 GWs); CMS's 1,350 MW of cumulative contracted load and its pipeline chart (a Known limit); CenterPoint's "12 gigawatts of firmly committed industrial load", of which its data center forecast is a part.
+
 ## 17:48 UTC
 
 - **C940-232, eye read 69 (table120, seed 94069, `runs/c940/eye69/`): no mend.**
