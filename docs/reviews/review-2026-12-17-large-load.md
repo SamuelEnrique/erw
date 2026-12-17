@@ -40,7 +40,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Kept rows: 58 of 60 right.
     - K54 (NextEra's 16.5 GW) is Q5, as before.
     - K29 not right, mended: Exelon's slides of 1 August 2024, "Three 115/13kV substations accommodating 100 MWs of new and existing customer load" (Baltimore Peninsula). This is what substations can carry, new and existing load together, so it is no row (the same reason as "transmission upgrades to enable approximately 4 gigawatts").
-  - Dropped sentences: 60 of 60 right. Seven hold load figures, and each is a row from another sentence of the same document: Alliant's 3 GW (7 November 2025), TEP's 300 MW, CenterPoint's 14 and 17 gigawatts, PPL's 13 GW, NorthWestern's 500 megawatt, Exelon's ComEd ~9 GW and DTE's ~3 GW. Others are left out by a recorded rule:
+  - Dropped sentences: 60 of 60 right. Nine (D7, D8, D18, D23, D24, D31, D38, D58, D60) hold load figures, and each is a row from another sentence of the same document: Alliant's 3 GW (7 November 2025), TEP's 300 MW, CenterPoint's 14 and 17 gigawatts (two sentences), PPL's 13 GW, NorthWestern's 500 megawatt, Exelon's ComEd ~9 GW (two decks) and DTE's ~3 GW. Others are left out by a recorded rule:
     - Fortis's 800 MW, 1,600 MW and 600 MW: another Fortis company's, Central Hudson not named.
     - Oncor's 4 gigawatts: what transmission can carry.
   - Mend 82: "substations ... accommodating" right before a figure is what transmission can carry. 1 row goes (Exelon 100 MW, not stated). The tests of mends 39 and 53 used that sentence; they now read it with "serving" in place of "accommodating", and pass on the readers before and after.
