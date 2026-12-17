@@ -18,9 +18,12 @@ And by rule:
   hubs and its hub averages.
 - q1082: the mean of each grid's daily mean temperature, 1 September to 5 November, years holding 60 days or more.
 - q1083: CPC's ONI, the JJA season (June to August).
-- q1084: the 50 states, DC and Puerto Rico that report every month January to May of 2020 to 2026, gallons taxed.
+- q1084: the states, DC and Puerto Rico that report every month January to May of 2020 to 2026, gallons taxed; Georgia left
+  out by name (its fuel tax holidays of 2022 and 2026: April 2026 holds 3,968,272 gallons taxed).
 - q1085: weeks ending 1 September to 16 October, the mean of EIA's weekly crude input; over operable capacity the same weeks.
 - q1087: EIA-860M's entity, which is the company that reports the plant, often a project company; names not merged.
+  IPX Power USA, LLC, first held in September, carries ERCOT and CAISO batteries held in August by Intersect USA, LLC and
+  IP Easley, LLC: the MW carried over and the MW new are given.
 - q1088: water years October to September, net generation.
 - q1089: federal onshore by state, offshore by region apart; Mixed Exploratory and Native American land left out.
 
@@ -178,8 +181,10 @@ def q1084():
         if r["variable"] == "gasoline_volume" and r["value"] and r["ts_utc"][5:7] <= "05":
             g[r["entity"].split(":")[1]][r["ts_utc"][:7]] = float(r["value"])
     ys = [str(y) for y in range(2020, 2027)]
-    keep = sorted(s for s, d in g.items() if all(f"{y}-{m:02d}" in d for y in ys for m in range(1, 6)))
+    keep = sorted(s for s, d in g.items() if s != "GA" and all(f"{y}-{m:02d}" in d for y in ys for m in range(1, 6)))
     put("q1084", "places", len(keep)); put("q1084", "places_left_out", ",".join(sorted(set(g) - set(keep))))
+    for k in ("2025-03", "2025-04", "2025-05", "2026-03", "2026-04", "2026-05"):
+        put("q1084", f"ga_gal_{k}", g["GA"][k])
     t = {y: sum(g[s][f"{y}-{m:02d}"] for s in keep for m in range(1, 6)) for y in ys}
     series_years("q1084", t, "gal")
     put("q1084", "change_pct", pct(t["2026"], t["2025"])); put("q1084", "rank_2026", ranks(t, "2026")[0]); put("q1084", "max_year", ranks(t, "2026")[1]); put("q1084", "min_year", ranks(t, "2026", high=False)[1])
@@ -217,15 +222,27 @@ def q1086():
 
 # ---------------- BE2. What America has built
 def q1087():
-    mw = collections.defaultdict(dict); nm = {}
+    mw = collections.defaultdict(dict); nm = {}; gm = collections.defaultdict(dict)
     for r in rows("storage_owners_monthly"):
         if r["variable"] == "us_operating_mw" and r["entity"].startswith("eia860:utility:") and r["value"]:
             mw[r["entity"]][r["ts_utc"][:7]] = float(r["value"]); nm[r["entity"]] = r["x_owner"]
+        elif r["variable"] in ("caiso_operating_mw", "ercot_operating_mw") and r["entity"].startswith("eia860:utility:") and r["value"] and r["ts_utc"][:7] in ("2026-08", "2026-10"):
+            gm[r["x_owner"]][(r["variable"][:5], r["ts_utc"][:7])] = float(r["value"])
     add = {e: d.get("2026-10", 0.0) - d.get("2026-08", 0.0) for e, d in mw.items()}
     o = sorted(add, key=lambda e: (-add[e], e))
     for i, e in enumerate(o[:3]):
         put("q1087", f"top{i + 1}", nm[e]); put("q1087", f"top{i + 1}_added_mw", add[e])
         put("q1087", f"top{i + 1}_mw_2026_08", mw[e].get("2026-08", 0.0)); put("q1087", f"top{i + 1}_mw_2026_10", mw[e].get("2026-10", 0.0))
+    left = sorted(nm[e] for e in mw if mw[e].get("2026-08", 0.0) > 0 and mw[e].get("2026-10", 0.0) == 0)
+    put("q1087", "left_owners", "; ".join(left)); put("q1087", "left_mw", sum(mw[e]["2026-08"] for e in mw if mw[e].get("2026-08", 0.0) > 0 and mw[e].get("2026-10", 0.0) == 0))
+    for o, k in (("IPX Power USA, LLC", "ipx"), ("Intersect USA, LLC", "intersect"), ("IP Easley, LLC", "easley")):
+        for gr in ("caiso", "ercot"):
+            for m in ("2026-08", "2026-10"):
+                put("q1087", f"{k}_{gr}_mw_{m}", gm[o].get((gr, m), 0.0))
+    c = R2["q1087"]
+    put("q1087", "ipx_carried_mw", min(c["ipx_ercot_mw_2026-10"], c["intersect_ercot_mw_2026-08"] + c["easley_ercot_mw_2026-08"])
+        + min(c["ipx_caiso_mw_2026-10"], c["intersect_caiso_mw_2026-08"] + c["easley_caiso_mw_2026-08"]))
+    put("q1087", "ipx_new_mw", c["top1_added_mw"] - c["ipx_carried_mw"] if c["top1"] == "IPX Power USA, LLC" else 0.0)
     put("q1087", "owners", len(mw)); put("q1087", "owners_added", sum(1 for e in add if add[e] > 0))
     put("q1087", "added_total_mw", sum(add.values()))
     put("q1087", "total_mw_2026_10", sum(d.get("2026-10", 0.0) for d in mw.values())); put("q1087", "total_mw_2026_08", sum(d.get("2026-08", 0.0) for d in mw.values()))
