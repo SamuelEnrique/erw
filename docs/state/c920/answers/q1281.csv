@@ -1,5 +1,5 @@
 # Chain 920, q1281: In how many states did the average home use more electricity from January to September 2026 than in the same months of 2019, and where did use per home rise the most?
-# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:58:32Z
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T04:03:25Z
 # Careful: EIA's retail sales of electricity to the residential sector by state, January to September, over the mean of the nine months' residential customers: kilowatt-hours a home. Weather moves it: a hot summer or a cold winter raises it. A change in how a state's utilities count customers moves it too.
 # eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

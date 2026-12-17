@@ -1,5 +1,5 @@
 # Chain 920, q1296: Which American grid's own generation grew the most from January to September 2026, against the same months of 2019?
-# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:58:32Z
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T04:03:25Z
 # Careful: EIA-930 as the ERW balances it for the seven grids it balances (ERCOT, PJM, MISO, SPP, ISO New England, California and New York): demand on all days less net imports on all days, January to September; what the grid made for itself, its own use included. The other grids are not balanced in the table.
 # ba_supply_monthly: Retrieved: 20261002T230348Z (UTC) by warehouse/derived/ba_supply.py
 # ba_supply_monthly: Source: erw:ba_supply ERW derived table, who supplies a grid (docs/methods/grid_network.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_network.md

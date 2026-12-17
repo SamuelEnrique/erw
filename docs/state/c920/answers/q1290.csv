@@ -1,5 +1,5 @@
 # Chain 920, q1290: Which American grid has the most power plants planned to start running in 2027, in EIA's list of September 2026, and of which kind?
-# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:58:32Z
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T04:03:25Z
 # Careful: EIA-860M's planned generators (the September 2026 file), MW planned to start in 2027 by balancing authority and energy source, every status from planned to under construction; a plan, not a promise: many slip or are cancelled. MWH is battery storage, SUN solar, NG natural gas.
 # generator_pipeline_by_grid: Retrieved: 20261106T082013Z (UTC), computed from the tables and files held; no request was made.
 # generator_pipeline_by_grid: Source: eia:860m U.S. Energy Information Administration, EIA-860M Monthly Update to the Annual Electric Generator Report

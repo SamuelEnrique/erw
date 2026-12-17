@@ -154,9 +154,9 @@ def q1282():
     p = {}
     for r in rows("eia_retail_electricity_prices"):
         q = r["entity"].split(":")
-        if q[3] == "RES" and r["ts_utc"][:7] in ("2019-09", "2026-09") and flt(r["value"]) is not None:
+        if q[3] == "RES" and r["ts_utc"][5:7] == "09" and "2019" <= r["ts_utc"][:4] <= "2026" and flt(r["value"]) is not None:
             p[(q[2], r["ts_utc"][:4])] = float(r["value"]) / 10
-    for y in ("2019", "2026"):
+    for y in [str(x) for x in range(2019, 2027)]:
         hi = sorted(x for x in STATES51 if p.get((x, y), 0) >= 20)
         put("q1282", f"states_20c_{y}", len(hi)); put("q1282", f"states_20c_list_{y}", " ".join(hi)); put("q1282", f"us_{y}", p[("US", y)])
         put("q1282", f"states_held_{y}", sum(1 for x in STATES51 if (x, y) in p))
@@ -185,6 +185,14 @@ def q1283():
     put("q1283", "rank_2026_high", order(gap).index("2026") + 1)
     ho = {y: R2["q1283"][f"heating_oil_{y}"] for y in gap}
     put("q1283", "heating_oil_rank_2026_high", order(ho).index("2026") + 1); put("q1283", "heating_oil_change_vs_2025_pct", pct(ho["2026"], ho["2025"]))
+    new = max(dz); wk = datetime.date.fromisoformat(new).isocalendar()[1]; put("q1283", "diesel_newest_date", new)
+    dn = {}
+    for d, v in dz.items():
+        dd = datetime.date.fromisoformat(d)
+        if dd.isocalendar()[1] == wk and dd.year >= 2012:
+            dn[str(dd.year)] = v; put("q1283", f"diesel_newest_week_{dd.year}", v); put("q1283", f"diesel_newest_week_date_{dd.year}", d)
+    put("q1283", "diesel_newest_rank_2026_high", order(dn).index("2026") + 1); put("q1283", "diesel_newest_vs_2025_pct", pct(dn["2026"], dn["2025"]))
+    put("q1283", "diesel_newest_vs_oct19_pct", pct(dz[new], dz["2026-10-19"]))
     put("q1283", "heating_oil_change_vs_2019_pct", pct(ho["2026"], ho["2019"])); put("q1283", "diesel_change_vs_2025_pct", pct(R2["q1283"]["diesel_2026"], R2["q1283"]["diesel_2025"]))
 
 

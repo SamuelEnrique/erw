@@ -1,5 +1,5 @@
 # Chain 920, q1288: Which city's area used the most more electricity at 6 pm on 1 to 14 December 2026 than at 6 pm on 1 to 14 November 2026?
-# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:58:32Z
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T04:03:25Z
 # Careful: EIA-930's hourly demand by balancing-authority subregion, the hour beginning 6 pm in each parent grid's own time (Eastern for ISO New England, New York and PJM; Central for MISO, ERCOT and SPP; Mountain for SPP West, PNM and Black Hills; Pacific for California), the mean of 1 to 14 December against 1 to 14 November 2026; the subregions with all 28 hours. A subregion is a utility's or a zone's area, not a city's; MISO's eastern zones keep Eastern time, so their hour is 7 pm there. Clocks went back on 1 November.
 # eia930_subba_demand_hourly: Retrieved: 20261216T195931Z (UTC) by warehouse/connectors/eia930_subba.py; 39 requests of 59
 # eia930_subba_demand_hourly: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/

@@ -1,5 +1,5 @@
 # Chain 920, q1293: How much natural gas did the US take from Canada by pipeline from January to September 2026, against what it sent to Canada, and against the same months of 2019?
-# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:58:32Z
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T04:03:25Z
 # Careful: EIA's US natural gas pipeline imports from Canada and exports to Canada, million cubic feet, January to September; 2026's months are preliminary. Much of what crosses comes back the other way at another point, so the net is the measure of what Canada supplies.
 # eia_gas_trade_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows
 # eia_gas_trade_monthly: Retrieved: 20261205T152804Z (UTC) by warehouse/connectors/eia_supply.py

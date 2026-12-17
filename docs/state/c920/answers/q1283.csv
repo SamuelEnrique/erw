@@ -1,5 +1,5 @@
 # Chain 920, q1283: In the week of 19 October 2026, did a gallon of heating oil cost homes more or less than a gallon of diesel cost drivers, and how has that gap moved since 2012?
-# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:58:32Z
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T04:03:25Z
 # Careful: EIA's weekly residential No. 2 heating oil price (the US, the states EIA surveys in the heating season) and its weekly retail on-highway diesel price (the US), the Monday of the same week of each year (19 October in 2026); dollars a gallon as paid, taxes included. Heating oil is close to diesel, but untaxed for the road and sold by delivery.
 # eia_heating_fuel_prices_weekly: Retrieved: 20261022T005142Z (UTC) by warehouse/connectors/eia_heating_fuel_prices.py; 0 requests of 13
 # eia_heating_fuel_prices_weekly: Source: eia:petroleum/pri/wfr U.S. Energy Information Administration, Heating Oil and Propane Update (API v2, route petroleum/pri/wfr), https://www.eia.gov/petroleum/heatingoilpropane/
@@ -38,3 +38,18 @@ eia_heating_fuel_prices_weekly,eia_heating_price:W_EPD2F_PRS_NUS_DPG,residential
 eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2025-10-20T00:00:00Z,3.62,"US on-highway diesel at the pump, the week (USD a gallon)",diesel 2025
 eia_heating_fuel_prices_weekly,eia_heating_price:W_EPD2F_PRS_NUS_DPG,residential_price,2026-10-19T00:00:00Z,6.19,"US homes' No. 2 heating oil, the week (USD a gallon)",heating_oil 2026
 eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2026-10-19T00:00:00Z,6.276,"US on-highway diesel at the pump, the week (USD a gallon)",diesel 2026
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2012-12-17T00:00:00Z,3.945,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2012
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2013-12-16T00:00:00Z,3.871,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2013
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2014-12-15T00:00:00Z,3.419,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2014
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2015-12-14T00:00:00Z,2.338,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2015
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2016-12-19T00:00:00Z,2.527,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2016
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2017-12-18T00:00:00Z,2.901,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2017
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2018-12-17T00:00:00Z,3.121,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2018
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2019-12-16T00:00:00Z,3.046,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2019
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2020-12-14T00:00:00Z,2.559,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2020
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2021-12-20T00:00:00Z,3.626,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2021
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2022-12-19T00:00:00Z,4.596,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2022
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2023-12-18T00:00:00Z,3.894,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2023
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2024-12-16T00:00:00Z,3.494,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2024
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2025-12-15T00:00:00Z,3.607,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2025
+eia_retail_fuel_prices,eia:EMD_EPD2D_PTE_NUS_DPG,retail_price,2026-12-14T00:00:00Z,5.015,"US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)",diesel_newest 2026

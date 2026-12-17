@@ -1,5 +1,5 @@
 # Chain 920, q1298: How much electricity did Spain send to its neighbours, net, from January to September 2026, against the same months of each year from 2020?
-# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:58:32Z
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T04:03:25Z
 # Careful: Red Eléctrica's national balance, the cross-border exchange balance (France, Portugal, Morocco and Andorra together; positive is net imports), January to September; net exports are its negative. 2026's months are provisional.
 # ree_spain_balance_monthly: Retrieved: 20261024T040931Z (UTC) by warehouse/connectors/ree_balance.py; the answers retrieved 2020 2026-10-24T03:18:54Z; 2021 2026-10-24T03:19:23Z; 2022 2026-10-24T03:19:46Z; 2023 2026-10-24T03:20:09Z; 2024 2026-10-24T03:20:34Z; 2025 2026-10-24T03:18:21Z; 2026 2026-10-24T03:21:03Z; REE's latest update in the answers 2026-10-23T07:50:22.000+02:00
 # ree_spain_balance_monthly: Source: ree:redata_balance_electrico Red Electrica (REE), REData API, balance-electrico, https://www.ree.es/en/datos/balance

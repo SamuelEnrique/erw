@@ -160,14 +160,15 @@ def main():
     # ---------------- q1282
     T = "eia_retail_electricity_prices"
     d = read(T, usecols=SER); p_ = d.entity.str.split(":"); d["st"] = p_.str[2]; d["sec"] = p_.str[3]; d["v"] = num(d.value)
-    d = d[(d.sec == "RES") & d.ts_utc.str[:7].isin(["2019-09", "2026-09"]) & d.v.notna()]
+    YS = [str(x) for x in range(2019, 2027)]
+    d = d[(d.sec == "RES") & (d.ts_utc.str[5:7] == "09") & d.ts_utc.str[:4].isin(YS) & d.v.notna()]
     p = {(r.st, r.ts_utc[:4]): r.v / 10 for r in d.itertuples()}
     rows = [row(T, f"eia:retail_price:{x}:RES", "retail_price_cents", f"{y}-09-01T00:00:00Z", p[(x, y)], f"{NAMES.get(x, 'the US')}: homes' average price, September (cents a kWh)", f"{x} {y}")
-            for x in ST51 + ["US"] for y in ("2019", "2026") if (x, y) in p]
+            for x in ST51 + ["US"] for y in YS if (x, y) in p]
     f = answer("q1282", "In how many states did a kilowatt-hour cost homes 20 cents or more in September 2026, against September 2019?", "", [], rows, [T],
                "EIA's average retail price of electricity to the residential sector by state (revenue over sales: every charge on the bill), cents a kWh, in dollars as "
                "paid; September 2026 is preliminary. The 50 states and DC.")
-    for y in ("2019", "2026"):
+    for y in YS:
         hi = sorted(x for x in ST51 if p.get((x, y), 0) >= 20)
         set_("q1282", f, f"states_20c_{y}", len(hi)); set_("q1282", f, f"states_20c_list_{y}", " ".join(hi)); set_("q1282", f, f"us_{y}", p[("US", y)])
         set_("q1282", f, f"states_held_{y}", sum(1 for x in ST51 if (x, y) in p))
@@ -203,6 +204,15 @@ def main():
     set_("q1283", f, "rank_2026_high", order(gap).index("2026") + 1)
     ho = {k[:4]: float(hd[k]) for k in wk}
     set_("q1283", f, "heating_oil_rank_2026_high", order(ho).index("2026") + 1); set_("q1283", f, "heating_oil_change_vs_2025_pct", pc(ho["2026"], ho["2025"]))
+    new = max(k for k in zd if pd.notna(zd[k])); wk_ = datetime.date.fromisoformat(new).isocalendar()[1]; set_("q1283", f, "diesel_newest_date", new)
+    dn = {}
+    for k in sorted(zd):
+        dd = datetime.date.fromisoformat(k)
+        if dd.isocalendar()[1] == wk_ and dd.year >= 2012 and pd.notna(zd[k]):
+            dn[str(dd.year)] = float(zd[k]); set_("q1283", f, f"diesel_newest_week_{dd.year}", float(zd[k])); set_("q1283", f, f"diesel_newest_week_date_{dd.year}", k)
+            rows.append(row(T2, "eia:EMD_EPD2D_PTE_NUS_DPG", "retail_price", f"{k}T00:00:00Z", float(zd[k]), "US on-highway diesel at the pump, the newest week held and the same week of each year (USD a gallon)", f"diesel_newest {dd.year}"))
+    set_("q1283", f, "diesel_newest_rank_2026_high", order(dn).index("2026") + 1); set_("q1283", f, "diesel_newest_vs_2025_pct", pc(dn["2026"], dn["2025"]))
+    set_("q1283", f, "diesel_newest_vs_oct19_pct", pc(float(zd[new]), float(zd["2026-10-19"])))
     set_("q1283", f, "heating_oil_change_vs_2019_pct", pc(ho["2026"], ho["2019"])); set_("q1283", f, "diesel_change_vs_2025_pct", pc(f["diesel_2026"], f["diesel_2025"]))
     A["q1283"]["sentence"] = (f"In the week of 19 October 2026 a gallon of heating oil cost homes ${ho['2026']:.2f}, {-gap['2026'] * 100:.0f} cents less than a gallon of diesel cost "
                               f"drivers (${f['diesel_2026']:.2f}). Heating oil cost less than diesel in that week of {f['years'] - f['years_heating_dearer']} of the {f['years']} years "

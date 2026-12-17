@@ -1,5 +1,5 @@
 # Chain 920, q1292: Which American basin's oil output fell the most from January to September 2026, against the same months of 2025?
-# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T03:58:32Z
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T04:03:25Z
 # Careful: EIA's crude oil production by region (the Drilling Productivity Report's regions, now in the Short-Term Energy Outlook), thousand barrels a day, the day-weighted mean of January to September; the newest months are EIA's estimates. 'Rest of Lower 48' is every field outside the six named.
 # eia_basin_production_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows
 # eia_basin_production_monthly: Retrieved: 20261205T152804Z (UTC) by warehouse/connectors/eia_supply.py
