@@ -1,0 +1,67 @@
+# Chain 920, q1389: In how many states did power plants pay more for natural gas, per million Btu, in September 2026 than in September 2025?
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:55:27Z
+# Careful: EIA's average cost of natural gas delivered to power plants by state (USD a million Btu), September 2026 against September 2025, dollars as paid; EIA withholds a state's figure where few plants report, so only the states with both months are counted. One month's cost moves with a few large purchases.
+# eia_power_plant_fuel_costs: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261125T160125Z-github (2026-11-25T16:01:25Z); that run's own header of the table follows
+# eia_power_plant_fuel_costs: Retrieved: 20261125T151902Z (UTC) by warehouse/connectors/eia_board.py
+# eia_power_plant_fuel_costs: Source: eia:electricity/electric-power-operational-data:cost EIA, Electric power operational data: receipts and cost of fossil fuels (Form EIA-923), https://www.eia.gov/electricity/data/browser/
+table,entity,variable,ts_utc,value,role,label
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:AK:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,6.2552,"Alaska: natural gas delivered to power plants, September 2025 (USD/MMBtu)",AK 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:AK:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,8.402,"Alaska: natural gas delivered to power plants, September 2026 (USD/MMBtu)",AK 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:AL:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,3.5181,"Alabama: natural gas delivered to power plants, September 2025 (USD/MMBtu)",AL 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:AL:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,4.7515,"Alabama: natural gas delivered to power plants, September 2026 (USD/MMBtu)",AL 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:CA:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,4.0492,"California: natural gas delivered to power plants, September 2025 (USD/MMBtu)",CA 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:CA:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,3.9993,"California: natural gas delivered to power plants, September 2026 (USD/MMBtu)",CA 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:CT:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,2.3837,"Connecticut: natural gas delivered to power plants, September 2025 (USD/MMBtu)",CT 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:CT:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,3.8343,"Connecticut: natural gas delivered to power plants, September 2026 (USD/MMBtu)",CT 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:IA:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,2.7871,"Iowa: natural gas delivered to power plants, September 2025 (USD/MMBtu)",IA 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:IA:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,2.3628,"Iowa: natural gas delivered to power plants, September 2026 (USD/MMBtu)",IA 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:ID:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,2.2332,"Idaho: natural gas delivered to power plants, September 2025 (USD/MMBtu)",ID 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:ID:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,3.1566,"Idaho: natural gas delivered to power plants, September 2026 (USD/MMBtu)",ID 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:IL:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,2.9076,"Illinois: natural gas delivered to power plants, September 2025 (USD/MMBtu)",IL 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:IL:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,2.728,"Illinois: natural gas delivered to power plants, September 2026 (USD/MMBtu)",IL 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:IN:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,3.1425,"Indiana: natural gas delivered to power plants, September 2025 (USD/MMBtu)",IN 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:IN:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,3.2252,"Indiana: natural gas delivered to power plants, September 2026 (USD/MMBtu)",IN 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:KS:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,3.7917,"Kansas: natural gas delivered to power plants, September 2025 (USD/MMBtu)",KS 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:KS:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,3.2938,"Kansas: natural gas delivered to power plants, September 2026 (USD/MMBtu)",KS 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:LA:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,3.3578,"Louisiana: natural gas delivered to power plants, September 2025 (USD/MMBtu)",LA 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:LA:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,3.1401,"Louisiana: natural gas delivered to power plants, September 2026 (USD/MMBtu)",LA 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:MA:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,2.6732,"Massachusetts: natural gas delivered to power plants, September 2025 (USD/MMBtu)",MA 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:MA:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,2.1196,"Massachusetts: natural gas delivered to power plants, September 2026 (USD/MMBtu)",MA 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:MD:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,2.2608,"Maryland: natural gas delivered to power plants, September 2025 (USD/MMBtu)",MD 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:MD:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,4.6852,"Maryland: natural gas delivered to power plants, September 2026 (USD/MMBtu)",MD 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:MI:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,3.1251,"Michigan: natural gas delivered to power plants, September 2025 (USD/MMBtu)",MI 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:MI:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,3.1193,"Michigan: natural gas delivered to power plants, September 2026 (USD/MMBtu)",MI 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:MT:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,0.7351,"Montana: natural gas delivered to power plants, September 2025 (USD/MMBtu)",MT 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:MT:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,2.0908,"Montana: natural gas delivered to power plants, September 2026 (USD/MMBtu)",MT 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:ND:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,2.5592,"North Dakota: natural gas delivered to power plants, September 2025 (USD/MMBtu)",ND 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:ND:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,2.225,"North Dakota: natural gas delivered to power plants, September 2026 (USD/MMBtu)",ND 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:NE:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,3.6047,"Nebraska: natural gas delivered to power plants, September 2025 (USD/MMBtu)",NE 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:NE:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,3.4186,"Nebraska: natural gas delivered to power plants, September 2026 (USD/MMBtu)",NE 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:NJ:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,1.8847,"New Jersey: natural gas delivered to power plants, September 2025 (USD/MMBtu)",NJ 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:NJ:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,1.7031,"New Jersey: natural gas delivered to power plants, September 2026 (USD/MMBtu)",NJ 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:NM:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,0.9689,"New Mexico: natural gas delivered to power plants, September 2025 (USD/MMBtu)",NM 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:NM:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,2.1373,"New Mexico: natural gas delivered to power plants, September 2026 (USD/MMBtu)",NM 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:NV:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,2.8449,"Nevada: natural gas delivered to power plants, September 2025 (USD/MMBtu)",NV 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:NV:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,3.1924,"Nevada: natural gas delivered to power plants, September 2026 (USD/MMBtu)",NV 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:NY:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,2.6292,"New York: natural gas delivered to power plants, September 2025 (USD/MMBtu)",NY 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:NY:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,2.2835,"New York: natural gas delivered to power plants, September 2026 (USD/MMBtu)",NY 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:OH:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,2.5606,"Ohio: natural gas delivered to power plants, September 2025 (USD/MMBtu)",OH 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:OH:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,2.5724,"Ohio: natural gas delivered to power plants, September 2026 (USD/MMBtu)",OH 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:PA:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,1.9387,"Pennsylvania: natural gas delivered to power plants, September 2025 (USD/MMBtu)",PA 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:PA:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,1.8469,"Pennsylvania: natural gas delivered to power plants, September 2026 (USD/MMBtu)",PA 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:SC:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,3.4109,"South Carolina: natural gas delivered to power plants, September 2025 (USD/MMBtu)",SC 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:SC:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,4.3113,"South Carolina: natural gas delivered to power plants, September 2026 (USD/MMBtu)",SC 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:SD:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,2.593,"South Dakota: natural gas delivered to power plants, September 2025 (USD/MMBtu)",SD 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:SD:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,2.883,"South Dakota: natural gas delivered to power plants, September 2026 (USD/MMBtu)",SD 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:TN:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,3.1763,"Tennessee: natural gas delivered to power plants, September 2025 (USD/MMBtu)",TN 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:TN:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,2.9846,"Tennessee: natural gas delivered to power plants, September 2026 (USD/MMBtu)",TN 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:TX:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,2.5199,"Texas: natural gas delivered to power plants, September 2025 (USD/MMBtu)",TX 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:TX:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,2.8096,"Texas: natural gas delivered to power plants, September 2026 (USD/MMBtu)",TX 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:UT:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,2.9168,"Utah: natural gas delivered to power plants, September 2025 (USD/MMBtu)",UT 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:UT:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,3.2838,"Utah: natural gas delivered to power plants, September 2026 (USD/MMBtu)",UT 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:VA:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,2.5715,"Virginia: natural gas delivered to power plants, September 2025 (USD/MMBtu)",VA 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:VA:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,1.7977,"Virginia: natural gas delivered to power plants, September 2026 (USD/MMBtu)",VA 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:WI:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,3.38,"Wisconsin: natural gas delivered to power plants, September 2025 (USD/MMBtu)",WI 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:WI:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,3.3316,"Wisconsin: natural gas delivered to power plants, September 2026 (USD/MMBtu)",WI 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:US:NG,cost_per_mmbtu,2025-09-01T00:00:00Z,3.024,"the US: natural gas delivered to power plants, September 2025 (USD/MMBtu)",US 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:US:NG,cost_per_mmbtu,2026-09-01T00:00:00Z,3.2987,"the US: natural gas delivered to power plants, September 2026 (USD/MMBtu)",US 2026

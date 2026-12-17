@@ -1,0 +1,107 @@
+# Chain 920, q1396: In how many states did more generating capacity begin operating from January to November 2026 than in all of 2025, in EIA's list of December 2026?
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:55:27Z
+# Careful: EIA-860M's operating generators as the ERW holds them, October 2026's list (the newest; the question's "December" list is not held): nameplate MW by state of the generators whose operating year is 2026 (January to October) against 2025 (the whole year). Two months of 2026 are still to come, and December is the month most new plants aim for.
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+table,entity,variable,ts_utc,value,role,label
+eia860m_operating_generators,eia860m:state:AK,capacity_mw_began,2025-01-01T00:00:00Z,13.9,Alaska: nameplate MW that began operating in 2025 (to October for 2026),AK 2025
+eia860m_operating_generators,eia860m:state:AK,capacity_mw_began,2026-01-01T00:00:00Z,0.4,Alaska: nameplate MW that began operating in 2026 (to October for 2026),AK 2026
+eia860m_operating_generators,eia860m:state:AL,capacity_mw_began,2025-01-01T00:00:00Z,80.0,Alabama: nameplate MW that began operating in 2025 (to October for 2026),AL 2025
+eia860m_operating_generators,eia860m:state:AL,capacity_mw_began,2026-01-01T00:00:00Z,240.0,Alabama: nameplate MW that began operating in 2026 (to October for 2026),AL 2026
+eia860m_operating_generators,eia860m:state:AR,capacity_mw_began,2025-01-01T00:00:00Z,897.0,Arkansas: nameplate MW that began operating in 2025 (to October for 2026),AR 2025
+eia860m_operating_generators,eia860m:state:AR,capacity_mw_began,2026-01-01T00:00:00Z,508.4,Arkansas: nameplate MW that began operating in 2026 (to October for 2026),AR 2026
+eia860m_operating_generators,eia860m:state:AZ,capacity_mw_began,2025-01-01T00:00:00Z,4573.1,Arizona: nameplate MW that began operating in 2025 (to October for 2026),AZ 2025
+eia860m_operating_generators,eia860m:state:AZ,capacity_mw_began,2026-01-01T00:00:00Z,5560.5,Arizona: nameplate MW that began operating in 2026 (to October for 2026),AZ 2026
+eia860m_operating_generators,eia860m:state:CA,capacity_mw_began,2025-01-01T00:00:00Z,5772.1,California: nameplate MW that began operating in 2025 (to October for 2026),CA 2025
+eia860m_operating_generators,eia860m:state:CA,capacity_mw_began,2026-01-01T00:00:00Z,2928.4,California: nameplate MW that began operating in 2026 (to October for 2026),CA 2026
+eia860m_operating_generators,eia860m:state:CO,capacity_mw_began,2025-01-01T00:00:00Z,1173.6,Colorado: nameplate MW that began operating in 2025 (to October for 2026),CO 2025
+eia860m_operating_generators,eia860m:state:CO,capacity_mw_began,2026-01-01T00:00:00Z,1407.3,Colorado: nameplate MW that began operating in 2026 (to October for 2026),CO 2026
+eia860m_operating_generators,eia860m:state:CT,capacity_mw_began,2025-01-01T00:00:00Z,167.9,Connecticut: nameplate MW that began operating in 2025 (to October for 2026),CT 2025
+eia860m_operating_generators,eia860m:state:CT,capacity_mw_began,2026-01-01T00:00:00Z,8.8,Connecticut: nameplate MW that began operating in 2026 (to October for 2026),CT 2026
+eia860m_operating_generators,eia860m:state:DC,capacity_mw_began,2025-01-01T00:00:00Z,7.4,the District of Columbia: nameplate MW that began operating in 2025 (to October for 2026),DC 2025
+eia860m_operating_generators,eia860m:state:DC,capacity_mw_began,2026-01-01T00:00:00Z,0.0,the District of Columbia: nameplate MW that began operating in 2026 (to October for 2026),DC 2026
+eia860m_operating_generators,eia860m:state:DE,capacity_mw_began,2025-01-01T00:00:00Z,21.4,Delaware: nameplate MW that began operating in 2025 (to October for 2026),DE 2025
+eia860m_operating_generators,eia860m:state:DE,capacity_mw_began,2026-01-01T00:00:00Z,20.3,Delaware: nameplate MW that began operating in 2026 (to October for 2026),DE 2026
+eia860m_operating_generators,eia860m:state:FL,capacity_mw_began,2025-01-01T00:00:00Z,2085.4,Florida: nameplate MW that began operating in 2025 (to October for 2026),FL 2025
+eia860m_operating_generators,eia860m:state:FL,capacity_mw_began,2026-01-01T00:00:00Z,1213.6,Florida: nameplate MW that began operating in 2026 (to October for 2026),FL 2026
+eia860m_operating_generators,eia860m:state:GA,capacity_mw_began,2025-01-01T00:00:00Z,653.8,Georgia: nameplate MW that began operating in 2025 (to October for 2026),GA 2025
+eia860m_operating_generators,eia860m:state:GA,capacity_mw_began,2026-01-01T00:00:00Z,857.2,Georgia: nameplate MW that began operating in 2026 (to October for 2026),GA 2026
+eia860m_operating_generators,eia860m:state:HI,capacity_mw_began,2025-01-01T00:00:00Z,192.8,Hawaii: nameplate MW that began operating in 2025 (to October for 2026),HI 2025
+eia860m_operating_generators,eia860m:state:HI,capacity_mw_began,2026-01-01T00:00:00Z,0.0,Hawaii: nameplate MW that began operating in 2026 (to October for 2026),HI 2026
+eia860m_operating_generators,eia860m:state:IA,capacity_mw_began,2025-01-01T00:00:00Z,403.4,Iowa: nameplate MW that began operating in 2025 (to October for 2026),IA 2025
+eia860m_operating_generators,eia860m:state:IA,capacity_mw_began,2026-01-01T00:00:00Z,249.0,Iowa: nameplate MW that began operating in 2026 (to October for 2026),IA 2026
+eia860m_operating_generators,eia860m:state:ID,capacity_mw_began,2025-01-01T00:00:00Z,637.5,Idaho: nameplate MW that began operating in 2025 (to October for 2026),ID 2025
+eia860m_operating_generators,eia860m:state:ID,capacity_mw_began,2026-01-01T00:00:00Z,342.5,Idaho: nameplate MW that began operating in 2026 (to October for 2026),ID 2026
+eia860m_operating_generators,eia860m:state:IL,capacity_mw_began,2025-01-01T00:00:00Z,1906.9,Illinois: nameplate MW that began operating in 2025 (to October for 2026),IL 2025
+eia860m_operating_generators,eia860m:state:IL,capacity_mw_began,2026-01-01T00:00:00Z,1843.9,Illinois: nameplate MW that began operating in 2026 (to October for 2026),IL 2026
+eia860m_operating_generators,eia860m:state:IN,capacity_mw_began,2025-01-01T00:00:00Z,3029.6,Indiana: nameplate MW that began operating in 2025 (to October for 2026),IN 2025
+eia860m_operating_generators,eia860m:state:IN,capacity_mw_began,2026-01-01T00:00:00Z,951.0,Indiana: nameplate MW that began operating in 2026 (to October for 2026),IN 2026
+eia860m_operating_generators,eia860m:state:KS,capacity_mw_began,2025-01-01T00:00:00Z,811.1,Kansas: nameplate MW that began operating in 2025 (to October for 2026),KS 2025
+eia860m_operating_generators,eia860m:state:KS,capacity_mw_began,2026-01-01T00:00:00Z,373.6,Kansas: nameplate MW that began operating in 2026 (to October for 2026),KS 2026
+eia860m_operating_generators,eia860m:state:KY,capacity_mw_began,2025-01-01T00:00:00Z,710.0,Kentucky: nameplate MW that began operating in 2025 (to October for 2026),KY 2025
+eia860m_operating_generators,eia860m:state:KY,capacity_mw_began,2026-01-01T00:00:00Z,236.0,Kentucky: nameplate MW that began operating in 2026 (to October for 2026),KY 2026
+eia860m_operating_generators,eia860m:state:LA,capacity_mw_began,2025-01-01T00:00:00Z,1004.9,Louisiana: nameplate MW that began operating in 2025 (to October for 2026),LA 2025
+eia860m_operating_generators,eia860m:state:LA,capacity_mw_began,2026-01-01T00:00:00Z,203.5,Louisiana: nameplate MW that began operating in 2026 (to October for 2026),LA 2026
+eia860m_operating_generators,eia860m:state:MA,capacity_mw_began,2025-01-01T00:00:00Z,222.5,Massachusetts: nameplate MW that began operating in 2025 (to October for 2026),MA 2025
+eia860m_operating_generators,eia860m:state:MA,capacity_mw_began,2026-01-01T00:00:00Z,1062.0,Massachusetts: nameplate MW that began operating in 2026 (to October for 2026),MA 2026
+eia860m_operating_generators,eia860m:state:MD,capacity_mw_began,2025-01-01T00:00:00Z,424.3,Maryland: nameplate MW that began operating in 2025 (to October for 2026),MD 2025
+eia860m_operating_generators,eia860m:state:MD,capacity_mw_began,2026-01-01T00:00:00Z,249.9,Maryland: nameplate MW that began operating in 2026 (to October for 2026),MD 2026
+eia860m_operating_generators,eia860m:state:ME,capacity_mw_began,2025-01-01T00:00:00Z,394.8,Maine: nameplate MW that began operating in 2025 (to October for 2026),ME 2025
+eia860m_operating_generators,eia860m:state:ME,capacity_mw_began,2026-01-01T00:00:00Z,1.0,Maine: nameplate MW that began operating in 2026 (to October for 2026),ME 2026
+eia860m_operating_generators,eia860m:state:MI,capacity_mw_began,2025-01-01T00:00:00Z,926.7,Michigan: nameplate MW that began operating in 2025 (to October for 2026),MI 2025
+eia860m_operating_generators,eia860m:state:MI,capacity_mw_began,2026-01-01T00:00:00Z,1513.2,Michigan: nameplate MW that began operating in 2026 (to October for 2026),MI 2026
+eia860m_operating_generators,eia860m:state:MN,capacity_mw_began,2025-01-01T00:00:00Z,294.1,Minnesota: nameplate MW that began operating in 2025 (to October for 2026),MN 2025
+eia860m_operating_generators,eia860m:state:MN,capacity_mw_began,2026-01-01T00:00:00Z,258.9,Minnesota: nameplate MW that began operating in 2026 (to October for 2026),MN 2026
+eia860m_operating_generators,eia860m:state:MO,capacity_mw_began,2025-01-01T00:00:00Z,950.0,Missouri: nameplate MW that began operating in 2025 (to October for 2026),MO 2025
+eia860m_operating_generators,eia860m:state:MO,capacity_mw_began,2026-01-01T00:00:00Z,485.9,Missouri: nameplate MW that began operating in 2026 (to October for 2026),MO 2026
+eia860m_operating_generators,eia860m:state:MS,capacity_mw_began,2025-01-01T00:00:00Z,354.8,Mississippi: nameplate MW that began operating in 2025 (to October for 2026),MS 2025
+eia860m_operating_generators,eia860m:state:MS,capacity_mw_began,2026-01-01T00:00:00Z,254.8,Mississippi: nameplate MW that began operating in 2026 (to October for 2026),MS 2026
+eia860m_operating_generators,eia860m:state:MT,capacity_mw_began,2025-01-01T00:00:00Z,259.6,Montana: nameplate MW that began operating in 2025 (to October for 2026),MT 2025
+eia860m_operating_generators,eia860m:state:MT,capacity_mw_began,2026-01-01T00:00:00Z,0.0,Montana: nameplate MW that began operating in 2026 (to October for 2026),MT 2026
+eia860m_operating_generators,eia860m:state:NC,capacity_mw_began,2025-01-01T00:00:00Z,405.3,North Carolina: nameplate MW that began operating in 2025 (to October for 2026),NC 2025
+eia860m_operating_generators,eia860m:state:NC,capacity_mw_began,2026-01-01T00:00:00Z,317.2,North Carolina: nameplate MW that began operating in 2026 (to October for 2026),NC 2026
+eia860m_operating_generators,eia860m:state:ND,capacity_mw_began,2025-01-01T00:00:00Z,804.2,North Dakota: nameplate MW that began operating in 2025 (to October for 2026),ND 2025
+eia860m_operating_generators,eia860m:state:ND,capacity_mw_began,2026-01-01T00:00:00Z,250.0,North Dakota: nameplate MW that began operating in 2026 (to October for 2026),ND 2026
+eia860m_operating_generators,eia860m:state:NE,capacity_mw_began,2025-01-01T00:00:00Z,718.1,Nebraska: nameplate MW that began operating in 2025 (to October for 2026),NE 2025
+eia860m_operating_generators,eia860m:state:NE,capacity_mw_began,2026-01-01T00:00:00Z,3.0,Nebraska: nameplate MW that began operating in 2026 (to October for 2026),NE 2026
+eia860m_operating_generators,eia860m:state:NH,capacity_mw_began,2025-01-01T00:00:00Z,2.0,New Hampshire: nameplate MW that began operating in 2025 (to October for 2026),NH 2025
+eia860m_operating_generators,eia860m:state:NH,capacity_mw_began,2026-01-01T00:00:00Z,4.0,New Hampshire: nameplate MW that began operating in 2026 (to October for 2026),NH 2026
+eia860m_operating_generators,eia860m:state:NJ,capacity_mw_began,2025-01-01T00:00:00Z,71.1,New Jersey: nameplate MW that began operating in 2025 (to October for 2026),NJ 2025
+eia860m_operating_generators,eia860m:state:NJ,capacity_mw_began,2026-01-01T00:00:00Z,91.7,New Jersey: nameplate MW that began operating in 2026 (to October for 2026),NJ 2026
+eia860m_operating_generators,eia860m:state:NM,capacity_mw_began,2025-01-01T00:00:00Z,952.4,New Mexico: nameplate MW that began operating in 2025 (to October for 2026),NM 2025
+eia860m_operating_generators,eia860m:state:NM,capacity_mw_began,2026-01-01T00:00:00Z,4514.2,New Mexico: nameplate MW that began operating in 2026 (to October for 2026),NM 2026
+eia860m_operating_generators,eia860m:state:NV,capacity_mw_began,2025-01-01T00:00:00Z,772.8,Nevada: nameplate MW that began operating in 2025 (to October for 2026),NV 2025
+eia860m_operating_generators,eia860m:state:NV,capacity_mw_began,2026-01-01T00:00:00Z,400.0,Nevada: nameplate MW that began operating in 2026 (to October for 2026),NV 2026
+eia860m_operating_generators,eia860m:state:NY,capacity_mw_began,2025-01-01T00:00:00Z,494.3,New York: nameplate MW that began operating in 2025 (to October for 2026),NY 2025
+eia860m_operating_generators,eia860m:state:NY,capacity_mw_began,2026-01-01T00:00:00Z,226.0,New York: nameplate MW that began operating in 2026 (to October for 2026),NY 2026
+eia860m_operating_generators,eia860m:state:OH,capacity_mw_began,2025-01-01T00:00:00Z,1243.9,Ohio: nameplate MW that began operating in 2025 (to October for 2026),OH 2025
+eia860m_operating_generators,eia860m:state:OH,capacity_mw_began,2026-01-01T00:00:00Z,1727.1,Ohio: nameplate MW that began operating in 2026 (to October for 2026),OH 2026
+eia860m_operating_generators,eia860m:state:OK,capacity_mw_began,2025-01-01T00:00:00Z,1590.4,Oklahoma: nameplate MW that began operating in 2025 (to October for 2026),OK 2025
+eia860m_operating_generators,eia860m:state:OK,capacity_mw_began,2026-01-01T00:00:00Z,1749.1,Oklahoma: nameplate MW that began operating in 2026 (to October for 2026),OK 2026
+eia860m_operating_generators,eia860m:state:OR,capacity_mw_began,2025-01-01T00:00:00Z,583.0,Oregon: nameplate MW that began operating in 2025 (to October for 2026),OR 2025
+eia860m_operating_generators,eia860m:state:OR,capacity_mw_began,2026-01-01T00:00:00Z,170.5,Oregon: nameplate MW that began operating in 2026 (to October for 2026),OR 2026
+eia860m_operating_generators,eia860m:state:PA,capacity_mw_began,2025-01-01T00:00:00Z,255.89999999999998,Pennsylvania: nameplate MW that began operating in 2025 (to October for 2026),PA 2025
+eia860m_operating_generators,eia860m:state:PA,capacity_mw_began,2026-01-01T00:00:00Z,234.3,Pennsylvania: nameplate MW that began operating in 2026 (to October for 2026),PA 2026
+eia860m_operating_generators,eia860m:state:RI,capacity_mw_began,2025-01-01T00:00:00Z,17.8,Rhode Island: nameplate MW that began operating in 2025 (to October for 2026),RI 2025
+eia860m_operating_generators,eia860m:state:RI,capacity_mw_began,2026-01-01T00:00:00Z,715.0,Rhode Island: nameplate MW that began operating in 2026 (to October for 2026),RI 2026
+eia860m_operating_generators,eia860m:state:SC,capacity_mw_began,2025-01-01T00:00:00Z,442.1,South Carolina: nameplate MW that began operating in 2025 (to October for 2026),SC 2025
+eia860m_operating_generators,eia860m:state:SC,capacity_mw_began,2026-01-01T00:00:00Z,117.7,South Carolina: nameplate MW that began operating in 2026 (to October for 2026),SC 2026
+eia860m_operating_generators,eia860m:state:SD,capacity_mw_began,2025-01-01T00:00:00Z,0.0,South Dakota: nameplate MW that began operating in 2025 (to October for 2026),SD 2025
+eia860m_operating_generators,eia860m:state:SD,capacity_mw_began,2026-01-01T00:00:00Z,4.9,South Dakota: nameplate MW that began operating in 2026 (to October for 2026),SD 2026
+eia860m_operating_generators,eia860m:state:TN,capacity_mw_began,2025-01-01T00:00:00Z,883.8,Tennessee: nameplate MW that began operating in 2025 (to October for 2026),TN 2025
+eia860m_operating_generators,eia860m:state:TN,capacity_mw_began,2026-01-01T00:00:00Z,424.20000000000005,Tennessee: nameplate MW that began operating in 2026 (to October for 2026),TN 2026
+eia860m_operating_generators,eia860m:state:TX,capacity_mw_began,2025-01-01T00:00:00Z,16015.9,Texas: nameplate MW that began operating in 2025 (to October for 2026),TX 2025
+eia860m_operating_generators,eia860m:state:TX,capacity_mw_began,2026-01-01T00:00:00Z,13247.0,Texas: nameplate MW that began operating in 2026 (to October for 2026),TX 2026
+eia860m_operating_generators,eia860m:state:UT,capacity_mw_began,2025-01-01T00:00:00Z,2144.7,Utah: nameplate MW that began operating in 2025 (to October for 2026),UT 2025
+eia860m_operating_generators,eia860m:state:UT,capacity_mw_began,2026-01-01T00:00:00Z,1341.1,Utah: nameplate MW that began operating in 2026 (to October for 2026),UT 2026
+eia860m_operating_generators,eia860m:state:VA,capacity_mw_began,2025-01-01T00:00:00Z,494.6,Virginia: nameplate MW that began operating in 2025 (to October for 2026),VA 2025
+eia860m_operating_generators,eia860m:state:VA,capacity_mw_began,2026-01-01T00:00:00Z,353.0,Virginia: nameplate MW that began operating in 2026 (to October for 2026),VA 2026
+eia860m_operating_generators,eia860m:state:WA,capacity_mw_began,2025-01-01T00:00:00Z,0.0,Washington: nameplate MW that began operating in 2025 (to October for 2026),WA 2025
+eia860m_operating_generators,eia860m:state:WA,capacity_mw_began,2026-01-01T00:00:00Z,80.0,Washington: nameplate MW that began operating in 2026 (to October for 2026),WA 2026
+eia860m_operating_generators,eia860m:state:WI,capacity_mw_began,2025-01-01T00:00:00Z,762.6,Wisconsin: nameplate MW that began operating in 2025 (to October for 2026),WI 2025
+eia860m_operating_generators,eia860m:state:WI,capacity_mw_began,2026-01-01T00:00:00Z,286.0,Wisconsin: nameplate MW that began operating in 2026 (to October for 2026),WI 2026
+eia860m_operating_generators,eia860m:state:WV,capacity_mw_began,2025-01-01T00:00:00Z,197.9,West Virginia: nameplate MW that began operating in 2025 (to October for 2026),WV 2025
+eia860m_operating_generators,eia860m:state:WV,capacity_mw_began,2026-01-01T00:00:00Z,0.0,West Virginia: nameplate MW that began operating in 2026 (to October for 2026),WV 2026
+eia860m_operating_generators,eia860m:state:WY,capacity_mw_began,2025-01-01T00:00:00Z,980.4,Wyoming: nameplate MW that began operating in 2025 (to October for 2026),WY 2025
+eia860m_operating_generators,eia860m:state:WY,capacity_mw_began,2026-01-01T00:00:00Z,0.0,Wyoming: nameplate MW that began operating in 2026 (to October for 2026),WY 2026

@@ -1,0 +1,1428 @@
+# Chain 920, q1382: In how many of the 48 contiguous states was January 2026 colder than the 20th-century average January, against January 2025?
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:55:27Z
+# Careful: NOAA's Climate Divisional Database: each state's statewide mean temperature for January less NOAA's 1901 to 2000 mean of January as the table gives it; the 48 contiguous states; a state is colder than the average when the difference is below zero. 2026 is NOAA's preliminary value.
+# noaa_climdiv_state_monthly: Retrieved: 20261023T185222Z (UTC) by warehouse/connectors/noaa_climdiv_states.py; the files: climdiv-norm-pcpnst-v1.0.0-20261006, climdiv-norm-tmpcst-v1.0.0-20261006, climdiv-pcpnst-v1.0.0-20261006, climdiv-tmpcst-v1.0.0-20261006
+# noaa_climdiv_state_monthly: Source: noaa:climdiv NOAA National Centers for Environmental Information, nClimDiv (Vose et al. 2014), statewide files, https://www.ncei.noaa.gov/pub/data/cirs/climdiv/
+# noaa_climdiv_state_monthly: File holds 31458 rows, 2000-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 31458 rows: 31458 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2000-01-01T00:00:00Z,46.5,"Alabama: January 2000, mean temperature (F)",AL 2000
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2001-01-01T00:00:00Z,41.2,"Alabama: January 2001, mean temperature (F)",AL 2001
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2002-01-01T00:00:00Z,46.8,"Alabama: January 2002, mean temperature (F)",AL 2002
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2003-01-01T00:00:00Z,40.0,"Alabama: January 2003, mean temperature (F)",AL 2003
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2004-01-01T00:00:00Z,44.2,"Alabama: January 2004, mean temperature (F)",AL 2004
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2005-01-01T00:00:00Z,49.2,"Alabama: January 2005, mean temperature (F)",AL 2005
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2006-01-01T00:00:00Z,51.1,"Alabama: January 2006, mean temperature (F)",AL 2006
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2007-01-01T00:00:00Z,46.7,"Alabama: January 2007, mean temperature (F)",AL 2007
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2008-01-01T00:00:00Z,43.0,"Alabama: January 2008, mean temperature (F)",AL 2008
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2009-01-01T00:00:00Z,45.3,"Alabama: January 2009, mean temperature (F)",AL 2009
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2010-01-01T00:00:00Z,40.0,"Alabama: January 2010, mean temperature (F)",AL 2010
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2011-01-01T00:00:00Z,41.1,"Alabama: January 2011, mean temperature (F)",AL 2011
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2012-01-01T00:00:00Z,50.1,"Alabama: January 2012, mean temperature (F)",AL 2012
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2013-01-01T00:00:00Z,50.0,"Alabama: January 2013, mean temperature (F)",AL 2013
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2014-01-01T00:00:00Z,37.3,"Alabama: January 2014, mean temperature (F)",AL 2014
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2015-01-01T00:00:00Z,43.6,"Alabama: January 2015, mean temperature (F)",AL 2015
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2016-01-01T00:00:00Z,43.0,"Alabama: January 2016, mean temperature (F)",AL 2016
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2017-01-01T00:00:00Z,52.4,"Alabama: January 2017, mean temperature (F)",AL 2017
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2018-01-01T00:00:00Z,40.4,"Alabama: January 2018, mean temperature (F)",AL 2018
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2019-01-01T00:00:00Z,46.5,"Alabama: January 2019, mean temperature (F)",AL 2019
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2020-01-01T00:00:00Z,49.5,"Alabama: January 2020, mean temperature (F)",AL 2020
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2021-01-01T00:00:00Z,46.6,"Alabama: January 2021, mean temperature (F)",AL 2021
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2022-01-01T00:00:00Z,43.9,"Alabama: January 2022, mean temperature (F)",AL 2022
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2023-01-01T00:00:00Z,51.4,"Alabama: January 2023, mean temperature (F)",AL 2023
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2024-01-01T00:00:00Z,43.3,"Alabama: January 2024, mean temperature (F)",AL 2024
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2025-01-01T00:00:00Z,40.1,"Alabama: January 2025, mean temperature (F)",AL 2025
+noaa_climdiv_state_monthly,noaa_climdiv:AL,temp_avg,2026-01-01T00:00:00Z,44.9,"Alabama: January 2026, mean temperature (F)",AL 2026
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2000-01-01T00:00:00Z,45.8,"Arizona: January 2000, mean temperature (F)",AZ 2000
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2001-01-01T00:00:00Z,40.3,"Arizona: January 2001, mean temperature (F)",AZ 2001
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2002-01-01T00:00:00Z,42.3,"Arizona: January 2002, mean temperature (F)",AZ 2002
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2003-01-01T00:00:00Z,48.8,"Arizona: January 2003, mean temperature (F)",AZ 2003
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2004-01-01T00:00:00Z,42.8,"Arizona: January 2004, mean temperature (F)",AZ 2004
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2005-01-01T00:00:00Z,45.1,"Arizona: January 2005, mean temperature (F)",AZ 2005
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2006-01-01T00:00:00Z,44.1,"Arizona: January 2006, mean temperature (F)",AZ 2006
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2007-01-01T00:00:00Z,39.0,"Arizona: January 2007, mean temperature (F)",AZ 2007
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2008-01-01T00:00:00Z,39.8,"Arizona: January 2008, mean temperature (F)",AZ 2008
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2009-01-01T00:00:00Z,45.2,"Arizona: January 2009, mean temperature (F)",AZ 2009
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2010-01-01T00:00:00Z,42.2,"Arizona: January 2010, mean temperature (F)",AZ 2010
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2011-01-01T00:00:00Z,41.5,"Arizona: January 2011, mean temperature (F)",AZ 2011
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2012-01-01T00:00:00Z,45.3,"Arizona: January 2012, mean temperature (F)",AZ 2012
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2013-01-01T00:00:00Z,38.6,"Arizona: January 2013, mean temperature (F)",AZ 2013
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2014-01-01T00:00:00Z,46.5,"Arizona: January 2014, mean temperature (F)",AZ 2014
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2015-01-01T00:00:00Z,45.1,"Arizona: January 2015, mean temperature (F)",AZ 2015
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2016-01-01T00:00:00Z,41.8,"Arizona: January 2016, mean temperature (F)",AZ 2016
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2017-01-01T00:00:00Z,42.3,"Arizona: January 2017, mean temperature (F)",AZ 2017
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2018-01-01T00:00:00Z,47.6,"Arizona: January 2018, mean temperature (F)",AZ 2018
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2019-01-01T00:00:00Z,42.4,"Arizona: January 2019, mean temperature (F)",AZ 2019
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2020-01-01T00:00:00Z,43.7,"Arizona: January 2020, mean temperature (F)",AZ 2020
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2021-01-01T00:00:00Z,42.6,"Arizona: January 2021, mean temperature (F)",AZ 2021
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2022-01-01T00:00:00Z,43.5,"Arizona: January 2022, mean temperature (F)",AZ 2022
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2023-01-01T00:00:00Z,40.3,"Arizona: January 2023, mean temperature (F)",AZ 2023
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2024-01-01T00:00:00Z,42.1,"Arizona: January 2024, mean temperature (F)",AZ 2024
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2025-01-01T00:00:00Z,40.1,"Arizona: January 2025, mean temperature (F)",AZ 2025
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,temp_avg,2026-01-01T00:00:00Z,45.6,"Arizona: January 2026, mean temperature (F)",AZ 2026
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2000-01-01T00:00:00Z,41.8,"Arkansas: January 2000, mean temperature (F)",AR 2000
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2001-01-01T00:00:00Z,37.0,"Arkansas: January 2001, mean temperature (F)",AR 2001
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2002-01-01T00:00:00Z,42.5,"Arkansas: January 2002, mean temperature (F)",AR 2002
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2003-01-01T00:00:00Z,36.8,"Arkansas: January 2003, mean temperature (F)",AR 2003
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2004-01-01T00:00:00Z,41.0,"Arkansas: January 2004, mean temperature (F)",AR 2004
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2005-01-01T00:00:00Z,44.7,"Arkansas: January 2005, mean temperature (F)",AR 2005
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2006-01-01T00:00:00Z,47.5,"Arkansas: January 2006, mean temperature (F)",AR 2006
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2007-01-01T00:00:00Z,39.9,"Arkansas: January 2007, mean temperature (F)",AR 2007
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2008-01-01T00:00:00Z,39.0,"Arkansas: January 2008, mean temperature (F)",AR 2008
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2009-01-01T00:00:00Z,38.4,"Arkansas: January 2009, mean temperature (F)",AR 2009
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2010-01-01T00:00:00Z,36.5,"Arkansas: January 2010, mean temperature (F)",AR 2010
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2011-01-01T00:00:00Z,37.6,"Arkansas: January 2011, mean temperature (F)",AR 2011
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2012-01-01T00:00:00Z,44.6,"Arkansas: January 2012, mean temperature (F)",AR 2012
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2013-01-01T00:00:00Z,42.1,"Arkansas: January 2013, mean temperature (F)",AR 2013
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2014-01-01T00:00:00Z,35.2,"Arkansas: January 2014, mean temperature (F)",AR 2014
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2015-01-01T00:00:00Z,38.6,"Arkansas: January 2015, mean temperature (F)",AR 2015
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2016-01-01T00:00:00Z,39.5,"Arkansas: January 2016, mean temperature (F)",AR 2016
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2017-01-01T00:00:00Z,45.2,"Arkansas: January 2017, mean temperature (F)",AR 2017
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2018-01-01T00:00:00Z,35.7,"Arkansas: January 2018, mean temperature (F)",AR 2018
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2019-01-01T00:00:00Z,40.8,"Arkansas: January 2019, mean temperature (F)",AR 2019
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2020-01-01T00:00:00Z,43.9,"Arkansas: January 2020, mean temperature (F)",AR 2020
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2021-01-01T00:00:00Z,41.4,"Arkansas: January 2021, mean temperature (F)",AR 2021
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2022-01-01T00:00:00Z,38.7,"Arkansas: January 2022, mean temperature (F)",AR 2022
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2023-01-01T00:00:00Z,46.5,"Arkansas: January 2023, mean temperature (F)",AR 2023
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2024-01-01T00:00:00Z,36.1,"Arkansas: January 2024, mean temperature (F)",AR 2024
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2025-01-01T00:00:00Z,36.2,"Arkansas: January 2025, mean temperature (F)",AR 2025
+noaa_climdiv_state_monthly,noaa_climdiv:AR,temp_avg,2026-01-01T00:00:00Z,39.2,"Arkansas: January 2026, mean temperature (F)",AR 2026
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2000-01-01T00:00:00Z,45.8,"California: January 2000, mean temperature (F)",CA 2000
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2001-01-01T00:00:00Z,42.3,"California: January 2001, mean temperature (F)",CA 2001
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2002-01-01T00:00:00Z,42.4,"California: January 2002, mean temperature (F)",CA 2002
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2003-01-01T00:00:00Z,50.0,"California: January 2003, mean temperature (F)",CA 2003
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2004-01-01T00:00:00Z,43.5,"California: January 2004, mean temperature (F)",CA 2004
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2005-01-01T00:00:00Z,44.1,"California: January 2005, mean temperature (F)",CA 2005
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2006-01-01T00:00:00Z,44.6,"California: January 2006, mean temperature (F)",CA 2006
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2007-01-01T00:00:00Z,41.5,"California: January 2007, mean temperature (F)",CA 2007
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2008-01-01T00:00:00Z,41.1,"California: January 2008, mean temperature (F)",CA 2008
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2009-01-01T00:00:00Z,46.9,"California: January 2009, mean temperature (F)",CA 2009
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2010-01-01T00:00:00Z,45.2,"California: January 2010, mean temperature (F)",CA 2010
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2011-01-01T00:00:00Z,45.2,"California: January 2011, mean temperature (F)",CA 2011
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2012-01-01T00:00:00Z,46.5,"California: January 2012, mean temperature (F)",CA 2012
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2013-01-01T00:00:00Z,42.1,"California: January 2013, mean temperature (F)",CA 2013
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2014-01-01T00:00:00Z,50.1,"California: January 2014, mean temperature (F)",CA 2014
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2015-01-01T00:00:00Z,48.6,"California: January 2015, mean temperature (F)",CA 2015
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2016-01-01T00:00:00Z,44.5,"California: January 2016, mean temperature (F)",CA 2016
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2017-01-01T00:00:00Z,42.2,"California: January 2017, mean temperature (F)",CA 2017
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2018-01-01T00:00:00Z,48.9,"California: January 2018, mean temperature (F)",CA 2018
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2019-01-01T00:00:00Z,46.1,"California: January 2019, mean temperature (F)",CA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2020-01-01T00:00:00Z,45.3,"California: January 2020, mean temperature (F)",CA 2020
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2021-01-01T00:00:00Z,45.5,"California: January 2021, mean temperature (F)",CA 2021
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2022-01-01T00:00:00Z,46.2,"California: January 2022, mean temperature (F)",CA 2022
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2023-01-01T00:00:00Z,42.6,"California: January 2023, mean temperature (F)",CA 2023
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2024-01-01T00:00:00Z,45.7,"California: January 2024, mean temperature (F)",CA 2024
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2025-01-01T00:00:00Z,45.0,"California: January 2025, mean temperature (F)",CA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:CA,temp_avg,2026-01-01T00:00:00Z,48.4,"California: January 2026, mean temperature (F)",CA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2000-01-01T00:00:00Z,29.1,"Colorado: January 2000, mean temperature (F)",CO 2000
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2001-01-01T00:00:00Z,24.7,"Colorado: January 2001, mean temperature (F)",CO 2001
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2002-01-01T00:00:00Z,25.4,"Colorado: January 2002, mean temperature (F)",CO 2002
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2003-01-01T00:00:00Z,31.6,"Colorado: January 2003, mean temperature (F)",CO 2003
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2004-01-01T00:00:00Z,26.2,"Colorado: January 2004, mean temperature (F)",CO 2004
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2005-01-01T00:00:00Z,30.2,"Colorado: January 2005, mean temperature (F)",CO 2005
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2006-01-01T00:00:00Z,29.9,"Colorado: January 2006, mean temperature (F)",CO 2006
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2007-01-01T00:00:00Z,19.4,"Colorado: January 2007, mean temperature (F)",CO 2007
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2008-01-01T00:00:00Z,20.9,"Colorado: January 2008, mean temperature (F)",CO 2008
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2009-01-01T00:00:00Z,28.3,"Colorado: January 2009, mean temperature (F)",CO 2009
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2010-01-01T00:00:00Z,26.1,"Colorado: January 2010, mean temperature (F)",CO 2010
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2011-01-01T00:00:00Z,24.0,"Colorado: January 2011, mean temperature (F)",CO 2011
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2012-01-01T00:00:00Z,29.4,"Colorado: January 2012, mean temperature (F)",CO 2012
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2013-01-01T00:00:00Z,22.9,"Colorado: January 2013, mean temperature (F)",CO 2013
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2014-01-01T00:00:00Z,26.4,"Colorado: January 2014, mean temperature (F)",CO 2014
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2015-01-01T00:00:00Z,29.2,"Colorado: January 2015, mean temperature (F)",CO 2015
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2016-01-01T00:00:00Z,25.6,"Colorado: January 2016, mean temperature (F)",CO 2016
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2017-01-01T00:00:00Z,25.3,"Colorado: January 2017, mean temperature (F)",CO 2017
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2018-01-01T00:00:00Z,29.7,"Colorado: January 2018, mean temperature (F)",CO 2018
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2019-01-01T00:00:00Z,26.0,"Colorado: January 2019, mean temperature (F)",CO 2019
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2020-01-01T00:00:00Z,27.4,"Colorado: January 2020, mean temperature (F)",CO 2020
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2021-01-01T00:00:00Z,26.7,"Colorado: January 2021, mean temperature (F)",CO 2021
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2022-01-01T00:00:00Z,26.7,"Colorado: January 2022, mean temperature (F)",CO 2022
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2023-01-01T00:00:00Z,23.6,"Colorado: January 2023, mean temperature (F)",CO 2023
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2024-01-01T00:00:00Z,24.6,"Colorado: January 2024, mean temperature (F)",CO 2024
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2025-01-01T00:00:00Z,20.3,"Colorado: January 2025, mean temperature (F)",CO 2025
+noaa_climdiv_state_monthly,noaa_climdiv:CO,temp_avg,2026-01-01T00:00:00Z,28.7,"Colorado: January 2026, mean temperature (F)",CO 2026
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2000-01-01T00:00:00Z,24.6,"Connecticut: January 2000, mean temperature (F)",CT 2000
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2001-01-01T00:00:00Z,25.8,"Connecticut: January 2001, mean temperature (F)",CT 2001
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2002-01-01T00:00:00Z,33.3,"Connecticut: January 2002, mean temperature (F)",CT 2002
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2003-01-01T00:00:00Z,21.4,"Connecticut: January 2003, mean temperature (F)",CT 2003
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2004-01-01T00:00:00Z,18.7,"Connecticut: January 2004, mean temperature (F)",CT 2004
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2005-01-01T00:00:00Z,24.3,"Connecticut: January 2005, mean temperature (F)",CT 2005
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2006-01-01T00:00:00Z,33.7,"Connecticut: January 2006, mean temperature (F)",CT 2006
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2007-01-01T00:00:00Z,31.3,"Connecticut: January 2007, mean temperature (F)",CT 2007
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2008-01-01T00:00:00Z,29.7,"Connecticut: January 2008, mean temperature (F)",CT 2008
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2009-01-01T00:00:00Z,21.0,"Connecticut: January 2009, mean temperature (F)",CT 2009
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2010-01-01T00:00:00Z,27.0,"Connecticut: January 2010, mean temperature (F)",CT 2010
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2011-01-01T00:00:00Z,23.2,"Connecticut: January 2011, mean temperature (F)",CT 2011
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2012-01-01T00:00:00Z,31.7,"Connecticut: January 2012, mean temperature (F)",CT 2012
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2013-01-01T00:00:00Z,28.8,"Connecticut: January 2013, mean temperature (F)",CT 2013
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2014-01-01T00:00:00Z,23.6,"Connecticut: January 2014, mean temperature (F)",CT 2014
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2015-01-01T00:00:00Z,23.3,"Connecticut: January 2015, mean temperature (F)",CT 2015
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2016-01-01T00:00:00Z,29.7,"Connecticut: January 2016, mean temperature (F)",CT 2016
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2017-01-01T00:00:00Z,32.7,"Connecticut: January 2017, mean temperature (F)",CT 2017
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2018-01-01T00:00:00Z,25.4,"Connecticut: January 2018, mean temperature (F)",CT 2018
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2019-01-01T00:00:00Z,27.0,"Connecticut: January 2019, mean temperature (F)",CT 2019
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2020-01-01T00:00:00Z,33.0,"Connecticut: January 2020, mean temperature (F)",CT 2020
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2021-01-01T00:00:00Z,29.2,"Connecticut: January 2021, mean temperature (F)",CT 2021
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2022-01-01T00:00:00Z,24.2,"Connecticut: January 2022, mean temperature (F)",CT 2022
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2023-01-01T00:00:00Z,37.1,"Connecticut: January 2023, mean temperature (F)",CT 2023
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2024-01-01T00:00:00Z,31.3,"Connecticut: January 2024, mean temperature (F)",CT 2024
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2025-01-01T00:00:00Z,26.2,"Connecticut: January 2025, mean temperature (F)",CT 2025
+noaa_climdiv_state_monthly,noaa_climdiv:CT,temp_avg,2026-01-01T00:00:00Z,24.5,"Connecticut: January 2026, mean temperature (F)",CT 2026
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2000-01-01T00:00:00Z,33.3,"Delaware: January 2000, mean temperature (F)",DE 2000
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2001-01-01T00:00:00Z,33.1,"Delaware: January 2001, mean temperature (F)",DE 2001
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2002-01-01T00:00:00Z,40.0,"Delaware: January 2002, mean temperature (F)",DE 2002
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2003-01-01T00:00:00Z,29.6,"Delaware: January 2003, mean temperature (F)",DE 2003
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2004-01-01T00:00:00Z,28.8,"Delaware: January 2004, mean temperature (F)",DE 2004
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2005-01-01T00:00:00Z,34.3,"Delaware: January 2005, mean temperature (F)",DE 2005
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2006-01-01T00:00:00Z,42.1,"Delaware: January 2006, mean temperature (F)",DE 2006
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2007-01-01T00:00:00Z,40.1,"Delaware: January 2007, mean temperature (F)",DE 2007
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2008-01-01T00:00:00Z,36.7,"Delaware: January 2008, mean temperature (F)",DE 2008
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2009-01-01T00:00:00Z,30.7,"Delaware: January 2009, mean temperature (F)",DE 2009
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2010-01-01T00:00:00Z,33.4,"Delaware: January 2010, mean temperature (F)",DE 2010
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2011-01-01T00:00:00Z,30.3,"Delaware: January 2011, mean temperature (F)",DE 2011
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2012-01-01T00:00:00Z,39.3,"Delaware: January 2012, mean temperature (F)",DE 2012
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2013-01-01T00:00:00Z,37.4,"Delaware: January 2013, mean temperature (F)",DE 2013
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2014-01-01T00:00:00Z,30.0,"Delaware: January 2014, mean temperature (F)",DE 2014
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2015-01-01T00:00:00Z,32.1,"Delaware: January 2015, mean temperature (F)",DE 2015
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2016-01-01T00:00:00Z,34.3,"Delaware: January 2016, mean temperature (F)",DE 2016
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2017-01-01T00:00:00Z,39.1,"Delaware: January 2017, mean temperature (F)",DE 2017
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2018-01-01T00:00:00Z,32.8,"Delaware: January 2018, mean temperature (F)",DE 2018
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2019-01-01T00:00:00Z,35.3,"Delaware: January 2019, mean temperature (F)",DE 2019
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2020-01-01T00:00:00Z,40.2,"Delaware: January 2020, mean temperature (F)",DE 2020
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2021-01-01T00:00:00Z,36.2,"Delaware: January 2021, mean temperature (F)",DE 2021
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2022-01-01T00:00:00Z,31.6,"Delaware: January 2022, mean temperature (F)",DE 2022
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2023-01-01T00:00:00Z,43.1,"Delaware: January 2023, mean temperature (F)",DE 2023
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2024-01-01T00:00:00Z,37.5,"Delaware: January 2024, mean temperature (F)",DE 2024
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2025-01-01T00:00:00Z,30.1,"Delaware: January 2025, mean temperature (F)",DE 2025
+noaa_climdiv_state_monthly,noaa_climdiv:DE,temp_avg,2026-01-01T00:00:00Z,31.1,"Delaware: January 2026, mean temperature (F)",DE 2026
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2000-01-01T00:00:00Z,58.4,"Florida: January 2000, mean temperature (F)",FL 2000
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2001-01-01T00:00:00Z,53.0,"Florida: January 2001, mean temperature (F)",FL 2001
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2002-01-01T00:00:00Z,59.3,"Florida: January 2002, mean temperature (F)",FL 2002
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2003-01-01T00:00:00Z,52.2,"Florida: January 2003, mean temperature (F)",FL 2003
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2004-01-01T00:00:00Z,56.8,"Florida: January 2004, mean temperature (F)",FL 2004
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2005-01-01T00:00:00Z,60.0,"Florida: January 2005, mean temperature (F)",FL 2005
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2006-01-01T00:00:00Z,60.8,"Florida: January 2006, mean temperature (F)",FL 2006
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2007-01-01T00:00:00Z,61.3,"Florida: January 2007, mean temperature (F)",FL 2007
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2008-01-01T00:00:00Z,58.3,"Florida: January 2008, mean temperature (F)",FL 2008
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2009-01-01T00:00:00Z,57.2,"Florida: January 2009, mean temperature (F)",FL 2009
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2010-01-01T00:00:00Z,52.5,"Florida: January 2010, mean temperature (F)",FL 2010
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2011-01-01T00:00:00Z,54.9,"Florida: January 2011, mean temperature (F)",FL 2011
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2012-01-01T00:00:00Z,59.3,"Florida: January 2012, mean temperature (F)",FL 2012
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2013-01-01T00:00:00Z,64.0,"Florida: January 2013, mean temperature (F)",FL 2013
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2014-01-01T00:00:00Z,54.5,"Florida: January 2014, mean temperature (F)",FL 2014
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2015-01-01T00:00:00Z,58.6,"Florida: January 2015, mean temperature (F)",FL 2015
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2016-01-01T00:00:00Z,56.9,"Florida: January 2016, mean temperature (F)",FL 2016
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2017-01-01T00:00:00Z,62.8,"Florida: January 2017, mean temperature (F)",FL 2017
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2018-01-01T00:00:00Z,55.0,"Florida: January 2018, mean temperature (F)",FL 2018
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2019-01-01T00:00:00Z,58.4,"Florida: January 2019, mean temperature (F)",FL 2019
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2020-01-01T00:00:00Z,61.8,"Florida: January 2020, mean temperature (F)",FL 2020
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2021-01-01T00:00:00Z,58.7,"Florida: January 2021, mean temperature (F)",FL 2021
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2022-01-01T00:00:00Z,57.6,"Florida: January 2022, mean temperature (F)",FL 2022
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2023-01-01T00:00:00Z,61.8,"Florida: January 2023, mean temperature (F)",FL 2023
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2024-01-01T00:00:00Z,58.7,"Florida: January 2024, mean temperature (F)",FL 2024
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2025-01-01T00:00:00Z,53.8,"Florida: January 2025, mean temperature (F)",FL 2025
+noaa_climdiv_state_monthly,noaa_climdiv:FL,temp_avg,2026-01-01T00:00:00Z,58.1,"Florida: January 2026, mean temperature (F)",FL 2026
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2000-01-01T00:00:00Z,46.2,"Georgia: January 2000, mean temperature (F)",GA 2000
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2001-01-01T00:00:00Z,43.3,"Georgia: January 2001, mean temperature (F)",GA 2001
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2002-01-01T00:00:00Z,48.1,"Georgia: January 2002, mean temperature (F)",GA 2002
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2003-01-01T00:00:00Z,42.3,"Georgia: January 2003, mean temperature (F)",GA 2003
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2004-01-01T00:00:00Z,45.0,"Georgia: January 2004, mean temperature (F)",GA 2004
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2005-01-01T00:00:00Z,49.5,"Georgia: January 2005, mean temperature (F)",GA 2005
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2006-01-01T00:00:00Z,51.8,"Georgia: January 2006, mean temperature (F)",GA 2006
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2007-01-01T00:00:00Z,49.2,"Georgia: January 2007, mean temperature (F)",GA 2007
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2008-01-01T00:00:00Z,45.0,"Georgia: January 2008, mean temperature (F)",GA 2008
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2009-01-01T00:00:00Z,46.3,"Georgia: January 2009, mean temperature (F)",GA 2009
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2010-01-01T00:00:00Z,41.8,"Georgia: January 2010, mean temperature (F)",GA 2010
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2011-01-01T00:00:00Z,41.8,"Georgia: January 2011, mean temperature (F)",GA 2011
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2012-01-01T00:00:00Z,50.0,"Georgia: January 2012, mean temperature (F)",GA 2012
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2013-01-01T00:00:00Z,52.5,"Georgia: January 2013, mean temperature (F)",GA 2013
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2014-01-01T00:00:00Z,40.0,"Georgia: January 2014, mean temperature (F)",GA 2014
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2015-01-01T00:00:00Z,44.9,"Georgia: January 2015, mean temperature (F)",GA 2015
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2016-01-01T00:00:00Z,44.4,"Georgia: January 2016, mean temperature (F)",GA 2016
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2017-01-01T00:00:00Z,53.2,"Georgia: January 2017, mean temperature (F)",GA 2017
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2018-01-01T00:00:00Z,42.5,"Georgia: January 2018, mean temperature (F)",GA 2018
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2019-01-01T00:00:00Z,48.2,"Georgia: January 2019, mean temperature (F)",GA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2020-01-01T00:00:00Z,51.4,"Georgia: January 2020, mean temperature (F)",GA 2020
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2021-01-01T00:00:00Z,47.7,"Georgia: January 2021, mean temperature (F)",GA 2021
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2022-01-01T00:00:00Z,45.9,"Georgia: January 2022, mean temperature (F)",GA 2022
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2023-01-01T00:00:00Z,51.5,"Georgia: January 2023, mean temperature (F)",GA 2023
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2024-01-01T00:00:00Z,46.1,"Georgia: January 2024, mean temperature (F)",GA 2024
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2025-01-01T00:00:00Z,41.3,"Georgia: January 2025, mean temperature (F)",GA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:GA,temp_avg,2026-01-01T00:00:00Z,46.2,"Georgia: January 2026, mean temperature (F)",GA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2000-01-01T00:00:00Z,25.7,"Idaho: January 2000, mean temperature (F)",ID 2000
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2001-01-01T00:00:00Z,23.0,"Idaho: January 2001, mean temperature (F)",ID 2001
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2002-01-01T00:00:00Z,23.2,"Idaho: January 2002, mean temperature (F)",ID 2002
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2003-01-01T00:00:00Z,31.4,"Idaho: January 2003, mean temperature (F)",ID 2003
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2004-01-01T00:00:00Z,22.8,"Idaho: January 2004, mean temperature (F)",ID 2004
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2005-01-01T00:00:00Z,26.5,"Idaho: January 2005, mean temperature (F)",ID 2005
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2006-01-01T00:00:00Z,27.9,"Idaho: January 2006, mean temperature (F)",ID 2006
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2007-01-01T00:00:00Z,20.7,"Idaho: January 2007, mean temperature (F)",ID 2007
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2008-01-01T00:00:00Z,19.9,"Idaho: January 2008, mean temperature (F)",ID 2008
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2009-01-01T00:00:00Z,25.0,"Idaho: January 2009, mean temperature (F)",ID 2009
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2010-01-01T00:00:00Z,28.2,"Idaho: January 2010, mean temperature (F)",ID 2010
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2011-01-01T00:00:00Z,24.0,"Idaho: January 2011, mean temperature (F)",ID 2011
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2012-01-01T00:00:00Z,26.8,"Idaho: January 2012, mean temperature (F)",ID 2012
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2013-01-01T00:00:00Z,20.2,"Idaho: January 2013, mean temperature (F)",ID 2013
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2014-01-01T00:00:00Z,27.7,"Idaho: January 2014, mean temperature (F)",ID 2014
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2015-01-01T00:00:00Z,28.7,"Idaho: January 2015, mean temperature (F)",ID 2015
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2016-01-01T00:00:00Z,25.8,"Idaho: January 2016, mean temperature (F)",ID 2016
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2017-01-01T00:00:00Z,18.5,"Idaho: January 2017, mean temperature (F)",ID 2017
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2018-01-01T00:00:00Z,30.4,"Idaho: January 2018, mean temperature (F)",ID 2018
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2019-01-01T00:00:00Z,26.3,"Idaho: January 2019, mean temperature (F)",ID 2019
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2020-01-01T00:00:00Z,27.3,"Idaho: January 2020, mean temperature (F)",ID 2020
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2021-01-01T00:00:00Z,26.6,"Idaho: January 2021, mean temperature (F)",ID 2021
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2022-01-01T00:00:00Z,23.9,"Idaho: January 2022, mean temperature (F)",ID 2022
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2023-01-01T00:00:00Z,23.2,"Idaho: January 2023, mean temperature (F)",ID 2023
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2024-01-01T00:00:00Z,25.4,"Idaho: January 2024, mean temperature (F)",ID 2024
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2025-01-01T00:00:00Z,22.0,"Idaho: January 2025, mean temperature (F)",ID 2025
+noaa_climdiv_state_monthly,noaa_climdiv:ID,temp_avg,2026-01-01T00:00:00Z,28.3,"Idaho: January 2026, mean temperature (F)",ID 2026
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2000-01-01T00:00:00Z,27.3,"Illinois: January 2000, mean temperature (F)",IL 2000
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2001-01-01T00:00:00Z,25.7,"Illinois: January 2001, mean temperature (F)",IL 2001
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2002-01-01T00:00:00Z,33.6,"Illinois: January 2002, mean temperature (F)",IL 2002
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2003-01-01T00:00:00Z,22.8,"Illinois: January 2003, mean temperature (F)",IL 2003
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2004-01-01T00:00:00Z,24.7,"Illinois: January 2004, mean temperature (F)",IL 2004
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2005-01-01T00:00:00Z,29.2,"Illinois: January 2005, mean temperature (F)",IL 2005
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2006-01-01T00:00:00Z,38.1,"Illinois: January 2006, mean temperature (F)",IL 2006
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2007-01-01T00:00:00Z,30.3,"Illinois: January 2007, mean temperature (F)",IL 2007
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2008-01-01T00:00:00Z,26.9,"Illinois: January 2008, mean temperature (F)",IL 2008
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2009-01-01T00:00:00Z,20.6,"Illinois: January 2009, mean temperature (F)",IL 2009
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2010-01-01T00:00:00Z,21.5,"Illinois: January 2010, mean temperature (F)",IL 2010
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2011-01-01T00:00:00Z,22.7,"Illinois: January 2011, mean temperature (F)",IL 2011
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2012-01-01T00:00:00Z,31.9,"Illinois: January 2012, mean temperature (F)",IL 2012
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2013-01-01T00:00:00Z,29.2,"Illinois: January 2013, mean temperature (F)",IL 2013
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2014-01-01T00:00:00Z,19.3,"Illinois: January 2014, mean temperature (F)",IL 2014
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2015-01-01T00:00:00Z,25.7,"Illinois: January 2015, mean temperature (F)",IL 2015
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2016-01-01T00:00:00Z,26.9,"Illinois: January 2016, mean temperature (F)",IL 2016
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2017-01-01T00:00:00Z,32.1,"Illinois: January 2017, mean temperature (F)",IL 2017
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2018-01-01T00:00:00Z,24.1,"Illinois: January 2018, mean temperature (F)",IL 2018
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2019-01-01T00:00:00Z,25.4,"Illinois: January 2019, mean temperature (F)",IL 2019
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2020-01-01T00:00:00Z,31.8,"Illinois: January 2020, mean temperature (F)",IL 2020
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2021-01-01T00:00:00Z,29.5,"Illinois: January 2021, mean temperature (F)",IL 2021
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2022-01-01T00:00:00Z,22.2,"Illinois: January 2022, mean temperature (F)",IL 2022
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2023-01-01T00:00:00Z,34.4,"Illinois: January 2023, mean temperature (F)",IL 2023
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2024-01-01T00:00:00Z,26.5,"Illinois: January 2024, mean temperature (F)",IL 2024
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2025-01-01T00:00:00Z,23.0,"Illinois: January 2025, mean temperature (F)",IL 2025
+noaa_climdiv_state_monthly,noaa_climdiv:IL,temp_avg,2026-01-01T00:00:00Z,24.3,"Illinois: January 2026, mean temperature (F)",IL 2026
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2000-01-01T00:00:00Z,26.7,"Indiana: January 2000, mean temperature (F)",IN 2000
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2001-01-01T00:00:00Z,26.9,"Indiana: January 2001, mean temperature (F)",IN 2001
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2002-01-01T00:00:00Z,34.1,"Indiana: January 2002, mean temperature (F)",IN 2002
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2003-01-01T00:00:00Z,21.6,"Indiana: January 2003, mean temperature (F)",IN 2003
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2004-01-01T00:00:00Z,24.5,"Indiana: January 2004, mean temperature (F)",IN 2004
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2005-01-01T00:00:00Z,29.9,"Indiana: January 2005, mean temperature (F)",IN 2005
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2006-01-01T00:00:00Z,39.1,"Indiana: January 2006, mean temperature (F)",IN 2006
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2007-01-01T00:00:00Z,32.2,"Indiana: January 2007, mean temperature (F)",IN 2007
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2008-01-01T00:00:00Z,27.7,"Indiana: January 2008, mean temperature (F)",IN 2008
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2009-01-01T00:00:00Z,21.3,"Indiana: January 2009, mean temperature (F)",IN 2009
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2010-01-01T00:00:00Z,23.9,"Indiana: January 2010, mean temperature (F)",IN 2010
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2011-01-01T00:00:00Z,23.7,"Indiana: January 2011, mean temperature (F)",IN 2011
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2012-01-01T00:00:00Z,32.4,"Indiana: January 2012, mean temperature (F)",IN 2012
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2013-01-01T00:00:00Z,29.9,"Indiana: January 2013, mean temperature (F)",IN 2013
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2014-01-01T00:00:00Z,19.4,"Indiana: January 2014, mean temperature (F)",IN 2014
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2015-01-01T00:00:00Z,25.3,"Indiana: January 2015, mean temperature (F)",IN 2015
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2016-01-01T00:00:00Z,27.5,"Indiana: January 2016, mean temperature (F)",IN 2016
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2017-01-01T00:00:00Z,33.8,"Indiana: January 2017, mean temperature (F)",IN 2017
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2018-01-01T00:00:00Z,24.5,"Indiana: January 2018, mean temperature (F)",IN 2018
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2019-01-01T00:00:00Z,27.0,"Indiana: January 2019, mean temperature (F)",IN 2019
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2020-01-01T00:00:00Z,34.3,"Indiana: January 2020, mean temperature (F)",IN 2020
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2021-01-01T00:00:00Z,30.5,"Indiana: January 2021, mean temperature (F)",IN 2021
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2022-01-01T00:00:00Z,24.3,"Indiana: January 2022, mean temperature (F)",IN 2022
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2023-01-01T00:00:00Z,36.4,"Indiana: January 2023, mean temperature (F)",IN 2023
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2024-01-01T00:00:00Z,27.7,"Indiana: January 2024, mean temperature (F)",IN 2024
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2025-01-01T00:00:00Z,22.7,"Indiana: January 2025, mean temperature (F)",IN 2025
+noaa_climdiv_state_monthly,noaa_climdiv:IN,temp_avg,2026-01-01T00:00:00Z,24.1,"Indiana: January 2026, mean temperature (F)",IN 2026
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2000-01-01T00:00:00Z,21.6,"Iowa: January 2000, mean temperature (F)",IA 2000
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2001-01-01T00:00:00Z,20.8,"Iowa: January 2001, mean temperature (F)",IA 2001
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2002-01-01T00:00:00Z,28.6,"Iowa: January 2002, mean temperature (F)",IA 2002
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2003-01-01T00:00:00Z,19.1,"Iowa: January 2003, mean temperature (F)",IA 2003
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2004-01-01T00:00:00Z,17.7,"Iowa: January 2004, mean temperature (F)",IA 2004
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2005-01-01T00:00:00Z,18.9,"Iowa: January 2005, mean temperature (F)",IA 2005
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2006-01-01T00:00:00Z,32.4,"Iowa: January 2006, mean temperature (F)",IA 2006
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2007-01-01T00:00:00Z,21.6,"Iowa: January 2007, mean temperature (F)",IA 2007
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2008-01-01T00:00:00Z,16.6,"Iowa: January 2008, mean temperature (F)",IA 2008
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2009-01-01T00:00:00Z,13.2,"Iowa: January 2009, mean temperature (F)",IA 2009
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2010-01-01T00:00:00Z,13.6,"Iowa: January 2010, mean temperature (F)",IA 2010
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2011-01-01T00:00:00Z,14.8,"Iowa: January 2011, mean temperature (F)",IA 2011
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2012-01-01T00:00:00Z,26.5,"Iowa: January 2012, mean temperature (F)",IA 2012
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2013-01-01T00:00:00Z,22.0,"Iowa: January 2013, mean temperature (F)",IA 2013
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2014-01-01T00:00:00Z,14.2,"Iowa: January 2014, mean temperature (F)",IA 2014
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2015-01-01T00:00:00Z,21.6,"Iowa: January 2015, mean temperature (F)",IA 2015
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2016-01-01T00:00:00Z,19.6,"Iowa: January 2016, mean temperature (F)",IA 2016
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2017-01-01T00:00:00Z,24.2,"Iowa: January 2017, mean temperature (F)",IA 2017
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2018-01-01T00:00:00Z,17.8,"Iowa: January 2018, mean temperature (F)",IA 2018
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2019-01-01T00:00:00Z,18.7,"Iowa: January 2019, mean temperature (F)",IA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2020-01-01T00:00:00Z,23.1,"Iowa: January 2020, mean temperature (F)",IA 2020
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2021-01-01T00:00:00Z,23.9,"Iowa: January 2021, mean temperature (F)",IA 2021
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2022-01-01T00:00:00Z,14.9,"Iowa: January 2022, mean temperature (F)",IA 2022
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2023-01-01T00:00:00Z,24.2,"Iowa: January 2023, mean temperature (F)",IA 2023
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2024-01-01T00:00:00Z,20.1,"Iowa: January 2024, mean temperature (F)",IA 2024
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2025-01-01T00:00:00Z,18.8,"Iowa: January 2025, mean temperature (F)",IA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:IA,temp_avg,2026-01-01T00:00:00Z,19.3,"Iowa: January 2026, mean temperature (F)",IA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2000-01-01T00:00:00Z,33.3,"Kansas: January 2000, mean temperature (F)",KS 2000
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2001-01-01T00:00:00Z,31.0,"Kansas: January 2001, mean temperature (F)",KS 2001
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2002-01-01T00:00:00Z,33.8,"Kansas: January 2002, mean temperature (F)",KS 2002
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2003-01-01T00:00:00Z,31.8,"Kansas: January 2003, mean temperature (F)",KS 2003
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2004-01-01T00:00:00Z,30.4,"Kansas: January 2004, mean temperature (F)",KS 2004
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2005-01-01T00:00:00Z,29.9,"Kansas: January 2005, mean temperature (F)",KS 2005
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2006-01-01T00:00:00Z,41.3,"Kansas: January 2006, mean temperature (F)",KS 2006
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2007-01-01T00:00:00Z,27.0,"Kansas: January 2007, mean temperature (F)",KS 2007
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2008-01-01T00:00:00Z,30.0,"Kansas: January 2008, mean temperature (F)",KS 2008
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2009-01-01T00:00:00Z,31.4,"Kansas: January 2009, mean temperature (F)",KS 2009
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2010-01-01T00:00:00Z,27.2,"Kansas: January 2010, mean temperature (F)",KS 2010
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2011-01-01T00:00:00Z,27.3,"Kansas: January 2011, mean temperature (F)",KS 2011
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2012-01-01T00:00:00Z,36.1,"Kansas: January 2012, mean temperature (F)",KS 2012
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2013-01-01T00:00:00Z,32.3,"Kansas: January 2013, mean temperature (F)",KS 2013
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2014-01-01T00:00:00Z,29.6,"Kansas: January 2014, mean temperature (F)",KS 2014
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2015-01-01T00:00:00Z,32.1,"Kansas: January 2015, mean temperature (F)",KS 2015
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2016-01-01T00:00:00Z,32.0,"Kansas: January 2016, mean temperature (F)",KS 2016
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2017-01-01T00:00:00Z,33.0,"Kansas: January 2017, mean temperature (F)",KS 2017
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2018-01-01T00:00:00Z,29.9,"Kansas: January 2018, mean temperature (F)",KS 2018
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2019-01-01T00:00:00Z,31.3,"Kansas: January 2019, mean temperature (F)",KS 2019
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2020-01-01T00:00:00Z,34.0,"Kansas: January 2020, mean temperature (F)",KS 2020
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2021-01-01T00:00:00Z,34.0,"Kansas: January 2021, mean temperature (F)",KS 2021
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2022-01-01T00:00:00Z,29.8,"Kansas: January 2022, mean temperature (F)",KS 2022
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2023-01-01T00:00:00Z,33.1,"Kansas: January 2023, mean temperature (F)",KS 2023
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2024-01-01T00:00:00Z,25.9,"Kansas: January 2024, mean temperature (F)",KS 2024
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2025-01-01T00:00:00Z,25.7,"Kansas: January 2025, mean temperature (F)",KS 2025
+noaa_climdiv_state_monthly,noaa_climdiv:KS,temp_avg,2026-01-01T00:00:00Z,31.6,"Kansas: January 2026, mean temperature (F)",KS 2026
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2000-01-01T00:00:00Z,33.8,"Kentucky: January 2000, mean temperature (F)",KY 2000
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2001-01-01T00:00:00Z,31.8,"Kentucky: January 2001, mean temperature (F)",KY 2001
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2002-01-01T00:00:00Z,37.9,"Kentucky: January 2002, mean temperature (F)",KY 2002
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2003-01-01T00:00:00Z,28.4,"Kentucky: January 2003, mean temperature (F)",KY 2003
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2004-01-01T00:00:00Z,32.5,"Kentucky: January 2004, mean temperature (F)",KY 2004
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2005-01-01T00:00:00Z,39.0,"Kentucky: January 2005, mean temperature (F)",KY 2005
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2006-01-01T00:00:00Z,43.1,"Kentucky: January 2006, mean temperature (F)",KY 2006
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2007-01-01T00:00:00Z,38.0,"Kentucky: January 2007, mean temperature (F)",KY 2007
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2008-01-01T00:00:00Z,33.3,"Kentucky: January 2008, mean temperature (F)",KY 2008
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2009-01-01T00:00:00Z,30.2,"Kentucky: January 2009, mean temperature (F)",KY 2009
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2010-01-01T00:00:00Z,29.8,"Kentucky: January 2010, mean temperature (F)",KY 2010
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2011-01-01T00:00:00Z,30.2,"Kentucky: January 2011, mean temperature (F)",KY 2011
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2012-01-01T00:00:00Z,38.7,"Kentucky: January 2012, mean temperature (F)",KY 2012
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2013-01-01T00:00:00Z,36.7,"Kentucky: January 2013, mean temperature (F)",KY 2013
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2014-01-01T00:00:00Z,26.8,"Kentucky: January 2014, mean temperature (F)",KY 2014
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2015-01-01T00:00:00Z,32.2,"Kentucky: January 2015, mean temperature (F)",KY 2015
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2016-01-01T00:00:00Z,31.6,"Kentucky: January 2016, mean temperature (F)",KY 2016
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2017-01-01T00:00:00Z,40.9,"Kentucky: January 2017, mean temperature (F)",KY 2017
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2018-01-01T00:00:00Z,30.0,"Kentucky: January 2018, mean temperature (F)",KY 2018
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2019-01-01T00:00:00Z,35.1,"Kentucky: January 2019, mean temperature (F)",KY 2019
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2020-01-01T00:00:00Z,40.2,"Kentucky: January 2020, mean temperature (F)",KY 2020
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2021-01-01T00:00:00Z,35.7,"Kentucky: January 2021, mean temperature (F)",KY 2021
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2022-01-01T00:00:00Z,31.3,"Kentucky: January 2022, mean temperature (F)",KY 2022
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2023-01-01T00:00:00Z,42.4,"Kentucky: January 2023, mean temperature (F)",KY 2023
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2024-01-01T00:00:00Z,33.0,"Kentucky: January 2024, mean temperature (F)",KY 2024
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2025-01-01T00:00:00Z,28.7,"Kentucky: January 2025, mean temperature (F)",KY 2025
+noaa_climdiv_state_monthly,noaa_climdiv:KY,temp_avg,2026-01-01T00:00:00Z,31.1,"Kentucky: January 2026, mean temperature (F)",KY 2026
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2000-01-01T00:00:00Z,52.6,"Louisiana: January 2000, mean temperature (F)",LA 2000
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2001-01-01T00:00:00Z,45.6,"Louisiana: January 2001, mean temperature (F)",LA 2001
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2002-01-01T00:00:00Z,51.4,"Louisiana: January 2002, mean temperature (F)",LA 2002
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2003-01-01T00:00:00Z,45.6,"Louisiana: January 2003, mean temperature (F)",LA 2003
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2004-01-01T00:00:00Z,50.2,"Louisiana: January 2004, mean temperature (F)",LA 2004
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2005-01-01T00:00:00Z,53.9,"Louisiana: January 2005, mean temperature (F)",LA 2005
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2006-01-01T00:00:00Z,55.4,"Louisiana: January 2006, mean temperature (F)",LA 2006
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2007-01-01T00:00:00Z,49.6,"Louisiana: January 2007, mean temperature (F)",LA 2007
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2008-01-01T00:00:00Z,48.4,"Louisiana: January 2008, mean temperature (F)",LA 2008
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2009-01-01T00:00:00Z,50.5,"Louisiana: January 2009, mean temperature (F)",LA 2009
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2010-01-01T00:00:00Z,45.6,"Louisiana: January 2010, mean temperature (F)",LA 2010
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2011-01-01T00:00:00Z,46.9,"Louisiana: January 2011, mean temperature (F)",LA 2011
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2012-01-01T00:00:00Z,55.2,"Louisiana: January 2012, mean temperature (F)",LA 2012
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2013-01-01T00:00:00Z,52.5,"Louisiana: January 2013, mean temperature (F)",LA 2013
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2014-01-01T00:00:00Z,43.4,"Louisiana: January 2014, mean temperature (F)",LA 2014
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2015-01-01T00:00:00Z,47.2,"Louisiana: January 2015, mean temperature (F)",LA 2015
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2016-01-01T00:00:00Z,48.8,"Louisiana: January 2016, mean temperature (F)",LA 2016
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2017-01-01T00:00:00Z,56.8,"Louisiana: January 2017, mean temperature (F)",LA 2017
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2018-01-01T00:00:00Z,44.2,"Louisiana: January 2018, mean temperature (F)",LA 2018
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2019-01-01T00:00:00Z,49.9,"Louisiana: January 2019, mean temperature (F)",LA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2020-01-01T00:00:00Z,53.7,"Louisiana: January 2020, mean temperature (F)",LA 2020
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2021-01-01T00:00:00Z,50.6,"Louisiana: January 2021, mean temperature (F)",LA 2021
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2022-01-01T00:00:00Z,48.2,"Louisiana: January 2022, mean temperature (F)",LA 2022
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2023-01-01T00:00:00Z,56.0,"Louisiana: January 2023, mean temperature (F)",LA 2023
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2024-01-01T00:00:00Z,47.2,"Louisiana: January 2024, mean temperature (F)",LA 2024
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2025-01-01T00:00:00Z,45.7,"Louisiana: January 2025, mean temperature (F)",LA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:LA,temp_avg,2026-01-01T00:00:00Z,50.0,"Louisiana: January 2026, mean temperature (F)",LA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2000-01-01T00:00:00Z,14.1,"Maine: January 2000, mean temperature (F)",ME 2000
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2001-01-01T00:00:00Z,14.0,"Maine: January 2001, mean temperature (F)",ME 2001
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2002-01-01T00:00:00Z,21.0,"Maine: January 2002, mean temperature (F)",ME 2002
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2003-01-01T00:00:00Z,9.2,"Maine: January 2003, mean temperature (F)",ME 2003
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2004-01-01T00:00:00Z,6.4,"Maine: January 2004, mean temperature (F)",ME 2004
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2005-01-01T00:00:00Z,11.5,"Maine: January 2005, mean temperature (F)",ME 2005
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2006-01-01T00:00:00Z,22.6,"Maine: January 2006, mean temperature (F)",ME 2006
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2007-01-01T00:00:00Z,17.3,"Maine: January 2007, mean temperature (F)",ME 2007
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2008-01-01T00:00:00Z,18.6,"Maine: January 2008, mean temperature (F)",ME 2008
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2009-01-01T00:00:00Z,7.9,"Maine: January 2009, mean temperature (F)",ME 2009
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2010-01-01T00:00:00Z,20.3,"Maine: January 2010, mean temperature (F)",ME 2010
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2011-01-01T00:00:00Z,15.9,"Maine: January 2011, mean temperature (F)",ME 2011
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2012-01-01T00:00:00Z,18.2,"Maine: January 2012, mean temperature (F)",ME 2012
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2013-01-01T00:00:00Z,15.8,"Maine: January 2013, mean temperature (F)",ME 2013
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2014-01-01T00:00:00Z,14.2,"Maine: January 2014, mean temperature (F)",ME 2014
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2015-01-01T00:00:00Z,11.7,"Maine: January 2015, mean temperature (F)",ME 2015
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2016-01-01T00:00:00Z,20.1,"Maine: January 2016, mean temperature (F)",ME 2016
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2017-01-01T00:00:00Z,21.5,"Maine: January 2017, mean temperature (F)",ME 2017
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2018-01-01T00:00:00Z,15.0,"Maine: January 2018, mean temperature (F)",ME 2018
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2019-01-01T00:00:00Z,14.1,"Maine: January 2019, mean temperature (F)",ME 2019
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2020-01-01T00:00:00Z,20.8,"Maine: January 2020, mean temperature (F)",ME 2020
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2021-01-01T00:00:00Z,21.4,"Maine: January 2021, mean temperature (F)",ME 2021
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2022-01-01T00:00:00Z,10.8,"Maine: January 2022, mean temperature (F)",ME 2022
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2023-01-01T00:00:00Z,24.1,"Maine: January 2023, mean temperature (F)",ME 2023
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2024-01-01T00:00:00Z,20.3,"Maine: January 2024, mean temperature (F)",ME 2024
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2025-01-01T00:00:00Z,16.2,"Maine: January 2025, mean temperature (F)",ME 2025
+noaa_climdiv_state_monthly,noaa_climdiv:ME,temp_avg,2026-01-01T00:00:00Z,14.7,"Maine: January 2026, mean temperature (F)",ME 2026
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2000-01-01T00:00:00Z,32.5,"Maryland: January 2000, mean temperature (F)",MD 2000
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2001-01-01T00:00:00Z,32.2,"Maryland: January 2001, mean temperature (F)",MD 2001
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2002-01-01T00:00:00Z,39.0,"Maryland: January 2002, mean temperature (F)",MD 2002
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2003-01-01T00:00:00Z,28.6,"Maryland: January 2003, mean temperature (F)",MD 2003
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2004-01-01T00:00:00Z,28.1,"Maryland: January 2004, mean temperature (F)",MD 2004
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2005-01-01T00:00:00Z,33.9,"Maryland: January 2005, mean temperature (F)",MD 2005
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2006-01-01T00:00:00Z,41.1,"Maryland: January 2006, mean temperature (F)",MD 2006
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2007-01-01T00:00:00Z,38.5,"Maryland: January 2007, mean temperature (F)",MD 2007
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2008-01-01T00:00:00Z,35.7,"Maryland: January 2008, mean temperature (F)",MD 2008
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2009-01-01T00:00:00Z,29.3,"Maryland: January 2009, mean temperature (F)",MD 2009
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2010-01-01T00:00:00Z,32.2,"Maryland: January 2010, mean temperature (F)",MD 2010
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2011-01-01T00:00:00Z,29.6,"Maryland: January 2011, mean temperature (F)",MD 2011
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2012-01-01T00:00:00Z,37.4,"Maryland: January 2012, mean temperature (F)",MD 2012
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2013-01-01T00:00:00Z,36.3,"Maryland: January 2013, mean temperature (F)",MD 2013
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2014-01-01T00:00:00Z,27.7,"Maryland: January 2014, mean temperature (F)",MD 2014
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2015-01-01T00:00:00Z,30.7,"Maryland: January 2015, mean temperature (F)",MD 2015
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2016-01-01T00:00:00Z,32.1,"Maryland: January 2016, mean temperature (F)",MD 2016
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2017-01-01T00:00:00Z,38.3,"Maryland: January 2017, mean temperature (F)",MD 2017
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2018-01-01T00:00:00Z,31.0,"Maryland: January 2018, mean temperature (F)",MD 2018
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2019-01-01T00:00:00Z,34.0,"Maryland: January 2019, mean temperature (F)",MD 2019
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2020-01-01T00:00:00Z,39.1,"Maryland: January 2020, mean temperature (F)",MD 2020
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2021-01-01T00:00:00Z,35.4,"Maryland: January 2021, mean temperature (F)",MD 2021
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2022-01-01T00:00:00Z,30.9,"Maryland: January 2022, mean temperature (F)",MD 2022
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2023-01-01T00:00:00Z,42.1,"Maryland: January 2023, mean temperature (F)",MD 2023
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2024-01-01T00:00:00Z,36.6,"Maryland: January 2024, mean temperature (F)",MD 2024
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2025-01-01T00:00:00Z,29.1,"Maryland: January 2025, mean temperature (F)",MD 2025
+noaa_climdiv_state_monthly,noaa_climdiv:MD,temp_avg,2026-01-01T00:00:00Z,30.2,"Maryland: January 2026, mean temperature (F)",MD 2026
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2000-01-01T00:00:00Z,23.5,"Massachusetts: January 2000, mean temperature (F)",MA 2000
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2001-01-01T00:00:00Z,24.6,"Massachusetts: January 2001, mean temperature (F)",MA 2001
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2002-01-01T00:00:00Z,32.4,"Massachusetts: January 2002, mean temperature (F)",MA 2002
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2003-01-01T00:00:00Z,19.0,"Massachusetts: January 2003, mean temperature (F)",MA 2003
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2004-01-01T00:00:00Z,17.3,"Massachusetts: January 2004, mean temperature (F)",MA 2004
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2005-01-01T00:00:00Z,23.0,"Massachusetts: January 2005, mean temperature (F)",MA 2005
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2006-01-01T00:00:00Z,32.9,"Massachusetts: January 2006, mean temperature (F)",MA 2006
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2007-01-01T00:00:00Z,29.9,"Massachusetts: January 2007, mean temperature (F)",MA 2007
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2008-01-01T00:00:00Z,28.2,"Massachusetts: January 2008, mean temperature (F)",MA 2008
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2009-01-01T00:00:00Z,19.8,"Massachusetts: January 2009, mean temperature (F)",MA 2009
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2010-01-01T00:00:00Z,25.9,"Massachusetts: January 2010, mean temperature (F)",MA 2010
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2011-01-01T00:00:00Z,22.4,"Massachusetts: January 2011, mean temperature (F)",MA 2011
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2012-01-01T00:00:00Z,30.4,"Massachusetts: January 2012, mean temperature (F)",MA 2012
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2013-01-01T00:00:00Z,27.5,"Massachusetts: January 2013, mean temperature (F)",MA 2013
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2014-01-01T00:00:00Z,23.0,"Massachusetts: January 2014, mean temperature (F)",MA 2014
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2015-01-01T00:00:00Z,21.8,"Massachusetts: January 2015, mean temperature (F)",MA 2015
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2016-01-01T00:00:00Z,28.5,"Massachusetts: January 2016, mean temperature (F)",MA 2016
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2017-01-01T00:00:00Z,31.5,"Massachusetts: January 2017, mean temperature (F)",MA 2017
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2018-01-01T00:00:00Z,24.5,"Massachusetts: January 2018, mean temperature (F)",MA 2018
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2019-01-01T00:00:00Z,25.9,"Massachusetts: January 2019, mean temperature (F)",MA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2020-01-01T00:00:00Z,32.0,"Massachusetts: January 2020, mean temperature (F)",MA 2020
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2021-01-01T00:00:00Z,28.8,"Massachusetts: January 2021, mean temperature (F)",MA 2021
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2022-01-01T00:00:00Z,23.5,"Massachusetts: January 2022, mean temperature (F)",MA 2022
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2023-01-01T00:00:00Z,35.3,"Massachusetts: January 2023, mean temperature (F)",MA 2023
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2024-01-01T00:00:00Z,30.1,"Massachusetts: January 2024, mean temperature (F)",MA 2024
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2025-01-01T00:00:00Z,24.7,"Massachusetts: January 2025, mean temperature (F)",MA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:MA,temp_avg,2026-01-01T00:00:00Z,23.5,"Massachusetts: January 2026, mean temperature (F)",MA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2000-01-01T00:00:00Z,19.3,"Michigan: January 2000, mean temperature (F)",MI 2000
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2001-01-01T00:00:00Z,23.4,"Michigan: January 2001, mean temperature (F)",MI 2001
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2002-01-01T00:00:00Z,27.5,"Michigan: January 2002, mean temperature (F)",MI 2002
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2003-01-01T00:00:00Z,16.7,"Michigan: January 2003, mean temperature (F)",MI 2003
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2004-01-01T00:00:00Z,14.3,"Michigan: January 2004, mean temperature (F)",MI 2004
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2005-01-01T00:00:00Z,18.0,"Michigan: January 2005, mean temperature (F)",MI 2005
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2006-01-01T00:00:00Z,29.9,"Michigan: January 2006, mean temperature (F)",MI 2006
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2007-01-01T00:00:00Z,24.1,"Michigan: January 2007, mean temperature (F)",MI 2007
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2008-01-01T00:00:00Z,22.8,"Michigan: January 2008, mean temperature (F)",MI 2008
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2009-01-01T00:00:00Z,12.6,"Michigan: January 2009, mean temperature (F)",MI 2009
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2010-01-01T00:00:00Z,21.3,"Michigan: January 2010, mean temperature (F)",MI 2010
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2011-01-01T00:00:00Z,16.9,"Michigan: January 2011, mean temperature (F)",MI 2011
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2012-01-01T00:00:00Z,25.1,"Michigan: January 2012, mean temperature (F)",MI 2012
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2013-01-01T00:00:00Z,23.0,"Michigan: January 2013, mean temperature (F)",MI 2013
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2014-01-01T00:00:00Z,12.3,"Michigan: January 2014, mean temperature (F)",MI 2014
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2015-01-01T00:00:00Z,16.6,"Michigan: January 2015, mean temperature (F)",MI 2015
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2016-01-01T00:00:00Z,22.3,"Michigan: January 2016, mean temperature (F)",MI 2016
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2017-01-01T00:00:00Z,25.2,"Michigan: January 2017, mean temperature (F)",MI 2017
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2018-01-01T00:00:00Z,20.0,"Michigan: January 2018, mean temperature (F)",MI 2018
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2019-01-01T00:00:00Z,16.8,"Michigan: January 2019, mean temperature (F)",MI 2019
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2020-01-01T00:00:00Z,27.0,"Michigan: January 2020, mean temperature (F)",MI 2020
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2021-01-01T00:00:00Z,25.0,"Michigan: January 2021, mean temperature (F)",MI 2021
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2022-01-01T00:00:00Z,15.4,"Michigan: January 2022, mean temperature (F)",MI 2022
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2023-01-01T00:00:00Z,28.2,"Michigan: January 2023, mean temperature (F)",MI 2023
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2024-01-01T00:00:00Z,24.5,"Michigan: January 2024, mean temperature (F)",MI 2024
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2025-01-01T00:00:00Z,18.8,"Michigan: January 2025, mean temperature (F)",MI 2025
+noaa_climdiv_state_monthly,noaa_climdiv:MI,temp_avg,2026-01-01T00:00:00Z,16.9,"Michigan: January 2026, mean temperature (F)",MI 2026
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2000-01-01T00:00:00Z,10.3,"Minnesota: January 2000, mean temperature (F)",MN 2000
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2001-01-01T00:00:00Z,16.0,"Minnesota: January 2001, mean temperature (F)",MN 2001
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2002-01-01T00:00:00Z,18.1,"Minnesota: January 2002, mean temperature (F)",MN 2002
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2003-01-01T00:00:00Z,10.1,"Minnesota: January 2003, mean temperature (F)",MN 2003
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2004-01-01T00:00:00Z,5.1,"Minnesota: January 2004, mean temperature (F)",MN 2004
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2005-01-01T00:00:00Z,7.6,"Minnesota: January 2005, mean temperature (F)",MN 2005
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2006-01-01T00:00:00Z,24.1,"Minnesota: January 2006, mean temperature (F)",MN 2006
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2007-01-01T00:00:00Z,14.5,"Minnesota: January 2007, mean temperature (F)",MN 2007
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2008-01-01T00:00:00Z,8.5,"Minnesota: January 2008, mean temperature (F)",MN 2008
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2009-01-01T00:00:00Z,2.2,"Minnesota: January 2009, mean temperature (F)",MN 2009
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2010-01-01T00:00:00Z,8.8,"Minnesota: January 2010, mean temperature (F)",MN 2010
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2011-01-01T00:00:00Z,5.0,"Minnesota: January 2011, mean temperature (F)",MN 2011
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2012-01-01T00:00:00Z,18.4,"Minnesota: January 2012, mean temperature (F)",MN 2012
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2013-01-01T00:00:00Z,11.4,"Minnesota: January 2013, mean temperature (F)",MN 2013
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2014-01-01T00:00:00Z,2.3,"Minnesota: January 2014, mean temperature (F)",MN 2014
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2015-01-01T00:00:00Z,13.7,"Minnesota: January 2015, mean temperature (F)",MN 2015
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2016-01-01T00:00:00Z,12.6,"Minnesota: January 2016, mean temperature (F)",MN 2016
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2017-01-01T00:00:00Z,14.6,"Minnesota: January 2017, mean temperature (F)",MN 2017
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2018-01-01T00:00:00Z,10.4,"Minnesota: January 2018, mean temperature (F)",MN 2018
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2019-01-01T00:00:00Z,6.6,"Minnesota: January 2019, mean temperature (F)",MN 2019
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2020-01-01T00:00:00Z,14.1,"Minnesota: January 2020, mean temperature (F)",MN 2020
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2021-01-01T00:00:00Z,18.2,"Minnesota: January 2021, mean temperature (F)",MN 2021
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2022-01-01T00:00:00Z,3.6,"Minnesota: January 2022, mean temperature (F)",MN 2022
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2023-01-01T00:00:00Z,15.1,"Minnesota: January 2023, mean temperature (F)",MN 2023
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2024-01-01T00:00:00Z,15.5,"Minnesota: January 2024, mean temperature (F)",MN 2024
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2025-01-01T00:00:00Z,9.8,"Minnesota: January 2025, mean temperature (F)",MN 2025
+noaa_climdiv_state_monthly,noaa_climdiv:MN,temp_avg,2026-01-01T00:00:00Z,8.2,"Minnesota: January 2026, mean temperature (F)",MN 2026
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2000-01-01T00:00:00Z,47.3,"Mississippi: January 2000, mean temperature (F)",MS 2000
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2001-01-01T00:00:00Z,40.9,"Mississippi: January 2001, mean temperature (F)",MS 2001
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2002-01-01T00:00:00Z,47.5,"Mississippi: January 2002, mean temperature (F)",MS 2002
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2003-01-01T00:00:00Z,40.5,"Mississippi: January 2003, mean temperature (F)",MS 2003
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2004-01-01T00:00:00Z,45.3,"Mississippi: January 2004, mean temperature (F)",MS 2004
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2005-01-01T00:00:00Z,50.1,"Mississippi: January 2005, mean temperature (F)",MS 2005
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2006-01-01T00:00:00Z,51.5,"Mississippi: January 2006, mean temperature (F)",MS 2006
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2007-01-01T00:00:00Z,46.2,"Mississippi: January 2007, mean temperature (F)",MS 2007
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2008-01-01T00:00:00Z,43.5,"Mississippi: January 2008, mean temperature (F)",MS 2008
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2009-01-01T00:00:00Z,45.1,"Mississippi: January 2009, mean temperature (F)",MS 2009
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2010-01-01T00:00:00Z,40.6,"Mississippi: January 2010, mean temperature (F)",MS 2010
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2011-01-01T00:00:00Z,42.2,"Mississippi: January 2011, mean temperature (F)",MS 2011
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2012-01-01T00:00:00Z,50.8,"Mississippi: January 2012, mean temperature (F)",MS 2012
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2013-01-01T00:00:00Z,49.1,"Mississippi: January 2013, mean temperature (F)",MS 2013
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2014-01-01T00:00:00Z,38.5,"Mississippi: January 2014, mean temperature (F)",MS 2014
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2015-01-01T00:00:00Z,43.8,"Mississippi: January 2015, mean temperature (F)",MS 2015
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2016-01-01T00:00:00Z,43.7,"Mississippi: January 2016, mean temperature (F)",MS 2016
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2017-01-01T00:00:00Z,52.9,"Mississippi: January 2017, mean temperature (F)",MS 2017
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2018-01-01T00:00:00Z,40.1,"Mississippi: January 2018, mean temperature (F)",MS 2018
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2019-01-01T00:00:00Z,46.3,"Mississippi: January 2019, mean temperature (F)",MS 2019
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2020-01-01T00:00:00Z,50.1,"Mississippi: January 2020, mean temperature (F)",MS 2020
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2021-01-01T00:00:00Z,46.6,"Mississippi: January 2021, mean temperature (F)",MS 2021
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2022-01-01T00:00:00Z,44.2,"Mississippi: January 2022, mean temperature (F)",MS 2022
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2023-01-01T00:00:00Z,52.4,"Mississippi: January 2023, mean temperature (F)",MS 2023
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2024-01-01T00:00:00Z,42.7,"Mississippi: January 2024, mean temperature (F)",MS 2024
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2025-01-01T00:00:00Z,41.0,"Mississippi: January 2025, mean temperature (F)",MS 2025
+noaa_climdiv_state_monthly,noaa_climdiv:MS,temp_avg,2026-01-01T00:00:00Z,45.6,"Mississippi: January 2026, mean temperature (F)",MS 2026
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2000-01-01T00:00:00Z,33.0,"Missouri: January 2000, mean temperature (F)",MO 2000
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2001-01-01T00:00:00Z,29.4,"Missouri: January 2001, mean temperature (F)",MO 2001
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2002-01-01T00:00:00Z,35.1,"Missouri: January 2002, mean temperature (F)",MO 2002
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2003-01-01T00:00:00Z,27.4,"Missouri: January 2003, mean temperature (F)",MO 2003
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2004-01-01T00:00:00Z,29.8,"Missouri: January 2004, mean temperature (F)",MO 2004
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2005-01-01T00:00:00Z,33.3,"Missouri: January 2005, mean temperature (F)",MO 2005
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2006-01-01T00:00:00Z,41.2,"Missouri: January 2006, mean temperature (F)",MO 2006
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2007-01-01T00:00:00Z,31.7,"Missouri: January 2007, mean temperature (F)",MO 2007
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2008-01-01T00:00:00Z,30.8,"Missouri: January 2008, mean temperature (F)",MO 2008
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2009-01-01T00:00:00Z,27.7,"Missouri: January 2009, mean temperature (F)",MO 2009
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2010-01-01T00:00:00Z,25.5,"Missouri: January 2010, mean temperature (F)",MO 2010
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2011-01-01T00:00:00Z,26.7,"Missouri: January 2011, mean temperature (F)",MO 2011
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2012-01-01T00:00:00Z,36.3,"Missouri: January 2012, mean temperature (F)",MO 2012
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2013-01-01T00:00:00Z,33.8,"Missouri: January 2013, mean temperature (F)",MO 2013
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2014-01-01T00:00:00Z,25.8,"Missouri: January 2014, mean temperature (F)",MO 2014
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2015-01-01T00:00:00Z,31.2,"Missouri: January 2015, mean temperature (F)",MO 2015
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2016-01-01T00:00:00Z,30.9,"Missouri: January 2016, mean temperature (F)",MO 2016
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2017-01-01T00:00:00Z,35.4,"Missouri: January 2017, mean temperature (F)",MO 2017
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2018-01-01T00:00:00Z,28.0,"Missouri: January 2018, mean temperature (F)",MO 2018
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2019-01-01T00:00:00Z,31.0,"Missouri: January 2019, mean temperature (F)",MO 2019
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2020-01-01T00:00:00Z,34.5,"Missouri: January 2020, mean temperature (F)",MO 2020
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2021-01-01T00:00:00Z,33.6,"Missouri: January 2021, mean temperature (F)",MO 2021
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2022-01-01T00:00:00Z,28.4,"Missouri: January 2022, mean temperature (F)",MO 2022
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2023-01-01T00:00:00Z,37.2,"Missouri: January 2023, mean temperature (F)",MO 2023
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2024-01-01T00:00:00Z,27.8,"Missouri: January 2024, mean temperature (F)",MO 2024
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2025-01-01T00:00:00Z,26.8,"Missouri: January 2025, mean temperature (F)",MO 2025
+noaa_climdiv_state_monthly,noaa_climdiv:MO,temp_avg,2026-01-01T00:00:00Z,29.6,"Missouri: January 2026, mean temperature (F)",MO 2026
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2000-01-01T00:00:00Z,22.1,"Montana: January 2000, mean temperature (F)",MT 2000
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2001-01-01T00:00:00Z,24.6,"Montana: January 2001, mean temperature (F)",MT 2001
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2002-01-01T00:00:00Z,22.7,"Montana: January 2002, mean temperature (F)",MT 2002
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2003-01-01T00:00:00Z,24.7,"Montana: January 2003, mean temperature (F)",MT 2003
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2004-01-01T00:00:00Z,17.0,"Montana: January 2004, mean temperature (F)",MT 2004
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2005-01-01T00:00:00Z,18.1,"Montana: January 2005, mean temperature (F)",MT 2005
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2006-01-01T00:00:00Z,31.4,"Montana: January 2006, mean temperature (F)",MT 2006
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2007-01-01T00:00:00Z,21.8,"Montana: January 2007, mean temperature (F)",MT 2007
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2008-01-01T00:00:00Z,18.1,"Montana: January 2008, mean temperature (F)",MT 2008
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2009-01-01T00:00:00Z,21.1,"Montana: January 2009, mean temperature (F)",MT 2009
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2010-01-01T00:00:00Z,20.6,"Montana: January 2010, mean temperature (F)",MT 2010
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2011-01-01T00:00:00Z,19.1,"Montana: January 2011, mean temperature (F)",MT 2011
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2012-01-01T00:00:00Z,25.1,"Montana: January 2012, mean temperature (F)",MT 2012
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2013-01-01T00:00:00Z,21.7,"Montana: January 2013, mean temperature (F)",MT 2013
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2014-01-01T00:00:00Z,24.5,"Montana: January 2014, mean temperature (F)",MT 2014
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2015-01-01T00:00:00Z,24.7,"Montana: January 2015, mean temperature (F)",MT 2015
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2016-01-01T00:00:00Z,23.4,"Montana: January 2016, mean temperature (F)",MT 2016
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2017-01-01T00:00:00Z,15.2,"Montana: January 2017, mean temperature (F)",MT 2017
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2018-01-01T00:00:00Z,21.7,"Montana: January 2018, mean temperature (F)",MT 2018
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2019-01-01T00:00:00Z,24.7,"Montana: January 2019, mean temperature (F)",MT 2019
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2020-01-01T00:00:00Z,23.4,"Montana: January 2020, mean temperature (F)",MT 2020
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2021-01-01T00:00:00Z,26.7,"Montana: January 2021, mean temperature (F)",MT 2021
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2022-01-01T00:00:00Z,22.9,"Montana: January 2022, mean temperature (F)",MT 2022
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2023-01-01T00:00:00Z,22.9,"Montana: January 2023, mean temperature (F)",MT 2023
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2024-01-01T00:00:00Z,17.8,"Montana: January 2024, mean temperature (F)",MT 2024
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2025-01-01T00:00:00Z,19.1,"Montana: January 2025, mean temperature (F)",MT 2025
+noaa_climdiv_state_monthly,noaa_climdiv:MT,temp_avg,2026-01-01T00:00:00Z,26.4,"Montana: January 2026, mean temperature (F)",MT 2026
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2000-01-01T00:00:00Z,28.6,"Nebraska: January 2000, mean temperature (F)",NE 2000
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2001-01-01T00:00:00Z,27.5,"Nebraska: January 2001, mean temperature (F)",NE 2001
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2002-01-01T00:00:00Z,29.5,"Nebraska: January 2002, mean temperature (F)",NE 2002
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2003-01-01T00:00:00Z,26.9,"Nebraska: January 2003, mean temperature (F)",NE 2003
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2004-01-01T00:00:00Z,24.0,"Nebraska: January 2004, mean temperature (F)",NE 2004
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2005-01-01T00:00:00Z,23.1,"Nebraska: January 2005, mean temperature (F)",NE 2005
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2006-01-01T00:00:00Z,37.1,"Nebraska: January 2006, mean temperature (F)",NE 2006
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2007-01-01T00:00:00Z,21.6,"Nebraska: January 2007, mean temperature (F)",NE 2007
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2008-01-01T00:00:00Z,21.3,"Nebraska: January 2008, mean temperature (F)",NE 2008
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2009-01-01T00:00:00Z,25.5,"Nebraska: January 2009, mean temperature (F)",NE 2009
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2010-01-01T00:00:00Z,22.1,"Nebraska: January 2010, mean temperature (F)",NE 2010
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2011-01-01T00:00:00Z,20.4,"Nebraska: January 2011, mean temperature (F)",NE 2011
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2012-01-01T00:00:00Z,30.4,"Nebraska: January 2012, mean temperature (F)",NE 2012
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2013-01-01T00:00:00Z,25.5,"Nebraska: January 2013, mean temperature (F)",NE 2013
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2014-01-01T00:00:00Z,25.4,"Nebraska: January 2014, mean temperature (F)",NE 2014
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2015-01-01T00:00:00Z,27.2,"Nebraska: January 2015, mean temperature (F)",NE 2015
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2016-01-01T00:00:00Z,26.0,"Nebraska: January 2016, mean temperature (F)",NE 2016
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2017-01-01T00:00:00Z,24.8,"Nebraska: January 2017, mean temperature (F)",NE 2017
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2018-01-01T00:00:00Z,23.0,"Nebraska: January 2018, mean temperature (F)",NE 2018
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2019-01-01T00:00:00Z,26.4,"Nebraska: January 2019, mean temperature (F)",NE 2019
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2020-01-01T00:00:00Z,27.2,"Nebraska: January 2020, mean temperature (F)",NE 2020
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2021-01-01T00:00:00Z,29.3,"Nebraska: January 2021, mean temperature (F)",NE 2021
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2022-01-01T00:00:00Z,25.6,"Nebraska: January 2022, mean temperature (F)",NE 2022
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2023-01-01T00:00:00Z,24.8,"Nebraska: January 2023, mean temperature (F)",NE 2023
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2024-01-01T00:00:00Z,20.4,"Nebraska: January 2024, mean temperature (F)",NE 2024
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2025-01-01T00:00:00Z,22.0,"Nebraska: January 2025, mean temperature (F)",NE 2025
+noaa_climdiv_state_monthly,noaa_climdiv:NE,temp_avg,2026-01-01T00:00:00Z,27.8,"Nebraska: January 2026, mean temperature (F)",NE 2026
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2000-01-01T00:00:00Z,35.0,"Nevada: January 2000, mean temperature (F)",NV 2000
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2001-01-01T00:00:00Z,29.7,"Nevada: January 2001, mean temperature (F)",NV 2001
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2002-01-01T00:00:00Z,30.8,"Nevada: January 2002, mean temperature (F)",NV 2002
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2003-01-01T00:00:00Z,40.7,"Nevada: January 2003, mean temperature (F)",NV 2003
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2004-01-01T00:00:00Z,30.4,"Nevada: January 2004, mean temperature (F)",NV 2004
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2005-01-01T00:00:00Z,32.4,"Nevada: January 2005, mean temperature (F)",NV 2005
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2006-01-01T00:00:00Z,34.1,"Nevada: January 2006, mean temperature (F)",NV 2006
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2007-01-01T00:00:00Z,27.4,"Nevada: January 2007, mean temperature (F)",NV 2007
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2008-01-01T00:00:00Z,27.6,"Nevada: January 2008, mean temperature (F)",NV 2008
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2009-01-01T00:00:00Z,34.4,"Nevada: January 2009, mean temperature (F)",NV 2009
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2010-01-01T00:00:00Z,32.9,"Nevada: January 2010, mean temperature (F)",NV 2010
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2011-01-01T00:00:00Z,32.9,"Nevada: January 2011, mean temperature (F)",NV 2011
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2012-01-01T00:00:00Z,35.0,"Nevada: January 2012, mean temperature (F)",NV 2012
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2013-01-01T00:00:00Z,26.0,"Nevada: January 2013, mean temperature (F)",NV 2013
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2014-01-01T00:00:00Z,37.1,"Nevada: January 2014, mean temperature (F)",NV 2014
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2015-01-01T00:00:00Z,37.7,"Nevada: January 2015, mean temperature (F)",NV 2015
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2016-01-01T00:00:00Z,31.1,"Nevada: January 2016, mean temperature (F)",NV 2016
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2017-01-01T00:00:00Z,29.1,"Nevada: January 2017, mean temperature (F)",NV 2017
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2018-01-01T00:00:00Z,38.5,"Nevada: January 2018, mean temperature (F)",NV 2018
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2019-01-01T00:00:00Z,34.1,"Nevada: January 2019, mean temperature (F)",NV 2019
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2020-01-01T00:00:00Z,35.3,"Nevada: January 2020, mean temperature (F)",NV 2020
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2021-01-01T00:00:00Z,33.7,"Nevada: January 2021, mean temperature (F)",NV 2021
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2022-01-01T00:00:00Z,34.2,"Nevada: January 2022, mean temperature (F)",NV 2022
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2023-01-01T00:00:00Z,29.2,"Nevada: January 2023, mean temperature (F)",NV 2023
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2024-01-01T00:00:00Z,34.3,"Nevada: January 2024, mean temperature (F)",NV 2024
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2025-01-01T00:00:00Z,31.3,"Nevada: January 2025, mean temperature (F)",NV 2025
+noaa_climdiv_state_monthly,noaa_climdiv:NV,temp_avg,2026-01-01T00:00:00Z,36.5,"Nevada: January 2026, mean temperature (F)",NV 2026
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2000-01-01T00:00:00Z,16.9,"New Hampshire: January 2000, mean temperature (F)",NH 2000
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2001-01-01T00:00:00Z,18.5,"New Hampshire: January 2001, mean temperature (F)",NH 2001
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2002-01-01T00:00:00Z,26.6,"New Hampshire: January 2002, mean temperature (F)",NH 2002
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2003-01-01T00:00:00Z,11.5,"New Hampshire: January 2003, mean temperature (F)",NH 2003
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2004-01-01T00:00:00Z,10.3,"New Hampshire: January 2004, mean temperature (F)",NH 2004
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2005-01-01T00:00:00Z,16.0,"New Hampshire: January 2005, mean temperature (F)",NH 2005
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2006-01-01T00:00:00Z,26.4,"New Hampshire: January 2006, mean temperature (F)",NH 2006
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2007-01-01T00:00:00Z,21.5,"New Hampshire: January 2007, mean temperature (F)",NH 2007
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2008-01-01T00:00:00Z,22.0,"New Hampshire: January 2008, mean temperature (F)",NH 2008
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2009-01-01T00:00:00Z,12.3,"New Hampshire: January 2009, mean temperature (F)",NH 2009
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2010-01-01T00:00:00Z,21.1,"New Hampshire: January 2010, mean temperature (F)",NH 2010
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2011-01-01T00:00:00Z,16.8,"New Hampshire: January 2011, mean temperature (F)",NH 2011
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2012-01-01T00:00:00Z,22.7,"New Hampshire: January 2012, mean temperature (F)",NH 2012
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2013-01-01T00:00:00Z,20.2,"New Hampshire: January 2013, mean temperature (F)",NH 2013
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2014-01-01T00:00:00Z,16.5,"New Hampshire: January 2014, mean temperature (F)",NH 2014
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2015-01-01T00:00:00Z,14.6,"New Hampshire: January 2015, mean temperature (F)",NH 2015
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2016-01-01T00:00:00Z,22.9,"New Hampshire: January 2016, mean temperature (F)",NH 2016
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2017-01-01T00:00:00Z,25.7,"New Hampshire: January 2017, mean temperature (F)",NH 2017
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2018-01-01T00:00:00Z,18.3,"New Hampshire: January 2018, mean temperature (F)",NH 2018
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2019-01-01T00:00:00Z,18.0,"New Hampshire: January 2019, mean temperature (F)",NH 2019
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2020-01-01T00:00:00Z,25.2,"New Hampshire: January 2020, mean temperature (F)",NH 2020
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2021-01-01T00:00:00Z,23.0,"New Hampshire: January 2021, mean temperature (F)",NH 2021
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2022-01-01T00:00:00Z,14.7,"New Hampshire: January 2022, mean temperature (F)",NH 2022
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2023-01-01T00:00:00Z,29.0,"New Hampshire: January 2023, mean temperature (F)",NH 2023
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2024-01-01T00:00:00Z,24.7,"New Hampshire: January 2024, mean temperature (F)",NH 2024
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2025-01-01T00:00:00Z,18.4,"New Hampshire: January 2025, mean temperature (F)",NH 2025
+noaa_climdiv_state_monthly,noaa_climdiv:NH,temp_avg,2026-01-01T00:00:00Z,17.5,"New Hampshire: January 2026, mean temperature (F)",NH 2026
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2000-01-01T00:00:00Z,30.0,"New Jersey: January 2000, mean temperature (F)",NJ 2000
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2001-01-01T00:00:00Z,29.8,"New Jersey: January 2001, mean temperature (F)",NJ 2001
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2002-01-01T00:00:00Z,36.9,"New Jersey: January 2002, mean temperature (F)",NJ 2002
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2003-01-01T00:00:00Z,26.4,"New Jersey: January 2003, mean temperature (F)",NJ 2003
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2004-01-01T00:00:00Z,24.6,"New Jersey: January 2004, mean temperature (F)",NJ 2004
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2005-01-01T00:00:00Z,30.1,"New Jersey: January 2005, mean temperature (F)",NJ 2005
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2006-01-01T00:00:00Z,38.7,"New Jersey: January 2006, mean temperature (F)",NJ 2006
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2007-01-01T00:00:00Z,36.7,"New Jersey: January 2007, mean temperature (F)",NJ 2007
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2008-01-01T00:00:00Z,34.3,"New Jersey: January 2008, mean temperature (F)",NJ 2008
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2009-01-01T00:00:00Z,26.9,"New Jersey: January 2009, mean temperature (F)",NJ 2009
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2010-01-01T00:00:00Z,31.2,"New Jersey: January 2010, mean temperature (F)",NJ 2010
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2011-01-01T00:00:00Z,27.2,"New Jersey: January 2011, mean temperature (F)",NJ 2011
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2012-01-01T00:00:00Z,35.6,"New Jersey: January 2012, mean temperature (F)",NJ 2012
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2013-01-01T00:00:00Z,33.9,"New Jersey: January 2013, mean temperature (F)",NJ 2013
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2014-01-01T00:00:00Z,26.0,"New Jersey: January 2014, mean temperature (F)",NJ 2014
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2015-01-01T00:00:00Z,27.9,"New Jersey: January 2015, mean temperature (F)",NJ 2015
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2016-01-01T00:00:00Z,31.4,"New Jersey: January 2016, mean temperature (F)",NJ 2016
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2017-01-01T00:00:00Z,36.2,"New Jersey: January 2017, mean temperature (F)",NJ 2017
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2018-01-01T00:00:00Z,29.2,"New Jersey: January 2018, mean temperature (F)",NJ 2018
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2019-01-01T00:00:00Z,31.6,"New Jersey: January 2019, mean temperature (F)",NJ 2019
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2020-01-01T00:00:00Z,37.3,"New Jersey: January 2020, mean temperature (F)",NJ 2020
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2021-01-01T00:00:00Z,33.7,"New Jersey: January 2021, mean temperature (F)",NJ 2021
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2022-01-01T00:00:00Z,28.6,"New Jersey: January 2022, mean temperature (F)",NJ 2022
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2023-01-01T00:00:00Z,41.2,"New Jersey: January 2023, mean temperature (F)",NJ 2023
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2024-01-01T00:00:00Z,34.6,"New Jersey: January 2024, mean temperature (F)",NJ 2024
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2025-01-01T00:00:00Z,28.4,"New Jersey: January 2025, mean temperature (F)",NJ 2025
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,temp_avg,2026-01-01T00:00:00Z,27.7,"New Jersey: January 2026, mean temperature (F)",NJ 2026
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2000-01-01T00:00:00Z,38.9,"New Mexico: January 2000, mean temperature (F)",NM 2000
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2001-01-01T00:00:00Z,31.8,"New Mexico: January 2001, mean temperature (F)",NM 2001
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2002-01-01T00:00:00Z,36.0,"New Mexico: January 2002, mean temperature (F)",NM 2002
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2003-01-01T00:00:00Z,40.2,"New Mexico: January 2003, mean temperature (F)",NM 2003
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2004-01-01T00:00:00Z,36.6,"New Mexico: January 2004, mean temperature (F)",NM 2004
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2005-01-01T00:00:00Z,39.9,"New Mexico: January 2005, mean temperature (F)",NM 2005
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2006-01-01T00:00:00Z,38.2,"New Mexico: January 2006, mean temperature (F)",NM 2006
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2007-01-01T00:00:00Z,30.8,"New Mexico: January 2007, mean temperature (F)",NM 2007
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2008-01-01T00:00:00Z,32.5,"New Mexico: January 2008, mean temperature (F)",NM 2008
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2009-01-01T00:00:00Z,37.8,"New Mexico: January 2009, mean temperature (F)",NM 2009
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2010-01-01T00:00:00Z,33.6,"New Mexico: January 2010, mean temperature (F)",NM 2010
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2011-01-01T00:00:00Z,33.8,"New Mexico: January 2011, mean temperature (F)",NM 2011
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2012-01-01T00:00:00Z,38.6,"New Mexico: January 2012, mean temperature (F)",NM 2012
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2013-01-01T00:00:00Z,32.0,"New Mexico: January 2013, mean temperature (F)",NM 2013
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2014-01-01T00:00:00Z,36.4,"New Mexico: January 2014, mean temperature (F)",NM 2014
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2015-01-01T00:00:00Z,35.6,"New Mexico: January 2015, mean temperature (F)",NM 2015
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2016-01-01T00:00:00Z,34.3,"New Mexico: January 2016, mean temperature (F)",NM 2016
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2017-01-01T00:00:00Z,37.2,"New Mexico: January 2017, mean temperature (F)",NM 2017
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2018-01-01T00:00:00Z,37.0,"New Mexico: January 2018, mean temperature (F)",NM 2018
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2019-01-01T00:00:00Z,35.6,"New Mexico: January 2019, mean temperature (F)",NM 2019
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2020-01-01T00:00:00Z,37.1,"New Mexico: January 2020, mean temperature (F)",NM 2020
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2021-01-01T00:00:00Z,35.1,"New Mexico: January 2021, mean temperature (F)",NM 2021
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2022-01-01T00:00:00Z,35.6,"New Mexico: January 2022, mean temperature (F)",NM 2022
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2023-01-01T00:00:00Z,35.4,"New Mexico: January 2023, mean temperature (F)",NM 2023
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2024-01-01T00:00:00Z,34.9,"New Mexico: January 2024, mean temperature (F)",NM 2024
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2025-01-01T00:00:00Z,30.5,"New Mexico: January 2025, mean temperature (F)",NM 2025
+noaa_climdiv_state_monthly,noaa_climdiv:NM,temp_avg,2026-01-01T00:00:00Z,36.9,"New Mexico: January 2026, mean temperature (F)",NM 2026
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2000-01-01T00:00:00Z,19.2,"New York: January 2000, mean temperature (F)",NY 2000
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2001-01-01T00:00:00Z,22.4,"New York: January 2001, mean temperature (F)",NY 2001
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2002-01-01T00:00:00Z,29.1,"New York: January 2002, mean temperature (F)",NY 2002
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2003-01-01T00:00:00Z,14.6,"New York: January 2003, mean temperature (F)",NY 2003
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2004-01-01T00:00:00Z,12.8,"New York: January 2004, mean temperature (F)",NY 2004
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2005-01-01T00:00:00Z,18.6,"New York: January 2005, mean temperature (F)",NY 2005
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2006-01-01T00:00:00Z,30.1,"New York: January 2006, mean temperature (F)",NY 2006
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2007-01-01T00:00:00Z,25.2,"New York: January 2007, mean temperature (F)",NY 2007
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2008-01-01T00:00:00Z,25.9,"New York: January 2008, mean temperature (F)",NY 2008
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2009-01-01T00:00:00Z,15.0,"New York: January 2009, mean temperature (F)",NY 2009
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2010-01-01T00:00:00Z,21.8,"New York: January 2010, mean temperature (F)",NY 2010
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2011-01-01T00:00:00Z,18.6,"New York: January 2011, mean temperature (F)",NY 2011
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2012-01-01T00:00:00Z,26.0,"New York: January 2012, mean temperature (F)",NY 2012
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2013-01-01T00:00:00Z,24.3,"New York: January 2013, mean temperature (F)",NY 2013
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2014-01-01T00:00:00Z,16.9,"New York: January 2014, mean temperature (F)",NY 2014
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2015-01-01T00:00:00Z,16.2,"New York: January 2015, mean temperature (F)",NY 2015
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2016-01-01T00:00:00Z,23.7,"New York: January 2016, mean temperature (F)",NY 2016
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2017-01-01T00:00:00Z,27.9,"New York: January 2017, mean temperature (F)",NY 2017
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2018-01-01T00:00:00Z,19.1,"New York: January 2018, mean temperature (F)",NY 2018
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2019-01-01T00:00:00Z,19.4,"New York: January 2019, mean temperature (F)",NY 2019
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2020-01-01T00:00:00Z,27.7,"New York: January 2020, mean temperature (F)",NY 2020
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2021-01-01T00:00:00Z,24.0,"New York: January 2021, mean temperature (F)",NY 2021
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2022-01-01T00:00:00Z,15.8,"New York: January 2022, mean temperature (F)",NY 2022
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2023-01-01T00:00:00Z,30.6,"New York: January 2023, mean temperature (F)",NY 2023
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2024-01-01T00:00:00Z,26.6,"New York: January 2024, mean temperature (F)",NY 2024
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2025-01-01T00:00:00Z,20.2,"New York: January 2025, mean temperature (F)",NY 2025
+noaa_climdiv_state_monthly,noaa_climdiv:NY,temp_avg,2026-01-01T00:00:00Z,18.9,"New York: January 2026, mean temperature (F)",NY 2026
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2000-01-01T00:00:00Z,38.8,"North Carolina: January 2000, mean temperature (F)",NC 2000
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2001-01-01T00:00:00Z,39.3,"North Carolina: January 2001, mean temperature (F)",NC 2001
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2002-01-01T00:00:00Z,42.6,"North Carolina: January 2002, mean temperature (F)",NC 2002
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2003-01-01T00:00:00Z,36.4,"North Carolina: January 2003, mean temperature (F)",NC 2003
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2004-01-01T00:00:00Z,37.9,"North Carolina: January 2004, mean temperature (F)",NC 2004
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2005-01-01T00:00:00Z,43.0,"North Carolina: January 2005, mean temperature (F)",NC 2005
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2006-01-01T00:00:00Z,46.6,"North Carolina: January 2006, mean temperature (F)",NC 2006
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2007-01-01T00:00:00Z,44.2,"North Carolina: January 2007, mean temperature (F)",NC 2007
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2008-01-01T00:00:00Z,40.1,"North Carolina: January 2008, mean temperature (F)",NC 2008
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2009-01-01T00:00:00Z,38.7,"North Carolina: January 2009, mean temperature (F)",NC 2009
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2010-01-01T00:00:00Z,36.6,"North Carolina: January 2010, mean temperature (F)",NC 2010
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2011-01-01T00:00:00Z,36.2,"North Carolina: January 2011, mean temperature (F)",NC 2011
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2012-01-01T00:00:00Z,43.9,"North Carolina: January 2012, mean temperature (F)",NC 2012
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2013-01-01T00:00:00Z,44.1,"North Carolina: January 2013, mean temperature (F)",NC 2013
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2014-01-01T00:00:00Z,35.3,"North Carolina: January 2014, mean temperature (F)",NC 2014
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2015-01-01T00:00:00Z,39.4,"North Carolina: January 2015, mean temperature (F)",NC 2015
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2016-01-01T00:00:00Z,38.4,"North Carolina: January 2016, mean temperature (F)",NC 2016
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2017-01-01T00:00:00Z,45.4,"North Carolina: January 2017, mean temperature (F)",NC 2017
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2018-01-01T00:00:00Z,35.9,"North Carolina: January 2018, mean temperature (F)",NC 2018
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2019-01-01T00:00:00Z,42.0,"North Carolina: January 2019, mean temperature (F)",NC 2019
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2020-01-01T00:00:00Z,46.0,"North Carolina: January 2020, mean temperature (F)",NC 2020
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2021-01-01T00:00:00Z,40.8,"North Carolina: January 2021, mean temperature (F)",NC 2021
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2022-01-01T00:00:00Z,38.7,"North Carolina: January 2022, mean temperature (F)",NC 2022
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2023-01-01T00:00:00Z,46.7,"North Carolina: January 2023, mean temperature (F)",NC 2023
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2024-01-01T00:00:00Z,41.8,"North Carolina: January 2024, mean temperature (F)",NC 2024
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2025-01-01T00:00:00Z,35.5,"North Carolina: January 2025, mean temperature (F)",NC 2025
+noaa_climdiv_state_monthly,noaa_climdiv:NC,temp_avg,2026-01-01T00:00:00Z,39.0,"North Carolina: January 2026, mean temperature (F)",NC 2026
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2000-01-01T00:00:00Z,12.4,"North Dakota: January 2000, mean temperature (F)",ND 2000
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2001-01-01T00:00:00Z,17.0,"North Dakota: January 2001, mean temperature (F)",ND 2001
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2002-01-01T00:00:00Z,16.9,"North Dakota: January 2002, mean temperature (F)",ND 2002
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2003-01-01T00:00:00Z,10.7,"North Dakota: January 2003, mean temperature (F)",ND 2003
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2004-01-01T00:00:00Z,3.8,"North Dakota: January 2004, mean temperature (F)",ND 2004
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2005-01-01T00:00:00Z,6.4,"North Dakota: January 2005, mean temperature (F)",ND 2005
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2006-01-01T00:00:00Z,25.9,"North Dakota: January 2006, mean temperature (F)",ND 2006
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2007-01-01T00:00:00Z,13.7,"North Dakota: January 2007, mean temperature (F)",ND 2007
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2008-01-01T00:00:00Z,9.6,"North Dakota: January 2008, mean temperature (F)",ND 2008
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2009-01-01T00:00:00Z,5.0,"North Dakota: January 2009, mean temperature (F)",ND 2009
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2010-01-01T00:00:00Z,9.7,"North Dakota: January 2010, mean temperature (F)",ND 2010
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2011-01-01T00:00:00Z,6.4,"North Dakota: January 2011, mean temperature (F)",ND 2011
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2012-01-01T00:00:00Z,20.0,"North Dakota: January 2012, mean temperature (F)",ND 2012
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2013-01-01T00:00:00Z,11.4,"North Dakota: January 2013, mean temperature (F)",ND 2013
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2014-01-01T00:00:00Z,8.5,"North Dakota: January 2014, mean temperature (F)",ND 2014
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2015-01-01T00:00:00Z,16.0,"North Dakota: January 2015, mean temperature (F)",ND 2015
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2016-01-01T00:00:00Z,14.6,"North Dakota: January 2016, mean temperature (F)",ND 2016
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2017-01-01T00:00:00Z,11.2,"North Dakota: January 2017, mean temperature (F)",ND 2017
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2018-01-01T00:00:00Z,11.8,"North Dakota: January 2018, mean temperature (F)",ND 2018
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2019-01-01T00:00:00Z,9.8,"North Dakota: January 2019, mean temperature (F)",ND 2019
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2020-01-01T00:00:00Z,12.9,"North Dakota: January 2020, mean temperature (F)",ND 2020
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2021-01-01T00:00:00Z,21.0,"North Dakota: January 2021, mean temperature (F)",ND 2021
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2022-01-01T00:00:00Z,8.7,"North Dakota: January 2022, mean temperature (F)",ND 2022
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2023-01-01T00:00:00Z,13.1,"North Dakota: January 2023, mean temperature (F)",ND 2023
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2024-01-01T00:00:00Z,12.4,"North Dakota: January 2024, mean temperature (F)",ND 2024
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2025-01-01T00:00:00Z,9.8,"North Dakota: January 2025, mean temperature (F)",ND 2025
+noaa_climdiv_state_monthly,noaa_climdiv:ND,temp_avg,2026-01-01T00:00:00Z,12.0,"North Dakota: January 2026, mean temperature (F)",ND 2026
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2000-01-01T00:00:00Z,26.2,"Ohio: January 2000, mean temperature (F)",OH 2000
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2001-01-01T00:00:00Z,27.5,"Ohio: January 2001, mean temperature (F)",OH 2001
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2002-01-01T00:00:00Z,34.1,"Ohio: January 2002, mean temperature (F)",OH 2002
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2003-01-01T00:00:00Z,21.5,"Ohio: January 2003, mean temperature (F)",OH 2003
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2004-01-01T00:00:00Z,23.5,"Ohio: January 2004, mean temperature (F)",OH 2004
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2005-01-01T00:00:00Z,29.4,"Ohio: January 2005, mean temperature (F)",OH 2005
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2006-01-01T00:00:00Z,38.8,"Ohio: January 2006, mean temperature (F)",OH 2006
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2007-01-01T00:00:00Z,33.0,"Ohio: January 2007, mean temperature (F)",OH 2007
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2008-01-01T00:00:00Z,29.1,"Ohio: January 2008, mean temperature (F)",OH 2008
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2009-01-01T00:00:00Z,20.8,"Ohio: January 2009, mean temperature (F)",OH 2009
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2010-01-01T00:00:00Z,25.0,"Ohio: January 2010, mean temperature (F)",OH 2010
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2011-01-01T00:00:00Z,23.5,"Ohio: January 2011, mean temperature (F)",OH 2011
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2012-01-01T00:00:00Z,32.1,"Ohio: January 2012, mean temperature (F)",OH 2012
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2013-01-01T00:00:00Z,30.5,"Ohio: January 2013, mean temperature (F)",OH 2013
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2014-01-01T00:00:00Z,19.8,"Ohio: January 2014, mean temperature (F)",OH 2014
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2015-01-01T00:00:00Z,24.4,"Ohio: January 2015, mean temperature (F)",OH 2015
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2016-01-01T00:00:00Z,27.2,"Ohio: January 2016, mean temperature (F)",OH 2016
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2017-01-01T00:00:00Z,34.6,"Ohio: January 2017, mean temperature (F)",OH 2017
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2018-01-01T00:00:00Z,25.0,"Ohio: January 2018, mean temperature (F)",OH 2018
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2019-01-01T00:00:00Z,27.4,"Ohio: January 2019, mean temperature (F)",OH 2019
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2020-01-01T00:00:00Z,34.9,"Ohio: January 2020, mean temperature (F)",OH 2020
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2021-01-01T00:00:00Z,30.9,"Ohio: January 2021, mean temperature (F)",OH 2021
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2022-01-01T00:00:00Z,24.0,"Ohio: January 2022, mean temperature (F)",OH 2022
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2023-01-01T00:00:00Z,36.7,"Ohio: January 2023, mean temperature (F)",OH 2023
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2024-01-01T00:00:00Z,29.9,"Ohio: January 2024, mean temperature (F)",OH 2024
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2025-01-01T00:00:00Z,22.3,"Ohio: January 2025, mean temperature (F)",OH 2025
+noaa_climdiv_state_monthly,noaa_climdiv:OH,temp_avg,2026-01-01T00:00:00Z,23.1,"Ohio: January 2026, mean temperature (F)",OH 2026
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2000-01-01T00:00:00Z,40.3,"Oklahoma: January 2000, mean temperature (F)",OK 2000
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2001-01-01T00:00:00Z,35.8,"Oklahoma: January 2001, mean temperature (F)",OK 2001
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2002-01-01T00:00:00Z,40.0,"Oklahoma: January 2002, mean temperature (F)",OK 2002
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2003-01-01T00:00:00Z,37.2,"Oklahoma: January 2003, mean temperature (F)",OK 2003
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2004-01-01T00:00:00Z,39.1,"Oklahoma: January 2004, mean temperature (F)",OK 2004
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2005-01-01T00:00:00Z,39.7,"Oklahoma: January 2005, mean temperature (F)",OK 2005
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2006-01-01T00:00:00Z,46.8,"Oklahoma: January 2006, mean temperature (F)",OK 2006
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2007-01-01T00:00:00Z,35.1,"Oklahoma: January 2007, mean temperature (F)",OK 2007
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2008-01-01T00:00:00Z,38.3,"Oklahoma: January 2008, mean temperature (F)",OK 2008
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2009-01-01T00:00:00Z,37.5,"Oklahoma: January 2009, mean temperature (F)",OK 2009
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2010-01-01T00:00:00Z,35.2,"Oklahoma: January 2010, mean temperature (F)",OK 2010
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2011-01-01T00:00:00Z,35.0,"Oklahoma: January 2011, mean temperature (F)",OK 2011
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2012-01-01T00:00:00Z,42.7,"Oklahoma: January 2012, mean temperature (F)",OK 2012
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2013-01-01T00:00:00Z,39.7,"Oklahoma: January 2013, mean temperature (F)",OK 2013
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2014-01-01T00:00:00Z,36.0,"Oklahoma: January 2014, mean temperature (F)",OK 2014
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2015-01-01T00:00:00Z,37.7,"Oklahoma: January 2015, mean temperature (F)",OK 2015
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2016-01-01T00:00:00Z,38.2,"Oklahoma: January 2016, mean temperature (F)",OK 2016
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2017-01-01T00:00:00Z,40.9,"Oklahoma: January 2017, mean temperature (F)",OK 2017
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2018-01-01T00:00:00Z,36.6,"Oklahoma: January 2018, mean temperature (F)",OK 2018
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2019-01-01T00:00:00Z,38.3,"Oklahoma: January 2019, mean temperature (F)",OK 2019
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2020-01-01T00:00:00Z,42.2,"Oklahoma: January 2020, mean temperature (F)",OK 2020
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2021-01-01T00:00:00Z,39.7,"Oklahoma: January 2021, mean temperature (F)",OK 2021
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2022-01-01T00:00:00Z,37.0,"Oklahoma: January 2022, mean temperature (F)",OK 2022
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2023-01-01T00:00:00Z,42.4,"Oklahoma: January 2023, mean temperature (F)",OK 2023
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2024-01-01T00:00:00Z,33.9,"Oklahoma: January 2024, mean temperature (F)",OK 2024
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2025-01-01T00:00:00Z,34.1,"Oklahoma: January 2025, mean temperature (F)",OK 2025
+noaa_climdiv_state_monthly,noaa_climdiv:OK,temp_avg,2026-01-01T00:00:00Z,37.7,"Oklahoma: January 2026, mean temperature (F)",OK 2026
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2000-01-01T00:00:00Z,32.4,"Oregon: January 2000, mean temperature (F)",OR 2000
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2001-01-01T00:00:00Z,32.1,"Oregon: January 2001, mean temperature (F)",OR 2001
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2002-01-01T00:00:00Z,31.8,"Oregon: January 2002, mean temperature (F)",OR 2002
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2003-01-01T00:00:00Z,39.0,"Oregon: January 2003, mean temperature (F)",OR 2003
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2004-01-01T00:00:00Z,32.0,"Oregon: January 2004, mean temperature (F)",OR 2004
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2005-01-01T00:00:00Z,33.8,"Oregon: January 2005, mean temperature (F)",OR 2005
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2006-01-01T00:00:00Z,35.0,"Oregon: January 2006, mean temperature (F)",OR 2006
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2007-01-01T00:00:00Z,30.2,"Oregon: January 2007, mean temperature (F)",OR 2007
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2008-01-01T00:00:00Z,28.5,"Oregon: January 2008, mean temperature (F)",OR 2008
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2009-01-01T00:00:00Z,34.2,"Oregon: January 2009, mean temperature (F)",OR 2009
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2010-01-01T00:00:00Z,36.9,"Oregon: January 2010, mean temperature (F)",OR 2010
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2011-01-01T00:00:00Z,33.9,"Oregon: January 2011, mean temperature (F)",OR 2011
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2012-01-01T00:00:00Z,34.4,"Oregon: January 2012, mean temperature (F)",OR 2012
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2013-01-01T00:00:00Z,29.7,"Oregon: January 2013, mean temperature (F)",OR 2013
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2014-01-01T00:00:00Z,36.7,"Oregon: January 2014, mean temperature (F)",OR 2014
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2015-01-01T00:00:00Z,38.1,"Oregon: January 2015, mean temperature (F)",OR 2015
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2016-01-01T00:00:00Z,33.1,"Oregon: January 2016, mean temperature (F)",OR 2016
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2017-01-01T00:00:00Z,26.7,"Oregon: January 2017, mean temperature (F)",OR 2017
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2018-01-01T00:00:00Z,37.5,"Oregon: January 2018, mean temperature (F)",OR 2018
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2019-01-01T00:00:00Z,35.3,"Oregon: January 2019, mean temperature (F)",OR 2019
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2020-01-01T00:00:00Z,34.9,"Oregon: January 2020, mean temperature (F)",OR 2020
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2021-01-01T00:00:00Z,34.8,"Oregon: January 2021, mean temperature (F)",OR 2021
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2022-01-01T00:00:00Z,34.9,"Oregon: January 2022, mean temperature (F)",OR 2022
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2023-01-01T00:00:00Z,32.0,"Oregon: January 2023, mean temperature (F)",OR 2023
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2024-01-01T00:00:00Z,34.1,"Oregon: January 2024, mean temperature (F)",OR 2024
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2025-01-01T00:00:00Z,33.3,"Oregon: January 2025, mean temperature (F)",OR 2025
+noaa_climdiv_state_monthly,noaa_climdiv:OR,temp_avg,2026-01-01T00:00:00Z,37.1,"Oregon: January 2026, mean temperature (F)",OR 2026
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2000-01-01T00:00:00Z,25.6,"Pennsylvania: January 2000, mean temperature (F)",PA 2000
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2001-01-01T00:00:00Z,26.1,"Pennsylvania: January 2001, mean temperature (F)",PA 2001
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2002-01-01T00:00:00Z,33.0,"Pennsylvania: January 2002, mean temperature (F)",PA 2002
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2003-01-01T00:00:00Z,20.6,"Pennsylvania: January 2003, mean temperature (F)",PA 2003
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2004-01-01T00:00:00Z,20.0,"Pennsylvania: January 2004, mean temperature (F)",PA 2004
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2005-01-01T00:00:00Z,26.3,"Pennsylvania: January 2005, mean temperature (F)",PA 2005
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2006-01-01T00:00:00Z,35.2,"Pennsylvania: January 2006, mean temperature (F)",PA 2006
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2007-01-01T00:00:00Z,31.3,"Pennsylvania: January 2007, mean temperature (F)",PA 2007
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2008-01-01T00:00:00Z,29.2,"Pennsylvania: January 2008, mean temperature (F)",PA 2008
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2009-01-01T00:00:00Z,20.5,"Pennsylvania: January 2009, mean temperature (F)",PA 2009
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2010-01-01T00:00:00Z,25.7,"Pennsylvania: January 2010, mean temperature (F)",PA 2010
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2011-01-01T00:00:00Z,22.5,"Pennsylvania: January 2011, mean temperature (F)",PA 2011
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2012-01-01T00:00:00Z,30.0,"Pennsylvania: January 2012, mean temperature (F)",PA 2012
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2013-01-01T00:00:00Z,29.0,"Pennsylvania: January 2013, mean temperature (F)",PA 2013
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2014-01-01T00:00:00Z,19.6,"Pennsylvania: January 2014, mean temperature (F)",PA 2014
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2015-01-01T00:00:00Z,22.5,"Pennsylvania: January 2015, mean temperature (F)",PA 2015
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2016-01-01T00:00:00Z,25.4,"Pennsylvania: January 2016, mean temperature (F)",PA 2016
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2017-01-01T00:00:00Z,31.8,"Pennsylvania: January 2017, mean temperature (F)",PA 2017
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2018-01-01T00:00:00Z,23.1,"Pennsylvania: January 2018, mean temperature (F)",PA 2018
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2019-01-01T00:00:00Z,25.8,"Pennsylvania: January 2019, mean temperature (F)",PA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2020-01-01T00:00:00Z,32.2,"Pennsylvania: January 2020, mean temperature (F)",PA 2020
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2021-01-01T00:00:00Z,29.4,"Pennsylvania: January 2021, mean temperature (F)",PA 2021
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2022-01-01T00:00:00Z,22.5,"Pennsylvania: January 2022, mean temperature (F)",PA 2022
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2023-01-01T00:00:00Z,35.8,"Pennsylvania: January 2023, mean temperature (F)",PA 2023
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2024-01-01T00:00:00Z,30.0,"Pennsylvania: January 2024, mean temperature (F)",PA 2024
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2025-01-01T00:00:00Z,22.2,"Pennsylvania: January 2025, mean temperature (F)",PA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:PA,temp_avg,2026-01-01T00:00:00Z,22.1,"Pennsylvania: January 2026, mean temperature (F)",PA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2000-01-01T00:00:00Z,26.8,"Rhode Island: January 2000, mean temperature (F)",RI 2000
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2001-01-01T00:00:00Z,28.0,"Rhode Island: January 2001, mean temperature (F)",RI 2001
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2002-01-01T00:00:00Z,34.7,"Rhode Island: January 2002, mean temperature (F)",RI 2002
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2003-01-01T00:00:00Z,23.5,"Rhode Island: January 2003, mean temperature (F)",RI 2003
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2004-01-01T00:00:00Z,20.2,"Rhode Island: January 2004, mean temperature (F)",RI 2004
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2005-01-01T00:00:00Z,26.3,"Rhode Island: January 2005, mean temperature (F)",RI 2005
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2006-01-01T00:00:00Z,36.0,"Rhode Island: January 2006, mean temperature (F)",RI 2006
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2007-01-01T00:00:00Z,32.8,"Rhode Island: January 2007, mean temperature (F)",RI 2007
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2008-01-01T00:00:00Z,31.7,"Rhode Island: January 2008, mean temperature (F)",RI 2008
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2009-01-01T00:00:00Z,23.4,"Rhode Island: January 2009, mean temperature (F)",RI 2009
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2010-01-01T00:00:00Z,28.4,"Rhode Island: January 2010, mean temperature (F)",RI 2010
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2011-01-01T00:00:00Z,25.2,"Rhode Island: January 2011, mean temperature (F)",RI 2011
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2012-01-01T00:00:00Z,33.5,"Rhode Island: January 2012, mean temperature (F)",RI 2012
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2013-01-01T00:00:00Z,30.4,"Rhode Island: January 2013, mean temperature (F)",RI 2013
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2014-01-01T00:00:00Z,26.1,"Rhode Island: January 2014, mean temperature (F)",RI 2014
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2015-01-01T00:00:00Z,25.5,"Rhode Island: January 2015, mean temperature (F)",RI 2015
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2016-01-01T00:00:00Z,31.3,"Rhode Island: January 2016, mean temperature (F)",RI 2016
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2017-01-01T00:00:00Z,34.2,"Rhode Island: January 2017, mean temperature (F)",RI 2017
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2018-01-01T00:00:00Z,27.6,"Rhode Island: January 2018, mean temperature (F)",RI 2018
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2019-01-01T00:00:00Z,29.0,"Rhode Island: January 2019, mean temperature (F)",RI 2019
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2020-01-01T00:00:00Z,35.3,"Rhode Island: January 2020, mean temperature (F)",RI 2020
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2021-01-01T00:00:00Z,31.3,"Rhode Island: January 2021, mean temperature (F)",RI 2021
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2022-01-01T00:00:00Z,27.0,"Rhode Island: January 2022, mean temperature (F)",RI 2022
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2023-01-01T00:00:00Z,37.8,"Rhode Island: January 2023, mean temperature (F)",RI 2023
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2024-01-01T00:00:00Z,32.1,"Rhode Island: January 2024, mean temperature (F)",RI 2024
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2025-01-01T00:00:00Z,27.6,"Rhode Island: January 2025, mean temperature (F)",RI 2025
+noaa_climdiv_state_monthly,noaa_climdiv:RI,temp_avg,2026-01-01T00:00:00Z,26.2,"Rhode Island: January 2026, mean temperature (F)",RI 2026
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2000-01-01T00:00:00Z,43.5,"South Carolina: January 2000, mean temperature (F)",SC 2000
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2001-01-01T00:00:00Z,43.3,"South Carolina: January 2001, mean temperature (F)",SC 2001
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2002-01-01T00:00:00Z,47.0,"South Carolina: January 2002, mean temperature (F)",SC 2002
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2003-01-01T00:00:00Z,41.5,"South Carolina: January 2003, mean temperature (F)",SC 2003
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2004-01-01T00:00:00Z,43.0,"South Carolina: January 2004, mean temperature (F)",SC 2004
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2005-01-01T00:00:00Z,47.6,"South Carolina: January 2005, mean temperature (F)",SC 2005
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2006-01-01T00:00:00Z,50.6,"South Carolina: January 2006, mean temperature (F)",SC 2006
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2007-01-01T00:00:00Z,48.4,"South Carolina: January 2007, mean temperature (F)",SC 2007
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2008-01-01T00:00:00Z,43.9,"South Carolina: January 2008, mean temperature (F)",SC 2008
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2009-01-01T00:00:00Z,44.2,"South Carolina: January 2009, mean temperature (F)",SC 2009
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2010-01-01T00:00:00Z,40.7,"South Carolina: January 2010, mean temperature (F)",SC 2010
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2011-01-01T00:00:00Z,40.6,"South Carolina: January 2011, mean temperature (F)",SC 2011
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2012-01-01T00:00:00Z,48.3,"South Carolina: January 2012, mean temperature (F)",SC 2012
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2013-01-01T00:00:00Z,50.2,"South Carolina: January 2013, mean temperature (F)",SC 2013
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2014-01-01T00:00:00Z,39.7,"South Carolina: January 2014, mean temperature (F)",SC 2014
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2015-01-01T00:00:00Z,43.8,"South Carolina: January 2015, mean temperature (F)",SC 2015
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2016-01-01T00:00:00Z,43.0,"South Carolina: January 2016, mean temperature (F)",SC 2016
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2017-01-01T00:00:00Z,51.4,"South Carolina: January 2017, mean temperature (F)",SC 2017
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2018-01-01T00:00:00Z,40.6,"South Carolina: January 2018, mean temperature (F)",SC 2018
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2019-01-01T00:00:00Z,46.7,"South Carolina: January 2019, mean temperature (F)",SC 2019
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2020-01-01T00:00:00Z,50.3,"South Carolina: January 2020, mean temperature (F)",SC 2020
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2021-01-01T00:00:00Z,46.0,"South Carolina: January 2021, mean temperature (F)",SC 2021
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2022-01-01T00:00:00Z,43.6,"South Carolina: January 2022, mean temperature (F)",SC 2022
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2023-01-01T00:00:00Z,50.4,"South Carolina: January 2023, mean temperature (F)",SC 2023
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2024-01-01T00:00:00Z,45.9,"South Carolina: January 2024, mean temperature (F)",SC 2024
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2025-01-01T00:00:00Z,40.2,"South Carolina: January 2025, mean temperature (F)",SC 2025
+noaa_climdiv_state_monthly,noaa_climdiv:SC,temp_avg,2026-01-01T00:00:00Z,44.0,"South Carolina: January 2026, mean temperature (F)",SC 2026
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2000-01-01T00:00:00Z,21.1,"South Dakota: January 2000, mean temperature (F)",SD 2000
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2001-01-01T00:00:00Z,22.7,"South Dakota: January 2001, mean temperature (F)",SD 2001
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2002-01-01T00:00:00Z,24.1,"South Dakota: January 2002, mean temperature (F)",SD 2002
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2003-01-01T00:00:00Z,19.8,"South Dakota: January 2003, mean temperature (F)",SD 2003
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2004-01-01T00:00:00Z,16.1,"South Dakota: January 2004, mean temperature (F)",SD 2004
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2005-01-01T00:00:00Z,16.8,"South Dakota: January 2005, mean temperature (F)",SD 2005
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2006-01-01T00:00:00Z,32.2,"South Dakota: January 2006, mean temperature (F)",SD 2006
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2007-01-01T00:00:00Z,20.1,"South Dakota: January 2007, mean temperature (F)",SD 2007
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2008-01-01T00:00:00Z,16.2,"South Dakota: January 2008, mean temperature (F)",SD 2008
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2009-01-01T00:00:00Z,16.7,"South Dakota: January 2009, mean temperature (F)",SD 2009
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2010-01-01T00:00:00Z,14.8,"South Dakota: January 2010, mean temperature (F)",SD 2010
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2011-01-01T00:00:00Z,13.0,"South Dakota: January 2011, mean temperature (F)",SD 2011
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2012-01-01T00:00:00Z,25.4,"South Dakota: January 2012, mean temperature (F)",SD 2012
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2013-01-01T00:00:00Z,19.4,"South Dakota: January 2013, mean temperature (F)",SD 2013
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2014-01-01T00:00:00Z,18.3,"South Dakota: January 2014, mean temperature (F)",SD 2014
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2015-01-01T00:00:00Z,22.7,"South Dakota: January 2015, mean temperature (F)",SD 2015
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2016-01-01T00:00:00Z,19.8,"South Dakota: January 2016, mean temperature (F)",SD 2016
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2017-01-01T00:00:00Z,16.5,"South Dakota: January 2017, mean temperature (F)",SD 2017
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2018-01-01T00:00:00Z,18.1,"South Dakota: January 2018, mean temperature (F)",SD 2018
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2019-01-01T00:00:00Z,18.0,"South Dakota: January 2019, mean temperature (F)",SD 2019
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2020-01-01T00:00:00Z,20.1,"South Dakota: January 2020, mean temperature (F)",SD 2020
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2021-01-01T00:00:00Z,26.5,"South Dakota: January 2021, mean temperature (F)",SD 2021
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2022-01-01T00:00:00Z,19.1,"South Dakota: January 2022, mean temperature (F)",SD 2022
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2023-01-01T00:00:00Z,19.9,"South Dakota: January 2023, mean temperature (F)",SD 2023
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2024-01-01T00:00:00Z,16.4,"South Dakota: January 2024, mean temperature (F)",SD 2024
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2025-01-01T00:00:00Z,16.4,"South Dakota: January 2025, mean temperature (F)",SD 2025
+noaa_climdiv_state_monthly,noaa_climdiv:SD,temp_avg,2026-01-01T00:00:00Z,20.9,"South Dakota: January 2026, mean temperature (F)",SD 2026
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2000-01-01T00:00:00Z,37.8,"Tennessee: January 2000, mean temperature (F)",TN 2000
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2001-01-01T00:00:00Z,34.3,"Tennessee: January 2001, mean temperature (F)",TN 2001
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2002-01-01T00:00:00Z,40.3,"Tennessee: January 2002, mean temperature (F)",TN 2002
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2003-01-01T00:00:00Z,32.2,"Tennessee: January 2003, mean temperature (F)",TN 2003
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2004-01-01T00:00:00Z,36.9,"Tennessee: January 2004, mean temperature (F)",TN 2004
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2005-01-01T00:00:00Z,42.8,"Tennessee: January 2005, mean temperature (F)",TN 2005
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2006-01-01T00:00:00Z,45.0,"Tennessee: January 2006, mean temperature (F)",TN 2006
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2007-01-01T00:00:00Z,40.2,"Tennessee: January 2007, mean temperature (F)",TN 2007
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2008-01-01T00:00:00Z,36.4,"Tennessee: January 2008, mean temperature (F)",TN 2008
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2009-01-01T00:00:00Z,35.3,"Tennessee: January 2009, mean temperature (F)",TN 2009
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2010-01-01T00:00:00Z,32.8,"Tennessee: January 2010, mean temperature (F)",TN 2010
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2011-01-01T00:00:00Z,33.9,"Tennessee: January 2011, mean temperature (F)",TN 2011
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2012-01-01T00:00:00Z,42.4,"Tennessee: January 2012, mean temperature (F)",TN 2012
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2013-01-01T00:00:00Z,41.0,"Tennessee: January 2013, mean temperature (F)",TN 2013
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2014-01-01T00:00:00Z,30.0,"Tennessee: January 2014, mean temperature (F)",TN 2014
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2015-01-01T00:00:00Z,36.1,"Tennessee: January 2015, mean temperature (F)",TN 2015
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2016-01-01T00:00:00Z,34.8,"Tennessee: January 2016, mean temperature (F)",TN 2016
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2017-01-01T00:00:00Z,44.9,"Tennessee: January 2017, mean temperature (F)",TN 2017
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2018-01-01T00:00:00Z,32.9,"Tennessee: January 2018, mean temperature (F)",TN 2018
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2019-01-01T00:00:00Z,39.4,"Tennessee: January 2019, mean temperature (F)",TN 2019
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2020-01-01T00:00:00Z,43.0,"Tennessee: January 2020, mean temperature (F)",TN 2020
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2021-01-01T00:00:00Z,39.7,"Tennessee: January 2021, mean temperature (F)",TN 2021
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2022-01-01T00:00:00Z,35.5,"Tennessee: January 2022, mean temperature (F)",TN 2022
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2023-01-01T00:00:00Z,44.9,"Tennessee: January 2023, mean temperature (F)",TN 2023
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2024-01-01T00:00:00Z,34.8,"Tennessee: January 2024, mean temperature (F)",TN 2024
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2025-01-01T00:00:00Z,32.6,"Tennessee: January 2025, mean temperature (F)",TN 2025
+noaa_climdiv_state_monthly,noaa_climdiv:TN,temp_avg,2026-01-01T00:00:00Z,36.3,"Tennessee: January 2026, mean temperature (F)",TN 2026
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2000-01-01T00:00:00Z,50.7,"Texas: January 2000, mean temperature (F)",TX 2000
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2001-01-01T00:00:00Z,43.9,"Texas: January 2001, mean temperature (F)",TX 2001
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2002-01-01T00:00:00Z,48.7,"Texas: January 2002, mean temperature (F)",TX 2002
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2003-01-01T00:00:00Z,46.2,"Texas: January 2003, mean temperature (F)",TX 2003
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2004-01-01T00:00:00Z,48.9,"Texas: January 2004, mean temperature (F)",TX 2004
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2005-01-01T00:00:00Z,50.7,"Texas: January 2005, mean temperature (F)",TX 2005
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2006-01-01T00:00:00Z,52.9,"Texas: January 2006, mean temperature (F)",TX 2006
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2007-01-01T00:00:00Z,42.5,"Texas: January 2007, mean temperature (F)",TX 2007
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2008-01-01T00:00:00Z,46.1,"Texas: January 2008, mean temperature (F)",TX 2008
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2009-01-01T00:00:00Z,47.9,"Texas: January 2009, mean temperature (F)",TX 2009
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2010-01-01T00:00:00Z,44.4,"Texas: January 2010, mean temperature (F)",TX 2010
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2011-01-01T00:00:00Z,45.0,"Texas: January 2011, mean temperature (F)",TX 2011
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2012-01-01T00:00:00Z,50.4,"Texas: January 2012, mean temperature (F)",TX 2012
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2013-01-01T00:00:00Z,47.9,"Texas: January 2013, mean temperature (F)",TX 2013
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2014-01-01T00:00:00Z,44.5,"Texas: January 2014, mean temperature (F)",TX 2014
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2015-01-01T00:00:00Z,44.0,"Texas: January 2015, mean temperature (F)",TX 2015
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2016-01-01T00:00:00Z,46.4,"Texas: January 2016, mean temperature (F)",TX 2016
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2017-01-01T00:00:00Z,50.8,"Texas: January 2017, mean temperature (F)",TX 2017
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2018-01-01T00:00:00Z,43.8,"Texas: January 2018, mean temperature (F)",TX 2018
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2019-01-01T00:00:00Z,47.2,"Texas: January 2019, mean temperature (F)",TX 2019
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2020-01-01T00:00:00Z,50.7,"Texas: January 2020, mean temperature (F)",TX 2020
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2021-01-01T00:00:00Z,47.3,"Texas: January 2021, mean temperature (F)",TX 2021
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2022-01-01T00:00:00Z,45.8,"Texas: January 2022, mean temperature (F)",TX 2022
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2023-01-01T00:00:00Z,51.6,"Texas: January 2023, mean temperature (F)",TX 2023
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2024-01-01T00:00:00Z,44.3,"Texas: January 2024, mean temperature (F)",TX 2024
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2025-01-01T00:00:00Z,42.8,"Texas: January 2025, mean temperature (F)",TX 2025
+noaa_climdiv_state_monthly,noaa_climdiv:TX,temp_avg,2026-01-01T00:00:00Z,47.5,"Texas: January 2026, mean temperature (F)",TX 2026
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2000-01-01T00:00:00Z,31.9,"Utah: January 2000, mean temperature (F)",UT 2000
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2001-01-01T00:00:00Z,26.3,"Utah: January 2001, mean temperature (F)",UT 2001
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2002-01-01T00:00:00Z,26.1,"Utah: January 2002, mean temperature (F)",UT 2002
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2003-01-01T00:00:00Z,35.2,"Utah: January 2003, mean temperature (F)",UT 2003
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2004-01-01T00:00:00Z,24.2,"Utah: January 2004, mean temperature (F)",UT 2004
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2005-01-01T00:00:00Z,32.6,"Utah: January 2005, mean temperature (F)",UT 2005
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2006-01-01T00:00:00Z,29.9,"Utah: January 2006, mean temperature (F)",UT 2006
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2007-01-01T00:00:00Z,22.4,"Utah: January 2007, mean temperature (F)",UT 2007
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2008-01-01T00:00:00Z,22.8,"Utah: January 2008, mean temperature (F)",UT 2008
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2009-01-01T00:00:00Z,29.5,"Utah: January 2009, mean temperature (F)",UT 2009
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2010-01-01T00:00:00Z,27.0,"Utah: January 2010, mean temperature (F)",UT 2010
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2011-01-01T00:00:00Z,25.4,"Utah: January 2011, mean temperature (F)",UT 2011
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2012-01-01T00:00:00Z,31.0,"Utah: January 2012, mean temperature (F)",UT 2012
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2013-01-01T00:00:00Z,19.7,"Utah: January 2013, mean temperature (F)",UT 2013
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2014-01-01T00:00:00Z,30.4,"Utah: January 2014, mean temperature (F)",UT 2014
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2015-01-01T00:00:00Z,32.1,"Utah: January 2015, mean temperature (F)",UT 2015
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2016-01-01T00:00:00Z,26.6,"Utah: January 2016, mean temperature (F)",UT 2016
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2017-01-01T00:00:00Z,25.9,"Utah: January 2017, mean temperature (F)",UT 2017
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2018-01-01T00:00:00Z,32.8,"Utah: January 2018, mean temperature (F)",UT 2018
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2019-01-01T00:00:00Z,27.0,"Utah: January 2019, mean temperature (F)",UT 2019
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2020-01-01T00:00:00Z,28.7,"Utah: January 2020, mean temperature (F)",UT 2020
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2021-01-01T00:00:00Z,28.1,"Utah: January 2021, mean temperature (F)",UT 2021
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2022-01-01T00:00:00Z,29.6,"Utah: January 2022, mean temperature (F)",UT 2022
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2023-01-01T00:00:00Z,26.1,"Utah: January 2023, mean temperature (F)",UT 2023
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2024-01-01T00:00:00Z,29.9,"Utah: January 2024, mean temperature (F)",UT 2024
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2025-01-01T00:00:00Z,25.6,"Utah: January 2025, mean temperature (F)",UT 2025
+noaa_climdiv_state_monthly,noaa_climdiv:UT,temp_avg,2026-01-01T00:00:00Z,32.3,"Utah: January 2026, mean temperature (F)",UT 2026
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2000-01-01T00:00:00Z,15.0,"Vermont: January 2000, mean temperature (F)",VT 2000
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2001-01-01T00:00:00Z,17.8,"Vermont: January 2001, mean temperature (F)",VT 2001
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2002-01-01T00:00:00Z,25.2,"Vermont: January 2002, mean temperature (F)",VT 2002
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2003-01-01T00:00:00Z,9.5,"Vermont: January 2003, mean temperature (F)",VT 2003
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2004-01-01T00:00:00Z,7.2,"Vermont: January 2004, mean temperature (F)",VT 2004
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2005-01-01T00:00:00Z,13.9,"Vermont: January 2005, mean temperature (F)",VT 2005
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2006-01-01T00:00:00Z,26.0,"Vermont: January 2006, mean temperature (F)",VT 2006
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2007-01-01T00:00:00Z,19.6,"Vermont: January 2007, mean temperature (F)",VT 2007
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2008-01-01T00:00:00Z,21.5,"Vermont: January 2008, mean temperature (F)",VT 2008
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2009-01-01T00:00:00Z,10.9,"Vermont: January 2009, mean temperature (F)",VT 2009
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2010-01-01T00:00:00Z,20.1,"Vermont: January 2010, mean temperature (F)",VT 2010
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2011-01-01T00:00:00Z,15.7,"Vermont: January 2011, mean temperature (F)",VT 2011
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2012-01-01T00:00:00Z,21.4,"Vermont: January 2012, mean temperature (F)",VT 2012
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2013-01-01T00:00:00Z,18.6,"Vermont: January 2013, mean temperature (F)",VT 2013
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2014-01-01T00:00:00Z,14.6,"Vermont: January 2014, mean temperature (F)",VT 2014
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2015-01-01T00:00:00Z,12.2,"Vermont: January 2015, mean temperature (F)",VT 2015
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2016-01-01T00:00:00Z,20.9,"Vermont: January 2016, mean temperature (F)",VT 2016
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2017-01-01T00:00:00Z,24.8,"Vermont: January 2017, mean temperature (F)",VT 2017
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2018-01-01T00:00:00Z,16.5,"Vermont: January 2018, mean temperature (F)",VT 2018
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2019-01-01T00:00:00Z,14.9,"Vermont: January 2019, mean temperature (F)",VT 2019
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2020-01-01T00:00:00Z,23.4,"Vermont: January 2020, mean temperature (F)",VT 2020
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2021-01-01T00:00:00Z,20.5,"Vermont: January 2021, mean temperature (F)",VT 2021
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2022-01-01T00:00:00Z,11.8,"Vermont: January 2022, mean temperature (F)",VT 2022
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2023-01-01T00:00:00Z,27.3,"Vermont: January 2023, mean temperature (F)",VT 2023
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2024-01-01T00:00:00Z,23.4,"Vermont: January 2024, mean temperature (F)",VT 2024
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2025-01-01T00:00:00Z,17.2,"Vermont: January 2025, mean temperature (F)",VT 2025
+noaa_climdiv_state_monthly,noaa_climdiv:VT,temp_avg,2026-01-01T00:00:00Z,16.4,"Vermont: January 2026, mean temperature (F)",VT 2026
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2000-01-01T00:00:00Z,34.0,"Virginia: January 2000, mean temperature (F)",VA 2000
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2001-01-01T00:00:00Z,34.3,"Virginia: January 2001, mean temperature (F)",VA 2001
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2002-01-01T00:00:00Z,39.2,"Virginia: January 2002, mean temperature (F)",VA 2002
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2003-01-01T00:00:00Z,31.1,"Virginia: January 2003, mean temperature (F)",VA 2003
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2004-01-01T00:00:00Z,32.1,"Virginia: January 2004, mean temperature (F)",VA 2004
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2005-01-01T00:00:00Z,37.7,"Virginia: January 2005, mean temperature (F)",VA 2005
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2006-01-01T00:00:00Z,42.4,"Virginia: January 2006, mean temperature (F)",VA 2006
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2007-01-01T00:00:00Z,39.9,"Virginia: January 2007, mean temperature (F)",VA 2007
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2008-01-01T00:00:00Z,36.0,"Virginia: January 2008, mean temperature (F)",VA 2008
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2009-01-01T00:00:00Z,32.6,"Virginia: January 2009, mean temperature (F)",VA 2009
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2010-01-01T00:00:00Z,32.7,"Virginia: January 2010, mean temperature (F)",VA 2010
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2011-01-01T00:00:00Z,32.1,"Virginia: January 2011, mean temperature (F)",VA 2011
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2012-01-01T00:00:00Z,38.9,"Virginia: January 2012, mean temperature (F)",VA 2012
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2013-01-01T00:00:00Z,38.5,"Virginia: January 2013, mean temperature (F)",VA 2013
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2014-01-01T00:00:00Z,29.4,"Virginia: January 2014, mean temperature (F)",VA 2014
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2015-01-01T00:00:00Z,33.8,"Virginia: January 2015, mean temperature (F)",VA 2015
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2016-01-01T00:00:00Z,33.1,"Virginia: January 2016, mean temperature (F)",VA 2016
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2017-01-01T00:00:00Z,40.1,"Virginia: January 2017, mean temperature (F)",VA 2017
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2018-01-01T00:00:00Z,31.8,"Virginia: January 2018, mean temperature (F)",VA 2018
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2019-01-01T00:00:00Z,36.3,"Virginia: January 2019, mean temperature (F)",VA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2020-01-01T00:00:00Z,40.6,"Virginia: January 2020, mean temperature (F)",VA 2020
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2021-01-01T00:00:00Z,36.6,"Virginia: January 2021, mean temperature (F)",VA 2021
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2022-01-01T00:00:00Z,32.8,"Virginia: January 2022, mean temperature (F)",VA 2022
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2023-01-01T00:00:00Z,42.7,"Virginia: January 2023, mean temperature (F)",VA 2023
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2024-01-01T00:00:00Z,37.1,"Virginia: January 2024, mean temperature (F)",VA 2024
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2025-01-01T00:00:00Z,30.8,"Virginia: January 2025, mean temperature (F)",VA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:VA,temp_avg,2026-01-01T00:00:00Z,33.4,"Virginia: January 2026, mean temperature (F)",VA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2000-01-01T00:00:00Z,30.4,"Washington: January 2000, mean temperature (F)",WA 2000
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2001-01-01T00:00:00Z,31.8,"Washington: January 2001, mean temperature (F)",WA 2001
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2002-01-01T00:00:00Z,32.9,"Washington: January 2002, mean temperature (F)",WA 2002
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2003-01-01T00:00:00Z,36.1,"Washington: January 2003, mean temperature (F)",WA 2003
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2004-01-01T00:00:00Z,29.8,"Washington: January 2004, mean temperature (F)",WA 2004
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2005-01-01T00:00:00Z,31.5,"Washington: January 2005, mean temperature (F)",WA 2005
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2006-01-01T00:00:00Z,35.9,"Washington: January 2006, mean temperature (F)",WA 2006
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2007-01-01T00:00:00Z,28.6,"Washington: January 2007, mean temperature (F)",WA 2007
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2008-01-01T00:00:00Z,27.4,"Washington: January 2008, mean temperature (F)",WA 2008
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2009-01-01T00:00:00Z,30.1,"Washington: January 2009, mean temperature (F)",WA 2009
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2010-01-01T00:00:00Z,36.3,"Washington: January 2010, mean temperature (F)",WA 2010
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2011-01-01T00:00:00Z,32.1,"Washington: January 2011, mean temperature (F)",WA 2011
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2012-01-01T00:00:00Z,30.7,"Washington: January 2012, mean temperature (F)",WA 2012
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2013-01-01T00:00:00Z,29.1,"Washington: January 2013, mean temperature (F)",WA 2013
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2014-01-01T00:00:00Z,34.1,"Washington: January 2014, mean temperature (F)",WA 2014
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2015-01-01T00:00:00Z,35.1,"Washington: January 2015, mean temperature (F)",WA 2015
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2016-01-01T00:00:00Z,33.0,"Washington: January 2016, mean temperature (F)",WA 2016
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2017-01-01T00:00:00Z,24.8,"Washington: January 2017, mean temperature (F)",WA 2017
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2018-01-01T00:00:00Z,35.4,"Washington: January 2018, mean temperature (F)",WA 2018
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2019-01-01T00:00:00Z,34.2,"Washington: January 2019, mean temperature (F)",WA 2019
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2020-01-01T00:00:00Z,34.2,"Washington: January 2020, mean temperature (F)",WA 2020
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2021-01-01T00:00:00Z,34.6,"Washington: January 2021, mean temperature (F)",WA 2021
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2022-01-01T00:00:00Z,31.2,"Washington: January 2022, mean temperature (F)",WA 2022
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2023-01-01T00:00:00Z,33.2,"Washington: January 2023, mean temperature (F)",WA 2023
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2024-01-01T00:00:00Z,30.0,"Washington: January 2024, mean temperature (F)",WA 2024
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2025-01-01T00:00:00Z,31.0,"Washington: January 2025, mean temperature (F)",WA 2025
+noaa_climdiv_state_monthly,noaa_climdiv:WA,temp_avg,2026-01-01T00:00:00Z,34.4,"Washington: January 2026, mean temperature (F)",WA 2026
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2000-01-01T00:00:00Z,29.5,"West Virginia: January 2000, mean temperature (F)",WV 2000
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2001-01-01T00:00:00Z,29.4,"West Virginia: January 2001, mean temperature (F)",WV 2001
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2002-01-01T00:00:00Z,35.0,"West Virginia: January 2002, mean temperature (F)",WV 2002
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2003-01-01T00:00:00Z,25.5,"West Virginia: January 2003, mean temperature (F)",WV 2003
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2004-01-01T00:00:00Z,27.5,"West Virginia: January 2004, mean temperature (F)",WV 2004
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2005-01-01T00:00:00Z,34.5,"West Virginia: January 2005, mean temperature (F)",WV 2005
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2006-01-01T00:00:00Z,39.4,"West Virginia: January 2006, mean temperature (F)",WV 2006
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2007-01-01T00:00:00Z,35.5,"West Virginia: January 2007, mean temperature (F)",WV 2007
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2008-01-01T00:00:00Z,30.8,"West Virginia: January 2008, mean temperature (F)",WV 2008
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2009-01-01T00:00:00Z,27.2,"West Virginia: January 2009, mean temperature (F)",WV 2009
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2010-01-01T00:00:00Z,27.7,"West Virginia: January 2010, mean temperature (F)",WV 2010
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2011-01-01T00:00:00Z,27.1,"West Virginia: January 2011, mean temperature (F)",WV 2011
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2012-01-01T00:00:00Z,34.9,"West Virginia: January 2012, mean temperature (F)",WV 2012
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2013-01-01T00:00:00Z,33.9,"West Virginia: January 2013, mean temperature (F)",WV 2013
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2014-01-01T00:00:00Z,23.5,"West Virginia: January 2014, mean temperature (F)",WV 2014
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2015-01-01T00:00:00Z,28.8,"West Virginia: January 2015, mean temperature (F)",WV 2015
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2016-01-01T00:00:00Z,27.6,"West Virginia: January 2016, mean temperature (F)",WV 2016
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2017-01-01T00:00:00Z,37.5,"West Virginia: January 2017, mean temperature (F)",WV 2017
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2018-01-01T00:00:00Z,27.0,"West Virginia: January 2018, mean temperature (F)",WV 2018
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2019-01-01T00:00:00Z,32.0,"West Virginia: January 2019, mean temperature (F)",WV 2019
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2020-01-01T00:00:00Z,37.3,"West Virginia: January 2020, mean temperature (F)",WV 2020
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2021-01-01T00:00:00Z,32.6,"West Virginia: January 2021, mean temperature (F)",WV 2021
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2022-01-01T00:00:00Z,27.3,"West Virginia: January 2022, mean temperature (F)",WV 2022
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2023-01-01T00:00:00Z,38.9,"West Virginia: January 2023, mean temperature (F)",WV 2023
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2024-01-01T00:00:00Z,32.2,"West Virginia: January 2024, mean temperature (F)",WV 2024
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2025-01-01T00:00:00Z,24.2,"West Virginia: January 2025, mean temperature (F)",WV 2025
+noaa_climdiv_state_monthly,noaa_climdiv:WV,temp_avg,2026-01-01T00:00:00Z,27.8,"West Virginia: January 2026, mean temperature (F)",WV 2026
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2000-01-01T00:00:00Z,15.1,"Wisconsin: January 2000, mean temperature (F)",WI 2000
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2001-01-01T00:00:00Z,19.1,"Wisconsin: January 2001, mean temperature (F)",WI 2001
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2002-01-01T00:00:00Z,24.0,"Wisconsin: January 2002, mean temperature (F)",WI 2002
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2003-01-01T00:00:00Z,13.7,"Wisconsin: January 2003, mean temperature (F)",WI 2003
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2004-01-01T00:00:00Z,10.7,"Wisconsin: January 2004, mean temperature (F)",WI 2004
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2005-01-01T00:00:00Z,14.2,"Wisconsin: January 2005, mean temperature (F)",WI 2005
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2006-01-01T00:00:00Z,27.7,"Wisconsin: January 2006, mean temperature (F)",WI 2006
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2007-01-01T00:00:00Z,20.3,"Wisconsin: January 2007, mean temperature (F)",WI 2007
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2008-01-01T00:00:00Z,14.7,"Wisconsin: January 2008, mean temperature (F)",WI 2008
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2009-01-01T00:00:00Z,6.1,"Wisconsin: January 2009, mean temperature (F)",WI 2009
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2010-01-01T00:00:00Z,15.1,"Wisconsin: January 2010, mean temperature (F)",WI 2010
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2011-01-01T00:00:00Z,12.2,"Wisconsin: January 2011, mean temperature (F)",WI 2011
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2012-01-01T00:00:00Z,20.8,"Wisconsin: January 2012, mean temperature (F)",WI 2012
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2013-01-01T00:00:00Z,16.8,"Wisconsin: January 2013, mean temperature (F)",WI 2013
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2014-01-01T00:00:00Z,6.0,"Wisconsin: January 2014, mean temperature (F)",WI 2014
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2015-01-01T00:00:00Z,15.3,"Wisconsin: January 2015, mean temperature (F)",WI 2015
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2016-01-01T00:00:00Z,16.2,"Wisconsin: January 2016, mean temperature (F)",WI 2016
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2017-01-01T00:00:00Z,19.4,"Wisconsin: January 2017, mean temperature (F)",WI 2017
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2018-01-01T00:00:00Z,15.2,"Wisconsin: January 2018, mean temperature (F)",WI 2018
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2019-01-01T00:00:00Z,13.1,"Wisconsin: January 2019, mean temperature (F)",WI 2019
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2020-01-01T00:00:00Z,21.5,"Wisconsin: January 2020, mean temperature (F)",WI 2020
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2021-01-01T00:00:00Z,20.3,"Wisconsin: January 2021, mean temperature (F)",WI 2021
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2022-01-01T00:00:00Z,9.2,"Wisconsin: January 2022, mean temperature (F)",WI 2022
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2023-01-01T00:00:00Z,23.0,"Wisconsin: January 2023, mean temperature (F)",WI 2023
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2024-01-01T00:00:00Z,21.0,"Wisconsin: January 2024, mean temperature (F)",WI 2024
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2025-01-01T00:00:00Z,14.3,"Wisconsin: January 2025, mean temperature (F)",WI 2025
+noaa_climdiv_state_monthly,noaa_climdiv:WI,temp_avg,2026-01-01T00:00:00Z,12.0,"Wisconsin: January 2026, mean temperature (F)",WI 2026
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2000-01-01T00:00:00Z,24.0,"Wyoming: January 2000, mean temperature (F)",WY 2000
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2001-01-01T00:00:00Z,20.9,"Wyoming: January 2001, mean temperature (F)",WY 2001
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2002-01-01T00:00:00Z,20.2,"Wyoming: January 2002, mean temperature (F)",WY 2002
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2003-01-01T00:00:00Z,28.0,"Wyoming: January 2003, mean temperature (F)",WY 2003
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2004-01-01T00:00:00Z,20.8,"Wyoming: January 2004, mean temperature (F)",WY 2004
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2005-01-01T00:00:00Z,24.6,"Wyoming: January 2005, mean temperature (F)",WY 2005
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2006-01-01T00:00:00Z,26.9,"Wyoming: January 2006, mean temperature (F)",WY 2006
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2007-01-01T00:00:00Z,16.5,"Wyoming: January 2007, mean temperature (F)",WY 2007
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2008-01-01T00:00:00Z,16.2,"Wyoming: January 2008, mean temperature (F)",WY 2008
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2009-01-01T00:00:00Z,23.4,"Wyoming: January 2009, mean temperature (F)",WY 2009
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2010-01-01T00:00:00Z,22.2,"Wyoming: January 2010, mean temperature (F)",WY 2010
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2011-01-01T00:00:00Z,20.3,"Wyoming: January 2011, mean temperature (F)",WY 2011
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2012-01-01T00:00:00Z,25.1,"Wyoming: January 2012, mean temperature (F)",WY 2012
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2013-01-01T00:00:00Z,19.9,"Wyoming: January 2013, mean temperature (F)",WY 2013
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2014-01-01T00:00:00Z,23.3,"Wyoming: January 2014, mean temperature (F)",WY 2014
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2015-01-01T00:00:00Z,25.6,"Wyoming: January 2015, mean temperature (F)",WY 2015
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2016-01-01T00:00:00Z,22.7,"Wyoming: January 2016, mean temperature (F)",WY 2016
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2017-01-01T00:00:00Z,16.7,"Wyoming: January 2017, mean temperature (F)",WY 2017
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2018-01-01T00:00:00Z,25.1,"Wyoming: January 2018, mean temperature (F)",WY 2018
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2019-01-01T00:00:00Z,22.0,"Wyoming: January 2019, mean temperature (F)",WY 2019
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2020-01-01T00:00:00Z,23.9,"Wyoming: January 2020, mean temperature (F)",WY 2020
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2021-01-01T00:00:00Z,23.4,"Wyoming: January 2021, mean temperature (F)",WY 2021
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2022-01-01T00:00:00Z,23.1,"Wyoming: January 2022, mean temperature (F)",WY 2022
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2023-01-01T00:00:00Z,19.3,"Wyoming: January 2023, mean temperature (F)",WY 2023
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2024-01-01T00:00:00Z,20.2,"Wyoming: January 2024, mean temperature (F)",WY 2024
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2025-01-01T00:00:00Z,16.4,"Wyoming: January 2025, mean temperature (F)",WY 2025
+noaa_climdiv_state_monthly,noaa_climdiv:WY,temp_avg,2026-01-01T00:00:00Z,25.8,"Wyoming: January 2026, mean temperature (F)",WY 2026
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2000-01-01T00:00:00Z,33.57,"the contiguous US: January 2000, mean temperature (F)",US 2000
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2001-01-01T00:00:00Z,31.37,"the contiguous US: January 2001, mean temperature (F)",US 2001
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2002-01-01T00:00:00Z,34.48,"the contiguous US: January 2002, mean temperature (F)",US 2002
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2003-01-01T00:00:00Z,32.81,"the contiguous US: January 2003, mean temperature (F)",US 2003
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2004-01-01T00:00:00Z,30.36,"the contiguous US: January 2004, mean temperature (F)",US 2004
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2005-01-01T00:00:00Z,33.39,"the contiguous US: January 2005, mean temperature (F)",US 2005
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2006-01-01T00:00:00Z,38.93,"the contiguous US: January 2006, mean temperature (F)",US 2006
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2007-01-01T00:00:00Z,31.35,"the contiguous US: January 2007, mean temperature (F)",US 2007
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2008-01-01T00:00:00Z,30.27,"the contiguous US: January 2008, mean temperature (F)",US 2008
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2009-01-01T00:00:00Z,31.05,"the contiguous US: January 2009, mean temperature (F)",US 2009
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2010-01-01T00:00:00Z,30.67,"the contiguous US: January 2010, mean temperature (F)",US 2010
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2011-01-01T00:00:00Z,29.71,"the contiguous US: January 2011, mean temperature (F)",US 2011
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2012-01-01T00:00:00Z,36.12,"the contiguous US: January 2012, mean temperature (F)",US 2012
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2013-01-01T00:00:00Z,32.25,"the contiguous US: January 2013, mean temperature (F)",US 2013
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2014-01-01T00:00:00Z,30.56,"the contiguous US: January 2014, mean temperature (F)",US 2014
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2015-01-01T00:00:00Z,33.08,"the contiguous US: January 2015, mean temperature (F)",US 2015
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2016-01-01T00:00:00Z,32.22,"the contiguous US: January 2016, mean temperature (F)",US 2016
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2017-01-01T00:00:00Z,33.57,"the contiguous US: January 2017, mean temperature (F)",US 2017
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2018-01-01T00:00:00Z,32.16,"the contiguous US: January 2018, mean temperature (F)",US 2018
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2019-01-01T00:00:00Z,32.56,"the contiguous US: January 2019, mean temperature (F)",US 2019
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2020-01-01T00:00:00Z,35.53,"the contiguous US: January 2020, mean temperature (F)",US 2020
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2021-01-01T00:00:00Z,34.59,"the contiguous US: January 2021, mean temperature (F)",US 2021
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2022-01-01T00:00:00Z,31.17,"the contiguous US: January 2022, mean temperature (F)",US 2022
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2023-01-01T00:00:00Z,35.08,"the contiguous US: January 2023, mean temperature (F)",US 2023
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2024-01-01T00:00:00Z,31.86,"the contiguous US: January 2024, mean temperature (F)",US 2024
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2025-01-01T00:00:00Z,29.16,"the contiguous US: January 2025, mean temperature (F)",US 2025
+noaa_climdiv_state_monthly,noaa_climdiv:US,temp_avg,2026-01-01T00:00:00Z,33.12,"the contiguous US: January 2026, mean temperature (F)",US 2026
+noaa_climdiv_state_monthly,noaa_climdiv:AL,x_mean_1901_2000,2025-01-01T00:00:00Z,45.1,Alabama: January's 1901 to 2000 mean (F),AL 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:AL,x_mean_1901_2000,2026-01-01T00:00:00Z,45.1,Alabama: January's 1901 to 2000 mean (F),AL 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,x_mean_1901_2000,2025-01-01T00:00:00Z,40.7,Arizona: January's 1901 to 2000 mean (F),AZ 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:AZ,x_mean_1901_2000,2026-01-01T00:00:00Z,40.7,Arizona: January's 1901 to 2000 mean (F),AZ 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:AR,x_mean_1901_2000,2025-01-01T00:00:00Z,39.3,Arkansas: January's 1901 to 2000 mean (F),AR 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:AR,x_mean_1901_2000,2026-01-01T00:00:00Z,39.3,Arkansas: January's 1901 to 2000 mean (F),AR 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:CA,x_mean_1901_2000,2025-01-01T00:00:00Z,42.3,California: January's 1901 to 2000 mean (F),CA 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:CA,x_mean_1901_2000,2026-01-01T00:00:00Z,42.3,California: January's 1901 to 2000 mean (F),CA 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:CO,x_mean_1901_2000,2025-01-01T00:00:00Z,23.7,Colorado: January's 1901 to 2000 mean (F),CO 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:CO,x_mean_1901_2000,2026-01-01T00:00:00Z,23.7,Colorado: January's 1901 to 2000 mean (F),CO 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:CT,x_mean_1901_2000,2025-01-01T00:00:00Z,25.4,Connecticut: January's 1901 to 2000 mean (F),CT 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:CT,x_mean_1901_2000,2026-01-01T00:00:00Z,25.4,Connecticut: January's 1901 to 2000 mean (F),CT 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:DE,x_mean_1901_2000,2025-01-01T00:00:00Z,33.3,Delaware: January's 1901 to 2000 mean (F),DE 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:DE,x_mean_1901_2000,2026-01-01T00:00:00Z,33.3,Delaware: January's 1901 to 2000 mean (F),DE 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:FL,x_mean_1901_2000,2025-01-01T00:00:00Z,57.8,Florida: January's 1901 to 2000 mean (F),FL 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:FL,x_mean_1901_2000,2026-01-01T00:00:00Z,57.8,Florida: January's 1901 to 2000 mean (F),FL 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:GA,x_mean_1901_2000,2025-01-01T00:00:00Z,46.1,Georgia: January's 1901 to 2000 mean (F),GA 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:GA,x_mean_1901_2000,2026-01-01T00:00:00Z,46.1,Georgia: January's 1901 to 2000 mean (F),GA 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:ID,x_mean_1901_2000,2025-01-01T00:00:00Z,22.0,Idaho: January's 1901 to 2000 mean (F),ID 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:ID,x_mean_1901_2000,2026-01-01T00:00:00Z,22.0,Idaho: January's 1901 to 2000 mean (F),ID 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:IL,x_mean_1901_2000,2025-01-01T00:00:00Z,25.3,Illinois: January's 1901 to 2000 mean (F),IL 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:IL,x_mean_1901_2000,2026-01-01T00:00:00Z,25.3,Illinois: January's 1901 to 2000 mean (F),IL 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:IN,x_mean_1901_2000,2025-01-01T00:00:00Z,26.5,Indiana: January's 1901 to 2000 mean (F),IN 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:IN,x_mean_1901_2000,2026-01-01T00:00:00Z,26.5,Indiana: January's 1901 to 2000 mean (F),IN 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:IA,x_mean_1901_2000,2025-01-01T00:00:00Z,17.7,Iowa: January's 1901 to 2000 mean (F),IA 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:IA,x_mean_1901_2000,2026-01-01T00:00:00Z,17.7,Iowa: January's 1901 to 2000 mean (F),IA 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:KS,x_mean_1901_2000,2025-01-01T00:00:00Z,28.6,Kansas: January's 1901 to 2000 mean (F),KS 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:KS,x_mean_1901_2000,2026-01-01T00:00:00Z,28.6,Kansas: January's 1901 to 2000 mean (F),KS 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:KY,x_mean_1901_2000,2025-01-01T00:00:00Z,33.6,Kentucky: January's 1901 to 2000 mean (F),KY 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:KY,x_mean_1901_2000,2026-01-01T00:00:00Z,33.6,Kentucky: January's 1901 to 2000 mean (F),KY 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:LA,x_mean_1901_2000,2025-01-01T00:00:00Z,49.3,Louisiana: January's 1901 to 2000 mean (F),LA 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:LA,x_mean_1901_2000,2026-01-01T00:00:00Z,49.3,Louisiana: January's 1901 to 2000 mean (F),LA 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:ME,x_mean_1901_2000,2025-01-01T00:00:00Z,13.2,Maine: January's 1901 to 2000 mean (F),ME 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:ME,x_mean_1901_2000,2026-01-01T00:00:00Z,13.2,Maine: January's 1901 to 2000 mean (F),ME 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:MD,x_mean_1901_2000,2025-01-01T00:00:00Z,32.4,Maryland: January's 1901 to 2000 mean (F),MD 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:MD,x_mean_1901_2000,2026-01-01T00:00:00Z,32.4,Maryland: January's 1901 to 2000 mean (F),MD 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:MA,x_mean_1901_2000,2025-01-01T00:00:00Z,24.1,Massachusetts: January's 1901 to 2000 mean (F),MA 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:MA,x_mean_1901_2000,2026-01-01T00:00:00Z,24.1,Massachusetts: January's 1901 to 2000 mean (F),MA 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:MI,x_mean_1901_2000,2025-01-01T00:00:00Z,18.1,Michigan: January's 1901 to 2000 mean (F),MI 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:MI,x_mean_1901_2000,2026-01-01T00:00:00Z,18.1,Michigan: January's 1901 to 2000 mean (F),MI 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:MN,x_mean_1901_2000,2025-01-01T00:00:00Z,6.5,Minnesota: January's 1901 to 2000 mean (F),MN 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:MN,x_mean_1901_2000,2026-01-01T00:00:00Z,6.5,Minnesota: January's 1901 to 2000 mean (F),MN 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:MS,x_mean_1901_2000,2025-01-01T00:00:00Z,45.1,Mississippi: January's 1901 to 2000 mean (F),MS 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:MS,x_mean_1901_2000,2026-01-01T00:00:00Z,45.1,Mississippi: January's 1901 to 2000 mean (F),MS 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:MO,x_mean_1901_2000,2025-01-01T00:00:00Z,29.4,Missouri: January's 1901 to 2000 mean (F),MO 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:MO,x_mean_1901_2000,2026-01-01T00:00:00Z,29.4,Missouri: January's 1901 to 2000 mean (F),MO 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:MT,x_mean_1901_2000,2025-01-01T00:00:00Z,16.7,Montana: January's 1901 to 2000 mean (F),MT 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:MT,x_mean_1901_2000,2026-01-01T00:00:00Z,16.7,Montana: January's 1901 to 2000 mean (F),MT 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:NE,x_mean_1901_2000,2025-01-01T00:00:00Z,22.1,Nebraska: January's 1901 to 2000 mean (F),NE 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:NE,x_mean_1901_2000,2026-01-01T00:00:00Z,22.1,Nebraska: January's 1901 to 2000 mean (F),NE 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:NV,x_mean_1901_2000,2025-01-01T00:00:00Z,29.9,Nevada: January's 1901 to 2000 mean (F),NV 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:NV,x_mean_1901_2000,2026-01-01T00:00:00Z,29.9,Nevada: January's 1901 to 2000 mean (F),NV 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:NH,x_mean_1901_2000,2025-01-01T00:00:00Z,17.1,New Hampshire: January's 1901 to 2000 mean (F),NH 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:NH,x_mean_1901_2000,2026-01-01T00:00:00Z,17.1,New Hampshire: January's 1901 to 2000 mean (F),NH 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,x_mean_1901_2000,2025-01-01T00:00:00Z,29.6,New Jersey: January's 1901 to 2000 mean (F),NJ 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:NJ,x_mean_1901_2000,2026-01-01T00:00:00Z,29.6,New Jersey: January's 1901 to 2000 mean (F),NJ 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:NM,x_mean_1901_2000,2025-01-01T00:00:00Z,33.6,New Mexico: January's 1901 to 2000 mean (F),NM 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:NM,x_mean_1901_2000,2026-01-01T00:00:00Z,33.6,New Mexico: January's 1901 to 2000 mean (F),NM 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:NY,x_mean_1901_2000,2025-01-01T00:00:00Z,19.8,New York: January's 1901 to 2000 mean (F),NY 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:NY,x_mean_1901_2000,2026-01-01T00:00:00Z,19.8,New York: January's 1901 to 2000 mean (F),NY 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:NC,x_mean_1901_2000,2025-01-01T00:00:00Z,40.0,North Carolina: January's 1901 to 2000 mean (F),NC 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:NC,x_mean_1901_2000,2026-01-01T00:00:00Z,40.0,North Carolina: January's 1901 to 2000 mean (F),NC 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:ND,x_mean_1901_2000,2025-01-01T00:00:00Z,6.4,North Dakota: January's 1901 to 2000 mean (F),ND 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:ND,x_mean_1901_2000,2026-01-01T00:00:00Z,6.4,North Dakota: January's 1901 to 2000 mean (F),ND 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:OH,x_mean_1901_2000,2025-01-01T00:00:00Z,26.9,Ohio: January's 1901 to 2000 mean (F),OH 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:OH,x_mean_1901_2000,2026-01-01T00:00:00Z,26.9,Ohio: January's 1901 to 2000 mean (F),OH 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:OK,x_mean_1901_2000,2025-01-01T00:00:00Z,36.5,Oklahoma: January's 1901 to 2000 mean (F),OK 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:OK,x_mean_1901_2000,2026-01-01T00:00:00Z,36.5,Oklahoma: January's 1901 to 2000 mean (F),OK 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:OR,x_mean_1901_2000,2025-01-01T00:00:00Z,30.2,Oregon: January's 1901 to 2000 mean (F),OR 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:OR,x_mean_1901_2000,2026-01-01T00:00:00Z,30.2,Oregon: January's 1901 to 2000 mean (F),OR 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:PA,x_mean_1901_2000,2025-01-01T00:00:00Z,25.3,Pennsylvania: January's 1901 to 2000 mean (F),PA 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:PA,x_mean_1901_2000,2026-01-01T00:00:00Z,25.3,Pennsylvania: January's 1901 to 2000 mean (F),PA 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:RI,x_mean_1901_2000,2025-01-01T00:00:00Z,27.2,Rhode Island: January's 1901 to 2000 mean (F),RI 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:RI,x_mean_1901_2000,2026-01-01T00:00:00Z,27.2,Rhode Island: January's 1901 to 2000 mean (F),RI 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:SC,x_mean_1901_2000,2025-01-01T00:00:00Z,44.6,South Carolina: January's 1901 to 2000 mean (F),SC 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:SC,x_mean_1901_2000,2026-01-01T00:00:00Z,44.6,South Carolina: January's 1901 to 2000 mean (F),SC 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:SD,x_mean_1901_2000,2025-01-01T00:00:00Z,15.0,South Dakota: January's 1901 to 2000 mean (F),SD 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:SD,x_mean_1901_2000,2026-01-01T00:00:00Z,15.0,South Dakota: January's 1901 to 2000 mean (F),SD 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:TN,x_mean_1901_2000,2025-01-01T00:00:00Z,37.2,Tennessee: January's 1901 to 2000 mean (F),TN 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:TN,x_mean_1901_2000,2026-01-01T00:00:00Z,37.2,Tennessee: January's 1901 to 2000 mean (F),TN 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:TX,x_mean_1901_2000,2025-01-01T00:00:00Z,45.4,Texas: January's 1901 to 2000 mean (F),TX 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:TX,x_mean_1901_2000,2026-01-01T00:00:00Z,45.4,Texas: January's 1901 to 2000 mean (F),TX 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:UT,x_mean_1901_2000,2025-01-01T00:00:00Z,25.3,Utah: January's 1901 to 2000 mean (F),UT 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:UT,x_mean_1901_2000,2026-01-01T00:00:00Z,25.3,Utah: January's 1901 to 2000 mean (F),UT 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:VT,x_mean_1901_2000,2025-01-01T00:00:00Z,15.3,Vermont: January's 1901 to 2000 mean (F),VT 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:VT,x_mean_1901_2000,2026-01-01T00:00:00Z,15.3,Vermont: January's 1901 to 2000 mean (F),VT 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:VA,x_mean_1901_2000,2025-01-01T00:00:00Z,34.8,Virginia: January's 1901 to 2000 mean (F),VA 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:VA,x_mean_1901_2000,2026-01-01T00:00:00Z,34.8,Virginia: January's 1901 to 2000 mean (F),VA 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:WA,x_mean_1901_2000,2025-01-01T00:00:00Z,28.4,Washington: January's 1901 to 2000 mean (F),WA 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:WA,x_mean_1901_2000,2026-01-01T00:00:00Z,28.4,Washington: January's 1901 to 2000 mean (F),WA 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:WV,x_mean_1901_2000,2025-01-01T00:00:00Z,30.6,West Virginia: January's 1901 to 2000 mean (F),WV 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:WV,x_mean_1901_2000,2026-01-01T00:00:00Z,30.6,West Virginia: January's 1901 to 2000 mean (F),WV 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:WI,x_mean_1901_2000,2025-01-01T00:00:00Z,12.4,Wisconsin: January's 1901 to 2000 mean (F),WI 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:WI,x_mean_1901_2000,2026-01-01T00:00:00Z,12.4,Wisconsin: January's 1901 to 2000 mean (F),WI 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:WY,x_mean_1901_2000,2025-01-01T00:00:00Z,18.4,Wyoming: January's 1901 to 2000 mean (F),WY 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:WY,x_mean_1901_2000,2026-01-01T00:00:00Z,18.4,Wyoming: January's 1901 to 2000 mean (F),WY 2026 mean
+noaa_climdiv_state_monthly,noaa_climdiv:US,x_mean_1901_2000,2025-01-01T00:00:00Z,30.12,the contiguous US: January's 1901 to 2000 mean (F),US 2025 mean
+noaa_climdiv_state_monthly,noaa_climdiv:US,x_mean_1901_2000,2026-01-01T00:00:00Z,30.12,the contiguous US: January's 1901 to 2000 mean (F),US 2026 mean

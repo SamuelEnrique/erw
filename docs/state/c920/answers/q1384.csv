@@ -1,0 +1,380 @@
+# Chain 920, q1384: At how many of the grid operators EIA reports did the operator take more electricity from its neighbours than it sent them over the winter of 2025 to 2026 (December to February), against the winter of 2019 to 2020?
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:55:27Z
+# Careful: EIA-930's daily total interchange of each balancing authority, its own reported net flow with all its neighbours (positive when it sends more than it takes), summed over December to February; EIA's regions and the lower 48 left out; only operators that report every day of the winter are counted, so the number held moves from winter to winter.
+# eia930_daily_total_interchange: Retrieved: 20261216T184053Z (UTC) by warehouse/connectors/eia930_daily_total_interchange.py (2,136 rows pulled this run; earlier months from checkpoints)
+# eia930_daily_total_interchange: Source: eia930:daily_total_interchange U.S. Energy Information Administration, Form EIA-930, daily total interchange by balancing authority (API route electricity/rto/daily-region-data, type TI), https://www.eia.gov/electricity/gridmonitor/
+# eia930_daily_total_interchange: File holds 219119 rows, 2019-01-01T00:00:00Z to 2026-12-15T00:00:00Z. This run wrote 219119 rows: 219119 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_daily_total_interchange,eia930:AEC,total_interchange_mwh_winter,2019-12-01T00:00:00Z,109684.0,"AEC: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",AEC 2019
+eia930_daily_total_interchange,eia930:AECI,total_interchange_mwh_winter,2019-12-01T00:00:00Z,1043.0,"AECI: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",AECI 2019
+eia930_daily_total_interchange,eia930:AVA,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-1601525.0,"Avista: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",AVA 2019
+eia930_daily_total_interchange,eia930:AVRN,total_interchange_mwh_winter,2019-12-01T00:00:00Z,1740306.0,"AVRN: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",AVRN 2019
+eia930_daily_total_interchange,eia930:AZPS,total_interchange_mwh_winter,2019-12-01T00:00:00Z,6913733.0,"Arizona Public Service: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",AZPS 2019
+eia930_daily_total_interchange,eia930:BPAT,total_interchange_mwh_winter,2019-12-01T00:00:00Z,20398592.0,"BPAT: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",BPAT 2019
+eia930_daily_total_interchange,eia930:CHPD,total_interchange_mwh_winter,2019-12-01T00:00:00Z,1567713.0,"CHPD: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",CHPD 2019
+eia930_daily_total_interchange,eia930:CISO,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-15468481.0,"the California ISO: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",CISO 2019
+eia930_daily_total_interchange,eia930:CPLE,total_interchange_mwh_winter,2019-12-01T00:00:00Z,864617.0,"Duke Energy Progress East: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",CPLE 2019
+eia930_daily_total_interchange,eia930:CPLW,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-467574.0,"Duke Energy Progress West: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",CPLW 2019
+eia930_daily_total_interchange,eia930:DEAA,total_interchange_mwh_winter,2019-12-01T00:00:00Z,721208.0,"DEAA: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",DEAA 2019
+eia930_daily_total_interchange,eia930:DOPD,total_interchange_mwh_winter,2019-12-01T00:00:00Z,557378.0,"DOPD: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",DOPD 2019
+eia930_daily_total_interchange,eia930:DUK,total_interchange_mwh_winter,2019-12-01T00:00:00Z,487448.0,"Duke Energy Carolinas: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",DUK 2019
+eia930_daily_total_interchange,eia930:EEI,total_interchange_mwh_winter,2019-12-01T00:00:00Z,889613.0,"EEI: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",EEI 2019
+eia930_daily_total_interchange,eia930:EPE,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-726676.0,"EPE: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",EPE 2019
+eia930_daily_total_interchange,eia930:FMPP,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-38414.0,"the Florida Municipal Power Pool: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",FMPP 2019
+eia930_daily_total_interchange,eia930:FPC,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-2841029.0,"Duke Energy Florida: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",FPC 2019
+eia930_daily_total_interchange,eia930:FPL,total_interchange_mwh_winter,2019-12-01T00:00:00Z,1317334.0,"Florida Power and Light: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",FPL 2019
+eia930_daily_total_interchange,eia930:GCPD,total_interchange_mwh_winter,2019-12-01T00:00:00Z,1348373.0,"GCPD: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",GCPD 2019
+eia930_daily_total_interchange,eia930:GRID,total_interchange_mwh_winter,2019-12-01T00:00:00Z,1191846.0,"GRID: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",GRID 2019
+eia930_daily_total_interchange,eia930:GRIF,total_interchange_mwh_winter,2019-12-01T00:00:00Z,668892.0,"GRIF: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",GRIF 2019
+eia930_daily_total_interchange,eia930:HGMA,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-1721.0,"HGMA: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",HGMA 2019
+eia930_daily_total_interchange,eia930:HST,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-117272.0,"HST: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",HST 2019
+eia930_daily_total_interchange,eia930:IID,total_interchange_mwh_winter,2019-12-01T00:00:00Z,504350.0,"IID: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",IID 2019
+eia930_daily_total_interchange,eia930:IPCO,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-1037666.0,"Idaho Power: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",IPCO 2019
+eia930_daily_total_interchange,eia930:ISNE,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-6270240.0,"ISO New England: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",ISNE 2019
+eia930_daily_total_interchange,eia930:LDWP,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-1034469.0,"the Los Angeles Department of Water and Power: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",LDWP 2019
+eia930_daily_total_interchange,eia930:NEVP,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-914213.0,"NV Energy: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",NEVP 2019
+eia930_daily_total_interchange,eia930:NWMT,total_interchange_mwh_winter,2019-12-01T00:00:00Z,1677183.0,"NWMT: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",NWMT 2019
+eia930_daily_total_interchange,eia930:NYIS,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-5125952.0,"the New York ISO: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",NYIS 2019
+eia930_daily_total_interchange,eia930:PACE,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-321732.0,"PACE: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",PACE 2019
+eia930_daily_total_interchange,eia930:PACW,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-2166761.0,"PacifiCorp West: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",PACW 2019
+eia930_daily_total_interchange,eia930:PGE,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-4052933.0,"Portland General Electric: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",PGE 2019
+eia930_daily_total_interchange,eia930:PJM,total_interchange_mwh_winter,2019-12-01T00:00:00Z,6635963.0,"PJM: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",PJM 2019
+eia930_daily_total_interchange,eia930:PNM,total_interchange_mwh_winter,2019-12-01T00:00:00Z,124185.0,"PNM: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",PNM 2019
+eia930_daily_total_interchange,eia930:PSCO,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-880935.0,"Public Service Company of Colorado: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",PSCO 2019
+eia930_daily_total_interchange,eia930:PSEI,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-3488806.0,"Puget Sound Energy: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",PSEI 2019
+eia930_daily_total_interchange,eia930:SC,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-2180925.0,"SC: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",SC 2019
+eia930_daily_total_interchange,eia930:SCEG,total_interchange_mwh_winter,2019-12-01T00:00:00Z,580878.0,"SCEG: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",SCEG 2019
+eia930_daily_total_interchange,eia930:SCL,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-1439919.0,"Seattle City Light: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",SCL 2019
+eia930_daily_total_interchange,eia930:SEPA,total_interchange_mwh_winter,2019-12-01T00:00:00Z,670707.0,"SEPA: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",SEPA 2019
+eia930_daily_total_interchange,eia930:SOCO,total_interchange_mwh_winter,2019-12-01T00:00:00Z,748709.0,"Southern Company: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",SOCO 2019
+eia930_daily_total_interchange,eia930:SPA,total_interchange_mwh_winter,2019-12-01T00:00:00Z,2357004.0,"SPA: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",SPA 2019
+eia930_daily_total_interchange,eia930:SRP,total_interchange_mwh_winter,2019-12-01T00:00:00Z,9829337.0,"SRP: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",SRP 2019
+eia930_daily_total_interchange,eia930:SWPP,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-149577.0,"SWPP: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",SWPP 2019
+eia930_daily_total_interchange,eia930:TAL,total_interchange_mwh_winter,2019-12-01T00:00:00Z,78925.0,"TAL: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",TAL 2019
+eia930_daily_total_interchange,eia930:TEC,total_interchange_mwh_winter,2019-12-01T00:00:00Z,158419.0,"TEC: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",TEC 2019
+eia930_daily_total_interchange,eia930:TIDC,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-210551.0,"TIDC: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",TIDC 2019
+eia930_daily_total_interchange,eia930:TPWR,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-496105.0,"Tacoma Power: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",TPWR 2019
+eia930_daily_total_interchange,eia930:TVA,total_interchange_mwh_winter,2019-12-01T00:00:00Z,39583.0,"the Tennessee Valley Authority: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",TVA 2019
+eia930_daily_total_interchange,eia930:WACM,total_interchange_mwh_winter,2019-12-01T00:00:00Z,3654975.0,"WACM: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",WACM 2019
+eia930_daily_total_interchange,eia930:WALC,total_interchange_mwh_winter,2019-12-01T00:00:00Z,251526.0,"WALC: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",WALC 2019
+eia930_daily_total_interchange,eia930:WAUW,total_interchange_mwh_winter,2019-12-01T00:00:00Z,-97334.0,"WAPA's Upper Great Plains West region: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",WAUW 2019
+eia930_daily_total_interchange,eia930:YAD,total_interchange_mwh_winter,2019-12-01T00:00:00Z,337182.0,"YAD: net flow to its neighbours, winter 2019 to 2020 (MWh, + sent)",YAD 2019
+eia930_daily_total_interchange,eia930:AEC,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-29093.0,"AEC: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",AEC 2020
+eia930_daily_total_interchange,eia930:AVA,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-1451904.0,"Avista: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",AVA 2020
+eia930_daily_total_interchange,eia930:AVRN,total_interchange_mwh_winter,2020-12-01T00:00:00Z,1663630.0,"AVRN: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",AVRN 2020
+eia930_daily_total_interchange,eia930:AZPS,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-2177533.0,"Arizona Public Service: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",AZPS 2020
+eia930_daily_total_interchange,eia930:BANC,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-1292721.0,"BANC: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",BANC 2020
+eia930_daily_total_interchange,eia930:BPAT,total_interchange_mwh_winter,2020-12-01T00:00:00Z,20059087.0,"BPAT: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",BPAT 2020
+eia930_daily_total_interchange,eia930:CHPD,total_interchange_mwh_winter,2020-12-01T00:00:00Z,1808352.0,"CHPD: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",CHPD 2020
+eia930_daily_total_interchange,eia930:CISO,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-15827967.0,"the California ISO: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",CISO 2020
+eia930_daily_total_interchange,eia930:CPLE,total_interchange_mwh_winter,2020-12-01T00:00:00Z,423548.0,"Duke Energy Progress East: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",CPLE 2020
+eia930_daily_total_interchange,eia930:CPLW,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-259324.0,"Duke Energy Progress West: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",CPLW 2020
+eia930_daily_total_interchange,eia930:DEAA,total_interchange_mwh_winter,2020-12-01T00:00:00Z,358099.0,"DEAA: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",DEAA 2020
+eia930_daily_total_interchange,eia930:DOPD,total_interchange_mwh_winter,2020-12-01T00:00:00Z,617748.0,"DOPD: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",DOPD 2020
+eia930_daily_total_interchange,eia930:DUK,total_interchange_mwh_winter,2020-12-01T00:00:00Z,269882.0,"Duke Energy Carolinas: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",DUK 2020
+eia930_daily_total_interchange,eia930:EPE,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-981172.0,"EPE: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",EPE 2020
+eia930_daily_total_interchange,eia930:ERCO,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-230717.0,"ERCOT: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",ERCO 2020
+eia930_daily_total_interchange,eia930:FMPP,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-38862.0,"the Florida Municipal Power Pool: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",FMPP 2020
+eia930_daily_total_interchange,eia930:FPC,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-3020562.0,"Duke Energy Florida: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",FPC 2020
+eia930_daily_total_interchange,eia930:GCPD,total_interchange_mwh_winter,2020-12-01T00:00:00Z,1515114.0,"GCPD: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",GCPD 2020
+eia930_daily_total_interchange,eia930:GLHB,total_interchange_mwh_winter,2020-12-01T00:00:00Z,699240.0,"GLHB: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",GLHB 2020
+eia930_daily_total_interchange,eia930:GRID,total_interchange_mwh_winter,2020-12-01T00:00:00Z,3925950.0,"GRID: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",GRID 2020
+eia930_daily_total_interchange,eia930:GRIF,total_interchange_mwh_winter,2020-12-01T00:00:00Z,927403.0,"GRIF: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",GRIF 2020
+eia930_daily_total_interchange,eia930:GVL,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-20839.0,"GVL: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",GVL 2020
+eia930_daily_total_interchange,eia930:HGMA,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-1741.0,"HGMA: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",HGMA 2020
+eia930_daily_total_interchange,eia930:HST,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-115539.0,"HST: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",HST 2020
+eia930_daily_total_interchange,eia930:IPCO,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-1256283.0,"Idaho Power: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",IPCO 2020
+eia930_daily_total_interchange,eia930:ISNE,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-5848379.0,"ISO New England: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",ISNE 2020
+eia930_daily_total_interchange,eia930:LDWP,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-1228192.0,"the Los Angeles Department of Water and Power: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",LDWP 2020
+eia930_daily_total_interchange,eia930:MISO,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-9270836.0,"MISO: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",MISO 2020
+eia930_daily_total_interchange,eia930:NEVP,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-1158668.0,"NV Energy: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",NEVP 2020
+eia930_daily_total_interchange,eia930:NWMT,total_interchange_mwh_winter,2020-12-01T00:00:00Z,1357043.0,"NWMT: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",NWMT 2020
+eia930_daily_total_interchange,eia930:NYIS,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-6927034.0,"the New York ISO: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",NYIS 2020
+eia930_daily_total_interchange,eia930:PACE,total_interchange_mwh_winter,2020-12-01T00:00:00Z,960881.0,"PACE: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",PACE 2020
+eia930_daily_total_interchange,eia930:PACW,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-2613013.0,"PacifiCorp West: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",PACW 2020
+eia930_daily_total_interchange,eia930:PGE,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-4095421.0,"Portland General Electric: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",PGE 2020
+eia930_daily_total_interchange,eia930:PNM,total_interchange_mwh_winter,2020-12-01T00:00:00Z,446364.0,"PNM: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",PNM 2020
+eia930_daily_total_interchange,eia930:PSCO,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-678225.0,"Public Service Company of Colorado: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",PSCO 2020
+eia930_daily_total_interchange,eia930:PSEI,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-5095507.0,"Puget Sound Energy: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",PSEI 2020
+eia930_daily_total_interchange,eia930:SC,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-1886706.0,"SC: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",SC 2020
+eia930_daily_total_interchange,eia930:SCEG,total_interchange_mwh_winter,2020-12-01T00:00:00Z,553233.0,"SCEG: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",SCEG 2020
+eia930_daily_total_interchange,eia930:SCL,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-1100856.0,"Seattle City Light: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",SCL 2020
+eia930_daily_total_interchange,eia930:SEC,total_interchange_mwh_winter,2020-12-01T00:00:00Z,2389803.0,"SEC: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",SEC 2020
+eia930_daily_total_interchange,eia930:SEPA,total_interchange_mwh_winter,2020-12-01T00:00:00Z,499576.0,"SEPA: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",SEPA 2020
+eia930_daily_total_interchange,eia930:SOCO,total_interchange_mwh_winter,2020-12-01T00:00:00Z,602888.0,"Southern Company: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",SOCO 2020
+eia930_daily_total_interchange,eia930:SPA,total_interchange_mwh_winter,2020-12-01T00:00:00Z,1663248.0,"SPA: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",SPA 2020
+eia930_daily_total_interchange,eia930:SRP,total_interchange_mwh_winter,2020-12-01T00:00:00Z,7164956.0,"SRP: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",SRP 2020
+eia930_daily_total_interchange,eia930:SWPP,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-327364.0,"SWPP: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",SWPP 2020
+eia930_daily_total_interchange,eia930:TAL,total_interchange_mwh_winter,2020-12-01T00:00:00Z,66539.0,"TAL: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",TAL 2020
+eia930_daily_total_interchange,eia930:TEC,total_interchange_mwh_winter,2020-12-01T00:00:00Z,221071.0,"TEC: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",TEC 2020
+eia930_daily_total_interchange,eia930:TIDC,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-282400.0,"TIDC: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",TIDC 2020
+eia930_daily_total_interchange,eia930:TPWR,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-447800.0,"Tacoma Power: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",TPWR 2020
+eia930_daily_total_interchange,eia930:TVA,total_interchange_mwh_winter,2020-12-01T00:00:00Z,80531.0,"the Tennessee Valley Authority: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",TVA 2020
+eia930_daily_total_interchange,eia930:WACM,total_interchange_mwh_winter,2020-12-01T00:00:00Z,2968376.0,"WACM: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",WACM 2020
+eia930_daily_total_interchange,eia930:WALC,total_interchange_mwh_winter,2020-12-01T00:00:00Z,177120.0,"WALC: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",WALC 2020
+eia930_daily_total_interchange,eia930:WAUW,total_interchange_mwh_winter,2020-12-01T00:00:00Z,-61413.0,"WAPA's Upper Great Plains West region: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",WAUW 2020
+eia930_daily_total_interchange,eia930:YAD,total_interchange_mwh_winter,2020-12-01T00:00:00Z,380357.0,"YAD: net flow to its neighbours, winter 2020 to 2021 (MWh, + sent)",YAD 2020
+eia930_daily_total_interchange,eia930:AECI,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-140078.0,"AECI: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",AECI 2021
+eia930_daily_total_interchange,eia930:AVA,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-1555702.0,"Avista: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",AVA 2021
+eia930_daily_total_interchange,eia930:AVRN,total_interchange_mwh_winter,2021-12-01T00:00:00Z,1504515.0,"AVRN: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",AVRN 2021
+eia930_daily_total_interchange,eia930:AZPS,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-2002324.0,"Arizona Public Service: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",AZPS 2021
+eia930_daily_total_interchange,eia930:BANC,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-1144300.0,"BANC: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",BANC 2021
+eia930_daily_total_interchange,eia930:CHPD,total_interchange_mwh_winter,2021-12-01T00:00:00Z,2174615.0,"CHPD: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",CHPD 2021
+eia930_daily_total_interchange,eia930:CISO,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-16400728.0,"the California ISO: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",CISO 2021
+eia930_daily_total_interchange,eia930:CPLE,total_interchange_mwh_winter,2021-12-01T00:00:00Z,434056.0,"Duke Energy Progress East: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",CPLE 2021
+eia930_daily_total_interchange,eia930:CPLW,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-213471.0,"Duke Energy Progress West: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",CPLW 2021
+eia930_daily_total_interchange,eia930:DEAA,total_interchange_mwh_winter,2021-12-01T00:00:00Z,278720.0,"DEAA: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",DEAA 2021
+eia930_daily_total_interchange,eia930:DOPD,total_interchange_mwh_winter,2021-12-01T00:00:00Z,695894.0,"DOPD: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",DOPD 2021
+eia930_daily_total_interchange,eia930:DUK,total_interchange_mwh_winter,2021-12-01T00:00:00Z,661168.0,"Duke Energy Carolinas: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",DUK 2021
+eia930_daily_total_interchange,eia930:EPE,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-994671.0,"EPE: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",EPE 2021
+eia930_daily_total_interchange,eia930:ERCO,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-138781.0,"ERCOT: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",ERCO 2021
+eia930_daily_total_interchange,eia930:FMPP,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-191830.0,"the Florida Municipal Power Pool: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",FMPP 2021
+eia930_daily_total_interchange,eia930:FPC,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-2296595.0,"Duke Energy Florida: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",FPC 2021
+eia930_daily_total_interchange,eia930:FPL,total_interchange_mwh_winter,2021-12-01T00:00:00Z,1494912.0,"Florida Power and Light: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",FPL 2021
+eia930_daily_total_interchange,eia930:GCPD,total_interchange_mwh_winter,2021-12-01T00:00:00Z,1807352.0,"GCPD: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",GCPD 2021
+eia930_daily_total_interchange,eia930:GLHB,total_interchange_mwh_winter,2021-12-01T00:00:00Z,710135.0,"GLHB: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",GLHB 2021
+eia930_daily_total_interchange,eia930:GRID,total_interchange_mwh_winter,2021-12-01T00:00:00Z,3687937.0,"GRID: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",GRID 2021
+eia930_daily_total_interchange,eia930:GRIF,total_interchange_mwh_winter,2021-12-01T00:00:00Z,905797.0,"GRIF: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",GRIF 2021
+eia930_daily_total_interchange,eia930:GVL,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-15296.0,"GVL: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",GVL 2021
+eia930_daily_total_interchange,eia930:GWA,total_interchange_mwh_winter,2021-12-01T00:00:00Z,177503.0,"GWA: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",GWA 2021
+eia930_daily_total_interchange,eia930:HGMA,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-3029.0,"HGMA: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",HGMA 2021
+eia930_daily_total_interchange,eia930:IID,total_interchange_mwh_winter,2021-12-01T00:00:00Z,725316.0,"IID: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",IID 2021
+eia930_daily_total_interchange,eia930:IPCO,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-1854163.0,"Idaho Power: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",IPCO 2021
+eia930_daily_total_interchange,eia930:ISNE,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-6398027.0,"ISO New England: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",ISNE 2021
+eia930_daily_total_interchange,eia930:JEA,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-883050.0,"JEA: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",JEA 2021
+eia930_daily_total_interchange,eia930:LDWP,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-1934610.0,"the Los Angeles Department of Water and Power: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",LDWP 2021
+eia930_daily_total_interchange,eia930:LGEE,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-811069.0,"LGEE: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",LGEE 2021
+eia930_daily_total_interchange,eia930:NEVP,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-882371.0,"NV Energy: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",NEVP 2021
+eia930_daily_total_interchange,eia930:NWMT,total_interchange_mwh_winter,2021-12-01T00:00:00Z,1455481.0,"NWMT: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",NWMT 2021
+eia930_daily_total_interchange,eia930:NYIS,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-6984758.0,"the New York ISO: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",NYIS 2021
+eia930_daily_total_interchange,eia930:PACE,total_interchange_mwh_winter,2021-12-01T00:00:00Z,1721299.0,"PACE: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",PACE 2021
+eia930_daily_total_interchange,eia930:PACW,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-3171940.0,"PacifiCorp West: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",PACW 2021
+eia930_daily_total_interchange,eia930:PGE,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-4475840.0,"Portland General Electric: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",PGE 2021
+eia930_daily_total_interchange,eia930:PJM,total_interchange_mwh_winter,2021-12-01T00:00:00Z,10171820.0,"PJM: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",PJM 2021
+eia930_daily_total_interchange,eia930:PNM,total_interchange_mwh_winter,2021-12-01T00:00:00Z,1037855.0,"PNM: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",PNM 2021
+eia930_daily_total_interchange,eia930:PSCO,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-745261.0,"Public Service Company of Colorado: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",PSCO 2021
+eia930_daily_total_interchange,eia930:PSEI,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-6167300.0,"Puget Sound Energy: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",PSEI 2021
+eia930_daily_total_interchange,eia930:SC,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-2523314.0,"SC: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",SC 2021
+eia930_daily_total_interchange,eia930:SCEG,total_interchange_mwh_winter,2021-12-01T00:00:00Z,139757.0,"SCEG: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",SCEG 2021
+eia930_daily_total_interchange,eia930:SCL,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-1323060.0,"Seattle City Light: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",SCL 2021
+eia930_daily_total_interchange,eia930:SEC,total_interchange_mwh_winter,2021-12-01T00:00:00Z,2156284.0,"SEC: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",SEC 2021
+eia930_daily_total_interchange,eia930:SEPA,total_interchange_mwh_winter,2021-12-01T00:00:00Z,367275.0,"SEPA: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",SEPA 2021
+eia930_daily_total_interchange,eia930:SOCO,total_interchange_mwh_winter,2021-12-01T00:00:00Z,1163035.0,"Southern Company: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",SOCO 2021
+eia930_daily_total_interchange,eia930:SRP,total_interchange_mwh_winter,2021-12-01T00:00:00Z,6275316.0,"SRP: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",SRP 2021
+eia930_daily_total_interchange,eia930:SWPP,total_interchange_mwh_winter,2021-12-01T00:00:00Z,944506.0,"SWPP: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",SWPP 2021
+eia930_daily_total_interchange,eia930:TAL,total_interchange_mwh_winter,2021-12-01T00:00:00Z,85095.0,"TAL: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",TAL 2021
+eia930_daily_total_interchange,eia930:TEC,total_interchange_mwh_winter,2021-12-01T00:00:00Z,265409.0,"TEC: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",TEC 2021
+eia930_daily_total_interchange,eia930:TEPC,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-443206.0,"TEPC: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",TEPC 2021
+eia930_daily_total_interchange,eia930:TPWR,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-468337.0,"Tacoma Power: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",TPWR 2021
+eia930_daily_total_interchange,eia930:WACM,total_interchange_mwh_winter,2021-12-01T00:00:00Z,2938357.0,"WACM: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",WACM 2021
+eia930_daily_total_interchange,eia930:WAUW,total_interchange_mwh_winter,2021-12-01T00:00:00Z,-62187.0,"WAPA's Upper Great Plains West region: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",WAUW 2021
+eia930_daily_total_interchange,eia930:WWA,total_interchange_mwh_winter,2021-12-01T00:00:00Z,216921.0,"WWA: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",WWA 2021
+eia930_daily_total_interchange,eia930:YAD,total_interchange_mwh_winter,2021-12-01T00:00:00Z,178781.0,"YAD: net flow to its neighbours, winter 2021 to 2022 (MWh, + sent)",YAD 2021
+eia930_daily_total_interchange,eia930:AECI,total_interchange_mwh_winter,2022-12-01T00:00:00Z,128439.0,"AECI: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",AECI 2022
+eia930_daily_total_interchange,eia930:AVA,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-1975863.0,"Avista: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",AVA 2022
+eia930_daily_total_interchange,eia930:AVRN,total_interchange_mwh_winter,2022-12-01T00:00:00Z,1848193.0,"AVRN: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",AVRN 2022
+eia930_daily_total_interchange,eia930:AZPS,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-1632372.0,"Arizona Public Service: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",AZPS 2022
+eia930_daily_total_interchange,eia930:BANC,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-1004856.0,"BANC: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",BANC 2022
+eia930_daily_total_interchange,eia930:BPAT,total_interchange_mwh_winter,2022-12-01T00:00:00Z,15297550.0,"BPAT: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",BPAT 2022
+eia930_daily_total_interchange,eia930:CHPD,total_interchange_mwh_winter,2022-12-01T00:00:00Z,1293473.0,"CHPD: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",CHPD 2022
+eia930_daily_total_interchange,eia930:CISO,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-9581234.0,"the California ISO: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",CISO 2022
+eia930_daily_total_interchange,eia930:CPLE,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-349855.0,"Duke Energy Progress East: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",CPLE 2022
+eia930_daily_total_interchange,eia930:CPLW,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-98856.0,"Duke Energy Progress West: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",CPLW 2022
+eia930_daily_total_interchange,eia930:DEAA,total_interchange_mwh_winter,2022-12-01T00:00:00Z,482625.0,"DEAA: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",DEAA 2022
+eia930_daily_total_interchange,eia930:DOPD,total_interchange_mwh_winter,2022-12-01T00:00:00Z,277683.0,"DOPD: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",DOPD 2022
+eia930_daily_total_interchange,eia930:DUK,total_interchange_mwh_winter,2022-12-01T00:00:00Z,1094682.0,"Duke Energy Carolinas: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",DUK 2022
+eia930_daily_total_interchange,eia930:EPE,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-886796.0,"EPE: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",EPE 2022
+eia930_daily_total_interchange,eia930:ERCO,total_interchange_mwh_winter,2022-12-01T00:00:00Z,175167.0,"ERCOT: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",ERCO 2022
+eia930_daily_total_interchange,eia930:FMPP,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-52853.0,"the Florida Municipal Power Pool: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",FMPP 2022
+eia930_daily_total_interchange,eia930:FPC,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-2891789.0,"Duke Energy Florida: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",FPC 2022
+eia930_daily_total_interchange,eia930:FPL,total_interchange_mwh_winter,2022-12-01T00:00:00Z,884821.0,"Florida Power and Light: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",FPL 2022
+eia930_daily_total_interchange,eia930:GCPD,total_interchange_mwh_winter,2022-12-01T00:00:00Z,763629.0,"GCPD: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",GCPD 2022
+eia930_daily_total_interchange,eia930:GRID,total_interchange_mwh_winter,2022-12-01T00:00:00Z,4332802.0,"GRID: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",GRID 2022
+eia930_daily_total_interchange,eia930:GRIF,total_interchange_mwh_winter,2022-12-01T00:00:00Z,831622.0,"GRIF: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",GRIF 2022
+eia930_daily_total_interchange,eia930:GVL,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-62716.0,"GVL: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",GVL 2022
+eia930_daily_total_interchange,eia930:GWA,total_interchange_mwh_winter,2022-12-01T00:00:00Z,147987.0,"GWA: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",GWA 2022
+eia930_daily_total_interchange,eia930:HGMA,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-5557.0,"HGMA: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",HGMA 2022
+eia930_daily_total_interchange,eia930:IID,total_interchange_mwh_winter,2022-12-01T00:00:00Z,723447.0,"IID: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",IID 2022
+eia930_daily_total_interchange,eia930:IPCO,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-1471556.0,"Idaho Power: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",IPCO 2022
+eia930_daily_total_interchange,eia930:ISNE,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-5640435.0,"ISO New England: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",ISNE 2022
+eia930_daily_total_interchange,eia930:JEA,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-694900.0,"JEA: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",JEA 2022
+eia930_daily_total_interchange,eia930:LDWP,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-1523945.0,"the Los Angeles Department of Water and Power: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",LDWP 2022
+eia930_daily_total_interchange,eia930:LGEE,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-847822.0,"LGEE: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",LGEE 2022
+eia930_daily_total_interchange,eia930:MISO,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-6865115.0,"MISO: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",MISO 2022
+eia930_daily_total_interchange,eia930:NEVP,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-830488.0,"NV Energy: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",NEVP 2022
+eia930_daily_total_interchange,eia930:NWMT,total_interchange_mwh_winter,2022-12-01T00:00:00Z,1899426.0,"NWMT: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",NWMT 2022
+eia930_daily_total_interchange,eia930:NYIS,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-6947518.0,"the New York ISO: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",NYIS 2022
+eia930_daily_total_interchange,eia930:PACE,total_interchange_mwh_winter,2022-12-01T00:00:00Z,1601800.0,"PACE: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",PACE 2022
+eia930_daily_total_interchange,eia930:PACW,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-4738844.0,"PacifiCorp West: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",PACW 2022
+eia930_daily_total_interchange,eia930:PGE,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-4112287.0,"Portland General Electric: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",PGE 2022
+eia930_daily_total_interchange,eia930:PJM,total_interchange_mwh_winter,2022-12-01T00:00:00Z,7311254.0,"PJM: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",PJM 2022
+eia930_daily_total_interchange,eia930:PNM,total_interchange_mwh_winter,2022-12-01T00:00:00Z,969170.0,"PNM: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",PNM 2022
+eia930_daily_total_interchange,eia930:PSEI,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-5749047.0,"Puget Sound Energy: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",PSEI 2022
+eia930_daily_total_interchange,eia930:SC,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-2282365.0,"SC: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",SC 2022
+eia930_daily_total_interchange,eia930:SCEG,total_interchange_mwh_winter,2022-12-01T00:00:00Z,581197.0,"SCEG: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",SCEG 2022
+eia930_daily_total_interchange,eia930:SCL,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-1776079.0,"Seattle City Light: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",SCL 2022
+eia930_daily_total_interchange,eia930:SEPA,total_interchange_mwh_winter,2022-12-01T00:00:00Z,431185.0,"SEPA: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",SEPA 2022
+eia930_daily_total_interchange,eia930:SOCO,total_interchange_mwh_winter,2022-12-01T00:00:00Z,868966.0,"Southern Company: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",SOCO 2022
+eia930_daily_total_interchange,eia930:SPA,total_interchange_mwh_winter,2022-12-01T00:00:00Z,1209993.0,"SPA: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",SPA 2022
+eia930_daily_total_interchange,eia930:SRP,total_interchange_mwh_winter,2022-12-01T00:00:00Z,7243100.0,"SRP: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",SRP 2022
+eia930_daily_total_interchange,eia930:SWPP,total_interchange_mwh_winter,2022-12-01T00:00:00Z,989791.0,"SWPP: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",SWPP 2022
+eia930_daily_total_interchange,eia930:TAL,total_interchange_mwh_winter,2022-12-01T00:00:00Z,129981.0,"TAL: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",TAL 2022
+eia930_daily_total_interchange,eia930:TEC,total_interchange_mwh_winter,2022-12-01T00:00:00Z,444380.0,"TEC: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",TEC 2022
+eia930_daily_total_interchange,eia930:TEPC,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-482053.0,"TEPC: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",TEPC 2022
+eia930_daily_total_interchange,eia930:TIDC,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-96825.0,"TIDC: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",TIDC 2022
+eia930_daily_total_interchange,eia930:TPWR,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-771418.0,"Tacoma Power: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",TPWR 2022
+eia930_daily_total_interchange,eia930:TVA,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-134731.0,"the Tennessee Valley Authority: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",TVA 2022
+eia930_daily_total_interchange,eia930:WACM,total_interchange_mwh_winter,2022-12-01T00:00:00Z,904188.0,"WACM: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",WACM 2022
+eia930_daily_total_interchange,eia930:WALC,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-139695.0,"WALC: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",WALC 2022
+eia930_daily_total_interchange,eia930:WAUW,total_interchange_mwh_winter,2022-12-01T00:00:00Z,-72041.0,"WAPA's Upper Great Plains West region: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",WAUW 2022
+eia930_daily_total_interchange,eia930:WWA,total_interchange_mwh_winter,2022-12-01T00:00:00Z,188453.0,"WWA: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",WWA 2022
+eia930_daily_total_interchange,eia930:YAD,total_interchange_mwh_winter,2022-12-01T00:00:00Z,303540.0,"YAD: net flow to its neighbours, winter 2022 to 2023 (MWh, + sent)",YAD 2022
+eia930_daily_total_interchange,eia930:AECI,total_interchange_mwh_winter,2023-12-01T00:00:00Z,83404.0,"AECI: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",AECI 2023
+eia930_daily_total_interchange,eia930:AVA,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-1506829.0,"Avista: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",AVA 2023
+eia930_daily_total_interchange,eia930:AVRN,total_interchange_mwh_winter,2023-12-01T00:00:00Z,1950308.0,"AVRN: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",AVRN 2023
+eia930_daily_total_interchange,eia930:BANC,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-159102.0,"BANC: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",BANC 2023
+eia930_daily_total_interchange,eia930:BPAT,total_interchange_mwh_winter,2023-12-01T00:00:00Z,12966696.0,"BPAT: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",BPAT 2023
+eia930_daily_total_interchange,eia930:CHPD,total_interchange_mwh_winter,2023-12-01T00:00:00Z,975879.0,"CHPD: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",CHPD 2023
+eia930_daily_total_interchange,eia930:CPLE,total_interchange_mwh_winter,2023-12-01T00:00:00Z,80967.0,"Duke Energy Progress East: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",CPLE 2023
+eia930_daily_total_interchange,eia930:CPLW,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-218640.0,"Duke Energy Progress West: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",CPLW 2023
+eia930_daily_total_interchange,eia930:DEAA,total_interchange_mwh_winter,2023-12-01T00:00:00Z,895455.0,"DEAA: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",DEAA 2023
+eia930_daily_total_interchange,eia930:DUK,total_interchange_mwh_winter,2023-12-01T00:00:00Z,1104339.0,"Duke Energy Carolinas: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",DUK 2023
+eia930_daily_total_interchange,eia930:EPE,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-615778.0,"EPE: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",EPE 2023
+eia930_daily_total_interchange,eia930:ERCO,total_interchange_mwh_winter,2023-12-01T00:00:00Z,104967.0,"ERCOT: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",ERCO 2023
+eia930_daily_total_interchange,eia930:FMPP,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-101992.0,"the Florida Municipal Power Pool: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",FMPP 2023
+eia930_daily_total_interchange,eia930:FPC,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-3240424.0,"Duke Energy Florida: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",FPC 2023
+eia930_daily_total_interchange,eia930:FPL,total_interchange_mwh_winter,2023-12-01T00:00:00Z,1566947.0,"Florida Power and Light: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",FPL 2023
+eia930_daily_total_interchange,eia930:GCPD,total_interchange_mwh_winter,2023-12-01T00:00:00Z,277775.0,"GCPD: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",GCPD 2023
+eia930_daily_total_interchange,eia930:GRID,total_interchange_mwh_winter,2023-12-01T00:00:00Z,4511152.0,"GRID: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",GRID 2023
+eia930_daily_total_interchange,eia930:GWA,total_interchange_mwh_winter,2023-12-01T00:00:00Z,125651.0,"GWA: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",GWA 2023
+eia930_daily_total_interchange,eia930:HGMA,total_interchange_mwh_winter,2023-12-01T00:00:00Z,2660.0,"HGMA: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",HGMA 2023
+eia930_daily_total_interchange,eia930:HST,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-120211.0,"HST: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",HST 2023
+eia930_daily_total_interchange,eia930:IPCO,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-953136.0,"Idaho Power: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",IPCO 2023
+eia930_daily_total_interchange,eia930:ISNE,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-5378405.0,"ISO New England: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",ISNE 2023
+eia930_daily_total_interchange,eia930:JEA,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-984785.0,"JEA: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",JEA 2023
+eia930_daily_total_interchange,eia930:LDWP,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-2006123.0,"the Los Angeles Department of Water and Power: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",LDWP 2023
+eia930_daily_total_interchange,eia930:LGEE,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-1115029.0,"LGEE: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",LGEE 2023
+eia930_daily_total_interchange,eia930:MISO,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-6259735.0,"MISO: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",MISO 2023
+eia930_daily_total_interchange,eia930:NEVP,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-312578.0,"NV Energy: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",NEVP 2023
+eia930_daily_total_interchange,eia930:NWMT,total_interchange_mwh_winter,2023-12-01T00:00:00Z,2044911.0,"NWMT: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",NWMT 2023
+eia930_daily_total_interchange,eia930:NYIS,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-4952279.0,"the New York ISO: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",NYIS 2023
+eia930_daily_total_interchange,eia930:PACE,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-4431.0,"PACE: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",PACE 2023
+eia930_daily_total_interchange,eia930:PACW,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-4416537.0,"PacifiCorp West: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",PACW 2023
+eia930_daily_total_interchange,eia930:PGE,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-3631718.0,"Portland General Electric: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",PGE 2023
+eia930_daily_total_interchange,eia930:PJM,total_interchange_mwh_winter,2023-12-01T00:00:00Z,10625356.0,"PJM: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",PJM 2023
+eia930_daily_total_interchange,eia930:PNM,total_interchange_mwh_winter,2023-12-01T00:00:00Z,211786.0,"PNM: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",PNM 2023
+eia930_daily_total_interchange,eia930:PSCO,total_interchange_mwh_winter,2023-12-01T00:00:00Z,957005.0,"Public Service Company of Colorado: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",PSCO 2023
+eia930_daily_total_interchange,eia930:PSEI,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-4709872.0,"Puget Sound Energy: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",PSEI 2023
+eia930_daily_total_interchange,eia930:SC,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-2469575.0,"SC: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",SC 2023
+eia930_daily_total_interchange,eia930:SCEG,total_interchange_mwh_winter,2023-12-01T00:00:00Z,480896.0,"SCEG: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",SCEG 2023
+eia930_daily_total_interchange,eia930:SCL,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-1644029.0,"Seattle City Light: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",SCL 2023
+eia930_daily_total_interchange,eia930:SEC,total_interchange_mwh_winter,2023-12-01T00:00:00Z,2737887.0,"SEC: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",SEC 2023
+eia930_daily_total_interchange,eia930:SEPA,total_interchange_mwh_winter,2023-12-01T00:00:00Z,336308.0,"SEPA: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",SEPA 2023
+eia930_daily_total_interchange,eia930:SOCO,total_interchange_mwh_winter,2023-12-01T00:00:00Z,1553802.0,"Southern Company: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",SOCO 2023
+eia930_daily_total_interchange,eia930:SPA,total_interchange_mwh_winter,2023-12-01T00:00:00Z,797454.0,"SPA: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",SPA 2023
+eia930_daily_total_interchange,eia930:SRP,total_interchange_mwh_winter,2023-12-01T00:00:00Z,7882236.0,"SRP: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",SRP 2023
+eia930_daily_total_interchange,eia930:TAL,total_interchange_mwh_winter,2023-12-01T00:00:00Z,155345.0,"TAL: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",TAL 2023
+eia930_daily_total_interchange,eia930:TEPC,total_interchange_mwh_winter,2023-12-01T00:00:00Z,242220.0,"TEPC: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",TEPC 2023
+eia930_daily_total_interchange,eia930:TIDC,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-19356.0,"TIDC: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",TIDC 2023
+eia930_daily_total_interchange,eia930:TPWR,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-552470.0,"Tacoma Power: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",TPWR 2023
+eia930_daily_total_interchange,eia930:WAUW,total_interchange_mwh_winter,2023-12-01T00:00:00Z,-90514.0,"WAPA's Upper Great Plains West region: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",WAUW 2023
+eia930_daily_total_interchange,eia930:WWA,total_interchange_mwh_winter,2023-12-01T00:00:00Z,192327.0,"WWA: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",WWA 2023
+eia930_daily_total_interchange,eia930:YAD,total_interchange_mwh_winter,2023-12-01T00:00:00Z,287193.0,"YAD: net flow to its neighbours, winter 2023 to 2024 (MWh, + sent)",YAD 2023
+eia930_daily_total_interchange,eia930:AECI,total_interchange_mwh_winter,2024-12-01T00:00:00Z,51244.0,"AECI: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",AECI 2024
+eia930_daily_total_interchange,eia930:AVA,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-1772435.0,"Avista: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",AVA 2024
+eia930_daily_total_interchange,eia930:AVRN,total_interchange_mwh_winter,2024-12-01T00:00:00Z,1726589.0,"AVRN: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",AVRN 2024
+eia930_daily_total_interchange,eia930:AZPS,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-2646939.0,"Arizona Public Service: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",AZPS 2024
+eia930_daily_total_interchange,eia930:BANC,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-306787.0,"BANC: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",BANC 2024
+eia930_daily_total_interchange,eia930:BPAT,total_interchange_mwh_winter,2024-12-01T00:00:00Z,13677775.0,"BPAT: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",BPAT 2024
+eia930_daily_total_interchange,eia930:CHPD,total_interchange_mwh_winter,2024-12-01T00:00:00Z,1281190.0,"CHPD: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",CHPD 2024
+eia930_daily_total_interchange,eia930:CISO,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-10853071.0,"the California ISO: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",CISO 2024
+eia930_daily_total_interchange,eia930:CPLE,total_interchange_mwh_winter,2024-12-01T00:00:00Z,57320.0,"Duke Energy Progress East: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",CPLE 2024
+eia930_daily_total_interchange,eia930:CPLW,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-275948.0,"Duke Energy Progress West: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",CPLW 2024
+eia930_daily_total_interchange,eia930:DEAA,total_interchange_mwh_winter,2024-12-01T00:00:00Z,991872.0,"DEAA: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",DEAA 2024
+eia930_daily_total_interchange,eia930:DOPD,total_interchange_mwh_winter,2024-12-01T00:00:00Z,204908.0,"DOPD: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",DOPD 2024
+eia930_daily_total_interchange,eia930:DUK,total_interchange_mwh_winter,2024-12-01T00:00:00Z,810588.0,"Duke Energy Carolinas: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",DUK 2024
+eia930_daily_total_interchange,eia930:EPE,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-513187.0,"EPE: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",EPE 2024
+eia930_daily_total_interchange,eia930:ERCO,total_interchange_mwh_winter,2024-12-01T00:00:00Z,1424.0,"ERCOT: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",ERCO 2024
+eia930_daily_total_interchange,eia930:FMPP,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-80520.0,"the Florida Municipal Power Pool: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",FMPP 2024
+eia930_daily_total_interchange,eia930:FPC,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-2716472.0,"Duke Energy Florida: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",FPC 2024
+eia930_daily_total_interchange,eia930:FPL,total_interchange_mwh_winter,2024-12-01T00:00:00Z,839962.0,"Florida Power and Light: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",FPL 2024
+eia930_daily_total_interchange,eia930:GCPD,total_interchange_mwh_winter,2024-12-01T00:00:00Z,570536.0,"GCPD: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",GCPD 2024
+eia930_daily_total_interchange,eia930:GRID,total_interchange_mwh_winter,2024-12-01T00:00:00Z,5516307.0,"GRID: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",GRID 2024
+eia930_daily_total_interchange,eia930:GWA,total_interchange_mwh_winter,2024-12-01T00:00:00Z,130742.0,"GWA: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",GWA 2024
+eia930_daily_total_interchange,eia930:HGMA,total_interchange_mwh_winter,2024-12-01T00:00:00Z,637154.0,"HGMA: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",HGMA 2024
+eia930_daily_total_interchange,eia930:IPCO,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-1020795.0,"Idaho Power: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",IPCO 2024
+eia930_daily_total_interchange,eia930:LDWP,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-896167.0,"the Los Angeles Department of Water and Power: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",LDWP 2024
+eia930_daily_total_interchange,eia930:LGEE,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-950094.0,"LGEE: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",LGEE 2024
+eia930_daily_total_interchange,eia930:MISO,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-1902216.0,"MISO: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",MISO 2024
+eia930_daily_total_interchange,eia930:NEVP,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-382236.0,"NV Energy: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",NEVP 2024
+eia930_daily_total_interchange,eia930:NWMT,total_interchange_mwh_winter,2024-12-01T00:00:00Z,2258484.0,"NWMT: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",NWMT 2024
+eia930_daily_total_interchange,eia930:NYIS,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-5761106.0,"the New York ISO: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",NYIS 2024
+eia930_daily_total_interchange,eia930:PACE,total_interchange_mwh_winter,2024-12-01T00:00:00Z,2481284.0,"PACE: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",PACE 2024
+eia930_daily_total_interchange,eia930:PACW,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-4917732.0,"PacifiCorp West: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",PACW 2024
+eia930_daily_total_interchange,eia930:PGE,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-3988123.0,"Portland General Electric: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",PGE 2024
+eia930_daily_total_interchange,eia930:PJM,total_interchange_mwh_winter,2024-12-01T00:00:00Z,7946087.0,"PJM: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",PJM 2024
+eia930_daily_total_interchange,eia930:PNM,total_interchange_mwh_winter,2024-12-01T00:00:00Z,137946.0,"PNM: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",PNM 2024
+eia930_daily_total_interchange,eia930:PSCO,total_interchange_mwh_winter,2024-12-01T00:00:00Z,594167.0,"Public Service Company of Colorado: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",PSCO 2024
+eia930_daily_total_interchange,eia930:PSEI,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-5556280.0,"Puget Sound Energy: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",PSEI 2024
+eia930_daily_total_interchange,eia930:SC,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-1864783.0,"SC: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",SC 2024
+eia930_daily_total_interchange,eia930:SCEG,total_interchange_mwh_winter,2024-12-01T00:00:00Z,235963.0,"SCEG: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",SCEG 2024
+eia930_daily_total_interchange,eia930:SCL,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-1784298.0,"Seattle City Light: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",SCL 2024
+eia930_daily_total_interchange,eia930:SEC,total_interchange_mwh_winter,2024-12-01T00:00:00Z,3028133.0,"SEC: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",SEC 2024
+eia930_daily_total_interchange,eia930:SEPA,total_interchange_mwh_winter,2024-12-01T00:00:00Z,274236.0,"SEPA: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",SEPA 2024
+eia930_daily_total_interchange,eia930:SOCO,total_interchange_mwh_winter,2024-12-01T00:00:00Z,2219400.0,"Southern Company: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",SOCO 2024
+eia930_daily_total_interchange,eia930:SPA,total_interchange_mwh_winter,2024-12-01T00:00:00Z,932514.0,"SPA: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",SPA 2024
+eia930_daily_total_interchange,eia930:TAL,total_interchange_mwh_winter,2024-12-01T00:00:00Z,85232.0,"TAL: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",TAL 2024
+eia930_daily_total_interchange,eia930:TEC,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-50861.0,"TEC: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",TEC 2024
+eia930_daily_total_interchange,eia930:TEPC,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-308371.0,"TEPC: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",TEPC 2024
+eia930_daily_total_interchange,eia930:TIDC,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-86538.0,"TIDC: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",TIDC 2024
+eia930_daily_total_interchange,eia930:TPWR,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-695209.0,"Tacoma Power: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",TPWR 2024
+eia930_daily_total_interchange,eia930:TVA,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-2351952.0,"the Tennessee Valley Authority: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",TVA 2024
+eia930_daily_total_interchange,eia930:WACM,total_interchange_mwh_winter,2024-12-01T00:00:00Z,136414.0,"WACM: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",WACM 2024
+eia930_daily_total_interchange,eia930:WAUW,total_interchange_mwh_winter,2024-12-01T00:00:00Z,-78870.0,"WAPA's Upper Great Plains West region: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",WAUW 2024
+eia930_daily_total_interchange,eia930:WWA,total_interchange_mwh_winter,2024-12-01T00:00:00Z,173116.0,"WWA: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",WWA 2024
+eia930_daily_total_interchange,eia930:YAD,total_interchange_mwh_winter,2024-12-01T00:00:00Z,217906.0,"YAD: net flow to its neighbours, winter 2024 to 2025 (MWh, + sent)",YAD 2024
+eia930_daily_total_interchange,eia930:AECI,total_interchange_mwh_winter,2025-12-01T00:00:00Z,879887.0,"AECI: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",AECI 2025
+eia930_daily_total_interchange,eia930:AVA,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-1100364.0,"Avista: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",AVA 2025
+eia930_daily_total_interchange,eia930:AVRN,total_interchange_mwh_winter,2025-12-01T00:00:00Z,1745493.0,"AVRN: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",AVRN 2025
+eia930_daily_total_interchange,eia930:AZPS,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-3283813.0,"Arizona Public Service: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",AZPS 2025
+eia930_daily_total_interchange,eia930:CHPD,total_interchange_mwh_winter,2025-12-01T00:00:00Z,2186135.0,"CHPD: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",CHPD 2025
+eia930_daily_total_interchange,eia930:CISO,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-14459644.0,"the California ISO: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",CISO 2025
+eia930_daily_total_interchange,eia930:CPLE,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-67013.0,"Duke Energy Progress East: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",CPLE 2025
+eia930_daily_total_interchange,eia930:CPLW,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-235822.0,"Duke Energy Progress West: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",CPLW 2025
+eia930_daily_total_interchange,eia930:DOPD,total_interchange_mwh_winter,2025-12-01T00:00:00Z,583244.0,"DOPD: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",DOPD 2025
+eia930_daily_total_interchange,eia930:DUK,total_interchange_mwh_winter,2025-12-01T00:00:00Z,442998.0,"Duke Energy Carolinas: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",DUK 2025
+eia930_daily_total_interchange,eia930:FMPP,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-142455.0,"the Florida Municipal Power Pool: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",FMPP 2025
+eia930_daily_total_interchange,eia930:FPC,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-2848302.0,"Duke Energy Florida: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",FPC 2025
+eia930_daily_total_interchange,eia930:FPL,total_interchange_mwh_winter,2025-12-01T00:00:00Z,1252513.0,"Florida Power and Light: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",FPL 2025
+eia930_daily_total_interchange,eia930:GCPD,total_interchange_mwh_winter,2025-12-01T00:00:00Z,1652882.0,"GCPD: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",GCPD 2025
+eia930_daily_total_interchange,eia930:GRID,total_interchange_mwh_winter,2025-12-01T00:00:00Z,3913740.0,"GRID: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",GRID 2025
+eia930_daily_total_interchange,eia930:GWA,total_interchange_mwh_winter,2025-12-01T00:00:00Z,274126.0,"GWA: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",GWA 2025
+eia930_daily_total_interchange,eia930:IPCO,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-995013.0,"Idaho Power: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",IPCO 2025
+eia930_daily_total_interchange,eia930:ISNE,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-3284707.0,"ISO New England: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",ISNE 2025
+eia930_daily_total_interchange,eia930:JEA,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-1092389.0,"JEA: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",JEA 2025
+eia930_daily_total_interchange,eia930:LDWP,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-1743634.0,"the Los Angeles Department of Water and Power: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",LDWP 2025
+eia930_daily_total_interchange,eia930:MISO,total_interchange_mwh_winter,2025-12-01T00:00:00Z,78127.0,"MISO: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",MISO 2025
+eia930_daily_total_interchange,eia930:NEVP,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-422251.0,"NV Energy: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",NEVP 2025
+eia930_daily_total_interchange,eia930:NWMT,total_interchange_mwh_winter,2025-12-01T00:00:00Z,1831822.0,"NWMT: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",NWMT 2025
+eia930_daily_total_interchange,eia930:NYIS,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-4667376.0,"the New York ISO: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",NYIS 2025
+eia930_daily_total_interchange,eia930:PACE,total_interchange_mwh_winter,2025-12-01T00:00:00Z,2407344.0,"PACE: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",PACE 2025
+eia930_daily_total_interchange,eia930:PACW,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-3154520.0,"PacifiCorp West: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",PACW 2025
+eia930_daily_total_interchange,eia930:PGE,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-4309414.0,"Portland General Electric: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",PGE 2025
+eia930_daily_total_interchange,eia930:PJM,total_interchange_mwh_winter,2025-12-01T00:00:00Z,2988600.0,"PJM: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",PJM 2025
+eia930_daily_total_interchange,eia930:PNM,total_interchange_mwh_winter,2025-12-01T00:00:00Z,764710.0,"PNM: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",PNM 2025
+eia930_daily_total_interchange,eia930:PSCO,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-381663.0,"Public Service Company of Colorado: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",PSCO 2025
+eia930_daily_total_interchange,eia930:PSEI,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-6099873.0,"Puget Sound Energy: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",PSEI 2025
+eia930_daily_total_interchange,eia930:SCL,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-502369.0,"Seattle City Light: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",SCL 2025
+eia930_daily_total_interchange,eia930:SEC,total_interchange_mwh_winter,2025-12-01T00:00:00Z,2893155.0,"SEC: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",SEC 2025
+eia930_daily_total_interchange,eia930:SEPA,total_interchange_mwh_winter,2025-12-01T00:00:00Z,198358.0,"SEPA: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",SEPA 2025
+eia930_daily_total_interchange,eia930:SIKE,total_interchange_mwh_winter,2025-12-01T00:00:00Z,21481.0,"SIKE: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",SIKE 2025
+eia930_daily_total_interchange,eia930:SOCO,total_interchange_mwh_winter,2025-12-01T00:00:00Z,2946996.0,"Southern Company: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",SOCO 2025
+eia930_daily_total_interchange,eia930:SPA,total_interchange_mwh_winter,2025-12-01T00:00:00Z,569418.0,"SPA: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",SPA 2025
+eia930_daily_total_interchange,eia930:SRP,total_interchange_mwh_winter,2025-12-01T00:00:00Z,6565757.0,"SRP: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",SRP 2025
+eia930_daily_total_interchange,eia930:TAL,total_interchange_mwh_winter,2025-12-01T00:00:00Z,118503.0,"TAL: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",TAL 2025
+eia930_daily_total_interchange,eia930:TEC,total_interchange_mwh_winter,2025-12-01T00:00:00Z,80929.0,"TEC: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",TEC 2025
+eia930_daily_total_interchange,eia930:TPWR,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-360052.0,"Tacoma Power: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",TPWR 2025
+eia930_daily_total_interchange,eia930:TVA,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-1431045.0,"the Tennessee Valley Authority: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",TVA 2025
+eia930_daily_total_interchange,eia930:WALC,total_interchange_mwh_winter,2025-12-01T00:00:00Z,659796.0,"WALC: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",WALC 2025
+eia930_daily_total_interchange,eia930:WAUW,total_interchange_mwh_winter,2025-12-01T00:00:00Z,-125592.0,"WAPA's Upper Great Plains West region: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",WAUW 2025
+eia930_daily_total_interchange,eia930:YAD,total_interchange_mwh_winter,2025-12-01T00:00:00Z,130058.0,"YAD: net flow to its neighbours, winter 2025 to 2026 (MWh, + sent)",YAD 2025

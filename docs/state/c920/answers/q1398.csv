@@ -1,0 +1,158 @@
+# Chain 920, q1398: In how many states did at least one coal generator retire in 2025, against 2015?
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:55:27Z
+# Careful: EIA-860M's retired generators (August 2026's list, every retirement EIA keeps): generators burning coal (bituminous, subbituminous, lignite, refined, waste, anthracite and synthetic coal) by state and the year of the retirement date.
+# eia860m_retired_generators_all: Retrieved: 20261006T095425Z (UTC) by warehouse/connectors/eia860m_retired_all.py
+# eia860m_retired_generators_all: Source: eia:860m:retired EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Retired, Retired_PR (Inventory of Retired Generators as of August 2026; Inventory of Retired Generators as of August 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx
+# eia860m_retired_generators_all: File holds 7334 rows, one snapshot; the previous file held 7334 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia860m_retired_generators_all,eia860m:state:AK,coal_mw_retired,2022-01-01T00:00:00Z,5.0,Alaska: coal generators retired in 2022 (MW),AK 2022
+eia860m_retired_generators_all,eia860m:state:AL,coal_mw_retired,2015-01-01T00:00:00Z,1647.0,Alabama: coal generators retired in 2015 (MW),AL 2015
+eia860m_retired_generators_all,eia860m:state:AL,coal_mw_retired,2016-01-01T00:00:00Z,1350.0,Alabama: coal generators retired in 2016 (MW),AL 2016
+eia860m_retired_generators_all,eia860m:state:AL,coal_mw_retired,2019-01-01T00:00:00Z,1166.6999999999998,Alabama: coal generators retired in 2019 (MW),AL 2019
+eia860m_retired_generators_all,eia860m:state:AL,coal_mw_retired,2020-01-01T00:00:00Z,538.0,Alabama: coal generators retired in 2020 (MW),AL 2020
+eia860m_retired_generators_all,eia860m:state:AZ,coal_mw_retired,2015-01-01T00:00:00Z,288.9,Arizona: coal generators retired in 2015 (MW),AZ 2015
+eia860m_retired_generators_all,eia860m:state:AZ,coal_mw_retired,2019-01-01T00:00:00Z,2409.3,Arizona: coal generators retired in 2019 (MW),AZ 2019
+eia860m_retired_generators_all,eia860m:state:AZ,coal_mw_retired,2020-01-01T00:00:00Z,414.0,Arizona: coal generators retired in 2020 (MW),AZ 2020
+eia860m_retired_generators_all,eia860m:state:AZ,coal_mw_retired,2025-01-01T00:00:00Z,425.9,Arizona: coal generators retired in 2025 (MW),AZ 2025
+eia860m_retired_generators_all,eia860m:state:CA,coal_mw_retired,2015-01-01T00:00:00Z,30.0,California: coal generators retired in 2015 (MW),CA 2015
+eia860m_retired_generators_all,eia860m:state:CO,coal_mw_retired,2015-01-01T00:00:00Z,170.5,Colorado: coal generators retired in 2015 (MW),CO 2015
+eia860m_retired_generators_all,eia860m:state:CO,coal_mw_retired,2016-01-01T00:00:00Z,50.0,Colorado: coal generators retired in 2016 (MW),CO 2016
+eia860m_retired_generators_all,eia860m:state:CO,coal_mw_retired,2017-01-01T00:00:00Z,195.39999999999998,Colorado: coal generators retired in 2017 (MW),CO 2017
+eia860m_retired_generators_all,eia860m:state:CO,coal_mw_retired,2019-01-01T00:00:00Z,113.8,Colorado: coal generators retired in 2019 (MW),CO 2019
+eia860m_retired_generators_all,eia860m:state:CO,coal_mw_retired,2022-01-01T00:00:00Z,457.5,Colorado: coal generators retired in 2022 (MW),CO 2022
+eia860m_retired_generators_all,eia860m:state:CT,coal_mw_retired,2021-01-01T00:00:00Z,400.0,Connecticut: coal generators retired in 2021 (MW),CT 2021
+eia860m_retired_generators_all,eia860m:state:DE,coal_mw_retired,2025-01-01T00:00:00Z,445.5,Delaware: coal generators retired in 2025 (MW),DE 2025
+eia860m_retired_generators_all,eia860m:state:FL,coal_mw_retired,2015-01-01T00:00:00Z,98.0,Florida: coal generators retired in 2015 (MW),FL 2015
+eia860m_retired_generators_all,eia860m:state:FL,coal_mw_retired,2016-01-01T00:00:00Z,631.6,Florida: coal generators retired in 2016 (MW),FL 2016
+eia860m_retired_generators_all,eia860m:state:FL,coal_mw_retired,2018-01-01T00:00:00Z,2322.3,Florida: coal generators retired in 2018 (MW),FL 2018
+eia860m_retired_generators_all,eia860m:state:FL,coal_mw_retired,2020-01-01T00:00:00Z,395.4,Florida: coal generators retired in 2020 (MW),FL 2020
+eia860m_retired_generators_all,eia860m:state:FL,coal_mw_retired,2021-01-01T00:00:00Z,809.3,Florida: coal generators retired in 2021 (MW),FL 2021
+eia860m_retired_generators_all,eia860m:state:FL,coal_mw_retired,2024-01-01T00:00:00Z,714.6,Florida: coal generators retired in 2024 (MW),FL 2024
+eia860m_retired_generators_all,eia860m:state:GA,coal_mw_retired,2015-01-01T00:00:00Z,2281.0,Georgia: coal generators retired in 2015 (MW),GA 2015
+eia860m_retired_generators_all,eia860m:state:GA,coal_mw_retired,2016-01-01T00:00:00Z,163.2,Georgia: coal generators retired in 2016 (MW),GA 2016
+eia860m_retired_generators_all,eia860m:state:GA,coal_mw_retired,2019-01-01T00:00:00Z,1130.6,Georgia: coal generators retired in 2019 (MW),GA 2019
+eia860m_retired_generators_all,eia860m:state:GA,coal_mw_retired,2022-01-01T00:00:00Z,2795.0,Georgia: coal generators retired in 2022 (MW),GA 2022
+eia860m_retired_generators_all,eia860m:state:HI,coal_mw_retired,2022-01-01T00:00:00Z,203.0,Hawaii: coal generators retired in 2022 (MW),HI 2022
+eia860m_retired_generators_all,eia860m:state:IA,coal_mw_retired,2015-01-01T00:00:00Z,130.6,Iowa: coal generators retired in 2015 (MW),IA 2015
+eia860m_retired_generators_all,eia860m:state:IA,coal_mw_retired,2016-01-01T00:00:00Z,496.2,Iowa: coal generators retired in 2016 (MW),IA 2016
+eia860m_retired_generators_all,eia860m:state:IA,coal_mw_retired,2023-01-01T00:00:00Z,274.5,Iowa: coal generators retired in 2023 (MW),IA 2023
+eia860m_retired_generators_all,eia860m:state:IA,coal_mw_retired,2024-01-01T00:00:00Z,18.0,Iowa: coal generators retired in 2024 (MW),IA 2024
+eia860m_retired_generators_all,eia860m:state:IA,coal_mw_retired,2025-01-01T00:00:00Z,14.6,Iowa: coal generators retired in 2025 (MW),IA 2025
+eia860m_retired_generators_all,eia860m:state:IL,coal_mw_retired,2015-01-01T00:00:00Z,438.59999999999997,Illinois: coal generators retired in 2015 (MW),IL 2015
+eia860m_retired_generators_all,eia860m:state:IL,coal_mw_retired,2016-01-01T00:00:00Z,1117.5,Illinois: coal generators retired in 2016 (MW),IL 2016
+eia860m_retired_generators_all,eia860m:state:IL,coal_mw_retired,2019-01-01T00:00:00Z,2240.7,Illinois: coal generators retired in 2019 (MW),IL 2019
+eia860m_retired_generators_all,eia860m:state:IL,coal_mw_retired,2020-01-01T00:00:00Z,987.9,Illinois: coal generators retired in 2020 (MW),IL 2020
+eia860m_retired_generators_all,eia860m:state:IL,coal_mw_retired,2022-01-01T00:00:00Z,3024.2,Illinois: coal generators retired in 2022 (MW),IL 2022
+eia860m_retired_generators_all,eia860m:state:IL,coal_mw_retired,2024-01-01T00:00:00Z,207.3,Illinois: coal generators retired in 2024 (MW),IL 2024
+eia860m_retired_generators_all,eia860m:state:IN,coal_mw_retired,2015-01-01T00:00:00Z,1367.8,Indiana: coal generators retired in 2015 (MW),IN 2015
+eia860m_retired_generators_all,eia860m:state:IN,coal_mw_retired,2016-01-01T00:00:00Z,1219.3,Indiana: coal generators retired in 2016 (MW),IN 2016
+eia860m_retired_generators_all,eia860m:state:IN,coal_mw_retired,2017-01-01T00:00:00Z,5.5,Indiana: coal generators retired in 2017 (MW),IN 2017
+eia860m_retired_generators_all,eia860m:state:IN,coal_mw_retired,2018-01-01T00:00:00Z,603.5,Indiana: coal generators retired in 2018 (MW),IN 2018
+eia860m_retired_generators_all,eia860m:state:IN,coal_mw_retired,2021-01-01T00:00:00Z,1690.6,Indiana: coal generators retired in 2021 (MW),IN 2021
+eia860m_retired_generators_all,eia860m:state:IN,coal_mw_retired,2023-01-01T00:00:00Z,1065.1999999999998,Indiana: coal generators retired in 2023 (MW),IN 2023
+eia860m_retired_generators_all,eia860m:state:KS,coal_mw_retired,2015-01-01T00:00:00Z,199.0,Kansas: coal generators retired in 2015 (MW),KS 2015
+eia860m_retired_generators_all,eia860m:state:KS,coal_mw_retired,2018-01-01T00:00:00Z,82.0,Kansas: coal generators retired in 2018 (MW),KS 2018
+eia860m_retired_generators_all,eia860m:state:KY,coal_mw_retired,2015-01-01T00:00:00Z,1703.5,Kentucky: coal generators retired in 2015 (MW),KY 2015
+eia860m_retired_generators_all,eia860m:state:KY,coal_mw_retired,2016-01-01T00:00:00Z,162.0,Kentucky: coal generators retired in 2016 (MW),KY 2016
+eia860m_retired_generators_all,eia860m:state:KY,coal_mw_retired,2017-01-01T00:00:00Z,1408.0,Kentucky: coal generators retired in 2017 (MW),KY 2017
+eia860m_retired_generators_all,eia860m:state:KY,coal_mw_retired,2019-01-01T00:00:00Z,698.1,Kentucky: coal generators retired in 2019 (MW),KY 2019
+eia860m_retired_generators_all,eia860m:state:KY,coal_mw_retired,2020-01-01T00:00:00Z,2293.5,Kentucky: coal generators retired in 2020 (MW),KY 2020
+eia860m_retired_generators_all,eia860m:state:KY,coal_mw_retired,2024-01-01T00:00:00Z,355.5,Kentucky: coal generators retired in 2024 (MW),KY 2024
+eia860m_retired_generators_all,eia860m:state:LA,coal_mw_retired,2021-01-01T00:00:00Z,720.7,Louisiana: coal generators retired in 2021 (MW),LA 2021
+eia860m_retired_generators_all,eia860m:state:MA,coal_mw_retired,2017-01-01T00:00:00Z,1124.6,Massachusetts: coal generators retired in 2017 (MW),MA 2017
+eia860m_retired_generators_all,eia860m:state:MD,coal_mw_retired,2018-01-01T00:00:00Z,399.8,Maryland: coal generators retired in 2018 (MW),MD 2018
+eia860m_retired_generators_all,eia860m:state:MD,coal_mw_retired,2019-01-01T00:00:00Z,65.0,Maryland: coal generators retired in 2019 (MW),MD 2019
+eia860m_retired_generators_all,eia860m:state:MD,coal_mw_retired,2020-01-01T00:00:00Z,724.0,Maryland: coal generators retired in 2020 (MW),MD 2020
+eia860m_retired_generators_all,eia860m:state:MD,coal_mw_retired,2021-01-01T00:00:00Z,728.0,Maryland: coal generators retired in 2021 (MW),MD 2021
+eia860m_retired_generators_all,eia860m:state:MD,coal_mw_retired,2022-01-01T00:00:00Z,1252.0,Maryland: coal generators retired in 2022 (MW),MD 2022
+eia860m_retired_generators_all,eia860m:state:MD,coal_mw_retired,2024-01-01T00:00:00Z,229.0,Maryland: coal generators retired in 2024 (MW),MD 2024
+eia860m_retired_generators_all,eia860m:state:MI,coal_mw_retired,2015-01-01T00:00:00Z,211.0,Michigan: coal generators retired in 2015 (MW),MI 2015
+eia860m_retired_generators_all,eia860m:state:MI,coal_mw_retired,2016-01-01T00:00:00Z,1472.6,Michigan: coal generators retired in 2016 (MW),MI 2016
+eia860m_retired_generators_all,eia860m:state:MI,coal_mw_retired,2017-01-01T00:00:00Z,220.0,Michigan: coal generators retired in 2017 (MW),MI 2017
+eia860m_retired_generators_all,eia860m:state:MI,coal_mw_retired,2019-01-01T00:00:00Z,696.2,Michigan: coal generators retired in 2019 (MW),MI 2019
+eia860m_retired_generators_all,eia860m:state:MI,coal_mw_retired,2020-01-01T00:00:00Z,240.0,Michigan: coal generators retired in 2020 (MW),MI 2020
+eia860m_retired_generators_all,eia860m:state:MI,coal_mw_retired,2021-01-01T00:00:00Z,438.1,Michigan: coal generators retired in 2021 (MW),MI 2021
+eia860m_retired_generators_all,eia860m:state:MI,coal_mw_retired,2022-01-01T00:00:00Z,1899.8,Michigan: coal generators retired in 2022 (MW),MI 2022
+eia860m_retired_generators_all,eia860m:state:MI,coal_mw_retired,2023-01-01T00:00:00Z,544.0,Michigan: coal generators retired in 2023 (MW),MI 2023
+eia860m_retired_generators_all,eia860m:state:MN,coal_mw_retired,2015-01-01T00:00:00Z,459.79999999999995,Minnesota: coal generators retired in 2015 (MW),MN 2015
+eia860m_retired_generators_all,eia860m:state:MN,coal_mw_retired,2018-01-01T00:00:00Z,150.0,Minnesota: coal generators retired in 2018 (MW),MN 2018
+eia860m_retired_generators_all,eia860m:state:MN,coal_mw_retired,2021-01-01T00:00:00Z,129.4,Minnesota: coal generators retired in 2021 (MW),MN 2021
+eia860m_retired_generators_all,eia860m:state:MN,coal_mw_retired,2023-01-01T00:00:00Z,933.3,Minnesota: coal generators retired in 2023 (MW),MN 2023
+eia860m_retired_generators_all,eia860m:state:MO,coal_mw_retired,2015-01-01T00:00:00Z,59.0,Missouri: coal generators retired in 2015 (MW),MO 2015
+eia860m_retired_generators_all,eia860m:state:MO,coal_mw_retired,2016-01-01T00:00:00Z,273.0,Missouri: coal generators retired in 2016 (MW),MO 2016
+eia860m_retired_generators_all,eia860m:state:MO,coal_mw_retired,2017-01-01T00:00:00Z,143.0,Missouri: coal generators retired in 2017 (MW),MO 2017
+eia860m_retired_generators_all,eia860m:state:MO,coal_mw_retired,2018-01-01T00:00:00Z,845.0,Missouri: coal generators retired in 2018 (MW),MO 2018
+eia860m_retired_generators_all,eia860m:state:MO,coal_mw_retired,2019-01-01T00:00:00Z,22.0,Missouri: coal generators retired in 2019 (MW),MO 2019
+eia860m_retired_generators_all,eia860m:state:MO,coal_mw_retired,2020-01-01T00:00:00Z,212.8,Missouri: coal generators retired in 2020 (MW),MO 2020
+eia860m_retired_generators_all,eia860m:state:MO,coal_mw_retired,2022-01-01T00:00:00Z,648.0,Missouri: coal generators retired in 2022 (MW),MO 2022
+eia860m_retired_generators_all,eia860m:state:MO,coal_mw_retired,2024-01-01T00:00:00Z,1242.0,Missouri: coal generators retired in 2024 (MW),MO 2024
+eia860m_retired_generators_all,eia860m:state:MS,coal_mw_retired,2018-01-01T00:00:00Z,400.0,Mississippi: coal generators retired in 2018 (MW),MS 2018
+eia860m_retired_generators_all,eia860m:state:MT,coal_mw_retired,2015-01-01T00:00:00Z,172.8,Montana: coal generators retired in 2015 (MW),MT 2015
+eia860m_retired_generators_all,eia860m:state:MT,coal_mw_retired,2020-01-01T00:00:00Z,716.0,Montana: coal generators retired in 2020 (MW),MT 2020
+eia860m_retired_generators_all,eia860m:state:MT,coal_mw_retired,2021-01-01T00:00:00Z,50.0,Montana: coal generators retired in 2021 (MW),MT 2021
+eia860m_retired_generators_all,eia860m:state:MT,coal_mw_retired,2023-01-01T00:00:00Z,4.0,Montana: coal generators retired in 2023 (MW),MT 2023
+eia860m_retired_generators_all,eia860m:state:NC,coal_mw_retired,2017-01-01T00:00:00Z,240.10000000000002,North Carolina: coal generators retired in 2017 (MW),NC 2017
+eia860m_retired_generators_all,eia860m:state:NC,coal_mw_retired,2018-01-01T00:00:00Z,34.7,North Carolina: coal generators retired in 2018 (MW),NC 2018
+eia860m_retired_generators_all,eia860m:state:NC,coal_mw_retired,2019-01-01T00:00:00Z,114.8,North Carolina: coal generators retired in 2019 (MW),NC 2019
+eia860m_retired_generators_all,eia860m:state:NC,coal_mw_retired,2020-01-01T00:00:00Z,413.6,North Carolina: coal generators retired in 2020 (MW),NC 2020
+eia860m_retired_generators_all,eia860m:state:NC,coal_mw_retired,2021-01-01T00:00:00Z,713.2,North Carolina: coal generators retired in 2021 (MW),NC 2021
+eia860m_retired_generators_all,eia860m:state:NC,coal_mw_retired,2024-01-01T00:00:00Z,435.2,North Carolina: coal generators retired in 2024 (MW),NC 2024
+eia860m_retired_generators_all,eia860m:state:ND,coal_mw_retired,2017-01-01T00:00:00Z,190.2,North Dakota: coal generators retired in 2017 (MW),ND 2017
+eia860m_retired_generators_all,eia860m:state:ND,coal_mw_retired,2022-01-01T00:00:00Z,115.0,North Dakota: coal generators retired in 2022 (MW),ND 2022
+eia860m_retired_generators_all,eia860m:state:NH,coal_mw_retired,2025-01-01T00:00:00Z,100.0,New Hampshire: coal generators retired in 2025 (MW),NH 2025
+eia860m_retired_generators_all,eia860m:state:NJ,coal_mw_retired,2017-01-01T00:00:00Z,652.8,New Jersey: coal generators retired in 2017 (MW),NJ 2017
+eia860m_retired_generators_all,eia860m:state:NJ,coal_mw_retired,2019-01-01T00:00:00Z,163.2,New Jersey: coal generators retired in 2019 (MW),NJ 2019
+eia860m_retired_generators_all,eia860m:state:NJ,coal_mw_retired,2022-01-01T00:00:00Z,527.3,New Jersey: coal generators retired in 2022 (MW),NJ 2022
+eia860m_retired_generators_all,eia860m:state:NM,coal_mw_retired,2017-01-01T00:00:00Z,924.0,New Mexico: coal generators retired in 2017 (MW),NM 2017
+eia860m_retired_generators_all,eia860m:state:NM,coal_mw_retired,2020-01-01T00:00:00Z,257.0,New Mexico: coal generators retired in 2020 (MW),NM 2020
+eia860m_retired_generators_all,eia860m:state:NM,coal_mw_retired,2022-01-01T00:00:00Z,924.0,New Mexico: coal generators retired in 2022 (MW),NM 2022
+eia860m_retired_generators_all,eia860m:state:NV,coal_mw_retired,2017-01-01T00:00:00Z,294.8,Nevada: coal generators retired in 2017 (MW),NV 2017
+eia860m_retired_generators_all,eia860m:state:NY,coal_mw_retired,2016-01-01T00:00:00Z,400.0,New York: coal generators retired in 2016 (MW),NY 2016
+eia860m_retired_generators_all,eia860m:state:NY,coal_mw_retired,2019-01-01T00:00:00Z,418.5,New York: coal generators retired in 2019 (MW),NY 2019
+eia860m_retired_generators_all,eia860m:state:NY,coal_mw_retired,2020-01-01T00:00:00Z,655.1,New York: coal generators retired in 2020 (MW),NY 2020
+eia860m_retired_generators_all,eia860m:state:NY,coal_mw_retired,2022-01-01T00:00:00Z,531.2,New York: coal generators retired in 2022 (MW),NY 2022
+eia860m_retired_generators_all,eia860m:state:OH,coal_mw_retired,2015-01-01T00:00:00Z,3026.3,Ohio: coal generators retired in 2015 (MW),OH 2015
+eia860m_retired_generators_all,eia860m:state:OH,coal_mw_retired,2016-01-01T00:00:00Z,86.0,Ohio: coal generators retired in 2016 (MW),OH 2016
+eia860m_retired_generators_all,eia860m:state:OH,coal_mw_retired,2017-01-01T00:00:00Z,610.2,Ohio: coal generators retired in 2017 (MW),OH 2017
+eia860m_retired_generators_all,eia860m:state:OH,coal_mw_retired,2018-01-01T00:00:00Z,2491.2000000000003,Ohio: coal generators retired in 2018 (MW),OH 2018
+eia860m_retired_generators_all,eia860m:state:OH,coal_mw_retired,2019-01-01T00:00:00Z,895.3,Ohio: coal generators retired in 2019 (MW),OH 2019
+eia860m_retired_generators_all,eia860m:state:OH,coal_mw_retired,2020-01-01T00:00:00Z,1603.1,Ohio: coal generators retired in 2020 (MW),OH 2020
+eia860m_retired_generators_all,eia860m:state:OH,coal_mw_retired,2022-01-01T00:00:00Z,2105.6,Ohio: coal generators retired in 2022 (MW),OH 2022
+eia860m_retired_generators_all,eia860m:state:OH,coal_mw_retired,2023-01-01T00:00:00Z,1694.0,Ohio: coal generators retired in 2023 (MW),OH 2023
+eia860m_retired_generators_all,eia860m:state:OK,coal_mw_retired,2016-01-01T00:00:00Z,473.0,Oklahoma: coal generators retired in 2016 (MW),OK 2016
+eia860m_retired_generators_all,eia860m:state:OK,coal_mw_retired,2020-01-01T00:00:00Z,540.0,Oklahoma: coal generators retired in 2020 (MW),OK 2020
+eia860m_retired_generators_all,eia860m:state:OR,coal_mw_retired,2020-01-01T00:00:00Z,642.2,Oregon: coal generators retired in 2020 (MW),OR 2020
+eia860m_retired_generators_all,eia860m:state:PA,coal_mw_retired,2015-01-01T00:00:00Z,159.0,Pennsylvania: coal generators retired in 2015 (MW),PA 2015
+eia860m_retired_generators_all,eia860m:state:PA,coal_mw_retired,2016-01-01T00:00:00Z,17.5,Pennsylvania: coal generators retired in 2016 (MW),PA 2016
+eia860m_retired_generators_all,eia860m:state:PA,coal_mw_retired,2018-01-01T00:00:00Z,59.0,Pennsylvania: coal generators retired in 2018 (MW),PA 2018
+eia860m_retired_generators_all,eia860m:state:PA,coal_mw_retired,2019-01-01T00:00:00Z,2856.3,Pennsylvania: coal generators retired in 2019 (MW),PA 2019
+eia860m_retired_generators_all,eia860m:state:PA,coal_mw_retired,2020-01-01T00:00:00Z,48.0,Pennsylvania: coal generators retired in 2020 (MW),PA 2020
+eia860m_retired_generators_all,eia860m:state:PA,coal_mw_retired,2022-01-01T00:00:00Z,637.0,Pennsylvania: coal generators retired in 2022 (MW),PA 2022
+eia860m_retired_generators_all,eia860m:state:PA,coal_mw_retired,2023-01-01T00:00:00Z,1352.0,Pennsylvania: coal generators retired in 2023 (MW),PA 2023
+eia860m_retired_generators_all,eia860m:state:PA,coal_mw_retired,2024-01-01T00:00:00Z,660.0,Pennsylvania: coal generators retired in 2024 (MW),PA 2024
+eia860m_retired_generators_all,eia860m:state:TN,coal_mw_retired,2015-01-01T00:00:00Z,1010.2,Tennessee: coal generators retired in 2015 (MW),TN 2015
+eia860m_retired_generators_all,eia860m:state:TN,coal_mw_retired,2017-01-01T00:00:00Z,500.0,Tennessee: coal generators retired in 2017 (MW),TN 2017
+eia860m_retired_generators_all,eia860m:state:TN,coal_mw_retired,2018-01-01T00:00:00Z,990.0,Tennessee: coal generators retired in 2018 (MW),TN 2018
+eia860m_retired_generators_all,eia860m:state:TN,coal_mw_retired,2023-01-01T00:00:00Z,950.0,Tennessee: coal generators retired in 2023 (MW),TN 2023
+eia860m_retired_generators_all,eia860m:state:TX,coal_mw_retired,2016-01-01T00:00:00Z,558.0,Texas: coal generators retired in 2016 (MW),TX 2016
+eia860m_retired_generators_all,eia860m:state:TX,coal_mw_retired,2018-01-01T00:00:00Z,4418.9,Texas: coal generators retired in 2018 (MW),TX 2018
+eia860m_retired_generators_all,eia860m:state:TX,coal_mw_retired,2019-01-01T00:00:00Z,453.5,Texas: coal generators retired in 2019 (MW),TX 2019
+eia860m_retired_generators_all,eia860m:state:TX,coal_mw_retired,2020-01-01T00:00:00Z,720.0,Texas: coal generators retired in 2020 (MW),TX 2020
+eia860m_retired_generators_all,eia860m:state:TX,coal_mw_retired,2023-01-01T00:00:00Z,1653.0,Texas: coal generators retired in 2023 (MW),TX 2023
+eia860m_retired_generators_all,eia860m:state:UT,coal_mw_retired,2015-01-01T00:00:00Z,188.6,Utah: coal generators retired in 2015 (MW),UT 2015
+eia860m_retired_generators_all,eia860m:state:UT,coal_mw_retired,2016-01-01T00:00:00Z,100.0,Utah: coal generators retired in 2016 (MW),UT 2016
+eia860m_retired_generators_all,eia860m:state:UT,coal_mw_retired,2019-01-01T00:00:00Z,82.0,Utah: coal generators retired in 2019 (MW),UT 2019
+eia860m_retired_generators_all,eia860m:state:UT,coal_mw_retired,2025-01-01T00:00:00Z,1640.0,Utah: coal generators retired in 2025 (MW),UT 2025
+eia860m_retired_generators_all,eia860m:state:VA,coal_mw_retired,2015-01-01T00:00:00Z,1224.5,Virginia: coal generators retired in 2015 (MW),VA 2015
+eia860m_retired_generators_all,eia860m:state:VA,coal_mw_retired,2016-01-01T00:00:00Z,114.8,Virginia: coal generators retired in 2016 (MW),VA 2016
+eia860m_retired_generators_all,eia860m:state:VA,coal_mw_retired,2019-01-01T00:00:00Z,929.6,Virginia: coal generators retired in 2019 (MW),VA 2019
+eia860m_retired_generators_all,eia860m:state:VA,coal_mw_retired,2021-01-01T00:00:00Z,373.1,Virginia: coal generators retired in 2021 (MW),VA 2021
+eia860m_retired_generators_all,eia860m:state:VA,coal_mw_retired,2023-01-01T00:00:00Z,1052.9,Virginia: coal generators retired in 2023 (MW),VA 2023
+eia860m_retired_generators_all,eia860m:state:WA,coal_mw_retired,2020-01-01T00:00:00Z,729.9,Washington: coal generators retired in 2020 (MW),WA 2020
+eia860m_retired_generators_all,eia860m:state:WI,coal_mw_retired,2015-01-01T00:00:00Z,475.2,Wisconsin: coal generators retired in 2015 (MW),WI 2015
+eia860m_retired_generators_all,eia860m:state:WI,coal_mw_retired,2016-01-01T00:00:00Z,11.0,Wisconsin: coal generators retired in 2016 (MW),WI 2016
+eia860m_retired_generators_all,eia860m:state:WI,coal_mw_retired,2018-01-01T00:00:00Z,1815.4,Wisconsin: coal generators retired in 2018 (MW),WI 2018
+eia860m_retired_generators_all,eia860m:state:WI,coal_mw_retired,2021-01-01T00:00:00Z,345.6,Wisconsin: coal generators retired in 2021 (MW),WI 2021
+eia860m_retired_generators_all,eia860m:state:WI,coal_mw_retired,2024-01-01T00:00:00Z,598.4,Wisconsin: coal generators retired in 2024 (MW),WI 2024
+eia860m_retired_generators_all,eia860m:state:WV,coal_mw_retired,2015-01-01T00:00:00Z,1335.1,West Virginia: coal generators retired in 2015 (MW),WV 2015
+eia860m_retired_generators_all,eia860m:state:WV,coal_mw_retired,2017-01-01T00:00:00Z,439.2,West Virginia: coal generators retired in 2017 (MW),WV 2017

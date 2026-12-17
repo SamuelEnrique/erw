@@ -1,0 +1,61 @@
+# Chain 920, q1390: In how many states did power plants hold less coal at the end of July 2026 than at the end of July 2025?
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:55:27Z
+# Careful: EIA's coal stocks (excluding waste coal) at power plants of the electric power sector by state at the end of July, short tons; states with a stock above zero in July 2025 and a figure in both years.
+# eia_power_fuel_stocks_monthly: Retrieved: 20261023T100529Z (UTC) by warehouse/connectors/eia_power_fuel_stocks.py; 0 requests of 14
+# eia_power_fuel_stocks_monthly: Source: eia:electricity/electric-power-operational-data:stocks U.S. Energy Information Administration, Form EIA-923, electric power operational data (API v2), https://www.eia.gov/electricity/data/browser/
+# eia_power_fuel_stocks_monthly: File holds 48702 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_power_fuel_stocks_monthly,eia_power_stocks:AL:98:COL,stocks,2025-07-01T00:00:00Z,2566540.0,"Alabama: coal held by power plants, end of July 2025 (short tons)",AL 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:AL:98:COL,stocks,2026-07-01T00:00:00Z,2264789.0,"Alabama: coal held by power plants, end of July 2026 (short tons)",AL 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:AR:98:COL,stocks,2025-07-01T00:00:00Z,4453475.0,"Arkansas: coal held by power plants, end of July 2025 (short tons)",AR 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:AR:98:COL,stocks,2026-07-01T00:00:00Z,3993800.0,"Arkansas: coal held by power plants, end of July 2026 (short tons)",AR 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:CO:98:COL,stocks,2025-07-01T00:00:00Z,3690714.0,"Colorado: coal held by power plants, end of July 2025 (short tons)",CO 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:CO:98:COL,stocks,2026-07-01T00:00:00Z,4114454.0,"Colorado: coal held by power plants, end of July 2026 (short tons)",CO 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:FL:98:COL,stocks,2025-07-01T00:00:00Z,1793046.0,"Florida: coal held by power plants, end of July 2025 (short tons)",FL 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:FL:98:COL,stocks,2026-07-01T00:00:00Z,1590317.0,"Florida: coal held by power plants, end of July 2026 (short tons)",FL 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:IA:98:COL,stocks,2025-07-01T00:00:00Z,2982238.0,"Iowa: coal held by power plants, end of July 2025 (short tons)",IA 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:IA:98:COL,stocks,2026-07-01T00:00:00Z,3733455.0,"Iowa: coal held by power plants, end of July 2026 (short tons)",IA 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:IL:98:COL,stocks,2025-07-01T00:00:00Z,5885222.0,"Illinois: coal held by power plants, end of July 2025 (short tons)",IL 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:IL:98:COL,stocks,2026-07-01T00:00:00Z,4853739.0,"Illinois: coal held by power plants, end of July 2026 (short tons)",IL 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:IN:98:COL,stocks,2025-07-01T00:00:00Z,6478031.0,"Indiana: coal held by power plants, end of July 2025 (short tons)",IN 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:IN:98:COL,stocks,2026-07-01T00:00:00Z,6866947.0,"Indiana: coal held by power plants, end of July 2026 (short tons)",IN 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:KS:98:COL,stocks,2025-07-01T00:00:00Z,4743318.0,"Kansas: coal held by power plants, end of July 2025 (short tons)",KS 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:KS:98:COL,stocks,2026-07-01T00:00:00Z,4481661.0,"Kansas: coal held by power plants, end of July 2026 (short tons)",KS 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:KY:98:COL,stocks,2025-07-01T00:00:00Z,4917754.0,"Kentucky: coal held by power plants, end of July 2025 (short tons)",KY 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:KY:98:COL,stocks,2026-07-01T00:00:00Z,5695718.0,"Kentucky: coal held by power plants, end of July 2026 (short tons)",KY 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:LA:98:COL,stocks,2025-07-01T00:00:00Z,3976054.0,"Louisiana: coal held by power plants, end of July 2025 (short tons)",LA 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:LA:98:COL,stocks,2026-07-01T00:00:00Z,3196814.0,"Louisiana: coal held by power plants, end of July 2026 (short tons)",LA 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:MI:98:COL,stocks,2025-07-01T00:00:00Z,2641158.0,"Michigan: coal held by power plants, end of July 2025 (short tons)",MI 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:MI:98:COL,stocks,2026-07-01T00:00:00Z,2780556.0,"Michigan: coal held by power plants, end of July 2026 (short tons)",MI 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:MN:98:COL,stocks,2025-07-01T00:00:00Z,1671334.0,"Minnesota: coal held by power plants, end of July 2025 (short tons)",MN 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:MN:98:COL,stocks,2026-07-01T00:00:00Z,1922912.0,"Minnesota: coal held by power plants, end of July 2026 (short tons)",MN 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:MO:98:COL,stocks,2025-07-01T00:00:00Z,6775923.0,"Missouri: coal held by power plants, end of July 2025 (short tons)",MO 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:MO:98:COL,stocks,2026-07-01T00:00:00Z,7256184.0,"Missouri: coal held by power plants, end of July 2026 (short tons)",MO 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:NC:98:COL,stocks,2025-07-01T00:00:00Z,3690545.0,"North Carolina: coal held by power plants, end of July 2025 (short tons)",NC 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:NC:98:COL,stocks,2026-07-01T00:00:00Z,3546006.0,"North Carolina: coal held by power plants, end of July 2026 (short tons)",NC 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:ND:98:COL,stocks,2025-07-01T00:00:00Z,1193977.0,"North Dakota: coal held by power plants, end of July 2025 (short tons)",ND 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:ND:98:COL,stocks,2026-07-01T00:00:00Z,1163896.0,"North Dakota: coal held by power plants, end of July 2026 (short tons)",ND 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:NE:98:COL,stocks,2025-07-01T00:00:00Z,2788119.0,"Nebraska: coal held by power plants, end of July 2025 (short tons)",NE 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:NE:98:COL,stocks,2026-07-01T00:00:00Z,2654512.0,"Nebraska: coal held by power plants, end of July 2026 (short tons)",NE 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:OH:98:COL,stocks,2025-07-01T00:00:00Z,3319188.0,"Ohio: coal held by power plants, end of July 2025 (short tons)",OH 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:OH:98:COL,stocks,2026-07-01T00:00:00Z,3862141.0,"Ohio: coal held by power plants, end of July 2026 (short tons)",OH 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:OK:98:COL,stocks,2025-07-01T00:00:00Z,3873092.0,"Oklahoma: coal held by power plants, end of July 2025 (short tons)",OK 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:OK:98:COL,stocks,2026-07-01T00:00:00Z,3119621.0,"Oklahoma: coal held by power plants, end of July 2026 (short tons)",OK 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:PA:98:COL,stocks,2025-07-01T00:00:00Z,1677270.0,"Pennsylvania: coal held by power plants, end of July 2025 (short tons)",PA 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:PA:98:COL,stocks,2026-07-01T00:00:00Z,1502760.0,"Pennsylvania: coal held by power plants, end of July 2026 (short tons)",PA 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:SC:98:COL,stocks,2025-07-01T00:00:00Z,1129845.0,"South Carolina: coal held by power plants, end of July 2025 (short tons)",SC 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:SC:98:COL,stocks,2026-07-01T00:00:00Z,1598057.0,"South Carolina: coal held by power plants, end of July 2026 (short tons)",SC 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:TN:98:COL,stocks,2025-07-01T00:00:00Z,1215775.0,"Tennessee: coal held by power plants, end of July 2025 (short tons)",TN 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:TN:98:COL,stocks,2026-07-01T00:00:00Z,1611538.0,"Tennessee: coal held by power plants, end of July 2026 (short tons)",TN 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:TX:98:COL,stocks,2025-07-01T00:00:00Z,10167906.0,"Texas: coal held by power plants, end of July 2025 (short tons)",TX 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:TX:98:COL,stocks,2026-07-01T00:00:00Z,10228435.0,"Texas: coal held by power plants, end of July 2026 (short tons)",TX 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:UT:98:COL,stocks,2025-07-01T00:00:00Z,3900008.0,"Utah: coal held by power plants, end of July 2025 (short tons)",UT 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:UT:98:COL,stocks,2026-07-01T00:00:00Z,3559948.0,"Utah: coal held by power plants, end of July 2026 (short tons)",UT 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:WI:98:COL,stocks,2025-07-01T00:00:00Z,2625563.0,"Wisconsin: coal held by power plants, end of July 2025 (short tons)",WI 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:WI:98:COL,stocks,2026-07-01T00:00:00Z,2519168.0,"Wisconsin: coal held by power plants, end of July 2026 (short tons)",WI 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:WV:98:COL,stocks,2025-07-01T00:00:00Z,5876931.0,"West Virginia: coal held by power plants, end of July 2025 (short tons)",WV 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:WV:98:COL,stocks,2026-07-01T00:00:00Z,5324407.0,"West Virginia: coal held by power plants, end of July 2026 (short tons)",WV 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:WY:98:COL,stocks,2025-07-01T00:00:00Z,4433279.0,"Wyoming: coal held by power plants, end of July 2025 (short tons)",WY 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:WY:98:COL,stocks,2026-07-01T00:00:00Z,4419576.0,"Wyoming: coal held by power plants, end of July 2026 (short tons)",WY 2026
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2025-07-01T00:00:00Z,108887201.0,"the US: coal held by power plants, end of July 2025 (short tons)",US 2025
+eia_power_fuel_stocks_monthly,eia_power_stocks:US:98:COL,stocks,2026-07-01T00:00:00Z,108804763.0,"the US: coal held by power plants, end of July 2026 (short tons)",US 2026
