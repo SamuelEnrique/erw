@@ -869,5 +869,15 @@ class TestMendEightySix(unittest.TestCase):  # session 26023, one grid under two
         self.assertEqual(r["100"]["x_grid"], "PJM")
 
 
+class TestMendEightySeven(unittest.TestCase):  # session 26023, eye read 45 (K58)
+    def test_a_count_of_one_states_customers_gives_the_state(self):  # FirstEnergy's NJ slide of 8 November 2024
+        r, _ = read(find("firstenergy", "4 large load studies >500MW in 2024 estimated at +2,700MW", filed="2024-11-08"))
+        self.assertEqual((r["2,700"]["x_state"], r["2,700"]["x_state_basis"]), ("NJ", "the state whose customers the sentence counts"))
+
+    def test_two_states_customers_give_none(self):  # guard: the WV and MD slide counts both states' customers
+        r, _ = read(find("firstenergy", "22 large load studies >500MW in 2024 estimated at +17,500MW", filed="2024-11-08"))
+        self.assertEqual(r["17,500"]["x_state"], "")
+
+
 if __name__ == "__main__":
     unittest.main()

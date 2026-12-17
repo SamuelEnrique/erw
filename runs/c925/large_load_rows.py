@@ -690,12 +690,16 @@ def place(s, ctx, pos, slug, ops, ul):
         r"(?<!West )\b" + nm + r"\s+(?:Public\s+(?:Service|Utilit(?:y|ies))\s+Commission|Utilities\s+Commission|Corporation\s+Commission|Board\s+of\s+Public\s+Utilities)\b", s)})
     pcs = sorted({m.group(1) for m in re.finditer(r"\b(?:in|near|at)\s+[A-Z][a-z]+(?:\s[A-Z][a-z]+)?,\s([A-Z]{2})\b", s)
                   if m.group(1) in set(STATES.values())})  # session 26023 (mend 85): "near Leola, SD"
+    ccs = sorted({m.group(1) for m in re.finditer(r"\b\d[\d.,]*\s*[KM]\+?\s+([A-Z]{2})\b(?=(?:\s*(?:&|and)\s*\d[\d.,]*\s*[KM]\+?\s+[A-Z]{2})*\s+customers\b)", s)
+                  if m.group(1) in set(STATES.values())})  # session 26023 (mend 87): "1.2M NJ customers"
     if len(sts) == 1:
         state, sb = sts[0], "named in the sentence"
     elif not sts and len(cms) == 1:
         state, sb = cms[0], "the state commission the sentence names"
     elif not sts and not cms and len(pcs) == 1:
         state, sb = pcs[0], "the place the sentence names, with its state"
+    elif not sts and not cms and not pcs and len(ccs) == 1:
+        state, sb = ccs[0], "the state whose customers the sentence counts"
     elif named and len(named[2]) == 1 and (not sts or named[2][0] in sts):  # mend 53: not when the sentence names other states
         state, sb = named[2][0], "the named company's one state in EIA-861"
     elif not named and len(pst) == 1 and slug not in TEXAS and (not sts or pst[0] in sts):
