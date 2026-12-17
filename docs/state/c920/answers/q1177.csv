@@ -1,0 +1,63 @@
+# Chain 920, q1177: Which EU countries depended least and most on energy from abroad in 2024, against 1990?
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:06Z
+# Careful: Eurostat's energy import dependency (nrg_ind_id), all products: net imports over gross available energy, percent; the 27 EU countries (Greece as GR in the table) and the EU27 total. Energy a country makes from imported fuel counts as imported.
+# eurostat_import_dependency_annual: Retrieved: 20261026T020614Z (UTC) by warehouse/connectors/eurostat_import_dependency.py; the file retrieved 2026-10-26T02:04:16Z
+# eurostat_import_dependency_annual: Source: eurostat:nrg_ind_id Eurostat, Energy imports dependency (nrg_ind_id), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_id/default/table
+# eurostat_import_dependency_annual: File holds 16627 rows, 1990-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 16627 rows: 16627 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_import_dependency_annual,eurostat_import_dependency:AT:TOTAL,import_dependency,1990-01-01T00:00:00Z,68.826,"net imports over gross available energy, all products (%)",AT 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:AT:TOTAL,import_dependency,2024-01-01T00:00:00Z,53.325,"net imports over gross available energy, all products (%)",AT 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:BE:TOTAL,import_dependency,1990-01-01T00:00:00Z,75.267,"net imports over gross available energy, all products (%)",BE 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:BE:TOTAL,import_dependency,2024-01-01T00:00:00Z,75.448,"net imports over gross available energy, all products (%)",BE 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:BG:TOTAL,import_dependency,1990-01-01T00:00:00Z,63.429,"net imports over gross available energy, all products (%)",BG 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:BG:TOTAL,import_dependency,2024-01-01T00:00:00Z,41.936,"net imports over gross available energy, all products (%)",BG 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:CY:TOTAL,import_dependency,1990-01-01T00:00:00Z,98.295,"net imports over gross available energy, all products (%)",CY 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:CY:TOTAL,import_dependency,2024-01-01T00:00:00Z,87.706,"net imports over gross available energy, all products (%)",CY 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:CZ:TOTAL,import_dependency,1990-01-01T00:00:00Z,15.179,"net imports over gross available energy, all products (%)",CZ 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:CZ:TOTAL,import_dependency,2024-01-01T00:00:00Z,39.32,"net imports over gross available energy, all products (%)",CZ 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:DE:TOTAL,import_dependency,1990-01-01T00:00:00Z,46.527,"net imports over gross available energy, all products (%)",DE 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:DE:TOTAL,import_dependency,2024-01-01T00:00:00Z,66.812,"net imports over gross available energy, all products (%)",DE 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:DK:TOTAL,import_dependency,1990-01-01T00:00:00Z,45.496,"net imports over gross available energy, all products (%)",DK 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:DK:TOTAL,import_dependency,2024-01-01T00:00:00Z,38.229,"net imports over gross available energy, all products (%)",DK 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:EE:TOTAL,import_dependency,1990-01-01T00:00:00Z,41.004,"net imports over gross available energy, all products (%)",EE 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:EE:TOTAL,import_dependency,2024-01-01T00:00:00Z,4.622,"net imports over gross available energy, all products (%)",EE 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:ES:TOTAL,import_dependency,1990-01-01T00:00:00Z,62.728,"net imports over gross available energy, all products (%)",ES 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:ES:TOTAL,import_dependency,2024-01-01T00:00:00Z,68.871,"net imports over gross available energy, all products (%)",ES 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:FI:TOTAL,import_dependency,1990-01-01T00:00:00Z,61.017,"net imports over gross available energy, all products (%)",FI 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:FI:TOTAL,import_dependency,2024-01-01T00:00:00Z,32.973,"net imports over gross available energy, all products (%)",FI 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:FR:TOTAL,import_dependency,1990-01-01T00:00:00Z,52.196,"net imports over gross available energy, all products (%)",FR 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:FR:TOTAL,import_dependency,2024-01-01T00:00:00Z,41.672,"net imports over gross available energy, all products (%)",FR 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:GR:TOTAL,import_dependency,1990-01-01T00:00:00Z,61.852,"net imports over gross available energy, all products (%)",GR 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:GR:TOTAL,import_dependency,2024-01-01T00:00:00Z,77.714,"net imports over gross available energy, all products (%)",GR 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:HR:TOTAL,import_dependency,1990-01-01T00:00:00Z,40.076,"net imports over gross available energy, all products (%)",HR 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:HR:TOTAL,import_dependency,2024-01-01T00:00:00Z,59.929,"net imports over gross available energy, all products (%)",HR 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:HU:TOTAL,import_dependency,1990-01-01T00:00:00Z,49.268,"net imports over gross available energy, all products (%)",HU 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:HU:TOTAL,import_dependency,2024-01-01T00:00:00Z,48.943,"net imports over gross available energy, all products (%)",HU 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:IE:TOTAL,import_dependency,1990-01-01T00:00:00Z,69.01,"net imports over gross available energy, all products (%)",IE 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:IE:TOTAL,import_dependency,2024-01-01T00:00:00Z,79.533,"net imports over gross available energy, all products (%)",IE 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:IT:TOTAL,import_dependency,1990-01-01T00:00:00Z,84.401,"net imports over gross available energy, all products (%)",IT 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:IT:TOTAL,import_dependency,2024-01-01T00:00:00Z,73.884,"net imports over gross available energy, all products (%)",IT 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:LT:TOTAL,import_dependency,1990-01-01T00:00:00Z,71.002,"net imports over gross available energy, all products (%)",LT 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:LT:TOTAL,import_dependency,2024-01-01T00:00:00Z,66.014,"net imports over gross available energy, all products (%)",LT 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:LU:TOTAL,import_dependency,1990-01-01T00:00:00Z,99.499,"net imports over gross available energy, all products (%)",LU 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:LU:TOTAL,import_dependency,2024-01-01T00:00:00Z,91.034,"net imports over gross available energy, all products (%)",LU 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:LV:TOTAL,import_dependency,1990-01-01T00:00:00Z,88.963,"net imports over gross available energy, all products (%)",LV 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:LV:TOTAL,import_dependency,2024-01-01T00:00:00Z,29.26,"net imports over gross available energy, all products (%)",LV 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:MT:TOTAL,import_dependency,1990-01-01T00:00:00Z,100.0,"net imports over gross available energy, all products (%)",MT 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:MT:TOTAL,import_dependency,2024-01-01T00:00:00Z,98.388,"net imports over gross available energy, all products (%)",MT 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:NL:TOTAL,import_dependency,1990-01-01T00:00:00Z,23.651,"net imports over gross available energy, all products (%)",NL 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:NL:TOTAL,import_dependency,2024-01-01T00:00:00Z,70.564,"net imports over gross available energy, all products (%)",NL 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:PL:TOTAL,import_dependency,1990-01-01T00:00:00Z,0.854,"net imports over gross available energy, all products (%)",PL 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:PL:TOTAL,import_dependency,2024-01-01T00:00:00Z,45.669,"net imports over gross available energy, all products (%)",PL 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:PT:TOTAL,import_dependency,1990-01-01T00:00:00Z,83.571,"net imports over gross available energy, all products (%)",PT 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:PT:TOTAL,import_dependency,2024-01-01T00:00:00Z,64.524,"net imports over gross available energy, all products (%)",PT 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:RO:TOTAL,import_dependency,1990-01-01T00:00:00Z,35.907,"net imports over gross available energy, all products (%)",RO 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:RO:TOTAL,import_dependency,2024-01-01T00:00:00Z,30.356,"net imports over gross available energy, all products (%)",RO 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:SE:TOTAL,import_dependency,1990-01-01T00:00:00Z,38.187,"net imports over gross available energy, all products (%)",SE 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:SE:TOTAL,import_dependency,2024-01-01T00:00:00Z,26.504,"net imports over gross available energy, all products (%)",SE 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:SI:TOTAL,import_dependency,1990-01-01T00:00:00Z,45.867,"net imports over gross available energy, all products (%)",SI 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:SI:TOTAL,import_dependency,2024-01-01T00:00:00Z,46.382,"net imports over gross available energy, all products (%)",SI 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:SK:TOTAL,import_dependency,1990-01-01T00:00:00Z,77.071,"net imports over gross available energy, all products (%)",SK 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:SK:TOTAL,import_dependency,2024-01-01T00:00:00Z,53.501,"net imports over gross available energy, all products (%)",SK 2024
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27:TOTAL,import_dependency,1990-01-01T00:00:00Z,50.024,"net imports over gross available energy, all products (%)",EU27 1990
+eurostat_import_dependency_annual,eurostat_import_dependency:EU27:TOTAL,import_dependency,2024-01-01T00:00:00Z,57.286,"net imports over gross available energy, all products (%)",EU27 2024

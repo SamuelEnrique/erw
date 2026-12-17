@@ -1,0 +1,55 @@
+# Chain 920, q1170: How much less gas did a home in each region of Great Britain burn in 2024 than in 2005?
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:05Z
+# Careful: DESNZ's subnational gas consumption statistics, weather corrected: domestic consumption over domestic meters, kWh a home, 2005 against 2024 (gas years: 2024 is mid-May 2024 to mid-May 2025, 2005 October 2004 to September 2005). From 2015 DESNZ gives Scotland and Great Britain with the gas it cannot place; the 2024 figures for them use that.
+# desnz_gb_regional_gas_consumption_annual: Retrieved: 20261025T131751Z (UTC) by warehouse/connectors/desnz_subnational_gas_consumption.py; the workbook retrieved 2026-10-25T13:14:17Z; last modified 2026-05-05T09:57:52Z
+# desnz_gb_regional_gas_consumption_annual: Source: desnz:subnational_gas_consumption_2005_2024 Department for Energy Security and Net Zero, Subnational gas consumption statistics, 2005 to 2024 (weather corrected)
+# desnz_gb_regional_gas_consumption_annual: File holds 1966 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_east,consumption_domestic,2005-01-01T00:00:00Z,20710658.157,domestic gas (MWh),north_east 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_east,meters_domestic,2005-01-01T00:00:00Z,1037403.0,domestic meters,north_east 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_east,consumption_domestic,2024-01-01T00:00:00Z,13471171.946,domestic gas (MWh),north_east 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_east,meters_domestic,2024-01-01T00:00:00Z,1170949.0,domestic meters,north_east 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_west,consumption_domestic,2005-01-01T00:00:00Z,53390873.953,domestic gas (MWh),north_west 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_west,meters_domestic,2005-01-01T00:00:00Z,2747967.0,domestic meters,north_west 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_west,consumption_domestic,2024-01-01T00:00:00Z,33841192.833,domestic gas (MWh),north_west 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:north_west,meters_domestic,2024-01-01T00:00:00Z,3040306.0,domestic meters,north_west 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:yorkshire_humber,consumption_domestic,2005-01-01T00:00:00Z,39024143.235,domestic gas (MWh),yorkshire_humber 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:yorkshire_humber,meters_domestic,2005-01-01T00:00:00Z,1989970.0,domestic meters,yorkshire_humber 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:yorkshire_humber,consumption_domestic,2024-01-01T00:00:00Z,25872386.684,domestic gas (MWh),yorkshire_humber 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:yorkshire_humber,meters_domestic,2024-01-01T00:00:00Z,2230332.0,domestic meters,yorkshire_humber 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_midlands,consumption_domestic,2005-01-01T00:00:00Z,31469021.304,domestic gas (MWh),east_midlands 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_midlands,meters_domestic,2005-01-01T00:00:00Z,1620786.0,domestic meters,east_midlands 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_midlands,consumption_domestic,2024-01-01T00:00:00Z,22034497.776,domestic gas (MWh),east_midlands 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_midlands,meters_domestic,2024-01-01T00:00:00Z,1931236.0,domestic meters,east_midlands 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:west_midlands,consumption_domestic,2005-01-01T00:00:00Z,37726189.511,domestic gas (MWh),west_midlands 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:west_midlands,meters_domestic,2005-01-01T00:00:00Z,1984918.0,domestic meters,west_midlands 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:west_midlands,consumption_domestic,2024-01-01T00:00:00Z,25818367.615,domestic gas (MWh),west_midlands 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:west_midlands,meters_domestic,2024-01-01T00:00:00Z,2240399.0,domestic meters,west_midlands 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_of_england,consumption_domestic,2005-01-01T00:00:00Z,35684438.094,domestic gas (MWh),east_of_england 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_of_england,meters_domestic,2005-01-01T00:00:00Z,1892684.0,domestic meters,east_of_england 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_of_england,consumption_domestic,2024-01-01T00:00:00Z,25690772.274,domestic gas (MWh),east_of_england 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:east_of_england,meters_domestic,2024-01-01T00:00:00Z,2244616.0,domestic meters,east_of_england 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:london,consumption_domestic,2005-01-01T00:00:00Z,52635328.217,domestic gas (MWh),london 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:london,meters_domestic,2005-01-01T00:00:00Z,2901378.0,domestic meters,london 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:london,consumption_domestic,2024-01-01T00:00:00Z,35792918.711,domestic gas (MWh),london 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:london,meters_domestic,2024-01-01T00:00:00Z,2998751.0,domestic meters,london 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_east,consumption_domestic,2005-01-01T00:00:00Z,56299965.955,domestic gas (MWh),south_east 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_east,meters_domestic,2005-01-01T00:00:00Z,2964021.0,domestic meters,south_east 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_east,consumption_domestic,2024-01-01T00:00:00Z,40478814.245,domestic gas (MWh),south_east 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_east,meters_domestic,2024-01-01T00:00:00Z,3460481.0,domestic meters,south_east 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_west,consumption_domestic,2005-01-01T00:00:00Z,28438001.525,domestic gas (MWh),south_west 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_west,meters_domestic,2005-01-01T00:00:00Z,1642748.0,domestic meters,south_west 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_west,consumption_domestic,2024-01-01T00:00:00Z,19971805.297,domestic gas (MWh),south_west 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:south_west,meters_domestic,2024-01-01T00:00:00Z,2013841.0,domestic meters,south_west 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:wales,consumption_domestic,2005-01-01T00:00:00Z,19888668.037,domestic gas (MWh),wales 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:wales,meters_domestic,2005-01-01T00:00:00Z,1041742.0,domestic meters,wales 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:wales,consumption_domestic,2024-01-01T00:00:00Z,12349653.172,domestic gas (MWh),wales 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:wales,meters_domestic,2024-01-01T00:00:00Z,1175740.0,domestic meters,wales 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:scotland,consumption_domestic,2005-01-01T00:00:00Z,35329221.487,domestic gas (MWh),scotland 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:scotland,meters_domestic,2005-01-01T00:00:00Z,1762762.0,domestic meters,scotland 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:scotland_inc_unallocated,consumption_domestic,2024-01-01T00:00:00Z,25084558.286,domestic gas (MWh),scotland 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:scotland_inc_unallocated,meters_domestic,2024-01-01T00:00:00Z,2177615.0,domestic meters,scotland 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:great_britain,consumption_domestic,2005-01-01T00:00:00Z,410737002.914,domestic gas (MWh),great_britain 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:great_britain,meters_domestic,2005-01-01T00:00:00Z,21594972.0,domestic meters,great_britain 2005
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:great_britain_inc_unallocated,consumption_domestic,2024-01-01T00:00:00Z,280605464.567,domestic gas (MWh),great_britain 2024
+desnz_gb_regional_gas_consumption_annual,desnz_subgas:great_britain_inc_unallocated,meters_domestic,2024-01-01T00:00:00Z,24702708.0,domestic meters,great_britain 2024

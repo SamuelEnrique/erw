@@ -1,0 +1,54 @@
+# Chain 920, q1173: In which states did power plants pay the most and the least for delivered coal in 2025, and how much did the US price change since 2000?
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:05Z
+# Careful: EIA's Quarterly Coal Report, the average delivered price of coal to the electric power sector (code 98), dollars a short ton as paid (not adjusted for inflation), by state where EIA gives it (26 states in 2025); the sector's US series begins in 2001, so 2000 is not held for power plants. Coal differs in heat by basin, so a ton is not a like amount of energy.
+# eia_coal_delivered_price_annual: Retrieved: 20261021T221707Z (UTC) by warehouse/connectors/eia_coal_delivered_price.py; 0 requests of 26
+# eia_coal_delivered_price_annual: Source: eia:coal/consumption-and-quality U.S. Energy Information Administration, Quarterly Coal Report, consumption and quality (API v2, route coal/consumption-and-quality), https://www.eia.gov/coal/production/quarterly/
+# eia_coal_delivered_price_annual: File holds 3213 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_coal_delivered_price_annual,eia_coal_delivered:AK:98,price,2025-01-01T00:00:00Z,63.19,"delivered price to the electric power sector, 2025 (USD a short ton)",AK
+eia_coal_delivered_price_annual,eia_coal_delivered:AL:98,price,2025-01-01T00:00:00Z,45.55,"delivered price to the electric power sector, 2025 (USD a short ton)",AL
+eia_coal_delivered_price_annual,eia_coal_delivered:AZ:98,price,2025-01-01T00:00:00Z,59.69,"delivered price to the electric power sector, 2025 (USD a short ton)",AZ
+eia_coal_delivered_price_annual,eia_coal_delivered:CO:98,price,2025-01-01T00:00:00Z,41.99,"delivered price to the electric power sector, 2025 (USD a short ton)",CO
+eia_coal_delivered_price_annual,eia_coal_delivered:FL:98,price,2025-01-01T00:00:00Z,79.45,"delivered price to the electric power sector, 2025 (USD a short ton)",FL
+eia_coal_delivered_price_annual,eia_coal_delivered:GA:98,price,2025-01-01T00:00:00Z,73.78,"delivered price to the electric power sector, 2025 (USD a short ton)",GA
+eia_coal_delivered_price_annual,eia_coal_delivered:IA:98,price,2025-01-01T00:00:00Z,30.06,"delivered price to the electric power sector, 2025 (USD a short ton)",IA
+eia_coal_delivered_price_annual,eia_coal_delivered:IL:98,price,2025-01-01T00:00:00Z,29.78,"delivered price to the electric power sector, 2025 (USD a short ton)",IL
+eia_coal_delivered_price_annual,eia_coal_delivered:KS:98,price,2025-01-01T00:00:00Z,28.33,"delivered price to the electric power sector, 2025 (USD a short ton)",KS
+eia_coal_delivered_price_annual,eia_coal_delivered:KY:98,price,2025-01-01T00:00:00Z,49.76,"delivered price to the electric power sector, 2025 (USD a short ton)",KY
+eia_coal_delivered_price_annual,eia_coal_delivered:MN:98,price,2025-01-01T00:00:00Z,43.36,"delivered price to the electric power sector, 2025 (USD a short ton)",MN
+eia_coal_delivered_price_annual,eia_coal_delivered:MO:98,price,2025-01-01T00:00:00Z,34.11,"delivered price to the electric power sector, 2025 (USD a short ton)",MO
+eia_coal_delivered_price_annual,eia_coal_delivered:NC:98,price,2025-01-01T00:00:00Z,106.87,"delivered price to the electric power sector, 2025 (USD a short ton)",NC
+eia_coal_delivered_price_annual,eia_coal_delivered:ND:98,price,2025-01-01T00:00:00Z,27.34,"delivered price to the electric power sector, 2025 (USD a short ton)",ND
+eia_coal_delivered_price_annual,eia_coal_delivered:NE:98,price,2025-01-01T00:00:00Z,21.15,"delivered price to the electric power sector, 2025 (USD a short ton)",NE
+eia_coal_delivered_price_annual,eia_coal_delivered:NM:98,price,2025-01-01T00:00:00Z,65.21,"delivered price to the electric power sector, 2025 (USD a short ton)",NM
+eia_coal_delivered_price_annual,eia_coal_delivered:OH:98,price,2025-01-01T00:00:00Z,56.65,"delivered price to the electric power sector, 2025 (USD a short ton)",OH
+eia_coal_delivered_price_annual,eia_coal_delivered:OK:98,price,2025-01-01T00:00:00Z,33.49,"delivered price to the electric power sector, 2025 (USD a short ton)",OK
+eia_coal_delivered_price_annual,eia_coal_delivered:PA:98,price,2025-01-01T00:00:00Z,50.31,"delivered price to the electric power sector, 2025 (USD a short ton)",PA
+eia_coal_delivered_price_annual,eia_coal_delivered:SC:98,price,2025-01-01T00:00:00Z,89.61,"delivered price to the electric power sector, 2025 (USD a short ton)",SC
+eia_coal_delivered_price_annual,eia_coal_delivered:SD:98,price,2025-01-01T00:00:00Z,40.85,"delivered price to the electric power sector, 2025 (USD a short ton)",SD
+eia_coal_delivered_price_annual,eia_coal_delivered:TN:98,price,2025-01-01T00:00:00Z,58.82,"delivered price to the electric power sector, 2025 (USD a short ton)",TN
+eia_coal_delivered_price_annual,eia_coal_delivered:TX:98,price,2025-01-01T00:00:00Z,30.64,"delivered price to the electric power sector, 2025 (USD a short ton)",TX
+eia_coal_delivered_price_annual,eia_coal_delivered:UT:98,price,2025-01-01T00:00:00Z,79.26,"delivered price to the electric power sector, 2025 (USD a short ton)",UT
+eia_coal_delivered_price_annual,eia_coal_delivered:VA:98,price,2025-01-01T00:00:00Z,81.43,"delivered price to the electric power sector, 2025 (USD a short ton)",VA
+eia_coal_delivered_price_annual,eia_coal_delivered:WI:98,price,2025-01-01T00:00:00Z,45.8,"delivered price to the electric power sector, 2025 (USD a short ton)",WI
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2001-01-01T00:00:00Z,24.68,US delivered price to the electric power sector (USD a short ton),2001
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2002-01-01T00:00:00Z,25.41,US delivered price to the electric power sector (USD a short ton),2002
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2003-01-01T00:00:00Z,25.91,US delivered price to the electric power sector (USD a short ton),2003
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2004-01-01T00:00:00Z,27.3,US delivered price to the electric power sector (USD a short ton),2004
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2005-01-01T00:00:00Z,31.03,US delivered price to the electric power sector (USD a short ton),2005
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2006-01-01T00:00:00Z,33.95,US delivered price to the electric power sector (USD a short ton),2006
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2007-01-01T00:00:00Z,35.29,US delivered price to the electric power sector (USD a short ton),2007
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2008-01-01T00:00:00Z,40.69,US delivered price to the electric power sector (USD a short ton),2008
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2009-01-01T00:00:00Z,43.33,US delivered price to the electric power sector (USD a short ton),2009
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2010-01-01T00:00:00Z,44.27,US delivered price to the electric power sector (USD a short ton),2010
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2014-01-01T00:00:00Z,45.67,US delivered price to the electric power sector (USD a short ton),2014
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2015-01-01T00:00:00Z,42.6,US delivered price to the electric power sector (USD a short ton),2015
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2016-01-01T00:00:00Z,40.39,US delivered price to the electric power sector (USD a short ton),2016
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2017-01-01T00:00:00Z,39.08,US delivered price to the electric power sector (USD a short ton),2017
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2018-01-01T00:00:00Z,39.08,US delivered price to the electric power sector (USD a short ton),2018
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2019-01-01T00:00:00Z,38.52,US delivered price to the electric power sector (USD a short ton),2019
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2020-01-01T00:00:00Z,36.13,US delivered price to the electric power sector (USD a short ton),2020
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2022-01-01T00:00:00Z,44.5,US delivered price to the electric power sector (USD a short ton),2022
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2023-01-01T00:00:00Z,46.96,US delivered price to the electric power sector (USD a short ton),2023
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2024-01-01T00:00:00Z,46.45,US delivered price to the electric power sector (USD a short ton),2024
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2025-01-01T00:00:00Z,45.85,US delivered price to the electric power sector (USD a short ton),2025

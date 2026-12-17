@@ -1,0 +1,37 @@
+# Chain 920, q1176: In which year from 1996 to 2025 was Britain's electricity cleanest per kilowatt-hour, and how much cleaner than in 2012?
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:06Z
+# Careful: DESNZ, DUKES 2026 table 5.14: the estimated CO2 intensity of the UK's electricity supplied, all fuels (nuclear and renewables included), kgCO2 a MWh, 1996 to 2025; 2025's emissions are provisional. The table is the UK's, Northern Ireland included.
+# desnz_uk_co2_intensity_annual: Retrieved: 20261025T193527Z (UTC) by warehouse/connectors/desnz_dukes_co2_intensity.py; the workbook retrieved 2026-10-25T19:33:21Z; last modified 2026-07-29T17:21:08Z
+# desnz_uk_co2_intensity_annual: Source: desnz:dukes_5_14_co2_intensity Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.14, Estimated carbon dioxide intensity of electricity supplied
+# desnz_uk_co2_intensity_annual: File holds 119 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,1996-01-01T00:00:00Z,521.32,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",1996
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,1997-01-01T00:00:00Z,484.54,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",1997
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,1998-01-01T00:00:00Z,484.75,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",1998
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,1999-01-01T00:00:00Z,454.14,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",1999
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2000-01-01T00:00:00Z,475.8,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2000
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2001-01-01T00:00:00Z,493.13,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2001
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2002-01-01T00:00:00Z,478.46,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2002
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2003-01-01T00:00:00Z,490.63,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2003
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2004-01-01T00:00:00Z,492.24,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2004
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2005-01-01T00:00:00Z,484.46,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2005
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2006-01-01T00:00:00Z,510.88,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2006
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2007-01-01T00:00:00Z,500.49,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2007
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2008-01-01T00:00:00Z,494.72,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2008
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2009-01-01T00:00:00Z,449.71,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2009
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2010-01-01T00:00:00Z,457.48,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2010
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2011-01-01T00:00:00Z,437.78,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2011
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2012-01-01T00:00:00Z,482.94,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2012
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2013-01-01T00:00:00Z,450.2,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2013
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2014-01-01T00:00:00Z,402.56,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2014
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2015-01-01T00:00:00Z,337.95,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2015
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2016-01-01T00:00:00Z,271.06,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2016
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2017-01-01T00:00:00Z,241.3,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2017
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2018-01-01T00:00:00Z,221.01,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2018
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2019-01-01T00:00:00Z,199.46,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2019
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2020-01-01T00:00:00Z,178.41,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2020
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2021-01-01T00:00:00Z,199.7,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2021
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2022-01-01T00:00:00Z,194.34,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2022
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2023-01-01T00:00:00Z,175.18,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2023
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2024-01-01T00:00:00Z,153.7,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2024
+desnz_uk_co2_intensity_annual,desnz_ci:all_fuels,co2_intensity,2025-01-01T00:00:00Z,147.25,"the UK's electricity supplied, all fuels (kgCO2 a MWh)",2025

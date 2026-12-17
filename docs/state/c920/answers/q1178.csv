@@ -1,0 +1,25 @@
+# Chain 920, q1178: How much electricity did Kenya sell in the year to June 2025, against the year to June 2023, and to which kinds of customers?
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:06Z
+# Careful: EPRA's Energy and Petroleum Statistics Reports, table 2.2: electricity consumption by customer category, GWh (held as MWh), fiscal years to June 2024, 2025 and 2026. The year to June 2023 is not held, so the year to June 2025 is set against the year to June 2024.
+# epra_kenya_electricity_annual: Retrieved: 20261024T073947Z (UTC) by warehouse/connectors/epra_kenya_electricity.py; the reports retrieved 2026-10-24T07:12:08Z; 2026-10-24T07:12:01Z; 2026-10-24T07:11:19Z
+# epra_kenya_electricity_annual: Source: epra:energy_petroleum_statistics_report Energy and Petroleum Regulatory Authority (EPRA), Energy and Petroleum Statistics Reports for the fiscal years 2023/24, 2024/25 and 2025/26, tables 2.1 and 2.2, https://www.epra.go.ke/index.php/statistics-0
+# epra_kenya_electricity_annual: File holds 129 rows, 2023-07-01T00:00:00Z to 2025-07-01T00:00:00Z. This run wrote 129 rows: 0 new, 129 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+epra_kenya_electricity_annual,epra:KE,consumption_domestic,2023-07-01T00:00:00Z,3220780.0,"consumption, fiscal year to June 2024 (MWh)",domestic FY2024
+epra_kenya_electricity_annual,epra:KE,consumption_domestic,2024-07-01T00:00:00Z,3640320.0,"consumption, fiscal year to June 2025 (MWh)",domestic FY2025
+epra_kenya_electricity_annual,epra:KE,consumption_domestic,2025-07-01T00:00:00Z,4327070.0,"consumption, fiscal year to June 2026 (MWh)",domestic FY2026
+epra_kenya_electricity_annual,epra:KE,consumption_e_mobility,2023-07-01T00:00:00Z,1260.0,"consumption, fiscal year to June 2024 (MWh)",e_mobility FY2024
+epra_kenya_electricity_annual,epra:KE,consumption_e_mobility,2024-07-01T00:00:00Z,5040.0,"consumption, fiscal year to June 2025 (MWh)",e_mobility FY2025
+epra_kenya_electricity_annual,epra:KE,consumption_e_mobility,2025-07-01T00:00:00Z,12250.0,"consumption, fiscal year to June 2026 (MWh)",e_mobility FY2026
+epra_kenya_electricity_annual,epra:KE,consumption_industrial,2023-07-01T00:00:00Z,5431740.0,"consumption, fiscal year to June 2024 (MWh)",industrial FY2024
+epra_kenya_electricity_annual,epra:KE,consumption_industrial,2024-07-01T00:00:00Z,5620710.0,"consumption, fiscal year to June 2025 (MWh)",industrial FY2025
+epra_kenya_electricity_annual,epra:KE,consumption_industrial,2025-07-01T00:00:00Z,5920060.0,"consumption, fiscal year to June 2026 (MWh)",industrial FY2026
+epra_kenya_electricity_annual,epra:KE,consumption_small_commercial,2023-07-01T00:00:00Z,1715540.0,"consumption, fiscal year to June 2024 (MWh)",small_commercial FY2024
+epra_kenya_electricity_annual,epra:KE,consumption_small_commercial,2024-07-01T00:00:00Z,1913260.0,"consumption, fiscal year to June 2025 (MWh)",small_commercial FY2025
+epra_kenya_electricity_annual,epra:KE,consumption_small_commercial,2025-07-01T00:00:00Z,2012170.0,"consumption, fiscal year to June 2026 (MWh)",small_commercial FY2026
+epra_kenya_electricity_annual,epra:KE,consumption_street_lighting,2023-07-01T00:00:00Z,103600.0,"consumption, fiscal year to June 2024 (MWh)",street_lighting FY2024
+epra_kenya_electricity_annual,epra:KE,consumption_street_lighting,2024-07-01T00:00:00Z,150430.0,"consumption, fiscal year to June 2025 (MWh)",street_lighting FY2025
+epra_kenya_electricity_annual,epra:KE,consumption_street_lighting,2025-07-01T00:00:00Z,173170.0,"consumption, fiscal year to June 2026 (MWh)",street_lighting FY2026
+epra_kenya_electricity_annual,epra:KE,consumption_total,2023-07-01T00:00:00Z,10472920.0,"consumption, fiscal year to June 2024 (MWh)",total FY2024
+epra_kenya_electricity_annual,epra:KE,consumption_total,2024-07-01T00:00:00Z,11329750.0,"consumption, fiscal year to June 2025 (MWh)",total FY2025
+epra_kenya_electricity_annual,epra:KE,consumption_total,2025-07-01T00:00:00Z,12444710.0,"consumption, fiscal year to June 2026 (MWh)",total FY2026

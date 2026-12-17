@@ -1,0 +1,16 @@
+# Chain 920, q1168: How much net-metered capacity did America's businesses have in 2025, against its homes, and which grew faster since 2015?
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:05Z
+# Careful: EIA-861's net metering file, photovoltaic capacity (MW) and customers, by sector, every utility summed; businesses are the commercial and industrial sectors. Net metering is solar behind a customer's meter that can send power back; other solar is not here.
+# eia861_net_metering: Retrieved: 20261023T032005Z (UTC) by warehouse/connectors/eia861_meters_netmetering.py (the zips as saved by earlier runs)
+# eia861_net_metering: Source: eia:eia861:net_metering U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Net_Metering_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_net_metering: File holds 507206 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861_net_metering,eia861_nm:US,photovoltaic_capacity_mw_commercial,2015-01-01T00:00:00Z,3493.8289999999997,"net-metered solar, every utility summed",photovoltaic_capacity_mw_commercial 2015
+eia861_net_metering,eia861_nm:US,photovoltaic_capacity_mw_commercial,2025-01-01T00:00:00Z,15995.921,"net-metered solar, every utility summed",photovoltaic_capacity_mw_commercial 2025
+eia861_net_metering,eia861_nm:US,photovoltaic_capacity_mw_industrial,2015-01-01T00:00:00Z,891.284,"net-metered solar, every utility summed",photovoltaic_capacity_mw_industrial 2015
+eia861_net_metering,eia861_nm:US,photovoltaic_capacity_mw_industrial,2025-01-01T00:00:00Z,2907.32,"net-metered solar, every utility summed",photovoltaic_capacity_mw_industrial 2025
+eia861_net_metering,eia861_nm:US,photovoltaic_capacity_mw_residential,2015-01-01T00:00:00Z,5381.333,"net-metered solar, every utility summed",photovoltaic_capacity_mw_residential 2015
+eia861_net_metering,eia861_nm:US,photovoltaic_capacity_mw_residential,2025-01-01T00:00:00Z,40536.019,"net-metered solar, every utility summed",photovoltaic_capacity_mw_residential 2025
+eia861_net_metering,eia861_nm:US,photovoltaic_customers_commercial,2015-01-01T00:00:00Z,51977.0,"net-metered solar, every utility summed",photovoltaic_customers_commercial 2015
+eia861_net_metering,eia861_nm:US,photovoltaic_customers_industrial,2015-01-01T00:00:00Z,3703.0,"net-metered solar, every utility summed",photovoltaic_customers_industrial 2015
+eia861_net_metering,eia861_nm:US,photovoltaic_customers_residential,2015-01-01T00:00:00Z,963385.0,"net-metered solar, every utility summed",photovoltaic_customers_residential 2015

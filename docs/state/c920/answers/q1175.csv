@@ -1,0 +1,268 @@
+# Chain 920, q1175: Which of America's transit agencies used the most electricity in 2025, and how much did all of them use, against 2022?
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:06Z
+# Careful: The National Transit Database's fuel and energy, report years 2022 to 2025: electricity for electric propulsion (trains, trolleybuses) and for battery vehicles, MWh. Only full reporters report energy (2025 holds a few reduced reporters); battery electricity is zero in 2022 and 2023 where blank from 2024.
+# ntd_transit_energy_annual: Retrieved: 20261024T023828Z (UTC) by warehouse/connectors/ntd_transit_energy.py; the file retrieved 2026-10-24T01:54:08Z
+# ntd_transit_energy_annual: Source: fta:ntd_fuel_energy Federal Transit Administration, 2022 - 2025 NTD Annual Data - Fuel and Energy (DOT DataHub 8ehq-7his), https://data.transportation.gov/d/8ehq-7his
+# ntd_transit_energy_annual: File holds 10161 rows, one snapshot; the previous file held 10161 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ntd_transit_energy_annual,ntd:1,electricity,2025-01-01T00:00:00Z,15791.322000000002,"the agency's electricity, propulsion and battery (MWh)","King County, dba: King County Metro"
+ntd_transit_energy_annual,ntd:10001,electricity,2025-01-01T00:00:00Z,1168.242,"the agency's electricity, propulsion and battery (MWh)","Rhode Island Public Transit Authority, dba: RIPTA"
+ntd_transit_energy_annual,ntd:10003,electricity,2025-01-01T00:00:00Z,216841.321,"the agency's electricity, propulsion and battery (MWh)",Massachusetts Bay Transportation Authority
+ntd_transit_energy_annual,ntd:10004,electricity,2025-01-01T00:00:00Z,17.233,"the agency's electricity, propulsion and battery (MWh)",Brockton Area Transit Authority
+ntd_transit_energy_annual,ntd:10008,electricity,2025-01-01T00:00:00Z,839.254,"the agency's electricity, propulsion and battery (MWh)",Pioneer Valley Transit Authority
+ntd_transit_energy_annual,ntd:10016,electricity,2025-01-01T00:00:00Z,17.942,"the agency's electricity, propulsion and battery (MWh)","Greater Portland Transit District, dba: METRO"
+ntd_transit_energy_annual,ntd:10017,electricity,2025-01-01T00:00:00Z,12.807,"the agency's electricity, propulsion and battery (MWh)",Greater Hartford Transit District
+ntd_transit_energy_annual,ntd:10040,electricity,2025-01-01T00:00:00Z,6.986,"the agency's electricity, propulsion and battery (MWh)",Southeast Area Transit District
+ntd_transit_energy_annual,ntd:10048,electricity,2025-01-01T00:00:00Z,358.986,"the agency's electricity, propulsion and battery (MWh)","Connecticut Department of Transportation - CTTRANSIT - Hartford Division, dba: CTTransit"
+ntd_transit_energy_annual,ntd:10049,electricity,2025-01-01T00:00:00Z,3.492,"the agency's electricity, propulsion and battery (MWh)",Greater New Haven Transit District
+ntd_transit_energy_annual,ntd:10050,electricity,2025-01-01T00:00:00Z,34.782,"the agency's electricity, propulsion and battery (MWh)",Greater Bridgeport Transit Authority
+ntd_transit_energy_annual,ntd:10053,electricity,2025-01-01T00:00:00Z,0.413,"the agency's electricity, propulsion and battery (MWh)","Cape Ann Transportation Authority, dba: CATA"
+ntd_transit_energy_annual,ntd:10055,electricity,2025-01-01T00:00:00Z,833.809,"the agency's electricity, propulsion and battery (MWh)","Connecticut Department of Transportation - CTTRANSIT New Haven Division, dba: CTTransit"
+ntd_transit_energy_annual,ntd:10056,electricity,2025-01-01T00:00:00Z,565.293,"the agency's electricity, propulsion and battery (MWh)","Connecticut Department of Transportation - CTTRANSIT Stamford Division, dba: CTTransit"
+ntd_transit_energy_annual,ntd:10064,electricity,2025-01-01T00:00:00Z,338.76099999999997,"the agency's electricity, propulsion and battery (MWh)",Greater Attleboro-Taunton Regional Transit Authority
+ntd_transit_energy_annual,ntd:10066,electricity,2025-01-01T00:00:00Z,114.863,"the agency's electricity, propulsion and battery (MWh)",Green Mountain Transit Authority
+ntd_transit_energy_annual,ntd:10102,electricity,2025-01-01T00:00:00Z,5761.882,"the agency's electricity, propulsion and battery (MWh)",Connecticut Department of Transportation
+ntd_transit_energy_annual,ntd:10105,electricity,2025-01-01T00:00:00Z,163.47,"the agency's electricity, propulsion and battery (MWh)",Cape Cod Regional Transit Authority
+ntd_transit_energy_annual,ntd:10107,electricity,2025-01-01T00:00:00Z,1.12,"the agency's electricity, propulsion and battery (MWh)",Milford Transit District
+ntd_transit_energy_annual,ntd:10118,electricity,2025-01-01T00:00:00Z,19.175,"the agency's electricity, propulsion and battery (MWh)",MetroWest Regional Transit Authority
+ntd_transit_energy_annual,ntd:10128,electricity,2025-01-01T00:00:00Z,27.976,"the agency's electricity, propulsion and battery (MWh)","Connecticut Department of Transportation- CTTransit Waterbury- NET, dba: CTTransit"
+ntd_transit_energy_annual,ntd:10183,electricity,2025-01-01T00:00:00Z,521.684,"the agency's electricity, propulsion and battery (MWh)","Woods Hole, Martha's Vineyard and Nantucket Steamship Authority, dba: The Steamship Authority"
+ntd_transit_energy_annual,ntd:11,electricity,2025-01-01T00:00:00Z,477.773,"the agency's electricity, propulsion and battery (MWh)",Valley Regional Transit
+ntd_transit_energy_annual,ntd:18,electricity,2025-01-01T00:00:00Z,17.638,"the agency's electricity, propulsion and battery (MWh)",Ben Franklin Transit
+ntd_transit_energy_annual,ntd:2,electricity,2025-01-01T00:00:00Z,3698.971,"the agency's electricity, propulsion and battery (MWh)",Spokane Transit Authority
+ntd_transit_energy_annual,ntd:20,electricity,2025-01-01T00:00:00Z,153.656,"the agency's electricity, propulsion and battery (MWh)","Kitsap County Public Transportation Benefit Area Authority, dba: Kitsap Transit"
+ntd_transit_energy_annual,ntd:20002,electricity,2025-01-01T00:00:00Z,193.226,"the agency's electricity, propulsion and battery (MWh)",Capital District Transportation Authority
+ntd_transit_energy_annual,ntd:20003,electricity,2025-01-01T00:00:00Z,53.0,"the agency's electricity, propulsion and battery (MWh)","Broome County, dba: BC Transit"
+ntd_transit_energy_annual,ntd:20004,electricity,2025-01-01T00:00:00Z,9145.899000000001,"the agency's electricity, propulsion and battery (MWh)","Niagara Frontier Transportation Authority, dba: NFTA - Metro Bus & Rail"
+ntd_transit_energy_annual,ntd:20008,electricity,2025-01-01T00:00:00Z,1679130.097,"the agency's electricity, propulsion and battery (MWh)",MTA New York City Transit
+ntd_transit_energy_annual,ntd:20075,electricity,2025-01-01T00:00:00Z,42614.525,"the agency's electricity, propulsion and battery (MWh)",Port Authority Transit Corporation
+ntd_transit_energy_annual,ntd:20076,electricity,2025-01-01T00:00:00Z,345.267,"the agency's electricity, propulsion and battery (MWh)","Westchester County, dba: Westchester County - Bee Line"
+ntd_transit_energy_annual,ntd:20078,electricity,2025-01-01T00:00:00Z,452387.021,"the agency's electricity, propulsion and battery (MWh)","Metro-North Commuter Railroad Company, dba: MTA Metro-North Railroad"
+ntd_transit_energy_annual,ntd:20080,electricity,2025-01-01T00:00:00Z,419042.061,"the agency's electricity, propulsion and battery (MWh)",New Jersey Transit Corporation
+ntd_transit_energy_annual,ntd:20098,electricity,2025-01-01T00:00:00Z,99935.454,"the agency's electricity, propulsion and battery (MWh)",Port Authority Trans-Hudson Corporation
+ntd_transit_energy_annual,ntd:20099,electricity,2025-01-01T00:00:00Z,22056.318,"the agency's electricity, propulsion and battery (MWh)","Staten Island Rapid Transit Operating Authority, dba: MTA Staten Island Railway"
+ntd_transit_energy_annual,ntd:20100,electricity,2025-01-01T00:00:00Z,592049.723,"the agency's electricity, propulsion and battery (MWh)",MTA Long Island Rail Road
+ntd_transit_energy_annual,ntd:20113,electricity,2025-01-01T00:00:00Z,528.688,"the agency's electricity, propulsion and battery (MWh)",Regional Transit Service
+ntd_transit_energy_annual,ntd:20145,electricity,2025-01-01T00:00:00Z,101.433,"the agency's electricity, propulsion and battery (MWh)",Tompkins Consolidated Area Transit
+ntd_transit_energy_annual,ntd:20178,electricity,2025-01-01T00:00:00Z,198.679,"the agency's electricity, propulsion and battery (MWh)","Ulster County, dba: Ulster County Area Transit"
+ntd_transit_energy_annual,ntd:20206,electricity,2025-01-01T00:00:00Z,198.744,"the agency's electricity, propulsion and battery (MWh)","County of Nassau, dba: Nassau Inter County Express"
+ntd_transit_energy_annual,ntd:20209,electricity,2025-01-01T00:00:00Z,16.059,"the agency's electricity, propulsion and battery (MWh)","Somerset County, dba: Somerset County Transportation"
+ntd_transit_energy_annual,ntd:21,electricity,2025-01-01T00:00:00Z,535.439,"the agency's electricity, propulsion and battery (MWh)",Whatcom Transportation Authority
+ntd_transit_energy_annual,ntd:23,electricity,2025-01-01T00:00:00Z,529.466,"the agency's electricity, propulsion and battery (MWh)","City of Seattle, dba: Seattle Center Monorail"
+ntd_transit_energy_annual,ntd:24,electricity,2025-01-01T00:00:00Z,538.838,"the agency's electricity, propulsion and battery (MWh)","Clark County Public Transportation Benefit Area Authority, dba: C-TRAN"
+ntd_transit_energy_annual,ntd:25,electricity,2025-01-01T00:00:00Z,2396.951,"the agency's electricity, propulsion and battery (MWh)","Salem Area Mass Transit District, dba: Salem-Keizer Transit or Cherriots"
+ntd_transit_energy_annual,ntd:29,electricity,2025-01-01T00:00:00Z,66.164,"the agency's electricity, propulsion and battery (MWh)","Snohomish County Public Transportation Benefit Area Corporation, dba: Community Transit"
+ntd_transit_energy_annual,ntd:3,electricity,2025-01-01T00:00:00Z,269.407,"the agency's electricity, propulsion and battery (MWh)","Pierce County Transportation Benefit Area Authority, dba: Pierce Transit"
+ntd_transit_energy_annual,ntd:30006,electricity,2025-01-01T00:00:00Z,12.816,"the agency's electricity, propulsion and battery (MWh)",Greater Richmond Transit Company
+ntd_transit_energy_annual,ntd:30012,electricity,2025-01-01T00:00:00Z,37.197,"the agency's electricity, propulsion and battery (MWh)","Cambria County Transit Authority, dba: CamTran"
+ntd_transit_energy_annual,ntd:30019,electricity,2025-01-01T00:00:00Z,332380.664,"the agency's electricity, propulsion and battery (MWh)",Southeastern Pennsylvania Transportation Authority
+ntd_transit_energy_annual,ntd:30022,electricity,2025-01-01T00:00:00Z,26384.266,"the agency's electricity, propulsion and battery (MWh)",Pittsburgh Regional Transit
+ntd_transit_energy_annual,ntd:30030,electricity,2025-01-01T00:00:00Z,655676.437,"the agency's electricity, propulsion and battery (MWh)","Washington Metropolitan Area Transit Authority, dba: Washington Metro"
+ntd_transit_energy_annual,ntd:30034,electricity,2025-01-01T00:00:00Z,86306.611,"the agency's electricity, propulsion and battery (MWh)","Maryland Transit Administration, dba: MTA"
+ntd_transit_energy_annual,ntd:30051,electricity,2025-01-01T00:00:00Z,0.004,"the agency's electricity, propulsion and battery (MWh)","Montgomery County, Maryland, dba: Ride On"
+ntd_transit_energy_annual,ntd:30057,electricity,2025-01-01T00:00:00Z,14440.382,"the agency's electricity, propulsion and battery (MWh)",Pennsylvania Department of Transportation
+ntd_transit_energy_annual,ntd:30068,electricity,2025-01-01T00:00:00Z,390.932,"the agency's electricity, propulsion and battery (MWh)","Fairfax County, VA, dba: Fairfax Connector Bus System"
+ntd_transit_energy_annual,ntd:30070,electricity,2025-01-01T00:00:00Z,58.495,"the agency's electricity, propulsion and battery (MWh)","Potomac and Rappahannock Transportation Commission, dba: OmniRide"
+ntd_transit_energy_annual,ntd:30071,electricity,2025-01-01T00:00:00Z,662.4,"the agency's electricity, propulsion and battery (MWh)","City of Alexandria, dba: DASH"
+ntd_transit_energy_annual,ntd:30072,electricity,2025-01-01T00:00:00Z,184.027,"the agency's electricity, propulsion and battery (MWh)","Frederick County, Maryland, dba: TransIt Services of Frederick"
+ntd_transit_energy_annual,ntd:30075,electricity,2025-01-01T00:00:00Z,187.941,"the agency's electricity, propulsion and battery (MWh)",Delaware Transit Corporation
+ntd_transit_energy_annual,ntd:30083,electricity,2025-01-01T00:00:00Z,3326.618,"the agency's electricity, propulsion and battery (MWh)","Transportation District Commission of Hampton Roads, dba: Hampton Roads Transit"
+ntd_transit_energy_annual,ntd:30085,electricity,2025-01-01T00:00:00Z,109.755,"the agency's electricity, propulsion and battery (MWh)","Prince George's County, Maryland, dba: Prince George's County Transit/TheBus"
+ntd_transit_energy_annual,ntd:30091,electricity,2025-01-01T00:00:00Z,295.915,"the agency's electricity, propulsion and battery (MWh)","Town of Blacksburg, dba: Blacksburg Transit"
+ntd_transit_energy_annual,ntd:30107,electricity,2025-01-01T00:00:00Z,2462.479,"the agency's electricity, propulsion and battery (MWh)","West Virginia University, dba: Personal Rapid Transit"
+ntd_transit_energy_annual,ntd:30112,electricity,2025-01-01T00:00:00Z,1581.568,"the agency's electricity, propulsion and battery (MWh)","District Department of Transportation, dba: DC Circulator, DC Streetcar"
+ntd_transit_energy_annual,ntd:30205,electricity,2025-01-01T00:00:00Z,1.024,"the agency's electricity, propulsion and battery (MWh)","Transit Management of Central Maryland, Inc."
+ntd_transit_energy_annual,ntd:376,electricity,2025-01-01T00:00:00Z,5.556,"the agency's electricity, propulsion and battery (MWh)","Ride Connection, Inc."
+ntd_transit_energy_annual,ntd:40,electricity,2025-01-01T00:00:00Z,60453.271,"the agency's electricity, propulsion and battery (MWh)","Central Puget Sound Regional Transit Authority, dba: Sound Transit"
+ntd_transit_energy_annual,ntd:40001,electricity,2025-01-01T00:00:00Z,902.95,"the agency's electricity, propulsion and battery (MWh)",Chattanooga Area Regional Transportation Authority
+ntd_transit_energy_annual,ntd:40002,electricity,2025-01-01T00:00:00Z,772.954,"the agency's electricity, propulsion and battery (MWh)","City of Knoxville, dba: Knoxville Area Transit"
+ntd_transit_energy_annual,ntd:40003,electricity,2025-01-01T00:00:00Z,395.649,"the agency's electricity, propulsion and battery (MWh)","City of Memphis, dba: Memphis Area Transit Authority"
+ntd_transit_energy_annual,ntd:40004,electricity,2025-01-01T00:00:00Z,6.036,"the agency's electricity, propulsion and battery (MWh)","Metropolitan Transit Authority, dba: WeGo Public Transit"
+ntd_transit_energy_annual,ntd:40005,electricity,2025-01-01T00:00:00Z,57.734,"the agency's electricity, propulsion and battery (MWh)","City of Asheville, dba: ART (Asheville Rides Transit)"
+ntd_transit_energy_annual,ntd:40007,electricity,2025-01-01T00:00:00Z,43.604,"the agency's electricity, propulsion and battery (MWh)","City of Raleigh, dba: GoRaleigh"
+ntd_transit_energy_annual,ntd:40008,electricity,2025-01-01T00:00:00Z,16281.821,"the agency's electricity, propulsion and battery (MWh)",City of Charlotte North Carolina
+ntd_transit_energy_annual,ntd:40009,electricity,2025-01-01T00:00:00Z,1.899,"the agency's electricity, propulsion and battery (MWh)","City of Fayetteville, dba: Fayetteville Area System of Transit"
+ntd_transit_energy_annual,ntd:40014,electricity,2025-01-01T00:00:00Z,31.357,"the agency's electricity, propulsion and battery (MWh)","Ms Coast Transportation Authority, dba: COAST TRANSIT AUTHORITY"
+ntd_transit_energy_annual,ntd:40017,electricity,2025-01-01T00:00:00Z,264.197,"the agency's electricity, propulsion and battery (MWh)","Lexington Transit Authority, dba: Lextran"
+ntd_transit_energy_annual,ntd:40018,electricity,2025-01-01T00:00:00Z,13.172,"the agency's electricity, propulsion and battery (MWh)",Transit Authority of River City
+ntd_transit_energy_annual,ntd:40021,electricity,2025-01-01T00:00:00Z,20.355,"the agency's electricity, propulsion and battery (MWh)","City of Albany, dba: Albany Transit System"
+ntd_transit_energy_annual,ntd:40022,electricity,2025-01-01T00:00:00Z,85636.423,"the agency's electricity, propulsion and battery (MWh)",Metropolitan Atlanta Rapid Transit Authority
+ntd_transit_energy_annual,ntd:40023,electricity,2025-01-01T00:00:00Z,82.581,"the agency's electricity, propulsion and battery (MWh)","Augusta Richmond County Transit Department, dba: Augusta Transit"
+ntd_transit_energy_annual,ntd:40025,electricity,2025-01-01T00:00:00Z,292.159,"the agency's electricity, propulsion and battery (MWh)",Chatham Area Transit Authority
+ntd_transit_energy_annual,ntd:40027,electricity,2025-01-01T00:00:00Z,3810.45,"the agency's electricity, propulsion and battery (MWh)",Pinellas Suncoast Transit Authority
+ntd_transit_energy_annual,ntd:40029,electricity,2025-01-01T00:00:00Z,0.0,"the agency's electricity, propulsion and battery (MWh)","Broward County Board of County Commissioners, dba: Broward County Transit Division"
+ntd_transit_energy_annual,ntd:40030,electricity,2025-01-01T00:00:00Z,59.575,"the agency's electricity, propulsion and battery (MWh)","City of Gainesville, FL, dba: Regional Transit System"
+ntd_transit_energy_annual,ntd:40034,electricity,2025-01-01T00:00:00Z,65977.74100000001,"the agency's electricity, propulsion and battery (MWh)",County of Miami-Dade
+ntd_transit_energy_annual,ntd:40035,electricity,2025-01-01T00:00:00Z,3.027,"the agency's electricity, propulsion and battery (MWh)",Central Florida Regional Transportation Authority
+ntd_transit_energy_annual,ntd:40036,electricity,2025-01-01T00:00:00Z,655.955,"the agency's electricity, propulsion and battery (MWh)",City of Tallahassee
+ntd_transit_energy_annual,ntd:40040,electricity,2025-01-01T00:00:00Z,1007.417,"the agency's electricity, propulsion and battery (MWh)",Jacksonville Transportation Authority
+ntd_transit_energy_annual,ntd:40041,electricity,2025-01-01T00:00:00Z,501.375,"the agency's electricity, propulsion and battery (MWh)",Hillsborough Area Regional Transit Authority
+ntd_transit_energy_annual,ntd:40042,electricity,2025-01-01T00:00:00Z,75.187,"the agency's electricity, propulsion and battery (MWh)",Birmingham-Jefferson County Transit Authority
+ntd_transit_energy_annual,ntd:40051,electricity,2025-01-01T00:00:00Z,387.681,"the agency's electricity, propulsion and battery (MWh)","Town of Chapel Hill, dba: Chapel Hill Transit"
+ntd_transit_energy_annual,ntd:40053,electricity,2025-01-01T00:00:00Z,74.98,"the agency's electricity, propulsion and battery (MWh)","Greenville Transit Authority, dba: Greenlink"
+ntd_transit_energy_annual,ntd:40087,electricity,2025-01-01T00:00:00Z,664.008,"the agency's electricity, propulsion and battery (MWh)","City of Durham, dba: GoDurham"
+ntd_transit_energy_annual,ntd:40093,electricity,2025-01-01T00:00:00Z,194.546,"the agency's electricity, propulsion and battery (MWh)","City of Greensboro, dba: Greensboro Transit Agency"
+ntd_transit_energy_annual,ntd:40094,electricity,2025-01-01T00:00:00Z,5027.544,"the agency's electricity, propulsion and battery (MWh)","Alternativa de Transporte Integrado , dba: Autoridad de Transporte Integrado"
+ntd_transit_energy_annual,ntd:40110,electricity,2025-01-01T00:00:00Z,1412.54,"the agency's electricity, propulsion and battery (MWh)",Charleston Area Regional Transportation Authority
+ntd_transit_energy_annual,ntd:40180,electricity,2025-01-01T00:00:00Z,804.183,"the agency's electricity, propulsion and battery (MWh)","University of Georgia, dba: Transportation and Parking Services"
+ntd_transit_energy_annual,ntd:40191,electricity,2025-01-01T00:00:00Z,4.516,"the agency's electricity, propulsion and battery (MWh)","Transit Authority of Central Kentucky, dba: TACK"
+ntd_transit_energy_annual,ntd:40252,electricity,2025-01-01T00:00:00Z,78.414,"the agency's electricity, propulsion and battery (MWh)","City Of Burlington, dba: Link Transit"
+ntd_transit_energy_annual,ntd:40950,electricity,2025-01-01T00:00:00Z,1.028,"the agency's electricity, propulsion and battery (MWh)","First Tennessee Human Resource Agency, dba: Northeast Tennessee Regional Public Transit"
+ntd_transit_energy_annual,ntd:43,electricity,2025-01-01T00:00:00Z,2259.358,"the agency's electricity, propulsion and battery (MWh)","Chelan Douglas PTBA , dba: Link Transit"
+ntd_transit_energy_annual,ntd:46,electricity,2025-01-01T00:00:00Z,100.841,"the agency's electricity, propulsion and battery (MWh)","City of Wilsonville, dba: South Metro Area Regional Transit"
+ntd_transit_energy_annual,ntd:5,electricity,2025-01-01T00:00:00Z,1612.285,"the agency's electricity, propulsion and battery (MWh)","City of Everett, dba: Everett Transit"
+ntd_transit_energy_annual,ntd:50002,electricity,2025-01-01T00:00:00Z,33.976,"the agency's electricity, propulsion and battery (MWh)","City of Green Bay, dba: Green Bay Metro"
+ntd_transit_energy_annual,ntd:50003,electricity,2025-01-01T00:00:00Z,91.909,"the agency's electricity, propulsion and battery (MWh)","City of Kenosha, dba: Kenosha Area Transit"
+ntd_transit_energy_annual,ntd:50004,electricity,2025-01-01T00:00:00Z,9.785,"the agency's electricity, propulsion and battery (MWh)","City of La Crosse, dba: City Of La Crosse MTU"
+ntd_transit_energy_annual,ntd:50005,electricity,2025-01-01T00:00:00Z,6029.217000000001,"the agency's electricity, propulsion and battery (MWh)",City of Madison
+ntd_transit_energy_annual,ntd:50006,electricity,2025-01-01T00:00:00Z,21.476,"the agency's electricity, propulsion and battery (MWh)","City of Racine, Wisconsin, dba: RYDE Racine"
+ntd_transit_energy_annual,ntd:50008,electricity,2025-01-01T00:00:00Z,1852.757,"the agency's electricity, propulsion and battery (MWh)","Milwaukee County, dba: Milwaukee County Transit System"
+ntd_transit_energy_annual,ntd:50010,electricity,2025-01-01T00:00:00Z,199.69,"the agency's electricity, propulsion and battery (MWh)",METRO Regional Transit Authority
+ntd_transit_energy_annual,ntd:50015,electricity,2025-01-01T00:00:00Z,30015.826,"the agency's electricity, propulsion and battery (MWh)",The Greater Cleveland Regional Transit Authority
+ntd_transit_energy_annual,ntd:50016,electricity,2025-01-01T00:00:00Z,1599.939,"the agency's electricity, propulsion and battery (MWh)",Central Ohio Transit Authority
+ntd_transit_energy_annual,ntd:50017,electricity,2025-01-01T00:00:00Z,3749.731,"the agency's electricity, propulsion and battery (MWh)",Greater Dayton Regional Transit Authority
+ntd_transit_energy_annual,ntd:50022,electricity,2025-01-01T00:00:00Z,78.15299999999999,"the agency's electricity, propulsion and battery (MWh)",Toledo Area Regional Transit Authority
+ntd_transit_energy_annual,ntd:50024,electricity,2025-01-01T00:00:00Z,5.9719999999999995,"the agency's electricity, propulsion and battery (MWh)",Western Reserve Transit Authority
+ntd_transit_energy_annual,ntd:50025,electricity,2025-01-01T00:00:00Z,148.991,"the agency's electricity, propulsion and battery (MWh)","Duluth Transit Authority, dba: DTA"
+ntd_transit_energy_annual,ntd:50027,electricity,2025-01-01T00:00:00Z,26642.347,"the agency's electricity, propulsion and battery (MWh)",Metro Transit
+ntd_transit_energy_annual,ntd:50031,electricity,2025-01-01T00:00:00Z,53.282,"the agency's electricity, propulsion and battery (MWh)",Suburban Mobility Authority for Regional Transportation
+ntd_transit_energy_annual,ntd:50032,electricity,2025-01-01T00:00:00Z,40.848,"the agency's electricity, propulsion and battery (MWh)","Mass Transportation Authority , dba: MTA Flint"
+ntd_transit_energy_annual,ntd:50033,electricity,2025-01-01T00:00:00Z,68.146,"the agency's electricity, propulsion and battery (MWh)","Interurban Transit Partnership, dba: The Rapid"
+ntd_transit_energy_annual,ntd:50045,electricity,2025-01-01T00:00:00Z,18.998,"the agency's electricity, propulsion and battery (MWh)",Gary Public Transportation Corporation
+ntd_transit_energy_annual,ntd:50047,electricity,2025-01-01T00:00:00Z,98.684,"the agency's electricity, propulsion and battery (MWh)","Bloomington-Normal Public Transit System, dba: Connect Transit"
+ntd_transit_energy_annual,ntd:50050,electricity,2025-01-01T00:00:00Z,4904.58,"the agency's electricity, propulsion and battery (MWh)","Indianapolis and Marion County Public Transportation, dba: IndyGo"
+ntd_transit_energy_annual,ntd:50056,electricity,2025-01-01T00:00:00Z,2.756,"the agency's electricity, propulsion and battery (MWh)","Greater Peoria Mass Transit District, dba: CityLink"
+ntd_transit_energy_annual,ntd:50057,electricity,2025-01-01T00:00:00Z,418.199,"the agency's electricity, propulsion and battery (MWh)",Rock Island County Metropolitan Mass Transit District
+ntd_transit_energy_annual,ntd:50058,electricity,2025-01-01T00:00:00Z,194.062,"the agency's electricity, propulsion and battery (MWh)",Rockford Mass Transit District
+ntd_transit_energy_annual,ntd:50066,electricity,2025-01-01T00:00:00Z,416439.403,"the agency's electricity, propulsion and battery (MWh)",Chicago Transit Authority
+ntd_transit_energy_annual,ntd:50092,electricity,2025-01-01T00:00:00Z,147.542,"the agency's electricity, propulsion and battery (MWh)","City of Rochester, Minnesota, dba: Rochester Public Transit"
+ntd_transit_energy_annual,ntd:50104,electricity,2025-01-01T00:00:00Z,21776.25,"the agency's electricity, propulsion and battery (MWh)","Northern Indiana Commuter Transportation District, dba: South Shore Line"
+ntd_transit_energy_annual,ntd:50110,electricity,2025-01-01T00:00:00Z,204.54,"the agency's electricity, propulsion and battery (MWh)","Bloomington Public Transportation Corporation, dba: Bloomington Transit"
+ntd_transit_energy_annual,ntd:50113,electricity,2025-01-01T00:00:00Z,38.809,"the agency's electricity, propulsion and battery (MWh)","Pace, the Suburban Bus Division of the Regional Transportation Authority, dba: Pace Suburban Bus"
+ntd_transit_energy_annual,ntd:50117,electricity,2025-01-01T00:00:00Z,895.197,"the agency's electricity, propulsion and battery (MWh)",Laketran
+ntd_transit_energy_annual,ntd:50118,electricity,2025-01-01T00:00:00Z,55334.736,"the agency's electricity, propulsion and battery (MWh)","Northeast Illinois Regional Commuter Railroad Corporation, dba: Metra"
+ntd_transit_energy_annual,ntd:50119,electricity,2025-01-01T00:00:00Z,0.0,"the agency's electricity, propulsion and battery (MWh)","City of Detroit, dba: Detroit Department of Transportation"
+ntd_transit_energy_annual,ntd:50141,electricity,2025-01-01T00:00:00Z,2953.662,"the agency's electricity, propulsion and battery (MWh)","Detroit Transportation Corporation, dba: Detroit People Mover"
+ntd_transit_energy_annual,ntd:50148,electricity,2025-01-01T00:00:00Z,17.335,"the agency's electricity, propulsion and battery (MWh)","Blue Water Area Transportation Commission, dba: Blue Water Area Transit"
+ntd_transit_energy_annual,ntd:50158,electricity,2025-01-01T00:00:00Z,397.53,"the agency's electricity, propulsion and battery (MWh)",University of Michigan Parking and Transportation Services
+ntd_transit_energy_annual,ntd:50413,electricity,2025-01-01T00:00:00Z,1.997,"the agency's electricity, propulsion and battery (MWh)",Bay Area Transportation Authority
+ntd_transit_energy_annual,ntd:50518,electricity,2025-01-01T00:00:00Z,4.369,"the agency's electricity, propulsion and battery (MWh)",SouthWest Transit
+ntd_transit_energy_annual,ntd:50519,electricity,2025-01-01T00:00:00Z,55.669,"the agency's electricity, propulsion and battery (MWh)",Minnesota Valley Transit Authority
+ntd_transit_energy_annual,ntd:50571,electricity,2025-01-01T00:00:00Z,2098.607,"the agency's electricity, propulsion and battery (MWh)",Regional Transit Authority of Southeast Michigan
+ntd_transit_energy_annual,ntd:55311,electricity,2025-01-01T00:00:00Z,1523.015,"the agency's electricity, propulsion and battery (MWh)","City of Cincinnati, dba: The Connector"
+ntd_transit_energy_annual,ntd:55312,electricity,2025-01-01T00:00:00Z,143.945,"the agency's electricity, propulsion and battery (MWh)","City of Milwaukee, dba: Milwaukee Streetcar System - The Hop Streetcar MKE"
+ntd_transit_energy_annual,ntd:58,electricity,2025-01-01T00:00:00Z,2871.902,"the agency's electricity, propulsion and battery (MWh)","City of Portland, dba: Portland Streetcar"
+ntd_transit_energy_annual,ntd:60006,electricity,2025-01-01T00:00:00Z,519.053,"the agency's electricity, propulsion and battery (MWh)","City of El Paso, dba: Sun Metro"
+ntd_transit_energy_annual,ntd:60007,electricity,2025-01-01T00:00:00Z,10.28,"the agency's electricity, propulsion and battery (MWh)","Fort Worth Transportation Authority, dba: Trinity Metro"
+ntd_transit_energy_annual,ntd:60008,electricity,2025-01-01T00:00:00Z,23981.707000000002,"the agency's electricity, propulsion and battery (MWh)","Metropolitan Transit Authority of Harris County, Texas , dba: METRO"
+ntd_transit_energy_annual,ntd:60010,electricity,2025-01-01T00:00:00Z,0.0,"the agency's electricity, propulsion and battery (MWh)","City of Lubbock, dba: Citibus"
+ntd_transit_energy_annual,ntd:60011,electricity,2025-01-01T00:00:00Z,366.0,"the agency's electricity, propulsion and battery (MWh)","VIA Metropolitan Transit, dba: VIA"
+ntd_transit_energy_annual,ntd:60017,electricity,2025-01-01T00:00:00Z,1915.618,"the agency's electricity, propulsion and battery (MWh)","Central Oklahoma Transportation and Parking Authority, dba: EMBARK"
+ntd_transit_energy_annual,ntd:60018,electricity,2025-01-01T00:00:00Z,0.0,"the agency's electricity, propulsion and battery (MWh)","Metropolitan Tulsa Transit Authority, dba: Tulsa Transit, MetroLink Tulsa"
+ntd_transit_energy_annual,ntd:60019,electricity,2025-01-01T00:00:00Z,148.185,"the agency's electricity, propulsion and battery (MWh)","City of Albuquerque, dba: ABQRIDE"
+ntd_transit_energy_annual,ntd:60022,electricity,2025-01-01T00:00:00Z,460.2,"the agency's electricity, propulsion and battery (MWh)",Capital Area Transit System
+ntd_transit_energy_annual,ntd:60024,electricity,2025-01-01T00:00:00Z,0.0,"the agency's electricity, propulsion and battery (MWh)","City of Shreveport, dba: SporTran"
+ntd_transit_energy_annual,ntd:60032,electricity,2025-01-01T00:00:00Z,3475.444,"the agency's electricity, propulsion and battery (MWh)",New Orleans Regional Transit Authority
+ntd_transit_energy_annual,ntd:60033,electricity,2025-01-01T00:00:00Z,302.85,"the agency's electricity, propulsion and battery (MWh)","Rock Region Metropolitan Transit Authority, dba: Rock Region METRO"
+ntd_transit_energy_annual,ntd:60048,electricity,2025-01-01T00:00:00Z,1246.473,"the agency's electricity, propulsion and battery (MWh)","Capital Metropolitan Transportation Authority, dba: Capital Metro"
+ntd_transit_energy_annual,ntd:60056,electricity,2025-01-01T00:00:00Z,119002.18,"the agency's electricity, propulsion and battery (MWh)",Dallas Area Rapid Transit
+ntd_transit_energy_annual,ntd:60077,electricity,2025-01-01T00:00:00Z,2.762,"the agency's electricity, propulsion and battery (MWh)","City of Santa Fe, dba: Santa Fe Trails"
+ntd_transit_energy_annual,ntd:60114,electricity,2025-01-01T00:00:00Z,16.693,"the agency's electricity, propulsion and battery (MWh)",STAR Transit
+ntd_transit_energy_annual,ntd:60133,electricity,2025-01-01T00:00:00Z,271.102,"the agency's electricity, propulsion and battery (MWh)",McKinney Avenue Transit Authority
+ntd_transit_energy_annual,ntd:60273,electricity,2025-01-01T00:00:00Z,130.1,"the agency's electricity, propulsion and battery (MWh)",University of Texas Rio Grande Valley
+ntd_transit_energy_annual,ntd:60278,electricity,2025-01-01T00:00:00Z,26.09,"the agency's electricity, propulsion and battery (MWh)",Texas A&M University
+ntd_transit_energy_annual,ntd:7,electricity,2025-01-01T00:00:00Z,1656.616,"the agency's electricity, propulsion and battery (MWh)",Lane Transit District
+ntd_transit_energy_annual,ntd:70001,electricity,2025-01-01T00:00:00Z,34.742,"the agency's electricity, propulsion and battery (MWh)","City of Lincoln, dba: StarTran"
+ntd_transit_energy_annual,ntd:70002,electricity,2025-01-01T00:00:00Z,35.838,"the agency's electricity, propulsion and battery (MWh)","Regional Metropolitan Transit Authority of Omaha, dba: Metro Transit"
+ntd_transit_energy_annual,ntd:70003,electricity,2025-01-01T00:00:00Z,75.28,"the agency's electricity, propulsion and battery (MWh)","City of Springfield, dba: City Utilities of Springfield MO"
+ntd_transit_energy_annual,ntd:70005,electricity,2025-01-01T00:00:00Z,313.045,"the agency's electricity, propulsion and battery (MWh)",Kansas City Area Transportation Authority
+ntd_transit_energy_annual,ntd:70006,electricity,2025-01-01T00:00:00Z,32277.078,"the agency's electricity, propulsion and battery (MWh)","Bi-State Development Agency of the Missouri-Illinois Metropolitan District, dba: (St. Louis) Metro"
+ntd_transit_energy_annual,ntd:70010,electricity,2025-01-01T00:00:00Z,0.0,"the agency's electricity, propulsion and battery (MWh)",Des Moines Area Regional Transit Authority
+ntd_transit_energy_annual,ntd:70015,electricity,2025-01-01T00:00:00Z,413.43,"the agency's electricity, propulsion and battery (MWh)","City of Wichita, dba: Wichita Transit"
+ntd_transit_energy_annual,ntd:70016,electricity,2025-01-01T00:00:00Z,120.61,"the agency's electricity, propulsion and battery (MWh)","City of Columbia, dba: GoCOMO"
+ntd_transit_energy_annual,ntd:70018,electricity,2025-01-01T00:00:00Z,95.078,"the agency's electricity, propulsion and battery (MWh)","City of Iowa City, dba: Iowa City Transit"
+ntd_transit_energy_annual,ntd:70041,electricity,2025-01-01T00:00:00Z,98.736,"the agency's electricity, propulsion and battery (MWh)","Ames Transit Agency, dba: CyRide"
+ntd_transit_energy_annual,ntd:70045,electricity,2025-01-01T00:00:00Z,0.902,"the agency's electricity, propulsion and battery (MWh)","County of Johnson, Iowa, dba: Johnson County SEATS"
+ntd_transit_energy_annual,ntd:70048,electricity,2025-01-01T00:00:00Z,436.194,"the agency's electricity, propulsion and battery (MWh)","City of Lawrence, dba: Lawrence Transit"
+ntd_transit_energy_annual,ntd:70057,electricity,2025-01-01T00:00:00Z,181.716,"the agency's electricity, propulsion and battery (MWh)",Loop Trolley Transportation Development District
+ntd_transit_energy_annual,ntd:70271,electricity,2025-01-01T00:00:00Z,2084.429,"the agency's electricity, propulsion and battery (MWh)","Kansas City, City of Missouri, dba: Kansas City Streetcar"
+ntd_transit_energy_annual,ntd:8,electricity,2025-01-01T00:00:00Z,54466.293000000005,"the agency's electricity, propulsion and battery (MWh)","Tri-County Metropolitan Transportation District of Oregon, dba: TriMet"
+ntd_transit_energy_annual,ntd:80001,electricity,2025-01-01T00:00:00Z,47331.35800000001,"the agency's electricity, propulsion and battery (MWh)",Utah Transit Authority
+ntd_transit_energy_annual,ntd:80004,electricity,2025-01-01T00:00:00Z,12.406,"the agency's electricity, propulsion and battery (MWh)","City of Billings, dba: Billings Metropolitan Transit System"
+ntd_transit_energy_annual,ntd:80005,electricity,2025-01-01T00:00:00Z,44.936,"the agency's electricity, propulsion and battery (MWh)","City of Colorado Springs, dba: Mountain Metropolitan Transit"
+ntd_transit_energy_annual,ntd:80006,electricity,2025-01-01T00:00:00Z,92350.719,"the agency's electricity, propulsion and battery (MWh)","Denver Regional Transportation District, dba: RTD-Denver"
+ntd_transit_energy_annual,ntd:80009,electricity,2025-01-01T00:00:00Z,1005.296,"the agency's electricity, propulsion and battery (MWh)","Missoula Urban Transportation District, dba: Mountain Line"
+ntd_transit_energy_annual,ntd:80011,electricity,2025-01-01T00:00:00Z,330.979,"the agency's electricity, propulsion and battery (MWh)","City of Fort Collins, dba: Transfort"
+ntd_transit_energy_annual,ntd:80107,electricity,2025-01-01T00:00:00Z,125.609,"the agency's electricity, propulsion and battery (MWh)","University of Montana, dba: ASUM Transportation"
+ntd_transit_energy_annual,ntd:80285,electricity,2025-01-01T00:00:00Z,40.257,"the agency's electricity, propulsion and battery (MWh)","Via Mobility Services, dba: Via"
+ntd_transit_energy_annual,ntd:90001,electricity,2025-01-01T00:00:00Z,1065.55,"the agency's electricity, propulsion and battery (MWh)",Regional Transportation Commission of Washoe County
+ntd_transit_energy_annual,ntd:90002,electricity,2025-01-01T00:00:00Z,22664.377,"the agency's electricity, propulsion and battery (MWh)",City and County of Honolulu
+ntd_transit_energy_annual,ntd:90003,electricity,2025-01-01T00:00:00Z,298696.17199999996,"the agency's electricity, propulsion and battery (MWh)","San Francisco Bay Area Rapid Transit District, dba: SF BART"
+ntd_transit_energy_annual,ntd:90006,electricity,2025-01-01T00:00:00Z,258.253,"the agency's electricity, propulsion and battery (MWh)",Santa Cruz Metropolitan Transit District
+ntd_transit_energy_annual,ntd:90008,electricity,2025-01-01T00:00:00Z,849.886,"the agency's electricity, propulsion and battery (MWh)","City of Santa Monica, dba: Big Blue Bus"
+ntd_transit_energy_annual,ntd:90009,electricity,2025-01-01T00:00:00Z,724.337,"the agency's electricity, propulsion and battery (MWh)","San Mateo County Transit District, dba: SamTrans"
+ntd_transit_energy_annual,ntd:90012,electricity,2025-01-01T00:00:00Z,1537.03,"the agency's electricity, propulsion and battery (MWh)","San Joaquin Regional Transit District, dba: San Joaquin RTD"
+ntd_transit_energy_annual,ntd:90013,electricity,2025-01-01T00:00:00Z,16273.137,"the agency's electricity, propulsion and battery (MWh)","Santa Clara Valley Transportation Authority, dba: Valley Transportation Authority"
+ntd_transit_energy_annual,ntd:90014,electricity,2025-01-01T00:00:00Z,1276.952,"the agency's electricity, propulsion and battery (MWh)","Alameda-Contra Costa Transit District, dba: AC Transit"
+ntd_transit_energy_annual,ntd:90015,electricity,2025-01-01T00:00:00Z,95629.036,"the agency's electricity, propulsion and battery (MWh)","City and County of San Francisco, dba: San Francisco Municipal Transportation Agency"
+ntd_transit_energy_annual,ntd:90017,electricity,2025-01-01T00:00:00Z,171.231,"the agency's electricity, propulsion and battery (MWh)","City of Santa Rosa, dba: Santa Rosa CityBus"
+ntd_transit_energy_annual,ntd:90019,electricity,2025-01-01T00:00:00Z,27425.543999999998,"the agency's electricity, propulsion and battery (MWh)","Sacramento Regional Transit District, dba: Sacramento RT"
+ntd_transit_energy_annual,ntd:90020,electricity,2025-01-01T00:00:00Z,373.999,"the agency's electricity, propulsion and battery (MWh)",Santa Barbara Metropolitan Transit District
+ntd_transit_energy_annual,ntd:90022,electricity,2025-01-01T00:00:00Z,356.752,"the agency's electricity, propulsion and battery (MWh)","City of Norwalk, dba: Norwalk Transit System"
+ntd_transit_energy_annual,ntd:90023,electricity,2025-01-01T00:00:00Z,2626.136,"the agency's electricity, propulsion and battery (MWh)",Long Beach Transit
+ntd_transit_energy_annual,ntd:90026,electricity,2025-01-01T00:00:00Z,66224.329,"the agency's electricity, propulsion and battery (MWh)",San Diego Metropolitan Transit System
+ntd_transit_energy_annual,ntd:90027,electricity,2025-01-01T00:00:00Z,32.011,"the agency's electricity, propulsion and battery (MWh)","City of Fresno, dba: Fresno Area Express"
+ntd_transit_energy_annual,ntd:90029,electricity,2025-01-01T00:00:00Z,304.192,"the agency's electricity, propulsion and battery (MWh)","Omnitrans, dba: OMNI"
+ntd_transit_energy_annual,ntd:90030,electricity,2025-01-01T00:00:00Z,305.989,"the agency's electricity, propulsion and battery (MWh)",North County Transit District
+ntd_transit_energy_annual,ntd:90033,electricity,2025-01-01T00:00:00Z,1239.736,"the agency's electricity, propulsion and battery (MWh)","City of Tucson, dba: Sun Tran"
+ntd_transit_energy_annual,ntd:90035,electricity,2025-01-01T00:00:00Z,7.809,"the agency's electricity, propulsion and battery (MWh)",Gold Coast Transit District
+ntd_transit_energy_annual,ntd:90036,electricity,2025-01-01T00:00:00Z,361.969,"the agency's electricity, propulsion and battery (MWh)",Orange County Transportation Authority
+ntd_transit_energy_annual,ntd:90039,electricity,2025-01-01T00:00:00Z,88.913,"the agency's electricity, propulsion and battery (MWh)","City of Culver City, dba: Culver CityBus"
+ntd_transit_energy_annual,ntd:90042,electricity,2025-01-01T00:00:00Z,194.84199999999998,"the agency's electricity, propulsion and battery (MWh)","City of Gardena, dba: GTrans"
+ntd_transit_energy_annual,ntd:90043,electricity,2025-01-01T00:00:00Z,28.922,"the agency's electricity, propulsion and battery (MWh)","City of Commerce, dba: City of Commerce Transit"
+ntd_transit_energy_annual,ntd:90045,electricity,2025-01-01T00:00:00Z,109.852,"the agency's electricity, propulsion and battery (MWh)",Regional Transportation Commission of Southern Nevada
+ntd_transit_energy_annual,ntd:90062,electricity,2025-01-01T00:00:00Z,67.563,"the agency's electricity, propulsion and battery (MWh)",Monterey-Salinas Transit
+ntd_transit_energy_annual,ntd:90078,electricity,2025-01-01T00:00:00Z,54.047,"the agency's electricity, propulsion and battery (MWh)","Central Contra Costa Transit Authority, dba: County Connection"
+ntd_transit_energy_annual,ntd:90079,electricity,2025-01-01T00:00:00Z,133.654,"the agency's electricity, propulsion and battery (MWh)","SunLine Transit Agency, dba: SunLine"
+ntd_transit_energy_annual,ntd:90087,electricity,2025-01-01T00:00:00Z,186.678,"the agency's electricity, propulsion and battery (MWh)","City of Santa Maria, dba: Santa Maria Regional Transit"
+ntd_transit_energy_annual,ntd:90088,electricity,2025-01-01T00:00:00Z,177.618,"the agency's electricity, propulsion and battery (MWh)","Napa Valley Transportation Authority, dba: NVTA"
+ntd_transit_energy_annual,ntd:90089,electricity,2025-01-01T00:00:00Z,158.357,"the agency's electricity, propulsion and battery (MWh)","County of Sonoma, dba: Sonoma County Transit"
+ntd_transit_energy_annual,ntd:90090,electricity,2025-01-01T00:00:00Z,17.593,"the agency's electricity, propulsion and battery (MWh)",Yolo County Transportation District
+ntd_transit_energy_annual,ntd:90091,electricity,2025-01-01T00:00:00Z,196.61,"the agency's electricity, propulsion and battery (MWh)","City of Visalia, dba: Visalia Transit"
+ntd_transit_energy_annual,ntd:90092,electricity,2025-01-01T00:00:00Z,63.434,"the agency's electricity, propulsion and battery (MWh)","City of Fairfield, California, dba: FAST Transit"
+ntd_transit_energy_annual,ntd:90094,electricity,2025-01-01T00:00:00Z,0.0,"the agency's electricity, propulsion and battery (MWh)","Metropolitan Transportation Commission, dba: MTC"
+ntd_transit_energy_annual,ntd:90095,electricity,2025-01-01T00:00:00Z,161.603,"the agency's electricity, propulsion and battery (MWh)","San Diego Association of Governments, dba: SANDAG"
+ntd_transit_energy_annual,ntd:90121,electricity,2025-01-01T00:00:00Z,9599.794000000002,"the agency's electricity, propulsion and battery (MWh)",Antelope Valley Transit Authority
+ntd_transit_energy_annual,ntd:90134,electricity,2025-01-01T00:00:00Z,55321.872,"the agency's electricity, propulsion and battery (MWh)","Peninsula Corridor Joint Powers Board, dba: Caltrain"
+ntd_transit_energy_annual,ntd:90142,electricity,2025-01-01T00:00:00Z,381.512,"the agency's electricity, propulsion and battery (MWh)","University of California, Davis, dba: Unitrans"
+ntd_transit_energy_annual,ntd:90146,electricity,2025-01-01T00:00:00Z,585.474,"the agency's electricity, propulsion and battery (MWh)",Foothill Transit
+ntd_transit_energy_annual,ntd:90147,electricity,2025-01-01T00:00:00Z,2945.402,"the agency's electricity, propulsion and battery (MWh)",City of Los Angeles
+ntd_transit_energy_annual,ntd:90148,electricity,2025-01-01T00:00:00Z,491.573,"the agency's electricity, propulsion and battery (MWh)",Victor Valley Transit Authority
+ntd_transit_energy_annual,ntd:90154,electricity,2025-01-01T00:00:00Z,218280.006,"the agency's electricity, propulsion and battery (MWh)","Los Angeles County Metropolitan Transportation Authority, dba: Metro"
+ntd_transit_energy_annual,ntd:90156,electricity,2025-01-01T00:00:00Z,71.756,"the agency's electricity, propulsion and battery (MWh)","City of San Luis Obispo, dba: SLO Transit"
+ntd_transit_energy_annual,ntd:90162,electricity,2025-01-01T00:00:00Z,161.802,"the agency's electricity, propulsion and battery (MWh)","The Eastern Contra Costa Transit Authority, dba: Tri Delta Transit"
+ntd_transit_energy_annual,ntd:90171,electricity,2025-01-01T00:00:00Z,31.621,"the agency's electricity, propulsion and battery (MWh)","City of Santa Clarita, dba: Santa Clarita Transit"
+ntd_transit_energy_annual,ntd:90173,electricity,2025-01-01T00:00:00Z,309.457,"the agency's electricity, propulsion and battery (MWh)","Transit Joint Powers Authority for Merced County, dba: Merced The Bus"
+ntd_transit_energy_annual,ntd:90200,electricity,2025-01-01T00:00:00Z,16.78,"the agency's electricity, propulsion and battery (MWh)",Kings County Area Public Transit Agency
+ntd_transit_energy_annual,ntd:90206,electricity,2025-01-01T00:00:00Z,166.332,"the agency's electricity, propulsion and battery (MWh)",San Luis Obispo Regional Transit Authority
+ntd_transit_energy_annual,ntd:90209,electricity,2025-01-01T00:00:00Z,35758.75,"the agency's electricity, propulsion and battery (MWh)","Valley Metro Rail, Inc."
+ntd_transit_energy_annual,ntd:90211,electricity,2025-01-01T00:00:00Z,2418.8909999999996,"the agency's electricity, propulsion and battery (MWh)","Anaheim Transportation Network, dba: Anaheim Regional Transportation"
+ntd_transit_energy_annual,ntd:90219,electricity,2025-01-01T00:00:00Z,81.691,"the agency's electricity, propulsion and battery (MWh)","Northern Arizona Intergovernmental Public Transportation Authority, dba: Mountain Line"
+ntd_transit_energy_annual,ntd:90230,electricity,2025-01-01T00:00:00Z,1.307,"the agency's electricity, propulsion and battery (MWh)","California Vanpool Authority, dba: CalVans"
+ntd_transit_energy_annual,ntd:90232,electricity,2025-01-01T00:00:00Z,66.808,"the agency's electricity, propulsion and battery (MWh)","Solano County Transit, dba: SolTrans"
+ntd_transit_energy_annual,ntd:90234,electricity,2025-01-01T00:00:00Z,366.967,"the agency's electricity, propulsion and battery (MWh)","Marin County Transit District, dba: Marin Transit"
+ntd_transit_energy_annual,ntd:90299,electricity,2025-01-01T00:00:00Z,17.786,"the agency's electricity, propulsion and battery (MWh)",Sonoma-Marin Area Rail Transit District
+ntd_transit_energy_annual,ntd:90303,electricity,2025-01-01T00:00:00Z,2.361,"the agency's electricity, propulsion and battery (MWh)","Santa Barbara County Association of Governments, dba: Clean Air Express"
+ntd_transit_energy_annual,ntd:90306,electricity,2025-01-01T00:00:00Z,130.805,"the agency's electricity, propulsion and battery (MWh)",Stanislaus Regional Transit Authority
+ntd_transit_energy_annual,ntd:90310,electricity,2025-01-01T00:00:00Z,107.157,"the agency's electricity, propulsion and battery (MWh)",Tulare County Regional Transit Agency
+ntd_transit_energy_annual,ntd:90313,electricity,2025-01-01T00:00:00Z,13.796,"the agency's electricity, propulsion and battery (MWh)","City of Clovis, dba: Clovis Transit"
+ntd_transit_energy_annual,ntd:91092,electricity,2025-01-01T00:00:00Z,47.05,"the agency's electricity, propulsion and battery (MWh)",Tahoe Transportation District
+ntd_transit_energy_annual,ntd:99424,electricity,2025-01-01T00:00:00Z,5.875,"the agency's electricity, propulsion and battery (MWh)","City of Pasadena, dba: Pasadena Transit"
+ntd_transit_energy_annual,ntd:US,electric_battery,2022-01-01T00:00:00Z,48863.901,every agency's electric_battery (MWh),2022
+ntd_transit_energy_annual,ntd:US,electric_propulsion,2022-01-01T00:00:00Z,5499278.97,every agency's electric_propulsion (MWh),2022
+ntd_transit_energy_annual,ntd:US,electric_battery,2023-01-01T00:00:00Z,71390.443,every agency's electric_battery (MWh),2023
+ntd_transit_energy_annual,ntd:US,electric_propulsion,2023-01-01T00:00:00Z,6060974.798,every agency's electric_propulsion (MWh),2023
+ntd_transit_energy_annual,ntd:US,electric_battery,2024-01-01T00:00:00Z,90606.405,every agency's electric_battery (MWh),2024
+ntd_transit_energy_annual,ntd:US,electric_propulsion,2024-01-01T00:00:00Z,6291946.41,every agency's electric_propulsion (MWh),2024
+ntd_transit_energy_annual,ntd:US,electric_battery,2025-01-01T00:00:00Z,112166.664,every agency's electric_battery (MWh),2025
+ntd_transit_energy_annual,ntd:US,electric_propulsion,2025-01-01T00:00:00Z,6666445.4,every agency's electric_propulsion (MWh),2025

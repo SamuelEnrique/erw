@@ -1,0 +1,70 @@
+# Chain 920, q1166: In which states did the most homes pay time-of-use prices for electricity in 2025, and how many homes in all, against 2020?
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:05Z
+# Careful: EIA-861's dynamic pricing file: homes (residential customers) enrolled in a utility's dynamic pricing programs, which EIA counts together (time-of-use, real-time, variable peak, critical peak pricing and critical peak rebates); summed over each state's utilities. EIA's time-of-use flag marks a utility that offers it, not the homes on it.
+# eia861_dynamic_pricing: Retrieved: 20261023T031259Z (UTC) by warehouse/connectors/eia861_programs.py (the zips as saved by earlier runs)
+# eia861_dynamic_pricing: Source: eia:eia861:dynamic_pricing U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Dynamic_Pricing_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_dynamic_pricing: File holds 33157 rows, one snapshot; the previous file held 33157 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861_dynamic_pricing,eia861_dp:AK,customers_enrolled_residential,2025-01-01T00:00:00Z,411.0,"homes enrolled in dynamic pricing, the state's utilities summed",AK
+eia861_dynamic_pricing,eia861_dp:AL,customers_enrolled_residential,2025-01-01T00:00:00Z,6180.0,"homes enrolled in dynamic pricing, the state's utilities summed",AL
+eia861_dynamic_pricing,eia861_dp:AR,customers_enrolled_residential,2025-01-01T00:00:00Z,116534.0,"homes enrolled in dynamic pricing, the state's utilities summed",AR
+eia861_dynamic_pricing,eia861_dp:AZ,customers_enrolled_residential,2025-01-01T00:00:00Z,1208178.0,"homes enrolled in dynamic pricing, the state's utilities summed",AZ
+eia861_dynamic_pricing,eia861_dp:CA,customers_enrolled_residential,2025-01-01T00:00:00Z,7000315.0,"homes enrolled in dynamic pricing, the state's utilities summed",CA
+eia861_dynamic_pricing,eia861_dp:CO,customers_enrolled_residential,2025-01-01T00:00:00Z,1515338.0,"homes enrolled in dynamic pricing, the state's utilities summed",CO
+eia861_dynamic_pricing,eia861_dp:CT,customers_enrolled_residential,2025-01-01T00:00:00Z,71671.0,"homes enrolled in dynamic pricing, the state's utilities summed",CT
+eia861_dynamic_pricing,eia861_dp:DC,customers_enrolled_residential,2025-01-01T00:00:00Z,0.0,"homes enrolled in dynamic pricing, the state's utilities summed",DC
+eia861_dynamic_pricing,eia861_dp:DE,customers_enrolled_residential,2025-01-01T00:00:00Z,262644.0,"homes enrolled in dynamic pricing, the state's utilities summed",DE
+eia861_dynamic_pricing,eia861_dp:FL,customers_enrolled_residential,2025-01-01T00:00:00Z,9562.0,"homes enrolled in dynamic pricing, the state's utilities summed",FL
+eia861_dynamic_pricing,eia861_dp:GA,customers_enrolled_residential,2025-01-01T00:00:00Z,81864.0,"homes enrolled in dynamic pricing, the state's utilities summed",GA
+eia861_dynamic_pricing,eia861_dp:HI,customers_enrolled_residential,2025-01-01T00:00:00Z,19155.0,"homes enrolled in dynamic pricing, the state's utilities summed",HI
+eia861_dynamic_pricing,eia861_dp:IA,customers_enrolled_residential,2025-01-01T00:00:00Z,87149.0,"homes enrolled in dynamic pricing, the state's utilities summed",IA
+eia861_dynamic_pricing,eia861_dp:ID,customers_enrolled_residential,2025-01-01T00:00:00Z,10514.0,"homes enrolled in dynamic pricing, the state's utilities summed",ID
+eia861_dynamic_pricing,eia861_dp:IL,customers_enrolled_residential,2025-01-01T00:00:00Z,551197.0,"homes enrolled in dynamic pricing, the state's utilities summed",IL
+eia861_dynamic_pricing,eia861_dp:IN,customers_enrolled_residential,2025-01-01T00:00:00Z,120570.0,"homes enrolled in dynamic pricing, the state's utilities summed",IN
+eia861_dynamic_pricing,eia861_dp:KS,customers_enrolled_residential,2025-01-01T00:00:00Z,28923.0,"homes enrolled in dynamic pricing, the state's utilities summed",KS
+eia861_dynamic_pricing,eia861_dp:KY,customers_enrolled_residential,2025-01-01T00:00:00Z,7130.0,"homes enrolled in dynamic pricing, the state's utilities summed",KY
+eia861_dynamic_pricing,eia861_dp:LA,customers_enrolled_residential,2025-01-01T00:00:00Z,210727.0,"homes enrolled in dynamic pricing, the state's utilities summed",LA
+eia861_dynamic_pricing,eia861_dp:MA,customers_enrolled_residential,2025-01-01T00:00:00Z,5782.0,"homes enrolled in dynamic pricing, the state's utilities summed",MA
+eia861_dynamic_pricing,eia861_dp:MD,customers_enrolled_residential,2025-01-01T00:00:00Z,1706752.0,"homes enrolled in dynamic pricing, the state's utilities summed",MD
+eia861_dynamic_pricing,eia861_dp:ME,customers_enrolled_residential,2025-01-01T00:00:00Z,9990.0,"homes enrolled in dynamic pricing, the state's utilities summed",ME
+eia861_dynamic_pricing,eia861_dp:MI,customers_enrolled_residential,2025-01-01T00:00:00Z,1771633.0,"homes enrolled in dynamic pricing, the state's utilities summed",MI
+eia861_dynamic_pricing,eia861_dp:MN,customers_enrolled_residential,2025-01-01T00:00:00Z,82871.0,"homes enrolled in dynamic pricing, the state's utilities summed",MN
+eia861_dynamic_pricing,eia861_dp:MO,customers_enrolled_residential,2025-01-01T00:00:00Z,1572054.0,"homes enrolled in dynamic pricing, the state's utilities summed",MO
+eia861_dynamic_pricing,eia861_dp:MS,customers_enrolled_residential,2025-01-01T00:00:00Z,29076.0,"homes enrolled in dynamic pricing, the state's utilities summed",MS
+eia861_dynamic_pricing,eia861_dp:MT,customers_enrolled_residential,2025-01-01T00:00:00Z,96040.0,"homes enrolled in dynamic pricing, the state's utilities summed",MT
+eia861_dynamic_pricing,eia861_dp:NC,customers_enrolled_residential,2025-01-01T00:00:00Z,253278.0,"homes enrolled in dynamic pricing, the state's utilities summed",NC
+eia861_dynamic_pricing,eia861_dp:ND,customers_enrolled_residential,2025-01-01T00:00:00Z,34948.0,"homes enrolled in dynamic pricing, the state's utilities summed",ND
+eia861_dynamic_pricing,eia861_dp:NE,customers_enrolled_residential,2025-01-01T00:00:00Z,2506.0,"homes enrolled in dynamic pricing, the state's utilities summed",NE
+eia861_dynamic_pricing,eia861_dp:NH,customers_enrolled_residential,2025-01-01T00:00:00Z,819.0,"homes enrolled in dynamic pricing, the state's utilities summed",NH
+eia861_dynamic_pricing,eia861_dp:NJ,customers_enrolled_residential,2025-01-01T00:00:00Z,14445.0,"homes enrolled in dynamic pricing, the state's utilities summed",NJ
+eia861_dynamic_pricing,eia861_dp:NM,customers_enrolled_residential,2025-01-01T00:00:00Z,10849.0,"homes enrolled in dynamic pricing, the state's utilities summed",NM
+eia861_dynamic_pricing,eia861_dp:NV,customers_enrolled_residential,2025-01-01T00:00:00Z,21696.0,"homes enrolled in dynamic pricing, the state's utilities summed",NV
+eia861_dynamic_pricing,eia861_dp:NY,customers_enrolled_residential,2025-01-01T00:00:00Z,142896.0,"homes enrolled in dynamic pricing, the state's utilities summed",NY
+eia861_dynamic_pricing,eia861_dp:OH,customers_enrolled_residential,2025-01-01T00:00:00Z,36905.0,"homes enrolled in dynamic pricing, the state's utilities summed",OH
+eia861_dynamic_pricing,eia861_dp:OK,customers_enrolled_residential,2025-01-01T00:00:00Z,627903.0,"homes enrolled in dynamic pricing, the state's utilities summed",OK
+eia861_dynamic_pricing,eia861_dp:OR,customers_enrolled_residential,2025-01-01T00:00:00Z,26497.0,"homes enrolled in dynamic pricing, the state's utilities summed",OR
+eia861_dynamic_pricing,eia861_dp:PA,customers_enrolled_residential,2025-01-01T00:00:00Z,8577.0,"homes enrolled in dynamic pricing, the state's utilities summed",PA
+eia861_dynamic_pricing,eia861_dp:PR,customers_enrolled_residential,2025-01-01T00:00:00Z,0.0,"homes enrolled in dynamic pricing, the state's utilities summed",PR
+eia861_dynamic_pricing,eia861_dp:RI,customers_enrolled_residential,2025-01-01T00:00:00Z,34.0,"homes enrolled in dynamic pricing, the state's utilities summed",RI
+eia861_dynamic_pricing,eia861_dp:SC,customers_enrolled_residential,2025-01-01T00:00:00Z,201275.0,"homes enrolled in dynamic pricing, the state's utilities summed",SC
+eia861_dynamic_pricing,eia861_dp:SD,customers_enrolled_residential,2025-01-01T00:00:00Z,13667.0,"homes enrolled in dynamic pricing, the state's utilities summed",SD
+eia861_dynamic_pricing,eia861_dp:TN,customers_enrolled_residential,2025-01-01T00:00:00Z,10152.0,"homes enrolled in dynamic pricing, the state's utilities summed",TN
+eia861_dynamic_pricing,eia861_dp:TX,customers_enrolled_residential,2025-01-01T00:00:00Z,341818.0,"homes enrolled in dynamic pricing, the state's utilities summed",TX
+eia861_dynamic_pricing,eia861_dp:UT,customers_enrolled_residential,2025-01-01T00:00:00Z,5292.0,"homes enrolled in dynamic pricing, the state's utilities summed",UT
+eia861_dynamic_pricing,eia861_dp:VA,customers_enrolled_residential,2025-01-01T00:00:00Z,21896.0,"homes enrolled in dynamic pricing, the state's utilities summed",VA
+eia861_dynamic_pricing,eia861_dp:VT,customers_enrolled_residential,2025-01-01T00:00:00Z,9282.0,"homes enrolled in dynamic pricing, the state's utilities summed",VT
+eia861_dynamic_pricing,eia861_dp:WA,customers_enrolled_residential,2025-01-01T00:00:00Z,344.0,"homes enrolled in dynamic pricing, the state's utilities summed",WA
+eia861_dynamic_pricing,eia861_dp:WI,customers_enrolled_residential,2025-01-01T00:00:00Z,51137.0,"homes enrolled in dynamic pricing, the state's utilities summed",WI
+eia861_dynamic_pricing,eia861_dp:WV,customers_enrolled_residential,2025-01-01T00:00:00Z,2670.0,"homes enrolled in dynamic pricing, the state's utilities summed",WV
+eia861_dynamic_pricing,eia861_dp:WY,customers_enrolled_residential,2025-01-01T00:00:00Z,1820.0,"homes enrolled in dynamic pricing, the state's utilities summed",WY
+eia861_dynamic_pricing,eia861_dp:US,customers_enrolled_residential,2015-01-01T00:00:00Z,5866858.0,"homes enrolled in dynamic pricing, every utility",2015
+eia861_dynamic_pricing,eia861_dp:US,customers_enrolled_residential,2016-01-01T00:00:00Z,6078766.0,"homes enrolled in dynamic pricing, every utility",2016
+eia861_dynamic_pricing,eia861_dp:US,customers_enrolled_residential,2017-01-01T00:00:00Z,6565552.0,"homes enrolled in dynamic pricing, every utility",2017
+eia861_dynamic_pricing,eia861_dp:US,customers_enrolled_residential,2018-01-01T00:00:00Z,7203670.0,"homes enrolled in dynamic pricing, every utility",2018
+eia861_dynamic_pricing,eia861_dp:US,customers_enrolled_residential,2019-01-01T00:00:00Z,8792874.0,"homes enrolled in dynamic pricing, every utility",2019
+eia861_dynamic_pricing,eia861_dp:US,customers_enrolled_residential,2020-01-01T00:00:00Z,9978213.0,"homes enrolled in dynamic pricing, every utility",2020
+eia861_dynamic_pricing,eia861_dp:US,customers_enrolled_residential,2021-01-01T00:00:00Z,12328505.0,"homes enrolled in dynamic pricing, every utility",2021
+eia861_dynamic_pricing,eia861_dp:US,customers_enrolled_residential,2022-01-01T00:00:00Z,13188173.0,"homes enrolled in dynamic pricing, every utility",2022
+eia861_dynamic_pricing,eia861_dp:US,customers_enrolled_residential,2023-01-01T00:00:00Z,15604253.0,"homes enrolled in dynamic pricing, every utility",2023
+eia861_dynamic_pricing,eia861_dp:US,customers_enrolled_residential,2024-01-01T00:00:00Z,15832411.0,"homes enrolled in dynamic pricing, every utility",2024
+eia861_dynamic_pricing,eia861_dp:US,customers_enrolled_residential,2025-01-01T00:00:00Z,18422966.0,"homes enrolled in dynamic pricing, every utility",2025

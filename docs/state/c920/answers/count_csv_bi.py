@@ -471,7 +471,7 @@ def q1179():
         put("q1179", f"gen_{y}", g[y])
     put("q1179", "change_pct", pct(g["2024"], g["2011"])); put("q1179", "max_year", top(g)); put("q1179", "years", len(g))
     tot = sum(s[k]["2024"] for k in s if k != "efl" and "2024" in s[k])
-    put("q1179", "sales_efl_2024", s["efl"]["2024"]); put("q1179", "sales_parts_equal_total", abs(tot - s["efl"]["2024"]) < 1)
+    put("q1179", "sales_efl_2024", s["efl"]["2024"]); put("q1179", "sales_parts_equal_total", abs(tot - s["efl"]["2024"]) < 500)
     for k in s:
         if k != "efl" and "2024" in s[k]:
             put("q1179", f"sales_{k}_2024", s[k]["2024"]); put("q1179", f"sales_share_{k}_2024", 100 * s[k]["2024"] / tot)

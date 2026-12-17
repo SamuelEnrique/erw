@@ -1,0 +1,26 @@
+# Chain 920, q1179: How much more electricity did Fiji make in 2024 than in 2011, and how much of it came from diesel and oil?
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T01:55:06Z
+# Careful: The Fiji Bureau of Statistics, Key Statistics table 3.7[A] and Electricity 2024 Appendix III (from Energy Fiji Ltd): units produced and sold by Energy Fiji, the national utility, MWh, 2011 to 2024. The table holds no fuels, so diesel and oil cannot be said from it.
+# fbos_fiji_electricity_annual: Retrieved: 20261024T162915Z (UTC) by warehouse/connectors/fbos_fiji_electricity.py; the files retrieved 2026-10-24T15:00:20Z and 2026-10-24T15:00:42Z
+# fbos_fiji_electricity_annual: Source: fbos:electricity Fiji Bureau of Statistics, Key Statistics table 3.7[A] and Economic Surveys: Electricity 2024, Appendix III (source: Energy Fiji Ltd)
+# fbos_fiji_electricity_annual: File holds 83 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+fbos_fiji_electricity_annual,fbos:fj:efl,generation,2011-01-01T00:00:00Z,837180.802,units produced by Energy Fiji (MWh),2011
+fbos_fiji_electricity_annual,fbos:fj:efl,generation,2012-01-01T00:00:00Z,822803.91,units produced by Energy Fiji (MWh),2012
+fbos_fiji_electricity_annual,fbos:fj:efl,generation,2013-01-01T00:00:00Z,872219.218,units produced by Energy Fiji (MWh),2013
+fbos_fiji_electricity_annual,fbos:fj:efl,generation,2014-01-01T00:00:00Z,794874.155,units produced by Energy Fiji (MWh),2014
+fbos_fiji_electricity_annual,fbos:fj:efl,generation,2015-01-01T00:00:00Z,892044.0,units produced by Energy Fiji (MWh),2015
+fbos_fiji_electricity_annual,fbos:fj:efl,generation,2016-01-01T00:00:00Z,923627.999,units produced by Energy Fiji (MWh),2016
+fbos_fiji_electricity_annual,fbos:fj:efl,generation,2017-01-01T00:00:00Z,986217.128,units produced by Energy Fiji (MWh),2017
+fbos_fiji_electricity_annual,fbos:fj:efl,generation,2018-01-01T00:00:00Z,1032946.168,units produced by Energy Fiji (MWh),2018
+fbos_fiji_electricity_annual,fbos:fj:efl,generation,2019-01-01T00:00:00Z,1061249.354,units produced by Energy Fiji (MWh),2019
+fbos_fiji_electricity_annual,fbos:fj:efl,generation,2020-01-01T00:00:00Z,976371.555,units produced by Energy Fiji (MWh),2020
+fbos_fiji_electricity_annual,fbos:fj:efl,generation,2021-01-01T00:00:00Z,937017.873,units produced by Energy Fiji (MWh),2021
+fbos_fiji_electricity_annual,fbos:fj:efl,generation,2022-01-01T00:00:00Z,1081461.357,units produced by Energy Fiji (MWh),2022
+fbos_fiji_electricity_annual,fbos:fj:efl,generation,2023-01-01T00:00:00Z,1120981.858,units produced by Energy Fiji (MWh),2023
+fbos_fiji_electricity_annual,fbos:fj:efl,generation,2024-01-01T00:00:00Z,1218906.0,units produced by Energy Fiji (MWh),2024
+fbos_fiji_electricity_annual,fbos:fj:commercial,sales,2024-01-01T00:00:00Z,505400.0,units sold (MWh),commercial 2024
+fbos_fiji_electricity_annual,fbos:fj:domestic,sales,2024-01-01T00:00:00Z,332200.0,units sold (MWh),domestic 2024
+fbos_fiji_electricity_annual,fbos:fj:efl,sales,2024-01-01T00:00:00Z,1088375.746,units sold (MWh),efl 2024
+fbos_fiji_electricity_annual,fbos:fj:industrial,sales,2024-01-01T00:00:00Z,234400.0,units sold (MWh),industrial 2024
+fbos_fiji_electricity_annual,fbos:fj:others,sales,2024-01-01T00:00:00Z,16400.0,units sold (MWh),others 2024
