@@ -447,6 +447,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - Each company names its own measure; a class is a reading of words, not a common definition.
 - A slide naming several companies can give a figure the filer's own company rather than the one it names. The NextEra and Dominion merger slides give FPL's "8 GW of large load at FPL"; in Dominion's copy the reader names Dominion Energy South Carolina. The row's `x_whose` says "another body's, by the sentence". Mending it would mean reading company and state within a clause of a slide, a wider change than one fault warrants.
 - A figure beside another figure of the same document can be dropped when it has no load word of its own: FPL's "advanced discussions on 12 GW", of its 21 GW of interest, which is kept (eye8 D5).
+- A figure whose company comes from the sentences before can take one of two companies named there together: PPL's "2.3 GW of this load" under signed reimbursement agreements (6 November 2026), LG&E's and KU's, is named to KU.
 - An option to expand takes the stage of the agreement that holds it: Black Hills's 2022 option to expand to 75 MW reads as under agreement.
 - AES Indiana's "generation resources ... sufficient to provide 390 MW of new load" is kept as load not stated (three filings): what the generation would serve.
 - NextEra's "signed definitive agreements for three federal hub projects ... totaling approximately 16.5 GW" (21 October 2026) is kept under agreement; the sentence does not say whether the 16.5 GW is load or generation.
