@@ -1140,5 +1140,16 @@ class TestMendHundredSix(unittest.TestCase):  # session 26023, eye read 53 K55: 
         self.assertEqual(r["12.2"]["status"], "under agreement")
 
 
+class TestMendHundredSeven(unittest.TestCase):  # session 26023, eye read 54 K17: Black Hills's 600 MW of 4 February 2026
+    def test_a_copy_with_no_state_or_date_is_a_repeat(self):
+        rows = [_row(mw="600", status="asked"), _row(mw="600", status="asked", x_state="WY", x_service_date_words="by 2030")]
+        kept = drop_repeats()(rows, [])
+        self.assertEqual([(x["x_state"], x["x_service_date_words"]) for x in kept], [("WY", "by 2030")])
+
+    def test_two_dates_are_two_figures(self):  # guard: "by 2032" and "by 2030" are not one figure
+        rows = [_row(mw="600", x_service_date_words="by 2032"), _row(mw="600", x_state="WY", x_service_date_words="by 2030")]
+        self.assertEqual(len(drop_repeats()(rows, [])), 2)
+
+
 if __name__ == "__main__":
     unittest.main()

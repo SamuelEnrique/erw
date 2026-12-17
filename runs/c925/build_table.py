@@ -201,12 +201,18 @@ def drop_repeats(rows, skipped):
         return lab.group(1).lower() if lab else ""
 
     def base(x):
-        return (x["source_url"], x["mw"], x["status"], x.get("x_service_date_words", ""), x.get("x_period", ""), x.get("x_reader", "")[:40])
+        return (x["source_url"], x["mw"], x["status"], x.get("x_period", ""), x.get("x_reader", "")[:40])
 
-    stated = collections.defaultdict(lambda: collections.defaultdict(set))  # mend 102: the states each figure is given
+    stated = collections.defaultdict(lambda: collections.defaultdict(list))  # mend 102: the states each figure is given
     for x in rows:
         if x.get("x_state", "") and x["status"] != "none named" and x["mw"]:
-            stated[base(x)][x["x_state"]].add(first_label(x))
+            stated[base(x)][x["x_state"]].append((x.get("x_service_date_words", ""), first_label(x)))
+
+    def stated_labels(x):  # mend 107: date words agree when equal or one copy's are empty
+        d = x.get("x_service_date_words", "")
+        st = {k: {lab for dw, lab in v if not d or not dw or dw == d} for k, v in stated.get(base(x), {}).items()}
+        st = {k: v for k, v in st.items() if v}
+        return set().union(*st.values()) if len(st) == 1 else None
     staged = collections.defaultdict(list)  # mend 103: the generic reader's copies that give a stage
     for x in rows:
         if x.get("x_reader", "") == "runs/c925/large_load_rows.py" and x["status"] not in ("none named", "not stated") and x["mw"]:
@@ -231,8 +237,9 @@ def drop_repeats(rows, skipped):
         k = (x["source_url"], x["mw"], x["status"], x.get("x_state", ""), x.get("x_service_date_words", ""), x.get("x_period", ""), x.get("x_reader", "")[:40])
         first = first_label(x)
         labs = seen_fig.get(k)
-        if not x.get("x_state", "") and len(stated.get(base(x), {})) == 1:  # mend 102: the copy that names no state
-            labs = set().union(*stated[base(x)].values()) | (labs or set())
+        sl = stated_labels(x) if not x.get("x_state", "") else None
+        if sl is not None:  # mend 102: the copy that names no state
+            labs = sl | (labs or set())
         if x["status"] != "none named" and x["mw"] and labs is not None and (not first or "" in labs or first in labs):
             skipped.append(dict(slug=x["x_slug"], filed=x["event_date"], doc_url=x["source_url"],
                                 figure=f"{x['x_value_as_written']} {x['x_unit_as_written']}", why="a repeat of the same figure in the same document"))

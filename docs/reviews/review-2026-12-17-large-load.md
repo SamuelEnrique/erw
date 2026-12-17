@@ -34,6 +34,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:52 UTC
+
+- **C940-162, eye read 54 (table106, seed 94054); mend 107** (`runs/c940/eye54/`):
+  - Kept rows: 56 of 60 right; 1 not right, mended; 3 Known limits (CMS's new-load chart, three times: Switch's 900 MW "(In Plan)" takes the chart's "Pipeline"; "~110 MW" and "~100 MW signed").
+  - Not right (K17): Black Hills's release of 4 February 2026 gives "pipeline of more than 3 GW, including 600 MW in five-year plan" (no state, no date) and "with 600 MW in our five-year plan by 2030 ... in Wyoming" (WY, "by 2030"): one figure, two rows. Mend 102 joins a copy with no state to the copy with one state only when their date words are equal.
+  - **Mend 107** (`build_table.py`): the date words agree when they are equal or one copy's are empty, as in mend 103. 4 rows go, each a repeat: Black Hills's 600 MW, NorthWestern's 500 MW of 12 February 2026 (Quantica), and WEC's 3.2 GW in its decks of 6 November and 4 December 2026, whose kept copy ("Includes Microsoft/SE WI", WI) carries no date words, so the other copy's "Through 2031" is not in the table for them. Tests: two in `TestMendHundredSeven` (a guard: "by 2032" and "by 2030" stay two figures); 288 pass. Table107: 971 rows (asked 354, in study 45, under agreement 365, in service 26, not stated 162, none named 19); 731 found again, 0 failed. Waits for the lock.
+  - Dropped sentences: 60 of 60 right (repeats: AEP's 63 GW, Ameren Missouri's 2.2 GW, Sempra's ~19 GW, Black Hills's 1.8 GW; FirstEnergy's WV 4.3 GW "contracted + pipeline", two stages; Fortis's ITC substation and upgrades; Black Hills's 2.7 GW resource mix).
+
 ## 15:49 UTC
 
 - **C940-161, eye read 53 (table105, seed 94053); mend 106; two corrections** (`runs/c940/eye53/`):
