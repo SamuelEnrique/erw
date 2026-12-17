@@ -18,6 +18,7 @@ build is `runs/c940/table132/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 20:32 UTC: C940-308: every quotation looked for in the documents; 16 corrected to the documents' words (no figure changed); the quoting convention stated at the page's head. If this window stops here: table133 is written; landing row C940-69 requested; Part A goes on with probes and fresh eye reads (next seed 94106) on table133.
 - 20:26 UTC: C940-307: eye read 105 (49/6/5, every verdict as settled; dropped 60 of 60). If this window stops here: table133 is written; landing row C940-69 requested; Part A goes on with probes and fresh eye reads (next seed 94106) on table133.
 - 20:24 UTC: C940-306: no earlier value is a generic row; state and grid agree on every figure. If this window stops here: table133 is written; landing row C940-69 requested; Part A goes on with probes and fresh eye reads (next seed 94105) on table133.
 - 20:23 UTC: C940-305: eye read 104 (51/5/4, every verdict as settled); chain 900's Exelon and NorthWestern rows hold no earlier value compared with (two Exelon restatements stand). If this window stops here: table133 is written; landing row C940-69 requested; Part A goes on with probes and fresh eye reads (next seed 94105) on table133.
