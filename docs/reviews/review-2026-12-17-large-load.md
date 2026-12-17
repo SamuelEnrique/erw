@@ -34,6 +34,22 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:16 UTC
+
+- **C940-147, eye read 49** (table96 as built, seed 94049, the whole table; `runs/c940/eye49/`):
+  - Kept rows: 52 of 60 right; none not right.
+    - Known limits (8):
+      - Port Washington (K2, K3, K25) and the Milwaukee to Chicago corridor (K29, K30, K53) with no state;
+      - NorthWestern's item of 3 September 2025 under a heading that names no state (K4);
+      - CenterPoint's chart of cumulative energization by year (K31).
+    - Read in full and right: FirstEnergy's "Advancing discussions with 3 GW of potential load" in West Virginia (27 October 2026; the RFP "for 3 GW of turbines" beside it is left out); DTE's "Additional ~3 GW" of data center opportunities; FirstEnergy's "~13GWs of data center demand in the pipeline".
+  - Dropped sentences: 60 of 60 rightly left out, among them:
+    - Black Hills's 1.8 GW data center in its 10-Q of 6 August 2026 (a repeat in the same document; the row is from its other sentence);
+    - Exelon's slide of 30 October 2026 (its 9, 11, 14 and 23 GW are rows through chain 900's reader; the high probability load stays not stated);
+    - TEP's 300 MW energy supply agreement in Fortis's 6-K (another Fortis company's);
+    - AEP's fuel cells, Avista's RFP for 425 MW of capacity, and FirstEnergy's 1,200 MW gas plant.
+  - Nothing to mend.
+
 ## 15:15 UTC
 
 - **C940-146, rows of other load and service years read** (table96 as built):
