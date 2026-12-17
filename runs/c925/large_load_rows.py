@@ -1094,6 +1094,11 @@ def rows_of(rec, ops, ul, par):
             x_whose=whose,
             x_sentence_sha1=hashlib.sha1(s.encode("utf-8")).hexdigest(),
             x_found_again="yes" if not miss else "no: " + ";".join(miss)))
+    for k in range(1, len(out)):  # session 26023 (mend 114): the crypto customer's "option to expand service to up to 75 megawatts"
+        if out[k]["x_measure_words"].startswith("(continues the figure before it)") and \
+                out[k]["x_load_kind"].startswith("large load; data centers not named") and \
+                re.match(r"(?:not data centers|data centers)", out[k - 1]["x_load_kind"]):
+            out[k]["x_load_kind"] = out[k - 1]["x_load_kind"].split(" (")[0] + " (the figure it continues)"
     for k in range(len(out) - 1):  # session 26023 (notstated_scan N19 to N22): "Load: 50 MW expected to grow to 250 MW ... Letter of Intent"
         if out[k]["status"] == "not stated" and out[k + 1]["status"] != "not stated" and re.fullmatch(
                 r"\s*(?:expected to grow|growing|grows?|with growth of up) to\s*(?:approximately\s+|about\s+|up to\s+)?", s[spans[k][1]:spans[k + 1][0]], re.I):
