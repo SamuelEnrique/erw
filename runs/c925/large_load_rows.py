@@ -55,6 +55,7 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
                         # session 26008: eye read 3
                         r"(?:load|service|supply|customer) (?:agreements?|contracts?|commitments?) (?:\w+ ){0,2}signed|\bload commitments?\b|"
                         r"\bcommitments from customers\b|"  # session 26023 (eye7 K30, AEP)
+                        r"\b(?:signed|executed)(?:\s+or\s+awarded)?\s+(?:~\s*|approximately\s+|about\s+)?[\d.,]+\+?\s*(?:GW|MW|gigawatts?|megawatts?)s?\s+of\s+(?:\w+\s+){0,2}(?:agreements?|contracts?)\b|"  # mend 117 (AES)
                         r"\bcommitments with customer protections\b|"  # session 26023 (stage_read S30, Exelon)
                         r"\breceived (?:\w+ ){0,2}approval (?:[\w,]+ ){0,8}?for the addition of (?:a )?new load\b|"  # 26023 (mend 48: Otter Tail)
                         r"\bcustomer agreements?\b|"  # session 26023 (notstated_scan N1, N2: AEP's 24 GW)
@@ -1124,8 +1125,14 @@ def build(d):
     for fn in sorted(os.listdir(d)):
         if not fn.endswith(".jsonl"):
             continue
+        lead = None  # session 26023 (mend 117): the last lead-in bullet of the document, for the sub-bullets after it
         for ln in open(os.path.join(d, fn), encoding="utf-8"):
             rec = json.loads(ln)
+            sub = rec["sentence"].lstrip().startswith("\u25e6")
+            if sub and not rec.get("context") and lead and (lead["accession"], lead.get("doc_url")) == (rec["accession"], rec.get("doc_url")):
+                rec = dict(rec, context=lead["sentence"])
+            elif not sub:
+                lead = rec if rec["sentence"].lstrip().startswith("\u2022") else None
             k = (rec["accession"], rec["filed"], rec["sentence"])
             if k in seen:  # a combined filing prints a sentence once for each company it covers
                 continue

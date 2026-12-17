@@ -1257,5 +1257,28 @@ class TestMendHundredSixteen(unittest.TestCase):  # session 26023, C940-205: the
         self.assertEqual(self.r["51"]["x_whose"], "the company's")
 
 
+class TestMendHundredSeventeen(unittest.TestCase):  # session 26023, C940-207: AES's 10-K of 11 March 2025, a sub-bullet's lead-in
+    # build() reads a folder: the two records are written to a temporary folder, removed after
+    def build_of(self, *recs):
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            with open(os.path.join(d, "aes.jsonl"), "w", encoding="utf-8") as f:
+                for rec in recs:
+                    f.write(json.dumps(rec) + "\n")
+            rows, _, _ = R.build(d)
+        return {r["x_value_as_written"]: r for r in rows}
+
+    def test_a_sub_bullet_takes_its_lead_in_as_the_text_before(self):
+        lead = find("aes", "We were awarded or signed 6.8 GW of new contracts", filed="2025-03-11")
+        sub = find("aes", "2.1 GW of data center growth at AES Ohio; and", filed="2025-03-11")
+        r = self.build_of(lead, sub)
+        self.assertEqual(r["2.1"]["status"], "under agreement")
+        self.assertEqual(r["2.1"]["x_stage_basis"], "the sentence before")
+
+    def test_a_sub_bullet_after_no_lead_in_is_unchanged(self):  # guard: the 10-Q of 1 August 2024, whose lead-in is not kept
+        sub = find("aes", "1.2 GW of new data center load at U.S. utilities", filed="2024-08-01")
+        self.assertEqual(self.build_of(sub)["1.2"]["status"], "not stated")
+
+
 if __name__ == "__main__":
     unittest.main()

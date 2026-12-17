@@ -73,7 +73,8 @@ Electric has filed nothing with the SEC since 2024 and is not read; its figures 
    energized load, and 21 GW has been classified as studied load"). A figure with none of its own takes the stage of
    the figure before it in the sentence ("175 megawatts beginning in late 2027 ... with growth of up to 1,100
    megawatts"); if none, the nearest in the sentence that is not nearer another figure taken; if none, the last in the
-   sentences before it (said so). Stage words the sentence denies are not the stage ("requests without signed
+   sentences before it (said so); a sub-bullet kept with no text before it reads its document's last lead-in bullet as
+   that text. Stage words the sentence denies are not the stage ("requests without signed
    agreements"), nor are words of service in the future ("scheduled to come online"). They are kept as written in
    `x_stage_words`, and classed by a fixed list: **asked** (request, submitted, seeking, pipeline, potential, interest,
    application, queue, letter of intent, memorandum of understanding, eligible), **in study** (study, studied,
