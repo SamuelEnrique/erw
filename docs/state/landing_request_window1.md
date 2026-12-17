@@ -1683,3 +1683,10 @@ UTC: table72, 996 rows, 756 found again, PASS; sha256 in `runs/c940/table72.sha2
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-50 | `wip/c940-large-load` at d1933c48e or later | The same docs as C940-49 (which this row replaces), now on table72, with review C940-104 (eye read 27, mend 72) and the method note's sentence on "industrial load" | chain 925's and 940's 213 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 73, under `lock.py run` from 13:51:23 to 13:51:29
+UTC: table73, 996 rows, 756 found again, PASS; sha256 in `runs/c940/table73.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-51 | `wip/c940-large-load` at 0ffef6e7a or later | The same docs as C940-50 (which this row replaces), now on table73, with reviews C940-105 to C940-108 (eye reads 28 to 30, the not-stated rows read, mend 73) and a Known limits line on charts | chain 925's and 940's 215 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
