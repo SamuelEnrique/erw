@@ -1824,3 +1824,12 @@ nothing else written; the main checkout unchanged.
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-68 | `wip/c940-large-load` at a3f6201c5 or later | The same as C940-67 (which this row replaces), now on table132, with reviews C940-286 to C940-298 (eye reads 93 to 99; probes; the settled verdicts of every drawn row, `docs/state/c940/settled_verdicts.csv`; mend 132) and the method note's sentences since | chain 925's and 940's 340 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 133, under `lock.py run` at 20:19 UTC: table133,
+988 rows (3 gone: chain 900's FirstEnergy reader's earlier values its decks compare with, 2,190 and 6,115 MW of
+February 2025 and 70 GW at 31 December 2024; none added or changed), 751 found again, PASS; sha256 in
+`runs/c940/table133.sha256`. Same file, nothing else written; the main checkout unchanged.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-69 | `wip/c940-large-load` at 22268a652 or later | The same as C940-68 (which this row replaces), now on table133, with reviews C940-299 to C940-304 (eye reads 99 to 103; probes; every drawn row read at least twice; mends 132 and 133) and the method note's sentences since | chain 925's and 940's 341 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | requested |
