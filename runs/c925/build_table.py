@@ -268,6 +268,8 @@ def main():
     # parent has no rows or was not read)
     wlb = os.path.join(ROOT, "runs", "c940", "partb", "worklist_b.csv")
     wl += R.read_csv(wlb) if os.path.exists(wlb) else []
+    wld = os.path.join(ROOT, "runs", "c940", "partd", "worklist_d.csv")  # Part D: 2022 and 2023 (session 26018)
+    wl += R.read_csv(wld) if os.path.exists(wld) else []
     nb = os.path.join(ROOT, "docs", "state", "c940", "partb_notes.csv")
     notes = {r["slug"]: r["note"] for r in R.read_csv(nb)} if os.path.exists(nb) else {}
     for u in R.read_csv(os.path.join(ROOT, "docs", "state", "c925", "utility_list.csv")):
