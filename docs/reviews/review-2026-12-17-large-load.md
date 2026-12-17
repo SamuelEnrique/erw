@@ -37,6 +37,17 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 20:35 UTC
+
+- **C940-310, Part F's check sheet on table133 against the one C940-181 read line by line on table113: every change by a recorded mend; no change made.** One figure a utility and stage, 116 then and 111 now (`docs/state/c940/part_f_check_sheet.csv` against `runs/c940/preview113/part_f_check_sheet.csv`):
+  - Exelon's columns are now the parent's ("Exelon" and "Mid-Atlantic" become "Exelon Corp" and "Exelon Corp (Mid-Atlantic)", C940-243), so its asked, in-study, not-stated and under-agreement lines are the parent's largest (23,000, 16,000, 11,000 and 18,000 MW) and Mid-Atlantic keeps its 9,000 and 2,000 MW.
+  - AES's 310 MW and Dayton Power & Light's 2.1 GW take their stage from "signed 6.8 GW of new contracts" (mend 117, C940-207): AES's under-agreement line is the 310 MW and its not-stated line the 1,200 MW of August 2024.
+  - Dominion's asked 132 GW leaves (the merger slide's combined figure is another body's, mend 116, C940-205).
+  - Cheyenne Light's crypto customer, 75 MW under agreement, leaves: the option figure takes the kind of the 45 MW it continues, not data centers (mend 114, C940-191).
+  - PPL's "Approximately 2.3 GW of this load is now under signed reimbursement agreements" (6 November 2026) is PPL Corp's, not Kentucky Utilities': the sentence before names Louisville Gas and Electric and Kentucky Utilities together (mend 123, C940-245), so PPL Corp's under-agreement line is 2,300 MW.
+  - PG&E: its asked line is now the 10 GW of pre-application interest (23 April 2026, mend 119), its in-study line that release's "approximately 4.6 gigawatts (GW) now in final engineering", and its not-stated line the 1.8 GW of 22 October 2026.
+  - Sempra's copy of Oncor's 137 GW (25 February 2025) is a line of Sempra's own, the Known limit of a sentence cut at a line in lower case (C940-276).
+
 ## 20:34 UTC
 
 - **C940-309, eye read 106 (table133, seed 94106; `runs/c940/eye106/`): no mend.**
