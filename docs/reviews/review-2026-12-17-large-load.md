@@ -36,6 +36,15 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 14:36 UTC
 
+- **C940-132, rows given to the parent whose sentence names one of its operating companies** (table85 as built; the check was inline, its list is below):
+  - 20 distinct. All 20 rightly go to the parent:
+    - 13 name two of the parent's companies together, which then own the figure together: Alliant's Interstate Power and Light and Wisconsin Power and Light; PPL's LG&E and KU; FirstEnergy's "WV/MD Potomac Edison Mon Power" panel; Exelon's "ComEd ... Pepco".
+    - 3 are Dominion's figures in the joint deck (C940-120).
+    - 4 name the company 150 to 400 characters away, in another bullet or panel: ConEd's "Port Authority Bus Terminal, growing from 5 to 47 MW" (CECONY in the next bullet), DTE's ~3 GW and Google 1.0 GW (DTE Electric in a chart legend), and Exelon's "18 GW Commitments" (ComEd in a study label).
+  - No mend. The lock is still held by the daily run, so table85 is still not written.
+
+## 14:36 UTC
+
 - **C940-131, rows staged by the sentence before, service years, rows with no state; mend 85 (built, not yet written)** (`runs/c940/before_sentence_own.py`, `.out`; `runs/c940/nostate_onestate.py`, `.out`; `runs/c940/mend_reader85.py`; `runs/c940/diff_84_85.read.out`):
   - Rows whose stage came from the sentence before while their own sentence has a stage word: 8 distinct of 39. All 8 statuses agree with their own words (agreements, contracts, "expected to be served"). No change.
   - Service years before the filing year: 1 row, Oncor's 2.6 GW of 2 April 2024 ("in 2023"). It is already Known limits (C940-72, K6).
