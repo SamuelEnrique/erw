@@ -18,6 +18,8 @@ build is `runs/c940/table57/` (written) (not in git; `runs/c940/table57.build.ou
 
 ## State, newest first
 
+- 12:44 UTC (session 26023): repeats counted again by a saved script (table57: 29 and 27); the method note corrected;
+  review C940-78. Next: the review page read whole, top to bottom, for counts that no longer match table57.
 - 12:43 UTC (session 26023): eye read 15 (53 of 60 right); mend 57 (list items led by a state label; 3 rows; 2 tests;
   195 pass); table57 (1,005 rows, 766 found again, PASS) written under the lock at 12:43 UTC; review C940-77; landing
   row C940-40. Next: the review page read whole once, top to bottom, for counts that no longer match table57.

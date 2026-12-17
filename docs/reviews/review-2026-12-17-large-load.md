@@ -33,6 +33,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 12:44 UTC
+
+- **C940-78, the repeats counted again by a saved script** (`runs/c940/repeats_count.py`, `runs/c940/repeats_count.out`; no change to the table):
+  - On table48 it gives C940-62's figures exactly: 28 rows (service date 13, state 9, both 6) and chain 900's 27.
+  - On table57: 29 (service date 13, state 10, both 6) and 27. The method note draft read "of the 988 figures, 28"; it now gives 987 and 29, and names the script.
+
 ## 12:43 UTC
 
 - **C940-77, eye read 15; mend 57; the table written again** (table57; seed 94015, kept rows only; verdicts in `runs/c940/eye15/kept_60.csv`):
