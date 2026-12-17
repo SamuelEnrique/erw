@@ -169,6 +169,27 @@ def pge_generic_kept(x, pge900):
             and not x["x_measure_words"].startswith("(continues the figure before it)"))
 
 
+def staged_copy(x):
+    """session 26023 (mend 120): the stage a generic row dropped for chain 900's copy offers it: its status and stage
+    words when the stage word is in the figure's own measure words, else None."""
+    w = x.get("x_stage_words", "").strip().lower()
+    m = x.get("x_measure_words", "")
+    if x["status"] in ("not stated", "none named") or not w or m.startswith("(continues") or w not in m.lower():
+        return None  # a copy that continues the figure before it takes that figure's words, not its own
+    return x["status"], x["x_stage_words"]
+
+
+def take_staged_copy(x, staged):
+    """session 26023 (mend 120): a chain 900 row read not stated takes the stage of a staged generic copy of the same
+    document and MW (one stage only; two copies that disagree give none)."""
+    got = staged.get((x["source_url"], float(x["mw"]))) if x["status"] == "not stated" and x["mw"] else None
+    if got and len(got) == 1:
+        (x["status"], x["x_stage_words"]), = got
+        x["x_stage_basis"] = "another sentence of the same document, as the generic reader reads it"
+        return True
+    return False
+
+
 def nwe_rows(par, ops, ul):
     """NorthWestern's releases: chain 900's reader kept each figure's whole sentence; the generic reader reads those
     sentences, so the stage and date words are found the same way as every other parent's."""
@@ -284,12 +305,15 @@ def main():
     generic, skipped, docs = R.build(d) if os.path.isdir(d) else ([], [], [])
     bespoke_urls = {r["source_url"] for f in BESPOKE.values() for r in read_csv(os.path.join(C900, f))}
     taken900 = bespoke_mw()  # session 26003: (url, MW) of each figure chain 900's deck readers took
+    staged900 = {}  # session 26023 (mend 120): (url, MW) -> the stages the dropped generic copies give in their own words
     pge900 = pge900_of(pge_path)  # session 26023 (mend 119)
     rows = []
     for x in generic:
         if x["x_slug"] in BESPOKE and x["status"] == "none named":
             continue
         if x["x_slug"] in BESPOKE and x["source_url"] in bespoke_urls:
+            if x["x_slug"] != "northwestern" and (x["source_url"], float(x["mw"])) in taken900 and staged_copy(x):
+                staged900.setdefault((x["source_url"], float(x["mw"])), set()).add(staged_copy(x))  # mend 120
             if x["x_slug"] == "northwestern" or (x["source_url"], float(x["mw"])) in taken900:
                 continue  # session 24117: the figures chain 900's readers took are theirs
             note_900 = " (a figure of a deck chain 900's reader read but did not take)"
@@ -303,6 +327,10 @@ def main():
         rows.append(x)
     for f in (exelon_rows, fe_rows):
         rs, sk = f(par)
+        own = {(x["source_url"], float(x["mw"])) for x in rs if x["mw"] and x["status"] != "not stated"}
+        for x in rs:  # mend 120, where chain 900's reader gives that document and MW no stage of its own
+            if x["mw"] and (x["source_url"], float(x["mw"])) not in own:
+                take_staged_copy(x, staged900)
         rows += rs
         skipped += sk
     rs, sk = nwe_rows(par, ops, ul)

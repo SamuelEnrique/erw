@@ -1314,5 +1314,28 @@ class TestMendHundredNineteen(unittest.TestCase):  # session 26023, eye read 64:
         self.assertFalse(self.B.pge_generic_kept(self.r["40"], {}))
 
 
+class TestMendHundredTwenty(unittest.TestCase):  # session 26023, C940-222: a chain 900 row read not stated, a staged generic copy
+    def setUp(self):
+        spec_b = importlib.util.spec_from_file_location("c925_build_c940m120", os.path.join(C925, "build_table.py"))
+        self.B = importlib.util.module_from_spec(spec_b)
+        spec_b.loader.exec_module(self.B)
+
+    def test_the_pipeline_in_its_own_words_gives_the_stage(self):  # Exelon's deck of 12 February 2025
+        rec = find("exelon", "Grew large load pipeline by over 2.5x", filed="2025-02-12")
+        g, _ = read(rec)
+        self.assertEqual(self.B.staged_copy(g["17"]), ("asked", "pipeline"))
+        x = {"status": "not stated", "mw": "17000", "source_url": rec["doc_url"], "x_stage_words": "", "x_stage_basis": "the reader's measure"}
+        self.assertTrue(self.B.take_staged_copy(x, {(rec["doc_url"], 17000.0): {self.B.staged_copy(g["17"])}}))
+        self.assertEqual((x["status"], x["x_stage_words"]), ("asked", "pipeline"))
+
+    def test_a_continuing_copy_or_another_slides_words_give_none(self):  # guard: Exelon's high probability load, 30 July 2026
+        g, _ = read(find("exelon", "High Probability Load", filed="2026-07-30"))
+        self.assertIsNone(self.B.staged_copy(g["2"]))   # "(continues the figure before it) with TSAs"
+        self.assertIsNone(self.B.staged_copy(g["11"]))  # "TSAs" is not in "High Probability Load ComEd"
+        x = {"status": "not stated", "mw": "2000", "source_url": "u", "x_stage_words": "", "x_stage_basis": "the reader's measure"}
+        self.assertFalse(self.B.take_staged_copy(x, {("u", 2000.0): {("asked", "pipeline"), ("in study", "cluster")}}))  # two stages
+        self.assertEqual(x["status"], "not stated")
+
+
 if __name__ == "__main__":
     unittest.main()

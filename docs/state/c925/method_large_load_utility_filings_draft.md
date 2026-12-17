@@ -108,7 +108,7 @@ Electric has filed nothing with the SEC since 2024 and is not read; its figures 
 
 Three parents' slides and releases were read first by chain 900, with patterns written for each: Exelon's slides,
 FirstEnergy's decks (its state table of contracted and pipeline demand by horizon year) and NorthWestern's releases.
-Their rows come from those readers (`x_reader`); their 10-Qs and 10-Ks are read as every other parent's. PG&E's slides
+Their rows come from those readers (`x_reader`); their 10-Qs and 10-Ks are read as every other parent's. Where such a reader reads a deck's figure with no stage and the generic reader's copy of the same figure in that deck gives one in the figure's own words, and the deck's reader gives that figure no stage elsewhere, the row takes that stage (Exelon's "Grew large load pipeline by over 2.5x from 6+ GW to 17+ GW", 12 February 2025). PG&E's slides
 print each stage's megawatts without a unit beside the figure, which the generic reader does not read; chain 900's
 table of them (`analysis_internal/pge_data_center_pipeline`, read on the data machine) gives those rows, by the
 deck's stage labels: application and preliminary engineering is asked, final engineering in study, interconnection

@@ -36,6 +36,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:36 UTC
+
+- **C940-222, eye read 65 (table119, seed 94065, `runs/c940/eye65/`) and mend 120** (table120: 978 rows, 738 found again, 0 failed; 316 tests pass; waits for the lock):
+  - Kept rows: 53 of 60 right; 7 Known limits already listed: NorthWestern's slides with no state (K9, K27), WEC's Port Washington copies with no state (K10, K29, K30), CenterPoint's cumulative energization chart (K4), CMS's two "100 MW signed YTD" (K58).
+  - Dropped sentences: 59 of 60 right; 1 Known limit, now listed: PG&E's deck of 24 April 2025 (D20), which chain 900's table does not read. Its March 2025 figures are rows from the July 2025 deck's earlier column, dated a quarter late.
+  - D59 (Exelon's deck of 12 February 2025, "Grew large load pipeline by over 2.5x from 6+ GW to 17+ GW") led to a check of every generic row the builder drops for chain 900's copy (`runs/c940/bespoke_stage_conflict.py`): 45, of which 16 give another stage. 15 of the 16 are chain 900's reading being right: Exelon's high probability load (the default), "other large load projects excluded from it", the committed 18 GW, the 2024 "6+ GW of expected data center growth" (the generic "study" is NERC's), and slide text that runs together. The 16th is the 17+ GW: chain 900's reader reads it from "17+ GW of anticipated large load customer growth" (not stated), but the same deck calls it the "large load pipeline", and the deck of 31 July 2025 reads the same 17+ GW asked.
+  - **Mend 120:** a row of chain 900's deck readers read not stated takes the stage of the generic reader's copy of the same document and MW, when that stage word is in the copy's own measure words, the copy does not continue the figure before it, the copies agree on one stage, and the deck reader gives that document and MW no stage of its own. 1 row: Exelon's 17 GW of 12 February 2025, now asked. Two drafts were narrowed first: one took "TSAs" for Exelon's high-probability 2 GW from a continuing copy; the other merged the deck of 1 August 2024's "6 GW of expected data center growth" into its separate in-study 6 GW.
+  - Tests: two in `TestMendHundredTwenty`. In the sheets: Part D's 2025Q1 line for Exelon is now asked 17 GW (not stated before); Parts E and F do not change.
+
 ## 17:30 UTC
 
 - **C940-221, the builder's other drop for chain 900's readers, checked as C940-220 found PG&E's (`runs/c940/nwe_generic_dropped.py`, table119): none lost; no change.** The builder drops the generic reader's rows from documents chain 900's readers read: all of NorthWestern's (its sentences are read again from chain 900's file), and Exelon's and FirstEnergy's where chain 900 took the same MW. All 60 such rows have a table row of the same document and MW.
@@ -2083,6 +2092,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## Known limits
 
 
+- PG&E's deck of 24 April 2025 (its pipeline as of March 2025: "Total 8,700", "Final Engineering: Load Ramp As of March 2025 1.4 GW") is not in chain 900's table of PG&E's slides, and the extract kept only its sentences naming data centers. The same March 2025 figures are rows from the deck of 31 July 2025, whose earlier column prints them, so they are dated 31 July 2025, a quarter late, and PG&E has no row of 2025Q2 in Part D (C940-222).
 - A parent's report of a sister company that files its own reports is not taken (Fortis's 40-F and 6-Ks are read for Central Hudson only), so a figure only the parent gives is missing: Fortis's 6-K of 1 August 2025, "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW" (TEP's data-center customer; TEP's own filings give the ~300 MW agreement only), and ITC's "up to 1,600 MW of new data center load at the Big Cedar Industrial Center" (ITC is not among the parents read) (C940-194). The 23 figures left out on this ground are listed in C940-215.
 - A data-center company's name is not a data-center word: WEC's "*Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW" (6 November and 4 December 2026) and Evergy's "letter of intent signed with Digital Realty for a 1.4 gigawatt expansion" (5 November 2026) read as large load with data centers not named (5 rows, C940-170).
 - A large customer's load named only by the customer, with none of the extract's key words in its sentence or the two before, is not in the extract: ALLETE's 10-K for 2021, "between 45 MW and 50 MW of load under a 10-year power supply contract with PolyMet" (C940-167, which found no other in the saved text by its load and agreement words).
