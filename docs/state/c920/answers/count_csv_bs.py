@@ -205,9 +205,8 @@ def q1361():
         put("q1361", f"twelve_us_{y}", pct(twelve("US", y), twelve("US", str(int(y) - 1))))
         if y == "2026":
             put("q1361", "twelve_missing_2026", " ".join(s for s in STATES51 if s not in st))
-            for s in ("OH", "DC", "PA", "VA", "MD", "NY", "CT", "NV"):
-                if s in c:
-                    put("q1361", f"twelve_{s}", c[s])
+            for s in st:
+                put("q1361", f"twelve_{s}", c[s])
 
 
 def q1362():

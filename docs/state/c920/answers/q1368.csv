@@ -1,5 +1,5 @@
 # Chain 920, q1368: At how many of the grid operators EIA reports was the busiest day of the winter of 2025 to 2026 (December to February) busier than the busiest day of the summer of 2025 (June to August)?
-# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:38:01Z
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:38:52Z
 # Careful: EIA-930's daily demand, MWh over the day: each operator's busiest day of December 2025 to February 2026 against its busiest of June to August 2025; operators holding every day of both. A day's total, not the peak hour.
 # eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # eia930_daily_demand: Retrieved: 20261216T090300Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (332 rows pulled this run and merged; the earlier days as the earlier runs wrote them)
@@ -53,17 +53,305 @@ eia930_daily_demand,eia930:TVA,demand_mwh,2026-01-31T00:00:00Z,713944.0,"the Ten
 eia930_daily_demand,eia930:TVA,demand_mwh,2025-07-30T00:00:00Z,620527.0,"the Tennessee Valley Authority: busiest day, June to August 2025 (MWh)",TVA summer
 eia930_daily_demand,eia930:US48,demand_mwh,2026-01-27T00:00:00Z,14499670.0,"the lower 48: busiest day, December 2025 to February 2026 (MWh)",US48 winter
 eia930_daily_demand,eia930:US48,demand_mwh,2025-07-29T00:00:00Z,15349589.0,"the lower 48: busiest day, June to August 2025 (MWh)",US48 summer
+eia930_daily_demand,eia930:AZPS,demand_mwh_season_max,2019-12-01T00:00:00Z,81063.0,"Arizona Public Service: busiest day, winter 2019 to 2020 (MWh)",AZPS winter 2019
+eia930_daily_demand,eia930:AZPS,demand_mwh_season_max,2019-12-01T00:00:00Z,128322.0,"Arizona Public Service: busiest day, summer 2019 (MWh)",AZPS summer 2019
+eia930_daily_demand,eia930:BPAT,demand_mwh_season_max,2019-12-01T00:00:00Z,203720.0,"the Bonneville Power Administration: busiest day, winter 2019 to 2020 (MWh)",BPAT winter 2019
+eia930_daily_demand,eia930:BPAT,demand_mwh_season_max,2019-12-01T00:00:00Z,160227.0,"the Bonneville Power Administration: busiest day, summer 2019 (MWh)",BPAT summer 2019
+eia930_daily_demand,eia930:CISO,demand_mwh_season_max,2019-12-01T00:00:00Z,621514.0,"the California ISO: busiest day, winter 2019 to 2020 (MWh)",CISO winter 2019
+eia930_daily_demand,eia930:CISO,demand_mwh_season_max,2019-12-01T00:00:00Z,810944.0,"the California ISO: busiest day, summer 2019 (MWh)",CISO summer 2019
+eia930_daily_demand,eia930:CPLE,demand_mwh_season_max,2019-12-01T00:00:00Z,233517.0,"Duke Energy Progress East: busiest day, winter 2019 to 2020 (MWh)",CPLE winter 2019
+eia930_daily_demand,eia930:CPLE,demand_mwh_season_max,2019-12-01T00:00:00Z,234141.0,"Duke Energy Progress East: busiest day, summer 2019 (MWh)",CPLE summer 2019
+eia930_daily_demand,eia930:DUK,demand_mwh_season_max,2019-12-01T00:00:00Z,369387.0,"Duke Energy Carolinas: busiest day, winter 2019 to 2020 (MWh)",DUK winter 2019
+eia930_daily_demand,eia930:DUK,demand_mwh_season_max,2019-12-01T00:00:00Z,386897.0,"Duke Energy Carolinas: busiest day, summer 2019 (MWh)",DUK summer 2019
+eia930_daily_demand,eia930:ERCO,demand_mwh_season_max,2019-12-01T00:00:00Z,1139620.0,"ERCOT: busiest day, winter 2019 to 2020 (MWh)",ERCO winter 2019
+eia930_daily_demand,eia930:ERCO,demand_mwh_season_max,2019-12-01T00:00:00Z,1447978.0,"ERCOT: busiest day, summer 2019 (MWh)",ERCO summer 2019
+eia930_daily_demand,eia930:FPC,demand_mwh_season_max,2019-12-01T00:00:00Z,189777.0,"Duke Energy Florida: busiest day, winter 2019 to 2020 (MWh)",FPC winter 2019
+eia930_daily_demand,eia930:FPC,demand_mwh_season_max,2019-12-01T00:00:00Z,205056.0,"Duke Energy Florida: busiest day, summer 2019 (MWh)",FPC summer 2019
+eia930_daily_demand,eia930:FPL,demand_mwh_season_max,2019-12-01T00:00:00Z,357275.0,"Florida Power and Light: busiest day, winter 2019 to 2020 (MWh)",FPL winter 2019
+eia930_daily_demand,eia930:FPL,demand_mwh_season_max,2019-12-01T00:00:00Z,460654.0,"Florida Power and Light: busiest day, summer 2019 (MWh)",FPL summer 2019
+eia930_daily_demand,eia930:ISNE,demand_mwh_season_max,2019-12-01T00:00:00Z,391146.0,"ISO New England: busiest day, winter 2019 to 2020 (MWh)",ISNE winter 2019
+eia930_daily_demand,eia930:ISNE,demand_mwh_season_max,2019-12-01T00:00:00Z,480434.0,"ISO New England: busiest day, summer 2019 (MWh)",ISNE summer 2019
+eia930_daily_demand,eia930:LDWP,demand_mwh_season_max,2019-12-01T00:00:00Z,76413.0,"the Los Angeles Department of Water and Power: busiest day, winter 2019 to 2020 (MWh)",LDWP winter 2019
+eia930_daily_demand,eia930:LDWP,demand_mwh_season_max,2019-12-01T00:00:00Z,105145.0,"the Los Angeles Department of Water and Power: busiest day, summer 2019 (MWh)",LDWP summer 2019
+eia930_daily_demand,eia930:LGEE,demand_mwh_season_max,2019-12-01T00:00:00Z,119166.0,"LG&E and KU: busiest day, winter 2019 to 2020 (MWh)",LGEE winter 2019
+eia930_daily_demand,eia930:LGEE,demand_mwh_season_max,2019-12-01T00:00:00Z,125606.0,"LG&E and KU: busiest day, summer 2019 (MWh)",LGEE summer 2019
+eia930_daily_demand,eia930:MISO,demand_mwh_season_max,2019-12-01T00:00:00Z,2012561.0,"MISO: busiest day, winter 2019 to 2020 (MWh)",MISO winter 2019
+eia930_daily_demand,eia930:MISO,demand_mwh_season_max,2019-12-01T00:00:00Z,2375776.0,"MISO: busiest day, summer 2019 (MWh)",MISO summer 2019
+eia930_daily_demand,eia930:NEVP,demand_mwh_season_max,2019-12-01T00:00:00Z,99995.0,"NV Energy (Nevada Power): busiest day, winter 2019 to 2020 (MWh)",NEVP winter 2019
+eia930_daily_demand,eia930:NEVP,demand_mwh_season_max,2019-12-01T00:00:00Z,153019.0,"NV Energy (Nevada Power): busiest day, summer 2019 (MWh)",NEVP summer 2019
+eia930_daily_demand,eia930:NYIS,demand_mwh_season_max,2019-12-01T00:00:00Z,488773.0,"the New York ISO: busiest day, winter 2019 to 2020 (MWh)",NYIS winter 2019
+eia930_daily_demand,eia930:NYIS,demand_mwh_season_max,2019-12-01T00:00:00Z,623345.0,"the New York ISO: busiest day, summer 2019 (MWh)",NYIS summer 2019
+eia930_daily_demand,eia930:PACE,demand_mwh_season_max,2019-12-01T00:00:00Z,144352.0,"PacifiCorp East: busiest day, winter 2019 to 2020 (MWh)",PACE winter 2019
+eia930_daily_demand,eia930:PACE,demand_mwh_season_max,2019-12-01T00:00:00Z,171452.0,"PacifiCorp East: busiest day, summer 2019 (MWh)",PACE summer 2019
+eia930_daily_demand,eia930:PJM,demand_mwh_season_max,2019-12-01T00:00:00Z,2626574.0,"PJM: busiest day, winter 2019 to 2020 (MWh)",PJM winter 2019
+eia930_daily_demand,eia930:PJM,demand_mwh_season_max,2019-12-01T00:00:00Z,3024882.0,"PJM: busiest day, summer 2019 (MWh)",PJM summer 2019
+eia930_daily_demand,eia930:PSCO,demand_mwh_season_max,2019-12-01T00:00:00Z,154907.0,"Public Service Company of Colorado: busiest day, winter 2019 to 2020 (MWh)",PSCO winter 2019
+eia930_daily_demand,eia930:PSCO,demand_mwh_season_max,2019-12-01T00:00:00Z,177944.0,"Public Service Company of Colorado: busiest day, summer 2019 (MWh)",PSCO summer 2019
+eia930_daily_demand,eia930:SOCO,demand_mwh_season_max,2019-12-01T00:00:00Z,829713.0,"Southern Company: busiest day, winter 2019 to 2020 (MWh)",SOCO winter 2019
+eia930_daily_demand,eia930:SOCO,demand_mwh_season_max,2019-12-01T00:00:00Z,897802.0,"Southern Company: busiest day, summer 2019 (MWh)",SOCO summer 2019
+eia930_daily_demand,eia930:SRP,demand_mwh_season_max,2019-12-01T00:00:00Z,82354.0,"the Salt River Project: busiest day, winter 2019 to 2020 (MWh)",SRP winter 2019
+eia930_daily_demand,eia930:SRP,demand_mwh_season_max,2019-12-01T00:00:00Z,132008.0,"the Salt River Project: busiest day, summer 2019 (MWh)",SRP summer 2019
+eia930_daily_demand,eia930:SWPP,demand_mwh_season_max,2019-12-01T00:00:00Z,837689.0,"the Southwest Power Pool: busiest day, winter 2019 to 2020 (MWh)",SWPP winter 2019
+eia930_daily_demand,eia930:SWPP,demand_mwh_season_max,2019-12-01T00:00:00Z,1014326.0,"the Southwest Power Pool: busiest day, summer 2019 (MWh)",SWPP summer 2019
+eia930_daily_demand,eia930:TVA,demand_mwh_season_max,2019-12-01T00:00:00Z,589138.0,"the Tennessee Valley Authority: busiest day, winter 2019 to 2020 (MWh)",TVA winter 2019
+eia930_daily_demand,eia930:TVA,demand_mwh_season_max,2019-12-01T00:00:00Z,573218.0,"the Tennessee Valley Authority: busiest day, summer 2019 (MWh)",TVA summer 2019
 eia930_daily_demand,eia930:US48,demand_mwh,2020-01-21T00:00:00Z,12171086.0,"the lower 48: busiest day, winter 2019 to 2020 (MWh)",US48 winter 2019
 eia930_daily_demand,eia930:US48,demand_mwh,2019-07-19T00:00:00Z,14183758.0,"the lower 48: busiest day, summer 2019 (MWh)",US48 summer 2019
+eia930_daily_demand,eia930:AZPS,demand_mwh_season_max,2020-12-01T00:00:00Z,82509.0,"Arizona Public Service: busiest day, winter 2020 to 2021 (MWh)",AZPS winter 2020
+eia930_daily_demand,eia930:AZPS,demand_mwh_season_max,2020-12-01T00:00:00Z,136550.0,"Arizona Public Service: busiest day, summer 2020 (MWh)",AZPS summer 2020
+eia930_daily_demand,eia930:BPAT,demand_mwh_season_max,2020-12-01T00:00:00Z,208689.0,"the Bonneville Power Administration: busiest day, winter 2020 to 2021 (MWh)",BPAT winter 2020
+eia930_daily_demand,eia930:BPAT,demand_mwh_season_max,2020-12-01T00:00:00Z,162384.0,"the Bonneville Power Administration: busiest day, summer 2020 (MWh)",BPAT summer 2020
+eia930_daily_demand,eia930:CISO,demand_mwh_season_max,2020-12-01T00:00:00Z,594549.0,"the California ISO: busiest day, winter 2020 to 2021 (MWh)",CISO winter 2020
+eia930_daily_demand,eia930:CISO,demand_mwh_season_max,2020-12-01T00:00:00Z,896967.0,"the California ISO: busiest day, summer 2020 (MWh)",CISO summer 2020
+eia930_daily_demand,eia930:CPLE,demand_mwh_season_max,2020-12-01T00:00:00Z,227734.0,"Duke Energy Progress East: busiest day, winter 2020 to 2021 (MWh)",CPLE winter 2020
+eia930_daily_demand,eia930:CPLE,demand_mwh_season_max,2020-12-01T00:00:00Z,235990.0,"Duke Energy Progress East: busiest day, summer 2020 (MWh)",CPLE summer 2020
+eia930_daily_demand,eia930:DUK,demand_mwh_season_max,2020-12-01T00:00:00Z,350111.0,"Duke Energy Carolinas: busiest day, winter 2020 to 2021 (MWh)",DUK winter 2020
+eia930_daily_demand,eia930:DUK,demand_mwh_season_max,2020-12-01T00:00:00Z,373245.0,"Duke Energy Carolinas: busiest day, summer 2020 (MWh)",DUK summer 2020
+eia930_daily_demand,eia930:ERCO,demand_mwh_season_max,2020-12-01T00:00:00Z,1488434.0,"ERCOT: busiest day, winter 2020 to 2021 (MWh)",ERCO winter 2020
+eia930_daily_demand,eia930:ERCO,demand_mwh_season_max,2020-12-01T00:00:00Z,1440730.0,"ERCOT: busiest day, summer 2020 (MWh)",ERCO summer 2020
+eia930_daily_demand,eia930:FPC,demand_mwh_season_max,2020-12-01T00:00:00Z,186186.0,"Duke Energy Florida: busiest day, winter 2020 to 2021 (MWh)",FPC winter 2020
+eia930_daily_demand,eia930:FPC,demand_mwh_season_max,2020-12-01T00:00:00Z,203755.0,"Duke Energy Florida: busiest day, summer 2020 (MWh)",FPC summer 2020
+eia930_daily_demand,eia930:FPL,demand_mwh_season_max,2020-12-01T00:00:00Z,350049.0,"Florida Power and Light: busiest day, winter 2020 to 2021 (MWh)",FPL winter 2020
+eia930_daily_demand,eia930:FPL,demand_mwh_season_max,2020-12-01T00:00:00Z,473964.0,"Florida Power and Light: busiest day, summer 2020 (MWh)",FPL summer 2020
+eia930_daily_demand,eia930:ISNE,demand_mwh_season_max,2020-12-01T00:00:00Z,396136.0,"ISO New England: busiest day, winter 2020 to 2021 (MWh)",ISNE winter 2020
+eia930_daily_demand,eia930:ISNE,demand_mwh_season_max,2020-12-01T00:00:00Z,494507.0,"ISO New England: busiest day, summer 2020 (MWh)",ISNE summer 2020
+eia930_daily_demand,eia930:LDWP,demand_mwh_season_max,2020-12-01T00:00:00Z,72866.0,"the Los Angeles Department of Water and Power: busiest day, winter 2020 to 2021 (MWh)",LDWP winter 2020
+eia930_daily_demand,eia930:LDWP,demand_mwh_season_max,2020-12-01T00:00:00Z,108778.0,"the Los Angeles Department of Water and Power: busiest day, summer 2020 (MWh)",LDWP summer 2020
+eia930_daily_demand,eia930:LGEE,demand_mwh_season_max,2020-12-01T00:00:00Z,131847.0,"LG&E and KU: busiest day, winter 2020 to 2021 (MWh)",LGEE winter 2020
+eia930_daily_demand,eia930:LGEE,demand_mwh_season_max,2020-12-01T00:00:00Z,120504.0,"LG&E and KU: busiest day, summer 2020 (MWh)",LGEE summer 2020
+eia930_daily_demand,eia930:MISO,demand_mwh_season_max,2020-12-01T00:00:00Z,2256896.0,"MISO: busiest day, winter 2020 to 2021 (MWh)",MISO winter 2020
+eia930_daily_demand,eia930:MISO,demand_mwh_season_max,2020-12-01T00:00:00Z,2234633.0,"MISO: busiest day, summer 2020 (MWh)",MISO summer 2020
+eia930_daily_demand,eia930:NEVP,demand_mwh_season_max,2020-12-01T00:00:00Z,98094.0,"NV Energy (Nevada Power): busiest day, winter 2020 to 2021 (MWh)",NEVP winter 2020
+eia930_daily_demand,eia930:NEVP,demand_mwh_season_max,2020-12-01T00:00:00Z,158170.0,"NV Energy (Nevada Power): busiest day, summer 2020 (MWh)",NEVP summer 2020
+eia930_daily_demand,eia930:NYIS,demand_mwh_season_max,2020-12-01T00:00:00Z,481893.0,"the New York ISO: busiest day, winter 2020 to 2021 (MWh)",NYIS winter 2020
+eia930_daily_demand,eia930:NYIS,demand_mwh_season_max,2020-12-01T00:00:00Z,610363.0,"the New York ISO: busiest day, summer 2020 (MWh)",NYIS summer 2020
+eia930_daily_demand,eia930:PACE,demand_mwh_season_max,2020-12-01T00:00:00Z,141361.0,"PacifiCorp East: busiest day, winter 2020 to 2021 (MWh)",PACE winter 2020
+eia930_daily_demand,eia930:PACE,demand_mwh_season_max,2020-12-01T00:00:00Z,162190.0,"PacifiCorp East: busiest day, summer 2020 (MWh)",PACE summer 2020
+eia930_daily_demand,eia930:PJM,demand_mwh_season_max,2020-12-01T00:00:00Z,2615472.0,"PJM: busiest day, winter 2020 to 2021 (MWh)",PJM winter 2020
+eia930_daily_demand,eia930:PJM,demand_mwh_season_max,2020-12-01T00:00:00Z,2896287.0,"PJM: busiest day, summer 2020 (MWh)",PJM summer 2020
+eia930_daily_demand,eia930:PSCO,demand_mwh_season_max,2020-12-01T00:00:00Z,154512.0,"Public Service Company of Colorado: busiest day, winter 2020 to 2021 (MWh)",PSCO winter 2020
+eia930_daily_demand,eia930:PSCO,demand_mwh_season_max,2020-12-01T00:00:00Z,171640.0,"Public Service Company of Colorado: busiest day, summer 2020 (MWh)",PSCO summer 2020
+eia930_daily_demand,eia930:SOCO,demand_mwh_season_max,2020-12-01T00:00:00Z,823431.0,"Southern Company: busiest day, winter 2020 to 2021 (MWh)",SOCO winter 2020
+eia930_daily_demand,eia930:SOCO,demand_mwh_season_max,2020-12-01T00:00:00Z,841994.0,"Southern Company: busiest day, summer 2020 (MWh)",SOCO summer 2020
+eia930_daily_demand,eia930:SRP,demand_mwh_season_max,2020-12-01T00:00:00Z,82987.0,"the Salt River Project: busiest day, winter 2020 to 2021 (MWh)",SRP winter 2020
+eia930_daily_demand,eia930:SRP,demand_mwh_season_max,2020-12-01T00:00:00Z,141469.0,"the Salt River Project: busiest day, summer 2020 (MWh)",SRP summer 2020
+eia930_daily_demand,eia930:SWPP,demand_mwh_season_max,2020-12-01T00:00:00Z,989317.0,"the Southwest Power Pool: busiest day, winter 2020 to 2021 (MWh)",SWPP winter 2020
+eia930_daily_demand,eia930:SWPP,demand_mwh_season_max,2020-12-01T00:00:00Z,951474.0,"the Southwest Power Pool: busiest day, summer 2020 (MWh)",SWPP summer 2020
+eia930_daily_demand,eia930:TVA,demand_mwh_season_max,2020-12-01T00:00:00Z,637500.0,"the Tennessee Valley Authority: busiest day, winter 2020 to 2021 (MWh)",TVA winter 2020
+eia930_daily_demand,eia930:TVA,demand_mwh_season_max,2020-12-01T00:00:00Z,557325.0,"the Tennessee Valley Authority: busiest day, summer 2020 (MWh)",TVA summer 2020
 eia930_daily_demand,eia930:US48,demand_mwh,2021-02-15T00:00:00Z,12611260.0,"the lower 48: busiest day, winter 2020 to 2021 (MWh)",US48 winter 2020
 eia930_daily_demand,eia930:US48,demand_mwh,2020-07-20T00:00:00Z,13690970.0,"the lower 48: busiest day, summer 2020 (MWh)",US48 summer 2020
+eia930_daily_demand,eia930:AZPS,demand_mwh_season_max,2021-12-01T00:00:00Z,79390.0,"Arizona Public Service: busiest day, winter 2021 to 2022 (MWh)",AZPS winter 2021
+eia930_daily_demand,eia930:AZPS,demand_mwh_season_max,2021-12-01T00:00:00Z,138492.0,"Arizona Public Service: busiest day, summer 2021 (MWh)",AZPS summer 2021
+eia930_daily_demand,eia930:BPAT,demand_mwh_season_max,2021-12-01T00:00:00Z,221937.0,"the Bonneville Power Administration: busiest day, winter 2021 to 2022 (MWh)",BPAT winter 2021
+eia930_daily_demand,eia930:BPAT,demand_mwh_season_max,2021-12-01T00:00:00Z,182304.0,"the Bonneville Power Administration: busiest day, summer 2021 (MWh)",BPAT summer 2021
+eia930_daily_demand,eia930:CISO,demand_mwh_season_max,2021-12-01T00:00:00Z,640041.0,"the California ISO: busiest day, winter 2021 to 2022 (MWh)",CISO winter 2021
+eia930_daily_demand,eia930:CISO,demand_mwh_season_max,2021-12-01T00:00:00Z,813340.0,"the California ISO: busiest day, summer 2021 (MWh)",CISO summer 2021
+eia930_daily_demand,eia930:CPLE,demand_mwh_season_max,2021-12-01T00:00:00Z,257531.0,"Duke Energy Progress East: busiest day, winter 2021 to 2022 (MWh)",CPLE winter 2021
+eia930_daily_demand,eia930:CPLE,demand_mwh_season_max,2021-12-01T00:00:00Z,231785.0,"Duke Energy Progress East: busiest day, summer 2021 (MWh)",CPLE summer 2021
+eia930_daily_demand,eia930:DUK,demand_mwh_season_max,2021-12-01T00:00:00Z,382460.0,"Duke Energy Carolinas: busiest day, winter 2021 to 2022 (MWh)",DUK winter 2021
+eia930_daily_demand,eia930:DUK,demand_mwh_season_max,2021-12-01T00:00:00Z,377867.0,"Duke Energy Carolinas: busiest day, summer 2021 (MWh)",DUK summer 2021
+eia930_daily_demand,eia930:ERCO,demand_mwh_season_max,2021-12-01T00:00:00Z,1505227.0,"ERCOT: busiest day, winter 2021 to 2022 (MWh)",ERCO winter 2021
+eia930_daily_demand,eia930:ERCO,demand_mwh_season_max,2021-12-01T00:00:00Z,1430122.0,"ERCOT: busiest day, summer 2021 (MWh)",ERCO summer 2021
+eia930_daily_demand,eia930:FPC,demand_mwh_season_max,2021-12-01T00:00:00Z,205952.0,"Duke Energy Florida: busiest day, winter 2021 to 2022 (MWh)",FPC winter 2021
+eia930_daily_demand,eia930:FPC,demand_mwh_season_max,2021-12-01T00:00:00Z,202774.0,"Duke Energy Florida: busiest day, summer 2021 (MWh)",FPC summer 2021
+eia930_daily_demand,eia930:FPL,demand_mwh_season_max,2021-12-01T00:00:00Z,376776.0,"Florida Power and Light: busiest day, winter 2021 to 2022 (MWh)",FPL winter 2021
+eia930_daily_demand,eia930:FPL,demand_mwh_season_max,2021-12-01T00:00:00Z,468740.0,"Florida Power and Light: busiest day, summer 2021 (MWh)",FPL summer 2021
+eia930_daily_demand,eia930:ISNE,demand_mwh_season_max,2021-12-01T00:00:00Z,396872.0,"ISO New England: busiest day, winter 2021 to 2022 (MWh)",ISNE winter 2021
+eia930_daily_demand,eia930:ISNE,demand_mwh_season_max,2021-12-01T00:00:00Z,502879.0,"ISO New England: busiest day, summer 2021 (MWh)",ISNE summer 2021
+eia930_daily_demand,eia930:LGEE,demand_mwh_season_max,2021-12-01T00:00:00Z,135045.0,"LG&E and KU: busiest day, winter 2021 to 2022 (MWh)",LGEE winter 2021
+eia930_daily_demand,eia930:LGEE,demand_mwh_season_max,2021-12-01T00:00:00Z,139607.0,"LG&E and KU: busiest day, summer 2021 (MWh)",LGEE summer 2021
+eia930_daily_demand,eia930:MISO,demand_mwh_season_max,2021-12-01T00:00:00Z,2114375.0,"MISO: busiest day, winter 2021 to 2022 (MWh)",MISO winter 2021
+eia930_daily_demand,eia930:MISO,demand_mwh_season_max,2021-12-01T00:00:00Z,2290697.0,"MISO: busiest day, summer 2021 (MWh)",MISO summer 2021
+eia930_daily_demand,eia930:NEVP,demand_mwh_season_max,2021-12-01T00:00:00Z,99844.0,"NV Energy (Nevada Power): busiest day, winter 2021 to 2022 (MWh)",NEVP winter 2021
+eia930_daily_demand,eia930:NEVP,demand_mwh_season_max,2021-12-01T00:00:00Z,175301.0,"NV Energy (Nevada Power): busiest day, summer 2021 (MWh)",NEVP summer 2021
+eia930_daily_demand,eia930:NYIS,demand_mwh_season_max,2021-12-01T00:00:00Z,486958.0,"the New York ISO: busiest day, winter 2021 to 2022 (MWh)",NYIS winter 2021
+eia930_daily_demand,eia930:NYIS,demand_mwh_season_max,2021-12-01T00:00:00Z,618929.0,"the New York ISO: busiest day, summer 2021 (MWh)",NYIS summer 2021
+eia930_daily_demand,eia930:PACE,demand_mwh_season_max,2021-12-01T00:00:00Z,146768.0,"PacifiCorp East: busiest day, winter 2021 to 2022 (MWh)",PACE winter 2021
+eia930_daily_demand,eia930:PACE,demand_mwh_season_max,2021-12-01T00:00:00Z,180145.0,"PacifiCorp East: busiest day, summer 2021 (MWh)",PACE summer 2021
+eia930_daily_demand,eia930:PJM,demand_mwh_season_max,2021-12-01T00:00:00Z,2774704.0,"PJM: busiest day, winter 2021 to 2022 (MWh)",PJM winter 2021
+eia930_daily_demand,eia930:PJM,demand_mwh_season_max,2021-12-01T00:00:00Z,2935763.0,"PJM: busiest day, summer 2021 (MWh)",PJM summer 2021
+eia930_daily_demand,eia930:PSCO,demand_mwh_season_max,2021-12-01T00:00:00Z,159472.0,"Public Service Company of Colorado: busiest day, winter 2021 to 2022 (MWh)",PSCO winter 2021
+eia930_daily_demand,eia930:PSCO,demand_mwh_season_max,2021-12-01T00:00:00Z,180951.0,"Public Service Company of Colorado: busiest day, summer 2021 (MWh)",PSCO summer 2021
+eia930_daily_demand,eia930:SOCO,demand_mwh_season_max,2021-12-01T00:00:00Z,841339.0,"Southern Company: busiest day, winter 2021 to 2022 (MWh)",SOCO winter 2021
+eia930_daily_demand,eia930:SOCO,demand_mwh_season_max,2021-12-01T00:00:00Z,853106.0,"Southern Company: busiest day, summer 2021 (MWh)",SOCO summer 2021
+eia930_daily_demand,eia930:SRP,demand_mwh_season_max,2021-12-01T00:00:00Z,80018.0,"the Salt River Project: busiest day, winter 2021 to 2022 (MWh)",SRP winter 2021
+eia930_daily_demand,eia930:SRP,demand_mwh_season_max,2021-12-01T00:00:00Z,144151.0,"the Salt River Project: busiest day, summer 2021 (MWh)",SRP summer 2021
+eia930_daily_demand,eia930:SWPP,demand_mwh_season_max,2021-12-01T00:00:00Z,915907.0,"the Southwest Power Pool: busiest day, winter 2021 to 2022 (MWh)",SWPP winter 2021
+eia930_daily_demand,eia930:SWPP,demand_mwh_season_max,2021-12-01T00:00:00Z,1016834.0,"the Southwest Power Pool: busiest day, summer 2021 (MWh)",SWPP summer 2021
+eia930_daily_demand,eia930:TVA,demand_mwh_season_max,2021-12-01T00:00:00Z,622348.0,"the Tennessee Valley Authority: busiest day, winter 2021 to 2022 (MWh)",TVA winter 2021
+eia930_daily_demand,eia930:TVA,demand_mwh_season_max,2021-12-01T00:00:00Z,580922.0,"the Tennessee Valley Authority: busiest day, summer 2021 (MWh)",TVA summer 2021
 eia930_daily_demand,eia930:US48,demand_mwh,2022-01-21T00:00:00Z,13026840.0,"the lower 48: busiest day, winter 2021 to 2022 (MWh)",US48 winter 2021
 eia930_daily_demand,eia930:US48,demand_mwh,2021-08-12T00:00:00Z,14192700.0,"the lower 48: busiest day, summer 2021 (MWh)",US48 summer 2021
+eia930_daily_demand,eia930:AZPS,demand_mwh_season_max,2022-12-01T00:00:00Z,88917.0,"Arizona Public Service: busiest day, winter 2022 to 2023 (MWh)",AZPS winter 2022
+eia930_daily_demand,eia930:AZPS,demand_mwh_season_max,2022-12-01T00:00:00Z,140737.0,"Arizona Public Service: busiest day, summer 2022 (MWh)",AZPS summer 2022
+eia930_daily_demand,eia930:BPAT,demand_mwh_season_max,2022-12-01T00:00:00Z,243639.0,"the Bonneville Power Administration: busiest day, winter 2022 to 2023 (MWh)",BPAT winter 2022
+eia930_daily_demand,eia930:BPAT,demand_mwh_season_max,2022-12-01T00:00:00Z,179226.0,"the Bonneville Power Administration: busiest day, summer 2022 (MWh)",BPAT summer 2022
+eia930_daily_demand,eia930:CISO,demand_mwh_season_max,2022-12-01T00:00:00Z,629656.0,"the California ISO: busiest day, winter 2022 to 2023 (MWh)",CISO winter 2022
+eia930_daily_demand,eia930:CISO,demand_mwh_season_max,2022-12-01T00:00:00Z,839850.0,"the California ISO: busiest day, summer 2022 (MWh)",CISO summer 2022
+eia930_daily_demand,eia930:CPLE,demand_mwh_season_max,2022-12-01T00:00:00Z,279021.0,"Duke Energy Progress East: busiest day, winter 2022 to 2023 (MWh)",CPLE winter 2022
+eia930_daily_demand,eia930:CPLE,demand_mwh_season_max,2022-12-01T00:00:00Z,233494.0,"Duke Energy Progress East: busiest day, summer 2022 (MWh)",CPLE summer 2022
+eia930_daily_demand,eia930:DUK,demand_mwh_season_max,2022-12-01T00:00:00Z,449333.0,"Duke Energy Carolinas: busiest day, winter 2022 to 2023 (MWh)",DUK winter 2022
+eia930_daily_demand,eia930:DUK,demand_mwh_season_max,2022-12-01T00:00:00Z,402405.0,"Duke Energy Carolinas: busiest day, summer 2022 (MWh)",DUK summer 2022
+eia930_daily_demand,eia930:ERCO,demand_mwh_season_max,2022-12-01T00:00:00Z,1661529.0,"ERCOT: busiest day, winter 2022 to 2023 (MWh)",ERCO winter 2022
+eia930_daily_demand,eia930:ERCO,demand_mwh_season_max,2022-12-01T00:00:00Z,1575975.0,"ERCOT: busiest day, summer 2022 (MWh)",ERCO summer 2022
+eia930_daily_demand,eia930:FPC,demand_mwh_season_max,2022-12-01T00:00:00Z,224395.0,"Duke Energy Florida: busiest day, winter 2022 to 2023 (MWh)",FPC winter 2022
+eia930_daily_demand,eia930:FPC,demand_mwh_season_max,2022-12-01T00:00:00Z,211155.0,"Duke Energy Florida: busiest day, summer 2022 (MWh)",FPC summer 2022
+eia930_daily_demand,eia930:FPL,demand_mwh_season_max,2022-12-01T00:00:00Z,445222.0,"Florida Power and Light: busiest day, winter 2022 to 2023 (MWh)",FPL winter 2022
+eia930_daily_demand,eia930:FPL,demand_mwh_season_max,2022-12-01T00:00:00Z,512658.0,"Florida Power and Light: busiest day, summer 2022 (MWh)",FPL summer 2022
+eia930_daily_demand,eia930:ISNE,demand_mwh_season_max,2022-12-01T00:00:00Z,411849.0,"ISO New England: busiest day, winter 2022 to 2023 (MWh)",ISNE winter 2022
+eia930_daily_demand,eia930:ISNE,demand_mwh_season_max,2022-12-01T00:00:00Z,492704.0,"ISO New England: busiest day, summer 2022 (MWh)",ISNE summer 2022
+eia930_daily_demand,eia930:LGEE,demand_mwh_season_max,2022-12-01T00:00:00Z,166457.0,"LG&E and KU: busiest day, winter 2022 to 2023 (MWh)",LGEE winter 2022
+eia930_daily_demand,eia930:LGEE,demand_mwh_season_max,2022-12-01T00:00:00Z,145171.0,"LG&E and KU: busiest day, summer 2022 (MWh)",LGEE summer 2022
+eia930_daily_demand,eia930:MISO,demand_mwh_season_max,2022-12-01T00:00:00Z,2299624.0,"MISO: busiest day, winter 2022 to 2023 (MWh)",MISO winter 2022
+eia930_daily_demand,eia930:MISO,demand_mwh_season_max,2022-12-01T00:00:00Z,2319129.0,"MISO: busiest day, summer 2022 (MWh)",MISO summer 2022
+eia930_daily_demand,eia930:NEVP,demand_mwh_season_max,2022-12-01T00:00:00Z,103846.0,"NV Energy (Nevada Power): busiest day, winter 2022 to 2023 (MWh)",NEVP winter 2022
+eia930_daily_demand,eia930:NEVP,demand_mwh_season_max,2022-12-01T00:00:00Z,167930.0,"NV Energy (Nevada Power): busiest day, summer 2022 (MWh)",NEVP summer 2022
+eia930_daily_demand,eia930:NYIS,demand_mwh_season_max,2022-12-01T00:00:00Z,484021.0,"the New York ISO: busiest day, winter 2022 to 2023 (MWh)",NYIS winter 2022
+eia930_daily_demand,eia930:NYIS,demand_mwh_season_max,2022-12-01T00:00:00Z,621287.0,"the New York ISO: busiest day, summer 2022 (MWh)",NYIS summer 2022
+eia930_daily_demand,eia930:PACE,demand_mwh_season_max,2022-12-01T00:00:00Z,160817.0,"PacifiCorp East: busiest day, winter 2022 to 2023 (MWh)",PACE winter 2022
+eia930_daily_demand,eia930:PACE,demand_mwh_season_max,2022-12-01T00:00:00Z,184095.0,"PacifiCorp East: busiest day, summer 2022 (MWh)",PACE summer 2022
+eia930_daily_demand,eia930:PJM,demand_mwh_season_max,2022-12-01T00:00:00Z,2988278.0,"PJM: busiest day, winter 2022 to 2023 (MWh)",PJM winter 2022
+eia930_daily_demand,eia930:PJM,demand_mwh_season_max,2022-12-01T00:00:00Z,2965738.0,"PJM: busiest day, summer 2022 (MWh)",PJM summer 2022
+eia930_daily_demand,eia930:PSCO,demand_mwh_season_max,2022-12-01T00:00:00Z,148333.0,"Public Service Company of Colorado: busiest day, winter 2022 to 2023 (MWh)",PSCO winter 2022
+eia930_daily_demand,eia930:PSCO,demand_mwh_season_max,2022-12-01T00:00:00Z,178310.0,"Public Service Company of Colorado: busiest day, summer 2022 (MWh)",PSCO summer 2022
+eia930_daily_demand,eia930:SOCO,demand_mwh_season_max,2022-12-01T00:00:00Z,989694.0,"Southern Company: busiest day, winter 2022 to 2023 (MWh)",SOCO winter 2022
+eia930_daily_demand,eia930:SOCO,demand_mwh_season_max,2022-12-01T00:00:00Z,927929.0,"Southern Company: busiest day, summer 2022 (MWh)",SOCO summer 2022
+eia930_daily_demand,eia930:SRP,demand_mwh_season_max,2022-12-01T00:00:00Z,89314.0,"the Salt River Project: busiest day, winter 2022 to 2023 (MWh)",SRP winter 2022
+eia930_daily_demand,eia930:SRP,demand_mwh_season_max,2022-12-01T00:00:00Z,140076.0,"the Salt River Project: busiest day, summer 2022 (MWh)",SRP summer 2022
+eia930_daily_demand,eia930:SWPP,demand_mwh_season_max,2022-12-01T00:00:00Z,1025959.0,"the Southwest Power Pool: busiest day, winter 2022 to 2023 (MWh)",SWPP winter 2022
+eia930_daily_demand,eia930:SWPP,demand_mwh_season_max,2022-12-01T00:00:00Z,1037414.0,"the Southwest Power Pool: busiest day, summer 2022 (MWh)",SWPP summer 2022
+eia930_daily_demand,eia930:TVA,demand_mwh_season_max,2022-12-01T00:00:00Z,727727.0,"the Tennessee Valley Authority: busiest day, winter 2022 to 2023 (MWh)",TVA winter 2022
+eia930_daily_demand,eia930:TVA,demand_mwh_season_max,2022-12-01T00:00:00Z,612228.0,"the Tennessee Valley Authority: busiest day, summer 2022 (MWh)",TVA summer 2022
 eia930_daily_demand,eia930:US48,demand_mwh,2022-12-24T00:00:00Z,14024834.0,"the lower 48: busiest day, winter 2022 to 2023 (MWh)",US48 winter 2022
 eia930_daily_demand,eia930:US48,demand_mwh,2022-07-20T00:00:00Z,14798640.0,"the lower 48: busiest day, summer 2022 (MWh)",US48 summer 2022
+eia930_daily_demand,eia930:AZPS,demand_mwh_season_max,2023-12-01T00:00:00Z,95039.0,"Arizona Public Service: busiest day, winter 2023 to 2024 (MWh)",AZPS winter 2023
+eia930_daily_demand,eia930:AZPS,demand_mwh_season_max,2023-12-01T00:00:00Z,156601.0,"Arizona Public Service: busiest day, summer 2023 (MWh)",AZPS summer 2023
+eia930_daily_demand,eia930:BPAT,demand_mwh_season_max,2023-12-01T00:00:00Z,253556.0,"the Bonneville Power Administration: busiest day, winter 2023 to 2024 (MWh)",BPAT winter 2023
+eia930_daily_demand,eia930:BPAT,demand_mwh_season_max,2023-12-01T00:00:00Z,179422.0,"the Bonneville Power Administration: busiest day, summer 2023 (MWh)",BPAT summer 2023
+eia930_daily_demand,eia930:CISO,demand_mwh_season_max,2023-12-01T00:00:00Z,611731.0,"the California ISO: busiest day, winter 2023 to 2024 (MWh)",CISO winter 2023
+eia930_daily_demand,eia930:CISO,demand_mwh_season_max,2023-12-01T00:00:00Z,844857.0,"the California ISO: busiest day, summer 2023 (MWh)",CISO summer 2023
+eia930_daily_demand,eia930:CPLE,demand_mwh_season_max,2023-12-01T00:00:00Z,254672.0,"Duke Energy Progress East: busiest day, winter 2023 to 2024 (MWh)",CPLE winter 2023
+eia930_daily_demand,eia930:CPLE,demand_mwh_season_max,2023-12-01T00:00:00Z,231162.0,"Duke Energy Progress East: busiest day, summer 2023 (MWh)",CPLE summer 2023
+eia930_daily_demand,eia930:DUK,demand_mwh_season_max,2023-12-01T00:00:00Z,421491.0,"Duke Energy Carolinas: busiest day, winter 2023 to 2024 (MWh)",DUK winter 2023
+eia930_daily_demand,eia930:DUK,demand_mwh_season_max,2023-12-01T00:00:00Z,394309.0,"Duke Energy Carolinas: busiest day, summer 2023 (MWh)",DUK summer 2023
+eia930_daily_demand,eia930:ERCO,demand_mwh_season_max,2023-12-01T00:00:00Z,1735178.0,"ERCOT: busiest day, winter 2023 to 2024 (MWh)",ERCO winter 2023
+eia930_daily_demand,eia930:ERCO,demand_mwh_season_max,2023-12-01T00:00:00Z,1714118.0,"ERCOT: busiest day, summer 2023 (MWh)",ERCO summer 2023
+eia930_daily_demand,eia930:FPC,demand_mwh_season_max,2023-12-01T00:00:00Z,182715.0,"Duke Energy Florida: busiest day, winter 2023 to 2024 (MWh)",FPC winter 2023
+eia930_daily_demand,eia930:FPC,demand_mwh_season_max,2023-12-01T00:00:00Z,230431.0,"Duke Energy Florida: busiest day, summer 2023 (MWh)",FPC summer 2023
+eia930_daily_demand,eia930:FPL,demand_mwh_season_max,2023-12-01T00:00:00Z,371215.0,"Florida Power and Light: busiest day, winter 2023 to 2024 (MWh)",FPL winter 2023
+eia930_daily_demand,eia930:FPL,demand_mwh_season_max,2023-12-01T00:00:00Z,540367.0,"Florida Power and Light: busiest day, summer 2023 (MWh)",FPL summer 2023
+eia930_daily_demand,eia930:ISNE,demand_mwh_season_max,2023-12-01T00:00:00Z,391275.0,"ISO New England: busiest day, winter 2023 to 2024 (MWh)",ISNE winter 2023
+eia930_daily_demand,eia930:ISNE,demand_mwh_season_max,2023-12-01T00:00:00Z,434500.0,"ISO New England: busiest day, summer 2023 (MWh)",ISNE summer 2023
+eia930_daily_demand,eia930:LGEE,demand_mwh_season_max,2023-12-01T00:00:00Z,159621.0,"LG&E and KU: busiest day, winter 2023 to 2024 (MWh)",LGEE winter 2023
+eia930_daily_demand,eia930:LGEE,demand_mwh_season_max,2023-12-01T00:00:00Z,138840.0,"LG&E and KU: busiest day, summer 2023 (MWh)",LGEE summer 2023
+eia930_daily_demand,eia930:MISO,demand_mwh_season_max,2023-12-01T00:00:00Z,2323769.0,"MISO: busiest day, winter 2023 to 2024 (MWh)",MISO winter 2023
+eia930_daily_demand,eia930:MISO,demand_mwh_season_max,2023-12-01T00:00:00Z,2434714.0,"MISO: busiest day, summer 2023 (MWh)",MISO summer 2023
+eia930_daily_demand,eia930:NEVP,demand_mwh_season_max,2023-12-01T00:00:00Z,106085.0,"NV Energy (Nevada Power): busiest day, winter 2023 to 2024 (MWh)",NEVP winter 2023
+eia930_daily_demand,eia930:NEVP,demand_mwh_season_max,2023-12-01T00:00:00Z,171668.0,"NV Energy (Nevada Power): busiest day, summer 2023 (MWh)",NEVP summer 2023
+eia930_daily_demand,eia930:NYIS,demand_mwh_season_max,2023-12-01T00:00:00Z,483811.0,"the New York ISO: busiest day, winter 2023 to 2024 (MWh)",NYIS winter 2023
+eia930_daily_demand,eia930:NYIS,demand_mwh_season_max,2023-12-01T00:00:00Z,577616.0,"the New York ISO: busiest day, summer 2023 (MWh)",NYIS summer 2023
+eia930_daily_demand,eia930:PACE,demand_mwh_season_max,2023-12-01T00:00:00Z,158715.0,"PacifiCorp East: busiest day, winter 2023 to 2024 (MWh)",PACE winter 2023
+eia930_daily_demand,eia930:PACE,demand_mwh_season_max,2023-12-01T00:00:00Z,175329.0,"PacifiCorp East: busiest day, summer 2023 (MWh)",PACE summer 2023
+eia930_daily_demand,eia930:PJM,demand_mwh_season_max,2023-12-01T00:00:00Z,2956977.0,"PJM: busiest day, winter 2023 to 2024 (MWh)",PJM winter 2023
+eia930_daily_demand,eia930:PJM,demand_mwh_season_max,2023-12-01T00:00:00Z,2940820.0,"PJM: busiest day, summer 2023 (MWh)",PJM summer 2023
+eia930_daily_demand,eia930:PSCO,demand_mwh_season_max,2023-12-01T00:00:00Z,156476.0,"Public Service Company of Colorado: busiest day, winter 2023 to 2024 (MWh)",PSCO winter 2023
+eia930_daily_demand,eia930:PSCO,demand_mwh_season_max,2023-12-01T00:00:00Z,161086.0,"Public Service Company of Colorado: busiest day, summer 2023 (MWh)",PSCO summer 2023
+eia930_daily_demand,eia930:SOCO,demand_mwh_season_max,2023-12-01T00:00:00Z,966091.0,"Southern Company: busiest day, winter 2023 to 2024 (MWh)",SOCO winter 2023
+eia930_daily_demand,eia930:SOCO,demand_mwh_season_max,2023-12-01T00:00:00Z,877402.0,"Southern Company: busiest day, summer 2023 (MWh)",SOCO summer 2023
+eia930_daily_demand,eia930:SRP,demand_mwh_season_max,2023-12-01T00:00:00Z,92301.0,"the Salt River Project: busiest day, winter 2023 to 2024 (MWh)",SRP winter 2023
+eia930_daily_demand,eia930:SRP,demand_mwh_season_max,2023-12-01T00:00:00Z,158717.0,"the Salt River Project: busiest day, summer 2023 (MWh)",SRP summer 2023
+eia930_daily_demand,eia930:SWPP,demand_mwh_season_max,2023-12-01T00:00:00Z,1162003.0,"the Southwest Power Pool: busiest day, winter 2023 to 2024 (MWh)",SWPP winter 2023
+eia930_daily_demand,eia930:SWPP,demand_mwh_season_max,2023-12-01T00:00:00Z,1107142.0,"the Southwest Power Pool: busiest day, summer 2023 (MWh)",SWPP summer 2023
+eia930_daily_demand,eia930:TVA,demand_mwh_season_max,2023-12-01T00:00:00Z,724733.0,"the Tennessee Valley Authority: busiest day, winter 2023 to 2024 (MWh)",TVA winter 2023
+eia930_daily_demand,eia930:TVA,demand_mwh_season_max,2023-12-01T00:00:00Z,608803.0,"the Tennessee Valley Authority: busiest day, summer 2023 (MWh)",TVA summer 2023
+eia930_daily_demand,eia930:WACM,demand_mwh_season_max,2023-12-01T00:00:00Z,109458.0,"WAPA's Rocky Mountain region: busiest day, winter 2023 to 2024 (MWh)",WACM winter 2023
+eia930_daily_demand,eia930:WACM,demand_mwh_season_max,2023-12-01T00:00:00Z,108875.0,"WAPA's Rocky Mountain region: busiest day, summer 2023 (MWh)",WACM summer 2023
 eia930_daily_demand,eia930:US48,demand_mwh,2024-01-17T00:00:00Z,14282931.0,"the lower 48: busiest day, winter 2023 to 2024 (MWh)",US48 winter 2023
 eia930_daily_demand,eia930:US48,demand_mwh,2023-07-27T00:00:00Z,14768579.0,"the lower 48: busiest day, summer 2023 (MWh)",US48 summer 2023
+eia930_daily_demand,eia930:AZPS,demand_mwh_season_max,2024-12-01T00:00:00Z,114307.0,"Arizona Public Service: busiest day, winter 2024 to 2025 (MWh)",AZPS winter 2024
+eia930_daily_demand,eia930:AZPS,demand_mwh_season_max,2024-12-01T00:00:00Z,153626.0,"Arizona Public Service: busiest day, summer 2024 (MWh)",AZPS summer 2024
+eia930_daily_demand,eia930:BPAT,demand_mwh_season_max,2024-12-01T00:00:00Z,233030.0,"the Bonneville Power Administration: busiest day, winter 2024 to 2025 (MWh)",BPAT winter 2024
+eia930_daily_demand,eia930:BPAT,demand_mwh_season_max,2024-12-01T00:00:00Z,183501.0,"the Bonneville Power Administration: busiest day, summer 2024 (MWh)",BPAT summer 2024
+eia930_daily_demand,eia930:CISO,demand_mwh_season_max,2024-12-01T00:00:00Z,639406.0,"the California ISO: busiest day, winter 2024 to 2025 (MWh)",CISO winter 2024
+eia930_daily_demand,eia930:CISO,demand_mwh_season_max,2024-12-01T00:00:00Z,877916.0,"the California ISO: busiest day, summer 2024 (MWh)",CISO summer 2024
+eia930_daily_demand,eia930:CPLE,demand_mwh_season_max,2024-12-01T00:00:00Z,288797.0,"Duke Energy Progress East: busiest day, winter 2024 to 2025 (MWh)",CPLE winter 2024
+eia930_daily_demand,eia930:CPLE,demand_mwh_season_max,2024-12-01T00:00:00Z,236810.0,"Duke Energy Progress East: busiest day, summer 2024 (MWh)",CPLE summer 2024
+eia930_daily_demand,eia930:DUK,demand_mwh_season_max,2024-12-01T00:00:00Z,463366.0,"Duke Energy Carolinas: busiest day, winter 2024 to 2025 (MWh)",DUK winter 2024
+eia930_daily_demand,eia930:DUK,demand_mwh_season_max,2024-12-01T00:00:00Z,408817.0,"Duke Energy Carolinas: busiest day, summer 2024 (MWh)",DUK summer 2024
+eia930_daily_demand,eia930:ERCO,demand_mwh_season_max,2024-12-01T00:00:00Z,1714642.0,"ERCOT: busiest day, winter 2024 to 2025 (MWh)",ERCO winter 2024
+eia930_daily_demand,eia930:ERCO,demand_mwh_season_max,2024-12-01T00:00:00Z,1699831.0,"ERCOT: busiest day, summer 2024 (MWh)",ERCO summer 2024
+eia930_daily_demand,eia930:FPC,demand_mwh_season_max,2024-12-01T00:00:00Z,233565.0,"Duke Energy Florida: busiest day, winter 2024 to 2025 (MWh)",FPC winter 2024
+eia930_daily_demand,eia930:FPC,demand_mwh_season_max,2024-12-01T00:00:00Z,221507.0,"Duke Energy Florida: busiest day, summer 2024 (MWh)",FPC summer 2024
+eia930_daily_demand,eia930:FPL,demand_mwh_season_max,2024-12-01T00:00:00Z,442262.0,"Florida Power and Light: busiest day, winter 2024 to 2025 (MWh)",FPL winter 2024
+eia930_daily_demand,eia930:FPL,demand_mwh_season_max,2024-12-01T00:00:00Z,534338.0,"Florida Power and Light: busiest day, summer 2024 (MWh)",FPL summer 2024
+eia930_daily_demand,eia930:ISNE,demand_mwh_season_max,2024-12-01T00:00:00Z,419361.0,"ISO New England: busiest day, winter 2024 to 2025 (MWh)",ISNE winter 2024
+eia930_daily_demand,eia930:ISNE,demand_mwh_season_max,2024-12-01T00:00:00Z,471449.0,"ISO New England: busiest day, summer 2024 (MWh)",ISNE summer 2024
+eia930_daily_demand,eia930:LGEE,demand_mwh_season_max,2024-12-01T00:00:00Z,165990.0,"LG&E and KU: busiest day, winter 2024 to 2025 (MWh)",LGEE winter 2024
+eia930_daily_demand,eia930:LGEE,demand_mwh_season_max,2024-12-01T00:00:00Z,138495.0,"LG&E and KU: busiest day, summer 2024 (MWh)",LGEE summer 2024
+eia930_daily_demand,eia930:MISO,demand_mwh_season_max,2024-12-01T00:00:00Z,2377146.0,"MISO: busiest day, winter 2024 to 2025 (MWh)",MISO winter 2024
+eia930_daily_demand,eia930:MISO,demand_mwh_season_max,2024-12-01T00:00:00Z,2360048.0,"MISO: busiest day, summer 2024 (MWh)",MISO summer 2024
+eia930_daily_demand,eia930:NEVP,demand_mwh_season_max,2024-12-01T00:00:00Z,102293.0,"NV Energy (Nevada Power): busiest day, winter 2024 to 2025 (MWh)",NEVP winter 2024
+eia930_daily_demand,eia930:NEVP,demand_mwh_season_max,2024-12-01T00:00:00Z,181398.0,"NV Energy (Nevada Power): busiest day, summer 2024 (MWh)",NEVP summer 2024
+eia930_daily_demand,eia930:NYIS,demand_mwh_season_max,2024-12-01T00:00:00Z,512469.0,"the New York ISO: busiest day, winter 2024 to 2025 (MWh)",NYIS winter 2024
+eia930_daily_demand,eia930:NYIS,demand_mwh_season_max,2024-12-01T00:00:00Z,596679.0,"the New York ISO: busiest day, summer 2024 (MWh)",NYIS summer 2024
+eia930_daily_demand,eia930:PACE,demand_mwh_season_max,2024-12-01T00:00:00Z,164269.0,"PacifiCorp East: busiest day, winter 2024 to 2025 (MWh)",PACE winter 2024
+eia930_daily_demand,eia930:PACE,demand_mwh_season_max,2024-12-01T00:00:00Z,183966.0,"PacifiCorp East: busiest day, summer 2024 (MWh)",PACE summer 2024
+eia930_daily_demand,eia930:PJM,demand_mwh_season_max,2024-12-01T00:00:00Z,3177791.0,"PJM: busiest day, winter 2024 to 2025 (MWh)",PJM winter 2024
+eia930_daily_demand,eia930:PJM,demand_mwh_season_max,2024-12-01T00:00:00Z,3060663.0,"PJM: busiest day, summer 2024 (MWh)",PJM summer 2024
+eia930_daily_demand,eia930:PSCO,demand_mwh_season_max,2024-12-01T00:00:00Z,155313.0,"Public Service Company of Colorado: busiest day, winter 2024 to 2025 (MWh)",PSCO winter 2024
+eia930_daily_demand,eia930:PSCO,demand_mwh_season_max,2024-12-01T00:00:00Z,171711.0,"Public Service Company of Colorado: busiest day, summer 2024 (MWh)",PSCO summer 2024
+eia930_daily_demand,eia930:SOCO,demand_mwh_season_max,2024-12-01T00:00:00Z,989796.0,"Southern Company: busiest day, winter 2024 to 2025 (MWh)",SOCO winter 2024
+eia930_daily_demand,eia930:SOCO,demand_mwh_season_max,2024-12-01T00:00:00Z,866100.0,"Southern Company: busiest day, summer 2024 (MWh)",SOCO summer 2024
+eia930_daily_demand,eia930:SRP,demand_mwh_season_max,2024-12-01T00:00:00Z,90185.0,"the Salt River Project: busiest day, winter 2024 to 2025 (MWh)",SRP winter 2024
+eia930_daily_demand,eia930:SRP,demand_mwh_season_max,2024-12-01T00:00:00Z,156201.0,"the Salt River Project: busiest day, summer 2024 (MWh)",SRP summer 2024
+eia930_daily_demand,eia930:SWPP,demand_mwh_season_max,2024-12-01T00:00:00Z,1066102.0,"the Southwest Power Pool: busiest day, winter 2024 to 2025 (MWh)",SWPP winter 2024
+eia930_daily_demand,eia930:SWPP,demand_mwh_season_max,2024-12-01T00:00:00Z,1088461.0,"the Southwest Power Pool: busiest day, summer 2024 (MWh)",SWPP summer 2024
+eia930_daily_demand,eia930:TVA,demand_mwh_season_max,2024-12-01T00:00:00Z,728280.0,"the Tennessee Valley Authority: busiest day, winter 2024 to 2025 (MWh)",TVA winter 2024
+eia930_daily_demand,eia930:TVA,demand_mwh_season_max,2024-12-01T00:00:00Z,595294.0,"the Tennessee Valley Authority: busiest day, summer 2024 (MWh)",TVA summer 2024
+eia930_daily_demand,eia930:WACM,demand_mwh_season_max,2024-12-01T00:00:00Z,112416.0,"WAPA's Rocky Mountain region: busiest day, winter 2024 to 2025 (MWh)",WACM winter 2024
+eia930_daily_demand,eia930:WACM,demand_mwh_season_max,2024-12-01T00:00:00Z,115080.0,"WAPA's Rocky Mountain region: busiest day, summer 2024 (MWh)",WACM summer 2024
 eia930_daily_demand,eia930:US48,demand_mwh,2025-01-21T00:00:00Z,15145540.0,"the lower 48: busiest day, winter 2024 to 2025 (MWh)",US48 winter 2024
 eia930_daily_demand,eia930:US48,demand_mwh,2024-07-15T00:00:00Z,14842467.0,"the lower 48: busiest day, summer 2024 (MWh)",US48 summer 2024
+eia930_daily_demand,eia930:AZPS,demand_mwh_season_max,2025-12-01T00:00:00Z,108223.0,"Arizona Public Service: busiest day, winter 2025 to 2026 (MWh)",AZPS winter 2025
+eia930_daily_demand,eia930:AZPS,demand_mwh_season_max,2025-12-01T00:00:00Z,164459.0,"Arizona Public Service: busiest day, summer 2025 (MWh)",AZPS summer 2025
+eia930_daily_demand,eia930:BPAT,demand_mwh_season_max,2025-12-01T00:00:00Z,219226.0,"the Bonneville Power Administration: busiest day, winter 2025 to 2026 (MWh)",BPAT winter 2025
+eia930_daily_demand,eia930:BPAT,demand_mwh_season_max,2025-12-01T00:00:00Z,186557.0,"the Bonneville Power Administration: busiest day, summer 2025 (MWh)",BPAT summer 2025
+eia930_daily_demand,eia930:CISO,demand_mwh_season_max,2025-12-01T00:00:00Z,641001.0,"the California ISO: busiest day, winter 2025 to 2026 (MWh)",CISO winter 2025
+eia930_daily_demand,eia930:CISO,demand_mwh_season_max,2025-12-01T00:00:00Z,847552.0,"the California ISO: busiest day, summer 2025 (MWh)",CISO summer 2025
+eia930_daily_demand,eia930:CPLE,demand_mwh_season_max,2025-12-01T00:00:00Z,299269.0,"Duke Energy Progress East: busiest day, winter 2025 to 2026 (MWh)",CPLE winter 2025
+eia930_daily_demand,eia930:CPLE,demand_mwh_season_max,2025-12-01T00:00:00Z,246928.0,"Duke Energy Progress East: busiest day, summer 2025 (MWh)",CPLE summer 2025
+eia930_daily_demand,eia930:DUK,demand_mwh_season_max,2025-12-01T00:00:00Z,448203.0,"Duke Energy Carolinas: busiest day, winter 2025 to 2026 (MWh)",DUK winter 2025
+eia930_daily_demand,eia930:DUK,demand_mwh_season_max,2025-12-01T00:00:00Z,414703.0,"Duke Energy Carolinas: busiest day, summer 2025 (MWh)",DUK summer 2025
+eia930_daily_demand,eia930:ERCO,demand_mwh_season_max,2025-12-01T00:00:00Z,1694482.0,"ERCOT: busiest day, winter 2025 to 2026 (MWh)",ERCO winter 2025
+eia930_daily_demand,eia930:ERCO,demand_mwh_season_max,2025-12-01T00:00:00Z,1681866.0,"ERCOT: busiest day, summer 2025 (MWh)",ERCO summer 2025
+eia930_daily_demand,eia930:FPC,demand_mwh_season_max,2025-12-01T00:00:00Z,261517.0,"Duke Energy Florida: busiest day, winter 2025 to 2026 (MWh)",FPC winter 2025
+eia930_daily_demand,eia930:FPC,demand_mwh_season_max,2025-12-01T00:00:00Z,230149.0,"Duke Energy Florida: busiest day, summer 2025 (MWh)",FPC summer 2025
+eia930_daily_demand,eia930:FPL,demand_mwh_season_max,2025-12-01T00:00:00Z,529493.0,"Florida Power and Light: busiest day, winter 2025 to 2026 (MWh)",FPL winter 2025
+eia930_daily_demand,eia930:FPL,demand_mwh_season_max,2025-12-01T00:00:00Z,549844.0,"Florida Power and Light: busiest day, summer 2025 (MWh)",FPL summer 2025
+eia930_daily_demand,eia930:ISNE,demand_mwh_season_max,2025-12-01T00:00:00Z,437091.0,"ISO New England: busiest day, winter 2025 to 2026 (MWh)",ISNE winter 2025
+eia930_daily_demand,eia930:ISNE,demand_mwh_season_max,2025-12-01T00:00:00Z,500037.0,"ISO New England: busiest day, summer 2025 (MWh)",ISNE summer 2025
+eia930_daily_demand,eia930:LGEE,demand_mwh_season_max,2025-12-01T00:00:00Z,156172.0,"LG&E and KU: busiest day, winter 2025 to 2026 (MWh)",LGEE winter 2025
+eia930_daily_demand,eia930:LGEE,demand_mwh_season_max,2025-12-01T00:00:00Z,144641.0,"LG&E and KU: busiest day, summer 2025 (MWh)",LGEE summer 2025
+eia930_daily_demand,eia930:MISO,demand_mwh_season_max,2025-12-01T00:00:00Z,2283965.0,"MISO: busiest day, winter 2025 to 2026 (MWh)",MISO winter 2025
+eia930_daily_demand,eia930:MISO,demand_mwh_season_max,2025-12-01T00:00:00Z,2429281.0,"MISO: busiest day, summer 2025 (MWh)",MISO summer 2025
+eia930_daily_demand,eia930:NEVP,demand_mwh_season_max,2025-12-01T00:00:00Z,107963.0,"NV Energy (Nevada Power): busiest day, winter 2025 to 2026 (MWh)",NEVP winter 2025
+eia930_daily_demand,eia930:NEVP,demand_mwh_season_max,2025-12-01T00:00:00Z,171246.0,"NV Energy (Nevada Power): busiest day, summer 2025 (MWh)",NEVP summer 2025
+eia930_daily_demand,eia930:NYIS,demand_mwh_season_max,2025-12-01T00:00:00Z,530778.0,"the New York ISO: busiest day, winter 2025 to 2026 (MWh)",NYIS winter 2025
+eia930_daily_demand,eia930:NYIS,demand_mwh_season_max,2025-12-01T00:00:00Z,634989.0,"the New York ISO: busiest day, summer 2025 (MWh)",NYIS summer 2025
+eia930_daily_demand,eia930:PACE,demand_mwh_season_max,2025-12-01T00:00:00Z,160689.0,"PacifiCorp East: busiest day, winter 2025 to 2026 (MWh)",PACE winter 2025
+eia930_daily_demand,eia930:PACE,demand_mwh_season_max,2025-12-01T00:00:00Z,185370.0,"PacifiCorp East: busiest day, summer 2025 (MWh)",PACE summer 2025
+eia930_daily_demand,eia930:PJM,demand_mwh_season_max,2025-12-01T00:00:00Z,3123838.0,"PJM: busiest day, winter 2025 to 2026 (MWh)",PJM winter 2025
+eia930_daily_demand,eia930:PJM,demand_mwh_season_max,2025-12-01T00:00:00Z,3267277.0,"PJM: busiest day, summer 2025 (MWh)",PJM summer 2025
+eia930_daily_demand,eia930:PSCO,demand_mwh_season_max,2025-12-01T00:00:00Z,147795.0,"Public Service Company of Colorado: busiest day, winter 2025 to 2026 (MWh)",PSCO winter 2025
+eia930_daily_demand,eia930:PSCO,demand_mwh_season_max,2025-12-01T00:00:00Z,163835.0,"Public Service Company of Colorado: busiest day, summer 2025 (MWh)",PSCO summer 2025
+eia930_daily_demand,eia930:SOCO,demand_mwh_season_max,2025-12-01T00:00:00Z,943807.0,"Southern Company: busiest day, winter 2025 to 2026 (MWh)",SOCO winter 2025
+eia930_daily_demand,eia930:SOCO,demand_mwh_season_max,2025-12-01T00:00:00Z,893292.0,"Southern Company: busiest day, summer 2025 (MWh)",SOCO summer 2025
+eia930_daily_demand,eia930:SRP,demand_mwh_season_max,2025-12-01T00:00:00Z,89692.0,"the Salt River Project: busiest day, winter 2025 to 2026 (MWh)",SRP winter 2025
+eia930_daily_demand,eia930:SRP,demand_mwh_season_max,2025-12-01T00:00:00Z,160730.0,"the Salt River Project: busiest day, summer 2025 (MWh)",SRP summer 2025
+eia930_daily_demand,eia930:SWPP,demand_mwh_season_max,2025-12-01T00:00:00Z,1042120.0,"the Southwest Power Pool: busiest day, winter 2025 to 2026 (MWh)",SWPP winter 2025
+eia930_daily_demand,eia930:SWPP,demand_mwh_season_max,2025-12-01T00:00:00Z,1167843.0,"the Southwest Power Pool: busiest day, summer 2025 (MWh)",SWPP summer 2025
+eia930_daily_demand,eia930:TVA,demand_mwh_season_max,2025-12-01T00:00:00Z,713944.0,"the Tennessee Valley Authority: busiest day, winter 2025 to 2026 (MWh)",TVA winter 2025
+eia930_daily_demand,eia930:TVA,demand_mwh_season_max,2025-12-01T00:00:00Z,620527.0,"the Tennessee Valley Authority: busiest day, summer 2025 (MWh)",TVA summer 2025
 eia930_daily_demand,eia930:US48,demand_mwh,2026-01-27T00:00:00Z,14499670.0,"the lower 48: busiest day, winter 2025 to 2026 (MWh)",US48 winter 2025
 eia930_daily_demand,eia930:US48,demand_mwh,2025-07-29T00:00:00Z,15349589.0,"the lower 48: busiest day, summer 2025 (MWh)",US48 summer 2025

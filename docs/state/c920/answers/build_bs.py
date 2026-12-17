@@ -260,9 +260,11 @@ def main():
         set_("q1361", f, f"twelve_us_{y}", pc(tw[("US", y)], tw[("US", y0)]))
         if y == "2026":
             set_("q1361", f, "twelve_missing_2026", " ".join(s for s in ST51 if s not in st))
-            for s in ("OH", "DC", "PA", "VA", "MD", "NY", "CT", "NV"):
-                if s in c:
-                    set_("q1361", f, f"twelve_{s}", c[s])
+            for s in st:
+                set_("q1361", f, f"twelve_{s}", c[s])
+            CSVROWS["q1361"] += [row(T, f"eia:retail_price:{s}:RES", "retail_price_twelve_months", f"{yy}-09-01T00:00:00Z", tw[(s, yy)],
+                                     f"{NAMES.get(s, 'the US')}: price to homes, October {int(yy) - 1} to September {yy}, weighted by sales (USD/MWh)", f"{s} twelve {yy}")
+                                 for s in st + ["US"] for yy in ("2025", "2026")]
     if T2 not in A["q1361"]["tables"]:
         A["q1361"]["tables"].append(T2)
     A["q1361"]["sentence"] = (f"Homes paid a tenth or more for a kilowatt-hour in September 2026 than in September 2025 in {f['count']} of the {f['held']} states and DC "
@@ -439,6 +441,8 @@ def main():
         set_("q1368", f, f"run_held_{y}", len(hd)); set_("q1368", f, f"run_count_{y}", sum(1 for b in hd if ws[b] > ss[b]))
         set_("q1368", f, f"run_big_held_{y}", len(lg)); set_("q1368", f, f"run_big_list_{y}", " ".join(b for b in lg if ws[b] > ss[b]))
         set_("q1368", f, f"run_us48_pct_{y}", pc(ws["US48"], ss["US48"]))
+        CSVROWS["q1368"] += [row(T, f"eia930:{b}", "demand_mwh_season_max", f"{y}-12-01T00:00:00Z", v, f"{BA.get(b, b)}: busiest day, {k} {y}{' to ' + str(y + 1) if k == 'winter' else ''} (MWh)", f"{b} {k} {y}")
+                             for b in lg for k, v in (("winter", ws[b]), ("summer", ss[b]))]
         CSVROWS["q1368"] += [row(T, "eia930:US48", "demand_mwh", f"{first_max({x: DD[('US48', x)] for x in w_})}T00:00:00Z", ws["US48"], f"the lower 48: busiest day, winter {y} to {y + 1} (MWh)", f"US48 winter {y}"),
                              row(T, "eia930:US48", "demand_mwh", f"{first_max({x: DD[('US48', x)] for x in s_})}T00:00:00Z", ss["US48"], f"the lower 48: busiest day, summer {y} (MWh)", f"US48 summer {y}")]
     big = [b for b in ("ERCO", "PJM", "MISO", "SWPP", "TVA", "SOCO", "DUK", "BPAT") if b in hit]
