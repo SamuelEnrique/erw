@@ -1,4 +1,4 @@
-# Chain 940, Part D: the largest single figure of each stage in each quarter's filings (by date filed), never a sum; from runs\c940\table33 and runs/c925/extract/manifest.csv (filings of 2022 to 2026). Built by runs/c940/partd/first_and_growth.py; no request. Internal.
+# Chain 940, Part D: the largest single figure of each stage in each quarter's filings (by date filed), never a sum; from runs\c940\table34 and runs/c925/extract/manifest.csv (filings of 2022 to 2026). Built by runs/c940/partd/first_and_growth.py; no request. Internal.
 slug,parent,quarter,stage,largest_single_mw,company,filed,form,link,measure_words
 aep,American Electric Power Co Inc,2024Q3,under agreement,15000,American Electric Power Co Inc,2024-07-30,8-K,https://www.sec.gov/Archives/edgar/data/4904/000000490424000080/a2q20248kpressreleaseex991.htm,incremental load by the end of the decade
 aep,American Electric Power Co Inc,2025Q1,not stated,20000,American Electric Power Co Inc,2025-02-13,8-K,https://www.sec.gov/Archives/edgar/data/4904/000000490425000025/a4q20248kpressreleaseex991.htm,new load by the end of the decade
@@ -16,7 +16,7 @@ aep,American Electric Power Co Inc,2026Q4,asked,45000,AEP Texas,2026-10-28,10-Q,
 aep,American Electric Power Co Inc,2026Q4,under agreement,84000,American Electric Power Co Inc,2026-10-28,8-K,https://www.sec.gov/Archives/edgar/data/4904/000000490426000069/a3q20268kpressreleaseex991.htm,incremental contracted load is expected to grow to
 aes,AES Corp,2022Q1,not stated,2000,AES Corp,2022-02-28,10-K,https://www.sec.gov/Archives/edgar/data/874761/000087476122000022/aes-20211231.htm,other innovative structures with various customers on a
 aes,AES Corp,2024Q3,asked,3000,AES Corp,2024-08-01,8-K,https://www.sec.gov/Archives/edgar/data/874761/000087476124000056/q22024earningsreleaseexs.htm,utilities in advanced negotiations for up to another
-aes,AES Corp,2024Q3,under agreement,2200,AES Corp,2024-08-01,8-K,https://www.sec.gov/Archives/edgar/data/874761/000087476124000056/q22024earningsreleaseexs.htm,new agreements with data center hyperscalers
+aes,AES Corp,2024Q3,under agreement,1200,AES Corp,2024-08-01,8-K,https://www.sec.gov/Archives/edgar/data/874761/000087476124000056/q22024earningsreleaseexs.htm,new data center load at US utilities
 aes,AES Corp,2024Q3,not stated,1200,AES Corp,2024-08-01,10-Q,https://www.sec.gov/Archives/edgar/data/874761/000087476124000054/aes-20240630.htm,new data center load at U
 aes,AES Corp,2024Q4,under agreement,900,Dayton Power & Light Co,2024-10-31,10-Q,https://www.sec.gov/Archives/edgar/data/874761/000087476124000070/aes-20240930.htm,new load growth at AES Ohio
 aes,AES Corp,2024Q4,not stated,900,Dayton Power & Light Co,2024-10-31,8-K,https://www.sec.gov/Archives/edgar/data/874761/000087476124000071/q32024earningsreleaseexs.htm,new data center load growth at AES Ohio

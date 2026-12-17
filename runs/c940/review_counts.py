@@ -151,7 +151,8 @@ def main():
                          ("table29", "table30", "mend 30: rows of table29 not in table30"),
                          ("table30", "table31", "mend 31: rows of table30 not in table31"),
                          ("table31", "table32", "mend 32: rows of table31 not in table32"),
-                         ("table32", "table33", "mend 33: rows of table32 not in table33")):
+                         ("table32", "table33", "mend 33: rows of table32 not in table33"),
+                         ("table33", "table34", "mend 34: rows of table33 not in table34")):
         pa, pb = (os.path.join(HERE, x, "large_load_utility_filings.csv") for x in (a_, b_))
         if os.path.exists(pa) and os.path.exists(pb):
             ka, kb = keyset(pa), keyset(pb)
@@ -208,7 +209,9 @@ def main():
         add("tests of mend 31", a31, f"tests/{tf}, class TestMendThirtyOne")
         a32 = src.split("class TestMendThirtyThree")[0].count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31
         add("tests of mend 32", a32, f"tests/{tf}, class TestMendThirtyTwo")
-        add("tests of mend 33", src.count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31 - a32, f"tests/{tf}, class TestMendThirtyThree")
+        a33 = src.split("class TestMendThirtyFour")[0].count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31 - a32
+        add("tests of mend 33", a33, f"tests/{tf}, class TestMendThirtyThree")
+        add("tests of mend 34", src.count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31 - a32 - a33, f"tests/{tf}, class TestMendThirtyFour")
     # tests
     tt = open(os.path.join(HERE, "tests_final.out"), encoding="utf-8").read() if os.path.exists(os.path.join(HERE, "tests_final.out")) else ""
     m = re.search(r"(\d+) passed", tt)

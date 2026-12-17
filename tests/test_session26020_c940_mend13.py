@@ -381,5 +381,11 @@ class TestMendThirtyThree(unittest.TestCase):  # session 26023, every "under agr
         self.assertEqual((s["130 MW"], r["430"]["status"]), ("an average size, not load", "under agreement"))
 
 
+class TestMendThirtyFour(unittest.TestCase):  # session 26023 (stage_read_under_agreement S4)
+    def test_new_agreements_with_hyperscalers_beside_a_ppa_backlog(self):  # AES's release of 1 August 2024
+        r, s = read(find("aes", "we signed 2.2 GW of new agreements with data center hyperscalers", filed="2024-08-01"))
+        self.assertEqual((s["2.2 GW"], "2.2" in r), ("a power sale, not load", False))
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -486,6 +486,8 @@ def is_load(words, before, after, prev=False):
         return False, "not load: ownership of a resource"
     if re.search(r"NextEra Energy Resources(?:'s?)?\s+(?:\w+\s+){0,4}$", before):  # session 26008
         return False, "not load: a generation developer's capacity"
+    if re.match(r"\s*of new (?:agreements|contracts) with (?:data center )?hyperscalers\b[^.;]{0,80}\bPower Purchase Agreements?\b", after, re.I):
+        return False, "a power sale, not load"  # session 26023 (stage_read_under_agreement S4: AES, 1 August 2024)
     if re.match(r"\s*average capacity\b", after, re.I):
         return False, "an average size, not load"  # session 26023 (stage_read_under_agreement S345: Portland's ~130 MW)
     if re.search(r"\bNew (?:&|and) Expanding Load\b[^.;]{0,30}$", before, re.I):
