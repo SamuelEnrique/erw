@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:04 UTC
+
+- **C940-244, whose figure and whether it was found again, by reader (table122): no change.**
+  - Found again: all 738 of the generic reader's rows and 220 of the 221 of chain 900's readers; the 19 "none named" rows have no figure. The other is PG&E's 1,400 MW in final engineering of 13 February 2025, which its slide prints apart from its label (C940-197).
+  - Whose: 744 the company's, 205 the company's own deck (chain 900's readers), 10 another body's or company's. The 10 are the NextEra and Dominion merger deck's (9: the combined company's 130 and 132 GW, its chart's 21 GW, FPL's 8 GW, Dominion Virginia's 10.4 and 11.1 GW in NextEra's copy) and ERCOT's Permian forecast in Oncor's deck of 6 August 2024, each read before and listed (the merger deck's template text and ERCOT's Permian forecast are Known limits; NextEra's 16.5 GW is Q5).
+
 ## 18:03 UTC
 
 - **C940-243, each row's company against its parent, and each grid by company and state (table121, `runs/c940/probe_ns/grid_by_company121.out`): mend 122 (table122, not written yet).**
