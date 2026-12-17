@@ -1,0 +1,185 @@
+{
+ "id": "cutback_bars",
+ "kind": "bars",
+ "title": "Wind and solar power California's grid cut back, January to November of each year",
+ "titleLines": 2,
+ "source": "Source: CAISO's reported wind and solar curtailments, via ERW (iso_curtailment_monthly), January to November of each year; to 2025 CAISO's production and curtailments workbook, from 2026 its Daily Renewable Report.",
+ "rows": [
+  {
+   "label": "2015",
+   "value": 0.1769,
+   "display": "0.2",
+   "tone": "ink",
+   "tick": true,
+   "name": "January to November 2015"
+  },
+  {
+   "label": "16",
+   "value": 0.2676,
+   "display": "0.3",
+   "tone": "ink",
+   "tick": true,
+   "name": "January to November 2016"
+  },
+  {
+   "label": "17",
+   "value": 0.3636,
+   "display": "0.4",
+   "tone": "ink",
+   "tick": true,
+   "name": "January to November 2017"
+  },
+  {
+   "label": "18",
+   "value": 0.4525,
+   "display": "0.5",
+   "tone": "ink",
+   "tick": true,
+   "name": "January to November 2018"
+  },
+  {
+   "label": "19",
+   "value": 0.8959,
+   "display": "0.9",
+   "tone": "ink",
+   "tick": true,
+   "name": "January to November 2019"
+  },
+  {
+   "label": "2020",
+   "value": 1.5314,
+   "display": "1.5",
+   "tone": "ink",
+   "tick": true,
+   "name": "January to November 2020"
+  },
+  {
+   "label": "21",
+   "value": 1.4413,
+   "display": "1.4",
+   "tone": "ink",
+   "tick": true,
+   "name": "January to November 2021"
+  },
+  {
+   "label": "22",
+   "value": 2.4327,
+   "display": "2.4",
+   "tone": "ink",
+   "tick": true,
+   "name": "January to November 2022"
+  },
+  {
+   "label": "23",
+   "value": 2.6254,
+   "display": "2.6",
+   "tone": "ink",
+   "tick": true,
+   "name": "January to November 2023"
+  },
+  {
+   "label": "24",
+   "value": 3.401,
+   "display": "3.4",
+   "tone": "ink",
+   "tick": true,
+   "name": "January to November 2024"
+  },
+  {
+   "label": "25",
+   "value": 3.7363,
+   "display": "3.7",
+   "tone": "ink",
+   "tick": true,
+   "name": "January to November 2025"
+  },
+  {
+   "label": "2026",
+   "value": 5.5991,
+   "display": "5.6",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "January to November 2026"
+  }
+ ],
+ "yMax": 6,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 2,
+   "label": "2"
+  },
+  {
+   "v": 4,
+   "label": "4"
+  },
+  {
+   "v": 6,
+   "label": "6 million MWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "million MWh cut back:"
+ },
+ "holdRow": 11,
+ "notes": [
+  {
+   "i": 10,
+   "dx": 0,
+   "dy": -10,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "2025: 3.7"
+   ]
+  },
+  {
+   "i": 11,
+   "dx": -6,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "2026: the most"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q895",
+  "jan_nov_mwh": {
+   "2015": 176902.90500000003,
+   "2016": 267635.235,
+   "2017": 363573.7699999999,
+   "2018": 452493.084,
+   "2019": 895928.3689999997,
+   "2020": 1531365.313,
+   "2021": 1441307.8179999997,
+   "2022": 2432660.105,
+   "2023": 2625412.711,
+   "2024": 3400979.8790000007,
+   "2025": 3736342.194999999,
+   "2026": 5599121.615999999
+  }
+ }
+}

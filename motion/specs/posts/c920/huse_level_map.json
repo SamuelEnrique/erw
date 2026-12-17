@@ -1,0 +1,501 @@
+{
+ "id": "huse_level_map",
+ "kind": "tiles",
+ "title": "How much electricity the average home bought in 2025, by state: Louisiana the most",
+ "titleLines": 3,
+ "source": "Source: EIA (Form EIA-861M) via ERW (eia_retail_sales_monthly, eia_retail_electricity_prices). A year's home sales over its average home accounts; grid power only. Not adjusted for weather or inflation.",
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "kilowatt-hours a home bought,\n2025"
+ },
+ "cols": 11,
+ "rowsN": 8,
+ "tileMax": 14698,
+ "tiles": [
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "col": 4,
+   "row": 6,
+   "value": 14698.2,
+   "display": "14.7k"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "col": 5,
+   "row": 6,
+   "value": 14205.2,
+   "display": "14.2k"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "col": 5,
+   "row": 5,
+   "value": 14164.8,
+   "display": "14.2k"
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "col": 6,
+   "row": 6,
+   "value": 13745.2,
+   "display": "13.7k"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "col": 3,
+   "row": 7,
+   "value": 13323.1,
+   "display": "13.3k"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "col": 8,
+   "row": 7,
+   "value": 13239.4,
+   "display": "13.2k"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "col": 5,
+   "row": 4,
+   "value": 13130.6,
+   "display": "13.1k"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "col": 7,
+   "row": 6,
+   "value": 12918.8,
+   "display": "12.9k"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "col": 4,
+   "row": 5,
+   "value": 12908.2,
+   "display": "12.9k"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "col": 6,
+   "row": 4,
+   "value": 12876.7,
+   "display": "12.9k"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "col": 3,
+   "row": 2,
+   "value": 12838.0,
+   "display": "12.8k"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "col": 7,
+   "row": 4,
+   "value": 12803.0,
+   "display": "12.8k"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "col": 7,
+   "row": 5,
+   "value": 12797.8,
+   "display": "12.8k"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "col": 3,
+   "row": 6,
+   "value": 12769.5,
+   "display": "12.8k"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "col": 6,
+   "row": 5,
+   "value": 12528.8,
+   "display": "12.5k"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "col": 4,
+   "row": 4,
+   "value": 12449.6,
+   "display": "12.4k"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "col": 1,
+   "row": 5,
+   "value": 12359.6,
+   "display": "12.4k"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "col": 3,
+   "row": 3,
+   "value": 11808.6,
+   "display": "11.8k"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "col": 3,
+   "row": 4,
+   "value": 11670.6,
+   "display": "11.7k"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "col": 0,
+   "row": 2,
+   "value": 11334.2,
+   "display": "11.3k"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "col": 8,
+   "row": 4,
+   "value": 11333.8,
+   "display": "11.3k"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "col": 5,
+   "row": 3,
+   "value": 11255.7,
+   "display": "11.3k"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "col": 1,
+   "row": 2,
+   "value": 11192.7,
+   "display": "11.2k"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "col": 9,
+   "row": 4,
+   "value": 11042.1,
+   "display": "11.0k"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "col": 3,
+   "row": 5,
+   "value": 10509.5,
+   "display": "10.5k"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "col": 6,
+   "row": 3,
+   "value": 10488.6,
+   "display": "10.5k"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "col": 1,
+   "row": 3,
+   "value": 10411.4,
+   "display": "10.4k"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "col": 0,
+   "row": 3,
+   "value": 10390.2,
+   "display": "10.4k"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "col": 4,
+   "row": 3,
+   "value": 10331.0,
+   "display": "10.3k"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "col": 2,
+   "row": 2,
+   "value": 10231.7,
+   "display": "10.2k"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "col": 7,
+   "row": 3,
+   "value": 10071.3,
+   "display": "10.1k"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "col": 2,
+   "row": 3,
+   "value": 10017.4,
+   "display": "10.0k"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "col": 1,
+   "row": 4,
+   "value": 9132.4,
+   "display": "9.1k"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "col": 4,
+   "row": 2,
+   "value": 8922.0,
+   "display": "8.9k"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "col": 5,
+   "row": 2,
+   "value": 8597.5,
+   "display": "8.6k"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "col": 9,
+   "row": 3,
+   "value": 8452.1,
+   "display": "8.5k"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "col": 8,
+   "row": 3,
+   "value": 8037.1,
+   "display": "8.0k"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "col": 6,
+   "row": 2,
+   "value": 8004.9,
+   "display": "8.0k"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "col": 2,
+   "row": 4,
+   "value": 7898.9,
+   "display": "7.9k"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "col": 10,
+   "row": 1,
+   "value": 7678.4,
+   "display": "7.7k"
+  },
+  {
+   "code": "DC",
+   "name": "Washington DC",
+   "col": 8,
+   "row": 5,
+   "value": 7666.8,
+   "display": "7.7k"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "col": 2,
+   "row": 5,
+   "value": 7650.1,
+   "display": "7.7k"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "col": 7,
+   "row": 2,
+   "value": 7618.0,
+   "display": "7.6k"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "col": 10,
+   "row": 2,
+   "value": 7146.2,
+   "display": "7.1k"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "col": 9,
+   "row": 1,
+   "value": 7097.9,
+   "display": "7.1k"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "col": 8,
+   "row": 2,
+   "value": 7035.7,
+   "display": "7.0k"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "col": 0,
+   "row": 0,
+   "value": 6764.6,
+   "display": "6.8k"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "col": 9,
+   "row": 2,
+   "value": 6741.9,
+   "display": "6.7k"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "col": 10,
+   "row": 0,
+   "value": 6398.5,
+   "display": "6.4k"
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "col": 0,
+   "row": 7,
+   "value": 6175.7,
+   "display": "6.2k"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "col": 0,
+   "row": 4,
+   "value": 5922.4,
+   "display": "5.9k"
+  }
+ ],
+ "missing": [],
+ "summary": {
+  "display": "10,491",
+  "name": "United States"
+ },
+ "legend": {
+  "fall": "",
+  "rise": "lightest 5,922 (California), darkest 14,698"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q318",
+  "kwh_a_home_2025": {
+   "LA": 14698.23,
+   "MS": 14205.15,
+   "TN": 14164.8,
+   "AL": 13745.18,
+   "TX": 13323.13,
+   "FL": 13239.36,
+   "KY": 13130.62,
+   "GA": 12918.85,
+   "AR": 12908.17,
+   "WV": 12876.67,
+   "ND": 12838.0,
+   "VA": 12803.02,
+   "SC": 12797.82,
+   "OK": 12769.46,
+   "NC": 12528.77,
+   "MO": 12449.63,
+   "AZ": 12359.62,
+   "SD": 11808.64,
+   "NE": 11670.63,
+   "WA": 11334.21,
+   "MD": 11333.82,
+   "IN": 11255.67,
+   "ID": 11192.65,
+   "DE": 11042.05,
+   "KS": 10509.55,
+   "OH": 10488.57,
+   "NV": 10411.38,
+   "OR": 10390.23,
+   "IA": 10331.0,
+   "MT": 10231.66,
+   "PA": 10071.33,
+   "WY": 10017.4,
+   "UT": 9132.44,
+   "MN": 8922.02,
+   "IL": 8597.46,
+   "CT": 8452.12,
+   "NJ": 8037.11,
+   "WI": 8004.93,
+   "CO": 7898.91,
+   "NH": 7678.42,
+   "DC": 7666.81,
+   "NM": 7650.13,
+   "MI": 7617.98,
+   "MA": 7146.24,
+   "VT": 7097.87,
+   "NY": 7035.7,
+   "AK": 6764.59,
+   "RI": 6741.91,
+   "ME": 6398.54,
+   "HI": 6175.7,
+   "CA": 5922.37
+  }
+ },
+ "frames": 300
+}

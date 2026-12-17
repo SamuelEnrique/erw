@@ -1,0 +1,82 @@
+{
+ "id": "sunwind_bars",
+ "kind": "bars",
+ "title": "In the US, December's sun made 47% of June's power; winter's wind, a third more than summer's",
+ "titleLines": 3,
+ "source": "Source: EIA, monthly net generation by state and source, via ERW (state_generation_mix_monthly). US solar plants (rooftop panels not counted) and wind farms, January 2025 to September 2026, the newest month held.",
+ "rows": [
+  {
+   "label": "Sun, June",
+   "value": 32.59,
+   "display": "32.6",
+   "tone": "mark",
+   "tick": true,
+   "name": "the sun, June 2025"
+  },
+  {
+   "label": "Sun, December",
+   "value": 15.3,
+   "display": "15.3",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "the sun, December 2025"
+  },
+  {
+   "label": "Wind, summer",
+   "value": 32.6,
+   "display": "32.6",
+   "tone": "mark",
+   "tick": true,
+   "name": "the wind, July and August 2026"
+  },
+  {
+   "label": "Wind, winter",
+   "value": 43.5,
+   "display": "43.5",
+   "tone": "ink",
+   "tick": true,
+   "name": "the wind, December 2025 to February 2026"
+  }
+ ],
+ "yMax": 46,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 40,
+   "label": "40"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "million MWh a month,\nmade in the US by"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4,
+   "tickerIn": true
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "questions": [
+   "q46",
+   "q47"
+  ]
+ },
+ "frames": 300
+}

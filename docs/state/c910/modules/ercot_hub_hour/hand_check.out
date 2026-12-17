@@ -1,0 +1,84 @@
+00 dam=28.3778 rtm=27.2280 gap=1.1498 n_dam=92 n_rtm=368
+01 dam=26.1122 rtm=25.2020 gap=0.9101 n_dam=92 n_rtm=368
+02 dam=24.7735 rtm=24.3297 gap=0.4438 n_dam=92 n_rtm=368
+03 dam=24.1947 rtm=23.8631 gap=0.3316 n_dam=92 n_rtm=368
+04 dam=24.8051 rtm=24.6095 gap=0.1956 n_dam=92 n_rtm=368
+05 dam=26.7680 rtm=27.1398 gap=-0.3718 n_dam=92 n_rtm=368
+06 dam=28.6387 rtm=29.8681 gap=-1.2294 n_dam=92 n_rtm=368
+07 dam=25.6547 rtm=26.1270 gap=-0.4723 n_dam=92 n_rtm=368
+08 dam=20.2791 rtm=20.3448 gap=-0.0657 n_dam=92 n_rtm=368
+09 dam=18.8483 rtm=18.5199 gap=0.3283 n_dam=92 n_rtm=368
+10 dam=20.4307 rtm=19.3352 gap=1.0954 n_dam=92 n_rtm=368
+11 dam=23.1073 rtm=22.5792 gap=0.5281 n_dam=92 n_rtm=368
+12 dam=26.5385 rtm=25.4890 gap=1.0494 n_dam=92 n_rtm=368
+13 dam=29.4520 rtm=27.7649 gap=1.6871 n_dam=92 n_rtm=368
+14 dam=31.6073 rtm=29.5182 gap=2.0891 n_dam=92 n_rtm=368
+15 dam=33.3353 rtm=31.2447 gap=2.0907 n_dam=92 n_rtm=368
+16 dam=35.9490 rtm=32.7277 gap=3.2213 n_dam=92 n_rtm=368
+17 dam=39.3375 rtm=33.8998 gap=5.4377 n_dam=92 n_rtm=368
+18 dam=54.4040 rtm=44.2184 gap=10.1857 n_dam=92 n_rtm=368
+19 dam=85.1200 rtm=63.4864 gap=21.6336 n_dam=92 n_rtm=368
+20 dam=85.0427 rtm=64.5376 gap=20.5051 n_dam=92 n_rtm=368
+21 dam=62.5607 rtm=59.1693 gap=3.3914 n_dam=92 n_rtm=368
+22 dam=42.0088 rtm=39.1537 gap=2.8551 n_dam=92 n_rtm=368
+23 dam=32.3664 rtm=29.3835 gap=2.9829 n_dam=92 n_rtm=368
+dam high 19 85.1200 low 09 18.8483
+rtm high 20 64.5376 low 09 18.5199
+gap high 19 21.6336 low 06 -1.2294
+days 92
+00 dam=34.0535 rtm=32.7891 gap=1.2644 n_dam=31 n_rtm=124
+01 dam=31.4355 rtm=29.5830 gap=1.8525 n_dam=31 n_rtm=124
+02 dam=29.4577 rtm=28.1814 gap=1.2764 n_dam=31 n_rtm=124
+03 dam=28.6423 rtm=27.8954 gap=0.7469 n_dam=31 n_rtm=124
+04 dam=29.1568 rtm=28.7315 gap=0.4252 n_dam=31 n_rtm=124
+05 dam=30.4826 rtm=31.1227 gap=-0.6402 n_dam=31 n_rtm=124
+06 dam=31.7865 rtm=32.2115 gap=-0.4251 n_dam=31 n_rtm=124
+07 dam=26.5345 rtm=26.5315 gap=0.0030 n_dam=31 n_rtm=124
+08 dam=20.5758 rtm=21.8355 gap=-1.2597 n_dam=31 n_rtm=124
+09 dam=18.3852 rtm=18.6416 gap=-0.2565 n_dam=31 n_rtm=124
+10 dam=19.5906 rtm=18.6276 gap=0.9631 n_dam=31 n_rtm=124
+11 dam=21.9394 rtm=21.4452 gap=0.4942 n_dam=31 n_rtm=124
+12 dam=25.5571 rtm=24.2478 gap=1.3093 n_dam=31 n_rtm=124
+13 dam=28.5813 rtm=26.9879 gap=1.5934 n_dam=31 n_rtm=124
+14 dam=29.5768 rtm=28.2673 gap=1.3095 n_dam=31 n_rtm=124
+15 dam=30.6119 rtm=29.7820 gap=0.8299 n_dam=31 n_rtm=124
+16 dam=32.3952 rtm=29.5475 gap=2.8477 n_dam=31 n_rtm=124
+17 dam=33.3955 rtm=33.8948 gap=-0.4994 n_dam=31 n_rtm=124
+18 dam=43.3529 rtm=40.6320 gap=2.7209 n_dam=31 n_rtm=124
+19 dam=82.9094 rtm=56.7544 gap=26.1550 n_dam=31 n_rtm=124
+20 dam=92.5842 rtm=67.7215 gap=24.8627 n_dam=31 n_rtm=124
+21 dam=70.5032 rtm=71.9881 gap=-1.4849 n_dam=31 n_rtm=124
+22 dam=46.9774 rtm=46.1840 gap=0.7935 n_dam=31 n_rtm=124
+23 dam=37.7439 rtm=36.5548 gap=1.1890 n_dam=31 n_rtm=124
+dam high 20 92.5842 low 09 18.3852
+rtm high 21 71.9881 low 10 18.6276
+gap high 19 26.1550 low 21 -1.4849
+days 31
+00 dam=18.6929 rtm=19.0855 gap=-0.3926 n_dam=366 n_rtm=1464
+01 dam=16.7815 rtm=17.4887 gap=-0.7072 n_dam=367 n_rtm=1468
+02 dam=16.0060 rtm=16.3017 gap=-0.2957 n_dam=365 n_rtm=1460
+03 dam=16.1787 rtm=16.4179 gap=-0.2392 n_dam=366 n_rtm=1464
+04 dam=17.5119 rtm=17.3759 gap=0.1361 n_dam=366 n_rtm=1464
+05 dam=21.2945 rtm=20.1707 gap=1.1238 n_dam=366 n_rtm=1464
+06 dam=29.8256 rtm=25.8425 gap=3.9831 n_dam=366 n_rtm=1464
+07 dam=31.2605 rtm=25.1317 gap=6.1288 n_dam=366 n_rtm=1464
+08 dam=23.8198 rtm=18.8869 gap=4.9328 n_dam=366 n_rtm=1464
+09 dam=17.2851 rtm=16.2029 gap=1.0822 n_dam=366 n_rtm=1464
+10 dam=17.1139 rtm=17.2469 gap=-0.1331 n_dam=366 n_rtm=1464
+11 dam=18.2850 rtm=18.0318 gap=0.2532 n_dam=366 n_rtm=1464
+12 dam=20.1373 rtm=20.7139 gap=-0.5766 n_dam=366 n_rtm=1464
+13 dam=22.7472 rtm=23.8585 gap=-1.1114 n_dam=366 n_rtm=1464
+14 dam=24.0778 rtm=22.8035 gap=1.2743 n_dam=366 n_rtm=1464
+15 dam=26.5084 rtm=26.9392 gap=-0.4308 n_dam=366 n_rtm=1464
+16 dam=32.2289 rtm=30.6416 gap=1.5872 n_dam=366 n_rtm=1464
+17 dam=43.0073 rtm=40.3751 gap=2.6322 n_dam=366 n_rtm=1464
+18 dam=52.1932 rtm=46.6858 gap=5.5074 n_dam=366 n_rtm=1464
+19 dam=77.2809 rtm=72.9934 gap=4.2875 n_dam=366 n_rtm=1464
+20 dam=62.3963 rtm=60.5741 gap=1.8222 n_dam=366 n_rtm=1464
+21 dam=31.4202 rtm=28.7711 gap=2.6491 n_dam=366 n_rtm=1464
+22 dam=23.0028 rtm=22.7901 gap=0.2127 n_dam=366 n_rtm=1464
+23 dam=19.4124 rtm=20.0720 gap=-0.6596 n_dam=366 n_rtm=1464
+dam high 19 77.2809 low 02 16.0060
+rtm high 19 72.9934 low 09 16.2029
+gap high 07 6.1288 low 13 -1.1114
+days 366

@@ -1,0 +1,128 @@
+{
+ "id": "battdam_share_bars",
+ "kind": "bars",
+ "title": "Texas's grid batteries, 1 February to 27 August 2026: energy drawn and given back, and the part agreed a day ahead",
+ "titleLines": 3,
+ "source": "A day-ahead award is a commitment settled again in real time; ancillary services not counted. Source: ERCOT, 60-day DAM disclosure for energy storage resources (NP3-966-ER), energy awards, and 60-day SCED disclosure (NP3-965-ER), net output; 1 February to 27 August 2026, Central days, via ERW (ercot_dam_esr_awards, ercot_sced_esr_hourly).",
+ "rows": [
+  {
+   "label": "Drawn",
+   "value": 6.11401,
+   "display": "6.11",
+   "tone": "ink",
+   "tick": true,
+   "name": "Drawn to charge, real time"
+  },
+  {
+   "label": "Bought a day ahead",
+   "value": 1.21863,
+   "display": "1.22",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Bought a day ahead: 20% of what they drew"
+  },
+  {
+   "label": "Given back",
+   "value": 4.97309,
+   "display": "4.97",
+   "tone": "ink",
+   "tick": true,
+   "name": "Given back, real time"
+  },
+  {
+   "label": "Sold a day ahead",
+   "value": 1.72849,
+   "display": "1.73",
+   "tone": "mark",
+   "tick": true,
+   "name": "Sold a day ahead: 35% of what they gave back"
+  }
+ ],
+ "yMax": 7,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 1,
+   "label": "1"
+  },
+  {
+   "v": 2,
+   "label": "2"
+  },
+  {
+   "v": 3,
+   "label": "3"
+  },
+  {
+   "v": 4,
+   "label": "4"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 6,
+   "label": "6"
+  },
+  {
+   "v": 7,
+   "label": "7 TWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "TWh:"
+ },
+ "notes": [
+  {
+   "i": 1,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "20% of",
+    "what they drew"
+   ]
+  },
+  {
+   "i": 3,
+   "dx": 0,
+   "dy": -10,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "35% of what",
+    "they gave back"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1125, q1124",
+  "drawn_mwh": 6114014.295449001,
+  "given_mwh": 4973089.140070001,
+  "bought_day_ahead_mwh": 1218632.5,
+  "sold_day_ahead_mwh": 1728490.3
+ }
+}

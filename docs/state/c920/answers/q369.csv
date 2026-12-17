@@ -1,0 +1,19 @@
+# Chain 920, q369: How many gas wells are producing in the US, against 2010, and how much does each make?
+# Built by docs/state/c920/answers/build_u.py, 2026-12-16T04:38:25Z
+# Careful: EIA, producing natural gas and gas condensate wells, the US, a year (held 1989 to 2020: 2020 is the newest year, so not 2025); EIA's dry natural gas production, million cubic feet. Gas from oil wells is in the production but not in the well count, so gas a well is an upper bound, not a well's own output.
+# eia_gas_wells_annual: Retrieved: 20261022T003707Z (UTC) by warehouse/connectors/eia_gas_wells.py; 0 requests of 9
+# eia_gas_wells_annual: Source: eia:natural-gas/prod/wells U.S. Energy Information Administration, Natural Gas Annual, number of producing gas wells (API v2, route natural-gas/prod/wells), https://www.eia.gov/naturalgas/annual/
+# eia_gas_wells_annual: File holds 1062 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia_gas_balance_annual: Retrieved: 20261021T232138Z (UTC) by warehouse/connectors/eia_gas_balance.py; 0 requests of 16
+# eia_gas_balance_annual: Source: eia:natural-gas/sum/snd U.S. Energy Information Administration, Natural Gas Annual, supply and disposition (API v2, route natural-gas/sum/snd), https://www.eia.gov/naturalgas/annual/
+# eia_gas_balance_annual: File holds 11274 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_wells_annual,eia_gas_wells:XDG:NUS,gas_wells,2000-01-01T00:00:00Z,341678.0,w2000,2000
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2000-01-01T00:00:00Z,19181980.0,p2000,2000
+eia_gas_wells_annual,eia_gas_wells:XDG:NUS,gas_wells,2010-01-01T00:00:00Z,487627.0,w2010,2010
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2010-01-01T00:00:00Z,21315507.0,p2010,2010
+eia_gas_wells_annual,eia_gas_wells:XDG:NUS,gas_wells,2014-01-01T00:00:00Z,586213.0,w2014,2014
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2014-01-01T00:00:00Z,25889605.0,p2014,2014
+eia_gas_wells_annual,eia_gas_wells:XDG:NUS,gas_wells,2020-01-01T00:00:00Z,483326.0,w2020,2020
+eia_gas_balance_annual,eia_gas_balance:FPD:NUS,dry_production,2020-01-01T00:00:00Z,33811129.0,p2020,2020
+eia_gas_wells_annual,eia_gas_wells:XDG:NUS,gas_wells,2014-01-01T00:00:00Z,586213.0,peak,2014

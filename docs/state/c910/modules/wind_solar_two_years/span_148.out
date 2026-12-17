@@ -1,0 +1,5 @@
+                              count                   min                   max
+variable                y                                                      
+net_generation_mw       2026   1704  2026-08-26T00:00:00Z  2026-11-04T23:00:00Z
+net_generation_solar_mw 2026   1704  2026-08-26T00:00:00Z  2026-11-04T23:00:00Z
+net_generation_wind_mw  2026   1704  2026-08-26T00:00:00Z  2026-11-04T23:00:00Z

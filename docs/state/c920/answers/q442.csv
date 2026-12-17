@@ -1,0 +1,86 @@
+# Chain 920, q442: Which part of the country used the most more electricity this year than last?
+# Built by docs/state/c920/answers/build_y.py, 2026-12-16T05:45:05Z
+# Careful: The ERW's derived table of EIA-930's sub-regions (the parts of a grid that EIA reports, from 2019): the growth of each sub-region's average demand, 2025 on 2024, where at least 95 percent of each year's hours are held. 2026 is not yet a whole year and holds no growth. Sub-regions are reported only inside some grids (PJM, SPP, NYISO, ISO-NE, PNM, ERCOT, MISO, CAISO and others); the rest of the country has none.
+# subregion_demand_growth: Retrieved: 20261105T220629Z (UTC), computed from the tables held; no request was made.
+# subregion_demand_growth: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion
+# subregion_demand_growth: File holds 3918 rows, one snapshot; the previous file held 3918 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+subregion_demand_growth,eia930_subba:CISO:PGAE,avg_growth_pct,2025-01-01T00:00:00Z,-1.797,g2025,Pacific Gas and Electric (California Independent System Operator)
+subregion_demand_growth,eia930_subba:CISO:SCE,avg_growth_pct,2025-01-01T00:00:00Z,1.7687,g2025,Southern California Edison (California Independent System Operator)
+subregion_demand_growth,eia930_subba:CISO:SDGE,avg_growth_pct,2025-01-01T00:00:00Z,3.7921,g2025,San Diego Gas and Electric (California Independent System Operator)
+subregion_demand_growth,eia930_subba:ERCO:COAS,avg_growth_pct,2025-01-01T00:00:00Z,5.6464,g2025,"Coast (Electric Reliability Council of Texas, Inc.)"
+subregion_demand_growth,eia930_subba:ERCO:EAST,avg_growth_pct,2025-01-01T00:00:00Z,0.8153,g2025,"East (Electric Reliability Council of Texas, Inc.)"
+subregion_demand_growth,eia930_subba:ERCO:FWES,avg_growth_pct,2025-01-01T00:00:00Z,12.2394,g2025,"Far West (Electric Reliability Council of Texas, Inc.)"
+subregion_demand_growth,eia930_subba:ERCO:NCEN,avg_growth_pct,2025-01-01T00:00:00Z,4.9408,g2025,"North Central (Electric Reliability Council of Texas, Inc.)"
+subregion_demand_growth,eia930_subba:ERCO:NRTH,avg_growth_pct,2025-01-01T00:00:00Z,16.3078,g2025,"North (Electric Reliability Council of Texas, Inc.)"
+subregion_demand_growth,eia930_subba:ERCO:SCEN,avg_growth_pct,2025-01-01T00:00:00Z,6.5117,g2025,"South Central (Electric Reliability Council of Texas, Inc.)"
+subregion_demand_growth,eia930_subba:ERCO:SOUT,avg_growth_pct,2025-01-01T00:00:00Z,7.7711,g2025,"South (Electric Reliability Council of Texas, Inc.)"
+subregion_demand_growth,eia930_subba:ERCO:WEST,avg_growth_pct,2025-01-01T00:00:00Z,7.0175,g2025,"West (Electric Reliability Council of Texas, Inc.)"
+subregion_demand_growth,eia930_subba:ISNE:4001,avg_growth_pct,2025-01-01T00:00:00Z,-1.1011,g2025,Maine (ISO New England)
+subregion_demand_growth,eia930_subba:ISNE:4002,avg_growth_pct,2025-01-01T00:00:00Z,1.841,g2025,New Hampshire (ISO New England)
+subregion_demand_growth,eia930_subba:ISNE:4003,avg_growth_pct,2025-01-01T00:00:00Z,2.1677,g2025,Vermont (ISO New England)
+subregion_demand_growth,eia930_subba:ISNE:4004,avg_growth_pct,2025-01-01T00:00:00Z,1.4814,g2025,Connecticut (ISO New England)
+subregion_demand_growth,eia930_subba:ISNE:4005,avg_growth_pct,2025-01-01T00:00:00Z,0.8026,g2025,Rhode Island (ISO New England)
+subregion_demand_growth,eia930_subba:ISNE:4006,avg_growth_pct,2025-01-01T00:00:00Z,0.3406,g2025,Southeast Mass. (ISO New England)
+subregion_demand_growth,eia930_subba:ISNE:4007,avg_growth_pct,2025-01-01T00:00:00Z,2.0025,g2025,Western/Central Mass. (ISO New England)
+subregion_demand_growth,eia930_subba:ISNE:4008,avg_growth_pct,2025-01-01T00:00:00Z,1.3317,g2025,Northeast Mass. (ISO New England)
+subregion_demand_growth,eia930_subba:MISO:0001,avg_growth_pct,2025-01-01T00:00:00Z,3.0581,g2025,"Zone 1 (Midcontinent Independent System Operator, Inc.)"
+subregion_demand_growth,eia930_subba:MISO:0004,avg_growth_pct,2025-01-01T00:00:00Z,-0.5812,g2025,"Zone 4 (Midcontinent Independent System Operator, Inc.)"
+subregion_demand_growth,eia930_subba:MISO:0006,avg_growth_pct,2025-01-01T00:00:00Z,3.6089,g2025,"Zone 6 (Midcontinent Independent System Operator, Inc.)"
+subregion_demand_growth,eia930_subba:MISO:0027,avg_growth_pct,2025-01-01T00:00:00Z,1.3244,g2025,"Zones 2 and 7 (Midcontinent Independent System Operator, Inc.)"
+subregion_demand_growth,eia930_subba:MISO:0035,avg_growth_pct,2025-01-01T00:00:00Z,4.6045,g2025,"Zones 3 and 5 (Midcontinent Independent System Operator, Inc.)"
+subregion_demand_growth,eia930_subba:MISO:8910,avg_growth_pct,2025-01-01T00:00:00Z,2.2041,g2025,"Zones 8, 9, and 10 (Midcontinent Independent System Operator, Inc.)"
+subregion_demand_growth,eia930_subba:NYIS:ZONA,avg_growth_pct,2025-01-01T00:00:00Z,-1.4057,g2025,West (New York Independent System Operator)
+subregion_demand_growth,eia930_subba:NYIS:ZONB,avg_growth_pct,2025-01-01T00:00:00Z,0.5956,g2025,Genesee (New York Independent System Operator)
+subregion_demand_growth,eia930_subba:NYIS:ZONC,avg_growth_pct,2025-01-01T00:00:00Z,1.0585,g2025,Central (New York Independent System Operator)
+subregion_demand_growth,eia930_subba:NYIS:ZOND,avg_growth_pct,2025-01-01T00:00:00Z,-6.6968,g2025,North (New York Independent System Operator)
+subregion_demand_growth,eia930_subba:NYIS:ZONE,avg_growth_pct,2025-01-01T00:00:00Z,1.9386,g2025,Mohawk Valley (New York Independent System Operator)
+subregion_demand_growth,eia930_subba:NYIS:ZONF,avg_growth_pct,2025-01-01T00:00:00Z,1.9144,g2025,Capital (New York Independent System Operator)
+subregion_demand_growth,eia930_subba:NYIS:ZONG,avg_growth_pct,2025-01-01T00:00:00Z,2.7058,g2025,Hudson Valley (New York Independent System Operator)
+subregion_demand_growth,eia930_subba:NYIS:ZONH,avg_growth_pct,2025-01-01T00:00:00Z,-2.1837,g2025,Millwood (New York Independent System Operator)
+subregion_demand_growth,eia930_subba:NYIS:ZONI,avg_growth_pct,2025-01-01T00:00:00Z,2.5522,g2025,Dunwoodie (New York Independent System Operator)
+subregion_demand_growth,eia930_subba:NYIS:ZONJ,avg_growth_pct,2025-01-01T00:00:00Z,1.0759,g2025,New York City (New York Independent System Operator)
+subregion_demand_growth,eia930_subba:NYIS:ZONK,avg_growth_pct,2025-01-01T00:00:00Z,1.0445,g2025,Long Island (New York Independent System Operator)
+subregion_demand_growth,eia930_subba:PJM:AE,avg_growth_pct,2025-01-01T00:00:00Z,-2.0574,g2025,"Atlantic Electric zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:AEP,avg_growth_pct,2025-01-01T00:00:00Z,7.8136,g2025,"American Electric Power zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:AP,avg_growth_pct,2025-01-01T00:00:00Z,2.8479,g2025,"Allegheny Power zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:ATSI,avg_growth_pct,2025-01-01T00:00:00Z,2.004,g2025,"American Transmission Systems, Inc. zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:BC,avg_growth_pct,2025-01-01T00:00:00Z,0.1895,g2025,"Baltimore Gas & Electric zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:CE,avg_growth_pct,2025-01-01T00:00:00Z,2.7783,g2025,"Commonwealth Edison zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:DAY,avg_growth_pct,2025-01-01T00:00:00Z,3.5609,g2025,"Dayton Power & Light zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:DEOK,avg_growth_pct,2025-01-01T00:00:00Z,1.9582,g2025,"Duke Energy Ohio/Kentucky zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:DOM,avg_growth_pct,2025-01-01T00:00:00Z,8.4685,g2025,"Dominion Virginia Power zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:DPL,avg_growth_pct,2025-01-01T00:00:00Z,2.0498,g2025,"Delmarva Power & Light zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:DUQ,avg_growth_pct,2025-01-01T00:00:00Z,-2.3142,g2025,"Duquesne Lighting Company zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:EKPC,avg_growth_pct,2025-01-01T00:00:00Z,3.8338,g2025,"East Kentucky Power Cooperative zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:JC,avg_growth_pct,2025-01-01T00:00:00Z,0.5318,g2025,"Jersey Central Power & Light zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:ME,avg_growth_pct,2025-01-01T00:00:00Z,-0.4333,g2025,"Metropolitan Edison zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:PE,avg_growth_pct,2025-01-01T00:00:00Z,1.1024,g2025,"PECO Energy zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:PEP,avg_growth_pct,2025-01-01T00:00:00Z,1.5924,g2025,"Potomac Electric Power zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:PL,avg_growth_pct,2025-01-01T00:00:00Z,1.3313,g2025,"Pennsylvania Power & Light zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:PN,avg_growth_pct,2025-01-01T00:00:00Z,-1.2725,g2025,"Pennsylvania Electric zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:PS,avg_growth_pct,2025-01-01T00:00:00Z,-0.1511,g2025,"Public Service Electric & Gas zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PJM:RECO,avg_growth_pct,2025-01-01T00:00:00Z,1.396,g2025,"Rockland Electric (East) zone (PJM Interconnection, LLC)"
+subregion_demand_growth,eia930_subba:PNM:Frep,avg_growth_pct,2025-01-01T00:00:00Z,-23.7098,g2025,Freeport (Public Service Company of New Mexico)
+subregion_demand_growth,eia930_subba:PNM:Jica,avg_growth_pct,2025-01-01T00:00:00Z,-0.7492,g2025,Jicarilla Apache Nation (Public Service Company of New Mexico)
+subregion_demand_growth,eia930_subba:PNM:KAFB,avg_growth_pct,2025-01-01T00:00:00Z,0.4174,g2025,Kirtland Air Force Base (Public Service Company of New Mexico)
+subregion_demand_growth,eia930_subba:PNM:LAC,avg_growth_pct,2025-01-01T00:00:00Z,2.1815,g2025,Los Alamos County (Public Service Company of New Mexico)
+subregion_demand_growth,eia930_subba:PNM:PNM,avg_growth_pct,2025-01-01T00:00:00Z,1.5489,g2025,PNM System Firm Load (Public Service Company of New Mexico)
+subregion_demand_growth,eia930_subba:PNM:TSGT,avg_growth_pct,2025-01-01T00:00:00Z,-2.8292,g2025,Tri-State Generation and Transmission (Public Service Company of New Mexico)
+subregion_demand_growth,eia930_subba:SWPP:CSWS,avg_growth_pct,2025-01-01T00:00:00Z,3.7496,g2025,AEPW American Electric Power West (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:EDE,avg_growth_pct,2025-01-01T00:00:00Z,3.4585,g2025,Empire District Electric Company (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:GRDA,avg_growth_pct,2025-01-01T00:00:00Z,10.1641,g2025,Grand River Dam Authority (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:INDN,avg_growth_pct,2025-01-01T00:00:00Z,-0.5222,g2025,Independence Power & Light (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:KACY,avg_growth_pct,2025-01-01T00:00:00Z,-5.5434,g2025,Kansas City Board of Public Utilities (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:KCPL,avg_growth_pct,2025-01-01T00:00:00Z,4.3351,g2025,Kansas City Power & Light (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:LES,avg_growth_pct,2025-01-01T00:00:00Z,3.6307,g2025,Lincoln Electric System (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:MPS,avg_growth_pct,2025-01-01T00:00:00Z,4.7807,g2025,KCP&L Greater Missouri Operations (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:NPPD,avg_growth_pct,2025-01-01T00:00:00Z,4.7345,g2025,Nebraska Public Power District (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:OKGE,avg_growth_pct,2025-01-01T00:00:00Z,5.887,g2025,Oklahoma Gas and Electric Co. (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:OPPD,avg_growth_pct,2025-01-01T00:00:00Z,11.4878,g2025,Omaha Public Power District (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:SECI,avg_growth_pct,2025-01-01T00:00:00Z,4.7226,g2025,Sunflower Electric (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:SPRM,avg_growth_pct,2025-01-01T00:00:00Z,0.3842,g2025,City of Springfield (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:SPS,avg_growth_pct,2025-01-01T00:00:00Z,3.0966,g2025,Southwestern Public Service Company (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:WAUE,avg_growth_pct,2025-01-01T00:00:00Z,0.5649,g2025,Western Area Power Upper Great Plains East (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:WFEC,avg_growth_pct,2025-01-01T00:00:00Z,0.0066,g2025,Western Farmers Electric Cooperative (Southwest Power Pool)
+subregion_demand_growth,eia930_subba:SWPP:WR,avg_growth_pct,2025-01-01T00:00:00Z,0.4586,g2025,Westar Energy (Southwest Power Pool)

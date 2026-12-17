@@ -1,0 +1,119 @@
+{
+ "id": "dualfuel_bars",
+ "kind": "bars",
+ "title": "Gas generators that can burn two fuels: which can switch to oil, and the limits they report",
+ "titleLines": 3,
+ "source": "Source: EIA-860, data year 2025, multifuel schedule, via ERW (eia860_multifuel_generators). Operating generators whose first fuel is natural gas, on EIA's list of generators that can burn more than one fuel (not every gas plant); nameplate GW; the limits are the owners' own reports.",
+ "rows": [
+  {
+   "label": "Cannot switch",
+   "value": 14.9991,
+   "display": "15 GW",
+   "tone": "mark",
+   "tick": true,
+   "name": "Cannot switch to oil"
+  },
+  {
+   "label": "Both limits",
+   "value": 54.8197,
+   "display": "55 GW",
+   "tone": "ink",
+   "tick": true,
+   "name": "Can switch, both limits"
+  },
+  {
+   "label": "Air permit only",
+   "value": 45.0114,
+   "display": "45 GW",
+   "tone": "ink",
+   "tick": true,
+   "name": "Can switch, air permit limits only"
+  },
+  {
+   "label": "Oil store only",
+   "value": 14.2811,
+   "display": "14 GW",
+   "tone": "ink",
+   "tick": true,
+   "name": "Can switch, oil storage limits only"
+  },
+  {
+   "label": "Neither limit",
+   "value": 32.9866,
+   "display": "33 GW",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Can switch, report neither limit"
+  }
+ ],
+ "yMax": 60,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 30,
+   "label": "30"
+  },
+  {
+   "v": 60,
+   "label": "60 GW"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": " GW",
+  "series": 0,
+  "words": "gas generators:"
+ },
+ "tickerIn": false,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q463",
+  "gw": {
+   "Cannot switch to oil": 14.999100000000006,
+   "Can switch, both limits": 54.8197,
+   "Can switch, air permit limits only": 45.0114,
+   "Can switch, oil storage limits only": 14.2811,
+   "Can switch, report neither limit": 32.986599999999996
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
+ },
+ "frames": 300,
+ "notes": [
+  {
+   "i": 3,
+   "text": [
+    "How long",
+    "their oil lasts",
+    "is not reported"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  },
+  {
+   "i": 0,
+   "text": [
+    "Cannot switch",
+    "to oil: 15 GW"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  }
+ ]
+}

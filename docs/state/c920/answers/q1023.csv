@@ -1,0 +1,61 @@
+# Chain 920, q1023: Which American grid made the most more electricity from the wind from 1 January to 30 November 2026 than in the same span of 2025?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:10:13Z
+# Careful: In part: EIA-930's hourly net generation from the wind of each grid (MWh), 1 January to 30 November (UTC), summed over the hours held in both years; a grid holding fewer than nine in ten of the span's hours in both years is left out.
+# eia930_ba_wind_solar_hourly: Retrieved: 20261216T192631Z (UTC) by warehouse/connectors/eia930_ba_wind_solar_hourly.py, from the saved six-month files:
+# eia930_ba_wind_solar_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_wind_solar_hourly: File holds 5095930 rows, one snapshot; the previous file held 5094227 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia930_ba_wind_solar_hourly,eia930:AECI,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,2363895.0,"1 January to 30 November, hours held in both years (MWh)",AECI
+eia930_ba_wind_solar_hourly,eia930:AECI,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,2508673.0,"1 January to 30 November, hours held in both years (MWh)",AECI
+eia930_ba_wind_solar_hourly,eia930:AVA,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,599888.0,"1 January to 30 November, hours held in both years (MWh)",AVA
+eia930_ba_wind_solar_hourly,eia930:AVA,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,601438.0,"1 January to 30 November, hours held in both years (MWh)",AVA
+eia930_ba_wind_solar_hourly,eia930:AVRN,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,4894939.0,"1 January to 30 November, hours held in both years (MWh)",AVRN
+eia930_ba_wind_solar_hourly,eia930:AVRN,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,4855218.0,"1 January to 30 November, hours held in both years (MWh)",AVRN
+eia930_ba_wind_solar_hourly,eia930:AZPS,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,1552368.0,"1 January to 30 November, hours held in both years (MWh)",AZPS
+eia930_ba_wind_solar_hourly,eia930:AZPS,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,2755916.0,"1 January to 30 November, hours held in both years (MWh)",AZPS
+eia930_ba_wind_solar_hourly,eia930:BPAT,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,5892574.0,"1 January to 30 November, hours held in both years (MWh)",BPAT
+eia930_ba_wind_solar_hourly,eia930:BPAT,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,6122277.0,"1 January to 30 November, hours held in both years (MWh)",BPAT
+eia930_ba_wind_solar_hourly,eia930:CHPD,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,13436.0,"1 January to 30 November, hours held in both years (MWh)",CHPD
+eia930_ba_wind_solar_hourly,eia930:CHPD,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,13990.0,"1 January to 30 November, hours held in both years (MWh)",CHPD
+eia930_ba_wind_solar_hourly,eia930:CISO,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,18863117.0,"1 January to 30 November, hours held in both years (MWh)",CISO
+eia930_ba_wind_solar_hourly,eia930:CISO,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,19875870.0,"1 January to 30 November, hours held in both years (MWh)",CISO
+eia930_ba_wind_solar_hourly,eia930:ERCO,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,104659899.0,"1 January to 30 November, hours held in both years (MWh)",ERCO
+eia930_ba_wind_solar_hourly,eia930:ERCO,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,109091905.0,"1 January to 30 November, hours held in both years (MWh)",ERCO
+eia930_ba_wind_solar_hourly,eia930:GRID,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,1804900.0,"1 January to 30 November, hours held in both years (MWh)",GRID
+eia930_ba_wind_solar_hourly,eia930:GRID,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,1936815.0,"1 January to 30 November, hours held in both years (MWh)",GRID
+eia930_ba_wind_solar_hourly,eia930:GWA,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,355538.0,"1 January to 30 November, hours held in both years (MWh)",GWA
+eia930_ba_wind_solar_hourly,eia930:GWA,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,587272.0,"1 January to 30 November, hours held in both years (MWh)",GWA
+eia930_ba_wind_solar_hourly,eia930:IPCO,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,1587648.0,"1 January to 30 November, hours held in both years (MWh)",IPCO
+eia930_ba_wind_solar_hourly,eia930:IPCO,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,1614830.0,"1 January to 30 November, hours held in both years (MWh)",IPCO
+eia930_ba_wind_solar_hourly,eia930:ISNE,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,3907794.0,"1 January to 30 November, hours held in both years (MWh)",ISNE
+eia930_ba_wind_solar_hourly,eia930:ISNE,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,6476505.0,"1 January to 30 November, hours held in both years (MWh)",ISNE
+eia930_ba_wind_solar_hourly,eia930:LDWP,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,1623972.0,"1 January to 30 November, hours held in both years (MWh)",LDWP
+eia930_ba_wind_solar_hourly,eia930:LDWP,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,1449691.0,"1 January to 30 November, hours held in both years (MWh)",LDWP
+eia930_ba_wind_solar_hourly,eia930:MISO,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,88458877.0,"1 January to 30 November, hours held in both years (MWh)",MISO
+eia930_ba_wind_solar_hourly,eia930:MISO,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,90443333.0,"1 January to 30 November, hours held in both years (MWh)",MISO
+eia930_ba_wind_solar_hourly,eia930:NEVP,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,316543.0,"1 January to 30 November, hours held in both years (MWh)",NEVP
+eia930_ba_wind_solar_hourly,eia930:NEVP,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,283421.0,"1 January to 30 November, hours held in both years (MWh)",NEVP
+eia930_ba_wind_solar_hourly,eia930:NWMT,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,3924332.0,"1 January to 30 November, hours held in both years (MWh)",NWMT
+eia930_ba_wind_solar_hourly,eia930:NWMT,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,4516911.0,"1 January to 30 November, hours held in both years (MWh)",NWMT
+eia930_ba_wind_solar_hourly,eia930:NYIS,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,6209206.0,"1 January to 30 November, hours held in both years (MWh)",NYIS
+eia930_ba_wind_solar_hourly,eia930:NYIS,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,6039905.0,"1 January to 30 November, hours held in both years (MWh)",NYIS
+eia930_ba_wind_solar_hourly,eia930:PACE,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,11902037.0,"1 January to 30 November, hours held in both years (MWh)",PACE
+eia930_ba_wind_solar_hourly,eia930:PACE,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,13787890.0,"1 January to 30 November, hours held in both years (MWh)",PACE
+eia930_ba_wind_solar_hourly,eia930:PACW,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,1597407.0,"1 January to 30 November, hours held in both years (MWh)",PACW
+eia930_ba_wind_solar_hourly,eia930:PACW,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,1958059.0,"1 January to 30 November, hours held in both years (MWh)",PACW
+eia930_ba_wind_solar_hourly,eia930:PJM,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,28425344.0,"1 January to 30 November, hours held in both years (MWh)",PJM
+eia930_ba_wind_solar_hourly,eia930:PJM,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,29295099.0,"1 January to 30 November, hours held in both years (MWh)",PJM
+eia930_ba_wind_solar_hourly,eia930:PNM,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,5480329.0,"1 January to 30 November, hours held in both years (MWh)",PNM
+eia930_ba_wind_solar_hourly,eia930:PNM,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,5222598.0,"1 January to 30 November, hours held in both years (MWh)",PNM
+eia930_ba_wind_solar_hourly,eia930:PSCO,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,15181374.0,"1 January to 30 November, hours held in both years (MWh)",PSCO
+eia930_ba_wind_solar_hourly,eia930:PSCO,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,16715994.0,"1 January to 30 November, hours held in both years (MWh)",PSCO
+eia930_ba_wind_solar_hourly,eia930:PSEI,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,1101139.0,"1 January to 30 November, hours held in both years (MWh)",PSEI
+eia930_ba_wind_solar_hourly,eia930:PSEI,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,1084356.0,"1 January to 30 November, hours held in both years (MWh)",PSEI
+eia930_ba_wind_solar_hourly,eia930:SRP,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,716045.0,"1 January to 30 November, hours held in both years (MWh)",SRP
+eia930_ba_wind_solar_hourly,eia930:SRP,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,679379.0,"1 January to 30 November, hours held in both years (MWh)",SRP
+eia930_ba_wind_solar_hourly,eia930:SWPP,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,99586453.0,"1 January to 30 November, hours held in both years (MWh)",SWPP
+eia930_ba_wind_solar_hourly,eia930:SWPP,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,108023274.0,"1 January to 30 November, hours held in both years (MWh)",SWPP
+eia930_ba_wind_solar_hourly,eia930:TEPC,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,906065.0,"1 January to 30 November, hours held in both years (MWh)",TEPC
+eia930_ba_wind_solar_hourly,eia930:TEPC,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,939311.0,"1 January to 30 November, hours held in both years (MWh)",TEPC
+eia930_ba_wind_solar_hourly,eia930:WALC,"net_generation_wind_mw, sum",2025-01-01T00:00:00Z,923031.0,"1 January to 30 November, hours held in both years (MWh)",WALC
+eia930_ba_wind_solar_hourly,eia930:WALC,"net_generation_wind_mw, sum",2026-01-01T00:00:00Z,889369.0,"1 January to 30 November, hours held in both years (MWh)",WALC

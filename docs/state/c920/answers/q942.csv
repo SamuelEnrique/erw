@@ -1,0 +1,55 @@
+# Chain 920, q942: Was the autumn of 2026 so far colder or warmer than the autumn of 2025 where the grids measure their weather, counted in heating degree days?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
+# Careful: In part: CPC's population-weighted heating degree days (65 F) for the lower 48 (cpc_dd:conus), not the grids' weather cities; 1 September to 21 October, the autumn the table holds, in each year; by state beside it.
+# noaa_cpc_degree_days_daily: Retrieved: 20261023T163023Z (UTC) by warehouse/connectors/noaa_cpc_degree_days.py; the latest file retrieved 2026-10-23T15:22:04Z
+# noaa_cpc_degree_days_daily: Source: noaa:cpc_degree_days NOAA Climate Prediction Center, Degree Days Statistics, https://ftp.cpc.ncep.noaa.gov/htdocs/degree_days/weighted/daily_data/
+# noaa_cpc_degree_days_daily: File holds 118900 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+noaa_cpc_degree_days_daily,cpc_dd:conus,"hdd, sum",2025-09-01T00:00:00Z,140.0,1 September to 21 October,2025
+noaa_cpc_degree_days_daily,cpc_dd:conus,"hdd, sum",2026-09-01T00:00:00Z,155.0,1 September to 21 October,2026
+noaa_cpc_degree_days_daily,cpc_dd:AL,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,22.0,1 September to 21 October,AL
+noaa_cpc_degree_days_daily,cpc_dd:AR,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,25.0,1 September to 21 October,AR
+noaa_cpc_degree_days_daily,cpc_dd:AZ,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,5.0,1 September to 21 October,AZ
+noaa_cpc_degree_days_daily,cpc_dd:CA,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,-32.0,1 September to 21 October,CA
+noaa_cpc_degree_days_daily,cpc_dd:CO,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,-120.0,1 September to 21 October,CO
+noaa_cpc_degree_days_daily,cpc_dd:CT,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,56.0,1 September to 21 October,CT
+noaa_cpc_degree_days_daily,cpc_dd:DE,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,19.0,1 September to 21 October,DE
+noaa_cpc_degree_days_daily,cpc_dd:GA,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,19.0,1 September to 21 October,GA
+noaa_cpc_degree_days_daily,cpc_dd:IA,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,22.0,1 September to 21 October,IA
+noaa_cpc_degree_days_daily,cpc_dd:ID,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,-34.0,1 September to 21 October,ID
+noaa_cpc_degree_days_daily,cpc_dd:IL,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,12.0,1 September to 21 October,IL
+noaa_cpc_degree_days_daily,cpc_dd:IN,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,19.0,1 September to 21 October,IN
+noaa_cpc_degree_days_daily,cpc_dd:KS,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,22.0,1 September to 21 October,KS
+noaa_cpc_degree_days_daily,cpc_dd:KY,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,15.0,1 September to 21 October,KY
+noaa_cpc_degree_days_daily,cpc_dd:LA,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,18.0,1 September to 21 October,LA
+noaa_cpc_degree_days_daily,cpc_dd:MA,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,66.0,1 September to 21 October,MA
+noaa_cpc_degree_days_daily,cpc_dd:MD,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,16.0,1 September to 21 October,MD
+noaa_cpc_degree_days_daily,cpc_dd:ME,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,128.0,1 September to 21 October,ME
+noaa_cpc_degree_days_daily,cpc_dd:MI,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,53.0,1 September to 21 October,MI
+noaa_cpc_degree_days_daily,cpc_dd:MN,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,52.0,1 September to 21 October,MN
+noaa_cpc_degree_days_daily,cpc_dd:MO,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,25.0,1 September to 21 October,MO
+noaa_cpc_degree_days_daily,cpc_dd:MS,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,20.0,1 September to 21 October,MS
+noaa_cpc_degree_days_daily,cpc_dd:MT,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,23.0,1 September to 21 October,MT
+noaa_cpc_degree_days_daily,cpc_dd:NC,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,10.0,1 September to 21 October,NC
+noaa_cpc_degree_days_daily,cpc_dd:ND,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,52.0,1 September to 21 October,ND
+noaa_cpc_degree_days_daily,cpc_dd:NE,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,19.0,1 September to 21 October,NE
+noaa_cpc_degree_days_daily,cpc_dd:NH,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,123.0,1 September to 21 October,NH
+noaa_cpc_degree_days_daily,cpc_dd:NJ,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,29.0,1 September to 21 October,NJ
+noaa_cpc_degree_days_daily,cpc_dd:NM,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,47.0,1 September to 21 October,NM
+noaa_cpc_degree_days_daily,cpc_dd:NV,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,-31.0,1 September to 21 October,NV
+noaa_cpc_degree_days_daily,cpc_dd:NY,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,54.0,1 September to 21 October,NY
+noaa_cpc_degree_days_daily,cpc_dd:OH,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,24.0,1 September to 21 October,OH
+noaa_cpc_degree_days_daily,cpc_dd:OK,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,36.0,1 September to 21 October,OK
+noaa_cpc_degree_days_daily,cpc_dd:OR,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,-3.0,1 September to 21 October,OR
+noaa_cpc_degree_days_daily,cpc_dd:PA,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,24.0,1 September to 21 October,PA
+noaa_cpc_degree_days_daily,cpc_dd:RI,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,48.0,1 September to 21 October,RI
+noaa_cpc_degree_days_daily,cpc_dd:SC,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,13.0,1 September to 21 October,SC
+noaa_cpc_degree_days_daily,cpc_dd:SD,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,-25.0,1 September to 21 October,SD
+noaa_cpc_degree_days_daily,cpc_dd:TN,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,18.0,1 September to 21 October,TN
+noaa_cpc_degree_days_daily,cpc_dd:UT,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,-95.0,1 September to 21 October,UT
+noaa_cpc_degree_days_daily,cpc_dd:VA,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,11.0,1 September to 21 October,VA
+noaa_cpc_degree_days_daily,cpc_dd:VT,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,89.0,1 September to 21 October,VT
+noaa_cpc_degree_days_daily,cpc_dd:WA,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,65.0,1 September to 21 October,WA
+noaa_cpc_degree_days_daily,cpc_dd:WI,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,30.0,1 September to 21 October,WI
+noaa_cpc_degree_days_daily,cpc_dd:WV,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,13.0,1 September to 21 October,WV
+noaa_cpc_degree_days_daily,cpc_dd:WY,"hdd, sum, 2026 less 2025",2026-09-01T00:00:00Z,-74.0,1 September to 21 October,WY

@@ -1,0 +1,34 @@
+# Chain 920, q1032: How many oil and gas platforms were removed from the Gulf in 2025, against each year held, in BOEM's list of October 2026?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:10:13Z
+# Careful: BOEM's list of offshore structures (October 2026), each counted in the year of its removal date; structures of every kind.
+# boem_offshore_platforms: Retrieved: 20261023T163216Z (UTC) by warehouse/connectors/boem_platforms.py; the structures file retrieved 2026-10-23T15:24:58Z, last modified 2026-10-01T15:03:11Z
+# boem_offshore_platforms: Source: boem:platforms Bureau of Ocean Energy Management, Data Center, Platform, https://www.data.boem.gov/Main/Platform.aspx
+# boem_offshore_platforms: File holds 7092 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+boem_offshore_platforms,boem:structures,removed,2000-01-01T00:00:00Z,143.0,structures removed,2000
+boem_offshore_platforms,boem:structures,removed,2001-01-01T00:00:00Z,109.0,structures removed,2001
+boem_offshore_platforms,boem:structures,removed,2002-01-01T00:00:00Z,122.0,structures removed,2002
+boem_offshore_platforms,boem:structures,removed,2003-01-01T00:00:00Z,169.0,structures removed,2003
+boem_offshore_platforms,boem:structures,removed,2004-01-01T00:00:00Z,195.0,structures removed,2004
+boem_offshore_platforms,boem:structures,removed,2005-01-01T00:00:00Z,124.0,structures removed,2005
+boem_offshore_platforms,boem:structures,removed,2006-01-01T00:00:00Z,116.0,structures removed,2006
+boem_offshore_platforms,boem:structures,removed,2007-01-01T00:00:00Z,158.0,structures removed,2007
+boem_offshore_platforms,boem:structures,removed,2008-01-01T00:00:00Z,152.0,structures removed,2008
+boem_offshore_platforms,boem:structures,removed,2009-01-01T00:00:00Z,233.0,structures removed,2009
+boem_offshore_platforms,boem:structures,removed,2010-01-01T00:00:00Z,220.0,structures removed,2010
+boem_offshore_platforms,boem:structures,removed,2011-01-01T00:00:00Z,292.0,structures removed,2011
+boem_offshore_platforms,boem:structures,removed,2012-01-01T00:00:00Z,286.0,structures removed,2012
+boem_offshore_platforms,boem:structures,removed,2013-01-01T00:00:00Z,223.0,structures removed,2013
+boem_offshore_platforms,boem:structures,removed,2014-01-01T00:00:00Z,203.0,structures removed,2014
+boem_offshore_platforms,boem:structures,removed,2015-01-01T00:00:00Z,128.0,structures removed,2015
+boem_offshore_platforms,boem:structures,removed,2016-01-01T00:00:00Z,199.0,structures removed,2016
+boem_offshore_platforms,boem:structures,removed,2017-01-01T00:00:00Z,109.0,structures removed,2017
+boem_offshore_platforms,boem:structures,removed,2018-01-01T00:00:00Z,137.0,structures removed,2018
+boem_offshore_platforms,boem:structures,removed,2019-01-01T00:00:00Z,88.0,structures removed,2019
+boem_offshore_platforms,boem:structures,removed,2020-01-01T00:00:00Z,36.0,structures removed,2020
+boem_offshore_platforms,boem:structures,removed,2021-01-01T00:00:00Z,68.0,structures removed,2021
+boem_offshore_platforms,boem:structures,removed,2022-01-01T00:00:00Z,88.0,structures removed,2022
+boem_offshore_platforms,boem:structures,removed,2023-01-01T00:00:00Z,155.0,structures removed,2023
+boem_offshore_platforms,boem:structures,removed,2024-01-01T00:00:00Z,39.0,structures removed,2024
+boem_offshore_platforms,boem:structures,removed,2025-01-01T00:00:00Z,76.0,structures removed,2025
+boem_offshore_platforms,boem:structures,removed,2026-01-01T00:00:00Z,27.0,structures removed,2026

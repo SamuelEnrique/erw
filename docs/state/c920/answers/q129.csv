@@ -1,0 +1,14 @@
+# Chain 920, q129: What does the average household spend on heating, against air conditioning?
+# Built by docs/state/c920/answers/build_h.py, 2026-12-15T20:02:22Z
+# Careful: EIA, Residential Energy Consumption Survey 2020 (tables CE4.11 and CE4.1), all US homes: spending on space heating with electricity, natural gas, fuel oil and kerosene, and propane, against spending on electricity for air conditioning, per housing unit. Wood is not in the tables. A survey of 2020, in 2020 dollars.
+# eia_recs_households: Retrieved: 20261023T192740Z (UTC) by warehouse/connectors/eia_buildings.py; the latest file retrieved 2026-10-23T18:37:30Z
+# eia_recs_households: Source: eia:recs_2020 U.S. Energy Information Administration, 2020 Residential Energy Consumption Survey (RECS), https://www.eia.gov/consumption/residential/data/2020/
+# eia_recs_households: File holds 2802 rows, one snapshot; the previous file held 2802 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_recs_households,recs:all,expenditure_electricity_air_conditioning,2020-01-01T00:00:00Z,32770000000.000004,ac,electricity
+eia_recs_households,recs:all,expenditure_electricity_space_heating,2020-01-01T00:00:00Z,19460000000.0,heat,electricity
+eia_recs_households,recs:all,expenditure_fuel_oil_kerosene_space_heating,2020-01-01T00:00:00Z,5510000000.0,heat,fuel_oil_kerosene
+eia_recs_households,recs:all,expenditure_natural_gas_space_heating,2020-01-01T00:00:00Z,30450000000.0,heat,natural_gas
+eia_recs_households,recs:all,expenditure_propane_space_heating,2020-01-01T00:00:00Z,5360000000.0,heat,propane
+eia_recs_households,recs:all,expenditure_total,2020-01-01T00:00:00Z,232760000000.0,tot,all
+eia_recs_households,recs:all,housing_units,2020-01-01T00:00:00Z,123530000.0,hu,homes

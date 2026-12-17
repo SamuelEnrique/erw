@@ -1,0 +1,134 @@
+{
+ "id": "ercotq_bars",
+ "kind": "bars",
+ "title": "Power plants asking to connect to Texas's grid (ERCOT), by kind, requests of 2025 and of 2026",
+ "titleLines": 2,
+ "source": "Source: ERCOT, generation interconnection queue as read on 14 December 2026, via ERW (ercot_interconnection_queue). Requests dated 1 January to 14 December of each year and still in the queue (active or completed); withdrawn requests are not in the list. A request is not a plant.",
+ "rows": [
+  {
+   "label": "",
+   "value": 23.419,
+   "display": "23.4",
+   "tone": "mark",
+   "tick": false,
+   "name": "Gas, 2025"
+  },
+  {
+   "label": "",
+   "value": 46.261,
+   "display": "46.3",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "Gas, 2026"
+  },
+  {
+   "label": "",
+   "value": 31.783,
+   "display": "31.8",
+   "tone": "mark",
+   "tick": false,
+   "name": "Batteries, 2025"
+  },
+  {
+   "label": "",
+   "value": 16.725,
+   "display": "16.7",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "Batteries, 2026"
+  },
+  {
+   "label": "",
+   "value": 28.377,
+   "display": "28.4",
+   "tone": "mark",
+   "tick": false,
+   "name": "Solar, 2025"
+  },
+  {
+   "label": "",
+   "value": 22.722,
+   "display": "22.7",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "Solar, 2026"
+  },
+  {
+   "label": "",
+   "value": 12.643,
+   "display": "12.6",
+   "tone": "mark",
+   "tick": false,
+   "name": "Wind, 2025"
+  },
+  {
+   "label": "",
+   "value": 7.865,
+   "display": "7.9",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "Wind, 2026"
+  }
+ ],
+ "yMax": 50,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 40,
+   "label": "40 GW"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " GW",
+  "series": 0,
+  "words": "requested:"
+ },
+ "holdRow": 1,
+ "notes": [
+  {
+   "i": 1,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "Gas: twice 2025's"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q853",
+  "gw": {
+   "gas 2025": 23.418670000000002,
+   "gas 2026": 46.26119,
+   "battery 2025": 31.78344,
+   "battery 2026": 16.72542,
+   "solar 2025": 28.377470000000002,
+   "solar 2026": 22.72169,
+   "wind 2025": 12.6425,
+   "wind 2026": 7.864559999999999
+  }
+ }
+}

@@ -1,0 +1,11 @@
+# Chain 920, q907: Which transmission limit bound for the most hours in the first half of December 2026, in California's market and in SPP's?
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:38:18Z
+# Careful: The limits that bound in each day-ahead market (each limit with its contingency, as the operator names it), counted by hours bound, 1 to 15 December of each year, Pacific hours for CAISO and Central for SPP. CAISO prints no monitored element for its rows.
+# constraints_binding_hourly: Retrieved: 20261216T025746Z (UTC) by warehouse/connectors/grid_congestion.py
+# constraints_binding_hourly: Source: spp:DA-BC Day-Ahead Binding Constraints, https://portal.spp.org/pages/da-binding-constraints; caiso:PRC_NOMOGRAM OASIS Nomogram/Branch Shadow Prices, day-ahead market (DAM), https://oasis.caiso.com/mrioasis/logon.do
+# constraints_binding_hourly: File holds 1819262 rows, 2014-03-01T06:00:00Z to 2026-12-16T07:00:00Z (caiso_dam: 493258 rows, 2015-01-01T13:00:00Z to 2026-12-16T07:00:00Z, 3824 entities; spp_dam: 1326004 rows, 2014-03-01T06:00:00Z to 2026-12-16T05:00:00Z, 12643 entities). This run wrote 4947 rows: 0 new, 4947 replacing earlier rows with the same (entity, variable, ts_utc); 1814315 rows are kept from earlier runs. Per row, sou
+table,entity,variable,ts_utc,value,role,label
+constraints_binding_hourly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours bound,2025-12-01T00:00:00Z,323.0,1 to 15 December,caiso_dam 2025
+constraints_binding_hourly,caiso:7690-CONTRL-INYOKN_EXP_NG|Base Case,hours bound,2026-12-01T00:00:00Z,353.0,1 to 15 December,caiso_dam 2026
+constraints_binding_hourly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours bound,2025-12-01T00:00:00Z,216.0,1 to 15 December,spp_dam 2025
+constraints_binding_hourly,spp:SOONER_SONR_SONR_PHSHFT_PS|BASE,hours bound,2026-12-01T00:00:00Z,358.0,1 to 15 December,spp_dam 2026

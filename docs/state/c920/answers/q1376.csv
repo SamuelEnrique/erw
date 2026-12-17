@@ -1,0 +1,111 @@
+# Chain 920, q1376: In how many states (DC counted) did the number of fully electric cars registered at least triple from 2020 to 2025?
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:40:03Z
+# Careful: DOE's Alternative Fuels Data Center: light-duty vehicles registered by state and fuel, battery-electric (EV), counted by Experian at the year's end and rounded by the AFDC.
+# afdc_vehicle_registrations_annual: Retrieved: 20261023T195027Z (UTC) by warehouse/connectors/afdc_registrations.py
+# afdc_vehicle_registrations_annual: Source: doe:afdc_vehicle_registrations U.S. Department of Energy, Alternative Fuels Data Center, Vehicle Registration Counts by State, https://afdc.energy.gov/vehicle-registration
+# afdc_vehicle_registrations_annual: File holds 6240 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+afdc_vehicle_registrations_annual,afdc_reg:AK,registrations_ev,2020-01-01T00:00:00Z,900.0,"Alaska: battery-electric cars registered, 2020",AK 2020
+afdc_vehicle_registrations_annual,afdc_reg:AK,registrations_ev,2025-01-01T00:00:00Z,4100.0,"Alaska: battery-electric cars registered, 2025",AK 2025
+afdc_vehicle_registrations_annual,afdc_reg:AL,registrations_ev,2020-01-01T00:00:00Z,2900.0,"Alabama: battery-electric cars registered, 2020",AL 2020
+afdc_vehicle_registrations_annual,afdc_reg:AL,registrations_ev,2025-01-01T00:00:00Z,24400.0,"Alabama: battery-electric cars registered, 2025",AL 2025
+afdc_vehicle_registrations_annual,afdc_reg:AR,registrations_ev,2020-01-01T00:00:00Z,1300.0,"Arkansas: battery-electric cars registered, 2020",AR 2020
+afdc_vehicle_registrations_annual,afdc_reg:AR,registrations_ev,2025-01-01T00:00:00Z,12300.0,"Arkansas: battery-electric cars registered, 2025",AR 2025
+afdc_vehicle_registrations_annual,afdc_reg:AZ,registrations_ev,2020-01-01T00:00:00Z,28800.0,"Arizona: battery-electric cars registered, 2020",AZ 2020
+afdc_vehicle_registrations_annual,afdc_reg:AZ,registrations_ev,2025-01-01T00:00:00Z,141800.0,"Arizona: battery-electric cars registered, 2025",AZ 2025
+afdc_vehicle_registrations_annual,afdc_reg:CA,registrations_ev,2020-01-01T00:00:00Z,425300.0,"California: battery-electric cars registered, 2020",CA 2020
+afdc_vehicle_registrations_annual,afdc_reg:CA,registrations_ev,2025-01-01T00:00:00Z,1843100.0,"California: battery-electric cars registered, 2025",CA 2025
+afdc_vehicle_registrations_annual,afdc_reg:CO,registrations_ev,2020-01-01T00:00:00Z,24700.0,"Colorado: battery-electric cars registered, 2020",CO 2020
+afdc_vehicle_registrations_annual,afdc_reg:CO,registrations_ev,2025-01-01T00:00:00Z,162800.0,"Colorado: battery-electric cars registered, 2025",CO 2025
+afdc_vehicle_registrations_annual,afdc_reg:CT,registrations_ev,2020-01-01T00:00:00Z,9000.0,"Connecticut: battery-electric cars registered, 2020",CT 2020
+afdc_vehicle_registrations_annual,afdc_reg:CT,registrations_ev,2025-01-01T00:00:00Z,48800.0,"Connecticut: battery-electric cars registered, 2025",CT 2025
+afdc_vehicle_registrations_annual,afdc_reg:DC,registrations_ev,2020-01-01T00:00:00Z,2400.0,"the District of Columbia: battery-electric cars registered, 2020",DC 2020
+afdc_vehicle_registrations_annual,afdc_reg:DC,registrations_ev,2025-01-01T00:00:00Z,12900.0,"the District of Columbia: battery-electric cars registered, 2025",DC 2025
+afdc_vehicle_registrations_annual,afdc_reg:DE,registrations_ev,2020-01-01T00:00:00Z,1900.0,"Delaware: battery-electric cars registered, 2020",DE 2020
+afdc_vehicle_registrations_annual,afdc_reg:DE,registrations_ev,2025-01-01T00:00:00Z,16000.0,"Delaware: battery-electric cars registered, 2025",DE 2025
+afdc_vehicle_registrations_annual,afdc_reg:FL,registrations_ev,2020-01-01T00:00:00Z,58200.0,"Florida: battery-electric cars registered, 2020",FL 2020
+afdc_vehicle_registrations_annual,afdc_reg:FL,registrations_ev,2025-01-01T00:00:00Z,450400.0,"Florida: battery-electric cars registered, 2025",FL 2025
+afdc_vehicle_registrations_annual,afdc_reg:GA,registrations_ev,2020-01-01T00:00:00Z,23500.0,"Georgia: battery-electric cars registered, 2020",GA 2020
+afdc_vehicle_registrations_annual,afdc_reg:GA,registrations_ev,2025-01-01T00:00:00Z,161200.0,"Georgia: battery-electric cars registered, 2025",GA 2025
+afdc_vehicle_registrations_annual,afdc_reg:HI,registrations_ev,2020-01-01T00:00:00Z,10700.0,"Hawaii: battery-electric cars registered, 2020",HI 2020
+afdc_vehicle_registrations_annual,afdc_reg:HI,registrations_ev,2025-01-01T00:00:00Z,35100.0,"Hawaii: battery-electric cars registered, 2025",HI 2025
+afdc_vehicle_registrations_annual,afdc_reg:IA,registrations_ev,2020-01-01T00:00:00Z,2300.0,"Iowa: battery-electric cars registered, 2020",IA 2020
+afdc_vehicle_registrations_annual,afdc_reg:IA,registrations_ev,2025-01-01T00:00:00Z,15100.0,"Iowa: battery-electric cars registered, 2025",IA 2025
+afdc_vehicle_registrations_annual,afdc_reg:ID,registrations_ev,2020-01-01T00:00:00Z,2300.0,"Idaho: battery-electric cars registered, 2020",ID 2020
+afdc_vehicle_registrations_annual,afdc_reg:ID,registrations_ev,2025-01-01T00:00:00Z,14100.0,"Idaho: battery-electric cars registered, 2025",ID 2025
+afdc_vehicle_registrations_annual,afdc_reg:IL,registrations_ev,2020-01-01T00:00:00Z,26000.0,"Illinois: battery-electric cars registered, 2020",IL 2020
+afdc_vehicle_registrations_annual,afdc_reg:IL,registrations_ev,2025-01-01T00:00:00Z,164900.0,"Illinois: battery-electric cars registered, 2025",IL 2025
+afdc_vehicle_registrations_annual,afdc_reg:IN,registrations_ev,2020-01-01T00:00:00Z,7000.0,"Indiana: battery-electric cars registered, 2020",IN 2020
+afdc_vehicle_registrations_annual,afdc_reg:IN,registrations_ev,2025-01-01T00:00:00Z,47200.0,"Indiana: battery-electric cars registered, 2025",IN 2025
+afdc_vehicle_registrations_annual,afdc_reg:KS,registrations_ev,2020-01-01T00:00:00Z,3100.0,"Kansas: battery-electric cars registered, 2020",KS 2020
+afdc_vehicle_registrations_annual,afdc_reg:KS,registrations_ev,2025-01-01T00:00:00Z,18700.0,"Kansas: battery-electric cars registered, 2025",KS 2025
+afdc_vehicle_registrations_annual,afdc_reg:KY,registrations_ev,2020-01-01T00:00:00Z,2600.0,"Kentucky: battery-electric cars registered, 2020",KY 2020
+afdc_vehicle_registrations_annual,afdc_reg:KY,registrations_ev,2025-01-01T00:00:00Z,20700.0,"Kentucky: battery-electric cars registered, 2025",KY 2025
+afdc_vehicle_registrations_annual,afdc_reg:LA,registrations_ev,2020-01-01T00:00:00Z,2000.0,"Louisiana: battery-electric cars registered, 2020",LA 2020
+afdc_vehicle_registrations_annual,afdc_reg:LA,registrations_ev,2025-01-01T00:00:00Z,22600.0,"Louisiana: battery-electric cars registered, 2025",LA 2025
+afdc_vehicle_registrations_annual,afdc_reg:MA,registrations_ev,2020-01-01T00:00:00Z,21000.0,"Massachusetts: battery-electric cars registered, 2020",MA 2020
+afdc_vehicle_registrations_annual,afdc_reg:MA,registrations_ev,2025-01-01T00:00:00Z,113900.0,"Massachusetts: battery-electric cars registered, 2025",MA 2025
+afdc_vehicle_registrations_annual,afdc_reg:MD,registrations_ev,2020-01-01T00:00:00Z,18000.0,"Maryland: battery-electric cars registered, 2020",MD 2020
+afdc_vehicle_registrations_annual,afdc_reg:MD,registrations_ev,2025-01-01T00:00:00Z,120500.0,"Maryland: battery-electric cars registered, 2025",MD 2025
+afdc_vehicle_registrations_annual,afdc_reg:ME,registrations_ev,2020-01-01T00:00:00Z,1900.0,"Maine: battery-electric cars registered, 2020",ME 2020
+afdc_vehicle_registrations_annual,afdc_reg:ME,registrations_ev,2025-01-01T00:00:00Z,11900.0,"Maine: battery-electric cars registered, 2025",ME 2025
+afdc_vehicle_registrations_annual,afdc_reg:MI,registrations_ev,2020-01-01T00:00:00Z,10600.0,"Michigan: battery-electric cars registered, 2020",MI 2020
+afdc_vehicle_registrations_annual,afdc_reg:MI,registrations_ev,2025-01-01T00:00:00Z,112600.0,"Michigan: battery-electric cars registered, 2025",MI 2025
+afdc_vehicle_registrations_annual,afdc_reg:MN,registrations_ev,2020-01-01T00:00:00Z,10400.0,"Minnesota: battery-electric cars registered, 2020",MN 2020
+afdc_vehicle_registrations_annual,afdc_reg:MN,registrations_ev,2025-01-01T00:00:00Z,59800.0,"Minnesota: battery-electric cars registered, 2025",MN 2025
+afdc_vehicle_registrations_annual,afdc_reg:MO,registrations_ev,2020-01-01T00:00:00Z,6700.0,"Missouri: battery-electric cars registered, 2020",MO 2020
+afdc_vehicle_registrations_annual,afdc_reg:MO,registrations_ev,2025-01-01T00:00:00Z,43700.0,"Missouri: battery-electric cars registered, 2025",MO 2025
+afdc_vehicle_registrations_annual,afdc_reg:MS,registrations_ev,2020-01-01T00:00:00Z,800.0,"Mississippi: battery-electric cars registered, 2020",MS 2020
+afdc_vehicle_registrations_annual,afdc_reg:MS,registrations_ev,2025-01-01T00:00:00Z,7200.0,"Mississippi: battery-electric cars registered, 2025",MS 2025
+afdc_vehicle_registrations_annual,afdc_reg:MT,registrations_ev,2020-01-01T00:00:00Z,900.0,"Montana: battery-electric cars registered, 2020",MT 2020
+afdc_vehicle_registrations_annual,afdc_reg:MT,registrations_ev,2025-01-01T00:00:00Z,6900.0,"Montana: battery-electric cars registered, 2025",MT 2025
+afdc_vehicle_registrations_annual,afdc_reg:NC,registrations_ev,2020-01-01T00:00:00Z,16200.0,"North Carolina: battery-electric cars registered, 2020",NC 2020
+afdc_vehicle_registrations_annual,afdc_reg:NC,registrations_ev,2025-01-01T00:00:00Z,121000.0,"North Carolina: battery-electric cars registered, 2025",NC 2025
+afdc_vehicle_registrations_annual,afdc_reg:ND,registrations_ev,2020-01-01T00:00:00Z,200.0,"North Dakota: battery-electric cars registered, 2020",ND 2020
+afdc_vehicle_registrations_annual,afdc_reg:ND,registrations_ev,2025-01-01T00:00:00Z,1900.0,"North Dakota: battery-electric cars registered, 2025",ND 2025
+afdc_vehicle_registrations_annual,afdc_reg:NE,registrations_ev,2020-01-01T00:00:00Z,1800.0,"Nebraska: battery-electric cars registered, 2020",NE 2020
+afdc_vehicle_registrations_annual,afdc_reg:NE,registrations_ev,2025-01-01T00:00:00Z,11800.0,"Nebraska: battery-electric cars registered, 2025",NE 2025
+afdc_vehicle_registrations_annual,afdc_reg:NH,registrations_ev,2020-01-01T00:00:00Z,2700.0,"New Hampshire: battery-electric cars registered, 2020",NH 2020
+afdc_vehicle_registrations_annual,afdc_reg:NH,registrations_ev,2025-01-01T00:00:00Z,16100.0,"New Hampshire: battery-electric cars registered, 2025",NH 2025
+afdc_vehicle_registrations_annual,afdc_reg:NJ,registrations_ev,2020-01-01T00:00:00Z,30400.0,"New Jersey: battery-electric cars registered, 2020",NJ 2020
+afdc_vehicle_registrations_annual,afdc_reg:NJ,registrations_ev,2025-01-01T00:00:00Z,210000.0,"New Jersey: battery-electric cars registered, 2025",NJ 2025
+afdc_vehicle_registrations_annual,afdc_reg:NM,registrations_ev,2020-01-01T00:00:00Z,2600.0,"New Mexico: battery-electric cars registered, 2020",NM 2020
+afdc_vehicle_registrations_annual,afdc_reg:NM,registrations_ev,2025-01-01T00:00:00Z,16600.0,"New Mexico: battery-electric cars registered, 2025",NM 2025
+afdc_vehicle_registrations_annual,afdc_reg:NV,registrations_ev,2020-01-01T00:00:00Z,11000.0,"Nevada: battery-electric cars registered, 2020",NV 2020
+afdc_vehicle_registrations_annual,afdc_reg:NV,registrations_ev,2025-01-01T00:00:00Z,85600.0,"Nevada: battery-electric cars registered, 2025",NV 2025
+afdc_vehicle_registrations_annual,afdc_reg:NY,registrations_ev,2020-01-01T00:00:00Z,32600.0,"New York: battery-electric cars registered, 2020",NY 2020
+afdc_vehicle_registrations_annual,afdc_reg:NY,registrations_ev,2025-01-01T00:00:00Z,209300.0,"New York: battery-electric cars registered, 2025",NY 2025
+afdc_vehicle_registrations_annual,afdc_reg:OH,registrations_ev,2020-01-01T00:00:00Z,14500.0,"Ohio: battery-electric cars registered, 2020",OH 2020
+afdc_vehicle_registrations_annual,afdc_reg:OH,registrations_ev,2025-01-01T00:00:00Z,94200.0,"Ohio: battery-electric cars registered, 2025",OH 2025
+afdc_vehicle_registrations_annual,afdc_reg:OK,registrations_ev,2020-01-01T00:00:00Z,3400.0,"Oklahoma: battery-electric cars registered, 2020",OK 2020
+afdc_vehicle_registrations_annual,afdc_reg:OK,registrations_ev,2025-01-01T00:00:00Z,26800.0,"Oklahoma: battery-electric cars registered, 2025",OK 2025
+afdc_vehicle_registrations_annual,afdc_reg:OR,registrations_ev,2020-01-01T00:00:00Z,22800.0,"Oregon: battery-electric cars registered, 2020",OR 2020
+afdc_vehicle_registrations_annual,afdc_reg:OR,registrations_ev,2025-01-01T00:00:00Z,98000.0,"Oregon: battery-electric cars registered, 2025",OR 2025
+afdc_vehicle_registrations_annual,afdc_reg:PA,registrations_ev,2020-01-01T00:00:00Z,17500.0,"Pennsylvania: battery-electric cars registered, 2020",PA 2020
+afdc_vehicle_registrations_annual,afdc_reg:PA,registrations_ev,2025-01-01T00:00:00Z,113400.0,"Pennsylvania: battery-electric cars registered, 2025",PA 2025
+afdc_vehicle_registrations_annual,afdc_reg:RI,registrations_ev,2020-01-01T00:00:00Z,1600.0,"Rhode Island: battery-electric cars registered, 2020",RI 2020
+afdc_vehicle_registrations_annual,afdc_reg:RI,registrations_ev,2025-01-01T00:00:00Z,9800.0,"Rhode Island: battery-electric cars registered, 2025",RI 2025
+afdc_vehicle_registrations_annual,afdc_reg:SC,registrations_ev,2020-01-01T00:00:00Z,4400.0,"South Carolina: battery-electric cars registered, 2020",SC 2020
+afdc_vehicle_registrations_annual,afdc_reg:SC,registrations_ev,2025-01-01T00:00:00Z,35700.0,"South Carolina: battery-electric cars registered, 2025",SC 2025
+afdc_vehicle_registrations_annual,afdc_reg:SD,registrations_ev,2020-01-01T00:00:00Z,400.0,"South Dakota: battery-electric cars registered, 2020",SD 2020
+afdc_vehicle_registrations_annual,afdc_reg:SD,registrations_ev,2025-01-01T00:00:00Z,3000.0,"South Dakota: battery-electric cars registered, 2025",SD 2025
+afdc_vehicle_registrations_annual,afdc_reg:TN,registrations_ev,2020-01-01T00:00:00Z,7800.0,"Tennessee: battery-electric cars registered, 2020",TN 2020
+afdc_vehicle_registrations_annual,afdc_reg:TN,registrations_ev,2025-01-01T00:00:00Z,55400.0,"Tennessee: battery-electric cars registered, 2025",TN 2025
+afdc_vehicle_registrations_annual,afdc_reg:TX,registrations_ev,2020-01-01T00:00:00Z,52200.0,"Texas: battery-electric cars registered, 2020",TX 2020
+afdc_vehicle_registrations_annual,afdc_reg:TX,registrations_ev,2025-01-01T00:00:00Z,387400.0,"Texas: battery-electric cars registered, 2025",TX 2025
+afdc_vehicle_registrations_annual,afdc_reg:UT,registrations_ev,2020-01-01T00:00:00Z,11200.0,"Utah: battery-electric cars registered, 2020",UT 2020
+afdc_vehicle_registrations_annual,afdc_reg:UT,registrations_ev,2025-01-01T00:00:00Z,68400.0,"Utah: battery-electric cars registered, 2025",UT 2025
+afdc_vehicle_registrations_annual,afdc_reg:VA,registrations_ev,2020-01-01T00:00:00Z,20500.0,"Virginia: battery-electric cars registered, 2020",VA 2020
+afdc_vehicle_registrations_annual,afdc_reg:VA,registrations_ev,2025-01-01T00:00:00Z,134900.0,"Virginia: battery-electric cars registered, 2025",VA 2025
+afdc_vehicle_registrations_annual,afdc_reg:VT,registrations_ev,2020-01-01T00:00:00Z,2200.0,"Vermont: battery-electric cars registered, 2020",VT 2020
+afdc_vehicle_registrations_annual,afdc_reg:VT,registrations_ev,2025-01-01T00:00:00Z,11900.0,"Vermont: battery-electric cars registered, 2025",VT 2025
+afdc_vehicle_registrations_annual,afdc_reg:WA,registrations_ev,2020-01-01T00:00:00Z,50500.0,"Washington: battery-electric cars registered, 2020",WA 2020
+afdc_vehicle_registrations_annual,afdc_reg:WA,registrations_ev,2025-01-01T00:00:00Z,236400.0,"Washington: battery-electric cars registered, 2025",WA 2025
+afdc_vehicle_registrations_annual,afdc_reg:WI,registrations_ev,2020-01-01T00:00:00Z,6300.0,"Wisconsin: battery-electric cars registered, 2020",WI 2020
+afdc_vehicle_registrations_annual,afdc_reg:WI,registrations_ev,2025-01-01T00:00:00Z,41900.0,"Wisconsin: battery-electric cars registered, 2025",WI 2025
+afdc_vehicle_registrations_annual,afdc_reg:WV,registrations_ev,2020-01-01T00:00:00Z,600.0,"West Virginia: battery-electric cars registered, 2020",WV 2020
+afdc_vehicle_registrations_annual,afdc_reg:WV,registrations_ev,2025-01-01T00:00:00Z,5000.0,"West Virginia: battery-electric cars registered, 2025",WV 2025
+afdc_vehicle_registrations_annual,afdc_reg:WY,registrations_ev,2020-01-01T00:00:00Z,300.0,"Wyoming: battery-electric cars registered, 2020",WY 2020
+afdc_vehicle_registrations_annual,afdc_reg:WY,registrations_ev,2025-01-01T00:00:00Z,1900.0,"Wyoming: battery-electric cars registered, 2025",WY 2025
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_ev,2020-01-01T00:00:00Z,1018900.0,"the US: battery-electric cars registered, 2020",US 2020
+afdc_vehicle_registrations_annual,afdc_reg:US,registrations_ev,2025-01-01T00:00:00Z,5689100.0,"the US: battery-electric cars registered, 2025",US 2025

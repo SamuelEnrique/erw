@@ -57,7 +57,11 @@ EXAMPLE = "What did a flat 300 MW load pay for day-ahead energy in ERCOT against
 # covers one grid's hub and refuses the others as places it does not cover (the thirty's b01)
 # session 23040 (the sixth thirty's hc02): "a constant 50 MW load" is not the phrase "constant load" and was taken by no answer
 FLAT_WORDS = ("flat", "baseload", "round-the-clock", "around the clock", "24/7", "constant load", " constant ",
-              " 24 hours a day ", " 24 hours per day ", " 24 hours each day ", " 24 hours every day ", " every hour of ")      # session 23052
+              " 24 hours a day ", " 24 hours per day ", " 24 hours each day ", " 24 hours every day ", " every hour of ",      # session 23052
+              # session 23101 (the eleventh thirty's mc01, "A 250 MW load drawing the same power every hour in SPP during 2025: what was its
+              # day-ahead energy bill, and its CO2 in tons at the average rate?", taken by no answer): a lender's words for a flat load
+              " same power every hour ", " same power each hour ", " same power in every hour ", " same mw every hour ", " same mw each hour ",
+              " same amount every hour ", " same amount each hour ", " steady load ", " steady draw ")
 # session 23040 (the fifth thirty's gc03): a load that "ran only from 10 a.m. to 4 p.m." is not flat and was taken by no answer. The words
 # that say a load runs part of the time, as engine.words pads them; compute refuses by name one that gives no two clock hours
 ONLY_WORDS = (" ran only ", " runs only ", " run only ", " running only ", " operated only ", " operates only ", " operating only ",
@@ -66,6 +70,21 @@ ONLY_WORDS = (" ran only ", " runs only ", " run only ", " running only ", " ope
               # answer and refused with no name); with two clock hours beside it the window is read, with none compute refuses by name
               " hours a day ", " hours per day ", " hours each day ", " hours every day ", " hours daily ", " half of each day ", " half of the day ",
               " half the day ", " part of the day ", " part of each day ")
+# session 23093 (the owner's ruling of 15 December 2026, replacing session 23090's refusal): a data center whose question does not say
+# when it draws its power is read as flat, the same MW in every hour; the card's first sentence says so and how to ask for another draw
+DATA_CENTER_WORDS = (" data center", " data centre", " datacenter", " datacentre")
+DRAW_ANOTHER = 'for another draw, name its hours, as "only from 9 a.m. to 5 p.m."'
+DRAW_UNSAID_ASKS = f"The question does not say when the data center draws its power: it is read as flat, the same MW in every hour; {DRAW_ANOTHER}."
+
+
+def draw_unsaid(question):
+    """Session 23093: True when the question names a data center and no word of how it draws (flat, around the clock, only, a count of
+    hours a day) and no two clock hours."""
+    w = " " + re.sub(r"[^a-z0-9%-]+", " ", (question or "").lower()) + " "      # the words as engine.pick matched them
+    return (any(k in w for k in DATA_CENTER_WORDS) and not any(k in w for k in FLAT_WORDS + ONLY_WORDS)
+            and _window(question) is None)
+
+
 # session 23040 (the sixth thirty's hc01): "a 200 MW data center running around the clock" is a load, and no answer took it. A data
 # center comes here only with a word of the first group beside it (flat, around the clock, constant, or a window's "only")
 MATCH = [FLAT_WORDS + ONLY_WORDS, (" load", " data center ", " datacenter "), (" mw ", "megawatt"),
@@ -294,7 +313,7 @@ def _period(question, in_dir, grids, asked):
     return a, end, f"in the twelve months from {a.strftime('%Y-%m')} to {(end - pd.Timedelta(days=1)).strftime('%Y-%m')}"
 
 
-def compute(in_dir=None, question=None):
+def compute(in_dir=None, question=None, _co2_out=None):
     w = _words(question)
     # session 23040 (the fifth thirty's gc03): a daily window between two clock hours, read before anything else; beside a window, "each
     # day" and "daily" say how the load runs and name no span
@@ -316,6 +335,7 @@ def compute(in_dir=None, question=None):
     if window is None and any(k in as_engine for k in ONLY_WORDS) and not any(k in as_engine for k in FLAT_WORDS):
         raise NoData(f"the question asks for a load that runs only part of the time, and names no two clock hours; {WINDOW_READS}, and a load "
                      "in every hour")
+    unsaid = window is None and draw_unsaid(question)      # session 23093: a data center that does not say when it draws, read as flat
     by_month = BY_MONTH.search(w) is not None      # session 23040 (gc02): the months of the period, each grid's ranked on its own
     # chain 910 (session 23017, the third twenty's k10): "real-time energy" was given day-ahead dollars
     rt = re.search(r" (real time|realtime|rtm|rt|spot|15 minute|five minute|5 minute) ", " " + re.sub(r"[^a-z0-9]+", " ", (question or "").lower()) + " ")
@@ -325,6 +345,8 @@ def compute(in_dir=None, question=None):
     mw, stated = _mw(question)
     grids = _grids(question)
     asked = _asked(question)
+    if _co2_out is not None:      # session 23101: asked again for the dollars alone, the CO2 not held named on the card
+        asked = [m for m in asked if m != "co2"]
     # session 23027: the marginal rate (the twenty's n03 refused it by name until the table was read here). A grid with no AVERT region held
     # is left out by name; the table is opened before any large table, so that a machine without it refuses at once and names it
     no_marginal = []
@@ -364,6 +386,12 @@ def compute(in_dir=None, question=None):
                          "hours_held": int(len(own)), "hours_period": total})
             continue
         held[g] = (price, rate, preads, pcounts, cread, own)
+    if not held and _co2_out is None and "price" in asked and "co2" in asked and "co2m" not in asked and left and all(
+            (x["hours_price"] or 0) >= FLOOR * x["hours_period"] for x in left):
+        # chain 910 (session 23101, the eleventh thirty's mc01, a flat 250 MW load in SPP in 2025, its bill and its CO2): no grid named holds an
+        # hourly CO2 rate in 95 percent of the hours, and each holds its price. The dollars are given, and the CO2 is named as not held with
+        # its counts; no missing hour is filled, and the year's mean rate is not set on the hours that lack one
+        return compute(in_dir, question, _co2_out=left)
     if not held:
         raise NoData(f"no grid named holds {what} in at least 95 percent of {period_said}: "
                      + "; ".join(f"{x['grid']} {x['hours_held']:,} of {x['hours_period']:,} hours" for x in left))
@@ -435,6 +463,9 @@ def compute(in_dir=None, question=None):
             + (" (By month: on each grid the month with the highest and the month with the lowest figure are named, and the file holds every month.)"
                if by_month else "")
             + ("" if stated else " (No size was named: the figures are for 1 MW.)")
+            + (f" ({DRAW_UNSAID_ASKS})" if unsaid else "")      # session 23093
+            + "".join(f" (Its CO2 is not given: {x['grid']} holds an hourly CO2 rate in {x['hours_rate']:,} of the {x['hours_period']:,} hours.)"
+                      for x in (_co2_out or []))      # session 23101
             + "".join(f" ({x['grid']} was named and is left out: it holds {what} in under 95 percent of the hours.)" for x in left)
             + "".join(f" ({g} was named and is left out: no marginal rate is held for it.)" for g in no_marginal))
     priced = [t for t in TABLES if t not in (CI_TABLE, rm.TABLE)]
@@ -443,7 +474,8 @@ def compute(in_dir=None, question=None):
                 and (t != "iso_hub_prices_history" or set(held) - {"ERCOT"}))]
     return rows, {"tables": [table_line(t, in_dir) for t in used], "asks": asks, "words": words, "first": joint[0], "last": joint[-1],
                   "hours_period": total, "left": left, "no_marginal": no_marginal, "stated": stated, "asked": asked, "what": what,
-                  "window": window, "by_month": by_month, "clock": _clocks_said(list(held)) if window else ""}
+                  "window": window, "by_month": by_month, "clock": _clocks_said(list(held)) if window else "", "draw_unsaid": unsaid,
+                  "co2_out": list(_co2_out or [])}
 
 
 MEASURES = ("price", "co2", "co2_marginal")
@@ -533,6 +565,9 @@ def card(rows, meta, n):
         over = (f"over the {'same ' if len(kept) > 1 else ''}{fmt(n['hours'], 0)} hours {'every grid compared' if len(kept) > 1 else 'it'} holds "
                 f"({fmt(share, 1)}% of the period's {fmt(meta['hours_period'], 0)})") if limited else f"over the period's {fmt(n['hours'], 0)} hours"
         load = f"A flat {fmt(mw, 0)} MW load"
+        if meta.get("draw_unsaid"):      # session 23093: said in the first sentence, before any figure, with how to ask for another draw
+            load = (f"The question does not say when the data center draws its power, so it is read as flat, the same {fmt(mw, 0)} MW in every "
+                    f"hour ({DRAW_ANOTHER}). A flat {fmt(mw, 0)} MW load")
     avg = " at the average rate" if has_m else ""
 
     def of(g, per=False):
@@ -549,6 +584,13 @@ def card(rows, meta, n):
                         + (f" (asked for dollars alone it is compared: {fmt(x['hours_price'], 0)} of those hours hold its price)"
                            if has_usd and has_t and (x.get("hours_price") or 0) >= FLOOR * x["hours_period"] else "") for x in meta["left"])
     out_first += "".join(f". {g} was named and is left out: no marginal rate is held for it" for g in meta.get("no_marginal", []))
+    # session 23101: the CO2 asked and not held, said in the first sentence with its counts
+    co2_out = meta.get("co2_out", [])
+    if co2_out:
+        out_first += (f". Its CO2 is not given: {co2_out[0]['grid']}'s hourly CO2 rate is held in {fmt(co2_out[0]['hours_rate'], 0)} of the "
+                      f"period's {fmt(co2_out[0]['hours_period'], 0)} hours"
+                      + "".join(f", {x['grid']}'s in {fmt(x['hours_rate'], 0)}" for x in co2_out[1:])
+                      + ", under the 95 percent this answer needs, and no missing hour is filled")
     head = f"{load} {meta['words']}" + (", at day-ahead prices" if has_usd else "")
     whole = "; ".join(f"{g} {of(g)}" for g in kept) + f", {over}"
     first = "price" if has_usd else "co2" if has_t else "co2_marginal"
@@ -601,6 +643,9 @@ def card(rows, meta, n):
                 "period's days and months are on that standard clock too, and the share of hours held is of the window's own hours. ")
     else:
         why += f"A flat load takes {fmt(mw, 0)} MW in every hour: {fmt(n['mwh'], 0)} MWh over those hours. "
+        if meta.get("draw_unsaid"):      # session 23093
+            why += ("The question names a data center and not when it draws its power, so the ERW reads it as flat; a data center that draws "
+                    "more in some hours than others pays and carries what its own hours do, which a window of clock hours asks for. ")
     why += f"Per MWh, {per_words}: " + "; ".join(f"{g} {of(g, True)}" for g in kept) + ". "
     if len(kept) > 1 and has_usd:
         why += f"The lowest cost was on {n['lowest_cost_grid']} and the highest on {n['highest_cost_grid']}, USD {fmt(n['usd_apart'] / 1e6, 2)} million apart. "
@@ -619,6 +664,10 @@ def card(rows, meta, n):
                 f"{fmt(x['hours_period'], 0)} hours, under 95 percent. ")
     for g in meta.get("no_marginal", []):
         why += f"{g} was named and is not in it: {rm.not_held(g)}. "
+    for x in meta.get("co2_out", []):      # session 23101
+        why += (f"The CO2 was asked and is not given: {x['grid']}'s hourly CO2 rate (EIA-930, carbon_intensity_hourly) is held in "
+                f"{fmt(x['hours_rate'], 0)} of the period's {fmt(x['hours_period'], 0)} hours. The tons over the hours held would leave out the "
+                "others, and the year's mean rate set on the hours that lack one would be a figure the ERW does not hold, so neither is given. ")
     lacking = sorted({r["month"] for r in rows if r["measure"] == first and int(r["hours"]) < 0.99 * int(r["hours_in_month"])})
     if lacking and not by_month:      # by month they are named above, with their counts
         why += "Months with under 99 percent of their hours in the comparison: " + ", ".join(lacking) + ". "
@@ -787,3 +836,221 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23127, the thirteenth thirty's of01, a data center developer's "A 50 MW campus at SP15 drawing the same power every hour
+# of 2024: what was its day-ahead energy bill, and its tons of CO2 at CAISO's average rate?", given no answer: "campus" was not a load word
+# and SP15 did not name CAISO). "Campus" and "facility" are load words; SP15 or NP15 names CAISO, and one of the two named alone is the price
+# read (in place of the plain mean of both), said in the first sentence and in the method. The CO2 rate stays CAISO's balancing authority's
+MATCH = [MATCH[0], tuple(MATCH[1]) + (" campus", " campuses", " facility", " facilities")] + list(MATCH[2:])
+NAMED = dict(NAMED, CAISO=tuple(NAMED["CAISO"]) + ("sp15", "np15"))
+_CAISO_HUBS_127 = {"sp15": ("caiso_dam", "TH_SP15_GEN-APND"), "np15": ("caiso_dam", "TH_NP15_GEN-APND")}
+_compute_127 = compute
+_card_127 = card
+
+
+def compute(in_dir=None, question=None, _co2_out=None):      # noqa: F811
+    w = _words(question)
+    named = [h for h in _CAISO_HUBS_127 if f" {h} " in w]
+    if len(named) != 1:
+        return _compute_127(in_dir, question, _co2_out) if _co2_out is not None else _compute_127(in_dir, question)
+    keep = HUBS["CAISO"]
+    HUBS["CAISO"] = [_CAISO_HUBS_127[named[0]]]
+    try:
+        rows, meta = _compute_127(in_dir, question, _co2_out) if _co2_out is not None else _compute_127(in_dir, question)
+    finally:
+        HUBS["CAISO"] = keep
+    meta["caiso_hub"] = named[0].upper()
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_127(rows, meta, n)
+    h = meta.get("caiso_hub")
+    if not h:
+        return out
+    out["subtitle"] = re.sub(r"\bCAISO (USD|\d)", rf"CAISO at its {h} hub \1", out["subtitle"], count=1)
+    out["why"] = out["why"].replace("the plain mean of CAISO's SP15 and NP15", f"CAISO's {h} hub alone, the hub the question names")
+    return out
+
+
+# chain 910 (session 23147, the fourteenth thirty's pb04, a buyer's "For a flat 100 MW load at ERCOT's North hub through 2025, how far apart
+# were its day-ahead and real-time energy bills in dollars, and how many tons of CO2 did it carry at the grid's average rate?", refused for
+# asking real time). Two mends, for ERCOT alone. One of ERCOT's hubs named (North, Houston, South, West, or the hub average) is the price read,
+# as SP15 or NP15 is for CAISO (session 23127): the hub average was read for "ERCOT's North hub" and the card did not say so. And real time
+# asked for ERCOT is read beside day-ahead: the same hours the day-ahead answer counts are priced at the hub's real-time 15-minute
+# intervals, each hour the mean of its four (what a flat load pays for the hour's MWh), and every one of those hours must hold its four
+# intervals, or the count is said. The real-time bill and the day-ahead bill are set one against the other. Real time is not read for CAISO
+# or SPP here, in a daily window, or by month: those stay refused by name
+_ERCOT_HUBS_147 = {"HB_NORTH": ("north hub", "North hub"), "HB_HOUSTON": ("houston hub", "Houston hub"), "HB_SOUTH": ("south hub", "South hub"),
+                   "HB_WEST": ("west hub", "West hub"), "HB_HUBAVG": ("hub average", "hub average")}
+_RT_147 = re.compile(r"\b(?:real[- ]?time|realtime|rtm)\b", re.IGNORECASE)
+_compute_147 = compute
+_numbers_147 = numbers
+_card_147 = card
+
+
+def _ercot_hub_147(question):
+    if _grids(question) != ["ERCOT"]:
+        return None
+    ql = (question or "").lower()
+    named = [h for h, (w, _) in _ERCOT_HUBS_147.items() if re.search(rf"\b{w}\b", ql)]
+    if len(named) > 1:
+        raise NoData("the question names more than one of ERCOT's hubs; this answer prices a load at one")
+    return named[0] if named else None
+
+
+def compute(in_dir=None, question=None, _co2_out=None):      # noqa: F811
+    hub = _ercot_hub_147(question)
+    rt = _RT_147.search(question or "") is not None and _grids(question) == ["ERCOT"]
+    if hub is None and not rt:
+        return _compute_147(in_dir, question, _co2_out) if _co2_out is not None else _compute_147(in_dir, question)
+    node = hub or "HB_HUBAVG"
+    # session 23172 (the fifteenth thirty's qf01, "A 75 MW load in ERCOT drawing only from 8 p.m. to 6 a.m. Central through 2025: what did its
+    # real-time energy cost at the North hub, and its tons of CO2 at the grid's average rate?"): real time in a daily window is read, over the
+    # window's own hours the day-ahead answer counts (on Central standard time, as that answer names them), each priced at the mean of its
+    # four real-time intervals. By month stays refused by name
+    if rt and BY_MONTH.search(_words(question)):
+        raise NoData("the question asks for real-time prices by month; this answer prices the months at the day-ahead hourly prices only, and "
+                     "reads real time beside day-ahead over the period as a whole")
+    q2 = _RT_147.sub(" ", question) if rt else question
+    keep = HUBS["ERCOT"]
+    HUBS["ERCOT"] = [("ercot_dam", node)]
+    win = None
+    try:
+        rows, meta = _compute_147(in_dir, q2, _co2_out) if _co2_out is not None else _compute_147(in_dir, q2)
+        if rt:
+            if meta.get("by_month"):
+                raise NoData("the question asks for real-time prices by month; this answer reads real time beside day-ahead over the period as a whole")
+            if "price" not in meta["asked"]:
+                raise NoData("the question asks for real time and for no dollars; this answer sets a real-time bill beside the day-ahead one")
+            win = meta.get("window")
+            # session 23172: a window's hours are named on the grid's standard time (SLOT); the tables' hours are UTC
+            shift = pd.Timedelta(hours=-CLOCK["ERCOT"][0]) if win else pd.Timedelta(0)
+            a = _naive_172(meta["first"]) + shift
+            b = _naive_172(meta["last"]) + shift + pd.Timedelta(hours=1)
+            price, _r, _c = _prices("ERCOT", in_dir, a, b, win["hours"] if win else None)
+            if win:
+                price = _in_window(price, "ERCOT", win["hours"])
+            own = price.index
+            if "co2" in meta["asked"] and not meta.get("co2_out"):
+                rate, _cr = _rates("ERCOT", in_dir, a, b)
+                if win:
+                    rate = _in_window(rate, "ERCOT", win["hours"])
+                own = own.intersection(rate.index)
+    finally:
+        HUBS["ERCOT"] = keep
+    meta["ercot_hub"] = node
+    if not rt:
+        return rows, meta
+    z = "%Y-%m-%dT%H:%M:%SZ"
+    lo, hi = a.strftime(z), b.strftime(z)
+    d = read_table("ercot_all_hub_prices_history", in_dir, usecols=["ts_utc", "value", "market", "node", "retrieved_at"],
+                   keep=lambda c: (c["market"] == "ercot_rtm") & (c["node"] == node) & (c["ts_utc"] >= lo) & (c["ts_utc"] < hi))
+    d["value"] = d["value"].astype(float)
+    d["hour"] = d["ts_utc"].str[:13] + ":00:00Z"
+    g = d.groupby("hour")["value"].agg(["count", "sum"])
+    hours = sorted(own)
+    # session 23172: each hour counted, as the real-time table names it (UTC); a window's hours are on Central standard time
+    utc = {h: ((pd.Timestamp(h) + shift).strftime("%Y-%m-%dT%H:00:00Z") if win else h) for h in hours}
+    short = [h for h in hours if utc[h] not in g.index or g.loc[utc[h], "count"] != 4]
+    figured = sum(int(r["hours"]) for r in rows if r["measure"] == "price")
+    if len(hours) != figured:
+        raise NoData(f"the day-ahead hours read again ({len(hours):,}) are not the {figured:,} the answer counts; real time is not set beside them")
+    if short:
+        raise NoData(f"{len(short):,} of the {len(hours):,} hours the day-ahead answer counts lack one of their four real-time 15-minute intervals "
+                     f"at {_ERCOT_HUBS_147[node][1]}; this answer sets real time beside day-ahead over the same hours only, and fills none")
+    months = {}
+    for h in hours:
+        months.setdefault(h[:7], []).append(h)
+    mw = rows[0]["mw"]
+    read = d["retrieved_at"].max()
+    for m, hs in sorted(months.items()):
+        base = next(r for r in rows if r["measure"] == "price" and r["month"] == m)
+        rows.append({"grid": "ERCOT", "measure": "price_rt", "month": m, "mw": mw, "hours": len(hs), "hours_in_month": base["hours_in_month"],
+                     "sum": round(float(sum(g.loc[utc[h], "sum"] / 4 for h in hs)), 4),
+                     "unit": "USD per MWh summed over the hours, each hour the mean of its four real-time 15-minute prices",
+                     "table": "ercot_all_hub_prices_history", "tables": f"ercot_all_hub_prices_history {node} {4 * len(hs)} real-time intervals",
+                     "read": read})
+    meta["rt"] = True
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_147([r for r in rows if r["measure"] != "price_rt"])
+    rt = [r for r in rows if r["measure"] == "price_rt"]
+    if rt:
+        s = sum(float(r["sum"]) for r in rt)
+        h = sum(int(r["hours"]) for r in rt)
+        out["ercot_usd_rt"] = round(out["mw"] * s, 2)
+        out["ercot_usd_mwh_rt"] = round(s / h, 4)
+        out["usd_rt_less_dam"] = round(out["ercot_usd_rt"] - out["ercot_usd"], 2)
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_147([r for r in rows if r["measure"] != "price_rt"], meta, n)
+    node = meta.get("ercot_hub")
+    if not node:
+        return out
+    name = _ERCOT_HUBS_147[node][1]
+    if node != "HB_HUBAVG":
+        out["subtitle"] = re.sub(r"\bERCOT (USD|\d)", rf"ERCOT at its {name} \1", out["subtitle"], count=1)
+        out["why"] = out["why"].replace("(ERCOT's hub average;", f"(ERCOT's {name} ({node}) alone, the hub the question names;", 1)
+    if meta.get("rt"):
+        d = n["usd_rt_less_dam"]
+        way = "more" if d > 0 else "less" if d < 0 else "the same"
+        out["subtitle"] += (f". At real-time prices over the same hours it paid USD {fmt(n['ercot_usd_rt'] / 1e6, 1)} million, USD "
+                            f"{fmt(abs(d) / 1e6, 2)} million {way} than day-ahead (USD {fmt(n['ercot_usd_mwh_rt'], 2)} per MWh against "
+                            f"{fmt(n['ercot_usd_mwh'], 2)})")
+        out["why"] += (f" Real time: each of the same hours is priced at the mean of its four real-time 15-minute settlement point prices at "
+                       f"ERCOT's {name} ({node}, ercot_all_hub_prices_history), what a load drawing the same MW through the hour pays for its MWh; "
+                       "every hour counted holds its four intervals.")
+    return out
+
+
+PY = PY + '''r = pd.read_csv(path, skiprows=skip)      # session 23147: real time over the same hours
+r = r[r["measure"] == "price_rt"]
+if len(r):
+    s = r["sum"].astype(float).sum()
+    print("ercot_usd_rt=%.2f" % (mw * s))
+    print("ercot_usd_mwh_rt=%.4f" % (s / r["hours"].astype(int).sum()))
+    print("usd_rt_less_dam=%.2f" % (mw * s - usd["ERCOT"]))
+'''
+
+
+def _naive_172(t):
+    """Session 23172: an hour the day-ahead answer names, UTC ("...Z") or a window's standard-time hour (SLOT), as a timestamp with no zone."""
+    t = pd.Timestamp(t)
+    return t.tz_convert(None) if t.tzinfo is not None else t
+
+
+# session 23172 (the fifteenth thirty's qf01, "A 75 MW load in ERCOT drawing only from 8 p.m. to 6 a.m. Central through 2025 ...", taken by no
+# answer): a load "drawing only" in a window says it runs part of the time, as "ran only" does. With two clock hours beside it the window is
+# read; with none compute refuses by name, as for the other words of ONLY_WORDS
+DRAW_ONLY_172 = (" drawing only ", " draws only ", " drew only ", " draw only ", " only drawing ", " only draws ", " only drew ", " only draw ",
+                 " drawing power only ", " draws power only ", " drew power only ")
+ONLY_WORDS = ONLY_WORDS + DRAW_ONLY_172
+MATCH[0] = tuple(MATCH[0]) + DRAW_ONLY_172
+
+
+# chain 910 (session 23186, the sixteenth thirty's rb04, "Running around the clock at ERCOT's Houston hub over the first half of 2025, what did
+# a 60 MW load pay at real-time prices, and how many tons of CO2 came with it?", refused for naming Houston). Two mends. Houston is a place
+# this answer reads since session 23147 (one of ERCOT's hubs named is the price read), so the engine no longer refuses the word. And the
+# first or the second half of a year named is a period: January to June, or July to December, on the UTC hours as a year is read, answered
+# only once it is over; every other part of a year stays refused (a quarter, a season, a month alone)
+PLACES = PLACES | {"houston"}
+HALF_186 = re.compile(r"\b(first|second|1st|2nd|latter) half of (?:the year )?((?:19|20)\d\d)\b", re.IGNORECASE)
+_period_186 = _period
+
+
+def _period(question, in_dir, grids, asked):      # noqa: F811
+    m = HALF_186.search(question or "")
+    if not m:
+        return _period_186(question, in_dir, grids, asked)
+    year, first = int(m.group(2)), m.group(1).lower() in ("first", "1st")
+    a = pd.Timestamp(f"{year}-{'01' if first else '07'}-01", tz="UTC")
+    b = a + pd.DateOffset(months=6)
+    if b > pd.Timestamp.now(tz="UTC"):
+        raise NoData(f"the {'first' if first else 'second'} half of {year} is not over; this answer reads a half of a year once it is over")
+    return a, b, f"in the {'first' if first else 'second'} half of {year}"

@@ -1,0 +1,133 @@
+{
+ "id": "ie_run",
+ "kind": "run",
+ "title": "The share of Ireland's electricity used by data centres, each year from 2020 to 2024",
+ "titleLines": 3,
+ "source": "Source: Eurostat (isoc_env_ict_nrg; nrg_cb_e) via ERW (eurostat_data_centre_electricity_annual, eurostat_electricity_consumption_annual). Data centres' electricity over the country's final consumption of electricity.",
+ "x": [
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2020"
+  },
+  {
+   "i": 1,
+   "label": "2021"
+  },
+  {
+   "i": 2,
+   "label": "2022"
+  },
+  {
+   "i": 3,
+   "label": "2023"
+  },
+  {
+   "i": 4,
+   "label": "2024"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 25,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20%"
+  }
+ ],
+ "series": [
+  {
+   "name": "",
+   "tone": "cardinal",
+   "values": [
+    10.525,
+    13.355,
+    17.336,
+    20.024,
+    21.171
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "%",
+  "series": 0,
+  "words": "of Ireland's electricity,\nused by data centres, in"
+ },
+ "endWords": [
+  "2024: 83% as much as all",
+  "of Ireland's homes together"
+ ],
+ "endAt": {
+  "px": 0.97,
+  "py": 0.75
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q356",
+  "share_pct": {
+   "2020": 10.5254,
+   "2021": 13.3552,
+   "2022": 17.3357,
+   "2023": 20.0236,
+   "2024": 21.1714
+  },
+  "vs_homes_pct": {
+   "2020": 34.8618,
+   "2021": 45.872,
+   "2022": 64.2227,
+   "2023": 78.1859,
+   "2024": 83.2517
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
+ },
+ "frames": 300,
+ "notes": [
+  {
+   "i": 0,
+   "text": [
+    "2020: 10.5%"
+   ],
+   "dx": 10,
+   "dy": -150,
+   "anchor": "left",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 2,
+   "text": [
+    "2022: 17.3%"
+   ],
+   "dx": 0,
+   "dy": -100,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  }
+ ]
+}

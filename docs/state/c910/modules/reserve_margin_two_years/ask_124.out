@@ -1,0 +1,35 @@
+====================================================================================================
+ob04 | In ERCOT's capacity reports, how did the planning reserve margin for summer 2025 compare with the one shown for summer 2024?
+log: research: ercot_reserve_margin picked (its words: reserve margin, ercot) || research: ercot_reserve_margin not answered (the latest of ERCOT's Capacity, Demand and Reserves reports the warehouse holds, posted 19 December 2025, covers summer 2026 to 2030; summer 2024 and 2025 are not in it, and no earlier report is held)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the latest of ERCOT's Capacity, Demand and Reserves reports the warehouse holds, posted 19 December 2025, covers summer 2026 to 2030; summer 2024 and 2025 are not in it, and no earlier report is held.
+seconds: 0.1
+====================================================================================================
+held | In ERCOT's capacity report, how did the planning reserve margin for summer 2027 compare with summer 2026?
+log: research: ercot_reserve_margin picked (its words: reserve margin, ercot) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_reserve_margin | answers: What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report held give for summer 2027, against summer 2026?
+sentence: ERCOT's Capacity, Demand and Reserves report posted 19 December 2025, the latest the warehouse holds, gives summer 2027 a planning reserve margin of 11.4% at the peak load hour, against 18.3% for summer 2026: 6.9 percentage points lower; at the peak net load hour, 10.5% against 20.9%
+why: ERCOT's report (CapacityDemandandReservesReport_December2025.xlsx), its Seasonal Summary as the warehouse holds it: the reserve margin is ERCOT's, total capacity less firm peak load, over firm peak load (recomputed from the two rows: 18.3% for summer 2026). The margins of later years are ERCOT's projections in that report, as it prints them; a later report may give others. The peak net load hour is the hour of the highest load less wind and solar.
+numbers: {"seasons": 2, "first_season": "2026-06-01", "first_margin_pct": 18.2887, "first_firm_load_mw": 88639.057, "first_capacity_mw": 104849.985, "last_season": "2027-06-01", "last_margin_pct": 11.4284, "recomputed_first_margin_pct": 18.288696, "first_net_margin_pct": 20.933, "last_net_margin_pct": 10.5148, "margin_change_pp": -6.8603}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_cdr_reserve_margins", "publisher": "ERCOT", "license": "public", "read": "2026-10-23"}
+seconds: 0.5
+====================================================================================================
+one | What reserve margin does ERCOT's capacity report give for summer 2027?
+log: research: ercot_reserve_margin picked (its words: reserve margin, ercot) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_reserve_margin | answers: What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report held give for summer, 2027?
+sentence: ERCOT's Capacity, Demand and Reserves report posted 19 December 2025, the latest the warehouse holds, gives a planning reserve margin of 11.4% for summer 2027 at the peak load hour (109,350 MW counted against a firm peak load of 98,135 MW); at the peak net load hour, 10.5%
+why: ERCOT's report (CapacityDemandandReservesReport_December2025.xlsx), its Seasonal Summary as the warehouse holds it: the reserve margin is ERCOT's, total capacity less firm peak load, over firm peak load (recomputed from the two rows: 11.4% for summer 2027). The margins of later years are ERCOT's projections in that report, as it prints them; a later report may give others. The peak net load hour is the hour of the highest load less wind and solar.
+numbers: {"seasons": 1, "first_season": "2027-06-01", "first_margin_pct": 11.4284, "first_firm_load_mw": 98134.645, "first_capacity_mw": 109349.848, "last_season": "2027-06-01", "last_margin_pct": 11.4284, "recomputed_first_margin_pct": 11.428383, "first_net_margin_pct": 10.5148, "last_net_margin_pct": 10.5148}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_cdr_reserve_margins", "publisher": "ERCOT", "license": "public", "read": "2026-10-23"}
+seconds: 0.5
+====================================================================================================
+nf04 | How many MW of firm resources did ERCOT's latest capacity report count against its summer 2026 peak forecast?
+log: research: ercot_reserve_margin picked (its words: reserve margin, ercot) || research: the Python file printed 3 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_reserve_margin | answers: What planning reserve margin does ERCOT's latest Capacity, Demand and Reserves report held give for summer, 2026?
+sentence: ERCOT's Capacity, Demand and Reserves report posted 19 December 2025, the latest the warehouse holds, counts 104,850 MW of capacity for summer 2026 at the peak load hour against a firm peak load of 88,639 MW, a planning reserve margin of 18.3%; the report counts no firm resources apart: its total holds wind, solar and storage at the MW it credits them at that hour
+why: ERCOT's report (CapacityDemandandReservesReport_December2025.xlsx), its Seasonal Summary as the warehouse holds it: the reserve margin is ERCOT's, total capacity less firm peak load, over firm peak load (recomputed from the two rows: 18.3% for summer 2026). The margins of later years are ERCOT's projections in that report, as it prints them; a later report may give others. The peak net load hour is the hour of the highest load less wind and solar.
+numbers: {"seasons": 1, "first_season": "2026-06-01", "first_margin_pct": 18.2887, "first_firm_load_mw": 88639.057, "first_capacity_mw": 104849.985, "last_season": "2026-06-01", "last_margin_pct": 18.2887, "recomputed_first_margin_pct": 18.288696, "first_net_margin_pct": 20.933, "last_net_margin_pct": 20.933}
+python all matched: True | 3 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_cdr_reserve_margins", "publisher": "ERCOT", "license": "public", "read": "2026-10-23"}
+seconds: 0.5

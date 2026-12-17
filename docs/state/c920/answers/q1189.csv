@@ -1,0 +1,45 @@
+# Chain 920, q1189: How many American homes bought their electricity from a company other than their utility in 2025, and did that number grow or fall since 2020?
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
+# Careful: EIA-861's delivery-only companies: Texas's transmission and distribution companies in ERCOT's competitive area, whose homes buy their electricity from retail providers; homes counted by the company that delivers. Homes buying from another company in other states are not in this table.
+# eia861_delivery_only: Retrieved: 20261023T023345Z (UTC) by warehouse/connectors/eia861_delivery.py (the zips as saved by earlier runs)
+# eia861_delivery_only: Source: eia:eia861:delivery_companies U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Delivery_Companies_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_delivery_only: File holds 546 rows, one snapshot; the previous file held 546 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861_delivery_only,eia861:3278:TX:C:ERCO,residential_customers,2020-01-01T00:00:00Z,742738.0,homes the delivery company serves (they buy from retail providers),AEP Texas Central Company 2020
+eia861_delivery_only,eia861:8901:TX:C:ERCO,residential_customers,2020-01-01T00:00:00Z,2277414.0,homes the delivery company serves (they buy from retail providers),CenterPoint Energy 2020
+eia861_delivery_only,eia861:13830:TX:C:ERCO,residential_customers,2020-01-01T00:00:00Z,919.0,homes the delivery company serves (they buy from retail providers),Nueces Electric Cooperative 2020
+eia861_delivery_only,eia861:20404:TX:C:ERCO,residential_customers,2020-01-01T00:00:00Z,153171.0,homes the delivery company serves (they buy from retail providers),AEP Texas North Company 2020
+eia861_delivery_only,eia861:40051:TX:C:ERCO,residential_customers,2020-01-01T00:00:00Z,215649.0,homes the delivery company serves (they buy from retail providers),Texas-New Mexico Power Co 2020
+eia861_delivery_only,eia861:44372:TX:C:ERCO,residential_customers,2020-01-01T00:00:00Z,3220740.0,homes the delivery company serves (they buy from retail providers),Oncor Electric Delivery Company LLC 2020
+eia861_delivery_only,eia861:3278:TX:C:ERCO,residential_customers,2021-01-01T00:00:00Z,752031.0,homes the delivery company serves (they buy from retail providers),AEP Texas Central Company 2021
+eia861_delivery_only,eia861:8901:TX:C:ERCO,residential_customers,2021-01-01T00:00:00Z,2334695.0,homes the delivery company serves (they buy from retail providers),CenterPoint Energy 2021
+eia861_delivery_only,eia861:13830:TX:C:ERCO,residential_customers,2021-01-01T00:00:00Z,716.0,homes the delivery company serves (they buy from retail providers),Nueces Electric Cooperative 2021
+eia861_delivery_only,eia861:20404:TX:C:ERCO,residential_customers,2021-01-01T00:00:00Z,154201.0,homes the delivery company serves (they buy from retail providers),AEP Texas North Company 2021
+eia861_delivery_only,eia861:40051:TX:C:ERCO,residential_customers,2021-01-01T00:00:00Z,220092.0,homes the delivery company serves (they buy from retail providers),Texas-New Mexico Power Co 2021
+eia861_delivery_only,eia861:44372:TX:C:ERCO,residential_customers,2021-01-01T00:00:00Z,3284921.0,homes the delivery company serves (they buy from retail providers),Oncor Electric Delivery Company LLC 2021
+eia861_delivery_only,eia861:3278:TX:C:ERCO,residential_customers,2022-01-01T00:00:00Z,760716.0,homes the delivery company serves (they buy from retail providers),AEP Texas Central Company 2022
+eia861_delivery_only,eia861:8901:TX:C:ERCO,residential_customers,2022-01-01T00:00:00Z,2383284.0,homes the delivery company serves (they buy from retail providers),CenterPoint Energy 2022
+eia861_delivery_only,eia861:13830:TX:C:ERCO,residential_customers,2022-01-01T00:00:00Z,518.0,homes the delivery company serves (they buy from retail providers),Nueces Electric Cooperative 2022
+eia861_delivery_only,eia861:20404:TX:C:ERCO,residential_customers,2022-01-01T00:00:00Z,154855.0,homes the delivery company serves (they buy from retail providers),AEP Texas North Company 2022
+eia861_delivery_only,eia861:40051:TX:C:ERCO,residential_customers,2022-01-01T00:00:00Z,224371.0,homes the delivery company serves (they buy from retail providers),Texas-New Mexico Power Co 2022
+eia861_delivery_only,eia861:44372:TX:C:ERCO,residential_customers,2022-01-01T00:00:00Z,3341766.0,homes the delivery company serves (they buy from retail providers),Oncor Electric Delivery Company LLC 2022
+eia861_delivery_only,eia861:3278:TX:C:ERCO,residential_customers,2023-01-01T00:00:00Z,773896.0,homes the delivery company serves (they buy from retail providers),AEP Texas Central Company 2023
+eia861_delivery_only,eia861:8901:TX:C:ERCO,residential_customers,2023-01-01T00:00:00Z,2430804.0,homes the delivery company serves (they buy from retail providers),CenterPoint Energy 2023
+eia861_delivery_only,eia861:13830:TX:C:ERCO,residential_customers,2023-01-01T00:00:00Z,0.0,homes the delivery company serves (they buy from retail providers),Nueces Electric Cooperative 2023
+eia861_delivery_only,eia861:20404:TX:C:ERCO,residential_customers,2023-01-01T00:00:00Z,155986.0,homes the delivery company serves (they buy from retail providers),AEP Texas North Company 2023
+eia861_delivery_only,eia861:40051:TX:C:ERCO,residential_customers,2023-01-01T00:00:00Z,228313.0,homes the delivery company serves (they buy from retail providers),Texas-New Mexico Power Co 2023
+eia861_delivery_only,eia861:44372:TX:C:ERCO,residential_customers,2023-01-01T00:00:00Z,3407874.0,homes the delivery company serves (they buy from retail providers),Oncor Electric Delivery Company LLC 2023
+eia861_delivery_only,eia861:3278:TX:C:ERCO,residential_customers,2024-01-01T00:00:00Z,784148.0,homes the delivery company serves (they buy from retail providers),AEP Texas Central Company 2024
+eia861_delivery_only,eia861:8901:TX:C:ERCO,residential_customers,2024-01-01T00:00:00Z,2485470.0,homes the delivery company serves (they buy from retail providers),CenterPoint Energy 2024
+eia861_delivery_only,eia861:11292:TX:C:ERCO,residential_customers,2024-01-01T00:00:00Z,90455.0,homes the delivery company serves (they buy from retail providers),City of Lubbock - (TX) 2024
+eia861_delivery_only,eia861:13830:TX:C:ERCO,residential_customers,2024-01-01T00:00:00Z,0.0,homes the delivery company serves (they buy from retail providers),Nueces Electric Cooperative 2024
+eia861_delivery_only,eia861:20404:TX:C:ERCO,residential_customers,2024-01-01T00:00:00Z,157455.0,homes the delivery company serves (they buy from retail providers),AEP Texas North Company 2024
+eia861_delivery_only,eia861:40051:TX:C:ERCO,residential_customers,2024-01-01T00:00:00Z,233056.0,homes the delivery company serves (they buy from retail providers),Texas-New Mexico Power Co 2024
+eia861_delivery_only,eia861:44372:TX:C:ERCO,residential_customers,2024-01-01T00:00:00Z,3477215.0,homes the delivery company serves (they buy from retail providers),Oncor Electric Delivery Company LLC 2024
+eia861_delivery_only,eia861:3278:TX:C:ERCO,residential_customers,2025-01-01T00:00:00Z,793896.0,homes the delivery company serves (they buy from retail providers),AEP Texas Central Company 2025
+eia861_delivery_only,eia861:8901:TX:C:ERCO,residential_customers,2025-01-01T00:00:00Z,2529039.0,homes the delivery company serves (they buy from retail providers),CenterPoint Energy 2025
+eia861_delivery_only,eia861:11292:TX:C:ERCO,residential_customers,2025-01-01T00:00:00Z,94738.0,homes the delivery company serves (they buy from retail providers),City of Lubbock - (TX) 2025
+eia861_delivery_only,eia861:13830:TX:C:ERCO,residential_customers,2025-01-01T00:00:00Z,0.0,homes the delivery company serves (they buy from retail providers),Nueces Electric Cooperative 2025
+eia861_delivery_only,eia861:20404:TX:C:ERCO,residential_customers,2025-01-01T00:00:00Z,158488.0,homes the delivery company serves (they buy from retail providers),AEP Texas North Company 2025
+eia861_delivery_only,eia861:40051:TX:C:ERCO,residential_customers,2025-01-01T00:00:00Z,237930.0,homes the delivery company serves (they buy from retail providers),Texas-New Mexico Power Co 2025
+eia861_delivery_only,eia861:44372:TX:C:ERCO,residential_customers,2025-01-01T00:00:00Z,3545814.0,homes the delivery company serves (they buy from retail providers),Oncor Electric Delivery Company LLC 2025

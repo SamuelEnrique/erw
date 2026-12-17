@@ -1,0 +1,11 @@
+# Chain 920, q838: How much did Texas's reserve price adder add to its real-time power price in 2026 so far, against the same span of 2025?
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:58:14Z
+# Careful: ERCOT's real-time price adders (NP6-792-ER), hourly means, USD/MWh. ERCOT replaced its ORDC adders with real-time co-optimisation on 5 December 2025: in 2025 the adder in the energy price is the online reserve adder (RTORPA) plus the reliability deployment adder (RTORDPA), to 4 December, and the new reliability deployment adder (RTRDPA) from 5 December; in 2026 RTRDPA alone. Each hour from 1 January to the last hour held (22:00 Central on 12 December), 2026 against the same span of 2025.
+# ercot_rtm_price_adders: Retrieved: 20261213T174918Z (UTC) by warehouse/connectors/ercot_rt_adders.py
+# ercot_rtm_price_adders: Source: ercot:NP6-792-ER ERCOT, Historical Real-Time ORDC and Reliability Deployment Price Adders and Reserves, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-792-ER
+# ercot_rtm_price_adders: File holds 604500 rows, 2014-06-01T06:00:00Z to 2026-12-13T04:00:00Z. This run wrote 16600 rows: 336 new, 16264 replacing earlier rows with the same (entity, variable, ts_utc); 587900 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+ercot_rtm_price_adders,ercot:system,price_adder_mean_ytd,2025-01-01T00:00:00Z,0.4601599301036395,mean,2025
+ercot_rtm_price_adders,ercot:system,price_adder_hours_above_zero_ytd,2025-01-01T00:00:00Z,1900.0,hours_above_zero,2025
+ercot_rtm_price_adders,ercot:system,price_adder_mean_ytd,2026-01-01T00:00:00Z,0.32174995180722893,mean,2026
+ercot_rtm_price_adders,ercot:system,price_adder_hours_above_zero_ytd,2026-01-01T00:00:00Z,1685.0,hours_above_zero,2026

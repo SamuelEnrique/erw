@@ -1,0 +1,19 @@
+# Chain 920, q647: How far off is California's next-day forecast of its solar power in winter, against summer?
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
+# Careful: CAISO's day-ahead solar forecast against actual solar output, hourly, by trading hub (SP15, NP15, ZP26), each hub-hour holding both and either above zero: the error is the sum of |forecast - actual| over the sum of actual. Winter is December to February, summer June to August, by the UTC month (a month's edge falls at night, when there is no sun). The table begins in June 2023, so summers 2024 to 2026 and winters 2023-24 to 2025-26. Rows: each season's sums, built from the table.
+# caiso_wind_solar_forecast: Retrieved: 20261215T174042Z (UTC) by warehouse/connectors/caiso_wind_solar_forecast.py
+# caiso_wind_solar_forecast: Source: caiso:SLD_REN_FCST California ISO, OASIS, Wind and Solar Forecast (SLD_REN_FCST), https://oasis.caiso.com/mrioasis/logon.do
+# caiso_wind_solar_forecast: File holds 359869 rows, 2023-06-01T07:00:00Z to 2026-12-15T06:00:00Z. This run wrote 2880 rows: 288 new, 2592 replacing earlier rows with the same (entity, variable, ts_utc); 356989 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+caiso_wind_solar_forecast,caiso:SP15+NP15+ZP26,solar_abs_error_mw_sum,2023-12-01T00:00:00Z,1005800.38402,ab_w2023,w2023
+caiso_wind_solar_forecast,caiso:SP15+NP15+ZP26,solar_actual_mw_sum,2023-12-01T00:00:00Z,6065000.72834,ac_w2023,w2023
+caiso_wind_solar_forecast,caiso:SP15+NP15+ZP26,solar_abs_error_mw_sum,2024-12-01T00:00:00Z,1278151.21343,ab_w2024,w2024
+caiso_wind_solar_forecast,caiso:SP15+NP15+ZP26,solar_actual_mw_sum,2024-12-01T00:00:00Z,7752759.71507,ac_w2024,w2024
+caiso_wind_solar_forecast,caiso:SP15+NP15+ZP26,solar_abs_error_mw_sum,2025-12-01T00:00:00Z,1070687.27019,ab_w2025,w2025
+caiso_wind_solar_forecast,caiso:SP15+NP15+ZP26,solar_actual_mw_sum,2025-12-01T00:00:00Z,7944425.34733,ac_w2025,w2025
+caiso_wind_solar_forecast,caiso:SP15+NP15+ZP26,solar_abs_error_mw_sum,2024-06-01T00:00:00Z,1144871.03181,ab_s2024,s2024
+caiso_wind_solar_forecast,caiso:SP15+NP15+ZP26,solar_actual_mw_sum,2024-06-01T00:00:00Z,14586580.359269999,ac_s2024,s2024
+caiso_wind_solar_forecast,caiso:SP15+NP15+ZP26,solar_abs_error_mw_sum,2025-06-01T00:00:00Z,1413317.47375,ab_s2025,s2025
+caiso_wind_solar_forecast,caiso:SP15+NP15+ZP26,solar_actual_mw_sum,2025-06-01T00:00:00Z,16541183.11735,ac_s2025,s2025
+caiso_wind_solar_forecast,caiso:SP15+NP15+ZP26,solar_abs_error_mw_sum,2026-06-01T00:00:00Z,1801895.61316,ab_s2026,s2026
+caiso_wind_solar_forecast,caiso:SP15+NP15+ZP26,solar_actual_mw_sum,2026-06-01T00:00:00Z,16998551.26964,ac_s2026,s2026

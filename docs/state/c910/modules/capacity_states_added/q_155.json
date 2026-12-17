@@ -1,0 +1,5 @@
+[{"key": "pc03", "question": "Which three states added the most wind capacity in 2025, and how many MW each?"},
+ {"key": "solar", "question": "Which five states added the most solar capacity in 2024?"},
+ {"key": "now", "question": "Which three states have the most wind generating capacity operating?"},
+ {"key": "y2026", "question": "Which three states added the most wind capacity in 2026?"},
+ {"key": "noyear", "question": "Which three states added the most wind capacity?"}]

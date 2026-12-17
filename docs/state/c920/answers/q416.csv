@@ -1,0 +1,15 @@
+# Chain 920, q416: Do the country's power and gas utilities make more in winter or in summer?
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
+# Careful: Federal Reserve G.17, industrial production of electric and gas utilities (index, 2017 = 100), September 2026 (the newest month) against September 2025. Refused in part: the index the table holds is seasonally adjusted, so winter against summer is not answered.
+# frb_utility_output_monthly: Retrieved: 20261023T053453Z (UTC) by warehouse/connectors/frb_utility_output.py
+# frb_utility_output_monthly: Source: frb:g17 Board of Governors of the Federal Reserve System, G.17 Industrial Production and Capacity Utilization, https://www.federalreserve.gov/releases/g17/
+# frb_utility_output_monthly: File holds 15365 rows, one snapshot; the previous file held 15365 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+frb_utility_output_monthly,frb_g17:G2211A2,production,2025-09-01T00:00:00Z,107.8237,utilities2025,"Electric and gas utilities NAICS=2211,2"
+frb_utility_output_monthly,frb_g17:G2211A2,production,2026-09-01T00:00:00Z,117.2504,utilities2026,"Electric and gas utilities NAICS=2211,2"
+frb_utility_output_monthly,frb_g17:B50001,production,2025-09-01T00:00:00Z,101.668,all_industry2025,Total index
+frb_utility_output_monthly,frb_g17:B50001,production,2026-09-01T00:00:00Z,103.9506,all_industry2026,Total index
+frb_utility_output_monthly,frb_g17:G2211,production,2025-09-01T00:00:00Z,107.1935,electric2025,"Electric power generation, transmission, and distribution NAICS=2211"
+frb_utility_output_monthly,frb_g17:G2211,production,2026-09-01T00:00:00Z,117.451,electric2026,"Electric power generation, transmission, and distribution NAICS=2211"
+frb_utility_output_monthly,frb_g17:G2212,production,2025-09-01T00:00:00Z,111.382,gas2025,Natural gas distribution NAICS=2212
+frb_utility_output_monthly,frb_g17:G2212,production,2026-09-01T00:00:00Z,114.8076,gas2026,Natural gas distribution NAICS=2212

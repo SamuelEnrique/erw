@@ -1,0 +1,35 @@
+# Chain 920, q1242: In which hour of the day did California turn away the most solar and wind power from January to October 2026, and how much against the same months of 2021?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
+# Careful: CAISO's curtailment reports: from 2026 the hourly MWh by reason (economic, self-schedule cut, operator instruction; local and system), summed over solar and wind, by the Pacific local hour each hour begins; the day totals for January to October of 2021 and 2026. Curtailed power is power the grid did not take, not power lost for good: much of it is economic, offered and not bought.
+# caiso_curtailment_intervals: Retrieved: 20261204T182855Z (UTC) by warehouse/connectors/caiso_curtailment_intervals.py
+# caiso_curtailment_intervals: Source: caiso:production_curtailments California ISO, Production and curtailments data (5-minute), https://www.caiso.com/library/production-curtailments-data; 0 workbooks
+# caiso_curtailment_intervals: Source: caiso:daily_renewable_report California ISO, Daily Renewable Report, https://www.caiso.com/library/daily-renewable-reports; 337 daily reports (0 not written)
+table,entity,variable,ts_utc,value,role,label
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T00:00:00Z,3277.809454,"solar and wind curtailed, every reason, January to October 2026, local hour 0:00 (MWh)",hour 00
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T01:00:00Z,2949.071589,"solar and wind curtailed, every reason, January to October 2026, local hour 1:00 (MWh)",hour 01
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T02:00:00Z,2276.146008,"solar and wind curtailed, every reason, January to October 2026, local hour 2:00 (MWh)",hour 02
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T03:00:00Z,1909.538827,"solar and wind curtailed, every reason, January to October 2026, local hour 3:00 (MWh)",hour 03
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T04:00:00Z,1866.417628,"solar and wind curtailed, every reason, January to October 2026, local hour 4:00 (MWh)",hour 04
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T05:00:00Z,2436.889691,"solar and wind curtailed, every reason, January to October 2026, local hour 5:00 (MWh)",hour 05
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T06:00:00Z,10370.784248,"solar and wind curtailed, every reason, January to October 2026, local hour 6:00 (MWh)",hour 06
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T07:00:00Z,140117.840507,"solar and wind curtailed, every reason, January to October 2026, local hour 7:00 (MWh)",hour 07
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T08:00:00Z,356042.039222,"solar and wind curtailed, every reason, January to October 2026, local hour 8:00 (MWh)",hour 08
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T09:00:00Z,470420.054491,"solar and wind curtailed, every reason, January to October 2026, local hour 9:00 (MWh)",hour 09
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T10:00:00Z,502375.589484,"solar and wind curtailed, every reason, January to October 2026, local hour 10:00 (MWh)",hour 10
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T11:00:00Z,529253.574696,"solar and wind curtailed, every reason, January to October 2026, local hour 11:00 (MWh)",hour 11
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T12:00:00Z,553880.146661,"solar and wind curtailed, every reason, January to October 2026, local hour 12:00 (MWh)",hour 12
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T13:00:00Z,582236.342953,"solar and wind curtailed, every reason, January to October 2026, local hour 13:00 (MWh)",hour 13
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T14:00:00Z,635265.874799,"solar and wind curtailed, every reason, January to October 2026, local hour 14:00 (MWh)",hour 14
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T15:00:00Z,641788.002632,"solar and wind curtailed, every reason, January to October 2026, local hour 15:00 (MWh)",hour 15
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T16:00:00Z,535007.181579,"solar and wind curtailed, every reason, January to October 2026, local hour 16:00 (MWh)",hour 16
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T17:00:00Z,270732.687124,"solar and wind curtailed, every reason, January to October 2026, local hour 17:00 (MWh)",hour 17
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T18:00:00Z,36326.314069,"solar and wind curtailed, every reason, January to October 2026, local hour 18:00 (MWh)",hour 18
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T19:00:00Z,5075.276645,"solar and wind curtailed, every reason, January to October 2026, local hour 19:00 (MWh)",hour 19
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T20:00:00Z,3811.260733,"solar and wind curtailed, every reason, January to October 2026, local hour 20:00 (MWh)",hour 20
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T21:00:00Z,4077.333374,"solar and wind curtailed, every reason, January to October 2026, local hour 21:00 (MWh)",hour 21
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T22:00:00Z,3336.165403,"solar and wind curtailed, every reason, January to October 2026, local hour 22:00 (MWh)",hour 22
+caiso_curtailment_intervals,caiso:ISO,curtailed_mwh_by_local_hour,2026-01-01T23:00:00Z,3037.073142,"solar and wind curtailed, every reason, January to October 2026, local hour 23:00 (MWh)",hour 23
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_day_mwh,2021-01-01T00:00:00Z,1324756.286,"solar curtailed, January to October 2021, the day totals summed (MWh)",solar 2021
+caiso_curtailment_intervals,caiso:ISO,curtailed_wind_day_mwh,2021-01-01T00:00:00Z,73314.786,"wind curtailed, January to October 2021, the day totals summed (MWh)",wind 2021
+caiso_curtailment_intervals,caiso:ISO,curtailed_solar_day_mwh,2026-01-01T00:00:00Z,4944662.941,"solar curtailed, January to October 2026, the day totals summed (MWh)",solar 2026
+caiso_curtailment_intervals,caiso:ISO,curtailed_wind_day_mwh,2026-01-01T00:00:00Z,353206.473,"wind curtailed, January to October 2026, the day totals summed (MWh)",wind 2026

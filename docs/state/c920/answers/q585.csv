@@ -1,0 +1,161 @@
+# Chain 920, q585: How many requests to export liquefied natural gas did the government approve in 2026, against earlier years?
+# Built by docs/state/c920/answers/build_af.py, 2026-12-16T11:06:53Z
+# Careful: Refused as asked: DOE's summary gives each application's status on one day (30 September 2026), not the day any part was approved, so approvals by year are not held. Held: the lower 48's long-term applications by the status of their part for countries without a free trade agreement (non-FTA), counted, and that part's quantity (Bcf/d) summed as printed; quantities of one project's applications may overlap.
+# doe_lng_export_applications: Retrieved: 20261023T184648Z (UTC) by warehouse/connectors/doe_lng_exports.py; the PDF retrieved 2026-10-23T18:41:41Z, last modified 2026-09-30T19:13:59Z
+# doe_lng_export_applications: Source: doe:lng_export_applications U.S. Department of Energy, Hydrocarbons and Geothermal Energy Office, Summary of LNG Export Applications of the Lower 48 States, https://www.energy.gov/fecm/articles/summary-lng-export-applications-lower-48-states
+# doe_lng_export_applications: File holds 135 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+doe_lng_export_applications,doe_lng:10-85-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.2,l48,"Sabine Pass Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:10-160-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.4,l48,"Freeport LNG Expansion, L.P. and FLNG Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:11-59-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.0,l48,"Lake Charles Exports, LLC"
+doe_lng_export_applications,doe_lng:11-71-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.04,l48,Carib Energy (USA) LLC
+doe_lng_export_applications,doe_lng:11-115-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.77,l48,"Cove Point LNG, LP (Formerly Dominion Energy Cove Point LNG, LP)"
+doe_lng_export_applications,doe_lng:11-127-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.08,l48,"Jordan Cove Energy Project, L.P."
+doe_lng_export_applications,doe_lng:11-145-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.7,l48,"Cameron LNG, LLC"
+doe_lng_export_applications,doe_lng:12-06-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.4,l48,"Freeport LNG Expansion, L.P. and FLNG Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:12-05-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.8,l48,"Gulf Coast LNG Export, LLC"
+doe_lng_export_applications,doe_lng:12-47-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.53,l48,"Gulf LNG Liquefaction Company, LLC"
+doe_lng_export_applications,doe_lng:12-48-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.25,l48,"LNG Development Company, LLC (d/b/a Oregon LNG)"
+doe_lng_export_applications,doe_lng:12-50-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,SB Power Solutions Inc.
+doe_lng_export_applications,doe_lng:12-54-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.36,l48,"Southern LNG Company, L.L.C."
+doe_lng_export_applications,doe_lng:12-61-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.38,l48,"Excelerate Liquefaction Solutions I, LLC"
+doe_lng_export_applications,doe_lng:12-88-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.56,l48,Golden Pass LNG Terminal LLC
+doe_lng_export_applications,doe_lng:12-99-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.1,l48,"Cheniere Marketing, LLC and Corpus Christi Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:12-114-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,"Main Pass Energy Hub, LLC"
+doe_lng_export_applications,doe_lng:12-123-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.07,l48,"CE FLNG, LLC"
+doe_lng_export_applications,doe_lng:12-152-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.19,l48,"Commonwealth LNG, LLC (Formerly Waller LNG Services, LLC)"
+doe_lng_export_applications,doe_lng:12-174-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.09,l48,"Next Decade Partners, LLC (Formerly Pangea LNG (North America) Holdings, LLC)"
+doe_lng_export_applications,doe_lng:12-183-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,"Magnolia LNG, LLC"
+doe_lng_export_applications,doe_lng:13-04-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.0,l48,"Lake Charles LNG Export Company, LLC (Formerly Trunkline LNG Export, LLC)"
+doe_lng_export_applications,doe_lng:13-06-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.2,l48,"Gasfin Development USA, LLC"
+doe_lng_export_applications,doe_lng:13-26-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,3.22,l48,MPEH LLC
+doe_lng_export_applications,doe_lng:13-30-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.28,l48,"Sabine Pass Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:13-42-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.24,l48,"Sabine Pass Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:13-69-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.67,l48,"Venture Global Calcasieu Pass, LLC (Formerly Venture Global LNG, LLC)"
+doe_lng_export_applications,doe_lng:13-104-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,"Advanced Energy Solutions, L.L.C."
+doe_lng_export_applications,doe_lng:13-105-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,"Argent Marine Management, Inc."
+doe_lng_export_applications,doe_lng:13-115-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.6,l48,Eos LNG LLC
+doe_lng_export_applications,doe_lng:13-117-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.6,l48,Barca LNG LLC
+doe_lng_export_applications,doe_lng:13-121-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.86,l48,"Sabine Pass Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:13-129-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.8,l48,Delfin LNG LLC
+doe_lng_export_applications,doe_lng:13-131-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.08,l48,"Magnolia LNG, LLC"
+doe_lng_export_applications,doe_lng:13-140-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.99,l48,"Annova LNG Common Infrastructure, LLC (Formerly Annova LNG LLC)"
+doe_lng_export_applications,doe_lng:13-157-CNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.008,l48,"Emera CNG, LLC"
+doe_lng_export_applications,doe_lng:13-160-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.27,l48,Texas LNG LLC
+doe_lng_export_applications,doe_lng:14-19-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.28,l48,Louisiana LNG Energy LLC
+doe_lng_export_applications,doe_lng:14-55-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,Alturas LLC
+doe_lng_export_applications,doe_lng:14-56-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.15,l48,Strom Inc.
+doe_lng_export_applications,doe_lng:14-63-CNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,"Pentagon Energy, LLC"
+doe_lng_export_applications,doe_lng:14-83-CGL,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,"SeaOne Gulfport, LLC"
+doe_lng_export_applications,doe_lng:14-89-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.6,l48,"SCT&E LNG, LLC"
+doe_lng_export_applications,doe_lng:14-88-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.67,l48,"Venture Global Calcasieu Pass, LLC (Formerly Venture Global LNG, LLC)"
+doe_lng_export_applications,doe_lng:14-92-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.56,l48,"Sabine Pass Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:14-172-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.46,l48,"Downeast LNG, Inc."
+doe_lng_export_applications,doe_lng:14-204-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.42,l48,"Cameron LNG, LLC"
+doe_lng_export_applications,doe_lng:14-206-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.002,l48,Air Flow North America Corp.
+doe_lng_export_applications,doe_lng:14-209-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.008,l48,American LNG Marketing LLC
+doe_lng_export_applications,doe_lng:15-25-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.417,l48,"Venture Global Calcasieu Pass, LLC"
+doe_lng_export_applications,doe_lng:15-19-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,American LNG Marketing LLC
+doe_lng_export_applications,doe_lng:15-36-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.96,l48,"Cameron LNG, LLC"
+doe_lng_export_applications,doe_lng:15-38-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.04,l48,Floridian Natural Gas Storage Company
+doe_lng_export_applications,doe_lng:15-44-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.84,l48,G2 Net-Zero LNG LLC
+doe_lng_export_applications,doe_lng:15-53-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.91,l48,"Port Arthur LNG, LLC"
+doe_lng_export_applications,doe_lng:15-62-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.56,l48,Texas LNG Brownsville LLC
+doe_lng_export_applications,doe_lng:15-97-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.41,l48,"Corpus Christi Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:15-168-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.01,l48,"Flint Hills Resources, LP"
+doe_lng_export_applications,doe_lng:15-190-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,4.27,l48,"Rio Grande LNG, LLC, Rio Grande LNG Train 4, LLC, Rio Grande LNG Train 5, LLC"
+doe_lng_export_applications,doe_lng:16-15-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.14,l48,Eagle LNG Partners Jacksonville LLC
+doe_lng_export_applications,doe_lng:16-22-CGL,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.0,l48,"SeaOne Gulfport, LLC"
+doe_lng_export_applications,doe_lng:16-28-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,5.13,l48,"Venture Global Plaquemines LNG, LLC"
+doe_lng_export_applications,doe_lng:16-98-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.019,l48,Carib Energy (USA) LLC
+doe_lng_export_applications,doe_lng:16-108-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.34,l48,"Freeport LNG Expansion, L.P., FLNG Liquefaction, LLC, FLNG Liquefaction 2, LLC, & FLNG Liquefaction 3, LLC"
+doe_lng_export_applications,doe_lng:16-109-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.33,l48,"Lake Charles LNG Export Company, LLC"
+doe_lng_export_applications,doe_lng:16-110-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.33,l48,"Lake Charles Exports, LLC"
+doe_lng_export_applications,doe_lng:16-144-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,3.88,l48,Louisiana LNG Infrastructure LLC (Formerly Driftwood LNG LLC)
+doe_lng_export_applications,doe_lng:17-04-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,Lloyds Energy Group
+doe_lng_export_applications,doe_lng:17-79-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.008,l48,Eagle LNG Partners Jacksonville II LLC
+doe_lng_export_applications,doe_lng:17-105-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.71,l48,Fourchon LNG LLC
+doe_lng_export_applications,doe_lng:17-167-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.15,l48,"Galveston Bay LNG, LLC"
+doe_lng_export_applications,doe_lng:18-26-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.72,l48,"Freeport LNG Expansion, L.P. and FLNG Liquefaction 4, LLC"
+doe_lng_export_applications,doe_lng:18-78-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.59,l48,"Corpus Christi Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:19-124-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.3,l48,"Cheniere Marketing, LLC & Corpus Christi Liquefaction , LLC"
+doe_lng_export_applications,doe_lng:19-125-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.42,l48,"Sabine Pass Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:19-134-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.21,l48,"Commonwealth LNG, LLC"
+doe_lng_export_applications,doe_lng:19-147-CGL,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,"SeaOne Corpus Christi, LLC"
+doe_lng_export_applications,doe_lng:20-23-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.91,l48,"Port Arthur LNG Phase II, LLC"
+doe_lng_export_applications,doe_lng:20-73-CNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,"Andalusian Energy, LLC"
+doe_lng_export_applications,doe_lng:20-131-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,Bradford County LNG Marketing LLC
+doe_lng_export_applications,doe_lng:21-98-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.24,l48,"Freeport LNG Expansion, L.P., FLNG Liquefaction, LLC, FLNG Liquefaction 2, LLC, & FLNG Liquefaction 3, LLC"
+doe_lng_export_applications,doe_lng:21-131-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,5.13,l48,"Venture Global CP2 LNG, LLC"
+doe_lng_export_applications,doe_lng:22-13-CNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,CNG Holding 1 LLC
+doe_lng_export_applications,doe_lng:22-39-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.4,l48,New Fortress Energy Louisiana FLNG LLC
+doe_lng_export_applications,doe_lng:22-62-CGL,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,"SeaOne Corpus Christi II, LLC"
+doe_lng_export_applications,doe_lng:23-11-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,Power LNG LLC
+doe_lng_export_applications,doe_lng:23-34-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.65,l48,"Gulfstream LNG Development, LLC"
+doe_lng_export_applications,doe_lng:23-46-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.47,l48,"Corpus Christi Liquefaction, LLC; CCL Midscale 8–9, LLC; and Cheniere Marketing, LLC"
+doe_lng_export_applications,doe_lng:23-87-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.33,l48,"Lake Charles Exports, LLC"
+doe_lng_export_applications,doe_lng:23-109-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.08,l48,"Southern LNG Company, L.L.C."
+doe_lng_export_applications,doe_lng:23-137-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.23,l48,"Magnolia LNG, LLC"
+doe_lng_export_applications,doe_lng:24-27-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.6,l48,"Sabine Pass Liquefaction, LLC and Sabine Pass Liquefaction Stage V, LLC"
+doe_lng_export_applications,doe_lng:25-143-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,4.45,l48,"Plaquemines Expansion, LLC"
+doe_lng_export_applications,doe_lng:25-155-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.26,l48,"ST LNG, LLC"
+doe_lng_export_applications,doe_lng:26-22-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.69,l48,"Corpus Christi Liquefaction, LLC; CCL Midscale 8–9, LLC; and Cheniere Marketing, LLC"
+doe_lng_export_applications,doe_lng:26-28-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,3.54,l48,"Argent LNG, LLC"
+doe_lng_export_applications,doe_lng:26-32-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,3.29,l48,"Corpus Christi Liquefaction, LLC, Corpus Christi Liquefaction Stage IV, LLC and Cheniere Marketing, LLC"
+doe_lng_export_applications,doe_lng:26-56-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.0,l48,Power LNG LLC
+doe_lng_export_applications,doe_lng:26-67-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.85,l48,"Rio Grande LNG Train 6, LLC"
+doe_lng_export_applications,doe_lng:26-78-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.7,l48,"Venture Global CP2 LNG, LLC Expansion Project"
+doe_lng_export_applications,doe_lng:10-85-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.2,appr,"Sabine Pass Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:10-160-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.4,appr,"Freeport LNG Expansion, L.P. and FLNG Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:11-59-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.0,appr,"Lake Charles Exports, LLC"
+doe_lng_export_applications,doe_lng:11-115-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.77,appr,"Cove Point LNG, LP (Formerly Dominion Energy Cove Point LNG, LP)"
+doe_lng_export_applications,doe_lng:11-145-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.7,appr,"Cameron LNG, LLC"
+doe_lng_export_applications,doe_lng:12-06-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.4,appr,"Freeport LNG Expansion, L.P. and FLNG Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:12-47-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.53,appr,"Gulf LNG Liquefaction Company, LLC"
+doe_lng_export_applications,doe_lng:12-54-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.36,appr,"Southern LNG Company, L.L.C."
+doe_lng_export_applications,doe_lng:12-88-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.56,appr,Golden Pass LNG Terminal LLC
+doe_lng_export_applications,doe_lng:12-99-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.1,appr,"Cheniere Marketing, LLC and Corpus Christi Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:13-04-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.0,appr,"Lake Charles LNG Export Company, LLC (Formerly Trunkline LNG Export, LLC)"
+doe_lng_export_applications,doe_lng:13-30-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.28,appr,"Sabine Pass Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:13-42-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.24,appr,"Sabine Pass Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:13-69-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.67,appr,"Venture Global Calcasieu Pass, LLC (Formerly Venture Global LNG, LLC)"
+doe_lng_export_applications,doe_lng:13-121-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.86,appr,"Sabine Pass Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:13-129-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.8,appr,Delfin LNG LLC
+doe_lng_export_applications,doe_lng:14-88-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.67,appr,"Venture Global Calcasieu Pass, LLC (Formerly Venture Global LNG, LLC)"
+doe_lng_export_applications,doe_lng:14-92-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.56,appr,"Sabine Pass Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:14-204-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.42,appr,"Cameron LNG, LLC"
+doe_lng_export_applications,doe_lng:14-209-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.008,appr,American LNG Marketing LLC
+doe_lng_export_applications,doe_lng:15-25-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.417,appr,"Venture Global Calcasieu Pass, LLC"
+doe_lng_export_applications,doe_lng:15-36-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.96,appr,"Cameron LNG, LLC"
+doe_lng_export_applications,doe_lng:15-53-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.91,appr,"Port Arthur LNG, LLC"
+doe_lng_export_applications,doe_lng:15-62-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.56,appr,Texas LNG Brownsville LLC
+doe_lng_export_applications,doe_lng:15-190-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,4.27,appr,"Rio Grande LNG, LLC, Rio Grande LNG Train 4, LLC, Rio Grande LNG Train 5, LLC"
+doe_lng_export_applications,doe_lng:16-15-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.14,appr,Eagle LNG Partners Jacksonville LLC
+doe_lng_export_applications,doe_lng:16-28-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,5.13,appr,"Venture Global Plaquemines LNG, LLC"
+doe_lng_export_applications,doe_lng:16-98-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.019,appr,Carib Energy (USA) LLC
+doe_lng_export_applications,doe_lng:16-108-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.34,appr,"Freeport LNG Expansion, L.P., FLNG Liquefaction, LLC, FLNG Liquefaction 2, LLC, & FLNG Liquefaction 3, LLC"
+doe_lng_export_applications,doe_lng:16-109-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.33,appr,"Lake Charles LNG Export Company, LLC"
+doe_lng_export_applications,doe_lng:16-110-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.33,appr,"Lake Charles Exports, LLC"
+doe_lng_export_applications,doe_lng:16-144-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,3.88,appr,Louisiana LNG Infrastructure LLC (Formerly Driftwood LNG LLC)
+doe_lng_export_applications,doe_lng:18-26-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.72,appr,"Freeport LNG Expansion, L.P. and FLNG Liquefaction 4, LLC"
+doe_lng_export_applications,doe_lng:18-78-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.59,appr,"Corpus Christi Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:19-124-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.3,appr,"Cheniere Marketing, LLC & Corpus Christi Liquefaction , LLC"
+doe_lng_export_applications,doe_lng:19-125-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.42,appr,"Sabine Pass Liquefaction, LLC"
+doe_lng_export_applications,doe_lng:19-134-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.21,appr,"Commonwealth LNG, LLC"
+doe_lng_export_applications,doe_lng:20-23-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.91,appr,"Port Arthur LNG Phase II, LLC"
+doe_lng_export_applications,doe_lng:21-98-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.24,appr,"Freeport LNG Expansion, L.P., FLNG Liquefaction, LLC, FLNG Liquefaction 2, LLC, & FLNG Liquefaction 3, LLC"
+doe_lng_export_applications,doe_lng:21-131-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,5.13,appr,"Venture Global CP2 LNG, LLC"
+doe_lng_export_applications,doe_lng:23-46-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.47,appr,"Corpus Christi Liquefaction, LLC; CCL Midscale 8–9, LLC; and Cheniere Marketing, LLC"
+doe_lng_export_applications,doe_lng:23-109-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.08,appr,"Southern LNG Company, L.L.C."
+doe_lng_export_applications,doe_lng:22-39-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.4,rev,New Fortress Energy Louisiana FLNG LLC
+doe_lng_export_applications,doe_lng:23-34-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.65,rev,"Gulfstream LNG Development, LLC"
+doe_lng_export_applications,doe_lng:23-87-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.33,rev,"Lake Charles Exports, LLC"
+doe_lng_export_applications,doe_lng:23-137-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.23,rev,"Magnolia LNG, LLC"
+doe_lng_export_applications,doe_lng:24-27-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,2.6,rev,"Sabine Pass Liquefaction, LLC and Sabine Pass Liquefaction Stage V, LLC"
+doe_lng_export_applications,doe_lng:25-143-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,4.45,rev,"Plaquemines Expansion, LLC"
+doe_lng_export_applications,doe_lng:25-155-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.26,rev,"ST LNG, LLC"
+doe_lng_export_applications,doe_lng:26-22-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.69,rev,"Corpus Christi Liquefaction, LLC; CCL Midscale 8–9, LLC; and Cheniere Marketing, LLC"
+doe_lng_export_applications,doe_lng:26-28-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,3.54,rev,"Argent LNG, LLC"
+doe_lng_export_applications,doe_lng:26-32-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,3.29,rev,"Corpus Christi Liquefaction, LLC, Corpus Christi Liquefaction Stage IV, LLC and Cheniere Marketing, LLC"
+doe_lng_export_applications,doe_lng:26-67-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,0.85,rev,"Rio Grande LNG Train 6, LLC"
+doe_lng_export_applications,doe_lng:26-78-LNG,x_non_fta_bcfd,2026-09-30T00:00:00Z,1.7,rev,"Venture Global CP2 LNG, LLC Expansion Project"

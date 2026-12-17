@@ -1,0 +1,22 @@
+# Chain 920, q933: Which state gets the most new natural gas pipeline capacity due in 2027?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
+# Careful: In part: EIA's natural gas pipeline projects (August 2026 file), projects with year in service 2027 not cancelled, denied or on hold, capacity in million cubic feet a day, by the state where the project ends (x_end_state; MX is Mexico).
+# eia_gas_pipeline_projects: Retrieved: 20261023T071304Z (UTC) by warehouse/connectors/eia_gas_pipeline_projects.py
+# eia_gas_pipeline_projects: Source: eia:naturalgas:pipeline_projects U.S. Energy Information Administration, natural gas pipeline projects, https://www.eia.gov/naturalgas/data.php
+# eia_gas_pipeline_projects: File holds 1334 rows, one snapshot; the previous file held 1334 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_pipeline_projects,state:TX,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,12112.0,end state,TX
+eia_gas_pipeline_projects,state:LA,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,9244.0,end state,LA
+eia_gas_pipeline_projects,state:AL,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,1600.0,end state,AL
+eia_gas_pipeline_projects,state:MX,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,1300.0,end state,MX
+eia_gas_pipeline_projects,state:IA,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,535.0,end state,IA
+eia_gas_pipeline_projects,state:WI,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,473.0,end state,WI
+eia_gas_pipeline_projects,state:OH,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,470.0,end state,OH
+eia_gas_pipeline_projects,state:NY,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,400.0,end state,NY
+eia_gas_pipeline_projects,state:IL,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,181.4,end state,IL
+eia_gas_pipeline_projects,state:UT,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,82.955,end state,UT
+eia_gas_pipeline_projects,state:MN,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,79.0,end state,MN
+eia_gas_pipeline_projects,state:FL,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,76.0,end state,FL
+eia_gas_pipeline_projects,state:VA,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,68.0,end state,VA
+eia_gas_pipeline_projects,state:NJ,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,55.0,end state,NJ
+eia_gas_pipeline_projects,state:PA,"x_capacity_mmcfd, sum",2027-01-01T00:00:00Z,32.0,end state,PA

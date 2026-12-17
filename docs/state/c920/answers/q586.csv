@@ -1,0 +1,33 @@
+# Chain 920, q586: Did Ireland use more electricity in the newest November held than five years earlier?
+# Built by docs/state/c920/answers/build_af.py, 2026-12-16T11:06:53Z
+# Careful: Refused as asked: CSO's table MSM01 holds the electricity Ireland's plants put out (net output), not what Ireland used; power over the cables to Britain and Northern Ireland is not in it. Held: net output, November 2025 (the newest November; 2026 holds January to August) against November 2020, and the two whole years.
+# cso_ireland_electricity_monthly: Retrieved: 20261024T065859Z (UTC) by warehouse/connectors/cso_ireland_electricity.py; the answer retrieved 2026-10-24T06:48:25Z; updated 2026-10-09T11:00:00.000Z
+# cso_ireland_electricity_monthly: Source: cso:MSM01 Central Statistics Office, Ireland, PxStat, table MSM01, https://data.cso.ie/table/MSM01
+# cso_ireland_electricity_monthly: File holds 644 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2025-11-01T00:00:00Z,2654000.0,n25,2025-11
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2020-11-01T00:00:00Z,2662000.0,n20,2020-11
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2025-01-01T00:00:00Z,2960000.0,y2025,2025-01
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2025-02-01T00:00:00Z,2657000.0,y2025,2025-02
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2025-03-01T00:00:00Z,2552000.0,y2025,2025-03
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2025-04-01T00:00:00Z,2347000.0,y2025,2025-04
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2025-05-01T00:00:00Z,2143000.0,y2025,2025-05
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2025-06-01T00:00:00Z,2068000.0,y2025,2025-06
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2025-07-01T00:00:00Z,2354000.0,y2025,2025-07
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2025-08-01T00:00:00Z,2240000.0,y2025,2025-08
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2025-09-01T00:00:00Z,2255000.0,y2025,2025-09
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2025-10-01T00:00:00Z,2575000.0,y2025,2025-10
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2025-11-01T00:00:00Z,2654000.0,y2025,2025-11
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2025-12-01T00:00:00Z,2778000.0,y2025,2025-12
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2020-01-01T00:00:00Z,2641000.0,y2020,2020-01
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2020-02-01T00:00:00Z,2663000.0,y2020,2020-02
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2020-03-01T00:00:00Z,2398000.0,y2020,2020-03
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2020-04-01T00:00:00Z,2023000.0,y2020,2020-04
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2020-05-01T00:00:00Z,2213000.0,y2020,2020-05
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2020-06-01T00:00:00Z,2228000.0,y2020,2020-06
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2020-07-01T00:00:00Z,2344000.0,y2020,2020-07
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2020-08-01T00:00:00Z,2382000.0,y2020,2020-08
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2020-09-01T00:00:00Z,2432000.0,y2020,2020-09
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2020-10-01T00:00:00Z,2636000.0,y2020,2020-10
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2020-11-01T00:00:00Z,2662000.0,y2020,2020-11
+cso_ireland_electricity_monthly,cso:ie,net_electricity_output,2020-12-01T00:00:00Z,2881000.0,y2020,2020-12

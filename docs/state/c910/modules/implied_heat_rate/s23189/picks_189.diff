@@ -1,0 +1,4 @@
+543c543
+< thirty_p_c910.json:re03	none (place: What was the spot price of WTI crude, Brent crude or Henry Hub natural gas on the latest t | ercot)	In which month of 2025 was the implied heat rate at ERCOT's North hub highest, using Henry Hub gas?
+---
+> thirty_p_c910.json:re03	implied_heat_rate	In which month of 2025 was the implied heat rate at ERCOT's North hub highest, using Henry Hub gas?

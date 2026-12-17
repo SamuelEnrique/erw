@@ -1,0 +1,102 @@
+ok   bluemesa: 1969 as route 1: said 738717.5, figure 738717.5
+ok   bluemesa: 1970 as route 1: said 785250.0, figure 785250.0
+ok   bluemesa: 1971 as route 1: said 513885.25, figure 513885.25
+ok   bluemesa: 1972 as route 1: said 533725.3, figure 533725.3
+ok   bluemesa: 1973 as route 1: said 717077.375, figure 717077.375
+ok   bluemesa: 1974 as route 1: said 556174.25, figure 556174.25
+ok   bluemesa: 1975 as route 1: said 670392.94, figure 670392.94
+ok   bluemesa: 1976 as route 1: said 590242.4, figure 590242.4
+ok   bluemesa: 1977 as route 1: said 216814.2, figure 216814.2
+ok   bluemesa: 1978 as route 1: said 698518.0, figure 698518.0
+ok   bluemesa: 1979 as route 1: said 669481.06, figure 669481.06
+ok   bluemesa: 1980 as route 1: said 707420.22, figure 707420.22
+ok   bluemesa: 1981 as route 1: said 361888.09, figure 361888.09
+ok   bluemesa: 1982 as route 1: said 732274.09, figure 732274.09
+ok   bluemesa: 1983 as route 1: said 705557.07, figure 705557.07
+ok   bluemesa: 1984 as route 1: said 781702.12, figure 781702.12
+ok   bluemesa: 1985 as route 1: said 708522.22, figure 708522.22
+ok   bluemesa: 1986 as route 1: said 708776.64, figure 708776.64
+ok   bluemesa: 1987 as route 1: said 663236.82, figure 663236.82
+ok   bluemesa: 1988 as route 1: said 438973.46, figure 438973.46
+ok   bluemesa: 1989 as route 1: said 563350.61, figure 563350.61
+ok   bluemesa: 1990 as route 1: said 622636.16, figure 622636.16
+ok   bluemesa: 1991 as route 1: said 656257.06, figure 656257.06
+ok   bluemesa: 1992 as route 1: said 579168.52, figure 579168.52
+ok   bluemesa: 1993 as route 1: said 704457.16, figure 704457.16
+ok   bluemesa: 1994 as route 1: said 606228.68, figure 606228.68
+ok   bluemesa: 1995 as route 1: said 748886.26, figure 748886.26
+ok   bluemesa: 1996 as route 1: said 672980.93, figure 672980.93
+ok   bluemesa: 1997 as route 1: said 730639.44, figure 730639.44
+ok   bluemesa: 1998 as route 1: said 607179.33, figure 607179.33
+ok   bluemesa: 1999 as route 1: said 683039.28, figure 683039.28
+ok   bluemesa: 2000 as route 1: said 528531.81, figure 528531.81
+ok   bluemesa: 2001 as route 1: said 565268.6, figure 565268.6
+ok   bluemesa: 2002 as route 1: said 262813.07, figure 262813.07
+ok   bluemesa: 2003 as route 1: said 371429.83, figure 371429.83
+ok   bluemesa: 2004 as route 1: said 478611.62, figure 478611.62
+ok   bluemesa: 2005 as route 1: said 578082.33, figure 578082.33
+ok   bluemesa: 2006 as route 1: said 659209.29, figure 659209.29
+ok   bluemesa: 2007 as route 1: said 663648.4, figure 663648.4
+ok   bluemesa: 2008 as route 1: said 609796.9, figure 609796.9
+ok   bluemesa: 2009 as route 1: said 612976.13, figure 612976.13
+ok   bluemesa: 2010 as route 1: said 557996.53, figure 557996.53
+ok   bluemesa: 2011 as route 1: said 656338.99, figure 656338.99
+ok   bluemesa: 2012 as route 1: said 326046.85, figure 326046.85
+ok   bluemesa: 2013 as route 1: said 349921.12, figure 349921.12
+ok   bluemesa: 2014 as route 1: said 590086.2, figure 590086.2
+ok   bluemesa: 2015 as route 1: said 682038.75, figure 682038.75
+ok   bluemesa: 2016 as route 1: said 622876.49, figure 622876.49
+ok   bluemesa: 2017 as route 1: said 685292.9, figure 685292.9
+ok   bluemesa: 2018 as route 1: said 253475.06, figure 253475.06
+ok   bluemesa: 2019 as route 1: said 697116.27, figure 697116.27
+ok   bluemesa: 2020 as route 1: said 397250.55, figure 397250.55
+ok   bluemesa: 2021 as route 1: said 214907.21, figure 214907.21
+ok   bluemesa: 2022 as route 1: said 271226.13, figure 271226.13
+ok   bluemesa: 2023 as route 1: said 607885.85, figure 607885.85
+ok   bluemesa: 2024 as route 1: said 527565.56, figure 527565.56
+ok   bluemesa: 2025 as route 1: said 396160.01, figure 396160.01
+ok   bluemesa: 2026 as route 1: said 139818.46, figure 139818.46
+ok   bluemesa: 58 years, 1969 to 2026, 2026 the least, 140 thousand af, -65%: said (58, 1969, 2026, 2026, 140, -65), figure (58, 1969, 2026, 2026, 140, -65)
+ok   bluemesa: released less than the year before (886 against 1,100 ft3/s): said (886, 1100, True), figure (886, 1100, True)
+note bluemesa: the most on 22 October was 785 thousand af in 1970
+ok   reserve: REGUP 2018 as route 1: said 14.662161082933517, figure 14.662161082933517
+ok   reserve: REGUP 2019 as route 1: said 26.096618492117887, figure 26.096618492117887
+ok   reserve: REGUP 2020 as route 1: said 10.451553504577129, figure 10.451553504577127
+ok   reserve: REGUP 2021 as route 1: said 290.4050163810829, figure 290.4050163810829
+ok   reserve: REGUP 2022 as route 1: said 21.611276175462645, figure 21.611276175462645
+ok   reserve: REGUP 2023 as route 1: said 31.026214516792326, figure 31.026214516792326
+ok   reserve: REGUP 2024 as route 1: said 6.684249542287197, figure 6.684249542287197
+ok   reserve: REGUP 2025 as route 1: said 2.9641184921178887, figure 2.9641184921178887
+ok   reserve: REGUP 2026 as route 1: said 2.0810875693357986, figure 2.0810875693357986
+ok   reserve: REGDN 2018 as route 1: said 4.351865195339274, figure 4.351865195339274
+ok   reserve: REGDN 2019 as route 1: said 8.162141576422208, figure 8.162141576422208
+ok   reserve: REGDN 2020 as route 1: said 7.075669708976636, figure 7.075669708976636
+ok   reserve: REGDN 2021 as route 1: said 112.52051191226867, figure 112.52051191226867
+ok   reserve: REGDN 2022 as route 1: said 9.038250390678545, figure 9.038250390678545
+ok   reserve: REGDN 2023 as route 1: said 15.840422590815628, figure 15.840422590815628
+ok   reserve: REGDN 2024 as route 1: said 3.849742027599399, figure 3.8497420275993997
+ok   reserve: REGDN 2025 as route 1: said 1.5770611788896505, figure 1.5770611788896505
+ok   reserve: REGDN 2026 as route 1: said 1.3236573460389705, figure 1.3236573460389705
+ok   reserve: RRS 2018 as route 1: said 19.04936394790953, figure 19.04936394790953
+ok   reserve: RRS 2019 as route 1: said 31.651467018505823, figure 31.651467018505823
+ok   reserve: RRS 2020 as route 1: said 11.304105601858177, figure 11.304105601858177
+ok   reserve: RRS 2021 as route 1: said 371.6009215078821, figure 371.6009215078821
+ok   reserve: RRS 2022 as route 1: said 19.853592254969154, figure 19.853592254969154
+ok   reserve: RRS 2023 as route 1: said 24.498470089102128, figure 24.498470089102128
+ok   reserve: RRS 2024 as route 1: said 6.4049125153709525, figure 6.4049125153709525
+ok   reserve: RRS 2025 as route 1: said 2.788629814941741, figure 2.788629814941741
+ok   reserve: RRS 2026 as route 1: said 1.6100611861755085, figure 1.6100611861755085
+ok   reserve: NSPIN 2018 as route 1: said 8.933756696367375, figure 8.933756696367375
+ok   reserve: NSPIN 2019 as route 1: said 17.563033022618228, figure 17.563033022618228
+ok   reserve: NSPIN 2020 as route 1: said 4.600598237464134, figure 4.600598237464134
+ok   reserve: NSPIN 2021 as route 1: said 158.73198777244687, figure 158.73198777244687
+ok   reserve: NSPIN 2022 as route 1: said 22.2760315010281, figure 22.276031501028104
+ok   reserve: NSPIN 2023 as route 1: said 21.798586730637425, figure 21.798586730637425
+ok   reserve: NSPIN 2024 as route 1: said 7.0519272851482455, figure 7.0519272851482455
+ok   reserve: NSPIN 2025 as route 1: said 2.8510920630568886, figure 2.8510920630568886
+ok   reserve: NSPIN 2026 as route 1: said 4.194029711278623, figure 4.194029711278623
+ok   reserve: ECRS 2024 as route 1: said 9.48874320262331, figure 9.48874320262331
+ok   reserve: ECRS 2025 as route 1: said 2.5148482796435916, figure 2.5148482796435916
+ok   reserve: ECRS 2026 as route 1: said 1.980032228701465, figure 1.980032228701465
+ok   reserve: RRS 1.61, 24.50, 2.79; 2026 the least of nine years 2018 to 2026; -93%: said (1.61, 24.5, 2.79, 2026, 9, 2018, -93), figure (1.61, 24.5, 2.79, 2026, 9, 2018, -93)
+note reserve: the run draws 2022 to 2026; 2018 to 2021 are held (2018 19.05, 2019 31.65, 2020 11.30, 2021 371.60); 2021's $371.60 would flatten the rest on one scale

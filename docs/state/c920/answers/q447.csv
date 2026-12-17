@@ -1,0 +1,53 @@
+# Chain 920, q447: How much energy did Texas's batteries sell a day ahead this year, against last year?
+# Built by docs/state/c920/answers/build_y.py, 2026-12-16T05:45:05Z
+# Careful: Refused against last year: the ERW's table of ERCOT's storage awards begins in December 2025. ERCOT's Energy Storage Resources, the whole fleet, day-ahead awards only, January to September 2026 (the newest month held): energy sold and bought (MWh), and the value of the awards (USD), energy and reserves. Day-ahead awards are not what the batteries earned: real-time settlement and contracts are not in the table.
+# ercot_storage_dam_awards_monthly: Retrieved: 20261215T172454Z (UTC) by warehouse/derived/ercot_storage_dam_awards.py, from 2,058,357 rows of ercot_dam_esr_awards
+# ercot_storage_dam_awards_monthly: Source: erw:ercot_storage_dam_awards ERW derived table, ERCOT storage resources' day-ahead awards by month (docs/methods/ercot_storage_dam_awards.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_storage_dam_awards.md
+# ercot_storage_dam_awards_monthly: File holds 1384 rows, rewritten whole by this run.
+table,entity,variable,ts_utc,value,role,label
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-01-01T00:00:00Z,181770.8,energy_sold_mwh,2026-01
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-02-01T00:00:00Z,191723.9,energy_sold_mwh,2026-02
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-03-01T00:00:00Z,262066.0,energy_sold_mwh,2026-03
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-04-01T00:00:00Z,234785.7,energy_sold_mwh,2026-04
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-05-01T00:00:00Z,233871.1,energy_sold_mwh,2026-05
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-06-01T00:00:00Z,228516.7,energy_sold_mwh,2026-06
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-07-01T00:00:00Z,280537.3,energy_sold_mwh,2026-07
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-08-01T00:00:00Z,339951.7,energy_sold_mwh,2026-08
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_sold_mwh,2026-09-01T00:00:00Z,19782.4,energy_sold_mwh,2026-09
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_bought_mwh,2026-01-01T00:00:00Z,137881.8,energy_bought_mwh,2026-01
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_bought_mwh,2026-02-01T00:00:00Z,118648.2,energy_bought_mwh,2026-02
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_bought_mwh,2026-03-01T00:00:00Z,133581.3,energy_bought_mwh,2026-03
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_bought_mwh,2026-04-01T00:00:00Z,144036.9,energy_bought_mwh,2026-04
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_bought_mwh,2026-05-01T00:00:00Z,196592.9,energy_bought_mwh,2026-05
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_bought_mwh,2026-06-01T00:00:00Z,178252.2,energy_bought_mwh,2026-06
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_bought_mwh,2026-07-01T00:00:00Z,242249.5,energy_bought_mwh,2026-07
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_bought_mwh,2026-08-01T00:00:00Z,237543.9,energy_bought_mwh,2026-08
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,energy_bought_mwh,2026-09-01T00:00:00Z,15083.2,energy_bought_mwh,2026-09
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_total_usd,2026-01-01T00:00:00Z,40491721.2,revenue_total_usd,2026-01
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_total_usd,2026-02-01T00:00:00Z,7910707.46,revenue_total_usd,2026-02
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_total_usd,2026-03-01T00:00:00Z,13359156.54,revenue_total_usd,2026-03
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_total_usd,2026-04-01T00:00:00Z,22568426.56,revenue_total_usd,2026-04
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_total_usd,2026-05-01T00:00:00Z,14278294.05,revenue_total_usd,2026-05
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_total_usd,2026-06-01T00:00:00Z,9943857.67,revenue_total_usd,2026-06
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_total_usd,2026-07-01T00:00:00Z,14560993.73,revenue_total_usd,2026-07
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_total_usd,2026-08-01T00:00:00Z,21814186.22,revenue_total_usd,2026-08
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_total_usd,2026-09-01T00:00:00Z,1032134.45,revenue_total_usd,2026-09
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_energy_usd,2026-01-01T00:00:00Z,17122507.33,revenue_energy_usd,2026-01
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_energy_usd,2026-02-01T00:00:00Z,5049645.55,revenue_energy_usd,2026-02
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_energy_usd,2026-03-01T00:00:00Z,10035950.14,revenue_energy_usd,2026-03
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_energy_usd,2026-04-01T00:00:00Z,14282966.6,revenue_energy_usd,2026-04
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_energy_usd,2026-05-01T00:00:00Z,7791130.68,revenue_energy_usd,2026-05
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_energy_usd,2026-06-01T00:00:00Z,6145282.92,revenue_energy_usd,2026-06
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_energy_usd,2026-07-01T00:00:00Z,11361792.66,revenue_energy_usd,2026-07
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_energy_usd,2026-08-01T00:00:00Z,17064725.66,revenue_energy_usd,2026-08
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_energy_usd,2026-09-01T00:00:00Z,710790.86,revenue_energy_usd,2026-09
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_ancillary_usd,2026-01-01T00:00:00Z,23369213.87,revenue_ancillary_usd,2026-01
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_ancillary_usd,2026-02-01T00:00:00Z,2861061.91,revenue_ancillary_usd,2026-02
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_ancillary_usd,2026-03-01T00:00:00Z,3323206.4,revenue_ancillary_usd,2026-03
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_ancillary_usd,2026-04-01T00:00:00Z,8285459.96,revenue_ancillary_usd,2026-04
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_ancillary_usd,2026-05-01T00:00:00Z,6487163.37,revenue_ancillary_usd,2026-05
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_ancillary_usd,2026-06-01T00:00:00Z,3798574.75,revenue_ancillary_usd,2026-06
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_ancillary_usd,2026-07-01T00:00:00Z,3199201.07,revenue_ancillary_usd,2026-07
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_ancillary_usd,2026-08-01T00:00:00Z,4749460.56,revenue_ancillary_usd,2026-08
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,revenue_ancillary_usd,2026-09-01T00:00:00Z,321343.59,revenue_ancillary_usd,2026-09
+ercot_storage_dam_awards_monthly,ercot:esr_fleet,mw,2026-09-01T00:00:00Z,20815.8,mw_sep,2026-09

@@ -1,0 +1,60 @@
+ok   spikes: years 2015 to 2026, the three measures each year: said (2015, 2026, True, True), figure (2015, 2026, True, True)
+ok   spikes: mean premium 2015 as route 1: said 5.27195, figure 5.27195
+ok   spikes: median premium 2015 as route 1: said 3.599999999999998, figure 3.599999999999998
+ok   spikes: intervals at or above 1,000 2015 as route 1: said 5, figure 5.0
+ok   spikes: mean premium 2016 as route 1: said 5.999829000000002, figure 5.999829000000002
+ok   spikes: median premium 2016 as route 1: said 3.585000000000001, figure 3.585000000000001
+ok   spikes: intervals at or above 1,000 2016 as route 1: said 1, figure 1.0
+ok   spikes: mean premium 2017 as route 1: said 5.979167, figure 5.979167
+ok   spikes: median premium 2017 as route 1: said 3.674999999999997, figure 3.674999999999997
+ok   spikes: intervals at or above 1,000 2017 as route 1: said 1, figure 1.0
+ok   spikes: mean premium 2018 as route 1: said 10.709861, figure 10.709861
+ok   spikes: median premium 2018 as route 1: said 6.75, figure 6.75
+ok   spikes: intervals at or above 1,000 2018 as route 1: said 42, figure 42.0
+ok   spikes: mean premium 2019 as route 1: said 19.698535, figure 19.698535
+ok   spikes: median premium 2019 as route 1: said 4.204999999999998, figure 4.204999999999998
+ok   spikes: intervals at or above 1,000 2019 as route 1: said 105, figure 105.0
+ok   spikes: mean premium 2020 as route 1: said 9.733654999999999, figure 9.733654999999999
+ok   spikes: median premium 2020 as route 1: said 2.84, figure 2.84
+ok   spikes: intervals at or above 1,000 2020 as route 1: said 20, figure 20.0
+ok   spikes: mean premium 2021 as route 1: said 14.50048799999999, figure 14.50048799999999
+ok   spikes: median premium 2021 as route 1: said 7.8799999999999955, figure 7.8799999999999955
+ok   spikes: intervals at or above 1,000 2021 as route 1: said 645, figure 645.0
+ok   spikes: mean premium 2022 as route 1: said 34.328475000000005, figure 34.328475000000005
+ok   spikes: median premium 2022 as route 1: said 15.330000000000005, figure 15.330000000000005
+ok   spikes: intervals at or above 1,000 2022 as route 1: said 120, figure 120.0
+ok   spikes: mean premium 2023 as route 1: said 82.68867499999999, figure 82.68867499999999
+ok   spikes: median premium 2023 as route 1: said 7.055, figure 7.055
+ok   spikes: intervals at or above 1,000 2023 as route 1: said 236, figure 236.0
+ok   spikes: mean premium 2024 as route 1: said 24.903197999999996, figure 24.903197999999996
+ok   spikes: median premium 2024 as route 1: said 7.75, figure 7.75
+ok   spikes: intervals at or above 1,000 2024 as route 1: said 32, figure 32.0
+ok   spikes: mean premium 2025 as route 1: said 16.087717999999995, figure 16.087717999999995
+ok   spikes: median premium 2025 as route 1: said 11.815000000000001, figure 11.815000000000001
+ok   spikes: intervals at or above 1,000 2025 as route 1: said 9, figure 9.0
+ok   spikes: mean premium 2026 as route 1: said 13.357293000000002, figure 13.357293000000002
+ok   spikes: median premium 2026 as route 1: said 8.945, figure 8.945
+ok   spikes: intervals at or above 1,000 2026 as route 1: said 4, figure 4.0
+ok   spikes: said: by the mean $82.69 in 2023, the most, and $13.36 in 2026; by the median $7.05 in 2023 and $8.95 in 2026: said (82.69, 2023, 13.36, 7.05, 8.95), figure (82.69, 2023, 13.36, 7.05, 8.95)
+ok   spikes: said: 236 intervals at or above $1,000 in 2023, 4 in 2026; 2021 the most (Uri), 645: said (236, 4, 2021, 645), figure (236, 4, 2021, 645)
+ok   spikes: said: the median premium in 2026 above 2023's and 2024's, below 2025's: said (True, True, True), figure (True, True, True)
+ok   accredit: ('STORAGE', 'operating') installed as route 1: said 15592.57, figure 15592.57
+ok   accredit: ('STORAGE', 'operating') counted as route 1: said 15333.2, figure 15333.2
+ok   accredit: ('GAS', 'operating') installed as route 1: said 57828.28, figure 57828.28
+ok   accredit: ('GAS', 'operating') counted as route 1: said 53662.8, figure 53662.8
+ok   accredit: ('STORAGE', 'planned') installed as route 1: said 22965.85, figure 22965.85
+ok   accredit: ('STORAGE', 'planned') counted as route 1: said 8751.99, figure 8751.99
+ok   accredit: ('GAS', 'planned') installed as route 1: said 3395.99, figure 3395.99
+ok   accredit: ('GAS', 'planned') counted as route 1: said 1163.2, figure 1163.2
+ok   accredit: said: operating batteries 98% (15,333 of 15,593 MW), operating gas 93% (53,663 of 57,828); planned 38% and 34%: said (98, 15333, 15593, 93, 53663, 57828, 38, 34), figure (98, 15333, 15593, 93, 53663, 57828, 38, 34)
+ok   accredit: STORAGE winter 2026/2027 as route 1: said 24185.19, figure 24185.19
+ok   accredit: GAS winter 2026/2027 as route 1: said 54826.0, figure 54826.0
+ok   accredit: STORAGE winter 2027/2028 as route 1: said 32706.690000000002, figure 32706.690000000002
+ok   accredit: GAS winter 2027/2028 as route 1: said 54608.8, figure 54608.8
+ok   accredit: STORAGE winter 2028/2029 as route 1: said 37186.35, figure 37186.35
+ok   accredit: GAS winter 2028/2029 as route 1: said 56925.8, figure 56925.8
+ok   accredit: STORAGE winter 2029/2030 as route 1: said 38345.7, figure 38345.7
+ok   accredit: GAS winter 2029/2030 as route 1: said 56459.8, figure 56459.8
+ok   accredit: STORAGE winter 2030/2031 as route 1: said 38345.7, figure 38345.7
+ok   accredit: GAS winter 2030/2031 as route 1: said 56874.8, figure 56874.8
+ok   accredit: said: batteries 24.2 GW for 2026/27, 38.3 GW by 2029/30; gas 54.8 GW to 56.9 GW: said (24.2, 38.3, 54.8, 56.9), figure (24.2, 38.3, 54.8, 56.9)

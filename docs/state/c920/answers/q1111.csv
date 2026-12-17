@@ -1,0 +1,17 @@
+# Chain 920, q1111: Which is the oldest hydropower unit still in operation in America, in Oak Ridge National Laboratory's list of 2026, and how many units are 100 years old or more?
+# Built by docs/state/c920/answers/build_bf.py, 2026-12-17T00:52:09Z
+# Careful: Oak Ridge National Laboratory's Existing Hydropower Assets units (its edition for fiscal 2026, the fleet in operation, pumped storage included): each unit's first year in service. 100 years old or more means first year 1926 or before. Units without a first year are left out.
+# ornl_eha_hydropower_units: Retrieved: 20261023T111946Z (UTC) by warehouse/connectors/ornl_eha_units.py; the workbook retrieved 2026-10-23T11:18:37Z, last modified 2026-06-24T16:53:31Z
+# ornl_eha_hydropower_units: Source: ornl:eha_unit M.M. Johnson, S.-C. Kao and R. Uria-Martinez, Existing Hydropower Assets (EHA) Unit Database, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/FY2026/3374522, https://hydrosource.ornl.gov/data/datasets/eha-unit-2026/
+# ornl_eha_hydropower_units: File holds 5362 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ornl_eha_hydropower_units,"ornl_eha_unit:Whiting, unit 1",first_year,2026-01-01T00:00:00Z,1891.0,first year in service,"Whiting, unit 1"
+ornl_eha_hydropower_units,"ornl_eha_unit:Whiting, unit 2",first_year,2026-01-01T00:00:00Z,1891.0,first year in service,"Whiting, unit 2"
+ornl_eha_hydropower_units,"ornl_eha_unit:Whiting, unit 3",first_year,2026-01-01T00:00:00Z,1891.0,first year in service,"Whiting, unit 3"
+ornl_eha_hydropower_units,"ornl_eha_unit:Whiting, unit 4",first_year,2026-01-01T00:00:00Z,1891.0,first year in service,"Whiting, unit 4"
+ornl_eha_hydropower_units,"ornl_eha_unit:Whiting, unit 5",first_year,2026-01-01T00:00:00Z,1891.0,first year in service,"Whiting, unit 5"
+ornl_eha_hydropower_units,"ornl_eha_unit:Whiting, unit 6",first_year,2026-01-01T00:00:00Z,1891.0,first year in service,"Whiting, unit 6"
+ornl_eha_hydropower_units,"ornl_eha_unit:Whiting, unit 7",first_year,2026-01-01T00:00:00Z,1891.0,first year in service,"Whiting, unit 7"
+ornl_eha_hydropower_units,"ornl_eha_unit:Whiting, unit 8",first_year,2026-01-01T00:00:00Z,1891.0,first year in service,"Whiting, unit 8"
+ornl_eha_hydropower_units,"ornl_eha_unit:Whiting, unit 9",first_year,2026-01-01T00:00:00Z,1891.0,first year in service,"Whiting, unit 9"
+ornl_eha_hydropower_units,ornl_eha_unit:US,"units, first year 1926 or before",2026-01-01T00:00:00Z,1189.0,units,1926 or before

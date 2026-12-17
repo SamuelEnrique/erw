@@ -1,0 +1,64 @@
+# Chain 920, q649: How many solar and wind projects hold rights to federal land in California, and how many megawatts?
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
+# Careful: Answered in part: the Bureau of Land Management gives no capacity, so no megawatts. Held: California's renewable rights-of-way on public lands (verified and preliminary layers, retrieved 23 October 2026), counted by commodity (BLM's two spellings of solar joined) and disposition, with the acres of public land BLM names (a blank is counted as none). Wind's rows include 19 test sites.
+# blm_ca_renewable_rows: Retrieved: 20261023T124332Z (UTC) by warehouse/connectors/blm_renewable.py; the layers retrieved 2026-10-23T12:41:42Z
+# blm_ca_renewable_rows: Source: blm:ca_renewable_energy_projects U.S. Department of the Interior, Bureau of Land Management, California State Office, BLM CA Renewable Energy Projects, https://gis.blm.gov/caarcgis/rest/services/RenewableEnergy/BLM_CA_Renewable_Energy_Projects/FeatureServer
+# blm_ca_renewable_rows: File holds 57 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+blm_ca_renewable_rows,blm_row:CACA009501,blm_acres,2026-10-23T00:00:00Z,545.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA009755,blm_acres,2026-10-23T00:00:00Z,13.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA011688A,blm_acres,2026-10-23T00:00:00Z,308.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA013198,blm_acres,2026-10-23T00:00:00Z,210.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA013528,blm_acres,2026-10-23T00:00:00Z,160.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA013768,blm_acres,2026-10-23T00:00:00Z,159.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA014632,blm_acres,2026-10-23T00:00:00Z,365.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA015549,blm_acres,2026-10-23T00:00:00Z,79.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA015562,blm_acres,2026-10-23T00:00:00Z,345.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA017192,blm_acres,2026-10-23T00:00:00Z,77.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA019136,blm_acres,2026-10-23T00:00:00Z,50.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA037869,blm_acres,2026-10-23T00:00:00Z,30.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA040435,blm_acres,2026-10-23T00:00:00Z,21.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA041695,blm_acres,2026-10-23T00:00:00Z,277.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA042139,blm_acres,2026-10-23T00:00:00Z,52.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA045553,blm_acres,2026-10-23T00:00:00Z,1530.0,wind,Closed
+blm_ca_renewable_rows,blm_row:CACA047848,blm_acres,2026-10-23T00:00:00Z,7245.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA048004,blm_acres,2026-10-23T00:00:00Z,3208.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA048287,blm_acres,2026-10-23T00:00:00Z,37219.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA048649,blm_acres,2026-10-23T00:00:00Z,3720.0,solar,Authorized
+blm_ca_renewable_rows,blm_row:CACA048664,blm_acres,2026-10-23T00:00:00Z,23705.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA048668,blm_acres,2026-10-23T00:00:00Z,3479.0,solar,Authorized
+blm_ca_renewable_rows,blm_row:CACA048669,blm_acres,2026-10-23T00:00:00Z,1680.0,solar,Authorized
+blm_ca_renewable_rows,blm_row:CACA048728,blm_acres,2026-10-23T00:00:00Z,5440.0,solar,Authorized
+blm_ca_renewable_rows,blm_row:CACA048810,blm_acres,2026-10-23T00:00:00Z,5213.0,solar,Pending
+blm_ca_renewable_rows,blm_row:CACA048811,blm_acres,2026-10-23T00:00:00Z,4313.0,solar,Authorized
+blm_ca_renewable_rows,blm_row:CACA048880,blm_acres,2026-10-23T00:00:00Z,1952.0,solar,Authorized
+blm_ca_renewable_rows,blm_row:CACA049397,blm_acres,2026-10-23T00:00:00Z,4917.0,solar,Pending
+blm_ca_renewable_rows,blm_row:CACA049491,blm_acres,2026-10-23T00:00:00Z,1198.0,solar,Authorized
+blm_ca_renewable_rows,blm_row:CACA049584,blm_acres,2026-10-23T00:00:00Z,4437.0,solar,Authorized
+blm_ca_renewable_rows,blm_row:CACA049698,blm_acres,2026-10-23T00:00:00Z,12358.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA049709,blm_acres,2026-10-23T00:00:00Z,13163.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA050390,blm_acres,2026-10-23T00:00:00Z,7724.0,solar,Pending
+blm_ca_renewable_rows,blm_row:CACA050635,blm_acres,2026-10-23T00:00:00Z,4120.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA050636,blm_acres,2026-10-23T00:00:00Z,6535.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA050770,blm_acres,2026-10-23T00:00:00Z,32824.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA051016,blm_acres,2026-10-23T00:00:00Z,11535.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA051552,blm_acres,2026-10-23T00:00:00Z,12195.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA051565,blm_acres,2026-10-23T00:00:00Z,6088.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA051664,blm_acres,2026-10-23T00:00:00Z,2690.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA051772,blm_acres,2026-10-23T00:00:00Z,22867.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA051967,blm_acres,2026-10-23T00:00:00Z,6921.0,solar,Pending
+blm_ca_renewable_rows,blm_row:CACA052362,blm_acres,2026-10-23T00:00:00Z,536.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA052470,blm_acres,2026-10-23T00:00:00Z,15884.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA052537,blm_acres,2026-10-23T00:00:00Z,2082.0,wind,Authorized
+blm_ca_renewable_rows,blm_row:CACA052671,blm_acres,2026-10-23T00:00:00Z,3214.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA052842,blm_acres,2026-10-23T00:00:00Z,5390.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA052858,blm_acres,2026-10-23T00:00:00Z,18791.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA052859,blm_acres,2026-10-23T00:00:00Z,16228.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA052860,blm_acres,2026-10-23T00:00:00Z,23200.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA052977,blm_acres,2026-10-23T00:00:00Z,30487.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA053958,blm_acres,2026-10-23T00:00:00Z,1206.0,wind,Closed
+blm_ca_renewable_rows,blm_row:CACA054293,blm_acres,2026-10-23T00:00:00Z,6088.0,wind,Pending
+blm_ca_renewable_rows,blm_row:CACA056477,blm_acres,2026-10-23T00:00:00Z,0.0,solar,Pending
+blm_ca_renewable_rows,blm_row:CACA056496,blm_acres,2026-10-23T00:00:00Z,0.0,solar,Pending
+blm_ca_renewable_rows,blm_row:CACA056666,blm_acres,2026-10-23T00:00:00Z,0.0,solar,Pending
+blm_ca_renewable_rows,blm_row:CACA056782,blm_acres,2026-10-23T00:00:00Z,2800.0,solar,Pending

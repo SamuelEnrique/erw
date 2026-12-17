@@ -1,0 +1,134 @@
+{
+ "id": "rrs_run",
+ "kind": "run",
+ "title": "Day-ahead price of two of Texas's grid reserves, 1 January to 30 October of each year, 2022 to 2026",
+ "titleLines": 3,
+ "source": "Source: ERCOT (day-ahead ancillary service prices, NP4-181-ER and NP4-188-CD) via ERW (ercot_as_prices_daily). The day-ahead clearing price for each reserve, the mean of 1 January to 30 October, USD a MW for each hour; a price, not the amount bought. 2021 (a storm: $373) not drawn.",
+ "x": [
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2022"
+  },
+  {
+   "i": 1,
+   "label": "2023"
+  },
+  {
+   "i": 2,
+   "label": "2024"
+  },
+  {
+   "i": 3,
+   "label": "2025"
+  },
+  {
+   "i": 4,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 38,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 30,
+   "label": "$30"
+  }
+ ],
+ "series": [
+  {
+   "name": "Responsive reserve",
+   "tone": "cardinal",
+   "values": [
+    19.9021,
+    24.5163,
+    6.4026,
+    2.7918,
+    1.5737
+   ],
+   "nameV": 8
+  },
+  {
+   "name": "Regulation up",
+   "tone": "mark",
+   "values": [
+    21.657,
+    31.0635,
+    6.681,
+    2.9668,
+    2.0582
+   ],
+   "nameV": 38
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a MW for each hour,\nresponsive reserve"
+ },
+ "endWords": [
+  "2026: $1.57, 94% below 2023",
+  "and 92% below 2022"
+ ],
+ "endAt": {
+  "px": 0.97,
+  "py": 0.22
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q577",
+  "rrs_mean": {
+   "2018": 19.046827722772278,
+   "2019": 31.680881518151814,
+   "2020": 11.30475625,
+   "2021": 372.73057788778874,
+   "2022": 19.902051485148515,
+   "2023": 24.516337293729375,
+   "2024": 6.402617434210526,
+   "2025": 2.791816501650165,
+   "2026": 1.5736983498349835
+  },
+  "regup_mean": {
+   "2018": 14.66703498349835,
+   "2019": 26.120781848184816,
+   "2020": 10.457431249999999,
+   "2021": 291.2852118811881,
+   "2022": 21.657004620462047,
+   "2023": 31.063529702970296,
+   "2024": 6.680958552631579,
+   "2025": 2.9668247524752474,
+   "2026": 2.058222442244224
+  }
+ }
+}

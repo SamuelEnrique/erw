@@ -1,0 +1,6 @@
+[{"key": "qf01", "question": "A 75 MW load in ERCOT drawing only from 8 p.m. to 6 a.m. Central through 2025: what did its real-time energy cost at the North hub, and its tons of CO2 at the grid's average rate?"},
+ {"key": "dam", "question": "A 75 MW load in ERCOT drawing only from 8 p.m. to 6 a.m. through 2025: what did its day-ahead energy cost at the North hub, and its tons of CO2 at the grid's average rate?"},
+ {"key": "pb04", "question": "For a flat 100 MW load at ERCOT's North hub through 2025, how far apart were its day-ahead and real-time energy bills in dollars, and how many tons of CO2 did it carry at the grid's average rate?"},
+ {"key": "month", "question": "Which month of 2025 was cheapest at real-time prices for a 75 MW load in ERCOT drawing only from 8 p.m. to 6 a.m.?"},
+ {"key": "nohours", "question": "A 75 MW load in ERCOT drawing only at night in 2025: what did its real-time energy cost?"},
+ {"key": "ran", "question": "What would a 100 MW load that ran only from 10 p.m. to 6 a.m. have paid for day-ahead energy in ERCOT in 2025?"}]

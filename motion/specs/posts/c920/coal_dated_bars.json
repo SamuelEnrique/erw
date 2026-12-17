@@ -1,0 +1,107 @@
+{
+ "id": "coal_dated_bars",
+ "kind": "bars",
+ "title": "Coal power plants retired in 2025 and 2026, and still dated to retire in 2026 and 2027",
+ "titleLines": 3,
+ "source": "Coal generators' capacity, gigawatts, by the year of their retirement date (EIA-860M's retired generators, August 2026's list) or of their planned retirement date (its operating generators, October 2026's list; a planned date can move). Source: U.S. Energy Information Administration, Form EIA-860M, via ERW (eia860m_retired_generators_all, eia860m_operating_generators).",
+ "rows": [
+  {
+   "label": "Retired in 2025",
+   "value": 2.626,
+   "display": "2.6",
+   "tone": "mark",
+   "tick": true,
+   "name": "retired in 2025"
+  },
+  {
+   "label": "Retired in 2026, to August",
+   "value": 0.0,
+   "display": "0.0",
+   "tone": "mark",
+   "tick": true,
+   "name": "retired in 2026 to August"
+  },
+  {
+   "label": "Still dated for 2026",
+   "value": 4.1192,
+   "display": "4.1",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "dated to retire in 2026"
+  },
+  {
+   "label": "Dated for 2027",
+   "value": 7.0775,
+   "display": "7.1",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "dated to retire in 2027"
+  }
+ ],
+ "yMax": 8,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 2,
+   "label": "2"
+  },
+  {
+   "v": 4,
+   "label": "4"
+  },
+  {
+   "v": 6,
+   "label": "6"
+  },
+  {
+   "v": 8,
+   "label": "8 GW"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " GW",
+  "series": 0,
+  "words": "of coal"
+ },
+ "notes": [
+  {
+   "i": 2,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "Colorado, Indiana,",
+    "Michigan, Minnesota"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1398",
+  "gw": {
+   "Retired in 2025": 2.626,
+   "Retired in 2026, to August": 0.0,
+   "Still dated for 2026": 4.1192,
+   "Dated for 2027": 7.0775
+  },
+  "lists": "retired: August 2026; dated: October 2026"
+ }
+}

@@ -1,0 +1,37 @@
+# Chain 920, q583: How much hard coal did the European Union use last winter, against the same months ten years earlier?
+# Built by docs/state/c920/answers/build_af.py, 2026-12-16T11:06:53Z
+# Careful: Eurostat nrg_cb_sffm, the EU27's hard coal (C0100), gross inland deliveries calculated (GID_CAL), tonnes: December 2025 to February 2026 against December 2016 to February 2017. The table starts in January 2016, so the winter ten years earlier (December 2015 to February 2016) is not held whole; the first winter held whole is nine years earlier, and is named as such. Brown coal (C0200) is another line, not added.
+# eurostat_solid_fuels_monthly: Retrieved: 20261024T092356Z (UTC) by warehouse/connectors/eurostat_solid_fuels_monthly.py; the data retrieved 2026-10-24T08:58:15Z; Eurostat's last update 23/10/26 23:00:00
+# eurostat_solid_fuels_monthly: Source: eurostat:nrg_cb_sffm Eurostat, Supply and transformation of solid fuels - monthly data (nrg_cb_sffm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_sffm/default/table
+# eurostat_solid_fuels_monthly: File holds 209040 rows, 2016-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 209040 rows: 0 new, 209040 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2016-12-01T00:00:00Z,20764000.0,w2016,2016-12
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2017-01-01T00:00:00Z,21066338.0,w2016,2017-01
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2017-02-01T00:00:00Z,19508378.0,w2016,2017-02
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2017-12-01T00:00:00Z,19749452.0,w2017,2017-12
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2018-01-01T00:00:00Z,18480980.0,w2017,2018-01
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2018-02-01T00:00:00Z,18246342.0,w2017,2018-02
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2018-12-01T00:00:00Z,18327466.0,w2018,2018-12
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2019-01-01T00:00:00Z,19844592.0,w2018,2019-01
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2019-02-01T00:00:00Z,17043415.0,w2018,2019-02
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2019-12-01T00:00:00Z,13939034.0,w2019,2019-12
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2020-01-01T00:00:00Z,13936420.0,w2019,2020-01
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2020-02-01T00:00:00Z,11904539.0,w2019,2020-02
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2020-12-01T00:00:00Z,14727920.0,w2020,2020-12
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2021-01-01T00:00:00Z,13917106.0,w2020,2021-01
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2021-02-01T00:00:00Z,12697052.0,w2020,2021-02
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2021-12-01T00:00:00Z,16038247.0,w2021,2021-12
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2022-01-01T00:00:00Z,14723758.0,w2021,2022-01
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2022-02-01T00:00:00Z,13684198.0,w2021,2022-02
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2022-12-01T00:00:00Z,14624433.0,w2022,2022-12
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2023-01-01T00:00:00Z,14997177.0,w2022,2023-01
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2023-02-01T00:00:00Z,12766646.0,w2022,2023-02
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2023-12-01T00:00:00Z,10658278.0,w2023,2023-12
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2024-01-01T00:00:00Z,10826030.0,w2023,2024-01
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2024-02-01T00:00:00Z,8432988.0,w2023,2024-02
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2024-12-01T00:00:00Z,10516838.0,w2024,2024-12
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2025-01-01T00:00:00Z,10803837.0,w2024,2025-01
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2025-02-01T00:00:00Z,9589723.0,w2024,2025-02
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2025-12-01T00:00:00Z,9474766.0,w2025,2025-12
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2026-01-01T00:00:00Z,9677540.0,w2025,2026-01
+eurostat_solid_fuels_monthly,eurostat_sff:EU27_2020:C0100,flow:GID_CAL,2026-02-01T00:00:00Z,8900334.0,w2025,2026-02

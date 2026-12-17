@@ -1,0 +1,158 @@
+{
+ "id": "spikes_bars",
+ "kind": "bars",
+ "title": "Fifteen-minute prices of $1,000 per MWh or more in Texas, January to mid-December",
+ "titleLines": 2,
+ "source": "Source: ERCOT real-time settlement point prices, hub average, via ERW (ercot_peak_premium_annual, peak premium method). 1 January to 14 December of each year. Every interval of the year, ERCOT's hub average.",
+ "rows": [
+  {
+   "label": "2018",
+   "value": 42,
+   "display": "42",
+   "tone": "ink",
+   "tick": true,
+   "name": "2018"
+  },
+  {
+   "label": "2019",
+   "value": 105,
+   "display": "105",
+   "tone": "ink",
+   "tick": true,
+   "name": "2019"
+  },
+  {
+   "label": "2020",
+   "value": 20,
+   "display": "20",
+   "tone": "ink",
+   "tick": true,
+   "name": "2020"
+  },
+  {
+   "label": "2021",
+   "value": 645,
+   "display": "645",
+   "tone": "ink",
+   "tick": true,
+   "name": "2021"
+  },
+  {
+   "label": "2022",
+   "value": 120,
+   "display": "120",
+   "tone": "ink",
+   "tick": true,
+   "name": "2022"
+  },
+  {
+   "label": "2023",
+   "value": 236,
+   "display": "236",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2023"
+  },
+  {
+   "label": "2024",
+   "value": 32,
+   "display": "32",
+   "tone": "ink",
+   "tick": true,
+   "name": "2024"
+  },
+  {
+   "label": "2025",
+   "value": 9,
+   "display": "9",
+   "tone": "ink",
+   "tick": true,
+   "name": "2025"
+  },
+  {
+   "label": "2026",
+   "value": 4,
+   "display": "4",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026"
+  }
+ ],
+ "yMax": 700,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 200,
+   "label": "200"
+  },
+  {
+   "v": 400,
+   "label": "400"
+  },
+  {
+   "v": 600,
+   "label": "600 intervals"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "intervals at $1,000 or more:"
+ },
+ "holdRow": 8,
+ "notes": [
+  {
+   "i": 3,
+   "dx": 0,
+   "dy": -10,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "Winter Storm Uri"
+   ]
+  },
+  {
+   "i": 8,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "2026: 4"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q807",
+  "intervals_at_or_above_1000": {
+   "2018": 42,
+   "2019": 105,
+   "2020": 20,
+   "2021": 645,
+   "2022": 120,
+   "2023": 236,
+   "2024": 32,
+   "2025": 9,
+   "2026": 4
+  }
+ }
+}

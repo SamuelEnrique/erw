@@ -1,0 +1,24 @@
+# Chain 920, q1085: How much crude oil did America's refineries run from 1 September to 16 October 2026, against the same weeks of each year held?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
+# Careful: EIA's weekly US refiner net input of crude oil (thousand barrels a day), the mean of the weeks ending 1 September to 16 October of each year held; against EIA's weekly operable crude distillation capacity the same weeks.
+# eia_refinery_weekly: Retrieved: 20261021T214804Z (UTC) by warehouse/connectors/eia_refinery_weekly.py; 0 requests of 19
+# eia_refinery_weekly: Source: eia:petroleum/pnp/wiup U.S. Energy Information Administration, Weekly Petroleum Status Report, refinery inputs and utilization (API v2, route petroleum/pnp/wiup), https://www.eia.gov/petroleum/supply/weekly/
+# eia_refinery_weekly: File holds 50753 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2010-09-01T00:00:00Z,14524.142857142857,weeks ending 1 September to 16 October (kb/d),2010
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2011-09-01T00:00:00Z,15001.42857142857,weeks ending 1 September to 16 October (kb/d),2011
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2012-09-01T00:00:00Z,14712.5,weeks ending 1 September to 16 October (kb/d),2012
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2013-09-01T00:00:00Z,15464.166666666666,weeks ending 1 September to 16 October (kb/d),2013
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2014-09-01T00:00:00Z,15902.333333333334,weeks ending 1 September to 16 October (kb/d),2014
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2015-09-01T00:00:00Z,15851.285714285714,weeks ending 1 September to 16 October (kb/d),2015
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2016-09-01T00:00:00Z,16219.285714285714,weeks ending 1 September to 16 October (kb/d),2016
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2017-09-01T00:00:00Z,15374.57142857143,weeks ending 1 September to 16 October (kb/d),2017
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2018-09-01T00:00:00Z,16822.0,weeks ending 1 September to 16 October (kb/d),2018
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2019-09-01T00:00:00Z,16304.0,weeks ending 1 September to 16 October (kb/d),2019
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2020-09-01T00:00:00Z,13394.714285714286,weeks ending 1 September to 16 October (kb/d),2020
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2021-09-01T00:00:00Z,15035.142857142857,weeks ending 1 September to 16 October (kb/d),2021
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2022-09-01T00:00:00Z,15893.0,weeks ending 1 September to 16 October (kb/d),2022
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2023-09-01T00:00:00Z,15999.0,weeks ending 1 September to 16 October (kb/d),2023
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2024-09-01T00:00:00Z,16104.166666666666,weeks ending 1 September to 16 October (kb/d),2024
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2025-09-01T00:00:00Z,16218.833333333334,weeks ending 1 September to 16 October (kb/d),2025
+eia_refinery_weekly,eia_refinery:WCRRIUS2,"refinery_net_input, mean",2026-09-01T00:00:00Z,16818.285714285714,weeks ending 1 September to 16 October (kb/d),2026

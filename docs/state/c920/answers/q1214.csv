@@ -1,0 +1,27 @@
+# Chain 920, q1214: How much lithium did the world mine in 2025, against 2021?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
+# Careful: USGS Mineral Commodity Summaries 2026, lithium, world mine production by country, metric tons of lithium content (USGS rounds the world total; 2025 is its estimate). The table holds 2024 and 2025 only, so 2021 is not answered; 2024 is given beside.
+# usgs_mcs_critical_minerals: Retrieved: 20261023T135654Z (UTC) by warehouse/connectors/usgs_mcs.py; the file retrieved 2026-10-23T12:33:41Z
+# usgs_mcs_critical_minerals: Source: usgs:mcs_2026_data U.S. Geological Survey, 2026, Mineral Commodity Summaries 2026 Data Release, Commodity Salient U.S. and World Statistics; Mineral commodity summaries 2026, https://doi.org/10.3133/mcs2026, https://www.sciencebase.gov/catalog/item/69837e43b66b01367d7ec7c7
+# usgs_mcs_critical_minerals: File holds 1600 rows, one snapshot; the previous file held 692 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+usgs_mcs_critical_minerals,usgs_mcs:lithium:argentina:mine_production,production,2024-01-01T00:00:00Z,13800.0,lithium mine production (t of lithium content),argentina 2024
+usgs_mcs_critical_minerals,usgs_mcs:lithium:argentina:mine_production,production,2025-01-01T00:00:00Z,23000.0,lithium mine production (t of lithium content),argentina 2025
+usgs_mcs_critical_minerals,usgs_mcs:lithium:australia:mine_production,production,2024-01-01T00:00:00Z,82700.0,lithium mine production (t of lithium content),australia 2024
+usgs_mcs_critical_minerals,usgs_mcs:lithium:australia:mine_production,production,2025-01-01T00:00:00Z,92000.0,lithium mine production (t of lithium content),australia 2025
+usgs_mcs_critical_minerals,usgs_mcs:lithium:brazil:mine_production,production,2024-01-01T00:00:00Z,10200.0,lithium mine production (t of lithium content),brazil 2024
+usgs_mcs_critical_minerals,usgs_mcs:lithium:brazil:mine_production,production,2025-01-01T00:00:00Z,12000.0,lithium mine production (t of lithium content),brazil 2025
+usgs_mcs_critical_minerals,usgs_mcs:lithium:canada:mine_production,production,2024-01-01T00:00:00Z,4820.0,lithium mine production (t of lithium content),canada 2024
+usgs_mcs_critical_minerals,usgs_mcs:lithium:canada:mine_production,production,2025-01-01T00:00:00Z,5600.0,lithium mine production (t of lithium content),canada 2025
+usgs_mcs_critical_minerals,usgs_mcs:lithium:chile:mine_production,production,2024-01-01T00:00:00Z,48900.0,lithium mine production (t of lithium content),chile 2024
+usgs_mcs_critical_minerals,usgs_mcs:lithium:chile:mine_production,production,2025-01-01T00:00:00Z,56000.0,lithium mine production (t of lithium content),chile 2025
+usgs_mcs_critical_minerals,usgs_mcs:lithium:china:mine_production,production,2024-01-01T00:00:00Z,41400.0,lithium mine production (t of lithium content),china 2024
+usgs_mcs_critical_minerals,usgs_mcs:lithium:china:mine_production,production,2025-01-01T00:00:00Z,62000.0,lithium mine production (t of lithium content),china 2025
+usgs_mcs_critical_minerals,usgs_mcs:lithium:mali:mine_production,production,2024-01-01T00:00:00Z,770.0,lithium mine production (t of lithium content),mali 2024
+usgs_mcs_critical_minerals,usgs_mcs:lithium:mali:mine_production,production,2025-01-01T00:00:00Z,9400.0,lithium mine production (t of lithium content),mali 2025
+usgs_mcs_critical_minerals,usgs_mcs:lithium:portugal:mine_production,production,2024-01-01T00:00:00Z,380.0,lithium mine production (t of lithium content),portugal 2024
+usgs_mcs_critical_minerals,usgs_mcs:lithium:portugal:mine_production,production,2025-01-01T00:00:00Z,380.0,lithium mine production (t of lithium content),portugal 2025
+usgs_mcs_critical_minerals,usgs_mcs:lithium:world_total:mine_production_rounded,production,2024-01-01T00:00:00Z,222000.0,lithium mine production (t of lithium content),world_total 2024
+usgs_mcs_critical_minerals,usgs_mcs:lithium:world_total:mine_production_rounded,production,2025-01-01T00:00:00Z,290000.0,lithium mine production (t of lithium content),world_total 2025
+usgs_mcs_critical_minerals,usgs_mcs:lithium:zimbabwe:mine_production,production,2024-01-01T00:00:00Z,20000.0,lithium mine production (t of lithium content),zimbabwe 2024
+usgs_mcs_critical_minerals,usgs_mcs:lithium:zimbabwe:mine_production,production,2025-01-01T00:00:00Z,28000.0,lithium mine production (t of lithium content),zimbabwe 2025

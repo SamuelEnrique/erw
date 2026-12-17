@@ -1,0 +1,10 @@
+Q: Would a 300 MW data center have emitted fewer tons of CO2 in CAISO or in ERCOT in 2025 at the average rate, and what would its power have cost in each?
+   pick: None | ('place', ["How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before? (It stands in for New York's large-load waits, which the warehouse cannot answer honestly.)", 'caiso'])
+Q: What did a 200 MW data center pay for day-ahead energy in ERCOT in 2025?
+   pick: None | ('measure', ["How much of the large load ERCOT has approved to energize was drawing power at its joint peak, in the latest report and a year before? (It stands in for New York's large-load waits, which the warehouse cannot answer honestly.)", 'pay'])
+Q: How many tons of CO2 did a 200 MW data center carry in CAISO in 2025?
+   pick: None | ('none', [])
+Q: How many MW of data center load are planned in Texas, and what will it cost?
+   pick: None | ('none', ['the ERW answers from what was published, not forecasts'])
+Q: Would a flat 300 MW data center have emitted fewer tons of CO2 in CAISO or in ERCOT in 2025 at the average rate, and what would its power have cost in each?
+   pick: flat_load_dollars_tons | ('matched', ['flat', ' load', ' mw ', 'paid'])

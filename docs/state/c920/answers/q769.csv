@@ -1,0 +1,7 @@
+# Chain 920, q769: What does the ERW's own demand forecast expect for Christmas Day 2026, against the days around it?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
+# Careful: Refused as asked: the ERW's demand forecasts held are for six target days, 27 November to 16 December 2026; no forecast of Christmas Day is held.
+# predict_demand_forecasts: Retrieved: 20261215T222616Z (UTC) by warehouse/predict/predict_tables.py, from site/data/predict/ledger_demand.csv (written by warehouse/predict/run.py)
+# predict_demand_forecasts: Source: erw:predict the ERW's own forecast, from eia930_ba_demand_hourly (U.S. Energy Information Administration, Form EIA-930, public), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/predict.md
+# predict_demand_forecasts: File holds 7728 rows, one snapshot; the previous file held 7752 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label

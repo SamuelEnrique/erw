@@ -1,0 +1,223 @@
+# Chain 920, q157: Does the US buy electricity from Canada, and how much against what it sells back?
+# Built by docs/state/c920/answers/build_j.py, 2026-12-15T20:39:06Z
+# Careful: EIA-930, hourly interchange between Canada and the five US regions that touch it (Central, Midwest, New England, New York, Northwest), as the US balancing authorities report it, MWh, January to November of 2025 and 2026, hours where Canada sent power south and hours where it took power north summed apart. Mexico is not in it.
+# eia930_region_pair_hourly: Source: erw:eia930_ba_interchange_hourly the ERW's eia930_ba_interchange_hourly, summed by region pair, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/eia930_region_hourly.md
+# eia930_region_pair_hourly: Retrieved: 20261215T181134Z (UTC) by warehouse/connectors/eia930_ba_interchange_hourly.py
+# eia930_region_pair_hourly: File holds 1836863 rows, 2018-07-01T04:00:00Z to 2026-12-14T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-01-01T00:00:00Z,27891.0,s2025,2025-01
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-01-01T00:00:00Z,6795.0,n2025,2025-01
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 672 hours where positive (MWh, Canada to the US)",2025-02-01T00:00:00Z,33190.0,s2025,2025-02
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 672 hours where negative (MWh, the US to Canada)",2025-02-01T00:00:00Z,2292.0,n2025,2025-02
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-03-01T00:00:00Z,15000.0,s2025,2025-03
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-03-01T00:00:00Z,1243.0,n2025,2025-03
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-04-01T00:00:00Z,35915.0,s2025,2025-04
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-04-01T00:00:00Z,317.0,n2025,2025-04
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-05-01T00:00:00Z,33450.0,s2025,2025-05
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-05-01T00:00:00Z,1357.0,n2025,2025-05
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-06-01T00:00:00Z,43374.0,s2025,2025-06
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-06-01T00:00:00Z,2544.0,n2025,2025-06
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-07-01T00:00:00Z,57320.0,s2025,2025-07
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-07-01T00:00:00Z,2735.0,n2025,2025-07
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-08-01T00:00:00Z,75820.0,s2025,2025-08
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-08-01T00:00:00Z,428.0,n2025,2025-08
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 672 hours where positive (MWh, Canada to the US)",2025-09-01T00:00:00Z,57282.0,s2025,2025-09
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 672 hours where negative (MWh, the US to Canada)",2025-09-01T00:00:00Z,2060.0,n2025,2025-09
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-10-01T00:00:00Z,29099.0,s2025,2025-10
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-10-01T00:00:00Z,4216.0,n2025,2025-10
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 599 hours where positive (MWh, Canada to the US)",2025-11-01T00:00:00Z,85387.0,s2025,2025-11
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 599 hours where negative (MWh, the US to Canada)",2025-11-01T00:00:00Z,5253.0,n2025,2025-11
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 547 hours where positive (MWh, Canada to the US)",2026-03-01T00:00:00Z,19781.0,s2026,2026-03
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 547 hours where negative (MWh, the US to Canada)",2026-03-01T00:00:00Z,3749.0,n2026,2026-03
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-04-01T00:00:00Z,35417.0,s2026,2026-04
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-04-01T00:00:00Z,431.0,n2026,2026-04
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 461 hours where positive (MWh, Canada to the US)",2026-05-01T00:00:00Z,34789.0,s2026,2026-05
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 461 hours where negative (MWh, the US to Canada)",2026-05-01T00:00:00Z,1757.0,n2026,2026-05
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 523 hours where positive (MWh, Canada to the US)",2026-06-01T00:00:00Z,59023.0,s2026,2026-06
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 523 hours where negative (MWh, the US to Canada)",2026-06-01T00:00:00Z,25.0,n2026,2026-06
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-07-01T00:00:00Z,98572.0,s2026,2026-07
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-07-01T00:00:00Z,25.0,n2026,2026-07
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-08-01T00:00:00Z,97662.0,s2026,2026-08
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-08-01T00:00:00Z,2.0,n2026,2026-08
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-09-01T00:00:00Z,52422.0,s2026,2026-09
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-09-01T00:00:00Z,11.0,n2026,2026-09
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-10-01T00:00:00Z,56033.0,s2026,2026-10
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-10-01T00:00:00Z,110.0,n2026,2026-10
+eia930_region_pair_hourly,eia930:CAN-CENT,"interchange_mw summed over the month's 695 hours where positive (MWh, Canada to the US)",2026-11-01T00:00:00Z,46823.0,s2026,2026-11
+eia930_region_pair_hourly,eia930:CAN-CENT,"minus interchange_mw summed over the month's 695 hours where negative (MWh, the US to Canada)",2026-11-01T00:00:00Z,350.0,n2026,2026-11
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-01-01T00:00:00Z,366839.0,s2025,2025-01
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-01-01T00:00:00Z,83288.0,n2025,2025-01
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 672 hours where positive (MWh, Canada to the US)",2025-02-01T00:00:00Z,131718.0,s2025,2025-02
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 672 hours where negative (MWh, the US to Canada)",2025-02-01T00:00:00Z,273838.0,n2025,2025-02
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-03-01T00:00:00Z,454692.0,s2025,2025-03
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-03-01T00:00:00Z,48856.0,n2025,2025-03
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-04-01T00:00:00Z,990308.0,s2025,2025-04
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-04-01T00:00:00Z,9374.0,n2025,2025-04
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-05-01T00:00:00Z,1274466.0,s2025,2025-05
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-05-01T00:00:00Z,8.0,n2025,2025-05
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-06-01T00:00:00Z,834326.0,s2025,2025-06
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-06-01T00:00:00Z,5151.0,n2025,2025-06
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-07-01T00:00:00Z,254399.0,s2025,2025-07
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-07-01T00:00:00Z,171306.0,n2025,2025-07
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-08-01T00:00:00Z,118955.0,s2025,2025-08
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-08-01T00:00:00Z,301605.0,n2025,2025-08
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-09-01T00:00:00Z,119389.0,s2025,2025-09
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-09-01T00:00:00Z,167877.0,n2025,2025-09
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-10-01T00:00:00Z,197432.0,s2025,2025-10
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-10-01T00:00:00Z,139950.0,n2025,2025-10
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-11-01T00:00:00Z,35750.0,s2025,2025-11
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-11-01T00:00:00Z,498098.0,n2025,2025-11
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-01-01T00:00:00Z,42534.0,s2026,2026-01
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-01-01T00:00:00Z,411875.0,n2026,2026-01
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 672 hours where positive (MWh, Canada to the US)",2026-02-01T00:00:00Z,73827.0,s2026,2026-02
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 672 hours where negative (MWh, the US to Canada)",2026-02-01T00:00:00Z,308971.0,n2026,2026-02
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-03-01T00:00:00Z,385595.0,s2026,2026-03
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-03-01T00:00:00Z,110333.0,n2026,2026-03
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-04-01T00:00:00Z,733288.0,s2026,2026-04
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-04-01T00:00:00Z,27512.0,n2026,2026-04
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-05-01T00:00:00Z,1283266.0,s2026,2026-05
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-05-01T00:00:00Z,2282.0,n2026,2026-05
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-06-01T00:00:00Z,1806907.0,s2026,2026-06
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-06-01T00:00:00Z,0.0,n2026,2026-06
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-07-01T00:00:00Z,2118753.0,s2026,2026-07
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-07-01T00:00:00Z,0.0,n2026,2026-07
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-08-01T00:00:00Z,1835339.0,s2026,2026-08
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-08-01T00:00:00Z,0.0,n2026,2026-08
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-09-01T00:00:00Z,1525657.0,s2026,2026-09
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-09-01T00:00:00Z,0.0,n2026,2026-09
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-10-01T00:00:00Z,1243625.0,s2026,2026-10
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-10-01T00:00:00Z,80.0,n2026,2026-10
+eia930_region_pair_hourly,eia930:CAN-MIDW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-11-01T00:00:00Z,979991.0,s2026,2026-11
+eia930_region_pair_hourly,eia930:CAN-MIDW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-11-01T00:00:00Z,127.0,n2026,2026-11
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-01-01T00:00:00Z,1596990.0,s2025,2025-01
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-01-01T00:00:00Z,0.0,n2025,2025-01
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 672 hours where positive (MWh, Canada to the US)",2025-02-01T00:00:00Z,1262795.0,s2025,2025-02
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 672 hours where negative (MWh, the US to Canada)",2025-02-01T00:00:00Z,723.0,n2025,2025-02
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-03-01T00:00:00Z,253025.0,s2025,2025-03
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-03-01T00:00:00Z,54598.0,n2025,2025-03
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-04-01T00:00:00Z,250924.0,s2025,2025-04
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-04-01T00:00:00Z,1907.0,n2025,2025-04
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-05-01T00:00:00Z,172371.0,s2025,2025-05
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-05-01T00:00:00Z,7498.0,n2025,2025-05
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-06-01T00:00:00Z,308373.0,s2025,2025-06
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-06-01T00:00:00Z,696.0,n2025,2025-06
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-07-01T00:00:00Z,476826.0,s2025,2025-07
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-07-01T00:00:00Z,1547.0,n2025,2025-07
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-08-01T00:00:00Z,173048.0,s2025,2025-08
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-08-01T00:00:00Z,119992.0,n2025,2025-08
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-09-01T00:00:00Z,122823.0,s2025,2025-09
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-09-01T00:00:00Z,35404.0,n2025,2025-09
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-10-01T00:00:00Z,116526.0,s2025,2025-10
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-10-01T00:00:00Z,151803.0,n2025,2025-10
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-11-01T00:00:00Z,52782.0,s2025,2025-11
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-11-01T00:00:00Z,547490.0,n2025,2025-11
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-01-01T00:00:00Z,316871.0,s2026,2026-01
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-01-01T00:00:00Z,137233.0,n2026,2026-01
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 672 hours where positive (MWh, Canada to the US)",2026-02-01T00:00:00Z,415764.0,s2026,2026-02
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 672 hours where negative (MWh, the US to Canada)",2026-02-01T00:00:00Z,48.0,n2026,2026-02
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-03-01T00:00:00Z,178108.0,s2026,2026-03
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-03-01T00:00:00Z,3751.0,n2026,2026-03
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-04-01T00:00:00Z,53869.0,s2026,2026-04
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-04-01T00:00:00Z,259486.0,n2026,2026-04
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-05-01T00:00:00Z,109072.0,s2026,2026-05
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-05-01T00:00:00Z,214633.0,n2026,2026-05
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-06-01T00:00:00Z,150586.0,s2026,2026-06
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-06-01T00:00:00Z,160047.0,n2026,2026-06
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-07-01T00:00:00Z,212185.0,s2026,2026-07
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-07-01T00:00:00Z,107844.0,n2026,2026-07
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-08-01T00:00:00Z,147637.0,s2026,2026-08
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-08-01T00:00:00Z,107421.0,n2026,2026-08
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-09-01T00:00:00Z,91226.0,s2026,2026-09
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-09-01T00:00:00Z,400021.0,n2026,2026-09
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-10-01T00:00:00Z,39632.0,s2026,2026-10
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-10-01T00:00:00Z,118608.0,n2026,2026-10
+eia930_region_pair_hourly,eia930:CAN-NE,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-11-01T00:00:00Z,35783.0,s2026,2026-11
+eia930_region_pair_hourly,eia930:CAN-NE,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-11-01T00:00:00Z,247668.0,n2026,2026-11
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-01-01T00:00:00Z,201136.0,s2025,2025-01
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-01-01T00:00:00Z,211153.0,n2025,2025-01
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 672 hours where positive (MWh, Canada to the US)",2025-02-01T00:00:00Z,85038.0,s2025,2025-02
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 672 hours where negative (MWh, the US to Canada)",2025-02-01T00:00:00Z,322335.0,n2025,2025-02
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-03-01T00:00:00Z,9123.0,s2025,2025-03
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-03-01T00:00:00Z,942747.0,n2025,2025-03
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-04-01T00:00:00Z,21506.0,s2025,2025-04
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-04-01T00:00:00Z,747627.0,n2025,2025-04
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-05-01T00:00:00Z,80709.0,s2025,2025-05
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-05-01T00:00:00Z,477712.0,n2025,2025-05
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-06-01T00:00:00Z,109366.0,s2025,2025-06
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-06-01T00:00:00Z,311801.0,n2025,2025-06
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-07-01T00:00:00Z,272414.0,s2025,2025-07
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-07-01T00:00:00Z,236538.0,n2025,2025-07
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-08-01T00:00:00Z,479025.0,s2025,2025-08
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-08-01T00:00:00Z,103462.0,n2025,2025-08
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-09-01T00:00:00Z,556080.0,s2025,2025-09
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-09-01T00:00:00Z,61299.0,n2025,2025-09
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-10-01T00:00:00Z,158052.0,s2025,2025-10
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-10-01T00:00:00Z,303423.0,n2025,2025-10
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-11-01T00:00:00Z,49852.0,s2025,2025-11
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-11-01T00:00:00Z,492102.0,n2025,2025-11
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-01-01T00:00:00Z,439522.0,s2026,2026-01
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-01-01T00:00:00Z,172488.0,n2026,2026-01
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 672 hours where positive (MWh, Canada to the US)",2026-02-01T00:00:00Z,318193.0,s2026,2026-02
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 672 hours where negative (MWh, the US to Canada)",2026-02-01T00:00:00Z,129074.0,n2026,2026-02
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-03-01T00:00:00Z,84424.0,s2026,2026-03
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-03-01T00:00:00Z,534247.0,n2026,2026-03
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-04-01T00:00:00Z,557395.0,s2026,2026-04
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-04-01T00:00:00Z,93215.0,n2026,2026-04
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-05-01T00:00:00Z,1133547.0,s2026,2026-05
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-05-01T00:00:00Z,1963.0,n2026,2026-05
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-06-01T00:00:00Z,990041.0,s2026,2026-06
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-06-01T00:00:00Z,5458.0,n2026,2026-06
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-07-01T00:00:00Z,1356989.0,s2026,2026-07
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-07-01T00:00:00Z,2470.0,n2026,2026-07
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-08-01T00:00:00Z,1119419.0,s2026,2026-08
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-08-01T00:00:00Z,1143.0,n2026,2026-08
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-09-01T00:00:00Z,1356803.0,s2026,2026-09
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-09-01T00:00:00Z,0.0,n2026,2026-09
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-10-01T00:00:00Z,902894.0,s2026,2026-10
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-10-01T00:00:00Z,3842.0,n2026,2026-10
+eia930_region_pair_hourly,eia930:CAN-NW,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-11-01T00:00:00Z,143078.0,s2026,2026-11
+eia930_region_pair_hourly,eia930:CAN-NW,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-11-01T00:00:00Z,202345.0,n2026,2026-11
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-01-01T00:00:00Z,1323704.0,s2025,2025-01
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-01-01T00:00:00Z,434.0,n2025,2025-01
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 672 hours where positive (MWh, Canada to the US)",2025-02-01T00:00:00Z,728321.0,s2025,2025-02
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 672 hours where negative (MWh, the US to Canada)",2025-02-01T00:00:00Z,14801.0,n2025,2025-02
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-03-01T00:00:00Z,54680.0,s2025,2025-03
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-03-01T00:00:00Z,245384.0,n2025,2025-03
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-04-01T00:00:00Z,293958.0,s2025,2025-04
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-04-01T00:00:00Z,68725.0,n2025,2025-04
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-05-01T00:00:00Z,320471.0,s2025,2025-05
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-05-01T00:00:00Z,124481.0,n2025,2025-05
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-06-01T00:00:00Z,356242.0,s2025,2025-06
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-06-01T00:00:00Z,138674.0,n2025,2025-06
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-07-01T00:00:00Z,534400.0,s2025,2025-07
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-07-01T00:00:00Z,105045.0,n2025,2025-07
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-08-01T00:00:00Z,57004.0,s2025,2025-08
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-08-01T00:00:00Z,461105.0,n2025,2025-08
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-09-01T00:00:00Z,110619.0,s2025,2025-09
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-09-01T00:00:00Z,277151.0,n2025,2025-09
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2025-10-01T00:00:00Z,51078.0,s2025,2025-10
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2025-10-01T00:00:00Z,354212.0,n2025,2025-10
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2025-11-01T00:00:00Z,79751.0,s2025,2025-11
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2025-11-01T00:00:00Z,271082.0,n2025,2025-11
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-01-01T00:00:00Z,384289.0,s2026,2026-01
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-01-01T00:00:00Z,27811.0,n2026,2026-01
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 672 hours where positive (MWh, Canada to the US)",2026-02-01T00:00:00Z,350468.0,s2026,2026-02
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 672 hours where negative (MWh, the US to Canada)",2026-02-01T00:00:00Z,43657.0,n2026,2026-02
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-03-01T00:00:00Z,102270.0,s2026,2026-03
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-03-01T00:00:00Z,201110.0,n2026,2026-03
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-04-01T00:00:00Z,92620.0,s2026,2026-04
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-04-01T00:00:00Z,220299.0,n2026,2026-04
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-05-01T00:00:00Z,344147.0,s2026,2026-05
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-05-01T00:00:00Z,105973.0,n2026,2026-05
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-06-01T00:00:00Z,281494.0,s2026,2026-06
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-06-01T00:00:00Z,76335.0,n2026,2026-06
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-07-01T00:00:00Z,341505.0,s2026,2026-07
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-07-01T00:00:00Z,127464.0,n2026,2026-07
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-08-01T00:00:00Z,242701.0,s2026,2026-08
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-08-01T00:00:00Z,151834.0,n2026,2026-08
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-09-01T00:00:00Z,298424.0,s2026,2026-09
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-09-01T00:00:00Z,176677.0,n2026,2026-09
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 744 hours where positive (MWh, Canada to the US)",2026-10-01T00:00:00Z,278080.0,s2026,2026-10
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 744 hours where negative (MWh, the US to Canada)",2026-10-01T00:00:00Z,129414.0,n2026,2026-10
+eia930_region_pair_hourly,eia930:CAN-NY,"interchange_mw summed over the month's 720 hours where positive (MWh, Canada to the US)",2026-11-01T00:00:00Z,330763.0,s2026,2026-11
+eia930_region_pair_hourly,eia930:CAN-NY,"minus interchange_mw summed over the month's 720 hours where negative (MWh, the US to Canada)",2026-11-01T00:00:00Z,90166.0,n2026,2026-11

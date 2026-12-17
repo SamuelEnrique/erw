@@ -1,0 +1,16 @@
+# Chain 920, q1066: Which state added the most battery power to its grid from January to October 2026, and how much?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:57:20Z
+# Careful: Refused as asked: the ERW's storage build-out (from EIA's generator inventory) is by grid operator, the rest of the US and the total, not by state. Each one's operating battery MW at the end of October 2026 less that at the end of December 2025, and the same for 2025 (October 2025 less December 2024).
+# storage_buildout_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261125T160125Z-github (2026-11-25T16:01:25Z); that run's own header of the table follows
+# storage_buildout_monthly: Retrieved: 20261125T150739Z (UTC) by warehouse/derived/storage_buildout.py
+# storage_buildout_monthly: Source: erw:storage_buildout ERW derived table, storage build-out method (docs/methods/storage_buildout.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage_buildout.md
+table,entity,variable,ts_utc,value,role,label
+storage_buildout_monthly,iso:caiso,"battery_operating_mw, added",2026-10-01T00:00:00Z,1488.2000000000007,"added, January to October 2026 (MW)",caiso
+storage_buildout_monthly,iso:ercot,"battery_operating_mw, added",2026-10-01T00:00:00Z,5695.600000000002,"added, January to October 2026 (MW)",ercot
+storage_buildout_monthly,iso:isone,"battery_operating_mw, added",2026-10-01T00:00:00Z,249.9999999999999,"added, January to October 2026 (MW)",isone
+storage_buildout_monthly,iso:miso,"battery_operating_mw, added",2026-10-01T00:00:00Z,372.0000000000001,"added, January to October 2026 (MW)",miso
+storage_buildout_monthly,iso:nyiso,"battery_operating_mw, added",2026-10-01T00:00:00Z,13.5,"added, January to October 2026 (MW)",nyiso
+storage_buildout_monthly,us:outside_isos,"battery_operating_mw, added",2026-10-01T00:00:00Z,5051.9,"added, January to October 2026 (MW)",outside_isos
+storage_buildout_monthly,iso:pjm,"battery_operating_mw, added",2026-10-01T00:00:00Z,178.80000000000007,"added, January to October 2026 (MW)",pjm
+storage_buildout_monthly,iso:spp,"battery_operating_mw, added",2026-10-01T00:00:00Z,39.0,"added, January to October 2026 (MW)",spp
+storage_buildout_monthly,us:total,"battery_operating_mw, added",2026-10-01T00:00:00Z,13089.0,"added, January to October 2026 (MW)",total

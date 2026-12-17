@@ -1,0 +1,114 @@
+ok   homebill: 51 held (50 states and DC): said 51, figure 51
+ok   homebill: twelve months of 2025: said 12, figure 12
+ok   homebill: 2025: said {'2025'}, figure {'2025'}
+ok   homebill: AL bill as route 1: said 2211.689912875222, figure 2211.689912875222
+ok   homebill: AL cents as route 1: said 16.090653874023435, figure 16.090653874023438
+ok   homebill: MA bill as route 1: said 2172.820047658025, figure 2172.820047658025
+ok   homebill: MA cents as route 1: said 30.4050690579159, figure 30.4050690579159
+ok   homebill: GA bill as route 1: said 1904.2377929733477, figure 1904.2377929733477
+ok   homebill: GA cents as route 1: said 14.739997131750027, figure 14.739997131750027
+ok   homebill: HI bill as route 1: said 2494.720817644795, figure 2494.720817644795
+ok   homebill: HI cents as route 1: said 40.39573990810514, figure 40.39573990810514
+ok   homebill: NM bill as route 1: said 1135.8023002278596, figure 1135.8023002278596
+ok   homebill: NM cents as route 1: said 14.846840329969817, figure 14.846840329969817
+ok   homebill: OH bill as route 1: said 1772.9881560381386, figure 1772.9881560381386
+ok   homebill: OH cents as route 1: said 16.90400098769012, figure 16.90400098769012
+ok   homebill: US bill as route 1: said 1808.2457214072524, figure 1808.2457214072524
+ok   homebill: south bill as route 1: said 1951.6074059712246, figure 1951.6074059712246
+ok   homebill: south cents as route 1: said 14.890653040060332, figure 14.890653040060332
+ok   homebill: neng bill as route 1: said 2132.504907691581, figure 2132.504907691581
+ok   homebill: neng cents as route 1: said 28.843685165437854, figure 28.843685165437854
+ok   homebill: South $1,952: said 1952, figure 1952
+ok   homebill: New England $2,133: said 2133, figure 2133
+ok   homebill: US $1,808: said 1808, figure 1808
+ok   homebill: 14.9 cents: said 14.9, figure 14.9
+ok   homebill: 28.8 cents: said 28.8, figure 28.8
+ok   homebill: US 17.2 cents: said 17.2, figure 17.2
+ok   homebill: 1.8 times the use: said 1.8, figure 1.8
+ok   homebill: nearly twice the price (1.9): said 1.9, figure 1.9
+ok   homebill: only 9% more a year: said 9, figure 9
+ok   homebill: Alabama $2,212: said 2212, figure 2212
+ok   homebill: Massachusetts $2,173: said 2173, figure 2173
+ok   homebill: south twelve months of customers a state: said 204, figure 204
+ok   homebill: south all energy 2024 as route 1: said 2172.5294497263926, figure 2172.5294497263926
+ok   homebill: neng twelve months of customers a state: said 72, figure 72
+ok   homebill: neng all energy 2024 as route 1: said 3528.7188364859962, figure 3528.718836485997
+ok   homebill: New England all energy $3,529: said 3529, figure 3529
+ok   homebill: South all energy $2,173: said 2173, figure 2173
+ok   homebill map: lowest: said 'NM', figure 'NM'
+ok   homebill map: highest: said 'HI', figure 'HI'
+ok   homebill price map: lowest: said 'ND', figure 'ND'
+ok   homebill price map: Idaho second, the same to a tenth: said ('ID', 11.8), figure ('ID', 11.8)
+ok   homebill price map: highest: said 'HI', figure 'HI'
+ok   xmas: every day of December 2025: said [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31], figure [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+ok   xmas: Eve as route 1: said 10531704.0, figure 10531704.0
+ok   xmas: Day as route 1: said 9992574.0, figure 9992574.0
+ok   xmas: the ordinary day (median of 1 to 23) as route 1: said 12114295.0, figure 12114295.0
+ok   xmas: Eve 10.5 million: said 10.5, figure 10.5
+ok   xmas: Day 10.0 million: said 10.0, figure 10.0
+ok   xmas: ordinary 12.1 million: said 12.1, figure 12.1
+ok   xmas: 6 of 7 years: said 6, figure 6
+ok   xmas run: every day above 8 million: said True, figure True
+ok   xmas run: Eve below 23 December: said True, figure True
+ok   xmas run: Day below Eve: said True, figure True
+ok   crude: Canada 2001 as route 1: said 14.356365357311878, figure 14.356365357311878
+ok   crude: Gulf 2001 as route 1: said 28.30809275911027, figure 28.30809275911027
+ok   crude: Canada 2002 as route 1: said 15.632417353855189, figure 15.632417353855189
+ok   crude: Gulf 2002 as route 1: said 24.342378936550276, figure 24.342378936550276
+ok   crude: Canada 2003 as route 1: said 15.640121664592838, figure 15.640121664592838
+ok   crude: Gulf 2003 as route 1: said 25.330660399096733, figure 25.330660399096733
+ok   crude: Canada 2004 as route 1: said 16.14603519107046, figure 16.14603519107046
+ok   crude: Gulf 2004 as route 1: said 23.719091543291217, figure 23.719091543291217
+ok   crude: Canada 2005 as route 1: said 15.708762184828187, figure 15.708762184828187
+ok   crude: Gulf 2005 as route 1: said 21.984425202853565, figure 21.984425202853565
+ok   crude: Canada 2006 as route 1: said 17.40498062606121, figure 17.40498062606121
+ok   crude: Gulf 2006 as route 1: said 21.25908833645348, figure 21.25908833645348
+ok   crude: Canada 2007 as route 1: said 18.79977058654843, figure 18.79977058654843
+ok   crude: Gulf 2007 as route 1: said 20.812653034213486, figure 20.812653034213486
+ok   crude: Canada 2008 as route 1: said 19.744534680042765, figure 19.744534680042765
+ok   crude: Gulf 2008 as route 1: said 24.425032416569987, figure 24.425032416569987
+ok   crude: Canada 2009 as route 1: said 20.95430416329097, figure 20.95430416329097
+ok   crude: Gulf 2009 as route 1: said 18.639886818462134, figure 18.639886818462134
+ok   crude: Canada 2010 as route 1: said 20.965416164338226, figure 20.965416164338226
+ok   crude: Gulf 2010 as route 1: said 18.536510412973076, figure 18.536510412973076
+ok   crude: Canada 2011 as route 1: said 24.362385377866328, figure 24.362385377866328
+ok   crude: Gulf 2011 as route 1: said 20.338081154326872, figure 20.338081154326872
+ok   crude: Canada 2012 as route 1: said 28.136872434279304, figure 28.136872434279304
+ok   crude: Gulf 2012 as route 1: said 25.151074734184963, figure 25.151074734184963
+ok   crude: Canada 2013 as route 1: said 32.897028176653635, figure 32.897028176653635
+ok   crude: Gulf 2013 as route 1: said 25.176282508778442, figure 25.176282508778442
+ok   crude: Canada 2014 as route 1: said 38.00601956358164, figure 38.00601956358164
+ok   crude: Gulf 2014 as route 1: said 27.014296463506394, figure 27.014296463506394
+ok   crude: Canada 2015 as route 1: said 43.20918382821267, figure 43.20918382821267
+ok   crude: Gulf 2015 as route 1: said 19.61572290801007, figure 19.61572290801007
+ok   crude: Canada 2016 as route 1: said 40.42321764066054, figure 40.42321764066054
+ok   crude: Gulf 2016 as route 1: said 22.07201480414177, figure 22.07201480414177
+ok   crude: Canada 2017 as route 1: said 42.72998261157572, figure 42.72998261157572
+ok   crude: Gulf 2017 as route 1: said 22.40484667825895, figure 22.40484667825895
+ok   crude: Canada 2018 as route 1: said 46.698676101026265, figure 46.698676101026265
+ok   crude: Gulf 2018 as route 1: said 19.188813545044855, figure 19.188813545044855
+ok   crude: Canada 2019 as route 1: said 55.010290199582016, figure 55.010290199582016
+ok   crude: Gulf 2019 as route 1: said 13.378854836393803, figure 13.378854836393803
+ok   crude: Canada 2020 as route 1: said 59.6974808608449, figure 59.6974808608449
+ok   crude: Gulf 2020 as route 1: said 13.613361261979351, figure 13.613361261979351
+ok   crude: Canada 2021 as route 1: said 61.25476120714913, figure 61.25476120714913
+ok   crude: Gulf 2021 as route 1: said 8.37789334895986, figure 8.37789334895986
+ok   crude: Canada 2022 as route 1: said 60.709324611840835, figure 60.709324611840835
+ok   crude: Gulf 2022 as route 1: said 11.707196989678396, figure 11.707196989678396
+ok   crude: Canada 2023 as route 1: said 59.34022665799294, figure 59.34022665799294
+ok   crude: Gulf 2023 as route 1: said 10.095182661690691, figure 10.095182661690691
+ok   crude: Canada 2024 as route 1: said 61.383478844862324, figure 61.383478844862324
+ok   crude: Gulf 2024 as route 1: said 8.282404298186702, figure 8.282404298186702
+ok   crude: Canada 2025 as route 1: said 63.002182234464996, figure 63.002182234464996
+ok   crude: Gulf 2025 as route 1: said 7.795227703645405, figure 7.795227703645405
+ok   crude: Canada 2026 as route 1: said 63.45609563153731, figure 63.45609563153731
+ok   crude: Gulf 2026 as route 1: said 6.85066361958337, figure 6.85066361958337
+ok   crude: Canada 63% (2026): said 63, figure 63
+ok   crude: Gulf 7% (2026): said 7, figure 7
+ok   crude: Canada 14% (2001): said 14, figure 14
+ok   crude: Gulf 28% (2001): said 28, figure 28
+ok   crude: Canada first above the Gulf: said 2009, figure 2009
+ok   crude: Mexico 4%: said 4, figure 4
+ok   crude: Saudi Arabia 4%: said 4, figure 4
+ok   crude: 2001 the Gulf twice Canada: said 2, figure 2
+ok   crude: the rest 25%: said 25, figure 25

@@ -1,0 +1,5 @@
+345c345
+< thirty_j_c910.json:la05	none (none)	What was the lowest single-hour day-ahead price at ERCOT's South hub in 2025, and when did it fall?
+---
+> thirty_j_c910.json:la05	ercot_hub_price	What was the lowest single-hour day-ahead price at ERCOT's South hub in 2025, and when did it fall?
+questions read: 590

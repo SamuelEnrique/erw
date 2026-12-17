@@ -1,0 +1,5 @@
+[{"key": "pb04", "question": "For a flat 100 MW load at ERCOT's North hub through 2025, how far apart were its day-ahead and real-time energy bills in dollars, and how many tons of CO2 did it carry at the grid's average rate?"},
+ {"key": "dam", "question": "For a flat 100 MW load at ERCOT's North hub through 2025, what was its day-ahead energy bill, and how many tons of CO2 did it carry at the grid's average rate?"},
+ {"key": "avg", "question": "What would a flat 100 MW load in ERCOT have paid for real-time energy in 2024?"},
+ {"key": "caiso", "question": "What would a flat 100 MW load in CAISO have paid for real-time energy in 2024?"},
+ {"key": "plain", "question": "What would a flat 100 MW load in ERCOT have paid for day-ahead energy in 2025, and how many tons of CO2?"}]

@@ -1,0 +1,17 @@
+# Chain 920, q813: Which region of Great Britain cut its electricity use the most since the earliest year held?
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:36:09Z
+# Careful: DESNZ's subnational electricity consumption, all meters (consumption_total, MWh), 2005 (the earliest year held) against 2024. Scotland's and Great Britain's series include the unallocated consumption from 2015 and not before: the nine regions of England and Wales are compared from 2005; Scotland and Great Britain from 2015 only.
+# desnz_gb_regional_consumption_annual: Retrieved: 20261025T130818Z (UTC) by warehouse/connectors/desnz_subnational_consumption.py; the workbook retrieved 2026-10-25T13:03:48Z; last modified 2025-12-17T08:49:20Z
+# desnz_gb_regional_consumption_annual: Source: desnz:subnational_electricity_consumption_2005_2024 Department for Energy Security and Net Zero, Subnational electricity consumption statistics, 2005 to 2024
+# desnz_gb_regional_consumption_annual: File holds 2608 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_gb_regional_consumption_annual,desnz_sub:north_east:consumption_total,consumption_change_pct,2024-01-01T00:00:00Z,-28.538388161088868,change_2005_2024,north_east
+desnz_gb_regional_consumption_annual,desnz_sub:wales:consumption_total,consumption_change_pct,2024-01-01T00:00:00Z,-25.766495992635807,change_2005_2024,wales
+desnz_gb_regional_consumption_annual,desnz_sub:north_west:consumption_total,consumption_change_pct,2024-01-01T00:00:00Z,-25.444960562125964,change_2005_2024,north_west
+desnz_gb_regional_consumption_annual,desnz_sub:yorkshire_humber:consumption_total,consumption_change_pct,2024-01-01T00:00:00Z,-23.395265496761088,change_2005_2024,yorkshire_humber
+desnz_gb_regional_consumption_annual,desnz_sub:south_west:consumption_total,consumption_change_pct,2024-01-01T00:00:00Z,-22.917394038752636,change_2005_2024,south_west
+desnz_gb_regional_consumption_annual,desnz_sub:west_midlands:consumption_total,consumption_change_pct,2024-01-01T00:00:00Z,-21.834213195840757,change_2005_2024,west_midlands
+desnz_gb_regional_consumption_annual,desnz_sub:east_midlands:consumption_total,consumption_change_pct,2024-01-01T00:00:00Z,-21.35019649877051,change_2005_2024,east_midlands
+desnz_gb_regional_consumption_annual,desnz_sub:east_of_england:consumption_total,consumption_change_pct,2024-01-01T00:00:00Z,-19.263994298979558,change_2005_2024,east_of_england
+desnz_gb_regional_consumption_annual,desnz_sub:south_east:consumption_total,consumption_change_pct,2024-01-01T00:00:00Z,-16.54044017631894,change_2005_2024,south_east
+desnz_gb_regional_consumption_annual,desnz_sub:london:consumption_total,consumption_change_pct,2024-01-01T00:00:00Z,-16.011015992397624,change_2005_2024,london

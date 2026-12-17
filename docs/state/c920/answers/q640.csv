@@ -1,0 +1,18 @@
+# Chain 920, q640: How much of Suriname's electricity comes from its dam?
+# Built by docs/state/c920/answers/build_ah.py, 2026-12-16T11:45:20Z
+# Careful: Suriname's statistics office (ABS), Environment Statistics, December 2024: the Afobaka dam's generation (Staatsolie's figure, table 7.9) over the national utility EBS's net generation (table 7.8), 2019 to 2023 (2023 the newest year). Two tables of one publication: the dam's figure may not be net of its own use. Power made outside EBS's system (mines, the interior) is not in it.
+# abs_suriname_electricity_annual: Retrieved: 20261025T003517Z (UTC) by warehouse/connectors/abs_suriname_electricity.py; the publication retrieved 2026-10-25T00:27:21Z; last modified 2024-12-31T08:40:24Z
+# abs_suriname_electricity_annual: Source: abs_sr:milieustatistieken_2024_tables_7_1_7_4_7_8_7_9 Algemeen Bureau voor de Statistiek in Suriname (ABS), Milieustatistieken Publicatie / Environment Statistics Publication, December 2024, tables 7.1, 7.4, 7.8 and 7.9 (sources: N.V. EnergieBedrijven Suriname; Staatsolie)
+# abs_suriname_electricity_annual: File holds 56 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+abs_suriname_electricity_annual,abs_sr:staatsolie:afobaka_hydro,generation,2019-01-01T00:00:00Z,663000.0,afo2019,2019
+abs_suriname_electricity_annual,abs_sr:ebs,net_generation,2019-01-01T00:00:00Z,1366000.0,ebs2019,2019
+abs_suriname_electricity_annual,abs_sr:staatsolie:afobaka_hydro,generation,2020-01-01T00:00:00Z,676000.0,afo2020,2020
+abs_suriname_electricity_annual,abs_sr:ebs,net_generation,2020-01-01T00:00:00Z,1379000.0,ebs2020,2020
+abs_suriname_electricity_annual,abs_sr:staatsolie:afobaka_hydro,generation,2021-01-01T00:00:00Z,850000.0,afo2021,2021
+abs_suriname_electricity_annual,abs_sr:ebs,net_generation,2021-01-01T00:00:00Z,1348000.0,ebs2021,2021
+abs_suriname_electricity_annual,abs_sr:staatsolie:afobaka_hydro,generation,2022-01-01T00:00:00Z,960000.0,afo2022,2022
+abs_suriname_electricity_annual,abs_sr:ebs,net_generation,2022-01-01T00:00:00Z,1377000.0,ebs2022,2022
+abs_suriname_electricity_annual,abs_sr:staatsolie:afobaka_hydro,generation,2023-01-01T00:00:00Z,937000.0,afo2023,2023
+abs_suriname_electricity_annual,abs_sr:ebs,net_generation,2023-01-01T00:00:00Z,1470000.0,ebs2023,2023
+abs_suriname_electricity_annual,abs_sr:staatsolie:tout_lui_faut_thermal,generation,2023-01-01T00:00:00Z,327000.0,th2023,2023

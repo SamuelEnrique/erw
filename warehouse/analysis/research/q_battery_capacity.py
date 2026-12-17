@@ -31,6 +31,12 @@ AVOID = ("earn", "revenue", "premium", "spread", "price", "charge", "carbon", "c
          "which state", "what state", "top state", "by state", "leading state", "states with", "states have", "states had", "states added", "states hold",
          "state has the most", "state had the most")      # chain 840 (BW34): a ranking of states is battery_states'      # chain 840: a count of states is neither answer's
 PLACES = set(ALL_STATES) | {"district of columbia", "washington dc", "washington d c", "puerto rico"}      # chain 840 (BW62)
+# chain 910 (session 23099, the eleventh thirty's md02, "Which grid added more battery MW during 2025, ERCOT or CAISO?", refused as a place
+# this answer did not cover): a grid's balancing area is read by the balancing authority EIA-860M lists for each generator (ERCO, CISO,
+# SWPP), so it holds the plants that area balances in whichever state (CAISO's holds some in Arizona and Nevada); the card names the states
+BAS = {"ERCO": ((" ercot ",), "ERCOT's balancing area"), "CISO": ((" caiso ",), "CAISO's balancing area"),
+       "SWPP": ((" spp ", " southwest power pool "), "the Southwest Power Pool's balancing area")}
+PLACES = PLACES | {"ercot", "caiso", "spp", "southwest power pool"}
 COVERS = set()
 TAKES_QUESTION = True
 ANY_YEAR = True
@@ -52,6 +58,14 @@ def read_question(question):
     if turn:
         raise NoData(f'the question says "{turn}"; this answer reads the batteries operating in one state or the US, not the rest')
     states = states_in(q)      # chain 840 (BW62)
+    bas = [code for code, (ws, _) in BAS.items() if any(w in q for w in ws)]      # session 23099
+    if bas:
+        if len(bas) > 1:
+            raise NoData("the question names more than one grid; this answer reads one balancing area, one state or the US")
+        if states:
+            raise NoData("the question names a grid and a state; this answer reads one balancing area (by the balancing authority EIA-860M "
+                         "lists for each generator), one state or the US")
+        return "BA:" + bas[0]
     part = next((f"{d} {st}" for st in states for d in PARTS if f" {d} {st} " in q and f"{d} {st}" not in PLACES), None)
     if part:
         raise NoData(f'the question asks for part of a state ("{part}"); EIA-860M is read here by whole state')
@@ -73,14 +87,20 @@ def compute(in_dir=None, question=None):
         raise NoData(f"the MW operating at a time in {years[0]} is not held (this table is EIA-860M's latest month only); "
                      "the batteries that began operating in a year are"
                      # session 23036 (the fifth thirty's gb06): the neighbour that holds a year-end is named, with what it does not hold
-                     + ("; the MW operating at each year's end is held for the United States and for the balancing areas of ERCOT, CAISO and "
+                     + ("; the MW operating at each year's end is held for this balancing area (storage_buildout_monthly): ask for the end "
+                        "of each year" if place.startswith("BA:") else
+                        "; the MW operating at each year's end is held for the United States and for the balancing areas of ERCOT, CAISO and "
                         "the Southwest Power Pool, not by state (storage_buildout_monthly)" if place != "US" else
                         "; the MW operating at each year's end is held (storage_buildout_monthly): ask for the end of each year"))
-    d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: (c["technology"] == "Batteries") & ((c["state"] == place) | (place == "US")))
+    if place.startswith("BA:"):      # session 23099: a grid's balancing area
+        d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: (c["technology"] == "Batteries") & (c["balancing_authority"] == place[3:]))
+    else:
+        d = read_table("eia860m_operating_generators", in_dir, keep=lambda c: (c["technology"] == "Batteries") & ((c["state"] == place) | (place == "US")))
     if years:
         d = d[d["operating_year"].astype(str).str[:4] == years[0]]
     if d.empty:
-        raise NoData(f"no operating batteries are listed for {place}" + (f" that began operating in {years[0]}" if years else ""))
+        raise NoData(f"no operating batteries are listed for {BAS[place[3:]][1] if place.startswith('BA:') else place}"
+                     + (f" that began operating in {years[0]}" if years else ""))
     vint = sorted(d["vintage"].unique())
     if len(vint) != 1:
         raise NoData(f"the table holds more than one month ({', '.join(vint)})")
@@ -88,7 +108,7 @@ def compute(in_dir=None, question=None):
     rows = [{"entity": r["entity_id"], "name": r["name"], "state": r["state"], "balancing_authority": r["balancing_authority"],
              "nameplate_mw": float(r["nameplate_mw"]), "energy_mwh": float(r["energy_capacity_mwh"]) if str(r["energy_capacity_mwh"]).strip() else None,
              "operating_year": r["operating_year"], "month": vint[0], "table": TABLES[0], "read": r["retrieved_at"]} for _, r in d.iterrows()]
-    where = place_name(place)
+    where = BAS[place[3:]][1] if place.startswith("BA:") else place_name(place)
     label = pd.Period(vint[0], "M").strftime("%B %Y")
     added = years[0] if years else None
     return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "where": where, "label": label, "added": added,
@@ -120,6 +140,10 @@ def card(rows, meta, n):
            "\"Batteries\": nameplate MW summed, and the energy capacity EIA lists for each. Flywheels and other storage are not in it."
            + (f" Only those whose operating year is {meta['added']}: a battery that began operating that year and has retired since is not in this "
               "month's list, so the figure is what was added and still runs." if meta.get("added") else ""))
+    if meta["where"] in [w for _, w in BAS.values()]:      # session 23099
+        st = sorted({r["state"] for r in rows})
+        why += (f" {meta['where'][0].upper() + meta['where'][1:]} is read by the balancing authority EIA-860M lists for each generator, so it holds "
+                f"the batteries that area balances in whichever state: here in {', '.join(st[:-1]) + ' and ' + st[-1] if len(st) > 1 else st[0]}.")
     by = {}
     for r in rows:
         by[r["operating_year"]] = by.get(r["operating_year"], 0.0) + r["nameplate_mw"]
@@ -173,7 +197,7 @@ AVOID = tuple(globals().get("AVOID", ())) + ("rank the states", "states ranked",
 # (Washington is left out: the word is also the District's, which this answer reads from two words). The one number the
 # states are compared on is the nameplate MW; the MWh only when the question asks for MWh and not MW, and then only when
 # EIA lists an energy capacity for every battery counted (a partial MWh is not set against another)
-SIDES = tuple(sorted(ALL_STATES - {"washington"}))
+SIDES = tuple(sorted(ALL_STATES - {"washington"})) + (("ercot",), ("caiso",), ("spp", "southwest power pool"))      # session 23099: the grids too
 
 
 def SIDE_NUMBER(question, meta, n):      # noqa: N802
@@ -197,3 +221,94 @@ AVOID = AVOID + ("interconnection request", "request to operation", "request to 
 # chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against
 # 2024") is asked once a year and given one card (engine.sides_named, after the entity sides)
 YEAR_SIDES = True
+
+
+# chain 910 (session 23140, the fourteenth thirty's pa04, a battery operator's "How many battery sites of 20 MW or smaller came online in Texas
+# in 2025, and what is their combined capacity?", given all of Texas's 2025 batteries: "or smaller" was not in this answer's AVOID, so the size
+# was not read). The size is read as the generator answer reads it (q_capacity_by_technology.size_asked, session 23135): batteries (or units)
+# of N MW or more, over, under or up to N MW, each on its nameplate MW; sites (plants, projects, facilities) of a size, each plant's battery
+# generators of the rows read summed (a plant's solar or gas generators are not in its battery size). Every battery read is kept in the CSV
+# with meets_size; the card gives what meets the size beside all of them. A size word tied to nothing is refused by name
+_SIZE_140 = (" or more", " or larger", "at least ", "larger than", "bigger than", "greater than", "smaller than", "less than")
+AVOID = tuple(a for a in AVOID if a not in _SIZE_140)
+CONDITIONS_READ = tuple(globals().get("CONDITIONS_READ", ())) + (r"\d[\d,]* (?:mw|megawatts?|gw|gigawatts?) or (?:more|larger|less|smaller)",
+                                                                  r"at least \d[\d,]*", r"(?:larger|bigger|greater|smaller|less) than")
+_compute_140 = compute
+_numbers_140 = numbers
+_card_140 = card
+
+
+def _size_140(question):
+    import q_capacity_by_technology as cap
+    q = re.sub(r"\bbatter(?:y|ies)\b", "generators", question or "", flags=re.I) if not re.search(
+        r"\b(?:sites?|plants?|projects?|facilit(?:y|ies)|farms?)\b", question or "", re.I) else question
+    return cap.size_asked(q), cap
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    size, cap = _size_140(question)
+    rows, meta = _compute_140(in_dir, question)
+    if not size:
+        return rows, meta
+    plants = {}
+    for r in rows:
+        r["plant_id"] = r["entity"].split(":")[1] if r["entity"].count(":") >= 2 else r["entity"]
+        plants[r["plant_id"]] = plants.get(r["plant_id"], 0.0) + r["nameplate_mw"]
+    for r in rows:
+        r["meets_size"] = cap._meets(r["nameplate_mw"] if size["of"] == "generator" else plants[r["plant_id"]], size)
+    if not any(r["meets_size"] for r in rows):
+        raise NoData(f"none of the {len(rows)} battery generators read in {meta['where']} is {cap._size_words(size)} "
+                     f"({'each battery generator' if size['of'] == 'generator' else 'each site, its battery generators summed,'} on its nameplate MW)")
+    meta["size"] = size
+    meta["size_words"] = cap._size_words(size)
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    if not rows or "meets_size" not in rows[0]:
+        return _numbers_140(rows)
+    out = _numbers_140([r for r in rows if r["meets_size"]])
+    out.update({"plants": len({r["plant_id"] for r in rows if r["meets_size"]}), "all_generators": len(rows),
+                "all_nameplate_mw": round(sum(r["nameplate_mw"] for r in rows), 6)})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    s = meta.get("size")
+    if not s:
+        return _card_140(rows, meta, n)
+    out = _card_140([r for r in rows if r["meets_size"]], meta, n)
+
+    def many(k, one, more):
+        return f"{fmt(k, 0)} {one if k == 1 else more}"
+    energy = (f"{fmt(n['energy_mwh'], 0)} MWh" if n["with_energy"] == n["generators"]
+              else f"{fmt(n['energy_mwh'], 0)} MWh for the {fmt(n['with_energy'], 0)} that state it")
+    when = (f"began operating in {meta['added']} and {{v}} still operating in {meta['label']}" if meta.get("added")
+            else f"{{v}} operating in {meta['label']}")
+    all_ = (f"all {many(n['all_generators'], 'battery generator', 'battery generators')} "
+            + (f"that began operating in {meta['added']}" if meta.get("added") else "listed"))
+    if s["of"] == "plant":
+        lead = (f"In {meta['where']}, {many(n['plants'], 'battery site', 'battery sites')} {meta['size_words']} (each site's battery generators "
+                f"summed) {when.format(v='was' if n['plants'] == 1 else 'were')}, {fmt(n['nameplate_mw'], 1 if n['nameplate_mw'] < 10 else 0)} MW "
+                f"in all ({energy}), in {many(n['generators'], 'battery generator', 'battery generators')} (EIA-860M); of {all_}, "
+                f"{fmt(n['all_nameplate_mw'], 0)} MW")
+    else:
+        lead = (f"In {meta['where']}, {many(n['generators'], 'battery generator', 'battery generators')} {meta['size_words']} "
+                f"{when.format(v='was' if n['generators'] == 1 else 'were')}, {fmt(n['nameplate_mw'], 1 if n['nameplate_mw'] < 10 else 0)} MW in all "
+                f"({energy}), at {many(n['plants'], 'site', 'sites')} (EIA-860M); of {all_}, {fmt(n['all_nameplate_mw'], 0)} MW")
+    out["subtitle"] = lead
+    out["why"] += (" The size is " + ("each site's: the nameplate MW of its battery generators in the rows read, summed (a site's solar or other "
+                                      "generators are not in it), with the site taken as EIA's plant." if s["of"] == "plant" else
+                                      "each battery generator's nameplate MW as EIA-860M lists it; a site built as several smaller batteries is "
+                                      "not counted by its whole size (asked for sites of a size, each site's batteries are summed)."))
+    return out
+
+
+PY = PY.replace('d = pd.read_csv(path, skiprows=skip)\n',
+                'd = pd.read_csv(path, skiprows=skip)\n'
+                'all_ = d\n'
+                'if "meets_size" in d.columns:      # session 23140: the batteries that meet the size asked\n'
+                '    d = d[d["meets_size"].astype(str) == "True"]\n'
+                '    print("plants=%d" % d["plant_id"].nunique())\n'
+                '    print("all_generators=%d" % len(all_))\n'
+                '    print("all_nameplate_mw=%.3f" % all_["nameplate_mw"].sum())\n', 1)

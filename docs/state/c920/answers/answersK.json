@@ -1,0 +1,11997 @@
+{
+ "built": "2026-12-15T21:14:39Z",
+ "tables": {
+  "eia_retail_fuel_prices": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
+   "# Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:petroleum/pri/gnd Gasoline and Diesel Fuel Update (retail prices), https://www.eia.gov/dnav/pet/pet_pri_gnd_dcus_nus_w.htm",
+   "# File holds 5355 rows, 1990-08-20T00:00:00Z to 2026-12-07T00:00:00Z. This run wrote 5355 rows: 5355 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_petroleum_stocks_weekly": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
+   "# Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:petroleum/stoc/wstk Weekly Petroleum Status Report: stocks, https://www.eia.gov/petroleum/supply/weekly/",
+   "# File holds 16887 rows, 1982-08-20T00:00:00Z to 2026-12-04T00:00:00Z. This run wrote 16887 rows: 16887 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_product_supplied_monthly": [
+   "# Retrieved: 20261021T230416Z (UTC) by warehouse/connectors/eia_product_supplied.py; 0 requests of 19",
+   "# Source: eia:petroleum/cons/psup U.S. Energy Information Administration, Petroleum Supply Monthly, product supplied (API v2, route petroleum/cons/psup), https://www.eia.gov/petroleum/supply/monthly/",
+   "# File holds 71938 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_retail_electricity_prices": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
+   "# Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/retail-sales Electric Power Monthly: average retail price of electricity (retail-sales), https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a",
+   "# File holds 114946 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 114946 rows: 114946 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_retail_sales_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
+   "# Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/",
+   "# File holds 229691 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 229691 rows: 229691 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_petroleum_supply_weekly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows",
+   "# Retrieved: 20261205T152804Z (UTC) by warehouse/connectors/eia_supply.py",
+   "# Source: eia:petroleum/stoc/wstk:supply EIA, Weekly Petroleum Status Report: stocks, https://www.eia.gov/petroleum/supply/weekly/",
+   "# Source: eia:petroleum/sum/sndw EIA, Weekly Petroleum Status Report: supply and disposition, https://www.eia.gov/petroleum/supply/weekly/",
+   "# Source: eia:petroleum/move/wkly:supply EIA, Weekly Petroleum Status Report: imports and exports, https://www.eia.gov/petroleum/supply/weekly/",
+   "# File holds 26358 rows, 2010-01-01T00:00:00Z to 2026-11-27T00:00:00Z. This run wrote 26358 rows: 26358 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_state_generation_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
+   "# Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/electric-power-operational-data Electric Power Operational Data: net generation by state, sector and energy source (Form EIA-923, Electric Power Monthly), https://www.eia.gov/electricity/data/browser/",
+   "# File holds 201776 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 201776 rows: 201776 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_region_fuel_hourly": [
+   "# Retrieved: 20261215T180856Z (UTC) by warehouse/connectors/eia930_region_fuel_hourly.py, from the copies warehouse/connectors/eia930_region_hourly.py saved (no request)",
+   "# Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about",
+   "# File holds 6796515 rows, 2018-07-01T04:00:00Z to 2026-12-15T07:00:00Z. Merged by this run: 842312 rows written (3080 new), 5954203 kept from earlier runs; the header's file lines name only this run's files, earlier runs' logs the rest."
+  ],
+  "eia860m_operating_generators": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py",
+   "# Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx",
+   "# File holds 28780 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_primary_energy_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261125T160125Z-github (2026-11-25T16:01:25Z); that run's own header of the table follows",
+   "# Retrieved: 20261125T145028Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:total-energy Monthly Energy Review, tables 1.1 to 1.3 (primary energy: eia_primary_energy_monthly) and 2.3 and 2.4 (commercial and industrial energy consumption: eia_sector_energy_consumption_monthly), https://www.eia.gov/totalenergy/data/monthly/",
+   "# File holds 15204 rows, 1973-01-01T00:00:00Z to 2026-08-01T00:00:00Z. This run wrote 15204 rows: 15204 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ercot_all_hub_prices_history": [
+   "# Retrieved: 20260926T000958Z (UTC), the newest retrieval of its members (ercot_rtm_hub_prices_2026); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.",
+   "# Source: ERCOT NP4-180-ER Historical DAM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-180-ER",
+   "# Source: ERCOT NP6-785-ER Historical RTM Load Zone and Hub Prices, https://www.ercot.com/mp/data-products/data-product-details?id=NP6-785-ER",
+   "# File holds 3143232 rows, the sum of its members' rows. Columns: entity, variable, ts_utc, value, unit, freq, geo, market, node, source, source_url, retrieved_at, vintage, year. Written by warehouse/consolidate.py build from the members the connectors write."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q161",
+   "question": "In which week of 2026 was a gallon of regular gasoline cheapest, in which dearest, and how far apart were they?",
+   "status": "answered",
+   "sentence": "Cheapest in the week of 2026-01-12 ($2.78), dearest in the week of 2026-05-11 ($4.50): 172 cents, 62% apart, over 49 weeks to 2026-12-07. In 2025: $2.81 (2025-12-29) to $3.24 (2025-04-07), 43 cents (15%).",
+   "figures": {
+    "lo25": 2.811,
+    "lo25_wk": "2025-12-29",
+    "hi25": 3.243,
+    "hi25_wk": "2025-04-07",
+    "gap25": 0.43199999999999994,
+    "gap25_pct": 15.36819637139808,
+    "n25": 52,
+    "lo26": 2.779,
+    "lo26_wk": "2026-01-12",
+    "hi26": 4.5,
+    "hi26_wk": "2026-05-11",
+    "gap26": 1.721,
+    "gap26_pct": 61.92875134940628,
+    "n26": 49
+   },
+   "spec": [
+    [
+     "min",
+     "lo25",
+     "w25"
+    ],
+    [
+     "argmin",
+     "lo25_wk",
+     "w25"
+    ],
+    [
+     "max",
+     "hi25",
+     "w25"
+    ],
+    [
+     "argmax",
+     "hi25_wk",
+     "w25"
+    ],
+    [
+     "diff",
+     "gap25",
+     "hi25",
+     "lo25"
+    ],
+    [
+     "pct",
+     "gap25_pct",
+     "hi25",
+     "lo25"
+    ],
+    [
+     "count",
+     "n25",
+     "w25"
+    ],
+    [
+     "min",
+     "lo26",
+     "w26"
+    ],
+    [
+     "argmin",
+     "lo26_wk",
+     "w26"
+    ],
+    [
+     "max",
+     "hi26",
+     "w26"
+    ],
+    [
+     "argmax",
+     "hi26_wk",
+     "w26"
+    ],
+    [
+     "diff",
+     "gap26",
+     "hi26",
+     "lo26"
+    ],
+    [
+     "pct",
+     "gap26_pct",
+     "hi26",
+     "lo26"
+    ],
+    [
+     "count",
+     "n26",
+     "w26"
+    ]
+   ],
+   "tables": [
+    "eia_retail_fuel_prices"
+   ],
+   "careful": "EIA weekly retail price of regular gasoline, US average, dollars a gallon, the weeks dated in 2025 and in 2026 (to 2026-12-07). Before inflation.",
+   "note": ""
+  },
+  {
+   "id": "q162",
+   "question": "When did a gallon of diesel last cost less than a gallon of regular gasoline?",
+   "status": "answered",
+   "sentence": "In the week of 2015-08-24: diesel $2.561 against regular $2.637. Diesel was cheaper in 322 of the 1708 weeks held since 1994-03-21 (19%). In 2026 diesel averaged $5.21 against $3.85 (+135 cents); in the week of 2026-12-07, $5.29 against $3.46.",
+   "figures": {
+    "d_last": 2.561,
+    "g_last": 2.637,
+    "n_cheaper": 322,
+    "n_all": 1708,
+    "cheaper_share": 18.852459016393443,
+    "d26": 5.208469387755102,
+    "g26": 3.854428571428571,
+    "gap26": 1.3540408163265307,
+    "d_now": 5.286,
+    "g_now": 3.464,
+    "gap_now": 1.8219999999999996,
+    "last_week": "2015-08-24",
+    "first_week": "1994-03-21"
+   },
+   "spec": [
+    [
+     "val",
+     "d_last",
+     "d_last"
+    ],
+    [
+     "val",
+     "g_last",
+     "g_last"
+    ],
+    [
+     "count",
+     "n_cheaper",
+     "d_cheaper"
+    ],
+    [
+     "count",
+     "n_all",
+     "d_all"
+    ],
+    [
+     "share",
+     "cheaper_share",
+     "n_cheaper",
+     "n_all"
+    ],
+    [
+     "mean",
+     "d26",
+     "d26"
+    ],
+    [
+     "mean",
+     "g26",
+     "g26"
+    ],
+    [
+     "diff",
+     "gap26",
+     "d26",
+     "g26"
+    ],
+    [
+     "val",
+     "d_now",
+     "d_now"
+    ],
+    [
+     "val",
+     "g_now",
+     "g_now"
+    ],
+    [
+     "diff",
+     "gap_now",
+     "d_now",
+     "g_now"
+    ]
+   ],
+   "tables": [
+    "eia_retail_fuel_prices"
+   ],
+   "careful": "EIA weekly retail prices, US averages, diesel (on-highway) against regular gasoline, dollars a gallon, every week both are held (1994-03-21 to 2026-12-07). A week counts when diesel is strictly below regular. Before inflation.",
+   "note": ""
+  },
+  {
+   "id": "q163",
+   "question": "If the refineries stopped, how many days of gasoline does the country keep in its tanks?",
+   "status": "answered",
+   "sentence": "About 25 days: 223 million barrels in the week to 2026-12-04, against 8.84 million barrels a day used (2025-08 to 2026-07). In the same week of 2019: 25 days (237 million barrels, 9.33 million a day).",
+   "figures": {
+    "g_now": 223235.0,
+    "use12": 8844.25,
+    "days_now": 25.240693105690138,
+    "g_19": 237297.0,
+    "use19": 9325.5,
+    "days_19": 25.44603506514396,
+    "m12": 12,
+    "m19": 12
+   },
+   "spec": [
+    [
+     "val",
+     "g_now",
+     "g_now"
+    ],
+    [
+     "mean",
+     "use12",
+     "use12"
+    ],
+    [
+     "ratio",
+     "days_now",
+     "g_now",
+     "use12"
+    ],
+    [
+     "val",
+     "g_19",
+     "g_19"
+    ],
+    [
+     "mean",
+     "use19",
+     "use19"
+    ],
+    [
+     "ratio",
+     "days_19",
+     "g_19",
+     "use19"
+    ],
+    [
+     "count",
+     "m12",
+     "use12"
+    ],
+    [
+     "count",
+     "m19",
+     "use19"
+    ]
+   ],
+   "tables": [
+    "eia_petroleum_stocks_weekly",
+    "eia_product_supplied_monthly"
+   ],
+   "careful": "Stocks: EIA weekly, total motor gasoline (finished and blending components), thousand barrels, the week to 2026-12-04 and the same week of 2019 (2019-12-13). Use: EIA product supplied of finished motor gasoline, thousand barrels a day, the mean of the latest 12 months held (2025-08 to 2026-07) and of December 2018 to November 2019. Days = stocks over a day's use; a stock in pipelines and terminals, not all of it ready at a pump.",
+   "note": ""
+  },
+  {
+   "id": "q164",
+   "question": "Has a kilowatt-hour for homes risen faster than a gallon of gasoline since 2016?",
+   "status": "answered",
+   "sentence": "No: from January to September, the household kilowatt-hour rose 45% from 2016 to 2026 (12.56 to 18.22 cents), the gallon of regular 81% ($2.11 to $3.82).",
+   "figures": {
+    "e16": 125.63333333333334,
+    "e26": 182.2111111111111,
+    "e_pct": 45.034049703723355,
+    "e16n": 9,
+    "e26n": 9,
+    "g16": 2.1143333333333336,
+    "g26": 3.822179487179487,
+    "g_pct": 80.77468802677691,
+    "g16n": 39,
+    "g26n": 39
+   },
+   "spec": [
+    [
+     "mean",
+     "e16",
+     "e16"
+    ],
+    [
+     "mean",
+     "e26",
+     "e26"
+    ],
+    [
+     "pct",
+     "e_pct",
+     "e26",
+     "e16"
+    ],
+    [
+     "count",
+     "e16n",
+     "e16"
+    ],
+    [
+     "count",
+     "e26n",
+     "e26"
+    ],
+    [
+     "mean",
+     "g16",
+     "g16"
+    ],
+    [
+     "mean",
+     "g26",
+     "g26"
+    ],
+    [
+     "pct",
+     "g_pct",
+     "g26",
+     "g16"
+    ],
+    [
+     "count",
+     "g16n",
+     "g16"
+    ],
+    [
+     "count",
+     "g26n",
+     "g26"
+    ]
+   ],
+   "tables": [
+    "eia_retail_electricity_prices",
+    "eia_retail_fuel_prices"
+   ],
+   "careful": "Electricity: EIA-861M average residential price, US, USD/MWh (shown as cents a kWh), the plain mean of January to September of 2016 and of 2026. Gasoline: EIA weekly retail regular, US average, the plain mean of the weeks dated January to September. Before inflation.",
+   "note": ""
+  },
+  {
+   "id": "q165",
+   "question": "In which states do homes use more electricity in winter than in summer?",
+   "status": "answered",
+   "sentence": "In 22 of the 51 held (states and DC), a home used more in December to February than in June to August: ND +70%, WA +56%, WY +51%, MT +47%, AK +44%. Across the US a home used 2,819 kWh in the winter months against 3,178 in the summer (-11%).",
+   "figures": {
+    "AK_ws": 614530.48,
+    "AK_wc": 299433.0,
+    "AK_wpc": 2.052313806427481,
+    "AK_ss": 431245.42000000004,
+    "AK_sc": 301735.3333333333,
+    "AK_spc": 1.429217504081944,
+    "AK_w_over_s": 43.597024285382105,
+    "AL_ws": 9198778.83,
+    "AL_wc": 2403950.0,
+    "AL_wpc": 3.8265266873271075,
+    "AL_ss": 10034783.45,
+    "AL_sc": 2428695.3333333335,
+    "AL_spc": 4.1317588551658595,
+    "AL_w_over_s": -7.387463270203343,
+    "AR_ws": 5411443.02,
+    "AR_wc": 1483640.0,
+    "AR_wpc": 3.647409762476072,
+    "AR_ss": 5812571.0,
+    "AR_sc": 1492761.0,
+    "AR_spc": 3.8938390003490175,
+    "AR_w_over_s": -6.328696123564869,
+    "AZ_ws": 7123875.68,
+    "AZ_wc": 3175647.3333333335,
+    "AZ_wpc": 2.2432830009881446,
+    "AZ_ss": 15285781.149999999,
+    "AZ_sc": 3194076.0,
+    "AZ_spc": 4.785666073693926,
+    "AZ_w_over_s": -53.124957603725676,
+    "CA_ws": 21377914.71,
+    "CA_wc": 14229500.666666666,
+    "CA_wpc": 1.5023657688901804,
+    "CA_ss": 24636919.96,
+    "CA_sc": 14325884.666666666,
+    "CA_spc": 1.7197485902790322,
+    "CA_w_over_s": -12.640383752463558,
+    "CO_ws": 5188333.08,
+    "CO_wc": 2583967.6666666665,
+    "CO_wpc": 2.007893963585458,
+    "CO_ss": 6324413.66,
+    "CO_sc": 2599250.6666666665,
+    "CO_spc": 2.433168043815705,
+    "CO_w_over_s": -17.478204241221682,
+    "CT_ws": 3794382.4400000004,
+    "CT_wc": 1565652.3333333333,
+    "CT_wpc": 2.4235153355672625,
+    "CT_ss": 4025160.91,
+    "CT_sc": 1576052.3333333333,
+    "CT_spc": 2.5539513028014933,
+    "CT_w_over_s": -5.107222173388825,
+    "DC_ws": 728601.8600000001,
+    "DC_wc": 322410.3333333333,
+    "DC_wpc": 2.2598588961685477,
+    "DC_ss": 729146.01,
+    "DC_sc": 325117.0,
+    "DC_spc": 2.2427188058452803,
+    "DC_w_over_s": 0.7642549872322268,
+    "DE_ws": 1590885.3800000001,
+    "DE_wc": 478169.3333333333,
+    "DE_wpc": 3.327033477680153,
+    "DE_ss": 1525693.7999999998,
+    "DE_sc": 481978.6666666667,
+    "DE_spc": 3.1654799382545282,
+    "DE_w_over_s": 5.103603326410799,
+    "FL_ws": 30542733.99,
+    "FL_wc": 10553480.333333334,
+    "FL_wpc": 2.8940911457929466,
+    "FL_ss": 44687342.78,
+    "FL_sc": 10653067.0,
+    "FL_spc": 4.194786607462433,
+    "FL_w_over_s": -31.007428586607432,
+    "GA_ws": 17102349.38,
+    "GA_wc": 4841908.0,
+    "GA_wpc": 3.5321508339274517,
+    "GA_ss": 19408703.47,
+    "GA_sc": 4880269.333333333,
+    "GA_spc": 3.976973839831791,
+    "GA_w_over_s": -11.18496182824158,
+    "HI_ws": 657062.86,
+    "HI_wc": 447457.3333333333,
+    "HI_wpc": 1.4684369012464504,
+    "HI_ss": 722410.15,
+    "HI_sc": 448469.6666666667,
+    "HI_spc": 1.6108339174184207,
+    "HI_w_over_s": -8.839956412153327,
+    "IA_ws": 4457227.03,
+    "IA_wc": 1457284.3333333333,
+    "IA_wpc": 3.0585843325473205,
+    "IA_ss": 4358216.67,
+    "IA_sc": 1455503.3333333333,
+    "IA_spc": 2.9943020879375064,
+    "IA_w_over_s": 2.1468189488553557,
+    "ID_ws": 3147260.67,
+    "ID_wc": 879327.3333333334,
+    "ID_wpc": 3.5791684742352294,
+    "ID_ss": 2574468.26,
+    "ID_sc": 888030.6666666666,
+    "ID_spc": 2.8990758502334004,
+    "ID_w_over_s": 23.458945510069217,
+    "IL_ws": 12053554.11,
+    "IL_wc": 5401570.333333333,
+    "IL_wpc": 2.231490726986739,
+    "IL_ss": 15406141.870000001,
+    "IL_sc": 5426011.0,
+    "IL_spc": 2.8393126866126885,
+    "IL_w_over_s": -21.40736251036457,
+    "IN_ws": 10209949.8,
+    "IN_wc": 3072251.0,
+    "IN_wpc": 3.32327983618526,
+    "IN_ss": 10327126.26,
+    "IN_sc": 3084687.0,
+    "IN_spc": 3.347868441757624,
+    "IN_w_over_s": -0.734455549855928,
+    "KS_ws": 3641661.2800000003,
+    "KS_wc": 1320529.0,
+    "KS_wpc": 2.757729122192697,
+    "KS_ss": 4686544.0,
+    "KS_sc": 1327663.6666666667,
+    "KS_spc": 3.5299180942161303,
+    "KS_w_over_s": -21.875549273754725,
+    "KY_ws": 8143148.76,
+    "KY_wc": 2083365.6666666667,
+    "KY_wpc": 3.9086507425404755,
+    "KY_ss": 8017962.25,
+    "KY_sc": 2089747.6666666667,
+    "KY_spc": 3.836808806103065,
+    "KY_w_over_s": 1.87243983393528,
+    "LA_ws": 7732394.800000001,
+    "LA_wc": 2149529.6666666665,
+    "LA_wpc": 3.5972496308882462,
+    "LA_ss": 10082577.58,
+    "LA_sc": 2159581.3333333335,
+    "LA_spc": 4.668764924189009,
+    "LA_w_over_s": -22.95072274359351,
+    "MA_ws": 5668768.91,
+    "MA_wc": 2944245.3333333335,
+    "MA_wpc": 1.9253724700930719,
+    "MA_ss": 6011425.68,
+    "MA_sc": 2918410.6666666665,
+    "MA_spc": 2.0598285733604773,
+    "MA_w_over_s": -6.527538505209152,
+    "MD_ws": 8837788.65,
+    "MD_wc": 2462326.6666666665,
+    "MD_wpc": 3.589202346561112,
+    "MD_ss": 7793146.960000001,
+    "MD_sc": 2471062.3333333335,
+    "MD_spc": 3.1537638103557892,
+    "MD_w_over_s": 13.806948217729698,
+    "ME_ws": 1365680.8599999999,
+    "ME_wc": 749162.0,
+    "ME_wpc": 1.8229446501557738,
+    "ME_ss": 1135540.13,
+    "ME_sc": 758235.3333333334,
+    "ME_spc": 1.4976090932190795,
+    "ME_w_over_s": 21.72366329837063,
+    "MI_ws": 9118118.4,
+    "MI_wc": 4533525.333333333,
+    "MI_wpc": 2.0112644640932857,
+    "MI_ss": 10784774.690000001,
+    "MI_sc": 4535812.0,
+    "MI_spc": 2.3776943775447488,
+    "MI_w_over_s": -15.411144380542519,
+    "MN_ws": 6653463.58,
+    "MN_wc": 2594557.0,
+    "MN_wpc": 2.5643929117764612,
+    "MN_ss": 6363968.08,
+    "MN_sc": 2606662.3333333335,
+    "MN_spc": 2.4414240381729533,
+    "MN_w_over_s": 5.036768364725863,
+    "MO_ws": 10851642.02,
+    "MO_wc": 2951743.6666666665,
+    "MO_wpc": 3.6763497259416495,
+    "MO_ss": 11126685.13,
+    "MO_sc": 2954114.6666666665,
+    "MO_spc": 3.7665041426963346,
+    "MO_w_over_s": -2.3935833690639785,
+    "MS_ws": 4943424.82,
+    "MS_wc": 1341904.0,
+    "MS_wpc": 3.6838885792128204,
+    "MS_ss": 5938073.13,
+    "MS_sc": 1350272.0,
+    "MS_spc": 4.397686636470281,
+    "MS_w_over_s": -16.231216916137004,
+    "MT_ws": 1919803.35,
+    "MT_wc": 562734.0,
+    "MT_wpc": 3.411564522491977,
+    "MT_ss": 1310078.56,
+    "MT_sc": 565906.3333333334,
+    "MT_spc": 2.315009539270044,
+    "MT_w_over_s": 47.36719070141251,
+    "NC_ws": 19066517.740000002,
+    "NC_wc": 5116842.333333333,
+    "NC_wpc": 3.726227328872814,
+    "NC_ss": 19100944.08,
+    "NC_sc": 5171706.333333333,
+    "NC_spc": 3.6933543493930014,
+    "NC_w_over_s": 0.8900575566277658,
+    "ND_ws": 1815984.77,
+    "ND_wc": 399343.6666666667,
+    "ND_wpc": 4.547423489041602,
+    "ND_ss": 1067723.06,
+    "ND_sc": 399911.0,
+    "ND_spc": 2.6699017031289465,
+    "ND_w_over_s": 70.32175692881597,
+    "NE_ws": 3208721.81,
+    "NE_wc": 912140.3333333334,
+    "NE_wpc": 3.5177940199991156,
+    "NE_ss": 3044590.48,
+    "NE_sc": 915725.6666666666,
+    "NE_spc": 3.324784475117548,
+    "NE_w_over_s": 5.805174630898247,
+    "NH_ws": 1455935.29,
+    "NH_wc": 655471.0,
+    "NH_wpc": 2.2212047367465533,
+    "NH_ss": 1401971.62,
+    "NH_sc": 658311.3333333334,
+    "NH_spc": 2.1296483122980314,
+    "NH_w_over_s": 4.299133519831089,
+    "NJ_ws": 7342695.22,
+    "NJ_wc": 3750431.6666666665,
+    "NJ_wpc": 1.9578266910608957,
+    "NJ_ss": 10696373.04,
+    "NJ_sc": 3769138.6666666665,
+    "NJ_spc": 2.8378826002333333,
+    "NJ_w_over_s": -31.011004792801454,
+    "NM_ws": 1797931.54,
+    "NM_wc": 941556.6666666666,
+    "NM_wpc": 1.9095308903340922,
+    "NM_ss": 2349470.9,
+    "NM_sc": 945172.6666666666,
+    "NM_spc": 2.4857584046371772,
+    "NM_w_over_s": -23.18115522522759,
+    "NV_ws": 2663685.18,
+    "NV_wc": 1324647.6666666667,
+    "NV_wpc": 2.01086315027669,
+    "NV_ss": 5486764.3,
+    "NV_sc": 1336436.3333333333,
+    "NV_spc": 4.105518656706181,
+    "NV_w_over_s": -51.020484415725775,
+    "NY_ws": 14043717.280000001,
+    "NY_wc": 7443157.666666667,
+    "NY_wpc": 1.8867956194040048,
+    "NY_ss": 16027221.52,
+    "NY_sc": 7455144.0,
+    "NY_spc": 2.1498205158746764,
+    "NY_w_over_s": -12.234737482894342,
+    "OH_ws": 15603422.44,
+    "OH_wc": 5149821.666666667,
+    "OH_wpc": 3.0298956837663957,
+    "OH_ss": 16201669.61,
+    "OH_sc": 5144679.666666667,
+    "OH_spc": 3.149208631000608,
+    "OH_w_over_s": -3.788664430158839,
+    "OK_ws": 6583997.83,
+    "OK_wc": 1898705.6666666667,
+    "OK_wpc": 3.46762425877137,
+    "OK_ss": 7798967.74,
+    "OK_sc": 1894640.3333333333,
+    "OK_spc": 4.1163315288864855,
+    "OK_w_over_s": -15.759354307659423,
+    "OR_ws": 6361892.140000001,
+    "OR_wc": 1883241.0,
+    "OR_wpc": 3.3781614461452363,
+    "OR_ss": 4741569.91,
+    "OR_sc": 1885477.0,
+    "OR_spc": 2.514785335488049,
+    "OR_w_over_s": 34.332000368915395,
+    "PA_ws": 16986819.7,
+    "PA_wc": 5545503.0,
+    "PA_wpc": 3.0631702300043835,
+    "PA_ss": 15516376.469999999,
+    "PA_sc": 5579377.666666667,
+    "PA_spc": 2.781022794477735,
+    "PA_w_over_s": 10.145455696620242,
+    "RI_ws": 800791.74,
+    "RI_wc": 462389.6666666667,
+    "RI_wpc": 1.7318547487724998,
+    "RI_ss": 991854.0700000001,
+    "RI_sc": 465076.6666666667,
+    "RI_spc": 2.132667882714678,
+    "RI_w_over_s": -18.793978058692485,
+    "SC_ws": 9448864.89,
+    "SC_wc": 2603391.0,
+    "SC_wpc": 3.6294451697804906,
+    "SC_ss": 10464757.08,
+    "SC_sc": 2631561.3333333335,
+    "SC_spc": 3.9766343073389634,
+    "SC_w_over_s": -8.730728317605863,
+    "SD_ws": 1668411.1600000001,
+    "SD_wc": 441260.3333333333,
+    "SD_wpc": 3.7810132340621303,
+    "SD_ss": 1301634.43,
+    "SD_sc": 446349.6666666667,
+    "SD_spc": 2.9161765476842145,
+    "SD_w_over_s": 29.65652703930759,
+    "TN_ws": 12962500.530000001,
+    "TN_wc": 3177629.0,
+    "TN_wpc": 4.0792995437793405,
+    "TN_ss": 13258509.86,
+    "TN_sc": 3205722.3333333335,
+    "TN_spc": 4.1358884149562956,
+    "TN_w_over_s": -1.3682397951626846,
+    "TX_ws": 39272838.69,
+    "TX_wc": 12654296.333333334,
+    "TX_wpc": 3.103518177186146,
+    "TX_ss": 54801401.04,
+    "TX_sc": 12827374.333333334,
+    "TX_spc": 4.272222796024013,
+    "TX_w_over_s": -27.35589117509353,
+    "UT_ws": 2805966.7800000003,
+    "UT_wc": 1292853.6666666667,
+    "UT_wpc": 2.170366880912792,
+    "UT_ss": 4017299.84,
+    "UT_sc": 1306144.0,
+    "UT_spc": 3.0756944410417226,
+    "UT_w_over_s": -29.4348992555418,
+    "VA_ws": 14991350.07,
+    "VA_wc": 3670269.3333333335,
+    "VA_wpc": 4.084536776047679,
+    "VA_ss": 13210065.05,
+    "VA_sc": 3686647.3333333335,
+    "VA_spc": 3.5832190756515723,
+    "VA_w_over_s": 13.990707512209477,
+    "VT_ws": 683714.7,
+    "VT_wc": 316321.6666666667,
+    "VT_wpc": 2.161453899775018,
+    "VT_ss": 561055.85,
+    "VT_sc": 314697.6666666667,
+    "VT_spc": 1.7828408324179925,
+    "VT_w_over_s": 21.236504149589642,
+    "WA_ws": 12984492.11,
+    "WA_wc": 3392732.6666666665,
+    "WA_wpc": 3.8271486101960286,
+    "WA_ss": 8342083.35,
+    "WA_sc": 3405980.6666666665,
+    "WA_spc": 2.4492456553384234,
+    "WA_w_over_s": 56.25825861339393,
+    "WI_ws": 6348230.09,
+    "WI_wc": 2864222.3333333335,
+    "WI_wpc": 2.216388726573484,
+    "WI_ss": 6594171.12,
+    "WI_sc": 2861912.6666666665,
+    "WI_spc": 2.3041133284057818,
+    "WI_w_over_s": -3.8073041265289986,
+    "WV_ws": 3855322.42,
+    "WV_wc": 867980.0,
+    "WV_wpc": 4.4417180349777645,
+    "WV_ss": 2852189.73,
+    "WV_sc": 865688.6666666666,
+    "WV_spc": 3.2947060991133843,
+    "WV_w_over_s": 34.81378615752844,
+    "WY_ws": 986990.5700000001,
+    "WY_wc": 290282.0,
+    "WY_wpc": 3.4001094452980207,
+    "WY_ss": 656727.22,
+    "WY_sc": 292470.6666666667,
+    "WY_spc": 2.245446449330531,
+    "WY_w_over_s": 51.422424093513655,
+    "US_ws": 405815573.41999996,
+    "US_wc": 143943762.0,
+    "US_wpc": 2.8192647446577084,
+    "US_ss": 460026292.32,
+    "US_sc": 144764404.0,
+    "US_spc": 3.1777583412010593,
+    "US_w_over_s": -11.28133602531448,
+    "winter_states": [
+     "ND",
+     "WA",
+     "WY",
+     "MT",
+     "AK",
+     "WV",
+     "OR",
+     "SD",
+     "ID",
+     "ME",
+     "VT",
+     "VA",
+     "MD",
+     "PA",
+     "NE",
+     "DE",
+     "MN",
+     "NH",
+     "IA",
+     "KY",
+     "NC",
+     "DC"
+    ],
+    "n_winter": 22,
+    "states_held": 51
+   },
+   "spec": [
+    [
+     "sum",
+     "AK_ws",
+     "AK_ws"
+    ],
+    [
+     "mean",
+     "AK_wc",
+     "AK_wc"
+    ],
+    [
+     "ratio",
+     "AK_wpc",
+     "AK_ws",
+     "AK_wc"
+    ],
+    [
+     "sum",
+     "AK_ss",
+     "AK_ss"
+    ],
+    [
+     "mean",
+     "AK_sc",
+     "AK_sc"
+    ],
+    [
+     "ratio",
+     "AK_spc",
+     "AK_ss",
+     "AK_sc"
+    ],
+    [
+     "pct",
+     "AK_w_over_s",
+     "AK_wpc",
+     "AK_spc"
+    ],
+    [
+     "sum",
+     "AL_ws",
+     "AL_ws"
+    ],
+    [
+     "mean",
+     "AL_wc",
+     "AL_wc"
+    ],
+    [
+     "ratio",
+     "AL_wpc",
+     "AL_ws",
+     "AL_wc"
+    ],
+    [
+     "sum",
+     "AL_ss",
+     "AL_ss"
+    ],
+    [
+     "mean",
+     "AL_sc",
+     "AL_sc"
+    ],
+    [
+     "ratio",
+     "AL_spc",
+     "AL_ss",
+     "AL_sc"
+    ],
+    [
+     "pct",
+     "AL_w_over_s",
+     "AL_wpc",
+     "AL_spc"
+    ],
+    [
+     "sum",
+     "AR_ws",
+     "AR_ws"
+    ],
+    [
+     "mean",
+     "AR_wc",
+     "AR_wc"
+    ],
+    [
+     "ratio",
+     "AR_wpc",
+     "AR_ws",
+     "AR_wc"
+    ],
+    [
+     "sum",
+     "AR_ss",
+     "AR_ss"
+    ],
+    [
+     "mean",
+     "AR_sc",
+     "AR_sc"
+    ],
+    [
+     "ratio",
+     "AR_spc",
+     "AR_ss",
+     "AR_sc"
+    ],
+    [
+     "pct",
+     "AR_w_over_s",
+     "AR_wpc",
+     "AR_spc"
+    ],
+    [
+     "sum",
+     "AZ_ws",
+     "AZ_ws"
+    ],
+    [
+     "mean",
+     "AZ_wc",
+     "AZ_wc"
+    ],
+    [
+     "ratio",
+     "AZ_wpc",
+     "AZ_ws",
+     "AZ_wc"
+    ],
+    [
+     "sum",
+     "AZ_ss",
+     "AZ_ss"
+    ],
+    [
+     "mean",
+     "AZ_sc",
+     "AZ_sc"
+    ],
+    [
+     "ratio",
+     "AZ_spc",
+     "AZ_ss",
+     "AZ_sc"
+    ],
+    [
+     "pct",
+     "AZ_w_over_s",
+     "AZ_wpc",
+     "AZ_spc"
+    ],
+    [
+     "sum",
+     "CA_ws",
+     "CA_ws"
+    ],
+    [
+     "mean",
+     "CA_wc",
+     "CA_wc"
+    ],
+    [
+     "ratio",
+     "CA_wpc",
+     "CA_ws",
+     "CA_wc"
+    ],
+    [
+     "sum",
+     "CA_ss",
+     "CA_ss"
+    ],
+    [
+     "mean",
+     "CA_sc",
+     "CA_sc"
+    ],
+    [
+     "ratio",
+     "CA_spc",
+     "CA_ss",
+     "CA_sc"
+    ],
+    [
+     "pct",
+     "CA_w_over_s",
+     "CA_wpc",
+     "CA_spc"
+    ],
+    [
+     "sum",
+     "CO_ws",
+     "CO_ws"
+    ],
+    [
+     "mean",
+     "CO_wc",
+     "CO_wc"
+    ],
+    [
+     "ratio",
+     "CO_wpc",
+     "CO_ws",
+     "CO_wc"
+    ],
+    [
+     "sum",
+     "CO_ss",
+     "CO_ss"
+    ],
+    [
+     "mean",
+     "CO_sc",
+     "CO_sc"
+    ],
+    [
+     "ratio",
+     "CO_spc",
+     "CO_ss",
+     "CO_sc"
+    ],
+    [
+     "pct",
+     "CO_w_over_s",
+     "CO_wpc",
+     "CO_spc"
+    ],
+    [
+     "sum",
+     "CT_ws",
+     "CT_ws"
+    ],
+    [
+     "mean",
+     "CT_wc",
+     "CT_wc"
+    ],
+    [
+     "ratio",
+     "CT_wpc",
+     "CT_ws",
+     "CT_wc"
+    ],
+    [
+     "sum",
+     "CT_ss",
+     "CT_ss"
+    ],
+    [
+     "mean",
+     "CT_sc",
+     "CT_sc"
+    ],
+    [
+     "ratio",
+     "CT_spc",
+     "CT_ss",
+     "CT_sc"
+    ],
+    [
+     "pct",
+     "CT_w_over_s",
+     "CT_wpc",
+     "CT_spc"
+    ],
+    [
+     "sum",
+     "DC_ws",
+     "DC_ws"
+    ],
+    [
+     "mean",
+     "DC_wc",
+     "DC_wc"
+    ],
+    [
+     "ratio",
+     "DC_wpc",
+     "DC_ws",
+     "DC_wc"
+    ],
+    [
+     "sum",
+     "DC_ss",
+     "DC_ss"
+    ],
+    [
+     "mean",
+     "DC_sc",
+     "DC_sc"
+    ],
+    [
+     "ratio",
+     "DC_spc",
+     "DC_ss",
+     "DC_sc"
+    ],
+    [
+     "pct",
+     "DC_w_over_s",
+     "DC_wpc",
+     "DC_spc"
+    ],
+    [
+     "sum",
+     "DE_ws",
+     "DE_ws"
+    ],
+    [
+     "mean",
+     "DE_wc",
+     "DE_wc"
+    ],
+    [
+     "ratio",
+     "DE_wpc",
+     "DE_ws",
+     "DE_wc"
+    ],
+    [
+     "sum",
+     "DE_ss",
+     "DE_ss"
+    ],
+    [
+     "mean",
+     "DE_sc",
+     "DE_sc"
+    ],
+    [
+     "ratio",
+     "DE_spc",
+     "DE_ss",
+     "DE_sc"
+    ],
+    [
+     "pct",
+     "DE_w_over_s",
+     "DE_wpc",
+     "DE_spc"
+    ],
+    [
+     "sum",
+     "FL_ws",
+     "FL_ws"
+    ],
+    [
+     "mean",
+     "FL_wc",
+     "FL_wc"
+    ],
+    [
+     "ratio",
+     "FL_wpc",
+     "FL_ws",
+     "FL_wc"
+    ],
+    [
+     "sum",
+     "FL_ss",
+     "FL_ss"
+    ],
+    [
+     "mean",
+     "FL_sc",
+     "FL_sc"
+    ],
+    [
+     "ratio",
+     "FL_spc",
+     "FL_ss",
+     "FL_sc"
+    ],
+    [
+     "pct",
+     "FL_w_over_s",
+     "FL_wpc",
+     "FL_spc"
+    ],
+    [
+     "sum",
+     "GA_ws",
+     "GA_ws"
+    ],
+    [
+     "mean",
+     "GA_wc",
+     "GA_wc"
+    ],
+    [
+     "ratio",
+     "GA_wpc",
+     "GA_ws",
+     "GA_wc"
+    ],
+    [
+     "sum",
+     "GA_ss",
+     "GA_ss"
+    ],
+    [
+     "mean",
+     "GA_sc",
+     "GA_sc"
+    ],
+    [
+     "ratio",
+     "GA_spc",
+     "GA_ss",
+     "GA_sc"
+    ],
+    [
+     "pct",
+     "GA_w_over_s",
+     "GA_wpc",
+     "GA_spc"
+    ],
+    [
+     "sum",
+     "HI_ws",
+     "HI_ws"
+    ],
+    [
+     "mean",
+     "HI_wc",
+     "HI_wc"
+    ],
+    [
+     "ratio",
+     "HI_wpc",
+     "HI_ws",
+     "HI_wc"
+    ],
+    [
+     "sum",
+     "HI_ss",
+     "HI_ss"
+    ],
+    [
+     "mean",
+     "HI_sc",
+     "HI_sc"
+    ],
+    [
+     "ratio",
+     "HI_spc",
+     "HI_ss",
+     "HI_sc"
+    ],
+    [
+     "pct",
+     "HI_w_over_s",
+     "HI_wpc",
+     "HI_spc"
+    ],
+    [
+     "sum",
+     "IA_ws",
+     "IA_ws"
+    ],
+    [
+     "mean",
+     "IA_wc",
+     "IA_wc"
+    ],
+    [
+     "ratio",
+     "IA_wpc",
+     "IA_ws",
+     "IA_wc"
+    ],
+    [
+     "sum",
+     "IA_ss",
+     "IA_ss"
+    ],
+    [
+     "mean",
+     "IA_sc",
+     "IA_sc"
+    ],
+    [
+     "ratio",
+     "IA_spc",
+     "IA_ss",
+     "IA_sc"
+    ],
+    [
+     "pct",
+     "IA_w_over_s",
+     "IA_wpc",
+     "IA_spc"
+    ],
+    [
+     "sum",
+     "ID_ws",
+     "ID_ws"
+    ],
+    [
+     "mean",
+     "ID_wc",
+     "ID_wc"
+    ],
+    [
+     "ratio",
+     "ID_wpc",
+     "ID_ws",
+     "ID_wc"
+    ],
+    [
+     "sum",
+     "ID_ss",
+     "ID_ss"
+    ],
+    [
+     "mean",
+     "ID_sc",
+     "ID_sc"
+    ],
+    [
+     "ratio",
+     "ID_spc",
+     "ID_ss",
+     "ID_sc"
+    ],
+    [
+     "pct",
+     "ID_w_over_s",
+     "ID_wpc",
+     "ID_spc"
+    ],
+    [
+     "sum",
+     "IL_ws",
+     "IL_ws"
+    ],
+    [
+     "mean",
+     "IL_wc",
+     "IL_wc"
+    ],
+    [
+     "ratio",
+     "IL_wpc",
+     "IL_ws",
+     "IL_wc"
+    ],
+    [
+     "sum",
+     "IL_ss",
+     "IL_ss"
+    ],
+    [
+     "mean",
+     "IL_sc",
+     "IL_sc"
+    ],
+    [
+     "ratio",
+     "IL_spc",
+     "IL_ss",
+     "IL_sc"
+    ],
+    [
+     "pct",
+     "IL_w_over_s",
+     "IL_wpc",
+     "IL_spc"
+    ],
+    [
+     "sum",
+     "IN_ws",
+     "IN_ws"
+    ],
+    [
+     "mean",
+     "IN_wc",
+     "IN_wc"
+    ],
+    [
+     "ratio",
+     "IN_wpc",
+     "IN_ws",
+     "IN_wc"
+    ],
+    [
+     "sum",
+     "IN_ss",
+     "IN_ss"
+    ],
+    [
+     "mean",
+     "IN_sc",
+     "IN_sc"
+    ],
+    [
+     "ratio",
+     "IN_spc",
+     "IN_ss",
+     "IN_sc"
+    ],
+    [
+     "pct",
+     "IN_w_over_s",
+     "IN_wpc",
+     "IN_spc"
+    ],
+    [
+     "sum",
+     "KS_ws",
+     "KS_ws"
+    ],
+    [
+     "mean",
+     "KS_wc",
+     "KS_wc"
+    ],
+    [
+     "ratio",
+     "KS_wpc",
+     "KS_ws",
+     "KS_wc"
+    ],
+    [
+     "sum",
+     "KS_ss",
+     "KS_ss"
+    ],
+    [
+     "mean",
+     "KS_sc",
+     "KS_sc"
+    ],
+    [
+     "ratio",
+     "KS_spc",
+     "KS_ss",
+     "KS_sc"
+    ],
+    [
+     "pct",
+     "KS_w_over_s",
+     "KS_wpc",
+     "KS_spc"
+    ],
+    [
+     "sum",
+     "KY_ws",
+     "KY_ws"
+    ],
+    [
+     "mean",
+     "KY_wc",
+     "KY_wc"
+    ],
+    [
+     "ratio",
+     "KY_wpc",
+     "KY_ws",
+     "KY_wc"
+    ],
+    [
+     "sum",
+     "KY_ss",
+     "KY_ss"
+    ],
+    [
+     "mean",
+     "KY_sc",
+     "KY_sc"
+    ],
+    [
+     "ratio",
+     "KY_spc",
+     "KY_ss",
+     "KY_sc"
+    ],
+    [
+     "pct",
+     "KY_w_over_s",
+     "KY_wpc",
+     "KY_spc"
+    ],
+    [
+     "sum",
+     "LA_ws",
+     "LA_ws"
+    ],
+    [
+     "mean",
+     "LA_wc",
+     "LA_wc"
+    ],
+    [
+     "ratio",
+     "LA_wpc",
+     "LA_ws",
+     "LA_wc"
+    ],
+    [
+     "sum",
+     "LA_ss",
+     "LA_ss"
+    ],
+    [
+     "mean",
+     "LA_sc",
+     "LA_sc"
+    ],
+    [
+     "ratio",
+     "LA_spc",
+     "LA_ss",
+     "LA_sc"
+    ],
+    [
+     "pct",
+     "LA_w_over_s",
+     "LA_wpc",
+     "LA_spc"
+    ],
+    [
+     "sum",
+     "MA_ws",
+     "MA_ws"
+    ],
+    [
+     "mean",
+     "MA_wc",
+     "MA_wc"
+    ],
+    [
+     "ratio",
+     "MA_wpc",
+     "MA_ws",
+     "MA_wc"
+    ],
+    [
+     "sum",
+     "MA_ss",
+     "MA_ss"
+    ],
+    [
+     "mean",
+     "MA_sc",
+     "MA_sc"
+    ],
+    [
+     "ratio",
+     "MA_spc",
+     "MA_ss",
+     "MA_sc"
+    ],
+    [
+     "pct",
+     "MA_w_over_s",
+     "MA_wpc",
+     "MA_spc"
+    ],
+    [
+     "sum",
+     "MD_ws",
+     "MD_ws"
+    ],
+    [
+     "mean",
+     "MD_wc",
+     "MD_wc"
+    ],
+    [
+     "ratio",
+     "MD_wpc",
+     "MD_ws",
+     "MD_wc"
+    ],
+    [
+     "sum",
+     "MD_ss",
+     "MD_ss"
+    ],
+    [
+     "mean",
+     "MD_sc",
+     "MD_sc"
+    ],
+    [
+     "ratio",
+     "MD_spc",
+     "MD_ss",
+     "MD_sc"
+    ],
+    [
+     "pct",
+     "MD_w_over_s",
+     "MD_wpc",
+     "MD_spc"
+    ],
+    [
+     "sum",
+     "ME_ws",
+     "ME_ws"
+    ],
+    [
+     "mean",
+     "ME_wc",
+     "ME_wc"
+    ],
+    [
+     "ratio",
+     "ME_wpc",
+     "ME_ws",
+     "ME_wc"
+    ],
+    [
+     "sum",
+     "ME_ss",
+     "ME_ss"
+    ],
+    [
+     "mean",
+     "ME_sc",
+     "ME_sc"
+    ],
+    [
+     "ratio",
+     "ME_spc",
+     "ME_ss",
+     "ME_sc"
+    ],
+    [
+     "pct",
+     "ME_w_over_s",
+     "ME_wpc",
+     "ME_spc"
+    ],
+    [
+     "sum",
+     "MI_ws",
+     "MI_ws"
+    ],
+    [
+     "mean",
+     "MI_wc",
+     "MI_wc"
+    ],
+    [
+     "ratio",
+     "MI_wpc",
+     "MI_ws",
+     "MI_wc"
+    ],
+    [
+     "sum",
+     "MI_ss",
+     "MI_ss"
+    ],
+    [
+     "mean",
+     "MI_sc",
+     "MI_sc"
+    ],
+    [
+     "ratio",
+     "MI_spc",
+     "MI_ss",
+     "MI_sc"
+    ],
+    [
+     "pct",
+     "MI_w_over_s",
+     "MI_wpc",
+     "MI_spc"
+    ],
+    [
+     "sum",
+     "MN_ws",
+     "MN_ws"
+    ],
+    [
+     "mean",
+     "MN_wc",
+     "MN_wc"
+    ],
+    [
+     "ratio",
+     "MN_wpc",
+     "MN_ws",
+     "MN_wc"
+    ],
+    [
+     "sum",
+     "MN_ss",
+     "MN_ss"
+    ],
+    [
+     "mean",
+     "MN_sc",
+     "MN_sc"
+    ],
+    [
+     "ratio",
+     "MN_spc",
+     "MN_ss",
+     "MN_sc"
+    ],
+    [
+     "pct",
+     "MN_w_over_s",
+     "MN_wpc",
+     "MN_spc"
+    ],
+    [
+     "sum",
+     "MO_ws",
+     "MO_ws"
+    ],
+    [
+     "mean",
+     "MO_wc",
+     "MO_wc"
+    ],
+    [
+     "ratio",
+     "MO_wpc",
+     "MO_ws",
+     "MO_wc"
+    ],
+    [
+     "sum",
+     "MO_ss",
+     "MO_ss"
+    ],
+    [
+     "mean",
+     "MO_sc",
+     "MO_sc"
+    ],
+    [
+     "ratio",
+     "MO_spc",
+     "MO_ss",
+     "MO_sc"
+    ],
+    [
+     "pct",
+     "MO_w_over_s",
+     "MO_wpc",
+     "MO_spc"
+    ],
+    [
+     "sum",
+     "MS_ws",
+     "MS_ws"
+    ],
+    [
+     "mean",
+     "MS_wc",
+     "MS_wc"
+    ],
+    [
+     "ratio",
+     "MS_wpc",
+     "MS_ws",
+     "MS_wc"
+    ],
+    [
+     "sum",
+     "MS_ss",
+     "MS_ss"
+    ],
+    [
+     "mean",
+     "MS_sc",
+     "MS_sc"
+    ],
+    [
+     "ratio",
+     "MS_spc",
+     "MS_ss",
+     "MS_sc"
+    ],
+    [
+     "pct",
+     "MS_w_over_s",
+     "MS_wpc",
+     "MS_spc"
+    ],
+    [
+     "sum",
+     "MT_ws",
+     "MT_ws"
+    ],
+    [
+     "mean",
+     "MT_wc",
+     "MT_wc"
+    ],
+    [
+     "ratio",
+     "MT_wpc",
+     "MT_ws",
+     "MT_wc"
+    ],
+    [
+     "sum",
+     "MT_ss",
+     "MT_ss"
+    ],
+    [
+     "mean",
+     "MT_sc",
+     "MT_sc"
+    ],
+    [
+     "ratio",
+     "MT_spc",
+     "MT_ss",
+     "MT_sc"
+    ],
+    [
+     "pct",
+     "MT_w_over_s",
+     "MT_wpc",
+     "MT_spc"
+    ],
+    [
+     "sum",
+     "NC_ws",
+     "NC_ws"
+    ],
+    [
+     "mean",
+     "NC_wc",
+     "NC_wc"
+    ],
+    [
+     "ratio",
+     "NC_wpc",
+     "NC_ws",
+     "NC_wc"
+    ],
+    [
+     "sum",
+     "NC_ss",
+     "NC_ss"
+    ],
+    [
+     "mean",
+     "NC_sc",
+     "NC_sc"
+    ],
+    [
+     "ratio",
+     "NC_spc",
+     "NC_ss",
+     "NC_sc"
+    ],
+    [
+     "pct",
+     "NC_w_over_s",
+     "NC_wpc",
+     "NC_spc"
+    ],
+    [
+     "sum",
+     "ND_ws",
+     "ND_ws"
+    ],
+    [
+     "mean",
+     "ND_wc",
+     "ND_wc"
+    ],
+    [
+     "ratio",
+     "ND_wpc",
+     "ND_ws",
+     "ND_wc"
+    ],
+    [
+     "sum",
+     "ND_ss",
+     "ND_ss"
+    ],
+    [
+     "mean",
+     "ND_sc",
+     "ND_sc"
+    ],
+    [
+     "ratio",
+     "ND_spc",
+     "ND_ss",
+     "ND_sc"
+    ],
+    [
+     "pct",
+     "ND_w_over_s",
+     "ND_wpc",
+     "ND_spc"
+    ],
+    [
+     "sum",
+     "NE_ws",
+     "NE_ws"
+    ],
+    [
+     "mean",
+     "NE_wc",
+     "NE_wc"
+    ],
+    [
+     "ratio",
+     "NE_wpc",
+     "NE_ws",
+     "NE_wc"
+    ],
+    [
+     "sum",
+     "NE_ss",
+     "NE_ss"
+    ],
+    [
+     "mean",
+     "NE_sc",
+     "NE_sc"
+    ],
+    [
+     "ratio",
+     "NE_spc",
+     "NE_ss",
+     "NE_sc"
+    ],
+    [
+     "pct",
+     "NE_w_over_s",
+     "NE_wpc",
+     "NE_spc"
+    ],
+    [
+     "sum",
+     "NH_ws",
+     "NH_ws"
+    ],
+    [
+     "mean",
+     "NH_wc",
+     "NH_wc"
+    ],
+    [
+     "ratio",
+     "NH_wpc",
+     "NH_ws",
+     "NH_wc"
+    ],
+    [
+     "sum",
+     "NH_ss",
+     "NH_ss"
+    ],
+    [
+     "mean",
+     "NH_sc",
+     "NH_sc"
+    ],
+    [
+     "ratio",
+     "NH_spc",
+     "NH_ss",
+     "NH_sc"
+    ],
+    [
+     "pct",
+     "NH_w_over_s",
+     "NH_wpc",
+     "NH_spc"
+    ],
+    [
+     "sum",
+     "NJ_ws",
+     "NJ_ws"
+    ],
+    [
+     "mean",
+     "NJ_wc",
+     "NJ_wc"
+    ],
+    [
+     "ratio",
+     "NJ_wpc",
+     "NJ_ws",
+     "NJ_wc"
+    ],
+    [
+     "sum",
+     "NJ_ss",
+     "NJ_ss"
+    ],
+    [
+     "mean",
+     "NJ_sc",
+     "NJ_sc"
+    ],
+    [
+     "ratio",
+     "NJ_spc",
+     "NJ_ss",
+     "NJ_sc"
+    ],
+    [
+     "pct",
+     "NJ_w_over_s",
+     "NJ_wpc",
+     "NJ_spc"
+    ],
+    [
+     "sum",
+     "NM_ws",
+     "NM_ws"
+    ],
+    [
+     "mean",
+     "NM_wc",
+     "NM_wc"
+    ],
+    [
+     "ratio",
+     "NM_wpc",
+     "NM_ws",
+     "NM_wc"
+    ],
+    [
+     "sum",
+     "NM_ss",
+     "NM_ss"
+    ],
+    [
+     "mean",
+     "NM_sc",
+     "NM_sc"
+    ],
+    [
+     "ratio",
+     "NM_spc",
+     "NM_ss",
+     "NM_sc"
+    ],
+    [
+     "pct",
+     "NM_w_over_s",
+     "NM_wpc",
+     "NM_spc"
+    ],
+    [
+     "sum",
+     "NV_ws",
+     "NV_ws"
+    ],
+    [
+     "mean",
+     "NV_wc",
+     "NV_wc"
+    ],
+    [
+     "ratio",
+     "NV_wpc",
+     "NV_ws",
+     "NV_wc"
+    ],
+    [
+     "sum",
+     "NV_ss",
+     "NV_ss"
+    ],
+    [
+     "mean",
+     "NV_sc",
+     "NV_sc"
+    ],
+    [
+     "ratio",
+     "NV_spc",
+     "NV_ss",
+     "NV_sc"
+    ],
+    [
+     "pct",
+     "NV_w_over_s",
+     "NV_wpc",
+     "NV_spc"
+    ],
+    [
+     "sum",
+     "NY_ws",
+     "NY_ws"
+    ],
+    [
+     "mean",
+     "NY_wc",
+     "NY_wc"
+    ],
+    [
+     "ratio",
+     "NY_wpc",
+     "NY_ws",
+     "NY_wc"
+    ],
+    [
+     "sum",
+     "NY_ss",
+     "NY_ss"
+    ],
+    [
+     "mean",
+     "NY_sc",
+     "NY_sc"
+    ],
+    [
+     "ratio",
+     "NY_spc",
+     "NY_ss",
+     "NY_sc"
+    ],
+    [
+     "pct",
+     "NY_w_over_s",
+     "NY_wpc",
+     "NY_spc"
+    ],
+    [
+     "sum",
+     "OH_ws",
+     "OH_ws"
+    ],
+    [
+     "mean",
+     "OH_wc",
+     "OH_wc"
+    ],
+    [
+     "ratio",
+     "OH_wpc",
+     "OH_ws",
+     "OH_wc"
+    ],
+    [
+     "sum",
+     "OH_ss",
+     "OH_ss"
+    ],
+    [
+     "mean",
+     "OH_sc",
+     "OH_sc"
+    ],
+    [
+     "ratio",
+     "OH_spc",
+     "OH_ss",
+     "OH_sc"
+    ],
+    [
+     "pct",
+     "OH_w_over_s",
+     "OH_wpc",
+     "OH_spc"
+    ],
+    [
+     "sum",
+     "OK_ws",
+     "OK_ws"
+    ],
+    [
+     "mean",
+     "OK_wc",
+     "OK_wc"
+    ],
+    [
+     "ratio",
+     "OK_wpc",
+     "OK_ws",
+     "OK_wc"
+    ],
+    [
+     "sum",
+     "OK_ss",
+     "OK_ss"
+    ],
+    [
+     "mean",
+     "OK_sc",
+     "OK_sc"
+    ],
+    [
+     "ratio",
+     "OK_spc",
+     "OK_ss",
+     "OK_sc"
+    ],
+    [
+     "pct",
+     "OK_w_over_s",
+     "OK_wpc",
+     "OK_spc"
+    ],
+    [
+     "sum",
+     "OR_ws",
+     "OR_ws"
+    ],
+    [
+     "mean",
+     "OR_wc",
+     "OR_wc"
+    ],
+    [
+     "ratio",
+     "OR_wpc",
+     "OR_ws",
+     "OR_wc"
+    ],
+    [
+     "sum",
+     "OR_ss",
+     "OR_ss"
+    ],
+    [
+     "mean",
+     "OR_sc",
+     "OR_sc"
+    ],
+    [
+     "ratio",
+     "OR_spc",
+     "OR_ss",
+     "OR_sc"
+    ],
+    [
+     "pct",
+     "OR_w_over_s",
+     "OR_wpc",
+     "OR_spc"
+    ],
+    [
+     "sum",
+     "PA_ws",
+     "PA_ws"
+    ],
+    [
+     "mean",
+     "PA_wc",
+     "PA_wc"
+    ],
+    [
+     "ratio",
+     "PA_wpc",
+     "PA_ws",
+     "PA_wc"
+    ],
+    [
+     "sum",
+     "PA_ss",
+     "PA_ss"
+    ],
+    [
+     "mean",
+     "PA_sc",
+     "PA_sc"
+    ],
+    [
+     "ratio",
+     "PA_spc",
+     "PA_ss",
+     "PA_sc"
+    ],
+    [
+     "pct",
+     "PA_w_over_s",
+     "PA_wpc",
+     "PA_spc"
+    ],
+    [
+     "sum",
+     "RI_ws",
+     "RI_ws"
+    ],
+    [
+     "mean",
+     "RI_wc",
+     "RI_wc"
+    ],
+    [
+     "ratio",
+     "RI_wpc",
+     "RI_ws",
+     "RI_wc"
+    ],
+    [
+     "sum",
+     "RI_ss",
+     "RI_ss"
+    ],
+    [
+     "mean",
+     "RI_sc",
+     "RI_sc"
+    ],
+    [
+     "ratio",
+     "RI_spc",
+     "RI_ss",
+     "RI_sc"
+    ],
+    [
+     "pct",
+     "RI_w_over_s",
+     "RI_wpc",
+     "RI_spc"
+    ],
+    [
+     "sum",
+     "SC_ws",
+     "SC_ws"
+    ],
+    [
+     "mean",
+     "SC_wc",
+     "SC_wc"
+    ],
+    [
+     "ratio",
+     "SC_wpc",
+     "SC_ws",
+     "SC_wc"
+    ],
+    [
+     "sum",
+     "SC_ss",
+     "SC_ss"
+    ],
+    [
+     "mean",
+     "SC_sc",
+     "SC_sc"
+    ],
+    [
+     "ratio",
+     "SC_spc",
+     "SC_ss",
+     "SC_sc"
+    ],
+    [
+     "pct",
+     "SC_w_over_s",
+     "SC_wpc",
+     "SC_spc"
+    ],
+    [
+     "sum",
+     "SD_ws",
+     "SD_ws"
+    ],
+    [
+     "mean",
+     "SD_wc",
+     "SD_wc"
+    ],
+    [
+     "ratio",
+     "SD_wpc",
+     "SD_ws",
+     "SD_wc"
+    ],
+    [
+     "sum",
+     "SD_ss",
+     "SD_ss"
+    ],
+    [
+     "mean",
+     "SD_sc",
+     "SD_sc"
+    ],
+    [
+     "ratio",
+     "SD_spc",
+     "SD_ss",
+     "SD_sc"
+    ],
+    [
+     "pct",
+     "SD_w_over_s",
+     "SD_wpc",
+     "SD_spc"
+    ],
+    [
+     "sum",
+     "TN_ws",
+     "TN_ws"
+    ],
+    [
+     "mean",
+     "TN_wc",
+     "TN_wc"
+    ],
+    [
+     "ratio",
+     "TN_wpc",
+     "TN_ws",
+     "TN_wc"
+    ],
+    [
+     "sum",
+     "TN_ss",
+     "TN_ss"
+    ],
+    [
+     "mean",
+     "TN_sc",
+     "TN_sc"
+    ],
+    [
+     "ratio",
+     "TN_spc",
+     "TN_ss",
+     "TN_sc"
+    ],
+    [
+     "pct",
+     "TN_w_over_s",
+     "TN_wpc",
+     "TN_spc"
+    ],
+    [
+     "sum",
+     "TX_ws",
+     "TX_ws"
+    ],
+    [
+     "mean",
+     "TX_wc",
+     "TX_wc"
+    ],
+    [
+     "ratio",
+     "TX_wpc",
+     "TX_ws",
+     "TX_wc"
+    ],
+    [
+     "sum",
+     "TX_ss",
+     "TX_ss"
+    ],
+    [
+     "mean",
+     "TX_sc",
+     "TX_sc"
+    ],
+    [
+     "ratio",
+     "TX_spc",
+     "TX_ss",
+     "TX_sc"
+    ],
+    [
+     "pct",
+     "TX_w_over_s",
+     "TX_wpc",
+     "TX_spc"
+    ],
+    [
+     "sum",
+     "UT_ws",
+     "UT_ws"
+    ],
+    [
+     "mean",
+     "UT_wc",
+     "UT_wc"
+    ],
+    [
+     "ratio",
+     "UT_wpc",
+     "UT_ws",
+     "UT_wc"
+    ],
+    [
+     "sum",
+     "UT_ss",
+     "UT_ss"
+    ],
+    [
+     "mean",
+     "UT_sc",
+     "UT_sc"
+    ],
+    [
+     "ratio",
+     "UT_spc",
+     "UT_ss",
+     "UT_sc"
+    ],
+    [
+     "pct",
+     "UT_w_over_s",
+     "UT_wpc",
+     "UT_spc"
+    ],
+    [
+     "sum",
+     "VA_ws",
+     "VA_ws"
+    ],
+    [
+     "mean",
+     "VA_wc",
+     "VA_wc"
+    ],
+    [
+     "ratio",
+     "VA_wpc",
+     "VA_ws",
+     "VA_wc"
+    ],
+    [
+     "sum",
+     "VA_ss",
+     "VA_ss"
+    ],
+    [
+     "mean",
+     "VA_sc",
+     "VA_sc"
+    ],
+    [
+     "ratio",
+     "VA_spc",
+     "VA_ss",
+     "VA_sc"
+    ],
+    [
+     "pct",
+     "VA_w_over_s",
+     "VA_wpc",
+     "VA_spc"
+    ],
+    [
+     "sum",
+     "VT_ws",
+     "VT_ws"
+    ],
+    [
+     "mean",
+     "VT_wc",
+     "VT_wc"
+    ],
+    [
+     "ratio",
+     "VT_wpc",
+     "VT_ws",
+     "VT_wc"
+    ],
+    [
+     "sum",
+     "VT_ss",
+     "VT_ss"
+    ],
+    [
+     "mean",
+     "VT_sc",
+     "VT_sc"
+    ],
+    [
+     "ratio",
+     "VT_spc",
+     "VT_ss",
+     "VT_sc"
+    ],
+    [
+     "pct",
+     "VT_w_over_s",
+     "VT_wpc",
+     "VT_spc"
+    ],
+    [
+     "sum",
+     "WA_ws",
+     "WA_ws"
+    ],
+    [
+     "mean",
+     "WA_wc",
+     "WA_wc"
+    ],
+    [
+     "ratio",
+     "WA_wpc",
+     "WA_ws",
+     "WA_wc"
+    ],
+    [
+     "sum",
+     "WA_ss",
+     "WA_ss"
+    ],
+    [
+     "mean",
+     "WA_sc",
+     "WA_sc"
+    ],
+    [
+     "ratio",
+     "WA_spc",
+     "WA_ss",
+     "WA_sc"
+    ],
+    [
+     "pct",
+     "WA_w_over_s",
+     "WA_wpc",
+     "WA_spc"
+    ],
+    [
+     "sum",
+     "WI_ws",
+     "WI_ws"
+    ],
+    [
+     "mean",
+     "WI_wc",
+     "WI_wc"
+    ],
+    [
+     "ratio",
+     "WI_wpc",
+     "WI_ws",
+     "WI_wc"
+    ],
+    [
+     "sum",
+     "WI_ss",
+     "WI_ss"
+    ],
+    [
+     "mean",
+     "WI_sc",
+     "WI_sc"
+    ],
+    [
+     "ratio",
+     "WI_spc",
+     "WI_ss",
+     "WI_sc"
+    ],
+    [
+     "pct",
+     "WI_w_over_s",
+     "WI_wpc",
+     "WI_spc"
+    ],
+    [
+     "sum",
+     "WV_ws",
+     "WV_ws"
+    ],
+    [
+     "mean",
+     "WV_wc",
+     "WV_wc"
+    ],
+    [
+     "ratio",
+     "WV_wpc",
+     "WV_ws",
+     "WV_wc"
+    ],
+    [
+     "sum",
+     "WV_ss",
+     "WV_ss"
+    ],
+    [
+     "mean",
+     "WV_sc",
+     "WV_sc"
+    ],
+    [
+     "ratio",
+     "WV_spc",
+     "WV_ss",
+     "WV_sc"
+    ],
+    [
+     "pct",
+     "WV_w_over_s",
+     "WV_wpc",
+     "WV_spc"
+    ],
+    [
+     "sum",
+     "WY_ws",
+     "WY_ws"
+    ],
+    [
+     "mean",
+     "WY_wc",
+     "WY_wc"
+    ],
+    [
+     "ratio",
+     "WY_wpc",
+     "WY_ws",
+     "WY_wc"
+    ],
+    [
+     "sum",
+     "WY_ss",
+     "WY_ss"
+    ],
+    [
+     "mean",
+     "WY_sc",
+     "WY_sc"
+    ],
+    [
+     "ratio",
+     "WY_spc",
+     "WY_ss",
+     "WY_sc"
+    ],
+    [
+     "pct",
+     "WY_w_over_s",
+     "WY_wpc",
+     "WY_spc"
+    ],
+    [
+     "sum",
+     "US_ws",
+     "US_ws"
+    ],
+    [
+     "mean",
+     "US_wc",
+     "US_wc"
+    ],
+    [
+     "ratio",
+     "US_wpc",
+     "US_ws",
+     "US_wc"
+    ],
+    [
+     "sum",
+     "US_ss",
+     "US_ss"
+    ],
+    [
+     "mean",
+     "US_sc",
+     "US_sc"
+    ],
+    [
+     "ratio",
+     "US_spc",
+     "US_ss",
+     "US_sc"
+    ],
+    [
+     "pct",
+     "US_w_over_s",
+     "US_wpc",
+     "US_spc"
+    ]
+   ],
+   "tables": [
+    "eia_retail_sales_monthly"
+   ],
+   "careful": "EIA-861M, residential retail sales (MWh) and residential customers, by state: December 2024 to February 2025 (winter) against June to August 2025 (summer); each season's sales over its mean customers, so a home's use, not the state's. Electricity only: a home heated by gas or oil uses that fuel in winter too.",
+   "note": ""
+  },
+  {
+   "id": "q166",
+   "question": "In which states does the average home use less electricity than ten years ago?",
+   "status": "answered",
+   "sentence": "In 39 of the 51 held: DC -24%, CA -11%, VA -7%, SC -7%, MD -7%, AK -7%. Across the US a home used 10,491 kWh in 2025 against 10,816 in 2015 (-3.0%).",
+   "figures": {
+    "AK_s15": 2044184.01,
+    "AK_c15": 282282.8333333333,
+    "AK_pc15": 7.2416164520572455,
+    "AK_s25": 2039337.02,
+    "AK_c25": 301472.5833333333,
+    "AK_pc25": 6.764585347866072,
+    "AK_pct": -6.587356667524902,
+    "AL_s15": 31908530.01,
+    "AL_c15": 2182614.0833333335,
+    "AL_pc15": 14.619409933096662,
+    "AL_s25": 33304290.0,
+    "AL_c25": 2422978.9166666665,
+    "AL_pc25": 13.745183571723885,
+    "AL_pct": -5.979901824858402,
+    "AR_s15": 18273389.0,
+    "AR_c15": 1356658.0,
+    "AR_pc15": 13.469414546628553,
+    "AR_s25": 19246458.01,
+    "AR_c25": 1491029.0833333333,
+    "AR_pc25": 12.908170756114808,
+    "AR_pct": -4.166801671823417,
+    "AZ_s15": 33167204.98,
+    "AZ_c15": 2689225.3333333335,
+    "AZ_pc15": 12.333367743077435,
+    "AZ_s25": 39595028.01,
+    "AZ_c25": 3203579.75,
+    "AZ_pc25": 12.35961989396393,
+    "AZ_pct": 0.21285468359792947,
+    "CA_s15": 89386373.01,
+    "CA_c15": 13380682.416666666,
+    "CA_pc15": 6.680255178813781,
+    "CA_s25": 85113825.0,
+    "CA_c25": 14371584.333333334,
+    "CA_pc25": 5.9223689626611105,
+    "CA_pct": -11.34516864799242,
+    "CO_s15": 18384936.0,
+    "CO_c15": 2225723.0833333335,
+    "CO_pc15": 8.260208171299537,
+    "CO_s25": 20548680.990000002,
+    "CO_c25": 2601457.3333333335,
+    "CO_pc25": 7.898911401199226,
+    "CO_pct": -4.37394267320832,
+    "CT_s15": 12892862.0,
+    "CT_c15": 1468956.5833333333,
+    "CT_pc15": 8.776884317944727,
+    "CT_s25": 13367238.02,
+    "CT_c25": 1581524.1666666667,
+    "CT_pc25": 8.452123781436578,
+    "CT_pct": -3.700180209099513,
+    "DC_s15": 2497559.02,
+    "DC_c15": 247468.75,
+    "DC_pc15": 10.092421851243843,
+    "DC_s25": 2489890.02,
+    "DC_c25": 324762.25,
+    "DC_pc25": 7.666808626926313,
+    "DC_pct": -24.034005514925884,
+    "DE_s15": 4848997.98,
+    "DE_c15": 413444.3333333333,
+    "DE_pc15": 11.728297110534028,
+    "DE_s25": 5320069.01,
+    "DE_c25": 481800.8333333333,
+    "DE_pc25": 11.042050245519846,
+    "DE_pct": -5.851206347746885,
+    "FL_s15": 122759472.01,
+    "FL_c15": 8963967.333333334,
+    "FL_pc15": 13.69477012187535,
+    "FL_s25": 141435638.99,
+    "FL_c25": 10682968.5,
+    "FL_pc25": 13.239357486638664,
+    "FL_pct": -3.3254492859959295,
+    "GA_s15": 56421650.0,
+    "GA_c15": 4191206.25,
+    "GA_pc15": 13.461912068870388,
+    "GA_s25": 62917702.99,
+    "GA_c25": 4870225.583333333,
+    "GA_pc25": 12.918847785062388,
+    "GA_pct": -4.034079861981821,
+    "HI_s15": 2641336.02,
+    "HI_c15": 428339.6666666667,
+    "HI_pc15": 6.166452060241911,
+    "HI_s25": 2772081.0,
+    "HI_c25": 448868.9166666667,
+    "HI_pc25": 6.175702743209923,
+    "HI_pct": 0.15001629588036192,
+    "IA_s15": 13786327.92,
+    "IA_c15": 1356597.9166666667,
+    "IA_pc15": 10.162427459622492,
+    "IA_s25": 15089329.0,
+    "IA_c25": 1460587.1666666667,
+    "IA_pc25": 10.33100204107412,
+    "IA_pct": 1.658802309993468,
+    "ID_s15": 8054693.0200000005,
+    "ID_c15": 701447.5833333334,
+    "ID_pc15": 11.482957830895181,
+    "ID_s25": 9936216.01,
+    "ID_c25": 887744.6666666666,
+    "ID_pc25": 11.192650750929134,
+    "ID_pct": -2.5281559354417227,
+    "IL_s15": 44645638.0,
+    "IL_c15": 5172652.666666667,
+    "IL_pc15": 8.6310914103518,
+    "IL_s25": 46625606.0,
+    "IL_c25": 5423182.416666667,
+    "IL_pc25": 8.597462231163194,
+    "IL_pct": -0.38962835161580056,
+    "IN_s15": 32441693.009999998,
+    "IN_c15": 2804860.75,
+    "IN_pc15": 11.566240145789768,
+    "IN_s25": 34713250.0,
+    "IN_c25": 3084068.5,
+    "IN_pc25": 11.255667635138455,
+    "IN_pct": -2.6851639490155788,
+    "KS_s15": 13241682.02,
+    "KS_c15": 1231825.25,
+    "KS_pc15": 10.749643279353139,
+    "KS_s25": 13943811.98,
+    "KS_c25": 1326775.5,
+    "KS_pc25": 10.509548887509606,
+    "KS_pct": -2.2335103184743077,
+    "KY_s15": 26168093.0,
+    "KY_c15": 1947068.0,
+    "KY_pc15": 13.439742731121871,
+    "KY_s25": 27428973.0,
+    "KY_c25": 2088932.3333333333,
+    "KY_pc25": 13.13061824086531,
+    "KY_pct": -2.3000774377974875,
+    "LA_s15": 31545313.009999998,
+    "LA_c15": 2043759.4166666667,
+    "LA_pc15": 15.434944422886042,
+    "LA_s25": 31699833.03,
+    "LA_c25": 2156710.75,
+    "LA_pc25": 14.69823110493607,
+    "LA_pct": -4.773022161697038,
+    "MA_s15": 20175317.02,
+    "MA_c15": 2794918.0,
+    "MA_pc15": 7.218572072597478,
+    "MA_s25": 20861216.0,
+    "MA_c25": 2919186.5833333335,
+    "MA_pc25": 7.146242764715365,
+    "MA_pct": -1.001989135173753,
+    "MD_s15": 27403336.009999998,
+    "MD_c15": 2255557.3333333335,
+    "MD_pc15": 12.149252694677678,
+    "MD_s25": 28008354.01,
+    "MD_c25": 2471218.5,
+    "MD_pc25": 11.333823379033461,
+    "MD_pct": -6.711765210064636,
+    "ME_s15": 4662300.99,
+    "ME_c15": 699241.0,
+    "ME_pc15": 6.667659633802938,
+    "ME_s25": 4793977.02,
+    "ME_c25": 749230.1666666666,
+    "ME_pc25": 6.398537102861804,
+    "ME_pct": -4.036236786544523,
+    "MI_s15": 33357875.99,
+    "MI_c15": 4282857.166666667,
+    "MI_pc15": 7.788696818942089,
+    "MI_s25": 34574788.01,
+    "MI_c25": 4538578.916666667,
+    "MI_pc25": 7.6179766056361204,
+    "MI_pct": -2.1918970178782304,
+    "MN_s15": 21713969.96,
+    "MN_c15": 2374674.0833333335,
+    "MN_pc15": 9.143979004276693,
+    "MN_s25": 23246776.0,
+    "MN_c25": 2605550.75,
+    "MN_pc25": 8.922020037414354,
+    "MN_pct": -2.427378352012044,
+    "MO_s15": 33911760.0,
+    "MO_c15": 2734548.4166666665,
+    "MO_pc15": 12.401228587986543,
+    "MO_s25": 36770042.02,
+    "MO_c25": 2953505.1666666665,
+    "MO_pc25": 12.449628473648064,
+    "MO_pct": 0.39028298944838724,
+    "MS_s15": 18561101.01,
+    "MS_c15": 1270397.8333333333,
+    "MS_pc15": 14.610463370595067,
+    "MS_s25": 19147827.009999998,
+    "MS_c25": 1347949.25,
+    "MS_pc25": 14.205154244493995,
+    "MS_pct": -2.7741017914380106,
+    "MT_s15": 4825213.02,
+    "MT_c15": 491420.9166666667,
+    "MT_pc15": 9.818900369014951,
+    "MT_s25": 5790124.99,
+    "MT_c25": 565902.6666666666,
+    "MT_pc25": 10.231662317665936,
+    "MT_pct": 4.203749229939424,
+    "NC_s15": 57901556.99,
+    "NC_c15": 4336694.25,
+    "NC_pc15": 13.351542362019181,
+    "NC_s25": 64684660.03,
+    "NC_c25": 5162891.416666667,
+    "NC_pc25": 12.528766307419758,
+    "NC_pct": -6.1624045543978045,
+    "ND_s15": 4862542.0,
+    "ND_c15": 371502.6666666667,
+    "ND_pc15": 13.08884817336439,
+    "ND_s25": 5137259.02,
+    "ND_c25": 400160.3333333333,
+    "ND_pc25": 12.838001651004888,
+    "ND_pct": -1.916490427858819,
+    "NE_s15": 9532131.94,
+    "NE_c15": 825941.9166666666,
+    "NE_pc15": 11.540922851415198,
+    "NE_s25": 10687424.02,
+    "NE_c25": 915753.6666666666,
+    "NE_pc25": 11.670631971261558,
+    "NE_pct": 1.1239059606958035,
+    "NH_s15": 4526948.0,
+    "NH_c15": 607463.4166666666,
+    "NH_pc15": 7.4522150236482005,
+    "NH_s25": 5053198.02,
+    "NH_c25": 658104.0833333334,
+    "NH_pc25": 7.678417666709001,
+    "NH_pct": 3.035374614701669,
+    "NJ_s15": 29142283.0,
+    "NJ_c15": 3489108.0,
+    "NJ_pc15": 8.352359112988191,
+    "NJ_s25": 30403688.0,
+    "NJ_c25": 3782912.25,
+    "NJ_pc25": 8.037111619493684,
+    "NJ_pct": -3.7743527215477024,
+    "NM_s15": 6641724.01,
+    "NM_c15": 871044.0833333334,
+    "NM_pc15": 7.625014780633471,
+    "NM_s25": 7239364.01,
+    "NM_c25": 946306.25,
+    "NM_pc25": 7.650128074288847,
+    "NM_pct": 0.32935403245590855,
+    "NV_s15": 12338538.01,
+    "NV_c15": 1126219.25,
+    "NV_pc15": 10.955715780919212,
+    "NV_s25": 13905209.02,
+    "NV_c25": 1335578.1666666667,
+    "NV_pc25": 10.41137790886818,
+    "NV_pct": -4.968528601290167,
+    "NY_s15": 51012745.01,
+    "NY_c15": 7079094.583333333,
+    "NY_pc15": 7.20611151743923,
+    "NY_s25": 52505369.04,
+    "NY_c25": 7462706.916666667,
+    "NY_pc25": 7.03570026617799,
+    "NY_pct": -2.36481562696933,
+    "OH_s15": 51492953.98,
+    "OH_c15": 4892912.166666667,
+    "OH_pc15": 10.523989032707275,
+    "OH_s25": 54014836.019999996,
+    "OH_c25": 5149875.583333333,
+    "OH_pc25": 10.4885710627281,
+    "OH_pct": -0.33654510536926807,
+    "OK_s15": 22615823.97,
+    "OK_c15": 1723936.5,
+    "OK_pc15": 13.118710561554906,
+    "OK_s25": 24229540.03,
+    "OK_c25": 1897460.3333333333,
+    "OK_pc25": 12.769457998331456,
+    "OK_pct": -2.662247646860616,
+    "OR_s15": 18269006.98,
+    "OR_c15": 1686973.5833333333,
+    "OR_pc15": 10.82945646599979,
+    "OR_s25": 19630147.990000002,
+    "OR_c25": 1889289.0833333333,
+    "OR_pc25": 10.390229935254748,
+    "OR_pct": -4.055850190857124,
+    "PA_s15": 54418663.01,
+    "PA_c15": 5304275.25,
+    "PA_pc15": 10.259396514160912,
+    "PA_s25": 56056917.019999996,
+    "PA_c25": 5565990.0,
+    "PA_pc25": 10.071329093296969,
+    "PA_pct": -1.8331236209104151,
+    "RI_s15": 3135506.01,
+    "RI_c15": 440190.25,
+    "RI_pc15": 7.123070104346927,
+    "RI_s25": 3134178.0100000002,
+    "RI_c25": 464880.0,
+    "RI_pc25": 6.741907610566168,
+    "RI_pct": -5.351098447678493,
+    "SC_s15": 30059188.01,
+    "SC_c15": 2185965.6666666665,
+    "SC_pc15": 13.75098816434598,
+    "SC_s25": 33649192.01,
+    "SC_c25": 2629290.0,
+    "SC_pc25": 12.797824511560155,
+    "SC_pct": -6.931601143088906,
+    "SD_s15": 4571324.99,
+    "SD_c15": 388374.3333333333,
+    "SD_pc15": 11.77040962198841,
+    "SD_s25": 5266829.01,
+    "SD_c25": 446015.0,
+    "SD_pc25": 11.808636503256617,
+    "SD_pct": 0.32477103597816637,
+    "TN_s15": 41667411.0,
+    "TN_c15": 2783056.9166666665,
+    "TN_pc15": 14.971814176874991,
+    "TN_s25": 45320108.0,
+    "TN_c25": 3199487.6666666665,
+    "TN_pc25": 14.164801593755168,
+    "TN_pct": -5.390212392338601,
+    "TX_s15": 145651913.01,
+    "TX_c15": 10317999.416666666,
+    "TX_pc15": 14.11629397601326,
+    "TX_s25": 170458129.01,
+    "TX_c25": 12794150.333333334,
+    "TX_pc25": 13.323130068738966,
+    "TX_pct": -5.618782866254113,
+    "UT_s15": 9117152.99,
+    "UT_c15": 1021839.3333333334,
+    "UT_pc15": 8.92229599369503,
+    "UT_s25": 11922485.01,
+    "UT_c25": 1305509.9166666667,
+    "UT_pc25": 9.132435424497924,
+    "UT_pct": 2.3552169862038896,
+    "VA_s15": 45928411.0,
+    "VA_c15": 3332081.5833333335,
+    "VA_pc15": 13.783699423726095,
+    "VA_s25": 47172714.01,
+    "VA_c25": 3684498.5,
+    "VA_pc25": 12.803021635101764,
+    "VA_pct": -7.114764755652425,
+    "VT_s15": 2088939.99,
+    "VT_c15": 312058.9166666667,
+    "VT_pc15": 6.694056405481122,
+    "VT_s25": 2228407.0,
+    "VT_c25": 313954.25,
+    "VT_pc25": 7.09787174405188,
+    "VT_pct": 6.032446010465531,
+    "WA_s15": 34071987.0,
+    "WA_c15": 2945759.3333333335,
+    "WA_pc15": 11.566453041309778,
+    "WA_s25": 38623803.99,
+    "WA_c25": 3407720.5833333335,
+    "WA_pc25": 11.33420509266617,
+    "WA_pct": -2.0079444218044196,
+    "WI_s15": 21214786.97,
+    "WI_c15": 2647222.9166666665,
+    "WI_pc15": 8.013978285105381,
+    "WI_s25": 22954686.0,
+    "WI_c25": 2867569.25,
+    "WI_pc25": 8.004928215770203,
+    "WI_pct": -0.11292854825920573,
+    "WV_s15": 11437451.0,
+    "WV_c15": 861332.3333333334,
+    "WV_pc15": 13.278789797356575,
+    "WV_s25": 11161711.01,
+    "WV_c25": 866816.6666666666,
+    "WV_pc25": 12.876668665038743,
+    "WV_pct": -3.028296542489761,
+    "WY_s15": 2676702.0,
+    "WY_c15": 268225.75,
+    "WY_pc15": 9.979287969182675,
+    "WY_s25": 2930750.99,
+    "WY_c25": 292566.1666666667,
+    "WY_pc25": 10.017395460969798,
+    "WY_pct": 0.38186583957495746,
+    "US_s15": 1404096498.74,
+    "US_c15": 129811667.41666667,
+    "US_pc15": 10.8164121660433,
+    "US_s25": 1519150969.1,
+    "US_c25": 144800862.0,
+    "US_pc25": 10.491311640810535,
+    "US_pct": -3.005622569130406,
+    "less_states": [
+     "DC",
+     "CA",
+     "VA",
+     "SC",
+     "MD",
+     "AK",
+     "NC",
+     "AL",
+     "DE",
+     "TX",
+     "TN",
+     "RI",
+     "NV",
+     "LA",
+     "CO",
+     "AR",
+     "OR",
+     "ME",
+     "GA",
+     "NJ",
+     "CT",
+     "FL",
+     "WV",
+     "MS",
+     "IN",
+     "OK",
+     "ID",
+     "MN",
+     "NY",
+     "KY",
+     "KS",
+     "MI",
+     "WA",
+     "ND",
+     "PA",
+     "MA",
+     "IL",
+     "OH",
+     "WI"
+    ],
+    "n_less": 39
+   },
+   "spec": [
+    [
+     "sum",
+     "AK_s15",
+     "AK_s15"
+    ],
+    [
+     "mean",
+     "AK_c15",
+     "AK_c15"
+    ],
+    [
+     "ratio",
+     "AK_pc15",
+     "AK_s15",
+     "AK_c15"
+    ],
+    [
+     "sum",
+     "AK_s25",
+     "AK_s25"
+    ],
+    [
+     "mean",
+     "AK_c25",
+     "AK_c25"
+    ],
+    [
+     "ratio",
+     "AK_pc25",
+     "AK_s25",
+     "AK_c25"
+    ],
+    [
+     "pct",
+     "AK_pct",
+     "AK_pc25",
+     "AK_pc15"
+    ],
+    [
+     "sum",
+     "AL_s15",
+     "AL_s15"
+    ],
+    [
+     "mean",
+     "AL_c15",
+     "AL_c15"
+    ],
+    [
+     "ratio",
+     "AL_pc15",
+     "AL_s15",
+     "AL_c15"
+    ],
+    [
+     "sum",
+     "AL_s25",
+     "AL_s25"
+    ],
+    [
+     "mean",
+     "AL_c25",
+     "AL_c25"
+    ],
+    [
+     "ratio",
+     "AL_pc25",
+     "AL_s25",
+     "AL_c25"
+    ],
+    [
+     "pct",
+     "AL_pct",
+     "AL_pc25",
+     "AL_pc15"
+    ],
+    [
+     "sum",
+     "AR_s15",
+     "AR_s15"
+    ],
+    [
+     "mean",
+     "AR_c15",
+     "AR_c15"
+    ],
+    [
+     "ratio",
+     "AR_pc15",
+     "AR_s15",
+     "AR_c15"
+    ],
+    [
+     "sum",
+     "AR_s25",
+     "AR_s25"
+    ],
+    [
+     "mean",
+     "AR_c25",
+     "AR_c25"
+    ],
+    [
+     "ratio",
+     "AR_pc25",
+     "AR_s25",
+     "AR_c25"
+    ],
+    [
+     "pct",
+     "AR_pct",
+     "AR_pc25",
+     "AR_pc15"
+    ],
+    [
+     "sum",
+     "AZ_s15",
+     "AZ_s15"
+    ],
+    [
+     "mean",
+     "AZ_c15",
+     "AZ_c15"
+    ],
+    [
+     "ratio",
+     "AZ_pc15",
+     "AZ_s15",
+     "AZ_c15"
+    ],
+    [
+     "sum",
+     "AZ_s25",
+     "AZ_s25"
+    ],
+    [
+     "mean",
+     "AZ_c25",
+     "AZ_c25"
+    ],
+    [
+     "ratio",
+     "AZ_pc25",
+     "AZ_s25",
+     "AZ_c25"
+    ],
+    [
+     "pct",
+     "AZ_pct",
+     "AZ_pc25",
+     "AZ_pc15"
+    ],
+    [
+     "sum",
+     "CA_s15",
+     "CA_s15"
+    ],
+    [
+     "mean",
+     "CA_c15",
+     "CA_c15"
+    ],
+    [
+     "ratio",
+     "CA_pc15",
+     "CA_s15",
+     "CA_c15"
+    ],
+    [
+     "sum",
+     "CA_s25",
+     "CA_s25"
+    ],
+    [
+     "mean",
+     "CA_c25",
+     "CA_c25"
+    ],
+    [
+     "ratio",
+     "CA_pc25",
+     "CA_s25",
+     "CA_c25"
+    ],
+    [
+     "pct",
+     "CA_pct",
+     "CA_pc25",
+     "CA_pc15"
+    ],
+    [
+     "sum",
+     "CO_s15",
+     "CO_s15"
+    ],
+    [
+     "mean",
+     "CO_c15",
+     "CO_c15"
+    ],
+    [
+     "ratio",
+     "CO_pc15",
+     "CO_s15",
+     "CO_c15"
+    ],
+    [
+     "sum",
+     "CO_s25",
+     "CO_s25"
+    ],
+    [
+     "mean",
+     "CO_c25",
+     "CO_c25"
+    ],
+    [
+     "ratio",
+     "CO_pc25",
+     "CO_s25",
+     "CO_c25"
+    ],
+    [
+     "pct",
+     "CO_pct",
+     "CO_pc25",
+     "CO_pc15"
+    ],
+    [
+     "sum",
+     "CT_s15",
+     "CT_s15"
+    ],
+    [
+     "mean",
+     "CT_c15",
+     "CT_c15"
+    ],
+    [
+     "ratio",
+     "CT_pc15",
+     "CT_s15",
+     "CT_c15"
+    ],
+    [
+     "sum",
+     "CT_s25",
+     "CT_s25"
+    ],
+    [
+     "mean",
+     "CT_c25",
+     "CT_c25"
+    ],
+    [
+     "ratio",
+     "CT_pc25",
+     "CT_s25",
+     "CT_c25"
+    ],
+    [
+     "pct",
+     "CT_pct",
+     "CT_pc25",
+     "CT_pc15"
+    ],
+    [
+     "sum",
+     "DC_s15",
+     "DC_s15"
+    ],
+    [
+     "mean",
+     "DC_c15",
+     "DC_c15"
+    ],
+    [
+     "ratio",
+     "DC_pc15",
+     "DC_s15",
+     "DC_c15"
+    ],
+    [
+     "sum",
+     "DC_s25",
+     "DC_s25"
+    ],
+    [
+     "mean",
+     "DC_c25",
+     "DC_c25"
+    ],
+    [
+     "ratio",
+     "DC_pc25",
+     "DC_s25",
+     "DC_c25"
+    ],
+    [
+     "pct",
+     "DC_pct",
+     "DC_pc25",
+     "DC_pc15"
+    ],
+    [
+     "sum",
+     "DE_s15",
+     "DE_s15"
+    ],
+    [
+     "mean",
+     "DE_c15",
+     "DE_c15"
+    ],
+    [
+     "ratio",
+     "DE_pc15",
+     "DE_s15",
+     "DE_c15"
+    ],
+    [
+     "sum",
+     "DE_s25",
+     "DE_s25"
+    ],
+    [
+     "mean",
+     "DE_c25",
+     "DE_c25"
+    ],
+    [
+     "ratio",
+     "DE_pc25",
+     "DE_s25",
+     "DE_c25"
+    ],
+    [
+     "pct",
+     "DE_pct",
+     "DE_pc25",
+     "DE_pc15"
+    ],
+    [
+     "sum",
+     "FL_s15",
+     "FL_s15"
+    ],
+    [
+     "mean",
+     "FL_c15",
+     "FL_c15"
+    ],
+    [
+     "ratio",
+     "FL_pc15",
+     "FL_s15",
+     "FL_c15"
+    ],
+    [
+     "sum",
+     "FL_s25",
+     "FL_s25"
+    ],
+    [
+     "mean",
+     "FL_c25",
+     "FL_c25"
+    ],
+    [
+     "ratio",
+     "FL_pc25",
+     "FL_s25",
+     "FL_c25"
+    ],
+    [
+     "pct",
+     "FL_pct",
+     "FL_pc25",
+     "FL_pc15"
+    ],
+    [
+     "sum",
+     "GA_s15",
+     "GA_s15"
+    ],
+    [
+     "mean",
+     "GA_c15",
+     "GA_c15"
+    ],
+    [
+     "ratio",
+     "GA_pc15",
+     "GA_s15",
+     "GA_c15"
+    ],
+    [
+     "sum",
+     "GA_s25",
+     "GA_s25"
+    ],
+    [
+     "mean",
+     "GA_c25",
+     "GA_c25"
+    ],
+    [
+     "ratio",
+     "GA_pc25",
+     "GA_s25",
+     "GA_c25"
+    ],
+    [
+     "pct",
+     "GA_pct",
+     "GA_pc25",
+     "GA_pc15"
+    ],
+    [
+     "sum",
+     "HI_s15",
+     "HI_s15"
+    ],
+    [
+     "mean",
+     "HI_c15",
+     "HI_c15"
+    ],
+    [
+     "ratio",
+     "HI_pc15",
+     "HI_s15",
+     "HI_c15"
+    ],
+    [
+     "sum",
+     "HI_s25",
+     "HI_s25"
+    ],
+    [
+     "mean",
+     "HI_c25",
+     "HI_c25"
+    ],
+    [
+     "ratio",
+     "HI_pc25",
+     "HI_s25",
+     "HI_c25"
+    ],
+    [
+     "pct",
+     "HI_pct",
+     "HI_pc25",
+     "HI_pc15"
+    ],
+    [
+     "sum",
+     "IA_s15",
+     "IA_s15"
+    ],
+    [
+     "mean",
+     "IA_c15",
+     "IA_c15"
+    ],
+    [
+     "ratio",
+     "IA_pc15",
+     "IA_s15",
+     "IA_c15"
+    ],
+    [
+     "sum",
+     "IA_s25",
+     "IA_s25"
+    ],
+    [
+     "mean",
+     "IA_c25",
+     "IA_c25"
+    ],
+    [
+     "ratio",
+     "IA_pc25",
+     "IA_s25",
+     "IA_c25"
+    ],
+    [
+     "pct",
+     "IA_pct",
+     "IA_pc25",
+     "IA_pc15"
+    ],
+    [
+     "sum",
+     "ID_s15",
+     "ID_s15"
+    ],
+    [
+     "mean",
+     "ID_c15",
+     "ID_c15"
+    ],
+    [
+     "ratio",
+     "ID_pc15",
+     "ID_s15",
+     "ID_c15"
+    ],
+    [
+     "sum",
+     "ID_s25",
+     "ID_s25"
+    ],
+    [
+     "mean",
+     "ID_c25",
+     "ID_c25"
+    ],
+    [
+     "ratio",
+     "ID_pc25",
+     "ID_s25",
+     "ID_c25"
+    ],
+    [
+     "pct",
+     "ID_pct",
+     "ID_pc25",
+     "ID_pc15"
+    ],
+    [
+     "sum",
+     "IL_s15",
+     "IL_s15"
+    ],
+    [
+     "mean",
+     "IL_c15",
+     "IL_c15"
+    ],
+    [
+     "ratio",
+     "IL_pc15",
+     "IL_s15",
+     "IL_c15"
+    ],
+    [
+     "sum",
+     "IL_s25",
+     "IL_s25"
+    ],
+    [
+     "mean",
+     "IL_c25",
+     "IL_c25"
+    ],
+    [
+     "ratio",
+     "IL_pc25",
+     "IL_s25",
+     "IL_c25"
+    ],
+    [
+     "pct",
+     "IL_pct",
+     "IL_pc25",
+     "IL_pc15"
+    ],
+    [
+     "sum",
+     "IN_s15",
+     "IN_s15"
+    ],
+    [
+     "mean",
+     "IN_c15",
+     "IN_c15"
+    ],
+    [
+     "ratio",
+     "IN_pc15",
+     "IN_s15",
+     "IN_c15"
+    ],
+    [
+     "sum",
+     "IN_s25",
+     "IN_s25"
+    ],
+    [
+     "mean",
+     "IN_c25",
+     "IN_c25"
+    ],
+    [
+     "ratio",
+     "IN_pc25",
+     "IN_s25",
+     "IN_c25"
+    ],
+    [
+     "pct",
+     "IN_pct",
+     "IN_pc25",
+     "IN_pc15"
+    ],
+    [
+     "sum",
+     "KS_s15",
+     "KS_s15"
+    ],
+    [
+     "mean",
+     "KS_c15",
+     "KS_c15"
+    ],
+    [
+     "ratio",
+     "KS_pc15",
+     "KS_s15",
+     "KS_c15"
+    ],
+    [
+     "sum",
+     "KS_s25",
+     "KS_s25"
+    ],
+    [
+     "mean",
+     "KS_c25",
+     "KS_c25"
+    ],
+    [
+     "ratio",
+     "KS_pc25",
+     "KS_s25",
+     "KS_c25"
+    ],
+    [
+     "pct",
+     "KS_pct",
+     "KS_pc25",
+     "KS_pc15"
+    ],
+    [
+     "sum",
+     "KY_s15",
+     "KY_s15"
+    ],
+    [
+     "mean",
+     "KY_c15",
+     "KY_c15"
+    ],
+    [
+     "ratio",
+     "KY_pc15",
+     "KY_s15",
+     "KY_c15"
+    ],
+    [
+     "sum",
+     "KY_s25",
+     "KY_s25"
+    ],
+    [
+     "mean",
+     "KY_c25",
+     "KY_c25"
+    ],
+    [
+     "ratio",
+     "KY_pc25",
+     "KY_s25",
+     "KY_c25"
+    ],
+    [
+     "pct",
+     "KY_pct",
+     "KY_pc25",
+     "KY_pc15"
+    ],
+    [
+     "sum",
+     "LA_s15",
+     "LA_s15"
+    ],
+    [
+     "mean",
+     "LA_c15",
+     "LA_c15"
+    ],
+    [
+     "ratio",
+     "LA_pc15",
+     "LA_s15",
+     "LA_c15"
+    ],
+    [
+     "sum",
+     "LA_s25",
+     "LA_s25"
+    ],
+    [
+     "mean",
+     "LA_c25",
+     "LA_c25"
+    ],
+    [
+     "ratio",
+     "LA_pc25",
+     "LA_s25",
+     "LA_c25"
+    ],
+    [
+     "pct",
+     "LA_pct",
+     "LA_pc25",
+     "LA_pc15"
+    ],
+    [
+     "sum",
+     "MA_s15",
+     "MA_s15"
+    ],
+    [
+     "mean",
+     "MA_c15",
+     "MA_c15"
+    ],
+    [
+     "ratio",
+     "MA_pc15",
+     "MA_s15",
+     "MA_c15"
+    ],
+    [
+     "sum",
+     "MA_s25",
+     "MA_s25"
+    ],
+    [
+     "mean",
+     "MA_c25",
+     "MA_c25"
+    ],
+    [
+     "ratio",
+     "MA_pc25",
+     "MA_s25",
+     "MA_c25"
+    ],
+    [
+     "pct",
+     "MA_pct",
+     "MA_pc25",
+     "MA_pc15"
+    ],
+    [
+     "sum",
+     "MD_s15",
+     "MD_s15"
+    ],
+    [
+     "mean",
+     "MD_c15",
+     "MD_c15"
+    ],
+    [
+     "ratio",
+     "MD_pc15",
+     "MD_s15",
+     "MD_c15"
+    ],
+    [
+     "sum",
+     "MD_s25",
+     "MD_s25"
+    ],
+    [
+     "mean",
+     "MD_c25",
+     "MD_c25"
+    ],
+    [
+     "ratio",
+     "MD_pc25",
+     "MD_s25",
+     "MD_c25"
+    ],
+    [
+     "pct",
+     "MD_pct",
+     "MD_pc25",
+     "MD_pc15"
+    ],
+    [
+     "sum",
+     "ME_s15",
+     "ME_s15"
+    ],
+    [
+     "mean",
+     "ME_c15",
+     "ME_c15"
+    ],
+    [
+     "ratio",
+     "ME_pc15",
+     "ME_s15",
+     "ME_c15"
+    ],
+    [
+     "sum",
+     "ME_s25",
+     "ME_s25"
+    ],
+    [
+     "mean",
+     "ME_c25",
+     "ME_c25"
+    ],
+    [
+     "ratio",
+     "ME_pc25",
+     "ME_s25",
+     "ME_c25"
+    ],
+    [
+     "pct",
+     "ME_pct",
+     "ME_pc25",
+     "ME_pc15"
+    ],
+    [
+     "sum",
+     "MI_s15",
+     "MI_s15"
+    ],
+    [
+     "mean",
+     "MI_c15",
+     "MI_c15"
+    ],
+    [
+     "ratio",
+     "MI_pc15",
+     "MI_s15",
+     "MI_c15"
+    ],
+    [
+     "sum",
+     "MI_s25",
+     "MI_s25"
+    ],
+    [
+     "mean",
+     "MI_c25",
+     "MI_c25"
+    ],
+    [
+     "ratio",
+     "MI_pc25",
+     "MI_s25",
+     "MI_c25"
+    ],
+    [
+     "pct",
+     "MI_pct",
+     "MI_pc25",
+     "MI_pc15"
+    ],
+    [
+     "sum",
+     "MN_s15",
+     "MN_s15"
+    ],
+    [
+     "mean",
+     "MN_c15",
+     "MN_c15"
+    ],
+    [
+     "ratio",
+     "MN_pc15",
+     "MN_s15",
+     "MN_c15"
+    ],
+    [
+     "sum",
+     "MN_s25",
+     "MN_s25"
+    ],
+    [
+     "mean",
+     "MN_c25",
+     "MN_c25"
+    ],
+    [
+     "ratio",
+     "MN_pc25",
+     "MN_s25",
+     "MN_c25"
+    ],
+    [
+     "pct",
+     "MN_pct",
+     "MN_pc25",
+     "MN_pc15"
+    ],
+    [
+     "sum",
+     "MO_s15",
+     "MO_s15"
+    ],
+    [
+     "mean",
+     "MO_c15",
+     "MO_c15"
+    ],
+    [
+     "ratio",
+     "MO_pc15",
+     "MO_s15",
+     "MO_c15"
+    ],
+    [
+     "sum",
+     "MO_s25",
+     "MO_s25"
+    ],
+    [
+     "mean",
+     "MO_c25",
+     "MO_c25"
+    ],
+    [
+     "ratio",
+     "MO_pc25",
+     "MO_s25",
+     "MO_c25"
+    ],
+    [
+     "pct",
+     "MO_pct",
+     "MO_pc25",
+     "MO_pc15"
+    ],
+    [
+     "sum",
+     "MS_s15",
+     "MS_s15"
+    ],
+    [
+     "mean",
+     "MS_c15",
+     "MS_c15"
+    ],
+    [
+     "ratio",
+     "MS_pc15",
+     "MS_s15",
+     "MS_c15"
+    ],
+    [
+     "sum",
+     "MS_s25",
+     "MS_s25"
+    ],
+    [
+     "mean",
+     "MS_c25",
+     "MS_c25"
+    ],
+    [
+     "ratio",
+     "MS_pc25",
+     "MS_s25",
+     "MS_c25"
+    ],
+    [
+     "pct",
+     "MS_pct",
+     "MS_pc25",
+     "MS_pc15"
+    ],
+    [
+     "sum",
+     "MT_s15",
+     "MT_s15"
+    ],
+    [
+     "mean",
+     "MT_c15",
+     "MT_c15"
+    ],
+    [
+     "ratio",
+     "MT_pc15",
+     "MT_s15",
+     "MT_c15"
+    ],
+    [
+     "sum",
+     "MT_s25",
+     "MT_s25"
+    ],
+    [
+     "mean",
+     "MT_c25",
+     "MT_c25"
+    ],
+    [
+     "ratio",
+     "MT_pc25",
+     "MT_s25",
+     "MT_c25"
+    ],
+    [
+     "pct",
+     "MT_pct",
+     "MT_pc25",
+     "MT_pc15"
+    ],
+    [
+     "sum",
+     "NC_s15",
+     "NC_s15"
+    ],
+    [
+     "mean",
+     "NC_c15",
+     "NC_c15"
+    ],
+    [
+     "ratio",
+     "NC_pc15",
+     "NC_s15",
+     "NC_c15"
+    ],
+    [
+     "sum",
+     "NC_s25",
+     "NC_s25"
+    ],
+    [
+     "mean",
+     "NC_c25",
+     "NC_c25"
+    ],
+    [
+     "ratio",
+     "NC_pc25",
+     "NC_s25",
+     "NC_c25"
+    ],
+    [
+     "pct",
+     "NC_pct",
+     "NC_pc25",
+     "NC_pc15"
+    ],
+    [
+     "sum",
+     "ND_s15",
+     "ND_s15"
+    ],
+    [
+     "mean",
+     "ND_c15",
+     "ND_c15"
+    ],
+    [
+     "ratio",
+     "ND_pc15",
+     "ND_s15",
+     "ND_c15"
+    ],
+    [
+     "sum",
+     "ND_s25",
+     "ND_s25"
+    ],
+    [
+     "mean",
+     "ND_c25",
+     "ND_c25"
+    ],
+    [
+     "ratio",
+     "ND_pc25",
+     "ND_s25",
+     "ND_c25"
+    ],
+    [
+     "pct",
+     "ND_pct",
+     "ND_pc25",
+     "ND_pc15"
+    ],
+    [
+     "sum",
+     "NE_s15",
+     "NE_s15"
+    ],
+    [
+     "mean",
+     "NE_c15",
+     "NE_c15"
+    ],
+    [
+     "ratio",
+     "NE_pc15",
+     "NE_s15",
+     "NE_c15"
+    ],
+    [
+     "sum",
+     "NE_s25",
+     "NE_s25"
+    ],
+    [
+     "mean",
+     "NE_c25",
+     "NE_c25"
+    ],
+    [
+     "ratio",
+     "NE_pc25",
+     "NE_s25",
+     "NE_c25"
+    ],
+    [
+     "pct",
+     "NE_pct",
+     "NE_pc25",
+     "NE_pc15"
+    ],
+    [
+     "sum",
+     "NH_s15",
+     "NH_s15"
+    ],
+    [
+     "mean",
+     "NH_c15",
+     "NH_c15"
+    ],
+    [
+     "ratio",
+     "NH_pc15",
+     "NH_s15",
+     "NH_c15"
+    ],
+    [
+     "sum",
+     "NH_s25",
+     "NH_s25"
+    ],
+    [
+     "mean",
+     "NH_c25",
+     "NH_c25"
+    ],
+    [
+     "ratio",
+     "NH_pc25",
+     "NH_s25",
+     "NH_c25"
+    ],
+    [
+     "pct",
+     "NH_pct",
+     "NH_pc25",
+     "NH_pc15"
+    ],
+    [
+     "sum",
+     "NJ_s15",
+     "NJ_s15"
+    ],
+    [
+     "mean",
+     "NJ_c15",
+     "NJ_c15"
+    ],
+    [
+     "ratio",
+     "NJ_pc15",
+     "NJ_s15",
+     "NJ_c15"
+    ],
+    [
+     "sum",
+     "NJ_s25",
+     "NJ_s25"
+    ],
+    [
+     "mean",
+     "NJ_c25",
+     "NJ_c25"
+    ],
+    [
+     "ratio",
+     "NJ_pc25",
+     "NJ_s25",
+     "NJ_c25"
+    ],
+    [
+     "pct",
+     "NJ_pct",
+     "NJ_pc25",
+     "NJ_pc15"
+    ],
+    [
+     "sum",
+     "NM_s15",
+     "NM_s15"
+    ],
+    [
+     "mean",
+     "NM_c15",
+     "NM_c15"
+    ],
+    [
+     "ratio",
+     "NM_pc15",
+     "NM_s15",
+     "NM_c15"
+    ],
+    [
+     "sum",
+     "NM_s25",
+     "NM_s25"
+    ],
+    [
+     "mean",
+     "NM_c25",
+     "NM_c25"
+    ],
+    [
+     "ratio",
+     "NM_pc25",
+     "NM_s25",
+     "NM_c25"
+    ],
+    [
+     "pct",
+     "NM_pct",
+     "NM_pc25",
+     "NM_pc15"
+    ],
+    [
+     "sum",
+     "NV_s15",
+     "NV_s15"
+    ],
+    [
+     "mean",
+     "NV_c15",
+     "NV_c15"
+    ],
+    [
+     "ratio",
+     "NV_pc15",
+     "NV_s15",
+     "NV_c15"
+    ],
+    [
+     "sum",
+     "NV_s25",
+     "NV_s25"
+    ],
+    [
+     "mean",
+     "NV_c25",
+     "NV_c25"
+    ],
+    [
+     "ratio",
+     "NV_pc25",
+     "NV_s25",
+     "NV_c25"
+    ],
+    [
+     "pct",
+     "NV_pct",
+     "NV_pc25",
+     "NV_pc15"
+    ],
+    [
+     "sum",
+     "NY_s15",
+     "NY_s15"
+    ],
+    [
+     "mean",
+     "NY_c15",
+     "NY_c15"
+    ],
+    [
+     "ratio",
+     "NY_pc15",
+     "NY_s15",
+     "NY_c15"
+    ],
+    [
+     "sum",
+     "NY_s25",
+     "NY_s25"
+    ],
+    [
+     "mean",
+     "NY_c25",
+     "NY_c25"
+    ],
+    [
+     "ratio",
+     "NY_pc25",
+     "NY_s25",
+     "NY_c25"
+    ],
+    [
+     "pct",
+     "NY_pct",
+     "NY_pc25",
+     "NY_pc15"
+    ],
+    [
+     "sum",
+     "OH_s15",
+     "OH_s15"
+    ],
+    [
+     "mean",
+     "OH_c15",
+     "OH_c15"
+    ],
+    [
+     "ratio",
+     "OH_pc15",
+     "OH_s15",
+     "OH_c15"
+    ],
+    [
+     "sum",
+     "OH_s25",
+     "OH_s25"
+    ],
+    [
+     "mean",
+     "OH_c25",
+     "OH_c25"
+    ],
+    [
+     "ratio",
+     "OH_pc25",
+     "OH_s25",
+     "OH_c25"
+    ],
+    [
+     "pct",
+     "OH_pct",
+     "OH_pc25",
+     "OH_pc15"
+    ],
+    [
+     "sum",
+     "OK_s15",
+     "OK_s15"
+    ],
+    [
+     "mean",
+     "OK_c15",
+     "OK_c15"
+    ],
+    [
+     "ratio",
+     "OK_pc15",
+     "OK_s15",
+     "OK_c15"
+    ],
+    [
+     "sum",
+     "OK_s25",
+     "OK_s25"
+    ],
+    [
+     "mean",
+     "OK_c25",
+     "OK_c25"
+    ],
+    [
+     "ratio",
+     "OK_pc25",
+     "OK_s25",
+     "OK_c25"
+    ],
+    [
+     "pct",
+     "OK_pct",
+     "OK_pc25",
+     "OK_pc15"
+    ],
+    [
+     "sum",
+     "OR_s15",
+     "OR_s15"
+    ],
+    [
+     "mean",
+     "OR_c15",
+     "OR_c15"
+    ],
+    [
+     "ratio",
+     "OR_pc15",
+     "OR_s15",
+     "OR_c15"
+    ],
+    [
+     "sum",
+     "OR_s25",
+     "OR_s25"
+    ],
+    [
+     "mean",
+     "OR_c25",
+     "OR_c25"
+    ],
+    [
+     "ratio",
+     "OR_pc25",
+     "OR_s25",
+     "OR_c25"
+    ],
+    [
+     "pct",
+     "OR_pct",
+     "OR_pc25",
+     "OR_pc15"
+    ],
+    [
+     "sum",
+     "PA_s15",
+     "PA_s15"
+    ],
+    [
+     "mean",
+     "PA_c15",
+     "PA_c15"
+    ],
+    [
+     "ratio",
+     "PA_pc15",
+     "PA_s15",
+     "PA_c15"
+    ],
+    [
+     "sum",
+     "PA_s25",
+     "PA_s25"
+    ],
+    [
+     "mean",
+     "PA_c25",
+     "PA_c25"
+    ],
+    [
+     "ratio",
+     "PA_pc25",
+     "PA_s25",
+     "PA_c25"
+    ],
+    [
+     "pct",
+     "PA_pct",
+     "PA_pc25",
+     "PA_pc15"
+    ],
+    [
+     "sum",
+     "RI_s15",
+     "RI_s15"
+    ],
+    [
+     "mean",
+     "RI_c15",
+     "RI_c15"
+    ],
+    [
+     "ratio",
+     "RI_pc15",
+     "RI_s15",
+     "RI_c15"
+    ],
+    [
+     "sum",
+     "RI_s25",
+     "RI_s25"
+    ],
+    [
+     "mean",
+     "RI_c25",
+     "RI_c25"
+    ],
+    [
+     "ratio",
+     "RI_pc25",
+     "RI_s25",
+     "RI_c25"
+    ],
+    [
+     "pct",
+     "RI_pct",
+     "RI_pc25",
+     "RI_pc15"
+    ],
+    [
+     "sum",
+     "SC_s15",
+     "SC_s15"
+    ],
+    [
+     "mean",
+     "SC_c15",
+     "SC_c15"
+    ],
+    [
+     "ratio",
+     "SC_pc15",
+     "SC_s15",
+     "SC_c15"
+    ],
+    [
+     "sum",
+     "SC_s25",
+     "SC_s25"
+    ],
+    [
+     "mean",
+     "SC_c25",
+     "SC_c25"
+    ],
+    [
+     "ratio",
+     "SC_pc25",
+     "SC_s25",
+     "SC_c25"
+    ],
+    [
+     "pct",
+     "SC_pct",
+     "SC_pc25",
+     "SC_pc15"
+    ],
+    [
+     "sum",
+     "SD_s15",
+     "SD_s15"
+    ],
+    [
+     "mean",
+     "SD_c15",
+     "SD_c15"
+    ],
+    [
+     "ratio",
+     "SD_pc15",
+     "SD_s15",
+     "SD_c15"
+    ],
+    [
+     "sum",
+     "SD_s25",
+     "SD_s25"
+    ],
+    [
+     "mean",
+     "SD_c25",
+     "SD_c25"
+    ],
+    [
+     "ratio",
+     "SD_pc25",
+     "SD_s25",
+     "SD_c25"
+    ],
+    [
+     "pct",
+     "SD_pct",
+     "SD_pc25",
+     "SD_pc15"
+    ],
+    [
+     "sum",
+     "TN_s15",
+     "TN_s15"
+    ],
+    [
+     "mean",
+     "TN_c15",
+     "TN_c15"
+    ],
+    [
+     "ratio",
+     "TN_pc15",
+     "TN_s15",
+     "TN_c15"
+    ],
+    [
+     "sum",
+     "TN_s25",
+     "TN_s25"
+    ],
+    [
+     "mean",
+     "TN_c25",
+     "TN_c25"
+    ],
+    [
+     "ratio",
+     "TN_pc25",
+     "TN_s25",
+     "TN_c25"
+    ],
+    [
+     "pct",
+     "TN_pct",
+     "TN_pc25",
+     "TN_pc15"
+    ],
+    [
+     "sum",
+     "TX_s15",
+     "TX_s15"
+    ],
+    [
+     "mean",
+     "TX_c15",
+     "TX_c15"
+    ],
+    [
+     "ratio",
+     "TX_pc15",
+     "TX_s15",
+     "TX_c15"
+    ],
+    [
+     "sum",
+     "TX_s25",
+     "TX_s25"
+    ],
+    [
+     "mean",
+     "TX_c25",
+     "TX_c25"
+    ],
+    [
+     "ratio",
+     "TX_pc25",
+     "TX_s25",
+     "TX_c25"
+    ],
+    [
+     "pct",
+     "TX_pct",
+     "TX_pc25",
+     "TX_pc15"
+    ],
+    [
+     "sum",
+     "UT_s15",
+     "UT_s15"
+    ],
+    [
+     "mean",
+     "UT_c15",
+     "UT_c15"
+    ],
+    [
+     "ratio",
+     "UT_pc15",
+     "UT_s15",
+     "UT_c15"
+    ],
+    [
+     "sum",
+     "UT_s25",
+     "UT_s25"
+    ],
+    [
+     "mean",
+     "UT_c25",
+     "UT_c25"
+    ],
+    [
+     "ratio",
+     "UT_pc25",
+     "UT_s25",
+     "UT_c25"
+    ],
+    [
+     "pct",
+     "UT_pct",
+     "UT_pc25",
+     "UT_pc15"
+    ],
+    [
+     "sum",
+     "VA_s15",
+     "VA_s15"
+    ],
+    [
+     "mean",
+     "VA_c15",
+     "VA_c15"
+    ],
+    [
+     "ratio",
+     "VA_pc15",
+     "VA_s15",
+     "VA_c15"
+    ],
+    [
+     "sum",
+     "VA_s25",
+     "VA_s25"
+    ],
+    [
+     "mean",
+     "VA_c25",
+     "VA_c25"
+    ],
+    [
+     "ratio",
+     "VA_pc25",
+     "VA_s25",
+     "VA_c25"
+    ],
+    [
+     "pct",
+     "VA_pct",
+     "VA_pc25",
+     "VA_pc15"
+    ],
+    [
+     "sum",
+     "VT_s15",
+     "VT_s15"
+    ],
+    [
+     "mean",
+     "VT_c15",
+     "VT_c15"
+    ],
+    [
+     "ratio",
+     "VT_pc15",
+     "VT_s15",
+     "VT_c15"
+    ],
+    [
+     "sum",
+     "VT_s25",
+     "VT_s25"
+    ],
+    [
+     "mean",
+     "VT_c25",
+     "VT_c25"
+    ],
+    [
+     "ratio",
+     "VT_pc25",
+     "VT_s25",
+     "VT_c25"
+    ],
+    [
+     "pct",
+     "VT_pct",
+     "VT_pc25",
+     "VT_pc15"
+    ],
+    [
+     "sum",
+     "WA_s15",
+     "WA_s15"
+    ],
+    [
+     "mean",
+     "WA_c15",
+     "WA_c15"
+    ],
+    [
+     "ratio",
+     "WA_pc15",
+     "WA_s15",
+     "WA_c15"
+    ],
+    [
+     "sum",
+     "WA_s25",
+     "WA_s25"
+    ],
+    [
+     "mean",
+     "WA_c25",
+     "WA_c25"
+    ],
+    [
+     "ratio",
+     "WA_pc25",
+     "WA_s25",
+     "WA_c25"
+    ],
+    [
+     "pct",
+     "WA_pct",
+     "WA_pc25",
+     "WA_pc15"
+    ],
+    [
+     "sum",
+     "WI_s15",
+     "WI_s15"
+    ],
+    [
+     "mean",
+     "WI_c15",
+     "WI_c15"
+    ],
+    [
+     "ratio",
+     "WI_pc15",
+     "WI_s15",
+     "WI_c15"
+    ],
+    [
+     "sum",
+     "WI_s25",
+     "WI_s25"
+    ],
+    [
+     "mean",
+     "WI_c25",
+     "WI_c25"
+    ],
+    [
+     "ratio",
+     "WI_pc25",
+     "WI_s25",
+     "WI_c25"
+    ],
+    [
+     "pct",
+     "WI_pct",
+     "WI_pc25",
+     "WI_pc15"
+    ],
+    [
+     "sum",
+     "WV_s15",
+     "WV_s15"
+    ],
+    [
+     "mean",
+     "WV_c15",
+     "WV_c15"
+    ],
+    [
+     "ratio",
+     "WV_pc15",
+     "WV_s15",
+     "WV_c15"
+    ],
+    [
+     "sum",
+     "WV_s25",
+     "WV_s25"
+    ],
+    [
+     "mean",
+     "WV_c25",
+     "WV_c25"
+    ],
+    [
+     "ratio",
+     "WV_pc25",
+     "WV_s25",
+     "WV_c25"
+    ],
+    [
+     "pct",
+     "WV_pct",
+     "WV_pc25",
+     "WV_pc15"
+    ],
+    [
+     "sum",
+     "WY_s15",
+     "WY_s15"
+    ],
+    [
+     "mean",
+     "WY_c15",
+     "WY_c15"
+    ],
+    [
+     "ratio",
+     "WY_pc15",
+     "WY_s15",
+     "WY_c15"
+    ],
+    [
+     "sum",
+     "WY_s25",
+     "WY_s25"
+    ],
+    [
+     "mean",
+     "WY_c25",
+     "WY_c25"
+    ],
+    [
+     "ratio",
+     "WY_pc25",
+     "WY_s25",
+     "WY_c25"
+    ],
+    [
+     "pct",
+     "WY_pct",
+     "WY_pc25",
+     "WY_pc15"
+    ],
+    [
+     "sum",
+     "US_s15",
+     "US_s15"
+    ],
+    [
+     "mean",
+     "US_c15",
+     "US_c15"
+    ],
+    [
+     "ratio",
+     "US_pc15",
+     "US_s15",
+     "US_c15"
+    ],
+    [
+     "sum",
+     "US_s25",
+     "US_s25"
+    ],
+    [
+     "mean",
+     "US_c25",
+     "US_c25"
+    ],
+    [
+     "ratio",
+     "US_pc25",
+     "US_s25",
+     "US_c25"
+    ],
+    [
+     "pct",
+     "US_pct",
+     "US_pc25",
+     "US_pc15"
+    ]
+   ],
+   "tables": [
+    "eia_retail_sales_monthly"
+   ],
+   "careful": "EIA-861M, residential retail sales (MWh) over the year's mean residential customers, by state, 2015 against 2025, whole years. Weather differs between the two years.",
+   "note": ""
+  },
+  {
+   "id": "q167",
+   "question": "How many days of the country's oil use would the emergency reserve cover now, against its fullest?",
+   "status": "answered",
+   "sentence": "About 13 days: 267 million barrels against 20.7 million barrels a day used (2025-08 to 2026-07). At the end of 2020 it held 35 days of that year's use; at its fullest (727 million) it would hold 35 days of today's. In 2026 the US exported more oil than it imported, 4.0 million barrels a day net, but imported 2.0 million of crude net: the reserve holds 136 days of that.",
+   "figures": {
+    "now": 267072.0,
+    "use12": 20734.583333333332,
+    "days_now": 12.88050961557784,
+    "end20": 638085.0,
+    "use20": 18187.166666666668,
+    "days_20": 35.084354352427994,
+    "peak": 726617.0,
+    "days_peak_at_today_use": 35.04372324819645,
+    "net_all26": -4047.0208333333335,
+    "net_all26_weeks": 48,
+    "net_all26_max": -2241.0,
+    "net_crude26": 1964.2083333333333,
+    "days_net_crude": 135.96928363844637
+   },
+   "spec": [
+    [
+     "val",
+     "now",
+     "now"
+    ],
+    [
+     "mean",
+     "use12",
+     "use12"
+    ],
+    [
+     "ratio",
+     "days_now",
+     "now",
+     "use12"
+    ],
+    [
+     "val",
+     "end20",
+     "end20"
+    ],
+    [
+     "mean",
+     "use20",
+     "use20"
+    ],
+    [
+     "ratio",
+     "days_20",
+     "end20",
+     "use20"
+    ],
+    [
+     "val",
+     "peak",
+     "peak"
+    ],
+    [
+     "ratio",
+     "days_peak_at_today_use",
+     "peak",
+     "use12"
+    ],
+    [
+     "mean",
+     "net_all26",
+     "net_all26"
+    ],
+    [
+     "count",
+     "net_all26_weeks",
+     "net_all26"
+    ],
+    [
+     "max",
+     "net_all26_max",
+     "net_all26"
+    ],
+    [
+     "mean",
+     "net_crude26",
+     "net_crude26"
+    ],
+    [
+     "ratio",
+     "days_net_crude",
+     "now",
+     "net_crude26"
+    ]
+   ],
+   "tables": [
+    "eia_petroleum_stocks_weekly",
+    "eia_product_supplied_monthly",
+    "eia_petroleum_supply_weekly"
+   ],
+   "careful": "Reserve: EIA weekly, crude oil in the Strategic Petroleum Reserve, thousand barrels, the week to 2026-12-04, the end of 2020 and its fullest week (2010-01-01). Use: EIA product supplied of crude oil and petroleum products, thousand barrels a day, the mean of 2025-08 to 2026-07 and of 2020 (a year of the pandemic). The table of use begins in 2017, so the fullest week is set against today's use. Days of all oil use, not of imports; the reserve cannot be drawn all at once. Added after round Y9: net imports from EIA's weekly supply estimates (eia:WTTNTUS2 crude oil and petroleum products, eia:WCRNTUS2 crude oil), thousand barrels a day, the weeks dated in 2026; a negative figure is a net export.",
+   "note": ""
+  },
+  {
+   "id": "q168",
+   "question": "In how many states was a month of 2026 the month of most electricity used ever?",
+   "status": "answered",
+   "sentence": "In 23 of the 51 held (January to 2026-09): AK (2026-01), AR (2026-08), AZ (2026-08), CO (2026-07), FL (2026-07), GA (2026-08), IA (2026-07), ID (2026-07), KS (2026-07), LA (2026-08), MS (2026-08), NE (2026-07), NM (2026-08), NV (2026-07), OH (2026-07), OK (2026-08), SC (2026-07), SD (2026-07), TN (2026-08), TX (2026-08), UT (2026-08), VA (2026-07), WI (2026-07). The US's own record month is 2026-07 (415.2 million MWh).",
+   "figures": {
+    "AK_max": 632249.46,
+    "AK_max_m": "2026-01",
+    "AK_n": 309,
+    "AL_max": 9505242.87,
+    "AL_max_m": "2007-08",
+    "AL_n": 309,
+    "AR_max": 5718432.63,
+    "AR_max_m": "2026-08",
+    "AR_n": 309,
+    "AZ_max": 11723019.58,
+    "AZ_max_m": "2026-08",
+    "AZ_n": 309,
+    "CA_max": 29874598.26,
+    "CA_max_m": "2018-08",
+    "CA_n": 309,
+    "CO_max": 6115586.18,
+    "CO_max_m": "2026-07",
+    "CO_n": 309,
+    "CT_max": 3323599.17,
+    "CT_max_m": "2007-08",
+    "CT_n": 309,
+    "DC_max": 1250834.25,
+    "DC_max_m": "2011-07",
+    "DC_n": 309,
+    "DE_max": 1283959.28,
+    "DE_max_m": "2012-07",
+    "DE_n": 309,
+    "FL_max": 27583090.24,
+    "FL_max_m": "2026-07",
+    "FL_n": 309,
+    "GA_max": 16355107.16,
+    "GA_max_m": "2026-08",
+    "GA_n": 309,
+    "HI_max": 972049.37,
+    "HI_max_m": "2004-08",
+    "HI_n": 309,
+    "IA_max": 5831533.32,
+    "IA_max_m": "2026-07",
+    "IA_n": 309,
+    "ID_max": 3007585.36,
+    "ID_max_m": "2026-07",
+    "ID_n": 309,
+    "IL_max": 15636181.62,
+    "IL_max_m": "2012-07",
+    "IL_n": 309,
+    "IN_max": 10644456.81,
+    "IN_max_m": "2012-07",
+    "IN_n": 309,
+    "KS_max": 4643959.86,
+    "KS_max_m": "2026-07",
+    "KS_n": 309,
+    "KY_max": 8799075.86,
+    "KY_max_m": "2008-01",
+    "KY_n": 309,
+    "LA_max": 10190923.52,
+    "LA_max_m": "2026-08",
+    "LA_n": 309,
+    "MA_max": 5684133.98,
+    "MA_max_m": "2013-07",
+    "MA_n": 309,
+    "MD_max": 7036272.97,
+    "MD_max_m": "2002-12",
+    "MD_n": 309,
+    "ME_max": 1346624.57,
+    "ME_max_m": "2018-01",
+    "ME_n": 309,
+    "MI_max": 11002233.67,
+    "MI_max_m": "2012-07",
+    "MI_n": 309,
+    "MN_max": 6793567.14,
+    "MN_max_m": "2012-07",
+    "MN_n": 309,
+    "MO_max": 9175710.83,
+    "MO_max_m": "2012-07",
+    "MO_n": 309,
+    "MS_max": 5367507.02,
+    "MS_max_m": "2026-08",
+    "MS_n": 309,
+    "MT_max": 1548344.25,
+    "MT_max_m": "2022-12",
+    "MT_n": 309,
+    "NC_max": 14774183.71,
+    "NC_max_m": "2025-07",
+    "NC_n": 309,
+    "ND_max": 2871403.32,
+    "ND_max_m": "2025-01",
+    "ND_n": 309,
+    "NE_max": 4137539.3,
+    "NE_max_m": "2026-07",
+    "NE_n": 309,
+    "NH_max": 1142243.6,
+    "NH_max_m": "2024-07",
+    "NH_n": 309,
+    "NJ_max": 8912566.33,
+    "NJ_max_m": "2005-08",
+    "NJ_n": 309,
+    "NM_max": 3461547.18,
+    "NM_max_m": "2026-08",
+    "NM_n": 309,
+    "NV_max": 4945301.68,
+    "NV_max_m": "2026-07",
+    "NV_n": 309,
+    "NY_max": 15262546.1,
+    "NY_max_m": "2016-08",
+    "NY_n": 309,
+    "OH_max": 16867448.63,
+    "OH_max_m": "2026-07",
+    "OH_n": 309,
+    "OK_max": 8133994.51,
+    "OK_max_m": "2026-08",
+    "OK_n": 309,
+    "OR_max": 5877260.04,
+    "OR_max_m": "2025-01",
+    "OR_n": 309,
+    "PA_max": 14712164.64,
+    "PA_max_m": "2011-01",
+    "PA_n": 309,
+    "RI_max": 902049.31,
+    "RI_max_m": "2013-07",
+    "RI_n": 309,
+    "SC_max": 9098757.0,
+    "SC_max_m": "2026-07",
+    "SC_n": 309,
+    "SD_max": 1331100.98,
+    "SD_max_m": "2026-07",
+    "SD_n": 309,
+    "TN_max": 10886305.51,
+    "TN_max_m": "2026-08",
+    "TN_n": 309,
+    "TX_max": 54795756.05,
+    "TX_max_m": "2026-08",
+    "TX_n": 309,
+    "UT_max": 4055371.38,
+    "UT_max_m": "2026-08",
+    "UT_n": 309,
+    "VA_max": 14628675.5,
+    "VA_max_m": "2026-07",
+    "VA_n": 309,
+    "VT_max": 545056.71,
+    "VT_max_m": "2005-01",
+    "VT_n": 309,
+    "WA_max": 9528262.35,
+    "WA_max_m": "2017-01",
+    "WA_n": 309,
+    "WI_max": 7301037.33,
+    "WI_max_m": "2026-07",
+    "WI_n": 309,
+    "WV_max": 3524426.87,
+    "WV_max_m": "2014-01",
+    "WV_n": 309,
+    "WY_max": 1618282.25,
+    "WY_max_m": "2025-01",
+    "WY_n": 309,
+    "US_max": 415228509.23,
+    "US_max_m": "2026-07",
+    "US_n": 309,
+    "record_states": [
+     "AK",
+     "AR",
+     "AZ",
+     "CO",
+     "FL",
+     "GA",
+     "IA",
+     "ID",
+     "KS",
+     "LA",
+     "MS",
+     "NE",
+     "NM",
+     "NV",
+     "OH",
+     "OK",
+     "SC",
+     "SD",
+     "TN",
+     "TX",
+     "UT",
+     "VA",
+     "WI"
+    ],
+    "n_record": 23,
+    "states_held": 51
+   },
+   "spec": [
+    [
+     "max",
+     "AK_max",
+     "AK_m"
+    ],
+    [
+     "argmax",
+     "AK_max_m",
+     "AK_m"
+    ],
+    [
+     "count",
+     "AK_n",
+     "AK_m"
+    ],
+    [
+     "max",
+     "AL_max",
+     "AL_m"
+    ],
+    [
+     "argmax",
+     "AL_max_m",
+     "AL_m"
+    ],
+    [
+     "count",
+     "AL_n",
+     "AL_m"
+    ],
+    [
+     "max",
+     "AR_max",
+     "AR_m"
+    ],
+    [
+     "argmax",
+     "AR_max_m",
+     "AR_m"
+    ],
+    [
+     "count",
+     "AR_n",
+     "AR_m"
+    ],
+    [
+     "max",
+     "AZ_max",
+     "AZ_m"
+    ],
+    [
+     "argmax",
+     "AZ_max_m",
+     "AZ_m"
+    ],
+    [
+     "count",
+     "AZ_n",
+     "AZ_m"
+    ],
+    [
+     "max",
+     "CA_max",
+     "CA_m"
+    ],
+    [
+     "argmax",
+     "CA_max_m",
+     "CA_m"
+    ],
+    [
+     "count",
+     "CA_n",
+     "CA_m"
+    ],
+    [
+     "max",
+     "CO_max",
+     "CO_m"
+    ],
+    [
+     "argmax",
+     "CO_max_m",
+     "CO_m"
+    ],
+    [
+     "count",
+     "CO_n",
+     "CO_m"
+    ],
+    [
+     "max",
+     "CT_max",
+     "CT_m"
+    ],
+    [
+     "argmax",
+     "CT_max_m",
+     "CT_m"
+    ],
+    [
+     "count",
+     "CT_n",
+     "CT_m"
+    ],
+    [
+     "max",
+     "DC_max",
+     "DC_m"
+    ],
+    [
+     "argmax",
+     "DC_max_m",
+     "DC_m"
+    ],
+    [
+     "count",
+     "DC_n",
+     "DC_m"
+    ],
+    [
+     "max",
+     "DE_max",
+     "DE_m"
+    ],
+    [
+     "argmax",
+     "DE_max_m",
+     "DE_m"
+    ],
+    [
+     "count",
+     "DE_n",
+     "DE_m"
+    ],
+    [
+     "max",
+     "FL_max",
+     "FL_m"
+    ],
+    [
+     "argmax",
+     "FL_max_m",
+     "FL_m"
+    ],
+    [
+     "count",
+     "FL_n",
+     "FL_m"
+    ],
+    [
+     "max",
+     "GA_max",
+     "GA_m"
+    ],
+    [
+     "argmax",
+     "GA_max_m",
+     "GA_m"
+    ],
+    [
+     "count",
+     "GA_n",
+     "GA_m"
+    ],
+    [
+     "max",
+     "HI_max",
+     "HI_m"
+    ],
+    [
+     "argmax",
+     "HI_max_m",
+     "HI_m"
+    ],
+    [
+     "count",
+     "HI_n",
+     "HI_m"
+    ],
+    [
+     "max",
+     "IA_max",
+     "IA_m"
+    ],
+    [
+     "argmax",
+     "IA_max_m",
+     "IA_m"
+    ],
+    [
+     "count",
+     "IA_n",
+     "IA_m"
+    ],
+    [
+     "max",
+     "ID_max",
+     "ID_m"
+    ],
+    [
+     "argmax",
+     "ID_max_m",
+     "ID_m"
+    ],
+    [
+     "count",
+     "ID_n",
+     "ID_m"
+    ],
+    [
+     "max",
+     "IL_max",
+     "IL_m"
+    ],
+    [
+     "argmax",
+     "IL_max_m",
+     "IL_m"
+    ],
+    [
+     "count",
+     "IL_n",
+     "IL_m"
+    ],
+    [
+     "max",
+     "IN_max",
+     "IN_m"
+    ],
+    [
+     "argmax",
+     "IN_max_m",
+     "IN_m"
+    ],
+    [
+     "count",
+     "IN_n",
+     "IN_m"
+    ],
+    [
+     "max",
+     "KS_max",
+     "KS_m"
+    ],
+    [
+     "argmax",
+     "KS_max_m",
+     "KS_m"
+    ],
+    [
+     "count",
+     "KS_n",
+     "KS_m"
+    ],
+    [
+     "max",
+     "KY_max",
+     "KY_m"
+    ],
+    [
+     "argmax",
+     "KY_max_m",
+     "KY_m"
+    ],
+    [
+     "count",
+     "KY_n",
+     "KY_m"
+    ],
+    [
+     "max",
+     "LA_max",
+     "LA_m"
+    ],
+    [
+     "argmax",
+     "LA_max_m",
+     "LA_m"
+    ],
+    [
+     "count",
+     "LA_n",
+     "LA_m"
+    ],
+    [
+     "max",
+     "MA_max",
+     "MA_m"
+    ],
+    [
+     "argmax",
+     "MA_max_m",
+     "MA_m"
+    ],
+    [
+     "count",
+     "MA_n",
+     "MA_m"
+    ],
+    [
+     "max",
+     "MD_max",
+     "MD_m"
+    ],
+    [
+     "argmax",
+     "MD_max_m",
+     "MD_m"
+    ],
+    [
+     "count",
+     "MD_n",
+     "MD_m"
+    ],
+    [
+     "max",
+     "ME_max",
+     "ME_m"
+    ],
+    [
+     "argmax",
+     "ME_max_m",
+     "ME_m"
+    ],
+    [
+     "count",
+     "ME_n",
+     "ME_m"
+    ],
+    [
+     "max",
+     "MI_max",
+     "MI_m"
+    ],
+    [
+     "argmax",
+     "MI_max_m",
+     "MI_m"
+    ],
+    [
+     "count",
+     "MI_n",
+     "MI_m"
+    ],
+    [
+     "max",
+     "MN_max",
+     "MN_m"
+    ],
+    [
+     "argmax",
+     "MN_max_m",
+     "MN_m"
+    ],
+    [
+     "count",
+     "MN_n",
+     "MN_m"
+    ],
+    [
+     "max",
+     "MO_max",
+     "MO_m"
+    ],
+    [
+     "argmax",
+     "MO_max_m",
+     "MO_m"
+    ],
+    [
+     "count",
+     "MO_n",
+     "MO_m"
+    ],
+    [
+     "max",
+     "MS_max",
+     "MS_m"
+    ],
+    [
+     "argmax",
+     "MS_max_m",
+     "MS_m"
+    ],
+    [
+     "count",
+     "MS_n",
+     "MS_m"
+    ],
+    [
+     "max",
+     "MT_max",
+     "MT_m"
+    ],
+    [
+     "argmax",
+     "MT_max_m",
+     "MT_m"
+    ],
+    [
+     "count",
+     "MT_n",
+     "MT_m"
+    ],
+    [
+     "max",
+     "NC_max",
+     "NC_m"
+    ],
+    [
+     "argmax",
+     "NC_max_m",
+     "NC_m"
+    ],
+    [
+     "count",
+     "NC_n",
+     "NC_m"
+    ],
+    [
+     "max",
+     "ND_max",
+     "ND_m"
+    ],
+    [
+     "argmax",
+     "ND_max_m",
+     "ND_m"
+    ],
+    [
+     "count",
+     "ND_n",
+     "ND_m"
+    ],
+    [
+     "max",
+     "NE_max",
+     "NE_m"
+    ],
+    [
+     "argmax",
+     "NE_max_m",
+     "NE_m"
+    ],
+    [
+     "count",
+     "NE_n",
+     "NE_m"
+    ],
+    [
+     "max",
+     "NH_max",
+     "NH_m"
+    ],
+    [
+     "argmax",
+     "NH_max_m",
+     "NH_m"
+    ],
+    [
+     "count",
+     "NH_n",
+     "NH_m"
+    ],
+    [
+     "max",
+     "NJ_max",
+     "NJ_m"
+    ],
+    [
+     "argmax",
+     "NJ_max_m",
+     "NJ_m"
+    ],
+    [
+     "count",
+     "NJ_n",
+     "NJ_m"
+    ],
+    [
+     "max",
+     "NM_max",
+     "NM_m"
+    ],
+    [
+     "argmax",
+     "NM_max_m",
+     "NM_m"
+    ],
+    [
+     "count",
+     "NM_n",
+     "NM_m"
+    ],
+    [
+     "max",
+     "NV_max",
+     "NV_m"
+    ],
+    [
+     "argmax",
+     "NV_max_m",
+     "NV_m"
+    ],
+    [
+     "count",
+     "NV_n",
+     "NV_m"
+    ],
+    [
+     "max",
+     "NY_max",
+     "NY_m"
+    ],
+    [
+     "argmax",
+     "NY_max_m",
+     "NY_m"
+    ],
+    [
+     "count",
+     "NY_n",
+     "NY_m"
+    ],
+    [
+     "max",
+     "OH_max",
+     "OH_m"
+    ],
+    [
+     "argmax",
+     "OH_max_m",
+     "OH_m"
+    ],
+    [
+     "count",
+     "OH_n",
+     "OH_m"
+    ],
+    [
+     "max",
+     "OK_max",
+     "OK_m"
+    ],
+    [
+     "argmax",
+     "OK_max_m",
+     "OK_m"
+    ],
+    [
+     "count",
+     "OK_n",
+     "OK_m"
+    ],
+    [
+     "max",
+     "OR_max",
+     "OR_m"
+    ],
+    [
+     "argmax",
+     "OR_max_m",
+     "OR_m"
+    ],
+    [
+     "count",
+     "OR_n",
+     "OR_m"
+    ],
+    [
+     "max",
+     "PA_max",
+     "PA_m"
+    ],
+    [
+     "argmax",
+     "PA_max_m",
+     "PA_m"
+    ],
+    [
+     "count",
+     "PA_n",
+     "PA_m"
+    ],
+    [
+     "max",
+     "RI_max",
+     "RI_m"
+    ],
+    [
+     "argmax",
+     "RI_max_m",
+     "RI_m"
+    ],
+    [
+     "count",
+     "RI_n",
+     "RI_m"
+    ],
+    [
+     "max",
+     "SC_max",
+     "SC_m"
+    ],
+    [
+     "argmax",
+     "SC_max_m",
+     "SC_m"
+    ],
+    [
+     "count",
+     "SC_n",
+     "SC_m"
+    ],
+    [
+     "max",
+     "SD_max",
+     "SD_m"
+    ],
+    [
+     "argmax",
+     "SD_max_m",
+     "SD_m"
+    ],
+    [
+     "count",
+     "SD_n",
+     "SD_m"
+    ],
+    [
+     "max",
+     "TN_max",
+     "TN_m"
+    ],
+    [
+     "argmax",
+     "TN_max_m",
+     "TN_m"
+    ],
+    [
+     "count",
+     "TN_n",
+     "TN_m"
+    ],
+    [
+     "max",
+     "TX_max",
+     "TX_m"
+    ],
+    [
+     "argmax",
+     "TX_max_m",
+     "TX_m"
+    ],
+    [
+     "count",
+     "TX_n",
+     "TX_m"
+    ],
+    [
+     "max",
+     "UT_max",
+     "UT_m"
+    ],
+    [
+     "argmax",
+     "UT_max_m",
+     "UT_m"
+    ],
+    [
+     "count",
+     "UT_n",
+     "UT_m"
+    ],
+    [
+     "max",
+     "VA_max",
+     "VA_m"
+    ],
+    [
+     "argmax",
+     "VA_max_m",
+     "VA_m"
+    ],
+    [
+     "count",
+     "VA_n",
+     "VA_m"
+    ],
+    [
+     "max",
+     "VT_max",
+     "VT_m"
+    ],
+    [
+     "argmax",
+     "VT_max_m",
+     "VT_m"
+    ],
+    [
+     "count",
+     "VT_n",
+     "VT_m"
+    ],
+    [
+     "max",
+     "WA_max",
+     "WA_m"
+    ],
+    [
+     "argmax",
+     "WA_max_m",
+     "WA_m"
+    ],
+    [
+     "count",
+     "WA_n",
+     "WA_m"
+    ],
+    [
+     "max",
+     "WI_max",
+     "WI_m"
+    ],
+    [
+     "argmax",
+     "WI_max_m",
+     "WI_m"
+    ],
+    [
+     "count",
+     "WI_n",
+     "WI_m"
+    ],
+    [
+     "max",
+     "WV_max",
+     "WV_m"
+    ],
+    [
+     "argmax",
+     "WV_max_m",
+     "WV_m"
+    ],
+    [
+     "count",
+     "WV_n",
+     "WV_m"
+    ],
+    [
+     "max",
+     "WY_max",
+     "WY_m"
+    ],
+    [
+     "argmax",
+     "WY_max_m",
+     "WY_m"
+    ],
+    [
+     "count",
+     "WY_n",
+     "WY_m"
+    ],
+    [
+     "max",
+     "US_max",
+     "US_m"
+    ],
+    [
+     "argmax",
+     "US_max_m",
+     "US_m"
+    ],
+    [
+     "count",
+     "US_n",
+     "US_m"
+    ]
+   ],
+   "tables": [
+    "eia_retail_sales_monthly"
+   ],
+   "careful": "EIA-861M, retail sales of electricity, all sectors, MWh, each state's months from 2001-01 to 2026-09; 'ever' means since 2001, the first month the table holds. A month's total, so a 31-day month weighs more than a 30-day one.",
+   "note": ""
+  },
+  {
+   "id": "q169",
+   "question": "Which states make more electricity than they use, and which use more than they make?",
+   "status": "answered",
+   "sentence": "Most made for each unit sold: WY 2.6x, MT 1.7x, NH 1.7x, PA 1.7x, AL 1.6x; least: DC 0.02x, VT 0.37x, MA 0.43x, DE 0.47x, MD 0.63x. The US: 1.08x (2025).",
+   "figures": {
+    "AK_g": 7537732.25,
+    "AK_u": 6052069.97,
+    "AK_r": 1.2454800237545833,
+    "AL_g": 142994795.07,
+    "AL_u": 88781780.99000001,
+    "AL_r": 1.6106321981320277,
+    "AR_g": 68607241.02,
+    "AR_u": 52936686.0,
+    "AR_r": 1.296024481396512,
+    "AZ_g": 116470875.97,
+    "AZ_u": 92082779.01,
+    "AZ_r": 1.264849706125306,
+    "CA_g": 205105814.24,
+    "CA_u": 242973989.0,
+    "CA_r": 0.8441472072140199,
+    "CO_g": 56644901.15,
+    "CO_u": 56894225.98,
+    "CO_r": 0.9956177480982403,
+    "CT_g": 43773266.27,
+    "CT_u": 27719996.03,
+    "CT_r": 1.579122385970991,
+    "DC_g": 198158.72,
+    "DC_u": 10250948.01,
+    "DC_r": 0.01933077016942163,
+    "DE_g": 5461634.0200000005,
+    "DE_u": 11569836.98,
+    "DE_r": 0.472057992644249,
+    "FL_g": 268262996.45,
+    "FL_u": 259077420.01,
+    "FL_r": 1.0354549479443074,
+    "GA_g": 145688390.72,
+    "GA_u": 153163001.98,
+    "GA_r": 0.9511983235939968,
+    "HI_g": 9323134.87,
+    "HI_u": 9178678.02,
+    "HI_r": 1.015738306724044,
+    "IA_g": 74504731.93,
+    "IA_u": 58952691.99,
+    "IA_r": 1.2638054245705703,
+    "ID_g": 20285349.3,
+    "ID_u": 26808107.009999998,
+    "ID_r": 0.7566871205204131,
+    "IL_g": 191820799.09,
+    "IL_u": 136323455.98,
+    "IL_r": 1.407100470796031,
+    "IN_g": 106896527.33,
+    "IN_u": 103504028.98,
+    "IN_r": 1.0327764859342385,
+    "KS_g": 61984540.02,
+    "KS_u": 41529087.95,
+    "KS_r": 1.4925572190419365,
+    "KY_g": 74373406.58,
+    "KY_u": 76156122.98,
+    "KY_r": 0.976591292594186,
+    "LA_g": 102391851.00999999,
+    "LA_u": 97288589.01,
+    "LA_r": 1.0524548875868212,
+    "MA_g": 22455567.38,
+    "MA_u": 51640516.980000004,
+    "MA_r": 0.43484396929443747,
+    "MD_g": 37605845.97,
+    "MD_u": 59635939.02,
+    "MD_r": 0.6305903216747906,
+    "ME_g": 14843055.42,
+    "ME_u": 11220316.0,
+    "ME_r": 1.3228732078490482,
+    "MI_g": 128531694.39,
+    "MI_u": 100460616.02,
+    "MI_r": 1.2794237133128024,
+    "MN_g": 58830394.84,
+    "MN_u": 65061536.0,
+    "MN_r": 0.9042269589208592,
+    "MO_g": 71526875.37,
+    "MO_u": 80043851.98,
+    "MO_r": 0.8935961176365166,
+    "MS_g": 78429347.65,
+    "MS_u": 49466436.0,
+    "MS_r": 1.585506335043018,
+    "MT_g": 26725203.009999998,
+    "MT_u": 15352668.0,
+    "MT_r": 1.7407530085324583,
+    "NC_g": 134695641.93,
+    "NC_u": 140436905.01,
+    "NC_r": 0.9591185587606679,
+    "ND_g": 42873330.01,
+    "ND_u": 30276856.02,
+    "ND_r": 1.4160429993682018,
+    "NE_g": 39808303.87,
+    "NE_u": 37554507.99,
+    "NE_r": 1.060013990347048,
+    "NH_g": 19112245.580000002,
+    "NH_u": 11110327.01,
+    "NH_r": 1.72022349682397,
+    "NJ_g": 60963388.35,
+    "NJ_u": 74000549.01,
+    "NJ_r": 0.8238234603065142,
+    "NM_g": 39439512.81,
+    "NM_u": 31509274.009999998,
+    "NM_r": 1.2516795149733762,
+    "NV_g": 45192785.01,
+    "NV_u": 39842342.03,
+    "NV_r": 1.1342903731906946,
+    "NY_g": 130936043.14,
+    "NY_u": 143761123.01,
+    "NY_r": 0.910788956002327,
+    "OH_g": 145331001.56,
+    "OH_u": 161909384.04,
+    "OH_r": 0.8976070313756226,
+    "OK_g": 89894620.03,
+    "OK_u": 74470647.0,
+    "OK_r": 1.207114798264073,
+    "OR_g": 64282545.17,
+    "OR_u": 61544832.99,
+    "OR_r": 1.0444832173067207,
+    "PA_g": 245720750.91,
+    "PA_u": 143390782.06,
+    "PA_r": 1.71364398310612,
+    "RI_g": 9812010.14,
+    "RI_u": 7438310.99,
+    "RI_r": 1.319118030046227,
+    "SC_g": 103942989.53999999,
+    "SC_u": 84955054.03,
+    "SC_r": 1.223505661043954,
+    "SD_g": 21865727.34,
+    "SD_u": 13852628.99,
+    "SD_r": 1.5784532564746037,
+    "TN_g": 75446353.13,
+    "TN_u": 107052930.98,
+    "TN_r": 0.7047574731428432,
+    "TX_g": 600981979.53,
+    "TX_u": 533260492.95,
+    "TX_r": 1.1269951317889018,
+    "UT_g": 38144054.78,
+    "UT_u": 35294350.01,
+    "UT_r": 1.0807411035815249,
+    "VA_g": 106388642.5,
+    "VA_u": 147590481.02,
+    "VA_r": 0.7208367488522736,
+    "VT_g": 2033030.3699999999,
+    "VT_u": 5486548.0,
+    "VT_r": 0.37054817892780667,
+    "WA_g": 101670382.0,
+    "WA_u": 90115305.01,
+    "WA_r": 1.1282254661260676,
+    "WI_g": 66253086.199999996,
+    "WI_u": 69937923.01,
+    "WI_r": 0.9473127503447144,
+    "WV_g": 53389455.5,
+    "WV_u": 33677743.019999996,
+    "WV_r": 1.5853038449843249,
+    "WY_g": 45576516.81,
+    "WY_u": 17314680.0,
+    "WY_r": 2.632247134223676,
+    "US_g": 4425028525.98,
+    "US_u": 4079909353.79,
+    "US_r": 1.084589911751202,
+    "order": [
+     "WY",
+     "MT",
+     "NH",
+     "PA",
+     "AL",
+     "MS",
+     "WV",
+     "CT",
+     "SD",
+     "KS",
+     "ND",
+     "IL",
+     "ME",
+     "RI",
+     "AR",
+     "MI",
+     "AZ",
+     "IA",
+     "NM",
+     "AK",
+     "SC",
+     "OK",
+     "NV",
+     "WA",
+     "TX",
+     "UT",
+     "NE",
+     "LA",
+     "OR",
+     "FL",
+     "IN",
+     "HI",
+     "CO",
+     "KY",
+     "NC",
+     "GA",
+     "WI",
+     "NY",
+     "MN",
+     "OH",
+     "MO",
+     "CA",
+     "NJ",
+     "ID",
+     "VA",
+     "TN",
+     "MD",
+     "DE",
+     "MA",
+     "VT",
+     "DC"
+    ]
+   },
+   "spec": [
+    [
+     "sum",
+     "AK_g",
+     "AK_g"
+    ],
+    [
+     "sum",
+     "AK_u",
+     "AK_u"
+    ],
+    [
+     "ratio",
+     "AK_r",
+     "AK_g",
+     "AK_u"
+    ],
+    [
+     "sum",
+     "AL_g",
+     "AL_g"
+    ],
+    [
+     "sum",
+     "AL_u",
+     "AL_u"
+    ],
+    [
+     "ratio",
+     "AL_r",
+     "AL_g",
+     "AL_u"
+    ],
+    [
+     "sum",
+     "AR_g",
+     "AR_g"
+    ],
+    [
+     "sum",
+     "AR_u",
+     "AR_u"
+    ],
+    [
+     "ratio",
+     "AR_r",
+     "AR_g",
+     "AR_u"
+    ],
+    [
+     "sum",
+     "AZ_g",
+     "AZ_g"
+    ],
+    [
+     "sum",
+     "AZ_u",
+     "AZ_u"
+    ],
+    [
+     "ratio",
+     "AZ_r",
+     "AZ_g",
+     "AZ_u"
+    ],
+    [
+     "sum",
+     "CA_g",
+     "CA_g"
+    ],
+    [
+     "sum",
+     "CA_u",
+     "CA_u"
+    ],
+    [
+     "ratio",
+     "CA_r",
+     "CA_g",
+     "CA_u"
+    ],
+    [
+     "sum",
+     "CO_g",
+     "CO_g"
+    ],
+    [
+     "sum",
+     "CO_u",
+     "CO_u"
+    ],
+    [
+     "ratio",
+     "CO_r",
+     "CO_g",
+     "CO_u"
+    ],
+    [
+     "sum",
+     "CT_g",
+     "CT_g"
+    ],
+    [
+     "sum",
+     "CT_u",
+     "CT_u"
+    ],
+    [
+     "ratio",
+     "CT_r",
+     "CT_g",
+     "CT_u"
+    ],
+    [
+     "sum",
+     "DC_g",
+     "DC_g"
+    ],
+    [
+     "sum",
+     "DC_u",
+     "DC_u"
+    ],
+    [
+     "ratio",
+     "DC_r",
+     "DC_g",
+     "DC_u"
+    ],
+    [
+     "sum",
+     "DE_g",
+     "DE_g"
+    ],
+    [
+     "sum",
+     "DE_u",
+     "DE_u"
+    ],
+    [
+     "ratio",
+     "DE_r",
+     "DE_g",
+     "DE_u"
+    ],
+    [
+     "sum",
+     "FL_g",
+     "FL_g"
+    ],
+    [
+     "sum",
+     "FL_u",
+     "FL_u"
+    ],
+    [
+     "ratio",
+     "FL_r",
+     "FL_g",
+     "FL_u"
+    ],
+    [
+     "sum",
+     "GA_g",
+     "GA_g"
+    ],
+    [
+     "sum",
+     "GA_u",
+     "GA_u"
+    ],
+    [
+     "ratio",
+     "GA_r",
+     "GA_g",
+     "GA_u"
+    ],
+    [
+     "sum",
+     "HI_g",
+     "HI_g"
+    ],
+    [
+     "sum",
+     "HI_u",
+     "HI_u"
+    ],
+    [
+     "ratio",
+     "HI_r",
+     "HI_g",
+     "HI_u"
+    ],
+    [
+     "sum",
+     "IA_g",
+     "IA_g"
+    ],
+    [
+     "sum",
+     "IA_u",
+     "IA_u"
+    ],
+    [
+     "ratio",
+     "IA_r",
+     "IA_g",
+     "IA_u"
+    ],
+    [
+     "sum",
+     "ID_g",
+     "ID_g"
+    ],
+    [
+     "sum",
+     "ID_u",
+     "ID_u"
+    ],
+    [
+     "ratio",
+     "ID_r",
+     "ID_g",
+     "ID_u"
+    ],
+    [
+     "sum",
+     "IL_g",
+     "IL_g"
+    ],
+    [
+     "sum",
+     "IL_u",
+     "IL_u"
+    ],
+    [
+     "ratio",
+     "IL_r",
+     "IL_g",
+     "IL_u"
+    ],
+    [
+     "sum",
+     "IN_g",
+     "IN_g"
+    ],
+    [
+     "sum",
+     "IN_u",
+     "IN_u"
+    ],
+    [
+     "ratio",
+     "IN_r",
+     "IN_g",
+     "IN_u"
+    ],
+    [
+     "sum",
+     "KS_g",
+     "KS_g"
+    ],
+    [
+     "sum",
+     "KS_u",
+     "KS_u"
+    ],
+    [
+     "ratio",
+     "KS_r",
+     "KS_g",
+     "KS_u"
+    ],
+    [
+     "sum",
+     "KY_g",
+     "KY_g"
+    ],
+    [
+     "sum",
+     "KY_u",
+     "KY_u"
+    ],
+    [
+     "ratio",
+     "KY_r",
+     "KY_g",
+     "KY_u"
+    ],
+    [
+     "sum",
+     "LA_g",
+     "LA_g"
+    ],
+    [
+     "sum",
+     "LA_u",
+     "LA_u"
+    ],
+    [
+     "ratio",
+     "LA_r",
+     "LA_g",
+     "LA_u"
+    ],
+    [
+     "sum",
+     "MA_g",
+     "MA_g"
+    ],
+    [
+     "sum",
+     "MA_u",
+     "MA_u"
+    ],
+    [
+     "ratio",
+     "MA_r",
+     "MA_g",
+     "MA_u"
+    ],
+    [
+     "sum",
+     "MD_g",
+     "MD_g"
+    ],
+    [
+     "sum",
+     "MD_u",
+     "MD_u"
+    ],
+    [
+     "ratio",
+     "MD_r",
+     "MD_g",
+     "MD_u"
+    ],
+    [
+     "sum",
+     "ME_g",
+     "ME_g"
+    ],
+    [
+     "sum",
+     "ME_u",
+     "ME_u"
+    ],
+    [
+     "ratio",
+     "ME_r",
+     "ME_g",
+     "ME_u"
+    ],
+    [
+     "sum",
+     "MI_g",
+     "MI_g"
+    ],
+    [
+     "sum",
+     "MI_u",
+     "MI_u"
+    ],
+    [
+     "ratio",
+     "MI_r",
+     "MI_g",
+     "MI_u"
+    ],
+    [
+     "sum",
+     "MN_g",
+     "MN_g"
+    ],
+    [
+     "sum",
+     "MN_u",
+     "MN_u"
+    ],
+    [
+     "ratio",
+     "MN_r",
+     "MN_g",
+     "MN_u"
+    ],
+    [
+     "sum",
+     "MO_g",
+     "MO_g"
+    ],
+    [
+     "sum",
+     "MO_u",
+     "MO_u"
+    ],
+    [
+     "ratio",
+     "MO_r",
+     "MO_g",
+     "MO_u"
+    ],
+    [
+     "sum",
+     "MS_g",
+     "MS_g"
+    ],
+    [
+     "sum",
+     "MS_u",
+     "MS_u"
+    ],
+    [
+     "ratio",
+     "MS_r",
+     "MS_g",
+     "MS_u"
+    ],
+    [
+     "sum",
+     "MT_g",
+     "MT_g"
+    ],
+    [
+     "sum",
+     "MT_u",
+     "MT_u"
+    ],
+    [
+     "ratio",
+     "MT_r",
+     "MT_g",
+     "MT_u"
+    ],
+    [
+     "sum",
+     "NC_g",
+     "NC_g"
+    ],
+    [
+     "sum",
+     "NC_u",
+     "NC_u"
+    ],
+    [
+     "ratio",
+     "NC_r",
+     "NC_g",
+     "NC_u"
+    ],
+    [
+     "sum",
+     "ND_g",
+     "ND_g"
+    ],
+    [
+     "sum",
+     "ND_u",
+     "ND_u"
+    ],
+    [
+     "ratio",
+     "ND_r",
+     "ND_g",
+     "ND_u"
+    ],
+    [
+     "sum",
+     "NE_g",
+     "NE_g"
+    ],
+    [
+     "sum",
+     "NE_u",
+     "NE_u"
+    ],
+    [
+     "ratio",
+     "NE_r",
+     "NE_g",
+     "NE_u"
+    ],
+    [
+     "sum",
+     "NH_g",
+     "NH_g"
+    ],
+    [
+     "sum",
+     "NH_u",
+     "NH_u"
+    ],
+    [
+     "ratio",
+     "NH_r",
+     "NH_g",
+     "NH_u"
+    ],
+    [
+     "sum",
+     "NJ_g",
+     "NJ_g"
+    ],
+    [
+     "sum",
+     "NJ_u",
+     "NJ_u"
+    ],
+    [
+     "ratio",
+     "NJ_r",
+     "NJ_g",
+     "NJ_u"
+    ],
+    [
+     "sum",
+     "NM_g",
+     "NM_g"
+    ],
+    [
+     "sum",
+     "NM_u",
+     "NM_u"
+    ],
+    [
+     "ratio",
+     "NM_r",
+     "NM_g",
+     "NM_u"
+    ],
+    [
+     "sum",
+     "NV_g",
+     "NV_g"
+    ],
+    [
+     "sum",
+     "NV_u",
+     "NV_u"
+    ],
+    [
+     "ratio",
+     "NV_r",
+     "NV_g",
+     "NV_u"
+    ],
+    [
+     "sum",
+     "NY_g",
+     "NY_g"
+    ],
+    [
+     "sum",
+     "NY_u",
+     "NY_u"
+    ],
+    [
+     "ratio",
+     "NY_r",
+     "NY_g",
+     "NY_u"
+    ],
+    [
+     "sum",
+     "OH_g",
+     "OH_g"
+    ],
+    [
+     "sum",
+     "OH_u",
+     "OH_u"
+    ],
+    [
+     "ratio",
+     "OH_r",
+     "OH_g",
+     "OH_u"
+    ],
+    [
+     "sum",
+     "OK_g",
+     "OK_g"
+    ],
+    [
+     "sum",
+     "OK_u",
+     "OK_u"
+    ],
+    [
+     "ratio",
+     "OK_r",
+     "OK_g",
+     "OK_u"
+    ],
+    [
+     "sum",
+     "OR_g",
+     "OR_g"
+    ],
+    [
+     "sum",
+     "OR_u",
+     "OR_u"
+    ],
+    [
+     "ratio",
+     "OR_r",
+     "OR_g",
+     "OR_u"
+    ],
+    [
+     "sum",
+     "PA_g",
+     "PA_g"
+    ],
+    [
+     "sum",
+     "PA_u",
+     "PA_u"
+    ],
+    [
+     "ratio",
+     "PA_r",
+     "PA_g",
+     "PA_u"
+    ],
+    [
+     "sum",
+     "RI_g",
+     "RI_g"
+    ],
+    [
+     "sum",
+     "RI_u",
+     "RI_u"
+    ],
+    [
+     "ratio",
+     "RI_r",
+     "RI_g",
+     "RI_u"
+    ],
+    [
+     "sum",
+     "SC_g",
+     "SC_g"
+    ],
+    [
+     "sum",
+     "SC_u",
+     "SC_u"
+    ],
+    [
+     "ratio",
+     "SC_r",
+     "SC_g",
+     "SC_u"
+    ],
+    [
+     "sum",
+     "SD_g",
+     "SD_g"
+    ],
+    [
+     "sum",
+     "SD_u",
+     "SD_u"
+    ],
+    [
+     "ratio",
+     "SD_r",
+     "SD_g",
+     "SD_u"
+    ],
+    [
+     "sum",
+     "TN_g",
+     "TN_g"
+    ],
+    [
+     "sum",
+     "TN_u",
+     "TN_u"
+    ],
+    [
+     "ratio",
+     "TN_r",
+     "TN_g",
+     "TN_u"
+    ],
+    [
+     "sum",
+     "TX_g",
+     "TX_g"
+    ],
+    [
+     "sum",
+     "TX_u",
+     "TX_u"
+    ],
+    [
+     "ratio",
+     "TX_r",
+     "TX_g",
+     "TX_u"
+    ],
+    [
+     "sum",
+     "UT_g",
+     "UT_g"
+    ],
+    [
+     "sum",
+     "UT_u",
+     "UT_u"
+    ],
+    [
+     "ratio",
+     "UT_r",
+     "UT_g",
+     "UT_u"
+    ],
+    [
+     "sum",
+     "VA_g",
+     "VA_g"
+    ],
+    [
+     "sum",
+     "VA_u",
+     "VA_u"
+    ],
+    [
+     "ratio",
+     "VA_r",
+     "VA_g",
+     "VA_u"
+    ],
+    [
+     "sum",
+     "VT_g",
+     "VT_g"
+    ],
+    [
+     "sum",
+     "VT_u",
+     "VT_u"
+    ],
+    [
+     "ratio",
+     "VT_r",
+     "VT_g",
+     "VT_u"
+    ],
+    [
+     "sum",
+     "WA_g",
+     "WA_g"
+    ],
+    [
+     "sum",
+     "WA_u",
+     "WA_u"
+    ],
+    [
+     "ratio",
+     "WA_r",
+     "WA_g",
+     "WA_u"
+    ],
+    [
+     "sum",
+     "WI_g",
+     "WI_g"
+    ],
+    [
+     "sum",
+     "WI_u",
+     "WI_u"
+    ],
+    [
+     "ratio",
+     "WI_r",
+     "WI_g",
+     "WI_u"
+    ],
+    [
+     "sum",
+     "WV_g",
+     "WV_g"
+    ],
+    [
+     "sum",
+     "WV_u",
+     "WV_u"
+    ],
+    [
+     "ratio",
+     "WV_r",
+     "WV_g",
+     "WV_u"
+    ],
+    [
+     "sum",
+     "WY_g",
+     "WY_g"
+    ],
+    [
+     "sum",
+     "WY_u",
+     "WY_u"
+    ],
+    [
+     "ratio",
+     "WY_r",
+     "WY_g",
+     "WY_u"
+    ],
+    [
+     "sum",
+     "US_g",
+     "US_g"
+    ],
+    [
+     "sum",
+     "US_u",
+     "US_u"
+    ],
+    [
+     "ratio",
+     "US_r",
+     "US_g",
+     "US_u"
+    ]
+   ],
+   "tables": [
+    "eia_state_generation_monthly",
+    "eia_retail_sales_monthly"
+   ],
+   "careful": "Made: EIA-923 net generation, all sources and sectors, by state, 2025. Used: EIA-861M retail sales, all sectors, 2025. Ratio = made over sold. Retail sales leave out losses on the wires and power used where it is made, so a state near 1.1 makes about what it uses; the ratio is not a flow measured at the border.",
+   "note": ""
+  },
+  {
+   "id": "q170",
+   "question": "On a December evening, how much more of the country's power comes from gas and coal than at noon?",
+   "status": "answered",
+   "sentence": "Gas and coal made 52% of the lower 48's power from noon to 1 pm Central in December 2025, and 58% from 7 to 8 pm (+6 points). Their share was lowest from 11:00 to 12:00 (51.5%) and highest from 18:00 to 19:00 (57.6%).",
+   "figures": {
+    "F00": 6999579.0,
+    "A00": 12413074.0,
+    "s00": 56.388763975788756,
+    "F01": 7477070.0,
+    "A01": 13157871.0,
+    "s01": 56.82583451380546,
+    "F02": 7409905.0,
+    "A02": 13043111.0,
+    "s02": 56.81087127143209,
+    "F03": 7446174.0,
+    "A03": 13066316.0,
+    "s03": 56.98755487009498,
+    "F04": 7622933.0,
+    "A04": 13306378.0,
+    "s04": 57.28781340797624,
+    "F05": 7968150.0,
+    "A05": 13839100.0,
+    "s05": 57.577082324717644,
+    "F06": 7334070.0,
+    "A06": 12802503.0,
+    "s06": 57.2862197337505,
+    "F07": 6580801.0,
+    "A07": 11613347.0,
+    "s07": 56.6658431888757,
+    "F08": 7271821.0,
+    "A08": 13245507.0,
+    "s08": 54.90028430017817,
+    "F09": 7624592.0,
+    "A09": 14315087.0,
+    "s09": 53.262631236540855,
+    "F10": 7173241.0,
+    "A10": 13727237.0,
+    "s10": 52.25553401605873,
+    "F11": 6716205.0,
+    "A11": 13032659.0,
+    "s11": 51.53365096102031,
+    "F12": 7007777.0,
+    "A12": 13495394.0,
+    "s12": 51.927176042433445,
+    "F13": 6932881.0,
+    "A13": 13377418.0,
+    "s13": 51.82525506790623,
+    "F14": 6488452.0,
+    "A14": 12358840.0,
+    "s14": 52.50049357383055,
+    "F15": 7108714.0,
+    "A15": 13051792.0,
+    "s15": 54.465425130893905,
+    "F16": 8514618.0,
+    "A16": 14990916.0,
+    "s16": 56.798517182005426,
+    "F17": 6272643.0,
+    "A17": 10918975.0,
+    "s17": 57.44717796313299,
+    "F18": 6960779.0,
+    "A18": 12086996.0,
+    "s18": 57.588990680562816,
+    "F19": 8465018.0,
+    "A19": 14716533.0,
+    "s19": 57.52046354939713,
+    "F20": 8656543.0,
+    "A20": 15061083.0,
+    "s20": 57.47623195489992,
+    "F21": 8415314.0,
+    "A21": 14679506.0,
+    "s21": 57.32695637033017,
+    "F22": 8100364.0,
+    "A22": 14224265.0,
+    "s22": 56.94750484471429,
+    "F23": 7486222.0,
+    "A23": 13286993.0,
+    "s23": 56.34248471418627,
+    "gap_19_12": 5.593287506963684,
+    "days12": 27,
+    "lowest_hour": 11,
+    "highest_hour": 18
+   },
+   "spec": [
+    [
+     "sum",
+     "F00",
+     "f00"
+    ],
+    [
+     "sum",
+     "A00",
+     "a00"
+    ],
+    [
+     "share",
+     "s00",
+     "F00",
+     "A00"
+    ],
+    [
+     "sum",
+     "F01",
+     "f01"
+    ],
+    [
+     "sum",
+     "A01",
+     "a01"
+    ],
+    [
+     "share",
+     "s01",
+     "F01",
+     "A01"
+    ],
+    [
+     "sum",
+     "F02",
+     "f02"
+    ],
+    [
+     "sum",
+     "A02",
+     "a02"
+    ],
+    [
+     "share",
+     "s02",
+     "F02",
+     "A02"
+    ],
+    [
+     "sum",
+     "F03",
+     "f03"
+    ],
+    [
+     "sum",
+     "A03",
+     "a03"
+    ],
+    [
+     "share",
+     "s03",
+     "F03",
+     "A03"
+    ],
+    [
+     "sum",
+     "F04",
+     "f04"
+    ],
+    [
+     "sum",
+     "A04",
+     "a04"
+    ],
+    [
+     "share",
+     "s04",
+     "F04",
+     "A04"
+    ],
+    [
+     "sum",
+     "F05",
+     "f05"
+    ],
+    [
+     "sum",
+     "A05",
+     "a05"
+    ],
+    [
+     "share",
+     "s05",
+     "F05",
+     "A05"
+    ],
+    [
+     "sum",
+     "F06",
+     "f06"
+    ],
+    [
+     "sum",
+     "A06",
+     "a06"
+    ],
+    [
+     "share",
+     "s06",
+     "F06",
+     "A06"
+    ],
+    [
+     "sum",
+     "F07",
+     "f07"
+    ],
+    [
+     "sum",
+     "A07",
+     "a07"
+    ],
+    [
+     "share",
+     "s07",
+     "F07",
+     "A07"
+    ],
+    [
+     "sum",
+     "F08",
+     "f08"
+    ],
+    [
+     "sum",
+     "A08",
+     "a08"
+    ],
+    [
+     "share",
+     "s08",
+     "F08",
+     "A08"
+    ],
+    [
+     "sum",
+     "F09",
+     "f09"
+    ],
+    [
+     "sum",
+     "A09",
+     "a09"
+    ],
+    [
+     "share",
+     "s09",
+     "F09",
+     "A09"
+    ],
+    [
+     "sum",
+     "F10",
+     "f10"
+    ],
+    [
+     "sum",
+     "A10",
+     "a10"
+    ],
+    [
+     "share",
+     "s10",
+     "F10",
+     "A10"
+    ],
+    [
+     "sum",
+     "F11",
+     "f11"
+    ],
+    [
+     "sum",
+     "A11",
+     "a11"
+    ],
+    [
+     "share",
+     "s11",
+     "F11",
+     "A11"
+    ],
+    [
+     "sum",
+     "F12",
+     "f12"
+    ],
+    [
+     "sum",
+     "A12",
+     "a12"
+    ],
+    [
+     "share",
+     "s12",
+     "F12",
+     "A12"
+    ],
+    [
+     "sum",
+     "F13",
+     "f13"
+    ],
+    [
+     "sum",
+     "A13",
+     "a13"
+    ],
+    [
+     "share",
+     "s13",
+     "F13",
+     "A13"
+    ],
+    [
+     "sum",
+     "F14",
+     "f14"
+    ],
+    [
+     "sum",
+     "A14",
+     "a14"
+    ],
+    [
+     "share",
+     "s14",
+     "F14",
+     "A14"
+    ],
+    [
+     "sum",
+     "F15",
+     "f15"
+    ],
+    [
+     "sum",
+     "A15",
+     "a15"
+    ],
+    [
+     "share",
+     "s15",
+     "F15",
+     "A15"
+    ],
+    [
+     "sum",
+     "F16",
+     "f16"
+    ],
+    [
+     "sum",
+     "A16",
+     "a16"
+    ],
+    [
+     "share",
+     "s16",
+     "F16",
+     "A16"
+    ],
+    [
+     "sum",
+     "F17",
+     "f17"
+    ],
+    [
+     "sum",
+     "A17",
+     "a17"
+    ],
+    [
+     "share",
+     "s17",
+     "F17",
+     "A17"
+    ],
+    [
+     "sum",
+     "F18",
+     "f18"
+    ],
+    [
+     "sum",
+     "A18",
+     "a18"
+    ],
+    [
+     "share",
+     "s18",
+     "F18",
+     "A18"
+    ],
+    [
+     "sum",
+     "F19",
+     "f19"
+    ],
+    [
+     "sum",
+     "A19",
+     "a19"
+    ],
+    [
+     "share",
+     "s19",
+     "F19",
+     "A19"
+    ],
+    [
+     "sum",
+     "F20",
+     "f20"
+    ],
+    [
+     "sum",
+     "A20",
+     "a20"
+    ],
+    [
+     "share",
+     "s20",
+     "F20",
+     "A20"
+    ],
+    [
+     "sum",
+     "F21",
+     "f21"
+    ],
+    [
+     "sum",
+     "A21",
+     "a21"
+    ],
+    [
+     "share",
+     "s21",
+     "F21",
+     "A21"
+    ],
+    [
+     "sum",
+     "F22",
+     "f22"
+    ],
+    [
+     "sum",
+     "A22",
+     "a22"
+    ],
+    [
+     "share",
+     "s22",
+     "F22",
+     "A22"
+    ],
+    [
+     "sum",
+     "F23",
+     "f23"
+    ],
+    [
+     "sum",
+     "A23",
+     "a23"
+    ],
+    [
+     "share",
+     "s23",
+     "F23",
+     "A23"
+    ],
+    [
+     "diff",
+     "gap_19_12",
+     "s19",
+     "s12"
+    ],
+    [
+     "count",
+     "days12",
+     "f12"
+    ]
+   ],
+   "tables": [
+    "eia930_region_fuel_hourly"
+   ],
+   "careful": "EIA-930 hourly net generation by source, EIA's 13 regions of the lower 48 summed, December 2025 (Central time days), each hour named by its start in Central time; 649 of the month's 744 hours have all 13 regions and are used. Share = gas and coal over all sources (storage counted as a source, by its sign).",
+   "note": ""
+  },
+  {
+   "id": "q171",
+   "question": "How many of the country's nuclear reactors are older than 50 years?",
+   "status": "answered",
+   "sentence": "33 of the 94 nuclear generating units running (35%) first ran in 1976 or before, 30% of the nuclear capacity. The average first ran in 1982; the oldest in 1969 (Nine Mile Point Nuclear Station; NY), the newest in 2024 (Vogtle; GA).",
+   "figures": {
+    "n": 94,
+    "n_old": 33,
+    "old_share": 35.1063829787234,
+    "mean_year": 1981.7021276595744,
+    "oldest": 1969.0,
+    "oldest_at": "Nine Mile Point Nuclear Station; NY",
+    "newest": 2024.0,
+    "newest_at": "Vogtle; GA",
+    "mw": 101905.8,
+    "mw_old": 30269.0,
+    "mw_old_share": 29.702921717900253
+   },
+   "spec": [
+    [
+     "count",
+     "n",
+     "yr"
+    ],
+    [
+     "count",
+     "n_old",
+     "old"
+    ],
+    [
+     "share",
+     "old_share",
+     "n_old",
+     "n"
+    ],
+    [
+     "mean",
+     "mean_year",
+     "yr"
+    ],
+    [
+     "min",
+     "oldest",
+     "yr"
+    ],
+    [
+     "argmin",
+     "oldest_at",
+     "yr"
+    ],
+    [
+     "max",
+     "newest",
+     "yr"
+    ],
+    [
+     "argmax",
+     "newest_at",
+     "yr"
+    ],
+    [
+     "sum",
+     "mw",
+     "mw"
+    ],
+    [
+     "sum",
+     "mw_old",
+     "mw_old"
+    ],
+    [
+     "share",
+     "mw_old_share",
+     "mw_old",
+     "mw"
+    ]
+   ],
+   "tables": [
+    "eia860m_operating_generators"
+   ],
+   "careful": "EIA-860M of 2026-10, generators whose technology is Nuclear and whose EIA status is OP (operating); the table's standby and out-of-service units are left out (its statuses: {'OP': 26440, 'SB': 1583, 'OS': 538, 'OA': 219}). Age = 2026 less the first operating year (50 years or more: first operating in 1976 or before). EIA counts each reactor's generator; a reactor's licence and upgrades are not in the table.",
+   "note": ""
+  },
+  {
+   "id": "q172",
+   "question": "What share of the country's power plant capacity is more than 50 years old?",
+   "status": "answered",
+   "sentence": "20%: 277 GW of the 1,401 GW running first ran in 1976 or before. Most of it: Conventional Steam Coal 71 GW (39% of its kind), Natural Gas Steam Turbine 66 GW (81% of its kind), Conventional Hydroelectric 60 GW (79% of its kind), Nuclear 30 GW (30% of its kind).",
+   "figures": {
+    "all": 1401482.3,
+    "old": 276887.5,
+    "old_share": 19.75676039576097,
+    "old_Natural Gas Fired Combined Cycle": 8399.400000000001,
+    "all_Natural Gas Fired Combined Cycle": 327242.4,
+    "sh_Natural Gas Fired Combined Cycle": 2.566721182829609,
+    "old_Conventional Steam Coal": 70609.7,
+    "all_Conventional Steam Coal": 179326.9,
+    "sh_Conventional Steam Coal": 39.374851179605514,
+    "old_Natural Gas Fired Combustion Turbine": 9451.5,
+    "all_Natural Gas Fired Combustion Turbine": 156674.40000000002,
+    "sh_Natural Gas Fired Combustion Turbine": 6.032574562276925,
+    "old_Nuclear": 30269.000000000004,
+    "all_Nuclear": 101905.8,
+    "sh_Nuclear": 29.70292171790026,
+    "old_Natural Gas Steam Turbine": 65542.5,
+    "all_Natural Gas Steam Turbine": 80555.6,
+    "sh_Natural Gas Steam Turbine": 81.36305855831252,
+    "old_Conventional Hydroelectric": 59659.2,
+    "all_Conventional Hydroelectric": 75308.20000000001,
+    "sh_Conventional Hydroelectric": 79.22005837345732,
+    "old_Petroleum Liquids": 18087.699999999997,
+    "all_Petroleum Liquids": 30715.1,
+    "sh_Petroleum Liquids": 58.88862481320262,
+    "old_Hydroelectric Pumped Storage": 10899.199999999999,
+    "all_Hydroelectric Pumped Storage": 21931.2,
+    "sh_Hydroelectric Pumped Storage": 49.69723498942146,
+    "old_Wood/Wood Waste Biomass": 1791.7,
+    "all_Wood/Wood Waste Biomass": 7447.4,
+    "sh_Wood/Wood Waste Biomass": 24.058060531192098,
+    "old_Natural Gas Internal Combustion Engine": 561.4,
+    "all_Natural Gas Internal Combustion Engine": 7378.700000000001,
+    "sh_Natural Gas Internal Combustion Engine": 7.6083863011099515,
+    "old_Geothermal": 356.4,
+    "all_Geothermal": 3864.8,
+    "sh_Geothermal": 9.221693231215069,
+    "old_Municipal Solid Waste": 78.4,
+    "all_Municipal Solid Waste": 2248.0,
+    "sh_Municipal Solid Waste": 3.4875444839857654,
+    "old_Other Gases": 579.5,
+    "all_Other Gases": 1686.6999999999998,
+    "sh_Other Gases": 34.35702851722298,
+    "old_Petroleum Coke": 420.2,
+    "all_Petroleum Coke": 1468.1999999999998,
+    "sh_Petroleum Coke": 28.620079008309496,
+    "old_Landfill Gas": 10.5,
+    "all_Landfill Gas": 1445.7000000000003,
+    "sh_Landfill Gas": 0.7262917617763021,
+    "old_All Other": 171.2,
+    "all_All Other": 1429.7000000000003,
+    "sh_All Other": 11.974540113310482,
+    "old_order": [
+     "Conventional Steam Coal",
+     "Natural Gas Steam Turbine",
+     "Conventional Hydroelectric",
+     "Nuclear",
+     "Petroleum Liquids",
+     "Hydroelectric Pumped Storage",
+     "Natural Gas Fired Combustion Turbine",
+     "Natural Gas Fired Combined Cycle",
+     "Wood/Wood Waste Biomass",
+     "Other Gases",
+     "Natural Gas Internal Combustion Engine",
+     "Petroleum Coke",
+     "Geothermal",
+     "All Other",
+     "Municipal Solid Waste",
+     "Landfill Gas"
+    ]
+   },
+   "spec": [
+    [
+     "sum",
+     "all",
+     "all"
+    ],
+    [
+     "sum",
+     "old",
+     "old"
+    ],
+    [
+     "share",
+     "old_share",
+     "old",
+     "all"
+    ],
+    [
+     "val",
+     "old_Natural Gas Fired Combined Cycle",
+     "old_Natural Gas Fired Combined Cycle"
+    ],
+    [
+     "val",
+     "all_Natural Gas Fired Combined Cycle",
+     "all_Natural Gas Fired Combined Cycle"
+    ],
+    [
+     "share",
+     "sh_Natural Gas Fired Combined Cycle",
+     "old_Natural Gas Fired Combined Cycle",
+     "all_Natural Gas Fired Combined Cycle"
+    ],
+    [
+     "val",
+     "old_Conventional Steam Coal",
+     "old_Conventional Steam Coal"
+    ],
+    [
+     "val",
+     "all_Conventional Steam Coal",
+     "all_Conventional Steam Coal"
+    ],
+    [
+     "share",
+     "sh_Conventional Steam Coal",
+     "old_Conventional Steam Coal",
+     "all_Conventional Steam Coal"
+    ],
+    [
+     "val",
+     "old_Natural Gas Fired Combustion Turbine",
+     "old_Natural Gas Fired Combustion Turbine"
+    ],
+    [
+     "val",
+     "all_Natural Gas Fired Combustion Turbine",
+     "all_Natural Gas Fired Combustion Turbine"
+    ],
+    [
+     "share",
+     "sh_Natural Gas Fired Combustion Turbine",
+     "old_Natural Gas Fired Combustion Turbine",
+     "all_Natural Gas Fired Combustion Turbine"
+    ],
+    [
+     "val",
+     "old_Nuclear",
+     "old_Nuclear"
+    ],
+    [
+     "val",
+     "all_Nuclear",
+     "all_Nuclear"
+    ],
+    [
+     "share",
+     "sh_Nuclear",
+     "old_Nuclear",
+     "all_Nuclear"
+    ],
+    [
+     "val",
+     "old_Natural Gas Steam Turbine",
+     "old_Natural Gas Steam Turbine"
+    ],
+    [
+     "val",
+     "all_Natural Gas Steam Turbine",
+     "all_Natural Gas Steam Turbine"
+    ],
+    [
+     "share",
+     "sh_Natural Gas Steam Turbine",
+     "old_Natural Gas Steam Turbine",
+     "all_Natural Gas Steam Turbine"
+    ],
+    [
+     "val",
+     "old_Conventional Hydroelectric",
+     "old_Conventional Hydroelectric"
+    ],
+    [
+     "val",
+     "all_Conventional Hydroelectric",
+     "all_Conventional Hydroelectric"
+    ],
+    [
+     "share",
+     "sh_Conventional Hydroelectric",
+     "old_Conventional Hydroelectric",
+     "all_Conventional Hydroelectric"
+    ],
+    [
+     "val",
+     "old_Petroleum Liquids",
+     "old_Petroleum Liquids"
+    ],
+    [
+     "val",
+     "all_Petroleum Liquids",
+     "all_Petroleum Liquids"
+    ],
+    [
+     "share",
+     "sh_Petroleum Liquids",
+     "old_Petroleum Liquids",
+     "all_Petroleum Liquids"
+    ],
+    [
+     "val",
+     "old_Hydroelectric Pumped Storage",
+     "old_Hydroelectric Pumped Storage"
+    ],
+    [
+     "val",
+     "all_Hydroelectric Pumped Storage",
+     "all_Hydroelectric Pumped Storage"
+    ],
+    [
+     "share",
+     "sh_Hydroelectric Pumped Storage",
+     "old_Hydroelectric Pumped Storage",
+     "all_Hydroelectric Pumped Storage"
+    ],
+    [
+     "val",
+     "old_Wood/Wood Waste Biomass",
+     "old_Wood/Wood Waste Biomass"
+    ],
+    [
+     "val",
+     "all_Wood/Wood Waste Biomass",
+     "all_Wood/Wood Waste Biomass"
+    ],
+    [
+     "share",
+     "sh_Wood/Wood Waste Biomass",
+     "old_Wood/Wood Waste Biomass",
+     "all_Wood/Wood Waste Biomass"
+    ],
+    [
+     "val",
+     "old_Natural Gas Internal Combustion Engine",
+     "old_Natural Gas Internal Combustion Engine"
+    ],
+    [
+     "val",
+     "all_Natural Gas Internal Combustion Engine",
+     "all_Natural Gas Internal Combustion Engine"
+    ],
+    [
+     "share",
+     "sh_Natural Gas Internal Combustion Engine",
+     "old_Natural Gas Internal Combustion Engine",
+     "all_Natural Gas Internal Combustion Engine"
+    ],
+    [
+     "val",
+     "old_Geothermal",
+     "old_Geothermal"
+    ],
+    [
+     "val",
+     "all_Geothermal",
+     "all_Geothermal"
+    ],
+    [
+     "share",
+     "sh_Geothermal",
+     "old_Geothermal",
+     "all_Geothermal"
+    ],
+    [
+     "val",
+     "old_Municipal Solid Waste",
+     "old_Municipal Solid Waste"
+    ],
+    [
+     "val",
+     "all_Municipal Solid Waste",
+     "all_Municipal Solid Waste"
+    ],
+    [
+     "share",
+     "sh_Municipal Solid Waste",
+     "old_Municipal Solid Waste",
+     "all_Municipal Solid Waste"
+    ],
+    [
+     "val",
+     "old_Other Gases",
+     "old_Other Gases"
+    ],
+    [
+     "val",
+     "all_Other Gases",
+     "all_Other Gases"
+    ],
+    [
+     "share",
+     "sh_Other Gases",
+     "old_Other Gases",
+     "all_Other Gases"
+    ],
+    [
+     "val",
+     "old_Petroleum Coke",
+     "old_Petroleum Coke"
+    ],
+    [
+     "val",
+     "all_Petroleum Coke",
+     "all_Petroleum Coke"
+    ],
+    [
+     "share",
+     "sh_Petroleum Coke",
+     "old_Petroleum Coke",
+     "all_Petroleum Coke"
+    ],
+    [
+     "val",
+     "old_Landfill Gas",
+     "old_Landfill Gas"
+    ],
+    [
+     "val",
+     "all_Landfill Gas",
+     "all_Landfill Gas"
+    ],
+    [
+     "share",
+     "sh_Landfill Gas",
+     "old_Landfill Gas",
+     "all_Landfill Gas"
+    ],
+    [
+     "val",
+     "old_All Other",
+     "old_All Other"
+    ],
+    [
+     "val",
+     "all_All Other",
+     "all_All Other"
+    ],
+    [
+     "share",
+     "sh_All Other",
+     "old_All Other",
+     "all_All Other"
+    ]
+   ],
+   "tables": [
+    "eia860m_operating_generators"
+   ],
+   "careful": "EIA-860M of 2026-10, generators with EIA status OP (operating), nameplate MW, by technology; old = first operating in 1976 or before. A unit rebuilt in place keeps its first year unless EIA records a new unit.",
+   "note": ""
+  },
+  {
+   "id": "q173",
+   "question": "What is the oldest power plant still running in the US, and what does it burn?",
+   "status": "answered",
+   "sentence": "The oldest generator still running first ran in 1891: Whiting; WI; Conventional Hydroelectric; 0.5 MW. Not counting water power, the oldest first ran in 1915: Wakefield; NE; Petroleum Liquids; 0.6 MW. 1438 generators still running first ran before 1940.",
+   "figures": {
+    "oldest": 1891.0,
+    "oldest_at": "Whiting; WI; Conventional Hydroelectric; 0.5 MW",
+    "oldest_nh": 1915.0,
+    "oldest_nh_at": "Wakefield; NE; Petroleum Liquids; 0.6 MW",
+    "n_pre1940": 1438
+   },
+   "spec": [
+    [
+     "min",
+     "oldest",
+     "first"
+    ],
+    [
+     "argmin",
+     "oldest_at",
+     "first"
+    ],
+    [
+     "min",
+     "oldest_nh",
+     "first_nh"
+    ],
+    [
+     "argmin",
+     "oldest_nh_at",
+     "first_nh"
+    ],
+    [
+     "count",
+     "n_pre1940",
+     "pre1940"
+    ]
+   ],
+   "tables": [
+    "eia860m_operating_generators"
+   ],
+   "careful": "EIA-860M of 2026-10, generators with EIA status OP (operating), the first operating year EIA records for each generator; the oldest, the oldest that is not water power, and the count first operating before 1940. A plant's oldest generator is not the plant's whole: many old plants have newer units too.",
+   "note": ""
+  },
+  {
+   "id": "q174",
+   "question": "Did the US produce more natural gas in 2026 than in any year before?",
+   "status": "answered",
+   "sentence": "Yes: January to August 2026 28,147 trillion Btu, +4.7% on 2025 and +52% on 2016; rank 1 of the 54 years held.",
+   "figures": {
+    "y1973": 14837.172,
+    "y1974": 14297.088,
+    "y1975": 13196.425,
+    "y1976": 13043.76,
+    "y1977": 13159.669,
+    "y1978": 13117.587,
+    "y1979": 13323.029,
+    "y1980": 13321.584,
+    "y1981": 13261.651,
+    "y1982": 12505.62,
+    "y1983": 11140.365,
+    "y1984": 12073.835,
+    "y1985": 11308.57,
+    "y1986": 11018.631,
+    "y1987": 11354.499,
+    "y1988": 11753.153,
+    "y1989": 11932.333,
+    "y1990": 12170.402,
+    "y1991": 12015.427,
+    "y1992": 12131.066,
+    "y1993": 12232.182,
+    "y1994": 12841.005000000001,
+    "y1995": 12657.849,
+    "y1996": 12907.235,
+    "y1997": 12941.256,
+    "y1998": 13240.275,
+    "y1999": 12888.397,
+    "y2000": 13045.373,
+    "y2001": 13458.913,
+    "y2002": 12995.572,
+    "y2003": 13119.837,
+    "y2004": 12837.822,
+    "y2005": 12689.822,
+    "y2006": 12560.279,
+    "y2007": 13030.608,
+    "y2008": 13938.389,
+    "y2009": 14197.568,
+    "y2010": 14309.823,
+    "y2011": 15307.002,
+    "y2012": 16319.324999999999,
+    "y2013": 16466.897,
+    "y2014": 17547.358,
+    "y2015": 18682.919,
+    "y2016": 18519.518,
+    "y2017": 18418.687,
+    "y2018": 20660.639,
+    "y2019": 23011.72,
+    "y2020": 23467.432,
+    "y2021": 23460.224,
+    "y2022": 24724.964,
+    "y2023": 25809.585,
+    "y2024": 25974.895,
+    "y2025": 26877.68,
+    "y2026": 28147.417999999998,
+    "pct25": 4.724135416449626,
+    "pct16": 51.98785411153788,
+    "rank_2026": 1,
+    "years": 54
+   },
+   "spec": [
+    [
+     "sum",
+     "y1973",
+     "y1973"
+    ],
+    [
+     "sum",
+     "y1974",
+     "y1974"
+    ],
+    [
+     "sum",
+     "y1975",
+     "y1975"
+    ],
+    [
+     "sum",
+     "y1976",
+     "y1976"
+    ],
+    [
+     "sum",
+     "y1977",
+     "y1977"
+    ],
+    [
+     "sum",
+     "y1978",
+     "y1978"
+    ],
+    [
+     "sum",
+     "y1979",
+     "y1979"
+    ],
+    [
+     "sum",
+     "y1980",
+     "y1980"
+    ],
+    [
+     "sum",
+     "y1981",
+     "y1981"
+    ],
+    [
+     "sum",
+     "y1982",
+     "y1982"
+    ],
+    [
+     "sum",
+     "y1983",
+     "y1983"
+    ],
+    [
+     "sum",
+     "y1984",
+     "y1984"
+    ],
+    [
+     "sum",
+     "y1985",
+     "y1985"
+    ],
+    [
+     "sum",
+     "y1986",
+     "y1986"
+    ],
+    [
+     "sum",
+     "y1987",
+     "y1987"
+    ],
+    [
+     "sum",
+     "y1988",
+     "y1988"
+    ],
+    [
+     "sum",
+     "y1989",
+     "y1989"
+    ],
+    [
+     "sum",
+     "y1990",
+     "y1990"
+    ],
+    [
+     "sum",
+     "y1991",
+     "y1991"
+    ],
+    [
+     "sum",
+     "y1992",
+     "y1992"
+    ],
+    [
+     "sum",
+     "y1993",
+     "y1993"
+    ],
+    [
+     "sum",
+     "y1994",
+     "y1994"
+    ],
+    [
+     "sum",
+     "y1995",
+     "y1995"
+    ],
+    [
+     "sum",
+     "y1996",
+     "y1996"
+    ],
+    [
+     "sum",
+     "y1997",
+     "y1997"
+    ],
+    [
+     "sum",
+     "y1998",
+     "y1998"
+    ],
+    [
+     "sum",
+     "y1999",
+     "y1999"
+    ],
+    [
+     "sum",
+     "y2000",
+     "y2000"
+    ],
+    [
+     "sum",
+     "y2001",
+     "y2001"
+    ],
+    [
+     "sum",
+     "y2002",
+     "y2002"
+    ],
+    [
+     "sum",
+     "y2003",
+     "y2003"
+    ],
+    [
+     "sum",
+     "y2004",
+     "y2004"
+    ],
+    [
+     "sum",
+     "y2005",
+     "y2005"
+    ],
+    [
+     "sum",
+     "y2006",
+     "y2006"
+    ],
+    [
+     "sum",
+     "y2007",
+     "y2007"
+    ],
+    [
+     "sum",
+     "y2008",
+     "y2008"
+    ],
+    [
+     "sum",
+     "y2009",
+     "y2009"
+    ],
+    [
+     "sum",
+     "y2010",
+     "y2010"
+    ],
+    [
+     "sum",
+     "y2011",
+     "y2011"
+    ],
+    [
+     "sum",
+     "y2012",
+     "y2012"
+    ],
+    [
+     "sum",
+     "y2013",
+     "y2013"
+    ],
+    [
+     "sum",
+     "y2014",
+     "y2014"
+    ],
+    [
+     "sum",
+     "y2015",
+     "y2015"
+    ],
+    [
+     "sum",
+     "y2016",
+     "y2016"
+    ],
+    [
+     "sum",
+     "y2017",
+     "y2017"
+    ],
+    [
+     "sum",
+     "y2018",
+     "y2018"
+    ],
+    [
+     "sum",
+     "y2019",
+     "y2019"
+    ],
+    [
+     "sum",
+     "y2020",
+     "y2020"
+    ],
+    [
+     "sum",
+     "y2021",
+     "y2021"
+    ],
+    [
+     "sum",
+     "y2022",
+     "y2022"
+    ],
+    [
+     "sum",
+     "y2023",
+     "y2023"
+    ],
+    [
+     "sum",
+     "y2024",
+     "y2024"
+    ],
+    [
+     "sum",
+     "y2025",
+     "y2025"
+    ],
+    [
+     "sum",
+     "y2026",
+     "y2026"
+    ],
+    [
+     "pct",
+     "pct25",
+     "y2026",
+     "y2025"
+    ],
+    [
+     "pct",
+     "pct16",
+     "y2026",
+     "y2016"
+    ]
+   ],
+   "tables": [
+    "eia_primary_energy_monthly"
+   ],
+   "careful": "EIA Monthly Energy Review, US natural gas (dry) production, trillion Btu, January to August of each year from 1973 (2026-08 is the latest month held). Energy content, not cubic feet.",
+   "note": ""
+  },
+  {
+   "id": "q175",
+   "question": "Did nuclear power make more electricity than coal this year?",
+   "status": "answered",
+   "sentence": "Yes: January to September 2026 nuclear 596 million MWh, coal 523 million (+14%; in 2025 +5%). Nuclear led in 7 of the 9 months (January, February, March, April, May, June, September).",
+   "figures": {
+    "NUC25": 589437167.0,
+    "COW25": 560330386.3199999,
+    "WND25": 335423644.5,
+    "SUN25": 241315773.67,
+    "DPV25": 74002943.62,
+    "ALL25": 3370880290.5299997,
+    "nuc_over_coal25": 5.19457473494529,
+    "NUC26": 595750466.0,
+    "COW26": 522893728.67,
+    "WND26": 367014437.03,
+    "SUN26": 288377155.65999997,
+    "DPV26": 83051073.52,
+    "ALL26": 3468022969.23,
+    "nuc_over_coal26": 13.933373711578811,
+    "NUC_2026-01": 73356381.0,
+    "COW_2026-01": 72396076.47,
+    "NUC_2026-02": 62422722.0,
+    "COW_2026-02": 55695753.63,
+    "NUC_2026-03": 62124180.0,
+    "COW_2026-03": 43696277.72,
+    "NUC_2026-04": 57373010.0,
+    "COW_2026-04": 39660558.15,
+    "NUC_2026-05": 65135591.0,
+    "COW_2026-05": 45048751.59,
+    "NUC_2026-06": 68786110.0,
+    "COW_2026-06": 55534434.6,
+    "NUC_2026-07": 71171673.0,
+    "COW_2026-07": 75639316.79,
+    "NUC_2026-08": 70661112.0,
+    "COW_2026-08": 70937356.58,
+    "NUC_2026-09": 64719687.0,
+    "COW_2026-09": 64285203.14,
+    "months_nuclear_led": [
+     "January",
+     "February",
+     "March",
+     "April",
+     "May",
+     "June",
+     "September"
+    ]
+   },
+   "spec": [
+    [
+     "sum",
+     "NUC25",
+     "NUC25"
+    ],
+    [
+     "sum",
+     "COW25",
+     "COW25"
+    ],
+    [
+     "sum",
+     "WND25",
+     "WND25"
+    ],
+    [
+     "sum",
+     "SUN25",
+     "SUN25"
+    ],
+    [
+     "sum",
+     "DPV25",
+     "DPV25"
+    ],
+    [
+     "sum",
+     "ALL25",
+     "ALL25"
+    ],
+    [
+     "pct",
+     "nuc_over_coal25",
+     "NUC25",
+     "COW25"
+    ],
+    [
+     "sum",
+     "NUC26",
+     "NUC26"
+    ],
+    [
+     "sum",
+     "COW26",
+     "COW26"
+    ],
+    [
+     "sum",
+     "WND26",
+     "WND26"
+    ],
+    [
+     "sum",
+     "SUN26",
+     "SUN26"
+    ],
+    [
+     "sum",
+     "DPV26",
+     "DPV26"
+    ],
+    [
+     "sum",
+     "ALL26",
+     "ALL26"
+    ],
+    [
+     "pct",
+     "nuc_over_coal26",
+     "NUC26",
+     "COW26"
+    ],
+    [
+     "val",
+     "NUC_2026-01",
+     "NUC_2026-01"
+    ],
+    [
+     "val",
+     "COW_2026-01",
+     "COW_2026-01"
+    ],
+    [
+     "val",
+     "NUC_2026-02",
+     "NUC_2026-02"
+    ],
+    [
+     "val",
+     "COW_2026-02",
+     "COW_2026-02"
+    ],
+    [
+     "val",
+     "NUC_2026-03",
+     "NUC_2026-03"
+    ],
+    [
+     "val",
+     "COW_2026-03",
+     "COW_2026-03"
+    ],
+    [
+     "val",
+     "NUC_2026-04",
+     "NUC_2026-04"
+    ],
+    [
+     "val",
+     "COW_2026-04",
+     "COW_2026-04"
+    ],
+    [
+     "val",
+     "NUC_2026-05",
+     "NUC_2026-05"
+    ],
+    [
+     "val",
+     "COW_2026-05",
+     "COW_2026-05"
+    ],
+    [
+     "val",
+     "NUC_2026-06",
+     "NUC_2026-06"
+    ],
+    [
+     "val",
+     "COW_2026-06",
+     "COW_2026-06"
+    ],
+    [
+     "val",
+     "NUC_2026-07",
+     "NUC_2026-07"
+    ],
+    [
+     "val",
+     "COW_2026-07",
+     "COW_2026-07"
+    ],
+    [
+     "val",
+     "NUC_2026-08",
+     "NUC_2026-08"
+    ],
+    [
+     "val",
+     "COW_2026-08",
+     "COW_2026-08"
+    ],
+    [
+     "val",
+     "NUC_2026-09",
+     "NUC_2026-09"
+    ],
+    [
+     "val",
+     "COW_2026-09",
+     "COW_2026-09"
+    ]
+   ],
+   "tables": [
+    "eia_state_generation_monthly"
+   ],
+   "careful": "EIA-923 net generation, US, all sectors, MWh, January to September of 2025 and 2026; coal is EIA's 'all coal products' (COW).",
+   "note": ""
+  },
+  {
+   "id": "q176",
+   "question": "Did wind and sun together make more electricity than nuclear this year?",
+   "status": "answered",
+   "sentence": "Yes: January to September 2026 wind and utility solar made 655 million MWh against nuclear's 596 (+10%; 2025 -2%). With rooftop solar: 738 million (+24%). Of the years from 2001, January to September, wind and utility solar made more than nuclear in: 2026.",
+   "figures": {
+    "NUC25": 589437167.0,
+    "WND25": 335423644.5,
+    "SUN25": 241315773.67,
+    "DPV25": 74002943.62,
+    "NUC26": 595750466.0,
+    "WND26": 367014437.03,
+    "SUN26": 288377155.65999997,
+    "DPV26": 83051073.52,
+    "WS25": 576739418.17,
+    "WS26": 655391592.69,
+    "WSD25": 650742361.79,
+    "WSD26": 738442666.21,
+    "ws_over_nuc25": -2.1542158419745605,
+    "wsd_over_nuc25": 10.400632708999158,
+    "ws_over_nuc26": 10.011091907396018,
+    "wsd_over_nuc26": 23.951672445691386,
+    "ws_2001": 5548014.0,
+    "n_2001": 578592752.0,
+    "r_2001": 0.00958880660157319,
+    "ws_2002": 8700176.0,
+    "n_2002": 589145239.0,
+    "r_2002": 0.014767455330314568,
+    "ws_2003": 8704274.37,
+    "n_2003": 575504769.0,
+    "r_2003": 0.015124591209078234,
+    "ws_2004": 11529190.96,
+    "n_2004": 598440545.0,
+    "r_2004": 0.01926539078330664,
+    "ws_2005": 13423934.41,
+    "n_2005": 586102992.0,
+    "r_2005": 0.022903712475844176,
+    "ws_2006": 19591851.69,
+    "n_2006": 597827328.0,
+    "r_2006": 0.032771756613307584,
+    "ws_2007": 25020975.86,
+    "n_2007": 607853207.0,
+    "r_2007": 0.041162859012439164,
+    "ws_2008": 39753691.2,
+    "n_2008": 607048609.0,
+    "r_2008": 0.06548683352637416,
+    "ws_2009": 54052731.41,
+    "n_2009": 611054232.0,
+    "r_2009": 0.08845815736040921,
+    "ws_2010": 68917071.15,
+    "n_2010": 607878957.56,
+    "r_2010": 0.11337301660618451,
+    "ws_2011": 87987654.07,
+    "n_2011": 590556145.0,
+    "r_2011": 0.14899117520824373,
+    "ws_2012": 105212999.41,
+    "n_2012": 584291605.0,
+    "r_2012": 0.18006933269219227,
+    "ws_2013": 130808122.33,
+    "n_2013": 589563906.0,
+    "r_2013": 0.22187267741251446,
+    "ws_2014": 147131896.24,
+    "n_2014": 596272261.0,
+    "r_2014": 0.246752877608707,
+    "ws_2015": 154242188.29,
+    "n_2015": 606709351.0,
+    "r_2015": 0.25422747817513036,
+    "ws_2016": 191778234.55,
+    "n_2016": 608119400.0,
+    "r_2016": 0.3153627964343845,
+    "ws_2017": 227511883.03,
+    "n_2017": 598637425.0,
+    "r_2017": 0.38004954840569816,
+    "ws_2018": 257154757.01,
+    "n_2018": 612075914.0,
+    "r_2018": 0.42013539681615375,
+    "ws_2019": 274456053.08,
+    "n_2019": 610177640.0,
+    "r_2019": 0.4497969690924761,
+    "ws_2020": 315230924.39,
+    "n_2020": 598885443.0,
+    "r_2020": 0.5263626425964072,
+    "ws_2021": 362485788.68,
+    "n_2021": 587774328.0,
+    "r_2021": 0.6167091201710327,
+    "ws_2022": 438345083.45,
+    "n_2022": 581456359.49,
+    "r_2022": 0.7538744332153765,
+    "ws_2023": 442488749.3,
+    "n_2023": 582325547.0,
+    "r_2023": 0.7598649098937781,
+    "ws_2024": 506216219.48,
+    "n_2024": 589987812.0,
+    "r_2024": 0.8580113168168295,
+    "ws_2025": 576739418.17,
+    "n_2025": 589437167.0,
+    "r_2025": 0.9784578415802544,
+    "ws_2026": 655391592.69,
+    "n_2026": 595750466.0,
+    "r_2026": 1.1001109190739602,
+    "first_year": "2001",
+    "years_above": "2026"
+   },
+   "spec": [
+    [
+     "sum",
+     "NUC25",
+     "NUC25"
+    ],
+    [
+     "sum",
+     "WND25",
+     "WND25"
+    ],
+    [
+     "sum",
+     "SUN25",
+     "SUN25"
+    ],
+    [
+     "sum",
+     "DPV25",
+     "DPV25"
+    ],
+    [
+     "sum",
+     "NUC26",
+     "NUC26"
+    ],
+    [
+     "sum",
+     "WND26",
+     "WND26"
+    ],
+    [
+     "sum",
+     "SUN26",
+     "SUN26"
+    ],
+    [
+     "sum",
+     "DPV26",
+     "DPV26"
+    ],
+    [
+     "sum",
+     "WS25",
+     "WS25"
+    ],
+    [
+     "sum",
+     "WS26",
+     "WS26"
+    ],
+    [
+     "sum",
+     "WSD25",
+     "WSD25"
+    ],
+    [
+     "sum",
+     "WSD26",
+     "WSD26"
+    ],
+    [
+     "pct",
+     "ws_over_nuc25",
+     "WS25",
+     "NUC25"
+    ],
+    [
+     "pct",
+     "wsd_over_nuc25",
+     "WSD25",
+     "NUC25"
+    ],
+    [
+     "pct",
+     "ws_over_nuc26",
+     "WS26",
+     "NUC26"
+    ],
+    [
+     "pct",
+     "wsd_over_nuc26",
+     "WSD26",
+     "NUC26"
+    ],
+    [
+     "sum",
+     "ws_2001",
+     "ws_2001"
+    ],
+    [
+     "sum",
+     "n_2001",
+     "n_2001"
+    ],
+    [
+     "ratio",
+     "r_2001",
+     "ws_2001",
+     "n_2001"
+    ],
+    [
+     "sum",
+     "ws_2002",
+     "ws_2002"
+    ],
+    [
+     "sum",
+     "n_2002",
+     "n_2002"
+    ],
+    [
+     "ratio",
+     "r_2002",
+     "ws_2002",
+     "n_2002"
+    ],
+    [
+     "sum",
+     "ws_2003",
+     "ws_2003"
+    ],
+    [
+     "sum",
+     "n_2003",
+     "n_2003"
+    ],
+    [
+     "ratio",
+     "r_2003",
+     "ws_2003",
+     "n_2003"
+    ],
+    [
+     "sum",
+     "ws_2004",
+     "ws_2004"
+    ],
+    [
+     "sum",
+     "n_2004",
+     "n_2004"
+    ],
+    [
+     "ratio",
+     "r_2004",
+     "ws_2004",
+     "n_2004"
+    ],
+    [
+     "sum",
+     "ws_2005",
+     "ws_2005"
+    ],
+    [
+     "sum",
+     "n_2005",
+     "n_2005"
+    ],
+    [
+     "ratio",
+     "r_2005",
+     "ws_2005",
+     "n_2005"
+    ],
+    [
+     "sum",
+     "ws_2006",
+     "ws_2006"
+    ],
+    [
+     "sum",
+     "n_2006",
+     "n_2006"
+    ],
+    [
+     "ratio",
+     "r_2006",
+     "ws_2006",
+     "n_2006"
+    ],
+    [
+     "sum",
+     "ws_2007",
+     "ws_2007"
+    ],
+    [
+     "sum",
+     "n_2007",
+     "n_2007"
+    ],
+    [
+     "ratio",
+     "r_2007",
+     "ws_2007",
+     "n_2007"
+    ],
+    [
+     "sum",
+     "ws_2008",
+     "ws_2008"
+    ],
+    [
+     "sum",
+     "n_2008",
+     "n_2008"
+    ],
+    [
+     "ratio",
+     "r_2008",
+     "ws_2008",
+     "n_2008"
+    ],
+    [
+     "sum",
+     "ws_2009",
+     "ws_2009"
+    ],
+    [
+     "sum",
+     "n_2009",
+     "n_2009"
+    ],
+    [
+     "ratio",
+     "r_2009",
+     "ws_2009",
+     "n_2009"
+    ],
+    [
+     "sum",
+     "ws_2010",
+     "ws_2010"
+    ],
+    [
+     "sum",
+     "n_2010",
+     "n_2010"
+    ],
+    [
+     "ratio",
+     "r_2010",
+     "ws_2010",
+     "n_2010"
+    ],
+    [
+     "sum",
+     "ws_2011",
+     "ws_2011"
+    ],
+    [
+     "sum",
+     "n_2011",
+     "n_2011"
+    ],
+    [
+     "ratio",
+     "r_2011",
+     "ws_2011",
+     "n_2011"
+    ],
+    [
+     "sum",
+     "ws_2012",
+     "ws_2012"
+    ],
+    [
+     "sum",
+     "n_2012",
+     "n_2012"
+    ],
+    [
+     "ratio",
+     "r_2012",
+     "ws_2012",
+     "n_2012"
+    ],
+    [
+     "sum",
+     "ws_2013",
+     "ws_2013"
+    ],
+    [
+     "sum",
+     "n_2013",
+     "n_2013"
+    ],
+    [
+     "ratio",
+     "r_2013",
+     "ws_2013",
+     "n_2013"
+    ],
+    [
+     "sum",
+     "ws_2014",
+     "ws_2014"
+    ],
+    [
+     "sum",
+     "n_2014",
+     "n_2014"
+    ],
+    [
+     "ratio",
+     "r_2014",
+     "ws_2014",
+     "n_2014"
+    ],
+    [
+     "sum",
+     "ws_2015",
+     "ws_2015"
+    ],
+    [
+     "sum",
+     "n_2015",
+     "n_2015"
+    ],
+    [
+     "ratio",
+     "r_2015",
+     "ws_2015",
+     "n_2015"
+    ],
+    [
+     "sum",
+     "ws_2016",
+     "ws_2016"
+    ],
+    [
+     "sum",
+     "n_2016",
+     "n_2016"
+    ],
+    [
+     "ratio",
+     "r_2016",
+     "ws_2016",
+     "n_2016"
+    ],
+    [
+     "sum",
+     "ws_2017",
+     "ws_2017"
+    ],
+    [
+     "sum",
+     "n_2017",
+     "n_2017"
+    ],
+    [
+     "ratio",
+     "r_2017",
+     "ws_2017",
+     "n_2017"
+    ],
+    [
+     "sum",
+     "ws_2018",
+     "ws_2018"
+    ],
+    [
+     "sum",
+     "n_2018",
+     "n_2018"
+    ],
+    [
+     "ratio",
+     "r_2018",
+     "ws_2018",
+     "n_2018"
+    ],
+    [
+     "sum",
+     "ws_2019",
+     "ws_2019"
+    ],
+    [
+     "sum",
+     "n_2019",
+     "n_2019"
+    ],
+    [
+     "ratio",
+     "r_2019",
+     "ws_2019",
+     "n_2019"
+    ],
+    [
+     "sum",
+     "ws_2020",
+     "ws_2020"
+    ],
+    [
+     "sum",
+     "n_2020",
+     "n_2020"
+    ],
+    [
+     "ratio",
+     "r_2020",
+     "ws_2020",
+     "n_2020"
+    ],
+    [
+     "sum",
+     "ws_2021",
+     "ws_2021"
+    ],
+    [
+     "sum",
+     "n_2021",
+     "n_2021"
+    ],
+    [
+     "ratio",
+     "r_2021",
+     "ws_2021",
+     "n_2021"
+    ],
+    [
+     "sum",
+     "ws_2022",
+     "ws_2022"
+    ],
+    [
+     "sum",
+     "n_2022",
+     "n_2022"
+    ],
+    [
+     "ratio",
+     "r_2022",
+     "ws_2022",
+     "n_2022"
+    ],
+    [
+     "sum",
+     "ws_2023",
+     "ws_2023"
+    ],
+    [
+     "sum",
+     "n_2023",
+     "n_2023"
+    ],
+    [
+     "ratio",
+     "r_2023",
+     "ws_2023",
+     "n_2023"
+    ],
+    [
+     "sum",
+     "ws_2024",
+     "ws_2024"
+    ],
+    [
+     "sum",
+     "n_2024",
+     "n_2024"
+    ],
+    [
+     "ratio",
+     "r_2024",
+     "ws_2024",
+     "n_2024"
+    ],
+    [
+     "sum",
+     "ws_2025",
+     "ws_2025"
+    ],
+    [
+     "sum",
+     "n_2025",
+     "n_2025"
+    ],
+    [
+     "ratio",
+     "r_2025",
+     "ws_2025",
+     "n_2025"
+    ],
+    [
+     "sum",
+     "ws_2026",
+     "ws_2026"
+    ],
+    [
+     "sum",
+     "n_2026",
+     "n_2026"
+    ],
+    [
+     "ratio",
+     "r_2026",
+     "ws_2026",
+     "n_2026"
+    ]
+   ],
+   "tables": [
+    "eia_state_generation_monthly"
+   ],
+   "careful": "EIA-923 net generation, US, MWh, January to September of 2025 and 2026: wind, utility-scale solar (SUN) and small-scale solar on roofs (DPV, EIA's estimate) against nuclear.",
+   "note": ""
+  },
+  {
+   "id": "q177",
+   "question": "If you could run a dishwasher at any hour in Texas, when is power cheapest in December?",
+   "status": "answered",
+   "sentence": "In December 2025 the cheapest hour was 14:00 to 15:00 Central ($18 a MWh on average), the dearest 17:00 to 18:00 ($51); 3 am cost $32, noon $20. In 1 to 14 December 2026: cheapest 12:00, dearest 17:00.",
+   "figures": {
+    "m25_00": 32.31903225806452,
+    "m25_01": 31.90838709677419,
+    "m25_02": 31.426451612903225,
+    "m25_03": 31.727096774193548,
+    "m25_04": 33.836774193548386,
+    "m25_05": 40.402580645161294,
+    "m25_06": 45.91935483870968,
+    "m25_07": 46.61258064516129,
+    "m25_08": 33.99677419354839,
+    "m25_09": 26.556451612903224,
+    "m25_10": 24.04741935483871,
+    "m25_11": 21.909032258064514,
+    "m25_12": 20.208709677419357,
+    "m25_13": 19.111612903225808,
+    "m25_14": 18.446129032258067,
+    "m25_15": 20.365483870967743,
+    "m25_16": 34.75741935483871,
+    "m25_17": 50.51516129032258,
+    "m25_18": 48.11666666666667,
+    "m25_19": 44.31666666666667,
+    "m25_20": 41.061,
+    "m25_21": 37.747,
+    "m25_22": 35.516,
+    "m25_23": 31.545666666666666,
+    "n25_00": 31,
+    "m26_00": 23.146428571428572,
+    "m26_01": 23.037857142857142,
+    "m26_02": 22.54642857142857,
+    "m26_03": 22.632857142857144,
+    "m26_04": 23.49785714285714,
+    "m26_05": 26.860714285714288,
+    "m26_06": 30.599285714285713,
+    "m26_07": 30.118571428571432,
+    "m26_08": 21.62,
+    "m26_09": 17.53142857142857,
+    "m26_10": 16.362142857142857,
+    "m26_11": 15.278571428571428,
+    "m26_12": 14.868571428571428,
+    "m26_13": 14.882142857142856,
+    "m26_14": 15.00357142857143,
+    "m26_15": 16.24142857142857,
+    "m26_16": 28.457857142857144,
+    "m26_17": 36.18214285714286,
+    "m26_18": 34.462666666666664,
+    "m26_19": 33.925333333333334,
+    "m26_20": 32.296,
+    "m26_21": 29.922666666666665,
+    "m26_22": 28.828666666666667,
+    "m26_23": 26.65266666666667,
+    "n26_00": 14,
+    "cheapest_hour_25": 14,
+    "dearest_hour_25": 17,
+    "cheapest_hour_26": 12,
+    "dearest_hour_26": 17
+   },
+   "spec": [
+    [
+     "mean",
+     "m25_00",
+     "d25_00"
+    ],
+    [
+     "mean",
+     "m25_01",
+     "d25_01"
+    ],
+    [
+     "mean",
+     "m25_02",
+     "d25_02"
+    ],
+    [
+     "mean",
+     "m25_03",
+     "d25_03"
+    ],
+    [
+     "mean",
+     "m25_04",
+     "d25_04"
+    ],
+    [
+     "mean",
+     "m25_05",
+     "d25_05"
+    ],
+    [
+     "mean",
+     "m25_06",
+     "d25_06"
+    ],
+    [
+     "mean",
+     "m25_07",
+     "d25_07"
+    ],
+    [
+     "mean",
+     "m25_08",
+     "d25_08"
+    ],
+    [
+     "mean",
+     "m25_09",
+     "d25_09"
+    ],
+    [
+     "mean",
+     "m25_10",
+     "d25_10"
+    ],
+    [
+     "mean",
+     "m25_11",
+     "d25_11"
+    ],
+    [
+     "mean",
+     "m25_12",
+     "d25_12"
+    ],
+    [
+     "mean",
+     "m25_13",
+     "d25_13"
+    ],
+    [
+     "mean",
+     "m25_14",
+     "d25_14"
+    ],
+    [
+     "mean",
+     "m25_15",
+     "d25_15"
+    ],
+    [
+     "mean",
+     "m25_16",
+     "d25_16"
+    ],
+    [
+     "mean",
+     "m25_17",
+     "d25_17"
+    ],
+    [
+     "mean",
+     "m25_18",
+     "d25_18"
+    ],
+    [
+     "mean",
+     "m25_19",
+     "d25_19"
+    ],
+    [
+     "mean",
+     "m25_20",
+     "d25_20"
+    ],
+    [
+     "mean",
+     "m25_21",
+     "d25_21"
+    ],
+    [
+     "mean",
+     "m25_22",
+     "d25_22"
+    ],
+    [
+     "mean",
+     "m25_23",
+     "d25_23"
+    ],
+    [
+     "count",
+     "n25_00",
+     "d25_00"
+    ],
+    [
+     "mean",
+     "m26_00",
+     "d26_00"
+    ],
+    [
+     "mean",
+     "m26_01",
+     "d26_01"
+    ],
+    [
+     "mean",
+     "m26_02",
+     "d26_02"
+    ],
+    [
+     "mean",
+     "m26_03",
+     "d26_03"
+    ],
+    [
+     "mean",
+     "m26_04",
+     "d26_04"
+    ],
+    [
+     "mean",
+     "m26_05",
+     "d26_05"
+    ],
+    [
+     "mean",
+     "m26_06",
+     "d26_06"
+    ],
+    [
+     "mean",
+     "m26_07",
+     "d26_07"
+    ],
+    [
+     "mean",
+     "m26_08",
+     "d26_08"
+    ],
+    [
+     "mean",
+     "m26_09",
+     "d26_09"
+    ],
+    [
+     "mean",
+     "m26_10",
+     "d26_10"
+    ],
+    [
+     "mean",
+     "m26_11",
+     "d26_11"
+    ],
+    [
+     "mean",
+     "m26_12",
+     "d26_12"
+    ],
+    [
+     "mean",
+     "m26_13",
+     "d26_13"
+    ],
+    [
+     "mean",
+     "m26_14",
+     "d26_14"
+    ],
+    [
+     "mean",
+     "m26_15",
+     "d26_15"
+    ],
+    [
+     "mean",
+     "m26_16",
+     "d26_16"
+    ],
+    [
+     "mean",
+     "m26_17",
+     "d26_17"
+    ],
+    [
+     "mean",
+     "m26_18",
+     "d26_18"
+    ],
+    [
+     "mean",
+     "m26_19",
+     "d26_19"
+    ],
+    [
+     "mean",
+     "m26_20",
+     "d26_20"
+    ],
+    [
+     "mean",
+     "m26_21",
+     "d26_21"
+    ],
+    [
+     "mean",
+     "m26_22",
+     "d26_22"
+    ],
+    [
+     "mean",
+     "m26_23",
+     "d26_23"
+    ],
+    [
+     "count",
+     "n26_00",
+     "d26_00"
+    ]
+   ],
+   "tables": [
+    "ercot_all_hub_prices_history"
+   ],
+   "careful": "ERCOT day-ahead settlement point prices at the hub average (HB_HUBAVG), USD/MWh, each hour named by its start in Central time; December 2025 (31 days) and 1 to 14 December 2026. Wholesale prices, not what a retail plan charges; a time-of-use plan follows them only in part.",
+   "note": ""
+  },
+  {
+   "id": "q178",
+   "question": "Does Texas's wind blow harder at night than in the day?",
+   "status": "answered",
+   "sentence": "Yes: in 2026 Texas's wind farms gave 16.0 GW on average from midnight to 6 am Central, against 10.5 GW from 10 am to 4 pm (+52%). Highest at 23:00 (17.3 GW), lowest at 13:00 (10.2 GW).",
+   "figures": {
+    "m00": 17249.152298850575,
+    "m01": 16882.96275071633,
+    "m02": 16435.749279538904,
+    "m03": 15776.324712643678,
+    "m04": 15175.169540229885,
+    "m05": 14584.08908045977,
+    "m06": 14056.813218390804,
+    "m07": 13391.781609195403,
+    "m08": 11929.698275862069,
+    "m09": 11082.80459770115,
+    "m10": 10897.379310344828,
+    "m11": 10534.76724137931,
+    "m12": 10186.92816091954,
+    "m13": 10154.752873563219,
+    "m14": 10413.55459770115,
+    "m15": 10879.540229885057,
+    "m16": 11510.330459770115,
+    "m17": 12276.28735632184,
+    "m18": 13300.03735632184,
+    "m19": 14483.80459770115,
+    "m20": 15473.669540229885,
+    "m21": 16462.313218390806,
+    "m22": 17107.545977011494,
+    "m23": 17318.91091954023,
+    "n00": 348,
+    "lowest_hour": 13,
+    "highest_hour": 23,
+    "night_0_6": 16017.24127707319,
+    "day_10_16": 10511.153735632184,
+    "night_over_day_pct": 52.383284270457374
+   },
+   "spec": [
+    [
+     "mean",
+     "m00",
+     "h00"
+    ],
+    [
+     "mean",
+     "m01",
+     "h01"
+    ],
+    [
+     "mean",
+     "m02",
+     "h02"
+    ],
+    [
+     "mean",
+     "m03",
+     "h03"
+    ],
+    [
+     "mean",
+     "m04",
+     "h04"
+    ],
+    [
+     "mean",
+     "m05",
+     "h05"
+    ],
+    [
+     "mean",
+     "m06",
+     "h06"
+    ],
+    [
+     "mean",
+     "m07",
+     "h07"
+    ],
+    [
+     "mean",
+     "m08",
+     "h08"
+    ],
+    [
+     "mean",
+     "m09",
+     "h09"
+    ],
+    [
+     "mean",
+     "m10",
+     "h10"
+    ],
+    [
+     "mean",
+     "m11",
+     "h11"
+    ],
+    [
+     "mean",
+     "m12",
+     "h12"
+    ],
+    [
+     "mean",
+     "m13",
+     "h13"
+    ],
+    [
+     "mean",
+     "m14",
+     "h14"
+    ],
+    [
+     "mean",
+     "m15",
+     "h15"
+    ],
+    [
+     "mean",
+     "m16",
+     "h16"
+    ],
+    [
+     "mean",
+     "m17",
+     "h17"
+    ],
+    [
+     "mean",
+     "m18",
+     "h18"
+    ],
+    [
+     "mean",
+     "m19",
+     "h19"
+    ],
+    [
+     "mean",
+     "m20",
+     "h20"
+    ],
+    [
+     "mean",
+     "m21",
+     "h21"
+    ],
+    [
+     "mean",
+     "m22",
+     "h22"
+    ],
+    [
+     "mean",
+     "m23",
+     "h23"
+    ],
+    [
+     "count",
+     "n00",
+     "h00"
+    ]
+   ],
+   "tables": [
+    "eia930_region_fuel_hourly"
+   ],
+   "careful": "EIA-930 hourly net generation from wind, EIA's Texas region (ERCOT), MW, 1 January to 14 December 2026 (Central time days), the mean of each hour of the day named by its start in Central time. Wind farms' output, which follows the wind where the farms stand.",
+   "note": ""
+  },
+  {
+   "id": "q179",
+   "question": "Which states still make electricity by burning oil, and how much?",
+   "status": "answered",
+   "sentence": "51 of the 51 held (states and DC) made some electricity from oil in 2025, but only 7 more than 1% of their own: HI 74.9%, AK 13.8%, MA 1.9%, MT 1.8%, MI 1.3%. Across the US, 0.43%. Hawaii alone made 36% of the country's oil-fired power.",
+   "figures": {
+    "AK_p": 1041274.6699999999,
+    "AK_a": 7537732.25,
+    "AK_sh": 13.814163669716445,
+    "AL_p": 10445.169999999998,
+    "AL_a": 142994795.07,
+    "AL_sh": 0.00730458055825514,
+    "AR_p": 44355.12,
+    "AR_a": 68607241.02,
+    "AR_sh": 0.06465078516576676,
+    "AZ_p": 40820.13,
+    "AZ_a": 116470875.97,
+    "AZ_sh": 0.035047499780558225,
+    "CA_p": 54307.22,
+    "CA_a": 205105814.24,
+    "CA_sh": 0.026477659934327172,
+    "CO_p": 13069.0,
+    "CO_a": 56644901.15,
+    "CO_sh": 0.023071802994928524,
+    "CT_p": 334111.77,
+    "CT_a": 43773266.27,
+    "CT_sh": 0.7632781340536688,
+    "DC_p": 772.23,
+    "DC_a": 198158.72,
+    "DC_sh": 0.389702759484922,
+    "DE_p": 71442.51000000001,
+    "DE_a": 5461634.0200000005,
+    "DE_sh": 1.3080794088066707,
+    "FL_p": 1223899.13,
+    "FL_a": 268262996.45,
+    "FL_sh": 0.456231066601135,
+    "GA_p": 260938.56,
+    "GA_a": 145688390.72,
+    "GA_sh": 0.17910731164674643,
+    "HI_p": 6978740.36,
+    "HI_a": 9323134.87,
+    "HI_sh": 74.85401055878967,
+    "IA_p": 69068.0,
+    "IA_a": 74504731.93,
+    "IA_sh": 0.09270283673376876,
+    "ID_p": 170.64,
+    "ID_a": 20285349.3,
+    "ID_sh": 0.0008411982336434305,
+    "IL_p": 34232.85,
+    "IL_a": 191820799.09,
+    "IL_sh": 0.01784626597449339,
+    "IN_p": 130045.61,
+    "IN_a": 106896527.33,
+    "IN_sh": 0.12165559840736127,
+    "KS_p": 74864.84,
+    "KS_a": 61984540.02,
+    "KS_sh": 0.12077985893876766,
+    "KY_p": 76839.39,
+    "KY_a": 74373406.58,
+    "KY_sh": 0.10331567899521646,
+    "LA_p": 450892.82,
+    "LA_a": 102391851.00999999,
+    "LA_sh": 0.44036006337649275,
+    "MA_p": 430143.0,
+    "MA_a": 22455567.38,
+    "MA_sh": 1.9155294218177088,
+    "MD_p": 360344.51,
+    "MD_a": 37605845.97,
+    "MD_sh": 0.9582140773736728,
+    "ME_p": 166848.33,
+    "ME_a": 14843055.42,
+    "ME_sh": 1.1240834537017446,
+    "MI_p": 1734445.11,
+    "MI_a": 128531694.39,
+    "MI_sh": 1.3494298960513378,
+    "MN_p": 22742.57,
+    "MN_a": 58830394.84,
+    "MN_sh": 0.03865785715335171,
+    "MO_p": 133564.87,
+    "MO_a": 71526875.37,
+    "MO_sh": 0.18673382460660393,
+    "MS_p": 10576.81,
+    "MS_a": 78429347.65,
+    "MS_sh": 0.013485780918643149,
+    "MT_p": 468033.39,
+    "MT_a": 26725203.009999998,
+    "MT_sh": 1.7512809531320377,
+    "NC_p": 250772.38,
+    "NC_a": 134695641.93,
+    "NC_sh": 0.18617705547617044,
+    "ND_p": 31552.45,
+    "ND_a": 42873330.01,
+    "ND_sh": 0.07359458664078705,
+    "NE_p": 76108.95,
+    "NE_a": 39808303.87,
+    "NE_sh": 0.1911886280022008,
+    "NH_p": 179899.02,
+    "NH_a": 19112245.580000002,
+    "NH_sh": 0.9412762055980236,
+    "NJ_p": 165083.79,
+    "NJ_a": 60963388.35,
+    "NJ_sh": 0.2707916906655993,
+    "NM_p": 423.38,
+    "NM_a": 39439512.81,
+    "NM_sh": 0.0010734919623364384,
+    "NV_p": 7317.88,
+    "NV_a": 45192785.01,
+    "NV_sh": 0.016192584719841325,
+    "NY_p": 1231205.53,
+    "NY_a": 130936043.14,
+    "NY_sh": 0.9403106283604166,
+    "OH_p": 1162109.74,
+    "OH_a": 145331001.56,
+    "OH_sh": 0.7996296230850802,
+    "OK_p": 34911.71,
+    "OK_a": 89894620.03,
+    "OK_sh": 0.038836261823398464,
+    "OR_p": 156.8,
+    "OR_a": 64282545.17,
+    "OR_sh": 0.00024392313587666867,
+    "PA_p": 294323.85,
+    "PA_a": 245720750.91,
+    "PA_sh": 0.11977981058172893,
+    "RI_p": 68930.32,
+    "RI_a": 9812010.14,
+    "RI_sh": 0.70250966944068,
+    "SC_p": 115989.15,
+    "SC_a": 103942989.53999999,
+    "SC_sh": 0.11158919953458173,
+    "SD_p": 7398.13,
+    "SD_a": 21865727.34,
+    "SD_sh": 0.03383436500859614,
+    "TN_p": 109459.78,
+    "TN_a": 75446353.13,
+    "TN_sh": 0.14508293039875922,
+    "TX_p": 244673.22999999998,
+    "TX_a": 600981979.53,
+    "TX_sh": 0.04071224068837264,
+    "UT_p": 31072.87,
+    "UT_a": 38144054.78,
+    "UT_sh": 0.0814618953837398,
+    "VA_p": 644514.9,
+    "VA_a": 106388642.5,
+    "VA_sh": 0.6058117528851823,
+    "VT_p": 3891.38,
+    "VT_a": 2033030.3699999999,
+    "VT_sh": 0.19140786372020602,
+    "WA_p": 13636.6,
+    "WA_a": 101670382.0,
+    "WA_sh": 0.013412559028252693,
+    "WI_p": 109587.46,
+    "WI_a": 66253086.199999996,
+    "WI_sh": 0.16540732860230142,
+    "WV_p": 141933.06,
+    "WV_a": 53389455.5,
+    "WV_sh": 0.26584474157073956,
+    "WY_p": 52701.83,
+    "WY_a": 45576516.81,
+    "WY_sh": 0.11563373791749838,
+    "US_p": 19244770.96,
+    "US_a": 4425028525.98,
+    "US_sh": 0.43490727454096834,
+    "order": [
+     "HI",
+     "AK",
+     "MA",
+     "MT",
+     "MI",
+     "DE",
+     "ME",
+     "MD",
+     "NH",
+     "NY",
+     "OH",
+     "CT",
+     "RI",
+     "VA",
+     "FL",
+     "LA",
+     "DC",
+     "NJ",
+     "WV",
+     "VT",
+     "NE",
+     "MO",
+     "NC",
+     "GA",
+     "WI",
+     "TN",
+     "IN",
+     "KS",
+     "PA",
+     "WY",
+     "SC",
+     "KY",
+     "IA",
+     "UT",
+     "ND",
+     "AR",
+     "TX",
+     "OK",
+     "MN",
+     "AZ",
+     "SD",
+     "CA",
+     "CO",
+     "IL",
+     "NV",
+     "MS",
+     "WA",
+     "AL",
+     "NM",
+     "ID",
+     "OR"
+    ],
+    "n_with": 51,
+    "n_over_1pct": 7
+   },
+   "spec": [
+    [
+     "sum",
+     "AK_p",
+     "AK_p"
+    ],
+    [
+     "sum",
+     "AK_a",
+     "AK_a"
+    ],
+    [
+     "share",
+     "AK_sh",
+     "AK_p",
+     "AK_a"
+    ],
+    [
+     "sum",
+     "AL_p",
+     "AL_p"
+    ],
+    [
+     "sum",
+     "AL_a",
+     "AL_a"
+    ],
+    [
+     "share",
+     "AL_sh",
+     "AL_p",
+     "AL_a"
+    ],
+    [
+     "sum",
+     "AR_p",
+     "AR_p"
+    ],
+    [
+     "sum",
+     "AR_a",
+     "AR_a"
+    ],
+    [
+     "share",
+     "AR_sh",
+     "AR_p",
+     "AR_a"
+    ],
+    [
+     "sum",
+     "AZ_p",
+     "AZ_p"
+    ],
+    [
+     "sum",
+     "AZ_a",
+     "AZ_a"
+    ],
+    [
+     "share",
+     "AZ_sh",
+     "AZ_p",
+     "AZ_a"
+    ],
+    [
+     "sum",
+     "CA_p",
+     "CA_p"
+    ],
+    [
+     "sum",
+     "CA_a",
+     "CA_a"
+    ],
+    [
+     "share",
+     "CA_sh",
+     "CA_p",
+     "CA_a"
+    ],
+    [
+     "sum",
+     "CO_p",
+     "CO_p"
+    ],
+    [
+     "sum",
+     "CO_a",
+     "CO_a"
+    ],
+    [
+     "share",
+     "CO_sh",
+     "CO_p",
+     "CO_a"
+    ],
+    [
+     "sum",
+     "CT_p",
+     "CT_p"
+    ],
+    [
+     "sum",
+     "CT_a",
+     "CT_a"
+    ],
+    [
+     "share",
+     "CT_sh",
+     "CT_p",
+     "CT_a"
+    ],
+    [
+     "sum",
+     "DC_p",
+     "DC_p"
+    ],
+    [
+     "sum",
+     "DC_a",
+     "DC_a"
+    ],
+    [
+     "share",
+     "DC_sh",
+     "DC_p",
+     "DC_a"
+    ],
+    [
+     "sum",
+     "DE_p",
+     "DE_p"
+    ],
+    [
+     "sum",
+     "DE_a",
+     "DE_a"
+    ],
+    [
+     "share",
+     "DE_sh",
+     "DE_p",
+     "DE_a"
+    ],
+    [
+     "sum",
+     "FL_p",
+     "FL_p"
+    ],
+    [
+     "sum",
+     "FL_a",
+     "FL_a"
+    ],
+    [
+     "share",
+     "FL_sh",
+     "FL_p",
+     "FL_a"
+    ],
+    [
+     "sum",
+     "GA_p",
+     "GA_p"
+    ],
+    [
+     "sum",
+     "GA_a",
+     "GA_a"
+    ],
+    [
+     "share",
+     "GA_sh",
+     "GA_p",
+     "GA_a"
+    ],
+    [
+     "sum",
+     "HI_p",
+     "HI_p"
+    ],
+    [
+     "sum",
+     "HI_a",
+     "HI_a"
+    ],
+    [
+     "share",
+     "HI_sh",
+     "HI_p",
+     "HI_a"
+    ],
+    [
+     "sum",
+     "IA_p",
+     "IA_p"
+    ],
+    [
+     "sum",
+     "IA_a",
+     "IA_a"
+    ],
+    [
+     "share",
+     "IA_sh",
+     "IA_p",
+     "IA_a"
+    ],
+    [
+     "sum",
+     "ID_p",
+     "ID_p"
+    ],
+    [
+     "sum",
+     "ID_a",
+     "ID_a"
+    ],
+    [
+     "share",
+     "ID_sh",
+     "ID_p",
+     "ID_a"
+    ],
+    [
+     "sum",
+     "IL_p",
+     "IL_p"
+    ],
+    [
+     "sum",
+     "IL_a",
+     "IL_a"
+    ],
+    [
+     "share",
+     "IL_sh",
+     "IL_p",
+     "IL_a"
+    ],
+    [
+     "sum",
+     "IN_p",
+     "IN_p"
+    ],
+    [
+     "sum",
+     "IN_a",
+     "IN_a"
+    ],
+    [
+     "share",
+     "IN_sh",
+     "IN_p",
+     "IN_a"
+    ],
+    [
+     "sum",
+     "KS_p",
+     "KS_p"
+    ],
+    [
+     "sum",
+     "KS_a",
+     "KS_a"
+    ],
+    [
+     "share",
+     "KS_sh",
+     "KS_p",
+     "KS_a"
+    ],
+    [
+     "sum",
+     "KY_p",
+     "KY_p"
+    ],
+    [
+     "sum",
+     "KY_a",
+     "KY_a"
+    ],
+    [
+     "share",
+     "KY_sh",
+     "KY_p",
+     "KY_a"
+    ],
+    [
+     "sum",
+     "LA_p",
+     "LA_p"
+    ],
+    [
+     "sum",
+     "LA_a",
+     "LA_a"
+    ],
+    [
+     "share",
+     "LA_sh",
+     "LA_p",
+     "LA_a"
+    ],
+    [
+     "sum",
+     "MA_p",
+     "MA_p"
+    ],
+    [
+     "sum",
+     "MA_a",
+     "MA_a"
+    ],
+    [
+     "share",
+     "MA_sh",
+     "MA_p",
+     "MA_a"
+    ],
+    [
+     "sum",
+     "MD_p",
+     "MD_p"
+    ],
+    [
+     "sum",
+     "MD_a",
+     "MD_a"
+    ],
+    [
+     "share",
+     "MD_sh",
+     "MD_p",
+     "MD_a"
+    ],
+    [
+     "sum",
+     "ME_p",
+     "ME_p"
+    ],
+    [
+     "sum",
+     "ME_a",
+     "ME_a"
+    ],
+    [
+     "share",
+     "ME_sh",
+     "ME_p",
+     "ME_a"
+    ],
+    [
+     "sum",
+     "MI_p",
+     "MI_p"
+    ],
+    [
+     "sum",
+     "MI_a",
+     "MI_a"
+    ],
+    [
+     "share",
+     "MI_sh",
+     "MI_p",
+     "MI_a"
+    ],
+    [
+     "sum",
+     "MN_p",
+     "MN_p"
+    ],
+    [
+     "sum",
+     "MN_a",
+     "MN_a"
+    ],
+    [
+     "share",
+     "MN_sh",
+     "MN_p",
+     "MN_a"
+    ],
+    [
+     "sum",
+     "MO_p",
+     "MO_p"
+    ],
+    [
+     "sum",
+     "MO_a",
+     "MO_a"
+    ],
+    [
+     "share",
+     "MO_sh",
+     "MO_p",
+     "MO_a"
+    ],
+    [
+     "sum",
+     "MS_p",
+     "MS_p"
+    ],
+    [
+     "sum",
+     "MS_a",
+     "MS_a"
+    ],
+    [
+     "share",
+     "MS_sh",
+     "MS_p",
+     "MS_a"
+    ],
+    [
+     "sum",
+     "MT_p",
+     "MT_p"
+    ],
+    [
+     "sum",
+     "MT_a",
+     "MT_a"
+    ],
+    [
+     "share",
+     "MT_sh",
+     "MT_p",
+     "MT_a"
+    ],
+    [
+     "sum",
+     "NC_p",
+     "NC_p"
+    ],
+    [
+     "sum",
+     "NC_a",
+     "NC_a"
+    ],
+    [
+     "share",
+     "NC_sh",
+     "NC_p",
+     "NC_a"
+    ],
+    [
+     "sum",
+     "ND_p",
+     "ND_p"
+    ],
+    [
+     "sum",
+     "ND_a",
+     "ND_a"
+    ],
+    [
+     "share",
+     "ND_sh",
+     "ND_p",
+     "ND_a"
+    ],
+    [
+     "sum",
+     "NE_p",
+     "NE_p"
+    ],
+    [
+     "sum",
+     "NE_a",
+     "NE_a"
+    ],
+    [
+     "share",
+     "NE_sh",
+     "NE_p",
+     "NE_a"
+    ],
+    [
+     "sum",
+     "NH_p",
+     "NH_p"
+    ],
+    [
+     "sum",
+     "NH_a",
+     "NH_a"
+    ],
+    [
+     "share",
+     "NH_sh",
+     "NH_p",
+     "NH_a"
+    ],
+    [
+     "sum",
+     "NJ_p",
+     "NJ_p"
+    ],
+    [
+     "sum",
+     "NJ_a",
+     "NJ_a"
+    ],
+    [
+     "share",
+     "NJ_sh",
+     "NJ_p",
+     "NJ_a"
+    ],
+    [
+     "sum",
+     "NM_p",
+     "NM_p"
+    ],
+    [
+     "sum",
+     "NM_a",
+     "NM_a"
+    ],
+    [
+     "share",
+     "NM_sh",
+     "NM_p",
+     "NM_a"
+    ],
+    [
+     "sum",
+     "NV_p",
+     "NV_p"
+    ],
+    [
+     "sum",
+     "NV_a",
+     "NV_a"
+    ],
+    [
+     "share",
+     "NV_sh",
+     "NV_p",
+     "NV_a"
+    ],
+    [
+     "sum",
+     "NY_p",
+     "NY_p"
+    ],
+    [
+     "sum",
+     "NY_a",
+     "NY_a"
+    ],
+    [
+     "share",
+     "NY_sh",
+     "NY_p",
+     "NY_a"
+    ],
+    [
+     "sum",
+     "OH_p",
+     "OH_p"
+    ],
+    [
+     "sum",
+     "OH_a",
+     "OH_a"
+    ],
+    [
+     "share",
+     "OH_sh",
+     "OH_p",
+     "OH_a"
+    ],
+    [
+     "sum",
+     "OK_p",
+     "OK_p"
+    ],
+    [
+     "sum",
+     "OK_a",
+     "OK_a"
+    ],
+    [
+     "share",
+     "OK_sh",
+     "OK_p",
+     "OK_a"
+    ],
+    [
+     "sum",
+     "OR_p",
+     "OR_p"
+    ],
+    [
+     "sum",
+     "OR_a",
+     "OR_a"
+    ],
+    [
+     "share",
+     "OR_sh",
+     "OR_p",
+     "OR_a"
+    ],
+    [
+     "sum",
+     "PA_p",
+     "PA_p"
+    ],
+    [
+     "sum",
+     "PA_a",
+     "PA_a"
+    ],
+    [
+     "share",
+     "PA_sh",
+     "PA_p",
+     "PA_a"
+    ],
+    [
+     "sum",
+     "RI_p",
+     "RI_p"
+    ],
+    [
+     "sum",
+     "RI_a",
+     "RI_a"
+    ],
+    [
+     "share",
+     "RI_sh",
+     "RI_p",
+     "RI_a"
+    ],
+    [
+     "sum",
+     "SC_p",
+     "SC_p"
+    ],
+    [
+     "sum",
+     "SC_a",
+     "SC_a"
+    ],
+    [
+     "share",
+     "SC_sh",
+     "SC_p",
+     "SC_a"
+    ],
+    [
+     "sum",
+     "SD_p",
+     "SD_p"
+    ],
+    [
+     "sum",
+     "SD_a",
+     "SD_a"
+    ],
+    [
+     "share",
+     "SD_sh",
+     "SD_p",
+     "SD_a"
+    ],
+    [
+     "sum",
+     "TN_p",
+     "TN_p"
+    ],
+    [
+     "sum",
+     "TN_a",
+     "TN_a"
+    ],
+    [
+     "share",
+     "TN_sh",
+     "TN_p",
+     "TN_a"
+    ],
+    [
+     "sum",
+     "TX_p",
+     "TX_p"
+    ],
+    [
+     "sum",
+     "TX_a",
+     "TX_a"
+    ],
+    [
+     "share",
+     "TX_sh",
+     "TX_p",
+     "TX_a"
+    ],
+    [
+     "sum",
+     "UT_p",
+     "UT_p"
+    ],
+    [
+     "sum",
+     "UT_a",
+     "UT_a"
+    ],
+    [
+     "share",
+     "UT_sh",
+     "UT_p",
+     "UT_a"
+    ],
+    [
+     "sum",
+     "VA_p",
+     "VA_p"
+    ],
+    [
+     "sum",
+     "VA_a",
+     "VA_a"
+    ],
+    [
+     "share",
+     "VA_sh",
+     "VA_p",
+     "VA_a"
+    ],
+    [
+     "sum",
+     "VT_p",
+     "VT_p"
+    ],
+    [
+     "sum",
+     "VT_a",
+     "VT_a"
+    ],
+    [
+     "share",
+     "VT_sh",
+     "VT_p",
+     "VT_a"
+    ],
+    [
+     "sum",
+     "WA_p",
+     "WA_p"
+    ],
+    [
+     "sum",
+     "WA_a",
+     "WA_a"
+    ],
+    [
+     "share",
+     "WA_sh",
+     "WA_p",
+     "WA_a"
+    ],
+    [
+     "sum",
+     "WI_p",
+     "WI_p"
+    ],
+    [
+     "sum",
+     "WI_a",
+     "WI_a"
+    ],
+    [
+     "share",
+     "WI_sh",
+     "WI_p",
+     "WI_a"
+    ],
+    [
+     "sum",
+     "WV_p",
+     "WV_p"
+    ],
+    [
+     "sum",
+     "WV_a",
+     "WV_a"
+    ],
+    [
+     "share",
+     "WV_sh",
+     "WV_p",
+     "WV_a"
+    ],
+    [
+     "sum",
+     "WY_p",
+     "WY_p"
+    ],
+    [
+     "sum",
+     "WY_a",
+     "WY_a"
+    ],
+    [
+     "share",
+     "WY_sh",
+     "WY_p",
+     "WY_a"
+    ],
+    [
+     "sum",
+     "US_p",
+     "US_p"
+    ],
+    [
+     "sum",
+     "US_a",
+     "US_a"
+    ],
+    [
+     "share",
+     "US_sh",
+     "US_p",
+     "US_a"
+    ]
+   ],
+   "tables": [
+    "eia_state_generation_monthly"
+   ],
+   "careful": "EIA-923 net generation, all sectors, by state, 2025: petroleum liquids (PET) over all sources. A state with no PET row for 2025 made none EIA reports. A share of what is made in the state, not of what it uses.",
+   "note": ""
+  },
+  {
+   "id": "q180",
+   "question": "In which states do dams make most of the electricity?",
+   "status": "answered",
+   "sentence": "In one state, WA, dams made half or more of the electricity made there in 2025. The most: WA 63.6%, VT 49.7%, OR 44.7%, ID 43.6%, MT 31.6%, AK 23.5%. Across the US, 5.5%.",
+   "figures": {
+    "AK_p": 1772606.93,
+    "AK_a": 7537732.25,
+    "AK_sh": 23.51644859765349,
+    "AL_p": 8582855.84,
+    "AL_a": 142994795.07,
+    "AL_sh": 6.002215560222628,
+    "AR_p": 3920304.0,
+    "AR_a": 68607241.02,
+    "AR_sh": 5.714125712848845,
+    "AZ_p": 4782575.0,
+    "AZ_a": 116470875.97,
+    "AZ_sh": 4.106241118364966,
+    "CA_p": 28146479.74,
+    "CA_a": 205105814.24,
+    "CA_sh": 13.722906805101594,
+    "CO_p": 1725375.28,
+    "CO_a": 56644901.15,
+    "CO_sh": 3.0459498471558373,
+    "CT_p": 292042.66,
+    "CT_a": 43773266.27,
+    "CT_sh": 0.6671712780093619,
+    "FL_p": 228459.0,
+    "FL_a": 268262996.45,
+    "FL_sh": 0.08516232317660746,
+    "GA_p": 2740445.54,
+    "GA_a": 145688390.72,
+    "GA_sh": 1.8810321992415238,
+    "HI_p": 70279.0,
+    "HI_a": 9323134.87,
+    "HI_sh": 0.7538129714946407,
+    "IA_p": 1149742.0,
+    "IA_a": 74504731.93,
+    "IA_sh": 1.5431798359870965,
+    "ID_p": 8850664.959999999,
+    "ID_a": 20285349.3,
+    "ID_sh": 43.63082355204995,
+    "IL_p": 99231.0,
+    "IL_a": 191820799.09,
+    "IL_sh": 0.05173109510061108,
+    "IN_p": 304997.95,
+    "IN_a": 106896527.33,
+    "IN_sh": 0.28532072801433633,
+    "KS_p": 23330.0,
+    "KS_a": 61984540.02,
+    "KS_sh": 0.03763841756746491,
+    "KY_p": 4441156.83,
+    "KY_a": 74373406.58,
+    "KY_sh": 5.9714312335859665,
+    "LA_p": 989487.0,
+    "LA_a": 102391851.00999999,
+    "LA_sh": 0.9663728023662379,
+    "MA_p": 764848.87,
+    "MA_a": 22455567.38,
+    "MA_sh": 3.406054530072622,
+    "MD_p": 1563346.0,
+    "MD_a": 37605845.97,
+    "MD_sh": 4.15718875529926,
+    "ME_p": 2548654.0,
+    "ME_a": 14843055.42,
+    "ME_sh": 17.170683042561866,
+    "MI_p": 1285683.83,
+    "MI_a": 128531694.39,
+    "MI_sh": 1.0002854440702282,
+    "MN_p": 774715.28,
+    "MN_a": 58830394.84,
+    "MN_sh": 1.3168622820006217,
+    "MO_p": 1170100.0,
+    "MO_a": 71526875.37,
+    "MO_sh": 1.6358885998405663,
+    "MT_p": 8441048.0,
+    "MT_a": 26725203.009999998,
+    "MT_sh": 31.58459824174784,
+    "NC_p": 4153183.0100000002,
+    "NC_a": 134695641.93,
+    "NC_sh": 3.0833833600632516,
+    "ND_p": 2004511.0,
+    "ND_a": 42873330.01,
+    "ND_sh": 4.675426423682176,
+    "NE_p": 1151440.0,
+    "NE_a": 39808303.87,
+    "NE_sh": 2.89246184353948,
+    "NH_p": 1097983.0,
+    "NH_a": 19112245.580000002,
+    "NH_sh": 5.74491885531747,
+    "NJ_p": 6342.0,
+    "NJ_a": 60963388.35,
+    "NJ_sh": 0.01040296507731759,
+    "NM_p": 125049.0,
+    "NM_a": 39439512.81,
+    "NM_sh": 0.3170652756346764,
+    "NV_p": 1880946.75,
+    "NV_a": 45192785.01,
+    "NV_sh": 4.16205097690659,
+    "NY_p": 24935141.41,
+    "NY_a": 130936043.14,
+    "NY_sh": 19.04375664028486,
+    "OH_p": 482809.94,
+    "OH_a": 145331001.56,
+    "OH_sh": 0.3322140044570405,
+    "OK_p": 2455645.0,
+    "OK_a": 89894620.03,
+    "OK_sh": 2.7316929524597713,
+    "OR_p": 28706260.0,
+    "OR_a": 64282545.17,
+    "OR_sh": 44.656383663845524,
+    "PA_p": 2532698.0,
+    "PA_a": 245720750.91,
+    "PA_sh": 1.0307220658493144,
+    "SC_p": 1782578.6,
+    "SC_a": 103942989.53999999,
+    "SC_sh": 1.7149579859967536,
+    "SD_p": 4194374.0,
+    "SD_a": 21865727.34,
+    "SD_sh": 19.182412433758994,
+    "TN_p": 8839988.0,
+    "TN_a": 75446353.13,
+    "TN_sh": 11.716918887740016,
+    "TX_p": 884889.0,
+    "TX_a": 600981979.53,
+    "TX_sh": 0.1472405213700468,
+    "UT_p": 527509.4400000001,
+    "UT_a": 38144054.78,
+    "UT_sh": 1.382940128002826,
+    "VA_p": 1035572.37,
+    "VA_a": 106388642.5,
+    "VA_sh": 0.973386205205128,
+    "VT_p": 1010947.0,
+    "VT_a": 2033030.3699999999,
+    "VT_sh": 49.72611402750467,
+    "WA_p": 64661722.05,
+    "WA_a": 101670382.0,
+    "WA_sh": 63.59936962762666,
+    "WI_p": 1898727.0,
+    "WI_a": 66253086.199999996,
+    "WI_sh": 2.8658695147698645,
+    "WV_p": 1422753.0,
+    "WV_a": 53389455.5,
+    "WV_sh": 2.66485767025663,
+    "WY_p": 829623.0,
+    "WY_a": 45576516.81,
+    "WY_sh": 1.820286099217594,
+    "US_p": 241302575.78,
+    "US_a": 4425028525.98,
+    "US_sh": 5.4531304004771215,
+    "order": [
+     "WA",
+     "VT",
+     "OR",
+     "ID",
+     "MT",
+     "AK",
+     "SD",
+     "NY",
+     "ME",
+     "CA",
+     "TN",
+     "AL",
+     "KY",
+     "NH",
+     "AR",
+     "ND",
+     "NV",
+     "MD",
+     "AZ",
+     "MA",
+     "NC",
+     "CO",
+     "NE",
+     "WI",
+     "OK",
+     "WV",
+     "GA",
+     "WY",
+     "SC",
+     "MO",
+     "IA",
+     "UT",
+     "MN",
+     "PA",
+     "MI",
+     "VA",
+     "LA",
+     "HI",
+     "CT",
+     "OH",
+     "NM",
+     "IN",
+     "TX",
+     "FL",
+     "IL",
+     "KS",
+     "NJ"
+    ],
+    "n_with": 47,
+    "n_over_half": 1
+   },
+   "spec": [
+    [
+     "sum",
+     "AK_p",
+     "AK_p"
+    ],
+    [
+     "sum",
+     "AK_a",
+     "AK_a"
+    ],
+    [
+     "share",
+     "AK_sh",
+     "AK_p",
+     "AK_a"
+    ],
+    [
+     "sum",
+     "AL_p",
+     "AL_p"
+    ],
+    [
+     "sum",
+     "AL_a",
+     "AL_a"
+    ],
+    [
+     "share",
+     "AL_sh",
+     "AL_p",
+     "AL_a"
+    ],
+    [
+     "sum",
+     "AR_p",
+     "AR_p"
+    ],
+    [
+     "sum",
+     "AR_a",
+     "AR_a"
+    ],
+    [
+     "share",
+     "AR_sh",
+     "AR_p",
+     "AR_a"
+    ],
+    [
+     "sum",
+     "AZ_p",
+     "AZ_p"
+    ],
+    [
+     "sum",
+     "AZ_a",
+     "AZ_a"
+    ],
+    [
+     "share",
+     "AZ_sh",
+     "AZ_p",
+     "AZ_a"
+    ],
+    [
+     "sum",
+     "CA_p",
+     "CA_p"
+    ],
+    [
+     "sum",
+     "CA_a",
+     "CA_a"
+    ],
+    [
+     "share",
+     "CA_sh",
+     "CA_p",
+     "CA_a"
+    ],
+    [
+     "sum",
+     "CO_p",
+     "CO_p"
+    ],
+    [
+     "sum",
+     "CO_a",
+     "CO_a"
+    ],
+    [
+     "share",
+     "CO_sh",
+     "CO_p",
+     "CO_a"
+    ],
+    [
+     "sum",
+     "CT_p",
+     "CT_p"
+    ],
+    [
+     "sum",
+     "CT_a",
+     "CT_a"
+    ],
+    [
+     "share",
+     "CT_sh",
+     "CT_p",
+     "CT_a"
+    ],
+    [
+     "sum",
+     "FL_p",
+     "FL_p"
+    ],
+    [
+     "sum",
+     "FL_a",
+     "FL_a"
+    ],
+    [
+     "share",
+     "FL_sh",
+     "FL_p",
+     "FL_a"
+    ],
+    [
+     "sum",
+     "GA_p",
+     "GA_p"
+    ],
+    [
+     "sum",
+     "GA_a",
+     "GA_a"
+    ],
+    [
+     "share",
+     "GA_sh",
+     "GA_p",
+     "GA_a"
+    ],
+    [
+     "sum",
+     "HI_p",
+     "HI_p"
+    ],
+    [
+     "sum",
+     "HI_a",
+     "HI_a"
+    ],
+    [
+     "share",
+     "HI_sh",
+     "HI_p",
+     "HI_a"
+    ],
+    [
+     "sum",
+     "IA_p",
+     "IA_p"
+    ],
+    [
+     "sum",
+     "IA_a",
+     "IA_a"
+    ],
+    [
+     "share",
+     "IA_sh",
+     "IA_p",
+     "IA_a"
+    ],
+    [
+     "sum",
+     "ID_p",
+     "ID_p"
+    ],
+    [
+     "sum",
+     "ID_a",
+     "ID_a"
+    ],
+    [
+     "share",
+     "ID_sh",
+     "ID_p",
+     "ID_a"
+    ],
+    [
+     "sum",
+     "IL_p",
+     "IL_p"
+    ],
+    [
+     "sum",
+     "IL_a",
+     "IL_a"
+    ],
+    [
+     "share",
+     "IL_sh",
+     "IL_p",
+     "IL_a"
+    ],
+    [
+     "sum",
+     "IN_p",
+     "IN_p"
+    ],
+    [
+     "sum",
+     "IN_a",
+     "IN_a"
+    ],
+    [
+     "share",
+     "IN_sh",
+     "IN_p",
+     "IN_a"
+    ],
+    [
+     "sum",
+     "KS_p",
+     "KS_p"
+    ],
+    [
+     "sum",
+     "KS_a",
+     "KS_a"
+    ],
+    [
+     "share",
+     "KS_sh",
+     "KS_p",
+     "KS_a"
+    ],
+    [
+     "sum",
+     "KY_p",
+     "KY_p"
+    ],
+    [
+     "sum",
+     "KY_a",
+     "KY_a"
+    ],
+    [
+     "share",
+     "KY_sh",
+     "KY_p",
+     "KY_a"
+    ],
+    [
+     "sum",
+     "LA_p",
+     "LA_p"
+    ],
+    [
+     "sum",
+     "LA_a",
+     "LA_a"
+    ],
+    [
+     "share",
+     "LA_sh",
+     "LA_p",
+     "LA_a"
+    ],
+    [
+     "sum",
+     "MA_p",
+     "MA_p"
+    ],
+    [
+     "sum",
+     "MA_a",
+     "MA_a"
+    ],
+    [
+     "share",
+     "MA_sh",
+     "MA_p",
+     "MA_a"
+    ],
+    [
+     "sum",
+     "MD_p",
+     "MD_p"
+    ],
+    [
+     "sum",
+     "MD_a",
+     "MD_a"
+    ],
+    [
+     "share",
+     "MD_sh",
+     "MD_p",
+     "MD_a"
+    ],
+    [
+     "sum",
+     "ME_p",
+     "ME_p"
+    ],
+    [
+     "sum",
+     "ME_a",
+     "ME_a"
+    ],
+    [
+     "share",
+     "ME_sh",
+     "ME_p",
+     "ME_a"
+    ],
+    [
+     "sum",
+     "MI_p",
+     "MI_p"
+    ],
+    [
+     "sum",
+     "MI_a",
+     "MI_a"
+    ],
+    [
+     "share",
+     "MI_sh",
+     "MI_p",
+     "MI_a"
+    ],
+    [
+     "sum",
+     "MN_p",
+     "MN_p"
+    ],
+    [
+     "sum",
+     "MN_a",
+     "MN_a"
+    ],
+    [
+     "share",
+     "MN_sh",
+     "MN_p",
+     "MN_a"
+    ],
+    [
+     "sum",
+     "MO_p",
+     "MO_p"
+    ],
+    [
+     "sum",
+     "MO_a",
+     "MO_a"
+    ],
+    [
+     "share",
+     "MO_sh",
+     "MO_p",
+     "MO_a"
+    ],
+    [
+     "sum",
+     "MT_p",
+     "MT_p"
+    ],
+    [
+     "sum",
+     "MT_a",
+     "MT_a"
+    ],
+    [
+     "share",
+     "MT_sh",
+     "MT_p",
+     "MT_a"
+    ],
+    [
+     "sum",
+     "NC_p",
+     "NC_p"
+    ],
+    [
+     "sum",
+     "NC_a",
+     "NC_a"
+    ],
+    [
+     "share",
+     "NC_sh",
+     "NC_p",
+     "NC_a"
+    ],
+    [
+     "sum",
+     "ND_p",
+     "ND_p"
+    ],
+    [
+     "sum",
+     "ND_a",
+     "ND_a"
+    ],
+    [
+     "share",
+     "ND_sh",
+     "ND_p",
+     "ND_a"
+    ],
+    [
+     "sum",
+     "NE_p",
+     "NE_p"
+    ],
+    [
+     "sum",
+     "NE_a",
+     "NE_a"
+    ],
+    [
+     "share",
+     "NE_sh",
+     "NE_p",
+     "NE_a"
+    ],
+    [
+     "sum",
+     "NH_p",
+     "NH_p"
+    ],
+    [
+     "sum",
+     "NH_a",
+     "NH_a"
+    ],
+    [
+     "share",
+     "NH_sh",
+     "NH_p",
+     "NH_a"
+    ],
+    [
+     "sum",
+     "NJ_p",
+     "NJ_p"
+    ],
+    [
+     "sum",
+     "NJ_a",
+     "NJ_a"
+    ],
+    [
+     "share",
+     "NJ_sh",
+     "NJ_p",
+     "NJ_a"
+    ],
+    [
+     "sum",
+     "NM_p",
+     "NM_p"
+    ],
+    [
+     "sum",
+     "NM_a",
+     "NM_a"
+    ],
+    [
+     "share",
+     "NM_sh",
+     "NM_p",
+     "NM_a"
+    ],
+    [
+     "sum",
+     "NV_p",
+     "NV_p"
+    ],
+    [
+     "sum",
+     "NV_a",
+     "NV_a"
+    ],
+    [
+     "share",
+     "NV_sh",
+     "NV_p",
+     "NV_a"
+    ],
+    [
+     "sum",
+     "NY_p",
+     "NY_p"
+    ],
+    [
+     "sum",
+     "NY_a",
+     "NY_a"
+    ],
+    [
+     "share",
+     "NY_sh",
+     "NY_p",
+     "NY_a"
+    ],
+    [
+     "sum",
+     "OH_p",
+     "OH_p"
+    ],
+    [
+     "sum",
+     "OH_a",
+     "OH_a"
+    ],
+    [
+     "share",
+     "OH_sh",
+     "OH_p",
+     "OH_a"
+    ],
+    [
+     "sum",
+     "OK_p",
+     "OK_p"
+    ],
+    [
+     "sum",
+     "OK_a",
+     "OK_a"
+    ],
+    [
+     "share",
+     "OK_sh",
+     "OK_p",
+     "OK_a"
+    ],
+    [
+     "sum",
+     "OR_p",
+     "OR_p"
+    ],
+    [
+     "sum",
+     "OR_a",
+     "OR_a"
+    ],
+    [
+     "share",
+     "OR_sh",
+     "OR_p",
+     "OR_a"
+    ],
+    [
+     "sum",
+     "PA_p",
+     "PA_p"
+    ],
+    [
+     "sum",
+     "PA_a",
+     "PA_a"
+    ],
+    [
+     "share",
+     "PA_sh",
+     "PA_p",
+     "PA_a"
+    ],
+    [
+     "sum",
+     "SC_p",
+     "SC_p"
+    ],
+    [
+     "sum",
+     "SC_a",
+     "SC_a"
+    ],
+    [
+     "share",
+     "SC_sh",
+     "SC_p",
+     "SC_a"
+    ],
+    [
+     "sum",
+     "SD_p",
+     "SD_p"
+    ],
+    [
+     "sum",
+     "SD_a",
+     "SD_a"
+    ],
+    [
+     "share",
+     "SD_sh",
+     "SD_p",
+     "SD_a"
+    ],
+    [
+     "sum",
+     "TN_p",
+     "TN_p"
+    ],
+    [
+     "sum",
+     "TN_a",
+     "TN_a"
+    ],
+    [
+     "share",
+     "TN_sh",
+     "TN_p",
+     "TN_a"
+    ],
+    [
+     "sum",
+     "TX_p",
+     "TX_p"
+    ],
+    [
+     "sum",
+     "TX_a",
+     "TX_a"
+    ],
+    [
+     "share",
+     "TX_sh",
+     "TX_p",
+     "TX_a"
+    ],
+    [
+     "sum",
+     "UT_p",
+     "UT_p"
+    ],
+    [
+     "sum",
+     "UT_a",
+     "UT_a"
+    ],
+    [
+     "share",
+     "UT_sh",
+     "UT_p",
+     "UT_a"
+    ],
+    [
+     "sum",
+     "VA_p",
+     "VA_p"
+    ],
+    [
+     "sum",
+     "VA_a",
+     "VA_a"
+    ],
+    [
+     "share",
+     "VA_sh",
+     "VA_p",
+     "VA_a"
+    ],
+    [
+     "sum",
+     "VT_p",
+     "VT_p"
+    ],
+    [
+     "sum",
+     "VT_a",
+     "VT_a"
+    ],
+    [
+     "share",
+     "VT_sh",
+     "VT_p",
+     "VT_a"
+    ],
+    [
+     "sum",
+     "WA_p",
+     "WA_p"
+    ],
+    [
+     "sum",
+     "WA_a",
+     "WA_a"
+    ],
+    [
+     "share",
+     "WA_sh",
+     "WA_p",
+     "WA_a"
+    ],
+    [
+     "sum",
+     "WI_p",
+     "WI_p"
+    ],
+    [
+     "sum",
+     "WI_a",
+     "WI_a"
+    ],
+    [
+     "share",
+     "WI_sh",
+     "WI_p",
+     "WI_a"
+    ],
+    [
+     "sum",
+     "WV_p",
+     "WV_p"
+    ],
+    [
+     "sum",
+     "WV_a",
+     "WV_a"
+    ],
+    [
+     "share",
+     "WV_sh",
+     "WV_p",
+     "WV_a"
+    ],
+    [
+     "sum",
+     "WY_p",
+     "WY_p"
+    ],
+    [
+     "sum",
+     "WY_a",
+     "WY_a"
+    ],
+    [
+     "share",
+     "WY_sh",
+     "WY_p",
+     "WY_a"
+    ],
+    [
+     "sum",
+     "US_p",
+     "US_p"
+    ],
+    [
+     "sum",
+     "US_a",
+     "US_a"
+    ],
+    [
+     "share",
+     "US_sh",
+     "US_p",
+     "US_a"
+    ]
+   ],
+   "tables": [
+    "eia_state_generation_monthly"
+   ],
+   "careful": "EIA-923 net generation, all sectors, by state, 2025: conventional hydroelectric (HYC), not pumped storage over all sources. A state with no HYC row for 2025 made none EIA reports. A share of what is made in the state, not of what it uses.",
+   "note": ""
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+# Chain 920, q515: What did America's coal sell for abroad this year, against ten years ago?
+# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:55:13Z
+# Careful: EIA: the average price of US coal exports, every rank, country and customs district together, USD a short ton, 2000 to 2025. This year (2026) is not held: 2025 is the newest. The price is the declared value at the port, not what the buyer paid on arrival.
+# eia_coal_trade_price_annual: Retrieved: 20261021T234844Z (UTC) by warehouse/connectors/eia_coal_trade_price.py; 0 requests of 18
+# eia_coal_trade_price_annual: Source: eia:coal/exports-imports-quantity-price U.S. Energy Information Administration, Quarterly Coal Report, exports and imports (API v2, route coal/exports-imports-quantity-price), https://www.eia.gov/coal/production/quarterly/
+# eia_coal_trade_price_annual: File holds 24623 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2000-01-01T00:00:00Z,34.9,price,2000
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2001-01-01T00:00:00Z,36.97,price,2001
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2002-01-01T00:00:00Z,40.44,price,2002
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2003-01-01T00:00:00Z,35.98,price,2003
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2004-01-01T00:00:00Z,54.11,price,2004
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2005-01-01T00:00:00Z,67.1,price,2005
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2006-01-01T00:00:00Z,70.93,price,2006
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2007-01-01T00:00:00Z,70.25,price,2007
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2008-01-01T00:00:00Z,97.68,price,2008
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2009-01-01T00:00:00Z,101.44,price,2009
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2010-01-01T00:00:00Z,120.41,price,2010
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2011-01-01T00:00:00Z,148.86,price,2011
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2012-01-01T00:00:00Z,118.43,price,2012
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2013-01-01T00:00:00Z,95.06,price,2013
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2014-01-01T00:00:00Z,87.08,price,2014
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2015-01-01T00:00:00Z,76.89,price,2015
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2016-01-01T00:00:00Z,73.66,price,2016
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2017-01-01T00:00:00Z,102.09,price,2017
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2018-01-01T00:00:00Z,104.63,price,2018
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2019-01-01T00:00:00Z,105.34,price,2019
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2020-01-01T00:00:00Z,88.08,price,2020
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2021-01-01T00:00:00Z,114.69,price,2021
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2022-01-01T00:00:00Z,206.74,price,2022
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2023-01-01T00:00:00Z,154.85,price,2023
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2024-01-01T00:00:00Z,129.75,price,2024
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2025-01-01T00:00:00Z,107.59,price,2025
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2015-01-01T00:00:00Z,76.89,p2015,2015
+eia_coal_trade_price_annual,eia_coal_trade:Exports:TOT:TOT:TOT,price,2025-01-01T00:00:00Z,107.59,p2025,2025

@@ -1,0 +1,29 @@
+# Chain 920, q980: Did Peru make more electricity from January to June 2026 than in the same months of 2025?
+# Built by docs/state/c920/answers/build_ay.py, 2026-12-16T21:50:53Z
+# Careful: The Central Reserve Bank of Peru's monthly electricity production (MWh): the national total (bcrp_pe:total), January to June of each year from 2005; the 24 regions beside it, their sum checked against it.
+# bcrp_peru_electricity_monthly: Retrieved: 20261025T005601Z (UTC) by warehouse/connectors/bcrp_peru_electricity.py; the three responses retrieved 2026-10-25T00:53:45Z, 2026-10-25T00:53:51Z, 2026-10-25T00:53:57Z
+# bcrp_peru_electricity_monthly: Source: bcrp_pe:bcrpdata_produccion_electricidad_departamento Banco Central de Reserva del Peru (BCRP), BCRPData, monthly series: Produccion de electricidad por departamento (RD13043DM to RD13067DM), source: Ministerio de Energia y Minas (MINEM)
+# bcrp_peru_electricity_monthly: File holds 6450 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2005-01-01T00:00:00Z,12552181.426,January to June (MWh),2005
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2006-01-01T00:00:00Z,13403646.272,January to June (MWh),2006
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2007-01-01T00:00:00Z,14673885.168,January to June (MWh),2007
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2008-01-01T00:00:00Z,16091813.612,January to June (MWh),2008
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2009-01-01T00:00:00Z,16246097.716,January to June (MWh),2009
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2010-01-01T00:00:00Z,17624884.991,January to June (MWh),2010
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2011-01-01T00:00:00Z,19118963.461,January to June (MWh),2011
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2012-01-01T00:00:00Z,20226673.811,January to June (MWh),2012
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2013-01-01T00:00:00Z,21434451.206,January to June (MWh),2013
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2014-01-01T00:00:00Z,22572358.416,January to June (MWh),2014
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2015-01-01T00:00:00Z,23745950.875,January to June (MWh),2015
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2016-01-01T00:00:00Z,25759246.544,January to June (MWh),2016
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2017-01-01T00:00:00Z,26291495.288,January to June (MWh),2017
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2018-01-01T00:00:00Z,27224633.537,January to June (MWh),2018
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2019-01-01T00:00:00Z,28408407.097,January to June (MWh),2019
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2020-01-01T00:00:00Z,24985227.990000002,January to June (MWh),2020
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2021-01-01T00:00:00Z,28351318.834,January to June (MWh),2021
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2022-01-01T00:00:00Z,29211855.129,January to June (MWh),2022
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2023-01-01T00:00:00Z,30876550.046,January to June (MWh),2023
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2024-01-01T00:00:00Z,31617523.707000002,January to June (MWh),2024
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2025-01-01T00:00:00Z,32366680.155,January to June (MWh),2025
+bcrp_peru_electricity_monthly,bcrp_pe:total,"production, sum",2026-01-01T00:00:00Z,33859037.392,January to June (MWh),2026

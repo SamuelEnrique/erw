@@ -1,0 +1,67 @@
+ok   res20c: 50 states and DC: said (51, True), figure (51, True)
+ok   res20c: states at 20 cents 2019 as route 1: said 7, figure 7
+ok   res20c: US 2019 as route 1: said 13.16, figure 13.16
+ok   res20c: states at 20 cents 2020 as route 1: said 6, figure 6
+ok   res20c: US 2020 as route 1: said 13.49, figure 13.49
+ok   res20c: states at 20 cents 2021 as route 1: said 8, figure 8
+ok   res20c: US 2021 as route 1: said 14.14, figure 14.14
+ok   res20c: states at 20 cents 2022 as route 1: said 10, figure 10
+ok   res20c: US 2022 as route 1: said 16.19, figure 16.19
+ok   res20c: states at 20 cents 2023 as route 1: said 10, figure 10
+ok   res20c: US 2023 as route 1: said 16.27, figure 16.27
+ok   res20c: states at 20 cents 2024 as route 1: said 11, figure 11
+ok   res20c: US 2024 as route 1: said 16.82, figure 16.82
+ok   res20c: states at 20 cents 2025 as route 1: said 15, figure 15
+ok   res20c: US 2025 as route 1: said 18.05, figure 18.05
+ok   res20c: states at 20 cents 2026 as route 1: said 15, figure 15
+ok   res20c: US 2026 as route 1: said 18.169999999999998, figure 18.169999999999998
+ok   res20c: said: 14 states and DC in September 2026 against 7 states in 2019; the same list in September 2025; 6 to 11 from 2020 to 2024; US 18.17 against 13.16, +38%; Hawaii 48.31 the most, Nevada 13.25 the least; Ohio 19.09 against 12.08: said (15, True, 7, False, True, 6, 11, 18.17, 13.16, 38.0, 'HI', 48.31, 'NV', 13.25, 19.09, 12.08), figure (15, True, 7, False, True, 6, 11, 18.17, 13.16, 38.0, 'HI', 48.31, 'NV', 13.25, 19.09, 12.08)
+note res20c map: three measures proposed: (1) the price homes paid in September 2026, by state; (2) the cents added since September 2019; (3) the first September a state reached 20 cents. (1) and (2) are drawn: (3) leaves 36 states blank. Hawaii (48.31) sits off the colour scale's top, which stops at 30 cents, and the legend says so.
+ok   res20c rise map: every state paid more than in September 2019: said True, figure True
+note res20c rise map: most added HI 17.14 cents, least NV 1.13; Ohio 7.01; US 5.01
+ok   heatoil: heating oil 2012 as route 1: said 4.048, figure 4.048
+ok   heatoil: diesel 2012 as route 1: said 4.116, figure 4.116
+ok   heatoil: heating oil 2013 as route 1: said 3.855, figure 3.855
+ok   heatoil: diesel 2013 as route 1: said 3.886, figure 3.886
+ok   heatoil: heating oil 2014 as route 1: said 3.482, figure 3.482
+ok   heatoil: diesel 2014 as route 1: said 3.656, figure 3.656
+ok   heatoil: heating oil 2015 as route 1: said 2.429, figure 2.429
+ok   heatoil: diesel 2015 as route 1: said 2.531, figure 2.531
+ok   heatoil: heating oil 2016 as route 1: said 2.394, figure 2.394
+ok   heatoil: diesel 2016 as route 1: said 2.478, figure 2.478
+ok   heatoil: heating oil 2017 as route 1: said 2.669, figure 2.669
+ok   heatoil: diesel 2017 as route 1: said 2.797, figure 2.797
+ok   heatoil: heating oil 2018 as route 1: said 3.372, figure 3.372
+ok   heatoil: diesel 2018 as route 1: said 3.38, figure 3.38
+ok   heatoil: heating oil 2019 as route 1: said 2.966, figure 2.966
+ok   heatoil: diesel 2019 as route 1: said 3.05, figure 3.05
+ok   heatoil: heating oil 2020 as route 1: said 2.147, figure 2.147
+ok   heatoil: diesel 2020 as route 1: said 2.388, figure 2.388
+ok   heatoil: heating oil 2021 as route 1: said 3.397, figure 3.397
+ok   heatoil: diesel 2021 as route 1: said 3.713, figure 3.713
+ok   heatoil: heating oil 2022 as route 1: said 5.699, figure 5.699
+ok   heatoil: diesel 2022 as route 1: said 5.341, figure 5.341
+ok   heatoil: heating oil 2023 as route 1: said 4.291, figure 4.291
+ok   heatoil: diesel 2023 as route 1: said 4.545, figure 4.545
+ok   heatoil: heating oil 2024 as route 1: said 3.481, figure 3.481
+ok   heatoil: diesel 2024 as route 1: said 3.553, figure 3.553
+ok   heatoil: heating oil 2025 as route 1: said 3.526, figure 3.526
+ok   heatoil: diesel 2025 as route 1: said 3.62, figure 3.62
+ok   heatoil: heating oil 2026 as route 1: said 6.19, figure 6.19
+ok   heatoil: diesel 2026 as route 1: said 6.276, figure 6.276
+ok   heatoil: diesel newest week 2012 as route 1: said 3.945, figure 3.945
+ok   heatoil: diesel newest week 2013 as route 1: said 3.871, figure 3.871
+ok   heatoil: diesel newest week 2014 as route 1: said 3.419, figure 3.419
+ok   heatoil: diesel newest week 2015 as route 1: said 2.338, figure 2.338
+ok   heatoil: diesel newest week 2016 as route 1: said 2.527, figure 2.527
+ok   heatoil: diesel newest week 2017 as route 1: said 2.901, figure 2.901
+ok   heatoil: diesel newest week 2018 as route 1: said 3.121, figure 3.121
+ok   heatoil: diesel newest week 2019 as route 1: said 3.046, figure 3.046
+ok   heatoil: diesel newest week 2020 as route 1: said 2.559, figure 2.559
+ok   heatoil: diesel newest week 2021 as route 1: said 3.626, figure 3.626
+ok   heatoil: diesel newest week 2022 as route 1: said 4.596, figure 4.596
+ok   heatoil: diesel newest week 2023 as route 1: said 3.894, figure 3.894
+ok   heatoil: diesel newest week 2024 as route 1: said 3.494, figure 3.494
+ok   heatoil: diesel newest week 2025 as route 1: said 3.607, figure 3.607
+ok   heatoil: diesel newest week 2026 as route 1: said 5.015, figure 5.015
+ok   heatoil: said: $6.19 week of 19 October 2026, the most of 15 from 2012; before 2022 $5.70; +76% on $3.53; diesel $6.28 that week; diesel week of 14 December $5.02, most of 15, +39% on $3.61, -20% on 19 October; 2022 second at $4.60: said ('2026-10-19', 6.19, 15, '2012', '2026', '2022', 5.7, 76.0, 3.53, 6.28, '2026-12-14', 5.02, '2026', 15, 39.0, 3.61, -20.0, '2022', 4.6), figure ('2026-10-19', 6.19, 15, '2012', '2026', '2022', 5.7, 76.0, 3.53, 6.28, '2026-12-14', 5.02, '2026', 15, 39.0, 3.61, -20.0, '2022', 4.6)

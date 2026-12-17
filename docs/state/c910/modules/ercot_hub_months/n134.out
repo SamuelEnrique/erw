@@ -1,0 +1,35 @@
+....sss.sss.............s....................................sss.......s [  7%]
+............................sssssssssssssssssss.............s........... [ 14%]
+........................................................................ [ 21%]
+............s............................F.............................. [ 28%]
+.....................................................s...............s.. [ 35%]
+...........sss........s.........................................s....... [ 42%]
+...........................s............................................ [ 49%]
+.....................s.................................................. [ 56%]
+........................................................................ [ 63%]
+........................................................................ [ 70%]
+........................................................................ [ 77%]
+........................................................................ [ 84%]
+..........................................................s.s........... [ 91%]
+.....................ssss...................s.......ssssssssss.s.ss.s... [ 98%]
+.ss.sss.........                                                         [100%]
+================================== FAILURES ===================================
+______________________ Bw30to33.test_left_to_the_planner ______________________
+
+self = <test_session15806.Bw30to33 testMethod=test_left_to_the_planner>
+
+    def test_left_to_the_planner(self):
+        import engine
+        for q in ("What was the average day-ahead price at ERCOT's North hub in the hour starting 5 pm Central time, over August 2026?",
+                  "What was the highest real-time price in ERCOT during Winter Storm Uri in February 2021?",
+                  "In which month of 2025 was the average real-time price at ERCOT's hub average lowest, and what was it?",
+                  "For how many hours were CAISO's Flex Alerts in effect in 2022?",
+                  "What share of the electricity generated on ERCOT at noon came from solar in June 2025?"):
+            m, why = engine.pick(q)
+>           self.assertIsNone(m, q)
+E           AssertionError: <module 'q_ercot_hub_price' from 'C:\\Users\\lossa\\Documents\\erw-c910-research\\warehouse\\analysis\\research\\q_ercot_hub_price.py'> is not None : In which month of 2025 was the average real-time price at ERCOT's hub average lowest, and what was it?
+
+tests\test_session15806.py:508: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session15806.py::Bw30to33::test_left_to_the_planner - Asser...
+1 failed, 956 passed, 67 skipped in 307.35s (0:05:07)

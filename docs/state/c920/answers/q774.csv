@@ -1,0 +1,63 @@
+# Chain 920, q774: Which state is split among the most electric utilities' service territories?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
+# Careful: EIA-861, 2025: the utilities whose service territory lists at least one county of the state (a utility serving several states counts in each). EIA gives no share of a county.
+# utility_service_territories: Retrieved: 20261022T094654Z (UTC) by warehouse/connectors/eia861_territories.py (the zip as saved by an earlier run: 2026-10-21T16:56:34Z)
+# utility_service_territories: Source: eia:eia861_territory U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Service_Territory_2025.xlsx), https://www.eia.gov/electricity/data/eia861/
+# utility_service_territories: File holds 11893 rows, one snapshot; the previous file held 11893 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+utility_service_territories,AK,utilities_with_territory,2025-01-01T00:00:00Z,66.0,n,AK
+utility_service_territories,AL,utilities_with_territory,2025-01-01T00:00:00Z,61.0,n,AL
+utility_service_territories,AR,utilities_with_territory,2025-01-01T00:00:00Z,36.0,n,AR
+utility_service_territories,AS,utilities_with_territory,2025-01-01T00:00:00Z,1.0,n,AS
+utility_service_territories,AZ,utilities_with_territory,2025-01-01T00:00:00Z,42.0,n,AZ
+utility_service_territories,CA,utilities_with_territory,2025-01-01T00:00:00Z,61.0,n,CA
+utility_service_territories,CO,utilities_with_territory,2025-01-01T00:00:00Z,59.0,n,CO
+utility_service_territories,CT,utilities_with_territory,2025-01-01T00:00:00Z,11.0,n,CT
+utility_service_territories,DC,utilities_with_territory,2025-01-01T00:00:00Z,1.0,n,DC
+utility_service_territories,DE,utilities_with_territory,2025-01-01T00:00:00Z,11.0,n,DE
+utility_service_territories,FL,utilities_with_territory,2025-01-01T00:00:00Z,52.0,n,FL
+utility_service_territories,GA,utilities_with_territory,2025-01-01T00:00:00Z,97.0,n,GA
+utility_service_territories,GU,utilities_with_territory,2025-01-01T00:00:00Z,1.0,n,GU
+utility_service_territories,HI,utilities_with_territory,2025-01-01T00:00:00Z,4.0,n,HI
+utility_service_territories,IA,utilities_with_territory,2025-01-01T00:00:00Z,182.0,n,IA
+utility_service_territories,ID,utilities_with_territory,2025-01-01T00:00:00Z,32.0,n,ID
+utility_service_territories,IL,utilities_with_territory,2025-01-01T00:00:00Z,72.0,n,IL
+utility_service_territories,IN,utilities_with_territory,2025-01-01T00:00:00Z,119.0,n,IN
+utility_service_territories,KS,utilities_with_territory,2025-01-01T00:00:00Z,150.0,n,KS
+utility_service_territories,KY,utilities_with_territory,2025-01-01T00:00:00Z,59.0,n,KY
+utility_service_territories,LA,utilities_with_territory,2025-01-01T00:00:00Z,38.0,n,LA
+utility_service_territories,MA,utilities_with_territory,2025-01-01T00:00:00Z,46.0,n,MA
+utility_service_territories,MD,utilities_with_territory,2025-01-01T00:00:00Z,12.0,n,MD
+utility_service_territories,ME,utilities_with_territory,2025-01-01T00:00:00Z,9.0,n,ME
+utility_service_territories,MI,utilities_with_territory,2025-01-01T00:00:00Z,58.0,n,MI
+utility_service_territories,MN,utilities_with_territory,2025-01-01T00:00:00Z,170.0,n,MN
+utility_service_territories,MO,utilities_with_territory,2025-01-01T00:00:00Z,132.0,n,MO
+utility_service_territories,MP,utilities_with_territory,2025-01-01T00:00:00Z,1.0,n,MP
+utility_service_territories,MS,utilities_with_territory,2025-01-01T00:00:00Z,50.0,n,MS
+utility_service_territories,MT,utilities_with_territory,2025-01-01T00:00:00Z,37.0,n,MT
+utility_service_territories,NC,utilities_with_territory,2025-01-01T00:00:00Z,109.0,n,NC
+utility_service_territories,ND,utilities_with_territory,2025-01-01T00:00:00Z,38.0,n,ND
+utility_service_territories,NE,utilities_with_territory,2025-01-01T00:00:00Z,150.0,n,NE
+utility_service_territories,NH,utilities_with_territory,2025-01-01T00:00:00Z,9.0,n,NH
+utility_service_territories,NJ,utilities_with_territory,2025-01-01T00:00:00Z,14.0,n,NJ
+utility_service_territories,NM,utilities_with_territory,2025-01-01T00:00:00Z,32.0,n,NM
+utility_service_territories,NV,utilities_with_territory,2025-01-01T00:00:00Z,19.0,n,NV
+utility_service_territories,NY,utilities_with_territory,2025-01-01T00:00:00Z,61.0,n,NY
+utility_service_territories,OH,utilities_with_territory,2025-01-01T00:00:00Z,117.0,n,OH
+utility_service_territories,OK,utilities_with_territory,2025-01-01T00:00:00Z,95.0,n,OK
+utility_service_territories,OR,utilities_with_territory,2025-01-01T00:00:00Z,43.0,n,OR
+utility_service_territories,PA,utilities_with_territory,2025-01-01T00:00:00Z,57.0,n,PA
+utility_service_territories,PR,utilities_with_territory,2025-01-01T00:00:00Z,1.0,n,PR
+utility_service_territories,RI,utilities_with_territory,2025-01-01T00:00:00Z,3.0,n,RI
+utility_service_territories,SC,utilities_with_territory,2025-01-01T00:00:00Z,46.0,n,SC
+utility_service_territories,SD,utilities_with_territory,2025-01-01T00:00:00Z,72.0,n,SD
+utility_service_territories,TN,utilities_with_territory,2025-01-01T00:00:00Z,87.0,n,TN
+utility_service_territories,TX,utilities_with_territory,2025-01-01T00:00:00Z,150.0,n,TX
+utility_service_territories,UT,utilities_with_territory,2025-01-01T00:00:00Z,51.0,n,UT
+utility_service_territories,VA,utilities_with_territory,2025-01-01T00:00:00Z,32.0,n,VA
+utility_service_territories,VI,utilities_with_territory,2025-01-01T00:00:00Z,1.0,n,VI
+utility_service_territories,VT,utilities_with_territory,2025-01-01T00:00:00Z,17.0,n,VT
+utility_service_territories,WA,utilities_with_territory,2025-01-01T00:00:00Z,63.0,n,WA
+utility_service_territories,WI,utilities_with_territory,2025-01-01T00:00:00Z,118.0,n,WI
+utility_service_territories,WV,utilities_with_territory,2025-01-01T00:00:00Z,10.0,n,WV
+utility_service_territories,WY,utilities_with_territory,2025-01-01T00:00:00Z,36.0,n,WY

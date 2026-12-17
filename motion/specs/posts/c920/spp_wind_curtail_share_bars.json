@@ -1,0 +1,172 @@
+{
+ "id": "spp_wind_curtail_share_bars",
+ "kind": "bars",
+ "title": "Share of SPP's wind power that was curtailed, 1 to 14 December, each year from 2018 to 2026",
+ "titleLines": 3,
+ "source": "1 to 14 December, Central days. Curtailed: wind turned down in SPP's own balancing area, from SPP's curtailment reports. Made: SPP's wind output from EIA's hourly grid data (EIA-930), held from July 2018. The share is curtailed over curtailed and made summed, the ERW's sum of the two. Source: Southwest Power Pool, VER curtailments, and U.S. EIA, EIA-930, via ERW (spp_curtailment_daily, eia930_ba_wind_solar_hourly).",
+ "rows": [
+  {
+   "label": "2018",
+   "value": 1.6713295486517648,
+   "display": "1.7%",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2018: 44 GWh curtailed, 2,571 GWh made"
+  },
+  {
+   "label": "2019",
+   "value": 1.2001280387518996,
+   "display": "1.2%",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2019: 41 GWh curtailed, 3,396 GWh made"
+  },
+  {
+   "label": "2020",
+   "value": 2.010256859197342,
+   "display": "2.0%",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2020: 65 GWh curtailed, 3,156 GWh made"
+  },
+  {
+   "label": "2021",
+   "value": 10.0187729972237,
+   "display": "10.0%",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2021: 511 GWh curtailed, 4,593 GWh made"
+  },
+  {
+   "label": "2022",
+   "value": 11.558747863361518,
+   "display": "11.6%",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2022: 534 GWh curtailed, 4,086 GWh made"
+  },
+  {
+   "label": "2023",
+   "value": 9.282217429733869,
+   "display": "9.3%",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2023: 441 GWh curtailed, 4,309 GWh made"
+  },
+  {
+   "label": "2024",
+   "value": 9.875776883883558,
+   "display": "9.9%",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2024: 497 GWh curtailed, 4,533 GWh made"
+  },
+  {
+   "label": "2025",
+   "value": 5.713562985641637,
+   "display": "5.7%",
+   "tone": "mark",
+   "tick": true,
+   "name": "1 to 14 December 2025: 270 GWh curtailed, 4,449 GWh made"
+  },
+  {
+   "label": "2026",
+   "value": 11.707317513103334,
+   "display": "11.7%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "1 to 14 December 2026: 630 GWh curtailed, 4,753 GWh made"
+  }
+ ],
+ "yMax": 15,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 15,
+   "label": "15%"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "%",
+  "series": 0,
+  "words": "of the wind curtailed,"
+ },
+ "notes": [
+  {
+   "i": 8,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "630 GWh curtailed"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1463",
+  "share_pct": {
+   "2018": 1.6713295486517648,
+   "2019": 1.2001280387518996,
+   "2020": 2.010256859197342,
+   "2021": 10.0187729972237,
+   "2022": 11.558747863361518,
+   "2023": 9.282217429733869,
+   "2024": 9.875776883883558,
+   "2025": 5.713562985641637,
+   "2026": 11.707317513103334
+  },
+  "curtailed_mwh": {
+   "2017": 111776.38,
+   "2018": 43700.394,
+   "2019": 41246.377,
+   "2020": 64750.935000000005,
+   "2021": 511383.802,
+   "2023": 440871.289,
+   "2025": 269586.499,
+   "2026": 630240.955,
+   "2015": 20246.214,
+   "2014": 6906.496,
+   "2024": 496744.73699999985,
+   "2016": 38185.181000000004,
+   "2022": 534055.209
+  },
+  "made_mwh": {
+   "2018": 2571008.0,
+   "2019": 3395585.0,
+   "2020": 3156277.0,
+   "2021": 4592872.0,
+   "2022": 4086300.0,
+   "2023": 4308762.0,
+   "2024": 4533186.0,
+   "2025": 4448774.0,
+   "2026": 4753067.0
+  }
+ }
+}

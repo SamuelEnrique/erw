@@ -1,0 +1,267 @@
+# Chain 920, q268: Of what a home spends on energy, how much goes to electricity, against gas, oil and propane, state by state?
+# Built by docs/state/c920/answers/build_p.py, 2026-12-16T01:45:32Z
+# Careful: EIA State Energy Data System, residential sector expenditures, USD, 2024 (the newest year held): electricity (ESRCV), natural gas (NGRCV), all petroleum products (PARCV: heating oil, propane, kerosene), wood (WDRCV) and the total (TERCV). Spending, not energy used: a kWh costs more than a unit of heat from gas. Gasoline for cars is not in the residential sector.
+# eia_seds_residential_annual: Retrieved: 20261023T230000Z (UTC) by warehouse/connectors/eia_seds_residential.py; 0 requests of 10
+# eia_seds_residential_annual: Source: eia:seds_residential U.S. Energy Information Administration, State Energy Data System (API v2, route seds), https://www.eia.gov/state/seds/
+# eia_seds_residential_annual: File holds 20020 rows, one snapshot; the previous file held 20020 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_seds_residential_annual,eia_seds_res:ESRCV:AK,expenditures,2024-01-01T00:00:00Z,514000000.0,ESRCV_AK,AK electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:AK,expenditures,2024-01-01T00:00:00Z,249900000.0,NGRCV_AK,AK natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:AK,expenditures,2024-01-01T00:00:00Z,214900000.0,PARCV_AK,"AK petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:AK,expenditures,2024-01-01T00:00:00Z,13400000.0,WDRCV_AK,AK wood
+eia_seds_residential_annual,eia_seds_res:TERCV:AK,expenditures,2024-01-01T00:00:00Z,992200000.0,TERCV_AK,AK all
+eia_seds_residential_annual,eia_seds_res:ESRCV:AL,expenditures,2024-01-01T00:00:00Z,4993100000.0,ESRCV_AL,AL electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:AL,expenditures,2024-01-01T00:00:00Z,549500000.0,NGRCV_AL,AL natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:AL,expenditures,2024-01-01T00:00:00Z,101500000.0,PARCV_AL,"AL petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:AL,expenditures,2024-01-01T00:00:00Z,15100000.0,WDRCV_AL,AL wood
+eia_seds_residential_annual,eia_seds_res:TERCV:AL,expenditures,2024-01-01T00:00:00Z,5659100000.0,TERCV_AL,AL all
+eia_seds_residential_annual,eia_seds_res:ESRCV:AR,expenditures,2024-01-01T00:00:00Z,2288700000.0,ESRCV_AR,AR electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:AR,expenditures,2024-01-01T00:00:00Z,443500000.0,NGRCV_AR,AR natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:AR,expenditures,2024-01-01T00:00:00Z,113700000.0,PARCV_AR,"AR petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:AR,expenditures,2024-01-01T00:00:00Z,24800000.0,WDRCV_AR,AR wood
+eia_seds_residential_annual,eia_seds_res:TERCV:AR,expenditures,2024-01-01T00:00:00Z,2870700000.0,TERCV_AR,AR all
+eia_seds_residential_annual,eia_seds_res:ESRCV:AZ,expenditures,2024-01-01T00:00:00Z,6027500000.0,ESRCV_AZ,AZ electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:AZ,expenditures,2024-01-01T00:00:00Z,845600000.0,NGRCV_AZ,AZ natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:AZ,expenditures,2024-01-01T00:00:00Z,143800000.0,PARCV_AZ,"AZ petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:AZ,expenditures,2024-01-01T00:00:00Z,22200000.0,WDRCV_AZ,AZ wood
+eia_seds_residential_annual,eia_seds_res:TERCV:AZ,expenditures,2024-01-01T00:00:00Z,7039100000.0,TERCV_AZ,AZ all
+eia_seds_residential_annual,eia_seds_res:ESRCV:CA,expenditures,2024-01-01T00:00:00Z,27443700000.0,ESRCV_CA,CA electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:CA,expenditures,2024-01-01T00:00:00Z,8029300000.0,NGRCV_CA,CA natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:CA,expenditures,2024-01-01T00:00:00Z,703700000.0,PARCV_CA,"CA petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:CA,expenditures,2024-01-01T00:00:00Z,112500000.0,WDRCV_CA,CA wood
+eia_seds_residential_annual,eia_seds_res:TERCV:CA,expenditures,2024-01-01T00:00:00Z,36289100000.0,TERCV_CA,CA all
+eia_seds_residential_annual,eia_seds_res:ESRCV:CO,expenditures,2024-01-01T00:00:00Z,3086800000.0,ESRCV_CO,CO electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:CO,expenditures,2024-01-01T00:00:00Z,1363000000.0,NGRCV_CO,CO natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:CO,expenditures,2024-01-01T00:00:00Z,296400000.0,PARCV_CO,"CO petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:CO,expenditures,2024-01-01T00:00:00Z,31300000.0,WDRCV_CO,CO wood
+eia_seds_residential_annual,eia_seds_res:TERCV:CO,expenditures,2024-01-01T00:00:00Z,4777500000.0,TERCV_CO,CO all
+eia_seds_residential_annual,eia_seds_res:ESRCV:CT,expenditures,2024-01-01T00:00:00Z,3720200000.0,ESRCV_CT,CT electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:CT,expenditures,2024-01-01T00:00:00Z,801700000.0,NGRCV_CT,CT natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:CT,expenditures,2024-01-01T00:00:00Z,1493000000.0,PARCV_CT,"CT petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:CT,expenditures,2024-01-01T00:00:00Z,40900000.0,WDRCV_CT,CT wood
+eia_seds_residential_annual,eia_seds_res:TERCV:CT,expenditures,2024-01-01T00:00:00Z,6055800000.0,TERCV_CT,CT all
+eia_seds_residential_annual,eia_seds_res:ESRCV:DC,expenditures,2024-01-01T00:00:00Z,433100000.0,ESRCV_DC,DC electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:DC,expenditures,2024-01-01T00:00:00Z,169500000.0,NGRCV_DC,DC natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:DC,expenditures,2024-01-01T00:00:00Z,18200000.0,PARCV_DC,"DC petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:DC,expenditures,2024-01-01T00:00:00Z,0.0,WDRCV_DC,DC wood
+eia_seds_residential_annual,eia_seds_res:TERCV:DC,expenditures,2024-01-01T00:00:00Z,620800000.0,TERCV_DC,DC all
+eia_seds_residential_annual,eia_seds_res:ESRCV:DE,expenditures,2024-01-01T00:00:00Z,857300000.0,ESRCV_DE,DE electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:DE,expenditures,2024-01-01T00:00:00Z,163400000.0,NGRCV_DE,DE natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:DE,expenditures,2024-01-01T00:00:00Z,137600000.0,PARCV_DE,"DE petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:DE,expenditures,2024-01-01T00:00:00Z,2300000.0,WDRCV_DE,DE wood
+eia_seds_residential_annual,eia_seds_res:TERCV:DE,expenditures,2024-01-01T00:00:00Z,1160600000.0,TERCV_DE,DE all
+eia_seds_residential_annual,eia_seds_res:ESRCV:FL,expenditures,2024-01-01T00:00:00Z,19561200000.0,ESRCV_FL,FL electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:FL,expenditures,2024-01-01T00:00:00Z,515500000.0,NGRCV_FL,FL natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:FL,expenditures,2024-01-01T00:00:00Z,246200000.0,PARCV_FL,"FL petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:FL,expenditures,2024-01-01T00:00:00Z,1100000.0,WDRCV_FL,FL wood
+eia_seds_residential_annual,eia_seds_res:TERCV:FL,expenditures,2024-01-01T00:00:00Z,20324000000.0,TERCV_FL,FL all
+eia_seds_residential_annual,eia_seds_res:ESRCV:GA,expenditures,2024-01-01T00:00:00Z,8740000000.0,ESRCV_GA,GA electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:GA,expenditures,2024-01-01T00:00:00Z,2392000000.0,NGRCV_GA,GA natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:GA,expenditures,2024-01-01T00:00:00Z,268100000.0,PARCV_GA,"GA petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:GA,expenditures,2024-01-01T00:00:00Z,19100000.0,WDRCV_GA,GA wood
+eia_seds_residential_annual,eia_seds_res:TERCV:GA,expenditures,2024-01-01T00:00:00Z,11419100000.0,TERCV_GA,GA all
+eia_seds_residential_annual,eia_seds_res:ESRCV:HI,expenditures,2024-01-01T00:00:00Z,1136600000.0,ESRCV_HI,HI electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:HI,expenditures,2024-01-01T00:00:00Z,30100000.0,NGRCV_HI,HI natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:HI,expenditures,2024-01-01T00:00:00Z,23600000.0,PARCV_HI,"HI petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:HI,expenditures,2024-01-01T00:00:00Z,200000.0,WDRCV_HI,HI wood
+eia_seds_residential_annual,eia_seds_res:TERCV:HI,expenditures,2024-01-01T00:00:00Z,1190500000.0,TERCV_HI,HI all
+eia_seds_residential_annual,eia_seds_res:ESRCV:IA,expenditures,2024-01-01T00:00:00Z,1939200000.0,ESRCV_IA,IA electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:IA,expenditures,2024-01-01T00:00:00Z,576200000.0,NGRCV_IA,IA natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:IA,expenditures,2024-01-01T00:00:00Z,344700000.0,PARCV_IA,"IA petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:IA,expenditures,2024-01-01T00:00:00Z,13300000.0,WDRCV_IA,IA wood
+eia_seds_residential_annual,eia_seds_res:TERCV:IA,expenditures,2024-01-01T00:00:00Z,2873300000.0,TERCV_IA,IA all
+eia_seds_residential_annual,eia_seds_res:ESRCV:ID,expenditures,2024-01-01T00:00:00Z,1132700000.0,ESRCV_ID,ID electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:ID,expenditures,2024-01-01T00:00:00Z,282200000.0,NGRCV_ID,ID natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:ID,expenditures,2024-01-01T00:00:00Z,179700000.0,PARCV_ID,"ID petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:ID,expenditures,2024-01-01T00:00:00Z,31200000.0,WDRCV_ID,ID wood
+eia_seds_residential_annual,eia_seds_res:TERCV:ID,expenditures,2024-01-01T00:00:00Z,1625800000.0,TERCV_ID,ID all
+eia_seds_residential_annual,eia_seds_res:ESRCV:IL,expenditures,2024-01-01T00:00:00Z,7117500000.0,ESRCV_IL,IL electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:IL,expenditures,2024-01-01T00:00:00Z,3827000000.0,NGRCV_IL,IL natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:IL,expenditures,2024-01-01T00:00:00Z,545400000.0,PARCV_IL,"IL petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:IL,expenditures,2024-01-01T00:00:00Z,29700000.0,WDRCV_IL,IL wood
+eia_seds_residential_annual,eia_seds_res:TERCV:IL,expenditures,2024-01-01T00:00:00Z,11519600000.0,TERCV_IL,IL all
+eia_seds_residential_annual,eia_seds_res:ESRCV:IN,expenditures,2024-01-01T00:00:00Z,4879900000.0,ESRCV_IN,IN electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:IN,expenditures,2024-01-01T00:00:00Z,1266600000.0,NGRCV_IN,IN natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:IN,expenditures,2024-01-01T00:00:00Z,338900000.0,PARCV_IN,"IN petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:IN,expenditures,2024-01-01T00:00:00Z,24200000.0,WDRCV_IN,IN wood
+eia_seds_residential_annual,eia_seds_res:TERCV:IN,expenditures,2024-01-01T00:00:00Z,6509500000.0,TERCV_IN,IN all
+eia_seds_residential_annual,eia_seds_res:ESRCV:KS,expenditures,2024-01-01T00:00:00Z,1958300000.0,ESRCV_KS,KS electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:KS,expenditures,2024-01-01T00:00:00Z,706200000.0,NGRCV_KS,KS natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:KS,expenditures,2024-01-01T00:00:00Z,140500000.0,PARCV_KS,"KS petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:KS,expenditures,2024-01-01T00:00:00Z,8200000.0,WDRCV_KS,KS wood
+eia_seds_residential_annual,eia_seds_res:TERCV:KS,expenditures,2024-01-01T00:00:00Z,2813200000.0,TERCV_KS,KS all
+eia_seds_residential_annual,eia_seds_res:ESRCV:KY,expenditures,2024-01-01T00:00:00Z,3335300000.0,ESRCV_KY,KY electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:KY,expenditures,2024-01-01T00:00:00Z,568400000.0,NGRCV_KY,KY natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:KY,expenditures,2024-01-01T00:00:00Z,203200000.0,PARCV_KY,"KY petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:KY,expenditures,2024-01-01T00:00:00Z,17600000.0,WDRCV_KY,KY wood
+eia_seds_residential_annual,eia_seds_res:TERCV:KY,expenditures,2024-01-01T00:00:00Z,4124600000.0,TERCV_KY,KY all
+eia_seds_residential_annual,eia_seds_res:ESRCV:LA,expenditures,2024-01-01T00:00:00Z,3633000000.0,ESRCV_LA,LA electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:LA,expenditures,2024-01-01T00:00:00Z,519400000.0,NGRCV_LA,LA natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:LA,expenditures,2024-01-01T00:00:00Z,57000000.0,PARCV_LA,"LA petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:LA,expenditures,2024-01-01T00:00:00Z,1800000.0,WDRCV_LA,LA wood
+eia_seds_residential_annual,eia_seds_res:TERCV:LA,expenditures,2024-01-01T00:00:00Z,4211200000.0,TERCV_LA,LA all
+eia_seds_residential_annual,eia_seds_res:ESRCV:MA,expenditures,2024-01-01T00:00:00Z,5867800000.0,ESRCV_MA,MA electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:MA,expenditures,2024-01-01T00:00:00Z,2457500000.0,NGRCV_MA,MA natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:MA,expenditures,2024-01-01T00:00:00Z,2008800000.0,PARCV_MA,"MA petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:MA,expenditures,2024-01-01T00:00:00Z,49800000.0,WDRCV_MA,MA wood
+eia_seds_residential_annual,eia_seds_res:TERCV:MA,expenditures,2024-01-01T00:00:00Z,10383900000.0,TERCV_MA,MA all
+eia_seds_residential_annual,eia_seds_res:ESRCV:MD,expenditures,2024-01-01T00:00:00Z,4880100000.0,ESRCV_MD,MD electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:MD,expenditures,2024-01-01T00:00:00Z,1185800000.0,NGRCV_MD,MD natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:MD,expenditures,2024-01-01T00:00:00Z,562600000.0,PARCV_MD,"MD petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:MD,expenditures,2024-01-01T00:00:00Z,21500000.0,WDRCV_MD,MD wood
+eia_seds_residential_annual,eia_seds_res:TERCV:MD,expenditures,2024-01-01T00:00:00Z,6650000000.0,TERCV_MD,MD all
+eia_seds_residential_annual,eia_seds_res:ESRCV:ME,expenditures,2024-01-01T00:00:00Z,1190400000.0,ESRCV_ME,ME electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:ME,expenditures,2024-01-01T00:00:00Z,56100000.0,NGRCV_ME,ME natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:ME,expenditures,2024-01-01T00:00:00Z,945100000.0,PARCV_ME,"ME petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:ME,expenditures,2024-01-01T00:00:00Z,43800000.0,WDRCV_ME,ME wood
+eia_seds_residential_annual,eia_seds_res:TERCV:ME,expenditures,2024-01-01T00:00:00Z,2235400000.0,TERCV_ME,ME all
+eia_seds_residential_annual,eia_seds_res:ESRCV:MI,expenditures,2024-01-01T00:00:00Z,6466100000.0,ESRCV_MI,MI electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:MI,expenditures,2024-01-01T00:00:00Z,2945400000.0,NGRCV_MI,MI natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:MI,expenditures,2024-01-01T00:00:00Z,761400000.0,PARCV_MI,"MI petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:MI,expenditures,2024-01-01T00:00:00Z,88900000.0,WDRCV_MI,MI wood
+eia_seds_residential_annual,eia_seds_res:TERCV:MI,expenditures,2024-01-01T00:00:00Z,10261800000.0,TERCV_MI,MI all
+eia_seds_residential_annual,eia_seds_res:ESRCV:MN,expenditures,2024-01-01T00:00:00Z,3409000000.0,ESRCV_MN,MN electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:MN,expenditures,2024-01-01T00:00:00Z,1266800000.0,NGRCV_MN,MN natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:MN,expenditures,2024-01-01T00:00:00Z,609900000.0,PARCV_MN,"MN petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:MN,expenditures,2024-01-01T00:00:00Z,47000000.0,WDRCV_MN,MN wood
+eia_seds_residential_annual,eia_seds_res:TERCV:MN,expenditures,2024-01-01T00:00:00Z,5332800000.0,TERCV_MN,MN all
+eia_seds_residential_annual,eia_seds_res:ESRCV:MO,expenditures,2024-01-01T00:00:00Z,4548200000.0,ESRCV_MO,MO electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:MO,expenditures,2024-01-01T00:00:00Z,1439000000.0,NGRCV_MO,MO natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:MO,expenditures,2024-01-01T00:00:00Z,352300000.0,PARCV_MO,"MO petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:MO,expenditures,2024-01-01T00:00:00Z,26500000.0,WDRCV_MO,MO wood
+eia_seds_residential_annual,eia_seds_res:TERCV:MO,expenditures,2024-01-01T00:00:00Z,6366000000.0,TERCV_MO,MO all
+eia_seds_residential_annual,eia_seds_res:ESRCV:MS,expenditures,2024-01-01T00:00:00Z,2490400000.0,ESRCV_MS,MS electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:MS,expenditures,2024-01-01T00:00:00Z,297800000.0,NGRCV_MS,MS natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:MS,expenditures,2024-01-01T00:00:00Z,141400000.0,PARCV_MS,"MS petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:MS,expenditures,2024-01-01T00:00:00Z,4800000.0,WDRCV_MS,MS wood
+eia_seds_residential_annual,eia_seds_res:TERCV:MS,expenditures,2024-01-01T00:00:00Z,2934400000.0,TERCV_MS,MS all
+eia_seds_residential_annual,eia_seds_res:ESRCV:MT,expenditures,2024-01-01T00:00:00Z,721800000.0,ESRCV_MT,MT electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:MT,expenditures,2024-01-01T00:00:00Z,172900000.0,NGRCV_MT,MT natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:MT,expenditures,2024-01-01T00:00:00Z,162800000.0,PARCV_MT,"MT petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:MT,expenditures,2024-01-01T00:00:00Z,28000000.0,WDRCV_MT,MT wood
+eia_seds_residential_annual,eia_seds_res:TERCV:MT,expenditures,2024-01-01T00:00:00Z,1085500000.0,TERCV_MT,MT all
+eia_seds_residential_annual,eia_seds_res:ESRCV:NC,expenditures,2024-01-01T00:00:00Z,8726600000.0,ESRCV_NC,NC electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:NC,expenditures,2024-01-01T00:00:00Z,1129300000.0,NGRCV_NC,NC natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:NC,expenditures,2024-01-01T00:00:00Z,716200000.0,PARCV_NC,"NC petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:NC,expenditures,2024-01-01T00:00:00Z,26500000.0,WDRCV_NC,NC wood
+eia_seds_residential_annual,eia_seds_res:TERCV:NC,expenditures,2024-01-01T00:00:00Z,10598700000.0,TERCV_NC,NC all
+eia_seds_residential_annual,eia_seds_res:ESRCV:ND,expenditures,2024-01-01T00:00:00Z,565100000.0,ESRCV_ND,ND electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:ND,expenditures,2024-01-01T00:00:00Z,104500000.0,NGRCV_ND,ND natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:ND,expenditures,2024-01-01T00:00:00Z,116800000.0,PARCV_ND,"ND petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:ND,expenditures,2024-01-01T00:00:00Z,1100000.0,WDRCV_ND,ND wood
+eia_seds_residential_annual,eia_seds_res:TERCV:ND,expenditures,2024-01-01T00:00:00Z,787500000.0,TERCV_ND,ND all
+eia_seds_residential_annual,eia_seds_res:ESRCV:NE,expenditures,2024-01-01T00:00:00Z,1198200000.0,ESRCV_NE,NE electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:NE,expenditures,2024-01-01T00:00:00Z,355700000.0,NGRCV_NE,NE natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:NE,expenditures,2024-01-01T00:00:00Z,73200000.0,PARCV_NE,"NE petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:NE,expenditures,2024-01-01T00:00:00Z,5300000.0,WDRCV_NE,NE wood
+eia_seds_residential_annual,eia_seds_res:TERCV:NE,expenditures,2024-01-01T00:00:00Z,1632400000.0,TERCV_NE,NE all
+eia_seds_residential_annual,eia_seds_res:ESRCV:NH,expenditures,2024-01-01T00:00:00Z,1134500000.0,ESRCV_NH,NH electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:NH,expenditures,2024-01-01T00:00:00Z,129500000.0,NGRCV_NH,NH natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:NH,expenditures,2024-01-01T00:00:00Z,830000000.0,PARCV_NH,"NH petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:NH,expenditures,2024-01-01T00:00:00Z,41000000.0,WDRCV_NH,NH wood
+eia_seds_residential_annual,eia_seds_res:TERCV:NH,expenditures,2024-01-01T00:00:00Z,2135100000.0,TERCV_NH,NH all
+eia_seds_residential_annual,eia_seds_res:ESRCV:NJ,expenditures,2024-01-01T00:00:00Z,5743700000.0,ESRCV_NJ,NJ electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:NJ,expenditures,2024-01-01T00:00:00Z,2904600000.0,NGRCV_NJ,NJ natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:NJ,expenditures,2024-01-01T00:00:00Z,693700000.0,PARCV_NJ,"NJ petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:NJ,expenditures,2024-01-01T00:00:00Z,33600000.0,WDRCV_NJ,NJ wood
+eia_seds_residential_annual,eia_seds_res:TERCV:NJ,expenditures,2024-01-01T00:00:00Z,9375700000.0,TERCV_NJ,NJ all
+eia_seds_residential_annual,eia_seds_res:ESRCV:NM,expenditures,2024-01-01T00:00:00Z,1043300000.0,ESRCV_NM,NM electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:NM,expenditures,2024-01-01T00:00:00Z,324100000.0,NGRCV_NM,NM natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:NM,expenditures,2024-01-01T00:00:00Z,120500000.0,PARCV_NM,"NM petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:NM,expenditures,2024-01-01T00:00:00Z,30800000.0,WDRCV_NM,NM wood
+eia_seds_residential_annual,eia_seds_res:TERCV:NM,expenditures,2024-01-01T00:00:00Z,1518700000.0,TERCV_NM,NM all
+eia_seds_residential_annual,eia_seds_res:ESRCV:NV,expenditures,2024-01-01T00:00:00Z,2194100000.0,ESRCV_NV,NV electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:NV,expenditures,2024-01-01T00:00:00Z,823600000.0,NGRCV_NV,NV natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:NV,expenditures,2024-01-01T00:00:00Z,68000000.0,PARCV_NV,"NV petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:NV,expenditures,2024-01-01T00:00:00Z,11900000.0,WDRCV_NV,NV wood
+eia_seds_residential_annual,eia_seds_res:TERCV:NV,expenditures,2024-01-01T00:00:00Z,3097600000.0,TERCV_NV,NV all
+eia_seds_residential_annual,eia_seds_res:ESRCV:NY,expenditures,2024-01-01T00:00:00Z,12424300000.0,ESRCV_NY,NY electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:NY,expenditures,2024-01-01T00:00:00Z,6639400000.0,NGRCV_NY,NY natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:NY,expenditures,2024-01-01T00:00:00Z,3222400000.0,PARCV_NY,"NY petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:NY,expenditures,2024-01-01T00:00:00Z,106300000.0,WDRCV_NY,NY wood
+eia_seds_residential_annual,eia_seds_res:TERCV:NY,expenditures,2024-01-01T00:00:00Z,22392300000.0,TERCV_NY,NY all
+eia_seds_residential_annual,eia_seds_res:ESRCV:OH,expenditures,2024-01-01T00:00:00Z,8340100000.0,ESRCV_OH,OH electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:OH,expenditures,2024-01-01T00:00:00Z,3404600000.0,NGRCV_OH,OH natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:OH,expenditures,2024-01-01T00:00:00Z,642000000.0,PARCV_OH,"OH petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:OH,expenditures,2024-01-01T00:00:00Z,77000000.0,WDRCV_OH,OH wood
+eia_seds_residential_annual,eia_seds_res:TERCV:OH,expenditures,2024-01-01T00:00:00Z,12463700000.0,TERCV_OH,OH all
+eia_seds_residential_annual,eia_seds_res:ESRCV:OK,expenditures,2024-01-01T00:00:00Z,2977100000.0,ESRCV_OK,OK electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:OK,expenditures,2024-01-01T00:00:00Z,748100000.0,NGRCV_OK,OK natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:OK,expenditures,2024-01-01T00:00:00Z,115100000.0,PARCV_OK,"OK petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:OK,expenditures,2024-01-01T00:00:00Z,23800000.0,WDRCV_OK,OK wood
+eia_seds_residential_annual,eia_seds_res:TERCV:OK,expenditures,2024-01-01T00:00:00Z,3864200000.0,TERCV_OK,OK all
+eia_seds_residential_annual,eia_seds_res:ESRCV:OR,expenditures,2024-01-01T00:00:00Z,2905600000.0,ESRCV_OR,OR electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:OR,expenditures,2024-01-01T00:00:00Z,705500000.0,NGRCV_OR,OR natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:OR,expenditures,2024-01-01T00:00:00Z,114600000.0,PARCV_OR,"OR petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:OR,expenditures,2024-01-01T00:00:00Z,69300000.0,WDRCV_OR,OR wood
+eia_seds_residential_annual,eia_seds_res:TERCV:OR,expenditures,2024-01-01T00:00:00Z,3795000000.0,TERCV_OR,OR all
+eia_seds_residential_annual,eia_seds_res:ESRCV:PA,expenditures,2024-01-01T00:00:00Z,9641600000.0,ESRCV_PA,PA electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:PA,expenditures,2024-01-01T00:00:00Z,2882800000.0,NGRCV_PA,PA natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:PA,expenditures,2024-01-01T00:00:00Z,2323900000.0,PARCV_PA,"PA petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:PA,expenditures,2024-01-01T00:00:00Z,136300000.0,WDRCV_PA,PA wood
+eia_seds_residential_annual,eia_seds_res:TERCV:PA,expenditures,2024-01-01T00:00:00Z,14984700000.0,TERCV_PA,PA all
+eia_seds_residential_annual,eia_seds_res:ESRCV:RI,expenditures,2024-01-01T00:00:00Z,891400000.0,ESRCV_RI,RI electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:RI,expenditures,2024-01-01T00:00:00Z,382300000.0,NGRCV_RI,RI natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:RI,expenditures,2024-01-01T00:00:00Z,387200000.0,PARCV_RI,"RI petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:RI,expenditures,2024-01-01T00:00:00Z,8300000.0,WDRCV_RI,RI wood
+eia_seds_residential_annual,eia_seds_res:TERCV:RI,expenditures,2024-01-01T00:00:00Z,1669200000.0,TERCV_RI,RI all
+eia_seds_residential_annual,eia_seds_res:ESRCV:SC,expenditures,2024-01-01T00:00:00Z,4632100000.0,ESRCV_SC,SC electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:SC,expenditures,2024-01-01T00:00:00Z,564200000.0,NGRCV_SC,SC natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:SC,expenditures,2024-01-01T00:00:00Z,159400000.0,PARCV_SC,"SC petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:SC,expenditures,2024-01-01T00:00:00Z,5000000.0,WDRCV_SC,SC wood
+eia_seds_residential_annual,eia_seds_res:TERCV:SC,expenditures,2024-01-01T00:00:00Z,5360800000.0,TERCV_SC,SC all
+eia_seds_residential_annual,eia_seds_res:ESRCV:SD,expenditures,2024-01-01T00:00:00Z,664900000.0,ESRCV_SD,SD electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:SD,expenditures,2024-01-01T00:00:00Z,114400000.0,NGRCV_SD,SD natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:SD,expenditures,2024-01-01T00:00:00Z,77200000.0,PARCV_SD,"SD petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:SD,expenditures,2024-01-01T00:00:00Z,5100000.0,WDRCV_SD,SD wood
+eia_seds_residential_annual,eia_seds_res:TERCV:SD,expenditures,2024-01-01T00:00:00Z,861500000.0,TERCV_SD,SD all
+eia_seds_residential_annual,eia_seds_res:ESRCV:TN,expenditures,2024-01-01T00:00:00Z,5445100000.0,ESRCV_TN,TN electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:TN,expenditures,2024-01-01T00:00:00Z,713500000.0,NGRCV_TN,TN natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:TN,expenditures,2024-01-01T00:00:00Z,161700000.0,PARCV_TN,"TN petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:TN,expenditures,2024-01-01T00:00:00Z,18800000.0,WDRCV_TN,TN wood
+eia_seds_residential_annual,eia_seds_res:TERCV:TN,expenditures,2024-01-01T00:00:00Z,6339200000.0,TERCV_TN,TN all
+eia_seds_residential_annual,eia_seds_res:ESRCV:TX,expenditures,2024-01-01T00:00:00Z,24652400000.0,ESRCV_TX,TX electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:TX,expenditures,2024-01-01T00:00:00Z,3543600000.0,NGRCV_TX,TX natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:TX,expenditures,2024-01-01T00:00:00Z,436200000.0,PARCV_TX,"TX petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:TX,expenditures,2024-01-01T00:00:00Z,27100000.0,WDRCV_TX,TX wood
+eia_seds_residential_annual,eia_seds_res:TERCV:TX,expenditures,2024-01-01T00:00:00Z,28659300000.0,TERCV_TX,TX all
+eia_seds_residential_annual,eia_seds_res:ESRCV:UT,expenditures,2024-01-01T00:00:00Z,1444500000.0,ESRCV_UT,UT electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:UT,expenditures,2024-01-01T00:00:00Z,974500000.0,NGRCV_UT,UT natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:UT,expenditures,2024-01-01T00:00:00Z,60800000.0,PARCV_UT,"UT petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:UT,expenditures,2024-01-01T00:00:00Z,20200000.0,WDRCV_UT,UT wood
+eia_seds_residential_annual,eia_seds_res:TERCV:UT,expenditures,2024-01-01T00:00:00Z,2500000000.0,TERCV_UT,UT all
+eia_seds_residential_annual,eia_seds_res:ESRCV:VA,expenditures,2024-01-01T00:00:00Z,6524000000.0,ESRCV_VA,VA electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:VA,expenditures,2024-01-01T00:00:00Z,1158800000.0,NGRCV_VA,VA natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:VA,expenditures,2024-01-01T00:00:00Z,726700000.0,PARCV_VA,"VA petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:VA,expenditures,2024-01-01T00:00:00Z,77500000.0,WDRCV_VA,VA wood
+eia_seds_residential_annual,eia_seds_res:TERCV:VA,expenditures,2024-01-01T00:00:00Z,8487000000.0,TERCV_VA,VA all
+eia_seds_residential_annual,eia_seds_res:ESRCV:VT,expenditures,2024-01-01T00:00:00Z,488500000.0,ESRCV_VT,VT electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:VT,expenditures,2024-01-01T00:00:00Z,61400000.0,NGRCV_VT,VT natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:VT,expenditures,2024-01-01T00:00:00Z,427800000.0,PARCV_VT,"VT petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:VT,expenditures,2024-01-01T00:00:00Z,22300000.0,WDRCV_VT,VT wood
+eia_seds_residential_annual,eia_seds_res:TERCV:VT,expenditures,2024-01-01T00:00:00Z,999900000.0,TERCV_VT,VT all
+eia_seds_residential_annual,eia_seds_res:ESRCV:WA,expenditures,2024-01-01T00:00:00Z,4595900000.0,ESRCV_WA,WA electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:WA,expenditures,2024-01-01T00:00:00Z,1075100000.0,NGRCV_WA,WA natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:WA,expenditures,2024-01-01T00:00:00Z,333400000.0,PARCV_WA,"WA petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:WA,expenditures,2024-01-01T00:00:00Z,65200000.0,WDRCV_WA,WA wood
+eia_seds_residential_annual,eia_seds_res:TERCV:WA,expenditures,2024-01-01T00:00:00Z,6069600000.0,TERCV_WA,WA all
+eia_seds_residential_annual,eia_seds_res:ESRCV:WI,expenditures,2024-01-01T00:00:00Z,3783400000.0,ESRCV_WI,WI electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:WI,expenditures,2024-01-01T00:00:00Z,1248100000.0,NGRCV_WI,WI natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:WI,expenditures,2024-01-01T00:00:00Z,574800000.0,PARCV_WI,"WI petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:WI,expenditures,2024-01-01T00:00:00Z,52700000.0,WDRCV_WI,WI wood
+eia_seds_residential_annual,eia_seds_res:TERCV:WI,expenditures,2024-01-01T00:00:00Z,5659100000.0,TERCV_WI,WI all
+eia_seds_residential_annual,eia_seds_res:ESRCV:WV,expenditures,2024-01-01T00:00:00Z,1609100000.0,ESRCV_WV,WV electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:WV,expenditures,2024-01-01T00:00:00Z,319800000.0,NGRCV_WV,WV natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:WV,expenditures,2024-01-01T00:00:00Z,138200000.0,PARCV_WV,"WV petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:WV,expenditures,2024-01-01T00:00:00Z,19000000.0,WDRCV_WV,WV wood
+eia_seds_residential_annual,eia_seds_res:TERCV:WV,expenditures,2024-01-01T00:00:00Z,2086000000.0,TERCV_WV,WV all
+eia_seds_residential_annual,eia_seds_res:ESRCV:WY,expenditures,2024-01-01T00:00:00Z,370100000.0,ESRCV_WY,WY electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:WY,expenditures,2024-01-01T00:00:00Z,150400000.0,NGRCV_WY,WY natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:WY,expenditures,2024-01-01T00:00:00Z,77000000.0,PARCV_WY,"WY petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:WY,expenditures,2024-01-01T00:00:00Z,7800000.0,WDRCV_WY,WY wood
+eia_seds_residential_annual,eia_seds_res:TERCV:WY,expenditures,2024-01-01T00:00:00Z,605300000.0,TERCV_WY,WY all
+eia_seds_residential_annual,eia_seds_res:ESRCV:US,expenditures,2024-01-01T00:00:00Z,244367400000.0,ESRCV_US,US electricity
+eia_seds_residential_annual,eia_seds_res:NGRCV:US,expenditures,2024-01-01T00:00:00Z,63578300000.0,NGRCV_US,US natural gas
+eia_seds_residential_annual,eia_seds_res:PARCV:US,expenditures,2024-01-01T00:00:00Z,23711300000.0,PARCV_US,"US petroleum (oil, propane, kerosene)"
+eia_seds_residential_annual,eia_seds_res:WDRCV:US,expenditures,2024-01-01T00:00:00Z,1611000000.0,WDRCV_US,US wood
+eia_seds_residential_annual,eia_seds_res:TERCV:US,expenditures,2024-01-01T00:00:00Z,333267900000.0,TERCV_US,US all

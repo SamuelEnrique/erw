@@ -1,0 +1,16 @@
+485c485
+< thirty_n_c910.json:pe05	none (none: no power forward, futures or swap price is held, and the ERW forecasts none. Held: the day)	Where will ERCOT North's August 2026 on-peak forward settle?
+---
+> thirty_n_c910.json:pe05	none (none: no power forward, futures or swap price is held, and the ERW forecasts none. Held: the day | the ERW answers from what was published, not forecasts)	Where will ERCOT North's August 2026 on-peak forward settle?
+530c530
+< thirty_p_c910.json:rb05	treasury_yield_year	Where will the 10-year Treasury yield end 2026?
+---
+> thirty_p_c910.json:rb05	none (none: the ERW answers from what was published, not forecasts)	Where will the 10-year Treasury yield end 2026?
+540c540
+< thirty_p_c910.json:rd05	none (none: )	Which climate tech accelerators turn out the most successful grid startups?
+---
+> thirty_p_c910.json:rd05	none (none: the ERW holds no table of startup accelerators or incubators, of the startups they took in)	Which climate tech accelerators turn out the most successful grid startups?
+545c545
+< thirty_p_c910.json:re05	none (none: )	Which way will the West hub's basis to ERCOT North move this winter?
+---
+> thirty_p_c910.json:re05	none (none: the ERW answers from what was published, not forecasts)	Which way will the West hub's basis to ERCOT North move this winter?

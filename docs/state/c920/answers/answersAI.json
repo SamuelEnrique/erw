@@ -1,0 +1,2017 @@
+{
+ "built": "2026-12-16T12:48:26Z",
+ "tables": {
+  "eia_petroleum_stocks_monthly": [
+   "# Retrieved: 20261021T231729Z (UTC) by warehouse/connectors/eia_petroleum_stocks.py; 0 requests of 19",
+   "# Source: eia:petroleum/stoc/ts U.S. Energy Information Administration, Petroleum Supply Monthly, product stocks (API v2, route petroleum/stoc/ts), https://www.eia.gov/petroleum/supply/monthly/",
+   "# File holds 18247 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "gas_balance_weekly": [
+   "# Retrieved: 20261106T082834Z (UTC), computed from the tables held; no request was made.",
+   "# Source: eia:natural-gas U.S. Energy Information Administration, Weekly Natural Gas Storage Report and Natural Gas Monthly",
+   "# File holds 40507 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia923_fuel_receipts": [
+   "# Retrieved: 20261023T064121Z (UTC) by warehouse/connectors/eia923_receipts.py",
+   "# Source: eia:eia923:fuel_receipts U.S. Energy Information Administration, Form EIA-923, Schedule 2 (page 5, fuel receipts and costs), https://www.eia.gov/electricity/data/eia923/",
+   "# File holds 36733 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ercot_sced_esr_hourly": [
+   "# Retrieved: 20261215T043734Z (UTC) by warehouse/connectors/ercot_sced_esr.py; each row's retrieved_at is when its zip was downloaded, vintage the day ERCOT published it (the operating day plus 60 days), source_url the zip. The zips are kept under warehouse/raw/ercot_60d_sced/zips/ with a manifest.",
+   "# Source: ercot:NP3-965-ER ERCOT, 60-Day SCED Disclosure Reports (report type 13052), https://www.ercot.com/mp/data-products/data-product-details?id=NP3-965-ER; document list https://www.ercot.com/misapp/servlets/IceDocListJsonWS?reportTypeId=13052",
+   "# File holds 1,637,727 rows; the approved ceiling is 9,000,000 stored rows in all. 3 resources have no settlement point in ercot_dam_esr_awards."
+  ],
+  "ercot_wind_solar_hsl_daily": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T152850Z (UTC) by warehouse/connectors/curtailment.py",
+   "# Source: ercot:np4_732_745 Wind and Solar Power Production, Hourly Averaged Actual and Forecasted Values (NP4-732-CD, NP4-745-CD), https://www.ercot.com/mp/data-products/data-product-details?id=NP4-732-CD, https://www.ercot.com/mp/data-products/data-product-details?id=NP4-745-CD",
+   "# File holds 462 rows, 2026-09-19T00:00:00Z to 2026-12-13T00:00:00Z. This run wrote 18 rows: 6 new, 12 replacing earlier rows with the same (entity, variable, ts_utc); 444 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "caiso_outlook_demand": [
+   "# Retrieved: 20261117T092317Z (UTC) by warehouse/connectors/caiso_outlook_demand.py",
+   "# Source: caiso:todays_outlook_demand California ISO, Today's Outlook, demand history files (https://www.caiso.com/outlook/history/YYYYMMDD/demand.csv)",
+   "# File holds 33927 rows, 2018-07-24T07:00:00Z to 2024-07-25T06:55:00Z. This run wrote 33927 rows: 33927 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "caiso_wind_solar_forecast": [
+   "# Retrieved: 20261215T174042Z (UTC) by warehouse/connectors/caiso_wind_solar_forecast.py",
+   "# Source: caiso:SLD_REN_FCST California ISO, OASIS, Wind and Solar Forecast (SLD_REN_FCST), https://oasis.caiso.com/mrioasis/logon.do",
+   "# File holds 359869 rows, 2023-06-01T07:00:00Z to 2026-12-15T06:00:00Z. This run wrote 2880 rows: 288 new, 2592 replacing earlier rows with the same (entity, variable, ts_utc); 356989 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "caiso_tie_flows_5min": [
+   "# Retrieved: 20261216T030020Z (UTC) by warehouse/connectors/caiso_tie_flows.py",
+   "# Source: caiso:ENE_EIM_TRANSFER_TIE California Independent System Operator (CAISO), OASIS EIM Transfer by Tie, real-time dispatch (RTD), five minutes, https://oasis.caiso.com/mrioasis/logon.do",
+   "# File holds 568224 rows, 2026-11-10T08:00:00Z to 2026-12-15T07:55:00Z (caiso_rtd: 568224 rows, 2026-11-10T08:00:00Z to 2026-12-15T07:55:00Z, 69 entities). This run wrote 35712 rows: 0 new, 35712 replacing earlier rows with the same (entity, variable, ts_utc); 532512 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in wareho"
+  ],
+  "blm_ca_renewable_rows": [
+   "# Retrieved: 20261023T124332Z (UTC) by warehouse/connectors/blm_renewable.py; the layers retrieved 2026-10-23T12:41:42Z",
+   "# Source: blm:ca_renewable_energy_projects U.S. Department of the Interior, Bureau of Land Management, California State Office, BLM CA Renewable Energy Projects, https://gis.blm.gov/caarcgis/rest/services/RenewableEnergy/BLM_CA_Renewable_Energy_Projects/FeatureServer",
+   "# File holds 57 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ercot_peak_premium_annual": [
+   "# Retrieved: 20261215T175752Z (UTC) by warehouse/derived/ercot_peak_premium.py",
+   "# Source: erw:ercot_peak_premium ERW derived metrics, ERCOT peak premium method (docs/methods/ercot_peak_premium.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_peak_premium.md",
+   "# File holds 5184 rows, 2015-01-01T00:00:00Z to 2026-01-01T00:00:00Z. This run wrote 5184 rows: 0 new, 5184 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "statcan_generation_class_annual": [
+   "# Retrieved: 20261024T114034Z (UTC) by warehouse/connectors/statcan_generation_class.py; the file retrieved 2026-10-24T11:38:34Z",
+   "# Source: statcan:25-10-0020-01 Statistics Canada, Table 25-10-0020-01, Electric power, annual generation by class of producer, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002001",
+   "# File holds 5937 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "bfe_ch_electricity_wednesdays": [
+   "# Retrieved: 20261026T045710Z (UTC) by warehouse/connectors/bfe_weekly_balance.py; the file retrieved 2026-10-26T04:52:40Z (last modified Fri, 18 Sep 2026 09:25:46 GMT)",
+   "# Source: bfe:ogd51 Swiss Federal Office of Energy (SFOE), ENSTAT: Wochenstatistik Elektrizitaetsbilanz, https://opendata.swiss/de/dataset/enstat-wochenstatistik-elektrizitatsbilanz-erzeugung-und-abgabe-elektrischer-energie-in-der-sch",
+   "# File holds 11154 rows, 2003-01-01T00:00:00Z to 2026-06-24T00:00:00Z. This run wrote 11154 rows: 11154 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "statat_austria_electricity_annual": [
+   "# Retrieved: 20261025T234002Z (UTC) by warehouse/connectors/statat_energy_balance.py; the file retrieved 2026-10-25T23:33:09Z; last modified 2025-11-07T08:00:30Z",
+   "# Source: statat:energy_balances_1970_2024 STATISTIK AUSTRIA, Energy balances Austria 1970-2024, sheet Electricity",
+   "# File holds 6675 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eurostat_industry_electricity_annual": [
+   "# Retrieved: 20261026T053156Z (UTC) by warehouse/connectors/eurostat_industry_electricity.py; the file retrieved 2026-10-26T05:28:27Z",
+   "# Source: eurostat:nrg_d_indq_n Eurostat, Energy consumption in industry by NACE Rev. 2 activity, quantities (nrg_d_indq_n), https://ec.europa.eu/eurostat/databrowser/view/nrg_d_indq_n/default/table",
+   "# File holds 8307 rows, 2017-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 8307 rows: 8307 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_renewable_capacity_annual": [
+   "# Retrieved: 20261023T225654Z (UTC) by warehouse/connectors/eurostat_res_capacity.py; the data retrieved 2026-10-23T22:50:58Z; Eurostat's last update 09/10/26 23:00:00",
+   "# Source: eurostat:nrg_inf_epcrw Eurostat, Electricity production capacities for renewables and wastes (nrg_inf_epcrw), https://ec.europa.eu/eurostat/databrowser/view/nrg_inf_epcrw/default/table",
+   "# File holds 49313 rows, 1990-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 49313 rows: 49313 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_electricity_production_annual": [
+   "# Retrieved: 20261024T112245Z (UTC) by warehouse/connectors/eurostat_electricity_production.py; the file retrieved 2026-10-24T10:51:35Z",
+   "# Source: eurostat:nrg_bal_peh Eurostat, Production of electricity and derived heat by type of fuel (nrg_bal_peh), gross electricity production, https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table",
+   "# File holds 73988 rows, 1990-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 73988 rows: 0 new, 73988 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "desnz_regional_renewable_capacity_annual": [
+   "# Retrieved: 20261025T130035Z (UTC) by warehouse/connectors/desnz_regional_renewable_capacity.py; the workbook retrieved 2026-10-25T12:56:48Z; last modified 2026-09-28T13:43:02Z",
+   "# Source: desnz:regional_renewable_capacity_2003_2025 Department for Energy Security and Net Zero, Regional Renewable Statistics: Regional installed capacity MW 2003-2025",
+   "# File holds 3157 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "statec_lu_supplier_mix_annual": [
+   "# Retrieved: 20261026T020104Z (UTC) by warehouse/connectors/statec_supplier_mix.py; the file retrieved 2026-10-26T01:59:35Z",
+   "# Source: statec:lustat_df_a4209 STATEC, LUSTAT, DF_A4209 National mix of electricity provided to the end-users (in %)",
+   "# File holds 196 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "bcrp_peru_electricity_monthly": [
+   "# Retrieved: 20261025T005601Z (UTC) by warehouse/connectors/bcrp_peru_electricity.py; the three responses retrieved 2026-10-25T00:53:45Z, 2026-10-25T00:53:51Z, 2026-10-25T00:53:57Z",
+   "# Source: bcrp_pe:bcrpdata_produccion_electricidad_departamento Banco Central de Reserva del Peru (BCRP), BCRPData, monthly series: Produccion de electricidad por departamento (RD13043DM to RD13067DM), source: Ministerio de Energia y Minas (MINEM)",
+   "# File holds 6450 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "asub_aland_electricity_sales_annual": [
+   "# Retrieved: 20261025T104743Z (UTC) by warehouse/connectors/asub_aland_sales.py; the answer retrieved 2026-10-25T10:46:02Z",
+   "# Source: asub_ax:MI010 Statistics and Research Aland (ASUB), Elforsaljningen efter ar, region, sald effekt och bransch",
+   "# File holds 603 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q641",
+   "question": "How much jet fuel do the country's tanks hold going into the holiday flights, against last year?",
+   "status": "answered",
+   "sentence": "Refused as asked: jet fuel is not in the stocks table. Held: at the end of July 2026, the newest month, the country's tanks held 214.6 million barrels of gasoline, 6.5% less than a year before and the least in any July since 2012.",
+   "figures": {
+    "gasoline_kbbl_2026_07": 214632.0,
+    "gasoline_kbbl_2025_07": 229626.0,
+    "gasoline_pct_on_2025": -6.529748373442034,
+    "gasoline_rank_july_2026": 11,
+    "distillate_kbbl_2026_07": 108797.0,
+    "distillate_kbbl_2025_07": 113157.0,
+    "newest_month": "2026-07",
+    "gasoline_lower_july_latest": "2012",
+    "gasoline_first_july_held": "2001"
+   },
+   "spec": [
+    [
+     "val",
+     "gasoline_kbbl_2026_07",
+     "g26"
+    ],
+    [
+     "val",
+     "gasoline_kbbl_2025_07",
+     "g25"
+    ],
+    [
+     "pct",
+     "gasoline_pct_on_2025",
+     "gasoline_kbbl_2026_07",
+     "gasoline_kbbl_2025_07"
+    ],
+    [
+     "rank",
+     "gasoline_rank_july_2026",
+     "gjul",
+     "2026"
+    ],
+    [
+     "val",
+     "distillate_kbbl_2026_07",
+     "d26"
+    ],
+    [
+     "val",
+     "distillate_kbbl_2025_07",
+     "d25"
+    ]
+   ],
+   "tables": [
+    "eia_petroleum_stocks_monthly"
+   ],
+   "careful": "Refused as asked: EIA's monthly stocks table in the warehouse holds gasoline, distillate, propane and residual fuel oil, not jet fuel. Held: total gasoline (MGTSTUS1) and distillate (MDISTUS1) at the end of July 2026, the newest month held, against July 2025, and every July from 2001, the first held.",
+   "note": ""
+  },
+  {
+   "id": "q642",
+   "question": "In the coldest week of last winter, how much more natural gas did the country use than in an ordinary week of that winter?",
+   "status": "answered",
+   "sentence": "Answered in part (weekly use is not held): in the week to 30 January 2026 the country drew 359 billion cubic feet of gas out of storage, 2.5 times the winter's median week (143), equal to the largest withdrawal of any week held since 2010 (the week to 5 January 2018).",
+   "figures": {
+    "winter_weeks": 13,
+    "largest_week": "2026-01-30",
+    "largest_change_bcf": -359.0,
+    "largest_withdrawal_bcf": 359.0,
+    "consumption_mmcf_2025_01": 3921586.0,
+    "consumption_mmcf_2026_01": 3789096.0,
+    "record_week": "2018-01-05",
+    "record_change_bcf": -359.0,
+    "record_withdrawal_bcf": 359.0,
+    "median_withdrawal_bcf": 143.0,
+    "largest_over_median": 2.5104895104895104,
+    "rank_since_2010": 1,
+    "weeks_equal_since_2010": 2,
+    "first_week_held": "2010-01-08"
+   },
+   "spec": [
+    [
+     "count",
+     "winter_weeks",
+     "win"
+    ],
+    [
+     "argmin",
+     "largest_week",
+     "win"
+    ],
+    [
+     "min",
+     "largest_change_bcf",
+     "win"
+    ],
+    [
+     "scale",
+     "largest_withdrawal_bcf",
+     "largest_change_bcf",
+     -1
+    ],
+    [
+     "val",
+     "consumption_mmcf_2025_01",
+     "c2025"
+    ],
+    [
+     "val",
+     "consumption_mmcf_2026_01",
+     "c2026"
+    ],
+    [
+     "argmin",
+     "record_week",
+     "rec"
+    ],
+    [
+     "min",
+     "record_change_bcf",
+     "rec"
+    ],
+    [
+     "scale",
+     "record_withdrawal_bcf",
+     "record_change_bcf",
+     -1
+    ]
+   ],
+   "tables": [
+    "gas_balance_weekly"
+   ],
+   "careful": "Answered in part: the warehouse holds no weekly use of gas. Held: the Lower 48's weekly net change in working gas in storage (EIA's Weekly Natural Gas Storage Report, the report's week, dated by its last day), 1 December 2025 to 28 February 2026: the largest withdrawal against the median week of that winter, and its place among every week held from 8 January 2010. A withdrawal is gas taken out of storage, not the gas burned. Monthly U.S. consumption beside it.",
+   "note": ""
+  },
+  {
+   "id": "q643",
+   "question": "What did America's power plants pay for natural gas delivered last December, against the December before?",
+   "status": "answered",
+   "sentence": "Answered in part (2025 only is held): power plants paid $4.99 per million Btu for gas delivered in December 2025, against $5.51 in January, the dearest month, and $4.01 over the year; EIA withholds the cost of 50% of the gas.",
+   "figures": {
+    "dearest_label": "1",
+    "dearest_usd": 5.513695208929327,
+    "cheapest_label": "9",
+    "cheapest_usd": 3.3184609075086042,
+    "usd_mmbtu_2025_year": 4.007577454440963,
+    "dearest_month": 1,
+    "cheapest_month": 9,
+    "usd_mmbtu_2025_12": 4.993192368502417,
+    "usd_mmbtu_2025_01": 5.513695208929327,
+    "receipts": 27537,
+    "receipts_with_cost": 20894,
+    "withheld_heat_share_pct": 49.64882173824761
+   },
+   "spec": [
+    [
+     "argmax",
+     "dearest_label",
+     "m"
+    ],
+    [
+     "max",
+     "dearest_usd",
+     "m"
+    ],
+    [
+     "argmin",
+     "cheapest_label",
+     "m"
+    ],
+    [
+     "min",
+     "cheapest_usd",
+     "m"
+    ],
+    [
+     "val",
+     "usd_mmbtu_2025_year",
+     "yr"
+    ]
+   ],
+   "tables": [
+    "eia923_fuel_receipts"
+   ],
+   "careful": "Answered in part: the warehouse's EIA-923 receipts table holds 2025 only, so December 2024 is not held. Held: each month of 2025, the cost of natural gas delivered to power plants weighted by its heat (Mcf times MMBtu per Mcf), USD per MMBtu (EIA's cents divided by 100). EIA withholds the cost of many receipts ('.'), about half the gas by heat, mostly at plants not regulated as utilities: they are counted and left out, so the price is that of the receipts with a cost. Rows: each month's weighted price, built from the receipts.",
+   "note": ""
+  },
+  {
+   "id": "q644",
+   "question": "On winter days, do Texas's grid batteries give the most power back in the morning or in the evening, against summer days?",
+   "status": "answered",
+   "sentence": "In the evening, in both seasons, but winter adds a morning peak: in February 2026 Texas's batteries gave back most from 6 pm (4,908 MWh in the hour on an average day), with a second peak from 7 am (2,539 MWh); in June to August the top hour was from 8 pm (7,680 MWh) and the morning's best only 818 MWh.",
+   "figures": {
+    "feb_top_label": "18",
+    "feb_top_mwh": 4908.327604749999,
+    "feb_morning_label": "7",
+    "feb_morning_mwh": 2539.4605681785715,
+    "feb_evening_label": "18",
+    "feb_evening_mwh": 4908.327604749999,
+    "sum_top_label": "20",
+    "sum_top_mwh": 7680.135613147728,
+    "sum_morning_label": "6",
+    "sum_morning_mwh": 818.3396836818182,
+    "sum_evening_label": "20",
+    "sum_evening_mwh": 7680.135613147728,
+    "feb_days": 28,
+    "feb_top_hour": 18,
+    "feb_morning_hour": 7,
+    "feb_evening_hour": 18,
+    "sum_days": 88,
+    "sum_top_hour": 20,
+    "sum_morning_hour": 6,
+    "sum_evening_hour": 20
+   },
+   "spec": [
+    [
+     "argmax",
+     "feb_top_label",
+     "feb"
+    ],
+    [
+     "max",
+     "feb_top_mwh",
+     "feb"
+    ],
+    [
+     "argmax",
+     "feb_morning_label",
+     "feb_m"
+    ],
+    [
+     "max",
+     "feb_morning_mwh",
+     "feb_m"
+    ],
+    [
+     "argmax",
+     "feb_evening_label",
+     "feb_e"
+    ],
+    [
+     "max",
+     "feb_evening_mwh",
+     "feb_e"
+    ],
+    [
+     "argmax",
+     "sum_top_label",
+     "sum"
+    ],
+    [
+     "max",
+     "sum_top_mwh",
+     "sum"
+    ],
+    [
+     "argmax",
+     "sum_morning_label",
+     "sum_m"
+    ],
+    [
+     "max",
+     "sum_morning_mwh",
+     "sum_m"
+    ],
+    [
+     "argmax",
+     "sum_evening_label",
+     "sum_e"
+    ],
+    [
+     "max",
+     "sum_evening_mwh",
+     "sum_e"
+    ]
+   ],
+   "tables": [
+    "ercot_sced_esr_hourly"
+   ],
+   "careful": "ERCOT's 60-day SCED disclosure: every storage resource's telemetered net output (positive is discharge), summed over resources each hour and set on the Central clock; the mean for each hour of the day, MWh. Winter is February 2026, the one winter month held (the table begins on 1 February 2026); summer is June to 27 August 2026. Telemetry, not the settlement meter. Rows: each hour's mean, built from the table.",
+   "note": ""
+  },
+  {
+   "id": "q645",
+   "question": "How much solar power can Texas's grid count on, on the shortest day of the year against the longest?",
+   "status": "answered",
+   "sentence": "Answered in part (neither solstice is held): Texas's solar fleet could make 166 GWh a day in the week to 13 December, against 258 GWh in the week from 19 September, 36% less.",
+   "figures": {
+    "days": 77,
+    "first7_mean_mwh": 257741.50857142857,
+    "last7_mean_mwh": 165586.17857142858,
+    "max_day": "2026-10-10",
+    "max_mwh": 297207.21,
+    "min_day": "2026-11-15",
+    "min_mwh": 74256.49,
+    "last7_on_first7_pct": -35.754943202895376,
+    "first_day": "2026-09-19",
+    "last_day": "2026-12-13"
+   },
+   "spec": [
+    [
+     "count",
+     "days",
+     "d"
+    ],
+    [
+     "mean",
+     "first7_mean_mwh",
+     "f7"
+    ],
+    [
+     "mean",
+     "last7_mean_mwh",
+     "l7"
+    ],
+    [
+     "argmax",
+     "max_day",
+     "d"
+    ],
+    [
+     "max",
+     "max_mwh",
+     "d"
+    ],
+    [
+     "argmin",
+     "min_day",
+     "d"
+    ],
+    [
+     "min",
+     "min_mwh",
+     "d"
+    ],
+    [
+     "pct",
+     "last7_on_first7_pct",
+     "last7_mean_mwh",
+     "first7_mean_mwh"
+    ]
+   ],
+   "tables": [
+    "ercot_wind_solar_hsl_daily"
+   ],
+   "careful": "Answered in part: the table holds ERCOT's daily solar High Sustained Limit (what the solar fleet could have produced) from 19 September to 13 December 2026 (77 days), so neither the longest day nor the shortest is held. Held: the first seven days against the last seven, and the highest and lowest day. Clouds move any one day; the fleet also grows.",
+   "note": ""
+  },
+  {
+   "id": "q646",
+   "question": "On December days, how much less does California's grid have to supply at midday than at the evening peak, this year against 2020?",
+   "status": "answered",
+   "sentence": "Refused as asked: the table holds California's demand only on 39 Flex Alert days, all from June to October, none in December. Held: the highest five-minute demand on them was 51,426 MW, on 6 September 2022.",
+   "figures": {
+    "days_with_rows": 39,
+    "max_demand_mw": 51426.0,
+    "max_demand_day": "2022-09-06",
+    "december_days": 0,
+    "months_held": "06,07,08,09,10",
+    "max_demand_ts": "2022-09-06T23:55:00Z"
+   },
+   "spec": [
+    [
+     "count",
+     "days_with_rows",
+     "day"
+    ],
+    [
+     "max",
+     "max_demand_mw",
+     "day"
+    ],
+    [
+     "argmax",
+     "max_demand_day",
+     "day"
+    ]
+   ],
+   "tables": [
+    "caiso_outlook_demand"
+   ],
+   "careful": "Refused as asked: the table holds CAISO's five-minute demand on the 39 Flex Alert days of 2018 to 2024 (June to October), none in December, and no net demand. Held: the days held and the highest demand on them. Rows: each day's highest interval.",
+   "note": ""
+  },
+  {
+   "id": "q647",
+   "question": "How far off is California's next-day forecast of its solar power in winter, against summer?",
+   "status": "answered",
+   "sentence": "Further off in winter: CAISO's next-day solar forecast missed by 13.5% of actual output in the winter of 2025-26 (16.5% and 16.6% the two winters before), against 8.5% in the summer of 2025 and 10.6% in 2026.",
+   "figures": {
+    "ab_w2023": 1005800.38402,
+    "ac_w2023": 6065000.72834,
+    "error_pct_w2023": 16.58368117451635,
+    "ab_w2024": 1278151.21343,
+    "ac_w2024": 7752759.71507,
+    "error_pct_w2024": 16.486403041042262,
+    "ab_w2025": 1070687.27019,
+    "ac_w2025": 7944425.34733,
+    "error_pct_w2025": 13.477214818940197,
+    "ab_s2024": 1144871.03181,
+    "ac_s2024": 14586580.359269999,
+    "error_pct_s2024": 7.848796658377964,
+    "ab_s2025": 1413317.47375,
+    "ac_s2025": 16541183.11735,
+    "error_pct_s2025": 8.544234494735598,
+    "ab_s2026": 1801895.61316,
+    "ac_s2026": 16998551.26964,
+    "error_pct_s2026": 10.600289310408751,
+    "first_month_held": "2023-06"
+   },
+   "spec": [
+    [
+     "val",
+     "ab_w2023",
+     "ab_w2023"
+    ],
+    [
+     "val",
+     "ac_w2023",
+     "ac_w2023"
+    ],
+    [
+     "share",
+     "error_pct_w2023",
+     "ab_w2023",
+     "ac_w2023"
+    ],
+    [
+     "val",
+     "ab_w2024",
+     "ab_w2024"
+    ],
+    [
+     "val",
+     "ac_w2024",
+     "ac_w2024"
+    ],
+    [
+     "share",
+     "error_pct_w2024",
+     "ab_w2024",
+     "ac_w2024"
+    ],
+    [
+     "val",
+     "ab_w2025",
+     "ab_w2025"
+    ],
+    [
+     "val",
+     "ac_w2025",
+     "ac_w2025"
+    ],
+    [
+     "share",
+     "error_pct_w2025",
+     "ab_w2025",
+     "ac_w2025"
+    ],
+    [
+     "val",
+     "ab_s2024",
+     "ab_s2024"
+    ],
+    [
+     "val",
+     "ac_s2024",
+     "ac_s2024"
+    ],
+    [
+     "share",
+     "error_pct_s2024",
+     "ab_s2024",
+     "ac_s2024"
+    ],
+    [
+     "val",
+     "ab_s2025",
+     "ab_s2025"
+    ],
+    [
+     "val",
+     "ac_s2025",
+     "ac_s2025"
+    ],
+    [
+     "share",
+     "error_pct_s2025",
+     "ab_s2025",
+     "ac_s2025"
+    ],
+    [
+     "val",
+     "ab_s2026",
+     "ab_s2026"
+    ],
+    [
+     "val",
+     "ac_s2026",
+     "ac_s2026"
+    ],
+    [
+     "share",
+     "error_pct_s2026",
+     "ab_s2026",
+     "ac_s2026"
+    ]
+   ],
+   "tables": [
+    "caiso_wind_solar_forecast"
+   ],
+   "careful": "CAISO's day-ahead solar forecast against actual solar output, hourly, by trading hub (SP15, NP15, ZP26), each hub-hour holding both and either above zero: the error is the sum of |forecast - actual| over the sum of actual. Winter is December to February, summer June to August, by the UTC month (a month's edge falls at night, when there is no sun). The table begins in June 2023, so summers 2024 to 2026 and winters 2023-24 to 2025-26. Rows: each season's sums, built from the table.",
+   "note": ""
+  },
+  {
+   "id": "q648",
+   "question": "On December evenings, how much of California's power comes in over its lines from other states?",
+   "status": "answered",
+   "sentence": "Answered in part (California's load is not in the table): on December evenings, 5 to 9 pm, the western market moved a net 518 MW into CAISO's area on average, most from Nevada's NV Energy (312 MW); at midday the flow ran the other way, 621 MW out.",
+   "figures": {
+    "evening_mean_mw": 517.8305952380953,
+    "midday_mean_mw": -621.2829166666667,
+    "top_partner": "NEVP",
+    "top_partner_mw": 312.2862797619048,
+    "december_days": 14,
+    "last_day": "2026-12-14"
+   },
+   "spec": [
+    [
+     "val",
+     "evening_mean_mw",
+     "ev"
+    ],
+    [
+     "val",
+     "midday_mean_mw",
+     "md"
+    ],
+    [
+     "argmax",
+     "top_partner",
+     "p"
+    ],
+    [
+     "max",
+     "top_partner_mw",
+     "p"
+    ]
+   ],
+   "tables": [
+    "caiso_tie_flows_5min"
+   ],
+   "careful": "Answered in part: the table holds the Western Energy Imbalance Market's five-minute transfers between balancing areas for the last 35 days, not California's load or its other imports, so no share. Held: the market's transfers into CAISO (every pair with CISO; A-B positive is A to B), summed over pairs each interval, December 2026 Pacific days held: the mean from 17:00 to 21:00 and from 10:00 to 14:00, and the partner sending the most in the evening. A pair left out for a short day is missing from that day's sums. These are market transfers, not metered flows. Rows: the means, built from the table.",
+   "note": ""
+  },
+  {
+   "id": "q649",
+   "question": "How many solar and wind projects hold rights to federal land in California, and how many megawatts?",
+   "status": "answered",
+   "sentence": "Answered in part (BLM gives no megawatts): 16 solar and 41 wind rights-of-way on California's public lands; 8 solar authorized and 8 pending, on 53,794 acres of BLM land.",
+   "figures": {
+    "solar": 16,
+    "wind": 41,
+    "solar_blm_acres": 53794.0,
+    "wind_blm_acres": 323079.0,
+    "rows": 57,
+    "capacity_given": 0,
+    "solar_authorized": 8,
+    "solar_pending": 8,
+    "solar_closed": 0,
+    "wind_authorized": 24,
+    "wind_pending": 15,
+    "wind_closed": 2
+   },
+   "spec": [
+    [
+     "count",
+     "solar",
+     "solar"
+    ],
+    [
+     "count",
+     "wind",
+     "wind"
+    ],
+    [
+     "sum",
+     "solar_blm_acres",
+     "solar"
+    ],
+    [
+     "sum",
+     "wind_blm_acres",
+     "wind"
+    ]
+   ],
+   "tables": [
+    "blm_ca_renewable_rows"
+   ],
+   "careful": "Answered in part: the Bureau of Land Management gives no capacity, so no megawatts. Held: California's renewable rights-of-way on public lands (verified and preliminary layers, retrieved 23 October 2026), counted by commodity (BLM's two spellings of solar joined) and disposition, with the acres of public land BLM names (a blank is counted as none). Wind's rows include 19 test sites.",
+   "note": ""
+  },
+  {
+   "id": "q650",
+   "question": "How much more did power cost in Texas's busiest hours than in all hours this year, against earlier years?",
+   "status": "answered",
+   "sentence": "Texas's evening hours (4 to 9 pm) cost 1.45 times the year's average in 2026 ($46.07 against $31.85 a MWh), about as in 2025; the typical evening price now sits $13.80 above midday's, against about nothing in 2015 (14 cents below).",
+   "figures": {
+    "p2015": 29.280504,
+    "a2015": 24.048118,
+    "ratio_2015": 1.2175798538580027,
+    "p2020": 30.912052,
+    "a2020": 21.351975,
+    "ratio_2020": 1.4477373638738338,
+    "p2021": 163.240818,
+    "a2021": 148.656804,
+    "ratio_2021": 1.0981052572608785,
+    "p2023": 128.032374,
+    "a2023": 48.138328,
+    "ratio_2023": 2.6596763809495005,
+    "p2024": 50.54624,
+    "a2024": 26.471538,
+    "ratio_2024": 1.9094561109369619,
+    "p2025": 47.870501,
+    "a2025": 32.269619,
+    "ratio_2025": 1.4834541740328573,
+    "p2026": 46.069,
+    "a2026": 31.845222,
+    "ratio_2026": 1.4466534414487675,
+    "gap_2015": -0.14,
+    "gap_2020": 0.625,
+    "gap_2024": 8.285,
+    "gap_2025": 13.65,
+    "gap_2026": 13.8,
+    "pm_2015": 24.07,
+    "md_2015": 24.21,
+    "medratio_2015": 0.9942172655927303,
+    "pm_2016": 21.65,
+    "md_2016": 21.585,
+    "medratio_2016": 1.0030113504748668,
+    "pm_2017": 23.48,
+    "md_2017": 23.06,
+    "medratio_2017": 1.018213356461405,
+    "pm_2018": 27.38,
+    "md_2018": 27.13,
+    "medratio_2018": 1.009214891264283,
+    "pm_2019": 23.05,
+    "md_2019": 22.535,
+    "medratio_2019": 1.0228533392500554,
+    "pm_2020": 19.385,
+    "md_2020": 18.76,
+    "medratio_2020": 1.033315565031983,
+    "pm_2021": 32.175,
+    "md_2021": 29.2,
+    "medratio_2021": 1.1018835616438356,
+    "pm_2022": 59.5,
+    "md_2022": 45.82,
+    "medratio_2022": 1.2985595809690091,
+    "pm_2023": 27.795,
+    "md_2023": 22.11,
+    "medratio_2023": 1.257123473541384,
+    "pm_2024": 26.765,
+    "md_2024": 18.48,
+    "medratio_2024": 1.4483225108225108,
+    "pm_2025": 36.115,
+    "md_2025": 22.465,
+    "medratio_2025": 1.6076118406409972,
+    "pm_2026": 33.97,
+    "md_2026": 20.17,
+    "medratio_2026": 1.6841844323252353,
+    "peak_median_2026": 33.97,
+    "midday_median_2026": 20.17,
+    "gap_max_year": "2026",
+    "peak_mean_2026": 46.069,
+    "all_mean_2026": 31.845222,
+    "n_intervals_2026": 33408.0
+   },
+   "spec": [
+    [
+     "val",
+     "p2015",
+     "p2015"
+    ],
+    [
+     "val",
+     "a2015",
+     "a2015"
+    ],
+    [
+     "ratio",
+     "ratio_2015",
+     "p2015",
+     "a2015"
+    ],
+    [
+     "val",
+     "p2020",
+     "p2020"
+    ],
+    [
+     "val",
+     "a2020",
+     "a2020"
+    ],
+    [
+     "ratio",
+     "ratio_2020",
+     "p2020",
+     "a2020"
+    ],
+    [
+     "val",
+     "p2021",
+     "p2021"
+    ],
+    [
+     "val",
+     "a2021",
+     "a2021"
+    ],
+    [
+     "ratio",
+     "ratio_2021",
+     "p2021",
+     "a2021"
+    ],
+    [
+     "val",
+     "p2023",
+     "p2023"
+    ],
+    [
+     "val",
+     "a2023",
+     "a2023"
+    ],
+    [
+     "ratio",
+     "ratio_2023",
+     "p2023",
+     "a2023"
+    ],
+    [
+     "val",
+     "p2024",
+     "p2024"
+    ],
+    [
+     "val",
+     "a2024",
+     "a2024"
+    ],
+    [
+     "ratio",
+     "ratio_2024",
+     "p2024",
+     "a2024"
+    ],
+    [
+     "val",
+     "p2025",
+     "p2025"
+    ],
+    [
+     "val",
+     "a2025",
+     "a2025"
+    ],
+    [
+     "ratio",
+     "ratio_2025",
+     "p2025",
+     "a2025"
+    ],
+    [
+     "val",
+     "p2026",
+     "p2026"
+    ],
+    [
+     "val",
+     "a2026",
+     "a2026"
+    ],
+    [
+     "ratio",
+     "ratio_2026",
+     "p2026",
+     "a2026"
+    ],
+    [
+     "val",
+     "gap_2015",
+     "g2015"
+    ],
+    [
+     "val",
+     "gap_2020",
+     "g2020"
+    ],
+    [
+     "val",
+     "gap_2024",
+     "g2024"
+    ],
+    [
+     "val",
+     "gap_2025",
+     "g2025"
+    ],
+    [
+     "val",
+     "gap_2026",
+     "g2026"
+    ],
+    [
+     "val",
+     "pm_2015",
+     "pm2015"
+    ],
+    [
+     "val",
+     "md_2015",
+     "md2015"
+    ],
+    [
+     "ratio",
+     "medratio_2015",
+     "pm_2015",
+     "md_2015"
+    ],
+    [
+     "val",
+     "pm_2016",
+     "pm2016"
+    ],
+    [
+     "val",
+     "md_2016",
+     "md2016"
+    ],
+    [
+     "ratio",
+     "medratio_2016",
+     "pm_2016",
+     "md_2016"
+    ],
+    [
+     "val",
+     "pm_2017",
+     "pm2017"
+    ],
+    [
+     "val",
+     "md_2017",
+     "md2017"
+    ],
+    [
+     "ratio",
+     "medratio_2017",
+     "pm_2017",
+     "md_2017"
+    ],
+    [
+     "val",
+     "pm_2018",
+     "pm2018"
+    ],
+    [
+     "val",
+     "md_2018",
+     "md2018"
+    ],
+    [
+     "ratio",
+     "medratio_2018",
+     "pm_2018",
+     "md_2018"
+    ],
+    [
+     "val",
+     "pm_2019",
+     "pm2019"
+    ],
+    [
+     "val",
+     "md_2019",
+     "md2019"
+    ],
+    [
+     "ratio",
+     "medratio_2019",
+     "pm_2019",
+     "md_2019"
+    ],
+    [
+     "val",
+     "pm_2020",
+     "pm2020"
+    ],
+    [
+     "val",
+     "md_2020",
+     "md2020"
+    ],
+    [
+     "ratio",
+     "medratio_2020",
+     "pm_2020",
+     "md_2020"
+    ],
+    [
+     "val",
+     "pm_2021",
+     "pm2021"
+    ],
+    [
+     "val",
+     "md_2021",
+     "md2021"
+    ],
+    [
+     "ratio",
+     "medratio_2021",
+     "pm_2021",
+     "md_2021"
+    ],
+    [
+     "val",
+     "pm_2022",
+     "pm2022"
+    ],
+    [
+     "val",
+     "md_2022",
+     "md2022"
+    ],
+    [
+     "ratio",
+     "medratio_2022",
+     "pm_2022",
+     "md_2022"
+    ],
+    [
+     "val",
+     "pm_2023",
+     "pm2023"
+    ],
+    [
+     "val",
+     "md_2023",
+     "md2023"
+    ],
+    [
+     "ratio",
+     "medratio_2023",
+     "pm_2023",
+     "md_2023"
+    ],
+    [
+     "val",
+     "pm_2024",
+     "pm2024"
+    ],
+    [
+     "val",
+     "md_2024",
+     "md2024"
+    ],
+    [
+     "ratio",
+     "medratio_2024",
+     "pm_2024",
+     "md_2024"
+    ],
+    [
+     "val",
+     "pm_2025",
+     "pm2025"
+    ],
+    [
+     "val",
+     "md_2025",
+     "md2025"
+    ],
+    [
+     "ratio",
+     "medratio_2025",
+     "pm_2025",
+     "md_2025"
+    ],
+    [
+     "val",
+     "pm_2026",
+     "pm2026"
+    ],
+    [
+     "val",
+     "md_2026",
+     "md2026"
+    ],
+    [
+     "ratio",
+     "medratio_2026",
+     "pm_2026",
+     "md_2026"
+    ],
+    [
+     "val",
+     "peak_median_2026",
+     "pm2026"
+    ],
+    [
+     "val",
+     "midday_median_2026",
+     "md2026"
+    ],
+    [
+     "argmax",
+     "gap_max_year",
+     "gap"
+    ],
+    [
+     "scale",
+     "peak_mean_2026",
+     "p2026",
+     1
+    ],
+    [
+     "scale",
+     "all_mean_2026",
+     "a2026",
+     1
+    ],
+    [
+     "val",
+     "n_intervals_2026",
+     "n2026"
+    ]
+   ],
+   "tables": [
+    "ercot_peak_premium_annual"
+   ],
+   "careful": "The ERW's derived peak-premium table, from ERCOT's real-time prices at the bus-average hub, by ERCOT operating year (Central): the mean price in the peak block (16:00 to 21:00) over the mean of every interval, and the peak block's median less the midday block's (12:00 to 16:00). 2026 runs to the last interval held (33,408 of the year's 35,040). A mean carries the year's spikes (2021's February storm).",
+   "note": ""
+  },
+  {
+   "id": "q651",
+   "question": "How much of Canada's electricity do factories, mines and other industries make for themselves, against the utilities?",
+   "status": "answered",
+   "sentence": "About a tenth: Canada's industries made 66.6 TWh of their own electricity in 2025, 10.4% of all generation, the highest share of any year from 2005, the first held (7.9% then); Alberta's industry, oil sands among it, made 40% of that.",
+   "figures": {
+    "i2005": 47853169.0,
+    "t2005": 604369965.0,
+    "industries_share_pct_2005": 7.917860213321487,
+    "i2015": 63945021.0,
+    "t2015": 640327058.0,
+    "industries_share_pct_2015": 9.986306247892465,
+    "i2024": 60924362.0,
+    "t2024": 621610450.0,
+    "industries_share_pct_2024": 9.801051768032536,
+    "i2025": 66575028.0,
+    "t2025": 639456390.0,
+    "industries_share_pct_2025": 10.411191293279593,
+    "industries_mwh_2025": 66575028.0,
+    "all_mwh_2025": 639456390.0,
+    "ab_industries_mwh_2025": 26361818.0,
+    "ab_industries_mwh_2005": 6429818.0,
+    "ab_all_mwh_2025": 91706124.0,
+    "ab_share_of_industries_pct_2025": 39.59715645932586,
+    "ab_industries_share_of_ab_pct_2025": 28.745973387775063,
+    "highest_year": "2025",
+    "highest_pct": 10.411191293279593
+   },
+   "spec": [
+    [
+     "val",
+     "i2005",
+     "ca_industries2005"
+    ],
+    [
+     "val",
+     "t2005",
+     "ca_all2005"
+    ],
+    [
+     "share",
+     "industries_share_pct_2005",
+     "i2005",
+     "t2005"
+    ],
+    [
+     "val",
+     "i2015",
+     "ca_industries2015"
+    ],
+    [
+     "val",
+     "t2015",
+     "ca_all2015"
+    ],
+    [
+     "share",
+     "industries_share_pct_2015",
+     "i2015",
+     "t2015"
+    ],
+    [
+     "val",
+     "i2024",
+     "ca_industries2024"
+    ],
+    [
+     "val",
+     "t2024",
+     "ca_all2024"
+    ],
+    [
+     "share",
+     "industries_share_pct_2024",
+     "i2024",
+     "t2024"
+    ],
+    [
+     "val",
+     "i2025",
+     "ca_industries2025"
+    ],
+    [
+     "val",
+     "t2025",
+     "ca_all2025"
+    ],
+    [
+     "share",
+     "industries_share_pct_2025",
+     "i2025",
+     "t2025"
+    ],
+    [
+     "scale",
+     "industries_mwh_2025",
+     "i2025",
+     1
+    ],
+    [
+     "scale",
+     "all_mwh_2025",
+     "t2025",
+     1
+    ],
+    [
+     "val",
+     "ab_industries_mwh_2025",
+     "ab_industries2025"
+    ],
+    [
+     "val",
+     "ab_industries_mwh_2005",
+     "ab_industries2005"
+    ],
+    [
+     "val",
+     "ab_all_mwh_2025",
+     "ab_all2025"
+    ],
+    [
+     "share",
+     "ab_share_of_industries_pct_2025",
+     "ab_industries_mwh_2025",
+     "industries_mwh_2025"
+    ],
+    [
+     "share",
+     "ab_industries_share_of_ab_pct_2025",
+     "ab_industries_mwh_2025",
+     "ab_all_mwh_2025"
+    ]
+   ],
+   "tables": [
+    "statcan_generation_class_annual"
+   ],
+   "careful": "Statistics Canada, table 25-10-0020-01: generation by class of producer (electric utilities, industries), all types, 2005 to 2025. Industries' generation over all classes. A figure StatCan suppresses has no row.",
+   "note": ""
+  },
+  {
+   "id": "q652",
+   "question": "On winter Wednesdays, how much of Switzerland's electricity comes from its nuclear plants, against summer Wednesdays?",
+   "status": "answered",
+   "sentence": "About a quarter: on the Wednesdays of last winter (December 2025 to February 2026) Switzerland's nuclear plants made 27% of its electricity, against 18% on summer Wednesdays in 2025; the winter before it was 36%.",
+   "figures": {
+    "nu_winter_2025_26": 610202.0,
+    "ge_winter_2025_26": 2252355.0,
+    "nuclear_share_pct_winter_2025_26": 27.091732875146235,
+    "nu_summer_2025": 523751.0,
+    "ge_summer_2025": 2836655.0,
+    "nuclear_share_pct_summer_2025": 18.463683458157583,
+    "nu_winter_2024_25": 921360.0,
+    "ge_winter_2024_25": 2577693.0,
+    "nuclear_share_pct_winter_2024_25": 35.74358932580412,
+    "nu_summer_2024": 767465.0,
+    "ge_summer_2024": 3547750.0,
+    "nuclear_share_pct_summer_2024": 21.632443097738,
+    "wednesdays_winter_2025_26": 13,
+    "nuclear_mwh_mean_winter_2025_26": 46938.61538461538,
+    "wednesdays_summer_2025": 13,
+    "nuclear_mwh_mean_summer_2025": 40288.53846153846,
+    "wednesdays_winter_2024_25": 13,
+    "nuclear_mwh_mean_winter_2024_25": 70873.84615384616,
+    "wednesdays_summer_2024": 13,
+    "nuclear_mwh_mean_summer_2024": 59035.769230769234,
+    "last_day": "2026-06-24"
+   },
+   "spec": [
+    [
+     "val",
+     "nu_winter_2025_26",
+     "nu_winter_2025_26"
+    ],
+    [
+     "val",
+     "ge_winter_2025_26",
+     "ge_winter_2025_26"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_winter_2025_26",
+     "nu_winter_2025_26",
+     "ge_winter_2025_26"
+    ],
+    [
+     "val",
+     "nu_summer_2025",
+     "nu_summer_2025"
+    ],
+    [
+     "val",
+     "ge_summer_2025",
+     "ge_summer_2025"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_summer_2025",
+     "nu_summer_2025",
+     "ge_summer_2025"
+    ],
+    [
+     "val",
+     "nu_winter_2024_25",
+     "nu_winter_2024_25"
+    ],
+    [
+     "val",
+     "ge_winter_2024_25",
+     "ge_winter_2024_25"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_winter_2024_25",
+     "nu_winter_2024_25",
+     "ge_winter_2024_25"
+    ],
+    [
+     "val",
+     "nu_summer_2024",
+     "nu_summer_2024"
+    ],
+    [
+     "val",
+     "ge_summer_2024",
+     "ge_summer_2024"
+    ],
+    [
+     "share",
+     "nuclear_share_pct_summer_2024",
+     "nu_summer_2024",
+     "ge_summer_2024"
+    ]
+   ],
+   "tables": [
+    "bfe_ch_electricity_wednesdays"
+   ],
+   "careful": "The Swiss Federal Office of Energy's weekly balance, each Wednesday: nuclear over the sum of the generation types held that day (through 2024 run of river, storage hydro, nuclear and other; from 2025 run of river, storage hydro, nuclear, thermal, wind and solar), winter (December to February) against summer (June to August). A Wednesday is one day a week, not the whole week. The table does not say why a plant is out. Rows: each season's sums, built from the table.",
+   "note": ""
+  },
+  {
+   "id": "q653",
+   "question": "Does Austria bring in more electricity than it sends out, and how has that changed in twenty years?",
+   "status": "answered",
+   "sentence": "Not any more: in 2024 Austria sent out 6.8 TWh more electricity than it brought in, the most in any year since 1970, after being a net buyer every year from 2001 to 2022 (it bought 3.1 TWh net in 2004 and 10.1 TWh in 2015).",
+   "figures": {
+    "ex2004": 13548269.552,
+    "im2004": 16628570.049,
+    "net_exports_mwh_2004": -3080300.4970000014,
+    "ex2023": 21621980.325,
+    "im2023": 21550340.514,
+    "net_exports_mwh_2023": 71639.81100000069,
+    "ex2024": 25702784.297,
+    "im2024": 18922952.203,
+    "net_exports_mwh_2024": 6779832.093999997,
+    "imports_mwh_2024": 18922952.203,
+    "exports_mwh_2024": 25702784.297,
+    "last_net_export_year_before_2023": "2000",
+    "largest_net_export_year": "2024",
+    "largest_net_export_mwh": 6779832.093999997,
+    "largest_net_import_year": "2015",
+    "largest_net_import_mwh": 10061516.954
+   },
+   "spec": [
+    [
+     "val",
+     "ex2004",
+     "ex2004"
+    ],
+    [
+     "val",
+     "im2004",
+     "im2004"
+    ],
+    [
+     "diff",
+     "net_exports_mwh_2004",
+     "ex2004",
+     "im2004"
+    ],
+    [
+     "val",
+     "ex2023",
+     "ex2023"
+    ],
+    [
+     "val",
+     "im2023",
+     "im2023"
+    ],
+    [
+     "diff",
+     "net_exports_mwh_2023",
+     "ex2023",
+     "im2023"
+    ],
+    [
+     "val",
+     "ex2024",
+     "ex2024"
+    ],
+    [
+     "val",
+     "im2024",
+     "im2024"
+    ],
+    [
+     "diff",
+     "net_exports_mwh_2024",
+     "ex2024",
+     "im2024"
+    ],
+    [
+     "scale",
+     "imports_mwh_2024",
+     "im2024",
+     1
+    ],
+    [
+     "scale",
+     "exports_mwh_2024",
+     "ex2024",
+     1
+    ]
+   ],
+   "tables": [
+    "statat_austria_electricity_annual"
+   ],
+   "careful": "Statistics Austria's energy balance, sheet Electricity: exports less imports, each year 1970 to 2024 (2024 the newest). Physical trade across the border.",
+   "note": ""
+  },
+  {
+   "id": "q654",
+   "question": "Did Germany's industry use less electricity after the gas crisis, and has it come back?",
+   "status": "answered",
+   "sentence": "Less, and not back: German industry used 190.6 TWh of electricity in 2024, 13% less than in 2021 and flat on 2023; aluminium used 49% less and chemicals 14% less.",
+   "figures": {
+    "total_mwh_2021": 219328000.0,
+    "total_mwh_2022": 206135000.0,
+    "total_mwh_2023": 190458000.0,
+    "total_mwh_2024": 190603000.0,
+    "pct_2024_on_2021": -13.09682302305223,
+    "pct_2024_on_2023": 0.07613227063183459,
+    "c20_2021": 50462000.0,
+    "c20_2024": 43345000.0,
+    "chem_pct_2024_on_2021": -14.10368197851849,
+    "alu_2021": 9989000.0,
+    "alu_2024": 5140000.0,
+    "alu_pct_2024_on_2021": -48.54339773751126,
+    "years_held": "2020,2021,2022,2023,2024"
+   },
+   "spec": [
+    [
+     "val",
+     "total_mwh_2021",
+     "TOTAL_2021"
+    ],
+    [
+     "val",
+     "total_mwh_2022",
+     "TOTAL_2022"
+    ],
+    [
+     "val",
+     "total_mwh_2023",
+     "TOTAL_2023"
+    ],
+    [
+     "val",
+     "total_mwh_2024",
+     "TOTAL_2024"
+    ],
+    [
+     "pct",
+     "pct_2024_on_2021",
+     "total_mwh_2024",
+     "total_mwh_2021"
+    ],
+    [
+     "pct",
+     "pct_2024_on_2023",
+     "total_mwh_2024",
+     "total_mwh_2023"
+    ],
+    [
+     "val",
+     "c20_2021",
+     "C20_2021"
+    ],
+    [
+     "val",
+     "c20_2024",
+     "C20_2024"
+    ],
+    [
+     "pct",
+     "chem_pct_2024_on_2021",
+     "c20_2024",
+     "c20_2021"
+    ],
+    [
+     "val",
+     "alu_2021",
+     "C2442_2021"
+    ],
+    [
+     "val",
+     "alu_2024",
+     "C2442_2024"
+    ],
+    [
+     "pct",
+     "alu_pct_2024_on_2021",
+     "alu_2024",
+     "alu_2021"
+    ]
+   ],
+   "tables": [
+    "eurostat_industry_electricity_annual"
+   ],
+   "careful": "Eurostat, energy consumption in industry by activity (nrg_d_indq_n), electricity: Germany's TOTAL of the activities it lists, 2021 to 2024 (2024 the newest). 2020 is held but set aside: its construction (F) is zero, a split not reported. Chemicals (C20) and aluminium (C2442) beside it. Use, not output: a fall can be less made or made with less.",
+   "note": ""
+  },
+  {
+   "id": "q655",
+   "question": "Which EU country added the most wind power capacity in the newest year held, and how do the EU's additions compare with its best year?",
+   "status": "answered",
+   "sentence": "Germany: its wind capacity grew by 3,307 MW in 2024, the most of any member, and the EU's by 15.3 GW, close to its best year, 2022 (15.9 GW).",
+   "figures": {
+    "top_country_2024": "DE",
+    "top_country_mw_2024": 3307.0,
+    "members_with_both_years": 27,
+    "eu_best_year": "2022",
+    "eu_best_mw": 15883.258999999991,
+    "eu_capacity_mw_2024": 231146.179,
+    "eu_add_mw_2024": 15315.295000000013
+   },
+   "spec": [
+    [
+     "argmax",
+     "top_country_2024",
+     "add"
+    ],
+    [
+     "max",
+     "top_country_mw_2024",
+     "add"
+    ],
+    [
+     "count",
+     "members_with_both_years",
+     "add"
+    ],
+    [
+     "argmax",
+     "eu_best_year",
+     "eua"
+    ],
+    [
+     "max",
+     "eu_best_mw",
+     "eua"
+    ],
+    [
+     "val",
+     "eu_capacity_mw_2024",
+     "eu24"
+    ]
+   ],
+   "tables": [
+    "eurostat_renewable_capacity_annual"
+   ],
+   "careful": "Eurostat, electricity production capacities for renewables (nrg_inf_epcrw), wind (RA300), net capacity at the year's end, MW, to 2024 (the newest): each member's end of 2024 less its end of 2023, and the EU27 aggregate's change each year from 1991. A net change: new turbines less those taken down. Rows: the changes, built from the table.",
+   "note": ""
+  },
+  {
+   "id": "q656",
+   "question": "How much electricity did France's nuclear plants make in the newest year held, against the low of 2022 and against 2019?",
+   "status": "answered",
+   "sentence": "France's reactors made 380 TWh in 2024, 29% more than in 2022, their lowest year since 1990 (295 TWh), and 5% short of 2019; 67% of France's electricity.",
+   "figures": {
+    "nuclear_mwh_2019": 399011587.0,
+    "nuclear_mwh_2022": 294731038.0,
+    "nuclear_mwh_2024": 380451093.0,
+    "pct_2024_on_2022": 29.084162829162217,
+    "pct_2024_on_2019": -4.651617798758312,
+    "highest_year": "2005",
+    "highest_mwh": 451529000.0,
+    "lowest_since_1990_year": "2022",
+    "total_2024": 570904315.0,
+    "share_pct_2024": 66.64008013321812
+   },
+   "spec": [
+    [
+     "val",
+     "nuclear_mwh_2019",
+     "n2019"
+    ],
+    [
+     "val",
+     "nuclear_mwh_2022",
+     "n2022"
+    ],
+    [
+     "val",
+     "nuclear_mwh_2024",
+     "n2024"
+    ],
+    [
+     "pct",
+     "pct_2024_on_2022",
+     "nuclear_mwh_2024",
+     "nuclear_mwh_2022"
+    ],
+    [
+     "pct",
+     "pct_2024_on_2019",
+     "nuclear_mwh_2024",
+     "nuclear_mwh_2019"
+    ],
+    [
+     "argmax",
+     "highest_year",
+     "n"
+    ],
+    [
+     "max",
+     "highest_mwh",
+     "n"
+    ],
+    [
+     "argmin",
+     "lowest_since_1990_year",
+     "n"
+    ],
+    [
+     "val",
+     "total_2024",
+     "t2024"
+    ],
+    [
+     "share",
+     "share_pct_2024",
+     "nuclear_mwh_2024",
+     "total_2024"
+    ]
+   ],
+   "tables": [
+    "eurostat_electricity_production_annual"
+   ],
+   "careful": "Eurostat, gross electricity production by fuel (nrg_bal_peh), nuclear heat (N900H), France, 1990 to 2024 (2024 the newest). Gross: before the plants' own use.",
+   "note": ""
+  },
+  {
+   "id": "q657",
+   "question": "Which region of the UK added the most solar capacity in the newest year held?",
+   "status": "answered",
+   "sentence": "The South East: it added 735 MW of solar in 2025, 30% of the UK's 2,485 MW, ahead of the South West (376 MW), which still holds the most (4,398 MW).",
+   "figures": {
+    "top_region": "south_east",
+    "top_region_mw": 735.1759999999999,
+    "uk_add_mw": 2485.0600000000013,
+    "top_share_of_uk_pct": 29.583832985923863,
+    "largest_region_2025": "south_west",
+    "largest_region_mw_2025": 4397.657,
+    "second_add_region": "south_west",
+    "second_add_mw": 375.5970000000002
+   },
+   "spec": [
+    [
+     "argmax",
+     "top_region",
+     "add"
+    ],
+    [
+     "max",
+     "top_region_mw",
+     "add"
+    ],
+    [
+     "val",
+     "uk_add_mw",
+     "uk"
+    ],
+    [
+     "share",
+     "top_share_of_uk_pct",
+     "top_region_mw",
+     "uk_add_mw"
+    ],
+    [
+     "argmax",
+     "largest_region_2025",
+     "cap25"
+    ],
+    [
+     "max",
+     "largest_region_mw_2025",
+     "cap25"
+    ]
+   ],
+   "tables": [
+    "desnz_regional_renewable_capacity_annual"
+   ],
+   "careful": "DESNZ, Regional Renewable Statistics: installed solar capacity at 31 December, MW, by region (England's nine, Scotland, Wales, Northern Ireland; 'other sites' not placed in a region left out), end of 2025 less end of 2024 (2025 the newest). Rows: the changes, built from the table, and each region's capacity at the end of 2025.",
+   "note": ""
+  },
+  {
+   "id": "q658",
+   "question": "How much of the electricity Luxembourg's suppliers sell comes from renewable sources, against ten years ago?",
+   "status": "answered",
+   "sentence": "Two thirds: 66.5% of the electricity Luxembourg's suppliers sold in 2024 was renewable by their disclosed mix, against 60.4% in 2014 and 21.3% in 2009; hydro alone 48.8%.",
+   "figures": {
+    "renewable_pct_2009": 21.3,
+    "renewable_pct_2014": 60.4,
+    "renewable_pct_2024": 66.5,
+    "highest_year": "2023",
+    "highest_pct": 68.1,
+    "hydro_pct_2024": 48.8,
+    "fossil_pct_2024": 20.9
+   },
+   "spec": [
+    [
+     "val",
+     "renewable_pct_2009",
+     "l03_2009"
+    ],
+    [
+     "val",
+     "renewable_pct_2014",
+     "l03_2014"
+    ],
+    [
+     "val",
+     "renewable_pct_2024",
+     "l03_2024"
+    ],
+    [
+     "argmax",
+     "highest_year",
+     "r"
+    ],
+    [
+     "max",
+     "highest_pct",
+     "r"
+    ],
+    [
+     "val",
+     "hydro_pct_2024",
+     "sl07_2024"
+    ],
+    [
+     "val",
+     "fossil_pct_2024",
+     "l01_2024"
+    ]
+   ],
+   "tables": [
+    "statec_lu_supplier_mix_annual"
+   ],
+   "careful": "STATEC (LUSTAT DF_A4209): the mix of the electricity supplied to Luxembourg's end users by source, as suppliers disclose it, per cent, 2009 to 2024 (2024 the newest). The suppliers' disclosed mix, largely bought with certificates of origin: not the generation in Luxembourg.",
+   "note": ""
+  },
+  {
+   "id": "q659",
+   "question": "In which month does Peru make the most electricity, and did 2025 make more than 2024?",
+   "status": "answered",
+   "sentence": "Most often December (the top month in 16 of the 21 years from 2005, in Peru's summer); and yes, 2025 made 65.1 TWh, 2.4% more than 2024, and January to June 2026 4.6% more again.",
+   "figures": {
+    "total_mwh_2025": 65109261.055,
+    "total_mwh_2024": 63565113.14,
+    "pct_2025_on_2024": 2.429238050122029,
+    "top_month_2025": "2025-03",
+    "h1_2025": 32366680.155,
+    "h1_2026": 33859037.392,
+    "months_2026": 6,
+    "pct_h1_2026_on_2025": 4.610782538874192,
+    "most_often_top_month": "12",
+    "most_often_top_count": 16,
+    "top_month_kinds": 4
+   },
+   "spec": [
+    [
+     "sum",
+     "total_mwh_2025",
+     "t2025"
+    ],
+    [
+     "sum",
+     "total_mwh_2024",
+     "t2024"
+    ],
+    [
+     "pct",
+     "pct_2025_on_2024",
+     "total_mwh_2025",
+     "total_mwh_2024"
+    ],
+    [
+     "argmax",
+     "top_month_2025",
+     "t2025"
+    ],
+    [
+     "sum",
+     "h1_2025",
+     "h2025"
+    ],
+    [
+     "sum",
+     "h1_2026",
+     "h2026"
+    ],
+    [
+     "count",
+     "months_2026",
+     "h2026"
+    ],
+    [
+     "pct",
+     "pct_h1_2026_on_2025",
+     "h1_2026",
+     "h1_2025"
+    ]
+   ],
+   "tables": [
+    "bcrp_peru_electricity_monthly"
+   ],
+   "careful": "Peru's central bank (BCRP), from the energy ministry: electricity production a month, the national total, 2005 to June 2026. The month with the most in each whole year 2005 to 2025. A longer month holds more days: December and March have 31.",
+   "note": ""
+  },
+  {
+   "id": "q660",
+   "question": "On Åland, the Finnish islands, how much of the electricity sold goes to homes, against ten years ago?",
+   "status": "answered",
+   "sentence": "Over two fifths, as ten years ago: homes bought 44% of the 276 GWh sold on Åland in 2025, against 45% in 2015; and the islands now sell power abroad, 47 GWh in 2025, none before 2022.",
+   "figures": {
+    "hh2005": 105000.0,
+    "tot2005": 241000.0,
+    "households_share_pct_2005": 43.56846473029046,
+    "hh2015": 118000.0,
+    "tot2015": 264000.0,
+    "households_share_pct_2015": 44.696969696969695,
+    "hh2025": 121000.0,
+    "tot2025": 276000.0,
+    "households_share_pct_2025": 43.84057971014493,
+    "total_mwh_2025": 276000.0,
+    "households_mwh_2025": 121000.0,
+    "exports_mwh_2018": 0.0,
+    "exports_mwh_2019": 0.0,
+    "exports_mwh_2020": 0.0,
+    "exports_mwh_2021": 0.0,
+    "exports_mwh_2022": 22000.0,
+    "exports_mwh_2023": 38000.0,
+    "exports_mwh_2024": 44000.0,
+    "exports_mwh_2025": 47000.0,
+    "export_years": "2018,2019,2020,2021,2022,2023,2024,2025"
+   },
+   "spec": [
+    [
+     "val",
+     "hh2005",
+     "hh2005"
+    ],
+    [
+     "val",
+     "tot2005",
+     "tot2005"
+    ],
+    [
+     "share",
+     "households_share_pct_2005",
+     "hh2005",
+     "tot2005"
+    ],
+    [
+     "val",
+     "hh2015",
+     "hh2015"
+    ],
+    [
+     "val",
+     "tot2015",
+     "tot2015"
+    ],
+    [
+     "share",
+     "households_share_pct_2015",
+     "hh2015",
+     "tot2015"
+    ],
+    [
+     "val",
+     "hh2025",
+     "hh2025"
+    ],
+    [
+     "val",
+     "tot2025",
+     "tot2025"
+    ],
+    [
+     "share",
+     "households_share_pct_2025",
+     "hh2025",
+     "tot2025"
+    ],
+    [
+     "scale",
+     "total_mwh_2025",
+     "tot2025",
+     1
+    ],
+    [
+     "scale",
+     "households_mwh_2025",
+     "hh2025",
+     1
+    ],
+    [
+     "val",
+     "exports_mwh_2018",
+     "ex2018"
+    ],
+    [
+     "val",
+     "exports_mwh_2019",
+     "ex2019"
+    ],
+    [
+     "val",
+     "exports_mwh_2020",
+     "ex2020"
+    ],
+    [
+     "val",
+     "exports_mwh_2021",
+     "ex2021"
+    ],
+    [
+     "val",
+     "exports_mwh_2022",
+     "ex2022"
+    ],
+    [
+     "val",
+     "exports_mwh_2023",
+     "ex2023"
+    ],
+    [
+     "val",
+     "exports_mwh_2024",
+     "ex2024"
+    ],
+    [
+     "val",
+     "exports_mwh_2025",
+     "ex2025"
+    ]
+   ],
+   "tables": [
+    "asub_aland_electricity_sales_annual"
+   ],
+   "careful": "Statistics and Research Åland (ASUB), table MI010: electricity sales by sector, the whole of Åland (both distributors), 1980 to 2025 (1980, 1985, 1990 and every year from 1994), GWh as given; the exports row beside it (held from 2018).",
+   "note": ""
+  }
+ ]
+}

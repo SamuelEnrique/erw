@@ -1,0 +1,11 @@
+# Chain 920, q1222: In which hour from 1 to 13 December 2026 did wind make its largest share of the lower 48's electricity, and how large was that share?
+# Built by docs/state/c920/answers/build_bl.py, 2026-12-17T03:02:12Z
+# Careful: EIA-930 hourly net generation, the lower 48 (US48), wind over all net generation, each UTC hour from 1 December 00:00 to 13 December 23:00 UTC; hours are interval starts. EIA-930's hourly figures are early and are revised.
+# eia930_all_generation: Rebuilt from the ERW archive by warehouse/archive/restore.py through the session 29 map (warehouse/metadata/table_migrations.csv), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia930_all_generation: Retrieved: 20261216T080357Z (UTC), the newest retrieval of its members (eia930_us48_generation); each member's own header follows below, and per row, source, source_url and retrieved_at say where it came from.
+# eia930_all_generation: Source: eia:electricity/rto/fuel-type-data Form EIA-930, Hourly Electric Grid Monitor: hourly net generation by energy source, https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_all_generation,eia930:US48,net_generation_wind_mw,2026-12-12T07:00:00Z,100905.0,"lower 48, net_generation_wind_mw in the hour of wind's largest share",2026-12-12T07:00:00Z
+eia930_all_generation,eia930:US48,net_generation_mw,2026-12-12T07:00:00Z,445657.0,"lower 48, net_generation_mw in the hour of wind's largest share",2026-12-12T07:00:00Z
+eia930_all_generation,eia930:US48,net_generation_wind_mw,2026-12-08T22:00:00Z,31221.0,"lower 48, net_generation_wind_mw in the hour of wind's smallest share",2026-12-08T22:00:00Z
+eia930_all_generation,eia930:US48,net_generation_mw,2026-12-08T22:00:00Z,494400.0,"lower 48, net_generation_mw in the hour of wind's smallest share",2026-12-08T22:00:00Z

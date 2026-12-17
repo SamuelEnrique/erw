@@ -1,0 +1,155 @@
+{
+ "id": "bill_run",
+ "kind": "run",
+ "title": "From January to September the average US household paid $168 a month for electricity, $12 more than in 2025",
+ "titleLines": 4,
+ "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M), via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Average home bill: price times use over household accounts, January to September. Dollars of each year.",
+ "x": [
+  "January 2026",
+  "February 2026",
+  "March 2026",
+  "April 2026",
+  "May 2026",
+  "June 2026",
+  "July 2026",
+  "August 2026",
+  "September 2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "Jan"
+  },
+  {
+   "i": 1,
+   "label": "Feb"
+  },
+  {
+   "i": 2,
+   "label": "Mar"
+  },
+  {
+   "i": 3,
+   "label": "Apr"
+  },
+  {
+   "i": 4,
+   "label": "May"
+  },
+  {
+   "i": 5,
+   "label": "Jun"
+  },
+  {
+   "i": 6,
+   "label": "Jul"
+  },
+  {
+   "i": 7,
+   "label": "Aug"
+  },
+  {
+   "i": 8,
+   "label": "Sep"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 218,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 50,
+   "label": "$50"
+  },
+  {
+   "v": 100,
+   "label": "$100 a month"
+  },
+  {
+   "v": 150,
+   "label": "$150"
+  },
+  {
+   "v": 200,
+   "label": "$200"
+  }
+ ],
+ "series": [
+  {
+   "name": "2026",
+   "tone": "cardinal",
+   "values": [
+    175.1,
+    156.69,
+    139.36,
+    127.9,
+    135.7,
+    170.71,
+    212.41,
+    209.18,
+    180.89
+   ]
+  },
+  {
+   "name": "2025",
+   "tone": "mark",
+   "values": [
+    168.5,
+    146.1,
+    129.2,
+    116.35,
+    126.48,
+    164.44,
+    202.1,
+    188.38,
+    157.3
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "a household's electricity bill,\nUS average, in"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.22,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q48",
+  "bill26": 167.61118501881327,
+  "bill25": 155.4721861668703,
+  "monthly26": [
+   175.09527703183034,
+   156.6919705757756,
+   139.36193038587066,
+   127.89643097976196,
+   135.6975977754401,
+   170.7066265118566,
+   212.4089297777878,
+   209.17866000127043,
+   180.8927418088387
+  ],
+  "monthly25": [
+   168.4954537167633,
+   146.10063124399974,
+   129.20290995206418,
+   116.34701448246548,
+   126.48002628699288,
+   164.4418889822371,
+   202.10108478953816,
+   188.3757911034962,
+   157.29844286870483
+  ]
+ },
+ "frames": 300
+}

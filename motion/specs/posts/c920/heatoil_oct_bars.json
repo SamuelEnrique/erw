@@ -1,0 +1,213 @@
+{
+ "id": "heatoil_oct_bars",
+ "kind": "bars",
+ "title": "What America's homes paid for heating oil in the third week of October, 2012 to 2026",
+ "titleLines": 3,
+ "source": "Dollars a gallon as paid, not adjusted for inflation; EIA surveys in the heating season. Source: EIA, weekly heating oil and propane prices, US residential No. 2 heating oil; weeks held from 2012 to 19 October 2026, the newest the ERW holds, via ERW (eia_heating_fuel_prices_weekly).",
+ "rows": [
+  {
+   "label": "2012",
+   "value": 4.048,
+   "display": "$4.05",
+   "tone": "mark",
+   "tick": true,
+   "name": "week of 22 Oct 2012"
+  },
+  {
+   "label": "2013",
+   "value": 3.855,
+   "display": "$3.85",
+   "tone": "mark",
+   "tick": false,
+   "name": "week of 21 Oct 2013"
+  },
+  {
+   "label": "2014",
+   "value": 3.482,
+   "display": "$3.48",
+   "tone": "mark",
+   "tick": true,
+   "name": "week of 20 Oct 2014"
+  },
+  {
+   "label": "2015",
+   "value": 2.429,
+   "display": "$2.43",
+   "tone": "mark",
+   "tick": false,
+   "name": "week of 19 Oct 2015"
+  },
+  {
+   "label": "2016",
+   "value": 2.38,
+   "display": "$2.38",
+   "tone": "mark",
+   "tick": true,
+   "name": "week of 17 Oct 2016"
+  },
+  {
+   "label": "2017",
+   "value": 2.658,
+   "display": "$2.66",
+   "tone": "mark",
+   "tick": false,
+   "name": "week of 16 Oct 2017"
+  },
+  {
+   "label": "2018",
+   "value": 3.372,
+   "display": "$3.37",
+   "tone": "mark",
+   "tick": true,
+   "name": "week of 22 Oct 2018"
+  },
+  {
+   "label": "2019",
+   "value": 2.966,
+   "display": "$2.97",
+   "tone": "mark",
+   "tick": false,
+   "name": "week of 21 Oct 2019"
+  },
+  {
+   "label": "2020",
+   "value": 2.147,
+   "display": "$2.15",
+   "tone": "mark",
+   "tick": true,
+   "name": "week of 19 Oct 2020"
+  },
+  {
+   "label": "2021",
+   "value": 3.366,
+   "display": "$3.37",
+   "tone": "mark",
+   "tick": false,
+   "name": "week of 18 Oct 2021"
+  },
+  {
+   "label": "2022",
+   "value": 5.722,
+   "display": "$5.72",
+   "tone": "ink",
+   "tick": true,
+   "name": "week of 17 Oct 2022"
+  },
+  {
+   "label": "2023",
+   "value": 4.279,
+   "display": "$4.28",
+   "tone": "mark",
+   "tick": false,
+   "name": "week of 16 Oct 2023"
+  },
+  {
+   "label": "2024",
+   "value": 3.481,
+   "display": "$3.48",
+   "tone": "mark",
+   "tick": true,
+   "name": "week of 21 Oct 2024"
+  },
+  {
+   "label": "2025",
+   "value": 3.526,
+   "display": "$3.53",
+   "tone": "mark",
+   "tick": false,
+   "name": "week of 20 Oct 2025"
+  },
+  {
+   "label": "2026",
+   "value": 6.19,
+   "display": "$6.19",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "week of 19 Oct 2026"
+  }
+ ],
+ "yMax": 7,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "$0"
+  },
+  {
+   "v": 2,
+   "label": "$2"
+  },
+  {
+   "v": 4,
+   "label": "$4"
+  },
+  {
+   "v": 6,
+   "label": "$6 a gallon"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a gallon of heating oil,"
+ },
+ "notes": [
+  {
+   "i": 10,
+   "dx": 0,
+   "dy": -10,
+   "tone": "ink",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "2022:",
+    "$5.72"
+   ]
+  },
+  {
+   "i": 14,
+   "dx": -6,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "2026: $6.19,",
+    "76% more than 2025"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1141",
+  "third_week_of_october_usd_a_gallon": {
+   "2012": 4.048,
+   "2013": 3.855,
+   "2014": 3.482,
+   "2015": 2.429,
+   "2016": 2.38,
+   "2017": 2.658,
+   "2018": 3.372,
+   "2019": 2.966,
+   "2020": 2.147,
+   "2021": 3.366,
+   "2022": 5.722,
+   "2023": 4.279,
+   "2024": 3.481,
+   "2025": 3.526,
+   "2026": 6.19
+  }
+ }
+}

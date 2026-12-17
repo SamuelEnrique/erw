@@ -1,0 +1,157 @@
+# Chain 920, q1392: At how many of America's LNG export terminals did shipments from January to September 2026 exceed those of the same months of 2025?
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T06:09:07Z
+# Careful: EIA's liquefied natural gas exports by terminal (MMcf), summed over January to September; a month with no row ships nothing; terminals that shipped in either span. Golden Pass shipped first in 2026.
+# eia_lng_exports_monthly: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_lng_exports_monthly: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_lng_exports_monthly: Source: eia:natural-gas/move/poe2 U.S. Natural Gas Exports and Re-Exports by Point of Exit (LNG), https://www.eia.gov/dnav/ng/ng_move_poe2_a_EPG0_ENG_Mmcf_m.htm
+table,entity,variable,ts_utc,value,role,label
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2025-01-01T00:00:00Z,62371.0,"Cameron: LNG shipped, 2025-01 (MMcf)",YCAM 2025-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2025-02-01T00:00:00Z,60182.0,"Cameron: LNG shipped, 2025-02 (MMcf)",YCAM 2025-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2025-03-01T00:00:00Z,59910.0,"Cameron: LNG shipped, 2025-03 (MMcf)",YCAM 2025-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2025-04-01T00:00:00Z,60419.0,"Cameron: LNG shipped, 2025-04 (MMcf)",YCAM 2025-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2025-05-01T00:00:00Z,41018.0,"Cameron: LNG shipped, 2025-05 (MMcf)",YCAM 2025-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2025-06-01T00:00:00Z,46156.0,"Cameron: LNG shipped, 2025-06 (MMcf)",YCAM 2025-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2025-07-01T00:00:00Z,54330.0,"Cameron: LNG shipped, 2025-07 (MMcf)",YCAM 2025-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2025-08-01T00:00:00Z,55049.0,"Cameron: LNG shipped, 2025-08 (MMcf)",YCAM 2025-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,55377.0,"Cameron: LNG shipped, 2025-09 (MMcf)",YCAM 2025-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2026-01-01T00:00:00Z,64069.0,"Cameron: LNG shipped, 2026-01 (MMcf)",YCAM 2026-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2026-02-01T00:00:00Z,58275.0,"Cameron: LNG shipped, 2026-02 (MMcf)",YCAM 2026-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2026-03-01T00:00:00Z,64947.0,"Cameron: LNG shipped, 2026-03 (MMcf)",YCAM 2026-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2026-04-01T00:00:00Z,58150.0,"Cameron: LNG shipped, 2026-04 (MMcf)",YCAM 2026-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2026-05-01T00:00:00Z,43978.0,"Cameron: LNG shipped, 2026-05 (MMcf)",YCAM 2026-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2026-06-01T00:00:00Z,60188.0,"Cameron: LNG shipped, 2026-06 (MMcf)",YCAM 2026-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2025-01-01T00:00:00Z,39158.0,"Corpus Christi: LNG shipped, 2025-01 (MMcf)",YCCPL 2025-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2025-02-01T00:00:00Z,36605.0,"Corpus Christi: LNG shipped, 2025-02 (MMcf)",YCCPL 2025-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2025-03-01T00:00:00Z,46233.0,"Corpus Christi: LNG shipped, 2025-03 (MMcf)",YCCPL 2025-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2025-04-01T00:00:00Z,46067.0,"Corpus Christi: LNG shipped, 2025-04 (MMcf)",YCCPL 2025-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2025-05-01T00:00:00Z,46927.0,"Corpus Christi: LNG shipped, 2025-05 (MMcf)",YCCPL 2025-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2025-06-01T00:00:00Z,43069.0,"Corpus Christi: LNG shipped, 2025-06 (MMcf)",YCCPL 2025-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2025-07-01T00:00:00Z,43266.0,"Corpus Christi: LNG shipped, 2025-07 (MMcf)",YCCPL 2025-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2025-08-01T00:00:00Z,42904.0,"Corpus Christi: LNG shipped, 2025-08 (MMcf)",YCCPL 2025-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,43103.0,"Corpus Christi: LNG shipped, 2025-09 (MMcf)",YCCPL 2025-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2026-01-01T00:00:00Z,47227.0,"Corpus Christi: LNG shipped, 2026-01 (MMcf)",YCCPL 2026-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2026-02-01T00:00:00Z,43469.0,"Corpus Christi: LNG shipped, 2026-02 (MMcf)",YCCPL 2026-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2026-03-01T00:00:00Z,47162.0,"Corpus Christi: LNG shipped, 2026-03 (MMcf)",YCCPL 2026-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2026-04-01T00:00:00Z,47301.0,"Corpus Christi: LNG shipped, 2026-04 (MMcf)",YCCPL 2026-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2026-05-01T00:00:00Z,43598.0,"Corpus Christi: LNG shipped, 2026-05 (MMcf)",YCCPL 2026-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2026-06-01T00:00:00Z,43722.0,"Corpus Christi: LNG shipped, 2026-06 (MMcf)",YCCPL 2026-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2025-01-01T00:00:00Z,28431.0,"Cove Point: LNG shipped, 2025-01 (MMcf)",YCPT 2025-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2025-02-01T00:00:00Z,22293.0,"Cove Point: LNG shipped, 2025-02 (MMcf)",YCPT 2025-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2025-03-01T00:00:00Z,25095.0,"Cove Point: LNG shipped, 2025-03 (MMcf)",YCPT 2025-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2025-04-01T00:00:00Z,20853.0,"Cove Point: LNG shipped, 2025-04 (MMcf)",YCPT 2025-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2025-05-01T00:00:00Z,24079.0,"Cove Point: LNG shipped, 2025-05 (MMcf)",YCPT 2025-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2025-06-01T00:00:00Z,24750.0,"Cove Point: LNG shipped, 2025-06 (MMcf)",YCPT 2025-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2025-07-01T00:00:00Z,21342.0,"Cove Point: LNG shipped, 2025-07 (MMcf)",YCPT 2025-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2025-08-01T00:00:00Z,22704.0,"Cove Point: LNG shipped, 2025-08 (MMcf)",YCPT 2025-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,14877.0,"Cove Point: LNG shipped, 2025-09 (MMcf)",YCPT 2025-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2026-01-01T00:00:00Z,23836.0,"Cove Point: LNG shipped, 2026-01 (MMcf)",YCPT 2026-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2026-02-01T00:00:00Z,18464.0,"Cove Point: LNG shipped, 2026-02 (MMcf)",YCPT 2026-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2026-03-01T00:00:00Z,26671.0,"Cove Point: LNG shipped, 2026-03 (MMcf)",YCPT 2026-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2026-04-01T00:00:00Z,20970.0,"Cove Point: LNG shipped, 2026-04 (MMcf)",YCPT 2026-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2026-05-01T00:00:00Z,25126.0,"Cove Point: LNG shipped, 2026-05 (MMcf)",YCPT 2026-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2026-06-01T00:00:00Z,21050.0,"Cove Point: LNG shipped, 2026-06 (MMcf)",YCPT 2026-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2025-01-01T00:00:00Z,62139.0,"Calcasieu Pass: LNG shipped, 2025-01 (MMcf)",YCRP 2025-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2025-02-01T00:00:00Z,66327.0,"Calcasieu Pass: LNG shipped, 2025-02 (MMcf)",YCRP 2025-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2025-03-01T00:00:00Z,66591.0,"Calcasieu Pass: LNG shipped, 2025-03 (MMcf)",YCRP 2025-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2025-04-01T00:00:00Z,63764.0,"Calcasieu Pass: LNG shipped, 2025-04 (MMcf)",YCRP 2025-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2025-05-01T00:00:00Z,62452.0,"Calcasieu Pass: LNG shipped, 2025-05 (MMcf)",YCRP 2025-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2025-06-01T00:00:00Z,62166.0,"Calcasieu Pass: LNG shipped, 2025-06 (MMcf)",YCRP 2025-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2025-07-01T00:00:00Z,67922.0,"Calcasieu Pass: LNG shipped, 2025-07 (MMcf)",YCRP 2025-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2025-08-01T00:00:00Z,66393.0,"Calcasieu Pass: LNG shipped, 2025-08 (MMcf)",YCRP 2025-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,70072.0,"Calcasieu Pass: LNG shipped, 2025-09 (MMcf)",YCRP 2025-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2026-01-01T00:00:00Z,83760.0,"Calcasieu Pass: LNG shipped, 2026-01 (MMcf)",YCRP 2026-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2026-02-01T00:00:00Z,85202.0,"Calcasieu Pass: LNG shipped, 2026-02 (MMcf)",YCRP 2026-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2026-03-01T00:00:00Z,95587.0,"Calcasieu Pass: LNG shipped, 2026-03 (MMcf)",YCRP 2026-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2026-04-01T00:00:00Z,86801.0,"Calcasieu Pass: LNG shipped, 2026-04 (MMcf)",YCRP 2026-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2026-05-01T00:00:00Z,88799.0,"Calcasieu Pass: LNG shipped, 2026-05 (MMcf)",YCRP 2026-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2026-06-01T00:00:00Z,90027.0,"Calcasieu Pass: LNG shipped, 2026-06 (MMcf)",YCRP 2026-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2025-01-01T00:00:00Z,6065.0,"Elba Island: LNG shipped, 2025-01 (MMcf)",YELBA 2025-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2025-02-01T00:00:00Z,9775.0,"Elba Island: LNG shipped, 2025-02 (MMcf)",YELBA 2025-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2025-03-01T00:00:00Z,2849.0,"Elba Island: LNG shipped, 2025-03 (MMcf)",YELBA 2025-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2025-04-01T00:00:00Z,7227.0,"Elba Island: LNG shipped, 2025-04 (MMcf)",YELBA 2025-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2025-05-01T00:00:00Z,8668.0,"Elba Island: LNG shipped, 2025-05 (MMcf)",YELBA 2025-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2025-06-01T00:00:00Z,10378.0,"Elba Island: LNG shipped, 2025-06 (MMcf)",YELBA 2025-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2025-07-01T00:00:00Z,3623.0,"Elba Island: LNG shipped, 2025-07 (MMcf)",YELBA 2025-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2025-08-01T00:00:00Z,6671.0,"Elba Island: LNG shipped, 2025-08 (MMcf)",YELBA 2025-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,9989.0,"Elba Island: LNG shipped, 2025-09 (MMcf)",YELBA 2025-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2026-01-01T00:00:00Z,5138.0,"Elba Island: LNG shipped, 2026-01 (MMcf)",YELBA 2026-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2026-02-01T00:00:00Z,3775.0,"Elba Island: LNG shipped, 2026-02 (MMcf)",YELBA 2026-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2026-03-01T00:00:00Z,7370.0,"Elba Island: LNG shipped, 2026-03 (MMcf)",YELBA 2026-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2026-04-01T00:00:00Z,7645.0,"Elba Island: LNG shipped, 2026-04 (MMcf)",YELBA 2026-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2026-05-01T00:00:00Z,4710.0,"Elba Island: LNG shipped, 2026-05 (MMcf)",YELBA 2026-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2026-06-01T00:00:00Z,12964.0,"Elba Island: LNG shipped, 2026-06 (MMcf)",YELBA 2026-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2025-01-01T00:00:00Z,56010.0,"Freeport: LNG shipped, 2025-01 (MMcf)",YFPT 2025-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2025-02-01T00:00:00Z,61750.0,"Freeport: LNG shipped, 2025-02 (MMcf)",YFPT 2025-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2025-03-01T00:00:00Z,64191.0,"Freeport: LNG shipped, 2025-03 (MMcf)",YFPT 2025-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2025-04-01T00:00:00Z,68866.0,"Freeport: LNG shipped, 2025-04 (MMcf)",YFPT 2025-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2025-05-01T00:00:00Z,65408.0,"Freeport: LNG shipped, 2025-05 (MMcf)",YFPT 2025-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2025-06-01T00:00:00Z,67199.0,"Freeport: LNG shipped, 2025-06 (MMcf)",YFPT 2025-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2025-07-01T00:00:00Z,59980.0,"Freeport: LNG shipped, 2025-07 (MMcf)",YFPT 2025-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2025-08-01T00:00:00Z,60683.0,"Freeport: LNG shipped, 2025-08 (MMcf)",YFPT 2025-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,59967.0,"Freeport: LNG shipped, 2025-09 (MMcf)",YFPT 2025-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2026-01-01T00:00:00Z,63490.0,"Freeport: LNG shipped, 2026-01 (MMcf)",YFPT 2026-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2026-02-01T00:00:00Z,62705.0,"Freeport: LNG shipped, 2026-02 (MMcf)",YFPT 2026-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2026-03-01T00:00:00Z,69812.0,"Freeport: LNG shipped, 2026-03 (MMcf)",YFPT 2026-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2026-04-01T00:00:00Z,69104.0,"Freeport: LNG shipped, 2026-04 (MMcf)",YFPT 2026-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2026-05-01T00:00:00Z,56678.0,"Freeport: LNG shipped, 2026-05 (MMcf)",YFPT 2026-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2026-06-01T00:00:00Z,59438.0,"Freeport: LNG shipped, 2026-06 (MMcf)",YFPT 2026-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YGPT-Z00_MMCF,export_volume,2026-04-01T00:00:00Z,3619.0,"Golden Pass: LNG shipped, 2026-04 (MMcf)",YGPT 2026-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YGPT-Z00_MMCF,export_volume,2026-05-01T00:00:00Z,3464.0,"Golden Pass: LNG shipped, 2026-05 (MMcf)",YGPT 2026-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YGPT-Z00_MMCF,export_volume,2026-06-01T00:00:00Z,3449.0,"Golden Pass: LNG shipped, 2026-06 (MMcf)",YGPT 2026-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2025-01-01T00:00:00Z,21491.0,"Plaquemines: LNG shipped, 2025-01 (MMcf)",YPLAQ 2025-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2025-02-01T00:00:00Z,31610.0,"Plaquemines: LNG shipped, 2025-02 (MMcf)",YPLAQ 2025-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2025-03-01T00:00:00Z,49380.0,"Plaquemines: LNG shipped, 2025-03 (MMcf)",YPLAQ 2025-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2025-04-01T00:00:00Z,53479.0,"Plaquemines: LNG shipped, 2025-04 (MMcf)",YPLAQ 2025-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2025-05-01T00:00:00Z,60148.0,"Plaquemines: LNG shipped, 2025-05 (MMcf)",YPLAQ 2025-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2025-06-01T00:00:00Z,67329.0,"Plaquemines: LNG shipped, 2025-06 (MMcf)",YPLAQ 2025-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2025-07-01T00:00:00Z,69965.0,"Plaquemines: LNG shipped, 2025-07 (MMcf)",YPLAQ 2025-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2025-08-01T00:00:00Z,78451.0,"Plaquemines: LNG shipped, 2025-08 (MMcf)",YPLAQ 2025-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,78594.0,"Plaquemines: LNG shipped, 2025-09 (MMcf)",YPLAQ 2025-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2026-01-01T00:00:00Z,115867.0,"Plaquemines: LNG shipped, 2026-01 (MMcf)",YPLAQ 2026-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2026-02-01T00:00:00Z,96379.0,"Plaquemines: LNG shipped, 2026-02 (MMcf)",YPLAQ 2026-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2026-03-01T00:00:00Z,118514.0,"Plaquemines: LNG shipped, 2026-03 (MMcf)",YPLAQ 2026-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2026-04-01T00:00:00Z,108576.0,"Plaquemines: LNG shipped, 2026-04 (MMcf)",YPLAQ 2026-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2026-05-01T00:00:00Z,111570.0,"Plaquemines: LNG shipped, 2026-05 (MMcf)",YPLAQ 2026-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2026-06-01T00:00:00Z,104869.0,"Plaquemines: LNG shipped, 2026-06 (MMcf)",YPLAQ 2026-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2025-01-01T00:00:00Z,138008.0,"Sabine Pass: LNG shipped, 2025-01 (MMcf)",YSPL 2025-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2025-02-01T00:00:00Z,117492.0,"Sabine Pass: LNG shipped, 2025-02 (MMcf)",YSPL 2025-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2025-03-01T00:00:00Z,137017.0,"Sabine Pass: LNG shipped, 2025-03 (MMcf)",YSPL 2025-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2025-04-01T00:00:00Z,127445.0,"Sabine Pass: LNG shipped, 2025-04 (MMcf)",YSPL 2025-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2025-05-01T00:00:00Z,124842.0,"Sabine Pass: LNG shipped, 2025-05 (MMcf)",YSPL 2025-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2025-06-01T00:00:00Z,84885.0,"Sabine Pass: LNG shipped, 2025-06 (MMcf)",YSPL 2025-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2025-07-01T00:00:00Z,114769.0,"Sabine Pass: LNG shipped, 2025-07 (MMcf)",YSPL 2025-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2025-08-01T00:00:00Z,118174.0,"Sabine Pass: LNG shipped, 2025-08 (MMcf)",YSPL 2025-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2025-09-01T00:00:00Z,116188.0,"Sabine Pass: LNG shipped, 2025-09 (MMcf)",YSPL 2025-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2026-01-01T00:00:00Z,132215.0,"Sabine Pass: LNG shipped, 2026-01 (MMcf)",YSPL 2026-01
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2026-02-01T00:00:00Z,122177.0,"Sabine Pass: LNG shipped, 2026-02 (MMcf)",YSPL 2026-02
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2026-03-01T00:00:00Z,139879.0,"Sabine Pass: LNG shipped, 2026-03 (MMcf)",YSPL 2026-03
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2026-04-01T00:00:00Z,130592.0,"Sabine Pass: LNG shipped, 2026-04 (MMcf)",YSPL 2026-04
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2026-05-01T00:00:00Z,122686.0,"Sabine Pass: LNG shipped, 2026-05 (MMcf)",YSPL 2026-05
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2026-06-01T00:00:00Z,122086.0,"Sabine Pass: LNG shipped, 2026-06 (MMcf)",YSPL 2026-06
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2026-07-01T00:00:00Z,55232.0,"Cameron: LNG shipped, 2026-07 (MMcf)",YCAM 2026-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2026-07-01T00:00:00Z,24784.0,"Cove Point: LNG shipped, 2026-07 (MMcf)",YCPT 2026-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2026-07-01T00:00:00Z,97129.0,"Calcasieu Pass: LNG shipped, 2026-07 (MMcf)",YCRP 2026-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2026-07-01T00:00:00Z,6990.0,"Elba Island: LNG shipped, 2026-07 (MMcf)",YELBA 2026-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2026-07-01T00:00:00Z,52023.0,"Freeport: LNG shipped, 2026-07 (MMcf)",YFPT 2026-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YGPT-Z00_MMCF,export_volume,2026-07-01T00:00:00Z,6772.0,"Golden Pass: LNG shipped, 2026-07 (MMcf)",YGPT 2026-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2026-07-01T00:00:00Z,100810.0,"Plaquemines: LNG shipped, 2026-07 (MMcf)",YPLAQ 2026-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2026-07-01T00:00:00Z,120445.0,"Sabine Pass: LNG shipped, 2026-07 (MMcf)",YSPL 2026-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2026-08-01T00:00:00Z,63746.0,"Cameron: LNG shipped, 2026-08 (MMcf)",YCAM 2026-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2026-07-01T00:00:00Z,47123.0,"Corpus Christi: LNG shipped, 2026-07 (MMcf)",YCCPL 2026-07
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2026-08-01T00:00:00Z,43686.0,"Corpus Christi: LNG shipped, 2026-08 (MMcf)",YCCPL 2026-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2026-08-01T00:00:00Z,22122.0,"Cove Point: LNG shipped, 2026-08 (MMcf)",YCPT 2026-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2026-08-01T00:00:00Z,94146.0,"Calcasieu Pass: LNG shipped, 2026-08 (MMcf)",YCRP 2026-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2026-08-01T00:00:00Z,10914.0,"Elba Island: LNG shipped, 2026-08 (MMcf)",YELBA 2026-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2026-08-01T00:00:00Z,46436.0,"Freeport: LNG shipped, 2026-08 (MMcf)",YFPT 2026-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YGPT-Z00_MMCF,export_volume,2026-08-01T00:00:00Z,6742.0,"Golden Pass: LNG shipped, 2026-08 (MMcf)",YGPT 2026-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2026-08-01T00:00:00Z,104765.0,"Plaquemines: LNG shipped, 2026-08 (MMcf)",YPLAQ 2026-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2026-08-01T00:00:00Z,118889.0,"Sabine Pass: LNG shipped, 2026-08 (MMcf)",YSPL 2026-08
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCAM-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,57460.0,"Cameron: LNG shipped, 2026-09 (MMcf)",YCAM 2026-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCCPL-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,43572.0,"Corpus Christi: LNG shipped, 2026-09 (MMcf)",YCCPL 2026-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCPT-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,16559.0,"Cove Point: LNG shipped, 2026-09 (MMcf)",YCPT 2026-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YCRP-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,98574.0,"Calcasieu Pass: LNG shipped, 2026-09 (MMcf)",YCRP 2026-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YELBA-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,7864.0,"Elba Island: LNG shipped, 2026-09 (MMcf)",YELBA 2026-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YFPT-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,68926.0,"Freeport: LNG shipped, 2026-09 (MMcf)",YFPT 2026-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YGPT-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,6827.0,"Golden Pass: LNG shipped, 2026-09 (MMcf)",YGPT 2026-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YPLAQ-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,109485.0,"Plaquemines: LNG shipped, 2026-09 (MMcf)",YPLAQ 2026-09
+eia_lng_exports_monthly,eia:NGM_EPG0_ENG_YSPL-Z00_MMCF,export_volume,2026-09-01T00:00:00Z,123156.0,"Sabine Pass: LNG shipped, 2026-09 (MMcf)",YSPL 2026-09

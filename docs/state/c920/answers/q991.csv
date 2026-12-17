@@ -1,0 +1,285 @@
+# Chain 920, q991: Which country sent the European Union the most more crude oil from January to September 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
+# Careful: In part: the EU27 total ends in June 2026 (some members report to September), so January to June. Eurostat's imports of crude oil into the EU27 (tonnes) from countries outside the EU; aggregates and 'not specified' left out.
+# eurostat_crude_imports_monthly: Retrieved: 20261024T115201Z (UTC) by warehouse/connectors/eurostat_crude_imports.py; the answer retrieved 2026-10-24T09:40:02Z; Eurostat's update 2026-10-23T23:00:00+0200
+# eurostat_crude_imports_monthly: Source: eurostat:nrg_ti_oilm_crude Eurostat, Oil and petroleum products imports - monthly data (nrg_ti_oilm), crude oil (O4100_TOT), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_oilm/default/table
+# eurostat_crude_imports_monthly: File holds 565941 rows, 2016-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 565941 rows: 0 new, 565941 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AD,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Andorra
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AD,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Andorra
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AE,"imports, sum",2025-01-01T00:00:00Z,371631.0,January to June (tonnes),United Arab Emirates
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AE,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),United Arab Emirates
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AL,"imports, sum",2025-01-01T00:00:00Z,228501.0,January to June (tonnes),Albania
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AL,"imports, sum",2026-01-01T00:00:00Z,98093.0,January to June (tonnes),Albania
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AM,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Armenia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AM,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Armenia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AO,"imports, sum",2025-01-01T00:00:00Z,2258295.0,January to June (tonnes),Angola
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AO,"imports, sum",2026-01-01T00:00:00Z,2681897.0,January to June (tonnes),Angola
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AR,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Argentina
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AR,"imports, sum",2026-01-01T00:00:00Z,82616.0,January to June (tonnes),Argentina
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AU,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Australia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AU,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Australia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AW,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Aruba
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AW,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Aruba
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AZ,"imports, sum",2025-01-01T00:00:00Z,10364489.0,January to June (tonnes),Azerbaijan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:AZ,"imports, sum",2026-01-01T00:00:00Z,8233270.0,January to June (tonnes),Azerbaijan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BA,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Bosnia and Herzegovina
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BA,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Bosnia and Herzegovina
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BB,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Barbados
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BB,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Barbados
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BD,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Bangladesh
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BD,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Bangladesh
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BH,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Bahrain
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BH,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Bahrain
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BJ,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Benin
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BJ,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Benin
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BN,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Brunei Darussalam
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BN,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Brunei Darussalam
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BO,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Bolivia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BO,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Bolivia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BR,"imports, sum",2025-01-01T00:00:00Z,10723619.0,January to June (tonnes),Brazil
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BR,"imports, sum",2026-01-01T00:00:00Z,10278246.0,January to June (tonnes),Brazil
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BS,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Bahamas
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BS,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Bahamas
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BW,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Botswana
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BW,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Botswana
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BY,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Belarus
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BY,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Belarus
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BZ,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Belize
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:BZ,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Belize
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CA,"imports, sum",2025-01-01T00:00:00Z,4313601.0,January to June (tonnes),Canada
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CA,"imports, sum",2026-01-01T00:00:00Z,4182276.0,January to June (tonnes),Canada
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CD,"imports, sum",2025-01-01T00:00:00Z,569700.0,January to June (tonnes),Democratic Republic of the Congo
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CD,"imports, sum",2026-01-01T00:00:00Z,596500.0,January to June (tonnes),Democratic Republic of the Congo
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CG,"imports, sum",2025-01-01T00:00:00Z,123220.0,January to June (tonnes),Congo
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CG,"imports, sum",2026-01-01T00:00:00Z,623193.0,January to June (tonnes),Congo
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CH,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Switzerland
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CH,"imports, sum",2026-01-01T00:00:00Z,158614.0,January to June (tonnes),Switzerland
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CI,"imports, sum",2025-01-01T00:00:00Z,641699.0,January to June (tonnes),Côte d’Ivoire
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CI,"imports, sum",2026-01-01T00:00:00Z,137179.0,January to June (tonnes),Côte d’Ivoire
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CL,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Chile
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CL,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Chile
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CM,"imports, sum",2025-01-01T00:00:00Z,370859.0,January to June (tonnes),Cameroon
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CM,"imports, sum",2026-01-01T00:00:00Z,626075.0,January to June (tonnes),Cameroon
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CN,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),China
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CN,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),China
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CO,"imports, sum",2025-01-01T00:00:00Z,471900.0,January to June (tonnes),Colombia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CO,"imports, sum",2026-01-01T00:00:00Z,691309.0,January to June (tonnes),Colombia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CR,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Costa Rica
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CR,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Costa Rica
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CU,"imports, sum",2025-01-01T00:00:00Z,14010.0,January to June (tonnes),Cuba
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CU,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Cuba
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CV,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Cabo Verde
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CV,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Cabo Verde
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CW,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Curaçao
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:CW,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Curaçao
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:DJ,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Djibouti
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:DJ,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Djibouti
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:DO,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Dominican Republic
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:DO,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Dominican Republic
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:DZ,"imports, sum",2025-01-01T00:00:00Z,7474786.0,January to June (tonnes),Algeria
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:DZ,"imports, sum",2026-01-01T00:00:00Z,6168113.0,January to June (tonnes),Algeria
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:EC,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Ecuador
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:EC,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Ecuador
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:EG,"imports, sum",2025-01-01T00:00:00Z,1032772.0,January to June (tonnes),Egypt
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:EG,"imports, sum",2026-01-01T00:00:00Z,876005.0,January to June (tonnes),Egypt
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:ER,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Eritrea
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:ER,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Eritrea
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:ET,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Ethiopia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:ET,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Ethiopia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GA,"imports, sum",2025-01-01T00:00:00Z,558831.0,January to June (tonnes),Gabon
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GA,"imports, sum",2026-01-01T00:00:00Z,514604.0,January to June (tonnes),Gabon
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GE,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Georgia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GE,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Georgia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GH,"imports, sum",2025-01-01T00:00:00Z,369966.0,January to June (tonnes),Ghana
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GH,"imports, sum",2026-01-01T00:00:00Z,118633.0,January to June (tonnes),Ghana
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GI,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Gibraltar
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GI,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Gibraltar
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GQ,"imports, sum",2025-01-01T00:00:00Z,729194.0,January to June (tonnes),Equatorial Guinea
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GQ,"imports, sum",2026-01-01T00:00:00Z,417970.0,January to June (tonnes),Equatorial Guinea
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GT,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Guatemala
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GT,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Guatemala
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GW,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Guinea-Bissau
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GW,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Guinea-Bissau
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GY,"imports, sum",2025-01-01T00:00:00Z,3043392.0,January to June (tonnes),Guyana
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:GY,"imports, sum",2026-01-01T00:00:00Z,8618545.0,January to June (tonnes),Guyana
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:HK,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Hong Kong
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:HK,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Hong Kong
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:HN,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Honduras
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:HN,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Honduras
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:ID,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Indonesia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:ID,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Indonesia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:IL,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Israel
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:IL,"imports, sum",2026-01-01T00:00:00Z,53546.0,January to June (tonnes),Israel
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:IN,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),India
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:IN,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),India
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:IQ,"imports, sum",2025-01-01T00:00:00Z,11181730.0,January to June (tonnes),Iraq
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:IQ,"imports, sum",2026-01-01T00:00:00Z,7537824.0,January to June (tonnes),Iraq
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:IR,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Iran
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:IR,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Iran
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:IS,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Iceland
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:IS,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Iceland
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:JM,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Jamaica
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:JM,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Jamaica
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:JO,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Jordan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:JO,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Jordan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:JP,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Japan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:JP,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Japan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:KE,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Kenya
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:KE,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Kenya
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:KG,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Kyrgyzstan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:KG,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Kyrgyzstan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:KH,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Cambodia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:KH,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Cambodia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:KP,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),North Korea
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:KP,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),North Korea
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:KR,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),South Korea
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:KR,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),South Korea
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:KW,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Kuwait
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:KW,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Kuwait
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:KZ,"imports, sum",2025-01-01T00:00:00Z,27878967.0,January to June (tonnes),Kazakhstan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:KZ,"imports, sum",2026-01-01T00:00:00Z,25585838.0,January to June (tonnes),Kazakhstan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:LA,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Laos
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:LA,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Laos
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:LB,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Lebanon
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:LB,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Lebanon
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:LI,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Liechtenstein
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:LI,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Liechtenstein
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:LK,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Sri Lanka
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:LK,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Sri Lanka
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:LR,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Liberia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:LR,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Liberia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:LY,"imports, sum",2025-01-01T00:00:00Z,21334399.0,January to June (tonnes),Libya
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:LY,"imports, sum",2026-01-01T00:00:00Z,20828314.0,January to June (tonnes),Libya
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MA,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Morocco
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MA,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Morocco
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MD,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Moldova
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MD,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Moldova
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:ME,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Montenegro
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:ME,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Montenegro
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MG,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Madagascar
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MG,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Madagascar
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MH,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Marshall Islands
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MH,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Marshall Islands
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MK,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),North Macedonia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MK,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),North Macedonia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MM,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Myanmar/Burma
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MM,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Myanmar/Burma
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MN,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Mongolia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MN,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Mongolia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MR,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Mauritania
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MR,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Mauritania
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MU,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Mauritius
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MU,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Mauritius
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MX,"imports, sum",2025-01-01T00:00:00Z,4588520.0,January to June (tonnes),Mexico
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MX,"imports, sum",2026-01-01T00:00:00Z,4368455.0,January to June (tonnes),Mexico
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MY,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Malaysia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MY,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Malaysia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MZ,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Mozambique
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:MZ,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Mozambique
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NA,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Namibia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NA,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Namibia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NC,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),New Caledonia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NC,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),New Caledonia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NE,"imports, sum",2025-01-01T00:00:00Z,38400.0,January to June (tonnes),Niger
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NE,"imports, sum",2026-01-01T00:00:00Z,834436.0,January to June (tonnes),Niger
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NG,"imports, sum",2025-01-01T00:00:00Z,11203010.0,January to June (tonnes),Nigeria
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NG,"imports, sum",2026-01-01T00:00:00Z,10220989.0,January to June (tonnes),Nigeria
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, sum",2025-01-01T00:00:00Z,31215633.0,January to June (tonnes),Norway
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, sum",2026-01-01T00:00:00Z,34122503.0,January to June (tonnes),Norway
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NP,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Nepal
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NP,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Nepal
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NZ,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),New Zealand
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NZ,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),New Zealand
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:OM,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Oman
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:OM,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Oman
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:PA,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Panama
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:PA,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Panama
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:PE,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Peru
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:PE,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Peru
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:PG,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Papua New Guinea
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:PG,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Papua New Guinea
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:PH,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Philippines
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:PH,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Philippines
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:PK,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Pakistan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:PK,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Pakistan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:QA,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Qatar
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:QA,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Qatar
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:RS,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Serbia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:RS,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Serbia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:RU,"imports, sum",2025-01-01T00:00:00Z,5375926.0,January to June (tonnes),Russia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:RU,"imports, sum",2026-01-01T00:00:00Z,2230002.0,January to June (tonnes),Russia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:SA,"imports, sum",2025-01-01T00:00:00Z,14428195.0,January to June (tonnes),Saudi Arabia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:SA,"imports, sum",2026-01-01T00:00:00Z,15191709.0,January to June (tonnes),Saudi Arabia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:SD,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Sudan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:SD,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Sudan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:SG,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Singapore
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:SG,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Singapore
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:SL,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Sierra Leone
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:SL,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Sierra Leone
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:SN,"imports, sum",2025-01-01T00:00:00Z,1057332.0,January to June (tonnes),Senegal
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:SN,"imports, sum",2026-01-01T00:00:00Z,1847946.0,January to June (tonnes),Senegal
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:SS,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),South Sudan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:SS,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),South Sudan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:ST,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),São Tomé and Príncipe
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:ST,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),São Tomé and Príncipe
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:SY,"imports, sum",2025-01-01T00:00:00Z,19977.0,January to June (tonnes),Syria
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:SY,"imports, sum",2026-01-01T00:00:00Z,27267.0,January to June (tonnes),Syria
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TG,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Togo
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TG,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Togo
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TH,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Thailand
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TH,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Thailand
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TJ,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Tajikistan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TJ,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Tajikistan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TL,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Timor-Leste
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TL,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Timor-Leste
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TM,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Turkmenistan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TM,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Turkmenistan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TN,"imports, sum",2025-01-01T00:00:00Z,96819.0,January to June (tonnes),Tunisia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TN,"imports, sum",2026-01-01T00:00:00Z,77856.0,January to June (tonnes),Tunisia
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TR,"imports, sum",2025-01-01T00:00:00Z,88000.0,January to June (tonnes),Türkiye
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TR,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Türkiye
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TT,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Trinidad and Tobago
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TT,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Trinidad and Tobago
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TW,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Taiwan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TW,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Taiwan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TZ,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Tanzania
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:TZ,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Tanzania
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:UA,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Ukraine
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:UA,"imports, sum",2026-01-01T00:00:00Z,148204.0,January to June (tonnes),Ukraine
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:UG,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Uganda
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:UG,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Uganda
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:UK,"imports, sum",2025-01-01T00:00:00Z,10249317.0,January to June (tonnes),United Kingdom
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:UK,"imports, sum",2026-01-01T00:00:00Z,10488248.0,January to June (tonnes),United Kingdom
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, sum",2025-01-01T00:00:00Z,28159235.0,January to June (tonnes),United States
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, sum",2026-01-01T00:00:00Z,37515185.0,January to June (tonnes),United States
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:UY,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Uruguay
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:UY,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Uruguay
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:UZ,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Uzbekistan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:UZ,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Uzbekistan
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:VE,"imports, sum",2025-01-01T00:00:00Z,897293.0,January to June (tonnes),Venezuela
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:VE,"imports, sum",2026-01-01T00:00:00Z,2188233.0,January to June (tonnes),Venezuela
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:VG,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),British Virgin Islands
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:VG,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),British Virgin Islands
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:VN,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Viet Nam
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:VN,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Viet Nam
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:XK,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Kosovo*
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:XK,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Kosovo*
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:YE,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),Yemen
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:YE,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),Yemen
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:ZA,"imports, sum",2025-01-01T00:00:00Z,0.0,January to June (tonnes),South Africa
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:ZA,"imports, sum",2026-01-01T00:00:00Z,0.0,January to June (tonnes),South Africa
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, half-year sum",2023-01-01T00:00:00Z,32677372.0,half-year (tonnes),NO 2023H1
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, half-year sum",2023-07-01T00:00:00Z,33912135.0,half-year (tonnes),NO 2023H2
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, half-year sum",2024-01-01T00:00:00Z,33190345.0,half-year (tonnes),NO 2024H1
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, half-year sum",2024-07-01T00:00:00Z,32869226.0,half-year (tonnes),NO 2024H2
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, half-year sum",2025-01-01T00:00:00Z,31215633.0,half-year (tonnes),NO 2025H1
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, half-year sum",2025-07-01T00:00:00Z,32214568.0,half-year (tonnes),NO 2025H2
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:NO,"imports, half-year sum",2026-01-01T00:00:00Z,34122503.0,half-year (tonnes),NO 2026H1
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, half-year sum",2023-01-01T00:00:00Z,28171303.0,half-year (tonnes),US 2023H1
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, half-year sum",2023-07-01T00:00:00Z,39139148.0,half-year (tonnes),US 2023H2
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, half-year sum",2024-01-01T00:00:00Z,35693384.0,half-year (tonnes),US 2024H1
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, half-year sum",2024-07-01T00:00:00Z,33951949.0,half-year (tonnes),US 2024H2
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, half-year sum",2025-01-01T00:00:00Z,28159235.0,half-year (tonnes),US 2025H1
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, half-year sum",2025-07-01T00:00:00Z,31795430.0,half-year (tonnes),US 2025H2
+eurostat_crude_imports_monthly,eurostat_crude_imp:EU27_2020:US,"imports, half-year sum",2026-01-01T00:00:00Z,37515185.0,half-year (tonnes),US 2026H1

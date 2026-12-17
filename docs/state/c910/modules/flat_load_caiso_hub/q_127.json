@@ -1,0 +1,4 @@
+[{"key": "of01", "question": "A 50 MW campus at SP15 drawing the same power every hour of 2024: what was its day-ahead energy bill, and its tons of CO2 at CAISO's average rate?"},
+ {"key": "np", "question": "What did a flat 100 MW load at NP15 pay for day-ahead energy in 2025?"},
+ {"key": "nb02", "question": "Over the last twelve months, what did a flat 100 MW load in CAISO pay for day-ahead energy, and how many tons of CO2 did it carry at the average rate?"},
+ {"key": "of02", "question": "What would a 300 MW data center in ERCOT have paid for day-ahead energy in 2024, and how many tons of CO2 would it have carried at the grid's average rate?"}]

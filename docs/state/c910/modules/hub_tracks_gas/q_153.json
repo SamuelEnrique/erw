@@ -1,0 +1,4 @@
+[{"key": "pe03", "question": "Over 2025, how closely did daily Henry Hub settles track the daily average day-ahead price at ERCOT's North hub?"},
+ {"key": "corr", "question": "What was the correlation between Henry Hub gas and ERCOT's Houston hub day-ahead price in 2024?"},
+ {"key": "ihr", "question": "What implied heat rate did ERCOT's North hub day-ahead price and Henry Hub gas give over 2025?"},
+ {"key": "nogas", "question": "Over 2025, how closely did ERCOT's North hub day-ahead price track the Houston hub's?"}]

@@ -1,0 +1,61 @@
+# Chain 920, q1164: How much of Alaska's electricity came from oil in 2021, against 2001, and in which month of 2021 the most?
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T02:03:31Z
+# Careful: The Alaska Energy Data Gateway (ACEP, University of Alaska Fairbanks), generation a month by service area and fuel, 2001 to 2021; oil is distillate, jet fuel, waste oil and residual oil; negatives (storage) as published. Not all of Alaska: the gateway's 2021 sum is 5.1 TWh, EIA's total 6.6 TWh.
+# aedg_alaska_generation_monthly: Retrieved: 20261025T103939Z (UTC) by warehouse/connectors/aedg_alaska_generation.py; the answer retrieved 2026-10-25T10:36:35Z
+# aedg_alaska_generation_monthly: Source: aedg_ak:public_monthly_generation_v3 Alaska Center for Energy and Power (ACEP) at the University of Alaska Fairbanks (UAF). Monthly Electrical Generation By Community. Version v3.0. Alaska Energy Data Gateway, 2026
+# aedg_alaska_generation_monthly: File holds 51061 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2001-01-01T00:00:00Z,5805117.051,"the year's generation, every service area held (MWh)",2001
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2002-01-01T00:00:00Z,6071012.626,"the year's generation, every service area held (MWh)",2002
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2003-01-01T00:00:00Z,4473189.761,"the year's generation, every service area held (MWh)",2003
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2004-01-01T00:00:00Z,4224179.457,"the year's generation, every service area held (MWh)",2004
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2005-01-01T00:00:00Z,4149992.391,"the year's generation, every service area held (MWh)",2005
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2006-01-01T00:00:00Z,4282022.525,"the year's generation, every service area held (MWh)",2006
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2007-01-01T00:00:00Z,4511153.708,"the year's generation, every service area held (MWh)",2007
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2008-01-01T00:00:00Z,4494584.99,"the year's generation, every service area held (MWh)",2008
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2009-01-01T00:00:00Z,4856055.479,"the year's generation, every service area held (MWh)",2009
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2010-01-01T00:00:00Z,3950211.516,"the year's generation, every service area held (MWh)",2010
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2011-01-01T00:00:00Z,4373335.722,"the year's generation, every service area held (MWh)",2011
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2012-01-01T00:00:00Z,4389021.048,"the year's generation, every service area held (MWh)",2012
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2013-01-01T00:00:00Z,4042834.736,"the year's generation, every service area held (MWh)",2013
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2014-01-01T00:00:00Z,4042068.638,"the year's generation, every service area held (MWh)",2014
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2015-01-01T00:00:00Z,4397597.876,"the year's generation, every service area held (MWh)",2015
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2016-01-01T00:00:00Z,4661730.917,"the year's generation, every service area held (MWh)",2016
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2017-01-01T00:00:00Z,4704107.608,"the year's generation, every service area held (MWh)",2017
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2018-01-01T00:00:00Z,4505067.665,"the year's generation, every service area held (MWh)",2018
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2019-01-01T00:00:00Z,4690275.75,"the year's generation, every service area held (MWh)",2019
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2020-01-01T00:00:00Z,4705683.2870000005,"the year's generation, every service area held (MWh)",2020
+aedg_alaska_generation_monthly,aedg:ak,"generation, all fuels",2021-01-01T00:00:00Z,5115080.374,"the year's generation, every service area held (MWh)",2021
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2001-01-01T00:00:00Z,967540.312,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2001
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2002-01-01T00:00:00Z,1043198.4890000001,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2002
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2003-01-01T00:00:00Z,918757.732,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2003
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2004-01-01T00:00:00Z,830728.586,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2004
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2005-01-01T00:00:00Z,843329.215,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2005
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2006-01-01T00:00:00Z,860551.477,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2006
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2007-01-01T00:00:00Z,1091115.813,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2007
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2008-01-01T00:00:00Z,1060377.076,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2008
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2009-01-01T00:00:00Z,1214954.179,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2009
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2010-01-01T00:00:00Z,679381.097,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2010
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2011-01-01T00:00:00Z,773601.952,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2011
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2012-01-01T00:00:00Z,889171.186,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2012
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2013-01-01T00:00:00Z,620235.089,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2013
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2014-01-01T00:00:00Z,636972.318,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2014
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2015-01-01T00:00:00Z,676347.351,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2015
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2016-01-01T00:00:00Z,545165.903,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2016
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2017-01-01T00:00:00Z,693064.78,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2017
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2018-01-01T00:00:00Z,618015.737,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2018
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2019-01-01T00:00:00Z,687922.325,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2019
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2020-01-01T00:00:00Z,836109.952,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2020
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2021-01-01T00:00:00Z,750457.256,"the year's generation from oil: distillate, jet fuel, waste and residual oil (MWh)",2021
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2021-01-01T00:00:00Z,70861.974,"the month's generation from oil, 2021 (MWh)",2021-01
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2021-02-01T00:00:00Z,75618.836,"the month's generation from oil, 2021 (MWh)",2021-02
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2021-03-01T00:00:00Z,56569.953,"the month's generation from oil, 2021 (MWh)",2021-03
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2021-04-01T00:00:00Z,56647.774000000005,"the month's generation from oil, 2021 (MWh)",2021-04
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2021-05-01T00:00:00Z,47521.567,"the month's generation from oil, 2021 (MWh)",2021-05
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2021-06-01T00:00:00Z,56630.783,"the month's generation from oil, 2021 (MWh)",2021-06
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2021-07-01T00:00:00Z,49100.731999999996,"the month's generation from oil, 2021 (MWh)",2021-07
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2021-08-01T00:00:00Z,54172.747,"the month's generation from oil, 2021 (MWh)",2021-08
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2021-09-01T00:00:00Z,88184.335,"the month's generation from oil, 2021 (MWh)",2021-09
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2021-10-01T00:00:00Z,62865.039,"the month's generation from oil, 2021 (MWh)",2021-10
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2021-11-01T00:00:00Z,48048.215,"the month's generation from oil, 2021 (MWh)",2021-11
+aedg_alaska_generation_monthly,aedg:ak,"generation, oil",2021-12-01T00:00:00Z,84235.30099999999,"the month's generation from oil, 2021 (MWh)",2021-12

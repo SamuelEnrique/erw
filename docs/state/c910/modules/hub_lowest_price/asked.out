@@ -1,0 +1,14 @@
+Q: What was the lowest single-hour day-ahead price at ERCOT's South hub in 2025, and when did it fall?
+   ercot_hub_price | In 2025, the lowest day-ahead price at ERCOT's South hub was USD -1.81 per MWh, in the hour beginning 5 January 2025, 03:00 Central; the lowest real-time price was USD -86.84 per MWh, in the 15-minute interval beginning 23 September 2025, 08:45 Central
+Q: What was the lowest real-time price at ERCOT's North hub in 2024?
+   ercot_hub_price | In 2024, the lowest real-time price at ERCOT's North hub was USD -65.55 per MWh, in the 15-minute interval beginning 5 March 2024, 04:15 Central; the lowest day-ahead price was USD -4.00 per MWh, in the hour beginning 23 April 2024, 03:00 Central
+Q: What were the highest and lowest day-ahead prices at ERCOT's West hub in 2025?
+   ercot_hub_price | In 2025, the highest day-ahead price at ERCOT's West hub was USD 911.12 per MWh, in the hour beginning 20 February 2025, 07:00 Central; the highest real-time price was USD 3,699.40 per MWh, in the 15-minute interval beginning 7 April 2025, 06:45 Central; the lowest day-ahead price was USD -13.21 per MWh, in the hour beginning 1 April 2025, 12:00 Central; the lowest real-time price was USD -31.20 per MWh, in the 15-minute interval beginning 5 January 2025, 00:00 Central
+Q: What was the second-lowest day-ahead price at ERCOT's Houston hub in 2025?
+   research_refusal | The warehouse holds no table that answers this question as it is asked. Not held: the question asks for "second-lowest"; this answer holds a period's highest and lowest price and their times, and no other rank.
+Q: What was the lowest day-ahead price at ERCOT's South hub in 2025, against the North hub?
+   ercot_hub_price | Lowest hourly day-ahead price of 2025: South USD -1.81 per MWh; North USD 0.00 per MWh
+Q: What was the highest day-ahead price at ERCOT's South hub in 2025, and when?
+   ercot_hub_price | In 2025, the highest day-ahead price at ERCOT's South hub was USD 658.80 per MWh, in the hour beginning 20 February 2025, 07:00 Central; the highest real-time price was USD 2,995.76 per MWh, in the 15-minute interval beginning 7 April 2025, 06:45 Central
+Q: What was the lowest day-ahead price at ERCOT's North hub in 2025, and when?
+   ercot_hub_price | In 2025, the lowest day-ahead price at ERCOT's North hub was USD 0.00 per MWh, in the hour beginning 5 January 2025, 02:00 Central (the earliest of 5 hours at that price); the lowest real-time price was USD -32.95 per MWh, in the 15-minute interval beginning 5 January 2025, 02:45 Central

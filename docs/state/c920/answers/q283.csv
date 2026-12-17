@@ -1,0 +1,149 @@
+# Chain 920, q283: What is planned to switch on in January 2027, against what switched on in January 2026?
+# Built by docs/state/c920/answers/build_q.py, 2026-12-16T02:26:10Z
+# Careful: EIA-860M, vintage 2026-10: units planned to start in January 2027 (owners' plans, which slip; see q282) against units running that began in January 2026. Nameplate MW; a battery counts its MW, not its MWh.
+# eia860m_planned_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia860m_planned_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_planned_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Planned, Planned_PR (Inventory of Planned Generators as of October 2026; Inventory of Planned Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261214T153241Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+table,entity,variable,ts_utc,value,role,label
+eia860m_planned_generators,eia860:52021:GEN3,nameplate_mw,2027-01-01T00:00:00Z,4.1,j27,ITT Cogen Facility; IL; Natural Gas Internal Combustion Engine; V
+eia860m_planned_generators,eia860:58897:CHPCT,nameplate_mw,2027-01-01T00:00:00Z,5.8,j27,Temple SEGF; PA; Natural Gas Fired Combustion Turbine; V
+eia860m_planned_generators,eia860:62823:Q584,nameplate_mw,2027-01-01T00:00:00Z,20.0,j27,SunEast Dog Corners Solar Project; NY; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:68461:KEYBC,nameplate_mw,2027-01-01T00:00:00Z,35.0,j27,Key Energy Storage; CA; Batteries; TS
+eia860m_planned_generators,eia860:69383:MALL1,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,Mallory South PV I; NY; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:70327:ND012,nameplate_mw,2027-01-01T00:00:00Z,4.9,j27,"Heron Clean Energy, LLC; NY; Batteries; U"
+eia860m_planned_generators,eia860:70334:IL55B,nameplate_mw,2027-01-01T00:00:00Z,2.8,j27,Pivot Energy IL 55b LLC; IL; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:70336:NCBP1,nameplate_mw,2027-01-01T00:00:00Z,2.5,j27,"NCBP ONE, LLC; MD; Solar Photovoltaic; V"
+eia860m_planned_generators,eia860:70588:1,nameplate_mw,2027-01-01T00:00:00Z,74.5,j27,Indrio; FL; Solar Photovoltaic; U
+eia860m_planned_generators,eia860:50969:GEN10,nameplate_mw,2027-01-01T00:00:00Z,9.0,j27,MU Combined Heat and Power Plant; MO; Natural Gas Steam Turbine; V
+eia860m_planned_generators,eia860:64290:ATH1S,nameplate_mw,2027-01-01T00:00:00Z,102.3,j27,"SE Athos II, LLC; CA; Batteries; U"
+eia860m_planned_generators,eia860:68772:CHALK,nameplate_mw,2027-01-01T00:00:00Z,450.0,j27,Chalk Bluff Solar; AR; Solar Photovoltaic; U
+eia860m_planned_generators,eia860:68926:BLUEJ,nameplate_mw,2027-01-01T00:00:00Z,66.0,j27,"Blue Jay Road Solar, LLC; MO; Solar Photovoltaic; U"
+eia860m_planned_generators,eia860:70585:TRIGO,nameplate_mw,2027-01-01T00:00:00Z,4.6,j27,Trigo Sol Solar CSG; NM; Solar Photovoltaic; U
+eia860m_planned_generators,eia860:70586:RAVEN,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,Raven Sol Solar CSG; NM; Solar Photovoltaic; U
+eia860m_planned_generators,eia860:68834:1,nameplate_mw,2027-01-01T00:00:00Z,74.5,j27,Hendry; FL; Solar Photovoltaic; U
+eia860m_planned_generators,eia860:68930:ENX36,nameplate_mw,2027-01-01T00:00:00Z,50.0,j27,MC Solar; PA; Solar Photovoltaic; U
+eia860m_planned_generators,eia860:69815:KINGS,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,SV CSG Kingston Solar 1; IL; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:70260:SCIPI,nameplate_mw,2027-01-01T00:00:00Z,18.0,j27,Scipio Solar; NY; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:70374:CSC52,nameplate_mw,2027-01-01T00:00:00Z,4.0,j27,Chaberton Solar Crestone; DE; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:68068:CP1G2,nameplate_mw,2027-01-01T00:00:00Z,43.0,j27,Cape Generating Station; UT; Geothermal; TS
+eia860m_planned_generators,eia860:70101:PA29B,nameplate_mw,2027-01-01T00:00:00Z,0.1,j27,Pivot Energy PPA 29 LLC; CA; Batteries; V
+eia860m_planned_generators,eia860:64168:GEN,nameplate_mw,2027-01-01T00:00:00Z,34.5,j27,Bear Branch Solar; NC; Solar Photovoltaic; TS
+eia860m_planned_generators,eia860:68426:VOYGR,nameplate_mw,2027-01-01T00:00:00Z,100.0,j27,Voyager Energy Storage; MI; Batteries; V
+eia860m_planned_generators,eia860:68543:3850G,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,Town of Sharon Portfolio -Mt St Landfill; MA; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:70009:WILL1,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,"Willis Solar 1, LLC - (IL); IL; Solar Photovoltaic; U"
+eia860m_planned_generators,eia860:70102:PS33,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,Pivot Solar 33 LLC; CO; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:70177:ALLEN,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,Allen CSG; IL; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:70196:DEL22,nameplate_mw,2027-01-01T00:00:00Z,2.0,j27,"DEL022-30423B Thorogoods Rd, LLC; DE; Solar Photovoltaic; V"
+eia860m_planned_generators,eia860:70508:4786A,nameplate_mw,2027-01-01T00:00:00Z,2.0,j27,"4786A George Washington, LLC; MD; Solar Photovoltaic; V"
+eia860m_planned_generators,eia860:70549:DARST,nameplate_mw,2027-01-01T00:00:00Z,9.9,j27,CF BESS NINE; TX; Batteries; L
+eia860m_planned_generators,eia860:2678:ENG13,nameplate_mw,2027-01-01T00:00:00Z,3.0,j27,Plant No 1 Freeport; NY; Landfill Gas; U
+eia860m_planned_generators,eia860:66497:BHBA1,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,Bensonhurst Energy Storage 1 LLC; NY; Batteries; U
+eia860m_planned_generators,eia860:68068:CP1G3,nameplate_mw,2027-01-01T00:00:00Z,43.0,j27,Cape Generating Station; UT; Geothermal; TS
+eia860m_planned_generators,eia860:70092:2BLUE,nameplate_mw,2027-01-01T00:00:00Z,40.0,j27,"Two Blues Solar, LLC; IL; Solar Photovoltaic; V"
+eia860m_planned_generators,eia860:70101:PPA29,nameplate_mw,2027-01-01T00:00:00Z,2.2,j27,Pivot Energy PPA 29 LLC; CA; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:2161:BAT1,nameplate_mw,2027-01-01T00:00:00Z,31.0,j27,James River Power Station; MO; Batteries; V
+eia860m_planned_generators,eia860:64550:CVOWC,nameplate_mw,2027-01-01T00:00:00Z,2640.0,j27,Coastal Virginia Offshore Wind (CVOW) Commercial Project; VA; Offshore Wind Turbine; U
+eia860m_planned_generators,eia860:68126:CH402,nameplate_mw,2027-01-01T00:00:00Z,1.1,j27,Bensenville Ind Park 2-SLCHI402; IL; Solar Photovoltaic; U
+eia860m_planned_generators,eia860:68828:1,nameplate_mw,2027-01-01T00:00:00Z,74.5,j27,Tangelo; FL; Solar Photovoltaic; U
+eia860m_planned_generators,eia860:70343:WAGT1,nameplate_mw,2027-01-01T00:00:00Z,43.4,j27,GPI WACO Power; TX; Natural Gas Fired Combustion Turbine; U
+eia860m_planned_generators,eia860:70587:GONZO,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,Gonzo Sol Solar CSG; NM; Solar Photovoltaic; U
+eia860m_planned_generators,eia860:68323:ALT8B,nameplate_mw,2027-01-01T00:00:00Z,172.4,j27,Atlas VIII; AZ; Batteries; V
+eia860m_planned_generators,eia860:69903:EBERN,nameplate_mw,2027-01-01T00:00:00Z,9.5,j27,East Bernard; TX; Batteries; V
+eia860m_planned_generators,eia860:70198:FLOR2,nameplate_mw,2027-01-01T00:00:00Z,2.0,j27,"CF IL Solar Marigold Lane, Flora2 LLC; IL; Solar Photovoltaic; V"
+eia860m_planned_generators,eia860:70205:BURS2,nameplate_mw,2027-01-01T00:00:00Z,2.5,j27,Bureau Solar 2 LLC; IL; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:70338:NCB10,nameplate_mw,2027-01-01T00:00:00Z,1.4,j27,"NCBP TEN, LLC; MD; Solar Photovoltaic; V"
+eia860m_planned_generators,eia860:70376:IL52,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,Pivot Energy IL 52; IL; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:70509:4786B,nameplate_mw,2027-01-01T00:00:00Z,2.0,j27,"4786B George Washington, LLC; MD; Solar Photovoltaic; V"
+eia860m_planned_generators,eia860:7903:MGS5,nameplate_mw,2027-01-01T00:00:00Z,48.9,j27,McCartney; MO; Natural Gas Fired Combustion Turbine; U
+eia860m_planned_generators,eia860:52021:GEN4,nameplate_mw,2027-01-01T00:00:00Z,4.1,j27,ITT Cogen Facility; IL; Natural Gas Internal Combustion Engine; V
+eia860m_planned_generators,eia860:69766:KHLS,nameplate_mw,2027-01-01T00:00:00Z,1.7,j27,Kalaeloa Home Lands Solar; HI; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:70089:MURCH,nameplate_mw,2027-01-01T00:00:00Z,85.0,j27,"Murch Solar, LLC; MI; Solar Photovoltaic; V"
+eia860m_planned_generators,eia860:70565:TREN1,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,Trenton CSG 1 LLC; IL; Solar Photovoltaic; U
+eia860m_planned_generators,eia860:68123:CH410,nameplate_mw,2027-01-01T00:00:00Z,1.2,j27,Bensenville Ind Park 10-SLCHI410; IL; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:68932:OSPV,nameplate_mw,2027-01-01T00:00:00Z,150.0,j27,Overnight Solar; CA; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:69246:BSOU1,nameplate_mw,2027-01-01T00:00:00Z,9.9,j27,BESS TX Camarine - BSHOU001; TX; Batteries; U
+eia860m_planned_generators,eia860:69295:DFBSS,nameplate_mw,2027-01-01T00:00:00Z,235.9,j27,Duffy BESS; TX; Batteries; V
+eia860m_planned_generators,eia860:70562:BUNGA,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,"Bungalow Solar, LLC; IL; Solar Photovoltaic; U"
+eia860m_planned_generators,eia860:7903:MGS3,nameplate_mw,2027-01-01T00:00:00Z,48.9,j27,McCartney; MO; Natural Gas Fired Combustion Turbine; U
+eia860m_planned_generators,eia860:70477:20269,nameplate_mw,2027-01-01T00:00:00Z,3.0,j27,"Stone Elephant Solar WI, LLC; WI; Solar Photovoltaic; L"
+eia860m_planned_generators,eia860:69262:HILL2,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,Hillsboro Solar Project; TX; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:70202:PS56,nameplate_mw,2027-01-01T00:00:00Z,3.6,j27,Pivot Solar 56 LLC; CO; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:64290:ATH1N,nameplate_mw,2027-01-01T00:00:00Z,100.0,j27,"SE Athos II, LLC; CA; Batteries; U"
+eia860m_planned_generators,eia860:67977:QUACR,nameplate_mw,2027-01-01T00:00:00Z,34.9,j27,Quaker Creek Farm Solar; NC; Solar Photovoltaic; U
+eia860m_planned_generators,eia860:68461:KEYBB,nameplate_mw,2027-01-01T00:00:00Z,190.0,j27,Key Energy Storage; CA; Batteries; TS
+eia860m_planned_generators,eia860:68932:OSBA,nameplate_mw,2027-01-01T00:00:00Z,150.0,j27,Overnight Solar; CA; Batteries; TS
+eia860m_planned_generators,eia860:69035:PI36,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,Pivot Solar 36; CO; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:69262:HILL1,nameplate_mw,2027-01-01T00:00:00Z,5.0,j27,Hillsboro Solar Project; TX; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:69392:BBIA,nameplate_mw,2027-01-01T00:00:00Z,200.0,j27,Barton Branch IA; TX; Batteries; U
+eia860m_planned_generators,eia860:70510:MCD4,nameplate_mw,2027-01-01T00:00:00Z,4.0,j27,McDonough Solar 4 LLC; IL; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:70590:1,nameplate_mw,2027-01-01T00:00:00Z,74.5,j27,Wood Stork; FL; Solar Photovoltaic; U
+eia860m_planned_generators,eia860:64290:ATHB2,nameplate_mw,2027-01-01T00:00:00Z,200.0,j27,"SE Athos II, LLC; CA; Batteries; U"
+eia860m_planned_generators,eia860:68543:3850B,nameplate_mw,2027-01-01T00:00:00Z,5.7,j27,Town of Sharon Portfolio -Mt St Landfill; MA; Batteries; V
+eia860m_planned_generators,eia860:68935:ROX1,nameplate_mw,2027-01-01T00:00:00Z,2.5,j27,SV CSG Roxana 1; IL; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:69393:PHIEC,nameplate_mw,2027-01-01T00:00:00Z,100.0,j27,Pamela Heights I Energy Center; TX; Batteries; V
+eia860m_planned_generators,eia860:70373:SDF1A,nameplate_mw,2027-01-01T00:00:00Z,2.0,j27,100a Swiss Dale Farm; MD; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:69427:WAXWI,nameplate_mw,2027-01-01T00:00:00Z,3.0,j27,Waxwing Solar CSG; CO; Solar Photovoltaic; U
+eia860m_planned_generators,eia860:69767:NCBP7,nameplate_mw,2027-01-01T00:00:00Z,2.4,j27,NCBP Seven; MD; Solar Photovoltaic; V
+eia860m_planned_generators,eia860:7903:MGS4,nameplate_mw,2027-01-01T00:00:00Z,48.9,j27,McCartney; MO; Natural Gas Fired Combustion Turbine; U
+eia860m_operating_generators,eia860:65940:SCSPB,nameplate_mw,2026-01-01T00:00:00Z,0.5,j26,Shasta College PH2 Solar Project; CA; Batteries
+eia860m_operating_generators,eia860:68431:CADNC,nameplate_mw,2026-01-01T00:00:00Z,240.0,j26,Cadence Solar Energy Center; OH; Solar Photovoltaic
+eia860m_operating_generators,eia860:68670:OEALG,nameplate_mw,2026-01-01T00:00:00Z,80.0,j26,Walker Springs I; AL; Solar Photovoltaic
+eia860m_operating_generators,eia860:68837:GEN2,nameplate_mw,2026-01-01T00:00:00Z,1.0,j26,Godinho Dairy Digester; CA; Other Waste Biomass
+eia860m_operating_generators,eia860:65940:SCSP1,nameplate_mw,2026-01-01T00:00:00Z,1.5,j26,Shasta College PH2 Solar Project; CA; Solar Photovoltaic
+eia860m_operating_generators,eia860:68021:IFPP5,nameplate_mw,2026-01-01T00:00:00Z,2.5,j26,IFP Peaking Plant; ID; Natural Gas Internal Combustion Engine
+eia860m_operating_generators,eia860:69201:11220,nameplate_mw,2026-01-01T00:00:00Z,2.0,j26,KA361; IL; Solar Photovoltaic
+eia860m_operating_generators,eia860:70112:11794,nameplate_mw,2026-01-01T00:00:00Z,3.7,j26,Swire Coca-Cola Draper; UT; Solar Photovoltaic
+eia860m_operating_generators,eia860:68021:IFPP3,nameplate_mw,2026-01-01T00:00:00Z,2.5,j26,IFP Peaking Plant; ID; Natural Gas Internal Combustion Engine
+eia860m_operating_generators,eia860:68021:IFPP4,nameplate_mw,2026-01-01T00:00:00Z,2.5,j26,IFP Peaking Plant; ID; Natural Gas Internal Combustion Engine
+eia860m_operating_generators,eia860:68436:22323,nameplate_mw,2026-01-01T00:00:00Z,2.9,j26,WPR RE Holdings; CA; Solar Photovoltaic
+eia860m_operating_generators,eia860:65006:BOHU1,nameplate_mw,2026-01-01T00:00:00Z,1.0,j26,Novel Bo Hu 1 Solar (CSG); MN; Solar Photovoltaic
+eia860m_operating_generators,eia860:65887:1,nameplate_mw,2026-01-01T00:00:00Z,74.5,j26,Price Creek; FL; Solar Photovoltaic
+eia860m_operating_generators,eia860:68021:IFPP6,nameplate_mw,2026-01-01T00:00:00Z,2.5,j26,IFP Peaking Plant; ID; Natural Gas Internal Combustion Engine
+eia860m_operating_generators,eia860:68837:GEN1,nameplate_mw,2026-01-01T00:00:00Z,1.0,j26,Godinho Dairy Digester; CA; Other Waste Biomass
+eia860m_operating_generators,eia860:971:14,nameplate_mw,2026-01-01T00:00:00Z,8.0,j26,Waterloo; IL; Natural Gas Fired Combustion Turbine
+eia860m_operating_generators,eia860:64342:5555,nameplate_mw,2026-01-01T00:00:00Z,250.0,j26,"Badger Wind, LLC; ND; Onshore Wind Turbine"
+eia860m_operating_generators,eia860:67204:QRBES,nameplate_mw,2026-01-01T00:00:00Z,100.0,j26,Quail Ranch Solar and BESS; NM; Batteries
+eia860m_operating_generators,eia860:68820:1,nameplate_mw,2026-01-01T00:00:00Z,74.5,j26,Big Brook; FL; Solar Photovoltaic
+eia860m_operating_generators,eia860:69428:PECPV,nameplate_mw,2026-01-01T00:00:00Z,250.0,j26,Petersburg Energy Center; IN; Solar Photovoltaic
+eia860m_operating_generators,eia860:66892:CNFTI,nameplate_mw,2026-01-01T00:00:00Z,4.4,j26,Conflitti Solar; CA; Solar Photovoltaic
+eia860m_operating_generators,eia860:67046:GS1,nameplate_mw,2026-01-01T00:00:00Z,210.0,j26,Grimes County Solar; TX; Solar Photovoltaic
+eia860m_operating_generators,eia860:68757:USBRD,nameplate_mw,2026-01-01T00:00:00Z,3.5,j26,USS Beard Solar; IL; Solar Photovoltaic
+eia860m_operating_generators,eia860:69179:11154,nameplate_mw,2026-01-01T00:00:00Z,5.0,j26,Chester; NY; Solar Photovoltaic
+eia860m_operating_generators,eia860:69251:CTWST,nameplate_mw,2026-01-01T00:00:00Z,150.0,j26,Cottonwood Bayou Storage; TX; Batteries
+eia860m_operating_generators,eia860:70610:14240,nameplate_mw,2026-01-01T00:00:00Z,4.0,j26,St. Jacob; IL; Solar Photovoltaic
+eia860m_operating_generators,eia860:65905:1,nameplate_mw,2026-01-01T00:00:00Z,74.5,j26,Mare Branch; FL; Solar Photovoltaic
+eia860m_operating_generators,eia860:66775:MLPV,nameplate_mw,2026-01-01T00:00:00Z,200.0,j26,Morrow Lake Solar; TX; Solar Photovoltaic
+eia860m_operating_generators,eia860:67765:5191,nameplate_mw,2026-01-01T00:00:00Z,150.0,j26,Compadre Solar; TX; Solar Photovoltaic
+eia860m_operating_generators,eia860:67823:RRBES,nameplate_mw,2026-01-01T00:00:00Z,235.0,j26,Roadrunner Solar and BESS; AZ; Batteries
+eia860m_operating_generators,eia860:69367:SMTD3,nameplate_mw,2026-01-01T00:00:00Z,10.0,j26,SMT Dallas III BESS; TX; Batteries
+eia860m_operating_generators,eia860:66058:1,nameplate_mw,2026-01-01T00:00:00Z,1.0,j26,CoGen Stryker Puerto Rico; PR; Natural Gas Internal Combustion Engine
+eia860m_operating_generators,eia860:67224:20101,nameplate_mw,2026-01-01T00:00:00Z,147.5,j26,Pontotoc Wind; OK; Onshore Wind Turbine
+eia860m_operating_generators,eia860:67949:POTEB,nameplate_mw,2026-01-01T00:00:00Z,9.9,j26,Poteet; TX; Batteries
+eia860m_operating_generators,eia860:68021:IFPP1,nameplate_mw,2026-01-01T00:00:00Z,2.5,j26,IFP Peaking Plant; ID; Natural Gas Internal Combustion Engine
+eia860m_operating_generators,eia860:68286:KSPV1,nameplate_mw,2026-01-01T00:00:00Z,4.9,j26,Kennett Solar; MO; Solar Photovoltaic
+eia860m_operating_generators,eia860:69329:SMITH,nameplate_mw,2026-01-01T00:00:00Z,125.0,j26,TE Smith Storage; TX; Batteries
+eia860m_operating_generators,eia860:69557:REYNO,nameplate_mw,2026-01-01T00:00:00Z,5.0,j26,Pluma - Reynolds (CSG); NM; Solar Photovoltaic
+eia860m_operating_generators,eia860:68021:IFPP2,nameplate_mw,2026-01-01T00:00:00Z,2.5,j26,IFP Peaking Plant; ID; Natural Gas Internal Combustion Engine
+eia860m_operating_generators,eia860:68276:1,nameplate_mw,2026-01-01T00:00:00Z,74.5,j26,Swamp Cabbage; FL; Solar Photovoltaic
+eia860m_operating_generators,eia860:69428:BA,nameplate_mw,2026-01-01T00:00:00Z,250.0,j26,Petersburg Energy Center; IN; Batteries
+eia860m_operating_generators,eia860:65885:1,nameplate_mw,2026-01-01T00:00:00Z,74.5,j26,Boardwalk; FL; Solar Photovoltaic
+eia860m_operating_generators,eia860:66058:2,nameplate_mw,2026-01-01T00:00:00Z,1.0,j26,CoGen Stryker Puerto Rico; PR; Natural Gas Internal Combustion Engine
+eia860m_operating_generators,eia860:66681:STS,nameplate_mw,2026-01-01T00:00:00Z,49.0,j26,Sterlington Solar; LA; Solar Photovoltaic
+eia860m_operating_generators,eia860:68536:MS7_S,nameplate_mw,2026-01-01T00:00:00Z,50.0,j26,Optimist; MS; Batteries
+eia860m_operating_generators,eia860:68823:1,nameplate_mw,2026-01-01T00:00:00Z,74.5,j26,Goldenrod; FL; Solar Photovoltaic
+eia860m_operating_generators,eia860:64536:KOV4A,nameplate_mw,2026-01-01T00:00:00Z,135.0,j26,Prairie Solar LLC; IL; Solar Photovoltaic
+eia860m_operating_generators,eia860:68536:OEMS7,nameplate_mw,2026-01-01T00:00:00Z,200.0,j26,Optimist; MS; Solar Photovoltaic
+eia860m_operating_generators,eia860:68817:1,nameplate_mw,2026-01-01T00:00:00Z,74.5,j26,Mallard; FL; Solar Photovoltaic
+eia860m_operating_generators,eia860:68822:1,nameplate_mw,2026-01-01T00:00:00Z,74.5,j26,Flatford; FL; Solar Photovoltaic
+eia860m_operating_generators,eia860:69525:PNSVL,nameplate_mw,2026-01-01T00:00:00Z,4.3,j26,Pennsville Landfill (CSG); NJ; Solar Photovoltaic
+eia860m_operating_generators,eia860:70244:SOUR2,nameplate_mw,2026-01-01T00:00:00Z,10.0,j26,South River 2; NJ; Batteries
+eia860m_operating_generators,eia860:67118:1,nameplate_mw,2026-01-01T00:00:00Z,10.0,j26,Santee BESS; CA; Batteries
+eia860m_operating_generators,eia860:69321:KLSO2,nameplate_mw,2026-01-01T00:00:00Z,149.0,j26,Kelso 2 Solar; MO; Solar Photovoltaic
+eia860m_operating_generators,eia860:69483:PS40,nameplate_mw,2026-01-01T00:00:00Z,2.8,j26,Pivot Solar 40; CO; Solar Photovoltaic
+eia860m_operating_generators,eia860:68021:IFPP7,nameplate_mw,2026-01-01T00:00:00Z,2.5,j26,IFP Peaking Plant; ID; Natural Gas Internal Combustion Engine
+eia860m_operating_generators,eia860:68927:ADELI,nameplate_mw,2026-01-01T00:00:00Z,25.0,j26,"Adelite Solar, LLC; MO; Solar Photovoltaic"
+eia860m_operating_generators,eia860:69615:USRAP,nameplate_mw,2026-01-01T00:00:00Z,5.0,j26,USS Raptor Solar LLC; CO; Solar Photovoltaic
+eia860m_operating_generators,eia860:65572:MSP,nameplate_mw,2026-01-01T00:00:00Z,250.0,j26,Muskegon Solar; MI; Solar Photovoltaic

@@ -1,0 +1,177 @@
+{
+ "id": "homeprice_yoy_run",
+ "kind": "run",
+ "title": "How much more American homes paid for a kilowatt-hour of electricity than a year before, each month, January 2025 to September 2026",
+ "titleLines": 3,
+ "source": "Average price of electricity to homes (revenue over sales, every charge on the bill), dollars as paid; each month against the same month a year before; twelve months are October to September, each month weighted by what homes bought; 2026 preliminary. Source: U.S. Energy Information Administration, Electric Power Monthly, via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly).",
+ "x": [
+  "Jan 2025",
+  "Feb 2025",
+  "Mar 2025",
+  "Apr 2025",
+  "May 2025",
+  "Jun 2025",
+  "Jul 2025",
+  "Aug 2025",
+  "Sep 2025",
+  "Oct 2025",
+  "Nov 2025",
+  "Dec 2025",
+  "Jan 2026",
+  "Feb 2026",
+  "Mar 2026",
+  "Apr 2026",
+  "May 2026",
+  "Jun 2026",
+  "Jul 2026",
+  "Aug 2026",
+  "Sep 2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "Jan 25"
+  },
+  {
+   "i": 6,
+   "label": "Jul 25"
+  },
+  {
+   "i": 12,
+   "label": "Jan 26"
+  },
+  {
+   "i": 18,
+   "label": "Jul 26"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 12,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 4,
+   "label": "4"
+  },
+  {
+   "v": 8,
+   "label": "8"
+  },
+  {
+   "v": 12,
+   "label": "12% more"
+  }
+ ],
+ "series": [
+  {
+   "name": "Against the same month a year before",
+   "tone": "cardinal",
+   "values": [
+    3.3095392602206397,
+    1.8633540372670732,
+    2.159568086382735,
+    2.016607354685651,
+    5.670731707317089,
+    6.4713064713064705,
+    4.632972322503015,
+    5.843373493975901,
+    7.312722948870398,
+    5.0321825629022765,
+    5.459940652818984,
+    5.16287645974185,
+    9.610552763819102,
+    7.621951219512191,
+    9.219025249559598,
+    9.651162790697665,
+    6.405077899596079,
+    5.2178899082568675,
+    5.290396779758466,
+    3.3579965850882187,
+    0.6648199445983272
+   ],
+   "nameI": 3
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "+",
+  "decimals": 1,
+  "suffix": "%",
+  "series": 0,
+  "words": "on the year,"
+ },
+ "notes": [
+  {
+   "i": 12,
+   "dx": 0,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "+9.6%, January 2026"
+   ]
+  },
+  {
+   "i": 20,
+   "dx": -8,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "+0.7%, September"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1361",
+  "us_on_the_year_pct": {
+   "2025-01": 3.3095392602206397,
+   "2025-02": 1.8633540372670732,
+   "2025-03": 2.159568086382735,
+   "2025-04": 2.016607354685651,
+   "2025-05": 5.670731707317089,
+   "2025-06": 6.4713064713064705,
+   "2025-07": 4.632972322503015,
+   "2025-08": 5.843373493975901,
+   "2025-09": 7.312722948870398,
+   "2025-10": 5.0321825629022765,
+   "2025-11": 5.459940652818984,
+   "2025-12": 5.16287645974185,
+   "2026-01": 9.610552763819102,
+   "2026-02": 7.621951219512191,
+   "2026-03": 9.219025249559598,
+   "2026-04": 9.651162790697665,
+   "2026-05": 6.405077899596079,
+   "2026-06": 5.2178899082568675,
+   "2026-07": 5.290396779758466,
+   "2026-08": 3.3579965850882187,
+   "2026-09": 0.6648199445983272
+  },
+  "states_up_a_tenth_2026": {
+   "2026-01": 20,
+   "2026-02": 20,
+   "2026-03": 20,
+   "2026-04": 18,
+   "2026-05": 12,
+   "2026-06": 9,
+   "2026-07": 14,
+   "2026-08": 10,
+   "2026-09": 4
+  },
+  "twelve_months_us_pct": 5.906816968281081
+ },
+ "frames": 300
+}

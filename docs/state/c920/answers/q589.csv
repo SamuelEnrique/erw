@@ -1,0 +1,16 @@
+# Chain 920, q589: How much of the electricity Luxembourg uses does it bring in from abroad?
+# Built by docs/state/c920/answers/build_af.py, 2026-12-16T11:06:53Z
+# Careful: STATEC: imports (L01) and exports (L02) from DF_A4208, and net generation (L02) from DF_A4203 (also public in docs/licenses.md), MWh, 2024 (the newest year) and 2014. Electricity put to use in Luxembourg = net generation + imports - exports (losses inside it); the share brought in = (imports - exports) over that. The Vianden pumped-storage plant trades with the German grid; its flows are in both tables and net out only in part, so the share is a measure of the books, not of each plant.
+# statec_lu_electricity_trade_annual: Retrieved: 20261026T001929Z (UTC) by warehouse/connectors/statec_electricity_trade.py; the file retrieved 2026-10-26T00:17:03Z
+# statec_lu_electricity_trade_annual: Source: statec:lustat_df_a4208 STATEC, LUSTAT, DF_A4208 Electricity imports and exports by country
+# statec_lu_electricity_trade_annual: File holds 584 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# statec_lu_electricity_generation_annual: Retrieved: 20261026T001326Z (UTC) by warehouse/connectors/statec_electricity_generation.py; the file retrieved 2026-10-26T00:09:49Z
+# statec_lu_electricity_generation_annual: Source: statec:lustat_df_a4203 STATEC, LUSTAT, DF_A4203 Electricity generation
+# statec_lu_electricity_generation_annual: File holds 942 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statec_lu_electricity_trade_annual,statec_trade:lu:l01,electricity_imports,2024-01-01T00:00:00Z,6571237.778,im2024,l01
+statec_lu_electricity_trade_annual,statec_trade:lu:l02,electricity_exports,2024-01-01T00:00:00Z,1321775.556,ex2024,l02
+statec_lu_electricity_generation_annual,statec_elec:lu:l02,electricity_generation,2024-01-01T00:00:00Z,2708832.778,ng2024,l02
+statec_lu_electricity_trade_annual,statec_trade:lu:l01,electricity_imports,2014-01-01T00:00:00Z,6961176.111,im2014,l01
+statec_lu_electricity_trade_annual,statec_trade:lu:l02,electricity_exports,2014-01-01T00:00:00Z,2067388.333,ex2014,l02
+statec_lu_electricity_generation_annual,statec_elec:lu:l02,electricity_generation,2014-01-01T00:00:00Z,2937812.5,ng2014,l02

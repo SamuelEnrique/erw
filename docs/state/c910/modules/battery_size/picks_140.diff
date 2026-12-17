@@ -1,0 +1,4 @@
+595c595
+< twenty_c840e.json:g05	none (none)	How many battery generators of 100 MW or more were operating in California in the latest month of EIA-860M?
+---
+> twenty_c840e.json:g05	battery_capacity	How many battery generators of 100 MW or more were operating in California in the latest month of EIA-860M?

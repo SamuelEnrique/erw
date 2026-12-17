@@ -79,6 +79,22 @@ REGIONS = [("south central nonsalt", "eia:NW2_EPG0_SNO_R33_BCF", "South Central 
            ("mountain", "eia:NW2_EPG0_SWO_R34_BCF", "Mountain"), ("pacific", "eia:NW2_EPG0_SWO_R35_BCF", "Pacific"),
            ("east", "eia:NW2_EPG0_SWO_R31_BCF", "East")]
 CHANGE = re.compile(r"\b(withdr[a-z]*|inject[a-z]*|net change|change[ds]?|added|drawn|draw|build|pulled|put into)\b")
+# chain 910 (session 23105, the twelfth thirty's ne05, "How much did Lower 48 working gas in storage change over the last four weeks
+# reported?", given the latest week alone): a change over the last N report weeks is the level of the week read less the level N weeks
+# (N times 7 days) before it, both held
+NUM = {"two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10, "eleven": 11, "twelve": 12}
+SPAN = re.compile(r"\b(?:last|past|previous|latest|over|across)\s+(\d{1,2}|" + "|".join(NUM) + r")\s+(?:report\s+|reported\s+)?weeks\b")
+
+
+def weeks_span(question):
+    """The N of "the last N weeks", or None; one week is the week's own change."""
+    m = SPAN.search((question or "").lower())
+    if not m:
+        return None
+    k = int(m.group(1)) if m.group(1).isdigit() else NUM[m.group(1)]
+    if k > 52:
+        raise NoData("the question asks for a change over more than 52 report weeks; this answer reads a span of up to a year of weeks")
+    return k if k > 1 else None
 
 
 def region_of(question):
@@ -109,6 +125,12 @@ def compute(in_dir=None, question=None):
     if prev not in by:
         raise NoData(f"the report week before {last} ({prev}) is not held, so the week's change is not given")
     rows.append({"role": "week_before", "week": prev, "years_before": None, "working_gas_bcf": by[prev][0], "table": TABLES[0], "read": by[prev][1]})
+    span = weeks_span(question)
+    if span:
+        first = (t - pd.Timedelta(days=7 * span)).strftime("%Y-%m-%d")
+        if first not in by:
+            raise NoData(f"the report week {span} weeks before {last} ({first}) is not held, so the change over {span} weeks is not given")
+        rows.append({"role": "span_start", "week": first, "years_before": None, "working_gas_bcf": by[first][0], "table": TABLES[0], "read": by[first][1]})
     for k in range(1, 6):
         wk = (t - pd.Timedelta(days=364 * k)).strftime("%Y-%m-%d")
         v = by.get(wk)
@@ -120,8 +142,9 @@ def compute(in_dir=None, question=None):
         r["region"] = region
     change = bool(CHANGE.search((question or "").lower()))
     where = "Lower 48 storage" if region == "Lower 48" else f"storage in EIA's {region} region"
-    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "asked": asked, "region": region, "where": where, "change": change,
-                  "asks": (f"How much working gas was in {where} in the report week of {asked}, and how much did it change that week, against a year before and the five-year average?"
+    return rows, {"tables": [table_line(t_, in_dir) for t_ in TABLES], "asked": asked, "region": region, "where": where, "change": change, "span": span,
+                  "asks": (f"How much did working gas in {where} change over the {span} report weeks to {last}?" if span else
+                           f"How much working gas was in {where} in the report week of {asked}, and how much did it change that week, against a year before and the five-year average?"
                            if asked else (ASKS if region == "Lower 48" and not change else
                                           f"How much working gas is in {where} in the latest week, and how much did it change that week, against a year before and the five-year average?"))}
 
@@ -143,6 +166,11 @@ def numbers(rows):
     f = out["five_year_avg_bcf"]
     out["vs_five_year_bcf"] = round(out["latest_bcf"] - f, 6) if f is not None else None
     out["vs_five_year_pct"] = round((out["latest_bcf"] - f) / f * 100, 6) if f else None
+    ss = next((r for r in rows if r["role"] == "span_start"), None)
+    if ss is not None:      # session 23105: the change over the last N report weeks
+        out["span_start_week"] = ss["week"]
+        out["span_start_bcf"] = ss["working_gas_bcf"]
+        out["span_change_bcf"] = round(latest["working_gas_bcf"] - ss["working_gas_bcf"], 6)
     return out
 
 
@@ -151,7 +179,13 @@ def card(rows, meta, n):
     where = meta.get("where", "Lower 48 storage")
     wc = n.get("week_change_bcf")
     moved = (f"a net withdrawal of {fmt(abs(wc), 0)} Bcf" if wc < 0 else f"a net injection of {fmt(wc, 0)} Bcf" if wc > 0 else "no net change") if wc is not None else None
-    if meta.get("change") and moved:
+    if meta.get("span"):      # session 23105: the change over the last N report weeks leads, the latest week's after it
+        sc = n["span_change_bcf"]
+        net = (f"a net withdrawal of {fmt(abs(sc), 0)} Bcf" if sc < 0 else f"a net injection of {fmt(sc, 0)} Bcf" if sc > 0 else "no net change")
+        sub = (f"Over the {meta['span']} report weeks to {n['latest_week']}, working gas in {where} {'fell' if sc < 0 else 'rose' if sc > 0 else 'held'} "
+               f"from {fmt(n['span_start_bcf'], 0)} billion cubic feet in the week of {n['span_start_week']} to {fmt(n['latest_bcf'], 0)}, {net}"
+               + (f"; in the latest week alone, {moved}" if moved else ""))
+    elif meta.get("change") and moved:
         sub = (f"In the week of {n['latest_week']}, working gas in {where} fell from {fmt(n['week_before_bcf'], 0)} to {fmt(n['latest_bcf'], 0)} billion cubic feet, "
                f"{moved}" if wc < 0 else
                f"In the week of {n['latest_week']}, working gas in {where} went from {fmt(n['week_before_bcf'], 0)} to {fmt(n['latest_bcf'], 0)} billion cubic feet, {moved}")
@@ -195,6 +229,10 @@ print("vs_five_year_pct=%%.6f" %% ((latest - avg) / avg * 100))
 wb = d.loc[d["role"] == "week_before", "working_gas_bcf"].iloc[0]
 print("week_before_bcf=%%.3f" %% wb)
 print("week_change_bcf=%%.3f" %% (latest - wb))
+ss = d.loc[d["role"] == "span_start", "working_gas_bcf"]
+if len(ss):      # the change over the last N report weeks, when asked
+    print("span_start_bcf=%%.3f" %% ss.iloc[0])
+    print("span_change_bcf=%%.3f" %% (latest - ss.iloc[0]))
 ''' % CSV_NAME
 
 
@@ -218,3 +256,40 @@ def stata(nhead):
 
 
 SOURCE_PATH = os.path.abspath(__file__)
+
+
+# chain 910 (session 23167, the fifteenth thirty's qc03, a gas buyer's "How much working gas was in storage in the Lower 48 at the end of October
+# 2025, against a year earlier?", refused as a month, not a week). The end (or close) of a month named with its year is read as the month's
+# last report week (EIA dates each week by its last day), the start (or beginning) of one as its first; the end of a year alone as the last
+# report week of its December. The card says which week was read. The year before and the five-year average are of that week, as before
+_MON_167 = "|".join(MONTHS)
+EDGE_167 = re.compile(rf"\b(?:the\s+)?(end|close|start|beginning|outset)\s+of\s+(?:(?:the\s+)?month\s+of\s+)?({_MON_167})[\s,]+((?:19|20)\d\d)\b"
+                      rf"|\b(?:the\s+)?(end|close)\s+of\s+(?:the\s+year\s+)?((?:19|20)\d\d)\b", re.IGNORECASE)
+_compute_167 = compute
+_card_167 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    m = EDGE_167.search(question or "")
+    if not m:
+        return _compute_167(in_dir, question)
+    if m.group(1):
+        which = "last" if m.group(1).lower() in ("end", "close") else "first"
+        month, year = m.group(2).lower(), m.group(3)
+    else:
+        which, month, year = "last", "december", m.group(5)
+    said = m.group(0).strip()
+    rows, meta = _compute_167(in_dir, question[:m.start()] + f" the {which} week of {month} {year} " + question[m.end():])
+    meta["edge"] = (said, which, f"{month.title()} {year}")
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_167(rows, meta, n)
+    if meta.get("edge"):
+        said, which, month = meta["edge"]
+        out["why"] += (f" \"{said[0].upper() + said[1:]}\" is read as the {which} report week dated in {month}, the week ending {n['latest_week']}; "
+                       "EIA reports working gas by the week, not on a given day of the month.")
+        if n.get("year_before_bcf") is not None and out["subtitle"].startswith("Working gas in"):
+            out["subtitle"] = out["subtitle"].replace(" a year before and ", f" a year before ({fmt(n['year_before_bcf'], 0)} Bcf in the week of {n['year_before_week']}) and ", 1)
+    return out

@@ -246,3 +246,207 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
     where = ({"active": "active in", "withdrawn": "withdrawn from", "completed": "listed as completed in"}[meta["status"]]
              + f" {poss(meta['words'])} interconnection queue ({meta['report']})")
     return ("projects", f"Projects {where}", "projects", 0) if count else ("mw", f"MW {where}", "MW", 0)
+
+
+# chain 910 (session 23151, the fourteenth thirty's pd03, a storage developer's "How many battery storage requests were still active in SPP's
+# interconnection queue at the end of 2025, and how many MW?", refused for naming 2025). Berkeley Lab's file, which this answer reads for SPP,
+# the West and the Southeast, gives the queues as they stood at the end of a year (its vintage says which: "through 2025"). "At the end of"
+# that year (by, as of, year-end, 31 December) is the file's own day, and is read; any other year's end is refused, saying which year the
+# file gives. ERCOT's and CAISO's own reports stand on the day they were read, and a year's end is refused for them by name. Any other year
+# named stays refused as before
+ANY_YEAR = True
+YEAR_END = re.compile(r"(?:\b(?:at|by|as of|as at|on|until|through|to)\s+)?(?:the\s+)?\b(?:end|close) of (?:the year )?((?:19|20)\d\d)\b|"
+                      r"(?:\b(?:at|by|as of|on)\s+)?\byear[- ]end(?: of)? ((?:19|20)\d\d)\b|\b((?:19|20)\d\d) year[- ]end\b|"
+                      r"(?:\b(?:on|as of|at|by)\s+)?\b(?:31 december|december 31,?) ((?:19|20)\d\d)\b", re.IGNORECASE)
+_compute_151 = compute
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    m = YEAR_END.search(question or "")
+    if not m:
+        return _compute_151(in_dir, question)
+    year = next(g for g in m.groups() if g)
+    rest = YEAR_END.sub(" ", question, count=1)
+    grid, _fuel, status = read_question(rest)
+    if GRIDS[grid][1] != "lbnl_interconnection_queue" and status != "withdrawn":      # withdrawn may be read from Berkeley Lab's file (BW, t06)
+        raise NoData(f"the question asks for the queue at the end of {year}; {poss(WORDS[grid])} queue is read from its own report as it stands on "
+                     f"the day read, and the queue as it stood at the end of {year} is not held")
+    rows, meta = _compute_151(in_dir, rest)
+    if not meta["lbnl"]:
+        raise NoData(f"the question asks for the queue at the end of {year}; {poss(meta['words'])} queue is read from its own report as it stands on "
+                     f"the day read ({rows[0]['report']}), and the queue as it stood at the end of {year} is not held")
+    held = sorted({mm.group(1) for r in rows for mm in [re.search(r"through ((?:19|20)\d\d)", str(r["report"]))] if mm})
+    if held != [year]:
+        raise NoData(f"the question asks for the queue at the end of {year}; Berkeley Lab's file as held gives the queues at the end of "
+                     f"{' and '.join(held) or 'a year it does not name'}")
+    meta["year_end"] = year
+    return rows, meta
+
+
+# chain 910 (session 23165, the fifteenth thirty's qb02 and qd04: a lender's "Of the solar projects that entered ERCOT's interconnection queue
+# in 2021, how many had withdrawn by the end of 2025, and how many MW?" and a venture investor's "How many battery projects entered ERCOT's
+# interconnection queue in 2023, and how many MW did they request?", both refused for naming a year). A year of entry named ("entered ... in
+# 2021", joined, filed, submitted) is read from Berkeley Lab's file for every grid, ERCOT's and CAISO's included, since their own reports as
+# held list no withdrawn requests: the requests whose queue year (Berkeley Lab's q_year, as the queue outcomes answer reads it) is that year,
+# of the fuel named, every status, each status's count and MW as the file stood at the end of its year ("by the end of 2025", that year, is
+# read; any other year's end is refused by name). A status named leads the card. Requests dated in the year by their queue date but given no
+# q_year by Berkeley Lab are not counted, and the card says how many
+ENTRY_165 = re.compile(r"\b(?:entered|entering|joined|joining|filed|submitted|applied|queued)\b[^.?;]{0,80}?\b(?:in|during) ((?:19|20)\d\d)\b",
+                       re.IGNORECASE)
+STATUS_WORDS_165 = {"operating": "reached operation", "withdrawn": "had withdrawn", "active": "were still active", "suspended": "were suspended"}
+_compute_165 = compute
+
+
+def _says_165(status, k):
+    return STATUS_WORDS_165[status].replace("were ", "was ") if k == 1 else STATUS_WORDS_165[status]
+
+
+_numbers_165 = numbers
+_card_165 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    m = ENTRY_165.search(question or "")
+    if not m:
+        return _compute_165(in_dir, question)
+    year = m.group(1)
+    rest = question[:m.start(1)] + " " + question[m.end(1):]
+    end = YEAR_END.search(rest)
+    end_year = None
+    if end:
+        end_year = next(g for g in end.groups() if g)
+        rest = YEAR_END.sub(" ", rest, count=1)
+    low = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", rest.lower())) + " "
+    built = any(w in low for w in (" completed ", " operating ", " operational ", " in service ", " built ", " came online ", " commercial operation "))
+    named = "withdrawn" if " withdr" in low else "operating" if built else "active" if " still active " in low or " remain active " in low else None
+    grid, fuel, _status = read_question(re.sub(r"\b(?:19|20)\d\d\b", " ", rest))
+    d = read_table("lbnl_interconnection_queue", in_dir)
+    file_years = sorted({mm.group(1) for v in d["vintage"].dropna().unique() for mm in [re.search(r"through ((?:19|20)\d\d)", str(v))] if mm})
+    if len(file_years) != 1:
+        raise NoData("Berkeley Lab's file as held does not say the one year it stands at the end of")
+    fy = file_years[0]
+    if end_year and end_year != fy:
+        raise NoData(f"the question asks for the queue at the end of {end_year}; Berkeley Lab's file as held gives the queues at the end of {fy}, "
+                     "and a request's status at an earlier year's end is not held for every request")
+    if year > fy:
+        raise NoData(f"the question names projects that entered the queue in {year}; Berkeley Lab's file as held runs to the end of {fy}")
+    d = d[d["region"] == grid]
+    qy = d["q_year"].fillna("").astype(str).str.replace(r"\.0$", "", regex=True).str.strip()
+    rows, undated = [], 0
+    for (_, r), y in zip(d.iterrows(), qy):
+        parts = [(str(r.get(f"type_{k}") or ""), r.get(f"mw_{k}")) for k in (1, 2, 3)]
+        types = [t for t, _ in parts if t and t.lower() != "nan"]
+        parts = [(t, float(mw)) for t, mw in parts if t and t.lower() != "nan" and str(mw).strip() not in ("", "nan")]
+        unsplit = int(len(types) > 1 and len(parts) < len(types))
+        if fuel and not any(has(t, fuel) for t in types):
+            continue
+        if y != year:
+            if not y and str(r.get("q_date") or "")[:4] == year:
+                undated += 1
+            continue
+        mw = float(r["capacity_mw"] or 0) if (unsplit or not fuel) else sum(x for t, x in parts if has(t, fuel))
+        st = r["status"] if r["status"] in STATUS_WORDS_165 else "other"
+        rows.append({"grid": grid, "queue_id": r["q_id"], "name": r["name"], "status": st, "technology": r["type_clean"], "mw": round(mw, 3),
+                     "hybrid": int(len(types) > 1), "unsplit": unsplit, "queue_date": r["q_date"], "queue_year": year, "cohort": 1,
+                     "report": r["vintage"], "table": "lbnl_interconnection_queue", "read": r["retrieved_at"]})
+    if not rows:
+        raise NoData(f"no {fuel + ' ' if fuel else ''}requests in {poss(WORDS[grid])} queue have the queue year {year} in Berkeley Lab's file")
+    what = f"{fuel} " if fuel else ""
+    return rows, {"tables": [table_line("lbnl_interconnection_queue", in_dir)], "grid": grid, "words": WORDS[grid], "fuel": fuel,
+                  "status": named or "all", "named": named, "entry_year": year, "file_year": fy, "undated": undated, "lbnl": True, "switched": None,
+                  "steam_left": None, "report": f"Berkeley Lab's Queued Up data file, {rows[0]['report']}",
+                  "asks": f"Of the {what}requests that entered {poss(WORDS[grid])} interconnection queue in {year}, how many, and how many MW, had "
+                          f"withdrawn, reached operation, or were still active or suspended at the end of {fy} (Berkeley Lab's data file)?"}
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_165(rows)
+    if rows and rows[0].get("cohort"):
+        for s in ("operating", "withdrawn", "active", "suspended", "other"):
+            g = [r for r in rows if r["status"] == s]
+            out[f"{s}_projects"] = len(g)
+            out[f"{s}_mw"] = round(sum(r["mw"] for r in g), 6)
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    if not meta.get("entry_year"):
+        return _card_165(rows, meta, n)
+    y, fy, words = meta["entry_year"], meta["file_year"], poss(meta["words"])
+    what = (f"{meta['fuel']} " if meta["fuel"] else "") + ("request" if n["projects"] == 1 else "requests")
+
+    def part(s):
+        return f"{fmt(n[s + '_projects'], 0)} {_says_165(s, n[s + '_projects'])} ({fmt(n[s + '_mw'], 0)} MW)"
+    order = ["withdrawn", "operating", "active", "suspended"]
+    if meta["named"]:
+        order.remove(meta["named"])
+        lead = (f"Of the {fmt(n['projects'], 0)} {what} that entered {words} interconnection queue in {y}, {fmt(n[meta['named'] + '_projects'], 0)} "
+                f"{_says_165(meta['named'], n[meta['named'] + '_projects'])} by the end of {fy}, {fmt(n[meta['named'] + '_mw'], 0)} MW of the {fmt(n['mw'], 0)} MW requested")
+        sub = lead + "; " + ", ".join(part(s) for s in order) + ", as Berkeley Lab's data file gives it"
+    else:
+        sub = (f"{fmt(n['projects'], 0)} {what} entered {words} interconnection queue in {y}, {fmt(n['mw'], 0)} MW requested "
+               f"({fmt(n['mw'] / 1000, 1)} GW). By the end of {fy}, as Berkeley Lab's data file gives it, " + ", ".join(part(s) for s in order))
+    if n["other_projects"]:
+        sub += f"; {fmt(n['other_projects'], 0)} of another status ({fmt(n['other_mw'], 0)} MW)"
+    hy = ""
+    if meta["fuel"] and n["hybrids"] and n["unsplit"] == n["hybrids"]:
+        hy = (f" {fmt(n['hybrids'], 0)} of them are hybrids, each counted with its whole MW ({fmt(n['mw_unsplit'], 0)} MW in all): Berkeley Lab's "
+              f"file does not split their MW between {meta['fuel']} and the rest.")
+    elif meta["fuel"] and n["hybrids"]:
+        hy = (f" {fmt(n['hybrids'], 0)} of them are hybrids, whose MW here is the {meta['fuel']} part where Berkeley Lab splits it"
+              + (f" and the whole project's for {fmt(n['unsplit'], 0)} it does not split ({fmt(n['mw_unsplit'], 0)} MW)." if n["unsplit"] else "."))
+    why = (f"{meta['report']}: the requests of region {meta['grid']} whose queue year (Berkeley Lab's q_year) is {y}"
+           + (f", whose technology names {meta['fuel']}" if meta["fuel"] else "") + ", every status, their capacity summed as the file gives it. "
+           + f"Berkeley Lab's file is read for {meta['grid']} because the operator's own report as held lists no withdrawn requests." * (meta["grid"] in ("ERCOT", "CAISO"))
+           + hy + (f" Berkeley Lab gives no queue year to {fmt(meta['undated'], 0)} further {meta['fuel'] + ' ' if meta['fuel'] else ''}request"
+                   f"{'' if meta['undated'] == 1 else 's'} whose queue date is in {y}; {'it is' if meta['undated'] == 1 else 'they are'} not counted."
+                   if meta["undated"] else "")
+           + " A request is not a plant: the MW is what was asked for, not what was built.")
+    st = ["withdrawn", "operating", "active", "suspended"] + (["other"] if n["other_projects"] else [])
+    chart = {"kind": "bars_free", "x": st, "x_label": f"Status at the end of {fy}, requests that entered {words} queue in {y}",
+             "series": [{"name": "MW", "type": "bar", "unit": "MW", "values": [round(n[s + "_mw"], 0) for s in st]}], "y_left_label": "MW", "decimals": 0}
+    return {"title": TITLE, "subtitle": sub, "why": why, "chart": chart,
+            "callouts": [callout(f"{meta['words'][0].upper() + meta['words'][1:]}, entered in {y}", "requests", fmt(n["projects"], 0), "MW",
+                                 fmt(n["mw"], 0))]}
+
+
+PY = PY + '''if "cohort" in d.columns:      # session 23165: the requests that entered in one year, by their status at the file's year end
+    for s in ("operating", "withdrawn", "active", "suspended", "other"):
+        g = d[d["status"] == s]
+        print("%s_projects=%d" % (s, len(g)))
+        print("%s_mw=%.3f" % (s, g["mw"].sum()))
+'''
+
+
+# chain 910 (session 23183, the sixteenth thirty's rd03, a venture investor's "How many GW of solar requests sat active in CAISO's interconnection
+# queue at the end of 2025, against storage requests?", refused: CAISO's own report stands on the day read). Berkeley Lab's file holds ERCOT's
+# and CAISO's queues too, as they stood at the end of the year it names; a year's end asked of either is read from it when it is that year,
+# and the card says that the grid's own report, as held, stands on the day it was read. Any other year's end stays refused as before
+_compute_183 = compute
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    m = YEAR_END.search(question or "")
+    if not m or ENTRY_165.search(question or ""):
+        return _compute_183(in_dir, question)
+    grid, _fuel, status = read_question(YEAR_END.sub(" ", question, count=1))
+    if grid not in ("ERCOT", "CAISO") or status == "withdrawn":
+        return _compute_183(in_dir, question)
+    keep = GRIDS[grid]
+    GRIDS[grid] = (keep[0], "lbnl_interconnection_queue")
+    try:
+        rows, meta = _compute_183(in_dir, question)
+    finally:
+        GRIDS[grid] = keep
+    year = next(g for g in m.groups() if g)
+    meta["switched"] = (f"{grid}'s own queue report, as held, stands on the day it was read, so {poss(grid)} queue at the end of {year} is read "
+                        "from Berkeley Lab's file, which gives it as it stood then")
+    return rows, meta
+# session 23183: "how many GW of solar requests" asks for GW; the requests are what the GW belongs to, not a count asked beside it. Side by
+# side, "MW (or GW) of ... requests (projects)" is read as the MW alone; a count asked in its own words ("how many requests") stays a count
+_side_number_183 = SIDE_NUMBER
+_MW_OF_183 = re.compile(r"\b(mw|megawatts?|gw|gigawatts?) of ((?:[a-z]+ ){0,3}?)(?:projects?|requests?)\b", re.IGNORECASE)
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: F811, N802
+    return _side_number_183(_MW_OF_183.sub(r"\1 of \2capacity", question or ""), meta, n)

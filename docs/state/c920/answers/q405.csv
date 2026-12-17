@@ -1,0 +1,18 @@
+# Chain 920, q405: What does a ton of coal cost at the mine, against what the power plant pays for it delivered?
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
+# Careful: EIA: the average sales price of coal at US mines, all market types (dollars a short ton), against the average delivered price to the electric power sector, 2015 and 2024 (2024 the newest year both hold; delivered 2025 too). The two are averages over different coal: the mines' average takes in coking coal sold to steel, dear, and the plants buy much cheap western coal. Refused in part: the cost of carrying a given ton from its mine to its plant is not held, so the markup is not answered.
+# eia_coal_prices_annual: Retrieved: 20261021T202108Z (UTC) by warehouse/connectors/eia_coal_prices.py; 0 requests of 6
+# eia_coal_prices_annual: Source: eia:coal/market-sales-price U.S. Energy Information Administration, Annual Coal Report, average sales price (API v2, route coal/market-sales-price), https://www.eia.gov/coal/annual/
+# eia_coal_prices_annual: File holds 2781 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia_coal_delivered_price_annual: Retrieved: 20261021T221707Z (UTC) by warehouse/connectors/eia_coal_delivered_price.py; 0 requests of 26
+# eia_coal_delivered_price_annual: Source: eia:coal/consumption-and-quality U.S. Energy Information Administration, Quarterly Coal Report, consumption and quality (API v2, route coal/consumption-and-quality), https://www.eia.gov/coal/production/quarterly/
+# eia_coal_delivered_price_annual: File holds 3213 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2015-01-01T00:00:00Z,31.83,mine2015,U.S. Total Total
+eia_coal_prices_annual,eia_coal_price:US:TOT,price,2024-01-01T00:00:00Z,52.47,mine2024,U.S. Total Total
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2015-01-01T00:00:00Z,42.6,pw2015,"U.S. Total, Electric Power"
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2024-01-01T00:00:00Z,46.45,pw2024,"U.S. Total, Electric Power"
+eia_coal_delivered_price_annual,eia_coal_delivered:US:98,price,2025-01-01T00:00:00Z,45.85,pw2025,"U.S. Total, Electric Power"
+eia_coal_delivered_price_annual,eia_coal_delivered:US:9,price,2024-01-01T00:00:00Z,189.68,s9,"U.S. Total, Coke Plants"
+eia_coal_delivered_price_annual,eia_coal_delivered:US:10,price,2024-01-01T00:00:00Z,78.04,s10,"U.S. Total, Other Industrial"
+eia_coal_delivered_price_annual,eia_coal_delivered:US:8,price,2024-01-01T00:00:00Z,99.2,s8,"U.S. Total, Commercial and Institutional"

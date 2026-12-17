@@ -1,0 +1,71 @@
+ok   trepr: 26 years for the Texas region and the US: said True, figure True
+ok   trepr: tre 2025 as route 1: said 0.09712134, figure 0.09712134
+ok   trepr: tre 2026 as route 1: said 0.09206534, figure 0.09206534
+ok   trepr: tre 2027 as route 1: said 0.09547376, figure 0.09547376
+ok   trepr: tre 2028 as route 1: said 0.09713155, figure 0.09713155
+ok   trepr: tre 2029 as route 1: said 0.10195607, figure 0.10195607
+ok   trepr: tre 2030 as route 1: said 0.10469479, figure 0.10469479
+ok   trepr: tre 2031 as route 1: said 0.11363784, figure 0.11363784
+ok   trepr: tre 2032 as route 1: said 0.11173459, figure 0.11173459
+ok   trepr: tre 2033 as route 1: said 0.10915743, figure 0.10915743
+ok   trepr: tre 2034 as route 1: said 0.1095407499999999, figure 0.1095407499999999
+ok   trepr: tre 2035 as route 1: said 0.10738248, figure 0.10738248
+ok   trepr: tre 2036 as route 1: said 0.10790975, figure 0.10790975
+ok   trepr: tre 2037 as route 1: said 0.10910151, figure 0.10910151
+ok   trepr: tre 2038 as route 1: said 0.11488608, figure 0.11488608
+ok   trepr: tre 2039 as route 1: said 0.11465072, figure 0.11465072
+ok   trepr: tre 2040 as route 1: said 0.11302303, figure 0.11302303
+ok   trepr: tre 2041 as route 1: said 0.10758893, figure 0.10758893
+ok   trepr: tre 2042 as route 1: said 0.10798123, figure 0.10798123
+ok   trepr: tre 2043 as route 1: said 0.10814513, figure 0.10814513
+ok   trepr: tre 2044 as route 1: said 0.1076379599999999, figure 0.1076379599999999
+ok   trepr: tre 2045 as route 1: said 0.10722521, figure 0.10722521
+ok   trepr: tre 2046 as route 1: said 0.10726231, figure 0.10726231
+ok   trepr: tre 2047 as route 1: said 0.10732716, figure 0.10732716
+ok   trepr: tre 2048 as route 1: said 0.10659606, figure 0.10659606
+ok   trepr: tre 2049 as route 1: said 0.10608363, figure 0.10608363
+ok   trepr: tre 2050 as route 1: said 0.10564864, figure 0.10564864
+ok   trepr: us 2025 as route 1: said 0.13537404, figure 0.13537404
+ok   trepr: us 2026 as route 1: said 0.13476963, figure 0.13476963
+ok   trepr: us 2027 as route 1: said 0.13100933, figure 0.13100933
+ok   trepr: us 2028 as route 1: said 0.12805821, figure 0.12805821
+ok   trepr: us 2029 as route 1: said 0.12912724, figure 0.12912724
+ok   trepr: us 2030 as route 1: said 0.13139532, figure 0.13139532
+ok   trepr: us 2031 as route 1: said 0.13619605, figure 0.13619605
+ok   trepr: us 2032 as route 1: said 0.13709163, figure 0.13709163
+ok   trepr: us 2033 as route 1: said 0.137939, figure 0.137939
+ok   trepr: us 2034 as route 1: said 0.13722288, figure 0.13722288
+ok   trepr: us 2035 as route 1: said 0.13632535, figure 0.13632535
+ok   trepr: us 2036 as route 1: said 0.13635524, figure 0.13635524
+ok   trepr: us 2037 as route 1: said 0.13720943, figure 0.13720943
+ok   trepr: us 2038 as route 1: said 0.13966853, figure 0.13966853
+ok   trepr: us 2039 as route 1: said 0.139265, figure 0.139265
+ok   trepr: us 2040 as route 1: said 0.13956967, figure 0.13956967
+ok   trepr: us 2041 as route 1: said 0.13907455, figure 0.13907455
+ok   trepr: us 2042 as route 1: said 0.13956203, figure 0.13956203
+ok   trepr: us 2043 as route 1: said 0.13969563, figure 0.13969563
+ok   trepr: us 2044 as route 1: said 0.13983682, figure 0.13983682
+ok   trepr: us 2045 as route 1: said 0.13981838, figure 0.13981838
+ok   trepr: us 2046 as route 1: said 0.13983314, figure 0.13983314
+ok   trepr: us 2047 as route 1: said 0.14005122, figure 0.14005122
+ok   trepr: us 2048 as route 1: said 0.14009642, figure 0.14009642
+ok   trepr: us 2049 as route 1: said 0.14046062, figure 0.14046062
+ok   trepr: us 2050 as route 1: said 0.14045839, figure 0.14045839
+ok   trepr: Texas 2026 as the ranking's figure: said 0.09206534, figure 0.09206534
+ok   trepr: Texas 2030 as the ranking's figure: said 0.10469479, figure 0.10469479
+ok   trepr: US 2026 as the ranking's figure: said 0.13476963, figure 0.13476963
+ok   trepr: tre generation 2026 as route 1: said 0.05440149, figure 0.05440149
+ok   trepr: tre generation 2030 as route 1: said 0.06455244, figure 0.06455244
+ok   trepr: tre transmission 2026 as route 1: said 0.02490326, figure 0.02490326
+ok   trepr: tre transmission 2030 as route 1: said 0.02621547, figure 0.02621547
+ok   trepr: tre distribution 2026 as route 1: said 0.0127606, figure 0.0127606
+ok   trepr: tre distribution 2030 as route 1: said 0.01392687, figure 0.01392687
+ok   trepr: us generation 2026 as route 1: said 0.07473351, figure 0.07473351
+ok   trepr: us generation 2030 as route 1: said 0.06786227, figure 0.06786227
+ok   trepr: us transmission 2026 as route 1: said 0.01930744, figure 0.01930744
+ok   trepr: us transmission 2030 as route 1: said 0.02108624, figure 0.02108624
+ok   trepr: us distribution 2026 as route 1: said 0.04049008, figure 0.04049008
+ok   trepr: us distribution 2030 as route 1: said 0.04213268, figure 0.04213268
+ok   trepr: said: Texas region 9.2 to 10.5 cents, 14%, the largest of 25 regions; 9.7 cents in 2025: said (9.2, 10.5, 14, 'Texas Reliability Entity', 25, 9.7), figure (9.2, 10.5, 14, 'Texas Reliability Entity', 25, 9.7)
+ok   trepr: said: US 13.5 to 13.1 cents, 2.5% less: said (13.5, 13.1, 2.5), figure (13.5, 13.1, 2.5)
+ok   trepr: said: generation 5.4 to 6.5 cents, most of the rise: said (5.4, 6.5, True), figure (5.4, 6.5, True)

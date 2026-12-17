@@ -1,0 +1,101 @@
+# Chain 920, q1405: At how many of the 8 river gauges below large hydropower dams did the river run lower, on average, from 1 January to 21 October 2026 than the median of the same days of 2015 to 2025?
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:41:36Z
+# Careful: USGS's daily mean discharge at 8 gauges below large hydropower dams, averaged over the days held from 1 January to 21 October; each gauge's 2026 against the median of its 2015 to 2025 averages. The flow below a dam is what the dam releases, set by its operators and the water above it. The gauges hold different numbers of days of 2026: Garrison 294; Glen Canyon 291; Grand Coulee 243; Hoover 36; Shasta 294; The Dalles 292 of the 294 days to 21 October. Hoover's 2026 mean is of fewer days than its earlier years' and is not a like comparison.
+# usgs_streamflow_daily: Retrieved: 20261023T230029Z (UTC) by warehouse/connectors/usgs_streamflow.py; the latest answer retrieved 2026-10-23T22:38:29Z
+# usgs_streamflow_daily: Source: usgs:nwis_daily_values U.S. Geological Survey, National Water Information System, daily values service, https://waterservices.usgs.gov/nwis/dv/
+# usgs_streamflow_daily: File holds 33421 rows, one snapshot; the previous file held 33421 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+usgs_streamflow_daily,usgs_gauge:Garrison,discharge_mean,2015-01-01T00:00:00Z,21243.877551020407,below Garrison: mean flow 1 January to 21 October 2015 (ft3/s),Garrison 2015
+usgs_streamflow_daily,usgs_gauge:Garrison,discharge_mean,2016-01-01T00:00:00Z,18984.06779661017,below Garrison: mean flow 1 January to 21 October 2016 (ft3/s),Garrison 2016
+usgs_streamflow_daily,usgs_gauge:Garrison,discharge_mean,2017-01-01T00:00:00Z,25712.244897959183,below Garrison: mean flow 1 January to 21 October 2017 (ft3/s),Garrison 2017
+usgs_streamflow_daily,usgs_gauge:Garrison,discharge_mean,2018-01-01T00:00:00Z,36850.0,below Garrison: mean flow 1 January to 21 October 2018 (ft3/s),Garrison 2018
+usgs_streamflow_daily,usgs_gauge:Garrison,discharge_mean,2019-01-01T00:00:00Z,32624.48979591837,below Garrison: mean flow 1 January to 21 October 2019 (ft3/s),Garrison 2019
+usgs_streamflow_daily,usgs_gauge:Garrison,discharge_mean,2020-01-01T00:00:00Z,25085.084745762713,below Garrison: mean flow 1 January to 21 October 2020 (ft3/s),Garrison 2020
+usgs_streamflow_daily,usgs_gauge:Garrison,discharge_mean,2021-01-01T00:00:00Z,19833.333333333332,below Garrison: mean flow 1 January to 21 October 2021 (ft3/s),Garrison 2021
+usgs_streamflow_daily,usgs_gauge:Garrison,discharge_mean,2022-01-01T00:00:00Z,17217.34693877551,below Garrison: mean flow 1 January to 21 October 2022 (ft3/s),Garrison 2022
+usgs_streamflow_daily,usgs_gauge:Garrison,discharge_mean,2023-01-01T00:00:00Z,21030.61224489796,below Garrison: mean flow 1 January to 21 October 2023 (ft3/s),Garrison 2023
+usgs_streamflow_daily,usgs_gauge:Garrison,discharge_mean,2024-01-01T00:00:00Z,19811.525423728814,below Garrison: mean flow 1 January to 21 October 2024 (ft3/s),Garrison 2024
+usgs_streamflow_daily,usgs_gauge:Garrison,discharge_mean,2025-01-01T00:00:00Z,20000.0,below Garrison: mean flow 1 January to 21 October 2025 (ft3/s),Garrison 2025
+usgs_streamflow_daily,usgs_gauge:Garrison,discharge_mean,2026-01-01T00:00:00Z,16269.727891156463,below Garrison: mean flow 1 January to 21 October 2026 (ft3/s),Garrison 2026
+usgs_streamflow_daily,usgs_gauge:Glen Canyon,discharge_mean,2015-01-01T00:00:00Z,12482.823129251701,below Glen Canyon: mean flow 1 January to 21 October 2015 (ft3/s),Glen Canyon 2015
+usgs_streamflow_daily,usgs_gauge:Glen Canyon,discharge_mean,2016-01-01T00:00:00Z,12777.898305084746,below Glen Canyon: mean flow 1 January to 21 October 2016 (ft3/s),Glen Canyon 2016
+usgs_streamflow_daily,usgs_gauge:Glen Canyon,discharge_mean,2017-01-01T00:00:00Z,12525.170068027212,below Glen Canyon: mean flow 1 January to 21 October 2017 (ft3/s),Glen Canyon 2017
+usgs_streamflow_daily,usgs_gauge:Glen Canyon,discharge_mean,2018-01-01T00:00:00Z,13052.585034013606,below Glen Canyon: mean flow 1 January to 21 October 2018 (ft3/s),Glen Canyon 2018
+usgs_streamflow_daily,usgs_gauge:Glen Canyon,discharge_mean,2019-01-01T00:00:00Z,13044.557823129251,below Glen Canyon: mean flow 1 January to 21 October 2019 (ft3/s),Glen Canyon 2019
+usgs_streamflow_daily,usgs_gauge:Glen Canyon,discharge_mean,2020-01-01T00:00:00Z,11721.050847457627,below Glen Canyon: mean flow 1 January to 21 October 2020 (ft3/s),Glen Canyon 2020
+usgs_streamflow_daily,usgs_gauge:Glen Canyon,discharge_mean,2021-01-01T00:00:00Z,11283.741496598639,below Glen Canyon: mean flow 1 January to 21 October 2021 (ft3/s),Glen Canyon 2021
+usgs_streamflow_daily,usgs_gauge:Glen Canyon,discharge_mean,2022-01-01T00:00:00Z,9975.340136054421,below Glen Canyon: mean flow 1 January to 21 October 2022 (ft3/s),Glen Canyon 2022
+usgs_streamflow_daily,usgs_gauge:Glen Canyon,discharge_mean,2023-01-01T00:00:00Z,12850.272108843537,below Glen Canyon: mean flow 1 January to 21 October 2023 (ft3/s),Glen Canyon 2023
+usgs_streamflow_daily,usgs_gauge:Glen Canyon,discharge_mean,2024-01-01T00:00:00Z,10716.949152542373,below Glen Canyon: mean flow 1 January to 21 October 2024 (ft3/s),Glen Canyon 2024
+usgs_streamflow_daily,usgs_gauge:Glen Canyon,discharge_mean,2025-01-01T00:00:00Z,10757.34693877551,below Glen Canyon: mean flow 1 January to 21 October 2025 (ft3/s),Glen Canyon 2025
+usgs_streamflow_daily,usgs_gauge:Glen Canyon,discharge_mean,2026-01-01T00:00:00Z,8113.470790378007,below Glen Canyon: mean flow 1 January to 21 October 2026 (ft3/s),Glen Canyon 2026
+usgs_streamflow_daily,usgs_gauge:Grand Coulee,discharge_mean,2015-01-01T00:00:00Z,98770.40816326531,below Grand Coulee: mean flow 1 January to 21 October 2015 (ft3/s),Grand Coulee 2015
+usgs_streamflow_daily,usgs_gauge:Grand Coulee,discharge_mean,2016-01-01T00:00:00Z,100293.89830508475,below Grand Coulee: mean flow 1 January to 21 October 2016 (ft3/s),Grand Coulee 2016
+usgs_streamflow_daily,usgs_gauge:Grand Coulee,discharge_mean,2017-01-01T00:00:00Z,132431.2925170068,below Grand Coulee: mean flow 1 January to 21 October 2017 (ft3/s),Grand Coulee 2017
+usgs_streamflow_daily,usgs_gauge:Grand Coulee,discharge_mean,2018-01-01T00:00:00Z,125987.41496598639,below Grand Coulee: mean flow 1 January to 21 October 2018 (ft3/s),Grand Coulee 2018
+usgs_streamflow_daily,usgs_gauge:Grand Coulee,discharge_mean,2019-01-01T00:00:00Z,85825.51020408163,below Grand Coulee: mean flow 1 January to 21 October 2019 (ft3/s),Grand Coulee 2019
+usgs_streamflow_daily,usgs_gauge:Grand Coulee,discharge_mean,2020-01-01T00:00:00Z,110885.7627118644,below Grand Coulee: mean flow 1 January to 21 October 2020 (ft3/s),Grand Coulee 2020
+usgs_streamflow_daily,usgs_gauge:Grand Coulee,discharge_mean,2021-01-01T00:00:00Z,93958.0204778157,below Grand Coulee: mean flow 1 January to 21 October 2021 (ft3/s),Grand Coulee 2021
+usgs_streamflow_daily,usgs_gauge:Grand Coulee,discharge_mean,2022-01-01T00:00:00Z,121119.38775510204,below Grand Coulee: mean flow 1 January to 21 October 2022 (ft3/s),Grand Coulee 2022
+usgs_streamflow_daily,usgs_gauge:Grand Coulee,discharge_mean,2023-01-01T00:00:00Z,83528.23129251701,below Grand Coulee: mean flow 1 January to 21 October 2023 (ft3/s),Grand Coulee 2023
+usgs_streamflow_daily,usgs_gauge:Grand Coulee,discharge_mean,2024-01-01T00:00:00Z,77471.86440677966,below Grand Coulee: mean flow 1 January to 21 October 2024 (ft3/s),Grand Coulee 2024
+usgs_streamflow_daily,usgs_gauge:Grand Coulee,discharge_mean,2025-01-01T00:00:00Z,82394.21768707484,below Grand Coulee: mean flow 1 January to 21 October 2025 (ft3/s),Grand Coulee 2025
+usgs_streamflow_daily,usgs_gauge:Grand Coulee,discharge_mean,2026-01-01T00:00:00Z,117300.41152263375,below Grand Coulee: mean flow 1 January to 21 October 2026 (ft3/s),Grand Coulee 2026
+usgs_streamflow_daily,usgs_gauge:Hells Canyon,discharge_mean,2015-01-01T00:00:00Z,11782.755102040815,below Hells Canyon: mean flow 1 January to 21 October 2015 (ft3/s),Hells Canyon 2015
+usgs_streamflow_daily,usgs_gauge:Hells Canyon,discharge_mean,2016-01-01T00:00:00Z,15099.966101694916,below Hells Canyon: mean flow 1 January to 21 October 2016 (ft3/s),Hells Canyon 2016
+usgs_streamflow_daily,usgs_gauge:Hells Canyon,discharge_mean,2017-01-01T00:00:00Z,31130.374149659863,below Hells Canyon: mean flow 1 January to 21 October 2017 (ft3/s),Hells Canyon 2017
+usgs_streamflow_daily,usgs_gauge:Hells Canyon,discharge_mean,2018-01-01T00:00:00Z,19729.285714285714,below Hells Canyon: mean flow 1 January to 21 October 2018 (ft3/s),Hells Canyon 2018
+usgs_streamflow_daily,usgs_gauge:Hells Canyon,discharge_mean,2019-01-01T00:00:00Z,21402.448979591838,below Hells Canyon: mean flow 1 January to 21 October 2019 (ft3/s),Hells Canyon 2019
+usgs_streamflow_daily,usgs_gauge:Hells Canyon,discharge_mean,2020-01-01T00:00:00Z,14837.35593220339,below Hells Canyon: mean flow 1 January to 21 October 2020 (ft3/s),Hells Canyon 2020
+usgs_streamflow_daily,usgs_gauge:Hells Canyon,discharge_mean,2021-01-01T00:00:00Z,11613.061224489797,below Hells Canyon: mean flow 1 January to 21 October 2021 (ft3/s),Hells Canyon 2021
+usgs_streamflow_daily,usgs_gauge:Hells Canyon,discharge_mean,2022-01-01T00:00:00Z,11805.952380952382,below Hells Canyon: mean flow 1 January to 21 October 2022 (ft3/s),Hells Canyon 2022
+usgs_streamflow_daily,usgs_gauge:Hells Canyon,discharge_mean,2023-01-01T00:00:00Z,15503.367346938776,below Hells Canyon: mean flow 1 January to 21 October 2023 (ft3/s),Hells Canyon 2023
+usgs_streamflow_daily,usgs_gauge:Hells Canyon,discharge_mean,2024-01-01T00:00:00Z,16389.22033898305,below Hells Canyon: mean flow 1 January to 21 October 2024 (ft3/s),Hells Canyon 2024
+usgs_streamflow_daily,usgs_gauge:Hells Canyon,discharge_mean,2025-01-01T00:00:00Z,17241.028368794327,below Hells Canyon: mean flow 1 January to 21 October 2025 (ft3/s),Hells Canyon 2025
+usgs_streamflow_daily,usgs_gauge:Hoover,discharge_mean,2015-01-01T00:00:00Z,13679.013605442176,below Hoover: mean flow 1 January to 21 October 2015 (ft3/s),Hoover 2015
+usgs_streamflow_daily,usgs_gauge:Hoover,discharge_mean,2016-01-01T00:00:00Z,13365.898305084746,below Hoover: mean flow 1 January to 21 October 2016 (ft3/s),Hoover 2016
+usgs_streamflow_daily,usgs_gauge:Hoover,discharge_mean,2017-01-01T00:00:00Z,12357.721088435374,below Hoover: mean flow 1 January to 21 October 2017 (ft3/s),Hoover 2017
+usgs_streamflow_daily,usgs_gauge:Hoover,discharge_mean,2018-01-01T00:00:00Z,13230.952380952382,below Hoover: mean flow 1 January to 21 October 2018 (ft3/s),Hoover 2018
+usgs_streamflow_daily,usgs_gauge:Hoover,discharge_mean,2019-01-01T00:00:00Z,12860.374149659863,below Hoover: mean flow 1 January to 21 October 2019 (ft3/s),Hoover 2019
+usgs_streamflow_daily,usgs_gauge:Hoover,discharge_mean,2020-01-01T00:00:00Z,12516.033898305084,below Hoover: mean flow 1 January to 21 October 2020 (ft3/s),Hoover 2020
+usgs_streamflow_daily,usgs_gauge:Hoover,discharge_mean,2021-01-01T00:00:00Z,13333.707482993197,below Hoover: mean flow 1 January to 21 October 2021 (ft3/s),Hoover 2021
+usgs_streamflow_daily,usgs_gauge:Hoover,discharge_mean,2022-01-01T00:00:00Z,12791.326530612245,below Hoover: mean flow 1 January to 21 October 2022 (ft3/s),Hoover 2022
+usgs_streamflow_daily,usgs_gauge:Hoover,discharge_mean,2023-01-01T00:00:00Z,10903.503401360544,below Hoover: mean flow 1 January to 21 October 2023 (ft3/s),Hoover 2023
+usgs_streamflow_daily,usgs_gauge:Hoover,discharge_mean,2024-01-01T00:00:00Z,11322.57627118644,below Hoover: mean flow 1 January to 21 October 2024 (ft3/s),Hoover 2024
+usgs_streamflow_daily,usgs_gauge:Hoover,discharge_mean,2025-01-01T00:00:00Z,11313.503401360544,below Hoover: mean flow 1 January to 21 October 2025 (ft3/s),Hoover 2025
+usgs_streamflow_daily,usgs_gauge:Hoover,discharge_mean,2026-01-01T00:00:00Z,6353.888888888889,below Hoover: mean flow 1 January to 21 October 2026 (ft3/s),Hoover 2026
+usgs_streamflow_daily,usgs_gauge:Oroville,discharge_mean,2015-01-01T00:00:00Z,1247.595238095238,below Oroville: mean flow 1 January to 21 October 2015 (ft3/s),Oroville 2015
+usgs_streamflow_daily,usgs_gauge:Oroville,discharge_mean,2016-01-01T00:00:00Z,1659.122033898305,below Oroville: mean flow 1 January to 21 October 2016 (ft3/s),Oroville 2016
+usgs_streamflow_daily,usgs_gauge:Oroville,discharge_mean,2017-01-01T00:00:00Z,10878.30612244898,below Oroville: mean flow 1 January to 21 October 2017 (ft3/s),Oroville 2017
+usgs_streamflow_daily,usgs_gauge:Oroville,discharge_mean,2018-01-01T00:00:00Z,1194.9659863945578,below Oroville: mean flow 1 January to 21 October 2018 (ft3/s),Oroville 2018
+usgs_streamflow_daily,usgs_gauge:Oroville,discharge_mean,2019-01-01T00:00:00Z,2377.098639455782,below Oroville: mean flow 1 January to 21 October 2019 (ft3/s),Oroville 2019
+usgs_streamflow_daily,usgs_gauge:Oroville,discharge_mean,2020-01-01T00:00:00Z,902.6881355932203,below Oroville: mean flow 1 January to 21 October 2020 (ft3/s),Oroville 2020
+usgs_streamflow_daily,usgs_gauge:Oroville,discharge_mean,2021-01-01T00:00:00Z,1016.8503401360545,below Oroville: mean flow 1 January to 21 October 2021 (ft3/s),Oroville 2021
+usgs_streamflow_daily,usgs_gauge:Oroville,discharge_mean,2022-01-01T00:00:00Z,806.0238095238095,below Oroville: mean flow 1 January to 21 October 2022 (ft3/s),Oroville 2022
+usgs_streamflow_daily,usgs_gauge:Oroville,discharge_mean,2023-01-01T00:00:00Z,2203.7414965986395,below Oroville: mean flow 1 January to 21 October 2023 (ft3/s),Oroville 2023
+usgs_streamflow_daily,usgs_gauge:Oroville,discharge_mean,2024-01-01T00:00:00Z,963.5762711864406,below Oroville: mean flow 1 January to 21 October 2024 (ft3/s),Oroville 2024
+usgs_streamflow_daily,usgs_gauge:Oroville,discharge_mean,2025-01-01T00:00:00Z,1952.9267399267399,below Oroville: mean flow 1 January to 21 October 2025 (ft3/s),Oroville 2025
+usgs_streamflow_daily,usgs_gauge:Shasta,discharge_mean,2015-01-01T00:00:00Z,5735.0,below Shasta: mean flow 1 January to 21 October 2015 (ft3/s),Shasta 2015
+usgs_streamflow_daily,usgs_gauge:Shasta,discharge_mean,2016-01-01T00:00:00Z,7187.389830508475,below Shasta: mean flow 1 January to 21 October 2016 (ft3/s),Shasta 2016
+usgs_streamflow_daily,usgs_gauge:Shasta,discharge_mean,2017-01-01T00:00:00Z,16841.56462585034,below Shasta: mean flow 1 January to 21 October 2017 (ft3/s),Shasta 2017
+usgs_streamflow_daily,usgs_gauge:Shasta,discharge_mean,2018-01-01T00:00:00Z,7312.993197278912,below Shasta: mean flow 1 January to 21 October 2018 (ft3/s),Shasta 2018
+usgs_streamflow_daily,usgs_gauge:Shasta,discharge_mean,2019-01-01T00:00:00Z,11068.265306122448,below Shasta: mean flow 1 January to 21 October 2019 (ft3/s),Shasta 2019
+usgs_streamflow_daily,usgs_gauge:Shasta,discharge_mean,2020-01-01T00:00:00Z,7994.440677966101,below Shasta: mean flow 1 January to 21 October 2020 (ft3/s),Shasta 2020
+usgs_streamflow_daily,usgs_gauge:Shasta,discharge_mean,2021-01-01T00:00:00Z,6393.43537414966,below Shasta: mean flow 1 January to 21 October 2021 (ft3/s),Shasta 2021
+usgs_streamflow_daily,usgs_gauge:Shasta,discharge_mean,2022-01-01T00:00:00Z,3785.6802721088434,below Shasta: mean flow 1 January to 21 October 2022 (ft3/s),Shasta 2022
+usgs_streamflow_daily,usgs_gauge:Shasta,discharge_mean,2023-01-01T00:00:00Z,7069.693877551021,below Shasta: mean flow 1 January to 21 October 2023 (ft3/s),Shasta 2023
+usgs_streamflow_daily,usgs_gauge:Shasta,discharge_mean,2024-01-01T00:00:00Z,10459.42372881356,below Shasta: mean flow 1 January to 21 October 2024 (ft3/s),Shasta 2024
+usgs_streamflow_daily,usgs_gauge:Shasta,discharge_mean,2025-01-01T00:00:00Z,11516.156462585033,below Shasta: mean flow 1 January to 21 October 2025 (ft3/s),Shasta 2025
+usgs_streamflow_daily,usgs_gauge:Shasta,discharge_mean,2026-01-01T00:00:00Z,8984.3537414966,below Shasta: mean flow 1 January to 21 October 2026 (ft3/s),Shasta 2026
+usgs_streamflow_daily,usgs_gauge:The Dalles,discharge_mean,2015-01-01T00:00:00Z,161878.231292517,below The Dalles: mean flow 1 January to 21 October 2015 (ft3/s),The Dalles 2015
+usgs_streamflow_daily,usgs_gauge:The Dalles,discharge_mean,2016-01-01T00:00:00Z,174333.22033898305,below The Dalles: mean flow 1 January to 21 October 2016 (ft3/s),The Dalles 2016
+usgs_streamflow_daily,usgs_gauge:The Dalles,discharge_mean,2017-01-01T00:00:00Z,248478.91156462586,below The Dalles: mean flow 1 January to 21 October 2017 (ft3/s),The Dalles 2017
+usgs_streamflow_daily,usgs_gauge:The Dalles,discharge_mean,2018-01-01T00:00:00Z,215418.7074829932,below The Dalles: mean flow 1 January to 21 October 2018 (ft3/s),The Dalles 2018
+usgs_streamflow_daily,usgs_gauge:The Dalles,discharge_mean,2019-01-01T00:00:00Z,164097.27891156462,below The Dalles: mean flow 1 January to 21 October 2019 (ft3/s),The Dalles 2019
+usgs_streamflow_daily,usgs_gauge:The Dalles,discharge_mean,2020-01-01T00:00:00Z,182563.05084745763,below The Dalles: mean flow 1 January to 21 October 2020 (ft3/s),The Dalles 2020
+usgs_streamflow_daily,usgs_gauge:The Dalles,discharge_mean,2021-01-01T00:00:00Z,152406.1224489796,below The Dalles: mean flow 1 January to 21 October 2021 (ft3/s),The Dalles 2021
+usgs_streamflow_daily,usgs_gauge:The Dalles,discharge_mean,2022-01-01T00:00:00Z,173639.1156462585,below The Dalles: mean flow 1 January to 21 October 2022 (ft3/s),The Dalles 2022
+usgs_streamflow_daily,usgs_gauge:The Dalles,discharge_mean,2023-01-01T00:00:00Z,142119.04761904763,below The Dalles: mean flow 1 January to 21 October 2023 (ft3/s),The Dalles 2023
+usgs_streamflow_daily,usgs_gauge:The Dalles,discharge_mean,2024-01-01T00:00:00Z,133762.0338983051,below The Dalles: mean flow 1 January to 21 October 2024 (ft3/s),The Dalles 2024
+usgs_streamflow_daily,usgs_gauge:The Dalles,discharge_mean,2025-01-01T00:00:00Z,143149.31972789115,below The Dalles: mean flow 1 January to 21 October 2025 (ft3/s),The Dalles 2025
+usgs_streamflow_daily,usgs_gauge:The Dalles,discharge_mean,2026-01-01T00:00:00Z,147422.94520547945,below The Dalles: mean flow 1 January to 21 October 2026 (ft3/s),The Dalles 2026

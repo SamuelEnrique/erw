@@ -1,0 +1,199 @@
+# Chain 920, q317: Which large utility's customers spent the most hours without power in 2025?
+# Built by docs/state/c920/answers/build_r.py, 2026-12-16T03:12:13Z
+# Careful: EIA-861, reliability, 2025: SAIDI by the IEEE standard, the average customer's minutes without power in the year, with major event days (big storms) and without. A large utility here is a utility's service in one state with at least 500,000 customers; a utility serving several states counts each apart. Only utilities that report by the IEEE standard are in it.
+# eia861_utility_reliability: Retrieved: 20261023T004410Z (UTC) by warehouse/connectors/eia861_reliability.py (the zips as saved by earlier runs)
+# eia861_utility_reliability: Source: eia:eia861:reliability U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Reliability_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_utility_reliability: File holds 90705 rows, 2015-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 90705 rows: 90705 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia861_utility_reliability,eia861_reliability:1015:TX,ieee_saidi_with_med,2025-01-01T00:00:00Z,181.98,saidi,Austin Energy; TX
+eia861_utility_reliability,eia861_reliability:1015:TX,ieee_customers,2025-01-01T00:00:00Z,575518.0,cust,Austin Energy; TX
+eia861_utility_reliability,eia861_reliability:1015:TX,ieee_saidi_without_med,2025-01-01T00:00:00Z,76.82,saidi_wo,Austin Energy; TX
+eia861_utility_reliability,eia861_reliability:10171:KY,ieee_saidi_with_med,2025-01-01T00:00:00Z,196.59,saidi,Kentucky Utilities Co; KY
+eia861_utility_reliability,eia861_reliability:10171:KY,ieee_customers,2025-01-01T00:00:00Z,559439.0,cust,Kentucky Utilities Co; KY
+eia861_utility_reliability,eia861_reliability:10171:KY,ieee_saidi_without_med,2025-01-01T00:00:00Z,89.27,saidi_wo,Kentucky Utilities Co; KY
+eia861_utility_reliability,eia861_reliability:11208:CA,ieee_saidi_with_med,2025-01-01T00:00:00Z,407.98,saidi,Los Angeles Department of Water & Power; CA
+eia861_utility_reliability,eia861_reliability:11208:CA,ieee_customers,2025-01-01T00:00:00Z,1571400.0,cust,Los Angeles Department of Water & Power; CA
+eia861_utility_reliability,eia861_reliability:11208:CA,ieee_saidi_without_med,2025-01-01T00:00:00Z,88.68,saidi_wo,Los Angeles Department of Water & Power; CA
+eia861_utility_reliability,eia861_reliability:11241:LA,ieee_saidi_with_med,2025-01-01T00:00:00Z,252.8,saidi,Entergy Louisiana LLC; LA
+eia861_utility_reliability,eia861_reliability:11241:LA,ieee_customers,2025-01-01T00:00:00Z,1129260.0,cust,Entergy Louisiana LLC; LA
+eia861_utility_reliability,eia861_reliability:11241:LA,ieee_saidi_without_med,2025-01-01T00:00:00Z,218.1,saidi_wo,Entergy Louisiana LLC; LA
+eia861_utility_reliability,eia861_reliability:1167:MD,ieee_saidi_with_med,2025-01-01T00:00:00Z,175.133,saidi,Baltimore Gas & Electric Co; MD
+eia861_utility_reliability,eia861_reliability:1167:MD,ieee_customers,2025-01-01T00:00:00Z,1345150.0,cust,Baltimore Gas & Electric Co; MD
+eia861_utility_reliability,eia861_reliability:1167:MD,ieee_saidi_without_med,2025-01-01T00:00:00Z,65.403,saidi_wo,Baltimore Gas & Electric Co; MD
+eia861_utility_reliability,eia861_reliability:11804:MA,ieee_saidi_with_med,2025-01-01T00:00:00Z,132.56,saidi,Massachusetts Electric Co; MA
+eia861_utility_reliability,eia861_reliability:11804:MA,ieee_customers,2025-01-01T00:00:00Z,1361506.0,cust,Massachusetts Electric Co; MA
+eia861_utility_reliability,eia861_reliability:11804:MA,ieee_saidi_without_med,2025-01-01T00:00:00Z,91.1,saidi_wo,Massachusetts Electric Co; MA
+eia861_utility_reliability,eia861_reliability:12341:IA,ieee_saidi_with_med,2025-01-01T00:00:00Z,205.0,saidi,MidAmerican Energy Co; IA
+eia861_utility_reliability,eia861_reliability:12341:IA,ieee_customers,2025-01-01T00:00:00Z,750247.0,cust,MidAmerican Energy Co; IA
+eia861_utility_reliability,eia861_reliability:12341:IA,ieee_saidi_without_med,2025-01-01T00:00:00Z,82.0,saidi_wo,MidAmerican Energy Co; IA
+eia861_utility_reliability,eia861_reliability:13214:RI,ieee_saidi_with_med,2025-01-01T00:00:00Z,182.95,saidi,The Narragansett Electric Co; RI
+eia861_utility_reliability,eia861_reliability:13214:RI,ieee_customers,2025-01-01T00:00:00Z,514651.0,cust,The Narragansett Electric Co; RI
+eia861_utility_reliability,eia861_reliability:13214:RI,ieee_saidi_without_med,2025-01-01T00:00:00Z,60.06,saidi_wo,The Narragansett Electric Co; RI
+eia861_utility_reliability,eia861_reliability:13407:NV,ieee_saidi_with_med,2025-01-01T00:00:00Z,71.25,saidi,Nevada Power Co; NV
+eia861_utility_reliability,eia861_reliability:13407:NV,ieee_customers,2025-01-01T00:00:00Z,1113426.0,cust,Nevada Power Co; NV
+eia861_utility_reliability,eia861_reliability:13407:NV,ieee_saidi_without_med,2025-01-01T00:00:00Z,53.82,saidi_wo,Nevada Power Co; NV
+eia861_utility_reliability,eia861_reliability:13573:NY,ieee_saidi_with_med,2025-01-01T00:00:00Z,242.29,saidi,Niagara Mohawk Power Corp.; NY
+eia861_utility_reliability,eia861_reliability:13573:NY,ieee_customers,2025-01-01T00:00:00Z,1692175.0,cust,Niagara Mohawk Power Corp.; NY
+eia861_utility_reliability,eia861_reliability:13573:NY,ieee_saidi_without_med,2025-01-01T00:00:00Z,140.22,saidi_wo,Niagara Mohawk Power Corp.; NY
+eia861_utility_reliability,eia861_reliability:13781:MN,ieee_saidi_with_med,2025-01-01T00:00:00Z,226.33,saidi,Northern States Power Co - Minnesota; MN
+eia861_utility_reliability,eia861_reliability:13781:MN,ieee_customers,2025-01-01T00:00:00Z,1375763.0,cust,Northern States Power Co - Minnesota; MN
+eia861_utility_reliability,eia861_reliability:13781:MN,ieee_saidi_without_med,2025-01-01T00:00:00Z,115.02,saidi_wo,Northern States Power Co - Minnesota; MN
+eia861_utility_reliability,eia861_reliability:13998:OH,ieee_saidi_with_med,2025-01-01T00:00:00Z,243.64,saidi,Ohio Edison Co; OH
+eia861_utility_reliability,eia861_reliability:13998:OH,ieee_customers,2025-01-01T00:00:00Z,1067297.0,cust,Ohio Edison Co; OH
+eia861_utility_reliability,eia861_reliability:13998:OH,ieee_saidi_without_med,2025-01-01T00:00:00Z,131.45,saidi_wo,Ohio Edison Co; OH
+eia861_utility_reliability,eia861_reliability:14006:OH,ieee_saidi_with_med,2025-01-01T00:00:00Z,220.7,saidi,Ohio Power Co; OH
+eia861_utility_reliability,eia861_reliability:14006:OH,ieee_customers,2025-01-01T00:00:00Z,1543930.0,cust,Ohio Power Co; OH
+eia861_utility_reliability,eia861_reliability:14006:OH,ieee_saidi_without_med,2025-01-01T00:00:00Z,145.2,saidi_wo,Ohio Power Co; OH
+eia861_utility_reliability,eia861_reliability:14328:CA,ieee_saidi_with_med,2025-01-01T00:00:00Z,272.6,saidi,Pacific Gas & Electric Co.; CA
+eia861_utility_reliability,eia861_reliability:14328:CA,ieee_customers,2025-01-01T00:00:00Z,5633083.0,cust,Pacific Gas & Electric Co.; CA
+eia861_utility_reliability,eia861_reliability:14328:CA,ieee_saidi_without_med,2025-01-01T00:00:00Z,207.8,saidi_wo,Pacific Gas & Electric Co.; CA
+eia861_utility_reliability,eia861_reliability:14354:OR,ieee_saidi_with_med,2025-01-01T00:00:00Z,385.38,saidi,PacifiCorp; OR
+eia861_utility_reliability,eia861_reliability:14354:OR,ieee_customers,2025-01-01T00:00:00Z,645587.0,cust,PacifiCorp; OR
+eia861_utility_reliability,eia861_reliability:14354:OR,ieee_saidi_without_med,2025-01-01T00:00:00Z,104.29,saidi_wo,PacifiCorp; OR
+eia861_utility_reliability,eia861_reliability:14354:UT,ieee_saidi_with_med,2025-01-01T00:00:00Z,117.77,saidi,PacifiCorp; UT
+eia861_utility_reliability,eia861_reliability:14354:UT,ieee_customers,2025-01-01T00:00:00Z,1054136.0,cust,PacifiCorp; UT
+eia861_utility_reliability,eia861_reliability:14354:UT,ieee_saidi_without_med,2025-01-01T00:00:00Z,101.58,saidi_wo,PacifiCorp; UT
+eia861_utility_reliability,eia861_reliability:14715:PA,ieee_saidi_with_med,2025-01-01T00:00:00Z,198.1,saidi,PPL Electric Utilities Corp; PA
+eia861_utility_reliability,eia861_reliability:14715:PA,ieee_customers,2025-01-01T00:00:00Z,1477678.0,cust,PPL Electric Utilities Corp; PA
+eia861_utility_reliability,eia861_reliability:14715:PA,ieee_saidi_without_med,2025-01-01T00:00:00Z,115.6,saidi_wo,PPL Electric Utilities Corp; PA
+eia861_utility_reliability,eia861_reliability:14940:PA,ieee_saidi_with_med,2025-01-01T00:00:00Z,328.3,saidi,PECO Energy Co; PA
+eia861_utility_reliability,eia861_reliability:14940:PA,ieee_customers,2025-01-01T00:00:00Z,1698536.0,cust,PECO Energy Co; PA
+eia861_utility_reliability,eia861_reliability:14940:PA,ieee_saidi_without_med,2025-01-01T00:00:00Z,59.3,saidi_wo,PECO Energy Co; PA
+eia861_utility_reliability,eia861_reliability:15248:OR,ieee_saidi_with_med,2025-01-01T00:00:00Z,273.0,saidi,Portland General Electric Co; OR
+eia861_utility_reliability,eia861_reliability:15248:OR,ieee_customers,2025-01-01T00:00:00Z,954189.0,cust,Portland General Electric Co; OR
+eia861_utility_reliability,eia861_reliability:15248:OR,ieee_saidi_without_med,2025-01-01T00:00:00Z,103.0,saidi_wo,Portland General Electric Co; OR
+eia861_utility_reliability,eia861_reliability:15270:MD,ieee_saidi_with_med,2025-01-01T00:00:00Z,103.742,saidi,Potomac Electric Power Co; MD
+eia861_utility_reliability,eia861_reliability:15270:MD,ieee_customers,2025-01-01T00:00:00Z,604786.0,cust,Potomac Electric Power Co; MD
+eia861_utility_reliability,eia861_reliability:15270:MD,ieee_saidi_without_med,2025-01-01T00:00:00Z,53.809,saidi_wo,Potomac Electric Power Co; MD
+eia861_utility_reliability,eia861_reliability:15466:CO,ieee_saidi_with_med,2025-01-01T00:00:00Z,360.33,saidi,Public Service Co of Colorado; CO
+eia861_utility_reliability,eia861_reliability:15466:CO,ieee_customers,2025-01-01T00:00:00Z,1542120.0,cust,Public Service Co of Colorado; CO
+eia861_utility_reliability,eia861_reliability:15466:CO,ieee_saidi_without_med,2025-01-01T00:00:00Z,149.18,saidi_wo,Public Service Co of Colorado; CO
+eia861_utility_reliability,eia861_reliability:15470:IN,ieee_saidi_with_med,2025-01-01T00:00:00Z,266.84,saidi,"Duke Energy Indiana, LLC; IN"
+eia861_utility_reliability,eia861_reliability:15470:IN,ieee_customers,2025-01-01T00:00:00Z,919154.0,cust,"Duke Energy Indiana, LLC; IN"
+eia861_utility_reliability,eia861_reliability:15470:IN,ieee_saidi_without_med,2025-01-01T00:00:00Z,107.58,saidi_wo,"Duke Energy Indiana, LLC; IN"
+eia861_utility_reliability,eia861_reliability:15472:NH,ieee_saidi_with_med,2025-01-01T00:00:00Z,160.5,saidi,Public Service Co of NH; NH
+eia861_utility_reliability,eia861_reliability:15472:NH,ieee_customers,2025-01-01T00:00:00Z,555603.0,cust,Public Service Co of NH; NH
+eia861_utility_reliability,eia861_reliability:15472:NH,ieee_saidi_without_med,2025-01-01T00:00:00Z,83.4,saidi_wo,Public Service Co of NH; NH
+eia861_utility_reliability,eia861_reliability:15473:NM,ieee_saidi_with_med,2025-01-01T00:00:00Z,125.1,saidi,Public Service Co of NM; NM
+eia861_utility_reliability,eia861_reliability:15473:NM,ieee_customers,2025-01-01T00:00:00Z,557399.0,cust,Public Service Co of NM; NM
+eia861_utility_reliability,eia861_reliability:15473:NM,ieee_saidi_without_med,2025-01-01T00:00:00Z,116.51,saidi_wo,Public Service Co of NM; NM
+eia861_utility_reliability,eia861_reliability:15474:OK,ieee_saidi_with_med,2025-01-01T00:00:00Z,199.6,saidi,Public Service Co of Oklahoma; OK
+eia861_utility_reliability,eia861_reliability:15474:OK,ieee_customers,2025-01-01T00:00:00Z,582915.0,cust,Public Service Co of Oklahoma; OK
+eia861_utility_reliability,eia861_reliability:15474:OK,ieee_saidi_without_med,2025-01-01T00:00:00Z,98.1,saidi_wo,Public Service Co of Oklahoma; OK
+eia861_utility_reliability,eia861_reliability:15477:NJ,ieee_saidi_with_med,2025-01-01T00:00:00Z,66.25,saidi,Public Service Elec & Gas Co; NJ
+eia861_utility_reliability,eia861_reliability:15477:NJ,ieee_customers,2025-01-01T00:00:00Z,2575136.0,cust,Public Service Elec & Gas Co; NJ
+eia861_utility_reliability,eia861_reliability:15477:NJ,ieee_saidi_without_med,2025-01-01T00:00:00Z,42.57,saidi_wo,Public Service Elec & Gas Co; NJ
+eia861_utility_reliability,eia861_reliability:15497:PR,ieee_saidi_with_med,2025-01-01T00:00:00Z,3547.28,saidi,Puerto Rico Electric Pwr Authority; PR
+eia861_utility_reliability,eia861_reliability:15497:PR,ieee_customers,2025-01-01T00:00:00Z,1468223.0,cust,Puerto Rico Electric Pwr Authority; PR
+eia861_utility_reliability,eia861_reliability:15497:PR,ieee_saidi_without_med,2025-01-01T00:00:00Z,2151.06,saidi_wo,Puerto Rico Electric Pwr Authority; PR
+eia861_utility_reliability,eia861_reliability:15500:WA,ieee_saidi_with_med,2025-01-01T00:00:00Z,580.0,saidi,Puget Sound Energy Inc; WA
+eia861_utility_reliability,eia861_reliability:15500:WA,ieee_customers,2025-01-01T00:00:00Z,1258468.0,cust,Puget Sound Energy Inc; WA
+eia861_utility_reliability,eia861_reliability:15500:WA,ieee_saidi_without_med,2025-01-01T00:00:00Z,178.0,saidi_wo,Puget Sound Energy Inc; WA
+eia861_utility_reliability,eia861_reliability:16572:AZ,ieee_saidi_with_med,2025-01-01T00:00:00Z,65.66,saidi,Salt River Project; AZ
+eia861_utility_reliability,eia861_reliability:16572:AZ,ieee_customers,2025-01-01T00:00:00Z,1182229.0,cust,Salt River Project; AZ
+eia861_utility_reliability,eia861_reliability:16572:AZ,ieee_saidi_without_med,2025-01-01T00:00:00Z,49.89,saidi_wo,Salt River Project; AZ
+eia861_utility_reliability,eia861_reliability:16604:TX,ieee_saidi_with_med,2025-01-01T00:00:00Z,110.57,saidi,City of San Antonio - (TX); TX
+eia861_utility_reliability,eia861_reliability:16604:TX,ieee_customers,2025-01-01T00:00:00Z,940662.0,cust,City of San Antonio - (TX); TX
+eia861_utility_reliability,eia861_reliability:16604:TX,ieee_saidi_without_med,2025-01-01T00:00:00Z,75.38,saidi_wo,City of San Antonio - (TX); TX
+eia861_utility_reliability,eia861_reliability:16609:CA,ieee_saidi_with_med,2025-01-01T00:00:00Z,129.99,saidi,San Diego Gas & Electric Co; CA
+eia861_utility_reliability,eia861_reliability:16609:CA,ieee_customers,2025-01-01T00:00:00Z,1541412.0,cust,San Diego Gas & Electric Co; CA
+eia861_utility_reliability,eia861_reliability:16609:CA,ieee_saidi_without_med,2025-01-01T00:00:00Z,67.78,saidi_wo,San Diego Gas & Electric Co; CA
+eia861_utility_reliability,eia861_reliability:16868:WA,ieee_saidi_with_med,2025-01-01T00:00:00Z,157.8,saidi,City of Seattle - (WA); WA
+eia861_utility_reliability,eia861_reliability:16868:WA,ieee_customers,2025-01-01T00:00:00Z,527764.0,cust,City of Seattle - (WA); WA
+eia861_utility_reliability,eia861_reliability:16868:WA,ieee_saidi_without_med,2025-01-01T00:00:00Z,129.3,saidi_wo,City of Seattle - (WA); WA
+eia861_utility_reliability,eia861_reliability:17539:SC,ieee_saidi_with_med,2025-01-01T00:00:00Z,131.08,saidi,"Dominion Energy South Carolina, Inc; SC"
+eia861_utility_reliability,eia861_reliability:17539:SC,ieee_customers,2025-01-01T00:00:00Z,835280.0,cust,"Dominion Energy South Carolina, Inc; SC"
+eia861_utility_reliability,eia861_reliability:17539:SC,ieee_saidi_without_med,2025-01-01T00:00:00Z,81.15,saidi_wo,"Dominion Energy South Carolina, Inc; SC"
+eia861_utility_reliability,eia861_reliability:17609:CA,ieee_saidi_with_med,2025-01-01T00:00:00Z,545.012,saidi,Southern California Edison Co; CA
+eia861_utility_reliability,eia861_reliability:17609:CA,ieee_customers,2025-01-01T00:00:00Z,5343161.0,cust,Southern California Edison Co; CA
+eia861_utility_reliability,eia861_reliability:17609:CA,ieee_saidi_without_med,2025-01-01T00:00:00Z,116.368,saidi_wo,Southern California Edison Co; CA
+eia861_utility_reliability,eia861_reliability:18454:FL,ieee_saidi_with_med,2025-01-01T00:00:00Z,112.063,saidi,Tampa Electric Co; FL
+eia861_utility_reliability,eia861_reliability:18454:FL,ieee_customers,2025-01-01T00:00:00Z,880841.0,cust,Tampa Electric Co; FL
+eia861_utility_reliability,eia861_reliability:18454:FL,ieee_saidi_without_med,2025-01-01T00:00:00Z,78.76,saidi_wo,Tampa Electric Co; FL
+eia861_utility_reliability,eia861_reliability:19436:MO,ieee_saidi_with_med,2025-01-01T00:00:00Z,594.0,saidi,Union Electric Co - (MO); MO
+eia861_utility_reliability,eia861_reliability:19436:MO,ieee_customers,2025-01-01T00:00:00Z,1284472.0,cust,Union Electric Co - (MO); MO
+eia861_utility_reliability,eia861_reliability:19436:MO,ieee_saidi_without_med,2025-01-01T00:00:00Z,119.0,saidi_wo,Union Electric Co - (MO); MO
+eia861_utility_reliability,eia861_reliability:20847:WI,ieee_saidi_with_med,2025-01-01T00:00:00Z,185.0,saidi,Wisconsin Electric Power Co; WI
+eia861_utility_reliability,eia861_reliability:20847:WI,ieee_customers,2025-01-01T00:00:00Z,1228534.0,cust,Wisconsin Electric Power Co; WI
+eia861_utility_reliability,eia861_reliability:20847:WI,ieee_saidi_without_med,2025-01-01T00:00:00Z,93.0,saidi_wo,Wisconsin Electric Power Co; WI
+eia861_utility_reliability,eia861_reliability:3046:NC,ieee_saidi_with_med,2025-01-01T00:00:00Z,183.16,saidi,Duke Energy Progress - (NC); NC
+eia861_utility_reliability,eia861_reliability:3046:NC,ieee_customers,2025-01-01T00:00:00Z,1679755.0,cust,Duke Energy Progress - (NC); NC
+eia861_utility_reliability,eia861_reliability:3046:NC,ieee_saidi_without_med,2025-01-01T00:00:00Z,144.54,saidi_wo,Duke Energy Progress - (NC); NC
+eia861_utility_reliability,eia861_reliability:3266:ME,ieee_saidi_with_med,2025-01-01T00:00:00Z,318.3,saidi,Central Maine Power Co; ME
+eia861_utility_reliability,eia861_reliability:3266:ME,ieee_customers,2025-01-01T00:00:00Z,685861.0,cust,Central Maine Power Co; ME
+eia861_utility_reliability,eia861_reliability:3266:ME,ieee_saidi_without_med,2025-01-01T00:00:00Z,177.0,saidi_wo,Central Maine Power Co; ME
+eia861_utility_reliability,eia861_reliability:3278:TX,ieee_saidi_with_med,2025-01-01T00:00:00Z,204.7,saidi,AEP Texas Central Company; TX
+eia861_utility_reliability,eia861_reliability:3278:TX,ieee_customers,2025-01-01T00:00:00Z,921564.0,cust,AEP Texas Central Company; TX
+eia861_utility_reliability,eia861_reliability:3278:TX,ieee_saidi_without_med,2025-01-01T00:00:00Z,154.9,saidi_wo,AEP Texas Central Company; TX
+eia861_utility_reliability,eia861_reliability:3542:OH,ieee_saidi_with_med,2025-01-01T00:00:00Z,177.76,saidi,Duke Energy Ohio Inc; OH
+eia861_utility_reliability,eia861_reliability:3542:OH,ieee_customers,2025-01-01T00:00:00Z,760555.0,cust,Duke Energy Ohio Inc; OH
+eia861_utility_reliability,eia861_reliability:3542:OH,ieee_saidi_without_med,2025-01-01T00:00:00Z,108.39,saidi_wo,Duke Energy Ohio Inc; OH
+eia861_utility_reliability,eia861_reliability:3755:OH,ieee_saidi_with_med,2025-01-01T00:00:00Z,195.46,saidi,Cleveland Electric Illum Co; OH
+eia861_utility_reliability,eia861_reliability:3755:OH,ieee_customers,2025-01-01T00:00:00Z,745881.0,cust,Cleveland Electric Illum Co; OH
+eia861_utility_reliability,eia861_reliability:3755:OH,ieee_saidi_without_med,2025-01-01T00:00:00Z,136.0,saidi_wo,Cleveland Electric Illum Co; OH
+eia861_utility_reliability,eia861_reliability:4110:IL,ieee_saidi_with_med,2025-01-01T00:00:00Z,76.6,saidi,Commonwealth Edison Co; IL
+eia861_utility_reliability,eia861_reliability:4110:IL,ieee_customers,2025-01-01T00:00:00Z,4194773.0,cust,Commonwealth Edison Co; IL
+eia861_utility_reliability,eia861_reliability:4110:IL,ieee_saidi_without_med,2025-01-01T00:00:00Z,38.0,saidi_wo,Commonwealth Edison Co; IL
+eia861_utility_reliability,eia861_reliability:4176:CT,ieee_saidi_with_med,2025-01-01T00:00:00Z,216.6,saidi,Connecticut Light & Power Co; CT
+eia861_utility_reliability,eia861_reliability:4176:CT,ieee_customers,2025-01-01T00:00:00Z,1345292.0,cust,Connecticut Light & Power Co; CT
+eia861_utility_reliability,eia861_reliability:4176:CT,ieee_saidi_without_med,2025-01-01T00:00:00Z,85.4,saidi_wo,Connecticut Light & Power Co; CT
+eia861_utility_reliability,eia861_reliability:4254:MI,ieee_saidi_with_med,2025-01-01T00:00:00Z,819.46,saidi,Consumers Energy Co - (MI); MI
+eia861_utility_reliability,eia861_reliability:4254:MI,ieee_customers,2025-01-01T00:00:00Z,1899459.0,cust,Consumers Energy Co - (MI); MI
+eia861_utility_reliability,eia861_reliability:4254:MI,ieee_saidi_without_med,2025-01-01T00:00:00Z,163.48,saidi_wo,Consumers Energy Co - (MI); MI
+eia861_utility_reliability,eia861_reliability:4922:OH,ieee_saidi_with_med,2025-01-01T00:00:00Z,167.6,saidi,Dayton Power & Light Co; OH
+eia861_utility_reliability,eia861_reliability:4922:OH,ieee_customers,2025-01-01T00:00:00Z,619282.0,cust,Dayton Power & Light Co; OH
+eia861_utility_reliability,eia861_reliability:4922:OH,ieee_saidi_without_med,2025-01-01T00:00:00Z,96.48,saidi_wo,Dayton Power & Light Co; OH
+eia861_utility_reliability,eia861_reliability:5109:MI,ieee_saidi_with_med,2025-01-01T00:00:00Z,191.763,saidi,DTE Electric Company; MI
+eia861_utility_reliability,eia861_reliability:5109:MI,ieee_customers,2025-01-01T00:00:00Z,2275368.0,cust,DTE Electric Company; MI
+eia861_utility_reliability,eia861_reliability:5109:MI,ieee_saidi_without_med,2025-01-01T00:00:00Z,150.683,saidi_wo,DTE Electric Company; MI
+eia861_utility_reliability,eia861_reliability:5416:NC,ieee_saidi_with_med,2025-01-01T00:00:00Z,215.66,saidi,"Duke Energy Carolinas, LLC; NC"
+eia861_utility_reliability,eia861_reliability:5416:NC,ieee_customers,2025-01-01T00:00:00Z,2193740.0,cust,"Duke Energy Carolinas, LLC; NC"
+eia861_utility_reliability,eia861_reliability:5416:NC,ieee_saidi_without_med,2025-01-01T00:00:00Z,171.87,saidi_wo,"Duke Energy Carolinas, LLC; NC"
+eia861_utility_reliability,eia861_reliability:5416:SC,ieee_saidi_with_med,2025-01-01T00:00:00Z,219.78,saidi,"Duke Energy Carolinas, LLC; SC"
+eia861_utility_reliability,eia861_reliability:5416:SC,ieee_customers,2025-01-01T00:00:00Z,738436.0,cust,"Duke Energy Carolinas, LLC; SC"
+eia861_utility_reliability,eia861_reliability:5416:SC,ieee_saidi_without_med,2025-01-01T00:00:00Z,140.63,saidi_wo,"Duke Energy Carolinas, LLC; SC"
+eia861_utility_reliability,eia861_reliability:54913:MA,ieee_saidi_with_med,2025-01-01T00:00:00Z,113.2,saidi,NSTAR Electric Company; MA
+eia861_utility_reliability,eia861_reliability:54913:MA,ieee_customers,2025-01-01T00:00:00Z,1463349.0,cust,NSTAR Electric Company; MA
+eia861_utility_reliability,eia861_reliability:54913:MA,ieee_saidi_without_med,2025-01-01T00:00:00Z,65.77,saidi_wo,NSTAR Electric Company; MA
+eia861_utility_reliability,eia861_reliability:55937:TX,ieee_saidi_with_med,2025-01-01T00:00:00Z,403.1,saidi,Entergy Texas Inc.; TX
+eia861_utility_reliability,eia861_reliability:55937:TX,ieee_customers,2025-01-01T00:00:00Z,539043.0,cust,Entergy Texas Inc.; TX
+eia861_utility_reliability,eia861_reliability:55937:TX,ieee_saidi_without_med,2025-01-01T00:00:00Z,304.5,saidi_wo,Entergy Texas Inc.; TX
+eia861_utility_reliability,eia861_reliability:56697:IL,ieee_saidi_with_med,2025-01-01T00:00:00Z,287.4,saidi,Ameren Illinois Company; IL
+eia861_utility_reliability,eia861_reliability:56697:IL,ieee_customers,2025-01-01T00:00:00Z,1251245.0,cust,Ameren Illinois Company; IL
+eia861_utility_reliability,eia861_reliability:56697:IL,ieee_saidi_without_med,2025-01-01T00:00:00Z,129.6,saidi_wo,Ameren Illinois Company; IL
+eia861_utility_reliability,eia861_reliability:6452:FL,ieee_saidi_with_med,2025-01-01T00:00:00Z,46.91,saidi,Florida Power & Light Co; FL
+eia861_utility_reliability,eia861_reliability:6452:FL,ieee_customers,2025-01-01T00:00:00Z,6071776.0,cust,Florida Power & Light Co; FL
+eia861_utility_reliability,eia861_reliability:6452:FL,ieee_saidi_without_med,2025-01-01T00:00:00Z,44.56,saidi_wo,Florida Power & Light Co; FL
+eia861_utility_reliability,eia861_reliability:6455:FL,ieee_saidi_with_med,2025-01-01T00:00:00Z,86.61,saidi,"Duke Energy Florida, LLC; FL"
+eia861_utility_reliability,eia861_reliability:6455:FL,ieee_customers,2025-01-01T00:00:00Z,2049650.0,cust,"Duke Energy Florida, LLC; FL"
+eia861_utility_reliability,eia861_reliability:6455:FL,ieee_saidi_without_med,2025-01-01T00:00:00Z,82.02,saidi_wo,"Duke Energy Florida, LLC; FL"
+eia861_utility_reliability,eia861_reliability:66101:PA,ieee_saidi_with_med,2025-01-01T00:00:00Z,647.3,saidi,FirstEnergy Pennsylvania Electric Co; PA
+eia861_utility_reliability,eia861_reliability:66101:PA,ieee_customers,2025-01-01T00:00:00Z,2084958.0,cust,FirstEnergy Pennsylvania Electric Co; PA
+eia861_utility_reliability,eia861_reliability:66101:PA,ieee_saidi_without_med,2025-01-01T00:00:00Z,216.86,saidi_wo,FirstEnergy Pennsylvania Electric Co; PA
+eia861_utility_reliability,eia861_reliability:7140:GA,ieee_saidi_with_med,2025-01-01T00:00:00Z,286.7,saidi,Georgia Power Co; GA
+eia861_utility_reliability,eia861_reliability:7140:GA,ieee_customers,2025-01-01T00:00:00Z,2803950.0,cust,Georgia Power Co; GA
+eia861_utility_reliability,eia861_reliability:7140:GA,ieee_saidi_without_med,2025-01-01T00:00:00Z,154.86,saidi_wo,Georgia Power Co; GA
+eia861_utility_reliability,eia861_reliability:733:VA,ieee_saidi_with_med,2025-01-01T00:00:00Z,1115.5,saidi,Appalachian Power Co; VA
+eia861_utility_reliability,eia861_reliability:733:VA,ieee_customers,2025-01-01T00:00:00Z,553079.0,cust,Appalachian Power Co; VA
+eia861_utility_reliability,eia861_reliability:733:VA,ieee_saidi_without_med,2025-01-01T00:00:00Z,327.6,saidi_wo,Appalachian Power Co; VA
+eia861_utility_reliability,eia861_reliability:803:AZ,ieee_saidi_with_med,2025-01-01T00:00:00Z,73.09,saidi,Arizona Public Service Co; AZ
+eia861_utility_reliability,eia861_reliability:803:AZ,ieee_customers,2025-01-01T00:00:00Z,1426947.0,cust,Arizona Public Service Co; AZ
+eia861_utility_reliability,eia861_reliability:803:AZ,ieee_saidi_without_med,2025-01-01T00:00:00Z,73.09,saidi_wo,Arizona Public Service Co; AZ
+eia861_utility_reliability,eia861_reliability:814:AR,ieee_saidi_with_med,2025-01-01T00:00:00Z,517.9,saidi,Entergy Arkansas LLC; AR
+eia861_utility_reliability,eia861_reliability:814:AR,ieee_customers,2025-01-01T00:00:00Z,747309.0,cust,Entergy Arkansas LLC; AR
+eia861_utility_reliability,eia861_reliability:814:AR,ieee_saidi_without_med,2025-01-01T00:00:00Z,252.3,saidi_wo,Entergy Arkansas LLC; AR
+eia861_utility_reliability,eia861_reliability:8901:TX,ieee_saidi_with_med,2025-01-01T00:00:00Z,193.194,saidi,CenterPoint Energy; TX
+eia861_utility_reliability,eia861_reliability:8901:TX,ieee_customers,2025-01-01T00:00:00Z,2898292.0,cust,CenterPoint Energy; TX
+eia861_utility_reliability,eia861_reliability:8901:TX,ieee_saidi_without_med,2025-01-01T00:00:00Z,151.118,saidi_wo,CenterPoint Energy; TX
+eia861_utility_reliability,eia861_reliability:9191:ID,ieee_saidi_with_med,2025-01-01T00:00:00Z,170.963,saidi,Idaho Power Co; ID
+eia861_utility_reliability,eia861_reliability:9191:ID,ieee_customers,2025-01-01T00:00:00Z,636130.0,cust,Idaho Power Co; ID
+eia861_utility_reliability,eia861_reliability:9191:ID,ieee_saidi_without_med,2025-01-01T00:00:00Z,141.162,saidi_wo,Idaho Power Co; ID
+eia861_utility_reliability,eia861_reliability:9273:IN,ieee_saidi_with_med,2025-01-01T00:00:00Z,295.233,saidi,AES Indiana; IN
+eia861_utility_reliability,eia861_reliability:9273:IN,ieee_customers,2025-01-01T00:00:00Z,540000.0,cust,AES Indiana; IN
+eia861_utility_reliability,eia861_reliability:9273:IN,ieee_saidi_without_med,2025-01-01T00:00:00Z,75.975,saidi_wo,AES Indiana; IN
+eia861_utility_reliability,eia861_reliability:963:NJ,ieee_saidi_with_med,2025-01-01T00:00:00Z,80.0,saidi,Atlantic City Electric Co; NJ
+eia861_utility_reliability,eia861_reliability:963:NJ,ieee_customers,2025-01-01T00:00:00Z,573227.0,cust,Atlantic City Electric Co; NJ
+eia861_utility_reliability,eia861_reliability:963:NJ,ieee_saidi_without_med,2025-01-01T00:00:00Z,55.0,saidi_wo,Atlantic City Electric Co; NJ
+eia861_utility_reliability,eia861_reliability:9726:NJ,ieee_saidi_with_med,2025-01-01T00:00:00Z,390.73,saidi,Jersey Central Power & Lt Co; NJ
+eia861_utility_reliability,eia861_reliability:9726:NJ,ieee_customers,2025-01-01T00:00:00Z,1153378.0,cust,Jersey Central Power & Lt Co; NJ
+eia861_utility_reliability,eia861_reliability:9726:NJ,ieee_saidi_without_med,2025-01-01T00:00:00Z,234.15,saidi_wo,Jersey Central Power & Lt Co; NJ

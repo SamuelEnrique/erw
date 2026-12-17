@@ -1,0 +1,49 @@
+# Chain 920, q493: How much of Canada's electricity comes from dams, and did it fall this year?
+# Built by docs/state/c920/answers/build_aa.py, 2026-12-16T08:34:31Z
+# Careful: Statistics Canada's monthly generation, all classes of producer, hydraulic turbines and the total of all types, January to July (the newest month held) of 2026, 2025 and 2024.
+# statcan_electricity_generation_monthly: Retrieved: 20261024T023256Z (UTC) by warehouse/connectors/statcan_electricity.py; the file retrieved 2026-10-24T00:49:55Z
+# statcan_electricity_generation_monthly: Source: statcan:25-10-0015-01 Statistics Canada, Table 25-10-0015-01, Electric power generation, monthly generation by type of electricity, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001501
+# statcan_electricity_generation_monthly: File holds 58361 rows, one snapshot; the previous file held 58361 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2026-01-01T00:00:00Z,36805953.0,hydro_2026,2026-01
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2026-02-01T00:00:00Z,33440538.0,hydro_2026,2026-02
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2026-03-01T00:00:00Z,32733627.0,hydro_2026,2026-03
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2026-04-01T00:00:00Z,28604939.0,hydro_2026,2026-04
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2026-05-01T00:00:00Z,28503008.0,hydro_2026,2026-05
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2026-06-01T00:00:00Z,28047798.0,hydro_2026,2026-06
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2026-07-01T00:00:00Z,29704546.0,hydro_2026,2026-07
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2026-01-01T00:00:00Z,65228043.0,total_2026,2026-01
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2026-02-01T00:00:00Z,57639379.0,total_2026,2026-02
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2026-03-01T00:00:00Z,58217637.0,total_2026,2026-03
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2026-04-01T00:00:00Z,50168920.0,total_2026,2026-04
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2026-05-01T00:00:00Z,49014122.0,total_2026,2026-05
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2026-06-01T00:00:00Z,48860754.0,total_2026,2026-06
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2026-07-01T00:00:00Z,54205473.0,total_2026,2026-07
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2025-01-01T00:00:00Z,39373632.0,hydro_2025,2025-01
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2025-02-01T00:00:00Z,34918247.0,hydro_2025,2025-02
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2025-03-01T00:00:00Z,32603195.0,hydro_2025,2025-03
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2025-04-01T00:00:00Z,27136184.0,hydro_2025,2025-04
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2025-05-01T00:00:00Z,25687804.0,hydro_2025,2025-05
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2025-06-01T00:00:00Z,24525557.0,hydro_2025,2025-06
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2025-07-01T00:00:00Z,26574497.0,hydro_2025,2025-07
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2025-01-01T00:00:00Z,66771096.0,total_2025,2025-01
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2025-02-01T00:00:00Z,59239467.0,total_2025,2025-02
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2025-03-01T00:00:00Z,56597157.0,total_2025,2025-03
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2025-04-01T00:00:00Z,48847964.0,total_2025,2025-04
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2025-05-01T00:00:00Z,46461202.0,total_2025,2025-05
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2025-06-01T00:00:00Z,46002019.0,total_2025,2025-06
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2025-07-01T00:00:00Z,50015631.0,total_2025,2025-07
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2024-01-01T00:00:00Z,36662736.0,hydro_2024,2024-01
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2024-02-01T00:00:00Z,30775405.0,hydro_2024,2024-02
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2024-03-01T00:00:00Z,29545684.0,hydro_2024,2024-03
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2024-04-01T00:00:00Z,26019584.0,hydro_2024,2024-04
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2024-05-01T00:00:00Z,25176009.0,hydro_2024,2024-05
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2024-06-01T00:00:00Z,26052012.0,hydro_2024,2024-06
+statcan_electricity_generation_monthly,statcan_gen:ca:all:hydraulic_turbine,generation,2024-07-01T00:00:00Z,28767028.0,hydro_2024,2024-07
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2024-01-01T00:00:00Z,62908024.0,total_2024,2024-01
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2024-02-01T00:00:00Z,53562088.0,total_2024,2024-02
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2024-03-01T00:00:00Z,51867855.0,total_2024,2024-03
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2024-04-01T00:00:00Z,45682255.0,total_2024,2024-04
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2024-05-01T00:00:00Z,44333066.0,total_2024,2024-05
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2024-06-01T00:00:00Z,45625473.0,total_2024,2024-06
+statcan_electricity_generation_monthly,statcan_gen:ca:all:total_all_types_of_electricity_generation,generation,2024-07-01T00:00:00Z,51886527.0,total_2024,2024-07

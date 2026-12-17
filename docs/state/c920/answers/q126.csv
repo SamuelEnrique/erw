@@ -1,0 +1,37 @@
+# Chain 920, q126: How much more propane does the country burn in winter than in summer?
+# Built by docs/state/c920/answers/build_h.py, 2026-12-15T20:02:22Z
+# Careful: EIA, product supplied of propane and propylene, US, thousand barrels a day, 2017 to 2021: December, January and February against June, July and August. The series held ends with 2021-12: EIA's later months are not in this table. Propylene, a petrochemical feedstock, is in the figure.
+# eia_product_supplied_monthly: Retrieved: 20261021T230416Z (UTC) by warehouse/connectors/eia_product_supplied.py; 0 requests of 19
+# eia_product_supplied_monthly: Source: eia:petroleum/cons/psup U.S. Energy Information Administration, Petroleum Supply Monthly, product supplied (API v2, route petroleum/cons/psup), https://www.eia.gov/petroleum/supply/monthly/
+# eia_product_supplied_monthly: File holds 71938 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2017-01-01T00:00:00Z,1619.0,winter,2017-01
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2017-02-01T00:00:00Z,1262.0,winter,2017-02
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2017-06-01T00:00:00Z,854.0,summer,2017-06
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2017-07-01T00:00:00Z,942.0,summer,2017-07
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2017-08-01T00:00:00Z,905.0,summer,2017-08
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2017-12-01T00:00:00Z,1381.0,winter,2017-12
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2018-01-01T00:00:00Z,1792.0,winter,2018-01
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2018-02-01T00:00:00Z,1520.0,winter,2018-02
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2018-06-01T00:00:00Z,796.0,summer,2018-06
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2018-07-01T00:00:00Z,942.0,summer,2018-07
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2018-08-01T00:00:00Z,938.0,summer,2018-08
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2018-12-01T00:00:00Z,1462.0,winter,2018-12
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2019-01-01T00:00:00Z,1692.0,winter,2019-01
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2019-02-01T00:00:00Z,1536.0,winter,2019-02
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2019-06-01T00:00:00Z,836.0,summer,2019-06
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2019-07-01T00:00:00Z,888.0,summer,2019-07
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2019-08-01T00:00:00Z,834.0,summer,2019-08
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2019-12-01T00:00:00Z,1478.0,winter,2019-12
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2020-01-01T00:00:00Z,1465.0,winter,2020-01
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2020-02-01T00:00:00Z,1514.0,winter,2020-02
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2020-06-01T00:00:00Z,700.0,summer,2020-06
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2020-07-01T00:00:00Z,752.0,summer,2020-07
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2020-08-01T00:00:00Z,850.0,summer,2020-08
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2020-12-01T00:00:00Z,1420.0,winter,2020-12
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2021-01-01T00:00:00Z,1593.0,winter,2021-01
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2021-02-01T00:00:00Z,1368.0,winter,2021-02
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2021-06-01T00:00:00Z,900.0,summer,2021-06
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2021-07-01T00:00:00Z,942.0,summer,2021-07
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2021-08-01T00:00:00Z,912.0,summer,2021-08
+eia_product_supplied_monthly,eia_product_supplied:MPRUPUS2,product_supplied,2021-12-01T00:00:00Z,1464.0,winter,2021-12

@@ -1,0 +1,19 @@
+ok   ppratio: years held, 2015 to 2026: said ([2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]), figure ([2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026], [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026])
+ok   ppratio: 2015 ratio as route 1: said 0.9942172655927303, figure 0.9942172655927303
+ok   ppratio: 2016 ratio as route 1: said 1.0030113504748668, figure 1.0030113504748668
+ok   ppratio: 2017 ratio as route 1: said 1.018213356461405, figure 1.018213356461405
+ok   ppratio: 2018 ratio as route 1: said 1.009214891264283, figure 1.009214891264283
+ok   ppratio: 2019 ratio as route 1: said 1.0228533392500554, figure 1.0228533392500554
+ok   ppratio: 2020 ratio as route 1: said 1.033315565031983, figure 1.033315565031983
+ok   ppratio: 2021 ratio as route 1: said 1.1018835616438356, figure 1.1018835616438356
+ok   ppratio: 2022 ratio as route 1: said 1.2985595809690091, figure 1.2985595809690091
+ok   ppratio: 2023 ratio as route 1: said 1.257123473541384, figure 1.257123473541384
+ok   ppratio: 2024 ratio as route 1: said 1.4483225108225108, figure 1.4483225108225108
+ok   ppratio: 2025 ratio as route 1: said 1.6076118406409972, figure 1.6076118406409972
+ok   ppratio: 2026 ratio as route 1: said 1.6841844323252353, figure 1.6841844323252353
+ok   ppratio: 2026 evening median as route 1: said 33.97, figure 33.97
+ok   ppratio: 2026 midday median as route 1: said 20.17, figure 20.17
+ok   ppratio: said: 68% (1.68), $33.97 against $20.17; 2015 to 2020 within 4%; the widest year 2026; wider each year from 2023 (26%, 45%, 61%, 68%): said (68, 1.68, 33.97, 20.17, True, 2026, True, [26, 45, 61, 68]), figure (68, 1.68, 33.97, 20.17, True, 2026, True, [26, 45, 61, 68])
+ok   ppratio: 2026 runs to 14 December (33,408 intervals, 348 days): said (33408.0, 348.0), figure (33408.0, 348.0)
+ok   ppratio: said (a note): 2022's prices about twice 2024's: said (2.2, 2.5), figure (2.2, 2.5)
+note ppratio: ratio by year {2015: 0.994, 2016: 1.003, 2017: 1.018, 2018: 1.009, 2019: 1.023, 2020: 1.033, 2021: 1.102, 2022: 1.299, 2023: 1.257, 2024: 1.448, 2025: 1.608, 2026: 1.684}

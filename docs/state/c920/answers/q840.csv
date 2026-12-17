@@ -1,0 +1,21 @@
+# Chain 920, q840: How cold was the coldest hour of the first two weeks of December 2026 at the airports beside each grid, against the same days of 2025?
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:58:14Z
+# Careful: In part: weather_obs_hourly begins 21 September 2026, so no December 2025. The National Weather Service's hourly temperature, degrees F, at the seven airports the ERW reads for the grids: the lowest of 1 to 15 December 2026 (UTC days) against the lowest of 1 to 15 November 2026.
+# weather_obs_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# weather_obs_hourly: Source: nws:observations National Weather Service API, https://api.weather.gov/stations/<station>/observations
+# weather_obs_hourly: Retrieved: 20261216T081447Z (UTC) by warehouse/connectors/weather_nws.py
+table,entity,variable,ts_utc,value,role,label
+weather_obs_hourly,nws:KBOS,temperature_f_min_1_to_15_december,2026-12-13T08:00:00Z,31.5,dec_min,KBOS ISO-NE
+weather_obs_hourly,nws:KBOS,temperature_f_min_1_to_15_november,2026-11-01T00:00:00Z,35.6,nov_min,KBOS ISO-NE
+weather_obs_hourly,nws:KDFW,temperature_f_min_1_to_15_december,2026-12-15T12:00:00Z,33.6,dec_min,KDFW ERCOT
+weather_obs_hourly,nws:KDFW,temperature_f_min_1_to_15_november,2026-11-01T00:00:00Z,45.0,nov_min,KDFW ERCOT
+weather_obs_hourly,nws:KIND,temperature_f_min_1_to_15_december,2026-12-09T12:00:00Z,27.4,dec_min,KIND MISO
+weather_obs_hourly,nws:KIND,temperature_f_min_1_to_15_november,2026-11-01T00:00:00Z,30.3,nov_min,KIND MISO
+weather_obs_hourly,nws:KLAX,temperature_f_min_1_to_15_december,2026-12-09T13:00:00Z,48.0,dec_min,KLAX CAISO
+weather_obs_hourly,nws:KLAX,temperature_f_min_1_to_15_november,2026-11-01T00:00:00Z,55.6,nov_min,KLAX CAISO
+weather_obs_hourly,nws:KLGA,temperature_f_min_1_to_15_december,2026-12-02T10:00:00Z,39.3,dec_min,KLGA NYISO
+weather_obs_hourly,nws:KLGA,temperature_f_min_1_to_15_november,2026-11-01T00:00:00Z,39.3,nov_min,KLGA NYISO
+weather_obs_hourly,nws:KOKC,temperature_f_min_1_to_15_december,2026-12-15T11:00:00Z,24.8,dec_min,KOKC SPP
+weather_obs_hourly,nws:KOKC,temperature_f_min_1_to_15_november,2026-11-01T00:00:00Z,37.2,nov_min,KOKC SPP
+weather_obs_hourly,nws:KPHL,temperature_f_min_1_to_15_december,2026-12-13T08:00:00Z,34.4,dec_min,KPHL PJM
+weather_obs_hourly,nws:KPHL,temperature_f_min_1_to_15_november,2026-11-01T00:00:00Z,39.3,nov_min,KPHL PJM

@@ -1,0 +1,3613 @@
+{
+ "built": "2026-12-16T05:32:00Z",
+ "tables": {
+  "rte_eco2mix_france_halfhourly": [
+   "# Retrieved: 20261024T040826Z (UTC) by warehouse/connectors/rte_eco2mix.py; the files retrieved 2020 2026-10-24T03:06:36Z; 2021 2026-10-24T03:06:38Z; 2022 2026-10-24T03:06:39Z; 2023 2026-10-24T03:06:41Z; 2024 2026-10-24T03:06:43Z; 2025 2026-10-24T03:06:45Z; En-cours-Consolide 2026-10-24T03:06:47Z",
+   "# Source: rte:eco2mix_national RTE (Reseau de Transport d'Electricite), eco2mix, national definitive and consolidated files, https://www.rte-france.com/eco2mix/telecharger-les-indicateurs",
+   "# File holds 1448927 rows, 2019-12-31T23:00:00Z to 2026-08-31T21:30:00Z. This run wrote 1448927 rows: 1448927 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ssb_norway_electricity_monthly": [
+   "# Retrieved: 20261024T023926Z (UTC) by warehouse/connectors/ssb_electricity.py; the query answered 2026-10-24T02:25:07Z",
+   "# Source: ssb:14091 Statistics Norway, table 14091, https://www.ssb.no/en/statbank/table/14091",
+   "# File holds 5550 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ieso_ontario_demand_hourly": [
+   "# Retrieved: 20261023T200639Z (UTC) by warehouse/connectors/ieso_demand.py; the files created PUB_Demand_2025.csv 2026-01-31T12:30:13Z, PUB_Demand_2026.csv 2026-10-23T12:30:09Z",
+   "# Source: ieso:demand Independent Electricity System Operator, Hourly Demand Report, https://reports-public.ieso.ca/public/Demand/",
+   "# File holds 31680 rows, 2025-01-01T05:00:00Z to 2026-10-23T05:00:00Z. This run wrote 31680 rows: 31680 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "emi_nz_generation_demand_monthly": [
+   "# Retrieved: 20261024T035846Z (UTC) by warehouse/connectors/emi_nz.py; the four files retrieved from 2026-10-24T03:54:31Z to 2026-10-24T03:55:42Z",
+   "# Source: emi:generation_demand_trends Electricity Authority (New Zealand), Electricity Market Information, reports Generation trends (W_GG_C) and Demand trends (W_GD_C), https://www.emi.ea.govt.nz/Wholesale/Reports",
+   "# File holds 846 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "caiso_curtailment_daily": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows",
+   "# Retrieved: 20261214T152850Z (UTC) by warehouse/connectors/curtailment.py",
+   "# Source: caiso:production_curtailments Production and curtailments data (5-minute), https://www.caiso.com/library/production-curtailments-data (days before 2026-01-01)",
+   "# Source: caiso:daily_renewable_report Daily Renewable Report (curtailment and output), https://www.caiso.com/library/daily-renewable-reports (days from 2026-01-01)",
+   "# File holds 25526 rows, 2014-05-01T00:00:00Z to 2026-12-12T00:00:00Z. This run wrote 102 rows: 8 new, 94 replacing earlier rows with the same (entity, variable, ts_utc); 25424 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "owid_ember_electricity_annual": [
+   "# Retrieved: 20261023T233120Z (UTC) by warehouse/connectors/owid_energy.py; the data retrieved 2026-10-23T23:07:14Z, last modified 2026-09-30T14:42:02Z",
+   "# Source: owid:energy Our World in Data, energy dataset (based on Ember's Yearly Electricity Data and Yearly Electricity Data Europe, 2026), https://ourworldindata.org/energy",
+   "# File holds 12406 rows, 1990-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 12406 rows: 0 new, 12406 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "energy_charts_portugal_power": [
+   "# Retrieved: 20261024T051350Z (UTC) by warehouse/connectors/energy_charts_portugal.py; the answers retrieved 2020 2026-10-24T05:08:12Z; 2021 2026-10-24T05:08:46Z; 2022 2026-10-24T05:09:20Z; 2023 2026-10-24T05:09:55Z; 2024 2026-10-24T05:10:29Z; 2025 2026-10-24T05:11:03Z; 2026 2026-10-24T05:11:38Z",
+   "# Source: energy_charts:public_power_pt Energy-Charts.info (Fraunhofer ISE), API, public_power, country pt, https://api.energy-charts.info/",
+   "# File holds 725799 rows, 2020-01-01T00:00:00Z to 2026-10-22T22:00:00Z. This run wrote 725799 rows: 725799 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "energinet_dk_production_hourly": [
+   "# Retrieved: 20261024T021832Z (UTC) by warehouse/connectors/energinet_production.py; the answer retrieved 2026-10-24T01:51:11Z",
+   "# Source: energinet:production_consumption_settlement Energinet, Energi Data Service, Production and Consumption - Settlement, https://www.energidataservice.dk/tso-electricity/ProductionConsumptionSettlement",
+   "# File holds 607311 rows, 2024-12-31T23:00:00Z to 2026-10-13T23:00:00Z. This run wrote 607311 rows: 607311 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_coal_mine_production_annual": [
+   "# Retrieved: 20261023T003518Z (UTC) by warehouse/connectors/eia_coal_mine_production.py; 0 requests of 12",
+   "# Source: eia:coal/mine-production U.S. Energy Information Administration, Annual Coal Report, mine-level production (Form EIA-7A and MSHA Form 7000-2; API v2, route coal/mine-production), https://www.eia.gov/coal/data.php",
+   "# File holds 72852 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "lbnl_wind_costs": [
+   "# Retrieved: 20261023T122301Z (UTC) by warehouse/connectors/lbnl_wind_costs.py; the data file retrieved 2026-10-23T08:30:19Z",
+   "# Source: lbnl:wind_costs Lawrence Berkeley National Laboratory, Land-Based Wind Energy Technology Data Update, 2026 Edition (August 2026), https://eta-publications.lbl.gov/publications/land-based-wind-energy-technology-0",
+   "# File holds 119 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "interconnection_durations_summary": [
+   "# Retrieved: 20261022T094656Z (UTC), computed from the tables held; no request was made.",
+   "# Source: lbnl:queued_up Lawrence Berkeley National Laboratory and GridTracker, Queued Up data file, https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics",
+   "# File holds 1365 rows, one snapshot; the previous file held 1365 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_gas_trade_country_monthly": [
+   "# Retrieved: 20261022T035426Z (UTC) by warehouse/connectors/eia_gas_trade.py; 0 requests of 20",
+   "# Source: eia:natural-gas/move/expc U.S. Energy Information Administration, Natural Gas Monthly, exports by country (API v2, route natural-gas/move/expc), https://www.eia.gov/naturalgas/monthly/",
+   "# Source: eia:natural-gas/move/impc U.S. Energy Information Administration, Natural Gas Monthly, imports by country (API v2, route natural-gas/move/impc), https://www.eia.gov/naturalgas/monthly/",
+   "# File holds 30337 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eurostat_gas_import_origin_annual": [
+   "# Retrieved: 20261026T063828Z (UTC) by warehouse/connectors/eurostat_gas_import_origin.py; the file retrieved 2026-10-26T06:35:59Z",
+   "# Source: eurostat:nrg_ind_idogas Eurostat, Natural gas import dependency by country of origin (nrg_ind_idogas), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_idogas/default/table",
+   "# File holds 1253 rows, 2015-01-01T00:00:00Z to 2020-01-01T00:00:00Z. This run wrote 1253 rows: 1253 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_crude_tank_farm_stocks_monthly": [
+   "# Retrieved: 20261024T052216Z (UTC) by warehouse/connectors/eia_crude_tank_farm_stocks.py; 0 requests of 10",
+   "# Source: eia:petroleum/stoc/cu U.S. Energy Information Administration, Petroleum Supply Monthly, crude oil stocks at tank farms and pipelines (API v2, route petroleum/stoc/cu), https://api.eia.gov/v2/petroleum/stoc/cu/",
+   "# File holds 3553 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "cftc_cot_positions": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261205T162727Z-github (2026-12-05T16:27:27Z); that run's own header of the table follows",
+   "# Retrieved: 20261205T152838Z (UTC) by warehouse/connectors/cftc_cot.py",
+   "# Source: cftc:disaggregated_cot_futures Commodity Futures Trading Commission, Commitments of Traders, Disaggregated report, futures only, https://www.cftc.gov/MarketReports/CommitmentsofTraders/index.htm",
+   "# File holds 9952 rows, 2015-01-06T00:00:00Z to 2026-12-01T00:00:00Z. This run wrote 9952 rows: 9952 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia930_forecast_error_daily": [
+   "# Source: erw:forecast_error ERW derived table, https://github.com/SamuelEnrique/erw/blob/main/docs/methods/forecast_error.md",
+   "# File holds 197508 rows, one build; rebuilt whole by each run."
+  ],
+  "carb_lcfs_credit_prices": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261204T161524Z-github (2026-12-04T16:15:24Z); that run's own header of the table follows",
+   "# Retrieved: 20261204T152521Z (UTC) by warehouse/connectors/carb_lcfs.py",
+   "# Source: carb:lcfs_weekly_credit_price California Air Resources Board, Weekly LCFS Credit Transfer Activity Report, weekly average credit price, https://ww2.arb.ca.gov/resources/documents/weekly-lcfs-credit-transfer-activity-reports",
+   "# File holds 1148 rows, 2019-01-07T00:00:00Z to 2026-11-09T00:00:00Z. This run wrote 1148 rows: 1148 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "flex_alert_effects": [
+   "# Retrieved: 20261130T055245Z (UTC) by warehouse/derived/flex_alert_scorecard.py",
+   "# Source: erw:flex_alert_scorecard ERW derived table, Flex Alert scorecard method (docs/methods/flex_alert_scorecard.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/flex_alert_scorecard.md",
+   "# File holds 3429 rows, 2018-01-01T00:00:00Z to 2024-07-25T06:00:00Z. This run wrote 3429 rows: 3429 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ercot_grid_notices": [
+   "# Retrieved: 2026-10-19T21:02:01Z (UTC) by warehouse/connectors/ercot_grid_notices.py",
+   "# Source: ercot:news_releases ERCOT, News Releases, https://www.ercot.com/news/releases; ercot:operations_messages ERCOT, Operations Messages, https://www.ercot.com/services/comm/mkt_notices/opsmessages",
+   "# File holds 178 rows, 2011-02-02 to 2026-10-15. This run wrote 178 rows: 178 new, 0 replacing earlier rows with the same (event_id); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_aeo_electricity": [
+   "# Retrieved: 20261021T183105Z (UTC) by warehouse/connectors/eia_aeo.py; 24 requests of 40",
+   "# Source: eia:aeo U.S. Energy Information Administration, Annual Energy Outlook 2026 (API v2, route aeo/2026), https://www.eia.gov/outlooks/aeo/",
+   "# File holds 34034 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q421",
+   "question": "How much more electricity does France use on a cold December evening than on a summer evening?",
+   "status": "answered",
+   "sentence": "About half as much again: on December evenings of 2025 (18:00 to 19:30) France used 65.2 GW on average, against 47.4 GW on July 2025 evenings, +37%. The highest half hour of December 2025 was 75.9 GW, of July 2025 59.7 GW.",
+   "figures": {
+    "eve_jul_2020": 46653.99193548387,
+    "max_jul_2020": 54749.0,
+    "mean_jul_2020": 44030.49596774193,
+    "eve_dec_2020": 69313.04838709677,
+    "max_dec_2020": 79829.0,
+    "mean_dec_2020": 63700.4495967742,
+    "eve_jul_2021": 46339.459677419356,
+    "max_jul_2021": 54793.0,
+    "mean_jul_2021": 43892.4939516129,
+    "eve_dec_2021": 71536.75,
+    "max_dec_2021": 84231.0,
+    "mean_dec_2021": 66104.97983870968,
+    "eve_jul_2022": 48243.3064516129,
+    "max_jul_2022": 57717.0,
+    "mean_jul_2022": 44966.978494623654,
+    "eve_dec_2022": 66665.67741935483,
+    "max_dec_2022": 84312.0,
+    "mean_dec_2022": 61580.17069892473,
+    "eve_jul_2023": 45889.9435483871,
+    "max_jul_2023": 55616.0,
+    "mean_jul_2023": 42906.89180107527,
+    "eve_dec_2023": 64443.209677419356,
+    "max_dec_2023": 75846.0,
+    "mean_dec_2023": 59346.93548387097,
+    "eve_jul_2024": 46826.653225806454,
+    "max_jul_2024": 54571.0,
+    "mean_jul_2024": 43646.23319892473,
+    "eve_dec_2024": 66927.42741935483,
+    "max_dec_2024": 77000.0,
+    "mean_dec_2024": 61980.210349462366,
+    "eve_jul_2025": 47444.24193548387,
+    "max_jul_2025": 59733.0,
+    "mean_jul_2025": 44254.11962365591,
+    "eve_dec_2025": 65198.540322580644,
+    "max_dec_2025": 75944.0,
+    "mean_dec_2025": 60412.88575268817,
+    "eve_jul_2026": 50460.73387096774,
+    "max_jul_2026": 57941.0,
+    "mean_jul_2026": 46278.585349462366,
+    "eve_ratio_2025": 1.3742139754543787,
+    "eve_dec_over_jul_2025": 37.42139754543787
+   },
+   "spec": [
+    [
+     "mean",
+     "eve_jul_2020",
+     "eve_jul_2020"
+    ],
+    [
+     "max",
+     "max_jul_2020",
+     "day_jul_2020"
+    ],
+    [
+     "mean",
+     "mean_jul_2020",
+     "day_jul_2020"
+    ],
+    [
+     "mean",
+     "eve_dec_2020",
+     "eve_dec_2020"
+    ],
+    [
+     "max",
+     "max_dec_2020",
+     "day_dec_2020"
+    ],
+    [
+     "mean",
+     "mean_dec_2020",
+     "day_dec_2020"
+    ],
+    [
+     "mean",
+     "eve_jul_2021",
+     "eve_jul_2021"
+    ],
+    [
+     "max",
+     "max_jul_2021",
+     "day_jul_2021"
+    ],
+    [
+     "mean",
+     "mean_jul_2021",
+     "day_jul_2021"
+    ],
+    [
+     "mean",
+     "eve_dec_2021",
+     "eve_dec_2021"
+    ],
+    [
+     "max",
+     "max_dec_2021",
+     "day_dec_2021"
+    ],
+    [
+     "mean",
+     "mean_dec_2021",
+     "day_dec_2021"
+    ],
+    [
+     "mean",
+     "eve_jul_2022",
+     "eve_jul_2022"
+    ],
+    [
+     "max",
+     "max_jul_2022",
+     "day_jul_2022"
+    ],
+    [
+     "mean",
+     "mean_jul_2022",
+     "day_jul_2022"
+    ],
+    [
+     "mean",
+     "eve_dec_2022",
+     "eve_dec_2022"
+    ],
+    [
+     "max",
+     "max_dec_2022",
+     "day_dec_2022"
+    ],
+    [
+     "mean",
+     "mean_dec_2022",
+     "day_dec_2022"
+    ],
+    [
+     "mean",
+     "eve_jul_2023",
+     "eve_jul_2023"
+    ],
+    [
+     "max",
+     "max_jul_2023",
+     "day_jul_2023"
+    ],
+    [
+     "mean",
+     "mean_jul_2023",
+     "day_jul_2023"
+    ],
+    [
+     "mean",
+     "eve_dec_2023",
+     "eve_dec_2023"
+    ],
+    [
+     "max",
+     "max_dec_2023",
+     "day_dec_2023"
+    ],
+    [
+     "mean",
+     "mean_dec_2023",
+     "day_dec_2023"
+    ],
+    [
+     "mean",
+     "eve_jul_2024",
+     "eve_jul_2024"
+    ],
+    [
+     "max",
+     "max_jul_2024",
+     "day_jul_2024"
+    ],
+    [
+     "mean",
+     "mean_jul_2024",
+     "day_jul_2024"
+    ],
+    [
+     "mean",
+     "eve_dec_2024",
+     "eve_dec_2024"
+    ],
+    [
+     "max",
+     "max_dec_2024",
+     "day_dec_2024"
+    ],
+    [
+     "mean",
+     "mean_dec_2024",
+     "day_dec_2024"
+    ],
+    [
+     "mean",
+     "eve_jul_2025",
+     "eve_jul_2025"
+    ],
+    [
+     "max",
+     "max_jul_2025",
+     "day_jul_2025"
+    ],
+    [
+     "mean",
+     "mean_jul_2025",
+     "day_jul_2025"
+    ],
+    [
+     "mean",
+     "eve_dec_2025",
+     "eve_dec_2025"
+    ],
+    [
+     "max",
+     "max_dec_2025",
+     "day_dec_2025"
+    ],
+    [
+     "mean",
+     "mean_dec_2025",
+     "day_dec_2025"
+    ],
+    [
+     "mean",
+     "eve_jul_2026",
+     "eve_jul_2026"
+    ],
+    [
+     "max",
+     "max_jul_2026",
+     "day_jul_2026"
+    ],
+    [
+     "mean",
+     "mean_jul_2026",
+     "day_jul_2026"
+    ],
+    [
+     "ratio",
+     "eve_ratio_2025",
+     "eve_dec_2025",
+     "eve_jul_2025"
+    ],
+    [
+     "pct",
+     "eve_dec_over_jul_2025",
+     "eve_dec_2025",
+     "eve_jul_2025"
+    ]
+   ],
+   "tables": [
+    "rte_eco2mix_france_halfhourly"
+   ],
+   "careful": "RTE eco2mix, France's consumption every half hour (MW), by RTE's local date and time: the mean of the four half hours from 18:00 to 19:30 of every day of December, against the same of July, each year held (December 2020 to 2025, July 2020 to 2026; the table ends 31 August 2026); and each month's highest half hour. A mean over every evening of the month, cold or mild, not the coldest evening alone; temperature is not in the table.",
+   "note": ""
+  },
+  {
+   "id": "q422",
+   "question": "How much more electricity does Norway use in January than in July?",
+   "status": "answered",
+   "sentence": "About 1.7 times as much: Norway used 16.2 TWh in January 2026 and 9.5 TWh in July 2026. In every year from 1993, January used 1.5 to 1.9 times July.",
+   "figures": {
+    "jan_1993": 11300491.0,
+    "jul_1993": 6761597.0,
+    "ratio_1993": 1.6712754398110388,
+    "jan_1994": 12302806.0,
+    "jul_1994": 7006348.0,
+    "ratio_1994": 1.7559513172911194,
+    "jan_1995": 11803037.0,
+    "jul_1995": 7326794.0,
+    "ratio_1995": 1.6109415659837032,
+    "jan_1996": 12755692.0,
+    "jul_1996": 6999842.0,
+    "ratio_1996": 1.8222828458128055,
+    "jan_1997": 11580641.0,
+    "jul_1997": 7195964.0,
+    "ratio_1997": 1.6093244768873218,
+    "jan_1998": 12243071.0,
+    "jul_1998": 7761046.0,
+    "ratio_1998": 1.5775026974456794,
+    "jan_1999": 12551308.0,
+    "jul_1999": 7593514.0,
+    "ratio_1999": 1.6528985131258072,
+    "jan_2000": 12757489.0,
+    "jul_2000": 8038785.0,
+    "ratio_2000": 1.586992188496147,
+    "jan_2001": 13610585.0,
+    "jul_2001": 7606265.0,
+    "ratio_2001": 1.789391376713801,
+    "jan_2002": 12967012.0,
+    "jul_2002": 7330356.0,
+    "ratio_2002": 1.7689471016141645,
+    "jan_2003": 11917925.0,
+    "jul_2003": 7335634.0,
+    "ratio_2003": 1.6246618901651855,
+    "jan_2004": 12871299.0,
+    "jul_2004": 7713196.0,
+    "ratio_2004": 1.6687374468378606,
+    "jan_2005": 12736733.0,
+    "jul_2005": 8119513.0,
+    "ratio_2005": 1.5686572581385114,
+    "jan_2006": 13524386.0,
+    "jul_2006": 7554671.0,
+    "ratio_2006": 1.790201849954816,
+    "jan_2007": 12913598.0,
+    "jul_2007": 8419069.0,
+    "ratio_2007": 1.533851070706274,
+    "jan_2008": 13165556.0,
+    "jul_2008": 8459037.0,
+    "ratio_2008": 1.556389456624909,
+    "jan_2009": 13518477.0,
+    "jul_2009": 7521234.0,
+    "ratio_2009": 1.7973748722616527,
+    "jan_2010": 14978434.0,
+    "jul_2010": 7939945.0,
+    "ratio_2010": 1.8864657122939767,
+    "jan_2011": 13600688.0,
+    "jul_2011": 8179645.0,
+    "ratio_2011": 1.662747955443054,
+    "jan_2012": 13544198.0,
+    "jul_2012": 8493461.0,
+    "ratio_2012": 1.594661822783433,
+    "jan_2013": 14366100.0,
+    "jul_2013": 8145165.0,
+    "ratio_2013": 1.7637580085854614,
+    "jan_2014": 13953743.0,
+    "jul_2014": 7848456.0,
+    "ratio_2014": 1.77789656972021,
+    "jan_2015": 13590860.0,
+    "jul_2015": 9051738.0,
+    "ratio_2015": 1.501464138710157,
+    "jan_2016": 15079852.0,
+    "jul_2016": 8512738.0,
+    "ratio_2016": 1.7714455678067385,
+    "jan_2017": 13902816.0,
+    "jul_2017": 8619825.0,
+    "ratio_2017": 1.6128884287093996,
+    "jan_2018": 14523948.0,
+    "jul_2018": 8389253.0,
+    "ratio_2018": 1.731256406261678,
+    "jan_2019": 14564611.0,
+    "jul_2019": 8634674.0,
+    "ratio_2019": 1.6867586431172734,
+    "jan_2020": 13457277.0,
+    "jul_2020": 9000051.0,
+    "ratio_2020": 1.4952445269476806,
+    "jan_2021": 15587894.0,
+    "jul_2021": 8815496.0,
+    "ratio_2021": 1.7682378847429572,
+    "jan_2022": 13864041.0,
+    "jul_2022": 9226118.0,
+    "ratio_2022": 1.5026949579443922,
+    "jan_2023": 13674918.0,
+    "jul_2023": 8997694.0,
+    "ratio_2023": 1.5198247462071948,
+    "jan_2024": 15381917.0,
+    "jul_2024": 9226514.0,
+    "ratio_2024": 1.6671428667425205,
+    "jan_2025": 14752994.0,
+    "jul_2025": 9221771.0,
+    "ratio_2025": 1.599800515540887,
+    "jan_2026": 16182984.0,
+    "jul_2026": 9469289.0,
+    "ratio_2026": 1.7089967367138124,
+    "max_month_mwh": 16182984.0,
+    "max_month": "2026-01",
+    "ratio_min": 1.4952445269476806,
+    "ratio_max": 1.8864657122939767
+   },
+   "spec": [
+    [
+     "val",
+     "jan_1993",
+     "jan1993"
+    ],
+    [
+     "val",
+     "jul_1993",
+     "jul1993"
+    ],
+    [
+     "ratio",
+     "ratio_1993",
+     "jan_1993",
+     "jul_1993"
+    ],
+    [
+     "val",
+     "jan_1994",
+     "jan1994"
+    ],
+    [
+     "val",
+     "jul_1994",
+     "jul1994"
+    ],
+    [
+     "ratio",
+     "ratio_1994",
+     "jan_1994",
+     "jul_1994"
+    ],
+    [
+     "val",
+     "jan_1995",
+     "jan1995"
+    ],
+    [
+     "val",
+     "jul_1995",
+     "jul1995"
+    ],
+    [
+     "ratio",
+     "ratio_1995",
+     "jan_1995",
+     "jul_1995"
+    ],
+    [
+     "val",
+     "jan_1996",
+     "jan1996"
+    ],
+    [
+     "val",
+     "jul_1996",
+     "jul1996"
+    ],
+    [
+     "ratio",
+     "ratio_1996",
+     "jan_1996",
+     "jul_1996"
+    ],
+    [
+     "val",
+     "jan_1997",
+     "jan1997"
+    ],
+    [
+     "val",
+     "jul_1997",
+     "jul1997"
+    ],
+    [
+     "ratio",
+     "ratio_1997",
+     "jan_1997",
+     "jul_1997"
+    ],
+    [
+     "val",
+     "jan_1998",
+     "jan1998"
+    ],
+    [
+     "val",
+     "jul_1998",
+     "jul1998"
+    ],
+    [
+     "ratio",
+     "ratio_1998",
+     "jan_1998",
+     "jul_1998"
+    ],
+    [
+     "val",
+     "jan_1999",
+     "jan1999"
+    ],
+    [
+     "val",
+     "jul_1999",
+     "jul1999"
+    ],
+    [
+     "ratio",
+     "ratio_1999",
+     "jan_1999",
+     "jul_1999"
+    ],
+    [
+     "val",
+     "jan_2000",
+     "jan2000"
+    ],
+    [
+     "val",
+     "jul_2000",
+     "jul2000"
+    ],
+    [
+     "ratio",
+     "ratio_2000",
+     "jan_2000",
+     "jul_2000"
+    ],
+    [
+     "val",
+     "jan_2001",
+     "jan2001"
+    ],
+    [
+     "val",
+     "jul_2001",
+     "jul2001"
+    ],
+    [
+     "ratio",
+     "ratio_2001",
+     "jan_2001",
+     "jul_2001"
+    ],
+    [
+     "val",
+     "jan_2002",
+     "jan2002"
+    ],
+    [
+     "val",
+     "jul_2002",
+     "jul2002"
+    ],
+    [
+     "ratio",
+     "ratio_2002",
+     "jan_2002",
+     "jul_2002"
+    ],
+    [
+     "val",
+     "jan_2003",
+     "jan2003"
+    ],
+    [
+     "val",
+     "jul_2003",
+     "jul2003"
+    ],
+    [
+     "ratio",
+     "ratio_2003",
+     "jan_2003",
+     "jul_2003"
+    ],
+    [
+     "val",
+     "jan_2004",
+     "jan2004"
+    ],
+    [
+     "val",
+     "jul_2004",
+     "jul2004"
+    ],
+    [
+     "ratio",
+     "ratio_2004",
+     "jan_2004",
+     "jul_2004"
+    ],
+    [
+     "val",
+     "jan_2005",
+     "jan2005"
+    ],
+    [
+     "val",
+     "jul_2005",
+     "jul2005"
+    ],
+    [
+     "ratio",
+     "ratio_2005",
+     "jan_2005",
+     "jul_2005"
+    ],
+    [
+     "val",
+     "jan_2006",
+     "jan2006"
+    ],
+    [
+     "val",
+     "jul_2006",
+     "jul2006"
+    ],
+    [
+     "ratio",
+     "ratio_2006",
+     "jan_2006",
+     "jul_2006"
+    ],
+    [
+     "val",
+     "jan_2007",
+     "jan2007"
+    ],
+    [
+     "val",
+     "jul_2007",
+     "jul2007"
+    ],
+    [
+     "ratio",
+     "ratio_2007",
+     "jan_2007",
+     "jul_2007"
+    ],
+    [
+     "val",
+     "jan_2008",
+     "jan2008"
+    ],
+    [
+     "val",
+     "jul_2008",
+     "jul2008"
+    ],
+    [
+     "ratio",
+     "ratio_2008",
+     "jan_2008",
+     "jul_2008"
+    ],
+    [
+     "val",
+     "jan_2009",
+     "jan2009"
+    ],
+    [
+     "val",
+     "jul_2009",
+     "jul2009"
+    ],
+    [
+     "ratio",
+     "ratio_2009",
+     "jan_2009",
+     "jul_2009"
+    ],
+    [
+     "val",
+     "jan_2010",
+     "jan2010"
+    ],
+    [
+     "val",
+     "jul_2010",
+     "jul2010"
+    ],
+    [
+     "ratio",
+     "ratio_2010",
+     "jan_2010",
+     "jul_2010"
+    ],
+    [
+     "val",
+     "jan_2011",
+     "jan2011"
+    ],
+    [
+     "val",
+     "jul_2011",
+     "jul2011"
+    ],
+    [
+     "ratio",
+     "ratio_2011",
+     "jan_2011",
+     "jul_2011"
+    ],
+    [
+     "val",
+     "jan_2012",
+     "jan2012"
+    ],
+    [
+     "val",
+     "jul_2012",
+     "jul2012"
+    ],
+    [
+     "ratio",
+     "ratio_2012",
+     "jan_2012",
+     "jul_2012"
+    ],
+    [
+     "val",
+     "jan_2013",
+     "jan2013"
+    ],
+    [
+     "val",
+     "jul_2013",
+     "jul2013"
+    ],
+    [
+     "ratio",
+     "ratio_2013",
+     "jan_2013",
+     "jul_2013"
+    ],
+    [
+     "val",
+     "jan_2014",
+     "jan2014"
+    ],
+    [
+     "val",
+     "jul_2014",
+     "jul2014"
+    ],
+    [
+     "ratio",
+     "ratio_2014",
+     "jan_2014",
+     "jul_2014"
+    ],
+    [
+     "val",
+     "jan_2015",
+     "jan2015"
+    ],
+    [
+     "val",
+     "jul_2015",
+     "jul2015"
+    ],
+    [
+     "ratio",
+     "ratio_2015",
+     "jan_2015",
+     "jul_2015"
+    ],
+    [
+     "val",
+     "jan_2016",
+     "jan2016"
+    ],
+    [
+     "val",
+     "jul_2016",
+     "jul2016"
+    ],
+    [
+     "ratio",
+     "ratio_2016",
+     "jan_2016",
+     "jul_2016"
+    ],
+    [
+     "val",
+     "jan_2017",
+     "jan2017"
+    ],
+    [
+     "val",
+     "jul_2017",
+     "jul2017"
+    ],
+    [
+     "ratio",
+     "ratio_2017",
+     "jan_2017",
+     "jul_2017"
+    ],
+    [
+     "val",
+     "jan_2018",
+     "jan2018"
+    ],
+    [
+     "val",
+     "jul_2018",
+     "jul2018"
+    ],
+    [
+     "ratio",
+     "ratio_2018",
+     "jan_2018",
+     "jul_2018"
+    ],
+    [
+     "val",
+     "jan_2019",
+     "jan2019"
+    ],
+    [
+     "val",
+     "jul_2019",
+     "jul2019"
+    ],
+    [
+     "ratio",
+     "ratio_2019",
+     "jan_2019",
+     "jul_2019"
+    ],
+    [
+     "val",
+     "jan_2020",
+     "jan2020"
+    ],
+    [
+     "val",
+     "jul_2020",
+     "jul2020"
+    ],
+    [
+     "ratio",
+     "ratio_2020",
+     "jan_2020",
+     "jul_2020"
+    ],
+    [
+     "val",
+     "jan_2021",
+     "jan2021"
+    ],
+    [
+     "val",
+     "jul_2021",
+     "jul2021"
+    ],
+    [
+     "ratio",
+     "ratio_2021",
+     "jan_2021",
+     "jul_2021"
+    ],
+    [
+     "val",
+     "jan_2022",
+     "jan2022"
+    ],
+    [
+     "val",
+     "jul_2022",
+     "jul2022"
+    ],
+    [
+     "ratio",
+     "ratio_2022",
+     "jan_2022",
+     "jul_2022"
+    ],
+    [
+     "val",
+     "jan_2023",
+     "jan2023"
+    ],
+    [
+     "val",
+     "jul_2023",
+     "jul2023"
+    ],
+    [
+     "ratio",
+     "ratio_2023",
+     "jan_2023",
+     "jul_2023"
+    ],
+    [
+     "val",
+     "jan_2024",
+     "jan2024"
+    ],
+    [
+     "val",
+     "jul_2024",
+     "jul2024"
+    ],
+    [
+     "ratio",
+     "ratio_2024",
+     "jan_2024",
+     "jul_2024"
+    ],
+    [
+     "val",
+     "jan_2025",
+     "jan2025"
+    ],
+    [
+     "val",
+     "jul_2025",
+     "jul2025"
+    ],
+    [
+     "ratio",
+     "ratio_2025",
+     "jan_2025",
+     "jul_2025"
+    ],
+    [
+     "val",
+     "jan_2026",
+     "jan2026"
+    ],
+    [
+     "val",
+     "jul_2026",
+     "jul2026"
+    ],
+    [
+     "ratio",
+     "ratio_2026",
+     "jan_2026",
+     "jul_2026"
+    ],
+    [
+     "max",
+     "max_month_mwh",
+     "all"
+    ],
+    [
+     "argmax",
+     "max_month",
+     "all"
+    ]
+   ],
+   "tables": [
+    "ssb_norway_electricity_monthly"
+   ],
+   "careful": "Statistics Norway (SSB), table 14091, gross electricity consumption a month (MWh), January against July, each year with both (1993 to 2026). Gross consumption includes the power-intensive industry, the grid's losses and pumping, which change little through the year.",
+   "note": ""
+  },
+  {
+   "id": "q423",
+   "question": "Does Ontario use the most power on a winter evening or on a summer afternoon?",
+   "status": "answered",
+   "sentence": "On a summer afternoon: Ontario's highest hour of summer 2026 was 25.6 GW (2026-07-14, 16:00 EST) and of summer 2025 24.9 GW, against 22.0 GW last winter (2026-01-23, 18:00) and 21.9 GW in January and February 2025.",
+   "figures": {
+    "peak_winter_2025": 21940.0,
+    "hours_winter_2025": 1416,
+    "peak_summer_2025": 24862.0,
+    "hours_summer_2025": 2208,
+    "peak_winter_2526": 22042.0,
+    "hours_winter_2526": 2160,
+    "peak_summer_2026": 25646.0,
+    "hours_summer_2026": 2208,
+    "peak_hour_est_winter_2025": 17,
+    "peak_day_winter_2025": "2025-01-22",
+    "peak_hour_est_summer_2025": 18,
+    "peak_day_summer_2025": "2025-06-24",
+    "peak_hour_est_winter_2526": 18,
+    "peak_day_winter_2526": "2026-01-23",
+    "peak_hour_est_summer_2026": 16,
+    "peak_day_summer_2026": "2026-07-14"
+   },
+   "spec": [
+    [
+     "max",
+     "peak_winter_2025",
+     "winter_2025"
+    ],
+    [
+     "count",
+     "hours_winter_2025",
+     "winter_2025"
+    ],
+    [
+     "max",
+     "peak_summer_2025",
+     "summer_2025"
+    ],
+    [
+     "count",
+     "hours_summer_2025",
+     "summer_2025"
+    ],
+    [
+     "max",
+     "peak_winter_2526",
+     "winter_2526"
+    ],
+    [
+     "count",
+     "hours_winter_2526",
+     "winter_2526"
+    ],
+    [
+     "max",
+     "peak_summer_2026",
+     "summer_2026"
+    ],
+    [
+     "count",
+     "hours_summer_2026",
+     "summer_2026"
+    ]
+   ],
+   "tables": [
+    "ieso_ontario_demand_hourly"
+   ],
+   "careful": "IESO, Ontario demand (Ontario's own consumers, not exports) an hour, MW; the highest hour of each winter (January and February 2025; December 2025 to February 2026) and each summer (June to August 2025 and 2026); hours in Eastern Standard Time, as IESO reports them. The table begins on 1 January 2025.",
+   "note": ""
+  },
+  {
+   "id": "q424",
+   "question": "In New Zealand, where Christmas falls in summer, does December use less power than June?",
+   "status": "answered",
+   "sentence": "Yes: in December 2025 New Zealand's grid served 108 GWh a day, -10% on June 2025's 121 GWh a day; December was below June, a day for a day, in 11 of the 11 years 2015 to 2025. Its busiest month of 2025 was August.",
+   "figures": {
+    "dec_2015": 3349053.0,
+    "jun_2015": 3597753.0,
+    "dec_day_2015": 108033.96774193548,
+    "jun_day_2015": 119925.09999999999,
+    "dec_2016": 3266511.0,
+    "jun_2016": 3519591.0,
+    "dec_day_2016": 105371.32258064515,
+    "jun_day_2016": 117319.7,
+    "dec_2017": 3342395.0,
+    "jun_2017": 3600271.0,
+    "dec_day_2017": 107819.19354838709,
+    "jun_day_2017": 120009.03333333333,
+    "dec_2018": 3190955.0,
+    "jun_2018": 3715167.0,
+    "dec_day_2018": 102934.03225806452,
+    "jun_day_2018": 123838.9,
+    "dec_2019": 3348963.0,
+    "jun_2019": 3644598.0,
+    "dec_day_2019": 108031.06451612903,
+    "jun_day_2019": 121486.59999999999,
+    "dec_2020": 3319776.0,
+    "jun_2020": 3601587.0,
+    "dec_day_2020": 107089.54838709677,
+    "jun_day_2020": 120052.9,
+    "dec_2021": 3250744.0,
+    "jun_2021": 3620248.0,
+    "dec_day_2021": 104862.70967741935,
+    "jun_day_2021": 120674.93333333333,
+    "dec_2022": 3235090.0,
+    "jun_2022": 3626541.0,
+    "dec_day_2022": 104357.74193548386,
+    "jun_day_2022": 120884.7,
+    "dec_2023": 3335208.0,
+    "jun_2023": 3637720.0,
+    "dec_day_2023": 107587.35483870968,
+    "jun_day_2023": 121257.33333333333,
+    "dec_2024": 3288483.0,
+    "jun_2024": 3581222.0,
+    "dec_day_2024": 106080.09677419355,
+    "jun_day_2024": 119374.06666666667,
+    "dec_2025": 3349643.0,
+    "jun_2025": 3620116.0,
+    "dec_day_2025": 108053.0,
+    "jun_day_2025": 120670.53333333333,
+    "jun_2026": 3618824.0,
+    "dec_over_jun_day_2025": -10.456184276967917,
+    "max_month_mwh_2025": 3962031.0,
+    "max_month_2025": 8,
+    "years_dec_lower": 11
+   },
+   "spec": [
+    [
+     "val",
+     "dec_2015",
+     "dec2015"
+    ],
+    [
+     "val",
+     "jun_2015",
+     "jun2015"
+    ],
+    [
+     "scale",
+     "dec_day_2015",
+     "dec_2015",
+     0.03225806451612903
+    ],
+    [
+     "scale",
+     "jun_day_2015",
+     "jun_2015",
+     0.03333333333333333
+    ],
+    [
+     "val",
+     "dec_2016",
+     "dec2016"
+    ],
+    [
+     "val",
+     "jun_2016",
+     "jun2016"
+    ],
+    [
+     "scale",
+     "dec_day_2016",
+     "dec_2016",
+     0.03225806451612903
+    ],
+    [
+     "scale",
+     "jun_day_2016",
+     "jun_2016",
+     0.03333333333333333
+    ],
+    [
+     "val",
+     "dec_2017",
+     "dec2017"
+    ],
+    [
+     "val",
+     "jun_2017",
+     "jun2017"
+    ],
+    [
+     "scale",
+     "dec_day_2017",
+     "dec_2017",
+     0.03225806451612903
+    ],
+    [
+     "scale",
+     "jun_day_2017",
+     "jun_2017",
+     0.03333333333333333
+    ],
+    [
+     "val",
+     "dec_2018",
+     "dec2018"
+    ],
+    [
+     "val",
+     "jun_2018",
+     "jun2018"
+    ],
+    [
+     "scale",
+     "dec_day_2018",
+     "dec_2018",
+     0.03225806451612903
+    ],
+    [
+     "scale",
+     "jun_day_2018",
+     "jun_2018",
+     0.03333333333333333
+    ],
+    [
+     "val",
+     "dec_2019",
+     "dec2019"
+    ],
+    [
+     "val",
+     "jun_2019",
+     "jun2019"
+    ],
+    [
+     "scale",
+     "dec_day_2019",
+     "dec_2019",
+     0.03225806451612903
+    ],
+    [
+     "scale",
+     "jun_day_2019",
+     "jun_2019",
+     0.03333333333333333
+    ],
+    [
+     "val",
+     "dec_2020",
+     "dec2020"
+    ],
+    [
+     "val",
+     "jun_2020",
+     "jun2020"
+    ],
+    [
+     "scale",
+     "dec_day_2020",
+     "dec_2020",
+     0.03225806451612903
+    ],
+    [
+     "scale",
+     "jun_day_2020",
+     "jun_2020",
+     0.03333333333333333
+    ],
+    [
+     "val",
+     "dec_2021",
+     "dec2021"
+    ],
+    [
+     "val",
+     "jun_2021",
+     "jun2021"
+    ],
+    [
+     "scale",
+     "dec_day_2021",
+     "dec_2021",
+     0.03225806451612903
+    ],
+    [
+     "scale",
+     "jun_day_2021",
+     "jun_2021",
+     0.03333333333333333
+    ],
+    [
+     "val",
+     "dec_2022",
+     "dec2022"
+    ],
+    [
+     "val",
+     "jun_2022",
+     "jun2022"
+    ],
+    [
+     "scale",
+     "dec_day_2022",
+     "dec_2022",
+     0.03225806451612903
+    ],
+    [
+     "scale",
+     "jun_day_2022",
+     "jun_2022",
+     0.03333333333333333
+    ],
+    [
+     "val",
+     "dec_2023",
+     "dec2023"
+    ],
+    [
+     "val",
+     "jun_2023",
+     "jun2023"
+    ],
+    [
+     "scale",
+     "dec_day_2023",
+     "dec_2023",
+     0.03225806451612903
+    ],
+    [
+     "scale",
+     "jun_day_2023",
+     "jun_2023",
+     0.03333333333333333
+    ],
+    [
+     "val",
+     "dec_2024",
+     "dec2024"
+    ],
+    [
+     "val",
+     "jun_2024",
+     "jun2024"
+    ],
+    [
+     "scale",
+     "dec_day_2024",
+     "dec_2024",
+     0.03225806451612903
+    ],
+    [
+     "scale",
+     "jun_day_2024",
+     "jun_2024",
+     0.03333333333333333
+    ],
+    [
+     "val",
+     "dec_2025",
+     "dec2025"
+    ],
+    [
+     "val",
+     "jun_2025",
+     "jun2025"
+    ],
+    [
+     "scale",
+     "dec_day_2025",
+     "dec_2025",
+     0.03225806451612903
+    ],
+    [
+     "scale",
+     "jun_day_2025",
+     "jun_2025",
+     0.03333333333333333
+    ],
+    [
+     "val",
+     "jun_2026",
+     "jun2026"
+    ],
+    [
+     "pct",
+     "dec_over_jun_day_2025",
+     "dec_day_2025",
+     "jun_day_2025"
+    ],
+    [
+     "max",
+     "max_month_mwh_2025",
+     "m2025"
+    ]
+   ],
+   "tables": [
+    "emi_nz_generation_demand_monthly"
+   ],
+   "careful": "The Electricity Authority's EMI, New Zealand's grid demand a month (MWh), December against June, 2015 to 2025, and per day (December 31 days, June 30). Grid demand: power taken from the national grid, not power made and used behind a meter.",
+   "note": ""
+  },
+  {
+   "id": "q425",
+   "question": "How much solar and wind power did California throw away this year, against last year?",
+   "status": "answered",
+   "sentence": "Half as much again: from 1 January to 12 December 2026 CAISO's grid curtailed 5.7 TWh of solar and wind, +51% on the same days of 2025 (3.7 TWh); in all of 2025, 3.8 TWh, 4.5% of what solar and wind could have delivered, 92% of it solar. In 2015 it was 0.19 TWh.",
+   "figures": {
+    "mwh_2015": 187769.977,
+    "mwh_2016": 302162.475,
+    "mwh_2017": 379417.723,
+    "mwh_2018": 461042.682,
+    "mwh_2019": 965241.412,
+    "mwh_2020": 1587495.954,
+    "mwh_2021": 1504802.592,
+    "mwh_2022": 2449248.155,
+    "mwh_2023": 2659525.801,
+    "mwh_2024": 3423376.593,
+    "mwh_2025": 3765627.878,
+    "mwh_2026_ytd": 5663404.437,
+    "mwh_2025_ytd": 3745477.443,
+    "change_ytd": 51.206475627945736,
+    "solar_2025": 3482322.883,
+    "solar_share_2025": 92.47655360065825,
+    "gen_2025": 79321347.508,
+    "local_2026": 4667286.605,
+    "system_2026": 996117.83,
+    "mwh_2025_04": 738184.8,
+    "mwh_2025_05": 451682.969,
+    "mwh_2026_04": 1459998.034,
+    "mwh_2026_05": 1448984.51,
+    "share_of_output_2025": 4.532151833071181,
+    "local_share_2026": 82.41132447041988
+   },
+   "spec": [
+    [
+     "sum",
+     "mwh_2015",
+     "c2015"
+    ],
+    [
+     "sum",
+     "mwh_2016",
+     "c2016"
+    ],
+    [
+     "sum",
+     "mwh_2017",
+     "c2017"
+    ],
+    [
+     "sum",
+     "mwh_2018",
+     "c2018"
+    ],
+    [
+     "sum",
+     "mwh_2019",
+     "c2019"
+    ],
+    [
+     "sum",
+     "mwh_2020",
+     "c2020"
+    ],
+    [
+     "sum",
+     "mwh_2021",
+     "c2021"
+    ],
+    [
+     "sum",
+     "mwh_2022",
+     "c2022"
+    ],
+    [
+     "sum",
+     "mwh_2023",
+     "c2023"
+    ],
+    [
+     "sum",
+     "mwh_2024",
+     "c2024"
+    ],
+    [
+     "sum",
+     "mwh_2025",
+     "c2025"
+    ],
+    [
+     "sum",
+     "mwh_2026_ytd",
+     "c2026_ytd"
+    ],
+    [
+     "sum",
+     "mwh_2025_ytd",
+     "c2025_ytd"
+    ],
+    [
+     "pct",
+     "change_ytd",
+     "mwh_2026_ytd",
+     "mwh_2025_ytd"
+    ],
+    [
+     "sum",
+     "solar_2025",
+     "s2025"
+    ],
+    [
+     "share",
+     "solar_share_2025",
+     "solar_2025",
+     "mwh_2025"
+    ],
+    [
+     "sum",
+     "gen_2025",
+     "g2025"
+    ],
+    [
+     "sum",
+     "local_2026",
+     "loc2026"
+    ],
+    [
+     "sum",
+     "system_2026",
+     "sys2026"
+    ],
+    [
+     "sum",
+     "mwh_2025_04",
+     "m2025_04"
+    ],
+    [
+     "sum",
+     "mwh_2025_05",
+     "m2025_05"
+    ],
+    [
+     "sum",
+     "mwh_2026_04",
+     "m2026_04"
+    ],
+    [
+     "sum",
+     "mwh_2026_05",
+     "m2026_05"
+    ]
+   ],
+   "tables": [
+    "caiso_curtailment_daily"
+   ],
+   "careful": "CAISO's production and curtailment data, daily: curtailed solar and curtailed wind (MWh; their local and system parts, a lower level, are not added), each full year 2015 to 2025, and 2026 to 2026-12-12 against the same days of 2025. The share of output: curtailed over curtailed plus the solar and wind delivered, 2025. CAISO's area, not all of California.",
+   "note": ""
+  },
+  {
+   "id": "q426",
+   "question": "Which country makes the largest share of its electricity from the sun?",
+   "status": "answered",
+   "sentence": "Refused: the table holds each country's demand and its power sector's emissions (106 countries and regions in 2025), not its generation from the sun.",
+   "figures": {
+    "entities_2025": 106
+   },
+   "spec": [
+    [
+     "count",
+     "entities_2025",
+     "d2025"
+    ]
+   ],
+   "tables": [
+    "owid_ember_electricity_annual"
+   ],
+   "careful": "Refused: the ERW's copy of Our World in Data's energy dataset takes only Ember's demand and the power sector's emissions; generation by source, and so the sun's share, is not taken. The rows are the demand of the countries and regions held in 2025, given only to show what the table holds.",
+   "note": ""
+  },
+  {
+   "id": "q427",
+   "question": "On how many days this year did Portugal make all the electricity it used from renewables?",
+   "status": "answered",
+   "sentence": "On 1 day of 2026 to 21 October 2026, Portugal's renewables made at least as much power over the day as it used, against 16 on the same days of 2025 (17 in all of 2025, 3 in 2020). Over all of 2025 renewables made 65% of the power used.",
+   "figures": {
+    "days_2020": 3,
+    "full_days_2020": 366,
+    "ren_2020": 27101328.4,
+    "load_2020": 48809352.0,
+    "share_2020": 55.52486826704849,
+    "days_2021": 13,
+    "full_days_2021": 365,
+    "ren_2021": 27864000.2,
+    "load_2021": 49469726.3,
+    "share_2021": 56.32535751466246,
+    "days_2022": 7,
+    "full_days_2022": 365,
+    "ren_2022": 24224078.2,
+    "load_2022": 50308200.6,
+    "share_2022": 48.151350895265374,
+    "days_2023": 12,
+    "full_days_2023": 365,
+    "ren_2023": 29286921.2,
+    "load_2023": 50703111.4,
+    "share_2023": 57.76158581068853,
+    "days_2024": 23,
+    "full_days_2024": 366,
+    "ren_2024": 34222578.9,
+    "load_2024": 51406588.1,
+    "share_2024": 66.57236001235414,
+    "days_2025": 17,
+    "full_days_2025": 365,
+    "ren_2025": 34704752.8,
+    "load_2025": 53036063.7,
+    "share_2025": 65.43613982423058,
+    "days_2026": 1,
+    "full_days_2026": 294,
+    "ren_2026": 25863062.7,
+    "load_2026": 43415889.6,
+    "share_2026": 59.570500428027614,
+    "days_2025_same": 16,
+    "days_all": 76
+   },
+   "spec": [
+    [
+     "count",
+     "days_2020",
+     "ok2020"
+    ],
+    [
+     "count",
+     "full_days_2020",
+     "l2020"
+    ],
+    [
+     "sum",
+     "ren_2020",
+     "r2020"
+    ],
+    [
+     "sum",
+     "load_2020",
+     "l2020"
+    ],
+    [
+     "share",
+     "share_2020",
+     "ren_2020",
+     "load_2020"
+    ],
+    [
+     "count",
+     "days_2021",
+     "ok2021"
+    ],
+    [
+     "count",
+     "full_days_2021",
+     "l2021"
+    ],
+    [
+     "sum",
+     "ren_2021",
+     "r2021"
+    ],
+    [
+     "sum",
+     "load_2021",
+     "l2021"
+    ],
+    [
+     "share",
+     "share_2021",
+     "ren_2021",
+     "load_2021"
+    ],
+    [
+     "count",
+     "days_2022",
+     "ok2022"
+    ],
+    [
+     "count",
+     "full_days_2022",
+     "l2022"
+    ],
+    [
+     "sum",
+     "ren_2022",
+     "r2022"
+    ],
+    [
+     "sum",
+     "load_2022",
+     "l2022"
+    ],
+    [
+     "share",
+     "share_2022",
+     "ren_2022",
+     "load_2022"
+    ],
+    [
+     "count",
+     "days_2023",
+     "ok2023"
+    ],
+    [
+     "count",
+     "full_days_2023",
+     "l2023"
+    ],
+    [
+     "sum",
+     "ren_2023",
+     "r2023"
+    ],
+    [
+     "sum",
+     "load_2023",
+     "l2023"
+    ],
+    [
+     "share",
+     "share_2023",
+     "ren_2023",
+     "load_2023"
+    ],
+    [
+     "count",
+     "days_2024",
+     "ok2024"
+    ],
+    [
+     "count",
+     "full_days_2024",
+     "l2024"
+    ],
+    [
+     "sum",
+     "ren_2024",
+     "r2024"
+    ],
+    [
+     "sum",
+     "load_2024",
+     "l2024"
+    ],
+    [
+     "share",
+     "share_2024",
+     "ren_2024",
+     "load_2024"
+    ],
+    [
+     "count",
+     "days_2025",
+     "ok2025"
+    ],
+    [
+     "count",
+     "full_days_2025",
+     "l2025"
+    ],
+    [
+     "sum",
+     "ren_2025",
+     "r2025"
+    ],
+    [
+     "sum",
+     "load_2025",
+     "l2025"
+    ],
+    [
+     "share",
+     "share_2025",
+     "ren_2025",
+     "load_2025"
+    ],
+    [
+     "count",
+     "days_2026",
+     "ok2026"
+    ],
+    [
+     "count",
+     "full_days_2026",
+     "l2026"
+    ],
+    [
+     "sum",
+     "ren_2026",
+     "r2026"
+    ],
+    [
+     "sum",
+     "load_2026",
+     "l2026"
+    ],
+    [
+     "share",
+     "share_2026",
+     "ren_2026",
+     "load_2026"
+    ],
+    [
+     "count",
+     "days_2025_same",
+     "oks2025"
+    ],
+    [
+     "count",
+     "days_all",
+     "okall"
+    ]
+   ],
+   "tables": [
+    "energy_charts_portugal_power"
+   ],
+   "careful": "Energy-Charts (Fraunhofer ISE), Portugal's public net production by type and load an hour (MW): a day counts when the day's renewable production (biomass, run-of-river and reservoir hydro, onshore and offshore wind, solar; not pumped storage, not 'others') summed to at least the day's load; UTC days with all 24 hours of load only, 2020 to 2026-10-21. Over a day, not every hour: on such a day Portugal may still import or burn gas at some hours and export at others.",
+   "note": ""
+  },
+  {
+   "id": "q428",
+   "question": "In how many hours of this year did Denmark's wind make more electricity than all of Denmark used?",
+   "status": "answered",
+   "sentence": "In 575 hours of 2026 to 13 October, Denmark's wind made at least as much as the whole country used, against 429 in the same hours of 2025 (588 in all of 2025, 6.7% of its hours). Over 2025 wind made 47% of what Denmark used. Earlier years are not held.",
+   "figures": {
+    "wsum_2025": 19088515.917944,
+    "csum_2025": 40513062.54402,
+    "wind_share_2025": 47.11694134997354,
+    "hours_2025": 588,
+    "wsum_2026": 16391256.074127,
+    "csum_2026": 33535250.172303002,
+    "wind_share_2026": 48.87769135434884,
+    "hours_2026": 575,
+    "hours_2025_same": 429,
+    "n_hours_2025": 8760,
+    "n_hours_2026": 6864,
+    "most_wind_over_use_pct": 184.3471262731053
+   },
+   "spec": [
+    [
+     "sum",
+     "wsum_2025",
+     "w2025"
+    ],
+    [
+     "sum",
+     "csum_2025",
+     "c2025"
+    ],
+    [
+     "share",
+     "wind_share_2025",
+     "wsum_2025",
+     "csum_2025"
+    ],
+    [
+     "count",
+     "hours_2025",
+     "ok2025"
+    ],
+    [
+     "sum",
+     "wsum_2026",
+     "w2026"
+    ],
+    [
+     "sum",
+     "csum_2026",
+     "c2026"
+    ],
+    [
+     "share",
+     "wind_share_2026",
+     "wsum_2026",
+     "csum_2026"
+    ],
+    [
+     "count",
+     "hours_2026",
+     "ok2026"
+    ],
+    [
+     "count",
+     "hours_2025_same",
+     "oks2025"
+    ]
+   ],
+   "tables": [
+    "energinet_dk_production_hourly"
+   ],
+   "careful": "Energinet, production and consumption settlement an hour (MWh), Denmark's two price areas together: the hours in which onshore and offshore wind (all four sizes) made at least the gross consumption, 2025 and 2026 to 2026-10-13T23 UTC (the table begins with 2025; earlier years are refused). Settlement data, revised for up to two years.",
+   "note": ""
+  },
+  {
+   "id": "q429",
+   "question": "How much of America's coal comes from its single largest mine?",
+   "status": "answered",
+   "sentence": "About one ton in nine: in 2024 the North Antelope Rochelle (WY) mine dug 59.8 million tons, 11.7% of the country's 513 million; the ten largest mines dug 39%, of 524 that produced. In 2014 the largest, North Antelope Rochelle (WY), dug 118 million tons, 11.8%.",
+   "figures": {
+    "tons_total_2024": 512540324.0,
+    "tons_top_2024": 59793304.0,
+    "share_top_2024": 11.666068248710125,
+    "tons_second_2024": 44480976.0,
+    "ten_2024": 200568449.0,
+    "share_top10_2024": 39.13222816006181,
+    "tons_total_2014": 1000048758.0,
+    "tons_top_2014": 117965515.0,
+    "share_top_2014": 11.79597635178504,
+    "tons_second_2014": 101016860.0,
+    "ten_2014": 386504188.0,
+    "share_top10_2014": 38.648534374760956,
+    "mines_producing_2024": 524,
+    "top_name_2024": "North Antelope Rochelle (WY)",
+    "mines_producing_2014": 985,
+    "top_name_2014": "North Antelope Rochelle (WY)"
+   },
+   "spec": [
+    [
+     "sum",
+     "tons_total_2024",
+     "all2024"
+    ],
+    [
+     "sum",
+     "tons_top_2024",
+     "top2024"
+    ],
+    [
+     "share",
+     "share_top_2024",
+     "tons_top_2024",
+     "tons_total_2024"
+    ],
+    [
+     "sum",
+     "tons_second_2024",
+     "sec2024"
+    ],
+    [
+     "sum",
+     "ten_2024",
+     "ten2024"
+    ],
+    [
+     "share",
+     "share_top10_2024",
+     "ten_2024",
+     "tons_total_2024"
+    ],
+    [
+     "sum",
+     "tons_total_2014",
+     "all2014"
+    ],
+    [
+     "sum",
+     "tons_top_2014",
+     "top2014"
+    ],
+    [
+     "share",
+     "share_top_2014",
+     "tons_top_2014",
+     "tons_total_2014"
+    ],
+    [
+     "sum",
+     "tons_second_2014",
+     "sec2014"
+    ],
+    [
+     "sum",
+     "ten_2014",
+     "ten2014"
+    ],
+    [
+     "share",
+     "share_top10_2014",
+     "ten_2014",
+     "tons_total_2014"
+    ]
+   ],
+   "tables": [
+    "eia_coal_mine_production_annual"
+   ],
+   "careful": "EIA, coal production by mine (short tons), 2024 (the newest year held) and 2014: each mine's rows (by rank and type) summed by its MSHA id; the country's total is every mine's production that year (preparation plants report none).",
+   "note": ""
+  },
+  {
+   "id": "q430",
+   "question": "What does it cost to build a wind farm now, for each kilowatt, against ten years ago?",
+   "status": "answered",
+   "sentence": "About the same as ten years ago, after a dip: wind projects that came online in 2025 cost $2,096 a kilowatt to build (2025 dollars), against $2,133 in 2015 (-2%) and $1,583 in 2022, the lowest of every year held from 1983 (+32% since).",
+   "figures": {
+    "capex_2012": 2688.8384300786893,
+    "lcoe_2012": 91.36182000682834,
+    "capex_2013": 2637.9123930849487,
+    "lcoe_2013": 74.43519705838126,
+    "capex_2014": 2313.575650458822,
+    "lcoe_2014": 61.57898887665392,
+    "capex_2015": 2132.9801729098745,
+    "lcoe_2015": 57.00550088761535,
+    "capex_2016": 2163.6369890316723,
+    "lcoe_2016": 50.78476398787975,
+    "capex_2017": 2064.477179755346,
+    "lcoe_2017": 47.7113979608697,
+    "capex_2018": 1817.405787152282,
+    "lcoe_2018": 42.02447137044419,
+    "capex_2019": 1766.1468166399966,
+    "lcoe_2019": 43.31181953746955,
+    "capex_2020": 1801.7885968082696,
+    "lcoe_2020": 44.12552479642236,
+    "capex_2021": 1774.4060423704711,
+    "lcoe_2021": 44.13794642895609,
+    "capex_2022": 1583.137997592088,
+    "lcoe_2022": 39.83157083728906,
+    "capex_2023": 1858.2986265366767,
+    "lcoe_2023": 47.913357749447385,
+    "capex_2024": 1890.5012224135,
+    "lcoe_2024": 49.38311273828172,
+    "capex_2025": 2096.227202810496,
+    "lcoe_2025": 52.08801267790668,
+    "capex_min": 1583.137997592088,
+    "capex_change_10y": -1.7230807189941744,
+    "capex_change_from_2022": 32.40963238825696,
+    "lcoe_change_10y": -8.626339797282634,
+    "capex_min_year": 2022,
+    "capex_first_year": 1983
+   },
+   "spec": [
+    [
+     "val",
+     "capex_2012",
+     "capex2012"
+    ],
+    [
+     "val",
+     "lcoe_2012",
+     "lcoe2012"
+    ],
+    [
+     "val",
+     "capex_2013",
+     "capex2013"
+    ],
+    [
+     "val",
+     "lcoe_2013",
+     "lcoe2013"
+    ],
+    [
+     "val",
+     "capex_2014",
+     "capex2014"
+    ],
+    [
+     "val",
+     "lcoe_2014",
+     "lcoe2014"
+    ],
+    [
+     "val",
+     "capex_2015",
+     "capex2015"
+    ],
+    [
+     "val",
+     "lcoe_2015",
+     "lcoe2015"
+    ],
+    [
+     "val",
+     "capex_2016",
+     "capex2016"
+    ],
+    [
+     "val",
+     "lcoe_2016",
+     "lcoe2016"
+    ],
+    [
+     "val",
+     "capex_2017",
+     "capex2017"
+    ],
+    [
+     "val",
+     "lcoe_2017",
+     "lcoe2017"
+    ],
+    [
+     "val",
+     "capex_2018",
+     "capex2018"
+    ],
+    [
+     "val",
+     "lcoe_2018",
+     "lcoe2018"
+    ],
+    [
+     "val",
+     "capex_2019",
+     "capex2019"
+    ],
+    [
+     "val",
+     "lcoe_2019",
+     "lcoe2019"
+    ],
+    [
+     "val",
+     "capex_2020",
+     "capex2020"
+    ],
+    [
+     "val",
+     "lcoe_2020",
+     "lcoe2020"
+    ],
+    [
+     "val",
+     "capex_2021",
+     "capex2021"
+    ],
+    [
+     "val",
+     "lcoe_2021",
+     "lcoe2021"
+    ],
+    [
+     "val",
+     "capex_2022",
+     "capex2022"
+    ],
+    [
+     "val",
+     "lcoe_2022",
+     "lcoe2022"
+    ],
+    [
+     "val",
+     "capex_2023",
+     "capex2023"
+    ],
+    [
+     "val",
+     "lcoe_2023",
+     "lcoe2023"
+    ],
+    [
+     "val",
+     "capex_2024",
+     "capex2024"
+    ],
+    [
+     "val",
+     "lcoe_2024",
+     "lcoe2024"
+    ],
+    [
+     "val",
+     "capex_2025",
+     "capex2025"
+    ],
+    [
+     "val",
+     "lcoe_2025",
+     "lcoe2025"
+    ],
+    [
+     "min",
+     "capex_min",
+     "capall"
+    ],
+    [
+     "pct",
+     "capex_change_10y",
+     "capex_2025",
+     "capex_2015"
+    ],
+    [
+     "pct",
+     "capex_change_from_2022",
+     "capex_2025",
+     "capex_2022"
+    ],
+    [
+     "pct",
+     "lcoe_change_10y",
+     "lcoe_2025",
+     "lcoe_2015"
+    ]
+   ],
+   "tables": [
+    "lbnl_wind_costs"
+   ],
+   "careful": "Berkeley Lab, Land-Based Wind Energy Technology Data (2026 edition): the capacity-weighted average installed cost of US wind projects (USD/kW) and their levelized cost (USD/MWh), by year of commercial operation, in 2025 dollars; 2025 against 2015. A sample of projects, not all of them.",
+   "note": ""
+  },
+  {
+   "id": "q431",
+   "question": "How long does a new power plant wait from asking to connect to the grid to switching on, and is the wait getting longer?",
+   "status": "answered",
+   "sentence": "Longer every few years: the plants that switched on in 2025 had waited a median 65 months (5.4 years) from asking to connect, against 38 months in 2015 and 22 in 2008. Over five years the median rose from 36 months (2011 to 2015) to 57 (2021 to 2025).",
+   "figures": {
+    "median_months_2000": 8.25,
+    "projects_2000": 12.0,
+    "median_months_2001": 15.0,
+    "projects_2001": 25.0,
+    "median_months_2002": 27.1,
+    "projects_2002": 38.0,
+    "median_months_2003": 24.0,
+    "projects_2003": 51.0,
+    "median_months_2004": 28.3,
+    "projects_2004": 49.0,
+    "median_months_2005": 17.65,
+    "projects_2005": 64.0,
+    "median_months_2006": 22.5,
+    "projects_2006": 77.0,
+    "median_months_2007": 24.85,
+    "projects_2007": 98.0,
+    "median_months_2008": 21.5,
+    "projects_2008": 117.0,
+    "median_months_2009": 30.75,
+    "projects_2009": 96.0,
+    "median_months_2010": 33.4,
+    "projects_2010": 107.0,
+    "median_months_2011": 34.5,
+    "projects_2011": 121.0,
+    "median_months_2012": 31.25,
+    "projects_2012": 138.0,
+    "median_months_2013": 32.8,
+    "projects_2013": 99.0,
+    "median_months_2014": 47.1,
+    "projects_2014": 105.0,
+    "median_months_2015": 37.85,
+    "projects_2015": 158.0,
+    "median_months_2016": 42.0,
+    "projects_2016": 171.0,
+    "median_months_2017": 39.45,
+    "projects_2017": 132.0,
+    "median_months_2018": 42.95,
+    "projects_2018": 142.0,
+    "median_months_2019": 46.3,
+    "projects_2019": 145.0,
+    "median_months_2020": 44.85,
+    "projects_2020": 188.0,
+    "median_months_2021": 50.0,
+    "projects_2021": 183.0,
+    "median_months_2022": 57.95,
+    "projects_2022": 156.0,
+    "median_months_2023": 56.2,
+    "projects_2023": 205.0,
+    "median_months_2024": 61.4,
+    "projects_2024": 257.0,
+    "median_months_2025": 65.3,
+    "projects_2025": 163.0,
+    "median_5y_2025": 56.8,
+    "median_5y_2015": 36.3,
+    "median_max": 65.3,
+    "median_max_year": "2025",
+    "years_2025": 5.441666666666666,
+    "years_2008": 1.7916666666666665,
+    "years_2015": 3.154166666666667
+   },
+   "spec": [
+    [
+     "val",
+     "median_months_2000",
+     "median_months2000"
+    ],
+    [
+     "val",
+     "projects_2000",
+     "projects2000"
+    ],
+    [
+     "val",
+     "median_months_2001",
+     "median_months2001"
+    ],
+    [
+     "val",
+     "projects_2001",
+     "projects2001"
+    ],
+    [
+     "val",
+     "median_months_2002",
+     "median_months2002"
+    ],
+    [
+     "val",
+     "projects_2002",
+     "projects2002"
+    ],
+    [
+     "val",
+     "median_months_2003",
+     "median_months2003"
+    ],
+    [
+     "val",
+     "projects_2003",
+     "projects2003"
+    ],
+    [
+     "val",
+     "median_months_2004",
+     "median_months2004"
+    ],
+    [
+     "val",
+     "projects_2004",
+     "projects2004"
+    ],
+    [
+     "val",
+     "median_months_2005",
+     "median_months2005"
+    ],
+    [
+     "val",
+     "projects_2005",
+     "projects2005"
+    ],
+    [
+     "val",
+     "median_months_2006",
+     "median_months2006"
+    ],
+    [
+     "val",
+     "projects_2006",
+     "projects2006"
+    ],
+    [
+     "val",
+     "median_months_2007",
+     "median_months2007"
+    ],
+    [
+     "val",
+     "projects_2007",
+     "projects2007"
+    ],
+    [
+     "val",
+     "median_months_2008",
+     "median_months2008"
+    ],
+    [
+     "val",
+     "projects_2008",
+     "projects2008"
+    ],
+    [
+     "val",
+     "median_months_2009",
+     "median_months2009"
+    ],
+    [
+     "val",
+     "projects_2009",
+     "projects2009"
+    ],
+    [
+     "val",
+     "median_months_2010",
+     "median_months2010"
+    ],
+    [
+     "val",
+     "projects_2010",
+     "projects2010"
+    ],
+    [
+     "val",
+     "median_months_2011",
+     "median_months2011"
+    ],
+    [
+     "val",
+     "projects_2011",
+     "projects2011"
+    ],
+    [
+     "val",
+     "median_months_2012",
+     "median_months2012"
+    ],
+    [
+     "val",
+     "projects_2012",
+     "projects2012"
+    ],
+    [
+     "val",
+     "median_months_2013",
+     "median_months2013"
+    ],
+    [
+     "val",
+     "projects_2013",
+     "projects2013"
+    ],
+    [
+     "val",
+     "median_months_2014",
+     "median_months2014"
+    ],
+    [
+     "val",
+     "projects_2014",
+     "projects2014"
+    ],
+    [
+     "val",
+     "median_months_2015",
+     "median_months2015"
+    ],
+    [
+     "val",
+     "projects_2015",
+     "projects2015"
+    ],
+    [
+     "val",
+     "median_months_2016",
+     "median_months2016"
+    ],
+    [
+     "val",
+     "projects_2016",
+     "projects2016"
+    ],
+    [
+     "val",
+     "median_months_2017",
+     "median_months2017"
+    ],
+    [
+     "val",
+     "projects_2017",
+     "projects2017"
+    ],
+    [
+     "val",
+     "median_months_2018",
+     "median_months2018"
+    ],
+    [
+     "val",
+     "projects_2018",
+     "projects2018"
+    ],
+    [
+     "val",
+     "median_months_2019",
+     "median_months2019"
+    ],
+    [
+     "val",
+     "projects_2019",
+     "projects2019"
+    ],
+    [
+     "val",
+     "median_months_2020",
+     "median_months2020"
+    ],
+    [
+     "val",
+     "projects_2020",
+     "projects2020"
+    ],
+    [
+     "val",
+     "median_months_2021",
+     "median_months2021"
+    ],
+    [
+     "val",
+     "projects_2021",
+     "projects2021"
+    ],
+    [
+     "val",
+     "median_months_2022",
+     "median_months2022"
+    ],
+    [
+     "val",
+     "projects_2022",
+     "projects2022"
+    ],
+    [
+     "val",
+     "median_months_2023",
+     "median_months2023"
+    ],
+    [
+     "val",
+     "projects_2023",
+     "projects2023"
+    ],
+    [
+     "val",
+     "median_months_2024",
+     "median_months2024"
+    ],
+    [
+     "val",
+     "projects_2024",
+     "projects2024"
+    ],
+    [
+     "val",
+     "median_months_2025",
+     "median_months2025"
+    ],
+    [
+     "val",
+     "projects_2025",
+     "projects2025"
+    ],
+    [
+     "val",
+     "median_5y_2025",
+     "median_months_5y2025"
+    ],
+    [
+     "val",
+     "median_5y_2015",
+     "median_months_5y2015"
+    ],
+    [
+     "max",
+     "median_max",
+     "medall"
+    ],
+    [
+     "argmax",
+     "median_max_year",
+     "medall"
+    ],
+    [
+     "scale",
+     "years_2025",
+     "median_months_2025",
+     0.08333333333333333
+    ],
+    [
+     "scale",
+     "years_2008",
+     "median_months_2008",
+     0.08333333333333333
+    ],
+    [
+     "scale",
+     "years_2015",
+     "median_months_2015",
+     0.08333333333333333
+    ]
+   ],
+   "tables": [
+    "interconnection_durations_summary"
+   ],
+   "careful": "The ERW's summary of Berkeley Lab's Queued Up data: the median months from an interconnection request to commercial operation, US, by the year the project began operating (1999 to 2025), and the five-year rolling median. Only projects that finished are counted: those still waiting, or withdrawn, are not.",
+   "note": ""
+  },
+  {
+   "id": "q432",
+   "question": "Where does America's liquefied natural gas go: how much to Europe, and how much to Asia?",
+   "status": "answered",
+   "sentence": "Mostly to Europe: in 2025, 68% of the LNG America shipped went to European countries and 18% to Asia and the Middle East; from January to July 2026, 56% and 28%. The largest single buyer in 2025 was the Netherlands (12%).",
+   "figures": {
+    "mmcf_eu_2025": 3767490.0,
+    "mmcf_asia_2025": 964581.0,
+    "mmcf_other_2025": 776740.0,
+    "mmcf_all_2025": 5508811.0,
+    "share_eu_2025": 68.39025699012001,
+    "share_asia_2025": 17.509785686965845,
+    "mmcf_total_series_2025": 5508820.0,
+    "mmcf_eu_2025_jul": 2084940.0,
+    "mmcf_asia_2025_jul": 543662.0,
+    "mmcf_other_2025_jul": 379546.0,
+    "mmcf_all_2025_jul": 3008148.0,
+    "share_eu_2025_jul": 69.3097547062179,
+    "share_asia_2025_jul": 18.072980451759687,
+    "mmcf_total_series_2025_jul": 3008156.0,
+    "mmcf_eu_2026_jul": 2062934.0,
+    "mmcf_asia_2026_jul": 1027666.0,
+    "mmcf_other_2026_jul": 592320.0,
+    "mmcf_all_2026_jul": 3682920.0,
+    "share_eu_2026_jul": 56.01354360127291,
+    "share_asia_2026_jul": 27.903565648995905,
+    "mmcf_total_series_2026_jul": 3686398.0,
+    "mmcf_top_country_2025": 645839.0,
+    "top_country_2025": "Netherlands",
+    "share_top_country_2025": 11.72374583190456
+   },
+   "spec": [
+    [
+     "sum",
+     "mmcf_eu_2025",
+     "eu2025"
+    ],
+    [
+     "sum",
+     "mmcf_asia_2025",
+     "asia2025"
+    ],
+    [
+     "sum",
+     "mmcf_other_2025",
+     "other2025"
+    ],
+    [
+     "sum",
+     "mmcf_all_2025",
+     "all2025"
+    ],
+    [
+     "share",
+     "share_eu_2025",
+     "mmcf_eu_2025",
+     "mmcf_all_2025"
+    ],
+    [
+     "share",
+     "share_asia_2025",
+     "mmcf_asia_2025",
+     "mmcf_all_2025"
+    ],
+    [
+     "sum",
+     "mmcf_total_series_2025",
+     "tot2025"
+    ],
+    [
+     "sum",
+     "mmcf_eu_2025_jul",
+     "eu2025_jul"
+    ],
+    [
+     "sum",
+     "mmcf_asia_2025_jul",
+     "asia2025_jul"
+    ],
+    [
+     "sum",
+     "mmcf_other_2025_jul",
+     "other2025_jul"
+    ],
+    [
+     "sum",
+     "mmcf_all_2025_jul",
+     "all2025_jul"
+    ],
+    [
+     "share",
+     "share_eu_2025_jul",
+     "mmcf_eu_2025_jul",
+     "mmcf_all_2025_jul"
+    ],
+    [
+     "share",
+     "share_asia_2025_jul",
+     "mmcf_asia_2025_jul",
+     "mmcf_all_2025_jul"
+    ],
+    [
+     "sum",
+     "mmcf_total_series_2025_jul",
+     "tot2025_jul"
+    ],
+    [
+     "sum",
+     "mmcf_eu_2026_jul",
+     "eu2026_jul"
+    ],
+    [
+     "sum",
+     "mmcf_asia_2026_jul",
+     "asia2026_jul"
+    ],
+    [
+     "sum",
+     "mmcf_other_2026_jul",
+     "other2026_jul"
+    ],
+    [
+     "sum",
+     "mmcf_all_2026_jul",
+     "all2026_jul"
+    ],
+    [
+     "share",
+     "share_eu_2026_jul",
+     "mmcf_eu_2026_jul",
+     "mmcf_all_2026_jul"
+    ],
+    [
+     "share",
+     "share_asia_2026_jul",
+     "mmcf_asia_2026_jul",
+     "mmcf_all_2026_jul"
+    ],
+    [
+     "sum",
+     "mmcf_total_series_2026_jul",
+     "tot2026_jul"
+    ],
+    [
+     "sum",
+     "mmcf_top_country_2025",
+     "topc"
+    ]
+   ],
+   "tables": [
+    "eia_gas_trade_country_monthly"
+   ],
+   "careful": "EIA, US LNG exports by vessel by country of destination (MMcf), 2025 and January to July of 2025 and 2026 (the newest month held); re-exports of foreign LNG and trucks are not counted. Europe here is the European countries named, Turkiye and the UK among them; Asia includes the Middle East. A cargo's first destination, not where the gas is burned.",
+   "note": ""
+  },
+  {
+   "id": "q433",
+   "question": "How much of Europe's imported gas came from Russia in the newest year held, against 2021?",
+   "status": "answered",
+   "sentence": "Not answered for 2021 or since: the table ends with 2020. In 2020, 17 of the 32 European countries reported depended on Russia for half or more of their gas imports; Germany 69%, Poland 70%, Italy 44%, France 19%.",
+   "figures": {
+    "areas_2015": 28,
+    "areas_ge50_2015": 17,
+    "areas_2020": 32,
+    "areas_ge50_2020": 17,
+    "ru_DE_2020": 68.66,
+    "ru_IT_2020": 43.72,
+    "ru_FR_2020": 19.04,
+    "ru_PL_2020": 69.56,
+    "ru_NL_2020": 33.18
+   },
+   "spec": [
+    [
+     "count",
+     "areas_2015",
+     "a2015"
+    ],
+    [
+     "count",
+     "areas_ge50_2015",
+     "ge2015"
+    ],
+    [
+     "count",
+     "areas_2020",
+     "a2020"
+    ],
+    [
+     "count",
+     "areas_ge50_2020",
+     "ge2020"
+    ],
+    [
+     "val",
+     "ru_DE_2020",
+     "ruDE"
+    ],
+    [
+     "val",
+     "ru_IT_2020",
+     "ruIT"
+    ],
+    [
+     "val",
+     "ru_FR_2020",
+     "ruFR"
+    ],
+    [
+     "val",
+     "ru_PL_2020",
+     "ruPL"
+    ],
+    [
+     "val",
+     "ru_NL_2020",
+     "ruNL"
+    ]
+   ],
+   "tables": [
+    "eurostat_gas_import_origin_annual"
+   ],
+   "careful": "Eurostat nrg_ind_idogas, natural gas import dependency by country of origin (percent), Russia, each country reported, 2015 and 2020. Refused in part: Eurostat's table ends with 2020 (its last update was 29 September 2022), so 2021 and every year since the war are not held; nor is a figure for Europe as a whole.",
+   "note": ""
+  },
+  {
+   "id": "q434",
+   "question": "How much oil is held in the tanks at Cushing, Oklahoma, going into this winter, against the years before?",
+   "status": "answered",
+   "sentence": "Low: at the end of July 2026, the newest month held, Cushing held 21.3 million barrels, against 22.3 million a year before; of the 23 Julys held, 5 ended lower. The most at a July's end was 64.6 million.",
+   "figures": {
+    "kbbl_jul_2026": 21337.0,
+    "kbbl_jul_2025": 22287.0,
+    "julys": 23,
+    "kbbl_jul_max": 64625.0,
+    "kbbl_jul_min": 14853.0,
+    "jul_max_month": "2016-07",
+    "jul_min_month": "2004-07",
+    "rank_low_2026": 6
+   },
+   "spec": [
+    [
+     "val",
+     "kbbl_jul_2026",
+     "j2026"
+    ],
+    [
+     "val",
+     "kbbl_jul_2025",
+     "j2025"
+    ],
+    [
+     "count",
+     "julys",
+     "jul"
+    ],
+    [
+     "max",
+     "kbbl_jul_max",
+     "jul"
+    ],
+    [
+     "min",
+     "kbbl_jul_min",
+     "jul"
+    ],
+    [
+     "argmax",
+     "jul_max_month",
+     "jul"
+    ],
+    [
+     "argmin",
+     "jul_min_month",
+     "jul"
+    ]
+   ],
+   "tables": [
+    "eia_crude_tank_farm_stocks_monthly"
+   ],
+   "careful": "EIA, Cushing, Oklahoma, ending stocks of crude oil (thousand barrels) at the end of July, each year held (2004 to 2026); July 2026 is the newest month held, so 'going into this winter' is answered with the end of July.",
+   "note": ""
+  },
+  {
+   "id": "q435",
+   "question": "Are the money managers betting on the price of oil to rise or to fall, and how does that compare with a year ago?",
+   "status": "answered",
+   "sentence": "Barely either way in WTI: on 1 December 2026 money managers held a net +11,962 contracts in NYMEX WTI (143,915 long, 131,953 short), against -34,768 a year before; 14 of the 622 weeks held since 2015 were lower. In Brent last day, net +3,475.",
+   "figures": {
+    "wti_net_newest": 11962.0,
+    "wti_net_year_before": -34768.0,
+    "wti_long_newest": 143915.0,
+    "wti_short_newest": 131953.0,
+    "wti_weeks": 622,
+    "wti_net_max": 483829.0,
+    "wti_net_min": -38154.0,
+    "brent_net_newest": 3475.0,
+    "brent_net_year_before": 15434.0,
+    "brent_long_newest": 3858.0,
+    "brent_short_newest": 383.0,
+    "brent_weeks": 622,
+    "brent_net_max": 28410.0,
+    "brent_net_min": -32415.0,
+    "wti_rank_low": 15,
+    "brent_rank_low": 393
+   },
+   "spec": [
+    [
+     "val",
+     "wti_net_newest",
+     "wtin"
+    ],
+    [
+     "val",
+     "wti_net_year_before",
+     "wtiy"
+    ],
+    [
+     "val",
+     "wti_long_newest",
+     "wtilong"
+    ],
+    [
+     "val",
+     "wti_short_newest",
+     "wtishort"
+    ],
+    [
+     "count",
+     "wti_weeks",
+     "wtiall"
+    ],
+    [
+     "max",
+     "wti_net_max",
+     "wtiall"
+    ],
+    [
+     "min",
+     "wti_net_min",
+     "wtiall"
+    ],
+    [
+     "val",
+     "brent_net_newest",
+     "brentn"
+    ],
+    [
+     "val",
+     "brent_net_year_before",
+     "brenty"
+    ],
+    [
+     "val",
+     "brent_long_newest",
+     "brentlong"
+    ],
+    [
+     "val",
+     "brent_short_newest",
+     "brentshort"
+    ],
+    [
+     "count",
+     "brent_weeks",
+     "brentall"
+    ],
+    [
+     "max",
+     "brent_net_max",
+     "brentall"
+    ],
+    [
+     "min",
+     "brent_net_min",
+     "brentall"
+    ]
+   ],
+   "tables": [
+    "cftc_cot_positions"
+   ],
+   "careful": "CFTC Commitments of Traders, disaggregated, futures only: managed money's long, short and net (long less short) contracts in NYMEX WTI and Brent last day, the report of 2026-12-01 against the report 52 weeks before, and every week held from 2015. Positions, not a forecast; the CFTC does not say why.",
+   "note": ""
+  },
+  {
+   "id": "q436",
+   "question": "Do the grid operators guess the next day's demand worse on holidays than on ordinary days?",
+   "status": "answered",
+   "sentence": "Yes, somewhat: on the four big holidays the regions' next-day forecasts missed demand by 3.7% on average, against 3.2% on other days (+17%); on Christmas Day 3.9%, on Thanksgiving 3.8%.",
+   "figures": {
+    "ape_holiday": 3.724146341463415,
+    "n_holiday": 410,
+    "ape_other": 3.1773946391086714,
+    "n_other": 37158,
+    "ape_newyear": 3.5832553191489365,
+    "n_newyear": 94,
+    "ape_july4": 3.646388888888889,
+    "n_july4": 108,
+    "ape_thanksgiving": 3.7686454545454544,
+    "n_thanksgiving": 110,
+    "ape_christmas": 3.895030612244898,
+    "n_christmas": 98,
+    "holiday_worse_pct": 17.20754783258902,
+    "christmas_worse_pct": 22.58567331559227
+   },
+   "spec": [
+    [
+     "mean",
+     "ape_holiday",
+     "holiday"
+    ],
+    [
+     "count",
+     "n_holiday",
+     "holiday"
+    ],
+    [
+     "mean",
+     "ape_other",
+     "other"
+    ],
+    [
+     "count",
+     "n_other",
+     "other"
+    ],
+    [
+     "mean",
+     "ape_newyear",
+     "newyear"
+    ],
+    [
+     "count",
+     "n_newyear",
+     "newyear"
+    ],
+    [
+     "mean",
+     "ape_july4",
+     "july4"
+    ],
+    [
+     "count",
+     "n_july4",
+     "july4"
+    ],
+    [
+     "mean",
+     "ape_thanksgiving",
+     "thanksgiving"
+    ],
+    [
+     "count",
+     "n_thanksgiving",
+     "thanksgiving"
+    ],
+    [
+     "mean",
+     "ape_christmas",
+     "christmas"
+    ],
+    [
+     "count",
+     "n_christmas",
+     "christmas"
+    ],
+    [
+     "pct",
+     "holiday_worse_pct",
+     "ape_holiday",
+     "ape_other"
+    ],
+    [
+     "pct",
+     "christmas_worse_pct",
+     "ape_christmas",
+     "ape_other"
+    ]
+   ],
+   "tables": [
+    "eia930_forecast_error_daily"
+   ],
+   "careful": "The ERW's forecast-error table from EIA-930: each of the 13 US regions' day-ahead demand forecast against the demand that came, the mean absolute miss over the day's hours as a percent; New Year's Day, the Fourth of July, Thanksgiving and Christmas Day (July 2018 to 14 December 2026) against every other day. Each region-day counts once.",
+   "note": ""
+  },
+  {
+   "id": "q437",
+   "question": "What is a California low-carbon fuel credit worth now, against its highest?",
+   "status": "answered",
+   "sentence": "Well under half its highest: in the week of 9 November 2026 a credit traded at $87 on average, against $211 in the week of 10 February 2020, the most of every week held from 2019; 2025 averaged $59.",
+   "figures": {
+    "usd_newest": 87.27,
+    "usd_max": 211.02,
+    "usd_max_week": "2020-02-10",
+    "weeks": 410,
+    "usd_2025_mean": 59.25826923076923,
+    "below_max_pct": -58.64373045208986
+   },
+   "spec": [
+    [
+     "val",
+     "usd_newest",
+     "new"
+    ],
+    [
+     "max",
+     "usd_max",
+     "all"
+    ],
+    [
+     "argmax",
+     "usd_max_week",
+     "all"
+    ],
+    [
+     "count",
+     "weeks",
+     "all"
+    ],
+    [
+     "mean",
+     "usd_2025_mean",
+     "y2025"
+    ],
+    [
+     "pct",
+     "below_max_pct",
+     "usd_newest",
+     "usd_max"
+    ]
+   ],
+   "tables": [
+    "carb_lcfs_credit_prices"
+   ],
+   "careful": "California Air Resources Board, LCFS credit price, the volume-weighted average of each week's credit transfers (USD a credit, one credit a ton of CO2), weekly from 2019 to 2026-11-09. What a credit adds to a gallon is not in the table.",
+   "note": ""
+  },
+  {
+   "id": "q438",
+   "question": "How many times did California ask people to cut their power use this year, and how much did they cut?",
+   "status": "answered",
+   "sentence": "None this year: the last Flex Alert held was on 24 July 2024. California called 11 alert days in 2020 and 11 in 2022; the ERW's scorecard finds no clear cut, its estimate for 2022's alert hours -37.5 GWh (positive would be a cut), and it turns on the model chosen.",
+   "figures": {
+    "alert_days_2018": 2,
+    "year_reduction_mwh_2018": -14447.981755,
+    "year_reduction_pct_2018": -4.214832,
+    "alert_days_2019": 2,
+    "year_reduction_mwh_2019": -12697.841498,
+    "year_reduction_pct_2019": -2.872008,
+    "alert_days_2020": 11,
+    "year_reduction_mwh_2020": 7299.545707,
+    "year_reduction_pct_2020": 0.243547,
+    "alert_days_2021": 8,
+    "year_reduction_mwh_2021": -1898.545815,
+    "year_reduction_pct_2021": -0.130941,
+    "alert_days_2022": 11,
+    "year_reduction_mwh_2022": -37495.281257,
+    "year_reduction_pct_2022": -1.459566,
+    "alert_days_2023": 3,
+    "year_reduction_mwh_2023": -26516.299023,
+    "year_reduction_pct_2023": -5.69143,
+    "alert_days_2024": 1,
+    "year_reduction_mwh_2024": -16893.324968,
+    "year_reduction_pct_2024": -6.054528
+   },
+   "spec": [
+    [
+     "count",
+     "alert_days_2018",
+     "d2018"
+    ],
+    [
+     "val",
+     "year_reduction_mwh_2018",
+     "year_reduction_mwh2018"
+    ],
+    [
+     "val",
+     "year_reduction_pct_2018",
+     "year_reduction_pct2018"
+    ],
+    [
+     "count",
+     "alert_days_2019",
+     "d2019"
+    ],
+    [
+     "val",
+     "year_reduction_mwh_2019",
+     "year_reduction_mwh2019"
+    ],
+    [
+     "val",
+     "year_reduction_pct_2019",
+     "year_reduction_pct2019"
+    ],
+    [
+     "count",
+     "alert_days_2020",
+     "d2020"
+    ],
+    [
+     "val",
+     "year_reduction_mwh_2020",
+     "year_reduction_mwh2020"
+    ],
+    [
+     "val",
+     "year_reduction_pct_2020",
+     "year_reduction_pct2020"
+    ],
+    [
+     "count",
+     "alert_days_2021",
+     "d2021"
+    ],
+    [
+     "val",
+     "year_reduction_mwh_2021",
+     "year_reduction_mwh2021"
+    ],
+    [
+     "val",
+     "year_reduction_pct_2021",
+     "year_reduction_pct2021"
+    ],
+    [
+     "count",
+     "alert_days_2022",
+     "d2022"
+    ],
+    [
+     "val",
+     "year_reduction_mwh_2022",
+     "year_reduction_mwh2022"
+    ],
+    [
+     "val",
+     "year_reduction_pct_2022",
+     "year_reduction_pct2022"
+    ],
+    [
+     "count",
+     "alert_days_2023",
+     "d2023"
+    ],
+    [
+     "val",
+     "year_reduction_mwh_2023",
+     "year_reduction_mwh2023"
+    ],
+    [
+     "val",
+     "year_reduction_pct_2023",
+     "year_reduction_pct2023"
+    ],
+    [
+     "count",
+     "alert_days_2024",
+     "d2024"
+    ],
+    [
+     "val",
+     "year_reduction_mwh_2024",
+     "year_reduction_mwh2024"
+    ],
+    [
+     "val",
+     "year_reduction_pct_2024",
+     "year_reduction_pct2024"
+    ]
+   ],
+   "tables": [
+    "flex_alert_effects"
+   ],
+   "careful": "The ERW's Flex Alert scorecard (derived from CAISO's grid emergencies list and EIA-930 demand, with a weather model): alert days a year, 2018 to 2024, and the estimated reduction over each year's alert hours (predicted less actual demand; positive is a cut). Refused in part: no Flex Alert is listed after 24 July 2024 to the table's window end, so 'this year' has none; and the scorecard's own method finds the estimate turns on the model chosen.",
+   "note": ""
+  },
+  {
+   "id": "q439",
+   "question": "How many emergency notices did the Texas grid post this year, against the year of the 2021 winter storm?",
+   "status": "answered",
+   "sentence": "No conservation appeal in 2025 or 2026 so far, against 9 in 2021, 5 in 2022 and 8 in 2023. Counting every grid notice the table marks, 2026 has 10 to 15 October and 2021 had 11; 2026's include the control room's messages, held only since May.",
+   "figures": {
+    "counted_2019": 3,
+    "appeals_2019": 3,
+    "counted_2021": 11,
+    "appeals_2021": 9,
+    "counted_2022": 15,
+    "appeals_2022": 5,
+    "counted_2023": 33,
+    "appeals_2023": 8,
+    "counted_2024": 6,
+    "appeals_2024": 2,
+    "counted_2025": 12,
+    "counted_2026": 10,
+    "counted_2020": 0,
+    "appeals_2020": 0,
+    "appeals_2025": 0,
+    "appeals_2026": 0
+   },
+   "spec": [
+    [
+     "count",
+     "counted_2019",
+     "c2019"
+    ],
+    [
+     "count",
+     "appeals_2019",
+     "a2019"
+    ],
+    [
+     "count",
+     "counted_2021",
+     "c2021"
+    ],
+    [
+     "count",
+     "appeals_2021",
+     "a2021"
+    ],
+    [
+     "count",
+     "counted_2022",
+     "c2022"
+    ],
+    [
+     "count",
+     "appeals_2022",
+     "a2022"
+    ],
+    [
+     "count",
+     "counted_2023",
+     "c2023"
+    ],
+    [
+     "count",
+     "appeals_2023",
+     "a2023"
+    ],
+    [
+     "count",
+     "counted_2024",
+     "c2024"
+    ],
+    [
+     "count",
+     "appeals_2024",
+     "a2024"
+    ],
+    [
+     "count",
+     "counted_2025",
+     "c2025"
+    ],
+    [
+     "count",
+     "counted_2026",
+     "c2026"
+    ]
+   ],
+   "tables": [
+    "ercot_grid_notices"
+   ],
+   "careful": "The ERW's table of ERCOT's grid notices (from ERCOT's news releases, and since May 2026 also the control room's operations messages): the notices the table marks as counting (grid conditions, not updates or statements), and the conservation appeals, each year 2019 to 2026 (to 15 October 2026). The control room's messages, held for 2026 only, add to 2026's count; the years are not fully alike.",
+   "note": ""
+  },
+  {
+   "id": "q440",
+   "question": "How much more electricity does the government's outlook expect the country to use in 2050 than now?",
+   "status": "answered",
+   "sentence": "Not double: in EIA's 2026 outlook, the country's electricity use in 2050 is 27% to 51% above 2025's 4.3 trillion kWh, across its 11 cases (the most in 'High Electricity Demand', the least in 'Alternative Transportation'). EIA names no reference case.",
+   "figures": {
+    "mwh_2025_altelec": 4298274414.0,
+    "mwh_2050_altelec": 6031317383.0,
+    "change_altelec": 40.31950504033128,
+    "mwh_2025_alttrnp": 4298184082.0,
+    "mwh_2050_alttrnp": 5439089355.0,
+    "change_alttrnp": 26.543890425212368,
+    "mwh_2025_cb2026": 4298273438.0,
+    "mwh_2050_cb2026": 5995214844.0,
+    "change_cb2026": 39.47960571790872,
+    "mwh_2025_electrnp": 4298182617.0,
+    "mwh_2050_electrnp": 5477446777.0,
+    "change_electrnp": 27.436343801117747,
+    "mwh_2025_highZTC": 4298280762.0,
+    "mwh_2050_highZTC": 5990945312.0,
+    "change_highZTC": 39.38003689671494,
+    "mwh_2025_higheldmd": 4298276855.0,
+    "mwh_2050_higheldmd": 6469613770.0,
+    "change_higheldmd": 50.51645085341996,
+    "mwh_2025_highogs": 4298273438.0,
+    "mwh_2050_highogs": 6104432617.0,
+    "change_highogs": 42.02057419223686,
+    "mwh_2025_hm2026": 4299468750.0,
+    "mwh_2050_hm2026": 6343937988.0,
+    "change_hm2026": 47.55167107564162,
+    "mwh_2025_lm2026": 4296988281.0,
+    "mwh_2050_lm2026": 5677584473.0,
+    "change_lm2026": 32.12939160445431,
+    "mwh_2025_lowZTC": 4298280762.0,
+    "mwh_2050_lowZTC": 6024969727.0,
+    "change_lowZTC": 40.171618854338575,
+    "mwh_2025_lowogs": 4298274414.0,
+    "mwh_2050_lowogs": 5794699219.0,
+    "change_lowogs": 34.81454790615424,
+    "change_max": 50.51645085341996,
+    "change_min": 26.543890425212368,
+    "case_max": "High Electricity Demand",
+    "case_min": "Alternative Transportation"
+   },
+   "spec": [
+    [
+     "val",
+     "mwh_2025_altelec",
+     "altelec2025"
+    ],
+    [
+     "val",
+     "mwh_2050_altelec",
+     "altelec2050"
+    ],
+    [
+     "pct",
+     "change_altelec",
+     "mwh_2050_altelec",
+     "mwh_2025_altelec"
+    ],
+    [
+     "val",
+     "mwh_2025_alttrnp",
+     "alttrnp2025"
+    ],
+    [
+     "val",
+     "mwh_2050_alttrnp",
+     "alttrnp2050"
+    ],
+    [
+     "pct",
+     "change_alttrnp",
+     "mwh_2050_alttrnp",
+     "mwh_2025_alttrnp"
+    ],
+    [
+     "val",
+     "mwh_2025_cb2026",
+     "cb20262025"
+    ],
+    [
+     "val",
+     "mwh_2050_cb2026",
+     "cb20262050"
+    ],
+    [
+     "pct",
+     "change_cb2026",
+     "mwh_2050_cb2026",
+     "mwh_2025_cb2026"
+    ],
+    [
+     "val",
+     "mwh_2025_electrnp",
+     "electrnp2025"
+    ],
+    [
+     "val",
+     "mwh_2050_electrnp",
+     "electrnp2050"
+    ],
+    [
+     "pct",
+     "change_electrnp",
+     "mwh_2050_electrnp",
+     "mwh_2025_electrnp"
+    ],
+    [
+     "val",
+     "mwh_2025_highZTC",
+     "highZTC2025"
+    ],
+    [
+     "val",
+     "mwh_2050_highZTC",
+     "highZTC2050"
+    ],
+    [
+     "pct",
+     "change_highZTC",
+     "mwh_2050_highZTC",
+     "mwh_2025_highZTC"
+    ],
+    [
+     "val",
+     "mwh_2025_higheldmd",
+     "higheldmd2025"
+    ],
+    [
+     "val",
+     "mwh_2050_higheldmd",
+     "higheldmd2050"
+    ],
+    [
+     "pct",
+     "change_higheldmd",
+     "mwh_2050_higheldmd",
+     "mwh_2025_higheldmd"
+    ],
+    [
+     "val",
+     "mwh_2025_highogs",
+     "highogs2025"
+    ],
+    [
+     "val",
+     "mwh_2050_highogs",
+     "highogs2050"
+    ],
+    [
+     "pct",
+     "change_highogs",
+     "mwh_2050_highogs",
+     "mwh_2025_highogs"
+    ],
+    [
+     "val",
+     "mwh_2025_hm2026",
+     "hm20262025"
+    ],
+    [
+     "val",
+     "mwh_2050_hm2026",
+     "hm20262050"
+    ],
+    [
+     "pct",
+     "change_hm2026",
+     "mwh_2050_hm2026",
+     "mwh_2025_hm2026"
+    ],
+    [
+     "val",
+     "mwh_2025_lm2026",
+     "lm20262025"
+    ],
+    [
+     "val",
+     "mwh_2050_lm2026",
+     "lm20262050"
+    ],
+    [
+     "pct",
+     "change_lm2026",
+     "mwh_2050_lm2026",
+     "mwh_2025_lm2026"
+    ],
+    [
+     "val",
+     "mwh_2025_lowZTC",
+     "lowZTC2025"
+    ],
+    [
+     "val",
+     "mwh_2050_lowZTC",
+     "lowZTC2050"
+    ],
+    [
+     "pct",
+     "change_lowZTC",
+     "mwh_2050_lowZTC",
+     "mwh_2025_lowZTC"
+    ],
+    [
+     "val",
+     "mwh_2025_lowogs",
+     "lowogs2025"
+    ],
+    [
+     "val",
+     "mwh_2050_lowogs",
+     "lowogs2050"
+    ],
+    [
+     "pct",
+     "change_lowogs",
+     "mwh_2050_lowogs",
+     "mwh_2025_lowogs"
+    ]
+   ],
+   "tables": [
+    "eia_aeo_electricity"
+   ],
+   "careful": "EIA, Annual Energy Outlook 2026, table 8, total electricity use (billion kWh, held as MWh), 2050 against 2025, in each of its 11 cases. AEO2026 names no reference case, so no single figure is the government's expectation; these are projections, not data.",
+   "note": ""
+  }
+ ]
+}

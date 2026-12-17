@@ -1,0 +1,66 @@
+# Chain 920, q624: Which state's industry uses the most energy, and how much of it is natural gas?
+# Built by docs/state/c920/answers/build_ah.py, 2026-12-16T11:45:20Z
+# Careful: EIA's State Energy Data System, total energy consumed by the industrial sector (TEICB, trillion Btu, feedstocks included), 2024, the newest year; the nation's row is not a state. Natural gas consumed by industry is not in the table, only its cost: the share of each industrial energy dollar spent on natural gas (NGICV over TEICV, nominal dollars) is given instead, which is not a share of energy.
+# eia_seds_industrial_annual: Retrieved: 20261119T115233Z (UTC) by warehouse/connectors/eia_seds_industrial.py; 0 requests of 12
+# eia_seds_industrial_annual: Source: eia:seds_industrial U.S. Energy Information Administration, State Energy Data System (API v2, route seds), https://www.eia.gov/state/seds/
+# eia_seds_industrial_annual: File holds 30940 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_seds_industrial_annual,eia_seds_ind:TEICB:AK,consumption,2024-01-01T00:00:00Z,449.024,st24,US-AK
+eia_seds_industrial_annual,eia_seds_ind:TEICB:AL,consumption,2024-01-01T00:00:00Z,773.428,st24,US-AL
+eia_seds_industrial_annual,eia_seds_ind:TEICB:AR,consumption,2024-01-01T00:00:00Z,392.845,st24,US-AR
+eia_seds_industrial_annual,eia_seds_ind:TEICB:AZ,consumption,2024-01-01T00:00:00Z,208.196,st24,US-AZ
+eia_seds_industrial_annual,eia_seds_ind:TEICB:CA,consumption,2024-01-01T00:00:00Z,1412.933,st24,US-CA
+eia_seds_industrial_annual,eia_seds_ind:TEICB:CO,consumption,2024-01-01T00:00:00Z,349.553,st24,US-CO
+eia_seds_industrial_annual,eia_seds_ind:TEICB:CT,consumption,2024-01-01T00:00:00Z,67.006,st24,US-CT
+eia_seds_industrial_annual,eia_seds_ind:TEICB:DC,consumption,2024-01-01T00:00:00Z,4.659,st24,US-DC
+eia_seds_industrial_annual,eia_seds_ind:TEICB:DE,consumption,2024-01-01T00:00:00Z,69.165,st24,US-DE
+eia_seds_industrial_annual,eia_seds_ind:TEICB:FL,consumption,2024-01-01T00:00:00Z,440.631,st24,US-FL
+eia_seds_industrial_annual,eia_seds_ind:TEICB:GA,consumption,2024-01-01T00:00:00Z,722.66,st24,US-GA
+eia_seds_industrial_annual,eia_seds_ind:TEICB:HI,consumption,2024-01-01T00:00:00Z,46.239,st24,US-HI
+eia_seds_industrial_annual,eia_seds_ind:TEICB:IA,consumption,2024-01-01T00:00:00Z,802.678,st24,US-IA
+eia_seds_industrial_annual,eia_seds_ind:TEICB:ID,consumption,2024-01-01T00:00:00Z,139.812,st24,US-ID
+eia_seds_industrial_annual,eia_seds_ind:TEICB:IL,consumption,2024-01-01T00:00:00Z,1067.382,st24,US-IL
+eia_seds_industrial_annual,eia_seds_ind:TEICB:IN,consumption,2024-01-01T00:00:00Z,1177.424,st24,US-IN
+eia_seds_industrial_annual,eia_seds_ind:TEICB:KS,consumption,2024-01-01T00:00:00Z,349.716,st24,US-KS
+eia_seds_industrial_annual,eia_seds_ind:TEICB:KY,consumption,2024-01-01T00:00:00Z,580.341,st24,US-KY
+eia_seds_industrial_annual,eia_seds_ind:TEICB:LA,consumption,2024-01-01T00:00:00Z,2997.206,st24,US-LA
+eia_seds_industrial_annual,eia_seds_ind:TEICB:MA,consumption,2024-01-01T00:00:00Z,126.118,st24,US-MA
+eia_seds_industrial_annual,eia_seds_ind:TEICB:MD,consumption,2024-01-01T00:00:00Z,82.293,st24,US-MD
+eia_seds_industrial_annual,eia_seds_ind:TEICB:ME,consumption,2024-01-01T00:00:00Z,80.193,st24,US-ME
+eia_seds_industrial_annual,eia_seds_ind:TEICB:MI,consumption,2024-01-01T00:00:00Z,622.445,st24,US-MI
+eia_seds_industrial_annual,eia_seds_ind:TEICB:MN,consumption,2024-01-01T00:00:00Z,547.566,st24,US-MN
+eia_seds_industrial_annual,eia_seds_ind:TEICB:MO,consumption,2024-01-01T00:00:00Z,293.531,st24,US-MO
+eia_seds_industrial_annual,eia_seds_ind:TEICB:MS,consumption,2024-01-01T00:00:00Z,396.098,st24,US-MS
+eia_seds_industrial_annual,eia_seds_ind:TEICB:MT,consumption,2024-01-01T00:00:00Z,113.131,st24,US-MT
+eia_seds_industrial_annual,eia_seds_ind:TEICB:NC,consumption,2024-01-01T00:00:00Z,496.867,st24,US-NC
+eia_seds_industrial_annual,eia_seds_ind:TEICB:ND,consumption,2024-01-01T00:00:00Z,397.8,st24,US-ND
+eia_seds_industrial_annual,eia_seds_ind:TEICB:NE,consumption,2024-01-01T00:00:00Z,370.893,st24,US-NE
+eia_seds_industrial_annual,eia_seds_ind:TEICB:NH,consumption,2024-01-01T00:00:00Z,38.397,st24,US-NH
+eia_seds_industrial_annual,eia_seds_ind:TEICB:NJ,consumption,2024-01-01T00:00:00Z,228.183,st24,US-NJ
+eia_seds_industrial_annual,eia_seds_ind:TEICB:NM,consumption,2024-01-01T00:00:00Z,263.539,st24,US-NM
+eia_seds_industrial_annual,eia_seds_ind:TEICB:NV,consumption,2024-01-01T00:00:00Z,132.003,st24,US-NV
+eia_seds_industrial_annual,eia_seds_ind:TEICB:NY,consumption,2024-01-01T00:00:00Z,321.95,st24,US-NY
+eia_seds_industrial_annual,eia_seds_ind:TEICB:OH,consumption,2024-01-01T00:00:00Z,1126.974,st24,US-OH
+eia_seds_industrial_annual,eia_seds_ind:TEICB:OK,consumption,2024-01-01T00:00:00Z,615.601,st24,US-OK
+eia_seds_industrial_annual,eia_seds_ind:TEICB:OR,consumption,2024-01-01T00:00:00Z,218.008,st24,US-OR
+eia_seds_industrial_annual,eia_seds_ind:TEICB:PA,consumption,2024-01-01T00:00:00Z,1398.64,st24,US-PA
+eia_seds_industrial_annual,eia_seds_ind:TEICB:RI,consumption,2024-01-01T00:00:00Z,19.448,st24,US-RI
+eia_seds_industrial_annual,eia_seds_ind:TEICB:SC,consumption,2024-01-01T00:00:00Z,490.608,st24,US-SC
+eia_seds_industrial_annual,eia_seds_ind:TEICB:SD,consumption,2024-01-01T00:00:00Z,162.054,st24,US-SD
+eia_seds_industrial_annual,eia_seds_ind:TEICB:TN,consumption,2024-01-01T00:00:00Z,527.932,st24,US-TN
+eia_seds_industrial_annual,eia_seds_ind:TEICB:TX,consumption,2024-01-01T00:00:00Z,8113.456,st24,US-TX
+eia_seds_industrial_annual,eia_seds_ind:TEICB:US,consumption,2024-01-01T00:00:00Z,31356.63,us24,US
+eia_seds_industrial_annual,eia_seds_ind:TEICB:UT,consumption,2024-01-01T00:00:00Z,194.533,st24,US-UT
+eia_seds_industrial_annual,eia_seds_ind:TEICB:VA,consumption,2024-01-01T00:00:00Z,377.483,st24,US-VA
+eia_seds_industrial_annual,eia_seds_ind:TEICB:VT,consumption,2024-01-01T00:00:00Z,15.624,st24,US-VT
+eia_seds_industrial_annual,eia_seds_ind:TEICB:WA,consumption,2024-01-01T00:00:00Z,369.414,st24,US-WA
+eia_seds_industrial_annual,eia_seds_ind:TEICB:WI,consumption,2024-01-01T00:00:00Z,511.862,st24,US-WI
+eia_seds_industrial_annual,eia_seds_ind:TEICB:WV,consumption,2024-01-01T00:00:00Z,407.357,st24,US-WV
+eia_seds_industrial_annual,eia_seds_ind:TEICB:WY,consumption,2024-01-01T00:00:00Z,282.956,st24,US-WY
+eia_seds_industrial_annual,eia_seds_ind:TEICB:TX,consumption,2014-01-01T00:00:00Z,6254.663,t14,US-TX
+eia_seds_industrial_annual,eia_seds_ind:TEICB:TX,consumption,2024-01-01T00:00:00Z,8113.456,t24,US-TX
+eia_seds_industrial_annual,eia_seds_ind:TEICB:LA,consumption,2024-01-01T00:00:00Z,2997.206,s24,US-LA
+eia_seds_industrial_annual,eia_seds_ind:NGICV:TX,expenditures,2024-01-01T00:00:00Z,4062000000.0,tng,US-TX
+eia_seds_industrial_annual,eia_seds_ind:TEICV:TX,expenditures,2024-01-01T00:00:00Z,51475400000.0,tall,US-TX
+eia_seds_industrial_annual,eia_seds_ind:NGICV:US,expenditures,2024-01-01T00:00:00Z,39680300000.0,ung,US
+eia_seds_industrial_annual,eia_seds_ind:TEICV:US,expenditures,2024-01-01T00:00:00Z,230504400000.0,uall,US

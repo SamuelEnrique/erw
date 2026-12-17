@@ -1,0 +1,10 @@
+# Chain 920, q937: What share of the country's power does the government's 2026 outlook expect the sun to supply in 2030, against 2026?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
+# Careful: In part: the table gives renewable sources together, no solar; EIA's Annual Energy Outlook 2026, Counterfactual Baseline case (cb2026), renewable generation over total electricity generation.
+# eia_aeo_electricity: Retrieved: 20261021T183105Z (UTC) by warehouse/connectors/eia_aeo.py; 24 requests of 40
+# eia_aeo_electricity: Source: eia:aeo U.S. Energy Information Administration, Annual Energy Outlook 2026 (API v2, route aeo/2026), https://www.eia.gov/outlooks/aeo/
+# eia_aeo_electricity: File holds 34034 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_aeo_electricity,aeo2026:renewable share,renewable over total generation,2026-01-01T00:00:00Z,27.275175304525792,year (%),cb2026
+eia_aeo_electricity,aeo2026:renewable share,renewable over total generation,2030-01-01T00:00:00Z,36.7710927829751,year (%),cb2026
+eia_aeo_electricity,aeo2026:renewable share,renewable over total generation,2050-01-01T00:00:00Z,46.354555756565695,year (%),cb2026

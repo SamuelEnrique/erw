@@ -1,0 +1,37 @@
+# Chain 920, q785: In Brazil, where Christmas falls in summer, do homes use more electricity in December than in June?
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
+# Careful: EPE's monthly consumption of the residential class (captive and free customers, every state), MWh; December against June of the same year, 2011 to 2025.
+# epe_brazil_consumption_monthly: Retrieved: 20261024T115620Z (UTC) by warehouse/connectors/epe_brazil_electricity.py; the workbook retrieved 2026-10-24T11:53:13Z; last modified 2026-06-03T16:54:55Z
+# epe_brazil_consumption_monthly: Source: epe:anuario_dados_brutos EPE, Dados do Anuario Estatistico de Energia Eletrica, Dados Brutos, https://www.epe.gov.br/pt/publicacoes-dados-abertos/dados-abertos/dados-do-anuario-estatistico-de-energia-eletrica
+# epe_brazil_consumption_monthly: File holds 105032 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2011-12-01T00:00:00Z,9483105.0,dec,2011
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2011-06-01T00:00:00Z,8867816.0,jun,2011
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2012-12-01T00:00:00Z,10133212.302000001,dec,2012
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2012-06-01T00:00:00Z,9604889.498,jun,2012
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2013-12-01T00:00:00Z,10705681.0,dec,2013
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2013-06-01T00:00:00Z,10092191.0,jun,2013
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2014-12-01T00:00:00Z,11160770.0,dec,2014
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2014-06-01T00:00:00Z,10321869.0,jun,2014
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2015-12-01T00:00:00Z,11083535.0,dec,2015
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2015-06-01T00:00:00Z,10112848.0,jun,2015
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2016-12-01T00:00:00Z,11357061.0,dec,2016
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2016-06-01T00:00:00Z,10613953.0,jun,2016
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2017-12-01T00:00:00Z,11441479.0,dec,2017
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2017-06-01T00:00:00Z,10790711.0,jun,2017
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2018-12-01T00:00:00Z,11718620.507,dec,2018
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2018-06-01T00:00:00Z,11066195.428000001,jun,2018
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2019-12-01T00:00:00Z,12200705.802,dec,2019
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2019-06-01T00:00:00Z,11050316.305,jun,2019
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2020-12-01T00:00:00Z,13276509.776,dec,2020
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2020-06-01T00:00:00Z,11353431.997,jun,2020
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2021-12-01T00:00:00Z,13080589.413,dec,2021
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2021-06-01T00:00:00Z,11969270.822,jun,2021
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2022-12-01T00:00:00Z,13661112.763,dec,2022
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2022-06-01T00:00:00Z,11878207.979,jun,2022
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2023-12-01T00:00:00Z,15442501.108,dec,2023
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2023-06-01T00:00:00Z,12827753.401,jun,2023
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2024-12-01T00:00:00Z,15305544.798,dec,2024
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2024-06-01T00:00:00Z,13971600.752,jun,2024
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2025-12-01T00:00:00Z,15917267.535,dec,2025
+epe_brazil_consumption_monthly,epe:br:residencial,consumption,2025-06-01T00:00:00Z,13789060.683,jun,2025

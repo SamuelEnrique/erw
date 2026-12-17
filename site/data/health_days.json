@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-14T18:35Z",
+ "written": "2026-12-15T15:29Z",
  "green_days": 0,
- "counted_to": "2026-12-13",
+ "counted_to": "2026-12-14",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -6970,6 +6970,207 @@
      "workflow": "local:SU-4QC3QR3",
      "step": "dm_carb_lcfs",
      "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 90 days old (limit 28)"
+    }
+   ]
+  },
+  "2026-12-14": {
+   "rows": 684,
+   "failed": 19,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 480,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 0,
+     "runs": 97
+    },
+    "daily prices": {
+     "ok": 20,
+     "skipped": 12,
+     "retried": 0,
+     "failed": 2,
+     "runs": 2
+    },
+    "energy roundup": {
+     "ok": 0,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    },
+    "hourly network": {
+     "ok": 16,
+     "skipped": 8,
+     "retried": 0,
+     "failed": 0,
+     "runs": 24
+    },
+    "latest prices": {
+     "ok": 96,
+     "skipped": 1,
+     "retried": 0,
+     "failed": 0,
+     "runs": 97
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 30,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 17,
+     "runs": 47
+    },
+    "local:lab-desktop": {
+     "ok": 18,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 18
+    },
+    "local:portable-laptop": {
+     "ok": 1,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    },
+    "local:samueloldlaptop": {
+     "ok": 1,
+     "skipped": 0,
+     "retried": 0,
+     "failed": 0,
+     "runs": 1
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-14T08:17",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_constraints_binding_hourly",
+     "reason": "constraints_binding_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-14T08:20",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_price_congestion_hourly",
+     "reason": "price_congestion_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-14T08:21",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_constraints_binding_monthly",
+     "reason": "constraints_binding_monthly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-14T08:22",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_price_congestion_monthly",
+     "reason": "price_congestion_monthly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-14T08:25",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_generation_outages_hourly",
+     "reason": "generation_outages_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-14T08:26",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_grid_all_alerts",
+     "reason": "grid_all_alerts FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-14T08:28",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_caiso_tie_flows_5min",
+     "reason": "caiso_tie_flows_5min FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-14T08:33",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_eia930_forecast_error_hourly",
+     "reason": "eia930_forecast_error_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-14T08:34",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_eia930_forecast_error_daily",
+     "reason": "eia930_forecast_error_daily FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-14T08:39",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_zone_coverage",
+     "reason": "build_coverage.py exit 1"
+    },
+    {
+     "at": "2026-12-14T08:41",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_spp_mtlf_stores",
+     "reason": "spp_mtlf_hourly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-14T08:44",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_datacenter_announced_stores",
+     "reason": "datacenter_announced FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-14T08:58",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_board_page",
+     "reason": "json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+     "at": "2026-12-14T08:59",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_sec_universe_stores",
+     "reason": "equity_universe FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-14T09:02",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_sec_fundamentals_stores",
+     "reason": "equity_fundamentals_quarterly FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-14T09:23",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_stores_eia930_more_emissions",
+     "reason": "eia930_more_emissions FAILED: coverage exited 1, a gate; the steps after it were not run for this table"
+    },
+    {
+     "at": "2026-12-14T10:57",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "push to main refused: 10 failing tests: test_audit_allgrids_4.ATrendsTwoMonthsHoldTheSeason.test_measured_on_the_files, test_predict.TheFiles.test_further_ahead_shown_only_where_it_beats_the_week_ago_"
+    },
+    {
+     "at": "2026-12-14T15:28",
+     "workflow": "daily prices",
+     "step": "portwatch",
+     "reason": "portwatch_chokepoint_transits: portwatch portwatch_chokepoint_transits FAILED, no output file written: RuntimeError: PortWatch chokepoint6 offset 0 failed after 4 attempts: RuntimeError(\"PortWatch err"
+    },
+    {
+     "at": "2026-12-14T15:43",
+     "workflow": "daily prices",
+     "step": "iso_queues",
+     "reason": "isone spp: iso_queues spp FAILED, no output file written: RuntimeError: spp: status value(s) not in STATUS_MAP: ['DISIS PHASE TWO']"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-14T16:08",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    },
+    {
+     "at": "2026-12-14T16:11",
+     "workflow": "daily prices",
+     "step": "carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 91 days old (limit 28)"
     }
    ]
   }

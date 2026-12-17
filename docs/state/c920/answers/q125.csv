@@ -1,0 +1,35 @@
+# Chain 920, q125: Did Americans buy more gasoline in 2026 than in 2025?
+# Built by docs/state/c920/answers/build_h.py, 2026-12-15T20:02:22Z
+# Careful: EIA, product supplied of finished motor gasoline, US, thousand barrels a day, the months of January to 2026-07 of each year, a mean of months. Product supplied is EIA's measure of what is used.
+# eia_product_supplied_monthly: Retrieved: 20261021T230416Z (UTC) by warehouse/connectors/eia_product_supplied.py; 0 requests of 19
+# eia_product_supplied_monthly: Source: eia:petroleum/cons/psup U.S. Energy Information Administration, Petroleum Supply Monthly, product supplied (API v2, route petroleum/cons/psup), https://www.eia.gov/petroleum/supply/monthly/
+# eia_product_supplied_monthly: File holds 71938 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2019-01-01T00:00:00Z,8778.0,g19,2019-01
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2019-02-01T00:00:00Z,9072.0,g19,2019-02
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2019-03-01T00:00:00Z,9184.0,g19,2019-03
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2019-04-01T00:00:00Z,9411.0,g19,2019-04
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2019-05-01T00:00:00Z,9497.0,g19,2019-05
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2019-06-01T00:00:00Z,9703.0,g19,2019-06
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2019-07-01T00:00:00Z,9533.0,g19,2019-07
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2024-01-01T00:00:00Z,8290.0,g24,2024-01
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2024-02-01T00:00:00Z,8659.0,g24,2024-02
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2024-03-01T00:00:00Z,8937.0,g24,2024-03
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2024-04-01T00:00:00Z,8869.0,g24,2024-04
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2024-05-01T00:00:00Z,9391.0,g24,2024-05
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2024-06-01T00:00:00Z,9199.0,g24,2024-06
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2024-07-01T00:00:00Z,9318.0,g24,2024-07
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2025-01-01T00:00:00Z,8442.0,g25,2025-01
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2025-02-01T00:00:00Z,8676.0,g25,2025-02
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2025-03-01T00:00:00Z,8758.0,g25,2025-03
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2025-04-01T00:00:00Z,8921.0,g25,2025-04
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2025-05-01T00:00:00Z,9067.0,g25,2025-05
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2025-06-01T00:00:00Z,9394.0,g25,2025-06
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2025-07-01T00:00:00Z,9177.0,g25,2025-07
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2026-01-01T00:00:00Z,8258.0,g26,2026-01
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2026-02-01T00:00:00Z,8586.0,g26,2026-02
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2026-03-01T00:00:00Z,8853.0,g26,2026-03
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2026-04-01T00:00:00Z,9123.0,g26,2026-04
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2026-05-01T00:00:00Z,8682.0,g26,2026-05
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2026-06-01T00:00:00Z,8917.0,g26,2026-06
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied,2026-07-01T00:00:00Z,8946.0,g26,2026-07

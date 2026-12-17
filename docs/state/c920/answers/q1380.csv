@@ -1,0 +1,33 @@
+# Chain 920, q1380: In how many European Union countries did homes use less electricity in 2024 than in 2010?
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:40:03Z
+# Careful: Eurostat's households' final consumption of electricity (nrg_d_hhq, all end uses), MWh; the EU's 27 countries; only the countries with a figure for both 2010 and 2024 are counted, and the EU's own total is not comparable across the two years in the table as held.
+# eurostat_household_electricity_annual: Retrieved: 20261026T031957Z (UTC) by warehouse/connectors/eurostat_household_electricity.py; the file retrieved 2026-10-26T03:16:41Z
+# eurostat_household_electricity_annual: Source: eurostat:nrg_d_hhq Eurostat, Disaggregated final energy consumption in households, quantities (nrg_d_hhq), https://ec.europa.eu/eurostat/databrowser/view/nrg_d_hhq/default/table
+# eurostat_household_electricity_annual: File holds 3150 rows, 2010-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 3150 rows: 3150 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_household_electricity_annual,eurostat_household_electricity:AT,total,2010-01-01T00:00:00Z,17657493.0,Austria: households' electricity (MWh),AT 2010
+eurostat_household_electricity_annual,eurostat_household_electricity:AT,total,2024-01-01T00:00:00Z,21851768.0,Austria: households' electricity (MWh),AT 2024
+eurostat_household_electricity_annual,eurostat_household_electricity:BG,total,2010-01-01T00:00:00Z,10559000.0,Bulgaria: households' electricity (MWh),BG 2010
+eurostat_household_electricity_annual,eurostat_household_electricity:BG,total,2024-01-01T00:00:00Z,12908037.0,Bulgaria: households' electricity (MWh),BG 2024
+eurostat_household_electricity_annual,eurostat_household_electricity:DE,total,2010-01-01T00:00:00Z,141700000.0,Germany: households' electricity (MWh),DE 2010
+eurostat_household_electricity_annual,eurostat_household_electricity:DE,total,2024-01-01T00:00:00Z,132438000.0,Germany: households' electricity (MWh),DE 2024
+eurostat_household_electricity_annual,eurostat_household_electricity:EE,total,2010-01-01T00:00:00Z,2023289.0,Estonia: households' electricity (MWh),EE 2010
+eurostat_household_electricity_annual,eurostat_household_electricity:EE,total,2024-01-01T00:00:00Z,2345000.0,Estonia: households' electricity (MWh),EE 2024
+eurostat_household_electricity_annual,eurostat_household_electricity:ES,total,2010-01-01T00:00:00Z,75678580.0,Spain: households' electricity (MWh),ES 2010
+eurostat_household_electricity_annual,eurostat_household_electricity:ES,total,2024-01-01T00:00:00Z,75158037.0,Spain: households' electricity (MWh),ES 2024
+eurostat_household_electricity_annual,eurostat_household_electricity:FR,total,2010-01-01T00:00:00Z,161520000.0,France: households' electricity (MWh),FR 2010
+eurostat_household_electricity_annual,eurostat_household_electricity:FR,total,2024-01-01T00:00:00Z,150939777.0,France: households' electricity (MWh),FR 2024
+eurostat_household_electricity_annual,eurostat_household_electricity:HR,total,2010-01-01T00:00:00Z,6575300.0,Croatia: households' electricity (MWh),HR 2010
+eurostat_household_electricity_annual,eurostat_household_electricity:HR,total,2024-01-01T00:00:00Z,6409420.0,Croatia: households' electricity (MWh),HR 2024
+eurostat_household_electricity_annual,eurostat_household_electricity:LU,total,2010-01-01T00:00:00Z,815153.0,Luxembourg: households' electricity (MWh),LU 2010
+eurostat_household_electricity_annual,eurostat_household_electricity:LU,total,2024-01-01T00:00:00Z,881256.0,Luxembourg: households' electricity (MWh),LU 2024
+eurostat_household_electricity_annual,eurostat_household_electricity:LV,total,2010-01-01T00:00:00Z,1938000.0,Latvia: households' electricity (MWh),LV 2010
+eurostat_household_electricity_annual,eurostat_household_electricity:LV,total,2024-01-01T00:00:00Z,1740351.0,Latvia: households' electricity (MWh),LV 2024
+eurostat_household_electricity_annual,eurostat_household_electricity:NL,total,2010-01-01T00:00:00Z,22994000.0,the Netherlands: households' electricity (MWh),NL 2010
+eurostat_household_electricity_annual,eurostat_household_electricity:NL,total,2024-01-01T00:00:00Z,21635562.0,the Netherlands: households' electricity (MWh),NL 2024
+eurostat_household_electricity_annual,eurostat_household_electricity:PT,total,2010-01-01T00:00:00Z,14522000.0,Portugal: households' electricity (MWh),PT 2010
+eurostat_household_electricity_annual,eurostat_household_electricity:PT,total,2024-01-01T00:00:00Z,14767429.0,Portugal: households' electricity (MWh),PT 2024
+eurostat_household_electricity_annual,eurostat_household_electricity:SI,total,2010-01-01T00:00:00Z,3219038.0,Slovenia: households' electricity (MWh),SI 2010
+eurostat_household_electricity_annual,eurostat_household_electricity:SI,total,2024-01-01T00:00:00Z,4249454.0,Slovenia: households' electricity (MWh),SI 2024
+eurostat_household_electricity_annual,eurostat_household_electricity:EU27_2020,total,2010-01-01T00:00:00Z,459201853.0,the EU: households' electricity (MWh),EU27_2020 2010
+eurostat_household_electricity_annual,eurostat_household_electricity:EU27_2020,total,2024-01-01T00:00:00Z,712357936.0,the EU: households' electricity (MWh),EU27_2020 2024

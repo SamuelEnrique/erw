@@ -1,0 +1,14 @@
+# Chain 920, q618: How much of Mauritius's electricity comes from sugar cane?
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
+# Careful: Statistics Mauritius, generation from bagasse (the fibre left when sugar cane is crushed) over total generation, the Republic of Mauritius, 2025 against 2022, the first year the sources are held. The renewable share is the table's own.
+# statsmu_mauritius_electricity_annual: Retrieved: 20261024T114857Z (UTC) by warehouse/connectors/statsmu_mauritius.py; the workbooks retrieved 2026-10-24T10:33:57Z, 2026-10-24T10:33:20Z
+# statsmu_mauritius_electricity_annual: Source: statsmu:energy_water_statistics Statistics Mauritius, Economic and Social Indicators, Energy and Water Statistics 2025 (Issue 1929) and 2023 (Issue 1791), Tables 1, 7 and 8, https://statsmauritius.govmu.org/Pages/Statistics/ESI/Energy_Water/Energy_Water_Yr25.aspx
+# statsmu_mauritius_electricity_annual: File holds 79 rows, 2017-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 79 rows: 0 new, 79 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_bagasse,2022-01-01T00:00:00Z,282951.597,generation_bagasse_2022,2022
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_bagasse,2025-01-01T00:00:00Z,295021.703,generation_bagasse_2025,2025
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_total,2022-01-01T00:00:00Z,3119225.643,generation_total_2022,2022
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_total,2025-01-01T00:00:00Z,3551556.36,generation_total_2025,2025
+statsmu_mauritius_electricity_annual,statsmu:MU,renewable_share,2025-01-01T00:00:00Z,17.8,renewable_share_2025,2025
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_coal,2025-01-01T00:00:00Z,1116796.864,generation_coal_2025,2025
+statsmu_mauritius_electricity_annual,statsmu:MU,generation_fuel_oil_diesel,2025-01-01T00:00:00Z,1760523.173,generation_fuel_oil_diesel_2025,2025

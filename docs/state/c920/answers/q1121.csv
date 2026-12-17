@@ -1,0 +1,19 @@
+# Chain 920, q1121: In which months of the year has Texas's grid called on its customers to save power, or declared an emergency, in the notices held from February 2011 to 14 October 2026: winter or summer?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:17:48Z
+# Careful: ERCOT's grid notices as the ERW reads them from ERCOT's news releases (2010 on) and the control room's messages (the last six months): the notices that are a system-wide call on supply or demand (energy emergency levels, rotating outages, conservation appeals and notices, Power and Weather Watches, an operating condition notice for extreme weather, and the update ending an emergency). A day is counted once however many notices it holds; months of the year. The releases name only the notices ERCOT announced to the press, so the earlier years hold fewer of the control room's notices than 2026.
+# ercot_grid_notices: Retrieved: 2026-10-19T21:02:01Z (UTC) by warehouse/connectors/ercot_grid_notices.py
+# ercot_grid_notices: Source: ercot:news_releases ERCOT, News Releases, https://www.ercot.com/news/releases; ercot:operations_messages ERCOT, Operations Messages, https://www.ercot.com/services/comm/mkt_notices/opsmessages
+# ercot_grid_notices: File holds 178 rows, 2011-02-02 to 2026-10-15. This run wrote 178 rows: 178 new, 0 replacing earlier rows with the same (event_id); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+ercot_grid_notices,ercot:notices,days with a notice,2011-01-01T00:00:00Z,17.0,"days with a notice, by month of the year, February 2011 to 14 October 2026",January
+ercot_grid_notices,ercot:notices,days with a notice,2011-02-01T00:00:00Z,19.0,"days with a notice, by month of the year, February 2011 to 14 October 2026",February
+ercot_grid_notices,ercot:notices,days with a notice,2011-03-01T00:00:00Z,1.0,"days with a notice, by month of the year, February 2011 to 14 October 2026",March
+ercot_grid_notices,ercot:notices,days with a notice,2011-04-01T00:00:00Z,0.0,"days with a notice, by month of the year, February 2011 to 14 October 2026",April
+ercot_grid_notices,ercot:notices,days with a notice,2011-05-01T00:00:00Z,2.0,"days with a notice, by month of the year, February 2011 to 14 October 2026",May
+ercot_grid_notices,ercot:notices,days with a notice,2011-06-01T00:00:00Z,13.0,"days with a notice, by month of the year, February 2011 to 14 October 2026",June
+ercot_grid_notices,ercot:notices,days with a notice,2011-07-01T00:00:00Z,7.0,"days with a notice, by month of the year, February 2011 to 14 October 2026",July
+ercot_grid_notices,ercot:notices,days with a notice,2011-08-01T00:00:00Z,31.0,"days with a notice, by month of the year, February 2011 to 14 October 2026",August
+ercot_grid_notices,ercot:notices,days with a notice,2011-09-01T00:00:00Z,5.0,"days with a notice, by month of the year, February 2011 to 14 October 2026",September
+ercot_grid_notices,ercot:notices,days with a notice,2011-10-01T00:00:00Z,0.0,"days with a notice, by month of the year, February 2011 to 14 October 2026",October
+ercot_grid_notices,ercot:notices,days with a notice,2011-11-01T00:00:00Z,0.0,"days with a notice, by month of the year, February 2011 to 14 October 2026",November
+ercot_grid_notices,ercot:notices,days with a notice,2011-12-01T00:00:00Z,5.0,"days with a notice, by month of the year, February 2011 to 14 October 2026",December

@@ -1,0 +1,13 @@
+# Chain 920, q578: How much of the energy Canada produces does it send abroad?
+# Built by docs/state/c920/answers/build_ae.py, 2026-12-16T10:56:14Z
+# Careful: Statistics Canada 25-10-0029-01, supply and demand of primary and secondary energy, the fuel 'Primary energy' (crude oil, natural gas, coal, NGLs and primary electricity), Canada: exports against production, terajoules written as MWh, 2024 (the newest year) and 2014. Secondary energy (refined products, electricity from fuels) is another line and not added. Canada also imports energy (given beside it).
+# statcan_energy_balance_annual: Retrieved: 20261024T093033Z (UTC) by warehouse/connectors/statcan_energy_balance.py; the file retrieved 2026-10-24T09:09:49Z
+# statcan_energy_balance_annual: Source: statcan:25-10-0029-01 Statistics Canada, Table 25-10-0029-01, Supply and demand of primary and secondary energy in terajoules, annual, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002901
+# statcan_energy_balance_annual: File holds 128420 rows, one snapshot; the previous file held 128420 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statcan_energy_balance_annual,statcan_eb:ca:primary_energy,exports,2014-01-01T00:00:00Z,3000301944.444,exports2014,2014
+statcan_energy_balance_annual,statcan_eb:ca:primary_energy,exports,2024-01-01T00:00:00Z,4020753888.889,exports2024,2024
+statcan_energy_balance_annual,statcan_eb:ca:primary_energy,imports,2014-01-01T00:00:00Z,769136666.667,imports2014,2014
+statcan_energy_balance_annual,statcan_eb:ca:primary_energy,imports,2024-01-01T00:00:00Z,918282777.778,imports2024,2024
+statcan_energy_balance_annual,statcan_eb:ca:primary_energy,production,2014-01-01T00:00:00Z,5256997500.0,production2014,2014
+statcan_energy_balance_annual,statcan_eb:ca:primary_energy,production,2024-01-01T00:00:00Z,6851210277.778,production2024,2024

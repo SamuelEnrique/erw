@@ -1,0 +1,33 @@
+# Chain 920, q434: How much oil is held in the tanks at Cushing, Oklahoma, going into this winter, against the years before?
+# Built by docs/state/c920/answers/build_x.py, 2026-12-16T05:32:00Z
+# Careful: EIA, Cushing, Oklahoma, ending stocks of crude oil (thousand barrels) at the end of July, each year held (2004 to 2026); July 2026 is the newest month held, so 'going into this winter' is answered with the end of July.
+# eia_crude_tank_farm_stocks_monthly: Retrieved: 20261024T052216Z (UTC) by warehouse/connectors/eia_crude_tank_farm_stocks.py; 0 requests of 10
+# eia_crude_tank_farm_stocks_monthly: Source: eia:petroleum/stoc/cu U.S. Energy Information Administration, Petroleum Supply Monthly, crude oil stocks at tank farms and pipelines (API v2, route petroleum/stoc/cu), https://api.eia.gov/v2/petroleum/stoc/cu/
+# eia_crude_tank_farm_stocks_monthly: File holds 3553 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2004-07-01T00:00:00Z,14853.0,jul,2004-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2005-07-01T00:00:00Z,20002.0,jul,2005-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2006-07-01T00:00:00Z,24891.0,jul,2006-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2007-07-01T00:00:00Z,19754.0,jul,2007-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2008-07-01T00:00:00Z,16166.0,jul,2008-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2009-07-01T00:00:00Z,33916.0,jul,2009-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2010-07-01T00:00:00Z,38710.0,jul,2010-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2011-07-01T00:00:00Z,35031.0,jul,2011-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2012-07-01T00:00:00Z,45120.0,jul,2012-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2013-07-01T00:00:00Z,40459.0,jul,2013-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2014-07-01T00:00:00Z,17946.0,jul,2014-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2015-07-01T00:00:00Z,57242.0,jul,2015-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2016-07-01T00:00:00Z,64625.0,jul,2016-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2017-07-01T00:00:00Z,57268.0,jul,2017-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2018-07-01T00:00:00Z,22089.0,jul,2018-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2019-07-01T00:00:00Z,47707.0,jul,2019-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2020-07-01T00:00:00Z,52154.0,jul,2020-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2021-07-01T00:00:00Z,35060.0,jul,2021-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2022-07-01T00:00:00Z,24863.0,jul,2022-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2023-07-01T00:00:00Z,33962.0,jul,2023-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2024-07-01T00:00:00Z,30616.0,jul,2024-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2025-07-01T00:00:00Z,22287.0,jul,2025-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2026-07-01T00:00:00Z,21337.0,jul,2026-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2025-07-01T00:00:00Z,22287.0,j2025,2025-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2026-07-01T00:00:00Z,21337.0,j2026,2026-07
+eia_crude_tank_farm_stocks_monthly,eia_crude_tank_farm_stocks:MCRST_YCUOK_1,ending_stocks,2026-07-01T00:00:00Z,21337.0,jul2026r,July 2026

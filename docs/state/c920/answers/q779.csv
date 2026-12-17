@@ -1,0 +1,13 @@
+# Chain 920, q779: How many jobs does building a wind farm carry for each MW, against a solar farm, by the JEDI models' multipliers?
+# Built by docs/state/c920/answers/build_ao.py, 2026-12-16T17:57:35Z
+# Careful: JEDI's own models, the United States location: construction jobs are job-years over the build per MW (onsite, supply chain and induced, total); operations jobs are jobs a year per MW. The wind model's dollar year is 2017, the PV model's 2010; each model's own project (wind 100 MW, PV 100 MW DC) and multipliers (IMPLAN, 2014 to 2019 data).
+# nlr_jedi_multipliers: Source: nlr:jedi National Laboratory of the Rockies (NLR, formerly NREL), Jobs and Economic Development Impact (JEDI) models, https://www.nlr.gov/analysis/jedi/models
+# nlr_jedi_multipliers: Retrieved: 20261126T215740Z (UTC) by warehouse/connectors/jedi_multipliers.py
+# nlr_jedi_multipliers: File holds 9774 rows, one snapshot; the previous file held 5562 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nlr_jedi_multipliers,nlr_jedi:land_based_wind:us:construction:total,jobs,2017-01-01T00:00:00Z,11.121219,jobs,land_based_wind
+nlr_jedi_multipliers,nlr_jedi:land_based_wind:us:operations:total,jobs,2017-01-01T00:00:00Z,0.966205,jobs,land_based_wind
+nlr_jedi_multipliers,nlr_jedi:utility_pv:us:construction:total,jobs,2017-01-01T00:00:00Z,8.323236,jobs,utility_pv
+nlr_jedi_multipliers,nlr_jedi:utility_pv:us:operations:total,jobs,2017-01-01T00:00:00Z,0.344322,jobs,utility_pv
+nlr_jedi_multipliers,nlr_jedi:natural_gas:us:construction:total,jobs,2017-01-01T00:00:00Z,16.345007,jobs,natural_gas
+nlr_jedi_multipliers,nlr_jedi:natural_gas:us:operations:total,jobs,2017-01-01T00:00:00Z,2.778386,jobs,natural_gas

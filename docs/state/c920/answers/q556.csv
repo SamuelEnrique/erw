@@ -1,0 +1,23 @@
+# Chain 920, q556: What is the cheapest coal America mines, and where does it come from?
+# Built by docs/state/c920/answers/build_ad.py, 2026-12-16T10:09:27Z
+# Careful: EIA, the average sales price of coal by state, all ranks, dollars a short ton, 2024 (the newest year held). A ton, not a unit of heat: Wyoming's subbituminous coal gives less heat a ton than Appalachia's bituminous, and much of the dearest coal is sold to make steel. EIA withholds some states' prices.
+# eia_coal_price_rank_annual: Retrieved: 20261021T234837Z (UTC) by warehouse/connectors/eia_coal_price_rank.py; 0 requests of 8
+# eia_coal_price_rank_annual: Source: eia:coal/price-by-rank U.S. Energy Information Administration, Annual Coal Report, average sales price by rank (API v2, route coal/price-by-rank), https://www.eia.gov/coal/annual/
+# eia_coal_price_rank_annual: File holds 2843 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_coal_price_rank_annual,eia_coal_price_rank:AL:TOT,price,2024-01-01T00:00:00Z,180.91,st,AL
+eia_coal_price_rank_annual,eia_coal_price_rank:CO:TOT,price,2024-01-01T00:00:00Z,64.37,st,CO
+eia_coal_price_rank_annual,eia_coal_price_rank:IL:TOT,price,2024-01-01T00:00:00Z,41.08,st,IL
+eia_coal_price_rank_annual,eia_coal_price_rank:IN:TOT,price,2024-01-01T00:00:00Z,60.96,st,IN
+eia_coal_price_rank_annual,eia_coal_price_rank:KY:TOT,price,2024-01-01T00:00:00Z,74.0,st,KY
+eia_coal_price_rank_annual,eia_coal_price_rank:MD:TOT,price,2024-01-01T00:00:00Z,101.06,st,MD
+eia_coal_price_rank_annual,eia_coal_price_rank:MT:TOT,price,2024-01-01T00:00:00Z,34.35,st,MT
+eia_coal_price_rank_annual,eia_coal_price_rank:ND:TOT,price,2024-01-01T00:00:00Z,23.7,st,ND
+eia_coal_price_rank_annual,eia_coal_price_rank:NM:TOT,price,2024-01-01T00:00:00Z,58.09,st,NM
+eia_coal_price_rank_annual,eia_coal_price_rank:OH:TOT,price,2024-01-01T00:00:00Z,64.79,st,OH
+eia_coal_price_rank_annual,eia_coal_price_rank:PA:TOT,price,2024-01-01T00:00:00Z,85.48,st,PA
+eia_coal_price_rank_annual,eia_coal_price_rank:UT:TOT,price,2024-01-01T00:00:00Z,79.7,st,UT
+eia_coal_price_rank_annual,eia_coal_price_rank:VA:TOT,price,2024-01-01T00:00:00Z,137.66,st,VA
+eia_coal_price_rank_annual,eia_coal_price_rank:WV:TOT,price,2024-01-01T00:00:00Z,101.22,st,WV
+eia_coal_price_rank_annual,eia_coal_price_rank:WY:TOT,price,2024-01-01T00:00:00Z,15.23,st,WY
+eia_coal_price_rank_annual,eia_coal_price_rank:US:TOT,price,2024-01-01T00:00:00Z,52.47,us,US

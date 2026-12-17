@@ -1,0 +1,59 @@
+# Chain 920, q995: Did Singapore use more electricity from January to June 2026 than in the same months of any year held?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
+# Careful: In part: the table holds Singapore's monthly generation, not its use (use is held by year to 2024 only); generation (MWh), January to June of each year from 1975.
+# singstat_singapore_electricity: Retrieved: 20261024T212900Z (UTC) by warehouse/connectors/singstat_electricity.py; the requests retrieved M890831 2026-10-24T06:06:34Z; M890841 2026-10-24T06:06:37Z
+# singstat_singapore_electricity: Source: singstat:M890831_M890841 Singapore Department of Statistics, SingStat Table Builder, https://tablebuilder.singstat.gov.sg/table/TS/M890831
+# singstat_singapore_electricity: File holds 1009 rows, one snapshot; the previous file held 1009 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1975-01-01T00:00:00Z,2017500.0,January to June (MWh),1975
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1976-01-01T00:00:00Z,2210000.0,January to June (MWh),1976
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1977-01-01T00:00:00Z,2461800.0,January to June (MWh),1977
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1978-01-01T00:00:00Z,2794000.0,January to June (MWh),1978
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1979-01-01T00:00:00Z,3155800.0,January to June (MWh),1979
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1980-01-01T00:00:00Z,3395000.0,January to June (MWh),1980
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1981-01-01T00:00:00Z,3631500.0,January to June (MWh),1981
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1982-01-01T00:00:00Z,3839800.0,January to June (MWh),1982
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1983-01-01T00:00:00Z,4156100.0,January to June (MWh),1983
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1984-01-01T00:00:00Z,4578900.0,January to June (MWh),1984
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1985-01-01T00:00:00Z,4932700.0,January to June (MWh),1985
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1986-01-01T00:00:00Z,5052400.0,January to June (MWh),1986
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1987-01-01T00:00:00Z,5627500.0,January to June (MWh),1987
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1988-01-01T00:00:00Z,6351200.0,January to June (MWh),1988
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1989-01-01T00:00:00Z,6764300.0,January to June (MWh),1989
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1990-01-01T00:00:00Z,7598800.0,January to June (MWh),1990
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1991-01-01T00:00:00Z,8065100.0,January to June (MWh),1991
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1992-01-01T00:00:00Z,8633100.0,January to June (MWh),1992
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1993-01-01T00:00:00Z,9100500.0,January to June (MWh),1993
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1994-01-01T00:00:00Z,9984600.0,January to June (MWh),1994
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1995-01-01T00:00:00Z,10729800.0,January to June (MWh),1995
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1996-01-01T00:00:00Z,11605800.0,January to June (MWh),1996
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1997-01-01T00:00:00Z,12739400.0,January to June (MWh),1997
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1998-01-01T00:00:00Z,14164400.0,January to June (MWh),1998
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",1999-01-01T00:00:00Z,14358700.0,January to June (MWh),1999
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2000-01-01T00:00:00Z,15256100.0,January to June (MWh),2000
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2001-01-01T00:00:00Z,16304200.0,January to June (MWh),2001
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2002-01-01T00:00:00Z,16925400.0,January to June (MWh),2002
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2003-01-01T00:00:00Z,17526400.0,January to June (MWh),2003
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2004-01-01T00:00:00Z,18244800.0,January to June (MWh),2004
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2005-01-01T00:00:00Z,18753700.0,January to June (MWh),2005
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2006-01-01T00:00:00Z,19323700.0,January to June (MWh),2006
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2007-01-01T00:00:00Z,20268200.0,January to June (MWh),2007
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2008-01-01T00:00:00Z,20869100.0,January to June (MWh),2008
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2009-01-01T00:00:00Z,20100700.0,January to June (MWh),2009
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2010-01-01T00:00:00Z,22417600.0,January to June (MWh),2010
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2011-01-01T00:00:00Z,22817100.0,January to June (MWh),2011
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2012-01-01T00:00:00Z,23260600.0,January to June (MWh),2012
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2013-01-01T00:00:00Z,23718700.0,January to June (MWh),2013
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2014-01-01T00:00:00Z,24314900.0,January to June (MWh),2014
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2015-01-01T00:00:00Z,24717200.0,January to June (MWh),2015
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2016-01-01T00:00:00Z,25358900.0,January to June (MWh),2016
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2017-01-01T00:00:00Z,25618600.0,January to June (MWh),2017
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2018-01-01T00:00:00Z,26159900.0,January to June (MWh),2018
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2019-01-01T00:00:00Z,26784600.0,January to June (MWh),2019
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2020-01-01T00:00:00Z,26398800.0,January to June (MWh),2020
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2021-01-01T00:00:00Z,27422200.0,January to June (MWh),2021
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2022-01-01T00:00:00Z,28377300.0,January to June (MWh),2022
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2023-01-01T00:00:00Z,28237800.0,January to June (MWh),2023
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2024-01-01T00:00:00Z,29450300.0,January to June (MWh),2024
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2025-01-01T00:00:00Z,29607800.0,January to June (MWh),2025
+singstat_singapore_electricity,singstat:sg,"electricity generation, sum",2026-01-01T00:00:00Z,29998700.0,January to June (MWh),2026

@@ -1,0 +1,5 @@
+[{"key": "re03", "question": "In which month of 2025 was the implied heat rate at ERCOT's North hub highest, using Henry Hub gas?"},
+ {"key": "low", "question": "Which month of 2025 had the lowest implied heat rate at ERCOT's Houston hub against Henry Hub?"},
+ {"key": "year", "question": "What implied heat rate did ERCOT's North hub day-ahead price and Henry Hub gas give over 2025?"},
+ {"key": "span", "question": "In which month from March to May 2025 was the implied heat rate at ERCOT's North hub highest?"},
+ {"key": "track", "question": "Over 2025, how closely did daily Henry Hub settles track the daily average day-ahead price at ERCOT's North hub?"}]

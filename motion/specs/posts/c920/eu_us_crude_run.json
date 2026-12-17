@@ -1,0 +1,157 @@
+{
+ "id": "eu_us_crude_run",
+ "kind": "run",
+ "title": "Share of the EU's crude oil imports that came from the United States, January to June of each year, 2016 to 2026",
+ "titleLines": 3,
+ "source": "Crude oil imported from the United States as a share of all crude oil imported, January to June of each year, tonnes; the partner as Eurostat records it; 2026's months are partly provisional. Source: Eurostat, imports of crude oil by partner (nrg_ti_oilm), via ERW (eurostat_crude_imports_monthly).",
+ "x": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2016"
+  },
+  {
+   "i": 2,
+   "label": "2018"
+  },
+  {
+   "i": 4,
+   "label": "2020"
+  },
+  {
+   "i": 6,
+   "label": "2022"
+  },
+  {
+   "i": 8,
+   "label": "2024"
+  },
+  {
+   "i": 10,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 20,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 15,
+   "label": "15"
+  },
+  {
+   "v": 20,
+   "label": "20%"
+  }
+ ],
+ "series": [
+  {
+   "name": "From the United States",
+   "tone": "cardinal",
+   "values": [
+    0.5619389365182033,
+    0.6059868198848507,
+    2.313804002553815,
+    3.5642161013521165,
+    7.453477046470713,
+    8.008184047107479,
+    9.562163170399044,
+    12.223038148090492,
+    15.267960039276815,
+    12.738483810535058,
+    16.95428230610473
+   ],
+   "nameI": 6
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "%",
+  "series": 0,
+  "words": "of the EU's crude,\nJanuary to June"
+ },
+ "notes": [
+  {
+   "i": 3,
+   "dx": 0,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "3.6% in 2019"
+   ]
+  },
+  {
+   "i": 10,
+   "dx": -8,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "17.0%"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1415",
+  "eu_share_from_us_jan_jun": {
+   "2016": 0.5619389365182033,
+   "2017": 0.6059868198848507,
+   "2018": 2.313804002553815,
+   "2019": 3.5642161013521165,
+   "2020": 7.453477046470713,
+   "2021": 8.008184047107479,
+   "2022": 9.562163170399044,
+   "2023": 12.223038148090492,
+   "2024": 15.267960039276815,
+   "2025": 12.738483810535058,
+   "2026": 16.95428230610473
+  },
+  "tonnes": {
+   "2019": {
+    "from_us": 8921502.0,
+    "all": 250307550.0
+   },
+   "2026": {
+    "from_us": 37515185.0,
+    "all": 221272622.0
+   }
+  }
+ },
+ "frames": 300
+}

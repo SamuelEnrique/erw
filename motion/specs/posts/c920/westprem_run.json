@@ -1,0 +1,123 @@
+{
+ "id": "westprem_run",
+ "kind": "run",
+ "title": "The real-time power price in West Texas and in Houston, each year from 2022 to 2026",
+ "titleLines": 3,
+ "source": "Source: ERCOT real-time load zone prices (NP6-785-ER) via ERW (ercot_zone_prices_history). Mean of the year's 15-minute prices in the West and Houston load zones; 2026 to 13 December. Not what customers pay.",
+ "x": [
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2022"
+  },
+  {
+   "i": 1,
+   "label": "2023"
+  },
+  {
+   "i": 2,
+   "label": "2024"
+  },
+  {
+   "i": 3,
+   "label": "2025"
+  },
+  {
+   "i": 4,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 75,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 25,
+   "label": "25"
+  },
+  {
+   "v": 50,
+   "label": "$50 a MWh"
+  }
+ ],
+ "series": [
+  {
+   "name": "West Texas",
+   "tone": "cardinal",
+   "values": [
+    62.3521,
+    59.4229,
+    35.7113,
+    42.1751,
+    34.1413
+   ],
+   "nameI": 3,
+   "nameV": 52
+  },
+  {
+   "name": "Houston",
+   "tone": "mark",
+   "values": [
+    70.0511,
+    49.7523,
+    27.1975,
+    33.1936,
+    34.1529
+   ],
+   "nameV": 22
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a MWh in West Texas in"
+ },
+ "endWords": [
+  "2026: the same",
+  "as Houston"
+ ],
+ "endAt": {
+  "px": 0.97,
+  "py": 0.3
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q667",
+  "west": {
+   "2022": 62.352066210045656,
+   "2023": 59.422867579908676,
+   "2024": 35.711317452185796,
+   "2025": 42.17506592465754,
+   "2026": 34.141297567437384
+  },
+  "houston": {
+   "2022": 70.05109046803653,
+   "2023": 49.75227597031964,
+   "2024": 27.1974743852459,
+   "2025": 33.19358105022831,
+   "2026": 34.15286277697495
+  }
+ }
+}

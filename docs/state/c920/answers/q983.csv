@@ -1,0 +1,19 @@
+# Chain 920, q983: How many disasters did the federal government declare from 1 January to 17 October 2026, against the same span of each year held, and for what kind of event most?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
+# Careful: FEMA's declarations (major disasters, emergencies and fire management assistance), each disaster number counted once, by the day it was declared, 1 January to 17 October of each year from 2015.
+# fema_disaster_declarations: Retrieved: 20261023T205346Z (UTC) by warehouse/connectors/fema_disasters.py; the file retrieved 2026-10-23T19:55:36Z
+# fema_disaster_declarations: Source: fema:openfema_disaster_declarations_v2 Federal Emergency Management Agency (FEMA), OpenFEMA Dataset: Disaster Declarations Summaries - v2, https://www.fema.gov/openfema-data-page/disaster-declarations-summaries-v2
+# fema_disaster_declarations: File holds 26199 rows, one snapshot; the previous file held 26199 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+fema_disaster_declarations,fema:us,declarations,2015-01-01T00:00:00Z,73.0,1 January to 17 October (count),2015
+fema_disaster_declarations,fema:us,declarations,2016-01-01T00:00:00Z,86.0,1 January to 17 October (count),2016
+fema_disaster_declarations,fema:us,declarations,2017-01-01T00:00:00Z,124.0,1 January to 17 October (count),2017
+fema_disaster_declarations,fema:us,declarations,2018-01-01T00:00:00Z,108.0,1 January to 17 October (count),2018
+fema_disaster_declarations,fema:us,declarations,2019-01-01T00:00:00Z,83.0,1 January to 17 October (count),2019
+fema_disaster_declarations,fema:us,declarations,2020-01-01T00:00:00Z,302.0,1 January to 17 October (count),2020
+fema_disaster_declarations,fema:us,declarations,2021-01-01T00:00:00Z,104.0,1 January to 17 October (count),2021
+fema_disaster_declarations,fema:us,declarations,2022-01-01T00:00:00Z,81.0,1 January to 17 October (count),2022
+fema_disaster_declarations,fema:us,declarations,2023-01-01T00:00:00Z,106.0,1 January to 17 October (count),2023
+fema_disaster_declarations,fema:us,declarations,2024-01-01T00:00:00Z,159.0,1 January to 17 October (count),2024
+fema_disaster_declarations,fema:us,declarations,2025-01-01T00:00:00Z,111.0,1 January to 17 October (count),2025
+fema_disaster_declarations,fema:us,declarations,2026-01-01T00:00:00Z,150.0,1 January to 17 October (count),2026

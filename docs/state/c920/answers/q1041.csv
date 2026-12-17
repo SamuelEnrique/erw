@@ -1,0 +1,14 @@
+# Chain 920, q1041: How much electricity did the Northwest's federal grid (Bonneville) take from the wind from 1 January to 22 October 2026, against the same span of each year held?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:35:36Z
+# Careful: BPA's balancing authority's wind, the sum of its hourly means (MWh) over the UTC hours from 1 January to 22 October of each year from 2020; the share of the load over the hours holding both.
+# bpa_ba_hourly: Retrieved: 20261024T001849Z (UTC) by warehouse/connectors/bpa_ba.py; the latest file retrieved 2026-10-23T23:27:26Z; formats 2020 old, 2021 old, 2022 new, 2023 new, 2024 new, 2025 new, 2026 new
+# bpa_ba_hourly: Source: bpa:ba_load_generation Bonneville Power Administration, Transmission Services, VER and Balancing Authority Monitoring, https://transmission.bpa.gov/Business/Operations/Wind/default.aspx
+# bpa_ba_hourly: File holds 400261 rows, one snapshot; the previous file held 400261 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+bpa_ba_hourly,bpa:bpat,"wind_generation, sum",2020-01-01T00:00:00Z,6455833.63,1 January to 22 October (MWh),2020
+bpa_ba_hourly,bpa:bpat,"wind_generation, sum",2021-01-01T00:00:00Z,6169648.318,1 January to 22 October (MWh),2021
+bpa_ba_hourly,bpa:bpat,"wind_generation, sum",2022-01-01T00:00:00Z,5090888.529,1 January to 22 October (MWh),2022
+bpa_ba_hourly,bpa:bpat,"wind_generation, sum",2023-01-01T00:00:00Z,5403163.48,1 January to 22 October (MWh),2023
+bpa_ba_hourly,bpa:bpat,"wind_generation, sum",2024-01-01T00:00:00Z,5857353.691,1 January to 22 October (MWh),2024
+bpa_ba_hourly,bpa:bpat,"wind_generation, sum",2025-01-01T00:00:00Z,5350256.707,1 January to 22 October (MWh),2025
+bpa_ba_hourly,bpa:bpat,"wind_generation, sum",2026-01-01T00:00:00Z,5751875.211,1 January to 22 October (MWh),2026

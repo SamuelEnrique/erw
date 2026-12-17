@@ -1,0 +1,183 @@
+{
+ "id": "sppwind_bars",
+ "kind": "bars",
+ "title": "Wind power the central plains grid (SPP) held back, 1 to 15 December",
+ "titleLines": 2,
+ "source": "Source: Southwest Power Pool, wind and solar curtailments (daily), via ERW (spp_curtailment_daily). SPP's own footprint, every kind of curtailment, 1 to 15 December of each year. Its wind and solar output, January to November, rose 11% from 2025 to 2026.",
+ "rows": [
+  {
+   "label": "2014",
+   "value": 7.652,
+   "display": "8",
+   "tone": "ink",
+   "tick": true,
+   "name": "2014"
+  },
+  {
+   "label": "15",
+   "value": 20.564,
+   "display": "21",
+   "tone": "ink",
+   "tick": true,
+   "name": "2015"
+  },
+  {
+   "label": "16",
+   "value": 40.552,
+   "display": "41",
+   "tone": "ink",
+   "tick": true,
+   "name": "2016"
+  },
+  {
+   "label": "17",
+   "value": 112.894,
+   "display": "113",
+   "tone": "ink",
+   "tick": true,
+   "name": "2017"
+  },
+  {
+   "label": "18",
+   "value": 43.928,
+   "display": "44",
+   "tone": "ink",
+   "tick": true,
+   "name": "2018"
+  },
+  {
+   "label": "19",
+   "value": 41.25,
+   "display": "41",
+   "tone": "ink",
+   "tick": true,
+   "name": "2019"
+  },
+  {
+   "label": "20",
+   "value": 64.871,
+   "display": "65",
+   "tone": "ink",
+   "tick": true,
+   "name": "2020"
+  },
+  {
+   "label": "21",
+   "value": 579.122,
+   "display": "579",
+   "tone": "ink",
+   "tick": true,
+   "name": "2021"
+  },
+  {
+   "label": "22",
+   "value": 583.152,
+   "display": "583",
+   "tone": "ink",
+   "tick": true,
+   "name": "2022"
+  },
+  {
+   "label": "23",
+   "value": 444.148,
+   "display": "444",
+   "tone": "ink",
+   "tick": true,
+   "name": "2023"
+  },
+  {
+   "label": "24",
+   "value": 530.701,
+   "display": "531",
+   "tone": "ink",
+   "tick": true,
+   "name": "2024"
+  },
+  {
+   "label": "25",
+   "value": 311.303,
+   "display": "311",
+   "tone": "mark",
+   "tick": true,
+   "name": "2025"
+  },
+  {
+   "label": "2026",
+   "value": 640.625,
+   "display": "641",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2026"
+  }
+ ],
+ "yMax": 700,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 200,
+   "label": "200"
+  },
+  {
+   "v": 400,
+   "label": "400"
+  },
+  {
+   "v": 600,
+   "label": "600 thousand MWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "thousand MWh held back:"
+ },
+ "holdRow": 12,
+ "notes": [
+  {
+   "i": 12,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "2026: 2.1 times 2025"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q833",
+  "wind_curtailed_mwh": {
+   "2014": 7652.089,
+   "2015": 20563.919,
+   "2016": 40552.058999999994,
+   "2017": 112893.532,
+   "2018": 43928.128,
+   "2019": 41249.577,
+   "2020": 64870.772,
+   "2021": 579121.667,
+   "2022": 583151.661,
+   "2023": 444147.871,
+   "2024": 530700.731,
+   "2025": 311302.964,
+   "2026": 640625.198
+  }
+ }
+}

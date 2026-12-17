@@ -1,0 +1,15 @@
+====================================================================================================
+nc05 | What revenue multiples are battery developers raising growth rounds at right now?
+log: research: not answered (none: ["the ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); no figure of them is shown"])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); no figure of them is shown.
+seconds: 0.0
+====================================================================================================
+nd05 | Which long-duration storage startups closed a Series A this year, and who led them?
+log: research: not answered (none: ["the ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); no figure of them is shown"])
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the ERW's trackers of deals and data center projects rest on news outlets' text and are held until they permit it (license needed); no figure of them is shown.
+seconds: 0.0
+====================================================================================================
+v3 | What was the monthly time series of ERCOT's North hub day-ahead price in 2025?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: ercot_hub_price not answered (the question asks for "monthly"; this answer gives one period's figures (a month or a year), not a figure for each part of it)
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: the question asks for "monthly"; this answer gives one period's figures (a month or a year), not a figure for each part of it.
+seconds: 0.0

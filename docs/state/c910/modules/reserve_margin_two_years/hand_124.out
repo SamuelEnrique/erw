@@ -1,0 +1,5 @@
+('2025-12-19', 'CapacityDemandandReservesReport_December2025.xlsx') [('2026', '18.28869653827623'), ('2027', '11.428383413467309'), ('2028', '-1.3295260590007842'), ('2029', '-5.823226713455495'), ('2030', '-12.658104301401893')]
+2025-12-19 ercot_cdr:summer:peak_load 2026 18.2887
+2025-12-19 ercot_cdr:summer:peak_net_load 2026 20.9330
+2025-12-19 ercot_cdr:summer:peak_load 2027 11.4284
+2025-12-19 ercot_cdr:summer:peak_net_load 2027 10.5148

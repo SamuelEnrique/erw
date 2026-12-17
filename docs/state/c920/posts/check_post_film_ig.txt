@@ -1,0 +1,127 @@
+PASS easter_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 23%  front load 28%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 28% empty
+     ####........
+     ###########.
+     #########...
+     .#.########.
+     ###########.
+     .#..........
+     ####........
+     .#####......
+     .#########..
+     .##########.
+     .###########
+     .###########
+     ############
+     .###########
+     .###########
+     .###########
+     .###########
+     ############
+     ############
+PASS easter_run_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 24%  front load 24%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 30% empty
+     ####........
+     ###########.
+     ###########.
+     ####.######.
+     ##########..
+     #########...
+     .#...##.....
+     .#...###....
+     ###..###..#.
+     ###..###..#.
+     ###..###..#.
+     ###..####.##
+     ###.########
+     ###.########
+     ############
+     ############
+     ############
+     ############
+     ############
+PASS gas_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 16%  front load 5%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 24% empty
+     ####........
+     ###########.
+     #########...
+     .##.#.......
+     ########....
+     ########..##
+     .########.##
+     ......######
+     ####.#######
+     .###########
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+PASS gas_run_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 19%  front load 13%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 25% empty
+     ####........
+     ###########.
+     ###########.
+     ###########.
+     ##########..
+     ##########..
+     ....##..##..
+     ....##..###.
+     ###########.
+     ...########.
+     ..#########.
+     ############
+     ..##########
+     ..##########
+     ############
+     ############
+     ############
+     ############
+     ###########.
+PASS map_price_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 16%  front load 22%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 23% empty
+     ####........
+     ###########.
+     ###########.
+     ###########.
+     ######....##
+     ######....##
+     ########.###
+     ############
+     ############
+     ############
+     ###########.
+     ###########.
+     ###########.
+     ############
+     .###########
+     ...#########
+     ##.########.
+     ##.##...##..
+     ##########..
+PASS map_price_lines_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 21%  front load 20%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 27% empty
+     ####........
+     ###########.
+     ############
+     ###########.
+     ##########..
+     ###.........
+     ............
+     ....##......
+     ..########..
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+6 films read, 6 pass, 0 fail

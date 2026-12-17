@@ -1,0 +1,133 @@
+{
+ "id": "forecast_run",
+ "kind": "run",
+ "title": "Summer peaks America's utilities forecast, filed in 2020 and in 2025 (first year = 100)",
+ "titleLines": 3,
+ "source": "Source: FERC Form 714 (planning areas' ten-year forecasts) via PUDL and ERW (ferc714_planning_area_forecasts). Summer peak forecasts of the 82 planning areas in both the 2020 and the 2025 filings, each area's own peak added up (not one system peak). The utilities' forecasts, not load.",
+ "x": [
+  "Year 1",
+  "Year 2",
+  "Year 3",
+  "Year 4",
+  "Year 5"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "Year 1"
+  },
+  {
+   "i": 1,
+   "label": "Year 2"
+  },
+  {
+   "i": 2,
+   "label": "Year 3"
+  },
+  {
+   "i": 3,
+   "label": "Year 4"
+  },
+  {
+   "i": 4,
+   "label": "Year 5"
+  }
+ ],
+ "runYMin": 95,
+ "yMax": 120,
+ "yTicks": [
+  {
+   "v": 100,
+   "label": "100"
+  },
+  {
+   "v": 110,
+   "label": "110"
+  },
+  {
+   "v": 120,
+   "label": "120"
+  }
+ ],
+ "series": [
+  {
+   "name": "Filed in 2025: 2026 to 2030",
+   "tone": "cardinal",
+   "values": [
+    100.0,
+    103.5478,
+    108.9486,
+    113.1682,
+    117.8255
+   ]
+  },
+  {
+   "name": "Filed in 2020: 2021 to 2025",
+   "tone": "ink",
+   "values": [
+    100.0,
+    100.8003,
+    101.8508,
+    102.4862,
+    103.0002
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "filed in 2025,\nfirst year = 100"
+ },
+ "endWords": [
+  "+17.8% against +3.0%,",
+  "the same 82 areas"
+ ],
+ "endAt": {
+  "px": 0.97,
+  "py": 0.42
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q471",
+  "index_filed_2025": [
+   100.0,
+   103.54782892480688,
+   108.94858883272252,
+   113.16815267511477,
+   117.8255095178122
+  ],
+  "index_filed_2020": [
+   100.0,
+   100.80030159959112,
+   101.85083977268702,
+   102.48617246841047,
+   103.00018217424966
+  ],
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
+ },
+ "frames": 300,
+ "notes": [
+  {
+   "i": 2,
+   "text": [
+    "Filed in 2025,",
+    "year 3: 109"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  }
+ ]
+}

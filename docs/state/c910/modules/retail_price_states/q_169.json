@@ -1,0 +1,6 @@
+[{"key": "qf02", "question": "Which state had the lowest average industrial electricity price in 2025, and what was it in cents per kWh?"},
+ {"key": "high", "question": "Which state had the most expensive residential electricity in 2025?"},
+ {"key": "month", "question": "Which state had the cheapest electricity price for commercial customers in March 2026?"},
+ {"key": "latest", "question": "Which state has the highest electricity price right now?"},
+ {"key": "base", "question": "What did industrial customers pay for electricity in Texas in 2025?"},
+ {"key": "second", "question": "Which state had the second-lowest industrial electricity price in 2025?"}]

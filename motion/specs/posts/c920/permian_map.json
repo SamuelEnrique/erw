@@ -1,0 +1,428 @@
+{
+ "id": "permian_map",
+ "kind": "tiles",
+ "title": "Change in crude oil output by state, January to July, 2016 to 2026: Texas and New Mexico led",
+ "titleLines": 3,
+ "source": "Source: EIA, Short-Term Energy Outlook (crude oil by basin) and Petroleum Supply Monthly (field production of crude oil, and by state), via ERW (eia_basin_production_monthly, eia_petroleum_snd_monthly, eia_crude_production_state_monthly). January to July of each year, barrels a day. The basin series is EIA's estimate. States only: the federal offshore areas are not drawn. Grey: none reported.",
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "thousand barrels a day, 2026 against 2016"
+ },
+ "cols": 11,
+ "rowsN": 8,
+ "tileMax": 500.0,
+ "tiles": [
+  {
+   "code": "TX",
+   "name": "Texas",
+   "col": 3,
+   "row": 7,
+   "value": 2531.2857,
+   "display": "+2,531"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "col": 2,
+   "row": 5,
+   "value": 1928.8571,
+   "display": "+1,929"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "col": 0,
+   "row": 4,
+   "value": -270.1429,
+   "display": "-270"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "col": 2,
+   "row": 4,
+   "value": 133.0,
+   "display": "+133"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "col": 1,
+   "row": 4,
+   "value": 108.1429,
+   "display": "+108"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "col": 4,
+   "row": 6,
+   "value": -93.8571,
+   "display": "-94"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "col": 2,
+   "row": 3,
+   "value": 87.5714,
+   "display": "+88"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "col": 6,
+   "row": 3,
+   "value": 77.5714,
+   "display": "+78"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "col": 0,
+   "row": 0,
+   "value": -71.7143,
+   "display": "-72"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "col": 3,
+   "row": 2,
+   "value": 64.1429,
+   "display": "+64"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "col": 3,
+   "row": 5,
+   "value": -38.8571,
+   "display": "-39"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "col": 3,
+   "row": 6,
+   "value": -37.0,
+   "display": "-37"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "col": 5,
+   "row": 6,
+   "value": -32.7143,
+   "display": "-33"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "col": 6,
+   "row": 4,
+   "value": 18.4286,
+   "display": "+18"
+  },
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "col": 6,
+   "row": 6,
+   "value": -14.2857,
+   "display": "-14"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "col": 2,
+   "row": 2,
+   "value": 10.4286,
+   "display": "+10"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "col": 5,
+   "row": 2,
+   "value": -6.2857,
+   "display": "-6"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "col": 7,
+   "row": 2,
+   "value": -5.8571,
+   "display": "-6"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "col": 4,
+   "row": 5,
+   "value": -5.4286,
+   "display": "-5"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "col": 8,
+   "row": 7,
+   "value": -3.0,
+   "display": "-3"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "col": 5,
+   "row": 4,
+   "value": -2.2857,
+   "display": "-2"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "col": 3,
+   "row": 3,
+   "value": -1.8571,
+   "display": "-2"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "col": 7,
+   "row": 3,
+   "value": -1.8571,
+   "display": "-2"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "col": 3,
+   "row": 4,
+   "value": -1.5714,
+   "display": "-2"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "col": 5,
+   "row": 3,
+   "value": -1.4286,
+   "display": "-1"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "col": 1,
+   "row": 3,
+   "value": -1.0,
+   "display": "-1"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "col": 8,
+   "row": 2,
+   "value": -1.0,
+   "display": "-1"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "col": 5,
+   "row": 5,
+   "value": -1.0,
+   "display": "-1"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "col": 1,
+   "row": 2,
+   "value": -0.7143,
+   "display": "-1"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "col": 1,
+   "row": 5,
+   "value": 0.0,
+   "display": "+0"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "col": 4,
+   "row": 4,
+   "value": 0.0,
+   "display": "+0"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "col": 7,
+   "row": 4,
+   "value": 0.0,
+   "display": "+0"
+  }
+ ],
+ "missing": [
+  {
+   "code": "DC",
+   "col": 8,
+   "row": 5
+  },
+  {
+   "code": "NH",
+   "col": 10,
+   "row": 1
+  },
+  {
+   "code": "MD",
+   "col": 8,
+   "row": 4
+  },
+  {
+   "code": "NJ",
+   "col": 8,
+   "row": 3
+  },
+  {
+   "code": "WA",
+   "col": 0,
+   "row": 2
+  },
+  {
+   "code": "HI",
+   "col": 0,
+   "row": 7
+  },
+  {
+   "code": "ME",
+   "col": 10,
+   "row": 0
+  },
+  {
+   "code": "WI",
+   "col": 6,
+   "row": 2
+  },
+  {
+   "code": "VT",
+   "col": 9,
+   "row": 1
+  },
+  {
+   "code": "DE",
+   "col": 9,
+   "row": 4
+  },
+  {
+   "code": "SC",
+   "col": 7,
+   "row": 5
+  },
+  {
+   "code": "NC",
+   "col": 6,
+   "row": 5
+  },
+  {
+   "code": "IA",
+   "col": 4,
+   "row": 3
+  },
+  {
+   "code": "MN",
+   "col": 4,
+   "row": 2
+  },
+  {
+   "code": "GA",
+   "col": 7,
+   "row": 6
+  },
+  {
+   "code": "OR",
+   "col": 0,
+   "row": 3
+  },
+  {
+   "code": "RI",
+   "col": 9,
+   "row": 2
+  },
+  {
+   "code": "MA",
+   "col": 10,
+   "row": 2
+  },
+  {
+   "code": "CT",
+   "col": 9,
+   "row": 3
+  }
+ ],
+ "summary": {
+  "display": "+4,833",
+  "name": "US with offshore"
+ },
+ "legend": {
+  "fall": "less",
+  "rise": "more, thousand barrels a day: palest +0, darkest +500 and over. Grey: none reported"
+ },
+ "fallScale": true,
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q484",
+  "change_kbd": {
+   "AK": -71.71428571428567,
+   "AL": -14.285714285714285,
+   "AR": -5.428571428571429,
+   "AZ": 0.0,
+   "CA": -270.1428571428571,
+   "CO": 133.0,
+   "FL": -3.0000000000000004,
+   "IL": -6.285714285714288,
+   "IN": -1.4285714285714284,
+   "KS": -38.85714285714286,
+   "KY": -2.2857142857142856,
+   "LA": -93.85714285714285,
+   "MO": 0.0,
+   "MS": -32.71428571428571,
+   "MT": 10.42857142857143,
+   "ND": 64.14285714285734,
+   "NE": -1.5714285714285716,
+   "NM": 1928.857142857143,
+   "NV": -1.0,
+   "NY": -1.0,
+   "OH": 77.57142857142856,
+   "OK": -37.0,
+   "PA": -1.8571428571428559,
+   "SD": -1.8571428571428572,
+   "TN": -1.0,
+   "TX": 2531.285714285714,
+   "UT": 108.14285714285715,
+   "VA": 0.0,
+   "WV": 18.428571428571427,
+   "WY": 87.57142857142856,
+   "MI": -5.857142857142858,
+   "ID": -0.7142857142857143
+  },
+  "us_change_kbd": 4833.0
+ }
+}

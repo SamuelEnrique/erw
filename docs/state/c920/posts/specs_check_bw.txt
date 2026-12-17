@@ -1,0 +1,32 @@
+ok   hosting: 518 2010 from the quarters as route 1: said 85201000000.0, figure 85201000000.0
+ok   hosting: 518 2011 from the quarters as route 1: said 95168000000.0, figure 95168000000.0
+ok   hosting: 518 2012 from the quarters as route 1: said 107994000000.0, figure 107994000000.0
+ok   hosting: 518 2013 from the quarters as route 1: said 116292000000.0, figure 116292000000.0
+ok   hosting: 518 2014 from the quarters as route 1: said 120992000000.0, figure 120992000000.0
+ok   hosting: 518 2015 from the quarters as route 1: said 130825000000.0, figure 130825000000.0
+ok   hosting: 518 2016 from the quarters as route 1: said 138132000000.0, figure 138132000000.0
+ok   hosting: 518 2017 from the quarters as route 1: said 157477000000.0, figure 157477000000.0
+ok   hosting: 518 2018 from the quarters as route 1: said 182660000000.0, figure 182660000000.0
+ok   hosting: 518 2019 from the quarters as route 1: said 201552000000.0, figure 201552000000.0
+ok   hosting: 518 2020 from the quarters as route 1: said 219948000000.0, figure 219948000000.0
+ok   hosting: 518 2021 from the quarters as route 1: said 271238000000.0, figure 271238000000.0
+ok   hosting: 518 2022 from the quarters as route 1: said 308328000000.0, figure 308328000000.0
+ok   hosting: 518 2023 from the quarters as route 1: said 329628000000.0, figure 329628000000.0
+ok   hosting: 518 2024 from the quarters as route 1: said 374936000000.0, figure 374936000000.0
+ok   hosting: 2211 2010 from the quarters as route 1: said 428463000000.0, figure 428463000000.0
+ok   hosting: 2211 2011 from the quarters as route 1: said 443859000000.0, figure 443859000000.0
+ok   hosting: 2211 2012 from the quarters as route 1: said 430080000000.0, figure 430080000000.0
+ok   hosting: 2211 2013 from the quarters as route 1: said 445768000000.0, figure 445768000000.0
+ok   hosting: 2211 2014 from the quarters as route 1: said 470714000000.0, figure 470714000000.0
+ok   hosting: 2211 2015 from the quarters as route 1: said 462783000000.0, figure 462783000000.0
+ok   hosting: 2211 2016 from the quarters as route 1: said 459924000000.0, figure 459924000000.0
+ok   hosting: 2211 2017 from the quarters as route 1: said 461919000000.0, figure 461919000000.0
+ok   hosting: 2211 2018 from the quarters as route 1: said 470858000000.0, figure 470858000000.0
+ok   hosting: 2211 2019 from the quarters as route 1: said 471708000000.0, figure 471708000000.0
+ok   hosting: 2211 2020 from the quarters as route 1: said 460080000000.0, figure 460080000000.0
+ok   hosting: 2211 2021 from the quarters as route 1: said 495269000000.0, figure 495269000000.0
+ok   hosting: 2211 2022 from the quarters as route 1: said 562399000000.0, figure 562399000000.0
+ok   hosting: 2211 2023 from the quarters as route 1: said 563069000000.0, figure 563069000000.0
+ok   hosting: 2211 2024 from the quarters as route 1: said 579266000000.0, figure 579266000000.0
+ok   hosting: said: 2024 $375bn against $579bn, 65%; 2010 $85bn against $428bn, 20%; Q4 2024 $99.8bn against $136.4bn, 73%; the share fell only in 2014 from the year before: said (375.0, 579.0, 65.0, 85.0, 428.0, 20.0, 99.8, 136.4, 73.0, ['2014']), figure (375.0, 579.0, 65.0, 85.0, 428.0, 20.0, 99.8, 136.4, 73.0, ['2014'])
+ok   hosting: said: the bars' years and their rounded shares: said [('2010', '20%'), ('2012', '25%'), ('2014', '26%'), ('2016', '30%'), ('2018', '39%'), ('2020', '48%'), ('2022', '55%'), ('2024', '65%')], figure [('2010', '20%'), ('2012', '25%'), ('2014', '26%'), ('2016', '30%'), ('2018', '39%'), ('2020', '48%'), ('2022', '55%'), ('2024', '65%')]

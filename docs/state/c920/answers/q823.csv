@@ -1,0 +1,31 @@
+# Chain 920, q823: How much distillate (diesel and heating oil) did America ship abroad each week in November 2026, against November 2025?
+# Built by docs/state/c920/answers/build_ar.py, 2026-12-16T18:58:14Z
+# Careful: In part: the weekly table holds no distillate series. EIA's weekly exports of all petroleum products (WRPEXUS2), thousand barrels a day, the mean of the weeks ending in November, with crude oil (WCREXUS2) and the total (WTTEXUS2) beside it.
+# eia_petroleum_trade_weekly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows
+# eia_petroleum_trade_weekly: Retrieved: 20261211T145221Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_petroleum_trade_weekly: Source: eia:petroleum/move/wkly Weekly Petroleum Status Report: imports and exports, https://www.eia.gov/petroleum/supply/weekly/
+table,entity,variable,ts_utc,value,role,label
+eia_petroleum_trade_weekly,eia:WCREXUS2,flow,2025-11-21T00:00:00Z,3598.0,week_in_november,WCREXUS2
+eia_petroleum_trade_weekly,eia:WTTEXUS2,flow,2026-11-27T00:00:00Z,11235.0,week_in_november,WTTEXUS2
+eia_petroleum_trade_weekly,eia:WCREXUS2,flow,2025-11-07T00:00:00Z,2816.0,week_in_november,WCREXUS2
+eia_petroleum_trade_weekly,eia:WTTEXUS2,flow,2026-11-13T00:00:00Z,11864.0,week_in_november,WTTEXUS2
+eia_petroleum_trade_weekly,eia:WTTEXUS2,flow,2025-11-14T00:00:00Z,11146.0,week_in_november,WTTEXUS2
+eia_petroleum_trade_weekly,eia:WTTEXUS2,flow,2026-11-06T00:00:00Z,10998.0,week_in_november,WTTEXUS2
+eia_petroleum_trade_weekly,eia:WCREXUS2,flow,2026-11-13T00:00:00Z,4488.0,week_in_november,WCREXUS2
+eia_petroleum_trade_weekly,eia:WRPEXUS2,flow,2025-11-21T00:00:00Z,7732.0,week_in_november,WRPEXUS2
+eia_petroleum_trade_weekly,eia:WRPEXUS2,flow,2026-11-06T00:00:00Z,7543.0,week_in_november,WRPEXUS2
+eia_petroleum_trade_weekly,eia:WCREXUS2,flow,2026-11-20T00:00:00Z,3269.0,week_in_november,WCREXUS2
+eia_petroleum_trade_weekly,eia:WRPEXUS2,flow,2026-11-20T00:00:00Z,7932.0,week_in_november,WRPEXUS2
+eia_petroleum_trade_weekly,eia:WTTEXUS2,flow,2026-11-20T00:00:00Z,11201.0,week_in_november,WTTEXUS2
+eia_petroleum_trade_weekly,eia:WCREXUS2,flow,2025-11-28T00:00:00Z,3613.0,week_in_november,WCREXUS2
+eia_petroleum_trade_weekly,eia:WCREXUS2,flow,2025-11-14T00:00:00Z,4158.0,week_in_november,WCREXUS2
+eia_petroleum_trade_weekly,eia:WRPEXUS2,flow,2025-11-14T00:00:00Z,6988.0,week_in_november,WRPEXUS2
+eia_petroleum_trade_weekly,eia:WTTEXUS2,flow,2025-11-21T00:00:00Z,11330.0,week_in_november,WTTEXUS2
+eia_petroleum_trade_weekly,eia:WRPEXUS2,flow,2026-11-27T00:00:00Z,7513.0,week_in_november,WRPEXUS2
+eia_petroleum_trade_weekly,eia:WTTEXUS2,flow,2025-11-07T00:00:00Z,10024.0,week_in_november,WTTEXUS2
+eia_petroleum_trade_weekly,eia:WRPEXUS2,flow,2026-11-13T00:00:00Z,7376.0,week_in_november,WRPEXUS2
+eia_petroleum_trade_weekly,eia:WRPEXUS2,flow,2025-11-07T00:00:00Z,7208.0,week_in_november,WRPEXUS2
+eia_petroleum_trade_weekly,eia:WCREXUS2,flow,2026-11-27T00:00:00Z,3722.0,week_in_november,WCREXUS2
+eia_petroleum_trade_weekly,eia:WRPEXUS2,flow,2025-11-28T00:00:00Z,7507.0,week_in_november,WRPEXUS2
+eia_petroleum_trade_weekly,eia:WTTEXUS2,flow,2025-11-28T00:00:00Z,11120.0,week_in_november,WTTEXUS2
+eia_petroleum_trade_weekly,eia:WCREXUS2,flow,2026-11-06T00:00:00Z,3455.0,week_in_november,WCREXUS2

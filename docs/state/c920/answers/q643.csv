@@ -1,0 +1,20 @@
+# Chain 920, q643: What did America's power plants pay for natural gas delivered last December, against the December before?
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
+# Careful: Answered in part: the warehouse's EIA-923 receipts table holds 2025 only, so December 2024 is not held. Held: each month of 2025, the cost of natural gas delivered to power plants weighted by its heat (Mcf times MMBtu per Mcf), USD per MMBtu (EIA's cents divided by 100). EIA withholds the cost of many receipts ('.'), about half the gas by heat, mostly at plants not regulated as utilities: they are counted and left out, so the price is that of the receipts with a cost. Rows: each month's weighted price, built from the receipts.
+# eia923_fuel_receipts: Retrieved: 20261023T064121Z (UTC) by warehouse/connectors/eia923_receipts.py
+# eia923_fuel_receipts: Source: eia:eia923:fuel_receipts U.S. Energy Information Administration, Form EIA-923, Schedule 2 (page 5, fuel receipts and costs), https://www.eia.gov/electricity/data/eia923/
+# eia923_fuel_receipts: File holds 36733 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia923_fuel_receipts,eia923_fuel_receipts:natural_gas,usd_per_mmbtu_weighted,2025-01-01T00:00:00Z,5.513695208929327,m,1
+eia923_fuel_receipts,eia923_fuel_receipts:natural_gas,usd_per_mmbtu_weighted,2025-02-01T00:00:00Z,4.8410800433313055,m,2
+eia923_fuel_receipts,eia923_fuel_receipts:natural_gas,usd_per_mmbtu_weighted,2025-03-01T00:00:00Z,4.425791710123512,m,3
+eia923_fuel_receipts,eia923_fuel_receipts:natural_gas,usd_per_mmbtu_weighted,2025-04-01T00:00:00Z,3.8715882127037635,m,4
+eia923_fuel_receipts,eia923_fuel_receipts:natural_gas,usd_per_mmbtu_weighted,2025-05-01T00:00:00Z,3.5815560570482194,m,5
+eia923_fuel_receipts,eia923_fuel_receipts:natural_gas,usd_per_mmbtu_weighted,2025-06-01T00:00:00Z,3.6059883111351847,m,6
+eia923_fuel_receipts,eia923_fuel_receipts:natural_gas,usd_per_mmbtu_weighted,2025-07-01T00:00:00Z,3.7266372220971973,m,7
+eia923_fuel_receipts,eia923_fuel_receipts:natural_gas,usd_per_mmbtu_weighted,2025-08-01T00:00:00Z,3.413564149103497,m,8
+eia923_fuel_receipts,eia923_fuel_receipts:natural_gas,usd_per_mmbtu_weighted,2025-09-01T00:00:00Z,3.3184609075086042,m,9
+eia923_fuel_receipts,eia923_fuel_receipts:natural_gas,usd_per_mmbtu_weighted,2025-10-01T00:00:00Z,3.3466198406208143,m,10
+eia923_fuel_receipts,eia923_fuel_receipts:natural_gas,usd_per_mmbtu_weighted,2025-11-01T00:00:00Z,4.0794111729992615,m,11
+eia923_fuel_receipts,eia923_fuel_receipts:natural_gas,usd_per_mmbtu_weighted,2025-12-01T00:00:00Z,4.993192368502417,m,12
+eia923_fuel_receipts,eia923_fuel_receipts:natural_gas,usd_per_mmbtu_weighted,2025-01-01T00:00:00Z,4.007577454440963,yr,2025

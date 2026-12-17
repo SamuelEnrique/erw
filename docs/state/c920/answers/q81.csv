@@ -1,0 +1,33 @@
+# Chain 920, q81: Did Texas use more electricity in the first two weeks of this December than in the same days of last December?
+# Built by docs/state/c920/answers/build_g.py, 2026-12-15T14:38:10Z
+# Careful: ERCOT's balancing area in EIA-930, EIA's daily totals, 1 to 13 December of each year (the table's last day is 2026-12-13). The weather does most of any two weeks.
+# eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia930_daily_demand: Retrieved: 20261214T162116Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (330 rows pulled this run and merged; the earlier days as the earlier runs wrote them)
+# eia930_daily_demand: Source: eia930:daily_demand U.S. Energy Information Administration, Form EIA-930, daily demand by balancing authority (API route electricity/rto/daily-region-data, type D), https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_daily_demand,eia930:ERCO,demand_mwh,2025-12-01T00:00:00Z,1317784.0,d25,2025-12-01
+eia930_daily_demand,eia930:ERCO,demand_mwh,2025-12-02T00:00:00Z,1341780.0,d25,2025-12-02
+eia930_daily_demand,eia930:ERCO,demand_mwh,2025-12-03T00:00:00Z,1289738.0,d25,2025-12-03
+eia930_daily_demand,eia930:ERCO,demand_mwh,2025-12-04T00:00:00Z,1292687.0,d25,2025-12-04
+eia930_daily_demand,eia930:ERCO,demand_mwh,2025-12-05T00:00:00Z,1288120.0,d25,2025-12-05
+eia930_daily_demand,eia930:ERCO,demand_mwh,2025-12-06T00:00:00Z,1196909.0,d25,2025-12-06
+eia930_daily_demand,eia930:ERCO,demand_mwh,2025-12-07T00:00:00Z,1161649.0,d25,2025-12-07
+eia930_daily_demand,eia930:ERCO,demand_mwh,2025-12-08T00:00:00Z,1263198.0,d25,2025-12-08
+eia930_daily_demand,eia930:ERCO,demand_mwh,2025-12-09T00:00:00Z,1261078.0,d25,2025-12-09
+eia930_daily_demand,eia930:ERCO,demand_mwh,2025-12-10T00:00:00Z,1199769.0,d25,2025-12-10
+eia930_daily_demand,eia930:ERCO,demand_mwh,2025-12-11T00:00:00Z,1185252.0,d25,2025-12-11
+eia930_daily_demand,eia930:ERCO,demand_mwh,2025-12-12T00:00:00Z,1149950.0,d25,2025-12-12
+eia930_daily_demand,eia930:ERCO,demand_mwh,2025-12-13T00:00:00Z,1139631.0,d25,2025-12-13
+eia930_daily_demand,eia930:ERCO,demand_mwh,2026-12-01T00:00:00Z,1231705.0,d26,2026-12-01
+eia930_daily_demand,eia930:ERCO,demand_mwh,2026-12-02T00:00:00Z,1202104.0,d26,2026-12-02
+eia930_daily_demand,eia930:ERCO,demand_mwh,2026-12-03T00:00:00Z,1239164.0,d26,2026-12-03
+eia930_daily_demand,eia930:ERCO,demand_mwh,2026-12-04T00:00:00Z,1251175.0,d26,2026-12-04
+eia930_daily_demand,eia930:ERCO,demand_mwh,2026-12-05T00:00:00Z,1262343.0,d26,2026-12-05
+eia930_daily_demand,eia930:ERCO,demand_mwh,2026-12-06T00:00:00Z,1199321.0,d26,2026-12-06
+eia930_daily_demand,eia930:ERCO,demand_mwh,2026-12-07T00:00:00Z,1212572.0,d26,2026-12-07
+eia930_daily_demand,eia930:ERCO,demand_mwh,2026-12-08T00:00:00Z,1277823.0,d26,2026-12-08
+eia930_daily_demand,eia930:ERCO,demand_mwh,2026-12-09T00:00:00Z,1239150.0,d26,2026-12-09
+eia930_daily_demand,eia930:ERCO,demand_mwh,2026-12-10T00:00:00Z,1255956.0,d26,2026-12-10
+eia930_daily_demand,eia930:ERCO,demand_mwh,2026-12-11T00:00:00Z,1270232.0,d26,2026-12-11
+eia930_daily_demand,eia930:ERCO,demand_mwh,2026-12-12T00:00:00Z,1185044.0,d26,2026-12-12
+eia930_daily_demand,eia930:ERCO,demand_mwh,2026-12-13T00:00:00Z,1217246.0,d26,2026-12-13

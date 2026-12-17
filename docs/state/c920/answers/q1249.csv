@@ -1,0 +1,19 @@
+# Chain 920, q1249: In which month of 2025 did America's nuclear plants run least hard, and how hard against their best month?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
+# Careful: EIA's Electric Power Annual, table 4.8.A, the capacity factor of US nuclear plants each month of 2025: what they made over what they could have made running flat out. The table does not say why a month was low; spring and autumn are when plants are usually refuelled.
+# eia_capacity_factors_monthly: Retrieved: 20261023T140950Z (UTC) by warehouse/connectors/eia_epa_tables.py; the workbooks retrieved 2026-10-23T14:07:24Z, last modified 2026-10-19T22:48:21Z
+# eia_capacity_factors_monthly: Source: eia:electric_power_annual U.S. Energy Information Administration, Electric Power Annual, https://www.eia.gov/electricity/annual/
+# eia_capacity_factors_monthly: File holds 1224 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_capacity_factors_monthly,eia_epa_cf:nuclear:all,capacity_factor,2025-01-01T00:00:00Z,0.983,US nuclear plants' capacity factor (ratio),2025-01
+eia_capacity_factors_monthly,eia_epa_cf:nuclear:all,capacity_factor,2025-02-01T00:00:00Z,0.936,US nuclear plants' capacity factor (ratio),2025-02
+eia_capacity_factors_monthly,eia_epa_cf:nuclear:all,capacity_factor,2025-03-01T00:00:00Z,0.854,US nuclear plants' capacity factor (ratio),2025-03
+eia_capacity_factors_monthly,eia_epa_cf:nuclear:all,capacity_factor,2025-04-01T00:00:00Z,0.818,US nuclear plants' capacity factor (ratio),2025-04
+eia_capacity_factors_monthly,eia_epa_cf:nuclear:all,capacity_factor,2025-05-01T00:00:00Z,0.849,US nuclear plants' capacity factor (ratio),2025-05
+eia_capacity_factors_monthly,eia_epa_cf:nuclear:all,capacity_factor,2025-06-01T00:00:00Z,0.934,US nuclear plants' capacity factor (ratio),2025-06
+eia_capacity_factors_monthly,eia_epa_cf:nuclear:all,capacity_factor,2025-07-01T00:00:00Z,0.967,US nuclear plants' capacity factor (ratio),2025-07
+eia_capacity_factors_monthly,eia_epa_cf:nuclear:all,capacity_factor,2025-08-01T00:00:00Z,0.966,US nuclear plants' capacity factor (ratio),2025-08
+eia_capacity_factors_monthly,eia_epa_cf:nuclear:all,capacity_factor,2025-09-01T00:00:00Z,0.924,US nuclear plants' capacity factor (ratio),2025-09
+eia_capacity_factors_monthly,eia_epa_cf:nuclear:all,capacity_factor,2025-10-01T00:00:00Z,0.81,US nuclear plants' capacity factor (ratio),2025-10
+eia_capacity_factors_monthly,eia_epa_cf:nuclear:all,capacity_factor,2025-11-01T00:00:00Z,0.902,US nuclear plants' capacity factor (ratio),2025-11
+eia_capacity_factors_monthly,eia_epa_cf:nuclear:all,capacity_factor,2025-12-01T00:00:00Z,0.992,US nuclear plants' capacity factor (ratio),2025-12

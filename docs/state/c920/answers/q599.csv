@@ -1,0 +1,43 @@
+# Chain 920, q599: In which European country does electricity make up the largest share of the energy people and firms use?
+# Built by docs/state/c920/answers/build_af.py, 2026-12-16T11:06:53Z
+# Careful: Eurostat nrg_ind_re, rate of electrification of final energy consumption (FC_E), %, 2023 (the newest year), every country held; the aggregates (codes beginning EU or EA) are left out and the EU27's own line is given beside. Iceland and Norway are not members of the EU.
+# eurostat_electrification_rate_annual: Retrieved: 20261026T043745Z (UTC) by warehouse/connectors/eurostat_electrification.py; the file retrieved 2026-10-26T04:34:41Z
+# eurostat_electrification_rate_annual: Source: eurostat:nrg_ind_re Eurostat, Rate of electrification by end-user (nrg_ind_re), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_re/default/table
+# eurostat_electrification_rate_annual: File holds 38269 rows, 1990-01-01T00:00:00Z to 2023-01-01T00:00:00Z. This run wrote 38269 rows: 38269 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_electrification_rate_annual,eurostat_electrification:AL:FC_E,electrification_rate,2023-01-01T00:00:00Z,29.648,c,AL
+eurostat_electrification_rate_annual,eurostat_electrification:AT:FC_E,electrification_rate,2023-01-01T00:00:00Z,22.286,c,AT
+eurostat_electrification_rate_annual,eurostat_electrification:BE:FC_E,electrification_rate,2023-01-01T00:00:00Z,21.31,c,BE
+eurostat_electrification_rate_annual,eurostat_electrification:BG:FC_E,electrification_rate,2023-01-01T00:00:00Z,27.399,c,BG
+eurostat_electrification_rate_annual,eurostat_electrification:CY:FC_E,electrification_rate,2023-01-01T00:00:00Z,26.031,c,CY
+eurostat_electrification_rate_annual,eurostat_electrification:CZ:FC_E,electrification_rate,2023-01-01T00:00:00Z,21.058,c,CZ
+eurostat_electrification_rate_annual,eurostat_electrification:DE:FC_E,electrification_rate,2023-01-01T00:00:00Z,21.701,c,DE
+eurostat_electrification_rate_annual,eurostat_electrification:DK:FC_E,electrification_rate,2023-01-01T00:00:00Z,20.117,c,DK
+eurostat_electrification_rate_annual,eurostat_electrification:EE:FC_E,electrification_rate,2023-01-01T00:00:00Z,20.117,c,EE
+eurostat_electrification_rate_annual,eurostat_electrification:EL:FC_E,electrification_rate,2023-01-01T00:00:00Z,26.282,c,EL
+eurostat_electrification_rate_annual,eurostat_electrification:ES:FC_E,electrification_rate,2023-01-01T00:00:00Z,24.658,c,ES
+eurostat_electrification_rate_annual,eurostat_electrification:FI:FC_E,electrification_rate,2023-01-01T00:00:00Z,28.401,c,FI
+eurostat_electrification_rate_annual,eurostat_electrification:FR:FC_E,electrification_rate,2023-01-01T00:00:00Z,26.589,c,FR
+eurostat_electrification_rate_annual,eurostat_electrification:HR:FC_E,electrification_rate,2023-01-01T00:00:00Z,20.258,c,HR
+eurostat_electrification_rate_annual,eurostat_electrification:HU:FC_E,electrification_rate,2023-01-01T00:00:00Z,20.882,c,HU
+eurostat_electrification_rate_annual,eurostat_electrification:IE:FC_E,electrification_rate,2023-01-01T00:00:00Z,24.786,c,IE
+eurostat_electrification_rate_annual,eurostat_electrification:IS:FC_E,electrification_rate,2023-01-01T00:00:00Z,53.422,c,IS
+eurostat_electrification_rate_annual,eurostat_electrification:IT:FC_E,electrification_rate,2023-01-01T00:00:00Z,22.107,c,IT
+eurostat_electrification_rate_annual,eurostat_electrification:LT:FC_E,electrification_rate,2023-01-01T00:00:00Z,16.501,c,LT
+eurostat_electrification_rate_annual,eurostat_electrification:LU:FC_E,electrification_rate,2023-01-01T00:00:00Z,17.811,c,LU
+eurostat_electrification_rate_annual,eurostat_electrification:LV:FC_E,electrification_rate,2023-01-01T00:00:00Z,14.327,c,LV
+eurostat_electrification_rate_annual,eurostat_electrification:MD:FC_E,electrification_rate,2023-01-01T00:00:00Z,14.533,c,MD
+eurostat_electrification_rate_annual,eurostat_electrification:ME:FC_E,electrification_rate,2023-01-01T00:00:00Z,30.685,c,ME
+eurostat_electrification_rate_annual,eurostat_electrification:MK:FC_E,electrification_rate,2023-01-01T00:00:00Z,26.959,c,MK
+eurostat_electrification_rate_annual,eurostat_electrification:MT:FC_E,electrification_rate,2023-01-01T00:00:00Z,39.156,c,MT
+eurostat_electrification_rate_annual,eurostat_electrification:NL:FC_E,electrification_rate,2023-01-01T00:00:00Z,22.907,c,NL
+eurostat_electrification_rate_annual,eurostat_electrification:NO:FC_E,electrification_rate,2023-01-01T00:00:00Z,50.571,c,NO
+eurostat_electrification_rate_annual,eurostat_electrification:PL:FC_E,electrification_rate,2023-01-01T00:00:00Z,16.611,c,PL
+eurostat_electrification_rate_annual,eurostat_electrification:PT:FC_E,electrification_rate,2023-01-01T00:00:00Z,25.867,c,PT
+eurostat_electrification_rate_annual,eurostat_electrification:RO:FC_E,electrification_rate,2023-01-01T00:00:00Z,15.294,c,RO
+eurostat_electrification_rate_annual,eurostat_electrification:RS:FC_E,electrification_rate,2023-01-01T00:00:00Z,26.558,c,RS
+eurostat_electrification_rate_annual,eurostat_electrification:SE:FC_E,electrification_rate,2023-01-01T00:00:00Z,33.167,c,SE
+eurostat_electrification_rate_annual,eurostat_electrification:SI:FC_E,electrification_rate,2023-01-01T00:00:00Z,23.483,c,SI
+eurostat_electrification_rate_annual,eurostat_electrification:SK:FC_E,electrification_rate,2023-01-01T00:00:00Z,19.914,c,SK
+eurostat_electrification_rate_annual,eurostat_electrification:TR:FC_E,electrification_rate,2023-01-01T00:00:00Z,22.259,c,TR
+eurostat_electrification_rate_annual,eurostat_electrification:EU27_2020:FC_E,electrification_rate,2023-01-01T00:00:00Z,22.917,eu,EU27_2020

@@ -1,0 +1,140 @@
+# Chain 920, q718: How many miles of pipeline carry propane and the other gas liquids that heat homes in winter, and where do they run?
+# Built by docs/state/c920/answers/build_al.py, 2026-12-16T14:59:34Z
+# Careful: Answered in part: EIA's HGL pipelines layer (interstate trunk lines and selected intrastate lines, updated January 2020), each line's length on a sphere as the ERW computed it. No state is held, only each line's midpoint, so where they run is not said here. The lines carry propane, ethane, butanes and other liquids, not only heating fuel.
+# eia_hgl_pipelines: Retrieved: 20261120T024904Z (UTC) by warehouse/connectors/hifld_lines.py get; built 20261120T030904Z (UTC) by its build
+# eia_hgl_pipelines: Source: eia:hgl_pipelines U.S. Energy Information Administration, HGL Pipelines (updated January 2020), as served by Penn State's PASDA: https://mapservices.pasda.psu.edu/server/rest/services/pasda/HIFLD_FEMA/MapServer/47/query, in batches (sha256 9e3a5b3a06958a436d3ef6c34e192f11ba8824502006e9ba0b41728ca2a7256b, saved at warehouse/raw/hifld_lines/20261120T024611Z/hgl.geojson)
+# eia_hgl_pipelines: File holds 133 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_hgl_pipelines,eia:hgl_pipeline:1,length_km,,984.55,km,Shin Oak Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:2,length_km,,111.34,km,Cochin Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:3,length_km,,1411.55,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:4,length_km,,692.92,km,Seminole
+eia_hgl_pipelines,eia:hgl_pipeline:5,length_km,,799.36,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:6,length_km,,263.21,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:7,length_km,,1136.27,km,Dixie
+eia_hgl_pipelines,eia:hgl_pipeline:8,length_km,,957.05,km,Arbuckle
+eia_hgl_pipelines,eia:hgl_pipeline:9,length_km,,301.37,km,Dixie
+eia_hgl_pipelines,eia:hgl_pipeline:10,length_km,,357.12,km,Buckeye
+eia_hgl_pipelines,eia:hgl_pipeline:11,length_km,,146.26,km,Buckeye
+eia_hgl_pipelines,eia:hgl_pipeline:12,length_km,,132.27,km,Buckeye
+eia_hgl_pipelines,eia:hgl_pipeline:13,length_km,,177.77,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:14,length_km,,256.71,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:15,length_km,,841.4,km,Chapparal
+eia_hgl_pipelines,eia:hgl_pipeline:16,length_km,,751.12,km,Skelly-Belvieu
+eia_hgl_pipelines,eia:hgl_pipeline:17,length_km,,145.35,km,TEPPCO
+eia_hgl_pipelines,eia:hgl_pipeline:18,length_km,,143.1,km,Dixie
+eia_hgl_pipelines,eia:hgl_pipeline:19,length_km,,1133.46,km,Blue Line
+eia_hgl_pipelines,eia:hgl_pipeline:20,length_km,,293.9,km,East Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:21,length_km,,624.2,km,Wattenberg
+eia_hgl_pipelines,eia:hgl_pipeline:22,length_km,,1089.6,km,North System
+eia_hgl_pipelines,eia:hgl_pipeline:23,length_km,,325.88,km,North System
+eia_hgl_pipelines,eia:hgl_pipeline:24,length_km,,81.79,km,Paola-Kansas City
+eia_hgl_pipelines,eia:hgl_pipeline:25,length_km,,1142.09,km,SouthTex 66
+eia_hgl_pipelines,eia:hgl_pipeline:26,length_km,,1173.77,km,West Texas LPG
+eia_hgl_pipelines,eia:hgl_pipeline:27,length_km,,315.75,km,West Texas LPG
+eia_hgl_pipelines,eia:hgl_pipeline:28,length_km,,153.89,km,West Texas LPG
+eia_hgl_pipelines,eia:hgl_pipeline:29,length_km,,974.46,km,West Texas Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:30,length_km,,178.71,km,West Texas Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:31,length_km,,51.68,km,West Texas Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:32,length_km,,62.57,km,West Texas Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:33,length_km,,438.94,km,Rio Grande
+eia_hgl_pipelines,eia:hgl_pipeline:34,length_km,,215.0,km,Cajun-Sibon I
+eia_hgl_pipelines,eia:hgl_pipeline:35,length_km,,331.39,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:36,length_km,,866.73,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:37,length_km,,654.07,km,Buckeye
+eia_hgl_pipelines,eia:hgl_pipeline:38,length_km,,1187.09,km,Overland Pass
+eia_hgl_pipelines,eia:hgl_pipeline:39,length_km,,232.55,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:40,length_km,,2594.2,km,TEPPCO
+eia_hgl_pipelines,eia:hgl_pipeline:41,length_km,,220.42,km,Buckeye
+eia_hgl_pipelines,eia:hgl_pipeline:42,length_km,,312.23,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:43,length_km,,712.51,km,East Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:44,length_km,,532.15,km,Mariner East 2
+eia_hgl_pipelines,eia:hgl_pipeline:45,length_km,,63.29,km,Cornerstone
+eia_hgl_pipelines,eia:hgl_pipeline:46,length_km,,227.43,km,Sparta to Lima
+eia_hgl_pipelines,eia:hgl_pipeline:47,length_km,,322.23,km,Utopia East
+eia_hgl_pipelines,eia:hgl_pipeline:48,length_km,,82.2,km,Cochin Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:49,length_km,,406.48,km,TEPPCO
+eia_hgl_pipelines,eia:hgl_pipeline:50,length_km,,107.16,km,East Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:51,length_km,,98.78,km,East Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:52,length_km,,78.02,km,Stateline II  Lateral
+eia_hgl_pipelines,eia:hgl_pipeline:53,length_km,,141.05,km,Medford Hutchinson
+eia_hgl_pipelines,eia:hgl_pipeline:54,length_km,,362.36,km,NuStar LPG
+eia_hgl_pipelines,eia:hgl_pipeline:55,length_km,,367.26,km,LPG to Reynosa
+eia_hgl_pipelines,eia:hgl_pipeline:56,length_km,,273.58,km,LPG to Nuevo Laredo
+eia_hgl_pipelines,eia:hgl_pipeline:57,length_km,,1926.53,km,ATEX
+eia_hgl_pipelines,eia:hgl_pipeline:58,length_km,,600.05,km,Mariner West
+eia_hgl_pipelines,eia:hgl_pipeline:59,length_km,,449.85,km,Mariner East
+eia_hgl_pipelines,eia:hgl_pipeline:60,length_km,,154.22,km,Cajun-Sibon I
+eia_hgl_pipelines,eia:hgl_pipeline:61,length_km,,1214.77,km,Southern Hills
+eia_hgl_pipelines,eia:hgl_pipeline:62,length_km,,622.18,km,Front Range Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:63,length_km,,910.25,km,Texas Express NGL Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:64,length_km,,774.65,km,Bakken NGL Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:65,length_km,,831.25,km,Sterling III
+eia_hgl_pipelines,eia:hgl_pipeline:66,length_km,,1042.22,km,Sand Hills
+eia_hgl_pipelines,eia:hgl_pipeline:67,length_km,,653.6,km,Vantage Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:68,length_km,,2461.88,km,Cochin Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:69,length_km,,652.77,km,Vantage Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:70,length_km,,303.12,km,AEGS - East Leg
+eia_hgl_pipelines,eia:hgl_pipeline:71,length_km,,168.76,km,AEGS - North Leg
+eia_hgl_pipelines,eia:hgl_pipeline:72,length_km,,363.75,km,AEGS - West Leg
+eia_hgl_pipelines,eia:hgl_pipeline:73,length_km,,1234.27,km,Canadian Mainline
+eia_hgl_pipelines,eia:hgl_pipeline:74,length_km,,1025.01,km,Powder River
+eia_hgl_pipelines,eia:hgl_pipeline:75,length_km,,179.94,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:76,length_km,,263.96,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:77,length_km,,162.69,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:78,length_km,,129.42,km,Aegis
+eia_hgl_pipelines,eia:hgl_pipeline:79,length_km,,194.2,km,Aegis
+eia_hgl_pipelines,eia:hgl_pipeline:80,length_km,,82.83,km,ATEX
+eia_hgl_pipelines,eia:hgl_pipeline:81,length_km,,394.24,km,Rio (Reversal)
+eia_hgl_pipelines,eia:hgl_pipeline:82,length_km,,63.29,km,Cornerstone
+eia_hgl_pipelines,eia:hgl_pipeline:83,length_km,,353.44,km,Powder River
+eia_hgl_pipelines,eia:hgl_pipeline:84,length_km,,55.5,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:85,length_km,,44.39,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:86,length_km,,85.96,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:87,length_km,,251.23,km,Tri-States Mainline
+eia_hgl_pipelines,eia:hgl_pipeline:88,length_km,,8.19,km,Tri-States Chevron Interconnector
+eia_hgl_pipelines,eia:hgl_pipeline:89,length_km,,239.68,km,Overland Pass
+eia_hgl_pipelines,eia:hgl_pipeline:90,length_km,,390.49,km,TEPPCO
+eia_hgl_pipelines,eia:hgl_pipeline:91,length_km,,155.75,km,TEPPCO
+eia_hgl_pipelines,eia:hgl_pipeline:92,length_km,,143.79,km,TEPPCO
+eia_hgl_pipelines,eia:hgl_pipeline:93,length_km,,2.74,km,Cochin Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:94,length_km,,51.09,km,Panola Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:95,length_km,,281.22,km,Panola Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:96,length_km,,377.3,km,Shoup-Mt. Belvieu
+eia_hgl_pipelines,eia:hgl_pipeline:97,length_km,,62.7,km,Shoup-Mt. Belvieu
+eia_hgl_pipelines,eia:hgl_pipeline:98,length_km,,29.12,km,Shoup-Mt. Belvieu
+eia_hgl_pipelines,eia:hgl_pipeline:99,length_km,,265.81,km,Wisconsin Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:100,length_km,,3.31,km,Cochin Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:101,length_km,,19.71,km,Ohio Valley Midstream
+eia_hgl_pipelines,eia:hgl_pipeline:102,length_km,,54.27,km,Ohio Valley Midstream
+eia_hgl_pipelines,eia:hgl_pipeline:103,length_km,,13.39,km,Utica East Ohio Midstream
+eia_hgl_pipelines,eia:hgl_pipeline:104,length_km,,46.71,km,Utica East Ohio Midstream
+eia_hgl_pipelines,eia:hgl_pipeline:105,length_km,,9.63,km,Utica East Ohio Midstream
+eia_hgl_pipelines,eia:hgl_pipeline:106,length_km,,73.23,km,Seneca to Hopedale
+eia_hgl_pipelines,eia:hgl_pipeline:107,length_km,,64.7,km,Hopedale to Majorsville
+eia_hgl_pipelines,eia:hgl_pipeline:108,length_km,,127.1,km,Sherwood to Houston
+eia_hgl_pipelines,eia:hgl_pipeline:109,length_km,,38.35,km,Mariner West to Keystone
+eia_hgl_pipelines,eia:hgl_pipeline:110,length_km,,572.7,km,Dixie
+eia_hgl_pipelines,eia:hgl_pipeline:111,length_km,,366.58,km,Ethane Header
+eia_hgl_pipelines,eia:hgl_pipeline:112,length_km,,130.11,km,Midstream Ethane Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:113,length_km,,750.03,km,Mid-America Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:114,length_km,,28.75,km,Bayou Ethane Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:115,length_km,,421.25,km,Bayou Ethane Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:116,length_km,,7.52,km,Bayou Ethane Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:117,length_km,,320.64,km,Lou-Tex NGL Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:118,length_km,,84.58,km,Bayou Ethane Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:119,length_km,,1362.41,km,Elk Creek Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:120,length_km,,96.66,km,Cayenne Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:121,length_km,,999.0,km,EPIC Y-Grade Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:122,length_km,,160.58,km,Seminole
+eia_hgl_pipelines,eia:hgl_pipeline:123,length_km,,149.79,km,Seminole
+eia_hgl_pipelines,eia:hgl_pipeline:124,length_km,,49.19,km,Shin Oak Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:125,length_km,,417.04,km,Grand Prix Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:126,length_km,,531.69,km,Grand Prix Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:127,length_km,,408.31,km,Grand Prix Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:128,length_km,,11.78,km,Utica East Ohio Midstream
+eia_hgl_pipelines,eia:hgl_pipeline:129,length_km,,81.05,km,Monarch Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:130,length_km,,212.42,km,Grand Prix Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:131,length_km,,845.44,km,White Cliffs Pipeline
+eia_hgl_pipelines,eia:hgl_pipeline:132,length_km,,1510.45,km,Lakehead
+eia_hgl_pipelines,eia:hgl_pipeline:133,length_km,,51.34,km,Ascension Pipeline

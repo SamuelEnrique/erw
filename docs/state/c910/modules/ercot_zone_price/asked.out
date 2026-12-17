@@ -1,0 +1,40 @@
+====================================================================================================
+nf05 | Which ERCOT load zone had the highest average day-ahead price in 2025?
+log: research: ercot_zone_price picked (its words: ercot, load zone, price) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_zone_price | answers: Which ERCOT load zone had the highest mean day-ahead price in 2025?
+sentence: Of ERCOT's 8 load zones held for 2025, the mean day-ahead price was highest in West (LZ_WEST), USD 42.72 per MWh, and lowest in South (LZ_SOUTH), USD 33.33, USD 9.39 apart
+why: ERCOT's load zone settlement point prices (ercot_zone_prices_history), day-ahead, over ERCOT's operating year 2025 on Central prevailing time: the plain mean of each zone's hourly prices. Each zone: West (LZ_WEST) USD 42.72; LCRA (LZ_LCRA) USD 38.17; CPS Energy, San Antonio (LZ_CPS) USD 37.09; Austin Energy (LZ_AEN) USD 36.94; Houston (LZ_HOUSTON) USD 34.57; Rayburn (LZ_RAYBN) USD 33.68; North (LZ_NORTH) USD 33.40; South (LZ_SOUTH) USD 33.33. The real-time price is held for the four competitive zones (Houston, North, South, West) and is read when asked.
+numbers: {"zones": 8, "high_zone": "LZ_WEST", "high_usd": 42.716087, "low_zone": "LZ_SOUTH", "low_usd": 33.327444, "apart_usd": 9.388643}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_zone_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-10-07"}
+seconds: 7.0
+====================================================================================================
+z2 | Which ERCOT load zone was cheapest in real-time in 2024?
+log: research: ercot_zone_price picked (its words: ercot, load zone, price) || research: the Python file printed 4 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_zone_price | answers: Which ERCOT load zone had the lowest mean real-time price in 2024?
+sentence: Of ERCOT's 4 load zones held for 2024, the mean real-time price was lowest in North (LZ_NORTH), USD 26.41 per MWh, and highest in West (LZ_WEST), USD 35.71, USD 9.30 apart
+why: ERCOT's load zone settlement point prices (ercot_zone_prices_history), real-time, over ERCOT's operating year 2024 on Central prevailing time: the plain mean of each zone's 15-minute prices. Each zone: West (LZ_WEST) USD 35.71; South (LZ_SOUTH) USD 30.43; Houston (LZ_HOUSTON) USD 27.20; North (LZ_NORTH) USD 26.41.
+numbers: {"zones": 4, "high_zone": "LZ_WEST", "high_usd": 35.711317, "low_zone": "LZ_NORTH", "low_usd": 26.409989, "apart_usd": 9.301328}
+python all matched: True | 4 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_zone_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-10-07"}
+seconds: 9.3
+====================================================================================================
+z3 | What was the mean day-ahead price across ERCOT's load zones in 2026?
+log: research: ercot_zone_price picked (its words: ercot, load zone, price) || research: ercot_zone_price not answered (2026 is not over in the table (its newest interval held is 2026-11-07 23:00 Central))
+REFUSED: The warehouse holds no table that answers this question as it is asked. Not held: 2026 is not over in the table (its newest interval held is 2026-11-07 23:00 Central).
+seconds: 6.1
+====================================================================================================
+z4 | Which ERCOT load zone had the highest day-ahead price in July 2025?
+log: research: not answered (period: ['Which ERCOT load zone had the highest (or lowest) mean day-ahead or real-time price over a year?', 'July'])
+REFUSED: The warehouse cannot answer this as it is asked: it names July, and the nearest answer it holds covers its own span ("Which ERCOT load zone had the highest (or lowest) mean day-ahead or real-time price over a year?").
+seconds: 0.0
+====================================================================================================
+z5 | What was the mean day-ahead and real-time price at ERCOT's North hub over 2025, and the gap between them?
+log: research: ercot_hub_price picked (its words: ercot, hub, price) || research: the Python file printed 15 numbers, all matched; Stata not run here (no Stata on this machine)
+id: ercot_hub_price | answers: What were the mean day-ahead and real-time prices at ERCOT's North hub over 2025, and the gap between them? (the year named)
+sentence: Over 2025, the day-ahead price at ERCOT's North hub averaged USD 32.94 per MWh and the real-time price USD 32.02, so day-ahead ran USD 0.93 above real-time
+why: ERCOT's settlement point prices at the hub (HB_NORTH), as the warehouse holds them: the plain mean of the 8,760 day-ahead hours and of the 35,040 real-time 15-minute intervals of 2025 in Central prevailing time (the year named); not weighted by load. The highest real-time interval was USD 3,740.11, beginning 7 April 2025, 06:45 Central; 949 intervals were below zero.
+numbers: {"dam_hours": 8760, "rtm_intervals": 35040, "dam_mean_usd": 32.94201712328767, "rtm_mean_usd": 32.015822488584476, "gap_usd": 0.9261946347031937, "rtm_max_usd": 3740.11, "rtm_max_interval_utc": "2025-04-07T11:45:00Z", "dam_max_usd": 913.72, "dam_max_hour_utc": "2025-02-20T13:00:00Z", "rtm_min_usd": -32.95, "rtm_min_interval_utc": "2025-01-05T08:45:00Z", "dam_min_usd": 0.0, "dam_min_hour_utc": "2025-01-05T08:00:00Z", "rtm_min_count": 1, "dam_min_count": 5, "rtm_negative_intervals": 949, "rtm_hours_any_negative": 296, "rtm_hours_mean_negative": 224, "dam_hours_negative": 0}
+python all matched: True | 15 numbers | stata: not run here (no Stata on this machine)
+table: {"table": "ercot_all_hub_prices_history", "publisher": "ERCOT", "license": "public", "read": "2026-09-26"}
+seconds: 8.6

@@ -1,0 +1,21 @@
+# Chain 920, q717: In which states do the most customers buy their electricity from a company other than the one that delivers it?
+# Built by docs/state/c920/answers/build_al.py, 2026-12-16T14:59:34Z
+# Careful: Refused as asked: the table holds EIA-861's delivery companies of Texas only, so no state can be ranked. What is held instead: the customers of Texas's delivery companies in the newest year held, who buy their power from retail sellers.
+# eia861_delivery_only: Retrieved: 20261023T023345Z (UTC) by warehouse/connectors/eia861_delivery.py (the zips as saved by earlier runs)
+# eia861_delivery_only: Source: eia:eia861:delivery_companies U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Delivery_Companies_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_delivery_only: File holds 546 rows, one snapshot; the previous file held 546 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861_delivery_only,eia861:3278:TX:C:ERCO,residential_customers,2025-01-01T00:00:00Z,793896.0,residential_customers,eia861:3278:TX:C:ERCO
+eia861_delivery_only,eia861:3278:TX:C:ERCO,total_customers,2025-01-01T00:00:00Z,929438.0,total_customers,eia861:3278:TX:C:ERCO
+eia861_delivery_only,eia861:8901:TX:C:ERCO,residential_customers,2025-01-01T00:00:00Z,2529039.0,residential_customers,eia861:8901:TX:C:ERCO
+eia861_delivery_only,eia861:8901:TX:C:ERCO,total_customers,2025-01-01T00:00:00Z,2858029.0,total_customers,eia861:8901:TX:C:ERCO
+eia861_delivery_only,eia861:11292:TX:C:ERCO,residential_customers,2025-01-01T00:00:00Z,94738.0,residential_customers,eia861:11292:TX:C:ERCO
+eia861_delivery_only,eia861:11292:TX:C:ERCO,total_customers,2025-01-01T00:00:00Z,109490.0,total_customers,eia861:11292:TX:C:ERCO
+eia861_delivery_only,eia861:13830:TX:C:ERCO,residential_customers,2025-01-01T00:00:00Z,0.0,residential_customers,eia861:13830:TX:C:ERCO
+eia861_delivery_only,eia861:13830:TX:C:ERCO,total_customers,2025-01-01T00:00:00Z,1284.0,total_customers,eia861:13830:TX:C:ERCO
+eia861_delivery_only,eia861:20404:TX:C:ERCO,residential_customers,2025-01-01T00:00:00Z,158488.0,residential_customers,eia861:20404:TX:C:ERCO
+eia861_delivery_only,eia861:20404:TX:C:ERCO,total_customers,2025-01-01T00:00:00Z,201422.0,total_customers,eia861:20404:TX:C:ERCO
+eia861_delivery_only,eia861:40051:TX:C:ERCO,residential_customers,2025-01-01T00:00:00Z,237930.0,residential_customers,eia861:40051:TX:C:ERCO
+eia861_delivery_only,eia861:40051:TX:C:ERCO,total_customers,2025-01-01T00:00:00Z,281982.0,total_customers,eia861:40051:TX:C:ERCO
+eia861_delivery_only,eia861:44372:TX:C:ERCO,residential_customers,2025-01-01T00:00:00Z,3545814.0,residential_customers,eia861:44372:TX:C:ERCO
+eia861_delivery_only,eia861:44372:TX:C:ERCO,total_customers,2025-01-01T00:00:00Z,4084796.0,total_customers,eia861:44372:TX:C:ERCO

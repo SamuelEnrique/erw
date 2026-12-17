@@ -1,0 +1,51 @@
+# Chain 920, question q62: What happens to the grid at midnight on New Year's Eve: does use rise, fall or stay flat over the hours around it?
+# Rows read by docs/state/c920/answers/build_f.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# eia930_ba_demand_hourly: Retrieved: 20261215T061040Z (UTC) by warehouse/connectors/eia930_region_hourly.py
+# eia930_ba_demand_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_ba_demand_hourly: File holds 7897558 rows, 2018-07-01T04:00:00Z to 2026-12-15T07:00:00Z. Rebuilt whole by this run from the files above. Per row, source and x_file say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-02T04:00:00Z,17009.0,dec_23,2025-12-01 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-02T05:00:00Z,16267.0,dec_00,2025-12-02 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-03T04:00:00Z,16770.0,dec_23,2025-12-02 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-03T05:00:00Z,16083.0,dec_00,2025-12-03 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-04T04:00:00Z,17024.0,dec_23,2025-12-03 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-04T05:00:00Z,16302.0,dec_00,2025-12-04 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-05T04:00:00Z,18421.0,dec_23,2025-12-04 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-05T05:00:00Z,17773.0,dec_00,2025-12-05 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-06T04:00:00Z,18057.0,dec_23,2025-12-05 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-06T05:00:00Z,17309.0,dec_00,2025-12-06 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-07T04:00:00Z,16879.0,dec_23,2025-12-06 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-07T05:00:00Z,16299.0,dec_00,2025-12-07 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-08T04:00:00Z,16782.0,dec_23,2025-12-07 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-08T05:00:00Z,16235.0,dec_00,2025-12-08 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-09T04:00:00Z,19081.0,dec_23,2025-12-08 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-09T05:00:00Z,18325.0,dec_00,2025-12-09 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-10T04:00:00Z,18194.0,dec_23,2025-12-09 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-10T05:00:00Z,17367.0,dec_00,2025-12-10 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-11T04:00:00Z,17186.0,dec_23,2025-12-10 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-11T05:00:00Z,16462.0,dec_00,2025-12-11 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-12T04:00:00Z,18631.0,dec_23,2025-12-11 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-12T05:00:00Z,17897.0,dec_00,2025-12-12 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-13T04:00:00Z,18252.0,dec_23,2025-12-12 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-13T05:00:00Z,17548.0,dec_00,2025-12-13 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-14T04:00:00Z,17680.0,dec_23,2025-12-13 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-14T05:00:00Z,17061.0,dec_00,2025-12-14 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-15T04:00:00Z,19031.0,dec_23,2025-12-14 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-15T05:00:00Z,18348.0,dec_00,2025-12-15 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-16T04:00:00Z,19074.0,dec_23,2025-12-15 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-16T05:00:00Z,18263.0,dec_00,2025-12-16 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-17T04:00:00Z,18545.0,dec_23,2025-12-16 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-17T05:00:00Z,17756.0,dec_00,2025-12-17 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-18T04:00:00Z,17296.0,dec_23,2025-12-17 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-18T05:00:00Z,16588.0,dec_00,2025-12-18 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-19T04:00:00Z,16487.0,dec_23,2025-12-18 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-19T05:00:00Z,15638.0,dec_00,2025-12-19 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-20T04:00:00Z,17789.0,dec_23,2025-12-19 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2025-12-20T05:00:00Z,17108.0,dec_00,2025-12-20 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2026-01-01T01:00:00Z,20282.0,nye_20,2025-12-31 20:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2026-01-01T02:00:00Z,19477.0,nye_21,2025-12-31 21:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2026-01-01T03:00:00Z,18779.0,nye_22,2025-12-31 22:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2026-01-01T04:00:00Z,18173.0,nye_23,2025-12-31 23:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2026-01-01T05:00:00Z,17570.0,nye_00,2026-01-01 00:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2026-01-01T06:00:00Z,17118.0,nye_01,2026-01-01 01:00 Eastern
+eia930_ba_demand_hourly,eia930:NYIS,demand_mw,2026-01-01T07:00:00Z,16746.0,nye_02,2026-01-01 02:00 Eastern

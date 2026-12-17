@@ -1,0 +1,34 @@
+# Chain 920, q540: Which American industry uses the most energy?
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:51:56Z
+# Careful: EIA, 2022 Manufacturing Energy Consumption Survey (the newest held), Table 3.2, the US, fuel consumption for all purposes, TBtu, by three-digit NAICS industry, against EIA's own all-manufacturing row. Primary metals (331) is wider than steel. Table 3.2 counts energy used as fuel only: feedstock (nonfuel use, such as natural gas made into chemicals) is not in it, so chemicals' and refineries' whole use of energy is larger; some byproduct fuels are counted twice, as EIA's note to the table says (the header). Corrected 09:45 UTC: an earlier text said feedstock was counted.
+# eia_mecs_manufacturing: Retrieved: 20261023T183331Z (UTC) by warehouse/connectors/eia_mecs.py; the latest file retrieved 2026-10-23T18:28:03Z
+# eia_mecs_manufacturing: Source: eia:mecs U.S. Energy Information Administration, 2022 Manufacturing Energy Consumption Survey (Form EIA-846), https://www.eia.gov/consumption/manufacturing/data/2022/
+# eia_mecs_manufacturing: File holds 5363 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_mecs_manufacturing,mecs:us_311,fuel_total,2022-01-01T00:00:00Z,1235.0,three,311
+eia_mecs_manufacturing,mecs:us_312,fuel_total,2022-01-01T00:00:00Z,265.0,three,312
+eia_mecs_manufacturing,mecs:us_313,fuel_total,2022-01-01T00:00:00Z,57.0,three,313
+eia_mecs_manufacturing,mecs:us_314,fuel_total,2022-01-01T00:00:00Z,21.0,three,314
+eia_mecs_manufacturing,mecs:us_315,fuel_total,2022-01-01T00:00:00Z,3.0,three,315
+eia_mecs_manufacturing,mecs:us_316,fuel_total,2022-01-01T00:00:00Z,3.0,three,316
+eia_mecs_manufacturing,mecs:us_321,fuel_total,2022-01-01T00:00:00Z,414.0,three,321
+eia_mecs_manufacturing,mecs:us_322,fuel_total,2022-01-01T00:00:00Z,2003.0,three,322
+eia_mecs_manufacturing,mecs:us_323,fuel_total,2022-01-01T00:00:00Z,53.0,three,323
+eia_mecs_manufacturing,mecs:us_324,fuel_total,2022-01-01T00:00:00Z,3543.0,three,324
+eia_mecs_manufacturing,mecs:us_325,fuel_total,2022-01-01T00:00:00Z,3976.0,three,325
+eia_mecs_manufacturing,mecs:us_326,fuel_total,2022-01-01T00:00:00Z,357.0,three,326
+eia_mecs_manufacturing,mecs:us_327,fuel_total,2022-01-01T00:00:00Z,1166.0,three,327
+eia_mecs_manufacturing,mecs:us_331,fuel_total,2022-01-01T00:00:00Z,1449.0,three,331
+eia_mecs_manufacturing,mecs:us_332,fuel_total,2022-01-01T00:00:00Z,425.0,three,332
+eia_mecs_manufacturing,mecs:us_333,fuel_total,2022-01-01T00:00:00Z,143.0,three,333
+eia_mecs_manufacturing,mecs:us_334,fuel_total,2022-01-01T00:00:00Z,128.0,three,334
+eia_mecs_manufacturing,mecs:us_335,fuel_total,2022-01-01T00:00:00Z,87.0,three,335
+eia_mecs_manufacturing,mecs:us_336,fuel_total,2022-01-01T00:00:00Z,304.0,three,336
+eia_mecs_manufacturing,mecs:us_337,fuel_total,2022-01-01T00:00:00Z,51.0,three,337
+eia_mecs_manufacturing,mecs:us_339,fuel_total,2022-01-01T00:00:00Z,57.0,three,339
+eia_mecs_manufacturing,mecs:us_total,fuel_total,2022-01-01T00:00:00Z,15742.0,all,All manufacturing
+eia_mecs_manufacturing,mecs:us_324,fuel_total,2022-01-01T00:00:00Z,3543.0,n324,Petroleum and Coal Products
+eia_mecs_manufacturing,mecs:us_325,fuel_total,2022-01-01T00:00:00Z,3976.0,n325,Chemicals
+eia_mecs_manufacturing,mecs:us_322,fuel_total,2022-01-01T00:00:00Z,2003.0,n322,Paper
+eia_mecs_manufacturing,mecs:us_331,fuel_total,2022-01-01T00:00:00Z,1449.0,n331,Primary Metals
+eia_mecs_manufacturing,mecs:us_311,fuel_total,2022-01-01T00:00:00Z,1235.0,n311,Food

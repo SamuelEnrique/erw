@@ -1,0 +1,166 @@
+{
+ "id": "pipefuel_bars",
+ "kind": "bars",
+ "title": "Natural gas America used to move natural gas, 2015 to 2025",
+ "titleLines": 2,
+ "source": "Pipeline and distribution use: the gas burned in compressors to push gas along pipelines and used in distribution, as EIA counts and partly estimates it. Source: EIA, natural gas consumption by end use and supply and disposition, the US, 2001 to 2025, via ERW (eia_gas_other_uses_state_annual, eia_gas_balance_annual).",
+ "rows": [
+  {
+   "label": "2015",
+   "value": 0.6782,
+   "display": "0.68",
+   "tone": "mark",
+   "tick": true,
+   "name": "2015: 0.68 trillion cubic feet"
+  },
+  {
+   "label": "2016",
+   "value": 0.6867,
+   "display": "0.69",
+   "tone": "mark",
+   "tick": false,
+   "name": "2016: 0.69 trillion cubic feet"
+  },
+  {
+   "label": "2017",
+   "value": 0.722,
+   "display": "0.72",
+   "tone": "mark",
+   "tick": true,
+   "name": "2017: 0.72 trillion cubic feet"
+  },
+  {
+   "label": "2018",
+   "value": 0.8765,
+   "display": "0.88",
+   "tone": "mark",
+   "tick": false,
+   "name": "2018: 0.88 trillion cubic feet"
+  },
+  {
+   "label": "2019",
+   "value": 1.0181,
+   "display": "1.02",
+   "tone": "mark",
+   "tick": true,
+   "name": "2019: 1.02 trillion cubic feet"
+  },
+  {
+   "label": "2020",
+   "value": 1.0204,
+   "display": "1.02",
+   "tone": "mark",
+   "tick": false,
+   "name": "2020: 1.02 trillion cubic feet"
+  },
+  {
+   "label": "2021",
+   "value": 1.1315,
+   "display": "1.13",
+   "tone": "mark",
+   "tick": true,
+   "name": "2021: 1.13 trillion cubic feet"
+  },
+  {
+   "label": "2022",
+   "value": 1.2523,
+   "display": "1.25",
+   "tone": "mark",
+   "tick": false,
+   "name": "2022: 1.25 trillion cubic feet"
+  },
+  {
+   "label": "2023",
+   "value": 1.2484,
+   "display": "1.25",
+   "tone": "mark",
+   "tick": true,
+   "name": "2023: 1.25 trillion cubic feet"
+  },
+  {
+   "label": "2024",
+   "value": 1.2777,
+   "display": "1.28",
+   "tone": "mark",
+   "tick": false,
+   "name": "2024: 1.28 trillion cubic feet"
+  },
+  {
+   "label": "2025",
+   "value": 1.2955,
+   "display": "1.30",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "2025: 1.30 trillion cubic feet"
+  }
+ ],
+ "holdRow": 10,
+ "yMax": 1.5,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 0.5,
+   "label": "0.5"
+  },
+  {
+   "v": 1,
+   "label": "1.0"
+  },
+  {
+   "v": 1.5,
+   "label": "1.5 tcf"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "trillion cubic feet of gas used to move gas,"
+ },
+ "notes": [
+  {
+   "i": 10,
+   "dx": -6,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "2025: 1.30,",
+    "91% more than 2015"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1195",
+  "tcf": {
+   "2015": 0.678183,
+   "2016": 0.686732,
+   "2017": 0.722049,
+   "2018": 0.876535,
+   "2019": 1.018095,
+   "2020": 1.02036,
+   "2021": 1.131472,
+   "2022": 1.252302,
+   "2023": 1.248395,
+   "2024": 1.27771,
+   "2025": 1.295483
+  }
+ }
+}

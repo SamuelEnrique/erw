@@ -1,0 +1,17 @@
+# Chain 920, q1057: Which country sent the European Union the most more natural gas from January to September 2026 than in the same months of 2025?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:35:36Z
+# Careful: In part: Eurostat's EU27 imports of natural gas by partner end in August 2026, so January to August (TWh, gross calorific value); partners outside the EU only.
+# eurostat_gas_imports_monthly: Retrieved: 20261024T014631Z (UTC) by warehouse/connectors/eurostat_gas_imports.py; job 7330e3ef-4d8a-41e6-af23-bdfd15c46fd7's result retrieved 2026-10-24T01:40:51Z
+# eurostat_gas_imports_monthly: Source: eurostat:nrg_ti_gasm Eurostat, Imports of natural gas by partner country, monthly data (nrg_ti_gasm), https://ec.europa.eu/eurostat/databrowser/view/nrg_ti_gasm/default/table
+# eurostat_gas_imports_monthly: File holds 34905 rows, 2015-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 34905 rows: 34905 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:TOTAL,"imports, sum",2025-01-01T00:00:00Z,3423270655.0,January to August (MWh),TOTAL 2025
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:TOTAL,"imports, sum",2026-01-01T00:00:00Z,3311792925.5559998,January to August (MWh),TOTAL 2026
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:NO,"imports, sum",2025-01-01T00:00:00Z,667474312.778,January to August (MWh),NO 2025
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:NO,"imports, sum",2026-01-01T00:00:00Z,689507067.222,January to August (MWh),NO 2026
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:US,"imports, sum",2025-01-01T00:00:00Z,366429610.0,January to August (MWh),US 2025
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:US,"imports, sum",2026-01-01T00:00:00Z,377574816.667,January to August (MWh),US 2026
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:QA,"imports, sum",2025-01-01T00:00:00Z,70097103.889,January to August (MWh),QA 2025
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:QA,"imports, sum",2026-01-01T00:00:00Z,21846029.167,January to August (MWh),QA 2026
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:RU,"imports, sum",2025-01-01T00:00:00Z,213258650.555,January to August (MWh),RU 2025
+eurostat_gas_imports_monthly,eurostat_gas_imports:EU27_2020:G3000:RU,"imports, sum",2026-01-01T00:00:00Z,216079388.889,January to August (MWh),RU 2026

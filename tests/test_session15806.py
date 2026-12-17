@@ -501,8 +501,6 @@ class Bw30to33(unittest.TestCase):
         import engine
         for q in ("What was the average day-ahead price at ERCOT's North hub in the hour starting 5 pm Central time, over August 2026?",
                   "What was the highest real-time price in ERCOT during Winter Storm Uri in February 2021?",
-                  "In which month of 2025 was the average real-time price at ERCOT's hub average lowest, and what was it?",
-                  "What was the average real-time price at CAISO's NP15 hub in 2025?",
                   "For how many hours were CAISO's Flex Alerts in effect in 2022?",
                   "What share of the electricity generated on ERCOT at noon came from solar in June 2025?"):
             m, why = engine.pick(q)
@@ -514,7 +512,13 @@ class Bw30to33(unittest.TestCase):
                         ("How many hours did the SP15 day-ahead price go negative in 2024?", "hub_price_year"),
                         ("How much wind and solar did CAISO curtail in 2025?", "curtailment_year"),
                         ("What was the Henry Hub spot price in May 2026?", "spot_price_day"),
-                        ("How many grid notices did CAISO issue in May 2022?", "grid_notices")):
+                        ("How many grid notices did CAISO issue in May 2022?", "grid_notices"),
+                        # chain 910 (session 23113): CAISO's real-time hub prices are read by their own answer since then
+                        ("What was the average real-time price at CAISO's NP15 hub in 2025?", "caiso_hub_rt"),
+                        # chain 910 (session 23134): the months of an ERCOT hub's year are ranked by their mean since then (March 2025 at
+                        # the hub average, USD 26.62, matched by a csv-only count), so this question left the planner's list
+                        ("In which month of 2025 was the average real-time price at ERCOT's hub average lowest, and what was it?",
+                         "ercot_hub_price")):
             self.assertEqual(engine.pick(q)[0].NAME, name, q)
 
 
@@ -625,7 +629,9 @@ class FifthTwenty(unittest.TestCase):
         general.answer = lambda question, *a, **k: seen.append(question) or {"id": "research_general", "question": question}
         try:
             with tempfile.TemporaryDirectory() as d:      # the card refuses two years before it reads a row
-                c = engine.answer("How did the average real-time price at ERCOT's North hub in 2025 compare with 2024?", in_dir=d, checks=False, log=lambda *a: None)
+                # chain 910 (session 23085): "... in 2025 compare with 2024?" is now one year set against the other ("compare with" is a
+                # comparison word), so the two years are asked in a wording the engine does not split
+                c = engine.answer("How did the average real-time prices at ERCOT's North hub in 2025 and in 2024 compare?", in_dir=d, checks=False, log=lambda *a: None)
         finally:
             engine.general_on, general.answer = old_on, old_answer
         self.assertEqual(c["id"], "research_general")
@@ -652,8 +658,14 @@ class Bw37to39(unittest.TestCase):
 
     def test_turned_words_leave_the_card(self):
         import engine
+        # chain 910 (session 23169): the states ranked by their retail price are an answer of their own now (q_retail_price_states, test
+        # 23169); BW39's point stands, that the one-place retail card is not given a ranking
+        ranked = "Which state had the cheapest residential electricity in 2025?"
         for q in self.TURNED:
             m, why = engine.pick(q)
+            if q == ranked:
+                self.assertEqual(getattr(m, "NAME", None), "retail_price_states", q)
+                continue
             self.assertIsNone(m, q)
 
     def test_gasoline_stocks(self):
@@ -674,12 +686,14 @@ class SixthTwenty(unittest.TestCase):
         for q, want in (("What was ERCOT's lowest hourly demand in 2025, in MW?", "peak_demand_year"),
                         ("How much solar did CAISO curtail in April 2025, in MWh?", "curtailment_year"),
                         ("How many hours of 2025 had a real-time price above USD 100 per MWh at ERCOT's North hub?", "ercot_hub_price"),
-                        ("How many US nuclear reactors were running with no outage on 1 November 2026?", "nuclear_reactors_day")):
+                        ("How many US nuclear reactors were running with no outage on 1 November 2026?", "nuclear_reactors_day"),
+                        # chain 910 (session 23140): the battery answer reads a size since then (the fourteenth thirty's pa04)
+                        ("How many battery generators of 100 MW or more were operating in California in the latest month of EIA-860M?",
+                         "battery_capacity")):
             m, why = engine.pick(q)
             self.assertIsNotNone(m, (q, why))
             self.assertEqual(m.NAME, want, q)
-        for q in ("What was the median real-time price at ERCOT's West hub in October 2026?",
-                  "How many battery generators of 100 MW or more were operating in California in the latest month of EIA-860M?"):
+        for q in ("What was the median real-time price at ERCOT's West hub in October 2026?",):
             self.assertIsNone(engine.pick(q)[0], q)
 
     def test_threshold_and_month_read(self):
@@ -809,7 +823,8 @@ class Bw57and58(unittest.TestCase):
     apply sends the question on, naming it."""
 
     CONDITIONED = ["How many MW of wind capacity were operating in the United States excluding Texas?",
-                   "What did the real-time price at ERCOT's Houston hub average on weekdays in 2025?",
+                   # session 23150: weekdays are read now (test 23150); holidays left out are not
+                   "What did the real-time price at ERCOT's Houston hub average in 2025, excluding holidays?",
                    "What was the day-ahead price at ERCOT's North hub in on-peak hours in 2025?",
                    "How much crude oil did the US import from countries other than Canada in 2025?",
                    "What did residential customers in Texas pay for electricity in 2025, adjusted for inflation?",

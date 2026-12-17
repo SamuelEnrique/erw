@@ -1,0 +1,154 @@
+PASS offers_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 25%  front load 12%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 28% empty
+     ####........
+     ##########..
+     ###########.
+     #########...
+     #####.......
+     .####....##.
+     ###########.
+     .##########.
+     ##..#######.
+     .#....#####.
+     ####..#####.
+     .##########.
+     ##..#######.
+     ..#########.
+     ##..########
+     ############
+     ..##########
+     ############
+     #########...
+1 films read, 1 pass, 0 fail
+PASS offers_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 24%  front load 4%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 27% empty
+     ####........
+     ##########..
+     ###########.
+     #########...
+     #########...
+     #########...
+     ######......
+     ######.#####
+     ######..####
+     ##....######
+     ......######
+     ##...#######
+     ....########
+     ##.#########
+     ...#########
+     ############
+     .###########
+     ############
+     #########...
+1 films read, 1 pass, 0 fail
+PASS elliott_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 20%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 32% empty
+     ####........
+     ############
+     #########.##
+     ############
+     ########....
+     .########.##
+     .#######..##
+     .########.##
+     .#######..##
+     ......######
+     ############
+     ############
+     ##........##
+     ##........##
+     ##.##...####
+     ############
+     ############
+     ############
+     ##########..
+1 films read, 1 pass, 0 fail
+PASS elliott_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 22%  front load 3%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 27% empty
+     ####........
+     ##########..
+     ##########..
+     ##########..
+     #########...
+     #########...
+     .......#####
+     ############
+     .###########
+     ##...#######
+     .....#######
+     ##...#######
+     .###########
+     ############
+     ....########
+     ##..########
+     ....########
+     ############
+     ############
+1 films read, 1 pass, 0 fail
+PASS pipe_bars_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 23%  front load 23%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 28% empty
+     ####........
+     ##########..
+     ###########.
+     #########...
+     #######.....
+     .########.##
+     .########.##
+     .#######..##
+     .#######..##
+     .##.#####.##
+     ##........##
+     ##......####
+     ####..######
+     ####..######
+     ####..######
+     ############
+     ############
+     ############
+     ###########.
+1 films read, 1 pass, 0 fail
+PASS pipe_battery_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 19%  front load 27%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 29% empty
+     ####........
+     ###########.
+     ##########..
+     ########....
+     ########..##
+     ########..##
+     #####....###
+     ############
+     ############
+     ############
+     ##########..
+     ###########.
+     ###########.
+     .#########..
+     .###########
+     ...#########
+     ##.#########
+     ##.##...##..
+     ##########..
+1 films read, 1 pass, 0 fail
+PASS pipe_gas_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 18%  front load 27%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 25% empty
+     ####........
+     ########....
+     ############
+     ############
+     ########..##
+     ########..##
+     #####....###
+     #####.######
+     ############
+     ############
+     ###########.
+     ###########.
+     ###########.
+     .#########..
+     .###########
+     ...#########
+     ##.#########
+     ##.##...##..
+     ##########..
+1 films read, 1 pass, 0 fail

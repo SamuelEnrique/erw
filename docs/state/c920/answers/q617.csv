@@ -1,0 +1,17 @@
+# Chain 920, q617: How fast is Oman's electricity use growing?
+# Built by docs/state/c920/answers/build_ag.py, 2026-12-16T11:29:01Z
+# Careful: NCSI's Energy Statistics 2026, tables 11 and 12: the electricity distributed (what reached the networks' users) and produced, 2025 against 2023, the first of the three years held; connections beside. Table 12's sources are rounded to 0.1 TWh.
+# ncsi_oman_electricity_annual: Retrieved: 20261024T181930Z (UTC) by warehouse/connectors/ncsi_oman_electricity.py; the bulletin retrieved 2026-10-24T17:36:17Z; last modified 2026-07-08T09:48:59Z
+# ncsi_oman_electricity_annual: Source: ncsi:energy_statistics National Centre for Statistics and Information (NCSI), Sultanate of Oman, Energy Statistics 2026 (Fifth Edition, data 2025), tables 11 and 12 (source: Public Services Regulatory Authority)
+# ncsi_oman_electricity_annual: File holds 126 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ncsi_oman_electricity_annual,ncsi:om:total,production,2023-01-01T00:00:00Z,44965600.0,total_production_2023,2023
+ncsi_oman_electricity_annual,ncsi:om:total,production,2025-01-01T00:00:00Z,50973500.0,total_production_2025,2025
+ncsi_oman_electricity_annual,ncsi:om:total,distribution,2023-01-01T00:00:00Z,39296000.0,total_distribution_2023,2023
+ncsi_oman_electricity_annual,ncsi:om:total,distribution,2025-01-01T00:00:00Z,45033100.0,total_distribution_2025,2025
+ncsi_oman_electricity_annual,ncsi:om:total,connections,2023-01-01T00:00:00Z,1449400.0,total_connections_2023,2023
+ncsi_oman_electricity_annual,ncsi:om:total,connections,2025-01-01T00:00:00Z,1544000.0,total_connections_2025,2025
+ncsi_oman_electricity_annual,ncsi:om:solar,production_by_source,2023-01-01T00:00:00Z,2100000.0,solar_production_by_source_2023,2023
+ncsi_oman_electricity_annual,ncsi:om:solar,production_by_source,2025-01-01T00:00:00Z,4400000.0,solar_production_by_source_2025,2025
+ncsi_oman_electricity_annual,ncsi:om:gas,production_by_source,2025-01-01T00:00:00Z,44500000.0,gas_production_by_source_2025,2025
+ncsi_oman_electricity_annual,ncsi:om:total,production_by_source,2025-01-01T00:00:00Z,50900000.0,total_production_by_source_2025,2025

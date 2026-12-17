@@ -1,0 +1,44 @@
+PASS mbill_run_ig.mp4  idle 0.5 s  final hold 1.5 s  empty 22%  front load 15%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 31% empty
+     ####........
+     ###########.
+     ############
+     #########...
+     ##########..
+     ##########..
+     .#####...###
+     .........##.
+     ##.####...##
+     ...##....###
+     ...##.##.###
+     ##.##.##.###
+     ##.#########
+     ############
+     ############
+     ############
+     ############
+     ############
+     ############
+1 films read, 1 pass, 0 fail
+PASS mbill_map_ig.mp4  idle 1.0 s  final hold 1.5 s  empty 22%  front load 26%
+     empty is counted without the top 0% and the bottom 13% (the app's own controls); the whole frame is 30% empty
+     ####........
+     ##########..
+     ###########.
+     #########...
+     ###.......##
+     #.###.....#.
+     .######..###
+     .######.####
+     ############
+     ############
+     ###########.
+     ###########.
+     ###########.
+     .#########..
+     .###########
+     ...#########
+     ##.#########
+     ##.##...##..
+     ###########.
+1 films read, 1 pass, 0 fail

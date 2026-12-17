@@ -1,0 +1,680 @@
+# Chain 920, q454: Which companies own the most grid batteries in the US?
+# Built by docs/state/c920/answers/build_y.py, 2026-12-16T05:45:05Z
+# Careful: The ERW's table of battery owners, from EIA-860M's inventory of October 2026: each reporting company's operating battery capacity in the US (nameplate MW), as EIA names the company. The company that reports a battery to EIA is its operator or owner as EIA records it; a project's investors are not in the table.
+# storage_owners_monthly: Retrieved: 20261204T183102Z (UTC) by warehouse/derived/storage_owners.py
+# storage_owners_monthly: Source: erw:storage_owners ERW derived table, storage owners method (docs/methods/storage_owners.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/storage_owners.md
+# storage_owners_monthly: File holds 28866 rows, 2026-08-01T00:00:00Z to 2026-10-01T00:00:00Z. This run wrote 9686 rows: 9686 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 19180 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+storage_owners_monthly,eia860:utility:10000,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,Evergy Metro
+storage_owners_monthly,eia860:utility:1015,us_operating_mw,2026-10-01T00:00:00Z,1.5,own,Austin Energy
+storage_owners_monthly,eia860:utility:10433,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,Kodiak Electric Assn Inc
+storage_owners_monthly,eia860:utility:10451,us_operating_mw,2026-10-01T00:00:00Z,1.2,own,Kotzebue Electric Assn Inc
+storage_owners_monthly,eia860:utility:11018,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,Lincoln Electric System
+storage_owners_monthly,eia860:utility:11208,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,Los Angeles Department of Water & Power
+storage_owners_monthly,eia860:utility:11479,us_operating_mw,2026-10-01T00:00:00Z,21.0,own,Madison Gas & Electric Co
+storage_owners_monthly,eia860:utility:1167,us_operating_mw,2026-10-01T00:00:00Z,2.5,own,Baltimore Gas & Electric Co
+storage_owners_monthly,eia860:utility:11806,us_operating_mw,2026-10-01T00:00:00Z,6.0,own,Massachusetts Mun Wholes Electric Co
+storage_owners_monthly,eia860:utility:11843,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,Maui Electric Co Ltd
+storage_owners_monthly,eia860:utility:12341,us_operating_mw,2026-10-01T00:00:00Z,1.1,own,MidAmerican Energy Co
+storage_owners_monthly,eia860:utility:12686,us_operating_mw,2026-10-01T00:00:00Z,1.5,own,Mississippi Power Co
+storage_owners_monthly,eia860:utility:13206,us_operating_mw,2026-10-01T00:00:00Z,6.0,own,Nantucket Electric Co
+storage_owners_monthly,eia860:utility:13407,us_operating_mw,2026-10-01T00:00:00Z,330.0,own,Nevada Power Co
+storage_owners_monthly,eia860:utility:13683,us_operating_mw,2026-10-01T00:00:00Z,114.1,own,North Carolina El Member Corp
+storage_owners_monthly,eia860:utility:14127,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,Omaha Public Power District
+storage_owners_monthly,eia860:utility:14154,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,Orange & Rockland Utils Inc
+storage_owners_monthly,eia860:utility:14328,us_operating_mw,2026-10-01T00:00:00Z,182.5,own,Pacific Gas & Electric Co.
+storage_owners_monthly,eia860:utility:14626,us_operating_mw,2026-10-01T00:00:00Z,2.3,own,"Pedernales Electric Coop, Inc"
+storage_owners_monthly,eia860:utility:15248,us_operating_mw,2026-10-01T00:00:00Z,292.0,own,Portland General Electric Co
+storage_owners_monthly,eia860:utility:15296,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,New York Power Authority
+storage_owners_monthly,eia860:utility:15466,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,Public Service Co of Colorado
+storage_owners_monthly,eia860:utility:15470,us_operating_mw,2026-10-01T00:00:00Z,15.0,own,"Duke Energy Indiana, LLC"
+storage_owners_monthly,eia860:utility:15473,us_operating_mw,2026-10-01T00:00:00Z,0.8,own,Public Service Co of NM
+storage_owners_monthly,eia860:utility:15477,us_operating_mw,2026-10-01T00:00:00Z,0.6,own,Public Service Elec & Gas Co
+storage_owners_monthly,eia860:utility:15500,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,Puget Sound Energy Inc
+storage_owners_monthly,eia860:utility:16572,us_operating_mw,2026-10-01T00:00:00Z,25.0,own,Salt River Project
+storage_owners_monthly,eia860:utility:16604,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,City of San Antonio - (TX)
+storage_owners_monthly,eia860:utility:16609,us_operating_mw,2026-10-01T00:00:00Z,345.8,own,San Diego Gas & Electric Co
+storage_owners_monthly,eia860:utility:17166,us_operating_mw,2026-10-01T00:00:00Z,400.0,own,Sierra Pacific Power Co
+storage_owners_monthly,eia860:utility:17470,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,PUD No 1 of Snohomish County - (WA)
+storage_owners_monthly,eia860:utility:1752,us_operating_mw,2026-10-01T00:00:00Z,0.3,own,Biola University
+storage_owners_monthly,eia860:utility:17609,us_operating_mw,2026-10-01T00:00:00Z,361.9,own,Southern California Edison Co
+storage_owners_monthly,eia860:utility:17633,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,Southern Indiana Gas & Elec Co
+storage_owners_monthly,eia860:utility:17650,us_operating_mw,2026-10-01T00:00:00Z,160.0,own,Southern Power Co
+storage_owners_monthly,eia860:utility:17718,us_operating_mw,2026-10-01T00:00:00Z,36.0,own,Southwestern Public Service Co
+storage_owners_monthly,eia860:utility:18454,us_operating_mw,2026-10-01T00:00:00Z,127.6,own,Tampa Electric Co
+storage_owners_monthly,eia860:utility:18488,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,City of Taunton - (MA)
+storage_owners_monthly,eia860:utility:19499,us_operating_mw,2026-10-01T00:00:00Z,4.0,own,"United Power, Inc"
+storage_owners_monthly,eia860:utility:19558,us_operating_mw,2026-10-01T00:00:00Z,46.5,own,Homer Electric Assn Inc
+storage_owners_monthly,eia860:utility:20160,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,Energy Northwest
+storage_owners_monthly,eia860:utility:20323,us_operating_mw,2026-10-01T00:00:00Z,204.8,own,"Wellhead Services, Inc"
+storage_owners_monthly,eia860:utility:20421,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,Western Minnesota Mun Pwr Agny
+storage_owners_monthly,eia860:utility:20847,us_operating_mw,2026-10-01T00:00:00Z,110.0,own,Wisconsin Electric Power Co
+storage_owners_monthly,eia860:utility:20856,us_operating_mw,2026-10-01T00:00:00Z,183.6,own,Wisconsin Power & Light Co
+storage_owners_monthly,eia860:utility:2144,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,Town of Braintree - (MA)
+storage_owners_monthly,eia860:utility:21538,us_operating_mw,2026-10-01T00:00:00Z,15.0,own,"Mohave Electric Cooperative, Inc."
+storage_owners_monthly,eia860:utility:22142,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,University of California Santa Cruz
+storage_owners_monthly,eia860:utility:24211,us_operating_mw,2026-10-01T00:00:00Z,400.0,own,Tucson Electric Power Co
+storage_owners_monthly,eia860:utility:2507,us_operating_mw,2026-10-01T00:00:00Z,2.6,own,City of Burbank Water and Power - (CA)
+storage_owners_monthly,eia860:utility:3046,us_operating_mw,2026-10-01T00:00:00Z,161.5,own,Duke Energy Progress - (NC)
+storage_owners_monthly,eia860:utility:31719,us_operating_mw,2026-10-01T00:00:00Z,16.7,own,FPL Energy Wyman LLC
+storage_owners_monthly,eia860:utility:3522,us_operating_mw,2026-10-01T00:00:00Z,40.0,own,Chugach Electric Assn Inc
+storage_owners_monthly,eia860:utility:3542,us_operating_mw,2026-10-01T00:00:00Z,4.0,own,Duke Energy Ohio Inc
+storage_owners_monthly,eia860:utility:39006,us_operating_mw,2026-10-01T00:00:00Z,8.0,own,Brookfield White Pine Hydro LLC
+storage_owners_monthly,eia860:utility:40215,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,"Cordova Electric Coop, Inc"
+storage_owners_monthly,eia860:utility:4226,us_operating_mw,2026-10-01T00:00:00Z,15.1,own,Consolidated Edison Co-NY Inc
+storage_owners_monthly,eia860:utility:4254,us_operating_mw,2026-10-01T00:00:00Z,1.4,own,Consumers Energy Co - (MI)
+storage_owners_monthly,eia860:utility:4363,us_operating_mw,2026-10-01T00:00:00Z,1.8,own,Corn Belt Power Coop
+storage_owners_monthly,eia860:utility:49893,us_operating_mw,2026-10-01T00:00:00Z,212.2,own,Invenergy Services LLC
+storage_owners_monthly,eia860:utility:50083,us_operating_mw,2026-10-01T00:00:00Z,8.0,own,Brookfield Power New England
+storage_owners_monthly,eia860:utility:50123,us_operating_mw,2026-10-01T00:00:00Z,347.0,own,"Leeward Asset Management, LLC"
+storage_owners_monthly,eia860:utility:5109,us_operating_mw,2026-10-01T00:00:00Z,14.0,own,DTE Electric Company
+storage_owners_monthly,eia860:utility:5248,us_operating_mw,2026-10-01T00:00:00Z,60.0,own,Dominion Energy Inc.
+storage_owners_monthly,eia860:utility:5416,us_operating_mw,2026-10-01T00:00:00Z,84.0,own,"Duke Energy Carolinas, LLC"
+storage_owners_monthly,eia860:utility:54736,us_operating_mw,2026-10-01T00:00:00Z,40.0,own,"VESI Pomona Energy Storage, Inc."
+storage_owners_monthly,eia860:utility:54802,us_operating_mw,2026-10-01T00:00:00Z,450.0,own,Dynegy -Moss Landing LLC
+storage_owners_monthly,eia860:utility:5504,us_operating_mw,2026-10-01T00:00:00Z,6.0,own,Vistra Corp
+storage_owners_monthly,eia860:utility:55963,us_operating_mw,2026-10-01T00:00:00Z,0.8,own,Clearlight Energy Holdings LP
+storage_owners_monthly,eia860:utility:55983,us_operating_mw,2026-10-01T00:00:00Z,269.1,own,Luminant Generation Company LLC
+storage_owners_monthly,eia860:utility:56201,us_operating_mw,2026-10-01T00:00:00Z,1988.5,own,Engie North America
+storage_owners_monthly,eia860:utility:56404,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,National Grid
+storage_owners_monthly,eia860:utility:56678,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,FPL Energy Illinois Wind LLC
+storage_owners_monthly,eia860:utility:5701,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,El Paso Electric Co
+storage_owners_monthly,eia860:utility:57313,us_operating_mw,2026-10-01T00:00:00Z,18.1,own,Tesla Inc.
+storage_owners_monthly,eia860:utility:57372,us_operating_mw,2026-10-01T00:00:00Z,11.0,own,Auwahi Wind Energy LLC
+storage_owners_monthly,eia860:utility:57416,us_operating_mw,2026-10-01T00:00:00Z,190.0,own,"Acciona Energy USA Global, LLC"
+storage_owners_monthly,eia860:utility:58195,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,Hoag Memorial Presbyterian Hospital
+storage_owners_monthly,eia860:utility:58375,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,Sterling Municipal Light Department - (MA)
+storage_owners_monthly,eia860:utility:58451,us_operating_mw,2026-10-01T00:00:00Z,230.0,own,"McCoy Solar, LLC"
+storage_owners_monthly,eia860:utility:58544,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,Sierra Nevada Brewing Co
+storage_owners_monthly,eia860:utility:58764,us_operating_mw,2026-10-01T00:00:00Z,151.0,own,"Origis Energy USA, Inc"
+storage_owners_monthly,eia860:utility:58871,us_operating_mw,2026-10-01T00:00:00Z,6.2,own,Citizens Enterprises Corporation
+storage_owners_monthly,eia860:utility:58939,us_operating_mw,2026-10-01T00:00:00Z,16.4,own,Cameron Wind 1 LLC
+storage_owners_monthly,eia860:utility:59098,us_operating_mw,2026-10-01T00:00:00Z,0.8,own,"Northwest Ohio Wind, LLC"
+storage_owners_monthly,eia860:utility:59122,us_operating_mw,2026-10-01T00:00:00Z,15.6,own,The Medical Center Company
+storage_owners_monthly,eia860:utility:59155,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,"Evergreen Wind, LLC"
+storage_owners_monthly,eia860:utility:59300,us_operating_mw,2026-10-01T00:00:00Z,60.0,own,PNM Resources
+storage_owners_monthly,eia860:utility:59380,us_operating_mw,2026-10-01T00:00:00Z,70.5,own,"Enel Green Power NA, Inc."
+storage_owners_monthly,eia860:utility:59474,us_operating_mw,2026-10-01T00:00:00Z,0.7,own,BQ Energy LLC
+storage_owners_monthly,eia860:utility:59497,us_operating_mw,2026-10-01T00:00:00Z,25.0,own,Eversource
+storage_owners_monthly,eia860:utility:59527,us_operating_mw,2026-10-01T00:00:00Z,54.1,own,"CalPeak Power, LLC"
+storage_owners_monthly,eia860:utility:59573,us_operating_mw,2026-10-01T00:00:00Z,1.6,own,"Solar Star Prime 3, LLC"
+storage_owners_monthly,eia860:utility:59598,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,Tooele Army Depot
+storage_owners_monthly,eia860:utility:59656,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Desert Quartzite LLC
+storage_owners_monthly,eia860:utility:59842,us_operating_mw,2026-10-01T00:00:00Z,63.0,own,"Blythe Solar 110, LLC"
+storage_owners_monthly,eia860:utility:59843,us_operating_mw,2026-10-01T00:00:00Z,115.0,own,"Blythe Solar II, LLC"
+storage_owners_monthly,eia860:utility:59844,us_operating_mw,2026-10-01T00:00:00Z,115.0,own,"Blythe Solar III, LLC"
+storage_owners_monthly,eia860:utility:59845,us_operating_mw,2026-10-01T00:00:00Z,47.0,own,"Blythe Solar IV, LLC"
+storage_owners_monthly,eia860:utility:60025,us_operating_mw,2026-10-01T00:00:00Z,35.3,own,Greenbacker Renewable Energy Corporation
+storage_owners_monthly,eia860:utility:60038,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,Silicon Valley Clean Water
+storage_owners_monthly,eia860:utility:60059,us_operating_mw,2026-10-01T00:00:00Z,2.9,own,ZGlobal Inc
+storage_owners_monthly,eia860:utility:60146,us_operating_mw,2026-10-01T00:00:00Z,6.0,own,Ameresco Federal Solutions
+storage_owners_monthly,eia860:utility:60232,us_operating_mw,2026-10-01T00:00:00Z,235.0,own,Clenera LLC
+storage_owners_monthly,eia860:utility:60278,us_operating_mw,2026-10-01T00:00:00Z,1.5,own,64KT 8me LLC
+storage_owners_monthly,eia860:utility:60336,us_operating_mw,2026-10-01T00:00:00Z,7.5,own,SDGE Batteries
+storage_owners_monthly,eia860:utility:60387,us_operating_mw,2026-10-01T00:00:00Z,90.0,own,"Townsite Solar, LLC"
+storage_owners_monthly,eia860:utility:60389,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Rabbit Hill Energy Storage Project
+storage_owners_monthly,eia860:utility:60409,us_operating_mw,2026-10-01T00:00:00Z,30.0,own,"Blue Summit Storage, LLC"
+storage_owners_monthly,eia860:utility:60471,us_operating_mw,2026-10-01T00:00:00Z,3.1,own,"Mt. Tom Solar, LLC"
+storage_owners_monthly,eia860:utility:60520,us_operating_mw,2026-10-01T00:00:00Z,15.1,own,SoCore Energy LLC
+storage_owners_monthly,eia860:utility:60531,us_operating_mw,2026-10-01T00:00:00Z,1.4,own,Standard Solar
+storage_owners_monthly,eia860:utility:60571,us_operating_mw,2026-10-01T00:00:00Z,20.2,own,"Onsite Partners, LLC"
+storage_owners_monthly,eia860:utility:60698,us_operating_mw,2026-10-01T00:00:00Z,21.8,own,Oriana Energy LLC
+storage_owners_monthly,eia860:utility:60725,us_operating_mw,2026-10-01T00:00:00Z,3.6,own,San Fermin Solar Farm LLC
+storage_owners_monthly,eia860:utility:60760,us_operating_mw,2026-10-01T00:00:00Z,5.1,own,Horizon Energy LLC
+storage_owners_monthly,eia860:utility:60796,us_operating_mw,2026-10-01T00:00:00Z,50.0,own,91MC 8me LLC
+storage_owners_monthly,eia860:utility:60797,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,68SF 8me LLC
+storage_owners_monthly,eia860:utility:60798,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,69SV 8me LLC
+storage_owners_monthly,eia860:utility:60816,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,Boston Medical Center
+storage_owners_monthly,eia860:utility:60834,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,Pima Energy Storage System
+storage_owners_monthly,eia860:utility:60868,us_operating_mw,2026-10-01T00:00:00Z,2.2,own,Redwood Coast Energy Authority
+storage_owners_monthly,eia860:utility:61012,us_operating_mw,2026-10-01T00:00:00Z,429.5,own,AES Distributed Energy
+storage_owners_monthly,eia860:utility:61060,us_operating_mw,2026-10-01T00:00:00Z,340.4,own,Cypress Creek Renewables
+storage_owners_monthly,eia860:utility:61069,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,RE Gaskell West LLC
+storage_owners_monthly,eia860:utility:61091,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,Hopewell Valley High School
+storage_owners_monthly,eia860:utility:61123,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Upton County Solar 2 LLC
+storage_owners_monthly,eia860:utility:61153,us_operating_mw,2026-10-01T00:00:00Z,6.0,own,"Montevue Lane Solar, LLC"
+storage_owners_monthly,eia860:utility:61194,us_operating_mw,2026-10-01T00:00:00Z,12.0,own,Generate Capital
+storage_owners_monthly,eia860:utility:61204,us_operating_mw,2026-10-01T00:00:00Z,18.2,own,"Today's Power, Inc."
+storage_owners_monthly,eia860:utility:61230,us_operating_mw,2026-10-01T00:00:00Z,62.1,own,"Arevon Energy, Inc."
+storage_owners_monthly,eia860:utility:61277,us_operating_mw,2026-10-01T00:00:00Z,40.0,own,"Vista Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:61295,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,"Pinal Central Energy Center, LLC"
+storage_owners_monthly,eia860:utility:61344,us_operating_mw,2026-10-01T00:00:00Z,12.3,own,Electrodes
+storage_owners_monthly,eia860:utility:61364,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,Lockheed Martin RMS Syracuse
+storage_owners_monthly,eia860:utility:61420,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,ENGIE Storage Services NA LLC
+storage_owners_monthly,eia860:utility:61482,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,"AES ES GILBERT, LLC"
+storage_owners_monthly,eia860:utility:61506,us_operating_mw,2026-10-01T00:00:00Z,19.8,own,"Stryker 22, L.L.C."
+storage_owners_monthly,eia860:utility:61507,us_operating_mw,2026-10-01T00:00:00Z,19.8,own,Plumsted 537 LLC
+storage_owners_monthly,eia860:utility:61514,us_operating_mw,2026-10-01T00:00:00Z,64.6,own,"Agilitas Energy, Inc."
+storage_owners_monthly,eia860:utility:61522,us_operating_mw,2026-10-01T00:00:00Z,12.9,own,"Viridity Energy Solutions, Inc."
+storage_owners_monthly,eia860:utility:61531,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,"Casa Mesa Wind, LLC"
+storage_owners_monthly,eia860:utility:61576,us_operating_mw,2026-10-01T00:00:00Z,0.3,own,Ameren Illinois
+storage_owners_monthly,eia860:utility:61597,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,Caldwell Wastewater Treatment Plant
+storage_owners_monthly,eia860:utility:61684,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,"Diablo Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:61687,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,"KCE NY 1, LLC"
+storage_owners_monthly,eia860:utility:61728,us_operating_mw,2026-10-01T00:00:00Z,27.9,own,GlidePath Power Operations LLC
+storage_owners_monthly,eia860:utility:61752,us_operating_mw,2026-10-01T00:00:00Z,66.0,own,Lone Star Solar
+storage_owners_monthly,eia860:utility:61768,us_operating_mw,2026-10-01T00:00:00Z,75.0,own,Arrow Canyon Solar LLC
+storage_owners_monthly,eia860:utility:61785,us_operating_mw,2026-10-01T00:00:00Z,40.0,own,EDP Renewables North America LLC
+storage_owners_monthly,eia860:utility:61872,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,Gavilan District College Solar Project
+storage_owners_monthly,eia860:utility:61944,us_operating_mw,2026-10-01T00:00:00Z,366.8,own,MN8 Energy LLC
+storage_owners_monthly,eia860:utility:61950,us_operating_mw,2026-10-01T00:00:00Z,173.7,own,Terra-Gen Operating Co-Solar
+storage_owners_monthly,eia860:utility:61957,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,Kearny Mesa Storage LLC
+storage_owners_monthly,eia860:utility:61978,us_operating_mw,2026-10-01T00:00:00Z,36.2,own,Convergent Energy and Power LP
+storage_owners_monthly,eia860:utility:61980,us_operating_mw,2026-10-01T00:00:00Z,1.5,own,Valta Energy
+storage_owners_monthly,eia860:utility:62008,us_operating_mw,2026-10-01T00:00:00Z,30.0,own,Hale Kuawehi Solar LLC
+storage_owners_monthly,eia860:utility:62023,us_operating_mw,2026-10-01T00:00:00Z,252.0,own,Skeleton Creek Energy Center
+storage_owners_monthly,eia860:utility:62046,us_operating_mw,2026-10-01T00:00:00Z,63.3,own,"High Lonesome Wind Power, LLC"
+storage_owners_monthly,eia860:utility:62047,us_operating_mw,2026-10-01T00:00:00Z,63.3,own,"Roadrunner Solar, LLC"
+storage_owners_monthly,eia860:utility:62070,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,Plainfield Solar LLC
+storage_owners_monthly,eia860:utility:62109,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,"Searcy Solar, LLC"
+storage_owners_monthly,eia860:utility:62122,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,"Minuteman Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:62160,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"AES ES Alamitos, LLC"
+storage_owners_monthly,eia860:utility:6235,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,Fayetteville Public Works Commission
+storage_owners_monthly,eia860:utility:62646,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,"Painter Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:62651,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,"Montauk Energy Storage Center, LLC"
+storage_owners_monthly,eia860:utility:62652,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,"East Hampton Energy Storage Center, LLC"
+storage_owners_monthly,eia860:utility:62668,us_operating_mw,2026-10-01T00:00:00Z,30.0,own,"Wheatridge Wind Holdings, LLC"
+storage_owners_monthly,eia860:utility:62707,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,Marengo Battery Storage LLC
+storage_owners_monthly,eia860:utility:62731,us_operating_mw,2026-10-01T00:00:00Z,15.0,own,"Gopher Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:62733,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Cranberry Point Energy Storage LLC
+storage_owners_monthly,eia860:utility:62747,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,Acorn I Energy Storage LLC
+storage_owners_monthly,eia860:utility:62748,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,Wildcat I Energy Storage LLC
+storage_owners_monthly,eia860:utility:62759,us_operating_mw,2026-10-01T00:00:00Z,405.0,own,Geronimo Power
+storage_owners_monthly,eia860:utility:62763,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,Hecate Energy Johanna Facility LLC
+storage_owners_monthly,eia860:utility:62812,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,"Syncarpha Tewksbury, LLC"
+storage_owners_monthly,eia860:utility:62813,us_operating_mw,2026-10-01T00:00:00Z,2.9,own,"Syncarpha Westminster, LLC"
+storage_owners_monthly,eia860:utility:62814,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,"Syncarpha Leicester, LLC"
+storage_owners_monthly,eia860:utility:62819,us_operating_mw,2026-10-01T00:00:00Z,1.6,own,"Syncarpha Halifax, LLC"
+storage_owners_monthly,eia860:utility:62820,us_operating_mw,2026-10-01T00:00:00Z,3.8,own,"Syncarpha Millbury, LLC"
+storage_owners_monthly,eia860:utility:62821,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,"Syncarpha Northampton, LLC"
+storage_owners_monthly,eia860:utility:62822,us_operating_mw,2026-10-01T00:00:00Z,3.9,own,"Syncarpha Blandford, LLC"
+storage_owners_monthly,eia860:utility:62824,us_operating_mw,2026-10-01T00:00:00Z,4.0,own,"Syncarpha Northbridge I, LLC"
+storage_owners_monthly,eia860:utility:62825,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,"Syncarpha Northbridge II, LLC"
+storage_owners_monthly,eia860:utility:62826,us_operating_mw,2026-10-01T00:00:00Z,4.0,own,"Syncarpha Puddon I, LLC"
+storage_owners_monthly,eia860:utility:62827,us_operating_mw,2026-10-01T00:00:00Z,4.0,own,"Syncarpha Puddon II, LLC"
+storage_owners_monthly,eia860:utility:62836,us_operating_mw,2026-10-01T00:00:00Z,2.4,own,Navisun LLC
+storage_owners_monthly,eia860:utility:62854,us_operating_mw,2026-10-01T00:00:00Z,0.4,own,"Solar Star California LXXVIII, LLC"
+storage_owners_monthly,eia860:utility:62856,us_operating_mw,2026-10-01T00:00:00Z,4.2,own,"Forefront Power, LLC"
+storage_owners_monthly,eia860:utility:62876,us_operating_mw,2026-10-01T00:00:00Z,4.2,own,"Department of the Army, Fort Carson"
+storage_owners_monthly,eia860:utility:62893,us_operating_mw,2026-10-01T00:00:00Z,39.0,own,Mililani I Solar LLC
+storage_owners_monthly,eia860:utility:62894,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,Imeson Solar Farm LLC
+storage_owners_monthly,eia860:utility:62921,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Arroyo Solar LLC
+storage_owners_monthly,eia860:utility:63012,us_operating_mw,2026-10-01T00:00:00Z,40.0,own,"2W Permian Solar, LLC"
+storage_owners_monthly,eia860:utility:63107,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,"Lansing Renewables, LLC"
+storage_owners_monthly,eia860:utility:63108,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,"Granby Solar, LLC"
+storage_owners_monthly,eia860:utility:63109,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,"Hales Mills Solar, LLC"
+storage_owners_monthly,eia860:utility:63110,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,"Owlville Creek Solar 2, LLC"
+storage_owners_monthly,eia860:utility:63111,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,"Owlville Creek Solar, LLC"
+storage_owners_monthly,eia860:utility:63117,us_operating_mw,2026-10-01T00:00:00Z,380.0,own,Gemini Solar
+storage_owners_monthly,eia860:utility:63137,us_operating_mw,2026-10-01T00:00:00Z,38.0,own,Idemitsu Renewables
+storage_owners_monthly,eia860:utility:63163,us_operating_mw,2026-10-01T00:00:00Z,1.6,own,Kearsarge Amesbury LLC
+storage_owners_monthly,eia860:utility:63187,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,Rush Springs Energy Storage
+storage_owners_monthly,eia860:utility:63226,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,CalCom Energy
+storage_owners_monthly,eia860:utility:63260,us_operating_mw,2026-10-01T00:00:00Z,11.0,own,Cobb Electric Membership Corporation
+storage_owners_monthly,eia860:utility:63289,us_operating_mw,2026-10-01T00:00:00Z,599.7,own,Key Capture Energy
+storage_owners_monthly,eia860:utility:63332,us_operating_mw,2026-10-01T00:00:00Z,1.5,own,Acushnet
+storage_owners_monthly,eia860:utility:63359,us_operating_mw,2026-10-01T00:00:00Z,3.3,own,"REA Investments, LLC"
+storage_owners_monthly,eia860:utility:63414,us_operating_mw,2026-10-01T00:00:00Z,40.0,own,"Cool Springs Solar, LLC"
+storage_owners_monthly,eia860:utility:63416,us_operating_mw,2026-10-01T00:00:00Z,52.0,own,Ho'Ohana Solar 1 LLC
+storage_owners_monthly,eia860:utility:63420,us_operating_mw,2026-10-01T00:00:00Z,12.5,own,"Taos Mesa Energy Facility, LLC"
+storage_owners_monthly,eia860:utility:63424,us_operating_mw,2026-10-01T00:00:00Z,11.0,own,"Silverstrand Grid, LLC"
+storage_owners_monthly,eia860:utility:63427,us_operating_mw,2026-10-01T00:00:00Z,125.0,own,"Neptune Energy Center, LLC"
+storage_owners_monthly,eia860:utility:63430,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Chisholm Grid, LLC"
+storage_owners_monthly,eia860:utility:63432,us_operating_mw,2026-10-01T00:00:00Z,1.9,own,SkyHigh 2 Solar
+storage_owners_monthly,eia860:utility:63451,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Madero Grid, LLC"
+storage_owners_monthly,eia860:utility:63454,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Thunder Wolf Energy Center, LLC"
+storage_owners_monthly,eia860:utility:63466,us_operating_mw,2026-10-01T00:00:00Z,50.0,own,Conductive Power
+storage_owners_monthly,eia860:utility:63490,us_operating_mw,2026-10-01T00:00:00Z,3.3,own,"147 Williamsville Solar 1, LLC"
+storage_owners_monthly,eia860:utility:63491,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,"Partridgeville Road Solar 1, LLC"
+storage_owners_monthly,eia860:utility:63512,us_operating_mw,2026-10-01T00:00:00Z,250.0,own,"Gateway Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:63522,us_operating_mw,2026-10-01T00:00:00Z,80.0,own,"Johanna Energy Center, LLC"
+storage_owners_monthly,eia860:utility:63527,us_operating_mw,2026-10-01T00:00:00Z,40.0,own,"Westlands Cherry, LLC"
+storage_owners_monthly,eia860:utility:63545,us_operating_mw,2026-10-01T00:00:00Z,147.0,own,"Golden Fields Solar III, LLC"
+storage_owners_monthly,eia860:utility:63549,us_operating_mw,2026-10-01T00:00:00Z,55.2,own,"Lily Solar, LLC"
+storage_owners_monthly,eia860:utility:63550,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Ventura Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:63571,us_operating_mw,2026-10-01T00:00:00Z,91.2,own,"Azure Sky Solar Project, LLC"
+storage_owners_monthly,eia860:utility:63578,us_operating_mw,2026-10-01T00:00:00Z,50.0,own,"Dodge Flat Solar, LLC"
+storage_owners_monthly,eia860:utility:63682,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,"Montague Road Solar, LLC"
+storage_owners_monthly,eia860:utility:63707,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,OYA Blanchard Road LLC
+storage_owners_monthly,eia860:utility:63708,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,OYA Blanchard Road 2 LLC
+storage_owners_monthly,eia860:utility:63709,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,OYA NYS Rte 12 LLC
+storage_owners_monthly,eia860:utility:63711,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,OYA Great Lakes Seaway LLC
+storage_owners_monthly,eia860:utility:63723,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Ignacio Grid, LLC"
+storage_owners_monthly,eia860:utility:63731,us_operating_mw,2026-10-01T00:00:00Z,35.0,own,Desert Harvest II LLC
+storage_owners_monthly,eia860:utility:63733,us_operating_mw,2026-10-01T00:00:00Z,50.0,own,"Maverick Solar 6, LLC"
+storage_owners_monthly,eia860:utility:63772,us_operating_mw,2026-10-01T00:00:00Z,25.0,own,"Fish Springs Ranch Solar, LLC"
+storage_owners_monthly,eia860:utility:63784,us_operating_mw,2026-10-01T00:00:00Z,120.0,own,"Azure Sky Wind Project, LLC"
+storage_owners_monthly,eia860:utility:63785,us_operating_mw,2026-10-01T00:00:00Z,16.9,own,"Hybrid-Electric Building Technologies West Los Angeles 1, LLC"
+storage_owners_monthly,eia860:utility:63805,us_operating_mw,2026-10-01T00:00:00Z,500.0,own,50LW 8me LLC
+storage_owners_monthly,eia860:utility:63822,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,"Hadley 3 Solar, LLC (South)"
+storage_owners_monthly,eia860:utility:63841,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,"Hadley 3 Solar, LLC (North)"
+storage_owners_monthly,eia860:utility:63842,us_operating_mw,2026-10-01T00:00:00Z,1.4,own,"BCSB, LLC"
+storage_owners_monthly,eia860:utility:63991,us_operating_mw,2026-10-01T00:00:00Z,8.0,own,"DG New York CS, LLC"
+storage_owners_monthly,eia860:utility:64002,us_operating_mw,2026-10-01T00:00:00Z,30.0,own,Wilmot Energy Center LLC
+storage_owners_monthly,eia860:utility:64058,us_operating_mw,2026-10-01T00:00:00Z,3.1,own,East Brookfield Adams Road Solar LLC
+storage_owners_monthly,eia860:utility:64059,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,Ware Palmer Road Solar LLC
+storage_owners_monthly,eia860:utility:64069,us_operating_mw,2026-10-01T00:00:00Z,2.2,own,"Breckenridge Street Solar 1, LLC"
+storage_owners_monthly,eia860:utility:64073,us_operating_mw,2026-10-01T00:00:00Z,2.3,own,"Wilmarth Lane Solar 1, LLC"
+storage_owners_monthly,eia860:utility:64135,us_operating_mw,2026-10-01T00:00:00Z,75.0,own,Resurgence Solar
+storage_owners_monthly,eia860:utility:64144,us_operating_mw,2026-10-01T00:00:00Z,132.0,own,Arlington Energy Center II
+storage_owners_monthly,eia860:utility:64172,us_operating_mw,2026-10-01T00:00:00Z,60.0,own,Arevon Asset Management
+storage_owners_monthly,eia860:utility:64179,us_operating_mw,2026-10-01T00:00:00Z,73.0,own,"Ranchland Wind Storage, LLC"
+storage_owners_monthly,eia860:utility:64199,us_operating_mw,2026-10-01T00:00:00Z,110.0,own,Arlington Energy Center III
+storage_owners_monthly,eia860:utility:64229,us_operating_mw,2026-10-01T00:00:00Z,8.3,own,"SEPV Sierra, LLC"
+storage_owners_monthly,eia860:utility:64234,us_operating_mw,2026-10-01T00:00:00Z,2.6,own,Kearsarge William Way LLC
+storage_owners_monthly,eia860:utility:64235,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,Kearsarge Haverhill LLC
+storage_owners_monthly,eia860:utility:64236,us_operating_mw,2026-10-01T00:00:00Z,0.8,own,Kearsarge Upper Union LLC
+storage_owners_monthly,eia860:utility:64237,us_operating_mw,2026-10-01T00:00:00Z,1.3,own,Kearsarge Montague BD LLC
+storage_owners_monthly,eia860:utility:64241,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,"Blodgett Street Solar 1, LLC"
+storage_owners_monthly,eia860:utility:64244,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,"Big Rock ESS Assets, LLC"
+storage_owners_monthly,eia860:utility:64258,us_operating_mw,2026-10-01T00:00:00Z,3.3,own,"Clark Road Solar 1, LLC"
+storage_owners_monthly,eia860:utility:64266,us_operating_mw,2026-10-01T00:00:00Z,51.6,own,"Blue Jay Solar I, LLC"
+storage_owners_monthly,eia860:utility:64273,us_operating_mw,2026-10-01T00:00:00Z,3.7,own,"Angel Fire Energy Facility, LLC"
+storage_owners_monthly,eia860:utility:64282,us_operating_mw,2026-10-01T00:00:00Z,125.0,own,"LeConte Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:64287,us_operating_mw,2026-10-01T00:00:00Z,416.0,own,Terra-Gen Operating Co-BESS
+storage_owners_monthly,eia860:utility:64296,us_operating_mw,2026-10-01T00:00:00Z,2.3,own,"Maple Street Solar 1, LLC"
+storage_owners_monthly,eia860:utility:64303,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,VESI 10 LLC
+storage_owners_monthly,eia860:utility:64339,us_operating_mw,2026-10-01T00:00:00Z,24.8,own,"VESI Upton County BESS, LLC"
+storage_owners_monthly,eia860:utility:64348,us_operating_mw,2026-10-01T00:00:00Z,1.4,own,ASD Three Rivers Road MA Solar LLC
+storage_owners_monthly,eia860:utility:64364,us_operating_mw,2026-10-01T00:00:00Z,131.0,own,Daggett Solar Power 2 LLC
+storage_owners_monthly,eia860:utility:64365,us_operating_mw,2026-10-01T00:00:00Z,149.0,own,Daggett Solar Power 3 LLC
+storage_owners_monthly,eia860:utility:64366,us_operating_mw,2026-10-01T00:00:00Z,649.8,own,Terra-Gen Operating Co-Hybrid
+storage_owners_monthly,eia860:utility:64380,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,"0HAM WHAM8 Solar, LLC"
+storage_owners_monthly,eia860:utility:64381,us_operating_mw,2026-10-01T00:00:00Z,3.3,own,"276FED WHAM8 Solar, LLC"
+storage_owners_monthly,eia860:utility:64400,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Flower Valley
+storage_owners_monthly,eia860:utility:64401,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Swoose
+storage_owners_monthly,eia860:utility:64402,us_operating_mw,2026-10-01T00:00:00Z,7.5,own,Triple Butte
+storage_owners_monthly,eia860:utility:64417,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,"59FED WHAM8 Solar, LLC"
+storage_owners_monthly,eia860:utility:64420,us_operating_mw,2026-10-01T00:00:00Z,1.5,own,"196TRE WHAM8 Solar, LLC"
+storage_owners_monthly,eia860:utility:64424,us_operating_mw,2026-10-01T00:00:00Z,40.0,own,"Big Beau Solar, LLC"
+storage_owners_monthly,eia860:utility:64438,us_operating_mw,2026-10-01T00:00:00Z,51.8,own,"Enel Green Power Roseland Solar, LLC"
+storage_owners_monthly,eia860:utility:64446,us_operating_mw,2026-10-01T00:00:00Z,2.5,own,ASD Cotuit MA Solar LLC
+storage_owners_monthly,eia860:utility:64470,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,"71CFR WHAM8 Solar, LLC"
+storage_owners_monthly,eia860:utility:64471,us_operating_mw,2026-10-01T00:00:00Z,2.2,own,"77F2M WHAM8 Solar, LLC"
+storage_owners_monthly,eia860:utility:64472,us_operating_mw,2026-10-01T00:00:00Z,3.3,own,"160TIH WHAM8 Solar, LLC"
+storage_owners_monthly,eia860:utility:64473,us_operating_mw,2026-10-01T00:00:00Z,2.3,own,"299F2M WHAM8 Solar, LLC"
+storage_owners_monthly,eia860:utility:64474,us_operating_mw,2026-10-01T00:00:00Z,36.0,own,Waiawa Solar Power LLC
+storage_owners_monthly,eia860:utility:64486,us_operating_mw,2026-10-01T00:00:00Z,1.5,own,"DG Nebraska Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:64513,us_operating_mw,2026-10-01T00:00:00Z,350.0,own,RE Crimson LLC
+storage_owners_monthly,eia860:utility:6452,us_operating_mw,2026-10-01T00:00:00Z,1014.5,own,Florida Power & Light Co
+storage_owners_monthly,eia860:utility:64534,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,"Cranberry Highway Solar, LLC"
+storage_owners_monthly,eia860:utility:64541,us_operating_mw,2026-10-01T00:00:00Z,2.6,own,CES Agawam Tuckahoe Solar LLC
+storage_owners_monthly,eia860:utility:6455,us_operating_mw,2026-10-01T00:00:00Z,55.1,own,"Duke Energy Florida, LLC"
+storage_owners_monthly,eia860:utility:64564,us_operating_mw,2026-10-01T00:00:00Z,50.0,own,Byrd Ranch Storage LLC
+storage_owners_monthly,eia860:utility:64724,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,"Lincoln Solar Star, LLC"
+storage_owners_monthly,eia860:utility:64738,us_operating_mw,2026-10-01T00:00:00Z,75.0,own,"Hummingbird Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:64739,us_operating_mw,2026-10-01T00:00:00Z,15.0,own,Black Walnut Energy Storage LLC
+storage_owners_monthly,eia860:utility:64740,us_operating_mw,2026-10-01T00:00:00Z,30.0,own,"Santa Paula Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:64754,us_operating_mw,2026-10-01T00:00:00Z,0.7,own,Gilead Sciences Inc.
+storage_owners_monthly,eia860:utility:64755,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,Gilead Sciences Inc. Foster City
+storage_owners_monthly,eia860:utility:64778,us_operating_mw,2026-10-01T00:00:00Z,80.0,own,"Strata Manager, LLC"
+storage_owners_monthly,eia860:utility:64785,us_operating_mw,2026-10-01T00:00:00Z,0.8,own,Sealed Air Corporation
+storage_owners_monthly,eia860:utility:64801,us_operating_mw,2026-10-01T00:00:00Z,88.0,own,"Storey Energy Center, LLC"
+storage_owners_monthly,eia860:utility:64809,us_operating_mw,2026-10-01T00:00:00Z,10.5,own,Doc Brown LLC
+storage_owners_monthly,eia860:utility:64845,us_operating_mw,2026-10-01T00:00:00Z,1.1,own,"Gilead Sciences, Inc. - La Verne"
+storage_owners_monthly,eia860:utility:64846,us_operating_mw,2026-10-01T00:00:00Z,3.2,own,"Google, Inc."
+storage_owners_monthly,eia860:utility:64872,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,"Distributed Solar Development, LLC"
+storage_owners_monthly,eia860:utility:64878,us_operating_mw,2026-10-01T00:00:00Z,0.9,own,West Valley-Mission Community College District
+storage_owners_monthly,eia860:utility:64889,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,"Brockelman Road Solar 2, LLC"
+storage_owners_monthly,eia860:utility:64904,us_operating_mw,2026-10-01T00:00:00Z,1187.4,own,AES Clean Energy
+storage_owners_monthly,eia860:utility:64905,us_operating_mw,2026-10-01T00:00:00Z,2.1,own,"Solar Star Coastal Pirate, LLC"
+storage_owners_monthly,eia860:utility:64935,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,"Ortega Grid, LLC"
+storage_owners_monthly,eia860:utility:64936,us_operating_mw,2026-10-01T00:00:00Z,65.0,own,"San Jacinto Grid, LLC"
+storage_owners_monthly,eia860:utility:64937,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,Hecate Energy Desert Storage 1 LLC
+storage_owners_monthly,eia860:utility:64938,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,"Faunce Corner Road Dartmouth Solar 1, LLC"
+storage_owners_monthly,eia860:utility:64939,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,"Ventura Drive Dartmouth Solar 1, LLC"
+storage_owners_monthly,eia860:utility:64947,us_operating_mw,2026-10-01T00:00:00Z,95.4,own,EDPR CA Solar Park II LLC
+storage_owners_monthly,eia860:utility:64966,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,"Vikings Energy Farm, LLC"
+storage_owners_monthly,eia860:utility:64978,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,Hecate Grid Carris Storage 1 LLC
+storage_owners_monthly,eia860:utility:64995,us_operating_mw,2026-10-01T00:00:00Z,50.0,own,"Victory Pass I, LLC"
+storage_owners_monthly,eia860:utility:64996,us_operating_mw,2026-10-01T00:00:00Z,136.0,own,"Arica Solar, LLC"
+storage_owners_monthly,eia860:utility:65043,us_operating_mw,2026-10-01T00:00:00Z,15.9,own,Madison Energy Investments LLC
+storage_owners_monthly,eia860:utility:65056,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,NY - Mines Press
+storage_owners_monthly,eia860:utility:65059,us_operating_mw,2026-10-01T00:00:00Z,230.0,own,"Sunlight Storage, LLC"
+storage_owners_monthly,eia860:utility:65076,us_operating_mw,2026-10-01T00:00:00Z,307.4,own,"HEN Infrastructure, L.L.C."
+storage_owners_monthly,eia860:utility:65088,us_operating_mw,2026-10-01T00:00:00Z,300.0,own,"Nighthawk Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:65112,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,"TotalEnergies Distributed Generation, LLC"
+storage_owners_monthly,eia860:utility:65118,us_operating_mw,2026-10-01T00:00:00Z,1.5,own,AlphaStruxure Service Co LP
+storage_owners_monthly,eia860:utility:65122,us_operating_mw,2026-10-01T00:00:00Z,1.8,own,Kearsarge Beverly LLC
+storage_owners_monthly,eia860:utility:65127,us_operating_mw,2026-10-01T00:00:00Z,7.0,own,VESI 24 LLC
+storage_owners_monthly,eia860:utility:65128,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,VESI 25 LLC
+storage_owners_monthly,eia860:utility:65129,us_operating_mw,2026-10-01T00:00:00Z,12.0,own,VESI 21 LLC
+storage_owners_monthly,eia860:utility:65155,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,The Greater Light USA LLC
+storage_owners_monthly,eia860:utility:65164,us_operating_mw,2026-10-01T00:00:00Z,2.7,own,CleanCapital Holdings
+storage_owners_monthly,eia860:utility:65168,us_operating_mw,2026-10-01T00:00:00Z,325.0,own,"Desert Peak Energy Storage I, LLC"
+storage_owners_monthly,eia860:utility:65169,us_operating_mw,2026-10-01T00:00:00Z,75.0,own,"Desert Peak Energy Storage II, LLC"
+storage_owners_monthly,eia860:utility:65173,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,United States Solar Corporation
+storage_owners_monthly,eia860:utility:65181,us_operating_mw,2026-10-01T00:00:00Z,73.2,own,House Mountain
+storage_owners_monthly,eia860:utility:65182,us_operating_mw,2026-10-01T00:00:00Z,101.0,own,Flower Valley II
+storage_owners_monthly,eia860:utility:65183,us_operating_mw,2026-10-01T00:00:00Z,101.0,own,Swoose II
+storage_owners_monthly,eia860:utility:65184,us_operating_mw,2026-10-01T00:00:00Z,203.0,own,Crossett Power Management LLC
+storage_owners_monthly,eia860:utility:65220,us_operating_mw,2026-10-01T00:00:00Z,0.3,own,"Middleton Biogas Solar, LLC"
+storage_owners_monthly,eia860:utility:65234,us_operating_mw,2026-10-01T00:00:00Z,185.0,own,"Kapolei Energy Storage I, LLC"
+storage_owners_monthly,eia860:utility:65252,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,"Blacksmith Road Solar 1, LLC"
+storage_owners_monthly,eia860:utility:65253,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,"Electric Avenue Lunenburg Solar 1, LLC"
+storage_owners_monthly,eia860:utility:65265,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,Repsol Renewables NA
+storage_owners_monthly,eia860:utility:65289,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,Hewlett Packard Puerto Rico B.V.
+storage_owners_monthly,eia860:utility:65303,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,"SR McNeal, LLC"
+storage_owners_monthly,eia860:utility:65313,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,"Crane 2 BESS, LLC"
+storage_owners_monthly,eia860:utility:65339,us_operating_mw,2026-10-01T00:00:00Z,132.0,own,"North Central Valley Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:65368,us_operating_mw,2026-10-01T00:00:00Z,300.0,own,"Eleven Mile Solar Center, LLC"
+storage_owners_monthly,eia860:utility:65394,us_operating_mw,2026-10-01T00:00:00Z,162.0,own,"Proxima Solar, LLC"
+storage_owners_monthly,eia860:utility:65397,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,Condor Energy Storage LLC
+storage_owners_monthly,eia860:utility:65398,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,"Peregrine Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:65411,us_operating_mw,2026-10-01T00:00:00Z,36.0,own,Deriva Energy
+storage_owners_monthly,eia860:utility:65418,us_operating_mw,2026-10-01T00:00:00Z,250.0,own,"Sierra Estrella Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:65419,us_operating_mw,2026-10-01T00:00:00Z,90.0,own,"Superstition Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:65426,us_operating_mw,2026-10-01T00:00:00Z,102.6,own,St. Gall Energy Storage I
+storage_owners_monthly,eia860:utility:65427,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,Tidwell Prairie
+storage_owners_monthly,eia860:utility:65428,us_operating_mw,2026-10-01T00:00:00Z,223.4,own,Callisto I Energy Center
+storage_owners_monthly,eia860:utility:65453,us_operating_mw,2026-10-01T00:00:00Z,65.0,own,"Yellow Pine Solar, LLC"
+storage_owners_monthly,eia860:utility:65479,us_operating_mw,2026-10-01T00:00:00Z,60.0,own,"Goleta Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:65486,us_operating_mw,2026-10-01T00:00:00Z,50.0,own,"Buena Vista Energy Center, LLC"
+storage_owners_monthly,eia860:utility:65500,us_operating_mw,2026-10-01T00:00:00Z,3.8,own,ASD Wallum MA Solar LLC
+storage_owners_monthly,eia860:utility:65502,us_operating_mw,2026-10-01T00:00:00Z,262.5,own,"Five Wells Solar Center, LLC"
+storage_owners_monthly,eia860:utility:65504,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,"Catalyze Blackstone 83 Federal Street Microgrid, LLC"
+storage_owners_monthly,eia860:utility:65514,us_operating_mw,2026-10-01T00:00:00Z,1.5,own,Catalyze Manteca 730 Spreckels Avenue Microgrid LLC
+storage_owners_monthly,eia860:utility:65534,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,Bright Canyon Energy
+storage_owners_monthly,eia860:utility:65549,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,McHenry Battery Storage
+storage_owners_monthly,eia860:utility:65550,us_operating_mw,2026-10-01T00:00:00Z,680.0,own,"Nova Power, LLC"
+storage_owners_monthly,eia860:utility:65552,us_operating_mw,2026-10-01T00:00:00Z,599.6,own,Terra-Gen Operating Co-BESS 2
+storage_owners_monthly,eia860:utility:65556,us_operating_mw,2026-10-01T00:00:00Z,6.0,own,EnerSmart Chula Vista Sub Station
+storage_owners_monthly,eia860:utility:65578,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,Shamrock Wind LLC
+storage_owners_monthly,eia860:utility:65625,us_operating_mw,2026-10-01T00:00:00Z,230.0,own,Sunlight Storage II
+storage_owners_monthly,eia860:utility:65626,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"San Juan Solar I, LLC"
+storage_owners_monthly,eia860:utility:65639,us_operating_mw,2026-10-01T00:00:00Z,175.0,own,Cross Town Energy Storage LLC
+storage_owners_monthly,eia860:utility:65642,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Wolf Tank Storage LLC
+storage_owners_monthly,eia860:utility:65643,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,Cald BESS LLC
+storage_owners_monthly,eia860:utility:65646,us_operating_mw,2026-10-01T00:00:00Z,1.2,own,"AFTW Storage, LLC"
+storage_owners_monthly,eia860:utility:65647,us_operating_mw,2026-10-01T00:00:00Z,40.0,own,Resurgence Solar II
+storage_owners_monthly,eia860:utility:65652,us_operating_mw,2026-10-01T00:00:00Z,260.0,own,"Sonoran Solar Energy, LLC"
+storage_owners_monthly,eia860:utility:65673,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,"Blackwell Test Facility, LLC"
+storage_owners_monthly,eia860:utility:65674,us_operating_mw,2026-10-01T00:00:00Z,13.0,own,Bear Canyon Energy Storage
+storage_owners_monthly,eia860:utility:65675,us_operating_mw,2026-10-01T00:00:00Z,25.0,own,West Ford Flat Energy Storage
+storage_owners_monthly,eia860:utility:65678,us_operating_mw,2026-10-01T00:00:00Z,97.0,own,Malaga BESS LLC
+storage_owners_monthly,eia860:utility:65680,us_operating_mw,2026-10-01T00:00:00Z,131.4,own,Hanford BESS LLC
+storage_owners_monthly,eia860:utility:65681,us_operating_mw,2026-10-01T00:00:00Z,99.4,own,Henrietta BESS LLC
+storage_owners_monthly,eia860:utility:65685,us_operating_mw,2026-10-01T00:00:00Z,125.0,own,"Tumbleweed Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:65695,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,Seven Flags BESS LLC
+storage_owners_monthly,eia860:utility:65700,us_operating_mw,2026-10-01T00:00:00Z,300.0,own,Atrisco Energy Storage LLC
+storage_owners_monthly,eia860:utility:65715,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Strata Clean Energy
+storage_owners_monthly,eia860:utility:65727,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,Saint Energy Storage II LLC
+storage_owners_monthly,eia860:utility:65730,us_operating_mw,2026-10-01T00:00:00Z,18.0,own,"Eastover Solar, LLC"
+storage_owners_monthly,eia860:utility:65751,us_operating_mw,2026-10-01T00:00:00Z,300.0,own,RE Papago LLC
+storage_owners_monthly,eia860:utility:65754,us_operating_mw,2026-10-01T00:00:00Z,80.0,own,VESI 12 LLC
+storage_owners_monthly,eia860:utility:65755,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,VESI 23 LLC
+storage_owners_monthly,eia860:utility:65765,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Borden County Battery Energy Storage System LLC
+storage_owners_monthly,eia860:utility:65774,us_operating_mw,2026-10-01T00:00:00Z,72.0,own,"Fence Post Solar Project, LLC"
+storage_owners_monthly,eia860:utility:65779,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,"SEPV Cuyama, LLC"
+storage_owners_monthly,eia860:utility:65781,us_operating_mw,2026-10-01T00:00:00Z,50.0,own,Sky Ranch Solar and Storage
+storage_owners_monthly,eia860:utility:65799,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Enel Green Power Estonian Solar Project, LLC"
+storage_owners_monthly,eia860:utility:65801,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Angelo Storage, LLC"
+storage_owners_monthly,eia860:utility:65803,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Raven Storage, LLC"
+storage_owners_monthly,eia860:utility:65805,us_operating_mw,2026-10-01T00:00:00Z,300.0,own,"GulfStar Power, LLC"
+storage_owners_monthly,eia860:utility:65815,us_operating_mw,2026-10-01T00:00:00Z,126.8,own,Sunraycer Assets I LLC
+storage_owners_monthly,eia860:utility:65819,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Ables Springs Solar, LLC"
+storage_owners_monthly,eia860:utility:65830,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,"Myrtle Storage, LLC"
+storage_owners_monthly,eia860:utility:65833,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,"Danish Fields Storage, LLC"
+storage_owners_monthly,eia860:utility:65838,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,SMT Mercedes LLC
+storage_owners_monthly,eia860:utility:65839,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,SMT Mission LLC
+storage_owners_monthly,eia860:utility:65840,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,SMT Los Fresnos LLC
+storage_owners_monthly,eia860:utility:65841,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,SMT Elsa LLC
+storage_owners_monthly,eia860:utility:65842,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,SMT Bay City LLC
+storage_owners_monthly,eia860:utility:65843,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,SMT Alamo LLC
+storage_owners_monthly,eia860:utility:65844,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,SMT Santa Rosa LLC
+storage_owners_monthly,eia860:utility:65845,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,SMT Rio Grande I LLC
+storage_owners_monthly,eia860:utility:65846,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,SMT Rio Grande II LLC
+storage_owners_monthly,eia860:utility:65847,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,SMT Harlingen II LLC
+storage_owners_monthly,eia860:utility:65849,us_operating_mw,2026-10-01T00:00:00Z,1.6,own,ClearGen LLC
+storage_owners_monthly,eia860:utility:65859,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,EDPR Scarlet II LLC
+storage_owners_monthly,eia860:utility:65869,us_operating_mw,2026-10-01T00:00:00Z,3.5,own,Prologis Logistics Services Incorporated
+storage_owners_monthly,eia860:utility:65965,us_operating_mw,2026-10-01T00:00:00Z,15.0,own,"Crow Creek Solar, LLC"
+storage_owners_monthly,eia860:utility:65968,us_operating_mw,2026-10-01T00:00:00Z,85.0,own,"Yellow Pine Solar II, LLC"
+storage_owners_monthly,eia860:utility:65984,us_operating_mw,2026-10-01T00:00:00Z,174.0,own,"Longbow BESS, LLC"
+storage_owners_monthly,eia860:utility:66033,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,Groton BESS 2 LLC
+storage_owners_monthly,eia860:utility:66050,us_operating_mw,2026-10-01T00:00:00Z,2.4,own,Solar Star Prime 4 LLC
+storage_owners_monthly,eia860:utility:66053,us_operating_mw,2026-10-01T00:00:00Z,250.0,own,"Beehive Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:66056,us_operating_mw,2026-10-01T00:00:00Z,15.0,own,Mohave Energy
+storage_owners_monthly,eia860:utility:66057,us_operating_mw,2026-10-01T00:00:00Z,300.0,own,"Rodeo Ranch Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:66064,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Bexar ESS, LLC"
+storage_owners_monthly,eia860:utility:66067,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,Groton BESS 1 LLC
+storage_owners_monthly,eia860:utility:66068,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,Holden BESS 1 LLC
+storage_owners_monthly,eia860:utility:66069,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,Paxton BESS 1 LLC
+storage_owners_monthly,eia860:utility:66087,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,Quail Ranch Solar and Battery Energy Storage System
+storage_owners_monthly,eia860:utility:66107,us_operating_mw,2026-10-01T00:00:00Z,130.0,own,"Carne Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:66110,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,"Anemoi Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:66111,us_operating_mw,2026-10-01T00:00:00Z,207.9,own,"Ebony Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:66123,us_operating_mw,2026-10-01T00:00:00Z,7.0,own,Summit Ridge Energy
+storage_owners_monthly,eia860:utility:66125,us_operating_mw,2026-10-01T00:00:00Z,1.3,own,"Foster Clean Power A, LLC"
+storage_owners_monthly,eia860:utility:66143,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,"Alcosta Boulevard BR 15-DD Solar Project 2020, LLC"
+storage_owners_monthly,eia860:utility:66144,us_operating_mw,2026-10-01T00:00:00Z,1.1,own,"Camino Ramon BR 2600 Solar Project 2020, LLC"
+storage_owners_monthly,eia860:utility:66147,us_operating_mw,2026-10-01T00:00:00Z,4.0,own,"FFP NY Goshen Project1, LLC"
+storage_owners_monthly,eia860:utility:66148,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,"FFP NY Goshen Project2, LLC"
+storage_owners_monthly,eia860:utility:66151,us_operating_mw,2026-10-01T00:00:00Z,215.0,own,"Sun Streams PVS, LLC"
+storage_owners_monthly,eia860:utility:66152,us_operating_mw,2026-10-01T00:00:00Z,300.0,own,"Sun Streams Expansion, LLC"
+storage_owners_monthly,eia860:utility:66160,us_operating_mw,2026-10-01T00:00:00Z,0.4,own,"Freemans Way Solar Project 2019, LLC"
+storage_owners_monthly,eia860:utility:66169,us_operating_mw,2026-10-01T00:00:00Z,75.0,own,"Pluto Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:66217,us_operating_mw,2026-10-01T00:00:00Z,567.0,own,Copia Power
+storage_owners_monthly,eia860:utility:66219,us_operating_mw,2026-10-01T00:00:00Z,45.0,own,Cavalry Energy Center LLC
+storage_owners_monthly,eia860:utility:66226,us_operating_mw,2026-10-01T00:00:00Z,213.8,own,"Serrano Solar, LLC"
+storage_owners_monthly,eia860:utility:66232,us_operating_mw,2026-10-01T00:00:00Z,400.0,own,"Green River Energy Center, LLC"
+storage_owners_monthly,eia860:utility:66250,us_operating_mw,2026-10-01T00:00:00Z,75.0,own,"Milagro Solar I, LLC"
+storage_owners_monthly,eia860:utility:66256,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,LSE Lepus LLC
+storage_owners_monthly,eia860:utility:66257,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,LSE Ophiuchus LLC
+storage_owners_monthly,eia860:utility:66265,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,"Kuna BESS, LLC"
+storage_owners_monthly,eia860:utility:66292,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Desert Willow Energy Storage
+storage_owners_monthly,eia860:utility:66317,us_operating_mw,2026-10-01T00:00:00Z,400.0,own,"Kola Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:66337,us_operating_mw,2026-10-01T00:00:00Z,57.8,own,Exus New Mexico
+storage_owners_monthly,eia860:utility:66338,us_operating_mw,2026-10-01T00:00:00Z,100.3,own,Al Pastor BESS LLC
+storage_owners_monthly,eia860:utility:66346,us_operating_mw,2026-10-01T00:00:00Z,279.0,own,"Silver Peak Solar, LLC"
+storage_owners_monthly,eia860:utility:66348,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,"Silver State South Storage, LLC"
+storage_owners_monthly,eia860:utility:66350,us_operating_mw,2026-10-01T00:00:00Z,120.0,own,Wigeon Whistle BESS LLC
+storage_owners_monthly,eia860:utility:66351,us_operating_mw,2026-10-01T00:00:00Z,204.0,own,Citadel BESS LLC
+storage_owners_monthly,eia860:utility:66352,us_operating_mw,2026-10-01T00:00:00Z,304.0,own,SMT Ironman BESS LLC
+storage_owners_monthly,eia860:utility:66354,us_operating_mw,2026-10-01T00:00:00Z,240.0,own,"Anole Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:66355,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,Bollinger Canyon Road BR 1-X Solar Project 2020
+storage_owners_monthly,eia860:utility:66357,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,Shapham Place Solar Project 2020 LLC
+storage_owners_monthly,eia860:utility:66359,us_operating_mw,2026-10-01T00:00:00Z,102.6,own,"Fort Duncan BESS,  LLC"
+storage_owners_monthly,eia860:utility:66361,us_operating_mw,2026-10-01T00:00:00Z,72.2,own,Stampede Solar Project LLC
+storage_owners_monthly,eia860:utility:66363,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,Bypass BESS LLC
+storage_owners_monthly,eia860:utility:66365,us_operating_mw,2026-10-01T00:00:00Z,117.0,own,"Golden Fields Solar IV, LLC"
+storage_owners_monthly,eia860:utility:66405,us_operating_mw,2026-10-01T00:00:00Z,25.0,own,Mordor ES1 LLC
+storage_owners_monthly,eia860:utility:66406,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,Mordor ES2 LLC
+storage_owners_monthly,eia860:utility:66416,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,SBESS TX7 LLC
+storage_owners_monthly,eia860:utility:66418,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,SBESS TX5 LLC
+storage_owners_monthly,eia860:utility:66422,us_operating_mw,2026-10-01T00:00:00Z,35.0,own,ORNI 30 LLC
+storage_owners_monthly,eia860:utility:66423,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,VESI 34 LLC
+storage_owners_monthly,eia860:utility:66431,us_operating_mw,2026-10-01T00:00:00Z,65.0,own,Liberty 1 Solar LLC
+storage_owners_monthly,eia860:utility:66432,us_operating_mw,2026-10-01T00:00:00Z,125.0,own,"BT Connolly Storage, LLC"
+storage_owners_monthly,eia860:utility:66433,us_operating_mw,2026-10-01T00:00:00Z,125.0,own,Giga Texas Energy LLC
+storage_owners_monthly,eia860:utility:66444,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,"Troutdale Grid, LLC"
+storage_owners_monthly,eia860:utility:66445,us_operating_mw,2026-10-01T00:00:00Z,39.5,own,"NineDot Holdings, LLC"
+storage_owners_monthly,eia860:utility:66462,us_operating_mw,2026-10-01T00:00:00Z,56.3,own,Dunns Bridge II Solar and Storage Generation LLC
+storage_owners_monthly,eia860:utility:66467,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,Escape Solar LLC
+storage_owners_monthly,eia860:utility:66480,us_operating_mw,2026-10-01T00:00:00Z,113.5,own,Daggett Solar Power 1 LLC
+storage_owners_monthly,eia860:utility:66526,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Burksol, LLC"
+storage_owners_monthly,eia860:utility:66549,us_operating_mw,2026-10-01T00:00:00Z,99.7,own,Caballero CA Storage LLC
+storage_owners_monthly,eia860:utility:66555,us_operating_mw,2026-10-01T00:00:00Z,16.7,own,BCE Seal Beach
+storage_owners_monthly,eia860:utility:66558,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,Baxter Healthcare Corporation of Puerto Rico
+storage_owners_monthly,eia860:utility:66569,us_operating_mw,2026-10-01T00:00:00Z,35.4,own,Whetstone Power Operations LLC
+storage_owners_monthly,eia860:utility:66574,us_operating_mw,2026-10-01T00:00:00Z,1.2,own,EDPRNA DG CA Livermore LLC
+storage_owners_monthly,eia860:utility:66580,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,"Old Frontier Solar III PV, LLC"
+storage_owners_monthly,eia860:utility:66623,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Great Kiskadee Storage, LLC"
+storage_owners_monthly,eia860:utility:66626,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,Baxter Healthcare of Puerto Rico/Jayuya
+storage_owners_monthly,eia860:utility:66717,us_operating_mw,2026-10-01T00:00:00Z,300.0,own,Atlas VII LLC
+storage_owners_monthly,eia860:utility:66719,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Atlas IX LLC
+storage_owners_monthly,eia860:utility:66769,us_operating_mw,2026-10-01T00:00:00Z,250.0,own,"Old 300 Storage Center, LLC"
+storage_owners_monthly,eia860:utility:66784,us_operating_mw,2026-10-01T00:00:00Z,250.0,own,"311SV 8me, LLC"
+storage_owners_monthly,eia860:utility:66813,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,St Gall Energy Storage II LLC
+storage_owners_monthly,eia860:utility:66814,us_operating_mw,2026-10-01T00:00:00Z,104.9,own,Tibbits Energy Storage LLC
+storage_owners_monthly,eia860:utility:66821,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Roadrunner Crossing Energy Storage LLC
+storage_owners_monthly,eia860:utility:66825,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,"Blue Summit II Storage, LLC"
+storage_owners_monthly,eia860:utility:66843,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,Kearsarge Riverpark I LLC
+storage_owners_monthly,eia860:utility:66844,us_operating_mw,2026-10-01T00:00:00Z,250.0,own,Pediment BESS I LLC
+storage_owners_monthly,eia860:utility:66848,us_operating_mw,2026-10-01T00:00:00Z,80.0,own,VESI 15 LLC
+storage_owners_monthly,eia860:utility:66850,us_operating_mw,2026-10-01T00:00:00Z,60.0,own,VESI 38 LLC
+storage_owners_monthly,eia860:utility:66853,us_operating_mw,2026-10-01T00:00:00Z,85.0,own,"Sun Pond, LLC"
+storage_owners_monthly,eia860:utility:66866,us_operating_mw,2026-10-01T00:00:00Z,3.3,own,University of Massachusetts Amherst
+storage_owners_monthly,eia860:utility:66893,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,Executive Parkway BR8-O Solar Project 2020 LLC
+storage_owners_monthly,eia860:utility:66894,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,Executive Parkway BR8-Q Solar Project 2020 LLC
+storage_owners_monthly,eia860:utility:66895,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,Alcosta Boulevard BR 15-AA Solar Project 2020 LLC
+storage_owners_monthly,eia860:utility:66896,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,"Alcosta Boulevard BR 15-CC Solar Project 2020, LLC"
+storage_owners_monthly,eia860:utility:66908,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,Flatland Storage LLC
+storage_owners_monthly,eia860:utility:66949,us_operating_mw,2026-10-01T00:00:00Z,65.0,own,Breckinridge Energy Storage LLC
+storage_owners_monthly,eia860:utility:66950,us_operating_mw,2026-10-01T00:00:00Z,700.0,own,Lydian Energy
+storage_owners_monthly,eia860:utility:66951,us_operating_mw,2026-10-01T00:00:00Z,40.0,own,"Woodward Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:66953,us_operating_mw,2026-10-01T00:00:00Z,1.1,own,United Parcel Service
+storage_owners_monthly,eia860:utility:66963,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,"Dominguez Grid, LLC"
+storage_owners_monthly,eia860:utility:66970,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,Macadamia Nut Road Solar Project 2019
+storage_owners_monthly,eia860:utility:66984,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,Haleon Consumer Healthcare
+storage_owners_monthly,eia860:utility:66988,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,Sky Ranch Bess II
+storage_owners_monthly,eia860:utility:66989,us_operating_mw,2026-10-01T00:00:00Z,49.5,own,Route 66 Energy Storage
+storage_owners_monthly,eia860:utility:66994,us_operating_mw,2026-10-01T00:00:00Z,228.7,own,"Guajillo Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:67018,us_operating_mw,2026-10-01T00:00:00Z,75.0,own,64NB 8me LLC
+storage_owners_monthly,eia860:utility:67035,us_operating_mw,2026-10-01T00:00:00Z,79.7,own,Prologis Logistics Services Incorporated BESS
+storage_owners_monthly,eia860:utility:67037,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Tierra Seca BESS, LLC"
+storage_owners_monthly,eia860:utility:67061,us_operating_mw,2026-10-01T00:00:00Z,1.3,own,Sunrise on Wing Ln. LLC
+storage_owners_monthly,eia860:utility:67071,us_operating_mw,2026-10-01T00:00:00Z,50.0,own,Kingman Energy Storage LLC
+storage_owners_monthly,eia860:utility:67074,us_operating_mw,2026-10-01T00:00:00Z,65.0,own,Minco II Energy Storage LLC
+storage_owners_monthly,eia860:utility:67079,us_operating_mw,2026-10-01T00:00:00Z,220.0,own,Evelyn Energy Storage LLC
+storage_owners_monthly,eia860:utility:67085,us_operating_mw,2026-10-01T00:00:00Z,3.8,own,"MSS Energy Holdings, LLC (d.b.a. Calibrant Energy)"
+storage_owners_monthly,eia860:utility:67086,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Chillingham Storage LLC
+storage_owners_monthly,eia860:utility:67092,us_operating_mw,2026-10-01T00:00:00Z,255.0,own,"Scatter Wash Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:67096,us_operating_mw,2026-10-01T00:00:00Z,100.4,own,"Bell 1 Storage, LLC"
+storage_owners_monthly,eia860:utility:67098,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,Gambit Energy Storage LLC
+storage_owners_monthly,eia860:utility:67111,us_operating_mw,2026-10-01T00:00:00Z,40.0,own,Angiola East LLC
+storage_owners_monthly,eia860:utility:67114,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Santa Teresa Solar
+storage_owners_monthly,eia860:utility:67115,us_operating_mw,2026-10-01T00:00:00Z,50.0,own,"Shallow Basket Energy, LLC"
+storage_owners_monthly,eia860:utility:67128,us_operating_mw,2026-10-01T00:00:00Z,13.0,own,Inertia Energy Storage LLC
+storage_owners_monthly,eia860:utility:67129,us_operating_mw,2026-10-01T00:00:00Z,5.0,own,Wakefield MA BESS 1 LLC
+storage_owners_monthly,eia860:utility:67130,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Bocanova Power LLC
+storage_owners_monthly,eia860:utility:67132,us_operating_mw,2026-10-01T00:00:00Z,165.0,own,Longhorn Storage LLC
+storage_owners_monthly,eia860:utility:67139,us_operating_mw,2026-10-01T00:00:00Z,236.3,own,Libra Storage LLC
+storage_owners_monthly,eia860:utility:67142,us_operating_mw,2026-10-01T00:00:00Z,123.3,own,Sun Valley Storage LLC
+storage_owners_monthly,eia860:utility:67151,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,"Pine Forest Solar I, LLC"
+storage_owners_monthly,eia860:utility:67158,us_operating_mw,2026-10-01T00:00:00Z,50.0,own,Padua 1
+storage_owners_monthly,eia860:utility:67159,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Padua 2
+storage_owners_monthly,eia860:utility:67160,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,Padua 3
+storage_owners_monthly,eia860:utility:67162,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,"Ferdinand Grid, LLC"
+storage_owners_monthly,eia860:utility:67170,us_operating_mw,2026-10-01T00:00:00Z,80.0,own,"Pastoria Power, LLC"
+storage_owners_monthly,eia860:utility:67192,us_operating_mw,2026-10-01T00:00:00Z,1242.4,own,"RWE Americas, LLC"
+storage_owners_monthly,eia860:utility:67196,us_operating_mw,2026-10-01T00:00:00Z,51.8,own,"Gonzaga Ridge Battery Facility, LLC"
+storage_owners_monthly,eia860:utility:67207,us_operating_mw,2026-10-01T00:00:00Z,2.1,own,TotalEnergies Renewables USA LLC
+storage_owners_monthly,eia860:utility:67210,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,"Sealy Power, LLC"
+storage_owners_monthly,eia860:utility:67227,us_operating_mw,2026-10-01T00:00:00Z,283.2,own,Tanzanite Energy Storage LLC
+storage_owners_monthly,eia860:utility:67230,us_operating_mw,2026-10-01T00:00:00Z,348.0,own,Platinum Energy Storage LLC
+storage_owners_monthly,eia860:utility:67231,us_operating_mw,2026-10-01T00:00:00Z,80.0,own,"Iron Springs BESS, LLC"
+storage_owners_monthly,eia860:utility:67232,us_operating_mw,2026-10-01T00:00:00Z,12.9,own,"Solar DG NM Amalia, LLC"
+storage_owners_monthly,eia860:utility:67252,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Jackson Fuller Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:67258,us_operating_mw,2026-10-01T00:00:00Z,1.1,own,Chesapeake Beach BESS LLC
+storage_owners_monthly,eia860:utility:67259,us_operating_mw,2026-10-01T00:00:00Z,1.3,own,Dudley Landfill Solar LLC
+storage_owners_monthly,eia860:utility:67261,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,Hampden Landfill Solar LLC
+storage_owners_monthly,eia860:utility:67267,us_operating_mw,2026-10-01T00:00:00Z,135.0,own,Chestnut Westside LLC
+storage_owners_monthly,eia860:utility:67269,us_operating_mw,2026-10-01T00:00:00Z,225.0,own,Westlands Solar Blue
+storage_owners_monthly,eia860:utility:67270,us_operating_mw,2026-10-01T00:00:00Z,4.0,own,"RPCA Solar 10, LLC"
+storage_owners_monthly,eia860:utility:67277,us_operating_mw,2026-10-01T00:00:00Z,11.8,own,Bromley Energy Storage LLC
+storage_owners_monthly,eia860:utility:67278,us_operating_mw,2026-10-01T00:00:00Z,11.8,own,Davis UP Energy Storage LLC
+storage_owners_monthly,eia860:utility:67279,us_operating_mw,2026-10-01T00:00:00Z,7.8,own,Frederick Energy Storage LLC
+storage_owners_monthly,eia860:utility:67280,us_operating_mw,2026-10-01T00:00:00Z,11.8,own,Keenesburg Energy Storage LLC
+storage_owners_monthly,eia860:utility:67281,us_operating_mw,2026-10-01T00:00:00Z,7.8,own,Mead Energy Storage LLC
+storage_owners_monthly,eia860:utility:67282,us_operating_mw,2026-10-01T00:00:00Z,7.8,own,Parkway Energy Storage LLC
+storage_owners_monthly,eia860:utility:67283,us_operating_mw,2026-10-01T00:00:00Z,7.8,own,Platte Valley Energy Storage LLC
+storage_owners_monthly,eia860:utility:67284,us_operating_mw,2026-10-01T00:00:00Z,11.8,own,Rattlesnake Ridge Energy Storage LLC
+storage_owners_monthly,eia860:utility:67294,us_operating_mw,2026-10-01T00:00:00Z,51.4,own,"Deer Creek Solar I, LLC"
+storage_owners_monthly,eia860:utility:67300,us_operating_mw,2026-10-01T00:00:00Z,1.9,own,"Onsite Partners Projectco, LLC"
+storage_owners_monthly,eia860:utility:67303,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Wizard Energy Storage LLC
+storage_owners_monthly,eia860:utility:67306,us_operating_mw,2026-10-01T00:00:00Z,98.4,own,Carambola BESS LLC
+storage_owners_monthly,eia860:utility:67312,us_operating_mw,2026-10-01T00:00:00Z,1.0,own,Lineage Logistics Solar PV - Salem OR
+storage_owners_monthly,eia860:utility:67319,us_operating_mw,2026-10-01T00:00:00Z,1.2,own,Foster Clean Power B LLC
+storage_owners_monthly,eia860:utility:67337,us_operating_mw,2026-10-01T00:00:00Z,408.7,own,"ESTX-PLD-HOUSTON2, LLC"
+storage_owners_monthly,eia860:utility:67343,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,CleanAmps AssetCo LLC
+storage_owners_monthly,eia860:utility:67346,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,"Cottonwood Bayou Storage, LLC"
+storage_owners_monthly,eia860:utility:67350,us_operating_mw,2026-10-01T00:00:00Z,58.3,own,"Energy Vault, Inc."
+storage_owners_monthly,eia860:utility:67351,us_operating_mw,2026-10-01T00:00:00Z,100.0,own,"Wilmot Energy Center II, LLC"
+storage_owners_monthly,eia860:utility:67357,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,"Vertus Energy Storage, LLC"
+storage_owners_monthly,eia860:utility:67365,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,RE Desert Bloom LLC
+storage_owners_monthly,eia860:utility:67367,us_operating_mw,2026-10-01T00:00:00Z,0.3,own,Palm Springs USD
+storage_owners_monthly,eia860:utility:67382,us_operating_mw,2026-10-01T00:00:00Z,125.0,own,Project Lynx - Giga Texas Energy
+storage_owners_monthly,eia860:utility:67384,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Continental LLC
+storage_owners_monthly,eia860:utility:67385,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Gregory LLC
+storage_owners_monthly,eia860:utility:67386,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Palacios LLC
+storage_owners_monthly,eia860:utility:67387,us_operating_mw,2026-10-01T00:00:00Z,300.0,own,PP Jaguar BESS LLC
+storage_owners_monthly,eia860:utility:67388,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,Grenergy USA LLC
+storage_owners_monthly,eia860:utility:67399,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Gears Harris LLC
+storage_owners_monthly,eia860:utility:67400,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Carrizo Springs LLC
+storage_owners_monthly,eia860:utility:67401,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Escondido LLC
+storage_owners_monthly,eia860:utility:67402,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Goodwin LLC
+storage_owners_monthly,eia860:utility:67403,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Hidden Valley LLC
+storage_owners_monthly,eia860:utility:67404,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Laureles LLC
+storage_owners_monthly,eia860:utility:67405,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Leakey LLC
+storage_owners_monthly,eia860:utility:67406,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Lyssy LLC
+storage_owners_monthly,eia860:utility:67408,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Medina Lake LLC
+storage_owners_monthly,eia860:utility:67409,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Milton LLC
+storage_owners_monthly,eia860:utility:67410,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Utopia LLC
+storage_owners_monthly,eia860:utility:67413,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,County Rd Infra LLC
+storage_owners_monthly,eia860:utility:67414,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Elm St Infra LLC
+storage_owners_monthly,eia860:utility:67415,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Hwy 6 Infra LLC
+storage_owners_monthly,eia860:utility:67416,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Buda Infra LLC
+storage_owners_monthly,eia860:utility:67438,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Hearn LLC
+storage_owners_monthly,eia860:utility:67439,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Mason LLC
+storage_owners_monthly,eia860:utility:67440,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Monte Cristo LLC
+storage_owners_monthly,eia860:utility:67441,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Muenster LLC
+storage_owners_monthly,eia860:utility:67442,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Sinton-Pirate LLC
+storage_owners_monthly,eia860:utility:67443,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Regis Falfurrias LLC
+storage_owners_monthly,eia860:utility:67445,us_operating_mw,2026-10-01T00:00:00Z,125.0,own,BT Smith Storage LLC
+storage_owners_monthly,eia860:utility:67447,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,Matta Power Station LLC
+storage_owners_monthly,eia860:utility:67449,us_operating_mw,2026-10-01T00:00:00Z,109.9,own,"East Point Energy, LLC"
+storage_owners_monthly,eia860:utility:67450,us_operating_mw,2026-10-01T00:00:00Z,11.3,own,"Calistoga Resiliency Center, LLC"
+storage_owners_monthly,eia860:utility:67454,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,SMT Dallas LLC
+storage_owners_monthly,eia860:utility:67455,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,SMT Mission II LLC
+storage_owners_monthly,eia860:utility:67456,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,SMT Dallas III LLC
+storage_owners_monthly,eia860:utility:67460,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Distributed Generation Solutions LLC
+storage_owners_monthly,eia860:utility:67461,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,DGSP2 LLC
+storage_owners_monthly,eia860:utility:67467,us_operating_mw,2026-10-01T00:00:00Z,3.0,own,"Novis Renewables, LLC"
+storage_owners_monthly,eia860:utility:67469,us_operating_mw,2026-10-01T00:00:00Z,30.0,own,DGI Rattler LLC
+storage_owners_monthly,eia860:utility:67471,us_operating_mw,2026-10-01T00:00:00Z,75.0,own,"Dogfish ESS Assets, LLC"
+storage_owners_monthly,eia860:utility:67472,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,"Snyder ESS Assets, LLC"
+storage_owners_monthly,eia860:utility:67473,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,"Sweetwater ESS Assets, LLC"
+storage_owners_monthly,eia860:utility:67474,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,"Westover ESS Assets, LLC"
+storage_owners_monthly,eia860:utility:67483,us_operating_mw,2026-10-01T00:00:00Z,250.0,own,"Petersburg Energy Center, LLC"
+storage_owners_monthly,eia860:utility:67488,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,Bocanova Power II LLC
+storage_owners_monthly,eia860:utility:67494,us_operating_mw,2026-10-01T00:00:00Z,88.4,own,On Energy Storage
+storage_owners_monthly,eia860:utility:67504,us_operating_mw,2026-10-01T00:00:00Z,29.7,own,"Marubeni Power International, Inc."
+storage_owners_monthly,eia860:utility:67508,us_operating_mw,2026-10-01T00:00:00Z,150.0,own,"Elevate Renewables, LLC"
+storage_owners_monthly,eia860:utility:67509,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,SunStrong Management
+storage_owners_monthly,eia860:utility:67550,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,Bexar Corrilla LLC
+storage_owners_monthly,eia860:utility:67575,us_operating_mw,2026-10-01T00:00:00Z,200.0,own,AES Pike County Energy Storage
+storage_owners_monthly,eia860:utility:67596,us_operating_mw,2026-10-01T00:00:00Z,79.0,own,"BHER Ravenswood Solar 1, LLC"
+storage_owners_monthly,eia860:utility:67599,us_operating_mw,2026-10-01T00:00:00Z,80.0,own,Escalante BESS I LLC
+storage_owners_monthly,eia860:utility:67600,us_operating_mw,2026-10-01T00:00:00Z,80.0,own,Enterprise Storage LLC
+storage_owners_monthly,eia860:utility:67601,us_operating_mw,2026-10-01T00:00:00Z,80.0,own,Granite Mountain BESS East LLC
+storage_owners_monthly,eia860:utility:67615,us_operating_mw,2026-10-01T00:00:00Z,250.0,own,Medway Grid LLC
+storage_owners_monthly,eia860:utility:67620,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,"Hero Drive Solar Project 2023, LLC"
+storage_owners_monthly,eia860:utility:67623,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,Marvin
+storage_owners_monthly,eia860:utility:67686,us_operating_mw,2026-10-01T00:00:00Z,2.0,own,"Critical Loop, Inc."
+storage_owners_monthly,eia860:utility:67688,us_operating_mw,2026-10-01T00:00:00Z,1.3,own,Pacifico Tracy Linne LLC
+storage_owners_monthly,eia860:utility:67733,us_operating_mw,2026-10-01T00:00:00Z,4.6,own,"55 Drive BESS, LLC"
+storage_owners_monthly,eia860:utility:67839,us_operating_mw,2026-10-01T00:00:00Z,1.4,own,"Generate USF La Mirada, LLC"
+storage_owners_monthly,eia860:utility:67938,us_operating_mw,2026-10-01T00:00:00Z,9.9,own,"South River OnSite Generation, LLC"
+storage_owners_monthly,eia860:utility:67939,us_operating_mw,2026-10-01T00:00:00Z,10.0,own,"South River Phase 2, LLC"
+storage_owners_monthly,eia860:utility:67975,us_operating_mw,2026-10-01T00:00:00Z,13.2,own,"Milltown Onsite Generation, LLC"
+storage_owners_monthly,eia860:utility:68010,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,Pacifico Power Lancaster 01 LLC
+storage_owners_monthly,eia860:utility:68011,us_operating_mw,2026-10-01T00:00:00Z,0.5,own,Pacifico Power Palmdale 01 LLC
+storage_owners_monthly,eia860:utility:68048,us_operating_mw,2026-10-01T00:00:00Z,1292.0,own,"IPX Power USA, LLC"
+storage_owners_monthly,eia860:utility:68077,us_operating_mw,2026-10-01T00:00:00Z,17.5,own,Indian Energy LLC
+storage_owners_monthly,eia860:utility:6862,us_operating_mw,2026-10-01T00:00:00Z,10.4,own,"Green Mountain Storage, LLC"
+storage_owners_monthly,eia860:utility:7140,us_operating_mw,2026-10-01T00:00:00Z,830.2,own,Georgia Power Co
+storage_owners_monthly,eia860:utility:7294,us_operating_mw,2026-10-01T00:00:00Z,77.0,own,City of Glendale - (CA)
+storage_owners_monthly,eia860:utility:7353,us_operating_mw,2026-10-01T00:00:00Z,40.0,own,Golden Valley Elec Assn Inc
+storage_owners_monthly,eia860:utility:7595,us_operating_mw,2026-10-01T00:00:00Z,34.0,own,Great Lakes Hydro America LLC
+storage_owners_monthly,eia860:utility:7601,us_operating_mw,2026-10-01T00:00:00Z,9.0,own,Green Mountain Power Corp
+storage_owners_monthly,eia860:utility:796,us_operating_mw,2026-10-01T00:00:00Z,24.4,own,Arizona Electric Pwr Coop Inc
+storage_owners_monthly,eia860:utility:803,us_operating_mw,2026-10-01T00:00:00Z,201.0,own,Arizona Public Service Co
+storage_owners_monthly,eia860:utility:9191,us_operating_mw,2026-10-01T00:00:00Z,509.0,own,Idaho Power Co
+storage_owners_monthly,eia860:utility:9216,us_operating_mw,2026-10-01T00:00:00Z,30.0,own,Imperial Irrigation District
+storage_owners_monthly,eia860:utility:9273,us_operating_mw,2026-10-01T00:00:00Z,20.0,own,AES Indiana
+storage_owners_monthly,eia860:utility:9417,us_operating_mw,2026-10-01T00:00:00Z,106.8,own,Interstate Power and Light Co
+storage_owners_monthly,us:total,us_top5_share_pct,2026-10-01T00:00:00Z,11.85,us_top5_share_pct,us_top5_share_pct
+storage_owners_monthly,us:total,us_top10_share_pct,2026-10-01T00:00:00Z,17.94,us_top10_share_pct,us_top10_share_pct
+storage_owners_monthly,us:total,us_owners_operating,2026-10-01T00:00:00Z,669.0,us_owners_operating,us_owners_operating
+storage_owners_monthly,us:total,us_owners_planned,2026-10-01T00:00:00Z,323.0,us_owners_planned,us_owners_planned

@@ -1,0 +1,31 @@
+# Chain 920, q1454: How many American power plants made electricity from coal in 2024, against 2014 and 2004?
+# Built by docs/state/c920/answers/build_bw.py, 2026-12-17T07:21:43Z
+# Careful: EIA-923: each plant's net generation from coal (fuel type COL), summed over the plant's lines of that fuel; a plant counts when the sum is above zero. A plant that burns the fuel only to start up or as a backup counts as well. 2024 is the newest year.
+# eia923_plant_fuel_annual: Retrieved: 20261021T211302Z (UTC) by warehouse/connectors/eia923_plant_fuel.py; 0 requests of 130
+# eia923_plant_fuel_annual: Source: eia:electricity/facility-fuel U.S. Energy Information Administration, Form EIA-923 (API v2, route electricity/facility-fuel), https://www.eia.gov/electricity/data/eia923/
+# eia923_plant_fuel_annual: File holds 872492 rows, one snapshot; the previous file held 268344 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2001-01-01T00:00:00Z,1894170936.9,"plants making electricity from coal (fuel type COL): 630 plants, net generation summed, 2001 (MWh)",2001
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2002-01-01T00:00:00Z,1924870824.8,"plants making electricity from coal (fuel type COL): 640 plants, net generation summed, 2002 (MWh)",2002
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2003-01-01T00:00:00Z,1964749868.75,"plants making electricity from coal (fuel type COL): 577 plants, net generation summed, 2003 (MWh)",2003
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2004-01-01T00:00:00Z,1967775422.81,"plants making electricity from coal (fuel type COL): 622 plants, net generation summed, 2004 (MWh)",2004
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2005-01-01T00:00:00Z,2000239399.6,"plants making electricity from coal (fuel type COL): 617 plants, net generation summed, 2005 (MWh)",2005
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2006-01-01T00:00:00Z,1976657450.16,"plants making electricity from coal (fuel type COL): 624 plants, net generation summed, 2006 (MWh)",2006
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2007-01-01T00:00:00Z,2003105222.79,"plants making electricity from coal (fuel type COL): 620 plants, net generation summed, 2007 (MWh)",2007
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2008-01-01T00:00:00Z,1972170875.67,"plants making electricity from coal (fuel type COL): 615 plants, net generation summed, 2008 (MWh)",2008
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2009-01-01T00:00:00Z,1742780855.01,"plants making electricity from coal (fuel type COL): 609 plants, net generation summed, 2009 (MWh)",2009
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2010-01-01T00:00:00Z,1834378938.86,"plants making electricity from coal (fuel type COL): 597 plants, net generation summed, 2010 (MWh)",2010
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2011-01-01T00:00:00Z,1721503482.63,"plants making electricity from coal (fuel type COL): 593 plants, net generation summed, 2011 (MWh)",2011
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2012-01-01T00:00:00Z,1504460926.37,"plants making electricity from coal (fuel type COL): 572 plants, net generation summed, 2012 (MWh)",2012
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2013-01-01T00:00:00Z,1571305407.67,"plants making electricity from coal (fuel type COL): 538 plants, net generation summed, 2013 (MWh)",2013
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2014-01-01T00:00:00Z,1571148344.74,"plants making electricity from coal (fuel type COL): 515 plants, net generation summed, 2014 (MWh)",2014
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2015-01-01T00:00:00Z,1343739551.76,"plants making electricity from coal (fuel type COL): 485 plants, net generation summed, 2015 (MWh)",2015
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2016-01-01T00:00:00Z,1230041184.7,"plants making electricity from coal (fuel type COL): 426 plants, net generation summed, 2016 (MWh)",2016
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2017-01-01T00:00:00Z,1199351748.34,"plants making electricity from coal (fuel type COL): 388 plants, net generation summed, 2017 (MWh)",2017
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2018-01-01T00:00:00Z,1142930563.66,"plants making electricity from coal (fuel type COL): 368 plants, net generation summed, 2018 (MWh)",2018
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2019-01-01T00:00:00Z,961593102.16,"plants making electricity from coal (fuel type COL): 341 plants, net generation summed, 2019 (MWh)",2019
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2020-01-01T00:00:00Z,770603250.79,"plants making electricity from coal (fuel type COL): 319 plants, net generation summed, 2020 (MWh)",2020
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2021-01-01T00:00:00Z,894183147.68,"plants making electricity from coal (fuel type COL): 298 plants, net generation summed, 2021 (MWh)",2021
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2022-01-01T00:00:00Z,826558476.73,"plants making electricity from coal (fuel type COL): 280 plants, net generation summed, 2022 (MWh)",2022
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2023-01-01T00:00:00Z,670714086.02,"plants making electricity from coal (fuel type COL): 253 plants, net generation summed, 2023 (MWh)",2023
+eia923_plant_fuel_annual,eia923:sum:coal,net_generation,2024-01-01T00:00:00Z,648224183.75,"plants making electricity from coal (fuel type COL): 241 plants, net generation summed, 2024 (MWh)",2024

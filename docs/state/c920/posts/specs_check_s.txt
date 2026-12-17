@@ -1,0 +1,216 @@
+ok   price: 2001 to 2026, January to September: said (2001, 2026, 26, 9), figure (2001, 2026, 26, 9)
+ok   price: US 2001 cents as route 1: said 8.600311186989428, figure 8.600311186989428
+ok   price: US 2002 cents as route 1: said 8.496780366431327, figure 8.496780366431327
+ok   price: US 2003 cents as route 1: said 8.756294323014497, figure 8.756294323014497
+ok   price: US 2004 cents as route 1: said 8.97683494321549, figure 8.97683494321549
+ok   price: US 2005 cents as route 1: said 9.409391255585943, figure 9.409391255585943
+ok   price: US 2006 cents as route 1: said 10.468472390446362, figure 10.468472390446362
+ok   price: US 2007 cents as route 1: said 10.665450289361974, figure 10.665450289361974
+ok   price: US 2008 cents as route 1: said 11.246824307189204, figure 11.246824307189204
+ok   price: US 2009 cents as route 1: said 11.588308475944057, figure 11.588308475944057
+ok   price: US 2010 cents as route 1: said 11.556300784025684, figure 11.556300784025684
+ok   price: US 2011 cents as route 1: said 11.713852160439016, figure 11.713852160439016
+ok   price: US 2012 cents as route 1: said 11.904115716031479, figure 11.904115716031479
+ok   price: US 2013 cents as route 1: said 12.156184901103632, figure 12.156184901103632
+ok   price: US 2014 cents as route 1: said 12.552624897843673, figure 12.552624897843673
+ok   price: US 2015 cents as route 1: said 12.673770967268611, figure 12.673770967268611
+ok   price: US 2016 cents as route 1: said 12.575356446807474, figure 12.575356446807474
+ok   price: US 2017 cents as route 1: said 12.941180097752158, figure 12.941180097752158
+ok   price: US 2018 cents as route 1: said 12.915958250727954, figure 12.915958250727954
+ok   price: US 2019 cents as route 1: said 13.06932123158921, figure 13.06932123158921
+ok   price: US 2020 cents as route 1: said 13.138218505434406, figure 13.138218505434406
+ok   price: US 2021 cents as route 1: said 13.579047736237786, figure 13.579047736237786
+ok   price: US 2022 cents as route 1: said 14.924057701136451, figure 14.924057701136451
+ok   price: US 2023 cents as route 1: said 15.969751508180465, figure 15.969751508180465
+ok   price: US 2024 cents as route 1: said 16.412459070538098, figure 16.412459070538098
+ok   price: US 2025 cents as route 1: said 17.138668362669968, figure 17.138668362669968
+ok   price: US 2026 cents as route 1: said 18.185691282153634, figure 18.185691282153634
+ok   price: 2026 +6.1%: said 6.1, figure 6.1
+ok   price: 2026 rank 4 in percent: said 4, figure 4
+ok   price: rank 4: said 4, figure 4
+ok   price: after 2006, 2022, 2023: said [2006, 2022, 2023], figure [2006, 2022, 2023]
+ok   price: 18.19 cents in 2026, 17.14 in 2025: said (18.19, 17.14), figure (18.19, 17.14)
+ok   price: AK change as route 1: said 4.579437232306871, figure 4.579437232306871
+ok   price: AL change as route 1: said 2.964375851328005, figure 2.964375851328005
+ok   price: AR change as route 1: said 7.745931761392644, figure 7.745931761392644
+ok   price: AZ change as route 1: said 0.732187959009245, figure 0.732187959009245
+ok   price: CA change as route 1: said 3.6423370599470317, figure 3.6423370599470317
+ok   price: CT change as route 1: said -9.235239497355707, figure -9.235239497355707
+ok   price: DC change as route 1: said 16.413498103558698, figure 16.413498103558698
+ok   price: DE change as route 1: said 6.850684072902524, figure 6.850684072902524
+ok   price: FL change as route 1: said 0.7972758237295485, figure 0.7972758237295485
+ok   price: GA change as route 1: said 4.4891767541725525, figure 4.4891767541725525
+ok   price: HI change as route 1: said 15.564309928410358, figure 15.564309928410358
+ok   price: IA change as route 1: said 5.711636693956734, figure 5.711636693956734
+ok   price: ID change as route 1: said 12.027553535364, figure 12.027553535364
+ok   price: IL change as route 1: said 9.218234994393605, figure 9.218234994393605
+ok   price: IN change as route 1: said 7.773742294891939, figure 7.773742294891939
+ok   price: KS change as route 1: said 6.808296284575421, figure 6.808296284575421
+ok   price: KY change as route 1: said 8.01529711447182, figure 8.01529711447182
+ok   price: LA change as route 1: said 6.083830944357138, figure 6.083830944357138
+ok   price: MA change as route 1: said 0.19333830612580094, figure 0.19333830612580094
+ok   price: MD change as route 1: said 11.494096806486564, figure 11.494096806486564
+ok   price: ME change as route 1: said 10.256310440220794, figure 10.256310440220794
+ok   price: MI change as route 1: said 9.0645711696419, figure 9.0645711696419
+ok   price: MN change as route 1: said 3.969250642211919, figure 3.969250642211919
+ok   price: MO change as route 1: said 6.939497364435843, figure 6.939497364435843
+ok   price: MS change as route 1: said 7.93273092118032, figure 7.93273092118032
+ok   price: MT change as route 1: said 10.397089044348885, figure 10.397089044348885
+ok   price: NC change as route 1: said 7.685749103058281, figure 7.685749103058281
+ok   price: ND change as route 1: said 6.549775171316563, figure 6.549775171316563
+ok   price: NE change as route 1: said 7.766895933043894, figure 7.766895933043894
+ok   price: NH change as route 1: said 14.056387425277151, figure 14.056387425277151
+ok   price: NJ change as route 1: said 7.677301351252908, figure 7.677301351252908
+ok   price: NV change as route 1: said 1.7348453365340077, figure 1.7348453365340077
+ok   price: NY change as route 1: said 11.257843585978033, figure 11.257843585978033
+ok   price: OH change as route 1: said 12.662566221056327, figure 12.662566221056327
+ok   price: OK change as route 1: said 6.39919578680237, figure 6.39919578680237
+ok   price: OR change as route 1: said 0.38532853172883463, figure 0.38532853172883463
+ok   price: PA change as route 1: said 11.78041314877043, figure 11.78041314877043
+ok   price: RI change as route 1: said 0.39200682857725155, figure 0.39200682857725155
+ok   price: SC change as route 1: said 6.253429434681812, figure 6.253429434681812
+ok   price: SD change as route 1: said 10.595796735369746, figure 10.595796735369746
+ok   price: TN change as route 1: said 3.661958490208006, figure 3.661958490208006
+ok   price: TX change as route 1: said 5.006665509190911, figure 5.006665509190911
+ok   price: UT change as route 1: said 1.86218313756632, figure 1.86218313756632
+ok   price: VA change as route 1: said 12.47206026379759, figure 12.47206026379759
+ok   price: VT change as route 1: said 7.067033454452276, figure 7.067033454452276
+ok   price: WA change as route 1: said 11.366610469311244, figure 11.366610469311244
+ok   price: WI change as route 1: said 5.57678285511829, figure 5.57678285511829
+ok   price: WV change as route 1: said 1.405976190205882, figure 1.405976190205882
+ok   price: WY change as route 1: said 6.476734148498853, figure 6.476734148498853
+ok   price: rose in 48 of 49: said (48, 49), figure (48, 49)
+ok   price: 48 of 49: said (48, 49), figure (48, 49)
+ok   price: CO and NM not held: said 'CO,NM', figure 'CO,NM'
+ok   price: Ohio +12.7%: said 12.7, figure 12.7
+ok   price: Connecticut the only fall: said ['CT'], figure ['CT']
+note price map: most DC +16.4%, least CT -9.2%; over 10% in 13
+note price map: three measures proposed: (1) each state's change, January to September 2026 against 2025, percent; (2) the same in cents; (3) each state's price, January to September 2026, cents. Drawn: (1) and (3); (2) follows the price's level, so it says little the two do not
+ok   outage: 2015 to 2025: said (2015, 2025, 11), figure (2015, 2025, 11)
+ok   outage: coop 2015 storms in as route 1: said 5.456222296320945, figure 5.456222296320945
+ok   outage: coop 2015 ordinary as route 1: said 2.390154432487862, figure 2.390154432487862
+ok   outage: coop 2016 storms in as route 1: said 6.649744928170402, figure 6.649744928170402
+ok   outage: coop 2016 ordinary as route 1: said 2.3403618357323217, figure 2.3403618357323217
+ok   outage: coop 2017 storms in as route 1: said 9.667041490155547, figure 9.667041490155547
+ok   outage: coop 2017 ordinary as route 1: said 2.3591815155265623, figure 2.3591815155265623
+ok   outage: coop 2018 storms in as route 1: said 6.730628257756783, figure 6.730628257756785
+ok   outage: coop 2018 ordinary as route 1: said 2.5142521505777498, figure 2.5142521505777498
+ok   outage: coop 2019 storms in as route 1: said 4.600131340003693, figure 4.600131340003693
+ok   outage: coop 2019 ordinary as route 1: said 2.4819071043111345, figure 2.4819071043111345
+ok   outage: coop 2020 storms in as route 1: said 8.011379718526703, figure 8.011379718526705
+ok   outage: coop 2020 ordinary as route 1: said 2.417003751270473, figure 2.417003751270474
+ok   outage: coop 2021 storms in as route 1: said 9.95034946613411, figure 9.95034946613411
+ok   outage: coop 2021 ordinary as route 1: said 2.6186527173701295, figure 2.6186527173701295
+ok   outage: coop 2022 storms in as route 1: said 6.0895743179266795, figure 6.0895743179266795
+ok   outage: coop 2022 ordinary as route 1: said 2.622007301697253, figure 2.622007301697253
+ok   outage: coop 2023 storms in as route 1: said 6.9297618249757935, figure 6.9297618249757935
+ok   outage: coop 2023 ordinary as route 1: said 2.73329846880131, figure 2.7332984688013098
+ok   outage: coop 2024 storms in as route 1: said 11.532533706010948, figure 11.532533706010948
+ok   outage: coop 2024 ordinary as route 1: said 3.129972854878138, figure 3.129972854878138
+ok   outage: coop 2025 storms in as route 1: said 5.788283155313985, figure 5.788283155313983
+ok   outage: coop 2025 ordinary as route 1: said 2.6917209631524996, figure 2.691720963152499
+ok   outage: iou 2015 storms in as route 1: said 3.3664522709145084, figure 3.3664522709145084
+ok   outage: iou 2015 ordinary as route 1: said 1.9696094437995082, figure 1.9696094437995082
+ok   outage: iou 2016 storms in as route 1: said 4.402363590972831, figure 4.40236359097283
+ok   outage: iou 2016 ordinary as route 1: said 2.0351503327394536, figure 2.0351503327394536
+ok   outage: iou 2017 storms in as route 1: said 8.78206432470788, figure 8.78206432470788
+ok   outage: iou 2017 ordinary as route 1: said 1.9556843032141447, figure 1.9556843032141447
+ok   outage: iou 2018 storms in as route 1: said 6.108960049136921, figure 6.108960049136921
+ok   outage: iou 2018 ordinary as route 1: said 2.0486276456124934, figure 2.0486276456124934
+ok   outage: iou 2019 storms in as route 1: said 5.334874071399152, figure 5.334874071399152
+ok   outage: iou 2019 ordinary as route 1: said 2.0676676391812054, figure 2.0676676391812054
+ok   outage: iou 2020 storms in as route 1: said 8.02481934391467, figure 8.02481934391467
+ok   outage: iou 2020 ordinary as route 1: said 1.9366867452462426, figure 1.936686745246243
+ok   outage: iou 2021 storms in as route 1: said 8.053723615191888, figure 8.053723615191888
+ok   outage: iou 2021 ordinary as route 1: said 2.099777364775103, figure 2.0997773647751035
+ok   outage: iou 2022 storms in as route 1: said 5.775096765674773, figure 5.775096765674771
+ok   outage: iou 2022 ordinary as route 1: said 2.208316433742859, figure 2.2083164337428585
+ok   outage: iou 2023 storms in as route 1: said 5.935761006616998, figure 5.935761006616998
+ok   outage: iou 2023 ordinary as route 1: said 2.032830357456012, figure 2.032830357456012
+ok   outage: iou 2024 storms in as route 1: said 12.023184631383739, figure 12.023184631383739
+ok   outage: iou 2024 ordinary as route 1: said 2.1371469690954603, figure 2.1371469690954603
+ok   outage: iou 2025 storms in as route 1: said 4.414525986906819, figure 4.414525986906819
+ok   outage: iou 2025 ordinary as route 1: said 2.084023755458025, figure 2.084023755458025
+ok   outage: co-op longer on ordinary days in all 11 years: said 11, figure 11
+ok   outage: 11 as route 1: said 11, figure 11
+ok   outage: 2.7 and 2.1 hours in 2025: said (2.7, 2.1), figure (2.7, 2.1)
+ok   outage: 2024 with storms 11.5 and 12.0: said (11.5, 12.0), figure (11.5, 12.0)
+ok   outage: co-op lower with storms in 2019 and 2024: said [2019, 2020, 2024], figure [2019, 2020, 2024]
+note outage: ordinary days co-op 2.34 to 3.13 h, investor-owned 1.94 to 2.21 h; storms in, 2020 co-op 8.011, other 8.025
+ok   outage: AK ordinary gap as route 1: said -2.239060528240603, figure -2.239060528240603
+ok   outage: AR ordinary gap as route 1: said -1.2833454287386266, figure -1.2833454287386266
+ok   outage: AZ ordinary gap as route 1: said 0.5605027595637138, figure 0.5605027595637138
+ok   outage: CO ordinary gap as route 1: said -0.6900703294190635, figure -0.6900703294190638
+ok   outage: DE ordinary gap as route 1: said -0.014266666666666428, figure -0.014266666666666428
+ok   outage: FL ordinary gap as route 1: said 1.7014693411851494, figure 1.7014693411851494
+ok   outage: GA ordinary gap as route 1: said -0.3626524690077888, figure -0.3626524690077888
+ok   outage: IA ordinary gap as route 1: said 0.12045611165510683, figure 0.12045611165510683
+ok   outage: ID ordinary gap as route 1: said -1.151638488476763, figure -1.151638488476763
+ok   outage: IL ordinary gap as route 1: said 1.006833009454066, figure 1.006833009454066
+ok   outage: IN ordinary gap as route 1: said 1.303121915682109, figure 1.303121915682109
+ok   outage: KS ordinary gap as route 1: said 2.3599725061026273, figure 2.3599725061026273
+ok   outage: KY ordinary gap as route 1: said 2.209526377769053, figure 2.209526377769053
+ok   outage: LA ordinary gap as route 1: said 1.7600160631321948, figure 1.7600160631321948
+ok   outage: MD ordinary gap as route 1: said 0.7176591079253156, figure 0.7176591079253156
+ok   outage: ME ordinary gap as route 1: said 6.22358445709162, figure 6.22358445709162
+ok   outage: MI ordinary gap as route 1: said 1.7400587445315998, figure 1.7400587445315994
+ok   outage: MN ordinary gap as route 1: said -0.8451004930780326, figure -0.8451004930780324
+ok   outage: MO ordinary gap as route 1: said 0.7143916567632671, figure 0.7143916567632669
+ok   outage: MS ordinary gap as route 1: said 0.566521970585983, figure 0.566521970585983
+ok   outage: MT ordinary gap as route 1: said 1.4147863426277942, figure 1.414786342627794
+ok   outage: NC ordinary gap as route 1: said -0.7823434910420148, figure -0.7823434910420148
+ok   outage: ND ordinary gap as route 1: said -0.1169686598634243, figure -0.11696865986342453
+ok   outage: NM ordinary gap as route 1: said 2.9921707440201675, figure 2.9921707440201675
+ok   outage: NV ordinary gap as route 1: said -0.8819499320951936, figure -0.8819499320951936
+ok   outage: OH ordinary gap as route 1: said 1.4850973346349416, figure 1.4850973346349425
+ok   outage: OK ordinary gap as route 1: said 1.5246789148320457, figure 1.5246789148320457
+ok   outage: OR ordinary gap as route 1: said 0.20022887489185193, figure 0.2002288748918517
+ok   outage: SC ordinary gap as route 1: said -0.00012319244160274856, figure -0.00012319244160274856
+ok   outage: SD ordinary gap as route 1: said -0.16174456019791927, figure -0.1617445601979195
+ok   outage: TN ordinary gap as route 1: said -0.6440641412063626, figure -0.6440641412063626
+ok   outage: TX ordinary gap as route 1: said 0.22648890423668977, figure 0.22648890423668933
+ok   outage: UT ordinary gap as route 1: said 1.6799256393141704, figure 1.6799256393141704
+ok   outage: VA ordinary gap as route 1: said -1.9209484447761649, figure -1.9209484447761644
+ok   outage: WA ordinary gap as route 1: said 0.8379616837669461, figure 0.8379616837669461
+ok   outage: WI ordinary gap as route 1: said -0.22573700814055453, figure -0.22573700814055475
+ok   outage: WY ordinary gap as route 1: said 3.0702961952756516, figure 3.0702961952756516
+ok   outage: AK storms-in gap as route 1: said 2.268268700163641, figure 2.268268700163641
+ok   outage: AR storms-in gap as route 1: said -0.5859192286734078, figure -0.5859192286734087
+ok   outage: AZ storms-in gap as route 1: said 0.9724513074667169, figure 0.9724513074667169
+ok   outage: CO storms-in gap as route 1: said -1.3484579595092017, figure -1.3484579595092017
+ok   outage: DE storms-in gap as route 1: said 0.12490000000000001, figure 0.12490000000000001
+ok   outage: FL storms-in gap as route 1: said 2.0417915396479747, figure 2.041791539647975
+ok   outage: GA storms-in gap as route 1: said -0.6140832361882449, figure -0.6140832361882458
+ok   outage: IA storms-in gap as route 1: said -1.6464752243982048, figure -1.6464752243982048
+ok   outage: ID storms-in gap as route 1: said -0.9722063368305696, figure -0.9722063368305696
+ok   outage: IL storms-in gap as route 1: said 10.677839857681603, figure 10.677839857681603
+ok   outage: IN storms-in gap as route 1: said 0.4396529544666796, figure 0.4396529544666805
+ok   outage: KS storms-in gap as route 1: said 3.1554375101952474, figure 3.1554375101952483
+ok   outage: KY storms-in gap as route 1: said 5.282613552997013, figure 5.282613552997015
+ok   outage: LA storms-in gap as route 1: said 1.6657008424213657, figure 1.6657008424213657
+ok   outage: MD storms-in gap as route 1: said 0.08314317959380002, figure 0.08314317959380002
+ok   outage: ME storms-in gap as route 1: said 10.62360443884523, figure 10.62360443884523
+ok   outage: MI storms-in gap as route 1: said 32.52024388095273, figure 32.52024388095273
+ok   outage: MN storms-in gap as route 1: said -1.970153478232663, figure -1.9701534782326633
+ok   outage: MO storms-in gap as route 1: said 0.6413118892684526, figure 0.6413118892684526
+ok   outage: MS storms-in gap as route 1: said 2.0710135368424645, figure 2.0710135368424663
+ok   outage: MT storms-in gap as route 1: said 13.647941002633214, figure 13.647941002633214
+ok   outage: NC storms-in gap as route 1: said -0.06073197725971635, figure -0.06073197725971591
+ok   outage: ND storms-in gap as route 1: said 0.30052331180311276, figure 0.30052331180311276
+ok   outage: NM storms-in gap as route 1: said 3.4701371749956382, figure 3.4701371749956382
+ok   outage: NV storms-in gap as route 1: said -0.5951892529414409, figure -0.5951892529414409
+ok   outage: OH storms-in gap as route 1: said 1.8066744773472219, figure 1.8066744773472219
+ok   outage: OK storms-in gap as route 1: said 4.267170461955453, figure 4.267170461955452
+ok   outage: OR storms-in gap as route 1: said 1.3565718616524824, figure 1.3565718616524824
+ok   outage: SC storms-in gap as route 1: said -0.19247731135164559, figure -0.19247731135164514
+ok   outage: SD storms-in gap as route 1: said 2.88525894459527, figure 2.88525894459527
+ok   outage: TN storms-in gap as route 1: said -0.42840471375959766, figure -0.4284047137595972
+ok   outage: TX storms-in gap as route 1: said 0.2935722120690425, figure 0.2935722120690434
+ok   outage: UT storms-in gap as route 1: said 3.613185595789357, figure 3.613185595789357
+ok   outage: VA storms-in gap as route 1: said -9.221551769553802, figure -9.221551769553802
+ok   outage: WA storms-in gap as route 1: said 1.1136197973401751, figure 1.1136197973401751
+ok   outage: WI storms-in gap as route 1: said -2.350263166112148, figure -2.3502631661121485
+ok   outage: WY storms-in gap as route 1: said 5.1256546990025615, figure 5.125654699002563
+ok   outage: ordinary, co-op longer in 22 of 37: said (22, 37), figure (22, 37)
+ok   outage: storms in, co-op longer in 25 of 37: said (25, 37), figure (25, 37)
+note outage map: three measures proposed: (1) co-op minus investor-owned hours, ordinary days, 2025; (2) the same with the storms; (3) co-op over investor-owned hours, ordinary days, a ratio. Drawn: (1) and (2); (3) swells where both are small

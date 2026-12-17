@@ -1,0 +1,184 @@
+{
+ "id": "oe417_month_run",
+ "kind": "run",
+ "title": "American customers affected each month of 2025: weather against physical attacks, in the grid's emergency reports",
+ "titleLines": 3,
+ "source": "Customers affected as each emergency report gives them, counted under the first kind of event the report lists; one event can be reported more than once. Source: DOE, Electric Emergency Incident and Disturbance Reports (Form OE-417), 2025, via ERW (doe_oe417_events). A month with no such report is 0.",
+ "x": [
+  "2025-01",
+  "2025-02",
+  "2025-03",
+  "2025-04",
+  "2025-05",
+  "2025-06",
+  "2025-07",
+  "2025-08",
+  "2025-09",
+  "2025-10",
+  "2025-11",
+  "2025-12"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "Jan"
+  },
+  {
+   "i": 2,
+   "label": "Mar"
+  },
+  {
+   "i": 4,
+   "label": "May"
+  },
+  {
+   "i": 6,
+   "label": "Jul"
+  },
+  {
+   "i": 8,
+   "label": "Sep"
+  },
+  {
+   "i": 10,
+   "label": "Nov"
+  }
+ ],
+ "yMax": 1,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 0.25,
+   "label": "0.25"
+  },
+  {
+   "v": 0.5,
+   "label": "0.50"
+  },
+  {
+   "v": 0.75,
+   "label": "0.75"
+  },
+  {
+   "v": 1,
+   "label": "1 million"
+  }
+ ],
+ "series": [
+  {
+   "name": "weather or natural disaster",
+   "tone": "mark",
+   "values": [
+    0.3385,
+    0.4712,
+    0.9069,
+    0.3119,
+    0.4871,
+    0.438,
+    0.7954,
+    0.0668,
+    0.0,
+    0.2268,
+    0.075,
+    0.6172
+   ],
+   "nameI": 4
+  },
+  {
+   "name": "physical attack",
+   "tone": "cardinal",
+   "values": [
+    0.0,
+    0.0036,
+    0.001,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.69,
+    0.1374,
+    0.0
+   ],
+   "nameI": 7
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 2,
+  "suffix": "",
+  "series": 1,
+  "words": "million customers affected by physical attacks,"
+ },
+ "notes": [
+  {
+   "i": 9,
+   "dx": -8,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 1,
+   "anchor": "right",
+   "text": [
+    "October: 690,000,",
+    "three reports of 14 and 15 October"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1228",
+  "weather_by_month": {
+   "2025-01": 338543.0,
+   "2025-02": 471246.0,
+   "2025-03": 906909.0,
+   "2025-04": 311881.0,
+   "2025-05": 487064.0,
+   "2025-06": 438041.0,
+   "2025-07": 795394.0,
+   "2025-08": 66844.0,
+   "2025-09": 0.0,
+   "2025-10": 226797.0,
+   "2025-11": 75000.0,
+   "2025-12": 617159.0
+  },
+  "attack_by_month": {
+   "2025-01": 0.0,
+   "2025-02": 3600.0,
+   "2025-03": 963.0,
+   "2025-04": 1.0,
+   "2025-05": 0.0,
+   "2025-06": 0.0,
+   "2025-07": 0.0,
+   "2025-08": 0.0,
+   "2025-09": 0.0,
+   "2025-10": 690000.0,
+   "2025-11": 137439.0,
+   "2025-12": 0.0
+  },
+  "attack_reports_with_customers": [
+   280000.0,
+   250000.0,
+   160000.0,
+   123408.0,
+   13000.0,
+   3600.0,
+   1031.0,
+   962.0,
+   1.0,
+   1.0
+  ]
+ },
+ "frames": 300
+}

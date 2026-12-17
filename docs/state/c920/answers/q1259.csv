@@ -1,0 +1,57 @@
+# Chain 920, q1259: Which EU country used the most less natural gas from January to September 2026 than in the same months of 2021?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
+# Careful: Eurostat's monthly gas balance (nrg_cb_gasm), inland consumption observed, MWh, January to September; the EU countries with all nine months of both years. The most less is in MWh; the largest fall in percent is given beside.
+# eurostat_gas_balance_monthly: Retrieved: 20261024T074642Z (UTC) by warehouse/connectors/eurostat_gas_balance.py; the file retrieved 2026-10-24T07:26:34Z
+# eurostat_gas_balance_monthly: Source: eurostat:nrg_cb_gasm Eurostat, Supply, transformation and consumption of gas, monthly data (nrg_cb_gasm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_gasm/default/table
+# eurostat_gas_balance_monthly: File holds 53214 rows, 2015-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 53214 rows: 0 new, 53214 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_gas_balance_monthly,eurostat_gas_balance:AT,inland_consumption_observed,2021-01-01T00:00:00Z,67100236.111,"AT: gas consumed, January to September (MWh)",AT 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:AT,inland_consumption_observed,2026-01-01T00:00:00Z,51031150.278,"AT: gas consumed, January to September (MWh)",AT 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:BE,inland_consumption_observed,2021-01-01T00:00:00Z,139712250.002,"BE: gas consumed, January to September (MWh)",BE 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:BE,inland_consumption_observed,2026-01-01T00:00:00Z,107524722.222,"BE: gas consumed, January to September (MWh)",BE 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:BG,inland_consumption_observed,2021-01-01T00:00:00Z,27102142.499,"BG: gas consumed, January to September (MWh)",BG 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:BG,inland_consumption_observed,2026-01-01T00:00:00Z,22913353.612999998,"BG: gas consumed, January to September (MWh)",BG 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:CZ,inland_consumption_observed,2021-01-01T00:00:00Z,70696452.778,"CZ: gas consumed, January to September (MWh)",CZ 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:CZ,inland_consumption_observed,2026-01-01T00:00:00Z,54856190.278,"CZ: gas consumed, January to September (MWh)",CZ 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:DK,inland_consumption_observed,2021-01-01T00:00:00Z,23586685.0,"DK: gas consumed, January to September (MWh)",DK 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:DK,inland_consumption_observed,2026-01-01T00:00:00Z,20029361.666,"DK: gas consumed, January to September (MWh)",DK 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:EE,inland_consumption_observed,2021-01-01T00:00:00Z,3536944.443,"EE: gas consumed, January to September (MWh)",EE 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:EE,inland_consumption_observed,2026-01-01T00:00:00Z,2700132.5,"EE: gas consumed, January to September (MWh)",EE 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:EL,inland_consumption_observed,2021-01-01T00:00:00Z,52714286.388,"EL: gas consumed, January to September (MWh)",EL 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:EL,inland_consumption_observed,2026-01-01T00:00:00Z,50306750.0,"EL: gas consumed, January to September (MWh)",EL 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:ES,inland_consumption_observed,2021-01-01T00:00:00Z,269851670.276,"ES: gas consumed, January to September (MWh)",ES 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:ES,inland_consumption_observed,2026-01-01T00:00:00Z,217863382.501,"ES: gas consumed, January to September (MWh)",ES 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:FI,inland_consumption_observed,2021-01-01T00:00:00Z,20298333.334,"FI: gas consumed, January to September (MWh)",FI 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:FI,inland_consumption_observed,2026-01-01T00:00:00Z,10823472.223,"FI: gas consumed, January to September (MWh)",FI 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:FR,inland_consumption_observed,2021-01-01T00:00:00Z,321104982.222,"FR: gas consumed, January to September (MWh)",FR 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:FR,inland_consumption_observed,2026-01-01T00:00:00Z,219369010.555,"FR: gas consumed, January to September (MWh)",FR 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:HR,inland_consumption_observed,2021-01-01T00:00:00Z,22676132.221,"HR: gas consumed, January to September (MWh)",HR 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:HR,inland_consumption_observed,2026-01-01T00:00:00Z,17819874.999,"HR: gas consumed, January to September (MWh)",HR 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:HU,inland_consumption_observed,2021-01-01T00:00:00Z,79834292.499,"HU: gas consumed, January to September (MWh)",HU 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:HU,inland_consumption_observed,2026-01-01T00:00:00Z,63407443.056,"HU: gas consumed, January to September (MWh)",HU 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:IE,inland_consumption_observed,2021-01-01T00:00:00Z,42140352.778,"IE: gas consumed, January to September (MWh)",IE 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:IE,inland_consumption_observed,2026-01-01T00:00:00Z,39549687.778,"IE: gas consumed, January to September (MWh)",IE 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:IT,inland_consumption_observed,2021-01-01T00:00:00Z,563008888.889,"IT: gas consumed, January to September (MWh)",IT 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:IT,inland_consumption_observed,2026-01-01T00:00:00Z,476592564.724,"IT: gas consumed, January to September (MWh)",IT 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:LT,inland_consumption_observed,2021-01-01T00:00:00Z,18835277.777,"LT: gas consumed, January to September (MWh)",LT 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:LT,inland_consumption_observed,2026-01-01T00:00:00Z,12971111.11,"LT: gas consumed, January to September (MWh)",LT 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:LU,inland_consumption_observed,2021-01-01T00:00:00Z,6124745.833,"LU: gas consumed, January to September (MWh)",LU 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:LU,inland_consumption_observed,2026-01-01T00:00:00Z,4552877.222,"LU: gas consumed, January to September (MWh)",LU 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:LV,inland_consumption_observed,2021-01-01T00:00:00Z,8648954.720999999,"LV: gas consumed, January to September (MWh)",LV 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:LV,inland_consumption_observed,2026-01-01T00:00:00Z,6773009.722,"LV: gas consumed, January to September (MWh)",LV 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:MT,inland_consumption_observed,2021-01-01T00:00:00Z,3246998.332,"MT: gas consumed, January to September (MWh)",MT 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:MT,inland_consumption_observed,2026-01-01T00:00:00Z,3266790.555,"MT: gas consumed, January to September (MWh)",MT 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:NL,inland_consumption_observed,2021-01-01T00:00:00Z,290153067.777,"NL: gas consumed, January to September (MWh)",NL 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:NL,inland_consumption_observed,2026-01-01T00:00:00Z,205017327.502,"NL: gas consumed, January to September (MWh)",NL 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:PL,inland_consumption_observed,2021-01-01T00:00:00Z,168333578.889,"PL: gas consumed, January to September (MWh)",PL 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:PL,inland_consumption_observed,2026-01-01T00:00:00Z,167717012.222,"PL: gas consumed, January to September (MWh)",PL 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:PT,inland_consumption_observed,2021-01-01T00:00:00Z,48303910.833,"PT: gas consumed, January to September (MWh)",PT 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:PT,inland_consumption_observed,2026-01-01T00:00:00Z,33170637.777,"PT: gas consumed, January to September (MWh)",PT 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:RO,inland_consumption_observed,2021-01-01T00:00:00Z,89710000.0,"RO: gas consumed, January to September (MWh)",RO 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:RO,inland_consumption_observed,2026-01-01T00:00:00Z,73399166.66600001,"RO: gas consumed, January to September (MWh)",RO 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:SI,inland_consumption_observed,2021-01-01T00:00:00Z,7157048.888,"SI: gas consumed, January to September (MWh)",SI 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:SI,inland_consumption_observed,2026-01-01T00:00:00Z,7406586.3889999995,"SI: gas consumed, January to September (MWh)",SI 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:SK,inland_consumption_observed,2021-01-01T00:00:00Z,41689784.723,"SK: gas consumed, January to September (MWh)",SK 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:SK,inland_consumption_observed,2026-01-01T00:00:00Z,33969717.778,"SK: gas consumed, January to September (MWh)",SK 2026
+eurostat_gas_balance_monthly,eurostat_gas_balance:EU27_2020,inland_consumption_observed,2021-01-01T00:00:00Z,3097727542.223,"EU27_2020: gas consumed, January to September (MWh)",EU27_2020 2021
+eurostat_gas_balance_monthly,eurostat_gas_balance:EU27_2020,inland_consumption_observed,2026-01-01T00:00:00Z,2300853869.4440002,"EU27_2020: gas consumed, January to September (MWh)",EU27_2020 2026

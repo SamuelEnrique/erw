@@ -1,0 +1,19 @@
+# Chain 920, q1008: How much oil of all kinds did the US use from January to July 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:41:32Z
+# Careful: EIA's product supplied of crude oil and petroleum products in the US (thousand barrels a day), January to July of each year from 2015, weighted by each month's days.
+# eia_petroleum_snd_monthly: Retrieved: 20261022T023332Z (UTC) by warehouse/connectors/eia_petroleum_snd.py; 0 requests of 14
+# eia_petroleum_snd_monthly: Source: eia:petroleum/sum/snd U.S. Energy Information Administration, Petroleum Supply Monthly, supply and disposition (API v2, route petroleum/sum/snd), https://www.eia.gov/petroleum/supply/monthly/
+# eia_petroleum_snd_monthly: File holds 523835 rows, one snapshot; the previous file held 475869 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_petroleum_snd_monthly,eia_petroleum_snd:MTTUPUS2,"product_supplied_per_day, mean",2015-01-01T00:00:00Z,19547.334905660377,January to July (thousand barrels a day),2015
+eia_petroleum_snd_monthly,eia_petroleum_snd:MTTUPUS2,"product_supplied_per_day, mean",2016-01-01T00:00:00Z,19556.36150234742,January to July (thousand barrels a day),2016
+eia_petroleum_snd_monthly,eia_petroleum_snd:MTTUPUS2,"product_supplied_per_day, mean",2017-01-01T00:00:00Z,19843.193396226416,January to July (thousand barrels a day),2017
+eia_petroleum_snd_monthly,eia_petroleum_snd:MTTUPUS2,"product_supplied_per_day, mean",2018-01-01T00:00:00Z,20397.97641509434,January to July (thousand barrels a day),2018
+eia_petroleum_snd_monthly,eia_petroleum_snd:MTTUPUS2,"product_supplied_per_day, mean",2019-01-01T00:00:00Z,20456.91037735849,January to July (thousand barrels a day),2019
+eia_petroleum_snd_monthly,eia_petroleum_snd:MTTUPUS2,"product_supplied_per_day, mean",2020-01-01T00:00:00Z,17869.215962441314,January to July (thousand barrels a day),2020
+eia_petroleum_snd_monthly,eia_petroleum_snd:MTTUPUS2,"product_supplied_per_day, mean",2021-01-01T00:00:00Z,19474.905660377357,January to July (thousand barrels a day),2021
+eia_petroleum_snd_monthly,eia_petroleum_snd:MTTUPUS2,"product_supplied_per_day, mean",2022-01-01T00:00:00Z,20027.556603773584,January to July (thousand barrels a day),2022
+eia_petroleum_snd_monthly,eia_petroleum_snd:MTTUPUS2,"product_supplied_per_day, mean",2023-01-01T00:00:00Z,20084.396226415094,January to July (thousand barrels a day),2023
+eia_petroleum_snd_monthly,eia_petroleum_snd:MTTUPUS2,"product_supplied_per_day, mean",2024-01-01T00:00:00Z,20280.089201877934,January to July (thousand barrels a day),2024
+eia_petroleum_snd_monthly,eia_petroleum_snd:MTTUPUS2,"product_supplied_per_day, mean",2025-01-01T00:00:00Z,20628.127358490565,January to July (thousand barrels a day),2025
+eia_petroleum_snd_monthly,eia_petroleum_snd:MTTUPUS2,"product_supplied_per_day, mean",2026-01-01T00:00:00Z,20619.716981132075,January to July (thousand barrels a day),2026

@@ -1,0 +1,9 @@
+[{"key": "pc01", "question": "How many million MWh did US industrial customers buy from utilities in 2025, against 2023?"},
+ {"key": "pc03", "question": "Which three states added the most wind capacity in 2025, and how many MW each?"},
+ {"key": "pd01", "question": "In the summer of 2025, what share of CAISO's load did batteries supply in the hour beginning 7 p.m., on average?"},
+ {"key": "pd03", "question": "How many battery storage requests were still active in SPP's interconnection queue at the end of 2025, and how many MW?"},
+ {"key": "pe01", "question": "What was ERCOT North's average day-ahead on-peak price, weekdays from 7 a.m. to 10 p.m. Central, in the fourth quarter of 2025?"},
+ {"key": "pe03", "question": "Over 2025, how closely did daily Henry Hub settles track the daily average day-ahead price at ERCOT's North hub?"},
+ {"key": "pf04", "question": "Between ERCOT's large-load reports of mid-2025 and mid-2026, how many MW were newly approved to energize?"},
+ {"key": "pe05", "question": "Where will ERCOT North's August 2026 on-peak forward settle?"},
+ {"key": "pf05", "question": "Which Texas county will approve a 400 MW campus's permits fastest?"}]

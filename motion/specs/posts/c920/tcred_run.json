@@ -1,0 +1,154 @@
+{
+ "id": "tcred_run",
+ "kind": "run",
+ "title": "Home energy tax credits claimed on Americans' tax returns, each tax year from 2015 to 2023",
+ "titleLines": 3,
+ "source": "Source: IRS (Statistics of Income, Historic Table 2) via ERW (irs_soi_energy_credits_annual). The residential energy credits claimed on individual returns, dollars of each tax year; for 2023 the home improvement credit and the clean energy credit together. 2023 is the newest year the IRS has published.",
+ "x": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2015"
+  },
+  {
+   "i": 2,
+   "label": "2017"
+  },
+  {
+   "i": 4,
+   "label": "2019"
+  },
+  {
+   "i": 6,
+   "label": "2021"
+  },
+  {
+   "i": 8,
+   "label": "2023"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 12,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "$5 bn"
+  },
+  {
+   "v": 10,
+   "label": "$10 bn"
+  }
+ ],
+ "series": [
+  {
+   "name": "",
+   "tone": "cardinal",
+   "values": [
+    2.1694,
+    2.4117,
+    2.1891,
+    2.3968,
+    3.4439,
+    3.5722,
+    5.0296,
+    7.9837,
+    10.1153
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 1,
+  "suffix": " bn",
+  "series": 0,
+  "words": "in home energy tax\ncredits, tax year"
+ },
+ "endWords": [
+  "2023: 2.6 million claims, about $890 each,",
+  "and 1.5 million, about $5,100 each"
+ ],
+ "endAt": {
+  "px": 0.62,
+  "py": 0.2
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q377",
+  "usd": {
+   "2015": 2169448000.0,
+   "2016": 2411733000.0,
+   "2017": 2189071000.0,
+   "2018": 2396771000.0,
+   "2019": 3443881000.0,
+   "2020": 3572223000.0,
+   "2021": 5029606000.0,
+   "2022": 7983695000.0,
+   "2023": 10115273000.0
+  },
+  "returns_2023": {
+   "home_improvement": 2612610.0,
+   "clean_energy": 1518210.0
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
+ },
+ "frames": 300,
+ "notes": [
+  {
+   "i": 1,
+   "text": [
+    "2016: $2.4 bn"
+   ],
+   "dx": 30,
+   "dy": -60,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 4,
+   "text": [
+    "2019: $3.4 bn"
+   ],
+   "dx": 0,
+   "dy": -120,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  },
+  {
+   "i": 6,
+   "text": [
+    "2021: $5.0 bn"
+   ],
+   "dx": 0,
+   "dy": -120,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true,
+   "series": 0
+  }
+ ]
+}

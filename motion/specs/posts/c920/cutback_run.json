@@ -1,0 +1,151 @@
+{
+ "id": "cutback_run",
+ "kind": "run",
+ "title": "Wind and solar power California's grid cut back each month, 2026 against 2025",
+ "titleLines": 2,
+ "source": "Source: CAISO's reported wind and solar curtailments, via ERW (iso_curtailment_monthly), January to November of each year; to 2025 CAISO's production and curtailments workbook, from 2026 its Daily Renewable Report.",
+ "x": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct",
+  "Nov"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "Jan"
+  },
+  {
+   "i": 3,
+   "label": "Apr"
+  },
+  {
+   "i": 6,
+   "label": "Jul"
+  },
+  {
+   "i": 10,
+   "label": "Nov"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 1.6,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 0.5,
+   "label": "0.5"
+  },
+  {
+   "v": 1.0,
+   "label": "1"
+  },
+  {
+   "v": 1.5,
+   "label": "1.5 million MWh"
+  }
+ ],
+ "series": [
+  {
+   "name": "2026",
+   "tone": "cardinal",
+   "values": [
+    0.0266,
+    0.2427,
+    0.7744,
+    1.46,
+    1.449,
+    0.6001,
+    0.2411,
+    0.1549,
+    0.1666,
+    0.1825,
+    0.3013
+   ],
+   "nameI": 3
+  },
+  {
+   "name": "2025",
+   "tone": "ink",
+   "values": [
+    0.1303,
+    0.5025,
+    0.919,
+    0.7382,
+    0.4517,
+    0.2559,
+    0.1455,
+    0.1301,
+    0.1796,
+    0.2564,
+    0.0272
+   ],
+   "nameI": 8
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "million MWh\ncut back, 2026"
+ },
+ "holdI": 10,
+ "endWords": [
+  "January to November: 5.6 million MWh,",
+  "against 3.7 in 2025"
+ ],
+ "endAt": {
+  "px": 0.98,
+  "py": 0.04
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q895",
+  "month_mwh": {
+   "2025-01": 130266.95,
+   "2025-02": 502516.387,
+   "2025-03": 919019.539,
+   "2025-04": 738184.8,
+   "2025-05": 451682.969,
+   "2025-06": 255878.586,
+   "2025-07": 145458.389,
+   "2025-08": 130107.431,
+   "2025-09": 179634.166,
+   "2025-10": 256402.56399999998,
+   "2025-11": 27190.413999999997,
+   "2026-01": 26572.864,
+   "2026-02": 242714.114,
+   "2026-03": 774414.8840000001,
+   "2026-04": 1459998.034,
+   "2026-05": 1448984.5099999998,
+   "2026-06": 600082.394,
+   "2026-07": 241070.892,
+   "2026-08": 154937.1,
+   "2026-09": 166629.459,
+   "2026-10": 182465.163,
+   "2026-11": 301252.20200000005
+  }
+ }
+}

@@ -1,0 +1,9 @@
+# Chain 920, q799: In the ERW's forecast tool, for which grid does the temperature move demand the most?
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
+# Careful: The table holds capital costs, their location factors, JEDI's taxable shares and the gas plant's fuel defaults; no term ties demand to temperature. The highest and lowest of EIA's location factors for capital cost.
+# forecast_tool_parameters: Source: eia:capital_cost_aeo2025 U.S. Energy Information Administration (EIA), Capital Cost and Performance Characteristic Estimates for Utility Scale Electric Power Generating Technologies (AEO2025), Appendix A, https://www.eia.gov/analysis/studies/powerplants/capitalcost/pdf/capital_cost_AEO2025.pdf; nlr:jedi_models National Laboratory of the Rockies (NLR, formerly NREL), JEDI models (Jobs and
+# forecast_tool_parameters: Retrieved: 20261128T053804Z (UTC) by warehouse/derived/forecast_tool_parameters.py; retrieved_at is when each file was written
+# forecast_tool_parameters: File holds 1289 rows, 2009-01-01T00:00:00Z to 2026-01-01T00:00:00Z. This run wrote 1289 rows: 1289 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+forecast_tool_parameters,forecast:eia_capex:coal:tx_houston,location_variation,,0.9,coal,tx_houston
+forecast_tool_parameters,forecast:eia_capex:coal:ny_new_york,location_variation,,1.7,coal,ny_new_york

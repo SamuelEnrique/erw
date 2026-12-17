@@ -203,3 +203,204 @@ AVOID = tuple(globals().get("AVOID", ())) + ("which state", "what state", "which
 # chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against
 # 2024") is asked once a year and given one card (engine.sides_named, after the entity sides)
 YEAR_SIDES = True
+
+
+# chain 910 (session 23115, the twelfth thirty's nc01, a growth investor's "How many GW of utility-scale solar did the US add in 2025, against
+# 2024?", given no answer): "GW" is a unit of capacity as "gigawatt" is, and "add" asks what began operating as "added" does
+MATCH = [MATCH[0], tuple(MATCH[1]) + (" gw ", " gws ")]
+ADDED = tuple(ADDED) + (" add ", " adds ", " adding ")
+# a question asked in GW is given the nameplate figure in GW beside its MW, to one decimal
+GW_ASKED = re.compile(r"\bgws?\b|\bgigawatts?\b", re.I)
+_compute_115 = compute
+_card_115 = card
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_115(in_dir, question)
+    meta["gw"] = bool(GW_ASKED.search(question or ""))
+    return rows, meta
+
+
+def card(rows, meta, n):      # noqa: F811
+    out = _card_115(rows, meta, n)
+    if meta.get("gw"):
+        mw = f"{fmt(n['nameplate_mw'], 0)} MW"
+        if mw in out["subtitle"]:
+            out["subtitle"] = out["subtitle"].replace(mw, f"{mw} ({fmt(n['nameplate_mw'] / 1000, 1)} GW)", 1)
+    return out
+
+
+# chain 910 (session 23135, the thirteenth thirty's ob02, a growth investor's "How many solar generators of 100 MW or more began operating in
+# Arizona in 2025, and how many MW do they total?", given no answer: a size was this answer's AVOID since chain 840's sixth twenty). A size
+# tied to what is counted is read: generators (or units) of N MW or more, over, under or up to N MW, each generator's nameplate as EIA-860M
+# lists it; plants (projects, farms, facilities, sites) of N MW or more, each plant's generators of the rows read summed. Every generator
+# read is kept in the CSV with the column meets_size, and the card gives what meets the size beside all of them. A size with no "or more"
+# or "or less", or a size word tied to no generator or plant, is refused by name
+_NOUN_135 = r"(generators?|units?|arrays?|installations?|plants?|projects?|farms?|facilit(?:y|ies)|sites?)"
+_OP_BEFORE = r"(at least|no less than|not less than|over|above|more than|larger than|bigger than|greater than|under|below|less than|smaller than|up to|no more than)"
+_OP_AFTER = r"(or more|or larger|or bigger|or greater|or above|and above|and up|and over|and larger|or less|or smaller|or below|and below|and under|or under)"
+_NUM_135 = r"(\d[\d,]*(?:\.\d+)?)\s*(mw|megawatts?|gw|gigawatts?)\b"
+SIZE_AFTER = re.compile(r"\b" + _NOUN_135 + r"\b[^?.]{0,30}?\b(?:" + _OP_BEFORE + r"\s+)?" + _NUM_135 + r"(?:\s+" + _OP_AFTER + r")?", re.I)
+SIZE_BEFORE = re.compile(r"\b(?:" + _OP_BEFORE + r"\s+)?" + _NUM_135 + r"(?:\s+" + _OP_AFTER + r")?\s+(?:[a-z-]+\s+){0,2}" + _NOUN_135 + r"\b", re.I)
+SIZE_WORDS = (" or more", " or larger", "at least ", "larger than", "bigger than", "greater than", "smaller than", "less than")
+AVOID = tuple(a for a in AVOID if a not in SIZE_WORDS)
+# session 23138: CONDITIONS_READ is defined above only where session 23018 (C910-8) is held; the landing branch has no C910-8
+CONDITIONS_READ = tuple(globals().get("CONDITIONS_READ", ())) + (r"\d[\d,]* (?:mw|megawatts?|gw|gigawatts?) or (?:more|larger)", r"at least \d[\d,]*",
+                                            r"(?:larger|bigger|greater|smaller) than")
+_GE = {"at least", "no less than", "not less than", "or more", "or larger", "or bigger", "or greater", "or above", "and above", "and up", "and over", "and larger"}
+_GT = {"over", "above", "more than", "larger than", "bigger than", "greater than"}
+_LT = {"under", "below", "less than", "smaller than"}
+_LE = {"up to", "no more than", "or less", "or smaller", "or below", "and below", "and under", "or under"}
+_compute_135 = compute
+_numbers_135 = numbers
+_card_135 = card
+
+
+def size_asked(question):
+    """None, or {"op": ">=" ">" "<" "<=", "mw": float, "of": "generator" or "plant", "words": the size as written}."""
+    q = re.sub(r"\s+", " ", question or "")
+    m, after = SIZE_AFTER.search(q), True
+    if not m:
+        m, after = SIZE_BEFORE.search(q), False
+    if not m:
+        if any(w.strip() in q.lower() for w in SIZE_WORDS):
+            raise NoData("the question names a size or a bound this answer could not tie to a generator or a plant in MW; it reads generators "
+                         "(or plants) of N MW or more, over, under or up to N MW")
+        return None
+    if after:
+        noun, before, num, unit, op_after = m.groups()
+    else:
+        before, num, unit, op_after, noun = m.groups()
+    word = (before or op_after or "").lower()
+    if not word and after and not re.fullmatch(r"\s*(?:of|sized at|sized|rated at|rated|with|at)\s*", q[m.end(1):m.start(3)], re.I):
+        return None      # "plants added 3,000 MW" names an amount, not a size
+    if not word:
+        raise NoData(f"the question names {num} {unit} with no \"or more\" or \"or less\"; this answer reads a size as a floor or a ceiling")
+    op = ">=" if word in _GE else ">" if word in _GT else "<" if word in _LT else "<="
+    mw = float(num.replace(",", "")) * (1000 if unit.lower().startswith("g") else 1)
+    of = "generator" if noun.lower().rstrip("s") in ("generator", "unit", "array", "installation") else "plant"
+    return {"op": op, "mw": mw, "of": of, "words": m.group(0)}
+
+
+def _meets(x, s):
+    return {">=": x >= s["mw"], ">": x > s["mw"], "<": x < s["mw"], "<=": x <= s["mw"]}[s["op"]]
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    size = size_asked(question)
+    rows, meta = _compute_135(in_dir, question)
+    if not size:
+        return rows, meta
+    plants = {}
+    for r in rows:
+        r["plant_id"] = r["entity"].split(":")[1] if r["entity"].count(":") >= 2 else r["entity"]
+        plants[r["plant_id"]] = plants.get(r["plant_id"], 0.0) + r["nameplate_mw"]
+    for r in rows:
+        r["meets_size"] = _meets(r["nameplate_mw"] if size["of"] == "generator" else plants[r["plant_id"]], size)
+    if not any(r["meets_size"] for r in rows):
+        raise NoData(f"none of the {len(rows)} {meta['word']} generators read in {meta['where']} is {_size_words(size)}"
+                     + (f" ({'each generator' if size['of'] == 'generator' else 'each plant'} counted on its nameplate MW)"))
+    meta["size"] = size
+    return rows, meta
+
+
+def _size_words(s):
+    v = fmt(s["mw"], 0 if float(s["mw"]).is_integer() else 1)
+    return {">=": f"of {v} MW or more", ">": f"over {v} MW", "<": f"under {v} MW", "<=": f"of {v} MW or less"}[s["op"]]
+
+
+def numbers(rows):      # noqa: F811
+    if not rows or "meets_size" not in rows[0]:
+        return _numbers_135(rows)
+    out = _numbers_135([r for r in rows if r["meets_size"]])
+    out.update({"plants": len({r["plant_id"] for r in rows if r["meets_size"]}), "all_generators": len(rows),
+                "all_nameplate_mw": round(sum(r["nameplate_mw"] for r in rows), 6)})
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    s = meta.get("size")
+    if not s:
+        return _card_135(rows, meta, n)
+    out = _card_135([r for r in rows if r["meets_size"]], meta, n)
+    when = (f"began operating in {meta['added']} and {{v}} still operating in {meta['label']}" if meta.get("added")
+            else f"{{v}} operating in {meta['label']}")
+
+    def mw(x):
+        return f"{fmt(x, 0 if x >= 10 else 1)} MW" + (f" ({fmt(x / 1000, 1)} GW)" if meta.get("gw") else "")
+
+    def many(k, one, more):
+        return f"{fmt(k, 0)} {one if k == 1 else more}"
+    all_ = (f"{many(n['all_generators'], meta['word'] + ' generator', meta['word'] + ' generators')} "
+            f"{'that began operating in ' + meta['added'] if meta.get('added') else 'listed'}")
+    if s["of"] == "generator":
+        lead = (f"In {meta['where']}, {many(n['generators'], meta['word'] + ' generator', meta['word'] + ' generators')} {_size_words(s)} "
+                f"{when.format(v='was' if n['generators'] == 1 else 'were')}, {mw(n['nameplate_mw'])} of nameplate capacity in all, at "
+                f"{many(n['plants'], 'plant', 'plants')} (EIA-860M); of all {all_}, {mw(n['all_nameplate_mw'])}")
+    else:
+        lead = (f"In {meta['where']}, {many(n['plants'], meta['word'] + ' plant', meta['word'] + ' plants')} {_size_words(s)} "
+                f"(each plant's generators read, summed) {when.format(v='was' if n['plants'] == 1 else 'were')}, {mw(n['nameplate_mw'])} of "
+                f"nameplate capacity in all, in {many(n['generators'], 'generator', 'generators')} (EIA-860M); of all {all_}, "
+                f"{mw(n['all_nameplate_mw'])}")
+    out["subtitle"] = lead
+    out["why"] += (f" The size is {'each generator' if s['of'] == 'generator' else 'each plant (its generators of the rows read, summed)'}'s nameplate MW as "
+                   "EIA-860M lists it" + ("; a plant built as several smaller generators is not counted by a generator's size (asked for plants of a "
+                                          "size, each plant's generators are summed)." if s["of"] == "generator" else "."))
+    return out
+
+
+PY = PY.replace('d = pd.read_csv(path, skiprows=skip)\n',
+                'd = pd.read_csv(path, skiprows=skip)\n'
+                'all_ = d\n'
+                'if "meets_size" in d.columns:      # session 23135: the generators that meet the size asked\n'
+                '    d = d[d["meets_size"].astype(str) == "True"]\n'
+                '    print("plants=%d" % d["plant_id"].nunique())\n'
+                '    print("all_generators=%d" % len(all_))\n'
+                '    print("all_nameplate_mw=%.3f" % all_["nameplate_mw"].sum())\n', 1)
+
+
+# chain 910 (session 23176, the sixteenth thirty's rc01, a growth investor's "How many MW of natural gas combined-cycle capacity began operating
+# in the US in 2025, and in which states?", given all natural gas by q_capacity_states). EIA lists gas generators by kind: combined cycle,
+# combustion turbine, internal combustion engine, steam turbine. A kind named is read as EIA's one technology name for it (a "peaker" or
+# "simple cycle" is a combustion turbine), here and in q_capacity_states, which imports these; with no word of gas beside it a kind is read
+# as gas's, and beside coal it is left to coal's reading (EIA's coal gasification combined cycle is coal's). Two kinds are refused by name
+GAS_KINDS_176 = [
+    (re.compile(r"\bcombined[- ]cycles?\b|\bccgts?\b|\bngccs?\b"), "natural gas combined-cycle", ["Natural Gas Fired Combined Cycle"]),
+    (re.compile(r"\bcombustion turbines?\b|\bsimple[- ]cycles?\b|\bpeakers?\b|\bpeaking (?:plants?|units?|capacity)\b"), "natural gas combustion-turbine",
+     ["Natural Gas Fired Combustion Turbine"]),
+    (re.compile(r"\b(?:internal[- ]combustion|reciprocating)(?: engines?)?\b|\brecips?\b"), "natural gas internal-combustion-engine",
+     ["Natural Gas Internal Combustion Engine"]),
+    (re.compile(r"\b(?:gas|gas-fired|gas fired) steam turbines?\b"), "natural gas steam-turbine", ["Natural Gas Steam Turbine"]),
+]
+GAS_WORD_176 = re.compile(r"\bnatural gas\b|\bgas[- ]fired\b")      # the words of WORDS that name gas ("gas" alone is not one)
+# the kinds' words as engine.words pads them, for the first MATCH group of both answers ("combined-cycle" keeps its hyphen there)
+KIND_WORDS_176 = ("combined cycle", "combined-cycle", "ccgt", "ngcc", "combustion turbine", "simple cycle", "simple-cycle", "peaker", "peaking",
+                  "internal combustion", "internal-combustion", "reciprocating", " recip")
+MATCH = [tuple(MATCH[0]) + KIND_WORDS_176] + list(MATCH[1:])
+_compute_176 = compute
+
+
+def kind_176(question):
+    """The one gas kind a question names, as (the word, EIA's technology names), or None; two kinds are NoData by name."""
+    q = (question or "").lower()
+    kinds = [k for k in GAS_KINDS_176 if k[0].search(q)]
+    if not kinds or re.search(r"\bcoal\b", q):
+        return None
+    if len(kinds) > 1:
+        raise NoData("the question names more than one kind of gas generator (" + ", ".join(k[1] for k in kinds) + "); this answer reads one "
+                     "kind, or all natural gas")
+    return kinds[0][1], list(kinds[0][2])
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    global TECH
+    kind = kind_176(question)
+    if kind is None:
+        return _compute_176(in_dir, question)
+    keep = TECH
+    TECH = dict(keep)
+    TECH["gas"] = kind
+    try:
+        return _compute_176(in_dir, question if GAS_WORD_176.search((question or "").lower()) else f"{question} (natural gas)")
+    finally:
+        TECH = keep

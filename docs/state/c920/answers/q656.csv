@@ -1,0 +1,46 @@
+# Chain 920, q656: How much electricity did France's nuclear plants make in the newest year held, against the low of 2022 and against 2019?
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
+# Careful: Eurostat, gross electricity production by fuel (nrg_bal_peh), nuclear heat (N900H), France, 1990 to 2024 (2024 the newest). Gross: before the plants' own use.
+# eurostat_electricity_production_annual: Retrieved: 20261024T112245Z (UTC) by warehouse/connectors/eurostat_electricity_production.py; the file retrieved 2026-10-24T10:51:35Z
+# eurostat_electricity_production_annual: Source: eurostat:nrg_bal_peh Eurostat, Production of electricity and derived heat by type of fuel (nrg_bal_peh), gross electricity production, https://ec.europa.eu/eurostat/databrowser/view/nrg_bal_peh/default/table
+# eurostat_electricity_production_annual: File holds 73988 rows, 1990-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 73988 rows: 0 new, 73988 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,1990-01-01T00:00:00Z,314081000.0,n,1990
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,1991-01-01T00:00:00Z,331340000.0,n,1991
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,1992-01-01T00:00:00Z,338445000.0,n,1992
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,1993-01-01T00:00:00Z,368188000.0,n,1993
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,1994-01-01T00:00:00Z,359981000.0,n,1994
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,1995-01-01T00:00:00Z,377231000.0,n,1995
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,1996-01-01T00:00:00Z,397340000.0,n,1996
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,1997-01-01T00:00:00Z,395483000.0,n,1997
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,1998-01-01T00:00:00Z,387990000.0,n,1998
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,1999-01-01T00:00:00Z,394244000.0,n,1999
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2000-01-01T00:00:00Z,415162000.0,n,2000
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2001-01-01T00:00:00Z,421076000.0,n,2001
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2002-01-01T00:00:00Z,436760000.0,n,2002
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2003-01-01T00:00:00Z,441070000.0,n,2003
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2004-01-01T00:00:00Z,448241000.0,n,2004
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2005-01-01T00:00:00Z,451529000.0,n,2005
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2006-01-01T00:00:00Z,450191000.0,n,2006
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2007-01-01T00:00:00Z,439730000.0,n,2007
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2008-01-01T00:00:00Z,439447000.0,n,2008
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2009-01-01T00:00:00Z,409736000.0,n,2009
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2010-01-01T00:00:00Z,428521000.0,n,2010
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2011-01-01T00:00:00Z,442387763.0,n,2011
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2012-01-01T00:00:00Z,425406017.0,n,2012
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2013-01-01T00:00:00Z,423684671.0,n,2013
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2014-01-01T00:00:00Z,436479009.0,n,2014
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2015-01-01T00:00:00Z,437427808.0,n,2015
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2016-01-01T00:00:00Z,403195482.0,n,2016
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2017-01-01T00:00:00Z,398359129.0,n,2017
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2018-01-01T00:00:00Z,412941812.0,n,2018
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2019-01-01T00:00:00Z,399011587.0,n,2019
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2019-01-01T00:00:00Z,399011587.0,n2019,2019
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2020-01-01T00:00:00Z,353832867.0,n,2020
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2021-01-01T00:00:00Z,379361292.0,n,2021
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2022-01-01T00:00:00Z,294731038.0,n,2022
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2022-01-01T00:00:00Z,294731038.0,n2022,2022
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2023-01-01T00:00:00Z,338202283.0,n,2023
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2024-01-01T00:00:00Z,380451093.0,n,2024
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:N900H,gross_electricity_production,2024-01-01T00:00:00Z,380451093.0,n2024,2024
+eurostat_electricity_production_annual,eurostat_electricity_production:FR:TOTAL,gross_electricity_production,2024-01-01T00:00:00Z,570904315.0,t2024,2024

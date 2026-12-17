@@ -1,0 +1,31 @@
+# Chain 920, q1004: How much natural gas came from federal land and offshore leases from January to July 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:41:32Z
+# Careful: In part: ONRR's production on federal land and offshore (Native American land left out), gas (thousand cubic feet), January to July of each year from 2003; oil beside.
+# onrr_production_monthly: Retrieved: 20261023T121559Z (UTC) by warehouse/connectors/onrr.py; the file retrieved 2026-10-23T12:11:09Z, last modified 2026-10-21T17:11:27Z
+# onrr_production_monthly: Source: onrr:revenue_data U.S. Department of the Interior, Office of Natural Resources Revenue, Natural Resources Revenue Data, downloads, https://revenuedata.doi.gov/downloads/
+# onrr_production_monthly: File holds 2264 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2003-01-01T00:00:00Z,4384730328.0,January to July (Mcf),2003
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2004-01-01T00:00:00Z,4314657909.0,January to July (Mcf),2004
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2005-01-01T00:00:00Z,4085503095.0,January to July (Mcf),2005
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2006-01-01T00:00:00Z,3730220862.0,January to July (Mcf),2006
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2007-01-01T00:00:00Z,3766686797.0,January to July (Mcf),2007
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2008-01-01T00:00:00Z,3869600220.0,January to July (Mcf),2008
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2009-01-01T00:00:00Z,3801493327.0,January to July (Mcf),2009
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2010-01-01T00:00:00Z,3670703896.0,January to July (Mcf),2010
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2011-01-01T00:00:00Z,3390991639.0,January to July (Mcf),2011
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2012-01-01T00:00:00Z,3189229723.0,January to July (Mcf),2012
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2013-01-01T00:00:00Z,2885467870.0,January to July (Mcf),2013
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2014-01-01T00:00:00Z,2807566507.0,January to July (Mcf),2014
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2015-01-01T00:00:00Z,2789944403.0,January to July (Mcf),2015
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2016-01-01T00:00:00Z,2640778837.0,January to July (Mcf),2016
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2017-01-01T00:00:00Z,2551274438.0,January to July (Mcf),2017
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2018-01-01T00:00:00Z,2492610841.0,January to July (Mcf),2018
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2019-01-01T00:00:00Z,2562299682.0,January to July (Mcf),2019
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2020-01-01T00:00:00Z,2453739094.0,January to July (Mcf),2020
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2021-01-01T00:00:00Z,2428988413.0,January to July (Mcf),2021
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2022-01-01T00:00:00Z,2590575907.0,January to July (Mcf),2022
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2023-01-01T00:00:00Z,2761248139.0,January to July (Mcf),2023
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2024-01-01T00:00:00Z,2911825025.0,January to July (Mcf),2024
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2025-01-01T00:00:00Z,3058734333.0,January to July (Mcf),2025
+onrr_production_monthly,onrr_production:federal:gas,"production, sum",2026-01-01T00:00:00Z,3129689551.0,January to July (Mcf),2026

@@ -1,0 +1,36 @@
+# Chain 920, q163: If the refineries stopped, how many days of gasoline does the country keep in its tanks?
+# Built by docs/state/c920/answers/build_k.py, 2026-12-15T21:14:39Z
+# Careful: Stocks: EIA weekly, total motor gasoline (finished and blending components), thousand barrels, the week to 2026-12-04 and the same week of 2019 (2019-12-13). Use: EIA product supplied of finished motor gasoline, thousand barrels a day, the mean of the latest 12 months held (2025-08 to 2026-07) and of December 2018 to November 2019. Days = stocks over a day's use; a stock in pipelines and terminals, not all of it ready at a pump.
+# eia_petroleum_stocks_weekly: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_petroleum_stocks_weekly: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_petroleum_stocks_weekly: Source: eia:petroleum/stoc/wstk Weekly Petroleum Status Report: stocks, https://www.eia.gov/petroleum/supply/weekly/
+# eia_product_supplied_monthly: Retrieved: 20261021T230416Z (UTC) by warehouse/connectors/eia_product_supplied.py; 0 requests of 19
+# eia_product_supplied_monthly: Source: eia:petroleum/cons/psup U.S. Energy Information Administration, Petroleum Supply Monthly, product supplied (API v2, route petroleum/cons/psup), https://www.eia.gov/petroleum/supply/monthly/
+# eia_product_supplied_monthly: File holds 71938 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2026-12-04T00:00:00Z,223235.0,g_now,2026-12-04
+eia_petroleum_stocks_weekly,eia:WGTSTUS1,stocks,2019-12-13T00:00:00Z,237297.0,g_19,2019-12-13
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2025-08-01T00:00:00Z,9240.0,use12,2025-08
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2025-09-01T00:00:00Z,9012.0,use12,2025-09
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2025-10-01T00:00:00Z,8942.0,use12,2025-10
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2025-11-01T00:00:00Z,8714.0,use12,2025-11
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2025-12-01T00:00:00Z,8858.0,use12,2025-12
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2026-01-01T00:00:00Z,8258.0,use12,2026-01
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2026-02-01T00:00:00Z,8586.0,use12,2026-02
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2026-03-01T00:00:00Z,8853.0,use12,2026-03
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2026-04-01T00:00:00Z,9123.0,use12,2026-04
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2026-05-01T00:00:00Z,8682.0,use12,2026-05
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2026-06-01T00:00:00Z,8917.0,use12,2026-06
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2026-07-01T00:00:00Z,8946.0,use12,2026-07
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2018-12-01T00:00:00Z,9179.0,use19,2018-12
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2019-01-01T00:00:00Z,8778.0,use19,2019-01
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2019-02-01T00:00:00Z,9072.0,use19,2019-02
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2019-03-01T00:00:00Z,9184.0,use19,2019-03
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2019-04-01T00:00:00Z,9411.0,use19,2019-04
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2019-05-01T00:00:00Z,9497.0,use19,2019-05
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2019-06-01T00:00:00Z,9703.0,use19,2019-06
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2019-07-01T00:00:00Z,9533.0,use19,2019-07
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2019-08-01T00:00:00Z,9834.0,use19,2019-08
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2019-09-01T00:00:00Z,9198.0,use19,2019-09
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2019-10-01T00:00:00Z,9308.0,use19,2019-10
+eia_product_supplied_monthly,eia_product_supplied:MGFUPUS2,product_supplied_per_day,2019-11-01T00:00:00Z,9209.0,use19,2019-11

@@ -1,0 +1,56 @@
+# Chain 920, q512: What does the power from the federal government's dams in the West sell for, against a home's price?
+# Built by docs/state/c920/answers/build_ab.py, 2026-12-16T08:55:13Z
+# Careful: WAPA (the Western Area Power Administration), Rates and Sales Data: each project's power rate (USD a MWh, WAPA's cents a kWh times 10) and energy sold, federal fiscal year 2025 (October 2024 to September 2025) and 2008. A home's price: EIA's average US residential retail price, the mean of the same twelve months (not weighted by sales). WAPA sells at wholesale to utilities, cooperatives and tribes, who add the cost of delivery before a home pays; the two are not the same kind of price.
+# wapa_energy_sales_annual: Retrieved: 20261025T220440Z (UTC) by warehouse/connectors/wapa_rates_sales.py; the workbook retrieved 2026-10-25T21:59:36Z; last modified 2026-03-20T21:16:04Z
+# wapa_energy_sales_annual: Source: wapa:rates_and_sales_data Western Area Power Administration, Rates and Sales Data FY 2008-2025 (workbook, March 2026)
+# wapa_energy_sales_annual: File holds 307 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia_retail_electricity_prices: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_retail_electricity_prices: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_electricity_prices: Source: eia:electricity/retail-sales Electric Power Monthly: average retail price of electricity (retail-sales), https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a
+table,entity,variable,ts_utc,value,role,label
+wapa_energy_sales_annual,wapa_proj:boulder_canyon_project,energy_sold,2007-10-01T00:00:00Z,3871372.0,energy_sold_boulder_canyon_project_fy2008,energy_sold_boulder_canyon_project_fy2008
+wapa_energy_sales_annual,wapa_proj:boulder_canyon_project,energy_sold,2024-10-01T00:00:00Z,2939453.0,energy_sold_boulder_canyon_project_fy2025,energy_sold_boulder_canyon_project_fy2025
+wapa_energy_sales_annual,wapa_proj:boulder_canyon_project,power_rate,2007-10-01T00:00:00Z,17.64,power_rate_boulder_canyon_project_fy2008,power_rate_boulder_canyon_project_fy2008
+wapa_energy_sales_annual,wapa_proj:boulder_canyon_project,power_rate,2024-10-01T00:00:00Z,24.39,power_rate_boulder_canyon_project_fy2025,power_rate_boulder_canyon_project_fy2025
+wapa_energy_sales_annual,wapa_proj:central_arizona_project,energy_sold,2007-10-01T00:00:00Z,4441233.0,energy_sold_central_arizona_project_fy2008,energy_sold_central_arizona_project_fy2008
+wapa_energy_sales_annual,wapa_proj:central_valley_project,energy_sold,2007-10-01T00:00:00Z,7006479.0,energy_sold_central_valley_project_fy2008,energy_sold_central_valley_project_fy2008
+wapa_energy_sales_annual,wapa_proj:central_valley_project,energy_sold,2024-10-01T00:00:00Z,6403372.0,energy_sold_central_valley_project_fy2025,energy_sold_central_valley_project_fy2025
+wapa_energy_sales_annual,wapa_proj:central_valley_project,power_rate,2007-10-01T00:00:00Z,28.5,power_rate_central_valley_project_fy2008,power_rate_central_valley_project_fy2008
+wapa_energy_sales_annual,wapa_proj:central_valley_project,power_rate,2024-10-01T00:00:00Z,18.24,power_rate_central_valley_project_fy2025,power_rate_central_valley_project_fy2025
+wapa_energy_sales_annual,wapa_proj:falcon_amistad_project,energy_sold,2007-10-01T00:00:00Z,200268.0,energy_sold_falcon_amistad_project_fy2008,energy_sold_falcon_amistad_project_fy2008
+wapa_energy_sales_annual,wapa_proj:falcon_amistad_project,energy_sold,2024-10-01T00:00:00Z,41849.0,energy_sold_falcon_amistad_project_fy2025,energy_sold_falcon_amistad_project_fy2025
+wapa_energy_sales_annual,wapa_proj:loveland_area_projects,energy_sold,2007-10-01T00:00:00Z,2657748.0,energy_sold_loveland_area_projects_fy2008,energy_sold_loveland_area_projects_fy2008
+wapa_energy_sales_annual,wapa_proj:loveland_area_projects,energy_sold,2024-10-01T00:00:00Z,2178058.0,energy_sold_loveland_area_projects_fy2025,energy_sold_loveland_area_projects_fy2025
+wapa_energy_sales_annual,wapa_proj:loveland_area_projects,power_rate,2007-10-01T00:00:00Z,32.42,power_rate_loveland_area_projects_fy2008,power_rate_loveland_area_projects_fy2008
+wapa_energy_sales_annual,wapa_proj:loveland_area_projects,power_rate,2024-10-01T00:00:00Z,39.84,power_rate_loveland_area_projects_fy2025,power_rate_loveland_area_projects_fy2025
+wapa_energy_sales_annual,wapa_proj:olmsted,energy_sold,2024-10-01T00:00:00Z,20850.0,energy_sold_olmsted_fy2025,energy_sold_olmsted_fy2025
+wapa_energy_sales_annual,wapa_proj:parker_davis_project,energy_sold,2007-10-01T00:00:00Z,1343545.0,energy_sold_parker_davis_project_fy2008,energy_sold_parker_davis_project_fy2008
+wapa_energy_sales_annual,wapa_proj:parker_davis_project,energy_sold,2024-10-01T00:00:00Z,1422239.0,energy_sold_parker_davis_project_fy2025,energy_sold_parker_davis_project_fy2025
+wapa_energy_sales_annual,wapa_proj:parker_davis_project,power_rate,2007-10-01T00:00:00Z,9.11,power_rate_parker_davis_project_fy2008,power_rate_parker_davis_project_fy2008
+wapa_energy_sales_annual,wapa_proj:parker_davis_project,power_rate,2024-10-01T00:00:00Z,30.62,power_rate_parker_davis_project_fy2025,power_rate_parker_davis_project_fy2025
+wapa_energy_sales_annual,wapa_proj:pick_sloan_missouri_basin_program_eastern_division,energy_sold,2007-10-01T00:00:00Z,10684148.0,energy_sold_pick_sloan_missouri_basin_program_eastern_division_fy2008,energy_sold_pick_sloan_missouri_basin_program_eastern_division_fy2008
+wapa_energy_sales_annual,wapa_proj:pick_sloan_missouri_basin_program_eastern_division,energy_sold,2024-10-01T00:00:00Z,10084903.0,energy_sold_pick_sloan_missouri_basin_program_eastern_division_fy2025,energy_sold_pick_sloan_missouri_basin_program_eastern_division_fy2025
+wapa_energy_sales_annual,wapa_proj:pick_sloan_missouri_basin_program_eastern_division,power_rate,2007-10-01T00:00:00Z,24.49,power_rate_pick_sloan_missouri_basin_program_eastern_division_fy2008,power_rate_pick_sloan_missouri_basin_program_eastern_division_fy2008
+wapa_energy_sales_annual,wapa_proj:pick_sloan_missouri_basin_program_eastern_division,power_rate,2024-10-01T00:00:00Z,30.0,power_rate_pick_sloan_missouri_basin_program_eastern_division_fy2025,power_rate_pick_sloan_missouri_basin_program_eastern_division_fy2025
+wapa_energy_sales_annual,wapa_proj:provo_river_project,energy_sold,2007-10-01T00:00:00Z,18909.0,energy_sold_provo_river_project_fy2008,energy_sold_provo_river_project_fy2008
+wapa_energy_sales_annual,wapa_proj:provo_river_project,energy_sold,2024-10-01T00:00:00Z,20911.0,energy_sold_provo_river_project_fy2025,energy_sold_provo_river_project_fy2025
+wapa_energy_sales_annual,wapa_proj:salt_lake_city_area_integrated_projects,energy_sold,2007-10-01T00:00:00Z,6222445.0,energy_sold_salt_lake_city_area_integrated_projects_fy2008,energy_sold_salt_lake_city_area_integrated_projects_fy2008
+wapa_energy_sales_annual,wapa_proj:salt_lake_city_area_integrated_projects,energy_sold,2024-10-01T00:00:00Z,4694297.0,energy_sold_salt_lake_city_area_integrated_projects_fy2025,energy_sold_salt_lake_city_area_integrated_projects_fy2025
+wapa_energy_sales_annual,wapa_proj:salt_lake_city_area_integrated_projects,power_rate,2007-10-01T00:00:00Z,25.28,power_rate_salt_lake_city_area_integrated_projects_fy2008,power_rate_salt_lake_city_area_integrated_projects_fy2008
+wapa_energy_sales_annual,wapa_proj:salt_lake_city_area_integrated_projects,power_rate,2024-10-01T00:00:00Z,31.38,power_rate_salt_lake_city_area_integrated_projects_fy2025,power_rate_salt_lake_city_area_integrated_projects_fy2025
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2007-10-01T00:00:00Z,36446147.0,energy_sold_wapa_total_fy2008,energy_sold_wapa_total_fy2008
+wapa_energy_sales_annual,wapa_proj:wapa_total,energy_sold,2024-10-01T00:00:00Z,27821288.0,energy_sold_wapa_total_fy2025,energy_sold_wapa_total_fy2025
+wapa_energy_sales_annual,wapa_proj:washoe_project,energy_sold,2007-10-01T00:00:00Z,0.0,energy_sold_washoe_project_fy2008,energy_sold_washoe_project_fy2008
+wapa_energy_sales_annual,wapa_proj:washoe_project,energy_sold,2024-10-01T00:00:00Z,15356.0,energy_sold_washoe_project_fy2025,energy_sold_washoe_project_fy2025
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2024-10-01T00:00:00Z,170.9,home,2024-10
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2024-11-01T00:00:00Z,168.5,home,2024-11
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2024-12-01T00:00:00Z,162.7,home,2024-12
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-01-01T00:00:00Z,159.2,home,2025-01
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-02-01T00:00:00Z,164.0,home,2025-02
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-03-01T00:00:00Z,170.3,home,2025-03
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-04-01T00:00:00Z,172.0,home,2025-04
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-05-01T00:00:00Z,173.3,home,2025-05
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-06-01T00:00:00Z,174.4,home,2025-06
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-07-01T00:00:00Z,173.9,home,2025-07
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-08-01T00:00:00Z,175.7,home,2025-08
+eia_retail_electricity_prices,eia:retail_price:US:RES,retail_price,2025-09-01T00:00:00Z,180.5,home,2025-09

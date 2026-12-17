@@ -1,0 +1,176 @@
+# Chain 920, q681: On the coldest night of last winter, which American city's use of electricity rose the most above its December average?
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T14:23:21Z
+# Careful: Answered in part: the tables hold no temperature by city, so each of EIA-930's sub-regions (a utility's or an operator's zone, not a city) is taken at its own highest hour of January and February 2026, against its mean hour of December 2025. A sub-region is compared only when it holds at least 90% of the hours of both. Rows: each sub-region's December mean and its highest hour, computed from the tables (route 2 recounts each from them).
+# eia930_subba_demand_hourly_2025: Retrieved: 20261022T015855Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89
+# eia930_subba_demand_hourly_2025: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/
+# eia930_subba_demand_hourly_2025: File holds 723617 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia930_subba_demand_hourly_2026: Retrieved: 20261128T080246Z (UTC) by warehouse/connectors/eia930_subba.py; 56 requests of 89
+# eia930_subba_demand_hourly_2026: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/
+# eia930_subba_demand_hourly_2026: File holds 678568 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia930_subba_demand_hourly_2025,eia930_subba:MISO:8910,demand_mw,2025-12-01T00:00:00Z,19628.38172043011,dec_eia930_subba:MISO:8910,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ERCO:NCEN,demand_mw,2025-12-01T00:00:00Z,14085.211206896553,dec_eia930_subba:ERCO:NCEN,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:DOM,demand_mw,2025-12-01T00:00:00Z,17231.29435483871,dec_eia930_subba:PJM:DOM,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:AEP,demand_mw,2025-12-01T00:00:00Z,18065.364247311827,dec_eia930_subba:PJM:AEP,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:MISO:0027,demand_mw,2025-12-01T00:00:00Z,18234.00940860215,dec_eia930_subba:MISO:0027,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ERCO:COAS,demand_mw,2025-12-01T00:00:00Z,12410.066091954022,dec_eia930_subba:ERCO:COAS,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:CISO:SCE,demand_mw,2025-12-01T00:00:00Z,11310.943548387097,dec_eia930_subba:CISO:SCE,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:CE,demand_mw,2025-12-01T00:00:00Z,11322.377688172042,dec_eia930_subba:PJM:CE,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:MISO:0006,demand_mw,2025-12-01T00:00:00Z,10834.493279569893,dec_eia930_subba:MISO:0006,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:MISO:0035,demand_mw,2025-12-01T00:00:00Z,11101.086021505376,dec_eia930_subba:MISO:0035,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:MISO:0001,demand_mw,2025-12-01T00:00:00Z,12109.319892473119,dec_eia930_subba:MISO:0001,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ERCO:SCEN,demand_mw,2025-12-01T00:00:00Z,7846.705459770115,dec_eia930_subba:ERCO:SCEN,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:CISO:PGAE,demand_mw,2025-12-01T00:00:00Z,11254.970430107527,dec_eia930_subba:CISO:PGAE,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:ATSI,demand_mw,2025-12-01T00:00:00Z,8158.872311827957,dec_eia930_subba:PJM:ATSI,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:AP,demand_mw,2025-12-01T00:00:00Z,6653.301075268817,dec_eia930_subba:PJM:AP,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ERCO:FWES,demand_mw,2025-12-01T00:00:00Z,7785.1352517985615,dec_eia930_subba:ERCO:FWES,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:CSWS,demand_mw,2025-12-01T00:00:00Z,5715.930107526881,dec_eia930_subba:SWPP:CSWS,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:PL,demand_mw,2025-12-01T00:00:00Z,5502.76747311828,dec_eia930_subba:PJM:PL,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mw,2025-12-01T00:00:00Z,5803.614247311828,dec_eia930_subba:NYIS:ZONJ,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:MISO:0004,demand_mw,2025-12-01T00:00:00Z,5190.3279569892475,dec_eia930_subba:MISO:0004,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:PE,demand_mw,2025-12-01T00:00:00Z,4864.021505376344,dec_eia930_subba:PJM:PE,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:PS,demand_mw,2025-12-01T00:00:00Z,5172.663978494624,dec_eia930_subba:PJM:PS,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ERCO:SOUT,demand_mw,2025-12-01T00:00:00Z,3890.912356321839,dec_eia930_subba:ERCO:SOUT,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:OKGE,demand_mw,2025-12-01T00:00:00Z,4589.668010752688,dec_eia930_subba:SWPP:OKGE,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:BC,demand_mw,2025-12-01T00:00:00Z,3964.418010752688,dec_eia930_subba:PJM:BC,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:PEP,demand_mw,2025-12-01T00:00:00Z,3626.5954301075267,dec_eia930_subba:PJM:PEP,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:WAUE,demand_mw,2025-12-01T00:00:00Z,4541.040322580645,dec_eia930_subba:SWPP:WAUE,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:WR,demand_mw,2025-12-01T00:00:00Z,3676.7002688172042,dec_eia930_subba:SWPP:WR,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:SPS,demand_mw,2025-12-01T00:00:00Z,4173.432795698925,dec_eia930_subba:SWPP:SPS,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ISNE:4004,demand_mw,2025-12-01T00:00:00Z,3440.060483870968,dec_eia930_subba:ISNE:4004,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:DEOK,demand_mw,2025-12-01T00:00:00Z,3171.9247311827958,dec_eia930_subba:PJM:DEOK,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ISNE:4008,demand_mw,2025-12-01T00:00:00Z,2942.6922043010754,dec_eia930_subba:ISNE:4008,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:DPL,demand_mw,2025-12-01T00:00:00Z,2467.8010752688174,dec_eia930_subba:PJM:DPL,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:JC,demand_mw,2025-12-01T00:00:00Z,2707.5779569892475,dec_eia930_subba:PJM:JC,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:EKPC,demand_mw,2025-12-01T00:00:00Z,1990.260752688172,dec_eia930_subba:PJM:EKPC,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONK,demand_mw,2025-12-01T00:00:00Z,2351.6384408602153,dec_eia930_subba:NYIS:ZONK,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ERCO:EAST,demand_mw,2025-12-01T00:00:00Z,1742.4295977011495,dec_eia930_subba:ERCO:EAST,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:CISO:SDGE,demand_mw,2025-12-01T00:00:00Z,2251.0954301075267,dec_eia930_subba:CISO:SDGE,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:NPPD,demand_mw,2025-12-01T00:00:00Z,2254.576612903226,dec_eia930_subba:SWPP:NPPD,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:DAY,demand_mw,2025-12-01T00:00:00Z,2179.5524193548385,dec_eia930_subba:PJM:DAY,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:KCPL,demand_mw,2025-12-01T00:00:00Z,2049.717741935484,dec_eia930_subba:SWPP:KCPL,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:PN,demand_mw,2025-12-01T00:00:00Z,2165.1881720430106,dec_eia930_subba:PJM:PN,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ERCO:NRTH,demand_mw,2025-12-01T00:00:00Z,1926.7112068965516,dec_eia930_subba:ERCO:NRTH,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ISNE:4007,demand_mw,2025-12-01T00:00:00Z,2052.5443548387098,dec_eia930_subba:ISNE:4007,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:ME,demand_mw,2025-12-01T00:00:00Z,1991.1666666666667,dec_eia930_subba:PJM:ME,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ERCO:WEST,demand_mw,2025-12-01T00:00:00Z,1125.9669540229886,dec_eia930_subba:ERCO:WEST,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:OPPD,demand_mw,2025-12-01T00:00:00Z,2013.9314516129032,dec_eia930_subba:SWPP:OPPD,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONC,demand_mw,2025-12-01T00:00:00Z,1966.524193548387,dec_eia930_subba:NYIS:ZONC,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ISNE:4006,demand_mw,2025-12-01T00:00:00Z,1758.494623655914,dec_eia930_subba:ISNE:4006,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONA,demand_mw,2025-12-01T00:00:00Z,1804.3844086021506,dec_eia930_subba:NYIS:ZONA,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:DUQ,demand_mw,2025-12-01T00:00:00Z,1536.7943548387098,dec_eia930_subba:PJM:DUQ,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONF,demand_mw,2025-12-01T00:00:00Z,1526.9435483870968,dec_eia930_subba:NYIS:ZONF,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ISNE:4002,demand_mw,2025-12-01T00:00:00Z,1485.77688172043,dec_eia930_subba:ISNE:4002,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ISNE:4001,demand_mw,2025-12-01T00:00:00Z,1467.6182795698924,dec_eia930_subba:ISNE:4001,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:WFEC,demand_mw,2025-12-01T00:00:00Z,1200.3225806451612,dec_eia930_subba:SWPP:WFEC,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONG,demand_mw,2025-12-01T00:00:00Z,1240.8440860215053,dec_eia930_subba:NYIS:ZONG,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:MPS,demand_mw,2025-12-01T00:00:00Z,1126.005376344086,dec_eia930_subba:SWPP:MPS,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:AE,demand_mw,2025-12-01T00:00:00Z,1146.5766129032259,dec_eia930_subba:PJM:AE,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONB,demand_mw,2025-12-01T00:00:00Z,1191.0067204301076,dec_eia930_subba:NYIS:ZONB,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PNM:PNM,demand_mw,2025-12-01T00:00:00Z,1157.2043010752689,dec_eia930_subba:PNM:PNM,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONE,demand_mw,2025-12-01T00:00:00Z,1026.114247311828,dec_eia930_subba:NYIS:ZONE,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ISNE:4005,demand_mw,2025-12-01T00:00:00Z,928.7069892473119,dec_eia930_subba:ISNE:4005,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:EDE,demand_mw,2025-12-01T00:00:00Z,699.3293010752689,dec_eia930_subba:SWPP:EDE,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:GRDA,demand_mw,2025-12-01T00:00:00Z,1002.9381720430108,dec_eia930_subba:SWPP:GRDA,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONI,demand_mw,2025-12-01T00:00:00Z,690.0793010752689,dec_eia930_subba:NYIS:ZONI,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:ISNE:4003,demand_mw,2025-12-01T00:00:00Z,713.6747311827957,dec_eia930_subba:ISNE:4003,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZOND,demand_mw,2025-12-01T00:00:00Z,719.5981182795699,dec_eia930_subba:NYIS:ZOND,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:SECI,demand_mw,2025-12-01T00:00:00Z,713.5551075268817,dec_eia930_subba:SWPP:SECI,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:LES,demand_mw,2025-12-01T00:00:00Z,449.6639784946237,dec_eia930_subba:SWPP:LES,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:SPRM,demand_mw,2025-12-01T00:00:00Z,378.7755376344086,dec_eia930_subba:SWPP:SPRM,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONH,demand_mw,2025-12-01T00:00:00Z,376.48252688172045,dec_eia930_subba:NYIS:ZONH,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PNM:TSGT,demand_mw,2025-12-01T00:00:00Z,283.9448924731183,dec_eia930_subba:PNM:TSGT,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:KACY,demand_mw,2025-12-01T00:00:00Z,264.2244623655914,dec_eia930_subba:SWPP:KACY,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:CISO:VEA,demand_mw,2025-12-01T00:00:00Z,93.05510752688173,dec_eia930_subba:CISO:VEA,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PJM:RECO,demand_mw,2025-12-01T00:00:00Z,168.44623655913978,dec_eia930_subba:PJM:RECO,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:SWPP:INDN,demand_mw,2025-12-01T00:00:00Z,113.1491935483871,dec_eia930_subba:SWPP:INDN,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PNM:Frep,demand_mw,2025-12-01T00:00:00Z,39.041666666666664,dec_eia930_subba:PNM:Frep,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PNM:LAC,demand_mw,2025-12-01T00:00:00Z,63.79838709677419,dec_eia930_subba:PNM:LAC,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PNM:KCEC,demand_mw,2025-12-01T00:00:00Z,41.431451612903224,dec_eia930_subba:PNM:KCEC,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PNM:KAFB,demand_mw,2025-12-01T00:00:00Z,49.413978494623656,dec_eia930_subba:PNM:KAFB,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PNM:CYGA,demand_mw,2025-12-01T00:00:00Z,21.711021505376344,dec_eia930_subba:PNM:CYGA,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PNM:Jica,demand_mw,2025-12-01T00:00:00Z,2.549731182795699,dec_eia930_subba:PNM:Jica,December 2025 mean hour
+eia930_subba_demand_hourly_2025,eia930_subba:PNM:ACMA,demand_mw,2025-12-01T00:00:00Z,2.1088709677419355,dec_eia930_subba:PNM:ACMA,December 2025 mean hour
+eia930_subba_demand_hourly_2026,eia930_subba:MISO:8910,demand_mw,2026-02-01T13:00:00Z,29718.0,win_eia930_subba:MISO:8910,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ERCO:NCEN,demand_mw,2026-01-25T15:00:00Z,25808.0,win_eia930_subba:ERCO:NCEN,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:DOM,demand_mw,2026-02-09T12:00:00Z,25413.0,win_eia930_subba:PJM:DOM,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:AEP,demand_mw,2026-02-02T12:00:00Z,24205.0,win_eia930_subba:PJM:AEP,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:MISO:0027,demand_mw,2026-01-28T16:00:00Z,22641.0,win_eia930_subba:MISO:0027,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ERCO:COAS,demand_mw,2026-01-26T16:00:00Z,16943.0,win_eia930_subba:ERCO:COAS,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:CISO:SCE,demand_mw,2026-01-22T20:00:00Z,16464.0,win_eia930_subba:CISO:SCE,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:CE,demand_mw,2026-01-24T00:00:00Z,15115.0,win_eia930_subba:PJM:CE,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:MISO:0006,demand_mw,2026-01-28T13:00:00Z,14973.0,win_eia930_subba:MISO:0006,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:MISO:0035,demand_mw,2026-01-24T00:00:00Z,14961.0,win_eia930_subba:MISO:0035,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:MISO:0001,demand_mw,2026-01-23T00:00:00Z,14761.0,win_eia930_subba:MISO:0001,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ERCO:SCEN,demand_mw,2026-01-26T13:00:00Z,14514.0,win_eia930_subba:ERCO:SCEN,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:CISO:PGAE,demand_mw,2026-02-18T02:00:00Z,13382.0,win_eia930_subba:CISO:PGAE,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:ATSI,demand_mw,2026-01-28T23:00:00Z,10392.0,win_eia930_subba:PJM:ATSI,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:AP,demand_mw,2026-02-09T12:00:00Z,9779.0,win_eia930_subba:PJM:AP,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ERCO:FWES,demand_mw,2026-01-12T15:00:00Z,8783.0,win_eia930_subba:ERCO:FWES,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:CSWS,demand_mw,2026-01-31T14:00:00Z,8486.0,win_eia930_subba:SWPP:CSWS,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:PL,demand_mw,2026-02-09T12:00:00Z,7912.0,win_eia930_subba:PJM:PL,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONJ,demand_mw,2026-01-30T22:00:00Z,7800.0,win_eia930_subba:NYIS:ZONJ,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:MISO:0004,demand_mw,2026-01-24T00:00:00Z,7144.0,win_eia930_subba:MISO:0004,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:PE,demand_mw,2026-02-07T23:00:00Z,6918.0,win_eia930_subba:PJM:PE,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:PS,demand_mw,2026-02-07T23:00:00Z,6823.0,win_eia930_subba:PJM:PS,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ERCO:SOUT,demand_mw,2026-01-26T14:00:00Z,6560.0,win_eia930_subba:ERCO:SOUT,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:OKGE,demand_mw,2026-01-24T17:00:00Z,6142.0,win_eia930_subba:SWPP:OKGE,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:BC,demand_mw,2026-02-09T12:00:00Z,6086.0,win_eia930_subba:PJM:BC,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:PEP,demand_mw,2026-02-09T12:00:00Z,5596.0,win_eia930_subba:PJM:PEP,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:WAUE,demand_mw,2026-01-23T14:00:00Z,5425.0,win_eia930_subba:SWPP:WAUE,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:WR,demand_mw,2026-01-23T23:00:00Z,5132.0,win_eia930_subba:SWPP:WR,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:SPS,demand_mw,2026-01-24T01:00:00Z,4919.0,win_eia930_subba:SWPP:SPS,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ISNE:4004,demand_mw,2026-02-08T22:00:00Z,4894.0,win_eia930_subba:ISNE:4004,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:DEOK,demand_mw,2026-01-29T13:00:00Z,4683.0,win_eia930_subba:PJM:DEOK,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ISNE:4008,demand_mw,2026-01-25T18:00:00Z,4019.0,win_eia930_subba:ISNE:4008,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:DPL,demand_mw,2026-02-08T00:00:00Z,3999.0,win_eia930_subba:PJM:DPL,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:JC,demand_mw,2026-02-07T23:00:00Z,3814.0,win_eia930_subba:PJM:JC,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:EKPC,demand_mw,2026-01-27T12:00:00Z,3551.0,win_eia930_subba:PJM:EKPC,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONK,demand_mw,2026-02-07T23:00:00Z,3399.0,win_eia930_subba:NYIS:ZONK,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ERCO:EAST,demand_mw,2026-01-26T03:00:00Z,3294.0,win_eia930_subba:ERCO:EAST,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:CISO:SDGE,demand_mw,2026-01-24T21:00:00Z,3195.0,win_eia930_subba:CISO:SDGE,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:NPPD,demand_mw,2026-01-23T17:00:00Z,3080.0,win_eia930_subba:SWPP:NPPD,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:DAY,demand_mw,2026-01-28T13:00:00Z,3030.0,win_eia930_subba:PJM:DAY,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:KCPL,demand_mw,2026-01-24T00:00:00Z,3020.0,win_eia930_subba:SWPP:KCPL,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:PN,demand_mw,2026-02-09T13:00:00Z,2950.0,win_eia930_subba:PJM:PN,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ERCO:NRTH,demand_mw,2026-01-31T14:00:00Z,2844.0,win_eia930_subba:ERCO:NRTH,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ISNE:4007,demand_mw,2026-01-25T17:00:00Z,2751.0,win_eia930_subba:ISNE:4007,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:ME,demand_mw,2026-01-21T12:00:00Z,2664.0,win_eia930_subba:PJM:ME,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ERCO:WEST,demand_mw,2026-01-27T13:00:00Z,2652.0,win_eia930_subba:ERCO:WEST,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:OPPD,demand_mw,2026-01-23T16:00:00Z,2596.0,win_eia930_subba:SWPP:OPPD,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONC,demand_mw,2026-02-07T23:00:00Z,2512.0,win_eia930_subba:NYIS:ZONC,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ISNE:4006,demand_mw,2026-01-25T17:00:00Z,2440.0,win_eia930_subba:ISNE:4006,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONA,demand_mw,2026-01-20T23:00:00Z,2196.0,win_eia930_subba:NYIS:ZONA,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:DUQ,demand_mw,2026-01-30T14:00:00Z,1969.0,win_eia930_subba:PJM:DUQ,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONF,demand_mw,2026-02-08T22:00:00Z,1965.0,win_eia930_subba:NYIS:ZONF,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ISNE:4002,demand_mw,2026-01-25T18:00:00Z,1955.0,win_eia930_subba:ISNE:4002,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ISNE:4001,demand_mw,2026-01-25T22:00:00Z,1945.0,win_eia930_subba:ISNE:4001,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:WFEC,demand_mw,2026-01-25T14:00:00Z,1834.0,win_eia930_subba:SWPP:WFEC,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONG,demand_mw,2026-02-07T23:00:00Z,1748.0,win_eia930_subba:NYIS:ZONG,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:MPS,demand_mw,2026-01-26T14:00:00Z,1744.0,win_eia930_subba:SWPP:MPS,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:AE,demand_mw,2026-02-07T23:00:00Z,1656.0,win_eia930_subba:PJM:AE,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONB,demand_mw,2026-01-20T23:00:00Z,1523.0,win_eia930_subba:NYIS:ZONB,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PNM:PNM,demand_mw,2026-01-27T01:00:00Z,1481.0,win_eia930_subba:PNM:PNM,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONE,demand_mw,2026-01-25T22:00:00Z,1356.0,win_eia930_subba:NYIS:ZONE,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ISNE:4005,demand_mw,2026-01-25T17:00:00Z,1279.0,win_eia930_subba:ISNE:4005,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:EDE,demand_mw,2026-01-26T13:00:00Z,1250.0,win_eia930_subba:SWPP:EDE,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:GRDA,demand_mw,2026-01-27T13:00:00Z,1195.0,win_eia930_subba:SWPP:GRDA,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONI,demand_mw,2026-01-20T22:00:00Z,959.0,win_eia930_subba:NYIS:ZONI,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:ISNE:4003,demand_mw,2026-01-25T20:00:00Z,901.0,win_eia930_subba:ISNE:4003,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZOND,demand_mw,2026-02-09T12:00:00Z,864.0,win_eia930_subba:NYIS:ZOND,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:SECI,demand_mw,2026-01-23T17:00:00Z,863.0,win_eia930_subba:SWPP:SECI,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:LES,demand_mw,2026-01-23T16:00:00Z,699.0,win_eia930_subba:SWPP:LES,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:SPRM,demand_mw,2026-01-26T14:00:00Z,543.0,win_eia930_subba:SWPP:SPRM,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:NYIS:ZONH,demand_mw,2026-01-25T22:00:00Z,497.0,win_eia930_subba:NYIS:ZONH,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PNM:TSGT,demand_mw,2026-01-27T14:00:00Z,361.0,win_eia930_subba:PNM:TSGT,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:KACY,demand_mw,2026-01-24T00:00:00Z,361.0,win_eia930_subba:SWPP:KACY,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:CISO:VEA,demand_mw,2026-01-13T17:00:00Z,226.0,win_eia930_subba:CISO:VEA,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PJM:RECO,demand_mw,2026-01-27T23:00:00Z,212.0,win_eia930_subba:PJM:RECO,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:SWPP:INDN,demand_mw,2026-01-23T23:00:00Z,182.0,win_eia930_subba:SWPP:INDN,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PNM:Frep,demand_mw,2026-01-17T09:00:00Z,82.0,win_eia930_subba:PNM:Frep,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PNM:LAC,demand_mw,2026-01-26T14:00:00Z,65.0,win_eia930_subba:PNM:LAC,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PNM:KCEC,demand_mw,2026-01-27T14:00:00Z,61.0,win_eia930_subba:PNM:KCEC,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PNM:KAFB,demand_mw,2026-01-21T16:00:00Z,58.0,win_eia930_subba:PNM:KAFB,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PNM:CYGA,demand_mw,2026-01-26T16:00:00Z,27.0,win_eia930_subba:PNM:CYGA,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PNM:Jica,demand_mw,2026-01-15T05:00:00Z,3.0,win_eia930_subba:PNM:Jica,highest hour of January and February 2026
+eia930_subba_demand_hourly_2026,eia930_subba:PNM:ACMA,demand_mw,2026-01-09T13:00:00Z,3.0,win_eia930_subba:PNM:ACMA,highest hour of January and February 2026

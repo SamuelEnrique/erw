@@ -1,0 +1,46 @@
+# Chain 920, question q05: On Christmas Day does more of the power come from wind and sun?
+# Rows read by docs/state/c920/answers/build.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# eia930_region_fuel_hourly: Retrieved: 20261215T061333Z (UTC) by warehouse/connectors/eia930_region_fuel_hourly.py, from the copies warehouse/connectors/eia930_region_hourly.py saved (no request)
+# eia930_region_fuel_hourly: Source: eia:gridmonitor/sixMonthFiles EIA-930 six-month files (Hourly Electric Grid Monitor), https://www.eia.gov/electricity/gridmonitor/about
+# eia930_region_fuel_hourly: File holds 6793435 rows, 2018-07-01T04:00:00Z to 2026-12-14T07:00:00Z. Merged by this run: 839232 rows written (1920 new), 5954203 kept from earlier runs; the header's file lines name only this run's files, earlier runs' logs the rest.
+table,entity,variable,ts_utc,value,role,label
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_coal_mwh_day,2025-12-25T05:00:00Z,1371800.0,xmas_all,2025-12-25
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_natural_gas_mwh_day,2025-12-25T05:00:00Z,2872522.0,xmas_all,2025-12-25
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_nuclear_mwh_day,2025-12-25T05:00:00Z,2250591.0,xmas_all,2025-12-25
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_wind_mwh_day,2025-12-25T05:00:00Z,1220663.0,xmas_ws,2025-12-25
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_solar_mwh_day,2025-12-25T05:00:00Z,299202.0,xmas_ws,2025-12-25
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_hydro_mwh_day,2025-12-25T05:00:00Z,703659.0,xmas_all,2025-12-25
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_storage_mwh_day,2025-12-25T05:00:00Z,-2054.0,xmas_all,2025-12-25
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_other_mwh_day,2025-12-25T05:00:00Z,139071.0,xmas_all,2025-12-25
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_coal_mwh_day,2025-12-04T05:00:00Z,2400195.0,thu_all,2025-12-04
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_natural_gas_mwh_day,2025-12-04T05:00:00Z,4593381.0,thu_all,2025-12-04
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_nuclear_mwh_day,2025-12-04T05:00:00Z,2179872.0,thu_all,2025-12-04
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_wind_mwh_day,2025-12-04T05:00:00Z,969868.0,thu_ws,2025-12-04
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_solar_mwh_day,2025-12-04T05:00:00Z,332561.0,thu_ws,2025-12-04
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_hydro_mwh_day,2025-12-04T05:00:00Z,659565.0,thu_all,2025-12-04
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_storage_mwh_day,2025-12-04T05:00:00Z,-1332.0,thu_all,2025-12-04
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_other_mwh_day,2025-12-04T05:00:00Z,231712.0,thu_all,2025-12-04
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_coal_mwh_day,2025-12-11T05:00:00Z,2255691.0,thu_all,2025-12-11
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_natural_gas_mwh_day,2025-12-11T05:00:00Z,4319717.0,thu_all,2025-12-11
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_nuclear_mwh_day,2025-12-11T05:00:00Z,2251246.0,thu_all,2025-12-11
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_wind_mwh_day,2025-12-11T05:00:00Z,990506.0,thu_ws,2025-12-11
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_solar_mwh_day,2025-12-11T05:00:00Z,389015.0,thu_ws,2025-12-11
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_hydro_mwh_day,2025-12-11T05:00:00Z,608941.0,thu_all,2025-12-11
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_storage_mwh_day,2025-12-11T05:00:00Z,-652.0,thu_all,2025-12-11
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_other_mwh_day,2025-12-11T05:00:00Z,193539.0,thu_all,2025-12-11
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_coal_mwh_day,2025-12-18T05:00:00Z,1886239.0,thu_all,2025-12-18
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_natural_gas_mwh_day,2025-12-18T05:00:00Z,3599480.0,thu_all,2025-12-18
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_nuclear_mwh_day,2025-12-18T05:00:00Z,2220537.0,thu_all,2025-12-18
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_wind_mwh_day,2025-12-18T05:00:00Z,1566342.0,thu_ws,2025-12-18
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_solar_mwh_day,2025-12-18T05:00:00Z,247242.0,thu_ws,2025-12-18
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_hydro_mwh_day,2025-12-18T05:00:00Z,749110.0,thu_all,2025-12-18
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_storage_mwh_day,2025-12-18T05:00:00Z,738.0,thu_all,2025-12-18
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_other_mwh_day,2025-12-18T05:00:00Z,205462.0,thu_all,2025-12-18
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_wind_mwh_day,2025-12-25T05:00:00Z,1220663.0,xmas_all,2025-12-25
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_solar_mwh_day,2025-12-25T05:00:00Z,299202.0,xmas_all,2025-12-25
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_wind_mwh_day,2025-12-04T05:00:00Z,969868.0,thu_all,2025-12-04
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_solar_mwh_day,2025-12-04T05:00:00Z,332561.0,thu_all,2025-12-04
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_wind_mwh_day,2025-12-11T05:00:00Z,990506.0,thu_all,2025-12-11
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_solar_mwh_day,2025-12-11T05:00:00Z,389015.0,thu_all,2025-12-11
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_wind_mwh_day,2025-12-18T05:00:00Z,1566342.0,thu_all,2025-12-18
+eia930_region_fuel_hourly,sum of regions cal car cent fla mida midw ne nw ny se sw ten,net_generation_solar_mwh_day,2025-12-18T05:00:00Z,247242.0,thu_all,2025-12-18

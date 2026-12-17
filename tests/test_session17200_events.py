@@ -518,8 +518,10 @@ class TryNine(unittest.TestCase):
 
     def test_a_stage_two_parts_apart_is_not_clear(self):
         src = open(os.path.join(ROOT, "warehouse", "thesis", "run.py"), encoding="utf-8").read()
-        self.assertIn('stage_ = "not clear from the sources"', src)
-        self.assertIn("the stage is not clear from the sources, and the timing sentence says where each part stands", src)
+        # chain 930 (C90): the stage's word is now that its parts stand at different stages
+        self.assertIn("stage_ = STAGE_APART", src)
+        self.assertIn('STAGE_APART = "its parts stand at different stages"', src)
+        self.assertIn("the stage is that its parts stand at different stages, and the timing sentence says where each part stands", src)
 
 
 class TrySeven(unittest.TestCase):

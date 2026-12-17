@@ -1,0 +1,4 @@
+372c372
+< thirty_k_c910.json:ma02	curtailment_year	On a typical day of 2024, when did CAISO's solar curtailment peak, and how many MWh fell in that hour across the year?
+---
+> thirty_k_c910.json:ma02	curtailment_peak_hour	On a typical day of 2024, when did CAISO's solar curtailment peak, and how many MWh fell in that hour across the year?

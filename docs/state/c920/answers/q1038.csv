@@ -1,0 +1,18 @@
+# Chain 920, q1038: How much diesel did the European Union use from January to September 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:10:13Z
+# Careful: In part: Eurostat's gross inland deliveries observed of gas oil and diesel oil (without its biofuel part) in the EU27 (tonnes), January to June, the newest month the EU total holds, of each year from 2016.
+# eurostat_oil_monthly: Retrieved: 20261024T092323Z (UTC) by warehouse/connectors/eurostat_oil_monthly.py; the extract retrieved 2026-10-24T08:51:54Z; Eurostat's last update 23/10/26 23:00:00
+# eurostat_oil_monthly: Source: eurostat:nrg_cb_oilm Eurostat, Supply and transformation of oil and petroleum products - monthly data (nrg_cb_oilm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_oilm/default/table
+# eurostat_oil_monthly: File holds 457009 rows, 2016-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 457009 rows: 0 new, 457009 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4671XR5220B,"GID_OBS, sum",2016-01-01T00:00:00Z,114978000.0,January to June (tonnes),2016
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4671XR5220B,"GID_OBS, sum",2017-01-01T00:00:00Z,118796000.0,January to June (tonnes),2017
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4671XR5220B,"GID_OBS, sum",2018-01-01T00:00:00Z,118111000.0,January to June (tonnes),2018
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4671XR5220B,"GID_OBS, sum",2019-01-01T00:00:00Z,119111364.0,January to June (tonnes),2019
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4671XR5220B,"GID_OBS, sum",2020-01-01T00:00:00Z,108741987.0,January to June (tonnes),2020
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4671XR5220B,"GID_OBS, sum",2021-01-01T00:00:00Z,106463534.0,January to June (tonnes),2021
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4671XR5220B,"GID_OBS, sum",2022-01-01T00:00:00Z,110983068.0,January to June (tonnes),2022
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4671XR5220B,"GID_OBS, sum",2023-01-01T00:00:00Z,107750625.0,January to June (tonnes),2023
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4671XR5220B,"GID_OBS, sum",2024-01-01T00:00:00Z,105223231.0,January to June (tonnes),2024
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4671XR5220B,"GID_OBS, sum",2025-01-01T00:00:00Z,105459578.0,January to June (tonnes),2025
+eurostat_oil_monthly,eurostat_oil:EU27_2020:O4671XR5220B,"GID_OBS, sum",2026-01-01T00:00:00Z,97770144.0,January to June (tonnes),2026

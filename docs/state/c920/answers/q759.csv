@@ -1,0 +1,25 @@
+# Chain 920, q759: How much more electricity does Luxembourg use in December than in June?
+# Built by docs/state/c920/answers/build_an.py, 2026-12-16T17:33:20Z
+# Careful: ILR's monthly withdrawals from the grid, the sum of its three customer classes (industrial over 2 GWh a year, professional, residential), MWh; each year with both months held.
+# ilr_luxembourg_electricity: Retrieved: 20261024T095143Z (UTC) by warehouse/connectors/ilr_luxembourg_electricity.py; the workbook retrieved 2026-10-24T09:35:06Z; last modified 2026-09-01T13:53:32Z
+# ilr_luxembourg_electricity: Source: ilr:donnees-statistiques-electricite ILR, Donnees statistiques du secteur d'electricite (Tableau de bord), data.public.lu, https://data.public.lu/fr/datasets/donnees-statistiques-du-secteur-delectricite-ilr/
+# ilr_luxembourg_electricity: File holds 668 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2017-06-01T00:00:00Z,541663.886974,m06,2017
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2017-12-01T00:00:00Z,511720.73719600006,m12,2017
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2018-06-01T00:00:00Z,546399.794619,m06,2018
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2018-12-01T00:00:00Z,516323.41921,m12,2018
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2019-06-01T00:00:00Z,533536.968783,m06,2019
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2019-12-01T00:00:00Z,489066.274511,m12,2019
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2020-06-01T00:00:00Z,489387.017529,m06,2020
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2020-12-01T00:00:00Z,490793.33651199995,m12,2020
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2021-06-01T00:00:00Z,530686.236857,m06,2021
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2021-12-01T00:00:00Z,514267.58067,m12,2021
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2022-06-01T00:00:00Z,488152.01005499996,m06,2022
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2022-12-01T00:00:00Z,475768.325846,m12,2022
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2023-06-01T00:00:00Z,474217.499992,m06,2023
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2023-12-01T00:00:00Z,475539.68585300003,m12,2023
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2024-06-01T00:00:00Z,475836.28121700004,m06,2024
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2024-12-01T00:00:00Z,502696.64008,m12,2024
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2025-06-01T00:00:00Z,473432.041982,m06,2025
+ilr_luxembourg_electricity,ilr:lu:three_classes,withdrawal,2025-12-01T00:00:00Z,475239.830496,m12,2025

@@ -1,0 +1,61 @@
+# Chain 920, q687: At what price do Texas's batteries offer their power a day ahead in winter, against summer?
+# Built by docs/state/c920/answers/build_ak.py, 2026-12-16T14:23:21Z
+# Careful: The ERW's monthly table of ERCOT storage resources' day-ahead offers (from the 60-day disclosures): the energy offered for sale, MWh, and the part of it offered at or under each price ($ a MWh). Winter: 6 December 2025 to 28 February 2026; summer: June to August 2026. An offer is counted at any price, the market's cap included.
+# ercot_storage_dam_offers_monthly: Retrieved: 20261215T172525Z (UTC) by warehouse/derived/ercot_storage_dam_offers.py, from 21138 rows of ercot_storage_dam_offers_daily
+# ercot_storage_dam_offers_monthly: Source: erw:ercot_storage_dam_offers ERW derived table, ERCOT storage resources' day-ahead offers (docs/methods/ercot_storage_dam_offers.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/ercot_storage_dam_offers.md
+# ercot_storage_dam_offers_monthly: File holds 910 rows, rewritten whole by this run.
+table,entity,variable,ts_utc,value,role,label
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,days_held,2025-12-01T00:00:00Z,26.0,winter_days_held,2025-12
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,days_held,2026-01-01T00:00:00Z,31.0,winter_days_held,2026-01
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,days_held,2026-02-01T00:00:00Z,28.0,winter_days_held,2026-02
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh,2025-12-01T00:00:00Z,5404513.8,winter_energy_offer_mwh,2025-12
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh,2026-01-01T00:00:00Z,6230523.0,winter_energy_offer_mwh,2026-01
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh,2026-02-01T00:00:00Z,5329781.5,winter_energy_offer_mwh,2026-02
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_0,2025-12-01T00:00:00Z,12557.5198,winter_energy_offer_mwh_le_0,2025-12
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_0,2026-01-01T00:00:00Z,16703.4923,winter_energy_offer_mwh_le_0,2026-01
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_0,2026-02-01T00:00:00Z,27055.7889,winter_energy_offer_mwh_le_0,2026-02
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_100,2025-12-01T00:00:00Z,374630.1319,winter_energy_offer_mwh_le_100,2025-12
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_100,2026-01-01T00:00:00Z,387037.7426,winter_energy_offer_mwh_le_100,2026-01
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_100,2026-02-01T00:00:00Z,464268.9465,winter_energy_offer_mwh_le_100,2026-02
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_1000,2025-12-01T00:00:00Z,572841.3142,winter_energy_offer_mwh_le_1000,2025-12
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_1000,2026-01-01T00:00:00Z,640950.4432,winter_energy_offer_mwh_le_1000,2026-01
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_1000,2026-02-01T00:00:00Z,672019.7566,winter_energy_offer_mwh_le_1000,2026-02
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_25,2025-12-01T00:00:00Z,97263.627,winter_energy_offer_mwh_le_25,2025-12
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_25,2026-01-01T00:00:00Z,109363.6765,winter_energy_offer_mwh_le_25,2026-01
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_25,2026-02-01T00:00:00Z,187480.6977,winter_energy_offer_mwh_le_25,2026-02
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_250,2025-12-01T00:00:00Z,442939.8619,winter_energy_offer_mwh_le_250,2025-12
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_250,2026-01-01T00:00:00Z,468497.4831,winter_energy_offer_mwh_le_250,2026-01
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_250,2026-02-01T00:00:00Z,519293.8699,winter_energy_offer_mwh_le_250,2026-02
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_50,2025-12-01T00:00:00Z,216778.0998,winter_energy_offer_mwh_le_50,2025-12
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_50,2026-01-01T00:00:00Z,256792.0436,winter_energy_offer_mwh_le_50,2026-01
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_50,2026-02-01T00:00:00Z,375319.4224,winter_energy_offer_mwh_le_50,2026-02
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_sold_mwh,2025-12-01T00:00:00Z,126494.5,winter_energy_sold_mwh,2025-12
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_sold_mwh,2026-01-01T00:00:00Z,181770.8,winter_energy_sold_mwh,2026-01
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_sold_mwh,2026-02-01T00:00:00Z,191723.9,winter_energy_sold_mwh,2026-02
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,days_held,2026-06-01T00:00:00Z,30.0,summer_days_held,2026-06
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,days_held,2026-07-01T00:00:00Z,31.0,summer_days_held,2026-07
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,days_held,2026-08-01T00:00:00Z,31.0,summer_days_held,2026-08
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh,2026-06-01T00:00:00Z,6470074.4,summer_energy_offer_mwh,2026-06
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh,2026-07-01T00:00:00Z,7321202.5,summer_energy_offer_mwh,2026-07
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh,2026-08-01T00:00:00Z,7755003.1,summer_energy_offer_mwh,2026-08
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_0,2026-06-01T00:00:00Z,15198.508,summer_energy_offer_mwh_le_0,2026-06
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_0,2026-07-01T00:00:00Z,21292.3901,summer_energy_offer_mwh_le_0,2026-07
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_0,2026-08-01T00:00:00Z,28066.1136,summer_energy_offer_mwh_le_0,2026-08
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_100,2026-06-01T00:00:00Z,529358.1921,summer_energy_offer_mwh_le_100,2026-06
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_100,2026-07-01T00:00:00Z,576737.6296,summer_energy_offer_mwh_le_100,2026-07
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_100,2026-08-01T00:00:00Z,665406.8072,summer_energy_offer_mwh_le_100,2026-08
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_1000,2026-06-01T00:00:00Z,788060.1142,summer_energy_offer_mwh_le_1000,2026-06
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_1000,2026-07-01T00:00:00Z,813506.5468,summer_energy_offer_mwh_le_1000,2026-07
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_1000,2026-08-01T00:00:00Z,915140.6605,summer_energy_offer_mwh_le_1000,2026-08
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_25,2026-06-01T00:00:00Z,157927.648,summer_energy_offer_mwh_le_25,2026-06
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_25,2026-07-01T00:00:00Z,163036.2338,summer_energy_offer_mwh_le_25,2026-07
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_25,2026-08-01T00:00:00Z,176756.6871,summer_energy_offer_mwh_le_25,2026-08
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_250,2026-06-01T00:00:00Z,603582.0766,summer_energy_offer_mwh_le_250,2026-06
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_250,2026-07-01T00:00:00Z,660478.4725,summer_energy_offer_mwh_le_250,2026-07
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_250,2026-08-01T00:00:00Z,814394.2721,summer_energy_offer_mwh_le_250,2026-08
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_50,2026-06-01T00:00:00Z,354853.9534,summer_energy_offer_mwh_le_50,2026-06
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_50,2026-07-01T00:00:00Z,388297.9335,summer_energy_offer_mwh_le_50,2026-07
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_offer_mwh_le_50,2026-08-01T00:00:00Z,435542.2501,summer_energy_offer_mwh_le_50,2026-08
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_sold_mwh,2026-06-01T00:00:00Z,228516.7,summer_energy_sold_mwh,2026-06
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_sold_mwh,2026-07-01T00:00:00Z,280537.3,summer_energy_sold_mwh,2026-07
+ercot_storage_dam_offers_monthly,ercot:esr_fleet,energy_sold_mwh,2026-08-01T00:00:00Z,339951.7,summer_energy_sold_mwh,2026-08

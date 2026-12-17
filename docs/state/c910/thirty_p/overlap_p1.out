@@ -1,0 +1,56 @@
+30 new questions against 1930 earlier
+ra03 0.59 thirty_g_c910.json:ib03
+   new: At ERCOT's Houston hub, what was the average gap between the day's highest and lowest day-ahead hour in August 2025, against February 2025?
+   old: What was the spread between the highest and the lowest day-ahead hour at ERCOT's West hub on an average day in 2025?
+ra04 0.55 thirty_o_c910.json:qa04
+   new: In which month of 2025 was ERCOT's grid CO2 rate highest on average, in kg per MWh, and what did the North hub's day-ahead price average that month?
+   old: Across 2025, at which hour of the day was the West hub's day-ahead price lowest on average, and what was ERCOT's grid CO2 rate in tons per MWh in that hour?
+rb03 0.67 sixty_c840.json:c01
+   new: By how many cents per kWh did the average residential electricity price in Texas move between 2022 and 2025?
+   old: What was the average residential retail electricity price in Texas in 2025, in cents per kWh?
+rb04 0.67 thirty_k_c910.json:mc01
+   new: For a 40 MW load drawing the same power every hour at CAISO's NP15 hub in 2025, what was the day-ahead energy bill, and its CO2 in tons at the grid's average rate?
+   old: A 250 MW load drawing the same power every hour in SPP during 2025: what was its day-ahead energy bill, and its CO2 in tons at the average rate?
+rc01 0.54 thirty_m_c910.json:oc02
+   new: How many MW of natural gas combined-cycle capacity began operating in the US in 2025, and in which states?
+   old: How many GW of natural gas-fired capacity began operating in the US in 2025?
+rc03 0.62 thirty_n_c910.json:pd04
+   new: By what percent did US data center construction spending rise from December 2024 to December 2025, at its seasonally adjusted annual rate?
+   old: In which month of 2025 did US data center construction spending peak, at its seasonally adjusted annual rate?
+rc04 0.58 thirty_l_c910.json:ne04
+   new: Over the third quarter of 2025, how did Brent's average price compare with WTI's, in dollars per barrel?
+   old: On average over 2025, how much higher was Brent than WTI, in dollars per barrel?
+rd01 0.73 thirty_g_c910.json:ia07
+   new: How many MWh of wind did the Southwest Power Pool curtail in the first half of 2025, against the first half of 2024?
+   old: How much wind did the Southwest Power Pool curtail in 2024, against 2025?
+rd02 0.50 thirty_b_c910.json:d06
+   new: In which month of 2025 did CAISO curtail the largest share of its solar output, and what was that share?
+   old: How many MWh of solar did CAISO curtail in each month of 2025?
+rd03 0.83 thirty_n_c910.json:pd03
+   new: How many MW of battery storage requests were still active in CAISO's interconnection queue at the end of 2025?
+   old: How many battery storage requests were still active in SPP's interconnection queue at the end of 2025, and how many MW?
+rd04 0.77 thirty_l_c910.json:nf05
+   new: Which ERCOT load zone had the lowest average day-ahead price over 2025, and by how much did it trail the highest?
+   old: Which ERCOT load zone had the highest average day-ahead price in 2025?
+re01 0.69 thirty_k_c910.json:ma08
+   new: In 2025, in how many hours did the day-ahead price at ERCOT's North hub fall below zero?
+   old: In how many hours of 2025 did the day-ahead price at ERCOT's West hub go below zero?
+re02 0.53 thirty_j_c910.json:la08
+   new: What did NP15's real-time price average in July 2025, against its day-ahead average that month?
+   old: What was the average real-time price at ERCOT's West hub in 2025, set against its day-ahead average?
+re03 0.72 thirty_l_c910.json:nb04
+   new: Over June to August 2025, what implied heat rate did ERCOT's Houston hub day-ahead price and Henry Hub gas give on average?
+   old: What implied heat rate did ERCOT's North hub day-ahead price and Henry Hub gas give over 2025?
+re04 0.86 twenty_c840e.json:g08
+   new: On which day of 2025 was the Henry Hub spot price lowest, and at what price?
+   old: What was the lowest Henry Hub spot price in 2025?
+rf01 0.62 thirty_n_c910.json:pf01
+   new: A 120 MW load in CAISO drawing only from 10 a.m. to 3 p.m. Pacific through 2025: what did its day-ahead energy cost at NP15, and its tons of CO2 at the grid's average rate?
+   old: A 100 MW data center in CAISO drawing power only from 9 a.m. to 5 p.m. Pacific through 2025: what did its day-ahead energy cost, and its tons of CO2 at the grid's average rate?
+rf02 0.50 thirty_o_c910.json:qb03
+   new: Which five states had the highest average commercial electricity price in 2025, in cents per kWh?
+   old: How did the average commercial electricity price in California change from 2023 to 2025, in cents per kWh?
+rf03 0.54 thirty_c_c910.json:z07
+   new: How many MW of large load had ERCOT approved to energize in its earliest report held, against its latest?
+   old: How many MW of large loads has ERCOT approved to energize in its latest report?
+flagged at 0.5: 18

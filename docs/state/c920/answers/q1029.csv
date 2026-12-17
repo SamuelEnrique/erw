@@ -1,0 +1,12 @@
+# Chain 920, q1029: In EIA's list of emission controls of October 2026, how many coal-burning units have equipment to capture mercury?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:10:13Z
+# Careful: In part: EIA-860 (2025): the operating boilers whose first fuel is coal that list mercury control equipment or an existing mercury strategy; the mercury equipment in service beside.
+# eia860_boilers: Retrieved: 20261023T062130Z (UTC) by warehouse/connectors/eia860_environment.py (the zip retrieved 2026-10-23T03:33:49Z)
+# eia860_boilers: Source: eia:eia860:boilers U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, environmental schedules, https://www.eia.gov/electricity/data/eia860/
+# eia860_boilers: File holds 4384 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# eia860_emission_controls: Retrieved: 20261023T062130Z (UTC) by warehouse/connectors/eia860_environment.py (the zip retrieved 2026-10-23T03:33:49Z)
+# eia860_emission_controls: Source: eia:eia860:emission_controls U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, environmental schedules, https://www.eia.gov/electricity/data/eia860/
+# eia860_emission_controls: File holds 5375 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia860_boilers,eia860:boilers:coal,"operating, with mercury control",2025-01-01T00:00:00Z,394.0,boilers,coal
+eia860_boilers,eia860:boilers:coal,"operating, without",2025-01-01T00:00:00Z,14.0,boilers,coal

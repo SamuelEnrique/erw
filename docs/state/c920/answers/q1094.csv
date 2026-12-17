@@ -1,0 +1,26 @@
+# Chain 920, q1094: How much of the electricity Luxembourg used from January to June 2026 came from abroad, against the same months of each year held?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
+# Careful: Answered in part: ILR's imports are held by year only, to 2025; the months hold the electricity drawn from the grid by residential, professional and industrial customers (kWh as MWh). Imports as a share of a year's withdrawals are given by year; January to June withdrawals by year.
+# ilr_luxembourg_electricity: Retrieved: 20261024T095143Z (UTC) by warehouse/connectors/ilr_luxembourg_electricity.py; the workbook retrieved 2026-10-24T09:35:06Z; last modified 2026-09-01T13:53:32Z
+# ilr_luxembourg_electricity: Source: ilr:donnees-statistiques-electricite ILR, Donnees statistiques du secteur d'electricite (Tableau de bord), data.public.lu, https://data.public.lu/fr/datasets/donnees-statistiques-du-secteur-delectricite-ilr/
+# ilr_luxembourg_electricity: File holds 668 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ilr_luxembourg_electricity,ilr:lu:(neighbours),"import, sum",2017-01-01T00:00:00Z,5722204.8100000005,imports (MWh),2017
+ilr_luxembourg_electricity,ilr:lu:(neighbours),"import, sum",2018-01-01T00:00:00Z,5824986.84,imports (MWh),2018
+ilr_luxembourg_electricity,ilr:lu:(neighbours),"import, sum",2019-01-01T00:00:00Z,5607011.124,imports (MWh),2019
+ilr_luxembourg_electricity,ilr:lu:(neighbours),"import, sum",2020-01-01T00:00:00Z,5129317.137,imports (MWh),2020
+ilr_luxembourg_electricity,ilr:lu:(neighbours),"import, sum",2021-01-01T00:00:00Z,5397740.024,imports (MWh),2021
+ilr_luxembourg_electricity,ilr:lu:(neighbours),"import, sum",2022-01-01T00:00:00Z,5249204.302,imports (MWh),2022
+ilr_luxembourg_electricity,ilr:lu:(neighbours),"import, sum",2023-01-01T00:00:00Z,4864315.08,imports (MWh),2023
+ilr_luxembourg_electricity,ilr:lu:(neighbours),"import, sum",2024-01-01T00:00:00Z,4915405.848999999,imports (MWh),2024
+ilr_luxembourg_electricity,ilr:lu:(neighbours),"import, sum",2025-01-01T00:00:00Z,4775736.379,imports (MWh),2025
+ilr_luxembourg_electricity,ilr:lu:(three classes),"withdrawal, sum",2017-01-01T00:00:00Z,3278074.5499839997,January to June (MWh),2017
+ilr_luxembourg_electricity,ilr:lu:(three classes),"withdrawal, sum",2018-01-01T00:00:00Z,3307344.806268,January to June (MWh),2018
+ilr_luxembourg_electricity,ilr:lu:(three classes),"withdrawal, sum",2019-01-01T00:00:00Z,3294035.577649,January to June (MWh),2019
+ilr_luxembourg_electricity,ilr:lu:(three classes),"withdrawal, sum",2020-01-01T00:00:00Z,2998546.877032,January to June (MWh),2020
+ilr_luxembourg_electricity,ilr:lu:(three classes),"withdrawal, sum",2021-01-01T00:00:00Z,3188500.463055,January to June (MWh),2021
+ilr_luxembourg_electricity,ilr:lu:(three classes),"withdrawal, sum",2022-01-01T00:00:00Z,3221490.9360349993,January to June (MWh),2022
+ilr_luxembourg_electricity,ilr:lu:(three classes),"withdrawal, sum",2023-01-01T00:00:00Z,2993217.4953799997,January to June (MWh),2023
+ilr_luxembourg_electricity,ilr:lu:(three classes),"withdrawal, sum",2024-01-01T00:00:00Z,3026299.9505300005,January to June (MWh),2024
+ilr_luxembourg_electricity,ilr:lu:(three classes),"withdrawal, sum",2025-01-01T00:00:00Z,3078470.7352010002,January to June (MWh),2025
+ilr_luxembourg_electricity,ilr:lu:(three classes),"withdrawal, sum",2026-01-01T00:00:00Z,2989030.8974129995,January to June (MWh),2026

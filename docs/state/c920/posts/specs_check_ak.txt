@@ -1,0 +1,37 @@
+ok   canwin: winters held whole, 2008-09 to 2025-26, three months each way: said (2009, 2026, 18, {3}), figure (2009, 2026, 18, {3})
+ok   canwin: 2009 net as route 1: said 5707541.0, figure 5707541.0
+ok   canwin: 2010 net as route 1: said 10743028.0, figure 10743028.0
+ok   canwin: 2011 net as route 1: said 7563915.0, figure 7563915.0
+ok   canwin: 2012 net as route 1: said 9091764.0, figure 9091764.0
+ok   canwin: 2013 net as route 1: said 10764141.0, figure 10764141.0
+ok   canwin: 2014 net as route 1: said 9888222.0, figure 9888222.0
+ok   canwin: 2015 net as route 1: said 12844753.0, figure 12844753.0
+ok   canwin: 2016 net as route 1: said 14572028.0, figure 14572028.0
+ok   canwin: 2017 net as route 1: said 16471949.0, figure 16471949.0
+ok   canwin: 2018 net as route 1: said 11877058.0, figure 11877058.0
+ok   canwin: 2019 net as route 1: said 11455452.0, figure 11455452.0
+ok   canwin: 2020 net as route 1: said 12558900.0, figure 12558900.0
+ok   canwin: 2021 net as route 1: said 13129404.0, figure 13129404.0
+ok   canwin: 2022 net as route 1: said 9748982.0, figure 9748982.0
+ok   canwin: 2023 net as route 1: said 11591419.0, figure 11591419.0
+ok   canwin: 2024 net as route 1: said 2273543.0, figure 2273543.0
+ok   canwin: 2025 net as route 1: said 6462677.0, figure 6462677.0
+ok   canwin: 2026 net as route 1: said 1411824.0, figure 1411824.0
+ok   canwin: said: 9.1 delivered, 7.7 bought back, 1.4 net in 2025-26; the least of 18; 2023-24 next least at 2.3; 2024-25 6.5; the average winter of 2016 to 2025 about 10.5 (three times the mean winter month, 30 months); 2016-17 the most, 16.5: said (9.1, 7.7, 1.4, 2026, 18, 2024, 2.3, 6.5, 10.5, 30, 2017, 16.5), figure (9.1, 7.7, 1.4, 2026, 18, 2024, 2.3, 6.5, 10.5, 30, 2017, 16.5)
+note canwin: net TWh {'2008-09': 5.71, '2009-10': 10.74, '2010-11': 7.56, '2011-12': 9.09, '2012-13': 10.76, '2013-14': 9.89, '2014-15': 12.84, '2015-16': 14.57, '2016-17': 16.47, '2017-18': 11.88, '2018-19': 11.46, '2019-20': 12.56, '2020-21': 13.13, '2021-22': 9.75, '2022-23': 11.59, '2023-24': 2.27, '2024-25': 6.46, '2025-26': 1.41}
+ok   canwin_run: yMax above every winter's deliveries: said True, figure True
+ok   batjan: the months of 2026 held, January to October: said ('2026-01', '2026-10', 10), figure ('2026-01', '2026-10', 10)
+ok   batjan: January to October as route 1: said 41330.2082, figure 41330.2082
+ok   batjan: said: $11,330 in January, the top month; 27% of $41,330; $7,001 from reserves: said (11330, '2026-01', 27, 41330, 7001), figure (11330, '2026-01', 27, 41330, 7001)
+ok   batrev: years held whole, 2018 to 2026, ten months each: said (2018, 2026, {10}), figure (2018, 2026, {10})
+ok   batrev: 2018 as route 1: said 180917.8975, figure 180917.8975
+ok   batrev: 2019 as route 1: said 292018.9326, figure 292018.9326
+ok   batrev: 2020 as route 1: said 133577.2988, figure 133577.2988
+ok   batrev: 2021 as route 1: said 3344423.5531, figure 3344423.5531
+ok   batrev: 2022 as route 1: said 255778.2866, figure 255778.2866
+ok   batrev: 2023 as route 1: said 403871.01639999996, figure 403871.0164
+ok   batrev: 2024 as route 1: said 98015.17109999999, figure 98015.17109999999
+ok   batrev: 2025 as route 1: said 46886.60979999999, figure 46886.6098
+ok   batrev: 2026 as route 1: said 41330.2082, figure 41330.2082
+ok   batrev: said: 2026 the least of nine years; 2025 $46,887; 2024 $98,015; 2023 $403,871 (2026 90% below); 2022 $255,778; 2018 to 2020 $133,577 to $292,019; 2021 $3.3 million: said (2026, 9, 46887, 98015, 403871, 90, 255778, 133577, 292019, 3.3), figure (2026, 9, 46887, 98015, 403871, 90, 255778, 133577, 292019, 3.3)
+note batrev: {2018: 180918, 2019: 292019, 2020: 133577, 2021: 3344424, 2022: 255778, 2023: 403871, 2024: 98015, 2025: 46887, 2026: 41330}

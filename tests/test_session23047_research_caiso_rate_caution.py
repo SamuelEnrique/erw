@@ -140,7 +140,21 @@ class EveryAnswerThatReadsTheRate(unittest.TestCase):
             if "cc.caution(" in text:
                 calls.add(name)
         self.assertEqual(calls, {"q_battery_dollars_tons.py", "q_curtailment_hours_price_co2.py", "q_flat_load_dollars_tons.py", "q_grid_co2_rate.py"})
-        self.assertEqual(reads - calls, set(), "an answer reads the average CO2 rate and does not say the caution on CAISO's")
+        # session 23143: the ERCOT hub answer reads ERCOT's rate alone (CAISO's caution is of CAISO's hours), and reads no other grid's
+        ercot_only = {"q_ercot_hub_price.py"}
+        with open(os.path.join(RESEARCH, "q_ercot_hub_price.py"), encoding="utf-8") as f:
+            hub = f.read()
+        self.assertGreater(hub.count('_rate_rows_143("ERCOT"'), 0)
+        self.assertEqual(hub.count("_rate_rows_143("), hub.count('_rate_rows_143("ERCOT"'))      # every read of the rate is ERCOT's
+        # session 23162: the ERCOT hour-of-day answer takes the rate only through the ERCOT hub answer's compute (it names CI_TABLE for its
+        # table line and intensity_demand in its reasoning), and reads no rate of its own
+        ercot_only |= {"q_ercot_hub_hour.py"}
+        with open(os.path.join(RESEARCH, "q_ercot_hub_hour.py"), encoding="utf-8") as f:
+            hour = f.read()
+        self.assertNotIn("_rate_rows", hour)
+        self.assertNotIn("_rates(", hour)
+        self.assertIn("hp.compute(", hour)
+        self.assertEqual(reads - calls - ercot_only, set(), "an answer reads the average CO2 rate and does not say the caution on CAISO's")
 
 
 if __name__ == "__main__":

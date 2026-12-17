@@ -1,0 +1,5 @@
+[{"key": "pb01", "question": "Over 2025, what was the average gap between the 10-year and the 2-year Treasury yield, in basis points?"},
+ {"key": "span", "question": "What was the spread of the 30-year Treasury yield over the 10-year from July to September 2025?"},
+ {"key": "inv", "question": "How many days of 2023 was the 2-year Treasury yield above the 10-year, and what was the average spread?"},
+ {"key": "nogap", "question": "What were the 2-year and 10-year Treasury yields in 2025?"},
+ {"key": "one", "question": "How far did the ten-year Treasury yield move over 2025?"}]

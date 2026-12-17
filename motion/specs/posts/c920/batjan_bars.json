@@ -1,0 +1,171 @@
+{
+ "id": "batjan_bars",
+ "kind": "bars",
+ "title": "What a 2-hour battery in Texas would have earned each month of 2026, January to October",
+ "titleLines": 3,
+ "source": "Source: the ERW's battery revenue model (battery_stack_monthly), from ERCOT's day-ahead prices. A 2-hour battery at ERCOT's hub average on the day-ahead schedule, $ a MW of power; not what any battery earned.",
+ "rows": [
+  {
+   "label": "Jan",
+   "value": 11329.8106,
+   "display": "$11,330",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Jan 2026"
+  },
+  {
+   "label": "Feb",
+   "value": 2199.2104,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "Feb 2026"
+  },
+  {
+   "label": "Mar",
+   "value": 2800.1354,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "Mar 2026"
+  },
+  {
+   "label": "Apr",
+   "value": 5118.0426,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "Apr 2026"
+  },
+  {
+   "label": "May",
+   "value": 3529.6884,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "May 2026"
+  },
+  {
+   "label": "Jun",
+   "value": 2286.7254,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "Jun 2026"
+  },
+  {
+   "label": "Jul",
+   "value": 2874.3123,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "Jul 2026"
+  },
+  {
+   "label": "Aug",
+   "value": 3573.4009,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "Aug 2026"
+  },
+  {
+   "label": "Sep",
+   "value": 3858.1099,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "Sep 2026"
+  },
+  {
+   "label": "Oct",
+   "value": 3760.7723,
+   "display": "$3,761",
+   "tone": "ink",
+   "tick": true,
+   "name": "Oct 2026"
+  }
+ ],
+ "yMax": 12500,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 4000,
+   "label": "4,000"
+  },
+  {
+   "v": 8000,
+   "label": "8,000"
+  },
+  {
+   "v": 12000,
+   "label": "$12,000"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "a MW of power,\nday-ahead schedule:"
+ },
+ "holdRow": 0,
+ "notes": [
+  {
+   "i": 0,
+   "dx": 70,
+   "dy": 40,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "January: 27% of",
+    "January to October"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.15,
+   "notes": [
+    {
+     "i": 6,
+     "dx": 0,
+     "dy": -170,
+     "tone": "cardinal",
+     "series": 0,
+     "text": [
+      "January: 27% of",
+      "January to October,",
+      "$7,001 of it from reserves"
+     ]
+    }
+   ]
+  }
+ },
+ "facts": {
+  "question": "q688",
+  "usd_per_mw": {
+   "2026-01": 11329.8106,
+   "2026-02": 2199.2104,
+   "2026-03": 2800.1354,
+   "2026-04": 5118.0426,
+   "2026-05": 3529.6884,
+   "2026-06": 2286.7254,
+   "2026-07": 2874.3123,
+   "2026-08": 3573.4009,
+   "2026-09": 3858.1099,
+   "2026-10": 3760.7723
+  }
+ }
+}

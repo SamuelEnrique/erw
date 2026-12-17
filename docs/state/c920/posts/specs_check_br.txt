@@ -1,0 +1,179 @@
+ok   china: CHN 2014 as route 1: said 5786.071, figure 5786.071
+ok   china: CHN 2015 as route 1: said 5820.7698, figure 5820.7698
+ok   china: CHN 2016 as route 1: said 6144.9459, figure 6144.9459
+ok   china: CHN 2017 as route 1: said 6655.5744, figure 6655.5744
+ok   china: CHN 2018 as route 1: said 7084.76733, figure 7084.76733
+ok   china: CHN 2019 as route 1: said 7446.49283, figure 7446.49283
+ok   china: CHN 2020 as route 1: said 7725.8825366, figure 7725.8825366
+ok   china: CHN 2021 as route 1: said 8320.76251, figure 8320.76251
+ok   china: CHN 2022 as route 1: said 8665.2106924, figure 8665.2106924
+ok   china: CHN 2023 as route 1: said 9483.2013949, figure 9483.2013949
+ok   china: CHN 2024 as route 1: said 10161.504461, figure 10161.504461
+ok   china: USA 2014 as route 1: said 4104.79680132, figure 4104.79680132
+ok   china: USA 2015 as route 1: said 4092.8530401900002, figure 4092.8530401900002
+ok   china: USA 2016 as route 1: said 4096.38617162, figure 4096.38617162
+ok   china: USA 2017 as route 1: said 4059.43317776, figure 4059.43317776
+ok   china: USA 2018 as route 1: said 4210.52697786, figure 4210.52697786
+ok   china: USA 2019 as route 1: said 4165.53132717, figure 4165.53132717
+ok   china: USA 2020 as route 1: said 4051.28922584, figure 4051.28922584
+ok   china: USA 2021 as route 1: said 4158.8635920100005, figure 4158.8635920100005
+ok   china: USA 2022 as route 1: said 4291.94981131, figure 4291.94981131
+ok   china: USA 2023 as route 1: said 4256.67683208, figure 4256.67683208
+ok   china: USA 2024 as route 1: said 4392.55234623, figure 4392.55234623
+ok   china: the six that added most as route 1: said 'CHN IND USA IDN VNM BRA', figure 'CHN IND USA IDN VNM BRA'
+ok   china: CHN added as route 1: said 4375.4334610000005, figure 4375.433461
+ok   china: IND added as route 1: said 724.377552148, figure 724.377552148
+ok   china: USA added as route 1: said 287.75554491, figure 287.75554490999934
+ok   china: IDN added as route 1: said 179.65658000000002, figure 179.65658
+ok   china: VNM added as route 1: said 178.09969859600002, figure 178.09969859600002
+ok   china: BRA added as route 1: said 141.73347, figure 141.73347
+ok   china: said: China 5,786 (2014) to 10,162 (2024), +4,375; the US 4,105 to 4,393, +288, +7%; India +724; 99 countries at 10 TWh in 2014, 14 grew by half: said (5786.0, 10162.0, 4375.0, 4105.0, 4393.0, 288.0, 7.0, 724.0, 99, 14), figure (5786.0, 10162.0, 4375.0, 4105.0, 4393.0, 288.0, 7.0, 724.0, 99, 14)
+ok   homes_business: businesses 2001 as route 1: said 1083.068516, figure 1083.068516
+ok   homes_business: homes 2001 as route 1: said 1201.60659299, figure 1201.60659299
+ok   homes_business: businesses 2002 as route 1: said 1104.49660701, figure 1104.49660701
+ok   homes_business: homes 2002 as route 1: said 1265.179869, figure 1265.179869
+ok   homes_business: businesses 2003 as route 1: said 1198.72760101, figure 1198.72760101
+ok   homes_business: homes 2003 as route 1: said 1275.82391, figure 1275.82391
+ok   homes_business: businesses 2004 as route 1: said 1230.424731, figure 1230.424731
+ok   homes_business: homes 2004 as route 1: said 1291.981578, figure 1291.981578
+ok   homes_business: businesses 2005 as route 1: said 1275.07902, figure 1275.07902
+ok   homes_business: homes 2005 as route 1: said 1359.22710701, figure 1359.22710701
+ok   homes_business: businesses 2006 as route 1: said 1299.74369501, figure 1299.74369501
+ok   homes_business: homes 2006 as route 1: said 1351.520036, figure 1351.520036
+ok   homes_business: businesses 2007 as route 1: said 1336.31519601, figure 1336.31519601
+ok   homes_business: homes 2007 as route 1: said 1392.24099601, figure 1392.24099601
+ok   homes_business: businesses 2008 as route 1: said 1336.1334850599999, figure 1336.1334850599999
+ok   homes_business: homes 2008 as route 1: said 1380.66174495, figure 1380.66174495
+ok   homes_business: businesses 2009 as route 1: said 1306.85252392, figure 1306.85252392
+ok   homes_business: homes 2009 as route 1: said 1364.75815298, figure 1364.75815298
+ok   homes_business: businesses 2010 as route 1: said 1330.1993639500001, figure 1330.1993639500001
+ok   homes_business: homes 2010 as route 1: said 1445.7084029300001, figure 1445.7084029300001
+ok   homes_business: businesses 2011 as route 1: said 1328.05743904, figure 1328.05743904
+ok   homes_business: homes 2011 as route 1: said 1422.801093, figure 1422.801093
+ok   homes_business: businesses 2012 as route 1: said 1327.10119566, figure 1327.10119566
+ok   homes_business: homes 2012 as route 1: said 1374.51470797, figure 1374.51470797
+ok   homes_business: businesses 2013 as route 1: said 1337.0787771199998, figure 1337.0787771199998
+ok   homes_business: homes 2013 as route 1: said 1394.81212893, figure 1394.81212893
+ok   homes_business: businesses 2014 as route 1: said 1352.15826309, figure 1352.15826309
+ok   homes_business: homes 2014 as route 1: said 1407.208311, figure 1407.208311
+ok   homes_business: businesses 2015 as route 1: said 1360.7515266500002, figure 1360.7515266500002
+ok   homes_business: homes 2015 as route 1: said 1404.09649874, figure 1404.09649874
+ok   homes_business: businesses 2016 as route 1: said 1367.19138589, figure 1367.19138589
+ok   homes_business: homes 2016 as route 1: said 1411.058153, figure 1411.058153
+ok   homes_business: businesses 2017 as route 1: said 1352.8876939000002, figure 1352.8876939000002
+ok   homes_business: homes 2017 as route 1: said 1378.6477421, figure 1378.6477421
+ok   homes_business: businesses 2018 as route 1: said 1381.75484497, figure 1381.75484497
+ok   homes_business: homes 2018 as route 1: said 1469.09305895, figure 1469.09305895
+ok   homes_business: businesses 2019 as route 1: said 1360.87655505, figure 1360.87655505
+ok   homes_business: homes 2019 as route 1: said 1440.288909, figure 1440.288909
+ok   homes_business: businesses 2020 as route 1: said 1287.43958313, figure 1287.43958313
+ok   homes_business: homes 2020 as route 1: said 1464.6050457899998, figure 1464.6050457899998
+ok   homes_business: businesses 2021 as route 1: said 1328.43949816, figure 1328.43949816
+ok   homes_business: homes 2021 as route 1: said 1470.48688206, figure 1470.48688206
+ok   homes_business: businesses 2022 as route 1: said 1390.87281288, figure 1390.87281288
+ok   homes_business: homes 2022 as route 1: said 1509.23316235, figure 1509.23316235
+ok   homes_business: businesses 2023 as route 1: said 1408.1087551399999, figure 1408.1087551399999
+ok   homes_business: homes 2023 as route 1: said 1450.0251839100001, figure 1450.0251839100001
+ok   homes_business: businesses 2024 as route 1: said 1450.9412160900001, figure 1450.9412160900001
+ok   homes_business: homes 2024 as route 1: said 1482.87358588, figure 1482.87358588
+ok   homes_business: businesses 2025 as route 1: said 1503.3099908499998, figure 1503.3099908499998
+ok   homes_business: homes 2025 as route 1: said 1519.1509690999999, figure 1519.1509690999999
+ok   homes_business: the smallest gap as route 1: said '2025', figure '2025'
+ok   homes_business: said: the gap 119 (2001) ... 79 (2019), 177 (2020), 142, 118, 42, 32, 16 (2025), the smallest; before 2020 the smallest 26 (2017); 2025 homes 1,519, businesses 1,503: said ([119.0, 161.0, 77.0, 62.0, 84.0, 52.0, 56.0, 45.0, 58.0, 116.0, 95.0, 47.0, 58.0, 55.0, 43.0, 44.0, 26.0, 87.0, 79.0, 177.0, 142.0, 118.0, 42.0, 32.0, 16.0], '2025', '2017', 26.0, 1519.0, 1503.0), figure ([119.0, 161.0, 77.0, 62.0, 84.0, 52.0, 56.0, 45.0, 58.0, 116.0, 95.0, 47.0, 58.0, 55.0, 43.0, 44.0, 26.0, 87.0, 79.0, 177.0, 142.0, 118.0, 42.0, 32.0, 16.0], '2025', '2017', 26.0, 1519.0, 1503.0)
+ok   busiest: ERCO 2026 against its busiest of 2019 to 2025 as route 1: said 5.152036275240923, figure 5.152036275240923
+ok   busiest: ERCO days as route 1: said ('2026-08-24', '2024-01-15'), figure ('2026-08-24', '2024-01-15')
+ok   busiest: PJM 2026 against its busiest of 2019 to 2025 as route 1: said 2.3201583459253605, figure 2.3201583459253605
+ok   busiest: PJM days as route 1: said ('2026-07-02', '2025-06-24'), figure ('2026-07-02', '2025-06-24')
+ok   busiest: MISO 2026 against its busiest of 2019 to 2025 as route 1: said 2.196027952359092, figure 2.196027952359092
+ok   busiest: MISO days as route 1: said ('2026-06-30', '2023-08-24'), figure ('2026-06-30', '2023-08-24')
+ok   busiest: CISO 2026 against its busiest of 2019 to 2025 as route 1: said 0.8049408217316367, figure 0.8049408217316367
+ok   busiest: CISO days as route 1: said ('2026-09-10', '2022-09-07'), figure ('2026-09-10', '2022-09-07')
+ok   busiest: SWPP 2026 against its busiest of 2019 to 2025 as route 1: said 0.7424799395124193, figure 0.7424799395124193
+ok   busiest: SWPP days as route 1: said ('2026-07-27', '2025-07-11'), figure ('2026-07-27', '2025-07-11')
+ok   busiest: NYIS 2026 against its busiest of 2019 to 2025 as route 1: said -1.548215795864183, figure -1.548215795864183
+ok   busiest: NYIS days as route 1: said ('2026-07-02', '2025-06-24'), figure ('2026-07-02', '2025-06-24')
+ok   busiest: ISNE 2026 against its busiest of 2019 to 2025 as route 1: said -2.4912553516849956, figure -2.4912553516849956
+ok   busiest: ISNE days as route 1: said ('2026-07-02', '2021-06-29'), figure ('2026-07-02', '2021-06-29')
+ok   busiest: the lower 48 2019 as route 1: said 14183758.0, figure 14183758.0
+ok   busiest: the lower 48 2020 as route 1: said 13690970.0, figure 13690970.0
+ok   busiest: the lower 48 2021 as route 1: said 14192700.0, figure 14192700.0
+ok   busiest: the lower 48 2022 as route 1: said 14798640.0, figure 14798640.0
+ok   busiest: the lower 48 2023 as route 1: said 14768579.0, figure 14768579.0
+ok   busiest: the lower 48 2024 as route 1: said 14842467.0, figure 14842467.0
+ok   busiest: the lower 48 2025 as route 1: said 15349589.0, figure 15349589.0
+ok   busiest: the lower 48 2026 as route 1: said 15289292.0, figure 15289292.0
+ok   busiest: the 20 records are the operators with rows of both kinds: said ['AZPS', 'CISO', 'CPLE', 'EPE', 'ERCO', 'FPC', 'FPL', 'GVL', 'HST', 'LDWP', 'MISO', 'NEVP', 'PACE', 'PJM', 'PNM', 'PSCO', 'SC', 'SRP', 'SWPP', 'TAL'], figure ['AZPS', 'CISO', 'CPLE', 'EPE', 'ERCO', 'FPC', 'FPL', 'GVL', 'HST', 'LDWP', 'MISO', 'NEVP', 'PACE', 'PJM', 'PNM', 'PSCO', 'SC', 'SRP', 'SWPP', 'TAL']
+ok   busiest: the 15 by 1% or more as route 1: said 'AZPS CPLE EPE ERCO FPC FPL HST MISO NEVP PACE PJM PNM PSCO SC SRP', figure 'AZPS CPLE EPE ERCO FPC FPL HST MISO NEVP PACE PJM PNM PSCO SC SRP'
+ok   busiest: said: 15 of 53 by 1% or more; ERCOT +5.2, PJM +2.3, MISO +2.2, SPP +0.7, CAISO +0.8, NYISO -1.5, ISO-NE -2.5; the lower 48 2 July 2026 15.29 million MWh, 0.4% short of 29 July 2025 (15.35): said (15, 53, [5.2, 2.3, 2.2, 0.7, 0.8, -1.5, -2.5], '2026-07-02', 15.29, 0.4, '2025-07-29', 15.35), figure (15, 53, [5.2, 2.3, 2.2, 0.7, 0.8, -1.5, -2.5], '2026-07-02', 15.29, 0.4, '2025-07-29', 15.35)
+ok   factories: states at 10 cents 2019 as route 1: said 9, figure 9
+ok   factories: US cents 2019 as route 1: said 6.86454189270146, figure 6.86454189270146
+ok   factories: states at 10 cents 2020 as route 1: said 9, figure 9
+ok   factories: US cents 2020 as route 1: said 6.710321227950869, figure 6.710321227950869
+ok   factories: states at 10 cents 2021 as route 1: said 8, figure 8
+ok   factories: US cents 2021 as route 1: said 7.141089390342666, figure 7.141089390342666
+ok   factories: states at 10 cents 2022 as route 1: said 10, figure 10
+ok   factories: US cents 2022 as route 1: said 8.304223645652566, figure 8.304223645652566
+ok   factories: states at 10 cents 2023 as route 1: said 12, figure 12
+ok   factories: US cents 2023 as route 1: said 8.119850819542906, figure 8.119850819542906
+ok   factories: states at 10 cents 2024 as route 1: said 10, figure 10
+ok   factories: US cents 2024 as route 1: said 8.177901273058897, figure 8.177901273058897
+ok   factories: states at 10 cents 2025 as route 1: said 12, figure 12
+ok   factories: US cents 2025 as route 1: said 8.543322204628376, figure 8.543322204628376
+ok   factories: states at 10 cents 2026 as route 1: said 18, figure 18
+ok   factories: US cents 2026 as route 1: said 9.143044129399703, figure 9.143044129399703
+ok   factories: AK cents added as route 1: said 6.581274143299254, figure 6.581274143299251
+ok   factories: AL cents added as route 1: said 1.935890936658538, figure 1.935890936658538
+ok   factories: AR cents added as route 1: said 0.842816722910726, figure 0.842816722910726
+ok   factories: AZ cents added as route 1: said 1.5484909111430367, figure 1.5484909111430363
+ok   factories: CA cents added as route 1: said 8.21992431741993, figure 8.21992431741993
+ok   factories: CO cents added as route 1: said 2.171863776698408, figure 2.171863776698409
+ok   factories: CT cents added as route 1: said 4.337305625271455, figure 4.337305625271455
+ok   factories: DC cents added as route 1: said 11.197519531048538, figure 11.197519531048536
+ok   factories: DE cents added as route 1: said 3.688836018083145, figure 3.6888360180831454
+ok   factories: FL cents added as route 1: said 1.5208641663745102, figure 1.5208641663745113
+ok   factories: GA cents added as route 1: said 2.303109787075174, figure 2.303109787075173
+ok   factories: HI cents added as route 1: said 12.144540491076299, figure 12.144540491076299
+ok   factories: IA cents added as route 1: said 0.8863331141369564, figure 0.8863331141369557
+ok   factories: ID cents added as route 1: said 2.1298283696036453, figure 2.129828369603646
+ok   factories: IL cents added as route 1: said 4.069035807905437, figure 4.069035807905436
+ok   factories: IN cents added as route 1: said 1.779411010538361, figure 1.779411010538361
+ok   factories: KS cents added as route 1: said 0.9771871980141968, figure 0.9771871980141966
+ok   factories: KY cents added as route 1: said 1.8722436027281075, figure 1.8722436027281077
+ok   factories: LA cents added as route 1: said 1.3030159848376037, figure 1.3030159848376037
+ok   factories: MA cents added as route 1: said 5.083211075344051, figure 5.0832110753440505
+ok   factories: MD cents added as route 1: said 6.981157612064499, figure 6.981157612064498
+ok   factories: ME cents added as route 1: said 6.072861102547721, figure 6.072861102547721
+ok   factories: MI cents added as route 1: said 2.231366089381253, figure 2.2313660893812526
+ok   factories: MN cents added as route 1: said 2.1489317937227543, figure 2.148931793722754
+ok   factories: MO cents added as route 1: said 1.6367450354859203, figure 1.63674503548592
+ok   factories: MS cents added as route 1: said 1.7473479610462137, figure 1.7473479610462135
+ok   factories: MT cents added as route 1: said 1.502388121330684, figure 1.5023881213306844
+ok   factories: NC cents added as route 1: said 1.668161019300312, figure 1.6681610193003116
+ok   factories: ND cents added as route 1: said 0.19974646659832196, figure 0.199746466598323
+ok   factories: NE cents added as route 1: said 0.8005447503106842, figure 0.8005447503106836
+ok   factories: NH cents added as route 1: said 4.828380051680966, figure 4.828380051680966
+ok   factories: NJ cents added as route 1: said 4.816792945950908, figure 4.816792945950908
+ok   factories: NM cents added as route 1: said -0.23018254015436934, figure -0.2301825401543695
+ok   factories: NV cents added as route 1: said 2.462117226834633, figure 2.4621172268346334
+ok   factories: NY cents added as route 1: said 4.6608164795195135, figure 4.660816479519513
+ok   factories: OH cents added as route 1: said 3.593617588007084, figure 3.5936175880070835
+ok   factories: OK cents added as route 1: said 1.8529051148482392, figure 1.8529051148482396
+ok   factories: OR cents added as route 1: said 2.4807249571787153, figure 2.480724957178716
+ok   factories: PA cents added as route 1: said 4.329127517310291, figure 4.329127517310292
+ok   factories: RI cents added as route 1: said 5.745817614166512, figure 5.745817614166512
+ok   factories: SC cents added as route 1: said 1.8009442898542654, figure 1.8009442898542651
+ok   factories: SD cents added as route 1: said 1.6537336126899067, figure 1.6537336126899063
+ok   factories: TN cents added as route 1: said 1.0782934860063067, figure 1.0782934860063071
+ok   factories: TX cents added as route 1: said 1.3279594609010283, figure 1.3279594609010281
+ok   factories: UT cents added as route 1: said 2.4836764577165704, figure 2.4836764577165704
+ok   factories: VA cents added as route 1: said 3.1783349232937717, figure 3.1783349232937708
+ok   factories: VT cents added as route 1: said 1.8941123200857337, figure 1.8941123200857333
+ok   factories: WA cents added as route 1: said 2.4035076359432157, figure 2.403507635943216
+ok   factories: WI cents added as route 1: said 2.317240132329232, figure 2.317240132329232
+ok   factories: WV cents added as route 1: said 2.2228302928212296, figure 2.22283029282123
+ok   factories: WY cents added as route 1: said 2.0035635510198038, figure 2.0035635510198033
+ok   factories: said: 9 9 8 10 12 10 12 18; new in 2026 against 2025; US 6.86 (2019) 8.54 (2025) 9.14 (2026), +7.0% in a year; HI 38.18 the most, NM 5.31 the least; NM the only state cheaper than in 2019: said ([9, 9, 8, 10, 12, 10, 12, 18], ['DE', 'IL', 'NY', 'OH', 'PA', 'VA'], 6.86, 8.54, 9.14, 7.0, 'HI', 38.18, 'NM', 5.31, ['NM']), figure ([9, 9, 8, 10, 12, 10, 12, 18], ['DE', 'IL', 'NY', 'OH', 'PA', 'VA'], 6.86, 8.54, 9.14, 7.0, 'HI', 38.18, 'NM', 5.31, ['NM'])
+note busiest bars: bars rise from the axis line, so a fall below the old record is drawn as an index (old record = 100) on an axis from 90, which the tick at 100 names
+ok   factories: DC among the 18 of 2026 and the 12 of 2025, not the 9 of 2019: said (True, True, False), figure (True, True, False)
+note factories: new at 10 cents in 2026 against 2025: DE, IL, NY, OH, PA, VA; left: none
+note factories maps: three measures proposed: (1) the price factories paid, January to September 2026, by state; (2) the cents added since the same months of 2019; (3) the first year a state reached 10 cents. (1) and (2) are drawn: (3) leaves 33 states blank. Tiles stop at 20 cents (over it: AK, CA, HI, RI) and at 10 cents added (over it: DC, HI); New Mexico's -0.2 is drawn as 0.

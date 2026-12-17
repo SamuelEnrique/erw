@@ -1,0 +1,59 @@
+# Chain 920, q1346: In how many states did the number of homes buying electricity grow by a tenth or more from September 2019 to September 2026?
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:18:31Z
+# Careful: EIA's count of residential customers by state (accounts, roughly homes; a home with two meters counts twice and an apartment block on one meter once), September 2019 and September 2026.
+# eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_sales_monthly: Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/
+table,entity,variable,ts_utc,value,role,label
+eia_retail_sales_monthly,eia:customers:AK:RES,customers_change_pct,2026-09-01T00:00:00Z,5.583899835909589,"Alaska: homes buying electricity, September 2026 against September 2019 (%)",AK
+eia_retail_sales_monthly,eia:customers:AL:RES,customers_change_pct,2026-09-01T00:00:00Z,8.684867816882358,"Alabama: homes buying electricity, September 2026 against September 2019 (%)",AL
+eia_retail_sales_monthly,eia:customers:AR:RES,customers_change_pct,2026-09-01T00:00:00Z,7.545294969636784,"Arkansas: homes buying electricity, September 2026 against September 2019 (%)",AR
+eia_retail_sales_monthly,eia:customers:AZ:RES,customers_change_pct,2026-09-01T00:00:00Z,12.594727303343367,"Arizona: homes buying electricity, September 2026 against September 2019 (%)",AZ
+eia_retail_sales_monthly,eia:customers:CA:RES,customers_change_pct,2026-09-01T00:00:00Z,5.540301462103936,"California: homes buying electricity, September 2026 against September 2019 (%)",CA
+eia_retail_sales_monthly,eia:customers:CO:RES,customers_change_pct,2026-09-01T00:00:00Z,6.8580942206948325,"Colorado: homes buying electricity, September 2026 against September 2019 (%)",CO
+eia_retail_sales_monthly,eia:customers:CT:RES,customers_change_pct,2026-09-01T00:00:00Z,5.543852315621067,"Connecticut: homes buying electricity, September 2026 against September 2019 (%)",CT
+eia_retail_sales_monthly,eia:customers:DC:RES,customers_change_pct,2026-09-01T00:00:00Z,15.60881149423663,"the District of Columbia: homes buying electricity, September 2026 against September 2019 (%)",DC
+eia_retail_sales_monthly,eia:customers:DE:RES,customers_change_pct,2026-09-01T00:00:00Z,10.00982891334894,"Delaware: homes buying electricity, September 2026 against September 2019 (%)",DE
+eia_retail_sales_monthly,eia:customers:FL:RES,customers_change_pct,2026-09-01T00:00:00Z,12.506407259084718,"Florida: homes buying electricity, September 2026 against September 2019 (%)",FL
+eia_retail_sales_monthly,eia:customers:GA:RES,customers_change_pct,2026-09-01T00:00:00Z,11.18333279485264,"Georgia: homes buying electricity, September 2026 against September 2019 (%)",GA
+eia_retail_sales_monthly,eia:customers:HI:RES,customers_change_pct,2026-09-01T00:00:00Z,2.817094017094024,"Hawaii: homes buying electricity, September 2026 against September 2019 (%)",HI
+eia_retail_sales_monthly,eia:customers:IA:RES,customers_change_pct,2026-09-01T00:00:00Z,6.865509925038604,"Iowa: homes buying electricity, September 2026 against September 2019 (%)",IA
+eia_retail_sales_monthly,eia:customers:ID:RES,customers_change_pct,2026-09-01T00:00:00Z,18.757001943609275,"Idaho: homes buying electricity, September 2026 against September 2019 (%)",ID
+eia_retail_sales_monthly,eia:customers:IL:RES,customers_change_pct,2026-09-01T00:00:00Z,1.9183831512055383,"Illinois: homes buying electricity, September 2026 against September 2019 (%)",IL
+eia_retail_sales_monthly,eia:customers:IN:RES,customers_change_pct,2026-09-01T00:00:00Z,5.467003742427123,"Indiana: homes buying electricity, September 2026 against September 2019 (%)",IN
+eia_retail_sales_monthly,eia:customers:KS:RES,customers_change_pct,2026-09-01T00:00:00Z,6.493343725398804,"Kansas: homes buying electricity, September 2026 against September 2019 (%)",KS
+eia_retail_sales_monthly,eia:customers:KY:RES,customers_change_pct,2026-09-01T00:00:00Z,2.128345808165477,"Kentucky: homes buying electricity, September 2026 against September 2019 (%)",KY
+eia_retail_sales_monthly,eia:customers:LA:RES,customers_change_pct,2026-09-01T00:00:00Z,3.5215243639961313,"Louisiana: homes buying electricity, September 2026 against September 2019 (%)",LA
+eia_retail_sales_monthly,eia:customers:MA:RES,customers_change_pct,2026-09-01T00:00:00Z,4.173990821703155,"Massachusetts: homes buying electricity, September 2026 against September 2019 (%)",MA
+eia_retail_sales_monthly,eia:customers:MD:RES,customers_change_pct,2026-09-01T00:00:00Z,5.366921583557649,"Maryland: homes buying electricity, September 2026 against September 2019 (%)",MD
+eia_retail_sales_monthly,eia:customers:ME:RES,customers_change_pct,2026-09-01T00:00:00Z,9.100833991194456,"Maine: homes buying electricity, September 2026 against September 2019 (%)",ME
+eia_retail_sales_monthly,eia:customers:MI:RES,customers_change_pct,2026-09-01T00:00:00Z,4.1026839668893755,"Michigan: homes buying electricity, September 2026 against September 2019 (%)",MI
+eia_retail_sales_monthly,eia:customers:MN:RES,customers_change_pct,2026-09-01T00:00:00Z,8.160237510036605,"Minnesota: homes buying electricity, September 2026 against September 2019 (%)",MN
+eia_retail_sales_monthly,eia:customers:MO:RES,customers_change_pct,2026-09-01T00:00:00Z,3.619285742984535,"Missouri: homes buying electricity, September 2026 against September 2019 (%)",MO
+eia_retail_sales_monthly,eia:customers:MS:RES,customers_change_pct,2026-09-01T00:00:00Z,4.310291133429556,"Mississippi: homes buying electricity, September 2026 against September 2019 (%)",MS
+eia_retail_sales_monthly,eia:customers:MT:RES,customers_change_pct,2026-09-01T00:00:00Z,11.445095208048661,"Montana: homes buying electricity, September 2026 against September 2019 (%)",MT
+eia_retail_sales_monthly,eia:customers:NC:RES,customers_change_pct,2026-09-01T00:00:00Z,13.369380938653585,"North Carolina: homes buying electricity, September 2026 against September 2019 (%)",NC
+eia_retail_sales_monthly,eia:customers:ND:RES,customers_change_pct,2026-09-01T00:00:00Z,4.1915299563269,"North Dakota: homes buying electricity, September 2026 against September 2019 (%)",ND
+eia_retail_sales_monthly,eia:customers:NE:RES,customers_change_pct,2026-09-01T00:00:00Z,9.376528788213134,"Nebraska: homes buying electricity, September 2026 against September 2019 (%)",NE
+eia_retail_sales_monthly,eia:customers:NH:RES,customers_change_pct,2026-09-01T00:00:00Z,5.789014654766311,"New Hampshire: homes buying electricity, September 2026 against September 2019 (%)",NH
+eia_retail_sales_monthly,eia:customers:NJ:RES,customers_change_pct,2026-09-01T00:00:00Z,5.376824079077647,"New Jersey: homes buying electricity, September 2026 against September 2019 (%)",NJ
+eia_retail_sales_monthly,eia:customers:NM:RES,customers_change_pct,2026-09-01T00:00:00Z,3.7954309275772813,"New Mexico: homes buying electricity, September 2026 against September 2019 (%)",NM
+eia_retail_sales_monthly,eia:customers:NV:RES,customers_change_pct,2026-09-01T00:00:00Z,11.786187289781713,"Nevada: homes buying electricity, September 2026 against September 2019 (%)",NV
+eia_retail_sales_monthly,eia:customers:NY:RES,customers_change_pct,2026-09-01T00:00:00Z,4.034739661186881,"New York: homes buying electricity, September 2026 against September 2019 (%)",NY
+eia_retail_sales_monthly,eia:customers:OH:RES,customers_change_pct,2026-09-01T00:00:00Z,3.1499106198197513,"Ohio: homes buying electricity, September 2026 against September 2019 (%)",OH
+eia_retail_sales_monthly,eia:customers:OK:RES,customers_change_pct,2026-09-01T00:00:00Z,8.18183757588824,"Oklahoma: homes buying electricity, September 2026 against September 2019 (%)",OK
+eia_retail_sales_monthly,eia:customers:OR:RES,customers_change_pct,2026-09-01T00:00:00Z,7.85959527192861,"Oregon: homes buying electricity, September 2026 against September 2019 (%)",OR
+eia_retail_sales_monthly,eia:customers:PA:RES,customers_change_pct,2026-09-01T00:00:00Z,2.613019712500675,"Pennsylvania: homes buying electricity, September 2026 against September 2019 (%)",PA
+eia_retail_sales_monthly,eia:customers:RI:RES,customers_change_pct,2026-09-01T00:00:00Z,5.326066276454067,"Rhode Island: homes buying electricity, September 2026 against September 2019 (%)",RI
+eia_retail_sales_monthly,eia:customers:SC:RES,customers_change_pct,2026-09-01T00:00:00Z,14.126340680324901,"South Carolina: homes buying electricity, September 2026 against September 2019 (%)",SC
+eia_retail_sales_monthly,eia:customers:SD:RES,customers_change_pct,2026-09-01T00:00:00Z,11.44145570403059,"South Dakota: homes buying electricity, September 2026 against September 2019 (%)",SD
+eia_retail_sales_monthly,eia:customers:TN:RES,customers_change_pct,2026-09-01T00:00:00Z,8.072066833693903,"Tennessee: homes buying electricity, September 2026 against September 2019 (%)",TN
+eia_retail_sales_monthly,eia:customers:TX:RES,customers_change_pct,2026-09-01T00:00:00Z,13.611813799644823,"Texas: homes buying electricity, September 2026 against September 2019 (%)",TX
+eia_retail_sales_monthly,eia:customers:US:RES,customers_change_pct,2026-09-01T00:00:00Z,7.559656500933709,"the US: homes buying electricity, September 2026 against September 2019 (%)",US
+eia_retail_sales_monthly,eia:customers:UT:RES,customers_change_pct,2026-09-01T00:00:00Z,15.22081575497185,"Utah: homes buying electricity, September 2026 against September 2019 (%)",UT
+eia_retail_sales_monthly,eia:customers:VA:RES,customers_change_pct,2026-09-01T00:00:00Z,7.287292464474104,"Virginia: homes buying electricity, September 2026 against September 2019 (%)",VA
+eia_retail_sales_monthly,eia:customers:VT:RES,customers_change_pct,2026-09-01T00:00:00Z,-0.8357881324393079,"Vermont: homes buying electricity, September 2026 against September 2019 (%)",VT
+eia_retail_sales_monthly,eia:customers:WA:RES,customers_change_pct,2026-09-01T00:00:00Z,10.903437930135862,"Washington: homes buying electricity, September 2026 against September 2019 (%)",WA
+eia_retail_sales_monthly,eia:customers:WI:RES,customers_change_pct,2026-09-01T00:00:00Z,6.445967907947359,"Wisconsin: homes buying electricity, September 2026 against September 2019 (%)",WI
+eia_retail_sales_monthly,eia:customers:WV:RES,customers_change_pct,2026-09-01T00:00:00Z,1.4669632447259717,"West Virginia: homes buying electricity, September 2026 against September 2019 (%)",WV
+eia_retail_sales_monthly,eia:customers:WY:RES,customers_change_pct,2026-09-01T00:00:00Z,6.589117680223189,"Wyoming: homes buying electricity, September 2026 against September 2019 (%)",WY

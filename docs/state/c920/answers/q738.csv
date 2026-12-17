@@ -1,0 +1,111 @@
+# Chain 920, q738: Which region does the government's 2026 outlook expect to add the most electricity use by 2030?
+# Built by docs/state/c920/answers/build_am.py, 2026-12-16T16:39:49Z
+# Careful: EIA's Annual Energy Outlook 2026, Table 54, the Counterfactual Baseline case (AEO2026 names no Reference case): electricity sales to customers by Electricity Market Module region, 2025 against 2030. A projection, not a forecast of record.
+# eia_aeo_emm_regions: Retrieved: 20261023T081725Z (UTC) by warehouse/connectors/eia_aeo_regions.py; 0 requests of 17
+# eia_aeo_emm_regions: Source: eia:aeo_regions U.S. Energy Information Administration, Annual Energy Outlook 2026, Table 54 (API v2, route aeo/2026, tableId 62), https://www.eia.gov/outlooks/aeo/
+# eia_aeo_emm_regions: File holds 75712 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,4069278076.0,us2025,United States
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,4290362305.0,us2030,United States
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-10:cnsm_NA_elep_NA_elc_NA_pjme_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,259356110.0,r2025,PJM / East
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-10:cnsm_NA_elep_NA_elc_NA_pjme_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,269944336.0,r2030,PJM / East
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-11:cnsm_NA_elep_NA_elc_NA_pjmw_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,305234924.0,r2025,PJM / West
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-11:cnsm_NA_elep_NA_elc_NA_pjmw_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,315740204.0,r2030,PJM / West
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-12:cnsm_NA_elep_NA_elc_NA_pjmce_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,91145454.0,r2025,PJM / Commonwealth Edison
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-12:cnsm_NA_elep_NA_elc_NA_pjmce_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,94916374.0,r2030,PJM / Commonwealth Edison
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-13:cnsm_NA_elep_NA_elc_NA_pjmd_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,120128639.0,r2025,PJM / Dominion
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-13:cnsm_NA_elep_NA_elc_NA_pjmd_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,128240204.0,r2030,PJM / Dominion
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-14:cnsm_NA_elep_NA_elc_NA_serce_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,219446854.0,r2025,SERC Reliability Corporation / East
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-14:cnsm_NA_elep_NA_elc_NA_serce_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,230655304.0,r2030,SERC Reliability Corporation / East
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-15:cnsm_NA_elep_NA_elc_NA_sercsoes_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,229474625.0,r2025,SERC Reliability Corporation / Southeastern
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-15:cnsm_NA_elep_NA_elc_NA_sercsoes_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,238496902.0,r2030,SERC Reliability Corporation / Southeastern
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-16:cnsm_NA_elep_NA_elc_NA_serccnt_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,188378189.0,r2025,SERC Reliability Corporation / Central
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-16:cnsm_NA_elep_NA_elc_NA_serccnt_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,190918854.0,r2030,SERC Reliability Corporation / Central
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-17:cnsm_NA_elep_NA_elc_NA_swppso_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,140287430.0,r2025,Southwest Power Pool / South
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-17:cnsm_NA_elep_NA_elc_NA_swppso_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,152191071.0,r2030,Southwest Power Pool / South
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-18:cnsm_NA_elep_NA_elc_NA_swppc_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,73398239.0,r2025,Southwest Power Pool / Central
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-18:cnsm_NA_elep_NA_elc_NA_swppc_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,73914505.0,r2030,Southwest Power Pool / Central
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-19:cnsm_NA_elep_NA_elc_NA_swppno_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,60397308.0,r2025,Southwest Power Pool / North
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-19:cnsm_NA_elep_NA_elc_NA_swppno_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,60235111.0,r2030,Southwest Power Pool / North
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,445710266.0,r2025,Texas Reliability Entity
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,486737274.0,r2030,Texas Reliability Entity
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-20:cnsm_NA_elep_NA_elc_NA_weccsw_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,118572029.0,r2025,Western Electricity Coordinating Council / Southwest
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-20:cnsm_NA_elep_NA_elc_NA_weccsw_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,130735657.0,r2030,Western Electricity Coordinating Council / Southwest
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-21:cnsm_NA_elep_NA_elc_NA_wecccan_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,112390671.0,r2025,Western Electricity Coordinating Council / California North
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-21:cnsm_NA_elep_NA_elc_NA_wecccan_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,117895981.0,r2030,Western Electricity Coordinating Council / California North
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-22:cnsm_NA_elep_NA_elc_NA_wecccas_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,134492813.0,r2025,Western Electricity Coordinating Council / California South
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-22:cnsm_NA_elep_NA_elc_NA_wecccas_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,142647659.0,r2030,Western Electricity Coordinating Council / California South
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-23:cnsm_NA_elep_NA_elc_NA_wenwpp_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,173108658.0,r2025,Western Electricity Coordinating Council / Northwest Power Pool Area
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-23:cnsm_NA_elep_NA_elc_NA_wenwpp_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,182671310.0,r2030,Western Electricity Coordinating Council / Northwest Power Pool Area
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-24:cnsm_NA_elep_NA_elc_NA_weccrks_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,73900726.0,r2025,Western Electricity Coordinating Council / Rockies
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-24:cnsm_NA_elep_NA_elc_NA_weccrks_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,80511284.0,r2030,Western Electricity Coordinating Council / Rockies
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-25:cnsm_NA_elep_NA_elc_NA_weccb_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,106447380.0,r2025,Western Electricity Coordinating Council / Basin
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-25:cnsm_NA_elep_NA_elc_NA_weccb_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,116194443.0,r2030,Western Electricity Coordinating Council / Basin
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-2:cnsm_NA_elep_NA_elc_NA_flrc_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,254597107.0,r2025,Florida Reliability Coordinating Council
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-2:cnsm_NA_elep_NA_elc_NA_flrc_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,268491211.0,r2030,Florida Reliability Coordinating Council
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-3:cnsm_NA_elep_NA_elc_NA_mcw_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,215428268.0,r2025,Midcontinent / West
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-3:cnsm_NA_elep_NA_elc_NA_mcw_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,218260376.0,r2030,Midcontinent / West
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-4:cnsm_NA_elep_NA_elc_NA_mcc_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,190382050.0,r2025,Midcontinent / Central
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-4:cnsm_NA_elep_NA_elc_NA_mcc_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,195666046.0,r2030,Midcontinent / Central
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-5:cnsm_NA_elep_NA_elc_NA_mce_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,94962654.0,r2025,Midcontinent / East
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-5:cnsm_NA_elep_NA_elc_NA_mce_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,99135429.0,r2030,Midcontinent / East
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-6:cnsm_NA_elep_NA_elc_NA_mcs_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,185054489.0,r2025,Midcontinent / South
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-6:cnsm_NA_elep_NA_elc_NA_mcs_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,196586502.0,r2030,Midcontinent / South
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-7:cnsm_NA_elep_NA_elc_NA_npccne_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,114436501.0,r2025,Northeast Power Coordinating Council / New England
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-7:cnsm_NA_elep_NA_elc_NA_npccne_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,114075081.0,r2030,Northeast Power Coordinating Council / New England
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-8:cnsm_NA_elep_NA_elc_NA_nenycli_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,67775337.0,r2025,Northeast Power Coordinating Council / New York City and Long Island
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-8:cnsm_NA_elep_NA_elc_NA_nenycli_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,71450027.0,r2030,Northeast Power Coordinating Council / New York City and Long Island
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-9:cnsm_NA_elep_NA_elc_NA_npccupny_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,75887367.0,r2025,Northeast Power Coordinating Council / Upstate New York
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-9:cnsm_NA_elep_NA_elc_NA_npccupny_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,78471909.0,r2030,Northeast Power Coordinating Council / Upstate New York
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,4069278076.0,uspath,2025
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2026-01-01T00:00:00Z,4183967285.0,uspath,2026
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2027-01-01T00:00:00Z,4168111816.0,uspath,2027
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2028-01-01T00:00:00Z,4207558594.0,uspath,2028
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2029-01-01T00:00:00Z,4247070312.0,uspath,2029
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,4290362305.0,uspath,2030
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2031-01-01T00:00:00Z,4332474609.0,uspath,2031
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2032-01-01T00:00:00Z,4391912109.0,uspath,2032
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2033-01-01T00:00:00Z,4462403809.0,uspath,2033
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2034-01-01T00:00:00Z,4550301270.0,uspath,2034
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2035-01-01T00:00:00Z,4639706543.0,uspath,2035
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2036-01-01T00:00:00Z,4730009766.0,uspath,2036
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2037-01-01T00:00:00Z,4817582031.0,uspath,2037
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2038-01-01T00:00:00Z,4882761719.0,uspath,2038
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2039-01-01T00:00:00Z,4960959473.0,uspath,2039
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2040-01-01T00:00:00Z,5032803223.0,uspath,2040
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2041-01-01T00:00:00Z,5104568848.0,uspath,2041
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2042-01-01T00:00:00Z,5170961914.0,uspath,2042
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2043-01-01T00:00:00Z,5230497559.0,uspath,2043
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2044-01-01T00:00:00Z,5285983887.0,uspath,2044
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2045-01-01T00:00:00Z,5340711426.0,uspath,2045
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2046-01-01T00:00:00Z,5396395508.0,uspath,2046
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2047-01-01T00:00:00Z,5446669434.0,uspath,2047
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2048-01-01T00:00:00Z,5492556152.0,uspath,2048
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2049-01-01T00:00:00Z,5534699219.0,uspath,2049
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-0:cnsm_NA_elep_NA_elc_NA_NA_blnkwh,total_sales_mwh,2050-01-01T00:00:00Z,5574815918.0,uspath,2050
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2025-01-01T00:00:00Z,445710266.0,trepath,2025
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2026-01-01T00:00:00Z,477805573.0,trepath,2026
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2027-01-01T00:00:00Z,478167236.0,trepath,2027
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2028-01-01T00:00:00Z,481048370.0,trepath,2028
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2029-01-01T00:00:00Z,483544403.0,trepath,2029
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2030-01-01T00:00:00Z,486737274.0,trepath,2030
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2031-01-01T00:00:00Z,489105927.0,trepath,2031
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2032-01-01T00:00:00Z,494028992.0,trepath,2032
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2033-01-01T00:00:00Z,500856873.0,trepath,2033
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2034-01-01T00:00:00Z,509194366.0,trepath,2034
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2035-01-01T00:00:00Z,518223999.00000006,trepath,2035
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2036-01-01T00:00:00Z,526824585.0,trepath,2036
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2037-01-01T00:00:00Z,535214661.0,trepath,2037
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2038-01-01T00:00:00Z,541466064.0,trepath,2038
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2039-01-01T00:00:00Z,548889709.0,trepath,2039
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2040-01-01T00:00:00Z,556510010.0,trepath,2040
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2041-01-01T00:00:00Z,564660278.0,trepath,2041
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2042-01-01T00:00:00Z,572482544.0,trepath,2042
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2043-01-01T00:00:00Z,579566956.0,trepath,2043
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2044-01-01T00:00:00Z,586179749.0,trepath,2044
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2045-01-01T00:00:00Z,592894226.0,trepath,2045
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2046-01-01T00:00:00Z,599290771.0,trepath,2046
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2047-01-01T00:00:00Z,605622742.0,trepath,2047
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2048-01-01T00:00:00Z,611316833.0,trepath,2048
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2049-01-01T00:00:00Z,617154358.0,trepath,2049
+eia_aeo_emm_regions,eia_aeo_2026_emm:5-1:cnsm_NA_elep_NA_elc_NA_tre_blnkwh,total_sales_mwh,2050-01-01T00:00:00Z,622428528.0,trepath,2050

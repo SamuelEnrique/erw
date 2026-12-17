@@ -1,0 +1,115 @@
+{
+ "id": "ppa_bars",
+ "kind": "bars",
+ "title": "What buyers agreed to pay for solar power on long contracts signed in 2012, 2015, 2021 and 2024",
+ "titleLines": 3,
+ "source": "Source: Berkeley Lab (Utility-Scale Solar, 2025 Data Update) via ERW (lbnl_ppa_prices). Levelized price of the solar power purchase agreements in Berkeley Lab's sample, weighted by contract MW, by the year each was signed, in 2024 dollars.",
+ "rows": [
+  {
+   "label": "Signed in 2012",
+   "value": 96.378,
+   "display": "$96",
+   "tone": "ink",
+   "tick": true,
+   "name": "19 contracts signed in 2012"
+  },
+  {
+   "label": "Signed in 2015",
+   "value": 51.097,
+   "display": "$51",
+   "tone": "ink",
+   "tick": true,
+   "name": "60 contracts signed in 2015"
+  },
+  {
+   "label": "Signed in 2021",
+   "value": 23.192,
+   "display": "$23",
+   "tone": "mark",
+   "tick": true,
+   "name": "29 contracts signed in 2021"
+  },
+  {
+   "label": "Signed in 2024",
+   "value": 53.281,
+   "display": "$53",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "24 contracts signed in 2024"
+  }
+ ],
+ "yMax": 100,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "$0"
+  },
+  {
+   "v": 50,
+   "label": "$50"
+  },
+  {
+   "v": 100,
+   "label": "$100"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "a MWh, in 2024 dollars:"
+ },
+ "tickerIn": false,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q415",
+  "usd_mwh_2024_dollars": {
+   "2012": 96.3776,
+   "2015": 51.0971,
+   "2021": 23.1922,
+   "2024": 53.2807
+  },
+  "contracts": {
+   "2012": 19,
+   "2015": 60,
+   "2021": 29,
+   "2024": 24
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
+ },
+ "frames": 300,
+ "notes": [
+  {
+   "i": 2,
+   "text": [
+    "The low:",
+    "$23 in 2021"
+   ],
+   "dx": 0,
+   "dy": -120,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  },
+  {
+   "i": 1,
+   "text": [
+    "2015: $51,",
+    "60 contracts"
+   ],
+   "dx": 0,
+   "dy": -200,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+# Chain 920, q1255: How much gas did Britain bring in by ship as LNG in April to June 2026, against the same quarter of 2019?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:19:44Z
+# Careful: DESNZ Energy Trends table 4.1, the UK's natural gas balance, imports of liquefied natural gas and all imports, MWh, April to June; April to June 2026 is provisional. The table gives no origin of the LNG.
+# desnz_uk_gas_quarterly: Retrieved: 20261024T022020Z (UTC) by warehouse/connectors/desnz_gas.py; the workbook retrieved 2026-10-24T02:17:00Z
+# desnz_uk_gas_quarterly: Source: desnz:energy_trends_4_1 DESNZ, Energy Trends section 4 (gas), https://www.gov.uk/government/statistics/gas-section-4-energy-trends
+# desnz_uk_gas_quarterly: File holds 2394 rows, 1998-01-01T00:00:00Z to 2026-04-01T00:00:00Z. This run wrote 2394 rows: 2394 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_gas_quarterly,desnz_et41:uk,imports,2019-04-01T00:00:00Z,118967170.0,"UK gas: imports, April to June (MWh)",imports 2019
+desnz_uk_gas_quarterly,desnz_et41:uk,imports,2026-04-01T00:00:00Z,73683800.0,"UK gas: imports, April to June (MWh)",imports 2026
+desnz_uk_gas_quarterly,desnz_et41:uk,imports_of_liquefied_natural_gas,2019-04-01T00:00:00Z,53160730.0,"UK gas: imports_of_liquefied_natural_gas, April to June (MWh)",imports_of_liquefied_natural_gas 2019
+desnz_uk_gas_quarterly,desnz_et41:uk,imports_of_liquefied_natural_gas,2026-04-01T00:00:00Z,12300960.0,"UK gas: imports_of_liquefied_natural_gas, April to June (MWh)",imports_of_liquefied_natural_gas 2026
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2019-04-01T00:00:00Z,105839620.0,"UK gas: indigenous_production, April to June (MWh)",indigenous_production 2019
+desnz_uk_gas_quarterly,desnz_et41:uk,indigenous_production,2026-04-01T00:00:00Z,77679170.0,"UK gas: indigenous_production, April to June (MWh)",indigenous_production 2026
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2019-04-01T00:00:00Z,181541440.0,"UK gas: total_demand, April to June (MWh)",total_demand 2019
+desnz_uk_gas_quarterly,desnz_et41:uk,total_demand,2026-04-01T00:00:00Z,121382780.0,"UK gas: total_demand, April to June (MWh)",total_demand 2026
+desnz_uk_gas_quarterly,desnz_et41:uk,total_supply,2019-04-01T00:00:00Z,180996350.0,"UK gas: total_supply, April to June (MWh)",total_supply 2019
+desnz_uk_gas_quarterly,desnz_et41:uk,total_supply,2026-04-01T00:00:00Z,118948640.0,"UK gas: total_supply, April to June (MWh)",total_supply 2026

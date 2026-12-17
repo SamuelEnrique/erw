@@ -24,7 +24,7 @@ import re
 
 import pandas as pd
 
-from research_common import NoData, callout, do_file, fmt, read_table, table_line, pct_of
+from research_common import NoData, callout, do_file, fmt, month_span, read_table, table_line, pct_of
 
 NAME = "spot_price_day"
 TITLE = "THE SPOT PRICE, THE LATEST DAY HELD"
@@ -96,6 +96,12 @@ def period_of(question):
             return "day", pd.Timestamp(year=c, month=b, day=a).strftime("%Y-%m-%d")
         except ValueError:
             raise NoData("the question names a day that does not exist")
+    # chain 910 (session 23098, the eleventh thirty's mb06, "How did Henry Hub's average price over December 2024 to February 2025 compare
+    # with the same months a year earlier?", refused as two months not a year apart): a span of whole months as written
+    # (research_common.month_span) is read as one period, its mean against the same months a year before
+    span = month_span(question)
+    if span:
+        return "span", span
     months = sorted({(int(y), MONTHS.index(m) + 1) for m, y in re.findall(rf"\b({mon}) ((?:19|20)\d\d)\b", q)})
     bare = [m for m in re.findall(rf"\b({mon})\b", q) if m != "may"] + re.findall(r"\b(?:in|of|during) may\b(?! (?:19|20)\d\d)", q)
     if months:
@@ -131,7 +137,7 @@ def compute(in_dir=None, question=None):
         if not over:
             raise NoData(f"no calendar year of {WHICH[ent][0]} is over in the table")
         per = ("year", over[-1])
-    if per and per[0] in ("month", "year"):
+    if per and per[0] in ("month", "year", "span"):
         return compute_period(d, ent, per, in_dir, tbl)
     last = d["day"].iloc[-1]
     if per:      # a day named: it must be a trading day held
@@ -158,21 +164,31 @@ def compute(in_dir=None, question=None):
 
 def compute_period(d, ent, per, in_dir, tbl="eia_fuel_spot_prices"):
     kind, key = per
-    p = pd.Period(key, "M" if kind == "month" else "Y")
-    label = p.strftime("%B %Y") if kind == "month" else key
-    start, end = p.start_time.strftime("%Y-%m-%d"), p.end_time.strftime("%Y-%m-%d")
+    if kind == "span":      # session 23098: the months of a span, from the first day of its first month to the last day of its last
+        first, last, months, label = key
+        p0, p1 = pd.Period(first, "M"), pd.Period(last, "M")
+        start, end = p0.start_time.strftime("%Y-%m-%d"), p1.end_time.strftime("%Y-%m-%d")
+        b0, b1 = p0 - 12, p1 - 12
+        before_span = (b0.start_time.strftime("%Y-%m-%d"), b1.end_time.strftime("%Y-%m-%d"))
+        before = (f"{b0.strftime('%B')} to {b1.strftime('%B %Y')}" if b0.year == b1.year else f"{b0.strftime('%B %Y')} to {b1.strftime('%B %Y')}")
+        need = set(months)
+    else:
+        p = pd.Period(key, "M" if kind == "month" else "Y")
+        label = p.strftime("%B %Y") if kind == "month" else key
+        start, end = p.start_time.strftime("%Y-%m-%d"), p.end_time.strftime("%Y-%m-%d")
+        pb = p - 1 if kind == "year" else p - 12
+        before_span = (pb.start_time.strftime("%Y-%m-%d"), pb.end_time.strftime("%Y-%m-%d"))
+        before = str(pb) if kind == "year" else pb.strftime("%B %Y")
+        need = {f"{key}-{k:02d}" for k in range(1, 13)} if kind == "year" else {key}
     if d["day"].iloc[-1] <= end:
         raise NoData(f"{label} is not over in the table (its latest trading day held is {d['day'].iloc[-1]})")
     rows = []
-    for role, (a, b) in (("period", (start, end)), ("period_before", ((p - 1 if kind == "year" else p - 12).start_time.strftime("%Y-%m-%d"),
-                                                                       (p - 1 if kind == "year" else p - 12).end_time.strftime("%Y-%m-%d")))):
+    for role, (a, b) in (("period", (start, end)), ("period_before", before_span)):
         g = d[(d["day"] >= a) & (d["day"] <= b)]
         rows += [{"role": role, "day": r["day"], "usd": float(r["value"]), "table": tbl, "read": r["retrieved_at"]} for _, r in g.iterrows()]
     held = {r["day"][:7] for r in rows if r["role"] == "period"}
-    need = {f"{key}-{k:02d}" for k in range(1, 13)} if kind == "year" else {key}
     if not need <= held:
         raise NoData(f"the table holds no trading day of {WHICH[ent][0]} in {', '.join(sorted(need - held))}")
-    before = str(p - 1) if kind == "year" else (p - 12).strftime("%B %Y")
     return rows, {"tables": [table_line(tbl, in_dir)], "entity": ent, "label": label, "before": before,
                   "asks": f"What was the mean spot price of {WHICH[ent][0]} over {label}, how did it move, and against {before}?"}
 
@@ -313,3 +329,224 @@ AVOID = tuple(globals().get("AVOID", ())) + ("each month", "every month", "by mo
 
 # chain 840 (window 2's row BW60): the question the refusal offers for this card, answered as typed (ASKS lists its choices)
 EXAMPLE = 'What was the spot price of Henry Hub natural gas on the latest trading day held, against a year before?'
+
+
+# chain 910 (session 23107, the twelfth thirty's ne04, a bank power trader's "On average over 2025, how much higher was Brent than WTI, in
+# dollars per barrel?", refused for naming two spot prices): the two crudes are sides (engine.sides_named), each read alone, set side by
+# side on the period's mean, or the latest day's price when no period is named, in the same unit. Henry Hub and the products are not sides:
+# their units differ from a barrel's
+SIDES = (("brent",), ("wti", "west texas intermediate", "west texas"))
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: N802
+    unit = "USD {} " + WHICH[meta["entity"]][1][4:]
+    if "mean_usd" in n:
+        return ("mean_usd", f"Mean spot price over the trading days of {meta['label']}", unit, 2)
+    return ("latest_usd", "Spot price on the latest trading day held", unit, 2)
+
+
+# chain 910 (session 23120, the thirteenth thirty's oe04, a bank power trader's "What did WTI average in the first half of 2025, against the
+# second half?", and oe02, "On how many trading days of 2025 did Henry Hub settle above $4 per MMBtu?", each given the year's mean). A half or a
+# quarter of a year is read as a span of its months: two parts of one year named are set the later against the earlier; one part named is set
+# against the same part a year before, as a span of months is. A count of trading days asked against a level in dollars ("how many ... days
+# ... above $4") is given first, for the period and the period it is set against; the mean follows
+PARTS = {"first half": (1, 6), "second half": (7, 12), "h1": (1, 6), "h2": (7, 12), "first quarter": (1, 3), "second quarter": (4, 6),
+         "third quarter": (7, 9), "fourth quarter": (10, 12), "q1": (1, 3), "q2": (4, 6), "q3": (7, 9), "q4": (10, 12)}
+PART_RE = re.compile(r"\b(" + "|".join(sorted(PARTS, key=len, reverse=True)) + r")\b(?: of(?: the year)?)?(?: ((?:19|20)\d\d))?")
+LEVEL_RE = re.compile(r"\b(above|over|more than|higher than|exceed\w*|below|under|less than|lower than)\s+(?:usd\s*|\$\s*)(\d+(?:\.\d+)?)")
+COUNT_DAYS = re.compile(r"\bhow many (?:\w+ )?(?:trading )?(?:days|sessions)\b|\bnumber of (?:trading )?days\b")
+_period_of_one = period_of
+_compute_period_one = compute_period
+_numbers_one = numbers
+_card_period_one = card_period
+
+
+def _part_span(year, a, b, words):
+    months = [f"{year}-{k:02d}" for k in range(a, b + 1)]
+    return (months[0], months[-1], months, f"the {words} of {year}")
+
+
+def period_of(question):      # noqa: F811
+    q = re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())
+    found = [(m.group(1), m.group(2)) for m in PART_RE.finditer(q)]
+    if not found:
+        return _period_of_one(question)
+    years = sorted({int(y) for y in re.findall(r"\b((?:19|20)\d\d)\b", q)})
+    named = []
+    for part, y in found:
+        if y:
+            named.append((part, int(y)))
+        elif len(years) == 1:
+            named.append((part, years[0]))
+        else:
+            raise NoData(f"the question names the {part} without one year it belongs to; this answer reads a part of a year it can date")
+    words = {"h1": "first half", "h2": "second half", "q1": "first quarter", "q2": "second quarter", "q3": "third quarter", "q4": "fourth quarter"}
+    named = sorted({(y, PARTS[p], words.get(p, p)) for p, y in named})
+    if len(named) > 2:
+        raise NoData("the question names more than two parts of a year; this answer sets one against another")
+    y, (a, b), w = named[-1]
+    span = _part_span(y, a, b, w)
+    if len(named) == 1:
+        return "span", span
+    y0, (a0, b0), w0 = named[0]
+    return "span", span + (_part_span(y0, a0, b0, w0),)
+
+
+def compute_period(d, ent, per, in_dir, tbl="eia_fuel_spot_prices"):      # noqa: F811
+    kind, key = per
+    if kind == "span" and len(key) == 5:      # two parts named: the earlier is what the later is set against
+        first, last, months, label, other = key
+        rows, meta = _compute_period_one(d, ent, ("span", (first, last, months, label)), in_dir, tbl)
+        p0, p1 = pd.Period(other[0], "M"), pd.Period(other[1], "M")
+        a, b = p0.start_time.strftime("%Y-%m-%d"), p1.end_time.strftime("%Y-%m-%d")
+        g = d[(d["day"] >= a) & (d["day"] <= b)]
+        rows = [r for r in rows if r["role"] == "period"] + [{"role": "period_before", "day": r["day"], "usd": float(r["value"]), "table": tbl,
+                                                               "read": r["retrieved_at"]} for _, r in g.iterrows()]
+        held = {r["day"][:7] for r in rows if r["role"] == "period_before"}
+        if not set(other[2]) <= held:
+            raise NoData(f"the table holds no trading day of {WHICH[ent][0]} in {', '.join(sorted(set(other[2]) - held))}")
+        meta["before"] = other[3]
+        meta["asks"] = f"What was the mean spot price of {WHICH[ent][0]} over {label}, how did it move, and against {other[3]}?"
+    else:
+        rows, meta = _compute_period_one(d, ent, per, in_dir, tbl)
+    return rows, meta
+
+
+_compute_120 = compute
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_120(in_dir, question)
+    q = (question or "").lower()
+    lv = LEVEL_RE.search(q)
+    if "label" in meta and COUNT_DAYS.search(q):
+        if not lv:
+            raise NoData("the question counts days and names no level in dollars; this answer counts the trading days above or below a level named")
+        way = "below" if lv.group(1) in ("below", "under", "less than", "lower than") else "above"
+        for r in rows:
+            r["level_usd"], r["level_way"] = float(lv.group(2)), way
+        meta["level"] = (way, float(lv.group(2)))
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_one(rows)
+    if rows and "level_usd" in rows[0] and "days" in out:
+        x, way = rows[0]["level_usd"], rows[0]["level_way"]
+
+        def past(v):
+            return v > x if way == "above" else v < x
+        out["days_past"] = sum(1 for r in rows if r["role"] == "period" and past(r["usd"]))
+        out["days_past_before"] = sum(1 for r in rows if r["role"] == "period_before" and past(r["usd"]))
+    return out
+
+
+def card_period(rows, meta, n):      # noqa: F811
+    out = _card_period_one(rows, meta, n)
+    if meta.get("level"):
+        name, unit, _ = WHICH[meta["entity"]]
+        way, x = meta["level"]
+        lead = (f"{name} settled {way} USD {fmt(x, 2)} {unit[4:]} on {fmt(n['days_past'], 0)} of the {fmt(n['days'], 0)} trading days of {meta['label']}"
+                + (f", against {fmt(n['days_past_before'], 0)} of {fmt(n['days_before'], 0)} in {meta['before']}" if n["days_before"] else ""))
+        rest = out["subtitle"].split(" averaged ", 1)
+        out["subtitle"] = lead + ("; it averaged " + rest[1] if len(rest) == 2 else "")
+    return out
+
+
+PY = PY.replace('''    sys.exit(0)
+''', '''    if "level_usd" in d.columns and d["level_usd"].notna().any():      # session 23120: the trading days past a level named
+        x, way = float(d["level_usd"].dropna().iloc[0]), d["level_way"].dropna().iloc[0]
+        past = (d["usd"] > x) if way == "above" else (d["usd"] < x)
+        print("days_past=%d" % (past & (d["role"] == "period")).sum())
+        print("days_past_before=%d" % (past & (d["role"] == "period_before")).sum())
+    sys.exit(0)
+''', 1)
+
+
+# chain 910 (session 23179, the sixteenth thirty's re04, a power trader's "What was the largest one-day move in the Henry Hub spot price during
+# the first quarter of 2025, and on which day did it come?", given the quarter's mean, high and low). A month, a year or a span read by this
+# answer gives, when the largest one-day move is asked, the largest change from one trading day of the period to the next (days without a
+# published value are skipped, so a Monday is set against the Friday before): the largest either way, with the largest rise and the largest
+# fall beside it; a rise or a fall asked leads. A tie goes to the earlier day. The first trading day of the period is not set against the day
+# before the period
+MOVE_DAY_179 = re.compile(r"\bone[- ]day\b|\bsingle[- ]day\b|\bdaily (?:move|change|swing|jump|rise|gain|increase|fall|drop|decline|decrease)|"
+                          r"\bday[- ](?:to|over|on)[- ]day\b|\bin (?:a single|one|a) (?:trading )?day\b|\bfrom one (?:trading )?day to the next\b")
+MOVE_BIG_179 = re.compile(r"\b(?:largest|biggest|greatest|sharpest|steepest|widest|most)\b")
+MOVE_RISE_179 = re.compile(r"\b(?:rise|rose|gain|increase|jump|spike|climb|up)\b")
+MOVE_FALL_179 = re.compile(r"\b(?:fall|fell|drop|decline|decrease|plunge|slide|down)\b")
+_compute_179 = compute
+_numbers_179 = numbers
+_card_period_179 = card_period
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    rows, meta = _compute_179(in_dir, question)
+    q = (question or "").lower()
+    if not (MOVE_DAY_179.search(q) and MOVE_BIG_179.search(q)):
+        return rows, meta
+    if "label" not in meta:
+        raise NoData("the question asks for the largest one-day move and names no month, year or part of a year; this answer reads the moves within "
+                     "a period named")
+    rise, fall = bool(MOVE_RISE_179.search(q)), bool(MOVE_FALL_179.search(q))
+    asked = "rise" if rise and not fall else "fall" if fall and not rise else "move"
+    for r in rows:
+        r["move_asked"] = asked
+    meta["move_asked"] = asked
+    return rows, meta
+
+
+def numbers(rows):      # noqa: F811
+    out = _numbers_179(rows)
+    if not rows or "move_asked" not in rows[0] or "days" not in out:
+        return out
+    g = sorted([r for r in rows if r["role"] == "period"], key=lambda r: r["day"])
+    if len(g) < 2:
+        raise NoData("the period holds one trading day, so no one-day move")
+    steps = [(g[i]["usd"] - g[i - 1]["usd"], g[i]["day"], g[i - 1]["day"], g[i - 1]["usd"]) for i in range(1, len(g))]
+    big = min(steps, key=lambda s: (-abs(s[0]), s[1]))
+    up = min(steps, key=lambda s: (-s[0], s[1]))
+    dn = min(steps, key=lambda s: (s[0], s[1]))
+    for k, s in (("largest_move", big), ("largest_rise", up), ("largest_fall", dn)):
+        out.update({f"{k}_usd": round(s[0], 6), f"{k}_day": s[1], f"{k}_from_day": s[2],
+                    f"{k}_pct": round(s[0] / s[3] * 100, 6) if s[3] else None})
+    out["day_moves"] = len(steps)
+    return out
+
+
+def card_period(rows, meta, n):      # noqa: F811
+    out = _card_period_179(rows, meta, n)
+    if not meta.get("move_asked"):
+        return out
+    name, unit, _ = WHICH[meta["entity"]]
+    u = unit[4:]
+
+    def said(k):
+        way = "a rise" if n[f"{k}_usd"] > 0 else "a fall" if n[f"{k}_usd"] < 0 else "no change"
+        pct = f" ({fmt(abs(n[f'{k}_pct']), 1)}%)" if n[f"{k}_pct"] is not None else ""
+        return f"{way} of USD {fmt(abs(n[f'{k}_usd']), 2)} {u}{pct} on {n[f'{k}_day']}, from the trading day before, {n[f'{k}_from_day']}"
+    first = {"move": "largest_move", "rise": "largest_rise", "fall": "largest_fall"}[meta["move_asked"]]
+    what = {"move": "largest one-day move", "rise": "largest one-day rise", "fall": "largest one-day fall"}[meta["move_asked"]]
+    lead = f"{name}'s {what} over the {fmt(n['days'], 0)} trading days of {meta['label']} was {said(first)}"
+    others = [k for k in ("largest_rise", "largest_fall") if k != first and n[k + "_day"] != n[first + "_day"]]
+    if others:
+        lead += "; " + "; ".join(f"its {k.replace('_', ' ')} USD {fmt(abs(n[k + '_usd']), 2)}"
+                                 + (f" ({fmt(abs(n[k + '_pct']), 1)}%)" if n[k + "_pct"] is not None else "") + f" on {n[k + '_day']}" for k in others)
+    rest = out["subtitle"].split(" averaged ", 1)
+    out["subtitle"] = lead + ("; it averaged " + rest[1] if len(rest) == 2 else "")
+    out["why"] += (f" A one-day move is the change from one trading day of {meta['label']} to the next held ({fmt(n['day_moves'], 0)} moves): a day "
+                   "after a weekend or a holiday is set against the last trading day before it, and the first trading day of the period is not set "
+                   "against the day before the period.")
+    return out
+
+
+PY = PY.replace('''    sys.exit(0)
+''', '''    if "move_asked" in d.columns:      # session 23179: the largest move from one trading day of the period to the next
+        s = g["usd"].diff().iloc[1:]
+        prev = g["usd"].shift(1).iloc[1:]
+        big = s.abs().idxmax()
+        print("largest_move_usd=%.3f" % s[big])
+        print("largest_rise_usd=%.3f" % s.max())
+        print("largest_fall_usd=%.3f" % s.min())
+        print("largest_move_pct=%.6f" % (s[big] / prev[big] * 100))
+    sys.exit(0)
+''', 1)

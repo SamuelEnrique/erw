@@ -1,0 +1,35 @@
+# Chain 920, q890: How much power plant capacity was out of service in the first half of December 2026, against the same days of 2025, and of which fuel?
+# Built by docs/state/c920/answers/build_au.py, 2026-12-16T20:17:46Z
+# Careful: In part: the table holds CAISO and SPP only. Capacity out (MW, hourly), 1 to 15 December of each year (UTC), the hours held in both: CAISO by forced and planned, SPP by fuel.
+# generation_outages_hourly: Retrieved: 20261216T025941Z (UTC) by warehouse/connectors/grid_outages.py
+# generation_outages_hourly: Source: spp:CAP-GEN-OUTAGE Southwest Power Pool (SPP), Capacity of Generation on Outage, https://portal.spp.org/pages/capacity-of-generation-on-outage; caiso:CURTAILED-NONOP-GEN California Independent System Operator (CAISO), Curtailed and Non-Operational Generator Prior Trade Date Report, https://www.caiso.com/documents/curtailed-non-operational-generator-prior-trade-date-report-20261118.xlsx
+# generation_outages_hourly: File holds 1195572 rows, 2016-10-07T05:00:00Z to 2026-12-16T05:00:00Z (: 1195572 rows, 2016-10-07T05:00:00Z to 2026-12-16T05:00:00Z, 4 entities). This run wrote 8568 rows: 72 new, 8496 replacing earlier rows with the same (entity, variable, ts_utc); 1187004 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/outp
+table,entity,variable,ts_utc,value,role,label
+generation_outages_hourly,caiso,outage_mw_forced,2025-12-01T00:00:00Z,16281.344209302328,"mean, 1 to 15 December",caiso forced 2025
+generation_outages_hourly,caiso,outage_mw_forced,2026-12-01T00:00:00Z,15201.866351744184,"mean, 1 to 15 December",caiso forced 2026
+generation_outages_hourly,caiso,outage_mw_planned,2025-12-01T00:00:00Z,3683.9541860465115,"mean, 1 to 15 December",caiso planned 2025
+generation_outages_hourly,caiso,outage_mw_planned,2026-12-01T00:00:00Z,5210.914241279069,"mean, 1 to 15 December",caiso planned 2026
+generation_outages_hourly,caiso,outage_mw_total,2025-12-01T00:00:00Z,19965.298412790697,"mean, 1 to 15 December",caiso total 2025
+generation_outages_hourly,caiso,outage_mw_total,2026-12-01T00:00:00Z,20412.78057848837,"mean, 1 to 15 December",caiso total 2026
+generation_outages_hourly,spp,outage_mw_coal,2025-12-01T00:00:00Z,3251.3577777777778,"mean, 1 to 15 December",spp coal 2025
+generation_outages_hourly,spp,outage_mw_coal,2026-12-01T00:00:00Z,4185.391666666667,"mean, 1 to 15 December",spp coal 2026
+generation_outages_hourly,spp,outage_mw_gas,2025-12-01T00:00:00Z,10781.1045,"mean, 1 to 15 December",spp gas 2025
+generation_outages_hourly,spp,outage_mw_gas,2026-12-01T00:00:00Z,12995.569222222222,"mean, 1 to 15 December",spp gas 2026
+generation_outages_hourly,spp,outage_mw_hydro,2025-12-01T00:00:00Z,735.7488888888888,"mean, 1 to 15 December",spp hydro 2025
+generation_outages_hourly,spp,outage_mw_hydro,2026-12-01T00:00:00Z,466.5444444444444,"mean, 1 to 15 December",spp hydro 2026
+generation_outages_hourly,spp,outage_mw_nuclear,2025-12-01T00:00:00Z,0.0,"mean, 1 to 15 December",spp nuclear 2025
+generation_outages_hourly,spp,outage_mw_nuclear,2026-12-01T00:00:00Z,567.1666666666666,"mean, 1 to 15 December",spp nuclear 2026
+generation_outages_hourly,spp,outage_mw_oil,2025-12-01T00:00:00Z,143.9388888888889,"mean, 1 to 15 December",spp oil 2025
+generation_outages_hourly,spp,outage_mw_oil,2026-12-01T00:00:00Z,146.27277777777778,"mean, 1 to 15 December",spp oil 2026
+generation_outages_hourly,spp,outage_mw_other,2025-12-01T00:00:00Z,343.70845833333334,"mean, 1 to 15 December",spp other 2025
+generation_outages_hourly,spp,outage_mw_other,2026-12-01T00:00:00Z,624.1345916666668,"mean, 1 to 15 December",spp other 2026
+generation_outages_hourly,spp,outage_mw_solar,2025-12-01T00:00:00Z,858.247222222222,"mean, 1 to 15 December",spp solar 2025
+generation_outages_hourly,spp,outage_mw_solar,2026-12-01T00:00:00Z,800.1533333333334,"mean, 1 to 15 December",spp solar 2026
+generation_outages_hourly,spp,outage_mw_total,2025-12-01T00:00:00Z,16392.72390277778,"mean, 1 to 15 December",spp total 2025
+generation_outages_hourly,spp,outage_mw_total,2026-12-01T00:00:00Z,20703.661036111112,"mean, 1 to 15 December",spp total 2026
+generation_outages_hourly,spp,outage_mw_waste_disposal,2025-12-01T00:00:00Z,2.686111111111111,"mean, 1 to 15 December",spp waste_disposal 2025
+generation_outages_hourly,spp,outage_mw_waste_disposal,2026-12-01T00:00:00Z,0.7366666666666666,"mean, 1 to 15 December",spp waste_disposal 2026
+generation_outages_hourly,spp,outage_mw_waste_heat,2025-12-01T00:00:00Z,0.0,"mean, 1 to 15 December",spp waste_heat 2025
+generation_outages_hourly,spp,outage_mw_waste_heat,2026-12-01T00:00:00Z,0.0,"mean, 1 to 15 December",spp waste_heat 2026
+generation_outages_hourly,spp,outage_mw_wind,2025-12-01T00:00:00Z,238.83205555555557,"mean, 1 to 15 December",spp wind 2025
+generation_outages_hourly,spp,outage_mw_wind,2026-12-01T00:00:00Z,717.1083333333333,"mean, 1 to 15 December",spp wind 2026

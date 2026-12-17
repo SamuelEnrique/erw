@@ -1,0 +1,32 @@
+# Chain 920, q657: Which region of the UK added the most solar capacity in the newest year held?
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
+# Careful: DESNZ, Regional Renewable Statistics: installed solar capacity at 31 December, MW, by region (England's nine, Scotland, Wales, Northern Ireland; 'other sites' not placed in a region left out), end of 2025 less end of 2024 (2025 the newest). Rows: the changes, built from the table, and each region's capacity at the end of 2025.
+# desnz_regional_renewable_capacity_annual: Retrieved: 20261025T130035Z (UTC) by warehouse/connectors/desnz_regional_renewable_capacity.py; the workbook retrieved 2026-10-25T12:56:48Z; last modified 2026-09-28T13:43:02Z
+# desnz_regional_renewable_capacity_annual: Source: desnz:regional_renewable_capacity_2003_2025 Department for Energy Security and Net Zero, Regional Renewable Statistics: Regional installed capacity MW 2003-2025
+# desnz_regional_renewable_capacity_annual: File holds 3157 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_regional_renewable_capacity_annual,desnz_rc:east_midlands:solar,capacity_added,2025-01-01T00:00:00Z,222.88099999999986,add,east_midlands
+desnz_regional_renewable_capacity_annual,desnz_rc:east_of_england:solar,capacity_added,2025-01-01T00:00:00Z,368.6510000000003,add,east_of_england
+desnz_regional_renewable_capacity_annual,desnz_rc:london:solar,capacity_added,2025-01-01T00:00:00Z,44.02199999999999,add,london
+desnz_regional_renewable_capacity_annual,desnz_rc:north_east:solar,capacity_added,2025-01-01T00:00:00Z,47.43299999999999,add,north_east
+desnz_regional_renewable_capacity_annual,desnz_rc:north_west:solar,capacity_added,2025-01-01T00:00:00Z,106.93799999999999,add,north_west
+desnz_regional_renewable_capacity_annual,desnz_rc:northern_ireland:solar,capacity_added,2025-01-01T00:00:00Z,-1.434000000000026,add,northern_ireland
+desnz_regional_renewable_capacity_annual,desnz_rc:scotland:solar,capacity_added,2025-01-01T00:00:00Z,106.23700000000008,add,scotland
+desnz_regional_renewable_capacity_annual,desnz_rc:south_east:solar,capacity_added,2025-01-01T00:00:00Z,735.1759999999999,add,south_east
+desnz_regional_renewable_capacity_annual,desnz_rc:south_west:solar,capacity_added,2025-01-01T00:00:00Z,375.5970000000002,add,south_west
+desnz_regional_renewable_capacity_annual,desnz_rc:wales:solar,capacity_added,2025-01-01T00:00:00Z,138.94000000000005,add,wales
+desnz_regional_renewable_capacity_annual,desnz_rc:west_midlands:solar,capacity_added,2025-01-01T00:00:00Z,140.664,add,west_midlands
+desnz_regional_renewable_capacity_annual,desnz_rc:yorkshire_humber:solar,capacity_added,2025-01-01T00:00:00Z,143.91599999999994,add,yorkshire_humber
+desnz_regional_renewable_capacity_annual,desnz_rc:uk:solar,capacity_added,2025-01-01T00:00:00Z,2485.0600000000013,uk,uk
+desnz_regional_renewable_capacity_annual,desnz_rc:east_midlands:solar,capacity,2025-01-01T00:00:00Z,2565.265,cap25,east_midlands
+desnz_regional_renewable_capacity_annual,desnz_rc:east_of_england:solar,capacity,2025-01-01T00:00:00Z,3457.333,cap25,east_of_england
+desnz_regional_renewable_capacity_annual,desnz_rc:london:solar,capacity,2025-01-01T00:00:00Z,386.666,cap25,london
+desnz_regional_renewable_capacity_annual,desnz_rc:north_east:solar,capacity,2025-01-01T00:00:00Z,471.06,cap25,north_east
+desnz_regional_renewable_capacity_annual,desnz_rc:north_west:solar,capacity,2025-01-01T00:00:00Z,992.997,cap25,north_west
+desnz_regional_renewable_capacity_annual,desnz_rc:northern_ireland:solar,capacity,2025-01-01T00:00:00Z,399.53,cap25,northern_ireland
+desnz_regional_renewable_capacity_annual,desnz_rc:scotland:solar,capacity,2025-01-01T00:00:00Z,847.128,cap25,scotland
+desnz_regional_renewable_capacity_annual,desnz_rc:south_east:solar,capacity,2025-01-01T00:00:00Z,3674.633,cap25,south_east
+desnz_regional_renewable_capacity_annual,desnz_rc:south_west:solar,capacity,2025-01-01T00:00:00Z,4397.657,cap25,south_west
+desnz_regional_renewable_capacity_annual,desnz_rc:wales:solar,capacity,2025-01-01T00:00:00Z,1705.348,cap25,wales
+desnz_regional_renewable_capacity_annual,desnz_rc:west_midlands:solar,capacity,2025-01-01T00:00:00Z,1674.941,cap25,west_midlands
+desnz_regional_renewable_capacity_annual,desnz_rc:yorkshire_humber:solar,capacity,2025-01-01T00:00:00Z,1231.071,cap25,yorkshire_humber

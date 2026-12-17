@@ -1,0 +1,31 @@
+# Chain 920, q1211: How many data hosting businesses were there in America in 2023, against 2012, and how many people did each employ on average?
+# Built by docs/state/c920/answers/build_bk.py, 2026-12-17T02:37:28Z
+# Careful: Census Bureau, County Business Patterns, NAICS 518210 (data processing, hosting and related services; from 2022 also computing infrastructure providers, so 2022 on is not strictly the same industry), establishments (a site, not a company) and employment in mid-March, the states and DC summed. The Bureau adds noise to employment.
+# census_cbp_hosting_annual: Retrieved: 20261024T002622Z (UTC) by warehouse/connectors/census_cbp_hosting.py; the latest file retrieved 2026-10-24T00:25:35Z
+# census_cbp_hosting_annual: Source: census:cbp_state_518210 U.S. Census Bureau, County Business Patterns, state files, https://www2.census.gov/programs-surveys/cbp/datasets/
+# census_cbp_hosting_annual: File holds 1836 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+census_cbp_hosting_annual,census_cbp_518210:us,employment,2012-01-01T00:00:00Z,433438.0,the states and DC summed: employment,2012
+census_cbp_hosting_annual,census_cbp_518210:us,employment,2013-01-01T00:00:00Z,478933.0,the states and DC summed: employment,2013
+census_cbp_hosting_annual,census_cbp_518210:us,employment,2014-01-01T00:00:00Z,525043.0,the states and DC summed: employment,2014
+census_cbp_hosting_annual,census_cbp_518210:us,employment,2015-01-01T00:00:00Z,539171.0,the states and DC summed: employment,2015
+census_cbp_hosting_annual,census_cbp_518210:us,employment,2016-01-01T00:00:00Z,462391.0,the states and DC summed: employment,2016
+census_cbp_hosting_annual,census_cbp_518210:us,employment,2017-01-01T00:00:00Z,525528.0,the states and DC summed: employment,2017
+census_cbp_hosting_annual,census_cbp_518210:us,employment,2018-01-01T00:00:00Z,546889.0,the states and DC summed: employment,2018
+census_cbp_hosting_annual,census_cbp_518210:us,employment,2019-01-01T00:00:00Z,552937.0,the states and DC summed: employment,2019
+census_cbp_hosting_annual,census_cbp_518210:us,employment,2020-01-01T00:00:00Z,557409.0,the states and DC summed: employment,2020
+census_cbp_hosting_annual,census_cbp_518210:us,employment,2021-01-01T00:00:00Z,552789.0,the states and DC summed: employment,2021
+census_cbp_hosting_annual,census_cbp_518210:us,employment,2022-01-01T00:00:00Z,570188.0,the states and DC summed: employment,2022
+census_cbp_hosting_annual,census_cbp_518210:us,employment,2023-01-01T00:00:00Z,629527.0,the states and DC summed: employment,2023
+census_cbp_hosting_annual,census_cbp_518210:us,establishments,2012-01-01T00:00:00Z,13950.0,the states and DC summed: establishments,2012
+census_cbp_hosting_annual,census_cbp_518210:us,establishments,2013-01-01T00:00:00Z,14276.0,the states and DC summed: establishments,2013
+census_cbp_hosting_annual,census_cbp_518210:us,establishments,2014-01-01T00:00:00Z,13903.0,the states and DC summed: establishments,2014
+census_cbp_hosting_annual,census_cbp_518210:us,establishments,2015-01-01T00:00:00Z,13599.0,the states and DC summed: establishments,2015
+census_cbp_hosting_annual,census_cbp_518210:us,establishments,2016-01-01T00:00:00Z,13566.0,the states and DC summed: establishments,2016
+census_cbp_hosting_annual,census_cbp_518210:us,establishments,2017-01-01T00:00:00Z,17597.0,the states and DC summed: establishments,2017
+census_cbp_hosting_annual,census_cbp_518210:us,establishments,2018-01-01T00:00:00Z,17526.0,the states and DC summed: establishments,2018
+census_cbp_hosting_annual,census_cbp_518210:us,establishments,2019-01-01T00:00:00Z,17297.0,the states and DC summed: establishments,2019
+census_cbp_hosting_annual,census_cbp_518210:us,establishments,2020-01-01T00:00:00Z,17273.0,the states and DC summed: establishments,2020
+census_cbp_hosting_annual,census_cbp_518210:us,establishments,2021-01-01T00:00:00Z,17297.0,the states and DC summed: establishments,2021
+census_cbp_hosting_annual,census_cbp_518210:us,establishments,2022-01-01T00:00:00Z,17539.0,the states and DC summed: establishments,2022
+census_cbp_hosting_annual,census_cbp_518210:us,establishments,2023-01-01T00:00:00Z,18544.0,the states and DC summed: establishments,2023

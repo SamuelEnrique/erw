@@ -1,0 +1,390 @@
+{
+ "id": "pipe_gas_map",
+ "kind": "tiles",
+ "title": "Gas-fired plants under construction or built and waiting to start, by state, September 2026",
+ "titleLines": 3,
+ "source": "Source: EIA's monthly list of planned generators (EIA-860M), September 2026, via ERW (generator_pipeline_by_grid). Nameplate GW of batteries and of gas-fired plants not yet running. Planned is not built. Grey: none.",
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " GW",
+  "series": 0,
+  "words": "GW of gas being built\nor ready to start"
+ },
+ "cols": 11,
+ "rowsN": 8,
+ "tileMax": 5.0,
+ "tiles": [
+  {
+   "code": "TX",
+   "name": "Texas",
+   "col": 3,
+   "row": 7,
+   "value": 5.3821,
+   "display": "5.4"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "col": 5,
+   "row": 6,
+   "value": 1.6546,
+   "display": "1.7"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "col": 3,
+   "row": 6,
+   "value": 0.867,
+   "display": "0.9"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "col": 5,
+   "row": 4,
+   "value": 0.8152,
+   "display": "0.8"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "col": 5,
+   "row": 5,
+   "value": 0.7778,
+   "display": "0.8"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "col": 1,
+   "row": 5,
+   "value": 0.689,
+   "display": "0.7"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "col": 4,
+   "row": 4,
+   "value": 0.6209,
+   "display": "0.6"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "col": 8,
+   "row": 7,
+   "value": 0.612,
+   "display": "0.6"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "col": 7,
+   "row": 6,
+   "value": 0.4888,
+   "display": "0.5"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "col": 2,
+   "row": 4,
+   "value": 0.478,
+   "display": "0.5"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "col": 1,
+   "row": 3,
+   "value": 0.416,
+   "display": "0.4"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "col": 3,
+   "row": 3,
+   "value": 0.1316,
+   "display": "0.1"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "col": 4,
+   "row": 5,
+   "value": 0.0693,
+   "display": "0.1"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "col": 2,
+   "row": 5,
+   "value": 0.06,
+   "display": "0.1"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "col": 3,
+   "row": 5,
+   "value": 0.027,
+   "display": "<0.1"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "col": 7,
+   "row": 2,
+   "value": 0.015,
+   "display": "<0.1"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "col": 5,
+   "row": 2,
+   "value": 0.0082,
+   "display": "<0.1"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "col": 4,
+   "row": 2,
+   "value": 0.0075,
+   "display": "<0.1"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "col": 3,
+   "row": 4,
+   "value": 0.0075,
+   "display": "<0.1"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "col": 1,
+   "row": 4,
+   "value": 0.0075,
+   "display": "<0.1"
+  },
+  {
+   "code": "DC",
+   "name": "Washington DC",
+   "col": 8,
+   "row": 5,
+   "value": 0.0057,
+   "display": "<0.1"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "col": 8,
+   "row": 2,
+   "value": 0.0026,
+   "display": "<0.1"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "col": 7,
+   "row": 3,
+   "value": 0.0025,
+   "display": "<0.1"
+  }
+ ],
+ "missing": [
+  {
+   "code": "NH",
+   "col": 10,
+   "row": 1
+  },
+  {
+   "code": "MD",
+   "col": 8,
+   "row": 4
+  },
+  {
+   "code": "OH",
+   "col": 6,
+   "row": 3
+  },
+  {
+   "code": "VA",
+   "col": 7,
+   "row": 4
+  },
+  {
+   "code": "NJ",
+   "col": 8,
+   "row": 3
+  },
+  {
+   "code": "WA",
+   "col": 0,
+   "row": 2
+  },
+  {
+   "code": "HI",
+   "col": 0,
+   "row": 7
+  },
+  {
+   "code": "ID",
+   "col": 1,
+   "row": 2
+  },
+  {
+   "code": "ME",
+   "col": 10,
+   "row": 0
+  },
+  {
+   "code": "MT",
+   "col": 2,
+   "row": 2
+  },
+  {
+   "code": "IN",
+   "col": 5,
+   "row": 3
+  },
+  {
+   "code": "LA",
+   "col": 4,
+   "row": 6
+  },
+  {
+   "code": "WI",
+   "col": 6,
+   "row": 2
+  },
+  {
+   "code": "WY",
+   "col": 2,
+   "row": 3
+  },
+  {
+   "code": "VT",
+   "col": 9,
+   "row": 1
+  },
+  {
+   "code": "ND",
+   "col": 3,
+   "row": 2
+  },
+  {
+   "code": "DE",
+   "col": 9,
+   "row": 4
+  },
+  {
+   "code": "SC",
+   "col": 7,
+   "row": 5
+  },
+  {
+   "code": "NC",
+   "col": 6,
+   "row": 5
+  },
+  {
+   "code": "AK",
+   "col": 0,
+   "row": 0
+  },
+  {
+   "code": "IA",
+   "col": 4,
+   "row": 3
+  },
+  {
+   "code": "CA",
+   "col": 0,
+   "row": 4
+  },
+  {
+   "code": "AL",
+   "col": 6,
+   "row": 6
+  },
+  {
+   "code": "OR",
+   "col": 0,
+   "row": 3
+  },
+  {
+   "code": "RI",
+   "col": 9,
+   "row": 2
+  },
+  {
+   "code": "WV",
+   "col": 6,
+   "row": 4
+  },
+  {
+   "code": "MA",
+   "col": 10,
+   "row": 2
+  },
+  {
+   "code": "CT",
+   "col": 9,
+   "row": 3
+  }
+ ],
+ "summary": {
+  "display": "13.1 GW",
+  "name": "the US"
+ },
+ "legend": {
+  "fall": "",
+  "rise": "GW: lightest 0, darkest 5 and over. Grey: none"
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q714",
+  "gw_by_state": {
+   "MO": 0.6209,
+   "OK": 0.867,
+   "TX": 5.3821,
+   "FL": 0.612,
+   "KY": 0.8152,
+   "MI": 0.015,
+   "MN": 0.0075,
+   "MS": 1.6546,
+   "NV": 0.416,
+   "NY": 0.0026,
+   "UT": 0.0075,
+   "DC": 0.0057,
+   "IL": 0.008199999999999999,
+   "PA": 0.0025,
+   "CO": 0.478,
+   "GA": 0.4888,
+   "AZ": 0.689,
+   "AR": 0.0693,
+   "KS": 0.027,
+   "NE": 0.0075,
+   "NM": 0.06,
+   "SD": 0.1316,
+   "TN": 0.7777999999999999
+  }
+ }
+}

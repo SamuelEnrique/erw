@@ -1,0 +1,62 @@
+30 new questions against 620 earlier
+na02 0.67 thirty_k_c910.json:md03
+   new: In how many 15-minute intervals of 2025 did ERCOT's real-time price at the Houston hub go above $1,000/MWh?
+   old: How many 15-minute intervals of 2025 saw ERCOT North's real-time price above USD 1,000 per MWh?
+na03 0.58 twenty_b_c910.json:m06
+   new: What did ERCOT's ECRS clear at on average in 2025, against 2024, in $/MW-hr?
+   old: What did ECRS pay on average in ERCOT in 2025 against 2024, in dollars per MW per hour?
+na04 0.54 twenty_d_c910.json:p20
+   new: Which month of 2025 had the widest evening price premium at ERCOT's West hub?
+   old: How far did the evening price premium at ERCOT's West hub move from 2021 to 2025?
+nb02 0.59 thirty_d_c910.json:fc04
+   new: Over the last twelve months, what did a flat 100 MW load in CAISO pay for day-ahead energy, and how many tons of CO2 did it carry at the average rate?
+   old: How many tons of CO2 would a flat 100 MW load have carried in CAISO over the last twelve months at the grid's average rate, against ERCOT?
+nb03 0.50 thirty_c910.json:l06
+   new: Of the projects that entered SPP's interconnection queue in 2018, how many withdrew and how many reached operation?
+   old: Of the projects that have left ERCOT's interconnection queue, what share reached operation and what share withdrew?
+nc02 0.75 twenty_d_c910.json:p06
+   new: Which state added the most battery storage MW in 2025, and how many?
+   old: Which state added the most battery storage in 2025 per capita?
+nc04 0.82 thirty_c910.json:v02
+   new: By MW, what share of ERCOT's active interconnection queue is storage, against solar and gas?
+   old: How many MW of battery storage are active in ERCOT's interconnection queue, against solar and against gas?
+nd01 0.90 sixty_c840.json:s10
+   new: How many hours of 2025 had a negative day-ahead price at CAISO's SP15 hub?
+   old: In how many hours of 2025 was the day-ahead price at CAISO's SP15 hub negative?
+nd02 0.64 thirty_d_c910.json:fa04
+   new: How much wind and solar did CAISO curtail in 2025, and what was that energy worth at the day-ahead price in the hours it was curtailed?
+   old: In the hours CAISO curtailed wind or solar in 2025, what was the average day-ahead price at SP15?
+nd03 0.67 thirty_h_c910.json:jc05
+   new: What did commercial customers in Virginia pay for electricity on average in 2025, in cents per kWh?
+   old: What do commercial customers pay per kWh for electricity in Virginia?
+nd04 0.58 twenty_c840d.json:f09
+   new: How many MW of large loads were observed running in ERCOT in its latest report, against the report a year before?
+   old: How many MW of large load were observed running in ERCOT in its latest report?
+ne01 0.56 thirty_g_c910.json:ib03
+   new: What was the average day-ahead minus real-time spread at ERCOT's West hub in July 2025, by hour of the day?
+   old: What was the spread between the highest and the lowest day-ahead hour at ERCOT's West hub on an average day in 2025?
+ne02 0.56 thirty_j_c910.json:lb05
+   new: How did SP15's average day-ahead price over June to August 2025 compare with NP15's?
+   old: How did ERCOT North's average day-ahead price over June to August 2025 compare with the same months of 2024?
+ne03 0.80 thirty_b_c910.json:n02
+   new: What was the highest real-time price at ERCOT's hub average in 2025, and in which interval?
+   old: What was the highest real-time price at ERCOT's hub average in 2025, and on what day?
+ne05 0.64 thirty_c_c910.json:y06
+   new: Where did Lower 48 working gas in storage stand in the latest week, against the five-year average?
+   old: How much working gas is in US storage in the latest week, against the five-year average?
+nf01 0.52 thirty_i_c910.json:kc01
+   new: If we had run a 200 MW data center flat in ERCOT through 2025, what would day-ahead energy have cost, and how many tons of CO2 at the grid's average rate?
+   old: For a 200 MW data center running around the clock in CAISO in 2025, what would day-ahead energy have cost, and how many tons of CO2 at the average rate?
+nf02 0.52 thirty_i_c910.json:kc07
+   new: A 100 MW load in CAISO running only from 8 a.m. to 8 p.m. every day of 2025: what did its day-ahead energy cost, and its CO2 in tons?
+   old: How many tons of CO2 would a 100 MW load running only from 10 a.m. to 3 p.m. in CAISO have been responsible for in 2025?
+nf03 0.50 thirty_b_c910.json:g06
+   new: How long are large loads in ERCOT waiting to be connected, by its latest report?
+   old: How many MW of large loads were still waiting for ERCOT's approval to energize in its latest report?
+nf04 0.89 thirty_c910.json:l08
+   new: What planning reserve margin did ERCOT's latest report give for summer 2027?
+   old: What is ERCOT's planning reserve margin for the summer of 2027 in its latest report?
+nf05 0.86 thirty_b_c910.json:d08
+   new: Which Texas county has the most battery storage MW operating, and how many?
+   old: Which county in Texas has the most battery storage operating?
+flagged at 0.5: 20

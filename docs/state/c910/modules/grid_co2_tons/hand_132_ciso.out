@@ -1,0 +1,17 @@
+eia930:CISO 2025 hours in the year 8760
+utc	co2_emissions_coal	hours 6504	sum_t 359.0806	million_t 0.000359
+utc	co2_emissions_consumed	hours 8616	sum_t 41911150.6795	million_t 41.911151
+utc	co2_emissions_exported	hours 8616	sum_t 897138.1377	million_t 0.897138
+utc	co2_emissions_generated	hours 8616	sum_t 32238676.9814	million_t 32.238677
+utc	co2_emissions_imported	hours 8616	sum_t 10569611.8357	million_t 10.569612
+utc	co2_emissions_natural_gas	hours 8616	sum_t 31465397.1193	million_t 31.465397
+utc	co2_emissions_oil	hours 7704	sum_t 313276.3208	million_t 0.313276
+utc	co2_emissions_other	hours 8616	sum_t 450442.4955	million_t 0.450442
+local UTC-8	co2_emissions_coal	hours 6512	sum_t 359.0806	million_t 0.000359
+local UTC-8	co2_emissions_consumed	hours 8616	sum_t 41907711.7027	million_t 41.907712
+local UTC-8	co2_emissions_exported	hours 8616	sum_t 897261.8549	million_t 0.897262
+local UTC-8	co2_emissions_generated	hours 8616	sum_t 32235039.8242	million_t 32.235040
+local UTC-8	co2_emissions_imported	hours 8616	sum_t 10569933.7333	million_t 10.569934
+local UTC-8	co2_emissions_natural_gas	hours 8616	sum_t 31461779.4190	million_t 31.461779
+local UTC-8	co2_emissions_oil	hours 7704	sum_t 313267.9963	million_t 0.313268
+local UTC-8	co2_emissions_other	hours 8616	sum_t 450431.3633	million_t 0.450431

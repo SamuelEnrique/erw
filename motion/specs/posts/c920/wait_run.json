@@ -1,0 +1,199 @@
+{
+ "id": "wait_run",
+ "kind": "run",
+ "title": "How long America's new power plants waited from asking to connect to the grid to switching on, by the year they started, 2000 to 2025",
+ "titleLines": 4,
+ "source": "Source: Berkeley Lab (Queued Up) via ERW (interconnection_durations_summary). Median months from an interconnection request to commercial operation, US, by the year the plant began operating. Finished plants only; the wait includes building.",
+ "x": [
+  "2000",
+  "2001",
+  "2002",
+  "2003",
+  "2004",
+  "2005",
+  "2006",
+  "2007",
+  "2008",
+  "2009",
+  "2010",
+  "2011",
+  "2012",
+  "2013",
+  "2014",
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2000"
+  },
+  {
+   "i": 5,
+   "label": "2005"
+  },
+  {
+   "i": 10,
+   "label": "2010"
+  },
+  {
+   "i": 15,
+   "label": "2015"
+  },
+  {
+   "i": 20,
+   "label": "2020"
+  },
+  {
+   "i": 25,
+   "label": "2025"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 72,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 24,
+   "label": "2 years"
+  },
+  {
+   "v": 48,
+   "label": "4"
+  },
+  {
+   "v": 72,
+   "label": "6 years"
+  }
+ ],
+ "series": [
+  {
+   "name": "",
+   "tone": "cardinal",
+   "values": [
+    8.25,
+    15.0,
+    27.1,
+    24.0,
+    28.3,
+    17.65,
+    22.5,
+    24.85,
+    21.5,
+    30.75,
+    33.4,
+    34.5,
+    31.25,
+    32.8,
+    47.1,
+    37.85,
+    42.0,
+    39.45,
+    42.95,
+    46.3,
+    44.85,
+    50.0,
+    57.95,
+    56.2,
+    61.4,
+    65.3
+   ]
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": " months",
+  "series": 0,
+  "words": "median wait"
+ },
+ "endWords": [
+  "65 months in 2025,",
+  "the most of every year held"
+ ],
+ "endAt": {
+  "px": 0.97,
+  "py": 0.75
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 5
+  }
+ },
+ "facts": {
+  "question": "q431",
+  "median_months": {
+   "2000": 8.25,
+   "2001": 15.0,
+   "2002": 27.1,
+   "2003": 24.0,
+   "2004": 28.3,
+   "2005": 17.65,
+   "2006": 22.5,
+   "2007": 24.85,
+   "2008": 21.5,
+   "2009": 30.75,
+   "2010": 33.4,
+   "2011": 34.5,
+   "2012": 31.25,
+   "2013": 32.8,
+   "2014": 47.1,
+   "2015": 37.85,
+   "2016": 42.0,
+   "2017": 39.45,
+   "2018": 42.95,
+   "2019": 46.3,
+   "2020": 44.85,
+   "2021": 50.0,
+   "2022": 57.95,
+   "2023": 56.2,
+   "2024": 61.4,
+   "2025": 65.3
+  },
+  "projects": {
+   "2000": 12.0,
+   "2001": 25.0,
+   "2002": 38.0,
+   "2003": 51.0,
+   "2004": 49.0,
+   "2005": 64.0,
+   "2006": 77.0,
+   "2007": 98.0,
+   "2008": 117.0,
+   "2009": 96.0,
+   "2010": 107.0,
+   "2011": 121.0,
+   "2012": 138.0,
+   "2013": 99.0,
+   "2014": 105.0,
+   "2015": 158.0,
+   "2016": 171.0,
+   "2017": 132.0,
+   "2018": 142.0,
+   "2019": 145.0,
+   "2020": 188.0,
+   "2021": 183.0,
+   "2022": 156.0,
+   "2023": 205.0,
+   "2024": 257.0,
+   "2025": 163.0
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
+ },
+ "frames": 300
+}

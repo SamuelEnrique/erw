@@ -1,0 +1,133 @@
+{
+ "id": "tx_sun_run",
+ "kind": "run",
+ "title": "Texas made 29% more electricity from the sun than from coal in the first nine months of 2026",
+ "titleLines": 3,
+ "source": "Source: EIA, net generation by state (monthly), via ERW (state_generation_mix_monthly). Texas, the whole state, January to September of each year. Solar first beat coal in a single month in March 2025.",
+ "x": [
+  "January to September 2015",
+  "January to September 2016",
+  "January to September 2017",
+  "January to September 2018",
+  "January to September 2019",
+  "January to September 2020",
+  "January to September 2021",
+  "January to September 2022",
+  "January to September 2023",
+  "January to September 2024",
+  "January to September 2025",
+  "January to September 2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2015"
+  },
+  {
+   "i": 2,
+   "label": "2017"
+  },
+  {
+   "i": 4,
+   "label": "2019"
+  },
+  {
+   "i": 6,
+   "label": "2021"
+  },
+  {
+   "i": 8,
+   "label": "2023"
+  },
+  {
+   "i": 10,
+   "label": "2025"
+  },
+  {
+   "i": 11,
+   "label": "2026"
+  }
+ ],
+ "yMax": 100.0,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 25,
+   "label": "25"
+  },
+  {
+   "v": 50,
+   "label": "50"
+  },
+  {
+   "v": 75,
+   "label": "75 billion kWh"
+  },
+  {
+   "v": 100,
+   "label": ""
+  }
+ ],
+ "series": [
+  {
+   "name": "sun",
+   "tone": "cardinal",
+   "values": [
+    0.297,
+    0.522,
+    1.689,
+    2.562,
+    3.422,
+    6.63,
+    11.29,
+    18.171,
+    22.206,
+    30.858,
+    51.386,
+    64.845
+   ]
+  },
+  {
+   "name": "coal",
+   "tone": "mark",
+   "values": [
+    96.298,
+    87.462,
+    101.714,
+    83.676,
+    71.75,
+    57.848,
+    69.34,
+    66.411,
+    55.006,
+    48.838,
+    52.514,
+    50.22
+   ]
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "billion kWh from the sun, Texas,"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q16",
+  "more_pct": 29.121890113414484
+ },
+ "frames": 300
+}

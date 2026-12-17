@@ -1,0 +1,17 @@
+# Chain 920, q951: How much electricity did Brazil make from the sun in 2026 so far, against the same months of 2025?
+# Built by docs/state/c920/answers/build_ax.py, 2026-12-16T21:34:14Z
+# Careful: ONS's hourly balance of Brazil's national interconnected system (SIN), MW each hour, 1 January to 21 October (UTC days) of each year; the share is solar over hydro, solar, thermal and wind. The system's own solar; rooftop panels are not in it.
+# ons_brazil_balance_hourly: Retrieved: 20261024T032831Z (UTC) by warehouse/connectors/ons_balance.py; the files retrieved 2020 2026-10-24T03:25:26Z; 2021 2026-10-24T03:25:27Z; 2022 2026-10-24T03:25:27Z; 2023 2026-10-24T03:25:28Z; 2024 2026-10-24T03:25:28Z; 2025 2026-10-24T03:25:29Z; 2026 2026-10-24T03:25:29Z
+# ons_brazil_balance_hourly: Source: ons:balanco_energia_subsistema ONS, open data, Balanco de Energia nos Subsistemas (hourly), https://dados.ons.org.br/dataset/balanco-energia-subsistema
+# ons_brazil_balance_hourly: File holds 1790640 rows, 2020-01-01T03:00:00Z to 2026-10-23T02:00:00Z. This run wrote 1790640 rows: 1790640 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+ons_brazil_balance_hourly,ons:SIN,"hydro, sum",2025-01-01T00:00:00Z,329888940.783,1 January to 21 October (MWh),2025
+ons_brazil_balance_hourly,ons:SIN,"solar, sum",2025-01-01T00:00:00Z,70889848.729,1 January to 21 October (MWh),2025
+ons_brazil_balance_hourly,ons:SIN,"thermal, sum",2025-01-01T00:00:00Z,68072016.3035,1 January to 21 October (MWh),2025
+ons_brazil_balance_hourly,ons:SIN,"wind, sum",2025-01-01T00:00:00Z,93660472.634,1 January to 21 October (MWh),2025
+ons_brazil_balance_hourly,ons:SIN,"load, sum",2025-01-01T00:00:00Z,559479106.72,1 January to 21 October (MWh),2025
+ons_brazil_balance_hourly,ons:SIN,"hydro, sum",2026-01-01T00:00:00Z,337186738.22,1 January to 21 October (MWh),2026
+ons_brazil_balance_hourly,ons:SIN,"solar, sum",2026-01-01T00:00:00Z,83113283.589,1 January to 21 October (MWh),2026
+ons_brazil_balance_hourly,ons:SIN,"thermal, sum",2026-01-01T00:00:00Z,64865105.288,1 January to 21 October (MWh),2026
+ons_brazil_balance_hourly,ons:SIN,"wind, sum",2026-01-01T00:00:00Z,85157482.898,1 January to 21 October (MWh),2026
+ons_brazil_balance_hourly,ons:SIN,"load, sum",2026-01-01T00:00:00Z,569313511.73,1 January to 21 October (MWh),2026

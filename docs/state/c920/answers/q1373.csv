@@ -1,0 +1,51 @@
+# Chain 920, q1373: In how many states did at least one new wind turbine enter service in 2025, against 2015, in the US wind turbine database of October 2026?
+# Built by docs/state/c920/answers/build_bs.py, 2026-12-17T05:40:03Z
+# Careful: The US Wind Turbine Database (USGS, Lawrence Berkeley National Laboratory and the American Clean Power Association), October 2026: each turbine's project year, by state. Turbines since taken down are not in it, so the count for 2015 is of turbines of that year still standing. Offshore turbines in federal waters carry no state and are counted apart.
+# uswtdb_wind_turbines: Retrieved: 20261021T183312Z (UTC) by warehouse/connectors/uswtdb.py; 8 requests of 30
+# uswtdb_wind_turbines: Source: usgs:uswtdb U.S. Geological Survey, Lawrence Berkeley National Laboratory and American Clean Power Association, U.S. Wind Turbine Database (API v1), https://energywind.usgs.gov/uswtdb/
+# uswtdb_wind_turbines: File holds 77839 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+uswtdb_wind_turbines,uswtdb:state:AK,turbines_project_year,2015-01-01T00:00:00Z,4.0,Alaska: turbines of project year 2015 standing in October 2026,AK 2015
+uswtdb_wind_turbines,uswtdb:state:AZ,turbines_project_year,2015-01-01T00:00:00Z,15.0,Arizona: turbines of project year 2015 standing in October 2026,AZ 2015
+uswtdb_wind_turbines,uswtdb:state:CA,turbines_project_year,2015-01-01T00:00:00Z,94.0,California: turbines of project year 2015 standing in October 2026,CA 2015
+uswtdb_wind_turbines,uswtdb:state:CO,turbines_project_year,2015-01-01T00:00:00Z,232.0,Colorado: turbines of project year 2015 standing in October 2026,CO 2015
+uswtdb_wind_turbines,uswtdb:state:CT,turbines_project_year,2015-01-01T00:00:00Z,2.0,Connecticut: turbines of project year 2015 standing in October 2026,CT 2015
+uswtdb_wind_turbines,uswtdb:state:IA,turbines_project_year,2015-01-01T00:00:00Z,226.0,Iowa: turbines of project year 2015 standing in October 2026,IA 2015
+uswtdb_wind_turbines,uswtdb:state:IL,turbines_project_year,2015-01-01T00:00:00Z,153.0,Illinois: turbines of project year 2015 standing in October 2026,IL 2015
+uswtdb_wind_turbines,uswtdb:state:IN,turbines_project_year,2015-01-01T00:00:00Z,65.0,Indiana: turbines of project year 2015 standing in October 2026,IN 2015
+uswtdb_wind_turbines,uswtdb:state:KS,turbines_project_year,2015-01-01T00:00:00Z,414.0,Kansas: turbines of project year 2015 standing in October 2026,KS 2015
+uswtdb_wind_turbines,uswtdb:state:MD,turbines_project_year,2015-01-01T00:00:00Z,12.0,Maryland: turbines of project year 2015 standing in October 2026,MD 2015
+uswtdb_wind_turbines,uswtdb:state:ME,turbines_project_year,2015-01-01T00:00:00Z,57.0,Maine: turbines of project year 2015 standing in October 2026,ME 2015
+uswtdb_wind_turbines,uswtdb:state:MN,turbines_project_year,2015-01-01T00:00:00Z,100.0,Minnesota: turbines of project year 2015 standing in October 2026,MN 2015
+uswtdb_wind_turbines,uswtdb:state:ND,turbines_project_year,2015-01-01T00:00:00Z,118.0,North Dakota: turbines of project year 2015 standing in October 2026,ND 2015
+uswtdb_wind_turbines,uswtdb:state:NE,turbines_project_year,2015-01-01T00:00:00Z,47.0,Nebraska: turbines of project year 2015 standing in October 2026,NE 2015
+uswtdb_wind_turbines,uswtdb:state:NH,turbines_project_year,2015-01-01T00:00:00Z,5.0,New Hampshire: turbines of project year 2015 standing in October 2026,NH 2015
+uswtdb_wind_turbines,uswtdb:state:NM,turbines_project_year,2015-01-01T00:00:00Z,134.0,New Mexico: turbines of project year 2015 standing in October 2026,NM 2015
+uswtdb_wind_turbines,uswtdb:state:NY,turbines_project_year,2015-01-01T00:00:00Z,6.0,New York: turbines of project year 2015 standing in October 2026,NY 2015
+uswtdb_wind_turbines,uswtdb:state:OH,turbines_project_year,2015-01-01T00:00:00Z,7.0,Ohio: turbines of project year 2015 standing in October 2026,OH 2015
+uswtdb_wind_turbines,uswtdb:state:OK,turbines_project_year,2015-01-01T00:00:00Z,709.0,Oklahoma: turbines of project year 2015 standing in October 2026,OK 2015
+uswtdb_wind_turbines,uswtdb:state:SD,turbines_project_year,2015-01-01T00:00:00Z,98.0,South Dakota: turbines of project year 2015 standing in October 2026,SD 2015
+uswtdb_wind_turbines,uswtdb:state:TX,turbines_project_year,2015-01-01T00:00:00Z,1795.0,Texas: turbines of project year 2015 standing in October 2026,TX 2015
+uswtdb_wind_turbines,uswtdb:state:UT,turbines_project_year,2015-01-01T00:00:00Z,1.0,Utah: turbines of project year 2015 standing in October 2026,UT 2015
+uswtdb_wind_turbines,uswtdb:state:WA,turbines_project_year,2015-01-01T00:00:00Z,1.0,Washington: turbines of project year 2015 standing in October 2026,WA 2015
+uswtdb_wind_turbines,uswtdb:state:WY,turbines_project_year,2015-01-01T00:00:00Z,9.0,Wyoming: turbines of project year 2015 standing in October 2026,WY 2015
+uswtdb_wind_turbines,uswtdb:state:AR,turbines_project_year,2025-01-01T00:00:00Z,51.0,Arkansas: turbines of project year 2025 standing in October 2026,AR 2025
+uswtdb_wind_turbines,uswtdb:state:AZ,turbines_project_year,2025-01-01T00:00:00Z,88.0,Arizona: turbines of project year 2025 standing in October 2026,AZ 2025
+uswtdb_wind_turbines,uswtdb:state:CA,turbines_project_year,2025-01-01T00:00:00Z,32.0,California: turbines of project year 2025 standing in October 2026,CA 2025
+uswtdb_wind_turbines,uswtdb:state:CO,turbines_project_year,2025-01-01T00:00:00Z,151.0,Colorado: turbines of project year 2025 standing in October 2026,CO 2025
+uswtdb_wind_turbines,uswtdb:state:IA,turbines_project_year,2025-01-01T00:00:00Z,221.0,Iowa: turbines of project year 2025 standing in October 2026,IA 2025
+uswtdb_wind_turbines,uswtdb:state:IL,turbines_project_year,2025-01-01T00:00:00Z,134.0,Illinois: turbines of project year 2025 standing in October 2026,IL 2025
+uswtdb_wind_turbines,uswtdb:state:IN,turbines_project_year,2025-01-01T00:00:00Z,44.0,Indiana: turbines of project year 2025 standing in October 2026,IN 2025
+uswtdb_wind_turbines,uswtdb:state:KS,turbines_project_year,2025-01-01T00:00:00Z,173.0,Kansas: turbines of project year 2025 standing in October 2026,KS 2025
+uswtdb_wind_turbines,uswtdb:state:MD,turbines_project_year,2025-01-01T00:00:00Z,9.0,Maryland: turbines of project year 2025 standing in October 2026,MD 2025
+uswtdb_wind_turbines,uswtdb:state:ME,turbines_project_year,2025-01-01T00:00:00Z,44.0,Maine: turbines of project year 2025 standing in October 2026,ME 2025
+uswtdb_wind_turbines,uswtdb:state:MT,turbines_project_year,2025-01-01T00:00:00Z,88.0,Montana: turbines of project year 2025 standing in October 2026,MT 2025
+uswtdb_wind_turbines,uswtdb:state:ND,turbines_project_year,2025-01-01T00:00:00Z,166.0,North Dakota: turbines of project year 2025 standing in October 2026,ND 2025
+uswtdb_wind_turbines,uswtdb:state:NM,turbines_project_year,2025-01-01T00:00:00Z,828.0,New Mexico: turbines of project year 2025 standing in October 2026,NM 2025
+uswtdb_wind_turbines,uswtdb:state:NY,turbines_project_year,2025-01-01T00:00:00Z,26.0,New York: turbines of project year 2025 standing in October 2026,NY 2025
+uswtdb_wind_turbines,uswtdb:state:OH,turbines_project_year,2025-01-01T00:00:00Z,23.0,Ohio: turbines of project year 2025 standing in October 2026,OH 2025
+uswtdb_wind_turbines,uswtdb:state:OK,turbines_project_year,2025-01-01T00:00:00Z,255.0,Oklahoma: turbines of project year 2025 standing in October 2026,OK 2025
+uswtdb_wind_turbines,uswtdb:state:OR,turbines_project_year,2025-01-01T00:00:00Z,72.0,Oregon: turbines of project year 2025 standing in October 2026,OR 2025
+uswtdb_wind_turbines,uswtdb:state:PA,turbines_project_year,2025-01-01T00:00:00Z,11.0,Pennsylvania: turbines of project year 2025 standing in October 2026,PA 2025
+uswtdb_wind_turbines,uswtdb:state:TX,turbines_project_year,2025-01-01T00:00:00Z,507.0,Texas: turbines of project year 2025 standing in October 2026,TX 2025
+uswtdb_wind_turbines,uswtdb:state:WY,turbines_project_year,2025-01-01T00:00:00Z,171.0,Wyoming: turbines of project year 2025 standing in October 2026,WY 2025

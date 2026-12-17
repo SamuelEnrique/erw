@@ -1,0 +1,27 @@
+# Chain 920, q867: Which grid sent the most power to one neighbour in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:55:35Z
+# Careful: In part: the table holds only 11 to 13 December of 1 to 13 December 2025 (a gap from 5 November 2025), so the same days of 2025 are refused and 2024 stands in. EIA-930's daily interchange from one balancing authority to another (the table's pairs of regions left out): a pair's flow from the first to the second is its positive daily values, MWh, 1 to 13 December, the pairs holding every day in 2026 and 2024.
+# eia930_daily_interchange: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia930_daily_interchange: Retrieved: 20261216T090219Z (UTC) by warehouse/connectors/eia930_daily_interchange.py --days 5 (1,016 rows pulled this run and merged; the earlier days as the earlier runs wrote them)
+# eia930_daily_interchange: Source: eia930:daily_interchange U.S. Energy Information Administration, Form EIA-930, daily interchange (API route electricity/rto/daily-interchange-data), https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_daily_interchange,eia930:SRP-AZPS,interchange_mwh_sent,2024-12-01T00:00:00Z,1045234.0,pair,SRP-AZPS 2024
+eia930_daily_interchange,eia930:SRP-AZPS,interchange_mwh_sent,2026-12-01T00:00:00Z,1293301.0,pair,SRP-AZPS 2026
+eia930_daily_interchange,eia930:MISO-TVA,interchange_mwh_sent,2024-12-01T00:00:00Z,741256.0,pair,MISO-TVA 2024
+eia930_daily_interchange,eia930:MISO-TVA,interchange_mwh_sent,2026-12-01T00:00:00Z,745370.0,pair,MISO-TVA 2026
+eia930_daily_interchange,eia930:PJM-NYIS,interchange_mwh_sent,2024-12-01T00:00:00Z,1075134.0,pair,PJM-NYIS 2024
+eia930_daily_interchange,eia930:PJM-NYIS,interchange_mwh_sent,2026-12-01T00:00:00Z,610300.0,pair,PJM-NYIS 2026
+eia930_daily_interchange,eia930:BPAT-PSEI,interchange_mwh_sent,2024-12-01T00:00:00Z,686964.0,pair,BPAT-PSEI 2024
+eia930_daily_interchange,eia930:BPAT-PSEI,interchange_mwh_sent,2026-12-01T00:00:00Z,498338.0,pair,BPAT-PSEI 2026
+eia930_daily_interchange,eia930:NWMT-BPAT,interchange_mwh_sent,2024-12-01T00:00:00Z,398150.0,pair,NWMT-BPAT 2024
+eia930_daily_interchange,eia930:NWMT-BPAT,interchange_mwh_sent,2026-12-01T00:00:00Z,489142.0,pair,NWMT-BPAT 2026
+eia930_daily_interchange,eia930:NEVP-CISO,interchange_mwh_sent,2024-12-01T00:00:00Z,388413.0,pair,NEVP-CISO 2024
+eia930_daily_interchange,eia930:NEVP-CISO,interchange_mwh_sent,2026-12-01T00:00:00Z,448358.0,pair,NEVP-CISO 2026
+eia930_daily_interchange,eia930:PACE-IPCO,interchange_mwh_sent,2024-12-01T00:00:00Z,410641.0,pair,PACE-IPCO 2024
+eia930_daily_interchange,eia930:PACE-IPCO,interchange_mwh_sent,2026-12-01T00:00:00Z,408057.0,pair,PACE-IPCO 2026
+eia930_daily_interchange,eia930:SOCO-SCEG,interchange_mwh_sent,2024-12-01T00:00:00Z,353274.0,pair,SOCO-SCEG 2024
+eia930_daily_interchange,eia930:SOCO-SCEG,interchange_mwh_sent,2026-12-01T00:00:00Z,396709.0,pair,SOCO-SCEG 2026
+eia930_daily_interchange,eia930:SRP-CISO,interchange_mwh_sent,2024-12-01T00:00:00Z,475934.0,pair,SRP-CISO 2024
+eia930_daily_interchange,eia930:SRP-CISO,interchange_mwh_sent,2026-12-01T00:00:00Z,395535.0,pair,SRP-CISO 2026
+eia930_daily_interchange,eia930:DUK-CPLE,interchange_mwh_sent,2024-12-01T00:00:00Z,79641.0,pair,DUK-CPLE 2024
+eia930_daily_interchange,eia930:DUK-CPLE,interchange_mwh_sent,2026-12-01T00:00:00Z,362487.0,pair,DUK-CPLE 2026

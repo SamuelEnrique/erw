@@ -256,3 +256,124 @@ def SIDE_NUMBER(question, meta, n):      # noqa: N802
 # chain 910 (session 23024): this answer reads one year at a time, so a question that sets one year against another ("in 2025, against
 # 2024") is asked once a year and given one card (engine.sides_named, after the entity sides)
 YEAR_SIDES = True
+
+
+# chain 910 (session 23154, the fourteenth thirty's pc01, an analyst's "How many million MWh did US industrial customers buy from utilities in
+# 2025, against 2023?", given no answer: it names neither electricity nor power). MWh, kWh, GWh and TWh and electricity bought "from
+# utilities" are this answer's first words too; and electricity bought (buy, bought, purchased) or a count of MWh asked is the sales, where
+# it was read as the price. Two years are side by side as before (YEAR_SIDES)
+MATCH = [tuple(MATCH[0]) + (" mwh", " kwh", " gwh", " twh", "megawatt-hours", "megawatt hours", "kilowatt-hours", "kilowatt hours",
+                            "from utilities", "from their utilit", "from a utility", "from utility")] + list(MATCH[1:])
+_BOUGHT_154 = re.compile(r"\b(?:buy|buys|bought|buying|purchas\w*)\b|\bhow (?:many|much) (?:million |billion |thousand )?(?:mwh|kwh|gwh|twh|"
+                         r"megawatt[- ]hours|kilowatt[- ]hours)\b|\bhow much electricity\b")
+_PRICE_154 = re.compile(r"\b(price|cost|pay|paid|rate)")
+_read_question_154 = read_question
+
+
+def read_question(question):      # noqa: F811
+    place, sector, year, measure = _read_question_154(question)
+    q = " " + re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]+", " ", (question or "").lower())) + " "
+    count = re.search(r" how (?:many|much) (?:million |billion |thousand )?(?:mwh|kwh|gwh|twh|megawatt hours|kilowatt hours) ", q)
+    if not _PRICE_154.search(q) and (count or (measure == "price" and _BOUGHT_154.search(q))):
+        measure = "sales"      # "how many million MWh did ... customers buy" counts MWh, not customers
+    return place, sector, year, measure
+
+
+# chain 910 (session 23182, the sixteenth thirty's rb03, "Which rose faster from 2022 to 2025 in percent, the average residential electricity
+# price in Florida or in Georgia?", refused: each state's side named two years). A change from one whole year to another ("from 2022 to
+# 2025", "between 2022 and 2025", with a word of change) is read for one place: the measure asked in each year as the one-year answer reads
+# it (the price weighted by each month's sales), and the change in its unit and in percent. Side by side, the states are set against each
+# other on the change in percent. One state alone with a change was already a year card (engine._year_change), and stays so
+SPAN_182 = re.compile(r"\b(?:from|between) ((?:19|20)\d\d) (?:to|and|through|until) ((?:19|20)\d\d)\b")
+CHANGE_182 = re.compile(r"\b(?:change[ds]?|changing|r[io]se|risen|rising|f[ae]ll|fallen|falling|increase[ds]?|increasing|decrease[ds]?|grow|grew|grown|"
+                        r"growing|growth|drop(?:ped|s)?|climb(?:ed)?|jump(?:ed)?|faster|slower|went up|go up|went down|go down)\b")
+_compute_182 = compute
+_numbers_182 = numbers
+_card_182 = card
+_side_number_182 = SIDE_NUMBER
+
+
+def compute(in_dir=None, question=None):      # noqa: F811
+    q = (question or "").lower()
+    m = SPAN_182.search(q)
+    if not (m and CHANGE_182.search(q)):
+        return _compute_182(in_dir, question)
+    y1, y2 = sorted((m.group(1), m.group(2)))
+    if y1 == y2 or len(set(re.findall(r"\b(?:19|20)\d\d\b", q))) != 2:
+        raise NoData("the question names a change between years and more or fewer than two years; this answer reads one whole year against another")
+    out, meta = [], None
+    for y, part in ((y1, "earlier"), (y2, "later")):
+        rows, meta_y = _compute_182(in_dir, question[:m.start()] + f" in {y} " + question[m.end():])
+        out += [dict(r, period=part) for r in rows]
+        meta = meta_y if part == "later" else meta
+        if part == "earlier":
+            first = meta_y
+    meta.update({"change": (y1, y2), "label": f"{y1} to {y2}", "kind": "a change from one whole year to another",
+                 "asks": f"How much did the {('average price paid by ' + cust_words(SECTORS[meta['sector']])) if meta['measure'] == 'price' else meta['measure']} "
+                         f"in {meta['where']} change from {y1} to {y2}?"})
+    del first
+    return out, meta
+
+
+def numbers(rows):      # noqa: F811
+    if not rows or "period" not in rows[0]:
+        return _numbers_182(rows)
+    later = _numbers_182([r for r in rows if r["period"] == "later"])
+    earlier = _numbers_182([r for r in rows if r["period"] == "earlier"])
+    out = dict(later)
+    for k in ("price_usd_mwh", "price_cents_kwh", "sales_mwh", "customers"):
+        a, b = earlier[k], later[k]
+        out[f"earlier_{k}"] = a
+        out[f"{k}_change"] = round(b - a, 6) if a is not None and b is not None else None
+        out[f"{k}_change_pct"] = round((b - a) / a * 100, 6) if a and b is not None else None
+    out["earlier_first_month"], out["earlier_last_month"] = earlier["first_month"], earlier["last_month"]
+    return out
+
+
+def card(rows, meta, n):      # noqa: F811
+    if not meta.get("change"):
+        return _card_182(rows, meta, n)
+    out = _card_182([r for r in rows if r["period"] == "later"], dict(meta, label=meta["change"][1]), n)
+    y1, y2 = meta["change"]
+    who, where = cust_words(SECTORS[meta["sector"]]), meta["where"]
+    key = {"price": "price_cents_kwh", "sales": "sales_mwh", "customers": "customers"}[meta["measure"]]
+    pct = n[f"{key}_change_pct"]
+    way = "rose" if pct > 0 else "fell" if pct < 0 else "was unchanged"
+    if meta["measure"] == "price":
+        what, a, b = (f"the average retail price paid by {who} in {where}", f"{fmt(n['earlier_price_cents_kwh'], 2)} cents per kWh",
+                      f"{fmt(n['price_cents_kwh'], 2)}")
+    elif meta["measure"] == "sales":
+        what, a, b = (f"the electricity sold to {who} in {where}", f"{fmt(n['earlier_sales_mwh'] / 1e6, 2)} million MWh", f"{fmt(n['sales_mwh'] / 1e6, 2)}")
+    else:
+        what, a, b = (f"the {SECTORS[meta['sector']]} customer accounts in {where} (the monthly mean)", fmt(n["earlier_customers"], 0), fmt(n["customers"], 0))
+    out["subtitle"] = f"From {y1} to {y2}, {what} {way}" + (f" {fmt(abs(pct), 1)}%" if pct else "") + f", from {a} in {y1} to {b} in {y2}"
+    out["why"] = (f"Each year is read whole, as the one-year answer reads it: {y1} ({n['earlier_first_month']} to {n['earlier_last_month']}) and {y2} "
+                  f"({n['first_month']} to {n['last_month']}). " + out["why"].split(". ", 1)[1])
+    return out
+
+
+def SIDE_NUMBER(question, meta, n):      # noqa: F811, N802
+    if not meta.get("change"):
+        return _side_number_182(question, meta, n)
+    y1, y2 = meta["change"]
+    who = cust_words(SECTORS[meta["sector"]])
+    key, what = {"price": ("price_cents_kwh_change_pct", f"Change in the average retail price paid by {who}"),
+                 "sales": ("sales_mwh_change_pct", f"Change in the electricity sold to {who}"),
+                 "customers": ("customers_change_pct", f"Change in the {SECTORS[meta['sector']]} customer accounts")}[meta["measure"]]
+    return (key, f"{what}, {y1} to {y2}, in percent", "{}%", 1)
+
+
+PY = PY.replace('''d = pd.read_csv(path, skiprows=skip)
+''', '''d = pd.read_csv(path, skiprows=skip)
+if "period" in d.columns:      # session 23182: a change from one whole year to another; the later year's figures, then the change
+    e = d[d["period"] == "earlier"].pivot_table(index="month", columns="what", values="value", aggfunc="first")
+    d = d[d["period"] == "later"]
+    es = e["sales_mwh"].sum()
+    ep = (e["price_usd_mwh"] * e["sales_mwh"]).sum() / es
+    lw = d.pivot_table(index="month", columns="what", values="value", aggfunc="first")
+    ls = lw["sales_mwh"].sum()
+    lp = (lw["price_usd_mwh"] * lw["sales_mwh"]).sum() / ls
+    print("earlier_price_cents_kwh=%.6f" % (ep / 10))
+    print("price_cents_kwh_change_pct=%.6f" % ((lp - ep) / ep * 100))
+    print("sales_mwh_change_pct=%.6f" % ((ls - es) / es * 100))
+''', 1)

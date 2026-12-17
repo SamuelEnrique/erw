@@ -4,7 +4,161 @@ For Samuel. Short bullets. Kept current; the state now is first, then each part 
 
 **Nothing landed. Nothing was sent. No model API was called: USD 0. Everything is on branches** (`wip/c910-notes`, `wip/c910-research`, `wip/c910-research-land`, `wip/c910-extraction`). No page a visitor sees changed and no table was written.
 
-## Since 21:10 UTC (13:10 PST): the second sitting, kept current (last line written 08:25 UTC, 15 December)
+## Since 10:26 UTC 15 December (02:26 PST): the third sitting, newest first (last line written 02:00 UTC)
+
+Started on your word of 02:15 PST. Still nothing landed by this window, nothing sent, USD 0.
+
+- **The sixteenth thirty asked again: 24 of 24 as asked, 0 wrong, 6 of 6 refusals with the right reason** (02:00 UTC 16 December, research branch at `30cc6656a`, no model). At its first asking: 9 as asked, 5 wrong, 1 partial, 4 held but refused, 5 with no answer, 3 refusals by name.
+  - New answers: a CO2 rate in two windows of the day (ERCOT 2025, 255.3 kg per MWh from 10 a.m. to 4 p.m. against 356.9 from 7 to 11 p.m.); the month of the highest implied heat rate (North hub, August 2025, 13.21); the share of a hub's real-time intervals below zero (West 2025, 7.56%); a month's daily high-low gap against another month (Houston day-ahead, August 2025 USD 76.39 against February 62.83).
+  - Mended: the month of the highest CO2 rate with the price that month; combined cycle apart from other gas; a month against the same month years before; two load zones named; a quarter's largest one-day move; the earliest report against the latest; "top $1,000"; two states' change in percent (said in percentage points); CAISO's queue at a year's end from Berkeley Lab's file; a half of a year for a flat load; "which five states".
+  - Refusals now say why: "will ... end" and "will ... move" are forecasts (one was refused as a year not over); startup accelerators are a judgment of what no table holds.
+  - For your eye: rb04 asks for real time; its card gives day-ahead first and real time second, as qf01 did.
+
+- **A sixteenth thirty, written then asked once: 9 of 24 as asked** (23:39 UTC, research branch, no model). Same six voices; none repeats an earlier question.
+  - 5 wrong: the month of the highest CO2 rate given the month of the highest price; combined cycle given all gas; one month against the same month two years before given twelve against twelve; Houston against West given West against North; Henry Hub's largest one-day move given the quarter's summary.
+  - 1 partial, 4 held but refused, 5 with no answer.
+  - Of 6 to refuse, 3 with the right reason.
+  - Next: these, then the set asked again.
+
+- **Row C910-50 written for chain 900** (23:34 UTC): `wip/c910-research-land-no8` at `9c48693d5`, the fifteenth thirty and its mends. 202 test files in eleven batches: 2,024 passed, 0 failed. The method note's five new paragraphs are held with the others for AF14 (the note stays as main has it on this branch).
+
+- **The fifteenth thirty asked again: 23 of 24 as asked, 0 wrong, 6 of 6 refusals by name** (23:18 UTC, research branch at `24a5c0fc2`, no model). At its first asking: 9 as asked, 2 wrong, 2 partial, 6 held but refused, 4 with no answer, 3 refusals by name.
+  - New answers: the share of a grid's wind or solar curtailed (CAISO's solar, March to May 2025, 11.1%); coal EIA-860M lists as planned to retire in 2026 (4,119 MW in 4 states); state rankings of retail price (New Mexico lowest for industrial, 5.85 cents).
+  - Mended: a load "drawing only" at night, at ERCOT North's real-time price (USD 8.55 million, 94,762 t); entry-year cohorts of the queue; two hubs' gap; a part of a year for Treasury yields; tons as a unit of CO2.
+  - Refusals now say why: picking acquisition targets or the strongest teams is a judgment; how long one connection will take is a forecast (the stated waits named).
+  - The one left: a battery's earnings from arbitrage alone, refused by name as not modeled.
+  - For your eye: qf01's card gives day-ahead first and the real-time cost asked second.
+
+- **A fifteenth thirty, written then asked once: 9 of 24 as asked** (21:57 UTC, research branch, no model). Same six voices; none repeats an earlier question.
+  - 2 wrong: "five states" was given three; "hours SP15's real time settled above day-ahead" was given the year's means.
+  - 2 partial: the hour of West's lowest price without the CO2 rate asked; CAISO's day of most curtailment without the month's daily average.
+  - 6 held but refused, 4 with no answer; 1 refused by name as not held (a battery's arbitrage alone is not modeled).
+  - Of 6 to refuse, 3 by name.
+  - Next: these, then the set asked again.
+- **Row C910-49 written for chain 900** (21:53 UTC): `wip/c910-research-land-no8` at `954387f63`, the fourteenth thirty and its mends. 198 test files in ten batches: 2,184 passed, 1 failed, and that one fails the same on main (a news test, not this row's).
+
+- **The fourteenth thirty asked again: 23 of 24 as asked, 0 wrong, 6 of 6 refusals by name** (21:40 UTC, research branch at `dfaabdac1`, no model). At its first asking it was 7 as asked, 3 wrong, 1 partial, 6 held but refused and 7 with no answer.
+  - The one left is ERCOT's solar share in 2025 against 2023: its tables are not on this laptop, so it is refused here by table name. The code reads it; its figure is for chain 900 on the desktop.
+  - New answers, each checked against the CSV alone:
+    - wind added in 2025: Texas 1,667 MW, Wyoming 980, Oklahoma 818;
+    - CAISO's batteries met 24.6% of load at 7 p.m. on an average summer day of 2025;
+    - NP15 above SP15 by more than $10 in 1,829 hours of 2025;
+    - ERCOT North on-peak Q4 2025, USD 34.47.
+  - The two refusals that named nothing (a power forward, a county's permits) now name what is held instead.
+  - Not landed yet: sessions 23140 to 23157 wait for landing row C910-49.
+- **A fourteenth thirty, written then asked once: 7 of 24 as asked** (14:44 UTC, research branch, no model). Same six voices. Tons of CO2 are asked beside dollars in four questions; none repeats an earlier question.
+  - 3 wrong:
+    - "days the hub average swung more than $200 within the day" was answered with days that had an interval above $200;
+    - "battery sites of 20 MW or smaller" was answered with all of Texas's 2025 batteries;
+    - "the month data center spending peaked" was answered with the year.
+  - 1 partial: an evening price was given without the CO2 rate asked beside it.
+  - 6 held but refused, among them the 10-year less 2-year Treasury spread and hours NP15 ran more than $10 over SP15.
+  - 7 with no answer.
+  - Of 6 to refuse, 4 by name.
+  - Next: these, then the set asked again.
+- **Row C910-48 written for chain 900** (20:05 UTC, a fresh window): `wip/c910-research-land-no8` at `af125c3d6`, the thirteenth thirty and its mends.
+  - Its 127 test files run in seven batches of about 20, nothing else running: 954 passed, 0 failed.
+  - The first run on the landing branch had caught a fault only that branch can show (the size answer leaned on a C910-8 name); mended on both branches, no figure changed.
+  - Freeze check 0, no em dash, trial merge with main clean.
+
+- **The thirteenth thirty asked again: 20 of 24 as asked, 6 of 6 refusals by name** (14:34 UTC, research branch, no model). At its first asking (13:13 UTC) it was 5 as asked, 5 wrong and 12 with no answer, and 4 refusals by name. The 4 others are refused by name as not held:
+  - the battery model at ERCOT's West hub;
+  - two past summers of ERCOT's reserve report;
+  - ERCOT's large-load queue count;
+  - ERCOT transmission miles (not on this machine).
+  - Your ruling (2) holds: "a 300 MW data center in ERCOT" opens "read as flat, the same 300 MW in every hour (for another draw, name its hours ...)", then USD 73.8 million and 844,475 t of CO2 for 2024.
+  - All read whole in `docs/state/c910/thirty_m_research_second.txt`.
+- **The thirteenth thirty's mends** (sessions 23120 to 23137, research branch; on the landing branch as row C910-48). Each figure equals a count with the csv module alone; each session's picks of the 680 stored questions compared before and after.
+  - Wrong at the first asking, now as asked:
+    - "WTI over the second half of 2025 against the first": USD 62.75 against 68.12. "Trading days Henry Hub closed above $4 in 2025": 46 of 247.
+    - "Which month of 2025 had the 2-year Treasury's lowest average?" December, 3.50%.
+    - "SP15's real-time price between 6 and 9 p.m. in July 2025": USD 41.68, on Pacific standard time, said so.
+    - "Hours at ERCOT's South hub of 2025 with real time below zero while day-ahead was above $20": 3 by the hour's mean, 17 with an interval below zero.
+  - Held but refused: "two summers of ERCOT's reserve report" is **not held**, a correction to my first scoring: the one report held (19 December 2025) covers 2026 to 2030. The refusal now says so; two summers it covers are compared (2027 11.4% against 2026 18.3%).
+  - No answer at the first asking, now answered:
+    - Houston day-ahead Q3 2025 against Q2: USD 35.88 against 27.18.
+    - ERCOT West hub, 2 to 7 p.m. in July and August 2025: USD 40.45.
+    - "A 50 MW campus at SP15, flat all of 2024": USD 14.2 million and 85,878 t of CO2 at CAISO's average rate.
+    - Regulation Up in August 2025 against August 2024: USD 3.07 per MW-hour against 8.09.
+    - SP15's daily gap between its dearest and cheapest day-ahead hours, 2025: USD 44.84 on average (widest 19 March, 104.71); four hours each way 40.53.
+    - ERCOT's power plants' CO2 in 2025: 152.2 million metric tons over 8,664 of 8,760 hours (gas 82.7, coal 68.7).
+    - CAISO's battery fleet in 2025: 10,707 MW at its highest hour (6 p.m. PST, 6 August); 12.21 million MWh discharged.
+    - The month of 2025 whose daily Houston real-time prices swung most: May, USD 117.57 (5 May 20.32 to 16 May 137.89).
+    - Arizona's 2025 additions of 100 MW or more: 6 generators, 1,455 MW at 6 plants.
+    - CAISO's 2016 gas queue cohort, by MW: one request of 300 MW, withdrawn, so 0% built.
+  - Refused by name now (they met nothing before): which listed company stands to gain; a fund's capital left to invest; ERCOT's large-load queue count (ERCOT shows it only as a picture of a chart; the refusal offers the held question, 8,927 MW approved to energize).
+  - **Not on this machine:** miles of new ERCOT transmission line energized in 2025. The table (ERCOT's project tracker) is in the warehouse but not here, so the new answer refuses here naming it. **Its figure is unchecked: chain 900 should check it on the desktop.**
+- **For your ruling:** an older refusal says "no company's accounts or share prices are held". The SEC statement lines are held (revenue, net income, debt), so the reason is out of date. I left it as it is.
+
+- **The twelfth thirty asked again: 25 of 26 as asked, 4 of 4 refusals by name** (13:10 UTC, research branch, no model). It was 9 and 2 at its first asking. The one left, "what would a 10 MW two-hour battery at ERCOT's South hub have earned", is refused by name: the battery model is held at the hub average and SP15 only. All read whole in `docs/state/c910/thirty_l_research_second.txt`.
+- **Row C910-47 for chain 900** (13:08 UTC): `wip/c910-research-land-no8` at `51fd05056`, sessions 23102 to 23118. 531 passed in 57 files; the full list not run here.
+  - The first run on that branch caught a fault the research branch could not show: the new "widest premium month" answer used a function only C910-8 holds, and refused every question there. Mended on both branches; no figure changed.
+- **A thirteenth thirty is written and committed** (13:00 UTC), the same six voices, nothing built for it and nothing asked of it yet. One question tests your ruling (2): "a 300 MW data center in ERCOT" with no word for its draw.
+
+- **The twelfth thirty's eight with no answer, answered, and its two to refuse, refused by name** (sessions 23110 to 23118, research branch, not yet on the landing branch). Each figure equals a count with the csv module alone.
+  - "Which ERCOT load zone had the highest average day-ahead price in 2025?" Now: West, USD 42.72 per MWh; lowest South, 33.33. A new answer reads the eight load zones.
+  - "On how many days of 2025 did the South hub's day-ahead price go above $250 in at least one hour?" Now: 4 of 365 days (10 hours in all); by the real-time price, 22 days.
+    - Same answer, eleventh thirty's ma08: a count of day-ahead hours below zero now leads with the day-ahead count (341 of 8,760 at the West hub in 2025).
+  - "Average 10-year Treasury yield over July to September 2025?" Now: 4.26% over 64 business days; it fell from 4.26% to 4.16%.
+  - "Over March to May 2025, how often was NP15's real-time price below zero?" Now: 1,221 of 8,832 15-minute intervals (13.8%); 271 of 2,208 day-ahead hours. A new answer reads CAISO's real-time hub prices.
+    - Also now answered: an earlier set's "average real-time price at NP15 in 2025", written to be refused because no answer read it: USD 37.26 against 38.23 day-ahead.
+  - "Implied heat rate of ERCOT North day-ahead against Henry Hub over 2025?" Now: 9.61 MMBtu per MWh (the mean of 365 daily values, the trader view's rule); 9.36 as the ratio of the year's means. The card says it is not a plant's heat rate.
+  - "How many GW of utility-scale solar did the US add in 2025, against 2024?" Now: 29.7 GW (29,709 MW) began operating in 2025 and still runs; 31.2 GW in 2024.
+  - "How much did US data center construction spending grow from 2024 to 2025?" Now: USD 49.7 billion in 2025, 14.9 billion (42.9%) more than 2024.
+  - "Of the projects that entered SPP's queue in 2018, how many withdrew and how many reached operation?" Now: of 135, 92 withdrew, 1 reached operation, 42 still waiting.
+  - "Revenue multiples of growth rounds" and "Series A rounds this year, and who led them": now refused, naming the deal tracker held by license.
+- **Not meant:** a new helper script overwrote a tracked script of the same name in the research tree; seen before any commit and restored from git.
+
+- **The twelfth thirty's three held but refused, answered** (sessions 23107 to 23109, research branch). Each figure equals a count with the csv module alone.
+  - "On average over 2025, how much higher was Brent than WTI?" Was: refused for two prices. Now: Brent USD 69.14, WTI 65.39, Brent higher by 3.75 a barrel.
+  - "How many MW of firm resources did ERCOT's latest capacity report count against its summer 2026 peak forecast?" Was: refused as a forecast. Now: ERCOT's report of 19 December 2025 counts 104,850 MW against a firm peak load of 88,639 MW (18.3%). It says the report counts no firm resources apart.
+    - The rule changed: a "forecast" is answered only when the answer reads a report that printed it. A forecast hub price stays refused.
+  - "What was CAISO's 2025 curtailed wind and solar worth at the day-ahead price?" Was: refused. Now: 3,765,628 MWh, worth USD 11.4 million, USD 3.02 per MWh. Nearly half the MWh (48.1%) fell in hours priced below zero.
+    - The card says this is a value at the hub's price, not what the plants lost or were paid.
+- **Not meant:** at 12:14 a second stray command started a Python waiting on input; stopped, nothing written.
+
+- **The twelfth thirty's three wrong and its partial, mended** (sessions 23103 to 23106, research branch, not yet on the landing branch). Each figure equals a count with the csv module alone.
+  - "Which month of 2025 had the widest evening price premium at ERCOT's West hub?" Was: the year's change. Now: November, USD 27.20 per MWh; narrowest July, 10.30.
+  - "On an average summer 2025 day, which hour carried the highest day-ahead price at ERCOT's North hub?" Was: the summer's single highest hour. Now: the hour beginning 19:00 Central, USD 85.12 on average; lowest 09:00, 18.85.
+  - The same answer gives the West hub's day-ahead less real-time spread by hour of July 2025 (one of the nine with no answer): widest at 19:00, USD 26.16; lowest at 21:00, -1.48.
+  - "Lower 48 working gas over the last four weeks?" Was: one week. Now: 3,862 to 3,811 Bcf, a net withdrawal of 51 (23 of it in the latest week).
+  - "Large loads observed running in ERCOT, latest report against a year before?" Was: the latest only. Now: 3,900 MW against 3,489, up 411 MW in 387 days.
+
+- **A twelfth thirty in the six voices you named** (battery operator at about 10 MW in Texas, private credit lender, growth investor, early-stage venture investor, bank power trader, data center developer; five each; tons beside dollars where the rate is held; no person or firm named). Committed at 11:45 (`b8acf8146`) before it was asked; twelve drafts replaced for overlap with earlier questions.
+  - **First asking (11:47 UTC, research branch): 9 of 26 as asked, 3 wrong, 1 partial, 3 held but refused, 9 with no answer; 2 of 4 refusals by name.** Every answer's Python check matched. Read whole: `docs/state/c910/thirty_l_research_first.txt`.
+  - Wrong: the month of 2025 with the widest evening premium at ERCOT West (given the year's change); the peak hour of an average summer day at ERCOT North (given the summer's single highest hour); gas storage over four weeks (given one week). Partial: large loads observed running, latest against a year before (given the latest only).
+  - Held but refused: the day-ahead worth of CAISO's curtailed energy; Brent less WTI over 2025; ERCOT's firm MW against its summer 2026 peak (read as a forecast, though a published report states it).
+  - No answer: days above USD 250 at ERCOT South; the 10-year yield over July to September; SPP's 2018 queue cohort; an implied heat rate; US solar added in 2025; data center construction spending; NP15 real-time below zero over March to May; ERCOT West's spread by hour of day; ERCOT's load zones. Growth-round multiples and Series A deals met no refusal by name.
+  - Answered well, among others: a flat 200 MW data center in ERCOT in 2025, USD 57.8 million and 545,194 t of CO2; a 100 MW load in CAISO 8 a.m. to 8 p.m., USD 12.4 million and 74,570 t.
+
+- **The eleventh thirty asked again after its mends (11:33 UTC, research branch): 22 of 24 as asked (was 11), 0 wrong (was 4), 5 of 6 refusals; every answer's Python check matched.** Read whole: `docs/state/c910/thirty_k_research_second.txt`.
+  - Still short: two give both figures and not the difference asked (tons avoided by CAISO against ERCOT, 80,728 t against 134,252 t; the US battery fleet's growth, 16,601 MW to 43,683 MW). And the day-ahead hours below zero at ERCOT West (341 of 8,760) come after the real-time count in their sentence.
+  - Tax equity yields still meet no answer and no refusal by name: no table holds them.
+- **Sessions 23097 to 23101 on the landing branch** (`b0c0f9f0d`, row C910-46; 595 tests passed in 57 files, full list not run here). Each figure equals a count with the csv module alone.
+  - "Did battery projects of 2025 wait longer in CAISO or in ERCOT?" Was: refused for two grids. Now: 84.1 months in CAISO (6 projects), 47.3 in ERCOT (37), 36.8 longer in CAISO.
+  - "Which curtailed more wind in 2025, SPP or CAISO?" Was: refused. Now: SPP 13,389,378 MWh, CAISO 283,305, SPP the larger by 13,106,073.
+  - "Henry Hub over December 2024 to February 2025 against a year earlier?" Was: refused. Now: USD 3.76, up 51.3% from 2.49.
+  - "Which grid added more battery MW in 2025, ERCOT or CAISO?" Was: no answer. Now: batteries that began in 2025 and still run (EIA-860M, October 2026), ERCOT 5,616 MW, CAISO 4,336 MW. CAISO's area holds some in Arizona and Nevada; the card says so.
+  - "Houston hub real-time power, 2025 against 2023, in percent?" Was: no answer. Now: USD 33.05 against 49.58, 33.3% below.
+  - "A 250 MW load drawing the same power every hour in SPP in 2025: its bill and its CO2?" Was: no answer. Now: USD 62.9 million; the CO2 is not given, because SPP's hourly rate is held in 7,679 of 8,760 hours. **For your ruling:** a mean rate could be set on the missing hours, but that is a figure the ERW does not hold, so I did not.
+- **Not meant, said first:** I wrote three times ahead of the clock at 11:00 (corrected); and a stray command at 11:35 started an empty Python and a heredoc, stopped at once, nothing written.
+
+- **Sessions 23093 to 23096 on the landing branch** (`2867cb941`, row C910-45; 264 tests passed in 20 files, full list not run here). Each figure equals a count with the csv module alone.
+  - Your ruling (2): "a 300 MW data center" with no word for its draw is now answered. The card's first sentence: "The question does not say when the data center draws its power, so it is read as flat, the same 300 MW in every hour (for another draw, name its hours, as "only from 9 a.m. to 5 p.m.")." Then: ERCOT USD 85.2 million and 805,512 t of CO2; CAISO USD 89.7 million and 484,366 t.
+  - "When did CAISO's solar curtailment peak on a typical day of 2024?" Was: the year's total. Now: the hour from 1 p.m. PST (2 p.m. on daylight time), 428,300 MWh, 13.4% of the year's 3,192,600 MWh. A new answer.
+  - "How much solar did CAISO curtail over March through May 2025?" Was: May alone. Now: 1,926,727 MWh, down 8.8% from the same months of 2024. Spans across a year's end are read too.
+  - "How much did ERCOT's approved large load grow over the year?" Was: the share drawn at the peak. Now: 8,927 MW in the report of 19 June 2026, up 2,053 MW (29.9%) from 6,874 MW on 28 May 2025.
+  - Found with it: that card's own example question ("How much of the large load ... was drawing power at its joint peak?") was given MW, not the share it asks. Mended.
+- **Not meant, said first:** an empty heredoc in a command started an interactive Python in the background for about two minutes; stopped, nothing written. And I wrote two times on the progress note ahead of the clock (23093 at 10:58; it was 10:41); corrected there.
+
+- **Your three rulings, as taken.**
+  - (1) The full test list is not run on this machine again: single test files and their neighbours only, one builder at a time. Done below: sessions 23082 to 23092 are on the landing branch, with row C910-44 saying the full list was not run here.
+  - (2) "A data center of N MW" with no word for its draw is answered as flat in every hour, the first sentence saying so and how to ask for another draw. To do next, replacing session 23090's refusal.
+  - (3) Questions 1 to 5 under "For your ruling" (below): the defaults hold. Nothing is changed by them.
+- **Sessions 23082 to 23092 on the landing branch** (`wip/c910-research-land-no8` at `2d77b2972`, 10:31 UTC; row C910-44). Ten cherry-picks; the question sets of 23081 and 23091 stay off it, as before. 186 tests passed in the ten new files and their neighbours; the full list was not run here, so chain 900 runs it on the desktop before it lands. The ten method paragraphs wait in `docs/state/c910/af14_held_c910_22_on.md`.
+- **The eleventh thirty's mb08 mended** (session 23092, `c708363ff`). "Which month of 2025 had the lowest average day-ahead price at CAISO's SP15 hub?" Was: the year's figures, no month. Now: April 2025, USD 17.81 per MWh; the highest, January, USD 41.35. Equal to a count with the csv module alone. Of 620 stored questions no pick moved.
+
+## Since 21:10 UTC (13:10 PST): the second sitting (last line written 08:25 UTC, 15 December)
 
 The window was not running from 17:22 to 21:10 UTC. Still nothing landed, nothing sent, USD 0.
 

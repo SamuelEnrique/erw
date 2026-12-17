@@ -1,0 +1,89 @@
+# Chain 920, q1167: Which states' utilities could cut the most peak demand with demand response in 2025, and how much in all, against 2015?
+# Built by docs/state/c920/answers/build_bi.py, 2026-12-17T02:03:31Z
+# Careful: EIA-861's demand response file: potential peak savings (MW, what the programs could cut at the peak) and actual peak savings (what they did cut), every sector, summed over each state's utilities; customers enrolled beside. A utility reports what it runs; programs run by a grid operator alone are not here.
+# eia861_demand_response: Retrieved: 20261023T031259Z (UTC) by warehouse/connectors/eia861_programs.py (the zips as saved by earlier runs)
+# eia861_demand_response: Source: eia:eia861:demand_response U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Demand_Response_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_demand_response: File holds 77073 rows, one snapshot; the previous file held 77079 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861_demand_response,eia861_dr:AK,potential_peak_savings_total,2025-01-01T00:00:00Z,5.1,"potential peak savings, the state's utilities summed (MW)",AK
+eia861_demand_response,eia861_dr:AL,potential_peak_savings_total,2025-01-01T00:00:00Z,2273.328,"potential peak savings, the state's utilities summed (MW)",AL
+eia861_demand_response,eia861_dr:AR,potential_peak_savings_total,2025-01-01T00:00:00Z,605.896,"potential peak savings, the state's utilities summed (MW)",AR
+eia861_demand_response,eia861_dr:AZ,potential_peak_savings_total,2025-01-01T00:00:00Z,569.527,"potential peak savings, the state's utilities summed (MW)",AZ
+eia861_demand_response,eia861_dr:CA,potential_peak_savings_total,2025-01-01T00:00:00Z,1112.576,"potential peak savings, the state's utilities summed (MW)",CA
+eia861_demand_response,eia861_dr:CO,potential_peak_savings_total,2025-01-01T00:00:00Z,458.81100000000004,"potential peak savings, the state's utilities summed (MW)",CO
+eia861_demand_response,eia861_dr:CT,potential_peak_savings_total,2025-01-01T00:00:00Z,128.365,"potential peak savings, the state's utilities summed (MW)",CT
+eia861_demand_response,eia861_dr:DC,potential_peak_savings_total,2025-01-01T00:00:00Z,164.0,"potential peak savings, the state's utilities summed (MW)",DC
+eia861_demand_response,eia861_dr:DE,potential_peak_savings_total,2025-01-01T00:00:00Z,288.80899999999997,"potential peak savings, the state's utilities summed (MW)",DE
+eia861_demand_response,eia861_dr:FL,potential_peak_savings_total,2025-01-01T00:00:00Z,3288.114,"potential peak savings, the state's utilities summed (MW)",FL
+eia861_demand_response,eia861_dr:GA,potential_peak_savings_total,2025-01-01T00:00:00Z,1674.157,"potential peak savings, the state's utilities summed (MW)",GA
+eia861_demand_response,eia861_dr:HI,potential_peak_savings_total,2025-01-01T00:00:00Z,91.539,"potential peak savings, the state's utilities summed (MW)",HI
+eia861_demand_response,eia861_dr:IA,potential_peak_savings_total,2025-01-01T00:00:00Z,692.749,"potential peak savings, the state's utilities summed (MW)",IA
+eia861_demand_response,eia861_dr:ID,potential_peak_savings_total,2025-01-01T00:00:00Z,738.889,"potential peak savings, the state's utilities summed (MW)",ID
+eia861_demand_response,eia861_dr:IL,potential_peak_savings_total,2025-01-01T00:00:00Z,1151.6390000000001,"potential peak savings, the state's utilities summed (MW)",IL
+eia861_demand_response,eia861_dr:IN,potential_peak_savings_total,2025-01-01T00:00:00Z,710.645,"potential peak savings, the state's utilities summed (MW)",IN
+eia861_demand_response,eia861_dr:KS,potential_peak_savings_total,2025-01-01T00:00:00Z,205.747,"potential peak savings, the state's utilities summed (MW)",KS
+eia861_demand_response,eia861_dr:KY,potential_peak_savings_total,2025-01-01T00:00:00Z,848.698,"potential peak savings, the state's utilities summed (MW)",KY
+eia861_demand_response,eia861_dr:LA,potential_peak_savings_total,2025-01-01T00:00:00Z,273.141,"potential peak savings, the state's utilities summed (MW)",LA
+eia861_demand_response,eia861_dr:MA,potential_peak_savings_total,2025-01-01T00:00:00Z,77.166,"potential peak savings, the state's utilities summed (MW)",MA
+eia861_demand_response,eia861_dr:MD,potential_peak_savings_total,2025-01-01T00:00:00Z,488.341,"potential peak savings, the state's utilities summed (MW)",MD
+eia861_demand_response,eia861_dr:ME,potential_peak_savings_total,2025-01-01T00:00:00Z,16.043,"potential peak savings, the state's utilities summed (MW)",ME
+eia861_demand_response,eia861_dr:MI,potential_peak_savings_total,2025-01-01T00:00:00Z,1424.143,"potential peak savings, the state's utilities summed (MW)",MI
+eia861_demand_response,eia861_dr:MN,potential_peak_savings_total,2025-01-01T00:00:00Z,2012.748,"potential peak savings, the state's utilities summed (MW)",MN
+eia861_demand_response,eia861_dr:MO,potential_peak_savings_total,2025-01-01T00:00:00Z,385.574,"potential peak savings, the state's utilities summed (MW)",MO
+eia861_demand_response,eia861_dr:MS,potential_peak_savings_total,2025-01-01T00:00:00Z,504.512,"potential peak savings, the state's utilities summed (MW)",MS
+eia861_demand_response,eia861_dr:MT,potential_peak_savings_total,2025-01-01T00:00:00Z,49.434000000000005,"potential peak savings, the state's utilities summed (MW)",MT
+eia861_demand_response,eia861_dr:NC,potential_peak_savings_total,2025-01-01T00:00:00Z,1575.456,"potential peak savings, the state's utilities summed (MW)",NC
+eia861_demand_response,eia861_dr:ND,potential_peak_savings_total,2025-01-01T00:00:00Z,845.8910000000001,"potential peak savings, the state's utilities summed (MW)",ND
+eia861_demand_response,eia861_dr:NE,potential_peak_savings_total,2025-01-01T00:00:00Z,843.914,"potential peak savings, the state's utilities summed (MW)",NE
+eia861_demand_response,eia861_dr:NH,potential_peak_savings_total,2025-01-01T00:00:00Z,22.633,"potential peak savings, the state's utilities summed (MW)",NH
+eia861_demand_response,eia861_dr:NJ,potential_peak_savings_total,2025-01-01T00:00:00Z,62.855,"potential peak savings, the state's utilities summed (MW)",NJ
+eia861_demand_response,eia861_dr:NM,potential_peak_savings_total,2025-01-01T00:00:00Z,68.981,"potential peak savings, the state's utilities summed (MW)",NM
+eia861_demand_response,eia861_dr:NV,potential_peak_savings_total,2025-01-01T00:00:00Z,200.2,"potential peak savings, the state's utilities summed (MW)",NV
+eia861_demand_response,eia861_dr:NY,potential_peak_savings_total,2025-01-01T00:00:00Z,1152.2,"potential peak savings, the state's utilities summed (MW)",NY
+eia861_demand_response,eia861_dr:OH,potential_peak_savings_total,2025-01-01T00:00:00Z,672.03,"potential peak savings, the state's utilities summed (MW)",OH
+eia861_demand_response,eia861_dr:OK,potential_peak_savings_total,2025-01-01T00:00:00Z,962.8439999999999,"potential peak savings, the state's utilities summed (MW)",OK
+eia861_demand_response,eia861_dr:OR,potential_peak_savings_total,2025-01-01T00:00:00Z,208.244,"potential peak savings, the state's utilities summed (MW)",OR
+eia861_demand_response,eia861_dr:PA,potential_peak_savings_total,2025-01-01T00:00:00Z,44.998,"potential peak savings, the state's utilities summed (MW)",PA
+eia861_demand_response,eia861_dr:SC,potential_peak_savings_total,2025-01-01T00:00:00Z,1221.505,"potential peak savings, the state's utilities summed (MW)",SC
+eia861_demand_response,eia861_dr:SD,potential_peak_savings_total,2025-01-01T00:00:00Z,181.763,"potential peak savings, the state's utilities summed (MW)",SD
+eia861_demand_response,eia861_dr:TN,potential_peak_savings_total,2025-01-01T00:00:00Z,1064.0,"potential peak savings, the state's utilities summed (MW)",TN
+eia861_demand_response,eia861_dr:TX,potential_peak_savings_total,2025-01-01T00:00:00Z,1048.386,"potential peak savings, the state's utilities summed (MW)",TX
+eia861_demand_response,eia861_dr:UT,potential_peak_savings_total,2025-01-01T00:00:00Z,344.58000000000004,"potential peak savings, the state's utilities summed (MW)",UT
+eia861_demand_response,eia861_dr:VA,potential_peak_savings_total,2025-01-01T00:00:00Z,124.534,"potential peak savings, the state's utilities summed (MW)",VA
+eia861_demand_response,eia861_dr:VT,potential_peak_savings_total,2025-01-01T00:00:00Z,82.07,"potential peak savings, the state's utilities summed (MW)",VT
+eia861_demand_response,eia861_dr:WA,potential_peak_savings_total,2025-01-01T00:00:00Z,234.195,"potential peak savings, the state's utilities summed (MW)",WA
+eia861_demand_response,eia861_dr:WI,potential_peak_savings_total,2025-01-01T00:00:00Z,722.0809999999999,"potential peak savings, the state's utilities summed (MW)",WI
+eia861_demand_response,eia861_dr:WV,potential_peak_savings_total,2025-01-01T00:00:00Z,36.900000000000006,"potential peak savings, the state's utilities summed (MW)",WV
+eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2015-01-01T00:00:00Z,32864.6,"potential peak savings, every utility (MW)",2015
+eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2016-01-01T00:00:00Z,35901.6,"potential peak savings, every utility (MW)",2016
+eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2017-01-01T00:00:00Z,31528.7,"potential peak savings, every utility (MW)",2017
+eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2018-01-01T00:00:00Z,30919.2,"potential peak savings, every utility (MW)",2018
+eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2019-01-01T00:00:00Z,31019.547,"potential peak savings, every utility (MW)",2019
+eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2020-01-01T00:00:00Z,29470.188000000002,"potential peak savings, every utility (MW)",2020
+eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2021-01-01T00:00:00Z,29222.201,"potential peak savings, every utility (MW)",2021
+eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2022-01-01T00:00:00Z,30447.582,"potential peak savings, every utility (MW)",2022
+eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2023-01-01T00:00:00Z,30541.981,"potential peak savings, every utility (MW)",2023
+eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2024-01-01T00:00:00Z,31490.941,"potential peak savings, every utility (MW)",2024
+eia861_demand_response,eia861_dr:US,potential_peak_savings_total,2025-01-01T00:00:00Z,31959.951,"potential peak savings, every utility (MW)",2025
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2015-01-01T00:00:00Z,13052.8,"actual peak savings, every utility (MW)",2015
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2016-01-01T00:00:00Z,11815.4,"actual peak savings, every utility (MW)",2016
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2017-01-01T00:00:00Z,12261.4,"actual peak savings, every utility (MW)",2017
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2018-01-01T00:00:00Z,12536.6,"actual peak savings, every utility (MW)",2018
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2019-01-01T00:00:00Z,11334.09,"actual peak savings, every utility (MW)",2019
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2020-01-01T00:00:00Z,10387.09,"actual peak savings, every utility (MW)",2020
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2021-01-01T00:00:00Z,12211.484,"actual peak savings, every utility (MW)",2021
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2022-01-01T00:00:00Z,13826.781,"actual peak savings, every utility (MW)",2022
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2023-01-01T00:00:00Z,10752.476,"actual peak savings, every utility (MW)",2023
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2024-01-01T00:00:00Z,12322.307999999999,"actual peak savings, every utility (MW)",2024
+eia861_demand_response,eia861_dr:US,actual_peak_savings_total,2025-01-01T00:00:00Z,13396.237000000001,"actual peak savings, every utility (MW)",2025
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2015-01-01T00:00:00Z,9076391.0,"customers enrolled, every utility",2015
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2016-01-01T00:00:00Z,9818771.0,"customers enrolled, every utility",2016
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2017-01-01T00:00:00Z,9440956.0,"customers enrolled, every utility",2017
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2018-01-01T00:00:00Z,9752256.0,"customers enrolled, every utility",2018
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2019-01-01T00:00:00Z,10932863.0,"customers enrolled, every utility",2019
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2020-01-01T00:00:00Z,11665681.0,"customers enrolled, every utility",2020
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2021-01-01T00:00:00Z,10492602.0,"customers enrolled, every utility",2021
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2022-01-01T00:00:00Z,10319793.0,"customers enrolled, every utility",2022
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2023-01-01T00:00:00Z,10567272.0,"customers enrolled, every utility",2023
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2024-01-01T00:00:00Z,10950846.0,"customers enrolled, every utility",2024
+eia861_demand_response,eia861_dr:US,customers_enrolled_total,2025-01-01T00:00:00Z,11742703.0,"customers enrolled, every utility",2025

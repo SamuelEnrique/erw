@@ -1,0 +1,43 @@
+# Chain 920, q526: How much of Ireland's electricity comes from wind in winter, against summer?
+# Built by docs/state/c920/answers/build_ac.py, 2026-12-16T09:51:56Z
+# Careful: Eurostat nrg_cb_pem, Ireland, net production of wind (RA300) over total net production, MWh, 2025: winter January, February and December; summer June to August. Ireland's own output, not its use (it trades with Britain).
+# eurostat_electricity_monthly: Retrieved: 20261024T021336Z (UTC) by warehouse/connectors/eurostat_electricity_monthly.py; nrg_cb_pem retrieved 2026-10-24T02:05:57Z, nrg_cb_em 2026-10-24T02:05:25Z; Eurostat's last update 23/10/26 23:00:00
+# eurostat_electricity_monthly: Source: eurostat:nrg_cb_pem_nrg_cb_em Eurostat, Net electricity generation by type of fuel, monthly data (nrg_cb_pem) and Supply, transformation and consumption of electricity, monthly data (nrg_cb_em), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table
+# eurostat_electricity_monthly: File holds 130025 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-01-01T00:00:00Z,1101391.0,wind_winter,2025-01
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-02-01T00:00:00Z,1475740.0,wind_winter,2025-02
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-12-01T00:00:00Z,1292287.0,wind_winter,2025-12
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-01-01T00:00:00Z,2970669.0,total_winter,2025-01
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-02-01T00:00:00Z,2664520.0,total_winter,2025-02
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-12-01T00:00:00Z,2794883.0,total_winter,2025-12
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-06-01T00:00:00Z,816876.0,wind_summer,2025-06
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-07-01T00:00:00Z,683371.0,wind_summer,2025-07
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-08-01T00:00:00Z,764032.0,wind_summer,2025-08
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-06-01T00:00:00Z,2079313.0,total_summer,2025-06
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-07-01T00:00:00Z,2366294.0,total_summer,2025-07
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-08-01T00:00:00Z,2250324.0,total_summer,2025-08
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-01-01T00:00:00Z,1101391.0,wind_year,2025-01
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-02-01T00:00:00Z,1475740.0,wind_year,2025-02
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-03-01T00:00:00Z,1032305.0,wind_year,2025-03
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-04-01T00:00:00Z,784770.0,wind_year,2025-04
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-05-01T00:00:00Z,611680.0,wind_year,2025-05
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-06-01T00:00:00Z,816876.0,wind_year,2025-06
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-07-01T00:00:00Z,683371.0,wind_year,2025-07
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-08-01T00:00:00Z,764032.0,wind_year,2025-08
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-09-01T00:00:00Z,962787.0,wind_year,2025-09
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-10-01T00:00:00Z,1133002.0,wind_year,2025-10
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-11-01T00:00:00Z,1107330.0,wind_year,2025-11
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:RA300,2025-12-01T00:00:00Z,1292287.0,wind_year,2025-12
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-01-01T00:00:00Z,2970669.0,total_year,2025-01
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-02-01T00:00:00Z,2664520.0,total_year,2025-02
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-03-01T00:00:00Z,2563619.0,total_year,2025-03
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-04-01T00:00:00Z,2357047.0,total_year,2025-04
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-05-01T00:00:00Z,2157202.0,total_year,2025-05
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-06-01T00:00:00Z,2079313.0,total_year,2025-06
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-07-01T00:00:00Z,2366294.0,total_year,2025-07
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-08-01T00:00:00Z,2250324.0,total_year,2025-08
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-09-01T00:00:00Z,2266128.0,total_year,2025-09
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-10-01T00:00:00Z,2587043.0,total_year,2025-10
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-11-01T00:00:00Z,2667324.0,total_year,2025-11
+eurostat_electricity_monthly,eurostat_elec:IE,net_production:TOTAL,2025-12-01T00:00:00Z,2794883.0,total_year,2025-12

@@ -1,0 +1,47 @@
+# Chain 920, question q61: Does the country use less electricity on New Year's Day than on an ordinary winter day?
+# Rows read by docs/state/c920/answers/build_f.py from the ERW tables below (data machine's warehouse/output, read-only, 15 December 2026).
+# eia930_daily_demand: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261214T170853Z-github (2026-12-14T17:08:53Z); that run's own header of the table follows
+# eia930_daily_demand: Retrieved: 20261214T162116Z (UTC) by warehouse/connectors/eia930_daily_demand.py --days 5 (330 rows pulled this run and merged; the earlier days as the earlier runs wrote them)
+# eia930_daily_demand: Source: eia930:daily_demand U.S. Energy Information Administration, Form EIA-930, daily demand by balancing authority (API route electricity/rto/daily-region-data, type D), https://www.eia.gov/electricity/gridmonitor/
+table,entity,variable,ts_utc,value,role,label
+eia930_daily_demand,eia930:US48,demand_mwh,2025-01-01T00:00:00Z,10627495.0,nyd25,2025-01-01
+eia930_daily_demand,eia930:US48,demand_mwh,2025-01-08T00:00:00Z,13633319.0,wed25,2025-01-08
+eia930_daily_demand,eia930:US48,demand_mwh,2025-01-15T00:00:00Z,12983856.0,wed25,2025-01-15
+eia930_daily_demand,eia930:US48,demand_mwh,2025-01-22T00:00:00Z,14952476.0,wed25,2025-01-22
+eia930_daily_demand,eia930:US48,demand_mwh,2025-01-29T00:00:00Z,11493847.0,wed25,2025-01-29
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-01T00:00:00Z,11459648.0,nyd26,2026-01-01
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-01T00:00:00Z,11459648.0,jan26,2026-01-01
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-02T00:00:00Z,11571294.0,jan26,2026-01-02
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-03T00:00:00Z,11205711.0,jan26,2026-01-03
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-04T00:00:00Z,11244348.0,jan26,2026-01-04
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-05T00:00:00Z,11735238.0,jan26,2026-01-05
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-06T00:00:00Z,11392845.0,jan26,2026-01-06
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-07T00:00:00Z,11149113.0,jan26,2026-01-07
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-08T00:00:00Z,11239932.0,thu26,2026-01-08
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-08T00:00:00Z,11239932.0,jan26,2026-01-08
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-09T00:00:00Z,11110719.0,jan26,2026-01-09
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-10T00:00:00Z,10806106.0,jan26,2026-01-10
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-11T00:00:00Z,11176724.0,jan26,2026-01-11
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-12T00:00:00Z,12132845.0,jan26,2026-01-12
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-13T00:00:00Z,11842625.0,jan26,2026-01-13
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-14T00:00:00Z,11665982.0,jan26,2026-01-14
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-15T00:00:00Z,12563706.0,thu26,2026-01-15
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-15T00:00:00Z,12563706.0,jan26,2026-01-15
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-16T00:00:00Z,12752220.0,jan26,2026-01-16
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-17T00:00:00Z,12069688.0,jan26,2026-01-17
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-18T00:00:00Z,12426709.0,jan26,2026-01-18
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-19T00:00:00Z,13245574.0,jan26,2026-01-19
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-20T00:00:00Z,13597176.0,jan26,2026-01-20
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-21T00:00:00Z,12924239.0,jan26,2026-01-21
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-22T00:00:00Z,12206616.0,thu26,2026-01-22
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-22T00:00:00Z,12206616.0,jan26,2026-01-22
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-23T00:00:00Z,12771474.0,jan26,2026-01-23
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-24T00:00:00Z,13641580.0,jan26,2026-01-24
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-25T00:00:00Z,13813606.0,jan26,2026-01-25
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-26T00:00:00Z,14277699.0,jan26,2026-01-26
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-27T00:00:00Z,14499670.0,jan26,2026-01-27
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-28T00:00:00Z,13997006.0,jan26,2026-01-28
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-29T00:00:00Z,13815628.0,thu26,2026-01-29
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-29T00:00:00Z,13815628.0,jan26,2026-01-29
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-30T00:00:00Z,13777390.0,jan26,2026-01-30
+eia930_daily_demand,eia930:US48,demand_mwh,2026-01-31T00:00:00Z,14211078.0,jan26,2026-01-31

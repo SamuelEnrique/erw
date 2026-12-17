@@ -1,0 +1,29 @@
+# Chain 920, q720: How much of Canada's electricity is lost on the way to its users, against ten years ago?
+# Built by docs/state/c920/answers/build_al.py, 2026-12-16T14:59:34Z
+# Careful: Answered in part: Statistics Canada's table 25-10-0021-01 holds no line for losses. Its unallocated electricity is the part of the electricity available in Canada that is neither sold to final customers nor used by the producers; the losses of the wires are in it, with what is not otherwise accounted for. Canada's total, 2015 and 2025 (the newest year).
+# statcan_power_disposition_annual: Retrieved: 20261024T114729Z (UTC) by warehouse/connectors/statcan_power_disposition.py; the file retrieved 2026-10-24T11:45:47Z
+# statcan_power_disposition_annual: Source: statcan:25-10-0021-01 Statistics Canada, Table 25-10-0021-01, Electric power, electric utilities and industry, annual supply and disposition, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510002101
+# statcan_power_disposition_annual: File holds 3909 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statcan_power_disposition_annual,statcan_pd:ca,agriculture_sales_of_electricity,2015-01-01T00:00:00Z,10835336.0,agriculture_sales_of_electricity_2015,2015
+statcan_power_disposition_annual,statcan_pd:ca,agriculture_sales_of_electricity,2025-01-01T00:00:00Z,11140575.0,agriculture_sales_of_electricity_2025,2025
+statcan_power_disposition_annual,statcan_pd:ca,electricity_used_by_producers,2015-01-01T00:00:00Z,70252726.0,electricity_used_by_producers_2015,2015
+statcan_power_disposition_annual,statcan_pd:ca,electricity_used_by_producers,2025-01-01T00:00:00Z,60646629.0,electricity_used_by_producers_2025,2025
+statcan_power_disposition_annual,statcan_pd:ca,mining_and_manufacturing_sales_of_electricity,2015-01-01T00:00:00Z,163858177.0,mining_and_manufacturing_sales_of_electricity_2015,2015
+statcan_power_disposition_annual,statcan_pd:ca,mining_and_manufacturing_sales_of_electricity,2025-01-01T00:00:00Z,154867720.0,mining_and_manufacturing_sales_of_electricity_2025,2025
+statcan_power_disposition_annual,statcan_pd:ca,other_industries_sales_of_electricity,2015-01-01T00:00:00Z,143987131.0,other_industries_sales_of_electricity_2015,2015
+statcan_power_disposition_annual,statcan_pd:ca,other_industries_sales_of_electricity,2025-01-01T00:00:00Z,162975154.0,other_industries_sales_of_electricity_2025,2025
+statcan_power_disposition_annual,statcan_pd:ca,residential_sales_of_electricity,2015-01-01T00:00:00Z,170298552.0,residential_sales_of_electricity_2015,2015
+statcan_power_disposition_annual,statcan_pd:ca,residential_sales_of_electricity,2025-01-01T00:00:00Z,187302241.0,residential_sales_of_electricity_2025,2025
+statcan_power_disposition_annual,statcan_pd:ca,total_electricity_available_for_use_within_specific_geographic_border,2015-01-01T00:00:00Z,574388760.0,total_electricity_available_for_use_within_specific_geographic_border_2015,2015
+statcan_power_disposition_annual,statcan_pd:ca,total_electricity_available_for_use_within_specific_geographic_border,2025-01-01T00:00:00Z,633063861.0,total_electricity_available_for_use_within_specific_geographic_border_2025,2025
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2015-01-01T00:00:00Z,72952424.0,total_exports_of_electricity_to_the_united_states_2015,2015
+statcan_power_disposition_annual,statcan_pd:ca,total_exports_of_electricity_to_the_united_states,2025-01-01T00:00:00Z,31886272.0,total_exports_of_electricity_to_the_united_states_2025,2025
+statcan_power_disposition_annual,statcan_pd:ca,total_generation_of_electricity,2015-01-01T00:00:00Z,640327058.0,total_generation_of_electricity_2015,2015
+statcan_power_disposition_annual,statcan_pd:ca,total_generation_of_electricity,2025-01-01T00:00:00Z,639456390.0,total_generation_of_electricity_2025,2025
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2015-01-01T00:00:00Z,10770966.0,total_imports_of_electricity_from_the_united_states_2015,2015
+statcan_power_disposition_annual,statcan_pd:ca,total_imports_of_electricity_from_the_united_states,2025-01-01T00:00:00Z,25493743.0,total_imports_of_electricity_from_the_united_states_2025,2025
+statcan_power_disposition_annual,statcan_pd:ca,total_sales_of_electricity_to_ultimate_customers,2015-01-01T00:00:00Z,488979196.0,total_sales_of_electricity_to_ultimate_customers_2015,2015
+statcan_power_disposition_annual,statcan_pd:ca,total_sales_of_electricity_to_ultimate_customers,2025-01-01T00:00:00Z,516285690.0,total_sales_of_electricity_to_ultimate_customers_2025,2025
+statcan_power_disposition_annual,statcan_pd:ca,unallocated_electricity,2015-01-01T00:00:00Z,15156838.0,unallocated_electricity_2015,2015
+statcan_power_disposition_annual,statcan_pd:ca,unallocated_electricity,2025-01-01T00:00:00Z,56131542.0,unallocated_electricity_2025,2025

@@ -1,0 +1,43 @@
+# Chain 920, q659: In which month does Peru make the most electricity, and did 2025 make more than 2024?
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
+# Careful: Peru's central bank (BCRP), from the energy ministry: electricity production a month, the national total, 2005 to June 2026. The month with the most in each whole year 2005 to 2025. A longer month holds more days: December and March have 31.
+# bcrp_peru_electricity_monthly: Retrieved: 20261025T005601Z (UTC) by warehouse/connectors/bcrp_peru_electricity.py; the three responses retrieved 2026-10-25T00:53:45Z, 2026-10-25T00:53:51Z, 2026-10-25T00:53:57Z
+# bcrp_peru_electricity_monthly: Source: bcrp_pe:bcrpdata_produccion_electricidad_departamento Banco Central de Reserva del Peru (BCRP), BCRPData, monthly series: Produccion de electricidad por departamento (RD13043DM to RD13067DM), source: Ministerio de Energia y Minas (MINEM)
+# bcrp_peru_electricity_monthly: File holds 6450 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2024-01-01T00:00:00Z,5392977.512,t2024,2024-01
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2024-02-01T00:00:00Z,5213352.681,t2024,2024-02
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2024-03-01T00:00:00Z,5399352.2,t2024,2024-03
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2024-04-01T00:00:00Z,5256183.296,t2024,2024-04
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2024-05-01T00:00:00Z,5291434.512,t2024,2024-05
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2024-06-01T00:00:00Z,5064223.506,t2024,2024-06
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2024-07-01T00:00:00Z,5254654.576,t2024,2024-07
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2024-08-01T00:00:00Z,5323090.99,t2024,2024-08
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2024-09-01T00:00:00Z,5180899.292,t2024,2024-09
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2024-10-01T00:00:00Z,5366436.797,t2024,2024-10
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2024-11-01T00:00:00Z,5325067.981,t2024,2024-11
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2024-12-01T00:00:00Z,5497439.797,t2024,2024-12
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-01-01T00:00:00Z,5505091.637,t2025,2025-01
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-01-01T00:00:00Z,5505091.637,h2025,2025-01
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-02-01T00:00:00Z,5169780.125,t2025,2025-02
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-02-01T00:00:00Z,5169780.125,h2025,2025-02
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-03-01T00:00:00Z,5670806.833,t2025,2025-03
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-03-01T00:00:00Z,5670806.833,h2025,2025-03
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-04-01T00:00:00Z,5377187.534,t2025,2025-04
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-04-01T00:00:00Z,5377187.534,h2025,2025-04
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-05-01T00:00:00Z,5401531.148,t2025,2025-05
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-05-01T00:00:00Z,5401531.148,h2025,2025-05
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-06-01T00:00:00Z,5242282.878,t2025,2025-06
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-06-01T00:00:00Z,5242282.878,h2025,2025-06
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-07-01T00:00:00Z,5408402.519,t2025,2025-07
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-08-01T00:00:00Z,5403399.961,t2025,2025-08
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-09-01T00:00:00Z,5345497.438,t2025,2025-09
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-10-01T00:00:00Z,5600632.172,t2025,2025-10
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-11-01T00:00:00Z,5370822.978,t2025,2025-11
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2025-12-01T00:00:00Z,5613825.832,t2025,2025-12
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2026-01-01T00:00:00Z,5740037.397,h2026,2026-01
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2026-02-01T00:00:00Z,5335034.845,h2026,2026-02
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2026-03-01T00:00:00Z,5789604.968,h2026,2026-03
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2026-04-01T00:00:00Z,5642206.583,h2026,2026-04
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2026-05-01T00:00:00Z,5718230.709,h2026,2026-05
+bcrp_peru_electricity_monthly,bcrp_pe:total,production,2026-06-01T00:00:00Z,5633922.89,h2026,2026-06

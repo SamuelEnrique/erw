@@ -65,7 +65,8 @@ class ThePick(General):
     def test_the_neighbours_keep_their_own_answers_or_none(self):
         self.assertEqual(self.name("Which states have the most battery storage operating?"), "battery_states")
         self.assertEqual(self.name("How many MW of solar generators were operating in Texas in the latest month EIA-860M lists?"), "capacity_by_technology")
-        for q in ("Which states added the most solar capacity in 2025?", "Which states have the least coal capacity operating?",
+        # session 23155: "added in 2025" is read now (test 23155); capacity planned for a year is not
+        for q in ("Which states plan to add the most solar capacity in 2027?", "Which states have the least coal capacity operating?",
                   "Which states have the most solar capacity planned?", "Which states have the most solar capacity per capita?",
                   "Which Texas counties have the most solar capacity operating?"):
             self.assertNotEqual(self.name(q), "capacity_states", q)

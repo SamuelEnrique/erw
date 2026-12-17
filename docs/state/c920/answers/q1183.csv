@@ -1,0 +1,29 @@
+# Chain 920, q1183: How hard did America's combined-cycle gas plants run in 2025 against its coal plants, and in which year since 2015 did the gap open widest?
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:21:31Z
+# Careful: EIA's Electric Power Annual, Tables 4.8.A and 4.8.B: capacity factors of utility-scale generators a year (the energy made over what the capacity could make running all year), natural gas combined cycle against coal, 2015 to 2025.
+# eia_capacity_factors_annual: Retrieved: 20261023T140941Z (UTC) by warehouse/connectors/eia_epa_tables.py; the workbooks retrieved 2026-10-23T14:07:24Z, last modified 2026-10-19T22:48:21Z
+# eia_capacity_factors_annual: Source: eia:electric_power_annual U.S. Energy Information Administration, Electric Power Annual, https://www.eia.gov/electricity/annual/
+# eia_capacity_factors_annual: File holds 374 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_capacity_factors_annual,eia_epa_cf:coal:all,capacity_factor,2015-01-01T00:00:00Z,0.543,coal: capacity factor,2015
+eia_capacity_factors_annual,eia_epa_cf:coal:all,capacity_factor,2016-01-01T00:00:00Z,0.528,coal: capacity factor,2016
+eia_capacity_factors_annual,eia_epa_cf:coal:all,capacity_factor,2017-01-01T00:00:00Z,0.531,coal: capacity factor,2017
+eia_capacity_factors_annual,eia_epa_cf:coal:all,capacity_factor,2018-01-01T00:00:00Z,0.536,coal: capacity factor,2018
+eia_capacity_factors_annual,eia_epa_cf:coal:all,capacity_factor,2019-01-01T00:00:00Z,0.475,coal: capacity factor,2019
+eia_capacity_factors_annual,eia_epa_cf:coal:all,capacity_factor,2020-01-01T00:00:00Z,0.405,coal: capacity factor,2020
+eia_capacity_factors_annual,eia_epa_cf:coal:all,capacity_factor,2021-01-01T00:00:00Z,0.491,coal: capacity factor,2021
+eia_capacity_factors_annual,eia_epa_cf:coal:all,capacity_factor,2022-01-01T00:00:00Z,0.484,coal: capacity factor,2022
+eia_capacity_factors_annual,eia_epa_cf:coal:all,capacity_factor,2023-01-01T00:00:00Z,0.424,coal: capacity factor,2023
+eia_capacity_factors_annual,eia_epa_cf:coal:all,capacity_factor,2024-01-01T00:00:00Z,0.426,coal: capacity factor,2024
+eia_capacity_factors_annual,eia_epa_cf:coal:all,capacity_factor,2025-01-01T00:00:00Z,0.488,coal: capacity factor,2025
+eia_capacity_factors_annual,eia_epa_cf:natural_gas:combined_cycle,capacity_factor,2015-01-01T00:00:00Z,0.558,combined-cycle gas: capacity factor,2015
+eia_capacity_factors_annual,eia_epa_cf:natural_gas:combined_cycle,capacity_factor,2016-01-01T00:00:00Z,0.554,combined-cycle gas: capacity factor,2016
+eia_capacity_factors_annual,eia_epa_cf:natural_gas:combined_cycle,capacity_factor,2017-01-01T00:00:00Z,0.512,combined-cycle gas: capacity factor,2017
+eia_capacity_factors_annual,eia_epa_cf:natural_gas:combined_cycle,capacity_factor,2018-01-01T00:00:00Z,0.551,combined-cycle gas: capacity factor,2018
+eia_capacity_factors_annual,eia_epa_cf:natural_gas:combined_cycle,capacity_factor,2019-01-01T00:00:00Z,0.574,combined-cycle gas: capacity factor,2019
+eia_capacity_factors_annual,eia_epa_cf:natural_gas:combined_cycle,capacity_factor,2020-01-01T00:00:00Z,0.571,combined-cycle gas: capacity factor,2020
+eia_capacity_factors_annual,eia_epa_cf:natural_gas:combined_cycle,capacity_factor,2021-01-01T00:00:00Z,0.55,combined-cycle gas: capacity factor,2021
+eia_capacity_factors_annual,eia_epa_cf:natural_gas:combined_cycle,capacity_factor,2022-01-01T00:00:00Z,0.566,combined-cycle gas: capacity factor,2022
+eia_capacity_factors_annual,eia_epa_cf:natural_gas:combined_cycle,capacity_factor,2023-01-01T00:00:00Z,0.597,combined-cycle gas: capacity factor,2023
+eia_capacity_factors_annual,eia_epa_cf:natural_gas:combined_cycle,capacity_factor,2024-01-01T00:00:00Z,0.605,combined-cycle gas: capacity factor,2024
+eia_capacity_factors_annual,eia_epa_cf:natural_gas:combined_cycle,capacity_factor,2025-01-01T00:00:00Z,0.587,combined-cycle gas: capacity factor,2025

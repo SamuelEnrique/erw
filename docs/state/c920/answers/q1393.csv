@@ -1,0 +1,609 @@
+# Chain 920, q1393: In how many states did solar make more electricity than coal from January to September 2026, against the same months of 2019?
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T06:09:07Z
+# Careful: EIA's net generation by state and fuel (Electric Power Monthly): utility-scale solar (SUN; small-scale rooftop solar, DPV, left out) against coal (COW), summed over January to September; a state with no coal row made none; the 50 states and DC. 2026's months are EIA's first figures.
+# eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_state_generation_monthly: Source: eia:electricity/electric-power-operational-data Electric Power Operational Data: net generation by state, sector and energy source (Form EIA-923, Electric Power Monthly), https://www.eia.gov/electricity/data/browser/
+table,entity,variable,ts_utc,value,role,label
+eia_state_generation_monthly,eia:generation:AK:ALL,net_generation,2019-01-01T00:00:00Z,4575588.89,"Alaska: ALL, January to September 2019 (MWh)",AK ALL 2019
+eia_state_generation_monthly,eia:generation:AK:ALL,net_generation,2026-01-01T00:00:00Z,5527910.5,"Alaska: ALL, January to September 2026 (MWh)",AK ALL 2026
+eia_state_generation_monthly,eia:generation:AK:SUN,net_generation,2019-01-01T00:00:00Z,0.0,"Alaska: SUN, January to September 2019 (MWh)",AK SUN 2019
+eia_state_generation_monthly,eia:generation:AK:SUN,net_generation,2026-01-01T00:00:00Z,0.0,"Alaska: SUN, January to September 2026 (MWh)",AK SUN 2026
+eia_state_generation_monthly,eia:generation:AK:COW,net_generation,2019-01-01T00:00:00Z,500144.89,"Alaska: COW, January to September 2019 (MWh)",AK COW 2019
+eia_state_generation_monthly,eia:generation:AK:COW,net_generation,2026-01-01T00:00:00Z,577092.49,"Alaska: COW, January to September 2026 (MWh)",AK COW 2026
+eia_state_generation_monthly,eia:generation:AK:NG,net_generation,2019-01-01T00:00:00Z,2039922.59,"Alaska: NG, January to September 2019 (MWh)",AK NG 2019
+eia_state_generation_monthly,eia:generation:AK:NG,net_generation,2026-01-01T00:00:00Z,2390735.98,"Alaska: NG, January to September 2026 (MWh)",AK NG 2026
+eia_state_generation_monthly,eia:generation:AL:ALL,net_generation,2019-01-01T00:00:00Z,108697051.9,"Alabama: ALL, January to September 2019 (MWh)",AL ALL 2019
+eia_state_generation_monthly,eia:generation:AL:ALL,net_generation,2026-01-01T00:00:00Z,109826269.48,"Alabama: ALL, January to September 2026 (MWh)",AL ALL 2026
+eia_state_generation_monthly,eia:generation:AL:SUN,net_generation,2019-01-01T00:00:00Z,319239.12,"Alabama: SUN, January to September 2019 (MWh)",AL SUN 2019
+eia_state_generation_monthly,eia:generation:AL:SUN,net_generation,2026-01-01T00:00:00Z,1496503.06,"Alabama: SUN, January to September 2026 (MWh)",AL SUN 2026
+eia_state_generation_monthly,eia:generation:AL:COW,net_generation,2019-01-01T00:00:00Z,20127819.810000002,"Alabama: COW, January to September 2019 (MWh)",AL COW 2019
+eia_state_generation_monthly,eia:generation:AL:COW,net_generation,2026-01-01T00:00:00Z,15802311.33,"Alabama: COW, January to September 2026 (MWh)",AL COW 2026
+eia_state_generation_monthly,eia:generation:AL:NG,net_generation,2019-01-01T00:00:00Z,44325922.7,"Alabama: NG, January to September 2019 (MWh)",AL NG 2019
+eia_state_generation_monthly,eia:generation:AL:NG,net_generation,2026-01-01T00:00:00Z,50917068.79,"Alabama: NG, January to September 2026 (MWh)",AL NG 2026
+eia_state_generation_monthly,eia:generation:AR:ALL,net_generation,2019-01-01T00:00:00Z,50124509.769999996,"Arkansas: ALL, January to September 2019 (MWh)",AR ALL 2019
+eia_state_generation_monthly,eia:generation:AR:ALL,net_generation,2026-01-01T00:00:00Z,52315169.08,"Arkansas: ALL, January to September 2026 (MWh)",AR ALL 2026
+eia_state_generation_monthly,eia:generation:AR:SUN,net_generation,2019-01-01T00:00:00Z,168783.11,"Arkansas: SUN, January to September 2019 (MWh)",AR SUN 2019
+eia_state_generation_monthly,eia:generation:AR:SUN,net_generation,2026-01-01T00:00:00Z,4843712.49,"Arkansas: SUN, January to September 2026 (MWh)",AR SUN 2026
+eia_state_generation_monthly,eia:generation:AR:COW,net_generation,2019-01-01T00:00:00Z,18098370.18,"Arkansas: COW, January to September 2019 (MWh)",AR COW 2019
+eia_state_generation_monthly,eia:generation:AR:COW,net_generation,2026-01-01T00:00:00Z,13681301.78,"Arkansas: COW, January to September 2026 (MWh)",AR COW 2026
+eia_state_generation_monthly,eia:generation:AR:NG,net_generation,2019-01-01T00:00:00Z,16718245.32,"Arkansas: NG, January to September 2019 (MWh)",AR NG 2019
+eia_state_generation_monthly,eia:generation:AR:NG,net_generation,2026-01-01T00:00:00Z,19021870.96,"Arkansas: NG, January to September 2026 (MWh)",AR NG 2026
+eia_state_generation_monthly,eia:generation:AZ:ALL,net_generation,2019-01-01T00:00:00Z,87871108.07,"Arizona: ALL, January to September 2019 (MWh)",AZ ALL 2019
+eia_state_generation_monthly,eia:generation:AZ:ALL,net_generation,2026-01-01T00:00:00Z,92655686.89,"Arizona: ALL, January to September 2026 (MWh)",AZ ALL 2026
+eia_state_generation_monthly,eia:generation:AZ:SUN,net_generation,2019-01-01T00:00:00Z,4286357.74,"Arizona: SUN, January to September 2019 (MWh)",AZ SUN 2019
+eia_state_generation_monthly,eia:generation:AZ:SUN,net_generation,2026-01-01T00:00:00Z,15400322.690000001,"Arizona: SUN, January to September 2026 (MWh)",AZ SUN 2026
+eia_state_generation_monthly,eia:generation:AZ:COW,net_generation,2019-01-01T00:00:00Z,19036170.33,"Arizona: COW, January to September 2019 (MWh)",AZ COW 2019
+eia_state_generation_monthly,eia:generation:AZ:COW,net_generation,2026-01-01T00:00:00Z,5853824.8100000005,"Arizona: COW, January to September 2026 (MWh)",AZ COW 2026
+eia_state_generation_monthly,eia:generation:AZ:NG,net_generation,2019-01-01T00:00:00Z,34265815.72,"Arizona: NG, January to September 2019 (MWh)",AZ NG 2019
+eia_state_generation_monthly,eia:generation:AZ:NG,net_generation,2026-01-01T00:00:00Z,40921870.01,"Arizona: NG, January to September 2026 (MWh)",AZ NG 2026
+eia_state_generation_monthly,eia:generation:CA:ALL,net_generation,2019-01-01T00:00:00Z,156256531.67,"California: ALL, January to September 2019 (MWh)",CA ALL 2019
+eia_state_generation_monthly,eia:generation:CA:ALL,net_generation,2026-01-01T00:00:00Z,153208657.44,"California: ALL, January to September 2026 (MWh)",CA ALL 2026
+eia_state_generation_monthly,eia:generation:CA:SUN,net_generation,2019-01-01T00:00:00Z,23129936.16,"California: SUN, January to September 2019 (MWh)",CA SUN 2019
+eia_state_generation_monthly,eia:generation:CA:SUN,net_generation,2026-01-01T00:00:00Z,46929003.14,"California: SUN, January to September 2026 (MWh)",CA SUN 2026
+eia_state_generation_monthly,eia:generation:CA:COW,net_generation,2019-01-01T00:00:00Z,159290.13999999998,"California: COW, January to September 2019 (MWh)",CA COW 2019
+eia_state_generation_monthly,eia:generation:CA:COW,net_generation,2026-01-01T00:00:00Z,13728.460000000001,"California: COW, January to September 2026 (MWh)",CA COW 2026
+eia_state_generation_monthly,eia:generation:CA:NG,net_generation,2019-01-01T00:00:00Z,60123741.72,"California: NG, January to September 2019 (MWh)",CA NG 2019
+eia_state_generation_monthly,eia:generation:CA:NG,net_generation,2026-01-01T00:00:00Z,47756553.18,"California: NG, January to September 2026 (MWh)",CA NG 2026
+eia_state_generation_monthly,eia:generation:CO:ALL,net_generation,2019-01-01T00:00:00Z,42094512.22,"Colorado: ALL, January to September 2019 (MWh)",CO ALL 2019
+eia_state_generation_monthly,eia:generation:CO:ALL,net_generation,2026-01-01T00:00:00Z,41972749.37,"Colorado: ALL, January to September 2026 (MWh)",CO ALL 2026
+eia_state_generation_monthly,eia:generation:CO:SUN,net_generation,2019-01-01T00:00:00Z,985921.89,"Colorado: SUN, January to September 2019 (MWh)",CO SUN 2019
+eia_state_generation_monthly,eia:generation:CO:SUN,net_generation,2026-01-01T00:00:00Z,5738089.84,"Colorado: SUN, January to September 2026 (MWh)",CO SUN 2026
+eia_state_generation_monthly,eia:generation:CO:COW,net_generation,2019-01-01T00:00:00Z,18549514.3,"Colorado: COW, January to September 2019 (MWh)",CO COW 2019
+eia_state_generation_monthly,eia:generation:CO:COW,net_generation,2026-01-01T00:00:00Z,6380203.05,"Colorado: COW, January to September 2026 (MWh)",CO COW 2026
+eia_state_generation_monthly,eia:generation:CO:NG,net_generation,2019-01-01T00:00:00Z,12960861.45,"Colorado: NG, January to September 2019 (MWh)",CO NG 2019
+eia_state_generation_monthly,eia:generation:CO:NG,net_generation,2026-01-01T00:00:00Z,14874741.620000001,"Colorado: NG, January to September 2026 (MWh)",CO NG 2026
+eia_state_generation_monthly,eia:generation:CT:ALL,net_generation,2019-01-01T00:00:00Z,29825260.75,"Connecticut: ALL, January to September 2019 (MWh)",CT ALL 2019
+eia_state_generation_monthly,eia:generation:CT:ALL,net_generation,2026-01-01T00:00:00Z,34914069.58,"Connecticut: ALL, January to September 2026 (MWh)",CT ALL 2026
+eia_state_generation_monthly,eia:generation:CT:SUN,net_generation,2019-01-01T00:00:00Z,115087.77,"Connecticut: SUN, January to September 2019 (MWh)",CT SUN 2019
+eia_state_generation_monthly,eia:generation:CT:SUN,net_generation,2026-01-01T00:00:00Z,662134.3,"Connecticut: SUN, January to September 2026 (MWh)",CT SUN 2026
+eia_state_generation_monthly,eia:generation:CT:COW,net_generation,2019-01-01T00:00:00Z,59121.5,"Connecticut: COW, January to September 2019 (MWh)",CT COW 2019
+eia_state_generation_monthly,eia:generation:CT:COW,net_generation,2026-01-01T00:00:00Z,0.0,"Connecticut: COW, January to September 2026 (MWh)",CT COW 2026
+eia_state_generation_monthly,eia:generation:CT:NG,net_generation,2019-01-01T00:00:00Z,15939101.1,"Connecticut: NG, January to September 2019 (MWh)",CT NG 2019
+eia_state_generation_monthly,eia:generation:CT:NG,net_generation,2026-01-01T00:00:00Z,19691348.68,"Connecticut: NG, January to September 2026 (MWh)",CT NG 2026
+eia_state_generation_monthly,eia:generation:DC:ALL,net_generation,2019-01-01T00:00:00Z,128562.33,"the District of Columbia: ALL, January to September 2019 (MWh)",DC ALL 2019
+eia_state_generation_monthly,eia:generation:DC:ALL,net_generation,2026-01-01T00:00:00Z,163042.64,"the District of Columbia: ALL, January to September 2026 (MWh)",DC ALL 2026
+eia_state_generation_monthly,eia:generation:DC:SUN,net_generation,2019-01-01T00:00:00Z,6885.18,"the District of Columbia: SUN, January to September 2019 (MWh)",DC SUN 2019
+eia_state_generation_monthly,eia:generation:DC:SUN,net_generation,2026-01-01T00:00:00Z,44249.78,"the District of Columbia: SUN, January to September 2026 (MWh)",DC SUN 2026
+eia_state_generation_monthly,eia:generation:DC:COW,net_generation,2019-01-01T00:00:00Z,0.0,"the District of Columbia: COW, January to September 2019 (MWh)",DC COW 2019
+eia_state_generation_monthly,eia:generation:DC:COW,net_generation,2026-01-01T00:00:00Z,0.0,"the District of Columbia: COW, January to September 2026 (MWh)",DC COW 2026
+eia_state_generation_monthly,eia:generation:DC:NG,net_generation,2019-01-01T00:00:00Z,80822.14,"the District of Columbia: NG, January to September 2019 (MWh)",DC NG 2019
+eia_state_generation_monthly,eia:generation:DC:NG,net_generation,2026-01-01T00:00:00Z,60639.31,"the District of Columbia: NG, January to September 2026 (MWh)",DC NG 2026
+eia_state_generation_monthly,eia:generation:DE:ALL,net_generation,2019-01-01T00:00:00Z,4364589.4399999995,"Delaware: ALL, January to September 2019 (MWh)",DE ALL 2019
+eia_state_generation_monthly,eia:generation:DE:ALL,net_generation,2026-01-01T00:00:00Z,3709308.85,"Delaware: ALL, January to September 2026 (MWh)",DE ALL 2026
+eia_state_generation_monthly,eia:generation:DE:SUN,net_generation,2019-01-01T00:00:00Z,42917.6,"Delaware: SUN, January to September 2019 (MWh)",DE SUN 2019
+eia_state_generation_monthly,eia:generation:DE:SUN,net_generation,2026-01-01T00:00:00Z,197586.43,"Delaware: SUN, January to September 2026 (MWh)",DE SUN 2026
+eia_state_generation_monthly,eia:generation:DE:COW,net_generation,2019-01-01T00:00:00Z,123163.78,"Delaware: COW, January to September 2019 (MWh)",DE COW 2019
+eia_state_generation_monthly,eia:generation:DE:COW,net_generation,2026-01-01T00:00:00Z,0.0,"Delaware: COW, January to September 2026 (MWh)",DE COW 2026
+eia_state_generation_monthly,eia:generation:DE:NG,net_generation,2019-01-01T00:00:00Z,3979922.5,"Delaware: NG, January to September 2019 (MWh)",DE NG 2019
+eia_state_generation_monthly,eia:generation:DE:NG,net_generation,2026-01-01T00:00:00Z,3222755.7,"Delaware: NG, January to September 2026 (MWh)",DE NG 2026
+eia_state_generation_monthly,eia:generation:FL:ALL,net_generation,2019-01-01T00:00:00Z,187861886.62,"Florida: ALL, January to September 2019 (MWh)",FL ALL 2019
+eia_state_generation_monthly,eia:generation:FL:ALL,net_generation,2026-01-01T00:00:00Z,211884270.85999998,"Florida: ALL, January to September 2026 (MWh)",FL ALL 2026
+eia_state_generation_monthly,eia:generation:FL:SUN,net_generation,2019-01-01T00:00:00Z,3047804.63,"Florida: SUN, January to September 2019 (MWh)",FL SUN 2019
+eia_state_generation_monthly,eia:generation:FL:SUN,net_generation,2026-01-01T00:00:00Z,21946840.55,"Florida: SUN, January to September 2026 (MWh)",FL SUN 2026
+eia_state_generation_monthly,eia:generation:FL:COW,net_generation,2019-01-01T00:00:00Z,15831367.25,"Florida: COW, January to September 2019 (MWh)",FL COW 2019
+eia_state_generation_monthly,eia:generation:FL:COW,net_generation,2026-01-01T00:00:00Z,9709076.73,"Florida: COW, January to September 2026 (MWh)",FL COW 2026
+eia_state_generation_monthly,eia:generation:FL:NG,net_generation,2019-01-01T00:00:00Z,140070341.04,"Florida: NG, January to September 2019 (MWh)",FL NG 2019
+eia_state_generation_monthly,eia:generation:FL:NG,net_generation,2026-01-01T00:00:00Z,154239667.67,"Florida: NG, January to September 2026 (MWh)",FL NG 2026
+eia_state_generation_monthly,eia:generation:GA:ALL,net_generation,2019-01-01T00:00:00Z,98055850.26,"Georgia: ALL, January to September 2019 (MWh)",GA ALL 2019
+eia_state_generation_monthly,eia:generation:GA:ALL,net_generation,2026-01-01T00:00:00Z,115056619.31,"Georgia: ALL, January to September 2026 (MWh)",GA ALL 2026
+eia_state_generation_monthly,eia:generation:GA:SUN,net_generation,2019-01-01T00:00:00Z,1693050.84,"Georgia: SUN, January to September 2019 (MWh)",GA SUN 2019
+eia_state_generation_monthly,eia:generation:GA:SUN,net_generation,2026-01-01T00:00:00Z,9254736.8,"Georgia: SUN, January to September 2026 (MWh)",GA SUN 2026
+eia_state_generation_monthly,eia:generation:GA:COW,net_generation,2019-01-01T00:00:00Z,20781470.08,"Georgia: COW, January to September 2019 (MWh)",GA COW 2019
+eia_state_generation_monthly,eia:generation:GA:COW,net_generation,2026-01-01T00:00:00Z,17531831.59,"Georgia: COW, January to September 2026 (MWh)",GA COW 2026
+eia_state_generation_monthly,eia:generation:GA:NG,net_generation,2019-01-01T00:00:00Z,43980393.7,"Georgia: NG, January to September 2019 (MWh)",GA NG 2019
+eia_state_generation_monthly,eia:generation:GA:NG,net_generation,2026-01-01T00:00:00Z,46225126.34,"Georgia: NG, January to September 2026 (MWh)",GA NG 2026
+eia_state_generation_monthly,eia:generation:HI:ALL,net_generation,2019-01-01T00:00:00Z,7192704.58,"Hawaii: ALL, January to September 2019 (MWh)",HI ALL 2019
+eia_state_generation_monthly,eia:generation:HI:ALL,net_generation,2026-01-01T00:00:00Z,7042865.79,"Hawaii: ALL, January to September 2026 (MWh)",HI ALL 2026
+eia_state_generation_monthly,eia:generation:HI:SUN,net_generation,2019-01-01T00:00:00Z,184515.88,"Hawaii: SUN, January to September 2019 (MWh)",HI SUN 2019
+eia_state_generation_monthly,eia:generation:HI:SUN,net_generation,2026-01-01T00:00:00Z,706004.3,"Hawaii: SUN, January to September 2026 (MWh)",HI SUN 2026
+eia_state_generation_monthly,eia:generation:HI:COW,net_generation,2019-01-01T00:00:00Z,959275.87,"Hawaii: COW, January to September 2019 (MWh)",HI COW 2019
+eia_state_generation_monthly,eia:generation:HI:COW,net_generation,2026-01-01T00:00:00Z,0.0,"Hawaii: COW, January to September 2026 (MWh)",HI COW 2026
+eia_state_generation_monthly,eia:generation:HI:NG,net_generation,2019-01-01T00:00:00Z,0.0,"Hawaii: NG, January to September 2019 (MWh)",HI NG 2019
+eia_state_generation_monthly,eia:generation:HI:NG,net_generation,2026-01-01T00:00:00Z,0.0,"Hawaii: NG, January to September 2026 (MWh)",HI NG 2026
+eia_state_generation_monthly,eia:generation:IA:ALL,net_generation,2019-01-01T00:00:00Z,47082621.13,"Iowa: ALL, January to September 2019 (MWh)",IA ALL 2019
+eia_state_generation_monthly,eia:generation:IA:ALL,net_generation,2026-01-01T00:00:00Z,55723603.23,"Iowa: ALL, January to September 2026 (MWh)",IA ALL 2026
+eia_state_generation_monthly,eia:generation:IA:SUN,net_generation,2019-01-01T00:00:00Z,12731.029999999999,"Iowa: SUN, January to September 2019 (MWh)",IA SUN 2019
+eia_state_generation_monthly,eia:generation:IA:SUN,net_generation,2026-01-01T00:00:00Z,1105443.26,"Iowa: SUN, January to September 2026 (MWh)",IA SUN 2026
+eia_state_generation_monthly,eia:generation:IA:COW,net_generation,2019-01-01T00:00:00Z,18083762.79,"Iowa: COW, January to September 2019 (MWh)",IA COW 2019
+eia_state_generation_monthly,eia:generation:IA:COW,net_generation,2026-01-01T00:00:00Z,16060272.46,"Iowa: COW, January to September 2026 (MWh)",IA COW 2026
+eia_state_generation_monthly,eia:generation:IA:NG,net_generation,2019-01-01T00:00:00Z,6019698.13,"Iowa: NG, January to September 2019 (MWh)",IA NG 2019
+eia_state_generation_monthly,eia:generation:IA:NG,net_generation,2026-01-01T00:00:00Z,6354654.06,"Iowa: NG, January to September 2026 (MWh)",IA NG 2026
+eia_state_generation_monthly,eia:generation:ID:ALL,net_generation,2019-01-01T00:00:00Z,14217230.11,"Idaho: ALL, January to September 2019 (MWh)",ID ALL 2019
+eia_state_generation_monthly,eia:generation:ID:ALL,net_generation,2026-01-01T00:00:00Z,16370183.27,"Idaho: ALL, January to September 2026 (MWh)",ID ALL 2026
+eia_state_generation_monthly,eia:generation:ID:SUN,net_generation,2019-01-01T00:00:00Z,459176.86,"Idaho: SUN, January to September 2019 (MWh)",ID SUN 2019
+eia_state_generation_monthly,eia:generation:ID:SUN,net_generation,2026-01-01T00:00:00Z,1628741.41,"Idaho: SUN, January to September 2026 (MWh)",ID SUN 2026
+eia_state_generation_monthly,eia:generation:ID:COW,net_generation,2019-01-01T00:00:00Z,12871.960000000001,"Idaho: COW, January to September 2019 (MWh)",ID COW 2019
+eia_state_generation_monthly,eia:generation:ID:COW,net_generation,2026-01-01T00:00:00Z,0.0,"Idaho: COW, January to September 2026 (MWh)",ID COW 2026
+eia_state_generation_monthly,eia:generation:ID:NG,net_generation,2019-01-01T00:00:00Z,3043655.53,"Idaho: NG, January to September 2019 (MWh)",ID NG 2019
+eia_state_generation_monthly,eia:generation:ID:NG,net_generation,2026-01-01T00:00:00Z,4488373.75,"Idaho: NG, January to September 2026 (MWh)",ID NG 2026
+eia_state_generation_monthly,eia:generation:IL:ALL,net_generation,2019-01-01T00:00:00Z,139736653.59,"Illinois: ALL, January to September 2019 (MWh)",IL ALL 2019
+eia_state_generation_monthly,eia:generation:IL:ALL,net_generation,2026-01-01T00:00:00Z,149960167.13,"Illinois: ALL, January to September 2026 (MWh)",IL ALL 2026
+eia_state_generation_monthly,eia:generation:IL:SUN,net_generation,2019-01-01T00:00:00Z,51351.28,"Illinois: SUN, January to September 2019 (MWh)",IL SUN 2019
+eia_state_generation_monthly,eia:generation:IL:SUN,net_generation,2026-01-01T00:00:00Z,8595158.22,"Illinois: SUN, January to September 2026 (MWh)",IL SUN 2026
+eia_state_generation_monthly,eia:generation:IL:COW,net_generation,2019-01-01T00:00:00Z,38027466.42,"Illinois: COW, January to September 2019 (MWh)",IL COW 2019
+eia_state_generation_monthly,eia:generation:IL:COW,net_generation,2026-01-01T00:00:00Z,21824156.79,"Illinois: COW, January to September 2026 (MWh)",IL COW 2026
+eia_state_generation_monthly,eia:generation:IL:NG,net_generation,2019-01-01T00:00:00Z,16363119.35,"Illinois: NG, January to September 2019 (MWh)",IL NG 2019
+eia_state_generation_monthly,eia:generation:IL:NG,net_generation,2026-01-01T00:00:00Z,26736570.07,"Illinois: NG, January to September 2026 (MWh)",IL NG 2026
+eia_state_generation_monthly,eia:generation:IN:ALL,net_generation,2019-01-01T00:00:00Z,77698187.98,"Indiana: ALL, January to September 2019 (MWh)",IN ALL 2019
+eia_state_generation_monthly,eia:generation:IN:ALL,net_generation,2026-01-01T00:00:00Z,83463779.19,"Indiana: ALL, January to September 2026 (MWh)",IN ALL 2026
+eia_state_generation_monthly,eia:generation:IN:SUN,net_generation,2019-01-01T00:00:00Z,270467.82,"Indiana: SUN, January to September 2019 (MWh)",IN SUN 2019
+eia_state_generation_monthly,eia:generation:IN:SUN,net_generation,2026-01-01T00:00:00Z,7781625.4,"Indiana: SUN, January to September 2026 (MWh)",IN SUN 2026
+eia_state_generation_monthly,eia:generation:IN:COW,net_generation,2019-01-01T00:00:00Z,47393696.67,"Indiana: COW, January to September 2019 (MWh)",IN COW 2019
+eia_state_generation_monthly,eia:generation:IN:COW,net_generation,2026-01-01T00:00:00Z,34929481.18,"Indiana: COW, January to September 2026 (MWh)",IN COW 2026
+eia_state_generation_monthly,eia:generation:IN:NG,net_generation,2019-01-01T00:00:00Z,23305074.759999998,"Indiana: NG, January to September 2019 (MWh)",IN NG 2019
+eia_state_generation_monthly,eia:generation:IN:NG,net_generation,2026-01-01T00:00:00Z,31045812.810000002,"Indiana: NG, January to September 2026 (MWh)",IN NG 2026
+eia_state_generation_monthly,eia:generation:KS:ALL,net_generation,2019-01-01T00:00:00Z,38522260.82,"Kansas: ALL, January to September 2019 (MWh)",KS ALL 2019
+eia_state_generation_monthly,eia:generation:KS:ALL,net_generation,2026-01-01T00:00:00Z,50216569.61,"Kansas: ALL, January to September 2026 (MWh)",KS ALL 2026
+eia_state_generation_monthly,eia:generation:KS:SUN,net_generation,2019-01-01T00:00:00Z,9641.19,"Kansas: SUN, January to September 2019 (MWh)",KS SUN 2019
+eia_state_generation_monthly,eia:generation:KS:SUN,net_generation,2026-01-01T00:00:00Z,713778.47,"Kansas: SUN, January to September 2026 (MWh)",KS SUN 2026
+eia_state_generation_monthly,eia:generation:KS:COW,net_generation,2019-01-01T00:00:00Z,13324017.86,"Kansas: COW, January to September 2019 (MWh)",KS COW 2019
+eia_state_generation_monthly,eia:generation:KS:COW,net_generation,2026-01-01T00:00:00Z,13968072.32,"Kansas: COW, January to September 2026 (MWh)",KS COW 2026
+eia_state_generation_monthly,eia:generation:KS:NG,net_generation,2019-01-01T00:00:00Z,2339822.61,"Kansas: NG, January to September 2019 (MWh)",KS NG 2019
+eia_state_generation_monthly,eia:generation:KS:NG,net_generation,2026-01-01T00:00:00Z,3348091.4000000004,"Kansas: NG, January to September 2026 (MWh)",KS NG 2026
+eia_state_generation_monthly,eia:generation:KY:ALL,net_generation,2019-01-01T00:00:00Z,55944162.67,"Kentucky: ALL, January to September 2019 (MWh)",KY ALL 2019
+eia_state_generation_monthly,eia:generation:KY:ALL,net_generation,2026-01-01T00:00:00Z,56350660.86,"Kentucky: ALL, January to September 2026 (MWh)",KY ALL 2026
+eia_state_generation_monthly,eia:generation:KY:SUN,net_generation,2019-01-01T00:00:00Z,36981.99,"Kentucky: SUN, January to September 2019 (MWh)",KY SUN 2019
+eia_state_generation_monthly,eia:generation:KY:SUN,net_generation,2026-01-01T00:00:00Z,2028527.13,"Kentucky: SUN, January to September 2026 (MWh)",KY SUN 2026
+eia_state_generation_monthly,eia:generation:KY:COW,net_generation,2019-01-01T00:00:00Z,41031881.79,"Kentucky: COW, January to September 2019 (MWh)",KY COW 2019
+eia_state_generation_monthly,eia:generation:KY:COW,net_generation,2026-01-01T00:00:00Z,34838052.56,"Kentucky: COW, January to September 2026 (MWh)",KY COW 2026
+eia_state_generation_monthly,eia:generation:KY:NG,net_generation,2019-01-01T00:00:00Z,11313625.6,"Kentucky: NG, January to September 2019 (MWh)",KY NG 2019
+eia_state_generation_monthly,eia:generation:KY:NG,net_generation,2026-01-01T00:00:00Z,15738090.77,"Kentucky: NG, January to September 2026 (MWh)",KY NG 2026
+eia_state_generation_monthly,eia:generation:LA:ALL,net_generation,2019-01-01T00:00:00Z,77226105.5,"Louisiana: ALL, January to September 2019 (MWh)",LA ALL 2019
+eia_state_generation_monthly,eia:generation:LA:ALL,net_generation,2026-01-01T00:00:00Z,83324686.27,"Louisiana: ALL, January to September 2026 (MWh)",LA ALL 2026
+eia_state_generation_monthly,eia:generation:LA:SUN,net_generation,2019-01-01T00:00:00Z,1215.03,"Louisiana: SUN, January to September 2019 (MWh)",LA SUN 2019
+eia_state_generation_monthly,eia:generation:LA:SUN,net_generation,2026-01-01T00:00:00Z,2396403.33,"Louisiana: SUN, January to September 2026 (MWh)",LA SUN 2026
+eia_state_generation_monthly,eia:generation:LA:COW,net_generation,2019-01-01T00:00:00Z,6280876.34,"Louisiana: COW, January to September 2019 (MWh)",LA COW 2019
+eia_state_generation_monthly,eia:generation:LA:COW,net_generation,2026-01-01T00:00:00Z,4382000.91,"Louisiana: COW, January to September 2026 (MWh)",LA COW 2026
+eia_state_generation_monthly,eia:generation:LA:NG,net_generation,2019-01-01T00:00:00Z,54081193.47,"Louisiana: NG, January to September 2019 (MWh)",LA NG 2019
+eia_state_generation_monthly,eia:generation:LA:NG,net_generation,2026-01-01T00:00:00Z,58789502.58,"Louisiana: NG, January to September 2026 (MWh)",LA NG 2026
+eia_state_generation_monthly,eia:generation:MA:ALL,net_generation,2019-01-01T00:00:00Z,17164545.53,"Massachusetts: ALL, January to September 2019 (MWh)",MA ALL 2019
+eia_state_generation_monthly,eia:generation:MA:ALL,net_generation,2026-01-01T00:00:00Z,14400477.97,"Massachusetts: ALL, January to September 2026 (MWh)",MA ALL 2026
+eia_state_generation_monthly,eia:generation:MA:SUN,net_generation,2019-01-01T00:00:00Z,974570.74,"Massachusetts: SUN, January to September 2019 (MWh)",MA SUN 2019
+eia_state_generation_monthly,eia:generation:MA:SUN,net_generation,2026-01-01T00:00:00Z,1897455.97,"Massachusetts: SUN, January to September 2026 (MWh)",MA SUN 2026
+eia_state_generation_monthly,eia:generation:MA:COW,net_generation,2019-01-01T00:00:00Z,0.0,"Massachusetts: COW, January to September 2019 (MWh)",MA COW 2019
+eia_state_generation_monthly,eia:generation:MA:COW,net_generation,2026-01-01T00:00:00Z,0.0,"Massachusetts: COW, January to September 2026 (MWh)",MA COW 2026
+eia_state_generation_monthly,eia:generation:MA:NG,net_generation,2019-01-01T00:00:00Z,11967073.35,"Massachusetts: NG, January to September 2019 (MWh)",MA NG 2019
+eia_state_generation_monthly,eia:generation:MA:NG,net_generation,2026-01-01T00:00:00Z,9195104.52,"Massachusetts: NG, January to September 2026 (MWh)",MA NG 2026
+eia_state_generation_monthly,eia:generation:MD:ALL,net_generation,2019-01-01T00:00:00Z,30424243.240000002,"Maryland: ALL, January to September 2019 (MWh)",MD ALL 2019
+eia_state_generation_monthly,eia:generation:MD:ALL,net_generation,2026-01-01T00:00:00Z,31174244.740000002,"Maryland: ALL, January to September 2026 (MWh)",MD ALL 2026
+eia_state_generation_monthly,eia:generation:MD:SUN,net_generation,2019-01-01T00:00:00Z,395382.92,"Maryland: SUN, January to September 2019 (MWh)",MD SUN 2019
+eia_state_generation_monthly,eia:generation:MD:SUN,net_generation,2026-01-01T00:00:00Z,1757975.53,"Maryland: SUN, January to September 2026 (MWh)",MD SUN 2026
+eia_state_generation_monthly,eia:generation:MD:COW,net_generation,2019-01-01T00:00:00Z,4595525.95,"Maryland: COW, January to September 2019 (MWh)",MD COW 2019
+eia_state_generation_monthly,eia:generation:MD:COW,net_generation,2026-01-01T00:00:00Z,2931892.59,"Maryland: COW, January to September 2026 (MWh)",MD COW 2026
+eia_state_generation_monthly,eia:generation:MD:NG,net_generation,2019-01-01T00:00:00Z,11586558.34,"Maryland: NG, January to September 2019 (MWh)",MD NG 2019
+eia_state_generation_monthly,eia:generation:MD:NG,net_generation,2026-01-01T00:00:00Z,12467490.56,"Maryland: NG, January to September 2026 (MWh)",MD NG 2026
+eia_state_generation_monthly,eia:generation:ME:ALL,net_generation,2019-01-01T00:00:00Z,7881499.28,"Maine: ALL, January to September 2019 (MWh)",ME ALL 2019
+eia_state_generation_monthly,eia:generation:ME:ALL,net_generation,2026-01-01T00:00:00Z,10962091.34,"Maine: ALL, January to September 2026 (MWh)",ME ALL 2026
+eia_state_generation_monthly,eia:generation:ME:SUN,net_generation,2019-01-01T00:00:00Z,5939.63,"Maine: SUN, January to September 2019 (MWh)",ME SUN 2019
+eia_state_generation_monthly,eia:generation:ME:SUN,net_generation,2026-01-01T00:00:00Z,1341816.04,"Maine: SUN, January to September 2026 (MWh)",ME SUN 2026
+eia_state_generation_monthly,eia:generation:ME:COW,net_generation,2019-01-01T00:00:00Z,50932.840000000004,"Maine: COW, January to September 2019 (MWh)",ME COW 2019
+eia_state_generation_monthly,eia:generation:ME:COW,net_generation,2026-01-01T00:00:00Z,16270.64,"Maine: COW, January to September 2026 (MWh)",ME COW 2026
+eia_state_generation_monthly,eia:generation:ME:NG,net_generation,2019-01-01T00:00:00Z,1400029.1099999999,"Maine: NG, January to September 2019 (MWh)",ME NG 2019
+eia_state_generation_monthly,eia:generation:ME:NG,net_generation,2026-01-01T00:00:00Z,3853032.44,"Maine: NG, January to September 2026 (MWh)",ME NG 2026
+eia_state_generation_monthly,eia:generation:MI:ALL,net_generation,2019-01-01T00:00:00Z,89024788.69,"Michigan: ALL, January to September 2019 (MWh)",MI ALL 2019
+eia_state_generation_monthly,eia:generation:MI:ALL,net_generation,2026-01-01T00:00:00Z,93343501.56,"Michigan: ALL, January to September 2026 (MWh)",MI ALL 2026
+eia_state_generation_monthly,eia:generation:MI:SUN,net_generation,2019-01-01T00:00:00Z,121937.16,"Michigan: SUN, January to September 2019 (MWh)",MI SUN 2019
+eia_state_generation_monthly,eia:generation:MI:SUN,net_generation,2026-01-01T00:00:00Z,3932037.44,"Michigan: SUN, January to September 2026 (MWh)",MI SUN 2026
+eia_state_generation_monthly,eia:generation:MI:COW,net_generation,2019-01-01T00:00:00Z,29708559.41,"Michigan: COW, January to September 2019 (MWh)",MI COW 2019
+eia_state_generation_monthly,eia:generation:MI:COW,net_generation,2026-01-01T00:00:00Z,16528922.45,"Michigan: COW, January to September 2026 (MWh)",MI COW 2026
+eia_state_generation_monthly,eia:generation:MI:NG,net_generation,2019-01-01T00:00:00Z,25408035.78,"Michigan: NG, January to September 2019 (MWh)",MI NG 2019
+eia_state_generation_monthly,eia:generation:MI:NG,net_generation,2026-01-01T00:00:00Z,43248373.07,"Michigan: NG, January to September 2026 (MWh)",MI NG 2026
+eia_state_generation_monthly,eia:generation:MN:ALL,net_generation,2019-01-01T00:00:00Z,44496961.68,"Minnesota: ALL, January to September 2019 (MWh)",MN ALL 2019
+eia_state_generation_monthly,eia:generation:MN:ALL,net_generation,2026-01-01T00:00:00Z,43227552.1,"Minnesota: ALL, January to September 2026 (MWh)",MN ALL 2026
+eia_state_generation_monthly,eia:generation:MN:SUN,net_generation,2019-01-01T00:00:00Z,1060978.31,"Minnesota: SUN, January to September 2019 (MWh)",MN SUN 2019
+eia_state_generation_monthly,eia:generation:MN:SUN,net_generation,2026-01-01T00:00:00Z,3008979.11,"Minnesota: SUN, January to September 2026 (MWh)",MN SUN 2026
+eia_state_generation_monthly,eia:generation:MN:COW,net_generation,2019-01-01T00:00:00Z,13823241.26,"Minnesota: COW, January to September 2019 (MWh)",MN COW 2019
+eia_state_generation_monthly,eia:generation:MN:COW,net_generation,2026-01-01T00:00:00Z,9448473.83,"Minnesota: COW, January to September 2026 (MWh)",MN COW 2026
+eia_state_generation_monthly,eia:generation:MN:NG,net_generation,2019-01-01T00:00:00Z,9410457.65,"Minnesota: NG, January to September 2019 (MWh)",MN NG 2019
+eia_state_generation_monthly,eia:generation:MN:NG,net_generation,2026-01-01T00:00:00Z,8427255.22,"Minnesota: NG, January to September 2026 (MWh)",MN NG 2026
+eia_state_generation_monthly,eia:generation:MO:ALL,net_generation,2019-01-01T00:00:00Z,59950707.980000004,"Missouri: ALL, January to September 2019 (MWh)",MO ALL 2019
+eia_state_generation_monthly,eia:generation:MO:ALL,net_generation,2026-01-01T00:00:00Z,55366572.79,"Missouri: ALL, January to September 2026 (MWh)",MO ALL 2026
+eia_state_generation_monthly,eia:generation:MO:SUN,net_generation,2019-01-01T00:00:00Z,84887.03,"Missouri: SUN, January to September 2019 (MWh)",MO SUN 2019
+eia_state_generation_monthly,eia:generation:MO:SUN,net_generation,2026-01-01T00:00:00Z,2915014.16,"Missouri: SUN, January to September 2026 (MWh)",MO SUN 2026
+eia_state_generation_monthly,eia:generation:MO:COW,net_generation,2019-01-01T00:00:00Z,42757120.64,"Missouri: COW, January to September 2019 (MWh)",MO COW 2019
+eia_state_generation_monthly,eia:generation:MO:COW,net_generation,2026-01-01T00:00:00Z,29690912.37,"Missouri: COW, January to September 2026 (MWh)",MO COW 2026
+eia_state_generation_monthly,eia:generation:MO:NG,net_generation,2019-01-01T00:00:00Z,6317866.7700000005,"Missouri: NG, January to September 2019 (MWh)",MO NG 2019
+eia_state_generation_monthly,eia:generation:MO:NG,net_generation,2026-01-01T00:00:00Z,8362919.59,"Missouri: NG, January to September 2026 (MWh)",MO NG 2026
+eia_state_generation_monthly,eia:generation:MS:ALL,net_generation,2019-01-01T00:00:00Z,50999623.49,"Mississippi: ALL, January to September 2019 (MWh)",MS ALL 2019
+eia_state_generation_monthly,eia:generation:MS:ALL,net_generation,2026-01-01T00:00:00Z,61388748.49,"Mississippi: ALL, January to September 2026 (MWh)",MS ALL 2026
+eia_state_generation_monthly,eia:generation:MS:SUN,net_generation,2019-01-01T00:00:00Z,253098.63,"Mississippi: SUN, January to September 2019 (MWh)",MS SUN 2019
+eia_state_generation_monthly,eia:generation:MS:SUN,net_generation,2026-01-01T00:00:00Z,2896138.02,"Mississippi: SUN, January to September 2026 (MWh)",MS SUN 2026
+eia_state_generation_monthly,eia:generation:MS:COW,net_generation,2019-01-01T00:00:00Z,3889905.0,"Mississippi: COW, January to September 2019 (MWh)",MS COW 2019
+eia_state_generation_monthly,eia:generation:MS:COW,net_generation,2026-01-01T00:00:00Z,2490972.61,"Mississippi: COW, January to September 2026 (MWh)",MS COW 2026
+eia_state_generation_monthly,eia:generation:MS:NG,net_generation,2019-01-01T00:00:00Z,37231015.92,"Mississippi: NG, January to September 2019 (MWh)",MS NG 2019
+eia_state_generation_monthly,eia:generation:MS:NG,net_generation,2026-01-01T00:00:00Z,47106610.07,"Mississippi: NG, January to September 2026 (MWh)",MS NG 2026
+eia_state_generation_monthly,eia:generation:MT:ALL,net_generation,2019-01-01T00:00:00Z,21230869.38,"Montana: ALL, January to September 2019 (MWh)",MT ALL 2019
+eia_state_generation_monthly,eia:generation:MT:ALL,net_generation,2026-01-01T00:00:00Z,19851062.05,"Montana: ALL, January to September 2026 (MWh)",MT ALL 2026
+eia_state_generation_monthly,eia:generation:MT:SUN,net_generation,2019-01-01T00:00:00Z,23906.31,"Montana: SUN, January to September 2019 (MWh)",MT SUN 2019
+eia_state_generation_monthly,eia:generation:MT:SUN,net_generation,2026-01-01T00:00:00Z,250739.63999999998,"Montana: SUN, January to September 2026 (MWh)",MT SUN 2026
+eia_state_generation_monthly,eia:generation:MT:COW,net_generation,2019-01-01T00:00:00Z,10457992.19,"Montana: COW, January to September 2019 (MWh)",MT COW 2019
+eia_state_generation_monthly,eia:generation:MT:COW,net_generation,2026-01-01T00:00:00Z,5930481.17,"Montana: COW, January to September 2026 (MWh)",MT COW 2026
+eia_state_generation_monthly,eia:generation:MT:NG,net_generation,2019-01-01T00:00:00Z,375994.5,"Montana: NG, January to September 2019 (MWh)",MT NG 2019
+eia_state_generation_monthly,eia:generation:MT:NG,net_generation,2026-01-01T00:00:00Z,864616.03,"Montana: NG, January to September 2026 (MWh)",MT NG 2026
+eia_state_generation_monthly,eia:generation:NC:ALL,net_generation,2019-01-01T00:00:00Z,100430799.22999999,"North Carolina: ALL, January to September 2019 (MWh)",NC ALL 2019
+eia_state_generation_monthly,eia:generation:NC:ALL,net_generation,2026-01-01T00:00:00Z,108362706.45,"North Carolina: ALL, January to September 2026 (MWh)",NC ALL 2026
+eia_state_generation_monthly,eia:generation:NC:SUN,net_generation,2019-01-01T00:00:00Z,5942565.64,"North Carolina: SUN, January to September 2019 (MWh)",NC SUN 2019
+eia_state_generation_monthly,eia:generation:NC:SUN,net_generation,2026-01-01T00:00:00Z,10332225.47,"North Carolina: SUN, January to September 2026 (MWh)",NC SUN 2026
+eia_state_generation_monthly,eia:generation:NC:COW,net_generation,2019-01-01T00:00:00Z,24070904.96,"North Carolina: COW, January to September 2019 (MWh)",NC COW 2019
+eia_state_generation_monthly,eia:generation:NC:COW,net_generation,2026-01-01T00:00:00Z,15827274.61,"North Carolina: COW, January to September 2026 (MWh)",NC COW 2026
+eia_state_generation_monthly,eia:generation:NC:NG,net_generation,2019-01-01T00:00:00Z,31319979.38,"North Carolina: NG, January to September 2019 (MWh)",NC NG 2019
+eia_state_generation_monthly,eia:generation:NC:NG,net_generation,2026-01-01T00:00:00Z,46354496.230000004,"North Carolina: NG, January to September 2026 (MWh)",NC NG 2026
+eia_state_generation_monthly,eia:generation:ND:ALL,net_generation,2019-01-01T00:00:00Z,30204523.32,"North Dakota: ALL, January to September 2019 (MWh)",ND ALL 2019
+eia_state_generation_monthly,eia:generation:ND:ALL,net_generation,2026-01-01T00:00:00Z,33731045.2,"North Dakota: ALL, January to September 2026 (MWh)",ND ALL 2026
+eia_state_generation_monthly,eia:generation:ND:SUN,net_generation,2019-01-01T00:00:00Z,0.0,"North Dakota: SUN, January to September 2019 (MWh)",ND SUN 2019
+eia_state_generation_monthly,eia:generation:ND:SUN,net_generation,2026-01-01T00:00:00Z,0.0,"North Dakota: SUN, January to September 2026 (MWh)",ND SUN 2026
+eia_state_generation_monthly,eia:generation:ND:COW,net_generation,2019-01-01T00:00:00Z,18534764.25,"North Dakota: COW, January to September 2019 (MWh)",ND COW 2019
+eia_state_generation_monthly,eia:generation:ND:COW,net_generation,2026-01-01T00:00:00Z,17872650.32,"North Dakota: COW, January to September 2026 (MWh)",ND COW 2026
+eia_state_generation_monthly,eia:generation:ND:NG,net_generation,2019-01-01T00:00:00Z,1141909.09,"North Dakota: NG, January to September 2019 (MWh)",ND NG 2019
+eia_state_generation_monthly,eia:generation:ND:NG,net_generation,2026-01-01T00:00:00Z,2107568.3,"North Dakota: NG, January to September 2026 (MWh)",ND NG 2026
+eia_state_generation_monthly,eia:generation:NE:ALL,net_generation,2019-01-01T00:00:00Z,27838631.55,"Nebraska: ALL, January to September 2019 (MWh)",NE ALL 2019
+eia_state_generation_monthly,eia:generation:NE:ALL,net_generation,2026-01-01T00:00:00Z,29672655.88,"Nebraska: ALL, January to September 2026 (MWh)",NE ALL 2026
+eia_state_generation_monthly,eia:generation:NE:SUN,net_generation,2019-01-01T00:00:00Z,26378.07,"Nebraska: SUN, January to September 2019 (MWh)",NE SUN 2019
+eia_state_generation_monthly,eia:generation:NE:SUN,net_generation,2026-01-01T00:00:00Z,246752.74,"Nebraska: SUN, January to September 2026 (MWh)",NE SUN 2026
+eia_state_generation_monthly,eia:generation:NE:COW,net_generation,2019-01-01T00:00:00Z,15401326.56,"Nebraska: COW, January to September 2019 (MWh)",NE COW 2019
+eia_state_generation_monthly,eia:generation:NE:COW,net_generation,2026-01-01T00:00:00Z,13667576.62,"Nebraska: COW, January to September 2026 (MWh)",NE COW 2026
+eia_state_generation_monthly,eia:generation:NE:NG,net_generation,2019-01-01T00:00:00Z,1122749.44,"Nebraska: NG, January to September 2019 (MWh)",NE NG 2019
+eia_state_generation_monthly,eia:generation:NE:NG,net_generation,2026-01-01T00:00:00Z,1566700.88,"Nebraska: NG, January to September 2026 (MWh)",NE NG 2026
+eia_state_generation_monthly,eia:generation:NH:ALL,net_generation,2019-01-01T00:00:00Z,13417364.71,"New Hampshire: ALL, January to September 2019 (MWh)",NH ALL 2019
+eia_state_generation_monthly,eia:generation:NH:ALL,net_generation,2026-01-01T00:00:00Z,13762149.219999999,"New Hampshire: ALL, January to September 2026 (MWh)",NH ALL 2026
+eia_state_generation_monthly,eia:generation:NH:SUN,net_generation,2019-01-01T00:00:00Z,0.0,"New Hampshire: SUN, January to September 2019 (MWh)",NH SUN 2019
+eia_state_generation_monthly,eia:generation:NH:SUN,net_generation,2026-01-01T00:00:00Z,0.0,"New Hampshire: SUN, January to September 2026 (MWh)",NH SUN 2026
+eia_state_generation_monthly,eia:generation:NH:COW,net_generation,2019-01-01T00:00:00Z,268965.55,"New Hampshire: COW, January to September 2019 (MWh)",NH COW 2019
+eia_state_generation_monthly,eia:generation:NH:COW,net_generation,2026-01-01T00:00:00Z,0.0,"New Hampshire: COW, January to September 2026 (MWh)",NH COW 2026
+eia_state_generation_monthly,eia:generation:NH:NG,net_generation,2019-01-01T00:00:00Z,2584107.0300000003,"New Hampshire: NG, January to September 2019 (MWh)",NH NG 2019
+eia_state_generation_monthly,eia:generation:NH:NG,net_generation,2026-01-01T00:00:00Z,4597429.0200000005,"New Hampshire: NG, January to September 2026 (MWh)",NH NG 2026
+eia_state_generation_monthly,eia:generation:NJ:ALL,net_generation,2019-01-01T00:00:00Z,53595193.57,"New Jersey: ALL, January to September 2019 (MWh)",NJ ALL 2019
+eia_state_generation_monthly,eia:generation:NJ:ALL,net_generation,2026-01-01T00:00:00Z,46608662.58,"New Jersey: ALL, January to September 2026 (MWh)",NJ ALL 2026
+eia_state_generation_monthly,eia:generation:NJ:SUN,net_generation,2019-01-01T00:00:00Z,960933.15,"New Jersey: SUN, January to September 2019 (MWh)",NJ SUN 2019
+eia_state_generation_monthly,eia:generation:NJ:SUN,net_generation,2026-01-01T00:00:00Z,1570250.17,"New Jersey: SUN, January to September 2026 (MWh)",NJ SUN 2026
+eia_state_generation_monthly,eia:generation:NJ:COW,net_generation,2019-01-01T00:00:00Z,795747.28,"New Jersey: COW, January to September 2019 (MWh)",NJ COW 2019
+eia_state_generation_monthly,eia:generation:NJ:COW,net_generation,2026-01-01T00:00:00Z,0.0,"New Jersey: COW, January to September 2026 (MWh)",NJ COW 2026
+eia_state_generation_monthly,eia:generation:NJ:NG,net_generation,2019-01-01T00:00:00Z,30543233.69,"New Jersey: NG, January to September 2019 (MWh)",NJ NG 2019
+eia_state_generation_monthly,eia:generation:NJ:NG,net_generation,2026-01-01T00:00:00Z,22402433.81,"New Jersey: NG, January to September 2026 (MWh)",NJ NG 2026
+eia_state_generation_monthly,eia:generation:NM:ALL,net_generation,2019-01-01T00:00:00Z,26371176.66,"New Mexico: ALL, January to September 2019 (MWh)",NM ALL 2019
+eia_state_generation_monthly,eia:generation:NM:ALL,net_generation,2026-01-01T00:00:00Z,36456452.58,"New Mexico: ALL, January to September 2026 (MWh)",NM ALL 2026
+eia_state_generation_monthly,eia:generation:NM:SUN,net_generation,2019-01-01T00:00:00Z,1093829.3,"New Mexico: SUN, January to September 2019 (MWh)",NM SUN 2019
+eia_state_generation_monthly,eia:generation:NM:SUN,net_generation,2026-01-01T00:00:00Z,6464531.63,"New Mexico: SUN, January to September 2026 (MWh)",NM SUN 2026
+eia_state_generation_monthly,eia:generation:NM:COW,net_generation,2019-01-01T00:00:00Z,11123452.11,"New Mexico: COW, January to September 2019 (MWh)",NM COW 2019
+eia_state_generation_monthly,eia:generation:NM:COW,net_generation,2026-01-01T00:00:00Z,6942138.19,"New Mexico: COW, January to September 2026 (MWh)",NM COW 2026
+eia_state_generation_monthly,eia:generation:NM:NG,net_generation,2019-01-01T00:00:00Z,8919414.51,"New Mexico: NG, January to September 2019 (MWh)",NM NG 2019
+eia_state_generation_monthly,eia:generation:NM:NG,net_generation,2026-01-01T00:00:00Z,9089481.42,"New Mexico: NG, January to September 2026 (MWh)",NM NG 2026
+eia_state_generation_monthly,eia:generation:NV:ALL,net_generation,2019-01-01T00:00:00Z,30615448.02,"Nevada: ALL, January to September 2019 (MWh)",NV ALL 2019
+eia_state_generation_monthly,eia:generation:NV:ALL,net_generation,2026-01-01T00:00:00Z,37322779.95,"Nevada: ALL, January to September 2026 (MWh)",NV ALL 2026
+eia_state_generation_monthly,eia:generation:NV:SUN,net_generation,2019-01-01T00:00:00Z,3813812.63,"Nevada: SUN, January to September 2019 (MWh)",NV SUN 2019
+eia_state_generation_monthly,eia:generation:NV:SUN,net_generation,2026-01-01T00:00:00Z,11598953.51,"Nevada: SUN, January to September 2026 (MWh)",NV SUN 2026
+eia_state_generation_monthly,eia:generation:NV:COW,net_generation,2019-01-01T00:00:00Z,2100814.2199999997,"Nevada: COW, January to September 2019 (MWh)",NV COW 2019
+eia_state_generation_monthly,eia:generation:NV:COW,net_generation,2026-01-01T00:00:00Z,801202.38,"Nevada: COW, January to September 2026 (MWh)",NV COW 2026
+eia_state_generation_monthly,eia:generation:NV:NG,net_generation,2019-01-01T00:00:00Z,19527467.5,"Nevada: NG, January to September 2019 (MWh)",NV NG 2019
+eia_state_generation_monthly,eia:generation:NV:NG,net_generation,2026-01-01T00:00:00Z,20815818.61,"Nevada: NG, January to September 2026 (MWh)",NV NG 2026
+eia_state_generation_monthly,eia:generation:NY:ALL,net_generation,2019-01-01T00:00:00Z,98947039.09,"New York: ALL, January to September 2019 (MWh)",NY ALL 2019
+eia_state_generation_monthly,eia:generation:NY:ALL,net_generation,2026-01-01T00:00:00Z,102733129.75,"New York: ALL, January to September 2026 (MWh)",NY ALL 2026
+eia_state_generation_monthly,eia:generation:NY:SUN,net_generation,2019-01-01T00:00:00Z,423680.08,"New York: SUN, January to September 2019 (MWh)",NY SUN 2019
+eia_state_generation_monthly,eia:generation:NY:SUN,net_generation,2026-01-01T00:00:00Z,4292421.22,"New York: SUN, January to September 2026 (MWh)",NY SUN 2026
+eia_state_generation_monthly,eia:generation:NY:COW,net_generation,2019-01-01T00:00:00Z,421951.41,"New York: COW, January to September 2019 (MWh)",NY COW 2019
+eia_state_generation_monthly,eia:generation:NY:COW,net_generation,2026-01-01T00:00:00Z,0.0,"New York: COW, January to September 2026 (MWh)",NY COW 2026
+eia_state_generation_monthly,eia:generation:NY:NG,net_generation,2019-01-01T00:00:00Z,36658569.67,"New York: NG, January to September 2019 (MWh)",NY NG 2019
+eia_state_generation_monthly,eia:generation:NY:NG,net_generation,2026-01-01T00:00:00Z,50889835.62,"New York: NG, January to September 2026 (MWh)",NY NG 2026
+eia_state_generation_monthly,eia:generation:OH:ALL,net_generation,2019-01-01T00:00:00Z,93688454.18,"Ohio: ALL, January to September 2019 (MWh)",OH ALL 2019
+eia_state_generation_monthly,eia:generation:OH:ALL,net_generation,2026-01-01T00:00:00Z,119964672.53,"Ohio: ALL, January to September 2026 (MWh)",OH ALL 2026
+eia_state_generation_monthly,eia:generation:OH:SUN,net_generation,2019-01-01T00:00:00Z,117024.56,"Ohio: SUN, January to September 2019 (MWh)",OH SUN 2019
+eia_state_generation_monthly,eia:generation:OH:SUN,net_generation,2026-01-01T00:00:00Z,8082002.37,"Ohio: SUN, January to September 2026 (MWh)",OH SUN 2026
+eia_state_generation_monthly,eia:generation:OH:COW,net_generation,2019-01-01T00:00:00Z,37162353.57,"Ohio: COW, January to September 2019 (MWh)",OH COW 2019
+eia_state_generation_monthly,eia:generation:OH:COW,net_generation,2026-01-01T00:00:00Z,25570683.57,"Ohio: COW, January to September 2026 (MWh)",OH COW 2026
+eia_state_generation_monthly,eia:generation:OH:NG,net_generation,2019-01-01T00:00:00Z,40573258.07,"Ohio: NG, January to September 2019 (MWh)",OH NG 2019
+eia_state_generation_monthly,eia:generation:OH:NG,net_generation,2026-01-01T00:00:00Z,69130599.38,"Ohio: NG, January to September 2026 (MWh)",OH NG 2026
+eia_state_generation_monthly,eia:generation:OK:ALL,net_generation,2019-01-01T00:00:00Z,66610403.17,"Oklahoma: ALL, January to September 2019 (MWh)",OK ALL 2019
+eia_state_generation_monthly,eia:generation:OK:ALL,net_generation,2026-01-01T00:00:00Z,76562785.67,"Oklahoma: ALL, January to September 2026 (MWh)",OK ALL 2026
+eia_state_generation_monthly,eia:generation:OK:SUN,net_generation,2019-01-01T00:00:00Z,48101.95,"Oklahoma: SUN, January to September 2019 (MWh)",OK SUN 2019
+eia_state_generation_monthly,eia:generation:OK:SUN,net_generation,2026-01-01T00:00:00Z,1660421.18,"Oklahoma: SUN, January to September 2026 (MWh)",OK SUN 2026
+eia_state_generation_monthly,eia:generation:OK:COW,net_generation,2019-01-01T00:00:00Z,7086586.65,"Oklahoma: COW, January to September 2019 (MWh)",OK COW 2019
+eia_state_generation_monthly,eia:generation:OK:COW,net_generation,2026-01-01T00:00:00Z,5053157.07,"Oklahoma: COW, January to September 2026 (MWh)",OK COW 2026
+eia_state_generation_monthly,eia:generation:OK:NG,net_generation,2019-01-01T00:00:00Z,35178832.65,"Oklahoma: NG, January to September 2019 (MWh)",OK NG 2019
+eia_state_generation_monthly,eia:generation:OK:NG,net_generation,2026-01-01T00:00:00Z,34015800.47,"Oklahoma: NG, January to September 2026 (MWh)",OK NG 2026
+eia_state_generation_monthly,eia:generation:OR:ALL,net_generation,2019-01-01T00:00:00Z,47154305.28,"Oregon: ALL, January to September 2019 (MWh)",OR ALL 2019
+eia_state_generation_monthly,eia:generation:OR:ALL,net_generation,2026-01-01T00:00:00Z,50071812.449999996,"Oregon: ALL, January to September 2026 (MWh)",OR ALL 2026
+eia_state_generation_monthly,eia:generation:OR:SUN,net_generation,2019-01-01T00:00:00Z,557115.06,"Oregon: SUN, January to September 2019 (MWh)",OR SUN 2019
+eia_state_generation_monthly,eia:generation:OR:SUN,net_generation,2026-01-01T00:00:00Z,2456710.79,"Oregon: SUN, January to September 2026 (MWh)",OR SUN 2026
+eia_state_generation_monthly,eia:generation:OR:COW,net_generation,2019-01-01T00:00:00Z,1756914.31,"Oregon: COW, January to September 2019 (MWh)",OR COW 2019
+eia_state_generation_monthly,eia:generation:OR:COW,net_generation,2026-01-01T00:00:00Z,0.0,"Oregon: COW, January to September 2026 (MWh)",OR COW 2026
+eia_state_generation_monthly,eia:generation:OR:NG,net_generation,2019-01-01T00:00:00Z,15032450.14,"Oregon: NG, January to September 2019 (MWh)",OR NG 2019
+eia_state_generation_monthly,eia:generation:OR:NG,net_generation,2026-01-01T00:00:00Z,15789269.73,"Oregon: NG, January to September 2026 (MWh)",OR NG 2026
+eia_state_generation_monthly,eia:generation:PA:ALL,net_generation,2019-01-01T00:00:00Z,173342690.98000002,"Pennsylvania: ALL, January to September 2019 (MWh)",PA ALL 2019
+eia_state_generation_monthly,eia:generation:PA:ALL,net_generation,2026-01-01T00:00:00Z,188522250.97,"Pennsylvania: ALL, January to September 2026 (MWh)",PA ALL 2026
+eia_state_generation_monthly,eia:generation:PA:SUN,net_generation,2019-01-01T00:00:00Z,68367.31,"Pennsylvania: SUN, January to September 2019 (MWh)",PA SUN 2019
+eia_state_generation_monthly,eia:generation:PA:SUN,net_generation,2026-01-01T00:00:00Z,1681234.66,"Pennsylvania: SUN, January to September 2026 (MWh)",PA SUN 2026
+eia_state_generation_monthly,eia:generation:PA:COW,net_generation,2019-01-01T00:00:00Z,28965836.43,"Pennsylvania: COW, January to September 2019 (MWh)",PA COW 2019
+eia_state_generation_monthly,eia:generation:PA:COW,net_generation,2026-01-01T00:00:00Z,12981566.92,"Pennsylvania: COW, January to September 2026 (MWh)",PA COW 2026
+eia_state_generation_monthly,eia:generation:PA:NG,net_generation,2019-01-01T00:00:00Z,73250447.97,"Pennsylvania: NG, January to September 2019 (MWh)",PA NG 2019
+eia_state_generation_monthly,eia:generation:PA:NG,net_generation,2026-01-01T00:00:00Z,110135614.74,"Pennsylvania: NG, January to September 2026 (MWh)",PA NG 2026
+eia_state_generation_monthly,eia:generation:RI:ALL,net_generation,2019-01-01T00:00:00Z,5755260.62,"Rhode Island: ALL, January to September 2019 (MWh)",RI ALL 2019
+eia_state_generation_monthly,eia:generation:RI:ALL,net_generation,2026-01-01T00:00:00Z,6740001.05,"Rhode Island: ALL, January to September 2026 (MWh)",RI ALL 2026
+eia_state_generation_monthly,eia:generation:RI:SUN,net_generation,2019-01-01T00:00:00Z,44541.979999999996,"Rhode Island: SUN, January to September 2019 (MWh)",RI SUN 2019
+eia_state_generation_monthly,eia:generation:RI:SUN,net_generation,2026-01-01T00:00:00Z,593525.55,"Rhode Island: SUN, January to September 2026 (MWh)",RI SUN 2026
+eia_state_generation_monthly,eia:generation:RI:COW,net_generation,2019-01-01T00:00:00Z,0.0,"Rhode Island: COW, January to September 2019 (MWh)",RI COW 2019
+eia_state_generation_monthly,eia:generation:RI:COW,net_generation,2026-01-01T00:00:00Z,0.0,"Rhode Island: COW, January to September 2026 (MWh)",RI COW 2026
+eia_state_generation_monthly,eia:generation:RI:NG,net_generation,2019-01-01T00:00:00Z,5406185.680000001,"Rhode Island: NG, January to September 2019 (MWh)",RI NG 2019
+eia_state_generation_monthly,eia:generation:RI:NG,net_generation,2026-01-01T00:00:00Z,5572398.42,"Rhode Island: NG, January to September 2026 (MWh)",RI NG 2026
+eia_state_generation_monthly,eia:generation:SC:ALL,net_generation,2019-01-01T00:00:00Z,77042854.93,"South Carolina: ALL, January to September 2019 (MWh)",SC ALL 2019
+eia_state_generation_monthly,eia:generation:SC:ALL,net_generation,2026-01-01T00:00:00Z,78927031.22,"South Carolina: ALL, January to September 2026 (MWh)",SC ALL 2026
+eia_state_generation_monthly,eia:generation:SC:SUN,net_generation,2019-01-01T00:00:00Z,633832.84,"South Carolina: SUN, January to September 2019 (MWh)",SC SUN 2019
+eia_state_generation_monthly,eia:generation:SC:SUN,net_generation,2026-01-01T00:00:00Z,3245359.47,"South Carolina: SUN, January to September 2026 (MWh)",SC SUN 2026
+eia_state_generation_monthly,eia:generation:SC:COW,net_generation,2019-01-01T00:00:00Z,11744740.69,"South Carolina: COW, January to September 2019 (MWh)",SC COW 2019
+eia_state_generation_monthly,eia:generation:SC:COW,net_generation,2026-01-01T00:00:00Z,14388846.32,"South Carolina: COW, January to September 2026 (MWh)",SC COW 2026
+eia_state_generation_monthly,eia:generation:SC:NG,net_generation,2019-01-01T00:00:00Z,18409035.330000002,"South Carolina: NG, January to September 2019 (MWh)",SC NG 2019
+eia_state_generation_monthly,eia:generation:SC:NG,net_generation,2026-01-01T00:00:00Z,18889575.25,"South Carolina: NG, January to September 2026 (MWh)",SC NG 2026
+eia_state_generation_monthly,eia:generation:SD:ALL,net_generation,2019-01-01T00:00:00Z,11193352.21,"South Dakota: ALL, January to September 2019 (MWh)",SD ALL 2019
+eia_state_generation_monthly,eia:generation:SD:ALL,net_generation,2026-01-01T00:00:00Z,15877403.05,"South Dakota: ALL, January to September 2026 (MWh)",SD ALL 2026
+eia_state_generation_monthly,eia:generation:SD:SUN,net_generation,2019-01-01T00:00:00Z,1573.74,"South Dakota: SUN, January to September 2019 (MWh)",SD SUN 2019
+eia_state_generation_monthly,eia:generation:SD:SUN,net_generation,2026-01-01T00:00:00Z,384680.39,"South Dakota: SUN, January to September 2026 (MWh)",SD SUN 2026
+eia_state_generation_monthly,eia:generation:SD:COW,net_generation,2019-01-01T00:00:00Z,2009282.1300000001,"South Dakota: COW, January to September 2019 (MWh)",SD COW 2019
+eia_state_generation_monthly,eia:generation:SD:COW,net_generation,2026-01-01T00:00:00Z,1179610.73,"South Dakota: COW, January to September 2026 (MWh)",SD COW 2026
+eia_state_generation_monthly,eia:generation:SD:NG,net_generation,2019-01-01T00:00:00Z,963030.0900000001,"South Dakota: NG, January to September 2019 (MWh)",SD NG 2019
+eia_state_generation_monthly,eia:generation:SD:NG,net_generation,2026-01-01T00:00:00Z,1863791.96,"South Dakota: NG, January to September 2026 (MWh)",SD NG 2026
+eia_state_generation_monthly,eia:generation:TN:ALL,net_generation,2019-01-01T00:00:00Z,64183225.91,"Tennessee: ALL, January to September 2019 (MWh)",TN ALL 2019
+eia_state_generation_monthly,eia:generation:TN:ALL,net_generation,2026-01-01T00:00:00Z,66675166.66,"Tennessee: ALL, January to September 2026 (MWh)",TN ALL 2026
+eia_state_generation_monthly,eia:generation:TN:SUN,net_generation,2019-01-01T00:00:00Z,266363.13,"Tennessee: SUN, January to September 2019 (MWh)",TN SUN 2019
+eia_state_generation_monthly,eia:generation:TN:SUN,net_generation,2026-01-01T00:00:00Z,1869044.5,"Tennessee: SUN, January to September 2026 (MWh)",TN SUN 2026
+eia_state_generation_monthly,eia:generation:TN:COW,net_generation,2019-01-01T00:00:00Z,14834168.8,"Tennessee: COW, January to September 2019 (MWh)",TN COW 2019
+eia_state_generation_monthly,eia:generation:TN:COW,net_generation,2026-01-01T00:00:00Z,14651449.64,"Tennessee: COW, January to September 2026 (MWh)",TN COW 2026
+eia_state_generation_monthly,eia:generation:TN:NG,net_generation,2019-01-01T00:00:00Z,13169896.91,"Tennessee: NG, January to September 2019 (MWh)",TN NG 2019
+eia_state_generation_monthly,eia:generation:TN:NG,net_generation,2026-01-01T00:00:00Z,14168839.73,"Tennessee: NG, January to September 2026 (MWh)",TN NG 2026
+eia_state_generation_monthly,eia:generation:TX:ALL,net_generation,2019-01-01T00:00:00Z,370889641.35,"Texas: ALL, January to September 2019 (MWh)",TX ALL 2019
+eia_state_generation_monthly,eia:generation:TX:ALL,net_generation,2026-01-01T00:00:00Z,483955885.33,"Texas: ALL, January to September 2026 (MWh)",TX ALL 2026
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2019-01-01T00:00:00Z,3421519.46,"Texas: SUN, January to September 2019 (MWh)",TX SUN 2019
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2026-01-01T00:00:00Z,64844653.83,"Texas: SUN, January to September 2026 (MWh)",TX SUN 2026
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2019-01-01T00:00:00Z,71750403.52,"Texas: COW, January to September 2019 (MWh)",TX COW 2019
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2026-01-01T00:00:00Z,50219721.67,"Texas: COW, January to September 2026 (MWh)",TX COW 2026
+eia_state_generation_monthly,eia:generation:TX:NG,net_generation,2019-01-01T00:00:00Z,197690116.2,"Texas: NG, January to September 2019 (MWh)",TX NG 2019
+eia_state_generation_monthly,eia:generation:TX:NG,net_generation,2026-01-01T00:00:00Z,229133571.75,"Texas: NG, January to September 2026 (MWh)",TX NG 2026
+eia_state_generation_monthly,eia:generation:UT:ALL,net_generation,2019-01-01T00:00:00Z,29088744.0,"Utah: ALL, January to September 2019 (MWh)",UT ALL 2019
+eia_state_generation_monthly,eia:generation:UT:ALL,net_generation,2026-01-01T00:00:00Z,29818647.44,"Utah: ALL, January to September 2026 (MWh)",UT ALL 2026
+eia_state_generation_monthly,eia:generation:UT:SUN,net_generation,2019-01-01T00:00:00Z,1762849.47,"Utah: SUN, January to September 2019 (MWh)",UT SUN 2019
+eia_state_generation_monthly,eia:generation:UT:SUN,net_generation,2026-01-01T00:00:00Z,6346715.0,"Utah: SUN, January to September 2026 (MWh)",UT SUN 2026
+eia_state_generation_monthly,eia:generation:UT:COW,net_generation,2019-01-01T00:00:00Z,18265598.47,"Utah: COW, January to September 2019 (MWh)",UT COW 2019
+eia_state_generation_monthly,eia:generation:UT:COW,net_generation,2026-01-01T00:00:00Z,9594045.86,"Utah: COW, January to September 2026 (MWh)",UT COW 2026
+eia_state_generation_monthly,eia:generation:UT:NG,net_generation,2019-01-01T00:00:00Z,7246757.42,"Utah: NG, January to September 2019 (MWh)",UT NG 2019
+eia_state_generation_monthly,eia:generation:UT:NG,net_generation,2026-01-01T00:00:00Z,12334825.68,"Utah: NG, January to September 2026 (MWh)",UT NG 2026
+eia_state_generation_monthly,eia:generation:VA:ALL,net_generation,2019-01-01T00:00:00Z,75416495.07,"Virginia: ALL, January to September 2019 (MWh)",VA ALL 2019
+eia_state_generation_monthly,eia:generation:VA:ALL,net_generation,2026-01-01T00:00:00Z,81236153.46,"Virginia: ALL, January to September 2026 (MWh)",VA ALL 2026
+eia_state_generation_monthly,eia:generation:VA:SUN,net_generation,2019-01-01T00:00:00Z,759851.46,"Virginia: SUN, January to September 2019 (MWh)",VA SUN 2019
+eia_state_generation_monthly,eia:generation:VA:SUN,net_generation,2026-01-01T00:00:00Z,8162217.93,"Virginia: SUN, January to September 2026 (MWh)",VA SUN 2026
+eia_state_generation_monthly,eia:generation:VA:COW,net_generation,2019-01-01T00:00:00Z,2901096.83,"Virginia: COW, January to September 2019 (MWh)",VA COW 2019
+eia_state_generation_monthly,eia:generation:VA:COW,net_generation,2026-01-01T00:00:00Z,2283119.77,"Virginia: COW, January to September 2026 (MWh)",VA COW 2026
+eia_state_generation_monthly,eia:generation:VA:NG,net_generation,2019-01-01T00:00:00Z,45535148.12,"Virginia: NG, January to September 2019 (MWh)",VA NG 2019
+eia_state_generation_monthly,eia:generation:VA:NG,net_generation,2026-01-01T00:00:00Z,45801775.92,"Virginia: NG, January to September 2026 (MWh)",VA NG 2026
+eia_state_generation_monthly,eia:generation:VT:ALL,net_generation,2019-01-01T00:00:00Z,1751940.77,"Vermont: ALL, January to September 2019 (MWh)",VT ALL 2019
+eia_state_generation_monthly,eia:generation:VT:ALL,net_generation,2026-01-01T00:00:00Z,1520586.32,"Vermont: ALL, January to September 2026 (MWh)",VT ALL 2026
+eia_state_generation_monthly,eia:generation:VT:SUN,net_generation,2019-01-01T00:00:00Z,122303.34,"Vermont: SUN, January to September 2019 (MWh)",VT SUN 2019
+eia_state_generation_monthly,eia:generation:VT:SUN,net_generation,2026-01-01T00:00:00Z,182851.73,"Vermont: SUN, January to September 2026 (MWh)",VT SUN 2026
+eia_state_generation_monthly,eia:generation:VT:COW,net_generation,2019-01-01T00:00:00Z,0.0,"Vermont: COW, January to September 2019 (MWh)",VT COW 2019
+eia_state_generation_monthly,eia:generation:VT:COW,net_generation,2026-01-01T00:00:00Z,0.0,"Vermont: COW, January to September 2026 (MWh)",VT COW 2026
+eia_state_generation_monthly,eia:generation:VT:NG,net_generation,2019-01-01T00:00:00Z,1441.96,"Vermont: NG, January to September 2019 (MWh)",VT NG 2019
+eia_state_generation_monthly,eia:generation:VT:NG,net_generation,2026-01-01T00:00:00Z,1011.52,"Vermont: NG, January to September 2026 (MWh)",VT NG 2026
+eia_state_generation_monthly,eia:generation:WA:ALL,net_generation,2019-01-01T00:00:00Z,80842298.32000001,"Washington: ALL, January to September 2019 (MWh)",WA ALL 2019
+eia_state_generation_monthly,eia:generation:WA:ALL,net_generation,2026-01-01T00:00:00Z,82547299.96,"Washington: ALL, January to September 2026 (MWh)",WA ALL 2026
+eia_state_generation_monthly,eia:generation:WA:SUN,net_generation,2019-01-01T00:00:00Z,35964.03,"Washington: SUN, January to September 2019 (MWh)",WA SUN 2019
+eia_state_generation_monthly,eia:generation:WA:SUN,net_generation,2026-01-01T00:00:00Z,634178.11,"Washington: SUN, January to September 2026 (MWh)",WA SUN 2026
+eia_state_generation_monthly,eia:generation:WA:COW,net_generation,2019-01-01T00:00:00Z,4718016.82,"Washington: COW, January to September 2019 (MWh)",WA COW 2019
+eia_state_generation_monthly,eia:generation:WA:COW,net_generation,2026-01-01T00:00:00Z,7129.83,"Washington: COW, January to September 2026 (MWh)",WA COW 2026
+eia_state_generation_monthly,eia:generation:WA:NG,net_generation,2019-01-01T00:00:00Z,11229160.83,"Washington: NG, January to September 2019 (MWh)",WA NG 2019
+eia_state_generation_monthly,eia:generation:WA:NG,net_generation,2026-01-01T00:00:00Z,8573189.67,"Washington: NG, January to September 2026 (MWh)",WA NG 2026
+eia_state_generation_monthly,eia:generation:WI:ALL,net_generation,2019-01-01T00:00:00Z,47265146.97,"Wisconsin: ALL, January to September 2019 (MWh)",WI ALL 2019
+eia_state_generation_monthly,eia:generation:WI:ALL,net_generation,2026-01-01T00:00:00Z,48727700.93,"Wisconsin: ALL, January to September 2026 (MWh)",WI ALL 2026
+eia_state_generation_monthly,eia:generation:WI:SUN,net_generation,2019-01-01T00:00:00Z,30216.86,"Wisconsin: SUN, January to September 2019 (MWh)",WI SUN 2019
+eia_state_generation_monthly,eia:generation:WI:SUN,net_generation,2026-01-01T00:00:00Z,3620352.06,"Wisconsin: SUN, January to September 2026 (MWh)",WI SUN 2026
+eia_state_generation_monthly,eia:generation:WI:COW,net_generation,2019-01-01T00:00:00Z,20409499.87,"Wisconsin: COW, January to September 2019 (MWh)",WI COW 2019
+eia_state_generation_monthly,eia:generation:WI:COW,net_generation,2026-01-01T00:00:00Z,16343959.84,"Wisconsin: COW, January to September 2026 (MWh)",WI COW 2026
+eia_state_generation_monthly,eia:generation:WI:NG,net_generation,2019-01-01T00:00:00Z,15068842.68,"Wisconsin: NG, January to September 2019 (MWh)",WI NG 2019
+eia_state_generation_monthly,eia:generation:WI:NG,net_generation,2026-01-01T00:00:00Z,17427542.04,"Wisconsin: NG, January to September 2026 (MWh)",WI NG 2026
+eia_state_generation_monthly,eia:generation:WV:ALL,net_generation,2019-01-01T00:00:00Z,49886235.67,"West Virginia: ALL, January to September 2019 (MWh)",WV ALL 2019
+eia_state_generation_monthly,eia:generation:WV:ALL,net_generation,2026-01-01T00:00:00Z,42772849.93,"West Virginia: ALL, January to September 2026 (MWh)",WV ALL 2026
+eia_state_generation_monthly,eia:generation:WV:SUN,net_generation,2019-01-01T00:00:00Z,0.0,"West Virginia: SUN, January to September 2019 (MWh)",WV SUN 2019
+eia_state_generation_monthly,eia:generation:WV:SUN,net_generation,2026-01-01T00:00:00Z,212121.03,"West Virginia: SUN, January to September 2026 (MWh)",WV SUN 2026
+eia_state_generation_monthly,eia:generation:WV:COW,net_generation,2019-01-01T00:00:00Z,45638102.21,"West Virginia: COW, January to September 2019 (MWh)",WV COW 2019
+eia_state_generation_monthly,eia:generation:WV:COW,net_generation,2026-01-01T00:00:00Z,37333429.31,"West Virginia: COW, January to September 2026 (MWh)",WV COW 2026
+eia_state_generation_monthly,eia:generation:WV:NG,net_generation,2019-01-01T00:00:00Z,1552112.52,"West Virginia: NG, January to September 2019 (MWh)",WV NG 2019
+eia_state_generation_monthly,eia:generation:WV:NG,net_generation,2026-01-01T00:00:00Z,2873637.27,"West Virginia: NG, January to September 2026 (MWh)",WV NG 2026
+eia_state_generation_monthly,eia:generation:WY:ALL,net_generation,2019-01-01T00:00:00Z,31442881.07,"Wyoming: ALL, January to September 2019 (MWh)",WY ALL 2019
+eia_state_generation_monthly,eia:generation:WY:ALL,net_generation,2026-01-01T00:00:00Z,32052620.45,"Wyoming: ALL, January to September 2026 (MWh)",WY ALL 2026
+eia_state_generation_monthly,eia:generation:WY:SUN,net_generation,2019-01-01T00:00:00Z,152698.0,"Wyoming: SUN, January to September 2019 (MWh)",WY SUN 2019
+eia_state_generation_monthly,eia:generation:WY:SUN,net_generation,2026-01-01T00:00:00Z,412234.0,"Wyoming: SUN, January to September 2026 (MWh)",WY SUN 2026
+eia_state_generation_monthly,eia:generation:WY:COW,net_generation,2019-01-01T00:00:00Z,26425420.29,"Wyoming: COW, January to September 2019 (MWh)",WY COW 2019
+eia_state_generation_monthly,eia:generation:WY:COW,net_generation,2026-01-01T00:00:00Z,15586834.08,"Wyoming: COW, January to September 2026 (MWh)",WY COW 2026
+eia_state_generation_monthly,eia:generation:WY:NG,net_generation,2019-01-01T00:00:00Z,714849.64,"Wyoming: NG, January to September 2019 (MWh)",WY NG 2019
+eia_state_generation_monthly,eia:generation:WY:NG,net_generation,2026-01-01T00:00:00Z,5078845.83,"Wyoming: NG, January to September 2026 (MWh)",WY NG 2026
+eia_state_generation_monthly,eia:generation:US:ALL,net_generation,2019-01-01T00:00:00Z,3155622724.15,"the US: ALL, January to September 2019 (MWh)",US ALL 2019
+eia_state_generation_monthly,eia:generation:US:ALL,net_generation,2026-01-01T00:00:00Z,3468022969.23,"the US: ALL, January to September 2026 (MWh)",US ALL 2026
+eia_state_generation_monthly,eia:generation:US:SUN,net_generation,2019-01-01T00:00:00Z,58026287.6,"the US: SUN, January to September 2019 (MWh)",US SUN 2019
+eia_state_generation_monthly,eia:generation:US:SUN,net_generation,2026-01-01T00:00:00Z,288377155.65999997,"the US: SUN, January to September 2026 (MWh)",US SUN 2026
+eia_state_generation_monthly,eia:generation:US:COW,net_generation,2019-01-01T00:00:00Z,750049505.94,"the US: COW, January to September 2019 (MWh)",US COW 2019
+eia_state_generation_monthly,eia:generation:US:COW,net_generation,2026-01-01T00:00:00Z,522893728.67,"the US: COW, January to September 2026 (MWh)",US COW 2026
+eia_state_generation_monthly,eia:generation:US:NG,net_generation,2019-01-01T00:00:00Z,1207487307.27,"the US: NG, January to September 2019 (MWh)",US NG 2019
+eia_state_generation_monthly,eia:generation:US:NG,net_generation,2026-01-01T00:00:00Z,1428130927.08,"the US: NG, January to September 2026 (MWh)",US NG 2026
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2019-01-01T00:00:00Z,8375737.76,"Texas: COW, 2019-01 (MWh)",TX COW 2019-01
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2019-02-01T00:00:00Z,7447229.53,"Texas: COW, 2019-02 (MWh)",TX COW 2019-02
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2019-03-01T00:00:00Z,7305676.0,"Texas: COW, 2019-03 (MWh)",TX COW 2019-03
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2019-04-01T00:00:00Z,6027379.48,"Texas: COW, 2019-04 (MWh)",TX COW 2019-04
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2019-05-01T00:00:00Z,7859037.14,"Texas: COW, 2019-05 (MWh)",TX COW 2019-05
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2019-06-01T00:00:00Z,8396038.36,"Texas: COW, 2019-06 (MWh)",TX COW 2019-06
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2019-07-01T00:00:00Z,9136898.67,"Texas: COW, 2019-07 (MWh)",TX COW 2019-07
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2019-08-01T00:00:00Z,8893227.64,"Texas: COW, 2019-08 (MWh)",TX COW 2019-08
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2019-09-01T00:00:00Z,8309178.94,"Texas: COW, 2019-09 (MWh)",TX COW 2019-09
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2019-10-01T00:00:00Z,7004570.71,"Texas: COW, 2019-10 (MWh)",TX COW 2019-10
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2019-11-01T00:00:00Z,6786418.28,"Texas: COW, 2019-11 (MWh)",TX COW 2019-11
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2019-12-01T00:00:00Z,6275342.77,"Texas: COW, 2019-12 (MWh)",TX COW 2019-12
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2020-01-01T00:00:00Z,5290862.66,"Texas: COW, 2020-01 (MWh)",TX COW 2020-01
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2020-02-01T00:00:00Z,4822872.89,"Texas: COW, 2020-02 (MWh)",TX COW 2020-02
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2020-03-01T00:00:00Z,4998905.43,"Texas: COW, 2020-03 (MWh)",TX COW 2020-03
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2020-04-01T00:00:00Z,5531634.8,"Texas: COW, 2020-04 (MWh)",TX COW 2020-04
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2020-05-01T00:00:00Z,5876615.29,"Texas: COW, 2020-05 (MWh)",TX COW 2020-05
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2020-06-01T00:00:00Z,6595173.42,"Texas: COW, 2020-06 (MWh)",TX COW 2020-06
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2020-07-01T00:00:00Z,8224542.13,"Texas: COW, 2020-07 (MWh)",TX COW 2020-07
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2020-08-01T00:00:00Z,9066764.48,"Texas: COW, 2020-08 (MWh)",TX COW 2020-08
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2020-09-01T00:00:00Z,7440684.66,"Texas: COW, 2020-09 (MWh)",TX COW 2020-09
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2020-10-01T00:00:00Z,6663566.94,"Texas: COW, 2020-10 (MWh)",TX COW 2020-10
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2020-11-01T00:00:00Z,6539384.65,"Texas: COW, 2020-11 (MWh)",TX COW 2020-11
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2020-12-01T00:00:00Z,7774267.26,"Texas: COW, 2020-12 (MWh)",TX COW 2020-12
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2021-01-01T00:00:00Z,7958851.27,"Texas: COW, 2021-01 (MWh)",TX COW 2021-01
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2021-02-01T00:00:00Z,6812394.94,"Texas: COW, 2021-02 (MWh)",TX COW 2021-02
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2021-03-01T00:00:00Z,4911931.99,"Texas: COW, 2021-03 (MWh)",TX COW 2021-03
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2021-04-01T00:00:00Z,5386715.35,"Texas: COW, 2021-04 (MWh)",TX COW 2021-04
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2021-05-01T00:00:00Z,6739536.03,"Texas: COW, 2021-05 (MWh)",TX COW 2021-05
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2021-06-01T00:00:00Z,9385980.39,"Texas: COW, 2021-06 (MWh)",TX COW 2021-06
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2021-07-01T00:00:00Z,9918369.38,"Texas: COW, 2021-07 (MWh)",TX COW 2021-07
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2021-08-01T00:00:00Z,9538355.48,"Texas: COW, 2021-08 (MWh)",TX COW 2021-08
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2021-09-01T00:00:00Z,8688218.74,"Texas: COW, 2021-09 (MWh)",TX COW 2021-09
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2021-10-01T00:00:00Z,7058818.91,"Texas: COW, 2021-10 (MWh)",TX COW 2021-10
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2021-11-01T00:00:00Z,6251529.17,"Texas: COW, 2021-11 (MWh)",TX COW 2021-11
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2021-12-01T00:00:00Z,6167437.83,"Texas: COW, 2021-12 (MWh)",TX COW 2021-12
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2022-01-01T00:00:00Z,7690276.62,"Texas: COW, 2022-01 (MWh)",TX COW 2022-01
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2022-02-01T00:00:00Z,7073830.03,"Texas: COW, 2022-02 (MWh)",TX COW 2022-02
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2022-03-01T00:00:00Z,5993260.23,"Texas: COW, 2022-03 (MWh)",TX COW 2022-03
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2022-04-01T00:00:00Z,6048234.71,"Texas: COW, 2022-04 (MWh)",TX COW 2022-04
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2022-05-01T00:00:00Z,6394479.85,"Texas: COW, 2022-05 (MWh)",TX COW 2022-05
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2022-06-01T00:00:00Z,8224650.95,"Texas: COW, 2022-06 (MWh)",TX COW 2022-06
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2022-07-01T00:00:00Z,8845626.53,"Texas: COW, 2022-07 (MWh)",TX COW 2022-07
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2022-08-01T00:00:00Z,8761414.09,"Texas: COW, 2022-08 (MWh)",TX COW 2022-08
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2022-09-01T00:00:00Z,7379525.54,"Texas: COW, 2022-09 (MWh)",TX COW 2022-09
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2022-10-01T00:00:00Z,6299218.79,"Texas: COW, 2022-10 (MWh)",TX COW 2022-10
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2022-11-01T00:00:00Z,6000062.55,"Texas: COW, 2022-11 (MWh)",TX COW 2022-11
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2022-12-01T00:00:00Z,6626372.89,"Texas: COW, 2022-12 (MWh)",TX COW 2022-12
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2023-01-01T00:00:00Z,5265539.83,"Texas: COW, 2023-01 (MWh)",TX COW 2023-01
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2023-02-01T00:00:00Z,4219944.78,"Texas: COW, 2023-02 (MWh)",TX COW 2023-02
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2023-03-01T00:00:00Z,4610070.16,"Texas: COW, 2023-03 (MWh)",TX COW 2023-03
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2023-04-01T00:00:00Z,4425157.26,"Texas: COW, 2023-04 (MWh)",TX COW 2023-04
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2023-05-01T00:00:00Z,5708881.69,"Texas: COW, 2023-05 (MWh)",TX COW 2023-05
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2023-06-01T00:00:00Z,7166036.4,"Texas: COW, 2023-06 (MWh)",TX COW 2023-06
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2023-07-01T00:00:00Z,8009726.19,"Texas: COW, 2023-07 (MWh)",TX COW 2023-07
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2023-08-01T00:00:00Z,8314176.35,"Texas: COW, 2023-08 (MWh)",TX COW 2023-08
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2023-09-01T00:00:00Z,7286143.35,"Texas: COW, 2023-09 (MWh)",TX COW 2023-09
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2023-10-01T00:00:00Z,5875171.04,"Texas: COW, 2023-10 (MWh)",TX COW 2023-10
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2023-11-01T00:00:00Z,5522161.36,"Texas: COW, 2023-11 (MWh)",TX COW 2023-11
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2023-12-01T00:00:00Z,5211781.41,"Texas: COW, 2023-12 (MWh)",TX COW 2023-12
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2024-01-01T00:00:00Z,7058662.68,"Texas: COW, 2024-01 (MWh)",TX COW 2024-01
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2024-02-01T00:00:00Z,3486613.19,"Texas: COW, 2024-02 (MWh)",TX COW 2024-02
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2024-03-01T00:00:00Z,3209906.62,"Texas: COW, 2024-03 (MWh)",TX COW 2024-03
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2024-04-01T00:00:00Z,3858796.29,"Texas: COW, 2024-04 (MWh)",TX COW 2024-04
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2024-05-01T00:00:00Z,4858848.87,"Texas: COW, 2024-05 (MWh)",TX COW 2024-05
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2024-06-01T00:00:00Z,5475368.37,"Texas: COW, 2024-06 (MWh)",TX COW 2024-06
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2024-07-01T00:00:00Z,6843014.05,"Texas: COW, 2024-07 (MWh)",TX COW 2024-07
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2024-08-01T00:00:00Z,7370076.98,"Texas: COW, 2024-08 (MWh)",TX COW 2024-08
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2024-09-01T00:00:00Z,6676844.67,"Texas: COW, 2024-09 (MWh)",TX COW 2024-09
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2024-10-01T00:00:00Z,5662682.41,"Texas: COW, 2024-10 (MWh)",TX COW 2024-10
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2024-11-01T00:00:00Z,5106472.82,"Texas: COW, 2024-11 (MWh)",TX COW 2024-11
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2024-12-01T00:00:00Z,5937956.67,"Texas: COW, 2024-12 (MWh)",TX COW 2024-12
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2025-01-01T00:00:00Z,7261028.64,"Texas: COW, 2025-01 (MWh)",TX COW 2025-01
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2025-02-01T00:00:00Z,5323708.34,"Texas: COW, 2025-02 (MWh)",TX COW 2025-02
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2025-03-01T00:00:00Z,4446817.06,"Texas: COW, 2025-03 (MWh)",TX COW 2025-03
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2025-04-01T00:00:00Z,4349517.34,"Texas: COW, 2025-04 (MWh)",TX COW 2025-04
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2025-05-01T00:00:00Z,4902170.97,"Texas: COW, 2025-05 (MWh)",TX COW 2025-05
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2025-06-01T00:00:00Z,5967573.27,"Texas: COW, 2025-06 (MWh)",TX COW 2025-06
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2025-07-01T00:00:00Z,6817800.5,"Texas: COW, 2025-07 (MWh)",TX COW 2025-07
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2025-08-01T00:00:00Z,6954196.88,"Texas: COW, 2025-08 (MWh)",TX COW 2025-08
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2025-09-01T00:00:00Z,6490757.07,"Texas: COW, 2025-09 (MWh)",TX COW 2025-09
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2025-10-01T00:00:00Z,6118051.34,"Texas: COW, 2025-10 (MWh)",TX COW 2025-10
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2025-11-01T00:00:00Z,4998260.44,"Texas: COW, 2025-11 (MWh)",TX COW 2025-11
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2025-12-01T00:00:00Z,5259197.2,"Texas: COW, 2025-12 (MWh)",TX COW 2025-12
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2026-01-01T00:00:00Z,6052041.24,"Texas: COW, 2026-01 (MWh)",TX COW 2026-01
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2026-02-01T00:00:00Z,4662725.12,"Texas: COW, 2026-02 (MWh)",TX COW 2026-02
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2026-03-01T00:00:00Z,4192435.68,"Texas: COW, 2026-03 (MWh)",TX COW 2026-03
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2026-04-01T00:00:00Z,4619129.22,"Texas: COW, 2026-04 (MWh)",TX COW 2026-04
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2026-05-01T00:00:00Z,4468203.86,"Texas: COW, 2026-05 (MWh)",TX COW 2026-05
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2026-06-01T00:00:00Z,5003176.48,"Texas: COW, 2026-06 (MWh)",TX COW 2026-06
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2026-07-01T00:00:00Z,7311065.37,"Texas: COW, 2026-07 (MWh)",TX COW 2026-07
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2026-08-01T00:00:00Z,7197916.83,"Texas: COW, 2026-08 (MWh)",TX COW 2026-08
+eia_state_generation_monthly,eia:generation:TX:COW,net_generation,2026-09-01T00:00:00Z,6713027.87,"Texas: COW, 2026-09 (MWh)",TX COW 2026-09
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2019-01-01T00:00:00Z,240746.77,"Texas: SUN, 2019-01 (MWh)",TX SUN 2019-01
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2019-02-01T00:00:00Z,239391.76,"Texas: SUN, 2019-02 (MWh)",TX SUN 2019-02
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2019-03-01T00:00:00Z,288568.25,"Texas: SUN, 2019-03 (MWh)",TX SUN 2019-03
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2019-04-01T00:00:00Z,427907.8,"Texas: SUN, 2019-04 (MWh)",TX SUN 2019-04
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2019-05-01T00:00:00Z,398453.28,"Texas: SUN, 2019-05 (MWh)",TX SUN 2019-05
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2019-06-01T00:00:00Z,476718.7,"Texas: SUN, 2019-06 (MWh)",TX SUN 2019-06
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2019-07-01T00:00:00Z,490725.22,"Texas: SUN, 2019-07 (MWh)",TX SUN 2019-07
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2019-08-01T00:00:00Z,463500.95,"Texas: SUN, 2019-08 (MWh)",TX SUN 2019-08
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2019-09-01T00:00:00Z,395506.73,"Texas: SUN, 2019-09 (MWh)",TX SUN 2019-09
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2019-10-01T00:00:00Z,359914.99,"Texas: SUN, 2019-10 (MWh)",TX SUN 2019-10
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2019-11-01T00:00:00Z,271750.2,"Texas: SUN, 2019-11 (MWh)",TX SUN 2019-11
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2019-12-01T00:00:00Z,311940.37,"Texas: SUN, 2019-12 (MWh)",TX SUN 2019-12
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2020-01-01T00:00:00Z,354350.9,"Texas: SUN, 2020-01 (MWh)",TX SUN 2020-01
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2020-02-01T00:00:00Z,419790.39,"Texas: SUN, 2020-02 (MWh)",TX SUN 2020-02
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2020-03-01T00:00:00Z,442845.07,"Texas: SUN, 2020-03 (MWh)",TX SUN 2020-03
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2020-04-01T00:00:00Z,571621.59,"Texas: SUN, 2020-04 (MWh)",TX SUN 2020-04
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2020-05-01T00:00:00Z,841597.7,"Texas: SUN, 2020-05 (MWh)",TX SUN 2020-05
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2020-06-01T00:00:00Z,915828.4,"Texas: SUN, 2020-06 (MWh)",TX SUN 2020-06
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2020-07-01T00:00:00Z,1165880.04,"Texas: SUN, 2020-07 (MWh)",TX SUN 2020-07
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2020-08-01T00:00:00Z,1074907.76,"Texas: SUN, 2020-08 (MWh)",TX SUN 2020-08
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2020-09-01T00:00:00Z,843089.48,"Texas: SUN, 2020-09 (MWh)",TX SUN 2020-09
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2020-10-01T00:00:00Z,726662.24,"Texas: SUN, 2020-10 (MWh)",TX SUN 2020-10
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2020-11-01T00:00:00Z,590906.09,"Texas: SUN, 2020-11 (MWh)",TX SUN 2020-11
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2020-12-01T00:00:00Z,589443.58,"Texas: SUN, 2020-12 (MWh)",TX SUN 2020-12
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2021-01-01T00:00:00Z,679273.95,"Texas: SUN, 2021-01 (MWh)",TX SUN 2021-01
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2021-02-01T00:00:00Z,652372.0,"Texas: SUN, 2021-02 (MWh)",TX SUN 2021-02
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2021-03-01T00:00:00Z,1008753.37,"Texas: SUN, 2021-03 (MWh)",TX SUN 2021-03
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2021-04-01T00:00:00Z,940064.83,"Texas: SUN, 2021-04 (MWh)",TX SUN 2021-04
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2021-05-01T00:00:00Z,1331602.98,"Texas: SUN, 2021-05 (MWh)",TX SUN 2021-05
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2021-06-01T00:00:00Z,1562108.28,"Texas: SUN, 2021-06 (MWh)",TX SUN 2021-06
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2021-07-01T00:00:00Z,1733687.28,"Texas: SUN, 2021-07 (MWh)",TX SUN 2021-07
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2021-08-01T00:00:00Z,1682304.77,"Texas: SUN, 2021-08 (MWh)",TX SUN 2021-08
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2021-09-01T00:00:00Z,1699886.39,"Texas: SUN, 2021-09 (MWh)",TX SUN 2021-09
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2021-10-01T00:00:00Z,1431907.14,"Texas: SUN, 2021-10 (MWh)",TX SUN 2021-10
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2021-11-01T00:00:00Z,1156532.17,"Texas: SUN, 2021-11 (MWh)",TX SUN 2021-11
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2021-12-01T00:00:00Z,1042603.58,"Texas: SUN, 2021-12 (MWh)",TX SUN 2021-12
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2022-01-01T00:00:00Z,1319433.15,"Texas: SUN, 2022-01 (MWh)",TX SUN 2022-01
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2022-02-01T00:00:00Z,1417740.12,"Texas: SUN, 2022-02 (MWh)",TX SUN 2022-02
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2022-03-01T00:00:00Z,1693230.42,"Texas: SUN, 2022-03 (MWh)",TX SUN 2022-03
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2022-04-01T00:00:00Z,1757708.6,"Texas: SUN, 2022-04 (MWh)",TX SUN 2022-04
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2022-05-01T00:00:00Z,2095220.53,"Texas: SUN, 2022-05 (MWh)",TX SUN 2022-05
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2022-06-01T00:00:00Z,2483997.0,"Texas: SUN, 2022-06 (MWh)",TX SUN 2022-06
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2022-07-01T00:00:00Z,2735549.76,"Texas: SUN, 2022-07 (MWh)",TX SUN 2022-07
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2022-08-01T00:00:00Z,2275179.24,"Texas: SUN, 2022-08 (MWh)",TX SUN 2022-08
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2022-09-01T00:00:00Z,2392526.8,"Texas: SUN, 2022-09 (MWh)",TX SUN 2022-09
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2022-10-01T00:00:00Z,1925217.72,"Texas: SUN, 2022-10 (MWh)",TX SUN 2022-10
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2022-11-01T00:00:00Z,1228407.84,"Texas: SUN, 2022-11 (MWh)",TX SUN 2022-11
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2022-12-01T00:00:00Z,1118159.31,"Texas: SUN, 2022-12 (MWh)",TX SUN 2022-12
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2023-01-01T00:00:00Z,1423618.91,"Texas: SUN, 2023-01 (MWh)",TX SUN 2023-01
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2023-02-01T00:00:00Z,1330747.32,"Texas: SUN, 2023-02 (MWh)",TX SUN 2023-02
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2023-03-01T00:00:00Z,1891137.33,"Texas: SUN, 2023-03 (MWh)",TX SUN 2023-03
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2023-04-01T00:00:00Z,2313639.79,"Texas: SUN, 2023-04 (MWh)",TX SUN 2023-04
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2023-05-01T00:00:00Z,2758774.15,"Texas: SUN, 2023-05 (MWh)",TX SUN 2023-05
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2023-06-01T00:00:00Z,2979547.87,"Texas: SUN, 2023-06 (MWh)",TX SUN 2023-06
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2023-07-01T00:00:00Z,3415057.49,"Texas: SUN, 2023-07 (MWh)",TX SUN 2023-07
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2023-08-01T00:00:00Z,3297981.57,"Texas: SUN, 2023-08 (MWh)",TX SUN 2023-08
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2023-09-01T00:00:00Z,2795342.26,"Texas: SUN, 2023-09 (MWh)",TX SUN 2023-09
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2023-10-01T00:00:00Z,2360232.33,"Texas: SUN, 2023-10 (MWh)",TX SUN 2023-10
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2023-11-01T00:00:00Z,1685253.47,"Texas: SUN, 2023-11 (MWh)",TX SUN 2023-11
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2023-12-01T00:00:00Z,1898332.39,"Texas: SUN, 2023-12 (MWh)",TX SUN 2023-12
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2024-01-01T00:00:00Z,2018537.68,"Texas: SUN, 2024-01 (MWh)",TX SUN 2024-01
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2024-02-01T00:00:00Z,2323708.0,"Texas: SUN, 2024-02 (MWh)",TX SUN 2024-02
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2024-03-01T00:00:00Z,2868959.24,"Texas: SUN, 2024-03 (MWh)",TX SUN 2024-03
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2024-04-01T00:00:00Z,2920105.38,"Texas: SUN, 2024-04 (MWh)",TX SUN 2024-04
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2024-05-01T00:00:00Z,3395643.45,"Texas: SUN, 2024-05 (MWh)",TX SUN 2024-05
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2024-06-01T00:00:00Z,4193292.0,"Texas: SUN, 2024-06 (MWh)",TX SUN 2024-06
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2024-07-01T00:00:00Z,4298676.08,"Texas: SUN, 2024-07 (MWh)",TX SUN 2024-07
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2024-08-01T00:00:00Z,4748321.0,"Texas: SUN, 2024-08 (MWh)",TX SUN 2024-08
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2024-09-01T00:00:00Z,4091161.3,"Texas: SUN, 2024-09 (MWh)",TX SUN 2024-09
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2024-10-01T00:00:00Z,4154646.0,"Texas: SUN, 2024-10 (MWh)",TX SUN 2024-10
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2024-11-01T00:00:00Z,2966752.27,"Texas: SUN, 2024-11 (MWh)",TX SUN 2024-11
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2024-12-01T00:00:00Z,2579161.18,"Texas: SUN, 2024-12 (MWh)",TX SUN 2024-12
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2025-01-01T00:00:00Z,3303709.2,"Texas: SUN, 2025-01 (MWh)",TX SUN 2025-01
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2025-02-01T00:00:00Z,3596490.51,"Texas: SUN, 2025-02 (MWh)",TX SUN 2025-02
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2025-03-01T00:00:00Z,5042931.97,"Texas: SUN, 2025-03 (MWh)",TX SUN 2025-03
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2025-04-01T00:00:00Z,5245924.6,"Texas: SUN, 2025-04 (MWh)",TX SUN 2025-04
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2025-05-01T00:00:00Z,6297635.43,"Texas: SUN, 2025-05 (MWh)",TX SUN 2025-05
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2025-06-01T00:00:00Z,6785538.32,"Texas: SUN, 2025-06 (MWh)",TX SUN 2025-06
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2025-07-01T00:00:00Z,7112353.89,"Texas: SUN, 2025-07 (MWh)",TX SUN 2025-07
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2025-08-01T00:00:00Z,7283403.6,"Texas: SUN, 2025-08 (MWh)",TX SUN 2025-08
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2025-09-01T00:00:00Z,6717751.26,"Texas: SUN, 2025-09 (MWh)",TX SUN 2025-09
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2025-10-01T00:00:00Z,5997426.54,"Texas: SUN, 2025-10 (MWh)",TX SUN 2025-10
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2025-11-01T00:00:00Z,4764109.05,"Texas: SUN, 2025-11 (MWh)",TX SUN 2025-11
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2025-12-01T00:00:00Z,3910995.83,"Texas: SUN, 2025-12 (MWh)",TX SUN 2025-12
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2026-01-01T00:00:00Z,4396155.89,"Texas: SUN, 2026-01 (MWh)",TX SUN 2026-01
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2026-02-01T00:00:00Z,5203276.42,"Texas: SUN, 2026-02 (MWh)",TX SUN 2026-02
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2026-03-01T00:00:00Z,6615826.72,"Texas: SUN, 2026-03 (MWh)",TX SUN 2026-03
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2026-04-01T00:00:00Z,5813388.54,"Texas: SUN, 2026-04 (MWh)",TX SUN 2026-04
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2026-05-01T00:00:00Z,7675934.0,"Texas: SUN, 2026-05 (MWh)",TX SUN 2026-05
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2026-06-01T00:00:00Z,7909829.96,"Texas: SUN, 2026-06 (MWh)",TX SUN 2026-06
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2026-07-01T00:00:00Z,9424158.73,"Texas: SUN, 2026-07 (MWh)",TX SUN 2026-07
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2026-08-01T00:00:00Z,9753613.36,"Texas: SUN, 2026-08 (MWh)",TX SUN 2026-08
+eia_state_generation_monthly,eia:generation:TX:SUN,net_generation,2026-09-01T00:00:00Z,8052470.21,"Texas: SUN, 2026-09 (MWh)",TX SUN 2026-09

@@ -1,0 +1,156 @@
+{
+ "id": "texprice_run",
+ "kind": "run",
+ "title": "Average wholesale price of power in real time in Texas's West load zone, each day of 1 to 12 December",
+ "titleLines": 2,
+ "source": "Source: ERCOT, real-time settlement point prices by load zone (West), via ERW (ercot_zone_prices_history). Wholesale prices, not bills; every 15 minutes, 1 to 12 December (Central time), 2025 and 2026.",
+ "x": [
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11",
+  "12"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "1 Dec"
+  },
+  {
+   "i": 3,
+   "label": "4 Dec"
+  },
+  {
+   "i": 7,
+   "label": "8 Dec"
+  },
+  {
+   "i": 11,
+   "label": "12 Dec"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 140,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "$0"
+  },
+  {
+   "v": 50,
+   "label": "$50"
+  },
+  {
+   "v": 100,
+   "label": "$100 per MWh"
+  }
+ ],
+ "series": [
+  {
+   "name": "2026",
+   "tone": "cardinal",
+   "values": [
+    27.571,
+    16.929,
+    19.728,
+    35.632,
+    34.982,
+    6.691,
+    48.184,
+    40.492,
+    24.216,
+    22.116,
+    18.107,
+    21.77
+   ],
+   "nameI": 9
+  },
+  {
+   "name": "2025",
+   "tone": "ink",
+   "values": [
+    124.704,
+    82.995,
+    61.12,
+    72.484,
+    46.759,
+    55.941,
+    47.533,
+    46.569,
+    25.599,
+    30.847,
+    31.007,
+    38.342
+   ],
+   "nameI": 3
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "West zone,\nper MWh, 2026"
+ },
+ "holdI": 11,
+ "endWords": [
+  "1 to 12 Dec: $26.37 on average,",
+  "against $55.32 in 2025"
+ ],
+ "endAt": {
+  "px": 0.98,
+  "py": 0.04
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q852",
+  "west_day_mean": {
+   "2025": [
+    124.704,
+    82.995,
+    61.12,
+    72.484,
+    46.759,
+    55.941,
+    47.533,
+    46.569,
+    25.599,
+    30.847,
+    31.007,
+    38.342
+   ],
+   "2026": [
+    27.571,
+    16.929,
+    19.728,
+    35.632,
+    34.982,
+    6.691,
+    48.184,
+    40.492,
+    24.216,
+    22.116,
+    18.107,
+    21.77
+   ]
+  }
+ }
+}

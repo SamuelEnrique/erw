@@ -1,0 +1,21 @@
+# Chain 920, q815: What is the oldest generator still running in America, and how old is the typical one?
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:36:09Z
+# Careful: EIA-860M's operating generators as of October 2026: the year and month each began operating; the typical one is the median year by generator and by nameplate MW.
+# eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
+# eia860m_operating_generators: Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py
+# eia860m_operating_generators: Source: eia:860m EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Operating, Operating_PR (Inventory of Operating Generators as of October 2026; Inventory of Operating Generators as of October 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/october_generator2026.xlsx
+table,entity,variable,ts_utc,value,role,label
+eia860m_operating_generators,eia860m:US,generators_began_operating,1890-01-01T00:00:00Z,24.0,decade,1890s
+eia860m_operating_generators,eia860m:US,generators_began_operating,1900-01-01T00:00:00Z,146.0,decade,1900s
+eia860m_operating_generators,eia860m:US,generators_began_operating,1910-01-01T00:00:00Z,484.0,decade,1910s
+eia860m_operating_generators,eia860m:US,generators_began_operating,1920-01-01T00:00:00Z,652.0,decade,1920s
+eia860m_operating_generators,eia860m:US,generators_began_operating,1930-01-01T00:00:00Z,276.0,decade,1930s
+eia860m_operating_generators,eia860m:US,generators_began_operating,1940-01-01T00:00:00Z,416.0,decade,1940s
+eia860m_operating_generators,eia860m:US,generators_began_operating,1950-01-01T00:00:00Z,899.0,decade,1950s
+eia860m_operating_generators,eia860m:US,generators_began_operating,1960-01-01T00:00:00Z,1192.0,decade,1960s
+eia860m_operating_generators,eia860m:US,generators_began_operating,1970-01-01T00:00:00Z,1477.0,decade,1970s
+eia860m_operating_generators,eia860m:US,generators_began_operating,1980-01-01T00:00:00Z,1759.0,decade,1980s
+eia860m_operating_generators,eia860m:US,generators_began_operating,1990-01-01T00:00:00Z,1930.0,decade,1990s
+eia860m_operating_generators,eia860m:US,generators_began_operating,2000-01-01T00:00:00Z,4713.0,decade,2000s
+eia860m_operating_generators,eia860m:US,generators_began_operating,2010-01-01T00:00:00Z,7707.0,decade,2010s
+eia860m_operating_generators,eia860m:US,generators_began_operating,2020-01-01T00:00:00Z,7105.0,decade,2020s

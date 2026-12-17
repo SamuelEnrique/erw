@@ -1,0 +1,143 @@
+{
+ "id": "calwind_bars",
+ "kind": "bars",
+ "title": "California's wind power and its net imports, 1 to 15 December, 2025 and 2026",
+ "titleLines": 2,
+ "source": "Source: CAISO, Today's Outlook, supply by source each hour, via ERW (caiso_fuel_supply); the hours of 1 to 15 December (Pacific) of each year. Imports are net: power sent out counts against them.",
+ "rows": [
+  {
+   "label": "Wind 2025",
+   "value": 0.4563,
+   "display": "0.46",
+   "tone": "ink",
+   "tick": true,
+   "name": "Wind, 1 to 15 December 2025"
+  },
+  {
+   "label": "Wind 2026",
+   "value": 1.3437,
+   "display": "1.34",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Wind, 1 to 15 December 2026"
+  },
+  {
+   "label": "Imports 2025",
+   "value": 2.4149,
+   "display": "2.41",
+   "tone": "ink",
+   "tick": true,
+   "name": "Net imports, 1 to 15 December 2025"
+  },
+  {
+   "label": "Imports 2026",
+   "value": 1.0217,
+   "display": "1.02",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Net imports, 1 to 15 December 2026"
+  }
+ ],
+ "yMax": 2.5,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 0.5,
+   "label": "0.5"
+  },
+  {
+   "v": 1.0,
+   "label": "1"
+  },
+  {
+   "v": 1.5,
+   "label": "1.5"
+  },
+  {
+   "v": 2.0,
+   "label": "2"
+  },
+  {
+   "v": 2.5,
+   "label": "2.5 million MWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "million MWh:"
+ },
+ "holdRow": 1,
+ "notes": [
+  {
+   "i": 1,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "2.9 times"
+   ]
+  },
+  {
+   "i": 3,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "less than half"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q902",
+  "total_mwh": {
+   "batteries 2025": -87932.8339,
+   "biogas 2025": 56023.666,
+   "biomass 2025": 80656.5,
+   "coal 2025": 0.0,
+   "geothermal 2025": 249902.6677,
+   "imports 2025": 2414873.7499,
+   "large_hydro 2025": 660302.4167,
+   "natural_gas 2025": 2579914.6662,
+   "nuclear 2025": 811611.2502,
+   "other 2025": 0.0,
+   "small_hydro 2025": 72380.2498,
+   "solar 2025": 1448145.417,
+   "wind 2025": 456289.1666,
+   "batteries 2026": -122257.41699999999,
+   "biogas 2026": 53190.4171,
+   "biomass 2026": 84934.08300000001,
+   "coal 2026": 1038.6665,
+   "geothermal 2026": 238504.9179,
+   "imports 2026": 1021700.1671,
+   "large_hydro 2026": 464561.667,
+   "natural_gas 2026": 2765863.4999,
+   "nuclear 2026": 800385.0835000001,
+   "other 2026": 0.0,
+   "small_hydro 2026": 44769.3343,
+   "solar 2026": 1676051.9164999998,
+   "wind 2026": 1343654.5002000001
+  }
+ }
+}

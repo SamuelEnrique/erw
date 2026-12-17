@@ -1,0 +1,16 @@
+qd01 for the planner 
+qd02 answered curtailment_days
+qd03 answered ercot_as_price_year
+qd04 refused 
+qd05 for the planner 
+qe01 refused 
+qe02 answered caiso_hub_rt
+qe03 answered spot_price_day
+qe04 answered spot_price_day
+qe05 refused 
+qf01 for the planner 
+qf02 for the planner 
+qf03 refused 
+qf04 answered ercot_hub_price
+qf05 for the planner 
+{"answered": 6, "refused": 4, "for the planner": 5, "right_refusals": 1, "usd": 0.0, "questions": 15, "reproduced": 6}

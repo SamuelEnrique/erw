@@ -1,0 +1,44 @@
+30 new questions against 1900 earlier
+qa01 0.57 thirty_b_c910.json:n02
+   new: What was the highest 15-minute real-time price at ERCOT's Houston hub in August 2025, and on which day and at what time did it come?
+   old: What was the highest real-time price at ERCOT's hub average in 2025, and on what day?
+qa02 0.50 twenty_c_c910.json:k20
+   new: What did ERCOT's Non-Spinning Reserve clear at on average in the day-ahead market over all of 2025, per MW per hour?
+   old: What did non-spinning reserve pay on average in ERCOT in 2025, in dollars per MW per hour?
+qa03 0.54 sixty_c840.json:i02
+   new: How much did a 2-hour battery at ERCOT's hub average earn per MW in July 2025 from energy arbitrage alone?
+   old: What did a 2-hour battery earn per MW in ERCOT in 2025?
+qb01 0.55 thirty_m_c910.json:oe04
+   new: What did the 30-year Treasury yield average in the first half of 2025, against the second half?
+   old: What did WTI average in the first half of 2025, against the second half?
+qb03 0.57 thirty_m_c910.json:oc03
+   new: How did the average commercial electricity price in California change from 2023 to 2025, in cents per kWh?
+   old: What was the US average retail electricity price for commercial customers in 2025, against 2023, in cents per kWh?
+qb04 0.54 thirty_l_c910.json:nb02
+   new: For a flat 50 MW load at CAISO's SP15 hub over 2024, what was the day-ahead energy bill, and how many tons of CO2 did it carry at the grid's average rate?
+   old: Over the last twelve months, what did a flat 100 MW load in CAISO pay for day-ahead energy, and how many tons of CO2 did it carry at the average rate?
+qc04 0.50 twenty_c840d.json:e07
+   new: What was the average price US industrial customers paid for electricity in 2025, against 2020?
+   old: What was the average retail price of electricity for industrial customers in Texas in 2025?
+qd02 0.67 sixty_c840.json:c06
+   new: On which single day of 2025 did CAISO curtail the most wind and solar, and how many MWh?
+   old: How much solar and wind did CAISO curtail in 2025, in MWh?
+qd03 0.50 thirty_n_c910.json:pa02
+   new: What did ERCOT's Regulation Down service clear at on average in 2025, per MW per hour?
+   old: From June to August 2025, what did ERCOT's contingency reserve service (ECRS) clear at on average, per MW per hour?
+qd04 0.50 sixty_c840.json:d02
+   new: How many battery projects entered ERCOT's interconnection queue in 2023, and how many MW did they request?
+   old: How many MW of battery storage projects are active in ERCOT's interconnection queue?
+qe01 0.50 thirty_k_c910.json:ma08
+   new: In 2025, in how many hours did the day-ahead price at ERCOT's Houston hub exceed the West hub's by more than $20/MWh?
+   old: In how many hours of 2025 did the day-ahead price at ERCOT's West hub go below zero?
+qe03 0.50 sixty_c840.json:d06
+   new: What was Henry Hub's average spot price in the first quarter of 2025, against the first quarter of 2024?
+   old: What was the average Henry Hub natural gas spot price in 2025?
+qe05 0.50 thirty_f_c910.json:hb07
+   new: What will NP15's day-ahead price average next July?
+   old: What will the average day-ahead price at SP15 be in 2028?
+qf04 0.53 thirty_f_c910.json:hb02
+   new: Over 2025, what did the day-ahead price at ERCOT's North hub average from midnight to 6 a.m. Central?
+   old: By how much did the average day-ahead price at ERCOT's North hub change from 2024 to 2025?
+flagged at 0.5: 14

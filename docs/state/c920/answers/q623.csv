@@ -1,0 +1,58 @@
+# Chain 920, q623: How many of America's power plants are more than fifty years old, and what do they burn?
+# Built by docs/state/c920/answers/build_ah.py, 2026-12-16T11:45:20Z
+# Careful: Refused as asked: the EIA-860 plant table holds each plant's place, operator, grid and connection, not the year it began operating or its fuel (those are on the generator schedule, not in this table). Held: the plants of 2025 counted by state (rows built from the table's count of plants in each state).
+# eia860_plants_annual: Retrieved: 20261023T033416Z (UTC) by warehouse/connectors/eia860_plants.py (the zip retrieved 2026-10-23T03:33:49Z)
+# eia860_plants_annual: Source: eia:eia860:plant U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, plant file, https://www.eia.gov/electricity/data/eia860/
+# eia860_plants_annual: File holds 17349 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,156.0,n,AK
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,103.0,n,AL
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,156.0,n,AR
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,254.0,n,AZ
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,2250.0,n,CA
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,387.0,n,CO
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,207.0,n,CT
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,23.0,n,DC
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,55.0,n,DE
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,419.0,n,FL
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,319.0,n,GA
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,97.0,n,HI
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,342.0,n,IA
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,161.0,n,ID
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,831.0,n,IL
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,272.0,n,IN
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,217.0,n,KS
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,97.0,n,KY
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,144.0,n,LA
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,729.0,n,MA
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,274.0,n,MD
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,302.0,n,ME
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,352.0,n,MI
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,859.0,n,MN
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,174.0,n,MO
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,92.0,n,MS
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,84.0,n,MT
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,1011.0,n,NC
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,76.0,n,ND
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,152.0,n,NE
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,64.0,n,NH
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,458.0,n,NJ
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,215.0,n,NM
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,152.0,n,NV
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,1337.0,n,NY
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,279.0,n,OH
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,176.0,n,OK
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,337.0,n,OR
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,376.0,n,PA
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,115.0,n,RI
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,261.0,n,SC
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,65.0,n,SD
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,124.0,n,TN
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,1533.0,n,TX
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,155.0,n,UT
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,334.0,n,VA
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,126.0,n,VT
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,173.0,n,WA
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,326.0,n,WI
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,59.0,n,WV
+eia860_plants_annual,eia860_plants_annual:count,plants,2025-01-01T00:00:00Z,89.0,n,WY

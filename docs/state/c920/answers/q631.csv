@@ -1,0 +1,33 @@
+# Chain 920, q631: Which part of Britain uses the most electricity for each home?
+# Built by docs/state/c920/answers/build_ah.py, 2026-12-16T11:45:20Z
+# Careful: DESNZ's subnational statistics: domestic electricity consumption over domestic meters, 2024 (the newest year), for the nine English regions, Wales and Scotland (Scotland's and Great Britain's rows include the unallocated consumption, as DESNZ gives them from 2015). A meter is not quite a home: a home with two meters (Economy 7) counts twice. Northern Ireland is not in it.
+# desnz_gb_regional_consumption_annual: Retrieved: 20261025T130818Z (UTC) by warehouse/connectors/desnz_subnational_consumption.py; the workbook retrieved 2026-10-25T13:03:48Z; last modified 2025-12-17T08:49:20Z
+# desnz_gb_regional_consumption_annual: Source: desnz:subnational_electricity_consumption_2005_2024 Department for Energy Security and Net Zero, Subnational electricity consumption statistics, 2005 to 2024
+# desnz_gb_regional_consumption_annual: File holds 2608 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_gb_regional_consumption_annual,desnz_sub:east_midlands:consumption_domestic,consumption,2024-01-01T00:00:00Z,7221973.229,c_east_midlands_2024,east_midlands
+desnz_gb_regional_consumption_annual,desnz_sub:east_midlands:meters_domestic,meters,2024-01-01T00:00:00Z,2172086.0,m_east_midlands_2024,east_midlands
+desnz_gb_regional_consumption_annual,desnz_sub:east_of_england:consumption_domestic,consumption,2024-01-01T00:00:00Z,10141982.685,c_east_of_england_2024,east_of_england
+desnz_gb_regional_consumption_annual,desnz_sub:east_of_england:meters_domestic,meters,2024-01-01T00:00:00Z,2799166.0,m_east_of_england_2024,east_of_england
+desnz_gb_regional_consumption_annual,desnz_sub:london:consumption_domestic,consumption,2024-01-01T00:00:00Z,12084705.37,c_london_2024,london
+desnz_gb_regional_consumption_annual,desnz_sub:london:meters_domestic,meters,2024-01-01T00:00:00Z,3729075.0,m_london_2024,london
+desnz_gb_regional_consumption_annual,desnz_sub:north_east:consumption_domestic,consumption,2024-01-01T00:00:00Z,3552926.076,c_north_east_2024,north_east
+desnz_gb_regional_consumption_annual,desnz_sub:north_east:meters_domestic,meters,2024-01-01T00:00:00Z,1258553.0,m_north_east_2024,north_east
+desnz_gb_regional_consumption_annual,desnz_sub:north_west:consumption_domestic,consumption,2024-01-01T00:00:00Z,10618209.039,c_north_west_2024,north_west
+desnz_gb_regional_consumption_annual,desnz_sub:north_west:meters_domestic,meters,2024-01-01T00:00:00Z,3362999.0,m_north_west_2024,north_west
+desnz_gb_regional_consumption_annual,desnz_sub:south_east:consumption_domestic,consumption,2024-01-01T00:00:00Z,14829042.482,c_south_east_2024,south_east
+desnz_gb_regional_consumption_annual,desnz_sub:south_east:meters_domestic,meters,2024-01-01T00:00:00Z,4074216.0,m_south_east_2024,south_east
+desnz_gb_regional_consumption_annual,desnz_sub:south_west:consumption_domestic,consumption,2024-01-01T00:00:00Z,9357420.047,c_south_west_2024,south_west
+desnz_gb_regional_consumption_annual,desnz_sub:south_west:meters_domestic,meters,2024-01-01T00:00:00Z,2653568.0,m_south_west_2024,south_west
+desnz_gb_regional_consumption_annual,desnz_sub:west_midlands:consumption_domestic,consumption,2024-01-01T00:00:00Z,8592949.245,c_west_midlands_2024,west_midlands
+desnz_gb_regional_consumption_annual,desnz_sub:west_midlands:meters_domestic,meters,2024-01-01T00:00:00Z,2559236.0,m_west_midlands_2024,west_midlands
+desnz_gb_regional_consumption_annual,desnz_sub:yorkshire_humber:consumption_domestic,consumption,2024-01-01T00:00:00Z,7699333.742,c_yorkshire_humber_2024,yorkshire_humber
+desnz_gb_regional_consumption_annual,desnz_sub:yorkshire_humber:meters_domestic,meters,2024-01-01T00:00:00Z,2473868.0,m_yorkshire_humber_2024,yorkshire_humber
+desnz_gb_regional_consumption_annual,desnz_sub:wales:consumption_domestic,consumption,2024-01-01T00:00:00Z,4553868.16,c_wales_2024,wales
+desnz_gb_regional_consumption_annual,desnz_sub:wales:meters_domestic,meters,2024-01-01T00:00:00Z,1443291.0,m_wales_2024,wales
+desnz_gb_regional_consumption_annual,desnz_sub:scotland_inc_unallocated:consumption_domestic,consumption,2024-01-01T00:00:00Z,8800067.133,c_scotland_inc_unallocated_2024,scotland_inc_unallocated
+desnz_gb_regional_consumption_annual,desnz_sub:scotland_inc_unallocated:meters_domestic,meters,2024-01-01T00:00:00Z,2802662.0,m_scotland_inc_unallocated_2024,scotland_inc_unallocated
+desnz_gb_regional_consumption_annual,desnz_sub:great_britain_inc_unallocated:consumption_domestic,consumption,2024-01-01T00:00:00Z,97503554.566,c_great_britain_inc_unallocated_2024,great_britain_inc_unallocated
+desnz_gb_regional_consumption_annual,desnz_sub:great_britain_inc_unallocated:meters_domestic,meters,2024-01-01T00:00:00Z,29344362.0,m_great_britain_inc_unallocated_2024,great_britain_inc_unallocated
+desnz_gb_regional_consumption_annual,desnz_sub:great_britain:consumption_domestic,consumption,2005-01-01T00:00:00Z,119424904.276,c_great_britain_2005,great_britain
+desnz_gb_regional_consumption_annual,desnz_sub:great_britain:meters_domestic,meters,2005-01-01T00:00:00Z,25948940.0,m_great_britain_2005,great_britain

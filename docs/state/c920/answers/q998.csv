@@ -1,0 +1,43 @@
+# Chain 920, q998: In which European Union country did electricity from the sun grow the most from January to August 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
+# Careful: In part: Eurostat's monthly net production from the sun (RA400, MWh), the EU members holding all of January to August in both years; the share is over each country's total net production.
+# eurostat_electricity_monthly: Retrieved: 20261024T021336Z (UTC) by warehouse/connectors/eurostat_electricity_monthly.py; nrg_cb_pem retrieved 2026-10-24T02:05:57Z, nrg_cb_em 2026-10-24T02:05:25Z; Eurostat's last update 23/10/26 23:00:00
+# eurostat_electricity_monthly: Source: eurostat:nrg_cb_pem_nrg_cb_em Eurostat, Net electricity generation by type of fuel, monthly data (nrg_cb_pem) and Supply, transformation and consumption of electricity, monthly data (nrg_cb_em), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_pem/default/table
+# eurostat_electricity_monthly: File holds 130025 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eurostat_electricity_monthly,eurostat_elec:AT,"net_production:RA400, sum",2025-01-01T00:00:00Z,7521768.0,January to August (MWh),AT
+eurostat_electricity_monthly,eurostat_elec:AT,"net_production:RA400, sum",2026-01-01T00:00:00Z,8965970.0,January to August (MWh),AT
+eurostat_electricity_monthly,eurostat_elec:BG,"net_production:RA400, sum",2025-01-01T00:00:00Z,4734644.0,January to August (MWh),BG
+eurostat_electricity_monthly,eurostat_elec:BG,"net_production:RA400, sum",2026-01-01T00:00:00Z,5608442.0,January to August (MWh),BG
+eurostat_electricity_monthly,eurostat_elec:DK,"net_production:RA400, sum",2025-01-01T00:00:00Z,3636219.0,January to August (MWh),DK
+eurostat_electricity_monthly,eurostat_elec:DK,"net_production:RA400, sum",2026-01-01T00:00:00Z,4519350.0,January to August (MWh),DK
+eurostat_electricity_monthly,eurostat_elec:EE,"net_production:RA400, sum",2025-01-01T00:00:00Z,927000.0,January to August (MWh),EE
+eurostat_electricity_monthly,eurostat_elec:EE,"net_production:RA400, sum",2026-01-01T00:00:00Z,1033600.0,January to August (MWh),EE
+eurostat_electricity_monthly,eurostat_elec:EL,"net_production:RA400, sum",2025-01-01T00:00:00Z,6412210.0,January to August (MWh),EL
+eurostat_electricity_monthly,eurostat_elec:EL,"net_production:RA400, sum",2026-01-01T00:00:00Z,6106856.0,January to August (MWh),EL
+eurostat_electricity_monthly,eurostat_elec:ES,"net_production:RA400, sum",2025-01-01T00:00:00Z,38557234.0,January to August (MWh),ES
+eurostat_electricity_monthly,eurostat_elec:ES,"net_production:RA400, sum",2026-01-01T00:00:00Z,45868442.0,January to August (MWh),ES
+eurostat_electricity_monthly,eurostat_elec:FI,"net_production:RA400, sum",2025-01-01T00:00:00Z,848000.0,January to August (MWh),FI
+eurostat_electricity_monthly,eurostat_elec:FI,"net_production:RA400, sum",2026-01-01T00:00:00Z,1076000.0,January to August (MWh),FI
+eurostat_electricity_monthly,eurostat_elec:FR,"net_production:RA400, sum",2025-01-01T00:00:00Z,25052522.0,January to August (MWh),FR
+eurostat_electricity_monthly,eurostat_elec:FR,"net_production:RA400, sum",2026-01-01T00:00:00Z,30414426.0,January to August (MWh),FR
+eurostat_electricity_monthly,eurostat_elec:HR,"net_production:RA400, sum",2025-01-01T00:00:00Z,820096.0,January to August (MWh),HR
+eurostat_electricity_monthly,eurostat_elec:HR,"net_production:RA400, sum",2026-01-01T00:00:00Z,1201930.0,January to August (MWh),HR
+eurostat_electricity_monthly,eurostat_elec:HU,"net_production:RA400, sum",2025-01-01T00:00:00Z,8268088.0,January to August (MWh),HU
+eurostat_electricity_monthly,eurostat_elec:HU,"net_production:RA400, sum",2026-01-01T00:00:00Z,8803133.0,January to August (MWh),HU
+eurostat_electricity_monthly,eurostat_elec:IE,"net_production:RA400, sum",2025-01-01T00:00:00Z,891037.0,January to August (MWh),IE
+eurostat_electricity_monthly,eurostat_elec:IE,"net_production:RA400, sum",2026-01-01T00:00:00Z,1289931.0,January to August (MWh),IE
+eurostat_electricity_monthly,eurostat_elec:IT,"net_production:RA400, sum",2025-01-01T00:00:00Z,32767000.0,January to August (MWh),IT
+eurostat_electricity_monthly,eurostat_elec:IT,"net_production:RA400, sum",2026-01-01T00:00:00Z,39156000.0,January to August (MWh),IT
+eurostat_electricity_monthly,eurostat_elec:LT,"net_production:RA400, sum",2025-01-01T00:00:00Z,296530.0,January to August (MWh),LT
+eurostat_electricity_monthly,eurostat_elec:LT,"net_production:RA400, sum",2026-01-01T00:00:00Z,537176.0,January to August (MWh),LT
+eurostat_electricity_monthly,eurostat_elec:LV,"net_production:RA400, sum",2025-01-01T00:00:00Z,523000.0,January to August (MWh),LV
+eurostat_electricity_monthly,eurostat_elec:LV,"net_production:RA400, sum",2026-01-01T00:00:00Z,1367000.0,January to August (MWh),LV
+eurostat_electricity_monthly,eurostat_elec:MT,"net_production:RA400, sum",2025-01-01T00:00:00Z,260197.0,January to August (MWh),MT
+eurostat_electricity_monthly,eurostat_elec:MT,"net_production:RA400, sum",2026-01-01T00:00:00Z,262717.0,January to August (MWh),MT
+eurostat_electricity_monthly,eurostat_elec:PT,"net_production:RA400, sum",2025-01-01T00:00:00Z,6327059.0,January to August (MWh),PT
+eurostat_electricity_monthly,eurostat_elec:PT,"net_production:RA400, sum",2026-01-01T00:00:00Z,6829245.0,January to August (MWh),PT
+eurostat_electricity_monthly,eurostat_elec:SE,"net_production:RA400, sum",2025-01-01T00:00:00Z,3806557.0,January to August (MWh),SE
+eurostat_electricity_monthly,eurostat_elec:SE,"net_production:RA400, sum",2026-01-01T00:00:00Z,3855374.0,January to August (MWh),SE
+eurostat_electricity_monthly,eurostat_elec:SK,"net_production:RA400, sum",2025-01-01T00:00:00Z,637000.0,January to August (MWh),SK
+eurostat_electricity_monthly,eurostat_elec:SK,"net_production:RA400, sum",2026-01-01T00:00:00Z,744000.0,January to August (MWh),SK

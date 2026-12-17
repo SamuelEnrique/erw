@@ -1,0 +1,95 @@
+ok   spp wind: 2018 curtailed from the day rows as route 1: said 43700.394, figure 43700.394000000015
+ok   spp wind: 2018 made from the rows as route 1: said 2571008.0, figure 2571008.0
+ok   spp wind: 2018 share as route 1: said 1.6713295486517648, figure 1.671329548651765
+ok   spp wind: 2019 curtailed from the day rows as route 1: said 41246.377, figure 41246.377
+ok   spp wind: 2019 made from the rows as route 1: said 3395585.0, figure 3395585.0
+ok   spp wind: 2019 share as route 1: said 1.2001280387518996, figure 1.2001280387518996
+ok   spp wind: 2020 curtailed from the day rows as route 1: said 64750.935000000005, figure 64750.935000000005
+ok   spp wind: 2020 made from the rows as route 1: said 3156277.0, figure 3156277.0
+ok   spp wind: 2020 share as route 1: said 2.010256859197342, figure 2.010256859197342
+ok   spp wind: 2021 curtailed from the day rows as route 1: said 511383.802, figure 511383.802
+ok   spp wind: 2021 made from the rows as route 1: said 4592872.0, figure 4592872.0
+ok   spp wind: 2021 share as route 1: said 10.0187729972237, figure 10.0187729972237
+ok   spp wind: 2022 curtailed from the day rows as route 1: said 534055.209, figure 534055.209
+ok   spp wind: 2022 made from the rows as route 1: said 4086300.0, figure 4086300.0
+ok   spp wind: 2022 share as route 1: said 11.558747863361518, figure 11.558747863361518
+ok   spp wind: 2023 curtailed from the day rows as route 1: said 440871.289, figure 440871.28900000005
+ok   spp wind: 2023 made from the rows as route 1: said 4308762.0, figure 4308762.0
+ok   spp wind: 2023 share as route 1: said 9.282217429733869, figure 9.282217429733869
+ok   spp wind: 2024 curtailed from the day rows as route 1: said 496744.73699999985, figure 496744.73699999996
+ok   spp wind: 2024 made from the rows as route 1: said 4533186.0, figure 4533186.0
+ok   spp wind: 2024 share as route 1: said 9.875776883883558, figure 9.87577688388356
+ok   spp wind: 2025 curtailed from the day rows as route 1: said 269586.499, figure 269586.499
+ok   spp wind: 2025 made from the rows as route 1: said 4448774.0, figure 4448774.0
+ok   spp wind: 2025 share as route 1: said 5.713562985641637, figure 5.713562985641637
+ok   spp wind: 2026 curtailed from the day rows as route 1: said 630240.955, figure 630240.955
+ok   spp wind: 2026 made from the rows as route 1: said 4753067.0, figure 4753067.0
+ok   spp wind: 2026 share as route 1: said 11.707317513103334, figure 11.707317513103334
+ok   spp wind: said: 11.7% in 2026, the highest of 2018 to 2026; 2022 11.6%; 2025 5.7%, twice; 2018 1.7%; 630 GWh curtailed, 4,753 GWh made: said (11.7, '2026', 11.6, 5.7, True, 1.7, 630.0, 4753.0), figure (11.7, '2026', 11.6, 5.7, True, 1.7, 630.0, 4753.0)
+ok   spp wind: said: the bars' years and their rounded shares: said [('2018', '1.7%'), ('2019', '1.2%'), ('2020', '2.0%'), ('2021', '10.0%'), ('2022', '11.6%'), ('2023', '9.3%'), ('2024', '9.9%'), ('2025', '5.7%'), ('2026', '11.7%')], figure [('2018', '1.7%'), ('2019', '1.2%'), ('2020', '2.0%'), ('2021', '10.0%'), ('2022', '11.6%'), ('2023', '9.3%'), ('2024', '9.9%'), ('2025', '5.7%'), ('2026', '11.7%')]
+ok   spp wind: 2022 day by day sums to route 1's total: said 534055.2090000001, figure 534055.209
+ok   spp wind: 2025 day by day sums to route 1's total: said 269586.499, figure 269586.499
+ok   spp wind: 2026 day by day sums to route 1's total: said 630240.9550000002, figure 630240.955
+ok   spp wind: said: by 14 December 630 GWh in 2026, 534 in 2022, 270 in 2025; 2026 passed 2022's total on the 12th: said (630.0, 534.0, 270.0, 12), figure (630.0, 534.0, 270.0, 12)
+ok   hybrid: 2019 median per MW a month as route 1: said 5658.59749275422, figure 5658.59749275422
+ok   hybrid: 2019 median per MWh of solar as route 1: said 13.93001226110253, figure 13.93001226110253
+ok   hybrid: 2019 contracts as route 1: said 11, figure 11
+ok   hybrid: 2020 median per MW a month as route 1: said 6493.483797145987, figure 6493.483797145987
+ok   hybrid: 2020 median per MWh of solar as route 1: said 14.320729819774847, figure 14.320729819774847
+ok   hybrid: 2020 contracts as route 1: said 18, figure 18
+ok   hybrid: 2021 median per MW a month as route 1: said 6411.313717855786, figure 6411.313717855786
+ok   hybrid: 2021 median per MWh of solar as route 1: said 18.50170068853852, figure 18.50170068853852
+ok   hybrid: 2021 contracts as route 1: said 18, figure 18
+ok   hybrid: 2022 median per MW a month as route 1: said 7703.877241047788, figure 7703.877241047788
+ok   hybrid: 2022 median per MWh of solar as route 1: said 17.9133924059619, figure 17.9133924059619
+ok   hybrid: 2022 contracts as route 1: said 9, figure 9
+ok   hybrid: 2023 median per MW a month as route 1: said 9042.362258386358, figure 9042.362258386358
+ok   hybrid: 2023 median per MWh of solar as route 1: said 22.916965485369083, figure 22.916965485369083
+ok   hybrid: 2023 contracts as route 1: said 5, figure 5
+ok   hybrid: 2024 median per MW a month as route 1: said 10396.606882380647, figure 10396.606882380647
+ok   hybrid: 2024 median per MWh of solar as route 1: said 37.078038543159835, figure 37.078038543159835
+ok   hybrid: 2024 contracts as route 1: said 4, figure 4
+ok   hybrid: 2025 median per MW a month as route 1: said 11226.058026354778, figure 11226.058026354778
+ok   hybrid: 2025 median per MWh of solar as route 1: said 47.77149083729944, figure 47.77149083729944
+ok   hybrid: 2025 contracts as route 1: said 4, figure 4
+ok   hybrid: said: $8,998 from 2022 against $6,267 before, 44% above; 22 and 53 contracts; ratio 0.64 against 0.50; per MWh of solar $31.82 against $14.78: said (8998.0, 6267.0, 44.0, 22, 53, 0.64, 0.5, 31.82, 14.78), figure (8998.0, 6267.0, 44.0, 22, 53, 0.64, 0.5, 31.82, 14.78)
+ok   hybrid: said: the bars' years, medians and counts: said [('2019', '$5,659', 11), ('2020', '$6,493', 18), ('2021', '$6,411', 18), ('2022', '$7,704', 9), ('2023', '$9,042', 5), ('2024', '$10,397', 4), ('2025', '$11,226', 4)], figure [('2019', '$5,659', 11), ('2020', '$6,493', 18), ('2021', '$6,411', 18), ('2022', '$7,704', 9), ('2023', '$9,042', 5), ('2024', '$10,397', 4), ('2025', '$11,226', 4)]
+ok   hybrid: said: by 2025 the adder per MWh of solar at 343 and per MW of battery a month at 198 (2019 = 100): said (343.0, 198.0), figure (343.0, 198.0)
+ok   subregions: rank 1 as route 1: said 'eia930_subba:SWPP:GRDA', figure 'eia930_subba:SWPP:GRDA'
+ok   subregions: rank 1 growth as route 1: said 42.18783292013808, figure 42.18783292013808
+ok   subregions: rank 2 as route 1: said 'eia930_subba:SWPP:OPPD', figure 'eia930_subba:SWPP:OPPD'
+ok   subregions: rank 2 growth as route 1: said 39.2780787294468, figure 39.2780787294468
+ok   subregions: rank 3 as route 1: said 'eia930_subba:PJM:DOM', figure 'eia930_subba:PJM:DOM'
+ok   subregions: rank 3 growth as route 1: said 31.79065821185294, figure 31.79065821185294
+ok   subregions: rank 4 as route 1: said 'eia930_subba:SWPP:OKGE', figure 'eia930_subba:SWPP:OKGE'
+ok   subregions: rank 4 growth as route 1: said 20.156593075858886, figure 20.156593075858886
+ok   subregions: rank 5 as route 1: said 'eia930_subba:SWPP:NPPD', figure 'eia930_subba:SWPP:NPPD'
+ok   subregions: rank 5 growth as route 1: said 16.716757165902663, figure 16.716757165902663
+ok   subregions: rank 6 as route 1: said 'eia930_subba:SWPP:WAUE', figure 'eia930_subba:SWPP:WAUE'
+ok   subregions: rank 6 growth as route 1: said 16.013365297116454, figure 16.013365297116454
+ok   subregions: rank 7 as route 1: said 'eia930_subba:PJM:RECO', figure 'eia930_subba:PJM:RECO'
+ok   subregions: rank 7 growth as route 1: said 14.203317371419022, figure 14.203317371419022
+ok   subregions: rank 8 as route 1: said 'eia930_subba:PNM:PNM', figure 'eia930_subba:PNM:PNM'
+ok   subregions: rank 8 growth as route 1: said 12.885195996503306, figure 12.885195996503306
+ok   subregions: rank 9 as route 1: said 'eia930_subba:SWPP:SPS', figure 'eia930_subba:SWPP:SPS'
+ok   subregions: rank 9 growth as route 1: said 11.306343931000784, figure 11.306343931000784
+ok   subregions: rank 10 as route 1: said 'eia930_subba:PJM:EKPC', figure 'eia930_subba:PJM:EKPC'
+ok   subregions: rank 10 growth as route 1: said 11.026583790250521, figure 11.026583790250521
+ok   subregions: said: 71 held, 10 grew 10% or more, 35 fell; GRDA 42% (673 to 958 MW), OPPD 39% (1,360 to 1,894), DOM 32% (11.7 to 15.4 GW): said (71, 10, 35, 42.0, 673.0, 958.0, 39.0, 1360.0, 1894.0, 32.0, 11.7, 15.4), figure (71, 10, 35, 42.0, 673.0, 958.0, 39.0, 1360.0, 1894.0, 32.0, 11.7, 15.4)
+ok   subregions: said: the bars' codes and rounded growth: said [('GRDA', '42%'), ('OPPD', '39%'), ('DOM', '32%'), ('OKGE', '20%'), ('NPPD', '17%'), ('WAUE', '16%'), ('RECO', '14%'), ('PNM', '13%'), ('SPS', '11%'), ('EKPC', '11%')], figure [('GRDA', '42%'), ('OPPD', '39%'), ('DOM', '32%'), ('OKGE', '20%'), ('NPPD', '17%'), ('WAUE', '16%'), ('RECO', '14%'), ('PNM', '13%'), ('SPS', '11%'), ('EKPC', '11%')]
+ok   subregions: eia930_subba:SWPP:GRDA 2020 as route 1: said 716.0829, figure 716.0829
+ok   subregions: eia930_subba:SWPP:GRDA 2021 as route 1: said 766.8243, figure 766.8243
+ok   subregions: eia930_subba:SWPP:GRDA 2022 as route 1: said 819.441, figure 819.441
+ok   subregions: eia930_subba:SWPP:GRDA 2023 as route 1: said 817.7687, figure 817.7687
+ok   subregions: eia930_subba:SWPP:GRDA 2024 as route 1: said 869.2687, figure 869.2687
+ok   subregions: eia930_subba:SWPP:OPPD 2020 as route 1: said 1384.6535, figure 1384.6535
+ok   subregions: eia930_subba:SWPP:OPPD 2021 as route 1: said 1446.1759, figure 1446.1759
+ok   subregions: eia930_subba:SWPP:OPPD 2022 as route 1: said 1509.4232, figure 1509.4232
+ok   subregions: eia930_subba:SWPP:OPPD 2023 as route 1: said 1539.3075, figure 1539.3075
+ok   subregions: eia930_subba:SWPP:OPPD 2024 as route 1: said 1699.0511, figure 1699.0511
+ok   subregions: eia930_subba:PJM:DOM 2020 as route 1: said 11509.2028, figure 11509.2028
+ok   subregions: eia930_subba:PJM:DOM 2021 as route 1: said 12419.882, figure 12419.882
+ok   subregions: eia930_subba:PJM:DOM 2022 as route 1: said 13117.6679, figure 13117.6679
+ok   subregions: eia930_subba:PJM:DOM 2023 as route 1: said 13274.1174, figure 13274.1174
+ok   subregions: eia930_subba:PJM:DOM 2024 as route 1: said 14199.3904, figure 14199.3904
+ok   subregions: said: the run's three names are EIA's, shortened: said [True, True, True], figure [True, True, True]

@@ -1,0 +1,23 @@
+# Chain 920, q648: On December evenings, how much of California's power comes in over its lines from other states?
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
+# Careful: Answered in part: the table holds the Western Energy Imbalance Market's five-minute transfers between balancing areas for the last 35 days, not California's load or its other imports, so no share. Held: the market's transfers into CAISO (every pair with CISO; A-B positive is A to B), summed over pairs each interval, December 2026 Pacific days held: the mean from 17:00 to 21:00 and from 10:00 to 14:00, and the partner sending the most in the evening. A pair left out for a short day is missing from that day's sums. These are market transfers, not metered flows. Rows: the means, built from the table.
+# caiso_tie_flows_5min: Retrieved: 20261216T030020Z (UTC) by warehouse/connectors/caiso_tie_flows.py
+# caiso_tie_flows_5min: Source: caiso:ENE_EIM_TRANSFER_TIE California Independent System Operator (CAISO), OASIS EIM Transfer by Tie, real-time dispatch (RTD), five minutes, https://oasis.caiso.com/mrioasis/logon.do
+# caiso_tie_flows_5min: File holds 568224 rows, 2026-11-10T08:00:00Z to 2026-12-15T07:55:00Z (caiso_rtd: 568224 rows, 2026-11-10T08:00:00Z to 2026-12-15T07:55:00Z, 69 entities). This run wrote 35712 rows: 0 new, 35712 replacing earlier rows with the same (entity, variable, ts_utc); 532512 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in wareho
+table,entity,variable,ts_utc,value,role,label
+caiso_tie_flows_5min,caiso:CISO_all_pairs,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,517.8305952380953,ev,17:00-21:00
+caiso_tie_flows_5min,caiso:CISO_all_pairs,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,-621.2829166666667,md,10:00-14:00
+caiso_tie_flows_5min,caiso:AZPS-CISO,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,76.29852678571429,p,AZPS
+caiso_tie_flows_5min,caiso:BANC-CISO,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,-345.0412351190476,p,BANC
+caiso_tie_flows_5min,caiso:BCHA-CISO,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,-13.306249999999999,p,BCHA
+caiso_tie_flows_5min,caiso:BPAT-CISO,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,20.62301282051282,p,BPAT
+caiso_tie_flows_5min,caiso:LADWP-CISO,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,46.156845238095244,p,LADWP
+caiso_tie_flows_5min,caiso:NEVP-CISO,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,312.2862797619048,p,NEVP
+caiso_tie_flows_5min,caiso:PACW-CISO,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,33.718020833333334,p,PACW
+caiso_tie_flows_5min,caiso:PGE-CISO,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,-10.957752976190477,p,PGE
+caiso_tie_flows_5min,caiso:PSEI-CISO,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,-0.19239583333333332,p,PSEI
+caiso_tie_flows_5min,caiso:SCL-CISO,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,-0.033437499999999995,p,SCL
+caiso_tie_flows_5min,caiso:SRP-CISO,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,249.32168154761908,p,SRP
+caiso_tie_flows_5min,caiso:TEPC-CISO,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,13.07826388888889,p,TEPC
+caiso_tie_flows_5min,caiso:TIDC-CISO,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,22.658556547619046,p,TIDC
+caiso_tie_flows_5min,caiso:WALC-CISO,transfer_mw_into_ciso_mean,2026-12-01T00:00:00Z,124.96933035714285,p,WALC

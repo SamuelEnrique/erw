@@ -1,0 +1,3413 @@
+{
+ "built": "2026-12-16T05:51:42Z",
+ "tables": {
+  "usbr_crsp_reservoirs_daily": [
+   "# Retrieved: 20261024T021907Z (UTC) by warehouse/connectors/usbr_crsp_reservoirs.py; the files retrieved 917/49 2026-10-24T02:09:29Z; 917/17 2026-10-24T02:09:29Z; 917/39 2026-10-24T02:09:29Z; 917/42 2026-10-24T02:09:29Z; 913/49 2026-10-24T02:09:29Z; 913/17 2026-10-24T02:09:29Z; 913/39 2026-10-24T02:09:30Z; 913/42 2026-10-24T02:09:30Z; 914/49 2026-10-24T02:09:30Z; 914/17 2026-10-24T02:09:30Z; 914/3",
+   "# Source: usbr:hydrodata_crsp_reservoirs U.S. Bureau of Reclamation, Upper Colorado Basin Region, reservoir data (hydrodata), https://www.usbr.gov/uc/water/hydrodata/reservoir_data/site_map.html",
+   "# File holds 330293 rows, 1962-11-01T00:00:00Z to 2026-10-22T00:00:00Z. This run wrote 330293 rows: 0 new, 330293 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "aedg_alaska_generation_monthly": [
+   "# Retrieved: 20261025T103939Z (UTC) by warehouse/connectors/aedg_alaska_generation.py; the answer retrieved 2026-10-25T10:36:35Z",
+   "# Source: aedg_ak:public_monthly_generation_v3 Alaska Center for Energy and Power (ACEP) at the University of Alaska Fairbanks (UAF). Monthly Electrical Generation By Community. Version v3.0. Alaska Energy Data Gateway, 2026",
+   "# File holds 51061 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "hagstofa_iceland_power_annual": [
+   "# Retrieved: 20261024T102127Z (UTC) by warehouse/connectors/hagstofa_iceland_electricity.py; IDN02101 2026-10-24T10:14:30Z (updated 2015-12-10T10:41:00Z; source: Energy Authority: Documents OS-2018-T006-01; OS-2019-T006-01 from online data repository)",
+   "# Source: hagstofa:IDN02101 Statistics Iceland (Hagstofa Islands), from the National Energy Authority, https://px.hagstofa.is/pxen/pxweb/en/Umhverfi/Umhverfi__4_orkumal__2_framleidslaognotkun/",
+   "# File holds 88 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "usgs_streamflow_daily": [
+   "# Retrieved: 20261023T230029Z (UTC) by warehouse/connectors/usgs_streamflow.py; the latest answer retrieved 2026-10-23T22:38:29Z",
+   "# Source: usgs:nwis_daily_values U.S. Geological Survey, National Water Information System, daily values service, https://waterservices.usgs.gov/nwis/dv/",
+   "# File holds 33421 rows, one snapshot; the previous file held 33421 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_coal_prices_annual": [
+   "# Retrieved: 20261021T202108Z (UTC) by warehouse/connectors/eia_coal_prices.py; 0 requests of 6",
+   "# Source: eia:coal/market-sales-price U.S. Energy Information Administration, Annual Coal Report, average sales price (API v2, route coal/market-sales-price), https://www.eia.gov/coal/annual/",
+   "# File holds 2781 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_coal_delivered_price_annual": [
+   "# Retrieved: 20261021T221707Z (UTC) by warehouse/connectors/eia_coal_delivered_price.py; 0 requests of 26",
+   "# Source: eia:coal/consumption-and-quality U.S. Energy Information Administration, Quarterly Coal Report, consumption and quality (API v2, route coal/consumption-and-quality), https://www.eia.gov/coal/production/quarterly/",
+   "# File holds 3213 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_lng_liquefaction_projects": [
+   "# Retrieved: 20261023T190257Z (UTC) by warehouse/connectors/eia_lng_liquefaction.py; the file retrieved 2026-10-23T18:59:44Z",
+   "# Source: eia:us_liquefaction_capacity U.S. Energy Information Administration, U.S. Liquefaction Capacity (quarterly), listed on https://www.eia.gov/naturalgas/data.php",
+   "# File holds 48 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_padd_rail_barge_movements_monthly": [
+   "# Retrieved: 20261022T035028Z (UTC) by warehouse/connectors/eia_padd_movements.py; 0 requests of 20",
+   "# Source: eia:petroleum/move/rail U.S. Energy Information Administration, Petroleum Supply Monthly, receipts by rail between PADDs (API v2, route petroleum/move/rail), https://www.eia.gov/petroleum/supply/monthly/",
+   "# Source: eia:petroleum/move/tb U.S. Energy Information Administration, Petroleum Supply Monthly, movements by tanker and barge between PADDs (API v2, route petroleum/move/tb), https://www.eia.gov/petroleum/supply/monthly/",
+   "# File holds 120742 rows, one snapshot; the previous file held 56182 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_crude_first_purchase_prices": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261204T161524Z-github (2026-12-04T16:15:24Z); that run's own header of the table follows",
+   "# Retrieved: 20261204T145506Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:petroleum/pri/dfp2 Domestic Crude Oil First Purchase Prices (by stream; by area), https://www.eia.gov/dnav/pet/pet_pri_dfp2_k_m.htm",
+   "# Source: eia:petroleum/pri/dfp1 Domestic Crude Oil First Purchase Prices (by stream; by area), https://www.eia.gov/dnav/pet/pet_pri_dfp2_k_m.htm",
+   "# File holds 2637 rows, 1977-07-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 2637 rows: 2637 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "epa_rfs_fuel_annual": [
+   "# Retrieved: 20261023T184631Z (UTC) by warehouse/connectors/epa_rfs_rins.py",
+   "# Source: epa:rfs_emts U.S. Environmental Protection Agency, Public Data for the Renewable Fuel Standard (EMTS), https://www.epa.gov/fuels-registration-reporting-and-compliance-help/public-data-renewable-fuel-standard",
+   "# File holds 568 rows, one snapshot; the previous file held 568 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "epa_ghgrp_facility_emissions": [
+   "# Retrieved: 20261023T203605Z (UTC) by warehouse/connectors/ghgrp_facilities.py; the zip retrieved 2026-10-21T17:42:37Z, last modified 2024-10-15T14:42:16Z",
+   "# Source: epa:ghgrp_facilities U.S. Environmental Protection Agency, Greenhouse Gas Reporting Program, data summary spreadsheets, ghgp_data_by_year_2023.xlsx, https://www.epa.gov/ghgreporting/data-sets",
+   "# File holds 70338 rows, 2015-01-01T00:00:00Z to 2023-01-01T00:00:00Z. This run wrote 70338 rows: 0 new, 70338 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "nrc_event_notifications": [
+   "# Retrieved: 20261023T193537Z (UTC) by warehouse/connectors/nrc_event_reports.py; per row, retrieved_at and source_url",
+   "# Source: nrc:event_notification_reports U.S. Nuclear Regulatory Commission, Operations Center, Event Notification Reports, https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports",
+   "# File holds 25 rows, one snapshot; the previous file held 25 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ornl_hydropower_relicensing": [
+   "# Retrieved: 20261023T101607Z (UTC) by warehouse/connectors/ornl_hydro_relicensing.py; the workbook retrieved 2026-10-23T10:14:02Z, last modified 2026-05-06T15:13:33Z",
+   "# Source: ornl:hydro_relicensing M.M. Johnson and R. Uria-Martinez, U.S. Hydropower Relicensing and License Surrender Data and Metadata, 2026, HydroSource, Oak Ridge National Laboratory, Oak Ridge, Tennessee, DOI 10.21951/HMR_RelicenseSurrender/3031244, https://hydrosource.ornl.gov/data/datasets/us-hydropower-relicensing-and-license-surrender-data-2026/",
+   "# File holds 559 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "boem_offshore_platforms": [
+   "# Retrieved: 20261023T163216Z (UTC) by warehouse/connectors/boem_platforms.py; the structures file retrieved 2026-10-23T15:24:58Z, last modified 2026-10-01T15:03:11Z",
+   "# Source: boem:platforms Bureau of Ocean Energy Management, Data Center, Platform, https://www.data.boem.gov/Main/Platform.aspx",
+   "# File holds 7092 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "epa_tri_energy_releases_annual": [
+   "# Retrieved: 20261023T233041Z (UTC) by warehouse/connectors/epa_tri_energy.py; the files retrieved 2015 2026-10-23T22:37:06Z; 2016 2026-10-23T22:37:43Z; 2017 2026-10-23T22:38:25Z; 2018 2026-10-23T22:39:07Z; 2019 2026-10-23T22:39:47Z; 2020 2026-10-23T22:40:30Z; 2021 2026-10-23T22:41:11Z; 2022 2026-10-23T22:41:56Z; 2023 2026-10-23T22:33:49Z",
+   "# Source: epa:tri_basic U.S. Environmental Protection Agency, Toxics Release Inventory (TRI) Program, TRI Basic Data Files, https://www.epa.gov/toxics-release-inventory-tri-program/tri-basic-data-files-calendar-years-1987-present",
+   "# File holds 384483 rows, 2015-01-01T00:00:00Z to 2023-01-01T00:00:00Z. This run wrote 384483 rows: 0 new, 384483 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "lbnl_ppa_prices": [
+   "# Retrieved: 20261023T083118Z (UTC) by warehouse/connectors/lbnl_ppa_prices.py",
+   "# Source: lbnl:ppa_prices Lawrence Berkeley National Laboratory, Land-Based Wind Energy Technology Data Update (2026 Edition) and Utility-Scale Solar (2025 Data Update), https://eta-publications.lbl.gov/publications/land-based-wind-energy-technology-0 and https://eta-publications.lbl.gov/publications/us-utility-scale-solar-2025-data",
+   "# File holds 1133 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "frb_utility_output_monthly": [
+   "# Retrieved: 20261023T053453Z (UTC) by warehouse/connectors/frb_utility_output.py",
+   "# Source: frb:g17 Board of Governors of the Federal Reserve System, G.17 Industrial Production and Capacity Utilization, https://www.federalreserve.gov/releases/g17/",
+   "# File holds 15365 rows, one snapshot; the previous file held 15365 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_heat_rates_annual": [
+   "# Retrieved: 20261023T140959Z (UTC) by warehouse/connectors/eia_epa_tables.py; the workbooks retrieved 2026-10-23T14:07:24Z, last modified 2026-10-19T22:54:36Z",
+   "# Source: eia:electric_power_annual U.S. Energy Information Administration, Electric Power Annual, https://www.eia.gov/electricity/annual/",
+   "# File holds 44 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "ree_spain_balance_monthly": [
+   "# Retrieved: 20261024T040931Z (UTC) by warehouse/connectors/ree_balance.py; the answers retrieved 2020 2026-10-24T03:18:54Z; 2021 2026-10-24T03:19:23Z; 2022 2026-10-24T03:19:46Z; 2023 2026-10-24T03:20:09Z; 2024 2026-10-24T03:20:34Z; 2025 2026-10-24T03:18:21Z; 2026 2026-10-24T03:21:03Z; REE's latest update in the answers 2026-10-23T07:50:22.000+02:00",
+   "# Source: ree:redata_balance_electrico Red Electrica (REE), REData API, balance-electrico, https://www.ree.es/en/datos/balance",
+   "# File holds 1890 rows, 2020-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 1890 rows: 0 new, 1890 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "ons_brazil_balance_hourly": [
+   "# Retrieved: 20261024T032831Z (UTC) by warehouse/connectors/ons_balance.py; the files retrieved 2020 2026-10-24T03:25:26Z; 2021 2026-10-24T03:25:27Z; 2022 2026-10-24T03:25:27Z; 2023 2026-10-24T03:25:28Z; 2024 2026-10-24T03:25:28Z; 2025 2026-10-24T03:25:29Z; 2026 2026-10-24T03:25:29Z",
+   "# Source: ons:balanco_energia_subsistema ONS, open data, Balanco de Energia nos Subsistemas (hourly), https://dados.ons.org.br/dataset/balanco-energia-subsistema",
+   "# File holds 1790640 rows, 2020-01-01T03:00:00Z to 2026-10-23T02:00:00Z. This run wrote 1790640 rows: 1790640 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_state_generation_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows",
+   "# Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:electricity/electric-power-operational-data Electric Power Operational Data: net generation by state, sector and energy source (Form EIA-923, Electric Power Monthly), https://www.eia.gov/electricity/data/browser/",
+   "# File holds 201776 rows, 2001-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 201776 rows: 201776 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_world_energy_co2_annual": [
+   "# Retrieved: 20261023T110232Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z",
+   "# Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world",
+   "# File holds 246988 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q401",
+   "question": "How full is Lake Powell going into this winter, against a year ago and against its fullest?",
+   "status": "answered",
+   "sentence": "Lake Powell is not held; the reservoirs above it are. On 22 October 2026 Flaming Gorge held 2.44 million acre-feet, -18% on a year before and 62% of the most it has held; Blue Mesa 140 thousand acre-feet, -65% on a year before.",
+   "figures": {
+    "af_913_newest": 139818.46,
+    "af_913_year_before": 396160.01,
+    "af_913_max": 831720.813,
+    "change_913": -64.7065689442001,
+    "of_max_913": 16.81074440059732,
+    "af_914_newest": 109246.04,
+    "af_914_year_before": 112357.8,
+    "af_914_max": 120132.031,
+    "change_914": -2.7695095489587818,
+    "of_max_914": 90.9383110321343,
+    "af_915_newest": 15767.97,
+    "af_915_year_before": 16492.25,
+    "af_915_max": 20097.0,
+    "change_915": -4.391638496869743,
+    "of_max_915": 78.45932228690849,
+    "af_917_newest": 2441796.7,
+    "af_917_year_before": 2994774.87,
+    "af_917_max": 3913631.0,
+    "change_917": -18.464765934141813,
+    "of_max_917": 62.39210339452034,
+    "bm_1969": 738717.5,
+    "bm_1970": 785250.0,
+    "bm_1971": 513885.25,
+    "bm_1972": 533725.3,
+    "bm_1973": 717077.375,
+    "bm_1974": 556174.25,
+    "bm_1975": 670392.94,
+    "bm_1976": 590242.4,
+    "bm_1977": 216814.2,
+    "bm_1978": 698518.0,
+    "bm_1979": 669481.06,
+    "bm_1980": 707420.22,
+    "bm_1981": 361888.09,
+    "bm_1982": 732274.09,
+    "bm_1983": 705557.07,
+    "bm_1984": 781702.12,
+    "bm_1985": 708522.22,
+    "bm_1986": 708776.64,
+    "bm_1987": 663236.82,
+    "bm_1988": 438973.46,
+    "bm_1989": 563350.61,
+    "bm_1990": 622636.16,
+    "bm_1991": 656257.06,
+    "bm_1992": 579168.52,
+    "bm_1993": 704457.16,
+    "bm_1994": 606228.68,
+    "bm_1995": 748886.26,
+    "bm_1996": 672980.93,
+    "bm_1997": 730639.44,
+    "bm_1998": 607179.33,
+    "bm_1999": 683039.28,
+    "bm_2000": 528531.81,
+    "bm_2001": 565268.6,
+    "bm_2002": 262813.07,
+    "bm_2003": 371429.83,
+    "bm_2004": 478611.62,
+    "bm_2005": 578082.33,
+    "bm_2006": 659209.29,
+    "bm_2007": 663648.4,
+    "bm_2008": 609796.9,
+    "bm_2009": 612976.13,
+    "bm_2010": 557996.53,
+    "bm_2011": 656338.99,
+    "bm_2012": 326046.85,
+    "bm_2013": 349921.12,
+    "bm_2014": 590086.2,
+    "bm_2015": 682038.75,
+    "bm_2016": 622876.49,
+    "bm_2017": 685292.9,
+    "bm_2018": 253475.06,
+    "bm_2019": 697116.27,
+    "bm_2020": 397250.55,
+    "bm_2021": 214907.21,
+    "bm_2022": 271226.13,
+    "bm_2023": 607885.85,
+    "bm_2024": 527565.56,
+    "bm_2025": 396160.01,
+    "bm_2026": 139818.46,
+    "bm_years": 58,
+    "bm_least": 139818.46,
+    "bm_least_label": "Blue Mesa Reservoir, 2026-10-22",
+    "bm_release_mean_2026": 886.1582099115068,
+    "bm_release_days_2026": 365,
+    "bm_release_mean_2025": 1099.502021580822,
+    "bm_release_days_2025": 365,
+    "bm_first_year": 1969,
+    "bm_least_year": 2026,
+    "bm_years_more_than_newest": 57
+   },
+   "spec": [
+    [
+     "val",
+     "af_913_newest",
+     "n913"
+    ],
+    [
+     "val",
+     "af_913_year_before",
+     "y913"
+    ],
+    [
+     "val",
+     "af_913_max",
+     "m913"
+    ],
+    [
+     "pct",
+     "change_913",
+     "af_913_newest",
+     "af_913_year_before"
+    ],
+    [
+     "share",
+     "of_max_913",
+     "af_913_newest",
+     "af_913_max"
+    ],
+    [
+     "val",
+     "af_914_newest",
+     "n914"
+    ],
+    [
+     "val",
+     "af_914_year_before",
+     "y914"
+    ],
+    [
+     "val",
+     "af_914_max",
+     "m914"
+    ],
+    [
+     "pct",
+     "change_914",
+     "af_914_newest",
+     "af_914_year_before"
+    ],
+    [
+     "share",
+     "of_max_914",
+     "af_914_newest",
+     "af_914_max"
+    ],
+    [
+     "val",
+     "af_915_newest",
+     "n915"
+    ],
+    [
+     "val",
+     "af_915_year_before",
+     "y915"
+    ],
+    [
+     "val",
+     "af_915_max",
+     "m915"
+    ],
+    [
+     "pct",
+     "change_915",
+     "af_915_newest",
+     "af_915_year_before"
+    ],
+    [
+     "share",
+     "of_max_915",
+     "af_915_newest",
+     "af_915_max"
+    ],
+    [
+     "val",
+     "af_917_newest",
+     "n917"
+    ],
+    [
+     "val",
+     "af_917_year_before",
+     "y917"
+    ],
+    [
+     "val",
+     "af_917_max",
+     "m917"
+    ],
+    [
+     "pct",
+     "change_917",
+     "af_917_newest",
+     "af_917_year_before"
+    ],
+    [
+     "share",
+     "of_max_917",
+     "af_917_newest",
+     "af_917_max"
+    ],
+    [
+     "val",
+     "bm_1969",
+     "bm1969"
+    ],
+    [
+     "val",
+     "bm_1970",
+     "bm1970"
+    ],
+    [
+     "val",
+     "bm_1971",
+     "bm1971"
+    ],
+    [
+     "val",
+     "bm_1972",
+     "bm1972"
+    ],
+    [
+     "val",
+     "bm_1973",
+     "bm1973"
+    ],
+    [
+     "val",
+     "bm_1974",
+     "bm1974"
+    ],
+    [
+     "val",
+     "bm_1975",
+     "bm1975"
+    ],
+    [
+     "val",
+     "bm_1976",
+     "bm1976"
+    ],
+    [
+     "val",
+     "bm_1977",
+     "bm1977"
+    ],
+    [
+     "val",
+     "bm_1978",
+     "bm1978"
+    ],
+    [
+     "val",
+     "bm_1979",
+     "bm1979"
+    ],
+    [
+     "val",
+     "bm_1980",
+     "bm1980"
+    ],
+    [
+     "val",
+     "bm_1981",
+     "bm1981"
+    ],
+    [
+     "val",
+     "bm_1982",
+     "bm1982"
+    ],
+    [
+     "val",
+     "bm_1983",
+     "bm1983"
+    ],
+    [
+     "val",
+     "bm_1984",
+     "bm1984"
+    ],
+    [
+     "val",
+     "bm_1985",
+     "bm1985"
+    ],
+    [
+     "val",
+     "bm_1986",
+     "bm1986"
+    ],
+    [
+     "val",
+     "bm_1987",
+     "bm1987"
+    ],
+    [
+     "val",
+     "bm_1988",
+     "bm1988"
+    ],
+    [
+     "val",
+     "bm_1989",
+     "bm1989"
+    ],
+    [
+     "val",
+     "bm_1990",
+     "bm1990"
+    ],
+    [
+     "val",
+     "bm_1991",
+     "bm1991"
+    ],
+    [
+     "val",
+     "bm_1992",
+     "bm1992"
+    ],
+    [
+     "val",
+     "bm_1993",
+     "bm1993"
+    ],
+    [
+     "val",
+     "bm_1994",
+     "bm1994"
+    ],
+    [
+     "val",
+     "bm_1995",
+     "bm1995"
+    ],
+    [
+     "val",
+     "bm_1996",
+     "bm1996"
+    ],
+    [
+     "val",
+     "bm_1997",
+     "bm1997"
+    ],
+    [
+     "val",
+     "bm_1998",
+     "bm1998"
+    ],
+    [
+     "val",
+     "bm_1999",
+     "bm1999"
+    ],
+    [
+     "val",
+     "bm_2000",
+     "bm2000"
+    ],
+    [
+     "val",
+     "bm_2001",
+     "bm2001"
+    ],
+    [
+     "val",
+     "bm_2002",
+     "bm2002"
+    ],
+    [
+     "val",
+     "bm_2003",
+     "bm2003"
+    ],
+    [
+     "val",
+     "bm_2004",
+     "bm2004"
+    ],
+    [
+     "val",
+     "bm_2005",
+     "bm2005"
+    ],
+    [
+     "val",
+     "bm_2006",
+     "bm2006"
+    ],
+    [
+     "val",
+     "bm_2007",
+     "bm2007"
+    ],
+    [
+     "val",
+     "bm_2008",
+     "bm2008"
+    ],
+    [
+     "val",
+     "bm_2009",
+     "bm2009"
+    ],
+    [
+     "val",
+     "bm_2010",
+     "bm2010"
+    ],
+    [
+     "val",
+     "bm_2011",
+     "bm2011"
+    ],
+    [
+     "val",
+     "bm_2012",
+     "bm2012"
+    ],
+    [
+     "val",
+     "bm_2013",
+     "bm2013"
+    ],
+    [
+     "val",
+     "bm_2014",
+     "bm2014"
+    ],
+    [
+     "val",
+     "bm_2015",
+     "bm2015"
+    ],
+    [
+     "val",
+     "bm_2016",
+     "bm2016"
+    ],
+    [
+     "val",
+     "bm_2017",
+     "bm2017"
+    ],
+    [
+     "val",
+     "bm_2018",
+     "bm2018"
+    ],
+    [
+     "val",
+     "bm_2019",
+     "bm2019"
+    ],
+    [
+     "val",
+     "bm_2020",
+     "bm2020"
+    ],
+    [
+     "val",
+     "bm_2021",
+     "bm2021"
+    ],
+    [
+     "val",
+     "bm_2022",
+     "bm2022"
+    ],
+    [
+     "val",
+     "bm_2023",
+     "bm2023"
+    ],
+    [
+     "val",
+     "bm_2024",
+     "bm2024"
+    ],
+    [
+     "val",
+     "bm_2025",
+     "bm2025"
+    ],
+    [
+     "val",
+     "bm_2026",
+     "bm2026"
+    ],
+    [
+     "count",
+     "bm_years",
+     "bmall"
+    ],
+    [
+     "min",
+     "bm_least",
+     "bmall"
+    ],
+    [
+     "argmin",
+     "bm_least_label",
+     "bmall"
+    ],
+    [
+     "mean",
+     "bm_release_mean_2026",
+     "rel2026"
+    ],
+    [
+     "count",
+     "bm_release_days_2026",
+     "rel2026"
+    ],
+    [
+     "mean",
+     "bm_release_mean_2025",
+     "rel2025"
+    ],
+    [
+     "count",
+     "bm_release_days_2025",
+     "rel2025"
+    ]
+   ],
+   "tables": [
+    "usbr_crsp_reservoirs_daily"
+   ],
+   "careful": "Bureau of Reclamation, the Upper Colorado region's hydrodata: storage (acre-feet) in the four Colorado River Storage Project reservoirs above Lake Powell, the newest day held (2026-10-22) against the same day a year before and against the most of every day held. Refused in part: Lake Powell itself (and Lake Mead) is not in the table, so its level is not answered. Reclamation calls its data provisional. Extended after round Y23: Blue Mesa's storage on 22 October of every year held, and its total release (cubic feet a second), the mean a day over the year to 22 October 2026 and the year before.",
+   "note": ""
+  },
+  {
+   "id": "q402",
+   "question": "How does Alaska make its electricity in the darkest month of the year, against midsummer?",
+   "status": "answered",
+   "sentence": "Mostly on natural gas and water, not oil: in December 2021, the newest year held, gas made 40% of the electricity the gateway counts, hydro 30%, oil 15%, coal 11% and wind 3%. December used 29% more than June, when gas made 35% and hydro 37%.",
+   "figures": {
+    "mwh_total_06": 432641.122,
+    "mwh_natural_gas_06": 149537.419,
+    "share_natural_gas_06": 34.56384781657441,
+    "mwh_hydro_06": 159996.767,
+    "share_hydro_06": 36.98140534130734,
+    "mwh_oil_06": 56630.783,
+    "share_oil_06": 13.089551621493808,
+    "mwh_coal_06": 53126.123,
+    "share_coal_06": 12.279489927913048,
+    "mwh_wind_06": 10889.381,
+    "share_wind_06": 2.51695468744647,
+    "mwh_total_12": 557744.742,
+    "mwh_natural_gas_12": 224084.185,
+    "share_natural_gas_12": 40.17683505118548,
+    "mwh_hydro_12": 169725.452,
+    "share_hydro_12": 30.430668228513753,
+    "mwh_oil_12": 84235.30099999999,
+    "share_oil_12": 15.102840897781157,
+    "mwh_coal_12": 61916.165,
+    "share_coal_12": 11.10116516347186,
+    "mwh_wind_12": 14880.101999999999,
+    "share_wind_12": 2.667905383857478,
+    "december_over_june": 28.91625729465448
+   },
+   "spec": [
+    [
+     "sum",
+     "mwh_total_06",
+     "all06"
+    ],
+    [
+     "sum",
+     "mwh_natural_gas_06",
+     "natural_gas06"
+    ],
+    [
+     "share",
+     "share_natural_gas_06",
+     "mwh_natural_gas_06",
+     "mwh_total_06"
+    ],
+    [
+     "sum",
+     "mwh_hydro_06",
+     "hydro06"
+    ],
+    [
+     "share",
+     "share_hydro_06",
+     "mwh_hydro_06",
+     "mwh_total_06"
+    ],
+    [
+     "sum",
+     "mwh_oil_06",
+     "oil06"
+    ],
+    [
+     "share",
+     "share_oil_06",
+     "mwh_oil_06",
+     "mwh_total_06"
+    ],
+    [
+     "sum",
+     "mwh_coal_06",
+     "coal06"
+    ],
+    [
+     "share",
+     "share_coal_06",
+     "mwh_coal_06",
+     "mwh_total_06"
+    ],
+    [
+     "sum",
+     "mwh_wind_06",
+     "wind06"
+    ],
+    [
+     "share",
+     "share_wind_06",
+     "mwh_wind_06",
+     "mwh_total_06"
+    ],
+    [
+     "sum",
+     "mwh_total_12",
+     "all12"
+    ],
+    [
+     "sum",
+     "mwh_natural_gas_12",
+     "natural_gas12"
+    ],
+    [
+     "share",
+     "share_natural_gas_12",
+     "mwh_natural_gas_12",
+     "mwh_total_12"
+    ],
+    [
+     "sum",
+     "mwh_hydro_12",
+     "hydro12"
+    ],
+    [
+     "share",
+     "share_hydro_12",
+     "mwh_hydro_12",
+     "mwh_total_12"
+    ],
+    [
+     "sum",
+     "mwh_oil_12",
+     "oil12"
+    ],
+    [
+     "share",
+     "share_oil_12",
+     "mwh_oil_12",
+     "mwh_total_12"
+    ],
+    [
+     "sum",
+     "mwh_coal_12",
+     "coal12"
+    ],
+    [
+     "share",
+     "share_coal_12",
+     "mwh_coal_12",
+     "mwh_total_12"
+    ],
+    [
+     "sum",
+     "mwh_wind_12",
+     "wind12"
+    ],
+    [
+     "share",
+     "share_wind_12",
+     "mwh_wind_12",
+     "mwh_total_12"
+    ],
+    [
+     "pct",
+     "december_over_june",
+     "mwh_total_12",
+     "mwh_total_06"
+    ]
+   ],
+   "tables": [
+    "aedg_alaska_generation_monthly"
+   ],
+   "careful": "Alaska Energy Data Gateway (University of Alaska Fairbanks), generation a month by service area and fuel, December against June 2021 (the newest year held); oil is distillate, waste oil and jet fuel together. Not all of Alaska: the gateway's total is below EIA's (5.12 against 6.6 TWh in 2021), so the shares are of what it holds.",
+   "note": ""
+  },
+  {
+   "id": "q403",
+   "question": "How much of Iceland's electricity goes to aluminium smelters and other heavy industry, against its homes?",
+   "status": "answered",
+   "sentence": "Who uses it is not held. What is: Iceland's public power plants made 19.5 TWh in 2019, 8 times the 2.4 TWh of 1976, and 2.2 times 2005's.",
+   "figures": {
+    "gen_first": 2421400.0,
+    "gen_newest": 19488835.0,
+    "gen_times": 8.048581399190551,
+    "gen_1990": 4447200.0,
+    "gen_2005": 8679600.0
+   },
+   "spec": [
+    [
+     "val",
+     "gen_first",
+     "g1976"
+    ],
+    [
+     "val",
+     "gen_newest",
+     "g2019"
+    ],
+    [
+     "ratio",
+     "gen_times",
+     "gen_newest",
+     "gen_first"
+    ],
+    [
+     "val",
+     "gen_1990",
+     "g1990"
+    ],
+    [
+     "val",
+     "gen_2005",
+     "g2005"
+    ]
+   ],
+   "tables": [
+    "hagstofa_iceland_power_annual"
+   ],
+   "careful": "Statistics Iceland, table IDN02101, generation in public power plants, 1976 to 2019 (the newest year held). Refused in part: the table gives generation only, not who uses it, so the smelters' share and the homes' are not answered.",
+   "note": ""
+  },
+  {
+   "id": "q404",
+   "question": "Are the rivers running higher or lower than usual this December?",
+   "status": "answered",
+   "sentence": "December is not held; October is: from 1 to 22 October 2026, 1 of the 2 rivers held ran at their lowest for those days since 2015 (MISSOURI RIVER AT BISMARCK, ND). SACRAMENTO R A KESWICK CA: 2 of 12 from the lowest. The flow below a dam is the dam's release.",
+   "figures": {
+    "cfs_06342500_2015": 13209.09090909091,
+    "cfs_06342500_2016": 13786.363636363636,
+    "cfs_06342500_2017": 17827.272727272728,
+    "cfs_06342500_2018": 30290.909090909092,
+    "cfs_06342500_2019": 47195.454545454544,
+    "cfs_06342500_2020": 14181.818181818182,
+    "cfs_06342500_2021": 13772.727272727272,
+    "cfs_06342500_2022": 14045.454545454546,
+    "cfs_06342500_2023": 17804.545454545456,
+    "cfs_06342500_2024": 13545.454545454546,
+    "cfs_06342500_2025": 14390.90909090909,
+    "cfs_06342500_2026": 12900.0,
+    "cfs_11370500_2015": 6742.727272727273,
+    "cfs_11370500_2016": 7117.272727272727,
+    "cfs_11370500_2017": 8054.545454545455,
+    "cfs_11370500_2018": 7486.818181818182,
+    "cfs_11370500_2019": 7252.727272727273,
+    "cfs_11370500_2020": 6276.818181818182,
+    "cfs_11370500_2021": 6775.909090909091,
+    "cfs_11370500_2022": 3891.818181818182,
+    "cfs_11370500_2023": 6405.909090909091,
+    "cfs_11370500_2024": 6658.181818181818,
+    "cfs_11370500_2025": 7249.545454545455,
+    "cfs_11370500_2026": 6047.272727272727,
+    "rank_low_06342500": 1,
+    "years_06342500": 12,
+    "rank_low_11370500": 2,
+    "years_11370500": 12
+   },
+   "spec": [
+    [
+     "mean",
+     "cfs_06342500_2015",
+     "q06342500_2015"
+    ],
+    [
+     "mean",
+     "cfs_06342500_2016",
+     "q06342500_2016"
+    ],
+    [
+     "mean",
+     "cfs_06342500_2017",
+     "q06342500_2017"
+    ],
+    [
+     "mean",
+     "cfs_06342500_2018",
+     "q06342500_2018"
+    ],
+    [
+     "mean",
+     "cfs_06342500_2019",
+     "q06342500_2019"
+    ],
+    [
+     "mean",
+     "cfs_06342500_2020",
+     "q06342500_2020"
+    ],
+    [
+     "mean",
+     "cfs_06342500_2021",
+     "q06342500_2021"
+    ],
+    [
+     "mean",
+     "cfs_06342500_2022",
+     "q06342500_2022"
+    ],
+    [
+     "mean",
+     "cfs_06342500_2023",
+     "q06342500_2023"
+    ],
+    [
+     "mean",
+     "cfs_06342500_2024",
+     "q06342500_2024"
+    ],
+    [
+     "mean",
+     "cfs_06342500_2025",
+     "q06342500_2025"
+    ],
+    [
+     "mean",
+     "cfs_06342500_2026",
+     "q06342500_2026"
+    ],
+    [
+     "mean",
+     "cfs_11370500_2015",
+     "q11370500_2015"
+    ],
+    [
+     "mean",
+     "cfs_11370500_2016",
+     "q11370500_2016"
+    ],
+    [
+     "mean",
+     "cfs_11370500_2017",
+     "q11370500_2017"
+    ],
+    [
+     "mean",
+     "cfs_11370500_2018",
+     "q11370500_2018"
+    ],
+    [
+     "mean",
+     "cfs_11370500_2019",
+     "q11370500_2019"
+    ],
+    [
+     "mean",
+     "cfs_11370500_2020",
+     "q11370500_2020"
+    ],
+    [
+     "mean",
+     "cfs_11370500_2021",
+     "q11370500_2021"
+    ],
+    [
+     "mean",
+     "cfs_11370500_2022",
+     "q11370500_2022"
+    ],
+    [
+     "mean",
+     "cfs_11370500_2023",
+     "q11370500_2023"
+    ],
+    [
+     "mean",
+     "cfs_11370500_2024",
+     "q11370500_2024"
+    ],
+    [
+     "mean",
+     "cfs_11370500_2025",
+     "q11370500_2025"
+    ],
+    [
+     "mean",
+     "cfs_11370500_2026",
+     "q11370500_2026"
+    ]
+   ],
+   "tables": [
+    "usgs_streamflow_daily"
+   ],
+   "careful": "USGS daily mean discharge (cubic feet a second) at the gauges below large hydropower plants that hold every day of 1 to 22 October in 2026, the mean of those 22 days in each year held (2015 on) with all 22. Refused in part: December is not held (the newest day is 22 October 2026), so this December is not answered; these rivers are below dams, and their flow is the dams' release.",
+   "note": ""
+  },
+  {
+   "id": "q405",
+   "question": "What does a ton of coal cost at the mine, against what the power plant pays for it delivered?",
+   "status": "answered",
+   "sentence": "Not what one would guess: in 2024 the average ton sold at a US mine fetched $52.47, and the average ton delivered to a power plant cost $46.45, 11% less. The two are averages of different coal: the mines' takes in coal sold for steel, and coke plants paid $189.68 a ton delivered. In 2015, mine $31.83, plant $42.60.",
+   "figures": {
+    "mine_2015": 31.83,
+    "mine_2024": 52.47,
+    "power_2015": 42.6,
+    "power_2024": 46.45,
+    "power_2025": 45.85,
+    "delivered_9_2024": 189.68,
+    "delivered_10_2024": 78.04,
+    "delivered_8_2024": 99.2,
+    "power_vs_mine_2024": -11.4732227939775
+   },
+   "spec": [
+    [
+     "val",
+     "mine_2015",
+     "mine2015"
+    ],
+    [
+     "val",
+     "mine_2024",
+     "mine2024"
+    ],
+    [
+     "val",
+     "power_2015",
+     "pw2015"
+    ],
+    [
+     "val",
+     "power_2024",
+     "pw2024"
+    ],
+    [
+     "val",
+     "power_2025",
+     "pw2025"
+    ],
+    [
+     "val",
+     "delivered_9_2024",
+     "s9"
+    ],
+    [
+     "val",
+     "delivered_10_2024",
+     "s10"
+    ],
+    [
+     "val",
+     "delivered_8_2024",
+     "s8"
+    ],
+    [
+     "pct",
+     "power_vs_mine_2024",
+     "power_2024",
+     "mine_2024"
+    ]
+   ],
+   "tables": [
+    "eia_coal_prices_annual",
+    "eia_coal_delivered_price_annual"
+   ],
+   "careful": "EIA: the average sales price of coal at US mines, all market types (dollars a short ton), against the average delivered price to the electric power sector, 2015 and 2024 (2024 the newest year both hold; delivered 2025 too). The two are averages over different coal: the mines' average takes in coking coal sold to steel, dear, and the plants buy much cheap western coal. Refused in part: the cost of carrying a given ton from its mine to its plant is not held, so the markup is not answered.",
+   "note": ""
+  },
+  {
+   "id": "q406",
+   "question": "How much more liquefied natural gas could America ship abroad once the export plants now being built are finished?",
+   "status": "answered",
+   "sentence": "About twice as much: the 20 trains in operation can make 11.4 billion cubic feet a day; 4 more are starting up (4.6) and 15 are being built (15.0, 131% of what runs now). Approved and not yet building: 5.5.",
+   "figures": {
+    "bcfd_operating": 11.42,
+    "n_operating": 20,
+    "bcfd_commissioning": 4.640000000000001,
+    "n_commissioning": 4,
+    "bcfd_under_construction": 14.96,
+    "n_under_construction": 15,
+    "bcfd_planned": 5.52,
+    "n_planned": 9,
+    "construction_over_operating": 130.9982486865149
+   },
+   "spec": [
+    [
+     "sum",
+     "bcfd_operating",
+     "operating"
+    ],
+    [
+     "count",
+     "n_operating",
+     "operating"
+    ],
+    [
+     "sum",
+     "bcfd_commissioning",
+     "commissioning"
+    ],
+    [
+     "count",
+     "n_commissioning",
+     "commissioning"
+    ],
+    [
+     "sum",
+     "bcfd_under_construction",
+     "under_construction"
+    ],
+    [
+     "count",
+     "n_under_construction",
+     "under_construction"
+    ],
+    [
+     "sum",
+     "bcfd_planned",
+     "planned"
+    ],
+    [
+     "count",
+     "n_planned",
+     "planned"
+    ],
+    [
+     "share",
+     "construction_over_operating",
+     "bcfd_under_construction",
+     "bcfd_operating"
+    ]
+   ],
+   "tables": [
+    "eia_lng_liquefaction_projects"
+   ],
+   "careful": "EIA, U.S. Liquefaction Capacity (2026 third quarter): baseload capacity (billion cubic feet a day) of the export trains in operation, commissioning and under construction, and of the large approved projects not yet building, each train once. Capacity is what the plants can make, not what they ship.",
+   "note": ""
+  },
+  {
+   "id": "q407",
+   "question": "How much oil still moves by train, against the years of the oil-train boom?",
+   "status": "answered",
+   "sentence": "About a quarter as much: in 2025 78 million barrels of crude went by train from one part of the country to another, against 289 million in 2014, the most of any year held (-73%). In 2010, before the boom, 6 million.",
+   "figures": {
+    "kbbl_2010": 5653.0,
+    "kbbl_2011": 19715.0,
+    "kbbl_2012": 103620.0,
+    "kbbl_2013": 214518.0,
+    "kbbl_2014": 289117.0,
+    "kbbl_2015": 258058.0,
+    "kbbl_2016": 137726.0,
+    "kbbl_2017": 85039.0,
+    "kbbl_2018": 99852.0,
+    "kbbl_2019": 125018.0,
+    "kbbl_2020": 93063.0,
+    "kbbl_2021": 64842.0,
+    "kbbl_2022": 52068.0,
+    "kbbl_2023": 65158.0,
+    "kbbl_2024": 86534.0,
+    "kbbl_2025": 77835.0,
+    "kbbl_2026": 52280.0,
+    "kbbl_max": 289117.0,
+    "max_year": "2014",
+    "change_2014_2025": -73.07837311538236
+   },
+   "spec": [
+    [
+     "sum",
+     "kbbl_2010",
+     "y2010"
+    ],
+    [
+     "sum",
+     "kbbl_2011",
+     "y2011"
+    ],
+    [
+     "sum",
+     "kbbl_2012",
+     "y2012"
+    ],
+    [
+     "sum",
+     "kbbl_2013",
+     "y2013"
+    ],
+    [
+     "sum",
+     "kbbl_2014",
+     "y2014"
+    ],
+    [
+     "sum",
+     "kbbl_2015",
+     "y2015"
+    ],
+    [
+     "sum",
+     "kbbl_2016",
+     "y2016"
+    ],
+    [
+     "sum",
+     "kbbl_2017",
+     "y2017"
+    ],
+    [
+     "sum",
+     "kbbl_2018",
+     "y2018"
+    ],
+    [
+     "sum",
+     "kbbl_2019",
+     "y2019"
+    ],
+    [
+     "sum",
+     "kbbl_2020",
+     "y2020"
+    ],
+    [
+     "sum",
+     "kbbl_2021",
+     "y2021"
+    ],
+    [
+     "sum",
+     "kbbl_2022",
+     "y2022"
+    ],
+    [
+     "sum",
+     "kbbl_2023",
+     "y2023"
+    ],
+    [
+     "sum",
+     "kbbl_2024",
+     "y2024"
+    ],
+    [
+     "sum",
+     "kbbl_2025",
+     "y2025"
+    ],
+    [
+     "sum",
+     "kbbl_2026",
+     "y2026"
+    ]
+   ],
+   "tables": [
+    "eia_padd_rail_barge_movements_monthly"
+   ],
+   "careful": "EIA, crude oil received by rail from another PADD (the five petroleum areas), every pair, thousand barrels, 2010 to 2026 (2026 to 2026-07). Oil moved by rail within one PADD, and from Canada, is not in it.",
+   "note": ""
+  },
+  {
+   "id": "q408",
+   "question": "What does the owner of an oil well get for a barrel this year, against the years before?",
+   "status": "answered",
+   "sentence": "More than last year: from January to September 2026 a barrel fetched $84.68 on average at the lease in Texas, +28% on the same months of 2025 ($66.19), and $79.91 in North Dakota (+31%). In 2024's same months, Texas $77.32.",
+   "figures": {
+    "usd_TX_2024_jan_sep": 77.32444444444444,
+    "usd_TX_2025_jan_sep": 66.1888888888889,
+    "usd_TX_2026_jan_sep": 84.68444444444444,
+    "change_TX": 27.943595769682705,
+    "usd_ND_2024_jan_sep": 71.73222222222222,
+    "usd_ND_2025_jan_sep": 60.977777777777774,
+    "usd_ND_2026_jan_sep": 79.90777777777777,
+    "change_ND": 31.04409620991253
+   },
+   "spec": [
+    [
+     "mean",
+     "usd_TX_2024_jan_sep",
+     "TX2024"
+    ],
+    [
+     "mean",
+     "usd_TX_2025_jan_sep",
+     "TX2025"
+    ],
+    [
+     "mean",
+     "usd_TX_2026_jan_sep",
+     "TX2026"
+    ],
+    [
+     "pct",
+     "change_TX",
+     "usd_TX_2026_jan_sep",
+     "usd_TX_2025_jan_sep"
+    ],
+    [
+     "mean",
+     "usd_ND_2024_jan_sep",
+     "ND2024"
+    ],
+    [
+     "mean",
+     "usd_ND_2025_jan_sep",
+     "ND2025"
+    ],
+    [
+     "mean",
+     "usd_ND_2026_jan_sep",
+     "ND2026"
+    ],
+    [
+     "pct",
+     "change_ND",
+     "usd_ND_2026_jan_sep",
+     "usd_ND_2025_jan_sep"
+    ]
+   ],
+   "tables": [
+    "eia_crude_first_purchase_prices"
+   ],
+   "careful": "EIA, crude oil first purchase price (the price paid at the lease, before the oil is moved), Texas and North Dakota, dollars a barrel, the plain mean of January to September each year (September 2026 the newest month held), not adjusted for inflation. A royalty owner's share of it depends on the lease, which is not held.",
+   "note": ""
+  },
+  {
+   "id": "q409",
+   "question": "How much biodiesel and renewable diesel went into America's fuel in 2025, against ten years ago?",
+   "status": "answered",
+   "sentence": "Twice as much, and mostly a different fuel: in 2025 4.1 billion gallons, against 2.1 billion in 2015. Renewable diesel rose 6 times, to 3.0 billion; biodiesel fell 28%, to 1.1 billion.",
+   "figures": {
+    "gal_biodiesel_2015": 1589937580.0,
+    "gal_renewable_diesel_2015": 513144574.0,
+    "gal_biodiesel_2020": 2034367312.0,
+    "gal_renewable_diesel_2020": 968988239.0,
+    "gal_biodiesel_2025": 1140768546.0,
+    "gal_renewable_diesel_2025": 2974885502.0,
+    "rd_times_2015_2025": 5.797363263164895,
+    "bd_change_2015_2025": -28.250733843274524
+   },
+   "spec": [
+    [
+     "sum",
+     "gal_biodiesel_2015",
+     "biodiesel2015"
+    ],
+    [
+     "sum",
+     "gal_renewable_diesel_2015",
+     "renewable_diesel2015"
+    ],
+    [
+     "sum",
+     "gal_biodiesel_2020",
+     "biodiesel2020"
+    ],
+    [
+     "sum",
+     "gal_renewable_diesel_2020",
+     "renewable_diesel2020"
+    ],
+    [
+     "sum",
+     "gal_biodiesel_2025",
+     "biodiesel2025"
+    ],
+    [
+     "sum",
+     "gal_renewable_diesel_2025",
+     "renewable_diesel2025"
+    ],
+    [
+     "ratio",
+     "rd_times_2015_2025",
+     "gal_renewable_diesel_2025",
+     "gal_renewable_diesel_2015"
+    ],
+    [
+     "pct",
+     "bd_change_2015_2025",
+     "gal_biodiesel_2025",
+     "gal_biodiesel_2015"
+    ]
+   ],
+   "tables": [
+    "epa_rfs_fuel_annual"
+   ],
+   "careful": "EPA, Renewable Fuel Standard, the volume produced or imported under the standard (gallons), every D code and fuel category EPA names biodiesel or renewable diesel, 2015 and 2025. What the standard counts, which is close to what was blended but not the same.",
+   "note": ""
+  },
+  {
+   "id": "q410",
+   "question": "Which single place in America puts out the most greenhouse gas, and how much?",
+   "status": "answered",
+   "sentence": "A power plant: in 2023 the James H Miller Jr plant (AL) put out 16.6 million tons of CO2 equivalent, the most of the 6,470 places reporting; then Labadie (MO, 15.4 million). 8 of the top 10 are power plants.",
+   "figures": {
+    "t_first_2023": 16558380.818,
+    "t_second_2023": 15388715.198,
+    "n_direct_2023": 6470,
+    "t_all_direct_2023": 2382840418.283886,
+    "first_share": 0.694900954799369,
+    "top10": [
+     [
+      "James H Miller Jr",
+      "US-AL",
+      "Power Plants",
+      16558380.818
+     ],
+     [
+      "Labadie",
+      "US-MO",
+      "Power Plants",
+      15388715.198
+     ],
+     [
+      "Gen J M Gavin",
+      "US-OH",
+      "Power Plants",
+      13451174.216
+     ],
+     [
+      "Martin Lake",
+      "US-TX",
+      "Power Plants",
+      12787948.834
+     ],
+     [
+      "EXXONMOBIL Bt Site",
+      "US-TX",
+      "Chemicals,Petroleum Product Suppliers,Refineries",
+      12693546.686
+     ],
+     [
+      "Oak Grove",
+      "US-TX",
+      "Power Plants",
+      12278593.594
+     ],
+     [
+      "PRAIRIE STATE GENERATING STATION",
+      "US-IL",
+      "Other,Power Plants",
+      11456294.642
+     ],
+     [
+      "Monroe",
+      "US-MI",
+      "Power Plants",
+      11413347.438
+     ],
+     [
+      "Harrison Power Station",
+      "US-WV",
+      "Power Plants",
+      11179958.466
+     ],
+     [
+      "Laramie River",
+      "US-WY",
+      "Power Plants",
+      10979531.782
+     ]
+    ]
+   },
+   "spec": [
+    [
+     "val",
+     "t_first_2023",
+     "top1"
+    ],
+    [
+     "val",
+     "t_second_2023",
+     "top2"
+    ],
+    [
+     "count",
+     "n_direct_2023",
+     "all"
+    ],
+    [
+     "sum",
+     "t_all_direct_2023",
+     "all"
+    ],
+    [
+     "share",
+     "first_share",
+     "t_first_2023",
+     "t_all_direct_2023"
+    ]
+   ],
+   "tables": [
+    "epa_ghgrp_facility_emissions"
+   ],
+   "careful": "EPA, Greenhouse Gas Reporting Program, data summary 2023 (the newest year held): every direct point emitter's reported emissions, metric tons of CO2 equivalent. Places under the reporting threshold, and the oil and gas segments counted by basin or by state, are not in this ranking.",
+   "note": ""
+  },
+  {
+   "id": "q411",
+   "question": "How many times did a US nuclear plant report an event to the regulator this year, and how many of them were a reactor shutting down?",
+   "status": "answered",
+   "sentence": "Refused: the table holds 25 reports from one month of 2025 and nine days of October 2026, not a year's; 7 of them were a reactor shutting down.",
+   "figures": {
+    "n_reports": 25,
+    "n_scram": 7
+   },
+   "spec": [
+    [
+     "count",
+     "n_reports",
+     "all"
+    ],
+    [
+     "count",
+     "n_scram",
+     "scram"
+    ]
+   ],
+   "tables": [
+    "nrc_event_notifications"
+   ],
+   "careful": "NRC, Event Notification Reports, power reactors: the reports the table holds (2025-05-07 to 2026-10-17: one month's file of 2025 and nine daily pages of October 2026). Refused: the table is not a year's reports, so this year's count is not answered.",
+   "note": ""
+  },
+  {
+   "id": "q412",
+   "question": "How many of the country's hydropower dams need a new licence in the next ten years?",
+   "status": "answered",
+   "sentence": "The next ten years are not held; what is underway is: on 31 December 2025, 200 hydropower projects were asking FERC for a new licence (160 applications pending, the rest with notice given), 18,930 MW together.",
+   "figures": {
+    "n_in_relicensing": 200,
+    "n_pending": 160,
+    "mw_in_relicensing": 18929.601
+   },
+   "spec": [
+    [
+     "count",
+     "n_in_relicensing",
+     "all"
+    ],
+    [
+     "count",
+     "n_pending",
+     "pending"
+    ],
+    [
+     "sum",
+     "mw_in_relicensing",
+     "mw"
+    ]
+   ],
+   "tables": [
+    "ornl_hydropower_relicensing"
+   ],
+   "careful": "Oak Ridge National Laboratory, U.S. Hydropower Relicensing and License Surrender data 2026: projects in FERC relicensing on 31 December 2025, pending or with a notice of intent filed; capacity the existing licence's where given. Refused in part: when each current licence ends is not held, so the next ten years are not answered.",
+   "note": ""
+  },
+  {
+   "id": "q413",
+   "question": "How many oil and gas platforms are still standing in the Gulf, against the most there have been?",
+   "status": "answered",
+   "sentence": "About a third of the most: 1,312 structures stand in BOEM's Gulf districts now, against 4,047 at the end of 2001, the most of any year held. In 2025, 2 were put in and 76 taken out.",
+   "figures": {
+    "n_installed": 7092,
+    "n_removed": 5780,
+    "n_active": 1312,
+    "installed_2025": 2,
+    "removed_2025": 76,
+    "standing_max": 4047,
+    "standing_max_year": 2001,
+    "standing_2026": 1312
+   },
+   "spec": [
+    [
+     "count",
+     "n_installed",
+     "inst"
+    ],
+    [
+     "count",
+     "n_removed",
+     "rem"
+    ],
+    [
+     "count",
+     "n_active",
+     "active"
+    ],
+    [
+     "count",
+     "installed_2025",
+     "inst2025"
+    ],
+    [
+     "count",
+     "removed_2025",
+     "rem2025"
+    ]
+   ],
+   "tables": [
+    "boem_offshore_platforms"
+   ],
+   "careful": "BOEM, platform structures on the Outer Continental Shelf (every structure held is in its Gulf districts 1 to 5), installed and removed by date; standing at a year's end is every structure installed by then less every one removed. State waters' platforms are not in it.",
+   "note": ""
+  },
+  {
+   "id": "q414",
+   "question": "Do power plants release less toxic chemical than they used to?",
+   "status": "answered",
+   "sentence": "Yes, by about half: America's electric utilities reported 195 million pounds of toxic releases in 2023, against 433 million in 2015 (-55%); 388 plants reported, against 558.",
+   "figures": {
+    "lb_2015": 432611423.641,
+    "lb_2023": 194606601.299,
+    "change_lb": -55.01584316448999,
+    "facilities_2015": 558,
+    "facilities_2023": 388
+   },
+   "spec": [
+    [
+     "sum",
+     "lb_2015",
+     "lb2015"
+    ],
+    [
+     "sum",
+     "lb_2023",
+     "lb2023"
+    ],
+    [
+     "pct",
+     "change_lb",
+     "lb_2023",
+     "lb_2015"
+    ]
+   ],
+   "tables": [
+    "epa_tri_energy_releases_annual"
+   ],
+   "careful": "EPA, Toxics Release Inventory: electric utilities' (TRI sector 2211) total releases on and off site, every form in pounds (dioxins, in grams, left apart), 2015 against 2023 (the first and newest years held). Fewer plants reported in 2023; the inventory counts what is released, not the harm.",
+   "note": ""
+  },
+  {
+   "id": "q415",
+   "question": "What do companies pay for wind and solar power on long contracts, against ten years ago?",
+   "status": "answered",
+   "sentence": "Dearer than five years ago, after a long fall: solar contracts signed in 2024 averaged $53 a MWh (real 2024 dollars, 24 contracts), against $23 in 2021 and $51 in 2015; wind $72 in 2024 (5 contracts), $26 in 2021, $38 in 2015.",
+   "figures": {
+    "pm_wind_1996": 6714.673482,
+    "mw_wind_1996": 132.32999999999998,
+    "usd_wind_1996": 50.7418837905237,
+    "n_wind_1996": 2,
+    "pm_wind_1997": 13018.385325,
+    "mw_wind_1997": 188.25,
+    "usd_wind_1997": 69.15476932270916,
+    "n_wind_1997": 3,
+    "pm_wind_1998": 7433.8119209999995,
+    "mw_wind_1998": 146.73,
+    "usd_wind_1998": 50.663203986914745,
+    "n_wind_1998": 3,
+    "pm_wind_1999": 5641.10991,
+    "mw_wind_1999": 85.30000000000001,
+    "usd_wind_1999": 66.13258980070339,
+    "n_wind_1999": 2,
+    "pm_wind_2000": 21076.697898,
+    "mw_wind_2000": 496.14,
+    "usd_wind_2000": 42.48135183214415,
+    "n_wind_2000": 4,
+    "pm_wind_2001": 39440.513505,
+    "mw_wind_2001": 753.1,
+    "usd_wind_2001": 52.37088501527022,
+    "n_wind_2001": 13,
+    "pm_wind_2002": 36960.332652,
+    "mw_wind_2002": 811.86,
+    "usd_wind_2002": 45.525500273446156,
+    "n_wind_2002": 15,
+    "pm_wind_2003": 27364.043425,
+    "mw_wind_2003": 570.25,
+    "usd_wind_2003": 47.98604721613327,
+    "n_wind_2003": 9,
+    "pm_wind_2004": 28389.627084000003,
+    "mw_wind_2004": 546.76,
+    "usd_wind_2004": 51.92337969858805,
+    "n_wind_2004": 13,
+    "pm_wind_2005": 85315.73064,
+    "mw_wind_2005": 1642.9,
+    "usd_wind_2005": 51.92995960801022,
+    "n_wind_2005": 17,
+    "pm_wind_2006": 158611.37892,
+    "mw_wind_2006": 2435.5,
+    "usd_wind_2006": 65.12477065079038,
+    "n_wind_2006": 31,
+    "pm_wind_2007": 127533.59473,
+    "mw_wind_2007": 1781.3933333333334,
+    "usd_wind_2007": 71.59204671062726,
+    "n_wind_2007": 26,
+    "pm_wind_2008": 326110.05578666663,
+    "mw_wind_2008": 3489.266666666667,
+    "usd_wind_2008": 93.46091512638758,
+    "n_wind_2008": 40,
+    "pm_wind_2009": 390873.861125,
+    "mw_wind_2009": 4048.4,
+    "usd_wind_2009": 96.55020776726607,
+    "n_wind_2009": 49,
+    "pm_wind_2010": 423643.134726,
+    "mw_wind_2010": 4864.84,
+    "usd_wind_2010": 87.08264500497447,
+    "n_wind_2010": 51,
+    "pm_wind_2011": 272432.85982199997,
+    "mw_wind_2011": 4633.87,
+    "usd_wind_2011": 58.79164927414882,
+    "n_wind_2011": 43,
+    "pm_wind_2012": 54107.66277,
+    "mw_wind_2012": 1101.3999999999999,
+    "usd_wind_2012": 49.12626000544762,
+    "n_wind_2012": 14,
+    "pm_wind_2013": 182605.73324,
+    "mw_wind_2013": 5305.5,
+    "usd_wind_2013": 34.41819493732919,
+    "n_wind_2013": 36,
+    "pm_wind_2014": 69521.018545,
+    "mw_wind_2014": 2154.65,
+    "usd_wind_2014": 32.265573779964264,
+    "n_wind_2014": 18,
+    "pm_wind_2015": 135439.291496,
+    "mw_wind_2015": 3562.21,
+    "usd_wind_2015": 38.02114179006852,
+    "n_wind_2015": 28,
+    "pm_wind_2016": 76040.070372,
+    "mw_wind_2016": 2497.68,
+    "usd_wind_2016": 30.444280441049298,
+    "n_wind_2016": 22,
+    "pm_wind_2017": 93087.75809049999,
+    "mw_wind_2017": 3773.705,
+    "usd_wind_2017": 24.66747085172264,
+    "n_wind_2017": 33,
+    "pm_wind_2018": 65238.553282,
+    "mw_wind_2018": 3080.49,
+    "usd_wind_2018": 21.17797924421115,
+    "n_wind_2018": 21,
+    "pm_wind_2019": 111536.354234,
+    "mw_wind_2019": 4078.22,
+    "usd_wind_2019": 27.349273514915822,
+    "n_wind_2019": 28,
+    "pm_wind_2020": 74938.46861858058,
+    "mw_wind_2020": 2502.2299999999996,
+    "usd_wind_2020": 29.948673230910263,
+    "n_wind_2020": 18,
+    "pm_wind_2021": 48410.77101,
+    "mw_wind_2021": 1850.1,
+    "usd_wind_2021": 26.166569920544834,
+    "n_wind_2021": 12,
+    "pm_wind_2022": 107939.2739788,
+    "mw_wind_2022": 3397.458,
+    "usd_wind_2022": 31.770598482394778,
+    "n_wind_2022": 16,
+    "pm_wind_2023": 63862.165016000006,
+    "mw_wind_2023": 1171.29,
+    "usd_wind_2023": 54.5229319946384,
+    "n_wind_2023": 14,
+    "pm_wind_2024": 75541.1791,
+    "mw_wind_2024": 1055.0,
+    "usd_wind_2024": 71.6030133649289,
+    "n_wind_2024": 5,
+    "pm_wind_2025": 7213.321,
+    "mw_wind_2025": 170.0,
+    "usd_wind_2025": 42.4313,
+    "n_wind_2025": 1,
+    "pm_solar_2006": 1964.9259000000002,
+    "mw_solar_2006": 7.0,
+    "usd_solar_2006": 280.7037,
+    "n_solar_2006": 1,
+    "pm_solar_2007": 1265.925,
+    "mw_solar_2007": 5.0,
+    "usd_solar_2007": 253.185,
+    "n_solar_2007": 1,
+    "pm_solar_2008": 127119.556,
+    "mw_solar_2008": 770.0,
+    "usd_solar_2008": 165.09033246753248,
+    "n_solar_2008": 3,
+    "pm_solar_2009": 195409.080268,
+    "mw_solar_2009": 1029.68,
+    "usd_solar_2009": 189.7765133517209,
+    "n_solar_2009": 16,
+    "pm_solar_2010": 272796.496085,
+    "mw_solar_2010": 1753.45,
+    "usd_solar_2010": 155.57700309960362,
+    "n_solar_2010": 31,
+    "pm_solar_2011": 227206.93959999998,
+    "mw_solar_2011": 1811.0,
+    "usd_solar_2011": 125.45938133627828,
+    "n_solar_2011": 21,
+    "pm_solar_2012": 107248.97484,
+    "mw_solar_2012": 1112.8,
+    "usd_solar_2012": 96.37758342918764,
+    "n_solar_2012": 19,
+    "pm_solar_2013": 55343.8281998,
+    "mw_solar_2013": 708.114,
+    "usd_solar_2013": 78.15666432212892,
+    "n_solar_2013": 24,
+    "pm_solar_2014": 138196.611648,
+    "mw_solar_2014": 2232.216,
+    "usd_solar_2014": 61.910053349675835,
+    "n_solar_2014": 43,
+    "pm_solar_2015": 184936.5412272,
+    "mw_solar_2015": 3619.317,
+    "usd_solar_2015": 51.09708302069148,
+    "n_solar_2015": 60,
+    "pm_solar_2016": 63230.422768,
+    "mw_solar_2016": 1501.26,
+    "usd_solar_2016": 42.118235860543805,
+    "n_solar_2016": 25,
+    "pm_solar_2017": 113926.8086214,
+    "mw_solar_2017": 2803.93,
+    "usd_solar_2017": 40.631117260915936,
+    "n_solar_2017": 48,
+    "pm_solar_2018": 139351.7858001658,
+    "mw_solar_2018": 4693.0994815,
+    "usd_solar_2018": 29.692911123977797,
+    "n_solar_2018": 62,
+    "pm_solar_2019": 129054.2549149146,
+    "mw_solar_2019": 5117.7276923,
+    "usd_solar_2019": 25.21710076702328,
+    "n_solar_2019": 53,
+    "pm_solar_2020": 99815.21322,
+    "mw_solar_2020": 3781.76,
+    "usd_solar_2020": 26.39385186262481,
+    "n_solar_2020": 41,
+    "pm_solar_2021": 80082.58605,
+    "mw_solar_2021": 3453.0,
+    "usd_solar_2021": 23.192176672458732,
+    "n_solar_2021": 29,
+    "pm_solar_2022": 67116.60904,
+    "mw_solar_2022": 1857.8,
+    "usd_solar_2022": 36.12692918505759,
+    "n_solar_2022": 23,
+    "pm_solar_2023": 113487.194032,
+    "mw_solar_2023": 2147.41,
+    "usd_solar_2023": 52.848405303132616,
+    "n_solar_2023": 17,
+    "pm_solar_2024": 143512.541891,
+    "mw_solar_2024": 2693.52,
+    "usd_solar_2024": 53.28066689350738,
+    "n_solar_2024": 24,
+    "pm_solar_2025": 16794.891455,
+    "mw_solar_2025": 452.15,
+    "usd_solar_2025": 37.144512783368356,
+    "n_solar_2025": 5
+   },
+   "spec": [
+    [
+     "sum",
+     "pm_wind_1996",
+     "pm_wind_1996"
+    ],
+    [
+     "sum",
+     "mw_wind_1996",
+     "m_wind_1996"
+    ],
+    [
+     "ratio",
+     "usd_wind_1996",
+     "pm_wind_1996",
+     "mw_wind_1996"
+    ],
+    [
+     "count",
+     "n_wind_1996",
+     "p_wind_1996"
+    ],
+    [
+     "sum",
+     "pm_wind_1997",
+     "pm_wind_1997"
+    ],
+    [
+     "sum",
+     "mw_wind_1997",
+     "m_wind_1997"
+    ],
+    [
+     "ratio",
+     "usd_wind_1997",
+     "pm_wind_1997",
+     "mw_wind_1997"
+    ],
+    [
+     "count",
+     "n_wind_1997",
+     "p_wind_1997"
+    ],
+    [
+     "sum",
+     "pm_wind_1998",
+     "pm_wind_1998"
+    ],
+    [
+     "sum",
+     "mw_wind_1998",
+     "m_wind_1998"
+    ],
+    [
+     "ratio",
+     "usd_wind_1998",
+     "pm_wind_1998",
+     "mw_wind_1998"
+    ],
+    [
+     "count",
+     "n_wind_1998",
+     "p_wind_1998"
+    ],
+    [
+     "sum",
+     "pm_wind_1999",
+     "pm_wind_1999"
+    ],
+    [
+     "sum",
+     "mw_wind_1999",
+     "m_wind_1999"
+    ],
+    [
+     "ratio",
+     "usd_wind_1999",
+     "pm_wind_1999",
+     "mw_wind_1999"
+    ],
+    [
+     "count",
+     "n_wind_1999",
+     "p_wind_1999"
+    ],
+    [
+     "sum",
+     "pm_wind_2000",
+     "pm_wind_2000"
+    ],
+    [
+     "sum",
+     "mw_wind_2000",
+     "m_wind_2000"
+    ],
+    [
+     "ratio",
+     "usd_wind_2000",
+     "pm_wind_2000",
+     "mw_wind_2000"
+    ],
+    [
+     "count",
+     "n_wind_2000",
+     "p_wind_2000"
+    ],
+    [
+     "sum",
+     "pm_wind_2001",
+     "pm_wind_2001"
+    ],
+    [
+     "sum",
+     "mw_wind_2001",
+     "m_wind_2001"
+    ],
+    [
+     "ratio",
+     "usd_wind_2001",
+     "pm_wind_2001",
+     "mw_wind_2001"
+    ],
+    [
+     "count",
+     "n_wind_2001",
+     "p_wind_2001"
+    ],
+    [
+     "sum",
+     "pm_wind_2002",
+     "pm_wind_2002"
+    ],
+    [
+     "sum",
+     "mw_wind_2002",
+     "m_wind_2002"
+    ],
+    [
+     "ratio",
+     "usd_wind_2002",
+     "pm_wind_2002",
+     "mw_wind_2002"
+    ],
+    [
+     "count",
+     "n_wind_2002",
+     "p_wind_2002"
+    ],
+    [
+     "sum",
+     "pm_wind_2003",
+     "pm_wind_2003"
+    ],
+    [
+     "sum",
+     "mw_wind_2003",
+     "m_wind_2003"
+    ],
+    [
+     "ratio",
+     "usd_wind_2003",
+     "pm_wind_2003",
+     "mw_wind_2003"
+    ],
+    [
+     "count",
+     "n_wind_2003",
+     "p_wind_2003"
+    ],
+    [
+     "sum",
+     "pm_wind_2004",
+     "pm_wind_2004"
+    ],
+    [
+     "sum",
+     "mw_wind_2004",
+     "m_wind_2004"
+    ],
+    [
+     "ratio",
+     "usd_wind_2004",
+     "pm_wind_2004",
+     "mw_wind_2004"
+    ],
+    [
+     "count",
+     "n_wind_2004",
+     "p_wind_2004"
+    ],
+    [
+     "sum",
+     "pm_wind_2005",
+     "pm_wind_2005"
+    ],
+    [
+     "sum",
+     "mw_wind_2005",
+     "m_wind_2005"
+    ],
+    [
+     "ratio",
+     "usd_wind_2005",
+     "pm_wind_2005",
+     "mw_wind_2005"
+    ],
+    [
+     "count",
+     "n_wind_2005",
+     "p_wind_2005"
+    ],
+    [
+     "sum",
+     "pm_wind_2006",
+     "pm_wind_2006"
+    ],
+    [
+     "sum",
+     "mw_wind_2006",
+     "m_wind_2006"
+    ],
+    [
+     "ratio",
+     "usd_wind_2006",
+     "pm_wind_2006",
+     "mw_wind_2006"
+    ],
+    [
+     "count",
+     "n_wind_2006",
+     "p_wind_2006"
+    ],
+    [
+     "sum",
+     "pm_wind_2007",
+     "pm_wind_2007"
+    ],
+    [
+     "sum",
+     "mw_wind_2007",
+     "m_wind_2007"
+    ],
+    [
+     "ratio",
+     "usd_wind_2007",
+     "pm_wind_2007",
+     "mw_wind_2007"
+    ],
+    [
+     "count",
+     "n_wind_2007",
+     "p_wind_2007"
+    ],
+    [
+     "sum",
+     "pm_wind_2008",
+     "pm_wind_2008"
+    ],
+    [
+     "sum",
+     "mw_wind_2008",
+     "m_wind_2008"
+    ],
+    [
+     "ratio",
+     "usd_wind_2008",
+     "pm_wind_2008",
+     "mw_wind_2008"
+    ],
+    [
+     "count",
+     "n_wind_2008",
+     "p_wind_2008"
+    ],
+    [
+     "sum",
+     "pm_wind_2009",
+     "pm_wind_2009"
+    ],
+    [
+     "sum",
+     "mw_wind_2009",
+     "m_wind_2009"
+    ],
+    [
+     "ratio",
+     "usd_wind_2009",
+     "pm_wind_2009",
+     "mw_wind_2009"
+    ],
+    [
+     "count",
+     "n_wind_2009",
+     "p_wind_2009"
+    ],
+    [
+     "sum",
+     "pm_wind_2010",
+     "pm_wind_2010"
+    ],
+    [
+     "sum",
+     "mw_wind_2010",
+     "m_wind_2010"
+    ],
+    [
+     "ratio",
+     "usd_wind_2010",
+     "pm_wind_2010",
+     "mw_wind_2010"
+    ],
+    [
+     "count",
+     "n_wind_2010",
+     "p_wind_2010"
+    ],
+    [
+     "sum",
+     "pm_wind_2011",
+     "pm_wind_2011"
+    ],
+    [
+     "sum",
+     "mw_wind_2011",
+     "m_wind_2011"
+    ],
+    [
+     "ratio",
+     "usd_wind_2011",
+     "pm_wind_2011",
+     "mw_wind_2011"
+    ],
+    [
+     "count",
+     "n_wind_2011",
+     "p_wind_2011"
+    ],
+    [
+     "sum",
+     "pm_wind_2012",
+     "pm_wind_2012"
+    ],
+    [
+     "sum",
+     "mw_wind_2012",
+     "m_wind_2012"
+    ],
+    [
+     "ratio",
+     "usd_wind_2012",
+     "pm_wind_2012",
+     "mw_wind_2012"
+    ],
+    [
+     "count",
+     "n_wind_2012",
+     "p_wind_2012"
+    ],
+    [
+     "sum",
+     "pm_wind_2013",
+     "pm_wind_2013"
+    ],
+    [
+     "sum",
+     "mw_wind_2013",
+     "m_wind_2013"
+    ],
+    [
+     "ratio",
+     "usd_wind_2013",
+     "pm_wind_2013",
+     "mw_wind_2013"
+    ],
+    [
+     "count",
+     "n_wind_2013",
+     "p_wind_2013"
+    ],
+    [
+     "sum",
+     "pm_wind_2014",
+     "pm_wind_2014"
+    ],
+    [
+     "sum",
+     "mw_wind_2014",
+     "m_wind_2014"
+    ],
+    [
+     "ratio",
+     "usd_wind_2014",
+     "pm_wind_2014",
+     "mw_wind_2014"
+    ],
+    [
+     "count",
+     "n_wind_2014",
+     "p_wind_2014"
+    ],
+    [
+     "sum",
+     "pm_wind_2015",
+     "pm_wind_2015"
+    ],
+    [
+     "sum",
+     "mw_wind_2015",
+     "m_wind_2015"
+    ],
+    [
+     "ratio",
+     "usd_wind_2015",
+     "pm_wind_2015",
+     "mw_wind_2015"
+    ],
+    [
+     "count",
+     "n_wind_2015",
+     "p_wind_2015"
+    ],
+    [
+     "sum",
+     "pm_wind_2016",
+     "pm_wind_2016"
+    ],
+    [
+     "sum",
+     "mw_wind_2016",
+     "m_wind_2016"
+    ],
+    [
+     "ratio",
+     "usd_wind_2016",
+     "pm_wind_2016",
+     "mw_wind_2016"
+    ],
+    [
+     "count",
+     "n_wind_2016",
+     "p_wind_2016"
+    ],
+    [
+     "sum",
+     "pm_wind_2017",
+     "pm_wind_2017"
+    ],
+    [
+     "sum",
+     "mw_wind_2017",
+     "m_wind_2017"
+    ],
+    [
+     "ratio",
+     "usd_wind_2017",
+     "pm_wind_2017",
+     "mw_wind_2017"
+    ],
+    [
+     "count",
+     "n_wind_2017",
+     "p_wind_2017"
+    ],
+    [
+     "sum",
+     "pm_wind_2018",
+     "pm_wind_2018"
+    ],
+    [
+     "sum",
+     "mw_wind_2018",
+     "m_wind_2018"
+    ],
+    [
+     "ratio",
+     "usd_wind_2018",
+     "pm_wind_2018",
+     "mw_wind_2018"
+    ],
+    [
+     "count",
+     "n_wind_2018",
+     "p_wind_2018"
+    ],
+    [
+     "sum",
+     "pm_wind_2019",
+     "pm_wind_2019"
+    ],
+    [
+     "sum",
+     "mw_wind_2019",
+     "m_wind_2019"
+    ],
+    [
+     "ratio",
+     "usd_wind_2019",
+     "pm_wind_2019",
+     "mw_wind_2019"
+    ],
+    [
+     "count",
+     "n_wind_2019",
+     "p_wind_2019"
+    ],
+    [
+     "sum",
+     "pm_wind_2020",
+     "pm_wind_2020"
+    ],
+    [
+     "sum",
+     "mw_wind_2020",
+     "m_wind_2020"
+    ],
+    [
+     "ratio",
+     "usd_wind_2020",
+     "pm_wind_2020",
+     "mw_wind_2020"
+    ],
+    [
+     "count",
+     "n_wind_2020",
+     "p_wind_2020"
+    ],
+    [
+     "sum",
+     "pm_wind_2021",
+     "pm_wind_2021"
+    ],
+    [
+     "sum",
+     "mw_wind_2021",
+     "m_wind_2021"
+    ],
+    [
+     "ratio",
+     "usd_wind_2021",
+     "pm_wind_2021",
+     "mw_wind_2021"
+    ],
+    [
+     "count",
+     "n_wind_2021",
+     "p_wind_2021"
+    ],
+    [
+     "sum",
+     "pm_wind_2022",
+     "pm_wind_2022"
+    ],
+    [
+     "sum",
+     "mw_wind_2022",
+     "m_wind_2022"
+    ],
+    [
+     "ratio",
+     "usd_wind_2022",
+     "pm_wind_2022",
+     "mw_wind_2022"
+    ],
+    [
+     "count",
+     "n_wind_2022",
+     "p_wind_2022"
+    ],
+    [
+     "sum",
+     "pm_wind_2023",
+     "pm_wind_2023"
+    ],
+    [
+     "sum",
+     "mw_wind_2023",
+     "m_wind_2023"
+    ],
+    [
+     "ratio",
+     "usd_wind_2023",
+     "pm_wind_2023",
+     "mw_wind_2023"
+    ],
+    [
+     "count",
+     "n_wind_2023",
+     "p_wind_2023"
+    ],
+    [
+     "sum",
+     "pm_wind_2024",
+     "pm_wind_2024"
+    ],
+    [
+     "sum",
+     "mw_wind_2024",
+     "m_wind_2024"
+    ],
+    [
+     "ratio",
+     "usd_wind_2024",
+     "pm_wind_2024",
+     "mw_wind_2024"
+    ],
+    [
+     "count",
+     "n_wind_2024",
+     "p_wind_2024"
+    ],
+    [
+     "sum",
+     "pm_wind_2025",
+     "pm_wind_2025"
+    ],
+    [
+     "sum",
+     "mw_wind_2025",
+     "m_wind_2025"
+    ],
+    [
+     "ratio",
+     "usd_wind_2025",
+     "pm_wind_2025",
+     "mw_wind_2025"
+    ],
+    [
+     "count",
+     "n_wind_2025",
+     "p_wind_2025"
+    ],
+    [
+     "sum",
+     "pm_solar_2006",
+     "pm_solar_2006"
+    ],
+    [
+     "sum",
+     "mw_solar_2006",
+     "m_solar_2006"
+    ],
+    [
+     "ratio",
+     "usd_solar_2006",
+     "pm_solar_2006",
+     "mw_solar_2006"
+    ],
+    [
+     "count",
+     "n_solar_2006",
+     "p_solar_2006"
+    ],
+    [
+     "sum",
+     "pm_solar_2007",
+     "pm_solar_2007"
+    ],
+    [
+     "sum",
+     "mw_solar_2007",
+     "m_solar_2007"
+    ],
+    [
+     "ratio",
+     "usd_solar_2007",
+     "pm_solar_2007",
+     "mw_solar_2007"
+    ],
+    [
+     "count",
+     "n_solar_2007",
+     "p_solar_2007"
+    ],
+    [
+     "sum",
+     "pm_solar_2008",
+     "pm_solar_2008"
+    ],
+    [
+     "sum",
+     "mw_solar_2008",
+     "m_solar_2008"
+    ],
+    [
+     "ratio",
+     "usd_solar_2008",
+     "pm_solar_2008",
+     "mw_solar_2008"
+    ],
+    [
+     "count",
+     "n_solar_2008",
+     "p_solar_2008"
+    ],
+    [
+     "sum",
+     "pm_solar_2009",
+     "pm_solar_2009"
+    ],
+    [
+     "sum",
+     "mw_solar_2009",
+     "m_solar_2009"
+    ],
+    [
+     "ratio",
+     "usd_solar_2009",
+     "pm_solar_2009",
+     "mw_solar_2009"
+    ],
+    [
+     "count",
+     "n_solar_2009",
+     "p_solar_2009"
+    ],
+    [
+     "sum",
+     "pm_solar_2010",
+     "pm_solar_2010"
+    ],
+    [
+     "sum",
+     "mw_solar_2010",
+     "m_solar_2010"
+    ],
+    [
+     "ratio",
+     "usd_solar_2010",
+     "pm_solar_2010",
+     "mw_solar_2010"
+    ],
+    [
+     "count",
+     "n_solar_2010",
+     "p_solar_2010"
+    ],
+    [
+     "sum",
+     "pm_solar_2011",
+     "pm_solar_2011"
+    ],
+    [
+     "sum",
+     "mw_solar_2011",
+     "m_solar_2011"
+    ],
+    [
+     "ratio",
+     "usd_solar_2011",
+     "pm_solar_2011",
+     "mw_solar_2011"
+    ],
+    [
+     "count",
+     "n_solar_2011",
+     "p_solar_2011"
+    ],
+    [
+     "sum",
+     "pm_solar_2012",
+     "pm_solar_2012"
+    ],
+    [
+     "sum",
+     "mw_solar_2012",
+     "m_solar_2012"
+    ],
+    [
+     "ratio",
+     "usd_solar_2012",
+     "pm_solar_2012",
+     "mw_solar_2012"
+    ],
+    [
+     "count",
+     "n_solar_2012",
+     "p_solar_2012"
+    ],
+    [
+     "sum",
+     "pm_solar_2013",
+     "pm_solar_2013"
+    ],
+    [
+     "sum",
+     "mw_solar_2013",
+     "m_solar_2013"
+    ],
+    [
+     "ratio",
+     "usd_solar_2013",
+     "pm_solar_2013",
+     "mw_solar_2013"
+    ],
+    [
+     "count",
+     "n_solar_2013",
+     "p_solar_2013"
+    ],
+    [
+     "sum",
+     "pm_solar_2014",
+     "pm_solar_2014"
+    ],
+    [
+     "sum",
+     "mw_solar_2014",
+     "m_solar_2014"
+    ],
+    [
+     "ratio",
+     "usd_solar_2014",
+     "pm_solar_2014",
+     "mw_solar_2014"
+    ],
+    [
+     "count",
+     "n_solar_2014",
+     "p_solar_2014"
+    ],
+    [
+     "sum",
+     "pm_solar_2015",
+     "pm_solar_2015"
+    ],
+    [
+     "sum",
+     "mw_solar_2015",
+     "m_solar_2015"
+    ],
+    [
+     "ratio",
+     "usd_solar_2015",
+     "pm_solar_2015",
+     "mw_solar_2015"
+    ],
+    [
+     "count",
+     "n_solar_2015",
+     "p_solar_2015"
+    ],
+    [
+     "sum",
+     "pm_solar_2016",
+     "pm_solar_2016"
+    ],
+    [
+     "sum",
+     "mw_solar_2016",
+     "m_solar_2016"
+    ],
+    [
+     "ratio",
+     "usd_solar_2016",
+     "pm_solar_2016",
+     "mw_solar_2016"
+    ],
+    [
+     "count",
+     "n_solar_2016",
+     "p_solar_2016"
+    ],
+    [
+     "sum",
+     "pm_solar_2017",
+     "pm_solar_2017"
+    ],
+    [
+     "sum",
+     "mw_solar_2017",
+     "m_solar_2017"
+    ],
+    [
+     "ratio",
+     "usd_solar_2017",
+     "pm_solar_2017",
+     "mw_solar_2017"
+    ],
+    [
+     "count",
+     "n_solar_2017",
+     "p_solar_2017"
+    ],
+    [
+     "sum",
+     "pm_solar_2018",
+     "pm_solar_2018"
+    ],
+    [
+     "sum",
+     "mw_solar_2018",
+     "m_solar_2018"
+    ],
+    [
+     "ratio",
+     "usd_solar_2018",
+     "pm_solar_2018",
+     "mw_solar_2018"
+    ],
+    [
+     "count",
+     "n_solar_2018",
+     "p_solar_2018"
+    ],
+    [
+     "sum",
+     "pm_solar_2019",
+     "pm_solar_2019"
+    ],
+    [
+     "sum",
+     "mw_solar_2019",
+     "m_solar_2019"
+    ],
+    [
+     "ratio",
+     "usd_solar_2019",
+     "pm_solar_2019",
+     "mw_solar_2019"
+    ],
+    [
+     "count",
+     "n_solar_2019",
+     "p_solar_2019"
+    ],
+    [
+     "sum",
+     "pm_solar_2020",
+     "pm_solar_2020"
+    ],
+    [
+     "sum",
+     "mw_solar_2020",
+     "m_solar_2020"
+    ],
+    [
+     "ratio",
+     "usd_solar_2020",
+     "pm_solar_2020",
+     "mw_solar_2020"
+    ],
+    [
+     "count",
+     "n_solar_2020",
+     "p_solar_2020"
+    ],
+    [
+     "sum",
+     "pm_solar_2021",
+     "pm_solar_2021"
+    ],
+    [
+     "sum",
+     "mw_solar_2021",
+     "m_solar_2021"
+    ],
+    [
+     "ratio",
+     "usd_solar_2021",
+     "pm_solar_2021",
+     "mw_solar_2021"
+    ],
+    [
+     "count",
+     "n_solar_2021",
+     "p_solar_2021"
+    ],
+    [
+     "sum",
+     "pm_solar_2022",
+     "pm_solar_2022"
+    ],
+    [
+     "sum",
+     "mw_solar_2022",
+     "m_solar_2022"
+    ],
+    [
+     "ratio",
+     "usd_solar_2022",
+     "pm_solar_2022",
+     "mw_solar_2022"
+    ],
+    [
+     "count",
+     "n_solar_2022",
+     "p_solar_2022"
+    ],
+    [
+     "sum",
+     "pm_solar_2023",
+     "pm_solar_2023"
+    ],
+    [
+     "sum",
+     "mw_solar_2023",
+     "m_solar_2023"
+    ],
+    [
+     "ratio",
+     "usd_solar_2023",
+     "pm_solar_2023",
+     "mw_solar_2023"
+    ],
+    [
+     "count",
+     "n_solar_2023",
+     "p_solar_2023"
+    ],
+    [
+     "sum",
+     "pm_solar_2024",
+     "pm_solar_2024"
+    ],
+    [
+     "sum",
+     "mw_solar_2024",
+     "m_solar_2024"
+    ],
+    [
+     "ratio",
+     "usd_solar_2024",
+     "pm_solar_2024",
+     "mw_solar_2024"
+    ],
+    [
+     "count",
+     "n_solar_2024",
+     "p_solar_2024"
+    ],
+    [
+     "sum",
+     "pm_solar_2025",
+     "pm_solar_2025"
+    ],
+    [
+     "sum",
+     "mw_solar_2025",
+     "m_solar_2025"
+    ],
+    [
+     "ratio",
+     "usd_solar_2025",
+     "pm_solar_2025",
+     "mw_solar_2025"
+    ],
+    [
+     "count",
+     "n_solar_2025",
+     "p_solar_2025"
+    ]
+   ],
+   "tables": [
+    "lbnl_ppa_prices"
+   ],
+   "careful": "Berkeley Lab, wind and utility-scale solar power purchase agreements: the levelized price over each contract's term, weighted by contract MW, by the year it was signed; real dollars (wind 2025, solar 2024). Recent years hold few contracts (wind 5 in 2024, 1 in 2025), and Berkeley Lab's sample is of contracts it could find, not all.",
+   "note": ""
+  },
+  {
+   "id": "q416",
+   "question": "Do the country's power and gas utilities make more in winter or in summer?",
+   "status": "answered",
+   "sentence": "Winter against summer is not held (the index is seasonally adjusted). What is: the utilities' output in September 2026 was +8.7% on September 2025, against +2.2% for all industry; electric +9.6%, gas +3.1%.",
+   "figures": {
+    "i_utilities_2025": 107.8237,
+    "i_utilities_2026": 117.2504,
+    "change_utilities": 8.742697570200232,
+    "i_all_industry_2025": 101.668,
+    "i_all_industry_2026": 103.9506,
+    "change_all_industry": 2.2451508832670886,
+    "i_electric_2025": 107.1935,
+    "i_electric_2026": 117.451,
+    "change_electric": 9.569143651434086,
+    "i_gas_2025": 111.382,
+    "i_gas_2026": 114.8076,
+    "change_gas": 3.0755418290208336
+   },
+   "spec": [
+    [
+     "val",
+     "i_utilities_2025",
+     "utilities2025"
+    ],
+    [
+     "val",
+     "i_utilities_2026",
+     "utilities2026"
+    ],
+    [
+     "pct",
+     "change_utilities",
+     "i_utilities_2026",
+     "i_utilities_2025"
+    ],
+    [
+     "val",
+     "i_all_industry_2025",
+     "all_industry2025"
+    ],
+    [
+     "val",
+     "i_all_industry_2026",
+     "all_industry2026"
+    ],
+    [
+     "pct",
+     "change_all_industry",
+     "i_all_industry_2026",
+     "i_all_industry_2025"
+    ],
+    [
+     "val",
+     "i_electric_2025",
+     "electric2025"
+    ],
+    [
+     "val",
+     "i_electric_2026",
+     "electric2026"
+    ],
+    [
+     "pct",
+     "change_electric",
+     "i_electric_2026",
+     "i_electric_2025"
+    ],
+    [
+     "val",
+     "i_gas_2025",
+     "gas2025"
+    ],
+    [
+     "val",
+     "i_gas_2026",
+     "gas2026"
+    ],
+    [
+     "pct",
+     "change_gas",
+     "i_gas_2026",
+     "i_gas_2025"
+    ]
+   ],
+   "tables": [
+    "frb_utility_output_monthly"
+   ],
+   "careful": "Federal Reserve G.17, industrial production of electric and gas utilities (index, 2017 = 100), September 2026 (the newest month) against September 2025. Refused in part: the index the table holds is seasonally adjusted, so winter against summer is not answered.",
+   "note": ""
+  },
+  {
+   "id": "q417",
+   "question": "How much of the energy in the fuel does a power plant turn into electricity, and is it better than twenty years ago?",
+   "status": "answered",
+   "sentence": "Under half: in 2025 the average gas plant turned 44% of its fuel's energy into electricity, coal 32%, nuclear 33%; in 2015, gas 43%, coal 33%. Twenty years ago is not held.",
+   "figures": {
+    "hr_coal_2015": 10.495,
+    "hr_coal_2025": 10.647,
+    "hr_natural_gas_2015": 7.869,
+    "hr_natural_gas_2025": 7.781,
+    "hr_nuclear_2015": 10.458,
+    "hr_nuclear_2025": 10.443,
+    "hr_petroleum_2015": 10.687,
+    "hr_petroleum_2025": 10.969,
+    "pct_coal_2015": 32.512072415435924,
+    "pct_coal_2025": 32.04791960176575,
+    "pct_natural_gas_2015": 43.361824882450115,
+    "pct_natural_gas_2025": 43.85222979051536,
+    "pct_nuclear_2015": 32.627098871677184,
+    "pct_nuclear_2025": 32.673963420473044,
+    "pct_petroleum_2015": 31.92796855993263,
+    "pct_petroleum_2025": 31.10713829884219
+   },
+   "spec": [
+    [
+     "val",
+     "hr_coal_2015",
+     "coal2015"
+    ],
+    [
+     "val",
+     "hr_coal_2025",
+     "coal2025"
+    ],
+    [
+     "val",
+     "hr_natural_gas_2015",
+     "natural_gas2015"
+    ],
+    [
+     "val",
+     "hr_natural_gas_2025",
+     "natural_gas2025"
+    ],
+    [
+     "val",
+     "hr_nuclear_2015",
+     "nuclear2015"
+    ],
+    [
+     "val",
+     "hr_nuclear_2025",
+     "nuclear2025"
+    ],
+    [
+     "val",
+     "hr_petroleum_2015",
+     "petroleum2015"
+    ],
+    [
+     "val",
+     "hr_petroleum_2025",
+     "petroleum2025"
+    ]
+   ],
+   "tables": [
+    "eia_heat_rates_annual"
+   ],
+   "careful": "EIA, Electric Power Annual table 8.1, average operating heat rates of utility and independent power plants, 2015 and 2025 (2015 is the first year held), turned into the share of the fuel's heat sent out as electricity (3.412142 MMBtu a MWh over the heat rate). Refused in part: twenty years ago is not held.",
+   "note": ""
+  },
+  {
+   "id": "q418",
+   "question": "How much of Spain's electricity came from the sun this year, against five years ago?",
+   "status": "answered",
+   "sentence": "Nearly a fifth: solar panels made 18.5% of Spain's electricity in 2025, against 6.2% in 2020, 3.3 times as much power (50.3 TWh). Solar thermal plants made 3.7 TWh more.",
+   "figures": {
+    "pv_mwh_2020": 15302144.732,
+    "ren_2020": 110605198.34300001,
+    "nonren_2020": 138042111.25,
+    "gen_2020": 248647309.59300002,
+    "st_mwh_2020": 4538310.13,
+    "pv_mwh_2025": 50272834.212,
+    "ren_2025": 151053004.99450007,
+    "nonren_2025": 121268305.7615,
+    "gen_2025": 272321310.7560001,
+    "st_mwh_2025": 3681999.522,
+    "pv_share_2020": 6.154156567005457,
+    "pv_share_2025": 18.460852025291718,
+    "pv_times": 3.2853456226217057
+   },
+   "spec": [
+    [
+     "sum",
+     "pv_mwh_2020",
+     "solar_photovoltaic2020"
+    ],
+    [
+     "sum",
+     "ren_2020",
+     "renewable_generation2020"
+    ],
+    [
+     "sum",
+     "nonren_2020",
+     "non_renewable_generation2020"
+    ],
+    [
+     "sum",
+     "gen_2020",
+     "gen2020"
+    ],
+    [
+     "sum",
+     "st_mwh_2020",
+     "thermal_solar2020"
+    ],
+    [
+     "sum",
+     "pv_mwh_2025",
+     "solar_photovoltaic2025"
+    ],
+    [
+     "sum",
+     "ren_2025",
+     "renewable_generation2025"
+    ],
+    [
+     "sum",
+     "nonren_2025",
+     "non_renewable_generation2025"
+    ],
+    [
+     "sum",
+     "gen_2025",
+     "gen2025"
+    ],
+    [
+     "sum",
+     "st_mwh_2025",
+     "thermal_solar2025"
+    ],
+    [
+     "share",
+     "pv_share_2020",
+     "pv_mwh_2020",
+     "gen_2020"
+    ],
+    [
+     "share",
+     "pv_share_2025",
+     "pv_mwh_2025",
+     "gen_2025"
+    ],
+    [
+     "ratio",
+     "pv_times",
+     "pv_mwh_2025",
+     "pv_mwh_2020"
+    ]
+   ],
+   "tables": [
+    "ree_spain_balance_monthly"
+   ],
+   "careful": "Red Electrica (REE), Spain's electrical energy balance a month: solar photovoltaic generation over all generation (REE's renewable and non-renewable subtotals, not their parts), 2025 against 2020 (the first year held); solar thermal plants apart. This year (2026) is held to September only.",
+   "note": ""
+  },
+  {
+   "id": "q419",
+   "question": "How much of Brazil's electricity comes from water?",
+   "status": "answered",
+   "sentence": "More than half: 58% of the electricity on Brazil's national grid in 2025 came from water, against 5.5% in the US. Wind made 16% and solar 13%.",
+   "figures": {
+    "br_total": 700393164.4015,
+    "br_hydro": 403804854.433,
+    "hydro_share_br_2025": 57.65402561831958,
+    "us_hydro": 241302575.78,
+    "us_all": 4425028525.98,
+    "hydro_share_us_2025": 5.4531304004771215,
+    "br_thermal": 89377242.6395,
+    "thermal_share_br_2025": 12.76101012720115,
+    "br_wind": 115378410.9,
+    "wind_share_br_2025": 16.47337763477363,
+    "br_solar": 91832656.429,
+    "solar_share_br_2025": 13.11158661970564
+   },
+   "spec": [
+    [
+     "sum",
+     "br_total",
+     "br"
+    ],
+    [
+     "sum",
+     "br_hydro",
+     "brh"
+    ],
+    [
+     "share",
+     "hydro_share_br_2025",
+     "br_hydro",
+     "br_total"
+    ],
+    [
+     "sum",
+     "us_hydro",
+     "ush"
+    ],
+    [
+     "sum",
+     "us_all",
+     "usall"
+    ],
+    [
+     "share",
+     "hydro_share_us_2025",
+     "us_hydro",
+     "us_all"
+    ],
+    [
+     "sum",
+     "br_thermal",
+     "br_thermal"
+    ],
+    [
+     "share",
+     "thermal_share_br_2025",
+     "br_thermal",
+     "br_total"
+    ],
+    [
+     "sum",
+     "br_wind",
+     "br_wind"
+    ],
+    [
+     "share",
+     "wind_share_br_2025",
+     "br_wind",
+     "br_total"
+    ],
+    [
+     "sum",
+     "br_solar",
+     "br_solar"
+    ],
+    [
+     "share",
+     "solar_share_br_2025",
+     "br_solar",
+     "br_total"
+    ]
+   ],
+   "tables": [
+    "ons_brazil_balance_hourly",
+    "eia_state_generation_monthly"
+   ],
+   "careful": "ONS, Brazil's national interconnected system (SIN), generation by source an hour, 2025 (UTC hours), hydro over hydro, thermal, wind and solar; against EIA-923, the US's conventional hydro over all utility-scale generation, 2025. Brazil's isolated systems, off the national grid, are not in it.",
+   "note": ""
+  },
+  {
+   "id": "q420",
+   "question": "Do Americans put out more CO2 for each person than people in Europe, China and India?",
+   "status": "answered",
+   "sentence": "For each person is not held; the totals are: the US put out 4.78 billion tons of CO2 from energy in 2024 (-20% since 2005), China 12.7 billion (+108%), India 2.9 (+157%), the EU 2.6 (-31%).",
+   "figures": {
+    "t_USA_2024": 4782270920.0,
+    "t_USA_2005": 6007148548.0,
+    "change_USA_2005_2024": -20.390333586936293,
+    "t_CHN_2024": 12715943177.949,
+    "t_CHN_2005": 6120077564.125999,
+    "change_CHN_2005_2024": 107.77421600807679,
+    "t_IND_2024": 2871775026.006,
+    "t_IND_2005": 1118583113.079,
+    "change_IND_2005_2024": 156.73327197843912,
+    "t_EU27_2024": 2567724066.943,
+    "t_EU27_2005": 3718708981.045,
+    "change_EU27_2005_2024": -30.951196234198463,
+    "t_WORL_2024": 37928008921.28,
+    "t_WORL_2005": 28700966697.098,
+    "change_WORL_2005_2024": 32.14889004109733,
+    "us_share_2024": 12.608810892039326,
+    "china_over_us_2024": 2.6589759113749665
+   },
+   "spec": [
+    [
+     "val",
+     "t_USA_2024",
+     "USA2024"
+    ],
+    [
+     "val",
+     "t_USA_2005",
+     "USA2005"
+    ],
+    [
+     "pct",
+     "change_USA_2005_2024",
+     "t_USA_2024",
+     "t_USA_2005"
+    ],
+    [
+     "val",
+     "t_CHN_2024",
+     "CHN2024"
+    ],
+    [
+     "val",
+     "t_CHN_2005",
+     "CHN2005"
+    ],
+    [
+     "pct",
+     "change_CHN_2005_2024",
+     "t_CHN_2024",
+     "t_CHN_2005"
+    ],
+    [
+     "val",
+     "t_IND_2024",
+     "IND2024"
+    ],
+    [
+     "val",
+     "t_IND_2005",
+     "IND2005"
+    ],
+    [
+     "pct",
+     "change_IND_2005_2024",
+     "t_IND_2024",
+     "t_IND_2005"
+    ],
+    [
+     "val",
+     "t_EU27_2024",
+     "EU272024"
+    ],
+    [
+     "val",
+     "t_EU27_2005",
+     "EU272005"
+    ],
+    [
+     "pct",
+     "change_EU27_2005_2024",
+     "t_EU27_2024",
+     "t_EU27_2005"
+    ],
+    [
+     "val",
+     "t_WORL_2024",
+     "WORL2024"
+    ],
+    [
+     "val",
+     "t_WORL_2005",
+     "WORL2005"
+    ],
+    [
+     "pct",
+     "change_WORL_2005_2024",
+     "t_WORL_2024",
+     "t_WORL_2005"
+    ],
+    [
+     "share",
+     "us_share_2024",
+     "t_USA_2024",
+     "t_WORL_2024"
+    ],
+    [
+     "ratio",
+     "china_over_us_2024",
+     "t_CHN_2024",
+     "t_USA_2024"
+    ]
+   ],
+   "tables": [
+    "eia_world_energy_co2_annual"
+   ],
+   "careful": "EIA, International Energy Statistics, CO2 from energy (all fuels), million metric tons, 2005 and 2024 (the newest year held). Refused in part: no table holds the countries' populations, so CO2 for each person is not answered; the totals are.",
+   "note": ""
+  }
+ ]
+}

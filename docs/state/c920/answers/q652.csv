@@ -1,0 +1,15 @@
+# Chain 920, q652: On winter Wednesdays, how much of Switzerland's electricity comes from its nuclear plants, against summer Wednesdays?
+# Built by docs/state/c920/answers/build_ai.py, 2026-12-16T12:48:26Z
+# Careful: The Swiss Federal Office of Energy's weekly balance, each Wednesday: nuclear over the sum of the generation types held that day (through 2024 run of river, storage hydro, nuclear and other; from 2025 run of river, storage hydro, nuclear, thermal, wind and solar), winter (December to February) against summer (June to August). A Wednesday is one day a week, not the whole week. The table does not say why a plant is out. Rows: each season's sums, built from the table.
+# bfe_ch_electricity_wednesdays: Retrieved: 20261026T045710Z (UTC) by warehouse/connectors/bfe_weekly_balance.py; the file retrieved 2026-10-26T04:52:40Z (last modified Fri, 18 Sep 2026 09:25:46 GMT)
+# bfe_ch_electricity_wednesdays: Source: bfe:ogd51 Swiss Federal Office of Energy (SFOE), ENSTAT: Wochenstatistik Elektrizitaetsbilanz, https://opendata.swiss/de/dataset/enstat-wochenstatistik-elektrizitatsbilanz-erzeugung-und-abgabe-elektrischer-energie-in-der-sch
+# bfe_ch_electricity_wednesdays: File holds 11154 rows, 2003-01-01T00:00:00Z to 2026-06-24T00:00:00Z. This run wrote 11154 rows: 11154 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,nuclear_sum,2025-12-01T00:00:00Z,610202.0,nu_winter_2025_26,winter_2025_26
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,generation_by_type_sum,2025-12-01T00:00:00Z,2252355.0,ge_winter_2025_26,winter_2025_26
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,nuclear_sum,2025-06-01T00:00:00Z,523751.0,nu_summer_2025,summer_2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,generation_by_type_sum,2025-06-01T00:00:00Z,2836655.0,ge_summer_2025,summer_2025
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,nuclear_sum,2024-12-01T00:00:00Z,921360.0,nu_winter_2024_25,winter_2024_25
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,generation_by_type_sum,2024-12-01T00:00:00Z,2577693.0,ge_winter_2024_25,winter_2024_25
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,nuclear_sum,2024-06-01T00:00:00Z,767465.0,nu_summer_2024,summer_2024
+bfe_ch_electricity_wednesdays,bfe_weekly:ch,generation_by_type_sum,2024-06-01T00:00:00Z,3547750.0,ge_summer_2024,summer_2024

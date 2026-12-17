@@ -1,0 +1,25 @@
+# Chain 920, q908: For how many hours did power sell below zero at SPP's and California's main price points in the first half of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_av.py, 2026-12-16T20:38:18Z
+# Careful: Day-ahead prices (wholesale, USD a MWh) at CAISO's seven price points and SPP's two hubs, the hours below zero, 1 to 15 December of each year (Pacific hours for CAISO, Central for SPP), over the hours held in both.
+# price_congestion_hourly: Retrieved: 20261216T025746Z (UTC) by warehouse/connectors/grid_congestion.py
+# price_congestion_hourly: Source: spp:DA-LMP-SL Day-Ahead LMP by Settlement Location, https://portal.spp.org/pages/da-lmp-by-location; caiso:PRC_LMP OASIS Locational Marginal Prices, day-ahead market (DAM), https://oasis.caiso.com/mrioasis/logon.do
+# price_congestion_hourly: File holds 1925411 rows, 2014-03-01T06:00:00Z to 2026-12-16T07:00:00Z (caiso_dam: 1028195 rows, 2023-08-10T07:00:00Z to 2026-12-16T07:00:00Z, 7 entities; spp_dam: 897216 rows, 2014-03-01T06:00:00Z to 2026-12-16T05:00:00Z, 2 entities). This run wrote 10320 rows: 0 new, 10320 replacing earlier rows with the same (entity, variable, ts_utc); 1915091 rows are kept from earlier runs. Per row, source, 
+table,entity,variable,ts_utc,value,role,label
+price_congestion_hourly,DLAP_PGAE-APND,"lmp_dam < 0, hours",2025-12-01T00:00:00Z,0.0,1 to 15 December,2025
+price_congestion_hourly,DLAP_PGAE-APND,"lmp_dam < 0, hours",2026-12-01T00:00:00Z,0.0,1 to 15 December,2026
+price_congestion_hourly,DLAP_SCE-APND,"lmp_dam < 0, hours",2025-12-01T00:00:00Z,0.0,1 to 15 December,2025
+price_congestion_hourly,DLAP_SCE-APND,"lmp_dam < 0, hours",2026-12-01T00:00:00Z,2.0,1 to 15 December,2026
+price_congestion_hourly,DLAP_SDGE-APND,"lmp_dam < 0, hours",2025-12-01T00:00:00Z,0.0,1 to 15 December,2025
+price_congestion_hourly,DLAP_SDGE-APND,"lmp_dam < 0, hours",2026-12-01T00:00:00Z,1.0,1 to 15 December,2026
+price_congestion_hourly,DLAP_VEA-APND,"lmp_dam < 0, hours",2025-12-01T00:00:00Z,0.0,1 to 15 December,2025
+price_congestion_hourly,DLAP_VEA-APND,"lmp_dam < 0, hours",2026-12-01T00:00:00Z,15.0,1 to 15 December,2026
+price_congestion_hourly,SPPNORTH_HUB,"lmp_dam < 0, hours",2025-12-01T00:00:00Z,13.0,1 to 15 December,2025
+price_congestion_hourly,SPPNORTH_HUB,"lmp_dam < 0, hours",2026-12-01T00:00:00Z,18.0,1 to 15 December,2026
+price_congestion_hourly,SPPSOUTH_HUB,"lmp_dam < 0, hours",2025-12-01T00:00:00Z,8.0,1 to 15 December,2025
+price_congestion_hourly,SPPSOUTH_HUB,"lmp_dam < 0, hours",2026-12-01T00:00:00Z,51.0,1 to 15 December,2026
+price_congestion_hourly,TH_NP15_GEN-APND,"lmp_dam < 0, hours",2025-12-01T00:00:00Z,0.0,1 to 15 December,2025
+price_congestion_hourly,TH_NP15_GEN-APND,"lmp_dam < 0, hours",2026-12-01T00:00:00Z,0.0,1 to 15 December,2026
+price_congestion_hourly,TH_SP15_GEN-APND,"lmp_dam < 0, hours",2025-12-01T00:00:00Z,0.0,1 to 15 December,2025
+price_congestion_hourly,TH_SP15_GEN-APND,"lmp_dam < 0, hours",2026-12-01T00:00:00Z,7.0,1 to 15 December,2026
+price_congestion_hourly,TH_ZP26_GEN-APND,"lmp_dam < 0, hours",2025-12-01T00:00:00Z,0.0,1 to 15 December,2025
+price_congestion_hourly,TH_ZP26_GEN-APND,"lmp_dam < 0, hours",2026-12-01T00:00:00Z,5.0,1 to 15 December,2026

@@ -1,0 +1,19 @@
+# Chain 920, q783: In the weeks around the shortest day, how much more of Texas's power comes from the wind than from the sun, against the weeks around the longest day?
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
+# Careful: ERCOT's hourly system-wide wind and solar output (MW, an hour each, so MWh), Central days 14 to 28 December against 14 to 28 June, 2023 to 2025; the ratio of the wind's MWh to the sun's.
+# ercot_wind_solar_output_hourly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261020T063359Z-github (2026-10-20T06:33:59Z); that run's own header of the table follows
+# ercot_wind_solar_output_hourly: Retrieved: 20261020T061137Z (UTC) by warehouse/connectors/ercot_wind_solar_history.py --write, from the files --pull saved
+# ercot_wind_solar_output_hourly: Source: ercot:PG7-126-M ERCOT PG7-126-M, Hourly Aggregated Wind and Solar Output, https://www.ercot.com/mp/data-products/data-product-details?id=PG7-126-M
+table,entity,variable,ts_utc,value,role,label
+ercot_wind_solar_output_hourly,ercot:system,wind_mwh_window,2023-12-14T00:00:00Z,4423811.005207858,dec_wind,2023
+ercot_wind_solar_output_hourly,ercot:system,solar_mwh_window,2023-12-14T00:00:00Z,1034885.167070922,dec_solar,2023
+ercot_wind_solar_output_hourly,ercot:system,wind_mwh_window,2023-06-14T00:00:00Z,4737700.547567138,jun_wind,2023
+ercot_wind_solar_output_hourly,ercot:system,solar_mwh_window,2023-06-14T00:00:00Z,1804406.3907262157,jun_solar,2023
+ercot_wind_solar_output_hourly,ercot:system,wind_mwh_window,2024-12-14T00:00:00Z,4534256.5136375595,dec_wind,2024
+ercot_wind_solar_output_hourly,ercot:system,solar_mwh_window,2024-12-14T00:00:00Z,1515487.2188638225,dec_solar,2024
+ercot_wind_solar_output_hourly,ercot:system,wind_mwh_window,2024-06-14T00:00:00Z,5405990.880642497,jun_wind,2024
+ercot_wind_solar_output_hourly,ercot:system,solar_mwh_window,2024-06-14T00:00:00Z,2550973.759205577,jun_solar,2024
+ercot_wind_solar_output_hourly,ercot:system,wind_mwh_window,2025-12-14T00:00:00Z,5870202.921942546,dec_wind,2025
+ercot_wind_solar_output_hourly,ercot:system,solar_mwh_window,2025-12-14T00:00:00Z,1896278.9445488886,dec_solar,2025
+ercot_wind_solar_output_hourly,ercot:system,wind_mwh_window,2025-06-14T00:00:00Z,6220205.336166043,jun_wind,2025
+ercot_wind_solar_output_hourly,ercot:system,solar_mwh_window,2025-06-14T00:00:00Z,3596565.7023578584,jun_solar,2025

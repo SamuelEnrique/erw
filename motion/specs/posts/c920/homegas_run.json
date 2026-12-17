@@ -1,0 +1,156 @@
+{
+ "id": "homegas_run",
+ "kind": "run",
+ "title": "In July 2026 American homes paid $26.45 for a thousand cubic feet of natural gas; power plants paid $3.48",
+ "titleLines": 3,
+ "source": "Source: EIA, natural gas prices and consumption by sector, US, January to July 2026, via ERW (eia_gas_prices_state_monthly, eia_gas_consumption_state_monthly). Dollars per thousand cubic feet, each month's average price.",
+ "x": [
+  "Jan 2026",
+  "Feb 2026",
+  "Mar 2026",
+  "Apr 2026",
+  "May 2026",
+  "Jun 2026",
+  "Jul 2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "Jan"
+  },
+  {
+   "i": 1,
+   "label": "Feb"
+  },
+  {
+   "i": 2,
+   "label": "Mar"
+  },
+  {
+   "i": 3,
+   "label": "Apr"
+  },
+  {
+   "i": 4,
+   "label": "May"
+  },
+  {
+   "i": 5,
+   "label": "Jun"
+  },
+  {
+   "i": 6,
+   "label": "Jul"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 30,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "$20"
+  }
+ ],
+ "series": [
+  {
+   "name": "",
+   "tone": "cardinal",
+   "values": [
+    13.96,
+    14.95,
+    16.16,
+    18.04,
+    19.73,
+    24.09,
+    26.45
+   ]
+  },
+  {
+   "name": "",
+   "tone": "mark",
+   "values": [
+    10.5,
+    6.57,
+    3.22,
+    2.87,
+    2.84,
+    3.28,
+    3.48
+   ]
+  }
+ ],
+ "notes": [
+  {
+   "i": 1,
+   "series": 0,
+   "text": [
+    "homes"
+   ],
+   "dy": -40,
+   "tone": "cardinal"
+  },
+  {
+   "i": 2,
+   "series": 1,
+   "text": [
+    "power plants"
+   ],
+   "dy": -40,
+   "tone": "ink"
+  },
+  {
+   "i": 6,
+   "series": 0,
+   "text": [
+    "in July homes bought",
+    "4% of their gas of",
+    "January to July"
+   ],
+   "anchor": "right",
+   "dx": -20,
+   "dy": 330,
+   "tone": "ink"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "paid by homes for a thousand\ncubic feet of natural gas"
+ },
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q205",
+  "homes": [
+   13.96,
+   14.95,
+   16.16,
+   18.04,
+   19.73,
+   24.09,
+   26.45
+  ],
+  "power_plants": [
+   10.5,
+   6.57,
+   3.22,
+   2.87,
+   2.84,
+   3.28,
+   3.48
+  ]
+ },
+ "frames": 300
+}

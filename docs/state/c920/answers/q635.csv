@@ -1,0 +1,36 @@
+# Chain 920, q635: In which EU country does fossil fuel make the largest share of electricity?
+# Built by docs/state/c920/answers/build_ah.py, 2026-12-16T11:45:20Z
+# Careful: Answered as far as the table reaches: Eurostat's nrg_ind_ffgae is fossil fuels' share of gross available energy, all energy (heat, transport, industry and power), not electricity. The 27 members, 2024 (the newest year).
+# eurostat_fossil_share_annual: Retrieved: 20261026T065619Z (UTC) by warehouse/connectors/eurostat_fossil_share.py; the file retrieved 2026-10-26T06:54:40Z
+# eurostat_fossil_share_annual: Source: eurostat:nrg_ind_ffgae Eurostat, Share of fossil fuels in gross available energy (nrg_ind_ffgae), https://ec.europa.eu/eurostat/databrowser/view/nrg_ind_ffgae/default/table
+# eurostat_fossil_share_annual: File holds 1279 rows, 1990-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 1279 rows: 1279 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_fossil_share_annual,eurostat_fossil_share:AT,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,62.75,eu,AT
+eurostat_fossil_share_annual,eurostat_fossil_share:BE,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,75.61,eu,BE
+eurostat_fossil_share_annual,eurostat_fossil_share:BG,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,61.3,eu,BG
+eurostat_fossil_share_annual,eurostat_fossil_share:CY,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,88.62,eu,CY
+eurostat_fossil_share_annual,eurostat_fossil_share:CZ,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,67.61,eu,CZ
+eurostat_fossil_share_annual,eurostat_fossil_share:DE,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,79.31,eu,DE
+eurostat_fossil_share_annual,eurostat_fossil_share:DK,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,55.57,eu,DK
+eurostat_fossil_share_annual,eurostat_fossil_share:EE,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,58.52,eu,EE
+eurostat_fossil_share_annual,eurostat_fossil_share:EL,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,81.58,eu,EL
+eurostat_fossil_share_annual,eurostat_fossil_share:ES,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,70.94,eu,ES
+eurostat_fossil_share_annual,eurostat_fossil_share:FI,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,34.07,eu,FI
+eurostat_fossil_share_annual,eurostat_fossil_share:FR,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,46.99,eu,FR
+eurostat_fossil_share_annual,eurostat_fossil_share:HR,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,69.48,eu,HR
+eurostat_fossil_share_annual,eurostat_fossil_share:HU,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,64.83,eu,HU
+eurostat_fossil_share_annual,eurostat_fossil_share:IE,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,82.87,eu,IE
+eurostat_fossil_share_annual,eurostat_fossil_share:IT,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,75.98,eu,IT
+eurostat_fossil_share_annual,eurostat_fossil_share:LT,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,62.08,eu,LT
+eurostat_fossil_share_annual,eurostat_fossil_share:LU,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,75.07,eu,LU
+eurostat_fossil_share_annual,eurostat_fossil_share:LV,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,52.18,eu,LV
+eurostat_fossil_share_annual,eurostat_fossil_share:MT,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,94.91,eu,MT
+eurostat_fossil_share_annual,eurostat_fossil_share:NL,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,85.87,eu,NL
+eurostat_fossil_share_annual,eurostat_fossil_share:PL,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,84.78,eu,PL
+eurostat_fossil_share_annual,eurostat_fossil_share:PT,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,61.77,eu,PT
+eurostat_fossil_share_annual,eurostat_fossil_share:RO,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,70.62,eu,RO
+eurostat_fossil_share_annual,eurostat_fossil_share:SE,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,32.06,eu,SE
+eurostat_fossil_share_annual,eurostat_fossil_share:SI,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,61.23,eu,SI
+eurostat_fossil_share_annual,eurostat_fossil_share:SK,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,58.87,eu,SK
+eurostat_fossil_share_annual,eurostat_fossil_share:EU27_2020,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,68.12,eu27,EU27_2020
+eurostat_fossil_share_annual,eurostat_fossil_share:PL,fossil_share_gross_available_energy,2024-01-01T00:00:00Z,84.78,pl,PL

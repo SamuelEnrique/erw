@@ -1,0 +1,93 @@
+# Chain 920, q1332: In how many states do 1,000 wind turbines or more stand, in the US wind turbine database of October 2026, against those standing at the end of 2010?
+# Built by docs/state/c920/answers/build_bq.py, 2026-12-17T04:50:09Z
+# Careful: The US Wind Turbine Database (USGS, LBNL and the American Clean Power Association), October 2026: turbines standing, onshore and offshore. The database drops a turbine when it is taken down, so the 2010 count is the turbines still standing from projects of 2010 or before, not all that stood in 2010; 840 turbines of unknown year are counted only now. Territories are left out.
+# uswtdb_wind_turbines: Retrieved: 20261021T183312Z (UTC) by warehouse/connectors/uswtdb.py; 8 requests of 30
+# uswtdb_wind_turbines: Source: usgs:uswtdb U.S. Geological Survey, Lawrence Berkeley National Laboratory and American Clean Power Association, U.S. Wind Turbine Database (API v1), https://energywind.usgs.gov/uswtdb/
+# uswtdb_wind_turbines: File holds 77839 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+uswtdb_wind_turbines,uswtdb:AK,turbines,2026-10-21T00:00:00Z,144.0,"Alaska: wind turbines standing, October 2026",AK 2026
+uswtdb_wind_turbines,uswtdb:AR,turbines,2026-10-21T00:00:00Z,63.0,"Arkansas: wind turbines standing, October 2026",AR 2026
+uswtdb_wind_turbines,uswtdb:AZ,turbines,2026-10-21T00:00:00Z,537.0,"Arizona: wind turbines standing, October 2026",AZ 2026
+uswtdb_wind_turbines,uswtdb:CA,turbines,2026-10-21T00:00:00Z,4947.0,"California: wind turbines standing, October 2026",CA 2026
+uswtdb_wind_turbines,uswtdb:CO,turbines,2026-10-21T00:00:00Z,3320.0,"Colorado: wind turbines standing, October 2026",CO 2026
+uswtdb_wind_turbines,uswtdb:CT,turbines,2026-10-21T00:00:00Z,3.0,"Connecticut: wind turbines standing, October 2026",CT 2026
+uswtdb_wind_turbines,uswtdb:DE,turbines,2026-10-21T00:00:00Z,1.0,"Delaware: wind turbines standing, October 2026",DE 2026
+uswtdb_wind_turbines,uswtdb:HI,turbines,2026-10-21T00:00:00Z,128.0,"Hawaii: wind turbines standing, October 2026",HI 2026
+uswtdb_wind_turbines,uswtdb:IA,turbines,2026-10-21T00:00:00Z,6514.0,"Iowa: wind turbines standing, October 2026",IA 2026
+uswtdb_wind_turbines,uswtdb:ID,turbines,2026-10-21T00:00:00Z,588.0,"Idaho: wind turbines standing, October 2026",ID 2026
+uswtdb_wind_turbines,uswtdb:IL,turbines,2026-10-21T00:00:00Z,3951.0,"Illinois: wind turbines standing, October 2026",IL 2026
+uswtdb_wind_turbines,uswtdb:IN,turbines,2026-10-21T00:00:00Z,1762.0,"Indiana: wind turbines standing, October 2026",IN 2026
+uswtdb_wind_turbines,uswtdb:KS,turbines,2026-10-21T00:00:00Z,4415.0,"Kansas: wind turbines standing, October 2026",KS 2026
+uswtdb_wind_turbines,uswtdb:KY,turbines,2026-10-21T00:00:00Z,1.0,"Kentucky: wind turbines standing, October 2026",KY 2026
+uswtdb_wind_turbines,uswtdb:MA,turbines,2026-10-21T00:00:00Z,91.0,"Massachusetts: wind turbines standing, October 2026",MA 2026
+uswtdb_wind_turbines,uswtdb:MD,turbines,2026-10-21T00:00:00Z,90.0,"Maryland: wind turbines standing, October 2026",MD 2026
+uswtdb_wind_turbines,uswtdb:ME,turbines,2026-10-21T00:00:00Z,466.0,"Maine: wind turbines standing, October 2026",ME 2026
+uswtdb_wind_turbines,uswtdb:MI,turbines,2026-10-21T00:00:00Z,1713.0,"Michigan: wind turbines standing, October 2026",MI 2026
+uswtdb_wind_turbines,uswtdb:MN,turbines,2026-10-21T00:00:00Z,2726.0,"Minnesota: wind turbines standing, October 2026",MN 2026
+uswtdb_wind_turbines,uswtdb:MO,turbines,2026-10-21T00:00:00Z,1107.0,"Missouri: wind turbines standing, October 2026",MO 2026
+uswtdb_wind_turbines,uswtdb:MS,turbines,2026-10-21T00:00:00Z,41.0,"Mississippi: wind turbines standing, October 2026",MS 2026
+uswtdb_wind_turbines,uswtdb:MT,turbines,2026-10-21T00:00:00Z,1031.0,"Montana: wind turbines standing, October 2026",MT 2026
+uswtdb_wind_turbines,uswtdb:NC,turbines,2026-10-21T00:00:00Z,152.0,"North Carolina: wind turbines standing, October 2026",NC 2026
+uswtdb_wind_turbines,uswtdb:ND,turbines,2026-10-21T00:00:00Z,2334.0,"North Dakota: wind turbines standing, October 2026",ND 2026
+uswtdb_wind_turbines,uswtdb:NE,turbines,2026-10-21T00:00:00Z,1505.0,"Nebraska: wind turbines standing, October 2026",NE 2026
+uswtdb_wind_turbines,uswtdb:NH,turbines,2026-10-21T00:00:00Z,84.0,"New Hampshire: wind turbines standing, October 2026",NH 2026
+uswtdb_wind_turbines,uswtdb:NJ,turbines,2026-10-21T00:00:00Z,6.0,"New Jersey: wind turbines standing, October 2026",NJ 2026
+uswtdb_wind_turbines,uswtdb:NM,turbines,2026-10-21T00:00:00Z,2866.0,"New Mexico: wind turbines standing, October 2026",NM 2026
+uswtdb_wind_turbines,uswtdb:NV,turbines,2026-10-21T00:00:00Z,68.0,"Nevada: wind turbines standing, October 2026",NV 2026
+uswtdb_wind_turbines,uswtdb:NY,turbines,2026-10-21T00:00:00Z,1461.0,"New York: wind turbines standing, October 2026",NY 2026
+uswtdb_wind_turbines,uswtdb:OH,turbines,2026-10-21T00:00:00Z,525.0,"Ohio: wind turbines standing, October 2026",OH 2026
+uswtdb_wind_turbines,uswtdb:OK,turbines,2026-10-21T00:00:00Z,5849.0,"Oklahoma: wind turbines standing, October 2026",OK 2026
+uswtdb_wind_turbines,uswtdb:OR,turbines,2026-10-21T00:00:00Z,2187.0,"Oregon: wind turbines standing, October 2026",OR 2026
+uswtdb_wind_turbines,uswtdb:PA,turbines,2026-10-21T00:00:00Z,814.0,"Pennsylvania: wind turbines standing, October 2026",PA 2026
+uswtdb_wind_turbines,uswtdb:RI,turbines,2026-10-21T00:00:00Z,35.0,"Rhode Island: wind turbines standing, October 2026",RI 2026
+uswtdb_wind_turbines,uswtdb:SD,turbines,2026-10-21T00:00:00Z,1502.0,"South Dakota: wind turbines standing, October 2026",SD 2026
+uswtdb_wind_turbines,uswtdb:TN,turbines,2026-10-21T00:00:00Z,15.0,"Tennessee: wind turbines standing, October 2026",TN 2026
+uswtdb_wind_turbines,uswtdb:TX,turbines,2026-10-21T00:00:00Z,19943.0,"Texas: wind turbines standing, October 2026",TX 2026
+uswtdb_wind_turbines,uswtdb:UT,turbines,2026-10-21T00:00:00Z,208.0,"Utah: wind turbines standing, October 2026",UT 2026
+uswtdb_wind_turbines,uswtdb:VA,turbines,2026-10-21T00:00:00Z,15.0,"Virginia: wind turbines standing, October 2026",VA 2026
+uswtdb_wind_turbines,uswtdb:VT,turbines,2026-10-21T00:00:00Z,73.0,"Vermont: wind turbines standing, October 2026",VT 2026
+uswtdb_wind_turbines,uswtdb:WA,turbines,2026-10-21T00:00:00Z,1825.0,"Washington: wind turbines standing, October 2026",WA 2026
+uswtdb_wind_turbines,uswtdb:WI,turbines,2026-10-21T00:00:00Z,480.0,"Wisconsin: wind turbines standing, October 2026",WI 2026
+uswtdb_wind_turbines,uswtdb:WV,turbines,2026-10-21T00:00:00Z,367.0,"West Virginia: wind turbines standing, October 2026",WV 2026
+uswtdb_wind_turbines,uswtdb:WY,turbines,2026-10-21T00:00:00Z,1698.0,"Wyoming: wind turbines standing, October 2026",WY 2026
+uswtdb_wind_turbines,uswtdb:AK,turbines_project_year_to_2010,2010-12-31T00:00:00Z,78.0,"Alaska: of them, turbines of projects of 2010 or before",AK 2010
+uswtdb_wind_turbines,uswtdb:AR,turbines_project_year_to_2010,2010-12-31T00:00:00Z,1.0,"Arkansas: of them, turbines of projects of 2010 or before",AR 2010
+uswtdb_wind_turbines,uswtdb:AZ,turbines_project_year_to_2010,2010-12-31T00:00:00Z,61.0,"Arizona: of them, turbines of projects of 2010 or before",AZ 2010
+uswtdb_wind_turbines,uswtdb:CA,turbines_project_year_to_2010,2010-12-31T00:00:00Z,3098.0,"California: of them, turbines of projects of 2010 or before",CA 2010
+uswtdb_wind_turbines,uswtdb:CO,turbines_project_year_to_2010,2010-12-31T00:00:00Z,890.0,"Colorado: of them, turbines of projects of 2010 or before",CO 2010
+uswtdb_wind_turbines,uswtdb:CT,turbines_project_year_to_2010,2010-12-31T00:00:00Z,1.0,"Connecticut: of them, turbines of projects of 2010 or before",CT 2010
+uswtdb_wind_turbines,uswtdb:DE,turbines_project_year_to_2010,2010-12-31T00:00:00Z,1.0,"Delaware: of them, turbines of projects of 2010 or before",DE 2010
+uswtdb_wind_turbines,uswtdb:HI,turbines_project_year_to_2010,2010-12-31T00:00:00Z,50.0,"Hawaii: of them, turbines of projects of 2010 or before",HI 2010
+uswtdb_wind_turbines,uswtdb:IA,turbines_project_year_to_2010,2010-12-31T00:00:00Z,2201.0,"Iowa: of them, turbines of projects of 2010 or before",IA 2010
+uswtdb_wind_turbines,uswtdb:ID,turbines_project_year_to_2010,2010-12-31T00:00:00Z,218.0,"Idaho: of them, turbines of projects of 2010 or before",ID 2010
+uswtdb_wind_turbines,uswtdb:IL,turbines_project_year_to_2010,2010-12-31T00:00:00Z,1189.0,"Illinois: of them, turbines of projects of 2010 or before",IL 2010
+uswtdb_wind_turbines,uswtdb:IN,turbines_project_year_to_2010,2010-12-31T00:00:00Z,801.0,"Indiana: of them, turbines of projects of 2010 or before",IN 2010
+uswtdb_wind_turbines,uswtdb:KS,turbines_project_year_to_2010,2010-12-31T00:00:00Z,678.0,"Kansas: of them, turbines of projects of 2010 or before",KS 2010
+uswtdb_wind_turbines,uswtdb:MA,turbines_project_year_to_2010,2010-12-31T00:00:00Z,30.0,"Massachusetts: of them, turbines of projects of 2010 or before",MA 2010
+uswtdb_wind_turbines,uswtdb:MD,turbines_project_year_to_2010,2010-12-31T00:00:00Z,31.0,"Maryland: of them, turbines of projects of 2010 or before",MD 2010
+uswtdb_wind_turbines,uswtdb:ME,turbines_project_year_to_2010,2010-12-31T00:00:00Z,136.0,"Maine: of them, turbines of projects of 2010 or before",ME 2010
+uswtdb_wind_turbines,uswtdb:MI,turbines_project_year_to_2010,2010-12-31T00:00:00Z,97.0,"Michigan: of them, turbines of projects of 2010 or before",MI 2010
+uswtdb_wind_turbines,uswtdb:MN,turbines_project_year_to_2010,2010-12-31T00:00:00Z,1325.0,"Minnesota: of them, turbines of projects of 2010 or before",MN 2010
+uswtdb_wind_turbines,uswtdb:MO,turbines_project_year_to_2010,2010-12-31T00:00:00Z,252.0,"Missouri: of them, turbines of projects of 2010 or before",MO 2010
+uswtdb_wind_turbines,uswtdb:MT,turbines_project_year_to_2010,2010-12-31T00:00:00Z,274.0,"Montana: of them, turbines of projects of 2010 or before",MT 2010
+uswtdb_wind_turbines,uswtdb:NC,turbines_project_year_to_2010,2010-12-31T00:00:00Z,1.0,"North Carolina: of them, turbines of projects of 2010 or before",NC 2010
+uswtdb_wind_turbines,uswtdb:ND,turbines_project_year_to_2010,2010-12-31T00:00:00Z,901.0,"North Dakota: of them, turbines of projects of 2010 or before",ND 2010
+uswtdb_wind_turbines,uswtdb:NE,turbines_project_year_to_2010,2010-12-31T00:00:00Z,109.0,"Nebraska: of them, turbines of projects of 2010 or before",NE 2010
+uswtdb_wind_turbines,uswtdb:NH,turbines_project_year_to_2010,2010-12-31T00:00:00Z,13.0,"New Hampshire: of them, turbines of projects of 2010 or before",NH 2010
+uswtdb_wind_turbines,uswtdb:NJ,turbines_project_year_to_2010,2010-12-31T00:00:00Z,5.0,"New Jersey: of them, turbines of projects of 2010 or before",NJ 2010
+uswtdb_wind_turbines,uswtdb:NM,turbines_project_year_to_2010,2010-12-31T00:00:00Z,361.0,"New Mexico: of them, turbines of projects of 2010 or before",NM 2010
+uswtdb_wind_turbines,uswtdb:NY,turbines_project_year_to_2010,2010-12-31T00:00:00Z,788.0,"New York: of them, turbines of projects of 2010 or before",NY 2010
+uswtdb_wind_turbines,uswtdb:OH,turbines_project_year_to_2010,2010-12-31T00:00:00Z,20.0,"Ohio: of them, turbines of projects of 2010 or before",OH 2010
+uswtdb_wind_turbines,uswtdb:OK,turbines_project_year_to_2010,2010-12-31T00:00:00Z,858.0,"Oklahoma: of them, turbines of projects of 2010 or before",OK 2010
+uswtdb_wind_turbines,uswtdb:OR,turbines_project_year_to_2010,2010-12-31T00:00:00Z,1374.0,"Oregon: of them, turbines of projects of 2010 or before",OR 2010
+uswtdb_wind_turbines,uswtdb:PA,turbines_project_year_to_2010,2010-12-31T00:00:00Z,412.0,"Pennsylvania: of them, turbines of projects of 2010 or before",PA 2010
+uswtdb_wind_turbines,uswtdb:RI,turbines_project_year_to_2010,2010-12-31T00:00:00Z,3.0,"Rhode Island: of them, turbines of projects of 2010 or before",RI 2010
+uswtdb_wind_turbines,uswtdb:SD,turbines_project_year_to_2010,2010-12-31T00:00:00Z,425.0,"South Dakota: of them, turbines of projects of 2010 or before",SD 2010
+uswtdb_wind_turbines,uswtdb:TN,turbines_project_year_to_2010,2010-12-31T00:00:00Z,15.0,"Tennessee: of them, turbines of projects of 2010 or before",TN 2010
+uswtdb_wind_turbines,uswtdb:TX,turbines_project_year_to_2010,2010-12-31T00:00:00Z,4862.0,"Texas: of them, turbines of projects of 2010 or before",TX 2010
+uswtdb_wind_turbines,uswtdb:UT,turbines_project_year_to_2010,2010-12-31T00:00:00Z,109.0,"Utah: of them, turbines of projects of 2010 or before",UT 2010
+uswtdb_wind_turbines,uswtdb:VT,turbines_project_year_to_2010,2010-12-31T00:00:00Z,16.0,"Vermont: of them, turbines of projects of 2010 or before",VT 2010
+uswtdb_wind_turbines,uswtdb:WA,turbines_project_year_to_2010,2010-12-31T00:00:00Z,1336.0,"Washington: of them, turbines of projects of 2010 or before",WA 2010
+uswtdb_wind_turbines,uswtdb:WI,turbines_project_year_to_2010,2010-12-31T00:00:00Z,301.0,"Wisconsin: of them, turbines of projects of 2010 or before",WI 2010
+uswtdb_wind_turbines,uswtdb:WV,turbines_project_year_to_2010,2010-12-31T00:00:00Z,114.0,"West Virginia: of them, turbines of projects of 2010 or before",WV 2010
+uswtdb_wind_turbines,uswtdb:WY,turbines_project_year_to_2010,2010-12-31T00:00:00Z,766.0,"Wyoming: of them, turbines of projects of 2010 or before",WY 2010

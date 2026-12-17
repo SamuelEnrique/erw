@@ -1,0 +1,131 @@
+{
+ "id": "quake_bars",
+ "kind": "bars",
+ "title": "Earthquakes of magnitude 2.5 or more in 2015 and in 2025: Oklahoma's almost gone, Texas's and New Mexico's up",
+ "titleLines": 4,
+ "source": "Source: USGS (ComCat) via ERW (usgs_comcat_earthquakes_south_central). Earthquakes of magnitude 2.5 or more, by the state the catalog's place names. The catalog does not say why.",
+ "rows": [
+  {
+   "label": "Okla. 2015",
+   "value": 2764,
+   "display": "2,764",
+   "tone": "ink",
+   "tick": true,
+   "name": "Oklahoma 2015"
+  },
+  {
+   "label": "Okla. 2025",
+   "value": 28,
+   "display": "28",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Oklahoma 2025"
+  },
+  {
+   "label": "Texas 2015",
+   "value": 61,
+   "display": "61",
+   "tone": "ink",
+   "tick": true,
+   "name": "Texas 2015"
+  },
+  {
+   "label": "Texas 2025",
+   "value": 255,
+   "display": "255",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Texas 2025"
+  },
+  {
+   "label": "N. Mex. 2015",
+   "value": 12,
+   "display": "12",
+   "tone": "ink",
+   "tick": true,
+   "name": "New Mexico 2015"
+  },
+  {
+   "label": "N. Mex. 2025",
+   "value": 301,
+   "display": "301",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "New Mexico 2025"
+  }
+ ],
+ "yMax": 3000,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "earthquakes, magnitude\n2.5 or more, in a year:"
+ },
+ "tickerIn": false,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q343",
+  "counts": {
+   "Oklahoma 2015": 2764,
+   "Oklahoma 2025": 28,
+   "Texas 2015": 61,
+   "Texas 2025": 255,
+   "New Mexico 2015": 12,
+   "New Mexico 2025": 301
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
+ },
+ "frames": 300,
+ "notes": [
+  {
+   "i": 2,
+   "text": [
+    "Texas:",
+    "61, then 255"
+   ],
+   "dx": 0,
+   "dy": -260,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  },
+  {
+   "i": 4,
+   "text": [
+    "New Mexico:",
+    "12, then 301"
+   ],
+   "dx": 0,
+   "dy": -200,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  },
+  {
+   "i": 1,
+   "text": [
+    "Oklahoma:",
+    "2,764, then 28"
+   ],
+   "dx": 0,
+   "dy": -300,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  }
+ ]
+}

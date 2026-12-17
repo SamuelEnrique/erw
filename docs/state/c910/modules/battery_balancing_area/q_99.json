@@ -1,0 +1,9 @@
+[
+ {"key": "md02", "question": "Which grid added more battery MW during 2025, ERCOT or CAISO?"},
+ {"key": "w2", "question": "How many MW of battery storage began operating in ERCOT in 2025?"},
+ {"key": "w3", "question": "How many MW of batteries are operating in CAISO?"},
+ {"key": "w4", "question": "How many MW of battery storage came online in the Southwest Power Pool in 2025?"},
+ {"key": "w5", "question": "How many MW of battery storage were added in ERCOT in 2025 against CAISO?"},
+ {"key": "w6", "question": "How many MW of battery storage were added in ERCOT in Texas in 2025?"},
+ {"key": "w7", "question": "How many MW of battery storage were operating in ERCOT at the end of 2025?"}
+]

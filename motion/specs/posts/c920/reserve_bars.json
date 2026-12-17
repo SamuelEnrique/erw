@@ -1,0 +1,93 @@
+{
+ "id": "reserve_bars",
+ "kind": "bars",
+ "title": "What Texas's grid paid a day ahead to hold power in reserve (responsive reserve): 2023, 2025 and 2026",
+ "titleLines": 3,
+ "source": "Source: ERCOT (day-ahead market clearing prices for capacity) via ERW (ercot_as_prices_monthly). Responsive reserve, US dollars for each megawatt held for an hour, January to October of each year, the monthly means weighted by hours. ERCOT's market changed on 5 December 2025.",
+ "rows": [
+  {
+   "label": "2023",
+   "value": 24.4985,
+   "display": "$24.50",
+   "tone": "ink",
+   "tick": true,
+   "name": "Jan to Oct 2023"
+  },
+  {
+   "label": "2025, before the change",
+   "value": 2.7886,
+   "display": "$2.79",
+   "tone": "ink",
+   "tick": true,
+   "name": "Jan to Oct 2025, before the change"
+  },
+  {
+   "label": "2026",
+   "value": 1.6101,
+   "display": "$1.61",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Jan to Oct 2026"
+  }
+ ],
+ "yMax": 30,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 30,
+   "label": "$30"
+  }
+ ],
+ "ticker": {
+  "prefix": "$",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "a MW an hour, responsive reserve:"
+ },
+ "tickerIn": false,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q446",
+  "usd_per_mw_hour": {
+   "2023": 24.498470089102128,
+   "2025": 2.788629814941741,
+   "2026": 1.6100611861755085
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
+ },
+ "frames": 300,
+ "notes": [
+  {
+   "i": 1,
+   "text": [
+    "ERCOT's market",
+    "changed on",
+    "5 December 2025"
+   ],
+   "dx": 0,
+   "dy": -150,
+   "anchor": "center",
+   "tone": "ink",
+   "mended": true
+  }
+ ]
+}

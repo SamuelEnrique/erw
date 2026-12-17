@@ -1,0 +1,16 @@
+# Chain 920, q1020: In the UK's list of major power stations of October 2026, which fuel holds the most capacity, and how many coal stations are left?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:41:32Z
+# Careful: In part: DUKES table 5.11 (the UK's major power stations) as held, its list dated 31 May 2026; capacity as given, by primary fuel.
+# desnz_uk_power_stations: Retrieved: 20261025T182127Z (UTC) by warehouse/connectors/desnz_dukes_power_stations.py; the workbook retrieved 2026-10-25T17:09:21Z; last modified 2026-07-29T17:20:27Z
+# desnz_uk_power_stations: Source: desnz:dukes_5_11_power_stations Department for Energy Security and Net Zero, Digest of UK Energy Statistics (DUKES) 2026, table 5.11, Power stations in the United Kingdom
+# desnz_uk_power_stations: File holds 1364 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_power_stations,dukes:Biomass,"capacity_mw, sum",2026-05-31T00:00:00Z,3316.316,the list of 31 May 2026 (MW),Biomass
+desnz_uk_power_stations,dukes:Diesel/Gas Oil,"capacity_mw, sum",2026-05-31T00:00:00Z,1044.2,the list of 31 May 2026 (MW),Diesel/Gas Oil
+desnz_uk_power_stations,dukes:Hydro,"capacity_mw, sum",2026-05-31T00:00:00Z,1466.547,the list of 31 May 2026 (MW),Hydro
+desnz_uk_power_stations,dukes:MSW,"capacity_mw, sum",2026-05-31T00:00:00Z,522.0,the list of 31 May 2026 (MW),MSW
+desnz_uk_power_stations,dukes:Natural Gas,"capacity_mw, sum",2026-05-31T00:00:00Z,33676.0,the list of 31 May 2026 (MW),Natural Gas
+desnz_uk_power_stations,dukes:Nuclear,"capacity_mw, sum",2026-05-31T00:00:00Z,5883.0,the list of 31 May 2026 (MW),Nuclear
+desnz_uk_power_stations,dukes:Pumped hydro,"capacity_mw, sum",2026-05-31T00:00:00Z,2900.0,the list of 31 May 2026 (MW),Pumped hydro
+desnz_uk_power_stations,dukes:Solar,"capacity_mw, sum",2026-05-31T00:00:00Z,6453.982265,the list of 31 May 2026 (MW),Solar
+desnz_uk_power_stations,dukes:Wind,"capacity_mw, sum",2026-05-31T00:00:00Z,29837.4934,the list of 31 May 2026 (MW),Wind

@@ -1,0 +1,23 @@
+# Chain 920, q661: How much less electricity did New York City use on Christmas Day 2025 than on an ordinary December weekday?
+# Built by docs/state/c920/answers/build_aj.py, 2026-12-16T14:31:49Z
+# Careful: EIA-930's hourly demand of NYISO's zone J (New York City), each hour's mean MW, summed over Eastern days. Ordinary weekdays: Monday to Friday, 1 to 19 December 2025, before the holiday week (15 days). Weather is not taken out: the table holds none. Rows: each Eastern day's sum of its 24 hours, MWh.
+# eia930_subba_demand_hourly_2025: Retrieved: 20261022T015855Z (UTC) by warehouse/connectors/eia930_subba.py; 0 requests of 89
+# eia930_subba_demand_hourly_2025: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion (API v2, route electricity/rto/region-sub-ba-data), https://www.eia.gov/electricity/gridmonitor/
+# eia930_subba_demand_hourly_2025: File holds 723617 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-25T05:00:00Z,122794.0,x,2025-12-25
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-01T05:00:00Z,132970.0,wk,2025-12-01
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-02T05:00:00Z,137425.0,wk,2025-12-02
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-03T05:00:00Z,136527.0,wk,2025-12-03
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-04T05:00:00Z,139434.0,wk,2025-12-04
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-05T05:00:00Z,147435.0,wk,2025-12-05
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-08T05:00:00Z,146131.0,wk,2025-12-08
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-09T05:00:00Z,150030.0,wk,2025-12-09
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-10T05:00:00Z,141653.0,wk,2025-12-10
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-11T05:00:00Z,143177.0,wk,2025-12-11
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-12T05:00:00Z,147153.0,wk,2025-12-12
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-15T05:00:00Z,157271.0,wk,2025-12-15
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-16T05:00:00Z,152679.0,wk,2025-12-16
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-17T05:00:00Z,145427.0,wk,2025-12-17
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-18T05:00:00Z,136894.0,wk,2025-12-18
+eia930_subba_demand_hourly_2025,eia930_subba:NYIS:ZONJ,demand_mwh_local_day,2025-12-19T05:00:00Z,133820.0,wk,2025-12-19

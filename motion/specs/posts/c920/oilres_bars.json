@@ -1,0 +1,74 @@
+{
+ "id": "oilres_bars",
+ "kind": "bars",
+ "title": "America's proved oil reserves at the end of 1977, the oil pumped since, and the reserves at the end of 2021",
+ "titleLines": 3,
+ "source": "Source: EIA (U.S. Crude Oil and Natural Gas Proved Reserves) via ERW (eia_crude_reserves_annual). Proved reserves of crude oil and lease condensate at the year's end, and the production of 1978 to 2021 summed, the US. 2021 is the newest year the ERW holds.",
+ "rows": [
+  {
+   "label": "Reserves, end of 1977",
+   "value": 31.78,
+   "display": "31.8 bn barrels",
+   "tone": "mark",
+   "tick": true,
+   "name": "Proved reserves, end of 1977"
+  },
+  {
+   "label": "Pumped, 1978 to 2021",
+   "value": 111.355,
+   "display": "111.4 bn barrels",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Pumped, 1978 to 2021"
+  },
+  {
+   "label": "Reserves, end of 2021",
+   "value": 41.151,
+   "display": "41.2 bn barrels",
+   "tone": "ink",
+   "tick": true,
+   "name": "Proved reserves, end of 2021"
+  }
+ ],
+ "yMax": 120,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 50,
+   "label": "50"
+  },
+  {
+   "v": 100,
+   "label": "100"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "billion barrels of oil:"
+ },
+ "tickerIn": false,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q386",
+  "kbbl": {
+   "reserves_1977": 31780000.0,
+   "production_1978_2021": 111355000.0,
+   "reserves_2021": 41151000.0
+  },
+  "layout_mended": "mend_layout_s_to_y.py, 16 December 2026: layout only (titleLines, ticker unit and words, tick and bar labels, endAt, noBand)"
+ },
+ "frames": 300
+}

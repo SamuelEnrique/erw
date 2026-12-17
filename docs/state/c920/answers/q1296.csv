@@ -1,0 +1,21 @@
+# Chain 920, q1296: Which American grid's own generation grew the most from January to September 2026, against the same months of 2019?
+# Built by docs/state/c920/answers/build_bo.py, 2026-12-17T04:03:25Z
+# Careful: EIA-930 as the ERW balances it for the seven grids it balances (ERCOT, PJM, MISO, SPP, ISO New England, California and New York): demand on all days less net imports on all days, January to September; what the grid made for itself, its own use included. The other grids are not balanced in the table.
+# ba_supply_monthly: Retrieved: 20261002T230348Z (UTC) by warehouse/derived/ba_supply.py
+# ba_supply_monthly: Source: erw:ba_supply ERW derived table, who supplies a grid (docs/methods/grid_network.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_network.md
+# ba_supply_monthly: File holds 158503 rows, 2019-01-01T00:00:00Z to 2026-09-01T00:00:00Z, rewritten by this run.
+table,entity,variable,ts_utc,value,role,label
+ba_supply_monthly,eia930:ERCO,own_generation_jan_sep,2019-01-01T00:00:00Z,295708150.0,"ERCO: demand less net imports, all days, January to September (MWh)",eia930:ERCO 2019
+ba_supply_monthly,eia930:ERCO,own_generation_jan_sep,2026-01-01T00:00:00Z,390531297.0,"ERCO: demand less net imports, all days, January to September (MWh)",eia930:ERCO 2026
+ba_supply_monthly,eia930:PJM,own_generation_jan_sep,2019-01-01T00:00:00Z,625471890.0,"PJM: demand less net imports, all days, January to September (MWh)",eia930:PJM 2019
+ba_supply_monthly,eia930:PJM,own_generation_jan_sep,2026-01-01T00:00:00Z,676648832.0,"PJM: demand less net imports, all days, January to September (MWh)",eia930:PJM 2026
+ba_supply_monthly,eia930:MISO,own_generation_jan_sep,2019-01-01T00:00:00Z,456914913.0,"MISO: demand less net imports, all days, January to September (MWh)",eia930:MISO 2019
+ba_supply_monthly,eia930:MISO,own_generation_jan_sep,2026-01-01T00:00:00Z,504018466.0,"MISO: demand less net imports, all days, January to September (MWh)",eia930:MISO 2026
+ba_supply_monthly,eia930:SWPP,own_generation_jan_sep,2019-01-01T00:00:00Z,207741774.0,"SWPP: demand less net imports, all days, January to September (MWh)",eia930:SWPP 2019
+ba_supply_monthly,eia930:SWPP,own_generation_jan_sep,2026-01-01T00:00:00Z,238206250.0,"SWPP: demand less net imports, all days, January to September (MWh)",eia930:SWPP 2026
+ba_supply_monthly,eia930:ISNE,own_generation_jan_sep,2019-01-01T00:00:00Z,72375569.0,"ISNE: demand less net imports, all days, January to September (MWh)",eia930:ISNE 2019
+ba_supply_monthly,eia930:ISNE,own_generation_jan_sep,2026-01-01T00:00:00Z,83163853.0,"ISNE: demand less net imports, all days, January to September (MWh)",eia930:ISNE 2026
+ba_supply_monthly,eia930:CISO,own_generation_jan_sep,2019-01-01T00:00:00Z,115663328.0,"CISO: demand less net imports, all days, January to September (MWh)",eia930:CISO 2019
+ba_supply_monthly,eia930:CISO,own_generation_jan_sep,2026-01-01T00:00:00Z,123790581.0,"CISO: demand less net imports, all days, January to September (MWh)",eia930:CISO 2026
+ba_supply_monthly,eia930:NYIS,own_generation_jan_sep,2019-01-01T00:00:00Z,98943645.0,"NYIS: demand less net imports, all days, January to September (MWh)",eia930:NYIS 2019
+ba_supply_monthly,eia930:NYIS,own_generation_jan_sep,2026-01-01T00:00:00Z,100684917.0,"NYIS: demand less net imports, all days, January to September (MWh)",eia930:NYIS 2026

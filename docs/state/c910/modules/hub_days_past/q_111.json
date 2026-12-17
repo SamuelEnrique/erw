@@ -1,0 +1,8 @@
+[
+ {"key": "na02", "question": "On how many days of 2025 did the day-ahead price at ERCOT's South hub go above $250/MWh in at least one hour?"},
+ {"key": "d2", "question": "On how many days of 2024 was the real-time price at ERCOT's West hub below zero?"},
+ {"key": "d3", "question": "How many days of 2025 had a day-ahead price at ERCOT's North hub?"},
+ {"key": "d4", "question": "In how many hours of 2025 was the day-ahead price at ERCOT's South hub above $250/MWh?"},
+ {"key": "ma08", "question": "In how many hours of 2025 did the day-ahead price at ERCOT's West hub go below zero?"},
+ {"key": "d6", "question": "In how many hours of 2025 was the price at ERCOT's West hub below zero?"}
+]

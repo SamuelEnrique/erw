@@ -1,0 +1,167 @@
+{
+ "id": "subregion_growth_bars",
+ "kind": "bars",
+ "title": "The ten EIA grid sub-regions where average demand grew the most from 2019 to 2025",
+ "titleLines": 3,
+ "source": "Bars are labelled with EIA's codes; each bar's name gives EIA's name. Average demand over the hours EIA gives in each year, MW; weather is not removed. Sub-regions are EIA's, with EIA's names; 71 hold both 2019 and 2025. Source: U.S. EIA, Hourly Electric Grid Monitor (EIA-930), demand by subregion, via ERW (subregion_demand_growth).",
+ "rows": [
+  {
+   "label": "GRDA",
+   "value": 42.18783292013808,
+   "display": "42%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Grand River Dam Authority (Southwest Power Pool): 673 MW in 2019, 958 MW in 2025"
+  },
+  {
+   "label": "OPPD",
+   "value": 39.2780787294468,
+   "display": "39%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Omaha Public Power District (Southwest Power Pool): 1,360 MW in 2019, 1,894 MW in 2025"
+  },
+  {
+   "label": "DOM",
+   "value": 31.79065821185294,
+   "display": "32%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Dominion Virginia Power zone (PJM Interconnection, LLC): 11,687 MW in 2019, 15,402 MW in 2025"
+  },
+  {
+   "label": "OKGE",
+   "value": 20.156593075858886,
+   "display": "20%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Oklahoma Gas and Electric Co. (Southwest Power Pool): 3,866 MW in 2019, 4,645 MW in 2025"
+  },
+  {
+   "label": "NPPD",
+   "value": 16.716757165902663,
+   "display": "17%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Nebraska Public Power District (Southwest Power Pool): 1,865 MW in 2019, 2,177 MW in 2025"
+  },
+  {
+   "label": "WAUE",
+   "value": 16.013365297116454,
+   "display": "16%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Western Area Power Upper Great Plains East (Southwest Power Pool): 3,498 MW in 2019, 4,058 MW in 2025"
+  },
+  {
+   "label": "RECO",
+   "value": 14.203317371419022,
+   "display": "14%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Rockland Electric (East) zone (PJM Interconnection, LLC): 151 MW in 2019, 172 MW in 2025"
+  },
+  {
+   "label": "PNM",
+   "value": 12.885195996503306,
+   "display": "13%",
+   "tone": "mark",
+   "tick": true,
+   "name": "PNM System Firm Load (Public Service Company of New Mexico): 1,039 MW in 2019, 1,173 MW in 2025"
+  },
+  {
+   "label": "SPS",
+   "value": 11.306343931000784,
+   "display": "11%",
+   "tone": "mark",
+   "tick": true,
+   "name": "Southwestern Public Service Company (Southwest Power Pool): 3,869 MW in 2019, 4,306 MW in 2025"
+  },
+  {
+   "label": "EKPC",
+   "value": 11.026583790250521,
+   "display": "11%",
+   "tone": "mark",
+   "tick": true,
+   "name": "East Kentucky Power Cooperative zone (PJM Interconnection, LLC): 1,512 MW in 2019, 1,679 MW in 2025"
+  }
+ ],
+ "yMax": 45,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 15,
+   "label": "15"
+  },
+  {
+   "v": 30,
+   "label": "30"
+  },
+  {
+   "v": 45,
+   "label": "45%"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "growth in average demand,"
+ },
+ "notes": [
+  {
+   "i": 2,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "Dominion: 15.4 GW"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 3
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1469",
+  "growth_pct": {
+   "eia930_subba:SWPP:GRDA": 42.18783292013808,
+   "eia930_subba:SWPP:OPPD": 39.2780787294468,
+   "eia930_subba:PJM:DOM": 31.79065821185294,
+   "eia930_subba:SWPP:OKGE": 20.156593075858886,
+   "eia930_subba:SWPP:NPPD": 16.716757165902663,
+   "eia930_subba:SWPP:WAUE": 16.013365297116454,
+   "eia930_subba:PJM:RECO": 14.203317371419022,
+   "eia930_subba:PNM:PNM": 12.885195996503306,
+   "eia930_subba:SWPP:SPS": 11.306343931000784,
+   "eia930_subba:PJM:EKPC": 11.026583790250521
+  },
+  "names": {
+   "eia930_subba:SWPP:GRDA": "Grand River Dam Authority (Southwest Power Pool)",
+   "eia930_subba:SWPP:OPPD": "Omaha Public Power District (Southwest Power Pool)",
+   "eia930_subba:PJM:DOM": "Dominion Virginia Power zone (PJM Interconnection, LLC)",
+   "eia930_subba:SWPP:OKGE": "Oklahoma Gas and Electric Co. (Southwest Power Pool)",
+   "eia930_subba:SWPP:NPPD": "Nebraska Public Power District (Southwest Power Pool)",
+   "eia930_subba:SWPP:WAUE": "Western Area Power Upper Great Plains East (Southwest Power Pool)",
+   "eia930_subba:PJM:RECO": "Rockland Electric (East) zone (PJM Interconnection, LLC)",
+   "eia930_subba:PNM:PNM": "PNM System Firm Load (Public Service Company of New Mexico)",
+   "eia930_subba:SWPP:SPS": "Southwestern Public Service Company (Southwest Power Pool)",
+   "eia930_subba:PJM:EKPC": "East Kentucky Power Cooperative zone (PJM Interconnection, LLC)"
+  }
+ }
+}

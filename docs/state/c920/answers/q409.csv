@@ -1,0 +1,104 @@
+# Chain 920, q409: How much biodiesel and renewable diesel went into America's fuel in 2025, against ten years ago?
+# Built by docs/state/c920/answers/build_w.py, 2026-12-16T05:51:42Z
+# Careful: EPA, Renewable Fuel Standard, the volume produced or imported under the standard (gallons), every D code and fuel category EPA names biodiesel or renewable diesel, 2015 and 2025. What the standard counts, which is close to what was blended but not the same.
+# epa_rfs_fuel_annual: Retrieved: 20261023T184631Z (UTC) by warehouse/connectors/epa_rfs_rins.py
+# epa_rfs_fuel_annual: Source: epa:rfs_emts U.S. Environmental Protection Agency, Public Data for the Renewable Fuel Standard (EMTS), https://www.epa.gov/fuels-registration-reporting-and-compliance-help/public-data-renewable-fuel-standard
+# epa_rfs_fuel_annual: File holds 568 rows, one snapshot; the previous file held 568 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2010-01-01T00:00:00Z,214443356.0,biodiesel2010,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2011-01-01T00:00:00Z,1077377519.0,biodiesel2011,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2012-01-01T00:00:00Z,1056430771.0,biodiesel2012,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2013-01-01T00:00:00Z,1534402079.0,biodiesel2013,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2014-01-01T00:00:00Z,1435538716.0,biodiesel2014,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2015-01-01T00:00:00Z,1515484489.0,biodiesel2015,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2016-01-01T00:00:00Z,2194392940.0,biodiesel2016,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2017-01-01T00:00:00Z,2050164384.0,biodiesel2017,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2018-01-01T00:00:00Z,2030262144.0,biodiesel2018,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2019-01-01T00:00:00Z,1898503952.0,biodiesel2019,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2020-01-01T00:00:00Z,2034367312.0,biodiesel2020,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2021-01-01T00:00:00Z,1913078061.0,biodiesel2021,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2022-01-01T00:00:00Z,1860623744.0,biodiesel2022,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2023-01-01T00:00:00Z,2177646612.0,biodiesel2023,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2024-01-01T00:00:00Z,2064657326.0,biodiesel2024,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2025-01-01T00:00:00Z,1140665940.0,biodiesel2025,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:20,batch_volume,2026-01-01T00:00:00Z,1131859376.0,biodiesel2026,Biodiesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2010-01-01T00:00:00Z,719081.0,renewable_diesel2010,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2011-01-01T00:00:00Z,30289409.0,renewable_diesel2011,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2012-01-01T00:00:00Z,80137187.0,renewable_diesel2012,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2013-01-01T00:00:00Z,230487597.0,renewable_diesel2013,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2014-01-01T00:00:00Z,320234128.0,renewable_diesel2014,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2015-01-01T00:00:00Z,303334791.0,renewable_diesel2015,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2016-01-01T00:00:00Z,420850390.0,renewable_diesel2016,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2017-01-01T00:00:00Z,453469386.0,renewable_diesel2017,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2018-01-01T00:00:00Z,485214370.0,renewable_diesel2018,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2019-01-01T00:00:00Z,759487421.0,renewable_diesel2019,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2020-01-01T00:00:00Z,838736064.0,renewable_diesel2020,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2021-01-01T00:00:00Z,1155772960.0,renewable_diesel2021,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2022-01-01T00:00:00Z,1691041807.0,renewable_diesel2022,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2023-01-01T00:00:00Z,2221469925.0,renewable_diesel2023,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2024-01-01T00:00:00Z,2979576155.0,renewable_diesel2024,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2025-01-01T00:00:00Z,2700565368.0,renewable_diesel2025,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:40,batch_volume,2026-01-01T00:00:00Z,2392154322.0,renewable_diesel2026,Non-ester Renewable Diesel (EV 1.7); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:41,batch_volume,2010-01-01T00:00:00Z,240476.0,renewable_diesel2010,Non-ester Renewable Diesel (EV 1.6); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:41,batch_volume,2011-01-01T00:00:00Z,14892088.0,renewable_diesel2011,Non-ester Renewable Diesel (EV 1.6); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:41,batch_volume,2012-01-01T00:00:00Z,9371937.0,renewable_diesel2012,Non-ester Renewable Diesel (EV 1.6); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:41,batch_volume,2013-01-01T00:00:00Z,28912259.0,renewable_diesel2013,Non-ester Renewable Diesel (EV 1.6); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:41,batch_volume,2014-01-01T00:00:00Z,7456331.0,renewable_diesel2014,Non-ester Renewable Diesel (EV 1.6); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:41,batch_volume,2015-01-01T00:00:00Z,4298593.0,renewable_diesel2015,Non-ester Renewable Diesel (EV 1.6); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:41,batch_volume,2019-01-01T00:00:00Z,2375605.0,renewable_diesel2019,Non-ester Renewable Diesel (EV 1.6); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:41,batch_volume,2020-01-01T00:00:00Z,3386579.0,renewable_diesel2020,Non-ester Renewable Diesel (EV 1.6); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:41,batch_volume,2021-01-01T00:00:00Z,19006187.0,renewable_diesel2021,Non-ester Renewable Diesel (EV 1.6); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:41,batch_volume,2022-01-01T00:00:00Z,59788322.0,renewable_diesel2022,Non-ester Renewable Diesel (EV 1.6); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:41,batch_volume,2023-01-01T00:00:00Z,555102712.0,renewable_diesel2023,Non-ester Renewable Diesel (EV 1.6); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:41,batch_volume,2024-01-01T00:00:00Z,525408710.0,renewable_diesel2024,Non-ester Renewable Diesel (EV 1.6); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:41,batch_volume,2025-01-01T00:00:00Z,232729703.0,renewable_diesel2025,Non-ester Renewable Diesel (EV 1.6); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:42,batch_volume,2011-01-01T00:00:00Z,140177.0,renewable_diesel2011,Non-ester Renewable Diesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:42,batch_volume,2012-01-01T00:00:00Z,959282.0,renewable_diesel2012,Non-ester Renewable Diesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:42,batch_volume,2013-01-01T00:00:00Z,502934.0,renewable_diesel2013,Non-ester Renewable Diesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d4:42,batch_volume,2014-01-01T00:00:00Z,205293.0,renewable_diesel2014,Non-ester Renewable Diesel (EV 1.5); Biomass-Based Diesel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2010-01-01T00:00:00Z,2641962.0,renewable_diesel2010,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2011-01-01T00:00:00Z,4536038.0,renewable_diesel2011,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2012-01-01T00:00:00Z,10038332.0,renewable_diesel2012,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2013-01-01T00:00:00Z,41266830.0,renewable_diesel2013,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2014-01-01T00:00:00Z,8604718.0,renewable_diesel2014,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2015-01-01T00:00:00Z,4979775.0,renewable_diesel2015,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2016-01-01T00:00:00Z,4666016.0,renewable_diesel2016,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2017-01-01T00:00:00Z,5147237.0,renewable_diesel2017,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2018-01-01T00:00:00Z,23607885.0,renewable_diesel2018,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2019-01-01T00:00:00Z,34293809.0,renewable_diesel2019,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2020-01-01T00:00:00Z,50596671.0,renewable_diesel2020,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2021-01-01T00:00:00Z,62444807.0,renewable_diesel2021,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2022-01-01T00:00:00Z,75967064.0,renewable_diesel2022,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2023-01-01T00:00:00Z,72161104.0,renewable_diesel2023,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2024-01-01T00:00:00Z,67323599.0,renewable_diesel2024,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2025-01-01T00:00:00Z,41590431.0,renewable_diesel2025,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:40,batch_volume,2026-01-01T00:00:00Z,54850654.0,renewable_diesel2026,Non-ester Renewable Diesel (EV 1.7); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:41,batch_volume,2010-01-01T00:00:00Z,5175074.0,renewable_diesel2010,Non-ester Renewable Diesel (EV 1.6); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:41,batch_volume,2011-01-01T00:00:00Z,12183578.0,renewable_diesel2011,Non-ester Renewable Diesel (EV 1.6); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:41,batch_volume,2012-01-01T00:00:00Z,2167286.0,renewable_diesel2012,Non-ester Renewable Diesel (EV 1.6); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:41,batch_volume,2013-01-01T00:00:00Z,11612.0,renewable_diesel2013,Non-ester Renewable Diesel (EV 1.6); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d5:41,batch_volume,2014-01-01T00:00:00Z,300.0,renewable_diesel2014,Non-ester Renewable Diesel (EV 1.6); Advanced Biofuel
+epa_rfs_fuel_annual,epa_rfs:d6:20,batch_volume,2010-01-01T00:00:00Z,12519647.0,biodiesel2010,Biodiesel (EV 1.5); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:20,batch_volume,2011-01-01T00:00:00Z,4172383.0,biodiesel2011,Biodiesel (EV 1.5); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:20,batch_volume,2012-01-01T00:00:00Z,745678.0,biodiesel2012,Biodiesel (EV 1.5); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:20,batch_volume,2013-01-01T00:00:00Z,36778740.0,biodiesel2013,Biodiesel (EV 1.5); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:20,batch_volume,2014-01-01T00:00:00Z,53184482.0,biodiesel2014,Biodiesel (EV 1.5); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:20,batch_volume,2015-01-01T00:00:00Z,74453091.0,biodiesel2015,Biodiesel (EV 1.5); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:20,batch_volume,2016-01-01T00:00:00Z,112882497.0,biodiesel2016,Biodiesel (EV 1.5); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:20,batch_volume,2018-01-01T00:00:00Z,331927.0,biodiesel2018,Biodiesel (EV 1.5); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:20,batch_volume,2019-01-01T00:00:00Z,11178.0,biodiesel2019,Biodiesel (EV 1.5); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:20,batch_volume,2023-01-01T00:00:00Z,9310804.0,biodiesel2023,Biodiesel (EV 1.5); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:20,batch_volume,2024-01-01T00:00:00Z,15172254.0,biodiesel2024,Biodiesel (EV 1.5); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:20,batch_volume,2025-01-01T00:00:00Z,102606.0,biodiesel2025,Biodiesel (EV 1.5); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:40,batch_volume,2013-01-01T00:00:00Z,115504168.0,renewable_diesel2013,Non-ester Renewable Diesel (EV 1.7); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:40,batch_volume,2014-01-01T00:00:00Z,151391926.0,renewable_diesel2014,Non-ester Renewable Diesel (EV 1.7); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:40,batch_volume,2015-01-01T00:00:00Z,200531415.0,renewable_diesel2015,Non-ester Renewable Diesel (EV 1.7); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:40,batch_volume,2016-01-01T00:00:00Z,165657065.0,renewable_diesel2016,Non-ester Renewable Diesel (EV 1.7); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:40,batch_volume,2017-01-01T00:00:00Z,144107197.0,renewable_diesel2017,Non-ester Renewable Diesel (EV 1.7); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:40,batch_volume,2018-01-01T00:00:00Z,106508829.0,renewable_diesel2018,Non-ester Renewable Diesel (EV 1.7); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:40,batch_volume,2019-01-01T00:00:00Z,116353451.0,renewable_diesel2019,Non-ester Renewable Diesel (EV 1.7); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:40,batch_volume,2020-01-01T00:00:00Z,76268925.0,renewable_diesel2020,Non-ester Renewable Diesel (EV 1.7); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:40,batch_volume,2021-01-01T00:00:00Z,79217986.0,renewable_diesel2021,Non-ester Renewable Diesel (EV 1.7); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:40,batch_volume,2022-01-01T00:00:00Z,74962365.0,renewable_diesel2022,Non-ester Renewable Diesel (EV 1.7); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:40,batch_volume,2023-01-01T00:00:00Z,60044033.0,renewable_diesel2023,Non-ester Renewable Diesel (EV 1.7); Renewable Fuel
+epa_rfs_fuel_annual,epa_rfs:d6:40,batch_volume,2024-01-01T00:00:00Z,147171.0,renewable_diesel2024,Non-ester Renewable Diesel (EV 1.7); Renewable Fuel

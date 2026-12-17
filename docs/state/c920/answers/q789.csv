@@ -1,0 +1,20 @@
+# Chain 920, q789: Where in Texas did power sell furthest below the hub price over the latest year held?
+# Built by docs/state/c920/answers/build_ap.py, 2026-12-16T18:28:18Z
+# Careful: Answered in part: the table holds the spread of ERCOT's settlement points' basis to the hub average by month and class, not the points by name. The 10th percentile of the points' monthly mean daily basis (USD/MWh), day-ahead, October 2025 to October 2026.
+# node_basis_summary: Retrieved: 20261215T173222Z (UTC) by warehouse/derived/node_basis.py
+# node_basis_summary: Source: erw:node_basis ERW derived table, the node basis (docs/methods/node_basis.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/node_basis.md
+# node_basis_summary: File holds 1428 rows, 2025-10-01T00:00:00Z to 2026-12-01T00:00:00Z. This run wrote 1428 rows: 1428 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2025-10-01T00:00:00Z,-5.6764,p10,2025-10
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2025-11-01T00:00:00Z,-6.9337,p10,2025-11
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2025-12-01T00:00:00Z,-5.0056,p10,2025-12
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2026-01-01T00:00:00Z,-28.5602,p10,2026-01
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2026-02-01T00:00:00Z,-4.0561,p10,2026-02
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2026-03-01T00:00:00Z,-9.7869,p10,2026-03
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2026-04-01T00:00:00Z,-9.996,p10,2026-04
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2026-05-01T00:00:00Z,-5.714,p10,2026-05
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2026-06-01T00:00:00Z,-6.5451,p10,2026-06
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2026-07-01T00:00:00Z,-4.9791,p10,2026-07
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2026-08-01T00:00:00Z,-5.129,p10,2026-08
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2026-09-01T00:00:00Z,-3.2728,p10,2026-09
+node_basis_summary,ercot:HB_HUBAVG,dam_all_basis_p10,2026-10-01T00:00:00Z,-4.2277,p10,2026-10

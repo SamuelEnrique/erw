@@ -1,0 +1,35 @@
+# Chain 920, q804: In which EU country do homes use the most electricity, and how much against the EU as a whole?
+# Built by docs/state/c920/answers/build_aq.py, 2026-12-16T18:36:09Z
+# Careful: Eurostat's final electricity consumption of households (nrg_d_hhq, FC_OTH_HH_E), MWh, the newest year held for the EU27_2020 aggregate; the 27 members ranked; space heating is Eurostat's end use FC_OTH_HH_E_SH.
+# eurostat_household_electricity_annual: Retrieved: 20261026T031957Z (UTC) by warehouse/connectors/eurostat_household_electricity.py; the file retrieved 2026-10-26T03:16:41Z
+# eurostat_household_electricity_annual: Source: eurostat:nrg_d_hhq Eurostat, Disaggregated final energy consumption in households, quantities (nrg_d_hhq), https://ec.europa.eu/eurostat/databrowser/view/nrg_d_hhq/default/table
+# eurostat_household_electricity_annual: File holds 3150 rows, 2010-01-01T00:00:00Z to 2024-01-01T00:00:00Z. This run wrote 3150 rows: 3150 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_household_electricity_annual,eurostat_household_electricity:FR,household_electricity_mwh,2024-01-01T00:00:00Z,150939777.0,country,FR
+eurostat_household_electricity_annual,eurostat_household_electricity:DE,household_electricity_mwh,2024-01-01T00:00:00Z,132438000.0,country,DE
+eurostat_household_electricity_annual,eurostat_household_electricity:ES,household_electricity_mwh,2024-01-01T00:00:00Z,75158037.0,country,ES
+eurostat_household_electricity_annual,eurostat_household_electricity:IT,household_electricity_mwh,2024-01-01T00:00:00Z,65822157.0,country,IT
+eurostat_household_electricity_annual,eurostat_household_electricity:SE,household_electricity_mwh,2024-01-01T00:00:00Z,39772000.0,country,SE
+eurostat_household_electricity_annual,eurostat_household_electricity:PL,household_electricity_mwh,2024-01-01T00:00:00Z,32523655.0,country,PL
+eurostat_household_electricity_annual,eurostat_household_electricity:FI,household_electricity_mwh,2024-01-01T00:00:00Z,22289000.0,country,FI
+eurostat_household_electricity_annual,eurostat_household_electricity:AT,household_electricity_mwh,2024-01-01T00:00:00Z,21851768.0,country,AT
+eurostat_household_electricity_annual,eurostat_household_electricity:NL,household_electricity_mwh,2024-01-01T00:00:00Z,21635562.0,country,NL
+eurostat_household_electricity_annual,eurostat_household_electricity:EL,household_electricity_mwh,2024-01-01T00:00:00Z,17243501.0,country,EL
+eurostat_household_electricity_annual,eurostat_household_electricity:BE,household_electricity_mwh,2024-01-01T00:00:00Z,16315200.0,country,BE
+eurostat_household_electricity_annual,eurostat_household_electricity:CZ,household_electricity_mwh,2024-01-01T00:00:00Z,15634580.0,country,CZ
+eurostat_household_electricity_annual,eurostat_household_electricity:PT,household_electricity_mwh,2024-01-01T00:00:00Z,14767429.0,country,PT
+eurostat_household_electricity_annual,eurostat_household_electricity:RO,household_electricity_mwh,2024-01-01T00:00:00Z,13907328.0,country,RO
+eurostat_household_electricity_annual,eurostat_household_electricity:BG,household_electricity_mwh,2024-01-01T00:00:00Z,12908037.0,country,BG
+eurostat_household_electricity_annual,eurostat_household_electricity:HU,household_electricity_mwh,2024-01-01T00:00:00Z,12876112.0,country,HU
+eurostat_household_electricity_annual,eurostat_household_electricity:DK,household_electricity_mwh,2024-01-01T00:00:00Z,10293428.0,country,DK
+eurostat_household_electricity_annual,eurostat_household_electricity:IE,household_electricity_mwh,2024-01-01T00:00:00Z,8370999.0,country,IE
+eurostat_household_electricity_annual,eurostat_household_electricity:HR,household_electricity_mwh,2024-01-01T00:00:00Z,6409420.0,country,HR
+eurostat_household_electricity_annual,eurostat_household_electricity:SK,household_electricity_mwh,2024-01-01T00:00:00Z,5764000.0,country,SK
+eurostat_household_electricity_annual,eurostat_household_electricity:SI,household_electricity_mwh,2024-01-01T00:00:00Z,4249454.0,country,SI
+eurostat_household_electricity_annual,eurostat_household_electricity:LT,household_electricity_mwh,2024-01-01T00:00:00Z,3259200.0,country,LT
+eurostat_household_electricity_annual,eurostat_household_electricity:EE,household_electricity_mwh,2024-01-01T00:00:00Z,2345000.0,country,EE
+eurostat_household_electricity_annual,eurostat_household_electricity:CY,household_electricity_mwh,2024-01-01T00:00:00Z,1876349.0,country,CY
+eurostat_household_electricity_annual,eurostat_household_electricity:LV,household_electricity_mwh,2024-01-01T00:00:00Z,1740351.0,country,LV
+eurostat_household_electricity_annual,eurostat_household_electricity:MT,household_electricity_mwh,2024-01-01T00:00:00Z,1086336.0,country,MT
+eurostat_household_electricity_annual,eurostat_household_electricity:LU,household_electricity_mwh,2024-01-01T00:00:00Z,881256.0,country,LU
+eurostat_household_electricity_annual,eurostat_household_electricity:EU27_2020,household_electricity_mwh,2024-01-01T00:00:00Z,712357936.0,eu,EU27_2020

@@ -1,0 +1,37 @@
+# Chain 920, q868: What did natural gas cost at Henry Hub in the first days of December 2026, against the same days of 2025?
+# Built by docs/state/c920/answers/build_at.py, 2026-12-16T19:55:35Z
+# Careful: EIA's Henry Hub natural gas spot price, USD per MMBtu (wholesale): the mean of the trading days of 1 to 8 December (the last day held), each year held from 1997.
+# eia_fuel_spot_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows
+# eia_fuel_spot_prices: Retrieved: 20261211T145155Z (UTC) by warehouse/connectors/eia_fuels.py via the EIA API v2
+# eia_fuel_spot_prices: Source: eia:natural-gas/pri/fut Natural Gas Spot and Futures Prices (NYMEX), daily, https://www.eia.gov/dnav/ng/ng_pri_fut_s1_d.htm
+table,entity,variable,ts_utc,value,role,label
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,1997-12-01T00:00:00Z,2.4766666666666666,year,1997
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,1998-12-01T00:00:00Z,1.3833333333333335,year,1998
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,1999-12-01T00:00:00Z,2.1816666666666666,year,1999
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2000-12-01T00:00:00Z,7.888333333333333,year,2000
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2001-12-01T00:00:00Z,1.982,year,2001
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2002-12-01T00:00:00Z,4.311999999999999,year,2002
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2003-12-01T00:00:00Z,5.658333333333334,year,2003
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2004-12-01T00:00:00Z,6.261666666666667,year,2004
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2005-12-01T00:00:00Z,13.594999999999999,year,2005
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2006-12-01T00:00:00Z,7.66,year,2006
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2007-12-01T00:00:00Z,7.122,year,2007
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2008-12-01T00:00:00Z,6.318333333333334,year,2008
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2009-12-01T00:00:00Z,4.658333333333333,year,2009
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2010-12-01T00:00:00Z,4.3566666666666665,year,2010
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2011-12-01T00:00:00Z,3.42,year,2011
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2012-12-01T00:00:00Z,3.408,year,2012
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2013-12-01T00:00:00Z,3.94,year,2013
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2014-12-01T00:00:00Z,3.695,year,2014
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2015-12-01T00:00:00Z,2.1016666666666666,year,2015
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2016-12-01T00:00:00Z,3.5716666666666668,year,2016
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2017-12-01T00:00:00Z,2.8433333333333333,year,2017
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2018-12-01T00:00:00Z,4.488,year,2018
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2019-12-01T00:00:00Z,2.374,year,2019
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2020-12-01T00:00:00Z,2.555,year,2020
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2021-12-01T00:00:00Z,3.8716666666666666,year,2021
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2022-12-01T00:00:00Z,4.876666666666667,year,2022
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2023-12-01T00:00:00Z,2.625,year,2023
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2024-12-01T00:00:00Z,2.904,year,2024
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2025-12-01T00:00:00Z,5.006666666666667,year,2025
+eia_fuel_spot_prices,eia:henry_hub,price_mean_1_to_8_december,2026-12-01T00:00:00Z,2.875,year,2026

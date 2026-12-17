@@ -1,0 +1,29 @@
+# Chain 920, q1127: In which year did the NRC renew the most reactor operating licences, and how many renewals did it issue from 1977 to April 2026?
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:17:48Z
+# Careful: The NRC's table of completed initial licence renewal applications (the first renewal of each plant; later renewals, to 80 years, are not in it): one row a plant's application (it may cover two or three units), by the date the renewed licence was issued. The first renewal was issued in 2000, so nothing is counted from 1977 to 1999. Withdrawn applications apart.
+# nrc_license_actions: Retrieved: 20261023T205539Z (UTC) by warehouse/connectors/nrc_license_actions.py
+# nrc_license_actions: Source: nrc:license_renewals_uprates U.S. Nuclear Regulatory Commission, Status of License Renewal Applications and Approved Applications for Power Uprates
+# nrc_license_actions: File holds 236 rows, one snapshot; the previous file held 236 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nrc_license_actions,nrc:license_renewals,renewals issued,2000-01-01T00:00:00Z,2.0,licence renewals issued in the year,2000
+nrc_license_actions,nrc:license_renewals,renewals issued,2001-01-01T00:00:00Z,1.0,licence renewals issued in the year,2001
+nrc_license_actions,nrc:license_renewals,renewals issued,2002-01-01T00:00:00Z,2.0,licence renewals issued in the year,2002
+nrc_license_actions,nrc:license_renewals,renewals issued,2003-01-01T00:00:00Z,7.0,licence renewals issued in the year,2003
+nrc_license_actions,nrc:license_renewals,renewals issued,2004-01-01T00:00:00Z,5.0,licence renewals issued in the year,2004
+nrc_license_actions,nrc:license_renewals,renewals issued,2005-01-01T00:00:00Z,5.0,licence renewals issued in the year,2005
+nrc_license_actions,nrc:license_renewals,renewals issued,2006-01-01T00:00:00Z,4.0,licence renewals issued in the year,2006
+nrc_license_actions,nrc:license_renewals,renewals issued,2007-01-01T00:00:00Z,1.0,licence renewals issued in the year,2007
+nrc_license_actions,nrc:license_renewals,renewals issued,2008-01-01T00:00:00Z,3.0,licence renewals issued in the year,2008
+nrc_license_actions,nrc:license_renewals,renewals issued,2009-01-01T00:00:00Z,5.0,licence renewals issued in the year,2009
+nrc_license_actions,nrc:license_renewals,renewals issued,2010-01-01T00:00:00Z,2.0,licence renewals issued in the year,2010
+nrc_license_actions,nrc:license_renewals,renewals issued,2011-01-01T00:00:00Z,6.0,licence renewals issued in the year,2011
+nrc_license_actions,nrc:license_renewals,renewals issued,2012-01-01T00:00:00Z,2.0,licence renewals issued in the year,2012
+nrc_license_actions,nrc:license_renewals,renewals issued,2014-01-01T00:00:00Z,1.0,licence renewals issued in the year,2014
+nrc_license_actions,nrc:license_renewals,renewals issued,2015-01-01T00:00:00Z,4.0,licence renewals issued in the year,2015
+nrc_license_actions,nrc:license_renewals,renewals issued,2016-01-01T00:00:00Z,4.0,licence renewals issued in the year,2016
+nrc_license_actions,nrc:license_renewals,renewals issued,2017-01-01T00:00:00Z,1.0,licence renewals issued in the year,2017
+nrc_license_actions,nrc:license_renewals,renewals issued,2018-01-01T00:00:00Z,3.0,licence renewals issued in the year,2018
+nrc_license_actions,nrc:license_renewals,renewals issued,2019-01-01T00:00:00Z,1.0,licence renewals issued in the year,2019
+nrc_license_actions,nrc:license_renewals,renewals issued,2024-01-01T00:00:00Z,1.0,licence renewals issued in the year,2024
+nrc_license_actions,nrc:license_renewals,renewals issued,2025-01-01T00:00:00Z,2.0,licence renewals issued in the year,2025
+nrc_license_actions,nrc:license_renewals,renewals issued,2026-01-01T00:00:00Z,1.0,licence renewals issued in the year,2026

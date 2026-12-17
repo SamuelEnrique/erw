@@ -1,0 +1,16 @@
+qd01 answered curtailment_share
+qd02 answered curtailment_days
+qd03 answered ercot_as_price_year
+qd04 answered queue_mw
+qd05 refused 
+qe01 answered ercot_hub_price
+qe02 answered caiso_hub_rt
+qe03 answered spot_price_day
+qe04 answered spot_price_day
+qe05 refused 
+qf01 answered flat_load_dollars_tons
+qf02 answered retail_price_states
+qf03 answered grid_co2_rate
+qf04 answered ercot_hub_price
+qf05 refused 
+{"answered": 12, "refused": 3, "for the planner": 0, "right_refusals": 3, "usd": 0.0, "questions": 15, "reproduced": 12}

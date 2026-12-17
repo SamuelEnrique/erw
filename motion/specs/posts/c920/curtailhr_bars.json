@@ -1,0 +1,423 @@
+{
+ "id": "curtailhr_bars",
+ "kind": "bars",
+ "title": "Solar power California turned away in each hour of the day, January to November 2026",
+ "titleLines": 3,
+ "source": "Source: California ISO (production and curtailments data to 2025; daily renewable reports in 2026) via ERW (caiso_curtailment_profile). Solar power turned away (curtailed), by Pacific clock hour, January to November 2026; none before 5 am or from 9 pm.",
+ "rows": [
+  {
+   "label": "5 am",
+   "value": 0.0081,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "from 5 am to 6 am"
+  },
+  {
+   "label": "6 am",
+   "value": 6.7297,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "from 6 am to 7 am"
+  },
+  {
+   "label": "7 am",
+   "value": 132.3528,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "from 7 am to 8 am"
+  },
+  {
+   "label": "8 am",
+   "value": 352.1089,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "from 8 am to 9 am"
+  },
+  {
+   "label": "9 am",
+   "value": 467.4688,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "from 9 am to 10 am"
+  },
+  {
+   "label": "10 am",
+   "value": 495.2583,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "from 10 am to 11 am"
+  },
+  {
+   "label": "11 am",
+   "value": 521.2652,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "from 11 am to noon"
+  },
+  {
+   "label": "noon",
+   "value": 551.4591,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "from noon to 1 pm"
+  },
+  {
+   "label": "1 pm",
+   "value": 585.6669,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "from 1 pm to 2 pm"
+  },
+  {
+   "label": "2 pm",
+   "value": 632.5628,
+   "display": "633",
+   "tone": "cardinal",
+   "tick": false,
+   "name": "from 2 pm to 3 pm"
+  },
+  {
+   "label": "3 pm",
+   "value": 614.6465,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "from 3 pm to 4 pm"
+  },
+  {
+   "label": "4 pm",
+   "value": 497.8866,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "from 4 pm to 5 pm"
+  },
+  {
+   "label": "5 pm",
+   "value": 248.8141,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "from 5 pm to 6 pm"
+  },
+  {
+   "label": "6 pm",
+   "value": 29.543,
+   "display": "",
+   "tone": "ink",
+   "tick": true,
+   "name": "from 6 pm to 7 pm"
+  },
+  {
+   "label": "7 pm",
+   "value": 1.4732,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "from 7 pm to 8 pm"
+  },
+  {
+   "label": "8 pm",
+   "value": 0.0106,
+   "display": "",
+   "tone": "ink",
+   "tick": false,
+   "name": "from 8 pm to 9 pm"
+  }
+ ],
+ "holdRow": 9,
+ "notes": [
+  {
+   "i": 0,
+   "dx": -24,
+   "dy": -300,
+   "anchor": "left",
+   "tone": "ink",
+   "series": 0,
+   "text": [
+    "In 2019 the most",
+    "was from noon",
+    "to 1 pm"
+   ]
+  },
+  {
+   "i": 15,
+   "dx": 24,
+   "dy": -300,
+   "anchor": "right",
+   "tone": "ink",
+   "series": 0,
+   "text": [
+    "5.1 TWh in all,",
+    "49% more than",
+    "Jan. to Nov. 2025"
+   ]
+  }
+ ],
+ "yMax": 700,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 200,
+   "label": "200"
+  },
+  {
+   "v": 400,
+   "label": "400"
+  },
+  {
+   "v": 600,
+   "label": "600 GWh"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": " GWh",
+  "series": 0,
+  "words": "of solar turned away in 2026,\nJanuary to November,"
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4,
+   "tickerIn": true,
+   "yMax": 880,
+   "yTicks": [
+    {
+     "v": 0,
+     "label": "0"
+    },
+    {
+     "v": 200,
+     "label": "200"
+    },
+    {
+     "v": 400,
+     "label": "400 GWh"
+    }
+   ],
+   "rows": [
+    {
+     "label": "5 am",
+     "value": 0.0081,
+     "display": "0",
+     "tone": "ink",
+     "tick": false,
+     "name": "from 5 am to 6 am"
+    },
+    {
+     "label": "6 am",
+     "value": 6.7297,
+     "display": "7",
+     "tone": "ink",
+     "tick": true,
+     "name": "from 6 am to 7 am"
+    },
+    {
+     "label": "7 am",
+     "value": 132.3528,
+     "display": "132",
+     "tone": "ink",
+     "tick": false,
+     "name": "from 7 am to 8 am"
+    },
+    {
+     "label": "8 am",
+     "value": 352.1089,
+     "display": "352",
+     "tone": "ink",
+     "tick": true,
+     "name": "from 8 am to 9 am"
+    },
+    {
+     "label": "9 am",
+     "value": 467.4688,
+     "display": "467",
+     "tone": "ink",
+     "tick": false,
+     "name": "from 9 am to 10 am"
+    },
+    {
+     "label": "10 am",
+     "value": 495.2583,
+     "display": "495",
+     "tone": "ink",
+     "tick": true,
+     "name": "from 10 am to 11 am"
+    },
+    {
+     "label": "11 am",
+     "value": 521.2652,
+     "display": "521",
+     "tone": "ink",
+     "tick": false,
+     "name": "from 11 am to noon"
+    },
+    {
+     "label": "noon",
+     "value": 551.4591,
+     "display": "551",
+     "tone": "ink",
+     "tick": true,
+     "name": "from noon to 1 pm"
+    },
+    {
+     "label": "1 pm",
+     "value": 585.6669,
+     "display": "586",
+     "tone": "ink",
+     "tick": false,
+     "name": "from 1 pm to 2 pm"
+    },
+    {
+     "label": "2 pm",
+     "value": 632.5628,
+     "display": "633",
+     "tone": "cardinal",
+     "tick": true,
+     "name": "from 2 pm to 3 pm"
+    },
+    {
+     "label": "3 pm",
+     "value": 614.6465,
+     "display": "615",
+     "tone": "ink",
+     "tick": false,
+     "name": "from 3 pm to 4 pm"
+    },
+    {
+     "label": "4 pm",
+     "value": 497.8866,
+     "display": "498",
+     "tone": "ink",
+     "tick": true,
+     "name": "from 4 pm to 5 pm"
+    },
+    {
+     "label": "5 pm",
+     "value": 248.8141,
+     "display": "249",
+     "tone": "ink",
+     "tick": false,
+     "name": "from 5 pm to 6 pm"
+    },
+    {
+     "label": "6 pm",
+     "value": 29.543,
+     "display": "30",
+     "tone": "ink",
+     "tick": true,
+     "name": "from 6 pm to 7 pm"
+    },
+    {
+     "label": "7 pm",
+     "value": 1.4732,
+     "display": "1",
+     "tone": "ink",
+     "tick": false,
+     "name": "from 7 pm to 8 pm"
+    },
+    {
+     "label": "8 pm",
+     "value": 0.0106,
+     "display": "0",
+     "tone": "ink",
+     "tick": true,
+     "name": "from 8 pm to 9 pm"
+    }
+   ],
+   "notes": [
+    {
+     "i": 0,
+     "dx": -20,
+     "dy": -575,
+     "anchor": "left",
+     "tone": "ink",
+     "series": 0,
+     "text": [
+      "None before",
+      "5 am"
+     ]
+    },
+    {
+     "i": 15,
+     "dx": 24,
+     "dy": -68,
+     "anchor": "right",
+     "tone": "ink",
+     "series": 0,
+     "text": [
+      "In 2019",
+      "the most:",
+      "noon to",
+      "1 pm"
+     ]
+    },
+    {
+     "i": 15,
+     "dx": 24,
+     "dy": -340,
+     "anchor": "right",
+     "tone": "ink",
+     "series": 0,
+     "text": [
+      "5.1 TWh",
+      "in all,",
+      "49% more",
+      "than Jan.",
+      "to Nov.",
+      "2025"
+     ]
+    }
+   ]
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q627",
+  "gwh_2026": {
+   "0": 0.0,
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0081,
+   "6": 6.729699999999999,
+   "7": 132.3528,
+   "8": 352.10889999999995,
+   "9": 467.46880000000004,
+   "10": 495.25829999999996,
+   "11": 521.2652,
+   "12": 551.4590999999999,
+   "13": 585.6669000000002,
+   "14": 632.5627999999999,
+   "15": 614.6465,
+   "16": 497.88660000000004,
+   "17": 248.8141,
+   "18": 29.543000000000003,
+   "19": 1.4731999999999998,
+   "20": 0.0106,
+   "21": 0.0,
+   "22": 0.0,
+   "23": 0.0
+  }
+ }
+}

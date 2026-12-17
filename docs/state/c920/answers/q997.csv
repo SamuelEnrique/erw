@@ -1,0 +1,34 @@
+# Chain 920, q997: How many wind turbines were completed in the US in 2025, against each year held?
+# Built by docs/state/c920/answers/build_az.py, 2026-12-16T22:13:24Z
+# Careful: In part: the US Wind Turbine Database (USGS, LBNL, ACP) lists turbines by project year as it confirms them; 2025's count may still grow. Capacity is summed where the database gives it.
+# uswtdb_wind_turbines: Retrieved: 20261021T183312Z (UTC) by warehouse/connectors/uswtdb.py; 8 requests of 30
+# uswtdb_wind_turbines: Source: usgs:uswtdb U.S. Geological Survey, Lawrence Berkeley National Laboratory and American Clean Power Association, U.S. Wind Turbine Database (API v1), https://energywind.usgs.gov/uswtdb/
+# uswtdb_wind_turbines: File holds 77839 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2000-01-01T00:00:00Z,28.0,by project year (count),2000
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2001-01-01T00:00:00Z,1701.0,by project year (count),2001
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2002-01-01T00:00:00Z,457.0,by project year (count),2002
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2003-01-01T00:00:00Z,915.0,by project year (count),2003
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2004-01-01T00:00:00Z,87.0,by project year (count),2004
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2005-01-01T00:00:00Z,1169.0,by project year (count),2005
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2006-01-01T00:00:00Z,974.0,by project year (count),2006
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2007-01-01T00:00:00Z,2916.0,by project year (count),2007
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2008-01-01T00:00:00Z,4636.0,by project year (count),2008
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2009-01-01T00:00:00Z,5697.0,by project year (count),2009
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2010-01-01T00:00:00Z,2961.0,by project year (count),2010
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2011-01-01T00:00:00Z,3494.0,by project year (count),2011
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2012-01-01T00:00:00Z,6660.0,by project year (count),2012
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2013-01-01T00:00:00Z,579.0,by project year (count),2013
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2014-01-01T00:00:00Z,2396.0,by project year (count),2014
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2015-01-01T00:00:00Z,4304.0,by project year (count),2015
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2016-01-01T00:00:00Z,3814.0,by project year (count),2016
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2017-01-01T00:00:00Z,4348.0,by project year (count),2017
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2018-01-01T00:00:00Z,3108.0,by project year (count),2018
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2019-01-01T00:00:00Z,3583.0,by project year (count),2019
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2020-01-01T00:00:00Z,6231.0,by project year (count),2020
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2021-01-01T00:00:00Z,4491.0,by project year (count),2021
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2022-01-01T00:00:00Z,2667.0,by project year (count),2022
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2023-01-01T00:00:00Z,1992.0,by project year (count),2023
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2024-01-01T00:00:00Z,1222.0,by project year (count),2024
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2025-01-01T00:00:00Z,3156.0,by project year (count),2025
+uswtdb_wind_turbines,uswtdb:us,"turbines, count",2026-01-01T00:00:00Z,751.0,by project year (count),2026

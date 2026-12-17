@@ -1,0 +1,7 @@
+What was the lowest single-hour day-ahead price at ERCOT's South hub in 2025, and when did it fall?
+What was the lowest real-time price at ERCOT's North hub in 2024?
+What were the highest and lowest day-ahead prices at ERCOT's West hub in 2025?
+What was the second-lowest day-ahead price at ERCOT's Houston hub in 2025?
+What was the lowest day-ahead price at ERCOT's South hub in 2025, against the North hub?
+What was the highest day-ahead price at ERCOT's South hub in 2025, and when?
+What was the lowest day-ahead price at ERCOT's North hub in 2025, and when?

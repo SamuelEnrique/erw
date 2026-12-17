@@ -1,0 +1,194 @@
+{
+ "id": "ercot_winter_days_bars",
+ "kind": "bars",
+ "title": "Days when power in Texas averaged $100 a megawatt-hour or more on ERCOT's grid, each winter from 2015 to 2016",
+ "titleLines": 3,
+ "source": "The day's mean of ERCOT's real-time price at the hub average (every 15-minute interval, Central time), dollars a megawatt-hour; winter is December to February. Source: ERCOT, settlement point prices, via ERW (ercot_all_hub_prices_history).",
+ "rows": [
+  {
+   "label": "Winter 15-16",
+   "value": 0,
+   "display": "0",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 15-16: 0 days at $100 or more"
+  },
+  {
+   "label": "Winter 16-17",
+   "value": 0,
+   "display": "0",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 16-17: 0 days at $100 or more"
+  },
+  {
+   "label": "Winter 17-18",
+   "value": 3,
+   "display": "3",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 17-18: 3 days at $100 or more"
+  },
+  {
+   "label": "Winter 18-19",
+   "value": 0,
+   "display": "0",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 18-19: 0 days at $100 or more"
+  },
+  {
+   "label": "Winter 19-20",
+   "value": 0,
+   "display": "0",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 19-20: 0 days at $100 or more"
+  },
+  {
+   "label": "Winter 20-21",
+   "value": 9,
+   "display": "9",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 20-21: 9 days at $100 or more"
+  },
+  {
+   "label": "Winter 21-22",
+   "value": 2,
+   "display": "2",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 21-22: 2 days at $100 or more"
+  },
+  {
+   "label": "Winter 22-23",
+   "value": 1,
+   "display": "1",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 22-23: 1 days at $100 or more"
+  },
+  {
+   "label": "Winter 23-24",
+   "value": 2,
+   "display": "2",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 23-24: 2 days at $100 or more"
+  },
+  {
+   "label": "Winter 24-25",
+   "value": 2,
+   "display": "2",
+   "tone": "mark",
+   "tick": true,
+   "name": "winter 24-25: 2 days at $100 or more"
+  },
+  {
+   "label": "Winter 25-26",
+   "value": 6,
+   "display": "6",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "winter 25-26: 6 days at $100 or more"
+  },
+  {
+   "label": "This winter, to 15 Dec",
+   "value": 0,
+   "display": "0",
+   "tone": "ink",
+   "tick": true,
+   "name": "winter 26-27: 0 days at $100 or more, to 15 December"
+  }
+ ],
+ "yMax": 10,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10 days"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "days at $100 or more,"
+ },
+ "notes": [
+  {
+   "i": 5,
+   "dx": 0,
+   "dy": -10,
+   "tone": "mark",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "9"
+   ]
+  },
+  {
+   "i": 10,
+   "dx": 0,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "center",
+   "text": [
+    "6, last winter"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.2,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1383",
+  "days_at_100": {
+   "15-16": 0,
+   "16-17": 0,
+   "17-18": 3,
+   "18-19": 0,
+   "19-20": 0,
+   "20-21": 9,
+   "21-22": 2,
+   "22-23": 1,
+   "23-24": 2,
+   "24-25": 2,
+   "25-26": 6,
+   "26-27": 0
+  },
+  "winter_means_usd": {
+   "15-16": 16.602734661172168,
+   "16-17": 22.761266203703702,
+   "17-18": 26.722603009259256,
+   "18-19": 24.946770833333336,
+   "19-20": 16.83199748168498,
+   "20-21": 487.28964467592596,
+   "21-22": 33.35812152777779,
+   "22-23": 31.498795138888884,
+   "23-24": 23.115250686813184,
+   "24-25": 29.504133101851853,
+   "25-26": 34.71325347222222
+  },
+  "this_winter_to": "2026-12-15"
+ }
+}

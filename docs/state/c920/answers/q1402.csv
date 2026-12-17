@@ -1,0 +1,1436 @@
+# Chain 920, q1402: In how many states did a wildfire that burned 10,000 acres or more start from 1 January to 21 October 2026, against the same days of each year from 2015?
+# Built by docs/state/c920/answers/build_bu.py, 2026-12-17T06:41:36Z
+# Careful: WFIGS's fires of 1,000 acres or more (the National Interagency Fire Center's incident locations): final acres, or the incident's size where no final acres are given; the state of origin; discovered 1 January to 21 October. 2026's fires may still be counted larger.
+# wfigs_wildfires: Retrieved: 20261023T231301Z (UTC) by warehouse/connectors/wfigs_wildfires.py; the latest page retrieved 2026-10-23T23:10:08Z
+# wfigs_wildfires: Source: nifc:wfigs_incident_locations NIFC, WFIGS Incident Locations, https://data-nifc.opendata.arcgis.com/
+# wfigs_wildfires: File holds 6222 rows, one snapshot; the previous file held 6222 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+wfigs_wildfires,wfigs:OK:Boiling Springs Fire,acres,2015-03-16T00:00:00Z,23488.0,"Oklahoma: Boiling Springs Fire, discovered 2015-03-16 (acres)",OK 2015
+wfigs_wildfires,wfigs:SD:SHEEP DRAW,acres,2015-03-28T00:00:00Z,13949.0,"South Dakota: SHEEP DRAW, discovered 2015-03-28 (acres)",SD 2015
+wfigs_wildfires,wfigs:FL:ELLISON,acres,2015-05-08T00:00:00Z,22488.0,"Florida: ELLISON, discovered 2015-05-08 (acres)",FL 2015
+wfigs_wildfires,wfigs:FL:Pump House,acres,2015-05-22T00:00:00Z,13000.0,"Florida: Pump House, discovered 2015-05-22 (acres)",FL 2015
+wfigs_wildfires,wfigs:FL:PUMPHOUSE,acres,2015-05-27T00:00:00Z,11500.0,"Florida: PUMPHOUSE, discovered 2015-05-27 (acres)",FL 2015
+wfigs_wildfires,wfigs:AK:Whitefish Lake 1,acres,2015-06-01T00:00:00Z,67778.0,"Alaska: Whitefish Lake 1, discovered 2015-06-01 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Can Creek,acres,2015-06-01T00:00:00Z,48728.3,"Alaska: Can Creek, discovered 2015-06-01 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Bogus Creek,acres,2015-06-01T00:00:00Z,25259.8,"Alaska: Bogus Creek, discovered 2015-06-01 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Chisana River  2,acres,2015-06-09T00:00:00Z,39639.7,"Alaska: Chisana River  2, discovered 2015-06-09 (acres)",AK 2015
+wfigs_wildfires,wfigs:AZ:CAMILLO,acres,2015-06-14T00:00:00Z,23885.0,"Arizona: CAMILLO, discovered 2015-06-14 (acres)",AZ 2015
+wfigs_wildfires,wfigs:AK:Birch Creek 2,acres,2015-06-15T00:00:00Z,16107.0,"Alaska: Birch Creek 2, discovered 2015-06-15 (acres)",AK 2015
+wfigs_wildfires,wfigs:NM:Red Canyon,acres,2015-06-15T00:00:00Z,17843.0,"New Mexico: Red Canyon, discovered 2015-06-15 (acres)",NM 2015
+wfigs_wildfires,wfigs:AZ:Whitetail,acres,2015-06-16T00:00:00Z,33633.0,"Arizona: Whitetail, discovered 2015-06-16 (acres)",AZ 2015
+wfigs_wildfires,wfigs:AK:Healy Lake,acres,2015-06-17T00:00:00Z,11473.6,"Alaska: Healy Lake, discovered 2015-06-17 (acres)",AK 2015
+wfigs_wildfires,wfigs:CA:LAKE,acres,2015-06-17T00:00:00Z,31359.0,"California: LAKE, discovered 2015-06-17 (acres)",CA 2015
+wfigs_wildfires,wfigs:AK:Tanana Area Fires,acres,2015-06-19T00:00:00Z,498043.0,"Alaska: Tanana Area Fires, discovered 2015-06-19 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Dulbi River,acres,2015-06-19T00:00:00Z,54503.0,"Alaska: Dulbi River, discovered 2015-06-19 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Rock,acres,2015-06-19T00:00:00Z,142637.0,"Alaska: Rock, discovered 2015-06-19 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Spicer Creek,acres,2015-06-19T00:00:00Z,98247.1,"Alaska: Spicer Creek, discovered 2015-06-19 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Blazo,acres,2015-06-20T00:00:00Z,121339.0,"Alaska: Blazo, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Moose Point,acres,2015-06-20T00:00:00Z,13775.7,"Alaska: Moose Point, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Three Day,acres,2015-06-20T00:00:00Z,97303.3,"Alaska: Three Day, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Fog River,acres,2015-06-20T00:00:00Z,35580.0,"Alaska: Fog River, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Iditarod River,acres,2015-06-20T00:00:00Z,75135.0,"Alaska: Iditarod River, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:CA:Washington,acres,2015-06-20T00:00:00Z,17790.0,"California: Washington, discovered 2015-06-20 (acres)",CA 2015
+wfigs_wildfires,wfigs:AK:McCormick,acres,2015-06-20T00:00:00Z,21867.2,"Alaska: McCormick, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:West Fork,acres,2015-06-20T00:00:00Z,59532.5,"Alaska: West Fork, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Torment Creek,acres,2015-06-20T00:00:00Z,82432.2,"Alaska: Torment Creek, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Grouch,acres,2015-06-20T00:00:00Z,13789.6,"Alaska: Grouch, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Sea,acres,2015-06-20T00:00:00Z,111194.0,"Alaska: Sea, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Kilo,acres,2015-06-20T00:00:00Z,25117.0,"Alaska: Kilo, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Old Woman,acres,2015-06-20T00:00:00Z,36965.1,"Alaska: Old Woman, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Reindeer River,acres,2015-06-20T00:00:00Z,13766.3,"Alaska: Reindeer River, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Derby Creek,acres,2015-06-20T00:00:00Z,10481.2,"Alaska: Derby Creek, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Why Lake,acres,2015-06-20T00:00:00Z,42767.0,"Alaska: Why Lake, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Banddana Creek,acres,2015-06-20T00:00:00Z,12409.5,"Alaska: Banddana Creek, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Hickey Creek,acres,2015-06-20T00:00:00Z,33131.0,"Alaska: Hickey Creek, discovered 2015-06-20 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Anakshek Pass,acres,2015-06-21T00:00:00Z,15002.0,"Alaska: Anakshek Pass, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Egavik,acres,2015-06-21T00:00:00Z,10906.6,"Alaska: Egavik, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Long Lake,acres,2015-06-21T00:00:00Z,29950.0,"Alaska: Long Lake, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Kutokbuna Lake,acres,2015-06-21T00:00:00Z,11631.0,"Alaska: Kutokbuna Lake, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Chitanatala,acres,2015-06-21T00:00:00Z,12461.1,"Alaska: Chitanatala, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Harper Bend,acres,2015-06-21T00:00:00Z,43378.0,"Alaska: Harper Bend, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Apoon,acres,2015-06-21T00:00:00Z,15031.9,"Alaska: Apoon, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Blair,acres,2015-06-21T00:00:00Z,37597.0,"Alaska: Blair, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Sushgitit Hills,acres,2015-06-21T00:00:00Z,276038.0,"Alaska: Sushgitit Hills, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Hay Slough,acres,2015-06-21T00:00:00Z,91444.2,"Alaska: Hay Slough, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Baker,acres,2015-06-21T00:00:00Z,24179.0,"Alaska: Baker, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Nulato,acres,2015-06-21T00:00:00Z,42402.8,"Alaska: Nulato, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Soda Creek,acres,2015-06-21T00:00:00Z,16944.0,"Alaska: Soda Creek, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Village Creek,acres,2015-06-21T00:00:00Z,14999.0,"Alaska: Village Creek, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Sisters,acres,2015-06-21T00:00:00Z,20049.2,"Alaska: Sisters, discovered 2015-06-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Yukon Creek,acres,2015-06-22T00:00:00Z,21492.9,"Alaska: Yukon Creek, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Chitanana River,acres,2015-06-22T00:00:00Z,43199.8,"Alaska: Chitanana River, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Kuka Creek 4,acres,2015-06-22T00:00:00Z,41628.0,"Alaska: Kuka Creek 4, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Gechiak Lake,acres,2015-06-22T00:00:00Z,18795.0,"Alaska: Gechiak Lake, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Aggie Creek,acres,2015-06-22T00:00:00Z,31705.0,"Alaska: Aggie Creek, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Gentian,acres,2015-06-22T00:00:00Z,19920.0,"Alaska: Gentian, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Camp Creek,acres,2015-06-22T00:00:00Z,13556.3,"Alaska: Camp Creek, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Dennison Fork,acres,2015-06-22T00:00:00Z,10708.0,"Alaska: Dennison Fork, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Kuka Creek 3,acres,2015-06-22T00:00:00Z,13932.0,"Alaska: Kuka Creek 3, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Hard Luck,acres,2015-06-22T00:00:00Z,12923.6,"Alaska: Hard Luck, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Bare Mt,acres,2015-06-22T00:00:00Z,33362.6,"Alaska: Bare Mt, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Bering Creek,acres,2015-06-22T00:00:00Z,112807.0,"Alaska: Bering Creek, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Tobatokh,acres,2015-06-22T00:00:00Z,54036.0,"Alaska: Tobatokh, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Tozitna,acres,2015-06-22T00:00:00Z,78212.5,"Alaska: Tozitna, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Isahultila,acres,2015-06-22T00:00:00Z,128617.0,"Alaska: Isahultila, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Hardpac Creek,acres,2015-06-22T00:00:00Z,50773.7,"Alaska: Hardpac Creek, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Bruno Creek,acres,2015-06-22T00:00:00Z,15131.6,"Alaska: Bruno Creek, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Big Mud River 1,acres,2015-06-22T00:00:00Z,103968.0,"Alaska: Big Mud River 1, discovered 2015-06-22 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Our Creek,acres,2015-06-23T00:00:00Z,30736.8,"Alaska: Our Creek, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Blind River,acres,2015-06-23T00:00:00Z,60806.6,"Alaska: Blind River, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Mt Schwatka,acres,2015-06-23T00:00:00Z,11542.9,"Alaska: Mt Schwatka, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Big Creek Two,acres,2015-06-23T00:00:00Z,312918.0,"Alaska: Big Creek Two, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Hamlin Creek,acres,2015-06-23T00:00:00Z,34851.4,"Alaska: Hamlin Creek, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Illinois Mine,acres,2015-06-23T00:00:00Z,25687.5,"Alaska: Illinois Mine, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Sulukna,acres,2015-06-23T00:00:00Z,16703.5,"Alaska: Sulukna, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Puk Palik Lake,acres,2015-06-23T00:00:00Z,14413.0,"Alaska: Puk Palik Lake, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Izavlknek River,acres,2015-06-23T00:00:00Z,22613.0,"Alaska: Izavlknek River, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Holtnakatna,acres,2015-06-23T00:00:00Z,223154.0,"Alaska: Holtnakatna, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Lower Reindeer Peak,acres,2015-06-23T00:00:00Z,29048.0,"Alaska: Lower Reindeer Peak, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:North Aniak,acres,2015-06-23T00:00:00Z,55704.0,"Alaska: North Aniak, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Koyuk,acres,2015-06-23T00:00:00Z,23271.6,"Alaska: Koyuk, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Munsatli,acres,2015-06-23T00:00:00Z,20942.8,"Alaska: Munsatli, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Lloyd,acres,2015-06-23T00:00:00Z,66267.9,"Alaska: Lloyd, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Holonada,acres,2015-06-23T00:00:00Z,48176.1,"Alaska: Holonada, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Glacier,acres,2015-06-23T00:00:00Z,47333.2,"Alaska: Glacier, discovered 2015-06-23 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:North Fork Flats,acres,2015-06-24T00:00:00Z,15403.0,"Alaska: North Fork Flats, discovered 2015-06-24 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Flint Creek,acres,2015-06-24T00:00:00Z,35748.9,"Alaska: Flint Creek, discovered 2015-06-24 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Christian River #2,acres,2015-06-24T00:00:00Z,15716.3,"Alaska: Christian River #2, discovered 2015-06-24 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Trail Creek,acres,2015-06-24T00:00:00Z,29501.4,"Alaska: Trail Creek, discovered 2015-06-24 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Rainbow,acres,2015-06-24T00:00:00Z,14881.4,"Alaska: Rainbow, discovered 2015-06-24 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Ophir Creek,acres,2015-06-24T00:00:00Z,30929.0,"Alaska: Ophir Creek, discovered 2015-06-24 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Kwethluk River # 2,acres,2015-06-24T00:00:00Z,23241.5,"Alaska: Kwethluk River # 2, discovered 2015-06-24 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Owhat River,acres,2015-06-24T00:00:00Z,39550.0,"Alaska: Owhat River, discovered 2015-06-24 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Pontag Creek,acres,2015-06-24T00:00:00Z,39043.0,"Alaska: Pontag Creek, discovered 2015-06-24 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:STUYAHOK RIVER,acres,2015-06-25T00:00:00Z,49446.0,"Alaska: STUYAHOK RIVER, discovered 2015-06-25 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Carlson Lake,acres,2015-06-25T00:00:00Z,40257.0,"Alaska: Carlson Lake, discovered 2015-06-25 (acres)",AK 2015
+wfigs_wildfires,wfigs:ID:MM43 HWY 52,acres,2015-06-25T00:00:00Z,10845.0,"Idaho: MM43 HWY 52, discovered 2015-06-25 (acres)",ID 2015
+wfigs_wildfires,wfigs:AK:Hawk River,acres,2015-06-25T00:00:00Z,15814.3,"Alaska: Hawk River, discovered 2015-06-25 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Deepbank Creek,acres,2015-06-26T00:00:00Z,31917.0,"Alaska: Deepbank Creek, discovered 2015-06-26 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Titna,acres,2015-06-26T00:00:00Z,30678.1,"Alaska: Titna, discovered 2015-06-26 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Black Sand,acres,2015-06-26T00:00:00Z,12880.7,"Alaska: Black Sand, discovered 2015-06-26 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Browns,acres,2015-06-26T00:00:00Z,20729.9,"Alaska: Browns, discovered 2015-06-26 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Eden Creek,acres,2015-06-26T00:00:00Z,45995.7,"Alaska: Eden Creek, discovered 2015-06-26 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Poorman Creek,acres,2015-06-27T00:00:00Z,16869.2,"Alaska: Poorman Creek, discovered 2015-06-27 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Deep Creek,acres,2015-06-27T00:00:00Z,11589.7,"Alaska: Deep Creek, discovered 2015-06-27 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Wapoo,acres,2015-06-27T00:00:00Z,10109.2,"Alaska: Wapoo, discovered 2015-06-27 (acres)",AK 2015
+wfigs_wildfires,wfigs:OR:Jaca Reservoir,acres,2015-06-28T00:00:00Z,13460.0,"Oregon: Jaca Reservoir, discovered 2015-06-28 (acres)",OR 2015
+wfigs_wildfires,wfigs:AK:Lawson,acres,2015-06-29T00:00:00Z,31089.9,"Alaska: Lawson, discovered 2015-06-29 (acres)",AK 2015
+wfigs_wildfires,wfigs:OR:CORNER CREEK 0297 PR,acres,2015-06-29T00:00:00Z,29660.0,"Oregon: CORNER CREEK 0297 PR, discovered 2015-06-29 (acres)",OR 2015
+wfigs_wildfires,wfigs:WA:WOLVERINE,acres,2015-06-29T00:00:00Z,72123.0,"Washington: WOLVERINE, discovered 2015-06-29 (acres)",WA 2015
+wfigs_wildfires,wfigs:WA:SADDLE LAKES,acres,2015-06-29T00:00:00Z,14357.0,"Washington: SADDLE LAKES, discovered 2015-06-29 (acres)",WA 2015
+wfigs_wildfires,wfigs:AK:Middle Yukon,acres,2015-07-03T00:00:00Z,347732.0,"Alaska: Middle Yukon, discovered 2015-07-03 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Ruby Area Fires,acres,2015-07-03T00:00:00Z,421613.0,"Alaska: Ruby Area Fires, discovered 2015-07-03 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Sethkokna 2,acres,2015-07-05T00:00:00Z,11357.2,"Alaska: Sethkokna 2, discovered 2015-07-05 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Munsatli 2,acres,2015-07-05T00:00:00Z,100524.0,"Alaska: Munsatli 2, discovered 2015-07-05 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Cod Lake 3,acres,2015-07-06T00:00:00Z,10661.0,"Alaska: Cod Lake 3, discovered 2015-07-06 (acres)",AK 2015
+wfigs_wildfires,wfigs:FL:LAST DANCE,acres,2015-07-08T00:00:00Z,12900.0,"Florida: LAST DANCE, discovered 2015-07-08 (acres)",FL 2015
+wfigs_wildfires,wfigs:WA:DOUGLAS COUNTY COMPLEX,acres,2015-07-11T00:00:00Z,22337.0,"Washington: DOUGLAS COUNTY COMPLEX, discovered 2015-07-11 (acres)",WA 2015
+wfigs_wildfires,wfigs:WA:PEGG CANYON,acres,2015-07-11T00:00:00Z,16041.0,"Washington: PEGG CANYON, discovered 2015-07-11 (acres)",WA 2015
+wfigs_wildfires,wfigs:AK:Mingvk Lake,acres,2015-07-19T00:00:00Z,21698.0,"Alaska: Mingvk Lake, discovered 2015-07-19 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Baathbakdizuni Creek,acres,2015-07-21T00:00:00Z,32327.8,"Alaska: Baathbakdizuni Creek, discovered 2015-07-21 (acres)",AK 2015
+wfigs_wildfires,wfigs:AK:Salmon River,acres,2015-07-24T00:00:00Z,15562.5,"Alaska: Salmon River, discovered 2015-07-24 (acres)",AK 2015
+wfigs_wildfires,wfigs:ID:Crown,acres,2015-07-24T00:00:00Z,26448.0,"Idaho: Crown, discovered 2015-07-24 (acres)",ID 2015
+wfigs_wildfires,wfigs:CA:ROCKY,acres,2015-07-29T00:00:00Z,69438.0,"California: ROCKY, discovered 2015-07-29 (acres)",CA 2015
+wfigs_wildfires,wfigs:OR:STOUTS CREEK,acres,2015-07-30T00:00:00Z,26452.0,"Oregon: STOUTS CREEK, discovered 2015-07-30 (acres)",OR 2015
+wfigs_wildfires,wfigs:CA:MAD RIVER COMPLEX,acres,2015-07-30T00:00:00Z,37462.0,"California: MAD RIVER COMPLEX, discovered 2015-07-30 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:RIVER COMPLEX,acres,2015-07-31T00:00:00Z,73696.0,"California: RIVER COMPLEX, discovered 2015-07-31 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:Route Complex,acres,2015-07-31T00:00:00Z,35675.0,"California: Route Complex, discovered 2015-07-31 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:FORK COMPLEX,acres,2015-07-31T00:00:00Z,36499.0,"California: FORK COMPLEX, discovered 2015-07-31 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:SHIELL,acres,2015-07-31T00:00:00Z,15378.0,"California: SHIELL, discovered 2015-07-31 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:HAPPY,acres,2015-07-31T00:00:00Z,67440.0,"California: HAPPY, discovered 2015-07-31 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:PATTISON,acres,2015-07-31T00:00:00Z,27150.0,"California: PATTISON, discovered 2015-07-31 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:PICKETT,acres,2015-07-31T00:00:00Z,10985.0,"California: PICKETT, discovered 2015-07-31 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:BEAR,acres,2015-08-01T00:00:00Z,11619.0,"California: BEAR, discovered 2015-08-01 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:ROUGH,acres,2015-08-01T00:00:00Z,151623.0,"California: ROUGH, discovered 2015-08-01 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:Gasquet Complex,acres,2015-08-01T00:00:00Z,30361.0,"California: Gasquet Complex, discovered 2015-08-01 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:SOUTH COMPLEX,acres,2015-08-01T00:00:00Z,29416.0,"California: SOUTH COMPLEX, discovered 2015-08-01 (acres)",CA 2015
+wfigs_wildfires,wfigs:OR:National Creek Complex,acres,2015-08-01T00:00:00Z,20960.0,"Oregon: National Creek Complex, discovered 2015-08-01 (acres)",OR 2015
+wfigs_wildfires,wfigs:CA:PEAK,acres,2015-08-02T00:00:00Z,12166.0,"California: PEAK, discovered 2015-08-02 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:DODGE,acres,2015-08-03T00:00:00Z,10570.0,"California: DODGE, discovered 2015-08-03 (acres)",CA 2015
+wfigs_wildfires,wfigs:OR:Lime Hill,acres,2015-08-05T00:00:00Z,12024.0,"Oregon: Lime Hill, discovered 2015-08-05 (acres)",OR 2015
+wfigs_wildfires,wfigs:WA:Highway 8,acres,2015-08-05T00:00:00Z,33100.0,"Washington: Highway 8, discovered 2015-08-05 (acres)",WA 2015
+wfigs_wildfires,wfigs:CA:LASSICS,acres,2015-08-06T00:00:00Z,18198.0,"California: LASSICS, discovered 2015-08-06 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:JOHNSON,acres,2015-08-06T00:00:00Z,34006.0,"California: JOHNSON, discovered 2015-08-06 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:JERUSALEM,acres,2015-08-09T00:00:00Z,25118.0,"California: JERUSALEM, discovered 2015-08-09 (acres)",CA 2015
+wfigs_wildfires,wfigs:MT:Thompson,acres,2015-08-09T00:00:00Z,18847.0,"Montana: Thompson, discovered 2015-08-09 (acres)",MT 2015
+wfigs_wildfires,wfigs:OR:Cornet,acres,2015-08-10T00:00:00Z,56331.0,"Oregon: Cornet, discovered 2015-08-10 (acres)",OR 2015
+wfigs_wildfires,wfigs:OR:SE Pole Gulch,acres,2015-08-10T00:00:00Z,48919.7,"Oregon: SE Pole Gulch, discovered 2015-08-10 (acres)",OR 2015
+wfigs_wildfires,wfigs:ID:SODA,acres,2015-08-10T00:00:00Z,279144.0,"Idaho: SODA, discovered 2015-08-10 (acres)",ID 2015
+wfigs_wildfires,wfigs:ID:CLEARWATER/MUNICIPAL COMPLEX,acres,2015-08-10T00:00:00Z,68127.0,"Idaho: CLEARWATER/MUNICIPAL COMPLEX, discovered 2015-08-10 (acres)",ID 2015
+wfigs_wildfires,wfigs:OR:Windy Ridge,acres,2015-08-11T00:00:00Z,103811.0,"Oregon: Windy Ridge, discovered 2015-08-11 (acres)",OR 2015
+wfigs_wildfires,wfigs:OR:Bendire Complex,acres,2015-08-11T00:00:00Z,34744.0,"Oregon: Bendire Complex, discovered 2015-08-11 (acres)",OR 2015
+wfigs_wildfires,wfigs:OR:Eagle,acres,2015-08-11T00:00:00Z,12716.0,"Oregon: Eagle, discovered 2015-08-11 (acres)",OR 2015
+wfigs_wildfires,wfigs:WA:Cougar Creek,acres,2015-08-11T00:00:00Z,53523.0,"Washington: Cougar Creek, discovered 2015-08-11 (acres)",WA 2015
+wfigs_wildfires,wfigs:WA:KETTLE COMPLEX,acres,2015-08-11T00:00:00Z,76512.0,"Washington: KETTLE COMPLEX, discovered 2015-08-11 (acres)",WA 2015
+wfigs_wildfires,wfigs:ID:Lawyer 2,acres,2015-08-11T00:00:00Z,41195.0,"Idaho: Lawyer 2, discovered 2015-08-11 (acres)",ID 2015
+wfigs_wildfires,wfigs:WA:STICKPIN,acres,2015-08-11T00:00:00Z,54354.0,"Washington: STICKPIN, discovered 2015-08-11 (acres)",WA 2015
+wfigs_wildfires,wfigs:TX:Brown Ranch,acres,2015-08-11T00:00:00Z,17831.0,"Texas: Brown Ranch, discovered 2015-08-11 (acres)",TX 2015
+wfigs_wildfires,wfigs:WA:COUGAR CREEK,acres,2015-08-11T00:00:00Z,53534.0,"Washington: COUGAR CREEK, discovered 2015-08-11 (acres)",WA 2015
+wfigs_wildfires,wfigs:ID:Fisher,acres,2015-08-12T00:00:00Z,18889.0,"Idaho: Fisher, discovered 2015-08-12 (acres)",ID 2015
+wfigs_wildfires,wfigs:MT:Spotted Eagle,acres,2015-08-12T00:00:00Z,41526.0,"Montana: Spotted Eagle, discovered 2015-08-12 (acres)",MT 2015
+wfigs_wildfires,wfigs:MT:Trail Creek,acres,2015-08-12T00:00:00Z,21482.0,"Montana: Trail Creek, discovered 2015-08-12 (acres)",MT 2015
+wfigs_wildfires,wfigs:OR:COUNTY LINE 2,acres,2015-08-12T00:00:00Z,67207.0,"Oregon: COUNTY LINE 2, discovered 2015-08-12 (acres)",OR 2015
+wfigs_wildfires,wfigs:WA:TOWER,acres,2015-08-12T00:00:00Z,24685.0,"Washington: TOWER, discovered 2015-08-12 (acres)",WA 2015
+wfigs_wildfires,wfigs:OR:CANYON CREEK COMPLEX,acres,2015-08-12T00:00:00Z,110261.0,"Oregon: CANYON CREEK COMPLEX, discovered 2015-08-12 (acres)",OR 2015
+wfigs_wildfires,wfigs:OR:270 Mason Spring,acres,2015-08-12T00:00:00Z,110161.0,"Oregon: 270 Mason Spring, discovered 2015-08-12 (acres)",OR 2015
+wfigs_wildfires,wfigs:MT:Bear Creek,acres,2015-08-12T00:00:00Z,69435.0,"Montana: Bear Creek, discovered 2015-08-12 (acres)",MT 2015
+wfigs_wildfires,wfigs:ID:Tepee Springs,acres,2015-08-12T00:00:00Z,95709.0,"Idaho: Tepee Springs, discovered 2015-08-12 (acres)",ID 2015
+wfigs_wildfires,wfigs:MT:FAMILY PEAK COMPLEX,acres,2015-08-13T00:00:00Z,53890.0,"Montana: FAMILY PEAK COMPLEX, discovered 2015-08-13 (acres)",MT 2015
+wfigs_wildfires,wfigs:WA:NORTH STAR,acres,2015-08-13T00:00:00Z,218138.0,"Washington: NORTH STAR, discovered 2015-08-13 (acres)",WA 2015
+wfigs_wildfires,wfigs:ID:Noble,acres,2015-08-13T00:00:00Z,40950.0,"Idaho: Noble, discovered 2015-08-13 (acres)",ID 2015
+wfigs_wildfires,wfigs:WA:GRIZZLY BEAR COMPLEX,acres,2015-08-13T00:00:00Z,83148.0,"Washington: GRIZZLY BEAR COMPLEX, discovered 2015-08-13 (acres)",WA 2015
+wfigs_wildfires,wfigs:WA:COLVILLE COMPLEX,acres,2015-08-14T00:00:00Z,11522.0,"Washington: COLVILLE COMPLEX, discovered 2015-08-14 (acres)",WA 2015
+wfigs_wildfires,wfigs:WA:Butte Creek,acres,2015-08-14T00:00:00Z,80212.5,"Washington: Butte Creek, discovered 2015-08-14 (acres)",WA 2015
+wfigs_wildfires,wfigs:WA:Okanogan Complex,acres,2015-08-14T00:00:00Z,145282.0,"Washington: Okanogan Complex, discovered 2015-08-14 (acres)",WA 2015
+wfigs_wildfires,wfigs:OR:Eldorado,acres,2015-08-14T00:00:00Z,20635.0,"Oregon: Eldorado, discovered 2015-08-14 (acres)",OR 2015
+wfigs_wildfires,wfigs:ID:Slide,acres,2015-08-14T00:00:00Z,10296.0,"Idaho: Slide, discovered 2015-08-14 (acres)",ID 2015
+wfigs_wildfires,wfigs:WA:Black Canyon,acres,2015-08-14T00:00:00Z,11506.0,"Washington: Black Canyon, discovered 2015-08-14 (acres)",WA 2015
+wfigs_wildfires,wfigs:WA:Lime Belt,acres,2015-08-14T00:00:00Z,107494.0,"Washington: Lime Belt, discovered 2015-08-14 (acres)",WA 2015
+wfigs_wildfires,wfigs:ID:MOTORWAY COMPLEX,acres,2015-08-14T00:00:00Z,26691.0,"Idaho: MOTORWAY COMPLEX, discovered 2015-08-14 (acres)",ID 2015
+wfigs_wildfires,wfigs:WA:TUNK BLOCK,acres,2015-08-14T00:00:00Z,165885.0,"Washington: TUNK BLOCK, discovered 2015-08-14 (acres)",WA 2015
+wfigs_wildfires,wfigs:WA:Reach,acres,2015-08-14T00:00:00Z,73201.0,"Washington: Reach, discovered 2015-08-14 (acres)",WA 2015
+wfigs_wildfires,wfigs:MT:West Fork Fish Creek,acres,2015-08-14T00:00:00Z,13500.0,"Montana: West Fork Fish Creek, discovered 2015-08-14 (acres)",MT 2015
+wfigs_wildfires,wfigs:WA:RENNER,acres,2015-08-14T00:00:00Z,13105.9,"Washington: RENNER, discovered 2015-08-14 (acres)",WA 2015
+wfigs_wildfires,wfigs:WA:CARPENTER RD.,acres,2015-08-15T00:00:00Z,63972.0,"Washington: CARPENTER RD., discovered 2015-08-15 (acres)",WA 2015
+wfigs_wildfires,wfigs:ID:Wash,acres,2015-08-15T00:00:00Z,36555.0,"Idaho: Wash, discovered 2015-08-15 (acres)",ID 2015
+wfigs_wildfires,wfigs:ID:LOCHSA SOUTH COMPLEX,acres,2015-08-16T00:00:00Z,10006.0,"Idaho: LOCHSA SOUTH COMPLEX, discovered 2015-08-16 (acres)",ID 2015
+wfigs_wildfires,wfigs:MT:THOMPSON DIVIDE COMPLEX,acres,2015-08-17T00:00:00Z,21968.0,"Montana: THOMPSON DIVIDE COMPLEX, discovered 2015-08-17 (acres)",MT 2015
+wfigs_wildfires,wfigs:ID:SELWAY/ELK CITY/RED RIVER COMPLEX,acres,2015-08-17T00:00:00Z,94921.0,"Idaho: SELWAY/ELK CITY/RED RIVER COMPLEX, discovered 2015-08-17 (acres)",ID 2015
+wfigs_wildfires,wfigs:ID:GRIZZLY COMPLEX,acres,2015-08-17T00:00:00Z,25584.0,"Idaho: GRIZZLY COMPLEX, discovered 2015-08-17 (acres)",ID 2015
+wfigs_wildfires,wfigs:ID:RED RIVER COMPLEX,acres,2015-08-17T00:00:00Z,41832.0,"Idaho: RED RIVER COMPLEX, discovered 2015-08-17 (acres)",ID 2015
+wfigs_wildfires,wfigs:ID:MUNICIPAL COMPLEX,acres,2015-08-18T00:00:00Z,20732.0,"Idaho: MUNICIPAL COMPLEX, discovered 2015-08-18 (acres)",ID 2015
+wfigs_wildfires,wfigs:WA:Kaniksu Complex,acres,2015-08-18T00:00:00Z,26125.0,"Washington: Kaniksu Complex, discovered 2015-08-18 (acres)",WA 2015
+wfigs_wildfires,wfigs:WA:TWISP RIVER,acres,2015-08-19T00:00:00Z,11832.0,"Washington: TWISP RIVER, discovered 2015-08-19 (acres)",WA 2015
+wfigs_wildfires,wfigs:MT:GOAT ROCK COMPLEX,acres,2015-08-20T00:00:00Z,11331.0,"Montana: GOAT ROCK COMPLEX, discovered 2015-08-20 (acres)",MT 2015
+wfigs_wildfires,wfigs:ID:WILDERNESS COMPLEX,acres,2015-08-21T00:00:00Z,20695.0,"Idaho: WILDERNESS COMPLEX, discovered 2015-08-21 (acres)",ID 2015
+wfigs_wildfires,wfigs:ID:Elevenmile,acres,2015-08-24T00:00:00Z,10500.0,"Idaho: Elevenmile, discovered 2015-08-24 (acres)",ID 2015
+wfigs_wildfires,wfigs:TX:Eaton Cemetery,acres,2015-08-28T00:00:00Z,10468.0,"Texas: Eaton Cemetery, discovered 2015-08-28 (acres)",TX 2015
+wfigs_wildfires,wfigs:CA:BUTTE,acres,2015-09-09T00:00:00Z,70868.0,"California: BUTTE, discovered 2015-09-09 (acres)",CA 2015
+wfigs_wildfires,wfigs:CA:VALLEY,acres,2015-09-12T00:00:00Z,76067.0,"California: VALLEY, discovered 2015-09-12 (acres)",CA 2015
+wfigs_wildfires,wfigs:OR:Dry Gulch,acres,2015-09-12T00:00:00Z,17823.0,"Oregon: Dry Gulch, discovered 2015-09-12 (acres)",OR 2015
+wfigs_wildfires,wfigs:OK:Crater Creek,acres,2015-09-14T00:00:00Z,10471.0,"Oklahoma: Crater Creek, discovered 2015-09-14 (acres)",OK 2015
+wfigs_wildfires,wfigs:CO:Guttersen Ranch,acres,2015-09-18T00:00:00Z,11699.0,"Colorado: Guttersen Ranch, discovered 2015-09-18 (acres)",CO 2015
+wfigs_wildfires,wfigs:OK:Buffalo,acres,2016-02-18T00:00:00Z,18000.0,"Oklahoma: Buffalo, discovered 2016-02-18 (acres)",OK 2016
+wfigs_wildfires,wfigs:OK:Pharoah,acres,2016-02-18T00:00:00Z,21840.0,"Oklahoma: Pharoah, discovered 2016-02-18 (acres)",OK 2016
+wfigs_wildfires,wfigs:NM:Kaiser 8,acres,2016-03-02T00:00:00Z,18500.0,"New Mexico: Kaiser 8, discovered 2016-03-02 (acres)",NM 2016
+wfigs_wildfires,wfigs:KS:Ferguson Ranch,acres,2016-03-04T00:00:00Z,25650.0,"Kansas: Ferguson Ranch, discovered 2016-03-04 (acres)",KS 2016
+wfigs_wildfires,wfigs:OK:MUSTANG,acres,2016-03-06T00:00:00Z,11257.0,"Oklahoma: MUSTANG, discovered 2016-03-06 (acres)",OK 2016
+wfigs_wildfires,wfigs:OK:BAR-DEW LAKE,acres,2016-03-19T00:00:00Z,12468.0,"Oklahoma: BAR-DEW LAKE, discovered 2016-03-19 (acres)",OK 2016
+wfigs_wildfires,wfigs:TX:I40,acres,2016-03-23T00:00:00Z,15174.0,"Texas: I40, discovered 2016-03-23 (acres)",TX 2016
+wfigs_wildfires,wfigs:OK:Anderson Creek Fire,acres,2016-03-23T00:00:00Z,367740.0,"Oklahoma: Anderson Creek Fire, discovered 2016-03-23 (acres)",OK 2016
+wfigs_wildfires,wfigs:TX:Crutch,acres,2016-03-23T00:00:00Z,44686.0,"Texas: Crutch, discovered 2016-03-23 (acres)",TX 2016
+wfigs_wildfires,wfigs:KS:Burmac,acres,2016-03-23T00:00:00Z,14000.0,"Kansas: Burmac, discovered 2016-03-23 (acres)",KS 2016
+wfigs_wildfires,wfigs:OK:350 Complex,acres,2016-04-05T00:00:00Z,57167.0,"Oklahoma: 350 Complex, discovered 2016-04-05 (acres)",OK 2016
+wfigs_wildfires,wfigs:VA:ROCKY MTN FIRE 2016,acres,2016-04-16T00:00:00Z,10326.0,"Virginia: ROCKY MTN FIRE 2016, discovered 2016-04-16 (acres)",VA 2016
+wfigs_wildfires,wfigs:NC:WHIPPING CREEK ROAD,acres,2016-04-18T00:00:00Z,15453.0,"North Carolina: WHIPPING CREEK ROAD, discovered 2016-04-18 (acres)",NC 2016
+wfigs_wildfires,wfigs:NM:McKenna,acres,2016-05-06T00:00:00Z,10210.0,"New Mexico: McKenna, discovered 2016-05-06 (acres)",NM 2016
+wfigs_wildfires,wfigs:TX:COYOTE,acres,2016-05-07T00:00:00Z,13592.0,"Texas: COYOTE, discovered 2016-05-07 (acres)",TX 2016
+wfigs_wildfires,wfigs:AZ:Juniper,acres,2016-05-20T00:00:00Z,30641.0,"Arizona: Juniper, discovered 2016-05-20 (acres)",AZ 2016
+wfigs_wildfires,wfigs:NM:North,acres,2016-05-21T00:00:00Z,42102.0,"New Mexico: North, discovered 2016-05-21 (acres)",NM 2016
+wfigs_wildfires,wfigs:AZ:Jack,acres,2016-05-29T00:00:00Z,33850.0,"Arizona: Jack, discovered 2016-05-29 (acres)",AZ 2016
+wfigs_wildfires,wfigs:AK:Big Mud,acres,2016-06-02T00:00:00Z,44539.9,"Alaska: Big Mud, discovered 2016-06-02 (acres)",AK 2016
+wfigs_wildfires,wfigs:AK:Kuyukutuk River,acres,2016-06-03T00:00:00Z,21304.5,"Alaska: Kuyukutuk River, discovered 2016-06-03 (acres)",AK 2016
+wfigs_wildfires,wfigs:OR:Owyhee Canyon,acres,2016-06-06T00:00:00Z,22327.4,"Oregon: Owyhee Canyon, discovered 2016-06-06 (acres)",OR 2016
+wfigs_wildfires,wfigs:NM:Dog Head,acres,2016-06-14T00:00:00Z,17912.0,"New Mexico: Dog Head, discovered 2016-06-14 (acres)",NM 2016
+wfigs_wildfires,wfigs:AZ:Cedar,acres,2016-06-15T00:00:00Z,45977.0,"Arizona: Cedar, discovered 2016-06-15 (acres)",AZ 2016
+wfigs_wildfires,wfigs:AZ:BROWN,acres,2016-06-18T00:00:00Z,15436.0,"Arizona: BROWN, discovered 2016-06-18 (acres)",AZ 2016
+wfigs_wildfires,wfigs:CO:BEAVER CREEK,acres,2016-06-19T00:00:00Z,38380.0,"Colorado: BEAVER CREEK, discovered 2016-06-19 (acres)",CO 2016
+wfigs_wildfires,wfigs:CA:ERSKINE,acres,2016-06-23T00:00:00Z,48019.0,"California: ERSKINE, discovered 2016-06-23 (acres)",CA 2016
+wfigs_wildfires,wfigs:WY:KARA CREEK,acres,2016-06-25T00:00:00Z,12347.0,"Wyoming: KARA CREEK, discovered 2016-06-25 (acres)",WY 2016
+wfigs_wildfires,wfigs:AK:Dulbi Flats,acres,2016-06-26T00:00:00Z,58137.8,"Alaska: Dulbi Flats, discovered 2016-06-26 (acres)",AK 2016
+wfigs_wildfires,wfigs:AK:Iniakuk Lake,acres,2016-06-26T00:00:00Z,34482.3,"Alaska: Iniakuk Lake, discovered 2016-06-26 (acres)",AK 2016
+wfigs_wildfires,wfigs:AK:High Creek,acres,2016-06-26T00:00:00Z,14864.2,"Alaska: High Creek, discovered 2016-06-26 (acres)",AK 2016
+wfigs_wildfires,wfigs:AK:Hogatza River,acres,2016-06-26T00:00:00Z,52334.7,"Alaska: Hogatza River, discovered 2016-06-26 (acres)",AK 2016
+wfigs_wildfires,wfigs:AZ:FULLER,acres,2016-06-29T00:00:00Z,14541.0,"Arizona: FULLER, discovered 2016-06-29 (acres)",AZ 2016
+wfigs_wildfires,wfigs:AK:Mauneluk River 2,acres,2016-07-02T00:00:00Z,39015.1,"Alaska: Mauneluk River 2, discovered 2016-07-02 (acres)",AK 2016
+wfigs_wildfires,wfigs:NV:Hot Pot,acres,2016-07-02T00:00:00Z,122292.0,"Nevada: Hot Pot, discovered 2016-07-02 (acres)",NV 2016
+wfigs_wildfires,wfigs:AK:Hog,acres,2016-07-06T00:00:00Z,58565.3,"Alaska: Hog, discovered 2016-07-06 (acres)",AK 2016
+wfigs_wildfires,wfigs:CO:Hayden Pass,acres,2016-07-08T00:00:00Z,16562.0,"Colorado: Hayden Pass, discovered 2016-07-08 (acres)",CO 2016
+wfigs_wildfires,wfigs:WY:SIMMONS,acres,2016-07-11T00:00:00Z,19612.0,"Wyoming: SIMMONS, discovered 2016-07-11 (acres)",WY 2016
+wfigs_wildfires,wfigs:WY:LAVA MOUNTAIN,acres,2016-07-12T00:00:00Z,14651.0,"Wyoming: LAVA MOUNTAIN, discovered 2016-07-12 (acres)",WY 2016
+wfigs_wildfires,wfigs:TX:Chisum Ranch,acres,2016-07-12T00:00:00Z,10789.0,"Texas: Chisum Ranch, discovered 2016-07-12 (acres)",TX 2016
+wfigs_wildfires,wfigs:AK:Honhosa River,acres,2016-07-15T00:00:00Z,10912.8,"Alaska: Honhosa River, discovered 2016-07-15 (acres)",AK 2016
+wfigs_wildfires,wfigs:SD:INDIAN CANYON,acres,2016-07-16T00:00:00Z,14282.0,"South Dakota: INDIAN CANYON, discovered 2016-07-16 (acres)",SD 2016
+wfigs_wildfires,wfigs:AK:Steamboat Creek,acres,2016-07-16T00:00:00Z,19719.0,"Alaska: Steamboat Creek, discovered 2016-07-16 (acres)",AK 2016
+wfigs_wildfires,wfigs:WY:Cliff Creek,acres,2016-07-17T00:00:00Z,34313.0,"Wyoming: Cliff Creek, discovered 2016-07-17 (acres)",WY 2016
+wfigs_wildfires,wfigs:ID:PIONEER,acres,2016-07-18T00:00:00Z,188404.0,"Idaho: PIONEER, discovered 2016-07-18 (acres)",ID 2016
+wfigs_wildfires,wfigs:OR:0353 RN SCOTT CANYON,acres,2016-07-21T00:00:00Z,31848.0,"Oregon: 0353 RN SCOTT CANYON, discovered 2016-07-21 (acres)",OR 2016
+wfigs_wildfires,wfigs:CA:SAND,acres,2016-07-22T00:00:00Z,41383.0,"California: SAND, discovered 2016-07-22 (acres)",CA 2016
+wfigs_wildfires,wfigs:UT:West Antelope,acres,2016-07-22T00:00:00Z,15088.0,"Utah: West Antelope, discovered 2016-07-22 (acres)",UT 2016
+wfigs_wildfires,wfigs:CA:SOBERANES,acres,2016-07-22T00:00:00Z,132127.0,"California: SOBERANES, discovered 2016-07-22 (acres)",CA 2016
+wfigs_wildfires,wfigs:WY:Berry,acres,2016-07-25T00:00:00Z,20825.0,"Wyoming: Berry, discovered 2016-07-25 (acres)",WY 2016
+wfigs_wildfires,wfigs:SD:FREEMAN,acres,2016-07-27T00:00:00Z,18815.0,"South Dakota: FREEMAN, discovered 2016-07-27 (acres)",SD 2016
+wfigs_wildfires,wfigs:NV:Anderson,acres,2016-07-29T00:00:00Z,16284.0,"Nevada: Anderson, discovered 2016-07-29 (acres)",NV 2016
+wfigs_wildfires,wfigs:NV:Tule,acres,2016-07-29T00:00:00Z,36142.0,"Nevada: Tule, discovered 2016-07-29 (acres)",NV 2016
+wfigs_wildfires,wfigs:WA:BLACK ROCK ROAD,acres,2016-07-30T00:00:00Z,16005.0,"Washington: BLACK ROCK ROAD, discovered 2016-07-30 (acres)",WA 2016
+wfigs_wildfires,wfigs:WA:RANGE 12,acres,2016-07-31T00:00:00Z,176600.0,"Washington: RANGE 12, discovered 2016-07-31 (acres)",WA 2016
+wfigs_wildfires,wfigs:OR:Rail,acres,2016-07-31T00:00:00Z,43799.0,"Oregon: Rail, discovered 2016-07-31 (acres)",OR 2016
+wfigs_wildfires,wfigs:MT:COPPER KING,acres,2016-07-31T00:00:00Z,28553.0,"Montana: COPPER KING, discovered 2016-07-31 (acres)",MT 2016
+wfigs_wildfires,wfigs:WY:WHIT,acres,2016-08-02T00:00:00Z,12387.0,"Wyoming: WHIT, discovered 2016-08-02 (acres)",WY 2016
+wfigs_wildfires,wfigs:UT:Broad Mouth,acres,2016-08-03T00:00:00Z,20619.0,"Utah: Broad Mouth, discovered 2016-08-03 (acres)",UT 2016
+wfigs_wildfires,wfigs:WA:SNAKE RIVER FIRE,acres,2016-08-03T00:00:00Z,11453.0,"Washington: SNAKE RIVER FIRE, discovered 2016-08-03 (acres)",WA 2016
+wfigs_wildfires,wfigs:OR:Sheep Rock,acres,2016-08-07T00:00:00Z,13351.9,"Oregon: Sheep Rock, discovered 2016-08-07 (acres)",OR 2016
+wfigs_wildfires,wfigs:OR:Simmons Gulch,acres,2016-08-07T00:00:00Z,11362.0,"Oregon: Simmons Gulch, discovered 2016-08-07 (acres)",OR 2016
+wfigs_wildfires,wfigs:WY:MAPLE,acres,2016-08-09T00:00:00Z,45516.0,"Wyoming: MAPLE, discovered 2016-08-09 (acres)",WY 2016
+wfigs_wildfires,wfigs:WY:BUFFALO,acres,2016-08-13T00:00:00Z,12693.0,"Wyoming: BUFFALO, discovered 2016-08-13 (acres)",WY 2016
+wfigs_wildfires,wfigs:CA:CHIMNEY,acres,2016-08-13T00:00:00Z,46344.0,"California: CHIMNEY, discovered 2016-08-13 (acres)",CA 2016
+wfigs_wildfires,wfigs:CA:BLUE CUT,acres,2016-08-16T00:00:00Z,36274.0,"California: BLUE CUT, discovered 2016-08-16 (acres)",CA 2016
+wfigs_wildfires,wfigs:CA:CEDAR,acres,2016-08-16T00:00:00Z,29322.0,"California: CEDAR, discovered 2016-08-16 (acres)",CA 2016
+wfigs_wildfires,wfigs:ID:Laidlaw,acres,2016-08-17T00:00:00Z,39813.0,"Idaho: Laidlaw, discovered 2016-08-17 (acres)",ID 2016
+wfigs_wildfires,wfigs:NV:Monroe,acres,2016-08-17T00:00:00Z,11220.0,"Nevada: Monroe, discovered 2016-08-17 (acres)",NV 2016
+wfigs_wildfires,wfigs:CA:REY  CA-LPF-002809,acres,2016-08-18T00:00:00Z,32606.0,"California: REY  CA-LPF-002809, discovered 2016-08-18 (acres)",CA 2016
+wfigs_wildfires,wfigs:ID:Henrys Creek,acres,2016-08-21T00:00:00Z,52972.0,"Idaho: Henrys Creek, discovered 2016-08-21 (acres)",ID 2016
+wfigs_wildfires,wfigs:OR:Cherry Road,acres,2016-08-21T00:00:00Z,35308.0,"Oregon: Cherry Road, discovered 2016-08-21 (acres)",OR 2016
+wfigs_wildfires,wfigs:CA:GAP,acres,2016-08-28T00:00:00Z,33867.0,"California: GAP, discovered 2016-08-28 (acres)",CA 2016
+wfigs_wildfires,wfigs:CA:CANYON,acres,2016-09-18T00:00:00Z,12742.0,"California: CANYON, discovered 2016-09-18 (acres)",CA 2016
+wfigs_wildfires,wfigs:GA:Rough Ridge,acres,2016-10-16T00:00:00Z,27870.0,"Georgia: Rough Ridge, discovered 2016-10-16 (acres)",GA 2016
+wfigs_wildfires,wfigs:SD:Cottonwood CA,acres,2016-10-16T00:00:00Z,41360.0,"South Dakota: Cottonwood CA, discovered 2016-10-16 (acres)",SD 2016
+wfigs_wildfires,wfigs:CO:Junkins,acres,2016-10-17T00:00:00Z,18762.0,"Colorado: Junkins, discovered 2016-10-17 (acres)",CO 2016
+wfigs_wildfires,wfigs:TX:Lit Ranch,acres,2017-02-23T00:00:00Z,12913.0,"Texas: Lit Ranch, discovered 2017-02-23 (acres)",TX 2017
+wfigs_wildfires,wfigs:KS:Hodgeman County,acres,2017-03-06T00:00:00Z,18000.0,"Kansas: Hodgeman County, discovered 2017-03-06 (acres)",KS 2017
+wfigs_wildfires,wfigs:TX:Perryton,acres,2017-03-06T00:00:00Z,318156.0,"Texas: Perryton, discovered 2017-03-06 (acres)",TX 2017
+wfigs_wildfires,wfigs:TX:Dumas Complex,acres,2017-03-06T00:00:00Z,28800.0,"Texas: Dumas Complex, discovered 2017-03-06 (acres)",TX 2017
+wfigs_wildfires,wfigs:OK:Starbuck Fire,acres,2017-03-06T00:00:00Z,150000.0,"Oklahoma: Starbuck Fire, discovered 2017-03-06 (acres)",OK 2017
+wfigs_wildfires,wfigs:KS:Grassfires 30617,acres,2017-03-06T00:00:00Z,400000.0,"Kansas: Grassfires 30617, discovered 2017-03-06 (acres)",KS 2017
+wfigs_wildfires,wfigs:CO:Logan,acres,2017-03-06T00:00:00Z,32564.0,"Colorado: Logan, discovered 2017-03-06 (acres)",CO 2017
+wfigs_wildfires,wfigs:TX:Lefors East,acres,2017-03-07T00:00:00Z,135000.0,"Texas: Lefors East, discovered 2017-03-07 (acres)",TX 2017
+wfigs_wildfires,wfigs:OK:OKS - Selman,acres,2017-03-07T00:00:00Z,44234.0,"Oklahoma: OKS - Selman, discovered 2017-03-07 (acres)",OK 2017
+wfigs_wildfires,wfigs:OK:OKS - 283,acres,2017-03-07T00:00:00Z,69396.0,"Oklahoma: OKS - 283, discovered 2017-03-07 (acres)",OK 2017
+wfigs_wildfires,wfigs:OK:OKS - Starbuck,acres,2017-03-07T00:00:00Z,662700.0,"Oklahoma: OKS - Starbuck, discovered 2017-03-07 (acres)",OK 2017
+wfigs_wildfires,wfigs:FL:PARLIAMENT,acres,2017-03-18T00:00:00Z,26471.0,"Florida: PARLIAMENT, discovered 2017-03-18 (acres)",FL 2017
+wfigs_wildfires,wfigs:TX:Rankin Ranch Road,acres,2017-03-23T00:00:00Z,38104.0,"Texas: Rankin Ranch Road, discovered 2017-03-23 (acres)",TX 2017
+wfigs_wildfires,wfigs:FL:COWBELL,acres,2017-03-30T00:00:00Z,21963.0,"Florida: COWBELL, discovered 2017-03-30 (acres)",FL 2017
+wfigs_wildfires,wfigs:FL:WEST MIMS,acres,2017-04-06T00:00:00Z,152294.0,"Florida: WEST MIMS, discovered 2017-04-06 (acres)",FL 2017
+wfigs_wildfires,wfigs:AZ:SAWMILL,acres,2017-04-23T00:00:00Z,46991.0,"Arizona: SAWMILL, discovered 2017-04-23 (acres)",AZ 2017
+wfigs_wildfires,wfigs:NM:Kerr,acres,2017-05-01T00:00:00Z,11886.0,"New Mexico: Kerr, discovered 2017-05-01 (acres)",NM 2017
+wfigs_wildfires,wfigs:AZ:Dove,acres,2017-05-09T00:00:00Z,14000.0,"Arizona: Dove, discovered 2017-05-09 (acres)",AZ 2017
+wfigs_wildfires,wfigs:NM:Baca,acres,2017-05-12T00:00:00Z,11139.0,"New Mexico: Baca, discovered 2017-05-12 (acres)",NM 2017
+wfigs_wildfires,wfigs:CA:ELM 2,acres,2017-05-18T00:00:00Z,10343.0,"California: ELM 2, discovered 2017-05-18 (acres)",CA 2017
+wfigs_wildfires,wfigs:AZ:Snake Ridge,acres,2017-05-19T00:00:00Z,15333.0,"Arizona: Snake Ridge, discovered 2017-05-19 (acres)",AZ 2017
+wfigs_wildfires,wfigs:FL:Three Mile,acres,2017-05-19T00:00:00Z,19528.0,"Florida: Three Mile, discovered 2017-05-19 (acres)",FL 2017
+wfigs_wildfires,wfigs:FL:Campfire,acres,2017-05-20T00:00:00Z,21000.0,"Florida: Campfire, discovered 2017-05-20 (acres)",FL 2017
+wfigs_wildfires,wfigs:FL:Dragonfly,acres,2017-05-27T00:00:00Z,29937.0,"Florida: Dragonfly, discovered 2017-05-27 (acres)",FL 2017
+wfigs_wildfires,wfigs:FL:DRAGONFLY,acres,2017-05-28T00:00:00Z,29745.0,"Florida: DRAGONFLY, discovered 2017-05-28 (acres)",FL 2017
+wfigs_wildfires,wfigs:AZ:Boundary,acres,2017-06-01T00:00:00Z,17788.0,"Arizona: Boundary, discovered 2017-06-01 (acres)",AZ 2017
+wfigs_wildfires,wfigs:UT:Light Sage,acres,2017-06-02T00:00:00Z,11000.0,"Utah: Light Sage, discovered 2017-06-02 (acres)",UT 2017
+wfigs_wildfires,wfigs:AK:American Creek,acres,2017-06-04T00:00:00Z,12945.0,"Alaska: American Creek, discovered 2017-06-04 (acres)",AK 2017
+wfigs_wildfires,wfigs:AK:Little Yetna River,acres,2017-06-04T00:00:00Z,16514.0,"Alaska: Little Yetna River, discovered 2017-06-04 (acres)",AK 2017
+wfigs_wildfires,wfigs:AK:Pitka Fork,acres,2017-06-05T00:00:00Z,16823.9,"Alaska: Pitka Fork, discovered 2017-06-05 (acres)",AK 2017
+wfigs_wildfires,wfigs:AK:Ball Creek,acres,2017-06-05T00:00:00Z,13924.0,"Alaska: Ball Creek, discovered 2017-06-05 (acres)",AK 2017
+wfigs_wildfires,wfigs:NM:Corral,acres,2017-06-05T00:00:00Z,20350.0,"New Mexico: Corral, discovered 2017-06-05 (acres)",NM 2017
+wfigs_wildfires,wfigs:AK:Lockwood,acres,2017-06-07T00:00:00Z,22234.2,"Alaska: Lockwood, discovered 2017-06-07 (acres)",AK 2017
+wfigs_wildfires,wfigs:AK:Nonvalnuk,acres,2017-06-07T00:00:00Z,12156.0,"Alaska: Nonvalnuk, discovered 2017-06-07 (acres)",AK 2017
+wfigs_wildfires,wfigs:AK:Toik Hill,acres,2017-06-07T00:00:00Z,16002.8,"Alaska: Toik Hill, discovered 2017-06-07 (acres)",AK 2017
+wfigs_wildfires,wfigs:AZ:FRYE,acres,2017-06-07T00:00:00Z,48443.0,"Arizona: FRYE, discovered 2017-06-07 (acres)",AZ 2017
+wfigs_wildfires,wfigs:AK:Khotol,acres,2017-06-07T00:00:00Z,20131.9,"Alaska: Khotol, discovered 2017-06-07 (acres)",AK 2017
+wfigs_wildfires,wfigs:AZ:LIZARD,acres,2017-06-07T00:00:00Z,15230.0,"Arizona: LIZARD, discovered 2017-06-07 (acres)",AZ 2017
+wfigs_wildfires,wfigs:CO:DEAD DOG,acres,2017-06-11T00:00:00Z,18804.0,"Colorado: DEAD DOG, discovered 2017-06-11 (acres)",CO 2017
+wfigs_wildfires,wfigs:UT:Brianhead,acres,2017-06-17T00:00:00Z,71675.0,"Utah: Brianhead, discovered 2017-06-17 (acres)",UT 2017
+wfigs_wildfires,wfigs:OR:RHOADES CANYON 0301 RN,acres,2017-06-20T00:00:00Z,15200.0,"Oregon: RHOADES CANYON 0301 RN, discovered 2017-06-20 (acres)",OR 2017
+wfigs_wildfires,wfigs:NV:Poker Brown,acres,2017-06-20T00:00:00Z,15540.3,"Nevada: Poker Brown, discovered 2017-06-20 (acres)",NV 2017
+wfigs_wildfires,wfigs:CA:SCHAEFFER,acres,2017-06-24T00:00:00Z,16031.0,"California: SCHAEFFER, discovered 2017-06-24 (acres)",CA 2017
+wfigs_wildfires,wfigs:AZ:Goodwin,acres,2017-06-24T00:00:00Z,28516.0,"Arizona: Goodwin, discovered 2017-06-24 (acres)",AZ 2017
+wfigs_wildfires,wfigs:AK:Ammerman Creek,acres,2017-06-24T00:00:00Z,23964.3,"Alaska: Ammerman Creek, discovered 2017-06-24 (acres)",AK 2017
+wfigs_wildfires,wfigs:AZ:Hilltop,acres,2017-06-25T00:00:00Z,33826.0,"Arizona: Hilltop, discovered 2017-06-25 (acres)",AZ 2017
+wfigs_wildfires,wfigs:WA:SUTHERLAND CANYON,acres,2017-06-26T00:00:00Z,29258.0,"Washington: SUTHERLAND CANYON, discovered 2017-06-26 (acres)",WA 2017
+wfigs_wildfires,wfigs:CA:ISLAND,acres,2017-06-26T00:00:00Z,13497.0,"California: ISLAND, discovered 2017-06-26 (acres)",CA 2017
+wfigs_wildfires,wfigs:AK:Campbell River,acres,2017-06-27T00:00:00Z,93520.3,"Alaska: Campbell River, discovered 2017-06-27 (acres)",AK 2017
+wfigs_wildfires,wfigs:CO:PEEKABOO,acres,2017-06-27T00:00:00Z,12839.0,"Colorado: PEEKABOO, discovered 2017-06-27 (acres)",CO 2017
+wfigs_wildfires,wfigs:ID:Centennial,acres,2017-06-28T00:00:00Z,18660.0,"Idaho: Centennial, discovered 2017-06-28 (acres)",ID 2017
+wfigs_wildfires,wfigs:AZ:SWISSHELMS,acres,2017-06-28T00:00:00Z,15177.0,"Arizona: SWISSHELMS, discovered 2017-06-28 (acres)",AZ 2017
+wfigs_wildfires,wfigs:AK:Rat Creek,acres,2017-06-29T00:00:00Z,12510.1,"Alaska: Rat Creek, discovered 2017-06-29 (acres)",AK 2017
+wfigs_wildfires,wfigs:AZ:BURRO,acres,2017-06-30T00:00:00Z,27238.0,"Arizona: BURRO, discovered 2017-06-30 (acres)",AZ 2017
+wfigs_wildfires,wfigs:MT:Little Hogback,acres,2017-07-01T00:00:00Z,34532.0,"Montana: Little Hogback, discovered 2017-07-01 (acres)",MT 2017
+wfigs_wildfires,wfigs:WA:SILVER  DOLLAR,acres,2017-07-02T00:00:00Z,30974.0,"Washington: SILVER  DOLLAR, discovered 2017-07-02 (acres)",WA 2017
+wfigs_wildfires,wfigs:AK:Boulder Creek,acres,2017-07-02T00:00:00Z,40906.4,"Alaska: Boulder Creek, discovered 2017-07-02 (acres)",AK 2017
+wfigs_wildfires,wfigs:AK:Lois Creek,acres,2017-07-03T00:00:00Z,32714.6,"Alaska: Lois Creek, discovered 2017-07-03 (acres)",AK 2017
+wfigs_wildfires,wfigs:NV:Earthstone,acres,2017-07-03T00:00:00Z,41545.0,"Nevada: Earthstone, discovered 2017-07-03 (acres)",NV 2017
+wfigs_wildfires,wfigs:NV:Truckee,acres,2017-07-03T00:00:00Z,98960.0,"Nevada: Truckee, discovered 2017-07-03 (acres)",NV 2017
+wfigs_wildfires,wfigs:AK:White Mountain Creek,acres,2017-07-03T00:00:00Z,78857.9,"Alaska: White Mountain Creek, discovered 2017-07-03 (acres)",AK 2017
+wfigs_wildfires,wfigs:MT:July,acres,2017-07-03T00:00:00Z,10542.0,"Montana: July, discovered 2017-07-03 (acres)",MT 2017
+wfigs_wildfires,wfigs:NV:Dry Gulch,acres,2017-07-04T00:00:00Z,55328.7,"Nevada: Dry Gulch, discovered 2017-07-04 (acres)",NV 2017
+wfigs_wildfires,wfigs:NV:Limerick,acres,2017-07-04T00:00:00Z,14592.0,"Nevada: Limerick, discovered 2017-07-04 (acres)",NV 2017
+wfigs_wildfires,wfigs:CA:ALAMO,acres,2017-07-06T00:00:00Z,28687.0,"California: ALAMO, discovered 2017-07-06 (acres)",CA 2017
+wfigs_wildfires,wfigs:AK:Helmet,acres,2017-07-06T00:00:00Z,40201.5,"Alaska: Helmet, discovered 2017-07-06 (acres)",AK 2017
+wfigs_wildfires,wfigs:MT:WITTEN,acres,2017-07-07T00:00:00Z,30000.0,"Montana: WITTEN, discovered 2017-07-07 (acres)",MT 2017
+wfigs_wildfires,wfigs:AZ:Brooklyn,acres,2017-07-07T00:00:00Z,33550.0,"Arizona: Brooklyn, discovered 2017-07-07 (acres)",AZ 2017
+wfigs_wildfires,wfigs:CA:Whittier  CA-LBOR-001770,acres,2017-07-08T00:00:00Z,18430.0,"California: Whittier  CA-LBOR-001770, discovered 2017-07-08 (acres)",CA 2017
+wfigs_wildfires,wfigs:NV:Draw,acres,2017-07-08T00:00:00Z,27506.0,"Nevada: Draw, discovered 2017-07-08 (acres)",NV 2017
+wfigs_wildfires,wfigs:NV:Tabor Flats,acres,2017-07-09T00:00:00Z,25379.5,"Nevada: Tabor Flats, discovered 2017-07-09 (acres)",NV 2017
+wfigs_wildfires,wfigs:ID:Loveridge,acres,2017-07-09T00:00:00Z,38651.0,"Idaho: Loveridge, discovered 2017-07-09 (acres)",ID 2017
+wfigs_wildfires,wfigs:AK:Bear Mountain,acres,2017-07-09T00:00:00Z,46714.6,"Alaska: Bear Mountain, discovered 2017-07-09 (acres)",AK 2017
+wfigs_wildfires,wfigs:NV:Roosters Comb,acres,2017-07-09T00:00:00Z,204947.0,"Nevada: Roosters Comb, discovered 2017-07-09 (acres)",NV 2017
+wfigs_wildfires,wfigs:ID:Antelope,acres,2017-07-10T00:00:00Z,29493.0,"Idaho: Antelope, discovered 2017-07-10 (acres)",ID 2017
+wfigs_wildfires,wfigs:ID:Hidden,acres,2017-07-10T00:00:00Z,12261.0,"Idaho: Hidden, discovered 2017-07-10 (acres)",ID 2017
+wfigs_wildfires,wfigs:CA:GARZA,acres,2017-07-10T00:00:00Z,48889.0,"California: GARZA, discovered 2017-07-10 (acres)",CA 2017
+wfigs_wildfires,wfigs:AZ:Hyde,acres,2017-07-11T00:00:00Z,18072.0,"Arizona: Hyde, discovered 2017-07-11 (acres)",AZ 2017
+wfigs_wildfires,wfigs:CA:Long Valley,acres,2017-07-11T00:00:00Z,83733.0,"California: Long Valley, discovered 2017-07-11 (acres)",CA 2017
+wfigs_wildfires,wfigs:OR:Chetco Bar,acres,2017-07-12T00:00:00Z,191125.0,"Oregon: Chetco Bar, discovered 2017-07-12 (acres)",OR 2017
+wfigs_wildfires,wfigs:NV:Bravo17,acres,2017-07-12T00:00:00Z,23387.0,"Nevada: Bravo17, discovered 2017-07-12 (acres)",NV 2017
+wfigs_wildfires,wfigs:AK:Nowitna,acres,2017-07-14T00:00:00Z,55273.5,"Alaska: Nowitna, discovered 2017-07-14 (acres)",AK 2017
+wfigs_wildfires,wfigs:ID:Moose Creek 1,acres,2017-07-14T00:00:00Z,20221.0,"Idaho: Moose Creek 1, discovered 2017-07-14 (acres)",ID 2017
+wfigs_wildfires,wfigs:MT:Meyers,acres,2017-07-14T00:00:00Z,62034.0,"Montana: Meyers, discovered 2017-07-14 (acres)",MT 2017
+wfigs_wildfires,wfigs:NV:MM 155,acres,2017-07-14T00:00:00Z,22360.6,"Nevada: MM 155, discovered 2017-07-14 (acres)",NV 2017
+wfigs_wildfires,wfigs:ID:Lone Pine,acres,2017-07-14T00:00:00Z,14859.0,"Idaho: Lone Pine, discovered 2017-07-14 (acres)",ID 2017
+wfigs_wildfires,wfigs:MT:Lolo Peak,acres,2017-07-15T00:00:00Z,53902.0,"Montana: Lolo Peak, discovered 2017-07-15 (acres)",MT 2017
+wfigs_wildfires,wfigs:NV:Snowstorm,acres,2017-07-15T00:00:00Z,154456.0,"Nevada: Snowstorm, discovered 2017-07-15 (acres)",NV 2017
+wfigs_wildfires,wfigs:ID:Powerline,acres,2017-07-15T00:00:00Z,48569.0,"Idaho: Powerline, discovered 2017-07-15 (acres)",ID 2017
+wfigs_wildfires,wfigs:MT:Park Creek,acres,2017-07-15T00:00:00Z,18000.0,"Montana: Park Creek, discovered 2017-07-15 (acres)",MT 2017
+wfigs_wildfires,wfigs:MT:Liberty,acres,2017-07-15T00:00:00Z,28694.0,"Montana: Liberty, discovered 2017-07-15 (acres)",MT 2017
+wfigs_wildfires,wfigs:CA:DETWILER,acres,2017-07-16T00:00:00Z,81826.0,"California: DETWILER, discovered 2017-07-16 (acres)",CA 2017
+wfigs_wildfires,wfigs:UT:Davis,acres,2017-07-17T00:00:00Z,35405.0,"Utah: Davis, discovered 2017-07-17 (acres)",UT 2017
+wfigs_wildfires,wfigs:NV:Grass Valley,acres,2017-07-17T00:00:00Z,11580.5,"Nevada: Grass Valley, discovered 2017-07-17 (acres)",NV 2017
+wfigs_wildfires,wfigs:MT:Sunrise,acres,2017-07-17T00:00:00Z,26310.0,"Montana: Sunrise, discovered 2017-07-17 (acres)",MT 2017
+wfigs_wildfires,wfigs:UT:Cedar Mountain,acres,2017-07-18T00:00:00Z,21372.0,"Utah: Cedar Mountain, discovered 2017-07-18 (acres)",UT 2017
+wfigs_wildfires,wfigs:MT:South Breaks,acres,2017-07-19T00:00:00Z,10407.5,"Montana: South Breaks, discovered 2017-07-19 (acres)",MT 2017
+wfigs_wildfires,wfigs:MT:Bridge Coulee,acres,2017-07-19T00:00:00Z,253261.0,"Montana: Bridge Coulee, discovered 2017-07-19 (acres)",MT 2017
+wfigs_wildfires,wfigs:WA:400,acres,2017-07-20T00:00:00Z,24650.0,"Washington: 400, discovered 2017-07-20 (acres)",WA 2017
+wfigs_wildfires,wfigs:UT:Wildcat,acres,2017-07-20T00:00:00Z,13177.0,"Utah: Wildcat, discovered 2017-07-20 (acres)",UT 2017
+wfigs_wildfires,wfigs:AK:Forty and One Half,acres,2017-07-22T00:00:00Z,23819.6,"Alaska: Forty and One Half, discovered 2017-07-22 (acres)",AK 2017
+wfigs_wildfires,wfigs:WA:DIAMOND CREEK,acres,2017-07-23T00:00:00Z,128272.0,"Washington: DIAMOND CREEK, discovered 2017-07-23 (acres)",WA 2017
+wfigs_wildfires,wfigs:MT:Alice Creek,acres,2017-07-23T00:00:00Z,29252.0,"Montana: Alice Creek, discovered 2017-07-23 (acres)",MT 2017
+wfigs_wildfires,wfigs:OR:Whitewater,acres,2017-07-24T00:00:00Z,11493.0,"Oregon: Whitewater, discovered 2017-07-24 (acres)",OR 2017
+wfigs_wildfires,wfigs:ID:IBEX,acres,2017-07-24T00:00:00Z,17256.0,"Idaho: IBEX, discovered 2017-07-24 (acres)",ID 2017
+wfigs_wildfires,wfigs:MT:Rice Ridge,acres,2017-07-24T00:00:00Z,160187.0,"Montana: Rice Ridge, discovered 2017-07-24 (acres)",MT 2017
+wfigs_wildfires,wfigs:NV:Black Point,acres,2017-07-24T00:00:00Z,12593.5,"Nevada: Black Point, discovered 2017-07-24 (acres)",NV 2017
+wfigs_wildfires,wfigs:OR:EMERSON 0638 RN,acres,2017-07-25T00:00:00Z,10527.0,"Oregon: EMERSON 0638 RN, discovered 2017-07-25 (acres)",OR 2017
+wfigs_wildfires,wfigs:OR:Bowden,acres,2017-07-25T00:00:00Z,16112.0,"Oregon: Bowden, discovered 2017-07-25 (acres)",OR 2017
+wfigs_wildfires,wfigs:CA:COVE,acres,2017-07-25T00:00:00Z,30886.5,"California: COVE, discovered 2017-07-25 (acres)",CA 2017
+wfigs_wildfires,wfigs:OR:Blanket Creek,acres,2017-07-25T00:00:00Z,33344.0,"Oregon: Blanket Creek, discovered 2017-07-25 (acres)",OR 2017
+wfigs_wildfires,wfigs:CA:STEELE,acres,2017-07-26T00:00:00Z,45690.4,"California: STEELE, discovered 2017-07-26 (acres)",CA 2017
+wfigs_wildfires,wfigs:OR:Spruce Lake,acres,2017-07-29T00:00:00Z,15825.0,"Oregon: Spruce Lake, discovered 2017-07-29 (acres)",OR 2017
+wfigs_wildfires,wfigs:ID:Highline,acres,2017-07-29T00:00:00Z,89366.0,"Idaho: Highline, discovered 2017-07-29 (acres)",ID 2017
+wfigs_wildfires,wfigs:ID:Wildhorse,acres,2017-07-30T00:00:00Z,27181.0,"Idaho: Wildhorse, discovered 2017-07-30 (acres)",ID 2017
+wfigs_wildfires,wfigs:WA:GLADE 3,acres,2017-07-30T00:00:00Z,10669.0,"Washington: GLADE 3, discovered 2017-07-30 (acres)",WA 2017
+wfigs_wildfires,wfigs:NV:Delano,acres,2017-08-01T00:00:00Z,15264.4,"Nevada: Delano, discovered 2017-08-01 (acres)",NV 2017
+wfigs_wildfires,wfigs:ID:Hanover,acres,2017-08-01T00:00:00Z,26857.0,"Idaho: Hanover, discovered 2017-08-01 (acres)",ID 2017
+wfigs_wildfires,wfigs:ID:Lava Flow,acres,2017-08-02T00:00:00Z,22636.0,"Idaho: Lava Flow, discovered 2017-08-02 (acres)",ID 2017
+wfigs_wildfires,wfigs:OR:Cinder Butte,acres,2017-08-02T00:00:00Z,52531.0,"Oregon: Cinder Butte, discovered 2017-08-02 (acres)",OR 2017
+wfigs_wildfires,wfigs:ID:Mammoth Cave,acres,2017-08-04T00:00:00Z,49912.0,"Idaho: Mammoth Cave, discovered 2017-08-04 (acres)",ID 2017
+wfigs_wildfires,wfigs:ID:Shoestring,acres,2017-08-05T00:00:00Z,35704.0,"Idaho: Shoestring, discovered 2017-08-05 (acres)",ID 2017
+wfigs_wildfires,wfigs:ID:Powerline,acres,2017-08-05T00:00:00Z,55529.0,"Idaho: Powerline, discovered 2017-08-05 (acres)",ID 2017
+wfigs_wildfires,wfigs:OR:Broken Lookout,acres,2017-08-08T00:00:00Z,12060.0,"Oregon: Broken Lookout, discovered 2017-08-08 (acres)",OR 2017
+wfigs_wildfires,wfigs:CA:PRESCOTT,acres,2017-08-08T00:00:00Z,17900.0,"California: PRESCOTT, discovered 2017-08-08 (acres)",CA 2017
+wfigs_wildfires,wfigs:MT:Gibralter Ridge,acres,2017-08-08T00:00:00Z,12938.0,"Montana: Gibralter Ridge, discovered 2017-08-08 (acres)",MT 2017
+wfigs_wildfires,wfigs:OR:NENA SPRINGS,acres,2017-08-09T00:00:00Z,68007.0,"Oregon: NENA SPRINGS, discovered 2017-08-09 (acres)",OR 2017
+wfigs_wildfires,wfigs:OR:MR Separation,acres,2017-08-10T00:00:00Z,18086.0,"Oregon: MR Separation, discovered 2017-08-10 (acres)",OR 2017
+wfigs_wildfires,wfigs:CA:Abney,acres,2017-08-11T00:00:00Z,32846.0,"California: Abney, discovered 2017-08-11 (acres)",CA 2017
+wfigs_wildfires,wfigs:OR:0821 RN,acres,2017-08-11T00:00:00Z,12447.0,"Oregon: 0821 RN, discovered 2017-08-11 (acres)",OR 2017
+wfigs_wildfires,wfigs:MT:Sprague,acres,2017-08-11T00:00:00Z,16982.0,"Montana: Sprague, discovered 2017-08-11 (acres)",MT 2017
+wfigs_wildfires,wfigs:CA:WALLOW,acres,2017-08-11T00:00:00Z,65500.0,"California: WALLOW, discovered 2017-08-11 (acres)",CA 2017
+wfigs_wildfires,wfigs:MT:Crucifixion Creek,acres,2017-08-11T00:00:00Z,11003.0,"Montana: Crucifixion Creek, discovered 2017-08-11 (acres)",MT 2017
+wfigs_wildfires,wfigs:OR:MILLI 0843 CS,acres,2017-08-11T00:00:00Z,24025.0,"Oregon: MILLI 0843 CS, discovered 2017-08-11 (acres)",OR 2017
+wfigs_wildfires,wfigs:OR:Jones,acres,2017-08-11T00:00:00Z,10114.0,"Oregon: Jones, discovered 2017-08-11 (acres)",OR 2017
+wfigs_wildfires,wfigs:MT:Caribou,acres,2017-08-11T00:00:00Z,24753.0,"Montana: Caribou, discovered 2017-08-11 (acres)",MT 2017
+wfigs_wildfires,wfigs:CA:HAYPRESS,acres,2017-08-11T00:00:00Z,21301.0,"California: HAYPRESS, discovered 2017-08-11 (acres)",CA 2017
+wfigs_wildfires,wfigs:WA:EAST SADDLE,acres,2017-08-12T00:00:00Z,17470.0,"Washington: EAST SADDLE, discovered 2017-08-12 (acres)",WA 2017
+wfigs_wildfires,wfigs:WA:NORSE PEAK,acres,2017-08-12T00:00:00Z,52056.0,"Washington: NORSE PEAK, discovered 2017-08-12 (acres)",WA 2017
+wfigs_wildfires,wfigs:OR:Happy Dog,acres,2017-08-12T00:00:00Z,31202.0,"Oregon: Happy Dog, discovered 2017-08-12 (acres)",OR 2017
+wfigs_wildfires,wfigs:UT:Tank Hollow,acres,2017-08-12T00:00:00Z,11067.0,"Utah: Tank Hollow, discovered 2017-08-12 (acres)",UT 2017
+wfigs_wildfires,wfigs:WA:JOLLY MOUNTAIN,acres,2017-08-12T00:00:00Z,36808.0,"Washington: JOLLY MOUNTAIN, discovered 2017-08-12 (acres)",WA 2017
+wfigs_wildfires,wfigs:CA:OAK,acres,2017-08-12T00:00:00Z,91123.0,"California: OAK, discovered 2017-08-12 (acres)",CA 2017
+wfigs_wildfires,wfigs:MT:Reef,acres,2017-08-13T00:00:00Z,10658.0,"Montana: Reef, discovered 2017-08-13 (acres)",MT 2017
+wfigs_wildfires,wfigs:MT:Scalp,acres,2017-08-16T00:00:00Z,20810.0,"Montana: Scalp, discovered 2017-08-16 (acres)",MT 2017
+wfigs_wildfires,wfigs:ID:BEARSKIN,acres,2017-08-24T00:00:00Z,30251.0,"Idaho: BEARSKIN, discovered 2017-08-24 (acres)",ID 2017
+wfigs_wildfires,wfigs:MT:Strawberry,acres,2017-08-25T00:00:00Z,18019.0,"Montana: Strawberry, discovered 2017-08-25 (acres)",MT 2017
+wfigs_wildfires,wfigs:ID:Deer Park,acres,2017-08-25T00:00:00Z,17588.0,"Idaho: Deer Park, discovered 2017-08-25 (acres)",ID 2017
+wfigs_wildfires,wfigs:MT:EAST FORK,acres,2017-08-27T00:00:00Z,21896.0,"Montana: EAST FORK, discovered 2017-08-27 (acres)",MT 2017
+wfigs_wildfires,wfigs:OR:DFPA Horse Prairie,acres,2017-08-27T00:00:00Z,16436.0,"Oregon: DFPA Horse Prairie, discovered 2017-08-27 (acres)",OR 2017
+wfigs_wildfires,wfigs:NV:Tungsten,acres,2017-08-27T00:00:00Z,16755.0,"Nevada: Tungsten, discovered 2017-08-27 (acres)",NV 2017
+wfigs_wildfires,wfigs:CA:PIER,acres,2017-08-29T00:00:00Z,36556.0,"California: PIER, discovered 2017-08-29 (acres)",CA 2017
+wfigs_wildfires,wfigs:CA:RAILROAD,acres,2017-08-29T00:00:00Z,12407.0,"California: RAILROAD, discovered 2017-08-29 (acres)",CA 2017
+wfigs_wildfires,wfigs:NV:R-4,acres,2017-08-30T00:00:00Z,18618.0,"Nevada: R-4, discovered 2017-08-30 (acres)",NV 2017
+wfigs_wildfires,wfigs:MT:Moose Peak,acres,2017-08-30T00:00:00Z,13887.0,"Montana: Moose Peak, discovered 2017-08-30 (acres)",MT 2017
+wfigs_wildfires,wfigs:MT:Sartin Draw,acres,2017-08-30T00:00:00Z,99714.0,"Montana: Sartin Draw, discovered 2017-08-30 (acres)",MT 2017
+wfigs_wildfires,wfigs:NV:Tohakum 2,acres,2017-08-30T00:00:00Z,94221.0,"Nevada: Tohakum 2, discovered 2017-08-30 (acres)",NV 2017
+wfigs_wildfires,wfigs:MT:West Fork,acres,2017-08-30T00:00:00Z,20072.0,"Montana: West Fork, discovered 2017-08-30 (acres)",MT 2017
+wfigs_wildfires,wfigs:NV:TIMBER PEAK,acres,2017-08-30T00:00:00Z,10000.0,"Nevada: TIMBER PEAK, discovered 2017-08-30 (acres)",NV 2017
+wfigs_wildfires,wfigs:CA:HELENA,acres,2017-08-31T00:00:00Z,18316.0,"California: HELENA, discovered 2017-08-31 (acres)",CA 2017
+wfigs_wildfires,wfigs:WY:DEER CREEK,acres,2017-08-31T00:00:00Z,40266.3,"Wyoming: DEER CREEK, discovered 2017-08-31 (acres)",WY 2017
+wfigs_wildfires,wfigs:MT:Brush Flat,acres,2017-08-31T00:00:00Z,39386.9,"Montana: Brush Flat, discovered 2017-08-31 (acres)",MT 2017
+wfigs_wildfires,wfigs:MT:Tidwell,acres,2017-08-31T00:00:00Z,11285.3,"Montana: Tidwell, discovered 2017-08-31 (acres)",MT 2017
+wfigs_wildfires,"wfigs:WY:Deer Creek Fire, Leiter, WY",acres,2017-09-01T00:00:00Z,190000.0,"Wyoming: Deer Creek Fire, Leiter, WY, discovered 2017-09-01 (acres)",WY 2017
+wfigs_wildfires,wfigs:OR:Eagle Creek,acres,2017-09-02T00:00:00Z,48488.0,"Oregon: Eagle Creek, discovered 2017-09-02 (acres)",OR 2017
+wfigs_wildfires,wfigs:CA:BUCK,acres,2017-09-13T00:00:00Z,13343.0,"California: BUCK, discovered 2017-09-13 (acres)",CA 2017
+wfigs_wildfires,wfigs:NV:Cottonwood,acres,2017-09-13T00:00:00Z,13294.0,"Nevada: Cottonwood, discovered 2017-09-13 (acres)",NV 2017
+wfigs_wildfires,wfigs:CA:LION,acres,2017-09-25T00:00:00Z,19215.0,"California: LION, discovered 2017-09-25 (acres)",CA 2017
+wfigs_wildfires,wfigs:CA:CENTRAL LNU COMPLEX,acres,2017-10-09T00:00:00Z,110720.0,"California: CENTRAL LNU COMPLEX, discovered 2017-10-09 (acres)",CA 2017
+wfigs_wildfires,wfigs:CA:TUBBS,acres,2017-10-09T00:00:00Z,28000.0,"California: TUBBS, discovered 2017-10-09 (acres)",CA 2017
+wfigs_wildfires,wfigs:CA:SOUTHERN LNU COMPLEX,acres,2017-10-09T00:00:00Z,51624.0,"California: SOUTHERN LNU COMPLEX, discovered 2017-10-09 (acres)",CA 2017
+wfigs_wildfires,wfigs:CA:NEU WIND COMPLEX,acres,2017-10-09T00:00:00Z,17037.0,"California: NEU WIND COMPLEX, discovered 2017-10-09 (acres)",CA 2017
+wfigs_wildfires,wfigs:CA:ATLAS,acres,2017-10-09T00:00:00Z,25000.0,"California: ATLAS, discovered 2017-10-09 (acres)",CA 2017
+wfigs_wildfires,wfigs:CA:CENTRAL LNU COMPLEX,acres,2017-10-09T00:00:00Z,27500.0,"California: CENTRAL LNU COMPLEX, discovered 2017-10-09 (acres)",CA 2017
+wfigs_wildfires,wfigs:CA:Redwood Valley Incident,acres,2017-10-09T00:00:00Z,21000.0,"California: Redwood Valley Incident, discovered 2017-10-09 (acres)",CA 2017
+wfigs_wildfires,wfigs:CA:Mendocino Lake Complex,acres,2017-10-09T00:00:00Z,38730.0,"California: Mendocino Lake Complex, discovered 2017-10-09 (acres)",CA 2017
+wfigs_wildfires,wfigs:FL:Faka-Union (11),acres,2018-03-03T00:00:00Z,10446.0,"Florida: Faka-Union (11), discovered 2018-03-03 (acres)",FL 2018
+wfigs_wildfires,wfigs:OK:WEST 60,acres,2018-03-07T00:00:00Z,20307.0,"Oklahoma: WEST 60, discovered 2018-03-07 (acres)",OK 2018
+wfigs_wildfires,wfigs:NM:Stateline,acres,2018-03-08T00:00:00Z,28105.0,"New Mexico: Stateline, discovered 2018-03-08 (acres)",NM 2018
+wfigs_wildfires,wfigs:CO:Stateline,acres,2018-03-10T00:00:00Z,10330.0,"Colorado: Stateline, discovered 2018-03-10 (acres)",CO 2018
+wfigs_wildfires,wfigs:OK:BIGGY,acres,2018-03-15T00:00:00Z,10816.0,"Oklahoma: BIGGY, discovered 2018-03-15 (acres)",OK 2018
+wfigs_wildfires,wfigs:TX:County Line,acres,2018-03-15T00:00:00Z,15682.0,"Texas: County Line, discovered 2018-03-15 (acres)",TX 2018
+wfigs_wildfires,wfigs:FL:Greenway (11),acres,2018-03-21T00:00:00Z,17957.0,"Florida: Greenway (11), discovered 2018-03-21 (acres)",FL 2018
+wfigs_wildfires,wfigs:TX:FM 294 ,acres,2018-04-02T00:00:00Z,14824.0,"Texas: FM 294 , discovered 2018-04-02 (acres)",TX 2018
+wfigs_wildfires,wfigs:FL:BUZZARD,acres,2018-04-10T00:00:00Z,62404.0,"Florida: BUZZARD, discovered 2018-04-10 (acres)",FL 2018
+wfigs_wildfires,wfigs:AZ:Rattlesnake,acres,2018-04-11T00:00:00Z,26072.0,"Arizona: Rattlesnake, discovered 2018-04-11 (acres)",AZ 2018
+wfigs_wildfires,wfigs:NM:206,acres,2018-04-12T00:00:00Z,44162.0,"New Mexico: 206, discovered 2018-04-12 (acres)",NM 2018
+wfigs_wildfires,wfigs:OK:Rhea,acres,2018-04-12T00:00:00Z,286196.0,"Oklahoma: Rhea, discovered 2018-04-12 (acres)",OK 2018
+wfigs_wildfires,wfigs:OK:34 Complex,acres,2018-04-12T00:00:00Z,62481.0,"Oklahoma: 34 Complex, discovered 2018-04-12 (acres)",OK 2018
+wfigs_wildfires,wfigs:TX:Carbon,acres,2018-04-13T00:00:00Z,12530.0,"Texas: Carbon, discovered 2018-04-13 (acres)",TX 2018
+wfigs_wildfires,wfigs:TX:Milliron,acres,2018-04-13T00:00:00Z,26979.0,"Texas: Milliron, discovered 2018-04-13 (acres)",TX 2018
+wfigs_wildfires,wfigs:TX:McClellan,acres,2018-04-17T00:00:00Z,23143.0,"Texas: McClellan, discovered 2018-04-17 (acres)",TX 2018
+wfigs_wildfires,wfigs:NM:380 ,acres,2018-04-17T00:00:00Z,20480.0,"New Mexico: 380 , discovered 2018-04-17 (acres)",NM 2018
+wfigs_wildfires,wfigs:CO:MM 117,acres,2018-04-17T00:00:00Z,42795.0,"Colorado: MM 117, discovered 2018-04-17 (acres)",CO 2018
+wfigs_wildfires,wfigs:CO:Badger Hole,acres,2018-04-18T00:00:00Z,50671.0,"Colorado: Badger Hole, discovered 2018-04-18 (acres)",CO 2018
+wfigs_wildfires,wfigs:AZ:Illegal Campfire #5,acres,2018-04-22T00:00:00Z,11154.0,"Arizona: Illegal Campfire #5, discovered 2018-04-22 (acres)",AZ 2018
+wfigs_wildfires,wfigs:NM:OK Bar,acres,2018-04-23T00:00:00Z,61620.0,"New Mexico: OK Bar, discovered 2018-04-23 (acres)",NM 2018
+wfigs_wildfires,wfigs:AZ:Tinder,acres,2018-04-27T00:00:00Z,15738.0,"Arizona: Tinder, discovered 2018-04-27 (acres)",AZ 2018
+wfigs_wildfires,wfigs:TX:McDannald,acres,2018-04-30T00:00:00Z,19043.0,"Texas: McDannald, discovered 2018-04-30 (acres)",TX 2018
+wfigs_wildfires,wfigs:TX:Mallard,acres,2018-05-09T00:00:00Z,75530.0,"Texas: Mallard, discovered 2018-05-09 (acres)",TX 2018
+wfigs_wildfires,wfigs:NM:San Luis,acres,2018-05-16T00:00:00Z,20586.0,"New Mexico: San Luis, discovered 2018-05-16 (acres)",NM 2018
+wfigs_wildfires,wfigs:AK:Tusikpak Lake,acres,2018-06-04T00:00:00Z,14547.4,"Alaska: Tusikpak Lake, discovered 2018-06-04 (acres)",AK 2018
+wfigs_wildfires,wfigs:AK:Deniktaw Ridge,acres,2018-06-04T00:00:00Z,21417.5,"Alaska: Deniktaw Ridge, discovered 2018-06-04 (acres)",AK 2018
+wfigs_wildfires,wfigs:FL:G-205 (50),acres,2018-06-05T00:00:00Z,10598.0,"Florida: G-205 (50), discovered 2018-06-05 (acres)",FL 2018
+wfigs_wildfires,wfigs:AK:Zitziana River,acres,2018-06-05T00:00:00Z,71941.9,"Alaska: Zitziana River, discovered 2018-06-05 (acres)",AK 2018
+wfigs_wildfires,wfigs:AK:Little Melozitna River,acres,2018-06-06T00:00:00Z,28017.9,"Alaska: Little Melozitna River, discovered 2018-06-06 (acres)",AK 2018
+wfigs_wildfires,wfigs:AK:Kilolitna River,acres,2018-06-06T00:00:00Z,11305.6,"Alaska: Kilolitna River, discovered 2018-06-06 (acres)",AK 2018
+wfigs_wildfires,wfigs:AK:Dulby Hot Springs,acres,2018-06-06T00:00:00Z,44363.6,"Alaska: Dulby Hot Springs, discovered 2018-06-06 (acres)",AK 2018
+wfigs_wildfires,wfigs:AK:Door Mountains,acres,2018-06-06T00:00:00Z,10453.7,"Alaska: Door Mountains, discovered 2018-06-06 (acres)",AK 2018
+wfigs_wildfires,wfigs:UT:Trail Mountain,acres,2018-06-07T00:00:00Z,18080.0,"Utah: Trail Mountain, discovered 2018-06-07 (acres)",UT 2018
+wfigs_wildfires,wfigs:AK:Mooseheart,acres,2018-06-08T00:00:00Z,54930.9,"Alaska: Mooseheart, discovered 2018-06-08 (acres)",AK 2018
+wfigs_wildfires,wfigs:WY:BADGER CREEK,acres,2018-06-10T00:00:00Z,21310.0,"Wyoming: BADGER CREEK, discovered 2018-06-10 (acres)",WY 2018
+wfigs_wildfires,wfigs:CA:LIONS,acres,2018-06-11T00:00:00Z,12990.0,"California: LIONS, discovered 2018-06-11 (acres)",CA 2018
+wfigs_wildfires,wfigs:AK:White Mountain Creek,acres,2018-06-12T00:00:00Z,29714.4,"Alaska: White Mountain Creek, discovered 2018-06-12 (acres)",AK 2018
+wfigs_wildfires,wfigs:AK:Swift Fork,acres,2018-06-15T00:00:00Z,17798.9,"Alaska: Swift Fork, discovered 2018-06-15 (acres)",AK 2018
+wfigs_wildfires,wfigs:OR:BOXCAR 0410 RN,acres,2018-06-21T00:00:00Z,100227.0,"Oregon: BOXCAR 0410 RN, discovered 2018-06-21 (acres)",OR 2018
+wfigs_wildfires,wfigs:OR:JACK KNIFE 0440 RN,acres,2018-06-22T00:00:00Z,15590.0,"Oregon: JACK KNIFE 0440 RN, discovered 2018-06-22 (acres)",OR 2018
+wfigs_wildfires,wfigs:CA:PAWNEE,acres,2018-06-24T00:00:00Z,15185.0,"California: PAWNEE, discovered 2018-06-24 (acres)",CA 2018
+wfigs_wildfires,wfigs:CO:Spring Creek ,acres,2018-06-27T00:00:00Z,108045.0,"Colorado: Spring Creek , discovered 2018-06-27 (acres)",CO 2018
+wfigs_wildfires,wfigs:UT:West Valley,acres,2018-06-27T00:00:00Z,11771.0,"Utah: West Valley, discovered 2018-06-27 (acres)",UT 2018
+wfigs_wildfires,wfigs:CO:Weston Pass,acres,2018-06-28T00:00:00Z,13023.0,"Colorado: Weston Pass, discovered 2018-06-28 (acres)",CO 2018
+wfigs_wildfires,wfigs:CA:WAVERLY,acres,2018-06-29T00:00:00Z,11789.0,"California: WAVERLY, discovered 2018-06-29 (acres)",CA 2018
+wfigs_wildfires,wfigs:CO:DIVIDE,acres,2018-06-29T00:00:00Z,19955.0,"Colorado: DIVIDE, discovered 2018-06-29 (acres)",CO 2018
+wfigs_wildfires,wfigs:CA:COUNTY,acres,2018-06-30T00:00:00Z,90288.0,"California: COUNTY, discovered 2018-06-30 (acres)",CA 2018
+wfigs_wildfires,wfigs:NV:Hogan,acres,2018-07-01T00:00:00Z,10907.4,"Nevada: Hogan, discovered 2018-07-01 (acres)",NV 2018
+wfigs_wildfires,wfigs:AK:Kevinjik,acres,2018-07-01T00:00:00Z,28652.6,"Alaska: Kevinjik, discovered 2018-07-01 (acres)",AK 2018
+wfigs_wildfires,wfigs:UT:Dollar Ridge,acres,2018-07-01T00:00:00Z,70003.0,"Utah: Dollar Ridge, discovered 2018-07-01 (acres)",UT 2018
+wfigs_wildfires,wfigs:CO:Lake Christine,acres,2018-07-04T00:00:00Z,12588.0,"Colorado: Lake Christine, discovered 2018-07-04 (acres)",CO 2018
+wfigs_wildfires,wfigs:NV:Martin,acres,2018-07-05T00:00:00Z,416821.0,"Nevada: Martin, discovered 2018-07-05 (acres)",NV 2018
+wfigs_wildfires,wfigs:CA:KLAMATHON,acres,2018-07-05T00:00:00Z,38008.0,"California: KLAMATHON, discovered 2018-07-05 (acres)",CA 2018
+wfigs_wildfires,wfigs:WY:TEREK,acres,2018-07-09T00:00:00Z,42267.0,"Wyoming: TEREK, discovered 2018-07-09 (acres)",WY 2018
+wfigs_wildfires,wfigs:CA:FERGUSON ,acres,2018-07-14T00:00:00Z,96901.0,"California: FERGUSON , discovered 2018-07-14 (acres)",CA 2018
+wfigs_wildfires,wfigs:OR:Columbus,acres,2018-07-15T00:00:00Z,10697.0,"Oregon: Columbus, discovered 2018-07-15 (acres)",OR 2018
+wfigs_wildfires,wfigs:OR:Taylor Creek,acres,2018-07-15T00:00:00Z,52839.0,"Oregon: Taylor Creek, discovered 2018-07-15 (acres)",OR 2018
+wfigs_wildfires,wfigs:OR:MILES,acres,2018-07-16T00:00:00Z,16679.5,"Oregon: MILES, discovered 2018-07-16 (acres)",OR 2018
+wfigs_wildfires,wfigs:ID:WEST DUCK,acres,2018-07-16T00:00:00Z,11194.0,"Idaho: WEST DUCK, discovered 2018-07-16 (acres)",ID 2018
+wfigs_wildfires,wfigs:OR:Klondike,acres,2018-07-16T00:00:00Z,175258.0,"Oregon: Klondike, discovered 2018-07-16 (acres)",OR 2018
+wfigs_wildfires,wfigs:CA:Natchez,acres,2018-07-16T00:00:00Z,38134.0,"California: Natchez, discovered 2018-07-16 (acres)",CA 2018
+wfigs_wildfires,wfigs:ID:Winter Camp,acres,2018-07-17T00:00:00Z,20654.1,"Idaho: Winter Camp, discovered 2018-07-17 (acres)",ID 2018
+wfigs_wildfires,wfigs:ID:Dog Creek ,acres,2018-07-17T00:00:00Z,16324.3,"Idaho: Dog Creek , discovered 2018-07-17 (acres)",ID 2018
+wfigs_wildfires,wfigs:OR:SUBSTATION 0730 RN,acres,2018-07-18T00:00:00Z,78424.0,"Oregon: SUBSTATION 0730 RN, discovered 2018-07-18 (acres)",OR 2018
+wfigs_wildfires,wfigs:ID:Kiwah,acres,2018-07-18T00:00:00Z,14603.0,"Idaho: Kiwah, discovered 2018-07-18 (acres)",ID 2018
+wfigs_wildfires,wfigs:CO:SILVER CREEK,acres,2018-07-19T00:00:00Z,20120.0,"Colorado: SILVER CREEK, discovered 2018-07-19 (acres)",CO 2018
+wfigs_wildfires,wfigs:WA:L RD SW,acres,2018-07-19T00:00:00Z,23900.0,"Washington: L RD SW, discovered 2018-07-19 (acres)",WA 2018
+wfigs_wildfires,wfigs:WA:BOYLSTON,acres,2018-07-19T00:00:00Z,71200.0,"Washington: BOYLSTON, discovered 2018-07-19 (acres)",WA 2018
+wfigs_wildfires,wfigs:UT:BEAR TRAP,acres,2018-07-21T00:00:00Z,12246.0,"Utah: BEAR TRAP, discovered 2018-07-21 (acres)",UT 2018
+wfigs_wildfires,wfigs:AZ:OBI,acres,2018-07-21T00:00:00Z,11656.0,"Arizona: OBI, discovered 2018-07-21 (acres)",AZ 2018
+wfigs_wildfires,wfigs:CO:Plateau ,acres,2018-07-22T00:00:00Z,19634.0,"Colorado: Plateau , discovered 2018-07-22 (acres)",CO 2018
+wfigs_wildfires,wfigs:CA:CARR,acres,2018-07-23T00:00:00Z,229651.0,"California: CARR, discovered 2018-07-23 (acres)",CA 2018
+wfigs_wildfires,wfigs:AK:Taixtsalda Hill,acres,2018-07-23T00:00:00Z,27193.6,"Alaska: Taixtsalda Hill, discovered 2018-07-23 (acres)",AK 2018
+wfigs_wildfires,wfigs:ID:Bruneau ,acres,2018-07-24T00:00:00Z,60872.7,"Idaho: Bruneau , discovered 2018-07-24 (acres)",ID 2018
+wfigs_wildfires,wfigs:ID:CAT,acres,2018-07-25T00:00:00Z,26605.0,"Idaho: CAT, discovered 2018-07-25 (acres)",ID 2018
+wfigs_wildfires,wfigs:ID:Keithly,acres,2018-07-25T00:00:00Z,17600.0,"Idaho: Keithly, discovered 2018-07-25 (acres)",ID 2018
+wfigs_wildfires,wfigs:CA:CRANSTON,acres,2018-07-25T00:00:00Z,13139.0,"California: CRANSTON, discovered 2018-07-25 (acres)",CA 2018
+wfigs_wildfires,wfigs:NV:Gregg,acres,2018-07-25T00:00:00Z,10131.6,"Nevada: Gregg, discovered 2018-07-25 (acres)",NV 2018
+wfigs_wildfires,wfigs:ID:Grassy Ridge,acres,2018-07-26T00:00:00Z,99502.0,"Idaho: Grassy Ridge, discovered 2018-07-26 (acres)",ID 2018
+wfigs_wildfires,wfigs:OR:LONG HOLLOW 0806 RN,acres,2018-07-26T00:00:00Z,33458.0,"Oregon: LONG HOLLOW 0806 RN, discovered 2018-07-26 (acres)",OR 2018
+wfigs_wildfires,wfigs:NV:Goose Creek ,acres,2018-07-27T00:00:00Z,132220.0,"Nevada: Goose Creek , discovered 2018-07-27 (acres)",NV 2018
+wfigs_wildfires,wfigs:CA:RANCH,acres,2018-07-27T00:00:00Z,410203.0,"California: RANCH, discovered 2018-07-27 (acres)",CA 2018
+wfigs_wildfires,wfigs:CA:RIVER,acres,2018-07-27T00:00:00Z,48920.0,"California: RIVER, discovered 2018-07-27 (acres)",CA 2018
+wfigs_wildfires,wfigs:UT:Cedar Mountain One,acres,2018-07-27T00:00:00Z,13942.0,"Utah: Cedar Mountain One, discovered 2018-07-27 (acres)",UT 2018
+wfigs_wildfires,wfigs:CA:WHALEBACK,acres,2018-07-27T00:00:00Z,18703.0,"California: WHALEBACK, discovered 2018-07-27 (acres)",CA 2018
+wfigs_wildfires,wfigs:ID:Mesa ,acres,2018-07-27T00:00:00Z,34729.0,"Idaho: Mesa , discovered 2018-07-27 (acres)",ID 2018
+wfigs_wildfires,wfigs:WY:LANEY RIM,acres,2018-07-28T00:00:00Z,13198.0,"Wyoming: LANEY RIM, discovered 2018-07-28 (acres)",WY 2018
+wfigs_wildfires,wfigs:NV:Perry,acres,2018-07-28T00:00:00Z,51386.0,"Nevada: Perry, discovered 2018-07-28 (acres)",NV 2018
+wfigs_wildfires,wfigs:NV:China Jim,acres,2018-07-28T00:00:00Z,20000.0,"Nevada: China Jim, discovered 2018-07-28 (acres)",NV 2018
+wfigs_wildfires,wfigs:OR:LAKE WALLULA,acres,2018-07-29T00:00:00Z,12462.0,"Oregon: LAKE WALLULA, discovered 2018-07-29 (acres)",OR 2018
+wfigs_wildfires,wfigs:CO:Bull Draw,acres,2018-07-29T00:00:00Z,36520.0,"Colorado: Bull Draw, discovered 2018-07-29 (acres)",CO 2018
+wfigs_wildfires,wfigs:WA:COUGAR CREEK,acres,2018-07-29T00:00:00Z,42712.0,"Washington: COUGAR CREEK, discovered 2018-07-29 (acres)",WA 2018
+wfigs_wildfires,wfigs:ID:SHARPS,acres,2018-07-29T00:00:00Z,64763.5,"Idaho: SHARPS, discovered 2018-07-29 (acres)",ID 2018
+wfigs_wildfires,wfigs:WA:CRESCENT MOUNTAIN,acres,2018-07-29T00:00:00Z,56609.0,"Washington: CRESCENT MOUNTAIN, discovered 2018-07-29 (acres)",WA 2018
+wfigs_wildfires,wfigs:OR:SOUTH VALLEY ROAD,acres,2018-08-01T00:00:00Z,20026.0,"Oregon: SOUTH VALLEY ROAD, discovered 2018-08-01 (acres)",OR 2018
+wfigs_wildfires,wfigs:HI:Highway 190 Fire,acres,2018-08-01T00:00:00Z,18000.0,"Hawaii: Highway 190 Fire, discovered 2018-08-01 (acres)",HI 2018
+wfigs_wildfires,wfigs:WA:MILEPOST 90,acres,2018-08-01T00:00:00Z,10000.0,"Washington: MILEPOST 90, discovered 2018-08-01 (acres)",WA 2018
+wfigs_wildfires,wfigs:CA:DONNELL,acres,2018-08-02T00:00:00Z,36450.0,"California: DONNELL, discovered 2018-08-02 (acres)",CA 2018
+wfigs_wildfires,wfigs:ID:Rabbit Foot ,acres,2018-08-02T00:00:00Z,34900.0,"Idaho: Rabbit Foot , discovered 2018-08-02 (acres)",ID 2018
+wfigs_wildfires,wfigs:UT:Goring,acres,2018-08-03T00:00:00Z,15046.0,"Utah: Goring, discovered 2018-08-03 (acres)",UT 2018
+wfigs_wildfires,wfigs:UT:Coal Hollow,acres,2018-08-04T00:00:00Z,31661.0,"Utah: Coal Hollow, discovered 2018-08-04 (acres)",UT 2018
+wfigs_wildfires,wfigs:CA:HOLY,acres,2018-08-06T00:00:00Z,23025.0,"California: HOLY, discovered 2018-08-06 (acres)",CA 2018
+wfigs_wildfires,wfigs:CA:HIRZ,acres,2018-08-09T00:00:00Z,40580.0,"California: HIRZ, discovered 2018-08-09 (acres)",CA 2018
+wfigs_wildfires,wfigs:WA:GRASS VALLEY,acres,2018-08-11T00:00:00Z,75573.0,"Washington: GRASS VALLEY, discovered 2018-08-11 (acres)",WA 2018
+wfigs_wildfires,wfigs:WA:MCLEOD,acres,2018-08-11T00:00:00Z,24411.0,"Washington: MCLEOD, discovered 2018-08-11 (acres)",WA 2018
+wfigs_wildfires,wfigs:MT:Howe Ridge,acres,2018-08-12T00:00:00Z,14522.0,"Montana: Howe Ridge, discovered 2018-08-12 (acres)",MT 2018
+wfigs_wildfires,wfigs:NV:Goshute Cave,acres,2018-08-13T00:00:00Z,32215.0,"Nevada: Goshute Cave, discovered 2018-08-13 (acres)",NV 2018
+wfigs_wildfires,wfigs:OR:Watson Creek,acres,2018-08-15T00:00:00Z,59061.0,"Oregon: Watson Creek, discovered 2018-08-15 (acres)",OR 2018
+wfigs_wildfires,wfigs:CA:STONE,acres,2018-08-15T00:00:00Z,39387.0,"California: STONE, discovered 2018-08-15 (acres)",CA 2018
+wfigs_wildfires,wfigs:UT:North Eden,acres,2018-08-16T00:00:00Z,13763.0,"Utah: North Eden, discovered 2018-08-16 (acres)",UT 2018
+wfigs_wildfires,wfigs:NV:South Sugarloaf,acres,2018-08-17T00:00:00Z,233458.0,"Nevada: South Sugarloaf, discovered 2018-08-17 (acres)",NV 2018
+wfigs_wildfires,wfigs:OR:JENNIES PEAK 1039 RN,acres,2018-08-17T00:00:00Z,45537.0,"Oregon: JENNIES PEAK 1039 RN, discovered 2018-08-17 (acres)",OR 2018
+wfigs_wildfires,wfigs:OR:STUBBLEFIELD 1008 RN,acres,2018-08-17T00:00:00Z,51727.0,"Oregon: STUBBLEFIELD 1008 RN, discovered 2018-08-17 (acres)",OR 2018
+wfigs_wildfires,wfigs:OR:SEALE 1045 RN,acres,2018-08-18T00:00:00Z,23600.0,"Oregon: SEALE 1045 RN, discovered 2018-08-18 (acres)",OR 2018
+wfigs_wildfires,wfigs:NV:Sheep Creek,acres,2018-08-18T00:00:00Z,59741.5,"Nevada: Sheep Creek, discovered 2018-08-18 (acres)",NV 2018
+wfigs_wildfires,wfigs:OR:Terwilliger,acres,2018-08-19T00:00:00Z,11555.0,"Oregon: Terwilliger, discovered 2018-08-19 (acres)",OR 2018
+wfigs_wildfires,wfigs:NV:County Line ,acres,2018-08-23T00:00:00Z,12978.0,"Nevada: County Line , discovered 2018-08-23 (acres)",NV 2018
+wfigs_wildfires,wfigs:UT:Bald Mountain,acres,2018-08-24T00:00:00Z,18620.0,"Utah: Bald Mountain, discovered 2018-08-24 (acres)",UT 2018
+wfigs_wildfires,wfigs:WY:BRITANIA MOUNTAIN,acres,2018-08-26T00:00:00Z,32089.0,"Wyoming: BRITANIA MOUNTAIN, discovered 2018-08-26 (acres)",WY 2018
+wfigs_wildfires,wfigs:WY:Britania Fire ,acres,2018-08-26T00:00:00Z,32000.0,"Wyoming: Britania Fire , discovered 2018-08-26 (acres)",WY 2018
+wfigs_wildfires,wfigs:WY:Britania Mountain Fire,acres,2018-08-27T00:00:00Z,32089.0,"Wyoming: Britania Mountain Fire, discovered 2018-08-27 (acres)",WY 2018
+wfigs_wildfires,wfigs:WY:Britania Mountain Fire,acres,2018-08-27T00:00:00Z,32089.0,"Wyoming: Britania Mountain Fire, discovered 2018-08-27 (acres)",WY 2018
+wfigs_wildfires,wfigs:CA:DELTA,acres,2018-09-05T00:00:00Z,63458.0,"California: DELTA, discovered 2018-09-05 (acres)",CA 2018
+wfigs_wildfires,wfigs:UT:Pole Creek,acres,2018-09-06T00:00:00Z,102191.0,"Utah: Pole Creek, discovered 2018-09-06 (acres)",UT 2018
+wfigs_wildfires,wfigs:WA:GLADE CREEK,acres,2018-09-08T00:00:00Z,12765.0,"Washington: GLADE CREEK, discovered 2018-09-08 (acres)",WA 2018
+wfigs_wildfires,wfigs:WA:WAHLUKE SLOPE,acres,2018-09-08T00:00:00Z,13000.0,"Washington: WAHLUKE SLOPE, discovered 2018-09-08 (acres)",WA 2018
+wfigs_wildfires,wfigs:ID:Indian Butte,acres,2018-09-13T00:00:00Z,11981.0,"Idaho: Indian Butte, discovered 2018-09-13 (acres)",ID 2018
+wfigs_wildfires,wfigs:WY:Roosevelt,acres,2018-09-15T00:00:00Z,61522.0,"Wyoming: Roosevelt, discovered 2018-09-15 (acres)",WY 2018
+wfigs_wildfires,wfigs:CO:RYAN,acres,2018-09-16T00:00:00Z,28585.0,"Colorado: RYAN, discovered 2018-09-16 (acres)",CO 2018
+wfigs_wildfires,wfigs:ID:Conner,acres,2018-09-22T00:00:00Z,13617.8,"Idaho: Conner, discovered 2018-09-22 (acres)",ID 2018
+wfigs_wildfires,wfigs:NJ:Spring Hill Fire,acres,2019-03-30T00:00:00Z,11638.0,"New Jersey: Spring Hill Fire, discovered 2019-03-30 (acres)",NJ 2019
+wfigs_wildfires,wfigs:AK:Oregon Lakes,acres,2019-04-30T00:00:00Z,34740.5,"Alaska: Oregon Lakes, discovered 2019-04-30 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:McArthur Creek,acres,2019-05-21T00:00:00Z,20081.0,"Alaska: McArthur Creek, discovered 2019-05-21 (acres)",AK 2019
+wfigs_wildfires,wfigs:AZ:Coldwater,acres,2019-05-30T00:00:00Z,16790.0,"Arizona: Coldwater, discovered 2019-05-30 (acres)",AZ 2019
+wfigs_wildfires,wfigs:WA:243 COMMAND,acres,2019-06-04T00:00:00Z,20380.0,"Washington: 243 COMMAND, discovered 2019-06-04 (acres)",WA 2019
+wfigs_wildfires,wfigs:AK:Old Grouch Top,acres,2019-06-05T00:00:00Z,308923.0,"Alaska: Old Grouch Top, discovered 2019-06-05 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Swan Lake,acres,2019-06-06T00:00:00Z,167183.0,"Alaska: Swan Lake, discovered 2019-06-06 (acres)",AK 2019
+wfigs_wildfires,wfigs:AZ:Woodbury,acres,2019-06-08T00:00:00Z,123875.0,"Arizona: Woodbury, discovered 2019-06-08 (acres)",AZ 2019
+wfigs_wildfires,wfigs:AK:Marr,acres,2019-06-09T00:00:00Z,23039.7,"Alaska: Marr, discovered 2019-06-09 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:North River,acres,2019-06-10T00:00:00Z,111898.0,"Alaska: North River, discovered 2019-06-10 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Sunshine Mountains,acres,2019-06-15T00:00:00Z,21849.6,"Alaska: Sunshine Mountains, discovered 2019-06-15 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Black River,acres,2019-06-18T00:00:00Z,103268.0,"Alaska: Black River, discovered 2019-06-18 (acres)",AK 2019
+wfigs_wildfires,wfigs:NM:PINE LODGE,acres,2019-06-19T00:00:00Z,15044.0,"New Mexico: PINE LODGE, discovered 2019-06-19 (acres)",NM 2019
+wfigs_wildfires,wfigs:AK:Bergman Creek,acres,2019-06-21T00:00:00Z,40670.7,"Alaska: Bergman Creek, discovered 2019-06-21 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Wilderness,acres,2019-06-21T00:00:00Z,52497.0,"Alaska: Wilderness, discovered 2019-06-21 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Little Mud River,acres,2019-06-21T00:00:00Z,97568.1,"Alaska: Little Mud River, discovered 2019-06-21 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Dry Creek,acres,2019-06-22T00:00:00Z,12208.0,"Alaska: Dry Creek, discovered 2019-06-22 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Victoria Mountain,acres,2019-06-22T00:00:00Z,20922.9,"Alaska: Victoria Mountain, discovered 2019-06-22 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Hess Creek,acres,2019-06-22T00:00:00Z,182908.0,"Alaska: Hess Creek, discovered 2019-06-22 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Little Crazy Mountain,acres,2019-06-22T00:00:00Z,78132.2,"Alaska: Little Crazy Mountain, discovered 2019-06-22 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Shovel Creek,acres,2019-06-22T00:00:00Z,22487.5,"Alaska: Shovel Creek, discovered 2019-06-22 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Nugget Creek,acres,2019-06-22T00:00:00Z,17498.7,"Alaska: Nugget Creek, discovered 2019-06-22 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Snowshoe Creek ,acres,2019-06-22T00:00:00Z,10312.2,"Alaska: Snowshoe Creek , discovered 2019-06-22 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Hadweenzic River,acres,2019-06-22T00:00:00Z,60633.0,"Alaska: Hadweenzic River, discovered 2019-06-22 (acres)",AK 2019
+wfigs_wildfires,wfigs:FL:Sawgrass (6),acres,2019-06-23T00:00:00Z,42000.0,"Florida: Sawgrass (6), discovered 2019-06-23 (acres)",FL 2019
+wfigs_wildfires,wfigs:AK:Page Mountain,acres,2019-06-23T00:00:00Z,51455.1,"Alaska: Page Mountain, discovered 2019-06-23 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Tractor Trail 2,acres,2019-06-23T00:00:00Z,96783.8,"Alaska: Tractor Trail 2, discovered 2019-06-23 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Chandalar River,acres,2019-06-23T00:00:00Z,13122.1,"Alaska: Chandalar River, discovered 2019-06-23 (acres)",AK 2019
+wfigs_wildfires,wfigs:FL:SAWGRASS (6),acres,2019-06-23T00:00:00Z,42000.0,"Florida: SAWGRASS (6), discovered 2019-06-23 (acres)",FL 2019
+wfigs_wildfires,wfigs:AK:Hurst Creek,acres,2019-06-23T00:00:00Z,85260.5,"Alaska: Hurst Creek, discovered 2019-06-23 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Lloyd Mountain,acres,2019-06-24T00:00:00Z,34328.2,"Alaska: Lloyd Mountain, discovered 2019-06-24 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Boundary River,acres,2019-06-24T00:00:00Z,14912.8,"Alaska: Boundary River, discovered 2019-06-24 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Frozen Calf ,acres,2019-06-24T00:00:00Z,237494.0,"Alaska: Frozen Calf , discovered 2019-06-24 (acres)",AK 2019
+wfigs_wildfires,wfigs:AZ:Gap,acres,2019-06-25T00:00:00Z,16711.0,"Arizona: Gap, discovered 2019-06-25 (acres)",AZ 2019
+wfigs_wildfires,wfigs:AK:Beaver ,acres,2019-06-26T00:00:00Z,12969.7,"Alaska: Beaver , discovered 2019-06-26 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Foraker,acres,2019-06-27T00:00:00Z,49527.8,"Alaska: Foraker, discovered 2019-06-27 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Bearnose Hill ,acres,2019-06-30T00:00:00Z,130960.0,"Alaska: Bearnose Hill , discovered 2019-06-30 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Rainbow 2,acres,2019-06-30T00:00:00Z,18452.5,"Alaska: Rainbow 2, discovered 2019-06-30 (acres)",AK 2019
+wfigs_wildfires,wfigs:FL:TWO ALPHA  ( 50 ) ,acres,2019-07-03T00:00:00Z,21100.0,"Florida: TWO ALPHA  ( 50 ) , discovered 2019-07-03 (acres)",FL 2019
+wfigs_wildfires,wfigs:AK:Tettjajik Creek,acres,2019-07-03T00:00:00Z,39305.8,"Alaska: Tettjajik Creek, discovered 2019-07-03 (acres)",AK 2019
+wfigs_wildfires,wfigs:FL:TWO ALPHA (06),acres,2019-07-03T00:00:00Z,15000.0,"Florida: TWO ALPHA (06), discovered 2019-07-03 (acres)",FL 2019
+wfigs_wildfires,wfigs:AK:Grayling Creek,acres,2019-07-11T00:00:00Z,30993.9,"Alaska: Grayling Creek, discovered 2019-07-11 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Grouse Creek,acres,2019-07-11T00:00:00Z,48464.8,"Alaska: Grouse Creek, discovered 2019-07-11 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Kolmakof Hills,acres,2019-07-11T00:00:00Z,10001.7,"Alaska: Kolmakof Hills, discovered 2019-07-11 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Hodatic River,acres,2019-07-12T00:00:00Z,11862.3,"Alaska: Hodatic River, discovered 2019-07-12 (acres)",AK 2019
+wfigs_wildfires,wfigs:AZ: CASTLE,acres,2019-07-12T00:00:00Z,19368.0,"Arizona:  CASTLE, discovered 2019-07-12 (acres)",AZ 2019
+wfigs_wildfires,wfigs:AK:Ethel Creek,acres,2019-07-12T00:00:00Z,29846.0,"Alaska: Ethel Creek, discovered 2019-07-12 (acres)",AK 2019
+wfigs_wildfires,wfigs:AK:Smith Creek,acres,2019-07-12T00:00:00Z,64849.4,"Alaska: Smith Creek, discovered 2019-07-12 (acres)",AK 2019
+wfigs_wildfires,wfigs:AZ:Bronco Gulch,acres,2019-07-16T00:00:00Z,10760.0,"Arizona: Bronco Gulch, discovered 2019-07-16 (acres)",AZ 2019
+wfigs_wildfires,wfigs:AK:Louis Lake,acres,2019-07-17T00:00:00Z,23065.6,"Alaska: Louis Lake, discovered 2019-07-17 (acres)",AK 2019
+wfigs_wildfires,wfigs:WA:COLD CREEK,acres,2019-07-18T00:00:00Z,41920.0,"Washington: COLD CREEK, discovered 2019-07-18 (acres)",WA 2019
+wfigs_wildfires,wfigs:AK:Tokaina 2,acres,2019-07-18T00:00:00Z,13928.3,"Alaska: Tokaina 2, discovered 2019-07-18 (acres)",AK 2019
+wfigs_wildfires,wfigs:ID:Hot Spring,acres,2019-07-22T00:00:00Z,10289.7,"Idaho: Hot Spring, discovered 2019-07-22 (acres)",ID 2019
+wfigs_wildfires,wfigs:AZ:Huck,acres,2019-07-23T00:00:00Z,11784.0,"Arizona: Huck, discovered 2019-07-23 (acres)",AZ 2019
+wfigs_wildfires,wfigs:ID:Sheep,acres,2019-07-23T00:00:00Z,112106.0,"Idaho: Sheep, discovered 2019-07-23 (acres)",ID 2019
+wfigs_wildfires,wfigs:OR:MP 97,acres,2019-07-25T00:00:00Z,13119.0,"Oregon: MP 97, discovered 2019-07-25 (acres)",OR 2019
+wfigs_wildfires,wfigs:AZ:IKES,acres,2019-07-25T00:00:00Z,16424.0,"Arizona: IKES, discovered 2019-07-25 (acres)",AZ 2019
+wfigs_wildfires,wfigs:CA:TUCKER,acres,2019-07-28T00:00:00Z,14217.0,"California: TUCKER, discovered 2019-07-28 (acres)",CA 2019
+wfigs_wildfires,wfigs:MT:Ridgetop,acres,2019-08-01T00:00:00Z,11128.0,"Montana: Ridgetop, discovered 2019-08-01 (acres)",MT 2019
+wfigs_wildfires,wfigs:WA:Williams Flats,acres,2019-08-02T00:00:00Z,44446.9,"Washington: Williams Flats, discovered 2019-08-02 (acres)",WA 2019
+wfigs_wildfires,wfigs:NV:Corta,acres,2019-08-04T00:00:00Z,16526.2,"Nevada: Corta, discovered 2019-08-04 (acres)",NV 2019
+wfigs_wildfires,wfigs:AZ:Sheridan,acres,2019-08-05T00:00:00Z,21510.0,"Arizona: Sheridan, discovered 2019-08-05 (acres)",AZ 2019
+wfigs_wildfires,wfigs:ID:Pot Hole,acres,2019-08-06T00:00:00Z,67069.5,"Idaho: Pot Hole, discovered 2019-08-06 (acres)",ID 2019
+wfigs_wildfires,wfigs:NM:RAWHIDE,acres,2019-08-09T00:00:00Z,10050.0,"New Mexico: RAWHIDE, discovered 2019-08-09 (acres)",NM 2019
+wfigs_wildfires,wfigs:TX:Vivian ,acres,2019-08-20T00:00:00Z,12021.0,"Texas: Vivian , discovered 2019-08-20 (acres)",TX 2019
+wfigs_wildfires,wfigs:WY:PEDRO MOUNTAIN,acres,2019-08-24T00:00:00Z,23408.0,"Wyoming: PEDRO MOUNTAIN, discovered 2019-08-24 (acres)",WY 2019
+wfigs_wildfires,wfigs:WY:FISHHAWK,acres,2019-09-02T00:00:00Z,11180.0,"Wyoming: FISHHAWK, discovered 2019-09-02 (acres)",WY 2019
+wfigs_wildfires,wfigs:CA:Walker,acres,2019-09-04T00:00:00Z,54608.0,"California: Walker, discovered 2019-09-04 (acres)",CA 2019
+wfigs_wildfires,wfigs:UT:Neck ,acres,2019-09-05T00:00:00Z,19151.0,"Utah: Neck , discovered 2019-09-05 (acres)",UT 2019
+wfigs_wildfires,wfigs:CA:TABOOSE,acres,2019-09-05T00:00:00Z,10265.0,"California: TABOOSE, discovered 2019-09-05 (acres)",CA 2019
+wfigs_wildfires,wfigs:ID:Flat Top,acres,2019-09-06T00:00:00Z,10022.0,"Idaho: Flat Top, discovered 2019-09-06 (acres)",ID 2019
+wfigs_wildfires,wfigs:OR:Poker,acres,2019-09-15T00:00:00Z,23400.0,"Oregon: Poker, discovered 2019-09-15 (acres)",OR 2019
+wfigs_wildfires,wfigs:OK:412 Fire,acres,2020-03-07T00:00:00Z,29189.0,"Oklahoma: 412 Fire, discovered 2020-03-07 (acres)",OK 2020
+wfigs_wildfires,wfigs:TX:Holcombe Rd,acres,2020-04-19T00:00:00Z,25958.0,"Texas: Holcombe Rd, discovered 2020-04-19 (acres)",TX 2020
+wfigs_wildfires,wfigs:FL:Moonfish,acres,2020-05-07T00:00:00Z,25834.0,"Florida: Moonfish, discovered 2020-05-07 (acres)",FL 2020
+wfigs_wildfires,wfigs:AZ:Basin ,acres,2020-05-10T00:00:00Z,38628.0,"Arizona: Basin , discovered 2020-05-10 (acres)",AZ 2020
+wfigs_wildfires,wfigs:CO:Cherry Canyon ,acres,2020-05-20T00:00:00Z,11828.0,"Colorado: Cherry Canyon , discovered 2020-05-20 (acres)",CO 2020
+wfigs_wildfires,wfigs:FL:Guava,acres,2020-05-27T00:00:00Z,30636.0,"Florida: Guava, discovered 2020-05-27 (acres)",FL 2020
+wfigs_wildfires,wfigs:AZ:Sawtooth,acres,2020-05-31T00:00:00Z,24729.0,"Arizona: Sawtooth, discovered 2020-05-31 (acres)",AZ 2020
+wfigs_wildfires,wfigs:AK:Ingakslugwat Hills,acres,2020-05-31T00:00:00Z,54099.1,"Alaska: Ingakslugwat Hills, discovered 2020-05-31 (acres)",AK 2020
+wfigs_wildfires,wfigs:AK:Manokinak River,acres,2020-05-31T00:00:00Z,12133.3,"Alaska: Manokinak River, discovered 2020-05-31 (acres)",AK 2020
+wfigs_wildfires,wfigs:AK:Kochilagok Hill,acres,2020-06-02T00:00:00Z,29322.2,"Alaska: Kochilagok Hill, discovered 2020-06-02 (acres)",AK 2020
+wfigs_wildfires,wfigs:AK:Iwaktok Hill,acres,2020-06-02T00:00:00Z,13030.3,"Alaska: Iwaktok Hill, discovered 2020-06-02 (acres)",AK 2020
+wfigs_wildfires,wfigs:AK:Isom Creek,acres,2020-06-05T00:00:00Z,12139.2,"Alaska: Isom Creek, discovered 2020-06-05 (acres)",AK 2020
+wfigs_wildfires,wfigs:NM:Good,acres,2020-06-06T00:00:00Z,18108.0,"New Mexico: Good, discovered 2020-06-06 (acres)",NM 2020
+wfigs_wildfires,wfigs:AZ:Blue River,acres,2020-06-06T00:00:00Z,30408.0,"Arizona: Blue River, discovered 2020-06-06 (acres)",AZ 2020
+wfigs_wildfires,wfigs:AZ:Bringham,acres,2020-06-06T00:00:00Z,23142.0,"Arizona: Bringham, discovered 2020-06-06 (acres)",AZ 2020
+wfigs_wildfires,wfigs:AZ:BIGHORN,acres,2020-06-06T00:00:00Z,119978.0,"Arizona: BIGHORN, discovered 2020-06-06 (acres)",AZ 2020
+wfigs_wildfires,wfigs:NM:Tadpole,acres,2020-06-06T00:00:00Z,11412.0,"New Mexico: Tadpole, discovered 2020-06-06 (acres)",NM 2020
+wfigs_wildfires,wfigs:NM:Farm Camp,acres,2020-06-07T00:00:00Z,22872.0,"New Mexico: Farm Camp, discovered 2020-06-07 (acres)",NM 2020
+wfigs_wildfires,wfigs:AZ:MANGUM,acres,2020-06-08T00:00:00Z,71450.0,"Arizona: MANGUM, discovered 2020-06-08 (acres)",AZ 2020
+wfigs_wildfires,wfigs:AK:Taylor Creek,acres,2020-06-10T00:00:00Z,15199.6,"Alaska: Taylor Creek, discovered 2020-06-10 (acres)",AK 2020
+wfigs_wildfires,wfigs:AZ:Bush,acres,2020-06-13T00:00:00Z,193455.0,"Arizona: Bush, discovered 2020-06-13 (acres)",AZ 2020
+wfigs_wildfires,wfigs:WY:RENO,acres,2020-06-14T00:00:00Z,11635.1,"Wyoming: RENO, discovered 2020-06-14 (acres)",WY 2020
+wfigs_wildfires,wfigs:WY:Reno,acres,2020-06-14T00:00:00Z,11653.0,"Wyoming: Reno, discovered 2020-06-14 (acres)",WY 2020
+wfigs_wildfires,wfigs:NM:VICS PEAK,acres,2020-06-15T00:00:00Z,14624.0,"New Mexico: VICS PEAK, discovered 2020-06-15 (acres)",NM 2020
+wfigs_wildfires,wfigs:UT:Rock Path ,acres,2020-06-25T00:00:00Z,17941.0,"Utah: Rock Path , discovered 2020-06-25 (acres)",UT 2020
+wfigs_wildfires,wfigs:UT:Canal,acres,2020-06-26T00:00:00Z,78065.0,"Utah: Canal, discovered 2020-06-26 (acres)",UT 2020
+wfigs_wildfires,wfigs:NV:Twin,acres,2020-06-26T00:00:00Z,25110.0,"Nevada: Twin, discovered 2020-06-26 (acres)",NV 2020
+wfigs_wildfires,wfigs:AZ:Wood Springs 2,acres,2020-06-27T00:00:00Z,12861.0,"Arizona: Wood Springs 2, discovered 2020-06-27 (acres)",AZ 2020
+wfigs_wildfires,wfigs:NM:Cub,acres,2020-06-28T00:00:00Z,25950.0,"New Mexico: Cub, discovered 2020-06-28 (acres)",NM 2020
+wfigs_wildfires,wfigs:UT:Knolls,acres,2020-06-28T00:00:00Z,12584.0,"Utah: Knolls, discovered 2020-06-28 (acres)",UT 2020
+wfigs_wildfires,wfigs:NV:Numbers,acres,2020-07-07T00:00:00Z,18380.0,"Nevada: Numbers, discovered 2020-07-07 (acres)",NV 2020
+wfigs_wildfires,wfigs:NV:Meadow Valley ,acres,2020-07-08T00:00:00Z,59265.0,"Nevada: Meadow Valley , discovered 2020-07-08 (acres)",NV 2020
+wfigs_wildfires,wfigs:AZ:Blue River 2,acres,2020-07-13T00:00:00Z,28051.0,"Arizona: Blue River 2, discovered 2020-07-13 (acres)",AZ 2020
+wfigs_wildfires,wfigs:AZ:Valley,acres,2020-07-13T00:00:00Z,29639.0,"Arizona: Valley, discovered 2020-07-13 (acres)",AZ 2020
+wfigs_wildfires,wfigs:CA:MINERAL,acres,2020-07-13T00:00:00Z,29667.0,"California: MINERAL, discovered 2020-07-13 (acres)",CA 2020
+wfigs_wildfires,wfigs:WY:NEIBER ,acres,2020-07-14T00:00:00Z,17559.0,"Wyoming: NEIBER , discovered 2020-07-14 (acres)",WY 2020
+wfigs_wildfires,wfigs:TX:Gate 5,acres,2020-07-14T00:00:00Z,13343.0,"Texas: Gate 5, discovered 2020-07-14 (acres)",TX 2020
+wfigs_wildfires,wfigs:UT:Turkey Farm Road,acres,2020-07-14T00:00:00Z,11993.0,"Utah: Turkey Farm Road, discovered 2020-07-14 (acres)",UT 2020
+wfigs_wildfires,wfigs:WY:Nieber,acres,2020-07-15T00:00:00Z,17454.0,"Wyoming: Nieber, discovered 2020-07-15 (acres)",WY 2020
+wfigs_wildfires,wfigs:NV:Stewart Canyon,acres,2020-07-19T00:00:00Z,12721.0,"Nevada: Stewart Canyon, discovered 2020-07-19 (acres)",NV 2020
+wfigs_wildfires,wfigs:CA:GOLD,acres,2020-07-20T00:00:00Z,22634.0,"California: GOLD, discovered 2020-07-20 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:CALDWELL,acres,2020-07-22T00:00:00Z,80859.0,"California: CALDWELL, discovered 2020-07-22 (acres)",CA 2020
+wfigs_wildfires,wfigs:MT:Buffalo,acres,2020-07-22T00:00:00Z,11650.0,"Montana: Buffalo, discovered 2020-07-22 (acres)",MT 2020
+wfigs_wildfires,wfigs:CA:Red,acres,2020-07-27T00:00:00Z,142386.0,"California: Red, discovered 2020-07-27 (acres)",CA 2020
+wfigs_wildfires,wfigs:AZ:Pine Hollow,acres,2020-07-29T00:00:00Z,11405.0,"Arizona: Pine Hollow, discovered 2020-07-29 (acres)",AZ 2020
+wfigs_wildfires,wfigs:NV:Bishop,acres,2020-07-29T00:00:00Z,13008.0,"Nevada: Bishop, discovered 2020-07-29 (acres)",NV 2020
+wfigs_wildfires,wfigs:CA:APPLE,acres,2020-07-31T00:00:00Z,33424.0,"California: APPLE, discovered 2020-07-31 (acres)",CA 2020
+wfigs_wildfires,wfigs:CO:Pine Gulch,acres,2020-07-31T00:00:00Z,139007.0,"Colorado: Pine Gulch, discovered 2020-07-31 (acres)",CO 2020
+wfigs_wildfires,wfigs:AZ:Cassadore Springs,acres,2020-08-01T00:00:00Z,21428.0,"Arizona: Cassadore Springs, discovered 2020-08-01 (acres)",AZ 2020
+wfigs_wildfires,wfigs:CO:Grizzly Creek,acres,2020-08-10T00:00:00Z,32431.0,"Colorado: Grizzly Creek, discovered 2020-08-10 (acres)",CO 2020
+wfigs_wildfires,wfigs:MT:Bear Creek,acres,2020-08-11T00:00:00Z,12150.0,"Montana: Bear Creek, discovered 2020-08-11 (acres)",MT 2020
+wfigs_wildfires,wfigs:NV:Poodle,acres,2020-08-12T00:00:00Z,13606.0,"Nevada: Poodle, discovered 2020-08-12 (acres)",NV 2020
+wfigs_wildfires,wfigs:CA:LAKE,acres,2020-08-12T00:00:00Z,31089.0,"California: LAKE, discovered 2020-08-12 (acres)",CA 2020
+wfigs_wildfires,wfigs:CO:Cameron Peak,acres,2020-08-13T00:00:00Z,208913.0,"Colorado: Cameron Peak, discovered 2020-08-13 (acres)",CO 2020
+wfigs_wildfires,wfigs:CA:LOYALTON,acres,2020-08-14T00:00:00Z,47029.0,"California: LOYALTON, discovered 2020-08-14 (acres)",CA 2020
+wfigs_wildfires,wfigs:CO:Williams Fork,acres,2020-08-14T00:00:00Z,14833.0,"Colorado: Williams Fork, discovered 2020-08-14 (acres)",CO 2020
+wfigs_wildfires,wfigs:CA:DOME,acres,2020-08-15T00:00:00Z,43273.0,"California: DOME, discovered 2020-08-15 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:TATHAM,acres,2020-08-16T00:00:00Z,14457.0,"California: TATHAM, discovered 2020-08-16 (acres)",CA 2020
+wfigs_wildfires,wfigs:OR:INDIAN CREEK,acres,2020-08-16T00:00:00Z,48435.0,"Oregon: INDIAN CREEK, discovered 2020-08-16 (acres)",OR 2020
+wfigs_wildfires,wfigs:OR:Beachie Creek,acres,2020-08-16T00:00:00Z,193573.0,"Oregon: Beachie Creek, discovered 2020-08-16 (acres)",OR 2020
+wfigs_wildfires,wfigs:CA:SCU LIGHTNING COMPLEX,acres,2020-08-16T00:00:00Z,396624.0,"California: SCU LIGHTNING COMPLEX, discovered 2020-08-16 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:CZU AUG LIGHTNING,acres,2020-08-16T00:00:00Z,86509.0,"California: CZU AUG LIGHTNING, discovered 2020-08-16 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:DOE,acres,2020-08-16T00:00:00Z,589368.0,"California: DOE, discovered 2020-08-16 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:RIVER,acres,2020-08-16T00:00:00Z,48088.0,"California: RIVER, discovered 2020-08-16 (acres)",CA 2020
+wfigs_wildfires,wfigs:WA:TAYLOR POND,acres,2020-08-17T00:00:00Z,24892.0,"Washington: TAYLOR POND, discovered 2020-08-17 (acres)",WA 2020
+wfigs_wildfires,wfigs:CA:LNU LIGHTNING COMPLEX,acres,2020-08-17T00:00:00Z,363220.0,"California: LNU LIGHTNING COMPLEX, discovered 2020-08-17 (acres)",CA 2020
+wfigs_wildfires,wfigs:OR:WHITE RIVER,acres,2020-08-17T00:00:00Z,17442.0,"Oregon: WHITE RIVER, discovered 2020-08-17 (acres)",OR 2020
+wfigs_wildfires,wfigs:CA:WALLBRIDGE,acres,2020-08-17T00:00:00Z,55209.0,"California: WALLBRIDGE, discovered 2020-08-17 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:Claremont,acres,2020-08-17T00:00:00Z,318776.0,"California: Claremont, discovered 2020-08-17 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:HENNESSEY,acres,2020-08-17T00:00:00Z,305651.0,"California: HENNESSEY, discovered 2020-08-17 (acres)",CA 2020
+wfigs_wildfires,wfigs:OR:LIONSHEAD,acres,2020-08-17T00:00:00Z,204469.0,"Oregon: LIONSHEAD, discovered 2020-08-17 (acres)",OR 2020
+wfigs_wildfires,wfigs:WY:WADDLE CREEK,acres,2020-08-17T00:00:00Z,25589.9,"Wyoming: WADDLE CREEK, discovered 2020-08-17 (acres)",WY 2020
+wfigs_wildfires,wfigs:CA:Sheep,acres,2020-08-17T00:00:00Z,29570.0,"California: Sheep, discovered 2020-08-17 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:W-5 COLD SPRINGS,acres,2020-08-18T00:00:00Z,84817.0,"California: W-5 COLD SPRINGS, discovered 2020-08-18 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:Bear,acres,2020-08-18T00:00:00Z,12154.0,"California: Bear, discovered 2020-08-18 (acres)",CA 2020
+wfigs_wildfires,wfigs:ID:Shissler,acres,2020-08-18T00:00:00Z,11197.0,"Idaho: Shissler, discovered 2020-08-18 (acres)",ID 2020
+wfigs_wildfires,wfigs:AZ:Cow Canyon,acres,2020-08-18T00:00:00Z,35371.0,"Arizona: Cow Canyon, discovered 2020-08-18 (acres)",AZ 2020
+wfigs_wildfires,wfigs:CA:SHF ELKHORN,acres,2020-08-18T00:00:00Z,51576.7,"California: SHF ELKHORN, discovered 2020-08-18 (acres)",CA 2020
+wfigs_wildfires,wfigs:AZ:Griffin,acres,2020-08-18T00:00:00Z,61821.0,"Arizona: Griffin, discovered 2020-08-18 (acres)",AZ 2020
+wfigs_wildfires,wfigs:WA:PALMER,acres,2020-08-18T00:00:00Z,17988.0,"Washington: PALMER, discovered 2020-08-18 (acres)",WA 2020
+wfigs_wildfires,wfigs:AZ:Salt,acres,2020-08-18T00:00:00Z,21670.0,"Arizona: Salt, discovered 2020-08-18 (acres)",AZ 2020
+wfigs_wildfires,wfigs:CA:ELKHORN,acres,2020-08-18T00:00:00Z,51577.0,"California: ELKHORN, discovered 2020-08-18 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:HOPKINS,acres,2020-08-18T00:00:00Z,328363.0,"California: HOPKINS, discovered 2020-08-18 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:CASTLE,acres,2020-08-19T00:00:00Z,174178.0,"California: CASTLE, discovered 2020-08-19 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:GLADE,acres,2020-08-19T00:00:00Z,26196.7,"California: GLADE, discovered 2020-08-19 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:DOLAN,acres,2020-08-19T00:00:00Z,124924.0,"California: DOLAN, discovered 2020-08-19 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:HULL,acres,2020-08-19T00:00:00Z,12283.8,"California: HULL, discovered 2020-08-19 (acres)",CA 2020
+wfigs_wildfires,wfigs:AZ: CONSTELLATION,acres,2020-08-20T00:00:00Z,12252.0,"Arizona:  CONSTELLATION, discovered 2020-08-20 (acres)",AZ 2020
+wfigs_wildfires,wfigs:AZ:Rockhouse,acres,2020-08-21T00:00:00Z,19506.0,"Arizona: Rockhouse, discovered 2020-08-21 (acres)",AZ 2020
+wfigs_wildfires,wfigs:UT:EAST FORK,acres,2020-08-21T00:00:00Z,89765.0,"Utah: EAST FORK, discovered 2020-08-21 (acres)",UT 2020
+wfigs_wildfires,wfigs:AZ:PILOT KNOB,acres,2020-08-24T00:00:00Z,11000.0,"Arizona: PILOT KNOB, discovered 2020-08-24 (acres)",AZ 2020
+wfigs_wildfires,wfigs:ID:Porphyry,acres,2020-08-26T00:00:00Z,14486.0,"Idaho: Porphyry, discovered 2020-08-26 (acres)",ID 2020
+wfigs_wildfires,wfigs:ID:BUCK,acres,2020-08-26T00:00:00Z,19674.0,"Idaho: BUCK, discovered 2020-08-26 (acres)",ID 2020
+wfigs_wildfires,wfigs:CA:Slink,acres,2020-08-30T00:00:00Z,26759.0,"California: Slink, discovered 2020-08-30 (acres)",CA 2020
+wfigs_wildfires,wfigs:WA:EVANS CANYON,acres,2020-08-31T00:00:00Z,75817.0,"Washington: EVANS CANYON, discovered 2020-08-31 (acres)",WA 2020
+wfigs_wildfires,wfigs:TX:Smith Canyon,acres,2020-08-31T00:00:00Z,11348.0,"Texas: Smith Canyon, discovered 2020-08-31 (acres)",TX 2020
+wfigs_wildfires,wfigs:MT:BobCat ,acres,2020-09-02T00:00:00Z,30030.0,"Montana: BobCat , discovered 2020-09-02 (acres)",MT 2020
+wfigs_wildfires,wfigs:MT:Sarpy,acres,2020-09-02T00:00:00Z,52010.0,"Montana: Sarpy, discovered 2020-09-02 (acres)",MT 2020
+wfigs_wildfires,wfigs:MT:Rice,acres,2020-09-02T00:00:00Z,16371.0,"Montana: Rice, discovered 2020-09-02 (acres)",MT 2020
+wfigs_wildfires,wfigs:MT:Huff,acres,2020-09-02T00:00:00Z,46892.4,"Montana: Huff, discovered 2020-09-02 (acres)",MT 2020
+wfigs_wildfires,wfigs:MT:Snider,acres,2020-09-02T00:00:00Z,34527.4,"Montana: Snider, discovered 2020-09-02 (acres)",MT 2020
+wfigs_wildfires,wfigs:WY:RR 316,acres,2020-09-05T00:00:00Z,14201.0,"Wyoming: RR 316, discovered 2020-09-05 (acres)",WY 2020
+wfigs_wildfires,wfigs:CA:CREEK,acres,2020-09-05T00:00:00Z,379895.0,"California: CREEK, discovered 2020-09-05 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:Valley,acres,2020-09-05T00:00:00Z,16390.0,"California: Valley, discovered 2020-09-05 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:EL DORADO,acres,2020-09-05T00:00:00Z,22744.0,"California: EL DORADO, discovered 2020-09-05 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:BOBCAT,acres,2020-09-06T00:00:00Z,115997.0,"California: BOBCAT, discovered 2020-09-06 (acres)",CA 2020
+wfigs_wildfires,wfigs:CO:MIDDLE FORK,acres,2020-09-06T00:00:00Z,20517.0,"Colorado: MIDDLE FORK, discovered 2020-09-06 (acres)",CO 2020
+wfigs_wildfires,wfigs:WA:WHITNEY,acres,2020-09-07T00:00:00Z,127430.0,"Washington: WHITNEY, discovered 2020-09-07 (acres)",WA 2020
+wfigs_wildfires,wfigs:WA:Cold Springs ,acres,2020-09-07T00:00:00Z,189923.0,"Washington: Cold Springs , discovered 2020-09-07 (acres)",WA 2020
+wfigs_wildfires,wfigs:WA:PEARL HILL,acres,2020-09-07T00:00:00Z,223730.0,"Washington: PEARL HILL, discovered 2020-09-07 (acres)",WA 2020
+wfigs_wildfires,wfigs:ID:Woodhead,acres,2020-09-07T00:00:00Z,96614.0,"Idaho: Woodhead, discovered 2020-09-07 (acres)",ID 2020
+wfigs_wildfires,wfigs:WA:Kewa Field,acres,2020-09-07T00:00:00Z,11797.0,"Washington: Kewa Field, discovered 2020-09-07 (acres)",WA 2020
+wfigs_wildfires,wfigs:WA:BABB,acres,2020-09-07T00:00:00Z,15269.2,"Washington: BABB, discovered 2020-09-07 (acres)",WA 2020
+wfigs_wildfires,wfigs:WA:Inchelium  Hiway,acres,2020-09-07T00:00:00Z,19005.0,"Washington: Inchelium  Hiway, discovered 2020-09-07 (acres)",WA 2020
+wfigs_wildfires,wfigs:WA:BIG HOLLOW,acres,2020-09-08T00:00:00Z,24995.0,"Washington: BIG HOLLOW, discovered 2020-09-08 (acres)",WA 2020
+wfigs_wildfires,wfigs:OR:East Fork Butter Creek,acres,2020-09-08T00:00:00Z,12756.0,"Oregon: East Fork Butter Creek, discovered 2020-09-08 (acres)",OR 2020
+wfigs_wildfires,wfigs:OR:RIVERSIDE,acres,2020-09-08T00:00:00Z,138054.0,"Oregon: RIVERSIDE, discovered 2020-09-08 (acres)",OR 2020
+wfigs_wildfires,wfigs:CA:SLATER,acres,2020-09-08T00:00:00Z,157270.0,"California: SLATER, discovered 2020-09-08 (acres)",CA 2020
+wfigs_wildfires,wfigs:OR:S. Obenchain,acres,2020-09-08T00:00:00Z,14787.0,"Oregon: S. Obenchain, discovered 2020-09-08 (acres)",OR 2020
+wfigs_wildfires,wfigs:OR:Archie Creek,acres,2020-09-08T00:00:00Z,131542.0,"Oregon: Archie Creek, discovered 2020-09-08 (acres)",OR 2020
+wfigs_wildfires,wfigs:OR:Two Four Two,acres,2020-09-08T00:00:00Z,14473.0,"Oregon: Two Four Two, discovered 2020-09-08 (acres)",OR 2020
+wfigs_wildfires,wfigs:WA:KAHLOTUS,acres,2020-09-08T00:00:00Z,22000.0,"Washington: KAHLOTUS, discovered 2020-09-08 (acres)",WA 2020
+wfigs_wildfires,wfigs:OR:Holiday Farm,acres,2020-09-08T00:00:00Z,173393.0,"Oregon: Holiday Farm, discovered 2020-09-08 (acres)",OR 2020
+wfigs_wildfires,wfigs:OR:Brattain,acres,2020-09-08T00:00:00Z,50951.0,"Oregon: Brattain, discovered 2020-09-08 (acres)",OR 2020
+wfigs_wildfires,wfigs:CA:AUGUST COMPLEX WEST ZONE,acres,2020-09-10T00:00:00Z,140944.0,"California: AUGUST COMPLEX WEST ZONE, discovered 2020-09-10 (acres)",CA 2020
+wfigs_wildfires,wfigs:ID:Badger,acres,2020-09-12T00:00:00Z,90143.0,"Idaho: Badger, discovered 2020-09-12 (acres)",ID 2020
+wfigs_wildfires,wfigs:WY:MULLEN,acres,2020-09-17T00:00:00Z,176878.0,"Wyoming: MULLEN, discovered 2020-09-17 (acres)",WY 2020
+wfigs_wildfires,wfigs:MT:Gass Flats,acres,2020-09-23T00:00:00Z,10744.0,"Montana: Gass Flats, discovered 2020-09-23 (acres)",MT 2020
+wfigs_wildfires,wfigs:AZ:Sears,acres,2020-09-25T00:00:00Z,14476.0,"Arizona: Sears, discovered 2020-09-25 (acres)",AZ 2020
+wfigs_wildfires,wfigs:CA:GLASS,acres,2020-09-27T00:00:00Z,67484.0,"California: GLASS, discovered 2020-09-27 (acres)",CA 2020
+wfigs_wildfires,wfigs:CA:ZOGG,acres,2020-09-27T00:00:00Z,56338.0,"California: ZOGG, discovered 2020-09-27 (acres)",CA 2020
+wfigs_wildfires,wfigs:NV:Baccarat,acres,2020-10-05T00:00:00Z,10500.0,"Nevada: Baccarat, discovered 2020-10-05 (acres)",NV 2020
+wfigs_wildfires,wfigs:TX:Jackalope,acres,2020-10-11T00:00:00Z,11520.0,"Texas: Jackalope, discovered 2020-10-11 (acres)",TX 2020
+wfigs_wildfires,wfigs:CO:EAST TROUBLESOME,acres,2020-10-14T00:00:00Z,193812.0,"Colorado: EAST TROUBLESOME, discovered 2020-10-14 (acres)",CO 2020
+wfigs_wildfires,wfigs:CO:Calwood,acres,2020-10-17T00:00:00Z,10106.0,"Colorado: Calwood, discovered 2020-10-17 (acres)",CO 2020
+wfigs_wildfires,wfigs:NM:Luna,acres,2020-10-18T00:00:00Z,10142.0,"New Mexico: Luna, discovered 2020-10-18 (acres)",NM 2020
+wfigs_wildfires,wfigs:ND:Windy,acres,2021-01-14T00:00:00Z,16161.7,"North Dakota: Windy, discovered 2021-01-14 (acres)",ND 2021
+wfigs_wildfires,wfigs:TX:King,acres,2021-03-18T00:00:00Z,11728.0,"Texas: King, discovered 2021-03-18 (acres)",TX 2021
+wfigs_wildfires,wfigs:MT:Greenhouse,acres,2021-03-28T00:00:00Z,14006.0,"Montana: Greenhouse, discovered 2021-03-28 (acres)",MT 2021
+wfigs_wildfires,wfigs:MN:OXCART,acres,2021-03-29T00:00:00Z,12540.0,"Minnesota: OXCART, discovered 2021-03-29 (acres)",MN 2021
+wfigs_wildfires,wfigs:FL:FOUR SIXTEEN,acres,2021-04-30T00:00:00Z,13032.0,"Florida: FOUR SIXTEEN, discovered 2021-04-30 (acres)",FL 2021
+wfigs_wildfires,wfigs:ND:LITTLE SWALLOW,acres,2021-05-01T00:00:00Z,10500.0,"North Dakota: LITTLE SWALLOW, discovered 2021-05-01 (acres)",ND 2021
+wfigs_wildfires,wfigs:NM:Doagy,acres,2021-05-14T00:00:00Z,12785.0,"New Mexico: Doagy, discovered 2021-05-14 (acres)",NM 2021
+wfigs_wildfires,wfigs:NV:CHERRYWOOD,acres,2021-05-17T00:00:00Z,26431.0,"Nevada: CHERRYWOOD, discovered 2021-05-17 (acres)",NV 2021
+wfigs_wildfires,wfigs:NM:Johnson,acres,2021-05-20T00:00:00Z,94731.9,"New Mexico: Johnson, discovered 2021-05-20 (acres)",NM 2021
+wfigs_wildfires,wfigs:FL:BOBCAT,acres,2021-05-29T00:00:00Z,21501.0,"Florida: BOBCAT, discovered 2021-05-29 (acres)",FL 2021
+wfigs_wildfires,wfigs:AZ:MESCAL,acres,2021-06-01T00:00:00Z,72250.0,"Arizona: MESCAL, discovered 2021-06-01 (acres)",AZ 2021
+wfigs_wildfires,wfigs:AZ:Telegraph,acres,2021-06-04T00:00:00Z,180757.0,"Arizona: Telegraph, discovered 2021-06-04 (acres)",AZ 2021
+wfigs_wildfires,wfigs:AZ:Slate,acres,2021-06-07T00:00:00Z,11435.0,"Arizona: Slate, discovered 2021-06-07 (acres)",AZ 2021
+wfigs_wildfires,wfigs:UT:Bear,acres,2021-06-08T00:00:00Z,12174.0,"Utah: Bear, discovered 2021-06-08 (acres)",UT 2021
+wfigs_wildfires,wfigs:AZ:PINNACLE,acres,2021-06-10T00:00:00Z,34437.0,"Arizona: PINNACLE, discovered 2021-06-10 (acres)",AZ 2021
+wfigs_wildfires,wfigs:MT:Robertson Draw,acres,2021-06-13T00:00:00Z,29885.0,"Montana: Robertson Draw, discovered 2021-06-13 (acres)",MT 2021
+wfigs_wildfires,wfigs:AK:Dry Creek,acres,2021-06-15T00:00:00Z,51763.2,"Alaska: Dry Creek, discovered 2021-06-15 (acres)",AK 2021
+wfigs_wildfires,wfigs:AZ:Bear ,acres,2021-06-16T00:00:00Z,24061.0,"Arizona: Bear , discovered 2021-06-16 (acres)",AZ 2021
+wfigs_wildfires,wfigs:AZ:Horton,acres,2021-06-16T00:00:00Z,12263.0,"Arizona: Horton, discovered 2021-06-16 (acres)",AZ 2021
+wfigs_wildfires,wfigs:AZ:Backbone,acres,2021-06-17T00:00:00Z,40855.0,"Arizona: Backbone, discovered 2021-06-17 (acres)",AZ 2021
+wfigs_wildfires,wfigs:AK:Cultas Creek,acres,2021-06-17T00:00:00Z,40450.0,"Alaska: Cultas Creek, discovered 2021-06-17 (acres)",AK 2021
+wfigs_wildfires,wfigs:UT:Flatt,acres,2021-06-18T00:00:00Z,14366.0,"Utah: Flatt, discovered 2021-06-18 (acres)",UT 2021
+wfigs_wildfires,wfigs:CO:OIL SPRINGS,acres,2021-06-19T00:00:00Z,12613.0,"Colorado: OIL SPRINGS, discovered 2021-06-19 (acres)",CO 2021
+wfigs_wildfires,wfigs:AK:Noatak River,acres,2021-06-19T00:00:00Z,19001.7,"Alaska: Noatak River, discovered 2021-06-19 (acres)",AK 2021
+wfigs_wildfires,wfigs:AZ:Rafael,acres,2021-06-19T00:00:00Z,78065.0,"Arizona: Rafael, discovered 2021-06-19 (acres)",AZ 2021
+wfigs_wildfires,wfigs:AK:Munson Creek,acres,2021-06-19T00:00:00Z,50964.8,"Alaska: Munson Creek, discovered 2021-06-19 (acres)",AK 2021
+wfigs_wildfires,wfigs:AZ:WALNUT,acres,2021-06-20T00:00:00Z,10667.0,"Arizona: WALNUT, discovered 2021-06-20 (acres)",AZ 2021
+wfigs_wildfires,wfigs:CA:LAVA,acres,2021-06-25T00:00:00Z,26329.0,"California: LAVA, discovered 2021-06-25 (acres)",CA 2021
+wfigs_wildfires,wfigs:AK:Sischu ,acres,2021-06-26T00:00:00Z,15620.0,"Alaska: Sischu , discovered 2021-06-26 (acres)",AK 2021
+wfigs_wildfires,wfigs:CA:TENNANT,acres,2021-06-28T00:00:00Z,10580.0,"California: TENNANT, discovered 2021-06-28 (acres)",CA 2021
+wfigs_wildfires,wfigs:CA:SALT,acres,2021-06-30T00:00:00Z,12660.0,"California: SALT, discovered 2021-06-30 (acres)",CA 2021
+wfigs_wildfires,wfigs:AZ:Tiger,acres,2021-06-30T00:00:00Z,16278.0,"Arizona: Tiger, discovered 2021-06-30 (acres)",AZ 2021
+wfigs_wildfires,wfigs:CA:Sugar,acres,2021-07-02T00:00:00Z,105076.0,"California: Sugar, discovered 2021-07-02 (acres)",CA 2021
+wfigs_wildfires,wfigs:WA:BATTERMAN RD,acres,2021-07-04T00:00:00Z,14100.0,"Washington: BATTERMAN RD, discovered 2021-07-04 (acres)",WA 2021
+wfigs_wildfires,wfigs:CA:Tamarack,acres,2021-07-04T00:00:00Z,68637.0,"California: Tamarack, discovered 2021-07-04 (acres)",CA 2021
+wfigs_wildfires,wfigs:ID:Dixie,acres,2021-07-05T00:00:00Z,43802.0,"Idaho: Dixie, discovered 2021-07-05 (acres)",ID 2021
+wfigs_wildfires,wfigs:OR:Bootleg,acres,2021-07-06T00:00:00Z,413717.0,"Oregon: Bootleg, discovered 2021-07-06 (acres)",OR 2021
+wfigs_wildfires,wfigs:OR:Jack Fire,acres,2021-07-06T00:00:00Z,24165.0,"Oregon: Jack Fire, discovered 2021-07-06 (acres)",OR 2021
+wfigs_wildfires,wfigs:ID:Tumbledown,acres,2021-07-07T00:00:00Z,11121.0,"Idaho: Tumbledown, discovered 2021-07-07 (acres)",ID 2021
+wfigs_wildfires,wfigs:WA:Lick Creek ,acres,2021-07-07T00:00:00Z,25336.0,"Washington: Lick Creek , discovered 2021-07-07 (acres)",WA 2021
+wfigs_wildfires,wfigs:ID:Shovel  Creek,acres,2021-07-07T00:00:00Z,109442.0,"Idaho: Shovel  Creek, discovered 2021-07-07 (acres)",ID 2021
+wfigs_wildfires,wfigs:WA:Green Ridge,acres,2021-07-07T00:00:00Z,43733.0,"Washington: Green Ridge, discovered 2021-07-07 (acres)",WA 2021
+wfigs_wildfires,wfigs:MT:Thorne Creek,acres,2021-07-07T00:00:00Z,39649.0,"Montana: Thorne Creek, discovered 2021-07-07 (acres)",MT 2021
+wfigs_wildfires,wfigs:MT:MUSSELSHELL TRAIL RD,acres,2021-07-07T00:00:00Z,22481.0,"Montana: MUSSELSHELL TRAIL RD, discovered 2021-07-07 (acres)",MT 2021
+wfigs_wildfires,wfigs:WA:Dry Gulch,acres,2021-07-07T00:00:00Z,55102.0,"Washington: Dry Gulch, discovered 2021-07-07 (acres)",WA 2021
+wfigs_wildfires,wfigs:ID:Storm Creek,acres,2021-07-07T00:00:00Z,15125.0,"Idaho: Storm Creek, discovered 2021-07-07 (acres)",ID 2021
+wfigs_wildfires,wfigs:MT:Trail Creek,acres,2021-07-08T00:00:00Z,62013.0,"Montana: Trail Creek, discovered 2021-07-08 (acres)",MT 2021
+wfigs_wildfires,wfigs:WA:CEDAR CREEK,acres,2021-07-08T00:00:00Z,55842.0,"Washington: CEDAR CREEK, discovered 2021-07-08 (acres)",WA 2021
+wfigs_wildfires,wfigs:ID:Mud Lick,acres,2021-07-08T00:00:00Z,20856.0,"Idaho: Mud Lick, discovered 2021-07-08 (acres)",ID 2021
+wfigs_wildfires,wfigs:ID:Deceitful,acres,2021-07-08T00:00:00Z,12363.0,"Idaho: Deceitful, discovered 2021-07-08 (acres)",ID 2021
+wfigs_wildfires,wfigs:MT:Alder Creek,acres,2021-07-08T00:00:00Z,36968.0,"Montana: Alder Creek, discovered 2021-07-08 (acres)",MT 2021
+wfigs_wildfires,wfigs:WA:BURBANK,acres,2021-07-10T00:00:00Z,13000.0,"Washington: BURBANK, discovered 2021-07-10 (acres)",WA 2021
+wfigs_wildfires,wfigs:MT:Woods Creek,acres,2021-07-10T00:00:00Z,55449.0,"Montana: Woods Creek, discovered 2021-07-10 (acres)",MT 2021
+wfigs_wildfires,wfigs:OR:Log,acres,2021-07-12T00:00:00Z,16337.0,"Oregon: Log, discovered 2021-07-12 (acres)",OR 2021
+wfigs_wildfires,wfigs:MT:South Yaak,acres,2021-07-13T00:00:00Z,12381.0,"Montana: South Yaak, discovered 2021-07-13 (acres)",MT 2021
+wfigs_wildfires,wfigs:WA:Summit Trail,acres,2021-07-13T00:00:00Z,49554.0,"Washington: Summit Trail, discovered 2021-07-13 (acres)",WA 2021
+wfigs_wildfires,wfigs:WA:Chuweah Creek Fire,acres,2021-07-13T00:00:00Z,36752.0,"Washington: Chuweah Creek Fire, discovered 2021-07-13 (acres)",WA 2021
+wfigs_wildfires,wfigs:WA:RED APPLE,acres,2021-07-14T00:00:00Z,12288.0,"Washington: RED APPLE, discovered 2021-07-14 (acres)",WA 2021
+wfigs_wildfires,wfigs:CA:DIXIE,acres,2021-07-14T00:00:00Z,963309.0,"California: DIXIE, discovered 2021-07-14 (acres)",CA 2021
+wfigs_wildfires,wfigs:OR:Elbow Creek,acres,2021-07-15T00:00:00Z,22960.0,"Oregon: Elbow Creek, discovered 2021-07-15 (acres)",OR 2021
+wfigs_wildfires,wfigs:MT:Christensen,acres,2021-07-16T00:00:00Z,13175.0,"Montana: Christensen, discovered 2021-07-16 (acres)",MT 2021
+wfigs_wildfires,wfigs:WA:CUB CREEK 2,acres,2021-07-16T00:00:00Z,70168.0,"Washington: CUB CREEK 2, discovered 2021-07-16 (acres)",WA 2021
+wfigs_wildfires,wfigs:MT:American Fork,acres,2021-07-17T00:00:00Z,21892.0,"Montana: American Fork, discovered 2021-07-17 (acres)",MT 2021
+wfigs_wildfires,wfigs:ID:Lynx,acres,2021-07-17T00:00:00Z,12320.0,"Idaho: Lynx, discovered 2021-07-17 (acres)",ID 2021
+wfigs_wildfires,wfigs:AK:Black Hills,acres,2021-07-21T00:00:00Z,30305.1,"Alaska: Black Hills, discovered 2021-07-21 (acres)",AK 2021
+wfigs_wildfires,wfigs:MT:Devils Creek,acres,2021-07-22T00:00:00Z,18707.4,"Montana: Devils Creek, discovered 2021-07-22 (acres)",MT 2021
+wfigs_wildfires,wfigs:MT:Harris Mtn,acres,2021-07-23T00:00:00Z,31603.0,"Montana: Harris Mtn, discovered 2021-07-23 (acres)",MT 2021
+wfigs_wildfires,wfigs:MT:P F,acres,2021-07-27T00:00:00Z,66134.0,"Montana: P F, discovered 2021-07-27 (acres)",MT 2021
+wfigs_wildfires,wfigs:OR:Chaos,acres,2021-07-27T00:00:00Z,28840.0,"Oregon: Chaos, discovered 2021-07-27 (acres)",OR 2021
+wfigs_wildfires,wfigs:OR:Gales,acres,2021-07-27T00:00:00Z,29356.2,"Oregon: Gales, discovered 2021-07-27 (acres)",OR 2021
+wfigs_wildfires,wfigs:HI:Mana Road Fire,acres,2021-07-30T00:00:00Z,40000.0,"Hawaii: Mana Road Fire, discovered 2021-07-30 (acres)",HI 2021
+wfigs_wildfires,wfigs:CA:MCFARLAND,acres,2021-07-30T00:00:00Z,122653.0,"California: MCFARLAND, discovered 2021-07-30 (acres)",CA 2021
+wfigs_wildfires,wfigs:CA:SUMMER,acres,2021-07-31T00:00:00Z,37630.0,"California: SUMMER, discovered 2021-07-31 (acres)",CA 2021
+wfigs_wildfires,wfigs:CA:MONUMENT,acres,2021-07-31T00:00:00Z,223124.0,"California: MONUMENT, discovered 2021-07-31 (acres)",CA 2021
+wfigs_wildfires,wfigs:CA:HAYPRESS,acres,2021-07-31T00:00:00Z,155752.0,"California: HAYPRESS, discovered 2021-07-31 (acres)",CA 2021
+wfigs_wildfires,wfigs:CA:ANTELOPE,acres,2021-08-01T00:00:00Z,145632.0,"California: ANTELOPE, discovered 2021-08-01 (acres)",CA 2021
+wfigs_wildfires,wfigs:OR:JANUS,acres,2021-08-01T00:00:00Z,24797.8,"Oregon: JANUS, discovered 2021-08-01 (acres)",OR 2021
+wfigs_wildfires,wfigs:MT:Haystack,acres,2021-08-01T00:00:00Z,24326.0,"Montana: Haystack, discovered 2021-08-01 (acres)",MT 2021
+wfigs_wildfires,wfigs:MT:Taylor,acres,2021-08-01T00:00:00Z,27178.0,"Montana: Taylor, discovered 2021-08-01 (acres)",MT 2021
+wfigs_wildfires,wfigs:CA:McCash,acres,2021-08-01T00:00:00Z,94962.0,"California: McCash, discovered 2021-08-01 (acres)",CA 2021
+wfigs_wildfires,wfigs:OR:Smith ,acres,2021-08-02T00:00:00Z,49239.0,"Oregon: Smith , discovered 2021-08-02 (acres)",OR 2021
+wfigs_wildfires,wfigs:OR:Big Hamlin,acres,2021-08-02T00:00:00Z,19377.0,"Oregon: Big Hamlin, discovered 2021-08-02 (acres)",OR 2021
+wfigs_wildfires,wfigs:OR:Black Butte,acres,2021-08-03T00:00:00Z,22445.0,"Oregon: Black Butte, discovered 2021-08-03 (acres)",OR 2021
+wfigs_wildfires,wfigs:WA:WALKER CREEK,acres,2021-08-03T00:00:00Z,23733.0,"Washington: WALKER CREEK, discovered 2021-08-03 (acres)",WA 2021
+wfigs_wildfires,wfigs:WA:Whitmore,acres,2021-08-04T00:00:00Z,58234.0,"Washington: Whitmore, discovered 2021-08-04 (acres)",WA 2021
+wfigs_wildfires,wfigs:WA:MUCKAMUCK,acres,2021-08-04T00:00:00Z,13297.4,"Washington: MUCKAMUCK, discovered 2021-08-04 (acres)",WA 2021
+wfigs_wildfires,wfigs:WA:SCHNEIDER SPRINGS,acres,2021-08-04T00:00:00Z,107322.0,"Washington: SCHNEIDER SPRINGS, discovered 2021-08-04 (acres)",WA 2021
+wfigs_wildfires,wfigs:WA:SPUR,acres,2021-08-05T00:00:00Z,12694.0,"Washington: SPUR, discovered 2021-08-05 (acres)",WA 2021
+wfigs_wildfires,wfigs:MT:Richard Spring,acres,2021-08-08T00:00:00Z,171130.0,"Montana: Richard Spring, discovered 2021-08-08 (acres)",MT 2021
+wfigs_wildfires,wfigs:ID:Boundary,acres,2021-08-10T00:00:00Z,88757.0,"Idaho: Boundary, discovered 2021-08-10 (acres)",ID 2021
+wfigs_wildfires,wfigs:ID:Bedrock,acres,2021-08-11T00:00:00Z,11167.0,"Idaho: Bedrock, discovered 2021-08-11 (acres)",ID 2021
+wfigs_wildfires,wfigs:MN:Greenwood,acres,2021-08-15T00:00:00Z,26797.0,"Minnesota: Greenwood, discovered 2021-08-15 (acres)",MN 2021
+wfigs_wildfires,wfigs:WA:FORD CORKSCREW,acres,2021-08-15T00:00:00Z,15712.0,"Washington: FORD CORKSCREW, discovered 2021-08-15 (acres)",WA 2021
+wfigs_wildfires,wfigs:WA:TWENTYFIVE MILE ,acres,2021-08-15T00:00:00Z,22290.0,"Washington: TWENTYFIVE MILE , discovered 2021-08-15 (acres)",WA 2021
+wfigs_wildfires,wfigs:CA:CALDOR,acres,2021-08-15T00:00:00Z,221835.0,"California: CALDOR, discovered 2021-08-15 (acres)",CA 2021
+wfigs_wildfires,wfigs:MT:Pine Grove,acres,2021-08-16T00:00:00Z,16004.0,"Montana: Pine Grove, discovered 2021-08-16 (acres)",MT 2021
+wfigs_wildfires,wfigs:CA:FRENCH,acres,2021-08-18T00:00:00Z,26535.0,"California: FRENCH, discovered 2021-08-18 (acres)",CA 2021
+wfigs_wildfires,wfigs:NV:SOUTHERN BENCH,acres,2021-08-25T00:00:00Z,21000.0,"Nevada: SOUTHERN BENCH, discovered 2021-08-25 (acres)",NV 2021
+wfigs_wildfires,wfigs:OR:Cougar Peak,acres,2021-09-07T00:00:00Z,91810.0,"Oregon: Cougar Peak, discovered 2021-09-07 (acres)",OR 2021
+wfigs_wildfires,wfigs:CA:WINDY,acres,2021-09-10T00:00:00Z,97528.0,"California: WINDY, discovered 2021-09-10 (acres)",CA 2021
+wfigs_wildfires,wfigs:CA:Colony,acres,2021-09-10T00:00:00Z,80102.8,"California: Colony, discovered 2021-09-10 (acres)",CA 2021
+wfigs_wildfires,wfigs:MT:South Moccasin ,acres,2021-10-04T00:00:00Z,12743.0,"Montana: South Moccasin , discovered 2021-10-04 (acres)",MT 2021
+wfigs_wildfires,wfigs:CA:ALISAL ,acres,2021-10-11T00:00:00Z,16970.0,"California: ALISAL , discovered 2021-10-11 (acres)",CA 2021
+wfigs_wildfires,wfigs:FL:BERTHA SWAMP RD,acres,2022-03-04T00:00:00Z,33131.0,"Florida: BERTHA SWAMP RD, discovered 2022-03-04 (acres)",FL 2022
+wfigs_wildfires,wfigs:OK:62 Fire,acres,2022-03-13T00:00:00Z,10636.5,"Oklahoma: 62 Fire, discovered 2022-03-13 (acres)",OK 2022
+wfigs_wildfires,wfigs:TX:Kidd,acres,2022-03-17T00:00:00Z,42333.0,"Texas: Kidd, discovered 2022-03-17 (acres)",TX 2022
+wfigs_wildfires,wfigs:TX:Big L,acres,2022-03-20T00:00:00Z,10177.0,"Texas: Big L, discovered 2022-03-20 (acres)",TX 2022
+wfigs_wildfires,wfigs:TX:Hayfield South,acres,2022-03-24T00:00:00Z,11182.0,"Texas: Hayfield South, discovered 2022-03-24 (acres)",TX 2022
+wfigs_wildfires,wfigs:TX:Bell 2101,acres,2022-03-27T00:00:00Z,33175.0,"Texas: Bell 2101, discovered 2022-03-27 (acres)",TX 2022
+wfigs_wildfires,wfigs:TX:Canadian River Bottom,acres,2022-03-29T00:00:00Z,39568.0,"Texas: Canadian River Bottom, discovered 2022-03-29 (acres)",TX 2022
+wfigs_wildfires,wfigs:OK:Washita River Fire,acres,2022-03-29T00:00:00Z,37662.0,"Oklahoma: Washita River Fire, discovered 2022-03-29 (acres)",OK 2022
+wfigs_wildfires,wfigs:KS:North Branch,acres,2022-03-29T00:00:00Z,10647.0,"Kansas: North Branch, discovered 2022-03-29 (acres)",KS 2022
+wfigs_wildfires,wfigs:TX:Borrega,acres,2022-03-30T00:00:00Z,51566.0,"Texas: Borrega, discovered 2022-03-30 (acres)",TX 2022
+wfigs_wildfires,wfigs:FL:L 30,acres,2022-03-30T00:00:00Z,20500.0,"Florida: L 30, discovered 2022-03-30 (acres)",FL 2022
+wfigs_wildfires,wfigs:OK:Beaver River Fire,acres,2022-04-05T00:00:00Z,24537.0,"Oklahoma: Beaver River Fire, discovered 2022-04-05 (acres)",OK 2022
+wfigs_wildfires,wfigs:NM:Hermits Peak,acres,2022-04-06T00:00:00Z,341735.0,"New Mexico: Hermits Peak, discovered 2022-04-06 (acres)",NM 2022
+wfigs_wildfires,wfigs:KS:23 and DD,acres,2022-04-07T00:00:00Z,11584.0,"Kansas: 23 and DD, discovered 2022-04-07 (acres)",KS 2022
+wfigs_wildfires,wfigs:NE:Road 739,acres,2022-04-07T00:00:00Z,30000.0,"Nebraska: Road 739, discovered 2022-04-07 (acres)",NE 2022
+wfigs_wildfires,wfigs:AK:Kwethluk,acres,2022-04-16T00:00:00Z,10302.5,"Alaska: Kwethluk, discovered 2022-04-16 (acres)",AK 2022
+wfigs_wildfires,wfigs:AZ:Tunnel,acres,2022-04-17T00:00:00Z,19105.0,"Arizona: Tunnel, discovered 2022-04-17 (acres)",AZ 2022
+wfigs_wildfires,wfigs:NM:Cooks Peak,acres,2022-04-17T00:00:00Z,59359.0,"New Mexico: Cooks Peak, discovered 2022-04-17 (acres)",NM 2022
+wfigs_wildfires,wfigs:NM:Cerro Pelado,acres,2022-04-22T00:00:00Z,45605.0,"New Mexico: Cerro Pelado, discovered 2022-04-22 (acres)",NM 2022
+wfigs_wildfires,wfigs:NM:Mitchell,acres,2022-04-22T00:00:00Z,25000.0,"New Mexico: Mitchell, discovered 2022-04-22 (acres)",NM 2022
+wfigs_wildfires,wfigs:NE:Road 702,acres,2022-04-22T00:00:00Z,44024.0,"Nebraska: Road 702, discovered 2022-04-22 (acres)",NE 2022
+wfigs_wildfires,wfigs:NE:Nebraska Spring 22,acres,2022-04-23T00:00:00Z,10000.0,"Nebraska: Nebraska Spring 22, discovered 2022-04-23 (acres)",NE 2022
+wfigs_wildfires,wfigs:TX:Little Highline,acres,2022-04-23T00:00:00Z,25609.0,"Texas: Little Highline, discovered 2022-04-23 (acres)",TX 2022
+wfigs_wildfires,wfigs:NM:BEAR TRAP,acres,2022-05-01T00:00:00Z,38225.0,"New Mexico: BEAR TRAP, discovered 2022-05-01 (acres)",NM 2022
+wfigs_wildfires,wfigs:TX:Smoke Stack Lightning,acres,2022-05-02T00:00:00Z,14898.0,"Texas: Smoke Stack Lightning, discovered 2022-05-02 (acres)",TX 2022
+wfigs_wildfires,wfigs:FL:L39,acres,2022-05-04T00:00:00Z,12050.0,"Florida: L39, discovered 2022-05-04 (acres)",FL 2022
+wfigs_wildfires,wfigs:AZ:San Rafael,acres,2022-05-08T00:00:00Z,11620.0,"Arizona: San Rafael, discovered 2022-05-08 (acres)",AZ 2022
+wfigs_wildfires,wfigs:NM:BLACK,acres,2022-05-14T00:00:00Z,325136.0,"New Mexico: BLACK, discovered 2022-05-14 (acres)",NM 2022
+wfigs_wildfires,wfigs:TX:Mesquite Heat,acres,2022-05-17T00:00:00Z,10960.0,"Texas: Mesquite Heat, discovered 2022-05-17 (acres)",TX 2022
+wfigs_wildfires,wfigs:TX:Coconut,acres,2022-05-17T00:00:00Z,28448.0,"Texas: Coconut, discovered 2022-05-17 (acres)",TX 2022
+wfigs_wildfires,wfigs:AK:Contact Creek,acres,2022-05-30T00:00:00Z,10654.2,"Alaska: Contact Creek, discovered 2022-05-30 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:East Fork,acres,2022-05-31T00:00:00Z,166760.0,"Alaska: East Fork, discovered 2022-05-31 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Hog Butte,acres,2022-06-05T00:00:00Z,206057.0,"Alaska: Hog Butte, discovered 2022-06-05 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Tatlawiksuk,acres,2022-06-05T00:00:00Z,233078.0,"Alaska: Tatlawiksuk, discovered 2022-06-05 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Fourth of July Creek,acres,2022-06-06T00:00:00Z,51145.5,"Alaska: Fourth of July Creek, discovered 2022-06-06 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Kokwok,acres,2022-06-06T00:00:00Z,31836.3,"Alaska: Kokwok, discovered 2022-06-06 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Stony River,acres,2022-06-06T00:00:00Z,40450.5,"Alaska: Stony River, discovered 2022-06-06 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Aghaluk Mountain,acres,2022-06-06T00:00:00Z,115030.0,"Alaska: Aghaluk Mountain, discovered 2022-06-06 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Gagaryah River,acres,2022-06-06T00:00:00Z,39959.0,"Alaska: Gagaryah River, discovered 2022-06-06 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Pauls Creek,acres,2022-06-07T00:00:00Z,17948.0,"Alaska: Pauls Creek, discovered 2022-06-07 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Submarine Creek,acres,2022-06-07T00:00:00Z,35939.0,"Alaska: Submarine Creek, discovered 2022-06-07 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Swift River,acres,2022-06-08T00:00:00Z,85073.0,"Alaska: Swift River, discovered 2022-06-08 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Sawpit Creek,acres,2022-06-08T00:00:00Z,26243.2,"Alaska: Sawpit Creek, discovered 2022-06-08 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Snohomish,acres,2022-06-08T00:00:00Z,38428.4,"Alaska: Snohomish, discovered 2022-06-08 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Titnuk Creek,acres,2022-06-09T00:00:00Z,53291.0,"Alaska: Titnuk Creek, discovered 2022-06-09 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Pike Creek,acres,2022-06-09T00:00:00Z,87792.5,"Alaska: Pike Creek, discovered 2022-06-09 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Kiknik,acres,2022-06-09T00:00:00Z,45734.0,"Alaska: Kiknik, discovered 2022-06-09 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Door Mountain,acres,2022-06-09T00:00:00Z,112646.0,"Alaska: Door Mountain, discovered 2022-06-09 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Koktuli River,acres,2022-06-09T00:00:00Z,204223.0,"Alaska: Koktuli River, discovered 2022-06-09 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Iowithla River,acres,2022-06-09T00:00:00Z,42880.0,"Alaska: Iowithla River, discovered 2022-06-09 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Apoon Pass,acres,2022-06-10T00:00:00Z,89909.9,"Alaska: Apoon Pass, discovered 2022-06-10 (acres)",AK 2022
+wfigs_wildfires,wfigs:AZ:CONTRERAS,acres,2022-06-11T00:00:00Z,29482.0,"Arizona: CONTRERAS, discovered 2022-06-11 (acres)",AZ 2022
+wfigs_wildfires,wfigs:AZ:Pipeline,acres,2022-06-12T00:00:00Z,26532.0,"Arizona: Pipeline, discovered 2022-06-12 (acres)",AZ 2022
+wfigs_wildfires,wfigs:AK:Door Creek,acres,2022-06-13T00:00:00Z,55807.9,"Alaska: Door Creek, discovered 2022-06-13 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Yukon Creek,acres,2022-06-17T00:00:00Z,13280.4,"Alaska: Yukon Creek, discovered 2022-06-17 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Schilling Creek,acres,2022-06-17T00:00:00Z,53971.4,"Alaska: Schilling Creek, discovered 2022-06-17 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Paddle,acres,2022-06-19T00:00:00Z,31144.2,"Alaska: Paddle, discovered 2022-06-19 (acres)",AK 2022
+wfigs_wildfires,wfigs:NJ:Mullica River Fire,acres,2022-06-19T00:00:00Z,13500.0,"New Jersey: Mullica River Fire, discovered 2022-06-19 (acres)",NJ 2022
+wfigs_wildfires,wfigs:AK:Pack,acres,2022-06-20T00:00:00Z,29866.3,"Alaska: Pack, discovered 2022-06-20 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Chitanana ,acres,2022-06-20T00:00:00Z,87145.4,"Alaska: Chitanana , discovered 2022-06-20 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Bitzshitini,acres,2022-06-20T00:00:00Z,79044.6,"Alaska: Bitzshitini, discovered 2022-06-20 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Tanana River,acres,2022-06-20T00:00:00Z,25255.1,"Alaska: Tanana River, discovered 2022-06-20 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Curky,acres,2022-06-20T00:00:00Z,30361.0,"Alaska: Curky, discovered 2022-06-20 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Donut,acres,2022-06-21T00:00:00Z,70911.8,"Alaska: Donut, discovered 2022-06-21 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Douglas ,acres,2022-06-21T00:00:00Z,23132.2,"Alaska: Douglas , discovered 2022-06-21 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:North Fork,acres,2022-06-21T00:00:00Z,60087.7,"Alaska: North Fork, discovered 2022-06-21 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Dragon,acres,2022-06-21T00:00:00Z,14562.0,"Alaska: Dragon, discovered 2022-06-21 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Galatea Creek,acres,2022-06-21T00:00:00Z,10536.8,"Alaska: Galatea Creek, discovered 2022-06-21 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Radio Creek,acres,2022-06-21T00:00:00Z,46037.5,"Alaska: Radio Creek, discovered 2022-06-21 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Lansing Creek,acres,2022-06-21T00:00:00Z,55949.1,"Alaska: Lansing Creek, discovered 2022-06-21 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Camp Creek,acres,2022-06-22T00:00:00Z,79928.6,"Alaska: Camp Creek, discovered 2022-06-22 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Clear,acres,2022-06-22T00:00:00Z,73284.0,"Alaska: Clear, discovered 2022-06-22 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Minto Lakes,acres,2022-06-22T00:00:00Z,37752.3,"Alaska: Minto Lakes, discovered 2022-06-22 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Troublesome,acres,2022-06-23T00:00:00Z,13587.9,"Alaska: Troublesome, discovered 2022-06-23 (acres)",AK 2022
+wfigs_wildfires,wfigs:TX:Dempsey,acres,2022-06-23T00:00:00Z,11597.7,"Texas: Dempsey, discovered 2022-06-23 (acres)",TX 2022
+wfigs_wildfires,wfigs:AK:Huron,acres,2022-06-24T00:00:00Z,19010.1,"Alaska: Huron, discovered 2022-06-24 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Porcupine Creek,acres,2022-06-25T00:00:00Z,12391.0,"Alaska: Porcupine Creek, discovered 2022-06-25 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Hilltop,acres,2022-06-25T00:00:00Z,32753.1,"Alaska: Hilltop, discovered 2022-06-25 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Mud River,acres,2022-06-26T00:00:00Z,43603.6,"Alaska: Mud River, discovered 2022-06-26 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Leaf,acres,2022-06-27T00:00:00Z,11195.5,"Alaska: Leaf, discovered 2022-06-27 (acres)",AK 2022
+wfigs_wildfires,wfigs:OR:WILLOW CREEK,acres,2022-06-28T00:00:00Z,40274.0,"Oregon: WILLOW CREEK, discovered 2022-06-28 (acres)",OR 2022
+wfigs_wildfires,wfigs:AK:Goose,acres,2022-06-29T00:00:00Z,11035.4,"Alaska: Goose, discovered 2022-06-29 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Gold Hub,acres,2022-07-04T00:00:00Z,16247.7,"Alaska: Gold Hub, discovered 2022-07-04 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Hot Springs Creek,acres,2022-07-04T00:00:00Z,17872.9,"Alaska: Hot Springs Creek, discovered 2022-07-04 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Fanny Mountain,acres,2022-07-05T00:00:00Z,20298.9,"Alaska: Fanny Mountain, discovered 2022-07-05 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Little Mud,acres,2022-07-06T00:00:00Z,12730.1,"Alaska: Little Mud, discovered 2022-07-06 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Howling Dog,acres,2022-07-06T00:00:00Z,14039.8,"Alaska: Howling Dog, discovered 2022-07-06 (acres)",AK 2022
+wfigs_wildfires,wfigs:AK:Kyikhgyit,acres,2022-07-09T00:00:00Z,11403.4,"Alaska: Kyikhgyit, discovered 2022-07-09 (acres)",AK 2022
+wfigs_wildfires,wfigs:NV:Wildcat,acres,2022-07-13T00:00:00Z,21429.0,"Nevada: Wildcat, discovered 2022-07-13 (acres)",NV 2022
+wfigs_wildfires,wfigs:OK:720 Fire,acres,2022-07-14T00:00:00Z,10000.0,"Oklahoma: 720 Fire, discovered 2022-07-14 (acres)",OK 2022
+wfigs_wildfires,wfigs:ID:Moose ,acres,2022-07-17T00:00:00Z,130144.0,"Idaho: Moose , discovered 2022-07-17 (acres)",ID 2022
+wfigs_wildfires,wfigs:ID:Bray,acres,2022-07-18T00:00:00Z,20134.0,"Idaho: Bray, discovered 2022-07-18 (acres)",ID 2022
+wfigs_wildfires,wfigs:SD:Casino,acres,2022-07-19T00:00:00Z,12636.0,"South Dakota: Casino, discovered 2022-07-19 (acres)",SD 2022
+wfigs_wildfires,wfigs:HI:LEILANI,acres,2022-07-21T00:00:00Z,18600.0,"Hawaii: LEILANI, discovered 2022-07-21 (acres)",HI 2022
+wfigs_wildfires,wfigs:CA:OAK,acres,2022-07-22T00:00:00Z,19244.0,"California: OAK, discovered 2022-07-22 (acres)",CA 2022
+wfigs_wildfires,wfigs:OK:217,acres,2022-07-25T00:00:00Z,19072.0,"Oklahoma: 217, discovered 2022-07-25 (acres)",OK 2022
+wfigs_wildfires,wfigs:CA:MCKINNEY,acres,2022-07-29T00:00:00Z,52498.0,"California: MCKINNEY, discovered 2022-07-29 (acres)",CA 2022
+wfigs_wildfires,wfigs:NE:Carter Canyon,acres,2022-07-30T00:00:00Z,15592.0,"Nebraska: Carter Canyon, discovered 2022-07-30 (acres)",NE 2022
+wfigs_wildfires,wfigs:MT:Elmo ,acres,2022-07-30T00:00:00Z,21349.0,"Montana: Elmo , discovered 2022-07-30 (acres)",MT 2022
+wfigs_wildfires,wfigs:OR:Cedar Creek,acres,2022-08-01T00:00:00Z,127311.0,"Oregon: Cedar Creek, discovered 2022-08-01 (acres)",OR 2022
+wfigs_wildfires,wfigs:WA:VANTAGE HIGHWAY,acres,2022-08-01T00:00:00Z,30659.0,"Washington: VANTAGE HIGHWAY, discovered 2022-08-01 (acres)",WA 2022
+wfigs_wildfires,wfigs:OR:MILLER ROAD,acres,2022-08-02T00:00:00Z,10847.0,"Oregon: MILLER ROAD, discovered 2022-08-02 (acres)",OR 2022
+wfigs_wildfires,wfigs:OR:528 MILLER RD-CCC 659,acres,2022-08-02T00:00:00Z,11160.0,"Oregon: 528 MILLER RD-CCC 659, discovered 2022-08-02 (acres)",OR 2022
+wfigs_wildfires,wfigs:MT:Busman Road,acres,2022-08-04T00:00:00Z,12886.0,"Montana: Busman Road, discovered 2022-08-04 (acres)",MT 2022
+wfigs_wildfires,wfigs:CA:Campbell,acres,2022-08-05T00:00:00Z,26627.0,"California: Campbell, discovered 2022-08-05 (acres)",CA 2022
+wfigs_wildfires,wfigs:ID:Four Corners,acres,2022-08-13T00:00:00Z,13730.0,"Idaho: Four Corners, discovered 2022-08-13 (acres)",ID 2022
+wfigs_wildfires,wfigs:ID:Ross Fork,acres,2022-08-14T00:00:00Z,37902.6,"Idaho: Ross Fork, discovered 2022-08-14 (acres)",ID 2022
+wfigs_wildfires,wfigs:OR:Rum Creek,acres,2022-08-17T00:00:00Z,21347.0,"Oregon: Rum Creek, discovered 2022-08-17 (acres)",OR 2022
+wfigs_wildfires,wfigs:ID:Patrol Point,acres,2022-08-20T00:00:00Z,16561.0,"Idaho: Patrol Point, discovered 2022-08-20 (acres)",ID 2022
+wfigs_wildfires,wfigs:WA:PARKS,acres,2022-08-21T00:00:00Z,20759.0,"Washington: PARKS, discovered 2022-08-21 (acres)",WA 2022
+wfigs_wildfires,wfigs:OR:Sturgill,acres,2022-08-22T00:00:00Z,23507.0,"Oregon: Sturgill, discovered 2022-08-22 (acres)",OR 2022
+wfigs_wildfires,wfigs:ID:Russell Mountain,acres,2022-08-24T00:00:00Z,14213.0,"Idaho: Russell Mountain, discovered 2022-08-24 (acres)",ID 2022
+wfigs_wildfires,wfigs:OR:Nebo,acres,2022-08-25T00:00:00Z,12609.0,"Oregon: Nebo, discovered 2022-08-25 (acres)",OR 2022
+wfigs_wildfires,wfigs:MT:Trail Ridge,acres,2022-08-26T00:00:00Z,18138.0,"Montana: Trail Ridge, discovered 2022-08-26 (acres)",MT 2022
+wfigs_wildfires,wfigs:NV:Cherry Gulch,acres,2022-08-26T00:00:00Z,15780.2,"Nevada: Cherry Gulch, discovered 2022-08-26 (acres)",NV 2022
+wfigs_wildfires,wfigs:ID:Williams Creek,acres,2022-08-29T00:00:00Z,16084.0,"Idaho: Williams Creek, discovered 2022-08-29 (acres)",ID 2022
+wfigs_wildfires,wfigs:OR:Double Creek,acres,2022-08-30T00:00:00Z,175937.0,"Oregon: Double Creek, discovered 2022-08-30 (acres)",OR 2022
+wfigs_wildfires,wfigs:CA:MOUNTAIN,acres,2022-09-02T00:00:00Z,13440.0,"California: MOUNTAIN, discovered 2022-09-02 (acres)",CA 2022
+wfigs_wildfires,wfigs:CA:FAIRVIEW,acres,2022-09-05T00:00:00Z,28307.0,"California: FAIRVIEW, discovered 2022-09-05 (acres)",CA 2022
+wfigs_wildfires,wfigs:CA:MOSQUITO,acres,2022-09-07T00:00:00Z,76788.0,"California: MOSQUITO, discovered 2022-09-07 (acres)",CA 2022
+wfigs_wildfires,wfigs:ID:Eden 2,acres,2022-09-08T00:00:00Z,14087.1,"Idaho: Eden 2, discovered 2022-09-08 (acres)",ID 2022
+wfigs_wildfires,wfigs:WA:BOLT CREEK,acres,2022-09-10T00:00:00Z,14820.0,"Washington: BOLT CREEK, discovered 2022-09-10 (acres)",WA 2022
+wfigs_wildfires,wfigs:NE:Bovee,acres,2022-10-02T00:00:00Z,18930.0,"Nebraska: Bovee, discovered 2022-10-02 (acres)",NE 2022
+wfigs_wildfires,wfigs:FL:MILE 31,acres,2023-03-11T00:00:00Z,135000.0,"Florida: MILE 31, discovered 2023-03-11 (acres)",FL 2023
+wfigs_wildfires,wfigs:OK:HWY 123,acres,2023-03-31T00:00:00Z,18485.0,"Oklahoma: HWY 123, discovered 2023-03-31 (acres)",OK 2023
+wfigs_wildfires,wfigs:OK:ZINK,acres,2023-03-31T00:00:00Z,12498.0,"Oklahoma: ZINK, discovered 2023-03-31 (acres)",OK 2023
+wfigs_wildfires,wfigs:NC:GREAT LAKES,acres,2023-04-19T00:00:00Z,32156.0,"North Carolina: GREAT LAKES, discovered 2023-04-19 (acres)",NC 2023
+wfigs_wildfires,wfigs:FL:Sandy,acres,2023-05-01T00:00:00Z,19814.0,"Florida: Sandy, discovered 2023-05-01 (acres)",FL 2023
+wfigs_wildfires,wfigs:NM:Pass,acres,2023-05-19T00:00:00Z,59833.0,"New Mexico: Pass, discovered 2023-05-19 (acres)",NM 2023
+wfigs_wildfires,wfigs:AZ:Wilbur,acres,2023-05-22T00:00:00Z,10279.0,"Arizona: Wilbur, discovered 2023-05-22 (acres)",AZ 2023
+wfigs_wildfires,wfigs:AZ:Ridge,acres,2023-06-05T00:00:00Z,10210.0,"Arizona: Ridge, discovered 2023-06-05 (acres)",AZ 2023
+wfigs_wildfires,wfigs:OR:Hat Rock,acres,2023-06-13T00:00:00Z,16816.0,"Oregon: Hat Rock, discovered 2023-06-13 (acres)",OR 2023
+wfigs_wildfires,wfigs:NC:Pulp Road,acres,2023-06-15T00:00:00Z,15642.0,"North Carolina: Pulp Road, discovered 2023-06-15 (acres)",NC 2023
+wfigs_wildfires,wfigs:AZ:Pilot,acres,2023-07-01T00:00:00Z,34810.0,"Arizona: Pilot, discovered 2023-07-01 (acres)",AZ 2023
+wfigs_wildfires,wfigs:AZ:BEEHIVE,acres,2023-07-01T00:00:00Z,10745.0,"Arizona: BEEHIVE, discovered 2023-07-01 (acres)",AZ 2023
+wfigs_wildfires,wfigs:NM:Divide,acres,2023-07-13T00:00:00Z,26531.0,"New Mexico: Divide, discovered 2023-07-13 (acres)",NM 2023
+wfigs_wildfires,wfigs:OR:Flat,acres,2023-07-16T00:00:00Z,34242.0,"Oregon: Flat, discovered 2023-07-16 (acres)",OR 2023
+wfigs_wildfires,wfigs:ID:Hayden,acres,2023-07-19T00:00:00Z,24706.0,"Idaho: Hayden, discovered 2023-07-19 (acres)",ID 2023
+wfigs_wildfires,wfigs:WA:NEWELL ROAD,acres,2023-07-21T00:00:00Z,60551.0,"Washington: NEWELL ROAD, discovered 2023-07-21 (acres)",WA 2023
+wfigs_wildfires,wfigs:OR:Bedrock,acres,2023-07-23T00:00:00Z,31590.0,"Oregon: Bedrock, discovered 2023-07-23 (acres)",OR 2023
+wfigs_wildfires,wfigs:NM:Pasture,acres,2023-07-23T00:00:00Z,10991.0,"New Mexico: Pasture, discovered 2023-07-23 (acres)",NM 2023
+wfigs_wildfires,wfigs:AK:Pogo Mine Road,acres,2023-07-24T00:00:00Z,48792.1,"Alaska: Pogo Mine Road, discovered 2023-07-24 (acres)",AK 2023
+wfigs_wildfires,wfigs:ID:Elkhorn,acres,2023-07-24T00:00:00Z,26048.0,"Idaho: Elkhorn, discovered 2023-07-24 (acres)",ID 2023
+wfigs_wildfires,wfigs:AK:McCoy Creek,acres,2023-07-25T00:00:00Z,13792.0,"Alaska: McCoy Creek, discovered 2023-07-25 (acres)",AK 2023
+wfigs_wildfires,wfigs:AK:Delta,acres,2023-07-25T00:00:00Z,57227.4,"Alaska: Delta, discovered 2023-07-25 (acres)",AK 2023
+wfigs_wildfires,wfigs:NM:Prior,acres,2023-07-26T00:00:00Z,12841.0,"New Mexico: Prior, discovered 2023-07-26 (acres)",NM 2023
+wfigs_wildfires,wfigs:AK:Clear Creek,acres,2023-07-27T00:00:00Z,53288.9,"Alaska: Clear Creek, discovered 2023-07-27 (acres)",AK 2023
+wfigs_wildfires,wfigs:AK:Rock Creek,acres,2023-07-28T00:00:00Z,33893.4,"Alaska: Rock Creek, discovered 2023-07-28 (acres)",AK 2023
+wfigs_wildfires,wfigs:CA:YORK,acres,2023-07-28T00:00:00Z,93078.0,"California: YORK, discovered 2023-07-28 (acres)",CA 2023
+wfigs_wildfires,wfigs:WA:EAGLE BLUFF,acres,2023-07-29T00:00:00Z,16428.0,"Washington: EAGLE BLUFF, discovered 2023-07-29 (acres)",WA 2023
+wfigs_wildfires,wfigs:AK:Ponds,acres,2023-07-29T00:00:00Z,17107.8,"Alaska: Ponds, discovered 2023-07-29 (acres)",AK 2023
+wfigs_wildfires,wfigs:MT:Middle Ridge,acres,2023-07-30T00:00:00Z,13000.0,"Montana: Middle Ridge, discovered 2023-07-30 (acres)",MT 2023
+wfigs_wildfires,wfigs:MT:Niarada,acres,2023-07-30T00:00:00Z,20365.0,"Montana: Niarada, discovered 2023-07-30 (acres)",MT 2023
+wfigs_wildfires,wfigs:OR:Lookout,acres,2023-08-06T00:00:00Z,25754.0,"Oregon: Lookout, discovered 2023-08-06 (acres)",OR 2023
+wfigs_wildfires,wfigs:CA:Kelly,acres,2023-08-15T00:00:00Z,81148.3,"California: Kelly, discovered 2023-08-15 (acres)",CA 2023
+wfigs_wildfires,wfigs:CA:ELLIOT,acres,2023-08-15T00:00:00Z,11459.0,"California: ELLIOT, discovered 2023-08-15 (acres)",CA 2023
+wfigs_wildfires,wfigs:CA:Mosquito,acres,2023-08-15T00:00:00Z,17983.5,"California: Mosquito, discovered 2023-08-15 (acres)",CA 2023
+wfigs_wildfires,wfigs:CA:Pearch,acres,2023-08-17T00:00:00Z,12152.4,"California: Pearch, discovered 2023-08-17 (acres)",CA 2023
+wfigs_wildfires,wfigs:MT:River Road East,acres,2023-08-18T00:00:00Z,17313.0,"Montana: River Road East, discovered 2023-08-18 (acres)",MT 2023
+wfigs_wildfires,wfigs:WA:GRAY,acres,2023-08-18T00:00:00Z,10064.0,"Washington: GRAY, discovered 2023-08-18 (acres)",WA 2023
+wfigs_wildfires,wfigs:WA:OREGON,acres,2023-08-18T00:00:00Z,10822.0,"Washington: OREGON, discovered 2023-08-18 (acres)",WA 2023
+wfigs_wildfires,wfigs:LA:Tiger Island,acres,2023-08-22T00:00:00Z,31290.0,"Louisiana: Tiger Island, discovered 2023-08-22 (acres)",LA 2023
+wfigs_wildfires,wfigs:OR:Anvil,acres,2023-08-25T00:00:00Z,22170.0,"Oregon: Anvil, discovered 2023-08-25 (acres)",OR 2023
+wfigs_wildfires,wfigs:AZ:Still,acres,2023-09-14T00:00:00Z,11233.0,"Arizona: Still, discovered 2023-09-14 (acres)",AZ 2023
+wfigs_wildfires,wfigs:TX:Smokehouse Creek,acres,2024-02-26T00:00:00Z,1054150.0,"Texas: Smokehouse Creek, discovered 2024-02-26 (acres)",TX 2024
+wfigs_wildfires,wfigs:NE:Betty's Way,acres,2024-02-26T00:00:00Z,69810.0,"Nebraska: Betty's Way, discovered 2024-02-26 (acres)",NE 2024
+wfigs_wildfires,wfigs:TX:Grape Vine Creek,acres,2024-02-26T00:00:00Z,34883.0,"Texas: Grape Vine Creek, discovered 2024-02-26 (acres)",TX 2024
+wfigs_wildfires,wfigs:OK:Catesby Fire,acres,2024-02-27T00:00:00Z,89688.0,"Oklahoma: Catesby Fire, discovered 2024-02-27 (acres)",OK 2024
+wfigs_wildfires,wfigs:OK:Slapout Fire,acres,2024-02-27T00:00:00Z,26020.0,"Oklahoma: Slapout Fire, discovered 2024-02-27 (acres)",OK 2024
+wfigs_wildfires,wfigs:TX:Windy Deuce,acres,2024-02-27T00:00:00Z,143302.0,"Texas: Windy Deuce, discovered 2024-02-27 (acres)",TX 2024
+wfigs_wildfires,wfigs:TX:Laguna 24,acres,2024-05-11T00:00:00Z,11377.0,"Texas: Laguna 24, discovered 2024-05-11 (acres)",TX 2024
+wfigs_wildfires,wfigs:AZ:Wildcat,acres,2024-05-18T00:00:00Z,14402.0,"Arizona: Wildcat, discovered 2024-05-18 (acres)",AZ 2024
+wfigs_wildfires,wfigs:NM:Indios,acres,2024-05-19T00:00:00Z,11500.0,"New Mexico: Indios, discovered 2024-05-19 (acres)",NM 2024
+wfigs_wildfires,wfigs:CA:CORRAL,acres,2024-06-01T00:00:00Z,14168.0,"California: CORRAL, discovered 2024-06-01 (acres)",CA 2024
+wfigs_wildfires,wfigs:NM:Antone,acres,2024-06-07T00:00:00Z,12397.0,"New Mexico: Antone, discovered 2024-06-07 (acres)",NM 2024
+wfigs_wildfires,wfigs:WA:PIONEER,acres,2024-06-08T00:00:00Z,38730.0,"Washington: PIONEER, discovered 2024-06-08 (acres)",WA 2024
+wfigs_wildfires,wfigs:AK:Owl,acres,2024-06-08T00:00:00Z,15963.5,"Alaska: Owl, discovered 2024-06-08 (acres)",AK 2024
+wfigs_wildfires,wfigs:AK:McDonald,acres,2024-06-08T00:00:00Z,153729.0,"Alaska: McDonald, discovered 2024-06-08 (acres)",AK 2024
+wfigs_wildfires,wfigs:CA:POST,acres,2024-06-15T00:00:00Z,15563.0,"California: POST, discovered 2024-06-15 (acres)",CA 2024
+wfigs_wildfires,wfigs:CA:SITES,acres,2024-06-17T00:00:00Z,19195.0,"California: SITES, discovered 2024-06-17 (acres)",CA 2024
+wfigs_wildfires,wfigs:NM:SOUTH FORK,acres,2024-06-17T00:00:00Z,17569.0,"New Mexico: SOUTH FORK, discovered 2024-06-17 (acres)",NM 2024
+wfigs_wildfires,wfigs:AK:Midnight,acres,2024-06-19T00:00:00Z,50550.0,"Alaska: Midnight, discovered 2024-06-19 (acres)",AK 2024
+wfigs_wildfires,wfigs:AK:Van Hatten,acres,2024-06-20T00:00:00Z,22943.6,"Alaska: Van Hatten, discovered 2024-06-20 (acres)",AK 2024
+wfigs_wildfires,wfigs:AK:Noodor,acres,2024-06-20T00:00:00Z,13798.5,"Alaska: Noodor, discovered 2024-06-20 (acres)",AK 2024
+wfigs_wildfires,wfigs:AK:Naluk,acres,2024-06-21T00:00:00Z,23405.7,"Alaska: Naluk, discovered 2024-06-21 (acres)",AK 2024
+wfigs_wildfires,wfigs:AK:Deep,acres,2024-06-22T00:00:00Z,24881.7,"Alaska: Deep, discovered 2024-06-22 (acres)",AK 2024
+wfigs_wildfires,wfigs:AK:Clear,acres,2024-06-22T00:00:00Z,23409.8,"Alaska: Clear, discovered 2024-06-22 (acres)",AK 2024
+wfigs_wildfires,wfigs:AK:Main,acres,2024-06-24T00:00:00Z,28147.0,"Alaska: Main, discovered 2024-06-24 (acres)",AK 2024
+wfigs_wildfires,wfigs:AK:Grizzly,acres,2024-06-25T00:00:00Z,38790.5,"Alaska: Grizzly, discovered 2024-06-25 (acres)",AK 2024
+wfigs_wildfires,wfigs:AK:Iver,acres,2024-06-25T00:00:00Z,24142.2,"Alaska: Iver, discovered 2024-06-25 (acres)",AK 2024
+wfigs_wildfires,wfigs:AK:Slate,acres,2024-06-25T00:00:00Z,26492.6,"Alaska: Slate, discovered 2024-06-25 (acres)",AK 2024
+wfigs_wildfires,wfigs:AK:Globe,acres,2024-06-25T00:00:00Z,20162.5,"Alaska: Globe, discovered 2024-06-25 (acres)",AK 2024
+wfigs_wildfires,wfigs:OR:LITTLE VALLEY,acres,2024-06-26T00:00:00Z,17900.8,"Oregon: LITTLE VALLEY, discovered 2024-06-26 (acres)",OR 2024
+wfigs_wildfires,wfigs:ID:Coonskin,acres,2024-06-27T00:00:00Z,13074.0,"Idaho: Coonskin, discovered 2024-06-27 (acres)",ID 2024
+wfigs_wildfires,wfigs:AK:East Toklat,acres,2024-06-27T00:00:00Z,29611.8,"Alaska: East Toklat, discovered 2024-06-27 (acres)",AK 2024
+wfigs_wildfires,wfigs:AK:National,acres,2024-06-30T00:00:00Z,15380.8,"Alaska: National, discovered 2024-06-30 (acres)",AK 2024
+wfigs_wildfires,wfigs:CA:SHELLY,acres,2024-07-03T00:00:00Z,15520.0,"California: SHELLY, discovered 2024-07-03 (acres)",CA 2024
+wfigs_wildfires,wfigs:UT:Silver King,acres,2024-07-05T00:00:00Z,18222.0,"Utah: Silver King, discovered 2024-07-05 (acres)",UT 2024
+wfigs_wildfires,wfigs:CA:Lake,acres,2024-07-05T00:00:00Z,38664.0,"California: Lake, discovered 2024-07-05 (acres)",CA 2024
+wfigs_wildfires,wfigs:UT:Deer Springs,acres,2024-07-07T00:00:00Z,11765.8,"Utah: Deer Springs, discovered 2024-07-07 (acres)",UT 2024
+wfigs_wildfires,wfigs:NV:Wilder,acres,2024-07-07T00:00:00Z,17277.8,"Nevada: Wilder, discovered 2024-07-07 (acres)",NV 2024
+wfigs_wildfires,wfigs:MT:Horse Gulch,acres,2024-07-09T00:00:00Z,15167.0,"Montana: Horse Gulch, discovered 2024-07-09 (acres)",MT 2024
+wfigs_wildfires,wfigs:OR:LARCH CREEK,acres,2024-07-09T00:00:00Z,18286.0,"Oregon: LARCH CREEK, discovered 2024-07-09 (acres)",OR 2024
+wfigs_wildfires,wfigs:OR:Falls,acres,2024-07-10T00:00:00Z,151689.0,"Oregon: Falls, discovered 2024-07-10 (acres)",OR 2024
+wfigs_wildfires,wfigs:OR:COW VALLEY,acres,2024-07-11T00:00:00Z,133490.0,"Oregon: COW VALLEY, discovered 2024-07-11 (acres)",OR 2024
+wfigs_wildfires,wfigs:AZ:Black,acres,2024-07-12T00:00:00Z,11162.0,"Arizona: Black, discovered 2024-07-12 (acres)",AZ 2024
+wfigs_wildfires,wfigs:MT:Deadman,acres,2024-07-12T00:00:00Z,19982.0,"Montana: Deadman, discovered 2024-07-12 (acres)",MT 2024
+wfigs_wildfires,wfigs:MT:McGhee,acres,2024-07-12T00:00:00Z,19223.1,"Montana: McGhee, discovered 2024-07-12 (acres)",MT 2024
+wfigs_wildfires,wfigs:AZ:FREEMAN,acres,2024-07-12T00:00:00Z,32568.0,"Arizona: FREEMAN, discovered 2024-07-12 (acres)",AZ 2024
+wfigs_wildfires,wfigs:CA:TROUT,acres,2024-07-13T00:00:00Z,23822.0,"California: TROUT, discovered 2024-07-13 (acres)",CA 2024
+wfigs_wildfires,wfigs:OR:LONE ROCK,acres,2024-07-13T00:00:00Z,137214.0,"Oregon: LONE ROCK, discovered 2024-07-13 (acres)",OR 2024
+wfigs_wildfires,wfigs:WA:Cougar Creek,acres,2024-07-16T00:00:00Z,24091.0,"Washington: Cougar Creek, discovered 2024-07-16 (acres)",WA 2024
+wfigs_wildfires,wfigs:CA:HAPPY,acres,2024-07-16T00:00:00Z,12543.0,"California: HAPPY, discovered 2024-07-16 (acres)",CA 2024
+wfigs_wildfires,wfigs:OR:208 MF,acres,2024-07-17T00:00:00Z,11262.0,"Oregon: 208 MF, discovered 2024-07-17 (acres)",OR 2024
+wfigs_wildfires,wfigs:OR:Lane 1,acres,2024-07-17T00:00:00Z,25951.0,"Oregon: Lane 1, discovered 2024-07-17 (acres)",OR 2024
+wfigs_wildfires,wfigs:OR:Jack Canyon Mutual Aid,acres,2024-07-17T00:00:00Z,19000.0,"Oregon: Jack Canyon Mutual Aid, discovered 2024-07-17 (acres)",OR 2024
+wfigs_wildfires,wfigs:OR:Boneyard,acres,2024-07-17T00:00:00Z,49716.0,"Oregon: Boneyard, discovered 2024-07-17 (acres)",OR 2024
+wfigs_wildfires,wfigs:OR:Snake,acres,2024-07-17T00:00:00Z,13720.0,"Oregon: Snake, discovered 2024-07-17 (acres)",OR 2024
+wfigs_wildfires,wfigs:OR:DURKEE,acres,2024-07-17T00:00:00Z,294266.0,"Oregon: DURKEE, discovered 2024-07-17 (acres)",OR 2024
+wfigs_wildfires,wfigs:OR:Monkey Creek,acres,2024-07-18T00:00:00Z,115269.0,"Oregon: Monkey Creek, discovered 2024-07-18 (acres)",OR 2024
+wfigs_wildfires,wfigs:WA:Swawilla I,acres,2024-07-18T00:00:00Z,53723.0,"Washington: Swawilla I, discovered 2024-07-18 (acres)",WA 2024
+wfigs_wildfires,wfigs:OR:COURTROCK,acres,2024-07-21T00:00:00Z,20019.0,"Oregon: COURTROCK, discovered 2024-07-21 (acres)",OR 2024
+wfigs_wildfires,wfigs:WA:BIG HORN,acres,2024-07-22T00:00:00Z,51569.0,"Washington: BIG HORN, discovered 2024-07-22 (acres)",WA 2024
+wfigs_wildfires,wfigs:OR:0501 CRAZY CREEK,acres,2024-07-22T00:00:00Z,86963.1,"Oregon: 0501 CRAZY CREEK, discovered 2024-07-22 (acres)",OR 2024
+wfigs_wildfires,wfigs:OR:Telephone,acres,2024-07-22T00:00:00Z,54005.0,"Oregon: Telephone, discovered 2024-07-22 (acres)",OR 2024
+wfigs_wildfires,wfigs:OR:COYOTE,acres,2024-07-23T00:00:00Z,22179.6,"Oregon: COYOTE, discovered 2024-07-23 (acres)",OR 2024
+wfigs_wildfires,wfigs:WA:RETREAT,acres,2024-07-23T00:00:00Z,45601.0,"Washington: RETREAT, discovered 2024-07-23 (acres)",WA 2024
+wfigs_wildfires,wfigs:OR:THOMPSON,acres,2024-07-23T00:00:00Z,31557.4,"Oregon: THOMPSON, discovered 2024-07-23 (acres)",OR 2024
+wfigs_wildfires,wfigs:AK:Ladue River,acres,2024-07-23T00:00:00Z,19981.7,"Alaska: Ladue River, discovered 2024-07-23 (acres)",AK 2024
+wfigs_wildfires,wfigs:CA:PARK,acres,2024-07-24T00:00:00Z,429603.0,"California: PARK, discovered 2024-07-24 (acres)",CA 2024
+wfigs_wildfires,wfigs:CA:BOREL,acres,2024-07-24T00:00:00Z,59288.0,"California: BOREL, discovered 2024-07-24 (acres)",CA 2024
+wfigs_wildfires,wfigs:ID:SUGAR,acres,2024-07-24T00:00:00Z,13733.8,"Idaho: SUGAR, discovered 2024-07-24 (acres)",ID 2024
+wfigs_wildfires,wfigs:NV:Stockade Canyon,acres,2024-07-24T00:00:00Z,18168.6,"Nevada: Stockade Canyon, discovered 2024-07-24 (acres)",NV 2024
+wfigs_wildfires,wfigs:ID:Limepoint,acres,2024-07-25T00:00:00Z,33084.0,"Idaho: Limepoint, discovered 2024-07-25 (acres)",ID 2024
+wfigs_wildfires,wfigs:ID:WYE,acres,2024-07-25T00:00:00Z,12857.0,"Idaho: WYE, discovered 2024-07-25 (acres)",ID 2024
+wfigs_wildfires,wfigs:OR:HOLE IN THE GROUND,acres,2024-07-25T00:00:00Z,98977.9,"Oregon: HOLE IN THE GROUND, discovered 2024-07-25 (acres)",OR 2024
+wfigs_wildfires,wfigs:ID:WAPITI,acres,2024-07-25T00:00:00Z,129063.0,"Idaho: WAPITI, discovered 2024-07-25 (acres)",ID 2024
+wfigs_wildfires,wfigs:ID:Gwen,acres,2024-07-25T00:00:00Z,28820.0,"Idaho: Gwen, discovered 2024-07-25 (acres)",ID 2024
+wfigs_wildfires,wfigs:AZ:Sand Stone,acres,2024-07-26T00:00:00Z,27390.0,"Arizona: Sand Stone, discovered 2024-07-26 (acres)",AZ 2024
+wfigs_wildfires,wfigs:WA:LOWER GRANITE,acres,2024-07-29T00:00:00Z,13445.0,"Washington: LOWER GRANITE, discovered 2024-07-29 (acres)",WA 2024
+wfigs_wildfires,wfigs:WY:Pleasant Valley,acres,2024-07-30T00:00:00Z,28984.0,"Wyoming: Pleasant Valley, discovered 2024-07-30 (acres)",WY 2024
+wfigs_wildfires,wfigs:WY:Wildcat Creek,acres,2024-08-02T00:00:00Z,18775.0,"Wyoming: Wildcat Creek, discovered 2024-08-02 (acres)",WY 2024
+wfigs_wildfires,wfigs:AZ:Skeleton,acres,2024-08-03T00:00:00Z,24034.0,"Arizona: Skeleton, discovered 2024-08-03 (acres)",AZ 2024
+wfigs_wildfires,wfigs:CA:Coffee Pot,acres,2024-08-03T00:00:00Z,14104.0,"California: Coffee Pot, discovered 2024-08-03 (acres)",CA 2024
+wfigs_wildfires,wfigs:ID:GOAT,acres,2024-08-05T00:00:00Z,36722.0,"Idaho: GOAT, discovered 2024-08-05 (acres)",ID 2024
+wfigs_wildfires,wfigs:OR:SOLDIER CREEK,acres,2024-08-05T00:00:00Z,11060.8,"Oregon: SOLDIER CREEK, discovered 2024-08-05 (acres)",OR 2024
+wfigs_wildfires,wfigs:ID:SNAG,acres,2024-08-05T00:00:00Z,33433.0,"Idaho: SNAG, discovered 2024-08-05 (acres)",ID 2024
+wfigs_wildfires,wfigs:WA:WILLIAMS MINE,acres,2024-08-05T00:00:00Z,13092.0,"Washington: WILLIAMS MINE, discovered 2024-08-05 (acres)",WA 2024
+wfigs_wildfires,wfigs:ID:BULLDOG,acres,2024-08-05T00:00:00Z,11423.2,"Idaho: BULLDOG, discovered 2024-08-05 (acres)",ID 2024
+wfigs_wildfires,wfigs:OR:Town Gulch,acres,2024-08-05T00:00:00Z,18393.5,"Oregon: Town Gulch, discovered 2024-08-05 (acres)",OR 2024
+wfigs_wildfires,wfigs:ID:JUMP,acres,2024-08-05T00:00:00Z,25720.9,"Idaho: JUMP, discovered 2024-08-05 (acres)",ID 2024
+wfigs_wildfires,wfigs:OR:Warner Peak,acres,2024-08-06T00:00:00Z,65866.0,"Oregon: Warner Peak, discovered 2024-08-06 (acres)",OR 2024
+wfigs_wildfires,wfigs:ID:NELLIE,acres,2024-08-06T00:00:00Z,50072.6,"Idaho: NELLIE, discovered 2024-08-06 (acres)",ID 2024
+wfigs_wildfires,wfigs:ID:PADDOCK,acres,2024-08-06T00:00:00Z,187185.0,"Idaho: PADDOCK, discovered 2024-08-06 (acres)",ID 2024
+wfigs_wildfires,wfigs:CA:Boise,acres,2024-08-09T00:00:00Z,12929.0,"California: Boise, discovered 2024-08-09 (acres)",CA 2024
+wfigs_wildfires,wfigs:WY:Fish Creek,acres,2024-08-16T00:00:00Z,26313.0,"Wyoming: Fish Creek, discovered 2024-08-16 (acres)",WY 2024
+wfigs_wildfires,wfigs:WY:Pack Trail,acres,2024-08-16T00:00:00Z,89930.0,"Wyoming: Pack Trail, discovered 2024-08-16 (acres)",WY 2024
+wfigs_wildfires,wfigs:ID:Birch,acres,2024-08-17T00:00:00Z,17628.0,"Idaho: Birch, discovered 2024-08-17 (acres)",ID 2024
+wfigs_wildfires,wfigs:MT:Daly,acres,2024-08-18T00:00:00Z,11387.0,"Montana: Daly, discovered 2024-08-18 (acres)",MT 2024
+wfigs_wildfires,wfigs:WY:House Draw,acres,2024-08-21T00:00:00Z,174547.0,"Wyoming: House Draw, discovered 2024-08-21 (acres)",WY 2024
+wfigs_wildfires,wfigs:WY:Constitution,acres,2024-08-21T00:00:00Z,24630.0,"Wyoming: Constitution, discovered 2024-08-21 (acres)",WY 2024
+wfigs_wildfires,wfigs:WY:Remington,acres,2024-08-22T00:00:00Z,196368.0,"Wyoming: Remington, discovered 2024-08-22 (acres)",WY 2024
+wfigs_wildfires,wfigs:WY:Flat Rock,acres,2024-08-22T00:00:00Z,52421.0,"Wyoming: Flat Rock, discovered 2024-08-22 (acres)",WY 2024
+wfigs_wildfires,wfigs:AZ:West,acres,2024-08-29T00:00:00Z,15074.0,"Arizona: West, discovered 2024-08-29 (acres)",AZ 2024
+wfigs_wildfires,wfigs:OR:RAIL RIDGE,acres,2024-09-02T00:00:00Z,176661.0,"Oregon: RAIL RIDGE, discovered 2024-09-02 (acres)",OR 2024
+wfigs_wildfires,wfigs:OR:OAK CANYON,acres,2024-09-02T00:00:00Z,14315.9,"Oregon: OAK CANYON, discovered 2024-09-02 (acres)",OR 2024
+wfigs_wildfires,wfigs:OR:SHOE FLY,acres,2024-09-02T00:00:00Z,26817.0,"Oregon: SHOE FLY, discovered 2024-09-02 (acres)",OR 2024
+wfigs_wildfires,wfigs:ID:Red Rock,acres,2024-09-02T00:00:00Z,71335.0,"Idaho: Red Rock, discovered 2024-09-02 (acres)",ID 2024
+wfigs_wildfires,wfigs:ID:Mineral,acres,2024-09-02T00:00:00Z,15441.0,"Idaho: Mineral, discovered 2024-09-02 (acres)",ID 2024
+wfigs_wildfires,wfigs:OR:WILEY FLAT,acres,2024-09-02T00:00:00Z,30186.0,"Oregon: WILEY FLAT, discovered 2024-09-02 (acres)",OR 2024
+wfigs_wildfires,wfigs:ID:BERRY,acres,2024-09-03T00:00:00Z,14194.6,"Idaho: BERRY, discovered 2024-09-03 (acres)",ID 2024
+wfigs_wildfires,wfigs:ID:LAVA,acres,2024-09-03T00:00:00Z,98451.0,"Idaho: LAVA, discovered 2024-09-03 (acres)",ID 2024
+wfigs_wildfires,wfigs:CA:LINE,acres,2024-09-06T00:00:00Z,43978.0,"California: LINE, discovered 2024-09-06 (acres)",CA 2024
+wfigs_wildfires,wfigs:OR:SERVICE,acres,2024-09-06T00:00:00Z,23905.0,"Oregon: SERVICE, discovered 2024-09-06 (acres)",OR 2024
+wfigs_wildfires,wfigs:OR:FLAT TOP,acres,2024-09-07T00:00:00Z,36471.8,"Oregon: FLAT TOP, discovered 2024-09-07 (acres)",OR 2024
+wfigs_wildfires,wfigs:CA:BRIDGE,acres,2024-09-08T00:00:00Z,56030.0,"California: BRIDGE, discovered 2024-09-08 (acres)",CA 2024
+wfigs_wildfires,wfigs:ID:TABLE,acres,2024-09-08T00:00:00Z,17496.6,"Idaho: TABLE, discovered 2024-09-08 (acres)",ID 2024
+wfigs_wildfires,wfigs:OR:LITTLE LAVA,acres,2024-09-08T00:00:00Z,15521.9,"Oregon: LITTLE LAVA, discovered 2024-09-08 (acres)",OR 2024
+wfigs_wildfires,wfigs:ID:Garden,acres,2024-09-09T00:00:00Z,13036.0,"Idaho: Garden, discovered 2024-09-09 (acres)",ID 2024
+wfigs_wildfires,wfigs:ID:Logan,acres,2024-09-09T00:00:00Z,15673.0,"Idaho: Logan, discovered 2024-09-09 (acres)",ID 2024
+wfigs_wildfires,wfigs:CA:AIRPORT,acres,2024-09-09T00:00:00Z,23526.0,"California: AIRPORT, discovered 2024-09-09 (acres)",CA 2024
+wfigs_wildfires,wfigs:AZ:Siphon,acres,2024-09-10T00:00:00Z,15527.0,"Arizona: Siphon, discovered 2024-09-10 (acres)",AZ 2024
+wfigs_wildfires,wfigs:WY:Short Draw,acres,2024-09-11T00:00:00Z,40000.0,"Wyoming: Short Draw, discovered 2024-09-11 (acres)",WY 2024
+wfigs_wildfires,wfigs:SD:Power Dam Road,acres,2024-09-12T00:00:00Z,15320.0,"South Dakota: Power Dam Road, discovered 2024-09-12 (acres)",SD 2024
+wfigs_wildfires,wfigs:WY:ELK,acres,2024-09-27T00:00:00Z,98352.0,"Wyoming: ELK, discovered 2024-09-27 (acres)",WY 2024
+wfigs_wildfires,wfigs:UT:Yellow Lake,acres,2024-09-28T00:00:00Z,33045.0,"Utah: Yellow Lake, discovered 2024-09-28 (acres)",UT 2024
+wfigs_wildfires,wfigs:ND:BEAR DEN,acres,2024-10-05T00:00:00Z,13500.0,"North Dakota: BEAR DEN, discovered 2024-10-05 (acres)",ND 2024
+wfigs_wildfires,wfigs:ND:2024-054,acres,2024-10-05T00:00:00Z,22000.0,"North Dakota: 2024-054, discovered 2024-10-05 (acres)",ND 2024
+wfigs_wildfires,wfigs:ND:Williams Co wildland fire,acres,2024-10-05T00:00:00Z,88934.0,"North Dakota: Williams Co wildland fire, discovered 2024-10-05 (acres)",ND 2024
+wfigs_wildfires,wfigs:ND:Elkhorn,acres,2024-10-05T00:00:00Z,10885.0,"North Dakota: Elkhorn, discovered 2024-10-05 (acres)",ND 2024
+wfigs_wildfires,wfigs:ND:2024-054,acres,2024-10-05T00:00:00Z,22000.0,"North Dakota: 2024-054, discovered 2024-10-05 (acres)",ND 2024
+wfigs_wildfires,wfigs:ND:Williams County,acres,2024-10-06T00:00:00Z,90000.0,"North Dakota: Williams County, discovered 2024-10-06 (acres)",ND 2024
+wfigs_wildfires,wfigs:NV:Castle Ridge,acres,2024-10-06T00:00:00Z,25884.0,"Nevada: Castle Ridge, discovered 2024-10-06 (acres)",NV 2024
+wfigs_wildfires,wfigs:CA:Palisades,acres,2025-01-07T00:00:00Z,23448.0,"California: Palisades, discovered 2025-01-07 (acres)",CA 2025
+wfigs_wildfires,wfigs:CA:EATON,acres,2025-01-08T00:00:00Z,14021.0,"California: EATON, discovered 2025-01-08 (acres)",CA 2025
+wfigs_wildfires,wfigs:CA:HUGHES,acres,2025-01-22T00:00:00Z,10425.0,"California: HUGHES, discovered 2025-01-22 (acres)",CA 2025
+wfigs_wildfires,wfigs:NE:Dismal River Ranch,acres,2025-02-25T00:00:00Z,50000.0,"Nebraska: Dismal River Ranch, discovered 2025-02-25 (acres)",NE 2025
+wfigs_wildfires,wfigs:OK:Saddle Gap Fire,acres,2025-03-01T00:00:00Z,12327.0,"Oklahoma: Saddle Gap Fire, discovered 2025-03-01 (acres)",OK 2025
+wfigs_wildfires,wfigs:SD:ROUTE 13,acres,2025-03-10T00:00:00Z,33928.0,"South Dakota: ROUTE 13, discovered 2025-03-10 (acres)",SD 2025
+wfigs_wildfires,wfigs:FL:The 344,acres,2025-03-12T00:00:00Z,26719.0,"Florida: The 344, discovered 2025-03-12 (acres)",FL 2025
+wfigs_wildfires,wfigs:OK:LITTLE SALT CREEK,acres,2025-03-14T00:00:00Z,11190.0,"Oklahoma: LITTLE SALT CREEK, discovered 2025-03-14 (acres)",OK 2025
+wfigs_wildfires,wfigs:NM:Mogote Hill,acres,2025-03-14T00:00:00Z,21433.0,"New Mexico: Mogote Hill, discovered 2025-03-14 (acres)",NM 2025
+wfigs_wildfires,wfigs:OK:33 ROAD,acres,2025-03-14T00:00:00Z,31232.0,"Oklahoma: 33 ROAD, discovered 2025-03-14 (acres)",OK 2025
+wfigs_wildfires,wfigs:TX:Windmill,acres,2025-03-14T00:00:00Z,23287.0,"Texas: Windmill, discovered 2025-03-14 (acres)",TX 2025
+wfigs_wildfires,wfigs:OK:840 ROAD,acres,2025-03-14T00:00:00Z,27866.0,"Oklahoma: 840 ROAD, discovered 2025-03-14 (acres)",OK 2025
+wfigs_wildfires,wfigs:OK:BIG EAGLE,acres,2025-03-14T00:00:00Z,10230.0,"Oklahoma: BIG EAGLE, discovered 2025-03-14 (acres)",OK 2025
+wfigs_wildfires,wfigs:OK:HELLROARING CREEK,acres,2025-03-14T00:00:00Z,10900.0,"Oklahoma: HELLROARING CREEK, discovered 2025-03-14 (acres)",OK 2025
+wfigs_wildfires,wfigs:TX:High Lonesome,acres,2025-03-18T00:00:00Z,23335.0,"Texas: High Lonesome, discovered 2025-03-18 (acres)",TX 2025
+wfigs_wildfires,wfigs:SC:TABLE ROCK,acres,2025-03-22T00:00:00Z,13845.0,"South Carolina: TABLE ROCK, discovered 2025-03-22 (acres)",SC 2025
+wfigs_wildfires,wfigs:NE:NEVAR-FY25-WF-Dads Lake,acres,2025-03-28T00:00:00Z,14197.5,"Nebraska: NEVAR-FY25-WF-Dads Lake, discovered 2025-03-28 (acres)",NE 2025
+wfigs_wildfires,wfigs:NJ:Jones Road,acres,2025-04-22T00:00:00Z,15300.0,"New Jersey: Jones Road, discovered 2025-04-22 (acres)",NJ 2025
+wfigs_wildfires,wfigs:MN:Camp House,acres,2025-05-11T00:00:00Z,12071.0,"Minnesota: Camp House, discovered 2025-05-11 (acres)",MN 2025
+wfigs_wildfires,wfigs:MN:Jenkins Creek,acres,2025-05-12T00:00:00Z,16490.0,"Minnesota: Jenkins Creek, discovered 2025-05-12 (acres)",MN 2025
+wfigs_wildfires,wfigs:AZ:Greer,acres,2025-05-13T00:00:00Z,20308.0,"Arizona: Greer, discovered 2025-05-13 (acres)",AZ 2025
+wfigs_wildfires,wfigs:UT:France Canyon,acres,2025-06-11T00:00:00Z,34943.3,"Utah: France Canyon, discovered 2025-06-11 (acres)",UT 2025
+wfigs_wildfires,wfigs:OR:0262 FERRY,acres,2025-06-12T00:00:00Z,10458.0,"Oregon: 0262 FERRY, discovered 2025-06-12 (acres)",OR 2025
+wfigs_wildfires,wfigs:NM:Trout,acres,2025-06-12T00:00:00Z,47294.0,"New Mexico: Trout, discovered 2025-06-12 (acres)",NM 2025
+wfigs_wildfires,wfigs:NM:BUCK,acres,2025-06-12T00:00:00Z,57753.0,"New Mexico: BUCK, discovered 2025-06-12 (acres)",NM 2025
+wfigs_wildfires,wfigs:AK:Hogatza,acres,2025-06-17T00:00:00Z,29280.2,"Alaska: Hogatza, discovered 2025-06-17 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Klikhtentotzna,acres,2025-06-17T00:00:00Z,117908.0,"Alaska: Klikhtentotzna, discovered 2025-06-17 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Meadow Creek,acres,2025-06-18T00:00:00Z,19633.9,"Alaska: Meadow Creek, discovered 2025-06-18 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Kechumstuk Creek,acres,2025-06-18T00:00:00Z,12604.4,"Alaska: Kechumstuk Creek, discovered 2025-06-18 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Ricks Creek,acres,2025-06-19T00:00:00Z,16848.1,"Alaska: Ricks Creek, discovered 2025-06-19 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Bonnifield Creek,acres,2025-06-19T00:00:00Z,17337.2,"Alaska: Bonnifield Creek, discovered 2025-06-19 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Lush,acres,2025-06-19T00:00:00Z,26686.6,"Alaska: Lush, discovered 2025-06-19 (acres)",AK 2025
+wfigs_wildfires,wfigs:UT:Forsyth,acres,2025-06-19T00:00:00Z,15661.9,"Utah: Forsyth, discovered 2025-06-19 (acres)",UT 2025
+wfigs_wildfires,wfigs:AK:Ninetyeight,acres,2025-06-19T00:00:00Z,16190.7,"Alaska: Ninetyeight, discovered 2025-06-19 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Twelvemile Lake,acres,2025-06-19T00:00:00Z,24145.6,"Alaska: Twelvemile Lake, discovered 2025-06-19 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Bear Creek,acres,2025-06-20T00:00:00Z,31590.1,"Alaska: Bear Creek, discovered 2025-06-20 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Takoma,acres,2025-06-20T00:00:00Z,19889.1,"Alaska: Takoma, discovered 2025-06-20 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Bonanza Creek,acres,2025-06-20T00:00:00Z,12576.1,"Alaska: Bonanza Creek, discovered 2025-06-20 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Goldstream Creek,acres,2025-06-20T00:00:00Z,20471.0,"Alaska: Goldstream Creek, discovered 2025-06-20 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Saint George Creek,acres,2025-06-20T00:00:00Z,29210.2,"Alaska: Saint George Creek, discovered 2025-06-20 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Moran,acres,2025-06-20T00:00:00Z,13819.6,"Alaska: Moran, discovered 2025-06-20 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Turtle,acres,2025-06-20T00:00:00Z,16337.3,"Alaska: Turtle, discovered 2025-06-20 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Christian,acres,2025-06-20T00:00:00Z,64065.0,"Alaska: Christian, discovered 2025-06-20 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Aggie Creek,acres,2025-06-20T00:00:00Z,34837.2,"Alaska: Aggie Creek, discovered 2025-06-20 (acres)",AK 2025
+wfigs_wildfires,wfigs:NV:Conner,acres,2025-06-20T00:00:00Z,17714.0,"Nevada: Conner, discovered 2025-06-20 (acres)",NV 2025
+wfigs_wildfires,wfigs:AK:Red,acres,2025-06-20T00:00:00Z,14525.8,"Alaska: Red, discovered 2025-06-20 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Ikheenjik,acres,2025-06-20T00:00:00Z,19650.6,"Alaska: Ikheenjik, discovered 2025-06-20 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Dry Creek,acres,2025-06-21T00:00:00Z,13268.1,"Alaska: Dry Creek, discovered 2025-06-21 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:River Trail,acres,2025-06-21T00:00:00Z,23827.2,"Alaska: River Trail, discovered 2025-06-21 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Moldy,acres,2025-06-21T00:00:00Z,72216.7,"Alaska: Moldy, discovered 2025-06-21 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Runt,acres,2025-06-23T00:00:00Z,15968.5,"Alaska: Runt, discovered 2025-06-23 (acres)",AK 2025
+wfigs_wildfires,wfigs:NM:Laguna,acres,2025-06-25T00:00:00Z,17415.0,"New Mexico: Laguna, discovered 2025-06-25 (acres)",NM 2025
+wfigs_wildfires,wfigs:AZ:Oak Ridge,acres,2025-06-28T00:00:00Z,11027.0,"Arizona: Oak Ridge, discovered 2025-06-28 (acres)",AZ 2025
+wfigs_wildfires,wfigs:NM:Turkeyfeather,acres,2025-06-30T00:00:00Z,24178.0,"New Mexico: Turkeyfeather, discovered 2025-06-30 (acres)",NM 2025
+wfigs_wildfires,wfigs:CA:Madre,acres,2025-07-02T00:00:00Z,80786.0,"California: Madre, discovered 2025-07-02 (acres)",CA 2025
+wfigs_wildfires,wfigs:CA:GREEN,acres,2025-07-02T00:00:00Z,19022.0,"California: GREEN, discovered 2025-07-02 (acres)",CA 2025
+wfigs_wildfires,wfigs:NV:BARBER,acres,2025-07-04T00:00:00Z,17571.7,"Nevada: BARBER, discovered 2025-07-04 (acres)",NV 2025
+wfigs_wildfires,wfigs:AZ:Dragon Bravo,acres,2025-07-04T00:00:00Z,145504.0,"Arizona: Dragon Bravo, discovered 2025-07-04 (acres)",AZ 2025
+wfigs_wildfires,wfigs:CA:Butler,acres,2025-07-04T00:00:00Z,21058.0,"California: Butler, discovered 2025-07-04 (acres)",CA 2025
+wfigs_wildfires,wfigs:NV:GOTHIC,acres,2025-07-06T00:00:00Z,35161.0,"Nevada: GOTHIC, discovered 2025-07-06 (acres)",NV 2025
+wfigs_wildfires,wfigs:AK:Sikik,acres,2025-07-06T00:00:00Z,14526.2,"Alaska: Sikik, discovered 2025-07-06 (acres)",AK 2025
+wfigs_wildfires,wfigs:WA:Bear Gulch,acres,2025-07-07T00:00:00Z,20233.0,"Washington: Bear Gulch, discovered 2025-07-07 (acres)",WA 2025
+wfigs_wildfires,wfigs:FL:13 MILE FIRE,acres,2025-07-07T00:00:00Z,13000.0,"Florida: 13 MILE FIRE, discovered 2025-07-07 (acres)",FL 2025
+wfigs_wildfires,wfigs:AK:Wheeler,acres,2025-07-07T00:00:00Z,39209.6,"Alaska: Wheeler, discovered 2025-07-07 (acres)",AK 2025
+wfigs_wildfires,wfigs:AK:Kaliguricheark,acres,2025-07-07T00:00:00Z,11493.8,"Alaska: Kaliguricheark, discovered 2025-07-07 (acres)",AK 2025
+wfigs_wildfires,wfigs:NV:Hot Canyon,acres,2025-07-08T00:00:00Z,12794.0,"Nevada: Hot Canyon, discovered 2025-07-08 (acres)",NV 2025
+wfigs_wildfires,wfigs:AK:Nuna,acres,2025-07-08T00:00:00Z,15018.9,"Alaska: Nuna, discovered 2025-07-08 (acres)",AK 2025
+wfigs_wildfires,wfigs:AZ:Billy,acres,2025-07-09T00:00:00Z,27574.0,"Arizona: Billy, discovered 2025-07-09 (acres)",AZ 2025
+wfigs_wildfires,wfigs:ID:Big Bear,acres,2025-07-09T00:00:00Z,16220.0,"Idaho: Big Bear, discovered 2025-07-09 (acres)",ID 2025
+wfigs_wildfires,wfigs:CO:Turner Gulch,acres,2025-07-10T00:00:00Z,31699.0,"Colorado: Turner Gulch, discovered 2025-07-10 (acres)",CO 2025
+wfigs_wildfires,wfigs:UT:Deer Creek,acres,2025-07-10T00:00:00Z,17724.0,"Utah: Deer Creek, discovered 2025-07-10 (acres)",UT 2025
+wfigs_wildfires,wfigs:AZ:White Sage,acres,2025-07-10T00:00:00Z,58984.6,"Arizona: White Sage, discovered 2025-07-10 (acres)",AZ 2025
+wfigs_wildfires,wfigs:UT:Monroe Canyon,acres,2025-07-13T00:00:00Z,73721.0,"Utah: Monroe Canyon, discovered 2025-07-13 (acres)",UT 2025
+wfigs_wildfires,wfigs:OR:CRAM,acres,2025-07-14T00:00:00Z,95736.0,"Oregon: CRAM, discovered 2025-07-14 (acres)",OR 2025
+wfigs_wildfires,wfigs:WA:BURDOIN,acres,2025-07-18T00:00:00Z,10675.0,"Washington: BURDOIN, discovered 2025-07-18 (acres)",WA 2025
+wfigs_wildfires,wfigs:NV:CAT CANYON,acres,2025-07-20T00:00:00Z,16260.0,"Nevada: CAT CANYON, discovered 2025-07-20 (acres)",NV 2025
+wfigs_wildfires,wfigs:OR:LITTLE JOHN,acres,2025-07-27T00:00:00Z,12973.4,"Oregon: LITTLE JOHN, discovered 2025-07-27 (acres)",OR 2025
+wfigs_wildfires,wfigs:CO:Stoner Mesa,acres,2025-07-28T00:00:00Z,10249.0,"Colorado: Stoner Mesa, discovered 2025-07-28 (acres)",CO 2025
+wfigs_wildfires,wfigs:ID:BLACKSTONE,acres,2025-07-30T00:00:00Z,21896.6,"Idaho: BLACKSTONE, discovered 2025-07-30 (acres)",ID 2025
+wfigs_wildfires,wfigs:OR:ROCK CREEK,acres,2025-07-30T00:00:00Z,31959.9,"Oregon: ROCK CREEK, discovered 2025-07-30 (acres)",OR 2025
+wfigs_wildfires,wfigs:ID:RANGE,acres,2025-07-31T00:00:00Z,27126.4,"Idaho: RANGE, discovered 2025-07-31 (acres)",ID 2025
+wfigs_wildfires,wfigs:CA:Gifford,acres,2025-08-01T00:00:00Z,131612.0,"California: Gifford, discovered 2025-08-01 (acres)",CA 2025
+wfigs_wildfires,wfigs:FL:Rattlesnake (50),acres,2025-08-01T00:00:00Z,11400.0,"Florida: Rattlesnake (50), discovered 2025-08-01 (acres)",FL 2025
+wfigs_wildfires,wfigs:ID:Island Creek,acres,2025-08-01T00:00:00Z,14943.0,"Idaho: Island Creek, discovered 2025-08-01 (acres)",ID 2025
+wfigs_wildfires,wfigs:NV:Adobe Mtn,acres,2025-08-02T00:00:00Z,10668.0,"Nevada: Adobe Mtn, discovered 2025-08-02 (acres)",NV 2025
+wfigs_wildfires,wfigs:CO:Lee,acres,2025-08-02T00:00:00Z,137758.0,"Colorado: Lee, discovered 2025-08-02 (acres)",CO 2025
+wfigs_wildfires,wfigs:NV:Jakes,acres,2025-08-02T00:00:00Z,82217.0,"Nevada: Jakes, discovered 2025-08-02 (acres)",NV 2025
+wfigs_wildfires,wfigs:NV:Snowstorm,acres,2025-08-02T00:00:00Z,22256.0,"Nevada: Snowstorm, discovered 2025-08-02 (acres)",NV 2025
+wfigs_wildfires,wfigs:CO:Elk RBX,acres,2025-08-02T00:00:00Z,14518.0,"Colorado: Elk RBX, discovered 2025-08-02 (acres)",CO 2025
+wfigs_wildfires,wfigs:AZ:Bronco,acres,2025-08-03T00:00:00Z,18041.0,"Arizona: Bronco, discovered 2025-08-03 (acres)",AZ 2025
+wfigs_wildfires,wfigs:WY:SLEEPER RANCH,acres,2025-08-14T00:00:00Z,20657.0,"Wyoming: SLEEPER RANCH, discovered 2025-08-14 (acres)",WY 2025
+wfigs_wildfires,wfigs:WY:RED CANYON,acres,2025-08-14T00:00:00Z,124709.0,"Wyoming: RED CANYON, discovered 2025-08-14 (acres)",WY 2025
+wfigs_wildfires,wfigs:NV:Cottonwood Peak,acres,2025-08-16T00:00:00Z,132603.0,"Nevada: Cottonwood Peak, discovered 2025-08-16 (acres)",NV 2025
+wfigs_wildfires,wfigs:FL:MILE MARKER 39 FIRE (06),acres,2025-08-18T00:00:00Z,48000.0,"Florida: MILE MARKER 39 FIRE (06), discovered 2025-08-18 (acres)",FL 2025
+wfigs_wildfires,wfigs:OR:FLAT,acres,2025-08-21T00:00:00Z,23346.0,"Oregon: FLAT, discovered 2025-08-21 (acres)",OR 2025
+wfigs_wildfires,wfigs:WY:Dollar Lake,acres,2025-08-21T00:00:00Z,19467.0,"Wyoming: Dollar Lake, discovered 2025-08-21 (acres)",WY 2025
+wfigs_wildfires,wfigs:OR:Emigrant,acres,2025-08-24T00:00:00Z,33500.0,"Oregon: Emigrant, discovered 2025-08-24 (acres)",OR 2025
+wfigs_wildfires,wfigs:CA:GARNET,acres,2025-08-24T00:00:00Z,59844.0,"California: GARNET, discovered 2025-08-24 (acres)",CA 2025
+wfigs_wildfires,wfigs:WA:WILDCAT,acres,2025-08-25T00:00:00Z,15592.0,"Washington: WILDCAT, discovered 2025-08-25 (acres)",WA 2025
+wfigs_wildfires,wfigs:CA:Dillon,acres,2025-08-26T00:00:00Z,11929.0,"California: Dillon, discovered 2025-08-26 (acres)",CA 2025
+wfigs_wildfires,wfigs:WA:CROWN CREEK,acres,2025-08-30T00:00:00Z,14192.0,"Washington: CROWN CREEK, discovered 2025-08-30 (acres)",WA 2025
+wfigs_wildfires,wfigs:WA:LABOR MOUNTAIN,acres,2025-09-01T00:00:00Z,42967.0,"Washington: LABOR MOUNTAIN, discovered 2025-09-01 (acres)",WA 2025
+wfigs_wildfires,wfigs:WA:LOWER SUGARLOAF,acres,2025-09-01T00:00:00Z,42958.0,"Washington: LOWER SUGARLOAF, discovered 2025-09-01 (acres)",WA 2025
+wfigs_wildfires,wfigs:WA:Rattlesnake,acres,2025-09-01T00:00:00Z,21845.0,"Washington: Rattlesnake, discovered 2025-09-01 (acres)",WA 2025
+wfigs_wildfires,wfigs:CA:SALT,acres,2025-09-02T00:00:00Z,25643.0,"California: SALT, discovered 2025-09-02 (acres)",CA 2025
+wfigs_wildfires,wfigs:OR:Pinnacle,acres,2025-09-04T00:00:00Z,19520.0,"Oregon: Pinnacle, discovered 2025-09-04 (acres)",OR 2025
+wfigs_wildfires,wfigs:OR:BLACK ROCK,acres,2025-09-05T00:00:00Z,43842.0,"Oregon: BLACK ROCK, discovered 2025-09-05 (acres)",OR 2025
+wfigs_wildfires,wfigs:OK:Ranger Road,acres,2026-02-17T00:00:00Z,283283.0,"Oklahoma: Ranger Road, discovered 2026-02-17 (acres)",OK 2026
+wfigs_wildfires,wfigs:OK:Stevens,acres,2026-02-17T00:00:00Z,12894.0,"Oklahoma: Stevens, discovered 2026-02-17 (acres)",OK 2026
+wfigs_wildfires,wfigs:TX:Lavender,acres,2026-02-17T00:00:00Z,18423.0,"Texas: Lavender, discovered 2026-02-17 (acres)",TX 2026
+wfigs_wildfires,wfigs:TX:8 Ball,acres,2026-02-17T00:00:00Z,13500.0,"Texas: 8 Ball, discovered 2026-02-17 (acres)",TX 2026
+wfigs_wildfires,wfigs:FL:National,acres,2026-02-23T00:00:00Z,35027.0,"Florida: National, discovered 2026-02-23 (acres)",FL 2026
+wfigs_wildfires,wfigs:TX:Yellow,acres,2026-03-10T00:00:00Z,14374.0,"Texas: Yellow, discovered 2026-03-10 (acres)",TX 2026
+wfigs_wildfires,wfigs:NE:Anderson Bridge,acres,2026-03-12T00:00:00Z,17229.0,"Nebraska: Anderson Bridge, discovered 2026-03-12 (acres)",NE 2026
+wfigs_wildfires,wfigs:NE:Road 203,acres,2026-03-12T00:00:00Z,35892.0,"Nebraska: Road 203, discovered 2026-03-12 (acres)",NE 2026
+wfigs_wildfires,wfigs:NE:Morrill,acres,2026-03-13T00:00:00Z,642029.0,"Nebraska: Morrill, discovered 2026-03-13 (acres)",NE 2026
+wfigs_wildfires,wfigs:NE:Cottonwood,acres,2026-03-15T00:00:00Z,129253.0,"Nebraska: Cottonwood, discovered 2026-03-15 (acres)",NE 2026
+wfigs_wildfires,wfigs:NE:Ashby,acres,2026-03-26T00:00:00Z,36004.0,"Nebraska: Ashby, discovered 2026-03-26 (acres)",NE 2026
+wfigs_wildfires,wfigs:NE:Minor,acres,2026-03-26T00:00:00Z,14082.0,"Nebraska: Minor, discovered 2026-03-26 (acres)",NE 2026
+wfigs_wildfires,wfigs:GA:Pineland Road,acres,2026-04-18T00:00:00Z,32031.0,"Georgia: Pineland Road, discovered 2026-04-18 (acres)",GA 2026
+wfigs_wildfires,wfigs:GA:Hwy 82,acres,2026-04-20T00:00:00Z,22419.0,"Georgia: Hwy 82, discovered 2026-04-20 (acres)",GA 2026
+wfigs_wildfires,wfigs:FL:MAX ROAD (06),acres,2026-05-10T00:00:00Z,11446.0,"Florida: MAX ROAD (06), discovered 2026-05-10 (acres)",FL 2026
+wfigs_wildfires,wfigs:KS:Meade Lake,acres,2026-05-14T00:00:00Z,92733.0,"Kansas: Meade Lake, discovered 2026-05-14 (acres)",KS 2026
+wfigs_wildfires,wfigs:KS:Proffitt Lake,acres,2026-05-14T00:00:00Z,17968.0,"Kansas: Proffitt Lake, discovered 2026-05-14 (acres)",KS 2026
+wfigs_wildfires,wfigs:KS:Herman Ranch,acres,2026-05-14T00:00:00Z,35455.0,"Kansas: Herman Ranch, discovered 2026-05-14 (acres)",KS 2026
+wfigs_wildfires,wfigs:TX:Hunggate,acres,2026-05-14T00:00:00Z,34131.0,"Texas: Hunggate, discovered 2026-05-14 (acres)",TX 2026
+wfigs_wildfires,wfigs:KS:51,acres,2026-05-14T00:00:00Z,14173.0,"Kansas: 51, discovered 2026-05-14 (acres)",KS 2026
+wfigs_wildfires,wfigs:NM:SEVEN CABINS,acres,2026-05-14T00:00:00Z,31860.0,"New Mexico: SEVEN CABINS, discovered 2026-05-14 (acres)",NM 2026
+wfigs_wildfires,wfigs:OK:Tex-OK,acres,2026-05-14T00:00:00Z,23884.0,"Oklahoma: Tex-OK, discovered 2026-05-14 (acres)",OK 2026
+wfigs_wildfires,wfigs:OK:Ballard,acres,2026-05-15T00:00:00Z,18323.0,"Oklahoma: Ballard, discovered 2026-05-15 (acres)",OK 2026
+wfigs_wildfires,wfigs:TX:Line,acres,2026-05-15T00:00:00Z,10913.0,"Texas: Line, discovered 2026-05-15 (acres)",TX 2026
+wfigs_wildfires,wfigs:TX:Chocolate Chip,acres,2026-05-15T00:00:00Z,22110.0,"Texas: Chocolate Chip, discovered 2026-05-15 (acres)",TX 2026
+wfigs_wildfires,wfigs:NM:Line,acres,2026-05-15T00:00:00Z,30144.0,"New Mexico: Line, discovered 2026-05-15 (acres)",NM 2026
+wfigs_wildfires,wfigs:CA:Santa Rosa Island,acres,2026-05-15T00:00:00Z,18379.0,"California: Santa Rosa Island, discovered 2026-05-15 (acres)",CA 2026
+wfigs_wildfires,wfigs:OK:Sharpe,acres,2026-05-16T00:00:00Z,29209.0,"Oklahoma: Sharpe, discovered 2026-05-16 (acres)",OK 2026
+wfigs_wildfires,wfigs:CO:Sharpe,acres,2026-05-17T00:00:00Z,16240.0,"Colorado: Sharpe, discovered 2026-05-17 (acres)",CO 2026
+wfigs_wildfires,wfigs:ID:Blue Ridge,acres,2026-06-05T00:00:00Z,14267.9,"Idaho: Blue Ridge, discovered 2026-06-05 (acres)",ID 2026
+wfigs_wildfires,wfigs:NE:South Fork,acres,2026-06-09T00:00:00Z,39696.0,"Nebraska: South Fork, discovered 2026-06-09 (acres)",NE 2026
+wfigs_wildfires,wfigs:WA:JUNIPER DUNES,acres,2026-06-14T00:00:00Z,13003.0,"Washington: JUNIPER DUNES, discovered 2026-06-14 (acres)",WA 2026
+wfigs_wildfires,wfigs:WA:4170 Tule Rd,acres,2026-06-14T00:00:00Z,24180.2,"Washington: 4170 Tule Rd, discovered 2026-06-14 (acres)",WA 2026
+wfigs_wildfires,wfigs:FL:QUARRY 2 (13),acres,2026-06-15T00:00:00Z,19018.0,"Florida: QUARRY 2 (13), discovered 2026-06-15 (acres)",FL 2026
+wfigs_wildfires,wfigs:AZ:Sycamore,acres,2026-06-15T00:00:00Z,11939.0,"Arizona: Sycamore, discovered 2026-06-15 (acres)",AZ 2026
+wfigs_wildfires,wfigs:NV:Kane Springs,acres,2026-06-17T00:00:00Z,17042.0,"Nevada: Kane Springs, discovered 2026-06-17 (acres)",NV 2026
+wfigs_wildfires,wfigs:WA:Kartar,acres,2026-06-17T00:00:00Z,11746.0,"Washington: Kartar, discovered 2026-06-17 (acres)",WA 2026
+wfigs_wildfires,wfigs:NV:Grapevine,acres,2026-06-17T00:00:00Z,26464.0,"Nevada: Grapevine, discovered 2026-06-17 (acres)",NV 2026
+wfigs_wildfires,wfigs:AZ:Pocket,acres,2026-06-20T00:00:00Z,27393.0,"Arizona: Pocket, discovered 2026-06-20 (acres)",AZ 2026
+wfigs_wildfires,wfigs:UT:Hastings,acres,2026-06-20T00:00:00Z,26422.6,"Utah: Hastings, discovered 2026-06-20 (acres)",UT 2026
+wfigs_wildfires,wfigs:UT:Iron,acres,2026-06-20T00:00:00Z,41842.0,"Utah: Iron, discovered 2026-06-20 (acres)",UT 2026
+wfigs_wildfires,wfigs:AK:Tatlanika,acres,2026-06-21T00:00:00Z,38636.2,"Alaska: Tatlanika, discovered 2026-06-21 (acres)",AK 2026
+wfigs_wildfires,wfigs:UT:Cottonwood,acres,2026-06-22T00:00:00Z,97464.0,"Utah: Cottonwood, discovered 2026-06-22 (acres)",UT 2026
+wfigs_wildfires,wfigs:FL:AREA 2,acres,2026-06-24T00:00:00Z,12000.0,"Florida: AREA 2, discovered 2026-06-24 (acres)",FL 2026
+wfigs_wildfires,wfigs:UT:Wild Goose,acres,2026-06-26T00:00:00Z,12665.0,"Utah: Wild Goose, discovered 2026-06-26 (acres)",UT 2026
+wfigs_wildfires,wfigs:UT:Babylon,acres,2026-06-26T00:00:00Z,107189.0,"Utah: Babylon, discovered 2026-06-26 (acres)",UT 2026
+wfigs_wildfires,wfigs:UT:Cherry,acres,2026-06-26T00:00:00Z,33113.3,"Utah: Cherry, discovered 2026-06-26 (acres)",UT 2026
+wfigs_wildfires,wfigs:CO:Ferris,acres,2026-06-27T00:00:00Z,64881.0,"Colorado: Ferris, discovered 2026-06-27 (acres)",CO 2026
+wfigs_wildfires,wfigs:CO:Gold Mountain,acres,2026-06-27T00:00:00Z,39747.0,"Colorado: Gold Mountain, discovered 2026-06-27 (acres)",CO 2026
+wfigs_wildfires,wfigs:UT:Snyder,acres,2026-06-27T00:00:00Z,28264.0,"Utah: Snyder, discovered 2026-06-27 (acres)",UT 2026
+wfigs_wildfires,wfigs:CO:Aspen Acres,acres,2026-06-29T00:00:00Z,102007.0,"Colorado: Aspen Acres, discovered 2026-06-29 (acres)",CO 2026
+wfigs_wildfires,wfigs:WA:LAMBDIN,acres,2026-06-29T00:00:00Z,12776.0,"Washington: LAMBDIN, discovered 2026-06-29 (acres)",WA 2026
+wfigs_wildfires,wfigs:NV:Dutch Flat,acres,2026-07-05T00:00:00Z,15558.2,"Nevada: Dutch Flat, discovered 2026-07-05 (acres)",NV 2026
+wfigs_wildfires,wfigs:MN:Bear Trap,acres,2026-07-07T00:00:00Z,30804.0,"Minnesota: Bear Trap, discovered 2026-07-07 (acres)",MN 2026
+wfigs_wildfires,wfigs:MN:Thumb,acres,2026-07-07T00:00:00Z,25015.0,"Minnesota: Thumb, discovered 2026-07-07 (acres)",MN 2026
+wfigs_wildfires,wfigs:UT:Stookey,acres,2026-07-10T00:00:00Z,12781.7,"Utah: Stookey, discovered 2026-07-10 (acres)",UT 2026
+wfigs_wildfires,wfigs:OR:E Evans Creek Rd 18000,acres,2026-07-10T00:00:00Z,15580.0,"Oregon: E Evans Creek Rd 18000, discovered 2026-07-10 (acres)",OR 2026
+wfigs_wildfires,wfigs:CA:ELEPHANT,acres,2026-07-11T00:00:00Z,13930.0,"California: ELEPHANT, discovered 2026-07-11 (acres)",CA 2026
+wfigs_wildfires,wfigs:OR:0433 BREWER,acres,2026-07-15T00:00:00Z,70821.0,"Oregon: 0433 BREWER, discovered 2026-07-15 (acres)",OR 2026
+wfigs_wildfires,wfigs:WA:LITTLE GIANT,acres,2026-07-16T00:00:00Z,172912.0,"Washington: LITTLE GIANT, discovered 2026-07-16 (acres)",WA 2026
+wfigs_wildfires,wfigs:OR:0476 HOAG,acres,2026-07-16T00:00:00Z,50224.0,"Oregon: 0476 HOAG, discovered 2026-07-16 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:0460 HOPKIN,acres,2026-07-16T00:00:00Z,11366.0,"Oregon: 0460 HOPKIN, discovered 2026-07-16 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:0445 CROSSWHITE,acres,2026-07-16T00:00:00Z,342923.0,"Oregon: 0445 CROSSWHITE, discovered 2026-07-16 (acres)",OR 2026
+wfigs_wildfires,wfigs:WA:LYONS FERRY,acres,2026-07-16T00:00:00Z,33749.0,"Washington: LYONS FERRY, discovered 2026-07-16 (acres)",WA 2026
+wfigs_wildfires,wfigs:WA:Kaiser Canyon,acres,2026-07-16T00:00:00Z,138293.0,"Washington: Kaiser Canyon, discovered 2026-07-16 (acres)",WA 2026
+wfigs_wildfires,wfigs:OR:Hagen,acres,2026-07-16T00:00:00Z,61380.0,"Oregon: Hagen, discovered 2026-07-16 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:0500 COYOTE,acres,2026-07-16T00:00:00Z,17460.0,"Oregon: 0500 COYOTE, discovered 2026-07-16 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:0449 PORCUPINE RIDGE,acres,2026-07-16T00:00:00Z,79200.0,"Oregon: 0449 PORCUPINE RIDGE, discovered 2026-07-16 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:0497 HENRY,acres,2026-07-16T00:00:00Z,29844.0,"Oregon: 0497 HENRY, discovered 2026-07-16 (acres)",OR 2026
+wfigs_wildfires,wfigs:WA:Modrite,acres,2026-07-17T00:00:00Z,57594.0,"Washington: Modrite, discovered 2026-07-17 (acres)",WA 2026
+wfigs_wildfires,wfigs:OR:POWDER RIVER,acres,2026-07-17T00:00:00Z,21088.0,"Oregon: POWDER RIVER, discovered 2026-07-17 (acres)",OR 2026
+wfigs_wildfires,wfigs:WA:PTARMIGAN,acres,2026-07-17T00:00:00Z,25566.0,"Washington: PTARMIGAN, discovered 2026-07-17 (acres)",WA 2026
+wfigs_wildfires,wfigs:OR:0512 BOX SPRINGS,acres,2026-07-17T00:00:00Z,21432.0,"Oregon: 0512 BOX SPRINGS, discovered 2026-07-17 (acres)",OR 2026
+wfigs_wildfires,wfigs:FL:BERGER (50),acres,2026-07-17T00:00:00Z,19700.0,"Florida: BERGER (50), discovered 2026-07-17 (acres)",FL 2026
+wfigs_wildfires,wfigs:ID:Black Ridge 2,acres,2026-07-17T00:00:00Z,13325.3,"Idaho: Black Ridge 2, discovered 2026-07-17 (acres)",ID 2026
+wfigs_wildfires,wfigs:CA:BISCAR,acres,2026-07-18T00:00:00Z,69355.0,"California: BISCAR, discovered 2026-07-18 (acres)",CA 2026
+wfigs_wildfires,wfigs:CA:ROCK,acres,2026-07-20T00:00:00Z,12008.0,"California: ROCK, discovered 2026-07-20 (acres)",CA 2026
+wfigs_wildfires,wfigs:OR:0587 SHINGLE,acres,2026-07-23T00:00:00Z,29844.0,"Oregon: 0587 SHINGLE, discovered 2026-07-23 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:Stubble,acres,2026-07-23T00:00:00Z,15673.0,"Oregon: Stubble, discovered 2026-07-23 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:BIG GRASS,acres,2026-07-23T00:00:00Z,578637.0,"Oregon: BIG GRASS, discovered 2026-07-23 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:Bald Mountain,acres,2026-07-23T00:00:00Z,76443.0,"Oregon: Bald Mountain, discovered 2026-07-23 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:0584 COTTONWOOD,acres,2026-07-23T00:00:00Z,15658.0,"Oregon: 0584 COTTONWOOD, discovered 2026-07-23 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:0567 LITTLE BUCK,acres,2026-07-23T00:00:00Z,43818.0,"Oregon: 0567 LITTLE BUCK, discovered 2026-07-23 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:Bench,acres,2026-07-23T00:00:00Z,67071.0,"Oregon: Bench, discovered 2026-07-23 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:FOX,acres,2026-07-24T00:00:00Z,78903.0,"Oregon: FOX, discovered 2026-07-24 (acres)",OR 2026
+wfigs_wildfires,wfigs:ID:DUNCAN,acres,2026-07-24T00:00:00Z,16362.4,"Idaho: DUNCAN, discovered 2026-07-24 (acres)",ID 2026
+wfigs_wildfires,wfigs:OR:GRASSHOPPER,acres,2026-07-24T00:00:00Z,93972.0,"Oregon: GRASSHOPPER, discovered 2026-07-24 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:HAT,acres,2026-07-24T00:00:00Z,42122.0,"Oregon: HAT, discovered 2026-07-24 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:Beachcomb,acres,2026-07-24T00:00:00Z,13648.0,"Oregon: Beachcomb, discovered 2026-07-24 (acres)",OR 2026
+wfigs_wildfires,wfigs:OR:Second Flat,acres,2026-07-24T00:00:00Z,105854.0,"Oregon: Second Flat, discovered 2026-07-24 (acres)",OR 2026
+wfigs_wildfires,wfigs:ID:Tartar,acres,2026-07-24T00:00:00Z,158027.0,"Idaho: Tartar, discovered 2026-07-24 (acres)",ID 2026
+wfigs_wildfires,wfigs:NV:MOUSE MEADOW,acres,2026-07-24T00:00:00Z,52000.0,"Nevada: MOUSE MEADOW, discovered 2026-07-24 (acres)",NV 2026
+wfigs_wildfires,wfigs:OR:Jackass Butte,acres,2026-07-25T00:00:00Z,24724.0,"Oregon: Jackass Butte, discovered 2026-07-25 (acres)",OR 2026
+wfigs_wildfires,wfigs:NV:QUAIL SPRINGS,acres,2026-07-25T00:00:00Z,13619.0,"Nevada: QUAIL SPRINGS, discovered 2026-07-25 (acres)",NV 2026
+wfigs_wildfires,wfigs:OR:Coleman Creek,acres,2026-07-25T00:00:00Z,308863.0,"Oregon: Coleman Creek, discovered 2026-07-25 (acres)",OR 2026
+wfigs_wildfires,wfigs:NV:New Pass,acres,2026-07-26T00:00:00Z,37899.0,"Nevada: New Pass, discovered 2026-07-26 (acres)",NV 2026
+wfigs_wildfires,wfigs:WA:SINLAHEKIN,acres,2026-07-26T00:00:00Z,166007.0,"Washington: SINLAHEKIN, discovered 2026-07-26 (acres)",WA 2026
+wfigs_wildfires,wfigs:NV:Chimney,acres,2026-07-26T00:00:00Z,20985.0,"Nevada: Chimney, discovered 2026-07-26 (acres)",NV 2026
+wfigs_wildfires,wfigs:UT:Widemouth 2,acres,2026-07-27T00:00:00Z,129742.0,"Utah: Widemouth 2, discovered 2026-07-27 (acres)",UT 2026
+wfigs_wildfires,wfigs:SD:Potato Creek,acres,2026-07-27T00:00:00Z,10944.3,"South Dakota: Potato Creek, discovered 2026-07-27 (acres)",SD 2026
+wfigs_wildfires,wfigs:MT:Bobcat Lakes,acres,2026-07-31T00:00:00Z,10896.0,"Montana: Bobcat Lakes, discovered 2026-07-31 (acres)",MT 2026
+wfigs_wildfires,wfigs:MT:Sand Creek,acres,2026-08-01T00:00:00Z,35520.0,"Montana: Sand Creek, discovered 2026-08-01 (acres)",MT 2026
+wfigs_wildfires,wfigs:CA:GANN,acres,2026-08-04T00:00:00Z,10339.0,"California: GANN, discovered 2026-08-04 (acres)",CA 2026
+wfigs_wildfires,wfigs:OR:Wrights Spring,acres,2026-08-05T00:00:00Z,55134.0,"Oregon: Wrights Spring, discovered 2026-08-05 (acres)",OR 2026
+wfigs_wildfires,wfigs:NM:Frijoles,acres,2026-08-05T00:00:00Z,15956.0,"New Mexico: Frijoles, discovered 2026-08-05 (acres)",NM 2026
+wfigs_wildfires,wfigs:UT:Rocky Canyon,acres,2026-08-07T00:00:00Z,16464.0,"Utah: Rocky Canyon, discovered 2026-08-07 (acres)",UT 2026
+wfigs_wildfires,wfigs:CA:Bug,acres,2026-08-08T00:00:00Z,93733.0,"California: Bug, discovered 2026-08-08 (acres)",CA 2026
+wfigs_wildfires,wfigs:WA:NUNAMAKER ROAD,acres,2026-08-08T00:00:00Z,20870.0,"Washington: NUNAMAKER ROAD, discovered 2026-08-08 (acres)",WA 2026
+wfigs_wildfires,wfigs:OR:AUSTIN,acres,2026-08-09T00:00:00Z,12888.0,"Oregon: AUSTIN, discovered 2026-08-09 (acres)",OR 2026
+wfigs_wildfires,wfigs:CA:Timber,acres,2026-08-09T00:00:00Z,25350.0,"California: Timber, discovered 2026-08-09 (acres)",CA 2026
+wfigs_wildfires,wfigs:WY:WEISER KNOLL,acres,2026-08-09T00:00:00Z,15817.0,"Wyoming: WEISER KNOLL, discovered 2026-08-09 (acres)",WY 2026
+wfigs_wildfires,wfigs:NV:Stallion,acres,2026-08-10T00:00:00Z,40691.0,"Nevada: Stallion, discovered 2026-08-10 (acres)",NV 2026
+wfigs_wildfires,wfigs:NV:Shoshone,acres,2026-08-15T00:00:00Z,24514.0,"Nevada: Shoshone, discovered 2026-08-15 (acres)",NV 2026
+wfigs_wildfires,wfigs:ID:CROOKED,acres,2026-08-18T00:00:00Z,10081.0,"Idaho: CROOKED, discovered 2026-08-18 (acres)",ID 2026
+wfigs_wildfires,wfigs:FL:Chipmunk,acres,2026-08-20T00:00:00Z,17000.0,"Florida: Chipmunk, discovered 2026-08-20 (acres)",FL 2026
+wfigs_wildfires,wfigs:OR:McCully,acres,2026-08-22T00:00:00Z,13604.0,"Oregon: McCully, discovered 2026-08-22 (acres)",OR 2026
+wfigs_wildfires,wfigs:NV:Hawk,acres,2026-08-22T00:00:00Z,15067.0,"Nevada: Hawk, discovered 2026-08-22 (acres)",NV 2026
+wfigs_wildfires,wfigs:WA:Colwash,acres,2026-08-22T00:00:00Z,39103.0,"Washington: Colwash, discovered 2026-08-22 (acres)",WA 2026
+wfigs_wildfires,wfigs:ID:Wildhorse,acres,2026-08-24T00:00:00Z,107563.0,"Idaho: Wildhorse, discovered 2026-08-24 (acres)",ID 2026
+wfigs_wildfires,wfigs:NV:Sombrero,acres,2026-08-24T00:00:00Z,19204.0,"Nevada: Sombrero, discovered 2026-08-24 (acres)",NV 2026
+wfigs_wildfires,wfigs:NV:Oxley,acres,2026-08-24T00:00:00Z,11384.0,"Nevada: Oxley, discovered 2026-08-24 (acres)",NV 2026
+wfigs_wildfires,wfigs:TX:Ross,acres,2026-08-24T00:00:00Z,89989.0,"Texas: Ross, discovered 2026-08-24 (acres)",TX 2026
+wfigs_wildfires,wfigs:OR:MUSTANG,acres,2026-08-25T00:00:00Z,12547.1,"Oregon: MUSTANG, discovered 2026-08-25 (acres)",OR 2026
+wfigs_wildfires,wfigs:NV:McConnell,acres,2026-08-25T00:00:00Z,33816.0,"Nevada: McConnell, discovered 2026-08-25 (acres)",NV 2026
+wfigs_wildfires,wfigs:NV:Calico,acres,2026-08-26T00:00:00Z,18160.8,"Nevada: Calico, discovered 2026-08-26 (acres)",NV 2026
+wfigs_wildfires,wfigs:CA:Plaskett,acres,2026-08-26T00:00:00Z,29993.0,"California: Plaskett, discovered 2026-08-26 (acres)",CA 2026
+wfigs_wildfires,wfigs:UT:Brushy Canyon,acres,2026-08-27T00:00:00Z,10002.0,"Utah: Brushy Canyon, discovered 2026-08-27 (acres)",UT 2026
+wfigs_wildfires,wfigs:MT:Snow,acres,2026-09-03T00:00:00Z,14056.0,"Montana: Snow, discovered 2026-09-03 (acres)",MT 2026
+wfigs_wildfires,wfigs:TX:Star Lake,acres,2026-09-11T00:00:00Z,16412.0,"Texas: Star Lake, discovered 2026-09-11 (acres)",TX 2026
+wfigs_wildfires,wfigs:MT:Davis Coulee,acres,2026-09-14T00:00:00Z,15470.0,"Montana: Davis Coulee, discovered 2026-09-14 (acres)",MT 2026

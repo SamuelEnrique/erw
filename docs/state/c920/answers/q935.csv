@@ -1,0 +1,25 @@
+# Chain 920, q935: After China, which country does the government's world outlook expect to add the most electricity use by 2030?
+# Built by docs/state/c920/answers/build_aw.py, 2026-12-16T21:11:44Z
+# Careful: In part: the table is EIA's International Energy Outlook 2023, Reference case, and holds generation, not use: each country's net generation in 2030 against 2026, the nine countries it names.
+# eia_ieo_projections: Retrieved: 20261023T134653Z (UTC) by warehouse/connectors/eia_ieo.py via the EIA API v2; the pages retrieved 2026-10-23T13:45:18Z to 2026-10-23T13:45:26Z
+# eia_ieo_projections: Source: eia:ieo/2023 U.S. Energy Information Administration, International Energy Outlook 2023 (World Energy Projection System), https://www.eia.gov/ieo/
+# eia_ieo_projections: File holds 17856 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_ieo_projections,ieo2023:Brazil,"net generation, total",2026-01-01T00:00:00Z,724411900.0,year,Brazil
+eia_ieo_projections,ieo2023:Brazil,"net generation, total",2030-01-01T00:00:00Z,739772400.0,year,Brazil
+eia_ieo_projections,ieo2023:Canada,"net generation, total",2026-01-01T00:00:00Z,661090300.0,year,Canada
+eia_ieo_projections,ieo2023:Canada,"net generation, total",2030-01-01T00:00:00Z,710806500.0,year,Canada
+eia_ieo_projections,ieo2023:China,"net generation, total",2026-01-01T00:00:00Z,9119480900.0,year,China
+eia_ieo_projections,ieo2023:China,"net generation, total",2030-01-01T00:00:00Z,9711107700.0,year,China
+eia_ieo_projections,ieo2023:India,"net generation, total",2026-01-01T00:00:00Z,2068030100.0,year,India
+eia_ieo_projections,ieo2023:India,"net generation, total",2030-01-01T00:00:00Z,2479298000.0,year,India
+eia_ieo_projections,ieo2023:Japan,"net generation, total",2026-01-01T00:00:00Z,999891600.0,year,Japan
+eia_ieo_projections,ieo2023:Japan,"net generation, total",2030-01-01T00:00:00Z,945101100.0,year,Japan
+eia_ieo_projections,ieo2023:Mexico,"net generation, total",2026-01-01T00:00:00Z,346135400.0,year,Mexico
+eia_ieo_projections,ieo2023:Mexico,"net generation, total",2030-01-01T00:00:00Z,358636400.0,year,Mexico
+eia_ieo_projections,ieo2023:Russia,"net generation, total",2026-01-01T00:00:00Z,1157551000.0,year,Russia
+eia_ieo_projections,ieo2023:Russia,"net generation, total",2030-01-01T00:00:00Z,1186661400.0,year,Russia
+eia_ieo_projections,ieo2023:South Korea,"net generation, total",2026-01-01T00:00:00Z,612216500.0,year,South Korea
+eia_ieo_projections,ieo2023:South Korea,"net generation, total",2030-01-01T00:00:00Z,631332700.0,year,South Korea
+eia_ieo_projections,ieo2023:United States,"net generation, total",2026-01-01T00:00:00Z,4399258800.0,year,United States
+eia_ieo_projections,ieo2023:United States,"net generation, total",2030-01-01T00:00:00Z,4557266000.0,year,United States

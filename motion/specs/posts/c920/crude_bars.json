@@ -1,0 +1,82 @@
+{
+ "id": "crude_bars",
+ "kind": "bars",
+ "title": "The Persian Gulf's and Canada's shares of the crude oil the US imported, 2001 and 2026",
+ "titleLines": 3,
+ "source": "Source: EIA, US imports of crude oil by country of origin, January to September of each year, via ERW (eia_crude_imports_by_country). Shares of the months' barrels a day. Persian Gulf: EIA's group (Bahrain, Iran, Iraq, Kuwait, Qatar, Saudi Arabia, the UAE).",
+ "rows": [
+  {
+   "label": "Gulf, 2001",
+   "value": 28.308,
+   "display": "28%",
+   "tone": "ink",
+   "tick": true,
+   "name": "from the Persian Gulf in 2001"
+  },
+  {
+   "label": "Canada, 2001",
+   "value": 14.356,
+   "display": "14%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "from Canada in 2001"
+  },
+  {
+   "label": "Gulf, 2026",
+   "value": 6.851,
+   "display": "7%",
+   "tone": "ink",
+   "tick": true,
+   "name": "from the Persian Gulf in 2026"
+  },
+  {
+   "label": "Canada, 2026",
+   "value": 63.456,
+   "display": "63%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "from Canada in 2026"
+  }
+ ],
+ "yMax": 66,
+ "tickerIn": true,
+ "lead": 1,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "of US crude oil imports,\nJanuary to September, came"
+ },
+ "notes": [],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.4,
+   "titleLines": 4,
+   "yMax": 64.5
+  }
+ },
+ "facts": {
+  "question": "q232",
+  "shares": {
+   "Persian Gulf 2001": 28.308,
+   "Canada 2001": 14.356,
+   "Persian Gulf 2026": 6.851,
+   "Canada 2026": 63.456
+  },
+  "also_2026": {
+   "Mexico": 4.481,
+   "Saudi Arabia": 4.036,
+   "others": 25.212
+  }
+ },
+ "frames": 300
+}

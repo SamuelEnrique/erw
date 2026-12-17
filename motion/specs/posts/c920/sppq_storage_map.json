@@ -1,0 +1,350 @@
+{
+ "id": "sppq_storage_map",
+ "kind": "tiles",
+ "title": "Batteries and hybrids waiting to connect to SPP's grid, by state, 7 December 2026",
+ "titleLines": 3,
+ "source": "Source: Southwest Power Pool (generation interconnection queue) via ERW (spp_interconnection_queue). Active requests on 7 December 2026, GW by SPP's own fuel words; a request is not a plant. Grey: no request in SPP's queue.",
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " GW",
+  "series": 0,
+  "words": "GW of batteries and hybrids waiting"
+ },
+ "cols": 11,
+ "rowsN": 8,
+ "tileMax": 10.0,
+ "tiles": [
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "col": 3,
+   "row": 6,
+   "value": 14.2919,
+   "display": "14.3"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "col": 3,
+   "row": 5,
+   "value": 9.5215,
+   "display": "9.5"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "col": 3,
+   "row": 7,
+   "value": 6.0926,
+   "display": "6.1"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "col": 2,
+   "row": 4,
+   "value": 5.4407,
+   "display": "5.4"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "col": 4,
+   "row": 4,
+   "value": 4.2118,
+   "display": "4.2"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "col": 2,
+   "row": 5,
+   "value": 3.4408,
+   "display": "3.4"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "col": 3,
+   "row": 4,
+   "value": 3.2,
+   "display": "3.2"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "col": 3,
+   "row": 2,
+   "value": 1.072,
+   "display": "1.1"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "col": 2,
+   "row": 3,
+   "value": 0.95,
+   "display": "0.9"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "col": 4,
+   "row": 6,
+   "value": 0.4765,
+   "display": "0.5"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "col": 4,
+   "row": 5,
+   "value": 0.4725,
+   "display": "0.5"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "col": 3,
+   "row": 3,
+   "value": 0.27,
+   "display": "0.3"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "col": 2,
+   "row": 2,
+   "value": 0.0745,
+   "display": "0.1"
+  }
+ ],
+ "missing": [
+  {
+   "code": "DC",
+   "col": 8,
+   "row": 5
+  },
+  {
+   "code": "NH",
+   "col": 10,
+   "row": 1
+  },
+  {
+   "code": "MD",
+   "col": 8,
+   "row": 4
+  },
+  {
+   "code": "PA",
+   "col": 7,
+   "row": 3
+  },
+  {
+   "code": "OH",
+   "col": 6,
+   "row": 3
+  },
+  {
+   "code": "VA",
+   "col": 7,
+   "row": 4
+  },
+  {
+   "code": "NJ",
+   "col": 8,
+   "row": 3
+  },
+  {
+   "code": "WA",
+   "col": 0,
+   "row": 2
+  },
+  {
+   "code": "HI",
+   "col": 0,
+   "row": 7
+  },
+  {
+   "code": "NY",
+   "col": 8,
+   "row": 2
+  },
+  {
+   "code": "ID",
+   "col": 1,
+   "row": 2
+  },
+  {
+   "code": "ME",
+   "col": 10,
+   "row": 0
+  },
+  {
+   "code": "IL",
+   "col": 5,
+   "row": 2
+  },
+  {
+   "code": "MI",
+   "col": 7,
+   "row": 2
+  },
+  {
+   "code": "MS",
+   "col": 5,
+   "row": 6
+  },
+  {
+   "code": "IN",
+   "col": 5,
+   "row": 3
+  },
+  {
+   "code": "WI",
+   "col": 6,
+   "row": 2
+  },
+  {
+   "code": "KY",
+   "col": 5,
+   "row": 4
+  },
+  {
+   "code": "VT",
+   "col": 9,
+   "row": 1
+  },
+  {
+   "code": "DE",
+   "col": 9,
+   "row": 4
+  },
+  {
+   "code": "SC",
+   "col": 7,
+   "row": 5
+  },
+  {
+   "code": "NC",
+   "col": 6,
+   "row": 5
+  },
+  {
+   "code": "AK",
+   "col": 0,
+   "row": 0
+  },
+  {
+   "code": "IA",
+   "col": 4,
+   "row": 3
+  },
+  {
+   "code": "CA",
+   "col": 0,
+   "row": 4
+  },
+  {
+   "code": "MN",
+   "col": 4,
+   "row": 2
+  },
+  {
+   "code": "GA",
+   "col": 7,
+   "row": 6
+  },
+  {
+   "code": "AL",
+   "col": 6,
+   "row": 6
+  },
+  {
+   "code": "UT",
+   "col": 1,
+   "row": 4
+  },
+  {
+   "code": "TN",
+   "col": 5,
+   "row": 5
+  },
+  {
+   "code": "FL",
+   "col": 8,
+   "row": 7
+  },
+  {
+   "code": "AZ",
+   "col": 1,
+   "row": 5
+  },
+  {
+   "code": "OR",
+   "col": 0,
+   "row": 3
+  },
+  {
+   "code": "RI",
+   "col": 9,
+   "row": 2
+  },
+  {
+   "code": "WV",
+   "col": 6,
+   "row": 4
+  },
+  {
+   "code": "MA",
+   "col": 10,
+   "row": 2
+  },
+  {
+   "code": "NV",
+   "col": 1,
+   "row": 3
+  },
+  {
+   "code": "CT",
+   "col": 9,
+   "row": 3
+  }
+ ],
+ "summary": {
+  "display": "50 GW",
+  "name": "SPP"
+ },
+ "legend": {
+  "fall": "",
+  "rise": "GW: lightest 0, darkest 10 and over. Grey: none in the queue"
+ },
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q571",
+  "storage_gw_by_state": {
+   "AR": 0.4725,
+   "CO": 5.4407000000000005,
+   "KS": 9.521460000000003,
+   "LA": 0.4765,
+   "MO": 4.21178,
+   "MT": 0.0745,
+   "ND": 1.072,
+   "NE": 3.2,
+   "NM": 3.44079,
+   "OK": 14.291879999999999,
+   "SD": 0.27,
+   "TX": 6.09256,
+   "WY": 0.95
+  }
+ }
+}

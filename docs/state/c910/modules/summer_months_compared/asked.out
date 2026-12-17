@@ -1,0 +1,14 @@
+Q: How did ERCOT North's average day-ahead price over June to August 2025 compare with the same months of 2024?
+   ercot_hub_price | The day-ahead price at ERCOT's North hub averaged USD 35.40 per MWh over the summer of 2025 (June, July and August); the real-time price averaged USD 32.07, so day-ahead ran USD 3.33 above real-time; The day-ahead price at ERCOT's North hub averaged USD 28.62 per MWh over the summer of 2024 (June, July and August); the real-time price averaged USD 28.01, so day-ahead ran USD 0.61 above real-time
+Q: What was ERCOT North's average day-ahead price over June to August 2025?
+   ercot_hub_price | The day-ahead price at ERCOT's North hub averaged USD 35.40 per MWh over the summer of 2025 (June, July and August); the real-time price averaged USD 32.07, so day-ahead ran USD 3.33 above real-time
+Q: What was ERCOT North's average day-ahead price over June, July and August 2024?
+   ercot_hub_price | The day-ahead price at ERCOT's North hub averaged USD 28.62 per MWh over the summer of 2024 (June, July and August); the real-time price averaged USD 28.01, so day-ahead ran USD 0.61 above real-time
+Q: What was the average day-ahead price at CAISO's SP15 hub from June through August 2025?
+   hub_price_year | In the summer of 2025 (June, July and August), the day-ahead price at CAISO's SP15 hub was below zero in 67 of all 2,208 hours; its highest hour was USD 112.59 per MWh, on 22 August 2025, its lowest USD -18.53, and its mean USD 34.18
+Q: How did CAISO's SP15 average day-ahead price over June to August 2025 compare with the same months of 2024?
+   hub_price_year | Mean day-ahead price over the summer of the year (June, July and August): 2025 USD 34.18 per MWh; 2024 USD 36.29 per MWh
+Q: How did ERCOT North's average day-ahead price in 2025 compare with West's?
+   ercot_hub_price | The day-ahead price at ERCOT's North hub averaged USD 32.94 per MWh over 2025; the real-time price averaged USD 32.02, so day-ahead ran USD 0.93 above real-time; The day-ahead price at ERCOT's West hub averaged USD 33.74 per MWh over 2025; the real-time price averaged USD 32.88, so day-ahead ran USD 0.86 above real-time
+Q: What was ERCOT North's average day-ahead price over June to September 2025?
+   research_refusal | The warehouse holds no table that answers this question as it is asked. Not held: the question names more than one month; this answer reads one.

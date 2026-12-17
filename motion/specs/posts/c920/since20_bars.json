@@ -1,0 +1,100 @@
+{
+ "id": "since20_bars",
+ "kind": "bars",
+ "title": "Since 2020 the household price of electricity rose 9% in Iowa and 74% in Washington DC",
+ "titleLines": 3,
+ "source": "Source: EIA, monthly retail sales of electricity (Form EIA-861M), via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly). Average household price a kWh, the whole of 2025 against the whole of 2020, weighted by households' use each month. Before inflation: the warehouse holds no price index.",
+ "rows": [
+  {
+   "label": "Iowa 2020",
+   "value": 12.4582,
+   "display": "12.5",
+   "tone": "mark",
+   "tick": true,
+   "name": "Iowa, 2020"
+  },
+  {
+   "label": "Iowa 2025",
+   "value": 13.6251,
+   "display": "13.6",
+   "tone": "ink",
+   "tick": true,
+   "name": "Iowa, 2025"
+  },
+  {
+   "label": "US 2020",
+   "value": 13.1558,
+   "display": "13.2",
+   "tone": "mark",
+   "tick": true,
+   "name": "United States, 2020"
+  },
+  {
+   "label": "US 2025",
+   "value": 17.2356,
+   "display": "17.2",
+   "tone": "ink",
+   "tick": true,
+   "name": "United States, 2025"
+  },
+  {
+   "label": "DC 2020",
+   "value": 12.6335,
+   "display": "12.6",
+   "tone": "mark",
+   "tick": true,
+   "name": "Washington DC, 2020"
+  },
+  {
+   "label": "DC 2025",
+   "value": 21.9203,
+   "display": "21.9",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "Washington DC, 2025"
+  }
+ ],
+ "yMax": 25,
+ "lead": 2,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  }
+ ],
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": "",
+  "series": 0,
+  "words": "cents a kWh households paid,\nbefore inflation,"
+ },
+ "tickerIn": true,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4,
+   "tickerIn": true
+  }
+ },
+ "facts": {
+  "question": "q88",
+  "cents": {
+   "IA": [
+    12.458228072753858,
+    13.625144679395618
+   ],
+   "US": [
+    13.155760722062478,
+    17.23564968152592
+   ],
+   "DC": [
+    12.633508226027644,
+    21.920332818314602
+   ]
+  }
+ },
+ "frames": 300
+}

@@ -1,0 +1,19 @@
+# Chain 920, q1027: In the NRC's list of power reactors of October 2026, which reactor's operating licence ends soonest, and how many end before 2035?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:10:13Z
+# Careful: In part: the NRC's list of operating power reactors (retrieved 23 October 2026), each licence's expiry as the list gives it, from the NRC's dataset of 2022; the renewals issued since, from the NRC's list of renewed licences (round Y52's readers found the fault).
+# nrc_power_reactors: Retrieved: 20261023T095524Z (UTC) by warehouse/connectors/nrc_reactors.py; the list retrieved 2026-10-23T09:53:52Z, the datasets 2026-10-23T09:52:19Z (last modified 2025-09-02T06:36:30Z and 2025-09-02T06:28:09Z)
+# nrc_power_reactors: Source: nrc:power_reactors U.S. Nuclear Regulatory Commission, List of Power Reactor Units and the operating and decommissioning reactors datasets, https://www.nrc.gov/reactors/operating/list-power-reactor-units.html
+# nrc_power_reactors: File holds 130 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+# nrc_license_actions: Retrieved: 20261023T205539Z (UTC) by warehouse/connectors/nrc_license_actions.py
+# nrc_license_actions: Source: nrc:license_renewals_uprates U.S. Nuclear Regulatory Commission, Status of License Renewal Applications and Approved Applications for Power Uprates
+# nrc_license_actions: File holds 236 rows, one snapshot; the previous file held 236 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+nrc_power_reactors,nrc_reactor:05000275,license_expires,2024-11-02T00:00:00Z,-720.0,days from 23 October 2026 to the licence's expiry,Diablo Canyon 1
+nrc_power_reactors,nrc_reactor:05000323,license_expires,2025-08-26T00:00:00Z,-423.0,days from 23 October 2026 to the licence's expiry,Diablo Canyon 2
+nrc_power_reactors,nrc_reactor:05000440,license_expires,2026-03-18T00:00:00Z,-219.0,days from 23 October 2026 to the licence's expiry,Perry 1
+nrc_power_reactors,nrc_reactor:05000461,license_expires,2026-09-29T00:00:00Z,-24.0,days from 23 October 2026 to the licence's expiry,Clinton
+nrc_power_reactors,nrc_reactor:05000220,license_expires,2029-08-22T00:00:00Z,1034.0,days from 23 October 2026 to the licence's expiry,Nine Mile Point 1
+nrc_license_actions,nrc:renewal:Diablo Canyon 1 & 2,license_renewal issued,2026-04-02T00:00:00Z,1.0,renewal issued (1 = issued),Diablo Canyon 1
+nrc_license_actions,nrc:renewal:Diablo Canyon 1 & 2,license_renewal issued,2026-04-02T00:00:00Z,1.0,renewal issued (1 = issued),Diablo Canyon 2
+nrc_license_actions,"nrc:renewal:Perry Nuclear Power Plant, Unit 1",license_renewal issued,2025-07-07T00:00:00Z,1.0,renewal issued (1 = issued),Perry 1
+nrc_license_actions,"nrc:renewal:Clinton Power Station, Unit 1",license_renewal issued,2025-12-16T00:00:00Z,1.0,renewal issued (1 = issued),Clinton
