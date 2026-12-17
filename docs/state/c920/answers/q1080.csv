@@ -1,0 +1,27 @@
+# Chain 920, q1080: Did Ireland use more electricity from January to August 2026 than in the same months of any year held?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:57:20Z
+# Careful: Answered in part: the CSO's monthly table held gives net electricity output (MWh), not use. Net output from January to August of each year held (from 2007, when net output begins in the table).
+# cso_ireland_electricity_monthly: Retrieved: 20261024T065859Z (UTC) by warehouse/connectors/cso_ireland_electricity.py; the answer retrieved 2026-10-24T06:48:25Z; updated 2026-10-09T11:00:00.000Z
+# cso_ireland_electricity_monthly: Source: cso:MSM01 Central Statistics Office, Ireland, PxStat, table MSM01, https://data.cso.ie/table/MSM01
+# cso_ireland_electricity_monthly: File holds 644 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2007-01-01T00:00:00Z,16939000.0,January to August (MWh),2007
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2008-01-01T00:00:00Z,18241000.0,January to August (MWh),2008
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2009-01-01T00:00:00Z,17044000.0,January to August (MWh),2009
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2010-01-01T00:00:00Z,17188000.0,January to August (MWh),2010
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2011-01-01T00:00:00Z,16628000.0,January to August (MWh),2011
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2012-01-01T00:00:00Z,16678000.0,January to August (MWh),2012
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2013-01-01T00:00:00Z,15708000.0,January to August (MWh),2013
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2014-01-01T00:00:00Z,15341000.0,January to August (MWh),2014
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2015-01-01T00:00:00Z,17127000.0,January to August (MWh),2015
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2016-01-01T00:00:00Z,18672000.0,January to August (MWh),2016
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2017-01-01T00:00:00Z,18960000.0,January to August (MWh),2017
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2018-01-01T00:00:00Z,19248000.0,January to August (MWh),2018
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2019-01-01T00:00:00Z,18062000.0,January to August (MWh),2019
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2020-01-01T00:00:00Z,18892000.0,January to August (MWh),2020
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2021-01-01T00:00:00Z,19027000.0,January to August (MWh),2021
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2022-01-01T00:00:00Z,21024000.0,January to August (MWh),2022
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2023-01-01T00:00:00Z,20100000.0,January to August (MWh),2023
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2024-01-01T00:00:00Z,19149000.0,January to August (MWh),2024
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2025-01-01T00:00:00Z,19321000.0,January to August (MWh),2025
+cso_ireland_electricity_monthly,cso:ie,"net_electricity_output, sum",2026-01-01T00:00:00Z,19690000.0,January to August (MWh),2026

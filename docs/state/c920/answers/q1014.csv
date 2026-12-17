@@ -1,0 +1,7 @@
+# Chain 920, q1014: Which American grid made the most more electricity from coal from January to September 2026 than in the same months of 2025?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:41:32Z
+# Careful: Refused as asked: ba_supply_monthly holds each grid's trade with its neighbours and its demand, not its generation by fuel.
+# ba_supply_monthly: Retrieved: 20261002T230348Z (UTC) by warehouse/derived/ba_supply.py
+# ba_supply_monthly: Source: erw:ba_supply ERW derived table, who supplies a grid (docs/methods/grid_network.md), https://github.com/SamuelEnrique/erw/blob/main/docs/methods/grid_network.md
+# ba_supply_monthly: File holds 158503 rows, 2019-01-01T00:00:00Z to 2026-09-01T00:00:00Z, rewritten by this run.
+table,entity,variable,ts_utc,value,role,label

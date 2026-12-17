@@ -1,0 +1,10 @@
+# Chain 920, q1092: Which European Union country added the most public charging points for electric cars in 2025, against 2024?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
+# Careful: Eurostat's count of publicly accessible recharging points at year end, for the EU countries holding both 2024 and 2025.
+# eurostat_ev_recharging_annual: Retrieved: 20261026T033228Z (UTC) by warehouse/connectors/eurostat_ev_recharging.py; the file retrieved 2026-10-26T03:30:12Z
+# eurostat_ev_recharging_annual: Source: eurostat:road_if_rchev Eurostat, Electric vehicle recharging pools, stations and points and their power output (road_if_rchev), https://ec.europa.eu/eurostat/databrowser/view/road_if_rchev/default/table
+# eurostat_ev_recharging_annual: File holds 465 rows, 2019-01-01T00:00:00Z to 2025-01-01T00:00:00Z. This run wrote 465 rows: 465 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_ev_recharging_annual,eurostat_afv:FR,"recharging_points, 2025 less 2024",2025-01-01T00:00:00Z,30807.0,points added,FR
+eurostat_ev_recharging_annual,eurostat_afv:NL,"recharging_points, 2025 less 2024",2025-01-01T00:00:00Z,25833.0,points added,NL
+eurostat_ev_recharging_annual,eurostat_afv:IT,"recharging_points, 2025 less 2024",2025-01-01T00:00:00Z,15154.0,points added,IT

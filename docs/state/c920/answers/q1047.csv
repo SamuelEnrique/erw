@@ -1,0 +1,11 @@
+# Chain 920, q1047: What did America's power plants pay for oil from January to September 2026, against the same months of 2025?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:35:36Z
+# Careful: Refused as asked: EIA's fuel costs held are natural gas's and coal's, not oil's. Their US costs are given, the simple mean of January to September (dollars per million Btu).
+# eia_power_plant_fuel_costs: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261125T160125Z-github (2026-11-25T16:01:25Z); that run's own header of the table follows
+# eia_power_plant_fuel_costs: Retrieved: 20261125T151902Z (UTC) by warehouse/connectors/eia_board.py
+# eia_power_plant_fuel_costs: Source: eia:electricity/electric-power-operational-data:cost EIA, Electric power operational data: receipts and cost of fossil fuels (Form EIA-923), https://www.eia.gov/electricity/data/browser/
+table,entity,variable,ts_utc,value,role,label
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:US:NG,"cost_per_mmbtu, mean",2025-01-01T00:00:00Z,3.8923777777777784,January to September (USD/MMBtu),NG 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:US:NG,"cost_per_mmbtu, mean",2026-01-01T00:00:00Z,4.228255555555555,January to September (USD/MMBtu),NG 2026
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:US:COW,"cost_per_mmbtu, mean",2025-01-01T00:00:00Z,2.4204111111111115,January to September (USD/MMBtu),COW 2025
+eia_power_plant_fuel_costs,eia:plant_fuel_cost:US:COW,"cost_per_mmbtu, mean",2026-01-01T00:00:00Z,2.448655555555556,January to September (USD/MMBtu),COW 2026

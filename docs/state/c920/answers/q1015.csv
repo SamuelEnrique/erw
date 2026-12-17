@@ -1,0 +1,237 @@
+# Chain 920, q1015: How many megawatts of American generators were retired in 2025, against each year held, and which fuel lost the most?
+# Built by docs/state/c920/answers/build_ba.py, 2026-12-16T22:41:32Z
+# Careful: In part: EIA-860M's list of retired generators of August 2026, by the year each retired, nameplate megawatts; the list holds the generators EIA still lists, so early years are thin.
+# eia860m_retired_generators_all: Retrieved: 20261006T095425Z (UTC) by warehouse/connectors/eia860m_retired_all.py
+# eia860m_retired_generators_all: Source: eia:860m:retired EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Retired, Retired_PR (Inventory of Retired Generators as of August 2026; Inventory of Retired Generators as of August 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx
+# eia860m_retired_generators_all: File holds 7334 rows, one snapshot; the previous file held 7334 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1972-01-01T00:00:00Z,65.0,retired that year (MW),1972
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1975-01-01T00:00:00Z,42.0,retired that year (MW),1975
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1979-01-01T00:00:00Z,961.0,retired that year (MW),1979
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1985-01-01T00:00:00Z,272.0,retired that year (MW),1985
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1987-01-01T00:00:00Z,50.3,retired that year (MW),1987
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1990-01-01T00:00:00Z,963.0,retired that year (MW),1990
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1992-01-01T00:00:00Z,641.0,retired that year (MW),1992
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1993-01-01T00:00:00Z,1216.0,retired that year (MW),1993
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1996-01-01T00:00:00Z,600.3,retired that year (MW),1996
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1997-01-01T00:00:00Z,995.0,retired that year (MW),1997
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",1998-01-01T00:00:00Z,2857.5,retired that year (MW),1998
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2002-01-01T00:00:00Z,5527.3,retired that year (MW),2002
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2003-01-01T00:00:00Z,5446.3,retired that year (MW),2003
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2004-01-01T00:00:00Z,7915.0,retired that year (MW),2004
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2005-01-01T00:00:00Z,4474.1,retired that year (MW),2005
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2006-01-01T00:00:00Z,4080.1,retired that year (MW),2006
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2007-01-01T00:00:00Z,5169.8,retired that year (MW),2007
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2008-01-01T00:00:00Z,3004.2,retired that year (MW),2008
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2009-01-01T00:00:00Z,6379.0,retired that year (MW),2009
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2010-01-01T00:00:00Z,6120.6,retired that year (MW),2010
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2011-01-01T00:00:00Z,7899.1,retired that year (MW),2011
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2012-01-01T00:00:00Z,19182.9,retired that year (MW),2012
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2013-01-01T00:00:00Z,20044.8,retired that year (MW),2013
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2014-01-01T00:00:00Z,11641.7,retired that year (MW),2014
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2015-01-01T00:00:00Z,25714.2,retired that year (MW),2015
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2016-01-01T00:00:00Z,18911.6,retired that year (MW),2016
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2017-01-01T00:00:00Z,13956.0,retired that year (MW),2017
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2018-01-01T00:00:00Z,26180.7,retired that year (MW),2018
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2019-01-01T00:00:00Z,21550.3,retired that year (MW),2019
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2020-01-01T00:00:00Z,19147.8,retired that year (MW),2020
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2021-01-01T00:00:00Z,11103.7,retired that year (MW),2021
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2022-01-01T00:00:00Z,18956.6,retired that year (MW),2022
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2023-01-01T00:00:00Z,17342.5,retired that year (MW),2023
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2024-01-01T00:00:00Z,11481.5,retired that year (MW),2024
+eia860m_retired_generators_all,eia860m:retired,"nameplate_mw, sum",2025-01-01T00:00:00Z,5710.2,retired that year (MW),2025
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2005-01-01T00:00:00Z,55.5,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2005-01-01T00:00:00Z,272.3,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2005-01-01T00:00:00Z,14.0,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2005-01-01T00:00:00Z,2937.2,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2005-01-01T00:00:00Z,38.0,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2005-01-01T00:00:00Z,777.0,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2005-01-01T00:00:00Z,4.8,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2006-01-01T00:00:00Z,81.5,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2006-01-01T00:00:00Z,753.8,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2006-01-01T00:00:00Z,9.0,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2006-01-01T00:00:00Z,24.3,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2006-01-01T00:00:00Z,2138.0,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2006-01-01T00:00:00Z,58.5,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2006-01-01T00:00:00Z,696.0,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2006-01-01T00:00:00Z,9.2,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2007-01-01T00:00:00Z,67.9,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2007-01-01T00:00:00Z,1241.0,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2007-01-01T00:00:00Z,18.0,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2007-01-01T00:00:00Z,15.2,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2007-01-01T00:00:00Z,3066.8,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2007-01-01T00:00:00Z,30.299999999999997,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2007-01-01T00:00:00Z,434.0,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2007-01-01T00:00:00Z,7.9,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2008-01-01T00:00:00Z,30.3,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2008-01-01T00:00:00Z,794.4,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2008-01-01T00:00:00Z,0.9,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2008-01-01T00:00:00Z,24.6,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2008-01-01T00:00:00Z,1461.5,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2008-01-01T00:00:00Z,20.5,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2008-01-01T00:00:00Z,316.8,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2008-01-01T00:00:00Z,0.0,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2009-01-01T00:00:00Z,105.1,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2009-01-01T00:00:00Z,548.1,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2009-01-01T00:00:00Z,14.8,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2009-01-01T00:00:00Z,0.0,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2009-01-01T00:00:00Z,4523.9,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2009-01-01T00:00:00Z,47.4,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2009-01-01T00:00:00Z,651.8,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2010-01-01T00:00:00Z,195.5,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2010-01-01T00:00:00Z,1466.1,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2010-01-01T00:00:00Z,126.89999999999999,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2010-01-01T00:00:00Z,1791.6,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2010-01-01T00:00:00Z,45.0,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2010-01-01T00:00:00Z,1860.8,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2010-01-01T00:00:00Z,2.2,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2011-01-01T00:00:00Z,85.6,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2011-01-01T00:00:00Z,2738.8,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2011-01-01T00:00:00Z,3.3,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2011-01-01T00:00:00Z,145.39999999999998,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2011-01-01T00:00:00Z,2135.2,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2011-01-01T00:00:00Z,56.099999999999994,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2011-01-01T00:00:00Z,1524.5,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:solar,"net_summer_mw, sum",2011-01-01T00:00:00Z,3.5,"retired that year (MW, net summer)",solar
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2011-01-01T00:00:00Z,37.0,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2012-01-01T00:00:00Z,124.1,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2012-01-01T00:00:00Z,10431.5,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2012-01-01T00:00:00Z,0.9,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2012-01-01T00:00:00Z,314.3,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2012-01-01T00:00:00Z,3643.6,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2012-01-01T00:00:00Z,156.3,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2012-01-01T00:00:00Z,2141.0,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2012-01-01T00:00:00Z,12.2,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2013-01-01T00:00:00Z,147.7,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2013-01-01T00:00:00Z,6061.5,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2013-01-01T00:00:00Z,23.6,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2013-01-01T00:00:00Z,165.1,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2013-01-01T00:00:00Z,5893.8,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:nuclear,"net_summer_mw, sum",2013-01-01T00:00:00Z,3576.0,"retired that year (MW, net summer)",nuclear
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2013-01-01T00:00:00Z,2265.3,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:solar,"net_summer_mw, sum",2013-01-01T00:00:00Z,3.0,"retired that year (MW, net summer)",solar
+eia860m_retired_generators_all,eia860m:retired:storage,"net_summer_mw, sum",2013-01-01T00:00:00Z,24.0,"retired that year (MW, net summer)",storage
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2013-01-01T00:00:00Z,15.4,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2014-01-01T00:00:00Z,161.2,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2014-01-01T00:00:00Z,4295.2,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2014-01-01T00:00:00Z,2.2,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2014-01-01T00:00:00Z,134.8,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2014-01-01T00:00:00Z,3931.1,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:nuclear,"net_summer_mw, sum",2014-01-01T00:00:00Z,612.4,"retired that year (MW, net summer)",nuclear
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2014-01-01T00:00:00Z,69.7,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2014-01-01T00:00:00Z,1314.1000000000001,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:solar,"net_summer_mw, sum",2014-01-01T00:00:00Z,8.4,"retired that year (MW, net summer)",solar
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2014-01-01T00:00:00Z,96.2,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2015-01-01T00:00:00Z,326.0,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2015-01-01T00:00:00Z,14866.4,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2015-01-01T00:00:00Z,0.0,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2015-01-01T00:00:00Z,119.5,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2015-01-01T00:00:00Z,5780.7,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2015-01-01T00:00:00Z,110.0,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2015-01-01T00:00:00Z,1307.4,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:solar,"net_summer_mw, sum",2015-01-01T00:00:00Z,45.0,"retired that year (MW, net summer)",solar
+eia860m_retired_generators_all,eia860m:retired:storage,"net_summer_mw, sum",2015-01-01T00:00:00Z,3.0,"retired that year (MW, net summer)",storage
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2015-01-01T00:00:00Z,417.8,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2016-01-01T00:00:00Z,222.9,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2016-01-01T00:00:00Z,7905.9,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2016-01-01T00:00:00Z,0.0,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2016-01-01T00:00:00Z,111.69999999999999,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2016-01-01T00:00:00Z,7482.1,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:nuclear,"net_summer_mw, sum",2016-01-01T00:00:00Z,482.8,"retired that year (MW, net summer)",nuclear
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2016-01-01T00:00:00Z,24.0,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2016-01-01T00:00:00Z,991.2,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:solar,"net_summer_mw, sum",2016-01-01T00:00:00Z,4.1,"retired that year (MW, net summer)",solar
+eia860m_retired_generators_all,eia860m:retired:storage,"net_summer_mw, sum",2016-01-01T00:00:00Z,2.0,"retired that year (MW, net summer)",storage
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2016-01-01T00:00:00Z,42.699999999999996,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2017-01-01T00:00:00Z,130.6,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2017-01-01T00:00:00Z,6309.7,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2017-01-01T00:00:00Z,17.6,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2017-01-01T00:00:00Z,119.0,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2017-01-01T00:00:00Z,4685.8,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2017-01-01T00:00:00Z,26.0,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2017-01-01T00:00:00Z,741.2,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:storage,"net_summer_mw, sum",2017-01-01T00:00:00Z,20.0,"retired that year (MW, net summer)",storage
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2017-01-01T00:00:00Z,81.5,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2018-01-01T00:00:00Z,329.8,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2018-01-01T00:00:00Z,13304.2,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2018-01-01T00:00:00Z,47.2,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2018-01-01T00:00:00Z,52.4,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2018-01-01T00:00:00Z,6929.9,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:nuclear,"net_summer_mw, sum",2018-01-01T00:00:00Z,607.7,"retired that year (MW, net summer)",nuclear
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2018-01-01T00:00:00Z,21.9,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2018-01-01T00:00:00Z,2029.7,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:solar,"net_summer_mw, sum",2018-01-01T00:00:00Z,2.3,"retired that year (MW, net summer)",solar
+eia860m_retired_generators_all,eia860m:retired:storage,"net_summer_mw, sum",2018-01-01T00:00:00Z,4.7,"retired that year (MW, net summer)",storage
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2018-01-01T00:00:00Z,0.7,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2019-01-01T00:00:00Z,733.5,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2019-01-01T00:00:00Z,12977.6,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2019-01-01T00:00:00Z,7.4,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2019-01-01T00:00:00Z,168.0,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2019-01-01T00:00:00Z,4216.2,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:nuclear,"net_summer_mw, sum",2019-01-01T00:00:00Z,673.6,"retired that year (MW, net summer)",nuclear
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2019-01-01T00:00:00Z,43.7,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2019-01-01T00:00:00Z,412.7,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:solar,"net_summer_mw, sum",2019-01-01T00:00:00Z,8.0,"retired that year (MW, net summer)",solar
+eia860m_retired_generators_all,eia860m:retired:storage,"net_summer_mw, sum",2019-01-01T00:00:00Z,4.8,"retired that year (MW, net summer)",storage
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2019-01-01T00:00:00Z,177.3,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2020-01-01T00:00:00Z,188.0,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2020-01-01T00:00:00Z,10996.7,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2020-01-01T00:00:00Z,14.600000000000001,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2020-01-01T00:00:00Z,10.9,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2020-01-01T00:00:00Z,2670.8,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:nuclear,"net_summer_mw, sum",2020-01-01T00:00:00Z,1612.9,"retired that year (MW, net summer)",nuclear
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2020-01-01T00:00:00Z,19.2,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2020-01-01T00:00:00Z,1152.2,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:solar,"net_summer_mw, sum",2020-01-01T00:00:00Z,1.4,"retired that year (MW, net summer)",solar
+eia860m_retired_generators_all,eia860m:retired:storage,"net_summer_mw, sum",2020-01-01T00:00:00Z,5.2,"retired that year (MW, net summer)",storage
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2020-01-01T00:00:00Z,242.4,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2021-01-01T00:00:00Z,254.7,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2021-01-01T00:00:00Z,5561.8,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2021-01-01T00:00:00Z,20.7,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2021-01-01T00:00:00Z,1607.2,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:nuclear,"net_summer_mw, sum",2021-01-01T00:00:00Z,1039.4,"retired that year (MW, net summer)",nuclear
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2021-01-01T00:00:00Z,25.0,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2021-01-01T00:00:00Z,702.9,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:solar,"net_summer_mw, sum",2021-01-01T00:00:00Z,271.0,"retired that year (MW, net summer)",solar
+eia860m_retired_generators_all,eia860m:retired:storage,"net_summer_mw, sum",2021-01-01T00:00:00Z,12.5,"retired that year (MW, net summer)",storage
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2021-01-01T00:00:00Z,303.4,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2022-01-01T00:00:00Z,293.8,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2022-01-01T00:00:00Z,13679.8,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2022-01-01T00:00:00Z,44.7,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2022-01-01T00:00:00Z,9.4,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2022-01-01T00:00:00Z,2365.2,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2022-01-01T00:00:00Z,36.0,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2022-01-01T00:00:00Z,583.3,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:solar,"net_summer_mw, sum",2022-01-01T00:00:00Z,5.2,"retired that year (MW, net summer)",solar
+eia860m_retired_generators_all,eia860m:retired:storage,"net_summer_mw, sum",2022-01-01T00:00:00Z,56.6,"retired that year (MW, net summer)",storage
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2022-01-01T00:00:00Z,307.5,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2023-01-01T00:00:00Z,436.09999999999997,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2023-01-01T00:00:00Z,8598.9,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2023-01-01T00:00:00Z,46.8,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2023-01-01T00:00:00Z,51.7,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2023-01-01T00:00:00Z,5711.1,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2023-01-01T00:00:00Z,33.0,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2023-01-01T00:00:00Z,291.2,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:solar,"net_summer_mw, sum",2023-01-01T00:00:00Z,62.9,"retired that year (MW, net summer)",solar
+eia860m_retired_generators_all,eia860m:retired:storage,"net_summer_mw, sum",2023-01-01T00:00:00Z,22.7,"retired that year (MW, net summer)",storage
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2023-01-01T00:00:00Z,152.3,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2024-01-01T00:00:00Z,351.2,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2024-01-01T00:00:00Z,3958.6,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2024-01-01T00:00:00Z,14.100000000000001,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2024-01-01T00:00:00Z,156.6,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2024-01-01T00:00:00Z,4647.1,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2024-01-01T00:00:00Z,6.2,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2024-01-01T00:00:00Z,234.0,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:solar,"net_summer_mw, sum",2024-01-01T00:00:00Z,4.5,"retired that year (MW, net summer)",solar
+eia860m_retired_generators_all,eia860m:retired:storage,"net_summer_mw, sum",2024-01-01T00:00:00Z,69.0,"retired that year (MW, net summer)",storage
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2024-01-01T00:00:00Z,68.3,"retired that year (MW, net summer)",wind
+eia860m_retired_generators_all,eia860m:retired:biomass,"net_summer_mw, sum",2025-01-01T00:00:00Z,318.9,"retired that year (MW, net summer)",biomass
+eia860m_retired_generators_all,eia860m:retired:coal,"net_summer_mw, sum",2025-01-01T00:00:00Z,2688.4,"retired that year (MW, net summer)",coal
+eia860m_retired_generators_all,eia860m:retired:geothermal,"net_summer_mw, sum",2025-01-01T00:00:00Z,18.0,"retired that year (MW, net summer)",geothermal
+eia860m_retired_generators_all,eia860m:retired:hydro,"net_summer_mw, sum",2025-01-01T00:00:00Z,27.0,"retired that year (MW, net summer)",hydro
+eia860m_retired_generators_all,eia860m:retired:natural_gas,"net_summer_mw, sum",2025-01-01T00:00:00Z,859.6,"retired that year (MW, net summer)",natural_gas
+eia860m_retired_generators_all,eia860m:retired:other,"net_summer_mw, sum",2025-01-01T00:00:00Z,63.4,"retired that year (MW, net summer)",other
+eia860m_retired_generators_all,eia860m:retired:petroleum,"net_summer_mw, sum",2025-01-01T00:00:00Z,783.3,"retired that year (MW, net summer)",petroleum
+eia860m_retired_generators_all,eia860m:retired:solar,"net_summer_mw, sum",2025-01-01T00:00:00Z,8.1,"retired that year (MW, net summer)",solar
+eia860m_retired_generators_all,eia860m:retired:storage,"net_summer_mw, sum",2025-01-01T00:00:00Z,328.5,"retired that year (MW, net summer)",storage
+eia860m_retired_generators_all,eia860m:retired:wind,"net_summer_mw, sum",2025-01-01T00:00:00Z,20.0,"retired that year (MW, net summer)",wind

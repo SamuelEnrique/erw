@@ -1,0 +1,63 @@
+# Chain 920, q1082: Where the grid's weather is measured, which region had its warmest autumn of the years held, 1 September to 5 November 2026, against the same days since 2019?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
+# Careful: NOAA's daily mean temperature (F) for each grid's weather area as the ERW weights it: the mean of 1 September to 5 November of each year from 2019, years holding at least 60 of the 66 days.
+# noaa_grid_weather_daily: Retrieved: 20261215T045043Z (UTC) by warehouse/connectors/noaa_grid_weather.py
+# noaa_grid_weather_daily: Source: noaa:isd_lite NOAA National Centers for Environmental Information, Integrated Surface Database, ISD-Lite, https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database
+# noaa_grid_weather_daily: Source: noaa:lcd_v2 NOAA National Centers for Environmental Information, Local Climatological Data version 2, https://www.ncei.noaa.gov/products/land-based-station/local-climatological-data
+table,entity,variable,ts_utc,value,role,label
+noaa_grid_weather_daily,iso:caiso,"temperature_f, mean",2019-09-01T00:00:00Z,69.06557575757576,mean of 1 September to 5 November (F),2019
+noaa_grid_weather_daily,iso:caiso,"temperature_f, mean",2020-09-01T00:00:00Z,69.62860606060606,mean of 1 September to 5 November (F),2020
+noaa_grid_weather_daily,iso:caiso,"temperature_f, mean",2021-09-01T00:00:00Z,66.39774242424242,mean of 1 September to 5 November (F),2021
+noaa_grid_weather_daily,iso:caiso,"temperature_f, mean",2022-09-01T00:00:00Z,69.04116666666665,mean of 1 September to 5 November (F),2022
+noaa_grid_weather_daily,iso:caiso,"temperature_f, mean",2023-09-01T00:00:00Z,67.44528125,mean of 1 September to 5 November (F),2023
+noaa_grid_weather_daily,iso:caiso,"temperature_f, mean",2024-09-01T00:00:00Z,66.82748484848484,mean of 1 September to 5 November (F),2024
+noaa_grid_weather_daily,iso:caiso,"temperature_f, mean",2025-09-01T00:00:00Z,67.2719375,mean of 1 September to 5 November (F),2025
+noaa_grid_weather_daily,iso:caiso,"temperature_f, mean",2026-09-01T00:00:00Z,70.61443939393939,mean of 1 September to 5 November (F),2026
+noaa_grid_weather_daily,iso:ercot,"temperature_f, mean",2019-09-01T00:00:00Z,74.91909090909091,mean of 1 September to 5 November (F),2019
+noaa_grid_weather_daily,iso:ercot,"temperature_f, mean",2020-09-01T00:00:00Z,72.01393846153846,mean of 1 September to 5 November (F),2020
+noaa_grid_weather_daily,iso:ercot,"temperature_f, mean",2021-09-01T00:00:00Z,74.93269696969696,mean of 1 September to 5 November (F),2021
+noaa_grid_weather_daily,iso:ercot,"temperature_f, mean",2022-09-01T00:00:00Z,74.49680303030303,mean of 1 September to 5 November (F),2022
+noaa_grid_weather_daily,iso:ercot,"temperature_f, mean",2023-09-01T00:00:00Z,76.14068181818182,mean of 1 September to 5 November (F),2023
+noaa_grid_weather_daily,iso:ercot,"temperature_f, mean",2024-09-01T00:00:00Z,78.09309090909092,mean of 1 September to 5 November (F),2024
+noaa_grid_weather_daily,iso:ercot,"temperature_f, mean",2025-09-01T00:00:00Z,76.508140625,mean of 1 September to 5 November (F),2025
+noaa_grid_weather_daily,iso:ercot,"temperature_f, mean",2026-09-01T00:00:00Z,78.94190909090909,mean of 1 September to 5 November (F),2026
+noaa_grid_weather_daily,iso:isone,"temperature_f, mean",2019-09-01T00:00:00Z,60.45066666666667,mean of 1 September to 5 November (F),2019
+noaa_grid_weather_daily,iso:isone,"temperature_f, mean",2020-09-01T00:00:00Z,58.71439393939394,mean of 1 September to 5 November (F),2020
+noaa_grid_weather_daily,iso:isone,"temperature_f, mean",2021-09-01T00:00:00Z,62.50659090909092,mean of 1 September to 5 November (F),2021
+noaa_grid_weather_daily,iso:isone,"temperature_f, mean",2022-09-01T00:00:00Z,60.097,mean of 1 September to 5 November (F),2022
+noaa_grid_weather_daily,iso:isone,"temperature_f, mean",2023-09-01T00:00:00Z,60.64303125,mean of 1 September to 5 November (F),2023
+noaa_grid_weather_daily,iso:isone,"temperature_f, mean",2024-09-01T00:00:00Z,60.11807575757576,mean of 1 September to 5 November (F),2024
+noaa_grid_weather_daily,iso:isone,"temperature_f, mean",2025-09-01T00:00:00Z,58.9775737704918,mean of 1 September to 5 November (F),2025
+noaa_grid_weather_daily,iso:isone,"temperature_f, mean",2026-09-01T00:00:00Z,59.81677272727273,mean of 1 September to 5 November (F),2026
+noaa_grid_weather_daily,iso:miso,"temperature_f, mean",2019-09-01T00:00:00Z,59.55315151515151,mean of 1 September to 5 November (F),2019
+noaa_grid_weather_daily,iso:miso,"temperature_f, mean",2020-09-01T00:00:00Z,56.83701515151515,mean of 1 September to 5 November (F),2020
+noaa_grid_weather_daily,iso:miso,"temperature_f, mean",2021-09-01T00:00:00Z,62.06415151515152,mean of 1 September to 5 November (F),2021
+noaa_grid_weather_daily,iso:miso,"temperature_f, mean",2022-09-01T00:00:00Z,60.304469696969704,mean of 1 September to 5 November (F),2022
+noaa_grid_weather_daily,iso:miso,"temperature_f, mean",2023-09-01T00:00:00Z,60.69624242424243,mean of 1 September to 5 November (F),2023
+noaa_grid_weather_daily,iso:miso,"temperature_f, mean",2024-09-01T00:00:00Z,63.439454545454545,mean of 1 September to 5 November (F),2024
+noaa_grid_weather_daily,iso:miso,"temperature_f, mean",2025-09-01T00:00:00Z,61.44846031746032,mean of 1 September to 5 November (F),2025
+noaa_grid_weather_daily,iso:miso,"temperature_f, mean",2026-09-01T00:00:00Z,64.36527272727272,mean of 1 September to 5 November (F),2026
+noaa_grid_weather_daily,iso:nyiso,"temperature_f, mean",2019-09-01T00:00:00Z,63.276803030303036,mean of 1 September to 5 November (F),2019
+noaa_grid_weather_daily,iso:nyiso,"temperature_f, mean",2020-09-01T00:00:00Z,62.369409090909095,mean of 1 September to 5 November (F),2020
+noaa_grid_weather_daily,iso:nyiso,"temperature_f, mean",2021-09-01T00:00:00Z,65.43287878787878,mean of 1 September to 5 November (F),2021
+noaa_grid_weather_daily,iso:nyiso,"temperature_f, mean",2022-09-01T00:00:00Z,62.6579696969697,mean of 1 September to 5 November (F),2022
+noaa_grid_weather_daily,iso:nyiso,"temperature_f, mean",2023-09-01T00:00:00Z,63.54848484848485,mean of 1 September to 5 November (F),2023
+noaa_grid_weather_daily,iso:nyiso,"temperature_f, mean",2024-09-01T00:00:00Z,63.68169696969697,mean of 1 September to 5 November (F),2024
+noaa_grid_weather_daily,iso:nyiso,"temperature_f, mean",2025-09-01T00:00:00Z,62.53453125,mean of 1 September to 5 November (F),2025
+noaa_grid_weather_daily,iso:nyiso,"temperature_f, mean",2026-09-01T00:00:00Z,63.72134848484849,mean of 1 September to 5 November (F),2026
+noaa_grid_weather_daily,iso:pjm,"temperature_f, mean",2019-09-01T00:00:00Z,63.25389393939393,mean of 1 September to 5 November (F),2019
+noaa_grid_weather_daily,iso:pjm,"temperature_f, mean",2020-09-01T00:00:00Z,61.212954545454544,mean of 1 September to 5 November (F),2020
+noaa_grid_weather_daily,iso:pjm,"temperature_f, mean",2021-09-01T00:00:00Z,64.74772727272727,mean of 1 September to 5 November (F),2021
+noaa_grid_weather_daily,iso:pjm,"temperature_f, mean",2022-09-01T00:00:00Z,62.23086363636364,mean of 1 September to 5 November (F),2022
+noaa_grid_weather_daily,iso:pjm,"temperature_f, mean",2023-09-01T00:00:00Z,63.56877272727272,mean of 1 September to 5 November (F),2023
+noaa_grid_weather_daily,iso:pjm,"temperature_f, mean",2024-09-01T00:00:00Z,64.66615151515153,mean of 1 September to 5 November (F),2024
+noaa_grid_weather_daily,iso:pjm,"temperature_f, mean",2025-09-01T00:00:00Z,63.27503125,mean of 1 September to 5 November (F),2025
+noaa_grid_weather_daily,iso:pjm,"temperature_f, mean",2026-09-01T00:00:00Z,65.28251515151514,mean of 1 September to 5 November (F),2026
+noaa_grid_weather_daily,iso:spp,"temperature_f, mean",2019-09-01T00:00:00Z,63.33569696969697,mean of 1 September to 5 November (F),2019
+noaa_grid_weather_daily,iso:spp,"temperature_f, mean",2020-09-01T00:00:00Z,60.57478787878788,mean of 1 September to 5 November (F),2020
+noaa_grid_weather_daily,iso:spp,"temperature_f, mean",2021-09-01T00:00:00Z,65.97633333333333,mean of 1 September to 5 November (F),2021
+noaa_grid_weather_daily,iso:spp,"temperature_f, mean",2022-09-01T00:00:00Z,65.50878787878787,mean of 1 September to 5 November (F),2022
+noaa_grid_weather_daily,iso:spp,"temperature_f, mean",2023-09-01T00:00:00Z,65.07606060606061,mean of 1 September to 5 November (F),2023
+noaa_grid_weather_daily,iso:spp,"temperature_f, mean",2024-09-01T00:00:00Z,67.42551515151514,mean of 1 September to 5 November (F),2024
+noaa_grid_weather_daily,iso:spp,"temperature_f, mean",2025-09-01T00:00:00Z,66.5335625,mean of 1 September to 5 November (F),2025
+noaa_grid_weather_daily,iso:spp,"temperature_f, mean",2026-09-01T00:00:00Z,70.6340606060606,mean of 1 September to 5 November (F),2026

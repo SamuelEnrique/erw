@@ -1,0 +1,12 @@
+# Chain 920, q1028: Which American power plant gave off the most carbon dioxide in eGRID's newest year, and how much?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:10:13Z
+# Careful: In part: EPA's eGRID2023, each plant's carbon dioxide (short tons) in 2023, the newest year eGRID holds.
+# egrid_power_plants: Retrieved: 20261021T183052Z (UTC) by warehouse/connectors/egrid.py
+# egrid_power_plants: Source: epa:egrid U.S. Environmental Protection Agency, Emissions & Generation Resource Integrated Database (eGRID2023), plant sheet PLNT23, https://www.epa.gov/egrid/download-data
+# egrid_power_plants: File holds 12612 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+egrid_power_plants,egrid:James H Miller Jr,co2_tons,2023-01-01T00:00:00Z,18109178.3,2023 (short tons),"James H Miller Jr, AL"
+egrid_power_plants,egrid:Labadie,co2_tons,2023-01-01T00:00:00Z,16829998.549,2023 (short tons),"Labadie, MO"
+egrid_power_plants,egrid:Gen J M Gavin,co2_tons,2023-01-01T00:00:00Z,14701693.142,2023 (short tons),"Gen J M Gavin, OH"
+egrid_power_plants,egrid:Martin Lake,co2_tons,2023-01-01T00:00:00Z,13996318.363,2023 (short tons),"Martin Lake, TX"
+egrid_power_plants,egrid:Oak Grove,co2_tons,2023-01-01T00:00:00Z,13433250.18,2023 (short tons),"Oak Grove, TX"

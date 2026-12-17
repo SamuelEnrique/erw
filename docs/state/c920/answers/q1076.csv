@@ -1,0 +1,24 @@
+# Chain 920, q1076: What was the strongest earthquake in the oil fields of Texas and Oklahoma from 1 January to 21 October 2026, against each year's strongest since 2010?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:57:20Z
+# Careful: USGS ComCat earthquakes of magnitude 2.5 and up whose place names Texas or Oklahoma, 1 January to 21 October of each year (UTC); a tie goes to the earlier quake.
+# usgs_comcat_earthquakes_south_central: Retrieved: 20261023T233030Z (UTC) by warehouse/connectors/usgs_earthquakes.py; the answer retrieved 2026-10-23T22:27:51Z, last modified 2026-10-23T22:27:43Z
+# usgs_comcat_earthquakes_south_central: Source: usgs:comcat U.S. Geological Survey (USGS) Earthquake Hazards Program, ANSS Comprehensive Earthquake Catalog (ComCat), FDSN event web service, https://earthquake.usgs.gov/fdsnws/event/1/
+# usgs_comcat_earthquakes_south_central: File holds 16000 rows, one snapshot; the previous file held 16000 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2010-10-13T14:06:30Z,4.4,"the strongest, 1 January to 21 October",2010
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2011-10-20T12:24:41Z,4.8,"the strongest, 1 January to 21 October",2011
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2012-05-17T08:12:00Z,4.8,"the strongest, 1 January to 21 October",2012
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2013-04-16T06:56:29Z,4.4,"the strongest, 1 January to 21 October",2013
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2014-08-19T12:41:35Z,4.4,"the strongest, 1 January to 21 October",2014
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2015-07-27T18:12:15Z,4.5,"the strongest, 1 January to 21 October",2015
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2016-09-03T12:02:44Z,5.8,"the strongest, 1 January to 21 October",2016
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2017-09-08T02:26:23Z,4.3,"the strongest, 1 January to 21 October",2017
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2018-04-07T12:16:03Z,4.6,"the strongest, 1 January to 21 October",2018
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2019-05-17T20:33:15Z,4.4,"the strongest, 1 January to 21 October",2019
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2020-03-26T15:16:27Z,5.0,"the strongest, 1 January to 21 October",2020
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2021-04-14T23:54:02Z,4.3,"the strongest, 1 January to 21 October",2021
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2022-01-31T17:10:21Z,4.5,"the strongest, 1 January to 21 October",2022
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2023-02-16T10:29:04Z,4.7,"the strongest, 1 January to 21 October",2023
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2024-07-26T14:28:29Z,5.1,"the strongest, 1 January to 21 October",2024
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2025-02-15T05:23:21Z,5.0,"the strongest, 1 January to 21 October",2025
+usgs_comcat_earthquakes_south_central,usgs_comcat,"x_magnitude, max",2026-07-23T10:21:43Z,5.0,"the strongest, 1 January to 21 October",2026

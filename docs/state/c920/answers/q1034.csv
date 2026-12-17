@@ -1,0 +1,37 @@
+# Chain 920, q1034: How much natural gas did America's power plants burn in the weeks of June to August 2026, against the same weeks of each year held?
+# Built by docs/state/c920/answers/build_bb.py, 2026-12-16T23:10:13Z
+# Careful: In part: the ERW's gas balance holds the power burn by month, to July 2026, so June and July of each year from 2001 (MMcf).
+# gas_balance_weekly: Retrieved: 20261106T082834Z (UTC), computed from the tables held; no request was made.
+# gas_balance_weekly: Source: eia:natural-gas U.S. Energy Information Administration, Weekly Natural Gas Storage Report and Natural Gas Monthly
+# gas_balance_weekly: File holds 40507 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2001-06-01T00:00:00Z,1127244.0,June and July (MMcf),2001
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2002-06-01T00:00:00Z,1284828.0,June and July (MMcf),2002
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2003-06-01T00:00:00Z,1065868.0,June and July (MMcf),2003
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2004-06-01T00:00:00Z,1134541.0,June and July (MMcf),2004
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2005-06-01T00:00:00Z,1371137.0,June and July (MMcf),2005
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2006-06-01T00:00:00Z,1493191.0,June and July (MMcf),2006
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2007-06-01T00:00:00Z,1388988.0,June and July (MMcf),2007
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2008-06-01T00:00:00Z,1447475.0,June and July (MMcf),2008
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2009-06-01T00:00:00Z,1420814.0,June and July (MMcf),2009
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2010-06-01T00:00:00Z,1602847.0,June and July (MMcf),2010
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2011-06-01T00:00:00Z,1637989.0,June and July (MMcf),2011
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2012-06-01T00:00:00Z,1961569.0,June and July (MMcf),2012
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2013-06-01T00:00:00Z,1648274.0,June and July (MMcf),2013
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2014-06-01T00:00:00Z,1564053.0,June and July (MMcf),2014
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2015-06-01T00:00:00Z,1932017.0,June and July (MMcf),2015
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2016-06-01T00:00:00Z,2110276.0,June and July (MMcf),2016
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2017-06-01T00:00:00Z,1932861.0,June and July (MMcf),2017
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2018-06-01T00:00:00Z,2176068.0,June and July (MMcf),2018
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2019-06-01T00:00:00Z,2245229.0,June and July (MMcf),2019
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2020-06-01T00:00:00Z,2386898.0,June and July (MMcf),2020
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2021-06-01T00:00:00Z,2325530.0,June and July (MMcf),2021
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2022-06-01T00:00:00Z,2549496.0,June and July (MMcf),2022
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2023-06-01T00:00:00Z,2652371.0,June and July (MMcf),2023
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2024-06-01T00:00:00Z,2766089.0,June and July (MMcf),2024
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2025-06-01T00:00:00Z,2705145.0,June and July (MMcf),2025
+gas_balance_weekly,gas_balance:US,"power_burn, sum",2026-06-01T00:00:00Z,2730010.0,June and July (MMcf),2026
+gas_balance_weekly,gas_balance:US,power_burn,2001-07-01T00:00:00Z,634425.0,the month (MMcf),2001-07
+gas_balance_weekly,gas_balance:US,power_burn,2024-07-01T00:00:00Z,1527648.0,the month (MMcf),2024-07
+gas_balance_weekly,gas_balance:US,power_burn,2025-07-01T00:00:00Z,1493789.0,the month (MMcf),2025-07
+gas_balance_weekly,gas_balance:US,power_burn,2026-07-01T00:00:00Z,1531221.0,the month (MMcf),2026-07

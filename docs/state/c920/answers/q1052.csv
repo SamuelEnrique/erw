@@ -1,0 +1,21 @@
+# Chain 920, q1052: How much of Portugal's electricity came from the sun from 1 January to 21 October 2026, against the same span of 2025?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:35:36Z
+# Careful: Energy-Charts' public net power from the sun and the load in Portugal, hourly means summed (MWh) over the UTC hours from 1 January to 21 October of each year from 2020.
+# energy_charts_portugal_power: Retrieved: 20261024T051350Z (UTC) by warehouse/connectors/energy_charts_portugal.py; the answers retrieved 2020 2026-10-24T05:08:12Z; 2021 2026-10-24T05:08:46Z; 2022 2026-10-24T05:09:20Z; 2023 2026-10-24T05:09:55Z; 2024 2026-10-24T05:10:29Z; 2025 2026-10-24T05:11:03Z; 2026 2026-10-24T05:11:38Z
+# energy_charts_portugal_power: Source: energy_charts:public_power_pt Energy-Charts.info (Fraunhofer ISE), API, public_power, country pt, https://api.energy-charts.info/
+# energy_charts_portugal_power: File holds 725799 rows, 2020-01-01T00:00:00Z to 2026-10-22T22:00:00Z. This run wrote 725799 rows: 725799 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+energy_charts_portugal_power,energy_charts,"solar, sum",2020-01-01T00:00:00Z,1098679.0,solar (MWh),2020
+energy_charts_portugal_power,energy_charts,"load, sum",2020-01-01T00:00:00Z,38773612.1,load (MWh),2020
+energy_charts_portugal_power,energy_charts,"solar, sum",2021-01-01T00:00:00Z,1453092.7,solar (MWh),2021
+energy_charts_portugal_power,energy_charts,"load, sum",2021-01-01T00:00:00Z,39392820.9,load (MWh),2021
+energy_charts_portugal_power,energy_charts,"solar, sum",2022-01-01T00:00:00Z,2229567.5,solar (MWh),2022
+energy_charts_portugal_power,energy_charts,"load, sum",2022-01-01T00:00:00Z,40394232.7,load (MWh),2022
+energy_charts_portugal_power,energy_charts,"solar, sum",2023-01-01T00:00:00Z,3155493.1,solar (MWh),2023
+energy_charts_portugal_power,energy_charts,"load, sum",2023-01-01T00:00:00Z,40288915.6,load (MWh),2023
+energy_charts_portugal_power,energy_charts,"solar, sum",2024-01-01T00:00:00Z,4211030.7,solar (MWh),2024
+energy_charts_portugal_power,energy_charts,"load, sum",2024-01-01T00:00:00Z,41089607.9,load (MWh),2024
+energy_charts_portugal_power,energy_charts,"solar, sum",2025-01-01T00:00:00Z,5407301.6,solar (MWh),2025
+energy_charts_portugal_power,energy_charts,"load, sum",2025-01-01T00:00:00Z,42076461.8,load (MWh),2025
+energy_charts_portugal_power,energy_charts,"solar, sum",2026-01-01T00:00:00Z,5904231.7,solar (MWh),2026
+energy_charts_portugal_power,energy_charts,"load, sum",2026-01-01T00:00:00Z,43415889.6,load (MWh),2026

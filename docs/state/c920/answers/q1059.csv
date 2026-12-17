@@ -1,0 +1,15 @@
+# Chain 920, q1059: How much of Denmark's electricity came from coal in 2025, against 1990?
+# Built by docs/state/c920/answers/build_bc.py, 2026-12-16T23:35:36Z
+# Careful: Refused as asked: Statistics Denmark's supply held is production, imports, wind, hydro and the sun, not coal. Production other than wind, hydro and the sun (coal, gas, oil, biomass and waste together) is given, with its share of production.
+# dst_dk_electricity_supply_annual: Retrieved: 20261025T221830Z (UTC) by warehouse/connectors/dst_energy_account.py; the extract retrieved 2026-10-25T22:15:24Z
+# dst_dk_electricity_supply_annual: Source: dst:statbank_ene1ht Statistics Denmark, StatBank table ENE1HT, Energy Account in specific units (detailed table), supply
+# dst_dk_electricity_supply_annual: File holds 360 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+dst_dk_electricity_supply_annual,dst_ene:dk,electricity_production,1990-01-01T00:00:00Z,24012000.0,electricity_production,1990
+dst_dk_electricity_supply_annual,dst_ene:dk,wind_power_supply,1990-01-01T00:00:00Z,610000.0,wind_power_supply,1990
+dst_dk_electricity_supply_annual,dst_ene:dk,hydro_power_supply,1990-01-01T00:00:00Z,28000.0,hydro_power_supply,1990
+dst_dk_electricity_supply_annual,dst_ene:dk,solar_power_supply,1990-01-01T00:00:00Z,0.0,solar_power_supply,1990
+dst_dk_electricity_supply_annual,dst_ene:dk,electricity_production,2025-01-01T00:00:00Z,33038000.0,electricity_production,2025
+dst_dk_electricity_supply_annual,dst_ene:dk,wind_power_supply,2025-01-01T00:00:00Z,19078000.0,wind_power_supply,2025
+dst_dk_electricity_supply_annual,dst_ene:dk,hydro_power_supply,2025-01-01T00:00:00Z,14000.0,hydro_power_supply,2025
+dst_dk_electricity_supply_annual,dst_ene:dk,solar_power_supply,2025-01-01T00:00:00Z,4491000.0,solar_power_supply,2025

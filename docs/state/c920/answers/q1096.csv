@@ -1,0 +1,24 @@
+# Chain 920, q1096: How much electricity did Britain's offshore wind make in April to June 2026, against the same quarter of each year held?
+# Built by docs/state/c920/answers/build_be.py, 2026-12-17T00:16:51Z
+# Careful: DESNZ Energy Trends 6.1: UK offshore wind generation (MWh) in the second quarter of each year held; capacity (MW) is seabed and floating offshore wind together.
+# desnz_uk_renewables_quarterly: Retrieved: 20261024T015904Z (UTC) by warehouse/connectors/desnz_renewables.py; the workbook retrieved 2026-10-24T00:55:17Z, last modified 2026-09-28T13:57:33Z
+# desnz_uk_renewables_quarterly: Source: desnz:energy_trends_6_1 UK Department for Energy Security and Net Zero, Energy Trends section 6: renewables, table ET 6.1, https://www.gov.uk/government/statistics/energy-trends-section-6-renewables
+# desnz_uk_renewables_quarterly: File holds 1982 rows, 2010-01-01T00:00:00Z to 2026-04-01T00:00:00Z. This run wrote 1982 rows: 0 new, 1982 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2010-04-01T00:00:00Z,460440.0,April to June (MWh),2010
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2011-04-01T00:00:00Z,1128610.0,April to June (MWh),2011
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2012-04-01T00:00:00Z,1649950.0,April to June (MWh),2012
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2013-04-01T00:00:00Z,2614920.0,April to June (MWh),2013
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2014-04-01T00:00:00Z,2092070.0,April to June (MWh),2014
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2015-04-01T00:00:00Z,3577580.0,April to June (MWh),2015
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2016-04-01T00:00:00Z,3252210.0,April to June (MWh),2016
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2017-04-01T00:00:00Z,3991540.0,April to June (MWh),2017
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2018-04-01T00:00:00Z,4727010.0,April to June (MWh),2018
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2019-04-01T00:00:00Z,5936170.0,April to June (MWh),2019
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2020-04-01T00:00:00Z,7311330.0,April to June (MWh),2020
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2021-04-01T00:00:00Z,6215670.0,April to June (MWh),2021
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2022-04-01T00:00:00Z,8900270.0,April to June (MWh),2022
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2023-04-01T00:00:00Z,8578140.0,April to June (MWh),2023
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2024-04-01T00:00:00Z,9994700.0,April to June (MWh),2024
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2025-04-01T00:00:00Z,10479930.0,April to June (MWh),2025
+desnz_uk_renewables_quarterly,desnz_et61:offshore_wind,generated,2026-04-01T00:00:00Z,11227210.0,April to June (MWh),2026

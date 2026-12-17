@@ -1,0 +1,26 @@
+# Chain 920, q1077: How much electricity did Canada sell to the US from January to July 2026, against the same months of each year held?
+# Built by docs/state/c920/answers/build_bd.py, 2026-12-16T23:57:20Z
+# Careful: Statistics Canada's electricity supply and disposition (table 25-10-0016): Canada's deliveries to the US (MWh), January to July of each year held.
+# statcan_electricity_trade_monthly: Retrieved: 20261024T074632Z (UTC) by warehouse/connectors/statcan_electricity_trade.py; the file retrieved 2026-10-24T07:22:19Z
+# statcan_electricity_trade_monthly: Source: statcan:25-10-0016-01 Statistics Canada, Table 25-10-0016-01, Electric power generation, monthly receipts, deliveries and availability, https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2510001601
+# statcan_electricity_trade_monthly: File holds 25215 rows, one snapshot; the previous file held 25215 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2008-01-01T00:00:00Z,36004607.0,January to July (MWh),2008
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2009-01-01T00:00:00Z,28696721.0,January to July (MWh),2009
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2010-01-01T00:00:00Z,29100310.0,January to July (MWh),2010
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2011-01-01T00:00:00Z,30906697.0,January to July (MWh),2011
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2012-01-01T00:00:00Z,33915138.0,January to July (MWh),2012
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2013-01-01T00:00:00Z,36398232.0,January to July (MWh),2013
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2014-01-01T00:00:00Z,33216325.0,January to July (MWh),2014
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2015-01-01T00:00:00Z,40144340.0,January to July (MWh),2015
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2016-01-01T00:00:00Z,41746011.0,January to July (MWh),2016
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2017-01-01T00:00:00Z,43400221.0,January to July (MWh),2017
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2018-01-01T00:00:00Z,37281263.0,January to July (MWh),2018
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2019-01-01T00:00:00Z,33338641.0,January to July (MWh),2019
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2020-01-01T00:00:00Z,39383884.0,January to July (MWh),2020
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2021-01-01T00:00:00Z,36331574.0,January to July (MWh),2021
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2022-01-01T00:00:00Z,37724901.0,January to July (MWh),2022
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2023-01-01T00:00:00Z,32883760.0,January to July (MWh),2023
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2024-01-01T00:00:00Z,20474303.0,January to July (MWh),2024
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2025-01-01T00:00:00Z,21676173.0,January to July (MWh),2025
+statcan_electricity_trade_monthly,statcan_trade:ca,"deliveries_us, sum",2026-01-01T00:00:00Z,28900562.0,January to July (MWh),2026
