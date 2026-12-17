@@ -159,7 +159,8 @@ def main():
                          ("table37", "table38", "mend 38: rows of table37 not in table38"),
                          ("table38", "table39", "mend 39: rows of table38 not in table39"),
                          ("table39", "table40", "mend 40: rows of table39 not in table40"),
-                         ("table40", "table41", "mend 41: rows of table40 not in table41")):
+                         ("table40", "table41", "mend 41: rows of table40 not in table41"),
+                         ("table41", "table42", "mend 42: rows of table41 not in table42")):
         pa, pb = (os.path.join(HERE, x, "large_load_utility_filings.csv") for x in (a_, b_))
         if os.path.exists(pa) and os.path.exists(pb):
             ka, kb = keyset(pa), keyset(pb)
@@ -232,7 +233,9 @@ def main():
         add("tests of mend 39", a39, f"tests/{tf}, class TestMendThirtyNine")
         a40 = src.split("class TestMendFortyOne")[0].count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31 - a32 - a33 - a34 - a35 - a36 - a37 - a38 - a39
         add("tests of mend 40", a40, f"tests/{tf}, class TestMendForty")
-        add("tests of mend 41", src.count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31 - a32 - a33 - a34 - a35 - a36 - a37 - a38 - a39 - a40, f"tests/{tf}, class TestMendFortyOne")
+        a41 = src.split("class TestMendFortyTwo")[0].count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31 - a32 - a33 - a34 - a35 - a36 - a37 - a38 - a39 - a40
+        add("tests of mend 41", a41, f"tests/{tf}, class TestMendFortyOne")
+        add("tests of mend 42", src.count("def test_") - a13 - a14 - a15 - a16 - a17 - a18 - a19 - a20 - a21 - a22 - a23 - a24 - a25 - a26 - a27 - a28 - a29 - a30 - a31 - a32 - a33 - a34 - a35 - a36 - a37 - a38 - a39 - a40 - a41, f"tests/{tf}, class TestMendFortyTwo")
     # tests
     tt = open(os.path.join(HERE, "tests_final.out"), encoding="utf-8").read() if os.path.exists(os.path.join(HERE, "tests_final.out")) else ""
     m = re.search(r"(\d+) passed", tt)

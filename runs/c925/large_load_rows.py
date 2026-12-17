@@ -577,6 +577,9 @@ def place(s, ctx, pos, slug, ops, ul):
     if named and re.search(r"\btraditional electric operating companies\b", s):  # session 26023: Southern's companies together
         named = None
     s_st = re.sub(r"\b(?:primarily|mostly|largely) in (?:[A-Z][a-z]+(?: [A-Z][a-z]+)?(?:,? and |, )?)+", " ", s)  # 26023: where most of it is
+    for m42 in re.finditer(r"\b(?:[A-Z][a-z]+ )?[A-Z][a-z]+ demand up \d+%\s*to\s*~?\s*[\d.,]+", s_st):  # 26023: mend 42
+        if not m42.start() <= pos <= m42.end() + 1:
+            s_st = s_st[:m42.start()] + " " * (m42.end() - m42.start()) + s_st[m42.end():]
     sts = [code for nm, code in STATES.items() if re.search(r"(?<!West )\b" + nm + r"\b(?! Power| Electric| Public| Energy| Gas| Utilities| Edison)", s_st)]
     par = ul.get(slug, {})
     pst = [x for x in par.get("states", "").split(";") if x]

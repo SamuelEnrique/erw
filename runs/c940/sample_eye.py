@@ -29,7 +29,8 @@ if "--exclude" in a:
 gen = [r for r in gen if r["event_id"] not in ex_ids]
 rnd = random.Random(seed)
 kept = rnd.sample(gen, 60)
-dropped = rnd.sample(sorted(h for h in sent if h not in used and h not in ex_sha), 60)
+pool = sorted(h for h in sent if h not in used and h not in ex_sha)
+dropped = rnd.sample(pool, min(60, len(pool)))  # session 26023: by the twelfth draw only 10 were left unread
 with open(os.path.join(out, "kept_60.csv"), "w", newline="", encoding="utf-8") as f:
     w = csv.writer(f, lineterminator="\n")
     w.writerow(["n", "event_id", "slug", "filed", "mw", "status", "stage_words", "date_words", "parties", "state", "load_kind", "whose", "verdict", "note"])

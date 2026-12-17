@@ -450,5 +450,11 @@ class TestMendFortyOne(unittest.TestCase):  # session 26023, the state field
         self.assertEqual((r["69"]["x_state"], r["69"]["x_state_basis"]), ("", "not stated"))
 
 
+class TestMendFortyTwo(unittest.TestCase):  # session 26023, eye read 12 (K47)
+    def test_a_states_demand_clause_keeps_its_state(self):  # FirstEnergy's release of 28 July 2026
+        r, _ = read(find("firstenergy", "with contracted demand at 6.4 GW; West Virginia demand up 137%", filed="2026-07-28"))
+        self.assertEqual((r["6.4"]["x_state"], r["4.3"]["x_state"]), ("", "WV"))
+
+
 if __name__ == "__main__":
     unittest.main()
