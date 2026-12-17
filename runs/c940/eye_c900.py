@@ -1,7 +1,7 @@
 """Chain 940 (session 26023): an eye-read draw of the rows chain 900's readers gave (Exelon's, FirstEnergy's and PG&E's
 decks, NorthWestern's request sentences). Each row is printed with its reader's measure words and the places in the
 kept raw text of its document where its figure as written appears, so it can be read by eye.
-    python -I runs/c940/eye_c900.py TABLE_DIR OUT_DIR [--seed N] [--n 60] [--cells-only]
+    python -I runs/c940/eye_c900.py TABLE_DIR OUT_DIR [--seed N] [--n 60] [--cells-only] [--never-drawn [--readers A,B]]
 No request, no model."""
 import csv, glob, gzip, html, os, random, re, sys
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -18,6 +18,15 @@ if "--cells-only" in a:  # C940-304: only FirstEnergy's and PG&E's rows that eye
     seen = {r["event_id"] for r in csv.DictReader(open(os.path.join(HERE, "eye17", "kept_c900.csv"), encoding="utf-8"))}
     rows = [r for r in rows if r["x_reader"].startswith(("runs/c900/sec_pipe/fe_pipeline.py", "runs/c900/pge_slides.py")) and r["event_id"] not in seen]
     print(f"rows checked only against their cells: {len(rows)}")
+if "--never-drawn" in a:  # C940-312: the rows no eye read has drawn (no kept_c900.csv or kept_60_sample.csv names them)
+    seen = set()
+    for p in glob.glob(os.path.join(HERE, "eye*", "kept_c900.csv")) + glob.glob(os.path.join(HERE, "eye*", "kept_60_sample.csv")):
+        seen |= {r.get("event_id") for r in csv.DictReader(open(p, encoding="utf-8"))}  # an early draw named rows otherwise
+    rows = [r for r in rows if r["event_id"] not in seen]
+    if "--readers" in a:  # comma-separated starts of x_reader, e.g. runs/c900/sec_pipe/exelon_pipeline.py
+        keep = tuple(a[a.index("--readers") + 1].split(","))
+        rows = [r for r in rows if r["x_reader"].startswith(keep)]
+    print(f"rows no eye read has drawn: {len(rows)}")
 draw = random.Random(seed).sample(rows, min(n, len(rows)))
 cache = {}
 def text(url):

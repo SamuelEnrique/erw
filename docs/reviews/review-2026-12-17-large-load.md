@@ -37,6 +37,17 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 20:39 UTC
+
+- **C940-312, the rows of table133 no eye read had drawn, read (eye read 108, `runs/c940/eye108/`; `eye_c900.py --never-drawn`): 6 rows, 4 right, 2 not sure (Q4); every row of the table has now been read by eye at least once.**
+  - The draws take only the generic reader's rows; 238 rows of table133 have no settled verdict: 19 "none named" rows and the rows of chain 900's readers and NorthWestern's release sentences. Eye reads 18 and 19 (on table60) read FirstEnergy's 131 deck rows and 27 of Exelon's 29 and 13 of NorthWestern's 16 by their words (matched by company, date and figure, since those reads name no event id); PG&E's 42 were cell-checked (eye reads 17 and 103). The six left, read now against the kept raw text:
+    - Exelon, 30 October 2024: "11+ GW of identified potential data center growth within Exelon's service territory", asked, right.
+    - Exelon, 30 July 2026: "Future Pipeline ~25 GW" (ComEd ~17 GW and MidAtlantic ~8 GW beside it on the slide), asked, right.
+    - NorthWestern, 31 July 2025: "growth of up to 400 megawatts or more by 2030" for data centers "being developed in Montana", asked, MT, right.
+    - NorthWestern, 30 July 2026 ("approximately 1,500 megawatts") and 5 November 2026 ("approximately 1,250 megawatts or more by 2030", after "Our previously disclosed development agreement with Sabey Data Centers has been terminated"): under agreement by "development agreements", not sure (Q4).
+    - FirstEnergy, 27 October 2026: "WV Pipeline demand increased ~6x to ~6 GW", asked, WV, right (a deck figure the generic reader takes beside chain 900's).
+  - `eye_c900.py` gains `--never-drawn` and `--readers` (`runs/c940/eye_c900.before108.py` kept). The 19 "none named" rows carry no figure.
+
 ## 20:37 UTC
 
 - **C940-311, eye read 107 (table133, seed 94107; `runs/c940/eye107/`), written before the settled verdicts were opened: no mend.**
