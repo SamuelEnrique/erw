@@ -231,6 +231,8 @@ def load_kind(before, after, s, ctx):
     """Which load the figure is, by its own words: the words after it first (100 characters), then before it, then the
     sentence. Other load is looked for before data centers, so 'non-data center customers' is not read as data centers."""
     lab = re.search(r"(" + NONDC.pattern + r"|utility\s*(?:\+|&|and)\s*government)[\s~+>]*$", before[-30:], re.I)  # session 26023 (mend 67)
+    if not lab and REQ_TABLE.search(s):  # session 26023 (mend 76): "Utility + Government 93 3 GW", a row of "Active Requests Load"
+        lab = re.search(r"(" + NONDC.pattern + r"|utility\s*(?:\+|&|and)\s*government)\s+(?!(?:19|20)\d\d\b)\d{1,4}\s+$", before[-34:], re.I)
     if lab:  # a slide label of other load right before the figure is its own, before the words after it
         return f"not data centers (the label right before it: {lab.group(1)})"
     glab = re.search(r"\b(government|utility|crypto\w*|oil\s*(?:\+|&|and)\s*gas|other large[- ]loads?)\s*:\s*\d[\d,]*\s+requests?\s+totaling(?:\s+to)?\s*[~]?$",
@@ -324,6 +326,10 @@ def in_fig_bullet(s, end, fb):
     return bool(bs) and not BULLET_SYM.search(s, max(bs) + 1, end)
 
 
+REQ_TABLE = re.compile(r"\bActive\s+R\s?equests\s+Load\b")  # session 26023 (mend 76): Oncor's table heading
+REQ_ROW = re.compile(r"(?:Data\s?Cen\s?ter\s*/\s*IT|Oil\s*\+\s*Gas|Utility\s*\+\s*Government|Manufacturing|Other)\s+(?!(?:19|20)\d\d\b)\d{1,4}\s+$")
+
+
 def stage_of(before, after, s, ctx, pos=None, others=(), prev_fig=False, next_fig=False, inherit=None, exclude=()):
     """The stage words that belong to the figure: the closer of the first after it and the last before it, both inside
     its own segment (after it on a tie); else the nearest in the sentence; else the last in the sentences before it."""
@@ -361,6 +367,8 @@ def stage_of(before, after, s, ctx, pos=None, others=(), prev_fig=False, next_fi
             h = a  # session 26023 (eye9 K19, K33): the stage of the figure's own bullet, not the bullet's before it
         return h[1], h[2], "the sentence"
     tail = before[cut_b[-1]:] if cut_b else before
+    if pos is not None and REQ_ROW.search(s[:pos]) and REQ_TABLE.search(s[:pos]) and "asked" not in exclude:
+        return "asked", REQ_TABLE.search(s[:pos]).group(0), "the table's heading"  # session 26023 (mend 76): a row of the table
     if inherit and inherit[0] != "not stated" and inherit[2] != "the chart's label in its place" and not (pos is not None and BULLET_SYM.search(before) and in_fig_bullet(s, pos - len(before), fb)) and \
             not re.search(r"\b(?:load|demand)\b[^.;]{0,40}\b(?:is|are|will|expected)\b", tail, re.I) and \
             not (inherit[0] == "in service" and re.match(r"\s*(?:[\w-]+\s+){0,3}?(?:expected|scheduled|planned|anticipated|will)\b", after, re.I)):  # 26008, 26010  # "175 MW ... with growth of up to 1,100 MW": the figure before it's stage

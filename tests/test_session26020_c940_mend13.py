@@ -722,5 +722,18 @@ class TestMendSeventyFour(unittest.TestCase):  # session 26023, eye reads 28 K24
         self.assertNotEqual(R.stage_of("Q2 ", " ", s, "", 3)[2], "the chart's label in its place")
 
 
+class TestMendSeventySix(unittest.TestCase):  # session 26023, the re-read of rows whose reading was never read right
+    def test_rows_of_an_active_requests_table(self):  # Oncor, 26 February 2026: "Oil + Gas 114 4 GW"
+        r, _ = read(find("sempra", "Oncor LC&I queue nearly doubled year-over-year to 273 GW", filed="2026-02-26"))
+        self.assertEqual(r["4"]["status"], "asked")
+        self.assertTrue(r["4"]["x_load_kind"].startswith("not data centers (the label right before it: Oil + Gas)"))
+
+    def test_the_count_does_not_hide_the_label(self):  # Oncor, 5 November 2025: "Utility + Government 93 3 GW Manufacturing"
+        r, _ = read(find("sempra", "Active Requests Load Data Cen", filed="2025-11-05"))
+        self.assertTrue(r["3"]["x_load_kind"].startswith("not data centers (the label right before it: Utility + Government)"))
+        s = "Active Requests Load Manufacturing 2025 6 GW"  # a year is not a count
+        self.assertFalse(R.load_kind("Active Requests Load Manufacturing 2025 ", " GW", s, "").startswith("not data centers (the label right before"))
+
+
 if __name__ == "__main__":
     unittest.main()
