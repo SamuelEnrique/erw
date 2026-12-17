@@ -34,6 +34,16 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:00 UTC
+
+- **C940-115, eye read 35 (a draw of all of table74, seed 94035): no mend** (`runs/c940/eye35/`):
+  - Kept rows: 58 of 60 right; both others are Known limits kinds.
+    - K47 not right: Oncor's 26 GW by 2040.
+    - K24 not sure: CenterPoint's 8 GW beside firmly committed load.
+  - Mend 74's rows came up twice (K16, K54) and read right.
+  - Dropped sentences: 60 of 60 right.
+  - Over the last five draws (31 to 35): 292 of 300 rows and 299 of 300 sentences right. Every row or sentence not right is a Known limits kind.
+
 ## 13:59 UTC
 
 - **C940-114, eye read 34 (a draw of all of table74, seed 94034): no mend** (`runs/c940/eye34/`):
