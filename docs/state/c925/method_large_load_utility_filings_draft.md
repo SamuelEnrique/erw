@@ -112,7 +112,9 @@ Their rows come from those readers (`x_reader`); their 10-Qs and 10-Ks are read 
 print each stage's megawatts without a unit beside the figure, which the generic reader does not read; chain 900's
 table of them (`analysis_internal/pge_data_center_pipeline`, read on the data machine) gives those rows, by the
 deck's stage labels: application and preliminary engineering is asked, final engineering in study, interconnection
-construction agreement and construction under agreement; the deck's total is left out. A deck prints the quarter
+construction agreement and construction under agreement; the deck's total is left out. Every row's `x_accession` is its filing's accession number; for the rows of these
+readers it is taken from the folder of the document's SEC address, and their `x_period` is the quarter or month the deck
+reports (Exelon's, FirstEnergy's and PG&E's) or blank (NorthWestern's), not the filing's period. A deck prints the quarter
 before and the quarter, and both columns are rows. A figure of such a deck that the table does not give, by no stage
 nor total of that deck, and that does not continue the figure before it, is read by the generic reader ("Energized
 first 40 MW data center", "Evaluating 10+ GWs of pre-application interest"). FirstEnergy's

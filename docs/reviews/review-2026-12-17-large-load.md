@@ -36,6 +36,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:58 UTC
+
+- **C940-240, every row against its filing's record: mend 121 (table121, `runs/c940/table121/`, not written yet).**
+  - All 959 rows with a figure: the filing date and form are the extract record's of the accession in the row's SEC address.
+  - 221 rows had no `x_accession`: chain 900's Exelon (29), FirstEnergy (134) and PG&E (42) readers' rows and NorthWestern's release sentences (16), which `build_table.py` built with the column blank.
+  - **Mend 121:** a row with no accession takes it from the folder of its SEC address (`accession_of`). 221 rows changed, the accession only; none blank now; each equals its document's extract record. `x_period` stays as those readers give it (the deck's quarter or month, or blank for NorthWestern's), which the method note now says.
+  - Test class `TestMendHundredTwentyOne` (2 tests: fails before, passes after); chain 925's and 940's tests 318 passed; tests 78 and 103: 40 passed, 6 skipped; found again 738, 0 failed (`runs/c940/table121.verify.out`); the Part D, E and F sheets the same as table120's (`runs/c940/preview121/`). Table121 is the one to write.
+
 ## 17:54 UTC
 
 - **C940-239, every row's MW against its figure as the filing wrote it (`runs/c940/mw_as_written.py`, table120): 959 of 959 match; no change.**

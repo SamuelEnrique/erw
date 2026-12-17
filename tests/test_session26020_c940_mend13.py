@@ -1337,5 +1337,22 @@ class TestMendHundredTwenty(unittest.TestCase):  # session 26023, C940-222: a ch
         self.assertEqual(x["status"], "not stated")
 
 
+class TestMendHundredTwentyOne(unittest.TestCase):  # session 26023, C940-240: the accession of a row chain 900's readers give
+    def setUp(self):
+        spec_b = importlib.util.spec_from_file_location("c925_build_c940m121", os.path.join(C925, "build_table.py"))
+        self.B = importlib.util.module_from_spec(spec_b)
+        spec_b.loader.exec_module(self.B)
+
+    def test_the_accession_comes_from_the_address(self):  # NorthWestern's release of 13 February 2025, as the extract records it
+        rec = find("northwestern", "The combined energy service requirement is expected to be 75 megawatts", filed="2025-02-13")
+        self.assertEqual(self.B.accession_of(rec["doc_url"]), rec["accession"])
+        url = "https://www.sec.gov/Archives/edgar/data/1993004/000199300425000023/ex991pressreleaseq42024.htm"  # the release's row
+        self.assertEqual(self.B.accession_of(url), "0001993004-25-000023")
+
+    def test_an_address_with_no_accession_folder_gives_none(self):  # guard
+        self.assertEqual(self.B.accession_of("https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany"), "")
+        self.assertEqual(self.B.accession_of(""), "")
+
+
 if __name__ == "__main__":
     unittest.main()

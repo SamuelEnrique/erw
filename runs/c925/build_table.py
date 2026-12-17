@@ -54,6 +54,13 @@ def base_row(slug, par, filed, url, form="8-K"):
                 x_whose="the company's (its own deck)", x_sentence_sha1="")
 
 
+def accession_of(url):
+    """session 26023 (mend 121, C940-240): a filing's accession number from the folder of its SEC address
+    (".../edgar/data/<cik>/<18 digits>/<document>"), as 0001993004-25-000023; "" when the address has no such folder."""
+    m = re.search(r"/edgar/data/\d+/(\d{18})/", url or "")
+    return f"{m.group(1)[:10]}-{m.group(1)[10:12]}-{m.group(1)[12:]}" if m else ""
+
+
 def stage_from(measure):
     if NOT_STATED_MEASURES.search(measure):
         return "not stated", ""
@@ -341,6 +348,8 @@ def main():
     skipped += sk
     for x in rows:
         fill_kind(x)
+        if not x.get("x_accession"):
+            x["x_accession"] = accession_of(x.get("source_url", ""))  # mend 121: chain 900's rows and NorthWestern's left it blank
         if not x.get("event_id"):
             x["event_id"] = "c925:" + hashlib.sha1("|".join([x["source_url"], x["x_measure_words"], x["x_value_as_written"], x.get("x_state", ""),
                                                               x.get("x_service_date_words", "")]).encode()).hexdigest()[:16]
