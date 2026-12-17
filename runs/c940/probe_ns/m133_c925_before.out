@@ -1,0 +1,20 @@
+F..                                                                      [100%]
+================================== FAILURES ===================================
+_______________________ TestTable.test_readers_together _______________________
+
+self = <test_session24115_c925_table.TestTable testMethod=test_readers_together>
+
+    def test_readers_together(self):
+        t, cov, nt = self.run_main("--pge", self.pge)
+        by = lambda s: [r for r in t if r["x_slug"] == s]
+        # chain 900's three readers: 179 rows as on 15 December (FirstEnergy's totals and Exelon's percent left out); 176 since
+        # session 26023 (mend 133, C940-304): FirstEnergy's three earlier values its decks compare with are left out
+>       self.assertEqual(len(by("exelon")) + len(by("firstenergy")) + len(by("northwestern")), 176)
+E       AssertionError: 179 != 176
+
+tests\test_session24115_c925_table.py:86: AssertionError
+---------------------------- Captured stdout call -----------------------------
+C:\Users\Shared\AppData\Local\Temp\tmptdjvkatd\out\large_load_utility_filings.csv: 188 rows (1 'none named'); 79 figures not taken; coverage: 5 parents with rows, 1 none named, 0 with rows from passages only, 46 not read
+=========================== short test summary info ===========================
+FAILED tests/test_session24115_c925_table.py::TestTable::test_readers_together
+1 failed, 2 passed in 0.98s

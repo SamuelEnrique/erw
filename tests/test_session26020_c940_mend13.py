@@ -606,7 +606,7 @@ class TestMendFiftyNine(unittest.TestCase):  # session 26023, eye read 18: chain
         rows, _ = m.fe_rows({})
         got = {(r["mw"], r["x_service_year"], r["x_service_date_words"]) for r in rows if r["event_date"] == "2025-07-30"}
         self.assertIn(("11130", "", "beyond 2029F"), got)
-        self.assertIn(("6115", "", "beyond 2029F"), got)
+        # the 6,115 MW of February 2025 that this deck compares with is no row since mend 133 (C940-304)
         self.assertIn(("2695", "2029", "2029F"), got)
 
 
@@ -1525,3 +1525,20 @@ class TestMendHundredThirtyTwo(unittest.TestCase):  # session 26023, C940-298: a
     def test_codes_not_leading_the_bullet_give_none(self):  # guard: the same deck's company-wide contracted demand
         r, _ = read(find("firstenergy", "Load Studies (1) 117 GW OH PA MD WV NJ", filed="2026-10-27"))
         self.assertEqual(r["7.9"]["x_state"], "")
+
+
+class TestMendHundredThirtyThree(unittest.TestCase):  # session 26023, C940-304: chain 900's FirstEnergy reader's earlier values
+    def test_an_earlier_value_a_deck_compares_with_is_not_taken(self):  # FirstEnergy's decks of 23 April and 30 July 2025
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("c925_build_table_m133", os.path.join(C925, "build_table.py"))
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        rows, skipped = m.fe_rows({})
+        got = {(r["event_date"], r["mw"]) for r in rows}
+        for gone in (("2025-07-30", "6115"), ("2025-07-30", "2190"), ("2025-04-23", "70000")):
+            self.assertNotIn(gone, got)
+        why = {(s["filed"], s["figure"]): s["why"] for s in skipped}
+        self.assertEqual(why.get(("2025-07-30", "6115 MW")), "an earlier value the filing compares with (chain 900's reader)")
+        self.assertEqual(why.get(("2025-04-23", "70 GW")), "an earlier value the filing compares with (chain 900's reader)")
+        for kept in (("2025-07-30", "11130"), ("2025-07-30", "2695"), ("2025-04-23", "80000"), ("2025-04-23", "2600")):  # guard: the decks' own values
+            self.assertIn(kept, got)

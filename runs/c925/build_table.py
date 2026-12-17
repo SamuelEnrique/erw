@@ -113,6 +113,10 @@ def fe_rows(par):
             skipped.append(dict(slug="firstenergy", filed=r["deck_filed"], doc_url=r["source_url"], figure=f"{r['value']} {r['unit']}",
                                 why="a total of two stages (the deck's)" if r["measure"] == "total" else "not MW (chain 900's reader)"))
             continue
+        if "(as the deck of" in r["measure"]:  # mend 133 (C940-304): "(11,130 MW vs. 6,115 MW)", "80+ GW at 3/31/25 vs. 70+ GW at
+            skipped.append(dict(slug="firstenergy", filed=r["deck_filed"], doc_url=r["source_url"], figure=f"{r['value']} {r['unit']}",  # 12/31/24":
+                                why="an earlier value the filing compares with (chain 900's reader)"))  # the earlier value is not taken (rule 2)
+            continue
         v = float(r["value"])
         x = base_row("firstenergy", par, r["deck_filed"], r["source_url"])
         if r["kind"] == "table":

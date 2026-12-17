@@ -81,8 +81,9 @@ class TestTable(unittest.TestCase):
     def test_readers_together(self):
         t, cov, nt = self.run_main("--pge", self.pge)
         by = lambda s: [r for r in t if r["x_slug"] == s]
-        # chain 900's three readers: 179 rows as on 15 December (FirstEnergy's totals and Exelon's percent left out)
-        self.assertEqual(len(by("exelon")) + len(by("firstenergy")) + len(by("northwestern")), 179)
+        # chain 900's three readers: 179 rows as on 15 December (FirstEnergy's totals and Exelon's percent left out); 176 since
+        # session 26023 (mend 133, C940-304): FirstEnergy's three earlier values its decks compare with are left out
+        self.assertEqual(len(by("exelon")) + len(by("firstenergy")) + len(by("northwestern")), 176)
         # the generic reader: PPL's three stages, one row each, never a sum
         self.assertEqual(sorted((r["mw"], r["status"]) for r in by("ppl")),
                          [("11400", "under agreement"), ("35300", "asked"), ("8500", "under agreement")])

@@ -1,7 +1,7 @@
 """Chain 940 (session 26023): an eye-read draw of the rows chain 900's readers gave (Exelon's, FirstEnergy's and PG&E's
 decks, NorthWestern's request sentences). Each row is printed with its reader's measure words and the places in the
 kept raw text of its document where its figure as written appears, so it can be read by eye.
-    python -I runs/c940/eye_c900.py TABLE_DIR OUT_DIR [--seed N] [--n 60]
+    python -I runs/c940/eye_c900.py TABLE_DIR OUT_DIR [--seed N] [--n 60] [--cells-only]
 No request, no model."""
 import csv, glob, gzip, html, os, random, re, sys
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -14,6 +14,10 @@ RAW = os.path.join(HERE, "..", "c925", "raw")
 os.makedirs(out, exist_ok=True)
 rows = [r for r in csv.DictReader(ln for ln in open(os.path.join(t, "large_load_utility_filings.csv"), encoding="utf-8") if not ln.startswith("#"))
         if r["mw"] and not r["x_reader"].startswith("runs/c925/large_load_rows.py")]
+if "--cells-only" in a:  # C940-304: only FirstEnergy's and PG&E's rows that eye read 17 did not draw, checked until now against their cells alone
+    seen = {r["event_id"] for r in csv.DictReader(open(os.path.join(HERE, "eye17", "kept_c900.csv"), encoding="utf-8"))}
+    rows = [r for r in rows if r["x_reader"].startswith(("runs/c900/sec_pipe/fe_pipeline.py", "runs/c900/pge_slides.py")) and r["event_id"] not in seen]
+    print(f"rows checked only against their cells: {len(rows)}")
 draw = random.Random(seed).sample(rows, min(n, len(rows)))
 cache = {}
 def text(url):
