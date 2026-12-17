@@ -34,6 +34,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:12 UTC
+
+- **C940-122, eye read 41: 60 more of the figures not taken (table77; seed 94041, leaving out eye reads 21 and 40): no mend** (`runs/c940/eye41/not_taken_60.csv`, `runs/c940/eye41.out`):
+  - 60 of 60 rightly left out.
+  - In 5 the reason given is not the true one: a threshold, geothermal procurement, a plant acquisition and a resource need's range, each called "no load word"; FPL's 8 GW in Dominion's copy of the joint deck (NextEra's row stands). Each is still not a row of its own.
+
 ## 14:11 UTC
 
 - **C940-121, eye read 40: 60 more of the figures the reader saw and did not take; mend 77; the table written again** (table77; seed 94040, leaving out eye read 21's 60; `runs/c940/eye40/not_taken_60.csv`, `runs/c940/eye40.out`, `runs/c940/mend_reader77.py`, `runs/c940/diff_76_77.read.out`):

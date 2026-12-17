@@ -18,6 +18,7 @@ build is `runs/c940/table77/` (written) (not in git; `runs/c940/table77.build.ou
 
 ## State, newest first
 
+- 14:12 UTC (session 26023): eye read 41, 60 more figures not taken (60 rightly, no mend); review C940-122. Next: the "no load word" figures of sentences that gave other rows, read whole.
 - 14:11 UTC (session 26023): eye read 40, 60 more figures not taken (59 rightly; Oncor's 9 GW in a list mended by mend 77); table77 written under the lock at 14:11 UTC (997 rows, PASS); sheets on table77; review C940-121; landing row C940-54. Next: eye read 41, a third draw of figures not taken.
 - 14:08 UTC (session 26023): the 45 rows whose present reading no eye read had marked right, read again (`runs/c940/reread_changed.py`); mend 76 (Oncor's Active Requests table rows); table76 written under the lock at 14:06 UTC (995 rows, PASS); sheets on table76; review C940-120; landing row C940-53. Next: eye read 40 on table76.
 - 14:03 UTC (session 26023): eye read 39 on table74 (59 and 60 of 60, no mend); review C940-119. Next: eye read 40.
