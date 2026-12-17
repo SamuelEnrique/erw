@@ -37,7 +37,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 - **C940-87, the after-freeze rows read against table60** (`docs/state/after_freeze.md`, AF-C940-1 to 5):
   - AF-C940-2's balancing authorities outside the view's grid keys are now AZPS, SOCO, PGE, AVA, TEPC, IPCO, FPL and LGEE (63 rows). 229 rows have no grid.
-  - NWMT, SCEG and PNM are gone since table48: Colstrip's rows (mend 58), another body's figures (mend 56), and PNM names none (mend 14).
+  - The list written on table48 also named NWMT, SCEG and PNM. NWMT's 2 rows were Colstrip's (gone with mend 58); SCEG's 1, FPL's 8 GW in Dominion's copy, left with mend 49 (a figure at another parent's company). PNM had no row with a figure in table48 already: that name was out of date when written (checked table by table, `runs/c940/table48` to `table60`).
   - The other four rows hold as written.
 
 ## 12:59 UTC
