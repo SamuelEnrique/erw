@@ -1,0 +1,5 @@
+host_key,kind,method,url
+papuc,terms,GET,https://www.pa.gov/privacy-policy/
+nydps,terms,GET,https://dps.ny.gov/disclaimer
+mpsc,robots,GET,https://www.michigan.gov/robots.txt
+mpsc,robots,GET,https://mi-psc.my.site.com/robots.txt
