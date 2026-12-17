@@ -1,5 +1,5 @@
 # Chain 920, q1125: How much energy did Texas's batteries agree a day ahead to buy for charging from 6 December 2025 to 2 September 2026, against what they agreed to sell?
-# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:14:49Z
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:17:48Z
 # Careful: ERCOT's 60-day day-ahead disclosure for energy storage resources (NP3-966-ER): each resource's energy award in each hour (MW over the hour, so MWh): below zero it bought energy to charge, above zero it sold. Central days 6 December 2025 to 2 September 2026. Day-ahead awards are commitments; what the batteries did in real time differs.
 # ercot_dam_esr_awards: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261121T153638Z-github (2026-11-21T15:36:38Z); that run's own header of the table follows
 # ercot_dam_esr_awards: Retrieved: 20261121T152311Z (UTC) by warehouse/connectors/ercot_dam_esr.py; each row's retrieved_at is when its zip was downloaded, vintage when ERCOT published it (the operating day plus 60 days), source_url the zip. 246 zips in warehouse/raw/ercot_60d_dam/zips/manifest.csv.
@@ -7,6 +7,13 @@
 table,entity,variable,ts_utc,value,role,label
 ercot_dam_esr_awards,ercot:esr,energy bought a day ahead,2026-02-01T06:00:00Z,1218632.5,"energy awarded to buy, 1 February to 27 August 2026 (MWh)",Feb to Aug
 ercot_dam_esr_awards,ercot:esr,energy sold a day ahead,2026-02-01T06:00:00Z,1728490.3,"energy awarded to sell, 1 February to 27 August 2026 (MWh)",Feb to Aug
+ercot_dam_esr_awards,ercot:esr,energy bought a day ahead,2026-02-01T00:00:00Z,118648.2,"energy awarded to buy in the month, days 1 February to 27 August 2026 (MWh)",2026-02 (Feb-Aug span)
+ercot_dam_esr_awards,ercot:esr,energy bought a day ahead,2026-03-01T00:00:00Z,133581.3,"energy awarded to buy in the month, days 1 February to 27 August 2026 (MWh)",2026-03 (Feb-Aug span)
+ercot_dam_esr_awards,ercot:esr,energy bought a day ahead,2026-04-01T00:00:00Z,144036.9,"energy awarded to buy in the month, days 1 February to 27 August 2026 (MWh)",2026-04 (Feb-Aug span)
+ercot_dam_esr_awards,ercot:esr,energy bought a day ahead,2026-05-01T00:00:00Z,196592.9,"energy awarded to buy in the month, days 1 February to 27 August 2026 (MWh)",2026-05 (Feb-Aug span)
+ercot_dam_esr_awards,ercot:esr,energy bought a day ahead,2026-06-01T00:00:00Z,178252.2,"energy awarded to buy in the month, days 1 February to 27 August 2026 (MWh)",2026-06 (Feb-Aug span)
+ercot_dam_esr_awards,ercot:esr,energy bought a day ahead,2026-07-01T00:00:00Z,242249.5,"energy awarded to buy in the month, days 1 February to 27 August 2026 (MWh)",2026-07 (Feb-Aug span)
+ercot_dam_esr_awards,ercot:esr,energy bought a day ahead,2026-08-01T00:00:00Z,205271.5,"energy awarded to buy in the month, days 1 February to 27 August 2026 (MWh)",2026-08 (Feb-Aug span)
 ercot_dam_esr_awards,ercot:esr,energy bought a day ahead,2025-12-01T00:00:00Z,107656.7,"energy awarded to buy, the month (MWh)",2025-12
 ercot_dam_esr_awards,ercot:esr,energy sold a day ahead,2025-12-01T00:00:00Z,126494.5,"energy awarded to sell, the month (MWh)",2025-12
 ercot_dam_esr_awards,ercot:esr,energy bought a day ahead,2026-01-01T00:00:00Z,137881.8,"energy awarded to buy, the month (MWh)",2026-01

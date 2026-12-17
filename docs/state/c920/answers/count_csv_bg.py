@@ -188,6 +188,17 @@ def q1124():
     put("q1124", "max_net_mwh", tot[hi]); put("q1124", "max_ts", hi); put("q1124", "max_central", central(hi))
     put("q1124", "hours_net_charging", sum(1 for t in tot if tot[t] < 0))
     put("q1124", "min_hour_drawn_mwh", -neg[lo]); put("q1124", "min_hour_given_mwh", pos[lo]); put("q1124", "max_hour_drawn_mwh", -neg[hi]); put("q1124", "max_hour_given_mwh", pos[hi])
+    wk = sorted(t for t in tot if "2026-08-16" <= central(t)[:10] <= "2026-08-23")
+    put("q1124", "week_hours", len(wk))
+    for t in wk:
+        put("q1124", f"week_{t}", tot[t])
+    md = collections.defaultdict(float); mg = collections.defaultdict(float)
+    for t in neg:
+        md[central(t)[:7]] += -neg[t]
+    for t in pos:
+        mg[central(t)[:7]] += pos[t]
+    for k in sorted(md):
+        put("q1124", f"rt_drawn_mwh_{k}", md[k]); put("q1124", f"rt_given_mwh_{k}", mg[k])
     mo = collections.defaultdict(float)
     for t in tot:
         c = central(t)[:7]
@@ -219,6 +230,16 @@ def q1125():
             else:
                 s2 += v
     put("q1125", "feb_aug_buy_mwh", b2); put("q1125", "feb_aug_sell_mwh", s2)
+    fb = collections.defaultdict(float); fs = collections.defaultdict(float)
+    for r in rows("ercot_dam_esr_awards"):
+        v = flt(r["x_energy_award_mw"]); c = central(r["ts_utc"])[:10]
+        if v is not None and "2026-02-01" <= c <= "2026-08-27":
+            if v < 0:
+                fb[c[:7]] += -v
+            else:
+                fs[c[:7]] += v
+    for k in sorted(fb):
+        put("q1125", f"fa_buy_mwh_{k}", fb[k]); put("q1125", f"fa_sell_mwh_{k}", fs[k])
     for k in sorted(mo):
         put("q1125", f"buy_mwh_{k}", mo[k][0]); put("q1125", f"sell_mwh_{k}", mo[k][1])
 

@@ -1,5 +1,5 @@
 # Chain 920, q1127: In which year did the NRC renew the most reactor operating licences, and how many renewals did it issue from 1977 to April 2026?
-# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:14:49Z
+# Built by docs/state/c920/answers/build_bg.py, 2026-12-17T01:17:48Z
 # Careful: The NRC's table of completed initial licence renewal applications (the first renewal of each plant; later renewals, to 80 years, are not in it): one row a plant's application (it may cover two or three units), by the date the renewed licence was issued. The first renewal was issued in 2000, so nothing is counted from 1977 to 1999. Withdrawn applications apart.
 # nrc_license_actions: Retrieved: 20261023T205539Z (UTC) by warehouse/connectors/nrc_license_actions.py
 # nrc_license_actions: Source: nrc:license_renewals_uprates U.S. Nuclear Regulatory Commission, Status of License Renewal Applications and Approved Applications for Power Uprates

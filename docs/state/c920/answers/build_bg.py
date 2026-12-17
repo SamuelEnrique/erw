@@ -220,6 +220,16 @@ def main():
     set_("q1124", f, "max_hour_drawn_mwh", float(-ng.get(hi, 0.0))); set_("q1124", f, "max_hour_given_mwh", float(ps.get(hi, 0.0)))
     rows.append(row(T, "ercot:esr", "energy drawn, real time", "2026-02-01T06:00:00Z", -ng.sum(), "energy drawn to charge, the resources' hours below zero, 1 February to 27 August 2026 (MWh)", "drawn"))
     rows.append(row(T, "ercot:esr", "energy given, real time", "2026-02-01T06:00:00Z", ps.sum(), "energy given back, the resources' hours above zero, 1 February to 27 August 2026 (MWh)", "given"))
+    wk = sorted(t for t in tot if "2026-08-16" <= cmap[t][:10] <= "2026-08-23")
+    set_("q1124", f, "week_hours", len(wk))
+    for t in wk:
+        set_("q1124", f, f"week_{t}", tot[t])
+        rows.append(row(T, "ercot:esr", "net_output_mwh", t, tot[t], "the fleet's net output in the hour, 16 to 23 August 2026 (MWh)", cmap[t]))
+    ngm = ng.groupby(ng.index.map(lambda t: cmap[t][:7])).sum(); psm = ps.groupby(ps.index.map(lambda t: cmap[t][:7])).sum()
+    for k in sorted(ngm.index):
+        set_("q1124", f, f"rt_drawn_mwh_{k}", float(-ngm[k])); set_("q1124", f, f"rt_given_mwh_{k}", float(psm.get(k, 0.0)))
+        rows.append(row(T, "ercot:esr", "energy drawn, real time", f"{k}-01T00:00:00Z", -ngm[k], "energy drawn to charge in the month, real time (MWh; August to the 27th)", k))
+        rows.append(row(T, "ercot:esr", "energy given, real time", f"{k}-01T00:00:00Z", psm.get(k, 0.0), "energy given back in the month, real time (MWh; August to the 27th)", k))
     s = pd.Series(tot); mo = s.groupby(s.index.map(lambda t: cmap[t][:7])).min()
     for k, v in mo.items():
         set_("q1124", f, f"min_net_mwh_{k}", min(0.0, float(v)))
@@ -246,6 +256,10 @@ def main():
     set_("q1125", f, "feb_aug_buy_mwh", float(-z[z.v < 0].v.sum())); set_("q1125", f, "feb_aug_sell_mwh", float(z[z.v > 0].v.sum()))
     rows.append(row(T, "ercot:esr", "energy bought a day ahead", "2026-02-01T06:00:00Z", -z[z.v < 0].v.sum(), "energy awarded to buy, 1 February to 27 August 2026 (MWh)", "Feb to Aug"))
     rows.append(row(T, "ercot:esr", "energy sold a day ahead", "2026-02-01T06:00:00Z", z[z.v > 0].v.sum(), "energy awarded to sell, 1 February to 27 August 2026 (MWh)", "Feb to Aug"))
+    zb = -z[z.v < 0].groupby("ym").v.sum(); zs = z[z.v > 0].groupby("ym").v.sum()
+    for k in sorted(zb.index):
+        set_("q1125", f, f"fa_buy_mwh_{k}", float(zb[k])); set_("q1125", f, f"fa_sell_mwh_{k}", float(zs.get(k, 0.0)))
+        rows.append(row(T, "ercot:esr", "energy bought a day ahead", f"{k}-01T00:00:00Z", zb[k], "energy awarded to buy in the month, days 1 February to 27 August 2026 (MWh)", k + " (Feb-Aug span)"))
     bm = -b.groupby("ym").v.sum(); sm = s_.groupby("ym").v.sum()
     for k in sorted(set(bm.index) | set(sm.index)):
         set_("q1125", f, f"buy_mwh_{k}", float(bm.get(k, 0.0))); set_("q1125", f, f"sell_mwh_{k}", float(sm.get(k, 0.0)))
