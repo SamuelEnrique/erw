@@ -32,6 +32,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 12:25 UTC
+
+- **C940-63, every row's filing checked against the work lists** (`runs/c940/filing_check.out`; no change to the table): all 1,007 rows' addresses are filings of the three work lists (Part A's 967, Part D's 2022 and 2023 filings 30, Part B's holes 10). Date, form and CIK agree with the list in every row.
+
 ## 12:22 UTC
 
 - **C940-62, units and repeats checked whole on table48** (no change to the table):
