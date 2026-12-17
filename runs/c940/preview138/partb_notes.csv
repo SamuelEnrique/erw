@@ -1,0 +1,23 @@
+# Chain 940, Part B: a note for each parent of the coverage sheet that names no load, or stopped filing; written by runs/c940/partb/notes.py from the extract's manifest and the coverage sheet; read by runs/c925/build_table.py.
+slug,note
+entergy,"65 documents read; 532 sentences name data centers or large load, 24 of them with a MW or GW figure, none of load (each figure's reason in not_taken.csv)."
+bhe,"23 documents read; 44 sentences name data centers or large load, 9 of them with a MW or GW figure, none of load (each figure's reason in not_taken.csv)."
+xcel,"209 documents read; 290 sentences name data centers or large load, 67 of them with a MW or GW figure, none of load (each figure's reason in not_taken.csv)."
+edison,"120 documents read; 247 sentences name data centers or large load, 27 of them with a MW or GW figure, none of load (each figure's reason in not_taken.csv)."
+nationalgrid,"National Grid plc files a 20-F once a year; its five from 2022 are read (its New York and Massachusetts companies' figures are in New York's commission dockets: Part E). 5 documents read; 50 sentences name data centers or large load, none with a MW or GW figure."
+eversource,"98 documents read; 124 sentences name data centers or large load, none with a MW or GW figure."
+avangrid,"Avangrid filed a Form 15 on 2 January 2025; read to its 10-Q of the third quarter of 2024. 36 documents read; 9 sentences name data centers or large load, none with a MW or GW figure."
+oge,"61 documents read; 158 sentences name data centers or large load, 29 of them with a MW or GW figure, none of load (each figure's reason in not_taken.csv)."
+puget,"28 documents read; 26 sentences name data centers or large load, none with a MW or GW figure."
+tampa,"24 documents read; 9 sentences name data centers or large load, none with a MW or GW figure."
+txnm,"87 documents read; 427 sentences name data centers or large load, 146 of them with a MW or GW figure, none of load (each figure's reason in not_taken.csv)."
+allete,ALLETE filed a Form 15 on 29 December 2025; every 10-K and 10-Q before it is read.
+epe,El Paso Electric has filed nothing with the SEC since 2024 (the SEC's bulk submissions file of 26 November 2026). Its data-center load is stated in the Texas commission's dockets (Part E: Interchange 59076 and 59611). No document read.
+hei,"117 documents read; 3 sentences name data centers or large load, none with a MW or GW figure."
+algonquin,"Algonquin files a 40-F once a year; its five from 2022 are read. 5 documents read; 0 sentences name data centers or large load, none with a MW or GW figure."
+cenhud,"Central Hudson has filed nothing with the SEC since 2024; its parent Fortis Inc. (CIK 1666175) files a 40-F and quarterly 6-Ks, read for it: a figure counts only where Central Hudson is named, and none is. 67 documents read; 112 sentences name data centers or large load, 18 of them with a MW or GW figure, none of load (each figure's reason in not_taken.csv)."
+mge,"68 documents read; 49 sentences name data centers or large load, none with a MW or GW figure."
+unitil,"60 documents read; 53 sentences name data centers or large load, none with a MW or GW figure."
+ugi,"95 documents read; 51 sentences name data centers or large load, none with a MW or GW figure."
+chesapeake,"72 documents read; 79 sentences name data centers or large load, none with a MW or GW figure."
+awr,"55 documents read; 8 sentences name data centers or large load, none with a MW or GW figure."
