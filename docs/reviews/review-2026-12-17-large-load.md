@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:10 UTC
+
+- **C940-209, every row whose stage comes from the figure before it (`runs/c940/stage_figbefore_read.py`, table117): 65 rows, 51 distinct; all right or already listed; no change.** C940-130 read only the 6 of 71 that cross an item's boundary.
+  - Right: growth figures after the figure they grow from (Avista's 125 to 500 MW; NorthWestern's 75 to 400, 175 to 1,100, 75 to 1,250 and 150 to 1,500 MW; MDU's 100 MW of the 350 MW agreement; Black Hills's 600 MW in its 3 GW pipeline; DTE's ~3 and 5 to 6 GW of opportunities); Oncor's queue split by sector ("over 16 gigawatts of load from various other industrial sectors", eight filings; the 4 GW of crypto mining); CenterPoint's 12.2 and 7.5 GW firmly committed (7.5 GW is "~5GW Firmly Committed ~2.5GW Under Construction" together on 19 February 2026).
+  - Already listed: Oncor's and CenterPoint's Batch Zero classes and charts (27, 19, 14, 12, 5, 4 and 2 GW), CMS's ~9 GW pipeline chart, Oncor's chart of 3 March 2025, Oncor's 2.6 GW and 24 GW slides of 2024, CenterPoint's earlier quarter, the merger slide's 21 and 51 GW.
+
 ## 17:09 UTC
 
 - **C940-208, every row whose stage comes from the sentence before, read again (`runs/c940/stage_before_read.py`, table117): 42 rows, 30 distinct; all right or already decided; no change.** An earlier read of this kind found 19 of 52 not right; since then mends have moved most of those.
