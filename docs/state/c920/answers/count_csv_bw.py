@@ -42,6 +42,7 @@ Added after route 2's first run, before route 1 was written: q1457's missing day
 held (2026 holds 13 of the 14 days, 2023 12); q1460's Pacific days with no interval (each year holds 25,920 of 26,220).
 Added after route 1's first run: q1446's last year of each country's mixed or dual fired line above zero (DESNZ keeps plants that
 can burn coal and another fuel there, apart from coal_fired).
+Added after round Y73 (the run of years for the kept finding): q1453's revenue of 518 and 2211 for every whole year from 2004 to 2024.
 """
 import calendar, collections, csv, datetime, json, os, re, statistics, sys, zoneinfo
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -358,7 +359,7 @@ def q1453():
         for q in ("2014-10", "2019-10", "2024-10"):
             if (n, q) in d:
                 put("q1453", f"rev_{n}_{q}", d[(n, q)])
-    for y in ("2014", "2024"):
+    for y in [str(y) for y in range(2004, 2025)]:
         for n in ("518", "2211"):
             qs = [f"{y}-{m}" for m in ("01", "04", "07", "10")]
             if all((n, q) in d for q in qs):

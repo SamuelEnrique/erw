@@ -483,7 +483,7 @@ def main():
     QS = {(e.split(":")[1], t[:7]): float(v) for e, t, v in zip(d.entity, d.ts_utc, d.v)}
     QN = {"518": "data processing and hosting", "2211": "electric power", "2212": "natural gas distribution", "22": "all utilities"}
     rows = [row(T, f"census_qss:{n}", "total_revenue", f"{q}-01T00:00:00Z", v, f"{QN.get(n, n)} ({n}): revenue, quarter from {q} (USD)", f"{n} {q}")
-            for (n, q), v in sorted(QS.items()) if n in ("518", "2211") and q[:4] in ("2014", "2019", "2024")]
+            for (n, q), v in sorted(QS.items()) if n in ("518", "2211")]
     f = answer("q1453", QT["q1453"], "", [], rows, [T],
                "The Census Bureau's Quarterly Services Survey, 2024 benchmark: total revenue, not seasonally adjusted, of data processing and hosting (NAICS 518) "
                "and electric power (NAICS 2211), USD a quarter, in current dollars. The "
@@ -492,7 +492,7 @@ def main():
         for q in ("2014-10", "2019-10", "2024-10"):
             if (n, q) in QS:
                 set_("q1453", f, f"rev_{n}_{q}", QS[(n, q)])
-    for y in ("2014", "2024"):
+    for y in [str(y) for y in range(2004, 2025)]:
         for n in ("518", "2211"):
             qs = [f"{y}-{m}" for m in ("01", "04", "07", "10")]
             if all((n, q) in QS for q in qs):
