@@ -18,6 +18,7 @@ build is `runs/c940/table74/` (written) (not in git; `runs/c940/table74.build.ou
 
 ## State, newest first
 
+- 13:59 UTC (session 26023): eye read 34 on table74 (60 and 60 of 60, no mend); review C940-114. Next: eye read 35.
 - 13:58 UTC (session 26023): the in-service and in-study rows read by group (`runs/c940/service_study_73.out`); mend 74
   (Oncor's Batch Zero chart by position, as its own text says); table74 written at 13:58 UTC; 217 pass; review
   C940-113; landing row C940-52. Next: eye read 34 on table74.

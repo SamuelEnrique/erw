@@ -34,6 +34,18 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 13:59 UTC
+
+- **C940-114, eye read 34 (a draw of all of table74, seed 94034): no mend** (`runs/c940/eye34/`):
+  - Kept rows: 60 of 60 right, the first full draw. Mend 74's 21 GW came up (K57) and reads right.
+  - Dropped sentences: 60 of 60 right.
+  - Black Hills's agreements with Google (signed 30 September 2026) give resources, never the data center's load. The 8-K of 4 November and the 10-Q of 5 November name:
+    - 2.7 GW of resources "including reserve margins";
+    - 564 MW of new generation;
+    - "up to 590 MW of grid-connected energy service through company-owned generation";
+    - 2.1 GW of third-party resources.
+  - So no row comes from those November filings (D27). Black Hills's rows stand: the 1.8 GW data center its April filings name, and the pipeline rows.
+
 ## 13:58 UTC
 
 - **C940-113, mend 74: Oncor's Batch Zero chart read by position** (table74 written at 13:58 UTC; 996 rows; 217 tests pass):
