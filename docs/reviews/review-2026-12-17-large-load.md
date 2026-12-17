@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:45 UTC
+
+- **C940-290, rows with no state whose sentence names one state, again on table131 (`runs/c940/nostate_onestate.py`, `runs/c940/probe_ns/nostate_onestate131.out`): no mend.**
+  - 23 distinct of 264 rows with no state (the first run, `runs/c940/nostate_onestate.out`, had 31 of 385). Gone since: MDU's, PPL's, Black Hills's and three of WEC's, now with their state.
+  - New on the list, each right or already decided: Alliant's 3.4 GW of 1 May 2026, whose sentence's "Iowa" is the 370 MW's ("the state named is another figure's"); FirstEnergy's "Data Center demand in the pipeline continues to increase; 11+ GWs beyond 2029" (30 July 2025), the slide's Pennsylvania another bullet's (the limit C940-153 corrected); FirstEnergy's "Up to 5.6 GW" of 1 June 2026 after "Ohio: On May 22, filed Three-Year Rate Plan" (mend 105).
+  - The rest as before: AEP's "six GW of signed load agreements during the second quarter, primarily in Texas" ("primarily" is not one state); Wisconsin, Idaho and Washington only in "Wisconsin Power and Light", "Idaho Power" and "Port Washington".
+
 ## 19:44 UTC
 
 - **C940-289, eye read 95 on table131 (seed 94095, `runs/c940/eye95/`): no mend.**
