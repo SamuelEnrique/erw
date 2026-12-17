@@ -1,6 +1,6 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,062 in `large_load_utility_filings` (1,044 figures and 18 "none named"; asked 427, in study 64, under agreement 327, in service 17, not stated 209), from SEC filings of 2022 to 2026. Written internal under the data lock at 10:38 UTC; validator PASS; all 823 of the generic reader's rows were found again in the filing's text.
+1. **Rows:** 1,061 in `large_load_utility_filings` (1,043 figures and 18 "none named"; asked 426, in study 64, under agreement 327, in service 17, not stated 209), from SEC filings of 2022 to 2026. Written internal under the data lock at 10:41 UTC; validator PASS; all 822 of the generic reader's rows were found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 33 have rows (65 companies named), 18 name no data-center or large load with a figure, and 1 was not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** asked 7,600 (5 May 2026); its SEC filings give no other stage.
@@ -17,6 +17,18 @@
    - (Q3) Texas commission figures come from a site whose terms ask for written permission. Should they stay only in this review's internal sheet? Default: yes.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 10:41 UTC
+
+- **C940-20, mend 17 and the table written again** (table17):
+  - Two narrow mends, each with a test that fails before it (2 tests; 111 pass):
+    - a figure's own bullet names its stage before the next bullet's words (FirstEnergy's "Contracted data center demand nearly doubled at ~8 GW" is under agreement; the next bullet's 19 GW pipeline stays asked);
+    - an option to halve a contract's capacity is not load (NiSource's 1,200 MW).
+  - Diff to table16: those two rows only. 1,061 rows, 822 found again, PASS. Written under the data lock at 10:40:59 to 10:41:04 UTC (sha256 in `runs/c940/table17.sha256`). The sheets were built again on table17: Part F has 256 checks.
+- **C940-19, eye read 8, of table16** (seed 9408; nothing drawn before): kept rows 50 of 60 right, dropped sentences 59 of 60 right.
+  - Of the 10 kept rows not right: six have a wrong stage, mostly from a word of another part of a slide or sentence; three are not load (Colstrip ownership, storage additions, upgrades enabling 4 GW); one is an option's figure.
+  - The dropped one: FPL's 12 GW in advanced discussions. The same document gives only its 21 GW of interest.
+  - Mended: two (C940-20). The rest are slides whose text runs together, or a stage word that a narrow rule cannot tell apart.
 
 ## 10:39 UTC
 
@@ -97,11 +109,11 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
   - Check keys, and the method link.
 - **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
-- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 258 checks on table16, facts and links only):
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 256 checks on table17, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
   - EIA-861: 18 figures not yet served exceed the company's 2025 retail sales run every hour of the year; 26 do not.
-  - The datacenter tracker holds facilities in the state for 78 figures, and none for 5.
+  - The datacenter tracker holds facilities in the state for 77 figures, and none for 5.
 
 ## 10:02 UTC
 

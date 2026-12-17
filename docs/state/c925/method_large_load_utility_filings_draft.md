@@ -146,6 +146,10 @@ field right, and all 60 sentences were rightly left out. Of the 11 rows not righ
 from the sentence before), four are not the company's load (generation agreements, another utility's figure, an outside
 projection, a threshold), and two come from slides whose text runs together.
 
+A third fresh draw, after two narrow changes from the second: 50 of 60 rows right, and 59 of 60 sentences rightly left
+out (the one missed figure, 12 GW in advanced discussions, sits beside a figure of interest the same document gives).
+Most rows not right take their stage from words that belong to another part of a slide.
+
 ## What it is not
 
 - **Not a sum.** No figure is added to another: not across utilities, not across stages, not across quarters (Samuel's

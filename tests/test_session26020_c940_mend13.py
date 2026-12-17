@@ -122,5 +122,16 @@ class TestMendSixteen(unittest.TestCase):  # session 26023, eye read 7 K30
         self.assertEqual(r["15"]["status"], "under agreement")
 
 
+class TestMendSeventeen(unittest.TestCase):  # session 26023, from eye read 8 (runs/c940/eye8/)
+    def test_the_figures_own_bullet_names_its_stage(self):  # FirstEnergy's slides of 27 October 2026 (eye8 K45)
+        r, _ = read(find("firstenergy", "Contracted data center demand nearly doubled at ~8 GW", filed="2026-10-27"))
+        self.assertEqual(r["8"]["status"], "under agreement")
+        self.assertEqual(r["19"]["status"], "asked")  # the next bullet keeps its own stage
+
+    def test_an_option_to_halve_capacity_is_not_load(self):  # NiSource's 10-Q of 29 October 2025 (eye8 K9)
+        _, s = read(find("nisource", "to halve the committed capacity under the Data Center Contract to 1,200 MW", filed="2025-10-29"))
+        self.assertEqual(s["1,200 MW"], "not load: an option to reduce a contract's capacity")
+
+
 if __name__ == "__main__":
     unittest.main()

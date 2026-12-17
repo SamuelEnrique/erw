@@ -285,6 +285,8 @@ def stage_of(before, after, s, ctx, pos=None, others=(), prev_fig=False, next_fi
     a, b = (min(aft) if aft else None), (min(bef) if bef else None)
     if a or b:
         h = a if (a and (not b or a[0] <= b[0])) else b
+        if a and b and h is a and BULLET_SYM.search(after[:a[0]]) and not BULLET_SYM.search(before[len(before) - b[0]:]):
+            h = b  # session 26023 (eye8 K45): the stage of the figure's own bullet, not the next bullet's
         return h[1], h[2], "the sentence"
     tail = before[cut_b[-1]:] if cut_b else before
     if inherit and inherit[0] != "not stated" and not (pos is not None and BULLET_SYM.search(before) and in_fig_bullet(s, pos - len(before), fb)) and \
@@ -424,6 +426,8 @@ def is_load(words, before, after, prev=False):
         head = " ".join(re.findall(r"[A-Za-z&'-]+", before[:op])[-5:])
         if NOT_LOAD.search(head) and not re.search(r"\bload|demand|data[- ]cent|customers?\b", head, re.I):
             return False, "not load: " + NOT_LOAD.search(head).group(0)  # session 26021 (Part D, CMS)
+    if re.search(r"\boption\b[^.;]{0,80}\b(?:halve|reduce|lower)\b[^.;]{0,80}\bto\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
+        return False, "not load: an option to reduce a contract's capacity"  # session 26023 (eye8 K9, NiSource)
     if re.search(r"\bacquisition of\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):  # session 26020 (eye6 K39)
         return False, "not load: an acquisition of a resource"
     if re.search(r"(?:\bPPAs?|power purchase agreements?|backlog|^\s*of new agreements)\b[^.;]{0,40}\bincluding\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):

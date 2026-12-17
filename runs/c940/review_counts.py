@@ -134,7 +134,8 @@ def main():
         return {(r["x_slug"], r["event_date"], r["mw"], r["status"], r["x_measure_words"]) for r in rows(p)}
     for a_, b_, what in (("table12", "table13", "mend 14: rows of table12 not in table13"),
                          ("table14", "table15", "mend 15: rows of table14 not in table15"),
-                         ("table15", "table16", "mend 16: rows of table15 not in table16")):
+                         ("table15", "table16", "mend 16: rows of table15 not in table16"),
+                         ("table16", "table17", "mend 17: rows of table16 not in table17")):
         pa, pb = (os.path.join(HERE, x, "large_load_utility_filings.csv") for x in (a_, b_))
         if os.path.exists(pa) and os.path.exists(pb):
             ka, kb = keyset(pa), keyset(pb)
@@ -157,7 +158,9 @@ def main():
         add("tests of mend 14", a14, f"tests/{tf}, class TestMendFourteen")
         a15 = src.split("class TestMendSixteen")[0].count("def test_") - a13 - a14
         add("tests of mend 15", a15, f"tests/{tf}, class TestMendFifteen")
-        add("tests of mend 16", src.count("def test_") - a13 - a14 - a15, f"tests/{tf}, class TestMendSixteen")
+        a16 = src.split("class TestMendSeventeen")[0].count("def test_") - a13 - a14 - a15
+        add("tests of mend 16", a16, f"tests/{tf}, class TestMendSixteen")
+        add("tests of mend 17", src.count("def test_") - a13 - a14 - a15 - a16, f"tests/{tf}, class TestMendSeventeen")
     # tests
     tt = open(os.path.join(HERE, "tests_final.out"), encoding="utf-8").read() if os.path.exists(os.path.join(HERE, "tests_final.out")) else ""
     m = re.search(r"(\d+) passed", tt)
