@@ -1,0 +1,51 @@
+# Chain 920, q1187: How much electricity did utilities' efficiency programs save in 2025, against 2015, and what did each MWh saved cost?
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:14:03Z
+# Careful: EIA-861's energy efficiency file, every sector: the year's incremental savings (the new programs' first-year savings, MWh) and the same programs' savings over their life; the year's cost is customer incentives plus other costs, dollars as paid; EIA's state adjustments left out. Cost a MWh is given both ways. 2024's costs are far above the years around it, as reported.
+# eia861_energy_efficiency: Retrieved: 20261023T042716Z (UTC) by warehouse/connectors/eia861_efficiency.py (the zips as saved by earlier runs)
+# eia861_energy_efficiency: Source: eia:eia861:energy_efficiency U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Energy_Efficiency_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_energy_efficiency: File holds 187850 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861_energy_efficiency,eia861_ee:US,annual_customer_incentives_total,2015-01-01T00:00:00Z,3448286416.0,every utility summed: annual_customer_incentives_total (USD),2015
+eia861_energy_efficiency,eia861_ee:US,annual_customer_incentives_total,2016-01-01T00:00:00Z,3571110590.0,every utility summed: annual_customer_incentives_total (USD),2016
+eia861_energy_efficiency,eia861_ee:US,annual_customer_incentives_total,2017-01-01T00:00:00Z,3664979476.0,every utility summed: annual_customer_incentives_total (USD),2017
+eia861_energy_efficiency,eia861_ee:US,annual_customer_incentives_total,2018-01-01T00:00:00Z,3486178761.0,every utility summed: annual_customer_incentives_total (USD),2018
+eia861_energy_efficiency,eia861_ee:US,annual_customer_incentives_total,2019-01-01T00:00:00Z,3658968908.0,every utility summed: annual_customer_incentives_total (USD),2019
+eia861_energy_efficiency,eia861_ee:US,annual_customer_incentives_total,2020-01-01T00:00:00Z,3153933694.0,every utility summed: annual_customer_incentives_total (USD),2020
+eia861_energy_efficiency,eia861_ee:US,annual_customer_incentives_total,2021-01-01T00:00:00Z,3377799166.0,every utility summed: annual_customer_incentives_total (USD),2021
+eia861_energy_efficiency,eia861_ee:US,annual_customer_incentives_total,2022-01-01T00:00:00Z,3375968619.0,every utility summed: annual_customer_incentives_total (USD),2022
+eia861_energy_efficiency,eia861_ee:US,annual_customer_incentives_total,2023-01-01T00:00:00Z,3851772107.0,every utility summed: annual_customer_incentives_total (USD),2023
+eia861_energy_efficiency,eia861_ee:US,annual_customer_incentives_total,2024-01-01T00:00:00Z,17256028724.0,every utility summed: annual_customer_incentives_total (USD),2024
+eia861_energy_efficiency,eia861_ee:US,annual_customer_incentives_total,2025-01-01T00:00:00Z,4362469191.0,every utility summed: annual_customer_incentives_total (USD),2025
+eia861_energy_efficiency,eia861_ee:US,annual_energy_savings_total,2015-01-01T00:00:00Z,26129489.3,every utility summed: annual_energy_savings_total (MWh),2015
+eia861_energy_efficiency,eia861_ee:US,annual_energy_savings_total,2016-01-01T00:00:00Z,27500224.4,every utility summed: annual_energy_savings_total (MWh),2016
+eia861_energy_efficiency,eia861_ee:US,annual_energy_savings_total,2017-01-01T00:00:00Z,29899027.633,every utility summed: annual_energy_savings_total (MWh),2017
+eia861_energy_efficiency,eia861_ee:US,annual_energy_savings_total,2018-01-01T00:00:00Z,28416755.239,every utility summed: annual_energy_savings_total (MWh),2018
+eia861_energy_efficiency,eia861_ee:US,annual_energy_savings_total,2019-01-01T00:00:00Z,28562528.955,every utility summed: annual_energy_savings_total (MWh),2019
+eia861_energy_efficiency,eia861_ee:US,annual_energy_savings_total,2020-01-01T00:00:00Z,28167458.735,every utility summed: annual_energy_savings_total (MWh),2020
+eia861_energy_efficiency,eia861_ee:US,annual_energy_savings_total,2021-01-01T00:00:00Z,25763013.6,every utility summed: annual_energy_savings_total (MWh),2021
+eia861_energy_efficiency,eia861_ee:US,annual_energy_savings_total,2022-01-01T00:00:00Z,24389348.222,every utility summed: annual_energy_savings_total (MWh),2022
+eia861_energy_efficiency,eia861_ee:US,annual_energy_savings_total,2023-01-01T00:00:00Z,24233088.069,every utility summed: annual_energy_savings_total (MWh),2023
+eia861_energy_efficiency,eia861_ee:US,annual_energy_savings_total,2024-01-01T00:00:00Z,23846744.313,every utility summed: annual_energy_savings_total (MWh),2024
+eia861_energy_efficiency,eia861_ee:US,annual_energy_savings_total,2025-01-01T00:00:00Z,24152113.054,every utility summed: annual_energy_savings_total (MWh),2025
+eia861_energy_efficiency,eia861_ee:US,annual_other_costs_total,2015-01-01T00:00:00Z,2283300000.0,every utility summed: annual_other_costs_total (USD),2015
+eia861_energy_efficiency,eia861_ee:US,annual_other_costs_total,2016-01-01T00:00:00Z,2523347000.0,every utility summed: annual_other_costs_total (USD),2016
+eia861_energy_efficiency,eia861_ee:US,annual_other_costs_total,2017-01-01T00:00:00Z,2298156428.0,every utility summed: annual_other_costs_total (USD),2017
+eia861_energy_efficiency,eia861_ee:US,annual_other_costs_total,2018-01-01T00:00:00Z,2166121223.0,every utility summed: annual_other_costs_total (USD),2018
+eia861_energy_efficiency,eia861_ee:US,annual_other_costs_total,2019-01-01T00:00:00Z,2288090636.0,every utility summed: annual_other_costs_total (USD),2019
+eia861_energy_efficiency,eia861_ee:US,annual_other_costs_total,2020-01-01T00:00:00Z,2112308373.0,every utility summed: annual_other_costs_total (USD),2020
+eia861_energy_efficiency,eia861_ee:US,annual_other_costs_total,2021-01-01T00:00:00Z,2240870339.0,every utility summed: annual_other_costs_total (USD),2021
+eia861_energy_efficiency,eia861_ee:US,annual_other_costs_total,2022-01-01T00:00:00Z,2217006232.0,every utility summed: annual_other_costs_total (USD),2022
+eia861_energy_efficiency,eia861_ee:US,annual_other_costs_total,2023-01-01T00:00:00Z,2538429379.0,every utility summed: annual_other_costs_total (USD),2023
+eia861_energy_efficiency,eia861_ee:US,annual_other_costs_total,2024-01-01T00:00:00Z,2693134046.0,every utility summed: annual_other_costs_total (USD),2024
+eia861_energy_efficiency,eia861_ee:US,annual_other_costs_total,2025-01-01T00:00:00Z,2771097899.0,every utility summed: annual_other_costs_total (USD),2025
+eia861_energy_efficiency,eia861_ee:US,life_energy_savings_total,2015-01-01T00:00:00Z,296346402.512,every utility summed: life_energy_savings_total (MWh),2015
+eia861_energy_efficiency,eia861_ee:US,life_energy_savings_total,2016-01-01T00:00:00Z,354347691.855,every utility summed: life_energy_savings_total (MWh),2016
+eia861_energy_efficiency,eia861_ee:US,life_energy_savings_total,2017-01-01T00:00:00Z,374826891.811,every utility summed: life_energy_savings_total (MWh),2017
+eia861_energy_efficiency,eia861_ee:US,life_energy_savings_total,2018-01-01T00:00:00Z,359452509.642,every utility summed: life_energy_savings_total (MWh),2018
+eia861_energy_efficiency,eia861_ee:US,life_energy_savings_total,2019-01-01T00:00:00Z,355216512.41,every utility summed: life_energy_savings_total (MWh),2019
+eia861_energy_efficiency,eia861_ee:US,life_energy_savings_total,2020-01-01T00:00:00Z,367829206.374,every utility summed: life_energy_savings_total (MWh),2020
+eia861_energy_efficiency,eia861_ee:US,life_energy_savings_total,2021-01-01T00:00:00Z,300329573.087,every utility summed: life_energy_savings_total (MWh),2021
+eia861_energy_efficiency,eia861_ee:US,life_energy_savings_total,2022-01-01T00:00:00Z,273594364.296,every utility summed: life_energy_savings_total (MWh),2022
+eia861_energy_efficiency,eia861_ee:US,life_energy_savings_total,2023-01-01T00:00:00Z,270534011.926,every utility summed: life_energy_savings_total (MWh),2023
+eia861_energy_efficiency,eia861_ee:US,life_energy_savings_total,2024-01-01T00:00:00Z,281394506.376,every utility summed: life_energy_savings_total (MWh),2024
+eia861_energy_efficiency,eia861_ee:US,life_energy_savings_total,2025-01-01T00:00:00Z,286818445.115,every utility summed: life_energy_savings_total (MWh),2025

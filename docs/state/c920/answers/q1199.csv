@@ -1,0 +1,133 @@
+# Chain 920, q1199: How much of Oman's electricity went to homes in 2025, against industry, and against 2023?
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:14:03Z
+# Careful: NCSI, Oman's Energy Statistics 2026, tables 11 and 12: electricity distributed and connections by governorate, production by source, 2023 to 2025; the tables hold no split by customer, so homes against industry is not given.
+# ncsi_oman_electricity_annual: Retrieved: 20261024T181930Z (UTC) by warehouse/connectors/ncsi_oman_electricity.py; the bulletin retrieved 2026-10-24T17:36:17Z; last modified 2026-07-08T09:48:59Z
+# ncsi_oman_electricity_annual: Source: ncsi:energy_statistics National Centre for Statistics and Information (NCSI), Sultanate of Oman, Energy Statistics 2026 (Fifth Edition, data 2025), tables 11 and 12 (source: Public Services Regulatory Authority)
+# ncsi_oman_electricity_annual: File holds 126 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+ncsi_oman_electricity_annual,ncsi:om:ad_dakhiliyah,connections,2023-01-01T00:00:00Z,151300.0,Oman: connections (count),ad_dakhiliyah 2023
+ncsi_oman_electricity_annual,ncsi:om:ad_dakhiliyah,connections,2024-01-01T00:00:00Z,156400.0,Oman: connections (count),ad_dakhiliyah 2024
+ncsi_oman_electricity_annual,ncsi:om:ad_dakhiliyah,connections,2025-01-01T00:00:00Z,161300.0,Oman: connections (count),ad_dakhiliyah 2025
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_north,connections,2023-01-01T00:00:00Z,175900.0,Oman: connections (count),al_batinah_north 2023
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_north,connections,2024-01-01T00:00:00Z,203200.0,Oman: connections (count),al_batinah_north 2024
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_north,connections,2025-01-01T00:00:00Z,211400.0,Oman: connections (count),al_batinah_north 2025
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_south,connections,2023-01-01T00:00:00Z,195100.0,Oman: connections (count),al_batinah_south 2023
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_south,connections,2024-01-01T00:00:00Z,181800.0,Oman: connections (count),al_batinah_south 2024
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_south,connections,2025-01-01T00:00:00Z,188200.0,Oman: connections (count),al_batinah_south 2025
+ncsi_oman_electricity_annual,ncsi:om:al_buraimi,connections,2023-01-01T00:00:00Z,41600.0,Oman: connections (count),al_buraimi 2023
+ncsi_oman_electricity_annual,ncsi:om:al_buraimi,connections,2024-01-01T00:00:00Z,42400.0,Oman: connections (count),al_buraimi 2024
+ncsi_oman_electricity_annual,ncsi:om:al_buraimi,connections,2025-01-01T00:00:00Z,43100.0,Oman: connections (count),al_buraimi 2025
+ncsi_oman_electricity_annual,ncsi:om:al_dhahirah,connections,2023-01-01T00:00:00Z,68200.0,Oman: connections (count),al_dhahirah 2023
+ncsi_oman_electricity_annual,ncsi:om:al_dhahirah,connections,2024-01-01T00:00:00Z,70900.0,Oman: connections (count),al_dhahirah 2024
+ncsi_oman_electricity_annual,ncsi:om:al_dhahirah,connections,2025-01-01T00:00:00Z,73000.0,Oman: connections (count),al_dhahirah 2025
+ncsi_oman_electricity_annual,ncsi:om:al_wusta,connections,2023-01-01T00:00:00Z,18100.0,Oman: connections (count),al_wusta 2023
+ncsi_oman_electricity_annual,ncsi:om:al_wusta,connections,2024-01-01T00:00:00Z,18900.0,Oman: connections (count),al_wusta 2024
+ncsi_oman_electricity_annual,ncsi:om:al_wusta,connections,2025-01-01T00:00:00Z,20000.0,Oman: connections (count),al_wusta 2025
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_north,connections,2023-01-01T00:00:00Z,90600.0,Oman: connections (count),ash_sharqiyah_north 2023
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_north,connections,2024-01-01T00:00:00Z,93200.0,Oman: connections (count),ash_sharqiyah_north 2024
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_north,connections,2025-01-01T00:00:00Z,95700.0,Oman: connections (count),ash_sharqiyah_north 2025
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_south,connections,2023-01-01T00:00:00Z,91400.0,Oman: connections (count),ash_sharqiyah_south 2023
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_south,connections,2024-01-01T00:00:00Z,94200.0,Oman: connections (count),ash_sharqiyah_south 2024
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_south,connections,2025-01-01T00:00:00Z,97400.0,Oman: connections (count),ash_sharqiyah_south 2025
+ncsi_oman_electricity_annual,ncsi:om:dhofar,connections,2023-01-01T00:00:00Z,149400.0,Oman: connections (count),dhofar 2023
+ncsi_oman_electricity_annual,ncsi:om:dhofar,connections,2024-01-01T00:00:00Z,155200.0,Oman: connections (count),dhofar 2024
+ncsi_oman_electricity_annual,ncsi:om:dhofar,connections,2025-01-01T00:00:00Z,159300.0,Oman: connections (count),dhofar 2025
+ncsi_oman_electricity_annual,ncsi:om:musandam,connections,2023-01-01T00:00:00Z,16800.0,Oman: connections (count),musandam 2023
+ncsi_oman_electricity_annual,ncsi:om:musandam,connections,2024-01-01T00:00:00Z,17400.0,Oman: connections (count),musandam 2024
+ncsi_oman_electricity_annual,ncsi:om:musandam,connections,2025-01-01T00:00:00Z,17900.0,Oman: connections (count),musandam 2025
+ncsi_oman_electricity_annual,ncsi:om:muscat,connections,2023-01-01T00:00:00Z,451000.0,Oman: connections (count),muscat 2023
+ncsi_oman_electricity_annual,ncsi:om:muscat,connections,2024-01-01T00:00:00Z,464100.0,Oman: connections (count),muscat 2024
+ncsi_oman_electricity_annual,ncsi:om:muscat,connections,2025-01-01T00:00:00Z,476700.0,Oman: connections (count),muscat 2025
+ncsi_oman_electricity_annual,ncsi:om:total,connections,2023-01-01T00:00:00Z,1449400.0,Oman: connections (count),total 2023
+ncsi_oman_electricity_annual,ncsi:om:total,connections,2024-01-01T00:00:00Z,1497700.0,Oman: connections (count),total 2024
+ncsi_oman_electricity_annual,ncsi:om:total,connections,2025-01-01T00:00:00Z,1544000.0,Oman: connections (count),total 2025
+ncsi_oman_electricity_annual,ncsi:om:ad_dakhiliyah,distribution,2023-01-01T00:00:00Z,2996800.0,Oman: distribution (MWh),ad_dakhiliyah 2023
+ncsi_oman_electricity_annual,ncsi:om:ad_dakhiliyah,distribution,2024-01-01T00:00:00Z,3093400.0,Oman: distribution (MWh),ad_dakhiliyah 2024
+ncsi_oman_electricity_annual,ncsi:om:ad_dakhiliyah,distribution,2025-01-01T00:00:00Z,3317800.0,Oman: distribution (MWh),ad_dakhiliyah 2025
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_north,distribution,2023-01-01T00:00:00Z,9343800.0,Oman: distribution (MWh),al_batinah_north 2023
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_north,distribution,2024-01-01T00:00:00Z,4837300.0,Oman: distribution (MWh),al_batinah_north 2024
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_north,distribution,2025-01-01T00:00:00Z,4985700.0,Oman: distribution (MWh),al_batinah_north 2025
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_south,distribution,2023-01-01T00:00:00Z,4491600.0,Oman: distribution (MWh),al_batinah_south 2023
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_south,distribution,2024-01-01T00:00:00Z,10291500.0,Oman: distribution (MWh),al_batinah_south 2024
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_south,distribution,2025-01-01T00:00:00Z,11428000.0,Oman: distribution (MWh),al_batinah_south 2025
+ncsi_oman_electricity_annual,ncsi:om:al_buraimi,distribution,2023-01-01T00:00:00Z,735900.0,Oman: distribution (MWh),al_buraimi 2023
+ncsi_oman_electricity_annual,ncsi:om:al_buraimi,distribution,2024-01-01T00:00:00Z,745100.0,Oman: distribution (MWh),al_buraimi 2024
+ncsi_oman_electricity_annual,ncsi:om:al_buraimi,distribution,2025-01-01T00:00:00Z,773700.0,Oman: distribution (MWh),al_buraimi 2025
+ncsi_oman_electricity_annual,ncsi:om:al_dhahirah,distribution,2023-01-01T00:00:00Z,1324500.0,Oman: distribution (MWh),al_dhahirah 2023
+ncsi_oman_electricity_annual,ncsi:om:al_dhahirah,distribution,2024-01-01T00:00:00Z,1316700.0,Oman: distribution (MWh),al_dhahirah 2024
+ncsi_oman_electricity_annual,ncsi:om:al_dhahirah,distribution,2025-01-01T00:00:00Z,1415200.0,Oman: distribution (MWh),al_dhahirah 2025
+ncsi_oman_electricity_annual,ncsi:om:al_wusta,distribution,2023-01-01T00:00:00Z,461800.0,Oman: distribution (MWh),al_wusta 2023
+ncsi_oman_electricity_annual,ncsi:om:al_wusta,distribution,2024-01-01T00:00:00Z,472400.0,Oman: distribution (MWh),al_wusta 2024
+ncsi_oman_electricity_annual,ncsi:om:al_wusta,distribution,2025-01-01T00:00:00Z,492500.0,Oman: distribution (MWh),al_wusta 2025
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_north,distribution,2023-01-01T00:00:00Z,1343400.0,Oman: distribution (MWh),ash_sharqiyah_north 2023
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_north,distribution,2024-01-01T00:00:00Z,1395700.0,Oman: distribution (MWh),ash_sharqiyah_north 2024
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_north,distribution,2025-01-01T00:00:00Z,1472900.0,Oman: distribution (MWh),ash_sharqiyah_north 2025
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_south,distribution,2023-01-01T00:00:00Z,1671100.0,Oman: distribution (MWh),ash_sharqiyah_south 2023
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_south,distribution,2024-01-01T00:00:00Z,1819400.0,Oman: distribution (MWh),ash_sharqiyah_south 2024
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_south,distribution,2025-01-01T00:00:00Z,1867500.0,Oman: distribution (MWh),ash_sharqiyah_south 2025
+ncsi_oman_electricity_annual,ncsi:om:dhofar,distribution,2023-01-01T00:00:00Z,3924200.0,Oman: distribution (MWh),dhofar 2023
+ncsi_oman_electricity_annual,ncsi:om:dhofar,distribution,2024-01-01T00:00:00Z,4702100.0,Oman: distribution (MWh),dhofar 2024
+ncsi_oman_electricity_annual,ncsi:om:dhofar,distribution,2025-01-01T00:00:00Z,5236700.0,Oman: distribution (MWh),dhofar 2025
+ncsi_oman_electricity_annual,ncsi:om:musandam,distribution,2023-01-01T00:00:00Z,395300.0,Oman: distribution (MWh),musandam 2023
+ncsi_oman_electricity_annual,ncsi:om:musandam,distribution,2024-01-01T00:00:00Z,447900.0,Oman: distribution (MWh),musandam 2024
+ncsi_oman_electricity_annual,ncsi:om:musandam,distribution,2025-01-01T00:00:00Z,487600.0,Oman: distribution (MWh),musandam 2025
+ncsi_oman_electricity_annual,ncsi:om:muscat,distribution,2023-01-01T00:00:00Z,12607600.0,Oman: distribution (MWh),muscat 2023
+ncsi_oman_electricity_annual,ncsi:om:muscat,distribution,2024-01-01T00:00:00Z,13035300.0,Oman: distribution (MWh),muscat 2024
+ncsi_oman_electricity_annual,ncsi:om:muscat,distribution,2025-01-01T00:00:00Z,13555400.0,Oman: distribution (MWh),muscat 2025
+ncsi_oman_electricity_annual,ncsi:om:total,distribution,2023-01-01T00:00:00Z,39296000.0,Oman: distribution (MWh),total 2023
+ncsi_oman_electricity_annual,ncsi:om:total,distribution,2024-01-01T00:00:00Z,42156800.0,Oman: distribution (MWh),total 2024
+ncsi_oman_electricity_annual,ncsi:om:total,distribution,2025-01-01T00:00:00Z,45033100.0,Oman: distribution (MWh),total 2025
+ncsi_oman_electricity_annual,ncsi:om:ad_dakhiliyah,production,2023-01-01T00:00:00Z,6700.0,Oman: production (MWh),ad_dakhiliyah 2023
+ncsi_oman_electricity_annual,ncsi:om:ad_dakhiliyah,production,2024-01-01T00:00:00Z,200000.0,Oman: production (MWh),ad_dakhiliyah 2024
+ncsi_oman_electricity_annual,ncsi:om:ad_dakhiliyah,production,2025-01-01T00:00:00Z,2865400.0,Oman: production (MWh),ad_dakhiliyah 2025
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_north,production,2023-01-01T00:00:00Z,11526500.0,Oman: production (MWh),al_batinah_north 2023
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_north,production,2024-01-01T00:00:00Z,9284900.0,Oman: production (MWh),al_batinah_north 2024
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_north,production,2025-01-01T00:00:00Z,8478400.0,Oman: production (MWh),al_batinah_north 2025
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_south,production,2023-01-01T00:00:00Z,8459200.0,Oman: production (MWh),al_batinah_south 2023
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_south,production,2024-01-01T00:00:00Z,12152900.0,Oman: production (MWh),al_batinah_south 2024
+ncsi_oman_electricity_annual,ncsi:om:al_batinah_south,production,2025-01-01T00:00:00Z,13156800.0,Oman: production (MWh),al_batinah_south 2025
+ncsi_oman_electricity_annual,ncsi:om:al_dhahirah,production,2023-01-01T00:00:00Z,8427400.0,Oman: production (MWh),al_dhahirah 2023
+ncsi_oman_electricity_annual,ncsi:om:al_dhahirah,production,2024-01-01T00:00:00Z,9377500.0,Oman: production (MWh),al_dhahirah 2024
+ncsi_oman_electricity_annual,ncsi:om:al_dhahirah,production,2025-01-01T00:00:00Z,8388200.0,Oman: production (MWh),al_dhahirah 2025
+ncsi_oman_electricity_annual,ncsi:om:al_wusta,production,2023-01-01T00:00:00Z,224700.0,Oman: production (MWh),al_wusta 2023
+ncsi_oman_electricity_annual,ncsi:om:al_wusta,production,2024-01-01T00:00:00Z,169600.0,Oman: production (MWh),al_wusta 2024
+ncsi_oman_electricity_annual,ncsi:om:al_wusta,production,2025-01-01T00:00:00Z,167500.0,Oman: production (MWh),al_wusta 2025
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_north,production,2023-01-01T00:00:00Z,4600.0,Oman: production (MWh),ash_sharqiyah_north 2023
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_north,production,2024-01-01T00:00:00Z,2700.0,Oman: production (MWh),ash_sharqiyah_north 2024
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_north,production,2025-01-01T00:00:00Z,0.0,Oman: production (MWh),ash_sharqiyah_north 2025
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_south,production,2023-01-01T00:00:00Z,9896400.0,Oman: production (MWh),ash_sharqiyah_south 2023
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_south,production,2024-01-01T00:00:00Z,10606700.0,Oman: production (MWh),ash_sharqiyah_south 2024
+ncsi_oman_electricity_annual,ncsi:om:ash_sharqiyah_south,production,2025-01-01T00:00:00Z,10837300.0,Oman: production (MWh),ash_sharqiyah_south 2025
+ncsi_oman_electricity_annual,ncsi:om:dhofar,production,2023-01-01T00:00:00Z,5237700.0,Oman: production (MWh),dhofar 2023
+ncsi_oman_electricity_annual,ncsi:om:dhofar,production,2024-01-01T00:00:00Z,5865300.0,Oman: production (MWh),dhofar 2024
+ncsi_oman_electricity_annual,ncsi:om:dhofar,production,2025-01-01T00:00:00Z,5622400.0,Oman: production (MWh),dhofar 2025
+ncsi_oman_electricity_annual,ncsi:om:musandam,production,2023-01-01T00:00:00Z,472700.0,Oman: production (MWh),musandam 2023
+ncsi_oman_electricity_annual,ncsi:om:musandam,production,2024-01-01T00:00:00Z,503800.0,Oman: production (MWh),musandam 2024
+ncsi_oman_electricity_annual,ncsi:om:musandam,production,2025-01-01T00:00:00Z,549300.0,Oman: production (MWh),musandam 2025
+ncsi_oman_electricity_annual,ncsi:om:muscat,production,2023-01-01T00:00:00Z,604200.0,Oman: production (MWh),muscat 2023
+ncsi_oman_electricity_annual,ncsi:om:muscat,production,2024-01-01T00:00:00Z,483200.0,Oman: production (MWh),muscat 2024
+ncsi_oman_electricity_annual,ncsi:om:muscat,production,2025-01-01T00:00:00Z,427900.0,Oman: production (MWh),muscat 2025
+ncsi_oman_electricity_annual,ncsi:om:others,production,2023-01-01T00:00:00Z,105500.0,Oman: production (MWh),others 2023
+ncsi_oman_electricity_annual,ncsi:om:others,production,2024-01-01T00:00:00Z,485500.0,Oman: production (MWh),others 2024
+ncsi_oman_electricity_annual,ncsi:om:others,production,2025-01-01T00:00:00Z,480200.0,Oman: production (MWh),others 2025
+ncsi_oman_electricity_annual,ncsi:om:total,production,2023-01-01T00:00:00Z,44965600.0,Oman: production (MWh),total 2023
+ncsi_oman_electricity_annual,ncsi:om:total,production,2024-01-01T00:00:00Z,49132100.0,Oman: production (MWh),total 2024
+ncsi_oman_electricity_annual,ncsi:om:total,production,2025-01-01T00:00:00Z,50973500.0,Oman: production (MWh),total 2025
+ncsi_oman_electricity_annual,ncsi:om:diesel,production_by_source,2023-01-01T00:00:00Z,700000.0,Oman: production by source (MWh),diesel 2023
+ncsi_oman_electricity_annual,ncsi:om:diesel,production_by_source,2024-01-01T00:00:00Z,600000.0,Oman: production by source (MWh),diesel 2024
+ncsi_oman_electricity_annual,ncsi:om:diesel,production_by_source,2025-01-01T00:00:00Z,600000.0,Oman: production by source (MWh),diesel 2025
+ncsi_oman_electricity_annual,ncsi:om:gas,production_by_source,2023-01-01T00:00:00Z,41200000.0,Oman: production by source (MWh),gas 2023
+ncsi_oman_electricity_annual,ncsi:om:gas,production_by_source,2024-01-01T00:00:00Z,44800000.0,Oman: production by source (MWh),gas 2024
+ncsi_oman_electricity_annual,ncsi:om:gas,production_by_source,2025-01-01T00:00:00Z,44500000.0,Oman: production by source (MWh),gas 2025
+ncsi_oman_electricity_annual,ncsi:om:other,production_by_source,2023-01-01T00:00:00Z,900000.0,Oman: production by source (MWh),other 2023
+ncsi_oman_electricity_annual,ncsi:om:other,production_by_source,2024-01-01T00:00:00Z,1300000.0,Oman: production by source (MWh),other 2024
+ncsi_oman_electricity_annual,ncsi:om:other,production_by_source,2025-01-01T00:00:00Z,1300000.0,Oman: production by source (MWh),other 2025
+ncsi_oman_electricity_annual,ncsi:om:solar,production_by_source,2023-01-01T00:00:00Z,2100000.0,Oman: production by source (MWh),solar 2023
+ncsi_oman_electricity_annual,ncsi:om:solar,production_by_source,2024-01-01T00:00:00Z,2300000.0,Oman: production by source (MWh),solar 2024
+ncsi_oman_electricity_annual,ncsi:om:solar,production_by_source,2025-01-01T00:00:00Z,4400000.0,Oman: production by source (MWh),solar 2025
+ncsi_oman_electricity_annual,ncsi:om:total,production_by_source,2023-01-01T00:00:00Z,45000000.0,Oman: production by source (MWh),total 2023
+ncsi_oman_electricity_annual,ncsi:om:total,production_by_source,2024-01-01T00:00:00Z,49100000.0,Oman: production by source (MWh),total 2024
+ncsi_oman_electricity_annual,ncsi:om:total,production_by_source,2025-01-01T00:00:00Z,50900000.0,Oman: production by source (MWh),total 2025
+ncsi_oman_electricity_annual,ncsi:om:wind,production_by_source,2023-01-01T00:00:00Z,100000.0,Oman: production by source (MWh),wind 2023
+ncsi_oman_electricity_annual,ncsi:om:wind,production_by_source,2024-01-01T00:00:00Z,100000.0,Oman: production by source (MWh),wind 2024
+ncsi_oman_electricity_annual,ncsi:om:wind,production_by_source,2025-01-01T00:00:00Z,100000.0,Oman: production by source (MWh),wind 2025

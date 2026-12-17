@@ -1,0 +1,39 @@
+# Chain 920, q1191: How much uranium did America produce in the first half of 2026, against the first halves of 2015 to 2025?
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:14:03Z
+# Careful: EIA's Domestic Uranium Production Report: uranium concentrate (U3O8) produced, pounds, each quarter from the second quarter of 2025 to the second of 2026 (all the table holds), and the facilities producing at each year's end from 2000. The first halves of 2015 to 2025 are not held.
+# eia_uranium_production_quarterly: Retrieved: 20261023T125455Z (UTC) by warehouse/connectors/eia_uranium_production.py; the workbooks retrieved 2026-10-23T12:52:16Z
+# eia_uranium_production_quarterly: Source: eia:uranium_production_quarterly U.S. Energy Information Administration, Domestic Uranium Production Report (Quarterly), Forms EIA-851Q and EIA-851A, https://www.eia.gov/uranium/production/quarterly/ (Release Date: August 2026)
+# eia_uranium_production_quarterly: File holds 171 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_uranium_production_quarterly,eia_u3o8:total,production,2025-04-01T00:00:00Z,477501.0,US uranium concentrate produced in the quarter (lb U3O8),2025-04
+eia_uranium_production_quarterly,eia_u3o8:total,production,2025-07-01T00:00:00Z,329623.0,US uranium concentrate produced in the quarter (lb U3O8),2025-07
+eia_uranium_production_quarterly,eia_u3o8:total,production,2025-10-01T00:00:00Z,1043474.0,US uranium concentrate produced in the quarter (lb U3O8),2025-10
+eia_uranium_production_quarterly,eia_u3o8:total,production,2026-01-01T00:00:00Z,1039075.0,US uranium concentrate produced in the quarter (lb U3O8),2026-01
+eia_uranium_production_quarterly,eia_u3o8:total,production,2026-04-01T00:00:00Z,1087504.0,US uranium concentrate produced in the quarter (lb U3O8),2026-04
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2000-01-01T00:00:00Z,6.0,facilities producing (end of the year or of the latest quarter),2000-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2001-01-01T00:00:00Z,4.0,facilities producing (end of the year or of the latest quarter),2001-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2002-01-01T00:00:00Z,3.0,facilities producing (end of the year or of the latest quarter),2002-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2003-01-01T00:00:00Z,2.0,facilities producing (end of the year or of the latest quarter),2003-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2004-01-01T00:00:00Z,3.0,facilities producing (end of the year or of the latest quarter),2004-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2005-01-01T00:00:00Z,4.0,facilities producing (end of the year or of the latest quarter),2005-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2006-01-01T00:00:00Z,6.0,facilities producing (end of the year or of the latest quarter),2006-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2007-01-01T00:00:00Z,6.0,facilities producing (end of the year or of the latest quarter),2007-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2008-01-01T00:00:00Z,7.0,facilities producing (end of the year or of the latest quarter),2008-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2009-01-01T00:00:00Z,4.0,facilities producing (end of the year or of the latest quarter),2009-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2010-01-01T00:00:00Z,5.0,facilities producing (end of the year or of the latest quarter),2010-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2011-01-01T00:00:00Z,6.0,facilities producing (end of the year or of the latest quarter),2011-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2012-01-01T00:00:00Z,6.0,facilities producing (end of the year or of the latest quarter),2012-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2013-01-01T00:00:00Z,7.0,facilities producing (end of the year or of the latest quarter),2013-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2014-01-01T00:00:00Z,7.0,facilities producing (end of the year or of the latest quarter),2014-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2015-01-01T00:00:00Z,4.0,facilities producing (end of the year or of the latest quarter),2015-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2016-01-01T00:00:00Z,7.0,facilities producing (end of the year or of the latest quarter),2016-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2017-01-01T00:00:00Z,7.0,facilities producing (end of the year or of the latest quarter),2017-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2018-01-01T00:00:00Z,6.0,facilities producing (end of the year or of the latest quarter),2018-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2019-01-01T00:00:00Z,5.0,facilities producing (end of the year or of the latest quarter),2019-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2020-01-01T00:00:00Z,6.0,facilities producing (end of the year or of the latest quarter),2020-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2021-01-01T00:00:00Z,3.0,facilities producing (end of the year or of the latest quarter),2021-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2022-01-01T00:00:00Z,5.0,facilities producing (end of the year or of the latest quarter),2022-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2023-01-01T00:00:00Z,5.0,facilities producing (end of the year or of the latest quarter),2023-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2024-01-01T00:00:00Z,7.0,facilities producing (end of the year or of the latest quarter),2024-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2025-01-01T00:00:00Z,7.0,facilities producing (end of the year or of the latest quarter),2025-01 P1Y
+eia_uranium_production_quarterly,eia_uranium_facilities:total,facilities_producing,2026-04-01T00:00:00Z,6.0,facilities producing (end of the year or of the latest quarter),2026-04 P3M

@@ -1,0 +1,433 @@
+# Chain 920, q1196: What share of the world's people had electricity in 2024, against 2000, and which country gained the most?
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:14:03Z
+# Careful: The World Bank's World Development Indicators, access to electricity (% of the population), each economy, 2000 to 2024; the table holds no aggregates and no population, so the world's share is not given. Gains are in percentage points, 2000 to 2024, for the 211 economies holding both years.
+# wb_electricity_access_annual: Retrieved: 20261023T234520Z (UTC) by warehouse/connectors/wb_wdi_electricity.py
+# wb_electricity_access_annual: Source: worldbank:wdi_electricity_access The World Bank, World Development Indicators (Indicators API v2), https://api.worldbank.org/v2/
+# wb_electricity_access_annual: File holds 5350 rows, one snapshot; the previous file held 5350 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+wb_electricity_access_annual,wb:ABW,access_to_electricity,2000-01-01T00:00:00Z,91.7,people with electricity (%),Aruba 2000
+wb_electricity_access_annual,wb:ABW,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Aruba 2024
+wb_electricity_access_annual,wb:AFG,access_to_electricity,2000-01-01T00:00:00Z,4.4,people with electricity (%),Afghanistan 2000
+wb_electricity_access_annual,wb:AFG,access_to_electricity,2024-01-01T00:00:00Z,87.8,people with electricity (%),Afghanistan 2024
+wb_electricity_access_annual,wb:AGO,access_to_electricity,2000-01-01T00:00:00Z,24.2,people with electricity (%),Angola 2000
+wb_electricity_access_annual,wb:AGO,access_to_electricity,2024-01-01T00:00:00Z,55.5,people with electricity (%),Angola 2024
+wb_electricity_access_annual,wb:ALB,access_to_electricity,2000-01-01T00:00:00Z,99.4,people with electricity (%),Albania 2000
+wb_electricity_access_annual,wb:ALB,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Albania 2024
+wb_electricity_access_annual,wb:AND,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Andorra 2000
+wb_electricity_access_annual,wb:AND,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Andorra 2024
+wb_electricity_access_annual,wb:ARE,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),United Arab Emirates 2000
+wb_electricity_access_annual,wb:ARE,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),United Arab Emirates 2024
+wb_electricity_access_annual,wb:ARG,access_to_electricity,2000-01-01T00:00:00Z,95.7,people with electricity (%),Argentina 2000
+wb_electricity_access_annual,wb:ARG,access_to_electricity,2024-01-01T00:00:00Z,98.4,people with electricity (%),Argentina 2024
+wb_electricity_access_annual,wb:ARM,access_to_electricity,2000-01-01T00:00:00Z,98.9,people with electricity (%),Armenia 2000
+wb_electricity_access_annual,wb:ARM,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Armenia 2024
+wb_electricity_access_annual,wb:ATG,access_to_electricity,2000-01-01T00:00:00Z,97.7,people with electricity (%),Antigua and Barbuda 2000
+wb_electricity_access_annual,wb:ATG,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Antigua and Barbuda 2024
+wb_electricity_access_annual,wb:AUS,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Australia 2000
+wb_electricity_access_annual,wb:AUS,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Australia 2024
+wb_electricity_access_annual,wb:AUT,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Austria 2000
+wb_electricity_access_annual,wb:AUT,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Austria 2024
+wb_electricity_access_annual,wb:AZE,access_to_electricity,2000-01-01T00:00:00Z,98.9,people with electricity (%),Azerbaijan 2000
+wb_electricity_access_annual,wb:AZE,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Azerbaijan 2024
+wb_electricity_access_annual,wb:BDI,access_to_electricity,2000-01-01T00:00:00Z,2.5,people with electricity (%),Burundi 2000
+wb_electricity_access_annual,wb:BDI,access_to_electricity,2024-01-01T00:00:00Z,20.1,people with electricity (%),Burundi 2024
+wb_electricity_access_annual,wb:BEL,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Belgium 2000
+wb_electricity_access_annual,wb:BEL,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Belgium 2024
+wb_electricity_access_annual,wb:BEN,access_to_electricity,2000-01-01T00:00:00Z,21.5,people with electricity (%),Benin 2000
+wb_electricity_access_annual,wb:BEN,access_to_electricity,2024-01-01T00:00:00Z,59.0,people with electricity (%),Benin 2024
+wb_electricity_access_annual,wb:BFA,access_to_electricity,2000-01-01T00:00:00Z,9.1,people with electricity (%),Burkina Faso 2000
+wb_electricity_access_annual,wb:BFA,access_to_electricity,2024-01-01T00:00:00Z,34.0,people with electricity (%),Burkina Faso 2024
+wb_electricity_access_annual,wb:BGD,access_to_electricity,2000-01-01T00:00:00Z,32.0,people with electricity (%),Bangladesh 2000
+wb_electricity_access_annual,wb:BGD,access_to_electricity,2024-01-01T00:00:00Z,99.5,people with electricity (%),Bangladesh 2024
+wb_electricity_access_annual,wb:BGR,access_to_electricity,2000-01-01T00:00:00Z,88.1,people with electricity (%),Bulgaria 2000
+wb_electricity_access_annual,wb:BGR,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Bulgaria 2024
+wb_electricity_access_annual,wb:BHR,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Bahrain 2000
+wb_electricity_access_annual,wb:BHR,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Bahrain 2024
+wb_electricity_access_annual,wb:BHS,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),"Bahamas, The 2000"
+wb_electricity_access_annual,wb:BHS,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),"Bahamas, The 2024"
+wb_electricity_access_annual,wb:BIH,access_to_electricity,2000-01-01T00:00:00Z,99.0,people with electricity (%),Bosnia and Herzegovina 2000
+wb_electricity_access_annual,wb:BIH,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Bosnia and Herzegovina 2024
+wb_electricity_access_annual,wb:BLR,access_to_electricity,2000-01-01T00:00:00Z,89.0,people with electricity (%),Belarus 2000
+wb_electricity_access_annual,wb:BLR,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Belarus 2024
+wb_electricity_access_annual,wb:BLZ,access_to_electricity,2000-01-01T00:00:00Z,79.0,people with electricity (%),Belize 2000
+wb_electricity_access_annual,wb:BLZ,access_to_electricity,2024-01-01T00:00:00Z,99.6,people with electricity (%),Belize 2024
+wb_electricity_access_annual,wb:BMU,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Bermuda 2000
+wb_electricity_access_annual,wb:BMU,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Bermuda 2024
+wb_electricity_access_annual,wb:BOL,access_to_electricity,2000-01-01T00:00:00Z,70.0,people with electricity (%),Bolivia 2000
+wb_electricity_access_annual,wb:BOL,access_to_electricity,2024-01-01T00:00:00Z,96.6,people with electricity (%),Bolivia 2024
+wb_electricity_access_annual,wb:BRA,access_to_electricity,2000-01-01T00:00:00Z,94.4,people with electricity (%),Brazil 2000
+wb_electricity_access_annual,wb:BRA,access_to_electricity,2024-01-01T00:00:00Z,99.8,people with electricity (%),Brazil 2024
+wb_electricity_access_annual,wb:BRB,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Barbados 2000
+wb_electricity_access_annual,wb:BRB,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Barbados 2024
+wb_electricity_access_annual,wb:BRN,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Brunei Darussalam 2000
+wb_electricity_access_annual,wb:BRN,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Brunei Darussalam 2024
+wb_electricity_access_annual,wb:BTN,access_to_electricity,2000-01-01T00:00:00Z,31.1,people with electricity (%),Bhutan 2000
+wb_electricity_access_annual,wb:BTN,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Bhutan 2024
+wb_electricity_access_annual,wb:BWA,access_to_electricity,2000-01-01T00:00:00Z,26.5,people with electricity (%),Botswana 2000
+wb_electricity_access_annual,wb:BWA,access_to_electricity,2024-01-01T00:00:00Z,80.2,people with electricity (%),Botswana 2024
+wb_electricity_access_annual,wb:CAF,access_to_electricity,2000-01-01T00:00:00Z,6.0,people with electricity (%),Central African Republic 2000
+wb_electricity_access_annual,wb:CAF,access_to_electricity,2024-01-01T00:00:00Z,18.2,people with electricity (%),Central African Republic 2024
+wb_electricity_access_annual,wb:CAN,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Canada 2000
+wb_electricity_access_annual,wb:CAN,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Canada 2024
+wb_electricity_access_annual,wb:CHE,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Switzerland 2000
+wb_electricity_access_annual,wb:CHE,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Switzerland 2024
+wb_electricity_access_annual,wb:CHI,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Channel Islands 2000
+wb_electricity_access_annual,wb:CHI,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Channel Islands 2024
+wb_electricity_access_annual,wb:CHL,access_to_electricity,2000-01-01T00:00:00Z,97.9,people with electricity (%),Chile 2000
+wb_electricity_access_annual,wb:CHL,access_to_electricity,2024-01-01T00:00:00Z,99.0,people with electricity (%),Chile 2024
+wb_electricity_access_annual,wb:CHN,access_to_electricity,2000-01-01T00:00:00Z,96.7,people with electricity (%),China 2000
+wb_electricity_access_annual,wb:CHN,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),China 2024
+wb_electricity_access_annual,wb:CIV,access_to_electricity,2000-01-01T00:00:00Z,48.7,people with electricity (%),Cote d'Ivoire 2000
+wb_electricity_access_annual,wb:CIV,access_to_electricity,2024-01-01T00:00:00Z,72.9,people with electricity (%),Cote d'Ivoire 2024
+wb_electricity_access_annual,wb:CMR,access_to_electricity,2000-01-01T00:00:00Z,41.0,people with electricity (%),Cameroon 2000
+wb_electricity_access_annual,wb:CMR,access_to_electricity,2024-01-01T00:00:00Z,72.0,people with electricity (%),Cameroon 2024
+wb_electricity_access_annual,wb:COD,access_to_electricity,2000-01-01T00:00:00Z,6.7,people with electricity (%),"Congo, Dem. Rep. 2000"
+wb_electricity_access_annual,wb:COD,access_to_electricity,2024-01-01T00:00:00Z,22.5,people with electricity (%),"Congo, Dem. Rep. 2024"
+wb_electricity_access_annual,wb:COG,access_to_electricity,2000-01-01T00:00:00Z,29.4,people with electricity (%),"Congo, Rep. 2000"
+wb_electricity_access_annual,wb:COG,access_to_electricity,2024-01-01T00:00:00Z,53.0,people with electricity (%),"Congo, Rep. 2024"
+wb_electricity_access_annual,wb:COL,access_to_electricity,2000-01-01T00:00:00Z,95.2,people with electricity (%),Colombia 2000
+wb_electricity_access_annual,wb:COL,access_to_electricity,2024-01-01T00:00:00Z,98.9,people with electricity (%),Colombia 2024
+wb_electricity_access_annual,wb:COM,access_to_electricity,2000-01-01T00:00:00Z,39.8,people with electricity (%),Comoros 2000
+wb_electricity_access_annual,wb:COM,access_to_electricity,2024-01-01T00:00:00Z,91.7,people with electricity (%),Comoros 2024
+wb_electricity_access_annual,wb:CPV,access_to_electricity,2000-01-01T00:00:00Z,58.6,people with electricity (%),Cabo Verde 2000
+wb_electricity_access_annual,wb:CPV,access_to_electricity,2024-01-01T00:00:00Z,98.4,people with electricity (%),Cabo Verde 2024
+wb_electricity_access_annual,wb:CRI,access_to_electricity,2000-01-01T00:00:00Z,96.9,people with electricity (%),Costa Rica 2000
+wb_electricity_access_annual,wb:CRI,access_to_electricity,2024-01-01T00:00:00Z,99.8,people with electricity (%),Costa Rica 2024
+wb_electricity_access_annual,wb:CUB,access_to_electricity,2000-01-01T00:00:00Z,97.0,people with electricity (%),Cuba 2000
+wb_electricity_access_annual,wb:CUB,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Cuba 2024
+wb_electricity_access_annual,wb:CUW,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Curacao 2000
+wb_electricity_access_annual,wb:CUW,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Curacao 2024
+wb_electricity_access_annual,wb:CYM,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Cayman Islands 2000
+wb_electricity_access_annual,wb:CYM,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Cayman Islands 2024
+wb_electricity_access_annual,wb:CYP,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Cyprus 2000
+wb_electricity_access_annual,wb:CYP,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Cyprus 2024
+wb_electricity_access_annual,wb:CZE,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Czechia 2000
+wb_electricity_access_annual,wb:CZE,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Czechia 2024
+wb_electricity_access_annual,wb:DEU,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Germany 2000
+wb_electricity_access_annual,wb:DEU,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Germany 2024
+wb_electricity_access_annual,wb:DJI,access_to_electricity,2000-01-01T00:00:00Z,56.0,people with electricity (%),Djibouti 2000
+wb_electricity_access_annual,wb:DJI,access_to_electricity,2024-01-01T00:00:00Z,69.2,people with electricity (%),Djibouti 2024
+wb_electricity_access_annual,wb:DMA,access_to_electricity,2000-01-01T00:00:00Z,81.1,people with electricity (%),Dominica 2000
+wb_electricity_access_annual,wb:DMA,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Dominica 2024
+wb_electricity_access_annual,wb:DNK,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Denmark 2000
+wb_electricity_access_annual,wb:DNK,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Denmark 2024
+wb_electricity_access_annual,wb:DOM,access_to_electricity,2000-01-01T00:00:00Z,88.8,people with electricity (%),Dominican Republic 2000
+wb_electricity_access_annual,wb:DOM,access_to_electricity,2024-01-01T00:00:00Z,99.5,people with electricity (%),Dominican Republic 2024
+wb_electricity_access_annual,wb:DZA,access_to_electricity,2000-01-01T00:00:00Z,98.6,people with electricity (%),Algeria 2000
+wb_electricity_access_annual,wb:DZA,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Algeria 2024
+wb_electricity_access_annual,wb:ECU,access_to_electricity,2000-01-01T00:00:00Z,93.7,people with electricity (%),Ecuador 2000
+wb_electricity_access_annual,wb:ECU,access_to_electricity,2024-01-01T00:00:00Z,98.5,people with electricity (%),Ecuador 2024
+wb_electricity_access_annual,wb:EGY,access_to_electricity,2000-01-01T00:00:00Z,97.7,people with electricity (%),"Egypt, Arab Rep. 2000"
+wb_electricity_access_annual,wb:EGY,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),"Egypt, Arab Rep. 2024"
+wb_electricity_access_annual,wb:ERI,access_to_electricity,2000-01-01T00:00:00Z,29.3,people with electricity (%),Eritrea 2000
+wb_electricity_access_annual,wb:ERI,access_to_electricity,2024-01-01T00:00:00Z,55.3,people with electricity (%),Eritrea 2024
+wb_electricity_access_annual,wb:ESP,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Spain 2000
+wb_electricity_access_annual,wb:ESP,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Spain 2024
+wb_electricity_access_annual,wb:EST,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Estonia 2000
+wb_electricity_access_annual,wb:EST,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Estonia 2024
+wb_electricity_access_annual,wb:ETH,access_to_electricity,2000-01-01T00:00:00Z,12.7,people with electricity (%),Ethiopia 2000
+wb_electricity_access_annual,wb:ETH,access_to_electricity,2024-01-01T00:00:00Z,56.6,people with electricity (%),Ethiopia 2024
+wb_electricity_access_annual,wb:FIN,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Finland 2000
+wb_electricity_access_annual,wb:FIN,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Finland 2024
+wb_electricity_access_annual,wb:FJI,access_to_electricity,2000-01-01T00:00:00Z,76.8,people with electricity (%),Fiji 2000
+wb_electricity_access_annual,wb:FJI,access_to_electricity,2024-01-01T00:00:00Z,95.9,people with electricity (%),Fiji 2024
+wb_electricity_access_annual,wb:FRA,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),France 2000
+wb_electricity_access_annual,wb:FRA,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),France 2024
+wb_electricity_access_annual,wb:FRO,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Faroe Islands 2000
+wb_electricity_access_annual,wb:FRO,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Faroe Islands 2024
+wb_electricity_access_annual,wb:FSM,access_to_electricity,2000-01-01T00:00:00Z,46.0,people with electricity (%),"Micronesia, Fed. Sts. 2000"
+wb_electricity_access_annual,wb:FSM,access_to_electricity,2024-01-01T00:00:00Z,88.9,people with electricity (%),"Micronesia, Fed. Sts. 2024"
+wb_electricity_access_annual,wb:GAB,access_to_electricity,2000-01-01T00:00:00Z,73.6,people with electricity (%),Gabon 2000
+wb_electricity_access_annual,wb:GAB,access_to_electricity,2024-01-01T00:00:00Z,95.1,people with electricity (%),Gabon 2024
+wb_electricity_access_annual,wb:GBR,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),United Kingdom 2000
+wb_electricity_access_annual,wb:GBR,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),United Kingdom 2024
+wb_electricity_access_annual,wb:GEO,access_to_electricity,2000-01-01T00:00:00Z,99.8,people with electricity (%),Georgia 2000
+wb_electricity_access_annual,wb:GEO,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Georgia 2024
+wb_electricity_access_annual,wb:GHA,access_to_electricity,2000-01-01T00:00:00Z,43.7,people with electricity (%),Ghana 2000
+wb_electricity_access_annual,wb:GHA,access_to_electricity,2024-01-01T00:00:00Z,91.9,people with electricity (%),Ghana 2024
+wb_electricity_access_annual,wb:GIB,access_to_electricity,2000-01-01T00:00:00Z,99.9,people with electricity (%),Gibraltar 2000
+wb_electricity_access_annual,wb:GIB,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Gibraltar 2024
+wb_electricity_access_annual,wb:GIN,access_to_electricity,2000-01-01T00:00:00Z,15.2,people with electricity (%),Guinea 2000
+wb_electricity_access_annual,wb:GIN,access_to_electricity,2024-01-01T00:00:00Z,53.8,people with electricity (%),Guinea 2024
+wb_electricity_access_annual,wb:GMB,access_to_electricity,2000-01-01T00:00:00Z,34.3,people with electricity (%),"Gambia, The 2000"
+wb_electricity_access_annual,wb:GMB,access_to_electricity,2024-01-01T00:00:00Z,69.0,people with electricity (%),"Gambia, The 2024"
+wb_electricity_access_annual,wb:GNB,access_to_electricity,2024-01-01T00:00:00Z,43.7,people with electricity (%),Guinea-Bissau 2024
+wb_electricity_access_annual,wb:GNQ,access_to_electricity,2000-01-01T00:00:00Z,64.8,people with electricity (%),Equatorial Guinea 2000
+wb_electricity_access_annual,wb:GNQ,access_to_electricity,2024-01-01T00:00:00Z,65.1,people with electricity (%),Equatorial Guinea 2024
+wb_electricity_access_annual,wb:GRC,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Greece 2000
+wb_electricity_access_annual,wb:GRC,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Greece 2024
+wb_electricity_access_annual,wb:GRD,access_to_electricity,2000-01-01T00:00:00Z,86.0,people with electricity (%),Grenada 2000
+wb_electricity_access_annual,wb:GRD,access_to_electricity,2024-01-01T00:00:00Z,95.6,people with electricity (%),Grenada 2024
+wb_electricity_access_annual,wb:GRL,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Greenland 2000
+wb_electricity_access_annual,wb:GRL,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Greenland 2024
+wb_electricity_access_annual,wb:GTM,access_to_electricity,2000-01-01T00:00:00Z,73.3,people with electricity (%),Guatemala 2000
+wb_electricity_access_annual,wb:GTM,access_to_electricity,2024-01-01T00:00:00Z,90.9,people with electricity (%),Guatemala 2024
+wb_electricity_access_annual,wb:GUM,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Guam 2000
+wb_electricity_access_annual,wb:GUM,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Guam 2024
+wb_electricity_access_annual,wb:GUY,access_to_electricity,2000-01-01T00:00:00Z,74.6,people with electricity (%),Guyana 2000
+wb_electricity_access_annual,wb:GUY,access_to_electricity,2024-01-01T00:00:00Z,93.0,people with electricity (%),Guyana 2024
+wb_electricity_access_annual,wb:HKG,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),"Hong Kong SAR, China 2000"
+wb_electricity_access_annual,wb:HKG,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),"Hong Kong SAR, China 2024"
+wb_electricity_access_annual,wb:HND,access_to_electricity,2000-01-01T00:00:00Z,67.4,people with electricity (%),Honduras 2000
+wb_electricity_access_annual,wb:HND,access_to_electricity,2024-01-01T00:00:00Z,95.5,people with electricity (%),Honduras 2024
+wb_electricity_access_annual,wb:HRV,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Croatia 2000
+wb_electricity_access_annual,wb:HRV,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Croatia 2024
+wb_electricity_access_annual,wb:HTI,access_to_electricity,2000-01-01T00:00:00Z,33.7,people with electricity (%),Haiti 2000
+wb_electricity_access_annual,wb:HTI,access_to_electricity,2024-01-01T00:00:00Z,53.9,people with electricity (%),Haiti 2024
+wb_electricity_access_annual,wb:HUN,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Hungary 2000
+wb_electricity_access_annual,wb:HUN,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Hungary 2024
+wb_electricity_access_annual,wb:IDN,access_to_electricity,2000-01-01T00:00:00Z,86.3,people with electricity (%),Indonesia 2000
+wb_electricity_access_annual,wb:IDN,access_to_electricity,2024-01-01T00:00:00Z,99.9,people with electricity (%),Indonesia 2024
+wb_electricity_access_annual,wb:IMN,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Isle of Man 2000
+wb_electricity_access_annual,wb:IMN,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Isle of Man 2024
+wb_electricity_access_annual,wb:IND,access_to_electricity,2000-01-01T00:00:00Z,60.3,people with electricity (%),India 2000
+wb_electricity_access_annual,wb:IND,access_to_electricity,2024-01-01T00:00:00Z,99.9,people with electricity (%),India 2024
+wb_electricity_access_annual,wb:IRL,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Ireland 2000
+wb_electricity_access_annual,wb:IRL,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Ireland 2024
+wb_electricity_access_annual,wb:IRN,access_to_electricity,2000-01-01T00:00:00Z,97.9,people with electricity (%),"Iran, Islamic Rep. 2000"
+wb_electricity_access_annual,wb:IRN,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),"Iran, Islamic Rep. 2024"
+wb_electricity_access_annual,wb:IRQ,access_to_electricity,2000-01-01T00:00:00Z,96.8,people with electricity (%),Iraq 2000
+wb_electricity_access_annual,wb:IRQ,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Iraq 2024
+wb_electricity_access_annual,wb:ISL,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Iceland 2000
+wb_electricity_access_annual,wb:ISL,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Iceland 2024
+wb_electricity_access_annual,wb:ISR,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Israel 2000
+wb_electricity_access_annual,wb:ISR,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Israel 2024
+wb_electricity_access_annual,wb:ITA,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Italy 2000
+wb_electricity_access_annual,wb:ITA,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Italy 2024
+wb_electricity_access_annual,wb:JAM,access_to_electricity,2000-01-01T00:00:00Z,84.4,people with electricity (%),Jamaica 2000
+wb_electricity_access_annual,wb:JAM,access_to_electricity,2024-01-01T00:00:00Z,97.7,people with electricity (%),Jamaica 2024
+wb_electricity_access_annual,wb:JOR,access_to_electricity,2000-01-01T00:00:00Z,99.0,people with electricity (%),Jordan 2000
+wb_electricity_access_annual,wb:JOR,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Jordan 2024
+wb_electricity_access_annual,wb:JPN,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Japan 2000
+wb_electricity_access_annual,wb:JPN,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Japan 2024
+wb_electricity_access_annual,wb:KAZ,access_to_electricity,2000-01-01T00:00:00Z,99.6,people with electricity (%),Kazakhstan 2000
+wb_electricity_access_annual,wb:KAZ,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Kazakhstan 2024
+wb_electricity_access_annual,wb:KEN,access_to_electricity,2000-01-01T00:00:00Z,15.2,people with electricity (%),Kenya 2000
+wb_electricity_access_annual,wb:KEN,access_to_electricity,2024-01-01T00:00:00Z,77.0,people with electricity (%),Kenya 2024
+wb_electricity_access_annual,wb:KGZ,access_to_electricity,2000-01-01T00:00:00Z,99.6,people with electricity (%),Kyrgyz Republic 2000
+wb_electricity_access_annual,wb:KGZ,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Kyrgyz Republic 2024
+wb_electricity_access_annual,wb:KHM,access_to_electricity,2000-01-01T00:00:00Z,16.6,people with electricity (%),Cambodia 2000
+wb_electricity_access_annual,wb:KHM,access_to_electricity,2024-01-01T00:00:00Z,99.2,people with electricity (%),Cambodia 2024
+wb_electricity_access_annual,wb:KIR,access_to_electricity,2000-01-01T00:00:00Z,55.6,people with electricity (%),Kiribati 2000
+wb_electricity_access_annual,wb:KIR,access_to_electricity,2024-01-01T00:00:00Z,97.7,people with electricity (%),Kiribati 2024
+wb_electricity_access_annual,wb:KNA,access_to_electricity,2000-01-01T00:00:00Z,95.4,people with electricity (%),St. Kitts and Nevis 2000
+wb_electricity_access_annual,wb:KNA,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),St. Kitts and Nevis 2024
+wb_electricity_access_annual,wb:KOR,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),"Korea, Rep. 2000"
+wb_electricity_access_annual,wb:KOR,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),"Korea, Rep. 2024"
+wb_electricity_access_annual,wb:KWT,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Kuwait 2000
+wb_electricity_access_annual,wb:KWT,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Kuwait 2024
+wb_electricity_access_annual,wb:LAO,access_to_electricity,2000-01-01T00:00:00Z,42.6,people with electricity (%),Lao PDR 2000
+wb_electricity_access_annual,wb:LAO,access_to_electricity,2024-01-01T00:00:00Z,96.5,people with electricity (%),Lao PDR 2024
+wb_electricity_access_annual,wb:LBN,access_to_electricity,2000-01-01T00:00:00Z,99.3,people with electricity (%),Lebanon 2000
+wb_electricity_access_annual,wb:LBN,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Lebanon 2024
+wb_electricity_access_annual,wb:LBR,access_to_electricity,2024-01-01T00:00:00Z,34.9,people with electricity (%),Liberia 2024
+wb_electricity_access_annual,wb:LBY,access_to_electricity,2000-01-01T00:00:00Z,99.8,people with electricity (%),Libya 2000
+wb_electricity_access_annual,wb:LBY,access_to_electricity,2024-01-01T00:00:00Z,77.4,people with electricity (%),Libya 2024
+wb_electricity_access_annual,wb:LCA,access_to_electricity,2000-01-01T00:00:00Z,86.0,people with electricity (%),St. Lucia 2000
+wb_electricity_access_annual,wb:LCA,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),St. Lucia 2024
+wb_electricity_access_annual,wb:LIE,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Liechtenstein 2000
+wb_electricity_access_annual,wb:LIE,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Liechtenstein 2024
+wb_electricity_access_annual,wb:LKA,access_to_electricity,2000-01-01T00:00:00Z,70.3,people with electricity (%),Sri Lanka 2000
+wb_electricity_access_annual,wb:LKA,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Sri Lanka 2024
+wb_electricity_access_annual,wb:LSO,access_to_electricity,2000-01-01T00:00:00Z,4.3,people with electricity (%),Lesotho 2000
+wb_electricity_access_annual,wb:LSO,access_to_electricity,2024-01-01T00:00:00Z,60.6,people with electricity (%),Lesotho 2024
+wb_electricity_access_annual,wb:LTU,access_to_electricity,2000-01-01T00:00:00Z,99.5,people with electricity (%),Lithuania 2000
+wb_electricity_access_annual,wb:LTU,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Lithuania 2024
+wb_electricity_access_annual,wb:LUX,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Luxembourg 2000
+wb_electricity_access_annual,wb:LUX,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Luxembourg 2024
+wb_electricity_access_annual,wb:LVA,access_to_electricity,2000-01-01T00:00:00Z,99.9,people with electricity (%),Latvia 2000
+wb_electricity_access_annual,wb:LVA,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Latvia 2024
+wb_electricity_access_annual,wb:MAC,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),"Macao SAR, China 2000"
+wb_electricity_access_annual,wb:MAC,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),"Macao SAR, China 2024"
+wb_electricity_access_annual,wb:MAF,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),St. Martin (French part) 2000
+wb_electricity_access_annual,wb:MAF,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),St. Martin (French part) 2024
+wb_electricity_access_annual,wb:MAR,access_to_electricity,2000-01-01T00:00:00Z,69.8,people with electricity (%),Morocco 2000
+wb_electricity_access_annual,wb:MAR,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Morocco 2024
+wb_electricity_access_annual,wb:MCO,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Monaco 2000
+wb_electricity_access_annual,wb:MCO,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Monaco 2024
+wb_electricity_access_annual,wb:MDA,access_to_electricity,2000-01-01T00:00:00Z,98.7,people with electricity (%),Moldova 2000
+wb_electricity_access_annual,wb:MDA,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Moldova 2024
+wb_electricity_access_annual,wb:MDG,access_to_electricity,2000-01-01T00:00:00Z,12.6,people with electricity (%),Madagascar 2000
+wb_electricity_access_annual,wb:MDG,access_to_electricity,2024-01-01T00:00:00Z,42.5,people with electricity (%),Madagascar 2024
+wb_electricity_access_annual,wb:MDV,access_to_electricity,2000-01-01T00:00:00Z,83.8,people with electricity (%),Maldives 2000
+wb_electricity_access_annual,wb:MDV,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Maldives 2024
+wb_electricity_access_annual,wb:MEX,access_to_electricity,2000-01-01T00:00:00Z,98.0,people with electricity (%),Mexico 2000
+wb_electricity_access_annual,wb:MEX,access_to_electricity,2024-01-01T00:00:00Z,99.8,people with electricity (%),Mexico 2024
+wb_electricity_access_annual,wb:MHL,access_to_electricity,2000-01-01T00:00:00Z,68.6,people with electricity (%),Marshall Islands 2000
+wb_electricity_access_annual,wb:MHL,access_to_electricity,2024-01-01T00:00:00Z,97.2,people with electricity (%),Marshall Islands 2024
+wb_electricity_access_annual,wb:MKD,access_to_electricity,2000-01-01T00:00:00Z,99.0,people with electricity (%),North Macedonia 2000
+wb_electricity_access_annual,wb:MKD,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),North Macedonia 2024
+wb_electricity_access_annual,wb:MLI,access_to_electricity,2000-01-01T00:00:00Z,9.6,people with electricity (%),Mali 2000
+wb_electricity_access_annual,wb:MLI,access_to_electricity,2024-01-01T00:00:00Z,49.5,people with electricity (%),Mali 2024
+wb_electricity_access_annual,wb:MLT,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Malta 2000
+wb_electricity_access_annual,wb:MLT,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Malta 2024
+wb_electricity_access_annual,wb:MMR,access_to_electricity,2000-01-01T00:00:00Z,41.9,people with electricity (%),Myanmar 2000
+wb_electricity_access_annual,wb:MMR,access_to_electricity,2024-01-01T00:00:00Z,80.4,people with electricity (%),Myanmar 2024
+wb_electricity_access_annual,wb:MNE,access_to_electricity,2000-01-01T00:00:00Z,99.1,people with electricity (%),Montenegro 2000
+wb_electricity_access_annual,wb:MNE,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Montenegro 2024
+wb_electricity_access_annual,wb:MNG,access_to_electricity,2000-01-01T00:00:00Z,67.3,people with electricity (%),Mongolia 2000
+wb_electricity_access_annual,wb:MNG,access_to_electricity,2024-01-01T00:00:00Z,99.1,people with electricity (%),Mongolia 2024
+wb_electricity_access_annual,wb:MNP,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Northern Mariana Islands 2000
+wb_electricity_access_annual,wb:MNP,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Northern Mariana Islands 2024
+wb_electricity_access_annual,wb:MOZ,access_to_electricity,2000-01-01T00:00:00Z,6.1,people with electricity (%),Mozambique 2000
+wb_electricity_access_annual,wb:MOZ,access_to_electricity,2024-01-01T00:00:00Z,36.9,people with electricity (%),Mozambique 2024
+wb_electricity_access_annual,wb:MRT,access_to_electricity,2000-01-01T00:00:00Z,19.1,people with electricity (%),Mauritania 2000
+wb_electricity_access_annual,wb:MRT,access_to_electricity,2024-01-01T00:00:00Z,52.2,people with electricity (%),Mauritania 2024
+wb_electricity_access_annual,wb:MUS,access_to_electricity,2000-01-01T00:00:00Z,99.0,people with electricity (%),Mauritius 2000
+wb_electricity_access_annual,wb:MUS,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Mauritius 2024
+wb_electricity_access_annual,wb:MWI,access_to_electricity,2000-01-01T00:00:00Z,4.8,people with electricity (%),Malawi 2000
+wb_electricity_access_annual,wb:MWI,access_to_electricity,2024-01-01T00:00:00Z,15.6,people with electricity (%),Malawi 2024
+wb_electricity_access_annual,wb:MYS,access_to_electricity,2000-01-01T00:00:00Z,98.6,people with electricity (%),Malaysia 2000
+wb_electricity_access_annual,wb:MYS,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Malaysia 2024
+wb_electricity_access_annual,wb:NAM,access_to_electricity,2000-01-01T00:00:00Z,36.5,people with electricity (%),Namibia 2000
+wb_electricity_access_annual,wb:NAM,access_to_electricity,2024-01-01T00:00:00Z,59.3,people with electricity (%),Namibia 2024
+wb_electricity_access_annual,wb:NCL,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),New Caledonia 2000
+wb_electricity_access_annual,wb:NCL,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),New Caledonia 2024
+wb_electricity_access_annual,wb:NER,access_to_electricity,2000-01-01T00:00:00Z,6.5,people with electricity (%),Niger 2000
+wb_electricity_access_annual,wb:NER,access_to_electricity,2024-01-01T00:00:00Z,21.3,people with electricity (%),Niger 2024
+wb_electricity_access_annual,wb:NGA,access_to_electricity,2000-01-01T00:00:00Z,43.2,people with electricity (%),Nigeria 2000
+wb_electricity_access_annual,wb:NGA,access_to_electricity,2024-01-01T00:00:00Z,62.5,people with electricity (%),Nigeria 2024
+wb_electricity_access_annual,wb:NIC,access_to_electricity,2000-01-01T00:00:00Z,73.0,people with electricity (%),Nicaragua 2000
+wb_electricity_access_annual,wb:NIC,access_to_electricity,2024-01-01T00:00:00Z,88.7,people with electricity (%),Nicaragua 2024
+wb_electricity_access_annual,wb:NLD,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Netherlands 2000
+wb_electricity_access_annual,wb:NLD,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Netherlands 2024
+wb_electricity_access_annual,wb:NOR,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Norway 2000
+wb_electricity_access_annual,wb:NOR,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Norway 2024
+wb_electricity_access_annual,wb:NPL,access_to_electricity,2000-01-01T00:00:00Z,29.9,people with electricity (%),Nepal 2000
+wb_electricity_access_annual,wb:NPL,access_to_electricity,2024-01-01T00:00:00Z,97.9,people with electricity (%),Nepal 2024
+wb_electricity_access_annual,wb:NRU,access_to_electricity,2000-01-01T00:00:00Z,99.1,people with electricity (%),Naoero 2000
+wb_electricity_access_annual,wb:NRU,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Naoero 2024
+wb_electricity_access_annual,wb:NZL,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),New Zealand 2000
+wb_electricity_access_annual,wb:NZL,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),New Zealand 2024
+wb_electricity_access_annual,wb:OMN,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Oman 2000
+wb_electricity_access_annual,wb:OMN,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Oman 2024
+wb_electricity_access_annual,wb:PAK,access_to_electricity,2000-01-01T00:00:00Z,72.8,people with electricity (%),Pakistan 2000
+wb_electricity_access_annual,wb:PAK,access_to_electricity,2024-01-01T00:00:00Z,95.7,people with electricity (%),Pakistan 2024
+wb_electricity_access_annual,wb:PAN,access_to_electricity,2000-01-01T00:00:00Z,81.4,people with electricity (%),Panama 2000
+wb_electricity_access_annual,wb:PAN,access_to_electricity,2024-01-01T00:00:00Z,96.0,people with electricity (%),Panama 2024
+wb_electricity_access_annual,wb:PER,access_to_electricity,2000-01-01T00:00:00Z,72.5,people with electricity (%),Peru 2000
+wb_electricity_access_annual,wb:PER,access_to_electricity,2024-01-01T00:00:00Z,96.5,people with electricity (%),Peru 2024
+wb_electricity_access_annual,wb:PHL,access_to_electricity,2000-01-01T00:00:00Z,74.7,people with electricity (%),Philippines 2000
+wb_electricity_access_annual,wb:PHL,access_to_electricity,2024-01-01T00:00:00Z,94.8,people with electricity (%),Philippines 2024
+wb_electricity_access_annual,wb:PLW,access_to_electricity,2000-01-01T00:00:00Z,97.9,people with electricity (%),Palau 2000
+wb_electricity_access_annual,wb:PLW,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Palau 2024
+wb_electricity_access_annual,wb:PNG,access_to_electricity,2000-01-01T00:00:00Z,12.4,people with electricity (%),Papua New Guinea 2000
+wb_electricity_access_annual,wb:PNG,access_to_electricity,2024-01-01T00:00:00Z,43.3,people with electricity (%),Papua New Guinea 2024
+wb_electricity_access_annual,wb:POL,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Poland 2000
+wb_electricity_access_annual,wb:POL,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Poland 2024
+wb_electricity_access_annual,wb:PRI,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Puerto Rico (US) 2000
+wb_electricity_access_annual,wb:PRI,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Puerto Rico (US) 2024
+wb_electricity_access_annual,wb:PRK,access_to_electricity,2024-01-01T00:00:00Z,61.4,people with electricity (%),"Korea, Dem. People's Rep. 2024"
+wb_electricity_access_annual,wb:PRT,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Portugal 2000
+wb_electricity_access_annual,wb:PRT,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Portugal 2024
+wb_electricity_access_annual,wb:PRY,access_to_electricity,2000-01-01T00:00:00Z,89.6,people with electricity (%),Paraguay 2000
+wb_electricity_access_annual,wb:PRY,access_to_electricity,2024-01-01T00:00:00Z,99.8,people with electricity (%),Paraguay 2024
+wb_electricity_access_annual,wb:PSE,access_to_electricity,2000-01-01T00:00:00Z,99.7,people with electricity (%),West Bank and Gaza 2000
+wb_electricity_access_annual,wb:PSE,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),West Bank and Gaza 2024
+wb_electricity_access_annual,wb:PYF,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),French Polynesia 2000
+wb_electricity_access_annual,wb:PYF,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),French Polynesia 2024
+wb_electricity_access_annual,wb:QAT,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Qatar 2000
+wb_electricity_access_annual,wb:QAT,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Qatar 2024
+wb_electricity_access_annual,wb:ROU,access_to_electricity,2000-01-01T00:00:00Z,94.4,people with electricity (%),Romania 2000
+wb_electricity_access_annual,wb:ROU,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Romania 2024
+wb_electricity_access_annual,wb:RUS,access_to_electricity,2000-01-01T00:00:00Z,97.8,people with electricity (%),Russian Federation 2000
+wb_electricity_access_annual,wb:RUS,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Russian Federation 2024
+wb_electricity_access_annual,wb:RWA,access_to_electricity,2000-01-01T00:00:00Z,6.2,people with electricity (%),Rwanda 2000
+wb_electricity_access_annual,wb:RWA,access_to_electricity,2024-01-01T00:00:00Z,72.0,people with electricity (%),Rwanda 2024
+wb_electricity_access_annual,wb:SAU,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Saudi Arabia 2000
+wb_electricity_access_annual,wb:SAU,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Saudi Arabia 2024
+wb_electricity_access_annual,wb:SDN,access_to_electricity,2000-01-01T00:00:00Z,23.0,people with electricity (%),Sudan 2000
+wb_electricity_access_annual,wb:SDN,access_to_electricity,2024-01-01T00:00:00Z,66.0,people with electricity (%),Sudan 2024
+wb_electricity_access_annual,wb:SEN,access_to_electricity,2000-01-01T00:00:00Z,37.7,people with electricity (%),Senegal 2000
+wb_electricity_access_annual,wb:SEN,access_to_electricity,2024-01-01T00:00:00Z,82.9,people with electricity (%),Senegal 2024
+wb_electricity_access_annual,wb:SGP,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Singapore 2000
+wb_electricity_access_annual,wb:SGP,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Singapore 2024
+wb_electricity_access_annual,wb:SLB,access_to_electricity,2000-01-01T00:00:00Z,4.7,people with electricity (%),Solomon Islands 2000
+wb_electricity_access_annual,wb:SLB,access_to_electricity,2024-01-01T00:00:00Z,81.5,people with electricity (%),Solomon Islands 2024
+wb_electricity_access_annual,wb:SLE,access_to_electricity,2000-01-01T00:00:00Z,7.7,people with electricity (%),Sierra Leone 2000
+wb_electricity_access_annual,wb:SLE,access_to_electricity,2024-01-01T00:00:00Z,39.2,people with electricity (%),Sierra Leone 2024
+wb_electricity_access_annual,wb:SLV,access_to_electricity,2000-01-01T00:00:00Z,84.5,people with electricity (%),El Salvador 2000
+wb_electricity_access_annual,wb:SLV,access_to_electricity,2024-01-01T00:00:00Z,98.7,people with electricity (%),El Salvador 2024
+wb_electricity_access_annual,wb:SMR,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),San Marino 2000
+wb_electricity_access_annual,wb:SMR,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),San Marino 2024
+wb_electricity_access_annual,wb:SOM,access_to_electricity,2000-01-01T00:00:00Z,2.1,people with electricity (%),"Somalia, Fed. Rep. 2000"
+wb_electricity_access_annual,wb:SOM,access_to_electricity,2024-01-01T00:00:00Z,54.4,people with electricity (%),"Somalia, Fed. Rep. 2024"
+wb_electricity_access_annual,wb:SRB,access_to_electricity,2000-01-01T00:00:00Z,99.9,people with electricity (%),Serbia 2000
+wb_electricity_access_annual,wb:SRB,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Serbia 2024
+wb_electricity_access_annual,wb:SSD,access_to_electricity,2024-01-01T00:00:00Z,5.4,people with electricity (%),South Sudan 2024
+wb_electricity_access_annual,wb:STP,access_to_electricity,2000-01-01T00:00:00Z,52.9,people with electricity (%),Sao Tome and Principe 2000
+wb_electricity_access_annual,wb:STP,access_to_electricity,2024-01-01T00:00:00Z,77.7,people with electricity (%),Sao Tome and Principe 2024
+wb_electricity_access_annual,wb:SUR,access_to_electricity,2000-01-01T00:00:00Z,95.4,people with electricity (%),Suriname 2000
+wb_electricity_access_annual,wb:SUR,access_to_electricity,2024-01-01T00:00:00Z,99.0,people with electricity (%),Suriname 2024
+wb_electricity_access_annual,wb:SVK,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Slovak Republic 2000
+wb_electricity_access_annual,wb:SVK,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Slovak Republic 2024
+wb_electricity_access_annual,wb:SVN,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Slovenia 2000
+wb_electricity_access_annual,wb:SVN,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Slovenia 2024
+wb_electricity_access_annual,wb:SWE,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Sweden 2000
+wb_electricity_access_annual,wb:SWE,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Sweden 2024
+wb_electricity_access_annual,wb:SWZ,access_to_electricity,2000-01-01T00:00:00Z,20.4,people with electricity (%),Eswatini 2000
+wb_electricity_access_annual,wb:SWZ,access_to_electricity,2024-01-01T00:00:00Z,89.3,people with electricity (%),Eswatini 2024
+wb_electricity_access_annual,wb:SXM,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Sint Maarten (Dutch part) 2000
+wb_electricity_access_annual,wb:SXM,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Sint Maarten (Dutch part) 2024
+wb_electricity_access_annual,wb:SYC,access_to_electricity,2000-01-01T00:00:00Z,94.1,people with electricity (%),Seychelles 2000
+wb_electricity_access_annual,wb:SYC,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Seychelles 2024
+wb_electricity_access_annual,wb:SYR,access_to_electricity,2000-01-01T00:00:00Z,93.4,people with electricity (%),Syrian Arab Republic 2000
+wb_electricity_access_annual,wb:SYR,access_to_electricity,2024-01-01T00:00:00Z,89.3,people with electricity (%),Syrian Arab Republic 2024
+wb_electricity_access_annual,wb:TCA,access_to_electricity,2000-01-01T00:00:00Z,95.6,people with electricity (%),Turks and Caicos Islands 2000
+wb_electricity_access_annual,wb:TCA,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Turks and Caicos Islands 2024
+wb_electricity_access_annual,wb:TCD,access_to_electricity,2000-01-01T00:00:00Z,3.1,people with electricity (%),Chad 2000
+wb_electricity_access_annual,wb:TCD,access_to_electricity,2024-01-01T00:00:00Z,13.4,people with electricity (%),Chad 2024
+wb_electricity_access_annual,wb:TGO,access_to_electricity,2000-01-01T00:00:00Z,17.0,people with electricity (%),Togo 2000
+wb_electricity_access_annual,wb:TGO,access_to_electricity,2024-01-01T00:00:00Z,61.1,people with electricity (%),Togo 2024
+wb_electricity_access_annual,wb:THA,access_to_electricity,2000-01-01T00:00:00Z,82.1,people with electricity (%),Thailand 2000
+wb_electricity_access_annual,wb:THA,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Thailand 2024
+wb_electricity_access_annual,wb:TJK,access_to_electricity,2000-01-01T00:00:00Z,98.5,people with electricity (%),Tajikistan 2000
+wb_electricity_access_annual,wb:TJK,access_to_electricity,2024-01-01T00:00:00Z,99.9,people with electricity (%),Tajikistan 2024
+wb_electricity_access_annual,wb:TKM,access_to_electricity,2000-01-01T00:00:00Z,99.6,people with electricity (%),Turkmenistan 2000
+wb_electricity_access_annual,wb:TKM,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Turkmenistan 2024
+wb_electricity_access_annual,wb:TLS,access_to_electricity,2000-01-01T00:00:00Z,17.8,people with electricity (%),Timor-Leste 2000
+wb_electricity_access_annual,wb:TLS,access_to_electricity,2024-01-01T00:00:00Z,94.3,people with electricity (%),Timor-Leste 2024
+wb_electricity_access_annual,wb:TON,access_to_electricity,2000-01-01T00:00:00Z,85.6,people with electricity (%),Tonga 2000
+wb_electricity_access_annual,wb:TON,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Tonga 2024
+wb_electricity_access_annual,wb:TTO,access_to_electricity,2000-01-01T00:00:00Z,91.3,people with electricity (%),Trinidad and Tobago 2000
+wb_electricity_access_annual,wb:TTO,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Trinidad and Tobago 2024
+wb_electricity_access_annual,wb:TUN,access_to_electricity,2000-01-01T00:00:00Z,94.8,people with electricity (%),Tunisia 2000
+wb_electricity_access_annual,wb:TUN,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Tunisia 2024
+wb_electricity_access_annual,wb:TUR,access_to_electricity,2000-01-01T00:00:00Z,99.9,people with electricity (%),Turkiye 2000
+wb_electricity_access_annual,wb:TUR,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Turkiye 2024
+wb_electricity_access_annual,wb:TUV,access_to_electricity,2000-01-01T00:00:00Z,94.6,people with electricity (%),Tuvalu 2000
+wb_electricity_access_annual,wb:TUV,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Tuvalu 2024
+wb_electricity_access_annual,wb:TZA,access_to_electricity,2000-01-01T00:00:00Z,8.7,people with electricity (%),Tanzania 2000
+wb_electricity_access_annual,wb:TZA,access_to_electricity,2024-01-01T00:00:00Z,52.4,people with electricity (%),Tanzania 2024
+wb_electricity_access_annual,wb:UGA,access_to_electricity,2000-01-01T00:00:00Z,7.4,people with electricity (%),Uganda 2000
+wb_electricity_access_annual,wb:UGA,access_to_electricity,2024-01-01T00:00:00Z,55.3,people with electricity (%),Uganda 2024
+wb_electricity_access_annual,wb:UKR,access_to_electricity,2000-01-01T00:00:00Z,99.1,people with electricity (%),Ukraine 2000
+wb_electricity_access_annual,wb:UKR,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Ukraine 2024
+wb_electricity_access_annual,wb:URY,access_to_electricity,2000-01-01T00:00:00Z,97.6,people with electricity (%),Uruguay 2000
+wb_electricity_access_annual,wb:URY,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Uruguay 2024
+wb_electricity_access_annual,wb:USA,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),United States 2000
+wb_electricity_access_annual,wb:USA,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),United States 2024
+wb_electricity_access_annual,wb:UZB,access_to_electricity,2000-01-01T00:00:00Z,99.6,people with electricity (%),Uzbekistan 2000
+wb_electricity_access_annual,wb:UZB,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Uzbekistan 2024
+wb_electricity_access_annual,wb:VCT,access_to_electricity,2000-01-01T00:00:00Z,80.0,people with electricity (%),St. Vincent and the Grenadines 2000
+wb_electricity_access_annual,wb:VCT,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),St. Vincent and the Grenadines 2024
+wb_electricity_access_annual,wb:VEN,access_to_electricity,2000-01-01T00:00:00Z,98.9,people with electricity (%),"Venezuela, RB 2000"
+wb_electricity_access_annual,wb:VEN,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),"Venezuela, RB 2024"
+wb_electricity_access_annual,wb:VGB,access_to_electricity,2000-01-01T00:00:00Z,97.1,people with electricity (%),British Virgin Islands 2000
+wb_electricity_access_annual,wb:VGB,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),British Virgin Islands 2024
+wb_electricity_access_annual,wb:VIR,access_to_electricity,2000-01-01T00:00:00Z,100.0,people with electricity (%),Virgin Islands (U.S.) 2000
+wb_electricity_access_annual,wb:VIR,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Virgin Islands (U.S.) 2024
+wb_electricity_access_annual,wb:VNM,access_to_electricity,2000-01-01T00:00:00Z,88.2,people with electricity (%),Viet Nam 2000
+wb_electricity_access_annual,wb:VNM,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Viet Nam 2024
+wb_electricity_access_annual,wb:VUT,access_to_electricity,2000-01-01T00:00:00Z,22.2,people with electricity (%),Vanuatu 2000
+wb_electricity_access_annual,wb:VUT,access_to_electricity,2024-01-01T00:00:00Z,65.5,people with electricity (%),Vanuatu 2024
+wb_electricity_access_annual,wb:WSM,access_to_electricity,2000-01-01T00:00:00Z,88.0,people with electricity (%),Samoa 2000
+wb_electricity_access_annual,wb:WSM,access_to_electricity,2024-01-01T00:00:00Z,100.0,people with electricity (%),Samoa 2024
+wb_electricity_access_annual,wb:YEM,access_to_electricity,2000-01-01T00:00:00Z,49.2,people with electricity (%),"Yemen, Rep. 2000"
+wb_electricity_access_annual,wb:YEM,access_to_electricity,2024-01-01T00:00:00Z,86.3,people with electricity (%),"Yemen, Rep. 2024"
+wb_electricity_access_annual,wb:ZAF,access_to_electricity,2000-01-01T00:00:00Z,72.4,people with electricity (%),South Africa 2000
+wb_electricity_access_annual,wb:ZAF,access_to_electricity,2024-01-01T00:00:00Z,90.2,people with electricity (%),South Africa 2024
+wb_electricity_access_annual,wb:ZMB,access_to_electricity,2000-01-01T00:00:00Z,16.7,people with electricity (%),Zambia 2000
+wb_electricity_access_annual,wb:ZMB,access_to_electricity,2024-01-01T00:00:00Z,53.6,people with electricity (%),Zambia 2024
+wb_electricity_access_annual,wb:ZWE,access_to_electricity,2000-01-01T00:00:00Z,33.7,people with electricity (%),Zimbabwe 2000
+wb_electricity_access_annual,wb:ZWE,access_to_electricity,2024-01-01T00:00:00Z,62.0,people with electricity (%),Zimbabwe 2024

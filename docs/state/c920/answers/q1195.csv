@@ -1,0 +1,57 @@
+# Chain 920, q1195: How much natural gas did America's pipelines burn to move gas in 2025, against 2015?
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:14:03Z
+# Careful: EIA's natural gas consumption by end use: pipeline and distribution use, the US, MMcf (the gas burned in compressors to move gas, and used in distribution), 2001 to 2025; beside it the gas delivered to consumers. 2025 is EIA's newest annual figure.
+# eia_gas_other_uses_state_annual: Retrieved: 20261024T010033Z (UTC) by warehouse/connectors/eia_gas_other_uses_state.py; 0 requests of 15
+# eia_gas_other_uses_state_annual: Source: eia:natural-gas/cons/sum:annual U.S. Energy Information Administration, Natural Gas Annual, consumption by end use and state (API v2, route natural-gas/cons/sum), https://www.eia.gov/naturalgas/annual/
+# eia_gas_other_uses_state_annual: File holds 3838 rows, one snapshot; the previous file held 3838 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2001-01-01T00:00:00Z,20495108.0,US delivered to consumers (MMcf),2001
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2001-01-01T00:00:00Z,624964.0,US consumption pipeline fuel (MMcf),2001
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2002-01-01T00:00:00Z,21247016.0,US delivered to consumers (MMcf),2002
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2002-01-01T00:00:00Z,666920.0,US consumption pipeline fuel (MMcf),2002
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2003-01-01T00:00:00Z,20562727.0,US delivered to consumers (MMcf),2003
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2003-01-01T00:00:00Z,591492.0,US consumption pipeline fuel (MMcf),2003
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2004-01-01T00:00:00Z,20738454.0,US delivered to consumers (MMcf),2004
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2004-01-01T00:00:00Z,566187.0,US consumption pipeline fuel (MMcf),2004
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2005-01-01T00:00:00Z,20318892.0,US delivered to consumers (MMcf),2005
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2005-01-01T00:00:00Z,584026.0,US consumption pipeline fuel (MMcf),2005
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2006-01-01T00:00:00Z,19972881.0,US delivered to consumers (MMcf),2006
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2006-01-01T00:00:00Z,584213.0,US consumption pipeline fuel (MMcf),2006
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2007-01-01T00:00:00Z,21256042.0,US delivered to consumers (MMcf),2007
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2007-01-01T00:00:00Z,621364.0,US consumption pipeline fuel (MMcf),2007
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2008-01-01T00:00:00Z,21409349.0,US delivered to consumers (MMcf),2008
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2008-01-01T00:00:00Z,647956.0,US consumption pipeline fuel (MMcf),2008
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2009-01-01T00:00:00Z,20964665.0,US delivered to consumers (MMcf),2009
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2009-01-01T00:00:00Z,670174.0,US consumption pipeline fuel (MMcf),2009
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2010-01-01T00:00:00Z,22127046.0,US delivered to consumers (MMcf),2010
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2010-01-01T00:00:00Z,674124.0,US consumption pipeline fuel (MMcf),2010
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2011-01-01T00:00:00Z,22467053.0,US delivered to consumers (MMcf),2011
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2011-01-01T00:00:00Z,687784.0,US consumption pipeline fuel (MMcf),2011
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2012-01-01T00:00:00Z,23411423.0,US delivered to consumers (MMcf),2012
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2012-01-01T00:00:00Z,730790.0,US consumption pipeline fuel (MMcf),2012
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2013-01-01T00:00:00Z,23838925.0,US delivered to consumers (MMcf),2013
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2013-01-01T00:00:00Z,833061.0,US consumption pipeline fuel (MMcf),2013
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2014-01-01T00:00:00Z,24381082.0,US delivered to consumers (MMcf),2014
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2014-01-01T00:00:00Z,700150.0,US consumption pipeline fuel (MMcf),2014
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2015-01-01T00:00:00Z,24989285.0,US delivered to consumers (MMcf),2015
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2015-01-01T00:00:00Z,678183.0,US consumption pipeline fuel (MMcf),2015
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2016-01-01T00:00:00Z,25212159.0,US delivered to consumers (MMcf),2016
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2016-01-01T00:00:00Z,686732.0,US consumption pipeline fuel (MMcf),2016
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2017-01-01T00:00:00Z,24834715.0,US delivered to consumers (MMcf),2017
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2017-01-01T00:00:00Z,722049.0,US consumption pipeline fuel (MMcf),2017
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2018-01-01T00:00:00Z,27568157.0,US delivered to consumers (MMcf),2018
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2018-01-01T00:00:00Z,876535.0,US consumption pipeline fuel (MMcf),2018
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2019-01-01T00:00:00Z,28291006.0,US delivered to consumers (MMcf),2019
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2019-01-01T00:00:00Z,1018095.0,US consumption pipeline fuel (MMcf),2019
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2020-01-01T00:00:00Z,27730961.0,US delivered to consumers (MMcf),2020
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2020-01-01T00:00:00Z,1020360.0,US consumption pipeline fuel (MMcf),2020
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2021-01-01T00:00:00Z,27663493.0,US delivered to consumers (MMcf),2021
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2021-01-01T00:00:00Z,1131472.0,US consumption pipeline fuel (MMcf),2021
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2022-01-01T00:00:00Z,29160286.0,US delivered to consumers (MMcf),2022
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2022-01-01T00:00:00Z,1252302.0,US consumption pipeline fuel (MMcf),2022
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2023-01-01T00:00:00Z,29409060.0,US delivered to consumers (MMcf),2023
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2023-01-01T00:00:00Z,1248395.0,US consumption pipeline fuel (MMcf),2023
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2024-01-01T00:00:00Z,29826721.0,US delivered to consumers (MMcf),2024
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2024-01-01T00:00:00Z,1277710.0,US consumption pipeline fuel (MMcf),2024
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGT:NUS,delivered_to_consumers,2025-01-01T00:00:00Z,30181736.0,US delivered to consumers (MMcf),2025
+eia_gas_other_uses_state_annual,eia_gas_other_uses:VGP:NUS,consumption_pipeline_fuel,2025-01-01T00:00:00Z,1295483.0,US consumption pipeline fuel (MMcf),2025

@@ -1,0 +1,106 @@
+# Chain 920, q1186: How many American homes still had a meter read by hand in 2025 (neither a smart meter nor an automated one), against 2015?
+# Built by docs/state/c920/answers/build_bj.py, 2026-12-17T02:14:03Z
+# Careful: EIA-861's advanced metering file: residential meters by kind, summed over the utilities that report: AMI (smart meters, two-way), AMR (read automatically, one way, often by a passing van) and standard meters (neither; EIA renamed the heading in 2020); EIA's state adjustments left out. A standard meter is read by a person; the count is meters, not homes.
+# eia861_advanced_meters: Retrieved: 20261023T032005Z (UTC) by warehouse/connectors/eia861_meters_netmetering.py (the zips as saved by earlier runs)
+# eia861_advanced_meters: Source: eia:eia861:advanced_meters U.S. Energy Information Administration, Form EIA-861 Annual Electric Power Industry Report (Advanced_Meters_<year>.xlsx), https://www.eia.gov/electricity/data/eia861/
+# eia861_advanced_meters: File holds 497838 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia861_advanced_meters,eia861_am:US,ami,2015-01-01T00:00:00Z,57196710.0,"homes' meters, every utility summed: ami",ami 2015
+eia861_advanced_meters,eia861_am:US,ami,2016-01-01T00:00:00Z,62450433.0,"homes' meters, every utility summed: ami",ami 2016
+eia861_advanced_meters,eia861_am:US,ami,2017-01-01T00:00:00Z,69865097.0,"homes' meters, every utility summed: ami",ami 2017
+eia861_advanced_meters,eia861_am:US,ami,2018-01-01T00:00:00Z,76606401.0,"homes' meters, every utility summed: ami",ami 2018
+eia861_advanced_meters,eia861_am:US,ami,2019-01-01T00:00:00Z,83659357.0,"homes' meters, every utility summed: ami",ami 2019
+eia861_advanced_meters,eia861_am:US,ami,2020-01-01T00:00:00Z,90922391.0,"homes' meters, every utility summed: ami",ami 2020
+eia861_advanced_meters,eia861_am:US,ami,2021-01-01T00:00:00Z,97830520.0,"homes' meters, every utility summed: ami",ami 2021
+eia861_advanced_meters,eia861_am:US,ami,2022-01-01T00:00:00Z,104865412.0,"homes' meters, every utility summed: ami",ami 2022
+eia861_advanced_meters,eia861_am:US,ami,2023-01-01T00:00:00Z,112950317.0,"homes' meters, every utility summed: ami",ami 2023
+eia861_advanced_meters,eia861_am:US,ami,2024-01-01T00:00:00Z,123903762.0,"homes' meters, every utility summed: ami",ami 2024
+eia861_advanced_meters,eia861_am:US,ami,2025-01-01T00:00:00Z,130096154.0,"homes' meters, every utility summed: ami",ami 2025
+eia861_advanced_meters,eia861_am:US,amr,2015-01-01T00:00:00Z,43825698.0,"homes' meters, every utility summed: amr",amr 2015
+eia861_advanced_meters,eia861_am:US,amr,2016-01-01T00:00:00Z,43014920.0,"homes' meters, every utility summed: amr",amr 2016
+eia861_advanced_meters,eia861_am:US,amr,2017-01-01T00:00:00Z,40343058.0,"homes' meters, every utility summed: amr",amr 2017
+eia861_advanced_meters,eia861_am:US,amr,2018-01-01T00:00:00Z,37629272.0,"homes' meters, every utility summed: amr",amr 2018
+eia861_advanced_meters,eia861_am:US,amr,2019-01-01T00:00:00Z,34635776.0,"homes' meters, every utility summed: amr",amr 2019
+eia861_advanced_meters,eia861_am:US,amr,2020-01-01T00:00:00Z,31286322.0,"homes' meters, every utility summed: amr",amr 2020
+eia861_advanced_meters,eia861_am:US,amr,2021-01-01T00:00:00Z,28277509.0,"homes' meters, every utility summed: amr",amr 2021
+eia861_advanced_meters,eia861_am:US,amr,2022-01-01T00:00:00Z,24955642.0,"homes' meters, every utility summed: amr",amr 2022
+eia861_advanced_meters,eia861_am:US,amr,2023-01-01T00:00:00Z,21265085.0,"homes' meters, every utility summed: amr",amr 2023
+eia861_advanced_meters,eia861_am:US,amr,2024-01-01T00:00:00Z,18249821.0,"homes' meters, every utility summed: amr",amr 2024
+eia861_advanced_meters,eia861_am:US,amr,2025-01-01T00:00:00Z,15162174.0,"homes' meters, every utility summed: amr",amr 2025
+eia861_advanced_meters,eia861_am:US,std,2015-01-01T00:00:00Z,32462728.0,"homes' meters, every utility summed: std",std 2015
+eia861_advanced_meters,eia861_am:US,std,2016-01-01T00:00:00Z,28516389.0,"homes' meters, every utility summed: std",std 2016
+eia861_advanced_meters,eia861_am:US,std,2017-01-01T00:00:00Z,24395851.0,"homes' meters, every utility summed: std",std 2017
+eia861_advanced_meters,eia861_am:US,std,2018-01-01T00:00:00Z,22065838.0,"homes' meters, every utility summed: std",std 2018
+eia861_advanced_meters,eia861_am:US,std,2019-01-01T00:00:00Z,20820851.0,"homes' meters, every utility summed: std",std 2019
+eia861_advanced_meters,eia861_am:US,std,2020-01-01T00:00:00Z,18112800.0,"homes' meters, every utility summed: std",std 2020
+eia861_advanced_meters,eia861_am:US,std,2021-01-01T00:00:00Z,16787194.0,"homes' meters, every utility summed: std",std 2021
+eia861_advanced_meters,eia861_am:US,std,2022-01-01T00:00:00Z,14918928.0,"homes' meters, every utility summed: std",std 2022
+eia861_advanced_meters,eia861_am:US,std,2023-01-01T00:00:00Z,12526777.0,"homes' meters, every utility summed: std",std 2023
+eia861_advanced_meters,eia861_am:US,std,2024-01-01T00:00:00Z,6310630.0,"homes' meters, every utility summed: std",std 2024
+eia861_advanced_meters,eia861_am:US,std,2025-01-01T00:00:00Z,4838294.0,"homes' meters, every utility summed: std",std 2025
+eia861_advanced_meters,eia861_am:US,total,2015-01-01T00:00:00Z,133485136.0,"homes' meters, every utility summed: total",total 2015
+eia861_advanced_meters,eia861_am:US,total,2016-01-01T00:00:00Z,133981742.0,"homes' meters, every utility summed: total",total 2016
+eia861_advanced_meters,eia861_am:US,total,2017-01-01T00:00:00Z,134604006.0,"homes' meters, every utility summed: total",total 2017
+eia861_advanced_meters,eia861_am:US,total,2018-01-01T00:00:00Z,136301511.0,"homes' meters, every utility summed: total",total 2018
+eia861_advanced_meters,eia861_am:US,total,2019-01-01T00:00:00Z,139115984.0,"homes' meters, every utility summed: total",total 2019
+eia861_advanced_meters,eia861_am:US,total,2020-01-01T00:00:00Z,140321513.0,"homes' meters, every utility summed: total",total 2020
+eia861_advanced_meters,eia861_am:US,total,2021-01-01T00:00:00Z,142895223.0,"homes' meters, every utility summed: total",total 2021
+eia861_advanced_meters,eia861_am:US,total,2022-01-01T00:00:00Z,144786897.0,"homes' meters, every utility summed: total",total 2022
+eia861_advanced_meters,eia861_am:US,total,2023-01-01T00:00:00Z,146742179.0,"homes' meters, every utility summed: total",total 2023
+eia861_advanced_meters,eia861_am:US,total,2024-01-01T00:00:00Z,148464213.0,"homes' meters, every utility summed: total",total 2024
+eia861_advanced_meters,eia861_am:US,total,2025-01-01T00:00:00Z,150096622.0,"homes' meters, every utility summed: total",total 2025
+eia861_advanced_meters,eia861_am:AK,std,2025-01-01T00:00:00Z,1190.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",AK
+eia861_advanced_meters,eia861_am:AL,std,2025-01-01T00:00:00Z,11761.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",AL
+eia861_advanced_meters,eia861_am:AR,std,2025-01-01T00:00:00Z,5548.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",AR
+eia861_advanced_meters,eia861_am:AS,std,2025-01-01T00:00:00Z,10913.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",AS
+eia861_advanced_meters,eia861_am:AZ,std,2025-01-01T00:00:00Z,2057.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",AZ
+eia861_advanced_meters,eia861_am:CA,std,2025-01-01T00:00:00Z,1060239.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",CA
+eia861_advanced_meters,eia861_am:CO,std,2025-01-01T00:00:00Z,1973.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",CO
+eia861_advanced_meters,eia861_am:CT,std,2025-01-01T00:00:00Z,682.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",CT
+eia861_advanced_meters,eia861_am:DC,std,2025-01-01T00:00:00Z,965.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",DC
+eia861_advanced_meters,eia861_am:DE,std,2025-01-01T00:00:00Z,47.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",DE
+eia861_advanced_meters,eia861_am:FL,std,2025-01-01T00:00:00Z,80969.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",FL
+eia861_advanced_meters,eia861_am:GA,std,2025-01-01T00:00:00Z,78956.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",GA
+eia861_advanced_meters,eia861_am:GU,std,2025-01-01T00:00:00Z,25.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",GU
+eia861_advanced_meters,eia861_am:HI,std,2025-01-01T00:00:00Z,13129.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",HI
+eia861_advanced_meters,eia861_am:IA,std,2025-01-01T00:00:00Z,23954.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",IA
+eia861_advanced_meters,eia861_am:ID,std,2025-01-01T00:00:00Z,342.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",ID
+eia861_advanced_meters,eia861_am:IL,std,2025-01-01T00:00:00Z,24396.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",IL
+eia861_advanced_meters,eia861_am:IN,std,2025-01-01T00:00:00Z,18782.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",IN
+eia861_advanced_meters,eia861_am:KS,std,2025-01-01T00:00:00Z,5176.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",KS
+eia861_advanced_meters,eia861_am:KY,std,2025-01-01T00:00:00Z,65364.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",KY
+eia861_advanced_meters,eia861_am:LA,std,2025-01-01T00:00:00Z,65799.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",LA
+eia861_advanced_meters,eia861_am:MA,std,2025-01-01T00:00:00Z,302727.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",MA
+eia861_advanced_meters,eia861_am:MD,std,2025-01-01T00:00:00Z,223466.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",MD
+eia861_advanced_meters,eia861_am:ME,std,2025-01-01T00:00:00Z,9504.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",ME
+eia861_advanced_meters,eia861_am:MI,std,2025-01-01T00:00:00Z,17768.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",MI
+eia861_advanced_meters,eia861_am:MN,std,2025-01-01T00:00:00Z,752.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",MN
+eia861_advanced_meters,eia861_am:MO,std,2025-01-01T00:00:00Z,62154.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",MO
+eia861_advanced_meters,eia861_am:MS,std,2025-01-01T00:00:00Z,12141.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",MS
+eia861_advanced_meters,eia861_am:MT,std,2025-01-01T00:00:00Z,2069.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",MT
+eia861_advanced_meters,eia861_am:NC,std,2025-01-01T00:00:00Z,29267.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",NC
+eia861_advanced_meters,eia861_am:ND,std,2025-01-01T00:00:00Z,25.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",ND
+eia861_advanced_meters,eia861_am:NE,std,2025-01-01T00:00:00Z,3874.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",NE
+eia861_advanced_meters,eia861_am:NH,std,2025-01-01T00:00:00Z,736.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",NH
+eia861_advanced_meters,eia861_am:NJ,std,2025-01-01T00:00:00Z,110839.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",NJ
+eia861_advanced_meters,eia861_am:NM,std,2025-01-01T00:00:00Z,513442.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",NM
+eia861_advanced_meters,eia861_am:NV,std,2025-01-01T00:00:00Z,2094.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",NV
+eia861_advanced_meters,eia861_am:NY,std,2025-01-01T00:00:00Z,226463.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",NY
+eia861_advanced_meters,eia861_am:OH,std,2025-01-01T00:00:00Z,957280.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",OH
+eia861_advanced_meters,eia861_am:OK,std,2025-01-01T00:00:00Z,501.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",OK
+eia861_advanced_meters,eia861_am:OR,std,2025-01-01T00:00:00Z,27537.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",OR
+eia861_advanced_meters,eia861_am:PA,std,2025-01-01T00:00:00Z,10784.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",PA
+eia861_advanced_meters,eia861_am:PR,std,2025-01-01T00:00:00Z,1419.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",PR
+eia861_advanced_meters,eia861_am:RI,std,2025-01-01T00:00:00Z,296.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",RI
+eia861_advanced_meters,eia861_am:SC,std,2025-01-01T00:00:00Z,2645.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",SC
+eia861_advanced_meters,eia861_am:SD,std,2025-01-01T00:00:00Z,2843.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",SD
+eia861_advanced_meters,eia861_am:TN,std,2025-01-01T00:00:00Z,81377.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",TN
+eia861_advanced_meters,eia861_am:TX,std,2025-01-01T00:00:00Z,26814.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",TX
+eia861_advanced_meters,eia861_am:UT,std,2025-01-01T00:00:00Z,455.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",UT
+eia861_advanced_meters,eia861_am:VA,std,2025-01-01T00:00:00Z,3606.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",VA
+eia861_advanced_meters,eia861_am:VI,std,2025-01-01T00:00:00Z,563.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",VI
+eia861_advanced_meters,eia861_am:VT,std,2025-01-01T00:00:00Z,7492.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",VT
+eia861_advanced_meters,eia861_am:WA,std,2025-01-01T00:00:00Z,349976.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",WA
+eia861_advanced_meters,eia861_am:WI,std,2025-01-01T00:00:00Z,25231.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",WI
+eia861_advanced_meters,eia861_am:WV,std,2025-01-01T00:00:00Z,349580.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",WV
+eia861_advanced_meters,eia861_am:WY,std,2025-01-01T00:00:00Z,307.0,"homes' standard meters (neither AMI nor AMR), the state's utilities summed",WY
