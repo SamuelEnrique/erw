@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:18 UTC
+
+- **C940-255, eye read 77 (table123 as written, seed 94077, `runs/c940/eye77/`): no mend.**
+  - Kept rows: 56 of 60 right; 4 Known limits, each listed. CMS's pipeline chart (K7); CenterPoint's cumulative energization chart (K38); WEC's I-94 copies with no state (K6, K39).
+  - Right, read in full: FirstEnergy's "Over 7GWs of projected data center demand through 2033" is a total whose parts are rows (K48). NextEra's copy of Dominion's 10.4 GW stays NextEra's, its whose naming Virginia Electric (mend 49, C940-65; K33). Exelon's "IL: Tract plans for 1GW Data Center" names no company, so it is Exelon's, in Illinois (K30).
+  - Dropped sentences: 60 of 60 right. CenterPoint's "over 17 gigawatts of Batch Zero submissions" (28 July 2026), PPL's 13 GW and PG&E's 3.6 GW each have a row from another sentence of the same filing. Entergy's 4.5 GW is power island equipment; SPS's 5,300 to 10,200 MW is resource need.
+
 ## 18:17 UTC
 
 - **C940-254, table123 written (mends 85 to 123).** Written internal under `lock.py run` at 18:15:53 to 18:16:16 UTC; the lock was free because the data machine's run of 17:00 UTC waited an hour for GitHub's daily run and did not start.
