@@ -3,7 +3,7 @@
 1. **Rows:** 988 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 969 figures: asked 358, in study 45, under agreement 369, in service 27, not stated 170; and 19 "none named".
    - Written internal under the data lock at 21:44 UTC (table138, mend 138). Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
-   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 576 right, 128 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-360). Every sentence of the extract that gave no row has been read too, every figure left out of a sentence that gave a row (166: 159 rightly, 7 of listed kinds, C940-337 to C940-339), and every row of chain 900's readers at least once (C940-312, C940-313).
+   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 576 right, 128 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-361). Every sentence of the extract that gave no row has been read too, every figure left out of a sentence that gave a row (166: 159 rightly, 7 of listed kinds, C940-337 to C940-339), and every row of chain 900's readers at least once (C940-312, C940-313).
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -37,13 +37,21 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 22:22 UTC
+
+- **C940-361, eye read 135 (table138, seed 94135; `runs/c940/eye135/`), both sides read blind (`close.out`): no change; C940-360 corrected.**
+  - Kept, first pass: 60 of 60 as settled, the first blind read with no difference; after the full read 45 right, 9 Known limits, 6 not sure (Q4 5, Q6 1). The Known limits are CMS's two charts as the entry now names them (C940-360), CenterPoint's Houston deck and chart of cumulative energization, ERCOT's Batch Zero classes, WEC's Oracle footnote, FirstEnergy's +17,500MW and NextEra's 15 GW of large load hubs.
+  - Dropped, read blind: 58 of 60 as settled, both differences this pass's: Fortis's reports of ITC's 1,600 MW at Big Cedar (4 November 2025 and 6 May 2026), which the blind read took as Alliant's to give; the list holds them with Q7's default (C940-194, C940-215). After the full read: 58 right, 2 Known limits.
+  - The same entry shows C940-360's new line was wrong: it named Fortis's reports of TEP alone, while 6 of the 9 sentences are ITC's. Corrected there.
+  - Settled, unchanged: 751 rows; dropped, 607 sentences in 6,376 reads.
+
 ## 22:20 UTC
 
 - **C940-360, each settled Known-limits row of table138 against this review's Known limits section (`runs/c940/probe_ids/kl_settled.py`, `kl_settled138.out`): one entry widened to name the rows it holds; no verdict and no table change.**
   - Not done before in this form: C940-206 took the cases eye reads called Known limits (table116) to the section; this takes the 128 rows settled so on table138, each by its figure (value and unit as written, commas dropped) and its company.
   - 91 rows have their figure in the section. The other 37 have their company named there, and each is a kind the section describes in words: CenterPoint's figures of Houston and ERCOT's Batch Zero classes (CenterPoint's and Oncor's), NorthWestern's slides of announced customers with no state, WEC Energy Group's copies of Port Washington, the I-94 corridor and Cloverleaf with no state, the merger deck's 130+ GW (NextEra's named to FPL; Dominion's reading VA), and CMS's charts.
   - CMS's were the one gap. The entry "A chart's values with no label in the text" names one example, CMS's "(In Plan) 900 MW" of 30 October 2025, while 12 more CMS rows settled under it come from the same two charts in other decks: the pipeline chart's 5 GW and 2 GW (6 rows) and the new-load chart's 450 MW, 660 MW and 100 MW (6 rows). The entry now names both charts, their words and their decks. CMS's other two Known limits have entries of their own (the two "100 MW signed YTD"; the 200 MW of 2022, C940-326).
-  - The 12 dropped sentences settled as Known limits (`docs/state/c940/settled_dropped.csv`), checked by hand against the section: four kinds, each an entry there. Fortis's reports of TEP (9 sentences, with Q7's default), ConEd's list of customers' growth (Etihad Park's 6 to 50 MW), PG&E's deck of 24 April 2025, and PSE&G's slides of 5 August 2025 (the 9,400 MW).
+  - The 12 dropped sentences settled as Known limits (`docs/state/c940/settled_dropped.csv`), checked by hand against the section: four kinds, each an entry there. Fortis's reports of its sister companies TEP (3 sentences) and ITC (6: the Big Cedar 800 MW phases, 1,600 MW and 300 MW substation), with Q7's default (this line first said TEP's alone; corrected in C940-361), ConEd's list of customers' growth (Etihad Park's 6 to 50 MW), PG&E's deck of 24 April 2025, and PSE&G's slides of 5 August 2025 (the 9,400 MW).
 
 ## 22:18 UTC
 
