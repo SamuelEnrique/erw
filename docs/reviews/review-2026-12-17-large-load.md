@@ -37,6 +37,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 21:21 UTC
+
+- **C940-330, service years against their filings and their words (table135; `runs/c940/probe_ns/service_year_before_filing.out`, `runs/c940/probe_ns/service_year_words.out`): no change.**
+  - 332 rows carry a service year, 2023 to 2045. One is before its filing's year: Oncor's "in 2023" of the deck of 2 April 2024, the year of Tyler's growth in another column, already in the Known limit for slides whose text runs together.
+  - Every year is in its row's date words. One row has date words and no year: chain 900's FirstEnergy row of 30 July 2025, "beyond 2029F", which names no year of service.
+
 ## 21:20 UTC
 
 - **C940-329, rows of one sentence and one figure in several filings whose fields differ (`runs/c940/same_sentence_fields.py`, `runs/c940/probe_ns/same_sentence_fields.out`; table135): 13 groups of 99, no change.**

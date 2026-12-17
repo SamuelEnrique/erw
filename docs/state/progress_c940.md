@@ -18,6 +18,7 @@ build is `runs/c940/table132/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 21:21 UTC: C940-330: service years checked against filing dates and date words: no change. If this window stops here: table135 is written; landing rows C940-70 to C940-72 requested; Part A goes on with probes and fresh eye reads (next seed 94118) on table135.
 - 21:20 UTC: C940-329: same sentence and figure in several filings, fields compared: 13 groups of 99, no change. If this window stops here: table135 is written; landing rows C940-70 to C940-72 requested; Part A goes on with probes and fresh eye reads (next seed 94118) on table135.
 - 21:19 UTC: C940-328: 9 tests for settle_dropped.py; chain 925's and 940's tests 352 passed. If this window stops here: table135 is written; landing rows C940-70 and C940-71 requested (a C940-72 row to follow with the tests); Part A goes on with probes and fresh eye reads (next seed 94118) on table135.
 - 21:17 UTC: C940-327: eye read 117, a blind third read of the last 31 rows on two reads: 31/31 as settled; every settled row now has three eye reads or more but 3 settled by hand. If this window stops here: table135 is written; landing rows C940-70 and C940-71 requested; Part A goes on with probes and fresh eye reads (next seed 94118) on table135.
