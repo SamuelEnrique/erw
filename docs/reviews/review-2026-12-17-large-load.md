@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:32 UTC
+
+- **C940-283, eye read 92 on table130 (seed 94092, `runs/c940/eye92/`): no mend.**
+  - Kept rows: 48 of 60 right; 7 Known limits, each listed: Oncor's request chart of 3 March 2025, labels and values apart, whose 4 GW is "Oil + Gas" (K37); CMS's 4-5 GW range at its top (K39); CenterPoint's "Incremental Demand(4) ~5 GWs" with the stage of the figure before it (K41); WEC's copies of Vantage with no state (K49, K58); Oncor's "15 GW 25 GW interconnection and premise count" (K56); CMS's "~450 MW a Online" (K57). 5 not sure, Q4 (K5, K9, K10, K36, K45).
+  - Right, read in full: DTE's "Executed agreement with Google to serve 1 GW data center ... contracts submitted to MPSC for approval", under agreement (K1); FirstEnergy's 13 GW, "for ~13GWs of data center demand in the pipeline" (K31); the merger slide's 132 GW, another body's since mend 116 (K54); NIPSCO's capacity commitment "increasing annually to 2,400 MW by the end of 2032" (K44).
+  - Dropped sentences: 60 of 60 right. Alliant's "Increased contracted data center demand to 3 GW, representing a 50% increase in peak load demand by 2030" is dropped as a peak, but its 3 GW is a row from the same release (D52); Exelon's charts are chain 900's reader's (D6, D40); four Fortis sentences wait on Q7 (D7, D38, D46, D56).
+
 ## 19:31 UTC
 
 - **C940-282, figures given more than once in a document whose copies read differently (`runs/c940/repeat_copies_scan.py`; `runs/c940/probe_ns/repeat_copies_scan.out`, `repeat_copies_conflict.out`; table130): no mend.**
