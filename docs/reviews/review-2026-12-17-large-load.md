@@ -34,6 +34,27 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:36 UTC
+
+- **C940-131, rows staged by the sentence before, service years, rows with no state; mend 85 (built, not yet written)** (`runs/c940/before_sentence_own.py`, `.out`; `runs/c940/nostate_onestate.py`, `.out`; `runs/c940/mend_reader85.py`; `runs/c940/diff_84_85.read.out`):
+  - Rows whose stage came from the sentence before while their own sentence has a stage word: 8 distinct of 39. All 8 statuses agree with their own words (agreements, contracts, "expected to be served"). No change.
+  - Service years before the filing year: 1 row, Oncor's 2.6 GW of 2 April 2024 ("in 2023"). It is already Known limits (C940-72, K6).
+  - Rows with no state whose sentence names one state: 31 distinct of 385. 27 rightly have no state:
+    - the state is only in a company's name (Wisconsin Power and Light, Kentucky Utilities, Idaho Power, Wyoming Electric);
+    - it is only "primarily in Texas";
+    - it names another figure ("West Virginia demand up 137% to 4.3 GW", beside FirstEnergy's 6.4 GW);
+    - the place is a city (Vantage's Port Washington; Wisconsin is not written). This one is Known limits: a site named by its city alone gets no state.
+  - 4 MDU rows were not right, mended:
+    - "filed with the North Dakota Public Service Commission ... 225 MW" and "... 350 MW" (8 August and 7 November 2024);
+    - "the South Dakota Public Utilities Commission ... near Leola, SD" (50 MW, the same two releases).
+    - The 10-Qs' "NDPSC" and "Leola, South Dakota" already gave ND and SD; the full names gave none.
+  - Mend 85:
+    - A state commission named in full counts as a commission named.
+    - When no state and no commission is named, a place written with its postal code after "in", "near" or "at" gives the state.
+    - 4 rows gain a state (ND twice, SD twice). DTE's 1.4 GW of 17 February 2026 keeps MI, now by "in Saline Township, MI".
+  - Tests: 2 that fail before (and 1 guard: "North Dakota Public Finance Authority" gives no state); 238 pass. Tree-walking tests: 40 pass, 6 skipped. `verify_rows.py` on table85: 764 found again, 0 failed.
+  - **Not written yet:** since 14:34 UTC the data lock is held by the GitHub daily run (`daily run 50070090725`, until 19:54 at the latest). Table85 will be written when the lock is free. The written file is still table84's.
+
 ## 14:33 UTC
 
 - **C940-130, stages carried from the figure before across a bullet or full stop; mend 84; the table written again** (table84; `runs/c940/inherit_across.py`, `.out`; `runs/c940/mend_reader84.py`; `runs/c940/diff_83_84.read.out`):

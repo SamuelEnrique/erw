@@ -843,5 +843,21 @@ class TestMendEightyFour(unittest.TestCase):  # session 26023, stages carried ac
         self.assertNotEqual(r.get("1", {}).get("x_stage_words"), "executed 1 GW of new load")
 
 
+class TestMendEightyFive(unittest.TestCase):  # session 26023, rows with no state whose sentence names one (S11 to S13)
+    def test_a_commission_named_in_full_gives_its_state(self):  # MDU's release of 8 August 2024
+        r, _ = read(find("mdu", "filed with the North Dakota Public Service Commission an electric service agreement", filed="2024-08-08"))
+        self.assertEqual((r["225"]["x_state"], r["225"]["x_state_basis"]), ("ND", "the state commission the sentence names"))
+
+    def test_a_place_with_its_postal_code_gives_its_state(self):  # DTE's deck of 17 February 2026
+        r, _ = read(find("dte", "Oracle's new data center in Saline Township, MI", filed="2026-02-17"))
+        self.assertEqual((r["1.4"]["x_state"], r["1.4"]["x_state_basis"]), ("MI", "the place the sentence names, with its state"))
+
+    def test_a_companys_name_still_gives_no_state(self):  # guard: "North Dakota Public" alone is a name, not a commission
+        rec = dict(find("mdu", "filed with the North Dakota Public Service Commission an electric service agreement", filed="2024-08-08"))
+        rec["sentence"] = rec["sentence"].replace("North Dakota Public Service Commission", "North Dakota Public Finance Authority")
+        r, _ = read(rec)
+        self.assertEqual(r["225"]["x_state"], "")
+
+
 if __name__ == "__main__":
     unittest.main()

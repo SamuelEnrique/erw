@@ -18,6 +18,7 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 14:36 UTC (session 26023): stage-before, service-year and no-state reads; mend 85 (commission full names, "near Leola, SD"); table85 built and verified, NOT written: the daily run holds the data lock since 14:34 UTC. If this window stops here: when `lock.py status` says free (and it is not 17:00 to about 23:00 UTC), run `lock.py run --task "c940 large-load table (internal), mend 85" --minutes 30 -- bash runs/c940/write_internal.sh runs/c940/table85`, then the sheets and a landing row. Next: reading goes on; the next mends wait for the same write.
 - 14:33 UTC (session 26023): stages inherited across an item boundary read (6); mend 84 ("executed 1 GW agreement"); a first draft refused by verify, nothing written; table84 written under the lock at 14:32 UTC (1,004 rows, PASS); review C940-130; landing row C940-60. Next: rows with stage basis "the sentence before" whose sentence has a stage word of its own.
 - 14:30 UTC (session 26023): eye read 44 (59 and 60 of 60 right); review C940-129; no mend. Next: a draw of chain 900's rows (never drawn in this chain's eye reads).
 - 14:29 UTC (session 26023): not-stated rows with stage words read (14, none changed); readings new since reread74 read (6; 1 mended); mend 83 (a table's next row gives no kind); table83 written under the lock at 14:28 UTC (1,004 rows, PASS); review C940-128; landing row C940-59. Next: eye read 44, kept rows drawn from table83.
