@@ -1,0 +1,17 @@
+# Chain 920, q1244: Which of Hong Kong's users of electricity, homes, businesses or industry, used the most more from January to August 2026 than in the same months of 2019?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Careful: C&SD's Hong Kong Energy Statistics, electricity consumption by type of user a month (domestic, commercial, industrial), MWh (C&SD's terajoules converted), January to August. Commercial is C&SD's: offices, shops, hotels and services.
+# censtatd_hk_electricity: Retrieved: 20261024T065035Z (UTC) by warehouse/connectors/censtatd_hk_electricity.py; the tables retrieved 915-91201 2026-10-24T06:44:05Z; 915-91203 2026-10-24T06:44:04Z
+# censtatd_hk_electricity: Source: censtatd:hong_kong_energy_statistics Census and Statistics Department, Hong Kong Energy Statistics, tables 915-91201 and 915-91203 (figures from CLP Power and HK Electric), listed on DATA.GOV.HK, https://data.gov.hk/en-data/dataset/hk-censtatd-tablechart-915-91201
+# censtatd_hk_electricity: File holds 3699 rows, 1979-01-01T00:00:00Z to 2026-08-01T00:00:00Z. This run wrote 3699 rows: 3699 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+censtatd_hk_electricity,censtatd:915-91201,consumption_commercial,2019-01-01T00:00:00Z,20226666.666666664,"Hong Kong: consumption_commercial, January to August (MWh)",consumption_commercial 2019
+censtatd_hk_electricity,censtatd:915-91201,consumption_commercial,2026-01-01T00:00:00Z,20817403.0,"Hong Kong: consumption_commercial, January to August (MWh)",consumption_commercial 2026
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2019-01-01T00:00:00Z,8048611.111111111,"Hong Kong: consumption_domestic, January to August (MWh)",consumption_domestic 2019
+censtatd_hk_electricity,censtatd:915-91201,consumption_domestic,2026-01-01T00:00:00Z,8300520.0,"Hong Kong: consumption_domestic, January to August (MWh)",consumption_domestic 2026
+censtatd_hk_electricity,censtatd:915-91201,consumption_industrial,2019-01-01T00:00:00Z,2042500.0,"Hong Kong: consumption_industrial, January to August (MWh)",consumption_industrial 2019
+censtatd_hk_electricity,censtatd:915-91201,consumption_industrial,2026-01-01T00:00:00Z,2120091.0,"Hong Kong: consumption_industrial, January to August (MWh)",consumption_industrial 2026
+censtatd_hk_electricity,censtatd:915-91201,consumption_street_lighting,2019-01-01T00:00:00Z,68055.55555555556,"Hong Kong: consumption_street_lighting, January to August (MWh)",consumption_street_lighting 2019
+censtatd_hk_electricity,censtatd:915-91201,consumption_street_lighting,2026-01-01T00:00:00Z,39544.0,"Hong Kong: consumption_street_lighting, January to August (MWh)",consumption_street_lighting 2026
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2019-01-01T00:00:00Z,30385833.333333332,"Hong Kong: consumption_total, January to August (MWh)",consumption_total 2019
+censtatd_hk_electricity,censtatd:915-91201,consumption_total,2026-01-01T00:00:00Z,31277558.0,"Hong Kong: consumption_total, January to August (MWh)",consumption_total 2026

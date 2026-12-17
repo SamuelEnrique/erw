@@ -1,0 +1,17 @@
+# Chain 920, q1248: Which state added the most room to store natural gas from July 2016 to July 2026?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Careful: EIA's underground natural gas storage capacity, total capacity (working and base gas), MMcf, by state, July 2016 and July 2026; the states with both.
+# eia_gas_storage_capacity_monthly: Retrieved: 20261022T035930Z (UTC) by warehouse/connectors/eia_gas_storage_capacity.py; 0 requests of 13
+# eia_gas_storage_capacity_monthly: Source: eia:natural-gas/stor/cap U.S. Energy Information Administration, Natural Gas Monthly, underground storage capacity (API v2, route natural-gas/stor/cap), https://www.eia.gov/dnav/ng/ng_stor_cap_dcu_nus_m.htm
+# eia_gas_storage_capacity_monthly: File holds 23980 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_storage_capacity_monthly,eia_gas_storage_capacity:N5290TX2,total_capacity,2016-07-01T00:00:00Z,854469.0,"TX: underground storage, total capacity (MMcf)",TX 2016
+eia_gas_storage_capacity_monthly,eia_gas_storage_capacity:N5290TX2,total_capacity,2026-07-01T00:00:00Z,908913.0,"TX: underground storage, total capacity (MMcf)",TX 2026
+eia_gas_storage_capacity_monthly,eia_gas_storage_capacity:N5290WY2,total_capacity,2016-07-01T00:00:00Z,157985.0,"WY: underground storage, total capacity (MMcf)",WY 2016
+eia_gas_storage_capacity_monthly,eia_gas_storage_capacity:N5290WY2,total_capacity,2026-07-01T00:00:00Z,188033.0,"WY: underground storage, total capacity (MMcf)",WY 2026
+eia_gas_storage_capacity_monthly,eia_gas_storage_capacity:N5290IL2,total_capacity,2016-07-01T00:00:00Z,1004130.0,"IL: underground storage, total capacity (MMcf)",IL 2016
+eia_gas_storage_capacity_monthly,eia_gas_storage_capacity:N5290IL2,total_capacity,2026-07-01T00:00:00Z,1017940.0,"IL: underground storage, total capacity (MMcf)",IL 2026
+eia_gas_storage_capacity_monthly,eia_gas_storage_capacity:N5290NY2,total_capacity,2016-07-01T00:00:00Z,245779.0,"NY: underground storage, total capacity (MMcf)",NY 2016
+eia_gas_storage_capacity_monthly,eia_gas_storage_capacity:N5290NY2,total_capacity,2026-07-01T00:00:00Z,241838.0,"NY: underground storage, total capacity (MMcf)",NY 2026
+eia_gas_storage_capacity_monthly,eia_gas_storage_capacity:N5290US2,total_capacity,2016-07-01T00:00:00Z,9236021.0,"US: underground storage, total capacity (MMcf)",US 2016
+eia_gas_storage_capacity_monthly,eia_gas_storage_capacity:N5290US2,total_capacity,2026-07-01T00:00:00Z,9371003.0,"US: underground storage, total capacity (MMcf)",US 2026

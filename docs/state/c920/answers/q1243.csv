@@ -1,0 +1,17 @@
+# Chain 920, q1243: How much electricity did Northern Ireland bring in over its links from January to June 2026, against the same months of 2018?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Careful: DfE's Electricity Consumption and Renewable Generation in Northern Ireland: imports and exports over its links (with Great Britain and with Ireland, together), MWh (DfE's GWh times 1,000), January to June. The table does not split the links.
+# dfe_ni_electricity_monthly: Retrieved: 20261024T215950Z (UTC) by warehouse/connectors/dfe_ni_electricity.py; the page retrieved 2026-10-24T21:58:24Z; last modified 2026-09-03T08:30:10Z
+# dfe_ni_electricity_monthly: Source: dfe_ni:electricity_consumption_renewable_generation_2026 Department for the Economy (Northern Ireland), Electricity Consumption and Renewable Generation in Northern Ireland, April 2025 to March 2026 (4 June 2026), figures 6 to 9
+# dfe_ni_electricity_monthly: File holds 1326 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+dfe_ni_electricity_monthly,dfe_ni:gb-nir:total,exports,2018-01-01T00:00:00Z,706000.0,"Northern Ireland: exports, January to June (MWh)",exports 2018
+dfe_ni_electricity_monthly,dfe_ni:gb-nir:total,exports,2026-01-01T00:00:00Z,1041000.0,"Northern Ireland: exports, January to June (MWh)",exports 2026
+dfe_ni_electricity_monthly,dfe_ni:gb-nir:total,imports,2018-01-01T00:00:00Z,810000.0,"Northern Ireland: imports, January to June (MWh)",imports 2018
+dfe_ni_electricity_monthly,dfe_ni:gb-nir:total,imports,2026-01-01T00:00:00Z,1164000.0,"Northern Ireland: imports, January to June (MWh)",imports 2026
+dfe_ni_electricity_monthly,dfe_ni:gb-nir:total,net_imports,2018-01-01T00:00:00Z,104000.0,"Northern Ireland: net_imports, January to June (MWh)",net_imports 2018
+dfe_ni_electricity_monthly,dfe_ni:gb-nir:total,net_imports,2026-01-01T00:00:00Z,124000.0,"Northern Ireland: net_imports, January to June (MWh)",net_imports 2026
+dfe_ni_electricity_monthly,dfe_ni:gb-nir:total,non_renewable_generation,2018-01-01T00:00:00Z,2853000.0,"Northern Ireland: non_renewable_generation, January to June (MWh)",non_renewable_generation 2018
+dfe_ni_electricity_monthly,dfe_ni:gb-nir:total,non_renewable_generation,2026-01-01T00:00:00Z,2030000.0,"Northern Ireland: non_renewable_generation, January to June (MWh)",non_renewable_generation 2026
+dfe_ni_electricity_monthly,dfe_ni:gb-nir:total,renewable_generation,2018-01-01T00:00:00Z,1867000.0,"Northern Ireland: renewable_generation, January to June (MWh)",renewable_generation 2018
+dfe_ni_electricity_monthly,dfe_ni:gb-nir:total,renewable_generation,2026-01-01T00:00:00Z,2322000.0,"Northern Ireland: renewable_generation, January to June (MWh)",renewable_generation 2026

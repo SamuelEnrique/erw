@@ -1,0 +1,13 @@
+# Chain 920, q1247: Which is the largest battery in EIA's list of October 2026, and how many hours can it run at full power?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Careful: EIA-860 (data year 2025, read in October 2026), energy storage generators whose technology is batteries, operating at the end of 2025; the largest by nameplate power (MW). Hours are its nameplate energy (MWh) over its nameplate power: a ceiling, since a battery is rarely run from full to empty.
+# eia860_storage_generators: Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)
+# eia860_storage_generators: Source: eia:eia860:energy_storage U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_4_Energy_Storage_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/
+# eia860_storage_generators: File holds 1782 rows, one snapshot; the previous file held 1782 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia860_storage_generators,eia860_storage:64210:50LWB,capacity_mw,2025-12-31T00:00:00Z,500.0,"Bellefield Solar and Energy Storage Farm, CA: operating, 2000.0 MWh, in service 2025.0",eia860_storage:64210:50LWB
+eia860_storage_generators,eia860_storage:60014:BMS,capacity_mw,2025-12-31T00:00:00Z,409.0,"Manatee Solar Energy Center, FL: operating, 900.0 MWh, in service 2021.0",eia860_storage:60014:BMS
+eia860_storage_generators,eia860_storage:63352:ARPV1,capacity_mw,2025-12-31T00:00:00Z,380.0,"Gemini Solar Hybrid, NV: operating, 380.0 MWh, in service 2024.0",eia860_storage:63352:ARPV1
+eia860_storage_generators,eia860_storage:260:BAT3,capacity_mw,2025-12-31T00:00:00Z,350.0,"Dynegy Moss Landing Power Plant Hybrid, CA: operating, 1400.0 MWh, in service 2023.0",eia860_storage:260:BAT3
+eia860_storage_generators,eia860_storage:65987:DP1,capacity_mw,2025-12-31T00:00:00Z,325.0,"Desert Peak Energy Storage I, CA: operating, 1300.0 MWh, in service 2023.0",eia860_storage:65987:DP1
+eia860_storage_generators,eia860_storage:68396:PGB45,capacity_mw,2025-12-31T00:00:00Z,1200.0,"Sunstone Solar, OR: planned, the largest of any status",eia860_storage:68396:PGB45

@@ -1,0 +1,674 @@
+{
+ "built": "2026-12-17T03:14:08Z",
+ "tables": {
+  "eia_power_fuel_stocks_monthly": [
+   "# Retrieved: 20261023T100529Z (UTC) by warehouse/connectors/eia_power_fuel_stocks.py; 0 requests of 14",
+   "# Source: eia:electricity/electric-power-operational-data:stocks U.S. Energy Information Administration, Form EIA-923, electric power operational data (API v2), https://www.eia.gov/electricity/data/browser/",
+   "# File holds 48702 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "caiso_curtailment_intervals": [
+   "# Retrieved: 20261204T182855Z (UTC) by warehouse/connectors/caiso_curtailment_intervals.py",
+   "# Source: caiso:production_curtailments California ISO, Production and curtailments data (5-minute), https://www.caiso.com/library/production-curtailments-data; 0 workbooks",
+   "# Source: caiso:daily_renewable_report California ISO, Daily Renewable Report, https://www.caiso.com/library/daily-renewable-reports; 337 daily reports (0 not written)",
+   "# File holds 487933 rows, 2019-01-01T00:00:00Z to 2026-12-04T07:00:00Z. This run wrote 19653 rows: 1464 new, 18189 replacing earlier rows with the same (entity, variable, ts_utc); 468280 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "dfe_ni_electricity_monthly": [
+   "# Retrieved: 20261024T215950Z (UTC) by warehouse/connectors/dfe_ni_electricity.py; the page retrieved 2026-10-24T21:58:24Z; last modified 2026-09-03T08:30:10Z",
+   "# Source: dfe_ni:electricity_consumption_renewable_generation_2026 Department for the Economy (Northern Ireland), Electricity Consumption and Renewable Generation in Northern Ireland, April 2025 to March 2026 (4 June 2026), figures 6 to 9",
+   "# File holds 1326 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "censtatd_hk_electricity": [
+   "# Retrieved: 20261024T065035Z (UTC) by warehouse/connectors/censtatd_hk_electricity.py; the tables retrieved 915-91201 2026-10-24T06:44:05Z; 915-91203 2026-10-24T06:44:04Z",
+   "# Source: censtatd:hong_kong_energy_statistics Census and Statistics Department, Hong Kong Energy Statistics, tables 915-91201 and 915-91203 (figures from CLP Power and HK Electric), listed on DATA.GOV.HK, https://data.gov.hk/en-data/dataset/hk-censtatd-tablechart-915-91201",
+   "# File holds 3699 rows, 1979-01-01T00:00:00Z to 2026-08-01T00:00:00Z. This run wrote 3699 rows: 3699 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "emi_nz_generation_demand_monthly": [
+   "# Retrieved: 20261024T035846Z (UTC) by warehouse/connectors/emi_nz.py; the four files retrieved from 2026-10-24T03:54:31Z to 2026-10-24T03:55:42Z",
+   "# Source: emi:generation_demand_trends Electricity Authority (New Zealand), Electricity Market Information, reports Generation trends (W_GG_C) and Demand trends (W_GD_C), https://www.emi.ea.govt.nz/Wholesale/Reports",
+   "# File holds 846 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "census_c30_construction_monthly": [
+   "# Retrieved: 20261024T045602Z (UTC) by warehouse/connectors/census_c30.py; the workbooks retrieved from 2026-10-24T04:17:06Z to 2026-10-24T04:17:38Z",
+   "# Source: census:c30_construction_spending U.S. Census Bureau, Construction Spending, monthly time series (privsatime, privtime, pubsatime, pubtime), https://www.census.gov/construction/c30/historical_data.html",
+   "# File holds 82760 rows, one snapshot; the previous file held 88376 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia860_storage_generators": [
+   "# Retrieved: 20261023T071356Z (UTC) by warehouse/connectors/eia860_schedules.py (the zip retrieved 2026-10-23T03:33:49Z)",
+   "# Source: eia:eia860:energy_storage U.S. Energy Information Administration, Form EIA-860 Annual Electric Generator Report, 3_4_Energy_Storage_Y2025.xlsx, https://www.eia.gov/electricity/data/eia860/",
+   "# File holds 1782 rows, one snapshot; the previous file held 1782 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_gas_storage_capacity_monthly": [
+   "# Retrieved: 20261022T035930Z (UTC) by warehouse/connectors/eia_gas_storage_capacity.py; 0 requests of 13",
+   "# Source: eia:natural-gas/stor/cap U.S. Energy Information Administration, Natural Gas Monthly, underground storage capacity (API v2, route natural-gas/stor/cap), https://www.eia.gov/dnav/ng/ng_stor_cap_dcu_nus_m.htm",
+   "# File holds 23980 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_capacity_factors_monthly": [
+   "# Retrieved: 20261023T140950Z (UTC) by warehouse/connectors/eia_epa_tables.py; the workbooks retrieved 2026-10-23T14:07:24Z, last modified 2026-10-19T22:48:21Z",
+   "# Source: eia:electric_power_annual U.S. Energy Information Administration, Electric Power Annual, https://www.eia.gov/electricity/annual/",
+   "# File holds 1224 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_refinery_utilization_monthly": [
+   "# Retrieved: 20261024T074655Z (UTC) by warehouse/connectors/eia_refinery_utilization.py; 0 requests of 12",
+   "# Source: eia:petroleum/pnp/unc U.S. Energy Information Administration, Petroleum Supply Monthly, refinery utilization and capacity (API v2, route petroleum/pnp/unc), https://api.eia.gov/v2/petroleum/pnp/unc/",
+   "# File holds 36672 rows, one snapshot; the previous file held 36672 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eia_crude_stream_prices": [
+   "# Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261204T161524Z-github (2026-12-04T16:15:24Z); that run's own header of the table follows",
+   "# Retrieved: 20261204T152358Z (UTC) by warehouse/connectors/eia_board.py",
+   "# Source: eia:petroleum/pri/dfp2:streams EIA, Domestic Crude Oil First Purchase Prices for Selected Crude Streams, https://www.eia.gov/dnav/pet/pet_pri_dfp2_k_m.htm",
+   "# Source: eia:petroleum/pri/land2 EIA, Landed Costs of Imported Crude for Selected Crude Streams, https://www.eia.gov/dnav/pet/pet_pri_land2_k_m.htm",
+   "# Source: eia:petroleum/pri/imc2 EIA, F.O.B. Costs of Imported Crude Oil for Selected Crude Streams, https://www.eia.gov/dnav/pet/pet_pri_imc2_k_m.htm",
+   "# Source: eia:petroleum/pri/rac2 EIA, Refiner Acquisition Cost of Crude Oil, https://www.eia.gov/dnav/pet/pet_pri_rac2_dcu_nus_m.htm",
+   "# File holds 3042 rows, 2019-01-01T00:00:00Z to 2026-10-01T00:00:00Z. This run wrote 3042 rows: 3042 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia_lng_exports_monthly": [
+   "# Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows",
+   "# Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2",
+   "# Source: eia:natural-gas/move/poe2 U.S. Natural Gas Exports and Re-Exports by Point of Exit (LNG), https://www.eia.gov/dnav/ng/ng_move_poe2_a_EPG0_ENG_Mmcf_m.htm",
+   "# File holds 1117 rows, 2013-11-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 1117 rows: 1117 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eia411_capacity_margins_annual": [
+   "# Retrieved: 20261023T071256Z (UTC) by warehouse/connectors/eia411.py",
+   "# Source: eia:eia411 U.S. Energy Information Administration, Form EIA-411, Coordinated Bulk Power Supply and Demand Program Report, https://www.eia.gov/electricity/data/eia411/",
+   "# File holds 2924 rows, one snapshot; the previous file held 2924 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "desnz_uk_renewables_quarterly": [
+   "# Retrieved: 20261024T015904Z (UTC) by warehouse/connectors/desnz_renewables.py; the workbook retrieved 2026-10-24T00:55:17Z, last modified 2026-09-28T13:57:33Z",
+   "# Source: desnz:energy_trends_6_1 UK Department for Energy Security and Net Zero, Energy Trends section 6: renewables, table ET 6.1, https://www.gov.uk/government/statistics/energy-trends-section-6-renewables",
+   "# File holds 1982 rows, 2010-01-01T00:00:00Z to 2026-04-01T00:00:00Z. This run wrote 1982 rows: 0 new, 1982 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "desnz_uk_electricity_quarterly": [
+   "# Retrieved: 20261024T003727Z (UTC) by warehouse/connectors/desnz_energy_trends.py; the workbook retrieved 2026-10-24T00:35:36Z, last modified 2026-09-28T13:38:33Z",
+   "# Source: desnz:energy_trends_5_1 UK Department for Energy Security and Net Zero, Energy Trends section 5: electricity, table ET 5.1, https://www.gov.uk/government/statistics/electricity-section-5-energy-trends",
+   "# File holds 7862 rows, 1998-01-01T00:00:00Z to 2026-04-01T00:00:00Z. This run wrote 7862 rows: 7862 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "desnz_uk_gas_quarterly": [
+   "# Retrieved: 20261024T022020Z (UTC) by warehouse/connectors/desnz_gas.py; the workbook retrieved 2026-10-24T02:17:00Z",
+   "# Source: desnz:energy_trends_4_1 DESNZ, Energy Trends section 4 (gas), https://www.gov.uk/government/statistics/gas-section-4-energy-trends",
+   "# File holds 2394 rows, 1998-01-01T00:00:00Z to 2026-04-01T00:00:00Z. This run wrote 2394 rows: 2394 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "bfe_switzerland_electricity_monthly": [
+   "# Retrieved: 20261024T075439Z (UTC) by warehouse/connectors/bfe_switzerland_electricity.py; the file retrieved 2026-10-24T07:53:13Z; last modified 2026-10-07T07:18:58Z",
+   "# Source: bfe:ogd35 Swiss Federal Office of Energy, ENSTAT: Elektrizitaetsbilanz der Schweiz - Monatswerte-CSV, https://opendata.swiss/en/dataset/enstat-elektrizitatsbilanz-der-schweiz-monatswerte-csv",
+   "# File holds 4000 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "dosm_malaysia_electricity_monthly": [
+   "# Retrieved: 20261024T073924Z (UTC) by warehouse/connectors/dosm_malaysia_electricity.py; the files retrieved supply 2026-10-24T06:31:10Z; consumption 2026-10-24T06:31:11Z",
+   "# Source: dosm:electricity_supply_consumption Department of Statistics Malaysia, Monthly Electricity Supply and Monthly Electricity Consumption (compiled from TNB, SESB, Sarawak Energy and the Energy Commission), https://data.gov.my/data-catalogue/electricity_supply",
+   "# File holds 1224 rows, 2018-01-01T00:00:00Z to 2026-06-01T00:00:00Z. This run wrote 1224 rows: 0 new, 1224 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "bcrp_peru_electricity_monthly": [
+   "# Retrieved: 20261025T005601Z (UTC) by warehouse/connectors/bcrp_peru_electricity.py; the three responses retrieved 2026-10-25T00:53:45Z, 2026-10-25T00:53:51Z, 2026-10-25T00:53:57Z",
+   "# Source: bcrp_pe:bcrpdata_produccion_electricidad_departamento Banco Central de Reserva del Peru (BCRP), BCRPData, monthly series: Produccion de electricidad por departamento (RD13043DM to RD13067DM), source: Ministerio de Energia y Minas (MINEM)",
+   "# File holds 6450 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from."
+  ],
+  "eurostat_gas_balance_monthly": [
+   "# Retrieved: 20261024T074642Z (UTC) by warehouse/connectors/eurostat_gas_balance.py; the file retrieved 2026-10-24T07:26:34Z",
+   "# Source: eurostat:nrg_cb_gasm Eurostat, Supply, transformation and consumption of gas, monthly data (nrg_cb_gasm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_gasm/default/table",
+   "# File holds 53214 rows, 2015-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 53214 rows: 0 new, 53214 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ],
+  "eurostat_solid_fuels_monthly": [
+   "# Retrieved: 20261024T092356Z (UTC) by warehouse/connectors/eurostat_solid_fuels_monthly.py; the data retrieved 2026-10-24T08:58:15Z; Eurostat's last update 23/10/26 23:00:00",
+   "# Source: eurostat:nrg_cb_sffm Eurostat, Supply and transformation of solid fuels - monthly data (nrg_cb_sffm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_sffm/default/table",
+   "# File holds 209040 rows, 2016-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 209040 rows: 0 new, 209040 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/."
+  ]
+ },
+ "answers": [
+  {
+   "id": "q1241",
+   "question": "Which state's power plants held the most fuel oil at the end of July 2026, against the end of July 2019?",
+   "status": "answered",
+   "sentence": "Florida's power plants held the most fuel oil at the end of July 2026: 3.33 million barrels, 17% of the country's 19.7 million, against 3.94 million at the end of July 2019. New York came next (2.22 million, from 3.03), then Puerto Rico (1.67 million). The country's power plants held 23.8% less than in July 2019.",
+   "figures": {
+    "rank1": "FL",
+    "rank1_kbbl_2026": 3329.307,
+    "rank1_kbbl_2019": 3935.294,
+    "rank2": "NY",
+    "rank2_kbbl_2026": 2219.521,
+    "rank2_kbbl_2019": 3026.448,
+    "rank3": "PR",
+    "rank3_kbbl_2026": 1669.013,
+    "rank3_kbbl_2019": 1753.232,
+    "rank4": "TX",
+    "rank4_kbbl_2026": 1620.417,
+    "rank4_kbbl_2019": 855.054,
+    "rank5": "VA",
+    "rank5_kbbl_2026": 1104.831,
+    "rank5_kbbl_2019": 2559.603,
+    "us_kbbl_2026": 19683.033,
+    "us_kbbl_2019": 25827.461,
+    "us_change_pct": -23.790290497389577,
+    "top_share_us_2026": 16.91460355728713,
+    "states_2026": 50,
+    "top_2019": "FL"
+   },
+   "spec": [],
+   "tables": [
+    "eia_power_fuel_stocks_monthly"
+   ],
+   "careful": "EIA's fuel stocks at power plants, the electric power sector, petroleum liquids (fuel oil and other liquids), thousand barrels at the month's end; the states, Puerto Rico among them. Stocks at the end of July are what plants hold going into the second half of the year; the table does not say how long they would last.",
+   "note": ""
+  },
+  {
+   "id": "q1242",
+   "question": "In which hour of the day did California turn away the most solar and wind power from January to October 2026, and how much against the same months of 2021?",
+   "status": "answered",
+   "sentence": "California turned away the most solar and wind power in the hour from 3 to 4 p.m. from January to October 2026: 0.64 TWh, 12% of the 5.30 TWh it turned away, with 65% between 10 a.m. and 4 p.m. That was 279% more than in the same months of 2021 (1.40 TWh); solar made 93% of it.",
+   "figures": {
+    "top_hour_local": 15,
+    "top_hour_mwh": 641788.002632,
+    "hourly_total_2026": 5297869.4149589995,
+    "top_hour_share": 12.114077421762326,
+    "hours_10_to_15_share": 65.02235637402285,
+    "night_mwh_20_to_5": 28977.705848999998,
+    "solar_day_mwh_2021": 1324756.286,
+    "wind_day_mwh_2021": 73314.786,
+    "total_day_mwh_2021": 1398071.0720000002,
+    "solar_day_mwh_2026": 4944662.941,
+    "wind_day_mwh_2026": 353206.473,
+    "total_day_mwh_2026": 5297869.414,
+    "total_change_pct": 278.9413514165036
+   },
+   "spec": [],
+   "tables": [
+    "caiso_curtailment_intervals"
+   ],
+   "careful": "CAISO's curtailment reports: from 2026 the hourly MWh by reason (economic, self-schedule cut, operator instruction; local and system), summed over solar and wind, by the Pacific local hour each hour begins; the day totals for January to October of 2021 and 2026. Curtailed power is power the grid did not take, not power lost for good: much of it is economic, offered and not bought.",
+   "note": ""
+  },
+  {
+   "id": "q1243",
+   "question": "How much electricity did Northern Ireland bring in over its links from January to June 2026, against the same months of 2018?",
+   "status": "answered",
+   "sentence": "Northern Ireland brought in 1.16 TWh of electricity over its links from January to June 2026, 44% more than in the same months of 2018 (0.81 TWh). It sent out 1.04 TWh, so it took in 0.12 TWh net, 2.8% of its supply. Its own renewables made 2.32 TWh, against 1.87 TWh in 2018.",
+   "figures": {
+    "exports_2018": 706000.0,
+    "exports_2026": 1041000.0,
+    "imports_2018": 810000.0,
+    "imports_2026": 1164000.0,
+    "net_imports_2018": 104000.0,
+    "net_imports_2026": 124000.0,
+    "non_renewable_generation_2018": 2853000.0,
+    "non_renewable_generation_2026": 2030000.0,
+    "renewable_generation_2018": 1867000.0,
+    "renewable_generation_2026": 2322000.0,
+    "imports_change_pct": 43.70370370370371,
+    "net_imports_share_2026": 2.770330652368186
+   },
+   "spec": [],
+   "tables": [
+    "dfe_ni_electricity_monthly"
+   ],
+   "careful": "DfE's Electricity Consumption and Renewable Generation in Northern Ireland: imports and exports over its links (with Great Britain and with Ireland, together), MWh (DfE's GWh times 1,000), January to June. The table does not split the links.",
+   "note": ""
+  },
+  {
+   "id": "q1244",
+   "question": "Which of Hong Kong's users of electricity, homes, businesses or industry, used the most more from January to August 2026 than in the same months of 2019?",
+   "status": "answered",
+   "sentence": "Hong Kong's businesses used the most more electricity from January to August 2026 than in the same months of 2019: 0.59 TWh more, 2.9% (to 20.8 TWh). Homes used 3.1% more and industry 3.8% more, each from a smaller base; all users together 2.9% more.",
+   "figures": {
+    "domestic_2019": 8048611.111111111,
+    "domestic_2026": 8300520.0,
+    "domestic_change_pct": 3.1298429680759243,
+    "commercial_2019": 20226666.666666664,
+    "commercial_2026": 20817403.0,
+    "commercial_change_pct": 2.920581740276873,
+    "industrial_2019": 2042500.0,
+    "industrial_2026": 2120091.0,
+    "industrial_change_pct": 3.7988249694002496,
+    "total_2019": 30385833.333333332,
+    "total_2026": 31277558.0,
+    "total_change_pct": 2.9346724076461106,
+    "most_more": "commercial",
+    "most_more_mwh": 590736.3333333358,
+    "months_2026": 8
+   },
+   "spec": [],
+   "tables": [
+    "censtatd_hk_electricity"
+   ],
+   "careful": "C&SD's Hong Kong Energy Statistics, electricity consumption by type of user a month (domestic, commercial, industrial), MWh (C&SD's terajoules converted), January to August. Commercial is C&SD's: offices, shops, hotels and services.",
+   "note": ""
+  },
+  {
+   "id": "q1245",
+   "question": "How much of New Zealand's electricity came from water from January to September 2026, against the same months of 2015?",
+   "status": "refused",
+   "sentence": "Refused: the Electricity Authority's monthly table, as the ERW holds it, gives generation and demand by island, not by fuel, so how much came from water cannot be said from it. New Zealand's grid generated 33.0 TWh from January to September 2026, against 32.1 TWh in the same months of 2015.",
+   "figures": {
+    "fuel_held": false,
+    "generation_nz_2015": 32113979.0,
+    "south_island_share_2015": 42.71637282941488,
+    "generation_nz_2026": 32960914.0,
+    "south_island_share_2026": 45.48504328490405
+   },
+   "spec": [],
+   "tables": [
+    "emi_nz_generation_demand_monthly"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q1246",
+   "question": "How much did America spend building power plants and power lines in August 2026, against August 2019, and which part of it grew the most?",
+   "status": "answered",
+   "sentence": "America spent $13.7 billion building power plants and power lines in August 2026, 78% more than in August 2019 ($7.7 billion), in dollars as spent. Private electric work grew the most in dollars, from $6.95 billion to $11.88 billion (71%); state and local power more than doubled, to $1.56 billion. Building data centres took $7.54 billion the same month, against $0.76 billion.",
+   "figures": {
+    "private:electric_2019": 6950000000.0,
+    "private:electric_saar_2019": 83444000000.0,
+    "private:electric_2026": 11884000000.0,
+    "private:electric_saar_2026": 141194000000.0,
+    "private:electric_change_pct": 70.99280575539568,
+    "state_local:power_2019": 702000000.0,
+    "state_local:power_saar_2019": 7984000000.0,
+    "state_local:power_2026": 1559000000.0,
+    "state_local:power_saar_2026": 17468000000.0,
+    "state_local:power_change_pct": 122.07977207977207,
+    "federal:power_2019": 41000000.0,
+    "federal:power_saar_2019": 470000000.0,
+    "federal:power_2026": 220000000.0,
+    "federal:power_saar_2026": 2604000000.0,
+    "federal:power_change_pct": 436.5853658536586,
+    "public:power_2019": 743000000.0,
+    "public:power_saar_2019": 8454000000.0,
+    "public:power_2026": 1778000000.0,
+    "public:power_saar_2026": 20073000000.0,
+    "public:power_change_pct": 139.30013458950202,
+    "private:power_inc_gas_and_oil_2019": 10093000000.0,
+    "private:power_inc_gas_and_oil_saar_2019": 119637000000.0,
+    "private:power_inc_gas_and_oil_2026": 13972000000.0,
+    "private:power_inc_gas_and_oil_saar_2026": 165900000000.0,
+    "private:power_inc_gas_and_oil_change_pct": 38.43257703358765,
+    "private:data_center_2019": 763000000.0,
+    "private:data_center_saar_2019": 8829000000.0,
+    "private:data_center_2026": 7535000000.0,
+    "private:data_center_saar_2026": 84950000000.0,
+    "private:data_center_change_pct": 887.5491480996068,
+    "electric_total_2019": 7693000000.0,
+    "electric_total_2026": 13662000000.0,
+    "electric_total_change_pct": 77.59001689847913,
+    "most_grown_usd": "private:electric",
+    "most_grown_pct": "federal:power"
+   },
+   "spec": [],
+   "tables": [
+    "census_c30_construction_monthly"
+   ],
+   "careful": "The Census Bureau's construction spending (C30), value put in place in the month, not seasonally adjusted, dollars as spent (not adjusted for inflation): private electric, and public power (state and local, and federal). August 2026 is preliminary. Building data centres, a separate private line, is given beside.",
+   "note": ""
+  },
+  {
+   "id": "q1247",
+   "question": "Which is the largest battery in EIA's list of October 2026, and how many hours can it run at full power?",
+   "status": "answered",
+   "sentence": "The largest battery operating in EIA's list (data year 2025) is at the Bellefield Solar and Energy Storage Farm in California: 500 MW, holding 2,000 MWh, so it can run 4 hours at full power; it entered service in 2025. The median battery of the 1,003 operating can run 2 hours. The largest in the list of any status is a planned one, Sunstone Solar's 1,200 MW.",
+   "figures": {
+    "largest_id": "eia860_storage:64210:50LWB",
+    "largest_name": "Bellefield Solar and Energy Storage Farm",
+    "largest_state": "CA",
+    "largest_mw": 500.0,
+    "largest_mwh": 2000.0,
+    "largest_hours": 4.0,
+    "largest_year": "2025",
+    "operating_batteries": 1003,
+    "second_name": "Manatee Solar Energy Center",
+    "second_mw": 409.0,
+    "median_hours_operating": 2.0,
+    "largest_any_status_name": "Sunstone Solar",
+    "largest_any_status_mw": 1200.0,
+    "largest_any_status": "planned"
+   },
+   "spec": [],
+   "tables": [
+    "eia860_storage_generators"
+   ],
+   "careful": "EIA-860 (data year 2025, read in October 2026), energy storage generators whose technology is batteries, operating at the end of 2025; the largest by nameplate power (MW). Hours are its nameplate energy (MWh) over its nameplate power: a ceiling, since a battery is rarely run from full to empty.",
+   "note": ""
+  },
+  {
+   "id": "q1248",
+   "question": "Which state added the most room to store natural gas from July 2016 to July 2026?",
+   "status": "answered",
+   "sentence": "Texas added the most room to store natural gas from July 2016 to July 2026: 54.4 billion cubic feet, to 0.91 trillion. Wyoming added 30.0 billion and Illinois 13.8 billion; New York lost the most (3.9 billion). The country's room grew 135 billion cubic feet, to 9.37 trillion, 1.5% more.",
+   "figures": {
+    "rank1": "TX",
+    "rank1_mmcf_added": 54444.0,
+    "rank1_2016": 854469.0,
+    "rank1_2026": 908913.0,
+    "rank2": "WY",
+    "rank2_mmcf_added": 30048.0,
+    "rank2_2016": 157985.0,
+    "rank2_2026": 188033.0,
+    "rank3": "IL",
+    "rank3_mmcf_added": 13810.0,
+    "rank3_2016": 1004130.0,
+    "rank3_2026": 1017940.0,
+    "most_lost": "NY",
+    "most_lost_mmcf": -3941.0,
+    "states": 30,
+    "us_2016": 9236021.0,
+    "us_2026": 9371003.0,
+    "us_change_mmcf": 134982.0
+   },
+   "spec": [],
+   "tables": [
+    "eia_gas_storage_capacity_monthly"
+   ],
+   "careful": "EIA's underground natural gas storage capacity, total capacity (working and base gas), MMcf, by state, July 2016 and July 2026; the states with both.",
+   "note": ""
+  },
+  {
+   "id": "q1249",
+   "question": "In which month of 2025 did America's nuclear plants run least hard, and how hard against their best month?",
+   "status": "answered",
+   "sentence": "America's nuclear plants ran least hard in October 2025, at 81.0% of what they could have made running flat out, against 99.2% in December 2025, their best month. Over the year they averaged 91.1% (the mean of the twelve months).",
+   "figures": {
+    "cf_2025-01": 0.983,
+    "cf_2025-02": 0.936,
+    "cf_2025-03": 0.854,
+    "cf_2025-04": 0.818,
+    "cf_2025-05": 0.849,
+    "cf_2025-06": 0.934,
+    "cf_2025-07": 0.967,
+    "cf_2025-08": 0.966,
+    "cf_2025-09": 0.924,
+    "cf_2025-10": 0.81,
+    "cf_2025-11": 0.902,
+    "cf_2025-12": 0.992,
+    "low_month": "2025-10",
+    "high_month": "2025-12",
+    "low_cf": 0.81,
+    "high_cf": 0.992,
+    "mean_cf": 0.91125
+   },
+   "spec": [],
+   "tables": [
+    "eia_capacity_factors_monthly"
+   ],
+   "careful": "EIA's Electric Power Annual, table 4.8.A, the capacity factor of US nuclear plants each month of 2025: what they made over what they could have made running flat out. The table does not say why a month was low; spring and autumn are when plants are usually refuelled.",
+   "note": ""
+  },
+  {
+   "id": "q1250",
+   "question": "In which month from January to July 2026 did America's refineries run hardest, and how hard against the same month of 2019?",
+   "status": "answered",
+   "sentence": "America's refineries ran hardest in June 2026, at 96.5% of their capacity, against 94.1% in June 2019. From January to July they averaged 92.7%, against 90.2% in the same months of 2019; February was the lowest month (89.0%).",
+   "figures": {
+    "top_month": "2026-06",
+    "top_util": 0.965,
+    "same_month_2019": 0.941,
+    "low_month": "2026-02",
+    "low_util": 0.89,
+    "months_2026": 7,
+    "mean_2026": 0.9272857142857143,
+    "mean_2019_same": 0.9015714285714286
+   },
+   "spec": [],
+   "tables": [
+    "eia_refinery_utilization_monthly"
+   ],
+   "careful": "EIA's refinery utilization, the US, gross input over operable capacity, a month. Capacity changes as refineries open and close, so a percent is of each month's capacity.",
+   "note": ""
+  },
+  {
+   "id": "q1251",
+   "question": "Which crude oil sold for the most a barrel in October 2026, which for the least, and how far apart were they?",
+   "status": "answered",
+   "sentence": "Answered in part (October 2026 holds no streams; September is the newest month with them): in September 2026 Light Louisiana Sweet fetched the most of America's 7 crude streams, $99.77 a barrel, and Alaska North Slope the least, $90.36: $9.41 apart; West Texas Intermediate fetched $96.95. Of the imported streams held, Venezuela's Merey landed dearest ($85.61) and Canada's Bow River Heavy cheapest ($80.78).",
+   "figures": {
+    "streams_held_2026_10": false,
+    "fp_high": "Light Louisiana Sweet",
+    "fp_high_usd": 99.77,
+    "fp_low": "Alaska North Slope",
+    "fp_low_usd": 90.36,
+    "fp_gap_usd": 9.409999999999997,
+    "fp_streams": 7,
+    "lc_high": "Venezuelan Merey",
+    "lc_high_usd": 85.61,
+    "lc_low": "Canadian Bow River Heavy",
+    "lc_low_usd": 80.78,
+    "lc_streams": 3,
+    "wti_usd": 96.95,
+    "refused_in_part": "October 2026 holds no streams; September 2026 is the newest month with them"
+   },
+   "spec": [],
+   "tables": [
+    "eia_crude_stream_prices"
+   ],
+   "careful": "EIA's crude oil prices by stream: first purchase prices of US streams (what producers were paid) and landed costs of imported streams; dollars a barrel. October 2026 holds only refiners' acquisition costs, so September 2026, the newest month with streams, stands in. The two kinds of price are not set against each other.",
+   "note": ""
+  },
+  {
+   "id": "q1252",
+   "question": "What did America's liquefied natural gas sell for in September 2026, against September 2025?",
+   "status": "answered",
+   "sentence": "America's liquefied natural gas sold for $9.11 per thousand cubic feet in September 2026, 29% more than in September 2025 ($7.08), each terminal's price weighted by what it shipped. The terminals shipped 0.53 trillion cubic feet that month, against 0.45 a year before.",
+   "figures": {
+    "price_weighted_2025": 7.07802174189532,
+    "volume_priced_2025": 448167.0,
+    "volume_all_2025": 448167.0,
+    "terminals_priced_2025": 8,
+    "price_high_2025": "PLAQ",
+    "price_low_2025": "ELBA",
+    "price_weighted_2026": 9.112609171302672,
+    "volume_priced_2026": 525596.0,
+    "volume_all_2026": 532423.0,
+    "terminals_priced_2026": 8,
+    "price_high_2026": "PLAQ",
+    "price_low_2026": "CCPL",
+    "change_pct": 28.74514240842865
+   },
+   "spec": [],
+   "tables": [
+    "eia_lng_exports_monthly"
+   ],
+   "careful": "EIA's LNG exports by terminal, price (dollars per thousand cubic feet, at the terminal) and volume (MMcf); the US price here is each terminal's price weighted by its volume, over the terminals with both. Dollars as paid.",
+   "note": ""
+  },
+  {
+   "id": "q1253",
+   "question": "Which region of America's grid expects its winter reserve margin to shrink the most from the winter of 2025 to the newest winter forecast?",
+   "status": "answered",
+   "sentence": "Answered in part (the forecasts are EIA-411's of November 2016, its last release): in them Texas's grid (TRE) was to see its winter margin shrink the most, from 86.2% in the winter of 2025 to 80.6% in the winter of 2027, 5.6 points. The West (WECC) was to have the thinnest margin in 2027, 21.1%; the contiguous US 32.3%.",
+   "figures": {
+    "newest_winter": "2027",
+    "areas": 8,
+    "most_shrink": "tre",
+    "most_shrink_pts": -5.598949073368956,
+    "most_shrink_2025": 86.21332734202596,
+    "most_shrink_2027": 80.614378268657,
+    "us_2025": 32.987926263810174,
+    "us_2027": 32.34823676219097,
+    "thinnest_newest": "wecc",
+    "thinnest_newest_pct": 21.13407173770485,
+    "refused_in_part": "the forecasts are EIA-411's of November 2016, its last release"
+   },
+   "spec": [],
+   "tables": [
+    "eia411_capacity_margins_annual"
+   ],
+   "careful": "EIA-411's last release (November 2016): NERC's projected winter capacity margins by assessment area, percent of capacity resources; the winter of 2025 is the one beginning in October 2025. These are projections made in 2016, not today's: the program has not been released since.",
+   "note": ""
+  },
+  {
+   "id": "q1254",
+   "question": "How much of the UK's electricity came from the sun in April to June 2026, against the same quarter of 2016?",
+   "status": "answered",
+   "sentence": "The sun made 12.3% of the UK's electricity from April to June 2026, 8.43 TWh of 68.6 TWh, against 5.0% in the same quarter of 2016 (3.87 TWh of 78.0 TWh). Solar capacity nearly doubled, from 11.4 GW to 22.4 GW, while all generation fell.",
+   "figures": {
+    "solar_mwh_2016": 3868220.0,
+    "solar_mw_2016": 11439.54,
+    "all_generated_2016": 77992300.0,
+    "solar_share_2016": 4.95974602621028,
+    "solar_mwh_2026": 8434000.0,
+    "solar_mw_2026": 22427.34,
+    "all_generated_2026": 68562000.0,
+    "solar_share_2026": 12.301274758612642,
+    "solar_change_pct": 118.03310049583531
+   },
+   "spec": [],
+   "tables": [
+    "desnz_uk_renewables_quarterly",
+    "desnz_uk_electricity_quarterly"
+   ],
+   "careful": "DESNZ Energy Trends table 6.1, solar photovoltaics generated (DESNZ's estimate where no actual figure exists), over table 5.1's electricity generated by all generating companies, April to June; capacity at the quarter's end beside. Solar on roofs that the grid never sees is counted by DESNZ's estimate.",
+   "note": ""
+  },
+  {
+   "id": "q1255",
+   "question": "How much gas did Britain bring in by ship as LNG in April to June 2026, against the same quarter of 2019?",
+   "status": "answered",
+   "sentence": "Britain brought in 12.3 TWh of gas by ship as LNG from April to June 2026, 77% less than in the same quarter of 2019 (53.2 TWh): 16.7% of its gas imports, against 44.7%. The UK used 121.4 TWh of gas that quarter, against 181.5 TWh in 2019.",
+   "figures": {
+    "lng_2019": 53160730.0,
+    "imports_2019": 118967170.0,
+    "lng_share_imports_2019": 44.68521021387665,
+    "production_2019": 105839620.0,
+    "demand_2019": 181541440.0,
+    "lng_2026": 12300960.0,
+    "imports_2026": 73683800.0,
+    "lng_share_imports_2026": 16.694253010838203,
+    "production_2026": 77679170.0,
+    "demand_2026": 121382780.0,
+    "lng_change_pct": -76.86081436428732
+   },
+   "spec": [],
+   "tables": [
+    "desnz_uk_gas_quarterly"
+   ],
+   "careful": "DESNZ Energy Trends table 4.1, the UK's natural gas balance, imports of liquefied natural gas and all imports, MWh, April to June; April to June 2026 is provisional. The table gives no origin of the LNG.",
+   "note": ""
+  },
+  {
+   "id": "q1256",
+   "question": "How much electricity did Switzerland's nuclear plants make from January to August 2026, against the same months of 2019?",
+   "status": "answered",
+   "sentence": "Switzerland's nuclear plants made 12.0 TWh from January to August 2026, 25% less than in the same months of 2019 (16.1 TWh): 26.2% of the electricity Switzerland made, against 33.3%.",
+   "figures": {
+    "nuclear_2019": 16053000.0,
+    "generation_2019": 48198000.0,
+    "nuclear_share_2019": 33.30636125980331,
+    "nuclear_2026": 11969000.0,
+    "generation_2026": 45767000.0,
+    "nuclear_share_2026": 26.152030939323094,
+    "nuclear_change_pct": -25.440727589858593
+   },
+   "spec": [],
+   "tables": [
+    "bfe_switzerland_electricity_monthly"
+   ],
+   "careful": "SFOE's electricity balance of Switzerland, nuclear generation and national generation, MWh (GWh times 1,000), January to August; 2026's months are provisional. The table gives the fleet, not each plant, so it does not say which plant made less.",
+   "note": ""
+  },
+  {
+   "id": "q1257",
+   "question": "Which of Malaysia's sectors used the most more electricity from January to June 2026 than in the same months of 2019, in percent?",
+   "status": "answered",
+   "sentence": "Malaysia's homes used 40% more electricity from January to June 2026 than in the same months of 2019 (23.7 TWh against 16.9), against 22% more for everyone else (70.4 TWh against 57.8). DOSM splits local use into those two only; all of it grew 26%.",
+   "figures": {
+    "commercial_2019": 57836718.88379142,
+    "commercial_2026": 70390131.176086,
+    "commercial_change_pct": 21.70491780060615,
+    "domestic_2019": 16920266.602371447,
+    "domestic_2026": 23700027.35528488,
+    "domestic_change_pct": 40.06887664502414,
+    "local_2019": 74756985.48616287,
+    "local_2026": 94090158.53137088,
+    "local_change_pct": 25.861359870893242,
+    "fastest": "domestic",
+    "two_sectors_make_local": true
+   },
+   "spec": [],
+   "tables": [
+    "dosm_malaysia_electricity_monthly"
+   ],
+   "careful": "DOSM's electricity consumption a month by sector: local consumption, which the table splits into commercial and domestic only (the two add to it), MWh, January to June. DOSM's commercial is every user that is not a home; the table does not split out industry or data centres.",
+   "note": ""
+  },
+  {
+   "id": "q1258",
+   "question": "How much of Peru's electricity came from water from January to June 2026, against the same months of 2016?",
+   "status": "refused",
+   "sentence": "Refused: BCRP's table of Peru's electricity production, as the ERW holds it, gives production by department, not by source, so how much came from water cannot be said from it. Peru made 33.9 TWh from January to June 2026, against 25.8 TWh in the same months of 2016.",
+   "figures": {
+    "source_held": false,
+    "production_2016": 25759246.544,
+    "production_2026": 33859037.392,
+    "change_pct": 31.444207167179925
+   },
+   "spec": [],
+   "tables": [
+    "bcrp_peru_electricity_monthly"
+   ],
+   "careful": "",
+   "note": ""
+  },
+  {
+   "id": "q1259",
+   "question": "Which EU country used the most less natural gas from January to September 2026 than in the same months of 2021?",
+   "status": "answered",
+   "sentence": "France used the most less natural gas: 102 TWh less from January to September 2026 than in the same months of 2021, 32% less. Italy (86 TWh, 15%) and the Netherlands (85 TWh, 29%) came next; Finland fell the most in percent (47%). 22 of 24 countries used less, and the EU 26% less.",
+   "figures": {
+    "fall1": "FR",
+    "fall1_mwh": -101735971.667,
+    "fall1_pct": -31.68308724548644,
+    "fall1_2021": 321104982.222,
+    "fall2": "IT",
+    "fall2_mwh": -86416324.16500008,
+    "fall2_pct": -15.349015951689083,
+    "fall2_2021": 563008888.889,
+    "fall3": "NL",
+    "fall3_mwh": -85135740.275,
+    "fall3_pct": -29.34166470382864,
+    "fall3_2021": 290153067.777,
+    "most_fall_pct": "FI",
+    "most_fall_pct_value": -46.67802501365702,
+    "countries": 24,
+    "countries_fell": 22,
+    "eu_2021": 3097727542.223,
+    "eu_2026": 2300853869.4440002,
+    "eu_change_pct": -25.724459685926572
+   },
+   "spec": [],
+   "tables": [
+    "eurostat_gas_balance_monthly"
+   ],
+   "careful": "Eurostat's monthly gas balance (nrg_cb_gasm), inland consumption observed, MWh, January to September; the EU countries with all nine months of both years. The most less is in MWh; the largest fall in percent is given beside.",
+   "note": ""
+  },
+  {
+   "id": "q1260",
+   "question": "How much lignite did Germany mine from January to September 2026, against the same months of 2016?",
+   "status": "answered",
+   "sentence": "Answered in part (2026 is held to July): Germany mined 47.4 million tonnes of lignite from January to July 2026, 51% less than in the same months of 2016 (97.5 million) and the least of the eleven years held; 5.5% less than in 2025.",
+   "figures": {
+    "months_2026": 7,
+    "last_month_2026": "2026-07",
+    "lignite_t_2016": 97519000.0,
+    "lignite_t_2017": 100194249.0,
+    "lignite_t_2018": 98670329.0,
+    "lignite_t_2019": 78364146.0,
+    "lignite_t_2020": 52832429.0,
+    "lignite_t_2021": 68048967.0,
+    "lignite_t_2022": 74836647.0,
+    "lignite_t_2023": 58911566.0,
+    "lignite_t_2024": 50835906.0,
+    "lignite_t_2025": 50099458.0,
+    "lignite_t_2026": 47351996.0,
+    "change_pct": -51.443312585239795,
+    "change_vs_2025_pct": -5.484015415895316,
+    "least_year": "2026",
+    "may_equals_june_2026": true,
+    "refused_in_part": "2026 is held to July; January to July stands in for January to September"
+   },
+   "spec": [],
+   "tables": [
+    "eurostat_solid_fuels_monthly"
+   ],
+   "careful": "Eurostat's monthly solid fuels (nrg_cb_sffm), Germany, brown coal (C0200), production, tonnes. 2026 is held to July, so January to July of each year stands in; May and June 2026 carry the same figure in Eurostat's file, kept as given.",
+   "note": ""
+  }
+ ]
+}

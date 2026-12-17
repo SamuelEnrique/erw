@@ -1,0 +1,26 @@
+# Chain 920, q1250: In which month from January to July 2026 did America's refineries run hardest, and how hard against the same month of 2019?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Careful: EIA's refinery utilization, the US, gross input over operable capacity, a month. Capacity changes as refineries open and close, so a percent is of each month's capacity.
+# eia_refinery_utilization_monthly: Retrieved: 20261024T074655Z (UTC) by warehouse/connectors/eia_refinery_utilization.py; 0 requests of 12
+# eia_refinery_utilization_monthly: Source: eia:petroleum/pnp/unc U.S. Energy Information Administration, Petroleum Supply Monthly, refinery utilization and capacity (API v2, route petroleum/pnp/unc), https://api.eia.gov/v2/petroleum/pnp/unc/
+# eia_refinery_utilization_monthly: File holds 36672 rows, one snapshot; the previous file held 36672 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2019-01-01T00:00:00Z,0.91,US refinery utilization of operable capacity (ratio),2019-01
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2019-02-01T00:00:00Z,0.8590000000000001,US refinery utilization of operable capacity (ratio),2019-02
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2019-03-01T00:00:00Z,0.868,US refinery utilization of operable capacity (ratio),2019-03
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2019-04-01T00:00:00Z,0.887,US refinery utilization of operable capacity (ratio),2019-04
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2019-05-01T00:00:00Z,0.906,US refinery utilization of operable capacity (ratio),2019-05
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2019-06-01T00:00:00Z,0.941,US refinery utilization of operable capacity (ratio),2019-06
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2019-07-01T00:00:00Z,0.94,US refinery utilization of operable capacity (ratio),2019-07
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2019-08-01T00:00:00Z,0.948,US refinery utilization of operable capacity (ratio),2019-08
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2019-09-01T00:00:00Z,0.8890000000000001,US refinery utilization of operable capacity (ratio),2019-09
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2019-10-01T00:00:00Z,0.858,US refinery utilization of operable capacity (ratio),2019-10
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2019-11-01T00:00:00Z,0.906,US refinery utilization of operable capacity (ratio),2019-11
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2019-12-01T00:00:00Z,0.925,US refinery utilization of operable capacity (ratio),2019-12
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2026-01-01T00:00:00Z,0.914,US refinery utilization of operable capacity (ratio),2026-01
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2026-02-01T00:00:00Z,0.89,US refinery utilization of operable capacity (ratio),2026-02
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2026-03-01T00:00:00Z,0.916,US refinery utilization of operable capacity (ratio),2026-03
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2026-04-01T00:00:00Z,0.901,US refinery utilization of operable capacity (ratio),2026-04
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2026-05-01T00:00:00Z,0.94,US refinery utilization of operable capacity (ratio),2026-05
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2026-06-01T00:00:00Z,0.965,US refinery utilization of operable capacity (ratio),2026-06
+eia_refinery_utilization_monthly,eia_refinery_utilization:MOPUEUS2,utilization,2026-07-01T00:00:00Z,0.965,US refinery utilization of operable capacity (ratio),2026-07

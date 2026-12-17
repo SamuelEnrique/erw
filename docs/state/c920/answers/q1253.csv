@@ -1,0 +1,25 @@
+# Chain 920, q1253: Which region of America's grid expects its winter reserve margin to shrink the most from the winter of 2025 to the newest winter forecast?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Careful: EIA-411's last release (November 2016): NERC's projected winter capacity margins by assessment area, percent of capacity resources; the winter of 2025 is the one beginning in October 2025. These are projections made in 2016, not today's: the program has not been released since.
+# eia411_capacity_margins_annual: Retrieved: 20261023T071256Z (UTC) by warehouse/connectors/eia411.py
+# eia411_capacity_margins_annual: Source: eia:eia411 U.S. Energy Information Administration, Form EIA-411, Coordinated Bulk Power Supply and Demand Program Report, https://www.eia.gov/electricity/data/eia411/
+# eia411_capacity_margins_annual: File holds 2924 rows, one snapshot; the previous file held 2924 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia411_capacity_margins_annual,eia411:frcc,winter_capacity_margin,2025-10-01T00:00:00Z,40.8,"frcc: winter capacity margin, projected in 2016 (percent of capacity resources)",frcc 2025
+eia411_capacity_margins_annual,eia411:frcc,winter_capacity_margin,2027-10-01T00:00:00Z,40.0,"frcc: winter capacity margin, projected in 2016 (percent of capacity resources)",frcc 2027
+eia411_capacity_margins_annual,eia411:miso,winter_capacity_margin,2025-10-01T00:00:00Z,53.889640749247256,"miso: winter capacity margin, projected in 2016 (percent of capacity resources)",miso 2025
+eia411_capacity_margins_annual,eia411:miso,winter_capacity_margin,2027-10-01T00:00:00Z,53.28228986197789,"miso: winter capacity margin, projected in 2016 (percent of capacity resources)",miso 2027
+eia411_capacity_margins_annual,eia411:npcc,winter_capacity_margin,2025-10-01T00:00:00Z,47.39341888526602,"npcc: winter capacity margin, projected in 2016 (percent of capacity resources)",npcc 2025
+eia411_capacity_margins_annual,eia411:npcc,winter_capacity_margin,2027-10-01T00:00:00Z,47.52203773901902,"npcc: winter capacity margin, projected in 2016 (percent of capacity resources)",npcc 2027
+eia411_capacity_margins_annual,eia411:pjm,winter_capacity_margin,2025-10-01T00:00:00Z,78.35368956743004,"pjm: winter capacity margin, projected in 2016 (percent of capacity resources)",pjm 2025
+eia411_capacity_margins_annual,eia411:pjm,winter_capacity_margin,2027-10-01T00:00:00Z,76.55940349250504,"pjm: winter capacity margin, projected in 2016 (percent of capacity resources)",pjm 2027
+eia411_capacity_margins_annual,eia411:serc,winter_capacity_margin,2025-10-01T00:00:00Z,24.15025899455182,"serc: winter capacity margin, projected in 2016 (percent of capacity resources)",serc 2025
+eia411_capacity_margins_annual,eia411:serc,winter_capacity_margin,2027-10-01T00:00:00Z,23.68638661094773,"serc: winter capacity margin, projected in 2016 (percent of capacity resources)",serc 2027
+eia411_capacity_margins_annual,eia411:spp,winter_capacity_margin,2025-10-01T00:00:00Z,54.47316725919449,"spp: winter capacity margin, projected in 2016 (percent of capacity resources)",spp 2025
+eia411_capacity_margins_annual,eia411:spp,winter_capacity_margin,2027-10-01T00:00:00Z,49.67273201109776,"spp: winter capacity margin, projected in 2016 (percent of capacity resources)",spp 2027
+eia411_capacity_margins_annual,eia411:tre,winter_capacity_margin,2025-10-01T00:00:00Z,86.21332734202596,"tre: winter capacity margin, projected in 2016 (percent of capacity resources)",tre 2025
+eia411_capacity_margins_annual,eia411:tre,winter_capacity_margin,2027-10-01T00:00:00Z,80.614378268657,"tre: winter capacity margin, projected in 2016 (percent of capacity resources)",tre 2027
+eia411_capacity_margins_annual,eia411:wecc,winter_capacity_margin,2025-10-01T00:00:00Z,21.59106993564652,"wecc: winter capacity margin, projected in 2016 (percent of capacity resources)",wecc 2025
+eia411_capacity_margins_annual,eia411:wecc,winter_capacity_margin,2027-10-01T00:00:00Z,21.13407173770485,"wecc: winter capacity margin, projected in 2016 (percent of capacity resources)",wecc 2027
+eia411_capacity_margins_annual,eia411:contiguous_u_s,winter_capacity_margin,2025-10-01T00:00:00Z,32.987926263810174,"contiguous_u_s: winter capacity margin, projected in 2016 (percent of capacity resources)",contiguous_u_s 2025
+eia411_capacity_margins_annual,eia411:contiguous_u_s,winter_capacity_margin,2027-10-01T00:00:00Z,32.34823676219097,"contiguous_u_s: winter capacity margin, projected in 2016 (percent of capacity resources)",contiguous_u_s 2027

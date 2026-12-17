@@ -1,0 +1,18 @@
+# Chain 920, q1260: How much lignite did Germany mine from January to September 2026, against the same months of 2016?
+# Built by docs/state/c920/answers/build_bm.py, 2026-12-17T03:14:08Z
+# Careful: Eurostat's monthly solid fuels (nrg_cb_sffm), Germany, brown coal (C0200), production, tonnes. 2026 is held to July, so January to July of each year stands in; May and June 2026 carry the same figure in Eurostat's file, kept as given.
+# eurostat_solid_fuels_monthly: Retrieved: 20261024T092356Z (UTC) by warehouse/connectors/eurostat_solid_fuels_monthly.py; the data retrieved 2026-10-24T08:58:15Z; Eurostat's last update 23/10/26 23:00:00
+# eurostat_solid_fuels_monthly: Source: eurostat:nrg_cb_sffm Eurostat, Supply and transformation of solid fuels - monthly data (nrg_cb_sffm), https://ec.europa.eu/eurostat/databrowser/view/nrg_cb_sffm/default/table
+# eurostat_solid_fuels_monthly: File holds 209040 rows, 2016-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 209040 rows: 0 new, 209040 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+eurostat_solid_fuels_monthly,eurostat_sff:DE:C0200,flow:IPRD,2016-01-01T00:00:00Z,97519000.0,"Germany: brown coal (lignite) produced, January to July (tonnes)",2016
+eurostat_solid_fuels_monthly,eurostat_sff:DE:C0200,flow:IPRD,2017-01-01T00:00:00Z,100194249.0,"Germany: brown coal (lignite) produced, January to July (tonnes)",2017
+eurostat_solid_fuels_monthly,eurostat_sff:DE:C0200,flow:IPRD,2018-01-01T00:00:00Z,98670329.0,"Germany: brown coal (lignite) produced, January to July (tonnes)",2018
+eurostat_solid_fuels_monthly,eurostat_sff:DE:C0200,flow:IPRD,2019-01-01T00:00:00Z,78364146.0,"Germany: brown coal (lignite) produced, January to July (tonnes)",2019
+eurostat_solid_fuels_monthly,eurostat_sff:DE:C0200,flow:IPRD,2020-01-01T00:00:00Z,52832429.0,"Germany: brown coal (lignite) produced, January to July (tonnes)",2020
+eurostat_solid_fuels_monthly,eurostat_sff:DE:C0200,flow:IPRD,2021-01-01T00:00:00Z,68048967.0,"Germany: brown coal (lignite) produced, January to July (tonnes)",2021
+eurostat_solid_fuels_monthly,eurostat_sff:DE:C0200,flow:IPRD,2022-01-01T00:00:00Z,74836647.0,"Germany: brown coal (lignite) produced, January to July (tonnes)",2022
+eurostat_solid_fuels_monthly,eurostat_sff:DE:C0200,flow:IPRD,2023-01-01T00:00:00Z,58911566.0,"Germany: brown coal (lignite) produced, January to July (tonnes)",2023
+eurostat_solid_fuels_monthly,eurostat_sff:DE:C0200,flow:IPRD,2024-01-01T00:00:00Z,50835906.0,"Germany: brown coal (lignite) produced, January to July (tonnes)",2024
+eurostat_solid_fuels_monthly,eurostat_sff:DE:C0200,flow:IPRD,2025-01-01T00:00:00Z,50099458.0,"Germany: brown coal (lignite) produced, January to July (tonnes)",2025
+eurostat_solid_fuels_monthly,eurostat_sff:DE:C0200,flow:IPRD,2026-01-01T00:00:00Z,47351996.0,"Germany: brown coal (lignite) produced, January to July (tonnes)",2026
