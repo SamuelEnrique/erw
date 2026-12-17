@@ -539,5 +539,19 @@ class TestMendFiftyTwo(unittest.TestCase):  # session 26023, the under-agreement
         self.assertEqual(r["14,365"]["status"], "not stated")
 
 
+class TestMendFiftyThree(unittest.TestCase):  # session 26023, eye read 14
+    def test_sentence_naming_other_states_sets_the_parents_state_aside(self):  # K25, NextEra of 21 October 2026
+        r, _ = read(find("nextera", "three federal hub projects with two in Texas and one in Pennsylvania", filed="2026-10-21"))
+        self.assertEqual((r["16.5"]["x_state"], r["16.5"]["x_grid"]), ("", ""))
+
+    def test_several_states_of_one_balancing_authority_keep_it(self):  # guard: Exelon of 1 August 2024, all in PJM
+        r, _ = read(find("exelon", "accommodating 100 MWs of new and existing customer load", filed="2024-08-01"))
+        self.assertEqual(r["100"]["x_grid"], "PJM")
+
+    def test_progress_toward_definitive_agreements_is_asked(self):  # K46, Black Hills of 5 August 2026
+        r, _ = read(find("brighthorizon", "Progressing toward completion of multiple definitive agreements", filed="2026-08-05"))
+        self.assertEqual(r["1.8"]["status"], "asked")
+
+
 if __name__ == "__main__":
     unittest.main()

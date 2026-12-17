@@ -1,8 +1,8 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
 1. **Rows:** 1,006 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
-   - 988 figures: asked 373, in study 43, under agreement 358, in service 24, not stated 190; and 18 "none named".
-   - Written internal under the data lock at 12:30 UTC. Validator PASS. All 767 of the generic reader's rows found again in the filing's text.
+   - 988 figures: asked 374, in study 43, under agreement 358, in service 24, not stated 189; and 18 "none named".
+   - Written internal under the data lock at 12:34 UTC. Validator PASS. All 767 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 33 have rows (59 companies named); 18 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -32,6 +32,27 @@
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 12:35 UTC
+
+- **C940-74, eye read 14; mend 53; the table written again** (table53; seed 94014, kept rows only: every dropped sentence was read in draws 1 to 13; verdicts in `runs/c940/eye14/kept_60.csv`):
+  - Kept rows: 54 of 60 right, 4 not right, 2 not sure.
+  - Not right:
+    - K6, Oncor's slide of 2 April 2024: "Facilities in queue range in size from 300 MW to 2.6 GW". Its date "in 2023" and its kind ("not data centers") are words of another column of the slide (Tyler's growth). A slide's interleaved columns: Known limits.
+    - K25, NextEra's 16.5 GW of federal hub projects "two in Texas and one in Pennsylvania": state FL and grid FPL were the parent's. Mended.
+    - K46, Black Hills, 5 August 2026: "Progressing toward completion of multiple definitive agreements for a 1.8 GW data center project in Wyoming" was not stated. Mended: asked, as "seeking" reads the same 1.8 GW in the same filing.
+    - K49, Oncor's 210 GW "Data Center / IT" read not data centers: Oncor's slide cells, Known limits.
+  - Not sure: K28, CMS's "New & Expanding Load YTD 2022 ~200 MW >80 agreements" (not stated; the agreements may be the load's); K44, AEP's 20 GW of "commercial and industrial load additions" read not data centers.
+  - K54, Otter Tail's 100 MW of 3 May 2022 (not stated), is right. The draw's print showed the February filing's sentence before; the May filing's ("added new load with a customer") names no stage.
+  - Mend 53:
+    - A company's or the parent's one state is used only when the sentence names no state or names that one. Its balancing authority is used only when that state was not set aside so.
+    - "Progress toward ... definitive agreements" is asked.
+    - 5 rows changed: NextEra's 16.5 GW (no state, no grid), NextEra's 8 GW of 18 May 2026 (no state; it names North Carolina, South Carolina and Virginia) and 15 GW (no grid; its VA comes from the name "Dominion Energy Virginia" in another clause, unchanged), Black Hills's 1.8 GW twice (asked).
+    - Exelon's 100 MW of 1 August 2024 names Illinois and Maryland, both in PJM, and keeps PJM (a guard test).
+  - 2 tests that fail before, and the guard; 191 pass.
+  - Table53: 1,006 rows (asked 374, not stated 189), 767 found again, PASS. Written under the data lock at 12:34:43 to 12:34:48 UTC.
+  - Part F's tracker line moves: 70 agree, 5 none in the state, 43 not set beside.
+  - `runs/c940/eye_full.py` prints a draw's whole sentence around the figure.
 
 ## 12:31 UTC
 
@@ -563,11 +584,11 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
   - Check keys, and the method link.
 - **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
-- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 246 checks on table52 for 118 figures, facts and links only):
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 246 checks on table53 for 118 figures, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
   - EIA-861: of the 37 figures set beside a single company's 2025 retail sales, 15 exceed those sales run every hour of the year and 22 do not; 81 are not set beside (this line was last counted on table26 and is now counted again).
-  - The datacenter tracker holds facilities in the state for 73 figures, and none for 4.
+  - The datacenter tracker holds facilities in the state for 70 figures, and none for 5; 43 figures have no state to set it beside (table53).
 
 ## 10:02 UTC
 
@@ -584,7 +605,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 188 now, with mends 15 to 52; mend 47 was not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 191 now, with mends 15 to 53; mend 47 was not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).

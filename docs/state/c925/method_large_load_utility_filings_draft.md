@@ -203,6 +203,9 @@ load the regulator approved for a named customer is under agreement. Forecast da
 planner (Oncor's 122 GW for ERCOT's 2026 Regional Transmission Plan) is a forecast, not a request: not stated.
 An expected figure does not take the stage of the figure before it, and a figure right after a chart legend of two
 stage labels ("Pipeline Contracted 5,650 14,365") is not stated, because the words cannot say which label is whose.
+A company's or the parent's one state stands only when the sentence names no state or names that one; when the
+sentence names other states, neither that state nor its balancing authority is given. Progress toward agreements is
+asked.
 
 ## What it is not
 

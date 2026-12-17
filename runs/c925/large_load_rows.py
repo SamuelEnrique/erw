@@ -63,7 +63,8 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
                         r"approved (?:\w+ )?(?:agreements?|contracts?)|data cent\w* contracts?|"
                         r"agreements? in (?:\w+ ){0,2}approval process|(?:have|has) contracts? with"),
     ("in study", r"stud(?:y|ies|ied)|engineering|being evaluated|under evaluation|analysis and design|cluster"),
-    ("asked", r"(?<!agreement )requests?|requested|requesting|seeking|inquir\w+|pipeline|interest|negotiat\w+|discussions|applications?|prospective|"
+    ("asked", r"\bprogress(?:ing)? towards? (?:(?:the )?(?:completion|execution|signing) of )?(?:\w+ )?(?:definitive )?agreements?|"  # mend 53
+              r"(?<!agreement )requests?|requested|requesting|seeking|inquir\w+|pipeline|interest|negotiat\w+|discussions|applications?|prospective|"
               r"potential(?! (?:power )?(?:demand|load) of)(?! to (?:\w+ )?(?:impact|affect))|"
               r"letters? of intent|\bLOIs?\b|memorand\w+ of understanding|\bMOUs?\b|(?:non-binding )?term sheets?|queue|opportunit\w+|advanced stages of planning|"
               r"eligible|submitted|non-?binding (?:\w+ ){0,2}agreements?|"
@@ -618,21 +619,22 @@ def place(s, ctx, pos, slug, ops, ul):
         state, sb = sts[0], "named in the sentence"
     elif not sts and len(cms) == 1:
         state, sb = cms[0], "the state commission the sentence names"
-    elif named and len(named[2]) == 1:
+    elif named and len(named[2]) == 1 and (not sts or named[2][0] in sts):  # mend 53: not when the sentence names other states
         state, sb = named[2][0], "the named company's one state in EIA-861"
-    elif not named and len(pst) == 1 and slug not in TEXAS:
+    elif not named and len(pst) == 1 and slug not in TEXAS and (not sts or pst[0] in sts):
         state, sb = pst[0], "the parent's one state in EIA-861"
     else:
         state, sb = "", "not stated" if not sts else "several named: " + ";".join(sts)
+    aside = bool(sts) and ((named and len(named[2]) == 1 and named[2][0] not in sts) or (not named and len(pst) == 1 and pst[0] not in sts))  # mend 53
     isos = [n for n, p in ISO if re.search(p, s + " " + ctx)]
     pba = [x for x in par.get("balancing_authorities", "").split(";") if x]
     if len(isos) == 1 and named and len(named[3]) == 1 and named[3][0] != isos[0] and not re.search(dict(ISO)[isos[0]], clause_of(s, pos, pos + 1)):
         grid, gb = named[3][0], "the named company's balancing authority in EIA-861 (the ISO is named in another clause)"  # session 26023 (mend 46)
     elif len(isos) == 1:
         grid, gb = isos[0], "named in the sentence"
-    elif named and len(named[3]) == 1:
+    elif named and len(named[3]) == 1 and not aside:
         grid, gb = named[3][0], "the named company's balancing authority in EIA-861"
-    elif not named and len(pba) == 1 and slug not in TEXAS:
+    elif not named and len(pba) == 1 and slug not in TEXAS and not aside:  # mend 53: its one state was set aside
         grid, gb = pba[0], "the parent's one balancing authority in EIA-861"
     else:
         grid, gb = "", "not stated" if not isos else "several named: " + ";".join(isos)
