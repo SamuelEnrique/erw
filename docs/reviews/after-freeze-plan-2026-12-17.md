@@ -6,17 +6,20 @@ Chain 945, 17 December 2026. Internal. Reading time: about five minutes.
 
 **Where things stand**
 - **14 changes are still to make.** AF9 (the page number in the curtailment note) is already on main.
-- **Four need your yes first:** AF7, AF8, AF14, and the group AF10, AF11, AF13 and AF15.
+- **Two need your yes first:** AF7 (the reuse line) and AF8 (the cheaper planner). Both can wait for January.
+- **Two rest on a decision already made for you:** AF14, and the group AF10, AF11, AF13 and AF15. If you say nothing, they go in as below.
 - The rest can go in on 21 December without you.
 
-## Say yes or no to these first
+## What needs a word from you
+
+The numbers are those of the rulings page (`rulings-2026-12-17.md`).
 
 | Change | The question | If you say nothing |
 |---|---|---|
-| **AF10, 11, 13, 15**: the note on how long large power users wait | Which Alberta figure leads? The overall median moves with requests to cut load. Requests that add load wait far longer. See the rulings page | The note waits |
-| **AF14**: the note on how Research was tested | The text names the battery model, which a reviewer may not see. Publish without those lines? | It goes in without them |
-| **AF7**: a line under each finding saying it may be reused and how to credit it | This is a public promise about rights. The words should be yours | It waits |
-| **AF8**: make Ask's planner cheaper | Measuring it costs model calls, and the key is shut until 1 January | It waits |
+| **AF7**: a line under each finding saying it may be reused and how to credit it | This is a public promise, so the words should be yours (Part 1, number 4) | It waits |
+| **AF8**: make Ask's planner cheaper | Measuring it costs model calls, and the key is shut until 1 January (Part 1, number 3) | It waits |
+| **AF14**: the note on how Research was tested | The text names the battery model, which a reviewer may not see (Part 2, number 16) | It goes in without those lines |
+| **AF10, 11, 13, 15**: the note on how long large power users wait | Which Alberta figure leads (Part 2, numbers 2 to 5) | It goes in, led by the requests that do not cut load |
 
 ## The order for 21 December
 
@@ -33,7 +36,7 @@ Chain 945, 17 December 2026. Internal. Reading time: about five minutes.
 
 ### Step 2. The Thesis Builder page, four changes in one landing (AF1, AF2, AF3, AF6)
 - **AF1, the list of finished reports.** Three old reports leave the internal list. None reached 7 of 10. A reviewer already sees none of them.
-- **AF2, the table of runs.** The company count is read from the report itself, and the empty PitchBook column goes. Today 55 of 70 rows say "Companies 0" and "PitchBook pending".
+- **AF2, the table of runs.** The company count is read from the report itself, and the empty PitchBook column goes. On 10 December 55 of 70 rows said "Companies 0" and "PitchBook pending".
 - **AF3, the line under a chart.** It names the license of the data as well. Reports made before the tool recorded licenses will not show one.
 - **AF6, "not disclosed" beside a company.** A subsidiary or a listed company gets an empty cell. Today the words suggest a secret funding round.
 - **Page:** `/thesis`, and the reports it opens. The report list is also read by `/start`.
@@ -58,14 +61,14 @@ Chain 945, 17 December 2026. Internal. Reading time: about five minutes.
 - **Changes:** 82 lines on how typed questions were tested, in one prepared file. It still fits main's copy today.
 - **Page:** `/data/methods/research_typed_questions`.
 - **Check:** test 15210, then search the page for the battery model by name.
-- **Depends on:** your answer above. Later paragraphs wait in a second file (`docs/state/c910/af14_held_c910_22_on.md`); add them in the same landing.
+- **Depends on:** taking the battery model's lines out first. Later paragraphs wait in a second file (`docs/state/c910/af14_held_c910_22_on.md`); add them in the same landing.
 
 ### Step 6. The note on large power users' waits (AF10, AF11, AF13, AF15)
 - **Changes:** adds ERCOT's approved totals over time and the size of its first batch, a section on Ontario, and the new Alberta count.
 - **Page:** `/data/methods/large_load_waits`.
 - **How:** copy one prepared file over the note (`runs/c900/large_load_waits_c900_proposed.md`). Today it adds 75 lines and takes none away.
 - **Check:** tests 155, 160, 165 and 17070. Before copying, confirm that main's note has not changed since 11 December, or the copy would undo the change.
-- **Depends on:** your ruling on Alberta. The four rows go in together, never one at a time.
+- **Depends on:** one edit first. The prepared file was written before the Alberta decision, so its Alberta lines must be changed to lead with the requests that do not cut load. The four rows go in together, never one at a time.
 
 ### Later, in January
 - **AF7**, the reuse line, when you have given the words. Page: the finding cards on `/research`.

@@ -17,6 +17,15 @@ other chains' branches with `git show`; nothing is merged from them.
 
 ## State, newest first
 
+- 09:50 UTC (sessions 27005 to 27008): **all four parts and the index are written; the chain is done.**
+  - Part B: 30 questions, argued yes and no by two subagents from the chains' own notes; their corrections were taken in
+    (the drive clean-up is half done; SPP's gap is between its monitor's own two figures; Exelon and Piketon are two
+    rulings; the battery page is in review). The page holds 6 for Samuel and 26 decided.
+  - Part D was brought into line with the rulings.
+  - Not run: any test (documents only; the gate is chain 900's). Not checked: whether SPP's or Berkeley Lab's terms have
+    changed, since nothing was requested from any publisher. Nothing was posted, no model API was called, USD 0.
+  - The landing row is C945-1 at the foot of `docs/state/landing_request_window1.md` on this branch.
+  - If this window stops here: nothing is left to do but the landing, which is chain 900's.
 - 09:36 UTC (sessions 27001 to 27004): the laptop has been on mains power since 09:22 at the latest. **Done and
   pushed:** Part A (the shortlist; each pick recounted by `docs/state/c945/recount.py`, output beside it; a panel of three
   subagent readers), Part C (the diagnosis; all 64 verdicts coded by five subagents, 1,894 quotes checked word for word by
