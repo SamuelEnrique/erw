@@ -2,7 +2,7 @@
 
 1. **Rows:** 990 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 971 figures: asked 358, in study 46, under agreement 370, in service 27, not stated 170; and 19 "none named".
-   - Written internal under the data lock at 19:19 UTC. Validator PASS. All 750 of the generic reader's rows found again in the filing's text.
+   - Written internal under the data lock at 19:27 UTC. Validator PASS. All 750 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -36,7 +36,17 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
-## 19:41 UTC
+## 19:28 UTC
+
+- **C940-280, eye read 90 on table129 (seed 94090, `runs/c940/eye90/`); mend 130; table130 written at 19:27 UTC** (`runs/c940/probe_ns/diff129_130.out`):
+  - Kept rows: 41 of 60 right; 13 Known limits, each listed (WEC's Port Washington and Cloverleaf copies, CMS's charts, CenterPoint's Houston deck and its "previously submitted studied load", the merger deck's 130+ GW, Oncor's medium load forecast, a NorthWestern slide, DTE's "3-4 GW"), one of them new, below; 5 not sure, Q4 (K2, K45, K50, K56, K58); 1 not right, mended.
+  - Not right (K26): CenterPoint's deck of 27 October 2026 has "Eligible as Studied Load(3) ~2 GWs ... +2 GWs Distribution & lower voltage transmission growth" on its slide and, in its footnote, "2030E load growth totals 14 GWs comprised of 12 GWs of Batch Zero demand plus 2 GWs of distribution-level and lower (<75MW) transmission demand growth". The row was the footnote's 2 GW, asked from "eligible" of the 12 GW before it, and the slide's studied-load copy was dropped as its repeat.
+  - Mend 130 (`runs/c925/large_load_rows.py`): demand at distribution level ("of distribution-level", "Distribution & lower") is not large load. table130 against table129: that row gives way to the slide's 2 GW, "Eligible as Studied Load", asked, with no state (the slide names none); nothing else changes. Not taken: both distribution copies, and Exelon's 150 MW of 1 May 2025 now with this reason in place of "storage" (still not taken). A test fails before the mend; its guard, the slide's 2 GW, passes before and after. 336 passed; tree tests 40 passed, 6 skipped.
+  - New Known limit (K4): FirstEnergy's "Pipeline demand at 19 GW; in active contract negotiations with ~4 GW" (27 October 2026). The 19 GW reads asked with "negotiations", the ~4 GW's words: between two figures the words up to the last separator go to the earlier one, and the last separator here is "with". The class is right.
+  - Dropped sentences: 60 of 60 right. NorthWestern's "proposed 500 megawatt project" quote is a row from the same release (D50); Oncor's note that "at least 38 GW" is "as of 2/20/2026" has its 38 GW as a row from the same filing (D13).
+  - table130: 990 rows; 971 figures (asked 358, in study 46, under agreement 370, in service 27, not stated 170) and 19 "none named". All 750 found again; validator PASS; sha256 5931fb24... in `runs/c940/table130.sha256`; the main checkout unchanged. Parts D, E and F change only in their header lines.
+
+## 19:24 UTC
 
 - **C940-279, stages taken from the figure before across a bullet (`runs/c940/inherit_bullet_scan.py`, `runs/c940/probe_ns/inherit_bullet_scan.out`, table129): no mend.**
   - Of 70 rows whose stage comes from the figure before them, 9 (6 distinct) have a bullet mark between, one that begins another statement.
@@ -44,7 +54,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Oncor's slides: "At least 38 GW of large load currently expected to be included in" the 2026 RTP (26 February 2026), asked, as the release of the same filing gives "38 gigawatts of large load interconnection requests" (its kind is already listed); "Includes 24 GW demand in the Permian Basin" under ERCOT's forecast (6 August 2024), marked another body's (right in C940-56; its kind is listed under Known limits); Oncor's Batch Zero "27 GW" base load, asked from "Eligible Load" (6 August 2026), as Oncor's text gives it.
   - The Known limit for slides whose text runs together no longer lists Sempra's 26 GW by 2040 (mend 129).
 
-## 19:33 UTC
+## 19:22 UTC
 
 - **C940-278, eye read 89, the first on table129 (seed 94089, `runs/c940/eye89/`): no mend.**
   - Kept rows: 47 of 60 right; 9 Known limits: NorthWestern slides naming no state (K3, K40); CMS's chart, Corning's ~660 MW (K8); WEC's Port Washington copies (K16, K52) and I-94 corridor forecast (K50); Oncor's chart of non-data-center requests, asked with the next label's "Potential" (K36); CenterPoint's Houston deck (K55); the merger deck's "Large Load Pipeline" chart, Dominion VA's 51 GW by position with no state (K58). 4 not sure, Q4 (K1, K22, K29, K39).
@@ -2520,6 +2530,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - a figure whose load word comes only after it: PPL's "potential generation need of up to 8,000 megawatts" of businesses in discussions with LG&E and KU (28 February 2025), and NorthWestern's 10-Q copy of Quantica's "Phase 1 need of 5 megawatts in 2026 with growth up to 500 megawatts" (31 July 2025; the release of the same day is a row);
   - a figure a page break cuts from its sentence's start: NiSource's 10-K of 11 February 2026, "2,400 MW by the end of 2032" (the 10-Q of 29 October 2025 is a row).
   - a figure whose sentence runs on to a line beginning in lower case, whose first part is on the line before: Cleco's 10-Q of 7 August 2026, the 430 MW (the next quarter's 10-Q is a row), and National Grid's 20-F of 29 May 2025, "Demand for data centre connections now totals 13.5 MW" (Britain); and Sempra's copy of Oncor's 137 GW (25 February 2025) reads as Sempra's with no state, Oncor's copy of the same day being a row (C940-276).
+- Between two figures, the words up to the last comma, "and", "including" or "with" go to the earlier one: FirstEnergy's "Pipeline demand at 19 GW; in active contract negotiations with ~4 GW" (27 October 2026) gives the 19 GW the ~4 GW's "negotiations"; both read asked (C940-280).
 - A range's upper figure in a bullet can take a neighbouring bullet's stage words: DTE's decks of 2026 give "Multiple other opportunities with hyperscalers and other customers for an additional 3-4 GW of new load"; the 4 GW reads asked, as its own "opportunities" would give, but its words are "discussions" from the bullet before (5 rows, the decks of 2026; C940-277). Its own word is set aside by the rule for "growth opportunities with a total of 7.6 GW ... secured under ESAs" (opportunities followed by "with"), and the "and" after "hyperscalers" cuts the rest of its bullet from it (C940-279).
 - A sub-bullet whose lead-in the extract did not keep has no stage: AES's 10-Q of 1 August 2024 gives "the Company signed 2.2 GW of agreements, including: ◦ 1.2 GW of new data center load at U.S. utilities", and the lead-in, with none of the extract's key words, is not in it, so the row reads not stated. The 8-K of the same day gives "Signed agreements to support 1.2 GW" (under agreement), a row. In Part F the 10-Q's row is AES Corp's latest not-stated figure. Since mend 117 a sub-bullet whose lead-in was kept takes that lead-in as the text before it.
 - An option to expand takes the stage of the agreement that holds it: Black Hills's 2022 option to expand to 75 MW reads as under agreement. Since mend 114 it also takes the kind of the 45 MW it continues (crypto mining, not data centers), so it is no longer Black Hills's first data-center figure in Part D (C940-191).

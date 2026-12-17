@@ -60,7 +60,8 @@ Electric has filed nothing with the SEC since 2024 and is not read; its figures 
 2. **Load, not something else.** A figure is a row only if the words beside it say it is load: a request, a pipeline,
    demand, a campus, customers. It is not a row when those words say generation, solar, wind, storage, a plant,
    transmission capacity or what transmission projects support ("supporting approximately 16 GW of new electric
-   demand"), a peak or a threshold ("loads of 75 MW or greater", "demanding over 20 MW", "demand of 25
+   demand"), demand at distribution level ("2 GWs of distribution-level and lower (<75MW) transmission demand
+   growth"), a peak or a threshold ("loads of 75 MW or greater", "demanding over 20 MW", "demand of 25
    MW or higher", "requesting 20 megawatts of power or more"), when it is a change from an earlier figure ("an increase of 1 GW", "up 4 GW since July 2025"), or
    when it is the filing's own total of two stages ("Total (pipeline + contracted) data center demand of 24.8 GW", a
    slide's "Total Demand 27 GW") or the total a sentence reaches by adding to a figure it also gives ("an additional

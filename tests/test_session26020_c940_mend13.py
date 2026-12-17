@@ -1493,3 +1493,14 @@ class TestMendHundredTwentyNine(unittest.TestCase):  # session 26023, C940-277: 
         self.assertEqual((r["150"]["status"], r["150"]["x_stage_words"]), ("asked", "Letter of Intent"))
         r, _ = read(find("dte", "~1.4 GW of data center demand ramping up", filed="2025-10-30"))
         self.assertEqual(r["1.4"]["status"], "under agreement")
+
+
+class TestMendHundredThirty(unittest.TestCase):  # session 26023, C940-280: demand at distribution level is not large load
+    def test_distribution_level_demand_is_left_out(self):  # CenterPoint's deck of 27 October 2026, the footnote
+        r, sk = read(find("centerpoint", "plus 2 GWs of distribution-level and lower", filed="2026-10-27"))
+        self.assertNotIn("2", r)
+        self.assertEqual(sk.get("2 GWs"), "not large load: demand at distribution level")
+
+    def test_the_slides_studied_load_is_a_row(self):  # guard: the same deck's "Eligible as Studied Load(3) ~2 GWs"
+        r, _ = read(find("centerpoint", "Eligible as Studied Load(3) ~2 GWs Incremental Demand(4) ~5 GWs +2 GWs Distribution", filed="2026-10-27"))
+        self.assertEqual((r["2"]["status"], r["2"]["x_stage_words"]), ("asked", "Eligible"))

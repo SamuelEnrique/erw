@@ -501,6 +501,8 @@ def is_load(words, before, after, prev=False):
         return True, ""  # session 26023 (mend 81): "additional load requests of 2.5 GW+", not the next bullet's "Generation"
     if re.search(r"\b(?:capacity )?requests? (?:over|above|exceeding|greater than)\s*$|\(\s*[<>]\s*$", before, re.I):  # 26023: any requests, "(<75MW)"
         return False, "a threshold, not load"  # session 26023 (eye7 K53, Portland)
+    if re.match(r"\s*(?:of\s+)?distribution(?:-level)?(?:\s*(?:&|and)\s*lower)?\b", after, re.I):  # mend 130 (C940-280): "2 GWs of
+        return False, "not large load: demand at distribution level"  # distribution-level and lower (<75MW) transmission demand growth"
     if re.search(r"(?:customers?|loads?|users?|facilit\w+|operations) (?:of )?(?:less|fewer|smaller) than\s*$", before, re.I):
         return False, "a threshold, not load"  # session 26009
     if re.search(r"\b(?:reduced|lowered|cut|curtailed|decreased)\b[^.;]{0,30}\bby\s*(?:approximately |about |~)?$", before, re.I):
