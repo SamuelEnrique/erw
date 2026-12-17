@@ -34,6 +34,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:02 UTC
+
+- **C940-166, figures the reader could not see; mend 110** (`runs/c940/unseen_figures.py`, `runs/c940/unseen_sentences.py`):
+  - Every MW or GW token in the extract's sentences that the figure pattern does not see, after mend 109: one, DTE's deck of 13 February 2025, "Signed a third non-binding agreement with additional party, increasing current potential data center load to ~2,100 MW2, will drive ~40% sales growth". The footnote digit on the unit hid the figure.
+  - **Mend 110:** a unit followed by one footnote digit and a space or comma is a figure ("MW2025" is not). 1 row new: DTE's 2,100 MW of 13 February 2025, asked, MI. Now no MW or GW token in the extract is unseen but MWh, MWac, MWdc, MW-day and MWe.
+  - The extract's own sentence filter used the old pattern, so a sentence whose only figure carried such a mark could have been left out of the extract. The saved text of every document read again: 2 such sentences, both PGE's 10-K ("New Large Load Direct Access program, which is capped at 119 MWa in total"), where MWa is average megawatts, not a footnote. Mend 109's letters are now b or c only; nothing in the table moves.
+  - Tests: three in `TestMendHundredTen` (guards: "MW2025", "119 MWa"); 296 pass. Table110: 974 rows, 734 found again, 0 failed. Waits for the lock.
+
 ## 15:58 UTC
 
 - **C940-165, every CMS row read (table108, 34 rows); mend 109** (`runs/c940/probe_ns/cms_rows108.out`):

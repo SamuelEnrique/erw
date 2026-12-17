@@ -18,6 +18,7 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 16:02 UTC (session 26023): unseen figures probed (extract and saved text); mend 110 (a footnote digit on the unit, "~2,100 MW2"). Table110 built and verified (974 rows), NOT written (lock held). If this window stops here: write table110 by the same command with `runs/c940/table110` and "mends 85 to 110".
 - 15:58 UTC (session 26023): every CMS row read (24 right, 9 Known limits, 1 mended); mend 109 (a footnote letter on the unit, "~195 MWb"). Table109 built and verified (973 rows), NOT written (lock held). If this window stops here: write table109 by the same command with `runs/c940/table109` and "mends 85 to 109".
 - 15:55 UTC (session 26023): eye read 55 (56/60 kept right, 60/60 dropped), no change. Table108 waits for the lock. If this window stops here: write table108 by the same command with `runs/c940/table108` and "mends 85 to 108".
 - 15:55 UTC (session 26023): two probes (not-stated stage words 10/10 right; kinds from words after, 9 read); mend 108 (large load words before another item's data-center words). Table108 built and verified (971 rows), NOT written (lock held). If this window stops here: write table108 by the same command with `runs/c940/table108` and "mends 85 to 108".

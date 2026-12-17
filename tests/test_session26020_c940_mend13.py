@@ -1173,5 +1173,17 @@ class TestMendHundredNine(unittest.TestCase):  # session 26023, C940-165: CMS's 
         self.assertEqual([m.group(0) for m in R.FIG.finditer("450 MWh of energy, 100 MWac solar, 75 MWb signed")], ["75 MW"])
 
 
+class TestMendHundredTen(unittest.TestCase):  # session 26023, C940-166: DTE's deck of 13 February 2025
+    def test_a_footnote_digit_on_the_unit(self):
+        r, _ = read(find("dte", "potential data center load to ~2,100 MW2", filed="2025-02-13"))
+        self.assertEqual(r["2,100"]["status"], "asked")
+
+    def test_a_year_on_the_unit_is_not_a_footnote(self):  # guard
+        self.assertEqual([m.group(0) for m in R.FIG.finditer("40 MW2025 plan and 60 MW3 signed")], ["60 MW"])
+
+    def test_average_megawatts_are_not_a_footnote(self):  # guard: PGE's 10-K, "capped at 119 MWa in total"
+        self.assertEqual(list(R.FIG.finditer("Direct Access program, which is capped at 119 MWa in total")), [])
+
+
 if __name__ == "__main__":
     unittest.main()

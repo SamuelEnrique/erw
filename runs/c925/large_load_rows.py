@@ -33,7 +33,7 @@ ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, HERE)
 import textutil  # noqa: E402
 
-FIG = re.compile(textutil.FIG.pattern.replace(r"(MWs?|GWs?|megawatts?|gigawatts?)\b", r"(MWs?|GWs?|megawatts?|gigawatts?)(?:\b|(?=[abc]\s))"), re.I)  # mend 109: "~195 MWb signed YTD"
+FIG = re.compile(textutil.FIG.pattern.replace(r"(MWs?|GWs?|megawatts?|gigawatts?)\b", r"(MWs?|GWs?|megawatts?|gigawatts?)(?:\b|(?=[bc]\s)|(?=\d[,;.]?\s))"), re.I)  # mend 109: "~195 MWb signed YTD"; mend 110: "~2,100 MW2, will"; not "MWa", average megawatts (PGE's "119 MWa")
 assert FIG.pattern != textutil.FIG.pattern
 QUAL = re.compile(r"(approximately|about|around|roughly|nearly|almost|over|more than|in excess of|up to|at least|"
                   r"exceeding|exceeded|exceeds|~|>|<|less than)\s*$", re.I)
