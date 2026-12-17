@@ -1,9 +1,9 @@
                                     1052  table rows
-                                     412  table rows, status asked
+                                     416  table rows, status asked
                                       61  table rows, status in study
-                                     335  table rows, status under agreement
+                                     340  table rows, status under agreement
                                       17  table rows, status in service
-                                     209  table rows, status not stated
+                                     200  table rows, status not stated
                                       18  table rows, status none named
                                       64  utilities named in rows with a figure
                                       33  parents with rows
@@ -85,27 +85,27 @@
                                       24  Part E: beside the SEC table, another figure
                                       65  Part E: beside the SEC table, no SEC figure of this stage
                                        4  Part E: beside the SEC table, the same figure
-                                     254  Part F: checks
-                                      26  Part F: EIA-861 2025 retail sales, no
+                                     252  Part F: checks
+                                      25  Part F: EIA-861 2025 retail sales, no
                                       78  Part F: EIA-861 2025 retail sales, not set beside
                                       18  Part F: EIA-861 2025 retail sales, yes
                                        1  Part F: ERCOT approved to energize, disagrees
                                        8  Part F: ERCOT large load, no like figure
                                        1  Part F: Oncor LC&I queue, agrees
                                       77  Part F: datacenter tracker, agrees
-                                      40  Part F: datacenter tracker, not set beside
+                                      39  Part F: datacenter tracker, not set beside
                                        5  Part F: datacenter tracker, the tracker holds none in the state
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      20  rounds of mends to the reader (mend_reader.py is round 1)
+                                      21  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
     640 MW, not stated, filed 2022-01-12  Part D: Pinnacle West Capital Corp's first figure
    2000 MW, not stated, filed 2022-02-28  Part D: AES Corp's first figure
         2000 MW, asked, filed 2022-02-17  Part D: IDACORP Inc's first figure
 10 MW, under agreement, filed 2022-02-16  Part D: ALLETE Inc's first figure
-     75 MW, not stated, filed 2022-08-03  Part D: Bright Horizon Energy Corp (Black Hills Corp's CIK)'s first figure
+75 MW, under agreement, filed 2022-08-03  Part D: Bright Horizon Energy Corp (Black Hills Corp's CIK)'s first figure
     100 MW, not stated, filed 2022-02-15  Part D: Otter Tail Corp's first figure
          293 GW as of 2026-09-30: agrees  Part F: Oncor Electric Delivery asked 293000 MW (2026-11-05) beside oncor_lci_queue (internal)
      9456 MW as of 2026-10-16: disagrees  Part F: Oncor Electric Delivery in service 10000 MW (2026-11-05) beside ercot_large_load_status
@@ -116,6 +116,7 @@
                                        2  mend 18: rows of table18 not in table17 (rows it added)
                                       13  mend 19: rows of table18 not in table19
                                        3  mend 20: rows of table19 not in table20
+                                       9  mend 21: rows of table20 not in table21 (rows it changed)
                                        8  rows of chain 900's readers whose first id repeats (the validator's block)
                               none named  coverage state of Central Hudson Gas & Electric Corp
                                 not read  coverage state of El Paso Electric Co
@@ -131,4 +132,5 @@
                                        1  tests of mend 18
                                        4  tests of mend 19
                                        2  tests of mend 20
-                                     118  tests passed (chain 925's and 940's)
+                                       3  tests of mend 21
+                                     121  tests passed (chain 925's and 940's)

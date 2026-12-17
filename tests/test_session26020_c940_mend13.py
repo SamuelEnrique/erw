@@ -169,5 +169,20 @@ class TestMendTwenty(unittest.TestCase):  # session 26023, the rows whose stage 
         self.assertNotIn("75", r)
 
 
+class TestMendTwentyOne(unittest.TestCase):  # session 26023, the not-stated rows with a stage word near them
+    def test_customer_agreements_are_under_agreement(self):  # AEP's release of 30 July 2025 (notstated_scan N1)
+        r, _ = read(find("aep", "firm financial commitments to add 24 gigawatts", filed="2025-07-30"))
+        self.assertEqual(r["24"]["status"], "under agreement")
+
+    def test_a_named_contract_is_under_agreement(self):  # NiSource's 10-Q of 28 October 2026 (N18)
+        r, _ = read(find("nisource", "increases to 788 MW", filed="2026-10-28"))
+        self.assertEqual(r["788"]["status"], "under agreement")
+
+    def test_a_growth_pair_shares_its_stage(self):  # NorthWestern's slides of 13 February 2025 (N19)
+        r, _ = read(find("northwestern", "Load: 50 MW expected to grow to 250 MW", filed="2025-02-13"))
+        self.assertEqual((r["50"]["status"], r["50"]["x_stage_basis"]), ("asked", "the figure after it"))
+        self.assertEqual(r["250"]["status"], "asked")
+
+
 if __name__ == "__main__":
     unittest.main()

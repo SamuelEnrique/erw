@@ -51,6 +51,8 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
                         # session 26008: eye read 3
                         r"(?:load|service|supply|customer) (?:agreements?|contracts?|commitments?) (?:\w+ ){0,2}signed|\bload commitments?\b|"
                         r"\bcommitments from customers\b|"  # session 26023 (eye7 K30, AEP)
+                        r"\bcustomer agreements?\b|"  # session 26023 (notstated_scan N1, N2: AEP's 24 GW)
+                        r"\(the [\"\u201c]?[A-Z][\w&.-]*(?: [A-Z][\w&.-]*)? (?:Contract|Agreement)[\"\u201d]?\)|"  # 26023 (N18: "(the \"Microsoft Contract\")")
                         r"under agreement|reached an agreement|entered into (?:an? |the )?(?:[\w-]+ ){0,2}agreements? with|\bsigned (?=in (?:19|20)\d\d|YTD)|"
                         r"large[- ]load contracts?|backed by (?:\w+ ){0,2}(?:agreements?|contracts?)|"
                         r"approved (?:\w+ )?(?:agreements?|contracts?)|data cent\w* contracts?|"
@@ -584,6 +586,7 @@ def rows_of(rec, ops, ul, par):
         if judged[i][0] and judged[i + 1][1].startswith("not load") and re.fullmatch(r"\s*(?:\([^)]{0,8}\)\s*)?(?:to|-|\u2013)\s*", gap):
             judged[i] = (False, judged[i + 1][1], judged[i][2])
     taken = [i for i, (ok, _, _) in enumerate(judged) if ok]
+    spans = []  # session 26023: each row's figure, for the growth pairs below
     for i, m in enumerate(figs):
         a, b = m.start(), m.end()
         before, after = segments(s, figs, i)
@@ -645,6 +648,7 @@ def rows_of(rec, ops, ul, par):
         if stage_basis == "the sentence before" and stage_words not in ctx:
             miss.append("stage")
         eid = hashlib.sha1("|".join([rec["doc_url"], s, str(a)]).encode()).hexdigest()[:16]
+        spans.append((a, b))
         out.append(dict(
             event_id=f"c925:{eid}", event_date=rec["filed"], event_type="filing", parties=utility, entity_ids="",
             mw=f"{mw:g}", status=cls, source="sec:edgar", source_url=rec["doc_url"],
@@ -658,6 +662,10 @@ def rows_of(rec, ops, ul, par):
             x_whose=("another body's, by the sentence: " + OTHER.search(s).group(0)[:60]) if OTHER.search(s) else "the company's",
             x_sentence_sha1=hashlib.sha1(s.encode("utf-8")).hexdigest(),
             x_found_again="yes" if not miss else "no: " + ";".join(miss)))
+    for k in range(len(out) - 1):  # session 26023 (notstated_scan N19 to N22): "Load: 50 MW expected to grow to 250 MW ... Letter of Intent"
+        if out[k]["status"] == "not stated" and out[k + 1]["status"] != "not stated" and re.fullmatch(
+                r"\s*(?:expected to grow|growing|grows?|with growth of up) to\s*(?:approximately\s+|about\s+|up to\s+)?", s[spans[k][1]:spans[k + 1][0]], re.I):
+            out[k].update(status=out[k + 1]["status"], x_stage_words=out[k + 1]["x_stage_words"], x_stage_basis="the figure after it")
     return out, skipped
 
 

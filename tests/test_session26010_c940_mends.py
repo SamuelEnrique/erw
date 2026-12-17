@@ -55,10 +55,11 @@ class TestRoundSeven(unittest.TestCase):
         self.assertEqual(s["1 GW"], "not load: existing capacity")
 
     def test_entered_into_an_agreement_with(self):  # NiSource's 10-Q of 28 October 2026 (eye5 K41): the words are stage
-        # words now, but that sentence's figure is more than 250 characters from them, so its row stays "not stated"
+        # words now, but that sentence's figure is more than 250 characters from them. Session 26023 (mend 21): the
+        # figure's own words, (the "Microsoft Contract"), now give the stage, so the row is under agreement
         self.assertTrue(R.STAGES[1][1].search("In October 2026, NIPSCO entered into an agreement with Microsoft"))
         r, _ = read(find("nisource", "NIPSCO entered into an agreement with Microsoft", filed="2026-10-28"))
-        self.assertEqual(r["788"]["status"], "not stated")
+        self.assertEqual(r["788"]["status"], "under agreement")
 
 
 class TestPartBMends(unittest.TestCase):  # sessions 26011 and 26012
