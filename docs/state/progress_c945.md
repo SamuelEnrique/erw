@@ -17,6 +17,12 @@ other chains' branches with `git show`; nothing is merged from them.
 
 ## State, newest first
 
+- 09:36 UTC (sessions 27001 to 27004): the laptop has been on mains power since 09:22 at the latest. **Done and
+  pushed:** Part A (the shortlist; each pick recounted by `docs/state/c945/recount.py`, output beside it; a panel of three
+  subagent readers), Part C (the diagnosis; all 64 verdicts coded by five subagents, 1,894 quotes checked word for word by
+  `fault_count.py`, the readers' own pass and fail lines counted by `bar_lines.py`) and Part D (the plan; each row checked
+  against main). **Under way:** Part B, 30 questions gathered from chains 900, 910, 920, 925 and 930; two subagents argue
+  yes and no. Next: the defaults, the rulings page, the index, the landing row, the closing note.
 - 09:17 UTC (session 27000): start. Fetched every branch; worktree made. **The laptop was unplugged with 7 percent of
   its battery left (read at 09:15; about 23 minutes by Windows' own estimate at 09:13), and on battery it sleeps after
   3 minutes idle (plugged in: never).** The power settings were not changed. A desktop notice was sent. Every step is
