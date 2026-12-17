@@ -4,7 +4,7 @@
 - **Y69 (T8, q1358):** from 2014 to 2024 China added 4,375 TWh of yearly generation, about all the US generated in 2024 (4,393 TWh). Every investor and every engineer stopped; five passed it on.
 - **Y70 (T11, q1344):** American homes bought only 16 TWh more electricity than businesses in 2025, the smallest gap in any year since 2001, the first year held. Every professional stopped; four passed it on.
 - **Y71 (T3, q1341), mended:** 15 of the 53 grid operators EIA has reported every year since 2019 had a day in 2026 at least 1% busier than any day of 2019 to 2025; the lower 48 as a whole did not set one. Every professional stopped; three passed it on.
-- **Y72 (T4, q1345), mended:** factories paid 10 cents or more a kilowatt-hour in 18 states from January to September 2026, against 12 in 2025 and 9 in 2019, in dollars as paid. Every investor and two engineers stopped; three passed it on.
+- **Y72 (T4, q1345), mended:** factories paid 10 cents or more a kilowatt-hour in 17 states and DC from January to September 2026, against 11 and DC in 2025 and 9 states in 2019, in dollars as paid. (The batch said "18 states": its count takes DC with the states, and the kept finding says so.) Every investor and two engineers stopped; three passed it on.
 
 **Setup.**
 - The round was registered in `preregistered_y68.md` before any reader answered, with the rules of round Y28 restated. The batch is `batch68.md`.
@@ -78,7 +78,7 @@ Right; the span is to 13 December, the newest day held, and a later day can only
 
 ### T4: "a fixed 10-cent line over seven years of inflation mostly measures inflation" (every engineer, every investor)
 
-Partly right. The prices are in dollars as paid, and no price index is held to take inflation out (as for Y64). The run shows when the count moved: states at 10 cents or more, January to September, 9 (2019), 9, 8, 10, 12, 10, 12 (2025), 18 (2026). Two thirds of the rise in the count (6 of 9) came in the last year, and the country's average went from 8.54 cents in 2025 to 9.14 in 2026 (+7.0%). The kept finding leads with 2026 against 2025 and gives the run.
+Partly right. The prices are in dollars as paid, and no price index is held to take inflation out (as for Y64). The run shows when the count moved: states at 10 cents or more (DC counted), January to September, 9 (2019), 9, 8, 10, 12, 10, 12 (2025), 18 (2026). Two thirds of the rise in the count (6 of 9) came in the last year, and the country's average went from 8.54 cents in 2025 to 9.14 in 2026 (+7.0%). The kept finding leads with 2026 against 2025 and gives the run.
 
 ### T4: "most of the new states are in PJM" (two investors)
 

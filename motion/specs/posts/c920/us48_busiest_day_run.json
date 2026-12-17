@@ -1,0 +1,170 @@
+{
+ "id": "us48_busiest_day_run",
+ "kind": "run",
+ "title": "The busiest day of each year on the lower 48 states' grid, 2019 to 2026",
+ "titleLines": 2,
+ "source": "The busiest day: a grid operator's demand totalled over the day, MWh, as EIA sums its hours (a wrong hour an operator reports is in it); 2026 to 13 December, the newest day held. Source: U.S. Energy Information Administration, Hourly Electric Grid Monitor (Form EIA-930), via ERW (eia930_daily_demand).",
+ "x": [
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2019"
+  },
+  {
+   "i": 1,
+   "label": "2020"
+  },
+  {
+   "i": 2,
+   "label": "2021"
+  },
+  {
+   "i": 3,
+   "label": "2022"
+  },
+  {
+   "i": 4,
+   "label": "2023"
+  },
+  {
+   "i": 5,
+   "label": "2024"
+  },
+  {
+   "i": 6,
+   "label": "2025"
+  },
+  {
+   "i": 7,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 16,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 4,
+   "label": "4"
+  },
+  {
+   "v": 8,
+   "label": "8"
+  },
+  {
+   "v": 12,
+   "label": "12"
+  },
+  {
+   "v": 16,
+   "label": "16 million MWh"
+  }
+ ],
+ "series": [
+  {
+   "name": "The lower 48, busiest day",
+   "tone": "cardinal",
+   "values": [
+    14.183758,
+    13.69097,
+    14.1927,
+    14.79864,
+    14.768579,
+    14.842467,
+    15.349589,
+    15.289292
+   ],
+   "nameI": 2
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 2,
+  "suffix": "",
+  "series": 0,
+  "words": "million MWh on the busiest day,"
+ },
+ "notes": [
+  {
+   "i": 6,
+   "dx": -6,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "15.35, 29 July 2025"
+   ]
+  },
+  {
+   "i": 7,
+   "dx": -6,
+   "dy": 16,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "15.29, 2 July 2026"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 3
+  }
+ },
+ "facts": {
+  "question": "q1341",
+  "us48_busiest": {
+   "2019": {
+    "day": "2019-07-19",
+    "mwh": 14183758.0
+   },
+   "2020": {
+    "day": "2020-07-20",
+    "mwh": 13690970.0
+   },
+   "2021": {
+    "day": "2021-08-12",
+    "mwh": 14192700.0
+   },
+   "2022": {
+    "day": "2022-07-20",
+    "mwh": 14798640.0
+   },
+   "2023": {
+    "day": "2023-07-27",
+    "mwh": 14768579.0
+   },
+   "2024": {
+    "day": "2024-07-15",
+    "mwh": 14842467.0
+   },
+   "2025": {
+    "day": "2025-07-29",
+    "mwh": 15349589.0
+   },
+   "2026": {
+    "day": "2026-07-02",
+    "mwh": 15289292.0
+   }
+  }
+ },
+ "frames": 300
+}

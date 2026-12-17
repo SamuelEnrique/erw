@@ -236,6 +236,12 @@ def main():
     set_("q1341", f, "count_rise_over_10", sum(1 for b in hit if pc(rec[b][3], rec[b][1]) >= 10))
     h1 = [b for b in hit if pc(rec[b][3], rec[b][1]) >= 1]
     set_("q1341", f, "count_1pct", len(h1)); set_("q1341", f, "list_1pct", " ".join(h1))
+    for b in ("CISO", "ERCO", "ISNE", "MISO", "NYIS", "PJM", "SWPP"):
+        o = dict(zip(old[old.b == b].day, old[old.b == b].v)); n_ = dict(zip(new[new.b == b].day, new[new.b == b].v))
+        set_("q1341", f, f"{b}_vs_old_pct", pc(n_[first_max(n_)], o[first_max(o)])); set_("q1341", f, f"{b}_new_day", first_max(n_)); set_("q1341", f, f"{b}_best_old_day", first_max(o))
+        if b not in hit:
+            CSVROWS["q1341"] += [row(T, f"eia930:{b}", "demand_mwh", f"{first_max(o)}T00:00:00Z", o[first_max(o)], f"{BA[b]}: busiest day of 2019 to 2025 (MWh)", f"{b} old"),
+                                 row(T, f"eia930:{b}", "demand_mwh", f"{first_max(n_)}T00:00:00Z", n_[first_max(n_)], f"{BA[b]}: busiest day of 2026 to 13 December (MWh)", f"{b} 2026")]
     u48 = d[(d.b == "US48") & (d.y >= "2019") & (d.day <= "2026-12-13")]
     for y in range(2019, 2027):
         uu = dict(zip(u48[u48.y == str(y)].day, u48[u48.y == str(y)].v))

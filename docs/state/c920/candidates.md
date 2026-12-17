@@ -3893,3 +3893,101 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y67.md`. The round is 
   - q1336 (no stop; "sites, not plugs"), q1330 (every engineer; "Idaho's tiny base"), q1337 (every engineer, one investor; "the count flatters solar");
   - q1338 (one engineer, one outsider; "52 minus 40 is not 15"), q1331 (every investor, two engineers, one pass-on; "no MWh"; every outsider "cannot say"), q1321 (every outsider, one engineer, no pass-on; "a 2018 to 2022 survey labelled 2022").
 - **Not sent to the panel:** q1323, q1327, q1328, q1332, q1333, q1334 and q1340 (above); q1322, q1324, q1335 and q1339 (refused).
+
+## Part BR: the 20 answers (q1341 to q1360)
+
+- **Answers:** questions in `questions_br.md`, written before any table was opened for this part; every one asks "in how many" states, operators, countries or days. Answers in `answers/q1341` to `q1360` (CSV, Python, Stata), `answersBR.json`, built by `build_br.py`.
+- **Route 2:** `count_csv_br.py`, written and committed before route 1's code: 496 figures, 0 differ (705 after round Y68's faults and the kept charts added the runs).
+- **Refused:** none. Gaps said in the answers: EIA-930's daily demand lacks 30 October and 5 and 6 November 2026 for every operator (q1342 counts the 344 days held in both years); net metering's photovoltaic split ends in 2019 (q1351); Colorado and New Mexico lack homes' months of 2026 (q1344); 2024 is a leap year (q1360 counts 295 days).
+- **Scored for round Y68:** q1343, q1341, q1345, q1355, q1351, q1358, q1357, q1344 and q1346.
+- **Not sent:** q1342 (the operators' whole-year rise, close to q1343); q1347 (gas half of capacity, 11 states against 7); q1348 (new generators, no comparison year); q1349 (old generators, a stock); q1350 (solar a tenth of capacity, 20 states against 6, held for a later round); q1352 (one state); q1353 (crude from 27 countries against 33); q1354 (Henry Hub over 4 dollars, a January spike); q1356 (nuclear a fifth, 16 against 17); q1359 (27 of 75 countries); q1360 (heating to 21 October).
+
+## Round Y68: four kept for the trade
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y68.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). No candidate survives R0: the outsider of draw 1 stopped for none. Four meet the trade rule, each kept after its faults were checked against the tables. The specs of all four: `docs/state/c920/posts/build_specs_br.py` (179 checks, 0 differ). The next finding number is Y73.
+
+### Y69 (q1358): China's ten years against the whole US
+
+- **The one sentence:** From 2014 to 2024 China added 4,375 TWh to the electricity it generates in a year, about as much as the whole United States generated in 2024 (4,393 TWh).
+- **The one number:** 4,375 TWh, China's yearly generation added in ten years.
+- **The numbers:**
+  - China, TWh: 5,786 (2014), 5,821, 6,145, 6,656, 7,085, 7,446, 7,726, 8,321, 8,665, 9,483, 10,162 (2024).
+  - The US: 4,105 (2014), 4,093, 4,096, 4,059, 4,211, 4,166, 4,051, 4,159, 4,292, 4,257, 4,393 (2024); +288 TWh, +7%.
+  - The six that added most, 2014 to 2024: China +4,375, India +724, the US +288, Indonesia +180, Vietnam +178, Brazil +142.
+  - Of the 99 countries that generated 10 TWh or more in 2014, 14 made half as much again or more in 2024 (Bangladesh, China, Colombia, Ghana, Indonesia, India, Iraq, Laos, Morocco, Burma, Oman, the Philippines, Turkmenistan, Vietnam); 3 doubled (Iraq, Laos, Vietnam); 22 made less.
+- **What the readers got right:**
+  - EIA's international statistics end in 2024: say the years.
+  - One country's increment against another's total can read as built to impress: give both runs.
+  - Some countries' figures (Burma, Turkmenistan) are shaky: lead with China and the US.
+- **Why now:** the turn of the year, and the AI-power debate in which China's build-out is the comparison every reader brings.
+- **Source line:** "Source: U.S. Energy Information Administration, International Energy Statistics, net generation by country, TWh; the newest year is 2024; via ERW (eia_world_electricity_annual)."
+- **Be careful about:** the data ends in 2024; generation, not capacity or demand; China's rise is not said to be from any one fuel.
+- **Two charts:**
+  - `china_us_generation_run`: China and the US, each year 2014 to 2024; the axis from 0.
+  - `generation_added_bars`: the six countries that added most, TWh.
+
+### Y70 (q1344): homes against businesses, the smallest gap since 2001
+
+- **The one sentence:** In 2025 American homes bought only 16 TWh more electricity than businesses did, the smallest gap in any year since 2001.
+- **The one number:** 16 TWh (homes 1,519, businesses 1,503).
+- **The numbers:**
+  - Homes minus businesses, whole years, TWh: 119 (2001), 161, 77, 62, 84, 52, 56, 45, 58, 116 (2010), 95, 47, 58, 55, 43, 44, 26 (2017), 87, 79 (2019), 177 (2020), 142, 118, 42, 32, 16 (2025).
+  - Before 2020 the smallest was 2017's 26 TWh.
+  - January to September of each year 2019 to 2026: 74, 154, 142, 117, 57, 52, 41, 21 TWh; in 2026 businesses 1,184 TWh, homes 1,205.
+  - Businesses bought more than homes in 20 of the 49 states held for 2026, as in 20 of 51 in 2019.
+- **What the readers got right:**
+  - 2020 is the pandemic: the whole run shows the narrowing is not only the return from it.
+  - Homes' use swings with the weather (2010's 116 against 2009's 58).
+  - The commercial class has no split by kind of business; data centres on industrial tariffs are not in it. No cause is given.
+- **Why now:** the year's end, and the data-centre debate; the 2026 months to September already show the smallest gap of the eight years.
+- **Source line:** "Source: U.S. Energy Information Administration, Electric Power Monthly (Form EIA-861M), electricity sold to homes and to businesses (commercial), TWh; via ERW (eia_retail_sales_monthly)."
+- **Be careful about:** "businesses" is EIA's commercial class (shops, offices, schools, hospitals, data centres), factories apart; no cause; 2026 is not a whole year.
+- **Two charts:**
+  - `homes_business_run`: homes and businesses, whole years 2001 to 2025; the axis from 0.
+  - `homes_business_gap_bars`: the gap each year, 2025's bar marked.
+
+### Y71 (q1341): grid operators' record days
+
+- **The one sentence:** 15 of the 53 grid operators EIA has reported every year since 2019 had a day in 2026 at least 1% busier, counting the whole day's electricity, than any day of 2019 to 2025; the lower 48 as a whole did not.
+- **The one number:** 15 of 53.
+- **The numbers:**
+  - The 15: Arizona Public Service, Duke Energy Progress East, Duke Energy Florida, El Paso Electric, ERCOT, Florida Power and Light, Homestead, MISO, NV Energy, PacifiCorp East, PJM, Public Service of New Mexico, Public Service of Colorado, Santee Cooper, the Salt River Project. 20 beat their old busiest day by any margin.
+  - The seven largest, 2026's busiest day against the busiest of 2019 to 2025: ERCOT +5.2% (24 August), PJM +2.3% (2 July), MISO +2.2% (30 June), the California ISO +0.8%, the Southwest Power Pool +0.7%, the New York ISO -1.5%, ISO New England -2.5%.
+  - The lower 48's busiest day each year, million MWh: 14.18 (2019), 13.69, 14.19, 14.80, 14.77, 14.84, 15.35 (29 July 2025), 15.29 (2 July 2026, to 13 December).
+  - Peak hours (EIA-930 hourly): 17 of the 53 had an hour in 2026 above every hour of 2019 to 2025; 12 of the 20 record-day operators had a record hour too. The hourly table holds faulty hours (PJM's), so the finding counts days.
+- **What the readers got right:**
+  - A day's total is not the peak hour capacity turns on: say "the whole day's electricity".
+  - Records under 1% are noise, and small operators pad a count: count with the 1% margin, lead with the large.
+  - December is not over: the span ends 13 December.
+- **Why now:** the year's end and the winter-peak warnings; 2026's summer set records in Texas, PJM and MISO.
+- **Source line:** "Source: U.S. Energy Information Administration, Hourly Electric Grid Monitor (Form EIA-930), demand totalled over the day, MWh; 2026 to 13 December; via ERW (eia930_daily_demand)."
+- **Be careful about:** days, not hours; Arizona Public Service's 9 September 2026 (186,746 MWh) looks like a data fault, and its 4 August (181,394) still beats 2025's record; the three missing days of autumn 2026.
+- **Two charts:**
+  - `busiest_day_iso_bars`: the seven largest, 2026's busiest day as an index (the busiest of 2019 to 2025 = 100), the axis from 90, the tick at 100 named.
+  - `us48_busiest_day_run`: the lower 48's busiest day each year; the axis from 0.
+
+### Y72 (q1345): factories at 10 cents
+
+- **The one sentence:** From January to September 2026 factories paid 10 cents or more for a kilowatt-hour of electricity in 17 states and DC, against 11 and DC a year before and 9 states in 2019.
+- **The one number:** 18 (17 states and DC), against 12 in 2025.
+- **The numbers:**
+  - States at 10 cents or more (DC counted), January to September: 9 (2019), 9, 8, 10, 12, 10, 12 (2025), 18 (2026).
+  - New in 2026: Delaware, Illinois, New York, Ohio, Pennsylvania, Virginia. The 2026 list: Alaska, California, Connecticut, DC, Delaware, Hawaii, Illinois, Massachusetts, Maryland, Maine, New Hampshire, New Jersey, New York, Ohio, Pennsylvania, Rhode Island, Virginia, Vermont.
+  - The country: 6.86 cents (2019), 8.54 (2025), 9.14 (2026): +7.0% in a year.
+  - Hawaii 38.18 cents the most, New Mexico 5.31 the least; New Mexico the only state cheaper than in 2019.
+- **What the readers got right:**
+  - A fixed 10-cent line over seven years measures inflation too: dollars as paid, no price index held (as Y64); the run shows two thirds of the count's rise came in the last year.
+  - The post gave no cause, and the kept finding gives none.
+- **Why now:** the year's end, and the debate over what new demand does to other customers' prices.
+- **Source line:** "Source: U.S. Energy Information Administration, Electric Power Monthly, average price of electricity to industrial customers (revenue over sales), January to September, cents a kilowatt-hour in dollars as paid, 2026 preliminary; via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly)."
+- **Be careful about:** dollars as paid; DC counted with the states; 2026 preliminary.
+- **Two charts:**
+  - `ind10c_count_run`: the count each year 2019 to 2026; the axis from 0.
+  - `ind_price_map` and `ind_rise_map`: the map proposes three measures (the price in 2026; the cents added since 2019; the first year at 10 cents) and draws the first two; the third leaves 33 blank.
+
+### Dead in Part BR
+
+- **Failed the panel:**
+  - q1343 (every engineer, two investors, one pass-on; "not weather-adjusted"), q1355 (one investor; "the day count buries the 38% higher average");
+  - q1351 (no stop; "stale 2024; California's net billing"), q1357 (no stop), q1346 (no stop; "accounts, not homes").
+- **Not sent to the panel:** q1342, q1347 to q1350, q1352 to q1354, q1356, q1359 and q1360 (above).

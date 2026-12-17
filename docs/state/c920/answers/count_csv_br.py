@@ -190,6 +190,10 @@ def q1341():
     put("q1341", "count_rise_over_10", sum(1 for b in hit if R2["q1341"][f"{b}_rise_pct"] >= 10))
     h1 = [b for b in hit if R2["q1341"][f"{b}_rise_pct"] >= 1]
     put("q1341", "count_1pct", len(h1)); put("q1341", "list_1pct", " ".join(h1))
+    for b in ("CISO", "ERCO", "ISNE", "MISO", "NYIS", "PJM", "SWPP"):
+        old = {day: v for (bb, day), v in d.items() if bb == b and "2019" <= day[:4] <= "2025"}
+        new = {day: v for (bb, day), v in d.items() if bb == b and day[:4] == "2026" and day <= "2026-12-13"}
+        put("q1341", f"{b}_vs_old_pct", pct(new[top(new)], old[top(old)])); put("q1341", f"{b}_new_day", top(new)); put("q1341", f"{b}_best_old_day", top(old))
     for y in range(2019, 2027):
         u = {day: v for (bb, day), v in d.items() if bb == "US48" and day[:4] == str(y) and day <= "2026-12-13"}
         put("q1341", f"us48_max_{y}", max(u.values())); put("q1341", f"us48_max_day_{y}", top(u))

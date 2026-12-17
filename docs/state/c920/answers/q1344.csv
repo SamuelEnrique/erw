@@ -1,5 +1,5 @@
 # Chain 920, q1344: In how many states did businesses (shops, offices, data centres and the like) buy more electricity than homes from January to September 2026, against the same months of 2019?
-# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:17:33Z
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:18:31Z
 # Careful: EIA's retail sales by state, January to September: commercial (shops, offices, schools, hospitals, data centres and other businesses that are not factories) against residential. States with all nine months of both sectors; Colorado and New Mexico lack residential months of 2026 in the table.
 # eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

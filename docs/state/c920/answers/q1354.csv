@@ -1,5 +1,5 @@
 # Chain 920, q1354: On how many trading days from 1 January to 8 December 2026 did natural gas at Henry Hub cost $4 or more per million Btu, against the same days of 2025?
-# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:17:33Z
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:18:31Z
 # Careful: EIA's daily Henry Hub natural gas spot price (USD per million Btu), the benchmark for American gas, on each trading day of 1 January to 8 December. A day at 4 dollars or more is counted.
 # eia_fuel_spot_prices: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261211T161326Z-github (2026-12-11T16:13:26Z); that run's own header of the table follows
 # eia_fuel_spot_prices: Retrieved: 20261211T145155Z (UTC) by warehouse/connectors/eia_fuels.py via the EIA API v2

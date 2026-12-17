@@ -1,0 +1,243 @@
+{
+ "id": "ind10c_count_run",
+ "kind": "run",
+ "title": "States where factories paid 10 cents or more for a kilowatt-hour of electricity, January to September, 2019 to 2026 (DC counted)",
+ "titleLines": 3,
+ "source": "Average price of electricity to factories and other industrial customers (revenue over sales), January to September of each year, each month weighted by what they bought; cents a kilowatt-hour in dollars as paid, not adjusted for inflation; 2026 preliminary. Source: U.S. Energy Information Administration, Electric Power Monthly, via ERW (eia_retail_electricity_prices, eia_retail_sales_monthly).",
+ "x": [
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2019"
+  },
+  {
+   "i": 1,
+   "label": "2020"
+  },
+  {
+   "i": 2,
+   "label": "2021"
+  },
+  {
+   "i": 3,
+   "label": "2022"
+  },
+  {
+   "i": 4,
+   "label": "2023"
+  },
+  {
+   "i": 5,
+   "label": "2024"
+  },
+  {
+   "i": 6,
+   "label": "2025"
+  },
+  {
+   "i": 7,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 20,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 5,
+   "label": "5"
+  },
+  {
+   "v": 10,
+   "label": "10"
+  },
+  {
+   "v": 15,
+   "label": "15"
+  },
+  {
+   "v": 20,
+   "label": "20 states"
+  }
+ ],
+ "series": [
+  {
+   "name": "States at 10 cents or more",
+   "tone": "cardinal",
+   "values": [
+    9,
+    9,
+    8,
+    10,
+    12,
+    10,
+    12,
+    18
+   ],
+   "nameI": 3
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "",
+  "series": 0,
+  "words": "states at 10 cents or more,"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 6,
+   "dy": 14,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "9 in 2019"
+   ]
+  },
+  {
+   "i": 7,
+   "dx": -8,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "18 in 2026 (17 and DC), 12 in 2025"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1345",
+  "states_10c": {
+   "2019": 9,
+   "2020": 9,
+   "2021": 8,
+   "2022": 10,
+   "2023": 12,
+   "2024": 10,
+   "2025": 12,
+   "2026": 18
+  },
+  "list_2026": [
+   "AK",
+   "CA",
+   "CT",
+   "DC",
+   "DE",
+   "HI",
+   "IL",
+   "MA",
+   "MD",
+   "ME",
+   "NH",
+   "NJ",
+   "NY",
+   "OH",
+   "PA",
+   "RI",
+   "VA",
+   "VT"
+  ],
+  "list_2025": [
+   "AK",
+   "CA",
+   "CT",
+   "DC",
+   "HI",
+   "MA",
+   "MD",
+   "ME",
+   "NH",
+   "NJ",
+   "RI",
+   "VT"
+  ],
+  "us_cents": {
+   "2019": 6.86454189270146,
+   "2020": 6.710321227950869,
+   "2021": 7.141089390342666,
+   "2022": 8.304223645652566,
+   "2023": 8.119850819542906,
+   "2024": 8.177901273058897,
+   "2025": 8.543322204628376,
+   "2026": 9.143044129399703
+  },
+  "first_year_at_10c": {
+   "AK": "2019",
+   "AL": "",
+   "AR": "",
+   "AZ": "",
+   "CA": "2019",
+   "CO": "",
+   "CT": "2019",
+   "DC": "2023",
+   "DE": "2026",
+   "FL": "",
+   "GA": "",
+   "HI": "2019",
+   "IA": "",
+   "ID": "",
+   "IL": "2026",
+   "IN": "",
+   "KS": "",
+   "KY": "",
+   "LA": "",
+   "MA": "2019",
+   "MD": "2025",
+   "ME": "2022",
+   "MI": "",
+   "MN": "",
+   "MO": "",
+   "MS": "",
+   "MT": "",
+   "NC": "",
+   "ND": "",
+   "NE": "",
+   "NH": "2019",
+   "NJ": "2019",
+   "NM": "",
+   "NV": "2023",
+   "NY": "2026",
+   "OH": "2026",
+   "OK": "",
+   "OR": "",
+   "PA": "2026",
+   "RI": "2019",
+   "SC": "",
+   "SD": "",
+   "TN": "",
+   "TX": "",
+   "UT": "",
+   "VA": "2026",
+   "VT": "2019",
+   "WA": "",
+   "WI": "",
+   "WV": "",
+   "WY": ""
+  }
+ },
+ "frames": 300
+}

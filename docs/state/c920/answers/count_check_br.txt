@@ -5,9 +5,12 @@ q1341 AZPS_old_mwh: route 2 164459.0  route 1 164459.0  equal
 q1341 AZPS_rise_pct: route 2 13.551705896302412  route 1 13.551705896302412  equal
 q1341 CISO_2026_day: route 2 '2026-09-10'  route 1 '2026-09-10'  equal
 q1341 CISO_2026_mwh: route 2 970178.0  route 1 970178.0  equal
+q1341 CISO_best_old_day: route 2 '2022-09-07'  route 1 '2022-09-07'  equal
+q1341 CISO_new_day: route 2 '2026-09-10'  route 1 '2026-09-10'  equal
 q1341 CISO_old_day: route 2 '2022-09-07'  route 1 '2022-09-07'  equal
 q1341 CISO_old_mwh: route 2 962431.0  route 1 962431.0  equal
 q1341 CISO_rise_pct: route 2 0.8049408217316367  route 1 0.8049408217316367  equal
+q1341 CISO_vs_old_pct: route 2 0.8049408217316367  route 1 0.8049408217316367  equal
 q1341 CPLE_2026_day: route 2 '2026-01-31'  route 1 '2026-01-31'  equal
 q1341 CPLE_2026_mwh: route 2 299269.0  route 1 299269.0  equal
 q1341 CPLE_old_day: route 2 '2025-01-23'  route 1 '2025-01-23'  equal
@@ -20,9 +23,12 @@ q1341 EPE_old_mwh: route 2 40939.0  route 1 40939.0  equal
 q1341 EPE_rise_pct: route 2 6.898067857055623  route 1 6.898067857055623  equal
 q1341 ERCO_2026_day: route 2 '2026-08-24'  route 1 '2026-08-24'  equal
 q1341 ERCO_2026_mwh: route 2 1824575.0  route 1 1824575.0  equal
+q1341 ERCO_best_old_day: route 2 '2024-01-15'  route 1 '2024-01-15'  equal
+q1341 ERCO_new_day: route 2 '2026-08-24'  route 1 '2026-08-24'  equal
 q1341 ERCO_old_day: route 2 '2024-01-15'  route 1 '2024-01-15'  equal
 q1341 ERCO_old_mwh: route 2 1735178.0  route 1 1735178.0  equal
 q1341 ERCO_rise_pct: route 2 5.152036275240923  route 1 5.152036275240923  equal
+q1341 ERCO_vs_old_pct: route 2 5.152036275240923  route 1 5.152036275240923  equal
 q1341 FPC_2026_day: route 2 '2026-02-01'  route 1 '2026-02-01'  equal
 q1341 FPC_2026_mwh: route 2 261517.0  route 1 261517.0  equal
 q1341 FPC_old_day: route 2 '2025-01-22'  route 1 '2025-01-22'  equal
@@ -43,6 +49,9 @@ q1341 HST_2026_mwh: route 2 2517.0  route 1 2517.0  equal
 q1341 HST_old_day: route 2 '2024-05-19'  route 1 '2024-05-19'  equal
 q1341 HST_old_mwh: route 2 2412.0  route 1 2412.0  equal
 q1341 HST_rise_pct: route 2 4.353233830845782  route 1 4.353233830845782  equal
+q1341 ISNE_best_old_day: route 2 '2021-06-29'  route 1 '2021-06-29'  equal
+q1341 ISNE_new_day: route 2 '2026-07-02'  route 1 '2026-07-02'  equal
+q1341 ISNE_vs_old_pct: route 2 -2.4912553516849956  route 1 -2.4912553516849956  equal
 q1341 LDWP_2026_day: route 2 '2026-09-10'  route 1 '2026-09-10'  equal
 q1341 LDWP_2026_mwh: route 2 117157.0  route 1 117157.0  equal
 q1341 LDWP_old_day: route 2 '2020-09-06'  route 1 '2020-09-06'  equal
@@ -50,14 +59,20 @@ q1341 LDWP_old_mwh: route 2 116651.0  route 1 116651.0  equal
 q1341 LDWP_rise_pct: route 2 0.43377253516900804  route 1 0.43377253516900804  equal
 q1341 MISO_2026_day: route 2 '2026-06-30'  route 1 '2026-06-30'  equal
 q1341 MISO_2026_mwh: route 2 2488181.0  route 1 2488181.0  equal
+q1341 MISO_best_old_day: route 2 '2023-08-24'  route 1 '2023-08-24'  equal
+q1341 MISO_new_day: route 2 '2026-06-30'  route 1 '2026-06-30'  equal
 q1341 MISO_old_day: route 2 '2023-08-24'  route 1 '2023-08-24'  equal
 q1341 MISO_old_mwh: route 2 2434714.0  route 1 2434714.0  equal
 q1341 MISO_rise_pct: route 2 2.196027952359092  route 1 2.196027952359092  equal
+q1341 MISO_vs_old_pct: route 2 2.196027952359092  route 1 2.196027952359092  equal
 q1341 NEVP_2026_day: route 2 '2026-08-08'  route 1 '2026-08-08'  equal
 q1341 NEVP_2026_mwh: route 2 185886.0  route 1 185886.0  equal
 q1341 NEVP_old_day: route 2 '2024-07-11'  route 1 '2024-07-11'  equal
 q1341 NEVP_old_mwh: route 2 181398.0  route 1 181398.0  equal
 q1341 NEVP_rise_pct: route 2 2.474117685972277  route 1 2.474117685972277  equal
+q1341 NYIS_best_old_day: route 2 '2025-06-24'  route 1 '2025-06-24'  equal
+q1341 NYIS_new_day: route 2 '2026-07-02'  route 1 '2026-07-02'  equal
+q1341 NYIS_vs_old_pct: route 2 -1.548215795864183  route 1 -1.548215795864183  equal
 q1341 PACE_2026_day: route 2 '2026-07-21'  route 1 '2026-07-21'  equal
 q1341 PACE_2026_mwh: route 2 193736.0  route 1 193736.0  equal
 q1341 PACE_old_day: route 2 '2025-07-15'  route 1 '2025-07-15'  equal
@@ -65,9 +80,12 @@ q1341 PACE_old_mwh: route 2 185370.0  route 1 185370.0  equal
 q1341 PACE_rise_pct: route 2 4.513135890381403  route 1 4.513135890381403  equal
 q1341 PJM_2026_day: route 2 '2026-07-02'  route 1 '2026-07-02'  equal
 q1341 PJM_2026_mwh: route 2 3343083.0  route 1 3343083.0  equal
+q1341 PJM_best_old_day: route 2 '2025-06-24'  route 1 '2025-06-24'  equal
+q1341 PJM_new_day: route 2 '2026-07-02'  route 1 '2026-07-02'  equal
 q1341 PJM_old_day: route 2 '2025-06-24'  route 1 '2025-06-24'  equal
 q1341 PJM_old_mwh: route 2 3267277.0  route 1 3267277.0  equal
 q1341 PJM_rise_pct: route 2 2.3201583459253605  route 1 2.3201583459253605  equal
+q1341 PJM_vs_old_pct: route 2 2.3201583459253605  route 1 2.3201583459253605  equal
 q1341 PNM_2026_day: route 2 '2026-07-31'  route 1 '2026-07-31'  equal
 q1341 PNM_2026_mwh: route 2 56657.0  route 1 56657.0  equal
 q1341 PNM_old_day: route 2 '2023-07-12'  route 1 '2023-07-12'  equal
@@ -90,9 +108,12 @@ q1341 SRP_old_mwh: route 2 160730.0  route 1 160730.0  equal
 q1341 SRP_rise_pct: route 2 1.181484477073358  route 1 1.181484477073358  equal
 q1341 SWPP_2026_day: route 2 '2026-07-27'  route 1 '2026-07-27'  equal
 q1341 SWPP_2026_mwh: route 2 1176514.0  route 1 1176514.0  equal
+q1341 SWPP_best_old_day: route 2 '2025-07-11'  route 1 '2025-07-11'  equal
+q1341 SWPP_new_day: route 2 '2026-07-27'  route 1 '2026-07-27'  equal
 q1341 SWPP_old_day: route 2 '2025-07-11'  route 1 '2025-07-11'  equal
 q1341 SWPP_old_mwh: route 2 1167843.0  route 1 1167843.0  equal
 q1341 SWPP_rise_pct: route 2 0.7424799395124193  route 1 0.7424799395124193  equal
+q1341 SWPP_vs_old_pct: route 2 0.7424799395124193  route 1 0.7424799395124193  equal
 q1341 TAL_2026_day: route 2 '2026-02-01'  route 1 '2026-02-01'  equal
 q1341 TAL_2026_mwh: route 2 12614.0  route 1 12614.0  equal
 q1341 TAL_old_day: route 2 '2025-01-23'  route 1 '2025-01-23'  equal
@@ -682,4 +703,4 @@ q1360 held: route 2 48  route 1 48  equal
 q1360 list_both: route 2 'CT DE FL MA MD ME NH NJ NY PA RI VT'  route 1 'CT DE FL MA MD ME NH NJ NY PA RI VT'  equal
 q1360 list_vs_2024: route 2 'CT DE FL IA IL IN KY MA MD ME MI MN NC ND NH NJ NY OH PA RI SC VA VT WI WV'  route 1 'CT DE FL IA IL IN KY MA MD ME MI MN NC ND NH NJ NY OH PA RI SC VA VT WI WV'  equal
 q1360 list_vs_2025: route 2 'CT DE FL MA MD ME NH NJ NY PA RI VT'  route 1 'CT DE FL MA MD ME NH NJ NY PA RI VT'  equal
-684 figures recounted, 0 differ
+705 figures recounted, 0 differ

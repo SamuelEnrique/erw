@@ -1,5 +1,5 @@
 # Chain 920, q1357: Of the countries that made 10 TWh of electricity or more, in how many did wind and solar together make a quarter or more of it in 2024, against 2015?
-# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:17:33Z
+# Built by docs/state/c920/answers/build_br.py, 2026-12-17T05:18:31Z
 # Careful: EIA's International Energy Statistics: wind plus solar over all electricity generated, by country, among countries that generated 10 TWh or more that year (a floor, so that small islands do not fill the list). Rooftop solar is counted as far as each country's own statistics count it.
 # eia_world_electricity_annual: Retrieved: 20261023T075752Z (UTC) by warehouse/connectors/eia_intl_bulk.py; the file retrieved 2026-10-23T07:54:07Z, last modified 2026-10-19T19:55:35Z
 # eia_world_electricity_annual: Source: eia:international_bulk U.S. Energy Information Administration, International Energy Statistics (bulk download), https://www.eia.gov/international/data/world
