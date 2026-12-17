@@ -232,6 +232,9 @@ def negated(text, mm):
         return True  # session 26007: "~5GWs Energized by 2029" is not in service yet
     if STAGES[1][1].fullmatch(mm.group(0)) and re.search(r"\b(?:to be|expect(?:ed|s)? to)\s+$", pre, re.I):
         return True  # session 26008
+    if STAGES[1][1].fullmatch(mm.group(0)) and re.search(r"\bsubject to\b[^.;]{0,80}?\b(?:the )?(?:execution|negotiation|signing) of\s+(?:\w+\s+){0,2}$",
+                                                         text[max(0, mm.start() - 120):mm.start()], re.I):
+        return True  # session 26015: "subject to ... the execution of definitive agreements" (Avista)
     return bool(NEG.search(pre)) or (bool(FUTURE.search(pre)) and bool(STAGES[0][1].fullmatch(mm.group(0))))
 
 
@@ -247,6 +250,15 @@ def fig_bullets(s):
         if re.match(r"\s*[\d~+$]", s[b.end():]) and FIG.search(s[b.end():end]):
             out.append(b.start())
     return out
+
+
+BULLET_SYM = re.compile("[\u25a0\u27a2\u2022\u25aa\u25e6\u25cf\u2023]")  # session 26015
+
+
+def in_fig_bullet(s, end, fb):
+    """Whether the text ending at end sits in a bullet item that begins with a MW or GW figure (session 26015)."""
+    bs = [b for b in fb if b < end]
+    return bool(bs) and not BULLET_SYM.search(s, max(bs) + 1, end)
 
 
 def stage_of(before, after, s, ctx, pos=None, others=(), prev_fig=False, next_fig=False, inherit=None, exclude=()):
@@ -270,7 +282,7 @@ def stage_of(before, after, s, ctx, pos=None, others=(), prev_fig=False, next_fi
         h = a if (a and (not b or a[0] <= b[0])) else b
         return h[1], h[2], "the sentence"
     tail = before[cut_b[-1]:] if cut_b else before
-    if inherit and inherit[0] != "not stated" and \
+    if inherit and inherit[0] != "not stated" and not (pos is not None and BULLET_SYM.search(before) and in_fig_bullet(s, pos - len(before), fb)) and \
             not re.search(r"\b(?:load|demand)\b[^.;]{0,40}\b(?:is|are|will|expected)\b", tail, re.I) and \
             not (inherit[0] == "in service" and re.match(r"\s*(?:[\w-]+\s+){0,3}?(?:expected|scheduled|planned|anticipated|will)\b", after, re.I)):  # 26008, 26010  # "175 MW ... with growth of up to 1,100 MW": the figure before it's stage
         return inherit[0], inherit[1], ("the sentence before" if inherit[2] == "the sentence before" else "the figure before it")
@@ -304,7 +316,7 @@ def measure_words(before, after):
     return " ".join(re.findall(r"[A-Za-z&'-]+", after)[:8]), "after, not of"
 
 
-THRESH_GT = re.compile(r"(?:stud(?:y|ies)|loads?|customers?|requests?|projects?|sites?|facilit\w+)\s*(?:>|>=|\u2265)\s*$", re.I)
+THRESH_GT = re.compile(r"(?:stud(?:y|ies)|loads?|customers?|requests?|projects?|sites?|facilit\w+|cent(?:er|re)s?)\s*(?:>|>=|\u2265)\s*$", re.I)  # 26015: "data centers > 100 MW"
 THRESH_BAND = re.compile(r"\bbetween\s+[\d.,]+\s*(?:MWs?|GWs?|megawatts?|gigawatts?)?\s*(?:and|to|-)\s*$", re.I)
 # "from 1 GW+", "from our previously disclosed pipeline of more than 1 GW"; not "from data centers and approximately 19 GW"
 EARLIER_FROM = re.compile(r"\bfrom\s+(?:(?:our|the|its|a)\s+(?:previously\s+\w+\s+)?(?:[\w&-]+\s+){0,2}of\s+)?"

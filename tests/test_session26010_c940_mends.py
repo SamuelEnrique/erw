@@ -69,6 +69,15 @@ class TestPartBMends(unittest.TestCase):  # sessions 26011 and 26012
     def test_stage_words_not_claimed_across_a_figure_bullet(self):  # FirstEnergy's EEI slides of 8 November 2024
         r, _ = read(find("firstenergy", "42 large load studies >500MW in 2024 estimated at +30,000MW", filed="2024-11-08"))
         self.assertEqual((r["30,000"]["status"], r["30,000"]["x_stage_words"]), ("in study", "studies"))
+        self.assertEqual(r["4,000"]["status"], "not stated")  # the next bullet's projection does not inherit it (26015)
+
+    def test_agreements_a_sentence_makes_a_condition(self):  # Avista's 8-K of 2 June 2026 (26015)
+        r, _ = read(find("avista", "subject to further evaluation, regulatory review and the execution of definitive agreements", filed="2026-06-02"))
+        self.assertEqual((r["125"]["status"], r["500"]["status"]), ("asked", "asked"))
+
+    def test_data_centers_over_a_size_is_a_threshold(self):  # Duke's slides of 17 November 2026 (26015)
+        _, s = read(find("duke", "contract terms for data centers >100 MW", filed="2026-11-17"))
+        self.assertEqual(s["100 MW"], "a threshold, not load")
 
     def test_fortis_figure_is_central_hudsons_only_when_named(self):
         rec = dict(slug="cenhud", form="6-K", accession="x", filed="2026-11-03", period="2026-09-30",
