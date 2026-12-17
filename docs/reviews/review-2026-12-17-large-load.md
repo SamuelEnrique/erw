@@ -36,6 +36,11 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:09 UTC
+
+- **C940-247, every row whose state comes from the text before it (mend 92), read again on table123 (`runs/c940/state_from_context.py`, `runs/c940/probe_ns/state_from_context123.out`): 48 rows, 24 distinct; all right; no change.**
+  - Avista's Washington MOU (WA), Black Hills's 600 MW after "our large-load demand pipeline of more than 3 GW in Wyoming" (WY), MDU's Applied Digital figures after "near Ellendale, North Dakota", "near Center, North Dakota" or the NDPSC (ND), NorthWestern's letters of intent and development agreements after "data centers being developed in Montana" (MT), and Wisconsin Electric's 10-Q and 10-K figures after "southern" or "southeastern Wisconsin" (WI). Each text before names one state, the figure's.
+
 ## 18:08 UTC
 
 - **C940-246, every generic row whose company is named only in the text before the figure, after mend 123 (`runs/c940/named_from_context.py`, `runs/c940/probe_ns/named_from_context123.out`): 43 figures; all right; no change.**
