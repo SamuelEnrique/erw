@@ -68,7 +68,8 @@ def main():
             add(f"{u['parent']}: {k}", f"{float(top['mw']):g} MW, filed {last}, {top['parties']}", f"the latest filing's largest single figure of this stage; {top['source_url']}")
     # the eye reads
     for d in sorted(x for x in os.listdir(HERE) if re.fullmatch(r"eye\d*", x)):
-        for fn, what in (("kept_60.csv", "kept rows right"), ("dropped_60.csv", "dropped sentences right")):
+        for fn, what in (("kept_60.csv", "kept rows right"), ("dropped_60.csv", "dropped sentences right"),
+                         ("kept_c900.csv", "chain 900's readers' rows right")):  # session 26023: reads 17 to 19
             rr = rows(os.path.join(HERE, d, fn))
             if rr and all(r.get("verdict") for r in rr):
                 judged = [r for r in rr if r["verdict"] != "not judged"]

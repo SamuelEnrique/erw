@@ -35,6 +35,13 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 12:55 UTC
 
+- **C940-84, the opening read again against table60; reads 17 to 19 counted** (no change to the table):
+  - The five opening lines agree with `runs/c940/review_counts.out` on table60: 997 rows; asked 365, in study 45, under agreement 358, in service 24, not stated 187; 57 companies; Duke, Exelon and Southern's figures by stage.
+  - `runs/c940/review_counts.py` now counts the verdicts of reads 17 to 19 (`runs/c940/eye17/`, `eye18/`, `eye19/kept_c900.csv`): 60 of 60, 174 of 176, 35 of 38.
+  - Read 18's two not right are FirstEnergy's "beyond 2029F" rows, on the table of their time (mend 59). Read 18's 176 rows are those of the cell check, 159 by machine and 17 by eye.
+
+## 12:55 UTC
+
 - **C940-83, eye read 19: the last 38 of chain 900's readers' rows (Exelon's 25, NorthWestern's 13); mend 60; the table written again** (table60; `runs/c940/eye_c900_prose.py`, `runs/c940/eye19.out`):
   - 35 of 38 right, 2 not right (mended), 1 not sure. Every one of chain 900's readers' 221 rows has now been read, by eye or against its cell.
   - Not right: Exelon's 4 GW (1 May 2025) and 5 GW (31 July 2025) of "other phase 1 additions" were not stated. The same decks define phase 1 ("projects where initial design is complete and deposits are collected"), and these figures are a part of the 16 GW "undergoing analysis and design" (in study).
