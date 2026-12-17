@@ -1704,3 +1704,10 @@ UTC: table76, 995 rows, 755 found again, PASS; sha256 in `runs/c940/table76.sha2
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-53 | `wip/c940-large-load` at 09e3234ba or later | The same docs as C940-52 (which this row replaces), now on table76: reviews C940-114 to C940-120 (eye reads 34 to 39, mend 75 not kept, the 45 rows read again, mend 76), the opening's counts (995 rows; asked 363, not stated 180), the method note's sentence on Oncor's Active Requests table, and a Known limits line on the next bullet's kind | chain 925's and 940's 219 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 77, under `lock.py run` at 14:11 UTC: table77,
+997 rows, 757 found again, PASS; sha256 in `runs/c940/table77.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-54 | `wip/c940-large-load` at f1d3f3082 or later | The same docs as C940-53 (which this row replaces), now on table77, with review C940-121 (eye read 40, mend 77), the opening's counts (997 rows; in study 46, in service 27) and the method note's sentence on lists after "Includes:" | chain 925's and 940's 221 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | requested |
