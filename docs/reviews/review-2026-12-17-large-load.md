@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:08 UTC
+
+- **C940-246, every generic row whose company is named only in the text before the figure, after mend 123 (`runs/c940/named_from_context.py`, `runs/c940/probe_ns/named_from_context123.out`): 43 figures; all right; no change.**
+  - Each company is the one the sentence before names: Minnesota Power's ST Paper (ALLETE), IPL's agreements (Alliant), Ameren Missouri's construction agreements and IRP, Avista's Washington MOU, Wyoming Electric's crypto customer (Black Hills), Cleco Power's agreement, Consumers' data center, Otter Tail Power's new loads, PGE's requests, PSE&G's inquiries, Oncor's queue and Batch Zero figures in Sempra's filings, AEP's 800 MW at Piketon (Ohio Power).
+  - Exelon's deck of 6 May 2026 gives three such copies (its footnote's ~18 GW and 1 GW, named to BGE or ComEd from an unrelated line). None is in the table: those figures are chain 900's reader's, whose rows name Exelon Corp.
+
 ## 18:07 UTC
 
 - **C940-245, eye read 74 (table122, seed 94074, `runs/c940/eye74/`): mend 123 (table123, not written yet).**
