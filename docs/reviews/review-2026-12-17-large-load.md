@@ -55,7 +55,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
       - MDU's Applied Digital rows, ND (19);
       - NorthWestern's letters of intent and development agreements "for data centers being developed in Montana", MT (10);
       - WEC's Vantage and Port Washington rows after "southern Wisconsin", WI (12);
-      - PPL's "2.3 GW of this load" after "In Kentucky", KY. This mends the Known limit of C940 (KU named for LG&E's and KU's load) only in its state; the company stays KU.
+      - PPL's "2.3 GW of this load" after "In Kentucky", KY. The Known limit on this row (the list "Known limits": KU named for LG&E's and KU's load) is mended in its state only; the company stays KU.
       - Black Hills's 600 MW, WY.
     - One row fewer (1,002): Black Hills's 1.8 GW "in Cheyenne" (5 August 2026) now has WY, the same as its other row in the document.
   - **Mend 93:** a figure its own words call a total no longer takes a state named only in a comma part that holds another figure. 1 row: Alliant's 3.4 GW.
