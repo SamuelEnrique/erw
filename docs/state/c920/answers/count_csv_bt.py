@@ -6,7 +6,7 @@ code was written. Rounding is left to the sentences.
 By rule:
 - q1381: NCEI's storm events: event types winter storm, ice storm and blizzard, by the month of NCEI's local begin time; the 50
   states and DC (marine zones, lakes and territories left out); the count of states with one or more, January 2026 and January
-  2025, and each January 2016 to 2026; the events counted beside.
+  2025, and each January 2015 to 2026; the events counted beside.
 - q1382: NOAA's state climate months: January's average temperature less the 1901 to 2000 mean of January; the 48 contiguous
   states; the count below it, January 2026 and January 2025, and each January 2000 to 2026; the contiguous US beside.
 - q1383: ERCOT's real-time settlement point price at the hub average (HB_HUBAVG), every interval held averaged over the day in
@@ -166,7 +166,7 @@ def q1381():
         if r["event_type"] in ("winter_storm", "ice_storm", "blizzard") and r["x_begin_local"][5:7] == "01" and r["x_geo"][3:] in STATES51:
             y = r["x_begin_local"][:4]
             ev[y].add(r["x_geo"][3:]); n[y] += 1
-    for y in [str(x) for x in range(2016, 2027)]:
+    for y in [str(x) for x in range(2015, 2027)]:
         put("q1381", f"count_{y}", len(ev[y])); put("q1381", f"events_{y}", n[y])
     put("q1381", "list_2026", " ".join(sorted(ev["2026"]))); put("q1381", "list_2025", " ".join(sorted(ev["2025"])))
     put("q1381", "only_2026", " ".join(sorted(ev["2026"] - ev["2025"])))

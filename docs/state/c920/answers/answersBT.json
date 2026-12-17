@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T05:55:27Z",
+ "built": "2026-12-17T05:58:32Z",
  "tables": {
   "noaa_ncei_storm_events": [
    "# Retrieved: 20261023T193310Z (UTC) by warehouse/connectors/noaa_storm_events.py; the files: 2015 c20260323, 2016 c20260323, 2017 c20260519, 2018 c20260323, 2019 c20260323, 2020 c20260323, 2021 c20260323, 2022 c20260625, 2023 c20260323, 2024 c20260728, 2025 c20260819, 2026 c20260918",
@@ -112,8 +112,10 @@
    "id": "q1381",
    "question": "In how many states did NOAA record a winter storm, an ice storm or a blizzard in January 2026, against January 2025?",
    "status": "answered",
-   "sentence": "NOAA recorded a winter storm, an ice storm or a blizzard in 40 states (DC counted) in January 2026, against 38 in January 2025; 1,621 such events against 1,356, the most of any January since 2016 held. The most states in a January held: 47 (2022).",
+   "sentence": "NOAA recorded a winter storm, an ice storm or a blizzard in 40 states (DC counted) in January 2026, against 38 in January 2025; 1,621 such events against 1,356, the most of any January from 2015. The most states in a January held: 47 (2022).",
    "figures": {
+    "count_2015": 33,
+    "events_2015": 507,
     "count_2016": 33,
     "events_2016": 639,
     "count_2017": 38,

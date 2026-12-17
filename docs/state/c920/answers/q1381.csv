@@ -1,10 +1,43 @@
 # Chain 920, q1381: In how many states did NOAA record a winter storm, an ice storm or a blizzard in January 2026, against January 2025?
-# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:55:27Z
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:58:31Z
 # Careful: NOAA NCEI's Storm Events database: events of the types winter storm, ice storm and blizzard, by the month of the local begin time NCEI gives; the 50 states and DC (marine zones, lakes and territories left out). A state counts once however many events it had. 2026's months are NCEI's newest and may still be added to.
 # noaa_ncei_storm_events: Retrieved: 20261023T193310Z (UTC) by warehouse/connectors/noaa_storm_events.py; the files: 2015 c20260323, 2016 c20260323, 2017 c20260519, 2018 c20260323, 2019 c20260323, 2020 c20260323, 2021 c20260323, 2022 c20260625, 2023 c20260323, 2024 c20260728, 2025 c20260819, 2026 c20260918
 # noaa_ncei_storm_events: Source: noaa:storm_events NOAA National Centers for Environmental Information, Storm Events Database (the National Weather Service's Storm Data), https://www.ncei.noaa.gov/stormevents/
 # noaa_ncei_storm_events: File holds 411139 rows, one snapshot; the previous file held 411139 rows. Per row, source, source_url and retrieved_at say where it came from.
 table,entity,variable,ts_utc,value,role,label
+noaa_ncei_storm_events,noaa_storm:state:AK,winter_events_january,2015-01-01T00:00:00Z,11.0,"Alaska: winter storms, ice storms and blizzards begun in January 2015",AK 2015
+noaa_ncei_storm_events,noaa_storm:state:AZ,winter_events_january,2015-01-01T00:00:00Z,3.0,"Arizona: winter storms, ice storms and blizzards begun in January 2015",AZ 2015
+noaa_ncei_storm_events,noaa_storm:state:CO,winter_events_january,2015-01-01T00:00:00Z,9.0,"Colorado: winter storms, ice storms and blizzards begun in January 2015",CO 2015
+noaa_ncei_storm_events,noaa_storm:state:CT,winter_events_january,2015-01-01T00:00:00Z,12.0,"Connecticut: winter storms, ice storms and blizzards begun in January 2015",CT 2015
+noaa_ncei_storm_events,noaa_storm:state:HI,winter_events_january,2015-01-01T00:00:00Z,1.0,"Hawaii: winter storms, ice storms and blizzards begun in January 2015",HI 2015
+noaa_ncei_storm_events,noaa_storm:state:IA,winter_events_january,2015-01-01T00:00:00Z,83.0,"Iowa: winter storms, ice storms and blizzards begun in January 2015",IA 2015
+noaa_ncei_storm_events,noaa_storm:state:ID,winter_events_january,2015-01-01T00:00:00Z,2.0,"Idaho: winter storms, ice storms and blizzards begun in January 2015",ID 2015
+noaa_ncei_storm_events,noaa_storm:state:IL,winter_events_january,2015-01-01T00:00:00Z,5.0,"Illinois: winter storms, ice storms and blizzards begun in January 2015",IL 2015
+noaa_ncei_storm_events,noaa_storm:state:IN,winter_events_january,2015-01-01T00:00:00Z,3.0,"Indiana: winter storms, ice storms and blizzards begun in January 2015",IN 2015
+noaa_ncei_storm_events,noaa_storm:state:KY,winter_events_january,2015-01-01T00:00:00Z,2.0,"Kentucky: winter storms, ice storms and blizzards begun in January 2015",KY 2015
+noaa_ncei_storm_events,noaa_storm:state:MA,winter_events_january,2015-01-01T00:00:00Z,8.0,"Massachusetts: winter storms, ice storms and blizzards begun in January 2015",MA 2015
+noaa_ncei_storm_events,noaa_storm:state:MD,winter_events_january,2015-01-01T00:00:00Z,1.0,"Maryland: winter storms, ice storms and blizzards begun in January 2015",MD 2015
+noaa_ncei_storm_events,noaa_storm:state:ME,winter_events_january,2015-01-01T00:00:00Z,47.0,"Maine: winter storms, ice storms and blizzards begun in January 2015",ME 2015
+noaa_ncei_storm_events,noaa_storm:state:MI,winter_events_january,2015-01-01T00:00:00Z,10.0,"Michigan: winter storms, ice storms and blizzards begun in January 2015",MI 2015
+noaa_ncei_storm_events,noaa_storm:state:MN,winter_events_january,2015-01-01T00:00:00Z,55.0,"Minnesota: winter storms, ice storms and blizzards begun in January 2015",MN 2015
+noaa_ncei_storm_events,noaa_storm:state:MT,winter_events_january,2015-01-01T00:00:00Z,19.0,"Montana: winter storms, ice storms and blizzards begun in January 2015",MT 2015
+noaa_ncei_storm_events,noaa_storm:state:ND,winter_events_january,2015-01-01T00:00:00Z,10.0,"North Dakota: winter storms, ice storms and blizzards begun in January 2015",ND 2015
+noaa_ncei_storm_events,noaa_storm:state:NE,winter_events_january,2015-01-01T00:00:00Z,37.0,"Nebraska: winter storms, ice storms and blizzards begun in January 2015",NE 2015
+noaa_ncei_storm_events,noaa_storm:state:NH,winter_events_january,2015-01-01T00:00:00Z,8.0,"New Hampshire: winter storms, ice storms and blizzards begun in January 2015",NH 2015
+noaa_ncei_storm_events,noaa_storm:state:NJ,winter_events_january,2015-01-01T00:00:00Z,5.0,"New Jersey: winter storms, ice storms and blizzards begun in January 2015",NJ 2015
+noaa_ncei_storm_events,noaa_storm:state:NY,winter_events_january,2015-01-01T00:00:00Z,21.0,"New York: winter storms, ice storms and blizzards begun in January 2015",NY 2015
+noaa_ncei_storm_events,noaa_storm:state:OH,winter_events_january,2015-01-01T00:00:00Z,8.0,"Ohio: winter storms, ice storms and blizzards begun in January 2015",OH 2015
+noaa_ncei_storm_events,noaa_storm:state:OK,winter_events_january,2015-01-01T00:00:00Z,2.0,"Oklahoma: winter storms, ice storms and blizzards begun in January 2015",OK 2015
+noaa_ncei_storm_events,noaa_storm:state:PA,winter_events_january,2015-01-01T00:00:00Z,2.0,"Pennsylvania: winter storms, ice storms and blizzards begun in January 2015",PA 2015
+noaa_ncei_storm_events,noaa_storm:state:RI,winter_events_january,2015-01-01T00:00:00Z,6.0,"Rhode Island: winter storms, ice storms and blizzards begun in January 2015",RI 2015
+noaa_ncei_storm_events,noaa_storm:state:SD,winter_events_january,2015-01-01T00:00:00Z,33.0,"South Dakota: winter storms, ice storms and blizzards begun in January 2015",SD 2015
+noaa_ncei_storm_events,noaa_storm:state:TX,winter_events_january,2015-01-01T00:00:00Z,70.0,"Texas: winter storms, ice storms and blizzards begun in January 2015",TX 2015
+noaa_ncei_storm_events,noaa_storm:state:UT,winter_events_january,2015-01-01T00:00:00Z,4.0,"Utah: winter storms, ice storms and blizzards begun in January 2015",UT 2015
+noaa_ncei_storm_events,noaa_storm:state:VT,winter_events_january,2015-01-01T00:00:00Z,9.0,"Vermont: winter storms, ice storms and blizzards begun in January 2015",VT 2015
+noaa_ncei_storm_events,noaa_storm:state:WA,winter_events_january,2015-01-01T00:00:00Z,2.0,"Washington: winter storms, ice storms and blizzards begun in January 2015",WA 2015
+noaa_ncei_storm_events,noaa_storm:state:WI,winter_events_january,2015-01-01T00:00:00Z,2.0,"Wisconsin: winter storms, ice storms and blizzards begun in January 2015",WI 2015
+noaa_ncei_storm_events,noaa_storm:state:WV,winter_events_january,2015-01-01T00:00:00Z,1.0,"West Virginia: winter storms, ice storms and blizzards begun in January 2015",WV 2015
+noaa_ncei_storm_events,noaa_storm:state:WY,winter_events_january,2015-01-01T00:00:00Z,16.0,"Wyoming: winter storms, ice storms and blizzards begun in January 2015",WY 2015
 noaa_ncei_storm_events,noaa_storm:state:AK,winter_events_january,2016-01-01T00:00:00Z,8.0,"Alaska: winter storms, ice storms and blizzards begun in January 2016",AK 2016
 noaa_ncei_storm_events,noaa_storm:state:AR,winter_events_january,2016-01-01T00:00:00Z,20.0,"Arkansas: winter storms, ice storms and blizzards begun in January 2016",AR 2016
 noaa_ncei_storm_events,noaa_storm:state:AZ,winter_events_january,2016-01-01T00:00:00Z,7.0,"Arizona: winter storms, ice storms and blizzards begun in January 2016",AZ 2016

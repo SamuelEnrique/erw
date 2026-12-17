@@ -1,5 +1,5 @@
 # Chain 920, q1388: In how many of the months from January to August 2026 did America use more energy, from every source, than in the same month of 2025, and in how many did it use more renewable energy?
-# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:55:27Z
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:58:32Z
 # Careful: EIA's Monthly Energy Review: total primary energy consumption (TETCBUS) and total renewable energy consumption (RETCBUS), trillion Btu, each month of 2026 held against the same month of 2025. Primary energy counts fuels as burned, so electricity from wind and sun is counted as the review counts it.
 # eia_primary_energy_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261125T160125Z-github (2026-11-25T16:01:25Z); that run's own header of the table follows
 # eia_primary_energy_monthly: Retrieved: 20261125T145028Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2

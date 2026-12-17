@@ -1,5 +1,5 @@
 # Chain 920, q1398: In how many states did at least one coal generator retire in 2025, against 2015?
-# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:55:27Z
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:58:32Z
 # Careful: EIA-860M's retired generators (August 2026's list, every retirement EIA keeps): generators burning coal (bituminous, subbituminous, lignite, refined, waste, anthracite and synthetic coal) by state and the year of the retirement date.
 # eia860m_retired_generators_all: Retrieved: 20261006T095425Z (UTC) by warehouse/connectors/eia860m_retired_all.py
 # eia860m_retired_generators_all: Source: eia:860m:retired EIA-860M Monthly Update to the Annual Electric Generator Report, sheets Retired, Retired_PR (Inventory of Retired Generators as of August 2026; Inventory of Retired Generators as of August 2026 - Puerto Rico), https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx

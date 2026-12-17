@@ -1,5 +1,5 @@
 # Chain 920, q1396: In how many states did more generating capacity begin operating from January to November 2026 than in all of 2025, in EIA's list of December 2026?
-# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:55:27Z
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:58:32Z
 # Careful: EIA-860M's operating generators as the ERW holds them, October 2026's list (the newest; the question's "December" list is not held): nameplate MW by state of the generators whose operating year is 2026 (January to October) against 2025 (the whole year). Two months of 2026 are still to come, and December is the month most new plants aim for.
 # eia860m_operating_generators: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # eia860m_operating_generators: Retrieved: 20261216T083428Z (UTC) by warehouse/connectors/eia860.py

@@ -212,19 +212,19 @@ def main():
     d = d[d.s.isin(ST51)]
     g = d.groupby(["y", "s"]).size()
     rows = [row(T, f"noaa_storm:state:{s}", "winter_events_january", f"{y}-01-01T00:00:00Z", int(n), f"{NAMES[s]}: winter storms, ice storms and blizzards begun in January {y}", f"{s} {y}")
-            for (y, s), n in g.items() if "2016" <= y <= "2026"]
+            for (y, s), n in g.items() if "2015" <= y <= "2026"]
     f = answer("q1381", QT["q1381"], "", [], rows, [T],
                "NOAA NCEI's Storm Events database: events of the types winter storm, ice storm and blizzard, by the month of the local begin time NCEI gives; "
                "the 50 states and DC (marine zones, lakes and territories left out). A state counts once however many events it had. 2026's months are "
                "NCEI's newest and may still be added to.")
-    for y in [str(x) for x in range(2016, 2027)]:
+    for y in [str(x) for x in range(2015, 2027)]:
         set_("q1381", f, f"count_{y}", int(d[d.y == y].s.nunique())); set_("q1381", f, f"events_{y}", int((d.y == y).sum()))
     s26, s25 = set(d[d.y == "2026"].s), set(d[d.y == "2025"].s)
     set_("q1381", f, "list_2026", " ".join(sorted(s26))); set_("q1381", f, "list_2025", " ".join(sorted(s25))); set_("q1381", f, "only_2026", " ".join(sorted(s26 - s25)))
     A["q1381"]["sentence"] = (f"NOAA recorded a winter storm, an ice storm or a blizzard in {f['count_2026']} states (DC counted) in January 2026, against "
                               f"{f['count_2025']} in January 2025; {f['events_2026']:,} such events against {f['events_2025']:,}, the most of any January "
-                              f"since 2016 held. The most states in a January held: {max(f[f'count_{y}'] for y in range(2016, 2027))} (2022).")
-    assert max(range(2016, 2027), key=lambda y: (f[f"events_{y}"], y)) == 2026 and max(range(2016, 2027), key=lambda y: (f[f"count_{y}"], -y)) == 2022
+                              f"from 2015. The most states in a January held: {max(f[f'count_{y}'] for y in range(2015, 2027))} (2022).")
+    assert max(range(2015, 2027), key=lambda y: (f[f"events_{y}"], y)) == 2026 and max(range(2015, 2027), key=lambda y: (f[f"count_{y}"], -y)) == 2022
 
     T = "noaa_climdiv_state_monthly"
     d = read(T, usecols=["variable", "ts_utc", "value", "geo", "x_mean_1901_2000"])

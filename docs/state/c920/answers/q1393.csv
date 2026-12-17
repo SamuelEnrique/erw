@@ -1,5 +1,5 @@
 # Chain 920, q1393: In how many states did solar make more electricity than coal from January to September 2026, against the same months of 2019?
-# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:55:27Z
+# Built by docs/state/c920/answers/build_bt.py, 2026-12-17T05:58:32Z
 # Careful: EIA's net generation by state and fuel (Electric Power Monthly): utility-scale solar (SUN; small-scale rooftop solar, DPV, left out) against coal (COW), summed over January to September; a state with no coal row made none; the 50 states and DC. 2026's months are EIA's first figures.
 # eia_state_generation_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
 # eia_state_generation_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
