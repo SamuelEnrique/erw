@@ -48,6 +48,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
     - ConEd's release of 5 November 2026: "Kennedy (JFK) International Airport construction and modernization, growing from 73 to 166 MW".
     - Oncor's slide of 5 November 2026: "Eligible Load Conditional Load 19 GW 14 GW Base Load"; "19 GW Base Load" does not stand together in it.
   - No figure, count or verdict changes: each is a figure's words, not the figure.
+  - The method note, checked whole (`runs/c940/probe_ns/quote_check_method_c365.out`): 83 quotations, 8 not found as written. 5 are those C940-308's run of the note found (`quote_check_method.out`). The 3 new ones quote no document: two of the note's own headings ("How a figure becomes a row", "Utility, state, grid") and a field value, chain 900's measure "cumulative data center demand, contracted" (72 rows).
 
 ## 22:29 UTC
 
