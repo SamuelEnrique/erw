@@ -33,6 +33,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 12:49 UTC
+
+- **C940-81, eye read 17: 60 of chain 900's readers' 221 rows** (FirstEnergy's, Exelon's and PG&E's decks, NorthWestern's request sentences; seed 94017; `runs/c940/eye_c900.py`, `runs/c940/eye17/kept_c900.csv`; no change):
+  - 60 of 60 right against the deck's own text. 44 FirstEnergy, 6 PG&E, 6 Exelon, 4 NorthWestern.
+  - FirstEnergy's state tables: each row's state, stage (Contracted or Pipeline) and column year match. The Q3 2026 deck's last column is 2036F, not 2035F, and is kept as 2036 (12 rows).
+  - Exelon, 30 October 2026: Mid-Atlantic's ~9 GW is in the row "Within current or future cluster studies", which with ComEd's ~14 GW makes the "Future Pipeline ~23 GW". Asked.
+  - NorthWestern's 1,250 MW and 1,500 MW are named to development agreements, with electric service agreements still to be signed. They are under agreement as the method reads it.
+  - The generic draws (1 to 16) never took these rows; this is their first read by eye in chain 940.
+
 ## 12:47 UTC
 
 - **C940-80, eye read 16: the last 9 rows never drawn** (seed 94016; `runs/c940/eye16/kept_60.csv`; no change):

@@ -18,6 +18,8 @@ build is `runs/c940/table58/` (written) (not in git; `runs/c940/table58.build.ou
 
 ## State, newest first
 
+- 12:49 UTC (session 26023): eye read 17, 60 of chain 900's readers' 221 rows (60 right). Review C940-81. Next: eye
+  read 18, the other 161 of those rows in three draws.
 - 12:47 UTC (session 26023): eye read 16, the last 9 undrawn rows (9 of 9 right): every generic row has now been read by
   eye once. Review C940-80. Next: chain 900's readers' rows (Exelon, FirstEnergy, PG&E decks; 221 rows) read by eye on
   table58, a draw of 60 from them (seed 94017).
