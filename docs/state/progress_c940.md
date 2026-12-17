@@ -18,6 +18,7 @@ build is `runs/c940/table132/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 20:57 UTC: C940-317: eye read 111 blind (53/60 as settled; 6 the reader's); AES Indiana's 390 MW (3 rows) settled as the list's entry; settled 751: 583 / 121 / 47. If this window stops here: table135 is written; landing row C940-70 requested; Part A goes on with probes and fresh eye reads (next seed 94112) on table135.
 - 20:54 UTC: C940-316: like rows' settled verdicts side by side; 6 corrected (DTE's two 4 GW to right; 3 Oncor base load and WEC's 3,200 MW to Known limits); settled 751: 586 / 118 / 47. If this window stops here: table135 is written; landing row C940-70 requested; Part A goes on with probes and fresh eye reads (next seed 94111) on table135.
 - 20:51 UTC: C940-315: eye read 110, blind first pass; 4 settled verdicts corrected to the Known limits list (3 CenterPoint Houston rows, AES's 1.2 GW sub-bullet); settled 751: 588 / 116 / 47. If this window stops here: table135 is written; landing row C940-70 requested; Part A goes on with probes and fresh eye reads (next seed 94111) on table135.
 - 20:47 UTC: C940-314: 114 Forms 8-K of which no document was read, listed (docs/state/c940/cover_only_8k.csv); mends 134 (an unanswered index is a failed document) and 135 (the coverage notes built again); table135 written (rows as table133's). If this window stops here: table135 is written; landing row C940-70 requested; Part A goes on with probes and fresh eye reads (next seed 94110) on table135.

@@ -61,6 +61,9 @@ GROUPS = [
      "7a400d07db283ebf 0135840eb8d18ca2 9b8e89a6173dc62f"),
     ("known limits", "listed (C940-316): a data-center company named without 'data center' (WEC's footnote 'Microsoft/SE WI 3,200 MW' of 6 November 2026, "
      "the same footnote whose copy of 4 December 2026 was settled so)", "86c49e22f6ed0613"),
+    ("known limits", "listed (C940-317): AES Indiana's generation 'sufficient to provide 390 MW of new load', kept as load not stated, what the "
+     "generation would serve (the list's own entry, three filings; read as a Known limit in C940-96's reading of the list); reads before C940-317 called it right",
+     "306ed9b80afd70eb d16c72079121aac1 9e3f9d1afeb1d0fb"),
     ("known limits", "listed: a sub-bullet whose lead-in the extract did not keep has no stage (AES's 10-Q of 1 August 2024, its 1.2 GW, not stated); "
      "eye reads 56 and 61 called it right (C940-315)", "750d846f538f4b1b"),
 ]
