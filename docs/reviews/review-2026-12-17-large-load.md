@@ -10,18 +10,18 @@
    - **Southern:** under agreement 20,000 (10-Q, 5 November 2026); no other stage.
 4. **Could not be read:**
    - El Paso Electric: no SEC filings from 2024.
-   - Sixteen commissions:
+   - Seventeen commissions:
      - Virginia: paused since 10 October.
      - Ohio, West Virginia, Wisconsin, Maryland, North Carolina: robots files name ClaudeBot.
      - Illinois, Iowa, South Carolina's documents: closed to all agents.
      - Minnesota: documents disallowed.
      - Kentucky: refuses Python clients.
      - Florida: no robots file, script pages.
+     - South Dakota: its terms page is a script shell.
      - Michigan: refuses this client.
      - Wyoming: documents behind a session page.
      - Montana: its certificate fails.
      - Kansas: its docket system did not answer.
-   - South Dakota: its terms page is a script shell and cannot be read. North Dakota: read, no figure (C940-86).
    - New Jersey's document search refused its one form post.
    - Figures inside charts and images.
 5. **Waits for you** (each default holds after 24 hours):
@@ -41,7 +41,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
     - Read: Montana-Dakota's 2027 electric rate case, PU-26-241, its direct testimony (351 pages).
     - It names only Rate 45's threshold (10 MW of high-density computing, load factor 85%). It says large loads such as data centers are left out of the long-term load forecast.
     - No figure. MDU's 350 MW and 430 MW under agreement stay the SEC table's.
-  - Every state on Part E's list is now read or listed as not read, and why. The opening's point 4 says so.
+  - Every state on Part E's list is now read or listed as not read, and why. The opening's point 4 now counts seventeen commissions not read.
 
 ## 12:57 UTC
 
