@@ -234,7 +234,7 @@ def load_kind(before, after, s, ctx):
     sentence. Other load is looked for before data centers, so 'non-data center customers' is not read as data centers."""
     lab = re.search(r"(" + NONDC.pattern + r"|utility\s*(?:\+|&|and)\s*government)[\s~+>]*$", before[-30:], re.I)  # session 26023 (mend 67)
     if not lab and REQ_TABLE.search(s):  # session 26023 (mend 76): "Utility + Government 93 3 GW", a row of "Active Requests Load"
-        lab = re.search(r"(" + NONDC.pattern + r"|utility\s*(?:\+|&|and)\s*government)\s+(?!(?:19|20)\d\d\b)\d{1,4}\s+$", before[-34:], re.I)
+        lab = re.search(r"(" + NONDC.pattern + r"|utility\s*(?:\+|&|and)\s*government|\bOther)\s+(?!(?:19|20)\d\d\b)\d{1,4}\s+$", before[-34:], re.I)  # mend 98: "Other"
     if lab:  # a slide label of other load right before the figure is its own, before the words after it
         return f"not data centers (the label right before it: {lab.group(1)})"
     glab = re.search(r"\b(government|utility|crypto\w*|oil\s*(?:\+|&|and)\s*gas|other large[- ]loads?)\s*:\s*\d[\d,]*\s+requests?\s+totaling(?:\s+to)?\s*[~]?$",
@@ -781,6 +781,10 @@ def rows_of(rec, ops, ul, par):
         before, after = segments(s, figs, i)
         words = measure_words(before, after)
         ok, why = is_load(words, before, after, prev=i > 0)
+        if not ok and REQ_TABLE.search(s) and re.search(  # session 26023 (mend 97): "Other 26 5 GW", a row of "Active Requests Load"
+                r"(?<![\w&])(?:Data\s?Cen\s?ter\s*/\s*IT|Oil\s*(?:\+|&|and)\s*Gas|Utility\s*(?:\+|&|and)\s*Government|Manufacturing|"
+                r"Crypto\w*|Other)\s+(?!(?:19|20)\d\d\b)\d{1,4}\s+[~]?$", before[-40:]):
+            ok, why = True, ""
         if not ok and re.search(r"\b(?:TSAs?|transmission security agreements?)\s+(?:of|for|totaling)\s*(?:approximately\s+|about\s+|over\s+|~\s*)?$", before, re.I):
             ok, why, words = True, "", ("TSAs of", "before")  # session 26023 (mend 79): "ComEd Announces New TSAs of 6.5+ GW"
         if re.fullmatch(r"1\s*(?:GW|MW)", m.group(0)) and re.search(r"\b[A-Z][a-z]+\s*$", s[:m.start()]) and not s[m.end():].strip():

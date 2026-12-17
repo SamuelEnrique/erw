@@ -192,6 +192,25 @@ def bespoke_mw():
     return out
 
 
+def drop_repeats(rows, skipped):
+    """Session 26005: a figure a document repeats (same MW, stage, state, date words, period and reader) is one row; the
+    repeats go to skipped. Session 26023 (mend 98): two figures whose kinds come from table labels right before them,
+    with different first words ("Oil + Gas 101 4 GW", "Other 27 4 GW"), are two rows."""
+    seen_fig, kept = {}, []
+    for x in rows:
+        k = (x["source_url"], x["mw"], x["status"], x.get("x_state", ""), x.get("x_service_date_words", ""), x.get("x_period", ""), x.get("x_reader", "")[:40])
+        lab = re.search(r"\(the label right before it: (\w+)", x.get("x_load_kind", ""))
+        first = lab.group(1).lower() if lab else ""
+        labs = seen_fig.get(k)
+        if x["status"] != "none named" and x["mw"] and labs is not None and (not first or "" in labs or first in labs):
+            skipped.append(dict(slug=x["x_slug"], filed=x["event_date"], doc_url=x["source_url"],
+                                figure=f"{x['x_value_as_written']} {x['x_unit_as_written']}", why="a repeat of the same figure in the same document"))
+            continue
+        seen_fig.setdefault(k, set()).add(first)
+        kept.append(x)
+    return kept
+
+
 def main():
     a = sys.argv[1:]
     d = a[a.index("--dir") + 1] if "--dir" in a else os.path.join(HERE, "extract")
@@ -240,17 +259,7 @@ def main():
         used[x["event_id"]] += 1
         if used[x["event_id"]] > 1:
             x["event_id"] = "c925:" + hashlib.sha1("|".join([x["event_id"], x.get("x_period", ""), str(used[x["event_id"]])]).encode()).hexdigest()[:16]
-    # session 26005: a figure a document repeats (same MW, stage, state, date words and reader) is one row
-    seen_fig, kept = set(), []
-    for x in rows:
-        k = (x["source_url"], x["mw"], x["status"], x.get("x_state", ""), x.get("x_service_date_words", ""), x.get("x_period", ""), x.get("x_reader", "")[:40])
-        if x["status"] != "none named" and x["mw"] and k in seen_fig:
-            skipped.append(dict(slug=x["x_slug"], filed=x["event_date"], doc_url=x["source_url"],
-                                figure=f"{x['x_value_as_written']} {x['x_unit_as_written']}", why="a repeat of the same figure in the same document"))
-            continue
-        seen_fig.add(k)
-        kept.append(x)
-    rows = kept
+    rows = drop_repeats(rows, skipped)
     # a "none named" row stands only where no reader found a row for the parent
     have = {x["x_slug"] for x in rows if x["status"] != "none named"}
     rows = [x for x in rows if x["status"] != "none named" or x["x_slug"] not in have]

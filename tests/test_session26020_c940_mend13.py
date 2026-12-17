@@ -984,5 +984,41 @@ class TestMendNinetySix(unittest.TestCase):  # session 26023, the grid against t
         self.assertEqual(r["130"]["x_grid"], "")
 
 
+class TestMendNinetySeven(unittest.TestCase):  # session 26023, the peaks read (runs/c940/peaks_read.out)
+    def test_a_table_rows_figure_is_load_whatever_follows(self):  # Oncor's "Other 26 5 GW", 26 February 2026
+        r, _ = read(find("sempra", "Other 26 5 GW represents ~60% increase", filed="2026-02-26"))
+        self.assertEqual((r["5"]["status"], r["5"]["x_state"]), ("asked", "TX"))
+
+    def test_the_peak_beside_it_stays_out(self):  # guard: "Oncor's current peak demand of 31 GW" in the same sentence
+        _, sk = read(find("sempra", "Other 26 5 GW represents ~60% increase", filed="2026-02-26"))
+        self.assertEqual(sk["31 GW"], "a peak, not large load")
+
+
+def drop_repeats():
+    spec_b = importlib.util.spec_from_file_location("c925_build_c940m98", os.path.join(C925, "build_table.py"))
+    B = importlib.util.module_from_spec(spec_b)
+    spec_b.loader.exec_module(B)
+    return B.drop_repeats
+
+
+class TestMendNinetyEight(unittest.TestCase):  # session 26023, after mend 97
+    NEEDLE = "Manufacturing 29 5 GW Other 27 4 GW"
+
+    def test_other_is_the_tables_label(self):  # Oncor's "Active Requests Load" table, 5 November 2025
+        out, _ = R.rows_of(find("sempra", self.NEEDLE, filed="2025-11-05"), OPS, UL, PAR)
+        kinds = sorted(x["x_load_kind"] for x in out if x["x_value_as_written"] == "4")
+        self.assertIn("not data centers (the label right before it: Other)", kinds)
+
+    def test_two_labels_are_two_rows(self):  # "Oil + Gas 101 4 GW" and "Other 27 4 GW"
+        out, _ = R.rows_of(find("sempra", self.NEEDLE, filed="2025-11-05"), OPS, UL, PAR)
+        kept = drop_repeats()(out, [])
+        self.assertEqual(sum(1 for x in kept if x["mw"] == "4000"), 2)
+
+    def test_a_restated_figure_is_one_row(self):  # guard: "Utility: 73 Requests totaling 3 GW" and the chart's "Utility / Government 3 GW"
+        out, _ = R.rows_of(find("sempra", "Utility: 73 Requests totaling 3 GW", filed="2025-03-03"), OPS, UL, PAR)
+        kept = drop_repeats()(out, [])
+        self.assertEqual(sum(1 for x in kept if x["mw"] == "3000"), 1)
+
+
 if __name__ == "__main__":
     unittest.main()
