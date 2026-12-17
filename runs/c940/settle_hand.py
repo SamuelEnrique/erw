@@ -61,6 +61,10 @@ GROUPS = [
      "7a400d07db283ebf 0135840eb8d18ca2 9b8e89a6173dc62f"),
     ("known limits", "listed (C940-316): a data-center company named without 'data center' (WEC's footnote 'Microsoft/SE WI 3,200 MW' of 6 November 2026, "
      "the same footnote whose copy of 4 December 2026 was settled so)", "86c49e22f6ed0613"),
+    ("known limits", "listed (C940-323): WEC's 'Demand Update Based on Microsoft's new update in January 2026: ... bringing forecasted demand in I-94 "
+     "corridor to 2.6 GW' (decks of 6 February, 2 March and 1 April 2026), large load with data centers not named, as the 500 MW of the same "
+     "sentence is settled (C940-288 counted the 500 MW only); reads before C940-323 called it right",
+     "ec85228fb344a21e 27afc3bd13e4c35b 510c98b8e2478bca"),
     ("known limits", "listed (C940-318): Evergy's 'letter of intent signed with Digital Realty for a 1.4 gigawatt expansion' (5 November 2026), "
      "large load with data centers not named, named in the list's two entries on data-center companies (C940-170, C940-288); reads before C940-318 called it right",
      "fa79d60566023f46"),
