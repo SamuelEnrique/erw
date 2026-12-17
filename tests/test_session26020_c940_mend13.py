@@ -1559,3 +1559,15 @@ class TestMendHundredThirtyFive(unittest.TestCase):  # session 26023 (C940-314):
             if r["state"] == "rows":  # a parent with rows carries no "none with a figure" note
                 self.assertNotIn("none with a MW or GW figure", r["note"], r["slug"])
         self.assertNotIn("its three are read", " ".join(r["note"] for r in cov))
+
+
+class TestMendHundredThirtySix(unittest.TestCase):  # session 26023 (C940-331): a qualifier set apart by "another"
+    def test_up_to_another(self):  # AES's release of 1 August 2024: the 3 GW is "up to"
+        r, _ = read(find("aes", "in advanced negotiations for up to another 3 GW", filed="2024-08-01"))
+        self.assertEqual(r["3"]["x_qualifier"], "up to")
+        self.assertEqual(r["1.2"]["x_qualifier"], "")  # "Signed agreements to support 1.2 GW": none
+
+    def test_an_additional_with_no_qualifier_takes_none(self):  # MDU: "with an additional 50 MW expected"
+        rec = find("mdu", "Approximately 50 MW of the incremental data center load is currently online")
+        out, _ = R.rows_of(rec, OPS, UL, PAR)
+        self.assertEqual(sorted(x["x_qualifier"] for x in out if x["x_value_as_written"] == "50"), ["", "Approximately"])  # the case as written

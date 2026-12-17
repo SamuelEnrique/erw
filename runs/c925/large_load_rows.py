@@ -37,6 +37,8 @@ FIG = re.compile(textutil.FIG.pattern.replace(r"(MWs?|GWs?|megawatts?|gigawatts?
 assert FIG.pattern != textutil.FIG.pattern
 QUAL = re.compile(r"(approximately|about|around|roughly|nearly|almost|over|more than|in excess of|up to|at least|"
                   r"exceeding|exceeded|exceeds|~|>|<|less than)\s*$", re.I)
+QUAL_APART = re.compile(r"\b(approximately|about|around|roughly|nearly|almost|over|more than|in excess of|up to|at least)\s+"
+                        r"(?:another|an additional|a further)\s*$", re.I)  # mend 136 (session 26023, C940-331)
 NEWS_HDR = re.compile(r"\b(?:January|February|March|April|May|June|July|August|September|October|November|December) "
                       r"\d{1,2}, 20\d\d\s+[A-Z]{2}:")  # session 26023: a dated headline of a news list ("January 6, 2026 IL:")
 STAGES = [  # (class, pattern); the nearest match to the figure wins
@@ -946,7 +948,7 @@ def rows_of(rec, ops, ul, par):
         val = textutil.WORDNUM.get(m.group(1).lower()) or float(m.group(1).replace(",", ""))
         unit = m.group(3)
         mw = val * 1000 if unit.lower().startswith("g") else val
-        q = QUAL.search(before[-25:])
+        q = QUAL.search(before[-25:]) or QUAL_APART.search(before[-45:])  # mend 136: "up to another 3 GW" (AES, C940-331)
         qual = (q.group(1) + (" (+)" if m.group(2) else "")) if q else ("+" if m.group(2) else "")
         rl = RANGE_LOW.search(before)
         if not rl:  # session 26023 (mend 115): "ranging from approximately 2.9 to 3.9 gigawatts", "5 to 6 GW by 2035"

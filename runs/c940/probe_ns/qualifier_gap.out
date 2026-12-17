@@ -1,0 +1,27 @@
+Q1 facb351008d07fd5 aes 2024-08-01 3000 | ...nter load at US utilities; in advanced negotiations for up to another 3 GW over the next 12 months | right
+NF1 none:algonquin algonquin 2026-03-06 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+NF2 none:avangrid avangrid 2024-10-24 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+NF3 none:awr awr 2026-11-04 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+NF4 none:bhe bhe 2026-11-09 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+NF5 none:cenhud cenhud 2026-11-03 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+Q2 1e5bae5a2d0dc673 centerpoint 2026-02-19 7500 | ...rsified industries ~5GW Firmly Committed(2) ~2.5GW Under Construction 7.5GWs 50% load growth Now expected | known limits
+Q3 3b44876e6595de50 centerpoint 2026-04-23 10000 | ...as kept rate increases below peers and inflation for over a decade(4) 10 gigawatts of new industrial load will  | right
+Q4 f46a56b5a237ecaa centerpoint 2026-04-23 8000 | ...25 1Q 2026 Firmly Committed Large Industrial Load(2) ~12.2GWs ~7.5GWs 8GWs of data center load expected | known limits
+NF6 none:chesapeake chesapeake 2026-12-14 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+NF7 none:edison edison 2026-12-10 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+NF8 none:entergy entergy 2026-11-02 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+NF9 none:eversource eversource 2026-11-06 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+NF10 none:hei hei 2026-12-07 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+Q5 6d5a335289209aa8 mdu 2026-05-07 50 | ...Approximately 50 MW of the incremental data cente | right
+NF11 none:mge mge 2026-11-05 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+NF12 none:nationalgrid nationalgrid 2026-06-03 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+NF13 none:oge oge 2026-10-28 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+Q6 327fbd2a159556ca portland 2026-10-29 473 | ...s margin expansion from PGE's highest growth customer class ~12% CAGR 473 MW of 2025 & 2026 executed contr | right
+NF14 none:puget puget 2026-11-06 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+Q7 8488bd053d701d45 sempra 2026-02-26 273000 | ...emand Opportunity 1 Oncor LC&I queue nearly doubled year-over-year to 273 GW Active Requests Load 2026 RTP | right
+NF15 none:tampa tampa 2026-11-06 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+NF16 none:txnm txnm 2026-10-30 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+NF17 none:ugi ugi 2026-11-19 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+NF18 none:unitil unitil 2026-11-02 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+NF19 none:xcel xcel 2026-11-03 value='' unit='' mw= reader=runs/c925/large_load_rows.py | - | ''
+qualifier set apart: 7; figure not found: 19
