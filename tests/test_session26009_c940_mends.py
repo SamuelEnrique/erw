@@ -82,7 +82,8 @@ class TestKindAndWhose(unittest.TestCase):
     def test_merger_slide_footer_is_another_body(self):  # Dominion's 8-K of 18 May 2026 (eye4 K25): "whose" is read from
         # the sentence, and the merger slide's footer names the combined company, so Dominion VA's own parts are marked too
         r, _ = read(find("dominion", "29.5 GW under Substation Engineering Letter of Authorization", filed="2026-05-18"))
-        self.assertTrue(r["29.5"]["x_whose"].startswith("another body's"))
+        # session 26023 (mend 45): "whose" is now read from the figure's own clause, so Dominion VA's own 29.5 GW is its own
+        self.assertEqual(r["29.5"]["x_whose"], "the company's")
 
 
 if __name__ == "__main__":

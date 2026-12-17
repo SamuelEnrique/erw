@@ -194,7 +194,9 @@ followed only by "to" and the next figure is that figure's, a date after "its pe
 after "passed" is a law's; none of these is a figure's date now. The load kind of every row that names other load
 (43 distinct; 28 right): on the words before a figure, data centers named nearer the figure than other load make it
 the data centers' figure, and other load that an "excludes" leaves out is not the figure's kind. Slide cells that run
-into the next cell's label remain the main source of a wrong kind.
+into the next cell's label remain the main source of a wrong kind. Whose figure it is (the company's or another
+body's, such as a grid operator's forecast) and a grid operator named in the text are read from the figure's own
+clause, not the whole sentence; a sub-item that begins "Includes" is read with the clause above it.
 
 ## What it is not
 

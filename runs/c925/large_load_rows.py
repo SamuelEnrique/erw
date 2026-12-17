@@ -93,6 +93,31 @@ OTHER = re.compile(r"(?:\b(?:PJM|ERCOT|MISO|SPP|CAISO|NYISO|ISO-NE|EPRI|EIA|DOE|
                    r"across the (?:country|United States|U\.S\.)|in the United States|U\.S\. data cent|"
                    r"the combined company|Combining the coast\s*-\s*to\s*-\s*coast|NextEra Energy \+ Dominion)", re.I)
 YEARF = re.compile(r"\b((?:20)\d\d)F\b")
+CLAUSE_END = re.compile("[;\u25a0\u27a2\u2022\u25aa\u25e6\u25cf\u2023]|\\.(?=\\s+[A-Z])")
+
+
+def clause_of(s, a, b):
+    """Session 26023 (mend 46): the figure's own clause, as whose_of reads it."""
+    ends = [m.end() for m in CLAUSE_END.finditer(s, max(0, a - 600), a)]
+    lo = max([a - 200, 0] + ends[-1:])
+    while ends and ends[-1] == lo and re.match(r"\s*Includ(?:es|ing)\b", s[lo:a]):
+        ends.pop()
+        lo = max([a - 600, 0] + ends[-1:])
+    m = CLAUSE_END.search(s, b, min(len(s), b + 200))
+    return s[lo:m.start() if m else min(len(s), b + 200)]
+
+
+def whose_of(s, a, b):
+    """Session 26023 (mend 45): another body's words count only within the figure's own clause."""
+    ends = [m.end() for m in CLAUSE_END.finditer(s, max(0, a - 600), a)]
+    lo = max([a - 200, 0] + ends[-1:])
+    while ends and ends[-1] == lo and re.match(r"\s*Includ(?:es|ing)\b", s[lo:a]):
+        ends.pop()  # a sub-item ("Includes 24 GW demand in the Permian Basin") is read with the clause above it
+        lo = max([a - 600, 0] + ends[-1:])
+    m = CLAUSE_END.search(s, b, min(len(s), b + 200))
+    hi = m.start() if m else min(len(s), b + 200)
+    o = OTHER.search(s[lo:hi])
+    return ("another body's, by the sentence: " + o.group(0)[:60]) if o else "the company's"
 ISO = [("PJM", r"\bPJM\b"), ("ERCOT", r"\bERCOT\b"), ("MISO", r"\bMISO\b"), ("SPP", r"\bSPP\b|Southwest Power Pool"),
        ("CAISO", r"\bCAISO\b|California ISO"), ("NYISO", r"\bNYISO\b"), ("ISO-NE", r"ISO[- ]NE\b|ISO New England")]
 STATES = {"Alabama": "AL", "Arizona": "AZ", "Arkansas": "AR", "California": "CA", "Colorado": "CO", "Connecticut": "CT",
@@ -600,7 +625,9 @@ def place(s, ctx, pos, slug, ops, ul):
         state, sb = "", "not stated" if not sts else "several named: " + ";".join(sts)
     isos = [n for n, p in ISO if re.search(p, s + " " + ctx)]
     pba = [x for x in par.get("balancing_authorities", "").split(";") if x]
-    if len(isos) == 1:
+    if len(isos) == 1 and named and len(named[3]) == 1 and named[3][0] != isos[0] and not re.search(dict(ISO)[isos[0]], clause_of(s, pos, pos + 1)):
+        grid, gb = named[3][0], "the named company's balancing authority in EIA-861 (the ISO is named in another clause)"  # session 26023 (mend 46)
+    elif len(isos) == 1:
         grid, gb = isos[0], "named in the sentence"
     elif named and len(named[3]) == 1:
         grid, gb = named[3][0], "the named company's balancing authority in EIA-861"
@@ -794,7 +821,7 @@ def rows_of(rec, ops, ul, par):
             x_service_date_words=date_words, x_service_year=year, x_form=rec["form"], x_accession=rec["accession"],
             x_period=rec.get("period", ""), x_text=kind,
             x_load_kind=load_kind(before, after, s, ctx),
-            x_whose=("another body's, by the sentence: " + OTHER.search(s).group(0)[:60]) if OTHER.search(s) else "the company's",
+            x_whose=whose_of(s, a, b),
             x_sentence_sha1=hashlib.sha1(s.encode("utf-8")).hexdigest(),
             x_found_again="yes" if not miss else "no: " + ";".join(miss)))
     for k in range(len(out) - 1):  # session 26023 (notstated_scan N19 to N22): "Load: 50 MW expected to grow to 250 MW ... Letter of Intent"

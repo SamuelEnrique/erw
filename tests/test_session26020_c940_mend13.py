@@ -480,5 +480,24 @@ class TestMendFortyFour(unittest.TestCase):  # session 26023, the load kind read
         self.assertTrue(R.load_kind("", " committed data center pipeline, as of Q4 2025 (excludes other large load)", "", "").startswith("data centers (the words after it)"))
 
 
+class TestMendFortyFive(unittest.TestCase):  # session 26023, the "whose" field read whole
+    def test_another_bodys_words_a_bullet_away(self):  # Sempra's slides of 6 August 2024 (Oncor)
+        r, _ = read(find("sempra", "Upstream system expansion supports growing 15 GW 25 GW", filed="2024-08-06"))
+        self.assertEqual(r["25"]["x_whose"], "the company's")
+
+    def test_a_sub_item_of_another_bodys_forecast(self):  # the same slide: "Includes 24 GW demand in the Permian Basin"
+        r, _ = read(find("sempra", "Upstream system expansion supports growing 15 GW 25 GW", filed="2024-08-06"))
+        self.assertTrue(r["24"]["x_whose"].startswith("another body's"))
+
+    def test_another_bodys_words_in_the_next_clause(self):
+        self.assertEqual(R.whose_of("FPL: Internal forecast, includes 8 GW of large load at FPL through 2032; Dominion Energy VA/NC: PJM Load forecast DOM zone", 34, 38), "the company's")
+
+
+class TestMendFortySix(unittest.TestCase):  # session 26023, Part F's new figures after mend 45
+    def test_an_iso_named_in_another_clause(self):  # NextEra's slides of 18 May 2026
+        r, _ = read(find("nextera", "includes 8 GW of large load at FPL through 2032; Dominion Energy VA/NC: PJM Load forecast", filed="2026-05-18"))
+        self.assertEqual((r["8"]["parties"], r["8"]["x_grid"]), ("Florida Power & Light Co", "FPL"))
+
+
 if __name__ == "__main__":
     unittest.main()

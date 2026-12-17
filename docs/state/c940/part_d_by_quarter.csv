@@ -1,4 +1,4 @@
-# Chain 940, Part D: the largest single figure of each stage in each quarter's filings (by date filed), never a sum; from runs\c940\table44 and runs/c925/extract/manifest.csv (filings of 2022 to 2026). Built by runs/c940/partd/first_and_growth.py; no request. Internal.
+# Chain 940, Part D: the largest single figure of each stage in each quarter's filings (by date filed), never a sum; from runs\c940\table46 and runs/c925/extract/manifest.csv (filings of 2022 to 2026). Built by runs/c940/partd/first_and_growth.py; no request. Internal.
 slug,parent,quarter,stage,largest_single_mw,company,filed,form,link,measure_words
 aep,American Electric Power Co Inc,2024Q3,under agreement,15000,American Electric Power Co Inc,2024-07-30,8-K,https://www.sec.gov/Archives/edgar/data/4904/000000490424000080/a2q20248kpressreleaseex991.htm,incremental load by the end of the decade
 aep,American Electric Power Co Inc,2025Q1,not stated,20000,American Electric Power Co Inc,2025-02-13,8-K,https://www.sec.gov/Archives/edgar/data/4904/000000490425000025/a4q20248kpressreleaseex991.htm,new load by the end of the decade
@@ -95,6 +95,8 @@ cms,CMS Energy Corp,2026Q4,in service,450,CMS Energy Corp,2026-10-27,8-K,https:/
 coned,Consolidated Edison Inc,2026Q4,not stated,47,Consolidated Edison Inc,2026-11-05,8-K,https://www.sec.gov/Archives/edgar/data/1047862/000104786226000157/a3q2026earningsreleasepr.htm,Port Authority Bus Terminal growing from to
 dominion,Dominion Energy Inc,2024Q1,in study,8500,Dominion Energy Inc,2024-03-01,8-K,https://www.sec.gov/Archives/edgar/data/715957/000095017024023537/d-ex99_1.htm,center actual forecast demand July In addition over
 dominion,Dominion Energy Inc,2026Q2,asked,132000,Dominion Energy Inc,2026-05-18,8-K,https://www.sec.gov/Archives/edgar/data/715957/000119312526227930/d158175dex992.htm,Keep bold and remove bullet to make a
+dominion,Dominion Energy Inc,2026Q2,in study,29500,Dominion Energy Inc,2026-05-18,8-K,https://www.sec.gov/Archives/edgar/data/715957/000119312526227930/d158175dex992.htm,under Construction Letter of Authorization and
+dominion,Dominion Energy Inc,2026Q2,not stated,8000,"Dominion Energy South Carolina, Inc",2026-05-18,8-K,https://www.sec.gov/Archives/edgar/data/715957/000119312526227930/d158175dex992.htm,large load at FPL through 2032
 dte,DTE Energy Co,2024Q4,asked,1400,DTE Energy Co,2024-12-16,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634024000206/december2024presentation.htm,enterprise customers - Anticipated load ramping up to
 dte,DTE Energy Co,2024Q4,under agreement,110,DTE Energy Co,2024-12-16,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634024000206/december2024presentation.htm,DTE University of Michigan approved agreement for a
 dte,DTE Energy Co,2025Q1,asked,1400,DTE Energy Co,2025-01-07,8-K,https://www.sec.gov/Archives/edgar/data/936340/000093634025000007/evercoreisipresentationf.htm,enterprise customers - Anticipated load ramping up to
@@ -197,6 +199,7 @@ mdu,MDU Resources Group Inc,2026Q3,under agreement,430,MDU Resources Group Inc,2
 mdu,MDU Resources Group Inc,2026Q3,in service,180,MDU Resources Group Inc,2026-08-06,10-Q,https://www.sec.gov/Archives/edgar/data/67716/000006771626000072/mdu-20260630.htm,electricity
 mdu,MDU Resources Group Inc,2026Q4,under agreement,430,MDU Resources Group Inc,2026-11-06,10-Q,https://www.sec.gov/Archives/edgar/data/67716/000006771626000086/mdu-20260930.htm,HPC load and is currently scheduled to come
 mdu,MDU Resources Group Inc,2026Q4,in service,280,MDU Resources Group Inc,2026-11-06,10-Q,https://www.sec.gov/Archives/edgar/data/67716/000006771626000086/mdu-20260930.htm,Applied Digital's data center load is currently online
+nextera,NextEra Energy Inc,2026Q2,not stated,15000,NextEra Energy Inc,2026-05-18,8-K,https://www.sec.gov/Archives/edgar/data/753308/000110465926063001/tm2614888d1_ex99-2.htm,large load hubs by 2035 1
 nextera,NextEra Energy Inc,2026Q3,asked,21000,Florida Power & Light Co,2026-07-24,8-K,https://www.sec.gov/Archives/edgar/data/753308/000075330826000058/neeq22026exhibit99.htm,large-load interest
 nextera,NextEra Energy Inc,2026Q4,under agreement,16500,NextEra Energy Inc,2026-10-21,8-K,https://www.sec.gov/Archives/edgar/data/753308/000075330826000077/neeq32026exhibit99.htm,in Texas and one in Pennsylvania totaling approximately
 nisource,NiSource Inc,2025Q4,under agreement,2400,Northern Indiana Pub Serv Co,2025-10-29,10-Q,https://www.sec.gov/Archives/edgar/data/1111711/000111171125000055/nix-20250930.htm,capacity commitment beginning in and increasing annually to
