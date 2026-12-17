@@ -37,6 +37,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 20:34 UTC
+
+- **C940-309, eye read 106 (table133, seed 94106; `runs/c940/eye106/`): no mend.**
+  - Kept rows: 50 of 60 right; 7 Known limits, each listed (ERCOT's Batch Zero classes, WEC's Port Washington copies with no state, CMS's range at its top, CenterPoint's Houston deck and its chart of cumulative energization, a NorthWestern slide naming no state); 3 not sure (Q4). Every verdict agrees with the row's settled one. Right, read in full: Exelon's 8-K of 31 July 2025, "Continued upside to Q4 large load pipeline of 17+", asked; CenterPoint's "Interconnection requests now stand at 57GWs" (29 September 2025), asked, no state; Avista's customer "seeking an initial load demand of 125 megawatts (MW) starting in 2029", asked, WA.
+  - Dropped sentences: 60 of 60 right. Exelon's "Three 115/13kV substations accommodating 100 MWs of new and existing customer load" is what substations can carry; Oncor's "The "at least 38 GW" identified is as of 2/20/2026" dates a figure that is a row from its own sentence; AES's "assets in operation grew to 17.8 GW" is generation.
+
 ## 20:32 UTC
 
 - **C940-308, every quotation on this page and in the method note, looked for in the documents (`runs/c940/quote_check.py`, `quote_raw.py`, `quote_loose.py`; outputs in `runs/c940/probe_ns/quote_*.out`): 16 quotations corrected, no figure changed.**

@@ -1,3 +1,12 @@
+UNSETTLED c925:41a549f2fbebc447 centerpoint 2026-07-28 10000 asked Eligible | TX | large load; data centers not named in the sentence
+     eye79: right "Batch Zero 'Eligible as Base Load ~10GWs', asked"
+     eye85: right ''
+     eye86: right ''
+     eye87: right ''
+     eye89: right ''
+     eye93: right ''
+     eye95: right ''
+     eye97: right ''
+     eye106: known limits "ERCOT's Batch Zero classes by the nearest words (listed)"
 verdicts not counted: {'row changed since': 30, 'row no longer in the table': 9}
-rows of the table drawn with a counting verdict: 750 agree: 636 by hand: 114 unsettled: 0
-settled verdicts of 750 rows of table133: {'right': 591, 'known limits': 112, 'not sure': 47} right 78.8% -> docs/state/c940/settled_verdicts.csv
+rows of the table drawn with a counting verdict: 750 agree: 635 by hand: 114 unsettled: 1
