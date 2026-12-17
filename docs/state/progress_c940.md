@@ -18,7 +18,7 @@ build is `runs/c940/table40/` (written) (not in git; `runs/c940/table40.build.ou
 
 ## State, newest first
 
-- 11:57 UTC (session 26023): the utility of 106 company-named rows read whole (91 right); mend 40 (two companies
+- 11:57 UTC (session 26023): the utility of 106 company-named rows read whole (85 right, 13 mended, 7 not, 1 not sure); mend 40 (two companies
   named together, Southern's operating companies: parent; 3 tests, 170 pass); table40 (1,007 rows, 768 found again,
   PASS) written under the lock at 11:55 UTC; review C940-51; landing row C940-27. Next: the state field read whole
   for rows whose state came from "the named company's one state" or the parent, then a twelfth draw.
