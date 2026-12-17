@@ -285,6 +285,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 01:03 **Landing AF landed:** merge `3ff75aacb` (run 49942230023, checks passed 00:58), Vercel success 01:02:32; after snapshot c900-after-land36 against c900-before-land36: 29 pages, 0 differences (expected). C920-27 marked landed on `wip/c900-land37` (landing AG's base), from a one-file sparse worktree, removed after. Drive C then read 33.5 GB free: about 19 GB more than before the night's dips, with nothing of this window's removed but the 2.5 GB landing worktree, so something (the indexer, most likely) gave back what it had held.
 - 01:43 No row waiting; the data machine's run goes on (lock held).
 - 02:13 No row waiting; the data machine at dm_predict_ahead; drive C 32 GB free.
+- 02:43 No row waiting; the data machine still at dm_predict_ahead; drive C 31.6 GB free.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
