@@ -1,6 +1,6 @@
 # The large-load dataset, finished as an internal table: for your review (chain 940, 17 December 2026)
 
-1. **Rows:** 1,066 in `large_load_utility_filings` (1,048 figures and 18 "none named"; asked 428, in study 64, under agreement 331, in service 18, not stated 207), from SEC filings of 2022 to 2026. Written internal under the data lock at 10:16 UTC; validator PASS; all 827 of the generic reader's rows were found again in the filing's text.
+1. **Rows:** 1,062 in `large_load_utility_filings` (1,044 figures and 18 "none named"; asked 427, in study 64, under agreement 326, in service 18, not stated 209), from SEC filings of 2022 to 2026. Written internal under the data lock at 10:32 UTC; validator PASS; all 823 of the generic reader's rows were found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 33 have rows (65 companies named), 18 name no data-center or large load with a figure, and 1 was not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** asked 7,600 (5 May 2026); its SEC filings give no other stage.
@@ -18,7 +18,17 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
-## 10:40 UTC
+## 10:33 UTC
+
+- **C940-16, mend 15 and the table written again** (table15):
+  - Three narrow mends, each with a test that fails before it (3 tests; 108 of chain 925's and 940's pass):
+    - "progress toward definitive agreements" is no agreement yet (Black Hills; also DTE's "moving toward definitive agreements" after a non-binding term sheet);
+    - "capacity requests over one MW" is a threshold (Portland);
+    - "new agreements, including" a figure is a power sale, not load (AES).
+  - Diff to table14: 4 rows gone and 4 with another stage. Nothing that was right changed. Rows: 1,062. 823 found again, 0 failed. Validator PASS.
+  - Written under the data lock at 10:32:33 to 10:32:38 UTC. The sha256 is in `runs/c940/table15.sha256`. The coverage sheet and the Part D, E and F sheets were built again on table15.
+
+## 10:30 UTC
 
 - **C940-15, eye read 7, of the table as written** (table14; seed 9407; no row or sentence drawn before):
   - Kept rows: 49 of 60 right. The 11 not right:
@@ -26,9 +36,9 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
     - four are not the company's load: AES's generation agreements, FPL's 8 GW named to Dominion South Carolina, a national projection named AES's, and Portland's one-MW threshold;
     - two come from slides whose text runs together: ERCOT's Permian forecast read as requests, and Exelon's 18 GW named to ComEd.
   - Dropped sentences: 60 of 60 right. Five held a load figure that the same document already gives as a row.
-  - Mended no further: a mend for these would change rows that are now right (the stage from the sentence before is right in most rows). The method note says how often the reading is right.
+  - Three of the 11 are mended narrowly (C940-16). The other eight are left as they are: the stage from the sentence before is right in most rows, and the slides cannot be read better without their layout. The method note says how often the reading is right.
 
-## 10:30 UTC
+## 10:28 UTC
 
 - **C940-14, Part E, four more states** (Iowa, Wyoming, Indiana, Oregon):
   - Iowa is not read: its filing system disallows every agent.
@@ -49,7 +59,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## 10:20 UTC
 
 - **C940-12, landing row:** one row for chain 900 in the landing file, on this branch: C925-2 is done, and the docs (this page, `docs/state/c940/`, the method draft, the after-freeze rows) may land after the freeze. No code lands.
-- **C940-11, the table written:** `warehouse/output/analysis_internal/large_load_utility_filings.csv` on the data machine, by `runs/c940/write_internal.sh` under `lock.py run` (10:16:50 to 10:16:55 UTC). The steps were build, found again, validate, then one copy. The sha256 is in `runs/c940/table14.sha256`. Nothing else under `warehouse/` was written. The main checkout's git status is unchanged.
+- **C940-11, the table written:** `warehouse/output/analysis_internal/large_load_utility_filings.csv` on the data machine, by `runs/c940/write_internal.sh` under `lock.py run` (10:16:50 to 10:16:55 UTC). The steps were build, found again, validate, then one copy. The sha256 is in `runs/c940/table14.sha256`. Written again at 10:32 UTC as table15 (C940-16). Nothing else under `warehouse/` was written. The main checkout's git status is unchanged.
 - **C940-10, mend 14:** from reading every 2022 and 2023 row by eye. Five things were taken for load and are not:
   - generation bought for a data center (PNM's solar for Meta);
   - storage, and demand-side resources (CMS);
@@ -70,11 +80,11 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - Rows outside ERCOT, CAISO, PJM, MISO, NYISO, ISO-NE and SPP are not shown, and the view says how many.
   - Check keys, and the method link.
 - **C940-5, ids:** where a PG&E deck repeats a figure in its two quarter columns, the two rows had one id. The validator blocked 8 rows; the id now holds the column.
-- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 262 checks, facts and links only):
+- **C940-4, Part F, the check sheet** (`docs/state/c940/part_f_check_sheet.csv`, 260 checks on table15, facts and links only):
   - Oncor's 293 GW of data-center requests (5 November 2026) agrees with the ERW's Oncor queue table: the same release.
   - Oncor's 10,000 MW in service disagrees with ERCOT's 9,456 MW approved to energize for all of ERCOT (16 October 2026). They count different things: Oncor counts load connected on its wires, ERCOT counts load approved through its large-load process.
   - EIA-861: 18 figures not yet served exceed the company's 2025 retail sales run every hour of the year; 26 do not.
-  - The datacenter tracker holds facilities in the state for 78 figures, and none for 6.
+  - The datacenter tracker holds facilities in the state for 78 figures, and none for 5.
 
 ## 10:02 UTC
 
@@ -91,7 +101,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests pass now).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 108 with mend 15).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).

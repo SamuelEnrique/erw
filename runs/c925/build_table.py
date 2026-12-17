@@ -138,7 +138,7 @@ def pge_rows(par, path):
             continue
         x = base_row("pge", par, r["deck_filed"], url)
         v = int(str(r["mw"]).replace(",", ""))
-        x.update(parties="Pacific Gas & Electric Co", mw=str(v), status=PGE_STAGE[r["stage"]], x_utility_basis="named",
+        x.update(parties="Pacific Gas & Electric Co.", mw=str(v), status=PGE_STAGE[r["stage"]], x_utility_basis="named",
                  x_state="CA", x_state_basis="the named company's one state in EIA-861", x_grid="CISO",
                  x_grid_basis="the named company's balancing authority in EIA-861", x_value_as_written=f"{v:,}", x_unit_as_written="MW",
                  x_measure_words="Data Center Pipeline, " + r["stage"], x_stage_words=r["stage"], x_stage_basis="the deck's stage label",

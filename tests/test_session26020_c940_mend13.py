@@ -99,5 +99,22 @@ class TestMendFourteen(unittest.TestCase):  # session 26021: the 2022 and 2023 f
         self.assertEqual(s["25 MW"], "a threshold, not load")
 
 
+class TestMendFifteen(unittest.TestCase):  # session 26023, from eye read 7 of the table as written (runs/c940/eye7/)
+    def test_progress_toward_agreements_is_no_agreement(self):
+        r, _ = read(find("brighthorizon", "Progressing toward completion of multiple definitive agreements", filed="2026-08-05"))  # eye7 K41
+        self.assertNotEqual(r["1.8"]["status"], "under agreement")
+        r, _ = read(find("dte", "moving toward definitive agreements for data center complex with Switch", filed="2024-12-16"))
+        self.assertNotEqual(r["1.4"]["status"], "under agreement")
+
+    def test_capacity_requests_over_a_size_are_a_threshold(self):  # Portland's 10-K of 14 February 2025 (eye7 K53)
+        _, s = read(find("portland", "managing capacity requests over one MW", filed="2025-02-14"))
+        self.assertEqual(s["one MW"], "a threshold, not load")
+
+    def test_new_power_agreements_including_are_not_load(self):  # AES's release of 1 August 2024 (eye7 K2)
+        r, s = read(find("aes", "Signed 2.5 GW of new agreements, including 2.2 GW directly", filed="2024-08-01"))
+        self.assertEqual(s["2.2 GW"], "not load: part of a generation backlog")
+        self.assertEqual(r, {})
+
+
 if __name__ == "__main__":
     unittest.main()

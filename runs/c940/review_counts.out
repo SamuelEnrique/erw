@@ -1,24 +1,24 @@
-                                    1066  table rows
-                                     428  table rows, status asked
+                                    1062  table rows
+                                     427  table rows, status asked
                                       64  table rows, status in study
-                                     331  table rows, status under agreement
+                                     326  table rows, status under agreement
                                       18  table rows, status in service
-                                     207  table rows, status not stated
+                                     209  table rows, status not stated
                                       18  table rows, status none named
                                       65  utilities named in rows with a figure
                                       33  parents with rows
                                       30  rows filed 2022 or 2023
-                                    1018  rows filed 2024 to 2026
-                                     845  rows of the generic reader
-                                    1047  rows found again: yes
-                                     827  generic reader's rows found again in the kept text
+                                    1014  rows filed 2024 to 2026
+                                     841  rows of the generic reader
+                                    1043  rows found again: yes
+                                     823  generic reader's rows found again in the kept text
                                        0  generic reader's rows not found again
                                       18  parents, coverage state none named
                                        1  parents, coverage state not read
                                       33  parents, coverage state rows
                                        0  parents with quarters listed and not read
                                     3910  documents read
-                                    1576  figures not taken
+                                    1580  figures not taken
 7600 MW, filed 2026-05-05, Duke Energy Corp  Duke Energy Corp: asked
                                     none  Duke Energy Corp: in study
                                     none  Duke Energy Corp: under agreement
@@ -65,8 +65,8 @@
                                        6  Part D: parents whose first figure is of 2022
                                        2  Part D: parents whose first figure is of 2023
                                        8  Part D: parents whose first figure is of 2024
-                                      13  Part D: parents whose first figure is of 2025
-                                       4  Part D: parents whose first figure is of 2026
+                                      12  Part D: parents whose first figure is of 2025
+                                       5  Part D: parents whose first figure is of 2026
                                       10  Part E: commissions, not read
                                        6  Part E: commissions, read
                                        3  Part E: commissions, read from held documents
@@ -82,20 +82,20 @@
                                       24  Part E: beside the SEC table, another figure
                                       64  Part E: beside the SEC table, no SEC figure of this stage
                                        4  Part E: beside the SEC table, the same figure
-                                     262  Part F: checks
+                                     260  Part F: checks
                                       26  Part F: EIA-861 2025 retail sales, no
-                                      82  Part F: EIA-861 2025 retail sales, not set beside
+                                      81  Part F: EIA-861 2025 retail sales, not set beside
                                       18  Part F: EIA-861 2025 retail sales, yes
                                        1  Part F: ERCOT approved to energize, disagrees
                                        8  Part F: ERCOT large load, no like figure
                                        1  Part F: Oncor LC&I queue, agrees
                                       78  Part F: datacenter tracker, agrees
                                       42  Part F: datacenter tracker, not set beside
-                                       6  Part F: datacenter tracker, the tracker holds none in the state
+                                       5  Part F: datacenter tracker, the tracker holds none in the state
                                        6  rows of Exelon's 'high probability load', status not stated
                                    asked  AEP's Piketon campus figure 10400 MW
                                    asked  AEP's Piketon campus figure 800 MW
-                                      14  rounds of mends to the reader (mend_reader.py is round 1)
+                                      15  rounds of mends to the reader (mend_reader.py is round 1)
                                       12  rounds of mends before table11
 2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000  Part D: Southern's under agreement by quarter filed
     640 MW, not stated, filed 2022-01-12  Part D: Pinnacle West Capital Corp's first figure
@@ -107,6 +107,7 @@
          293 GW as of 2026-09-30: agrees  Part F: Oncor Electric Delivery asked 293000 MW (2026-11-05) beside oncor_lci_queue (internal)
      9456 MW as of 2026-10-16: disagrees  Part F: Oncor Electric Delivery in service 10000 MW (2026-11-05) beside ercot_large_load_status
                                       48  mend 14: rows of table12 not in table13
+                                       8  mend 15: rows of table14 not in table15
                                        8  rows of chain 900's readers whose first id repeats (the validator's block)
                               none named  coverage state of Central Hudson Gas & Electric Corp
                                 not read  coverage state of El Paso Electric Co
@@ -116,4 +117,5 @@
                                       56  eye6: kept rows that are load
                                        8  tests of mend 13
                                        3  tests of mend 14
-                                     105  tests passed (chain 925's and 940's)
+                                       3  tests of mend 15
+                                     108  tests passed (chain 925's and 940's)

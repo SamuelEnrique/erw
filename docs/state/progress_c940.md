@@ -12,12 +12,20 @@ Review page for Samuel: `docs/reviews/review-2026-12-17-large-load.md`.
 **If this window stops here:** the next window fetches, takes the worktree `erw-c940` (or makes it again from
 `origin/wip/c940-large-load`), reads this file's newest line and goes on with the Part it names. The kept SEC text is
 in `../erw-c925f/runs/c925/raw/` (77 MB, not in git; a copy in this worktree's `runs/c925/raw/`); the internal table
-was written under the lock at 10:16 UTC (C925-2 done); do not write it again unless the table changes. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
-build is `runs/c940/table14/` (written; table13 the same rows) (not in git; `runs/c940/table14.build.out`; build with `--pge` naming the main checkout's
+was written under the lock at 10:16 UTC (C925-2 done) and again at 10:32 UTC from table15 (mend 15); do not write it again unless the table changes. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
+build is `runs/c940/table15/` (written) (not in git; `runs/c940/table15.build.out`; build with `--pge` naming the main checkout's
 `warehouse/output/analysis_internal/pge_data_center_pipeline.csv`, or PG&E's 38 rows from chain 900's slides drop out). If Part D's fetch was cut off, run it again the same way (`runs/c925/sec_fetch.py --worklist runs/c940/partd/worklist_d.csv`, SEC_USER_AGENT from the main checkout's `.env` in the environment): it resumes from `runs/c925/extract/manifest.csv`.
 
 ## State, newest first
 
+- 10:35 UTC (session 26023): Part E's next states. Missouri read from held documents (8 figures, 3 the same as the
+  SEC table's). Indiana read from held documents (1 figure; NIPSCO's 2,400 MW the same). Oregon: one request, no
+  record found by docket number. Not read: West Virginia, Wisconsin and Maryland (their robots files name ClaudeBot),
+  Iowa (all agents) and Wyoming (a session page). 92 commission figures now. Eye read 7 of the table as written:
+  kept 49 of 60 right, dropped 60 of 60. Mend 15 (three narrow faults of it, 3 tests, 108 pass), then table15
+  (1,062 rows, PASS, 823 found again) written under the lock at 10:32 UTC. The coverage sheet and the Part D, E and F
+  sheets were built again on table15. Next: Part E's next states past Oregon (Colorado, Louisiana, North Dakota,
+  Montana, South Dakota, Minnesota by MW), robots and terms first.
 - 10:24 UTC (sessions 26021 and 26022): Parts A to G and the review page done. Part D's fetch ended (1,877
   requests in 869 s, none refused; 5,990 documents). Mend 14 from the 2022 and 2023 rows (105 tests pass). Table13,
   then table14 under the data lock: **C925-2 done**, `warehouse/output/analysis_internal/large_load_utility_filings.csv`
@@ -26,7 +34,8 @@ build is `runs/c940/table14/` (written; table13 the same rows) (not in git; `run
   Review page `docs/reviews/review-2026-12-17-large-load.md` written; every figure counted again by
   `runs/c940/review_counts.py` (`docs/state/c940/review_counts.csv`). Landing row C940-1 (docs only, after the freeze)
   and the C925-2 record in the landing file. Next: Part E's next states (after Georgia, by MW), each site's robots and
-  terms read first.- 10:14 UTC (sessions 26018 to 26020): event ids made unique where a PG&E deck repeats a figure in its two
+  terms read first.
+- 10:14 UTC (sessions 26018 to 26020): event ids made unique where a PG&E deck repeats a figure in its two
   columns (the validator had blocked 8 rows); table11 validates PASS (0 errors, 0 warnings). Part C's write script
   for this machine (`runs/c940/write_internal.sh`, build, found again, validate, then the one copy). Part G's five
   rows in `docs/state/after_freeze.md` (AF-C940-1 to 5). The method note draft extended. Eye read 6

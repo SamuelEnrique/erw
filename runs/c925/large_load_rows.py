@@ -235,6 +235,10 @@ def negated(text, mm):
     if STAGES[1][1].fullmatch(mm.group(0)) and re.search(r"\bsubject to\b[^.;]{0,80}?\b(?:the )?(?:execution|negotiation|signing) of\s+(?:\w+\s+){0,2}$",
                                                          text[max(0, mm.start() - 120):mm.start()], re.I):
         return True  # session 26015: "subject to ... the execution of definitive agreements" (Avista)
+    if STAGES[1][1].fullmatch(mm.group(0)) and re.search(r"\b(?:progress(?:ing)?|work(?:ing)?|mov(?:e|es|ing)|steps?) towards?\s+"
+                                                         r"(?:(?:the\s+)?(?:completion|execution|signing) of\s+)?(?:\w+\s+)?$",
+                                                         text[max(0, mm.start() - 70):mm.start()], re.I):
+        return True  # session 26023 (eye7 K41): "progress toward definitive agreements" (Black Hills)
     return bool(NEG.search(pre)) or (bool(FUTURE.search(pre)) and bool(STAGES[0][1].fullmatch(mm.group(0))))
 
 
@@ -357,6 +361,8 @@ def is_load(words, before, after, prev=False):
             or (re.match(r"\s*\+", after) and re.search(r"(?:requests?|stud(?:y|ies)|customers?|loads?) of\s*$", before, re.I)):
         # session 26007: "future extra-large projects of over 25 MW." (APS, eye2 K30)
         return False, "a threshold, not load"
+    if re.search(r"\bcapacity requests? (?:over|above|exceeding|greater than)\s*$", before, re.I):
+        return False, "a threshold, not load"  # session 26023 (eye7 K53, Portland)
     if re.search(r"(?:customers?|loads?|users?|facilit\w+|operations) (?:of )?(?:less|fewer|smaller) than\s*$", before, re.I):
         return False, "a threshold, not load"  # session 26009
     if re.search(r"\b(?:reduced|lowered|cut|curtailed|decreased)\b[^.;]{0,30}\bby\s*(?:approximately |about |~)?$", before, re.I):
@@ -419,7 +425,7 @@ def is_load(words, before, after, prev=False):
             return False, "not load: " + NOT_LOAD.search(head).group(0)  # session 26021 (Part D, CMS)
     if re.search(r"\bacquisition of\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):  # session 26020 (eye6 K39)
         return False, "not load: an acquisition of a resource"
-    if re.search(r"(?:\bPPAs?|power purchase agreements?|backlog)\b[^.;]{0,40}\bincluding\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
+    if re.search(r"(?:\bPPAs?|power purchase agreements?|backlog|^\s*of new agreements)\b[^.;]{0,40}\bincluding\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
         return False, "not load: part of a generation backlog"  # session 26020 (eye6 K51)
     if re.search(r"\bexceed\w*\b[^.;]{0,40}\bby\s*(?:over\s+|more than\s+|approximately\s+|about\s+|~\s*)?$", before, re.I):
         return False, "a margin over a capability, not load"  # session 26020 (eye6 K37)
