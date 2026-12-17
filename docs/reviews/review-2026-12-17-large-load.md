@@ -41,7 +41,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - **C940-214, figures left out as resources, supply, capacity, forecasts of others and not MW (`runs/c940/probe_ns/nottaken_supply117.out`, table117): 105, all rightly left out; no change.**
   - Resources and capacity: TXNM's approved resource plans (910 to 1,810 MW, twelve filings) and the solar capacity that supplies the Meta data center and two cooperatives; Xcel's "Clean Energy Accelerator Charge for 1,900 MW of clean energy resources" beside its data-center agreement; Black Hills's 2.1 and 2.7 GW of resources serving its project; PJM's procurements of 14.8 GW and 6,800 MW; Avista's RFP for 425 MW; Pinnacle West's ~15 GW, Southern's ~13 GW and Portland's 2,700 to 3,700 MW of resources; DTE's "up to ~1 GW of existing capacity" and "retiring 3 GW of capacity"; Entergy's "power island equipment" of 4.5 GW; CMS's 2.5 GW of demand-side resources.
   - Another body's forecasts: ERCOT's 152, 85, 41 and 24 GW (Sempra, 7 May 2024); SCE's 10-year load forecast; Con Edison's "exceed current capabilities by over 50 MW".
-  - Not MW: Exelon's "~40%" and "~45% with TSAs" and its collateral, FirstEnergy's "over 40 new large load studies", its rates "per 1 GW".
+  - Not MW: Exelon's "~40%" and "~45% with TSAs" and its collateral, FirstEnergy's "over 40 new large load studies" and its "~$250M of transmission network upgrades for each 1 GW" (three decks).
 
 ## 17:14 UTC
 
