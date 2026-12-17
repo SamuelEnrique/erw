@@ -73,5 +73,31 @@ class TestMendThirteen(unittest.TestCase):
         self.assertEqual(r["17,500"]["x_service_date_words"], "")
 
 
+class TestMendFourteen(unittest.TestCase):  # session 26021: the 2022 and 2023 filings Part D added, read by eye
+    def test_generation_for_a_data_center_is_not_load(self):  # PNM's 10-Qs and 10-Ks (TXNM)
+        _, s = read(find("txnm", "1.9 MW to supply energy to Columbus Electric Cooperative"))
+        self.assertEqual(s["1.9 MW"], "not load: supply energy")
+        _, s = read(find("txnm", "renewable resources totaling 1,440 MW to serve retail customers and a data center"))
+        self.assertTrue(s["1,440 MW"].startswith("not load: "))
+        _, s = read(find("txnm", "aggregated to 658 MW, 230 MW, and 11 MW"))
+        self.assertTrue(s["658 MW"].startswith("not load: "))
+        r, s = read(find("txnm", "The first 50 MW of these facilities began commercial operations"))
+        self.assertEqual(r, {})
+
+    def test_storage_and_demand_side_resources_are_not_load(self):  # CMS's slides of 2 February 2023
+        r, s = read(find("cms", "230 MW of incremental load", filed="2023-02-02"))
+        self.assertEqual(s["550 MW"], "not load: storage")
+        self.assertTrue(s["2.5 GW"].startswith("not load: demand"))
+        self.assertEqual(r["230"]["status"], "not stated")
+
+    def test_size_rules_are_thresholds(self):
+        _, s = read(find("idacorp", "large load service requirements in excess of 20 MW"))  # Idaho Power's 10-K of 17 February 2022
+        self.assertEqual(s["20 MW"], "a threshold, not load")
+        _, s = read(find("idacorp", "cryptocurrency mining operations smaller than 20 MW"))
+        self.assertEqual(s["20 MW"], "a threshold, not load")
+        _, s = read(find("pinnacle", "future extra-large projects (over 25 MW)"))  # APS's 10-Q of 4 May 2023
+        self.assertEqual(s["25 MW"], "a threshold, not load")
+
+
 if __name__ == "__main__":
     unittest.main()

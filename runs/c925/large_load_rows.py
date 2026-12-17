@@ -63,14 +63,14 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
 ]
 STAGES = [(c, re.compile(p, re.I)) for c, p in STAGES]
 STAGES[1] = ("under agreement", re.compile(STAGES[1][1].pattern.replace(r"\bE?S?S?As?\b(?=\W)|", r"\bE?SS?As?\b|"), re.I))
-LOAD = re.compile(r"\bload\b|loads\b|(?<!-)\bdemand(?! response)|inquir\w*|data[- ]cent|hyperscal|customers?|requests?|pipeline|campus|facilit|(?:load|power|energy|service|electric) requirements?|"
+LOAD = re.compile(r"\bload\b|loads\b|(?<!-)\bdemand(?! response)(?!\s*-\s*side)|inquir\w*|data[- ]cent|hyperscal|customers?|requests?|pipeline|campus|facilit|(?:load|power|energy|service|electric) requirements?|"
                   r"\binterest\b|opportunit|\bprojects?\b|growth|LC&I|commercial and industrial|service provided|capacity commitment", re.I)
 NOT_LOAD = re.compile(r"generat\w*|solar|wind|batter\w*|storage|nuclear|natural gas|gas[- ]fired|combined[- ]cycle|combustion|"
                       r"turbine|plant|resources?(?! to serve)|renewable|transmission capacity|transmission lines?|\bkV\b|peak(?! data[- ]cent)|"
                       r"nameplate|PPA|power purchase|capacity (?:of|from)|reactor|SMR|fuel cell|"
                       r"threshold|minimum|demand response|\bCCGTs?\b|\bRFPs?\b|requests? for proposals|backlog|"
                       r"combined heat and power|\bCHP\b|\bTEEEF\b|emergency (?:electric )?energy facilit\w*|charging|"
-                      r"NextEra Energy Resources|new projects placed (?:into|in) service|\bownership\b|existing capacity|\binitiative\b|\bequipment\b", re.I)
+                      r"NextEra Energy Resources|new projects placed (?:into|in) service|\bownership\b|existing capacity|\binitiative\b|\bequipment\b|supply energy|commercial operations?|demand\s*-\s*side", re.I)
 THRESH_AFTER = re.compile(r"\s*(?:\(\s*(?:MW|GW)s?\s*\))?\s*(?:or|and) (?:greater|more|larger|above|higher)\b", re.I)
 THRESH_BEFORE = re.compile(r"(?:demanding|exceeding|threshold of|defined as|definition of|loads? (?:over|above)|(?:greater|larger) than)\b[^.]{0,15}$", re.I)
 THRESH_NOUN = re.compile(r"(?:loads?|customers?|projects?|facilit\w+|requests?|sites?)\s+(?:(?:of|over|above|at|with|using|requiring|needing)\s*)?$", re.I)
@@ -321,7 +321,7 @@ THRESH_BAND = re.compile(r"\bbetween\s+[\d.,]+\s*(?:MWs?|GWs?|megawatts?|gigawat
 # "from 1 GW+", "from our previously disclosed pipeline of more than 1 GW"; not "from data centers and approximately 19 GW"
 EARLIER_FROM = re.compile(r"\bfrom\s+(?:(?:our|the|its|a)\s+(?:previously\s+\w+\s+)?(?:[\w&-]+\s+){0,2}of\s+)?"
                           r"(?:more than|over|approximately|about|nearly|~)?\s*$", re.I)
-THRESH_PAREN = re.compile(r"(?:customers?|loads?|stud(?:y|ies)|facilit\w+|users?|rates?|tariffs?|class)\s*\(\s*(?:>|>=|\u2265|over|above)?\s*$", re.I)
+THRESH_PAREN = re.compile(r"(?:customers?|loads?|stud(?:y|ies)|facilit\w+|users?|rates?|tariffs?|class|projects?)\s*\(\s*(?:>|>=|\u2265|over|above)?\s*$", re.I)
 THRESH_WORD = re.compile(r"\bthreshold\b[^.;]{0,60}$|\bmaximum (?:monthly )?(?:demand|load) (?:of|above|over)\s*$|"
                          r"customers? with (?:a )?(?:peak |maximum )?(?:demand|loads?) (?:of|over|above|greater than|exceeding)\s*$", re.I)
 THRESH_PLUS = re.compile(r"\s*\+\s*\)?\s*(?:large[- ])?(?:loads?|customers?|users?|facilities)\b", re.I)
@@ -357,7 +357,7 @@ def is_load(words, before, after, prev=False):
             or (re.match(r"\s*\+", after) and re.search(r"(?:requests?|stud(?:y|ies)|customers?|loads?) of\s*$", before, re.I)):
         # session 26007: "future extra-large projects of over 25 MW." (APS, eye2 K30)
         return False, "a threshold, not load"
-    if re.search(r"(?:customers?|loads?|users?|facilit\w+) (?:of )?(?:less|fewer|smaller) than\s*$", before, re.I):
+    if re.search(r"(?:customers?|loads?|users?|facilit\w+|operations) (?:of )?(?:less|fewer|smaller) than\s*$", before, re.I):
         return False, "a threshold, not load"  # session 26009
     if re.search(r"\b(?:reduced|lowered|cut|curtailed|decreased)\b[^.;]{0,30}\bby\s*(?:approximately |about |~)?$", before, re.I):
         return False, "a change from an earlier figure"  # session 26009
@@ -404,6 +404,19 @@ def is_load(words, before, after, prev=False):
     if CHANGE_BEFORE.search(before) or (re.search(r"\b(?:up|down)\s+(?:approximately|about|over|more than|nearly|~)?\s*$", before)
                                         and re.match(r"\s*(?:\(\s*(?:MW|GW)s?\s*\)\s*)?(?:since|from|over|compared|versus|vs\b|year)", after)):
         return False, "a change from an earlier figure"
+    if re.match(r"[^.;]{0,40}?\b(?:began|begin|begins|commenced|entered) commercial operations?\b", after, re.I):
+        return False, "not load: a facility's commercial operation"  # session 26021 (Part D, PNM)
+    if re.search(r"\brequirements?\s+(?:in excess of|to exceed)\s*$", before, re.I):  # session 26021 (Part D, Idaho Power)
+        return False, "a threshold, not load"
+    tail8 = " ".join(re.findall(r"[A-Za-z&'-]+", before)[-9:])
+    if re.search(r"\b(?:totaling|totalling|aggregated to|aggregating)\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I) \
+            and NOT_LOAD.search(tail8) and not re.search(r"\bload|demand|data[- ]cent|customers?\b", tail8, re.I):
+        return False, "not load: " + NOT_LOAD.search(tail8).group(0)  # session 26021 (Part D, PNM)
+    op = before.rfind("(")
+    if op >= 0 and ")" not in before[op:] and len(before) - op <= 40:
+        head = " ".join(re.findall(r"[A-Za-z&'-]+", before[:op])[-5:])
+        if NOT_LOAD.search(head) and not re.search(r"\bload|demand|data[- ]cent|customers?\b", head, re.I):
+            return False, "not load: " + NOT_LOAD.search(head).group(0)  # session 26021 (Part D, CMS)
     if re.search(r"\bacquisition of\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):  # session 26020 (eye6 K39)
         return False, "not load: an acquisition of a resource"
     if re.search(r"(?:\bPPAs?|power purchase agreements?|backlog)\b[^.;]{0,40}\bincluding\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
