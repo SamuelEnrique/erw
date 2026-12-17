@@ -12,12 +12,16 @@ Review page for Samuel: `docs/reviews/review-2026-12-17-large-load.md`.
 **If this window stops here:** the next window fetches, takes the worktree `erw-c940` (or makes it again from
 `origin/wip/c940-large-load`), reads this file's newest line and goes on with the Part it names. The kept SEC text is
 in `../erw-c925f/runs/c925/raw/` (77 MB, not in git; a copy in this worktree's `runs/c925/raw/`); the internal table
-was written under the lock at 10:16 UTC (C925-2 done) and again at 10:32 UTC (table15, mend 15) 10:38 UTC (table16, mend 16) 10:41 UTC (table17, mend 17), 10:44 UTC (table18, mend 18), 10:48 UTC (table19, mend 19), 10:50 UTC (table20, mend 20), 10:53 UTC (table21, mend 21) and 10:56 UTC (table22, mend 22); do not write it again unless the table changes. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
-build is `runs/c940/table22/` (written) (not in git; `runs/c940/table22.build.out`; build with `--pge` naming the main checkout's
+was written under the lock at 10:16 UTC (C925-2 done) and again at 10:32 UTC (table15, mend 15) 10:38 UTC (table16, mend 16) 10:41 UTC (table17, mend 17), 10:44 UTC (table18, mend 18), 10:48 UTC (table19, mend 19), 10:50 UTC (table20, mend 20), 10:53 UTC (table21, mend 21), 10:56 UTC (table22, mend 22) and 11:00 UTC (table23, mend 23); do not write it again unless the table changes. The mended reader is `runs/c925/large_load_rows.py` on this branch; the latest table
+build is `runs/c940/table23/` (written) (not in git; `runs/c940/table23.build.out`; build with `--pge` naming the main checkout's
 `warehouse/output/analysis_internal/pge_data_center_pipeline.csv`, or PG&E's 38 rows from chain 900's slides drop out). If Part D's fetch was cut off, run it again the same way (`runs/c925/sec_fetch.py --worklist runs/c940/partd/worklist_d.csv`, SEC_USER_AGENT from the main checkout's `.env` in the environment): it resumes from `runs/c925/extract/manifest.csv`.
 
 ## State, newest first
 
+- 11:01 UTC (session 26023): eye read 9 of table22 (kept 46 of 60, dropped 60 of 60); mend 23 (4 rules, 4 tests; 129
+  pass); table23 (1,034 rows, 795 found again, PASS) written under the lock at 11:00 UTC; method draft gains the
+  targeted reads and the fourth draw; landing row C940-10. Next: Part E's last allowed states (North and South
+  Dakota: robots allow) for figures, if any document can be named by docket; else a length pass on the review page.
 - 10:57 UTC (session 26023): AES and NextEra rows read for generation (33; 7 not load); mend 22 (5 rules, 4 tests;
   125 pass); table22 (1,045 rows, 806 found again, PASS) written under the lock at 10:56 UTC; landing row C940-9.
   Next: eye read 9 of table22 (fresh draw, seed 9409), to measure the reading after mends 18 to 22.

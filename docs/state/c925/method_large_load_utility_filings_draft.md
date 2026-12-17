@@ -150,6 +150,13 @@ A third fresh draw, after two narrow changes from the second: 50 of 60 rows righ
 out (the one missed figure, 12 GW in advanced discussions, sits beside a figure of interest the same document gives).
 Most rows not right take their stage from words that belong to another part of a slide.
 
+Then four targeted reads rather than draws: every row whose stage came from the sentence before (52; 19 not right),
+every row whose stage came from the figure before it (107; 12 not right), the "not stated" rows with a stage word
+nearby (23; 12 not right) and the rows of two companies that sell generation (33; 7 not load). After narrow changes
+from each, a fourth fresh draw: 46 of 60 rows right, and 60 of 60 sentences rightly left out. The rows not right are
+again mostly slides: a quarter's studied and energized load set side by side, a generation total beside a data-center
+note, a storage opportunity. A reader of the table should take a slide's row with its words, not alone.
+
 ## What it is not
 
 - **Not a sum.** No figure is added to another: not across utilities, not across stages, not across quarters (Samuel's

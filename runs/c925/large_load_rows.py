@@ -53,7 +53,7 @@ STAGES = [  # (class, pattern); the nearest match to the figure wins
                         r"\bcommitments from customers\b|"  # session 26023 (eye7 K30, AEP)
                         r"\bcustomer agreements?\b|"  # session 26023 (notstated_scan N1, N2: AEP's 24 GW)
                         r"\(the [\"\u201c]?[A-Z][\w&.-]*(?: [A-Z][\w&.-]*)? (?:Contract|Agreement)[\"\u201d]?\)|"  # 26023 (N18: "(the \"Microsoft Contract\")")
-                        r"under agreement|reached an agreement|entered into (?:an? |the )?(?:[\w-]+ ){0,2}agreements? with|\bsigned (?=in (?:19|20)\d\d|YTD)|"
+                        r"under agreement|reached (?:an )?agreement|\bapproved and construction (?:started|underway|initiated)\b|entered into (?:an? |the )?(?:[\w-]+ ){0,2}agreements? with|\bsigned (?=in (?:19|20)\d\d|YTD)|"
                         r"large[- ]load contracts?|backed by (?:\w+ ){0,2}(?:agreements?|contracts?)|"
                         r"approved (?:\w+ )?(?:agreements?|contracts?)|data cent\w* contracts?|"
                         r"agreements? in (?:\w+ ){0,2}approval process|(?:have|has) contracts? with"),
@@ -289,6 +289,8 @@ def stage_of(before, after, s, ctx, pos=None, others=(), prev_fig=False, next_fi
         h = a if (a and (not b or a[0] <= b[0])) else b
         if a and b and h is a and BULLET_SYM.search(after[:a[0]]) and not BULLET_SYM.search(before[len(before) - b[0]:]):
             h = b  # session 26023 (eye8 K45): the stage of the figure's own bullet, not the next bullet's
+        elif a and b and h is b and BULLET_SYM.search(before[len(before) - b[0]:]) and not BULLET_SYM.search(after[:a[0]]):
+            h = a  # session 26023 (eye9 K19, K33): the stage of the figure's own bullet, not the bullet's before it
         return h[1], h[2], "the sentence"
     tail = before[cut_b[-1]:] if cut_b else before
     if inherit and inherit[0] != "not stated" and not (pos is not None and BULLET_SYM.search(before) and in_fig_bullet(s, pos - len(before), fb)) and \
@@ -443,6 +445,8 @@ def is_load(words, before, after, prev=False):
     if re.match(r"\s*(?:\(\w+\)\s*)?of new (?:generation )?capacity to (?:our|its|the) (?:operating )?portfolio", after, re.I) \
             or re.search(r"\bcompleted (?:the )?construction of\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
         return False, "not load: generation added or built"  # session 26023 (G2, G13: AES)
+    if re.search(r"\bgeneration additions\b[^.;]{0,160}$", before, re.I):
+        return False, "not load: generation additions"  # session 26023 (eye9 K15, K34, K55: DTE)
     if re.search(r"(?:^|[.;:]\s*|\b)Assumes\s+(?:an?\s+)?$", before):
         return False, "a hypothetical, not load"  # session 26023 (G30: "Assumes 5,000 MW project")
     if re.search(r"\bexceed\w*\b[^.;]{0,40}\bby\s*(?:over\s+|more than\s+|approximately\s+|about\s+|~\s*)?$", before, re.I):
@@ -618,6 +622,9 @@ def rows_of(rec, ops, ul, par):
                 and re.search(r"\b(?:was|were) approved\b", after):
             cls, stage_words = "under agreement", "approved"  # "an electric service agreement request ..., which was approved" (MDU, K2)
         prev_stage = (cls, stage_words, stage_basis)
+        # (after prev_stage: the next figure does not take this stage, "~3 GW" of further opportunities)
+        if cls != "under agreement" and re.search(r"\bapproved\s+(?:~\s*)?$", before) and re.match(r"\s*(?:[\w&.-]+\s+){0,2}(?:agreement|contract)s?\b", after, re.I):
+            cls, stage_words, stage_basis = "under agreement", "approved", "the sentence"  # 26023: "the approved 1.4 GW Oracle agreement" (DTE)
         date_words = year = ""
         for dm in DATE.finditer(after):
             if BULLET_SYM.search(after, 0, dm.start()):

@@ -204,5 +204,24 @@ class TestMendTwentyTwo(unittest.TestCase):  # session 26023, generation taken a
         self.assertNotIn("5,000", r)
 
 
+class TestMendTwentyThree(unittest.TestCase):  # session 26023, eye read 9 (runs/c940/eye9)
+    def test_generation_additions_are_not_load(self):  # DTE's slides of 30 October 2025 (K15)
+        r, _ = read(find("dte", "2026 - 2032 generation additions", filed="2025-10-30"))
+        self.assertNotIn("12", r)
+
+    def test_reached_agreement_is_under_agreement(self):  # CMS's slides of 31 July 2025 (K32)
+        r, _ = read(find("cms", "Reached agreement with large data center", filed="2025-07-31"))
+        self.assertEqual(r["1"]["status"], "under agreement")
+
+    def test_the_stage_of_the_figures_own_bullet(self):  # DTE's slides of 23 March 2026 (K19)
+        r, _ = read(find("dte", "1.4 GW Oracle data center (in plan) approved and construction started", filed="2026-03-23"))
+        self.assertEqual(r["1.4"]["status"], "under agreement")
+
+    def test_the_approved_agreement_beside_a_figure(self):  # DTE's slides of 23 March 2026
+        r, _ = read(find("dte", "(above the approved 1.4 GW Oracle agreement)", filed="2026-03-23"))
+        self.assertEqual(r["1.4"]["status"], "under agreement")
+        self.assertEqual(r["3"]["status"], "asked")  # the "~3 GW" after it keeps its own stage
+
+
 if __name__ == "__main__":
     unittest.main()
