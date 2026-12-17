@@ -34,6 +34,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:20 UTC
+
+- **C940-178, the same figure in several filings read to different statuses (`runs/c940/status_drift.py`, table113): 7 groups, all as the documents say; no change.**
+  - The change is the documents': NorthWestern's letters of intent that became development agreements (Sabey's 50 MW, Atlas Power's 75 MW, the 150 and 250 MW customer) and MDU's 180 MW Applied Digital agreement, in service from the 10-Q of 8 May 2025 ("began to provide power").
+  - DTE's 4 GW of opportunities: asked in all nine filings; only the label of the kind differs (the words before it, or the sentence).
+  - Otter Tail's 100 MW: two filings, two descriptions of the customer (crypto mining, February 2022; a builder of data centers that "support Bitcoin mining", May 2022), as C940-175.
+- Probes run again on table113: not-stated rows with stage words 10 of 162, as before; unseen figures and unseen sentences 0; unkeyed sentences 51, the same as read (C940-167).
+- Part E: all 51 commissions are in `docs/state/c940/part_e_sites.csv` (the last eight at 13:31 UTC); no state is left.
+
 ## 16:17 UTC
 
 - **C940-177, eye read 56 (table113, seed 94056, `runs/c940/eye56/`): no change.**
