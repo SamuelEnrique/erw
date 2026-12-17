@@ -35,6 +35,15 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:30 UTC
+
+- **C940-188, service dates and states against the figure (table113): no change.**
+  - Service-date words: in all 192 rows that have them, the words stand within 100 characters of the figure (`runs/c940/date_window.py`).
+  - States "named in the sentence": 49 of 153 are named more than 150 characters from the figure (`runs/c940/state_window.py`). All 49 are right:
+    - the state is in the company's name at the head of the sentence (Ameren Missouri, AES Indiana, AEP Texas, PPL's "In Pennsylvania");
+    - or in the slide's title or closing line ("Sempra Texas", WEC's Wisconsin slides, NorthWestern's "existing Montana tariffs", CMS's "across Michigan", Black Hills's "our innovative tariff in Wyoming").
+  - One of the 49 takes its state from a project's name: Black Hills's "3 GW+ of data center load requests" (5 November 2025) reads WY from "Ready Wyoming transmission expansion project". It is right by Black Hills's later words ("Our pipeline exceeds 3 GW ... in Wyoming", 4 February 2026), and it is the case Known limits already names (a state inside a name counts).
+
 ## 16:29 UTC
 
 - **C940-187, the stage against the figure's own window (`runs/c940/status_window.py`, table113): 42 rows, all right or Known limits; no change.** The probe lists rows whose 60 characters either side hold one other stage's words and none of their own.
