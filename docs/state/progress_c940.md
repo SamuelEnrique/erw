@@ -18,6 +18,7 @@ build is `runs/c940/table84/` (written) (not in git; `runs/c940/table84.build.ou
 
 ## State, newest first
 
+- 16:21 UTC (session 26023): what writing table113 changes, previewed aside (C940-179): 974 rows; Part D first figures of IDACORP and ConEd go (not data centers), Otter Tail's moves to May 2022. Table113 waits for the lock. If this window stops here: write table113 by the same command with `runs/c940/table113` and "mends 85 to 113".
 - 16:20 UTC (session 26023): status drift across filings, 7 groups, all as the documents say; probes clean on table113 (C940-178). Part E has no state left. Table113 waits for the lock. If this window stops here: write table113 by the same command with `runs/c940/table113` and "mends 85 to 113".
 - 16:17 UTC (session 26023): eye read 56 on table113: kept 53/60 right, 7 Known limits; dropped 60/60; no change. Table113 waits for the lock. If this window stops here: write table113 by the same command with `runs/c940/table113` and "mends 85 to 113".
 - 16:15 UTC (session 26023): Exelon, PG&E and FirstEnergy read; every company now read whole (C940-165 to C940-176), no change. Table113 waits for the lock. If this window stops here: write table113 by the same command with `runs/c940/table113` and "mends 85 to 113".

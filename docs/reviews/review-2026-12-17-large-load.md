@@ -34,6 +34,17 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 16:21 UTC
+
+- **C940-179, what the next write changes (table84, written at 14:32 UTC, to table113, mends 85 to 113): sheets built aside in `runs/c940/preview113/`; nothing written.**
+  - Rows: 1,004 to 974 (under agreement 369 to 367, asked 364 to 355, not stated 179 to 162, in study 46 to 45, in service 27 to 26, none named 19 as before); 32 parents with rows, as before.
+  - Part D's first figures (`part_d_first.csv`): 3 of 53 parents change. Part D leaves out rows read "not data centers" (its filter since session 26018), so after mend 112:
+    - IDACORP has no first figure: its one figure, 2,000 MW of interest from cryptocurrency mining (2022), is not data centers.
+    - ConEd has no first figure: its one figure, the Port Authority Bus Terminal's 47 MW, is not data centers.
+    - Otter Tail's first moves from the crypto miner's 100 MW (15 February 2022, under agreement) to the data-center builder's 100 MW (3 May 2022, not stated).
+    The other lines that differ change only in counts.
+  - Part D by quarter: 305 to 292 lines. Part F's check sheet: 252 to 245 lines (89 lines differ). Part E's commission facts: no change.
+
 ## 16:20 UTC
 
 - **C940-178, the same figure in several filings read to different statuses (`runs/c940/status_drift.py`, table113): 7 groups, all as the documents say; no change.**
