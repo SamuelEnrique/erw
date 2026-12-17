@@ -161,6 +161,17 @@ Then the figure each parent shows per stage (the latest filing's largest single 
 among them Duke's 7.6 GW, which is secured under electric service agreements, read as asked before. A fifth fresh
 draw after that: 55 of 60 rows right, and 58 of 60 sentences rightly left out (both misses mended).
 
+Then every row read whole, status by status: in study (44 rows, 38 right), in service (19, all right), the "asked"
+rows by their stage words (requests, letters of intent, queues and negotiations: 174, 155 right; pipelines,
+applications and intake: 135, 125 right), all 365 "under agreement" rows (356 right) and the 184 "not stated" rows
+(175 right). The narrow changes these reads brought: generation that "could support" load is not load; energy
+contracts submitted to a commission for approval are under agreement; requests for engineering under way at the
+customer's expense are in study; a year's data-center peak load is in service and a year's large load studies are in
+study; a slide's dated headlines do not lend one another their stage; a state's demand, contracted and pipeline
+together, is not stated; an average data-center size is not load; and agreements to sell power to data-center
+companies, beside a power purchase backlog, are not load. Each of the 18 parents that name none was checked against
+every document read for it: none gives a figure of its own load.
+
 ## What it is not
 
 - **Not a sum.** No figure is added to another: not across utilities, not across stages, not across quarters (Samuel's
