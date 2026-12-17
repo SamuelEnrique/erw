@@ -81,7 +81,9 @@ with the SEC connector's contact string to read.
    such as "approximately", "over", "up to" and "~" in `x_qualifier`, also when "another" or "an additional" stands
    between them and the figure ("up to another 3 GW"). A range ("5-6 GW", "ranging from approximately 2.9
    to 3.9 gigawatts", "5 to 6 GW by 2035") gives its upper figure, and `x_qualifier` says "range from" its low end;
-   "growing from 5 to 47 MW" is a change, not a range.
+   "growing from 5 to 47 MW" is a change, not a range. A "+" after the figure ("6.5+ GW") is kept as the qualifier
+   "+"; one before it, as in FirstEnergy's deck of 8 November 2024 ("estimated at +17,500MW", "of +4,000MW, with
+   +1,100MW under agreement"), is the slide's sign of added load, not a bound, and no qualifier is kept for it.
 4. **The stage, in the filing's own words.** The stage words that belong to the figure are the closer of the first
    after it and the last before it, inside its own part of the sentence (up to the next figure). Words between two
    figures are the earlier one's up to the last comma, "and", "including" or "with" between them, and the later one's
