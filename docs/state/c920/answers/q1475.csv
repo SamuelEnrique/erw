@@ -1,5 +1,5 @@
 # Chain 920, q1475: In how many states did employment in nonresidential building construction grow 25% or more from 2012 to 2023, and where the most?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:52:52Z
 # Careful: The Census Bureau's County Business Patterns, nonresidential building construction (NAICS 2362): employment by state (and the District of Columbia). A state counts when its 2023 employment is 25% or more above its 2012 employment. The table does not say what was built.
 # census_cbp_construction_annual: Retrieved: 20261126T114852Z (UTC) by warehouse/connectors/census_cbp_construction.py; the latest file retrieved 2026-10-24T00:25:35Z
 # census_cbp_construction_annual: Source: census:cbp_state_construction U.S. Census Bureau, County Business Patterns, state files, https://www2.census.gov/programs-surveys/cbp/datasets/

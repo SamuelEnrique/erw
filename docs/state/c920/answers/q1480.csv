@@ -1,5 +1,5 @@
 # Chain 920, q1480: On how many days from 1 to 15 December 2026 did America's batteries (the lower 48) discharge more than on any day of the same span of 2025?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:52:52Z
 # Careful: The ERW's battery daily cycle from EIA-930's hourly battery output for the lower 48 (EIA's US48 total): energy discharged each Eastern day, MWh. The table keeps only complete days that ended at least 48 hours before its run; 2026 holds 1 to 11 December (the missing days are named). EIA-930's battery output is what balancing authorities report.
 # storage_daily_cycle: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # storage_daily_cycle: Retrieved: 20261216T083421Z (UTC) by warehouse/derived/storage_daily_cycle.py

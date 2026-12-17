@@ -1,5 +1,5 @@
 # Chain 920, q1470: In which year did the most MW withdraw from the CAISO, ERCOT and SPP queues, and how much withdrew in 2025?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:52:52Z
 # Careful: The ERW's summary of CAISO's and SPP's interconnection queues from their own snapshots of October 2026: MW of requests withdrawn, by the year of withdrawal the queues give. ERCOT's queue holds no withdrawals in the summary, so ERCOT is not counted and the question is answered for CAISO and SPP only. Full years run to 2025; 2026 runs to the snapshots. One snapshot a grid: a request that left the list before it is counted only by the date the queue gives.
 # iso_queue_snapshot_summary: Retrieved: 20261106T083533Z (UTC), computed from the tables held; no request was made.
 # iso_queue_snapshot_summary: Source: the ISOs' interconnection queues as gridstatus reads them (CAISO, ERCOT, SPP)

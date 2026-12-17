@@ -1,5 +1,5 @@
 # Chain 920, q1463: How much wind power did SPP's grid curtail from 1 to 14 December 2026, against the same days of each year from 2014?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:52:52Z
 # Careful: SPP's wind and solar curtailment reports, wind curtailed (the table's curtailed_wind_mwh), MWh, by Central day, in SPP's own balancing area (spp:SPP); its western area (SWPW) is given apart and is small. 1 to 14 December; every year from 2014 holds all 14 days. Set beside the wind SPP made (EIA-930's hourly wind output for SWPP, Central days, from 2018), the share curtailed is the curtailed MWh over the curtailed and the made summed: the ERW's sum of two publishers' figures, not a figure either gives.
 # spp_curtailment_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # spp_curtailment_daily: Retrieved: 20261216T083219Z (UTC) by warehouse/connectors/curtailment.py

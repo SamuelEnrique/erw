@@ -405,7 +405,7 @@ def main():
     # ================= BX2. America's grid over the years
     T = "subregion_demand_growth"
     d = read(T, usecols=SER + ["node"]); d = S(d, ["entity", "variable", "ts_utc", "node"]); d["v"] = num(d.value)
-    d = d[(d.variable == "avg_mw") & d.ts_utc.str[:4].isin(["2019", "2025"]) & d.v.notna()]
+    d = d[(d.variable == "avg_mw") & d.ts_utc.str[:4].isin([str(y) for y in range(2019, 2026)]) & d.v.notna()]
     SG = {(e, t[:4]): float(v) for e, t, v in zip(d.entity, d.ts_utc, d.v)}; NODE = dict(zip(d.entity, d.node))
     both = sorted({e for (e, y) in SG if (e, "2019") in SG and (e, "2025") in SG})
     rows = [row(T, e, "avg_mw", f"{y}-01-01T00:00:00Z", SG[(e, y)], f"{NODE[e]}: average demand, {y} (MW)", f"{e} {y}") for e in both for y in ("2019", "2025")]
@@ -418,6 +418,11 @@ def main():
     for i, e in enumerate(sorted(gr, key=lambda k: (-gr[k], k))[:3]):
         set_("q1469", f, f"top{i + 1}", e); set_("q1469", f, f"top{i + 1}_pct", gr[e]); set_("q1469", f, f"top{i + 1}_mw_2025", SG[(e, "2025")])
         set_("q1469", f, f"top{i + 1}_mw_2019", SG[(e, "2019")])
+        for y in ("2020", "2021", "2022", "2023", "2024"):
+            set_("q1469", f, f"top{i + 1}_mw_{y}", SG[(e, y)])
+            rows.append(row(T, e, "avg_mw", f"{y}-01-01T00:00:00Z", SG[(e, y)], f"{NODE[e]}: average demand, {y} (MW)", f"{e} {y}"))
+    for i, e in enumerate(sorted(gr, key=lambda k: (-gr[k], k))[:10]):
+        set_("q1469", f, f"rank{i + 1}", e); set_("q1469", f, f"rank{i + 1}_pct", gr[e])
     A["q1469"]["sentence"] = (f"Average demand grew 10% or more from 2019 to 2025 in {f['count_10']} of the {f['held']} EIA sub-regions held, and fell in "
                               f"{f['count_fell']}; the most was {f['top1_pct']:.0f}% in the {NODE[f['top1']].split(' (')[0]}, then {f['top2_pct']:.0f}% in the "
                               f"{NODE[f['top2']].split(' (')[0]} and {f['top3_pct']:.0f}% in the {NODE[f['top3']].split(' (')[0]} "
@@ -570,6 +575,15 @@ def main():
         for c, k2 in (("x_bess_pv_ratio", "ratio"), ("x_bess_adder_usd_mwh_stored", "stored"), ("x_bess_adder_usd_mw_month", "mw_month")):
             xs = [float(x) for x in num(g[c]) if x == x]
             set_("q1476", f, f"median_{k2}_{nm_}", float(statistics.median(xs))); set_("q1476", f, f"n_{k2}_{nm_}", len(xs))
+    for yy, g in d.groupby(d.event_date.str[:4]):
+        set_("q1476", f, f"n_y{yy}", len(g)); set_("q1476", f, f"median_y{yy}", float(statistics.median(list(g.v))))
+        mm_ = [float(x) for x in num(g.x_bess_adder_usd_mw_month) if x == x]; ra_ = [float(x) for x in num(g.x_bess_pv_ratio) if x == x]
+        set_("q1476", f, f"median_mw_month_y{yy}", float(statistics.median(mm_))); set_("q1476", f, f"median_ratio_y{yy}", float(statistics.median(ra_)))
+    for e, t, v, r_ in zip(d.event_id, d.event_date, num(d.x_bess_adder_usd_mw_month), num(d.x_bess_pv_ratio)):
+        if v == v:
+            rows.append(row(T, e, "bess_adder_usd_mw_month", f"{t[:10]}T00:00:00Z", float(v), f"{e}: battery adder per MW of battery a month, signed {t[:10]} (real 2024 USD)", f"mw_month {e}"))
+        if r_ == r_:
+            rows.append(row(T, e, "bess_pv_ratio", f"{t[:10]}T00:00:00Z", float(r_), f"{e}: battery-to-solar ratio, signed {t[:10]}", f"ratio {e}"))
     A["q1476"]["sentence"] = (f"In solar-plus-battery PPAs signed from 2022 the battery added a median ${f['median_from2022']:.2f} to each MWh of solar (in 2024 "
                               f"dollars), against ${f['median_before2022']:.2f} in those signed before ({f['n_from2022']} and {f['n_before2022']} PPAs; means "
                               f"${f['mean_from2022']:.2f} and ${f['mean_before2022']:.2f}).")

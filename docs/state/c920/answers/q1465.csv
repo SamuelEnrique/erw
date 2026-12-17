@@ -1,5 +1,5 @@
 # Chain 920, q1465: How much generation was out of service on average in SPP and in CAISO from 1 to 15 December 2026, against the same days of each year held?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:52:52Z
 # Careful: Generation out of service each hour, MW, as SPP (its Total line) and CAISO (curtailed and non-operational generators, planned and forced, the ERW's hourly weighting of CAISO's report) publish it; the mean over the hours held of 1 to 15 December, UTC days. SPP's hours are held from 2026 only for these days; CAISO's from 2021. The two grids count outages differently, so each is set against its own past, not the other.
 # generation_outages_hourly: Retrieved: 20261217T050008Z (UTC) by warehouse/connectors/grid_outages.py
 # generation_outages_hourly: Source: spp:CAP-GEN-OUTAGE Southwest Power Pool (SPP), Capacity of Generation on Outage, https://portal.spp.org/pages/capacity-of-generation-on-outage; caiso:CURTAILED-NONOP-GEN California Independent System Operator (CAISO), Curtailed and Non-Operational Generator Prior Trade Date Report, https://www.caiso.com/documents/curtailed-non-operational-generator-prior-trade-date-report-20261118.xlsx

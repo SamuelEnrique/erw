@@ -1,5 +1,5 @@
 # Chain 920, q1467: How many MW of batteries were operating in CAISO's area in EIA-860M's newest list, against those operating by the end of 2024 and of 2025?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:52:52Z
 # Careful: The ERW's battery list from EIA-860M's newest monthly inventory (the list the table was last built from): each battery generator's nameplate MW, status and operating year. CAISO's area is the balancing authority EIA gives as CISO; California the state. The MW by the end of 2024 and 2025 are the units operating now that began operating by then, so a unit retired since is not in them.
 # storage_capacity: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # storage_capacity: Retrieved: 20261216T083447Z (UTC) by warehouse/derived/storage_capacity.py

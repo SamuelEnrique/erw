@@ -1,5 +1,5 @@
 # Chain 920, q1469: In how many of EIA's sub-regions did average demand grow 10% or more from 2019 to 2025, and which grew the most?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:52:52Z
 # Careful: The ERW's sub-region demand growth from EIA-930's hourly sub-region demand: each sub-region's average demand over the hours EIA gives in the year, MW. A sub-region counts when its 2025 average is 10% or more above its 2019 average; sub-regions without both years are left out. The names are EIA's, as the table gives them.
 # subregion_demand_growth: Retrieved: 20261105T220629Z (UTC), computed from the tables held; no request was made.
 # subregion_demand_growth: Source: eia:electricity/rto/region-sub-ba-data U.S. Energy Information Administration, Hourly Electric Grid Monitor, demand by subregion
@@ -147,3 +147,18 @@ subregion_demand_growth,eia930_subba:SWPP:WFEC,avg_mw,2019-01-01T00:00:00Z,1067.
 subregion_demand_growth,eia930_subba:SWPP:WFEC,avg_mw,2025-01-01T00:00:00Z,1139.4164,"Western Farmers Electric Cooperative (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:WFEC 2025
 subregion_demand_growth,eia930_subba:SWPP:WR,avg_mw,2019-01-01T00:00:00Z,3680.9548,"Westar Energy (Southwest Power Pool): average demand, 2019 (MW)",eia930_subba:SWPP:WR 2019
 subregion_demand_growth,eia930_subba:SWPP:WR,avg_mw,2025-01-01T00:00:00Z,3689.8297,"Westar Energy (Southwest Power Pool): average demand, 2025 (MW)",eia930_subba:SWPP:WR 2025
+subregion_demand_growth,eia930_subba:SWPP:GRDA,avg_mw,2020-01-01T00:00:00Z,716.0829,"Grand River Dam Authority (Southwest Power Pool): average demand, 2020 (MW)",eia930_subba:SWPP:GRDA 2020
+subregion_demand_growth,eia930_subba:SWPP:GRDA,avg_mw,2021-01-01T00:00:00Z,766.8243,"Grand River Dam Authority (Southwest Power Pool): average demand, 2021 (MW)",eia930_subba:SWPP:GRDA 2021
+subregion_demand_growth,eia930_subba:SWPP:GRDA,avg_mw,2022-01-01T00:00:00Z,819.441,"Grand River Dam Authority (Southwest Power Pool): average demand, 2022 (MW)",eia930_subba:SWPP:GRDA 2022
+subregion_demand_growth,eia930_subba:SWPP:GRDA,avg_mw,2023-01-01T00:00:00Z,817.7687,"Grand River Dam Authority (Southwest Power Pool): average demand, 2023 (MW)",eia930_subba:SWPP:GRDA 2023
+subregion_demand_growth,eia930_subba:SWPP:GRDA,avg_mw,2024-01-01T00:00:00Z,869.2687,"Grand River Dam Authority (Southwest Power Pool): average demand, 2024 (MW)",eia930_subba:SWPP:GRDA 2024
+subregion_demand_growth,eia930_subba:SWPP:OPPD,avg_mw,2020-01-01T00:00:00Z,1384.6535,"Omaha Public Power District (Southwest Power Pool): average demand, 2020 (MW)",eia930_subba:SWPP:OPPD 2020
+subregion_demand_growth,eia930_subba:SWPP:OPPD,avg_mw,2021-01-01T00:00:00Z,1446.1759,"Omaha Public Power District (Southwest Power Pool): average demand, 2021 (MW)",eia930_subba:SWPP:OPPD 2021
+subregion_demand_growth,eia930_subba:SWPP:OPPD,avg_mw,2022-01-01T00:00:00Z,1509.4232,"Omaha Public Power District (Southwest Power Pool): average demand, 2022 (MW)",eia930_subba:SWPP:OPPD 2022
+subregion_demand_growth,eia930_subba:SWPP:OPPD,avg_mw,2023-01-01T00:00:00Z,1539.3075,"Omaha Public Power District (Southwest Power Pool): average demand, 2023 (MW)",eia930_subba:SWPP:OPPD 2023
+subregion_demand_growth,eia930_subba:SWPP:OPPD,avg_mw,2024-01-01T00:00:00Z,1699.0511,"Omaha Public Power District (Southwest Power Pool): average demand, 2024 (MW)",eia930_subba:SWPP:OPPD 2024
+subregion_demand_growth,eia930_subba:PJM:DOM,avg_mw,2020-01-01T00:00:00Z,11509.2028,"Dominion Virginia Power zone (PJM Interconnection, LLC): average demand, 2020 (MW)",eia930_subba:PJM:DOM 2020
+subregion_demand_growth,eia930_subba:PJM:DOM,avg_mw,2021-01-01T00:00:00Z,12419.882,"Dominion Virginia Power zone (PJM Interconnection, LLC): average demand, 2021 (MW)",eia930_subba:PJM:DOM 2021
+subregion_demand_growth,eia930_subba:PJM:DOM,avg_mw,2022-01-01T00:00:00Z,13117.6679,"Dominion Virginia Power zone (PJM Interconnection, LLC): average demand, 2022 (MW)",eia930_subba:PJM:DOM 2022
+subregion_demand_growth,eia930_subba:PJM:DOM,avg_mw,2023-01-01T00:00:00Z,13274.1174,"Dominion Virginia Power zone (PJM Interconnection, LLC): average demand, 2023 (MW)",eia930_subba:PJM:DOM 2023
+subregion_demand_growth,eia930_subba:PJM:DOM,avg_mw,2024-01-01T00:00:00Z,14199.3904,"Dominion Virginia Power zone (PJM Interconnection, LLC): average demand, 2024 (MW)",eia930_subba:PJM:DOM 2024

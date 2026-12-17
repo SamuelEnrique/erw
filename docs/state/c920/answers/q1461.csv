@@ -1,5 +1,5 @@
 # Chain 920, q1461: What did day-ahead power cost on average at ERCOT's hub average from 1 to 15 December 2026, against the same days of each year from 2015?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:52:52Z
 # Careful: ERCOT's hub average (HB_HUBAVG), the day's mean day-ahead price as the ERW's derived table gives it, USD per MWh. Each year's figure is the plain mean of 1 to 15 December, Central days; every year 2015 to 2026 holds all 15 days. Prices are in the dollars of each year.
 # ercot_hub_prices_daily: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # ercot_hub_prices_daily: Retrieved: 20261216T084522Z (UTC) by warehouse/derived/ercot_hub_prices_daily.py

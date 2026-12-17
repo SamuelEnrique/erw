@@ -1,5 +1,5 @@
 # Chain 920, q1477: On how many hours from June to November 2026 did batteries supply more of California's grid than natural gas, against the same months of 2025?
-# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:49:39Z
+# Built by docs/state/c920/answers/build_bx.py, 2026-12-17T07:52:52Z
 # Careful: CAISO's Today's Outlook, supply by fuel source: an hour counts when the batteries' mean MW (positive when discharging) is above natural gas's. 1 June 00:00 to 1 December 00:00 Pacific, the hours holding both; months are UTC months. Batteries above gas means for that hour, not over the day.
 # caiso_fuel_supply: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261216T094552Z-github (2026-12-16T09:45:52Z); that run's own header of the table follows
 # caiso_fuel_supply: Retrieved: 20261216T081016Z (UTC) by warehouse/connectors/caiso_fuel_supply.py
