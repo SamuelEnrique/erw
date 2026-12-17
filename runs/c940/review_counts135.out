@@ -13,9 +13,9 @@
                                      968  rows found again: yes
                                      751  settled verdicts: rows
                                      751  settled verdicts: rows of the generic reader in the table
-                                     750  settled verdicts: rows read at least twice
-                                     577  settled verdicts: right
-                                     127  settled verdicts: known limits
+                                     751  settled verdicts: rows read at least twice
+                                     576  settled verdicts: right
+                                     128  settled verdicts: known limits
                                       47  settled verdicts: not sure
                                        0  settled verdicts: not right
                                      606  settled dropped sentences: sentences
@@ -83,6 +83,7 @@
                                 60 of 60  eye114: dropped sentences right
                                 47 of 60  eye115: kept rows right
                                 59 of 60  eye115: dropped sentences right
+                                59 of 60  eye116: kept rows right
                                 54 of 60  eye12: kept rows right
                                 10 of 10  eye12: dropped sentences right
                                 56 of 60  eye13: kept rows right

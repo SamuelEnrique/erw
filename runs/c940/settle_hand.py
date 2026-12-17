@@ -61,6 +61,10 @@ GROUPS = [
      "7a400d07db283ebf 0135840eb8d18ca2 9b8e89a6173dc62f"),
     ("known limits", "listed (C940-316): a data-center company named without 'data center' (WEC's footnote 'Microsoft/SE WI 3,200 MW' of 6 November 2026, "
      "the same footnote whose copy of 4 December 2026 was settled so)", "86c49e22f6ed0613"),
+    ("known limits", "listed (C940-326): CMS's 'New & Expanding Load YTD 2022 ~200 MW >80 agreements Gotion Global EV Battery Manufacturer' "
+     "(27 October 2022) reads not data centers from the next entry's label, a slide whose text runs together (C940-202 listed it among CMS's chart "
+     "columns; reads 82 and 100 judged its status only)",
+     "e0824b74f4f00119"),
     ("known limits", "listed (C940-323): WEC's 'Demand Update Based on Microsoft's new update in January 2026: ... bringing forecasted demand in I-94 "
      "corridor to 2.6 GW' (decks of 6 February, 2 March and 1 April 2026), large load with data centers not named, as the 500 MW of the same "
      "sentence is settled (C940-288 counted the 500 MW only); reads before C940-323 called it right",
