@@ -34,6 +34,27 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 14:54 UTC
+
+- **C940-139, two classes read, both right; then a consistency read and mends 88 and 89** (tables 87 to 89 as built):
+  - Rows with no state whose sentence holds a postal code (`runs/c940/nostate_postal.out`): 25, all right.
+    - The sentence names two or more states (FirstEnergy's WV and MD slide, its five-state FactBook lines).
+    - Or the code belongs to another figure ("WV Pipeline demand increased ~6x to ~6 GW" beside the company-wide 19 GW).
+    - Or the code is part of a company name ("Dominion VA", which serves Virginia and North Carolina).
+  - Consistency read (`runs/c940/consistency.out`, `consistency88.out`): the same figure with the same words in several filings, read differently. 59 groups, then 24 for company and kind. Most differences are real:
+    - NorthWestern's items move from Letter of Intent to Development Agreement;
+    - DTE's Google 1 GW moves from "upside to plan" to "approved and in plan";
+    - MDU's 180 MW moves from under agreement to in service in May 2025.
+    - The same sentence filed by WEC and by Wisconsin Electric is named to each filer.
+  - **Mend 88:** Black Hills calls its Cheyenne utility (Cheyenne Light Fuel & Power in EIA-861) "Wyoming Electric", and Black Hills Power "South Dakota Electric". Both are now aliases.
+    - Black Hills's 1.8 GW data center ("a prospective new customer seeking to construct a 1.8 GW data center under Wyoming Electric's LPCS Tariff", May and August 2026) now has its company and WY.
+    - So do the 45 and 75 MW crypto mining service of 2022, through "Wyoming Electric announced its first customer agreement" in the sentence before.
+    - Guard: with the alias, Black Hills's company-wide "data center pipeline to 3 GW+" (4 February 2026) took Wyoming Electric from "Served four new peaks at Wyoming Electric" 220 characters later, on a slide naming six states. In a sentence naming several states, a company named only more than 150 characters after the figure no longer owns it. The guard changes no other row.
+    - Rows: 1,003, one fewer. The 6 August 2026 10-Q's two 1.8 GW rows are now one: the same figure, stage and state in one document.
+  - **Mend 89:** the kind "large load; the sentence names data centers" was also given when only the text before the sentence names them (Ameren's "Construction agreements have been signed with developers representing 3.4 gigawatts of demand", 8 May 2026). Those 83 rows now read "large load; the text read before it names data centers". No other field changes.
+  - Tests: two in each of `TestMendEightyEight` and `TestMendEightyNine`; each class fails on the reader before its mend. 246 tests pass; the tree-walking tests give 40 passed, 6 skipped.
+  - Table89 is built and verified: all 763 found again, 0 failed. It waits for the lock, held since 14:34 UTC by the daily run.
+
 ## 14:48 UTC
 
 - **C940-138, eye read 45 and mend 87** (table86 as built, seed 94045, the whole table; `runs/c940/eye45/`):
