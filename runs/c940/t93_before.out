@@ -1,0 +1,22 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+_ TestMendNinetyThree.test_a_total_takes_no_state_named_beside_another_figure _
+
+self = <test_session26020_c940_mend13.TestMendNinetyThree testMethod=test_a_total_takes_no_state_named_beside_another_figure>
+
+    def test_a_total_takes_no_state_named_beside_another_figure(self):  # Alliant's release of 1 May 2026
+        r, _ = read(find("alliant", "total contracted data center demand is now approximately 3.4 GW", filed="2026-05-01"))
+>       self.assertEqual((r["3.4"]["x_state"], r["3.4"]["x_state_basis"]), ("", "not stated (the state named is another figure's)"))
+E       AssertionError: Tuples differ: ('IA', 'named in the sentence') != ('', "not stated (the state named is another figure's)")
+E       
+E       First differing element 0:
+E       'IA'
+E       ''
+E       
+E       - ('IA', 'named in the sentence')
+E       + ('', "not stated (the state named is another figure's)")
+
+tests\test_session26020_c940_mend13.py:940: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendNinetyThree::test_a_total_takes_no_state_named_beside_another_figure
+1 failed, 1 passed, 159 deselected in 0.31s

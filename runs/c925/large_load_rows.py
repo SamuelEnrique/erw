@@ -697,7 +697,17 @@ def place(s, ctx, pos, slug, ops, ul):
                   if m.group(1) in set(STATES.values())})  # session 26023 (mend 85): "near Leola, SD"
     ccs = sorted({m.group(1) for m in re.finditer(r"\b\d[\d.,]*\s*[KM]\+?\s+([A-Z]{2})\b(?=(?:\s*(?:&|and)\s*\d[\d.,]*\s*[KM]\+?\s+[A-Z]{2})*\s+customers\b)", s)
                   if m.group(1) in set(STATES.values())})  # session 26023 (mend 87): "1.2M NJ customers"
-    if len(sts) == 1:
+    tot_other = False  # session 26023 (mend 93): a total takes no state named only beside another figure
+    if len(sts) == 1 and re.search(r"\btotal\b[^,;.]{0,60}$", s[max(0, pos - 80):pos], re.I):
+        nm = next(n for n, c in STATES.items() if c == sts[0])
+        parts = [(m.start(), m.end()) for m in re.finditer(r"[^,]+", s)]
+        own = next(((a1, b1) for a1, b1 in parts if a1 <= pos < b1), None)
+        figs_in = lambda a1, b1: [f.start() for f in re.finditer(r"\d[\d.,]*\s*(?:MW|GW|megawatts?|gigawatts?)\b", s[a1:b1], re.I)]
+        where = [(a1, b1) for a1, b1 in parts if re.search(r"(?<!West )\b" + nm + r"\b", s[a1:b1])]
+        tot_other = bool(where) and own is not None and all((a1, b1) != own and figs_in(a1, b1) for a1, b1 in where)
+    if len(sts) == 1 and tot_other:
+        state, sb = "", "not stated (the state named is another figure's)"
+    elif len(sts) == 1:
         state, sb = sts[0], "named in the sentence"
     elif not sts and len(cms) == 1:
         state, sb = cms[0], "the state commission the sentence names"

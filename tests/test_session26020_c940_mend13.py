@@ -934,5 +934,15 @@ class TestMendNinetyTwo(unittest.TestCase):  # session 26023, eye read 46 (K2, K
         self.assertEqual(r["nine"]["x_state"], "")
 
 
+class TestMendNinetyThree(unittest.TestCase):  # session 26023, eye read 46 (K49)
+    def test_a_total_takes_no_state_named_beside_another_figure(self):  # Alliant's release of 1 May 2026
+        r, _ = read(find("alliant", "total contracted data center demand is now approximately 3.4 GW", filed="2026-05-01"))
+        self.assertEqual((r["3.4"]["x_state"], r["3.4"]["x_state_basis"]), ("", "not stated (the state named is another figure's)"))
+
+    def test_the_figure_beside_the_state_keeps_it(self):  # guard: the same sentence's 370 MW in Iowa
+        r, _ = read(find("alliant", "total contracted data center demand is now approximately 3.4 GW", filed="2026-05-01"))
+        self.assertEqual(r["370"]["x_state"], "IA")
+
+
 if __name__ == "__main__":
     unittest.main()
