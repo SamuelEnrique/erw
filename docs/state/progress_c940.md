@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 22:00 UTC: C940-348: eye read 128 blind, 54/60 (six differences mine). If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes and fresh eye reads (next seed 94129) on table138.
 - 21:59 UTC: C940-347: eye read 127 blind, 59/60 as settled; summary at table138. If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes and fresh eye reads (next seed 94128) on table138.
 - 21:57 UTC: C940-346: eye read 126 blind, 58/60 as settled; stage words one status each; landing-file tests 137 passed. If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes and fresh eye reads (next seed 94127) on table138.
 - 21:52 UTC: C940-345: eye read 125 blind on table138, 59/60 as settled; unkeyed scan unchanged (51). If this window stops here: table138 is written; landing rows C940-70 to C940-76 requested; Part A goes on with probes and fresh eye reads (next seed 94126) on table138.
