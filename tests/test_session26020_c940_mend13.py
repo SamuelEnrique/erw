@@ -470,5 +470,15 @@ class TestMendFortyThree(unittest.TestCase):  # session 26023, the service dates
         self.assertEqual(r["4"]["x_service_date_words"], "through 2032")
 
 
+class TestMendFortyFour(unittest.TestCase):  # session 26023, the load kind read whole
+    def test_data_centers_named_nearest_before_the_figure(self):  # Pinnacle West's slides of 12 January 2022
+        r, _ = read(find("pinnacle", "manufacturing facility in Casa Grande Data centers are projected", filed="2022-01-12"))
+        self.assertTrue(r["640"]["x_load_kind"].startswith("data centers (the words before it"))
+
+    def test_other_load_an_exclusion_leaves_out(self):
+        import large_load_rows as R
+        self.assertTrue(R.load_kind("", " committed data center pipeline, as of Q4 2025 (excludes other large load)", "", "").startswith("data centers (the words after it)"))
+
+
 if __name__ == "__main__":
     unittest.main()

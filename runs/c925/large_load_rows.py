@@ -204,7 +204,11 @@ def load_kind(before, after, s, ctx):
     """Which load the figure is, by its own words: the words after it first (100 characters), then before it, then the
     sentence. Other load is looked for before data centers, so 'non-data center customers' is not read as data centers."""
     for side, t in (("after", after[:100]), ("before", before[-100:])):
+        t = re.sub(r"\bexclud(?:es|ing)\s+(?:other large[- ]loads?|other load)", " ", t, flags=re.I)  # session 26023 (mend 44)
         nd, dc = NONDC.search(t), DC.search(t)
+        if side == "before" and nd and dc and not nd.group(0).lower().startswith("non"):
+            if max(m.start() for m in DC.finditer(t)) > max(m.end() for m in NONDC.finditer(t)):
+                return f"data centers (the words {side} it, nearest)"  # session 26023 (mend 44): Pinnacle's 640 MW
         if nd and dc and not nd.group(0).lower().startswith("non"):  # session 26008
             return f"data centers and other load (the words {side} it)"
         if NONDC.search(t):

@@ -1,6 +1,6 @@
 # Chain 940: every figure of docs/reviews/review-2026-12-17-large-load.md, counted again from CSV files by runs/c940/review_counts.py; 'how' names the file and the count.
 figure,value,how
-table rows,1007,rows of runs/c940/table43/large_load_utility_filings.csv
+table rows,1007,rows of runs/c940/table44/large_load_utility_filings.csv
 "table rows, status asked",375,by status
 "table rows, status in study",43,by status
 "table rows, status under agreement",359,by status
@@ -13,8 +13,8 @@ rows filed 2022 or 2023,30,event_date's year
 rows filed 2024 to 2026,959,event_date's year
 rows of the generic reader,786,x_reader starts with runs/c925/large_load_rows.py
 rows found again: yes,988,x_found_again == yes
-generic reader's rows found again in the kept text,768,runs/c940/table43.verify.out (verify_rows.py)
-generic reader's rows not found again,0,runs/c940/table43.verify.out (verify_rows.py)
+generic reader's rows found again in the kept text,768,runs/c940/table44.verify.out (verify_rows.py)
+generic reader's rows not found again,0,runs/c940/table44.verify.out (verify_rows.py)
 "parents, coverage state none named",18,coverage.csv by state
 "parents, coverage state not read",1,coverage.csv by state
 "parents, coverage state rows",33,coverage.csv by state
@@ -108,7 +108,7 @@ Part F: checks,238,rows of docs/state/c940/part_f_check_sheet.csv
 "rows of Exelon's 'high probability load', status not stated",6,"the table, those words in measure, stage or text"
 AEP's Piketon campus figure 10400 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
 AEP's Piketon campus figure 800 MW,asked,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm
-rounds of mends to the reader (mend_reader.py is round 1),43,"runs/c940/mend_reader*.py, a letter suffix the same round"
+rounds of mends to the reader (mend_reader.py is round 1),44,"runs/c940/mend_reader*.py, a letter suffix the same round"
 rounds of mends before table11,12,rounds 1 to 12
 Part D: Southern's under agreement by quarter filed,2025Q4:8000 2026Q1:9000 2026Q2:11000 2026Q3:16000 2026Q4:20000,docs/state/c940/part_d_by_quarter.csv
 Part D: Pinnacle West Capital Corp's first figure,"640 MW, not stated, filed 2022-01-12",https://www.sec.gov/Archives/edgar/data/764622/000076462222000003/a2022januaryinvestordeck.htm
@@ -148,6 +148,7 @@ mend 40: rows of table39 not in table40,0,"runs/c940/table39 and table40 (not in
 mend 41: rows of table40 not in table41,0,"runs/c940/table40 and table41 (not in git), rows by parent, date, MW, status and measure words"
 mend 42: rows of table41 not in table42,0,"runs/c940/table41 and table42 (not in git), rows by parent, date, MW, status and measure words"
 mend 43: rows of table42 not in table43,0,"runs/c940/table42 and table43 (not in git), rows by parent, date, MW, status and measure words"
+mend 44: rows of table43 not in table44,0,"runs/c940/table43 and table44 (not in git), rows by parent, date, MW, status and measure words"
 rows of chain 900's readers whose first id repeats (the validator's block),8,"the id rule before session 26019, recomputed"
 coverage state of Central Hudson Gas & Electric Corp,none named,coverage.csv
 coverage state of El Paso Electric Co,not read,coverage.csv
@@ -186,4 +187,5 @@ tests of mend 40,3,"tests/test_session26020_c940_mend13.py, class TestMendForty"
 tests of mend 41,1,"tests/test_session26020_c940_mend13.py, class TestMendFortyOne"
 tests of mend 42,1,"tests/test_session26020_c940_mend13.py, class TestMendFortyTwo"
 tests of mend 43,3,"tests/test_session26020_c940_mend13.py, class TestMendFortyThree"
-tests passed (chain 925's and 940's),175,runs/c940/tests_final.out
+tests of mend 44,2,"tests/test_session26020_c940_mend13.py, class TestMendFortyFour"
+tests passed (chain 925's and 940's),177,runs/c940/tests_final.out
