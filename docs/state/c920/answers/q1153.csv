@@ -1,5 +1,5 @@
 # Chain 920, q1153: Which of America's nuclear plants had the most inspection findings from 2015 to 2024, and how many of them were more serious than green?
-# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:39:01Z
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:42:28Z
 # Careful: The NRC's Reactor Oversight Process findings and violations, issued 2015 to 2024, by site as the NRC names it; green is the least serious; white, yellow, red and 'greater than green' are counted as more serious. A site may hold several reactors, and the count says nothing of a finding's weight beyond its colour.
 # nrc_rop_findings: Retrieved: 20261024T023813Z (UTC) by warehouse/connectors/nrc_rop_findings.py; the workbook retrieved 2026-10-24T01:29:36Z
 # nrc_rop_findings: Source: nrc:rop_findings_violations U.S. Nuclear Regulatory Commission, NRC Data, Reactor Oversight Process: Findings and Violations, https://www.nrc.gov/documents-reports/nrc-data

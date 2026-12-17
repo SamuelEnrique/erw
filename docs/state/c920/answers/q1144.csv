@@ -1,5 +1,5 @@
 # Chain 920, q1144: How much natural gas did America's homes burn in 2025, against its power plants, and in which year did power plants first burn more than homes?
-# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:39:00Z
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:42:28Z
 # Careful: EIA's natural gas supply and disposition by state, annual, million cubic feet. Answered in part: the table holds total consumption, not consumption by sector, so homes against power plants are refused by name; the total is given.
 # eia_gas_balance_annual: Retrieved: 20261021T232138Z (UTC) by warehouse/connectors/eia_gas_balance.py; 0 requests of 16
 # eia_gas_balance_annual: Source: eia:natural-gas/sum/snd U.S. Energy Information Administration, Natural Gas Annual, supply and disposition (API v2, route natural-gas/sum/snd), https://www.eia.gov/naturalgas/annual/

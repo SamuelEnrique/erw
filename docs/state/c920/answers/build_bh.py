@@ -198,10 +198,13 @@ def main():
     for y in ("2025", "2026"):
         for w, v in sorted(dict(zip(d[d.y == y].w, d[d.y == y].value.astype(float))).items()):
             set_("q1142", f, f"fill_{y}_w{int(w):02d}", float(v))
+        for r in d[d.y == y].sort_values("w").itertuples():
+            rows.append(row(T, "nve:no:no", "filling_share, week by week", r.ts_utc, float(r.value), f"filling in {y}, week by week (%)", f"{y} week {int(r.w):02d}"))
     hb = d[(d.y >= "1995") & (d.y <= "2025") & (d.w <= 52)].copy(); hb["v"] = hb.value.astype(float)
     for w, g in hb.groupby("w"):
         set_("q1142", f, f"median_w{int(w):02d}", float(g.v.median())); set_("q1142", f, f"median_w{int(w):02d}_years", int(len(g)))
         set_("q1142", f, f"min_w{int(w):02d}", float(g.v.min())); set_("q1142", f, f"max_w{int(w):02d}", float(g.v.max()))
+        rows.append(row(T, "nve:no:no", "filling_share, median of 1995 to 2025", "2025-01-01T00:00:00Z", float(g.v.median()), "the median filling of the week, 1995 to 2025 (%)", f"week {int(w):02d}"))
     for y in sorted(upto):
         set_("q1142", f, f"max_to_last_{y}", float(upto[y]))
     rf = {y: float(g.value.astype(float).max()) for y, g in d[(d.w >= 14) & (d.w <= last)].groupby("y")}

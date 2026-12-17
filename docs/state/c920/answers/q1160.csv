@@ -1,5 +1,5 @@
 # Chain 920, q1160: Which European countries' data centres used the most electricity in 2024, and how much did each grow since 2020?
-# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:39:01Z
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:42:28Z
 # Careful: Eurostat's electricity consumed by data centres (isoc_env_ict_nrg), annual, MWh from Eurostat's GWh; few countries report before 2022 (5 in 2020), and some print zero where nothing was measured: a zero is named, not counted as use. Growth since 2020 only where both years are held above zero.
 # eurostat_data_centre_electricity_annual: Retrieved: 20261026T032717Z (UTC) by warehouse/connectors/eurostat_data_centres.py; the file retrieved 2026-10-26T03:25:03Z
 # eurostat_data_centre_electricity_annual: Source: eurostat:isoc_env_ict_nrg Eurostat, Data centres' electricity consumption (isoc_env_ict_nrg), https://ec.europa.eu/eurostat/databrowser/view/isoc_env_ict_nrg/default/table

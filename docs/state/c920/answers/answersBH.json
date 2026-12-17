@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T01:39:01Z",
+ "built": "2026-12-17T01:42:28Z",
  "tables": {
   "eia_heating_fuel_prices_weekly": [
    "# Retrieved: 20261022T005142Z (UTC) by warehouse/connectors/eia_heating_fuel_prices.py; 0 requests of 13",

@@ -1,5 +1,5 @@
 # Chain 920, q1141: In the newest week held (to 19 October 2026), in which states did homes pay the most and the least for heating oil and for propane, and how wide is each gap?
-# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:39:00Z
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:42:28Z
 # Careful: EIA's weekly heating oil and propane prices, the residential price in dollars a gallon, the week of 19 October 2026 (the newest held); EIA surveys heating oil in 21 states and propane in 38, mostly those that heat with them. Regions (PADDs) are left out of the states; the US price is EIA's own.
 # eia_heating_fuel_prices_weekly: Retrieved: 20261022T005142Z (UTC) by warehouse/connectors/eia_heating_fuel_prices.py; 0 requests of 13
 # eia_heating_fuel_prices_weekly: Source: eia:petroleum/pri/wfr U.S. Energy Information Administration, Heating Oil and Propane Update (API v2, route petroleum/pri/wfr), https://www.eia.gov/petroleum/heatingoilpropane/

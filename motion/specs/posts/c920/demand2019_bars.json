@@ -1,0 +1,138 @@
+{
+ "id": "demand2019_bars",
+ "kind": "bars",
+ "title": "The electricity each US grid operator's area drew from the grid in 2025, as a share of 2019's",
+ "titleLines": 3,
+ "source": "Average demand over the year's hours, as served by the grid; not adjusted for weather. Source: EIA, Form EIA-930 (Hourly Electric Grid Monitor), hourly demand of each balancing authority, 2019 to 2025, via ERW (eia930_demand_growth).",
+ "rows": [
+  {
+   "label": "ERCOT",
+   "value": 127.215,
+   "display": "127%",
+   "tone": "cardinal",
+   "tick": true,
+   "name": "ERCOT (Texas): 55.7 GW, against 43.8"
+  },
+  {
+   "label": "SPP",
+   "value": 111.139,
+   "display": "111%",
+   "tone": "mark",
+   "tick": true,
+   "name": "SPP (central plains): 34.2 GW, against 30.8"
+  },
+  {
+   "label": "PJM",
+   "value": 105.367,
+   "display": "105%",
+   "tone": "mark",
+   "tick": true,
+   "name": "PJM (mid-Atlantic and Ohio valley): 96.3 GW, against 91.4"
+  },
+  {
+   "label": "CAISO",
+   "value": 104.451,
+   "display": "104%",
+   "tone": "mark",
+   "tick": true,
+   "name": "CAISO (California): 25.6 GW, against 24.5"
+  },
+  {
+   "label": "MISO",
+   "value": 102.202,
+   "display": "102%",
+   "tone": "mark",
+   "tick": true,
+   "name": "MISO (Midwest and South): 75.8 GW, against 74.1"
+  },
+  {
+   "label": "ISO-NE",
+   "value": 97.46,
+   "display": "97%",
+   "tone": "mark",
+   "tick": true,
+   "name": "ISO-NE (New England): 13.2 GW, against 13.5"
+  },
+  {
+   "label": "NYISO",
+   "value": 97.272,
+   "display": "97%",
+   "tone": "mark",
+   "tick": true,
+   "name": "NYISO (New York): 17.3 GW, against 17.8"
+  },
+  {
+   "label": "Lower 48",
+   "value": 107.026,
+   "display": "107%",
+   "tone": "ink",
+   "tick": true,
+   "name": "the lower 48 together: 490.8 GW, against 458.6"
+  }
+ ],
+ "holdRow": 0,
+ "yMax": 140,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 50,
+   "label": "50"
+  },
+  {
+   "v": 100,
+   "label": "100%"
+  }
+ ],
+ "ref": {
+  "v": 100,
+  "label": "as much as in 2019"
+ },
+ "ticker": {
+  "prefix": "",
+  "decimals": 0,
+  "suffix": "%",
+  "series": 0,
+  "words": "of its 2019 demand, in 2025,"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 6,
+   "dy": -10,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "left",
+   "text": [
+    "ERCOT: 27% more"
+   ]
+  }
+ ],
+ "frames": 300,
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.3,
+   "titleLines": 4
+  },
+  "x": {
+   "scale": 1.08
+  }
+ },
+ "facts": {
+  "question": "q1155",
+  "pct_of_2019": {
+   "ERCO": 127.21518987341773,
+   "SWPP": 111.13935489323526,
+   "PJM": 105.36736800508791,
+   "CISO": 104.45051847130635,
+   "MISO": 102.20238175516204,
+   "ISNE": 97.4597861184347,
+   "NYIS": 97.27197094899208,
+   "US48": 107.02580968868016
+  }
+ }
+}

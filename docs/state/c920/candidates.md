@@ -3225,7 +3225,7 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y58.md`. The round is 
   - EIA surveys heating oil in 21 states, mostly in the Northeast.
 - **Two charts** (specs: `docs/state/c920/posts/build_specs_bh.py`):
   - `heatoil_oct_bars`: the price in the third week of October of each year, 2012 to 2026; the axis from 0.
-  - `heatoil_week_run`: the price every week held, 2012 to 19 October 2026, a line broken between seasons, 2022's high and the newest week marked.
+  - `heatoil_week_run`: the price every week held, 2012 to 19 October 2026, the heating seasons' weeks one after another with the summers left out (the source line says so); 2022's high and the newest week marked.
   - No map: the 21 states surveyed are mostly in one region, and the US price is EIA's own.
 
 ### Y53 (q1142): Norway's lakes, the refill of 2026
@@ -3246,7 +3246,7 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y58.md`. The round is 
   - The refill rank is the same counted from week 14, 18, 20 or 26.
   - The table holds no prices; the post gives no price effect.
 - **Two charts** (specs: `docs/state/c920/posts/build_specs_bh.py`):
-  - `nvemag_week_lines`: 2026 week by week (to week 42) against the median of 1995 to 2025 and its range (lowest to highest of each week); the axis from 0 to 100%.
+  - `nvemag_week_lines`: 2026 week by week, weeks 1 to 42, against the median of each week, 1995 to 2025; the axis from 0 to 100%.
   - `nvemag_refill_bars`: each year's highest filling from week 14 to week 42, 1995 to 2026, 2026 marked; the axis from 0 to 100%.
   - No map: one country's total.
 
@@ -3267,9 +3267,9 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y58.md`. The round is 
   - Demand served by the grid, not use behind the meter.
   - The seven operators' areas, not every utility.
   - 2026 is not complete, so it is not compared.
-- **Two charts** (specs: `docs/state/c920/posts/build_specs_bh.py`):
-  - `demand2019_bars`: the change in average demand, 2019 to 2025, of the seven areas and the lower 48, from 0 both ways.
-  - `ercot_year_bars`: ERCOT's average demand each year, 2019 to 2025, in GW; the axis from 0.
+- **Two charts** (specs: `docs/state/c920/posts/build_specs_bh.py`, 621 checks over the three findings, 0 differ):
+  - `demand2019_bars`: each area's average demand of 2025 as a share of 2019's, the seven areas and the lower 48, with a line at 100% (as much as in 2019); the axis from 0. The film's bars rise from zero only, so a fall is drawn as a bar under the line.
+  - `ercot_year_run`: ERCOT's average demand each year, 2019 to 2025, in GW, a line; the axis from 0.
   - Map, three measures proposed: the change since 2019, the average demand of 2025, and the change on 2024. The best two are the change since 2019 and the 2025 average. The map waits for a map of the seven areas in the ERW's map kit; until then the bars carry it.
 
 ### Dead in Part BH

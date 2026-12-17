@@ -1,5 +1,5 @@
 # Chain 920, q1143: In which months of the year have winter storms and freezes cost America a billion dollars or more, from 1980 to October 2024, and what did they cost in all?
-# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:39:00Z
+# Built by docs/state/c920/answers/build_bh.py, 2026-12-17T01:42:28Z
 # Careful: NOAA NCEI's billion-dollar weather and climate disasters, the events NCEI types winter storm or freeze, 1980 to the newest held (October 2024); costs in dollars adjusted for prices (CPI), as NCEI gives them; each event counted in the month it began. A winter storm in March or a spring freeze in April is counted where it fell.
 # noaa_ncei_billion_disasters: Retrieved: 20261023T203619Z (UTC) by warehouse/connectors/noaa_billion_disasters.py; the file retrieved 2026-10-23T20:19:06Z (NCEI gave no last-modified time)
 # noaa_ncei_billion_disasters: Source: noaa:billion_dollar_disasters NOAA National Centers for Environmental Information (NCEI) U.S. Billion-Dollar Weather and Climate Disasters (2025), https://www.ncei.noaa.gov/access/billions/, DOI: 10.25921/stkw-7w73
