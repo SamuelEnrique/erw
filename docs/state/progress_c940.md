@@ -18,6 +18,9 @@ build is `runs/c940/table48/` (written) (not in git; `runs/c940/table48.build.ou
 
 ## State, newest first
 
+- 12:22 UTC (session 26023): units (0 of 989 differ) and repeats (28 restated rows within one document; none twice
+  from one sentence) checked; method note states the 28. Review C940-62. Next: the event dates and forms checked
+  against EDGAR's index as the extract holds it (filed date, form, accession for every row).
 - 12:19 UTC (session 26023): stage words read by distinct words (asked 43, under agreement 75); NorthWestern's
   "development agreement" (48 rows) raised as Q4 with the default "under agreement". Review C940-61. Next: the
   units and multiplied values checked whole (MW from GW, "thousand", ranges).
