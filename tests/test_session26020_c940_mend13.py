@@ -1185,5 +1185,15 @@ class TestMendHundredTen(unittest.TestCase):  # session 26023, C940-166: DTE's d
         self.assertEqual(list(R.FIG.finditer("Direct Access program, which is capped at 119 MWa in total")), [])
 
 
+class TestMendHundredEleven(unittest.TestCase):  # session 26023, C940-173: Ameren's 10-Q of 6 November 2026
+    def test_agreements_the_sentence_says_are_lacking_are_not_its_stage(self):
+        r, _ = read(find("ameren", "has not been secured through electric service agreements", filed="2026-11-06"))
+        self.assertEqual((r["1.2"]["status"], r["1.2"]["x_stage_words"]), ("under agreement", "Construction agreements"))
+
+    def test_agreements_secured_are_still_a_stage(self):  # guard
+        r, _ = read(find("ameren", "representing 3.4 gigawatts of demand, which includes the executed", filed="2026-08-03"))
+        self.assertEqual(r["3.4"]["status"], "under agreement")
+
+
 if __name__ == "__main__":
     unittest.main()

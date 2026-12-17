@@ -313,6 +313,9 @@ def negated(text, mm):
         return True  # session 26023 (T53): "Study Load: 75 MW" labels a size (NorthWestern)
     if re.fullmatch(r"stud(?:y|ies|ied)", mm.group(0), re.I) and re.search(r"\bbase(?: load)? or\s+$", pre, re.I):
         return True  # session 26023 (stage_read S1): "eligible as base load or studied load" is a class, not a study
+    if re.search(r"\bnot (?:yet )?been (?:secured|signed|executed|contracted|covered)\s+(?:through|under|by|with|in)\s+(?:any |an? |the )?$",
+                 text[max(0, mm.start() - 50):mm.start()], re.I):
+        return True  # mend 111: "1.2 gigawatts of demand that has not been secured through electric service agreements"
     return bool(NEG.search(pre)) or (bool(FUTURE.search(pre)) and bool(STAGES[0][1].fullmatch(mm.group(0))))
 
 
