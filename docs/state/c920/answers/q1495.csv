@@ -1,6 +1,6 @@
 # Chain 920, q1495: Of the petroleum products EIA lists, which grew the most in barrels a day from January to July 2026 against the same months of 2019, and which fell the most?
-# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:31:29Z
-# Careful: EIA's Petroleum Supply Monthly: product supplied, the US, thousand barrels in January to July over the days of those months, at EIA's first level of products (hydrocarbon gas liquids hold propane, ethane and the butanes). Product supplied is what leaves primary stocks for use, EIA's measure of consumption; 2026's months are EIA's, newest to July.
+# Built by docs/state/c920/answers/build_by.py, 2026-12-17T08:39:01Z
+# Careful: EIA's Petroleum Supply Monthly: product supplied, the US, thousand barrels in January to July over the days of those months, at EIA's first level of products (hydrocarbon gas liquids hold propane, ethane and the butanes). Product supplied is what leaves primary stocks for use, EIA's measure of consumption; 2026's months are EIA's, newest to July. The table splits gas liquids into ethane, propane and the rest only to 2021: the answer gives ethane's share of their total in the newest full year split.
 # eia_product_supplied_monthly: Retrieved: 20261021T230416Z (UTC) by warehouse/connectors/eia_product_supplied.py; 0 requests of 19
 # eia_product_supplied_monthly: Source: eia:petroleum/cons/psup U.S. Energy Information Administration, Petroleum Supply Monthly, product supplied (API v2, route petroleum/cons/psup), https://www.eia.gov/petroleum/supply/monthly/
 # eia_product_supplied_monthly: File holds 71938 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
@@ -39,3 +39,5 @@ eia_product_supplied_monthly,eia_product_supplied:MTTUPUS1,product_supplied,2019
 eia_product_supplied_monthly,eia_product_supplied:MTTUPUS1,product_supplied,2026-01-01T00:00:00Z,4371350.0,"US: Crude Oil and Petroleum Products, January to July 2026 (thousand barrels)",MTTUPUS1 2026
 eia_product_supplied_monthly,eia_product_supplied:MWXUPUS1,product_supplied,2019-01-01T00:00:00Z,1166.0,"US: Waxes, January to July 2019 (thousand barrels)",MWXUPUS1 2019
 eia_product_supplied_monthly,eia_product_supplied:MWXUPUS1,product_supplied,2026-01-01T00:00:00Z,1196.0,"US: Waxes, January to July 2026 (thousand barrels)",MWXUPUS1 2026
+eia_product_supplied_monthly,eia_product_supplied:METUPUS1,product_supplied,2021-01-01T00:00:00Z,659791.0,"US: Ethane-Ethylene, January to December 2021, the newest full year the table splits gas liquids (thousand barrels)",METUPUS1 2021
+eia_product_supplied_monthly,eia_product_supplied:MNGUPUS1,product_supplied,2021-01-01T00:00:00Z,1255644.0,"US: Hydrocarbon Gas Liquids, January to December 2021, the newest full year the table splits gas liquids (thousand barrels)",MNGUPUS1 2021

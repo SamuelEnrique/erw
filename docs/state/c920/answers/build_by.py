@@ -523,10 +523,18 @@ def main():
     DD = {y: sum(calendar.monthrange(int(y), m)[1] for m in range(1, 8)) for y in ("2019", "2026")}
     rows = [row(T, f"eia_product_supplied:{p}", "product_supplied", f"{y}-01-01T00:00:00Z", float(g.loc[(p, y), "sum"]), f"US: {PN[p]}, January to July {y} (thousand barrels)", f"{p} {y}")
             for (p, y) in g.index]
+    d2 = ser(T, lambda x: (x.variable == "product_supplied") & x.entity.isin(["eia_product_supplied:METUPUS1", "eia_product_supplied:MNGUPUS1"]), extra=["node"])
+    d2["p"] = d2.entity.str.split(":").str[1]; d2["y"] = d2.ts_utc.str[:4]
+    g2 = d2.groupby(["p", "y"]).v.agg(["sum", "size"])
+    YL = max(y for (p, y) in g2.index if p == "METUPUS1" and g2.loc[(p, y), "size"] == 12 and ("MNGUPUS1", y) in g2.index and g2.loc[("MNGUPUS1", y), "size"] == 12)
+    PN2 = {p: n_.replace("U.S. Product Supplied of ", "").replace(" (Thousand Barrels)", "") for p, n_ in zip(d2.p, d2.node)}
+    rows += [row(T, f"eia_product_supplied:{p}", "product_supplied", f"{YL}-01-01T00:00:00Z", float(g2.loc[(p, YL), "sum"]),
+                 f"US: {PN2[p]}, January to December {YL}, the newest full year the table splits gas liquids (thousand barrels)", f"{p} {YL}") for p in ("METUPUS1", "MNGUPUS1")]
     f = answer("q1495", QT["q1495"], "", [], rows, [T],
                "EIA's Petroleum Supply Monthly: product supplied, the US, thousand barrels in January to July over the days of those months, at EIA's first level of "
                "products (hydrocarbon gas liquids hold propane, ethane and the butanes). Product supplied is what leaves primary stocks for use, EIA's measure "
-               "of consumption; 2026's months are EIA's, newest to July.")
+               "of consumption; 2026's months are EIA's, newest to July. The table splits gas liquids into ethane, propane and the rest only to 2021: "
+               "the answer gives ethane's share of their total in the newest full year split.")
     CH = {}
     for p in PR + ["MTTUPUS1"]:
         if (p, "2019") in g.index and (p, "2026") in g.index and g.loc[(p, "2019"), "size"] == 7 and g.loc[(p, "2026"), "size"] == 7:
@@ -536,6 +544,8 @@ def main():
                 CH[p] = b - a
     set_("q1495", f, "products_held", len(CH)); set_("q1495", f, "largest_rise", fmax(CH)); set_("q1495", f, "largest_fall", fmin(CH))
     set_("q1495", f, "count_rose", len([p for p in CH if CH[p] > 0]))
+    set_("q1495", f, "ethane_last_year", int(YL))
+    set_("q1495", f, "ethane_share_of_hgl_last_year", 100 * float(g2.loc[("METUPUS1", YL), "sum"]) / float(g2.loc[("MNGUPUS1", YL), "sum"]))
     r_, fl = fmax(CH), fmin(CH)
     A["q1495"]["sentence"] = (f"From January to July 2026 America used {f[f'kbd_2026_{r_}'] / 1000:.2f} million barrels a day of {PN[r_].lower()}, "
                               f"{CH[r_]:,.0f} thousand more than in the same months of 2019, the largest rise of the {len(CH)} products; {PN[fl].lower()} fell the most, "

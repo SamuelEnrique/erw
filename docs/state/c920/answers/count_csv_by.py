@@ -438,6 +438,11 @@ def q1495():
                 ch[p] = b - a
     put("q1495", "products_held", len(ch)); put("q1495", "largest_rise", top(ch)); put("q1495", "largest_fall", top(ch, False))
     put("q1495", "count_rose", len([p for p in ch if ch[p] > 0]))
+    e2 = collections.defaultdict(float); m2 = collections.Counter()
+    for e, k, t, v in fast("eia_product_supplied_monthly", lambda e, k, t: k == "product_supplied" and e.split(":")[1] in ("METUPUS1", "MNGUPUS1")):
+        e2[(e.split(":")[1], t[:4])] += v; m2[(e.split(":")[1], t[:4])] += 1
+    yl = max(y for (p, y) in m2 if p == "METUPUS1" and m2[(p, y)] == 12 and m2[("MNGUPUS1", y)] == 12)
+    put("q1495", "ethane_last_year", int(yl)); put("q1495", "ethane_share_of_hgl_last_year", 100 * e2[("METUPUS1", yl)] / e2[("MNGUPUS1", yl)])
 
 
 def q1496():

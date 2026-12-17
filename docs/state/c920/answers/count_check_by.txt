@@ -333,6 +333,8 @@ q1494 us_share_2015: route 2 21.490913690731855  route 1 21.490913690731855  equ
 q1494 us_share_newest: route 2 25.351888207214603  route 1 25.351888207214603  equal
 q1494 world_bcf: route 2 148969.595737064  route 1 148969.595737064  equal
 q1495 count_rose: route 2 6  route 1 6  equal
+q1495 ethane_last_year: route 2 2021  route 1 2021  equal
+q1495 ethane_share_of_hgl_last_year: route 2 52.546024191570226  route 1 52.546024191570226  equal
 q1495 kbd_2019_MAPUPUS1: route 2 320.9669811320755  route 1 320.9669811320755  equal
 q1495 kbd_2019_MCKUPUS1: route 2 299.33962264150944  route 1 299.33962264150944  equal
 q1495 kbd_2019_MDIUPUS1: route 2 4134.405660377359  route 1 4134.405660377359  equal
@@ -432,4 +434,4 @@ q1500 held_2015: route 2 51  route 1 51  equal
 q1500 held_2025: route 2 51  route 1 51  equal
 q1500 list_2015: route 2 'AL CO CT DC DE GA HI ID IL MD ME MT NH NJ NM NV RI UT VA VT'  route 1 'AL CO CT DC DE GA HI ID IL MD ME MT NH NJ NM NV RI UT VA VT'  equal
 q1500 list_2025: route 2 'AL CO CT DC DE FL GA HI IA ID IL ME MN MT NH NJ NM NV RI UT VA VT'  route 1 'AL CO CT DC DE FL GA HI IA ID IL ME MN MT NH NJ NM NV RI UT VA VT'  equal
-434 figures recounted, 0 differ
+436 figures recounted, 0 differ

@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17T08:31:29Z",
+ "built": "2026-12-17T08:39:01Z",
  "tables": {
   "eia930_ba_demand_hourly": [
    "# Retrieved: 20261215T180610Z (UTC) by warehouse/connectors/eia930_region_hourly.py",
@@ -691,13 +691,15 @@
     "products_held": 16,
     "largest_rise": "MNGUPUS1",
     "largest_fall": "MGFUPUS1",
-    "count_rose": 6
+    "count_rose": 6,
+    "ethane_last_year": 2021,
+    "ethane_share_of_hgl_last_year": 52.546024191570226
    },
    "spec": [],
    "tables": [
     "eia_product_supplied_monthly"
    ],
-   "careful": "EIA's Petroleum Supply Monthly: product supplied, the US, thousand barrels in January to July over the days of those months, at EIA's first level of products (hydrocarbon gas liquids hold propane, ethane and the butanes). Product supplied is what leaves primary stocks for use, EIA's measure of consumption; 2026's months are EIA's, newest to July.",
+   "careful": "EIA's Petroleum Supply Monthly: product supplied, the US, thousand barrels in January to July over the days of those months, at EIA's first level of products (hydrocarbon gas liquids hold propane, ethane and the butanes). Product supplied is what leaves primary stocks for use, EIA's measure of consumption; 2026's months are EIA's, newest to July. The table splits gas liquids into ethane, propane and the rest only to 2021: the answer gives ethane's share of their total in the newest full year split.",
    "note": ""
   },
   {
