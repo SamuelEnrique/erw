@@ -36,6 +36,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:47 UTC
+
+- **C940-292, figures dropped with "no load word beside the figure" that no document of the same company and day keeps, with load and stage words in the 200 characters before (`runs/c940/noloadword_far_scan.py`, `runs/c940/probe_ns/noloadword_far_scan.out`; table131): no mend.**
+  - Why: PSE&G's slides (C940-291) lost their 9,400 MW to another column's words; the release kept it. This probe asks whether any figure is lost that way with no other copy.
+  - 23, all right to leave out: Edison's utility-owned storage ("SCE commissioned ~310 MW and commissioning additional ~225 MW", nine decks); DTE's "~800 MW ... of renewables per year"; CMS's Voluntary Green Pricing Program "to >690 MW"; Exelon's storage "500 MW Not included in plan"; NorthWestern's Colstrip shares "222 MW 222 MW 370 MW" (six); FirstEnergy's "Notable Increases vs. 1Q26: MD Contracted +1,365 MW", a change; PNM's "100 MW solar PPA and three ESAs of 100 MW, 100 MW, and 50 MW", energy storage agreements; and "2025 MWs" in PG&E's deck, a year.
+
 ## 19:46 UTC
 
 - **C940-291, eye read 96 on table131 (seed 94096, `runs/c940/eye96/`): no mend; one Known limit extended.**

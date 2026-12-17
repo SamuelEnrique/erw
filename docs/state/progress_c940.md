@@ -18,6 +18,7 @@ build is `runs/c940/table131/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 19:47 UTC: C940-292: figures dropped with no load word beside them and kept nowhere that day (23, all right to leave out), no mend. If this window stops here: table131 is written; landing row C940-67 requested; Part A goes on with eye reads (next seed 94097) and probes on table131.
 - 19:46 UTC: C940-291: eye read 96 on table131 (48 of 60 rows right, 8 Known limits, 4 Q; dropped 59 of 60, 1 Known limit: PSE&G's slides' 9,400 MW, added to the limit on slides whose text runs together), no mend. If this window stops here: table131 is written; landing row C940-67 requested; Part A goes on with eye reads (next seed 94097) and probes on table131.
 - 19:45 UTC: C940-290: no-state rows whose sentence names one state, on table131 (23 of 264; none new to mend), no mend. If this window stops here: table131 is written; landing row C940-67 requested; Part A goes on with eye reads (next seed 94096) and probes on table131.
 - 19:44 UTC: C940-289: eye read 95 on table131 (54 of 60 rows right, 3 Known limits, 3 Q; dropped 59 of 60, 1 Known limit), no mend. If this window stops here: table131 is written; landing row C940-67 requested; Part A goes on with eye reads (next seed 94096) and probes on table131.
