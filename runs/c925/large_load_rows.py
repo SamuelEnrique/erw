@@ -931,6 +931,11 @@ def rows_of(rec, ops, ul, par):
             yf = YEARF.search(after)
             if yf and yf.start() < 40 and not BULLET_SYM.search(after, 0, yf.start()):
                 date_words, year = yf.group(0), yf.group(1)
+        if not date_words and re.search(r"\b(?:Study\s+)?Load:\s*$", before):  # session 26023 (mend 90): an item's start date
+            sd = re.match(r"[^\u25aa\u2022\u2713]{0,80}?\u25aa\s*((?:Targeted\s+)?Start\s+Date:\s*(?:(?:Early|Mid|Late)[-\s]?|"
+                          r"(?:January|February|March|April|May|June|July|August|September|October|November|December)\s+)?((?:19|20)\d\d))\b", s[b:b + 200])
+            if sd:
+                date_words, year = sd.group(1), sd.group(2)
         if not date_words:  # session 26023 (mend 70): "growth through 2033 of +4,000MW"
             pd = re.search(r"\b((?:by|through)\s+((?:19|20)\d\d))\s+of\s*[+~]?\s*$", before[-40:], re.I)
             if pd:

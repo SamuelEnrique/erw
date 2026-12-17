@@ -900,5 +900,15 @@ class TestMendEightyNine(unittest.TestCase):  # session 26023, the consistency r
         self.assertEqual(r["370"]["x_load_kind"], "large load; the sentence names data centers")
 
 
+class TestMendNinety(unittest.TestCase):  # session 26023, rows with no service date whose figure a year follows
+    def test_an_items_start_date_dates_its_first_load(self):  # NorthWestern's slides of 13 February 2025
+        r, _ = read(find("northwestern", "Company: Confidential Data Center Developer", filed="2025-02-13"))
+        self.assertEqual((r["50"]["x_service_date_words"], r["50"]["x_service_year"]), ("Start Date: Mid-2027", "2027"))
+
+    def test_the_load_it_grows_to_takes_no_start_date(self):  # guard: the same item's 250 MW
+        r, _ = read(find("northwestern", "Company: Confidential Data Center Developer", filed="2025-02-13"))
+        self.assertEqual(r["250"]["x_service_date_words"], "")
+
+
 if __name__ == "__main__":
     unittest.main()
