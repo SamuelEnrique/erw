@@ -188,6 +188,8 @@ eye83: kept rows right,52 of 60,"runs/c940/eye83/kept_60.csv, verdict == right, 
 eye83: dropped sentences right,60 of 60,"runs/c940/eye83/dropped_60.csv, verdict == right, of those judged"
 eye84: kept rows right,57 of 60,"runs/c940/eye84/kept_60.csv, verdict == right, of those judged"
 eye84: dropped sentences right,60 of 60,"runs/c940/eye84/dropped_60.csv, verdict == right, of those judged"
+eye85: kept rows right,51 of 60,"runs/c940/eye85/kept_60.csv, verdict == right, of those judged"
+eye85: dropped sentences right,60 of 60,"runs/c940/eye85/dropped_60.csv, verdict == right, of those judged"
 eye9: kept rows right,46 of 60,"runs/c940/eye9/kept_60.csv, verdict == right, of those judged"
 eye9: dropped sentences right,60 of 60,"runs/c940/eye9/dropped_60.csv, verdict == right, of those judged"
 Part B: filings from 2024 not in chain 925's work list,563,rows of runs/c940/partb/missed_filings.csv

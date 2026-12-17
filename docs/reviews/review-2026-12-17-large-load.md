@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 18:37 UTC
+
+- **C940-271, eye read 85 (table124, seed 94085, `runs/c940/eye85/`): no mend.**
+  - Kept rows: 51 of 60 right; 9 Known limits, each listed. WEC's copies with no state (K10, K18, K26, K34, K53, K55), NorthWestern's slides naming no state (K36, K46), NextEra's 16.5 GW (K43, Q5).
+  - Right, read in full: AEP's "total contracted load growth through 2030 to 69 GW", added "primarily in Texas", takes no state (K2). AEP Texas's "45 gigawatts of prospective load seeking consideration for participation in the Batch Zero process", asked (K30). Ameren Missouri's IRP scenarios, "6 to 9 GW by 2045", the upper end of a range as mend 115 reads it (K54).
+  - Dropped sentences: 60 of 60 right. PG&E's slide "Derisked 3.6 GW" (D6); its release of the same day gives the 3.6 GW "now in final engineering", a row (K14). AES's 6.8 GW of contracts "including renewables PPAs" is a mixed total, as C940-242 (D44).
+
 ## 18:36 UTC
 
 - **C940-270, the stage probes run again on table124 (`runs/c940/probe_ns/*124.out`): no mend.**
