@@ -1,0 +1,61 @@
+E7 allete None 45: entry says no row (PolyMet); rows 0
+E7 allete None 50: entry says no row (PolyMet); rows 0
+E8 firstenergy 2025-07-30 95: entry says data centers; rows 1
+    b2d117115e748df2 8-K 2025-07-30 95 GWs status=in study [studies] state= kind=data centers (the words after it) whose=the company's util=FirstEnergy Corp
+E8 centerpoint 2026-02-19 7.5: entry says data centers; rows 1
+    1e5bae5a2d0dc673 8-K 2026-02-19 7.5 GWs status=under agreement [Under Construction] state= kind=data centers (the words after it) whose=the company's util=CenterPoint Energy Inc
+E13 sempra 2024-08-06 24: entry says data centers, another body's; rows 1
+    9d747473def2447d 8-K 2024-08-06 24 GW status=asked [Opportunities] state=TX kind=data centers (the words before it) whose=another body's, by the sentence: ERCOT f util=Oncor Electric Delivery
+E13 cms 2022-10-27 200: entry says not data centers; rows 1
+    e0824b74f4f00119 8-K 2022-10-27 200 MW status=not stated [] state=MI kind=not data centers (the words after it: Ma whose=the company's util=CMS Energy Corp
+E13 sempra 2024-04-02 2.6: entry says dated from 'in 2023'; rows 1
+    8775dcfd2d9fa2cd 8-K 2024-04-02 2.6 GW status=asked [queue] state=TX kind=large load; the sentence names data cent whose=the company's util=Oncor Electric Delivery
+E13 sempra None 26: entry says Sempra 26 GW by 2040: stage no longer two bullets on; rows 1
+    7c1b4406453d34d8 8-K 2024-04-02 26 GW status=not stated [] state=TX kind=large load; the sentence names data cent whose=the company's util=Oncor Electric Delivery
+E13 centerpoint 2026-04-23 4.2: entry says 4.2 a row under agreement; 2.5, 3.5, 4.5 (and 5) no row; rows 1
+    bdebebbda9c155d6 8-K 2026-04-23 4.2 GWs status=under agreement [Committed] state= kind=large load; the sentence names data cent whose=the company's util=CenterPoint Energy Inc
+E13 centerpoint 2026-04-23 2.5: entry says 4.2 a row under agreement; 2.5, 3.5, 4.5 (and 5) no row; rows 0
+E13 centerpoint 2026-04-23 3.5: entry says 4.2 a row under agreement; 2.5, 3.5, 4.5 (and 5) no row; rows 1
+    e69fe117a86e7c12 8-K 2026-04-23 3.5 gigawatts status=under agreement [under construction] state= kind=large load; the sentence names data cent whose=the company's util=CenterPoint Energy Inc
+E13 centerpoint 2026-04-23 4.5: entry says 4.2 a row under agreement; 2.5, 3.5, 4.5 (and 5) no row; rows 0
+E17 nextera 2026-05-18 48.5: entry says no row; rows 0
+E17 nextera 2026-05-18 60: entry says no row; rows 0
+E17 dominion 2026-05-18 132: entry says 132 and 21 another body's; 51 its own; rows 1
+    dd91eda334db438f 8-K 2026-05-18 132 GW status=asked [Pipeline] state= kind=large load; data centers not named in th whose=another body's, by the sentence: a chart util=Dominion Energy Inc
+E17 dominion 2026-05-18 21: entry says 132 and 21 another body's; 51 its own; rows 1
+    84074f33c0dd38bf 8-K 2026-05-18 21 GW status=asked [Pipeline] state= kind=large load; data centers not named in th whose=another body's, by the sentence: a chart util=Dominion Energy Inc
+E17 dominion 2026-05-18 51: entry says 132 and 21 another body's; 51 its own; rows 1
+    92fff75e8f4cf644 8-K 2026-05-18 51 GW status=asked [Pipeline] state= kind=large load; data centers not named in th whose=the company's util=Virginia Electric & Power Co
+E18 nextera 2026-05-18 130: entry says one row FPL's, another body's; one NextEra's; rows 2
+    baefb1e38184d3f5 8-K 2026-05-18 130 GW status=asked [opportunities] state= kind=large load; data centers not named in th whose=another body's, by the sentence: the com util=NextEra Energy Inc
+    9dd1f7df559aa0d3 8-K 2026-05-18 130 GW status=asked [opportunity] state= kind=data centers (the words after it) whose=another body's, by the sentence: NextEra util=Florida Power & Light Co
+E19 nextera 2026-05-18 21: entry says no row from the chart; rows 0
+E19 nextera 2026-05-18 51: entry says no row from the chart; rows 0
+E19 nextera 2026-05-18 132: entry says no row from the chart; rows 0
+E32 ppl 2025-02-28 400: entry says one row, not stated, PPL Corp, no state; rows 0
+E34 ppl 2025-02-28 8,000: entry says no row; rows 0
+E34 northwestern 2025-07-31 500: entry says 10-Q copy no row; the release's a row; rows 1
+    d30687c4cc892c9f 8-K 2025-07-31 500 megawatts status=asked [letter of intent] state= kind=large load; data centers not named in th whose=the company's util=NorthWestern Energy Group Inc
+E34 northwestern 2025-07-31 5: entry says 10-Q copy no row; rows 1
+    bd87e241f41df6e1 8-K 2025-07-31 5 megawatts status=asked [letter of intent] state= kind=large load; data centers not named in th whose=the company's util=NorthWestern Energy Group Inc
+E36 nationalgrid None 13.5: entry says no row; rows 0
+E36 sempra 2025-02-25 137: entry says Sempra's copy Sempra's, no state; Oncor's copy a row; rows 2
+    37938ae9e555944c 8-K 2025-02-25 137 gigawatts status=asked [potential] state= kind=large load; data centers not named in th whose=the company's util=Sempra
+    ac041ab52820381c 8-K 2025-02-25 137 gigawatts status=asked [requests] state=TX kind=large load; data centers not named in th whose=the company's util=Oncor Electric Delivery
+E27 rows read data centers not named (Evergy 1.4 GW; WEC 500 MW, 2.6 GW, 3,200 and 1,300 MW of 2026): entry says 11; 11
+     evergy 2026-11-05 1.4 gigawatt Evergy Inc 
+     wec 2026-02-06 500 MW WEC Energy Group Inc WI
+     wec 2026-02-06 2.6 GW WEC Energy Group Inc WI
+     wec 2026-03-02 2.6 GW WEC Energy Group Inc WI
+     wec 2026-03-02 500 MW WEC Energy Group Inc WI
+     wec 2026-04-01 2.6 GW WEC Energy Group Inc WI
+     wec 2026-04-01 500 MW WEC Energy Group Inc WI
+     wec 2026-11-06 3,200 MW WEC Energy Group Inc WI
+     wec 2026-11-06 1,300 MW WEC Energy Group Inc WI
+     wec 2026-12-04 3,200 MW WEC Energy Group Inc WI
+     wec 2026-12-04 1,300 MW WEC Energy Group Inc WI
+E31 WEC Energy Group, no state, Port Washington: entry says 19 on table135; 21
+E31 WEC Energy Group, no state, I-94 (not Port Washington): entry says 6 on table135; 6 [(('2025-11-07', '2.1'), 1), (('2025-12-05', '2.1'), 1), (('2026-05-11', '2.6'), 1), (('2026-06-01', '2.6'), 1), (('2026-08-03', '2.6'), 1), (('2026-09-04', '2.6'), 1)]
+E31 WEC, no state, Cloverleaf: entry says 4; 4 [(('2025-02-07', '1'), 1), (('2025-03-03', '1'), 1), (('2025-04-04', '1'), 1), (('2025-05-16', '1'), 1)]
+E31 CenterPoint, no state: entry says 12 (29 September 2025 to 23 April 2026); 18 [('2025-09-29', 1), ('2025-10-23', 1), ('2026-02-19', 4), ('2026-04-23', 6), ('2026-10-27', 6)]
+E31 NorthWestern, no state: entry says 14 slides + 10 several named + 2 10-Q; 26 several named 10 [(('10-Q', '2026-11'), 2), (('8-K', '2025-02'), 2), (('8-K', '2025-06'), 4), (('8-K', '2025-07'), 2), (('8-K', '2025-09'), 6), (('8-K', '2025-10'), 2), (('8-K', '2026-02'), 2), (('8-K', '2026-04'), 2), (('8-K', '2026-07'), 2), (('8-K', '2026-11'), 2)]
