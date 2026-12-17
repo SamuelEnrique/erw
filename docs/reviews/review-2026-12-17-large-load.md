@@ -3,7 +3,7 @@
 1. **Rows:** 988 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 969 figures: asked 358, in study 45, under agreement 369, in service 27, not stated 170; and 19 "none named".
    - Written internal under the data lock at 20:46 UTC. Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
-   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 580 right, 124 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-318). Every sentence of the extract that gave no row has been read too, and every row of chain 900's readers at least once (C940-312, C940-313).
+   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 580 right, 124 of a kind the Known limits list holds, 47 not sure (Q4, Q5, Q6), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-320). Every sentence of the extract that gave no row has been read too, and every row of chain 900's readers at least once (C940-312, C940-313).
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -36,6 +36,15 @@
    - (Q7) Fortis's 6-K of 1 August 2025 says of TEP's data-center customer: "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW". TEP's own filings give its ~300 MW agreement but not the 600 MW. Fortis's filings are read for Central Hudson only. In all, 23 figures are left out on this ground (C940-215): for TEP also "500 MW to 700 MW at a second site"; for ITC, a transmission company, Big Cedar's 1,600 MW in two phases of 800 MW, "another 1,600 MW" for the Big Cedar Load Expansion (6 May 2026) and a substation "to support 300 megawatts" (March 2026). Big Cedar's load is that of IPL's customers there, which Alliant's own filings report (1.9 GW of agreements). Should a parent's figure for a company that files its own reports be taken, named to that company? Default: no; it is a Known limit (C940-194).
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
+
+## 21:05 UTC
+
+- **C940-320, eye read 112 (table135, seed 94112; `runs/c940/eye112/`), first pass blind; and the dropped sentences of eye reads 110 and 111, not read when C940-315 and C940-317 were written: no mend.**
+  - Correction: C940-315 and C940-317 gave the kept rows only. The 60 dropped sentences each draw took were not read then (no `dropped_60.csv` was written). They are read now, below.
+  - First pass (`kept_60_firstpass.csv`): 55 of 60 as settled. All 5 others were the reader's: two prints cut short (Exelon's news timeline, "IL: Tract plans for 1GW Data Center", not stated; DTE's "3-4 GW of additional pipeline opportunities" of 28 July 2026, its own words); Oncor's "Eligible Load ... 19 GW Base Load" of 5 November 2026, read asked, called right though C940-316 settled the base load figures as the listed limit; NorthWestern's remaining development agreements in its 10-Q of 5 November 2026, Q4 before its listed state; CMS's "450 MW Online" among a chart's labels (listed).
+  - Kept rows after the full read: 43 right, 13 Known limits, 4 not sure (Q4), each the settled verdict.
+  - Dropped sentences: eye read 112, 60 of 60 right (CenterPoint's "over 17 gigawatts of Batch Zero submissions" and Exelon's ~11 GW, 18 GW and 17+ GW have rows from other sentences; AES's 310 MW is the repeat of its own row, Q6). Eye read 111, 58 right and 2 Known limits: Fortis's 6-K of 7 May 2025 gives ITC's Big Cedar phases (800 MW and another 800 MW) and its 1,600 MW, a sister company that files its own reports (the list's entry; Q7). Eye read 110, 59 right and 1 Known limit: PG&E's deck of 24 April 2025, outside chain 900's table (C940-222). Fortis's 300 MW of 1 August 2025 is TEP's, a row from TEP's own filings.
+  - Settled: unchanged, 751 rows, 580 right, 124 Known limits, 47 not sure, none not right.
 
 ## 21:02 UTC
 
