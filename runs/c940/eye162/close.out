@@ -1,0 +1,3 @@
+kept first pass as settled: 58 of 60; differences: ['25', '40']
+kept after the full read: right 41, known limits 14, not sure 5 {'Q4': 4, 'Q6': 1}
+dropped: new []; blind as settled 60 of 60, differences []; after the full read {'right': 56, 'known limits': 4}

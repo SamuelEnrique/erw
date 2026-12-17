@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 23:31 UTC: C940-400: eye read 162, kept 58/60, dropped 60/60. If this window stops here: table138 is written; landing rows C940-70 to C940-81 requested (C940-390 on, not yet in a row); Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next: `bash runs/c940/eye_draw.sh 163`, closed by close_eye.py) on table138.
 - 23:30 UTC: C940-399: eye read 161, kept 59/60, dropped 60/60. If this window stops here: table138 is written; landing rows C940-70 to C940-81 requested (C940-390 on, not yet in a row); Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next: `bash runs/c940/eye_draw.sh 162`, closed by close_eye.py) on table138.
 - 23:28 UTC: C940-398: method note's older-table counts checked on table138 and brought to it. If this window stops here: table138 is written; landing rows C940-70 to C940-81 requested (C940-390 on, not yet in a row); Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next: `bash runs/c940/eye_draw.sh 161`, closed by close_eye.py) on table138.
 - 23:27 UTC: C940-397: repeats on table138 as on table131 (18 and 27); method note names table138. If this window stops here: table138 is written; landing rows C940-70 to C940-81 requested (C940-390 on, not yet in a row); Part A goes on with probes not yet run (grep the review first) and fresh eye reads (next: `bash runs/c940/eye_draw.sh 161`, closed by close_eye.py) on table138.
