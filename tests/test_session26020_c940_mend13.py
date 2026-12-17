@@ -691,5 +691,16 @@ class TestMendSeventyOne(unittest.TestCase):  # session 26023, eye read 26 K39
         self.assertTrue(skipped.get("2.5 GW", "").startswith("not load: a change"))
 
 
+class TestMendSeventyTwo(unittest.TestCase):  # session 26023, eye read 27 K31
+    def test_industrial_load_holding_data_centers(self):  # CenterPoint's release of 23 April 2026
+        r, _ = read(find("centerpoint", "Announces 12.2 gigawatts of firmly committed industrial load at Houston Electric", filed="2026-04-23"))
+        self.assertFalse(r["12.2"]["x_load_kind"].startswith("not data centers"))
+
+    def test_both_named_and_data_centers_nearest(self):
+        self.assertTrue(R.load_kind("", " of firmly committed industrial load and increased its data center load forecast", "", "").startswith("data centers and other load"))
+        self.assertTrue(R.load_kind("12 gigawatts of firmly committed industrial load, now expecting data center load of ", " to be energized", "", "").startswith("data centers (the words before it, nearest)"))
+        self.assertTrue(R.load_kind("", " of load from other industrial sectors", "", "").startswith("not data centers"))
+
+
 if __name__ == "__main__":
     unittest.main()

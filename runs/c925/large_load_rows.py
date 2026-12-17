@@ -222,7 +222,7 @@ def segments(s, figs, i):
 FOOTNOTE = re.compile(r"\s\(\d{1,2}\)\s+(?=(?:Refers|Represents|Based|Source|Includes|Excludes|Reflects|Assumes|As of|Related)\b)")
 
 
-NONDC = re.compile(r"non-?\s?data[- ]?cent\w*|oil\s*(?:\+|&|and)\s*gas|other than data|other large[- ]loads?|other industrial|industrial sectors|industrial (?:load|customers|growth)|"
+NONDC = re.compile(r"non-?\s?data[- ]?cent\w*|oil\s*(?:\+|&|and)\s*gas|other than data|other large[- ]loads?|other industrial|industrial sectors|"  # session 26023 (mend 72): not a bare "industrial load"
                    r"crypto\w*|bitcoin|mining|manufactur\w*|hydrogen|\bLNG\b|oil and gas|semiconductor|electrification", re.I)
 DC = re.compile(r"(?<!non-)(?<!non )data[- ]?cent\w*|hyperscal\w*|\bAI\b|artificial intelligence|colocation", re.I)
 
@@ -239,6 +239,11 @@ def load_kind(before, after, s, ctx):
     for side, t in (("after", after[:100]), ("before", before[-100:])):
         t = re.sub(r"\bexclud(?:es|ing)\s+(?:other large[- ]loads?|other load)", " ", t, flags=re.I)  # session 26023 (mend 44)
         nd, dc = NONDC.search(t), DC.search(t)
+        ind = list(re.finditer(r"\bindustrial (?:load|customers|growth)", t, re.I))  # session 26023 (mend 72)
+        if dc and ind:
+            if side == "before" and max(x.start() for x in DC.finditer(t)) > ind[-1].end():
+                return f"data centers (the words {side} it, nearest)"
+            return f"data centers and other load (the words {side} it)"
         if side == "before" and nd and dc and not nd.group(0).lower().startswith("non"):
             if max(m.start() for m in DC.finditer(t)) > max(m.end() for m in NONDC.finditer(t)):
                 return f"data centers (the words {side} it, nearest)"  # session 26023 (mend 44): Pinnacle's 640 MW

@@ -244,7 +244,9 @@ figure on a slide ("Utility + Government 4 GW") is the figure's own, before the 
 label with only the row's count of requests between it and the figure ("Data Center / IT 356 210 GW"). A further draw
 of the whole table: 59 of 60 rows right (the one not right, that table cell, then mended) and 60 of 60 sentences.
 The next: 57 of 60 and 60 of 60. Two narrow changes followed: "through 2033 of" right before a figure is its date,
-and a figure right after "increased N%, or" is a change, not load.
+and a figure right after "increased N%, or" is a change, not load. The next draw, 57 of 60 and 60 of 60, led to one
+more: a bare "industrial load" (CenterPoint's, AEP's "commercial and industrial") holds data centers and is no
+longer read as other load.
 
 ## What it is not
 

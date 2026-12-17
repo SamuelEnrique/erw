@@ -2,7 +2,7 @@
 
 1. **Rows:** 996 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 977 figures: asked 365, in study 45, under agreement 362, in service 24, not stated 181; and 19 "none named".
-   - Written internal under the data lock at 13:43 UTC. Validator PASS. All 756 of the generic reader's rows found again in the filing's text.
+   - Written internal under the data lock at 13:46 UTC. Validator PASS. All 756 of the generic reader's rows found again in the filing's text.
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -33,6 +33,16 @@
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 13:46 UTC
+
+- **C940-104, eye read 27 (a draw of all of table71, seed 94027) and mend 72** (table72 written at 13:46 UTC; 996 rows; 213 tests pass; `runs/c940/eye27/`):
+  - Kept rows: 57 of 60 right.
+    - K31 and K26 not right, mended: CenterPoint's "12.2 gigawatts of firmly committed industrial load ..., expecting 8 gigawatts of data center load" (23 April 2026) and a segment of its chart read not data centers.
+    - K1 not right, a Known limits kind: Oncor's "At least 38 GW of large load" in the 2026 RTP reads not data centers from an interleaved "Oil + Gas" cell.
+  - Dropped sentences: 60 of 60 right.
+  - Mend 72: a bare "industrial load" is no longer a sign of load other than data centers. CenterPoint's "industrial load" and AEP's "commercial and industrial load additions" hold data centers. With data centers in the same words it reads as both, unless data centers are nearer the figure in the words before it. "Other industrial" and "industrial sectors" still mean other load.
+  - Seven rows changed, each from "not data centers" to large load: six of CenterPoint's and AEP's, and Oncor's 2.6 GW of 2 April 2024. Two drafts were narrowed first: one read CenterPoint's 12 GW as data centers alone, the other its 8 GW of data centers as both.
 
 ## 13:43 UTC
 
@@ -864,7 +874,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 09:39 UTC
 
-- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 211 now, with mends 15 to 71; mends 47, 54, 61 to 63 and 68 were not kept).
+- **C940-1, Part A, the reader:** 12 rounds of mends before table11, each with a test (105 tests passed then; 213 now, with mends 15 to 72; mends 47, 54, 61 to 63 and 68 were not kept).
   - Eye reads of 60 kept rows and 60 dropped sentences, each a fresh draw. Kept rows right: 39, 36, 36, 27, 46, then 50 (read 6). Dropped sentences right: 54, 59, 56, 60, 59, then 56 of 59. Reads 7, 8 and 9 are in C940-15, C940-19 and C940-27.
   - Your Piketon ruling: AEP's 10,400 MW and 800 MW are asked (the campus is proposed); the 3.2 GW is transmission capacity, not load.
   - The two defaults stand: no SEC contact string on a code machine; Exelon's "high probability load" is not stated (6 rows).
