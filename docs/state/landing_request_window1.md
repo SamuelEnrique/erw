@@ -1797,3 +1797,12 @@ sha256 in `runs/c940/table129.sha256`. Same file, nothing else written; the main
 | # | Branch at commit | What it holds | Tests run | When | State |
 |---|---|---|---|---|---|
 | C940-65 | `wip/c940-large-load` at a2e93ecd6 or later | The same as C940-64 (which this row replaces), now on table129, with reviews C940-257 to C940-277 (eye reads 78 to 88; probes; mends 125 to 129) and the method note's sentences since | chain 925's and 940's 334 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | requested |
+
+**Written again (a record, nothing to do), session 26023.** Mend 130, under `lock.py run` at 19:27 UTC: table130,
+990 rows (1 replaced: CenterPoint's 2 GW of 27 October 2026 is now the slide's studied load, not the footnote's
+distribution-level demand), 750 found again, PASS; sha256 in `runs/c940/table130.sha256`. Same file, nothing else
+written; the main checkout unchanged.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-66 | `wip/c940-large-load` at b877baf95 or later | The same as C940-65 (which this row replaces), now on table130, with reviews C940-257 to C940-280 (eye reads 78 to 90; probes; mends 125 to 130) and the method note's sentences since | chain 925's and 940's 336 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | requested |
