@@ -4054,3 +4054,85 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y69.md`. The round is 
   - q1369 (every professional, no pass-on; "SAIDI is a mean; hurricane luck"), q1371 (two engineers, two outsiders; "starting at 2000");
   - q1377 (every investor, two engineers, one pass-on; "nameplate MW"), q1374 (no stop), q1376 (every outsider, no pass-on; "small bases").
 - **Not sent to the panel:** q1362, q1363, q1365, q1367, q1370, q1372, q1373, q1375 and q1380 (above); q1378 and q1379 (refused).
+
+## Part BT: the 20 answers (q1381 to q1400)
+
+- **Answers:** questions in `questions_bt.md`, written before any table was opened for this part, each table's variables and span listed first; every one asks "in how many" or "on how many". Answers in `answers/q1381` to `q1400` (CSV, Python, Stata), `answersBT.json`, built by `build_bt.py`.
+- **Route 2:** `count_csv_bt.py`, written and committed before route 1's code: 525 figures, 0 differ (527 after q1381 was counted from 2015 in both routes; 562 after round Y70's faults added Texas's months, December 2026 at ERCOT and the coal dated to retire).
+- **Refused by name:** q1391 (capacity factors): EIA's table as held runs 2023 to 2025. The span had been taken from memory; the lesson: read each table's span from `coverage.csv` as well as its variables.
+- **Causes taken out before any post:** route 1 had first named the February 2021 storm in q1383; the tables give no storm.
+- **EIA-860M's lists:** `coverage.csv` dates a list by its retrieval; the lists held are October 2026's (operating, planned) and August 2026's (retired), and every answer names its month.
+- **Scored for round Y70:** q1400, q1381, q1393, q1383, q1386, q1397, q1395, q1392 and q1398.
+- **Not sent:** q1382 (colder Januaries, near Y69's T6); q1384 (net importers barely moved, operators held 54 to 45); q1385 (coal in January, one month against one); q1387 (homes' record January in 2 states); q1388 (near earlier renewables findings); q1389 (22 states withheld); q1390 (coal stocks moved nothing); q1394 (near T4); q1396 (a year not yet ended); q1399 (one month against one).
+
+## Round Y70: three kept for the trade, all mended
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y70.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). T10 (California's curtailment, q1395) survives R0 but repeats X1 and Y12, kept already. Three meet the trade rule, and each fault the readers named, checked against the tables, changed the finding's words. Specs: `docs/state/c920/posts/build_specs_bt.py` (60 checks, 0 differ). The next finding number is Y78.
+- **A caution for X1 and Y12, for Samuel:** from 2026 `caiso_curtailment_daily` reads CAISO's Daily Renewable Report, before it the production and curtailment workbook; a change on 2025 sets two products of CAISO side by side, and no check of curtailment across the two is held. Every engineer doubted 2026's largest day (112,882 MWh, 17 May 2026); it is the report's.
+
+### Y75 (q1393): Texas's solar farms passed its coal plants
+
+- **The one sentence:** From January to September 2026, Texas's solar farms made more electricity than its coal plants, 64.8 TWh against 50.2; in the same months of 2019 solar made 3.4 and coal 71.8.
+- **The one number:** 64.8 against 50.2 TWh.
+- **The numbers:**
+  - Texas, January to September: solar 3.4, 6.6, 11.3, 18.2, 22.2, 30.9, 51.4, 64.8 TWh (2019 to 2026); coal 71.8, 57.8, 69.3, 66.4, 55.0, 48.8, 52.5, 50.2.
+  - Solar led in every month of 2026 held but January (February to September).
+  - Over the whole of 2025 coal led: 68.9 TWh against solar's 66.1.
+  - Of the 34 states burning a billion kWh or more of coal from January to September 2026, solar farms made more in 5 (Arizona, Florida, Mississippi, Texas, Virginia); in 2019, 1 of 37 (Nevada).
+- **What the readers got right:**
+  - "20 states" counted 11 that burn little or no coal: the finding counts the states where coal still runs at size, and leads with Texas.
+  - January to September is solar's strong stretch: the finding claims the nine months only and gives 2025's whole year beside.
+- **Why now:** the year's end, and the first nine months of 2026 are the newest EIA holds.
+- **Source line:** "Source: U.S. Energy Information Administration, Electric Power Monthly, net generation by state and fuel, January to September; solar farms are utility-scale solar (rooftop solar left out); 2026's months are first figures; via ERW (eia_state_generation_monthly)."
+- **Be careful about:** nine months, not a year; first figures for 2026; rooftop solar left out; no cause given.
+- **Two charts:**
+  - `tx_solar_coal_run`: Texas's solar and coal, January to September of each year 2019 to 2026; the axis from 0.
+  - `tx_solar_coal_bars`: coal and solar farms, 2019 against 2026.
+
+### Y76 (q1383): ERCOT's dearest winter but one
+
+- **The one sentence:** Last winter, power on ERCOT's grid in Texas averaged $34.71 a megawatt-hour at the hub in real time, the dearest of any winter held from 2015 to 2016 but 2020 to 2021's, with 6 days at $100 or more.
+- **The one number:** 6 days at $100 or more (9 in 2020 to 2021; none this winter to 15 December).
+- **The numbers:**
+  - Days at $100 or more, each winter from 2015 to 2016: 0, 0, 3, 0, 0, 9, 2, 1, 2, 2, 6.
+  - Last winter's six: 1 December and 24 to 28 January; the dearest 25 January 2026 at $263.
+  - Winters' means: $16.60, $22.76, $26.72, $24.95, $16.83, $487.29, $33.36, $31.50, $23.12, $29.50, $34.71.
+  - This winter to 15 December (15 whole days): no day at $100, the dearest 8 December at $36.93, the mean $23.82.
+- **What the readers got right:**
+  - 2019 to 2020 was a cheap base: the finding sets last winter against every winter.
+  - Last winter posted in a new winter is stale: this winter so far is given beside.
+  - Five of the six days ran together: said, with no cause named.
+- **Why now:** winter has begun; this winter's first fortnight is held.
+- **Source line:** "Source: ERCOT, real-time settlement point prices at the hub average, the day's mean over every 15-minute interval (Central time); winter December to February; via ERW (ercot_all_hub_prices_history)."
+- **Be careful about:** a day's mean at the hub is not what a buyer paid; 2021 to 2022's mean ($33.36) is close to last winter's; no cause given.
+- **Two charts:**
+  - `ercot_winter_days_bars`: days at $100 or more each winter, with this winter to 15 December apart.
+  - `ercot_winter_daily_run`: each day's mean, December 2025 to February 2026, the $263 day named.
+
+### Y77 (q1398): coal retirements at their lowest from 2015
+
+- **The one sentence:** America retired 2.6 GW of coal plants in 2025, the least of any year from 2015 (16.7 GW), and EIA's August list shows none yet in 2026, though its October list of plants running still dates 4.1 GW of coal to retire in 2026.
+- **The one number:** 2.6 GW in 2025.
+- **The numbers:**
+  - Coal retired, GW, 2015 to 2025: 16.7, 8.7, 6.9, 14.6, 14.5, 12.1, 6.4, 15.1, 9.5, 4.5, 2.6; 2026 to August: 0.
+  - States with a coal retirement: 22 in 2015, 5 in 2025 (Arizona, Delaware, Iowa, New Hampshire, Utah).
+  - Dated to retire (October 2026's operating list): 2026, 9 generators, 4.1 GW (Colorado, Indiana, Michigan, Minnesota); 2027, 19 generators, 7.1 GW in 8 states.
+- **What the readers got right:**
+  - Gigawatts, not states: the finding leads with gigawatts.
+  - "None to August" may be the list lagging: the dated retirements are given beside, and neither list's month is hidden.
+  - No cause: the tables give none, and the finding names none.
+- **Why now:** the year's end, when planned retirements fall due or move.
+- **Source line:** "Source: U.S. Energy Information Administration, Form EIA-860M, retired generators (August 2026's list) and operating generators' planned retirement dates (October 2026's list), coal; via ERW (eia860m_retired_generators_all, eia860m_operating_generators)."
+- **Be careful about:** two lists of two months; a planned date can move; capacity as EIA lists it.
+- **Two charts:**
+  - `coal_retired_bars`: GW retired each year 2015 to 2026, 2025 marked.
+  - `coal_dated_bars`: retired in 2025 and 2026 to August against dated for 2026 and 2027.
+
+### Dead in Part BT
+
+- **Failed the panel:**
+  - q1400 (two professionals stopped in draw 1; "one July; the Netherlands is Rotterdam": over twelve months 96 of 162 partners against 59 of 170 in 2010);
+  - q1381 (every outsider, no professional; "event counts by forecast zone");
+  - q1386 (two stops; "not adjusted for weather or homes"), q1397 (one stop; "October's plan posted in January"), q1392 (one stop; "a first-year terminal counted").
+- **Kept already:** q1395 (X1, Y12).
+- **Not sent to the panel:** q1382, q1384, q1385, q1387, q1388, q1389, q1390, q1394, q1396 and q1399 (above); q1391 (refused).

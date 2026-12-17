@@ -1,0 +1,205 @@
+{
+ "id": "tx_solar_coal_run",
+ "kind": "run",
+ "title": "Electricity Texas made from solar farms and from coal, January to September of each year, 2019 to 2026",
+ "titleLines": 3,
+ "source": "Net generation, January to September of each year, terawatt-hours: solar farms (utility-scale; rooftop solar left out) and coal; 2026's months are EIA's first figures. Source: U.S. Energy Information Administration, Electric Power Monthly, via ERW (eia_state_generation_monthly).",
+ "x": [
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024",
+  "2025",
+  "2026"
+ ],
+ "xTicks": [
+  {
+   "i": 0,
+   "label": "2019"
+  },
+  {
+   "i": 1,
+   "label": "2020"
+  },
+  {
+   "i": 2,
+   "label": "2021"
+  },
+  {
+   "i": 3,
+   "label": "2022"
+  },
+  {
+   "i": 4,
+   "label": "2023"
+  },
+  {
+   "i": 5,
+   "label": "2024"
+  },
+  {
+   "i": 6,
+   "label": "2025"
+  },
+  {
+   "i": 7,
+   "label": "2026"
+  }
+ ],
+ "runYMin": 0,
+ "yMax": 80,
+ "yTicks": [
+  {
+   "v": 0,
+   "label": "0"
+  },
+  {
+   "v": 20,
+   "label": "20"
+  },
+  {
+   "v": 40,
+   "label": "40"
+  },
+  {
+   "v": 60,
+   "label": "60"
+  },
+  {
+   "v": 80,
+   "label": "80 TWh"
+  }
+ ],
+ "series": [
+  {
+   "name": "Solar farms",
+   "tone": "cardinal",
+   "values": [
+    3.42151946,
+    6.62991133,
+    11.29005385,
+    18.17058562,
+    22.20584669,
+    30.85840413,
+    51.385738780000004,
+    64.84465383
+   ],
+   "nameI": 4
+  },
+  {
+   "name": "Coal",
+   "tone": "mark",
+   "values": [
+    71.75040351999999,
+    57.84805576,
+    69.34035357,
+    66.41129855,
+    55.005676009999995,
+    48.83813172,
+    52.51357007,
+    50.21972167
+   ],
+   "nameI": 2
+  }
+ ],
+ "noBand": true,
+ "ticker": {
+  "prefix": "",
+  "decimals": 1,
+  "suffix": " TWh",
+  "series": 0,
+  "words": "solar farms,\nJanuary to September"
+ },
+ "notes": [
+  {
+   "i": 0,
+   "dx": 6,
+   "dy": -12,
+   "tone": "mark",
+   "series": 1,
+   "anchor": "left",
+   "text": [
+    "coal 71.8"
+   ]
+  },
+  {
+   "i": 7,
+   "dx": -8,
+   "dy": -12,
+   "tone": "cardinal",
+   "series": 0,
+   "anchor": "right",
+   "text": [
+    "solar 64.8"
+   ]
+  },
+  {
+   "i": 7,
+   "dx": -8,
+   "dy": 16,
+   "tone": "mark",
+   "series": 1,
+   "anchor": "right",
+   "text": [
+    "coal 50.2"
+   ]
+  }
+ ],
+ "shapes": {
+  "ig": {
+   "safeTop": 0,
+   "safeBottom": 190,
+   "scale": 1.1,
+   "titleLines": 4
+  }
+ },
+ "facts": {
+  "question": "q1393",
+  "texas_jan_sep_twh": {
+   "2019": {
+    "solar": 3.42151946,
+    "coal": 71.75040351999999
+   },
+   "2020": {
+    "solar": 6.62991133,
+    "coal": 57.84805576
+   },
+   "2021": {
+    "solar": 11.29005385,
+    "coal": 69.34035357
+   },
+   "2022": {
+    "solar": 18.17058562,
+    "coal": 66.41129855
+   },
+   "2023": {
+    "solar": 22.20584669,
+    "coal": 55.005676009999995
+   },
+   "2024": {
+    "solar": 30.85840413,
+    "coal": 48.83813172
+   },
+   "2025": {
+    "solar": 51.385738780000004,
+    "coal": 52.51357007
+   },
+   "2026": {
+    "solar": 64.84465383,
+    "coal": 50.21972167
+   }
+  },
+  "months_solar_led_2026": "02 03 04 05 06 07 08 09",
+  "whole_2025_twh": {
+   "solar": 66.0582702,
+   "coal": 68.88907904999999
+  },
+  "states_burning_1_twh_of_coal_where_solar_led": {
+   "2019": "NV",
+   "2026": "AZ FL MS TX VA"
+  }
+ },
+ "frames": 300
+}

@@ -340,6 +340,13 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - `build_specs_bs.py`: homeprice_yoy_run, homeprice_twelve_map, homeprice_sept_map, winter_large_count_bars, us48_winter_summer_run; 96 checks, 0 differ. `round_y69.md`, candidates.md Part BS and Round Y69. The next finding is Y75.
 - Lessons for Y70: the pump price at Christmas reaches the outsider; prices and bills draw the trade, which asks for twelve months and the run; a season against a season needs every year; count the large and give the hour beside the day; name the reader's state when no map is in the post.
 
+### 17 December 2026, 05:55 to 06:20 UTC: Part BT and round Y70, three kept for the trade (Y75 to Y77)
+
+- Part BT (q1381 to q1400), questions before any table, each table's variables listed first; route 2 first, then route 1: 525 figures, 0 differ (562 after round Y70's faults added runs). q1391 refused (capacity factors held 2023 to 2025: a span taken from memory; read every span from coverage.csv). EIA-860M's lists are October's and August's, said in each answer.
+- Round Y70: nine from Part BT. Valid (Thanksgiving 3 of 3, negative 0). T10 (California's curtailment) survives R0 but repeats X1 and Y12. Three kept for the trade, all mended after their faults were checked: Y75 (q1393, Texas's solar farms made 64.8 TWh from January to September 2026 against coal's 50.2; in 5 of the 34 states still burning coal at size solar led, against 1 of 37 in 2019), Y76 (q1383, last winter ERCOT's dearest on average but 2020 to 2021's, 6 days at $100 or more; none this winter to 15 December), Y77 (q1398, 2.6 GW of coal retired in 2025, the least from 2015; 4.1 GW still dated for 2026 on October's list). A caution for X1 and Y12 noted for Samuel: from 2026 CAISO's curtailment comes from a different product.
+- `build_specs_bt.py`: tx_solar_coal_run, tx_solar_coal_bars, ercot_winter_days_bars, ercot_winter_daily_run, coal_retired_bars, coal_dated_bars; 60 checks, 0 differ. `round_y70.md`, candidates.md Part BT and Round Y70. The next finding is Y78.
+- Lessons for Y71: count only where the comparison bites; one state of size beats a count of small ones; a winter needs every winter and this winter so far; lead with gigawatts and with what is still dated to come; say when a change crosses two products of one publisher.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
@@ -352,4 +359,6 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 - Spec `outage_average_map` (`build_specs_bq.py`, an addition to H1) waits for the render gate with the rest.
 - Specs of Y69 to Y72 (`build_specs_br.py`) wait for the render gate with the rest.
 - Specs of Y73 and Y74 (`build_specs_bs.py`) wait for the render gate with the rest.
+- Specs of Y75 to Y77 (`build_specs_bt.py`) wait for the render gate with the rest.
+- Part BU (q1401 to q1420), questions before any table, each table's variables and its span read from coverage.csv first; then both routes and round Y71 (Y70's lessons above).
 - Part BS (q1361 to q1380), questions before any table, each variable's span read first, repeats checked by subject words against every part and the kept findings; then both routes and round Y69 (Y68's lessons: the run beside any fixed price line; days are not hours; a margin against padded counts; words the outsider can hold, dollars and homes rather than TWh; say when DC is counted).
