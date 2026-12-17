@@ -52,6 +52,10 @@ GROUPS = [
      "but eye reads 56, 57, 75 and 76 called that a Known limit, which the list does not hold (C940-299)", "84074f33c0dd38bf dd91eda334db438f"),
     ("known limits", "the blind second read (eye read 100, C940-301) found a listed Known limit the one earlier read had called right: WEC's Microsoft 500 MW, "
      "DTE's 3-4 GW, WEC Energy Group's Port Washington copy with no state, CenterPoint's deck naming no state", "8146ac1a28064dbd 3a059894b872af7c 82e1b66d4856273b c70ab2788f2a3d78"),
+    ("known limits", "listed (C940-229, C940-315): CenterPoint's figures of Houston whose words, or the text read before them, name only Houston, so no state; "
+     "the same sentence's 3.5 GW and the same chart's 60 GW were already settled so, and eye reads before C940-315 called these right", "7f6cdd77aa129f87 238fcf0eb13eb412 d95f081d3a5aaf02"),
+    ("known limits", "listed: a sub-bullet whose lead-in the extract did not keep has no stage (AES's 10-Q of 1 August 2024, its 1.2 GW, not stated); "
+     "eye reads 56 and 61 called it right (C940-315)", "750d846f538f4b1b"),
 ]
 HAND = {}
 for verdict, reason, ids in GROUPS:

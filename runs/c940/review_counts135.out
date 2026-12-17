@@ -11,11 +11,11 @@
                                      938  rows filed 2024 to 2026
                                      770  rows of the generic reader
                                      968  rows found again: yes
-                                     750  settled verdicts: rows
-                                     750  settled verdicts: rows of the generic reader in the table
+                                     751  settled verdicts: rows
+                                     751  settled verdicts: rows of the generic reader in the table
                                      750  settled verdicts: rows read at least twice
-                                     591  settled verdicts: right
-                                     112  settled verdicts: known limits
+                                     588  settled verdicts: right
+                                     116  settled verdicts: known limits
                                       47  settled verdicts: not sure
                                        0  settled verdicts: not right
                                      751  generic reader's rows found again in the kept text
@@ -63,6 +63,7 @@
                                 18 of 18  eye109: chain 900's readers' rows right
                                 54 of 60  eye11: kept rows right
                                 59 of 60  eye11: dropped sentences right
+                                46 of 60  eye110: kept rows right
                                 54 of 60  eye12: kept rows right
                                 10 of 10  eye12: dropped sentences right
                                 56 of 60  eye13: kept rows right
