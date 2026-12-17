@@ -8,7 +8,7 @@ Each row keeps the document's address (documents.csv of W3), the company that fi
 and found-again test as the SEC table's rows; a document filed by a body that is not one utility (a commission's own
 order, a customer's or a trade group's comments) is read too, its rows marked "another body's".
 
-    python -I runs/c940/parte/read_held.py W3_DIR OUT.csv
+    python -I runs/c940/parte/read_held.py W3_DIR OUT.csv [--next]
 """
 import csv
 import importlib.util
@@ -30,10 +30,20 @@ FILER = [(r"^PPL Electric", "ppl", "PPL Electric Utilities Corp"), (r"^PECO", "e
          (r"^Pacific Gas and Electric", "pge", "Pacific Gas & Electric Co."),
          (r"^Oncor", "sempra", "Oncor Electric Delivery"), (r"^AEP Texas and CenterPoint", "", "")]
 STATE = {"pa_puc": "PA", "pgande": "CA", "texas": "TX"}
+# session 26023: Part E's next states (Missouri and Arizona; West Virginia, Wisconsin and Maryland not read), with
+# --next: the held documents of Missouri's EFIS and Arizona's eDocket; the filer read from the title when the row of
+# documents.csv names two companies
+STATE_NEXT = {"missouri": "MO", "evergy": "MO", "aps": "AZ"}
+FILER_NEXT = [(r"\bAmeren\b", "ameren", "Union Electric Co - (MO)"), (r"\bEvergy\b", "evergy", "Evergy Metro Inc"),
+              (r"^Arizona Public Service", "pinnacle", "Arizona Public Service Co")]
 
 
 def main():
     w3, out = sys.argv[1], sys.argv[2]
+    global STATE
+    nxt = "--next" in sys.argv[3:]
+    if nxt:
+        STATE = STATE_NEXT
     docs = {}
     for r in csv.DictReader(open(os.path.join(w3, "documents.csv"), encoding="utf-8")):
         u = r["document_url"]
@@ -47,6 +57,9 @@ def main():
             continue
         name = fn.split("__", 1)[1][:-4]  # the document's own file name
         key = re.sub(r"^(?:cpuc_supdoc_|cpuc_)", "", name).lower()
+        if nxt:
+            key = re.sub(r"^(?:efis_|azcc_)", "", key)
+            key = key[:-4] if key.startswith(tuple("0123456789")) and key.endswith(".pdf") else key
         d = docs.get(key) or next((v for k, v in docs.items() if k.endswith(key)), None)
         if d is None:
             print("no address for", fn)
@@ -55,6 +68,9 @@ def main():
         if grp == "texas" and ent.startswith("AEP Texas and CenterPoint"):  # one row of documents.csv names both
             ent = "CenterPoint Energy Houston Electric" if "CenterPoint" in d["document_title"] else "AEP Texas"
         slug, company = next(((s, c) for p, s, c in FILER if re.search(p, ent) and s), ("", ""))
+        if nxt:
+            who = d["document_title"] if ent.startswith("Ameren Missouri and Evergy") else ent
+            slug, company = next(((s, c) for p, s, c in FILER_NEXT if re.search(p, who)), ("", ""))
         if ent == "CenterPoint Energy Houston Electric":
             slug, company = "centerpoint", "CenterPoint Houston Electric"
         if ent == "AEP Texas":
