@@ -38,6 +38,13 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 18:24 UTC
 
+- **C940-258, eye read 78 (table124 as written, seed 94078, `runs/c940/eye78/`): no mend.**
+  - Kept rows: 56 of 60 right; 4 Known limits, each listed. A NorthWestern slide naming no state (K29); NextEra's 130+ GW named to FPL (K35); CenterPoint's cumulative energization chart (K58); CMS's pipeline chart (K59).
+  - Right, read in full: FirstEnergy's "2024 Data Center Peak load 160MW+" of 8 November 2024 is in two state panels, Pennsylvania's and Ohio's, each a row in its state (K18). AES Ohio's 900 MW takes under agreement from the bullet above it, "Signed or awarded 2.2 GW of new contracts" (mend 117; K39). AEP's Piketon campus, "proposed", is asked, the default of Samuel's ruling (K10).
+  - Dropped sentences: 60 of 60 right. FirstEnergy's "+5.0 GW vs." year-end 2025 is a change. PJM's backstop procurement of 14.8 GW is resources. AES's 310 MW is a repeat (Q6).
+
+## 18:24 UTC
+
 - **C940-257, service years again on the written table124 (`runs/c940/service_year_check.py`); no change.** 333 rows with date words: 330 take the year their words give. The same 3 as C940-196 do not: FirstEnergy's "beyond 2029F" (2 rows, an open end) and Oncor's "in 2023" of 2 April 2024 (a Known limit). 646 rows give no date.
 
 ## 18:23 UTC
