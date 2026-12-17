@@ -33,7 +33,8 @@ ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, HERE)
 import textutil  # noqa: E402
 
-FIG = textutil.FIG
+FIG = re.compile(textutil.FIG.pattern.replace(r"(MWs?|GWs?|megawatts?|gigawatts?)\b", r"(MWs?|GWs?|megawatts?|gigawatts?)(?:\b|(?=[abc]\s))"), re.I)  # mend 109: "~195 MWb signed YTD"
+assert FIG.pattern != textutil.FIG.pattern
 QUAL = re.compile(r"(approximately|about|around|roughly|nearly|almost|over|more than|in excess of|up to|at least|"
                   r"exceeding|exceeded|exceeds|~|>|<|less than)\s*$", re.I)
 NEWS_HDR = re.compile(r"\b(?:January|February|March|April|May|June|July|August|September|October|November|December) "

@@ -1164,5 +1164,14 @@ class TestMendHundredEight(unittest.TestCase):  # session 26023, C940-163: data-
         self.assertTrue(R.load_kind("", " of large load requests from data centers", "", "").startswith("data centers (the words after it)"))
 
 
+class TestMendHundredNine(unittest.TestCase):  # session 26023, C940-165: CMS's slide of 27 October 2026
+    def test_a_footnote_letter_on_the_unit(self):
+        r, _ = read(find("cms", "~195 MWb signed YTD", filed="2026-10-27"))
+        self.assertEqual((r["195"]["status"], r["100"]["status"]), ("under agreement", "under agreement"))
+
+    def test_energy_and_ac_units_are_not_figures(self):  # guard
+        self.assertEqual([m.group(0) for m in R.FIG.finditer("450 MWh of energy, 100 MWac solar, 75 MWb signed")], ["75 MW"])
+
+
 if __name__ == "__main__":
     unittest.main()

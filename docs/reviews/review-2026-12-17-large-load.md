@@ -34,6 +34,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 15:58 UTC
+
+- **C940-165, every CMS row read (table108, 34 rows); mend 109** (`runs/c940/probe_ns/cms_rows108.out`):
+  - 24 right: the releases' and 10-Qs' "reached an agreement with a new data center ... up to 1 GW" (five filings), "~230 MW contracted" for Switch (four decks), the 1,350 MW "cumulative contracted load since 2015", the yearly "incremental load" figures (not stated), "~9 GW pipeline opportunity", and the "Online" 450 MW (three decks).
+  - 9 Known limits, all of the new-load chart already listed: the ~9 GW pipeline's split values ("4 - 5 GW 1½ - 2 GW 1 - 2 GW", six rows in three decks) read by the nearest words, the two equal 2 GW values joined; Switch's "(In Plan) 900 MW"; "~100 MW signed YTD" twice in one deck joined; the unlabelled "~660 MW" (28 April 2026) read as data centers from the slide's names before it.
+  - 1 not right, mended: CMS's slide of 27 October 2026, "Corning Inc. ~100 MWb signed in 2025 450 MW Onlineb ~195 MWb signed YTD". The footnote letter is set on the unit, so "~100 MWb" and "~195 MWb" were not figures at all: neither rows nor dropped. In the whole extract these are the only two figures with such a letter.
+  - **Mend 109:** a unit followed by one footnote letter (a, b or c) and a space is a figure; "MWh" and "MWac" are not. 2 rows new (100 MW and 195 MW, under agreement, MI); the 450 MW beside them now takes its kind as in the April deck ("the sentence names data centers"). Tests: two in `TestMendHundredNine`; 293 pass. Table109: 973 rows, 733 found again, 0 failed. Waits for the lock.
+
 ## 15:55 UTC
 
 - **C940-164, eye read 55 (table108, seed 94055); no change** (`runs/c940/eye55/`):
