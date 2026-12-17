@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 17:11 UTC
+
+- **C940-210, eye read 63 (seed 94063, a draw of table117): kept 56 of 60 right, 4 Known limits; dropped 60 of 60 right; no mend** (`runs/c940/eye63/`):
+  - Known limits, all listed: WEC's Port Washington and I-94 corridor rows with no state, named by cities (K9, K50; the item of C940-206); CMS's ~9 GW pipeline chart (K36); Oncor's 24 GW of Permian demand read as data centers (K43, another body's).
+  - Read in full and right: FirstEnergy's Ohio "+4,000MW, with +1,100MW under agreement" (a total whose part is a row; no pipeline word, so not stated); Portland's "Up to 420 MW of 2026 executed contract ... expected energization in 2028"; PPL's 1.3 GW "under signed agreements" in LG&E's and KU's territories, named to the parent.
+  - Dropped: FirstEnergy's chart of 22 October 2025, WEC's 3.2 GW and TEP's 300 MW have rows of the same filings from other sentences. Idaho Power's "Lamb Weston's large load service requirements to exceed 20 MW" (D45) is left out as a threshold: 20 MW is the line for Idaho Power's special contracts, and the sentence gives no load amount. Eye reads 10, 11 and 45 had it not sure, and C940-207 missed it; it is settled here (the same filer's glossary gives "Large contract customer: Industrial customers demanding over 20 MW of load").
+
 ## 17:10 UTC
 
 - **C940-209, every row whose stage comes from the figure before it (`runs/c940/stage_figbefore_read.py`, table117): 65 rows, 51 distinct; all right or already listed; no change.** C940-130 read only the 6 of 71 that cross an item's boundary.
