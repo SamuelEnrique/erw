@@ -36,6 +36,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 19:30 UTC
+
+- **C940-281, eye read 91, the first on table130 (seed 94091, `runs/c940/eye91/`): no mend.**
+  - Kept rows: 45 of 60 right; 9 Known limits, each listed: WEC's copies with no state (Vantage's campus K8 and K32, Cloverleaf K10, the I-94 corridor K47 and K49); FirstEnergy's ~4 GW, whose "negotiations" went to the 19 GW (K17, C940-280); the merger deck's 130+ GW (K34); CMS's chart, "~100 MWb signed in 2025" after "Corning Inc." (K42); Alliant's 900 MW ESA "for the QTS Madison site", a city only in a sentence naming IPL and WPL (K58). 6 not sure, Q4 (K16, K23, K35, K39, K55, K60).
+  - Right, read in full: Kentucky Power's "amended agreement with TeraWulf Inc., for 1 GW of contracted demand" (K9); AEP Texas's "40 gigawatts of prospective load seeking consideration for participation in the Batch Zero process", asked (K15); Oncor's "~9 GW with technical studies validated by ERCOT", in study (K38); Black Hills's "prospective data center customer seeking to construct a 1.8 GW data center", asked, WY (K46).
+  - Dropped sentences: 60 of 60 right. PG&E's slide of 25 July 2024, "Incremental Load 1,000 MW", is a worked example of what new load saves customers (D2); Exelon's "Excludes 1 GW of other large load projects" and "Committed data center project" 18 GW are rows of chain 900's Exelon reader (D4, D56).
+
 ## 19:28 UTC
 
 - **C940-280, eye read 90 on table129 (seed 94090, `runs/c940/eye90/`); mend 130; table130 written at 19:27 UTC** (`runs/c940/probe_ns/diff129_130.out`):

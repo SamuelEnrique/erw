@@ -18,6 +18,7 @@ build is `runs/c940/table130/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 19:30 UTC: C940-281: eye read 91, the first on table130 (45 of 60 rows right, 9 Known limits, 6 Q4; dropped 60 of 60), no mend. If this window stops here: table130 is written; landing row C940-66 requested; Part A goes on with eye reads (next seed 94092) and probes on table130.
 - 19:29 UTC: C940-280: eye read 90 (41 of 60 rows right, 13 Known limits, 5 Q4, 1 not right; dropped 60 of 60); **mend 130** (demand at distribution level is not large load: CenterPoint's 2 GW of 27 October 2026); **table130 written** at 19:27 UTC, 990 rows, 750 found again, PASS; 336 tests. If this window stops here: table130 is written; landing row C940-66 requested; Part A goes on with eye reads (next seed 94091) and probes on table130.
 - 19:24 UTC: C940-279: stages taken from the figure before across a bullet, 9 rows (DTE's 3-4 GW, the class right, the cause traced to an earlier rule; Oncor's three as read before), no mend; the Known limit for run-together slides updated for mend 129. If this window stops here: table129 is written; landing row C940-65 requested; Part A goes on with eye reads (next seed 94090) and probes on table129.
 - 19:22 UTC: C940-278: eye read 89, the first on table129 (47 of 60 rows right, 9 Known limits, 4 Q4; dropped 59 of 60, 1 Known limit), no mend. If this window stops here: table129 is written; landing row C940-65 requested; Part A goes on with eye reads (next seed 94090) and probes on table129.
