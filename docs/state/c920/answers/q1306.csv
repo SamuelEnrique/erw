@@ -1,0 +1,56 @@
+# Chain 920, q1306: In how many of the 48 contiguous states were January to September 2026 warmer than NOAA's 20th-century average for those months, and by how much across the lower 48?
+# Built by docs/state/c920/answers/build_bp.py, 2026-12-17T04:18:40Z
+# Careful: NOAA's statewide average temperatures (climate divisional data), January to September 2026, each month against NOAA's 1901 to 2000 mean for that month and state, the plain mean of the nine differences; degrees Fahrenheit. The 48 contiguous states and the contiguous US.
+# noaa_climdiv_state_monthly: Retrieved: 20261023T185222Z (UTC) by warehouse/connectors/noaa_climdiv_states.py; the files: climdiv-norm-pcpnst-v1.0.0-20261006, climdiv-norm-tmpcst-v1.0.0-20261006, climdiv-pcpnst-v1.0.0-20261006, climdiv-tmpcst-v1.0.0-20261006
+# noaa_climdiv_state_monthly: Source: noaa:climdiv NOAA National Centers for Environmental Information, nClimDiv (Vose et al. 2014), statewide files, https://www.ncei.noaa.gov/pub/data/cirs/climdiv/
+# noaa_climdiv_state_monthly: File holds 31458 rows, 2000-01-01T00:00:00Z to 2026-09-01T00:00:00Z. This run wrote 31458 rows: 31458 new, 0 replacing earlier rows with the same (entity, variable, ts_utc); 0 rows are kept from earlier runs. Per row, source, source_url and retrieved_at say where it came from; earlier run logs are in warehouse/output/logs/.
+table,entity,variable,ts_utc,value,role,label
+noaa_climdiv_state_monthly,noaa_climdiv:001,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.611111111111111,Alabama: January to September 2026 against the 1901 to 2000 mean (degrees F),Alabama
+noaa_climdiv_state_monthly,noaa_climdiv:002,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,5.655555555555553,Arizona: January to September 2026 against the 1901 to 2000 mean (degrees F),Arizona
+noaa_climdiv_state_monthly,noaa_climdiv:003,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,4.388888888888889,Arkansas: January to September 2026 against the 1901 to 2000 mean (degrees F),Arkansas
+noaa_climdiv_state_monthly,noaa_climdiv:004,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,4.733333333333324,California: January to September 2026 against the 1901 to 2000 mean (degrees F),California
+noaa_climdiv_state_monthly,noaa_climdiv:005,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,5.833333333333333,Colorado: January to September 2026 against the 1901 to 2000 mean (degrees F),Colorado
+noaa_climdiv_state_monthly,noaa_climdiv:006,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,1.7777777777777715,Connecticut: January to September 2026 against the 1901 to 2000 mean (degrees F),Connecticut
+noaa_climdiv_state_monthly,noaa_climdiv:007,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.6555555555555594,Delaware: January to September 2026 against the 1901 to 2000 mean (degrees F),Delaware
+noaa_climdiv_state_monthly,noaa_climdiv:008,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.4222222222222296,Florida: January to September 2026 against the 1901 to 2000 mean (degrees F),Florida
+noaa_climdiv_state_monthly,noaa_climdiv:009,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.4444444444444446,Georgia: January to September 2026 against the 1901 to 2000 mean (degrees F),Georgia
+noaa_climdiv_state_monthly,noaa_climdiv:010,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,4.3555555555555605,Idaho: January to September 2026 against the 1901 to 2000 mean (degrees F),Idaho
+noaa_climdiv_state_monthly,noaa_climdiv:011,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,3.3444444444444468,Illinois: January to September 2026 against the 1901 to 2000 mean (degrees F),Illinois
+noaa_climdiv_state_monthly,noaa_climdiv:012,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.744444444444443,Indiana: January to September 2026 against the 1901 to 2000 mean (degrees F),Indiana
+noaa_climdiv_state_monthly,noaa_climdiv:013,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,3.677777777777774,Iowa: January to September 2026 against the 1901 to 2000 mean (degrees F),Iowa
+noaa_climdiv_state_monthly,noaa_climdiv:014,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,5.166666666666667,Kansas: January to September 2026 against the 1901 to 2000 mean (degrees F),Kansas
+noaa_climdiv_state_monthly,noaa_climdiv:015,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,3.0111111111111137,Kentucky: January to September 2026 against the 1901 to 2000 mean (degrees F),Kentucky
+noaa_climdiv_state_monthly,noaa_climdiv:016,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,3.3666666666666742,Louisiana: January to September 2026 against the 1901 to 2000 mean (degrees F),Louisiana
+noaa_climdiv_state_monthly,noaa_climdiv:017,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.0888888888888903,Maine: January to September 2026 against the 1901 to 2000 mean (degrees F),Maine
+noaa_climdiv_state_monthly,noaa_climdiv:018,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.5333333333333283,Maryland: January to September 2026 against the 1901 to 2000 mean (degrees F),Maryland
+noaa_climdiv_state_monthly,noaa_climdiv:019,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,1.9111111111111099,Massachusetts: January to September 2026 against the 1901 to 2000 mean (degrees F),Massachusetts
+noaa_climdiv_state_monthly,noaa_climdiv:020,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.544444444444442,Michigan: January to September 2026 against the 1901 to 2000 mean (degrees F),Michigan
+noaa_climdiv_state_monthly,noaa_climdiv:021,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,3.3333333333333335,Minnesota: January to September 2026 against the 1901 to 2000 mean (degrees F),Minnesota
+noaa_climdiv_state_monthly,noaa_climdiv:022,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,3.577777777777783,Mississippi: January to September 2026 against the 1901 to 2000 mean (degrees F),Mississippi
+noaa_climdiv_state_monthly,noaa_climdiv:023,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,4.233333333333336,Missouri: January to September 2026 against the 1901 to 2000 mean (degrees F),Missouri
+noaa_climdiv_state_monthly,noaa_climdiv:024,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,4.700000000000001,Montana: January to September 2026 against the 1901 to 2000 mean (degrees F),Montana
+noaa_climdiv_state_monthly,noaa_climdiv:025,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,5.011111111111101,Nebraska: January to September 2026 against the 1901 to 2000 mean (degrees F),Nebraska
+noaa_climdiv_state_monthly,noaa_climdiv:026,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,5.344444444444447,Nevada: January to September 2026 against the 1901 to 2000 mean (degrees F),Nevada
+noaa_climdiv_state_monthly,noaa_climdiv:027,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,1.9555555555555517,New Hampshire: January to September 2026 against the 1901 to 2000 mean (degrees F),New Hampshire
+noaa_climdiv_state_monthly,noaa_climdiv:028,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.4666666666666717,New Jersey: January to September 2026 against the 1901 to 2000 mean (degrees F),New Jersey
+noaa_climdiv_state_monthly,noaa_climdiv:029,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,5.744444444444444,New Mexico: January to September 2026 against the 1901 to 2000 mean (degrees F),New Mexico
+noaa_climdiv_state_monthly,noaa_climdiv:030,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,1.6222222222222247,New York: January to September 2026 against the 1901 to 2000 mean (degrees F),New York
+noaa_climdiv_state_monthly,noaa_climdiv:031,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.5555555555555554,North Carolina: January to September 2026 against the 1901 to 2000 mean (degrees F),North Carolina
+noaa_climdiv_state_monthly,noaa_climdiv:032,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,3.9888888888888863,North Dakota: January to September 2026 against the 1901 to 2000 mean (degrees F),North Dakota
+noaa_climdiv_state_monthly,noaa_climdiv:033,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.233333333333336,Ohio: January to September 2026 against the 1901 to 2000 mean (degrees F),Ohio
+noaa_climdiv_state_monthly,noaa_climdiv:034,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,5.555555555555555,Oklahoma: January to September 2026 against the 1901 to 2000 mean (degrees F),Oklahoma
+noaa_climdiv_state_monthly,noaa_climdiv:035,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,4.044444444444442,Oregon: January to September 2026 against the 1901 to 2000 mean (degrees F),Oregon
+noaa_climdiv_state_monthly,noaa_climdiv:036,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,1.811111111111106,Pennsylvania: January to September 2026 against the 1901 to 2000 mean (degrees F),Pennsylvania
+noaa_climdiv_state_monthly,noaa_climdiv:037,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.133333333333332,Rhode Island: January to September 2026 against the 1901 to 2000 mean (degrees F),Rhode Island
+noaa_climdiv_state_monthly,noaa_climdiv:038,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.288888888888879,South Carolina: January to September 2026 against the 1901 to 2000 mean (degrees F),South Carolina
+noaa_climdiv_state_monthly,noaa_climdiv:039,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,4.522222222222221,South Dakota: January to September 2026 against the 1901 to 2000 mean (degrees F),South Dakota
+noaa_climdiv_state_monthly,noaa_climdiv:040,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,3.311111111111106,Tennessee: January to September 2026 against the 1901 to 2000 mean (degrees F),Tennessee
+noaa_climdiv_state_monthly,noaa_climdiv:041,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,4.933333333333331,Texas: January to September 2026 against the 1901 to 2000 mean (degrees F),Texas
+noaa_climdiv_state_monthly,noaa_climdiv:042,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,6.022222222222215,Utah: January to September 2026 against the 1901 to 2000 mean (degrees F),Utah
+noaa_climdiv_state_monthly,noaa_climdiv:043,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.0222222222222275,Vermont: January to September 2026 against the 1901 to 2000 mean (degrees F),Vermont
+noaa_climdiv_state_monthly,noaa_climdiv:044,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.788888888888879,Virginia: January to September 2026 against the 1901 to 2000 mean (degrees F),Virginia
+noaa_climdiv_state_monthly,noaa_climdiv:045,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.9888888888888863,Washington: January to September 2026 against the 1901 to 2000 mean (degrees F),Washington
+noaa_climdiv_state_monthly,noaa_climdiv:046,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,2.433333333333331,West Virginia: January to September 2026 against the 1901 to 2000 mean (degrees F),West Virginia
+noaa_climdiv_state_monthly,noaa_climdiv:047,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,3.2777777777777715,Wisconsin: January to September 2026 against the 1901 to 2000 mean (degrees F),Wisconsin
+noaa_climdiv_state_monthly,noaa_climdiv:048,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,5.555555555555555,Wyoming: January to September 2026 against the 1901 to 2000 mean (degrees F),Wyoming
+noaa_climdiv_state_monthly,noaa_climdiv:110,temp_jan_sep_vs_1901_2000,2026-01-01T00:00:00Z,4.17333333333334,Contiguous United States: January to September 2026 against the 1901 to 2000 mean (degrees F),Contiguous United States

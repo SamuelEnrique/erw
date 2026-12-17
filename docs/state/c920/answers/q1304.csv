@@ -1,0 +1,423 @@
+# Chain 920, q1304: In how many states did businesses pay 15 cents or more for a kilowatt-hour in September 2026, against September 2019?
+# Built by docs/state/c920/answers/build_bp.py, 2026-12-17T04:18:40Z
+# Careful: EIA's average retail price of electricity to the commercial sector by state (revenue over sales: shops, offices, schools and the like, data centres among them), cents a kWh as paid, September of each year; September 2026 preliminary. DC counted as a state.
+# eia_retail_electricity_prices: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_retail_electricity_prices: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_electricity_prices: Source: eia:electricity/retail-sales Electric Power Monthly: average retail price of electricity (retail-sales), https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a
+table,entity,variable,ts_utc,value,role,label
+eia_retail_electricity_prices,eia:retail_price:AK:COM,retail_price_cents,2019-09-01T00:00:00Z,20.169999999999998,"Alaska: businesses' average price, September (cents a kWh)",AK 2019
+eia_retail_electricity_prices,eia:retail_price:AK:COM,retail_price_cents,2020-09-01T00:00:00Z,19.64,"Alaska: businesses' average price, September (cents a kWh)",AK 2020
+eia_retail_electricity_prices,eia:retail_price:AK:COM,retail_price_cents,2021-09-01T00:00:00Z,19.55,"Alaska: businesses' average price, September (cents a kWh)",AK 2021
+eia_retail_electricity_prices,eia:retail_price:AK:COM,retail_price_cents,2022-09-01T00:00:00Z,20.169999999999998,"Alaska: businesses' average price, September (cents a kWh)",AK 2022
+eia_retail_electricity_prices,eia:retail_price:AK:COM,retail_price_cents,2023-09-01T00:00:00Z,21.169999999999998,"Alaska: businesses' average price, September (cents a kWh)",AK 2023
+eia_retail_electricity_prices,eia:retail_price:AK:COM,retail_price_cents,2024-09-01T00:00:00Z,21.84,"Alaska: businesses' average price, September (cents a kWh)",AK 2024
+eia_retail_electricity_prices,eia:retail_price:AK:COM,retail_price_cents,2025-09-01T00:00:00Z,23.31,"Alaska: businesses' average price, September (cents a kWh)",AK 2025
+eia_retail_electricity_prices,eia:retail_price:AK:COM,retail_price_cents,2026-09-01T00:00:00Z,23.3,"Alaska: businesses' average price, September (cents a kWh)",AK 2026
+eia_retail_electricity_prices,eia:retail_price:AL:COM,retail_price_cents,2019-09-01T00:00:00Z,11.459999999999999,"Alabama: businesses' average price, September (cents a kWh)",AL 2019
+eia_retail_electricity_prices,eia:retail_price:AL:COM,retail_price_cents,2020-09-01T00:00:00Z,11.7,"Alabama: businesses' average price, September (cents a kWh)",AL 2020
+eia_retail_electricity_prices,eia:retail_price:AL:COM,retail_price_cents,2021-09-01T00:00:00Z,11.92,"Alabama: businesses' average price, September (cents a kWh)",AL 2021
+eia_retail_electricity_prices,eia:retail_price:AL:COM,retail_price_cents,2022-09-01T00:00:00Z,13.9,"Alabama: businesses' average price, September (cents a kWh)",AL 2022
+eia_retail_electricity_prices,eia:retail_price:AL:COM,retail_price_cents,2023-09-01T00:00:00Z,12.95,"Alabama: businesses' average price, September (cents a kWh)",AL 2023
+eia_retail_electricity_prices,eia:retail_price:AL:COM,retail_price_cents,2024-09-01T00:00:00Z,13.559999999999999,"Alabama: businesses' average price, September (cents a kWh)",AL 2024
+eia_retail_electricity_prices,eia:retail_price:AL:COM,retail_price_cents,2025-09-01T00:00:00Z,14.469999999999999,"Alabama: businesses' average price, September (cents a kWh)",AL 2025
+eia_retail_electricity_prices,eia:retail_price:AL:COM,retail_price_cents,2026-09-01T00:00:00Z,14.669999999999998,"Alabama: businesses' average price, September (cents a kWh)",AL 2026
+eia_retail_electricity_prices,eia:retail_price:AR:COM,retail_price_cents,2019-09-01T00:00:00Z,8.690000000000001,"Arkansas: businesses' average price, September (cents a kWh)",AR 2019
+eia_retail_electricity_prices,eia:retail_price:AR:COM,retail_price_cents,2020-09-01T00:00:00Z,8.65,"Arkansas: businesses' average price, September (cents a kWh)",AR 2020
+eia_retail_electricity_prices,eia:retail_price:AR:COM,retail_price_cents,2021-09-01T00:00:00Z,9.53,"Arkansas: businesses' average price, September (cents a kWh)",AR 2021
+eia_retail_electricity_prices,eia:retail_price:AR:COM,retail_price_cents,2022-09-01T00:00:00Z,10.790000000000001,"Arkansas: businesses' average price, September (cents a kWh)",AR 2022
+eia_retail_electricity_prices,eia:retail_price:AR:COM,retail_price_cents,2023-09-01T00:00:00Z,10.35,"Arkansas: businesses' average price, September (cents a kWh)",AR 2023
+eia_retail_electricity_prices,eia:retail_price:AR:COM,retail_price_cents,2024-09-01T00:00:00Z,10.129999999999999,"Arkansas: businesses' average price, September (cents a kWh)",AR 2024
+eia_retail_electricity_prices,eia:retail_price:AR:COM,retail_price_cents,2025-09-01T00:00:00Z,11.15,"Arkansas: businesses' average price, September (cents a kWh)",AR 2025
+eia_retail_electricity_prices,eia:retail_price:AR:COM,retail_price_cents,2026-09-01T00:00:00Z,11.33,"Arkansas: businesses' average price, September (cents a kWh)",AR 2026
+eia_retail_electricity_prices,eia:retail_price:AZ:COM,retail_price_cents,2019-09-01T00:00:00Z,10.35,"Arizona: businesses' average price, September (cents a kWh)",AZ 2019
+eia_retail_electricity_prices,eia:retail_price:AZ:COM,retail_price_cents,2020-09-01T00:00:00Z,10.47,"Arizona: businesses' average price, September (cents a kWh)",AZ 2020
+eia_retail_electricity_prices,eia:retail_price:AZ:COM,retail_price_cents,2021-09-01T00:00:00Z,10.74,"Arizona: businesses' average price, September (cents a kWh)",AZ 2021
+eia_retail_electricity_prices,eia:retail_price:AZ:COM,retail_price_cents,2022-09-01T00:00:00Z,11.02,"Arizona: businesses' average price, September (cents a kWh)",AZ 2022
+eia_retail_electricity_prices,eia:retail_price:AZ:COM,retail_price_cents,2023-09-01T00:00:00Z,12.129999999999999,"Arizona: businesses' average price, September (cents a kWh)",AZ 2023
+eia_retail_electricity_prices,eia:retail_price:AZ:COM,retail_price_cents,2024-09-01T00:00:00Z,12.309999999999999,"Arizona: businesses' average price, September (cents a kWh)",AZ 2024
+eia_retail_electricity_prices,eia:retail_price:AZ:COM,retail_price_cents,2025-09-01T00:00:00Z,12.57,"Arizona: businesses' average price, September (cents a kWh)",AZ 2025
+eia_retail_electricity_prices,eia:retail_price:AZ:COM,retail_price_cents,2026-09-01T00:00:00Z,12.02,"Arizona: businesses' average price, September (cents a kWh)",AZ 2026
+eia_retail_electricity_prices,eia:retail_price:CA:COM,retail_price_cents,2019-09-01T00:00:00Z,19.07,"California: businesses' average price, September (cents a kWh)",CA 2019
+eia_retail_electricity_prices,eia:retail_price:CA:COM,retail_price_cents,2020-09-01T00:00:00Z,20.03,"California: businesses' average price, September (cents a kWh)",CA 2020
+eia_retail_electricity_prices,eia:retail_price:CA:COM,retail_price_cents,2021-09-01T00:00:00Z,21.79,"California: businesses' average price, September (cents a kWh)",CA 2021
+eia_retail_electricity_prices,eia:retail_price:CA:COM,retail_price_cents,2022-09-01T00:00:00Z,24.2,"California: businesses' average price, September (cents a kWh)",CA 2022
+eia_retail_electricity_prices,eia:retail_price:CA:COM,retail_price_cents,2023-09-01T00:00:00Z,27.27,"California: businesses' average price, September (cents a kWh)",CA 2023
+eia_retail_electricity_prices,eia:retail_price:CA:COM,retail_price_cents,2024-09-01T00:00:00Z,29.139999999999997,"California: businesses' average price, September (cents a kWh)",CA 2024
+eia_retail_electricity_prices,eia:retail_price:CA:COM,retail_price_cents,2025-09-01T00:00:00Z,30.169999999999998,"California: businesses' average price, September (cents a kWh)",CA 2025
+eia_retail_electricity_prices,eia:retail_price:CA:COM,retail_price_cents,2026-09-01T00:00:00Z,30.380000000000003,"California: businesses' average price, September (cents a kWh)",CA 2026
+eia_retail_electricity_prices,eia:retail_price:CO:COM,retail_price_cents,2019-09-01T00:00:00Z,11.18,"Colorado: businesses' average price, September (cents a kWh)",CO 2019
+eia_retail_electricity_prices,eia:retail_price:CO:COM,retail_price_cents,2020-09-01T00:00:00Z,10.940000000000001,"Colorado: businesses' average price, September (cents a kWh)",CO 2020
+eia_retail_electricity_prices,eia:retail_price:CO:COM,retail_price_cents,2021-09-01T00:00:00Z,11.43,"Colorado: businesses' average price, September (cents a kWh)",CO 2021
+eia_retail_electricity_prices,eia:retail_price:CO:COM,retail_price_cents,2022-09-01T00:00:00Z,12.68,"Colorado: businesses' average price, September (cents a kWh)",CO 2022
+eia_retail_electricity_prices,eia:retail_price:CO:COM,retail_price_cents,2023-09-01T00:00:00Z,12.57,"Colorado: businesses' average price, September (cents a kWh)",CO 2023
+eia_retail_electricity_prices,eia:retail_price:CO:COM,retail_price_cents,2024-09-01T00:00:00Z,12.49,"Colorado: businesses' average price, September (cents a kWh)",CO 2024
+eia_retail_electricity_prices,eia:retail_price:CO:COM,retail_price_cents,2025-09-01T00:00:00Z,13.459999999999999,"Colorado: businesses' average price, September (cents a kWh)",CO 2025
+eia_retail_electricity_prices,eia:retail_price:CO:COM,retail_price_cents,2026-09-01T00:00:00Z,14.319999999999999,"Colorado: businesses' average price, September (cents a kWh)",CO 2026
+eia_retail_electricity_prices,eia:retail_price:CT:COM,retail_price_cents,2019-09-01T00:00:00Z,15.99,"Connecticut: businesses' average price, September (cents a kWh)",CT 2019
+eia_retail_electricity_prices,eia:retail_price:CT:COM,retail_price_cents,2020-09-01T00:00:00Z,15.62,"Connecticut: businesses' average price, September (cents a kWh)",CT 2020
+eia_retail_electricity_prices,eia:retail_price:CT:COM,retail_price_cents,2021-09-01T00:00:00Z,17.630000000000003,"Connecticut: businesses' average price, September (cents a kWh)",CT 2021
+eia_retail_electricity_prices,eia:retail_price:CT:COM,retail_price_cents,2022-09-01T00:00:00Z,19.9,"Connecticut: businesses' average price, September (cents a kWh)",CT 2022
+eia_retail_electricity_prices,eia:retail_price:CT:COM,retail_price_cents,2023-09-01T00:00:00Z,19.98,"Connecticut: businesses' average price, September (cents a kWh)",CT 2023
+eia_retail_electricity_prices,eia:retail_price:CT:COM,retail_price_cents,2024-09-01T00:00:00Z,23.380000000000003,"Connecticut: businesses' average price, September (cents a kWh)",CT 2024
+eia_retail_electricity_prices,eia:retail_price:CT:COM,retail_price_cents,2025-09-01T00:00:00Z,21.75,"Connecticut: businesses' average price, September (cents a kWh)",CT 2025
+eia_retail_electricity_prices,eia:retail_price:CT:COM,retail_price_cents,2026-09-01T00:00:00Z,20.34,"Connecticut: businesses' average price, September (cents a kWh)",CT 2026
+eia_retail_electricity_prices,eia:retail_price:DC:COM,retail_price_cents,2019-09-01T00:00:00Z,12.24,"the District of Columbia: businesses' average price, September (cents a kWh)",DC 2019
+eia_retail_electricity_prices,eia:retail_price:DC:COM,retail_price_cents,2020-09-01T00:00:00Z,11.790000000000001,"the District of Columbia: businesses' average price, September (cents a kWh)",DC 2020
+eia_retail_electricity_prices,eia:retail_price:DC:COM,retail_price_cents,2021-09-01T00:00:00Z,12.87,"the District of Columbia: businesses' average price, September (cents a kWh)",DC 2021
+eia_retail_electricity_prices,eia:retail_price:DC:COM,retail_price_cents,2022-09-01T00:00:00Z,15.3,"the District of Columbia: businesses' average price, September (cents a kWh)",DC 2022
+eia_retail_electricity_prices,eia:retail_price:DC:COM,retail_price_cents,2023-09-01T00:00:00Z,16.81,"the District of Columbia: businesses' average price, September (cents a kWh)",DC 2023
+eia_retail_electricity_prices,eia:retail_price:DC:COM,retail_price_cents,2024-09-01T00:00:00Z,16.57,"the District of Columbia: businesses' average price, September (cents a kWh)",DC 2024
+eia_retail_electricity_prices,eia:retail_price:DC:COM,retail_price_cents,2025-09-01T00:00:00Z,19.43,"the District of Columbia: businesses' average price, September (cents a kWh)",DC 2025
+eia_retail_electricity_prices,eia:retail_price:DC:COM,retail_price_cents,2026-09-01T00:00:00Z,23.09,"the District of Columbia: businesses' average price, September (cents a kWh)",DC 2026
+eia_retail_electricity_prices,eia:retail_price:DE:COM,retail_price_cents,2019-09-01T00:00:00Z,9.11,"Delaware: businesses' average price, September (cents a kWh)",DE 2019
+eia_retail_electricity_prices,eia:retail_price:DE:COM,retail_price_cents,2020-09-01T00:00:00Z,8.47,"Delaware: businesses' average price, September (cents a kWh)",DE 2020
+eia_retail_electricity_prices,eia:retail_price:DE:COM,retail_price_cents,2021-09-01T00:00:00Z,9.92,"Delaware: businesses' average price, September (cents a kWh)",DE 2021
+eia_retail_electricity_prices,eia:retail_price:DE:COM,retail_price_cents,2022-09-01T00:00:00Z,11.48,"Delaware: businesses' average price, September (cents a kWh)",DE 2022
+eia_retail_electricity_prices,eia:retail_price:DE:COM,retail_price_cents,2023-09-01T00:00:00Z,11.55,"Delaware: businesses' average price, September (cents a kWh)",DE 2023
+eia_retail_electricity_prices,eia:retail_price:DE:COM,retail_price_cents,2024-09-01T00:00:00Z,12.15,"Delaware: businesses' average price, September (cents a kWh)",DE 2024
+eia_retail_electricity_prices,eia:retail_price:DE:COM,retail_price_cents,2025-09-01T00:00:00Z,12.6,"Delaware: businesses' average price, September (cents a kWh)",DE 2025
+eia_retail_electricity_prices,eia:retail_price:DE:COM,retail_price_cents,2026-09-01T00:00:00Z,13.459999999999999,"Delaware: businesses' average price, September (cents a kWh)",DE 2026
+eia_retail_electricity_prices,eia:retail_price:FL:COM,retail_price_cents,2019-09-01T00:00:00Z,9.190000000000001,"Florida: businesses' average price, September (cents a kWh)",FL 2019
+eia_retail_electricity_prices,eia:retail_price:FL:COM,retail_price_cents,2020-09-01T00:00:00Z,9.03,"Florida: businesses' average price, September (cents a kWh)",FL 2020
+eia_retail_electricity_prices,eia:retail_price:FL:COM,retail_price_cents,2021-09-01T00:00:00Z,9.66,"Florida: businesses' average price, September (cents a kWh)",FL 2021
+eia_retail_electricity_prices,eia:retail_price:FL:COM,retail_price_cents,2022-09-01T00:00:00Z,11.49,"Florida: businesses' average price, September (cents a kWh)",FL 2022
+eia_retail_electricity_prices,eia:retail_price:FL:COM,retail_price_cents,2023-09-01T00:00:00Z,11.89,"Florida: businesses' average price, September (cents a kWh)",FL 2023
+eia_retail_electricity_prices,eia:retail_price:FL:COM,retail_price_cents,2024-09-01T00:00:00Z,10.58,"Florida: businesses' average price, September (cents a kWh)",FL 2024
+eia_retail_electricity_prices,eia:retail_price:FL:COM,retail_price_cents,2025-09-01T00:00:00Z,11.65,"Florida: businesses' average price, September (cents a kWh)",FL 2025
+eia_retail_electricity_prices,eia:retail_price:FL:COM,retail_price_cents,2026-09-01T00:00:00Z,11.28,"Florida: businesses' average price, September (cents a kWh)",FL 2026
+eia_retail_electricity_prices,eia:retail_price:GA:COM,retail_price_cents,2019-09-01T00:00:00Z,10.36,"Georgia: businesses' average price, September (cents a kWh)",GA 2019
+eia_retail_electricity_prices,eia:retail_price:GA:COM,retail_price_cents,2020-09-01T00:00:00Z,10.08,"Georgia: businesses' average price, September (cents a kWh)",GA 2020
+eia_retail_electricity_prices,eia:retail_price:GA:COM,retail_price_cents,2021-09-01T00:00:00Z,10.72,"Georgia: businesses' average price, September (cents a kWh)",GA 2021
+eia_retail_electricity_prices,eia:retail_price:GA:COM,retail_price_cents,2022-09-01T00:00:00Z,12.77,"Georgia: businesses' average price, September (cents a kWh)",GA 2022
+eia_retail_electricity_prices,eia:retail_price:GA:COM,retail_price_cents,2023-09-01T00:00:00Z,10.53,"Georgia: businesses' average price, September (cents a kWh)",GA 2023
+eia_retail_electricity_prices,eia:retail_price:GA:COM,retail_price_cents,2024-09-01T00:00:00Z,10.459999999999999,"Georgia: businesses' average price, September (cents a kWh)",GA 2024
+eia_retail_electricity_prices,eia:retail_price:GA:COM,retail_price_cents,2025-09-01T00:00:00Z,11.25,"Georgia: businesses' average price, September (cents a kWh)",GA 2025
+eia_retail_electricity_prices,eia:retail_price:GA:COM,retail_price_cents,2026-09-01T00:00:00Z,12.190000000000001,"Georgia: businesses' average price, September (cents a kWh)",GA 2026
+eia_retail_electricity_prices,eia:retail_price:HI:COM,retail_price_cents,2019-09-01T00:00:00Z,28.55,"Hawaii: businesses' average price, September (cents a kWh)",HI 2019
+eia_retail_electricity_prices,eia:retail_price:HI:COM,retail_price_cents,2020-09-01T00:00:00Z,28.119999999999997,"Hawaii: businesses' average price, September (cents a kWh)",HI 2020
+eia_retail_electricity_prices,eia:retail_price:HI:COM,retail_price_cents,2021-09-01T00:00:00Z,31.45,"Hawaii: businesses' average price, September (cents a kWh)",HI 2021
+eia_retail_electricity_prices,eia:retail_price:HI:COM,retail_price_cents,2022-09-01T00:00:00Z,42.489999999999995,"Hawaii: businesses' average price, September (cents a kWh)",HI 2022
+eia_retail_electricity_prices,eia:retail_price:HI:COM,retail_price_cents,2023-09-01T00:00:00Z,36.89,"Hawaii: businesses' average price, September (cents a kWh)",HI 2023
+eia_retail_electricity_prices,eia:retail_price:HI:COM,retail_price_cents,2024-09-01T00:00:00Z,36.46,"Hawaii: businesses' average price, September (cents a kWh)",HI 2024
+eia_retail_electricity_prices,eia:retail_price:HI:COM,retail_price_cents,2025-09-01T00:00:00Z,35.089999999999996,"Hawaii: businesses' average price, September (cents a kWh)",HI 2025
+eia_retail_electricity_prices,eia:retail_price:HI:COM,retail_price_cents,2026-09-01T00:00:00Z,45.06,"Hawaii: businesses' average price, September (cents a kWh)",HI 2026
+eia_retail_electricity_prices,eia:retail_price:IA:COM,retail_price_cents,2019-09-01T00:00:00Z,10.620000000000001,"Iowa: businesses' average price, September (cents a kWh)",IA 2019
+eia_retail_electricity_prices,eia:retail_price:IA:COM,retail_price_cents,2020-09-01T00:00:00Z,10.540000000000001,"Iowa: businesses' average price, September (cents a kWh)",IA 2020
+eia_retail_electricity_prices,eia:retail_price:IA:COM,retail_price_cents,2021-09-01T00:00:00Z,11.32,"Iowa: businesses' average price, September (cents a kWh)",IA 2021
+eia_retail_electricity_prices,eia:retail_price:IA:COM,retail_price_cents,2022-09-01T00:00:00Z,11.4,"Iowa: businesses' average price, September (cents a kWh)",IA 2022
+eia_retail_electricity_prices,eia:retail_price:IA:COM,retail_price_cents,2023-09-01T00:00:00Z,11.24,"Iowa: businesses' average price, September (cents a kWh)",IA 2023
+eia_retail_electricity_prices,eia:retail_price:IA:COM,retail_price_cents,2024-09-01T00:00:00Z,10.67,"Iowa: businesses' average price, September (cents a kWh)",IA 2024
+eia_retail_electricity_prices,eia:retail_price:IA:COM,retail_price_cents,2025-09-01T00:00:00Z,11.43,"Iowa: businesses' average price, September (cents a kWh)",IA 2025
+eia_retail_electricity_prices,eia:retail_price:IA:COM,retail_price_cents,2026-09-01T00:00:00Z,11.57,"Iowa: businesses' average price, September (cents a kWh)",IA 2026
+eia_retail_electricity_prices,eia:retail_price:ID:COM,retail_price_cents,2019-09-01T00:00:00Z,7.56,"Idaho: businesses' average price, September (cents a kWh)",ID 2019
+eia_retail_electricity_prices,eia:retail_price:ID:COM,retail_price_cents,2020-09-01T00:00:00Z,7.720000000000001,"Idaho: businesses' average price, September (cents a kWh)",ID 2020
+eia_retail_electricity_prices,eia:retail_price:ID:COM,retail_price_cents,2021-09-01T00:00:00Z,7.82,"Idaho: businesses' average price, September (cents a kWh)",ID 2021
+eia_retail_electricity_prices,eia:retail_price:ID:COM,retail_price_cents,2022-09-01T00:00:00Z,8.22,"Idaho: businesses' average price, September (cents a kWh)",ID 2022
+eia_retail_electricity_prices,eia:retail_price:ID:COM,retail_price_cents,2023-09-01T00:00:00Z,8.99,"Idaho: businesses' average price, September (cents a kWh)",ID 2023
+eia_retail_electricity_prices,eia:retail_price:ID:COM,retail_price_cents,2024-09-01T00:00:00Z,9.52,"Idaho: businesses' average price, September (cents a kWh)",ID 2024
+eia_retail_electricity_prices,eia:retail_price:ID:COM,retail_price_cents,2025-09-01T00:00:00Z,10.03,"Idaho: businesses' average price, September (cents a kWh)",ID 2025
+eia_retail_electricity_prices,eia:retail_price:ID:COM,retail_price_cents,2026-09-01T00:00:00Z,10.22,"Idaho: businesses' average price, September (cents a kWh)",ID 2026
+eia_retail_electricity_prices,eia:retail_price:IL:COM,retail_price_cents,2019-09-01T00:00:00Z,8.97,"Illinois: businesses' average price, September (cents a kWh)",IL 2019
+eia_retail_electricity_prices,eia:retail_price:IL:COM,retail_price_cents,2020-09-01T00:00:00Z,9.41,"Illinois: businesses' average price, September (cents a kWh)",IL 2020
+eia_retail_electricity_prices,eia:retail_price:IL:COM,retail_price_cents,2021-09-01T00:00:00Z,9.8,"Illinois: businesses' average price, September (cents a kWh)",IL 2021
+eia_retail_electricity_prices,eia:retail_price:IL:COM,retail_price_cents,2022-09-01T00:00:00Z,12.35,"Illinois: businesses' average price, September (cents a kWh)",IL 2022
+eia_retail_electricity_prices,eia:retail_price:IL:COM,retail_price_cents,2023-09-01T00:00:00Z,11.3,"Illinois: businesses' average price, September (cents a kWh)",IL 2023
+eia_retail_electricity_prices,eia:retail_price:IL:COM,retail_price_cents,2024-09-01T00:00:00Z,12.27,"Illinois: businesses' average price, September (cents a kWh)",IL 2024
+eia_retail_electricity_prices,eia:retail_price:IL:COM,retail_price_cents,2025-09-01T00:00:00Z,14.030000000000001,"Illinois: businesses' average price, September (cents a kWh)",IL 2025
+eia_retail_electricity_prices,eia:retail_price:IL:COM,retail_price_cents,2026-09-01T00:00:00Z,14.64,"Illinois: businesses' average price, September (cents a kWh)",IL 2026
+eia_retail_electricity_prices,eia:retail_price:IN:COM,retail_price_cents,2019-09-01T00:00:00Z,10.92,"Indiana: businesses' average price, September (cents a kWh)",IN 2019
+eia_retail_electricity_prices,eia:retail_price:IN:COM,retail_price_cents,2020-09-01T00:00:00Z,11.559999999999999,"Indiana: businesses' average price, September (cents a kWh)",IN 2020
+eia_retail_electricity_prices,eia:retail_price:IN:COM,retail_price_cents,2021-09-01T00:00:00Z,11.68,"Indiana: businesses' average price, September (cents a kWh)",IN 2021
+eia_retail_electricity_prices,eia:retail_price:IN:COM,retail_price_cents,2022-09-01T00:00:00Z,12.47,"Indiana: businesses' average price, September (cents a kWh)",IN 2022
+eia_retail_electricity_prices,eia:retail_price:IN:COM,retail_price_cents,2023-09-01T00:00:00Z,11.76,"Indiana: businesses' average price, September (cents a kWh)",IN 2023
+eia_retail_electricity_prices,eia:retail_price:IN:COM,retail_price_cents,2024-09-01T00:00:00Z,12.540000000000001,"Indiana: businesses' average price, September (cents a kWh)",IN 2024
+eia_retail_electricity_prices,eia:retail_price:IN:COM,retail_price_cents,2025-09-01T00:00:00Z,13.930000000000001,"Indiana: businesses' average price, September (cents a kWh)",IN 2025
+eia_retail_electricity_prices,eia:retail_price:IN:COM,retail_price_cents,2026-09-01T00:00:00Z,14.37,"Indiana: businesses' average price, September (cents a kWh)",IN 2026
+eia_retail_electricity_prices,eia:retail_price:KS:COM,retail_price_cents,2019-09-01T00:00:00Z,10.42,"Kansas: businesses' average price, September (cents a kWh)",KS 2019
+eia_retail_electricity_prices,eia:retail_price:KS:COM,retail_price_cents,2020-09-01T00:00:00Z,10.059999999999999,"Kansas: businesses' average price, September (cents a kWh)",KS 2020
+eia_retail_electricity_prices,eia:retail_price:KS:COM,retail_price_cents,2021-09-01T00:00:00Z,10.51,"Kansas: businesses' average price, September (cents a kWh)",KS 2021
+eia_retail_electricity_prices,eia:retail_price:KS:COM,retail_price_cents,2022-09-01T00:00:00Z,12.11,"Kansas: businesses' average price, September (cents a kWh)",KS 2022
+eia_retail_electricity_prices,eia:retail_price:KS:COM,retail_price_cents,2023-09-01T00:00:00Z,10.84,"Kansas: businesses' average price, September (cents a kWh)",KS 2023
+eia_retail_electricity_prices,eia:retail_price:KS:COM,retail_price_cents,2024-09-01T00:00:00Z,11.82,"Kansas: businesses' average price, September (cents a kWh)",KS 2024
+eia_retail_electricity_prices,eia:retail_price:KS:COM,retail_price_cents,2025-09-01T00:00:00Z,11.82,"Kansas: businesses' average price, September (cents a kWh)",KS 2025
+eia_retail_electricity_prices,eia:retail_price:KS:COM,retail_price_cents,2026-09-01T00:00:00Z,12.02,"Kansas: businesses' average price, September (cents a kWh)",KS 2026
+eia_retail_electricity_prices,eia:retail_price:KY:COM,retail_price_cents,2019-09-01T00:00:00Z,10.16,"Kentucky: businesses' average price, September (cents a kWh)",KY 2019
+eia_retail_electricity_prices,eia:retail_price:KY:COM,retail_price_cents,2020-09-01T00:00:00Z,10.629999999999999,"Kentucky: businesses' average price, September (cents a kWh)",KY 2020
+eia_retail_electricity_prices,eia:retail_price:KY:COM,retail_price_cents,2021-09-01T00:00:00Z,11.18,"Kentucky: businesses' average price, September (cents a kWh)",KY 2021
+eia_retail_electricity_prices,eia:retail_price:KY:COM,retail_price_cents,2022-09-01T00:00:00Z,12.3,"Kentucky: businesses' average price, September (cents a kWh)",KY 2022
+eia_retail_electricity_prices,eia:retail_price:KY:COM,retail_price_cents,2023-09-01T00:00:00Z,11.540000000000001,"Kentucky: businesses' average price, September (cents a kWh)",KY 2023
+eia_retail_electricity_prices,eia:retail_price:KY:COM,retail_price_cents,2024-09-01T00:00:00Z,11.190000000000001,"Kentucky: businesses' average price, September (cents a kWh)",KY 2024
+eia_retail_electricity_prices,eia:retail_price:KY:COM,retail_price_cents,2025-09-01T00:00:00Z,12.11,"Kentucky: businesses' average price, September (cents a kWh)",KY 2025
+eia_retail_electricity_prices,eia:retail_price:KY:COM,retail_price_cents,2026-09-01T00:00:00Z,12.120000000000001,"Kentucky: businesses' average price, September (cents a kWh)",KY 2026
+eia_retail_electricity_prices,eia:retail_price:LA:COM,retail_price_cents,2019-09-01T00:00:00Z,8.74,"Louisiana: businesses' average price, September (cents a kWh)",LA 2019
+eia_retail_electricity_prices,eia:retail_price:LA:COM,retail_price_cents,2020-09-01T00:00:00Z,8.8,"Louisiana: businesses' average price, September (cents a kWh)",LA 2020
+eia_retail_electricity_prices,eia:retail_price:LA:COM,retail_price_cents,2021-09-01T00:00:00Z,10.52,"Louisiana: businesses' average price, September (cents a kWh)",LA 2021
+eia_retail_electricity_prices,eia:retail_price:LA:COM,retail_price_cents,2022-09-01T00:00:00Z,12.790000000000001,"Louisiana: businesses' average price, September (cents a kWh)",LA 2022
+eia_retail_electricity_prices,eia:retail_price:LA:COM,retail_price_cents,2023-09-01T00:00:00Z,9.790000000000001,"Louisiana: businesses' average price, September (cents a kWh)",LA 2023
+eia_retail_electricity_prices,eia:retail_price:LA:COM,retail_price_cents,2024-09-01T00:00:00Z,10.5,"Louisiana: businesses' average price, September (cents a kWh)",LA 2024
+eia_retail_electricity_prices,eia:retail_price:LA:COM,retail_price_cents,2025-09-01T00:00:00Z,10.620000000000001,"Louisiana: businesses' average price, September (cents a kWh)",LA 2025
+eia_retail_electricity_prices,eia:retail_price:LA:COM,retail_price_cents,2026-09-01T00:00:00Z,11.39,"Louisiana: businesses' average price, September (cents a kWh)",LA 2026
+eia_retail_electricity_prices,eia:retail_price:MA:COM,retail_price_cents,2019-09-01T00:00:00Z,16.880000000000003,"Massachusetts: businesses' average price, September (cents a kWh)",MA 2019
+eia_retail_electricity_prices,eia:retail_price:MA:COM,retail_price_cents,2020-09-01T00:00:00Z,16.28,"Massachusetts: businesses' average price, September (cents a kWh)",MA 2020
+eia_retail_electricity_prices,eia:retail_price:MA:COM,retail_price_cents,2021-09-01T00:00:00Z,17.78,"Massachusetts: businesses' average price, September (cents a kWh)",MA 2021
+eia_retail_electricity_prices,eia:retail_price:MA:COM,retail_price_cents,2022-09-01T00:00:00Z,19.61,"Massachusetts: businesses' average price, September (cents a kWh)",MA 2022
+eia_retail_electricity_prices,eia:retail_price:MA:COM,retail_price_cents,2023-09-01T00:00:00Z,18.71,"Massachusetts: businesses' average price, September (cents a kWh)",MA 2023
+eia_retail_electricity_prices,eia:retail_price:MA:COM,retail_price_cents,2024-09-01T00:00:00Z,20.64,"Massachusetts: businesses' average price, September (cents a kWh)",MA 2024
+eia_retail_electricity_prices,eia:retail_price:MA:COM,retail_price_cents,2025-09-01T00:00:00Z,22.02,"Massachusetts: businesses' average price, September (cents a kWh)",MA 2025
+eia_retail_electricity_prices,eia:retail_price:MA:COM,retail_price_cents,2026-09-01T00:00:00Z,23.75,"Massachusetts: businesses' average price, September (cents a kWh)",MA 2026
+eia_retail_electricity_prices,eia:retail_price:MD:COM,retail_price_cents,2019-09-01T00:00:00Z,9.440000000000001,"Maryland: businesses' average price, September (cents a kWh)",MD 2019
+eia_retail_electricity_prices,eia:retail_price:MD:COM,retail_price_cents,2020-09-01T00:00:00Z,9.58,"Maryland: businesses' average price, September (cents a kWh)",MD 2020
+eia_retail_electricity_prices,eia:retail_price:MD:COM,retail_price_cents,2021-09-01T00:00:00Z,10.24,"Maryland: businesses' average price, September (cents a kWh)",MD 2021
+eia_retail_electricity_prices,eia:retail_price:MD:COM,retail_price_cents,2022-09-01T00:00:00Z,13.12,"Maryland: businesses' average price, September (cents a kWh)",MD 2022
+eia_retail_electricity_prices,eia:retail_price:MD:COM,retail_price_cents,2023-09-01T00:00:00Z,12.41,"Maryland: businesses' average price, September (cents a kWh)",MD 2023
+eia_retail_electricity_prices,eia:retail_price:MD:COM,retail_price_cents,2024-09-01T00:00:00Z,13.2,"Maryland: businesses' average price, September (cents a kWh)",MD 2024
+eia_retail_electricity_prices,eia:retail_price:MD:COM,retail_price_cents,2025-09-01T00:00:00Z,15.11,"Maryland: businesses' average price, September (cents a kWh)",MD 2025
+eia_retail_electricity_prices,eia:retail_price:MD:COM,retail_price_cents,2026-09-01T00:00:00Z,16.740000000000002,"Maryland: businesses' average price, September (cents a kWh)",MD 2026
+eia_retail_electricity_prices,eia:retail_price:ME:COM,retail_price_cents,2019-09-01T00:00:00Z,12.42,"Maine: businesses' average price, September (cents a kWh)",ME 2019
+eia_retail_electricity_prices,eia:retail_price:ME:COM,retail_price_cents,2020-09-01T00:00:00Z,12.48,"Maine: businesses' average price, September (cents a kWh)",ME 2020
+eia_retail_electricity_prices,eia:retail_price:ME:COM,retail_price_cents,2021-09-01T00:00:00Z,12.9,"Maine: businesses' average price, September (cents a kWh)",ME 2021
+eia_retail_electricity_prices,eia:retail_price:ME:COM,retail_price_cents,2022-09-01T00:00:00Z,14.61,"Maine: businesses' average price, September (cents a kWh)",ME 2022
+eia_retail_electricity_prices,eia:retail_price:ME:COM,retail_price_cents,2023-09-01T00:00:00Z,16.94,"Maine: businesses' average price, September (cents a kWh)",ME 2023
+eia_retail_electricity_prices,eia:retail_price:ME:COM,retail_price_cents,2024-09-01T00:00:00Z,17.669999999999998,"Maine: businesses' average price, September (cents a kWh)",ME 2024
+eia_retail_electricity_prices,eia:retail_price:ME:COM,retail_price_cents,2025-09-01T00:00:00Z,21.05,"Maine: businesses' average price, September (cents a kWh)",ME 2025
+eia_retail_electricity_prices,eia:retail_price:ME:COM,retail_price_cents,2026-09-01T00:00:00Z,20.32,"Maine: businesses' average price, September (cents a kWh)",ME 2026
+eia_retail_electricity_prices,eia:retail_price:MI:COM,retail_price_cents,2019-09-01T00:00:00Z,11.52,"Michigan: businesses' average price, September (cents a kWh)",MI 2019
+eia_retail_electricity_prices,eia:retail_price:MI:COM,retail_price_cents,2020-09-01T00:00:00Z,12.18,"Michigan: businesses' average price, September (cents a kWh)",MI 2020
+eia_retail_electricity_prices,eia:retail_price:MI:COM,retail_price_cents,2021-09-01T00:00:00Z,12.28,"Michigan: businesses' average price, September (cents a kWh)",MI 2021
+eia_retail_electricity_prices,eia:retail_price:MI:COM,retail_price_cents,2022-09-01T00:00:00Z,12.53,"Michigan: businesses' average price, September (cents a kWh)",MI 2022
+eia_retail_electricity_prices,eia:retail_price:MI:COM,retail_price_cents,2023-09-01T00:00:00Z,13.23,"Michigan: businesses' average price, September (cents a kWh)",MI 2023
+eia_retail_electricity_prices,eia:retail_price:MI:COM,retail_price_cents,2024-09-01T00:00:00Z,13.969999999999999,"Michigan: businesses' average price, September (cents a kWh)",MI 2024
+eia_retail_electricity_prices,eia:retail_price:MI:COM,retail_price_cents,2025-09-01T00:00:00Z,14.4,"Michigan: businesses' average price, September (cents a kWh)",MI 2025
+eia_retail_electricity_prices,eia:retail_price:MI:COM,retail_price_cents,2026-09-01T00:00:00Z,15.690000000000001,"Michigan: businesses' average price, September (cents a kWh)",MI 2026
+eia_retail_electricity_prices,eia:retail_price:MN:COM,retail_price_cents,2019-09-01T00:00:00Z,10.84,"Minnesota: businesses' average price, September (cents a kWh)",MN 2019
+eia_retail_electricity_prices,eia:retail_price:MN:COM,retail_price_cents,2020-09-01T00:00:00Z,11.36,"Minnesota: businesses' average price, September (cents a kWh)",MN 2020
+eia_retail_electricity_prices,eia:retail_price:MN:COM,retail_price_cents,2021-09-01T00:00:00Z,11.959999999999999,"Minnesota: businesses' average price, September (cents a kWh)",MN 2021
+eia_retail_electricity_prices,eia:retail_price:MN:COM,retail_price_cents,2022-09-01T00:00:00Z,13.39,"Minnesota: businesses' average price, September (cents a kWh)",MN 2022
+eia_retail_electricity_prices,eia:retail_price:MN:COM,retail_price_cents,2023-09-01T00:00:00Z,12.969999999999999,"Minnesota: businesses' average price, September (cents a kWh)",MN 2023
+eia_retail_electricity_prices,eia:retail_price:MN:COM,retail_price_cents,2024-09-01T00:00:00Z,12.8,"Minnesota: businesses' average price, September (cents a kWh)",MN 2024
+eia_retail_electricity_prices,eia:retail_price:MN:COM,retail_price_cents,2025-09-01T00:00:00Z,13.280000000000001,"Minnesota: businesses' average price, September (cents a kWh)",MN 2025
+eia_retail_electricity_prices,eia:retail_price:MN:COM,retail_price_cents,2026-09-01T00:00:00Z,13.169999999999998,"Minnesota: businesses' average price, September (cents a kWh)",MN 2026
+eia_retail_electricity_prices,eia:retail_price:MO:COM,retail_price_cents,2019-09-01T00:00:00Z,9.379999999999999,"Missouri: businesses' average price, September (cents a kWh)",MO 2019
+eia_retail_electricity_prices,eia:retail_price:MO:COM,retail_price_cents,2020-09-01T00:00:00Z,9.07,"Missouri: businesses' average price, September (cents a kWh)",MO 2020
+eia_retail_electricity_prices,eia:retail_price:MO:COM,retail_price_cents,2021-09-01T00:00:00Z,10.41,"Missouri: businesses' average price, September (cents a kWh)",MO 2021
+eia_retail_electricity_prices,eia:retail_price:MO:COM,retail_price_cents,2022-09-01T00:00:00Z,9.74,"Missouri: businesses' average price, September (cents a kWh)",MO 2022
+eia_retail_electricity_prices,eia:retail_price:MO:COM,retail_price_cents,2023-09-01T00:00:00Z,11.629999999999999,"Missouri: businesses' average price, September (cents a kWh)",MO 2023
+eia_retail_electricity_prices,eia:retail_price:MO:COM,retail_price_cents,2024-09-01T00:00:00Z,11.68,"Missouri: businesses' average price, September (cents a kWh)",MO 2024
+eia_retail_electricity_prices,eia:retail_price:MO:COM,retail_price_cents,2025-09-01T00:00:00Z,12.35,"Missouri: businesses' average price, September (cents a kWh)",MO 2025
+eia_retail_electricity_prices,eia:retail_price:MO:COM,retail_price_cents,2026-09-01T00:00:00Z,12.42,"Missouri: businesses' average price, September (cents a kWh)",MO 2026
+eia_retail_electricity_prices,eia:retail_price:MS:COM,retail_price_cents,2019-09-01T00:00:00Z,10.17,"Mississippi: businesses' average price, September (cents a kWh)",MS 2019
+eia_retail_electricity_prices,eia:retail_price:MS:COM,retail_price_cents,2020-09-01T00:00:00Z,9.92,"Mississippi: businesses' average price, September (cents a kWh)",MS 2020
+eia_retail_electricity_prices,eia:retail_price:MS:COM,retail_price_cents,2021-09-01T00:00:00Z,10.559999999999999,"Mississippi: businesses' average price, September (cents a kWh)",MS 2021
+eia_retail_electricity_prices,eia:retail_price:MS:COM,retail_price_cents,2022-09-01T00:00:00Z,12.4,"Mississippi: businesses' average price, September (cents a kWh)",MS 2022
+eia_retail_electricity_prices,eia:retail_price:MS:COM,retail_price_cents,2023-09-01T00:00:00Z,11.92,"Mississippi: businesses' average price, September (cents a kWh)",MS 2023
+eia_retail_electricity_prices,eia:retail_price:MS:COM,retail_price_cents,2024-09-01T00:00:00Z,12.08,"Mississippi: businesses' average price, September (cents a kWh)",MS 2024
+eia_retail_electricity_prices,eia:retail_price:MS:COM,retail_price_cents,2025-09-01T00:00:00Z,13.02,"Mississippi: businesses' average price, September (cents a kWh)",MS 2025
+eia_retail_electricity_prices,eia:retail_price:MS:COM,retail_price_cents,2026-09-01T00:00:00Z,13.430000000000001,"Mississippi: businesses' average price, September (cents a kWh)",MS 2026
+eia_retail_electricity_prices,eia:retail_price:MT:COM,retail_price_cents,2019-09-01T00:00:00Z,10.53,"Montana: businesses' average price, September (cents a kWh)",MT 2019
+eia_retail_electricity_prices,eia:retail_price:MT:COM,retail_price_cents,2020-09-01T00:00:00Z,10.7,"Montana: businesses' average price, September (cents a kWh)",MT 2020
+eia_retail_electricity_prices,eia:retail_price:MT:COM,retail_price_cents,2021-09-01T00:00:00Z,10.73,"Montana: businesses' average price, September (cents a kWh)",MT 2021
+eia_retail_electricity_prices,eia:retail_price:MT:COM,retail_price_cents,2022-09-01T00:00:00Z,10.61,"Montana: businesses' average price, September (cents a kWh)",MT 2022
+eia_retail_electricity_prices,eia:retail_price:MT:COM,retail_price_cents,2023-09-01T00:00:00Z,12.22,"Montana: businesses' average price, September (cents a kWh)",MT 2023
+eia_retail_electricity_prices,eia:retail_price:MT:COM,retail_price_cents,2024-09-01T00:00:00Z,12.16,"Montana: businesses' average price, September (cents a kWh)",MT 2024
+eia_retail_electricity_prices,eia:retail_price:MT:COM,retail_price_cents,2025-09-01T00:00:00Z,12.940000000000001,"Montana: businesses' average price, September (cents a kWh)",MT 2025
+eia_retail_electricity_prices,eia:retail_price:MT:COM,retail_price_cents,2026-09-01T00:00:00Z,13.8,"Montana: businesses' average price, September (cents a kWh)",MT 2026
+eia_retail_electricity_prices,eia:retail_price:NC:COM,retail_price_cents,2019-09-01T00:00:00Z,8.98,"North Carolina: businesses' average price, September (cents a kWh)",NC 2019
+eia_retail_electricity_prices,eia:retail_price:NC:COM,retail_price_cents,2020-09-01T00:00:00Z,9.05,"North Carolina: businesses' average price, September (cents a kWh)",NC 2020
+eia_retail_electricity_prices,eia:retail_price:NC:COM,retail_price_cents,2021-09-01T00:00:00Z,8.7,"North Carolina: businesses' average price, September (cents a kWh)",NC 2021
+eia_retail_electricity_prices,eia:retail_price:NC:COM,retail_price_cents,2022-09-01T00:00:00Z,9.190000000000001,"North Carolina: businesses' average price, September (cents a kWh)",NC 2022
+eia_retail_electricity_prices,eia:retail_price:NC:COM,retail_price_cents,2023-09-01T00:00:00Z,10.15,"North Carolina: businesses' average price, September (cents a kWh)",NC 2023
+eia_retail_electricity_prices,eia:retail_price:NC:COM,retail_price_cents,2024-09-01T00:00:00Z,10.89,"North Carolina: businesses' average price, September (cents a kWh)",NC 2024
+eia_retail_electricity_prices,eia:retail_price:NC:COM,retail_price_cents,2025-09-01T00:00:00Z,10.309999999999999,"North Carolina: businesses' average price, September (cents a kWh)",NC 2025
+eia_retail_electricity_prices,eia:retail_price:NC:COM,retail_price_cents,2026-09-01T00:00:00Z,11.0,"North Carolina: businesses' average price, September (cents a kWh)",NC 2026
+eia_retail_electricity_prices,eia:retail_price:ND:COM,retail_price_cents,2019-09-01T00:00:00Z,9.8,"North Dakota: businesses' average price, September (cents a kWh)",ND 2019
+eia_retail_electricity_prices,eia:retail_price:ND:COM,retail_price_cents,2020-09-01T00:00:00Z,9.790000000000001,"North Dakota: businesses' average price, September (cents a kWh)",ND 2020
+eia_retail_electricity_prices,eia:retail_price:ND:COM,retail_price_cents,2021-09-01T00:00:00Z,9.78,"North Dakota: businesses' average price, September (cents a kWh)",ND 2021
+eia_retail_electricity_prices,eia:retail_price:ND:COM,retail_price_cents,2022-09-01T00:00:00Z,8.84,"North Dakota: businesses' average price, September (cents a kWh)",ND 2022
+eia_retail_electricity_prices,eia:retail_price:ND:COM,retail_price_cents,2023-09-01T00:00:00Z,7.779999999999999,"North Dakota: businesses' average price, September (cents a kWh)",ND 2023
+eia_retail_electricity_prices,eia:retail_price:ND:COM,retail_price_cents,2024-09-01T00:00:00Z,6.83,"North Dakota: businesses' average price, September (cents a kWh)",ND 2024
+eia_retail_electricity_prices,eia:retail_price:ND:COM,retail_price_cents,2025-09-01T00:00:00Z,7.67,"North Dakota: businesses' average price, September (cents a kWh)",ND 2025
+eia_retail_electricity_prices,eia:retail_price:ND:COM,retail_price_cents,2026-09-01T00:00:00Z,7.790000000000001,"North Dakota: businesses' average price, September (cents a kWh)",ND 2026
+eia_retail_electricity_prices,eia:retail_price:NE:COM,retail_price_cents,2019-09-01T00:00:00Z,9.4,"Nebraska: businesses' average price, September (cents a kWh)",NE 2019
+eia_retail_electricity_prices,eia:retail_price:NE:COM,retail_price_cents,2020-09-01T00:00:00Z,9.35,"Nebraska: businesses' average price, September (cents a kWh)",NE 2020
+eia_retail_electricity_prices,eia:retail_price:NE:COM,retail_price_cents,2021-09-01T00:00:00Z,9.11,"Nebraska: businesses' average price, September (cents a kWh)",NE 2021
+eia_retail_electricity_prices,eia:retail_price:NE:COM,retail_price_cents,2022-09-01T00:00:00Z,9.28,"Nebraska: businesses' average price, September (cents a kWh)",NE 2022
+eia_retail_electricity_prices,eia:retail_price:NE:COM,retail_price_cents,2023-09-01T00:00:00Z,9.309999999999999,"Nebraska: businesses' average price, September (cents a kWh)",NE 2023
+eia_retail_electricity_prices,eia:retail_price:NE:COM,retail_price_cents,2024-09-01T00:00:00Z,8.78,"Nebraska: businesses' average price, September (cents a kWh)",NE 2024
+eia_retail_electricity_prices,eia:retail_price:NE:COM,retail_price_cents,2025-09-01T00:00:00Z,9.1,"Nebraska: businesses' average price, September (cents a kWh)",NE 2025
+eia_retail_electricity_prices,eia:retail_price:NE:COM,retail_price_cents,2026-09-01T00:00:00Z,8.940000000000001,"Nebraska: businesses' average price, September (cents a kWh)",NE 2026
+eia_retail_electricity_prices,eia:retail_price:NH:COM,retail_price_cents,2019-09-01T00:00:00Z,15.99,"New Hampshire: businesses' average price, September (cents a kWh)",NH 2019
+eia_retail_electricity_prices,eia:retail_price:NH:COM,retail_price_cents,2020-09-01T00:00:00Z,15.41,"New Hampshire: businesses' average price, September (cents a kWh)",NH 2020
+eia_retail_electricity_prices,eia:retail_price:NH:COM,retail_price_cents,2021-09-01T00:00:00Z,16.03,"New Hampshire: businesses' average price, September (cents a kWh)",NH 2021
+eia_retail_electricity_prices,eia:retail_price:NH:COM,retail_price_cents,2022-09-01T00:00:00Z,21.080000000000002,"New Hampshire: businesses' average price, September (cents a kWh)",NH 2022
+eia_retail_electricity_prices,eia:retail_price:NH:COM,retail_price_cents,2023-09-01T00:00:00Z,18.490000000000002,"New Hampshire: businesses' average price, September (cents a kWh)",NH 2023
+eia_retail_electricity_prices,eia:retail_price:NH:COM,retail_price_cents,2024-09-01T00:00:00Z,19.94,"New Hampshire: businesses' average price, September (cents a kWh)",NH 2024
+eia_retail_electricity_prices,eia:retail_price:NH:COM,retail_price_cents,2025-09-01T00:00:00Z,20.65,"New Hampshire: businesses' average price, September (cents a kWh)",NH 2025
+eia_retail_electricity_prices,eia:retail_price:NH:COM,retail_price_cents,2026-09-01T00:00:00Z,20.96,"New Hampshire: businesses' average price, September (cents a kWh)",NH 2026
+eia_retail_electricity_prices,eia:retail_price:NJ:COM,retail_price_cents,2019-09-01T00:00:00Z,12.43,"New Jersey: businesses' average price, September (cents a kWh)",NJ 2019
+eia_retail_electricity_prices,eia:retail_price:NJ:COM,retail_price_cents,2020-09-01T00:00:00Z,12.72,"New Jersey: businesses' average price, September (cents a kWh)",NJ 2020
+eia_retail_electricity_prices,eia:retail_price:NJ:COM,retail_price_cents,2021-09-01T00:00:00Z,12.7,"New Jersey: businesses' average price, September (cents a kWh)",NJ 2021
+eia_retail_electricity_prices,eia:retail_price:NJ:COM,retail_price_cents,2022-09-01T00:00:00Z,14.12,"New Jersey: businesses' average price, September (cents a kWh)",NJ 2022
+eia_retail_electricity_prices,eia:retail_price:NJ:COM,retail_price_cents,2023-09-01T00:00:00Z,14.41,"New Jersey: businesses' average price, September (cents a kWh)",NJ 2023
+eia_retail_electricity_prices,eia:retail_price:NJ:COM,retail_price_cents,2024-09-01T00:00:00Z,15.39,"New Jersey: businesses' average price, September (cents a kWh)",NJ 2024
+eia_retail_electricity_prices,eia:retail_price:NJ:COM,retail_price_cents,2025-09-01T00:00:00Z,17.169999999999998,"New Jersey: businesses' average price, September (cents a kWh)",NJ 2025
+eia_retail_electricity_prices,eia:retail_price:NJ:COM,retail_price_cents,2026-09-01T00:00:00Z,17.869999999999997,"New Jersey: businesses' average price, September (cents a kWh)",NJ 2026
+eia_retail_electricity_prices,eia:retail_price:NM:COM,retail_price_cents,2019-09-01T00:00:00Z,9.64,"New Mexico: businesses' average price, September (cents a kWh)",NM 2019
+eia_retail_electricity_prices,eia:retail_price:NM:COM,retail_price_cents,2020-09-01T00:00:00Z,11.040000000000001,"New Mexico: businesses' average price, September (cents a kWh)",NM 2020
+eia_retail_electricity_prices,eia:retail_price:NM:COM,retail_price_cents,2021-09-01T00:00:00Z,11.43,"New Mexico: businesses' average price, September (cents a kWh)",NM 2021
+eia_retail_electricity_prices,eia:retail_price:NM:COM,retail_price_cents,2022-09-01T00:00:00Z,12.01,"New Mexico: businesses' average price, September (cents a kWh)",NM 2022
+eia_retail_electricity_prices,eia:retail_price:NM:COM,retail_price_cents,2023-09-01T00:00:00Z,11.370000000000001,"New Mexico: businesses' average price, September (cents a kWh)",NM 2023
+eia_retail_electricity_prices,eia:retail_price:NM:COM,retail_price_cents,2024-09-01T00:00:00Z,10.91,"New Mexico: businesses' average price, September (cents a kWh)",NM 2024
+eia_retail_electricity_prices,eia:retail_price:NM:COM,retail_price_cents,2025-09-01T00:00:00Z,12.08,"New Mexico: businesses' average price, September (cents a kWh)",NM 2025
+eia_retail_electricity_prices,eia:retail_price:NM:COM,retail_price_cents,2026-09-01T00:00:00Z,12.709999999999999,"New Mexico: businesses' average price, September (cents a kWh)",NM 2026
+eia_retail_electricity_prices,eia:retail_price:NV:COM,retail_price_cents,2019-09-01T00:00:00Z,8.64,"Nevada: businesses' average price, September (cents a kWh)",NV 2019
+eia_retail_electricity_prices,eia:retail_price:NV:COM,retail_price_cents,2020-09-01T00:00:00Z,8.09,"Nevada: businesses' average price, September (cents a kWh)",NV 2020
+eia_retail_electricity_prices,eia:retail_price:NV:COM,retail_price_cents,2021-09-01T00:00:00Z,8.09,"Nevada: businesses' average price, September (cents a kWh)",NV 2021
+eia_retail_electricity_prices,eia:retail_price:NV:COM,retail_price_cents,2022-09-01T00:00:00Z,12.959999999999999,"Nevada: businesses' average price, September (cents a kWh)",NV 2022
+eia_retail_electricity_prices,eia:retail_price:NV:COM,retail_price_cents,2023-09-01T00:00:00Z,13.040000000000001,"Nevada: businesses' average price, September (cents a kWh)",NV 2023
+eia_retail_electricity_prices,eia:retail_price:NV:COM,retail_price_cents,2024-09-01T00:00:00Z,10.129999999999999,"Nevada: businesses' average price, September (cents a kWh)",NV 2024
+eia_retail_electricity_prices,eia:retail_price:NV:COM,retail_price_cents,2025-09-01T00:00:00Z,10.129999999999999,"Nevada: businesses' average price, September (cents a kWh)",NV 2025
+eia_retail_electricity_prices,eia:retail_price:NV:COM,retail_price_cents,2026-09-01T00:00:00Z,9.870000000000001,"Nevada: businesses' average price, September (cents a kWh)",NV 2026
+eia_retail_electricity_prices,eia:retail_price:NY:COM,retail_price_cents,2019-09-01T00:00:00Z,15.709999999999999,"New York: businesses' average price, September (cents a kWh)",NY 2019
+eia_retail_electricity_prices,eia:retail_price:NY:COM,retail_price_cents,2020-09-01T00:00:00Z,16.0,"New York: businesses' average price, September (cents a kWh)",NY 2020
+eia_retail_electricity_prices,eia:retail_price:NY:COM,retail_price_cents,2021-09-01T00:00:00Z,17.77,"New York: businesses' average price, September (cents a kWh)",NY 2021
+eia_retail_electricity_prices,eia:retail_price:NY:COM,retail_price_cents,2022-09-01T00:00:00Z,20.39,"New York: businesses' average price, September (cents a kWh)",NY 2022
+eia_retail_electricity_prices,eia:retail_price:NY:COM,retail_price_cents,2023-09-01T00:00:00Z,20.169999999999998,"New York: businesses' average price, September (cents a kWh)",NY 2023
+eia_retail_electricity_prices,eia:retail_price:NY:COM,retail_price_cents,2024-09-01T00:00:00Z,20.46,"New York: businesses' average price, September (cents a kWh)",NY 2024
+eia_retail_electricity_prices,eia:retail_price:NY:COM,retail_price_cents,2025-09-01T00:00:00Z,22.6,"New York: businesses' average price, September (cents a kWh)",NY 2025
+eia_retail_electricity_prices,eia:retail_price:NY:COM,retail_price_cents,2026-09-01T00:00:00Z,23.09,"New York: businesses' average price, September (cents a kWh)",NY 2026
+eia_retail_electricity_prices,eia:retail_price:OH:COM,retail_price_cents,2019-09-01T00:00:00Z,9.43,"Ohio: businesses' average price, September (cents a kWh)",OH 2019
+eia_retail_electricity_prices,eia:retail_price:OH:COM,retail_price_cents,2020-09-01T00:00:00Z,9.91,"Ohio: businesses' average price, September (cents a kWh)",OH 2020
+eia_retail_electricity_prices,eia:retail_price:OH:COM,retail_price_cents,2021-09-01T00:00:00Z,10.02,"Ohio: businesses' average price, September (cents a kWh)",OH 2021
+eia_retail_electricity_prices,eia:retail_price:OH:COM,retail_price_cents,2022-09-01T00:00:00Z,10.690000000000001,"Ohio: businesses' average price, September (cents a kWh)",OH 2022
+eia_retail_electricity_prices,eia:retail_price:OH:COM,retail_price_cents,2023-09-01T00:00:00Z,10.9,"Ohio: businesses' average price, September (cents a kWh)",OH 2023
+eia_retail_electricity_prices,eia:retail_price:OH:COM,retail_price_cents,2024-09-01T00:00:00Z,10.49,"Ohio: businesses' average price, September (cents a kWh)",OH 2024
+eia_retail_electricity_prices,eia:retail_price:OH:COM,retail_price_cents,2025-09-01T00:00:00Z,11.98,"Ohio: businesses' average price, September (cents a kWh)",OH 2025
+eia_retail_electricity_prices,eia:retail_price:OH:COM,retail_price_cents,2026-09-01T00:00:00Z,12.819999999999999,"Ohio: businesses' average price, September (cents a kWh)",OH 2026
+eia_retail_electricity_prices,eia:retail_price:OK:COM,retail_price_cents,2019-09-01T00:00:00Z,8.47,"Oklahoma: businesses' average price, September (cents a kWh)",OK 2019
+eia_retail_electricity_prices,eia:retail_price:OK:COM,retail_price_cents,2020-09-01T00:00:00Z,8.51,"Oklahoma: businesses' average price, September (cents a kWh)",OK 2020
+eia_retail_electricity_prices,eia:retail_price:OK:COM,retail_price_cents,2021-09-01T00:00:00Z,9.64,"Oklahoma: businesses' average price, September (cents a kWh)",OK 2021
+eia_retail_electricity_prices,eia:retail_price:OK:COM,retail_price_cents,2022-09-01T00:00:00Z,11.58,"Oklahoma: businesses' average price, September (cents a kWh)",OK 2022
+eia_retail_electricity_prices,eia:retail_price:OK:COM,retail_price_cents,2023-09-01T00:00:00Z,10.14,"Oklahoma: businesses' average price, September (cents a kWh)",OK 2023
+eia_retail_electricity_prices,eia:retail_price:OK:COM,retail_price_cents,2024-09-01T00:00:00Z,10.09,"Oklahoma: businesses' average price, September (cents a kWh)",OK 2024
+eia_retail_electricity_prices,eia:retail_price:OK:COM,retail_price_cents,2025-09-01T00:00:00Z,10.18,"Oklahoma: businesses' average price, September (cents a kWh)",OK 2025
+eia_retail_electricity_prices,eia:retail_price:OK:COM,retail_price_cents,2026-09-01T00:00:00Z,11.0,"Oklahoma: businesses' average price, September (cents a kWh)",OK 2026
+eia_retail_electricity_prices,eia:retail_price:OR:COM,retail_price_cents,2019-09-01T00:00:00Z,8.75,"Oregon: businesses' average price, September (cents a kWh)",OR 2019
+eia_retail_electricity_prices,eia:retail_price:OR:COM,retail_price_cents,2020-09-01T00:00:00Z,8.879999999999999,"Oregon: businesses' average price, September (cents a kWh)",OR 2020
+eia_retail_electricity_prices,eia:retail_price:OR:COM,retail_price_cents,2021-09-01T00:00:00Z,9.16,"Oregon: businesses' average price, September (cents a kWh)",OR 2021
+eia_retail_electricity_prices,eia:retail_price:OR:COM,retail_price_cents,2022-09-01T00:00:00Z,9.33,"Oregon: businesses' average price, September (cents a kWh)",OR 2022
+eia_retail_electricity_prices,eia:retail_price:OR:COM,retail_price_cents,2023-09-01T00:00:00Z,10.14,"Oregon: businesses' average price, September (cents a kWh)",OR 2023
+eia_retail_electricity_prices,eia:retail_price:OR:COM,retail_price_cents,2024-09-01T00:00:00Z,10.11,"Oregon: businesses' average price, September (cents a kWh)",OR 2024
+eia_retail_electricity_prices,eia:retail_price:OR:COM,retail_price_cents,2025-09-01T00:00:00Z,9.86,"Oregon: businesses' average price, September (cents a kWh)",OR 2025
+eia_retail_electricity_prices,eia:retail_price:OR:COM,retail_price_cents,2026-09-01T00:00:00Z,9.709999999999999,"Oregon: businesses' average price, September (cents a kWh)",OR 2026
+eia_retail_electricity_prices,eia:retail_price:PA:COM,retail_price_cents,2019-09-01T00:00:00Z,8.49,"Pennsylvania: businesses' average price, September (cents a kWh)",PA 2019
+eia_retail_electricity_prices,eia:retail_price:PA:COM,retail_price_cents,2020-09-01T00:00:00Z,8.370000000000001,"Pennsylvania: businesses' average price, September (cents a kWh)",PA 2020
+eia_retail_electricity_prices,eia:retail_price:PA:COM,retail_price_cents,2021-09-01T00:00:00Z,9.08,"Pennsylvania: businesses' average price, September (cents a kWh)",PA 2021
+eia_retail_electricity_prices,eia:retail_price:PA:COM,retail_price_cents,2022-09-01T00:00:00Z,11.629999999999999,"Pennsylvania: businesses' average price, September (cents a kWh)",PA 2022
+eia_retail_electricity_prices,eia:retail_price:PA:COM,retail_price_cents,2023-09-01T00:00:00Z,11.120000000000001,"Pennsylvania: businesses' average price, September (cents a kWh)",PA 2023
+eia_retail_electricity_prices,eia:retail_price:PA:COM,retail_price_cents,2024-09-01T00:00:00Z,11.03,"Pennsylvania: businesses' average price, September (cents a kWh)",PA 2024
+eia_retail_electricity_prices,eia:retail_price:PA:COM,retail_price_cents,2025-09-01T00:00:00Z,12.7,"Pennsylvania: businesses' average price, September (cents a kWh)",PA 2025
+eia_retail_electricity_prices,eia:retail_price:PA:COM,retail_price_cents,2026-09-01T00:00:00Z,13.74,"Pennsylvania: businesses' average price, September (cents a kWh)",PA 2026
+eia_retail_electricity_prices,eia:retail_price:RI:COM,retail_price_cents,2019-09-01T00:00:00Z,15.51,"Rhode Island: businesses' average price, September (cents a kWh)",RI 2019
+eia_retail_electricity_prices,eia:retail_price:RI:COM,retail_price_cents,2020-09-01T00:00:00Z,15.790000000000001,"Rhode Island: businesses' average price, September (cents a kWh)",RI 2020
+eia_retail_electricity_prices,eia:retail_price:RI:COM,retail_price_cents,2021-09-01T00:00:00Z,15.030000000000001,"Rhode Island: businesses' average price, September (cents a kWh)",RI 2021
+eia_retail_electricity_prices,eia:retail_price:RI:COM,retail_price_cents,2022-09-01T00:00:00Z,16.330000000000002,"Rhode Island: businesses' average price, September (cents a kWh)",RI 2022
+eia_retail_electricity_prices,eia:retail_price:RI:COM,retail_price_cents,2023-09-01T00:00:00Z,19.07,"Rhode Island: businesses' average price, September (cents a kWh)",RI 2023
+eia_retail_electricity_prices,eia:retail_price:RI:COM,retail_price_cents,2024-09-01T00:00:00Z,22.419999999999998,"Rhode Island: businesses' average price, September (cents a kWh)",RI 2024
+eia_retail_electricity_prices,eia:retail_price:RI:COM,retail_price_cents,2025-09-01T00:00:00Z,22.34,"Rhode Island: businesses' average price, September (cents a kWh)",RI 2025
+eia_retail_electricity_prices,eia:retail_price:RI:COM,retail_price_cents,2026-09-01T00:00:00Z,22.85,"Rhode Island: businesses' average price, September (cents a kWh)",RI 2026
+eia_retail_electricity_prices,eia:retail_price:SC:COM,retail_price_cents,2019-09-01T00:00:00Z,10.78,"South Carolina: businesses' average price, September (cents a kWh)",SC 2019
+eia_retail_electricity_prices,eia:retail_price:SC:COM,retail_price_cents,2020-09-01T00:00:00Z,10.47,"South Carolina: businesses' average price, September (cents a kWh)",SC 2020
+eia_retail_electricity_prices,eia:retail_price:SC:COM,retail_price_cents,2021-09-01T00:00:00Z,10.78,"South Carolina: businesses' average price, September (cents a kWh)",SC 2021
+eia_retail_electricity_prices,eia:retail_price:SC:COM,retail_price_cents,2022-09-01T00:00:00Z,11.17,"South Carolina: businesses' average price, September (cents a kWh)",SC 2022
+eia_retail_electricity_prices,eia:retail_price:SC:COM,retail_price_cents,2023-09-01T00:00:00Z,10.52,"South Carolina: businesses' average price, September (cents a kWh)",SC 2023
+eia_retail_electricity_prices,eia:retail_price:SC:COM,retail_price_cents,2024-09-01T00:00:00Z,10.84,"South Carolina: businesses' average price, September (cents a kWh)",SC 2024
+eia_retail_electricity_prices,eia:retail_price:SC:COM,retail_price_cents,2025-09-01T00:00:00Z,11.08,"South Carolina: businesses' average price, September (cents a kWh)",SC 2025
+eia_retail_electricity_prices,eia:retail_price:SC:COM,retail_price_cents,2026-09-01T00:00:00Z,11.99,"South Carolina: businesses' average price, September (cents a kWh)",SC 2026
+eia_retail_electricity_prices,eia:retail_price:SD:COM,retail_price_cents,2019-09-01T00:00:00Z,9.940000000000001,"South Dakota: businesses' average price, September (cents a kWh)",SD 2019
+eia_retail_electricity_prices,eia:retail_price:SD:COM,retail_price_cents,2020-09-01T00:00:00Z,9.790000000000001,"South Dakota: businesses' average price, September (cents a kWh)",SD 2020
+eia_retail_electricity_prices,eia:retail_price:SD:COM,retail_price_cents,2021-09-01T00:00:00Z,10.309999999999999,"South Dakota: businesses' average price, September (cents a kWh)",SD 2021
+eia_retail_electricity_prices,eia:retail_price:SD:COM,retail_price_cents,2022-09-01T00:00:00Z,10.14,"South Dakota: businesses' average price, September (cents a kWh)",SD 2022
+eia_retail_electricity_prices,eia:retail_price:SD:COM,retail_price_cents,2023-09-01T00:00:00Z,10.440000000000001,"South Dakota: businesses' average price, September (cents a kWh)",SD 2023
+eia_retail_electricity_prices,eia:retail_price:SD:COM,retail_price_cents,2024-09-01T00:00:00Z,10.68,"South Dakota: businesses' average price, September (cents a kWh)",SD 2024
+eia_retail_electricity_prices,eia:retail_price:SD:COM,retail_price_cents,2025-09-01T00:00:00Z,11.08,"South Dakota: businesses' average price, September (cents a kWh)",SD 2025
+eia_retail_electricity_prices,eia:retail_price:SD:COM,retail_price_cents,2026-09-01T00:00:00Z,12.14,"South Dakota: businesses' average price, September (cents a kWh)",SD 2026
+eia_retail_electricity_prices,eia:retail_price:TN:COM,retail_price_cents,2019-09-01T00:00:00Z,10.48,"Tennessee: businesses' average price, September (cents a kWh)",TN 2019
+eia_retail_electricity_prices,eia:retail_price:TN:COM,retail_price_cents,2020-09-01T00:00:00Z,10.53,"Tennessee: businesses' average price, September (cents a kWh)",TN 2020
+eia_retail_electricity_prices,eia:retail_price:TN:COM,retail_price_cents,2021-09-01T00:00:00Z,11.059999999999999,"Tennessee: businesses' average price, September (cents a kWh)",TN 2021
+eia_retail_electricity_prices,eia:retail_price:TN:COM,retail_price_cents,2022-09-01T00:00:00Z,12.51,"Tennessee: businesses' average price, September (cents a kWh)",TN 2022
+eia_retail_electricity_prices,eia:retail_price:TN:COM,retail_price_cents,2023-09-01T00:00:00Z,11.61,"Tennessee: businesses' average price, September (cents a kWh)",TN 2023
+eia_retail_electricity_prices,eia:retail_price:TN:COM,retail_price_cents,2024-09-01T00:00:00Z,12.209999999999999,"Tennessee: businesses' average price, September (cents a kWh)",TN 2024
+eia_retail_electricity_prices,eia:retail_price:TN:COM,retail_price_cents,2025-09-01T00:00:00Z,12.99,"Tennessee: businesses' average price, September (cents a kWh)",TN 2025
+eia_retail_electricity_prices,eia:retail_price:TN:COM,retail_price_cents,2026-09-01T00:00:00Z,13.12,"Tennessee: businesses' average price, September (cents a kWh)",TN 2026
+eia_retail_electricity_prices,eia:retail_price:TX:COM,retail_price_cents,2019-09-01T00:00:00Z,8.42,"Texas: businesses' average price, September (cents a kWh)",TX 2019
+eia_retail_electricity_prices,eia:retail_price:TX:COM,retail_price_cents,2020-09-01T00:00:00Z,7.8,"Texas: businesses' average price, September (cents a kWh)",TX 2020
+eia_retail_electricity_prices,eia:retail_price:TX:COM,retail_price_cents,2021-09-01T00:00:00Z,8.09,"Texas: businesses' average price, September (cents a kWh)",TX 2021
+eia_retail_electricity_prices,eia:retail_price:TX:COM,retail_price_cents,2022-09-01T00:00:00Z,9.61,"Texas: businesses' average price, September (cents a kWh)",TX 2022
+eia_retail_electricity_prices,eia:retail_price:TX:COM,retail_price_cents,2023-09-01T00:00:00Z,9.23,"Texas: businesses' average price, September (cents a kWh)",TX 2023
+eia_retail_electricity_prices,eia:retail_price:TX:COM,retail_price_cents,2024-09-01T00:00:00Z,8.65,"Texas: businesses' average price, September (cents a kWh)",TX 2024
+eia_retail_electricity_prices,eia:retail_price:TX:COM,retail_price_cents,2025-09-01T00:00:00Z,8.629999999999999,"Texas: businesses' average price, September (cents a kWh)",TX 2025
+eia_retail_electricity_prices,eia:retail_price:TX:COM,retail_price_cents,2026-09-01T00:00:00Z,8.959999999999999,"Texas: businesses' average price, September (cents a kWh)",TX 2026
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price_cents,2019-09-01T00:00:00Z,10.959999999999999,"the US: businesses' average price, September (cents a kWh)",US 2019
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price_cents,2020-09-01T00:00:00Z,11.02,"the US: businesses' average price, September (cents a kWh)",US 2020
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price_cents,2021-09-01T00:00:00Z,11.65,"the US: businesses' average price, September (cents a kWh)",US 2021
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price_cents,2022-09-01T00:00:00Z,13.280000000000001,"the US: businesses' average price, September (cents a kWh)",US 2022
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price_cents,2023-09-01T00:00:00Z,13.069999999999999,"the US: businesses' average price, September (cents a kWh)",US 2023
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price_cents,2024-09-01T00:00:00Z,13.23,"the US: businesses' average price, September (cents a kWh)",US 2024
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price_cents,2025-09-01T00:00:00Z,13.919999999999998,"the US: businesses' average price, September (cents a kWh)",US 2025
+eia_retail_electricity_prices,eia:retail_price:US:COM,retail_price_cents,2026-09-01T00:00:00Z,14.27,"the US: businesses' average price, September (cents a kWh)",US 2026
+eia_retail_electricity_prices,eia:retail_price:UT:COM,retail_price_cents,2019-09-01T00:00:00Z,8.75,"Utah: businesses' average price, September (cents a kWh)",UT 2019
+eia_retail_electricity_prices,eia:retail_price:UT:COM,retail_price_cents,2020-09-01T00:00:00Z,8.59,"Utah: businesses' average price, September (cents a kWh)",UT 2020
+eia_retail_electricity_prices,eia:retail_price:UT:COM,retail_price_cents,2021-09-01T00:00:00Z,8.66,"Utah: businesses' average price, September (cents a kWh)",UT 2021
+eia_retail_electricity_prices,eia:retail_price:UT:COM,retail_price_cents,2022-09-01T00:00:00Z,8.940000000000001,"Utah: businesses' average price, September (cents a kWh)",UT 2022
+eia_retail_electricity_prices,eia:retail_price:UT:COM,retail_price_cents,2023-09-01T00:00:00Z,9.22,"Utah: businesses' average price, September (cents a kWh)",UT 2023
+eia_retail_electricity_prices,eia:retail_price:UT:COM,retail_price_cents,2024-09-01T00:00:00Z,11.35,"Utah: businesses' average price, September (cents a kWh)",UT 2024
+eia_retail_electricity_prices,eia:retail_price:UT:COM,retail_price_cents,2025-09-01T00:00:00Z,11.120000000000001,"Utah: businesses' average price, September (cents a kWh)",UT 2025
+eia_retail_electricity_prices,eia:retail_price:UT:COM,retail_price_cents,2026-09-01T00:00:00Z,10.57,"Utah: businesses' average price, September (cents a kWh)",UT 2026
+eia_retail_electricity_prices,eia:retail_price:VA:COM,retail_price_cents,2019-09-01T00:00:00Z,8.0,"Virginia: businesses' average price, September (cents a kWh)",VA 2019
+eia_retail_electricity_prices,eia:retail_price:VA:COM,retail_price_cents,2020-09-01T00:00:00Z,7.43,"Virginia: businesses' average price, September (cents a kWh)",VA 2020
+eia_retail_electricity_prices,eia:retail_price:VA:COM,retail_price_cents,2021-09-01T00:00:00Z,8.059999999999999,"Virginia: businesses' average price, September (cents a kWh)",VA 2021
+eia_retail_electricity_prices,eia:retail_price:VA:COM,retail_price_cents,2022-09-01T00:00:00Z,10.629999999999999,"Virginia: businesses' average price, September (cents a kWh)",VA 2022
+eia_retail_electricity_prices,eia:retail_price:VA:COM,retail_price_cents,2023-09-01T00:00:00Z,8.290000000000001,"Virginia: businesses' average price, September (cents a kWh)",VA 2023
+eia_retail_electricity_prices,eia:retail_price:VA:COM,retail_price_cents,2024-09-01T00:00:00Z,8.52,"Virginia: businesses' average price, September (cents a kWh)",VA 2024
+eia_retail_electricity_prices,eia:retail_price:VA:COM,retail_price_cents,2025-09-01T00:00:00Z,10.35,"Virginia: businesses' average price, September (cents a kWh)",VA 2025
+eia_retail_electricity_prices,eia:retail_price:VA:COM,retail_price_cents,2026-09-01T00:00:00Z,11.5,"Virginia: businesses' average price, September (cents a kWh)",VA 2026
+eia_retail_electricity_prices,eia:retail_price:VT:COM,retail_price_cents,2019-09-01T00:00:00Z,16.2,"Vermont: businesses' average price, September (cents a kWh)",VT 2019
+eia_retail_electricity_prices,eia:retail_price:VT:COM,retail_price_cents,2020-09-01T00:00:00Z,16.53,"Vermont: businesses' average price, September (cents a kWh)",VT 2020
+eia_retail_electricity_prices,eia:retail_price:VT:COM,retail_price_cents,2021-09-01T00:00:00Z,16.869999999999997,"Vermont: businesses' average price, September (cents a kWh)",VT 2021
+eia_retail_electricity_prices,eia:retail_price:VT:COM,retail_price_cents,2022-09-01T00:00:00Z,17.68,"Vermont: businesses' average price, September (cents a kWh)",VT 2022
+eia_retail_electricity_prices,eia:retail_price:VT:COM,retail_price_cents,2023-09-01T00:00:00Z,18.31,"Vermont: businesses' average price, September (cents a kWh)",VT 2023
+eia_retail_electricity_prices,eia:retail_price:VT:COM,retail_price_cents,2024-09-01T00:00:00Z,19.21,"Vermont: businesses' average price, September (cents a kWh)",VT 2024
+eia_retail_electricity_prices,eia:retail_price:VT:COM,retail_price_cents,2025-09-01T00:00:00Z,20.34,"Vermont: businesses' average price, September (cents a kWh)",VT 2025
+eia_retail_electricity_prices,eia:retail_price:VT:COM,retail_price_cents,2026-09-01T00:00:00Z,21.36,"Vermont: businesses' average price, September (cents a kWh)",VT 2026
+eia_retail_electricity_prices,eia:retail_price:WA:COM,retail_price_cents,2019-09-01T00:00:00Z,8.67,"Washington: businesses' average price, September (cents a kWh)",WA 2019
+eia_retail_electricity_prices,eia:retail_price:WA:COM,retail_price_cents,2020-09-01T00:00:00Z,8.9,"Washington: businesses' average price, September (cents a kWh)",WA 2020
+eia_retail_electricity_prices,eia:retail_price:WA:COM,retail_price_cents,2021-09-01T00:00:00Z,9.18,"Washington: businesses' average price, September (cents a kWh)",WA 2021
+eia_retail_electricity_prices,eia:retail_price:WA:COM,retail_price_cents,2022-09-01T00:00:00Z,9.49,"Washington: businesses' average price, September (cents a kWh)",WA 2022
+eia_retail_electricity_prices,eia:retail_price:WA:COM,retail_price_cents,2023-09-01T00:00:00Z,9.870000000000001,"Washington: businesses' average price, September (cents a kWh)",WA 2023
+eia_retail_electricity_prices,eia:retail_price:WA:COM,retail_price_cents,2024-09-01T00:00:00Z,9.75,"Washington: businesses' average price, September (cents a kWh)",WA 2024
+eia_retail_electricity_prices,eia:retail_price:WA:COM,retail_price_cents,2025-09-01T00:00:00Z,11.0,"Washington: businesses' average price, September (cents a kWh)",WA 2025
+eia_retail_electricity_prices,eia:retail_price:WA:COM,retail_price_cents,2026-09-01T00:00:00Z,11.6,"Washington: businesses' average price, September (cents a kWh)",WA 2026
+eia_retail_electricity_prices,eia:retail_price:WI:COM,retail_price_cents,2019-09-01T00:00:00Z,11.08,"Wisconsin: businesses' average price, September (cents a kWh)",WI 2019
+eia_retail_electricity_prices,eia:retail_price:WI:COM,retail_price_cents,2020-09-01T00:00:00Z,11.03,"Wisconsin: businesses' average price, September (cents a kWh)",WI 2020
+eia_retail_electricity_prices,eia:retail_price:WI:COM,retail_price_cents,2021-09-01T00:00:00Z,11.24,"Wisconsin: businesses' average price, September (cents a kWh)",WI 2021
+eia_retail_electricity_prices,eia:retail_price:WI:COM,retail_price_cents,2022-09-01T00:00:00Z,12.370000000000001,"Wisconsin: businesses' average price, September (cents a kWh)",WI 2022
+eia_retail_electricity_prices,eia:retail_price:WI:COM,retail_price_cents,2023-09-01T00:00:00Z,13.13,"Wisconsin: businesses' average price, September (cents a kWh)",WI 2023
+eia_retail_electricity_prices,eia:retail_price:WI:COM,retail_price_cents,2024-09-01T00:00:00Z,13.1,"Wisconsin: businesses' average price, September (cents a kWh)",WI 2024
+eia_retail_electricity_prices,eia:retail_price:WI:COM,retail_price_cents,2025-09-01T00:00:00Z,13.419999999999998,"Wisconsin: businesses' average price, September (cents a kWh)",WI 2025
+eia_retail_electricity_prices,eia:retail_price:WI:COM,retail_price_cents,2026-09-01T00:00:00Z,13.790000000000001,"Wisconsin: businesses' average price, September (cents a kWh)",WI 2026
+eia_retail_electricity_prices,eia:retail_price:WV:COM,retail_price_cents,2019-09-01T00:00:00Z,9.1,"West Virginia: businesses' average price, September (cents a kWh)",WV 2019
+eia_retail_electricity_prices,eia:retail_price:WV:COM,retail_price_cents,2020-09-01T00:00:00Z,9.45,"West Virginia: businesses' average price, September (cents a kWh)",WV 2020
+eia_retail_electricity_prices,eia:retail_price:WV:COM,retail_price_cents,2021-09-01T00:00:00Z,9.61,"West Virginia: businesses' average price, September (cents a kWh)",WV 2021
+eia_retail_electricity_prices,eia:retail_price:WV:COM,retail_price_cents,2022-09-01T00:00:00Z,10.66,"West Virginia: businesses' average price, September (cents a kWh)",WV 2022
+eia_retail_electricity_prices,eia:retail_price:WV:COM,retail_price_cents,2023-09-01T00:00:00Z,10.68,"West Virginia: businesses' average price, September (cents a kWh)",WV 2023
+eia_retail_electricity_prices,eia:retail_price:WV:COM,retail_price_cents,2024-09-01T00:00:00Z,12.26,"West Virginia: businesses' average price, September (cents a kWh)",WV 2024
+eia_retail_electricity_prices,eia:retail_price:WV:COM,retail_price_cents,2025-09-01T00:00:00Z,11.75,"West Virginia: businesses' average price, September (cents a kWh)",WV 2025
+eia_retail_electricity_prices,eia:retail_price:WV:COM,retail_price_cents,2026-09-01T00:00:00Z,11.64,"West Virginia: businesses' average price, September (cents a kWh)",WV 2026
+eia_retail_electricity_prices,eia:retail_price:WY:COM,retail_price_cents,2019-09-01T00:00:00Z,9.93,"Wyoming: businesses' average price, September (cents a kWh)",WY 2019
+eia_retail_electricity_prices,eia:retail_price:WY:COM,retail_price_cents,2020-09-01T00:00:00Z,10.07,"Wyoming: businesses' average price, September (cents a kWh)",WY 2020
+eia_retail_electricity_prices,eia:retail_price:WY:COM,retail_price_cents,2021-09-01T00:00:00Z,9.75,"Wyoming: businesses' average price, September (cents a kWh)",WY 2021
+eia_retail_electricity_prices,eia:retail_price:WY:COM,retail_price_cents,2022-09-01T00:00:00Z,9.629999999999999,"Wyoming: businesses' average price, September (cents a kWh)",WY 2022
+eia_retail_electricity_prices,eia:retail_price:WY:COM,retail_price_cents,2023-09-01T00:00:00Z,8.690000000000001,"Wyoming: businesses' average price, September (cents a kWh)",WY 2023
+eia_retail_electricity_prices,eia:retail_price:WY:COM,retail_price_cents,2024-09-01T00:00:00Z,9.790000000000001,"Wyoming: businesses' average price, September (cents a kWh)",WY 2024
+eia_retail_electricity_prices,eia:retail_price:WY:COM,retail_price_cents,2025-09-01T00:00:00Z,9.58,"Wyoming: businesses' average price, September (cents a kWh)",WY 2025
+eia_retail_electricity_prices,eia:retail_price:WY:COM,retail_price_cents,2026-09-01T00:00:00Z,9.84,"Wyoming: businesses' average price, September (cents a kWh)",WY 2026

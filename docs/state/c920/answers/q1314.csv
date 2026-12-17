@@ -1,0 +1,56 @@
+# Chain 920, q1314: In how many states was coal mined in 2024, against 2001, and which states stopped?
+# Built by docs/state/c920/answers/build_bp.py, 2026-12-17T04:18:40Z
+# Careful: EIA's coal production by state, all coal and all mining (surface and underground), short tons, 2001 and 2024.
+# eia_coal_production_annual: Retrieved: 20261022T105147Z (UTC) by warehouse/connectors/eia_coal_production.py; 0 requests of 8
+# eia_coal_production_annual: Source: eia:coal/aggregate-production U.S. Energy Information Administration, Annual Coal Report, state aggregates (Form EIA-7A and MSHA Form 7000-2; API v2, route coal/aggregate-production), https://www.eia.gov/coal/annual/
+# eia_coal_production_annual: File holds 22630 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_coal_production_annual,eia_coal_production:AK:TOT:ALL,production,2001-01-01T00:00:00Z,1514241.0,Alaska: coal mined (short tons),AK 2001
+eia_coal_production_annual,eia_coal_production:AK:TOT:ALL,production,2024-01-01T00:00:00Z,1003565.0,Alaska: coal mined (short tons),AK 2024
+eia_coal_production_annual,eia_coal_production:AL:TOT:ALL,production,2001-01-01T00:00:00Z,19363851.0,Alabama: coal mined (short tons),AL 2001
+eia_coal_production_annual,eia_coal_production:AL:TOT:ALL,production,2024-01-01T00:00:00Z,14382365.0,Alabama: coal mined (short tons),AL 2024
+eia_coal_production_annual,eia_coal_production:AR:TOT:ALL,production,2001-01-01T00:00:00Z,14362.0,Arkansas: coal mined (short tons),AR 2001
+eia_coal_production_annual,eia_coal_production:AZ:TOT:ALL,production,2001-01-01T00:00:00Z,13417524.0,Arizona: coal mined (short tons),AZ 2001
+eia_coal_production_annual,eia_coal_production:CO:TOT:ALL,production,2001-01-01T00:00:00Z,33371705.0,Colorado: coal mined (short tons),CO 2001
+eia_coal_production_annual,eia_coal_production:CO:TOT:ALL,production,2024-01-01T00:00:00Z,12391325.0,Colorado: coal mined (short tons),CO 2024
+eia_coal_production_annual,eia_coal_production:IL:TOT:ALL,production,2001-01-01T00:00:00Z,33783442.0,Illinois: coal mined (short tons),IL 2001
+eia_coal_production_annual,eia_coal_production:IL:TOT:ALL,production,2024-01-01T00:00:00Z,34230307.0,Illinois: coal mined (short tons),IL 2024
+eia_coal_production_annual,eia_coal_production:IN:TOT:ALL,production,2001-01-01T00:00:00Z,36737851.0,Indiana: coal mined (short tons),IN 2001
+eia_coal_production_annual,eia_coal_production:IN:TOT:ALL,production,2024-01-01T00:00:00Z,20147124.0,Indiana: coal mined (short tons),IN 2024
+eia_coal_production_annual,eia_coal_production:KS:TOT:ALL,production,2001-01-01T00:00:00Z,176064.0,Kansas: coal mined (short tons),KS 2001
+eia_coal_production_annual,eia_coal_production:KY:TOT:ALL,production,2001-01-01T00:00:00Z,133834374.0,Kentucky: coal mined (short tons),KY 2001
+eia_coal_production_annual,eia_coal_production:KY:TOT:ALL,production,2024-01-01T00:00:00Z,24308599.0,Kentucky: coal mined (short tons),KY 2024
+eia_coal_production_annual,eia_coal_production:LA:TOT:ALL,production,2001-01-01T00:00:00Z,3715136.0,Louisiana: coal mined (short tons),LA 2001
+eia_coal_production_annual,eia_coal_production:LA:TOT:ALL,production,2024-01-01T00:00:00Z,264374.0,Louisiana: coal mined (short tons),LA 2024
+eia_coal_production_annual,eia_coal_production:MD:TOT:ALL,production,2001-01-01T00:00:00Z,4643998.0,Maryland: coal mined (short tons),MD 2001
+eia_coal_production_annual,eia_coal_production:MD:TOT:ALL,production,2024-01-01T00:00:00Z,1320929.0,Maryland: coal mined (short tons),MD 2024
+eia_coal_production_annual,eia_coal_production:MO:TOT:ALL,production,2001-01-01T00:00:00Z,366435.0,Missouri: coal mined (short tons),MO 2001
+eia_coal_production_annual,eia_coal_production:MO:TOT:ALL,production,2024-01-01T00:00:00Z,147314.0,Missouri: coal mined (short tons),MO 2024
+eia_coal_production_annual,eia_coal_production:MS:TOT:ALL,production,2001-01-01T00:00:00Z,603827.0,Mississippi: coal mined (short tons),MS 2001
+eia_coal_production_annual,eia_coal_production:MS:TOT:ALL,production,2024-01-01T00:00:00Z,2041402.0,Mississippi: coal mined (short tons),MS 2024
+eia_coal_production_annual,eia_coal_production:MT:TOT:ALL,production,2001-01-01T00:00:00Z,39142820.0,Montana: coal mined (short tons),MT 2001
+eia_coal_production_annual,eia_coal_production:MT:TOT:ALL,production,2024-01-01T00:00:00Z,26983458.0,Montana: coal mined (short tons),MT 2024
+eia_coal_production_annual,eia_coal_production:ND:TOT:ALL,production,2001-01-01T00:00:00Z,30475417.0,North Dakota: coal mined (short tons),ND 2001
+eia_coal_production_annual,eia_coal_production:ND:TOT:ALL,production,2024-01-01T00:00:00Z,25414668.0,North Dakota: coal mined (short tons),ND 2024
+eia_coal_production_annual,eia_coal_production:NM:TOT:ALL,production,2001-01-01T00:00:00Z,29617552.0,New Mexico: coal mined (short tons),NM 2001
+eia_coal_production_annual,eia_coal_production:NM:TOT:ALL,production,2024-01-01T00:00:00Z,7198771.0,New Mexico: coal mined (short tons),NM 2024
+eia_coal_production_annual,eia_coal_production:OH:TOT:ALL,production,2001-01-01T00:00:00Z,25399693.0,Ohio: coal mined (short tons),OH 2001
+eia_coal_production_annual,eia_coal_production:OH:TOT:ALL,production,2024-01-01T00:00:00Z,1795099.0,Ohio: coal mined (short tons),OH 2024
+eia_coal_production_annual,eia_coal_production:OK:TOT:ALL,production,2001-01-01T00:00:00Z,1714449.0,Oklahoma: coal mined (short tons),OK 2001
+eia_coal_production_annual,eia_coal_production:OK:TOT:ALL,production,2024-01-01T00:00:00Z,118.0,Oklahoma: coal mined (short tons),OK 2024
+eia_coal_production_annual,eia_coal_production:PA:TOT:ALL,production,2001-01-01T00:00:00Z,74145764.0,Pennsylvania: coal mined (short tons),PA 2001
+eia_coal_production_annual,eia_coal_production:PA:TOT:ALL,production,2024-01-01T00:00:00Z,40596563.0,Pennsylvania: coal mined (short tons),PA 2024
+eia_coal_production_annual,eia_coal_production:TN:TOT:ALL,production,2001-01-01T00:00:00Z,3324271.0,Tennessee: coal mined (short tons),TN 2001
+eia_coal_production_annual,eia_coal_production:TX:TOT:ALL,production,2001-01-01T00:00:00Z,45042406.0,Texas: coal mined (short tons),TX 2001
+eia_coal_production_annual,eia_coal_production:TX:TOT:ALL,production,2024-01-01T00:00:00Z,12296514.0,Texas: coal mined (short tons),TX 2024
+eia_coal_production_annual,eia_coal_production:US:TOT:ALL,production,2001-01-01T00:00:00Z,1127688806.0,the US: coal mined (short tons),US 2001
+eia_coal_production_annual,eia_coal_production:US:TOT:ALL,production,2024-01-01T00:00:00Z,512540324.0,the US: coal mined (short tons),US 2024
+eia_coal_production_annual,eia_coal_production:UT:TOT:ALL,production,2001-01-01T00:00:00Z,26966482.0,Utah: coal mined (short tons),UT 2001
+eia_coal_production_annual,eia_coal_production:UT:TOT:ALL,production,2024-01-01T00:00:00Z,7419699.0,Utah: coal mined (short tons),UT 2024
+eia_coal_production_annual,eia_coal_production:VA:TOT:ALL,production,2001-01-01T00:00:00Z,32774024.0,Virginia: coal mined (short tons),VA 2001
+eia_coal_production_annual,eia_coal_production:VA:TOT:ALL,production,2024-01-01T00:00:00Z,9749858.0,Virginia: coal mined (short tons),VA 2024
+eia_coal_production_annual,eia_coal_production:WA:TOT:ALL,production,2001-01-01T00:00:00Z,4624245.0,Washington: coal mined (short tons),WA 2001
+eia_coal_production_annual,eia_coal_production:WV:TOT:ALL,production,2001-01-01T00:00:00Z,162415815.0,West Virginia: coal mined (short tons),WV 2001
+eia_coal_production_annual,eia_coal_production:WV:TOT:ALL,production,2024-01-01T00:00:00Z,79532981.0,West Virginia: coal mined (short tons),WV 2024
+eia_coal_production_annual,eia_coal_production:WY:TOT:ALL,production,2001-01-01T00:00:00Z,368749172.0,Wyoming: coal mined (short tons),WY 2001
+eia_coal_production_annual,eia_coal_production:WY:TOT:ALL,production,2024-01-01T00:00:00Z,190730914.0,Wyoming: coal mined (short tons),WY 2024

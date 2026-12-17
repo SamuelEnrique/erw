@@ -1,0 +1,109 @@
+# Chain 920, q1311: In how many states was wind or solar the largest kind of generating capacity in 2024, against 2014?
+# Built by docs/state/c920/answers/build_bp.py, 2026-12-17T04:18:40Z
+# Careful: EIA's state electricity profiles, net summer capacity, all sectors, by energy source (the top-level sources: coal, gas, oil, nuclear, hydro, wind, solar, wood, batteries and the rest), 2014 and 2024; capacity is what plants can produce, not what they made.
+# eia_state_capacity_annual: Retrieved: 20261021T211401Z (UTC) by warehouse/connectors/eia_state_capacity.py; 0 requests of 20
+# eia_state_capacity_annual: Source: eia:electricity/state-electricity-profiles/capability U.S. Energy Information Administration, State Electricity Profiles, net summer capacity (API v2, route electricity/state-electricity-profiles/capability), https://www.eia.gov/electricity/state/
+# eia_state_capacity_annual: File holds 56719 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_state_capacity_annual,eia_state_capacity:AK:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,1103.0,"Alaska: its largest source of capacity, NG (MW)",AK 2014 NG
+eia_state_capacity_annual,eia_state_capacity:AK:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,1257.5,"Alaska: its largest source of capacity, NG (MW)",AK 2024 NG
+eia_state_capacity_annual,eia_state_capacity:AL:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,12111.2,"Alabama: its largest source of capacity, NG (MW)",AL 2014 NG
+eia_state_capacity_annual,eia_state_capacity:AL:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,16199.6,"Alabama: its largest source of capacity, NG (MW)",AL 2024 NG
+eia_state_capacity_annual,eia_state_capacity:AR:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,6137.3,"Arkansas: its largest source of capacity, NG (MW)",AR 2014 NG
+eia_state_capacity_annual,eia_state_capacity:AR:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,6014.3,"Arkansas: its largest source of capacity, NG (MW)",AR 2024 NG
+eia_state_capacity_annual,eia_state_capacity:AZ:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,13433.9,"Arizona: its largest source of capacity, NG (MW)",AZ 2014 NG
+eia_state_capacity_annual,eia_state_capacity:AZ:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,14546.2,"Arizona: its largest source of capacity, NG (MW)",AZ 2024 NG
+eia_state_capacity_annual,eia_state_capacity:CA:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,42326.7,"California: its largest source of capacity, NG (MW)",CA 2014 NG
+eia_state_capacity_annual,eia_state_capacity:CA:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,36329.1,"California: its largest source of capacity, NG (MW)",CA 2024 NG
+eia_state_capacity_annual,eia_state_capacity:CO:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,5536.0,"Colorado: its largest source of capacity, NG (MW)",CO 2014 NG
+eia_state_capacity_annual,eia_state_capacity:CO:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,6523.9,"Colorado: its largest source of capacity, NG (MW)",CO 2024 NG
+eia_state_capacity_annual,eia_state_capacity:CT:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,3051.5,"Connecticut: its largest source of capacity, NG (MW)",CT 2014 NG
+eia_state_capacity_annual,eia_state_capacity:CT:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,5063.3,"Connecticut: its largest source of capacity, NG (MW)",CT 2024 NG
+eia_state_capacity_annual,eia_state_capacity:DC:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,9.0,"the District of Columbia: its largest source of capacity, NG (MW)",DC 2014 NG
+eia_state_capacity_annual,eia_state_capacity:DC:TOT:SOL,net_summer_capacity,2024-01-01T00:00:00Z,29.2,"the District of Columbia: its largest source of capacity, SOL (MW)",DC 2024 SOL
+eia_state_capacity_annual,eia_state_capacity:DE:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,2383.0,"Delaware: its largest source of capacity, NG (MW)",DE 2014 NG
+eia_state_capacity_annual,eia_state_capacity:DE:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,2533.8,"Delaware: its largest source of capacity, NG (MW)",DE 2024 NG
+eia_state_capacity_annual,eia_state_capacity:FL:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,36453.9,"Florida: its largest source of capacity, NG (MW)",FL 2014 NG
+eia_state_capacity_annual,eia_state_capacity:FL:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,50309.4,"Florida: its largest source of capacity, NG (MW)",FL 2024 NG
+eia_state_capacity_annual,eia_state_capacity:GA:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,15900.2,"Georgia: its largest source of capacity, NG (MW)",GA 2014 NG
+eia_state_capacity_annual,eia_state_capacity:GA:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,16387.0,"Georgia: its largest source of capacity, NG (MW)",GA 2024 NG
+eia_state_capacity_annual,eia_state_capacity:HI:TOT:PET,net_summer_capacity,2014-01-01T00:00:00Z,1884.6,"Hawaii: its largest source of capacity, PET (MW)",HI 2014 PET
+eia_state_capacity_annual,eia_state_capacity:HI:TOT:PET,net_summer_capacity,2024-01-01T00:00:00Z,2008.4,"Hawaii: its largest source of capacity, PET (MW)",HI 2024 PET
+eia_state_capacity_annual,eia_state_capacity:IA:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,6563.0,"Iowa: its largest source of capacity, COL (MW)",IA 2014 COL
+eia_state_capacity_annual,eia_state_capacity:IA:TOT:WND,net_summer_capacity,2024-01-01T00:00:00Z,12865.5,"Iowa: its largest source of capacity, WND (MW)",IA 2024 WND
+eia_state_capacity_annual,eia_state_capacity:ID:TOT:HYC,net_summer_capacity,2014-01-01T00:00:00Z,2707.7,"Idaho: its largest source of capacity, HYC (MW)",ID 2014 HYC
+eia_state_capacity_annual,eia_state_capacity:ID:TOT:HYC,net_summer_capacity,2024-01-01T00:00:00Z,2653.8,"Idaho: its largest source of capacity, HYC (MW)",ID 2024 HYC
+eia_state_capacity_annual,eia_state_capacity:IL:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,15254.9,"Illinois: its largest source of capacity, COL (MW)",IL 2014 COL
+eia_state_capacity_annual,eia_state_capacity:IL:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,16192.9,"Illinois: its largest source of capacity, NG (MW)",IL 2024 NG
+eia_state_capacity_annual,eia_state_capacity:IN:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,18599.0,"Indiana: its largest source of capacity, COL (MW)",IN 2014 COL
+eia_state_capacity_annual,eia_state_capacity:IN:TOT:COL,net_summer_capacity,2024-01-01T00:00:00Z,12721.4,"Indiana: its largest source of capacity, COL (MW)",IN 2024 COL
+eia_state_capacity_annual,eia_state_capacity:KS:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,5097.1,"Kansas: its largest source of capacity, COL (MW)",KS 2014 COL
+eia_state_capacity_annual,eia_state_capacity:KS:TOT:WND,net_summer_capacity,2024-01-01T00:00:00Z,9042.7,"Kansas: its largest source of capacity, WND (MW)",KS 2024 WND
+eia_state_capacity_annual,eia_state_capacity:KY:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,15089.7,"Kentucky: its largest source of capacity, COL (MW)",KY 2014 COL
+eia_state_capacity_annual,eia_state_capacity:KY:TOT:COL,net_summer_capacity,2024-01-01T00:00:00Z,8631.0,"Kentucky: its largest source of capacity, COL (MW)",KY 2024 COL
+eia_state_capacity_annual,eia_state_capacity:LA:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,19220.3,"Louisiana: its largest source of capacity, NG (MW)",LA 2014 NG
+eia_state_capacity_annual,eia_state_capacity:LA:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,17501.9,"Louisiana: its largest source of capacity, NG (MW)",LA 2024 NG
+eia_state_capacity_annual,eia_state_capacity:MA:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,6150.4,"Massachusetts: its largest source of capacity, NG (MW)",MA 2014 NG
+eia_state_capacity_annual,eia_state_capacity:MA:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,5017.0,"Massachusetts: its largest source of capacity, NG (MW)",MA 2024 NG
+eia_state_capacity_annual,eia_state_capacity:MD:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,4739.0,"Maryland: its largest source of capacity, COL (MW)",MD 2014 COL
+eia_state_capacity_annual,eia_state_capacity:MD:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,5629.1,"Maryland: its largest source of capacity, NG (MW)",MD 2024 NG
+eia_state_capacity_annual,eia_state_capacity:ME:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,1666.2,"Maine: its largest source of capacity, NG (MW)",ME 2014 NG
+eia_state_capacity_annual,eia_state_capacity:ME:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,1584.2,"Maine: its largest source of capacity, NG (MW)",ME 2024 NG
+eia_state_capacity_annual,eia_state_capacity:MI:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,10948.4,"Michigan: its largest source of capacity, COL (MW)",MI 2014 COL
+eia_state_capacity_annual,eia_state_capacity:MI:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,13780.4,"Michigan: its largest source of capacity, NG (MW)",MI 2024 NG
+eia_state_capacity_annual,eia_state_capacity:MN:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,4997.8,"Minnesota: its largest source of capacity, NG (MW)",MN 2014 NG
+eia_state_capacity_annual,eia_state_capacity:MN:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,5531.4,"Minnesota: its largest source of capacity, NG (MW)",MN 2024 NG
+eia_state_capacity_annual,eia_state_capacity:MO:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,12326.6,"Missouri: its largest source of capacity, COL (MW)",MO 2014 COL
+eia_state_capacity_annual,eia_state_capacity:MO:TOT:COL,net_summer_capacity,2024-01-01T00:00:00Z,8539.2,"Missouri: its largest source of capacity, COL (MW)",MO 2024 COL
+eia_state_capacity_annual,eia_state_capacity:MS:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,11678.3,"Mississippi: its largest source of capacity, NG (MW)",MS 2014 NG
+eia_state_capacity_annual,eia_state_capacity:MS:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,11358.3,"Mississippi: its largest source of capacity, NG (MW)",MS 2024 NG
+eia_state_capacity_annual,eia_state_capacity:MT:TOT:HYC,net_summer_capacity,2014-01-01T00:00:00Z,2757.6,"Montana: its largest source of capacity, HYC (MW)",MT 2014 HYC
+eia_state_capacity_annual,eia_state_capacity:MT:TOT:HYC,net_summer_capacity,2024-01-01T00:00:00Z,2834.1,"Montana: its largest source of capacity, HYC (MW)",MT 2024 HYC
+eia_state_capacity_annual,eia_state_capacity:NC:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,10832.8,"North Carolina: its largest source of capacity, COL (MW)",NC 2014 COL
+eia_state_capacity_annual,eia_state_capacity:NC:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,15252.2,"North Carolina: its largest source of capacity, NG (MW)",NC 2024 NG
+eia_state_capacity_annual,eia_state_capacity:ND:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,4184.6,"North Dakota: its largest source of capacity, COL (MW)",ND 2014 COL
+eia_state_capacity_annual,eia_state_capacity:ND:TOT:WND,net_summer_capacity,2024-01-01T00:00:00Z,4514.0,"North Dakota: its largest source of capacity, WND (MW)",ND 2024 WND
+eia_state_capacity_annual,eia_state_capacity:NE:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,4167.9,"Nebraska: its largest source of capacity, COL (MW)",NE 2014 COL
+eia_state_capacity_annual,eia_state_capacity:NE:TOT:COL,net_summer_capacity,2024-01-01T00:00:00Z,3817.9,"Nebraska: its largest source of capacity, COL (MW)",NE 2024 COL
+eia_state_capacity_annual,eia_state_capacity:NH:TOT:NUC,net_summer_capacity,2014-01-01T00:00:00Z,1246.2,"New Hampshire: its largest source of capacity, NUC (MW)",NH 2014 NUC
+eia_state_capacity_annual,eia_state_capacity:NH:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,1632.5,"New Hampshire: its largest source of capacity, NG (MW)",NH 2024 NG
+eia_state_capacity_annual,eia_state_capacity:NJ:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,11217.0,"New Jersey: its largest source of capacity, NG (MW)",NJ 2014 NG
+eia_state_capacity_annual,eia_state_capacity:NJ:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,10893.1,"New Jersey: its largest source of capacity, NG (MW)",NJ 2024 NG
+eia_state_capacity_annual,eia_state_capacity:NM:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,3471.0,"New Mexico: its largest source of capacity, COL (MW)",NM 2014 COL
+eia_state_capacity_annual,eia_state_capacity:NM:TOT:WND,net_summer_capacity,2024-01-01T00:00:00Z,3997.0,"New Mexico: its largest source of capacity, WND (MW)",NM 2024 WND
+eia_state_capacity_annual,eia_state_capacity:NV:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,7255.3,"Nevada: its largest source of capacity, NG (MW)",NV 2014 NG
+eia_state_capacity_annual,eia_state_capacity:NV:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,7782.6,"Nevada: its largest source of capacity, NG (MW)",NV 2024 NG
+eia_state_capacity_annual,eia_state_capacity:NY:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,20056.9,"New York: its largest source of capacity, NG (MW)",NY 2014 NG
+eia_state_capacity_annual,eia_state_capacity:NY:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,22280.1,"New York: its largest source of capacity, NG (MW)",NY 2024 NG
+eia_state_capacity_annual,eia_state_capacity:OH:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,18084.0,"Ohio: its largest source of capacity, COL (MW)",OH 2014 COL
+eia_state_capacity_annual,eia_state_capacity:OH:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,16365.0,"Ohio: its largest source of capacity, NG (MW)",OH 2024 NG
+eia_state_capacity_annual,eia_state_capacity:OK:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,13737.6,"Oklahoma: its largest source of capacity, NG (MW)",OK 2014 NG
+eia_state_capacity_annual,eia_state_capacity:OK:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,14520.7,"Oklahoma: its largest source of capacity, NG (MW)",OK 2024 NG
+eia_state_capacity_annual,eia_state_capacity:OR:TOT:HYC,net_summer_capacity,2014-01-01T00:00:00Z,8522.9,"Oregon: its largest source of capacity, HYC (MW)",OR 2014 HYC
+eia_state_capacity_annual,eia_state_capacity:OR:TOT:HYC,net_summer_capacity,2024-01-01T00:00:00Z,8264.2,"Oregon: its largest source of capacity, HYC (MW)",OR 2024 HYC
+eia_state_capacity_annual,eia_state_capacity:PA:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,14213.5,"Pennsylvania: its largest source of capacity, COL (MW)",PA 2014 COL
+eia_state_capacity_annual,eia_state_capacity:PA:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,26823.2,"Pennsylvania: its largest source of capacity, NG (MW)",PA 2024 NG
+eia_state_capacity_annual,eia_state_capacity:RI:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,1742.6,"Rhode Island: its largest source of capacity, NG (MW)",RI 2014 NG
+eia_state_capacity_annual,eia_state_capacity:RI:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,1773.0,"Rhode Island: its largest source of capacity, NG (MW)",RI 2024 NG
+eia_state_capacity_annual,eia_state_capacity:SC:TOT:NUC,net_summer_capacity,2014-01-01T00:00:00Z,6556.2,"South Carolina: its largest source of capacity, NUC (MW)",SC 2014 NUC
+eia_state_capacity_annual,eia_state_capacity:SC:TOT:NUC,net_summer_capacity,2024-01-01T00:00:00Z,6600.3,"South Carolina: its largest source of capacity, NUC (MW)",SC 2024 NUC
+eia_state_capacity_annual,eia_state_capacity:SD:TOT:HYC,net_summer_capacity,2014-01-01T00:00:00Z,1598.0,"South Dakota: its largest source of capacity, HYC (MW)",SD 2014 HYC
+eia_state_capacity_annual,eia_state_capacity:SD:TOT:WND,net_summer_capacity,2024-01-01T00:00:00Z,3450.3,"South Dakota: its largest source of capacity, WND (MW)",SD 2024 WND
+eia_state_capacity_annual,eia_state_capacity:TN:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,7847.6,"Tennessee: its largest source of capacity, COL (MW)",TN 2014 COL
+eia_state_capacity_annual,eia_state_capacity:TN:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,5993.9,"Tennessee: its largest source of capacity, NG (MW)",TN 2024 NG
+eia_state_capacity_annual,eia_state_capacity:TX:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,67864.2,"Texas: its largest source of capacity, NG (MW)",TX 2014 NG
+eia_state_capacity_annual,eia_state_capacity:TX:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,72642.7,"Texas: its largest source of capacity, NG (MW)",TX 2024 NG
+eia_state_capacity_annual,eia_state_capacity:UT:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,4926.0,"Utah: its largest source of capacity, COL (MW)",UT 2014 COL
+eia_state_capacity_annual,eia_state_capacity:UT:TOT:COL,net_summer_capacity,2024-01-01T00:00:00Z,4581.0,"Utah: its largest source of capacity, COL (MW)",UT 2024 COL
+eia_state_capacity_annual,eia_state_capacity:VA:TOT:NG,net_summer_capacity,2014-01-01T00:00:00Z,9755.0,"Virginia: its largest source of capacity, NG (MW)",VA 2014 NG
+eia_state_capacity_annual,eia_state_capacity:VA:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,13712.9,"Virginia: its largest source of capacity, NG (MW)",VA 2024 NG
+eia_state_capacity_annual,eia_state_capacity:VT:TOT:HYC,net_summer_capacity,2014-01-01T00:00:00Z,323.6,"Vermont: its largest source of capacity, HYC (MW)",VT 2014 HYC
+eia_state_capacity_annual,eia_state_capacity:VT:TOT:HYC,net_summer_capacity,2024-01-01T00:00:00Z,331.0,"Vermont: its largest source of capacity, HYC (MW)",VT 2024 HYC
+eia_state_capacity_annual,eia_state_capacity:WA:TOT:HYC,net_summer_capacity,2014-01-01T00:00:00Z,21184.7,"Washington: its largest source of capacity, HYC (MW)",WA 2014 HYC
+eia_state_capacity_annual,eia_state_capacity:WA:TOT:HYC,net_summer_capacity,2024-01-01T00:00:00Z,21513.3,"Washington: its largest source of capacity, HYC (MW)",WA 2024 HYC
+eia_state_capacity_annual,eia_state_capacity:WI:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,7950.9,"Wisconsin: its largest source of capacity, COL (MW)",WI 2014 COL
+eia_state_capacity_annual,eia_state_capacity:WI:TOT:NG,net_summer_capacity,2024-01-01T00:00:00Z,7308.8,"Wisconsin: its largest source of capacity, NG (MW)",WI 2024 NG
+eia_state_capacity_annual,eia_state_capacity:WV:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,14273.6,"West Virginia: its largest source of capacity, COL (MW)",WV 2014 COL
+eia_state_capacity_annual,eia_state_capacity:WV:TOT:COL,net_summer_capacity,2024-01-01T00:00:00Z,12542.5,"West Virginia: its largest source of capacity, COL (MW)",WV 2024 COL
+eia_state_capacity_annual,eia_state_capacity:WY:TOT:COL,net_summer_capacity,2014-01-01T00:00:00Z,6387.5,"Wyoming: its largest source of capacity, COL (MW)",WY 2014 COL
+eia_state_capacity_annual,eia_state_capacity:WY:TOT:COL,net_summer_capacity,2024-01-01T00:00:00Z,4999.0,"Wyoming: its largest source of capacity, COL (MW)",WY 2024 COL

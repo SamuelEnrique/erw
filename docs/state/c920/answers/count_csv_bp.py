@@ -21,8 +21,8 @@ By rule:
   monthly means; the count drier than that sum.
 - q1308: AFDC's registrations by state, battery-electric over the sum of the twelve fuel columns; the count at 2% (one in
   fifty) or more, each year from 2016; DC counted.
-- q1309: NYISO's hourly load, the New York City zone (N.Y.C.), the highest hour of 1 to 11 December in New York's own time,
-  each year from 2019; the years whose peak was above 2026's.
+- q1309: refused by name: nyiso_zone_load_hourly's verdict in docs/licenses.md is unsettled (NYISO's terms need written
+  permission), not public; nothing is read.
 - q1310: IESO's Ontario demand (not market demand), hourly, 1 January to 22 October in Ontario's own time, 2025 and 2026; the
   hours above 20,000 MW.
 - q1311: EIA's state electricity profiles, net summer capacity, all sectors, by energy source (the top-level sources, not their
@@ -32,11 +32,8 @@ By rule:
 - q1313: EIA's state profiles, net metering, residential capacity, all technologies (the table splits technologies only to
   2019, when photovoltaic was 99.0% of the national figure), each year from 2019; the count above 1,000 MW (1 GW).
 - q1314: EIA's coal production by state, all coal and all mining, 2001 and 2024; the states with any.
-- q1315: the day-ahead price at each hub held (CAISO, ERCOT, SPP: MISO is paused and holds no November or December), the plain
-  mean of the hours of 1 to 14 November and of 1 to 14 December 2026, days in US Central time; hubs with 12 days or more in each
-  span; the count above $50 a MWh.
-- q1316: the ERW's scarcity hours (scarcity_hours_by_grid): hours whose hub price was $1,000 a MWh or more, real time and day
-  ahead, CAISO (SP15) and ERCOT (the hub average), January to November of 2024, 2025 and 2026.
+- q1315: refused by name: iso_dam_hub_prices's verdict in docs/licenses.md is unsettled, not public; nothing is read.
+- q1316: refused by name: scarcity_hours_by_grid's verdict in docs/licenses.md is unsettled, not public; nothing is read.
 - q1317: Ember's electricity as Our World in Data publishes it, as the ERW holds it: demand and emissions only, no generation by
   source. Refused by name.
 - q1318: Eurostat's households' electricity as the ERW holds it (nrg_d_hhq): use by purpose, no prices. Refused by name.
@@ -299,19 +296,8 @@ def q1308():
 
 
 def q1309():
-    tz = ZoneInfo("America/New_York"); pk = {}; at = {}
-    for r in rows("nyiso_zone_load_hourly"):
-        if r["entity"] != "nyiso:N.Y.C." or flt(r["value"]) is None:
-            continue
-        t = datetime.datetime.fromisoformat(r["ts_utc"].replace("Z", "+00:00")).astimezone(tz)
-        if t.month == 12 and t.day <= 11:
-            y = str(t.year); x = float(r["value"])
-            if y not in pk or x > pk[y]:
-                pk[y] = x; at[y] = t.strftime("%Y-%m-%d %H:%M")
-    for y in sorted(pk):
-        put("q1309", f"peak_{y}", pk[y]); put("q1309", f"peak_at_{y}", at[y])
-    put("q1309", "years", len(pk)); put("q1309", "years_above_2026", sum(1 for y in pk if y != "2026" and pk[y] > pk["2026"]))
-    put("q1309", "rank_2026_high", order(pk).index("2026") + 1); put("q1309", "highest_year", top(pk))
+    """Refused: its table's verdict in docs/licenses.md is not public; nothing is read."""
+    return None
 
 
 def q1310():
@@ -394,36 +380,13 @@ def q1314():
 
 # ---------------- BP4. Prices and the world at the year's end
 def q1315():
-    s = collections.defaultdict(list)
-    for r in rows("iso_dam_hub_prices"):
-        if flt(r["value"]) is None:
-            continue
-        ts = r["ts_utc"][:10]; t = datetime.datetime.fromisoformat(r["ts_utc"].replace("Z", "+00:00"))
-        # the hour's own day in US Central time, the same day for every hub
-        d = t.astimezone(ZoneInfo("America/Chicago"))
-        if d.year == 2026 and d.month in (11, 12) and d.day <= 14:
-            s[(r["entity"], d.month)].append(float(r["value"]))
-    hubs = sorted({e for e, m in s if len(s[(e, 11)]) >= 12 * 24 and len(s[(e, 12)]) >= 12 * 24})
-    put("q1315", "hub_list", " ".join(hubs))
-    for m, k in ((11, "nov"), (12, "dec")):
-        mean = {e: statistics.mean(s[(e, m)]) for e in hubs}
-        over = sorted(e for e in hubs if mean[e] > 50)
-        put("q1315", f"count_{k}", len(over)); put("q1315", f"list_{k}", " ".join(over)); put("q1315", f"dearest_{k}", top(mean)); put("q1315", f"dearest_{k}_usd", mean[top(mean)])
-        put("q1315", f"cheapest_{k}", top(mean, False)); put("q1315", f"cheapest_{k}_usd", mean[top(mean, False)])
-    put("q1315", "hubs", len(hubs))
+    """Refused: its table's verdict in docs/licenses.md is not public; nothing is read."""
+    return None
 
 
 def q1316():
-    h = collections.Counter()
-    for r in rows("scarcity_hours_by_grid"):
-        if r["variable"] in ("rt_hour_ge_1000", "da_hour_ge_1000") and r["ts_utc"][5:7] <= "11" and r["ts_utc"][:4] in ("2024", "2025", "2026") and flt(r["value"]):
-            h[(r["entity"], r["variable"], r["ts_utc"][:4])] += float(r["value"])
-    for (e, v, y), n in sorted(h.items()):
-        put("q1316", f"{e.split(':')[1]}_{v[:2]}_{y}", n)
-    for e in ("iso:caiso", "iso:ercot"):
-        for v in ("rt", "da"):
-            for y in ("2024", "2025", "2026"):
-                R2["q1316"].setdefault(f"{e.split(':')[1]}_{v}_{y}", 0.0)
+    """Refused: its table's verdict in docs/licenses.md is not public; nothing is read."""
+    return None
 
 
 def q1317():

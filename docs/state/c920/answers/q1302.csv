@@ -1,0 +1,424 @@
+# Chain 920, q1302: In how many of the 48 contiguous states was the average home's electricity bill $150 a month or more from January to September 2026, against the same months of 2019?
+# Built by docs/state/c920/answers/build_bp.py, 2026-12-17T04:18:40Z
+# Careful: EIA's residential price (revenue over sales) times residential sales, January to September, over the mean of the nine months' residential customers, over nine: dollars a month as paid, every charge on the bill. The 48 contiguous states with every month of the three series (Colorado and New Mexico lack a month of 2026). Use per home moves with the weather and the price with the rates.
+# eia_retail_sales_monthly: Rebuilt from the ERW archive by warehouse/restore_tables.py (session 305), as of run 20261128T160737Z-github (2026-11-28T16:07:37Z); that run's own header of the table follows
+# eia_retail_sales_monthly: Retrieved: 20261128T145031Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_sales_monthly: Source: eia:electricity/retail-sales Electric Power Monthly: retail sales of electricity and number of customers by state and sector (Form EIA-861M), https://www.eia.gov/electricity/data/eia861m/
+# eia_retail_electricity_prices: Rebuilt from the ERW archive by warehouse/archive/restore.py, as of run 20261210T065912Z-github (2026-12-10T06:59:12Z); that run's own header of the table follows
+# eia_retail_electricity_prices: Retrieved: 20261210T054300Z (UTC) by warehouse/connectors/eia_series.py via the EIA API v2
+# eia_retail_electricity_prices: Source: eia:electricity/retail-sales Electric Power Monthly: average retail price of electricity (retail-sales), https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a
+table,entity,variable,ts_utc,value,role,label
+eia_retail_sales_monthly,eia:bill:AK:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,123.88565601692228,"Alaska: the average home's electricity bill, January to September (USD a month)",AK 2019
+eia_retail_sales_monthly,eia:bill:AK:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,121.38921782022645,"Alaska: the average home's electricity bill, January to September (USD a month)",AK 2020
+eia_retail_sales_monthly,eia:bill:AK:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,128.4408373765318,"Alaska: the average home's electricity bill, January to September (USD a month)",AK 2021
+eia_retail_sales_monthly,eia:bill:AK:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,129.60648362787305,"Alaska: the average home's electricity bill, January to September (USD a month)",AK 2022
+eia_retail_sales_monthly,eia:bill:AK:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,133.92683574330778,"Alaska: the average home's electricity bill, January to September (USD a month)",AK 2023
+eia_retail_sales_monthly,eia:bill:AK:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,140.40312994265804,"Alaska: the average home's electricity bill, January to September (USD a month)",AK 2024
+eia_retail_sales_monthly,eia:bill:AK:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,141.88989375167844,"Alaska: the average home's electricity bill, January to September (USD a month)",AK 2025
+eia_retail_sales_monthly,eia:bill:AK:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,157.63361811554873,"Alaska: the average home's electricity bill, January to September (USD a month)",AK 2026
+eia_retail_sales_monthly,eia:bill:AL:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,157.04255321991118,"Alabama: the average home's electricity bill, January to September (USD a month)",AL 2019
+eia_retail_sales_monthly,eia:bill:AL:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,149.72122552711798,"Alabama: the average home's electricity bill, January to September (USD a month)",AL 2020
+eia_retail_sales_monthly,eia:bill:AL:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,157.28143784319485,"Alabama: the average home's electricity bill, January to September (USD a month)",AL 2021
+eia_retail_sales_monthly,eia:bill:AL:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,175.9759896341019,"Alabama: the average home's electricity bill, January to September (USD a month)",AL 2022
+eia_retail_sales_monthly,eia:bill:AL:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,169.2316309221938,"Alabama: the average home's electricity bill, January to September (USD a month)",AL 2023
+eia_retail_sales_monthly,eia:bill:AL:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,181.22264327953494,"Alabama: the average home's electricity bill, January to September (USD a month)",AL 2024
+eia_retail_sales_monthly,eia:bill:AL:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,192.0113787713309,"Alabama: the average home's electricity bill, January to September (USD a month)",AL 2025
+eia_retail_sales_monthly,eia:bill:AL:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,200.3584585005135,"Alabama: the average home's electricity bill, January to September (USD a month)",AL 2026
+eia_retail_sales_monthly,eia:bill:AR:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,113.64392039624097,"Arkansas: the average home's electricity bill, January to September (USD a month)",AR 2019
+eia_retail_sales_monthly,eia:bill:AR:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,115.14711973778438,"Arkansas: the average home's electricity bill, January to September (USD a month)",AR 2020
+eia_retail_sales_monthly,eia:bill:AR:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,130.38097468209438,"Arkansas: the average home's electricity bill, January to September (USD a month)",AR 2021
+eia_retail_sales_monthly,eia:bill:AR:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,140.36255510965537,"Arkansas: the average home's electricity bill, January to September (USD a month)",AR 2022
+eia_retail_sales_monthly,eia:bill:AR:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,135.1341317320773,"Arkansas: the average home's electricity bill, January to September (USD a month)",AR 2023
+eia_retail_sales_monthly,eia:bill:AR:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,136.27590235335896,"Arkansas: the average home's electricity bill, January to September (USD a month)",AR 2024
+eia_retail_sales_monthly,eia:bill:AR:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,145.34453207508813,"Arkansas: the average home's electricity bill, January to September (USD a month)",AR 2025
+eia_retail_sales_monthly,eia:bill:AR:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,158.48165006928332,"Arkansas: the average home's electricity bill, January to September (USD a month)",AR 2026
+eia_retail_sales_monthly,eia:bill:AZ:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,136.83610666977174,"Arizona: the average home's electricity bill, January to September (USD a month)",AZ 2019
+eia_retail_sales_monthly,eia:bill:AZ:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,147.20449781401882,"Arizona: the average home's electricity bill, January to September (USD a month)",AZ 2020
+eia_retail_sales_monthly,eia:bill:AZ:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,142.97946120097288,"Arizona: the average home's electricity bill, January to September (USD a month)",AZ 2021
+eia_retail_sales_monthly,eia:bill:AZ:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,148.80619299014987,"Arizona: the average home's electricity bill, January to September (USD a month)",AZ 2022
+eia_retail_sales_monthly,eia:bill:AZ:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,158.85793646846136,"Arizona: the average home's electricity bill, January to September (USD a month)",AZ 2023
+eia_retail_sales_monthly,eia:bill:AZ:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,172.52506123178668,"Arizona: the average home's electricity bill, January to September (USD a month)",AZ 2024
+eia_retail_sales_monthly,eia:bill:AZ:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,170.45674437659952,"Arizona: the average home's electricity bill, January to September (USD a month)",AZ 2025
+eia_retail_sales_monthly,eia:bill:AZ:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,177.66193199027714,"Arizona: the average home's electricity bill, January to September (USD a month)",AZ 2026
+eia_retail_sales_monthly,eia:bill:CA:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,106.32230895293168,"California: the average home's electricity bill, January to September (USD a month)",CA 2019
+eia_retail_sales_monthly,eia:bill:CA:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,116.41059937540041,"California: the average home's electricity bill, January to September (USD a month)",CA 2020
+eia_retail_sales_monthly,eia:bill:CA:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,129.56812399450794,"California: the average home's electricity bill, January to September (USD a month)",CA 2021
+eia_retail_sales_monthly,eia:bill:CA:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,143.5318177106327,"California: the average home's electricity bill, January to September (USD a month)",CA 2022
+eia_retail_sales_monthly,eia:bill:CA:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,148.33392035142836,"California: the average home's electricity bill, January to September (USD a month)",CA 2023
+eia_retail_sales_monthly,eia:bill:CA:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,165.44305574619537,"California: the average home's electricity bill, January to September (USD a month)",CA 2024
+eia_retail_sales_monthly,eia:bill:CA:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,159.18961186915993,"California: the average home's electricity bill, January to September (USD a month)",CA 2025
+eia_retail_sales_monthly,eia:bill:CA:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,170.81256580017904,"California: the average home's electricity bill, January to September (USD a month)",CA 2026
+eia_retail_sales_monthly,eia:bill:CO:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,85.7572981304365,"Colorado: the average home's electricity bill, January to September (USD a month)",CO 2019
+eia_retail_sales_monthly,eia:bill:CO:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,89.92123447495416,"Colorado: the average home's electricity bill, January to September (USD a month)",CO 2020
+eia_retail_sales_monthly,eia:bill:CO:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,94.95018689367726,"Colorado: the average home's electricity bill, January to September (USD a month)",CO 2021
+eia_retail_sales_monthly,eia:bill:CO:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,100.38981418666035,"Colorado: the average home's electricity bill, January to September (USD a month)",CO 2022
+eia_retail_sales_monthly,eia:bill:CO:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,97.41354171808214,"Colorado: the average home's electricity bill, January to September (USD a month)",CO 2023
+eia_retail_sales_monthly,eia:bill:CO:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,103.34123330189945,"Colorado: the average home's electricity bill, January to September (USD a month)",CO 2024
+eia_retail_sales_monthly,eia:bill:CO:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,106.35591850124075,"Colorado: the average home's electricity bill, January to September (USD a month)",CO 2025
+eia_retail_sales_monthly,eia:bill:CT:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,155.24668221769232,"Connecticut: the average home's electricity bill, January to September (USD a month)",CT 2019
+eia_retail_sales_monthly,eia:bill:CT:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,168.3343864631738,"Connecticut: the average home's electricity bill, January to September (USD a month)",CT 2020
+eia_retail_sales_monthly,eia:bill:CT:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,162.01623526766753,"Connecticut: the average home's electricity bill, January to September (USD a month)",CT 2021
+eia_retail_sales_monthly,eia:bill:CT:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,183.09891858183872,"Connecticut: the average home's electricity bill, January to September (USD a month)",CT 2022
+eia_retail_sales_monthly,eia:bill:CT:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,211.58118084801004,"Connecticut: the average home's electricity bill, January to September (USD a month)",CT 2023
+eia_retail_sales_monthly,eia:bill:CT:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,204.39026233286762,"Connecticut: the average home's electricity bill, January to September (USD a month)",CT 2024
+eia_retail_sales_monthly,eia:bill:CT:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,216.7127394301421,"Connecticut: the average home's electricity bill, January to September (USD a month)",CT 2025
+eia_retail_sales_monthly,eia:bill:CT:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,196.84895706241116,"Connecticut: the average home's electricity bill, January to September (USD a month)",CT 2026
+eia_retail_sales_monthly,eia:bill:DC:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,102.12354156129719,"the District of Columbia: the average home's electricity bill, January to September (USD a month)",DC 2019
+eia_retail_sales_monthly,eia:bill:DC:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,91.59584212380067,"the District of Columbia: the average home's electricity bill, January to September (USD a month)",DC 2020
+eia_retail_sales_monthly,eia:bill:DC:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,95.25849847649661,"the District of Columbia: the average home's electricity bill, January to September (USD a month)",DC 2021
+eia_retail_sales_monthly,eia:bill:DC:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,100.20103720700273,"the District of Columbia: the average home's electricity bill, January to September (USD a month)",DC 2022
+eia_retail_sales_monthly,eia:bill:DC:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,106.8264229863017,"the District of Columbia: the average home's electricity bill, January to September (USD a month)",DC 2023
+eia_retail_sales_monthly,eia:bill:DC:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,116.30869099878151,"the District of Columbia: the average home's electricity bill, January to September (USD a month)",DC 2024
+eia_retail_sales_monthly,eia:bill:DC:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,141.6739918393135,"the District of Columbia: the average home's electricity bill, January to September (USD a month)",DC 2025
+eia_retail_sales_monthly,eia:bill:DC:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,166.11819197150356,"the District of Columbia: the average home's electricity bill, January to September (USD a month)",DC 2026
+eia_retail_sales_monthly,eia:bill:DE:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,123.20036815280133,"Delaware: the average home's electricity bill, January to September (USD a month)",DE 2019
+eia_retail_sales_monthly,eia:bill:DE:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,121.82209388921407,"Delaware: the average home's electricity bill, January to September (USD a month)",DE 2020
+eia_retail_sales_monthly,eia:bill:DE:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,123.24286315311019,"Delaware: the average home's electricity bill, January to September (USD a month)",DE 2021
+eia_retail_sales_monthly,eia:bill:DE:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,131.09075014295342,"Delaware: the average home's electricity bill, January to September (USD a month)",DE 2022
+eia_retail_sales_monthly,eia:bill:DE:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,141.47836508797755,"Delaware: the average home's electricity bill, January to September (USD a month)",DE 2023
+eia_retail_sales_monthly,eia:bill:DE:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,156.267189399529,"Delaware: the average home's electricity bill, January to September (USD a month)",DE 2024
+eia_retail_sales_monthly,eia:bill:DE:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,161.37234308939634,"Delaware: the average home's electricity bill, January to September (USD a month)",DE 2025
+eia_retail_sales_monthly,eia:bill:DE:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,177.74691341805064,"Delaware: the average home's electricity bill, January to September (USD a month)",DE 2026
+eia_retail_sales_monthly,eia:bill:FL:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,133.1113300604267,"Florida: the average home's electricity bill, January to September (USD a month)",FL 2019
+eia_retail_sales_monthly,eia:bill:FL:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,131.47567487249293,"Florida: the average home's electricity bill, January to September (USD a month)",FL 2020
+eia_retail_sales_monthly,eia:bill:FL:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,134.09220822093585,"Florida: the average home's electricity bill, January to September (USD a month)",FL 2021
+eia_retail_sales_monthly,eia:bill:FL:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,160.32275957722266,"Florida: the average home's electricity bill, January to September (USD a month)",FL 2022
+eia_retail_sales_monthly,eia:bill:FL:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,175.81640952035735,"Florida: the average home's electricity bill, January to September (USD a month)",FL 2023
+eia_retail_sales_monthly,eia:bill:FL:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,162.15336326900015,"Florida: the average home's electricity bill, January to September (USD a month)",FL 2024
+eia_retail_sales_monthly,eia:bill:FL:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,175.1840861578003,"Florida: the average home's electricity bill, January to September (USD a month)",FL 2025
+eia_retail_sales_monthly,eia:bill:FL:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,176.5430490324264,"Florida: the average home's electricity bill, January to September (USD a month)",FL 2026
+eia_retail_sales_monthly,eia:bill:GA:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,140.91505782157495,"Georgia: the average home's electricity bill, January to September (USD a month)",GA 2019
+eia_retail_sales_monthly,eia:bill:GA:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,136.1640879188411,"Georgia: the average home's electricity bill, January to September (USD a month)",GA 2020
+eia_retail_sales_monthly,eia:bill:GA:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,140.60551804946115,"Georgia: the average home's electricity bill, January to September (USD a month)",GA 2021
+eia_retail_sales_monthly,eia:bill:GA:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,160.9860035732314,"Georgia: the average home's electricity bill, January to September (USD a month)",GA 2022
+eia_retail_sales_monthly,eia:bill:GA:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,148.93873703809595,"Georgia: the average home's electricity bill, January to September (USD a month)",GA 2023
+eia_retail_sales_monthly,eia:bill:GA:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,158.69558704222948,"Georgia: the average home's electricity bill, January to September (USD a month)",GA 2024
+eia_retail_sales_monthly,eia:bill:GA:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,167.6602386404954,"Georgia: the average home's electricity bill, January to September (USD a month)",GA 2025
+eia_retail_sales_monthly,eia:bill:GA:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,179.36343217667556,"Georgia: the average home's electricity bill, January to September (USD a month)",GA 2026
+eia_retail_sales_monthly,eia:bill:HI:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,167.16276545979144,"Hawaii: the average home's electricity bill, January to September (USD a month)",HI 2019
+eia_retail_sales_monthly,eia:bill:HI:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,160.49764890914062,"Hawaii: the average home's electricity bill, January to September (USD a month)",HI 2020
+eia_retail_sales_monthly,eia:bill:HI:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,173.19897393612166,"Hawaii: the average home's electricity bill, January to September (USD a month)",HI 2021
+eia_retail_sales_monthly,eia:bill:HI:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,216.79941861749873,"Hawaii: the average home's electricity bill, January to September (USD a month)",HI 2022
+eia_retail_sales_monthly,eia:bill:HI:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,208.71123272452408,"Hawaii: the average home's electricity bill, January to September (USD a month)",HI 2023
+eia_retail_sales_monthly,eia:bill:HI:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,211.80964324307098,"Hawaii: the average home's electricity bill, January to September (USD a month)",HI 2024
+eia_retail_sales_monthly,eia:bill:HI:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,204.80992273320987,"Hawaii: the average home's electricity bill, January to September (USD a month)",HI 2025
+eia_retail_sales_monthly,eia:bill:HI:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,237.0302735465279,"Hawaii: the average home's electricity bill, January to September (USD a month)",HI 2026
+eia_retail_sales_monthly,eia:bill:IA:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,112.74154192723937,"Iowa: the average home's electricity bill, January to September (USD a month)",IA 2019
+eia_retail_sales_monthly,eia:bill:IA:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,112.67694974016341,"Iowa: the average home's electricity bill, January to September (USD a month)",IA 2020
+eia_retail_sales_monthly,eia:bill:IA:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,115.33121458942524,"Iowa: the average home's electricity bill, January to September (USD a month)",IA 2021
+eia_retail_sales_monthly,eia:bill:IA:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,122.27964216745363,"Iowa: the average home's electricity bill, January to September (USD a month)",IA 2022
+eia_retail_sales_monthly,eia:bill:IA:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,117.94991064773444,"Iowa: the average home's electricity bill, January to September (USD a month)",IA 2023
+eia_retail_sales_monthly,eia:bill:IA:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,115.91025007297276,"Iowa: the average home's electricity bill, January to September (USD a month)",IA 2024
+eia_retail_sales_monthly,eia:bill:IA:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,122.33510143278492,"Iowa: the average home's electricity bill, January to September (USD a month)",IA 2025
+eia_retail_sales_monthly,eia:bill:IA:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,128.234947998474,"Iowa: the average home's electricity bill, January to September (USD a month)",IA 2026
+eia_retail_sales_monthly,eia:bill:ID:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,92.37113808699907,"Idaho: the average home's electricity bill, January to September (USD a month)",ID 2019
+eia_retail_sales_monthly,eia:bill:ID:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,92.92511661966797,"Idaho: the average home's electricity bill, January to September (USD a month)",ID 2020
+eia_retail_sales_monthly,eia:bill:ID:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,96.99290940782254,"Idaho: the average home's electricity bill, January to September (USD a month)",ID 2021
+eia_retail_sales_monthly,eia:bill:ID:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,102.11727784101627,"Idaho: the average home's electricity bill, January to September (USD a month)",ID 2022
+eia_retail_sales_monthly,eia:bill:ID:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,105.00999893041377,"Idaho: the average home's electricity bill, January to September (USD a month)",ID 2023
+eia_retail_sales_monthly,eia:bill:ID:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,109.00659609686004,"Idaho: the average home's electricity bill, January to September (USD a month)",ID 2024
+eia_retail_sales_monthly,eia:bill:ID:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,111.24444731912357,"Idaho: the average home's electricity bill, January to September (USD a month)",ID 2025
+eia_retail_sales_monthly,eia:bill:ID:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,118.92592990310098,"Idaho: the average home's electricity bill, January to September (USD a month)",ID 2026
+eia_retail_sales_monthly,eia:bill:IL:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,94.61220362706999,"Illinois: the average home's electricity bill, January to September (USD a month)",IL 2019
+eia_retail_sales_monthly,eia:bill:IL:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,97.29233462018398,"Illinois: the average home's electricity bill, January to September (USD a month)",IL 2020
+eia_retail_sales_monthly,eia:bill:IL:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,98.66905808261508,"Illinois: the average home's electricity bill, January to September (USD a month)",IL 2021
+eia_retail_sales_monthly,eia:bill:IL:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,115.90783279603657,"Illinois: the average home's electricity bill, January to September (USD a month)",IL 2022
+eia_retail_sales_monthly,eia:bill:IL:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,109.52251226074553,"Illinois: the average home's electricity bill, January to September (USD a month)",IL 2023
+eia_retail_sales_monthly,eia:bill:IL:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,114.25567893812955,"Illinois: the average home's electricity bill, January to September (USD a month)",IL 2024
+eia_retail_sales_monthly,eia:bill:IL:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,130.83148164386958,"Illinois: the average home's electricity bill, January to September (USD a month)",IL 2025
+eia_retail_sales_monthly,eia:bill:IL:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,142.8247580875703,"Illinois: the average home's electricity bill, January to September (USD a month)",IL 2026
+eia_retail_sales_monthly,eia:bill:IN:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,124.09212164755569,"Indiana: the average home's electricity bill, January to September (USD a month)",IN 2019
+eia_retail_sales_monthly,eia:bill:IN:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,122.62136049243867,"Indiana: the average home's electricity bill, January to September (USD a month)",IN 2020
+eia_retail_sales_monthly,eia:bill:IN:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,129.63812892234478,"Indiana: the average home's electricity bill, January to September (USD a month)",IN 2021
+eia_retail_sales_monthly,eia:bill:IN:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,140.64587374693647,"Indiana: the average home's electricity bill, January to September (USD a month)",IN 2022
+eia_retail_sales_monthly,eia:bill:IN:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,135.1161989728609,"Indiana: the average home's electricity bill, January to September (USD a month)",IN 2023
+eia_retail_sales_monthly,eia:bill:IN:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,136.8138245227836,"Indiana: the average home's electricity bill, January to September (USD a month)",IN 2024
+eia_retail_sales_monthly,eia:bill:IN:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,152.90184193552054,"Indiana: the average home's electricity bill, January to September (USD a month)",IN 2025
+eia_retail_sales_monthly,eia:bill:IN:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,166.33931898511216,"Indiana: the average home's electricity bill, January to September (USD a month)",IN 2026
+eia_retail_sales_monthly,eia:bill:KS:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,118.86776969774444,"Kansas: the average home's electricity bill, January to September (USD a month)",KS 2019
+eia_retail_sales_monthly,eia:bill:KS:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,118.96079612859383,"Kansas: the average home's electricity bill, January to September (USD a month)",KS 2020
+eia_retail_sales_monthly,eia:bill:KS:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,122.80154563855932,"Kansas: the average home's electricity bill, January to September (USD a month)",KS 2021
+eia_retail_sales_monthly,eia:bill:KS:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,136.3666632908968,"Kansas: the average home's electricity bill, January to September (USD a month)",KS 2022
+eia_retail_sales_monthly,eia:bill:KS:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,125.87242035636768,"Kansas: the average home's electricity bill, January to September (USD a month)",KS 2023
+eia_retail_sales_monthly,eia:bill:KS:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,130.7004087487808,"Kansas: the average home's electricity bill, January to September (USD a month)",KS 2024
+eia_retail_sales_monthly,eia:bill:KS:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,132.60276855744962,"Kansas: the average home's electricity bill, January to September (USD a month)",KS 2025
+eia_retail_sales_monthly,eia:bill:KS:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,148.41709743582945,"Kansas: the average home's electricity bill, January to September (USD a month)",KS 2026
+eia_retail_sales_monthly,eia:bill:KY:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,123.16791856372505,"Kentucky: the average home's electricity bill, January to September (USD a month)",KY 2019
+eia_retail_sales_monthly,eia:bill:KY:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,119.39850552361892,"Kentucky: the average home's electricity bill, January to September (USD a month)",KY 2020
+eia_retail_sales_monthly,eia:bill:KY:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,127.56216790638233,"Kentucky: the average home's electricity bill, January to September (USD a month)",KY 2021
+eia_retail_sales_monthly,eia:bill:KY:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,144.75456140447326,"Kentucky: the average home's electricity bill, January to September (USD a month)",KY 2022
+eia_retail_sales_monthly,eia:bill:KY:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,128.82389265267852,"Kentucky: the average home's electricity bill, January to September (USD a month)",KY 2023
+eia_retail_sales_monthly,eia:bill:KY:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,138.03040907597344,"Kentucky: the average home's electricity bill, January to September (USD a month)",KY 2024
+eia_retail_sales_monthly,eia:bill:KY:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,147.94509245776067,"Kentucky: the average home's electricity bill, January to September (USD a month)",KY 2025
+eia_retail_sales_monthly,eia:bill:KY:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,165.73980418490325,"Kentucky: the average home's electricity bill, January to September (USD a month)",KY 2026
+eia_retail_sales_monthly,eia:bill:LA:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,125.00407400152069,"Louisiana: the average home's electricity bill, January to September (USD a month)",LA 2019
+eia_retail_sales_monthly,eia:bill:LA:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,119.61093672096139,"Louisiana: the average home's electricity bill, January to September (USD a month)",LA 2020
+eia_retail_sales_monthly,eia:bill:LA:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,136.62257735440187,"Louisiana: the average home's electricity bill, January to September (USD a month)",LA 2021
+eia_retail_sales_monthly,eia:bill:LA:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,165.32709993779372,"Louisiana: the average home's electricity bill, January to September (USD a month)",LA 2022
+eia_retail_sales_monthly,eia:bill:LA:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,151.04793145420254,"Louisiana: the average home's electricity bill, January to September (USD a month)",LA 2023
+eia_retail_sales_monthly,eia:bill:LA:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,147.10165375837084,"Louisiana: the average home's electricity bill, January to September (USD a month)",LA 2024
+eia_retail_sales_monthly,eia:bill:LA:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,161.00539968121018,"Louisiana: the average home's electricity bill, January to September (USD a month)",LA 2025
+eia_retail_sales_monthly,eia:bill:LA:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,171.8282111702754,"Louisiana: the average home's electricity bill, January to September (USD a month)",LA 2026
+eia_retail_sales_monthly,eia:bill:MA:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,129.44336408328766,"Massachusetts: the average home's electricity bill, January to September (USD a month)",MA 2019
+eia_retail_sales_monthly,eia:bill:MA:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,137.0506628870412,"Massachusetts: the average home's electricity bill, January to September (USD a month)",MA 2020
+eia_retail_sales_monthly,eia:bill:MA:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,140.54946594985037,"Massachusetts: the average home's electricity bill, January to September (USD a month)",MA 2021
+eia_retail_sales_monthly,eia:bill:MA:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,151.01564747270342,"Massachusetts: the average home's electricity bill, January to September (USD a month)",MA 2022
+eia_retail_sales_monthly,eia:bill:MA:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,172.67197672414096,"Massachusetts: the average home's electricity bill, January to September (USD a month)",MA 2023
+eia_retail_sales_monthly,eia:bill:MA:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,170.42972411675336,"Massachusetts: the average home's electricity bill, January to September (USD a month)",MA 2024
+eia_retail_sales_monthly,eia:bill:MA:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,185.61489141405528,"Massachusetts: the average home's electricity bill, January to September (USD a month)",MA 2025
+eia_retail_sales_monthly,eia:bill:MA:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,191.55039828564568,"Massachusetts: the average home's electricity bill, January to September (USD a month)",MA 2026
+eia_retail_sales_monthly,eia:bill:MD:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,132.05349822220884,"Maryland: the average home's electricity bill, January to September (USD a month)",MD 2019
+eia_retail_sales_monthly,eia:bill:MD:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,127.64932180373145,"Maryland: the average home's electricity bill, January to September (USD a month)",MD 2020
+eia_retail_sales_monthly,eia:bill:MD:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,130.09030865804755,"Maryland: the average home's electricity bill, January to September (USD a month)",MD 2021
+eia_retail_sales_monthly,eia:bill:MD:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,140.47522443073933,"Maryland: the average home's electricity bill, January to September (USD a month)",MD 2022
+eia_retail_sales_monthly,eia:bill:MD:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,148.65739217346623,"Maryland: the average home's electricity bill, January to September (USD a month)",MD 2023
+eia_retail_sales_monthly,eia:bill:MD:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,168.7924382951354,"Maryland: the average home's electricity bill, January to September (USD a month)",MD 2024
+eia_retail_sales_monthly,eia:bill:MD:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,184.71019180162165,"Maryland: the average home's electricity bill, January to September (USD a month)",MD 2025
+eia_retail_sales_monthly,eia:bill:MD:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,210.17359221970594,"Maryland: the average home's electricity bill, January to September (USD a month)",MD 2026
+eia_retail_sales_monthly,eia:bill:ME:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,101.3344983180757,"Maine: the average home's electricity bill, January to September (USD a month)",ME 2019
+eia_retail_sales_monthly,eia:bill:ME:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,98.15391420251028,"Maine: the average home's electricity bill, January to September (USD a month)",ME 2020
+eia_retail_sales_monthly,eia:bill:ME:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,98.82887457957852,"Maine: the average home's electricity bill, January to September (USD a month)",ME 2021
+eia_retail_sales_monthly,eia:bill:ME:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,134.33317540483293,"Maine: the average home's electricity bill, January to September (USD a month)",ME 2022
+eia_retail_sales_monthly,eia:bill:ME:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,155.34179202324046,"Maine: the average home's electricity bill, January to September (USD a month)",ME 2023
+eia_retail_sales_monthly,eia:bill:ME:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,135.12178578688264,"Maine: the average home's electricity bill, January to September (USD a month)",ME 2024
+eia_retail_sales_monthly,eia:bill:ME:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,148.96973265341177,"Maine: the average home's electricity bill, January to September (USD a month)",ME 2025
+eia_retail_sales_monthly,eia:bill:ME:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,161.53572987258886,"Maine: the average home's electricity bill, January to September (USD a month)",ME 2026
+eia_retail_sales_monthly,eia:bill:MI:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,101.79557248942439,"Michigan: the average home's electricity bill, January to September (USD a month)",MI 2019
+eia_retail_sales_monthly,eia:bill:MI:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,112.2269504165609,"Michigan: the average home's electricity bill, January to September (USD a month)",MI 2020
+eia_retail_sales_monthly,eia:bill:MI:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,120.70276125661546,"Michigan: the average home's electricity bill, January to September (USD a month)",MI 2021
+eia_retail_sales_monthly,eia:bill:MI:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,119.97357096993386,"Michigan: the average home's electricity bill, January to September (USD a month)",MI 2022
+eia_retail_sales_monthly,eia:bill:MI:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,115.59200303612698,"Michigan: the average home's electricity bill, January to September (USD a month)",MI 2023
+eia_retail_sales_monthly,eia:bill:MI:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,123.60768675976631,"Michigan: the average home's electricity bill, January to September (USD a month)",MI 2024
+eia_retail_sales_monthly,eia:bill:MI:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,130.25246011060563,"Michigan: the average home's electricity bill, January to September (USD a month)",MI 2025
+eia_retail_sales_monthly,eia:bill:MI:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,141.66511597739301,"Michigan: the average home's electricity bill, January to September (USD a month)",MI 2026
+eia_retail_sales_monthly,eia:bill:MN:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,100.9400438136404,"Minnesota: the average home's electricity bill, January to September (USD a month)",MN 2019
+eia_retail_sales_monthly,eia:bill:MN:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,104.08071435168496,"Minnesota: the average home's electricity bill, January to September (USD a month)",MN 2020
+eia_retail_sales_monthly,eia:bill:MN:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,107.47648357234226,"Minnesota: the average home's electricity bill, January to September (USD a month)",MN 2021
+eia_retail_sales_monthly,eia:bill:MN:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,113.05737503790662,"Minnesota: the average home's electricity bill, January to September (USD a month)",MN 2022
+eia_retail_sales_monthly,eia:bill:MN:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,114.04547303290332,"Minnesota: the average home's electricity bill, January to September (USD a month)",MN 2023
+eia_retail_sales_monthly,eia:bill:MN:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,112.61206842480706,"Minnesota: the average home's electricity bill, January to September (USD a month)",MN 2024
+eia_retail_sales_monthly,eia:bill:MN:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,120.09788381712883,"Minnesota: the average home's electricity bill, January to September (USD a month)",MN 2025
+eia_retail_sales_monthly,eia:bill:MN:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,125.63162970992244,"Minnesota: the average home's electricity bill, January to September (USD a month)",MN 2026
+eia_retail_sales_monthly,eia:bill:MO:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,124.25874888836903,"Missouri: the average home's electricity bill, January to September (USD a month)",MO 2019
+eia_retail_sales_monthly,eia:bill:MO:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,122.18989463597308,"Missouri: the average home's electricity bill, January to September (USD a month)",MO 2020
+eia_retail_sales_monthly,eia:bill:MO:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,126.39907126257013,"Missouri: the average home's electricity bill, January to September (USD a month)",MO 2021
+eia_retail_sales_monthly,eia:bill:MO:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,133.69768073612616,"Missouri: the average home's electricity bill, January to September (USD a month)",MO 2022
+eia_retail_sales_monthly,eia:bill:MO:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,133.7878416802564,"Missouri: the average home's electricity bill, January to September (USD a month)",MO 2023
+eia_retail_sales_monthly,eia:bill:MO:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,137.46783232472364,"Missouri: the average home's electricity bill, January to September (USD a month)",MO 2024
+eia_retail_sales_monthly,eia:bill:MO:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,146.25192125729015,"Missouri: the average home's electricity bill, January to September (USD a month)",MO 2025
+eia_retail_sales_monthly,eia:bill:MO:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,161.05777838192728,"Missouri: the average home's electricity bill, January to September (USD a month)",MO 2026
+eia_retail_sales_monthly,eia:bill:MS:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,139.29204502735445,"Mississippi: the average home's electricity bill, January to September (USD a month)",MS 2019
+eia_retail_sales_monthly,eia:bill:MS:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,132.4272759084465,"Mississippi: the average home's electricity bill, January to September (USD a month)",MS 2020
+eia_retail_sales_monthly,eia:bill:MS:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,141.16524834951696,"Mississippi: the average home's electricity bill, January to September (USD a month)",MS 2021
+eia_retail_sales_monthly,eia:bill:MS:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,153.46702732797243,"Mississippi: the average home's electricity bill, January to September (USD a month)",MS 2022
+eia_retail_sales_monthly,eia:bill:MS:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,160.5446122592097,"Mississippi: the average home's electricity bill, January to September (USD a month)",MS 2023
+eia_retail_sales_monthly,eia:bill:MS:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,161.4415602391557,"Mississippi: the average home's electricity bill, January to September (USD a month)",MS 2024
+eia_retail_sales_monthly,eia:bill:MS:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,172.34848567281432,"Mississippi: the average home's electricity bill, January to September (USD a month)",MS 2025
+eia_retail_sales_monthly,eia:bill:MS:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,187.71732242232324,"Mississippi: the average home's electricity bill, January to September (USD a month)",MS 2026
+eia_retail_sales_monthly,eia:bill:MT:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,94.11949620659001,"Montana: the average home's electricity bill, January to September (USD a month)",MT 2019
+eia_retail_sales_monthly,eia:bill:MT:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,96.12772100067318,"Montana: the average home's electricity bill, January to September (USD a month)",MT 2020
+eia_retail_sales_monthly,eia:bill:MT:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,98.8483970486165,"Montana: the average home's electricity bill, January to September (USD a month)",MT 2021
+eia_retail_sales_monthly,eia:bill:MT:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,99.9378023221475,"Montana: the average home's electricity bill, January to September (USD a month)",MT 2022
+eia_retail_sales_monthly,eia:bill:MT:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,110.22525348834759,"Montana: the average home's electricity bill, January to September (USD a month)",MT 2023
+eia_retail_sales_monthly,eia:bill:MT:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,109.68449562363304,"Montana: the average home's electricity bill, January to September (USD a month)",MT 2024
+eia_retail_sales_monthly,eia:bill:MT:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,112.17473983221048,"Montana: the average home's electricity bill, January to September (USD a month)",MT 2025
+eia_retail_sales_monthly,eia:bill:MT:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,118.30690824055293,"Montana: the average home's electricity bill, January to September (USD a month)",MT 2026
+eia_retail_sales_monthly,eia:bill:NC:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,127.17215405097562,"North Carolina: the average home's electricity bill, January to September (USD a month)",NC 2019
+eia_retail_sales_monthly,eia:bill:NC:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,122.0734204293762,"North Carolina: the average home's electricity bill, January to September (USD a month)",NC 2020
+eia_retail_sales_monthly,eia:bill:NC:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,125.0246333282808,"North Carolina: the average home's electricity bill, January to September (USD a month)",NC 2021
+eia_retail_sales_monthly,eia:bill:NC:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,127.55260488522092,"North Carolina: the average home's electricity bill, January to September (USD a month)",NC 2022
+eia_retail_sales_monthly,eia:bill:NC:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,129.18311949350115,"North Carolina: the average home's electricity bill, January to September (USD a month)",NC 2023
+eia_retail_sales_monthly,eia:bill:NC:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,147.71432923078757,"North Carolina: the average home's electricity bill, January to September (USD a month)",NC 2024
+eia_retail_sales_monthly,eia:bill:NC:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,149.94930084130405,"North Carolina: the average home's electricity bill, January to September (USD a month)",NC 2025
+eia_retail_sales_monthly,eia:bill:NC:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,164.94726777732413,"North Carolina: the average home's electricity bill, January to September (USD a month)",NC 2026
+eia_retail_sales_monthly,eia:bill:ND:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,112.75526781999,"North Dakota: the average home's electricity bill, January to September (USD a month)",ND 2019
+eia_retail_sales_monthly,eia:bill:ND:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,113.78856158390025,"North Dakota: the average home's electricity bill, January to September (USD a month)",ND 2020
+eia_retail_sales_monthly,eia:bill:ND:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,113.12835589230613,"North Dakota: the average home's electricity bill, January to September (USD a month)",ND 2021
+eia_retail_sales_monthly,eia:bill:ND:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,121.00220807620457,"North Dakota: the average home's electricity bill, January to September (USD a month)",ND 2022
+eia_retail_sales_monthly,eia:bill:ND:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,117.84969215537197,"North Dakota: the average home's electricity bill, January to September (USD a month)",ND 2023
+eia_retail_sales_monthly,eia:bill:ND:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,117.35584237926092,"North Dakota: the average home's electricity bill, January to September (USD a month)",ND 2024
+eia_retail_sales_monthly,eia:bill:ND:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,124.0712103619593,"North Dakota: the average home's electricity bill, January to September (USD a month)",ND 2025
+eia_retail_sales_monthly,eia:bill:ND:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,133.15886105672334,"North Dakota: the average home's electricity bill, January to September (USD a month)",ND 2026
+eia_retail_sales_monthly,eia:bill:NE:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,111.00431484761329,"Nebraska: the average home's electricity bill, January to September (USD a month)",NE 2019
+eia_retail_sales_monthly,eia:bill:NE:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,113.10998859057968,"Nebraska: the average home's electricity bill, January to September (USD a month)",NE 2020
+eia_retail_sales_monthly,eia:bill:NE:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,112.33836140126577,"Nebraska: the average home's electricity bill, January to September (USD a month)",NE 2021
+eia_retail_sales_monthly,eia:bill:NE:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,116.41338885063139,"Nebraska: the average home's electricity bill, January to September (USD a month)",NE 2022
+eia_retail_sales_monthly,eia:bill:NE:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,116.22615664917546,"Nebraska: the average home's electricity bill, January to September (USD a month)",NE 2023
+eia_retail_sales_monthly,eia:bill:NE:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,113.93419919761267,"Nebraska: the average home's electricity bill, January to September (USD a month)",NE 2024
+eia_retail_sales_monthly,eia:bill:NE:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,121.3872665729661,"Nebraska: the average home's electricity bill, January to September (USD a month)",NE 2025
+eia_retail_sales_monthly,eia:bill:NE:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,129.1326698050102,"Nebraska: the average home's electricity bill, January to September (USD a month)",NE 2026
+eia_retail_sales_monthly,eia:bill:NH:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,121.82998953098894,"New Hampshire: the average home's electricity bill, January to September (USD a month)",NH 2019
+eia_retail_sales_monthly,eia:bill:NH:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,122.68858618082098,"New Hampshire: the average home's electricity bill, January to September (USD a month)",NH 2020
+eia_retail_sales_monthly,eia:bill:NH:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,126.46321288170518,"New Hampshire: the average home's electricity bill, January to September (USD a month)",NH 2021
+eia_retail_sales_monthly,eia:bill:NH:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,155.35648977237966,"New Hampshire: the average home's electricity bill, January to September (USD a month)",NH 2022
+eia_retail_sales_monthly,eia:bill:NH:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,177.06573866913146,"New Hampshire: the average home's electricity bill, January to September (USD a month)",NH 2023
+eia_retail_sales_monthly,eia:bill:NH:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,146.36889731962663,"New Hampshire: the average home's electricity bill, January to September (USD a month)",NH 2024
+eia_retail_sales_monthly,eia:bill:NH:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,153.81496961599112,"New Hampshire: the average home's electricity bill, January to September (USD a month)",NH 2025
+eia_retail_sales_monthly,eia:bill:NH:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,177.98544517120956,"New Hampshire: the average home's electricity bill, January to September (USD a month)",NH 2026
+eia_retail_sales_monthly,eia:bill:NJ:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,111.9809136461651,"New Jersey: the average home's electricity bill, January to September (USD a month)",NJ 2019
+eia_retail_sales_monthly,eia:bill:NJ:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,116.31953926313807,"New Jersey: the average home's electricity bill, January to September (USD a month)",NJ 2020
+eia_retail_sales_monthly,eia:bill:NJ:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,120.54134812704703,"New Jersey: the average home's electricity bill, January to September (USD a month)",NJ 2021
+eia_retail_sales_monthly,eia:bill:NJ:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,122.68694125136659,"New Jersey: the average home's electricity bill, January to September (USD a month)",NJ 2022
+eia_retail_sales_monthly,eia:bill:NJ:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,118.94940429599617,"New Jersey: the average home's electricity bill, January to September (USD a month)",NJ 2023
+eia_retail_sales_monthly,eia:bill:NJ:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,136.03040361419414,"New Jersey: the average home's electricity bill, January to September (USD a month)",NJ 2024
+eia_retail_sales_monthly,eia:bill:NJ:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,158.0295190251117,"New Jersey: the average home's electricity bill, January to September (USD a month)",NJ 2025
+eia_retail_sales_monthly,eia:bill:NJ:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,172.30641924517812,"New Jersey: the average home's electricity bill, January to September (USD a month)",NJ 2026
+eia_retail_sales_monthly,eia:bill:NM:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,82.68993766841042,"New Mexico: the average home's electricity bill, January to September (USD a month)",NM 2019
+eia_retail_sales_monthly,eia:bill:NM:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,89.47821366739065,"New Mexico: the average home's electricity bill, January to September (USD a month)",NM 2020
+eia_retail_sales_monthly,eia:bill:NM:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,91.35480404577278,"New Mexico: the average home's electricity bill, January to September (USD a month)",NM 2021
+eia_retail_sales_monthly,eia:bill:NM:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,93.89198960039462,"New Mexico: the average home's electricity bill, January to September (USD a month)",NM 2022
+eia_retail_sales_monthly,eia:bill:NM:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,94.93225972484944,"New Mexico: the average home's electricity bill, January to September (USD a month)",NM 2023
+eia_retail_sales_monthly,eia:bill:NM:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,96.30488812134287,"New Mexico: the average home's electricity bill, January to September (USD a month)",NM 2024
+eia_retail_sales_monthly,eia:bill:NM:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,98.98090937420478,"New Mexico: the average home's electricity bill, January to September (USD a month)",NM 2025
+eia_retail_sales_monthly,eia:bill:NV:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,114.71892330202968,"Nevada: the average home's electricity bill, January to September (USD a month)",NV 2019
+eia_retail_sales_monthly,eia:bill:NV:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,118.13405996246762,"Nevada: the average home's electricity bill, January to September (USD a month)",NV 2020
+eia_retail_sales_monthly,eia:bill:NV:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,118.65869321063519,"Nevada: the average home's electricity bill, January to September (USD a month)",NV 2021
+eia_retail_sales_monthly,eia:bill:NV:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,135.11098608245598,"Nevada: the average home's electricity bill, January to September (USD a month)",NV 2022
+eia_retail_sales_monthly,eia:bill:NV:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,159.3191225850521,"Nevada: the average home's electricity bill, January to September (USD a month)",NV 2023
+eia_retail_sales_monthly,eia:bill:NV:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,150.76916845283142,"Nevada: the average home's electricity bill, January to September (USD a month)",NV 2024
+eia_retail_sales_monthly,eia:bill:NV:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,123.98814393536028,"Nevada: the average home's electricity bill, January to September (USD a month)",NV 2025
+eia_retail_sales_monthly,eia:bill:NV:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,134.28573722361327,"Nevada: the average home's electricity bill, January to September (USD a month)",NV 2026
+eia_retail_sales_monthly,eia:bill:NY:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,107.14017750512585,"New York: the average home's electricity bill, January to September (USD a month)",NY 2019
+eia_retail_sales_monthly,eia:bill:NY:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,113.05905790224925,"New York: the average home's electricity bill, January to September (USD a month)",NY 2020
+eia_retail_sales_monthly,eia:bill:NY:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,120.38736744423613,"New York: the average home's electricity bill, January to September (USD a month)",NY 2021
+eia_retail_sales_monthly,eia:bill:NY:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,135.2250328194099,"New York: the average home's electricity bill, January to September (USD a month)",NY 2022
+eia_retail_sales_monthly,eia:bill:NY:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,128.8423744025404,"New York: the average home's electricity bill, January to September (USD a month)",NY 2023
+eia_retail_sales_monthly,eia:bill:NY:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,144.4969958772072,"New York: the average home's electricity bill, January to September (USD a month)",NY 2024
+eia_retail_sales_monthly,eia:bill:NY:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,159.19452833065827,"New York: the average home's electricity bill, January to September (USD a month)",NY 2025
+eia_retail_sales_monthly,eia:bill:NY:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,178.78157766503577,"New York: the average home's electricity bill, January to September (USD a month)",NY 2026
+eia_retail_sales_monthly,eia:bill:OH:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,111.88183429963102,"Ohio: the average home's electricity bill, January to September (USD a month)",OH 2019
+eia_retail_sales_monthly,eia:bill:OH:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,109.94998636194781,"Ohio: the average home's electricity bill, January to September (USD a month)",OH 2020
+eia_retail_sales_monthly,eia:bill:OH:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,115.36521876737119,"Ohio: the average home's electricity bill, January to September (USD a month)",OH 2021
+eia_retail_sales_monthly,eia:bill:OH:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,123.42384906102605,"Ohio: the average home's electricity bill, January to September (USD a month)",OH 2022
+eia_retail_sales_monthly,eia:bill:OH:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,126.98498509168358,"Ohio: the average home's electricity bill, January to September (USD a month)",OH 2023
+eia_retail_sales_monthly,eia:bill:OH:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,139.29734089593208,"Ohio: the average home's electricity bill, January to September (USD a month)",OH 2024
+eia_retail_sales_monthly,eia:bill:OH:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,150.24330401571962,"Ohio: the average home's electricity bill, January to September (USD a month)",OH 2025
+eia_retail_sales_monthly,eia:bill:OH:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,169.70121381922755,"Ohio: the average home's electricity bill, January to September (USD a month)",OH 2026
+eia_retail_sales_monthly,eia:bill:OK:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,119.97820295085756,"Oklahoma: the average home's electricity bill, January to September (USD a month)",OK 2019
+eia_retail_sales_monthly,eia:bill:OK:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,114.5586624665498,"Oklahoma: the average home's electricity bill, January to September (USD a month)",OK 2020
+eia_retail_sales_monthly,eia:bill:OK:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,125.93857830776943,"Oklahoma: the average home's electricity bill, January to September (USD a month)",OK 2021
+eia_retail_sales_monthly,eia:bill:OK:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,152.33622987412593,"Oklahoma: the average home's electricity bill, January to September (USD a month)",OK 2022
+eia_retail_sales_monthly,eia:bill:OK:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,137.24539726727488,"Oklahoma: the average home's electricity bill, January to September (USD a month)",OK 2023
+eia_retail_sales_monthly,eia:bill:OK:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,138.86846587566643,"Oklahoma: the average home's electricity bill, January to September (USD a month)",OK 2024
+eia_retail_sales_monthly,eia:bill:OK:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,147.54045798631196,"Oklahoma: the average home's electricity bill, January to September (USD a month)",OK 2025
+eia_retail_sales_monthly,eia:bill:OK:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,165.0029033547317,"Oklahoma: the average home's electricity bill, January to September (USD a month)",OK 2026
+eia_retail_sales_monthly,eia:bill:OR:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,97.42737272348272,"Oregon: the average home's electricity bill, January to September (USD a month)",OR 2019
+eia_retail_sales_monthly,eia:bill:OR:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,99.54502738178893,"Oregon: the average home's electricity bill, January to September (USD a month)",OR 2020
+eia_retail_sales_monthly,eia:bill:OR:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,104.86330277992197,"Oregon: the average home's electricity bill, January to September (USD a month)",OR 2021
+eia_retail_sales_monthly,eia:bill:OR:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,105.20836946832998,"Oregon: the average home's electricity bill, January to September (USD a month)",OR 2022
+eia_retail_sales_monthly,eia:bill:OR:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,117.21466631609653,"Oregon: the average home's electricity bill, January to September (USD a month)",OR 2023
+eia_retail_sales_monthly,eia:bill:OR:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,127.80216128706515,"Oregon: the average home's electricity bill, January to September (USD a month)",OR 2024
+eia_retail_sales_monthly,eia:bill:OR:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,133.76096545523833,"Oregon: the average home's electricity bill, January to September (USD a month)",OR 2025
+eia_retail_sales_monthly,eia:bill:OR:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,128.4692327585749,"Oregon: the average home's electricity bill, January to September (USD a month)",OR 2026
+eia_retail_sales_monthly,eia:bill:PA:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,117.85744923566199,"Pennsylvania: the average home's electricity bill, January to September (USD a month)",PA 2019
+eia_retail_sales_monthly,eia:bill:PA:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,117.6532269963786,"Pennsylvania: the average home's electricity bill, January to September (USD a month)",PA 2020
+eia_retail_sales_monthly,eia:bill:PA:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,118.81138966413755,"Pennsylvania: the average home's electricity bill, January to September (USD a month)",PA 2021
+eia_retail_sales_monthly,eia:bill:PA:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,135.05443381765485,"Pennsylvania: the average home's electricity bill, January to September (USD a month)",PA 2022
+eia_retail_sales_monthly,eia:bill:PA:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,145.59081176396913,"Pennsylvania: the average home's electricity bill, January to September (USD a month)",PA 2023
+eia_retail_sales_monthly,eia:bill:PA:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,148.7374974310753,"Pennsylvania: the average home's electricity bill, January to September (USD a month)",PA 2024
+eia_retail_sales_monthly,eia:bill:PA:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,162.01741124785107,"Pennsylvania: the average home's electricity bill, January to September (USD a month)",PA 2025
+eia_retail_sales_monthly,eia:bill:PA:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,182.3942102630415,"Pennsylvania: the average home's electricity bill, January to September (USD a month)",PA 2026
+eia_retail_sales_monthly,eia:bill:RI:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,125.34983945904901,"Rhode Island: the average home's electricity bill, January to September (USD a month)",RI 2019
+eia_retail_sales_monthly,eia:bill:RI:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,133.94675345761945,"Rhode Island: the average home's electricity bill, January to September (USD a month)",RI 2020
+eia_retail_sales_monthly,eia:bill:RI:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,134.47882984804903,"Rhode Island: the average home's electricity bill, January to September (USD a month)",RI 2021
+eia_retail_sales_monthly,eia:bill:RI:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,136.65967153842132,"Rhode Island: the average home's electricity bill, January to September (USD a month)",RI 2022
+eia_retail_sales_monthly,eia:bill:RI:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,148.71931368277941,"Rhode Island: the average home's electricity bill, January to September (USD a month)",RI 2023
+eia_retail_sales_monthly,eia:bill:RI:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,167.36946444872854,"Rhode Island: the average home's electricity bill, January to September (USD a month)",RI 2024
+eia_retail_sales_monthly,eia:bill:RI:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,169.1776756979683,"Rhode Island: the average home's electricity bill, January to September (USD a month)",RI 2025
+eia_retail_sales_monthly,eia:bill:RI:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,167.26960803089693,"Rhode Island: the average home's electricity bill, January to September (USD a month)",RI 2026
+eia_retail_sales_monthly,eia:bill:SC:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,148.25626852403923,"South Carolina: the average home's electricity bill, January to September (USD a month)",SC 2019
+eia_retail_sales_monthly,eia:bill:SC:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,143.2934578913405,"South Carolina: the average home's electricity bill, January to September (USD a month)",SC 2020
+eia_retail_sales_monthly,eia:bill:SC:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,143.4704574496252,"South Carolina: the average home's electricity bill, January to September (USD a month)",SC 2021
+eia_retail_sales_monthly,eia:bill:SC:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,153.44985369995783,"South Carolina: the average home's electricity bill, January to September (USD a month)",SC 2022
+eia_retail_sales_monthly,eia:bill:SC:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,145.2657553692726,"South Carolina: the average home's electricity bill, January to September (USD a month)",SC 2023
+eia_retail_sales_monthly,eia:bill:SC:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,154.41122482683699,"South Carolina: the average home's electricity bill, January to September (USD a month)",SC 2024
+eia_retail_sales_monthly,eia:bill:SC:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,167.61265729625597,"South Carolina: the average home's electricity bill, January to September (USD a month)",SC 2025
+eia_retail_sales_monthly,eia:bill:SC:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,182.59792491508,"South Carolina: the average home's electricity bill, January to September (USD a month)",SC 2026
+eia_retail_sales_monthly,eia:bill:SD:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,121.42396863054884,"South Dakota: the average home's electricity bill, January to September (USD a month)",SD 2019
+eia_retail_sales_monthly,eia:bill:SD:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,123.51050025572194,"South Dakota: the average home's electricity bill, January to September (USD a month)",SD 2020
+eia_retail_sales_monthly,eia:bill:SD:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,128.04415536221813,"South Dakota: the average home's electricity bill, January to September (USD a month)",SD 2021
+eia_retail_sales_monthly,eia:bill:SD:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,129.74600442734453,"South Dakota: the average home's electricity bill, January to September (USD a month)",SD 2022
+eia_retail_sales_monthly,eia:bill:SD:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,130.01612441800478,"South Dakota: the average home's electricity bill, January to September (USD a month)",SD 2023
+eia_retail_sales_monthly,eia:bill:SD:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,129.12434008291035,"South Dakota: the average home's electricity bill, January to September (USD a month)",SD 2024
+eia_retail_sales_monthly,eia:bill:SD:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,133.39883178884136,"South Dakota: the average home's electricity bill, January to September (USD a month)",SD 2025
+eia_retail_sales_monthly,eia:bill:SD:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,148.17326623780212,"South Dakota: the average home's electricity bill, January to September (USD a month)",SD 2026
+eia_retail_sales_monthly,eia:bill:TN:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,136.1710170790649,"Tennessee: the average home's electricity bill, January to September (USD a month)",TN 2019
+eia_retail_sales_monthly,eia:bill:TN:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,131.2393073229174,"Tennessee: the average home's electricity bill, January to September (USD a month)",TN 2020
+eia_retail_sales_monthly,eia:bill:TN:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,135.82246322563157,"Tennessee: the average home's electricity bill, January to September (USD a month)",TN 2021
+eia_retail_sales_monthly,eia:bill:TN:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,152.21027310544656,"Tennessee: the average home's electricity bill, January to September (USD a month)",TN 2022
+eia_retail_sales_monthly,eia:bill:TN:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,140.35020328243866,"Tennessee: the average home's electricity bill, January to September (USD a month)",TN 2023
+eia_retail_sales_monthly,eia:bill:TN:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,148.97841468188392,"Tennessee: the average home's electricity bill, January to September (USD a month)",TN 2024
+eia_retail_sales_monthly,eia:bill:TN:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,163.46702701510733,"Tennessee: the average home's electricity bill, January to September (USD a month)",TN 2025
+eia_retail_sales_monthly,eia:bill:TN:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,175.98405432405553,"Tennessee: the average home's electricity bill, January to September (USD a month)",TN 2026
+eia_retail_sales_monthly,eia:bill:TX:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,138.9147543083253,"Texas: the average home's electricity bill, January to September (USD a month)",TX 2019
+eia_retail_sales_monthly,eia:bill:TX:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,139.28871962346966,"Texas: the average home's electricity bill, January to September (USD a month)",TX 2020
+eia_retail_sales_monthly,eia:bill:TX:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,138.23632571257215,"Texas: the average home's electricity bill, January to September (USD a month)",TX 2021
+eia_retail_sales_monthly,eia:bill:TX:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,168.90254561300796,"Texas: the average home's electricity bill, January to September (USD a month)",TX 2022
+eia_retail_sales_monthly,eia:bill:TX:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,175.24885862975208,"Texas: the average home's electricity bill, January to September (USD a month)",TX 2023
+eia_retail_sales_monthly,eia:bill:TX:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,170.34470625689664,"Texas: the average home's electricity bill, January to September (USD a month)",TX 2024
+eia_retail_sales_monthly,eia:bill:TX:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,177.9677680724557,"Texas: the average home's electricity bill, January to September (USD a month)",TX 2025
+eia_retail_sales_monthly,eia:bill:TX:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,191.8009423160307,"Texas: the average home's electricity bill, January to September (USD a month)",TX 2026
+eia_retail_sales_monthly,eia:bill:US:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,119.25127348088452,"the US: the average home's electricity bill, January to September (USD a month)",US 2019
+eia_retail_sales_monthly,eia:bill:US:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,120.84881748068015,"the US: the average home's electricity bill, January to September (USD a month)",US 2020
+eia_retail_sales_monthly,eia:bill:US:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,125.40762387684448,"the US: the average home's electricity bill, January to September (USD a month)",US 2021
+eia_retail_sales_monthly,eia:bill:US:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,139.49968621681649,"the US: the average home's electricity bill, January to September (USD a month)",US 2022
+eia_retail_sales_monthly,eia:bill:US:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,141.58305774998087,"the US: the average home's electricity bill, January to September (USD a month)",US 2023
+eia_retail_sales_monthly,eia:bill:US:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,147.0797088827084,"the US: the average home's electricity bill, January to September (USD a month)",US 2024
+eia_retail_sales_monthly,eia:bill:US:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,155.4721861668703,"the US: the average home's electricity bill, January to September (USD a month)",US 2025
+eia_retail_sales_monthly,eia:bill:US:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,167.6111850188133,"the US: the average home's electricity bill, January to September (USD a month)",US 2026
+eia_retail_sales_monthly,eia:bill:UT:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,78.12894634764135,"Utah: the average home's electricity bill, January to September (USD a month)",UT 2019
+eia_retail_sales_monthly,eia:bill:UT:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,83.36923713166271,"Utah: the average home's electricity bill, January to September (USD a month)",UT 2020
+eia_retail_sales_monthly,eia:bill:UT:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,84.92848158493689,"Utah: the average home's electricity bill, January to September (USD a month)",UT 2021
+eia_retail_sales_monthly,eia:bill:UT:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,88.36422126461544,"Utah: the average home's electricity bill, January to September (USD a month)",UT 2022
+eia_retail_sales_monthly,eia:bill:UT:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,88.7130600276936,"Utah: the average home's electricity bill, January to September (USD a month)",UT 2023
+eia_retail_sales_monthly,eia:bill:UT:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,97.99886138447458,"Utah: the average home's electricity bill, January to September (USD a month)",UT 2024
+eia_retail_sales_monthly,eia:bill:UT:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,103.7768339878753,"Utah: the average home's electricity bill, January to September (USD a month)",UT 2025
+eia_retail_sales_monthly,eia:bill:UT:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,111.37691412879047,"Utah: the average home's electricity bill, January to September (USD a month)",UT 2026
+eia_retail_sales_monthly,eia:bill:VA:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,138.69683945341797,"Virginia: the average home's electricity bill, January to September (USD a month)",VA 2019
+eia_retail_sales_monthly,eia:bill:VA:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,136.36644278951314,"Virginia: the average home's electricity bill, January to September (USD a month)",VA 2020
+eia_retail_sales_monthly,eia:bill:VA:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,135.59912502676332,"Virginia: the average home's electricity bill, January to September (USD a month)",VA 2021
+eia_retail_sales_monthly,eia:bill:VA:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,145.71901752170322,"Virginia: the average home's electricity bill, January to September (USD a month)",VA 2022
+eia_retail_sales_monthly,eia:bill:VA:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,145.01038266647603,"Virginia: the average home's electricity bill, January to September (USD a month)",VA 2023
+eia_retail_sales_monthly,eia:bill:VA:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,152.10192849336852,"Virginia: the average home's electricity bill, January to September (USD a month)",VA 2024
+eia_retail_sales_monthly,eia:bill:VA:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,164.88127195266952,"Virginia: the average home's electricity bill, January to September (USD a month)",VA 2025
+eia_retail_sales_monthly,eia:bill:VA:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,188.17193008002081,"Virginia: the average home's electricity bill, January to September (USD a month)",VA 2026
+eia_retail_sales_monthly,eia:bill:VT:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,93.55566516092425,"Vermont: the average home's electricity bill, January to September (USD a month)",VT 2019
+eia_retail_sales_monthly,eia:bill:VT:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,110.86015346796106,"Vermont: the average home's electricity bill, January to September (USD a month)",VT 2020
+eia_retail_sales_monthly,eia:bill:VT:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,108.7379693851722,"Vermont: the average home's electricity bill, January to September (USD a month)",VT 2021
+eia_retail_sales_monthly,eia:bill:VT:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,113.32926938330799,"Vermont: the average home's electricity bill, January to September (USD a month)",VT 2022
+eia_retail_sales_monthly,eia:bill:VT:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,115.19648932423362,"Vermont: the average home's electricity bill, January to September (USD a month)",VT 2023
+eia_retail_sales_monthly,eia:bill:VT:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,124.34877904868773,"Vermont: the average home's electricity bill, January to September (USD a month)",VT 2024
+eia_retail_sales_monthly,eia:bill:VT:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,131.8579972778341,"Vermont: the average home's electricity bill, January to September (USD a month)",VT 2025
+eia_retail_sales_monthly,eia:bill:VT:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,141.37338046446465,"Vermont: the average home's electricity bill, January to September (USD a month)",VT 2026
+eia_retail_sales_monthly,eia:bill:WA:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,92.46300639544884,"Washington: the average home's electricity bill, January to September (USD a month)",WA 2019
+eia_retail_sales_monthly,eia:bill:WA:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,93.27619353691337,"Washington: the average home's electricity bill, January to September (USD a month)",WA 2020
+eia_retail_sales_monthly,eia:bill:WA:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,97.60762877616459,"Washington: the average home's electricity bill, January to September (USD a month)",WA 2021
+eia_retail_sales_monthly,eia:bill:WA:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,101.99393402028964,"Washington: the average home's electricity bill, January to September (USD a month)",WA 2022
+eia_retail_sales_monthly,eia:bill:WA:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,106.2571989932597,"Washington: the average home's electricity bill, January to September (USD a month)",WA 2023
+eia_retail_sales_monthly,eia:bill:WA:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,111.713450116665,"Washington: the average home's electricity bill, January to September (USD a month)",WA 2024
+eia_retail_sales_monthly,eia:bill:WA:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,122.62962863141827,"Washington: the average home's electricity bill, January to September (USD a month)",WA 2025
+eia_retail_sales_monthly,eia:bill:WA:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,132.83269313355174,"Washington: the average home's electricity bill, January to September (USD a month)",WA 2026
+eia_retail_sales_monthly,eia:bill:WI:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,96.367671309125,"Wisconsin: the average home's electricity bill, January to September (USD a month)",WI 2019
+eia_retail_sales_monthly,eia:bill:WI:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,100.8434349762551,"Wisconsin: the average home's electricity bill, January to September (USD a month)",WI 2020
+eia_retail_sales_monthly,eia:bill:WI:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,102.44992295223983,"Wisconsin: the average home's electricity bill, January to September (USD a month)",WI 2021
+eia_retail_sales_monthly,eia:bill:WI:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,109.07253917438783,"Wisconsin: the average home's electricity bill, January to September (USD a month)",WI 2022
+eia_retail_sales_monthly,eia:bill:WI:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,113.47021442983139,"Wisconsin: the average home's electricity bill, January to September (USD a month)",WI 2023
+eia_retail_sales_monthly,eia:bill:WI:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,113.70567414639966,"Wisconsin: the average home's electricity bill, January to September (USD a month)",WI 2024
+eia_retail_sales_monthly,eia:bill:WI:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,122.54028885724013,"Wisconsin: the average home's electricity bill, January to September (USD a month)",WI 2025
+eia_retail_sales_monthly,eia:bill:WI:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,129.41174357957212,"Wisconsin: the average home's electricity bill, January to September (USD a month)",WI 2026
+eia_retail_sales_monthly,eia:bill:WV:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,121.39126539451519,"West Virginia: the average home's electricity bill, January to September (USD a month)",WV 2019
+eia_retail_sales_monthly,eia:bill:WV:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,124.08941527653029,"West Virginia: the average home's electricity bill, January to September (USD a month)",WV 2020
+eia_retail_sales_monthly,eia:bill:WV:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,129.9649711103624,"West Virginia: the average home's electricity bill, January to September (USD a month)",WV 2021
+eia_retail_sales_monthly,eia:bill:WV:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,140.53608740458316,"West Virginia: the average home's electricity bill, January to September (USD a month)",WV 2022
+eia_retail_sales_monthly,eia:bill:WV:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,137.1780182264736,"West Virginia: the average home's electricity bill, January to September (USD a month)",WV 2023
+eia_retail_sales_monthly,eia:bill:WV:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,154.89819760741554,"West Virginia: the average home's electricity bill, January to September (USD a month)",WV 2024
+eia_retail_sales_monthly,eia:bill:WV:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,165.50409392958088,"West Virginia: the average home's electricity bill, January to September (USD a month)",WV 2025
+eia_retail_sales_monthly,eia:bill:WV:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,167.18617588668363,"West Virginia: the average home's electricity bill, January to September (USD a month)",WV 2026
+eia_retail_sales_monthly,eia:bill:WY:RES,bill_usd_month_jan_sep,2019-01-01T00:00:00Z,94.71303778192545,"Wyoming: the average home's electricity bill, January to September (USD a month)",WY 2019
+eia_retail_sales_monthly,eia:bill:WY:RES,bill_usd_month_jan_sep,2020-01-01T00:00:00Z,95.67058663179117,"Wyoming: the average home's electricity bill, January to September (USD a month)",WY 2020
+eia_retail_sales_monthly,eia:bill:WY:RES,bill_usd_month_jan_sep,2021-01-01T00:00:00Z,97.42991632215853,"Wyoming: the average home's electricity bill, January to September (USD a month)",WY 2021
+eia_retail_sales_monthly,eia:bill:WY:RES,bill_usd_month_jan_sep,2022-01-01T00:00:00Z,97.53474178584806,"Wyoming: the average home's electricity bill, January to September (USD a month)",WY 2022
+eia_retail_sales_monthly,eia:bill:WY:RES,bill_usd_month_jan_sep,2023-01-01T00:00:00Z,99.03934827935063,"Wyoming: the average home's electricity bill, January to September (USD a month)",WY 2023
+eia_retail_sales_monthly,eia:bill:WY:RES,bill_usd_month_jan_sep,2024-01-01T00:00:00Z,107.75765086479765,"Wyoming: the average home's electricity bill, January to September (USD a month)",WY 2024
+eia_retail_sales_monthly,eia:bill:WY:RES,bill_usd_month_jan_sep,2025-01-01T00:00:00Z,112.05372060983768,"Wyoming: the average home's electricity bill, January to September (USD a month)",WY 2025
+eia_retail_sales_monthly,eia:bill:WY:RES,bill_usd_month_jan_sep,2026-01-01T00:00:00Z,116.96734634302328,"Wyoming: the average home's electricity bill, January to September (USD a month)",WY 2026

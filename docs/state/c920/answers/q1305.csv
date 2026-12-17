@@ -1,0 +1,153 @@
+# Chain 920, q1305: In how many states did homes burn more natural gas from January to July 2026 than in the same months of 2019?
+# Built by docs/state/c920/answers/build_bp.py, 2026-12-17T04:18:40Z
+# Careful: EIA's natural gas delivered to residential consumers by state, million cubic feet, January to July; the states (DC counted) with all fourteen months. Winter weather moves it more than anything else; 2026's months are preliminary.
+# eia_gas_consumption_state_monthly: Retrieved: 20261021T202219Z (UTC) by warehouse/connectors/eia_gas_consumption_state.py; 0 requests of 30
+# eia_gas_consumption_state_monthly: Source: eia:natural-gas/cons/sum U.S. Energy Information Administration, Natural Gas Monthly, consumption by state (API v2, route natural-gas/cons/sum), https://www.eia.gov/naturalgas/monthly/
+# eia_gas_consumption_state_monthly: File holds 63420 rows, one snapshot; the previous file held 0 rows. Per row, source, source_url and retrieved_at say where it came from.
+table,entity,variable,ts_utc,value,role,label
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SAK,consumption_residential_jan_jul,2019-01-01T00:00:00Z,10561.0,"Alaska: homes' natural gas, January to July (MMcf)",AK 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SAK,consumption_residential_jan_jul,2025-01-01T00:00:00Z,11009.0,"Alaska: homes' natural gas, January to July (MMcf)",AK 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SAK,consumption_residential_jan_jul,2026-01-01T00:00:00Z,13841.0,"Alaska: homes' natural gas, January to July (MMcf)",AK 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SAL,consumption_residential_jan_jul,2019-01-01T00:00:00Z,20405.0,"Alabama: homes' natural gas, January to July (MMcf)",AL 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SAL,consumption_residential_jan_jul,2025-01-01T00:00:00Z,20467.0,"Alabama: homes' natural gas, January to July (MMcf)",AL 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SAL,consumption_residential_jan_jul,2026-01-01T00:00:00Z,18871.0,"Alabama: homes' natural gas, January to July (MMcf)",AL 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SAR,consumption_residential_jan_jul,2019-01-01T00:00:00Z,21996.0,"Arkansas: homes' natural gas, January to July (MMcf)",AR 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SAR,consumption_residential_jan_jul,2025-01-01T00:00:00Z,20831.0,"Arkansas: homes' natural gas, January to July (MMcf)",AR 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SAR,consumption_residential_jan_jul,2026-01-01T00:00:00Z,16784.0,"Arkansas: homes' natural gas, January to July (MMcf)",AR 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SAZ,consumption_residential_jan_jul,2019-01-01T00:00:00Z,29085.0,"Arizona: homes' natural gas, January to July (MMcf)",AZ 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SAZ,consumption_residential_jan_jul,2025-01-01T00:00:00Z,26874.0,"Arizona: homes' natural gas, January to July (MMcf)",AZ 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SAZ,consumption_residential_jan_jul,2026-01-01T00:00:00Z,20791.0,"Arizona: homes' natural gas, January to July (MMcf)",AZ 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SCA,consumption_residential_jan_jul,2019-01-01T00:00:00Z,297161.0,"California: homes' natural gas, January to July (MMcf)",CA 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SCA,consumption_residential_jan_jul,2025-01-01T00:00:00Z,261100.0,"California: homes' natural gas, January to July (MMcf)",CA 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SCO,consumption_residential_jan_jul,2019-01-01T00:00:00Z,86456.0,"Colorado: homes' natural gas, January to July (MMcf)",CO 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SCO,consumption_residential_jan_jul,2025-01-01T00:00:00Z,81481.0,"Colorado: homes' natural gas, January to July (MMcf)",CO 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SCO,consumption_residential_jan_jul,2026-01-01T00:00:00Z,63105.0,"Colorado: homes' natural gas, January to July (MMcf)",CO 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SCT,consumption_residential_jan_jul,2019-01-01T00:00:00Z,33623.0,"Connecticut: homes' natural gas, January to July (MMcf)",CT 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SCT,consumption_residential_jan_jul,2025-01-01T00:00:00Z,33801.0,"Connecticut: homes' natural gas, January to July (MMcf)",CT 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SCT,consumption_residential_jan_jul,2026-01-01T00:00:00Z,34912.0,"Connecticut: homes' natural gas, January to July (MMcf)",CT 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SDC,consumption_residential_jan_jul,2019-01-01T00:00:00Z,7562.0,"the District of Columbia: homes' natural gas, January to July (MMcf)",DC 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SDC,consumption_residential_jan_jul,2025-01-01T00:00:00Z,7436.0,"the District of Columbia: homes' natural gas, January to July (MMcf)",DC 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SDC,consumption_residential_jan_jul,2026-01-01T00:00:00Z,7245.0,"the District of Columbia: homes' natural gas, January to July (MMcf)",DC 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SDE,consumption_residential_jan_jul,2019-01-01T00:00:00Z,7757.0,"Delaware: homes' natural gas, January to July (MMcf)",DE 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SDE,consumption_residential_jan_jul,2025-01-01T00:00:00Z,8738.0,"Delaware: homes' natural gas, January to July (MMcf)",DE 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SDE,consumption_residential_jan_jul,2026-01-01T00:00:00Z,9115.0,"Delaware: homes' natural gas, January to July (MMcf)",DE 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SFL,consumption_residential_jan_jul,2019-01-01T00:00:00Z,10822.0,"Florida: homes' natural gas, January to July (MMcf)",FL 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SFL,consumption_residential_jan_jul,2025-01-01T00:00:00Z,13679.0,"Florida: homes' natural gas, January to July (MMcf)",FL 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SGA,consumption_residential_jan_jul,2019-01-01T00:00:00Z,76602.0,"Georgia: homes' natural gas, January to July (MMcf)",GA 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SGA,consumption_residential_jan_jul,2025-01-01T00:00:00Z,86396.0,"Georgia: homes' natural gas, January to July (MMcf)",GA 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SGA,consumption_residential_jan_jul,2026-01-01T00:00:00Z,77641.0,"Georgia: homes' natural gas, January to July (MMcf)",GA 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SHI,consumption_residential_jan_jul,2019-01-01T00:00:00Z,357.0,"Hawaii: homes' natural gas, January to July (MMcf)",HI 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SHI,consumption_residential_jan_jul,2025-01-01T00:00:00Z,355.0,"Hawaii: homes' natural gas, January to July (MMcf)",HI 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SHI,consumption_residential_jan_jul,2026-01-01T00:00:00Z,360.0,"Hawaii: homes' natural gas, January to July (MMcf)",HI 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SIA,consumption_residential_jan_jul,2019-01-01T00:00:00Z,46773.0,"Iowa: homes' natural gas, January to July (MMcf)",IA 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SIA,consumption_residential_jan_jul,2025-01-01T00:00:00Z,40031.0,"Iowa: homes' natural gas, January to July (MMcf)",IA 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SIA,consumption_residential_jan_jul,2026-01-01T00:00:00Z,37743.0,"Iowa: homes' natural gas, January to July (MMcf)",IA 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SID,consumption_residential_jan_jul,2019-01-01T00:00:00Z,17539.0,"Idaho: homes' natural gas, January to July (MMcf)",ID 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SID,consumption_residential_jan_jul,2025-01-01T00:00:00Z,19918.0,"Idaho: homes' natural gas, January to July (MMcf)",ID 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SID,consumption_residential_jan_jul,2026-01-01T00:00:00Z,17076.0,"Idaho: homes' natural gas, January to July (MMcf)",ID 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SIL,consumption_residential_jan_jul,2019-01-01T00:00:00Z,285292.0,"Illinois: homes' natural gas, January to July (MMcf)",IL 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SIL,consumption_residential_jan_jul,2025-01-01T00:00:00Z,254477.0,"Illinois: homes' natural gas, January to July (MMcf)",IL 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SIL,consumption_residential_jan_jul,2026-01-01T00:00:00Z,234503.0,"Illinois: homes' natural gas, January to July (MMcf)",IL 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SIN,consumption_residential_jan_jul,2019-01-01T00:00:00Z,92486.0,"Indiana: homes' natural gas, January to July (MMcf)",IN 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SIN,consumption_residential_jan_jul,2025-01-01T00:00:00Z,88385.0,"Indiana: homes' natural gas, January to July (MMcf)",IN 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SIN,consumption_residential_jan_jul,2026-01-01T00:00:00Z,82336.0,"Indiana: homes' natural gas, January to July (MMcf)",IN 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SKS,consumption_residential_jan_jul,2019-01-01T00:00:00Z,43816.0,"Kansas: homes' natural gas, January to July (MMcf)",KS 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SKS,consumption_residential_jan_jul,2025-01-01T00:00:00Z,39969.0,"Kansas: homes' natural gas, January to July (MMcf)",KS 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SKY,consumption_residential_jan_jul,2019-01-01T00:00:00Z,30575.0,"Kentucky: homes' natural gas, January to July (MMcf)",KY 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SKY,consumption_residential_jan_jul,2025-01-01T00:00:00Z,31094.0,"Kentucky: homes' natural gas, January to July (MMcf)",KY 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SKY,consumption_residential_jan_jul,2026-01-01T00:00:00Z,28013.0,"Kentucky: homes' natural gas, January to July (MMcf)",KY 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SLA,consumption_residential_jan_jul,2019-01-01T00:00:00Z,22641.0,"Louisiana: homes' natural gas, January to July (MMcf)",LA 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SLA,consumption_residential_jan_jul,2025-01-01T00:00:00Z,22373.0,"Louisiana: homes' natural gas, January to July (MMcf)",LA 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMA,consumption_residential_jan_jul,2019-01-01T00:00:00Z,87539.0,"Massachusetts: homes' natural gas, January to July (MMcf)",MA 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMA,consumption_residential_jan_jul,2025-01-01T00:00:00Z,78591.0,"Massachusetts: homes' natural gas, January to July (MMcf)",MA 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMA,consumption_residential_jan_jul,2026-01-01T00:00:00Z,80444.0,"Massachusetts: homes' natural gas, January to July (MMcf)",MA 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMD,consumption_residential_jan_jul,2019-01-01T00:00:00Z,53299.0,"Maryland: homes' natural gas, January to July (MMcf)",MD 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMD,consumption_residential_jan_jul,2025-01-01T00:00:00Z,53163.0,"Maryland: homes' natural gas, January to July (MMcf)",MD 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMD,consumption_residential_jan_jul,2026-01-01T00:00:00Z,54101.0,"Maryland: homes' natural gas, January to July (MMcf)",MD 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SME,consumption_residential_jan_jul,2019-01-01T00:00:00Z,2059.0,"Maine: homes' natural gas, January to July (MMcf)",ME 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SME,consumption_residential_jan_jul,2025-01-01T00:00:00Z,2199.0,"Maine: homes' natural gas, January to July (MMcf)",ME 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMI,consumption_residential_jan_jul,2019-01-01T00:00:00Z,213338.0,"Michigan: homes' natural gas, January to July (MMcf)",MI 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMI,consumption_residential_jan_jul,2025-01-01T00:00:00Z,207023.0,"Michigan: homes' natural gas, January to July (MMcf)",MI 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMI,consumption_residential_jan_jul,2026-01-01T00:00:00Z,203289.0,"Michigan: homes' natural gas, January to July (MMcf)",MI 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMN,consumption_residential_jan_jul,2019-01-01T00:00:00Z,91736.0,"Minnesota: homes' natural gas, January to July (MMcf)",MN 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMN,consumption_residential_jan_jul,2025-01-01T00:00:00Z,89873.0,"Minnesota: homes' natural gas, January to July (MMcf)",MN 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMN,consumption_residential_jan_jul,2026-01-01T00:00:00Z,88769.0,"Minnesota: homes' natural gas, January to July (MMcf)",MN 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMO,consumption_residential_jan_jul,2019-01-01T00:00:00Z,70592.0,"Missouri: homes' natural gas, January to July (MMcf)",MO 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMO,consumption_residential_jan_jul,2025-01-01T00:00:00Z,69457.0,"Missouri: homes' natural gas, January to July (MMcf)",MO 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMO,consumption_residential_jan_jul,2026-01-01T00:00:00Z,54586.0,"Missouri: homes' natural gas, January to July (MMcf)",MO 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMS,consumption_residential_jan_jul,2019-01-01T00:00:00Z,14056.0,"Mississippi: homes' natural gas, January to July (MMcf)",MS 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMS,consumption_residential_jan_jul,2025-01-01T00:00:00Z,14215.0,"Mississippi: homes' natural gas, January to July (MMcf)",MS 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMS,consumption_residential_jan_jul,2026-01-01T00:00:00Z,12604.0,"Mississippi: homes' natural gas, January to July (MMcf)",MS 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMT,consumption_residential_jan_jul,2019-01-01T00:00:00Z,15659.0,"Montana: homes' natural gas, January to July (MMcf)",MT 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMT,consumption_residential_jan_jul,2025-01-01T00:00:00Z,14338.0,"Montana: homes' natural gas, January to July (MMcf)",MT 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SMT,consumption_residential_jan_jul,2026-01-01T00:00:00Z,11504.0,"Montana: homes' natural gas, January to July (MMcf)",MT 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNC,consumption_residential_jan_jul,2019-01-01T00:00:00Z,41514.0,"North Carolina: homes' natural gas, January to July (MMcf)",NC 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNC,consumption_residential_jan_jul,2025-01-01T00:00:00Z,45182.0,"North Carolina: homes' natural gas, January to July (MMcf)",NC 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNC,consumption_residential_jan_jul,2026-01-01T00:00:00Z,39118.0,"North Carolina: homes' natural gas, January to July (MMcf)",NC 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SND,consumption_residential_jan_jul,2019-01-01T00:00:00Z,8595.0,"North Dakota: homes' natural gas, January to July (MMcf)",ND 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SND,consumption_residential_jan_jul,2025-01-01T00:00:00Z,9131.0,"North Dakota: homes' natural gas, January to July (MMcf)",ND 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SND,consumption_residential_jan_jul,2026-01-01T00:00:00Z,8798.0,"North Dakota: homes' natural gas, January to July (MMcf)",ND 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNE,consumption_residential_jan_jul,2019-01-01T00:00:00Z,27494.0,"Nebraska: homes' natural gas, January to July (MMcf)",NE 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNE,consumption_residential_jan_jul,2025-01-01T00:00:00Z,24208.0,"Nebraska: homes' natural gas, January to July (MMcf)",NE 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNE,consumption_residential_jan_jul,2026-01-01T00:00:00Z,22537.0,"Nebraska: homes' natural gas, January to July (MMcf)",NE 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNH,consumption_residential_jan_jul,2019-01-01T00:00:00Z,5424.0,"New Hampshire: homes' natural gas, January to July (MMcf)",NH 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNH,consumption_residential_jan_jul,2025-01-01T00:00:00Z,5446.0,"New Hampshire: homes' natural gas, January to July (MMcf)",NH 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNJ,consumption_residential_jan_jul,2019-01-01T00:00:00Z,153776.0,"New Jersey: homes' natural gas, January to July (MMcf)",NJ 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNJ,consumption_residential_jan_jul,2025-01-01T00:00:00Z,164322.0,"New Jersey: homes' natural gas, January to July (MMcf)",NJ 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNJ,consumption_residential_jan_jul,2026-01-01T00:00:00Z,167812.0,"New Jersey: homes' natural gas, January to July (MMcf)",NJ 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNM,consumption_residential_jan_jul,2019-01-01T00:00:00Z,25984.0,"New Mexico: homes' natural gas, January to July (MMcf)",NM 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNM,consumption_residential_jan_jul,2025-01-01T00:00:00Z,24145.0,"New Mexico: homes' natural gas, January to July (MMcf)",NM 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNV,consumption_residential_jan_jul,2019-01-01T00:00:00Z,31455.0,"Nevada: homes' natural gas, January to July (MMcf)",NV 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNV,consumption_residential_jan_jul,2025-01-01T00:00:00Z,26458.0,"Nevada: homes' natural gas, January to July (MMcf)",NV 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNV,consumption_residential_jan_jul,2026-01-01T00:00:00Z,24134.0,"Nevada: homes' natural gas, January to July (MMcf)",NV 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNY,consumption_residential_jan_jul,2019-01-01T00:00:00Z,312001.0,"New York: homes' natural gas, January to July (MMcf)",NY 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNY,consumption_residential_jan_jul,2025-01-01T00:00:00Z,286885.0,"New York: homes' natural gas, January to July (MMcf)",NY 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SNY,consumption_residential_jan_jul,2026-01-01T00:00:00Z,298009.0,"New York: homes' natural gas, January to July (MMcf)",NY 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SOH,consumption_residential_jan_jul,2019-01-01T00:00:00Z,187916.0,"Ohio: homes' natural gas, January to July (MMcf)",OH 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SOH,consumption_residential_jan_jul,2025-01-01T00:00:00Z,188537.0,"Ohio: homes' natural gas, January to July (MMcf)",OH 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SOK,consumption_residential_jan_jul,2019-01-01T00:00:00Z,44766.0,"Oklahoma: homes' natural gas, January to July (MMcf)",OK 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SOK,consumption_residential_jan_jul,2025-01-01T00:00:00Z,41725.0,"Oklahoma: homes' natural gas, January to July (MMcf)",OK 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SOR,consumption_residential_jan_jul,2019-01-01T00:00:00Z,28505.0,"Oregon: homes' natural gas, January to July (MMcf)",OR 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SOR,consumption_residential_jan_jul,2025-01-01T00:00:00Z,26854.0,"Oregon: homes' natural gas, January to July (MMcf)",OR 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SOR,consumption_residential_jan_jul,2026-01-01T00:00:00Z,23906.0,"Oregon: homes' natural gas, January to July (MMcf)",OR 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SPA,consumption_residential_jan_jul,2019-01-01T00:00:00Z,157703.0,"Pennsylvania: homes' natural gas, January to July (MMcf)",PA 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SPA,consumption_residential_jan_jul,2025-01-01T00:00:00Z,155202.0,"Pennsylvania: homes' natural gas, January to July (MMcf)",PA 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SPA,consumption_residential_jan_jul,2026-01-01T00:00:00Z,153637.0,"Pennsylvania: homes' natural gas, January to July (MMcf)",PA 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SRI,consumption_residential_jan_jul,2019-01-01T00:00:00Z,12645.0,"Rhode Island: homes' natural gas, January to July (MMcf)",RI 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SRI,consumption_residential_jan_jul,2025-01-01T00:00:00Z,12549.0,"Rhode Island: homes' natural gas, January to July (MMcf)",RI 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SRI,consumption_residential_jan_jul,2026-01-01T00:00:00Z,13000.0,"Rhode Island: homes' natural gas, January to July (MMcf)",RI 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SSC,consumption_residential_jan_jul,2019-01-01T00:00:00Z,18644.0,"South Carolina: homes' natural gas, January to July (MMcf)",SC 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SSC,consumption_residential_jan_jul,2025-01-01T00:00:00Z,23160.0,"South Carolina: homes' natural gas, January to July (MMcf)",SC 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SSC,consumption_residential_jan_jul,2026-01-01T00:00:00Z,22786.0,"South Carolina: homes' natural gas, January to July (MMcf)",SC 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SSD,consumption_residential_jan_jul,2019-01-01T00:00:00Z,9930.0,"South Dakota: homes' natural gas, January to July (MMcf)",SD 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SSD,consumption_residential_jan_jul,2025-01-01T00:00:00Z,9222.0,"South Dakota: homes' natural gas, January to July (MMcf)",SD 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SSD,consumption_residential_jan_jul,2026-01-01T00:00:00Z,8498.0,"South Dakota: homes' natural gas, January to July (MMcf)",SD 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:STN,consumption_residential_jan_jul,2019-01-01T00:00:00Z,43218.0,"Tennessee: homes' natural gas, January to July (MMcf)",TN 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:STN,consumption_residential_jan_jul,2025-01-01T00:00:00Z,47640.0,"Tennessee: homes' natural gas, January to July (MMcf)",TN 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:STN,consumption_residential_jan_jul,2026-01-01T00:00:00Z,42821.0,"Tennessee: homes' natural gas, January to July (MMcf)",TN 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:STX,consumption_residential_jan_jul,2019-01-01T00:00:00Z,154431.0,"Texas: homes' natural gas, January to July (MMcf)",TX 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:STX,consumption_residential_jan_jul,2025-01-01T00:00:00Z,157912.0,"Texas: homes' natural gas, January to July (MMcf)",TX 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:STX,consumption_residential_jan_jul,2026-01-01T00:00:00Z,122678.0,"Texas: homes' natural gas, January to July (MMcf)",TX 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential_jan_jul,2019-01-01T00:00:00Z,3233400.0,"the US: homes' natural gas, January to July (MMcf)",US 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential_jan_jul,2025-01-01T00:00:00Z,3115009.0,"the US: homes' natural gas, January to July (MMcf)",US 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:NUS,consumption_residential_jan_jul,2026-01-01T00:00:00Z,2886921.0,"the US: homes' natural gas, January to July (MMcf)",US 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SUT,consumption_residential_jan_jul,2019-01-01T00:00:00Z,47482.0,"Utah: homes' natural gas, January to July (MMcf)",UT 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SUT,consumption_residential_jan_jul,2025-01-01T00:00:00Z,43990.0,"Utah: homes' natural gas, January to July (MMcf)",UT 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SUT,consumption_residential_jan_jul,2026-01-01T00:00:00Z,38054.0,"Utah: homes' natural gas, January to July (MMcf)",UT 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SVA,consumption_residential_jan_jul,2019-01-01T00:00:00Z,54268.0,"Virginia: homes' natural gas, January to July (MMcf)",VA 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SVA,consumption_residential_jan_jul,2025-01-01T00:00:00Z,54353.0,"Virginia: homes' natural gas, January to July (MMcf)",VA 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SVA,consumption_residential_jan_jul,2026-01-01T00:00:00Z,53563.0,"Virginia: homes' natural gas, January to July (MMcf)",VA 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SVT,consumption_residential_jan_jul,2019-01-01T00:00:00Z,2828.0,"Vermont: homes' natural gas, January to July (MMcf)",VT 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SVT,consumption_residential_jan_jul,2025-01-01T00:00:00Z,2617.0,"Vermont: homes' natural gas, January to July (MMcf)",VT 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SVT,consumption_residential_jan_jul,2026-01-01T00:00:00Z,2730.0,"Vermont: homes' natural gas, January to July (MMcf)",VT 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SWA,consumption_residential_jan_jul,2019-01-01T00:00:00Z,53336.0,"Washington: homes' natural gas, January to July (MMcf)",WA 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SWA,consumption_residential_jan_jul,2025-01-01T00:00:00Z,50888.0,"Washington: homes' natural gas, January to July (MMcf)",WA 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SWA,consumption_residential_jan_jul,2026-01-01T00:00:00Z,46202.0,"Washington: homes' natural gas, January to July (MMcf)",WA 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SWI,consumption_residential_jan_jul,2019-01-01T00:00:00Z,97355.0,"Wisconsin: homes' natural gas, January to July (MMcf)",WI 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SWI,consumption_residential_jan_jul,2025-01-01T00:00:00Z,91160.0,"Wisconsin: homes' natural gas, January to July (MMcf)",WI 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SWV,consumption_residential_jan_jul,2019-01-01T00:00:00Z,15189.0,"West Virginia: homes' natural gas, January to July (MMcf)",WV 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SWV,consumption_residential_jan_jul,2025-01-01T00:00:00Z,16566.0,"West Virginia: homes' natural gas, January to July (MMcf)",WV 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SWV,consumption_residential_jan_jul,2026-01-01T00:00:00Z,15425.0,"West Virginia: homes' natural gas, January to July (MMcf)",WV 2026
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SWY,consumption_residential_jan_jul,2019-01-01T00:00:00Z,9143.0,"Wyoming: homes' natural gas, January to July (MMcf)",WY 2019
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SWY,consumption_residential_jan_jul,2025-01-01T00:00:00Z,9585.0,"Wyoming: homes' natural gas, January to July (MMcf)",WY 2025
+eia_gas_consumption_state_monthly,eia_gas_consumption:VRS:SWY,consumption_residential_jan_jul,2026-01-01T00:00:00Z,7531.0,"Wyoming: homes' natural gas, January to July (MMcf)",WY 2026
