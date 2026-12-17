@@ -18,6 +18,7 @@ build is `runs/c940/table132/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 20:11 UTC: C940-302: every sentence of the extract that gives no row has been read (579 drawn, the last read at mend 128). If this window stops here: table132 is written; landing row C940-68 requested; Part A goes on with probes on table132.
 - 20:10 UTC: the review's opening gives the settled verdicts (750 rows read at least twice: 591 right, 112 Known limits, 47 not sure), counted again by `review_counts.py` from `settled_verdicts.csv`. If this window stops here: table132 is written; landing row C940-68 requested; Part A goes on with probes on table132.
 - 20:09 UTC: C940-301: eye read 100, a blind second read of the 102 single-read rows (agrees on 98; the 4 others each a listed Known limit missed); settled on table132: 750 rows, each read at least twice, 591 right, 112 Known limits, 47 not sure. If this window stops here: table132 is written; landing row C940-68 requested; Part A goes on with probes on table132.
 - 20:07 UTC: C940-300: the table's edges (MW against value and unit, smallest and largest by status, far service years): all as written, no mend. If this window stops here: table132 is written; landing row C940-68 requested; next, a blind second read of the 102 rows only one eye read has judged (eye reads 100 and 101).

@@ -37,6 +37,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 20:11 UTC
+
+- **C940-302, every sentence of the extract that gives no row, against the eye reads' draws (`runs/c940/dropped_coverage.py`, `runs/c940/probe_ns/dropped_coverage.out`; table132): all read.** Of the extract's 967 sentences, 580 give no row of the generic reader; eye reads drew 579 of them. The one never drawn, Sempra's release of 6 August 2026 ("ERCOT endorsed a series of high-voltage transmission projects ... supporting approximately 16 GW of new electric demand"), entered the extract with mend 126 and was read when mend 128 left it out as what transmission can carry (C940-276).
+
 ## 20:09 UTC
 
 - **C940-301, eye read 100: a blind second read of the 102 rows only one eye read had judged (table132; `runs/c940/eye100/`, drawn by `sample_eye.py --reads-once` against `runs/c940/settled_verdicts_at_eye100.csv`, judged before the earlier verdicts were looked at).**
