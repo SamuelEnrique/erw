@@ -1,10 +1,10 @@
-121 utility-stage figures, 252 checks
+120 utility-stage figures, 250 checks
   EIA-861 2025 retail sales                     no                                       25
-  EIA-861 2025 retail sales                     not set beside                           78
+  EIA-861 2025 retail sales                     not set beside                           77
   EIA-861 2025 retail sales                     yes                                      18
   ERCOT approved to energize                    disagrees                                1
   ERCOT large load                              no like figure                           8
   Oncor LC&I queue                              agrees                                   1
-  datacenter tracker                            agrees                                   77
+  datacenter tracker                            agrees                                   76
   datacenter tracker                            not set beside                           39
   datacenter tracker                            the tracker holds none in the state      5

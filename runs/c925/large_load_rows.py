@@ -436,8 +436,15 @@ def is_load(words, before, after, prev=False):
         return False, "not load: an option to reduce a contract's capacity"  # session 26023 (eye8 K9, NiSource)
     if re.search(r"\bacquisition of\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):  # session 26020 (eye6 K39)
         return False, "not load: an acquisition of a resource"
-    if re.search(r"(?:\bPPAs?|power purchase agreements?|backlog|^\s*of new agreements)\b[^.;]{0,40}\bincluding\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
-        return False, "not load: part of a generation backlog"  # session 26020 (eye6 K51)
+    if re.search(r"(?:\bPPAs?|power purchase agreements?|backlog|^\s*of new agreements)\b[^.;]{0,40}\bincluding\s*(?:approximately\s+|about\s+|over\s+|more than\s+|~\s*)?$", before, re.I):
+        return False, "not load: part of a generation backlog"  # session 26020 (eye6 K51); 26023 "including over" (NextEra)
+    if re.match(r"\s*(?:\(\w+\)\s*)?of (?:new )?renewables\b", before, re.I):
+        return False, "not load: continues a figure of generation"  # session 26023 (gen_rows G20, G21: AES's PPAs)
+    if re.match(r"\s*(?:\(\w+\)\s*)?of new (?:generation )?capacity to (?:our|its|the) (?:operating )?portfolio", after, re.I) \
+            or re.search(r"\bcompleted (?:the )?construction of\s*(?:approximately\s+|about\s+|~\s*)?$", before, re.I):
+        return False, "not load: generation added or built"  # session 26023 (G2, G13: AES)
+    if re.search(r"(?:^|[.;:]\s*|\b)Assumes\s+(?:an?\s+)?$", before):
+        return False, "a hypothetical, not load"  # session 26023 (G30: "Assumes 5,000 MW project")
     if re.search(r"\bexceed\w*\b[^.;]{0,40}\bby\s*(?:over\s+|more than\s+|approximately\s+|about\s+|~\s*)?$", before, re.I):
         return False, "a margin over a capability, not load"  # session 26020 (eye6 K37)
     if re.match(r"\s*(?:\(\s*(?:MW|GW)s?\s*\)\s*)?(?:by (?:19|20)\d\d\s*,?\s*)?driven by\b[^.;]{0,120}?(?:data[- ]cent|hyperscal)", after, re.I):

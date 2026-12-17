@@ -184,5 +184,25 @@ class TestMendTwentyOne(unittest.TestCase):  # session 26023, the not-stated row
         self.assertEqual(r["250"]["status"], "asked")
 
 
+class TestMendTwentyTwo(unittest.TestCase):  # session 26023, generation taken as load (runs/c940/gen_rows.out)
+    def test_a_backlog_including_over_a_figure(self):  # NextEra's release of 23 July 2025 (G25)
+        r, _ = read(find("nextera", "including over 1 GW serving hyperscalers", filed="2025-07-23"))
+        self.assertNotIn("1", r)
+
+    def test_a_figure_continuing_renewables(self):  # AES, 4 November 2025 (G21)
+        r, _ = read(find("aes", "PPAs for 2.2 GW of renewables, including 1.6 GW with data centers", filed="2025-11-04"))
+        self.assertNotIn("1.6", r)
+
+    def test_new_capacity_and_construction_are_generation(self):  # AES, 26 February and 31 October 2024 (G2, G13)
+        r, _ = read(find("aes", "add 3.6 GW of new capacity to our operating portfolio", filed="2024-02-26"))
+        self.assertNotIn("3.6", r)
+        r, _ = read(find("aes", "completed the construction of 1.2 GW of new projects", filed="2024-10-31"))
+        self.assertNotIn("1.2", r)
+
+    def test_an_assumed_project_is_a_hypothetical(self):  # NextEra's merger slides of 18 May 2026 (G30)
+        r, _ = read(find("nextera", "Assumes 5,000 MW project", filed="2026-05-18"))
+        self.assertNotIn("5,000", r)
+
+
 if __name__ == "__main__":
     unittest.main()

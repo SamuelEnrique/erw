@@ -1,0 +1,48 @@
+FFFF                                                                     [100%]
+================================== FAILURES ===================================
+__________ TestMendTwentyTwo.test_a_backlog_including_over_a_figure ___________
+
+self = <test_session26020_c940_mend13.TestMendTwentyTwo testMethod=test_a_backlog_including_over_a_figure>
+
+    def test_a_backlog_including_over_a_figure(self):  # NextEra's release of 23 July 2025 (G25)
+        r, _ = read(find("nextera", "including over 1 GW serving hyperscalers", filed="2025-07-23"))
+>       self.assertNotIn("1", r)
+E       AssertionError: '1' unexpectedly found in {'1': {'event_id': 'c925:1c1bf528fb6fd2be', 'event_date': '2025-07-23', 'event_type': 'filing', 'parties': 'NextEra Energy Inc', 'entity_ids': '', 'mw': '1000', 'status': 'not stated', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/753308/000075330825000039/neeq22025exhibit99.htm', 'x_parent': 'NextEra Energy Inc', 'x_parent_cik': '753308', 'x_slug': 'nextera', 'x_utility_basis': 'the parent', 'x_state': 'FL', 'x_state_basis': "the parent's one state in EIA-861", 'x_grid': 'FPL', 'x_grid_basis': "the parent's one balancing authority in EIA-861", 'x_value_as_written': '1', 'x_unit_as_written': 'GW', 'x_qualifier': 'over', 'x_measure_words': 'GW to its backlog including over', 'x_stage_words': '', 'x_stage_basis': '', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0000753308-25-000039', 'x_period': '2025-07-23', 'x_text': 'prose', 'x_load_kind': 'data centers (the words after it)', 'x_whose': "the company's", 'x_sentence_sha1': '31c10e5edfa462a619dfd09cdf125e94e8e84f48', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:190: AssertionError
+____________ TestMendTwentyTwo.test_a_figure_continuing_renewables ____________
+
+self = <test_session26020_c940_mend13.TestMendTwentyTwo testMethod=test_a_figure_continuing_renewables>
+
+    def test_a_figure_continuing_renewables(self):  # AES, 4 November 2025 (G21)
+        r, _ = read(find("aes", "PPAs for 2.2 GW of renewables, including 1.6 GW with data centers", filed="2025-11-04"))
+>       self.assertNotIn("1.6", r)
+E       AssertionError: '1.6' unexpectedly found in {'1.6': {'event_id': 'c925:b6bd159fc19157b5', 'event_date': '2025-11-04', 'event_type': 'filing', 'parties': 'AES Corp', 'entity_ids': '', 'mw': '1600', 'status': 'not stated', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/874761/000087476125000086/q32025earningsreleaseexs.htm', 'x_parent': 'AES Corp', 'x_parent_cik': '874761', 'x_slug': 'aes', 'x_utility_basis': 'the parent', 'x_state': '', 'x_state_basis': 'not stated', 'x_grid': '', 'x_grid_basis': 'not stated', 'x_value_as_written': '1.6', 'x_unit_as_written': 'GW', 'x_qualifier': '', 'x_measure_words': 'of renewables including', 'x_stage_words': '', 'x_stage_basis': '', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0000874761-25-000086', 'x_period': '2025-11-04', 'x_text': 'prose', 'x_load_kind': 'data centers (the words after it)', 'x_whose': "the company's", 'x_sentence_sha1': '6705db578d1beb3148cbc5ec885772627ace7409', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:194: AssertionError
+_________ TestMendTwentyTwo.test_an_assumed_project_is_a_hypothetical _________
+
+self = <test_session26020_c940_mend13.TestMendTwentyTwo testMethod=test_an_assumed_project_is_a_hypothetical>
+
+    def test_an_assumed_project_is_a_hypothetical(self):  # NextEra's merger slides of 18 May 2026 (G30)
+        r, _ = read(find("nextera", "Assumes 5,000 MW project", filed="2026-05-18"))
+>       self.assertNotIn("5,000", r)
+E       AssertionError: '5,000' unexpectedly found in {'5,000': {'event_id': 'c925:c6216585b3e169fa', 'event_date': '2026-05-18', 'event_type': 'filing', 'parties': 'NextEra Energy Inc', 'entity_ids': '', 'mw': '5000', 'status': 'not stated', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/753308/000110465926063001/tm2614888d1_ex99-2.htm', 'x_parent': 'NextEra Energy Inc', 'x_parent_cik': '753308', 'x_slug': 'nextera', 'x_utility_basis': 'the parent', 'x_state': 'FL', 'x_state_basis': "the parent's one state in EIA-861", 'x_grid': 'FPL', 'x_grid_basis': "the parent's one balancing authority in EIA-861", 'x_value_as_written': '5,000', 'x_unit_as_written': 'MW', 'x_qualifier': '', 'x_measure_words': 'Assumes', 'x_stage_words': '', 'x_stage_basis': '', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0001104659-26-063001', 'x_period': '2026-05-15', 'x_text': 'prose', 'x_load_kind': 'large load; the sentence names data centers', 'x_whose': "the company's", 'x_sentence_sha1': 'dc9252c62eededaacd0c85f6b63ac892e8cc67ec', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:204: AssertionError
+_____ TestMendTwentyTwo.test_new_capacity_and_construction_are_generation _____
+
+self = <test_session26020_c940_mend13.TestMendTwentyTwo testMethod=test_new_capacity_and_construction_are_generation>
+
+    def test_new_capacity_and_construction_are_generation(self):  # AES, 26 February and 31 October 2024 (G2, G13)
+        r, _ = read(find("aes", "add 3.6 GW of new capacity to our operating portfolio", filed="2024-02-26"))
+>       self.assertNotIn("3.6", r)
+E       AssertionError: '3.6' unexpectedly found in {'3.6': {'event_id': 'c925:e02dee025c2d32be', 'event_date': '2024-02-26', 'event_type': 'filing', 'parties': 'AES Corp', 'entity_ids': '', 'mw': '3600', 'status': 'not stated', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/874761/000087476124000013/q42023earningsreleaseexs.htm', 'x_parent': 'AES Corp', 'x_parent_cik': '874761', 'x_slug': 'aes', 'x_utility_basis': 'the parent', 'x_state': '', 'x_state_basis': 'not stated', 'x_grid': '', 'x_grid_basis': 'not stated', 'x_value_as_written': '3.6', 'x_unit_as_written': 'GW', 'x_qualifier': '', 'x_measure_words': 'new capacity to our operating portfolio in 2024', 'x_stage_words': '', 'x_stage_basis': '', 'x_service_date_words': 'in 2024', 'x_service_year': '2024', 'x_form': '8-K', 'x_accession': '0000874761-24-000013', 'x_period': '2024-02-26', 'x_text': 'table or slide', 'x_load_kind': 'large load; the sentence names data centers', 'x_whose': "the company's", 'x_sentence_sha1': 'fc744b5209a67234af5a8bf897b4d124becf5349', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:198: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyTwo::test_a_backlog_including_over_a_figure
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyTwo::test_a_figure_continuing_renewables
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyTwo::test_an_assumed_project_is_a_hypothetical
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyTwo::test_new_capacity_and_construction_are_generation
+4 failed, 27 deselected in 0.27s
