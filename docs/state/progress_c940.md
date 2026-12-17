@@ -18,6 +18,9 @@ build is `runs/c940/table66/` (written) (not in git; `runs/c940/table66.build.ou
 
 ## State, newest first
 
+- 13:31 UTC (session 26023): Part E's last eight states (ME, NH, RI, HI, DE, DC, TN, AK): robots and terms, no row
+  names them, dockets not searched; rows 42 to 49; 152 requests of a ceiling raised to 165. Review C940-97. Next: eye
+  read 23 drawn from table66 (rows and sentences none drawn before).
 - 13:27 UTC (session 26023): Known limits read again on table66 (one mended item out, one double item merged, the rest
   hold); method note paragraph on the reads by reason. Next: Part G's rows checked against table66, then Part F's
   sheet's new rows read.

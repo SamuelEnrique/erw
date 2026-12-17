@@ -22,7 +22,7 @@
      - Wyoming: documents behind a session page.
      - Montana, Arkansas: a certificate fails (Arkansas's other host did not resolve).
      - Kansas: its docket system did not answer. New Mexico: its docket host did not resolve, and no terms page is linked.
-   - Eight more states, the homes of smaller companies, not yet read for want of requests: Maine, New Hampshire, Rhode Island, Hawaii, Delaware, DC, Tennessee, Alaska.
+   - Eight more states, the homes of smaller companies, with no row naming them: robots and terms read, dockets not searched (Maine, Rhode Island, Hawaii, Delaware, DC), or the site refused or did not answer (New Hampshire, Alaska, Tennessee). Delaware's docket system disallows every path.
    - New Jersey's document search refused its one form post.
    - Figures inside charts and images.
 5. **Waits for you** (each default holds after 24 hours):
@@ -33,6 +33,15 @@
    - (Q5) NextEra's release of 21 October 2026: "The company has signed definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW". It is under "its large-load opportunity set", but NextEra Energy Resources will "develop, build and operate the projects for fees". The words do not say whether 16.5 GW is load or the projects' generation. The table reads it as load under agreement (1 row). Default: it stays, marked here.
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
+
+## 13:31 UTC
+
+- **C940-97, Part E: the last eight states** (23 requests, 152 of a ceiling raised to 165, a decision of this window; rows 42 to 49 of `docs/state/c940/part_e_sites.csv`):
+  - No row of table66 names any of the eight, so there is no SEC figure to set beside a commission's. Robots and terms were read; dockets were not searched.
+  - Robots allow: Maine (www.maine.gov; the case system has no robots file), Rhode Island, Hawaii (crawl delay 10, kept), Delaware's commission site, DC's site.
+  - Not read: New Hampshire and Alaska (robots answered 403), Tennessee (connection reset), Hawaii's document system (robots request timed out), Delaware's DelaFile (User-agent * Disallow /, crawl delay 190), DC's eDocket (drawn by script).
+  - Terms: Maine's content disclaimer and DMCA notice, Hawaii's disclaimer notice; neither gives a reuse rule.
+  - Part E now covers 49 commissions: every state where a parent's company serves.
 
 ## 13:26 UTC
 
