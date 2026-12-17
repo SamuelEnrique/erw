@@ -3005,3 +3005,26 @@ The full record is `docs/reviews/yearend-2026-12-15/round_y54.md`. The round is 
 - **Dead in Part BD.**
   - **Failed the panel:** q1071 (one pass-on; its count of operating terminals misleads), q1077 (one investor; gross, not net), q1063 (one investor; a release, not a river's flow), q1064 (two engineers; an eight-week-old map), q1069 (owner names split; mended), q1072, q1076, q1079, q1068 (few or no stops).
   - **Not sent to the panel:** q1061, q1066, q1073, q1074 (repeats), q1065, q1067, q1075 (faults), q1062, q1070 (refused), q1078, q1080.
+
+## Part BE: the 20 answers (q1081 to q1100)
+
+- **Answers:** questions in `questions_be.md`, written before any table was opened; each names its span. Four groups: America this autumn; what America has built; the world's power; carbon, capacity and jobs. Answers in `answers/q1081` to `q1100` (CSV, Python and Stata) and `answersBE.json`, built by `build_be.py`.
+- **Route 2:** `count_csv_be.py`, committed before route 1's code was written. After the mends and extensions: 711 figures, 0 differ.
+- **Faults found before any reader** (`runs/c920/faults_be1.py`, `faults_be2.py` and their outputs):
+  - q1084: FHWA marks Georgia's April and May 2026 "Gas Holiday" (a fuel tax suspension; 3,968,272 gallons taxed in April against 443,375,797 a year before). Mended in both routes before route 1: Georgia left out by name, and January to May 2026 is 0.5% below 2025, not 2.4%. Not sent: half a percent.
+  - q1087: IPX Power USA, first held in September with 1,292 MW, took over 1,192 MW that Intersect USA and IP Easley reported in August (EIA-860M's October list names the eight batteries; Aramis I, 100 MW, is new). Mended in both routes; Lydian Energy's 550 MW (400 on ERCOT) is the most a company added.
+  - q1092: Eurostat holds no 2025 count for Germany, Estonia, Ireland or Lithuania; Germany added 33,954 points in 2024 alone, more than France's 30,807 in 2025: not sent.
+  - q1086: the monthly stocks end in July; the weekly table agrees (209,658 thousand barrels, the least last week of July since 2012) and runs to December: not sent as stale.
+  - q1081: no quarter-hour above USD 1,000 at a Texas hub from 1 October to 15 December 2026, but ERCOT's longer hub history has none in the same days of 2021 and 2025 either: not sent.
+- **Refused as asked:** q1090 (no single refineries; the states given: Texas 33.8% of the crude distillation capacity), q1091 (no sources; demand given).
+- **Answered in part, each by name:** q1093 (the countries' 2025 not held; 2024 given), q1094 (imports by year only), q1098 (to 2024; China 73% of the world's rise from 2023), q1100 (states for 2025 only; the US for both years).
+- **Checked against the kept findings' bodies before sending:** q1083 (El Nino index, June to August, +1.8 C, the most since 1950) repeats U2 (q365, July to September's +2.16 C): not sent. T7 (q1089) differs from Y6 (q520, permits): production, not permits.
+- **Scored for round Y55:** q1082, q1085, q1097, q1100, q1089, q1087, q1096, q1099 and q1095.
+
+## Round Y55: nothing kept
+
+The full record is `docs/reviews/yearend-2026-12-15/round_y55.md`. The round is valid (Thanksgiving 3 of 3, the negative control 0). None survives R0, and none meets the trade rule.
+- **Closest:** T6 (q1100, America's energy jobs): every engineer and two investors stopped, one passed it on; motor vehicles are 58.3% of the fall, and without them jobs fell 0.62%. T8 (q1087, the batteries added): every investor stopped and passed it on, one engineer stopped.
+- **Dead in Part BE.**
+  - **Failed the panel:** q1100 (one pass-on; motor vehicles lead the fall), q1087 (one engineer; the ERW's own table named in the source line), q1082 (every engineer, no investor; eight years, and the post misdescribed the population weighting), q1085 (a tie with 2018 called second; capacity 3.0% lower), q1097 (a spring quarter's share), q1095 (January to July's share; 14.7% over 2025), q1096, q1089, q1099 (few or no stops).
+  - **Not sent to the panel:** q1083 (repeat), q1084, q1086, q1092, q1081 (faults or weak), q1090, q1091 (refused), q1093, q1094, q1098 (in part, old figures), q1088 (its table ends in September 2025).

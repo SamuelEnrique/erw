@@ -258,8 +258,12 @@ Energy Research Warehouse (ERW). Sessions 25000 to 25999 (25000 checked free: no
 
 - 23:56 to 23:59 UTC. Round Y54 tallied (`763ead672`, `round_y54.md`): valid (Thanksgiving R4 3/3, the negative control 0); none survives R0, none meets the trade rule; nothing kept. The readers were right twice: HIFLD prints American Electric Power under 14 names that together hold 6,470 miles of line of 345 kV or more, more than Bonneville's 6,222 (q1069 mended in both routes, 864 figures, 0 differ), and EIA lists Plaquemines as commissioning while it shipped 20.6% of America's LNG from January to September 2026. The render gate still said DATALOCK at 23:58.
 
+- 00:01 to 00:20 UTC, 17 December. Part BE (q1081 to q1100): questions committed before any table was opened (`564e8abbc`); route 2 (`870ca574f`, mended before route 1 `07a6c8025`: Georgia's fuel tax holiday left out of q1084, IPX Power USA's batteries carried from Intersect USA and IP Easley in q1087), route 1 (`876376e17`), extended in both (`c54372e94`): 711 figures, 0 differ; reprints exit 0; held_public nothing new. Refused as asked: q1090 (no single refineries), q1091 (no sources); in part q1093, q1094, q1098, q1100. Faults before any reader (`faults_be1.py`, `faults_be2.py`): q1092 (Germany has no 2025 count), q1086 (July's tanks, stale beside the weekly table), q1083 (repeats U2). Round Y55 registered (`fbe367379`): nine candidates, 10 checks, 0 differ; nine readers launched 00:19.
+
+- 00:20 to 00:23 UTC. Round Y55 tallied (`round_y55.md`): valid (Thanksgiving R4 3/3, the negative control 0); none survives R0, none meets the trade rule; nothing kept. Closest T6 (q1100, energy jobs: every professional stopped in two draws or more, one pass-on) and T8 (q1087, batteries: every investor stopped and passed it on, one engineer). The readers were right on five counts (`faults_y55.py`): motor vehicles are 58.3% of the jobs lost (0.62% without them); Britain's own gas covered 64.0% of spring's demand but 48.8% of 2025's; Austria's solar 16.3% of January to July's use but 14.7% of 2025's; the refineries tied 2018 on 3.0% less capacity; the post misdescribed the grids' population-weighted temperature.
+
 ## Next
 
 - Stills and films of Y27 to Y46 (the specs of `build_specs_ao.py`, `_aq.py`, `_ar.py`, `_as.py`, `_at.py`, `_au.py`, `_av.py`, `_aw.py`, `_ax.py`, `_ay.py`, `_az.py`, `_bb.py` and `_bc.py`) only when `runs/c920/render_gate.sh` exits 0 (not before about 23:00 UTC tonight, and not while erw-land3 is present); first-five readers from film 192; review page items 103 and on.
-- Part BE (q1081 to q1100), then round Y55.
+- Part BF (q1101 to q1120), then round Y56.
 - Landing row C920-27 on the branch, then a note to chain 900.
