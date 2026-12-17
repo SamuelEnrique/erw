@@ -18,6 +18,9 @@ build is `runs/c940/table50/` (written) (not in git; `runs/c940/table50.build.ou
 
 ## State, newest first
 
+- 12:26 UTC (session 26023): "none named" parents spot-read (Entergy's kept text searched whole, Xcel's largest
+  figure; none is load; C940-70). Next: the "asked" rows of the largest figures (over 10 GW) read for whose and
+  measure (queue totals beside data-center parts).
 - 12:25 UTC (session 26023): opening lines and coverage sheet checked against table50 (agree; C940-69); section times
   12:03 to 12:23 corrected to their commit times. Next: the "none named" parents' latest documents spot-read (do any
   name a data-center figure the reader dropped?).

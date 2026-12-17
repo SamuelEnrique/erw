@@ -32,6 +32,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Newest first.
 
+## 12:26 UTC
+
+- **C940-70, the "none named" parents spot-read** (18 parents; `runs/c940/nonenamed_read.out`; no change):
+  - Their not-taken figures (441) are generation, storage, thresholds and earlier values: solar 93 and 11, battery 48, renewable 19, wind 13, combined cycle 10; thresholds 51 (OG&E's "one megawatt" and "50 MWs" tariff limits); no load word 42; an earlier value compared with 28; Central Hudson's 23 are other Fortis companies'.
+  - Xcel (161 documents; 64 sentences with a figure): the largest, "a total resource need ranging from approximately 5,300 MW to 10,200 MW by 2030" (SPS's IRP), is a resource need, not load.
+  - Entergy (65 documents): its kept text, searched whole, has three figures near "data center", none of load (225 MW of solar, 60 MW of distributed generation, "an additional 4.5 gigawatts" of power island equipment). Its releases name data centers 3 to 5 times each without a figure.
+
 ## 12:25 UTC
 
 - **C940-69, the opening lines and the coverage sheet checked against the table** (no change): the five opening lines agree with `runs/c940/review_counts.out` (Duke 7,600; Exelon's four stages; Southern 20,000; 33 parents with rows, 18 none named, 1 not read). The coverage sheet's figure rows agree with the table parent by parent, and by stage sum to asked 374, in study 43, under agreement 360, in service 24, not stated 187 (988 figures; with the 18 none-named rows, 1,006).
