@@ -9,7 +9,11 @@ only as its basis words them. Reading it before a first pass is reading the rule
 verdict of a drawn row. The Known limits settled by eye reads alone carry no worded reason and are
 only counted.
 
-Usage: python -I runs/c940/probe_ids/listed_kinds_digest.py [settled_verdicts.csv] > out.md
+Since C940-643 it adds the dropped side: each distinct reason after "listed" among the dropped
+sentences settled as Known limits in docs/state/c940/settled_dropped.csv, by company, after a blind
+read of eye read 379 marked one right from its head (PG&E's deck of 24 April 2025).
+
+Usage: python -I runs/c940/probe_ids/listed_kinds_digest.py [settled_verdicts.csv [settled_dropped.csv]] > out.md
 """
 import collections
 import csv
@@ -18,7 +22,23 @@ import sys
 
 sys.stdout.reconfigure(encoding="utf-8")
 path = sys.argv[1] if len(sys.argv) > 1 else "docs/state/c940/settled_verdicts.csv"
+dropped_path = sys.argv[2] if len(sys.argv) > 2 else "docs/state/c940/settled_dropped.csv"
 rows = list(csv.DictReader(open(path, encoding="utf-8")))
+
+
+def first_clause(rule):
+    """The rule's first clause: up to the first semicolon outside parentheses."""
+    depth, cut = 0, len(rule)
+    for i, ch in enumerate(rule):
+        if ch == "(":
+            depth += 1
+        elif ch == ")":
+            depth = max(0, depth - 1)
+        elif ch == ";" and depth == 0:
+            cut = i
+            break
+    return rule[:cut].rstrip(" ,.")
+
 
 by_slug = collections.defaultdict(collections.Counter)
 other = collections.Counter()
@@ -30,18 +50,7 @@ for r in rows:
     if not m:
         other["by eye reads" if not basis.startswith("settled by hand") else "by hand, not a listed kind"] += 1
         continue
-    rule = m.group(1)
-    # the rule is its first clause: up to the first semicolon outside parentheses
-    depth, cut = 0, len(rule)
-    for i, ch in enumerate(rule):
-        if ch == "(":
-            depth += 1
-        elif ch == ")":
-            depth = max(0, depth - 1)
-        elif ch == ";" and depth == 0:
-            cut = i
-            break
-    by_slug[r["slug"]][rule[:cut].rstrip(" ,.")] += 1
+    by_slug[r["slug"]][first_clause(m.group(1))] += 1
 
 total_listed = sum(sum(c.values()) for c in by_slug.values())
 print("# Listed kinds of Known limit, by company")
@@ -52,6 +61,32 @@ print("Each line is a rule as its basis words it, with the number of rows it set
 print()
 for slug in sorted(by_slug, key=lambda s: -sum(by_slug[s].values())):
     c = by_slug[slug]
+    print(f"## {slug} ({sum(c.values())})")
+    print()
+    for rule, k in c.most_common():
+        print(f"- {k}: {rule}")
+    print()
+
+dropped = list(csv.DictReader(open(dropped_path, encoding="utf-8")))
+d_by_slug = collections.defaultdict(collections.Counter)
+d_other = 0
+for r in dropped:
+    if r["verdict"] != "known limits":
+        continue
+    m = re.match(r"settled by hand: listed(?: \([^)]*\))?(?:, and [^:]*)?: (.*)", re.sub(r"\s+", " ", r["basis"]).strip())
+    if not m:
+        d_other += 1
+        continue
+    d_by_slug[r["slug"]][first_clause(m.group(1))] += 1
+
+print("# The dropped side: sentences settled as Known limits")
+print()
+print(f"From `{dropped_path}`: {sum(sum(c.values()) for c in d_by_slug.values())} dropped sentences settled "
+      f"by hand as a listed kind, {d_other} others. A sentence here was rightly a row, or its figure is "
+      "one the reading should have kept; a blind read marks it a Known limit.")
+print()
+for slug in sorted(d_by_slug, key=lambda s: -sum(d_by_slug[s].values())):
+    c = d_by_slug[slug]
     print(f"## {slug} ({sum(c.values())})")
     print()
     for rule, k in c.most_common():
