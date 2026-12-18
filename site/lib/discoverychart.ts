@@ -4,6 +4,14 @@
 // no fetch. Hover names every series at the day, with its unit.
 import type { ChartSpec } from "./findingchart";
 
+// Chain 900 (session 21037), row AF4 of docs/state/after_freeze.md: a category axis of many labels printed them run
+// together (the 2-hour battery's 124 discharge hours, gas storage's 104 report weeks, the nuclear outages' 294 days on
+// /internal/research at 1280 px). Past LABEL_THIN categories one label in every few is printed, about LABEL_TARGET in
+// all, and ECharts hides any that would still overlap (hideOverlap, as lib/chartforms.ts does); the 57 carbon allowance
+// labels ECharts already thinned, and every figure and tooltip, are unchanged.
+export const LABEL_THIN = 60, LABEL_TARGET = 12;
+export const labelInterval = (n: number): number | "auto" => (n > LABEL_THIN ? Math.ceil(n / LABEL_TARGET) - 1 : "auto");
+
 const INK = "#1a1a1a", MUTED = "#6b6b6b", RULE = "#e5e5e5", MARK = "#c4541c";
 const PALETTE = ["#1f5f8b", "#8a6d3b", "#2e7d4f", "#6a4c93"];
 const fmt = (v: number | null | undefined, nd: number) =>
@@ -21,7 +29,7 @@ export function discoveryOption(c: ChartSpec): Record<string, unknown> {
     grid: { left: 64, right: 24, top: 36, bottom: 72 },
     legend: { top: 0, textStyle: { color: MUTED, fontSize: 11 } },
     xAxis: { type: "category", data: c.x, name: c.x_label, nameLocation: "middle", nameGap: 34,
-      axisLabel: { color: MUTED, fontSize: 11 }, axisLine: { lineStyle: { color: RULE } }, nameTextStyle: { color: MUTED, fontSize: 11 } },
+      axisLabel: { color: MUTED, fontSize: 11, interval: labelInterval(c.x.length), hideOverlap: true }, axisLine: { lineStyle: { color: RULE } }, nameTextStyle: { color: MUTED, fontSize: 11 } },
     yAxis: { type: "value", name: c.y_left_label ?? "", scale: true, axisLabel: { color: MUTED, fontSize: 11 }, splitLine: { lineStyle: { color: RULE } }, nameTextStyle: { color: MUTED, fontSize: 11 } },
     tooltip: { trigger: "axis", confine: true, formatter: (ps: { axisValue: string; seriesName: string; seriesIndex: number; value: number | null }[]) => {
       const lines = [ps[0]?.axisValue + (c.mark && ps[0]?.axisValue === c.mark.x ? ` (flagged: ${c.mark.label})` : "")];
