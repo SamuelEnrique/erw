@@ -1,0 +1,123 @@
+K1 cms 2022-02-03 8-K mw=105 [not stated||] state=MI kind=large load; data centers not named in th whose=the company's util=CMS Energy Corp
+   W: MISO market • 105 MW of new or expanding load - estimated to create ~4,000 jobs and bring >$1B of investment to Michigan • Transformational Clean Energy P
+K2 centerpoint 2026-02-19 8-K mw=10000 [not stated||] state= kind=large load; data centers not named in th whose=the company's util=CenterPoint Energy Inc
+   W: Today, we're updating our projections that we will deliver 10 gigawatts of new load by the end of 2029, two full years ahead of our previous forecasts.
+K3 centerpoint 2026-04-23 8-K mw=3500 [under agreement|under construction|the sentence] state= kind=large load; the sentence names data cent whose=the company's util=CenterPoint Energy Inc
+   W: ced more than 12 gigawatts of firmly committed industrial load and increased its data center load forecast, now expecting to energize 8 gigawatts of projects in the Greater Houston area by 2029, with 3.5 gigawatts already under construction.
+K4 ppl 2026-11-06 8-K mw=2300 [under agreement|signed reimbursement agreements|the sentence] state=KY kind=large load; the text read before it name whose=the company's util=PPL Corp
+   W: Approximately 2.3 GW of this load is now under signed reimbursement agreements, an increase of 1 GW from the prior quarter.
+K5 firstenergy 2026-10-28 10-Q mw=8000 [under agreement|contracted|the sentence] state= kind=large load; the text read before it name whose=the company's util=FirstEnergy Corp
+   W: As of October 27, 2026, FirstEnergy has contracted approximately 8 GWs of capacity and was in active negotiations concerning approximately 4 GWs of additional load.
+K6 exelon 2026-07-30 8-K mw=1000 [not stated||] state=IL kind=data centers (the words after it) whose=the company's util=Exelon Corp
+   W: 16 Rapid, large scale load growth creates significant economic development opportunity in our communities and accelerates interest in creati
+K7 aep 2026-02-12 8-K mw=56000 [under agreement|backed by signed agreements|the sentence] state= kind=large load; data centers not named in th whose=the company's util=American Electric Power Co Inc
+   W: • 56 GW of incremental load by 2030, up from 28 GW in October, all backed by signed agreements
+K8 pge 2026-04-23 8-K mw=4600 [in study|engineering|the sentence] state=CA kind=data centers (the words before it) whose=the company's util=PG&E Corp
+   W:  2024; down 13% for other customers ► Diablo Canyon NRC license extended ► CEA study outlines three pathways and kicks off wildfire legislative process ► Data center projects in final engineering now 4.6 GWs; third cluster study initiated ► 10-Yr undergrounding plan filing in Q3 Key Takeaways 9%+ Annually 2027-2030 $1.64 - $1.66 2026 +10%
+K9 pinnacle 2022-02-25 8-K mw=640 [not stated||] state=AZ kind=data centers (the words before it, neare whose=the company's util=Pinnacle West Capital Corp
+   W: Building 1M sq ft manufacturing facility in Casa Grande Data centers are projected to create up to 640 MW of capacity needs by 2035 Fourth Quarter 2021
+K10 cms 2026-04-28 8-K mw=2000 [asked|Pipeline|the figure before it] state=MI kind=data centers and other load (the words b whose=the company's util=CMS Energy Corp
+   W: 8 Economic Development Pipeline . . . . . . drives numerous benefits. ~9 GW Pipeline Semi - conductor Advanced Final Stages 4 - 5 GW 1½ - 2 GW Qualified Data Centers Manufacturing ~1 - 2 GW • +1 GW of new load reduces the average customer 5 - yr rate CAGR by ~2% • +1 GW of new 
+K11 brighthorizon 2026-08-05 8-K mw=3000 [asked|pipeline|the sentence] state=WY kind=large load; data centers not named in th whose=the company's util=Bright Horizon Energy Corp (Black Hills 
+   W: "We are also focused on serving our large-load demand pipeline of more than 3 GW in Wyoming.
+K12 centerpoint 2026-04-23 8-K mw=10000 [not stated||] state=TX kind=large load; data centers not named in th whose=the company's util=CenterPoint Energy Inc
+   W: | CenterPoint Energy | 5 Sustained growth in Houston and cost discipline has kept rate increases below peers and inflation for over a decade(4) 10 gigawatts of new industrial load will provide ~$4 billion in anticipated savings for Texas residential & commercial customers Customer Af
+K13 brighthorizon 2022-08-03 8-K mw=45 [under agreement|customer agreement|the sentence before] state=WY kind=not data centers (the words before it: c whose=the company's util=Cheyenne Light Fuel & Power
+   CTX: • On June 21, Wyoming Electric announced its first customer agreement for service under its Blockchain Interruptible Service tariff.
+   W: Black Hills will deliver to the crypto mining customer in Cheyenne, Wyoming, up to 45 megawatts of electric service with an option to expand service to up to 75 megawatts.
+K14 wec 2026-04-01 8-K mw=1300 [not stated||] state= kind=data centers (the words after it) whose=the company's util=WEC Energy Group Inc
+   W: 17 Strong Regional Growth 1.3 GW of Demand Forecasted through 2030 Vantage Data Centers plans to develop a large campus that will be part of OpenAI and Oracle's partn
+K15 northwestern 2025-10-30 10-Q mw=1100 [asked|letters of intent|the figure before it] state=MT kind=large load; the text read before it name whose=the company's util=NorthWestern Energy Group Inc
+   W: The combined energy service requirement associated with these letters of intent is currently expected to be 175 megawatts beginning in late 2027, or earlier, with growth of up to 1,100 megawatts or more by 2030.
+K16 brighthorizon 2026-05-06 8-K mw=600 [asked|pipeline|the figure before it] state= kind=large load; the sentence names data cent whose=the company's util=Bright Horizon Energy Corp (Black Hills 
+   W: "Our data center pipeline of more than 3 GW includes 600 MW by 2030 in our five-year financial plan primarily driven by Microsoft's expansion of existing operations and Meta's new AI data cente
+K17 mdu 2026-11-06 10-Q mw=50 [under agreement|electric service agreement|the sentence] state=SD kind=data centers (the words after it) whose=the company's util=MDU Resources Group Inc
+   W: In August 2024, the Company filed a request with the SDPUC seeking approval on an electric service agreement to provide up to 50 MW of electricity to a data center near Leola, South Dakota.
+K18 ameren 2026-09-28 8-K mw=6000 [not stated||] state=MO kind=large load; data centers not named in th whose=the company's util=Union Electric Co - (MO)
+   W: The 2026 IRP reflects forecasted energy demand growth assumptions for the preferred plan and high load growth scenarios ranging from approximately 
+K19 ppl 2026-11-06 8-K mw=11400 [under agreement|signed electric service agreements|the sentence] state=PA kind=large load; the sentence names data cent whose=the company's util=PPL Electric Utilities Corp
+   W: In Pennsylvania, PPL Electric Utilities' data center pipeline grew for the 11 th consecutive quarter to approximately 35.3 GW in advanced stages of planning, including 11.4 GW under signed electric service agreements and 8.5 GW under construction.
+K20 wec 2024-11-08 8-K mw=1800 [not stated||] state=WI kind=large load; data centers not named in th whose=the company's util=WEC Energy Group Inc
+   W: 12 Longer-Term Sales and Load Growth Remain Strong Wisconsin Segment Year-Over-Year 2027-2029 Electric 4.5%-5.0% Gas 0.7%-1.0% Sales Growth Forecast (weather-normalized) 2025-2029 adding 1,800 MWs (~20%) of electric demand
+K21 wec 2026-10-30 10-Q mw=3200 [not stated||] state=WI kind=data centers (the words before it) whose=the company's util=Wisconsin Electric Power Co
+   W: Microsoft has announced plans to invest over $20 billion in data centers in southeastern Wisconsin over the next several years, and we expect up to 3.2 GWs of load growth in the Milwaukee-to-Chicago corridor through 2031.
+K22 mdu 2023-08-03 10-Q mw=180 [under agreement|electric service agreement|the sentence before] state=ND kind=data centers (the words before it) whose=the company's util=MDU Resources Group Inc
+   CTX:  interim electric service agreement approved by the NDPSC, and on June 6, 2023, the NDPSC unanimously approved the Company's electric service agreement request.
+   W: At full capacity, the data center requires 180 megawatts of electricity, which is the equivalent of about 28 percent of the Company's generation portfolio.
+K23 northwestern 2026-05-27 8-K mw=1100 [under agreement|Development Agreement|the sentence] state=MT kind=large load; the sentence names data cent whose=the company's util=NorthWestern Energy Group Inc
+   W: y Load: 75 MW ramping to 150 MW ▪ Targeted Start Date: Late 2027 ▪ Agreement Status: Development Agreement ✓ Announced: July 30, 2025 ▪ Company: Quantica Infrastructure ▪ Study Load: 25 MW ramping to 1,100 MW ▪ Targeted Start Date: Early 2029 ▪ Agreement Status: Development Agreement Filed
+K24 southern 2025-10-30 10-Q mw=8000 [under agreement|have contracts with|the sentence] state= kind=large load; the text read before it name whose=the company's util=Southern Co
+   W: nto large contracts that support economic development and benefit existing customers; since 2023, the traditional electric operating companies have contracts with new customers covering approximately eight gigawatts of such electric load, with each contract individually representing a maximum annual electric load greater than 100 MWs, tha
+K25 ppl 2026-11-06 8-K mw=12800 [asked|opportunities|the sentence] state=KY kind=data centers (the words after it) whose=the company's util=PPL Corp
+   W: cky, the economic development pipeline in Louisville Gas and Electric and Kentucky Utilities' service territories grew to approximately 14.7 GW through 2032 at the end of the third quarter, including 12.8 GW associated with data center opportunities.
+K26 dte 2026-11-06 8-K mw=1000 [under agreement|approved and in plan|the sentence] state=MI kind=large load; the sentence names data cent whose=the company's util=DTE Energy Co
+   W: tal investment; termination fees combined with credit and collateral requirements protect existing customers Data center opportunities continue to progress Oracle 1.4 GW (approved and in plan) Google 1.0 GW (approved and in plan) Additional Pipeline 5-6 GW (upside to plan) • Contracts approved by the MPSC; demand expected to fully ramp by
+K27 aep 2025-06-09 8-K mw=20000 [not stated||] state= kind=large load; data centers not named in th whose=the company's util=American Electric Power Co Inc
+   W: More than 20 gigawatts of new power demand is expected across AEP's footprint by the end of the decade.
+K28 evergy 2026-08-06 10-Q mw=2600 [under agreement|ESAs|the sentence] state= kind=data centers (the words before it) whose=the company's util=Evergy Inc
+   W: In 2026, the Evergy Companies signed electric service agreements (ESAs) with multiple large load customers to serve data centers with a projected peak steady state load of approximately 2,600 MWs.
+K29 sempra 2025-05-08 8-K mw=156000 [asked|requests|the figure before it] state=TX kind=data centers (the words after it) whose=the company's util=Oncor Electric Delivery
+   W: As of March 31, 2025, Oncor's active LC&I interconnection queue had 506 requests, which included over 22 gigawatts of load from diverse industrial sectors and 156 gigawatts from data centers.
+K30 sempra 2026-02-26 8-K mw=3000 [asked|requests|the sentence] state=TX kind=not data centers (the label right before whose=the company's util=Oncor Electric Delivery
+   W: Government: 4 requests totaling to 14 MW; Utility: 90 requests totaling 3 GW. 3.
+K31 mdu 2026-08-06 10-Q mw=60 [in service|currently online|the sentence] state=ND kind=data centers (the words after it) whose=the company's util=MDU Resources Group Inc
+   W: Approximately 60 MW of the incremental data center load is currently online, with the remaining capacity available and awaiting Applied Digital's request 
+K32 cms 2026-04-28 8-K mw=110 [under agreement|signed |the sentence] state=MI kind=large load; the sentence names data cent whose=the company's util=CMS Energy Corp
+   W: Hemlock Semi - conductor Switch Data Center Ford Blue Oval (2% - 3%/ yr a ) Corning Inc. ~660 MW b ~100 MW b signed in 2025 450 MW Online b ~110 MW b signed YTD Sales Growth Cities on the Rise : #1 Grand Rapids, MI - as ranked by Linkedin 2025 U.S.
+K33 wec 2025-06-25 8-K mw=1800 [not stated||] state=WI kind=large load; the sentence names data cent whose=the company's util=WEC Energy Group Inc
+   W: 11 1,800 MW of Additional Demand through 2029 "The most important thing for people in Wisconsin to know is that we're fully on track with const
+K34 ameren 2025-05-05 10-Q mw=2300 [under agreement|Construction agreements|the sentence] state=MO kind=data centers (the words before it) whose=the company's util=Union Electric Co - (MO)
+   W: Construction agreements associated with new data centers representing a maximum of 2.3 gigawatts have been signed, subject to MoPSC approval of the modified rate structure.
+K35 cms 2025-10-30 8-K mw=450 [in service| a Online|the sentence] state=MI kind=large load; the sentence names data cent whose=the company's util=CMS Energy Corp
+   W: eline Data Centers Manufacturing Semi - conductor Advanced Final Stages 4 - 5 GW 1½ - 2 GW 1 - 2 GW Qualified Hemlock Semi - conductor Switch Data Center Ford Blue Oval (In Plan) 900 MW Corning Inc. ~450 MW a Online 100 MW signed YTD 100 MW signed YTD Announced on Q2 Call Presentation endnotes are included at the end of the presentation.
+K36 pseg 2025-08-05 8-K mw=9400 [asked|inquiries|the sentence] state=NJ kind=large load; the sentence names data cent whose=the company's util=Public Service Elec & Gas Co
+   W: These inquiries grew to over 9,400 megawatts as of June 30, 2025, up from 6,400 MW reported at the end of March, driven largely by existing and prospective data center c
+K37 wec 2026-11-06 8-K mw=1300 [not stated||] state=WI kind=data centers (the words after it) whose=the company's util=WEC Energy Group Inc
+   W: 13 Strong Regional Growth 1.3 GW of Demand Forecasted Through 2031 Vantage Data Centers is developing a large campus that will be part of OpenAI and Oracle's partners
+K38 dte 2025-10-30 8-K mw=1400 [under agreement|Executed 1.4 GW data center agreement|the sentence] state=MI kind=data centers (the words after it) whose=the company's util=DTE Energy Co
+   W: • Executed 1.4 GW data center agreement: The company recently finalized its first data center contract with a hyperscaler for 1.4 GW of load that will 
+K39 dte 2026-11-05 8-K mw=1000 [under agreement|agreement recently approved|the sentence] state=MI kind=large load; the text read before it name whose=the company's util=DTE Electric Company
+   W: mation regarding the reconciliation of operating earnings (non-GAAP) to reported earnings Proven execution with contracts that protect customers and drive growth 2.4 GW of executed agreements today ✓ 1.4 GW Oracle agreement approved and construction underway; expect load to ramp up in 2027 ✓ 1 GW Google agreement recently approved by MPSC
+K40 mdu 2026-02-20 10-K mw=50 [under agreement|electric service agreement|the sentence] state=SD kind=data centers (the words after it) whose=the company's util=MDU Resources Group Inc
+   W: In August 2024, the Company filed a request with the SDPUC seeking approval on an electric service agreement to provide up to 50 MW of electricity to a data center near Leola, South Dakota.
+K41 northwestern 2025-03-25 8-K mw=75 [asked|Letter of Intent|the sentence] state=MT kind=large load; the sentence names data cent whose=the company's util=NorthWestern Energy Group Inc
+   W: : Confidential Data Center Developer ▪ Load: 50 MW expected to grow to 250 MW ▪ Start Date: Mid-2027 ▪ Agreement Status: Letter of Intent ✓ Announced: December 19, 2024 ▪ Company: Atlas Power ▪ Load: 75 MW expected to grow to 150 MW ▪ Start Date: January 2026 ▪ Agreement Status: Letter of Intent (Existing transmission customer) ✓ Expect t
+K42 sempra 2026-02-26 8-K mw=38000 [asked|Active Requests Load|the figure before it] state=TX kind=large load; the sentence names data cent whose=the company's util=Oncor Electric Delivery
+   W: Sempra Texas | Oncor LC&I Demand Opportunity 1 Oncor LC&I queue nearly doubled year-over-year to 273 GW Active Requests Load 2026 RTP Load Data Center / IT 384 255 GW▪ At least 38 GW of large load currently expected to be included in Oil + Gas 114 4 GW 4 Oncor's 2026 RTP filing 2 Utility + Gover
+K43 dte 2026-07-28 8-K mw=6000 [asked|opportunities|the sentence] state=MI kind=large load; the text read before it name whose=the company's util=DTE Energy Co
+   W:  plan ✓ Affordability benefits could support potential rate case stay-out until at least 2028 Provides significant affordability benefits for existing customers Strong pipeline continues to advance 5-6 GW of additional opportunities ✓ 2 GW in advanced discussions; targeting additional agreement by end of 2026 ✓ 3-4 GW of additional pipeli
+K44 dte 2026-07-28 8-K mw=2000 [asked|discussions|the sentence] state=MI kind=large load; the text read before it name whose=the company's util=DTE Energy Co
+   W: Refer to the appendix for information regarding the reconciliation of operating earnings (non-GAAP) to reported earnings Proven execution with contracts that protect customers and drive growth 2.4 GW of executed agreements today ✓ 1.4 GW Oracle agreement approved and in plan ✓ 1 GW Google agreement in MPSC approval process; provide
+K45 wec 2025-01-06 8-K mw=1800 [not stated||] state=WI kind=large load; data centers not named in th whose=the company's util=WEC Energy Group Inc
+   W: 11 Longer-Term Sales and Load Growth Remain Strong Wisconsin Segment Year-Over-Year 2027-2029 Electric 4.5%-5.0% Gas 0.7%-1.0% Sales Growth Forecast (weather-normalized) 2025-2029 adding 1,800 MWs (~20%) of electric demand
+K46 mdu 2024-11-07 10-Q mw=50 [under agreement|electric service agreement|the sentence] state=SD kind=data centers (the words after it) whose=the company's util=MDU Resources Group Inc
+   W: On August 5, 2024, the Company filed a request with the SDPUC seeking approval on an electric service agreement to provide up to 50 megawatts of electricity to a data center near Leola, South Dakota.
+K47 aep 2025-07-30 8-K mw=24000 [under agreement|Customer agreements|the sentence] state= kind=large load; data centers not named in th whose=the company's util=American Electric Power Co Inc
+   W: • Customer agreements are secured for 24 gigawatts of new load by end of decade, up from 21 gigawatts.
+K48 ameren 2025-11-06 10-Q mw=2500 [not stated||] state= kind=large load; data centers not named in th whose=the company's util=Ameren Corp
+   W: • estimated total load growth of 1.5 gigawatts by 2032 and 2.5 gigawatts by 2040;
+K49 nextera 2026-05-18 8-K mw=130000 [asked|opportunity|the sentence] state= kind=data centers (the words after it) whose=another body's, by the sentence: NextEra util=Florida Power & Light Co
+   W:  through 2032; Dominion Energy ESA of 10.4 GW as of March 31, 2026, less ~6 GW coin cid ent demand in forecast through 2032; "+" represents additional data center opportunities materializing from the 130+ GW data center opportunity 24 NextEra Energy + Dominion Energy World leader in storage World leader in renewables U.S. leader in gas - 
+K50 dte 2026-03-23 8-K mw=5000 [asked|Pipeline|the figure before it] state=MI kind=large load; the sentence names data cent whose=the company's util=DTE Energy Co
+   W:  to 3 years • Load ramp supported by existing capacity and new energy storage investments; nearly $2 billion storage investment in plan • 19-year power supply agreement with minimum monthly charges; 15-year energy storage contract covers capital investment; termination fees combined with credit and collateral requirements protect existing
+K51 dte 2026-05-15 8-K mw=3000 [asked|opportunities|the figure before it] state=MI kind=large load; the sentence names data cent whose=the company's util=DTE Energy Co
+   W: Refer to the appendix for information regarding the reconciliation of operating earnings (non-GAAP) to reported earnings 2026 2027 2028 2029 2030 $7.73 Additional data center opportunities (above the approved 1.4 GW Oracle agreement) provide upside to plan (operating EPS1 guidance) 
+K52 centerpoint 2026-07-28 8-K mw=17000 [asked|submitted|the sentence] state=TX kind=large load; data centers not named in th whose=the company's util=CenterPoint Energy Inc
+   W: The company also announced that it submitted over 17 gigawatts of large load projects through ERCOT's Batch Zero process, of which approximately 14 gigawatts are expected to be eligible as b
+K53 dte 2026-11-05 10-Q mw=1000 [under agreement|data center agreement|the sentence] state=MI kind=data centers (the words after it) whose=the company's util=DTE Electric Company
+   W: In March 2026, DTE Electric entered into a 1.0 gigawatt data center agreement.
+K54 sempra 2026-02-26 8-K mw=255000 [asked|requests|the sentence] state=TX kind=data centers (the words after it) whose=the company's util=Oncor Electric Delivery
+   W: Those requests include approximately 255 gigawatts from data centers and over 18 gigawatts of load from various other industrial sectors, demonstrating broad-based industrial gr
+K55 pseg 2025-04-30 8-K mw=6400 [asked|inquires|the sentence] state=NJ kind=large load; data centers not named in th whose=the company's util=Public Service Elec & Gas Co
+   W: er 30% system wide commitments from January 2025 to June 2027 to be spent over a since 2018 through GSMP six-year period • PSE&G large load inquires for new service connections increased to more than 6,400 megawatts as of March 31, 2025 • In March, PSE&G issued $400 million of 5.05% Secured Medium-Term Notes due March 2035 and $500 millio
+K56 firstenergy 2026-07-28 8-K mw=6400 [under agreement|Contracted|the sentence] state= kind=large load; the text read before it name whose=the company's util=FirstEnergy Corp
+   W: otable Increases vs. 1Q26: MD Contracted +1,365 MW PA Total +2,195 MW Potential Additions (Not in Pipeline) Load Studies (1) 101 GW OH PA MD WV NJ Total Demand 24.8 GW +30% vs. 1Q26 Contracted Demand 6.4 GW +50% vs. 1Q26 OH Total +1,550 MW
+K57 firstenergy 2026-06-01 8-K mw=1350 [under agreement|Contracted|the sentence] state= kind=data centers (the words before it) whose=the company's util=FirstEnergy Corp
+   W: racted Pipeline 19,125 11,685 FE: Cumulative Data Center Demand We are uniquely positioned to take advantage of data center growth, both in our service territory and across the region (MW) Additional 1.35 GWs of Contracted demand by 2035 up 32% since 1Q26 (4.3 GW) and nearly doubled since Feb. 2025 (2.9 GW) - Contracted represents a contr
+K58 sempra 2025-11-05 8-K mw=16000 [asked|requests|the sentence before] state=TX kind=not data centers (the words after it: ot whose=the company's util=Oncor Electric Delivery
+   CTX: cor's active large commercial and industrial interconnection queue included over 600 requests - an increase of about 60% as compared to the same time last year.
+   W: These include approximately 210 gigawatts from data centers and over 16 gigawatts of load from other industrial sectors, signaling broad-based growth across Oncor's service territory.
+K59 ameren 2026-05-08 10-Q mw=2500 [not stated||] state= kind=large load; data centers not named in th whose=the company's util=Ameren Corp
+   W: • estimated total load growth of 1.5 gigawatts by 2032 and 2.5 gigawatts by 2040;
+K60 centerpoint 2026-10-27 8-K mw=2000 [asked|Eligible|the figure before it] state= kind=large load; data centers not named in th whose=the company's util=CenterPoint Energy Inc
+   W: CATEGORY MIX Share of Batch Zero submissions 55% 15% 30% Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~2 GWs Incremental Demand(4) ~5 GWs +2 GWs Distribution & lower voltage transmission growth 2030E load
