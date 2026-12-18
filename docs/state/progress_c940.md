@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 07:14 UTC: C940-737: eye read 455 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-101's row stands; next `bash runs/c940/eye_draw.sh 456 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `lx` next.
 - 07:13 UTC: C940-736: eye read 454 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-101's row stands; next `bash runs/c940/eye_draw.sh 455 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `lw` next.
 - 07:12 UTC: C940-735: eye read 453 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-101's row stands; next `bash runs/c940/eye_draw.sh 454 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `lv` next.
 - 07:11 UTC: C940-734: eye read 452 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-101's row stands; next `bash runs/c940/eye_draw.sh 453 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `lu` next.
