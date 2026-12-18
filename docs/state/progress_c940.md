@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 08:58 UTC: C940-852: eye read 561 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-102's row stands; next `bash runs/c940/eye_draw.sh 562 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `pz` next; the next quote probe starts at C940-852 (`review_quotes.py --first 852`).
 - 08:57 UTC: C940-851: quote probe over C940-848 to 850, 53 of 53 found. If this window stops here: C940-102's row stands; next `bash runs/c940/eye_draw.sh 561 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `py` next; the next quote probe starts at C940-852.
 - 08:57 UTC: C940-850: eye read 560 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-102's row stands; next `bash runs/c940/eye_draw.sh 561 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `py` next; then a quote probe from C940-848 (`review_quotes.py --first 848`).
 - 08:56 UTC: C940-849: eye read 559 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-102's row stands; next `bash runs/c940/eye_draw.sh 560 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `px` next; then a quote probe from C940-848 (`review_quotes.py --first 848`).
