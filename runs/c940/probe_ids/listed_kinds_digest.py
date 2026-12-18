@@ -196,7 +196,8 @@ for r in rows:
 print("# Kept rows settled right or not sure by hand")
 print()
 print("A first pass that would mark one of these a Known limit, or right while a question is open, "
-      "reads its rule here. Rows settled right or not sure by eye reads alone are not listed.")
+      "reads its rule here. Rows settled right by eye reads alone are not listed; those settled not sure "
+      "by eye reads alone are in the last part.")
 print()
 for verdict in ("right", "not sure"):
     groups = by_verdict[verdict]
@@ -208,3 +209,16 @@ for verdict in ("right", "not sure"):
             if k <= 12:
                 print(covers_line(slug, ("v", verdict, rule)))
     print()
+
+# Since C940-670: rows settled not sure by eye reads alone. Eye read 398 met one of them, AES's
+# 10-Q copy of its 310 MW (1 August 2024), whose 8-K copy of that day is on the not-sure list by
+# hand above; the first pass read it under Q6 with no key on a list. Each is listed here with its
+# key, so the lookup of runs/c940/probe_ids/eye_keys.py finds it.
+eye_ns = [r for r in rows if r["verdict"] == "not sure" and not re.sub(r"\s+", " ", r["basis"]).strip().startswith("settled by hand: ")]
+print(f"# Kept rows settled not sure by eye reads alone ({len(eye_ns)})")
+print()
+print("The eye reads agreed on each; no rule is worded. A first pass reads the open question its figure falls under.")
+print()
+for r in sorted(eye_ns, key=lambda r: (r["slug"], r["filed"])):
+    print(f"- {r['slug']}: {written.get(r['event_id'], r['mw'] + ' MW')} ({r['filed']} {form_of.get(r['event_id'], '')})")
+print()

@@ -217,7 +217,7 @@ From `docs/state/c940/settled_dropped.csv`: 12 dropped sentences settled by hand
 
 # Kept rows settled right or not sure by hand
 
-A first pass that would mark one of these a Known limit, or right while a question is open, reads its rule here. Rows settled right or not sure by eye reads alone are not listed.
+A first pass that would mark one of these a Known limit, or right while a question is open, reads its rule here. Rows settled right by eye reads alone are not listed; those settled not sure by eye reads alone are in the last part.
 
 ## right (9)
 
@@ -241,4 +241,11 @@ A first pass that would mark one of these a Known limit, or right while a questi
   - covers: 310 MW (2024-08-01 8-K, AES Corp, OH); 310 MW (2025-02-28 8-K, AES Corp, OH); 310 MW (2025-03-11 10-K, AES Corp, OH)
 - nextera, 1: Q5 is open: NextEra's 16.5 GW
   - covers: 16.5 GW (2026-10-21 8-K, NextEra Energy Inc, no state)
+
+# Kept rows settled not sure by eye reads alone (2)
+
+The eye reads agreed on each; no rule is worded. A first pass reads the open question its figure falls under.
+
+- aes: 310 MW (2024-08-01 10-Q, AES Corp, OH)
+- northwestern: 200 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT)
 
