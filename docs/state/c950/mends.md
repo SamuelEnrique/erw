@@ -268,3 +268,110 @@ suite was not run (the chain's rule).
 - **One row is a project, not a company** (Plaquemines Expansion in LNG), because an early try's table listed it. It is
   kept, with every cell a gap, so that nothing a try named is dropped silently; a person may strike it. 14 companies in
   all have all three cells empty.
+
+## Part D, mend 3: the year's events and laws of each niche, in the store (session 28003)
+
+**Seen.** The diagnosis's third mend: a list of the year's events and laws for the six niches that have none, each
+event followed to its present state and not to its first headline (its faults 3 and 8, which held the score down in 35
+of the 64 verdicts). Only LNG, time to connect and curtailment have an events store. Chain 945 coded 395 such faults
+(EVENT, LAW, STALE); 13 of them name a held grid beside a number and are not copied, 382 are kept
+(`docs/state/c950/event_faults_c945.json`: EVENT 212, LAW 113, STALE 57). As with the companies, each try found its
+events again from nothing: of the 194 events the nine lists now hold, 106 are absent from the niche's last try.
+
+**Already on main, not done twice.** Chain 905's events stage (`warehouse/thesis/events.py`) and its three stores, read
+by a run with `run.py --events-from`; its leads file (`events.py --leads-file`). Chain 930 tells each regulatory event
+both in the twelve months and under Policy (chain 875's design). No niche outside the three had a list, and no list
+said where an event stands today. This part adds both, and changes no line of the stage.
+
+**Change.**
+
+- `warehouse/thesis/year_list.py`: the schema (version 1, in its docstring) and the validator. A list is one JSON file
+  a niche, `warehouse/thesis/lists/events/<key>.json`, in the events store's own form (same version, same thirteen
+  kinds, same fields), so `events.load_store` reads it as it is. Each event adds: `law` (a law, a rule or an order),
+  the held document it was read in (`from`), that document's words (`said`), every held document that tells it
+  (`told_in`), and its present `state`: `final` (its own words tell a done act; the word is kept), `followed` (a later
+  held line on the same matter: its date, sentence, document and pages), `open` (its own words leave it open; the word
+  is kept) or `not known`. An open or not known event must be in the list's `gaps`, or the list does not validate.
+  With `held`, the validator opens the document an event names and refuses an event whose words do not stand there or
+  whose page no document that tells it cites; the same for a later line. No pitchbook.com page is accepted.
+- `warehouse/thesis/eval/year_lists.py`: the builder. It reads, newest first, the final packet of a store where there
+  is one (`docs/state/c930/packets/final/<key>.md`: the store's events with their ranks and the passages it held), then
+  each stored try's twelve months and Policy rows. One event told twice is one: by the stage's own rule
+  (`events.same_event`), by an order or notice number in common, by the same agency and a name in common on the same
+  day, or by the same written date and three plain words in common where neither side names a project of its own.
+  A line is left out with its reason as the stage leaves one out: no page, no primary page, a date outside the twelve
+  months. A report's sentence is never put down as a page's passage: a page a report cites carries
+  `passages: []` and "cited by <report>; its passage is not held here". Only the three packets give passages.
+- The present state is read off held words only, by rule: the list of words is in the builder, the word each state was
+  read off is kept beside it. A law, a rule or an order is open where it is proposed, in draft, under appeal or only
+  applied for, and final where its words say it was made.
+- `warehouse/thesis/lists/events/<key>_leads.txt`: each list's gaps as a leads file the stage reads
+  (`events.py --leads-file`): one line for each open or not known event ("What became, by today, of this event of
+  ..."), one for each event a report tells from a page the stage does not count as primary, and the readers' lines.
+  182 lines over the nine niches. A lead is not a fact: an event joins a store only from a page the stage reads.
+
+**What the nine lists hold** (`python warehouse/thesis/eval/year_lists.py`; line by line in
+`docs/state/c950/year_gaps.md`). LNG first, then the six with no store, then the two that have one:
+
+| Niche | Events | Laws, rules, orders | With the page's passages | Final | Followed | Gap: open | Gap: not known | Readers' leads | Left out | Not in the last try |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 01 LNG export terminals (store) | 40 | 20 | 28 | 27 | 2 | 11 | 0 | 11 | 6 | 19 |
+| 02 Leaving the queue | 9 | 4 | 0 | 7 | 1 | 1 | 0 | 5 | 7 | 3 |
+| 03 EV fast charging | 20 | 8 | 0 | 14 | 0 | 5 | 1 | 19 | 9 | 10 |
+| 04 Renewable natural gas | 21 | 9 | 0 | 15 | 0 | 4 | 2 | 10 | 5 | 11 |
+| 05 Geothermal | 24 | 8 | 0 | 24 | 0 | 0 | 0 | 20 | 7 | 15 |
+| 08 Wood pellets | 4 | 0 | 0 | 3 | 0 | 1 | 0 | 16 | 3 | 0 |
+| 09 Uranium and enrichment | 18 | 10 | 0 | 12 | 2 | 3 | 1 | 11 | 7 | 8 |
+| 06 Time to connect (store) | 26 | 15 | 16 | 21 | 1 | 4 | 0 | 4 | 12 | 18 |
+| 07 Curtailment (store) | 32 | 13 | 18 | 26 | 1 | 5 | 0 | 14 | 4 | 22 |
+| **All nine** | **194** | **87** | **62** | **149** | **7** | **34** | **4** | **110** | **60** | **106** |
+
+The six niches that had no list now hold 96 events, 39 of them laws, rules or orders. Every event's words stand in the
+held document it names, and every page is one a document that tells the event cites (`--check`, exit 0). The 60 lines
+left out: 34 with no primary page by the stage's rule, 15 that name a held grid beside a figure (queue 3, time to
+connect 11, curtailment 1; their sentences are not written down), 7 that cite no page, 4 dated outside the twelve months.
+
+**LNG.** 40 events: the store's 28, with its ranks and passages, and 12 more from the five stored tries. Gaps: 11 left
+open by their own words and followed by nothing held, among them the force majeure of 4 March and the attack on Ras
+Laffan of 18 March (the diagnosis: "the year's main event told only to March"), four final investment decisions (SPL
+Expansion, Delfin, Commonwealth, CP2 Phase 2), FERC's proposed blanket authorization, XRG's purchase at Rio Grande and
+the Delfin pipeline rupture. The readers' 11 leads name the same matter (where Hormuz and Ras Laffan stand in December,
+the Lake Charles suspension, QatarEnergy's agreements). Left out, and a lead: the EU's regulation on Russian gas,
+which the reports tell from EU pages the stage does not count as primary.
+
+**Tests.** `tests/test_session28003_year_list.py`, 43 tests: the schema (13), against a held document (5), the
+builder's rules (8), the nine lists (12: sound against the held documents, equal to what the builder makes, the
+counts, the stage's loader keeps every event in order, every date inside the twelve months, every page's primary kind
+as the stage gives it, a passage only from a packet, no held grid's figure in a list, a leads file or the gaps page,
+LNG's own cases), for the run (5: each leads file is what `leads_lines` makes and parses with the stage's reader; the
+stage's `register` offers a writer the events of a list with no model call). With the 28 thesis test files and
+sessions 28000 to 28002: 939 passed, 9 skipped, exit 0. The whole suite was not run (the chain's rule).
+
+**For Samuel's ruling.**
+
+1. **No run reads the lists yet, and there are two ways it could.** `run.py --events-from
+   warehouse/thesis/lists/events/<key>.json` costs nothing and works on the loader today: on 1 January the stage's
+   `register` would offer 190 of the 194 events (four fall outside the twelve months by then). For the six niches that
+   path is second-hand: each sentence is a stored report's, with a page's address and no passage, and I have not run a
+   report from it, so I do not know what the number check does with a source that holds no passage.
+   `events.py --leads-file <key>_leads.txt` is the first-hand path: the stage searches and reads each lead and keeps
+   only what a page says. It is paid. My recommendation: the leads file for the paid run, and the list afterwards as
+   the check of what the new store lacks.
+2. **"Final" means the sentence tells a done act, not that the matter is closed.** An issued order, a signed contract
+   and a closed round are final; a final investment decision is open, because building follows it. The state is a
+   reading by rule, and the word it was read off is kept. The 7 "followed" pairs are made by rule and listed in
+   `year_gaps.md` for a reader to confirm (two of LNG's pair a CP2 notice with the court's ruling on CP2's
+   authorization: the same project, not the same docket).
+3. **Rank 3 where no stage ranked.** An event read from a report has rank 3; only the three packets carry the
+   stage's ranks. The six niches' lists are therefore all rank 3.
+4. **Some events are still listed twice.** The merge joins only what a rule is sure of. By eye at least six pairs
+   remain: a court's judgment of 23 January and the Utah lease sale told by a title and by a sentence, DOE's 21
+   projects of 21 September, the 45Z proposal of 3 and 4 February, 45ZCF-GREET of June, FERC's order of 18 December
+   2025. A reader's pass over `year_gaps.md` would find them faster than more rules.
+5. **The held grids thin two lists.** 15 lines and 13 readers' lines name a held grid beside a figure and are not
+   written down in this public repository, nor is any such title or passage. The queue and time-to-connect lists
+   lack exactly those events. The stage's own store, in the bucket, is where they belong.
+6. **34 lines have no primary page by the stage's rule** (trade press, a company's page not matched to a party, EU
+   pages). Each is a lead line asking for a primary page. Whether an EU institution's page should count as primary
+   for the EU's own law is a question for `events.primary_kind`, which this chain did not change.
+7. **51 of the 299 page addresses are sec.gov's**, as the stored reports cite them. This chain requested none.
