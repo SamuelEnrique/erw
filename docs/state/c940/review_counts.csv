@@ -225,6 +225,8 @@ eye184: kept rows right,45 of 60,"runs/c940/eye184/kept_60.csv, verdict == right
 eye184: dropped sentences right,59 of 60,"runs/c940/eye184/dropped_60.csv, verdict == right, of those judged"
 eye185: kept rows right,45 of 60,"runs/c940/eye185/kept_60.csv, verdict == right, of those judged"
 eye185: dropped sentences right,59 of 60,"runs/c940/eye185/dropped_60.csv, verdict == right, of those judged"
+eye186: kept rows right,42 of 60,"runs/c940/eye186/kept_60.csv, verdict == right, of those judged"
+eye186: dropped sentences right,58 of 60,"runs/c940/eye186/dropped_60.csv, verdict == right, of those judged"
 eye19: chain 900's readers' rows right,35 of 38,"runs/c940/eye19/kept_c900.csv, verdict == right, of those judged"
 eye2: kept rows right,36 of 60,"runs/c940/eye2/kept_60.csv, verdict == right, of those judged"
 eye2: dropped sentences right,59 of 60,"runs/c940/eye2/dropped_60.csv, verdict == right, of those judged"
