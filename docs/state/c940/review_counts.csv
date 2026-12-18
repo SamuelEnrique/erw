@@ -632,6 +632,8 @@ eye369: kept rows right,43 of 60,"runs/c940/eye369/kept_60.csv, verdict == right
 eye369: dropped sentences right,59 of 60,"runs/c940/eye369/dropped_60.csv, verdict == right, of those judged"
 eye37: kept rows right,57 of 60,"runs/c940/eye37/kept_60.csv, verdict == right, of those judged"
 eye37: dropped sentences right,60 of 60,"runs/c940/eye37/dropped_60.csv, verdict == right, of those judged"
+eye370: kept rows right,42 of 60,"runs/c940/eye370/kept_60.csv, verdict == right, of those judged"
+eye370: dropped sentences right,59 of 60,"runs/c940/eye370/dropped_60.csv, verdict == right, of those judged"
 eye38: kept rows right,59 of 60,"runs/c940/eye38/kept_60.csv, verdict == right, of those judged"
 eye38: dropped sentences right,60 of 60,"runs/c940/eye38/dropped_60.csv, verdict == right, of those judged"
 eye39: kept rows right,59 of 60,"runs/c940/eye39/kept_60.csv, verdict == right, of those judged"
