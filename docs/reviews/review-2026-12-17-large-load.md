@@ -40,7 +40,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## 00:21 UTC
 
 - **C940-435, eye read 193 (table138, seed 94193; `runs/c940/eye193/`), both sides read blind (`close.out`): no change.**
-  - Kept, first pass: 60 of 60 as settled, no difference. After the full read: 49 right, 7 Known limits, 4 not sure (Q4 4). The 7 Known limits are each listed: WEC's copies with no state (Cloverleaf, Port Washington, Vantage); a NorthWestern slide with no state; Black Hills's 2022 option to 75 MW (C940-191); the merger deck's template 130+ GW (C940-175); DTE's 4 GW reading "discussions" (28 September 2026). WEC's 10-Q of 30 October 2026, "we expect up to" 3.2 GW in southeastern Wisconsin, WI, is right: the listed limit is the deck's footnote (C940-316), not this sentence.
+  - Kept, first pass: 60 of 60 as settled, no difference. After the full read: 49 right, 7 Known limits, 4 not sure (Q4 4). The 7 Known limits are each listed: WEC's copies with no state (Cloverleaf, Port Washington, Vantage); a NorthWestern slide with no state; Black Hills's 2022 option to 75 MW (C940-191); the merger deck's template 130+ GW (C940-175); DTE's 4 GW reading "discussions" (28 September 2026). WEC's 10-Q of 30 October 2026, "we expect up to 3.2 GWs of load growth in the Milwaukee-to-Chicago corridor through 2031" after Microsoft's plans "in southeastern Wisconsin", WI, is right: the listed limit is the deck's footnote (C940-316), not this sentence.
   - Dropped, read blind: 60 of 60 as settled; 59 right and 1 listed Known limit, TEP's second site's "500 MW to 700 MW" in Fortis's report of 1 August 2025.
   - Settled, unchanged: 751 rows, 575 right, 129 Known limits, 47 not sure; dropped, 607 sentences in 9,856 reads.
 
