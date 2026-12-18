@@ -399,10 +399,11 @@ His words: "We were not selected to SCV. We do not need the freeze anymore. We c
 - 20:23 **AF5 landed**: its merge job's third try merged `593888a38` at 20:15 (run 50371979044), Vercel success 20:18, `c900-after-land49` against `c900-before-land49`: **0 differences**. Every row the plan allows today has landed. **The last landing**: `task/c900-land-50` at `0297165bf` (erw-land6, main 593888a38 merged): the review page `docs/reviews/review-2026-12-18-landed.md` in full (sections 2 to 8) and C940-104, C945-1 marked landed; 460 test files that read landing and review files pass (2,815). Gate launched (runs/c900/gate50.log, port 4919, lock c900-l50).
 - 20:49 The review page's gate in its suite (lock since 20:23). The data machine's run still holds the data lock (since 17:44).
 - 21:16 **The review page's gate passed** on `0297165bf` (suite 14,841 OK, 675 skipped; check_values with the 7 floors, cv_diff 0; routes, cross-checks, CSP 0; released 21:14); its worktree removed (C 23.0 GB free). Main merged again (no change), the diff its 2 files; before snapshot `c900-before-land50`; **pushed 21:15** as task/c900-land-50.
+- 21:45 **The review page landed**: merge `eba7779ce` at 21:42 (run 50389907657), Vercel success 21:45, `c900-after-land50` against `c900-before-land50`: **0 differences**. Samuel's list of 18 December is done. Left: the IEA prune of his word of 17 December, after the data machine's run (in dm_predict since 20:13, lock held since 17:44).
 
 ## If this window stops here (kept current)
 
 1. Landed on 18 December: links end (7c2a00f40), freezes end (452b861b2), C940-104 (7056f6d9b), C945-1 (70a695561), AF4 (e5c15fea0), AF1+AF2+AF3+AF6 (02ad7fd77, migration 043 applied), AF12 (7d15909fa), AF5 (593888a38). Every one: 0 differences.
-2. The last landing: the review page on `wip/c900-land50` / `task/c900-land-50` (erw-land6, 0297165bf). Gate passed; pushed 21:15 as task/c900-land-50 (before snapshot c900-before-land50). Watch the run (re-run a merge job that fails at checkout), at Vercel success take `c900-after-land50` and compare.
+2. The review page landed (eba7779ce, 0 differences).
 3. The IEA prune (Samuel's word of 17 December): after the data machine's run releases the data lock, `runs/c900/sources_diff.py`; if only the IEA row differs, `load.py --prune` under the data lock, then the live-set load, with snapshots; otherwise change nothing and write what was found here.
 4. Then stop: everything else is held (Part 2 to 21 December, AF7 and AF8 for Samuel's yes, Part 1's six questions, chain 940's Q1 to Q7).
