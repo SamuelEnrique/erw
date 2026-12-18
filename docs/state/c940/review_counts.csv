@@ -231,6 +231,8 @@ eye187: kept rows right,46 of 60,"runs/c940/eye187/kept_60.csv, verdict == right
 eye187: dropped sentences right,60 of 60,"runs/c940/eye187/dropped_60.csv, verdict == right, of those judged"
 eye188: kept rows right,44 of 60,"runs/c940/eye188/kept_60.csv, verdict == right, of those judged"
 eye188: dropped sentences right,60 of 60,"runs/c940/eye188/dropped_60.csv, verdict == right, of those judged"
+eye189: kept rows right,41 of 60,"runs/c940/eye189/kept_60.csv, verdict == right, of those judged"
+eye189: dropped sentences right,58 of 60,"runs/c940/eye189/dropped_60.csv, verdict == right, of those judged"
 eye19: chain 900's readers' rows right,35 of 38,"runs/c940/eye19/kept_c900.csv, verdict == right, of those judged"
 eye2: kept rows right,36 of 60,"runs/c940/eye2/kept_60.csv, verdict == right, of those judged"
 eye2: dropped sentences right,59 of 60,"runs/c940/eye2/dropped_60.csv, verdict == right, of those judged"
