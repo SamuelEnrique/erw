@@ -8,10 +8,11 @@ API called, no paid report run). Stop: 13:30 PST (21:30 UTC) on 18 December 2026
 
 **If this window stops here:** all four parts are finished, tested and pushed: Part A (mend 2, the empty lines), Part B
 (mend 5, the rule for the money section), Part C (mend 1, the company list of each niche) and Part D (mend 3, the year's
-events and laws of each niche, LNG first, with each list's gaps as a leads file). Rows C950-1 to C950-4 of
+events and laws of each niche, LNG first, with each list's gaps as a leads file). Rows C950-1 to C950-5 of
 `docs/state/landing_request_window1.md` on this branch, their records in `docs/state/c950/mends.md`, the gaps by niche in
 `docs/state/c950/company_gaps.md` and `docs/state/c950/year_gaps.md`. The page for Samuel is written:
-`docs/reviews/review-2026-12-18-thesis-mends.md` (LNG first on 1 January). No run reads the company lists or the year lists yet (the first point
+`docs/reviews/review-2026-12-18-thesis-mends.md` (LNG first on 1 January). A check for after a run is added
+(`warehouse/thesis/eval/after_run.py`, session 28004, row C950-5). No run reads the company lists or the year lists yet (the first point
 for Samuel under Parts C and D).
 
 | UTC | Session | Step |
@@ -26,4 +27,6 @@ for Samuel under Parts C and D).
 | 13:05 | 28003 | Part D's record in `docs/state/c950/mends.md` (seven points for Samuel's ruling); row C950-4 |
 | 13:06 | 28003 | `docs/reviews/review-2026-12-18-thesis-mends.md`: what each mend changes, its test counts (29, 37, 49, 43 then; thesis tests 939 pass, 9 skipped then), the gaps still open by niche, and LNG as the niche to run first on 1 January |
 | 13:13 | 28003 | A reader's pass by hand over the year lists (`warehouse/thesis/lists/events/by_hand.json`: 7 pairs of held lines joined as one event, 5 of the rule's 7 followed pairs undone, each with its reason) and the day each page was read, as a held document gives it (265 of 295 pages). Read in the code, not run: a run from a list (`--events-from`) checks figures against passages the six niches' lists do not hold. The lists now: 187 events, 82 laws, rules or orders, 39 gaps. `tests/test_session28003_year_list.py` 46 pass; thesis tests 942 pass, 9 skipped. Pushed at f859f35f5 |
-| 13:16 | 28003 | Part D's record, row C950-4 and the review page brought to the final lists (187 events; tests 29, 37, 49, 46; 942 pass) |
+| 13:15 | 28003 | Part D's record, row C950-4 and the review page brought to the final lists (187 events; tests 29, 37, 49, 46; 942 pass) |
+| 13:20 | 28004 | Session 28004 checked free (no commit on any branch names it). `warehouse/thesis/eval/after_run.py`: a finished report held against the niche's company list and year list, no model, nothing written; on the nine last stored tries 61 of 151 companies absent, 94 of 187 events not told. `tests/test_session28004_after_run.py` 15 pass; thesis tests 957 pass, 9 skipped. Pushed at 200b3255d |
+| 13:22 | 28004 | Its record in `docs/state/c950/mends.md`, row C950-5, the review page and this file |

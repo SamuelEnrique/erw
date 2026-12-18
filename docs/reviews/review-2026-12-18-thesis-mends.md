@@ -2,7 +2,7 @@
 
 For Samuel. Internal. Branch `wip/c950-thesis` only: nothing landed, nothing deployed, no file under `site/` changed, no
 model called (USD 0), no request to sec.gov or a paused publisher. Four mends of
-`docs/reviews/thesis-diagnosis-2026-12-17.md`, in the order asked. Each is a row, C950-1 to C950-4, in
+`docs/reviews/thesis-diagnosis-2026-12-17.md`, in the order asked, and one check for after a run. Each is a row, C950-1 to C950-5, in
 `docs/state/landing_request_window1.md` on this branch, not requested of any window. The full record, with the points
 for your ruling under each part, is `docs/state/c950/mends.md`.
 
@@ -15,7 +15,8 @@ for your ruling under each part, is `docs/state/c950/mends.md`.
 | C | 1, the company list | `warehouse/thesis/company_list.py` (schema, validator) and nine lists in `warehouse/thesis/lists/companies/`: status, owner, latest round with date and page, or "no round applies"; the owner of each plant a report counts. Filled only from the stored reports | 151 companies, 136 statuses, 34 owners, 23 rounds, 88 with no round applying, 48 plants. 113 cells empty and listed, never guessed. The last tries' tables lack 61 companies an earlier try had | 49 |
 | D | 3, the year's events and laws | `warehouse/thesis/year_list.py` (schema, validator) and nine lists in `warehouse/thesis/lists/events/`, in the events store's own form, each event with its present state: final, followed, open or not known. LNG first, then the six niches that had no list. Each list's gaps are also a leads file for the events stage | 187 events, 82 laws, rules or orders (the six: 90 and 35). 145 final, 3 followed, 39 with no present state held. 100 of the 187 are absent from their niche's last try | 46 |
 
-The four sessions' tests: 161. With the 28 thesis test files: **942 passed, 9 skipped, exit 0** on the portable laptop.
+The five sessions' tests: 176 (the four mends 161, the check for after a run 15). With the 28 thesis test files:
+**957 passed, 9 skipped, exit 0** on the portable laptop.
 The whole suite was not run (the chain's rule); the gate runs it.
 
 ## What is live in a run, and what is not
@@ -25,6 +26,11 @@ The whole suite was not run (the chain's rule); the gate runs it.
   and Part D point 1). For Part D the free path (`run.py --events-from` a list) is second-hand for the six niches: a
   stored report's sentence with a page's address and no passage, and by the code I expect its figures to fail the
   run's number check. The first-hand path is the leads file (`events.py --leads-file`), which is paid.
+- **One command works on 1 January whatever you rule.** `python warehouse/thesis/eval/after_run.py --key lng --report
+  <the report>` holds a finished report against both lists, with no model: the companies its table lacks, the events
+  of the year it does not tell, each with its present state, and its lines the store does not hold yet. On the nine
+  last stored tries it finds 61 of 151 companies absent and 94 of 187 events not told. A match is by rule: it is a
+  reader's work list, not a verdict.
 
 ## The gaps still open, by niche
 

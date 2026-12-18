@@ -388,3 +388,44 @@ not run (the chain's rule).
    pages). Each is a lead line asking for a primary page. Whether an EU institution's page should count as primary
    for the EU's own law is a question for `events.primary_kind`, which this chain did not change.
 8. **51 of the 295 page addresses are sec.gov's**, as the stored reports cite them. This chain requested none.
+
+## After a run: a report held against the two lists (session 28004)
+
+Not one of the diagnosis's mends: the check that makes Parts C and D usable on 1 January whatever is ruled on wiring.
+
+- `warehouse/thesis/eval/after_run.py --key <key> --report <PATH>` takes a finished report (a stored `.md`, or the
+  tool's own `.json`) and prints, with no model and nothing written: the list's companies the report's table lacks,
+  the blank cells the list fills and the plants whose owner the table lacks (`company_list.check_report`); which of the
+  year list's events the report tells and which it does not, each with its present state; the events it tells that
+  have no present state in the list ("read what the report now says of each"); and the report's lines the list does
+  not hold, which are new to the store and are read into it by the events stage, not by this script.
+- A report's line tells one event: the same sentence, a sentence the reader's pass joined to it, or one event by the
+  builder's rules. A match is by rule, so a line the rule misses is printed as not told: the page is a reader's work
+  list, not a verdict. A line that names a held grid beside a figure is counted and not printed.
+- With no argument it prints the nine last stored tries as a table:
+
+| Niche | Last try | Companies in the list | Absent from its table | Blank cells the list fills | Plants' owners its table lacks | Events in the list | Told | Not told | Its lines the list does not hold |
+|---|---|---|---|---|---|---|---|---|---|
+| 01 LNG export terminals | lng_try5 | 24 | 8 | 0 | 1 | 40 | 21 | 19 | 0 |
+| 02 Leaving the queue | queue_try3 | 12 | 2 | 0 | 0 | 9 | 6 | 3 | 0 |
+| 03 EV fast charging | ev_try5 | 15 | 3 | 0 | 0 | 19 | 10 | 9 | 0 |
+| 04 Renewable natural gas | rng_try5 | 19 | 8 | 2 | 0 | 18 | 9 | 9 | 0 |
+| 05 Geothermal | geo_try5 | 21 | 11 | 0 | 0 | 22 | 9 | 13 | 0 |
+| 08 Wood pellets | pellets_try2 | 3 | 0 | 0 | 0 | 4 | 4 | 0 | 0 |
+| 09 Uranium and enrichment | uranium_try3 | 19 | 3 | 0 | 0 | 18 | 11 | 7 | 0 |
+| 06 Time to connect | tc_try5 | 19 | 11 | 0 | 0 | 25 | 12 | 13 | 0 |
+| 07 Curtailment | curt_try5 | 19 | 15 | 2 | 2 | 32 | 11 | 21 | 0 |
+| **All nine** | | **151** | **61** | **4** | **3** | **187** | **93** | **94** | **0** |
+
+The companies are Part C's counts. For the year, 94 not told against Part D's 100 "not in the last try": 6 events are
+told by a line of the last try that the list left out, 5 of them because the line names a held grid beside a figure.
+No stored try has a line the lists do not account for.
+
+**Tests.** `tests/test_session28004_after_run.py`, 15 tests: the nine last tries (6), a report written for the test (5:
+a line word for word is told and a line the list lacks is new, a joined sentence tells the event kept, a line tells
+one event, a held grid's figure is counted and not printed, the page), the command (4). With the 28 thesis test files
+and sessions 28000 to 28003: 957 passed, 9 skipped, exit 0.
+
+**For Samuel's ruling.** One point: the shape of the report file a paid run leaves on 1 January. The check reads the
+tool's report as JSON (alone, or under `report`) and chain 930's stored markdown; if the run keeps its report
+elsewhere or in another shape, `read_report` is the one function to change.
