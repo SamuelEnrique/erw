@@ -1,0 +1,36 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+___ TestMendFiftyFive.test_chart_title_footnote_mark_and_unit_is_no_figure ____
+
+self = <test_session26020_c940_mend13.TestMendFiftyFive testMethod=test_chart_title_footnote_mark_and_unit_is_no_figure>
+
+    def test_chart_title_footnote_mark_and_unit_is_no_figure(self):  # NextEra's merger slides of 18 May 2026
+        r, skipped = read(find("nextera", "Dominion VA FPL Large Load Pipeline 1 GW", filed="2026-05-18"))
+>       self.assertNotIn("1", r)
+E       AssertionError: '1' unexpectedly found in {'1': {'event_id': 'c925:44318118f7fd6b25', 'event_date': '2026-05-18', 'event_type': 'filing', 'parties': 'Florida Power & Light Co', 'entity_ids': '', 'mw': '1000', 'status': 'asked', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/753308/000110465926063001/tm2614888d1_ex99-2.htm', 'x_parent': 'NextEra Energy Inc', 'x_parent_cik': '753308', 'x_slug': 'nextera', 'x_utility_basis': 'named', 'x_state': 'FL', 'x_state_basis': "the named company's one state in EIA-861", 'x_grid': 'FPL', 'x_grid_basis': "the named company's balancing authority in EIA-861", 'x_value_as_written': '1', 'x_unit_as_written': 'GW', 'x_qualifier': '', 'x_measure_words': 'Energy Resources Dominion VA FPL Large Load Pipeline', 'x_stage_words': 'Pipeline', 'x_stage_basis': 'the sentence', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0001104659-26-063001', 'x_period': '2026-05-15', 'x_text': 'prose', 'x_load_kind': 'large load; data centers not named in the sentence or the text read before it', 'x_whose': "another body's, by the sentence: NextEra Energy + Dominion", 'x_sentence_sha1': '448835f34b44886add93d4a2708bd916dd7bb721', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:559: AssertionError
+____ TestMendFiftySix.test_another_bodys_figure_takes_no_state_from_eia861 ____
+
+self = <test_session26020_c940_mend13.TestMendFiftySix testMethod=test_another_bodys_figure_takes_no_state_from_eia861>
+
+    def test_another_bodys_figure_takes_no_state_from_eia861(self):  # NextEra's merger release of 18 May 2026
+        r, _ = read(find("nextera", "more than 130 GW of large-load opportunities in its pipeline, the combined company", filed="2026-05-18"))
+        self.assertTrue(r["130"]["x_whose"].startswith("another body's"))
+>       self.assertEqual((r["130"]["x_state"], r["130"]["x_grid"]), ("", ""))
+E       AssertionError: Tuples differ: ('FL', 'FPL') != ('', '')
+E       
+E       First differing element 0:
+E       'FL'
+E       ''
+E       
+E       - ('FL', 'FPL')
+E       ?   --    ---
+E       
+E       + ('', '')
+
+tests\test_session26020_c940_mend13.py:567: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendFiftyFive::test_chart_title_footnote_mark_and_unit_is_no_figure
+FAILED tests/test_session26020_c940_mend13.py::TestMendFiftySix::test_another_bodys_figure_takes_no_state_from_eia861
+2 failed, 97 deselected in 0.30s

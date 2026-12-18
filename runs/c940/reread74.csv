@@ -1,0 +1,46 @@
+event_id,slug,filed,mw,status,stage_words,date_words,parties,state,load_kind,last_read,last_verdict
+c925:23a202398aa33d0a,aep,2025-10-29,28000,under agreement,backed by customer agreements,,American Electric Power Co Inc,,large load; data centers not named in th,eye3,wrong
+c925:bd154e5c77f48698,aep,2026-05-05,41000,under agreement,load commitments,,AEP Texas,TX,large load; data centers not named in th,eye6,wrong
+c925:aa82285eab035df0,aes,2025-03-11,310,not stated,,,AES Corp,OH,data centers (the words after it),eye11,not sure
+c925:e3953af2d1e8c75c,brighthorizon,2022-08-03,75,under agreement,customer agreement,,Bright Horizon Energy Corp (Black Hills Corp's CIK),WY,large load; data centers not named in th,eye7,wrong
+c925:7bfdda030cce3e12,centerpoint,2026-04-23,12200,under agreement,committed,,CenterPoint Houston Electric,TX,large load; the sentence names data cent,eye2,right
+c925:d95f081d3a5aaf02,centerpoint,2026-04-23,12000,under agreement,committed,,CenterPoint Energy Inc,,data centers and other load (the words a,eye13,not sure
+c925:3b44876e6595de50,centerpoint,2026-04-23,10000,not stated,,,CenterPoint Energy Inc,TX,large load; data centers not named in th,eye,right
+c925:f46a56b5a237ecaa,centerpoint,2026-04-23,8000,under agreement,Committed,by 2029,CenterPoint Energy Inc,,data centers (the words after it),eye37,not sure
+c925:915f3203b5c3df5f,cms,2026-04-28,660,not stated,,,CMS Energy Corp,MI,data centers (the words before it),eye15,not sure
+c925:1d73f233eab80d75,dominion,2024-03-01,8500,in study,detailed engineering,,Dominion Energy Inc,,data centers (the words before it),eye2,wrong
+c925:2de3dffd79daf613,dominion,2026-05-18,130000,asked,opportunities,,Dominion Energy Inc,,large load; data centers not named in th,eye3,wrong
+c925:84074f33c0dd38bf,dominion,2026-05-18,21000,asked,Pipeline,,Dominion Energy Inc,,large load; data centers not named in th,eye5,wrong
+c925:c92b949c9ff3cba0,dominion,2026-05-18,130000,asked,opportunity,,Dominion Energy Inc,VA,large load; data centers not named in th,eye11,wrong
+c925:dd91eda334db438f,dominion,2026-05-18,132000,asked,Pipeline,,Dominion Energy Inc,,large load; data centers not named in th,eye3,wrong
+c925:3bb2e4ce60a545e7,dte,2026-05-15,1400,under agreement,approved and construction started,,DTE Energy Co,MI,data centers (the words after it),eye9,not right
+c925:75ebc1cb3061cd3c,dte,2026-05-15,1000,not stated,,,DTE Energy Co,MI,large load; the sentence names data cent,eye5,wrong
+c925:1c2bb6e1f05f30b6,dte,2026-09-28,2000,asked,discussions,,DTE Energy Co,MI,data centers (the words after it),eye2,right
+c925:31150546f2de59c1,firstenergy,2024-11-08,160,in service,Data Center Peak load,,FirstEnergy Corp,PA,data centers (the words before it),eye4,wrong
+c925:532cb8f5a27a2b8d,firstenergy,2024-11-08,17500,in study,studies,,FirstEnergy Corp,,data centers (the words after it),eye6,wrong
+c925:b460a058bcd72d5d,firstenergy,2024-11-08,30000,in study,studies,,FirstEnergy Corp,OH,data centers (the words after it),eye6,wrong
+c925:993bec6ca7145fd6,firstenergy,2026-07-28,6400,under agreement,contracted,,FirstEnergy Corp,,large load; the sentence names data cent,eye12,wrong
+c925:3754b2d2a3aab6b4,firstenergy,2026-07-28,1500,asked,opportunities,,FirstEnergy Corp,,large load; the sentence names data cent,eye3,wrong
+c925:74193055e2316d1c,mdu,2024-05-02,180,under agreement,electric service agreement,,MDU Resources Group Inc,,data centers (the words before it),eye5,wrong
+c925:9dd1f7df559aa0d3,nextera,2026-05-18,130000,asked,opportunity,,Florida Power & Light Co,,data centers (the words after it),eye3,wrong
+c925:a3155b4e6b76dd93,nextera,2026-05-18,8000,not stated,,through 2032,Florida Power & Light Co,,large load; the sentence names data cent,eye8,right
+c925:e6e5abf981a7033d,nextera,2026-05-18,15000,not stated,,by 2035,NextEra Energy Inc,VA,data centers (the words after it),eye5,wrong
+c925:b95f35869f67adb3,nextera,2026-10-21,16500,under agreement,signed definitive agreements,,NextEra Energy Inc,,large load; data centers not named in th,eye14,not right
+c925:1e00698e7bd0e7d3,northwestern,2025-03-25,50,asked,Letter of Intent,,NorthWestern Energy Group Inc,MT,data centers (the words before it),eye8,wrong
+c925:0e6101760b6da2ab,northwestern,2026-09-09,75,under agreement,Development Agreement,,NorthWestern Energy Group Inc,,large load; the sentence names data cent,eye8,right
+c925:c46f11852f8a828a,northwestern,2026-09-09,25,under agreement,Development Agreement,,NorthWestern Energy Group Inc,,large load; the sentence names data cent,eye3,right
+c925:1904ec66d2bbfcab,ppl,2026-08-07,13700,asked,pipeline,,PPL Corp,,large load; the sentence names data cent,eye10,right
+c925:4bfff75ba588c936,ppl,2026-11-06,2300,under agreement,signed reimbursement agreements,,Kentucky Utilities Co,,large load; the sentence names data cent,eye12,wrong
+c925:9c31904451c573e2,ppl,2026-11-06,12800,asked,opportunities,,PPL Corp,KY,data centers (the words after it),eye11,right
+c925:8775dcfd2d9fa2cd,sempra,2024-04-02,2600,asked,pipeline,in 2023,Oncor Electric Delivery,TX,large load; the sentence names data cent,eye37,not right
+c925:9d747473def2447d,sempra,2024-08-06,24000,asked,Opportunities,,Oncor Electric Delivery,TX,data centers (the words before it),eye7,wrong
+c925:e1c843455283c2c0,sempra,2024-08-06,15000,asked,requests,,Oncor Electric Delivery,TX,data centers (the words before it),eye9,not right
+c925:410807efaf450ba5,sempra,2025-03-03,3000,asked,Requests,,Oncor Electric Delivery,TX,not data centers (the label right before,eye3,right
+c925:92d819a929470055,sempra,2025-11-05,226000,asked,requests,,Oncor Electric Delivery,TX,large load; data centers not named in th,eye10,right
+c925:60c2c70b8962d3b0,sempra,2026-02-26,4000,not stated,,,Oncor Electric Delivery,TX,not data centers (the words before it: O,eye7,wrong
+c925:793daf9c0ffd0500,sempra,2026-02-26,3000,asked,requests,,Oncor Electric Delivery,TX,not data centers (the label right before,eye13,right
+c925:8e6e4b762dda21ca,sempra,2026-02-26,38000,asked,Requests,,Oncor Electric Delivery,TX,not data centers (the words after it: Oi,eye,right
+c925:8f91c08b570cf1dd,sempra,2026-02-26,255000,asked,Requests,,Oncor Electric Delivery,TX,data centers (the label right before it:,eye12,right
+c925:a044a464c4bb654f,sempra,2026-02-26,3000,not stated,,,Oncor Electric Delivery,TX,not data centers (the words after it: No,eye10,wrong
+c925:a3b508094d5f25ad,sempra,2026-11-05,44000,not stated,,,Oncor Electric Delivery,TX,large load; data centers not named in th,eye4,wrong
+c925:e2c10734d1891564,wec,2025-06-25,3500,asked,potential,,WEC Energy Group Inc,,data centers (the words before it),eye2,wrong

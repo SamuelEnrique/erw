@@ -1,0 +1,4 @@
+host_key,kind,method,url
+wautc,terms,GET,https://www.utc.wa.gov/about-us/privacy-policy
+mspsc,terms,GET,https://www.psc.ms.gov/home/disclaimer
+okocc,terms,GET,https://oklahoma.gov/about/policy-disclaimers.html

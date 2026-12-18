@@ -1,0 +1,23 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+___________ TestMendHundred.test_the_grid_named_gives_its_one_state ___________
+
+self = <test_session26020_c940_mend13.TestMendHundred testMethod=test_the_grid_named_gives_its_one_state>
+
+    def test_the_grid_named_gives_its_one_state(self):  # CenterPoint, 28 July 2026: ERCOT is only Houston Electric's
+        r, _ = read(find("centerpoint", "submitted over 17 gigawatts of large load projects through ERCOT's Batch Zero", filed="2026-07-28"))
+>       self.assertEqual((r["17"]["x_state"], r["17"]["x_grid"]), ("TX", "ERCOT"))
+E       AssertionError: Tuples differ: ('', 'ERCOT') != ('TX', 'ERCOT')
+E       
+E       First differing element 0:
+E       ''
+E       'TX'
+E       
+E       - ('', 'ERCOT')
+E       + ('TX', 'ERCOT')
+E       ?   ++
+
+tests\test_session26020_c940_mend13.py:1037: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundred::test_the_grid_named_gives_its_one_state
+1 failed, 1 passed in 0.36s

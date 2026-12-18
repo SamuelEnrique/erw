@@ -1,0 +1,4 @@
+host_key,kind,method,url
+kypsc,robots,GET,https://psc.ky.gov/robots.txt
+nydps,robots,GET,https://dps.ny.gov/robots.txt
+nydps,robots,GET,https://documents.dps.ny.gov/robots.txt

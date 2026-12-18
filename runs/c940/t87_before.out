@@ -1,0 +1,22 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+__ TestMendEightySeven.test_a_count_of_one_states_customers_gives_the_state ___
+
+self = <test_session26020_c940_mend13.TestMendEightySeven testMethod=test_a_count_of_one_states_customers_gives_the_state>
+
+    def test_a_count_of_one_states_customers_gives_the_state(self):  # FirstEnergy's NJ slide of 8 November 2024
+        r, _ = read(find("firstenergy", "4 large load studies >500MW in 2024 estimated at +2,700MW", filed="2024-11-08"))
+>       self.assertEqual((r["2,700"]["x_state"], r["2,700"]["x_state_basis"]), ("NJ", "the state whose customers the sentence counts"))
+E       AssertionError: Tuples differ: ('', 'not stated') != ('NJ', 'the state whose customers the sentence counts')
+E       
+E       First differing element 0:
+E       ''
+E       'NJ'
+E       
+E       - ('', 'not stated')
+E       + ('NJ', 'the state whose customers the sentence counts')
+
+tests\test_session26020_c940_mend13.py:875: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendEightySeven::test_a_count_of_one_states_customers_gives_the_state
+1 failed, 1 passed, 146 deselected in 0.36s

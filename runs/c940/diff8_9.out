@@ -1,0 +1,45 @@
+gone 7 [('centerpoint', 4), ('idacorp', 1), ('portland', 1), ('sempra', 1)]
+  - centerpoint 2025-09-29 21000 not stated < Logistics & Transport Commercial Energy Refining & Exports >
+  - centerpoint 2025-09-29 31000 not stated < (continues the figure before it)  >
+  - centerpoint 2026-04-23 27 asked < customer experiences Houston Electric's release of its large >
+  - centerpoint 2026-04-23 27 asked < customer experiences Houston Electric's release of its large >
+  - idacorp 2024-02-15 20 asked < other speculative high-density load customers of less than >
+  - portland 2024-07-26 109 in service < heat event customer actions reduced electricity demand by >
+  - sempra 2026-11-05 31400 not stated < an increase from Oncor's prior system peak of >
+new 0
+changed 35 [(('asked', 'asked'), 8), (('asked', 'under agreement'), 7), (('in study', 'not stated'), 6), (('not stated', 'under agreement'), 5), (('in study', 'asked'), 3), (('in study', 'under agreement'), 2), (('in study', 'in study'), 2), (('in service', 'under agreement'), 1), (('under agreement', 'under agreement'), 1)]
+  ~ aep 2026-10-28 15000 not stated -> under agreement load commitments signed | the company's
+  ~ cms 2025-07-31 1000 in service -> under agreement reached an agreement | the company's
+  ~ cms 2025-10-30 1000 not stated -> under agreement reached an agreement | the company's
+  ~ cms 2026-02-10 1000 not stated -> under agreement reached an agreement | the company's
+  ~ cms 2026-04-28 1000 not stated -> under agreement reached an agreement | the company's
+  ~ cms 2026-07-28 1000 not stated -> under agreement reached an agreement | the company's
+  ~ firstenergy 2024-11-08 8800 in study -> asked request | the company's
+  ~ firstenergy 2024-11-08 1100 asked -> under agreement under agreement | the company's
+  ~ firstenergy 2024-11-08 160 in study -> asked request | the company's
+  ~ firstenergy 2024-11-08 2000 in study -> under agreement under agreement | the company's
+  ~ firstenergy 2024-11-08 17500 in study -> not stated  | the company's
+  ~ firstenergy 2024-11-08 4000 in study -> not stated  | the company's
+  ~ firstenergy 2024-11-08 1200 in study -> under agreement under agreement | the company's
+  ~ firstenergy 2024-11-08 160 in study -> not stated  | the company's
+  ~ firstenergy 2024-11-08 70 in study -> not stated  | the company's
+  ~ firstenergy 2024-11-08 30000 in study -> not stated  | the company's
+  ~ firstenergy 2024-11-08 30 in study -> asked negotiations | the company's
+  ~ firstenergy 2024-11-08 3000 in study -> not stated  | the company's
+  ~ firstenergy 2025-07-30 11000 asked -> asked pipeline | the company's
+  ~ firstenergy 2026-07-28 1500 asked -> asked opportunities | the company's
+  ~ firstenergy 2026-07-28 2100 under agreement -> under agreement contracted | the company's
+  ~ sempra 2026-11-05 17000 asked -> asked opportunities | the company's
+  ~ sempra 2026-11-05 21000 asked -> asked opportunities | the company's
+  ~ sempra 2026-11-05 8000 asked -> asked opportunities | the company's
+  ~ sempra 2026-11-05 10000 in study -> in study Studied | the company's
+  ~ sempra 2026-11-05 14000 asked -> asked Eligible | the company's
+  ~ sempra 2026-11-05 19000 asked -> asked Eligible | the company's
+  ~ sempra 2026-11-05 44000 in study -> in study Studied | the company's
+  ~ sempra 2026-11-05 45000 asked -> asked potential | the company's
+  ~ tep 2025-08-01 300 asked -> under agreement reached an agreement | the company's
+  ~ tep 2025-11-04 300 asked -> under agreement reached an agreement | the company's
+  ~ tep 2026-02-12 300 asked -> under agreement reached an agreement | the company's
+  ~ tep 2026-05-06 300 asked -> under agreement reached an agreement | the company's
+  ~ tep 2026-07-31 300 asked -> under agreement reached an agreement | the company's
+  ~ tep 2026-11-03 300 asked -> under agreement reached an agreement | the company's

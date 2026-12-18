@@ -1,0 +1,11 @@
+gone 4 [('brighthorizon', 2), ('aes', 1), ('portland', 1)]
+  - aes 2024-08-01 2200 not stated < of new agreements including >
+  - brighthorizon 2026-05-06 1800 asked < prospective data center customer seeking to construct a >
+  - brighthorizon 2026-08-05 1800 under agreement < make progress toward definitive agreements to serve a >
+  - portland 2025-02-14 1 asked < planning and capacity by managing capacity requests over >
+new 0
+changed 4 [(('under agreement', 'not stated'), 3), (('under agreement', 'asked'), 1)]
+  ~ brighthorizon 2026-05-06 1800 under agreement -> asked pipeline | the company's
+  ~ brighthorizon 2026-08-05 1800 under agreement -> not stated  | the company's
+  ~ dte 2024-12-16 1400 under agreement -> not stated  | the company's
+  ~ dte 2025-01-07 1400 under agreement -> not stated  | the company's

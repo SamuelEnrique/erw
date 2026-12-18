@@ -1,0 +1,17 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+___ TestMendHundredTwentyNine.test_words_two_bullets_on_are_not_the_figures ___
+
+self = <test_session26020_c940_mend13.TestMendHundredTwentyNine testMethod=test_words_two_bullets_on_are_not_the_figures>
+
+    def test_words_two_bullets_on_are_not_the_figures(self):  # Oncor's slide in Sempra's deck of 2 April 2024
+        r, _ = read(find("sempra", "Electrification effort projected", filed="2024-04-02"))
+>       self.assertEqual(r["26"]["status"], "not stated")
+E       AssertionError: 'asked' != 'not stated'
+E       - asked
+E       + not stated
+
+tests\test_session26020_c940_mend13.py:1489: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredTwentyNine::test_words_two_bullets_on_are_not_the_figures
+1 failed, 1 passed, 238 deselected in 0.51s

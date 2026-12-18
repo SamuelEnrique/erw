@@ -1,0 +1,98 @@
+generic reader rows: 751; state blank: 193; sentence not found in the extract: 0
+blank-state rows by settled verdict and where a state is named (sentence / context only / none):
+  right         sentence 28, context only 6, none 86
+  known limits  sentence 37, context only 3, none 30
+  not sure      sentence 1, context only 0, none 2
+
+blank-state rows settled right whose own sentence names a state: 28
+  c925:03f9907de2b84bf1 aep 2024-11-06 20000 MW named ['IN', 'OH', 'TX'] | 18 eye read(s) agree
+      ...or 20 gigawatts of commercial and industrial load additions through the end of the decade, primarily in Ohio, Texas and Indiana....
+  c925:581aa1661a44e987 aep 2025-07-30 24000 MW named ['IN', 'OH', 'TX'] | 21 eye read(s) agree
+      ...d customer agreements with firm financial commitments to add 24 gigawatts of incremental load by 2030, primarily in its Indiana, Ohio and Texas high-growth service areas....
+  c925:7c0dceccedff2e07 aep 2026-05-05 63000 MW named ['OH', 'TX'] | 23 eye read(s) agree
+      ...Following 7 gigawatts (GW) of new load agreements signed during the first quarter, primarily in Ohio and Texas, AEP's incremental load is expected to grow to 63 GW by 2030....
+  c925:fdac9c29e545ad91 aep 2026-05-05 7000 MW named ['OH', 'TX'] | 15 eye read(s) agree
+      ...Following 7 gigawatts (GW) of new load agreements signed during the first quarter, primarily in Ohio and Texas, AEP's incremental load is expected to grow to 63 GW by 2030....
+  c925:1abda6c341ca6766 aep 2026-07-30 69000 MW named ['TX'] | 15 eye read(s) agree
+      ...The company added an incremental six GW of signed load agreements during the second quarter, primarily in Texas, bringing total contracted load growth through 2030 to 69 GW....
+  c925:9c9aa189a771f579 aep 2026-07-30 6000 MW named ['TX'] | 15 eye read(s) agree
+      ...The company added an incremental six GW of signed load agreements during the second quarter, primarily in Texas, bringing total contracted load growth through 2030 to 69 GW....
+  c925:2e4270c78edb4ab6 alliant 2025-11-07 3000 MW named ['WI'] | 14 eye read(s) agree
+      ...Alliant Energy's utilities Interstate Power and Light Company (IPL) and Wisconsin Power and Light Company (WPL) now have 3 gigawatts of contracted demand from data centers with the inclusion o...
+  c925:27f8dc7ba6674254 alliant 2026-05-01 3400 MW named ['IA'] | 15 eye read(s) agree
+      ...• Signed an approximately 370 MW electric service agreement in Iowa, total contracted data center demand is now approximately 3.4 GW...
+  c925:8b9e07f481fe8ac3 alliant 2026-10-30 3400 MW named ['WI'] | 16 eye read(s) agree
+      ...Alliant Energy's utilities Interstate Power and Light Company (IPL) and Wisconsin Power and Light Company (WPL) have 3.4 gigawatts of contracted demand from data centers....
+  c925:8daa27db88b25162 firstenergy 2024-11-08 1200 MW named ['MD', 'TX', 'WV'] | 15 eye read(s) agree
+      ...WV/MD Potomac Edison Mon PowerJim Myers VP Operations, WV & MD 553K WV & 289K MD customers $4.7B Rate Base (2024F) Data ...
+  c925:ab02b4744cb0a56a firstenergy 2024-11-08 70 MW named ['MD', 'TX', 'WV'] | 15 eye read(s) agree
+      ...WV/MD Potomac Edison Mon PowerJim Myers VP Operations, WV & MD 553K WV & 289K MD customers $4.7B Rate Base (2024F) Data ...
+  c925:ced9fbfcf227bada firstenergy 2024-11-08 3000 MW named ['MD', 'TX', 'WV'] | 15 eye read(s) agree
+      ...WV/MD Potomac Edison Mon PowerJim Myers VP Operations, WV & MD 553K WV & 289K MD customers $4.7B Rate Base (2024F) Data ...
+  c925:935939b1d2282aae firstenergy 2025-07-30 11000 MW named ['PA'] | 15 eye read(s) agree
+      ...argeting ~14%+ FFO/Debt through 2029 ■ Significant, long-term investment opportunities ➢ Significant investments across Pennsylvania distribution and transmission with potential upside ➢ FE's $28B Base Investment Plan (2025-2029) includes $...
+  c925:e0716d33e20c9f37 firstenergy 2026-02-17 13000 MW named ['MD', 'NJ', 'WV'] | 17 eye read(s) agree
+      ...Pipeline - 2,930 5,165 Total 825 4,770 7,005 PA Contracted 275 495 495 Pipeline - 550 1,930 Total 275 1,045 2,425 MD Con...
+  c925:4e024bdeee014e4a firstenergy 2026-02-17 12900 MW named ['MD', 'NJ', 'WV'] | 16 eye read(s) agree
+      ...Data Center Overview Investor FactBook - Published Feb. 17, 202614 2 0 2 6 F 2 0 3 1 F 2 0 3 5 F 2,130 4,085 4,085 6,540...
+  c925:fc0082d1f1b92d50 firstenergy 2026-02-17 4100 MW named ['MD', 'NJ', 'WV'] | 15 eye read(s) agree
+      ...Data Center Overview Investor FactBook - Published Feb. 17, 202614 2 0 2 6 F 2 0 3 1 F 2 0 3 5 F 2,130 4,085 4,085 6,540...
+  c925:576387736641f751 firstenergy 2026-04-28 4300 MW named ['MD'] | 14 eye read(s) agree
+      ...Data Center Overview 13 (1) Represents TTM 1Q26 Detailed Load Studies (DLS) / Conceptual Load Studies (CLS) greater than...
+  c925:ae2d1fa38b009fb8 firstenergy 2026-04-28 14900 MW named ['MD'] | 15 eye read(s) agree
+      ...Data Center Overview 13 (1) Represents TTM 1Q26 Detailed Load Studies (DLS) / Conceptual Load Studies (CLS) greater than...
+  c925:aac84268b7abccaa firstenergy 2026-06-01 5600 MW named ['OH', 'WV'] | 15 eye read(s) agree
+      ...ter ➢ Additional WV Generation: Discussions indicate strong interest / support from Hyperscalers / Developers / State ➢ Ohio: On May 22, filed Three-Year Rate Plan for July 2027-June 2030 period; Proposed 15% increase in investments ➢ Data ...
+  c925:d0a334549319c178 firstenergy 2026-06-01 1350 MW named ['MD', 'NJ', 'WV'] | 14 eye read(s) agree
+      ...Data Center Overview 8 (1) Represents TTM 1Q26 Detailed Load Studies (DLS) / Conceptual Load Studies (CLS) greater than ...
+  c925:993bec6ca7145fd6 firstenergy 2026-07-28 6400 MW named ['WV'] | 15 eye read(s) agree
+      ...Data center demand (contracted and pipeline) increased 30% since first quarter, with contracted demand at 6.4 GW; West Virginia demand up 137% to 4.3 GW...
+  c925:4e112c7d5919725c firstenergy 2026-07-28 6400 MW named ['MD', 'NJ', 'WV'] | 15 eye read(s) agree
+      ...Pipeline - 7,510 18,425 Total 2,115 12,285 24,785 WV Pipeline +2,475 MW Notable Increases vs. 1Q26: MD Contracted +1,365...
+  c925:8bb2dc45f1ab9837 firstenergy 2026-10-27 7900 MW named ['MD', 'NJ', 'WV'] | 15 eye read(s) agree
+      ...YE25 Total: +10.0 GW Potential Additions (Not in Pipeline) Load Studies (1) 117 GW OH PA MD WV NJ Total Demand 27 GW ~60...
+  c925:b497d8d4685f1742 firstenergy 2026-10-27 8000 MW named ['WV'] | 15 eye read(s) agree
+      ...Please see slide 3 for more information. ■ YTD Core EPS of $2.20 - 9% above 2025 ➢ Advancing key regulatory strategies ■...
+  c925:b5b5924aa9afc00f idacorp 2022-02-17 2000 MW named ['ID'] | 15 eye read(s) agree
+      ...Idaho Power received approximately 2,000 MW of potential customer interest from this industry, and believes new system r...
+  c925:491b380521dd208a idacorp 2022-08-04 2000 MW named ['ID'] | 15 eye read(s) agree
+      ...Idaho Power has received approximately 2,000 MW of potential customer interest from this industry and believes new syste...
+  c925:556867354426cea0 idacorp 2022-11-03 2000 MW named ['ID'] | 15 eye read(s) agree
+      ...Idaho Power has received approximately 2,000 MW of potential customer interest from this industry and believes new syste...
+  c925:d7d21f301a21e18c idacorp 2023-02-16 2000 MW named ['ID'] | 14 eye read(s) agree
+      ...Idaho Power has received approximately 2,000 MW of potential customer interest from this industry and believes new syste...
+
+blank-state rows settled a Known limit whose sentence and context name no state: 30
+  c925:750d846f538f4b1b aes 2024-08-01 1200 MW | settled by hand: listed: a sub-bullet whose lead-in the extract did not keep has no stage (AES's 10-Q of 1 August 2024, its 1.2 GW, not stated); eye reads 56 and 61 called it right (C940-315)
+  c925:7f6cdd77aa129f87 centerpoint 2025-09-29 57000 MW | settled by hand: listed (C940-229, C940-315): CenterPoint's figures of Houston whose words, or the text read before them, name only Houston, so no state; the same sentence's 3.5 GW and the same chart'
+  c925:c70ab2788f2a3d78 centerpoint 2025-10-23 60000 MW | settled by hand: the blind second read (eye read 100, C940-301) found a listed Known limit the one earlier read had called right: WEC's Microsoft 500 MW, DTE's 3-4 GW, WEC Energy Group's Port Washingt
+  c925:09e2fe4b43b18d54 centerpoint 2026-02-19 2500 MW | settled by hand: listed: a place named only by its city gives no state (CenterPoint's decks naming only Houston; Alliant's 'QTS Madison site')
+  c925:1e5bae5a2d0dc673 centerpoint 2026-02-19 7500 MW | 15 eye read(s) agree
+  c925:a4d3c561a9a6aa57 centerpoint 2026-02-19 5000 MW | settled by hand: listed: a place named only by its city gives no state (CenterPoint's decks naming only Houston; Alliant's 'QTS Madison site')
+  c925:238fcf0eb13eb412 centerpoint 2026-02-19 10000 MW | settled by hand: listed (C940-229, C940-315): CenterPoint's figures of Houston whose words, or the text read before them, name only Houston, so no state; the same sentence's 3.5 GW and the same chart'
+  c925:d95f081d3a5aaf02 centerpoint 2026-04-23 12000 MW | settled by hand: listed (C940-229, C940-315): CenterPoint's figures of Houston whose words, or the text read before them, name only Houston, so no state; the same sentence's 3.5 GW and the same chart'
+  c925:e69fe117a86e7c12 centerpoint 2026-04-23 3500 MW | 15 eye read(s) agree
+  c925:0581e8fbdd374c30 centerpoint 2026-04-23 7500 MW | 15 eye read(s) agree
+  c925:31ec9a59a25c436b centerpoint 2026-04-23 12200 MW | settled by hand: listed: a place named only by its city gives no state (CenterPoint's decks naming only Houston; Alliant's 'QTS Madison site')
+  c925:bdebebbda9c155d6 centerpoint 2026-04-23 4200 MW | 15 eye read(s) agree
+  c925:f46a56b5a237ecaa centerpoint 2026-04-23 8000 MW | settled by hand: listed: a place named only by its city gives no state (CenterPoint's decks naming only Houston; Alliant's 'QTS Madison site')
+  c925:04d40271d86d753b centerpoint 2026-10-27 2000 MW | 15 eye read(s) agree
+  c925:069a47a254500ed0 centerpoint 2026-10-27 11000 MW | 18 eye read(s) agree
+  c925:08315d66248ced86 centerpoint 2026-10-27 10000 MW | settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+  c925:4953bd10f9a459bb centerpoint 2026-10-27 3000 MW | 16 eye read(s) agree
+  c925:9877faedbe8173fb centerpoint 2026-10-27 8000 MW | 19 eye read(s) agree
+  c925:f3d17008a402f75c centerpoint 2026-10-27 5000 MW | 15 eye read(s) agree
+  c925:92fff75e8f4cf644 dominion 2026-05-18 51000 MW | settled by hand: listed: a slide naming no state gives no state (the merger deck's FPL 8 GW and Dominion VA's 51 GW)
+  c925:5a95dfbc2a3978d2 firstenergy 2025-07-30 14365 MW | settled by hand: listed since C940-297: a figure after a legend of two stage labels is not stated (FirstEnergy's 14,365 MW, C940-72; the deck's bars say pipeline)
+  c925:b2d117115e748df2 firstenergy 2025-07-30 95000 MW | settled by hand: listed (C940-318): FirstEnergy's '~95GWs in large load studies Cumulative Data Center Demand' (30 July 2025), data centers from the next item on the slide (C940-163), as its +17,500MW
+  c925:e0362dff6c1d474a ppl 2025-02-28 2000 MW | settled by hand: listed: a sentence whose company is named only before it (PPL's 2,000 MW of 28 February 2025)
+  c925:37938ae9e555944c sempra 2025-02-25 137000 MW | 15 eye read(s) agree
+  c925:51da5f3b49efb148 wec 2025-11-07 2100 MW | settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+  c925:4f56664e592513cb wec 2025-12-05 2100 MW | settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+  c925:d2b7c08083afedcc wec 2026-05-11 2600 MW | 15 eye read(s) agree
+  c925:52d45fa460ee384e wec 2026-06-01 2600 MW | settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+  c925:c292f30dfbe77e06 wec 2026-08-03 2600 MW | 22 eye read(s) agree
+  c925:ba1e69882a1fde11 wec 2026-09-04 2600 MW | 15 eye read(s) agree
+
+blank-state rows settled right whose own sentence names a place on the list and no state: 1
+  c925:4356a4fa5810041d coned 2026-11-05 47 MW places ['Port Authority Bus Terminal', 'JFK'] | 15 eye read(s) agree

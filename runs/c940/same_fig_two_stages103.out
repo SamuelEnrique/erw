@@ -1,0 +1,11 @@
+exelon 2024-08-01 6000 not stated       st=    | stage=[](the reader's measure) | expected data center growth
+exelon 2024-08-01 6000 in study         st=IL  | stage=[engineering](the reader's measure) | high-density load projects in the engineering queue (over 30 projects, eventual 
+
+exelon 2026-10-30 9000 asked            st=    | stage=[pipeline](the reader's measure) | future pipeline
+exelon 2026-10-30 9000 not stated       st=IL  | stage=[](the reader's measure) | high probability load: advanced phases of design or backed by FERC-approved TSAs
+
+mdu 2026-05-07 50 in service       st=ND  | stage=[currently online](the sentence) | the incremental data center load is currently online
+mdu 2026-05-07 50 under agreement  st=ND  | stage=[electric service agreement](the sentence before) | center load is currently online with an additional
+mdu 2026-05-07 50 under agreement  st=SD  | stage=[electric service agreement](the sentence) | electricity to a data center near Leola
+
+groups 3

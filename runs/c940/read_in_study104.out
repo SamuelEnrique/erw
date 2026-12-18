@@ -1,0 +1,136 @@
+S1 dominion 2024-03-01 8500 st= stage=[detailed engineering](the sentence) kind=data centers (the words before it)
+   truction Letters of Authorization Contracted capacity¹ Data center actual/forecast demand Dominion Energy VirginiaData center contracted capacity vs. data center actual/forecast demand (July 2023) 2 ...In addition, over 8,500MW (not shown) of requests for detailed engineering (at customer expense) are underway 2017 Existing contracted cap
+
+S2 dominion 2026-05-18 29500 st= stage=[Engineering](the sentence) kind=large load; data centers not named in th
+   Dominion VA includes 10.4 GW under Electric Service Agreements, 11.1 GW under Construction Letter of Authorization and 29.5 GW under Substation Engineering Letter of Authorization; includes total customer interest among all large load cust
+
+S3 exelon 2024-08-01 6000 st=IL stage=[engineering](the reader's measure) kind=large load; data centers not named in th
+   (sentence not in the extract: runs/c900/sec_pipe/exelon_pipeline.py (chain 900))
+
+S4 exelon 2025-05-01 12000 st=IL stage=[cluster](the reader's measure) kind=large load; data centers not named in th
+   (sentence not in the extract: runs/c900/sec_pipe/exelon_pipeline.py (chain 900))
+
+S5 exelon 2025-05-01 16000 st= stage=[analysis and design](the reader's measure) kind=large load; data centers not named in th
+   (sentence not in the extract: runs/c900/sec_pipe/exelon_pipeline.py (chain 900))
+
+S6 exelon 2025-05-01 4000 st= stage=[phase 1](the reader's measure) kind=large load; data centers not named in th
+   (sentence not in the extract: runs/c900/sec_pipe/exelon_pipeline.py (chain 900))
+
+S7 exelon 2025-07-31 11000 st=IL stage=[cluster](the reader's measure) kind=large load; data centers not named in th
+   (sentence not in the extract: runs/c900/sec_pipe/exelon_pipeline.py (chain 900))
+
+S8 exelon 2025-07-31 16000 st= stage=[analysis and design](the reader's measure) kind=large load; data centers not named in th
+   (sentence not in the extract: runs/c900/sec_pipe/exelon_pipeline.py (chain 900))
+
+S9 exelon 2025-07-31 5000 st= stage=[phase 1](the reader's measure) kind=large load; data centers not named in th
+   (sentence not in the extract: runs/c900/sec_pipe/exelon_pipeline.py (chain 900))
+
+S10 firstenergy 2024-11-08 17500 st= stage=[studies](the sentence) kind=data centers (the words after it)
+   6 $4.9 $0.9 $0.9 $1.0 $1.2 $1.5 $1.8 2023A 2024F 2025F 2026F 2027F 2028F WV MD Affordability +49% Increase 2028F vs. 2023 Rate Base • 2024 Data Center Peak load 70MW+ • 22 large load studies >500MW in 2024 estimated at +17,500MW • Projected data center growth through 2033 of +3,000MW, with +1,200MW under agreement MD Average Customer Bill
+
+S11 firstenergy 2024-11-08 2700 st=NJ stage=[large load studies](the sentence) kind=large load; the sentence names data cent
+   2025F 2026F 2027F 2028F Affordability Average Customer Bills, as of 1/1/24, except where noted +86% Increase 2028F vs. 2023 Rate Base • 2024 Data Center Peak load 30MW • 4 large load studies >500MW in 2024 estimated at +2,700MW 9.6% 10.2% Dx Tx Allowed ROEs
+
+S12 firstenergy 2024-11-08 30000 st=OH stage=[studies](the sentence) kind=data centers (the words after it)
+   aps $3.1B Total Investments ('24-28) ~+5% Rate Base Growth (Avg Annual) +28% Increase 2028F vs. 2023 Rate Base 2.1M Ohio customers • 2024 Data Center Peak load 160MW+ • 42 large load studies >500MW in 2024 estimated at +30,000MW • Projected data center growth through 2033 of +4,000MW, with +1,100MW under agreement $4.3 $4.5 $4.6 $4.9 $5.1
+
+S13 firstenergy 2024-11-08 8800 st=PA stage=[large load studies](the sentence) kind=large load; the sentence names data cent
+    FE Settled Rates remain 2% < peer avg * Effective date of 1/1/25, subject to PAPUC approval +33% Increase 2028F vs. 2023 Rate Base • 2024 Data Center Peak load 160MW+ • 9 large load studies >500MW in 2024 estimated at +8,800MW Affordability Average Customer Bills, as of 1/1/24, except where noted 1.7% 1.6% 2.0% 1.5% 5.6% 3.8% 1.4% 3.2% 0
+
+S14 firstenergy 2025-04-23 70000 st= stage=[studies](the reader's measure) kind=large load; data centers not named in th
+   (sentence not in the extract: runs/c900/sec_pipe/fe_pipeline.py (chain 900))
+
+S15 firstenergy 2025-04-23 80000 st= stage=[studies](the reader's measure) kind=large load; data centers not named in th
+   (sentence not in the extract: runs/c900/sec_pipe/fe_pipeline.py (chain 900))
+
+S16 firstenergy 2025-07-30 95000 st= stage=[studies](the sentence) kind=data centers (the words after it)
+   plans, and public disclosure of a project. ■ Long-term pipeline demand (beyond 2029F) increased by 80%+ since February 2025 (11,130 MW vs. 6,115 MW) ■ Contracted demand in 2029F increased by ~25% since February 2025 (2,695 MW vs. 2,190 MW) ■ In 2025, received over 40 new large load studies, primarily in PA and OH - Since January 2024, rec
+
+S17 firstenergy 2025-10-22 38000 st= stage=[studies](the reader's measure) kind=large load; data centers not named in th
+   (sentence not in the extract: runs/c900/sec_pipe/fe_pipeline.py (chain 900))
+
+S18 firstenergy 2026-02-17 65000 st= stage=[studies](the reader's measure) kind=large load; data centers not named in th
+   (sentence not in the extract: runs/c900/sec_pipe/fe_pipeline.py (chain 900))
+
+S19 firstenergy 2026-04-28 95000 st= stage=[studies](the reader's measure) kind=large load; data centers not named in th
+   (sentence not in the extract: runs/c900/sec_pipe/fe_pipeline.py (chain 900))
+
+S20 firstenergy 2026-07-28 101000 st= stage=[studies](the reader's measure) kind=large load; data centers not named in th
+   (sentence not in the extract: runs/c900/sec_pipe/fe_pipeline.py (chain 900))
+
+S21 firstenergy 2026-10-27 117000 st= stage=[studies](the reader's measure) kind=large load; data centers not named in th
+   (sentence not in the extract: runs/c900/sec_pipe/fe_pipeline.py (chain 900))
+
+S22 pge 2025-02-13 1400 st=CA stage=[Final Engineering](the deck's stage label) kind=data centers (the words after it), the r
+   (sentence not in the extract: runs/c900/pge_slides.py (chain 900), warehouse/out)
+
+S23 pge 2025-07-31 1400 st=CA stage=[Final Engineering](the deck's stage label) kind=data centers (the words after it), the r
+   (sentence not in the extract: runs/c900/pge_slides.py (chain 900), warehouse/out)
+
+S24 pge 2025-07-31 1500 st=CA stage=[Final Engineering](the deck's stage label) kind=data centers (the words after it), the r
+   (sentence not in the extract: runs/c900/pge_slides.py (chain 900), warehouse/out)
+
+S25 pge 2025-10-23 1500 st=CA stage=[Final Engineering](the deck's stage label) kind=data centers (the words after it), the r
+   (sentence not in the extract: runs/c900/pge_slides.py (chain 900), warehouse/out)
+
+S26 pge 2025-10-23 1600 st=CA stage=[Final Engineering](the deck's stage label) kind=data centers (the words after it), the r
+   (sentence not in the extract: runs/c900/pge_slides.py (chain 900), warehouse/out)
+
+S27 pge 2026-02-12 1600 st=CA stage=[Final Engineering](the deck's stage label) kind=data centers (the words after it), the r
+   (sentence not in the extract: runs/c900/pge_slides.py (chain 900), warehouse/out)
+
+S28 pge 2026-02-12 2000 st=CA stage=[engineering](the sentence) kind=data centers (the words after it)
+   • Advanced 2 gigawatts (GW) of data center projects into final engineering since third quarter update, with approximately 3.6 GW no
+
+S29 pge 2026-02-12 3550 st=CA stage=[Final Engineering](the deck's stage label) kind=data centers (the words after it), the r
+   (sentence not in the extract: runs/c900/pge_slides.py (chain 900), warehouse/out)
+
+S30 pge 2026-02-12 3600 st=CA stage=[engineering](the sentence) kind=data centers (the words before it)
+   • Advanced 2 gigawatts (GW) of data center projects into final engineering since third quarter update, with approximately 3.6 GW now in final engineering.
+
+S31 pge 2026-04-23 3550 st=CA stage=[Final Engineering](the deck's stage label) kind=data centers (the words after it), the r
+   (sentence not in the extract: runs/c900/pge_slides.py (chain 900), warehouse/out)
+
+S32 pge 2026-04-23 3550 st=CA stage=[Final Engineering](the deck's stage label) kind=data centers (the words after it), the r
+   (sentence not in the extract: runs/c900/pge_slides.py (chain 900), warehouse/out)
+
+S33 pge 2026-04-23 4600 st=CA stage=[engineering](the sentence) kind=data centers (the words before it)
+   • Advanced customer data center projects in PG&E's service area, with approximately 4.6 gigawatts (GW) now in final engineering.
+
+S34 pge 2026-07-23 3110 st=CA stage=[Final Engineering](the deck's stage label) kind=data centers (the words after it), the r
+   (sentence not in the extract: runs/c900/pge_slides.py (chain 900), warehouse/out)
+
+S35 pge 2026-07-23 3880 st=CA stage=[Final Engineering](the deck's stage label) kind=data centers (the words after it), the r
+   (sentence not in the extract: runs/c900/pge_slides.py (chain 900), warehouse/out)
+
+S36 pge 2026-10-22 3880 st=CA stage=[Final Engineering](the deck's stage label) kind=data centers (the words after it), the r
+   (sentence not in the extract: runs/c900/pge_slides.py (chain 900), warehouse/out)
+
+S37 pge 2026-10-22 3880 st=CA stage=[Final Engineering](the deck's stage label) kind=data centers (the words after it), the r
+   (sentence not in the extract: runs/c900/pge_slides.py (chain 900), warehouse/out)
+
+S38 sempra 2026-08-06 10000 st=TX stage=[studies](the sentence) kind=large load; data centers not named in th
+   Includes: ~8 GW already energized and continuing to ramp, ~9 GW with technical studies validated by ERCOT, and ~10 GW with technical studies awaiting ERCOT validation that will become studied load if not validated.
+
+S39 sempra 2026-08-06 17000 st=TX stage=[studied](the sentence) kind=large load; data centers not named in th
+   atch Zero process remains to be determined, approximately 44 GW of large-load requests in Oncor's service territory are expected to be eligible as base or studied load, consisting of approximately 27 GW of base load and 17 GW of studied load.
+
+S40 sempra 2026-08-06 17000 st=TX stage=[studied](the sentence) kind=large load; data centers not named in th
+   proximately 44 gigawatts of large-load requests are expected to be eligible as base or studied load to be connected to Oncor's transmission system, consisting of approximately 27 gigawatts of base load and approximately 17 gigawatts of studied load.
+
+S41 sempra 2026-08-06 17000 st=TX stage=[Studied](the sentence) kind=large load; data centers not named in th
+   e under ERCOT evaluation in Batch Zero, representing potential 140%+ increase over Oncor's 31 GW peak demand. * Batch Zero Applicable Load 2 ▪ Initial submission of 44 GW collateralized by $2B+ from large load customers 17 GW Studied Load ▪ Applicable PUCT requirements include: ▪ Technical studies approved by ERCOT ✓ 44 GW ▪ Post financia
+
+S42 sempra 2026-08-06 9000 st=TX stage=[studies](the sentence) kind=large load; data centers not named in th
+   Includes: ~8 GW already energized and continuing to ramp, ~9 GW with technical studies validated by ERCOT, and ~10 GW with technical studies awaiting ERCOT validation that will be
+
+S43 sempra 2026-11-05 21000 st=TX stage=[studied](the sentence) kind=large load; data centers not named in th
+   Within Oncor's footprint, approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW as studied load.
+
+S44 sempra 2026-11-05 21000 st=TX stage=[studied](the sentence) kind=large load; data centers not named in th
+    conditional classification from ERCOT of customer loads submitted as part of ERCOT's Batch Zero process; approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW has been classified as studied load where Oncor is the transmission service provider.
+
+S45 sempra 2026-11-05 21000 st=TX stage=[Studied Load](the chart's label in its place) kind=large load; data centers not named in th
+   cor's Batch Zero submissions represent potential incremental load of 45 GW, an increase of ~135% over Oncor's system peak load of 33 GW, supporting robust upside capital opportunities at Oncor Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW Studied Load Energized Studied Load Energized Base Load Base Load 44 GW 45 GW Batch Zero Batch Zero 1 2 Elig
+
+rows 45

@@ -1,0 +1,16 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+___________ TestMendEighty.test_contracted_after_the_figure_is_load ___________
+
+self = <test_session26020_c940_mend13.TestMendEighty testMethod=test_contracted_after_the_figure_is_load>
+
+    def test_contracted_after_the_figure_is_load(self):  # CMS's deck of 31 July 2025
+        r, _ = read(find("cms", "Switch ~230 MW contracted", filed="2025-07-31"))
+>       self.assertEqual(r["230"]["status"], "under agreement")
+                         ^^^^^^^^
+E       KeyError: '230'
+
+tests\test_session26020_c940_mend13.py:782: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendEighty::test_contracted_after_the_figure_is_load
+1 failed, 1 passed, 131 deselected in 0.30s

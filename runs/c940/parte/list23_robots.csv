@@ -1,0 +1,5 @@
+host_key,kind,method,url
+ncuc,robots,GET,https://www.ncuc.gov/robots.txt
+ncuc,robots,GET,https://starw1.ncuc.gov/robots.txt
+kcc,robots,GET,https://kcc.ks.gov/robots.txt
+kcc,robots,GET,https://estar.kcc.ks.gov/robots.txt

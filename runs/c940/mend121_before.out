@@ -1,0 +1,27 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+_ TestMendHundredTwentyOne.test_an_address_with_no_accession_folder_gives_none _
+
+self = <test_session26020_c940_mend13.TestMendHundredTwentyOne testMethod=test_an_address_with_no_accession_folder_gives_none>
+
+    def test_an_address_with_no_accession_folder_gives_none(self):  # guard
+>       self.assertEqual(self.B.accession_of("https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany"), "")
+                         ^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'c925_build_c940m121' has no attribute 'accession_of'
+
+tests\test_session26020_c940_mend13.py:1353: AttributeError
+_____ TestMendHundredTwentyOne.test_the_accession_comes_from_the_address ______
+
+self = <test_session26020_c940_mend13.TestMendHundredTwentyOne testMethod=test_the_accession_comes_from_the_address>
+
+    def test_the_accession_comes_from_the_address(self):  # NorthWestern's release of 13 February 2025, as the extract records it
+        rec = find("northwestern", "The combined energy service requirement is expected to be 75 megawatts", filed="2025-02-13")
+>       self.assertEqual(self.B.accession_of(rec["doc_url"]), rec["accession"])
+                         ^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'c925_build_c940m121' has no attribute 'accession_of'
+
+tests\test_session26020_c940_mend13.py:1348: AttributeError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredTwentyOne::test_an_address_with_no_accession_folder_gives_none
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredTwentyOne::test_the_accession_comes_from_the_address
+2 failed, 222 deselected in 0.35s

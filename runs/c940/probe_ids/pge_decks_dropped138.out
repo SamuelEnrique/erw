@@ -1,0 +1,18 @@
+PG&E decks with a generic row: 8 ; read by chain 900's table: 5 ; decks the table reads: 7
+2024-07-25 NOT read by chain 900: 1 generic rows, kept 0, left out 1  data/1004980/000100498024000104/q224earningspresentation.htm
+        1000 not stated       [] 1,000 MW | System Capital Need B - B Incremental Load
+2024-11-07 NOT read by chain 900: 1 generic rows, kept 0, left out 1  data/1004980/000100498024000119/q324earningspresentation.htm
+        1000 not stated       [] 1,000 MW | System Capital Need B - B Incremental Load
+2025-02-13 read by chain 900: 4 generic rows, kept 0, left out 4  data/1004980/000100498025000008/q424earningspresentation.htm
+        5500 in study         [Engineering] 5.5 GW | Total Intake & Preliminary Engineering Final Engineering Construction
+        3500 asked            [Pipeline] 3.5 GW | (continues the figure before it) 
+        3500 in study         [Engineering] 3.5 GW | (continues the figure before it) 
+        5500 asked            [Pipeline] 5.5 GW | Pipeline as of February Pipeline as of June
+2025-04-24 NOT read by chain 900: 1 generic rows, kept 0, left out 1  data/1004980/000100498025000085/q125earningspresentation.htm
+        1400 asked            [Application] 1.4 GW | Reduction Final Engineering Load Ramp As of March
+2025-07-31 read by chain 900: 1 generic rows, kept 0, left out 1  data/1004980/000100498025000131/q225earningspresentation.htm
+       10000 asked            [pipeline] 10 GW | Targeting dividend payout by Flat to Down bills
+2026-02-12 read by chain 900: 1 generic rows, kept 1, left out 0  data/1004980/000100498026000008/q425earningspresentation.htm
+2026-04-23 read by chain 900: 2 generic rows, kept 2, left out 0  data/1004980/000100498026000032/q126earningspresentation.htm
+2026-10-22 read by chain 900: 1 generic rows, kept 1, left out 0  data/1004980/000100498026000056/q326earningspresentation.htm
+generic rows left out from decks chain 900's table does not read: 3

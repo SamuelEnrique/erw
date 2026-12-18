@@ -1,0 +1,14 @@
+host_key,kind,method,url
+nvpuc,robots,GET,https://puc.nv.gov/robots.txt
+nvpuc,robots,GET,https://pucweb1.state.nv.us/robots.txt
+wautc,robots,GET,https://www.utc.wa.gov/robots.txt
+wautc,robots,GET,https://apiproxy.utc.wa.gov/robots.txt
+madpu,robots,GET,https://www.mass.gov/robots.txt
+madpu,robots,GET,https://eeaonline.eea.state.ma.us/robots.txt
+ctpura,robots,GET,https://portal.ct.gov/robots.txt
+ctpura,robots,GET,https://www.dpuc.state.ct.us/robots.txt
+okocc,robots,GET,https://oklahoma.gov/robots.txt
+okocc,robots,GET,https://imaging.occ.ok.gov/robots.txt
+mspsc,robots,GET,https://www.psc.ms.gov/robots.txt
+nmprc,robots,GET,https://www.prc.nm.gov/robots.txt
+nmprc,robots,GET,https://edocket.prc.nm.gov/robots.txt

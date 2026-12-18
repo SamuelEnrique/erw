@@ -1,0 +1,6 @@
+build: exit=0, runs/c940/table34\large_load_utility_filings.csv: 1013 rows (18 'none named'); 1629 figures not taken; coverage: 33 parents with rows, 18 none named, 0 with rows from passages only, 1 not read
+found again: exit=0, found again: 774; failed: 0; document text not kept: 0
+validate: exit=0
+written: exit=0, /c/Users/Shared/Documents/erw/warehouse/output/analysis_internal/large_load_utility_filings.csv
+055ba0721a269c911809f5726136d82784df0dc7b855c7757143895e79e44afc */c/Users/Shared/Documents/erw/warehouse/output/analysis_internal/large_load_utility_filings.csv
+055ba0721a269c911809f5726136d82784df0dc7b855c7757143895e79e44afc *runs/c940/table34/large_load_utility_filings.csv

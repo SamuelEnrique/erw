@@ -1,0 +1,47 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+________ TestMendThirtyThree.test_a_states_demand_up_to_is_not_stated _________
+
+self = <test_session26020_c940_mend13.TestMendThirtyThree testMethod=test_a_states_demand_up_to_is_not_stated>
+
+    def test_a_states_demand_up_to_is_not_stated(self):  # FirstEnergy, 28 July 2026 (S198)
+        r, _ = read(find("firstenergy", "West Virginia demand up 137% to 4.3 GW", filed="2026-07-28"))
+>       self.assertEqual((r["6.4"]["status"], r["4.3"]["status"]), ("under agreement", "not stated"))
+E       AssertionError: Tuples differ: ('under agreement', 'under agreement') != ('under agreement', 'not stated')
+E       
+E       First differing element 1:
+E       'under agreement'
+E       'not stated'
+E       
+E       - ('under agreement', 'under agreement')
+E       + ('under agreement', 'not stated')
+
+tests\test_session26020_c940_mend13.py:377: AssertionError
+____________ TestMendThirtyThree.test_average_capacity_is_not_load ____________
+
+self = <test_session26020_c940_mend13.TestMendThirtyThree testMethod=test_average_capacity_is_not_load>
+
+    def test_average_capacity_is_not_load(self):  # Portland General, 12 May 2026 (S345)
+        r, s = read(find("portland", "~130 MW average capacity", filed="2026-05-12"))
+>       self.assertEqual((s["130 MW"], r["430"]["status"]), ("an average size, not load", "under agreement"))
+                          ^^^^^^^^^^^
+E       KeyError: '130 MW'
+
+tests\test_session26020_c940_mend13.py:381: KeyError
+_____ TestMendThirtyThree.test_stage_words_do_not_cross_a_dated_headline ______
+
+self = <test_session26020_c940_mend13.TestMendThirtyThree testMethod=test_stage_words_do_not_cross_a_dated_headline>
+
+    def test_stage_words_do_not_cross_a_dated_headline(self):  # Exelon, 30 July 2026 (S131): "IL: Tract plans for 1GW Data Center"
+        r, _ = read(find("exelon", "Rapid, large scale load growth creates", filed="2026-07-30"))
+>       self.assertEqual(r["1"]["status"], "not stated")
+E       AssertionError: 'under agreement' != 'not stated'
+E       - under agreement
+E       + not stated
+
+tests\test_session26020_c940_mend13.py:373: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtyThree::test_a_states_demand_up_to_is_not_stated
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtyThree::test_average_capacity_is_not_load
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtyThree::test_stage_words_do_not_cross_a_dated_headline
+3 failed, 61 deselected in 0.30s

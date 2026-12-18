@@ -1,0 +1,28 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+____________ TestMendThirtySeven.test_a_slide_label_of_wind_output ____________
+
+self = <test_session26020_c940_mend13.TestMendThirtySeven testMethod=test_a_slide_label_of_wind_output>
+
+    def test_a_slide_label_of_wind_output(self):  # Portland General Electric's slides of 26 April 2024
+        r, s = read(find("portland", "Extended Day-Ahead Market", filed="2024-04-26"))
+>       self.assertEqual(s["1 GW"], "a label of generation output, not load")
+                         ^^^^^^^^^
+E       KeyError: '1 GW'
+
+tests\test_session26020_c940_mend13.py:417: KeyError
+_______ TestMendThirtySeven.test_power_sold_under_innovative_structures _______
+
+self = <test_session26020_c940_mend13.TestMendThirtySeven testMethod=test_power_sold_under_innovative_structures>
+
+    def test_power_sold_under_innovative_structures(self):  # AES's 10-K of 28 February 2022
+        _, s = read(find("aes", "2 GW of other innovative structures", filed="2022-02-28"))
+>       self.assertEqual(s["2 GW"], "power sold, not load")
+                         ^^^^^^^^^
+E       KeyError: '2 GW'
+
+tests\test_session26020_c940_mend13.py:413: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtySeven::test_a_slide_label_of_wind_output
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtySeven::test_power_sold_under_innovative_structures
+2 failed, 69 deselected in 0.29s

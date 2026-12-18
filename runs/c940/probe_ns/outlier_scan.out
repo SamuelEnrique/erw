@@ -1,0 +1,51 @@
+== asked: 359 rows; smallest and largest
+          5 northwestern 2025-07-31 [5 megawatts] letter of intent | the company's
+         14 sempra 2025-03-03 [14 MW] requests | the company's
+         14 sempra 2026-02-26 [14 MW] requests | the company's
+         50 northwestern 2025-02-13 [50 MW] Letter of Intent | the company's
+     273000 sempra 2026-02-26 [273 GW] Requests | the company's
+     282000 sempra 2026-08-06 [282 gigawatts] requests | the company's
+     293000 sempra 2026-11-05 [293 gigawatts] requests | the company's
+     298000 sempra 2026-08-06 [298 GW] queue | the company's
+== in service: 27 rows; smallest and largest
+         30 firstenergy 2024-11-08 [30 MW] Data Center Peak load | the company's
+         40 pge 2026-02-12 [40 MW] Energized | the company's
+         50 mdu 2026-05-07 [50 MW] currently online | the company's
+         60 mdu 2026-08-06 [60 MW] currently online | the company's
+       8000 sempra 2026-08-06 [8 GW] already energized | the company's
+      10000 sempra 2026-11-05 [10 GW] already energized | the company's
+      10000 sempra 2026-11-05 [10 GW] already energized | the company's
+      10000 sempra 2026-11-05 [10 GW] Energized | the company's
+== in study: 46 rows; smallest and largest
+       1400 pge 2025-02-13 [1,400 MW] Final Engineering | the company's (its own deck)
+       1400 pge 2025-07-31 [1,400 MW] Final Engineering | the company's (its own deck)
+       1500 pge 2025-07-31 [1,500 MW] Final Engineering | the company's (its own deck)
+       1500 pge 2025-10-23 [1,500 MW] Final Engineering | the company's (its own deck)
+      95000 firstenergy 2025-07-30 [95 GWs] studies | the company's
+      95000 firstenergy 2026-04-28 [95 GW] studies | the company's (its own deck)
+     101000 firstenergy 2026-07-28 [101 GW] studies | the company's (its own deck)
+     117000 firstenergy 2026-10-27 [117 GW] studies | the company's (its own deck)
+== not stated: 170 rows; smallest and largest
+         47 coned 2026-11-05 [47 MW]  | the company's
+        100 ottertail 2022-05-03 [100 MW]  | the company's
+        105 cms 2022-02-03 [105 MW]  | the company's
+        200 cms 2022-10-27 [200 MW]  | the company's
+      20000 aep 2025-06-09 [20 gigawatts]  | the company's
+      26000 sempra 2024-04-02 [26 GW]  | the company's
+      63000 aep 2026-05-05 [63 GW]  | the company's
+     122000 sempra 2026-05-07 [122 gigawatts]  | the company's
+== under agreement: 370 rows; smallest and largest
+         10 allete 2022-02-16 [10 MW] entered into an electric service agreeme | the company's
+         10 allete 2022-05-05 [10 MW] electric service agreement | the company's
+         10 allete 2022-08-03 [10 MW] electric service agreement | the company's
+         10 allete 2022-11-09 [10 MW] electric service agreement | the company's
+      49000 aep 2026-10-28 [49 gigawatts] executed Letters of Agreement | the company's
+      56000 aep 2026-02-12 [56 GW] backed by signed agreements | the company's
+      69000 aep 2026-07-30 [69 GW] contracted loa | the company's
+      84000 aep 2026-10-28 [84 GW] contracted loa | the company's
+== service years before the filing year, or more than 15 years after
+   ameren 2026-09-28 9000 not stated year=2045 words=[by 2045]
+   ameren 2026-11-06 6000 not stated year=2045 words=[by 2045]
+   sempra 2024-04-02 26000 not stated year=2040 words=[by 2040]
+   sempra 2024-04-02 2600 asked year=2023 words=[in 2023]
+== value as written against mw

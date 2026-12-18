@@ -1,0 +1,8 @@
+sempra 2025-11-05 5000 asked [('x_stage_words', 'Requests', 'Active Requests Load'), ('x_stage_basis', 'the figure before it', "the table's heading"), ('x_load_kind', 'not data centers (the words before it: M', 'not data centers (the label right before')]
+sempra 2025-11-05 4000 asked [('x_stage_words', 'Requests', 'Active Requests Load'), ('x_stage_basis', 'the figure before it', "the table's heading"), ('x_load_kind', 'not data centers (the words before it: O', 'not data centers (the label right before')]
+sempra 2025-11-05 3000 asked [('x_stage_words', 'Requests', 'Active Requests Load'), ('x_stage_basis', 'the figure before it', "the table's heading"), ('x_load_kind', 'not data centers (the words after it: Ma', 'not data centers (the label right before')]
+sempra 2026-02-26 6000 asked [('x_load_kind', 'not data centers (the words after it: No', 'not data centers (the label right before')]
+sempra 2026-02-26 4000 not stated [('status', 'not stated', 'asked'), ('x_stage_words', '', 'Active Requests Load'), ('x_stage_basis', '', "the table's heading"), ('x_load_kind', 'not data centers (the words before it: O', 'not data centers (the label right before')]
+sempra 2026-02-26 38000 asked [('x_stage_words', 'Requests', 'Active Requests Load')]
+sempra 2026-02-26 255000 asked [('x_stage_words', 'Requests', 'Active Requests Load'), ('x_stage_basis', 'the figure before it', "the table's heading")]
+changed 7 gone 1 new 0

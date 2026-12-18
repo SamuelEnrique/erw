@@ -1,0 +1,3 @@
+host_key,kind,method,url
+mopsc,home,GET,https://psc.mo.gov/
+mopsc,home,GET,https://efis.psc.mo.gov/

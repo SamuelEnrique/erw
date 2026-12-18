@@ -1,0 +1,5 @@
+runs/c940/table72/large_load_utility_filings.csv
+  ERW Data Standard v0, shape events: PASS (0 error(s), 0 warning(s))
+  info  rows=996 columns=34 header_comment_lines=4
+  info  event_date 2022-01-12T00:00:00Z .. 2026-12-14T00:00:00Z
+  info  events=996 event_types=['filing'] sources=1

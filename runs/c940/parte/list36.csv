@@ -1,0 +1,3 @@
+host_key,kind,method,url
+ndpsc,terms,GET,https://www.psc.nd.gov/disclaimer
+ndapps,robots,GET,https://apps.psc.nd.gov/robots.txt

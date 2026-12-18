@@ -1,0 +1,16 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+____ TestMendNinetySeven.test_a_table_rows_figure_is_load_whatever_follows ____
+
+self = <test_session26020_c940_mend13.TestMendNinetySeven testMethod=test_a_table_rows_figure_is_load_whatever_follows>
+
+    def test_a_table_rows_figure_is_load_whatever_follows(self):  # Oncor's "Other 26 5 GW", 26 February 2026
+        r, _ = read(find("sempra", "Other 26 5 GW represents ~60% increase", filed="2026-02-26"))
+>       self.assertEqual((r["5"]["status"], r["5"]["x_state"]), ("asked", "TX"))
+                          ^^^^^^
+E       KeyError: '5'
+
+tests\test_session26020_c940_mend13.py:990: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendNinetySeven::test_a_table_rows_figure_is_load_whatever_follows
+1 failed, 1 passed, 172 deselected in 0.38s

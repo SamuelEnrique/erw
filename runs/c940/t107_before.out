@@ -1,0 +1,29 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+_____ TestMendHundredSeven.test_a_copy_with_no_state_or_date_is_a_repeat ______
+
+self = <test_session26020_c940_mend13.TestMendHundredSeven testMethod=test_a_copy_with_no_state_or_date_is_a_repeat>
+
+    def test_a_copy_with_no_state_or_date_is_a_repeat(self):
+        rows = [_row(mw="600", status="asked"), _row(mw="600", status="asked", x_state="WY", x_service_date_words="by 2030")]
+        kept = drop_repeats()(rows, [])
+>       self.assertEqual([(x["x_state"], x["x_service_date_words"]) for x in kept], [("WY", "by 2030")])
+E       AssertionError: Lists differ: [('', ''), ('WY', 'by 2030')] != [('WY', 'by 2030')]
+E       
+E       First differing element 0:
+E       ('', '')
+E       ('WY', 'by 2030')
+E       
+E       First list contains 1 additional elements.
+E       First extra element 1:
+E       ('WY', 'by 2030')
+E       
+E       - [('', ''), ('WY', 'by 2030')]
+E       ?  ----------
+E       
+E       + [('WY', 'by 2030')]
+
+tests\test_session26020_c940_mend13.py:1147: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredSeven::test_a_copy_with_no_state_or_date_is_a_repeat
+1 failed, 1 passed in 0.26s

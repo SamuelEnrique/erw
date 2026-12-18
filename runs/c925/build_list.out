@@ -1,0 +1,83 @@
+| # | Parent (SEC CIK) | Retail MWh 2025, its operating companies | States | Read by chain 900 |
+|---:|---|---:|---|---|
+| 1 | Duke Energy Corp (1326160) | 218,253,184 | FL;IN;KY;NC;OH;SC | newest earnings release only |
+| 2 | Exelon Corp (1109357) | 196,223,015 | DC;DE;IL;MD;NJ;PA | earnings slides, all 12 decks Feb 2024 to Oct 2026 (exelon_pipeline.csv, 35 rows) |
+| 3 | Southern Co (92122) | 151,335,184 | AL;GA;MS | earnings exhibits, 12 from 2024 (none stated); newest release read again |
+| 4 | American Electric Power Co Inc (4904) | 149,485,322 | AR;IN;KY;LA;MI;OH;OK;TN;TX;VA;WV | earnings exhibits, 12 from 2024 (two dated statements); 10-Qs of Jul and Oct 2026 (Batch Zero, Piketon) |
+| 5 | FirstEnergy Corp (1031296) | 148,466,815 | MD;NJ;NY;OH;PA;WV | earnings decks, all 10 filed Feb 2024 to Oct 2026 (fe_pipeline.csv, 236 rows) |
+| 6 | NextEra Energy Inc (753308) | 129,983,672 | FL | newest earnings release only |
+| 7 | Entergy Corp (65984) | 128,850,781 | AR;LA;MS;TN;TX | earnings exhibits, 12 from 2024 (none stated) |
+| 8 | Berkshire Hathaway Energy Co (1081316) | 128,381,257 | CA;IA;ID;IL;NV;OR;SD;UT;WA;WY | no |
+| 9 | Dominion Energy Inc (715957) | 126,323,294 | NC;SC;VA | earnings exhibits, 12 Feb 2024 to Oct 2026 (data centers in risk factors only) |
+| 10 | Xcel Energy Inc (72903) | 94,177,250 | CO;MI;MN;ND;NM;SD;TX;WI | earnings exhibits from 2024 (no exhibit the pattern finds); newest release read |
+| 11 | Edison International (827052) | 78,271,473 | CA | no |
+| 12 | PPL Corp (922224) | 74,600,005 | KY;PA;RI;VA | earnings releases, all 12 Feb 2024 to Nov 2026 (pipeline stated in the last two) |
+| 13 | PG&E Corp (1004980) | 71,760,462 | CA | earnings slides, about 11 decks Feb 2025 to Oct 2026 (pipeline by stage, 56 rows) |
+| 14 | Ameren Corp (1002910) | 65,412,095 | IL;MO | newest earnings release only |
+| 15 | Consolidated Edison Inc (1047862) | 59,574,910 | NJ;NY | no |
+| 16 | National Grid plc (1004315) | 52,969,181 | MA;NY | no |
+| 17 | Eversource Energy (72741) | 51,668,004 | CT;MA;NH | no |
+| 18 | DTE Energy Co (936340) | 44,578,632 | MI | newest earnings release only |
+| 19 | Evergy Inc (1711269) | 42,918,802 | KS;MO | newest earnings release only |
+| 20 | Public Service Enterprise Group Inc (788784) | 40,578,221 | NJ | no |
+| 21 | CMS Energy Corp (811156) | 37,421,697 | MI | newest earnings release only |
+| 22 | WEC Energy Group Inc (783325) | 36,638,123 | MI;WI | newest earnings release only |
+| 23 | Avangrid Inc (1634997) | 36,341,606 | CT;ME;NY | no |
+| 24 | Pinnacle West Capital Corp (764622) | 34,197,800 | AZ | earnings slides, 11 decks from Feb 2024 (committed load from Nov 2025) |
+| 25 | OGE Energy Corp (1021635) | 33,544,594 | AR;OK | newest earnings release only |
+| 26 | AES Corp (874761) | 27,419,417 | IN;OH | no |
+| 27 | Alliant Energy Corp (352541) | 25,177,728 | IA;WI | newest earnings release only |
+| 28 | Puget Energy Inc (1085392) | 23,472,996 | WA | 10-Qs Jul to Nov 2026 |
+| 29 | Portland General Electric Co (784977) | 21,106,658 | OR | newest earnings release only |
+| 30 | Tampa Electric Co (96271) | 20,943,274 | FL | no |
+| 31 | Sempra (1032208) | 16,788,460 | CA | Oncor's releases and 10-Q/10-K, 2022 to 2026 (LC&I queue, Batch Zero); Sempra's own filings not read |
+| 32 | IDACORP Inc (1057877) | 16,179,760 | ID;OR | newest earnings release; 10-Qs Jul to Nov 2026 |
+| 33 | NiSource Inc (1111711) | 15,663,885 | IN | newest earnings release only |
+| 34 | NorthWestern Energy Group Inc (1993004) | 10,756,760 | MT;SD;WY | earnings releases, all 12 Feb 2024 to Nov 2026, and the slides of 5 Nov 2026 (nwe_requests.csv, 21 rows) |
+| 35 | Tucson Electric Power Co (100122) | 10,734,350 | AZ | 10-Qs Jul to Nov 2026 |
+| 36 | Avista Corp (104918) | 10,157,989 | AK;ID;MT;WA | 10-Qs Jul to Nov 2026 |
+| 37 | TXNM Energy Inc (1108426) | 10,045,453 | NM | 10-Qs of Jul and Oct 2026 (Batch Zero deposits); newest release |
+| 38 | Cleco Corporate Holdings LLC (1089819) | 8,914,076 | LA | no |
+| 39 | ALLETE Inc (66756) | 8,672,072 | MN;WI | 10-Qs from Jul 2026 (none filed) |
+| 40 | El Paso Electric Co (31978) | 8,641,908 | NM;TX | 10-Qs from Jul 2026 (none filed) |
+| 41 | Hawaiian Electric Industries Inc (354707) | 8,423,384 | HI | no |
+| 42 | Algonquin Power & Utilities Corp (1174169) | 6,315,747 | AR;CA;KS;MO;NH;OK | no |
+| 43 | Bright Horizon Energy Corp (Black Hills Corp's CIK) (1130464) | 6,287,062 | CO;MT;SD;WY | newest earnings release only (as Black Hills) |
+| 44 | Otter Tail Corp (1466593) | 5,917,736 | MN;ND;SD | 10-Qs Jul to Nov 2026 |
+| 45 | Central Hudson Gas & Electric Corp (CIK not known here) | 5,049,181 | NY | no |
+| 46 | CenterPoint Energy Inc (1130310) | 4,992,042 | IN | 10-Qs and 10-Ks, 12 since 2024 (Batch Zero only); releases of 2023 to 2026 (no queue figure) |
+| 47 | MDU Resources Group Inc (67716) | 4,579,094 | MT;ND;SD;WY | no |
+| 48 | MGE Energy Inc (1161728) | 3,220,706 | WI | no |
+| 49 | Unitil Corp (755001) | 1,574,230 | MA;NH | no |
+| 50 | UGI Corp (884614) | 996,852 | PA | no |
+| 51 | Chesapeake Utilities Corp (19745) | 686,006 | FL | no |
+| 52 | American States Water Co (1056903) | 136,726 | CA | no |
+
+Operating companies with no SEC-filing parent known to the ERW: 25 of 144, 27,151,411 of 2,541,960,342 MWh.
+- Duquesne Light Co (PA): 12,200,899 MWh; no SEC filing known to the ERW
+- Green Mountain Power Corp (VT): 4,144,584 MWh; no SEC filing known to the ERW
+- Morenci Water and Electric (AZ): 2,935,735 MWh
+- AGC Division of APGI Inc (IN): 2,597,631 MWh
+- Versant Power (ME): 1,905,474 MWh; no SEC filing known to the ERW
+- Upper Peninsula Power Company (MI): 783,777 MWh
+- Lockhart Power Co (SC): 717,423 MWh
+- Consolidated Water Power Co (WI): 433,410 MWh
+- Alpena Power Co (MI): 266,670 MWh
+- Northwestern Wisconsin Elec Co (MN;WI): 187,726 MWh
+- Citizens Electric Co - (PA) (PA): 158,506 MWh
+- Ohio Valley Electric Corp (OH): 112,277 MWh
+- Dahlberg Light & Power Co (WI): 111,754 MWh
+- Wellsborough Electric Co (PA): 100,181 MWh
+- Mt Carmel Public Utility Co (IL): 85,206 MWh
+- Pike County Light & Power Co (PA): 83,625 MWh
+- Alaska Power and Telephone Co (AK): 78,783 MWh
+- Amana Society Service Co (IA): 62,435 MWh
+- TDX North Slope Generating Co (AK): 51,610 MWh
+- Black Diamond Power Co (WV): 47,764 MWh
+- North Central Power Co Inc (WI): 39,212 MWh
+- Pioneer Power and Light Co (WI): 18,796 MWh
+- Westfield Electric Company (WI): 12,444 MWh
+- Ajo Improvement Co (AZ): 8,096 MWh
+- Fishers Island Utility Co Inc (NY): 7,393 MWh
+
+52 parents written to docs\state\c925\utility_list.csv

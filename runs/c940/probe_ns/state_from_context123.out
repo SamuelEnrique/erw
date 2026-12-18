@@ -1,0 +1,73 @@
+48 rows, 24 distinct
+avista 125 WA asked -> Avista Corp (1: 2026-06-02)
+   S: The Customer is seeking an initial load demand of 125 megawatts (MW) starting in 2029, with a pathway to expand to 500 MW by 2032, subject to further evaluation, regulatory review and the execution of definitive agreemen
+   C: on-binding memorandum of understanding (the MOU) with a developer (the Customer) in the Company's Washington service territory seeking a system interconnection and energy supply to support future operations of a large load electric service.
+avista 125 WA asked -> Avista Corp (2: 2026-08-03, 2026-11-04)
+   S: The developer is seeking an initial load demand of 125 MW starting in 2029, with a pathway to expand to 500 MW by 2032.
+   C: In May 2026, we entered into a non-binding memorandum of understanding (MOU) with a data center developer seeking interconnection and energy supply in our Washington service territory.
+avista 500 WA asked -> Avista Corp (1: 2026-06-02)
+   S: The Customer is seeking an initial load demand of 125 megawatts (MW) starting in 2029, with a pathway to expand to 500 MW by 2032, subject to further evaluation, regulatory review and the execution of definitive agreemen
+   C: on-binding memorandum of understanding (the MOU) with a developer (the Customer) in the Company's Washington service territory seeking a system interconnection and energy supply to support future operations of a large load electric service.
+avista 500 WA asked -> Avista Corp (2: 2026-08-03, 2026-11-04)
+   S: The developer is seeking an initial load demand of 125 MW starting in 2029, with a pathway to expand to 500 MW by 2032.
+   C: In May 2026, we entered into a non-binding memorandum of understanding (MOU) with a data center developer seeking interconnection and energy supply in our Washington service territory.
+brighthorizon 600 WY asked -> Bright Horizon Energy Corp (Black Hills Corp's CIK) (1: 2026-08-05)
+   S: Our current financial plan includes 600 MW by 2030 driven by Microsoft's expansion of existing operations and Meta's new AI data center.
+   C: "We are also focused on serving our large-load demand pipeline of more than 3 GW in Wyoming.
+mdu 180 ND in service -> MDU Resources Group Inc (3: 2025-05-08, 2025-08-07, 2025-11-10)
+   S: At full capacity, the data center requires 180 MW of electricity, which is the equivalent of about 28 percent of the Company's generation portfolio.
+   C: In March 2023, the Company began to provide power for Applied Digital's data center near Ellendale, North Dakota.
+mdu 180 ND in service -> MDU Resources Group Inc (2: 2026-08-06, 2026-11-06)
+   S: At full capacity, the data center requires 180 MW of electricity, equivalent to approximately 21 percent of the Company's generation portfolio.
+   C: In March 2023, the Company began to provide power for Applied Digital's data center near Ellendale, North Dakota.
+mdu 180 ND under agreement -> MDU Resources Group Inc (7: 2023-08-03, 2023-11-02, 2024-02-22, 2024-05-02, 2024-08-08, 2024-11-07, 2025-02-20)
+   S: At full capacity, the data center requires 180 megawatts of electricity, which is the equivalent of about 28 percent of the Company's generation portfolio.
+   C:  Applied Digital Corporation's data center near Ellendale, North Dakota under an interim electric service agreement approved by the NDPSC, and on June 6, 2023, the NDPSC unanimously approved the Company's electric service agreement request.
+mdu 180 ND in service -> MDU Resources Group Inc (2: 2026-02-20, 2026-05-07)
+   S: At full capacity, the data center requires 180 MW of electricity, which is the equivalent of about 21 percent of the Company's generation portfolio.
+   C: In March 2023, the Company began to provide power for Applied Digital's data center near Ellendale, North Dakota.
+mdu 280 ND in service -> MDU Resources Group Inc (1: 2026-11-06)
+   S: A total of 280 MW of Applied Digital's data center load is currently online.
+   C: The NDPSC approved an electric service agreement to serve an additional 350 MW of data center load with Applied Digital in the Company's service territory. The third HPC building at Ellendale is scheduled to begin ramping in January 2027.
+mdu 430 ND under agreement -> MDU Resources Group Inc (1: 2026-08-06)
+   S: At full capacity, the campus would require 430 megawatts of electricity.
+   C: ◦ Entered into an electric service agreement (ESA) in June with Applied Digital Corp. to serve Polaris Forge 3, an AI Factory near Center, North Dakota.
+mdu 50 ND in service -> MDU Resources Group Inc (2: 2026-05-07)
+   S: Approximately 50 MW of the incremental data center load is currently online with an additional 50 MW expected to be fully online by the end of the second quarter of 2026.
+   C: urchased from the MISO market and does not impact other customers' power supply. An electric service agreement to serve an additional 350 MW data center load with Applied Digital in the Company's service territory was approved by the NDPSC.
+mdu 60 ND in service -> MDU Resources Group Inc (1: 2026-08-06)
+   S: Approximately 60 MW of the incremental data center load is currently online, with the remaining capacity available and awaiting Applied Digital's request to increase service.
+   C: m the MISO market and does not impact the power supply available to other customers. The NDPSC approved an electric service agreement to serve an additional 350 MW of data center load with Applied Digital in the Company's service territory.
+northwestern 1100 MT asked -> NorthWestern Energy Group Inc (2: 2025-10-30, 2026-02-12)
+   S: The combined energy service requirement associated with these letters of intent is currently expected to be 175 megawatts beginning in late 2027, or earlier, with growth of up to 1,100 megawatts or more by 2030.
+   C: ructure and generation resources needed to support their proposed need. We had previously disclosed in December 2024, two separate nonbinding letters of intent to provide electric supply services for data centers being developed in Montana.
+northwestern 150 MT under agreement -> NorthWestern Energy Group Inc (2: 2026-04-30, 2026-07-30)
+   S: The combined energy service requirement associated with these development agreements is currently expected to be 150 megawatts beginning in late 2027, with growth of up to approximately 1,500 megawatts or more by 2030.
+   C:  services for data centers being developed in Montana. In April 2026, we signed a development agreement with Quantica Infrastructure to evaluate the transmission infrastructure and generation resources needed to support their proposed need.
+northwestern 1500 MT under agreement -> NorthWestern Energy Group Inc (2: 2026-04-30, 2026-07-30)
+   S: The combined energy service requirement associated with these development agreements is currently expected to be 150 megawatts beginning in late 2027, with growth of up to approximately 1,500 megawatts or more by 2030.
+   C:  services for data centers being developed in Montana. In April 2026, we signed a development agreement with Quantica Infrastructure to evaluate the transmission infrastructure and generation resources needed to support their proposed need.
+northwestern 175 MT asked -> NorthWestern Energy Group Inc (2: 2025-10-30, 2026-02-12)
+   S: The combined energy service requirement associated with these letters of intent is currently expected to be 175 megawatts beginning in late 2027, or earlier, with growth of up to 1,100 megawatts or more by 2030.
+   C: ructure and generation resources needed to support their proposed need. We had previously disclosed in December 2024, two separate nonbinding letters of intent to provide electric supply services for data centers being developed in Montana.
+northwestern 400 MT asked -> NorthWestern Energy Group Inc (1: 2025-02-13)
+   S: The combined energy service requirement is expected to be 75 megawatts beginning in early 2026 with growth of up to 400 megawatts or more by 2030.
+   C: In December 2024, we announced two separate nonbinding letters of intent to provide electric supply services for data centers being developed in Montana.
+northwestern 75 MT asked -> NorthWestern Energy Group Inc (1: 2025-02-13)
+   S: The combined energy service requirement is expected to be 75 megawatts beginning in early 2026 with growth of up to 400 megawatts or more by 2030.
+   C: In December 2024, we announced two separate nonbinding letters of intent to provide electric supply services for data centers being developed in Montana.
+wec 1300 WI not stated -> Wisconsin Electric Power Co (2: 2026-02-20)
+   S: Additionally, Vantage Data Centers plans to develop a large data center campus in Port Washington that is forecasted to add 1.3 GWs of demand through 2030.
+   C: economic developments. Microsoft has announced plans to invest over $20 billion in data centers in southern Wisconsin over the next several years, and we expect up to 2.6 GWs of load growth in the Milwaukee-to-Chicago corridor through 2030.
+wec 1300 WI not stated -> Wisconsin Electric Power Co (2: 2026-10-30)
+   S: Additionally, Vantage Data Centers is developing a large data center campus in Port Washington that is forecasted to add 1.3 GWs of demand through 2031.
+   C: $20 billion in data centers in southeastern Wisconsin over the next several years, and we expect up to 3.2 GWs of load growth in the Milwaukee-to-Chicago corridor through 2031. The first phase of the project went into service in April 2026.
+wec 1300 WI not stated -> Wisconsin Electric Power Co (2: 2026-05-07)
+   S: Additionally, Vantage Data Centers plan to develop a large data center campus in Port Washington that is forecasted to add 1.3 GWs of demand through 2030.
+   C: omic developments. Microsoft has announced plans to invest over $20 billion in data centers in southeastern Wisconsin over the next several years, and we expect up to 2.6 GWs of load growth in the Milwaukee-to-Chicago corridor through 2030.
+wec 1300 WI not stated -> Wisconsin Electric Power Co (2: 2026-08-04)
+   S: Additionally, Vantage Data Centers is developing a large data center campus in Port Washington that is forecasted to add 1.3 GWs of demand through 2030.
+   C: $20 billion in data centers in southeastern Wisconsin over the next several years, and we expect up to 2.6 GWs of load growth in the Milwaukee-to-Chicago corridor through 2030. The first phase of the project went into service in April 2026.
+wec 2200 WI asked -> Wisconsin Electric Power Co (4: 2026-02-20, 2026-05-07)
+   S: This site has the potential to add an incremental 2.2 GWs, for a total of up to 3.5 GWs over time.
+   C: pect up to 2.6 GWs of load growth in the Milwaukee-to-Chicago corridor through 2030. Additionally, Vantage Data Centers plans to develop a large data center campus in Port Washington that is forecasted to add 1.3 GWs of demand through 2030.
