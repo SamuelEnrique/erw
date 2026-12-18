@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 06:14 UTC: C940-681: eye read 405 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: as at C940-676; next `bash runs/c940/eye_draw.sh 406 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `jz` next.
 - 06:13 UTC: C940-680: the key lookup prints each NorthWestern slide row's own agreement status; tested before and after over eye reads 380 to 404 and over all 94 NorthWestern rows. If this window stops here: as at C940-676; next `bash runs/c940/eye_draw.sh 405 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `jy` next.
 - 06:09 UTC: C940-679: eye read 404 (`--fewest`), kept 59/60 (K46 a first-pass slip: the cut line showed Sabey's status before Atlas's row), dropped 60/60; no change. If this window stops here: as at C940-676; next C940-680, the lookup prints each NorthWestern slide row's own Agreement Status; then `bash runs/c940/eye_draw.sh 405 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `jy` next.
 - 06:08 UTC: C940-678: eye read 403 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: as at C940-676; next `bash runs/c940/eye_draw.sh 404 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `jx` next.
