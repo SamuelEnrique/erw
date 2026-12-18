@@ -40,7 +40,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## 01:44 UTC
 
 - **C940-493, eye read 245, drawn with `--fewest` (table138, seed 94245; `runs/c940/eye245/`), both sides read blind (`close.out`): no change.**
-  - Kept, first pass: 60 of 60 as settled, no difference. After the full read: 49 right, 7 Known limits, 4 not sure (Q4 4). The 7 Known limits are each listed: AES Indiana's 390 MW; WEC's Port Washington copy with no state (2 March 2026); DTE's 4 GW reading "discussions" (15 May 2026); the merger deck's "130+ GW large load" template text in its VA copy (18 May 2026); CenterPoint's Houston "~5GW Firmly Committed" with no state (19 February 2026); CMS's pipeline chart (5 GW) and Corning's "~100 MW signed in 2025" (28 April and 27 October 2026).
+  - Kept, first pass: 60 of 60 as settled, no difference. After the full read: 49 right, 7 Known limits, 4 not sure (Q4 4). The 7 Known limits are each listed: AES Indiana's 390 MW; WEC's Port Washington copy with no state (2 March 2026); DTE's 4 GW reading "discussions" (15 May 2026); the merger deck's "130+ GW large load" template text in its VA copy (18 May 2026); CenterPoint's Houston "~5GW Firmly Committed" with no state (19 February 2026); CMS's pipeline chart (5 GW, 28 April 2026) and Corning's "~100 MW signed in 2025" (27 October 2026).
   - Dropped, read blind: 60 of 60 as settled, all right (NextEra's and Dominion's "Assumes 5,000 MW project" among them, a hypothetical).
   - Settled, unchanged: 751 rows, 573 right, 131 Known limits, 47 not sure; dropped, 607 sentences in 12,976 reads.
 
