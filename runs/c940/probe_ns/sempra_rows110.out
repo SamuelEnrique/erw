@@ -1,0 +1,127 @@
+80 rows, 63 groups, Counter({'asked': 64, 'in study': 8, 'in service': 6, 'not stated': 2})
+G1 mw=14 asked stage=[requests](the sentence) st=TX date=[] kind=not data centers (the label right before it:  x2 ['2025-03-03', '2026-02-26']
+   W: pportunity Requests for Transmission Level Interconnection (as of December 31, 2024) Government: 4 requests totaling to 14MW; Utility: 73 Requests totaling 3 GW Other Large Loads refers to requests over 100MW excluding large load 
+G2 mw=300 asked stage=[proposed](the sentence) st=TX date=[] kind=data centers (the words after it) x1 ['2025-03-03']
+   W: Distribution center growth and proximity to Tesla Gigafactory Hutto Megasite: 1,400-acre development including proposed 300 MW data center Oncor Distribution Service Territory/Transmission Footprint by County DFW Alliance Texas: L
+G3 mw=2600 asked stage=[pipeline](the figure before it) st=TX date=[in 2023] kind=large load; the sentence names data centers x1 ['2024-04-02']
+   W: 23, up center expansion 9.6% YoY • Facilities in queue range in • Tyler Texas saw largest growth of size from 300 MW to 2.6 GW small Commercial & Industrial customers (0-499 kW) in 2023 1.
+G4 mw=3000 asked stage=[Active Requests Load](the table's heading) st=TX date=[] kind=not data centers (the label right before it:  x1 ['2025-11-05']
+   W: st LC&I demand growth, with 606 active requests totaling 226 GW and 1 projects its peak demand to more than double by 2031 from current peak demand of 31 GW Q3­2025 Active Requests Load Data Cen ter / IT 356 210 GW Oil + Gas 101 4
+G5 mw=3000 asked stage=[Requests](the sentence) st=TX date=[] kind=not data centers (the label right before it:  x1 ['2025-03-03']
+   W: LC&I Customer Loads Driving Future Demand Opportunity Requests for Transmission Level Interconnection (as of December 31, 2024) Government: 4 requests totaling to 14MW; Utility: 73 Requests totaling 3 GW Other Large Loads refers
+G6 mw=3000 asked stage=[requests](the sentence) st=TX date=[] kind=not data centers (the label right before it:  x1 ['2026-02-26']
+   W: Government: 4 requests totaling to 14 MW; Utility: 90 requests totaling 3 GW. 3.
+G7 mw=4000 asked stage=[Active Requests Load](the table's heading) st=TX date=[] kind=not data centers (the label right before it:  x3 ['2025-11-05', '2026-02-26']
+   W: ouble by 2031 from current peak demand of 31 GW Q3­2025 Active Requests Load Data Cen ter / IT 356 210 GW Oil + Gas 101 4 GW Utility + Government 93 3 GW Manufacturing 29 5 GW Other 27 4 GW Total 606 226 GW Quarter­Over­Quarter In
+G8 mw=4000 asked stage=[Requests](the figure before it) st=TX date=[] kind=large load; the sentence names data centers x1 ['2025-03-03']
+   W: Customer Loads Driving Future Demand Opportunity Requests for Transmission Level Interconnection (as of December 31, 2024) Government: 4 requests totaling to 14MW; Utility: 73 Requests totaling 3 GW Other Large Loads refers to req
+G9 mw=4000 asked stage=[requests](the sentence) st=TX date=[] kind=not data centers (the label right before it:  x1 ['2026-11-05']
+   W: Sempra Sempra Sempra Parent Texas California Infrastructure 31 60 138 193 97 138 197 242 249 230 238 253 Diversified Energy Demand Across Texas A broad mix of industries beyond data centers is see
+G10 mw=4000 asked stage=[requests](the figure before it) st=TX date=[] kind=not data centers (the words after it: crypto) x1 ['2026-11-05']
+   W:  293 gigawatts from data centers and approximately 19 gigawatts of load from various other industrial sectors including 4 gigawatts of crypto-mining facilities, demonstrating broad-based industrial growth within Oncor's service te
+G11 mw=5000 asked stage=[Active Requests Load](the table's heading) st=TX date=[] kind=not data centers (the label right before it:  x2 ['2025-11-05', '2026-02-26']
+   W: ests totaling 226 GW and 1 projects its peak demand to more than double by 2031 from current peak demand of 31 GW Q3­2025 Active Requests Load Data Cen ter / IT 356 210 GW Oil + Gas 101 4 GW Utility + Government 93 3 GW Manufactur
+G12 mw=5000 asked stage=[Potential](the sentence) st=TX date=[] kind=not data centers (the label right before it:  x1 ['2026-11-05']
+   W: Sempra Sempra Sempra Parent Texas California Infrastructure 31 60 138 193 97 138 197 242 249 230 238 253 Diversified Energy Demand Across Texas A broad mix of industries beyond data centers is seeking new or expa
+G13 mw=5200 not stated stage=[]() st=TX date=[through 2036] kind=large load; data centers not named in the sen x1 ['2026-05-07']
+   W: On April 1, 2026, Oncor submitted 122 gigawatts of large load forecast data and 5.2 gigawatts of medium load forecast data through 2036 for inclusion in the Electric Reliability Council of T
+G14 mw=6000 asked stage=[queue](the sentence) st=TX date=[] kind=not data centers (the label right before it:  x1 ['2026-02-26']
+   W: exas | Oncor LC&I Demand Opportunity 1 Oncor LC&I queue nearly doubled year-over-year to 273 GW Active Requests Load 2026 RTP Load Data Center / IT 384 255 GW▪ At least 38 GW of large load currently expected to be included in Oil 
+G15 mw=6000 asked stage=[requests](the sentence) st=TX date=[] kind=not data centers (the label right before it:  x1 ['2026-11-05']
+   W: Sempra Sempra Sempra Parent Texas California Infrastructure 31 60 138 193 97 138 197 242 249 230 238 253 Diversified Energy Demand Across Texas A broad mix of industries bey
+G16 mw=8000 asked stage=[Requests](the figure before it) st=TX date=[] kind=large load; the sentence names data centers x1 ['2025-03-03']
+   W:  excluding large load customers in Data Center/ IT above Peak load based on Oncor's share of ERCOT peak demand 119 GW 228 108 77 30 14 Crypto Other Large Load3 Oil + Gas Utility / Government2 3 GW 8 GW 4 GW 3 GW Non-Data Center lo
+G17 mw=8000 in service stage=[already energized](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-08-06']
+   W: Includes: ~8 GW already energized and continuing to ramp, ~9 GW with technical studies validated by ERCOT, and ~10 GW wit
+G18 mw=8000 in service stage=[existing interconnected large load](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x2 ['2026-08-06']
+   W: The referenced 44 GW also includes 8 GW of existing interconnected large load that is ramping up to its authorized capacity.
+G19 mw=9000 in study stage=[studies](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-08-06']
+   W: Includes: ~8 GW already energized and continuing to ramp, ~9 GW with technical studies validated by ERCOT, and ~10 GW with technical studies awaiting ERCOT validation th
+G20 mw=10000 in service stage=[Energized](the chart's label in its place) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-11-05']
+   W: r's system peak load of 33 GW, supporting robust upside capital opportunities at Oncor Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW Studied Load Energized Studied Load Energized Base Load Base Load 44 GW 45 GW Batch Zero Batch Zero 1 2 
+G21 mw=10000 in service stage=[already energized](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x2 ['2026-11-05']
+   W: Within Oncor's footprint, approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW as studied load.
+G22 mw=10000 in study stage=[studies](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-08-06']
+   W: Includes: ~8 GW already energized and continuing to ramp, ~9 GW with technical studies validated by ERCOT, and ~10 GW with technical studies awaiting ERCOT validation that will become studied load if not validated.
+G23 mw=14000 asked stage=[Eligible](the figure before it) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-11-05']
+   W: d Studied Load Energized Base Load Base Load 44 GW 45 GW Batch Zero Batch Zero 1 2 Eligible Load Conditional Load 19 GW 14 GW Base Load Base Load Expected Batch Zero Interconnection Process 3 7/24/2026 9/3/2026 12/10/2026 2/2027 4
+G24 mw=15000 asked stage=[requests](the sentence) st=TX date=[] kind=data centers (the words before it) x1 ['2024-08-06']
+   W: sts 22% CAGR 2018 - 2023 data centers ▪ Premise growth 2% CAGR 2018 - 2023 ▪ Upstream system expansion supports growing 15 GW 25 GW interconnection and premise count High Other Additional Growth Opportunities 5 Confidence 3 • ERCO
+G25 mw=16000 asked stage=[requests](the sentence before) st=TX date=[] kind=not data centers (the words after it: other i x3 ['2025-11-05', '2026-08-06']
+   W: These include approximately 210 gigawatts from data centers and over 16 gigawatts of load from other industrial sectors, signaling broad-based growth across Oncor's service territ
+G26 mw=17000 in study stage=[Studied](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-08-06']
+   W: k demand. * Batch Zero Applicable Load 2 ▪ Initial submission of 44 GW collateralized by $2B+ from large load customers 17 GW Studied Load ▪ Applicable PUCT requirements include: ▪ Technical studies approved by ERCOT ✓ 44 GW ▪ Pos
+G27 mw=17000 in study stage=[studied](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x2 ['2026-08-06']
+   W: rvice territory are expected to be eligible as base or studied load, consisting of approximately 27 GW of base load and 17 GW of studied load.
+G28 mw=18000 asked stage=[queue](the sentence) st=TX date=[] kind=not data centers (the words before it: non-da x1 ['2025-02-25']
+   W: ne of industrial and commercial expansions beyond traditional data centers, with non-data center customers representing 18 GW of that LC&I interconnection queue.
+G29 mw=18000 asked stage=[requests](the figure before it) st=TX date=[] kind=not data centers (the words after it: other i x2 ['2026-02-26', '2026-05-07']
+   W: Those requests include approximately 255 gigawatts from data centers and over 18 gigawatts of load from various other industrial sectors, demonstrating broad-based industrial growth within
+G30 mw=19000 asked stage=[Eligible](the figure before it) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-11-05']
+   W: Sempra Sempra Sempra Parent Texas California Infrastructure 31 60 138 193 97 138 197 242 249 230 238 253 Batch Zero Update Oncor's Batch Zero submissions represent potential increm
+G31 mw=19000 asked stage=[requests](the figure before it) st=TX date=[] kind=not data centers (the words after it: industr x1 ['2025-08-07']
+   W: tive LC&I interconnection queue had 552 requests, which includes approximately 186 gigawatts from data centers and over 19 gigawatts of load from diverse industrial sectors demonstrating broad-based industrial growth within Oncor'
+G32 mw=19000 asked stage=[requests](the figure before it) st=TX date=[] kind=not data centers (the words after it: other i x1 ['2026-11-05']
+   W: Those requests included approximately 293 gigawatts from data centers and approximately 19 gigawatts of load from various other industrial sectors including 4 gigawatts of crypto-mining facilities, 
+G33 mw=21000 in study stage=[Studied Load](the chart's label in its place) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-11-05']
+   W: r Oncor's system peak load of 33 GW, supporting robust upside capital opportunities at Oncor Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW Studied Load Energized Studied Load Energized Base Load Base Load 44 GW 45 GW Batch Zero Batch Zer
+G34 mw=21000 in study stage=[studied](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x2 ['2026-11-05']
+   W: rint, approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW as studied load.
+G35 mw=22000 asked stage=[requests](the sentence) st=TX date=[] kind=not data centers (the words after it: industr x1 ['2025-05-08']
+   W: As of March 31, 2025, Oncor's active LC&I interconnection queue had 506 requests, which included over 22 gigawatts of load from diverse industrial sectors and 156 gigawatts from data centers.
+G36 mw=24000 asked stage=[Opportunities](the figure before it) st=TX date=[] kind=data centers (the words before it) x1 ['2024-08-06']
+   W: ng 2023 - 2030 anticipated growth 6 Oncor's Rate Base Growth Drivers Oncor Expects to Serve 40% of 2030 Load • Current $24B capital plan underpins 11% projected DFW Growth 1 7 rate base CAGR, growing to $39B in 2028 driven by: • L
+G37 mw=24000 asked stage=[submitted](the sentence before) st=TX date=[] kind=large load; data centers not named in the sen x2 ['2026-11-05']
+   W: Within Oncor's footprint, approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW as s
+G38 mw=25000 asked stage=[Opportunities](the sentence) st=TX date=[] kind=large load; the sentence names data centers x1 ['2024-08-06']
+   W: % CAGR 2018 - 2023 data centers ▪ Premise growth 2% CAGR 2018 - 2023 ▪ Upstream system expansion supports growing 15 GW 25 GW interconnection and premise count High Other Additional Growth Opportunities 5 Confidence 3 • ERCOT fore
+G39 mw=26000 asked stage=[pipeline](the sentence) st=TX date=[by 2040] kind=large load; the sentence names data centers x1 ['2024-04-02']
+   W: effort projected Transmission-Only Counties to increase demand ~4x to more • Fastest growing metro in America in 2 than 26 GW by 2040 2023 • 6.1 MMbpd / 24.6 bcf of • Growing by 400+ people / day 3 daily production • Home to robus
+G40 mw=27000 asked stage=[Eligible](the figure before it) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-08-06']
+   W: ble Load 3 ▪ Provide contribution in aid of construction for direct interconnection cost ✓ ▪ Demonstrate site control ✓ 27 GW ▪ Attestations for site permitting, end use customer, equipment, and labor 5 ✓ Base Load *Subject to PUC
+G41 mw=27000 asked stage=[requests](the figure before it) st=TX date=[] kind=large load; data centers not named in the sen x2 ['2026-08-06']
+   W:  requests in Oncor's service territory are expected to be eligible as base or studied load, consisting of approximately 27 GW of base load and 17 GW of studied load.
+G42 mw=38000 asked stage=[Active Requests Load](the figure before it) st=TX date=[] kind=large load; the sentence names data centers x1 ['2026-02-26']
+   W: ortunity 1 Oncor LC&I queue nearly doubled year-over-year to 273 GW Active Requests Load 2026 RTP Load Data Center / IT 384 255 GW▪ At least 38 GW of large load currently expected to be included in Oil + Gas 114 4 GW 4 Oncor's 202
+G43 mw=38000 asked stage=[requests](the sentence) st=TX date=[] kind=large load; the text read before it names dat x1 ['2026-02-26']
+   W: Oncor has currently identified at least 38 gigawatts of large load interconnection requests that meet the 2026 Regional Transmission Plan ("RTP") qual
+G44 mw=40000 asked stage=[potential](the sentence) st=TX date=[] kind=large load; the text read before it names dat x2 ['2024-05-07', '2024-08-06']
+   W: sts in Oncor's queue, more than 25% of the projects represent large load customers that in the aggregate represent over 40 gigawatts of potential load.
+G45 mw=44000 asked stage=[requests](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x3 ['2026-08-06']
+   W: While the timeline of the Batch Zero process remains to be determined, approximately 44 GW of large-load requests in Oncor's service territory are expected to be eligible as base or studied load,
+G46 mw=45000 asked stage=[potential](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-11-05']
+   W: 97 138 197 242 249 230 238 253 Batch Zero Update Oncor's Batch Zero submissions represent potential incremental load of 45 GW, an increase of ~135% over Oncor's system peak load of 33 GW, supporting robust upside capital opportuni
+G47 mw=82000 asked stage=[potential](the sentence) st=TX date=[] kind=data centers (the words before it) x1 ['2024-11-06']
+   W: arise from a diverse group of industries, including artificial intelligence and data centers, which equal approximately 82 gigawatts of the potential load.
+G48 mw=103000 asked stage=[potential](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2024-11-06']
+   W: LC&I customers represented 379 of those active POI requests, an increase of 23% over September 30, 2023, equaling 103 gigawatts of potential load.
+G49 mw=122000 not stated stage=[]() st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-05-07']
+   W: On April 1, 2026, Oncor submitted 122 gigawatts of large load forecast data and 5.2 gigawatts of medium load forecast data through 2036 for incl
+G50 mw=137000 asked stage=[potential](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2025-03-03']
+   W:  POIs: 785 transmission requests in queue without an interconnection agreement. 457 LC&I requests in queue representing 137 GWs of potential load.2
+G51 mw=137000 asked stage=[requests](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2025-02-25']
+   W: lerate, and its LC&I interconnection queue of customer requests, including requests without signed agreements, exceeded 137 gigawatts ("GW") as of December 31, 2024, an approximately 250% increase over the amount of potential load
+G52 mw=156000 asked stage=[requests](the figure before it) st=TX date=[] kind=data centers (the words after it) x1 ['2025-05-08']
+   W: &I interconnection queue had 506 requests, which included over 22 gigawatts of load from diverse industrial sectors and 156 gigawatts from data centers.
+G53 mw=186000 asked stage=[requests](the sentence) st=TX date=[] kind=data centers (the words after it) x1 ['2025-08-07']
+   W: As of June 30, 2025, Oncor's active LC&I interconnection queue had 552 requests, which includes approximately 186 gigawatts from data centers and over 19 gigawatts of load from diverse industrial sectors demonstrating br
+G54 mw=210000 asked stage=[Requests](the sentence) st=TX date=[] kind=data centers (the label right before it: Data x1 ['2025-11-05']
+   W: demand to more than double by 2031 from current peak demand of 31 GW Q3­2025 Active Requests Load Data Cen ter / IT 356 210 GW Oil + Gas 101 4 GW Utility + Government 93 3 GW Manufacturing 29 5 GW Other 27 4 GW Total 606 226 GW Qu
+G55 mw=210000 asked stage=[requests](the sentence before) st=TX date=[] kind=data centers (the words after it) x2 ['2025-11-05']
+   W: These include approximately 210 gigawatts from data centers and over 16 gigawatts of load from other industrial sectors, signaling broad-b
+G56 mw=226000 asked stage=[requests](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2025-11-05']
+   W: ease in LC&I Active R equests / Load Oncor is experiencing robust LC&I demand growth, with 606 active requests totaling 226 GW and 1 projects its peak demand to more than double by 2031 from current peak demand of 31 GW Q3­2025 Ac
+G57 mw=255000 asked stage=[Active Requests Load](the table's heading) st=TX date=[] kind=data centers (the label right before it: Data x1 ['2026-02-26']
+   W: nity 1 Oncor LC&I queue nearly doubled year-over-year to 273 GW Active Requests Load 2026 RTP Load Data Center / IT 384 255 GW▪ At least 38 GW of large load currently expected to be included in Oil + Gas 114 4 GW 4 Oncor's 2026 RT
+G58 mw=255000 asked stage=[requests](the sentence) st=TX date=[] kind=data centers (the words after it) x1 ['2026-02-26']
+   W: Those requests include approximately 255 gigawatts from data centers and over 18 gigawatts of load from various other industrial sectors, demonstra
+G59 mw=271000 asked stage=[requests](the sentence) st=TX date=[] kind=data centers (the words after it) x1 ['2026-05-07']
+   W: Those requests included approximately 271 gigawatts from data centers and over 18 gigawatts of load from various other industrial sectors, demonstra
+G60 mw=273000 asked stage=[Requests](the sentence) st=TX date=[] kind=large load; the sentence names data centers x1 ['2026-02-26']
+   W: Sempra Texas | Oncor LC&I Demand Opportunity 1 Oncor LC&I queue nearly doubled year-over-year to 273 GW Active Requests Load 2026 RTP Load Data Center / IT 384 255 GW▪ At least 38 GW of large load currently 
+G61 mw=282000 asked stage=[requests](the sentence) st=TX date=[] kind=data centers (the words after it) x1 ['2026-08-06']
+   W: Those requests included approximately 282 gigawatts from data centers and over 16 gigawatts of load from various other industrial sectors, demonstra
+G62 mw=293000 asked stage=[requests](the sentence) st=TX date=[] kind=data centers (the words after it) x1 ['2026-11-05']
+   W: Those requests included approximately 293 gigawatts from data centers and approximately 19 gigawatts of load from various other industrial sectors i
+G63 mw=298000 asked stage=[queue](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-08-06']
+   W: 30 238 253 1 Batch Zero Presents Upside Capital Opportunity at Oncor Oncor's overall interconnection queue increases to 298 GW. 44 GW of customer requests are under ERCOT evaluation in Batch Zero, representing potential 140%+ incr

@@ -1,0 +1,7 @@
+1 200 343 read https://www.puc.texas.gov/robots.txt
+2 404  HTTP 404 https://interchange.puc.texas.gov/robots.txt
+3 200 365 read https://www.puc.pa.gov/robots.txt
+4 200 1045 read https://dis.puc.state.oh.us/robots.txt
+5 200 476 read https://puco.ohio.gov/robots.txt
+6 200 5356 read https://www.floridapsc.com/robots.txt
+7 200 329 read https://www.icc.illinois.gov/robots.txt

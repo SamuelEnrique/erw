@@ -1,0 +1,91 @@
+gone 10 [('northwestern', 4), ('aes', 1), ('allete', 1), ('coned', 1), ('dte', 1), ('entergy', 1), ('ottertail', 1)]
+  - aes 2025-11-04 4000 under agreement < backlog of signed Power Purchase Agreements including >
+  - allete 2025-12-15  none named < no MW or GW figure of data-center or large load in 18 documents filed  >
+  - coned 2023-11-02 50 not stated < area which will exceed current capabilities by over >
+  - dte 2025-12-05 3000 asked < data center agreement with an additional >
+  - entergy 2025-10-29 4500 asked < agreement for power island equipment by an additional >
+  - northwestern 2025-02-13 592 not stated < additional Colstrip capacity supports the integration of large-load >
+  - northwestern 2025-03-25 592 not stated < additional Colstrip capacity supports the integration of large-load >
+  - northwestern 2025-06-05 592 not stated < additional Colstrip capacity supports the integration of large-load >
+  - northwestern 2025-09-03 592 not stated < additional Colstrip capacity supports the integration of large-load >
+  - ottertail 2026-11-04  none named < no MW or GW figure of data-center or large load in 32 documents filed  >
+new 75
+  + aes 2022-02-28 2000 not stated < other innovative structures with various customers on a >
+  + allete 2022-02-16 10 under agreement < customer load >
+  + allete 2022-05-05 10 under agreement < customer load >
+  + allete 2022-08-03 10 under agreement < customer load >
+  + allete 2022-11-09 10 under agreement < customer load >
+  + allete 2023-02-16 10 under agreement < customer load >
+  + alliant 2026-05-01 370 under agreement < service agreement includes contracted peak demand of approximately >
+  + alliant 2026-07-31 370 under agreement < service agreement includes contracted peak demand of approximately >
+  + alliant 2026-10-30 370 under agreement < service agreement includes contracted peak demand of approximately >
+  + brighthorizon 2022-08-03 45 not stated < electric service with an option to expand service >
+  + brighthorizon 2022-08-03 75 not stated < (continues the figure before it) an option to expand service to up to >
+  + brighthorizon 2025-02-05 1000 asked < have a pipeline of data center demand exceeding >
+  + brighthorizon 2026-08-05 600 asked < Our current financial plan includes >
+  + entergy 2026-11-02  none named < no MW or GW figure of data-center or large load in 65 documents filed  >
+  + idacorp 2022-02-17 2000 asked < potential customer interest from this industry >
+  + idacorp 2022-02-17 20 not stated < its large load service requirements in excess of >
+  + idacorp 2022-02-17 20 asked < commercial and industrial cryptocurrency mining operations smaller tha >
+  + idacorp 2022-08-04 2000 asked < potential customer interest from this industry and believes >
+  + idacorp 2022-11-03 2000 asked < potential customer interest from this industry and believes >
+  + idacorp 2023-02-16 20 not stated < its large load service requirements in excess of >
+  + idacorp 2023-02-16 2000 asked < potential customer interest from this industry and believes >
+  + idacorp 2023-05-04 20 not stated < its large load service requirements in excess of >
+  + idacorp 2023-08-03 20 not stated < its large load service requirements in excess of >
+  + idacorp 2023-08-03 20 in service < Lamb Weston's large load service requirements to exceed >
+  + idacorp 2023-11-02 20 not stated < its large load service requirements in excess of >
+  + idacorp 2023-11-02 20 in service < Lamb Weston's large load service requirements to exceed >
+  + mdu 2023-08-03 180 under agreement < electricity >
+  + mdu 2023-11-02 180 under agreement < electricity >
+  + ottertail 2022-02-15 100 not stated < from this new customer is expected to be >
+  + ottertail 2022-05-03 100 not stated < from this new customer is expected to be >
+  + pinnacle 2022-01-12 640 not stated < capacity needs by 2035 >
+  + pinnacle 2022-02-25 640 not stated < capacity needs by 2035 Fourth Quarter 2021 >
+  + pinnacle 2022-02-28 640 not stated < capacity needs by 2035 >
+  + pinnacle 2022-05-04 640 not stated < capacity needs by 2035 First Quarter 2022 >
+  + pinnacle 2022-05-09 640 not stated < capacity needs by 2035 First Quarter 2022 >
+  + pinnacle 2022-06-13 640 not stated < capacity needs by 2035 First Quarter 2022 >
+  + pinnacle 2022-08-03 640 not stated < capacity needs by 2035 Second Quarter 2022 >
+  + pinnacle 2022-08-09 640 not stated < capacity needs by 2035 First Quarter 2022 >
+  + pinnacle 2022-09-12 640 not stated < capacity needs by 2035 Firs t Quarter 2022 >
+  + pinnacle 2022-11-03 640 not stated < capacity needs by 2035 Third Quarter 2022 >
+  + pinnacle 2022-11-10 640 not stated < capacity needs by 2035 R E A S >
+  + pinnacle 2022-12-02 640 not stated < capacity needs by 2035 >
+  + pinnacle 2023-01-11 640 not stated < capacity needs by 2035 >
+  + pinnacle 2023-05-04 25 asked < this time to their future extra-large projects over >
+  + pinnacle 2023-08-03 25 asked < this time to their future extra-large projects over >
+  + pinnacle 2023-11-02 25 asked < this time to their future extra-large projects over >
+  + txnm 2022-03-01 50 not stated < these facilities began commercial operations in November 2019 >
+  + txnm 2022-03-01 2 asked < (continues the figure before it) Columbus Electric Cooperative located >
+  + txnm 2022-03-01 1440 not stated < and RECs from additional solar-PV renewable resources totaling >
+  + txnm 2022-03-01 1.9 asked < Meta data center located within PNM's service territory >
+  + txnm 2022-04-28 50 not stated < began commercial operations in November and the second >
+  + txnm 2022-04-28 2 asked < (continues the figure before it) Columbus Electric Cooperative located >
+  + txnm 2022-04-28 1.9 asked < Meta data center located within PNM's service territory >
+  + txnm 2022-08-04 2 asked < (continues the figure before it) Columbus Electric Cooperative located >
+  + txnm 2022-08-04 1.9 asked < Meta data center located within PNM's service territory >
+  + txnm 2022-11-04 2 not stated < (continues the figure before it) Columbus Electric Cooperative located >
+  + txnm 2022-11-04 1.9 not stated < Meta data center located within PNM's service territory >
+  + txnm 2023-02-28 1.9 asked < Meta data center located within PNM's service territory >
+  + txnm 2023-02-28 658 not stated < from wind solar-PV and geothermal facilities aggregated to >
+  + txnm 2023-02-28 230 not stated < (continues the figure before it) and >
+  + txnm 2023-02-28 1090 not stated < and RECs from additional solar-PV renewable resources totaling >
+  + txnm 2023-02-28 2 asked < (continues the figure before it) Columbus Electric Cooperative located >
+  + txnm 2023-02-28 11 not stated < (continues the figure before it) and >
+  + txnm 2023-05-05 2 asked < (continues the figure before it) Columbus Electric Cooperative located >
+  + txnm 2023-05-05 11 not stated < (continues the figure before it) and >
+  + txnm 2023-05-05 658 not stated < from wind solar-PV and geothermal facilities aggregated to >
+  + txnm 2023-05-05 1.9 asked < Meta data center located within PNM's service territory >
+  + txnm 2023-05-05 230 not stated < (continues the figure before it) and >
+  + txnm 2023-08-04 11 not stated < (continues the figure before it) and >
+  + txnm 2023-08-04 658 not stated < from wind solar-PV and geothermal facilities aggregated to >
+  + txnm 2023-08-04 1.9 asked < Meta data center located within PNM's service territory >
+  + txnm 2023-08-04 230 not stated < (continues the figure before it) and >
+  + txnm 2023-08-04 2 asked < (continues the figure before it) Columbus Electric Cooperative located >
+  + txnm 2023-10-27 2 asked < (continues the figure before it) Columbus Electric Cooperative located >
+  + txnm 2023-10-27 1.9 asked < Meta data center located within PNM's service territory >
+changed 3 [(('asked', 'not stated'), 2), (('not stated', 'under agreement'), 1)]
+  ~ aep 2026-05-05 41000 not stated -> under agreement load commitments | the company's
+  ~ firstenergy 2025-02-27 5575 asked -> not stated  | the company's
+  ~ firstenergy 2026-02-18 16985 asked -> not stated  | the company's

@@ -1,0 +1,10 @@
+added 0 removed 0
+~ dte 2025-11-07 4000 {'x_stage_words': ('queue', 'opportunities'), 'x_stage_basis': ('the sentence', 'the figure before it')}
+~ dte 2026-03-23 4000 {'x_stage_words': ('Opportunities', 'discussions'), 'x_stage_basis': ('the sentence', 'the figure before it')}
+~ dte 2026-04-30 4000 {'x_stage_words': ('Opportunities', 'discussions'), 'x_stage_basis': ('the sentence', 'the figure before it')}
+~ dte 2026-05-15 4000 {'x_stage_words': ('Opportunities', 'discussions'), 'x_stage_basis': ('the sentence', 'the figure before it')}
+~ dte 2026-09-28 4000 {'x_stage_words': ('Opportunities', 'discussions'), 'x_stage_basis': ('the sentence', 'the figure before it')}
+~ dte 2026-11-05 4000 {'x_stage_words': ('Opportunities', 'discussions'), 'x_stage_basis': ('the sentence', 'the figure before it')}
+~ sempra 2024-04-02 2600 {'x_stage_words': ('pipeline', 'queue'), 'x_stage_basis': ('the figure before it', 'the sentence')}
+~ sempra 2024-04-02 26000 {'status': ('asked', 'not stated'), 'x_stage_words': ('pipeline', ''), 'x_stage_basis': ('the sentence', '')}
+changed 8

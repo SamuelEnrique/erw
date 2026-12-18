@@ -1,0 +1,255 @@
+# Listed kinds of Known limit, by company
+
+From `docs/state/c940/settled_verdicts.csv`: 81 Known limits settled by hand, each with the rule its basis words, 50 others (by eye reads 50).
+Each line is a rule as its basis words it, with the number of rows it settles. No row is listed; a rule names its examples as its basis does.
+Since C940-654 each rule is followed by the figures it covers, as written, with the filing date: a figure of the same deck that is not among them is read for itself (eye read 386 stretched two rules).
+
+## wec (21)
+
+- 11: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+  - covers: 3.5 GW (2025-06-25 8-K, WEC Energy Group Inc, no state); 1.3 GW (2025-11-07 8-K, WEC Energy Group Inc, no state); 2.1 GW (2025-11-07 8-K, WEC Energy Group Inc, no state); 2.1 GW (2025-12-05 8-K, WEC Energy Group Inc, no state); 3.5 GW (2025-12-05 8-K, WEC Energy Group Inc, no state); 1.3 GW (2026-02-06 8-K, WEC Energy Group Inc, no state); 1.3 GW (2026-04-01 8-K, WEC Energy Group Inc, no state); 3.5 GW (2026-04-01 8-K, WEC Energy Group Inc, no state); 1.3 GW (2026-06-01 8-K, WEC Energy Group Inc, no state); 2.6 GW (2026-06-01 8-K, WEC Energy Group Inc, no state); 3.5 GW (2026-06-01 8-K, WEC Energy Group Inc, no state)
+- 4: a data-center company named without 'data center' (WEC's footnotes naming Microsoft and Oracle, WEC's Microsoft 500 MW)
+  - covers: 500 MW (2026-04-01 8-K, WEC Energy Group Inc, WI); 1,300 MW (2026-11-06 8-K, WEC Energy Group Inc, WI); 1,300 MW (2026-12-04 8-K, WEC Energy Group Inc, WI); 3,200 MW (2026-12-04 8-K, WEC Energy Group Inc, WI)
+- 3: WEC's 'Demand Update Based on Microsoft's new update in January 2026: ... bringing forecasted demand in I-94 corridor to 2.6 GW' (decks of 6 February, 2 March and 1 April 2026), large load with data centers not named, as the 500 MW of the same sentence is settled (C940-288 counted the 500 MW only)
+  - covers: 2.6 GW (2026-02-06 8-K, WEC Energy Group Inc, WI); 2.6 GW (2026-03-02 8-K, WEC Energy Group Inc, WI); 2.6 GW (2026-04-01 8-K, WEC Energy Group Inc, WI)
+- 2: WEC's Microsoft 500 MW, DTE's 3-4 GW, WEC Energy Group's Port Washington copy with no state, CenterPoint's deck naming no state
+  - covers: 500 MW (2026-02-06 8-K, WEC Energy Group Inc, WI); 2.2 GWs (2026-10-30 10-Q, WEC Energy Group Inc, no state)
+- 1: a data-center company named without 'data center' (WEC's footnote 'Microsoft/SE WI 3,200 MW' of 6 November 2026, the same footnote whose copy of 4 December 2026 was settled so)
+  - covers: 3,200 MW (2026-11-06 8-K, WEC Energy Group Inc, WI)
+
+## centerpoint (13)
+
+- 4: a place named only by its city gives no state (CenterPoint's decks naming only Houston; Alliant's 'QTS Madison site')
+  - covers: 2.5 GW (2026-02-19 8-K, CenterPoint Energy Inc, no state); 5 GW (2026-02-19 8-K, CenterPoint Energy Inc, no state); 12.2 GWs (2026-04-23 8-K, CenterPoint Energy Inc, no state); 8 GWs (2026-04-23 8-K, CenterPoint Energy Inc, no state)
+- 3: CenterPoint's figures of Houston whose words, or the text read before them, name only Houston, so no state
+  - covers: 57 GWs (2025-09-29 8-K, CenterPoint Energy Inc, no state); 10 gigawatts (2026-02-19 8-K, CenterPoint Energy Inc, no state); 12 gigawatts (2026-04-23 8-K, CenterPoint Energy Inc, no state)
+- 3: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+  - covers: 10 gigawatts (2026-10-27 10-Q, CenterPoint Houston Electric, TX); two gigawatts (2026-10-27 10-Q, CenterPoint Houston Electric, TX); 10 GWs (2026-10-27 8-K, CenterPoint Energy Inc, no state)
+- 1: WEC's Microsoft 500 MW, DTE's 3-4 GW, WEC Energy Group's Port Washington copy with no state, CenterPoint's deck naming no state
+  - covers: 60 GWs (2025-10-23 8-K, CenterPoint Energy Inc, no state)
+- 1: ERCOT's Batch Zero classes are read by the words nearest each figure (base load read asked): CenterPoint's 'Eligible as Base Load(2) ~10GWs' of 28 July 2026, the same figure as the 10-Q's '10 gigawatts of its previously submitted base load demand' and the slide of 27 October 2026, both settled so since C940-297
+  - covers: 10 GWs (2026-07-28 8-K, CenterPoint Energy Inc, TX)
+- 1: a chart of cumulative energization by year (CenterPoint's ~13 GW of 28 July 2026)
+  - covers: 13 GWs (2026-07-28 8-K, CenterPoint Energy Inc, TX)
+
+## cms (12)
+
+- 10: a chart's values with no label in the text are read by the words nearest them (CMS's pipeline and new-load charts)
+  - covers: 2 GW (2025-10-30 8-K, CMS Energy Corp, MI); 450 MW (2025-10-30 8-K, CMS Energy Corp, MI); 900 MW (2025-10-30 8-K, CMS Energy Corp, MI); 2 GW (2026-04-28 8-K, CMS Energy Corp, MI); 450 MW (2026-04-28 8-K, CMS Energy Corp, MI); 5 GW (2026-04-28 8-K, CMS Energy Corp, MI); 660 MW (2026-04-28 8-K, CMS Energy Corp, MI); 5 GW (2026-07-28 8-K, CMS Energy Corp, MI); 100 MW (2026-10-27 8-K, CMS Energy Corp, MI); 450 MW (2026-10-27 8-K, CMS Energy Corp, MI)
+- 1: CMS's 'New & Expanding Load YTD 2022 ~200 MW >80 agreements Gotion Global EV Battery Manufacturer' (27 October 2022) reads not data centers from the next entry's label, a slide whose text runs together (C940-202 listed it among CMS's chart columns; reads 82 and 100 judged its status only)
+  - covers: 200 MW (2022-10-27 8-K, CMS Energy Corp, MI)
+- 1: two items of one chart with the same value (CMS's two '100 MW signed YTD')
+  - covers: 100 MW (2025-10-30 8-K, CMS Energy Corp, MI)
+
+## sempra (11)
+
+- 3: slides whose text runs together (Oncor's slides of 2 April and 6 August 2024; the 5 GW of 5 November 2026 takes the next label's 'Potential')
+  - covers: 2.6 GW (2024-04-02 8-K, Oncor Electric Delivery, TX); 25 GW (2024-08-06 8-K, Oncor Electric Delivery, TX); 5 GW (2026-11-05 8-K, Oncor Electric Delivery, TX)
+- 3: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+  - covers: 27 GW (2026-08-06 8-K, Oncor Electric Delivery, TX) x2; 24 GW (2026-11-05 8-K, Oncor Electric Delivery, TX)
+- 3: ERCOT's Batch Zero classes are read by the words nearest each figure, and Oncor's 'base load' figures read asked
+  - covers: 27 gigawatts (2026-08-06 8-K, Oncor Electric Delivery, TX); 19 GW (2026-11-05 8-K, Oncor Electric Delivery, TX); 24 GW (2026-11-05 8-K, Oncor Electric Delivery, TX)
+- 2: Oncor's request chart of 3 March 2025, labels set apart from values
+  - covers: 3 GW (2025-03-03 8-K, Oncor Electric Delivery, TX); 8 GW (2025-03-03 8-K, Oncor Electric Delivery, TX)
+
+## northwestern (6)
+
+- 6: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)
+  - covers: 150 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state); 250 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state); 75 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state); 175 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state); 250 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state); 75 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state)
+
+## aes (4)
+
+- 3: AES Indiana's generation 'sufficient to provide 390 MW of new load', kept as load not stated, what the generation would serve (the list's own entry, three filings; read as a Known limit in C940-96's reading of the list)
+  - covers: 390 MW (2026-05-05 10-Q, AES Indiana, IN); 390 MW (2026-08-04 10-Q, AES Indiana, IN); 390 MW (2026-11-03 10-Q, AES Indiana, IN)
+- 1: a sub-bullet whose lead-in the extract did not keep has no stage (AES's 10-Q of 1 August 2024, its 1.2 GW, not stated)
+  - covers: 1.2 GW (2024-08-01 10-Q, AES Corp, no state)
+
+## brighthorizon (4)
+
+- 2: Black Hills's 3 GW pipeline of 4 February 2026 takes WY from the tariff its 600 MW is served under (the release's 'through our innovative tariff in Wyoming', the slides' footnote 'Large Power Contract Service (LPCS) tariff in Wyoming'), as the copy of 5 November 2025 takes it from 'Ready Wyoming': neither says the pipeline is in Wyoming
+  - covers: 3 GW (2026-02-04 8-K, Bright Horizon Energy Corp (Black Hills Corp's CIK), WY) x2
+- 1: Black Hills's 2022 option to expand to 75 MW, under agreement from the agreement that holds it, the list's own entry (C940-191)
+  - covers: 75 megawatts (2022-08-03 8-K, Cheyenne Light Fuel & Power, WY)
+- 1: a slide's state named anywhere on the slide (Black Hills's 3 GW+ takes WY from 'Ready Wyoming')
+  - covers: 3 GW (2025-11-05 8-K, Bright Horizon Energy Corp (Black Hills Corp's CIK), WY)
+
+## firstenergy (4)
+
+- 1: a figure's kind can come from the next bullet (FirstEnergy's +17,500MW)
+  - covers: 17,500 MW (2024-11-08 8-K, FirstEnergy Corp, no state)
+- 1: a figure after a legend of two stage labels is not stated (FirstEnergy's 14,365 MW, C940-72; the deck's bars say pipeline)
+  - covers: 14,365 MW (2025-07-30 8-K, FirstEnergy Corp, no state)
+- 1: FirstEnergy's '~95GWs in large load studies Cumulative Data Center Demand' (30 July 2025), data centers from the next item on the slide (C940-163), as its +17,500MW is settled
+  - covers: 95 GWs (2025-07-30 8-K, FirstEnergy Corp, no state)
+- 1: between two figures, the words up to the last comma go to the earlier one (FirstEnergy's ~4 GW, C940-280)
+  - covers: 4 GW (2026-10-27 8-K, FirstEnergy Corp, no state)
+
+## alliant (1)
+
+- 1: a place named only by its city gives no state (CenterPoint's decks naming only Houston; Alliant's 'QTS Madison site')
+  - covers: 900 megawatts (2025-11-07 8-K, Alliant Energy Corp, no state)
+
+## dominion (1)
+
+- 1: a slide naming no state gives no state (the merger deck's FPL 8 GW and Dominion VA's 51 GW)
+  - covers: 51 GW (2026-05-18 8-K, Virginia Electric & Power Co, no state)
+
+## dte (1)
+
+- 1: WEC's Microsoft 500 MW, DTE's 3-4 GW, WEC Energy Group's Port Washington copy with no state, CenterPoint's deck naming no state
+  - covers: 4 GW (2026-09-28 8-K, DTE Energy Co, MI)
+
+## evergy (1)
+
+- 1: Evergy's 'letter of intent signed with Digital Realty for a 1.4 gigawatt expansion' (5 November 2026), large load with data centers not named, named in the list's two entries on data-center companies (C940-170, C940-288)
+  - covers: 1.4 gigawatt (2026-11-05 8-K, Evergy Inc, no state)
+
+## nextera (1)
+
+- 1: a slide naming no state gives no state (the merger deck's FPL 8 GW and Dominion VA's 51 GW)
+  - covers: 8 GW (2026-05-18 8-K, Florida Power & Light Co, no state)
+
+## ppl (1)
+
+- 1: a sentence whose company is named only before it (PPL's 2,000 MW of 28 February 2025)
+  - covers: 2,000 megawatts (2025-02-28 8-K, PPL Corp, no state)
+
+# Known limits settled by eye reads alone, by company
+
+50 rows whose basis is the eye reads' agreement, with no rule worded: each figure as written, its filing date and the words around it in its sentence (`runs/c925/extract/`).
+
+## wec (18)
+
+- 1 GW (2025-02-07 8-K, WEC Energy Group Inc, no state): "...to develop a large data center campus in Port Washington:  Initial announcement expects 1 GW of load*  Approximately 1,700 acres..."
+- 1 GW (2025-03-03 8-K, WEC Energy Group Inc, no state): "...develop a large data center campus in Port Washington:  Initial announcement referenced 1 GW of load  Approximately 1,700 acres..."
+- 1 GW (2025-04-04 8-K, WEC Energy Group Inc, no state): "...develop a large data center campus in Port Washington:  Initial announcement referenced 1 GW of load  Approximately 1,700 acres..."
+- 1 GW (2025-05-16 8-K, WEC Energy Group Inc, no state): "...develop a large data center campus in Port Washington:  Initial announcement referenced 1 GW of load  Approximately 1,700 acres..."
+- 3.5 GW (2025-08-04 8-K, WEC Energy Group Inc, no state): "...r, plans to develop a large data center campus in Port Washington:  Site potential up to 3.5 GW over time.  Approximately 1,900 acr..."
+- 3.5 GW (2025-09-02 8-K, WEC Energy Group Inc, no state): "...anned on 670 acres with expected investment of at least $8 billion  Site potential up to 3.5 GW over time  Approximately 1,900 acre..."
+- 3.5 GW (2025-11-07 8-K, WEC Energy Group Inc, no state): "...Port Washington  4,000+ construction jobs  1,000+ permanent jobs  Site potential up to 3.5 GW over time  Approximately 1,900 acre..."
+- 1.3 GW (2025-12-05 8-K, WEC Energy Group Inc, no state): "...11 Strong Regional Growth 1.3 GW of Demand Forecasted through 2030 Va..."
+- 3.5 GW (2026-02-06 8-K, WEC Energy Group Inc, no state): "...Port Washington ▪ 4,000+ construction jobs ▪ 1,000+ permanent jobs ▪ Site potential up to 3.5 GW over time ▪ Approximately 1,900 acre..."
+- 500 MW (2026-03-02 8-K, WEC Energy Group Inc, WI): "...12 Demand Update Based on Microsoft's new update in January 2026: ▪ Adding 500 MW of new customer demand, bringing for..."
+- 1.3 GW (2026-03-02 8-K, WEC Energy Group Inc, no state): "...15 Strong Regional Growth 1.3 GW of Demand Forecasted through 2030 Va..."
+- 3.5 GW (2026-03-02 8-K, WEC Energy Group Inc, no state): "...Port Washington ▪ 4,000+ construction jobs ▪ 1,000+ permanent jobs ▪ Site potential up to 3.5 GW over time ▪ Approximately 1,900 acre..."
+- 1.3 GW (2026-05-11 8-K, WEC Energy Group Inc, no state): "...17 Strong Regional Growth 1.3 GW of Demand Forecasted through 2030 Va..."
+- 2.6 GW (2026-05-11 8-K, WEC Energy Group Inc, no state): "...16 2.6 GW of Demand Forecasted through 2030 Ro..."
+- 3.5 GW (2026-05-11 8-K, WEC Energy Group Inc, no state): "...Port Washington ▪ 4,000+ construction jobs ▪ 1,000+ permanent jobs ▪ Site potential up to 3.5 GW over time ▪ Approximately 1,900 acre..."
+- 2.6 GW (2026-08-03 8-K, WEC Energy Group Inc, no state): "...16 2.6 GW of Demand Forecasted through 2030 Ro..."
+- 2.2 GWs (2026-08-04 10-Q, WEC Energy Group Inc, no state): "...This site has the potential to add an incremental 2.2 GWs, for a total of up to 3.5 GWs over..."
+- 2.6 GW (2026-09-04 8-K, WEC Energy Group Inc, no state): "...17 2.6 GW of Demand Forecasted through 2030 Ro..."
+
+## centerpoint (11)
+
+- 7.5 GWs (2026-02-19 8-K, CenterPoint Energy Inc, no state): "...g demand across diversified industries ~5GW Firmly Committed(2) ~2.5GW Under Construction 7.5GWs 50% load growth Now expected TWO yea..."
+- 3.5 gigawatts (2026-04-23 8-K, CenterPoint Energy Inc, no state): "...w expecting to energize 8 gigawatts of projects in the Greater Houston area by 2029, with 3.5 gigawatts already under construction...."
+- 4.2 GWs (2026-04-23 8-K, CenterPoint Energy Inc, no state): "...onstruction ~3.5GWs Under construction ~5GWs Energized by 2029 ~4.5GWs Energized by 2029 ~4.2GWs Energized in 2029+ 4Q 2025 1Q 2026 F..."
+- 7.5 GWs (2026-04-23 8-K, CenterPoint Energy Inc, no state): "...Ws Energized in 2029+ 4Q 2025 1Q 2026 Firmly Committed Large Industrial Load(2) ~12.2GWs ~7.5GWs 8GWs of data center load expected to..."
+- 3 GWs (2026-07-28 8-K, CenterPoint Energy Inc, TX): "...ATION BY YEAR Batch Zero eligible submissions(1) CATEGORY MIX Share of ERCOT submissions ~3 GWs ~9 GWs ~11GWs ~13GWs ~55% Base load..."
+- 4 GWs (2026-07-28 8-K, CenterPoint Energy Inc, TX): "...of submissions. 55% 25% 20% Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~4 GWs Incremental Demand(4) ~3 GWs Increa..."
+- 11 GWs (2026-10-27 8-K, CenterPoint Energy Inc, no state): "...D CUMULATIVE ENERGIZATION BY YEAR Expected Batch Zero large load demand(1) ~3 GWs ~8 GWs ~11GWs ~12GWs Increasing and Accelerating D..."
+- 2 GWs (2026-10-27 8-K, CenterPoint Energy Inc, no state): "...Zero submissions 55% 15% 30% Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~2 GWs Incremental Demand(4) ~5 GWs +2 GWs..."
+- 3 GWs (2026-10-27 8-K, CenterPoint Energy Inc, no state): "...2030 ESTIMATED CUMULATIVE ENERGIZATION BY YEAR Expected Batch Zero large load demand(1) ~3 GWs ~8 GWs ~11GWs ~12GWs Increasing and..."
+- 5 GWs (2026-10-27 8-K, CenterPoint Energy Inc, no state): "...Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~2 GWs Incremental Demand(4) ~5 GWs +2 GWs Distribution & lower voltage..."
+- 8 GWs (2026-10-27 8-K, CenterPoint Energy Inc, no state): "...STIMATED CUMULATIVE ENERGIZATION BY YEAR Expected Batch Zero large load demand(1) ~3 GWs ~8 GWs ~11GWs ~12GWs Increasing and Accele..."
+
+## sempra (5)
+
+- 15 GW (2024-08-06 8-K, Oncor Electric Delivery, TX): "...centers ▪ Premise growth 2% CAGR 2018 - 2023 ▪ Upstream system expansion supports growing 15 GW 25 GW interconnection and premise co..."
+- 24 GW (2024-08-06 8-K, Oncor Electric Delivery, TX): "...63%) ▪ Includes Hyperscalers and Large C&I Permian Growth I-35 Corridor Growth ▪ Includes 24 GW demand in the Permian Basin th • Mid..."
+- 137 gigawatts (2025-02-25 8-K, Sempra, no state): "...representing 137 gigawatts of potential load active in i..."
+- 4 GW (2025-03-03 8-K, Oncor Electric Delivery, TX): "...19 GW 228 108 77 30 14 Crypto Other Large Load3 Oil + Gas Utility / Government2 3 GW 8 GW 4 GW 3 GW Non-Data Center load in the que..."
+- 14 GW (2026-11-05 8-K, Oncor Electric Delivery, TX): "...Load Base Load 44 GW 45 GW Batch Zero Batch Zero 1 2 Eligible Load Conditional Load 19 GW 14 GW Base Load Base Load Expected Batch Z..."
+
+## dte (4)
+
+- 4 GW (2026-03-23 8-K, DTE Energy Co, MI): "...for ~2 GW of additional load • Multiple other opportunities could provide an additional 3-4 GW of new load • Additional demand expe..."
+- 4 GW (2026-04-30 8-K, DTE Energy Co, MI): "...• Multiple other opportunities with hyperscalers and other customers for an additional 3-4 GW of new load • Additional demand expe..."
+- 4 GW (2026-05-15 8-K, DTE Energy Co, MI): "...• Multiple other opportunities with hyperscalers and other customers for an additional 3-4 GW of new load • Additional demand expe..."
+- 4 GW (2026-11-05 8-K, DTE Energy Co, MI): "...• Multiple other opportunities with hyperscalers and other customers for an additional 3-4 GW of new load • Additional demand expe..."
+
+## northwestern (4)
+
+- 50 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state): "...omers ✓ Confidentially Announced: December 17, 2024 ▪ Company: Sabey Data Centers ▪ Load: 50 MW expected to grow to 250 MW ▪ Start D..."
+- 150 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state): "...t ✓ Announced: December 19, 2024 ▪ Company: Atlas Power ▪ Load: 75 MW expected to grow to 150 MW ▪ Start Date: January 2026 ▪ Agreeme..."
+- 50 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state): "...omers ✓ Confidentially Announced: December 17, 2024 ▪ Company: Sabey Data Centers ▪ Load: 50 MW expected to grow to 250 MW ▪ Start D..."
+- 500 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state): "...r) ✓ Announced: July 30, 2025 ▪ Company: Quantica Infrastructure ▪ Load: 175MW growing to 500MW by 2030 ▪ Start Date: 2028 ▪ Agreemen..."
+
+## cms (3)
+
+- 5 GW (2025-10-30 8-K, CMS Energy Corp, MI): "...lity. 9 GW Pipeline Data Centers Manufacturing Semi - conductor Advanced Final Stages 4 - 5 GW 1½ - 2 GW 1 - 2 GW Qualified Hemlock..."
+- 100 MW (2026-04-28 8-K, CMS Energy Corp, MI): "...mi - conductor Switch Data Center Ford Blue Oval (2% - 3%/ yr a ) Corning Inc. ~660 MW b ~100 MW b signed in 2025 450 MW Online b ~11..."
+- 2 GW (2026-07-28 8-K, CMS Energy Corp, MI): "...es numerous benefits. ~9 GW Pipeline Semi - conductor Advanced Final Stages 4 - 5 GW 1½ - 2 GW Qualified Data Centers Manufacturing..."
+
+## firstenergy (2)
+
+- 30,000 MW (2024-11-08 8-K, FirstEnergy Corp, OH): "...• 2024 Data Center Peak load 160MW+ • 42 large load studies >500MW in 2024 estimated at +30,000MW • Projected data center growth throug..."
+- 19 GW (2026-10-27 8-K, FirstEnergy Corp, no state): "...nings growth ■ Contracted data center demand nearly doubled at ~8 GW ➢ Pipeline demand at 19 GW; in active contract negotiations wit..."
+
+## nextera (2)
+
+- 130 GW (2026-05-18 8-K, Florida Power & Light Co, no state): "...through 2032; "+" represents additional data center opportunities materializing from the 130+ GW data center opportunity 24 NextEra..."
+- 15 GW (2026-05-18 8-K, NextEra Energy Inc, VA): "...l employed CAGR through 2032 Execute against the development expectations, which includes 15 GW of large load hubs by 2035 1. 2025 -..."
+
+## dominion (1)
+
+- 130 GW (2026-05-18 8-K, Dominion Energy Inc, VA): "...t - Level 3: Bulleted World-class supply chain with unmatched buying power paragraph text 130+ GW large load Strongest large load opp..."
+
+# The dropped side: sentences settled as Known limits
+
+From `docs/state/c940/settled_dropped.csv`: 12 dropped sentences settled by hand as Known limits, 0 others. A sentence here was rightly a row, or its figure is one the reading should have kept; a blind read marks it a Known limit.
+
+## cenhud (9)
+
+- 9: Fortis's report of a sister company that files its own reports (TEP's 600 MW and 500 to 700 MW, ITC's Big Cedar 800 MW phases, 1,600 MW and substation of 300 MW; C940-194, C940-215)
+  - sentences in: 2025-05-07 a2025q1exhibit993mda.htm; 2025-05-07 a2025q1exhibit993mda.htm; 2025-08-01 a2025q2ex991pressrelease.htm; 2025-08-01 a2025q2exhibit993mda.htm; 2025-08-01 a2025q2exhibit993mda.htm; 2025-11-04 a2025q3exhibit993mda.htm; 2026-05-06 a2026q1ex991pressrelease.htm; 2026-05-06 a2026q1ex991pressrelease.htm; 2026-11-03 a2026q3exhibit993mda.htm
+
+## coned (1)
+
+- 1: ConEd's list of commercial customers, Etihad Park's 6 to 50 MW left out for no load word (the sentence's other figure, 20 MW of fast-charging capacity, is rightly not load)
+  - sentences in: 2026-11-05 a3q2026earningsreleasepr.htm
+
+## pge (1)
+
+- 1: PG&E's deck of 24 April 2025, outside chain 900's table
+  - sentences in: 2025-04-24 q125earningspresentation.htm
+
+## pseg (1)
+
+- 1: PSE&G's slides of 5 August 2025 run two columns together, so the 9,400 MW is dropped there
+  - sentences in: 2025-08-05 d206274dex991.htm
+
+# Kept rows settled right or not sure by hand
+
+A first pass that would mark one of these a Known limit, or right while a question is open, reads its rule here. Rows settled right by eye reads alone are not listed; those settled not sure by eye reads alone are in the last part.
+
+## right (9)
+
+- dte, 2: C940-316: the 4 GW of DTE's '3-4 GW' reads its own 'opportunities' (decks of 5 December 2025 and 17 February 2026), as the deck of 7 November 2025 settled right does
+  - covers: 4 GW (2025-12-05 8-K, DTE Energy Co, MI); 4 GW (2026-02-17 8-K, DTE Energy Co, MI)
+- dte, 2: the method's rule, not a limit: a range keeps its upper figure and says so (DTE's 5-6 GW)
+  - covers: 6 GW (2026-07-28 8-K, DTE Energy Co, MI); 6 GW (2026-09-28 8-K, DTE Energy Co, MI)
+- dominion, 2: the merger slide's 132 GW and 21 GW read another body's, asked, since mend 116
+  - covers: 132 GW (2026-05-18 8-K, Dominion Energy Inc, no state); 21 GW (2026-05-18 8-K, Dominion Energy Inc, no state)
+- centerpoint, 1: not stated, as the release's 'expecting' gives (mend 52, mend 106)
+  - covers: 8 gigawatts (2026-04-23 8-K, CenterPoint Houston Electric, TX)
+- sempra, 1: not stated by the method (mend 52, C940-72): Oncor's 5.2 GW of medium load forecast data
+  - covers: 5.2 gigawatts (2026-05-07 8-K, Oncor Electric Delivery, TX)
+- wec, 1: Wisconsin Electric's copy takes WI as the filer
+  - covers: 1.3 GW (2026-08-03 8-K, WEC Energy Group Inc, WI)
+
+## not sure (45)
+
+- northwestern, 41: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)
+- aes, 3: Q6 is open: AES's 310 MW (earlier reads, before Q6 was raised, said right)
+  - covers: 310 MW (2024-08-01 8-K, AES Corp, OH); 310 MW (2025-02-28 8-K, AES Corp, OH); 310 MW (2025-03-11 10-K, AES Corp, OH)
+- nextera, 1: Q5 is open: NextEra's 16.5 GW
+  - covers: 16.5 GW (2026-10-21 8-K, NextEra Energy Inc, no state)
+
+# Kept rows settled not sure by eye reads alone (2)
+
+The eye reads agreed on each; no rule is worded. A first pass reads the open question its figure falls under.
+
+- aes: 310 MW (2024-08-01 10-Q, AES Corp, OH)
+- northwestern: 200 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT)
+

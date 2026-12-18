@@ -1,0 +1,4 @@
+nextera 2026-05-18 8000 not stated [('x_state', '', 'NC'), ('x_state_basis', 'several named: NC;SC;VA', 'named in the sentence')]
+nextera 2026-05-18 15000 not stated [('x_state', 'VA', 'FL'), ('x_state_basis', 'named in the sentence', "the parent's one state in EIA-861"), ('x_grid', '', 'FPL'), ('x_grid_basis', 'not stated', "the parent's one balancing authority in ")]
+changed 2 gone 1 new 0
+NOT KEPT: the reader was restored; table54 is not written.

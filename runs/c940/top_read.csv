@@ -1,0 +1,79 @@
+n,event_id,parent,status,filed,mw,parties,stage_words,reader,verdict,note
+1,c925:facb351008d07fd5,AES Corp,asked,2024-08-01,3000,AES Corp,negotiations,runs/c925/large_load_rows.py,right,
+2,c925:9e3f9d1afeb1d0fb,AES Corp,not stated,2026-11-03,390,AES Indiana,,runs/c925/large_load_rows.py,right,
+3,c925:3cae41a1955539ca,AES Corp,under agreement,2025-02-28,2100,Dayton Power & Light Co,signed agreements,runs/c925/large_load_rows.py,right,
+4,c925:2367353c5dc950cf,ALLETE Inc,under agreement,2023-02-16,10,"ALLETE, Inc.",electric service agreement,runs/c925/large_load_rows.py,right,
+5,c925:8b9e07f481fe8ac3,Alliant Energy Corp,under agreement,2026-10-30,3400,Wisconsin Power & Light Co,contracted,runs/c925/large_load_rows.py,right,
+6,c925:0b1335797800f650,Ameren Corp,asked,2026-11-06,2800,Union Electric Co - (MO),opportunities,runs/c925/large_load_rows.py,not right,stage: under electric service agreements (mend 26)
+7,c925:68cb19cc8e4d65de,Ameren Corp,not stated,2026-11-06,6000,Ameren Corp,,runs/c925/large_load_rows.py,right,
+8,c925:30447102d2609a68,Ameren Corp,under agreement,2026-11-06,2800,Union Electric Co - (MO),executed electric service agreements,runs/c925/large_load_rows.py,right,
+9,c925:bfa68e2a93403130,American Electric Power Co Inc,asked,2026-10-28,45000,AEP Texas,prospective,runs/c925/large_load_rows.py,right,
+10,c925:b335c6e0f8e8e232,American Electric Power Co Inc,not stated,2026-07-30,69000,American Electric Power Co Inc,,runs/c925/large_load_rows.py,right,
+11,c925:e4134e5e80c28b20,American Electric Power Co Inc,under agreement,2026-10-28,84000,American Electric Power Co Inc,contracted loa,runs/c925/large_load_rows.py,right,
+12,c925:89994a2620f83cb3,Avista Corp,asked,2026-11-04,500,Avista Corp,seeking,runs/c925/large_load_rows.py,right,
+13,c925:49db477bad4398b5,Bright Horizon Energy Corp (Black Hills Corp's CIK),asked,2026-08-06,1800,Bright Horizon Energy Corp (Black Hills Corp's CIK),seeking,runs/c925/large_load_rows.py,right,
+14,c925:2e5c2ebd519a95cc,Bright Horizon Energy Corp (Black Hills Corp's CIK),not stated,2026-08-05,1800,Bright Horizon Energy Corp (Black Hills Corp's CIK),,runs/c925/large_load_rows.py,right,
+15,c925:e3953af2d1e8c75c,Bright Horizon Energy Corp (Black Hills Corp's CIK),under agreement,2022-08-03,75,Bright Horizon Energy Corp (Black Hills Corp's CIK),customer agreement,runs/c925/large_load_rows.py,not right,an option to expand (Known limits)
+16,c925:391e4cffa06a1ff2,CMS Energy Corp,asked,2026-07-28,9000,CMS Energy Corp,Pipeline,runs/c925/large_load_rows.py,right,
+17,c925:915f3203b5c3df5f,CMS Energy Corp,not stated,2026-04-28,660,CMS Energy Corp,,runs/c925/large_load_rows.py,right,
+18,c925:01c607a4766476ef,CMS Energy Corp,under agreement,2026-10-27,450,CMS Energy Corp,signed ,runs/c925/large_load_rows.py,not right,"stage: 450 MW Online, in service (mend 26)"
+19,c925:a067cc8bf454eb83,CenterPoint Energy Inc,asked,2026-10-27,14000,CenterPoint Energy Inc,Eligible,runs/c925/large_load_rows.py,not right,stage: a 2030 load growth forecast (mend 26)
+20,c925:c857debb1c9a726b,CenterPoint Energy Inc,in study,2026-10-27,14000,CenterPoint Energy Inc,studied,runs/c925/large_load_rows.py,not right,"stage: the same forecast, read as in study (mend 26)"
+21,c925:2c5606d8023340e9,CenterPoint Energy Inc,not stated,2026-10-27,12000,CenterPoint Energy Inc,,runs/c925/large_load_rows.py,right,
+22,c925:7bfdda030cce3e12,CenterPoint Energy Inc,under agreement,2026-04-23,12200,CenterPoint Houston Electric,committed,runs/c925/large_load_rows.py,right,
+23,c925:63c3c28112147df3,Cleco Corporate Holdings LLC,under agreement,2026-11-06,430,Cleco Power LLC,executed an electric service agreement,runs/c925/large_load_rows.py,right,
+24,c925:4356a4fa5810041d,Consolidated Edison Inc,asked,2026-11-05,47,Consolidated Edison Inc,requests,runs/c925/large_load_rows.py,not right,"stage: a customer's load growing from 5 to 47 MW, not a request"
+25,c925:8195a42d03294ece,Consolidated Edison Inc,not stated,2025-02-20,12610,Consolidated Edison Co-NY Inc,,runs/c925/large_load_rows.py,not right,not load: Con Edison's projected system peak (mend 26)
+26,c925:784fc9ab351efe5b,DTE Energy Co,asked,2026-11-06,6000,DTE Energy Co,pipeline,runs/c925/large_load_rows.py,right,
+27,c925:328afd8903a9c34b,DTE Energy Co,not stated,2025-01-07,1400,DTE Energy Co,,runs/c925/large_load_rows.py,right,
+28,c925:74bf3ae1555fa5a1,DTE Energy Co,under agreement,2026-11-06,2400,DTE Electric Company,executed agreements,runs/c925/large_load_rows.py,right,
+29,c925:dd91eda334db438f,Dominion Energy Inc,asked,2026-05-18,132000,Dominion Energy Inc,Pipeline,runs/c925/large_load_rows.py,not right,"the merged NextEra and Dominion pipeline, named to Dominion"
+30,c925:e82074f5032ee03c,Dominion Energy Inc,in study,2026-05-18,29500,Dominion Energy Inc,Engineering,runs/c925/large_load_rows.py,right,
+31,c925:ecfc96b6c4c0263d,Dominion Energy Inc,not stated,2026-05-18,8000,"Dominion Energy South Carolina, Inc",,runs/c925/large_load_rows.py,not right,FPL's 8 GW named to Dominion Energy South Carolina (Known limits)
+32,c925:bb00ef929fa4ae48,Duke Energy Corp,asked,2026-05-05,7600,Duke Energy Corp,opportunities,runs/c925/large_load_rows.py,not right,stage: secured under Electric Service Agreements (mend 26)
+33,c925:0abfe6d1d0a07233,Edison International,asked,2025-08-01,5600,Southern California Edison Co,request,runs/c925/large_load_rows.py,not right,a 10-year load growth forecast read as asked
+34,c925:fa79d60566023f46,Evergy Inc,asked,2026-11-05,1400,Evergy Inc,letter of intent,runs/c925/large_load_rows.py,right,
+35,c925:b14cb2ac6f2aaca2,Evergy Inc,not stated,2026-02-19,75,Evergy Inc,,runs/c925/large_load_rows.py,not right,a threshold (mend 26)
+36,c925:60166859c85d023c,Evergy Inc,under agreement,2026-11-05,2600,Evergy Inc,signed ESAs,runs/c925/large_load_rows.py,right,
+37,c925:3c8e3c7cc76a40be,Exelon Corp,asked,2026-10-30,23000,Exelon,pipeline,runs/c900/sec_pipe/exelon_pipeline.py (c,right,
+38,c925:f7d4643315dc36b0,Exelon Corp,in study,2025-07-31,16000,Exelon,analysis and design,runs/c900/sec_pipe/exelon_pipeline.py (c,right,
+39,c925:7a653271207762b9,Exelon Corp,not stated,2026-10-30,11000,Exelon,,runs/c900/sec_pipe/exelon_pipeline.py (c,right,
+40,c925:0e19ed874dddddce,Exelon Corp,under agreement,2026-07-30,1000,Commonwealth Edison Co,TSAs,runs/c925/large_load_rows.py (a figure o,right,
+41,c925:7011754e9c604c5e,FirstEnergy Corp,asked,2026-10-28,4000,FirstEnergy Corp,negotiations,runs/c925/large_load_rows.py,right,
+42,c925:4ed799e73f4a4ebb,FirstEnergy Corp,in study,2026-10-27,117000,FirstEnergy Corp,studies,runs/c900/sec_pipe/fe_pipeline.py (chain,right,
+43,c925:58bd6b78d7aba3f1,FirstEnergy Corp,not stated,2026-02-18,16985,FirstEnergy Corp,,runs/c925/large_load_rows.py,right,
+44,c925:b497d8d4685f1742,FirstEnergy Corp,under agreement,2026-10-27,8000,FirstEnergy Corp,Contracted,runs/c925/large_load_rows.py (a figure o,right,
+45,c925:d7d21f301a21e18c,IDACORP Inc,asked,2023-02-16,2000,Idaho Power Co,potential,runs/c925/large_load_rows.py,right,
+46,c925:801886ed89957c98,MDU Resources Group Inc,in service,2026-11-06,280,MDU Resources Group Inc,currently online,runs/c925/large_load_rows.py,right,
+47,c925:2772c50be379899f,MDU Resources Group Inc,under agreement,2026-11-06,430,MDU Resources Group Inc,electric service agreement,runs/c925/large_load_rows.py,right,
+48,c925:6012ad543a89e358,NextEra Energy Inc,asked,2026-07-24,21000,Florida Power & Light Co,interest,runs/c925/large_load_rows.py,right,
+49,c925:e6e5abf981a7033d,NextEra Energy Inc,not stated,2026-05-18,15000,NextEra Energy Inc,,runs/c925/large_load_rows.py,right,
+50,c925:b95f35869f67adb3,NextEra Energy Inc,under agreement,2026-10-21,16500,NextEra Energy Inc,signed definitive agreements,runs/c925/large_load_rows.py,right,
+51,c925:c7d68a935c3ae0d6,NiSource Inc,under agreement,2026-10-28,788,Northern Indiana Pub Serv Co,"(the ""Microsoft Contract"")",runs/c925/large_load_rows.py,right,
+52,c925:f904cd2bde65af21,NorthWestern Energy Group Inc,asked,2026-02-12,1100,NorthWestern Energy Group Inc,letters of intent,runs/c925/large_load_rows.py,right,
+53,c925:51be7fc19f9f0b46,NorthWestern Energy Group Inc,in study,2026-11-06,75,NorthWestern Energy Group Inc,Study,runs/c925/large_load_rows.py,not right,stage: Study Load is a label; the entry's status is a development agreement (mend 26)
+54,c925:2c5a47c8abeec348,NorthWestern Energy Group Inc,under agreement,2026-11-06,1100,NorthWestern Energy Group Inc,Development Agreement,runs/c925/large_load_rows.py,right,
+55,c925:6be4a41694441fd4,Otter Tail Corp,not stated,2022-05-03,100,Otter Tail Power Co,,runs/c925/large_load_rows.py,right,
+56,c925:fb25953cbd09039f,PG&E Corp,asked,2026-10-22,8350,Pacific Gas & Electric Co.,Application & Preliminary Engineering,"runs/c900/pge_slides.py (chain 900), war",right,
+57,c925:ddd3c7879722c74e,PG&E Corp,in service,2026-10-22,174,PG&E Corp,Energized,runs/c925/large_load_rows.py,right,
+58,c925:c4a2f5f8e43dc8f2,PG&E Corp,in study,2026-10-22,3880,Pacific Gas & Electric Co.,Final Engineering,"runs/c900/pge_slides.py (chain 900), war",right,
+59,c925:c1029d38e3eafbe0,PG&E Corp,under agreement,2026-10-22,490,Pacific Gas & Electric Co.,Interconnection Construction Agreement,"runs/c900/pge_slides.py (chain 900), war",right,
+60,c925:2c5e60fd9d0177c7,PPL Corp,asked,2026-11-06,35300,PPL Electric Utilities Corp,advanced stages of planning,runs/c925/large_load_rows.py,right,
+61,c925:e0362dff6c1d474a,PPL Corp,not stated,2025-02-28,2000,PPL Corp,,runs/c925/large_load_rows.py,right,
+62,c925:ebd5098fb19ffeab,PPL Corp,under agreement,2026-11-06,11400,PPL Electric Utilities Corp,signed electric service agreements,runs/c925/large_load_rows.py,right,
+63,c925:420d16244f61f818,Pinnacle West Capital Corp,in service,2026-11-06,900,Pinnacle West Capital Corp,Currently Served,runs/c925/large_load_rows.py,right,
+64,c925:dba164419ef0d9ec,Pinnacle West Capital Corp,not stated,2023-01-11,640,Pinnacle West Capital Corp,,runs/c925/large_load_rows.py,right,
+65,c925:1d33f8048c1ea64e,Pinnacle West Capital Corp,under agreement,2026-11-06,5800,Pinnacle West Capital Corp,committed,runs/c925/large_load_rows.py,right,
+66,c925:7fa3472adf35aa9f,Portland General Electric Co,asked,2026-10-29,1300,Portland General Electric Co,pipeline,runs/c925/large_load_rows.py,right,
+67,c925:f0a4fc84044cb235,Portland General Electric Co,in study,2024-04-26,1000,Portland General Electric Co,study,runs/c925/large_load_rows.py,not right,Portland's wind label (Known limits)
+68,c925:327fbd2a159556ca,Portland General Electric Co,under agreement,2026-10-29,473,Portland General Electric Co,executed contracts,runs/c925/large_load_rows.py,right,
+69,c925:85313072845b64a5,Public Service Enterprise Group Inc,asked,2026-02-26,11800,Public Service Elec & Gas Co,inquiries,runs/c925/large_load_rows.py,right,
+70,c925:4f16e2b4780005e1,Public Service Enterprise Group Inc,not stated,2026-11-06,3500,Public Service Enterprise Group Inc,,runs/c925/large_load_rows.py,not right,not load: capacity cleared in PJM's auction (mend 26)
+71,c925:9878915301c602a0,Sempra,asked,2026-11-05,293000,Oncor Electric Delivery,requests,runs/c925/large_load_rows.py,right,
+72,c925:deaa59b952d21d6e,Sempra,in service,2026-11-05,10000,Oncor Electric Delivery,already energized,runs/c925/large_load_rows.py,right,
+73,c925:a3b508094d5f25ad,Sempra,in study,2026-11-05,44000,Oncor Electric Delivery,Studied,runs/c925/large_load_rows.py,not right,stage: a quarter's eligible Batch Zero total read as in study
+74,c925:60c2c70b8962d3b0,Sempra,not stated,2026-02-26,4000,Oncor Electric Delivery,,runs/c925/large_load_rows.py,not right,stage: a queue's oil and gas requests read as not stated
+75,c925:dd2eb74f95eb726f,Southern Co,under agreement,2026-11-05,20000,Southern Co,Large Load Contracts,runs/c925/large_load_rows.py,right,
+76,c925:ec97575df3c56bd5,Tucson Electric Power Co,under agreement,2026-11-03,300,Tucson Electric Power Co,reached an agreement,runs/c925/large_load_rows.py,right,
+77,c925:e8be160b7996f971,WEC Energy Group Inc,asked,2026-12-04,3500,WEC Energy Group Inc,potential,runs/c925/large_load_rows.py,right,
+78,c925:742d6a57e873668c,WEC Energy Group Inc,not stated,2026-12-04,4900,WEC Energy Group Inc,,runs/c925/large_load_rows.py,right,

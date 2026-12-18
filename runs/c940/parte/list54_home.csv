@@ -1,0 +1,5 @@
+host_key,kind,method,url
+mepuc,home,GET,https://www.maine.gov/mpuc/
+ripuc,home,GET,https://ripuc.ri.gov/
+depsc,home,GET,https://depsc.delaware.gov/
+dcpsc,home,GET,https://dcpsc.org/

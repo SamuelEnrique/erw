@@ -1,0 +1,27 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+_______ TestMendThirty.test_a_national_figure_is_not_the_companys_load ________
+
+self = <test_session26020_c940_mend13.TestMendThirty testMethod=test_a_national_figure_is_not_the_companys_load>
+
+    def test_a_national_figure_is_not_the_companys_load(self):  # AES's 10-K of 11 March 2025 (S9)
+        r, sk = read(find("aes", "demand growth from data centers in the U.S.", filed="2025-03-11"))
+>       self.assertNotIn("90", r)
+E       AssertionError: '90' unexpectedly found in {'90': {'event_id': 'c925:3565e6cebb8c1a85', 'event_date': '2025-03-11', 'event_type': 'filing', 'parties': 'AES Corp', 'entity_ids': '', 'mw': '90000', 'status': 'not stated', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/874761/000087476125000013/aes-20241231.htm', 'x_parent': 'AES Corp', 'x_parent_cik': '874761', 'x_slug': 'aes', 'x_utility_basis': 'the parent', 'x_state': '', 'x_state_basis': 'not stated', 'x_grid': '', 'x_grid_basis': 'not stated', 'x_value_as_written': '90', 'x_unit_as_written': 'GW', 'x_qualifier': 'up to', 'x_measure_words': 'demand is expected to grow to up to', 'x_stage_words': '', 'x_stage_basis': '', 'x_service_date_words': 'by 2030', 'x_service_year': '2030', 'x_form': '10-K', 'x_accession': '0000874761-25-000013', 'x_period': '2024-12-31', 'x_text': 'prose', 'x_load_kind': 'large load; the sentence names data centers', 'x_whose': "the company's", 'x_sentence_sha1': '55f3470de697950e8c2009c9137e10d2ef3706a9', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:324: AssertionError
+_______________ TestMendThirty.test_a_slide_of_the_systems_peak _______________
+
+self = <test_session26020_c940_mend13.TestMendThirty testMethod=test_a_slide_of_the_systems_peak>
+
+    def test_a_slide_of_the_systems_peak(self):  # CenterPoint's slides of 29 September 2025 (S48 to S50)
+        r, _ = read(find("centerpoint", "AI Ecosystem ~21GW", filed="2025-09-29"))
+>       self.assertEqual(r, {})
+E       AssertionError: {'74': {'event_id': 'c925:c9dc512de889a3e5[3169 chars]es'}} != {}
+E       Diff is 4190 characters long. Set self.maxDiff to None to see it.
+
+tests\test_session26020_c940_mend13.py:329: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirty::test_a_national_figure_is_not_the_companys_load
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirty::test_a_slide_of_the_systems_peak
+2 failed, 51 deselected in 0.28s

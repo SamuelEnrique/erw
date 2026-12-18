@@ -1,0 +1,4 @@
+host_key,kind,method,url
+mepuc,terms,GET,https://www.maine.gov/portal/policies/index.html
+ripuc,robots,GET,https://www.ri.gov/robots.txt
+depsc,robots,GET,https://delaware.gov/robots.txt

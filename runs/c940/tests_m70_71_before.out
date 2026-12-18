@@ -1,0 +1,27 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+_____________ TestMendSeventy.test_a_date_right_before_the_figure _____________
+
+self = <test_session26020_c940_mend13.TestMendSeventy testMethod=test_a_date_right_before_the_figure>
+
+    def test_a_date_right_before_the_figure(self):  # FirstEnergy's Ohio slide of 8 November 2024
+        r, _ = read(find("firstenergy", "Projected data center growth through 2033 of +4,000MW", filed="2024-11-08"))
+>       self.assertEqual(r["4,000"]["x_service_date_words"], "through 2033")
+E       AssertionError: '' != 'through 2033'
+E       + through 2033
+
+tests\test_session26020_c940_mend13.py:683: AssertionError
+_______________ TestMendSeventyOne.test_an_increase_is_not_load _______________
+
+self = <test_session26020_c940_mend13.TestMendSeventyOne testMethod=test_an_increase_is_not_load>
+
+    def test_an_increase_is_not_load(self):  # FirstEnergy's slide of 28 July 2026
+        r, skipped = read(find("firstenergy", "WV Data Center demand(1) increased 137%, or 2.5 GW", filed="2026-07-28"))
+>       self.assertNotIn("2.5", r)
+E       AssertionError: '2.5' unexpectedly found in {'2.5': {'event_id': 'c925:e5e13fe1475a567a', 'event_date': '2026-07-28', 'event_type': 'filing', 'parties': 'FirstEnergy Corp', 'entity_ids': '', 'mw': '2500', 'status': 'asked', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/1031296/000103129626000122/ex9922q26strategicfinanc.htm', 'x_parent': 'FirstEnergy Corp', 'x_parent_cik': '1031296', 'x_slug': 'firstenergy', 'x_utility_basis': 'the parent', 'x_state': '', 'x_state_basis': 'not stated', 'x_grid': 'PJM', 'x_grid_basis': "the parent's one balancing authority in EIA-861", 'x_value_as_written': '2.5', 'x_unit_as_written': 'GW', 'x_qualifier': '', 'x_measure_words': 'Virgina Hub WV Data Center demand increased or', 'x_stage_words': 'interest', 'x_stage_basis': 'the sentence', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0001031296-26-000122', 'x_period': '2026-07-28', 'x_text': 'table or slide', 'x_load_kind': 'data centers (the words before it)', 'x_whose': "the company's", 'x_sentence_sha1': '7f59cf535d2a28683b498a9a71f7b5f676a76a1a', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:690: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendSeventy::test_a_date_right_before_the_figure
+FAILED tests/test_session26020_c940_mend13.py::TestMendSeventyOne::test_an_increase_is_not_load
+2 failed, 115 deselected in 0.32s

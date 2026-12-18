@@ -1,0 +1,17 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+_______ TestMendHundredTwelve.test_other_load_named_before_the_sentence _______
+
+self = <test_session26020_c940_mend13.TestMendHundredTwelve testMethod=test_other_load_named_before_the_sentence>
+
+    def test_other_load_named_before_the_sentence(self):
+        r, _ = read(find("idacorp", "approximately 2,000 MW of potential customer interest", filed="2022-02-17"))
+>       self.assertEqual(r["2,000"]["x_load_kind"], "not data centers (the text read before it: cryptocurrency)")
+E       AssertionError: 'large load; data centers not named in the sentence or the text read before it' != 'not data centers (the text read before it: cryptocurrency)'
+E       - large load; data centers not named in the sentence or the text read before it
+E       + not data centers (the text read before it: cryptocurrency)
+
+tests\test_session26020_c940_mend13.py:1201: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredTwelve::test_other_load_named_before_the_sentence
+1 failed, 1 passed in 0.31s

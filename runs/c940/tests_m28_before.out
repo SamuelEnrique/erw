@@ -1,0 +1,19 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+________ TestMendTwentyEight.test_base_load_or_studied_load_is_a_class ________
+
+self = <test_session26020_c940_mend13.TestMendTwentyEight testMethod=test_base_load_or_studied_load_is_a_class>
+
+    def test_base_load_or_studied_load_is_a_class(self):  # CenterPoint, 28 July 2026 (S1) and 27 October 2026 (S3)
+        r, _ = read(find("centerpoint", "of which approximately 14 gigawatts are expected", filed="2026-07-28"))
+        self.assertEqual(r["14"]["status"], "asked")
+        r, _ = read(find("centerpoint", "these approximately 14 gigawatts", filed="2026-07-28"))
+>       self.assertEqual(r["14"]["status"], "asked")
+E       AssertionError: 'in study' != 'asked'
+E       - in study
+E       + asked
+
+tests\test_session26020_c940_mend13.py:300: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyEight::test_base_load_or_studied_load_is_a_class
+1 failed, 1 passed, 47 deselected in 0.28s

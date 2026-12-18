@@ -1,0 +1,3 @@
+host_key,kind,method,url
+njbpu,robots,GET,https://www.nj.gov/robots.txt
+njbpu,robots,GET,https://publicaccess.bpu.state.nj.us/robots.txt

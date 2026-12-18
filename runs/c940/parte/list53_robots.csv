@@ -1,0 +1,13 @@
+host_key,kind,method,url
+mepuc,robots,GET,https://www.maine.gov/robots.txt
+mepuc,robots,GET,https://mpuc-cms.maine.gov/robots.txt
+nhpuc,robots,GET,https://www.puc.nh.gov/robots.txt
+ripuc,robots,GET,https://ripuc.ri.gov/robots.txt
+hipuc,robots,GET,https://puc.hawaii.gov/robots.txt
+hipuc,robots,GET,https://dms.puc.hawaii.gov/robots.txt
+depsc,robots,GET,https://depsc.delaware.gov/robots.txt
+depsc,robots,GET,https://delafile.delaware.gov/robots.txt
+dcpsc,robots,GET,https://dcpsc.org/robots.txt
+dcpsc,robots,GET,https://edocket.dcpsc.org/robots.txt
+tnpuc,robots,GET,https://www.tn.gov/robots.txt
+akrca,robots,GET,https://rca.alaska.gov/robots.txt

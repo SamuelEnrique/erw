@@ -1,0 +1,20 @@
+2022-02-10 text no pipeline slide 
+2022-04-28 text no pipeline slide 
+2022-07-28 text no pipeline slide 
+2022-10-27 text no pipeline slide 
+2023-02-23 text no pipeline slide 
+2023-05-04 text no pipeline slide 
+2023-07-27 text no pipeline slide 
+2023-10-26 text no pipeline slide 
+2024-02-22 text no pipeline slide 
+2024-07-25 text no pipeline slide 
+2024-11-07 text no pipeline slide 
+2025-02-13 text pipeline slide read by chain 900 ['2025-02-04']
+2025-04-24 text pipeline slide NOT READ by chain 900
+2025-07-31 text pipeline slide read by chain 900 ['2025-03-31', '2025-06-30']
+2025-10-23 text pipeline slide read by chain 900 ['2025-06-30', '2025-09-30']
+2026-02-12 text pipeline slide read by chain 900 ['2025-09-30', '2025-12-31']
+2026-04-23 text pipeline slide read by chain 900 ['2025-12-31', '2026-03-31']
+2026-07-23 text pipeline slide read by chain 900 ['2026-03-31', '2026-06-30']
+2026-10-22 text pipeline slide read by chain 900 ['2026-06-30', '2026-09-30']
+19 decks; 8 with a data center pipeline slide; 1 of those not read by chain 900's table

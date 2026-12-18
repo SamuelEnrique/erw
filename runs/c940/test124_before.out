@@ -1,0 +1,26 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+______ TestMendHundredTwentyFour.test_a_failed_fetch_is_not_in_the_range ______
+
+self = <test_session26020_c940_mend13.TestMendHundredTwentyFour testMethod=test_a_failed_fetch_is_not_in_the_range>
+
+    def test_a_failed_fetch_is_not_in_the_range(self):  # guard: the 502's time is outside
+>       line = self.B.retrieved_line(self.tmp.name, os.path.join(self.tmp.name, "none.csv"), c900=self.tmp.name)
+               ^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'c925_build_c940m124' has no attribute 'retrieved_line'
+
+tests\test_session26020_c940_mend13.py:1414: AttributeError
+______ TestMendHundredTwentyFour.test_the_fetch_times_not_the_build_time ______
+
+self = <test_session26020_c940_mend13.TestMendHundredTwentyFour testMethod=test_the_fetch_times_not_the_build_time>
+
+    def test_the_fetch_times_not_the_build_time(self):
+>       line = self.B.retrieved_line(self.tmp.name, os.path.join(self.tmp.name, "pge.csv"), c900=self.tmp.name)
+               ^^^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'c925_build_c940m124' has no attribute 'retrieved_line'
+
+tests\test_session26020_c940_mend13.py:1408: AttributeError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredTwentyFour::test_a_failed_fetch_is_not_in_the_range
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredTwentyFour::test_the_fetch_times_not_the_build_time
+2 failed, 228 deselected in 0.37s

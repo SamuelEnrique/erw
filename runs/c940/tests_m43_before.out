@@ -1,0 +1,28 @@
+FF.                                                                      [100%]
+================================== FAILURES ===================================
+________ TestMendFortyThree.test_a_date_before_to_and_the_next_figure _________
+
+self = <test_session26020_c940_mend13.TestMendFortyThree testMethod=test_a_date_before_to_and_the_next_figure>
+
+    def test_a_date_before_to_and_the_next_figure(self):  # AEP's release of 30 July 2026
+        r, _ = read(find("aep", "six GW of signed load agreements during the second quarter", filed="2026-07-30"))
+>       self.assertEqual(r["six"]["x_service_date_words"], "")
+E       AssertionError: 'through 2030' != ''
+E       - through 2030
+
+tests\test_session26020_c940_mend13.py:462: AssertionError
+______________ TestMendFortyThree.test_a_date_of_its_peak_demand ______________
+
+self = <test_session26020_c940_mend13.TestMendFortyThree testMethod=test_a_date_of_its_peak_demand>
+
+    def test_a_date_of_its_peak_demand(self):  # Sempra's slides of 5 November 2025 (Oncor)
+        r, _ = read(find("sempra", "606 active requests totaling 226 GW", filed="2025-11-05"))
+>       self.assertEqual(r["226"]["x_service_date_words"], "")
+E       AssertionError: 'by 2031' != ''
+E       - by 2031
+
+tests\test_session26020_c940_mend13.py:466: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendFortyThree::test_a_date_before_to_and_the_next_figure
+FAILED tests/test_session26020_c940_mend13.py::TestMendFortyThree::test_a_date_of_its_peak_demand
+2 failed, 1 passed, 78 deselected in 0.31s

@@ -1,0 +1,13 @@
+6 rows, 6 groups, Counter({'under agreement': 5, 'asked': 1})
+G1 mw=250 under agreement stage=[signed electric service agreements](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-11-05']
+   W: the signing of three amendments to previously signed electric service agreements that, in total, are expected to drive ~250 megawatts of incremental load, further augmenting the affordability benefits for our customers as provided
+G2 mw=1400 asked stage=[letter of intent](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-11-05']
+   W: These amendments in tandem with a letter of intent signed with Digital Realty for a 1.4 gigawatt expansion demonstrate the sustained interest from large customers in locating and expanding withi
+G3 mw=1900 under agreement stage=[ESAs](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2026-02-19']
+   W: ESAs) with multiple large load customers to serve data centers with a projected peak steady state load of approximately 1,900 MWs.
+G4 mw=2500 under agreement stage=[signed ESAs](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2026-05-07']
+   W:  ESAs with multiple large load customers to serve data centers with a projected peak steady state load of approximately 2,500 MWs.
+G5 mw=2600 under agreement stage=[ESAs](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2026-08-06']
+   W: ESAs) with multiple large load customers to serve data centers with a projected peak steady state load of approximately 2,600 MWs.
+G6 mw=2600 under agreement stage=[signed ESAs](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2026-11-05']
+   W:  ESAs with multiple large load customers to serve data centers with a projected peak steady state load of approximately 2,600 MWs.

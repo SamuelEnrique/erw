@@ -1,0 +1,28 @@
+.F.                                                                      [100%]
+================================== FAILURES ===================================
+________ TestMendHundredThree.test_the_copy_with_no_stage_is_a_repeat _________
+
+self = <test_session26020_c940_mend13.TestMendHundredThree testMethod=test_the_copy_with_no_stage_is_a_repeat>
+
+    def test_the_copy_with_no_stage_is_a_repeat(self):
+        rows = [_row(mw="69000", x_reader=GEN, x_service_date_words="through 2030"), _row(mw="69000", x_reader=GEN, status="under agreement")]
+        sk = []
+        kept = drop_repeats()(rows, sk)
+>       self.assertEqual([x["status"] for x in kept], ["under agreement"])
+E       AssertionError: Lists differ: ['not stated', 'under agreement'] != ['under agreement']
+E       
+E       First differing element 0:
+E       'not stated'
+E       'under agreement'
+E       
+E       First list contains 1 additional elements.
+E       First extra element 1:
+E       'under agreement'
+E       
+E       - ['not stated', 'under agreement']
+E       + ['under agreement']
+
+tests\test_session26020_c940_mend13.py:1085: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredThree::test_the_copy_with_no_stage_is_a_repeat
+1 failed, 2 passed in 0.27s

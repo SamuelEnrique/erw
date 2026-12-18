@@ -1,0 +1,13 @@
+G1 ottertail 100 MW differs in status,kind
+    2022-02-15 8-K | status=under agreement | kind=not data centers | the sentence before | not stated
+    2022-05-03 8-K | status=not stated | kind=large load |  | not stated
+G2 wec 2.2 GWs differs in state
+    2026-02-20 10-K | state=WI | the sentence | the text read before it names the state
+    2026-02-20 10-K | state=WI | the sentence | the text read before it names the state
+    2026-05-07 10-Q | state=WI | the sentence | the text read before it names the state
+    2026-05-07 10-Q | state=WI | the sentence | the text read before it names the state
+    2026-08-04 10-Q | state=WI | the sentence | the filer's: the named company's one sta
+    2026-08-04 10-Q | state= | the sentence | not stated
+    2026-10-30 10-Q | state=WI | the sentence | the filer's: the named company's one sta
+    2026-10-30 10-Q | state= | the sentence | not stated
+groups 2

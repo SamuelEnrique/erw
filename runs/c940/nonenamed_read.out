@@ -1,0 +1,24 @@
+['slug', 'filed', 'doc_url', 'figure', 'why']
+Counter({'txnm': 270, 'xcel': 97, 'oge': 29, 'cenhud': 23, 'bhe': 11, 'entergy': 11})
+93 not load: solar
+51 a threshold, not load
+48 not load: battery
+42 no load word beside the figure
+28 an earlier value the filing compares with
+24 not load: supply energy
+23 Fortis's filing: another Fortis company's (Central Hudson no
+19 not load: renewable
+18 not load: capacity of
+13 not load: wind
+12 not load: resources
+11 not load: Solar
+11 not load: a facility's commercial operation
+10 not load: combined cycle
+7 not load: PPA
+7 not load: capacity from
+7 not load: nameplate
+6 not load: RFP
+4 not load: storage
+3 not load: generation
+3 not load: resource
+1 not load: equipment

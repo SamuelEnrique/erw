@@ -1,0 +1,21 @@
+rows 1007
+967 found
+40 accession not in the worklist
+== accession not in the worklist
+   ('allete', '2022-02-16', '10-K', '000006675622000014', 'runs/c925/large_load_rows.py')
+   ('allete', '2022-05-05', '10-Q', '000006675622000030', 'runs/c925/large_load_rows.py')
+   ('allete', '2022-08-03', '10-Q', '000006675622000048', 'runs/c925/large_load_rows.py')
+   ('allete', '2022-11-09', '10-Q', '000006675622000058', 'runs/c925/large_load_rows.py')
+   ('allete', '2023-02-16', '10-K', '000006675623000005', 'runs/c925/large_load_rows.py')
+   ('ameren', '2026-09-28', '8-K', '000110465926111420', 'runs/c925/large_load_rows.py')
+   ('ameren', '2026-09-28', '8-K', '000110465926111420', 'runs/c925/large_load_rows.py')
+   ('ameren', '2026-09-28', '8-K', '000110465926111420', 'runs/c925/large_load_rows.py')
+   ('avangrid', '2024-10-24', '8-K', '000119312524242862', 'runs/c925/large_load_rows.py')
+   ('avista', '2026-06-02', '8-K', '000119312526253795', 'runs/c925/large_load_rows.py')
+   ('avista', '2026-06-02', '8-K', '000119312526253795', 'runs/c925/large_load_rows.py')
+   ('avista', '2026-06-12', '8-K', '000119312526269388', 'runs/c925/large_load_rows.py')
+
+with the three worklists (Part A, B, D):
+967 found in filings_worklist.csv
+30 found in worklist_d.csv
+10 found in worklist_b.csv

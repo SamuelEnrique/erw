@@ -1,0 +1,222 @@
+aep           2025-10-29 American Electric Power Co I               28000 under agreement  [Electric Service Agreements] [by 2030] <load additions by 2030> yes
+aep           2025-10-29 American Electric Power Co I              190000 asked            [requests] [] <load requests at various stages of devel> yes
+aep           2025-10-29 American Electric Power Co I               65000 asked            [requests] [by 2030] <peak system demand is expected to surge > yes
+aep           2026-02-12 American Electric Power Co I               28000 under agreement  [signed agreements] [] <load since last October> yes
+aep           2026-02-12 American Electric Power Co I               56000 under agreement  [signed agreements] [by 2030] <new load by 2030> yes
+aep           2026-07-30 American Electric Power Co I               40000 asked            [prospective] [] <prospective load seeking consideration f> yes
+aep           2026-07-30 AEP Texas                    TX  ERCOT     45000 under agreement  [executed Letters of Agreement] [by 2030] <incremental load by 2030> yes
+aep           2026-07-30 AEP Texas                    TX  ERCOT     40000 asked            [prospective] [] <prospective load seeking consideration f> yes
+aep           2026-07-30 AEP Texas                    TX  ERCOT     40000 asked            [prospective] [] <prospective load seeking consideration u> yes
+aep           2026-10-28 American Electric Power Co I TX  ERCOT     45000 asked            [prospective] [through 2032] <prospective load seeking consideration f> yes
+aep           2026-10-28 AEP Texas                    TX  ERCOT     49000 under agreement  [executed Letters of Agreement] [by 2031] <incremental load by 2031> yes
+aep           2026-10-28 AEP Texas                    TX  ERCOT     45000 asked            [prospective] [through 2032] <prospective load seeking consideration f> yes
+aep           2026-10-28 Ohio Power Co                OH  PJM       10400 under agreement  [definitive agreements] [] <For the balance of the approximately> yes
+aep           2026-10-28 AEP Texas                    TX  ERCOT     45000 asked            [prospective] [through 2032] <prospective load seeking consideration f> yes
+aep           2026-10-28 Ohio Power Co                OH  PJM       10400 under agreement  [executed definitive agreements] [] <OHTCo to support the development of a pr> yes
+aep           2026-10-28 Ohio Power Co                OH  PJM         800 under agreement  [executed definitive agreements] [] <load is expected to be served utilizing > yes
+aep           2026-11-13 Kentucky Power Co            KY  PJM        1000 under agreement  [contracted] [] <contracted demand> yes
+alliant       2026-11-13 Interstate Power and Light C IA  MISO        370 under agreement  [contracted] [] <service agreement includes contracted pe> yes
+ameren        2026-11-13 Union Electric Co - (MO)     MO  MISO       2800 under agreement  [executed electric service agre] [in the second half of 2027] <demand that is expected to begin materia> yes
+avista        2026-08-03 Avista Corp                      AVA         125 asked            [seeking] [starting in 2029] <developer is seeking an initial load dem> yes
+avista        2026-08-03 Avista Corp                      AVA         500 asked            [seeking] [by 2032] <(continues the figure before it) startin> yes
+avista        2026-11-04 Avista Corp                      AVA         125 asked            [seeking] [starting in 2029] <developer is seeking an initial load dem> yes
+avista        2026-11-04 Avista Corp                      AVA         500 asked            [seeking] [by 2032] <(continues the figure before it) startin> yes
+centerpoint   2026-07-28 CenterPoint Houston Electric TX  ERCOT     14000 asked            [potential] [] <its potential large-load customers are e> yes
+centerpoint   2026-10-27 CenterPoint Houston Electric TX  ERCOT      2000 asked            [submitted] [] <its previously submitted studied load de> yes
+centerpoint   2026-10-27 CenterPoint Houston Electric TX  ERCOT     10000 asked            [submitted] [] <its previously submitted base load deman> yes
+centerpoint   2026-10-27 CenterPoint Houston Electric TX  ERCOT     14000 asked            [submitted] [] <demand related to its potential large-lo> yes
+centerpoint   2026-11-13 CenterPoint Houston Electric TX  ERCOT     14000 asked            [submitted] [] <demand related to its potential large-lo> yes
+centerpoint   2026-11-13 CenterPoint Houston Electric TX  ERCOT      2000 asked            [submitted] [] <its previously submitted studied load de> yes
+centerpoint   2026-11-13 CenterPoint Houston Electric TX  ERCOT     10000 asked            [submitted] [] <its previously submitted base load deman> yes
+dte           2026-11-13 DTE Electric Company         MI  MISO       1000 under agreement  [data center agreement] [] <In March DTE Electric entered into a> yes
+evergy        2026-11-13 Evergy Inc                       SWPP       2600 under agreement  [ESAs] [] <a projected peak steady state load of ap> yes
+evergy        2026-11-13 Evergy Inc                       SWPP        250 under agreement  [signed electric service agreem] [] <incremental load> yes
+exelon        2024-08-01 Commonwealth Edison Co       IL  PJM        6000 in study         [engineering] [] <eventual demand in ComEd engineering que> yes
+exelon        2025-02-12 Exelon Corp                      PJM       17000 asked            [pipeline] [] <(continues the figure before it) to> yes
+exelon        2025-02-12 Exelon Corp                      PJM        6000 asked            [pipeline] [] <Grew large load pipeline by over x from> yes
+exelon        2025-02-12 Exelon Corp                      PJM        6000 asked            [pipeline] [] <Grew large load pipeline by over x from> yes
+exelon        2025-02-12 Exelon Corp                      PJM       17000 not stated       [] [] <base covered by established recovery mec> yes
+exelon        2025-02-12 Exelon Corp                      PJM       17000 asked            [pipeline] [] <(continues the figure before it) to> yes
+exelon        2025-02-12 Exelon Corp                      PJM       17000 not stated       [] [] <ished recovery mechanisms through or> yes
+exelon        2025-05-01 Exelon Corp                      PJM       17000 asked            [pipeline] [] <to support timely cost recovery Q pipeli> yes
+exelon        2025-07-31 Exelon Corp                      PJM       17000 asked            [pipeline] [] <Compass Datacenters November IL Digital > yes
+exelon        2025-07-31 Exelon Corp                      PJM       17000 asked            [Pipeline] [] <for site selection across Exelon's footp> yes
+exelon        2025-07-31 Exelon Corp                      PJM       17000 asked            [pipeline] [] <Continued upside to Q large load pipelin> yes
+exelon        2025-11-04 Exelon Corp                      PJM       18000 asked            [pipeline] [] <leader in the data center market with an> yes
+exelon        2025-11-04 Potomac Electric Power Co        PJM       19000 asked            [pipeline] [] <distribution rate case Large load pipeli> yes
+exelon        2025-11-04 Exelon Corp                      PJM       19000 asked            [Pipeline] [] <for site selection across Exelon's footp> yes
+exelon        2025-11-04 Delmarva Power                   PJM       25000 not stated       [] [] <DE PSC & DPA to implement large load> yes
+exelon        2026-02-12 Exelon Corp                      PJM       19000 under agreement  [Committed] [] <in our communities Committed large load > yes
+exelon        2026-02-12 Exelon Corp                      PJM       19000 under agreement  [committed] [] <Security Agreements in support of custom> yes
+exelon        2026-02-12 Exelon Corp                      PJM       30000 not stated       [] [] <assistance programs DE Bill requiring la> yes
+exelon        2026-02-12 Baltimore Gas & Electric Co  MD  PJM        1000 under agreement  [TSAs] [] <Community Solar Launch January IL Tract > yes
+exelon        2026-02-12 Exelon Corp                      PJM       19000 under agreement  [committed] [] <plan total load growth over plan with of> yes
+exelon        2026-05-06 Exelon Corp                      PJM       18000 under agreement  [Committed] [] <in our communities Committed data center> yes
+exelon        2026-05-06 Exelon Corp                      PJM        1000 not stated       [] [] <other large load projects> yes
+exelon        2026-05-06 Commonwealth Edison Co       IL  PJM        1000 under agreement  [Committed] [] <other large load projects> yes
+exelon        2026-05-06 Exelon Corp                      PJM       18000 asked            [pipeline] [] <Committed data center pipeline of> yes
+exelon        2026-05-06 Exelon Corp                      PJM         100 not stated       [] [] <ustomers with a maximum monthly demand o> yes
+exelon        2026-05-06 Exelon Corp                      PJM        1000 under agreement  [TSAs] [] <other large load projects> yes
+exelon        2026-05-06 Exelon Corp                      PJM       30000 not stated       [] [] <DE Bills requiring large load customers> yes
+exelon        2026-05-06 Exelon Corp                      PJM       18000 asked            [pipeline] [] <Committed data center pipeline of> yes
+exelon        2026-05-06 Baltimore Gas & Electric Co  MD  PJM        1000 under agreement  [TSAs] [] <Community Solar Launch January IL Tract > yes
+exelon        2026-05-06 Exelon Corp                      PJM        1000 asked            [pipeline] [] <other large load projects> yes
+exelon        2026-07-30 Commonwealth Edison Co       IL  PJM        8000 asked            [Pipeline] [] <current or future cluster studies and co> yes
+exelon        2026-07-30 Commonwealth Edison Co       IL  PJM        9000 under agreement  [TSAs] [] <by Execution Exelon's Projected Data Cen> yes
+exelon        2026-07-30 Commonwealth Edison Co       IL  PJM       17000 in study         [cluster] [] <Probability Load ComEd> yes
+exelon        2026-07-30 Exelon Corp                      PJM        1000 not stated       [] [] <Scale Quantum Computer January IL Tract > yes
+exelon        2026-07-30 Exelon Corp                      PJM        8000 asked            [Pipeline] [] <current or future cluster studies and co> yes
+exelon        2026-07-30 Exelon Corp                      PJM       25000 asked            [submitted] [] <Future Pipeline> yes
+exelon        2026-07-30 Commonwealth Edison Co       IL  PJM       25000 asked            [submitted] [] <Future Pipeline> yes
+exelon        2026-10-30 Commonwealth Edison Co       IL  PJM       23000 asked            [submitted] [] <Future Pipeline> yes
+exelon        2026-10-30 Commonwealth Edison Co       IL  PJM        9000 asked            [Pipeline] [] <current or future cluster studies and co> yes
+exelon        2026-10-30 Baltimore Gas & Electric Co  MD  PJM        1000 not stated       [] [] <ComEd kV Expansion January IL Tract plan> yes
+exelon        2026-10-30 Commonwealth Edison Co       IL  PJM       14000 in study         [cluster] [] <Probability Load ComEd> yes
+exelon        2026-10-30 Exelon Corp                      PJM        9000 asked            [Pipeline] [] <current or future cluster studies and co> yes
+exelon        2026-10-30 Commonwealth Edison Co       IL  PJM        9000 under agreement  [TSAs] [] <by Execution Exelon's Projected Data Cen> yes
+exelon        2026-10-30 Exelon Corp                      PJM       23000 asked            [submitted] [] <Future Pipeline> yes
+firstenergy   2024-07-30 FirstEnergy Corp                 PJM         500 in study         [studies] [in 2024] <focused on all FirstEnergy states Large > yes
+firstenergy   2025-04-23 FirstEnergy Corp                 PJM       80000 in study         [studies] [] <- Over large load studies since January > yes
+firstenergy   2025-04-23 FirstEnergy Corp                 PJM        2600 under agreement  [contracted] [] <active or contracted demand> yes
+firstenergy   2025-04-23 FirstEnergy Corp                 PJM       80000 in study         [studies] [] <- Over large load studies since January > yes
+firstenergy   2025-07-30 FirstEnergy Corp                 PJM       11000 asked            [pipeline] [] <Center demand in the pipeline continues > yes
+firstenergy   2025-07-30 FirstEnergy Corp                 PJM        2695 under agreement  [Contracted] [] <Contracted demand in F increased by sinc> yes
+firstenergy   2025-07-30 FirstEnergy Corp                 PJM       11130 asked            [pipeline] [] <pipeline demand beyond F increased by si> yes
+firstenergy   2025-07-30 FirstEnergy Corp                 PJM       11130 asked            [pipeline] [] <pipeline demand beyond F increased by si> yes
+firstenergy   2025-07-30 FirstEnergy Corp                 PJM        2695 under agreement  [Contracted] [] <Contracted demand in F increased by sinc> yes
+firstenergy   2025-10-22 FirstEnergy Corp                 PJM        3800 under agreement  [Contracted] [] <of project etc FE's long-term Contracted> yes
+firstenergy   2025-10-22 FirstEnergy Corp                 PJM        3800 under agreement  [Contracted] [] <of project etc FE's long-term Contracted> yes
+firstenergy   2025-10-22 FirstEnergy Corp                 PJM       38000 in study         [studies] [] <service agreement In received large load> yes
+firstenergy   2026-02-17 FirstEnergy Corp                 PJM        2900 under agreement  [Contracted] [] <(continues the figure before it) increas> yes
+firstenergy   2026-02-17 FirstEnergy Corp                 PJM        4100 under agreement  [Contracted] [] <- oject etc Long-term Contracted demand > yes
+firstenergy   2026-02-17 FirstEnergy Corp                 PJM       12900 asked            [Pipeline] [] <across the region MW Long-term Pipeline > yes
+firstenergy   2026-02-17 FirstEnergy Corp                 PJM        3800 under agreement  [Contracted represents a contra] [] <and increased since Nov> yes
+firstenergy   2026-02-17 FirstEnergy Corp                 PJM        4100 under agreement  [Contracted] [] <disclosure of project etc Long-term Cont> yes
+firstenergy   2026-02-17 FirstEnergy Corp                 PJM       13000 asked            [opportunity] [] <data center demand in the pipeline 2025 > yes
+firstenergy   2026-02-17 FirstEnergy Corp                 PJM        4100 under agreement  [Contracted] [] <disclosure of project etc Long-term Cont> yes
+firstenergy   2026-02-17 FirstEnergy Corp                 PJM        2900 under agreement  [Contracted] [] <(continues the figure before it) increas> yes
+firstenergy   2026-02-17 FirstEnergy Corp                 PJM        3800 under agreement  [Contracted] [] <(continues the figure before it) and inc> yes
+firstenergy   2026-02-17 FirstEnergy Corp                 PJM        2900 under agreement  [Contracted] [] <(continues the figure before it) increas> yes
+firstenergy   2026-02-17 FirstEnergy Corp                 PJM        6100 asked            [Pipeline] [] <(continues the figure before it) more th> yes
+firstenergy   2026-04-28 FirstEnergy Corp                 PJM       14900 asked            [Pipeline] [] <across the region MW F Pipeline demand o> yes
+firstenergy   2026-04-28 FirstEnergy Corp                 PJM       12900 asked            [Pipeline] [] <(continues the figure before it) is up s> yes
+firstenergy   2026-04-28 FirstEnergy Corp                 PJM        4100 under agreement  [Contracted] [] <(continues the figure before it) is up s> yes
+firstenergy   2026-04-28 FirstEnergy Corp                 PJM        4300 under agreement  [Contracted] [] <disclosure of project etc F Contracted d> yes
+firstenergy   2026-04-28 FirstEnergy Corp                 PJM        4300 under agreement  [Contracted] [] <closure of project etc F Contracted dema> yes
+firstenergy   2026-04-28 FirstEnergy Corp                 PJM        2900 under agreement  [Contracted represents a contra] [] <and increased since Feb> yes
+firstenergy   2026-04-28 FirstEnergy Corp                 PJM        4300 under agreement  [Contracted] [] <disclosure of project etc F Contracted d> yes
+firstenergy   2026-04-28 FirstEnergy Corp                 PJM        4100 under agreement  [Contracted] [] <(continues the figure before it) is up s> yes
+firstenergy   2026-04-28 FirstEnergy Corp                 PJM        2900 under agreement  [Contracted] [] <(continues the figure before it) and inc> yes
+firstenergy   2026-04-28 FirstEnergy Corp                 PJM        4100 under agreement  [Contracted] [] <(continues the figure before it) is up s> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM        1500 under agreement  [contracted] [] <(continues the figure before it) increas> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM      101000 in study         [Studies] [] <- Potential Additions Not in Pipeline Lo> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM        1500 under agreement  [contracted] [] <(continues the figure before it) increas> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM      101000 in study         [Studies] [] <Potential Additions Not in Pipeline Load> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM        1500 under agreement  [contracted] [] <of new demand and expect> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM       24800 not stated       [] [] <- ta center demand of> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM        2500 under agreement  [contracted] [] <Virgina Hub WV Data Center demand increa> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM        6400 under agreement  [Contracted] [] <increase since Q Contracted data center > yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM        6400 under agreement  [Contracted] [] <increase since Q Contracted data center > yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM        1500 under agreement  [contracted] [] <of new demand and expect> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM        1000 under agreement  [contracted] [] <thumb M of transmission network upgrades> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM        6400 under agreement  [Contracted] [] <vs Q Contracted Demand> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM      101000 in study         [Studies] [] <- eline Load Studies> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM        6400 under agreement  [Contracted] [] <vs Q Contracted Demand> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM        6400 under agreement  [Contracted] [] <vs Q Contracted Demand> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM        2100 under agreement  [contracted] [] <new demand and expect> yes
+firstenergy   2026-07-28 FirstEnergy Corp                 PJM        2100 under agreement  [contracted] [] <new demand and expect> yes
+firstenergy   2026-10-27 FirstEnergy Corp                 PJM       19000 asked            [Pipeline] [] <Pipeline demand at> yes
+firstenergy   2026-10-27 FirstEnergy Corp                 PJM        7900 under agreement  [Contracted] [] <increase since YE Contracted Demand> yes
+firstenergy   2026-10-27 FirstEnergy Corp                 PJM        7900 under agreement  [Contracted] [] <increase since YE Contracted Demand> yes
+firstenergy   2026-10-27 FirstEnergy Corp                 PJM        4000 asked            [Pipeline] [] <in active contract negotiations with> yes
+firstenergy   2026-10-27 FirstEnergy Corp                 PJM        8000 asked            [Pipeline] [] <growth Contracted data center demand nea> yes
+firstenergy   2026-10-27 FirstEnergy Corp                 PJM        6000 asked            [Pipeline] [] <WV Pipeline demand increased x to> yes
+firstenergy   2026-10-27 FirstEnergy Corp                 PJM        8000 asked            [Pipeline] [] <growth Contracted data center demand nea> yes
+firstenergy   2026-10-27 FirstEnergy Corp                 PJM       19000 asked            [Pipeline] [] <Pipeline demand at> yes
+firstenergy   2026-10-27 FirstEnergy Corp                 PJM        8000 asked            [Pipeline] [] <growth Contracted data center demand nea> yes
+firstenergy   2026-10-27 FirstEnergy Corp                 PJM        4000 asked            [Pipeline] [] <in active contract negotiations with> yes
+firstenergy   2026-10-27 FirstEnergy Corp                 PJM       19000 asked            [Pipeline] [] <Pipeline demand at> yes
+firstenergy   2026-10-27 FirstEnergy Corp                 PJM        1000 under agreement  [contracted] [] <thumb M of transmission network upgrades> yes
+firstenergy   2026-10-27 FirstEnergy Corp                 PJM      117000 in study         [Studies] [] <- Additions Not in Pipeline Load Studies> yes
+firstenergy   2026-10-27 FirstEnergy Corp                 PJM      117000 in study         [Studies] [] <Potential Additions Not in Pipeline Load> yes
+mdu           2026-11-13 MDU Resources Group Inc      SD               50 under agreement  [electric service agreement] [] <electricity to a data center near Leola> yes
+mdu           2026-11-13 MDU Resources Group Inc      ND              350 under agreement  [electric service agreement] [] <data center load with Applied Digital in> yes
+mdu           2026-11-13 MDU Resources Group Inc                      180 not stated       [] [] <electricity> yes
+mdu           2026-11-13 MDU Resources Group Inc      ND              430 under agreement  [electric service agreement] [online in the third quarter of 2027] <HPC load and is currently scheduled to c> yes
+mdu           2026-11-13 MDU Resources Group Inc                      280 in service       [currently online] [] <Applied Digital's data center load is cu> yes
+northwestern  2025-02-13 NorthWestern Energy Group In                 400 asked            [letters of intent] [by 2030] <beginning in early with growth of up to> yes
+northwestern  2025-02-13 NorthWestern Energy Group In                  75 asked            [letters of intent] [beginning in early 2026] <combined energy service requirement is e> yes
+northwestern  2025-07-31 NorthWestern Energy Group In MT               75 asked            [letters of intent] [beginning in early 2026] <a combined energy service requirement ex> yes
+northwestern  2025-07-31 NorthWestern Energy Group In MT                5 asked            [letter of intent] [in 2026] <needed to support their proposed Phase n> yes
+northwestern  2025-07-31 NorthWestern Energy Group In MT              500 asked            [letter of intent] [by 2030] <in with growth up to> yes
+northwestern  2025-07-31 NorthWestern Energy Group In MT              400 asked            [letters of intent] [by 2030] <beginning in early with growth of up to> yes
+northwestern  2025-10-30 NorthWestern Energy Group In                 175 asked            [letters of intent] [beginning in late 2027] <letters of intent is currently expected > yes
+northwestern  2025-10-30 NorthWestern Energy Group In                1100 asked            [letters of intent] [by 2030] <late or earlier with growth of up to> yes
+northwestern  2026-02-12 NorthWestern Energy LLC - (M     NWMT        175 asked            [letters of intent] [beginning in late 2027] <letters of intent is currently expected > yes
+northwestern  2026-02-12 NorthWestern Energy LLC - (M     NWMT       1100 asked            [letters of intent] [by 2030] <late or earlier with growth of up to> yes
+northwestern  2026-04-30 NorthWestern Energy Group In                 150 under agreement  [development agreements] [beginning in late 2027] <these development agreements is currentl> yes
+northwestern  2026-04-30 NorthWestern Energy Group In                1500 under agreement  [development agreements] [by 2030] <in late with growth of up to approximate> yes
+northwestern  2026-07-30 NorthWestern Energy Group In                 150 under agreement  [development agreements] [beginning in late 2027] <these development agreements is currentl> yes
+northwestern  2026-07-30 NorthWestern Energy Group In                1500 under agreement  [development agreements] [by 2030] <in late with growth of up to approximate> yes
+northwestern  2026-11-05 NorthWestern Energy Group In                  75 under agreement  [development agreements] [beginning in late 2027] <remaining development agreements is curr> yes
+northwestern  2026-11-05 NorthWestern Energy Group In                1250 under agreement  [development agreements] [by 2030] <in late with growth of up to approximate> yes
+pge           2026-11-13 PG&E Corp                    CA  CISO         20 asked            [request] [] <power or more> yes
+pinnacle      2026-11-03 Pinnacle West Capital Corp   AZ  AZPS       4900 under agreement  [Not Yet Served] [] <(continues the figure before it) Current> yes
+pinnacle      2026-11-03 Pinnacle West Capital Corp   AZ  AZPS        900 in service       [Currently Served] [] <of construction GW Committed Load Growth> yes
+pinnacle      2026-11-03 Pinnacle West Capital Corp   AZ  AZPS       5800 under agreement  [Committed] [] <- mitted Load Opportunity> yes
+pinnacle      2026-11-03 Pinnacle West Capital Corp   AZ  AZPS       5800 under agreement  [Committed] [] <Committed Load Our committed load has in> yes
+pinnacle      2026-11-03 Pinnacle West Capital Corp   AZ  AZPS       5800 under agreement  [Committed] [] <Committed Load> yes
+pinnacle      2026-11-03 Pinnacle West Capital Corp   AZ  AZPS       5800 under agreement  [Not Yet Served] [] <(continues the figure before it) Commit> yes
+pinnacle      2026-11-03 Pinnacle West Capital Corp   AZ  AZPS       5800 under agreement  [Committed] [] <Committed Load> yes
+pinnacle      2026-11-03 Pinnacle West Capital Corp   AZ  AZPS       4900 under agreement  [Not Yet Served] [] <(continues the figure before it) Current> yes
+pinnacle      2026-11-03 Pinnacle West Capital Corp   AZ  AZPS       4900 under agreement  [Not Yet Served] [] <(continues the figure before it) Current> yes
+pinnacle      2026-11-03 Pinnacle West Capital Corp   AZ  AZPS       5800 under agreement  [Committed] [] <Uncommitted Load Opportunity> yes
+pinnacle      2026-11-03 Pinnacle West Capital Corp   AZ  AZPS        900 in service       [Currently Served] [] <of construction GW Committed Load Growth> yes
+pinnacle      2026-11-03 Pinnacle West Capital Corp   AZ  AZPS        900 in service       [Currently Served] [] <of construction GW Committed Load Growth> yes
+pinnacle      2026-11-03 Pinnacle West Capital Corp   AZ  AZPS       5800 under agreement  [Committed] [] <Committed Load Our committed load has in> yes
+pinnacle      2026-11-03 Pinnacle West Capital Corp   AZ  AZPS      20000 asked            [Opportunity] [] <- System Peak> yes
+ppl           2026-08-07 PPL Electric Utilities Corp  PA  PJM       31800 asked            [advanced stages of planning] [] <PPL Electric Utilities' data center pipe> yes
+ppl           2026-08-07 PPL Electric Utilities Corp  PA  PJM       11000 under agreement  [signed electric service agreem] [] <(continues the figure before it) of plan> yes
+ppl           2026-08-07 PPL Electric Utilities Corp  PA  PJM        6500 under agreement  [under construction] [] <(continues the figure before it) under s> yes
+ppl           2026-08-07 Kentucky Utilities Co            LGEE      11600 asked            [opportunities] [] <in the second quarter of which> yes
+ppl           2026-08-07 Kentucky Utilities Co            LGEE      13700 asked            [pipeline] [] <Kentucky Utilities Company KU service te> yes
+ppl           2026-08-07 Kentucky Utilities Co            LGEE       1300 under agreement  [signed agreements] [] <are tied to data center opportunities wi> yes
+ppl           2026-11-06 PPL Electric Utilities Corp  PA  PJM        8500 under agreement  [under construction] [] <(continues the figure before it) under s> yes
+ppl           2026-11-06 PPL Electric Utilities Corp  PA  PJM       11400 under agreement  [signed electric service agreem] [] <(continues the figure before it) in adva> yes
+ppl           2026-11-06 PPL Electric Utilities Corp  PA  PJM       35300 asked            [advanced stages of planning] [] <grew for the th consecutive quarter to a> yes
+ppl           2026-11-06 Kentucky Utilities Co        KY  LGEE      12800 asked            [opportunities] [] <at the end of the third quarter includin> yes
+ppl           2026-11-06 Kentucky Utilities Co            LGEE       2300 under agreement  [signed reimbursement agreement] [] <this load is now under signed reimbursem> yes
+ppl           2026-11-06 Kentucky Utilities Co        KY  LGEE      14700 asked            [pipeline] [through 2032] <and Kentucky Utilities' service territor> yes
+ppl           2026-11-13 PPL Electric Utilities Corp  PA  PJM       35300 asked            [advanced stages of planning] [] <grew for the th consecutive quarter to a> yes
+ppl           2026-11-13 PPL Electric Utilities Corp  PA  PJM        8500 under agreement  [under construction] [] <(continues the figure before it) under s> yes
+ppl           2026-11-13 PPL Electric Utilities Corp  PA  PJM       11400 under agreement  [signed electric service agreem] [] <(continues the figure before it) in adva> yes
+sempra        2024-05-07 Oncor Electric Delivery      TX  ERCOT     40000 asked            [potential] [] <potential load> yes
+sempra        2024-08-06 Oncor Electric Delivery      TX  ERCOT     40000 asked            [potential] [] <potential load> yes
+sempra        2025-02-25 Oncor Electric Delivery      TX  ERCOT    137000 asked            [requests] [] <customer requests including requests wit> yes
+sempra        2025-02-25 Sempra                                     18000 asked            [queue] [] <that LC&I interconnection queue> yes
+sempra        2025-05-08 Oncor Electric Delivery      TX  ERCOT    156000 asked            [requests] [] <of load from diverse industrial sectors > yes
+sempra        2025-05-08 Oncor Electric Delivery      TX  ERCOT     22000 asked            [requests] [] <load from diverse industrial sectors and> yes
+sempra        2025-08-07 Oncor Electric Delivery      TX  ERCOT    186000 asked            [requests] [] <LC&I interconnection queue had requests > yes
+sempra        2025-08-07 Oncor Electric Delivery      TX  ERCOT     19000 asked            [requests] [] <load from diverse industrial sectors dem> yes
+sempra        2025-11-05 Oncor Electric Delivery      TX  ERCOT     16000 asked            [requests] [] <load from various other industrial secto> yes
+sempra        2025-11-05 Oncor Electric Delivery      TX  ERCOT    210000 asked            [requests] [] <Those requests include approximately> yes
+sempra        2026-02-26 Oncor Electric Delivery      TX  ERCOT     18000 asked            [requests] [] <load from various other industrial secto> yes
+sempra        2026-02-26 Oncor Electric Delivery      TX  ERCOT    255000 asked            [requests] [] <Those requests include approximately> yes
+sempra        2026-05-07 Oncor Electric Delivery      TX  ERCOT    271000 asked            [requests] [] <Those requests included approximately> yes
+sempra        2026-05-07 Oncor Electric Delivery      TX  ERCOT     18000 asked            [requests] [] <load from various other industrial secto> yes
+sempra        2026-08-06 Oncor Electric Delivery      TX  ERCOT    282000 asked            [requests] [] <Those requests included approximately> yes
+sempra        2026-08-06 Oncor Electric Delivery      TX  ERCOT     16000 asked            [requests] [] <load from various other industrial secto> yes
+sempra        2026-11-05 Oncor Electric Delivery      TX  ERCOT      4000 asked            [requests] [] <crypto-mining facilities> yes
+sempra        2026-11-05 Oncor Electric Delivery      TX  ERCOT    293000 asked            [requests] [] <Those requests included approximately> yes
+sempra        2026-11-05 Oncor Electric Delivery      TX  ERCOT     19000 asked            [requests] [] <load from various other industrial secto> yes
+sempra        2026-11-13 Oncor Electric Delivery      TX  ERCOT     10000 in service       [already energized] [] <already energized load> yes
+sempra        2026-11-13 Sempra                                      4000 asked            [requests] [] <crypto-mining facilities> yes
+sempra        2026-11-13 Oncor Electric Delivery      TX  ERCOT     24000 not stated       [] [] <large load has been classified as base l> yes
+sempra        2026-11-13 Sempra                                     19000 asked            [requests] [] <load from various other industrial secto> yes
+sempra        2026-11-13 Sempra                                    293000 asked            [requests] [] <Those requests included approximately> yes
+sempra        2026-11-13 Oncor Electric Delivery      TX  ERCOT     21000 in study         [studied] [] <of already energized load and> yes
+tep           2026-07-31 Tucson Electric Power Co     AZ  TEPC        300 asked            [potential] [] <service territory requiring potential po> yes
+tep           2026-11-03 Tucson Electric Power Co     AZ  TEPC        300 asked            [potential] [] <service territory requiring potential po> yes
+219 rows; 62 figures not taken (not load); 0 documents in the manifest
+runs/c925/dev_rows.csv: 219 rows
+runs/c925/dev_skipped.csv: 62 figures not taken

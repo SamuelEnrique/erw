@@ -1,0 +1,15 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+_________ TestMendSeventyThree.test_a_label_with_a_count_of_requests __________
+
+self = <test_session26020_c940_mend13.TestMendSeventyThree testMethod=test_a_label_with_a_count_of_requests>
+
+    def test_a_label_with_a_count_of_requests(self):  # Oncor's slide of 3 March 2025
+        r, _ = read(find("sempra", "Government: 4 requests totaling to 14MW", filed="2025-03-03"))
+>       self.assertTrue(r["14"]["x_load_kind"].startswith("not data centers (the label right before it: Government)"))
+E       AssertionError: False is not true
+
+tests\test_session26020_c940_mend13.py:708: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendSeventyThree::test_a_label_with_a_count_of_requests
+1 failed, 1 passed, 119 deselected in 0.31s

@@ -1,0 +1,9 @@
+host_key,kind,method,url
+mopsc,robots,GET,https://psc.mo.gov/robots.txt
+mopsc,robots,GET,https://efis.psc.mo.gov/robots.txt
+wvpsc,robots,GET,https://www.psc.state.wv.us/robots.txt
+azcc,robots,GET,https://edocket.azcc.gov/robots.txt
+wipsc,robots,GET,https://psc.wi.gov/robots.txt
+wipsc,robots,GET,https://apps.psc.wi.gov/robots.txt
+mdpsc,robots,GET,https://www.psc.state.md.us/robots.txt
+mdpsc,robots,GET,https://webpscxb.psc.state.md.us/robots.txt

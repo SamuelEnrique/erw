@@ -1,0 +1,177 @@
+files 93 sentences 607 reads 5361
+== 69dea7326504ae44 [('eye100', 'right'), ('eye102', 'right'), ('eye104', 'right'), ('eye10', 'right'), ('eye20', ''), ('eye38', 'right'), ('eye4', 'right'), ('eye82', 'right'), ('eye95', 'right'), ('eye97', 'right')]
+      eye100 right | chain 900's PG&E table
+      eye10 right | a load figure the same document keeps as a row
+      eye95 right | chain 900's PG&E table gives the deck's stage parts
+      eye97 right | chain 900's PG&E table
+== f07c2060c5bced53 [('eye100', 'right'), ('eye111', 'right'), ('eye112', 'right'), ('eye16', ''), ('eye20', ''), ('eye26', 'right'), ('eye45', 'right'), ('eye49', 'right')]
+== 667b15a54d020096 [('eye100', 'right'), ('eye101', 'right'), ('eye20', ''), ('eye24', 'right'), ('eye39', 'right'), ('eye45', 'right'), ('eye59', 'right'), ('eye5', 'right'), ('eye68', 'right')]
+== 3e738b48459a26b5 [('eye100', 'right'), ('eye107', 'right'), ('eye111', 'right'), ('eye20', ''), ('eye30', 'right'), ('eye33', 'right'), ('eye47', 'right'), ('eye4', 'right'), ('eye67', 'right'), ('eye72', 'right'), ('eye85', 'right'), ('eye86', 'right')]
+== 449a675db81bbe96 [('eye101', 'right'), ('eye102', 'right'), ('eye105', 'right'), ('eye107', 'right'), ('eye20', ''), ('eye26', 'right'), ('eye61', 'right'), ('eye63', 'right'), ('eye64', 'right'), ('eye66', 'right'), ('eye6', 'right'), ('eye81', 'right'), ('eye95', 'right')]
+== c47f9497b2a79b81 [('eye101', 'right'), ('eye20', ''), ('eye33', 'right'), ('eye36', 'right'), ('eye39', 'right'), ('eye57', 'right'), ('eye62', 'right'), ('eye67', 'right'), ('eye79', 'right'), ('eye98', 'right'), ('eye9', 'right'), ('eye', 'right')]
+== 015f48a7653b27b4 [('eye101', 'right'), ('eye26', 'right'), ('eye30', 'right'), ('eye3', 'right'), ('eye71', 'right'), ('eye86', 'right'), ('eye87', 'right'), ('eye89', 'known limits'), ('eye94', 'known limits'), ('eye95', 'known limits')]
+      eye101 right | ConEd: fast-charging capacity
+      eye86 right | Con Edison's fast-charging capacity
+      eye89 known limits | ConEd's list of commercial customers: Etihad Park's 50 MW left out (listed)
+      eye94 known limits | ConEd's list of commercial customers: Etihad Park's 6 to 50 MW left out (listed)
+      eye95 known limits | ConEd's list of commercial customers: Etihad Park's 6 to 50 MW left out (listed)
+== 09c991f884bb02cc [('eye101', 'right'), ('eye111', 'right'), ('eye20', ''), ('eye26', 'right'), ('eye39', 'right'), ('eye5', 'right'), ('eye72', 'right'), ('eye83', 'right'), ('eye88', 'right'), ('eye90', 'right'), ('eye92', 'right')]
+== f5bcb14b1f1cfa69 [('eye101', 'right'), ('eye105', 'right'), ('eye110', 'right'), ('eye112', 'right'), ('eye20', ''), ('eye26', 'right'), ('eye2', 'right'), ('eye33', 'right'), ('eye35', 'right'), ('eye47', 'right'), ('eye71', 'right'), ('eye80', 'right'), ('eye81', 'right'), ('eye90', 'right')]
+      eye33 right | generation capacity
+== 4b291a174a710300 [('eye101', 'right'), ('eye105', 'right'), ('eye112', 'right'), ('eye20', ''), ('eye32', 'right'), ('eye36', 'right'), ('eye49', 'right'), ('eye6', 'right'), ('eye77', 'right')]
+      eye32 right | a repeat; Exelon's 11 GW row stands
+      eye6 right | right: chain 900's Exelon reader takes 11 GW
+== edf7cce5b0448047 [('eye101', 'right'), ('eye105', 'right'), ('eye111', 'right'), ('eye112', 'right'), ('eye20', ''), ('eye22', 'right'), ('eye37', 'right'), ('eye3', 'right'), ('eye61', 'right'), ('eye63', 'right'), ('eye90', 'right'), ('eye91', 'right'), ('eye97', 'right')]
+== 116c83a8d1b847e4 [('eye101', 'right'), ('eye11', 'right'), ('eye20', ''), ('eye26', 'right'), ('eye69', 'right'), ('eye89', 'right')]
+      eye101 right | Dominion: a hypothetical project
+== b4552e181a7627ce [('eye101', 'right'), ('eye20', ''), ('eye2', 'right'), ('eye30', 'right'), ('eye67', 'right'), ('eye80', 'right'), ('eye91', 'right')]
+== 002eca115cc1dc22 [('eye101', 'right'), ('eye110', 'right'), ('eye20', ''), ('eye24', 'right'), ('eye28', 'right'), ('eye33', 'right'), ('eye37', 'right'), ('eye48', 'right'), ('eye49', 'right'), ('eye5', 'right'), ('eye73', 'right'), ('eye79', 'right'), ('eye87', 'right'), ('eye96', 'right')]
+      eye73 right | AES's 2.2 GW mixes renewables PPAs and data-center load growth; no load figure apart
+== efff46c57a700ac7 [('eye101', 'right'), ('eye111', 'right'), ('eye20', ''), ('eye34', 'right'), ('eye46', 'right'), ('eye65', 'right'), ('eye67', 'right'), ('eye7', 'right'), ('eye86', 'right'), ('eye88', 'right'), ('eye92', 'right')]
+      eye7 right | right: generation, a threshold, a margin or a peak, not load
+== 637f5f12e4777512 [('eye102', 'right'), ('eye111', 'known limits'), ('eye11', 'right'), ('eye22', 'right'), ('eye27', 'right'), ('eye39', 'right'), ('eye57', 'right'), ('eye75', 'right'), ('eye82', 'right'), ('eye85', 'right'), ('eye87', 'right')]
+      eye111 known limits | Fortis's report of ITC's Big Cedar phases (800 MW and another 800 MW), a sister company that files its own reports (Known limits; Q7)
+      eye39 right | Fortis's filing: ITC's Big Cedar, not Central Hudson's
+      eye75 right | Q7: Fortis's report of ITC's 800 MW phases
+      eye82 right | Q7
+      eye85 right | Q7
+      eye87 right | Q7
+== db354644809861f8 [('eye102', 'right'), ('eye24', 'right'), ('eye25', 'right'), ('eye2', 'right'), ('eye32', 'not sure'), ('eye44', 'right'), ('eye45', 'right'), ('eye62', 'right'), ('eye67', 'right'), ('eye70', 'right'), ('eye71', 'right'), ('eye79', 'right'), ('eye83', 'right'), ('eye84', 'right'), ('eye98', 'right')]
+      eye102 right | NextEra: generation by company
+      eye24 right | a footnote of NextEra's and Dominion's merged pipeline (48.5, 21 and 60 GW), judged rightly left out in eye read 2 D29 as well
+      eye32 not sure | NextEra's footnote splitting the 132 GW pipeline (48.5 GW at Dominion Energy, 21 GW at FPL, >60 GW at NextEra Energy Resources) names no load beside the figures; not taken (Known limits)
+      eye79 right | NextEra's footnote splitting the 132 GW by company, as decided (eye read 32)
+      eye83 right | NextEra's footnote by company, as decided
+== c9203ba60dfac3ff [('eye102', 'right'), ('eye107', 'right'), ('eye110', 'known limits'), ('eye22', 'right'), ('eye29', 'right'), ('eye30', 'right'), ('eye47', 'right'), ('eye60', 'right'), ('eye65', 'known limits'), ('eye66', 'known limits'), ('eye71', 'known limits'), ('eye81', 'known limits'), ('eye', 'right')]
+      eye110 known limits | PG&E's deck of 24 April 2025, outside chain 900's table: its 1.4 GW of March 2025 stands from the July 2025 deck's earlier column (Known limits, C940-222)
+      eye65 known limits | PG&E's deck of 24 April 2025: chain 900's table does not read it; its March 2025 figures stand from the July 2025 deck's earlier column (Known limits, C940-222)
+      eye66 known limits | PG&E's deck of 24 April 2025, not in chain 900's table (Known limits, C940-222)
+      eye71 known limits | known limits: PG&E's deck of 24 April 2025, outside chain 900's table (C940-222)
+      eye81 known limits | known limits: PG&E's deck of 24 April 2025, outside chain 900's table (C940-222)
+== 58de73803d41c168 [('eye102', 'right'), ('eye20', ''), ('eye24', 'right'), ('eye3', 'right'), ('eye42', 'right'), ('eye44', 'right'), ('eye57', 'right'), ('eye66', 'right'), ('eye67', 'right'), ('eye72', 'right'), ('eye83', 'right')]
+== c2d8c4f84e3b6832 [('eye102', 'right'), ('eye20', ''), ('eye5', 'right'), ('eye60', 'right'), ('eye67', 'right'), ('eye72', 'right'), ('eye77', 'right'), ('eye87', 'right'), ('eye97', 'right'), ('eye99', 'right')]
+      eye67 right | Exelon's 19+ GW is a row from chain 900's reader
+      eye72 right | Exelon's 19+ GW is a row from chain 900's reader
+      eye97 right | chain 900's Exelon reader
+      eye99 right | chain 900's Exelon reader
+== fdf51cbbabfe5de3 [('eye104', 'right'), ('eye110', 'right'), ('eye11', 'not sure'), ('eye45', 'not sure'), ('eye59', 'right'), ('eye63', 'right'), ('eye84', 'right'), ('eye85', 'right'), ('eye89', 'right'), ('eye90', 'right'), ('eye93', 'right'), ('eye95', 'right')]
+      eye11 not sure | not sure: Idaho Power's Lamb Weston service 'to exceed 20 MW', read as a threshold; a customer's load given against the special-contract threshold
+      eye45 not sure | not sure: Lamb Weston's service 'to exceed 20 MW', read as a threshold (as eye read 10)
+      eye63 right | Lamb Weston's 'to exceed 20 MW' is the special-contract threshold; no load amount
+== b59f42d80b6d2ccb [('eye104', 'right'), ('eye11', 'right'), ('eye22', 'right'), ('eye42', 'right'), ('eye62', 'known limits'), ('eye64', 'right'), ('eye66', 'right'), ('eye86', 'right'), ('eye89', 'right'), ('eye92', 'right'), ('eye93', 'right')]
+      eye62 known limits | Fortis's report of ITC's Big Cedar 1,600 MW, a sister company that files its own reports (Known limits, Q7)
+      eye66 right | Q7: ITC's 800 MW phases
+      eye86 right | Q7
+      eye89 right | Fortis's filing: TEP's, not Central Hudson's
+      eye92 right | Q7: Fortis's reports
+      eye93 right | Q7: Fortis's reports
+== 770b35bd2a9d8153 [('eye104', 'right'), ('eye111', 'right'), ('eye16', ''), ('eye37', 'right'), ('eye39', 'right'), ('eye42', 'right'), ('eye66', 'right'), ('eye74', 'right'), ('eye77', 'right'), ('eye79', 'right'), ('eye89', 'right'), ('eye92', 'right')]
+      eye104 right | NorthWestern: Colstrip capacity
+== 9fd2d1f57bf851ff [('eye105', 'right'), ('eye107', 'right'), ('eye20', ''), ('eye31', 'right'), ('eye36', 'right'), ('eye3', 'right'), ('eye60', 'right'), ('eye62', 'right')]
+      eye105 right | CenterPoint's chart of Houston's peaks and sectors
+      eye107 right | CenterPoint's '~74GW' (24 July 2025): the same slide
+== cb281e3b68504752 [('eye105', 'right'), ('eye107', 'right'), ('eye11', 'right'), ('eye20', ''), ('eye31', 'right'), ('eye56', 'right'), ('eye60', 'right'), ('eye62', 'right'), ('eye64', 'right'), ('eye70', 'right'), ('eye73', 'right'), ('eye74', 'right'), ('eye75', 'right'), ('eye79', 'right'), ('eye81', 'right'), ('eye90', 'right')]
+== f53080b389ce39fe [('eye105', 'right'), ('eye11', 'right'), ('eye20', ''), ('eye25', 'right'), ('eye48', 'right')]
+== 4e2284392bfeb859 [('eye105', 'right'), ('eye20', ''), ('eye49', 'right'), ('eye57', 'right'), ('eye76', 'right'), ('eye79', 'right'), ('eye7', 'right'), ('eye89', 'right')]
+      eye7 right | right: generation, a threshold, a margin or a peak, not load
+== 3d678a694a0980a0 [('eye105', 'right'), ('eye112', 'right'), ('eye20', ''), ('eye30', 'right'), ('eye3', 'right'), ('eye44', 'right'), ('eye45', 'right'), ('eye96', 'right'), ('eye97', 'right'), ('eye99', 'right')]
+      eye30 right | the 1 GW is a row from another sentence
+      eye45 right | the 1 GW is a row from another sentence of the document
+      eye96 right | chain 900's Exelon reader
+      eye97 right | chain 900's Exelon reader
+      eye99 right | chain 900's Exelon reader
+== 4aff02d2a3a2ceb8 [('eye105', 'right'), ('eye20', ''), ('eye32', 'right'), ('eye46', 'right'), ('eye5', 'right'), ('eye71', 'right'), ('eye74', 'right'), ('eye86', 'right'), ('eye89', 'right'), ('eye97', 'right')]
+== 1c6dc4683618783d [('eye106', 'right'), ('eye5', 'wrong'), ('eye75', 'right')]
+      eye5 wrong | Black Hills' 'total data center load exceeding one gigawatt' read as a threshold
+== 7d701931185ebc95 [('eye106', 'right'), ('eye107', 'right'), ('eye20', ''), ('eye34', 'right'), ('eye46', 'right'), ('eye65', 'right'), ('eye87', 'right'), ('eye89', 'right'), ('eye8', 'right')]
+      eye8 right | right: generation, storage, a threshold, a change or a peak, not load
+== 3ffb758e7d034c8f [('eye106', 'right'), ('eye20', ''), ('eye22', 'right'), ('eye26', 'right'), ('eye28', 'right'), ('eye3', 'right'), ('eye56', 'right'), ('eye68', 'right'), ('eye71', 'right'), ('eye87', 'right')]
+== a84e325254fb7d88 [('eye106', 'right'), ('eye107', 'right'), ('eye20', ''), ('eye25', 'right'), ('eye33', 'right'), ('eye39', 'right'), ('eye47', 'right'), ('eye76', 'right'), ('eye8', 'right')]
+      eye8 right | right: generation, storage, a threshold, a change or a peak, not load
+== 63b63d428b0a33eb [('eye106', 'right'), ('eye111', 'known limits'), ('eye11', 'right'), ('eye25', 'right'), ('eye87', 'right'), ('eye92', 'right')]
+      eye111 known limits | Fortis's report of ITC's Big Cedar 1,600 MW, a sister company that files its own reports (Known limits; Q7)
+      eye25 right | Fortis's filing: the Big Cedar figure is not Central Hudson's
+      eye87 right | Q7
+      eye92 right | Q7: Fortis's reports
+== d1a5c870a257e44d [('eye106', 'right'), ('eye20', ''), ('eye29', 'right'), ('eye2', 'right'), ('eye37', 'right'), ('eye42', 'right'), ('eye44', 'right'), ('eye46', 'right'), ('eye59', 'right'), ('eye67', 'right'), ('eye71', 'right'), ('eye78', 'right'), ('eye79', 'right'), ('eye90', 'right'), ('eye91', 'right'), ('eye99', 'right')]
+      eye29 right | NorthWestern's 500 MW is a row from another sentence
+      eye37 right | NorthWestern's 500 MW row stands
+      eye67 right | NorthWestern's 500 MW is a row from another copy
+      eye71 right | NorthWestern's 500 MW is a row from another copy
+      eye90 right | Quantica's 500 MW is a row from the same release
+      eye91 right | Quantica's 500 MW is a row from the same release
+      eye99 right | a row from another copy
+== c2b17280b1cd3054 [('eye106', 'right'), ('eye20', ''), ('eye27', 'right'), ('eye35', 'right'), ('eye39', 'right'), ('eye64', 'right'), ('eye66', 'right'), ('eye68', 'right'), ('eye6', 'right'), ('eye93', 'right'), ('eye96', 'right')]
+== 59e34a8be209e86f [('eye106', 'right'), ('eye110', 'right'), ('eye20', ''), ('eye22', 'right'), ('eye2', 'right'), ('eye34', 'right'), ('eye36', 'right'), ('eye46', 'right'), ('eye64', 'right'), ('eye93', 'right'), ('eye99', 'right')]
+      eye34 right | AEP's peak load, not large load
+== 7e649f24247096f2 [('eye107', 'right'), ('eye16', ''), ('eye25', 'right'), ('eye37', 'right'), ('eye46', 'right'), ('eye48', 'right'), ('eye61', 'right'), ('eye62', 'right'), ('eye73', 'right'), ('eye74', 'right'), ('eye94', 'right')]
+      eye107 right | Colstrip capacity
+== 0942e36b74e33d28 [('eye107', 'right'), ('eye10', 'right'), ('eye111', 'right'), ('eye20', ''), ('eye24', 'right'), ('eye29', 'right'), ('eye34', 'right'), ('eye44', 'right'), ('eye4', 'right'), ('eye74', 'right'), ('eye86', 'right')]
+== 742a50060835e30e [('eye107', 'right'), ('eye112', 'right'), ('eye20', ''), ('eye22', 'right'), ('eye30', 'right'), ('eye63', 'right'), ('eye67', 'right'), ('eye6', 'right'), ('eye73', 'right'), ('eye83', 'right'), ('eye85', 'right'), ('eye87', 'right'), ('eye93', 'right'), ('eye98', 'right')]
+      eye73 right | AES's 2.2 GW mixes renewables PPAs and data-center load growth; no load figure apart
+      eye83 right | AES's mixed total of renewables and load, as decided (C940-242)
+      eye93 right | AES's mixed 2.2 GW; its parts are rows (mend 117)
+== 6914da94fe43056f [('eye107', 'right'), ('eye110', 'right'), ('eye111', 'right'), ('eye20', ''), ('eye28', 'right'), ('eye34', 'right'), ('eye3', 'right'), ('eye45', 'right'), ('eye57', 'right'), ('eye83', 'right'), ('eye98', 'right')]
+      eye83 right | the merger deck's 115+ GW of generation
+== d543186c5ea4ac3e [('eye107', 'right'), ('eye112', 'right'), ('eye20', ''), ('eye31', 'right'), ('eye48', 'right'), ('eye67', 'right'), ('eye68', 'right'), ('eye86', 'right'), ('eye8', 'right'), ('eye98', 'right'), ('eye9', 'right')]
+      eye107 right | TXNM's 'Two 150 MW ESAs' in its resource plan: storage
+      eye67 right | PNM's ESAs are energy storage agreements
+      eye68 right | PNM's energy storage agreements
+      eye8 right | right: generation, storage, a threshold, a change or a peak, not load
+      eye98 right | PNM's 'Two 150 MW ESAs': energy storage agreements
+== c5e0944884b2135e [('eye107', 'right'), ('eye10', 'right'), ('eye112', 'right'), ('eye20', ''), ('eye36', 'right'), ('eye38', 'right'), ('eye46', 'right'), ('eye49', 'right'), ('eye4', 'right'), ('eye66', 'right'), ('eye79', 'right'), ('eye85', 'right'), ('eye91', 'right')]
+== 8585c4d25a37dd38 [('eye107', 'right'), ('eye20', ''), ('eye62', 'right'), ('eye70', 'right'), ('eye73', 'right'), ('eye78', 'right'), ('eye89', 'right'), ('eye91', 'right'), ('eye94', 'right'), ('eye97', 'right'), ('eye', 'right')]
+== 2c12d32f25714984 [('eye107', 'right'), ('eye20', ''), ('eye22', 'right'), ('eye2', 'right'), ('eye39', 'right'), ('eye57', 'right'), ('eye77', 'right'), ('eye81', 'right'), ('eye83', 'right'), ('eye98', 'right')]
+== 2849c5e83ed8bf38 [('eye107', 'right'), ('eye11', 'right'), ('eye20', ''), ('eye22', 'right'), ('eye48', 'right'), ('eye59', 'right'), ('eye71', 'right'), ('eye74', 'right'), ('eye83', 'right'), ('eye97', 'right')]
+== dc9252c62eededaa [('eye10', 'right'), ('eye20', ''), ('eye66', 'right'), ('eye67', 'right'), ('eye71', 'right'), ('eye73', 'right')]
+== 8461be0f556300f9 [('eye10', 'right'), ('eye110', 'right'), ('eye20', ''), ('eye37', 'right'), ('eye57', 'right'), ('eye67', 'right'), ('eye68', 'right'), ('eye8', 'right'), ('eye95', 'right')]
+      eye10 right | a load figure the same document keeps as a row
+      eye37 right | a repeat; Black Hills's 1.8 GW row stands
+      eye8 right | right: the 1.8 GW is held from the same document
+== 752a44f63bd53942 [('eye10', 'right'), ('eye20', ''), ('eye22', 'right'), ('eye24', 'right'), ('eye33', 'right'), ('eye45', 'right'), ('eye47', 'right'), ('eye59', 'right'), ('eye6', 'right'), ('eye71', 'right'), ('eye94', 'right'), ('eye98', 'right'), ('eye9', 'right')]
+== 20e4a82c0ffa04d4 [('eye10', 'right'), ('eye111', 'right'), ('eye20', ''), ('eye28', 'right'), ('eye69', 'right'), ('eye74', 'right'), ('eye79', 'right'), ('eye80', 'right'), ('eye8', 'right')]
+      eye8 right | right: generation, storage, a threshold, a change or a peak, not load
+== ca8c3a353bc41a26 [('eye10', 'wrong'), ('eye4', 'right')]
+      eye10 wrong | wrong: 4 GW of additional peak demand dropped as a peak (mended, mend 27)
+== 29ab4bace77e5e00 [('eye10', 'right'), ('eye20', ''), ('eye27', 'right'), ('eye32', 'right'), ('eye57', 'right'), ('eye62', 'right'), ('eye65', 'right'), ('eye71', 'right'), ('eye74', 'right'), ('eye91', 'right')]
+      eye10 right | a load figure the same document keeps as a row
+      eye27 right | AEP's 10.4 GW is a row from another sentence
+      eye65 right | AEP's balance of the 10.4 GW: a repeat
+      eye71 right | AEP's 10.4 GW Piketon campus is a row from another sentence of the 10-Q
+      eye74 right | AEP's 10.4 GW is a row from another sentence
+== 67ebad7a210df6ce [('eye110', 'right'), ('eye112', 'right'), ('eye20', ''), ('eye24', 'right'), ('eye5', 'right'), ('eye86', 'right'), ('eye87', 'right'), ('eye89', 'right'), ('eye90', 'right')]
+== 679906d7b02686d3 [('eye110', 'right'), ('eye20', ''), ('eye22', 'right'), ('eye42', 'right'), ('eye57', 'right'), ('eye72', 'right'), ('eye84', 'right'), ('eye89', 'right'), ('eye8', 'right'), ('eye92', 'right')]
+      eye8 right | right: generation, storage, a threshold, a change or a peak, not load
+== 36c3517c006c0908 [('eye112', 'right'), ('eye20', ''), ('eye70', 'right'), ('eye7', 'right'), ('eye90', 'right')]
+      eye7 right | right: generation, a threshold, a margin or a peak, not load
+== 87bbc5011da4006c [('eye11', 'right'), ('eye20', ''), ('eye24', 'right'), ('eye38', 'right'), ('eye45', 'right'), ('eye59', 'right'), ('eye67', 'right'), ('eye72', 'right'), ('eye75', 'right'), ('eye80', 'right'), ('eye82', 'right'), ('eye96', 'right')]
+== 20b0958dc28a1970 [('eye12', 'right'), ('eye20', ''), ('eye24', 'right'), ('eye34', 'right'), ('eye42', 'right'), ('eye57', 'right'), ('eye63', 'right'), ('eye83', 'right'), ('eye88', 'right'), ('eye89', 'right'), ('eye92', 'right')]
+== 116ff09ec76cb906 [('eye16', ''), ('eye30', 'right'), ('eye33', 'right'), ('eye34', 'right'), ('eye72', 'right'), ('eye76', 'right'), ('eye80', 'right'), ('eye91', 'right'), ('eye98', 'right')]
+== d5e3e8a18854a40c [('eye20', ''), ('eye22', 'right'), ('eye28', 'right'), ('eye4', 'right'), ('eye63', 'right'), ('eye64', 'right'), ('eye68', 'right'), ('eye76', 'right'), ('eye89', 'right'), ('eye94', 'right')]
+== 279faadfc9e72fa1 [('eye20', ''), ('eye25', 'right'), ('eye28', 'right'), ('eye32', 'right'), ('eye4', 'right'), ('eye70', 'right'), ('eye73', 'right'), ('eye99', 'right')]
+== 7e6949b1d5851238 [('eye20', ''), ('eye30', 'right'), ('eye61', 'right'), ('eye64', 'right'), ('eye66', 'right'), ('eye72', 'right'), ('eye88', 'right'), ('eye92', 'right'), ('eye94', 'right'), ('eye', 'right')]
+== 96d9c4bbb5ff55df [('eye20', ''), ('eye29', 'right'), ('eye38', 'right'), ('eye6', 'right'), ('eye92', 'right'), ('eye98', 'right')]
+== 52853d9a3213a326 [('eye20', ''), ('eye2', 'right'), ('eye69', 'right'), ('eye76', 'right'), ('eye85', 'right'), ('eye95', 'right'), ('eye99', 'right')]
+== 1b4d9c12243c7d31 [('eye20', ''), ('eye25', 'right'), ('eye29', 'right'), ('eye34', 'right'), ('eye35', 'right'), ('eye49', 'right'), ('eye5', 'right'), ('eye65', 'right'), ('eye72', 'right'), ('eye79', 'right')]
+== 9a950f4450626202 [('eye20', ''), ('eye22', 'right'), ('eye36', 'right'), ('eye45', 'right'), ('eye61', 'right'), ('eye6', 'right'), ('eye95', 'right'), ('eye98', 'right')]
+== 876b018621f1e378 [('eye20', ''), ('eye33', 'right'), ('eye38', 'right'), ('eye39', 'right'), ('eye5', 'right'), ('eye67', 'right'), ('eye71', 'right'), ('eye86', 'right'), ('eye94', 'right')]
+== ecdfa1978d17fb20 [('eye20', ''), ('eye22', 'right'), ('eye24', 'right'), ('eye25', 'right'), ('eye29', 'right'), ('eye31', 'right'), ('eye36', 'right'), ('eye42', 'right'), ('eye45', 'right'), ('eye61', 'right'), ('eye65', 'right'), ('eye77', 'right'), ('eye81', 'right'), ('eye82', 'right'), ('eye96', 'right'), ('eye', 'right')]
+== e4e22dad6a41d996 [('eye20', ''), ('eye44', 'right'), ('eye49', 'right'), ('eye4', 'right'), ('eye70', 'right'), ('eye77', 'right'), ('eye97', 'right')]
+== daa481181d1b0229 [('eye20', ''), ('eye31', 'right'), ('eye36', 'right'), ('eye4', 'right'), ('eye56', 'right'), ('eye79', 'right'), ('eye84', 'right'), ('eye94', 'right')]
+== 651e81930920286a [('eye20', ''), ('eye29', 'right'), ('eye30', 'right'), ('eye4', 'right'), ('eye74', 'right'), ('eye77', 'right'), ('eye89', 'right'), ('eye96', 'right'), ('eye98', 'right')]
+== 036902d97e1adede [('eye20', ''), ('eye32', 'right'), ('eye35', 'right'), ('eye36', 'right'), ('eye3', 'right'), ('eye76', 'right'), ('eye82', 'right')]
+== 19400ac57dd8d1d6 [('eye20', ''), ('eye22', 'right'), ('eye2', 'right'), ('eye31', 'right'), ('eye56', 'right'), ('eye60', 'right'), ('eye66', 'right'), ('eye77', 'right'), ('eye82', 'right'), ('eye88', 'right'), ('eye96', 'right')]
+      eye31 right | a repeat; Southern's 16 GW row stands
+== ac3ab926a3192b31 [('eye22', 'not right'), ('eye8', 'wrong')]
+      eye22 not right | FPL's 'in advanced discussions on 12 GW' had no load word beside it. Mended (66)
+      eye8 wrong | wrong: FPL's 12 GW in advanced discussions (asked) is dropped; the same document gives only the 21 GW of interest
+== bfe25f89b2f95372 [('eye24', 'right'), ('eye2', 'wrong'), ('eye36', 'right')]
+      eye2 wrong | CMS's 'Switch ~230 MW contracted' missed (a 'Battery Park' beside it)
+== 7e85887bd03b14a6 [('eye27', 'right'), ('eye34', 'right'), ('eye36', 'right'), ('eye4', 'right'), ('eye64', 'not right')]
+      eye64 not right | PG&E's 10+ GWs of pre-application interest: not a row because the builder left every PG&E slide figure to chain 900's table; mended (mend 119)
+== 2839572435729aa4 [('eye44', 'right'), ('eye47', 'right'), ('eye60', 'right'), ('eye71', 'right'), ('eye81', 'right'), ('eye96', 'known limits'), ('eye99', 'right'), ('eye9', 'right'), ('eye', 'wrong')]
+      eye71 right | PSEG's 9,400 MW is a row from another sentence
+      eye81 right | PSE&G's slide copy of 9,400 MW: the release of the same filing gives the row
+      eye96 known limits | PSE&G's slides of 5 August 2025 run two columns together: the 9,400 MW is dropped there with no load word beside it; the release of the same day gives it as a row
+      eye wrong | PSE&G's 9,400 MW inquiries, slide columns run together
+sentences with differing verdicts: 76

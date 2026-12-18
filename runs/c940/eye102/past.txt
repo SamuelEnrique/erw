@@ -1,0 +1,19 @@
+K1 centerpoint 2026-07-28 4000 asked: known limits 'ERCOT's Batch Zero classes by the nearest words: CenterPoint's studied' x1
+K2 dte 2026-03-23 4000 asked: right '' x5; known limits 'DTE's 3-4 GW: the upper figure takes the bullet's stage (listed)' x1
+K3 northwestern 2026-05-27 200 under agreement: not sure 'Q4: NorthWestern's development agreements' x1
+K4 sempra 2025-02-25 137000 asked: known limits 'Sempra's copy of Oncor's 137 GW, Sempra's with no state (listed, C940-' x1
+K5 firstenergy 2026-10-27 19000 asked: known limits 'FirstEnergy's 19 GW: asked is right; 'negotiations' belongs to the ~4 ' x1
+K6 dte 2026-04-30 4000 asked: right '' x1; known limits 'DTE's 3-4 GW: asked is right, the words the bullet before's (C940-277,' x1
+K7 dte 2026-05-15 4000 asked: right '' x3; known limits 'DTE's 3-4 GW: the class asked is right; its stage words come from a ne' x1; known limits 'DTE's 3-4 GW: the upper figure takes the bullet's stage (listed)' x1
+K8 cms 2026-04-28 100 under agreement: known limits 'known limits: CMS's chart, '~100 MW b signed in 2025' after 'Corning I' x1
+K9 wec 2026-09-04 2600 not stated: known limits 'known limits: WEC's I-94 copy, no state' x1
+K10 sempra 2024-08-06 15000 asked: known limits 'Oncor's slide of 6 August 2024 (15 GW 25 GW interconnection and premis' x1
+K11 northwestern 2025-09-03 50 asked: known limits 'a NorthWestern slide naming no state' x1
+K12 centerpoint 2026-02-19 7500 under agreement: known limits 'CenterPoint's deck naming only Houston, no state; its '7.5GWs 50% load' x1
+K13 sempra 2026-11-05 14000 asked: known limits 'ERCOT's Batch Zero classes by the nearest words: Oncor's base load rea' x1
+K14 dte 2026-11-05 4000 asked: right '' x1; known limits 'DTE's 3-4 GW: the upper figure takes the bullet's stage (listed)' x1
+K15 wec 2026-03-02 3500 asked: known limits 'known limits: WEC's Port Washington copy, no state' x1
+K16 northwestern 2025-09-03 500 asked: known limits 'NorthWestern slide of 3 September 2025: the state not read (Known limi' x1
+K17 centerpoint 2026-07-28 3000 asked: known limits 'CenterPoint's chart of cumulative energization (listed)' x1
+K18 wec 2026-05-11 2600 not stated: known limits 'WEC's I-94 corridor copy, no state (listed)' x1
+K19 wec 2026-03-02 500 not stated: known limits 'WEC's Microsoft 500 MW: a data-center company named without 'data cent' x1

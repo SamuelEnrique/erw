@@ -1,0 +1,11 @@
+host_key,kind,method,url
+copuc,robots,GET,https://puc.colorado.gov/robots.txt
+copuc,robots,GET,https://www.dora.state.co.us/robots.txt
+lapsc,robots,GET,https://lpsc.louisiana.gov/robots.txt
+lapsc,robots,GET,https://lpscpubvalence.lpsc.louisiana.gov/robots.txt
+ndpsc,robots,GET,https://www.psc.nd.gov/robots.txt
+mtpsc,robots,GET,https://psc.mt.gov/robots.txt
+mtpsc,robots,GET,https://reddi.mt.gov/robots.txt
+sdpuc,robots,GET,https://puc.sd.gov/robots.txt
+mnpuc,robots,GET,https://mn.gov/robots.txt
+mnpuc,robots,GET,https://www.edockets.state.mn.us/robots.txt

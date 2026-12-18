@@ -1,0 +1,48 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+____________ TestMendTwentyOne.test_a_growth_pair_shares_its_stage ____________
+
+self = <test_session26020_c940_mend13.TestMendTwentyOne testMethod=test_a_growth_pair_shares_its_stage>
+
+    def test_a_growth_pair_shares_its_stage(self):  # NorthWestern's slides of 13 February 2025 (N19)
+        r, _ = read(find("northwestern", "Load: 50 MW expected to grow to 250 MW", filed="2025-02-13"))
+>       self.assertEqual((r["50"]["status"], r["50"]["x_stage_basis"]), ("asked", "the figure after it"))
+E       AssertionError: Tuples differ: ('not stated', '') != ('asked', 'the figure after it')
+E       
+E       First differing element 0:
+E       'not stated'
+E       'asked'
+E       
+E       - ('not stated', '')
+E       + ('asked', 'the figure after it')
+
+tests\test_session26020_c940_mend13.py:183: AssertionError
+_________ TestMendTwentyOne.test_a_named_contract_is_under_agreement __________
+
+self = <test_session26020_c940_mend13.TestMendTwentyOne testMethod=test_a_named_contract_is_under_agreement>
+
+    def test_a_named_contract_is_under_agreement(self):  # NiSource's 10-Q of 28 October 2026 (N18)
+        r, _ = read(find("nisource", "increases to 788 MW", filed="2026-10-28"))
+>       self.assertEqual(r["788"]["status"], "under agreement")
+E       AssertionError: 'not stated' != 'under agreement'
+E       - not stated
+E       + under agreement
+
+tests\test_session26020_c940_mend13.py:179: AssertionError
+_______ TestMendTwentyOne.test_customer_agreements_are_under_agreement ________
+
+self = <test_session26020_c940_mend13.TestMendTwentyOne testMethod=test_customer_agreements_are_under_agreement>
+
+    def test_customer_agreements_are_under_agreement(self):  # AEP's release of 30 July 2025 (notstated_scan N1)
+        r, _ = read(find("aep", "firm financial commitments to add 24 gigawatts", filed="2025-07-30"))
+>       self.assertEqual(r["24"]["status"], "under agreement")
+E       AssertionError: 'not stated' != 'under agreement'
+E       - not stated
+E       + under agreement
+
+tests\test_session26020_c940_mend13.py:175: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyOne::test_a_growth_pair_shares_its_stage
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyOne::test_a_named_contract_is_under_agreement
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyOne::test_customer_agreements_are_under_agreement
+3 failed, 24 deselected in 0.28s
