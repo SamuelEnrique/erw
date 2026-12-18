@@ -27,5 +27,9 @@ for n, k in enumerate(csv.DictReader(open(f"{eye}/kept_60_sample.csv", encoding=
     t = rows[k["event_id"]]
     written = (t["x_value_as_written"] + " " + t["x_unit_as_written"]).strip()
     key = f"{written} ({t['event_date'][:10]} {t['x_form']}, {t['parties']}, {t['x_state'] or 'no state'})"
-    where = [p.split("\n", 1)[0] for p in parts if key in p]
+    # Since C940-675: the key must start where an entry starts, not inside a longer figure. Eye read
+    # 401's Oncor "4 GW (2026-11-05 8-K, ...)" was found inside the covers entry "24 GW (2026-11-05 8-K, ...)".
+    # An entry starts a covers list ("covers: "), follows "; " in it, or starts a list line ("- ", "- slug: ").
+    pattern = re.compile(r"(?:^- |^- [a-z]+: |covers: |; )" + re.escape(key), re.M)
+    where = [p.split("\n", 1)[0] for p in parts if pattern.search(p)]
     print(f"K{n} {key} -> {'; '.join(where) if where else 'on no list'}")
