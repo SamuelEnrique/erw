@@ -37,6 +37,16 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 04:11 UTC
+
+- **C940-591, the first-pass probe run again to eye read 334 (`runs/c940/probe_ids/firstpass_misses.py`, `firstpass_misses138e.out`): no change.**
+  - 223 eye reads with a first pass (eye107 to eye334), 13,351 row reads: 13,117 as settled today (98.2%), and 98.3% as the verdicts stood at each read. C940-564's run, to eye310, gave 98.1% and 98.2%.
+  - The 24 reads since (eye311 to eye334, 1,440 row reads) differ from the settled verdict in 5 row reads at close (99.7% as settled), each named in its item: four listed Known limits the first pass took as right, Oncor's 27 GW of base load of 6 August 2026 (eye317 K42, C940-571), CenterPoint's 10 GW of Houston of 19 February 2026 (eye321 K28, C940-576), Oncor's 5 GW that takes the next label's "Potential" (eye330 K42, C940-586) and Oncor's 2.6 GW of 2 April 2024 (eye332 K48, C940-588); and one right row the first pass took as listed, FirstEnergy's release 4 GW of 27 October 2026 (eye334 K55, C940-590).
+  - By settled verdict: Known limits 167 differing of 2,358 row reads (7.1%), right 61 of 10,160 (0.6%), not sure 6 of 833 (0.7%). As in C940-564, the first pass misses on Known limits, not on right rows.
+  - The rows a first pass missed most often are each a listed Known limit, the same as at C940-564: Black Hills's 3 GW of 4 February 2026, release and slides (9 of 18 reads and 6 of 19); Oncor's 5 GW of 5 November 2026 that takes the next label's "Potential" (6 of 18); Oncor's request chart row of 3 March 2025, 3 GW (6 of 19); CenterPoint's "Eligible as Base Load(2) ~10GWs" of 28 July 2026 (5 of 13); Oncor's 27 GW of 6 August 2026 read asked (5 of 18). Of the 751 rows, 125 were read differently by a first pass at least once and 55 at least twice (53 at C940-564; the two new are FirstEnergy's release 4 GW of 27 October 2026, 2 of 15, and the other copy of Oncor's 27 GW of 6 August 2026, 2 of 15).
+  - Settled verdicts that changed after a read are the same 27 row reads as in C940-502's, C940-549's and C940-564's runs (right to Known limits: 7 first passes as now, 18 as then, 2 other): no verdict has changed since.
+  - Settled, unchanged: 751 rows, 573 right, 131 Known limits, 47 not sure.
+
 ## 04:10 UTC
 
 - **C940-590, eye read 334, drawn with `--fewest` (table138, seed 94334; `runs/c940/eye334/`), both sides read blind (`close.out`): no change.**
