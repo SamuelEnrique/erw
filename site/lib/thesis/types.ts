@@ -17,7 +17,7 @@ export type Trend = {
   sources: string[];
   /** Session 169: the real series the chart draws (the table holds its values as published), or null when no series
    * measures the trend, and then `no_series` says so. Absent on every report written before. */
-  series?: { id: string; source: string; title: string; unit: string; freq: string; url: string; retrieved: string; points: number; cut: boolean; source_line: string; source_id: string } | null;
+  series?: { id: string; source: string; title: string; unit: string; freq: string; url: string; retrieved: string; points: number; cut: boolean; source_line: string; source_id: string; license?: string } | null;
   no_series?: string;
 };
 export type LandscapeCompany = {

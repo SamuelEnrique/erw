@@ -51,13 +51,15 @@
 // Its minutes and dollars are those of the four runs it rests on, together. Uranium enrichment and HALEU
 // (20261206T235016Z-0dab26, the final round's run assembled again under the same checks) is kept for the internal
 // view: its verdict named a wrong owner of Urenco and a list of the last twelve months that ends in September.
+// Chain 900 (session 21037), row AF1 of docs/state/after_freeze.md, made on Samuel's word of 18 December 2026 that ended
+// the freeze: the three reports kept for the internal view leave it too (nuclear 20261206T234951Z-b8277f, enrichment
+// 20261206T235016Z-0dab26, transmission software 20261205T100847Z-aaea5a). None cleared the bar (7 of 10 from two fresh
+// readers, twice; the best read 6 of 10), and the first stands on a reactor table that row 57 of the same file corrects.
+// The list is empty for every reader, so the internal view's "Finished reports" lists none, as a reviewer's already did;
+// a report is added back only when it clears the bar.
 export type Showcase = { run_id: string; niche: string; minutes: number; usd: number; drawn: number; sources: number; internalOnly?: true };
 
-export const SHOWCASE: Showcase[] = [
-  { run_id: "20261206T234951Z-b8277f", niche: "Nuclear restarts and new reactors", minutes: 10.7, usd: 2.26, drawn: 3, sources: 50, internalOnly: true },
-  { run_id: "20261206T235016Z-0dab26", niche: "Uranium enrichment and HALEU fuel supply", minutes: 2.8, usd: 0.61, drawn: 4, sources: 33, internalOnly: true },
-  { run_id: "20261205T100847Z-aaea5a", niche: "Transmission and interconnection software", minutes: 2.3, usd: 0.36, drawn: 3, sources: 29, internalOnly: true },
-];
+export const SHOWCASE: Showcase[] = [];
 
 /** The finished reports a reader is shown: a reviewer none marked internalOnly, the internal view SHOWCASE whole. */
 export function showcaseFor(reviewer: boolean): Showcase[] {

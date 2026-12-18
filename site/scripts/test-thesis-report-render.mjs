@@ -65,14 +65,18 @@ const now = marketReportNew();
   const rows = [...inc.matchAll(/<tr[^>]*data-player="([^"]*)"[^>]*data-player-status="([^"]*)"[^>]*>([\s\S]*?)<\/tr>/g)].map((m) => ({ name: m[1], status: m[2], html: m[3], text: text(m[3]) }));
   ok(same(rows.map((r) => [r.name, r.status]), [["Fixture Listed Corp", "Public"], ["Fixture Private Co", "Private"], ["Fixture Unit LLC", "Subsidiary"], ["Fixture Quiet Co", ""]]),
     "each company is a row with its status, in the report's order");
+  // chain 900 (session 21037), row AF6 of docs/state/after_freeze.md: "not disclosed" read as a claim that a round exists
+  // and is kept private; a listed company or a subsidiary with no round has an empty cell, any other "none in a cited source"
+  const cellOf = (r) => /data-player-round="1"[^>]*>([\s\S]*?)<\/td>/.exec(r.html)?.[1] ?? "?";
   ok(rows[0].text.includes("FXLC") && rows[0].text.includes("Public") && rows[0].text.includes("Fixture: builds the fixture machines.") && rows[0].text.includes("Nov 2026")
-    && /title="A company listed on an exchange: the report gives it no funding round\."[^>]*>not applicable</.test(rows[0].html),
-    "a listed company keeps its ticker, and its round reads not applicable, with the reason on hover");
+    && cellOf(rows[0]) === "" && !rows[0].text.includes("not applicable") && !rows[0].text.includes("not disclosed"),
+    "a listed company keeps its ticker, and its round cell is empty");
   const round = /data-player-round="1"[^>]*>([\s\S]*?)<\/td>/.exec(rows[1].html)?.[1] ?? "";
   ok(text(round).startsWith("Series C, USD 650 million, February 2026, led by Fixture Fund One") && /data-sources="S1,S9"/.test(round),
     "a private company's latest round is the report's own words, followed by the row's sources");
-  ok(/data-missing="not_disclosed"[^>]*>not disclosed</.test(rows[2].html) && rows[2].html.includes("Fixture: no source gives a round for the unit."), "a round the report marks as missing is its placeholder, with the report's reason");
-  ok(/>not stated</.test(rows[3].html) && /title="No cited source gives a funding round for this company\."[^>]*>not disclosed</.test(rows[3].html), "a company no source classifies reads not stated, and one with no round not disclosed");
+  ok(cellOf(rows[2]) === "" && !rows[2].text.includes("not disclosed"), "a subsidiary whose round the report marks as not disclosed has an empty cell");
+  ok(/>not stated</.test(rows[3].html) && /title="No cited source gives a funding round for this company\."[^>]*>none in a cited source</.test(rows[3].html)
+    && !rows[3].text.includes("not disclosed"), "a company no source classifies reads not stated, and one with no round none in a cited source");
   ok(!t.includes("Role in the niche Role in the niche") && (t.match(/Role in the niche/g) ?? []).length === 1, "the constant Measure is not repeated in the rows: Role in the niche is the column's header, once");
 
   const tim = tab(MARKET_NEW, now, "timing");
@@ -111,6 +115,9 @@ const now = marketReportNew();
 
   const trends = tab(MARKET_NEW, now, "trends");
   ok((trends.match(/data-chart="trend"/g) ?? []).length === 3 && (trends.match(/data-trend="/g) ?? []).length === 3 && !trends.includes('data-missing="no_series"'), "a report whose every trend is drawn shows three trends, three charts, and no trend without a series");
+  // chain 900 (session 21037), row AF3: the license the run recorded follows the source line; a run that recorded none shows none
+  ok((trends.match(/data-source-license="1"/g) ?? []).length === 1 && text(trends).includes("; license: public")
+    && !tab(MARKET, marketReport(), "trends").includes("data-source-license"), "a drawn series names its table's license when the run recorded it, and only then");
 }
 
 // ---- the tab's label, and no long dash anywhere

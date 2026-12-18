@@ -229,6 +229,10 @@ function MarketTrend({ t, n, ctx }: { t: Report["trends"][number]; n: number; ct
           <figcaption className="mb-1 text-xs text-muted">{chart.title}{chart.unit ? `, ${chart.unit}` : ""}</figcaption>
           <TrendChart data={chart} />
           <p className="mt-1 text-xs text-muted" data-source-line="1">{link ? <a href={link} target="_blank" rel="noopener noreferrer" className="underline decoration-rule underline-offset-2 hover:text-accent">{erwSourceLine(str(s.source_line))}</a> : erwSourceLine(str(s.source_line))}
+            {/* chain 900 (session 21037), row AF3 of docs/state/after_freeze.md: the license of the drawn table, as the run
+                recorded it (series.license, warehouse/thesis/run.py, chain 825 part C); a report written before the run
+                recorded it shows none */}
+            {str(s.license).trim() ? <span data-source-license="1">{`; license: ${str(s.license).trim()}`}</span> : null}
             {s.cut ? <>{" "}<Gap words="latest values" why={`The chart draws the latest ${num(s.points)} values the publisher gives.`} kind="cut" /></> : null}</p>
           {rows.length ? (
             <details className="mt-1 text-xs">
@@ -420,16 +424,22 @@ function Capital({ r, ctx }: { r: Report; ctx: Ctx }) {
 }
 
 /** Session 14502 (a report written from 6 December 2026): the latest announced funding round of a company of the
- * Companies tab. A string is shown as the report gives it, with the row's sources (the round has none of its own); a
- * Missing as its placeholder; nothing given reads "not applicable" for a listed company and "not disclosed" otherwise. */
+ * Companies tab. A string is shown as the report gives it, with the row's sources (the round has none of its own).
+ * Chain 900 (session 21037), row AF6 of docs/state/after_freeze.md: readers took "not disclosed" beside NextEra Energy
+ * Resources and Georgia Power as a claim that a round exists and is kept private. A listed company or a subsidiary
+ * with no round in a cited source now has an empty cell; any other company with none reads "none in a cited source",
+ * with the report's reason on hover when it gives one. Any other placeholder is drawn as before. */
+const NO_OWN_ROUND = /^(?:public|subsidiary)\b/i;
 function RoundCell({ p, ctx }: { p: Report["incumbents"]["players"][number]; ctx: Ctx }) {
   const round = p?.round;
+  const none = isMissing(round) ? round.missing === "not_disclosed" : !str(round);
+  if (none) {
+    if (NO_OWN_ROUND.test(str(p?.status).trim())) return null;
+    const why = (isMissing(round) && str(round.note).trim()) || "No cited source gives a funding round for this company.";
+    return <Gap words="none in a cited source" why={why} kind="not_disclosed" />;
+  }
   if (isMissing(round)) return <CellView cell={round} ctx={ctx} />;
-  const words = str(round);
-  if (words) return <>{words}<Src ids={p?.sources} ctx={ctx} /></>;
-  return /^public$/i.test(str(p?.status).trim())
-    ? <Gap words="not applicable" why="A company listed on an exchange: the report gives it no funding round." kind="not_held" />
-    : <Gap words="not disclosed" why="No cited source gives a funding round for this company." kind="not_disclosed" />;
+  return <>{str(round)}<Src ids={p?.sources} ctx={ctx} /></>;
 }
 
 function Incumbents({ r, ctx }: { r: Report; ctx: Ctx }) {

@@ -106,7 +106,8 @@ await test("while Run is off a reviewer reads the listed reports and no other ru
   };
   try {
     const listed = showcase.showcaseFor(true).map((s) => s.run_id);
-    const kept = showcase.SHOWCASE.filter((s) => !listed.includes(s.run_id)).map((s) => s.run_id);
+    // chain 900 (row AF1): the three reports once kept for the internal view are named here, since the list no longer holds them
+    const kept = [...showcase.SHOWCASE.filter((s) => !listed.includes(s.run_id)).map((s) => s.run_id), "20261206T234951Z-b8277f", "20261206T235016Z-0dab26", "20261205T100847Z-aaea5a"];
     for (const id of listed) {
       const before = sent.length;
       const r = await get(REVIEWER, id);
@@ -144,7 +145,8 @@ await test("the Try examples are the niches of the finished reports the reader i
     const shown = showcase.showcaseFor(reviewer).map((s) => s.niche);
     assert.deepEqual(niche.nicheExamples(reviewer), [...new Set(shown)]);
     // session 14500: a reviewer's list may be empty (a report under the bar is not shown), and then no example is offered
-    assert.ok(niche.nicheExamples(reviewer).length === shown.length && (reviewer || shown.length >= 1), "one example for each report listed");
+    // chain 900 (row AF1): the internal view's list is empty too, and then it is offered no example either
+    assert.ok(niche.nicheExamples(reviewer).length === shown.length, "one example for each report listed");
     for (const x of niche.nicheExamples(reviewer)) assert.notEqual(niche.gate(x).verdict, "refuse", `${x} would be refused by the gate`);
   }
   for (const x of niche.nicheExamples(true)) assert.doesNotMatch(x, niche.NOT_SHOWN, x);
