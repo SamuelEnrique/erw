@@ -1,0 +1,23 @@
+# Curtailed wind and solar power and where the surplus goes: the year list's gaps, as leads for the events stage (events.py --leads-file). Built 2026-12-18 by chain 950.
+# A lead is not a fact: an event joins the store only from a page the stage reads.
+What became, by today, of this event of 2026-10-01: Portland General Electric will officially join the Extended Day-Ahead Market operated by California ISO, a milestone in the evolution of the Western energy market. | Portland General Electric 2026 latest
+What became, by today, of this event of 2026-09-08: United States Environmental Protection Agency announced the start of the final phase of battery cleanup at Vistra's Moss Landing battery storage facility in California after the January 2025 fire, with removal and demolition expected to finish in mid-2027. | Vistra 2026 latest
+What became, by today, of this event of 2026-05-13: Interior Secretary Doug Burgum said the administration will appeal a federal judge's ruling blocking his department from enforcing policies that stalled solar and wind permits. | Interior Secretary Doug Burgum 2026 latest
+What became, by today, of this event of 2026-01-23: The U.S. Department of Energy announced it will restructure or eliminate USD 83.6 billion in loans and conditional commitments, shifting away from wind and solar, with approximately USD 9.5 billion in wind and solar subsidies eliminated. | U.S. Department of Energy 2026 latest
+What became, by today, of this event of 2026-03-24: Arevon began construction of its USD 600 million, 250 MW/1,000 MWh Cormorant project in Daly City, California, under a long-term offtake agreement with MCE, an electricity provider serving Contra Costa, Marin, Napa and Solano counties. | Arevon 2026 latest
+A primary page for this event of 2026-10-29, which a held report tells from a page the stage does not count as primary: CAISO published its Western Energy Markets Quarterly Benefits Report for the third quarter of 2026 (https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q3-2026.pdf), after the report of 30 July 2026 for the second quarter (https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q2-2026.pdf): real-time transfers avoided 197,404 MWh of curtailment in CAISO's area in April to June 2026, the most of any quarter since 2015, and 55,204 MWh in July to September against 33,227 MWh a year earlier, and in the day-ahead market CAISO sent more energy than it took in May and June and took more than it sent from July to September.
+A primary page for this event of 2026-05, which a held report tells from a page the stage does not count as primary: Power Watch and Black Hills balancing authority areas joined WEIM.
+Bonneville's 16 March 2026 proposed decision is missing
+Record April and May 2026 curtailment is not told
+ROWE loan guarantee told only to the request, not FERC's August acceptance
+Portland General Electric's EDAM entry is missing from the twelve months
+May 2026 WEIM entries are missing from the twelve months
+Solar passing gas in California is missing
+Buttonbush risk misreads the tax beginning-of-construction rule of Public Law 119-21
+H.R. 2347's right to sue is told too narrowly
+H.R. 2347's data center cost provision is left out
+Massachusetts permitting injunction is stated too broadly
+Bonneville's proposed Markets+ decision is missing
+Record spring curtailment is never called a record
+Emerald AI's round is arguably missing
+Buttonbush risk misreads the tax beginning-of-construction rule

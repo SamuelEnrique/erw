@@ -1,0 +1,395 @@
+{
+ "version": 1,
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "built": "2026-12-18",
+ "built_from": [
+  "docs/state/c930/reports/queue_try1.md",
+  "docs/state/c930/reports/queue_try2.md",
+  "docs/state/c930/reports/queue_try3.md",
+  "docs/state/c950/event_faults_c945.json"
+ ],
+ "events": [
+  {
+   "date": "2026-10-01",
+   "what": "CAISO began accepting completed applications for Cluster 16, its next cluster of interconnection requests.",
+   "kind": "market design or grid operator's rule",
+   "rank": 3,
+   "parties": "CAISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/notices/grip-portal-now-available-for-interconnection-customers-to-apply-for-cluster-16-user-guide-updated",
+     "title": "GRIP portal now available for interconnection customers to apply for Cluster 16, user guide updated (California Independent System Operator notice, 4 September 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
+     "retrieved": "",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/queue_try3.md",
+   "said": "CAISO began accepting completed applications for Cluster 16, its next cluster of interconnection requests.",
+   "told_in": [
+    "docs/state/c930/reports/queue_try3.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "completed"
+   }
+  },
+  {
+   "date": "2026-08-04",
+   "what": "Order on Tariff Revisions, California Independent System Operator Corporation, Docket No. ER26-2747-000 (FERC): Extends CAISO's viability test to energy-only requests seeking to stay beyond seven years.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "FERC; California Independent System Operator (CAISO)",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/aug-4-2026-order-on-tariff-revisions-interconnection-process-enhancements-5-er26-2747.pdf",
+     "title": "Order on Tariff Revisions, California Independent System Operator Corporation, Docket No. ER26-2747-000",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
+     "retrieved": "",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/queue_try3.md",
+   "said": "2026-08-04 FERC: Order on Tariff Revisions, California Independent System Operator Corporation, Docket No. ER26-2747-000 | why: Extends CAISO's viability test to energy-only requests seeking to stay beyond seven years",
+   "told_in": [
+    "docs/state/c930/reports/queue_try3.md",
+    "docs/state/c930/reports/queue_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "Order on"
+   }
+  },
+  {
+   "date": "2026-07-31",
+   "what": "The US Court of Appeals for the District of Columbia Circuit denied every petition against Order No. 2023, from transmission providers and from clean-energy developers, and upheld the rule.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "",
+   "sources": [
+    {
+     "url": "https://media.cadc.uscourts.gov/opinions/docs/2026/07/23-1282-2185998.pdf",
+     "title": "Advanced Energy United, et al. v. Federal Energy Regulatory Commission, No. 23-1282 (US Court of Appeals for the District of Columbia Circuit, decided 31 July 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
+     "retrieved": "",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/queue_try3.md",
+   "said": "The US Court of Appeals for the District of Columbia Circuit denied every petition against Order No. 2023, from transmission providers and from clean-energy developers, and upheld the rule.",
+   "told_in": [
+    "docs/state/c930/reports/queue_try3.md",
+    "docs/state/c930/reports/queue_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "denied"
+   }
+  },
+  {
+   "date": "2026-07-04",
+   "what": "The beginning-of-construction deadline that Public Law 119-21, the One, Big, Beautiful Bill Act, set for wind and solar facilities under the clean electricity production and investment credits passed; Internal Revenue Service Notice 2025-42 sets out when construction has begun.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 3,
+   "parties": "",
+   "sources": [
+    {
+     "url": "https://www.irs.gov/pub/irs-drop/n-25-42.pdf",
+     "title": "Notice 2025-42, Beginning of Construction Requirements for Purposes of the Termination of Clean Electricity Production Credits and Clean Electricity Investment Credits for Applicable Wind and Solar Facilities (Internal Revenue Service)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
+     "retrieved": "",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/queue_try3.md",
+   "said": "The beginning-of-construction deadline that Public Law 119-21, the One, Big, Beautiful Bill Act, set for wind and solar facilities under the clean electricity production and investment credits passed; Internal Revenue Service Notice 2025-42 sets out when construction has begun.",
+   "told_in": [
+    "docs/state/c930/reports/queue_try3.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "Public Law"
+   }
+  },
+  {
+   "date": "2026-05",
+   "what": "Berkeley Lab published Queued Up: 2026 Edition, which found that high withdrawal rates alongside relatively fewer new requests cut total active queue volume 10% from the year before.",
+   "kind": "record or published count",
+   "rank": 3,
+   "parties": "Berkeley Lab",
+   "sources": [
+    {
+     "url": "https://eta-publications.lbl.gov/publications/queued-2026-edition-characteristics",
+     "title": "Queued Up: 2026 Edition, Characteristics of Power Plants Seeking Transmission Interconnection As of the End of 2025 (Berkeley Lab, May 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
+     "retrieved": "",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/queue_try3.md",
+   "said": "Berkeley Lab published Queued Up: 2026 Edition, which found that high withdrawal rates alongside relatively fewer new requests cut total active queue volume 10% from the year before.",
+   "told_in": [
+    "docs/state/c930/reports/queue_try3.md",
+    "docs/state/c930/reports/queue_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "published"
+   }
+  },
+  {
+   "date": "2026-05",
+   "what": "CAISO held the 2025 Reassessment and Cluster 15 restudy report meetings, with interconnection facilities studies anticipated to begin on 3 July 2026.",
+   "kind": "market design or grid operator's rule",
+   "rank": 3,
+   "parties": "CAISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/documents/presentation-2025-reassessment-and-cluster-15-restudy-results-meetings-may-2026.pdf",
+     "title": "CAISO, 2025 Reassessment, Cluster 15 Restudy, Report Meetings by Study Area (May 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/queue_try2.md; its passage is not held here",
+     "retrieved": "",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/queue_try2.md",
+   "said": "CAISO held the 2025 Reassessment and Cluster 15 restudy report meetings, with interconnection facilities studies anticipated to begin on 3 July 2026.",
+   "told_in": [
+    "docs/state/c930/reports/queue_try2.md"
+   ],
+   "state": {
+    "is": "followed",
+    "date": "2026-10-01",
+    "what": "CAISO began accepting completed applications for Cluster 16, its next cluster of interconnection requests.",
+    "from": "docs/state/c930/reports/queue_try3.md",
+    "said": "CAISO began accepting completed applications for Cluster 16, its next cluster of interconnection requests.",
+    "told_in": [
+     "docs/state/c930/reports/queue_try3.md"
+    ],
+    "pages": [
+     "https://www.caiso.com/notices/grip-portal-now-available-for-interconnection-customers-to-apply-for-cluster-16-user-guide-updated"
+    ]
+   }
+  },
+  {
+   "date": "2026-04-16",
+   "what": "FERC accepted in part the second Order No. 2023 compliance filing of PJM, in which PJM said that, based on its experience, it expects the withdrawal of projects at the end of Phase I of each Cycle to be significant.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 3,
+   "parties": "FERC",
+   "sources": [
+    {
+     "url": "https://www.ferc.gov/sites/default/files/2026-04/ER24-2045-004.pdf",
+     "title": "",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/queue_try2.md; its passage is not held here",
+     "retrieved": "",
+     "primary": "agency or regulator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": true,
+   "from": "docs/state/c930/reports/queue_try2.md",
+   "said": "FERC accepted in part the second Order No. 2023 compliance filing of PJM, in which PJM said that, based on its experience, it expects the withdrawal of projects at the end of Phase I of each Cycle to be significant.",
+   "told_in": [
+    "docs/state/c930/reports/queue_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "accepted"
+   }
+  },
+  {
+   "date": "2026-04-15",
+   "what": "The U.S. Department of Energy sent Congress a list of nearly 2,000 awards it plans to retain or modify, and GridUnity's DIGITAL award is on it under \"RETAIN/MODIFY\".",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 3,
+   "parties": "U.S. Department of Energy; GridUnity",
+   "sources": [
+    {
+     "url": "https://www.latitudemedia.com/news/scoop-doe-sends-a-list-of-retained-projects-to-congress/",
+     "title": "Scoop: DOE sends a list of 'retained' projects to Congress (Latitude Media, 15 April 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
+     "retrieved": "",
+     "primary": "trade or business press"
+    },
+    {
+     "url": "https://www.latitudemedia.com/wp-content/uploads/2026/04/PRP_Status_Final.pdf",
+     "title": "RETAIN/MODIFY award list, the list sent to Congress that Latitude Media links (PRP_Status_Final.pdf, April 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
+     "retrieved": "",
+     "primary": "trade or business press"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/queue_try3.md",
+   "said": "The U.S. Department of Energy sent Congress a list of nearly 2,000 awards it plans to retain or modify, and GridUnity's DIGITAL award is on it under \"RETAIN/MODIFY\".",
+   "told_in": [
+    "docs/state/c930/reports/queue_try3.md"
+   ],
+   "state": {
+    "is": "open",
+    "by": "plans to"
+   }
+  },
+  {
+   "date": "2025-12-17",
+   "what": "CAISO announced that a Cluster Restudy is required for Cluster 15 and updated its queue report.",
+   "kind": "market design or grid operator's rule",
+   "rank": 3,
+   "parties": "CAISO",
+   "sources": [
+    {
+     "url": "https://www.caiso.com/notices/cluster-15-restudy-and-queue-report",
+     "title": "CAISO notice, Cluster 15 Restudy and Queue Report (December 17, 2025)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/queue_try2.md; its passage is not held here",
+     "retrieved": "",
+     "primary": "grid operator"
+    }
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "lead": "",
+   "day": "2026-12-18",
+   "law": false,
+   "from": "docs/state/c930/reports/queue_try2.md",
+   "said": "CAISO announced that a Cluster Restudy is required for Cluster 15 and updated its queue report.",
+   "told_in": [
+    "docs/state/c930/reports/queue_try2.md"
+   ],
+   "state": {
+    "is": "final",
+    "by": "announced"
+   }
+  }
+ ],
+ "leads": [],
+ "left_out": [
+  {
+   "date": "2026-08-03",
+   "what": "PJM Interconnection sent withdrawal notices on the same day to every developer whose application it removed from Cycle 01 of its reformed, first-ready, first-served process, it told the Federal Energy Regulatory Commission.",
+   "reason": "it cites no page",
+   "pages": [],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/queue_try3.md"
+  },
+  {
+   "date": "2026-09-24",
+   "what": "(not written down: the line names a held grid beside a figure)",
+   "reason": "a held grid's figure: the stage offers no such line",
+   "pages": [],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/queue_try3.md"
+  },
+  {
+   "date": "2026-07-08",
+   "what": "Piq Energy, a San Francisco company whose software automates the power system studies needed to connect new projects to the grid, announced a USD 5 million seed round.",
+   "reason": "no primary page among claivc.substack.com, www.piqenergy.com",
+   "pages": [
+    "https://www.piqenergy.com/article",
+    "https://claivc.substack.com/p/clai-ventures-invests-in-piq-energy"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/queue_try2.md"
+  },
+  {
+   "date": "2026-06-09",
+   "what": "FERC accepted the Expedited Interconnection Track of PJM for generating facilities, finding its projects less likely to be speculative and withdraw because of its enhanced commercial readiness requirements.",
+   "reason": "it cites no page",
+   "pages": [],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/queue_try2.md"
+  },
+  {
+   "date": "2026-03-31",
+   "what": "ThinkLabs AI, a maker of grid study software, closed a USD 28 million Series A led by Energy Impact Partners.",
+   "reason": "no primary page among venturebeat.com",
+   "pages": [
+    "https://venturebeat.com/infrastructure/nvidia-backed-thinklabs-ai-raises-usd28-million-to-tackle-a-growing-power"
+   ],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/queue_try2.md"
+  },
+  {
+   "date": "2026-06-09",
+   "what": "(not written down: the line names a held grid beside a figure)",
+   "reason": "a held grid's figure: the stage offers no such line",
+   "pages": [],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/queue_try2.md"
+  },
+  {
+   "date": "2026-04-16",
+   "what": "(not written down: the line names a held grid beside a figure)",
+   "reason": "a held grid's figure: the stage offers no such line",
+   "pages": [],
+   "found_by": "chain 950, from the documents chain 930 stored",
+   "day": "2026-12-18",
+   "from": "docs/state/c930/reports/queue_try2.md"
+  }
+ ],
+ "passes": [],
+ "gaps": [
+  "2026-04-15 The U.S. Department of Energy sent Congress a list: left open by its own words (plans to), and no later held line says what became of it",
+  "missing or stale (a reader's lead): PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld. (queue_try3 a)",
+  "missing or stale (a reader's lead): PJM's removals and FERC's Oklo ruling are told only as a notice date. (queue_try3 b)",
+  "missing or stale (a reader's lead): FERC's 2026 action on large-load interconnection is missing. (queue_try3 b)",
+  "missing or stale (a reader's lead): DOE's change of the grant program funding GridUnity is missing, though in source S110. (queue_try3 b)",
+  "missing or stale (a reader's lead): Trend 2 carries CAISO's June 2025 Cluster 15 fact. (queue_try3 b)"
+ ]
+}
