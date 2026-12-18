@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 06:33 UTC: C940-699: eye read 420 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-100's row stands; next `bash runs/c940/eye_draw.sh 421 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `ko` next.
 - 06:32 UTC: C940-698: eye read 419 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-100's row stands; next `bash runs/c940/eye_draw.sh 420 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `kn` next.
 - 06:31 UTC: C940-697: eye read 418 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-100's row stands; next `bash runs/c940/eye_draw.sh 419 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `km` next.
 - 06:30 UTC: landing row C940-100 requested (C940-685 to C940-696, at 645c71f76 or later): merge up to date, 363 chain tests, 137 landing tests with the row, 6,561 branch files with no em dash and none under site/. If this window stops here: the row stands; next `bash runs/c940/eye_draw.sh 418 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `kl` next.
