@@ -328,9 +328,9 @@ def candidates(key, ts, companies):
         srcs = [dict(pages[i], read=f"the events store's passages, as {ppath} prints them", retrieved=stage.group(1) if stage else "") for i in row["ids"] if i in pages]
         out.append({"date": row["date"], "what": row["what"], "kind": row["kind"] if row["kind"] in K else "other", "rank": row["rank"], "law": row["kind"] in LAW_KINDS,
                     "agency": "", "srcs": srcs, "from": ppath, "said": row["what"]})
-    for path, rep, _ in reversed(ts):
+    for path, rep, text in reversed(ts):
         by = {s["id"]: s for s in rep.get("sources") or []}
-        days = read_days(open(os.path.join(REPO, path), encoding="utf-8").read())      # the day the report says it read each page
+        days = read_days(text or "")      # the day the report says it read each page
         for c in rep["timing"]["changed"]:
             what = re.sub(r"\s+", " ", c["text"]["text"]).strip()
             srcs = [{"title": by[i].get("title") or "", "url": by[i]["url"], "passages": [], "read": f"cited by {path}; its passage is not held here", "retrieved": days.get(by[i]["url"], "")}
