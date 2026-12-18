@@ -1,0 +1,37 @@
+FF.                                                                      [100%]
+================================== FAILURES ===================================
+___ TestMendFiftyThree.test_progress_toward_definitive_agreements_is_asked ____
+
+self = <test_session26020_c940_mend13.TestMendFiftyThree testMethod=test_progress_toward_definitive_agreements_is_asked>
+
+    def test_progress_toward_definitive_agreements_is_asked(self):  # K46, Black Hills of 5 August 2026
+        r, _ = read(find("brighthorizon", "Progressing toward completion of multiple definitive agreements", filed="2026-08-05"))
+>       self.assertEqual(r["1.8"]["status"], "asked")
+E       AssertionError: 'not stated' != 'asked'
+E       - not stated
+E       + asked
+
+tests\test_session26020_c940_mend13.py:553: AssertionError
+_ TestMendFiftyThree.test_sentence_naming_other_states_sets_the_parents_state_aside _
+
+self = <test_session26020_c940_mend13.TestMendFiftyThree testMethod=test_sentence_naming_other_states_sets_the_parents_state_aside>
+
+    def test_sentence_naming_other_states_sets_the_parents_state_aside(self):  # K25, NextEra of 21 October 2026
+        r, _ = read(find("nextera", "three federal hub projects with two in Texas and one in Pennsylvania", filed="2026-10-21"))
+>       self.assertEqual((r["16.5"]["x_state"], r["16.5"]["x_grid"]), ("", ""))
+E       AssertionError: Tuples differ: ('FL', 'FPL') != ('', '')
+E       
+E       First differing element 0:
+E       'FL'
+E       ''
+E       
+E       - ('FL', 'FPL')
+E       ?   --    ---
+E       
+E       + ('', '')
+
+tests\test_session26020_c940_mend13.py:545: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendFiftyThree::test_progress_toward_definitive_agreements_is_asked
+FAILED tests/test_session26020_c940_mend13.py::TestMendFiftyThree::test_sentence_naming_other_states_sets_the_parents_state_aside
+2 failed, 1 passed, 94 deselected in 0.31s

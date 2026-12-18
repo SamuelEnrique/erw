@@ -1,0 +1,3 @@
+host_key,kind,method,url
+idgov,robots,GET,https://www.idaho.gov/robots.txt
+utpsc,terms,GET,https://psc.utah.gov/psc-privacy-policy/

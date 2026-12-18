@@ -1,0 +1,25 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+____________ TestMendFortySix.test_an_iso_named_in_another_clause _____________
+
+self = <test_session26020_c940_mend13.TestMendFortySix testMethod=test_an_iso_named_in_another_clause>
+
+    def test_an_iso_named_in_another_clause(self):  # NextEra's slides of 18 May 2026
+        r, _ = read(find("nextera", "includes 8 GW of large load at FPL through 2032; Dominion Energy VA/NC: PJM Load forecast", filed="2026-05-18"))
+>       self.assertEqual((r["8"]["parties"], r["8"]["x_grid"]), ("Florida Power & Light Co", "FPL"))
+E       AssertionError: Tuples differ: ('Florida Power & Light Co', 'PJM') != ('Florida Power & Light Co', 'FPL')
+E       
+E       First differing element 1:
+E       'PJM'
+E       'FPL'
+E       
+E       - ('Florida Power & Light Co', 'PJM')
+E       ?                                ^^
+E       
+E       + ('Florida Power & Light Co', 'FPL')
+E       ?                               + ^
+
+tests\test_session26020_c940_mend13.py:499: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendFortySix::test_an_iso_named_in_another_clause
+1 failed, 86 deselected in 0.28s

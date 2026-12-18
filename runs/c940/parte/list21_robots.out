@@ -1,0 +1,3 @@
+61 200  read https://puc.sd.gov/robots.txt
+62 200  read https://mn.gov/robots.txt
+63 200 260 read https://www.edockets.state.mn.us/robots.txt

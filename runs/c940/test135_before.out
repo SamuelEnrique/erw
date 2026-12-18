@@ -1,0 +1,21 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+___________ TestMendHundredThirtyFive.test_notes_agree_with_columns ___________
+
+self = <test_session26020_c940_mend13.TestMendHundredThirtyFive testMethod=test_notes_agree_with_columns>
+
+    def test_notes_agree_with_columns(self):
+        p = os.path.join(ROOT, "docs", "state", "c940", "coverage_large_load_utility_filings.csv")
+        cov = [r for r in csv.DictReader(ln for ln in open(p, encoding="utf-8") if not ln.startswith("#"))]
+        for r in cov:
+            m = re.search(r"(\d+) documents read", r["note"])
+            if m:  # the count a note gives is the sheet's own (Part B's notes kept 2024's counts after Part D read 2022 and 2023)
+                self.assertEqual(m.group(1), r["documents_read"], r["slug"])
+            if r["state"] == "none named":  # each parent with no rows says what was read
+>               self.assertTrue(m, r["slug"])
+E               AssertionError: None is not true : entergy
+
+tests\test_session26020_c940_mend13.py:1558: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredThirtyFive::test_notes_agree_with_columns
+1 failed, 247 deselected in 0.31s

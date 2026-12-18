@@ -1,0 +1,4 @@
+host_key,kind,method,url
+sdpuc,robots,GET,https://puc.sd.gov/robots.txt
+mnpuc,robots,GET,https://mn.gov/robots.txt
+mnpuc,robots,GET,https://www.edockets.state.mn.us/robots.txt

@@ -1,0 +1,55 @@
+37 rows, 27 groups, Counter({'not stated': 13, 'asked': 11, 'in study': 7, 'under agreement': 6})
+G1 mw=1000 not stated stage=[](the reader's measure) st= date=[] kind=not data centers (the words after it: other l x1 ['2026-05-06']
+   W: 
+G2 mw=1000 not stated stage=[]() st=IL date=[] kind=data centers (the words after it) x3 ['2026-02-12', '2026-07-30', '2026-10-30']
+   W: 21 Rapid, large scale load growth creates significant economic development opportunity in our communities and a
+G3 mw=2000 not stated stage=[](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x2 ['2026-07-30', '2026-10-30']
+   W: 
+G4 mw=4000 in study stage=[phase 1](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-05-01']
+   W: 
+G5 mw=5000 in study stage=[phase 1](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-07-31']
+   W: 
+G6 mw=6000 in study stage=[engineering](the reader's measure) st=IL date=[] kind=large load; data centers not named in the sen x1 ['2024-08-01']
+   W: 
+G7 mw=6000 not stated stage=[](the reader's measure) st= date=[] kind=data centers (the words after it), the reader x2 ['2024-02-21', '2024-08-01']
+   W: 
+G8 mw=6500 under agreement stage=[TSAs](the sentence) st=IL date=[] kind=large load; the sentence names data centers x3 ['2026-02-12', '2026-05-06', '2026-07-30']
+   W: rades September 30, 2025 IL: PsiQuantum Utility- Scale Quantum Computer January 6, 2026 IL: ComEd Announces New TSAs of 6.5+ GW July 31, 2025 IL: Prologis Community Solar Launch January 16, 2026 IL: Tract plans for 1GW Data Center
+G9 mw=8000 asked stage=[pipeline](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-07-30']
+   W: 
+G10 mw=9000 asked stage=[pipeline](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-10-30']
+   W: 
+G11 mw=9000 not stated stage=[](the reader's measure) st=IL date=[] kind=large load; data centers not named in the sen x2 ['2026-07-30', '2026-10-30']
+   W: 
+G12 mw=11000 asked stage=[potential](the reader's measure) st= date=[] kind=data centers (the words after it), the reader x1 ['2024-10-30']
+   W: 
+G13 mw=11000 in study stage=[cluster](the reader's measure) st=IL date=[] kind=large load; data centers not named in the sen x1 ['2025-07-31']
+   W: 
+G14 mw=11000 not stated stage=[](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x2 ['2026-07-30', '2026-10-30']
+   W: 
+G15 mw=12000 in study stage=[cluster](the reader's measure) st=IL date=[] kind=large load; data centers not named in the sen x1 ['2025-05-01']
+   W: 
+G16 mw=14000 asked stage=[pipeline](the reader's measure) st=IL date=[] kind=large load; data centers not named in the sen x1 ['2026-10-30']
+   W: 
+G17 mw=16000 in study stage=[analysis and design](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x2 ['2025-05-01', '2025-07-31']
+   W: 
+G18 mw=17000 asked stage=[pipeline](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x2 ['2025-05-01', '2025-07-31']
+   W: 
+G19 mw=17000 asked stage=[pipeline](the reader's measure) st=IL date=[] kind=large load; data centers not named in the sen x1 ['2026-07-30']
+   W: 
+G20 mw=17000 not stated stage=[](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-02-12']
+   W: 
+G21 mw=18000 asked stage=[pipeline](the reader's measure) st= date=[] kind=data centers (the words after it), the reader x1 ['2025-11-04']
+   W: 
+G22 mw=18000 under agreement stage=[Commitments with Customer Protections](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-02-12']
+   W: Validated by PJM, Proven by Execution 18 GW Commitments with Customer Protections 1 6 16 18 13 11 0 2 4 6 8 12 14 16 18 22 24 26 28 30 32 34 36 38 4
+G23 mw=18000 under agreement stage=[committed](the reader's measure) st= date=[] kind=data centers (the words after it), the reader x1 ['2026-05-06']
+   W: 
+G24 mw=19000 asked stage=[pipeline](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-11-04']
+   W: 
+G25 mw=19000 under agreement stage=[committed](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-02-12']
+   W: 
+G26 mw=23000 asked stage=[pipeline](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-10-30']
+   W: 
+G27 mw=25000 asked stage=[pipeline](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-07-30']
+   W: 

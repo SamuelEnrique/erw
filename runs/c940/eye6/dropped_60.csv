@@ -1,0 +1,61 @@
+n,sha1,slug,filed,doc_url,verdict,note
+1,b1fc6464d875322d0f0be8b52e6e4466794e57ee,aes,2026-03-02,https://www.sec.gov/Archives/edgar/data/874761/000087476126000063/aes-20251231.htm,right,
+2,c2b17280b1cd305429d1b6c6207090f9fab911a4,alliant,2026-07-31,https://www.sec.gov/Archives/edgar/data/352541/000035254126000043/lnt-20260630.htm,right,
+3,cdd6559bc4f843ce37db8a848d6144551ecf009d,xcel,2025-07-31,https://www.sec.gov/Archives/edgar/data/72903/000007290325000221/xcelearningsreleaseq22025.htm,right,
+4,7acc84f9ae14cb75791d7dac79f3a040004fcd69,sempra,2024-11-06,https://www.sec.gov/Archives/edgar/data/1193311/000119312524251731/d897483dex991.htm,right,
+5,c7e17b524300479b215e165311f6538c45cbc2cb,xcel,2023-10-27,https://www.sec.gov/Archives/edgar/data/72903/000007290323000158/xcelearningsreleaseq32023.htm,right,
+6,ade204f2de86153b6f70ee5d2a4097be3bd901cf,firstenergy,2025-10-22,https://www.sec.gov/Archives/edgar/data/1031296/000103129625000080/ex9923q25highlights_vfin.htm,right,right: chain 900's FirstEnergy reader takes the deck's figures
+7,63d3fc276b3e1c8a5d585d63f7f984f95ab69171,oge,2024-02-21,https://www.sec.gov/Archives/edgar/data/1021635/000095017024017400/oge-20231231.htm,right,
+8,66b29cd84e22b3cc189e4f3a5cdf6da5ad3be5a1,edison,2023-02-24,https://www.sec.gov/Archives/edgar/data/827052/000082705223000013/eix-20230224xex99d1.htm,right,
+9,f9410748a5e57f18b2c07d067bad32f08c7361c6,oge,2025-07-30,https://www.sec.gov/Archives/edgar/data/1021635/000095017025099780/oge-20250630.htm,right,
+10,4c4fca0a57811b99903cd96d51ed02ba79b347b4,txnm,2024-02-29,https://www.sec.gov/Archives/edgar/data/1108426/000110842624000008/pnm-20231231.htm,right,
+11,4346aa6f7dafd8c114894e37cb7c01652f1c4bb9,idacorp,2024-08-01,https://www.sec.gov/Archives/edgar/data/1057877/000105787724000041/ida-20240630.htm,right,
+12,72182eefe56fb1e1c985fb0dc83a5585d4eea4be,oge,2024-11-05,https://www.sec.gov/Archives/edgar/data/1021635/000095017024120954/oge-20240930.htm,right,
+13,db7b6aae7519d714a2521cd5271b4ba67798fed7,ppl,2026-05-08,https://www.sec.gov/Archives/edgar/data/922224/000092222426000024/ppl-3312026exhibit991.htm,right,
+14,b94dfbeb9fc716c3b8b328e6a3a52ba6212f0654,brighthorizon,2024-02-07,https://www.sec.gov/Archives/edgar/data/1130464/000095017024012259/bkh-ex99.htm,right,
+15,01066459241a83e95f2edebe41e44f040dbdc847,txnm,2025-08-01,https://www.sec.gov/Archives/edgar/data/1108426/000110842625000082/pnm-20250630.htm,right,
+16,244b47b76e526db9737290f36641a14c36342da0,cenhud,2025-08-01,https://www.sec.gov/Archives/edgar/data/1666175/000166617525000042/a2025q2exhibit993mda.htm,right,right: Fortis's 600 MW is another Fortis company's (Central Hudson not named)
+17,418b8357e308cb70328da93829a0e6dac61e5449,portland,2026-05-12,https://www.sec.gov/Archives/edgar/data/784977/000119312526217996/por-ex99_1.htm,right,
+18,f27d5ded20c9df0a7a3c53f365ab7f9f481be7c9,sempra,2024-05-07,https://www.sec.gov/Archives/edgar/data/1193311/000119312524132611/d821116dex991.htm,right,
+19,d12e3c5ec0223ea98bf7ab75d9815b98eb43a28e,oge,2024-02-21,https://www.sec.gov/Archives/edgar/data/1021635/000095017024017400/oge-20231231.htm,right,
+20,bf259b636b9f264ba54b07241f97c8c4e9f7d66b,edison,2026-02-19,https://www.sec.gov/Archives/edgar/data/827052/000082705226000015/a02eixfebruary2026busine.htm,right,
+21,27d915a6cfc4c1182d313db73f56c8cfd7459513,edison,2022-07-29,https://www.sec.gov/Archives/edgar/data/827052/000082705222000056/eix-20220729xex99d1.htm,right,
+22,f6f95ae93110fa33b24ea1b2fde3612990a8f240,alliant,2026-05-01,https://www.sec.gov/Archives/edgar/data/352541/000035254126000033/lnt-20260331.htm,wrong,wrong: 'contracted peak demand of approximately 370 MW' is an ESA's load (mend 13)
+23,d1f2ffb6d1aea65a0d4f09668077aaca025f9ccd,firstenergy,2024-11-08,https://www.sec.gov/Archives/edgar/data/1031296/000103129624000061/eeifinancialconference_1.htm,right,
+24,752a44f63bd5394263885ee8858c9920459bcdfe,aep,2025-10-29,https://www.sec.gov/Archives/edgar/data/4904/000000490425000171/aep-20250930.htm,right,
+25,1836592d32d873d3ffd555a74ab71f12526d0544,nextera,2024-07-24,https://www.sec.gov/Archives/edgar/data/753308/000075330824000048/neeq22024exhibit99.htm,right,
+26,0a7c88362d59b1d42a9e0ac9d2ec5a1f41097205,northwestern,2026-05-18,https://www.sec.gov/Archives/edgar/data/1993004/000199300426000035/exh991agafin26.htm,right,
+27,35dd91038ab8f7fe83aed5a99196633847aefa5d,txnm,2026-02-27,https://www.sec.gov/Archives/edgar/data/1108426/000110842626000006/pnm-20251231.htm,right,
+28,d2786205f5513e61250f8ebd1bf64b5ac00950e7,wec,2022-02-24,https://www.sec.gov/Archives/edgar/data/107815/000010781522000118/wep-20211231.htm,right,
+29,1b7fcbf3ec5a1b2247caf0d27882347edc1cccf3,exelon,2024-08-01,https://www.sec.gov/Archives/edgar/data/1109357/000110935724000154/exc-20240801ex992.htm,right,right: chain 900's Exelon reader takes 6 GW
+30,b39398b3f734d920da4e10d61d66bfa310e3e751,evergy,2026-11-05,https://www.sec.gov/Archives/edgar/data/1711269/000119312526448521/d193466dex991.htm,right,right: the same 1.4 GW is a row of the document
+31,742a50060835e30ebdd04521544c5ca3d863a52b,aes,2024-10-31,https://www.sec.gov/Archives/edgar/data/874761/000087476124000071/q32024earningsreleaseexs.htm,right,
+32,96d9c4bbb5ff55df486a1a143a9898e24f3bad95,xcel,2026-02-25,https://www.sec.gov/Archives/edgar/data/72903/000007290326000009/xel-20251231.htm,right,
+33,449a675db81bbe960a8df6346d5cb807d79f519d,txnm,2024-05-03,https://www.sec.gov/Archives/edgar/data/1108426/000110842624000041/pnm-20240331.htm,right,
+34,642fb4e64f427265d78abf680453729bcec1d17a,nextera,2025-08-20,https://www.sec.gov/Archives/edgar/data/753308/000075330825000047/exhibit99tonee-fpl8xkdated.htm,right,
+35,ed3af994eff289eaebf35976a237e817b9127e75,exelon,2025-07-31,https://www.sec.gov/Archives/edgar/data/1109357/000110935725000167/exc-20250731ex992.htm,right,right: chain 900's Exelon reader takes 16 GW
+36,5a7ff09af9f58398458f9f3c8bd12042dc786ccb,aes,2022-02-28,https://www.sec.gov/Archives/edgar/data/874761/000087476122000022/aes-20211231.htm,right,
+37,5996537b452486c5208df92b2515c7caf696d1b5,wec,2023-08-03,https://www.sec.gov/Archives/edgar/data/783325/000010781523000196/wec-20230630.htm,right,
+38,4b291a174a710300dcc8cb89c40fa4a63cc3130d,exelon,2026-10-30,https://www.sec.gov/Archives/edgar/data/1109357/000110935726000092/exc-20261030ex992.htm,right,right: chain 900's Exelon reader takes 11 GW
+39,efed7f0df19cdbf96aa0f38d0f881de9384b6671,oge,2026-07-29,https://www.sec.gov/Archives/edgar/data/1021635/000102163526000025/oge-20260630.htm,right,
+40,1bbcb1287d983b5885496730503c89ccaa56b69c,pseg,2026-05-05,https://www.sec.gov/Archives/edgar/data/788784/000119312526205254/d63722dex991.htm,right,
+41,3d19ce9b3f692fbb7cb7009f742cfe940e441145,aep,2026-10-28,https://www.sec.gov/Archives/edgar/data/4904/000000490426000072/aep-20260930.htm,right,
+42,4ae2fab8627edb80333d02c95013106f3a294484,avista,2026-03-04,https://www.sec.gov/Archives/edgar/data/104918/000010491826000042/ava-ex99_1.htm,right,
+43,bc9c8d25bbb057d5978ed0ec9671f6fcbcd4482f,brighthorizon,2025-02-05,https://www.sec.gov/Archives/edgar/data/1130464/000095017025014567/bkh-ex99.htm,wrong,"wrong: 'a pipeline of data center demand exceeding one gigawatt' is a pipeline, not a threshold (mend 13)"
+44,fbcbae6ec243c6e981748f4b3683ace6d22a89a7,nisource,2026-08-05,https://www.sec.gov/Archives/edgar/data/1111711/000111171126000088/nix-20260630.htm,right,
+45,22eb10dea7413edc72f001b72a203bcfd104fd1b,nextera,2025-08-20,https://www.sec.gov/Archives/edgar/data/753308/000075330825000047/exhibit99tonee-fpl8xkdated.htm,right,
+46,d3ec59548c12a0e2bd5bcc5781b6a9b5e249b9ad,brighthorizon,2026-08-05,https://www.sec.gov/Archives/edgar/data/1130464/000119312526335259/bkh-ex99.htm,wrong,"wrong: 600 MW in the plan, driven by data centers, is load (mend 13)"
+47,709a153389c871bca16e357ba41474d37c8d43e4,dte,2026-02-17,https://www.sec.gov/Archives/edgar/data/936340/000093634026000051/ex992q425presentationfin.htm,right,right: the document's rows hold 1.4 GW and 3 GW
+48,d22c3e79798575b5649ac2d59ae670f08cfc09ec,txnm,2026-07-31,https://www.sec.gov/Archives/edgar/data/1108426/000110842626000048/pnm-20260630.htm,right,
+49,b056e17d555a3e70813ff7a0716818a36b63d23a,nextera,2026-01-27,https://www.sec.gov/Archives/edgar/data/753308/000075330826000007/neeq42025exhibit99.htm,right,
+50,c55763e33afa9e3c983c99ec3c4d2abec337b05b,northwestern,2026-04-30,https://www.sec.gov/Archives/edgar/data/1993004/000199300426000029/nwe-20260331.htm,right,
+51,0e0286cfaac3939580b5472ede511f1d84ac7004,txnm,2025-02-28,https://www.sec.gov/Archives/edgar/data/1108426/000110842625000014/pnm-20241231.htm,right,
+52,9a950f4450626202f5c2ab69857ab86ba875c757,xcel,2026-07-30,https://www.sec.gov/Archives/edgar/data/1123852/000112385226000010/nspm-20260630.htm,right,
+53,4d070d16d5055463a59853f4df147a05968d8e03,wec,2022-02-24,https://www.sec.gov/Archives/edgar/data/107815/000010781522000118/wep-20211231.htm,right,
+54,b60000437228f38dee5dbb8913981a43fcfe56c0,nextera,2026-01-27,https://www.sec.gov/Archives/edgar/data/753308/000075330826000007/neeq42025exhibit99.htm,right,
+55,263653e1d0898f8c2e4621c1f5eb8931d948d22d,centerpoint,2026-07-28,https://www.sec.gov/Archives/edgar/data/1130310/000110465926087279/tm2621002d1_ex99-1.htm,right,right: the document's rows hold 17 GW and 14 GW
+56,5aaf6486174e2bef60babc785c66ca55b278e178,pinnacle,2022-11-10,https://www.sec.gov/Archives/edgar/data/764622/000076462222000100/a2022eeideck.htm,not judged,"not judged: fetched after table11 was built (Part D); the reader takes 640 MW, not stated"
+57,fdb32f5dc6514e0c81ea8caaf3479fd487951b8c,aep,2025-10-29,https://www.sec.gov/Archives/edgar/data/4904/000000490425000171/aep-20250930.htm,right,
+58,df7ed1f669ca8048166a0d65be221adbea8a2d5b,entergy,2026-05-01,https://www.sec.gov/Archives/edgar/data/65984/000006598426000222/etr-20260331.htm,right,
+59,d4cf9d52cbfdcbdda40f41b9cfe88c77711e5d34,exelon,2026-05-06,https://www.sec.gov/Archives/edgar/data/1109357/000110935726000061/exc-20260506ex992.htm,right,
+60,a72b9a3a6be92f77f13a2ea43f682cabca858697,exelon,2025-05-01,https://www.sec.gov/Archives/edgar/data/1109357/000110935725000110/exc-20250501ex992.htm,right,

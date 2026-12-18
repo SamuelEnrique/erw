@@ -1,0 +1,11 @@
+gone 2 [('exelon', 2)]
+  - exelon 2026-10-30 3500 asked < Visible opportunity beyond the plan - B - >
+  - exelon 2026-10-30 500 asked < (continues the figure before it) modernization New technologies Interc >
+new 0
+changed 6 [(('asked', 'not stated'), 6)]
+  ~ edison 2024-07-25 5600 asked -> not stated  | the company's
+  ~ edison 2024-07-26 5600 asked -> not stated  | the company's
+  ~ edison 2024-10-30 5600 asked -> not stated  | the company's
+  ~ edison 2025-02-28 5600 asked -> not stated  | the company's
+  ~ edison 2025-04-30 5600 asked -> not stated  | the company's
+  ~ edison 2025-08-01 5600 asked -> not stated  | the company's

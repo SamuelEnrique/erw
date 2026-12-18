@@ -1,0 +1,43 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+___________________ TestMendForty.test_lge_and_ku_together ____________________
+
+self = <test_session26020_c940_mend13.TestMendForty testMethod=test_lge_and_ku_together>
+
+    def test_lge_and_ku_together(self):  # PPL's release of 7 August 2026
+        r, _ = read(find("ppl", "service territories grew to 13.7 GW", filed="2026-08-07"))
+>       self.assertEqual(r["13.7"]["parties"], "PPL Corp")
+E       AssertionError: 'Kentucky Utilities Co' != 'PPL Corp'
+E       - Kentucky Utilities Co
+E       + PPL Corp
+
+tests\test_session26020_c940_mend13.py:440: AssertionError
+__________ TestMendForty.test_southerns_operating_companies_together __________
+
+self = <test_session26020_c940_mend13.TestMendForty testMethod=test_southerns_operating_companies_together>
+
+    def test_southerns_operating_companies_together(self):  # Southern Company's 10-K of 19 February 2026
+        r, _ = read(find("southern", "the traditional electric operating companies have contracted with new data centers", filed="2026-02-19"))
+>       self.assertEqual(r["nine"]["parties"], "Southern Co")
+E       AssertionError: 'Georgia Power Co' != 'Southern Co'
+E       - Georgia Power Co
+E       + Southern Co
+
+tests\test_session26020_c940_mend13.py:444: AssertionError
+_______________ TestMendForty.test_two_companies_named_together _______________
+
+self = <test_session26020_c940_mend13.TestMendForty testMethod=test_two_companies_named_together>
+
+    def test_two_companies_named_together(self):  # Alliant's 10-Q of 9 May 2025
+        r, _ = read(find("alliant", "IPL's and WPL's currently executed electric service agreements", filed="2025-05-09"))
+>       self.assertEqual(r["2.1"]["parties"], "Alliant Energy Corp")
+E       AssertionError: 'Wisconsin Power & Light Co' != 'Alliant Energy Corp'
+E       - Wisconsin Power & Light Co
+E       + Alliant Energy Corp
+
+tests\test_session26020_c940_mend13.py:436: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendForty::test_lge_and_ku_together
+FAILED tests/test_session26020_c940_mend13.py::TestMendForty::test_southerns_operating_companies_together
+FAILED tests/test_session26020_c940_mend13.py::TestMendForty::test_two_companies_named_together
+3 failed, 73 deselected in 0.30s

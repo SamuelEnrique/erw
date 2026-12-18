@@ -1,0 +1,23 @@
+n,row,verdict
+1,"dominion 2026-05-18 mw=130000 asked parties=Dominion Energy Inc st= | another body's, by the sentence: the combined comp","right: the figure is the named company's, or the merged company's, and x_whose says so"
+2,"dominion 2026-05-18 mw=130000 asked parties=Dominion Energy Inc st= | another body's, by the sentence: NextEra Energy + ","right: the figure is the named company's, or the merged company's, and x_whose says so"
+3,"dominion 2026-05-18 mw=130000 asked parties=Dominion Energy Inc st=VA | another body's, by the sentence: in the United S","right: the figure is the named company's, or the merged company's, and x_whose says so"
+4,"dominion 2026-05-18 mw=29500 in study parties=Dominion Energy Inc st= | another body's, by the sentence: NextEra Energy ","right: the figure is the named company's, or the merged company's, and x_whose says so"
+5,"dominion 2026-05-18 mw=8000 not stated parties=Dominion Energy South Carolina, Inc st=SC | another body's, by the senten",not right: FPL's 8 GW named to Dominion Energy South Carolina (Known limits)
+6,"exelon 2026-02-12 mw=18000 asked parties=Commonwealth Edison Co st=IL | another body's, by the sentence: PJM Accepted LL",not right: Exelon's 18 GW named to ComEd (Known limits)
+7,"nextera 2026-05-18 mw=130000 asked parties=NextEra Energy Inc st=FL | another body's, by the sentence: the combined comp","right: the figure is the named company's, or the merged company's, and x_whose says so"
+8,"nextera 2026-05-18 mw=1000 asked parties=Florida Power & Light Co st=FL | another body's, by the sentence: Combining the",unclear: a slide's 1 GW beside Dominion VA's agreements
+9,"nextera 2026-05-18 mw=130000 asked parties=Florida Power & Light Co st=FL | another body's, by the sentence: NextEra Ene","right: the figure is the named company's, or the merged company's, and x_whose says so"
+10,"nextera 2026-05-18 mw=8000 not stated parties=Florida Power & Light Co st=FL | another body's, by the sentence: PJM Load","right: the figure is the named company's, or the merged company's, and x_whose says so"
+11,"nextera 2026-05-18 mw=15000 not stated parties=NextEra Energy Inc st=VA | another body's, by the sentence: NextEra Energ","right: the figure is the named company's, or the merged company's, and x_whose says so"
+12,"portland 2024-04-26 mw=1000 in study parties=Portland General Electric Co st=OR | another body's, by the sentence: natio",not right: Portland's wind label (Known limits)
+13,"sempra 2024-05-07 mw=85000 not stated parties=Oncor Electric Delivery st=TX | another body's, by the sentence: ERCOT Loa",not right: ERCOT's record peak: mend 25
+14,"sempra 2024-05-07 mw=24000 not stated parties=Oncor Electric Delivery st=TX | another body's, by the sentence: ERCOT Loa",not right: ERCOT's earlier value: mend 25
+15,"sempra 2024-05-07 mw=152000 not stated parties=Oncor Electric Delivery st=TX | another body's, by the sentence: ERCOT Lo",not right: ERCOT's forecast: mend 25
+16,"sempra 2024-05-07 mw=41000 not stated parties=Oncor Electric Delivery st=TX | another body's, by the sentence: ERCOT Loa",not right: ERCOT's current peak: mend 25
+17,"sempra 2024-05-07 mw=152000 not stated parties=Oncor Electric Delivery st=TX | another body's, by the sentence: ERCOT Lo",not right: ERCOT's forecast: mend 25
+18,"sempra 2024-08-06 mw=25000 asked parties=Oncor Electric Delivery st=TX | another body's, by the sentence: ERCOT forecast",not right: a chart value on Oncor's slide; not mended
+19,"sempra 2024-08-06 mw=24000 asked parties=Oncor Electric Delivery st=TX | another body's, by the sentence: ERCOT forecast",not right: ERCOT's Permian demand on Oncor's slide; not mended
+20,"sempra 2024-08-06 mw=15000 asked parties=Oncor Electric Delivery st=TX | another body's, by the sentence: ERCOT forecast",not right: a chart value on Oncor's slide; not mended
+21,"sempra 2024-11-06 mw=26400 not stated parties=Oncor Electric Delivery st=TX | another body's, by the sentence: ERCOT for",not right: ERCOT's Permian peak: mend 25
+22,"sempra 2025-02-25 mw=85508 in study parties=Oncor Electric Delivery st=TX | another body's, by the sentence: ERCOT relea",not right: ERCOT's record peak: mend 25

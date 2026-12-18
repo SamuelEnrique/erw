@@ -1,0 +1,34 @@
+F.F                                                                      [100%]
+================================== FAILURES ===================================
+_________ TestMendNinetyFive.test_other_washingtons_are_not_the_state _________
+
+self = <test_session26020_c940_mend13.TestMendNinetyFive testMethod=test_other_washingtons_are_not_the_state>
+
+    def test_other_washingtons_are_not_the_state(self):  # guard: Entergy's Washington Parish; the capital
+        for t in ("in Washington Parish.", "in Washington, D.C.", "in Port Washington", "George Washington"):
+>           self.assertIsNone(R.WA_NAME.search(t), t)
+                              ^^^^^^^^^
+E           AttributeError: module 'c925_rows_c940m13' has no attribute 'WA_NAME'
+
+tests\test_session26020_c940_mend13.py:968: AttributeError
+_______ TestMendNinetyFive.test_washington_the_state_in_the_text_before _______
+
+self = <test_session26020_c940_mend13.TestMendNinetyFive testMethod=test_washington_the_state_in_the_text_before>
+
+    def test_washington_the_state_in_the_text_before(self):  # Avista's 8-K of 2 June 2026
+        r, _ = read(find("avista", "The Customer is seeking an initial load demand of 125 megawatts", filed="2026-06-02"))
+>       self.assertEqual((r["125"]["x_state"], r["125"]["x_state_basis"]), ("WA", "the text read before it names the state"))
+E       AssertionError: Tuples differ: ('', 'not stated') != ('WA', 'the text read before it names the state')
+E       
+E       First differing element 0:
+E       ''
+E       'WA'
+E       
+E       - ('', 'not stated')
+E       + ('WA', 'the text read before it names the state')
+
+tests\test_session26020_c940_mend13.py:960: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendNinetyFive::test_other_washingtons_are_not_the_state
+FAILED tests/test_session26020_c940_mend13.py::TestMendNinetyFive::test_washington_the_state_in_the_text_before
+2 failed, 1 passed, 163 deselected in 0.35s

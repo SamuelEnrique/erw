@@ -1,0 +1,17 @@
+gone 11 [('dte', 11)]
+  - dte 2025-10-30 12000 not stated < Capacity addition Renewables Storage includes data centers TOTAL >
+  - dte 2025-10-30 2500 not stated < (continues the figure before it)  >
+  - dte 2025-11-07 12000 not stated < Capacity addition Renewables Storage includes data centers TOTAL >
+  - dte 2025-11-07 2500 not stated < (continues the figure before it)  >
+  - dte 2025-12-05 12000 not stated < Capacity addition Renewables Storage includes data centers TOTAL >
+  - dte 2025-12-05 2500 not stated < (continues the figure before it)  >
+  - dte 2026-03-23 1400 under agreement < existing customers Data center opportunities continue to progress >
+  - dte 2026-04-30 1400 asked < earnings Additional data center opportunities above the approved >
+  - dte 2026-05-15 1400 under agreement < (continues the figure before it) agreement with Google Oracle >
+  - dte 2026-07-28 1400 asked < opportunities continue to progress providing significant affordability >
+  - dte 2026-09-28 1400 asked < opportunities continue to progress providing significant affordability >
+new 0
+changed 3 [(('asked', 'under agreement'), 3)]
+  ~ cms 2025-07-31 1000 asked -> under agreement Reached agreement | the company's
+  ~ dte 2026-03-23 1400 asked -> under agreement approved and construction started | the company's
+  ~ dte 2026-05-15 1400 asked -> under agreement approved and construction started | the company's

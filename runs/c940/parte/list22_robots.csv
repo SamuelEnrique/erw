@@ -1,0 +1,3 @@
+host_key,kind,method,url
+scpsc,robots,GET,https://psc.sc.gov/robots.txt
+scpsc,robots,GET,https://dms.psc.sc.gov/robots.txt

@@ -1,0 +1,12 @@
+tests/test_session24103_c925_fetch.py
+tests/test_session24105_c925_rows.py
+tests/test_session24115_c925_table.py
+tests/test_session26002_c940_mends.py
+tests/test_session26007_c940_mends.py
+tests/test_session26008_c940_mends.py
+tests/test_session26009_c940_mends.py
+tests/test_session26010_c940_mends.py
+tests/test_session26011_c940_fetch_event.py
+tests/test_session26020_c940_mend13.py
+tests/test_session26023_c940_settle_dropped.py
+tests/test_session26023_c940_sample_fewest.py

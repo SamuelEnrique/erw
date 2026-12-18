@@ -1,0 +1,50 @@
+changed: exelon 2024-02-21 6000 [not stated] '6' drawn=[]
+changed: exelon 2024-08-01 6000 [not stated] '6' drawn=[]
+changed: exelon 2024-10-30 11000 [asked] '11' drawn=[]
+changed: exelon 2025-02-12 17000 [asked] '17' drawn=[]
+changed: exelon 2025-05-01 16000 [in study] '16' drawn=[]
+changed: exelon 2025-05-01 17000 [asked] '17' drawn=[]
+changed: exelon 2025-05-01 4000 [in study] '4' drawn=[]
+changed: exelon 2025-07-31 5000 [in study] '5' drawn=[]
+changed: exelon 2025-07-31 16000 [in study] '16' drawn=[]
+changed: exelon 2025-11-04 19000 [asked] '19' drawn=[]
+changed: exelon 2025-11-04 18000 [asked] '18' drawn=[]
+changed: exelon 2026-02-12 19000 [under agreement] '19' drawn=[]
+changed: exelon 2026-05-06 18000 [under agreement] '18' drawn=[]
+changed: exelon 2026-05-06 1000 [not stated] '1' drawn=[]
+changed: exelon 2026-07-30 8000 [asked] '8' drawn=[]
+changed: exelon 2026-07-30 11000 [not stated] '11' drawn=[]
+changed: exelon 2026-07-30 2000 [not stated] '2' drawn=[]
+changed: exelon 2026-07-30 25000 [asked] '25' drawn=[]
+changed: exelon 2026-10-30 9000 [asked] '9' drawn=[]
+changed: exelon 2026-10-30 2000 [not stated] '2' drawn=[]
+changed: exelon 2026-10-30 23000 [asked] '23' drawn=[]
+changed: exelon 2026-10-30 11000 [not stated] '11' drawn=[]
+new: pge 2026-02-12 40 [in service] '40' drawn=[(75, 123)]
+new: pge 2026-04-23 4600 [in study] '4.6' drawn=[(68, 120), (70, 120), (82, 124)]
+new: pge 2026-04-23 10000 [asked] '10' drawn=[(70, 120), (73, 121), (78, 124), (83, 124)]
+new: pge 2026-10-22 1800 [not stated] '1.8' drawn=[(71, 120)]
+changed: ppl 2026-11-06 2300 [under agreement] '2.3' drawn=[(70, 120), (74, 122), (83, 124), (84, 124)]
+new 4, changed 23, gone 0; not drawn by any eye read listed: 22
+  not drawn: c925:0c6921513126b4f8
+  not drawn: c925:5d6c17935ac86e5f
+  not drawn: c925:e433cd6bdf3e41d6
+  not drawn: c925:e8766749c45abe3b
+  not drawn: c925:058694975c3a3428
+  not drawn: c925:7573e6ea1f6620b3
+  not drawn: c925:e6075e684f0736b0
+  not drawn: c925:d522316aad30177b
+  not drawn: c925:f7d4643315dc36b0
+  not drawn: c925:3176c8d8a2eeb4a3
+  not drawn: c925:6e3138f9bde2dc4b
+  not drawn: c925:6e70ec106f098991
+  not drawn: c925:7ffbdc747e120e23
+  not drawn: c925:d2f4671fe6b663fc
+  not drawn: c925:59ed84f08004969a
+  not drawn: c925:642df890ba14ba3e
+  not drawn: c925:818b3306002246f2
+  not drawn: c925:e289f6215ae0b604
+  not drawn: c925:21f1e6e820ae6bd3
+  not drawn: c925:3953fb7ffc3c7719
+  not drawn: c925:3c8e3c7cc76a40be
+  not drawn: c925:7a653271207762b9

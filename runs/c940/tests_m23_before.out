@@ -1,0 +1,54 @@
+FFFF                                                                     [100%]
+================================== FAILURES ===================================
+_________ TestMendTwentyThree.test_generation_additions_are_not_load __________
+
+self = <test_session26020_c940_mend13.TestMendTwentyThree testMethod=test_generation_additions_are_not_load>
+
+    def test_generation_additions_are_not_load(self):  # DTE's slides of 30 October 2025 (K15)
+        r, _ = read(find("dte", "2026 - 2032 generation additions", filed="2025-10-30"))
+>       self.assertNotIn("12", r)
+E       AssertionError: '12' unexpectedly found in {'12': {'event_id': 'c925:5399c6840244cfdb', 'event_date': '2025-10-30', 'event_type': 'filing', 'parties': 'DTE Energy Co', 'entity_ids': '', 'mw': '12000', 'status': 'not stated', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/936340/000093634025000219/q325presentationfinalv2-.htm', 'x_parent': 'DTE Energy Co', 'x_parent_cik': '936340', 'x_slug': 'dte', 'x_utility_basis': 'the parent', 'x_state': 'MI', 'x_state_basis': "the parent's one state in EIA-861", 'x_grid': 'MISO', 'x_grid_basis': "the parent's one balancing authority in EIA-861", 'x_value_as_written': '12', 'x_unit_as_written': 'GW', 'x_qualifier': '~', 'x_measure_words': 'Capacity addition Renewables Storage includes data centers TOTAL', 'x_stage_words': '', 'x_stage_basis': '', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0000936340-25-000219', 'x_period': '2025-10-30', 'x_text': 'prose', 'x_load_kind': 'data centers (the words before it)', 'x_whose': "the company's", 'x_sentence_sha1': 'a6365e2625da071ec63afe395938debd4f18f6da', 'x_found_again': 'yes'}, '2.5': {'event_id': 'c925:c495c46b72aa305d', 'event_date': '2025-10-30', 'event_type': 'filing', 'parties': 'DTE Energy Co', 'entity_ids': '', 'mw': '2500', 'status': 'not stated', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/936340/000093634025000219/q325presentationfinalv2-.htm', 'x_parent': 'DTE Energy Co', 'x_parent_cik': '936340', 'x_slug': 'dte', 'x_utility_basis': 'the parent', 'x_state': 'MI', 'x_state_basis': "the parent's one state in EIA-861", 'x_grid': 'MISO', 'x_grid_basis': "the parent's one balancing authority in EIA-861", 'x_value_as_written': '2.5', 'x_unit_as_written': 'GW', 'x_qualifier': '~', 'x_measure_words': '(continues the figure before it) ', 'x_stage_words': '', 'x_stage_basis': '', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0000936340-25-000219', 'x_period': '2025-10-30', 'x_text': 'prose', 'x_load_kind': 'large load; the sentence names data centers', 'x_whose': "the company's", 'x_sentence_sha1': 'a6365e2625da071ec63afe395938debd4f18f6da', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:210: AssertionError
+________ TestMendTwentyThree.test_reached_agreement_is_under_agreement ________
+
+self = <test_session26020_c940_mend13.TestMendTwentyThree testMethod=test_reached_agreement_is_under_agreement>
+
+    def test_reached_agreement_is_under_agreement(self):  # CMS's slides of 31 July 2025 (K32)
+        r, _ = read(find("cms", "Reached agreement with large data center", filed="2025-07-31"))
+>       self.assertEqual(r["1"]["status"], "under agreement")
+E       AssertionError: 'asked' != 'under agreement'
+E       - asked
+E       + under agreement
+
+tests\test_session26020_c940_mend13.py:214: AssertionError
+_______ TestMendTwentyThree.test_the_approved_agreement_beside_a_figure _______
+
+self = <test_session26020_c940_mend13.TestMendTwentyThree testMethod=test_the_approved_agreement_beside_a_figure>
+
+    def test_the_approved_agreement_beside_a_figure(self):  # DTE's slides of 23 March 2026
+        r, _ = read(find("dte", "(above the approved 1.4 GW Oracle agreement)", filed="2026-03-23"))
+>       self.assertEqual(r["1.4"]["status"], "under agreement")
+E       AssertionError: 'asked' != 'under agreement'
+E       - asked
+E       + under agreement
+
+tests\test_session26020_c940_mend13.py:222: AssertionError
+________ TestMendTwentyThree.test_the_stage_of_the_figures_own_bullet _________
+
+self = <test_session26020_c940_mend13.TestMendTwentyThree testMethod=test_the_stage_of_the_figures_own_bullet>
+
+    def test_the_stage_of_the_figures_own_bullet(self):  # DTE's slides of 23 March 2026 (K19)
+        r, _ = read(find("dte", "1.4 GW Oracle data center (in plan) approved and construction started", filed="2026-03-23"))
+>       self.assertEqual(r["1.4"]["status"], "under agreement")
+E       AssertionError: 'asked' != 'under agreement'
+E       - asked
+E       + under agreement
+
+tests\test_session26020_c940_mend13.py:218: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyThree::test_generation_additions_are_not_load
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyThree::test_reached_agreement_is_under_agreement
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyThree::test_the_approved_agreement_beside_a_figure
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyThree::test_the_stage_of_the_figures_own_bullet
+4 failed, 31 deselected in 0.29s

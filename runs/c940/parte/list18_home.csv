@@ -1,0 +1,3 @@
+host_key,kind,method,url
+orpuc,home,GET,https://www.oregon.gov/puc/
+wypsc,home,GET,https://psc.wyo.gov/

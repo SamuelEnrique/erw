@@ -1,0 +1,26 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+_____ TestMendFortyFour.test_data_centers_named_nearest_before_the_figure _____
+
+self = <test_session26020_c940_mend13.TestMendFortyFour testMethod=test_data_centers_named_nearest_before_the_figure>
+
+    def test_data_centers_named_nearest_before_the_figure(self):  # Pinnacle West's slides of 12 January 2022
+        r, _ = read(find("pinnacle", "manufacturing facility in Casa Grande Data centers are projected", filed="2022-01-12"))
+>       self.assertTrue(r["640"]["x_load_kind"].startswith("data centers (the words before it"))
+E       AssertionError: False is not true
+
+tests\test_session26020_c940_mend13.py:476: AssertionError
+__________ TestMendFortyFour.test_other_load_an_exclusion_leaves_out __________
+
+self = <test_session26020_c940_mend13.TestMendFortyFour testMethod=test_other_load_an_exclusion_leaves_out>
+
+    def test_other_load_an_exclusion_leaves_out(self):
+        import large_load_rows as R
+>       self.assertTrue(R.load_kind("", " committed data center pipeline, as of Q4 2025 (excludes other large load)", "", "").startswith("data centers (the words after it)"))
+E       AssertionError: False is not true
+
+tests\test_session26020_c940_mend13.py:480: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendFortyFour::test_data_centers_named_nearest_before_the_figure
+FAILED tests/test_session26020_c940_mend13.py::TestMendFortyFour::test_other_load_an_exclusion_leaves_out
+2 failed, 81 deselected in 0.29s

@@ -1,0 +1,24 @@
+cols ['event_id', 'event_date', 'event_type', 'parties', 'entity_ids', 'mw', 'status', 'source', 'source_url', 'x_parent', 'x_parent_cik', 'x_slug']
+event_id repeated: 0
+same filing, sentence, figure, stage repeated: 40
+   ('', '', '6', 'GW', 'not stated')
+   ('', '', '16', 'GW', 'in study')
+   ('', '', '17', 'GW', 'asked')
+   ('', '', '11', 'GW', 'not stated')
+   ('', '', '2', 'GW', 'not stated')
+   ('', '', '9', 'GW', 'not stated')
+   ('', '', '2190', 'MW', 'under agreement')
+   ('', '', '1480', 'MW', 'under agreement')
+   ('', '', '4085', 'MW', 'under agreement')
+   ('', '', '275', 'MW', 'under agreement')
+same filing, MW, stage, utility (any sentence): 88 groups; 128 extra rows
+
+by document: groups 50 extra rows 55
+groups with a sentence repeated (same sentence, same figure twice): 23
+by reader: Counter({'runs/c925/large_load_rows.py': 25, 'runs/c900/sec_pipe/fe_pipeline.py (chain': 18, 'runs/c900/pge_slides.py (chain 900), war': 5, 'runs/c925/large_load_rows.py (a figure o': 2})
+   aep 2025-07-30 24000 under agreement 2 ['24', '24']
+   aep 2025-10-29 28000 under agreement 2 ['28', '28']
+   ameren 2026-11-06 2800 under agreement 2 ['2.8', '2.8']
+   brighthorizon 2025-11-05 3000 asked 2 ['3', '3']
+   brighthorizon 2026-02-04 3000 asked 2 ['3', '3']
+   brighthorizon 2026-02-04 600 asked 2 ['600', '600']

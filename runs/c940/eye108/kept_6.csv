@@ -1,0 +1,7 @@
+n,event_id,slug,filed,mw,status,parties,state,measure,verdict,note
+1,c925:e433cd6bdf3e41d6,exelon,2024-10-30,11000,asked,Exelon Corp,,identified potential data center growth,right,'11+ GW of identified potential data center growth within Exelon's service territory'
+2,c925:e289f6215ae0b604,exelon,2026-07-30,25000,asked,Exelon Corp,,future pipeline,right,'Future Pipeline ~25 GW' (ComEd ~17 GW and MidAtlantic ~8 GW beside it)
+3,c925:3b4eba7b01ccc8a6,northwestern,2025-07-31,400,asked,NorthWestern Energy Group Inc,MT,beginning in early with growth of up to,right,"'growth of up to 400 megawatts or more by 2030', data centers in Montana"
+4,c925:44928f4a390a559f,northwestern,2026-07-30,1500,under agreement,NorthWestern Energy Group Inc,,in late with growth of up to approximately,not sure,Q4: development agreements; no state in the sentence
+5,c925:358d1ab8f68902a1,northwestern,2026-11-05,1250,under agreement,NorthWestern Energy Group Inc,,in late with growth of up to approximately,not sure,Q4: development agreements; no state in the sentence
+6,c925:1b7605202eae05bb,firstenergy,2026-10-27,6000,asked,FirstEnergy Corp,WV,WV Pipeline demand increased x to,right,'WV Pipeline demand increased ~6x to ~6 GW'

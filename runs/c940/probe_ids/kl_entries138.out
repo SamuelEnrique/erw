@@ -1,0 +1,78 @@
+E6 wec 2026-11-06 3,200: entry says large load; data centers not named; rows 1
+    86c49e22f6ed0613 8-K 2026-11-06 3200 MW status=not stated [] state=WI kind=large load; data centers not named in the sen whose=the company's util=WEC Energy Group Inc
+E6 wec 2026-12-04 1,300: entry says large load; data centers not named; rows 1
+    a323b6dd9fd365da 8-K 2026-12-04 1300 MW status=not stated [] state=WI kind=large load; data centers not named in the sen whose=the company's util=WEC Energy Group Inc
+E6 evergy 2026-11-05 1.4: entry says large load; data centers not named; rows 1
+    fa79d60566023f46 8-K 2026-11-05 1400 gigawatt status=asked [letter of intent] state= kind=large load; data centers not named in the sen whose=the company's util=Evergy Inc
+E9 sempra 2025-03-03 3: entry says one row for the crypto and utility 3 GW; rows 1
+    410807efaf450ba5 8-K 2025-03-03 3000 GW status=asked [Requests] state=TX kind=not data centers (the label right before it:  whose=the company's util=Oncor Electric Delivery
+E11 brighthorizon 2026-02-04 600: entry says the copy with no stage is a repeat (no row) since mend 103; rows 2
+    ea3cc4a022f31f6c 8-K 2026-02-04 600 MW status=asked [pipeline] state=WY kind=data centers (the words after it) whose=the company's util=Bright Horizon Energy Corp (Bl
+    99a362c2ead24e8e 8-K 2026-02-04 600 MW status=asked [pipeline] state= kind=data centers (the words after it) whose=the company's util=Bright Horizon Energy Corp (Bl
+E14 sempra 2024-08-06 15: entry says asked; rows 1
+    e1c843455283c2c0 8-K 2024-08-06 15000 GW status=asked [requests] state=TX kind=data centers (the words before it) whose=the company's util=Oncor Electric Delivery
+E14 cms 2025-10-30 900: entry says asked, whose not said; rows 1
+    ed1b292daada57fe 8-K 2025-10-30 900 MW status=asked [Pipeline] state=MI kind=data centers (the words before it) whose=the company's util=CMS Energy Corp
+E15 coned 2026-11-05 47: entry says a row; rows 1
+    4356a4fa5810041d 8-K 2026-11-05 47 MW status=not stated [] state= kind=not data centers (the text read before it: El whose=the company's util=Consolidated Edison Inc
+E15 coned 2026-11-05 50: entry says no row; rows 0
+E15 coned 2026-11-05 166: entry says no row; rows 0
+E16 firstenergy 2024-11-08 17,500: entry says data centers; rows 1
+    532cb8f5a27a2b8d 8-K 2024-11-08 17500 MW status=in study [studies] state= kind=data centers (the words after it) whose=the company's util=FirstEnergy Corp
+E16 firstenergy 2024-11-08 30,000: entry says data centers; rows 1
+    b460a058bcd72d5d 8-K 2024-11-08 30000 MW status=in study [studies] state=OH kind=data centers (the words after it) whose=the company's util=FirstEnergy Corp
+E20 sempra 2026-02-26 5: entry says a row since mend 97: asked, TX, not data centers; rows 1
+    7ca9d12d5b4e1d73 8-K 2026-02-26 5000 GW status=asked [Active Requests Load] state=TX kind=not data centers (the label right before it:  whose=the company's util=Oncor Electric Delivery
+E21 firstenergy 2026-07-28 6.4: entry says state no longer WV since mend 101; rows 2
+    993bec6ca7145fd6 8-K 2026-07-28 6400 GW status=under agreement [contracted] state= kind=large load; the sentence names data centers whose=the company's util=FirstEnergy Corp
+    4e112c7d5919725c 8-K 2026-07-28 6400 GW status=under agreement [Contracted] state= kind=large load; the text read before it names dat whose=the company's util=FirstEnergy Corp
+E22 firstenergy 2026-10-27 6: entry says a row since mend 131; rows 1
+    1b7605202eae05bb 8-K 2026-10-27 6000 GW status=asked [Pipeline] state=WV kind=large load; the sentence names data centers whose=the company's util=FirstEnergy Corp
+E24 centerpoint 2026-04-23 7.5: entry says the filing's date; rows 1
+    0581e8fbdd374c30 8-K 2026-04-23 7500 GWs status=under agreement [Committed] state= kind=large load; the sentence names data centers whose=the company's util=CenterPoint Energy Inc
+E25 brighthorizon 2026-02-04 600: entry says asked, from the sentence before; rows 2
+    ea3cc4a022f31f6c 8-K 2026-02-04 600 MW status=asked [pipeline] state=WY kind=data centers (the words after it) whose=the company's util=Bright Horizon Energy Corp (Bl
+    99a362c2ead24e8e 8-K 2026-02-04 600 MW status=asked [pipeline] state= kind=data centers (the words after it) whose=the company's util=Bright Horizon Energy Corp (Bl
+E28 sempra 2026-08-06 17: entry says in study; rows 3
+    e71ae51044b90827 8-K 2026-08-06 17000 GW status=in study [studied] state=TX kind=large load; data centers not named in the sen whose=the company's util=Oncor Electric Delivery
+    959f2c226451e8a8 8-K 2026-08-06 17000 gigawatts status=in study [studied] state=TX kind=large load; data centers not named in the sen whose=the company's util=Oncor Electric Delivery
+    3433f3fffc11bf3b 8-K 2026-08-06 17000 GW status=in study [Studied] state=TX kind=large load; data centers not named in the sen whose=the company's util=Oncor Electric Delivery
+E28 centerpoint 2026-07-28 4: entry says asked; rows 1
+    6371f7cd31c2fb49 8-K 2026-07-28 4000 GWs status=asked [Eligible] state=TX kind=large load; data centers not named in the sen whose=the company's util=CenterPoint Energy Inc
+E29 ppl 2026-11-06 2.3: entry says PPL Corp's, KY, since mend 123; rows 1
+    4bfff75ba588c936 8-K 2026-11-06 2300 GW status=under agreement [signed reimbursement agreements] state=KY kind=large load; the text read before it names dat whose=the company's util=PPL Corp
+E30 nextera 2026-05-18 15: entry says state from elsewhere on its slide; rows 1
+    e6e5abf981a7033d 8-K 2026-05-18 15000 GW status=not stated [] state=VA kind=large load; the sentence names data centers whose=the company's util=NextEra Energy Inc
+E35 nisource 2026-02-11 2,400: entry says no row; rows 0
+E35 nisource 2025-10-29 2,400: entry says a row; rows 1
+    4ef9277ff917b27d 10-Q 2025-10-29 2400 MW status=under agreement [Data Center Contract] state=IN kind=large load; the sentence names data centers whose=the company's util=Northern Indiana Pub Serv Co
+E36 cleco 2026-08-07 430: entry says no row; rows 0
+E37 sempra 2026-11-05 4: entry says one row of the two 4 GW; rows 2
+    3bc60560af8658ee 8-K 2026-11-05 4000 gigawatts status=asked [requests] state=TX kind=not data centers (the words after it: crypto) whose=the company's util=Oncor Electric Delivery
+    92f755adb10d8a0e 8-K 2026-11-05 4000 GW status=asked [requests] state=TX kind=not data centers (the label right before it:  whose=the company's util=Oncor Electric Delivery
+E38 firstenergy 2026-10-27 19: entry says asked, with negotiations; rows 1
+    b5ecbd16c92ff2bf 8-K 2026-10-27 19000 GW status=asked [negotiations] state= kind=large load; the sentence names data centers whose=the company's util=FirstEnergy Corp
+E38 firstenergy 2026-10-27 4: entry says asked; rows 2
+    11d6f5c9a77746bc 8-K 2026-10-27 4000 gigawatts status=asked [negotiations] state= kind=large load; data centers not named in the sen whose=the company's util=FirstEnergy Corp
+    4e70c6c6650f942b 8-K 2026-10-27 4000 GW status=asked [Pipeline] state= kind=large load; the sentence names data centers whose=the company's util=FirstEnergy Corp
+E40 aes 2024-08-01 1.2: entry says not stated; rows 2
+    750d846f538f4b1b 10-Q 2024-08-01 1200 GW status=not stated [] state= kind=data centers (the words after it) whose=the company's util=AES Corp
+    36d2d1449b5c6602 8-K 2024-08-01 1200 GW status=under agreement [Signed agreements] state= kind=data centers (the words after it) whose=the company's util=AES Corp
+E41 brighthorizon 2022-08-03 75: entry says under agreement, crypto mining; rows 1
+    e3953af2d1e8c75c 8-K 2022-08-03 75 megawatts status=under agreement [customer agreement] state=WY kind=not data centers (the figure it continues) whose=the company's util=Cheyenne Light Fuel & Power
+E42 aes None 390: entry says not stated, three filings; rows 3
+    306ed9b80afd70eb 10-Q 2026-05-05 390 MW status=not stated [] state=IN kind=large load; data centers not named in the sen whose=the company's util=AES Indiana
+    d16c72079121aac1 10-Q 2026-08-04 390 MW status=not stated [] state=IN kind=large load; data centers not named in the sen whose=the company's util=AES Indiana
+    9e3f9d1afeb1d0fb 10-Q 2026-11-03 390 MW status=not stated [] state=IN kind=large load; data centers not named in the sen whose=the company's util=AES Indiana
+E43 nextera 2026-10-21 16.5: entry says under agreement; rows 1
+    b95f35869f67adb3 8-K 2026-10-21 16500 GW status=under agreement [signed definitive agreements] state= kind=large load; data centers not named in the sen whose=the company's util=NextEra Energy Inc
+E44 centerpoint 2026-04-23 8: entry says under agreement beside committed load; not stated where expected; rows 2
+    49673432cd109f4f 8-K 2026-04-23 8000 gigawatts status=not stated [] state=TX kind=data centers (the words after it) whose=the company's util=CenterPoint Houston Electric
+    f46a56b5a237ecaa 8-K 2026-04-23 8000 GWs status=not stated [] state= kind=data centers (the words after it) whose=the company's util=CenterPoint Energy Inc
+E45 centerpoint 2026-07-28 13: entry says asked; 3, 9 and 11 GW no row; rows 1
+    83ac84fbb24b2f52 8-K 2026-07-28 13000 GWs status=asked [Eligible] state=TX kind=large load; data centers not named in the sen whose=the company's util=CenterPoint Energy Inc
+E45 centerpoint 2026-07-28 3: entry says no row (or a row on table137 as noted); rows 1
+    cf88540d4aa50cb2 8-K 2026-07-28 3000 GWs status=asked [eligible] state=TX kind=large load; data centers not named in the sen whose=the company's util=CenterPoint Energy Inc
+E46 firstenergy 2025-07-30 14,365: entry says not stated; rows 1
+    5a95dfbc2a3978d2 8-K 2025-07-30 14365 MW status=not stated [] state= kind=large load; the sentence names data centers whose=the company's util=FirstEnergy Corp
+E46 firstenergy 2025-07-30 5,650: entry says not stated; rows 0

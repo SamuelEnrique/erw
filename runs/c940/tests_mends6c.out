@@ -1,0 +1,57 @@
+FF..F....                                                                [100%]
+================================== FAILURES ===================================
+__________ TestStages.test_next_bullet_with_a_figure_is_another_item __________
+
+self = <test_session26009_c940_mends.TestStages testMethod=test_next_bullet_with_a_figure_is_another_item>
+
+    def test_next_bullet_with_a_figure_is_another_item(self):  # FirstEnergy's slides of 8 November 2024 (eye4 K22)
+        r, _ = read(find("firstenergy", "2024 Data Center Peak load 160MW+", filed="2024-11-08"))
+>       self.assertNotEqual(r["160"]["status"], "in study")
+E       AssertionError: 'in study' == 'in study'
+
+tests\test_session26009_c940_mends.py:47: AssertionError
+____________________ TestStages.test_under_agreement_words ____________________
+
+self = <test_session26009_c940_mends.TestStages testMethod=test_under_agreement_words>
+
+    def test_under_agreement_words(self):
+        r, _ = read(find("firstenergy", "Over 7GWs of projected data center demand through 2033, with over 2GWs", filed="2024-11-08"))  # eye4 K16
+        self.assertEqual(r["2"]["status"], "under agreement")
+        self.assertTrue(r["7"]["x_measure_words"].startswith("(a total; the parts given beside it are rows of their own)"))
+        r, _ = read(find("aep", "With 15 gigawatts (GW) of new load commitments signed", filed="2026-10-28"))  # eye4 K27
+        self.assertEqual(r["15"]["status"], "under agreement")
+        r, _ = read(find("tep", "we reached an agreement to serve a data center campus", filed="2025-08-01"))  # eye4 K52
+>       self.assertEqual(r["300"]["status"], "under agreement")
+E       AssertionError: 'asked' != 'under agreement'
+E       - asked
+E       + under agreement
+
+tests\test_session26009_c940_mends.py:43: AssertionError
+___________________ TestNotLoad.test_reduced_by_is_a_change ___________________
+
+self = <test_session26009_c940_mends.TestNotLoad testMethod=test_reduced_by_is_a_change>
+
+    def test_reduced_by_is_a_change(self):  # Portland's slides of 26 July 2024 (eye4 K21)
+>       _, s = read(find("portland", "reduced electricity demand by 109 MW", filed="2024-07-26"))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_session26009_c940_mends.py:65: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+slug = 'portland', needle = 'reduced electricity demand by 109 MW'
+filed = '2024-07-26'
+
+    def find(slug, needle, filed=None):
+        for ln in open(os.path.join(C925, "extract", slug + ".jsonl"), encoding="utf-8"):
+            rec = json.loads(ln)
+            if needle in rec["sentence"] and (filed is None or rec["filed"] == filed):
+                return rec
+>       raise AssertionError(f"{slug}: no sentence holds {needle!r}")
+E       AssertionError: portland: no sentence holds 'reduced electricity demand by 109 MW'
+
+tests\test_session26009_c940_mends.py:24: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26009_c940_mends.py::TestStages::test_next_bullet_with_a_figure_is_another_item
+FAILED tests/test_session26009_c940_mends.py::TestStages::test_under_agreement_words
+FAILED tests/test_session26009_c940_mends.py::TestNotLoad::test_reduced_by_is_a_change
+3 failed, 6 passed in 0.31s

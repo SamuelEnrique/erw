@@ -1,0 +1,24 @@
+n,event_id,slug,filed,mw,stage_words_near,verdict,note
+1,c925:581aa1661a44e987,aep,2025-07-30,24000,agreements commitments,not right,customer agreements: under agreement; mend 21
+2,c925:ec0d435c6b6669aa,aep,2025-07-30,24000,agreements,not right,same; mend 21
+3,c925:6c296686d8086fd6,aes,2022-02-28,2000,signed,not right,"generation sold (AES), not load; a known limit"
+4,c925:d3b1169618f8e232,aes,2024-10-31,1200,construction,not right,"generation projects built (AES), not load; not mended"
+5,c925:b6bd159fc19157b5,aes,2025-11-04,1600,signed,not right,"renewable PPAs with data centers (AES): generation sold, not load; not mended"
+6,c925:2e5c2ebd519a95cc,brighthorizon,2026-08-05,1800,agreements,right,"not stated holds (a forecast, a projection or a slide's figure with no stage of its own)"
+7,c925:069a47a254500ed0,centerpoint,2026-10-27,11000,energization,right,"not stated holds (a forecast, a projection or a slide's figure with no stage of its own)"
+8,c925:2c5606d8023340e9,centerpoint,2026-10-27,12000,energization,right,"not stated holds (a forecast, a projection or a slide's figure with no stage of its own)"
+9,c925:4953bd10f9a459bb,centerpoint,2026-10-27,3000,energization,right,"not stated holds (a forecast, a projection or a slide's figure with no stage of its own)"
+10,c925:9877faedbe8173fb,centerpoint,2026-10-27,8000,energization,right,"not stated holds (a forecast, a projection or a slide's figure with no stage of its own)"
+11,c925:915f3203b5c3df5f,cms,2026-04-28,660,online signed,right,"not stated holds (a forecast, a projection or a slide's figure with no stage of its own)"
+12,c925:2855fb5988f9447b,exelon,2024-08-01,100,interconnection,not right,"what substations accommodate (Exelon), not load; not mended"
+13,c925:545bdd14ffda050c,firstenergy,2024-11-08,4000,agreement studies,right,"not stated holds (a forecast, a projection or a slide's figure with no stage of its own)"
+14,c925:a559de42df3f0b83,firstenergy,2024-11-08,160,studies,right,"not stated holds (a forecast, a projection or a slide's figure with no stage of its own)"
+15,c925:ab02b4744cb0a56a,firstenergy,2024-11-08,70,studies,right,"not stated holds (a forecast, a projection or a slide's figure with no stage of its own)"
+16,c925:ced9fbfcf227bada,firstenergy,2024-11-08,3000,agreement studies,right,"not stated holds (a forecast, a projection or a slide's figure with no stage of its own)"
+17,c925:1c1bf528fb6fd2be,nextera,2025-07-23,1000,serving,not right,"renewables serving hyperscalers (NextEra Energy Resources): generation, not load; not mended"
+18,c925:c7d68a935c3ae0d6,nisource,2026-10-28,788,commitment contract,not right,a named contract: under agreement; mend 21
+19,c925:851cd41c536dbf7f,northwestern,2025-02-13,50,agreement letter of intent,not right,growth pair: the Letter of Intent's stage; mend 21
+20,c925:1e00698e7bd0e7d3,northwestern,2025-03-25,50,agreement letter of intent,not right,same; mend 21
+21,c925:8ba2d27ae5b4ece6,northwestern,2025-06-05,50,agreement letter of intent,not right,same; mend 21
+22,c925:e2a76702643cb044,northwestern,2025-09-03,50,agreement letter of intent,not right,same; mend 21
+23,c925:a044a464c4bb654f,sempra,2026-02-26,3000,requests,right,"not stated holds (a forecast, a projection or a slide's figure with no stage of its own)"

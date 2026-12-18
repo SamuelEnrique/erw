@@ -1,0 +1,38 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+________ TestMendThirtyFive.test_a_customers_load_growing_to_a_figure _________
+
+self = <test_session26020_c940_mend13.TestMendThirtyFive testMethod=test_a_customers_load_growing_to_a_figure>
+
+    def test_a_customers_load_growing_to_a_figure(self):  # Con Edison's release of 5 November 2026
+        r, _ = read(find("coned", "Port Authority Bus Terminal, growing from 5 to 47 MW", filed="2026-11-05"))
+>       self.assertEqual(r["47"]["status"], "not stated")
+E       AssertionError: 'asked' != 'not stated'
+E       - asked
+E       + not stated
+
+tests\test_session26020_c940_mend13.py:397: AssertionError
+___________ TestMendThirtyFive.test_term_sheet_in_the_parent_bullet ___________
+
+self = <test_session26020_c940_mend13.TestMendThirtyFive testMethod=test_term_sheet_in_the_parent_bullet>
+
+    def test_term_sheet_in_the_parent_bullet(self):  # DTE's slides of 16 December 2024
+        r, _ = read(find("dte", "Anticipated load ramping up to 1.4 GW", filed="2024-12-16"))
+>       self.assertEqual((r["1.4"]["status"], r["110"]["status"]), ("asked", "under agreement"))
+E       AssertionError: Tuples differ: ('not stated', 'under agreement') != ('asked', 'under agreement')
+E       
+E       First differing element 0:
+E       'not stated'
+E       'asked'
+E       
+E       - ('not stated', 'under agreement')
+E       ?   ^^^^ ^^^
+E       
+E       + ('asked', 'under agreement')
+E       ?   ^ ^
+
+tests\test_session26020_c940_mend13.py:393: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtyFive::test_a_customers_load_growing_to_a_figure
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtyFive::test_term_sheet_in_the_parent_bullet
+2 failed, 65 deselected in 0.29s

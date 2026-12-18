@@ -1255,3 +1255,624 @@ Window 3 lands nothing and posts nothing. One branch of documents, stills and fi
 | C920-29 | `wip/c920-yearend` at 9ad1b13f3 (245 files against origin/main at 4066912bd, about 4.6 MB: the answers' CSV, Python and Stata files, the readers' answers and 12 film specs; no film or still. origin/main 4066912bd was merged into the branch at 9ad1b13f3, cleanly, and C920-28's head 3c2729ef7 is already in main. Per chain 900's request this row is on the branch only, and this window took no snapshots; the one later commit adds only this row) | Parts BV to BX answered (q1421 to q1480), rounds Y72 to Y74, and the specs of the findings they kept. Each part has its `questions_XX.md`, `build_XX.py`, `answersXX.json`, `count_csv_XX.py`, `count_check_XX.txt` and its twenty answers (CSV, Python, Stata) in `docs/state/c920/`: BV (q1421 to q1440, 785 figures, 0 differ), BW (q1441 to q1460, 577) and BX (q1461 to q1480, 507), every one 0 differ. Each set of questions was written before any table was opened for it; route 2 was committed before route 1; each refusal is by name with what its table holds (q1434, q1443), and q1470 is answered in part by name (the summary of ERCOT's queue holds no withdrawals). Rounds Y72 to Y74 (`docs/reviews/yearend-2026-12-15/preregistered_y72.md` to `_y74.md`, `batch72.md` to `batch74.md`, `round_y72.md` to `round_y74.md`, the readers' answers in `answers/`): every round valid, no candidate surviving R0. Kept for the trade: Y80 and Y81 (round Y72), Y82 (round Y73), Y83 to Y85 (round Y74); round Y74's T3 (California's December imports) died on a fault a reader suspected and a second publisher confirms (CAISO's imports column at half of EIA-930's net imports in December 2026), and q1462's answer says so. Every kept finding's faults were checked against the tables before it was kept, and each round's record says which changed its words. Specs: `docs/state/c920/posts/build_specs_bv.py`, `_bw.py` and `_bx.py`, with their `specs_check_*.txt` (26, 32 and 95 checks, 0 differ), and 12 specs in `motion/specs/posts/c920/`. Their stills and films wait for the render gate. `docs/state/c920/candidates.md` and `docs/state/progress_c920.md` brought up to date. Nothing under site/, warehouse/, tests/, scripts/ or motion/src/; no figure on a live page changes. | The tree-walking test files (those with `os.walk` or `rglob`, 66) on the branch in `erw-w3` at 9ad1b13f3, `OPENBLAS_NUM_THREADS=1`: 937 pass, 32 skipped, 5 fail, the same five as C920-1 to C920-28 (`test_session161`, two in `test_session8410`, two in `test_session8430`), none in a file this branch changes; tests 78 and 103: 28 pass, 6 skipped. `warehouse/held_public.py --only docs/state/c920`: nothing new. | superseded by C920-30: not landed; held_public found 12 figures of irena_capacity_annual (internal, the same national statistics as Eurostat) in docs/state/c920/answers/q1425.csv (landing AH stopped 08:06 UTC 17 December); C920-30 trims the file |
 | C920-30 | `wip/c920-yearend` at c954bcab2 (246 files against origin/main at 4066912bd, about 5.1 MB: C920-29's files with q1425 mended, and this file's row C920-29; no film or still. The branch holds origin/main 4066912bd (merged at 9ad1b13f3), and C920-28's head 3c2729ef7 is already in main. Per chain 900's request this row is on the branch only, and this window took no snapshots; the one later commit adds only this row) | Replaces C920-29 (left as it stands), after chain 900's held_public find: `docs/state/c920/answers/q1425.csv` listed every EU country's solar capacity for each year from 2010 to 2024 (Eurostat, public), and runs of Belgium's and Germany's match the series of an internal table through a shared source. q1425.csv now lists each country's solar capacity for 2019, 2023 and 2024 only (the years the sentence and the posts use; the EU's total every year); both routes give the countries counted each year (`list_<year>`), so the counts are unchanged and recounted: BV 798 figures, 0 differ; `build_specs_bv.py` 44 checks, 0 differ, the four specs byte for byte as before. The rest is C920-29's: Parts BV to BX answered (q1421 to q1480: 798, 577 and 507 figures, 0 differ), rounds Y72 to Y74, Y80 to Y85 kept, and 12 specs in `motion/specs/posts/c920/` (`build_specs_bv.py`, `_bw.py`, `_bx.py`: 44, 32 and 95 checks, 0 differ); their stills and films wait for the render gate. Nothing under site/, warehouse/, tests/, scripts/ or motion/src/; no figure on a live page changes. | `warehouse/held_public.py --tables C:/Users/Shared/Documents/erw/warehouse/output --only docs/state/c920,docs/reviews/yearend-2026-12-15,motion/specs` at c954bcab2: nothing new (146 tables read). The tree-walking test files (those with `os.walk` or `rglob`, 66) at c954bcab2, `OPENBLAS_NUM_THREADS=1`: 937 pass, 32 skipped, 5 fail, the same five as C920-1 to C920-29 (`test_session161`, two in `test_session8410`, two in `test_session8430`), none in a file this branch changes; tests 78 and 103: 28 pass, 6 skipped. | landed: landing AH, merge `03c5aa069` (run 50009081398, checks passed 08:45 UTC 17 December), Vercel success 08:49, 0 differences on the 29 pages |
 | C920-31 | `wip/c920-yearend` at 42024b826 (89 files against origin/main at 03c5aa069, about 2.1 MB; no film or still. The branch holds origin/main 03c5aa069 and chain 900's `wip/c900-land39` at 6222ca54e (this file's C920-30 mark), merged at 42024b826. Per chain 900's request this row is on the branch only, and this window took no snapshots; the one later commit adds only this row) | The chain's last row, by Samuel's word of 17 December passed on by chain 900 (the chain ends after q1500). Part BY answered (q1481 to q1500: `docs/state/c920/questions_by.md`, `answers/q1481` to `q1500` in CSV, Python and Stata, `answersBY.json`, `build_by.py` and `count_csv_by.py`: 461 figures, 0 differ), round Y75 (`docs/reviews/yearend-2026-12-15/batch75.md`, `preregistered_y75.md`, `round_y75.md` and the nine readers' answers), findings Y86 to Y88 kept for the trade in `candidates.md`, and 6 specs in `motion/specs/posts/c920/` (`build_specs_by.py`, 86 checks, 0 differ); their stills and films are not rendered. The review page `docs/reviews/review-2026-12-15-yearend-findings.md` brought up to date: items 103 to 164 (findings Y27 to Y88, rounds Y38 to Y75) and six rulings. `docs/state/progress_c920.md` ends the chain. Nothing under site/, warehouse/, tests/, scripts/ or motion/src/; no figure on a live page changes. | `warehouse/held_public.py --tables C:/Users/Shared/Documents/erw/warehouse/output --only docs/state/c920,docs/reviews/yearend-2026-12-15,docs/reviews/review-2026-12-15-yearend-findings.md,motion/specs` at 42024b826: nothing new (146 tables read). The tree-walking test files (those with `os.walk` or `rglob`, 66) at 42024b826, `OPENBLAS_NUM_THREADS=1`: 937 pass, 32 skipped, 5 fail, the same five as C920-1 to C920-30 (`test_session161`, two in `test_session8410`, two in `test_session8430`), none in a file this branch changes; tests 78 and 103: 28 pass, 6 skipped. | landed: landing AI, merge `c4504b9b3` (run 50016656874, checks passed 09:45 UTC 17 December), Vercel success 09:49, 0 differences on the 29 pages; the last row of chain 920, which ends here (Samuel's word of 17 December, 00:40 PST) |
+
+## Chain 925 (portable laptop, the large-load dataset): one ask of chain 900, not a landing (session 24104, 15 December 2026)
+
+**C925-1, an ask (one command on the data machine; no data lock, nothing written under `warehouse/`).** The portable
+laptop holds no SEC contact string (`SEC_USER_AGENT`, the SEC's form "a name and a contact address", kept only in the
+data machine's `.env`), and Samuel's address is not put in a request from this laptop without his word here. With a
+generic client name, www.sec.gov answered 403 (about 10:38 UTC) and is not asked again from here; data.sec.gov's submissions
+lists answered, so the work list is built (`runs/c925/filings_worklist.csv`: 52 parents, 1,071 filings from
+1 January 2024, `docs/state/c925/utility_list.csv`). Part B's documents can be read only on the data machine. Please,
+when the lock and the demo allow, from a worktree of the branch:
+
+```
+git fetch origin wip/c925-large-load
+git worktree add ../erw-c925f origin/wip/c925-large-load
+cd ../erw-c925f
+copy ..\<main checkout>\.env .env
+..\<main checkout>\.venv\Scripts\python.exe -I runs/c925/sec_fetch.py > runs/c925/sec_fetch.out 2>&1 & echo exit=%ERRORLEVEL%
+git add -f runs/c925/extract runs/c925/sec_fetch.out
+git commit -m "Chain 925: SEC filings' large-load sentences, fetched on the data machine (C925-1)"
+git push origin HEAD:wip/c925-extract
+```
+
+- What it asks: about 1,800 to 2,500 requests to the SEC through `warehouse/connectors/sec_edgar.py`'s own `Client`
+  (the contact string, a quarter of a second apart, 429 and 503 waited out): each 10-Q, 10-K, 20-F and 40-F's primary
+  document, and each earnings 8-K's index and its exhibits 99 (release, slides), largest parents first. A stopped run
+  is started again with the same command and asks only what it lacks.
+- What it keeps: each document's text, gzipped, in `runs/c925/raw/` (not in git, stays on the machine). What goes to
+  git: `runs/c925/extract/manifest.csv` (every document, its address, status, bytes and sha256) and one
+  `<slug>.jsonl` a parent (each sentence that names data-center or large load beside a MW or GW figure, with its
+  filing). Tested with a client that serves fixed bytes (`tests/test_session24103_c925_fetch.py`, 5 tests).
+- Chain 925 reads `wip/c925-extract` from this laptop and writes the rows; the table itself is a later row here.
+- **Since 11:05 UTC (session 24110) the work list holds 1,197 filings**: 126 of 12 operating companies that file their
+  own 10-Q and 10-K apart from their parent were added (`runs/c925/registrants.csv`: Oncor, Xcel's four, WEC's two,
+  IPALCO, DPL and Dayton Power & Light; each checked by code against the SEC's name and state of incorporation; a
+  filing shared with the parent is listed once). The same command reads them; a run begun before asks only the new
+  ones when started again. About 150 requests more.
+- **Since 11:16 UTC (session 24114) the sentence filter is wider** (`runs/c925/textutil.py`: HPC, crypto-mining,
+  contracted demand, load additions, new load). A run made from an older head needs no request again: after pulling
+  the branch, `..\<main checkout>\.venv\Scripts\python.exe -I runs/c925/sec_fetch.py --from-raw` rebuilds
+  `runs/c925/extract/` from the kept text; then commit and push as above.
+- **Since 11:25 UTC (session 24117) the work list holds 1,575 filings**: 378 Form 8-Ks under Item 7.01 (Regulation FD:
+  investor-day and EEI slides, where DTE and WEC print their pipelines) were added; for these every document of the
+  filing but its cover is read, since their slides carry any name. About 700 requests more (one index each, then
+  its documents). The same command; a run begun before asks only what it lacks.
+
+**C925-2, a write under the lock (internal table; waits for C925-1 and for chain 925's read of the extract).** When
+chain 925 has read `wip/c925-extract` it says so on this line, with the head of `wip/c925-large-load` to merge. Then,
+on the data machine, from the main checkout with that head merged (no push to main; nothing a page reads):
+
+```
+.venv\Scripts\python.exe warehouse/lock.py run --task "c925 large-load table" -- bash runs/c925/write_internal.sh
+```
+
+- What it does (`runs/c925/write_internal.sh`, each step's exit code read, never piped): builds the table into
+  `runs/c925/table/` (`runs/c925/build_table.py`: the generic reader over the extract and chain 900's three readers,
+  with `coverage.csv` and `not_taken.csv` beside it); finds every row of the generic reader again in the document's
+  kept text (`runs/c925/verify_rows.py`, which needs `runs/c925/raw/`, so it runs only there); validates
+  (`erw_validate.py`); and only then copies the one file to
+  `warehouse/output/analysis_internal/large_load_utility_filings.csv`. Any step that fails stops it with nothing
+  written under `warehouse/`.
+- Internal: outside coverage, the live set and every release, as chain 900's three pipeline tables are. Its method
+  note waits for 20 December (row AF-C925-1 of `docs/state/after_freeze.md`).
+- Tried here on chain 900's readers alone (no extract yet): 179 rows, the validator's PASS with 0 errors and 0
+  warnings (`runs/c925/validate_c900only.out`).
+- Since session 24115 the build also takes chain 900's `warehouse/output/analysis_internal/pge_data_center_pipeline.csv`
+  when it is there (only on the data machine): PG&E's slides print MW without a unit, which the generic reader cannot
+  read. The coverage sheet says "not on this machine" when it is absent.
+
+## Chain 940 (lab-desktop, the large-load dataset finished): one record and one docs row (session 26022, 17 December 2026)
+
+**C925-2 is done (a record, nothing to do).** On the data machine, from the worktree `erw-c940` (branch
+`wip/c940-large-load`), under `lock.py run` from 10:16:50 to 10:16:55 UTC (the lock was free and released after):
+`runs/c940/write_internal.sh` built the table, found every generic row again in the kept text (827, none failed),
+validated it (PASS, 0 errors, 0 warnings) and copied the one file to
+`warehouse/output/analysis_internal/large_load_utility_filings.csv` (1,066 rows; sha256 in `runs/c940/table14.sha256`).
+Internal: ignored by git, outside coverage (`build_coverage.py` reads only `warehouse/output/*.csv`), the live set and
+every release; no page reads it. Nothing else under `warehouse/` was written; the main checkout's git status is as before.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-1 | `wip/c940-large-load` at the head this row names in its commit (3db961ee9 or later) | Docs only, for after the freeze: `docs/reviews/review-2026-12-17-large-load.md`, `docs/state/c940/` (coverage sheet, Part B notes, Part D, E and F sheets, the second count), `docs/state/progress_c940.md`, the method draft `docs/state/c925/method_large_load_utility_filings_draft.md`, rows AF-C940-1 to 5 of `docs/state/after_freeze.md`. Not `runs/`, not `tests/` (the tests read `runs/c925/`, which main does not hold) | chain 925's and 940's 105 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**The internal table was written again (a record, nothing to do), session 26023.** After mend 15 (from eye read 7 of
+the table as written), under `lock.py run` from 10:32:33 to 10:32:38 UTC, by the same `runs/c940/write_internal.sh`:
+1,062 rows, 823 generic rows found again (none failed), PASS; sha256 in `runs/c940/table15.sha256`. The same file,
+`warehouse/output/analysis_internal/large_load_utility_filings.csv`; nothing else written; main's git status as before.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-2 | `wip/c940-large-load` at cb0249ea6 or later | The same docs as C940-1 (which this row replaces), now on table15: `docs/reviews/review-2026-12-17-large-load.md`, `docs/state/c940/`, `docs/state/progress_c940.md`, `docs/state/c925/method_large_load_utility_filings_draft.md`, rows AF-C940-1 to 5 of `docs/state/after_freeze.md`. Not `runs/`, not `tests/` | chain 925's and 940's 108 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 16 (one row: AEP's commitments from customers), under
+`lock.py run` from 10:38:16 to 10:38:21 UTC: table16, 1,062 rows, 823 found again, PASS; sha256 in
+`runs/c940/table16.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-3 | `wip/c940-large-load` at 588aea680 or later | The same docs as C940-2 (which this row replaces), now on table16 | chain 925's and 940's 109 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 17 (two rows), under `lock.py run` from 10:40:59 to
+10:41:04 UTC: table17, 1,061 rows, 822 found again, PASS; sha256 in `runs/c940/table17.sha256`. Same file, nothing else
+written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-4 | `wip/c940-large-load` at 72878bc2c or later | The same docs as C940-3 (which this row replaces), now on table17 | chain 925's and 940's 111 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 18 (two rows added: PPL's Kentucky pipeline), under
+`lock.py run` from 10:44:49 to 10:44:54 UTC: table18, 1,063 rows, 824 found again, PASS; sha256 in
+`runs/c940/table18.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-5 | `wip/c940-large-load` at 9ceed2685 or later | The same docs as C940-4 (which this row replaces), now on table18 | chain 925's and 940's 112 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 19, under `lock.py run` from 10:48:25 to 10:48:30
+UTC: table19, 1,055 rows, 816 found again, PASS; sha256 in `runs/c940/table19.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-6 | `wip/c940-large-load` at 958cffce3 or later | The same docs as C940-5 (which this row replaces), now on table19 | chain 925's and 940's 116 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 20, under `lock.py run` from 10:50:42 to 10:50:47
+UTC: table20, 1,052 rows, 813 found again, PASS; sha256 in `runs/c940/table20.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-7 | `wip/c940-large-load` at e1236a871 or later | The same docs as C940-6 (which this row replaces), now on table20 | chain 925's and 940's 118 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 21, under `lock.py run` from 10:53:41 to 10:53:46
+UTC: table21, 1,052 rows, 813 found again, PASS; sha256 in `runs/c940/table21.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-8 | `wip/c940-large-load` at 6f8fde607 or later | The same docs as C940-7 (which this row replaces), now on table21 | chain 925's and 940's 121 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 22, under `lock.py run` from 10:56:23 to 10:56:28
+UTC: table22, 1,045 rows, 806 found again, PASS; sha256 in `runs/c940/table22.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-9 | `wip/c940-large-load` at 91918f064 or later | The same docs as C940-8 (which this row replaces), now on table22 | chain 925's and 940's 125 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 23, under `lock.py run` from 11:00:24 to 11:00:29
+UTC: table23, 1,034 rows, 795 found again, PASS; sha256 in `runs/c940/table23.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-10 | `wip/c940-large-load` at fe484a67f or later | The same docs as C940-9 (which this row replaces), now on table23, with the method draft's fourth draw | chain 925's and 940's 129 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 24, under `lock.py run` from 11:02:44 to 11:02:49
+UTC: table24, 1,032 rows, 793 found again, PASS; sha256 in `runs/c940/table24.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-11 | `wip/c940-large-load` at 14a93844c or later | The same docs as C940-10 (which this row replaces), now on table24 | chain 925's and 940's 130 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 25, under `lock.py run` from 11:04:52 to 11:04:57
+UTC: table25, 1,025 rows, 786 found again, PASS; sha256 in `runs/c940/table25.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-12 | `wip/c940-large-load` at 6ce624717 or later | The same docs as C940-11 (which this row replaces), now on table25 | chain 925's and 940's 133 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 26, under `lock.py run` from 11:08:26 to 11:08:31
+UTC: table26, 1,020 rows, 781 found again, PASS; sha256 in `runs/c940/table26.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-13 | `wip/c940-large-load` at 83afe1101 or later | The same docs as C940-12 (which this row replaces), now on table26 (Duke's headline figure under agreement) | chain 925's and 940's 138 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 27, under `lock.py run` from 11:12:25 to 11:12:30
+UTC: table27, 1,022 rows, 783 found again, PASS; sha256 in `runs/c940/table27.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-14 | `wip/c940-large-load` at 914257127 or later | The same docs as C940-13 (which this row replaces), now on table27, with the fifth draw in the method draft | chain 925's and 940's 141 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 28, under `lock.py run` from 11:15:08 to 11:15:13
+UTC: table28, 1,021 rows, 782 found again, PASS; sha256 in `runs/c940/table28.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-15 | `wip/c940-large-load` at fabdef92d or later | The same docs as C940-14 (which this row replaces), now on table28 | chain 925's and 940's 143 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 29, under `lock.py run` from 11:18:14 to 11:18:19
+UTC: table29, 1,020 rows, 781 found again, PASS; sha256 in `runs/c940/table29.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-16 | `wip/c940-large-load` at b70faffb6 or later | The same docs as C940-15 (which this row replaces), now on table29 | chain 925's and 940's 145 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 30, under `lock.py run` from 11:20:23 to 11:20:28
+UTC: table30, 1,016 rows, 777 found again, PASS; sha256 in `runs/c940/table30.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-17 | `wip/c940-large-load` at 70f20080f or later | The same docs as C940-16 (which this row replaces), now on table30 | chain 925's and 940's 147 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 31, under `lock.py run` from 11:23:43 to 11:23:48
+UTC: table31, 1,015 rows, 776 found again, PASS; sha256 in `runs/c940/table31.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-18 | `wip/c940-large-load` at 70b2c714b or later | The same docs as C940-17 (which this row replaces), now on table31 | chain 925's and 940's 151 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 32, under `lock.py run` from 11:27:27 to 11:27:32
+UTC: table32, 1,015 rows, 776 found again, PASS; sha256 in `runs/c940/table32.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-19 | `wip/c940-large-load` at ac732c950 or later | The same docs as C940-18 (which this row replaces), now on table32 | chain 925's and 940's 155 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 33, under `lock.py run` from 11:30:08 to 11:30:13
+UTC: table33, 1,014 rows, 775 found again, PASS; sha256 in `runs/c940/table33.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-20 | `wip/c940-large-load` at 15c7259a0 or later | The same docs as C940-19 (which this row replaces), now on table33 | chain 925's and 940's 158 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 34, under `lock.py run` from 11:32:03 to 11:32:08
+UTC: table34, 1,013 rows, 774 found again, PASS; sha256 in `runs/c940/table34.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-21 | `wip/c940-large-load` at d0d625dc3 or later | The same docs as C940-20 (which this row replaces), now on table34 | chain 925's and 940's 159 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 35, under `lock.py run` from 11:39:59 to 11:40:04
+UTC: table35, 1,013 rows, 774 found again, PASS; sha256 in `runs/c940/table35.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-22 | `wip/c940-large-load` at 04b837a97 or later | The same docs as C940-21 (which this row replaces), now on table35, with Part E's three more states (C940-44) and the none-named check (C940-43) | chain 925's and 940's 161 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 36, under `lock.py run` from 11:43:11 to 11:43:16
+UTC: table36, 1,011 rows, 772 found again, PASS; sha256 in `runs/c940/table36.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-23 | `wip/c940-large-load` at 368e49c12 or later | The same docs as C940-22 (which this row replaces), now on table36, with the review page's line 3 corrected (Exelon under agreement) | chain 925's and 940's 163 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 37, under `lock.py run` from 11:45:25 to 11:45:30
+UTC: table37, 1,009 rows, 770 found again, PASS; sha256 in `runs/c940/table37.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-24 | `wip/c940-large-load` at 51a4f1df3 or later | The same docs as C940-23 (which this row replaces), now on table37 | chain 925's and 940's 165 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 38, under `lock.py run` from 11:48:38 to 11:48:43
+UTC: table38, 1,008 rows, 769 found again, PASS; sha256 in `runs/c940/table38.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-25 | `wip/c940-large-load` at 1629cf76d or later | The same docs as C940-24 (which this row replaces), now on table38, with eye read 11 (C940-49) | chain 925's and 940's 166 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 39, under `lock.py run` from 11:51:49 to 11:51:54
+UTC: table39, 1,008 rows, 769 found again, PASS; sha256 in `runs/c940/table39.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-26 | `wip/c940-large-load` at c52958996 or later | The same docs as C940-25 (which this row replaces), now on table39 | chain 925's and 940's 167 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 40, under `lock.py run` from 11:54:54 to 11:54:59
+UTC: table40, 1,007 rows, 768 found again, PASS; sha256 in `runs/c940/table40.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-27 | `wip/c940-large-load` at 35a047d95 or later | The same docs as C940-26 (which this row replaces), now on table40 | chain 925's and 940's 170 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 41, under `lock.py run` from 11:57:54 to 11:57:59
+UTC: table41, 1,007 rows, 768 found again, PASS; sha256 in `runs/c940/table41.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-28 | `wip/c940-large-load` at 2331288e9 or later | The same docs as C940-27 (which this row replaces), now on table41 | chain 925's and 940's 171 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 42, under `lock.py run` from 12:00:18 to 12:00:23
+UTC: table42, 1,007 rows, 768 found again, PASS; sha256 in `runs/c940/table42.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-29 | `wip/c940-large-load` at db4bbbf4a or later | The same docs as C940-28 (which this row replaces), now on table42, with eye read 12 (C940-53) | chain 925's and 940's 172 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 43, under `lock.py run` from 12:03:03 to 12:03:08
+UTC: table43, 1,007 rows, 768 found again, PASS; sha256 in `runs/c940/table43.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-30 | `wip/c940-large-load` at cf644e5fc or later | The same docs as C940-29 (which this row replaces), now on table43 | chain 925's and 940's 175 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 44, under `lock.py run` from 12:05:16 to 12:05:21
+UTC: table44, 1,007 rows, 768 found again, PASS; sha256 in `runs/c940/table44.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-31 | `wip/c940-large-load` at 24e8cb17f or later | The same docs as C940-30 (which this row replaces), now on table44 | chain 925's and 940's 177 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mends 45 and 46, under `lock.py run` from 12:08:19 to
+12:08:24 UTC (table45) and 12:09:33 to 12:09:38 UTC (table46): 1,007 rows, 768 found again, PASS; sha256 in
+`runs/c940/table46.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-32 | `wip/c940-large-load` at e24c39815 or later | The same docs as C940-31 (which this row replaces), now on table46 | chain 925's and 940's 181 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 48, under `lock.py run` from 12:13:32 to 12:13:37
+UTC: table48, 1,007 rows, 768 found again, PASS; sha256 in `runs/c940/table48.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-33 | `wip/c940-large-load` at 23e87a108 or later | The same docs as C940-32 (which this row replaces), now on table48 | chain 925's and 940's 182 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 49, under `lock.py run` from 12:18:40 to 12:18:45
+UTC: table49, 1,007 rows, 768 found again, PASS; sha256 in `runs/c940/table49.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-34 | `wip/c940-large-load` at da268132f or later | The same docs as C940-33 (which this row replaces), now on table49, with Q4 on the review page | chain 925's and 940's 184 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 50, under `lock.py run` from 12:21:36 to 12:21:41
+UTC: table50, 1,006 rows, 767 found again, PASS; sha256 in `runs/c940/table50.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-35 | `wip/c940-large-load` at 22804d0e2 or later | The same docs as C940-34 (which this row replaces), now on table50 | chain 925's and 940's 185 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 51, under `lock.py run` from 12:27:11 to 12:27:16
+UTC: table51, 1,006 rows, 767 found again, PASS; sha256 in `runs/c940/table51.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-36 | `wip/c940-large-load` at 9acc61085 or later | The same docs as C940-35 (which this row replaces), now on table51 | chain 925's and 940's 186 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 52, under `lock.py run` from 12:30:08 to 12:30:13
+UTC: table52, 1,006 rows, 767 found again, PASS; sha256 in `runs/c940/table52.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-37 | `wip/c940-large-load` at 6510964dc or later | The same docs as C940-36 (which this row replaces), now on table52 | chain 925's and 940's 188 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 53, under `lock.py run` from 12:34:43 to 12:34:48
+UTC: table53, 1,006 rows, 767 found again, PASS; sha256 in `runs/c940/table53.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-38 | `wip/c940-large-load` at d60ab9277 or later | The same docs as C940-37 (which this row replaces), now on table53 | chain 925's and 940's 191 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mends 55 and 56, under `lock.py run` from 12:39:56 to
+12:40:01 UTC: table56, 1,005 rows, 766 found again, PASS; sha256 in `runs/c940/table56.sha256`. Same file, nothing else
+written. (Mend 54 was not kept; table54 and table55 were not written.)
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-39 | `wip/c940-large-load` at d552d8e03 or later | The same docs as C940-38 (which this row replaces), now on table56 | chain 925's and 940's 193 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 57, under `lock.py run` from 12:43:16 to 12:43:21
+UTC: table57, 1,005 rows, 766 found again, PASS; sha256 in `runs/c940/table57.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-40 | `wip/c940-large-load` at 7033226ed or later | The same docs as C940-39 (which this row replaces), now on table57 | chain 925's and 940's 195 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 58, under `lock.py run` from 12:46:38 to 12:46:43
+UTC: table58, 997 rows, 758 found again, PASS; sha256 in `runs/c940/table58.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-41 | `wip/c940-large-load` at 49f0a4d27 or later | The same docs as C940-40 (which this row replaces), now on table58 | chain 925's and 940's 197 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 59, under `lock.py run` from 12:51:48 to 12:51:53
+UTC: table59, 997 rows, 758 found again, PASS; sha256 in `runs/c940/table59.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-42 | `wip/c940-large-load` at d03cd1692 or later | The same docs as C940-41 (which this row replaces), now on table59 | chain 925's and 940's 198 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 60, under `lock.py run` from 12:54:29 to 12:54:34
+UTC: table60, 997 rows, 758 found again, PASS; sha256 in `runs/c940/table60.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-43 | `wip/c940-large-load` at e520dc989 or later | The same docs as C940-42 (which this row replaces), now on table60 | chain 925's and 940's 199 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-44 | `wip/c940-large-load` at f21b02d9d or later | The same docs as C940-43 (which this row replaces), with review C940-84 to C940-88 (reads 17 to 20, Part E's North and South Dakota, AF-C940-2 and 5 on table60) and the method note's last two paragraphs; the table is still table60 | chain 925's and 940's 199 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 64, under `lock.py run` from 13:13:02 to 13:13:08
+UTC: table64, 1,001 rows, 762 found again, PASS; sha256 in `runs/c940/table64.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-45 | `wip/c940-large-load` at a7e123514 or later | The same docs as C940-44 (which this row replaces), now on table64, with review C940-89 to C940-91 (the grid check, eye read 21 and mends 61 to 63 not kept, mend 64) and the method note's sentence on agreements | chain 925's and 940's 203 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 65, under `lock.py run` from 13:24:55 to 13:25:01
+UTC: table65, 996 rows, 756 found again, PASS; mend 66, from 13:26:19 to 13:26:25 UTC: table66, 997 rows, 757 found
+again, PASS; sha256 in `runs/c940/table65.sha256` and `table66.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-46 | `wip/c940-large-load` at bc2d13495 or later | The same docs as C940-45 (which this row replaces), now on table66, with review C940-92 to C940-96 (the not-taken reads, Part E's next ten states with Utah's Docket 26-035-05, eye read 22, mends 65 and 66), the opening's counts and "could not be read" list, and the method note's paragraph on the reads by reason | chain 925's and 940's 205 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 67, under `lock.py run` from 13:35:47 to 13:35:53
+UTC: table67, 997 rows, 757 found again, PASS; sha256 in `runs/c940/table67.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-47 | `wip/c940-large-load` at 8bd2feaca or later | The same docs as C940-46 (which this row replaces), now on table67, with review C940-97 to C940-99 (Part E's last eight states, eye reads 23 and 24, mend 67, Known limits read again), AF-C940-2 and 5 brought up to date, and the method note's last draw | chain 925's and 940's 207 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 69, under `lock.py run` from 13:40:04 to 13:40:10
+UTC: table69, 997 rows, 757 found again, PASS; sha256 in `runs/c940/table69.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-48 | `wip/c940-large-load` at deffa684a or later | The same docs as C940-47 (which this row replaces), now on table69, with review C940-100 to C940-102 (mend 68 not kept, Part E rows 50 and 51, eye read 25 and mend 69) and Known limits brought to table69 | chain 925's and 940's 209 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mends 70 and 71, under `lock.py run` from 13:42:59 to
+13:43:06 UTC: table71, 996 rows, 756 found again, PASS; sha256 in `runs/c940/table71.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-49 | `wip/c940-large-load` at 308b913b3 or later | The same docs as C940-48 (which this row replaces), now on table71, with review C940-103 (eye read 26, mends 70 and 71), the opening's counts and the method note's last draws | chain 925's and 940's 211 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 72, under `lock.py run` from 13:46:36 to 13:46:42
+UTC: table72, 996 rows, 756 found again, PASS; sha256 in `runs/c940/table72.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-50 | `wip/c940-large-load` at d1933c48e or later | The same docs as C940-49 (which this row replaces), now on table72, with review C940-104 (eye read 27, mend 72) and the method note's sentence on "industrial load" | chain 925's and 940's 213 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 73, under `lock.py run` from 13:51:23 to 13:51:29
+UTC: table73, 996 rows, 756 found again, PASS; sha256 in `runs/c940/table73.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-51 | `wip/c940-large-load` at 0ffef6e7a or later | The same docs as C940-50 (which this row replaces), now on table73, with reviews C940-105 to C940-108 (eye reads 28 to 30, the not-stated rows read, mend 73) and a Known limits line on charts | chain 925's and 940's 215 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 74, under `lock.py run` from 13:58:23 to 13:58:29
+UTC: table74, 996 rows, 756 found again, PASS; sha256 in `runs/c940/table74.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-52 | `wip/c940-large-load` at b8e852ac4 or later | The same docs as C940-51 (which this row replaces), now on table74: reviews C940-109 to C940-113 (eye reads 31 to 33, the three largest utilities' rows read, mend 74), the opening's counts (asked 362, in service 26, not stated 182) and two Known limits lines | chain 925's and 940's 217 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 76, under `lock.py run` from 14:06:50 to 14:06:57
+UTC: table76, 995 rows, 755 found again, PASS; sha256 in `runs/c940/table76.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-53 | `wip/c940-large-load` at 09e3234ba or later | The same docs as C940-52 (which this row replaces), now on table76: reviews C940-114 to C940-120 (eye reads 34 to 39, mend 75 not kept, the 45 rows read again, mend 76), the opening's counts (995 rows; asked 363, not stated 180), the method note's sentence on Oncor's Active Requests table, and a Known limits line on the next bullet's kind | chain 925's and 940's 219 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 77, under `lock.py run` at 14:11 UTC: table77,
+997 rows, 757 found again, PASS; sha256 in `runs/c940/table77.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-54 | `wip/c940-large-load` at f1d3f3082 or later | The same docs as C940-53 (which this row replaces), now on table77, with review C940-121 (eye read 40, mend 77), the opening's counts (997 rows; in study 46, in service 27) and the method note's sentence on lists after "Includes:" | chain 925's and 940's 221 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mends 78 and 79, under `lock.py run` at 14:14 and
+14:15 UTC: table78 (998 rows) and table79 (1,001 rows, 761 found again), each PASS; sha256 in
+`runs/c940/table78.sha256` and `table79.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-55 | `wip/c940-large-load` at 3a0992a00 or later | The same docs as C940-54 (which this row replaces), now on table79, with reviews C940-122 and C940-123 (eye read 41; the no-load-word figures read; mends 78 and 79), the opening's counts (1,001 rows; under agreement 366) and Exelon's under-agreement line moved, a Known limits line on ConEd's customer growth list, and the method note's sentences | chain 925's and 940's 225 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 80, under `lock.py run` at 14:18:42 UTC: table80,
+1,004 rows, 764 found again, PASS; sha256 in `runs/c940/table80.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-56 | `wip/c940-large-load` at b68b72bfe or later | The same docs as C940-55 (which this row replaces), now on table80, with review C940-124 (the not-load and earlier-value figures of sentences with rows read; mend 80), the opening's counts (1,004 rows; under agreement 369) and the method note's sentence on "contracted" | chain 925's and 940's 227 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 81, under `lock.py run` at 14:20:57 UTC: table81,
+1,005 rows, 765 found again, PASS; sha256 in `runs/c940/table81.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-57 | `wip/c940-large-load` at 1df8c6edf or later | The same docs as C940-56 (which this row replaces), now on table81, with review C940-125 (the thresholds read; mend 81), the opening's counts (1,005 rows; asked 364) and the method note's sentence on "additional load requests of" | chain 925's and 940's 229 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 82, under `lock.py run` at 14:24:09 UTC: table82,
+1,004 rows, 764 found again, PASS; sha256 in `runs/c940/table82.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-58 | `wip/c940-large-load` at 9861573ce or later | The same docs as C940-57 (which this row replaces), now on table82, with review C940-126 (eye read 42; mend 82), the opening's counts (1,004 rows; not stated 179) and the method note's sentence on substations | chain 925's and 940's 231 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 83, under `lock.py run` at 14:28:45 UTC: table83,
+1,004 rows, 764 found again, PASS; sha256 in `runs/c940/table83.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-59 | `wip/c940-large-load` at 2810a1f0b or later | The same docs as C940-58 (which this row replaces), now on table83, with reviews C940-127 and C940-128 (eye read 43; two targeted reads; mend 83) and the method note's sentence on a table's next row | chain 925's and 940's 233 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 84, under `lock.py run` at 14:32:55 UTC: table84,
+1,004 rows, 764 found again, PASS; sha256 in `runs/c940/table84.sha256`. Same file, nothing else written. (A first
+draft at 14:31:53 UTC stopped at the verify step, before writing: the file stayed table83's.)
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-60 | `wip/c940-large-load` at ad518d064 or later | The same docs as C940-59 (which this row replaces), now on table84, with reviews C940-129 and C940-130 (eye read 44; stages across item boundaries; mend 84) and the method note's sentence on "executed ... agreement" | chain 925's and 940's 235 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mends 85 to 123, under `lock.py run` at 18:15:53 to
+18:16:16 UTC: table123, 978 rows, 738 found again, PASS; sha256 in `runs/c940/table123.sha256`. Same file, nothing
+else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-61 | `wip/c940-large-load` at 824c34903 or later | The same docs as C940-60 (which this row replaces), now on table123, with reviews C940-131 to C940-254 (eye reads 45 to 76; mends 85 to 123; probes of each column) and the method note's sentences since | chain 925's and 940's 322 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 124, under `lock.py run` at 18:22:22 to 18:22:45
+UTC: table124, 978 rows (the same rows as table123; the header now gives the documents' fetch times), 738 found
+again, PASS; sha256 in `runs/c940/table124.sha256`. Same file, nothing else written.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-62 | `wip/c940-large-load` at a0de78566 or later | The same docs as C940-61 (which this row replaces), now on table124, with reviews C940-255 and C940-256 (eye read 77; mend 124) and the method note's sentence on fetch times | chain 925's and 940's 324 tests pass on the branch (`runs/c940/tests_final.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 125, under `lock.py run` at about 18:56 UTC (the
+build inside it at 18:56:13): table125, 981 rows (3 more: WEC's 500 MW of new customer demand in three decks), 741
+found again, PASS; sha256 in `runs/c940/table125.sha256`. Same file, nothing else written; the main checkout unchanged.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-63 | `wip/c940-large-load` at fc0d70799 or later | The same as C940-62 (which this row replaces), now on table125, with reviews C940-257 to C940-274 (eye reads 78 to 86; probes; mend 125, a key word of the extract, and the extract rebuilt for 4 parents from the kept text) and the method note's sentences since | chain 925's and 940's 326 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mends 126 to 128, under `lock.py run` at 19:08 UTC:
+table128, 990 rows (9 more: CMS's 105 and 1,300 MW, AEP's 20 and 180 GW, Oncor's 137 GW in Sempra's release, WEC's
+1,800 MW in three decks; Sempra's 16 GW is no longer a row), 750 found again, PASS; sha256 in
+`runs/c940/table128.sha256`. Same file, nothing else written; the main checkout unchanged.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-64 | `wip/c940-large-load` at 62025efc6 or later | The same as C940-63 (which this row replaces), now on table128, with reviews C940-257 to C940-276 (eye reads 78 to 87; probes; mends 125 to 128, key words of the extract and two reader mends, and the extract rebuilt from the kept text) and the method note's sentences since | chain 925's and 940's 332 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 129, under `lock.py run` at 19:19 UTC: table129,
+990 rows (8 changed: Sempra's 26 GW of 2 April 2024 now not stated, and stage words of 7 rows), 750 found again, PASS;
+sha256 in `runs/c940/table129.sha256`. Same file, nothing else written; the main checkout unchanged.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-65 | `wip/c940-large-load` at a2e93ecd6 or later | The same as C940-64 (which this row replaces), now on table129, with reviews C940-257 to C940-277 (eye reads 78 to 88; probes; mends 125 to 129) and the method note's sentences since | chain 925's and 940's 334 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 130, under `lock.py run` at 19:27 UTC: table130,
+990 rows (1 replaced: CenterPoint's 2 GW of 27 October 2026 is now the slide's studied load, not the footnote's
+distribution-level demand), 750 found again, PASS; sha256 in `runs/c940/table130.sha256`. Same file, nothing else
+written; the main checkout unchanged.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-66 | `wip/c940-large-load` at b877baf95 or later | The same as C940-65 (which this row replaces), now on table130, with reviews C940-257 to C940-280 (eye reads 78 to 90; probes; mends 125 to 130) and the method note's sentences since | chain 925's and 940's 336 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 131, under `lock.py run` at 19:36 UTC: table131,
+991 rows (1 added: FirstEnergy's "WV Pipeline demand increased ~6x to ~6 GW" of 27 October 2026, asked; none gone or
+changed), 751 found again, PASS; sha256 in `runs/c940/table131.sha256`. Same file, nothing else written; the main
+checkout unchanged.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-67 | `wip/c940-large-load` at 2591951dc or later | The same as C940-66 (which this row replaces), now on table131, with reviews C940-257 to C940-285 (eye reads 78 to 92; probes; mends 125 to 131) and the method note's sentences since | chain 925's and 940's 338 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 132, under `lock.py run` at 20:02 UTC: table132,
+991 rows (1 field changed: FirstEnergy's "WV Pipeline demand increased ~6x to ~6 GW" of 27 October 2026 now reads WV;
+none added, gone or otherwise changed), 751 found again, PASS; sha256 in `runs/c940/table132.sha256`. Same file,
+nothing else written; the main checkout unchanged.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-68 | `wip/c940-large-load` at a3f6201c5 or later | The same as C940-67 (which this row replaces), now on table132, with reviews C940-286 to C940-298 (eye reads 93 to 99; probes; the settled verdicts of every drawn row, `docs/state/c940/settled_verdicts.csv`; mend 132) and the method note's sentences since | chain 925's and 940's 340 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mend 133, under `lock.py run` at 20:19 UTC: table133,
+988 rows (3 gone: chain 900's FirstEnergy reader's earlier values its decks compare with, 2,190 and 6,115 MW of
+February 2025 and 70 GW at 31 December 2024; none added or changed), 751 found again, PASS; sha256 in
+`runs/c940/table133.sha256`. Same file, nothing else written; the main checkout unchanged.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-69 | `wip/c940-large-load` at 22268a652 or later | The same as C940-68 (which this row replaces), now on table133, with reviews C940-299 to C940-304 (eye reads 99 to 103; probes; every drawn row read at least twice; mends 132 and 133) and the method note's sentences since | chain 925's and 940's 341 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+
+**Written again (a record, nothing to do), session 26023.** Mends 134 and 135 (the coverage sheet only), under `lock.py
+run` at 20:44 and 20:46 UTC: table134 and table135, each 988 rows, the same as table133's; 751 found again, PASS; sha256
+in `runs/c940/table134.sha256` and `runs/c940/table135.sha256`. Same file, nothing else written; the main checkout
+unchanged.
+
+| # | Branch at commit | What it holds | Tests run | When | State |
+|---|---|---|---|---|---|
+| C940-70 | `wip/c940-large-load` at 6945f7c5d or later | The same as C940-69 (which this row replaces), now on table135, with reviews C940-305 to C940-314 (eye reads 104 to 109; every figure row read by eye at least once; every quotation looked for in the documents and 16 corrected; the 114 Forms 8-K of which no document was read, `docs/state/c940/cover_only_8k.csv`; mends 134 and 135) and the method note's sentences since | chain 925's and 940's 343 tests pass on the branch (`runs/c940/tests_final.out`); tree tests 40 passed, 6 skipped; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-71 | `wip/c940-large-load` at bcbb8e4d7 or later | The same as C940-70 (which this row replaces), on table135 (no new table), with reviews C940-315 to C940-323: eye reads 110 to 113 with blind first passes and the dropped sentences of eye reads 110 and 111; settled verdicts corrected where the Known limits list holds a row (now 751 rows: 577 right, 127 Known limits, 47 not sure, none not right); the Known limits list read again on table135, two counts corrected and the PPL entry marked mended; one settled verdict for each drawn dropped sentence (`runs/c940/settle_dropped.py`, `docs/state/c940/settled_dropped.csv`: 606 sentences); and the method note's sentences since | chain 925's and 940's 343 tests pass on the branch (`runs/c940/tests_c321.out`); tree tests 40 passed, 6 skipped (`runs/c940/tests_tree_c324.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-72 | `wip/c940-large-load` at fcda498a3 or later | The same as C940-71 (which this row replaces), on table135 (no new table), with reviews C940-323 to C940-328: eye reads 113 to 117, the last two a blind third read of every row two reads had settled; WEC's 2.6 GW of three decks and CMS's 2022 new load settled as Known limits (now 751 rows: 576 right, 128 Known limits, 47 not sure, none not right; every row on three eye reads or more but 3 settled by hand); and a new test file, `tests/test_session26023_c940_settle_dropped.py` (9 tests) | chain 925's and 940's 352 tests pass on the branch (`runs/c940/tests_c328.out`); tree tests 40 passed, 6 skipped (`runs/c940/tests_tree_c328.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-73 | `wip/c940-large-load` at 1cf97b5cd or later | The same as C940-72 (which this row replaces), now on table136, with reviews C940-329 to C940-331: mend 136 (`runs/c925/large_load_rows.py`, a qualifier set apart by "another", AES's "up to another 3 GW") with its two tests in `tests/test_session26020_c940_mend13.py`; table136 written to the main checkout's `warehouse/output/analysis_internal/` (sha256 84145b8a...; one field changed from table135); probes of copies across filings, service years, MW and qualifiers | chain 925's and 940's 354 tests pass on the branch (`runs/c940/tests_c331.out`); tree tests 40 passed, 6 skipped (`runs/c940/tests_tree_c331.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-74 | `wip/c940-large-load` at 409cbeca5 or later | The same as C940-73 (which this row replaces), now on table137, with reviews C940-332 and C940-333: mend 137 (`runs/c925/large_load_rows.py`, a grid's basis says when the ISO is named only before the sentence; 33 rows' `x_grid_basis`) with its two tests and mend 86's test brought to the new basis in `tests/test_session26020_c940_mend13.py`; table137 written to the main checkout's `warehouse/output/analysis_internal/` (sha256 15288770...) | chain 925's and 940's 356 tests pass on the branch (`runs/c940/tests_c333.out`); tree tests 40 passed, 6 skipped (`runs/c940/tests_tree_c333.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-75 | `wip/c940-large-load` at 1eb2cee48 or later | The same as C940-74 (which this row replaces), still on table137, with reviews C940-334 to C940-339: eye reads 118 to 122; a check of periods against forms and filing dates; the last dropped sentence of the extract drawn (all 580 sentences that give no row are settled); `runs/c940/sample_partial.py`, which reads the 166 figures left out of sentences that give a row (all read: 159 right, 7 of listed kinds); two Known limits entries amended (charts whose labels follow their values; CenterPoint's chart of cumulative energization) | chain 925's and 940's 356 tests pass on the branch (`runs/c940/tests_c339.out`); no code under test changed since C940-74; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-76 | `wip/c940-large-load` at e3b4bcc5a or later | The same as C940-75 (which this row replaces), now on table138, with review C940-340: mend 138 (`runs/c925/large_load_rows.py`, a chart value between two values takes the label in its place as its measure words; one field, Oncor's 21 GW of 5 November 2026) with its two tests in `tests/test_session26020_c940_mend13.py`; table138 written to the main checkout's `warehouse/output/analysis_internal/` (sha256 0b308ffa...); `runs/c940/probe_ids/ids_check.py` | chain 925's and 940's 358 tests pass on the branch (`runs/c940/tests_c340.out`); tree tests 40 passed, 6 skipped (`runs/c940/tests_tree_c340.out`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-77 | `wip/c940-large-load` at 8c94f39b5 or later | The same as C940-76 (which this row replaces), still on table138, with reviews C940-341 to C940-352: eye reads 123 to 129; checks of not-sure rows against the questions, settled verdicts of like rows, stage words against statuses, qualifiers against the sentence, service years, like rows and measure words (`runs/c940/probe_ids/`); Parts B, D, E and F's sheets built again from table138 (data lines unchanged); the review's opening summary brought to table138; the method note given a sentence on a "+" before a figure and a "Columns" section; no reader change, no table write | chain 925's and 940's 358 tests pass on the branch (`runs/c940/tests_c352.out`); the nine tests that read this file pass with this row, 137 passed and 2 skipped (`runs/c940/tests_landing_c352.out`); no em dash in any file the branch changes; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-78 | `wip/c940-large-load` at c206c93bf or later | The same as C940-77 (which this row replaces), still on table138, with reviews C940-353 to C940-361: eye reads 130 to 135, those from 131 read blind on both sides and those from 132 closed by `runs/c940/close_eye.py`, which prints the counts each item quotes and stops on a difference it is not given; the blank `entity_ids` against the company directory (`runs/c940/probe_ids/entity_link.py`, left blank); probes of the settled verdicts of copies of one figure by their words (`runs/c940/probe_ids/verdict_likes.py`, the probe of C940-317 kept as a script) and of each settled Known-limits row against the review's Known limits section (`runs/c940/probe_ids/kl_settled.py`), which widened the section's entry on CMS's charts to name the 12 rows it holds besides its example; no reader change, no table write | chain 925's and 940's 358 tests pass on the branch (`runs/c940/tests_c361.out`); the nine tests that read this file pass with this row, 137 passed and 2 skipped (`runs/c940/tests_landing_c361.out`); no em dash in any file the branch changes; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-79 | `wip/c940-large-load` at ee125f4dd or later | The same as C940-78 (which this row replaces), still on table138, with reviews C940-362 to C940-372: eye reads 136 to 142, each read blind on both sides and closed by `runs/c940/close_eye.py`; the 27 dropped sentences settled "mended" or "a row now", each still giving its row on table138 (`runs/c940/probe_ids/mended_rows.py`); every quotation of C940-309 to C940-364 looked for in the documents, 4 corrected (`runs/c940/quote_check.py`, C940-365); the blind first passes against the settled verdicts (`runs/c940/probe_ids/blind_vs_settled.py`); and each Known limits entry's claims about a named figure or count against table138 (`runs/c940/probe_ids/kl_entries.py`, `kl_entries2.py`), all of which hold; no reader change, no table write | chain 925's and 940's 358 tests pass on the branch (`runs/c940/tests_c372.out`); the nine tests that read this file pass with this row, 137 passed and 2 skipped (`runs/c940/tests_landing_c372.out`); no em dash in any file the branch changes; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-80 | `wip/c940-large-load` at 77f100000 or later | The same as C940-79 (which this row replaces), still on table138, with reviews C940-373 to C940-380: eye reads 143 to 148, each read blind on both sides and closed by `runs/c940/close_eye.py`; CMS's new-load chart across its three decks against the Known limits entry (C940-374); the 47 not-sure rows by the open question each waits on, Q4 42, Q5 1, Q6 4 (`runs/c940/probe_ids/not_sure_split.py`, C940-377); and mend 139 (C940-379): `runs/c925/build_table.py` lists in `not_taken.csv`, with its reason, a generic row left out because the figure is chain 900's (Exelon's and FirstEnergy's decks, NorthWestern's releases, PG&E's decks), which had been left out with no line, and `runs/c940/eye_dropped_print.py` matches a figure without spaces or "+"; table139, built in `runs/` with the mend, has table138's rows and coverage (only the build time differs) and 55 more lines of `not_taken.csv`, so no table write; its test `test_left_out_for_chain_900_is_listed` in `tests/test_session24115_c925_table.py` fails before the mend (`runs/c940/tests_mend139_before.out`) | chain 925's and 940's 359 tests pass on the branch (`runs/c940/tests_c380.out`); the nine tests that read this file pass with this row (`runs/c940/tests_landing_c380.out`); no em dash in any file the branch changes; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-81 | `wip/c940-large-load` at ffa9261da or later | The same as C940-80 (which this row replaces), still on table138, with reviews C940-381 to C940-389: eye reads 149 to 155, each read blind on both sides and closed by `runs/c940/close_eye.py`, none changing a verdict; `runs/c940/eye_dropped_print.py` prints a window around each later figure of a long sentence (C940-381); all 19 PG&E decks read for a pipeline slide, the only one not read being the listed deck of 24 April 2025 (C940-384); the five not-load scans run again on table138, no figure lost (C940-386); `runs/c940/eye_draw.sh` and `runs/c940/eye_dropped_summary.py`, which draw and print an eye read; no mend, no table write | chain 925's and 940's 359 tests pass on the branch (`runs/c940/tests_c389.out`); the nine tests that read this file pass with this row (`runs/c940/tests_landing_c389.out`); no em dash in any file the branch changes; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-82 | `wip/c940-large-load` at 11d6f21d3 or later | The same as C940-81 (which this row replaces), still on table138, with reviews C940-390 to C940-401: eye reads 156 to 163, each read blind on both sides and closed by `runs/c940/close_eye.py`, none changing a verdict; every figure's MW against its value and unit as written, all 969 agree (C940-391); the read frames, 967 sentences all settled (C940-395); the repeated pairs on table138, 45 rows settled, 43 right and 2 listed Known limits (C940-397); the method note's older-table counts brought to table138 (C940-398); no mend, no table write | chain 925's and 940's 359 tests pass on the branch (`runs/c940/tests_c401.out`); the nine tests that read this file pass with this row (`runs/c940/tests_landing_c401.out`); no em dash in any file the branch changes; no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-83 | `wip/c940-large-load` at 017036973 or later | The same as C940-82 (which this row replaces), still on table138, with reviews C940-402 to C940-414: the same-sentence fields probe, a repeat of C940-351, 12 groups whose fields differ, read as C940-351 read them (C940-402); eye reads 164 to 175, each read blind on both sides and closed by `runs/c940/close_eye.py`, none changing a verdict (C940-403 to C940-414); no mend, no table write | chain 925's and 940's 359 tests pass on the branch (`runs/c940/tests_c414.out`); the nine tests that read this file pass with this row (`runs/c940/tests_landing_c414.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c414.txt`, 3,618 files); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-84 | `wip/c940-large-load` at 80d9e606b or later | The same as C940-83 (which this row replaces), still on table138, with reviews C940-415 to C940-425: eye reads 176 to 184, each read blind on both sides and closed by `runs/c940/close_eye.py` (C940-415 to C940-422, C940-424); ERCOT's Batch Zero figures set side by side (`runs/c940/probe_ids/base_load_side.py`), which settled CenterPoint's 10 GW of base load of 28 July 2026 a Known limit by hand, as its two copies were since C940-297 (settled 751: 575 right, 129 Known limits, 47 not sure; the review's opening and the method draft corrected) (C940-423); copies matched by one side's words, 16 groups, each a listed rule (C940-425); no mend, no table write | chain 925's and 940's 359 tests pass on the branch (`runs/c940/tests_c425.out`); the nine tests that read this file pass with this row (`runs/c940/tests_landing_c425.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c425.txt`, 3,727 files); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-85 | `wip/c940-large-load` at 45f61010e or later | The same as C940-84 (which this row replaces), still on table138, with reviews C940-426 to C940-441: eye reads 185 to 198, each read blind on both sides and closed by `runs/c940/close_eye.py` (C940-426 to C940-428, C940-430 to C940-436, C940-438 to C940-441), every difference the first pass's and a listed rule; copies of one dropped sentence in other filings, 30 groups of exact copies none settled two ways and 6 near pairs each explained (`runs/c940/probe_ids/dropped_copies.py`, C940-429); Fortis's 14 settled dropped sentences set out by the company each names, each settled by Q7's rule (`runs/c940/probe_ids/fortis_reports.py`, C940-437); settled 751 unchanged (575 right, 129 Known limits, 47 not sure); no mend, no table write | chain 925's and 940's 359 tests pass on the branch (`runs/c940/tests_c441.out`); the nine tests that read this file pass with this row (`runs/c940/tests_landing_c441.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c441.txt`, 3,888 files); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-86 | `wip/c940-large-load` at b6c059871 or later | The same as C940-85 (which this row replaces), still on table138, with reviews C940-442 to C940-455: eye reads 199 to 210, each read blind on both sides and closed by `runs/c940/close_eye.py` (C940-442 to C940-444, C940-446 to C940-454), every difference the first pass's and a listed rule or ruling; the Known-limits coverage rerun, every settled Known-limits row named in the section by its figure or by its company and kind (`runs/c940/probe_ids/kl_settled.py`, C940-445, rerun in C940-454 on 131 rows); two rows settled by hand as a listed Known limit, Black Hills's 3 GW pipeline of 4 February 2026 in its release and slides, WY from the tariff its 600 MW is served under, as C940-153 and C940-188 had ruled (`runs/c940/settle_hand.py`, C940-454), so settled 573 right, 131 Known limits, 47 not sure; settled verdicts against the review's own rulings, by sentence and by bullet, no further conflict (`runs/c940/probe_ids/rulings_vs_settled.py`, C940-455); origin/main merged; no mend, no table write | chain 925's and 940's 359 tests pass on the branch (`runs/c940/tests_c455.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c455.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c455.txt`, 4,031 files); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-87 | `wip/c940-large-load` at fea31021a or later | The same as C940-86 (which this row replaces), still on table138, with reviews C940-456 to C940-479: eye reads 211 to 232, each closed against the settled verdicts, no settled verdict changed; Sempra's decks of 2 April and 6 August 2024 read row by row (C940-462); a probe of first passes against the settled verdicts, 97.4% as settled at each read (C940-475, `runs/c940/probe_ids/firstpass_misses.py`); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date); no mend, no table write | chain 925's and 940's 359 tests pass on the branch (`runs/c940/tests_c479.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c479.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c479.txt`, 4,281 files); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-88 | `wip/c940-large-load` at 813488058 or later | The same as C940-87 (which this row replaces), still on table138, with reviews C940-480 to C940-498: eye reads 233 to 249, each closed against the settled verdicts, no settled verdict changed; `runs/c940/sample_eye.py --fewest` draws the least-read rows, with its test `tests/test_session26023_c940_sample_fewest.py` (C940-484), so that every row has now been read at least 9 times; the same-sentence probe run again (C940-489) and a probe of the review items the hand-settled verdicts cite, all 90 resolving (C940-496, `runs/c940/probe_ids/hand_cites.py`); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date); no mend, no table write | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c498.out`); the 81 test files that walk the tree pass (`runs/c940/tests_walk_c484.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c498.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c498.txt`, 4,479 files); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-89 | `wip/c940-large-load` at 8c2aea9b9 or later | The same as C940-88 (which this row replaces), still on table138, with reviews C940-499 to C940-522: eye reads 250 to 271, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py` (C940-499 to C940-501, C940-503 to C940-511, C940-513 to C940-522), every difference the first pass's and a listed Known limit; the first-pass probe run again, 8,226 of 8,431 row reads (97.6%) as settled today and 97.7% as the verdicts stood at each read (C940-502, `runs/c940/probe_ids/firstpass_misses.py`); a probe of the 193 rows that leave the state blank, the 28 right ones whose sentence names a state each a figure over more than one state or a state word in a company's name, no verdict changed (C940-512, `runs/c940/probe_ids/blank_state.py`); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date, `runs/c940/merge_c522.out`); no mend, no table write | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c522.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c522.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c522.txt`, 4,728 files); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-90 | `wip/c940-large-load` at 322abc26e or later | The same as C940-89 (which this row replaces), still on table138, with reviews C940-523 to C940-541: eye reads 272 to 289, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py` (C940-523 to C940-533, C940-535 to C940-541); 1,071 of 1,080 kept rows as settled at the first pass, the 9 differences each the first pass's and each answered by a listed Known limit or a ruling already made (6 listed limits read right, 3 right rows taken for a listed limit's twin of the same deck or day); 1,080 of 1,080 dropped sentences as settled, read blind; a probe of the settled rows of one company, filing day and figure whose verdicts differ, 13 groups, each explained by a field a verdict judges under a listed ruling (C940-534, `runs/c940/probe_ids/same_day_figure.py`); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date, `runs/c940/merge_c541.out`); no mend, no table write | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c541.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c541.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c541.txt`, 4,932 files); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-91 | `wip/c940-large-load` at 68169b62f or later | The same as C940-90 (which this row replaces), still on table138, with reviews C940-542 to C940-559: eye reads 290 to 306, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py` (C940-542 to C940-548, C940-550 to C940-559); 1,015 of 1,020 kept rows as settled at the first pass, the 5 differences each the first pass's and each answered by a listed Known limit (4 listed limits read right: Black Hills's 3 GW of 4 February 2026 twice, CMS's "100 MW signed YTD" of 30 October 2025, CMS's Corning "~100 MW signed in 2025" of 28 April 2026; 1 right row, Oncor's "Utility + Government" 4 GW of 5 November 2026, taken for the listed "Other" 4 GW beside it); 1,020 of 1,020 dropped sentences as settled, read blind; the first-pass probe run again to eye read 296, finding the same 27 changed-verdict row reads as C940-502, so no verdict changed since (C940-549, `runs/c940/probe_ids/firstpass_misses138c.out`); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date, `runs/c940/merge_c559.out`); no mend, no table write | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c559.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c559.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c559.txt`, 5,124 files); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-92 | `wip/c940-large-load` at a4558c23f or later | The same as C940-91 (which this row replaces), still on table138, with reviews C940-560 to C940-571: eye reads 307 to 317, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py` (C940-560 to C940-563, C940-565 to C940-571); 658 of 660 kept rows as settled at the first pass, the 2 differences each the first pass's and each a listed Known limit read right (Oncor's 27 GW of base load read asked, 6 August 2026, one in each of its two copies: C940-561 and C940-571); 660 of 660 dropped sentences as settled, read blind; the first-pass probe run again to eye read 310, finding the same 27 changed-verdict row reads as C940-502, so no verdict changed since (C940-564, `runs/c940/probe_ids/firstpass_misses138d.out`); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date, `runs/c940/merge_c571.out`); no mend, no table write | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c571.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c571.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c571.txt`, 5,250 files); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-93 | `wip/c940-large-load` at 66d794229 or later | The same as C940-92 (which this row replaces), still on table138, with reviews C940-572 to C940-586: eye reads 318 to 330, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py` (C940-572 to C940-574, C940-576 to C940-584, C940-586); 778 of 780 kept rows as settled at the first pass, the 2 differences each the first pass's and each a listed Known limit read right (CenterPoint's 10 GW of Houston with no state, 19 February 2026, C940-576; Oncor's Oil + Gas 5 GW taking the next label's "Potential", 5 November 2026, C940-586); 780 of 780 dropped sentences as settled, read blind; a probe of the quotations in the page's items (`runs/c940/probe_ids/review_quotes.py`), which mended one misquote of the merger deck's footnote in C940-550 and C940-555 (C940-575) and found none in C940-576 to C940-584 (C940-585); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date, `runs/c940/merge_c586.out`); no table write | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c586.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c586.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c586.txt`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-94 | `wip/c940-large-load` at b86039dea or later | The same as C940-93 (which this row replaces), still on table138, with reviews C940-587 to C940-600: eye reads 331 to 342, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py` (C940-587 to C940-590, C940-592 to C940-596, C940-598 to C940-600); 717 of 720 kept rows as settled at the first pass, the 3 differences each the first pass's, none read in full (Oncor's 2.6 GW of 2 April 2024, a listed Known limit read right, C940-588; FirstEnergy's release of 27 October 2026, "active negotiations for approximately 4 gigawatts", right, read as the listed deck row, C940-590; Oncor's 24 GW of base load read asked, 5 November 2026, a listed Known limit read right, C940-599); 720 of 720 dropped sentences as settled, read blind; the first-pass probe run again to eye334 (C940-591); the quote probe (`runs/c940/probe_ids/review_quotes.py`) over C940-586 to C940-596, 121 of 123 quotes found in the extract and the other 2 quotes of settled bases (C940-597); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date, `runs/c940/merge_c600.out`); no table write | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c600.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c600.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c600.txt`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-95 | `wip/c940-large-load` at 46881110f or later | The same as C940-94 (which this row replaces), still on table138, with reviews C940-601 to C940-616: eye reads 343 to 356, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py` (C940-601 to C940-608, C940-610 to C940-615); 837 of 840 kept rows as settled at the first pass, the 3 differences each the first pass's, none read in full, each a listed Known limit read right (CenterPoint Houston Electric's 10-Q "approximately two gigawatts of its previously submitted studied load demand", 27 October 2026, and NorthWestern's slide of 5 June 2025, C940-610; Oncor's Oil + Gas 5 GW of 5 November 2026, C940-615); 840 of 840 dropped sentences as settled, read blind; the first-pass probe run again to eye350, 98.4% as settled, one new difference since eye334, already in C940-599 (C940-609); the quote probe (`runs/c940/probe_ids/review_quotes.py`) over C940-598 to C940-615, 205 of 208 quotes found in the extract and the other 3 the documents' words with a footnote mark left out (C940-616); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date, `runs/c940/merge_c616.out`); no table write | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c616.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c616.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c616.txt`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-96 | `wip/c940-large-load` at 8b4f4c2a0 or later | The same as C940-95 (which this row replaces), still on table138, with reviews C940-617 to C940-645: eye reads 357 to 380, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py` (C940-617 to C940-629, C940-631 to C940-635, C940-637 to C940-639, C940-641, C940-642, C940-644); 1,427 of 1,440 kept rows as settled at the first pass, the 13 differences each the first pass's: CMS Energy's two "100 MW signed YTD" (C940-624), DTE's ~4 GW "discussions" (C940-629), Alliant Energy's QTS Madison 900 MW and Oncor's 137 GW of 25 February 2025 (C940-631), Oncor's request chart's 3 GW (C940-633), two FirstEnergy rows whose kind the pass did not read (C940-638) and six in eye read 377 (C940-639), each a listed Known limit read right but one, a right row read as a Known limit; 1,439 of 1,440 dropped sentences as settled, the one difference the blind read's (PG&E's listed deck of 24 April 2025, C940-642); from C940-631 every kept row of a company with a listed limit read in full first, and from C940-640 and C940-643 a digest of the listed kinds read before each first pass (`runs/c940/probe_ids/listed_kinds_digest.py`); the first-pass probe run again to eye374, 98.5% as settled (C940-636); the quote probe (`runs/c940/probe_ids/review_quotes.py`) over C940-617 to C940-629, 155 of 155 found (C940-630), and over C940-631 to C940-644, 171 of 177 found in the extract and the other 6 footnote marks left out or quotes of settled bases (C940-645); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date, `runs/c940/merge_c645.out`); no table write | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c645.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c645.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c645.txt`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-97 | `wip/c940-large-load` at 2f743f28b or later | The same as C940-96 (which this row replaces), still on table138, with reviews C940-646 to C940-658: eye reads 381 to 388, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py` (C940-646, C940-648, C940-650 to C940-653, C940-656, C940-657); 474 of 480 kept rows as settled at the first pass, the 6 differences each the first pass's: FirstEnergy's 14,365 MW (C940-646), the merger slide's 132 GW (C940-648), CenterPoint's 10-Q 10 GW of base load (C940-651), and in eye read 386 WEC Energy Group's footnote 400 MW, Oncor's 26 GW of 2 April 2024 and FirstEnergy's ~4 GW of 27 October 2026 (C940-653); 480 of 480 dropped sentences as settled; the digest of rules read before each first pass (`runs/c940/probe_ids/listed_kinds_digest.py`) made to read every hand-settled basis (C940-647), to print the rules of rows settled right or not sure by hand (C940-649), the figures each rule covers (C940-654) and the 50 Known limits settled by eye reads alone with their words (C940-655), after which eye reads 387 and 388 were 120 of 120 at the first pass; the quote probe over C940-646 to C940-657, 131 of 143 found in the extract and the other 12 quotes of settled bases, digest lines or a footnote mark left out (C940-658); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date, `runs/c940/merge_c658.out`); no table write | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c658.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c658.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c658.txt`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-98 | `wip/c940-large-load` at 47bd8ec27 or later | The same as C940-97 (which this row replaces), still on table138, with reviews C940-659 to C940-672: eye reads 389 to 399, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py` (C940-659 to C940-662, C940-664 to C940-669, C940-671); 659 of 660 kept rows as settled at the first pass, the 1 difference the first pass's: Oncor's 19 gigawatts of other industrial load of 5 November 2026, matched by its number to a covers entry of the same filing (C940-665); 660 of 660 dropped sentences as settled; the digest (`runs/c940/probe_ids/listed_kinds_digest.py`) made to name each entry's form, filer and state as read, which part the six groups of one figure and day settled differently (C940-663), and to list the 2 rows settled not sure by eye reads alone (C940-670); a lookup of each kept row's key on the digest's lists (`runs/c940/probe_ids/eye_keys.py`, C940-666), run after the full read and before the first pass from eye read 395 on; the quote probe over C940-659 to C940-671, 133 of 139 found in the extract and the other 6 digest or lookup lines (C940-672); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date, `runs/c940/merge_c672.out`); no table write | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c672.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c672.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c672.txt`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-99 | `wip/c940-large-load` at 5d0c91e63 or later | The same as C940-98 (which this row replaces), still on table138, with reviews C940-673 to C940-684: eye reads 400 to 407, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py` (C940-673, C940-674 and C940-675, C940-677 to C940-679, C940-681 to C940-683); 478 of 480 kept rows as settled at the first pass, the 2 differences the first pass's: Oncor's slide 4 GW of 5 November 2026, which the lookup had matched inside the entries 24 GW and 14 GW of the same filing (C940-675), and NorthWestern's Atlas Power row of 10 November 2025, read by a line cut where the status before it was Sabey's (C940-679); 480 of 480 dropped sentences as settled, one of them, eye read 401's D44, not read blind, since its settled verdict was looked up before the blind file was written (C940-674); the lookup (`runs/c940/probe_ids/eye_keys.py`) made to match an entry only where it starts (C940-675) and to print each slide row's own agreement status (C940-680), each tested before and after; the digest's dropped list made to name each sentence's filing date and document (C940-676); the quote probe over C940-673 to C940-683, 92 of 109 found in the extract and the other 17 strings of the digest, lookup and samples, with one wording of C940-680 corrected (C940-684); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date, `runs/c940/merge_c684.out`); no table write | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c684.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c684.out`); no em dash in any file the branch changes (`runs/c940/branch_files_c684.txt`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-100 | `wip/c940-large-load` at 645c71f76 or later | The same as C940-99 (which this row replaces), still on table138, with reviews C940-685 to C940-696: eye reads 408 to 417, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py` (C940-685, C940-686, C940-688 to C940-695); 600 of 600 kept rows as settled at the first pass and 600 of 600 dropped sentences as settled, read blind; the lookup (`runs/c940/probe_ids/eye_keys.py`) made to print the words around each kept row's figure, so a row is read and described by its own figure and not by the end of a cut line, tested before and after over eye reads 380 to 409 with no line of a row's key changed (C940-687); two descriptions corrected to the figure's own words, CMS Energy's "1½ - 2 GW Qualified" (C940-685) and Oncor's "Includes 24 GW demand in the Permian Basin" (C940-686); the quote probe over C940-685 to C940-695, 161 of 164 found in the extract and the other 3 document names of the dropped samples (C940-696); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date, `runs/c940/merge_c696.out`); no table write | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c696.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c696.out`); no em dash in any file the branch changes, none under site/ (`runs/c940/branch_files_c696.txt`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-101 | `wip/c940-large-load` at 0683b7ab8 or later | The same as C940-100 (which this row replaces), still on table138, with reviews C940-697 to C940-719: eye reads 418 to 438, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py` (C940-697 to C940-707, C940-709 to C940-718); 1,260 of 1,260 kept rows as settled at the first pass and 1,260 of 1,260 dropped sentences as settled, read blind; one wording of C940-713 corrected before its commit (the Atlas rows of three dates, one row each); the quote probes over C940-697 to C940-707, 214 of 214 found in the extract (C940-708), and over C940-709 to C940-718, 189 of 189 found (C940-719); so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date, `runs/c940/merge_c719.out`); no table write, no code change | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c719.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c719.out`); no em dash in any file the branch changes, none under site/ (`runs/c940/branch_files_c719.txt`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-102 | `wip/c940-large-load` at 1fc50ad3b or later | The same as C940-101 (which this row replaces), still on table138, with reviews C940-720 to C940-782: eye reads 439 to 497, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py` (C940-720 to C940-732, C940-734 to C940-750, C940-752 to C940-765, C940-767 to C940-781); 3,540 of 3,540 kept rows as settled at the first pass and 3,540 of 3,540 dropped sentences as settled, read blind; the quote probes over C940-720 to C940-732, 267 of 267 found in the extract (C940-733), over C940-734 to C940-750, 341 of 342 (C940-751), over C940-752 to C940-765, 232 of 234 (C940-766), and over C940-767 to C940-781, 244 of 246 (C940-782), the 5 not found all the name of a list the probes' digest prints, not words of a filing; so still settled 573 right, 131 Known limits, 47 not sure; origin/main merged (already up to date, `runs/c940/merge_c782.out`); no table write, no code change | chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c782.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c782.out`); no em dash in any file the branch changes, none under site/ (`runs/c940/branch_files_c782.txt`); no site file, so no site build | after 20 December (a docs push deploys) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-103 | `wip/c940-large-load` at f174af49d or later | The same as C940-102 (which this row replaces), still on table138, with reviews C940-783 to C940-856: eye reads 498 to 562, each drawn with `--fewest`, read blind on both sides and closed by `runs/c940/close_eye.py`; every kept row as settled after the full read and every dropped sentence as settled, read blind, with one first-pass slip of mine caught by the comparison and corrected before the close (C940-841); the quote probes over those items found every quoted filing passage, the few not found being names of lists or lines of the probes' own run files; so still settled 573 right, 131 Known limits, 47 not sure. New since C940-102, at chain 900's held_public find of 18 December: `docs/state/c940/part_e_commission_facts.csv` (78 rows naming rows of the internal `large_load_statements`) and its 15 copies under `runs/c940/` taken out of git and kept on this machine only; `runs/c940/review_counts.py` reads it there, counts unchanged (C940-855, C940-856). The file stays in earlier commits of this branch; removing it from history is not done here. origin/main merged (`runs/c940/merge_c856.out`); no table write | `warehouse/held_public.py --tables <main checkout>/warehouse/output --only docs/reviews,docs/state,runs/c925,runs/c940,tests` says nothing new (`runs/c940/held_public_c856.out`); chain 925's and 940's 363 tests pass on the branch (`runs/c940/tests_c856.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c856.out`); no em dash in any file the branch changes, none under site/ (`runs/c940/branch_files_c856.txt`); no site file, so no site build | now (Samuel's word of 18 December, 02:42 PST, ended the freezes; the large-load table stays internal) | superseded by C940-104: not landed (each C940 row replaced the one before; chain 900 lands the newest, on Samuel's word of 18 December 2026) |
+| C940-104 | `wip/c940-large-load` at ded4eca7be or later | The same as C940-103 (which this row replaces), with review C940-857: Part E's `runs/c940/parte/held_rows.csv`, `held_rows_next.csv` and `new_facts.csv` (rows of the internal `large_load_statements`, found by chain 900's check over `runs/`) taken out of git and kept on this machine only, after C940-855 and C940-856 did the same for `part_e_commission_facts.csv` and its 15 copies; to land as one squash commit from the branch's tree, so main's history holds none of them (the branch's earlier commits are Samuel's to decide); origin/main merged (`runs/c940/merge_c857.out`); no table write, no code change | on a clean checkout of the head: `runs/c900/held_public_runs.py runs/c940,runs/c925 -- --tables <main checkout>/warehouse/output` says nothing new, 3,139 files (`runs/c940/held_public_runs_c857.out`), and `warehouse/held_public.py --tables <main checkout>/warehouse/output --only docs/reviews,docs/state,runs/c925,runs/c940,tests` says nothing new, 2,148 files (`runs/c940/held_public_c857.out`); chain 925's and 940's 363 tests pass (`runs/c940/tests_c857.out`); the tests that read this file pass with this row (`runs/c940/tests_landing_c857.out`); no em dash in any file the branch changes, none under site/ (`runs/c940/branch_files_c857.txt`); no site file, so no site build | now (Samuel's word of 18 December, 02:42 PST, ended the freezes; the large-load table stays internal) | requested |
