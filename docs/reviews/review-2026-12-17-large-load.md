@@ -37,6 +37,14 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 05:07 UTC
+
+- **C940-636, the first-pass probe run again, to eye read 374 (`runs/c940/probe_ids/firstpass_misses.py`, `runs/c940/probe_ids/firstpass_misses138g.out`): no settled verdict to change.**
+  - 263 eye reads with a first pass (eye107 to eye374), 15,751 row reads: 15,508 as settled (98.5%), 243 differing; against the verdicts as they stood at each read, 232 of 15,750 differing (98.5% as settled then). By settled verdict: Known limits 176 of 2,771 row reads differing (6.4%), not sure 6 of 979 (0.6%), right 61 of 12,001 (0.5%).
+  - The 24 reads since the last run (eye351 to eye374, C940-609) add 1,440 row reads and 8 differences, each a settled Known limit that a first pass marked right: CenterPoint's 10-Q ~2 GW of studied load and NorthWestern's slide of 5 June 2025 (eye351, C940-610); Oncor's Oil + Gas 5 GW (eye356, C940-615); CMS Energy's two "100 MW signed YTD" (eye364, C940-624); DTE's ~4 GW "discussions" (eye369, C940-629); Alliant Energy's QTS Madison 900 MW and Sempra's 137 GW (eye370, C940-631); Oncor's request chart's 3 GW (eye372, C940-633). None differed in a settled right or not sure row.
+  - Rows read differently at least twice: 57 (56 at the last run); the new one is CenterPoint's 10-Q ~2 GW of studied load (`c925:19ce3c03e20c36fb`), now 2 of 19 reads. Rows read differently at least once: 126 of 751 (125).
+  - Since C940-631's rule (every kept row of a listed company read in full before it is marked right), four reads (eye371 to eye374) have one difference, eye372's K30, a hand-settled row whose basis the row's own words do not show (C940-633).
+
 ## 05:06 UTC
 
 - **C940-635, eye read 374, drawn with `--fewest` (table138, seed 94374; `runs/c940/eye374/`), both sides read blind (`close.out`): no change.** The 46 kept rows of companies with a listed limit were read in full first.
