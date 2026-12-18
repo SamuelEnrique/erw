@@ -362,6 +362,17 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 10:54 No row to land; waiting.
 - 11:24 No row to land; waiting.
 
+## Resumed 18 December (Samuel's word of 18 December, 02:42 PST: not selected to SCV; both freezes end; land everything)
+
+His words: "We were not selected to SCV. We do not need the freeze anymore. We can land everything we've built. The links that we sent to the review committee should become obsolete (stop working)." The order he gave: (1) the reviewer links end, first and alone; (2) both freezes end (scripts/scv_freeze.py and docs/state/after_freeze.md), his words recorded where each freeze's rules ask, the two freeze checks out of the gate in that landing; (3) then, one landing at a time through the gate: chain 940's newest row (earlier rows superseded), row C945-1, and the rows of after_freeze.md in the order of docs/reviews/after-freeze-plan-2026-12-17.md (origin/wip/c945-review). Held: Part 1 of docs/reviews/rulings-2026-12-17.md (six questions), chain 940's Q1 to Q7 (the large-load table stays internal), any row the plan marks as needing his yes (AF7, AF8). Part 2 of the rulings keeps 21 December. At the end: docs/reviews/review-2026-12-18-landed.md, then stop.
+
+- 11:41 Landing 1 (the links end) written on `task/c900-land-42` / `wip/c900-land42` at `4004cc9b0`: `EXPIRES` to `2026-12-17T23:59:59Z` (a moment already past, the format the tests pin); his words as the waiver row of `site/lib/reviewer.ts`; test 14100's pin of EXPIRES follows; `site/scripts/test-reviewer.mjs` runs the open-link tests on a clock one day before EXPIRES and adds a test on the real clock (every token answers the in-review page; 11 tests pass), test 12201 counts 11. Checks with a temporary node_modules junction: the three reviewer node tests pass; 112 test files 1,510 passed, 5 failed, and those 5 (test_session161, 8410 twice, 8430 twice) fail the same on unchanged main `f7c5a673e` (node tests the gate's suite skips before npm ci). Junction removed. Gate launched detached at 11:40 UTC (`runs/c153/gate_held.sh`, port 4911, lock c900-l42, outdir runs/c900/gate42).
+
+
+## If this window stops here (kept current)
+
+- (11:41) Landing 1 (`wip/c900-land42`, `4004cc9b0`) is in its gate (runs/c900/gate42.log, runs/land_check/<sha>.txt). If the gate passed: freeze status, before snapshot, push `HEAD:task/c900-land-42`, watch the run, after snapshot, compare; then open reviewer-2's link from `scv-private\reviewer-links.txt` on production (never print the token) and write what it answered on the review page. Then landing 2 (both freezes end), then the list.
+
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
 Done today: landings K (`d97b685b5`), L (`d2af46e6c`) and M (`190f8c3d1`), each 0 differences. Left, in this order:
