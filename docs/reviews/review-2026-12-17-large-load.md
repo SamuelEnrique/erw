@@ -40,7 +40,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 ## 02:32 UTC
 
 - **C940-528, eye read 277, drawn with `--fewest` (table138, seed 94277; `runs/c940/eye277/`), both sides read blind (`close.out`): no change.**
-  - Kept, first pass: 60 of 60 as settled. After the full read: 46 right, 11 Known limits, 3 not sure (Q4 3). The 11 Known limits are each listed: Oncor's 14 GW "Eligible" and 24 GW of base load read asked (5 November 2026) and Sempra's 137 GW with no state (25 February 2025); CenterPoint's category mix (5 GW, 27 October 2026); WEC's copies with no state (the I-94 deck's 2.6 GW, 1 June 2026; Vantage, 11 May 2026; Port Washington, 4 August 2025); CMS's 450 MW Online and its pipeline chart (5 GW, 28 April 2026); FirstEnergy's ~4 GW of the 27 October 2026 deck; Alliant's QTS Madison 900 MW (7 November 2025).
+  - Kept, first pass: 60 of 60 as settled. After the full read: 46 right, 11 Known limits, 3 not sure (Q4 3). The 11 Known limits are each listed: Oncor's 14 GW "Eligible" and 24 GW of base load read asked (5 November 2026) and Sempra's 137 GW with no state (25 February 2025); CenterPoint's category mix (5 GW, 27 October 2026); WEC's copies with no state (the I-94 deck's 2.6 GW, 1 June 2026; Vantage, 11 May 2026; Port Washington, 4 August 2025); CMS's 450 MW Online (30 October 2025) and its pipeline chart (5 GW, 28 April 2026); FirstEnergy's ~4 GW of the 27 October 2026 deck; Alliant's QTS Madison 900 MW (7 November 2025).
   - Dropped, read blind: 60 of 60 as settled, all right.
   - Settled, unchanged: 751 rows, 573 right, 131 Known limits, 47 not sure; dropped, 607 sentences in 14,896 reads.
 
