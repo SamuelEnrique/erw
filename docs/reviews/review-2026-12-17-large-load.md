@@ -41,7 +41,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 - **C940-479, eye read 232 (table138, seed 94232; `runs/c940/eye232/`), both sides read blind (`close.out`): no change.**
   - Kept, first pass: 60 of 60 as settled, no difference. After the full read: 44 right, 13 Known limits, 3 not sure (Q4 3). The 13 Known limits are each listed: WEC's footnote 3,200 MW (4 December 2026, C940-316), its "Adding 500 MW" (1 April 2026, C940-288) and its 2.2 GW in WEC Energy Group's 10-Q with no state (4 August 2026); the merger deck's FPL 8 GW; AES's 1.2 GW sub-bullet (C940-315) and AES Indiana's 390 MW (C940-317); CenterPoint's chart of cumulative energization (8 GW, 27 October 2026); DTE's 4 GW reading "discussions" (15 May 2026); CMS's 660 MW (28 April 2026, C940-360) and its pipeline chart (5 GW, 28 July 2026; 900 MW, 30 October 2025); NorthWestern's slides with no state (3 September 2025, two rows).
-  - Dropped, read blind: 60 of 60 as settled, all right. From C940-478 on, every dropped sentence with more than one figure is printed for the blind read whatever its first figure's reason, so that a sentence like ConEd's (its first figure charging, its second a listed limit) is not passed over.
+  - Dropped, read blind: 60 of 60 as settled, all right. From this read on, the list of dropped heads I read first keeps every sentence with more than one figure, whatever its first figure's reason (until now I had set aside heads whose first reason was plainly generation, a threshold or a peak), so that a sentence like ConEd's (its first figure charging, its second a listed limit) is not passed over.
   - Settled, unchanged: 751 rows, 573 right, 131 Known limits, 47 not sure; dropped, 607 sentences in 12,196 reads.
 
 ## 01:22 UTC
