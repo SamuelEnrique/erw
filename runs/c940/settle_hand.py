@@ -81,6 +81,10 @@ GROUPS = [
      "306ed9b80afd70eb d16c72079121aac1 9e3f9d1afeb1d0fb"),
     ("known limits", "listed: a sub-bullet whose lead-in the extract did not keep has no stage (AES's 10-Q of 1 August 2024, its 1.2 GW, not stated); "
      "eye reads 56 and 61 called it right (C940-315)", "750d846f538f4b1b"),
+    ("known limits", "listed (C940-423): ERCOT's Batch Zero classes are read by the words nearest each figure (base load read asked): "
+     "CenterPoint's 'Eligible as Base Load(2) ~10GWs' of 28 July 2026, the same figure as the 10-Q's '10 gigawatts of its previously "
+     "submitted base load demand' and the slide of 27 October 2026, both settled so since C940-297; C940-316 paired copies by their "
+     "fields, and this one's state and stage words differ; reads before C940-423 called it right", "41a549f2fbebc447"),
 ]
 HAND = {}
 for verdict, reason, ids in GROUPS:

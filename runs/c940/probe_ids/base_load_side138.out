@@ -1,0 +1,164 @@
+aep 2026-07-30 10-Q mw=40000 stage=asked [prospective|the sentence] state=TX -> right  c925:56d2cecd7c7
+   W: EP Texas received approximately $2 billion of financial security in the form of cash collateral, corporate or parental guarantees and letters of credit for the 40 gigawatts of prospective load seeking consideration for participation in the Batch Zero process.
+   B: 13 eye read(s) agree
+aep 2026-07-30 10-Q mw=45000 stage=under agreement [executed Letters of Agreement|the sentence] state=TX -> right  c925:394db4d3eff
+   W: AEP Texas has executed Letters of Agreement for approximately 45 gigawatts of incremental load by 2030, including approximately 40 gigawatts of prospective load seeking consideration under ERCOT's Batch Zero process, a one
+   B: 6 eye read(s) agree
+aep 2026-10-28 10-Q mw=45000 stage=asked [prospective|the sentence] state=TX -> right  c925:bfa68e2a934
+   W: EP Texas received approximately $2 billion of financial security in the form of cash collateral, corporate or parental guarantees and letters of credit for the 45 gigawatts of prospective load seeking consideration for participation in the Batch Zero process through 2032.
+   B: 10 eye read(s) agree
+aep 2026-10-28 10-Q mw=49000 stage=under agreement [executed Letters of Agreement|the sentence] state=TX -> right  c925:b13cc4ef4a8
+   W: AEP Texas has executed Letters of Agreement for approximately 49 gigawatts of incremental load by 2031, including prospective load seeking consideration under ERCOT's Batch Zero process.
+   B: 8 eye read(s) agree
+centerpoint 2026-10-27 8-K mw=2000 stage=asked [Eligible|the figure before it] state= -> known limits  c925:04d40271d86
+   W: CATEGORY MIX Share of Batch Zero submissions 55% 15% 30% Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~2 GWs Incremental Demand(4) ~5 GWs +2 GWs Distribution & lower voltage transmission growth 2030E load growth remains at 1
+   B: 6 eye read(s) agree
+centerpoint 2026-10-27 10-Q mw=2000 stage=asked [submitted|the sentence] state=TX -> known limits  c925:19ce3c03e20
+   W: Houston Electric estimates that 10 gigawatts of its previously submitted base load demand and approximately two gigawatts of its previously submitted studied load demand remain as part of ERCOT's Batch Zero process.
+   B: settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+centerpoint 2026-07-28 8-K mw=3000 stage=asked [eligible|the sentence] state=TX -> known limits  c925:cf88540d4aa
+   W: | CenterPoint Energy | 4 2027 2028 2029 2030 2031 ESTIMATED CUMULATIVE ENERGIZATION BY YEAR Batch Zero eligible submissions(1) CATEGORY MIX Share of ERCOT submissions ~3 GWs ~9 GWs ~11GWs ~13GWs ~55% Ba
+   B: 11 eye read(s) agree
+centerpoint 2026-10-27 8-K mw=3000 stage=not stated [|] state= -> known limits  c925:4953bd10f9a
+   W: | CenterPoint Energy | 12 2027 2028 2029 2030 ESTIMATED CUMULATIVE ENERGIZATION BY YEAR Expected Batch Zero large load demand(1) ~3 GWs ~8 GWs ~11GWs ~12GWs Increasing and Accelerating Demand Expected Ba
+   B: 12 eye read(s) agree
+centerpoint 2026-07-28 8-K mw=4000 stage=asked [Eligible|the figure before it] state=TX -> known limits  c925:6371f7cd31c
+   W: | CenterPoint Energy | 4 2027 2028 2029 2030 2031 ESTIMATED CUMULATIVE ENERGIZATION BY YEAR Batch Zero eligible submissions(1) CATEGORY MIX Share of ERCOT submissions ~3 GWs ~9 GWs ~1
+   B: 6 eye read(s) agree
+centerpoint 2026-10-27 8-K mw=5000 stage=asked [Eligible|the figure before it] state= -> known limits  c925:f3d17008a40
+   W: CATEGORY MIX Share of Batch Zero submissions 55% 15% 30% Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~2 GWs Incremental Demand(4) ~5 GWs +2 GWs Distribution & lower voltage transmission gro
+   B: 6 eye read(s) agree
+centerpoint 2026-10-27 8-K mw=8000 stage=not stated [|] state= -> known limits  c925:9877faedbe8
+   W: | CenterPoint Energy | 12 2027 2028 2029 2030 ESTIMATED CUMULATIVE ENERGIZATION BY YEAR Expected Batch Zero large load demand(1) ~3 GWs ~8 GWs ~11GWs ~12GWs Increasing and Accelerating Demand Ex
+   B: 15 eye read(s) agree
+centerpoint 2026-07-28 8-K mw=10000 stage=asked [Eligible|the sentence] state=TX -> right  c925:41a549f2fbe
+   W: RY MIX Share of ERCOT submissions ~3 GWs ~9 GWs ~11GWs ~13GWs ~55% Base load represents the largest share of submissions. 55% 25% 20% Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~4 GWs Incremental Demand(4) ~3 GWs Increasing and Accelerating Demand Batch Zero eligible submissions would represent more th
+   B: 18 eye read(s) agree
+centerpoint 2026-10-27 8-K mw=10000 stage=asked [Eligible|the sentence] state= -> known limits  c925:08315d66248
+   W: CATEGORY MIX Share of Batch Zero submissions 55% 15% 30% Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~2 GWs Incremental Demand(4) ~5 GWs +2 GWs Distribution & lower voltage transmission growth 2030E load growth remains at 14 GW
+   B: settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+centerpoint 2026-10-27 10-Q mw=10000 stage=asked [submitted|the sentence] state=TX -> known limits  c925:a491675d393
+   W: Houston Electric estimates that 10 gigawatts of its previously submitted base load demand and approximately two gigawatts of its previously submitted studied load demand remain as part of ERCO
+   B: settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+centerpoint 2026-10-27 8-K mw=11000 stage=not stated [|] state= -> known limits  c925:069a47a2545
+   W: | CenterPoint Energy | 12 2027 2028 2029 2030 ESTIMATED CUMULATIVE ENERGIZATION BY YEAR Expected Batch Zero large load demand(1) ~3 GWs ~8 GWs ~11GWs ~12GWs Increasing and Accelerating Demand Expected Batch Zero demand would represent more than a 55% increase in peak load demand(1) Note: Refer to slide 
+   B: 13 eye read(s) agree
+centerpoint 2026-10-27 8-K mw=12000 stage=asked [eligible|the figure before it] state=TX -> right  c925:583f1be05f9
+   W: s that are not expected to be eligible for base load or studied load but could be considered in future batches (5) 2030E load growth totals 14 GWs comprised of 12 GWs of Batch Zero demand plus 2 GWs of distribution-level and lower (<75MW) transmission demand growth
+   B: 13 eye read(s) agree
+centerpoint 2026-07-28 8-K mw=13000 stage=asked [Eligible|the sentence] state=TX -> known limits  c925:83ac84fbb24
+   W:  2028 2029 2030 2031 ESTIMATED CUMULATIVE ENERGIZATION BY YEAR Batch Zero eligible submissions(1) CATEGORY MIX Share of ERCOT submissions ~3 GWs ~9 GWs ~11GWs ~13GWs ~55% Base load represents the largest share of submissions. 55% 25% 20% Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~4 GWs Incremental Dem
+   B: settled by hand: listed: a chart of cumulative energization by year (CenterPoint's ~13 GW of 28 July 2026)
+centerpoint 2026-07-28 8-K mw=14000 stage=asked [eligible|the sentence] state=TX -> right  c925:0358a70e892
+   W: The company also announced that it submitted over 17 gigawatts of large load projects through ERCOT's Batch Zero process, of which approximately 14 gigawatts are expected to be eligible as base load or studied load.
+   B: 7 eye read(s) agree
+centerpoint 2026-07-28 8-K mw=14000 stage=asked [requests|the sentence] state=TX -> right  c925:7a0e96a40c9
+   W: uests to ERCOT Batch Zero criteria (8) Refers to capital investment opportunities through 2035 outside of 10-year capital plan from 2026-2035 4 (1) Represents ~14 GWs of new large load requests expected to be eligible for base load or studied load compared to Houston Electric's current system peak demand of 21 GWs.
+   B: 10 eye read(s) agree
+centerpoint 2026-07-28 10-Q mw=14000 stage=asked [potential|the sentence] state=TX -> right  c925:25dacf5e21b
+   W: Houston Electric estimates that approximately 14 gigawatts of its potential large-load customers are eligible to be considered part of ERCOT's Batch Zero process, including the execution of Facilities Exten
+   B: 11 eye read(s) agree
+centerpoint 2026-10-27 8-K mw=14000 stage=not stated [|] state=TX -> right  c925:c857debb1c9
+   W: he Batch Zero process that are not expected to be eligible for base load or studied load but could be considered in future batches (5) 2030E load growth totals 14 GWs comprised of 12 GWs of Batch Zero demand plus 2 GWs of distribution-level and lower (<75MW) transmission demand growth
+   B: 6 eye read(s) agree
+centerpoint 2026-10-27 10-Q mw=14000 stage=asked [submitted|the sentence] state=TX -> right  c925:ea445ffc7bc
+   W: Houston Electric originally submitted approximately 14 gigawatts of demand related to its potential large-load customers as part of ERCOT's Batch Zero process, which included the execution of Facilities Extension
+   B: 4 eye read(s) agree
+centerpoint 2026-07-28 8-K mw=17000 stage=asked [submitted|the sentence] state=TX -> right  c925:0958ad5ef90
+   W: The company also announced that it submitted over 17 gigawatts of large load projects through ERCOT's Batch Zero process, of which approximately 14 gigawatts are expected to be eligible as base load or studied 
+   B: 6 eye read(s) agree
+dte 2025-11-07 8-K mw=4000 stage=asked [opportunities|the figure before it] state=MI -> right  c925:bcbc14df4c4
+   W: rtunity Next Steps • Advanced discussions with multiple hyperscalers for ~3 GW of additional load • Multiple other co-locator opportunities for an additional 3-4 GW of new load • Additional demand expected as customers expand • Load ramps require investments in new baseload generation and/or related storage investment 
+   B: 5 eye read(s) agree
+dte 2025-12-05 8-K mw=4000 stage=asked [opportunities|the sentence] state=MI -> right  c925:1177fa7f3ab
+   W: cussions progressing well; opportunity to sign an additional power supply agreement by early 2026 • Multiple other co-locator opportunities for an additional 3-4 GW of new load • Additional demand expected as customers expand • Load ramps require investments in new baseload generation and/or related storage investment 
+   B: settled by hand: C940-316: the 4 GW of DTE's '3-4 GW' reads its own 'opportunities' (decks of 5 December 2025 and 17 February 2026), as the deck of 7 November 2025 settled right does; the listed limit is of the rows whos
+dte 2026-02-17 8-K mw=4000 stage=asked [opportunities|the sentence] state=MI -> right  c925:adfe9fd87a8
+   W: r ~3 GW of additional load • Discussions progressing well; advancing agreements with additional customer • Multiple other opportunities provide an additional 3-4 GW of new load • Additional demand expected as customers expand • Load ramps will require investments in new baseload generation, renewables and/or related st
+   B: settled by hand: C940-316: the 4 GW of DTE's '3-4 GW' reads its own 'opportunities' (decks of 5 December 2025 and 17 February 2026), as the deck of 7 November 2025 settled right does; the listed limit is of the rows whos
+dte 2026-03-23 8-K mw=4000 stage=asked [discussions|the figure before it] state=MI -> known limits  c925:728981527cc
+   W: xisting customers • Advanced discussions with additional hyperscalers for ~2 GW of additional load • Multiple other opportunities could provide an additional 3-4 GW of new load • Additional demand expected longer-term as customers expand • Opportunities would require investments in new baseload generation, renewables a
+   B: 6 eye read(s) agree
+dte 2026-04-30 8-K mw=4000 stage=asked [discussions|the figure before it] state=MI -> known limits  c925:c3817ca7fcd
+   W:  discussions with additional hyperscalers for ~2 GW of additional load • Multiple other opportunities with hyperscalers and other customers for an additional 3-4 GW of new load • Additional demand expected longer-term from customer expansions • Opportunities would require investments in new baseload generation, renewab
+   B: 6 eye read(s) agree
+dte 2026-05-15 8-K mw=4000 stage=asked [discussions|the figure before it] state=MI -> known limits  c925:fa82749364d
+   W:  discussions with additional hyperscalers for ~2 GW of additional load • Multiple other opportunities with hyperscalers and other customers for an additional 3-4 GW of new load • Additional demand expected longer-term from customer expansions • Opportunities would require investments in new baseload generation, renewab
+   B: 8 eye read(s) agree
+dte 2026-09-28 8-K mw=4000 stage=asked [discussions|the figure before it] state=MI -> known limits  c925:3a059894b87
+   W:  discussions with additional hyperscalers for ~2 GW of additional load • Multiple other opportunities with hyperscalers and other customers for an additional 3-4 GW of new load • Additional demand expected longer-term from customer expansions • Opportunities would require investments in new baseload generation, renewab
+   B: settled by hand: the blind second read (eye read 100, C940-301) found a listed Known limit the one earlier read had called right: WEC's Microsoft 500 MW, DTE's 3-4 GW, WEC Energy Group's Port Washington copy with no stat
+dte 2026-11-05 8-K mw=4000 stage=asked [discussions|the figure before it] state=MI -> known limits  c925:a1c2761928e
+   W: 2 GW of additional load; targeting additional agreement by end of 2026 • Multiple other opportunities with hyperscalers and other customers for an additional 3-4 GW of new load • Additional demand expected longer-term from customer expansions • Opportunities would require investments in new baseload generation, renewab
+   B: 8 eye read(s) agree
+sempra 2026-08-06 8-K mw=9000 stage=in study [studies|the sentence] state=TX -> right  c925:a990c02eb00
+   W: Includes: ~8 GW already energized and continuing to ramp, ~9 GW with technical studies validated by ERCOT, and ~10 GW with technical studies awaiting ERCOT validation that will become studied load if not validated.
+   B: 13 eye read(s) agree
+sempra 2026-08-06 8-K mw=10000 stage=in study [studies|the sentence] state=TX -> right  c925:708a58812ac
+   W: Includes: ~8 GW already energized and continuing to ramp, ~9 GW with technical studies validated by ERCOT, and ~10 GW with technical studies awaiting ERCOT validation that will become studied load if not validated.
+   B: 9 eye read(s) agree
+sempra 2026-11-05 8-K mw=10000 stage=in service [already energized|the sentence] state=TX -> right  c925:deaa59b952d
+   W: Within Oncor's footprint, approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW as studied load.
+   B: 11 eye read(s) agree
+sempra 2026-11-05 8-K mw=10000 stage=in service [already energized|the sentence] state=TX -> right  c925:eba86b3f18e
+   W: tion from ERCOT of customer loads submitted as part of ERCOT's Batch Zero process; approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW has been classified as studied load where Oncor is the transmission service provider.
+   B: 8 eye read(s) agree
+sempra 2026-11-05 8-K mw=10000 stage=in service [Energized|the chart's label in its place] state=TX -> right  c925:85c89557e34
+   W: of 45 GW, an increase of ~135% over Oncor's system peak load of 33 GW, supporting robust upside capital opportunities at Oncor Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW Studied Load Energized Studied Load Energized Base Load Base Load 44 GW 45 GW Batch Zero Batch Zero 1 2 Eligible Load Conditional Load 19 GW 14 GW Base Lo
+   B: 9 eye read(s) agree
+sempra 2026-11-05 8-K mw=14000 stage=asked [Eligible|the figure before it] state=TX -> known limits  c925:92d359aea0d
+   W: W 8 GW 21 GW 10 GW Studied Load Energized Studied Load Energized Base Load Base Load 44 GW 45 GW Batch Zero Batch Zero 1 2 Eligible Load Conditional Load 19 GW 14 GW Base Load Base Load Expected Batch Zero Interconnection Process 3 7/24/2026 9/3/2026 12/10/2026 2/2027 4/9/2027 Summer 2027 2H-2027 ERCOT initial validati
+   B: 11 eye read(s) agree
+sempra 2026-08-06 8-K mw=17000 stage=in study [studied|the sentence] state=TX -> right  c925:e71ae51044b
+   W:  GW of large-load requests in Oncor's service territory are expected to be eligible as base or studied load, consisting of approximately 27 GW of base load and 17 GW of studied load.
+   B: 7 eye read(s) agree
+sempra 2026-08-06 8-K mw=17000 stage=in study [studied|the sentence] state=TX -> right  c925:959f2c22645
+   W:  to be eligible as base or studied load to be connected to Oncor's transmission system, consisting of approximately 27 gigawatts of base load and approximately 17 gigawatts of studied load.
+   B: 10 eye read(s) agree
+sempra 2026-08-06 8-K mw=17000 stage=in study [Studied|the sentence] state=TX -> right  c925:3433f3fffc1
+   W: al 140%+ increase over Oncor's 31 GW peak demand. * Batch Zero Applicable Load 2 ▪ Initial submission of 44 GW collateralized by $2B+ from large load customers 17 GW Studied Load ▪ Applicable PUCT requirements include: ▪ Technical studies approved by ERCOT ✓ 44 GW ▪ Post financial security ✓ Batch Zero 4 Eligible Load 
+   B: 7 eye read(s) agree
+sempra 2026-11-05 8-K mw=19000 stage=asked [Eligible|the figure before it] state=TX -> known limits  c925:9b8e89a6173
+   W: Sempra Sempra Sempra Parent Texas California Infrastructure 31 60 138 193 97 138 197 242 249 230 238 253 Batch Zero Update Oncor's Batch Zero submissions represent potential incremental load of 45 GW, an increase of ~135% over Onc
+   B: settled by hand: listed (C940-316): ERCOT's Batch Zero classes are read by the words nearest each figure, and Oncor's 'base load' figures read asked; the other copy of each figure (27 GW of 6 August 2026, 24 GW of 5 Nove
+sempra 2026-11-05 8-K mw=21000 stage=in study [studied|the sentence] state=TX -> right  c925:b3ceaa2aac7
+   W: Within Oncor's footprint, approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW as studied load.
+   B: 10 eye read(s) agree
+sempra 2026-11-05 8-K mw=21000 stage=in study [studied|the sentence] state=TX -> right  c925:cfbe0146513
+   W: mitted as part of ERCOT's Batch Zero process; approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW has been classified as studied load where Oncor is the transmission service provider.
+   B: 12 eye read(s) agree
+sempra 2026-11-05 8-K mw=21000 stage=in study [Studied Load|the chart's label in its place] state=TX -> right  c925:232c58fc495
+   W:  load of 45 GW, an increase of ~135% over Oncor's system peak load of 33 GW, supporting robust upside capital opportunities at Oncor Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW Studied Load Energized Studied Load Energized Base Load Base Load 44 GW 45 GW Batch Zero Batch Zero 1 2 Eligible Load Conditional Load 19 GW 14 GW B
+   B: 8 eye read(s) agree
+sempra 2026-11-05 8-K mw=24000 stage=asked [submitted|the sentence before] state=TX -> known limits  c925:689f5a13880
+   W: Within Oncor's footprint, approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW as studied load.
+   B: settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+sempra 2026-11-05 8-K mw=24000 stage=asked [submitted|the sentence] state=TX -> known limits  c925:0135840eb8d
+   W: Oncor has also received conditional classification from ERCOT of customer loads submitted as part of ERCOT's Batch Zero process; approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW has been classified as studied load where Oncor is the
+   B: settled by hand: listed (C940-316): ERCOT's Batch Zero classes are read by the words nearest each figure, and Oncor's 'base load' figures read asked; the other copy of each figure (27 GW of 6 August 2026, 24 GW of 5 Nove
+sempra 2026-08-06 8-K mw=27000 stage=asked [requests|the figure before it] state=TX -> known limits  c925:51f28cb907c
+   W: mined, approximately 44 GW of large-load requests in Oncor's service territory are expected to be eligible as base or studied load, consisting of approximately 27 GW of base load and 17 GW of studied load.
+   B: settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+sempra 2026-08-06 8-K mw=27000 stage=asked [requests|the figure before it] state=TX -> known limits  c925:7a400d07db2
+   W: igawatts of large-load requests are expected to be eligible as base or studied load to be connected to Oncor's transmission system, consisting of approximately 27 gigawatts of base load and approximately 17 gigawatts of studied load.
+   B: settled by hand: listed (C940-316): ERCOT's Batch Zero classes are read by the words nearest each figure, and Oncor's 'base load' figures read asked; the other copy of each figure (27 GW of 6 August 2026, 24 GW of 5 Nove
+sempra 2026-08-06 8-K mw=27000 stage=asked [Eligible|the figure before it] state=TX -> known limits  c925:d36410c80e4
+   W:  financial security ✓ Batch Zero 4 Eligible Load 3 ▪ Provide contribution in aid of construction for direct interconnection cost ✓ ▪ Demonstrate site control ✓ 27 GW ▪ Attestations for site permitting, end use customer, equipment, and labor 5 ✓ Base Load *Subject to PUCT + ERCOT review / approval 5
+   B: settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+sempra 2026-08-06 8-K mw=44000 stage=asked [requests|the sentence] state=TX -> right  c925:9b65657730c
+   W: While the timeline of the Batch Zero process remains to be determined, approximately 44 GW of large-load requests in Oncor's service territory are expected to be eligible as base or studied load, consisting of approximately 27 GW of base load an
+   B: 13 eye read(s) agree
+sempra 2026-08-06 8-K mw=44000 stage=asked [requests|the sentence] state=TX -> right  c925:73515cc7946
+   W: While the timeline for Batch Zero remains to be determined, approximately 44 gigawatts of large-load requests are expected to be eligible as base or studied load to be connected to Oncor's transmission system, consisting of approximat
+   B: 7 eye read(s) agree
+sempra 2026-08-06 8-K mw=44000 stage=asked [requests|the sentence] state=TX -> right  c925:09eee7af549
+   W:  60 138 193 97 138 197 242 249 230 238 253 1 Batch Zero Presents Upside Capital Opportunity at Oncor Oncor's overall interconnection queue increases to 298 GW. 44 GW of customer requests are under ERCOT evaluation in Batch Zero, representing potential 140%+ increase over Oncor's 31 GW peak demand. * Batch Zero Applicab
+   B: 10 eye read(s) agree
+sempra 2026-11-05 8-K mw=45000 stage=asked [potential|the sentence] state=TX -> right  c925:c111ae864fe
+   W: California Infrastructure 31 60 138 193 97 138 197 242 249 230 238 253 Batch Zero Update Oncor's Batch Zero submissions represent potential incremental load of 45 GW, an increase of ~135% over Oncor's system peak load of 33 GW, supporting robust upside capital opportunities at Oncor Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 
+   B: 9 eye read(s) agree
+sempra 2026-08-06 8-K mw=298000 stage=asked [queue|the sentence] state=TX -> right  c925:6b8ae30ccd3
+   W: cture 31 60 138 193 97 138 197 242 249 230 238 253 1 Batch Zero Presents Upside Capital Opportunity at Oncor Oncor's overall interconnection queue increases to 298 GW. 44 GW of customer requests are under ERCOT evaluation in Batch Zero, representing potential 140%+ increase over Oncor's 31 GW peak demand. * Batch Zero 
+   B: 10 eye read(s) agree
+
+54 rows whose figure has 'base load', 'studied load' or 'Batch Zero' within 160 characters; 54 drawn and settled

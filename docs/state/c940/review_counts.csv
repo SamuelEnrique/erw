@@ -16,8 +16,8 @@ rows found again: yes,968,x_found_again == yes
 settled verdicts: rows,751,rows of docs/state/c940/settled_verdicts.csv
 settled verdicts: rows of the generic reader in the table,751,"of those, event_id among the table's generic rows"
 settled verdicts: rows read at least twice,751,eye_reads names two or more eye reads (eyeN:)
-settled verdicts: right,576,verdict == right
-settled verdicts: known limits,128,verdict == known limits
+settled verdicts: right,575,verdict == right
+settled verdicts: known limits,129,verdict == known limits
 settled verdicts: not sure,47,verdict == not sure
 settled verdicts: not right,0,verdict == not right
 settled dropped sentences: sentences,607,rows of docs/state/c940/settled_dropped.csv
@@ -221,6 +221,8 @@ eye182: kept rows right,45 of 60,"runs/c940/eye182/kept_60.csv, verdict == right
 eye182: dropped sentences right,59 of 60,"runs/c940/eye182/dropped_60.csv, verdict == right, of those judged"
 eye183: kept rows right,48 of 60,"runs/c940/eye183/kept_60.csv, verdict == right, of those judged"
 eye183: dropped sentences right,59 of 60,"runs/c940/eye183/dropped_60.csv, verdict == right, of those judged"
+eye184: kept rows right,45 of 60,"runs/c940/eye184/kept_60.csv, verdict == right, of those judged"
+eye184: dropped sentences right,59 of 60,"runs/c940/eye184/dropped_60.csv, verdict == right, of those judged"
 eye19: chain 900's readers' rows right,35 of 38,"runs/c940/eye19/kept_c900.csv, verdict == right, of those judged"
 eye2: kept rows right,36 of 60,"runs/c940/eye2/kept_60.csv, verdict == right, of those judged"
 eye2: dropped sentences right,59 of 60,"runs/c940/eye2/dropped_60.csv, verdict == right, of those judged"

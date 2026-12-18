@@ -340,23 +340,23 @@ right, then mended (two companies named together in the sentence before give the
 were rightly left out. 4 hold figures of one PG&E deck that the slide reader does not read, and 1 was a figure then
 mended (PG&E's 10 GW of interest before application).
 
-Every kept row those and the later draws took (17 December 2026, 43 draws to 20:06 UTC, the last of the 45 rows no draw had taken, and 79 more to 00:01 UTC), given one verdict on the table
+Every kept row those and the later draws took (17 December 2026, 43 draws to 20:06 UTC, the last of the 45 rows no draw had taken, and 80 more to 00:05 UTC), given one verdict on the table
 written (mends 85 to 138), each read's verdict checked against that table's fields: all 751 of the generic reader's rows. A verdict counts only for a row whose fields have not changed
 since it was given; since a blind second read of the rows one draw alone had taken (eye reads 100 and 102, which agreed on 117 of 121; the
 4 others were each a kind the readers are told of), every row has at least two (the 751st, a row since mend 131, has eye read 110's and the one of
-eye read 108, which took the rows no draw had). 576 are right, 128 are of the kinds
+eye read 108, which took the rows no draw had). 575 are right, 129 are of the kinds
 the table's readers are told of, and 47 are not sure: one company's development
 agreements, read as under agreement; a retail supply agreement whose load is not said; and a federal hub agreement whose
 figure the sentence does not call load or generation. None is not right; the 751st row was, and is mended. 101 rows had been judged differently from
 one draw to another. Most of these were questions raised partway or a kind of fault judged one way and then the other.
 Each is settled by the list of kinds and the open questions (`runs/c940/settle_verdicts.py`, `runs/c940/settle_hand.py`).
-Eighteen rows whose reads had agreed they were right were later found to be kinds the list holds (three figures
-of Houston with no state, a sub-bullet whose lead-in was not kept, three of Oncor's base load figures, a copy of WEC's
+Nineteen rows whose reads had agreed they were right were later found to be kinds the list holds (three figures
+of Houston with no state, a sub-bullet whose lead-in was not kept, three of Oncor's base load figures and one of CenterPoint's, a copy of WEC's
 Microsoft footnote, AES Indiana's 390 MW in three filings, Evergy's Digital Realty expansion, WEC's 2.6 GW of three decks, CMS's new load of 2022 read as another entry's kind, FirstEnergy's ~95 GW
-of studies and Black Hills's option to 75 MW), and two settled as a listed kind read their own stage word; each is settled so (C940-315 to C940-318, C940-323, C940-326,
+of studies and Black Hills's option to 75 MW), and two settled as a listed kind read their own stage word; each is settled so (C940-315 to C940-318, C940-323, C940-326, C940-423,
 from probes that set the verdicts of copies of one figure side by side, and each row settled right beside the entries
 of the list that name its figure).
-The dropped sentences the draws took (607, in 9,256 reads) are settled the same way, one verdict each: 568 rightly
+The dropped sentences the draws took (607, in 9,316 reads) are settled the same way, one verdict each: 568 rightly
 give no row, 12 are kinds the list holds, 17 give the figure a read found missed since its mend, and 10 give a row now
 (`runs/c940/settle_dropped.py`, `docs/state/c940/settled_dropped.csv`, C940-321). A figure left out of a sentence that gives another row is a third population: all 166 on table137 (the same 166 on the table written, C940-395), read by eye in three draws, are 159 rightly left out and 7 of kinds the list holds (the merger slide's values in NextEra's copy, CenterPoint's chart of cumulative energization, ConEd's list of customers' growth) (`runs/c940/sample_partial.py`, C940-337 to C940-339).
 

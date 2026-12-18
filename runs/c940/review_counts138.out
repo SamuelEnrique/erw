@@ -14,8 +14,8 @@
                                      751  settled verdicts: rows
                                      751  settled verdicts: rows of the generic reader in the table
                                      751  settled verdicts: rows read at least twice
-                                     576  settled verdicts: right
-                                     128  settled verdicts: known limits
+                                     575  settled verdicts: right
+                                     129  settled verdicts: known limits
                                       47  settled verdicts: not sure
                                        0  settled verdicts: not right
                                      607  settled dropped sentences: sentences
@@ -219,6 +219,8 @@
                                 59 of 60  eye182: dropped sentences right
                                 48 of 60  eye183: kept rows right
                                 59 of 60  eye183: dropped sentences right
+                                45 of 60  eye184: kept rows right
+                                59 of 60  eye184: dropped sentences right
                                 35 of 38  eye19: chain 900's readers' rows right
                                 36 of 60  eye2: kept rows right
                                 59 of 60  eye2: dropped sentences right
