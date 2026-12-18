@@ -340,7 +340,7 @@ right, then mended (two companies named together in the sentence before give the
 were rightly left out. 4 hold figures of one PG&E deck that the slide reader does not read, and 1 was a figure then
 mended (PG&E's 10 GW of interest before application).
 
-Every kept row those and the later draws took (17 December 2026, 43 draws to 20:06 UTC, the last of the 45 rows no draw had taken, and 140 more to 01:41 UTC), given one verdict on the table
+Every kept row those and the later draws took (17 December 2026, 43 draws to 20:06 UTC, the last of the 45 rows no draw had taken, and 141 more to 01:42 UTC), given one verdict on the table
 written (mends 85 to 138), each read's verdict checked against that table's fields: all 751 of the generic reader's rows. A verdict counts only for a row whose fields have not changed
 since it was given; since a blind second read of the rows one draw alone had taken (eye reads 100 and 102, which agreed on 117 of 121; the
 4 others were each a kind the readers are told of), every row has at least two (the 751st, a row since mend 131, has eye read 110's and the one of
@@ -356,7 +356,7 @@ Microsoft footnote, AES Indiana's 390 MW in three filings, Evergy's Digital Real
 of studies, Black Hills's option to 75 MW, and its 3 GW pipeline of 4 February 2026 in its release and slides, WY from the tariff its 600 MW is served under), and two settled as a listed kind read their own stage word; each is settled so (C940-315 to C940-318, C940-323, C940-326, C940-423, C940-454,
 from probes that set the verdicts of copies of one figure side by side, and each row settled right beside the entries
 of the list that name its figure).
-The dropped sentences the draws took (607, in 12,796 reads) are settled the same way, one verdict each: 568 rightly
+The dropped sentences the draws took (607, in 12,856 reads) are settled the same way, one verdict each: 568 rightly
 give no row, 12 are kinds the list holds, 17 give the figure a read found missed since its mend, and 10 give a row now
 (`runs/c940/settle_dropped.py`, `docs/state/c940/settled_dropped.csv`, C940-321). A figure left out of a sentence that gives another row is a third population: all 166 on table137 (the same 166 on the table written, C940-395), read by eye in three draws, are 159 rightly left out and 7 of kinds the list holds (the merger slide's values in NextEra's copy, CenterPoint's chart of cumulative energization, ConEd's list of customers' growth) (`runs/c940/sample_partial.py`, C940-337 to C940-339).
 

@@ -3,7 +3,7 @@
 1. **Rows:** 988 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 969 figures: asked 358, in study 45, under agreement 369, in service 27, not stated 170; and 19 "none named".
    - Written internal under the data lock at 21:44 UTC (table138, mend 138). Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
-   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 573 right, 131 of a kind the Known limits list holds, 47 not sure (Q4 42, Q5 1, Q6 4; C940-377), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-490). Every sentence of the extract that gave no row has been read too, every figure left out of a sentence that gave a row (166: 159 rightly, 7 of listed kinds, C940-337 to C940-339), and every row of chain 900's readers at least once (C940-312, C940-313).
+   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 573 right, 131 of a kind the Known limits list holds, 47 not sure (Q4 42, Q5 1, Q6 4; C940-377), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-491). Every sentence of the extract that gave no row has been read too, every figure left out of a sentence that gave a row (166: 159 rightly, 7 of listed kinds, C940-337 to C940-339), and every row of chain 900's readers at least once (C940-312, C940-313).
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -36,6 +36,14 @@
    - (Q7) Fortis's 6-K of 1 August 2025 says of TEP's data-center customer: "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW". TEP's own filings give its ~300 MW agreement but not the 600 MW. Fortis's filings are read for Central Hudson only. In all, 23 figures are left out on this ground (C940-215): for TEP also "500 MW to 700 MW at a second site"; for ITC, a transmission company, Big Cedar's 1,600 MW in two phases of 800 MW, "another 1,600 MW" for the Big Cedar Load Expansion (6 May 2026) and a substation "to support 300 megawatts" (March 2026). Big Cedar's load is that of IPL's customers there, which Alliant's own filings report (1.9 GW of agreements). Should a parent's figure for a company that files its own reports be taken, named to that company? Default: no; it is a Known limit (C940-194).
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
+
+## 01:42 UTC
+
+- **C940-491, eye read 243, drawn with `--fewest` (table138, seed 94243; `runs/c940/eye243/`), both sides read blind (`close.out`): no change.**
+  - Kept, first pass: 60 of 60 as settled, no difference. After the full read: 43 right, 13 Known limits, 4 not sure (Q4 4). The 13 Known limits are each listed: CenterPoint's Houston figures with no state ("~2.5GW Under Construction" and "7.5GWs", 19 February 2026; "nearly 60GWs" of requests, 23 October 2025), its cumulative chart (4 GW, 28 July 2026) and its 10 GW of base load read asked (10-Q of 27 October 2026); WEC's copies with no state (Port Washington, 2 March 2026; the 2.6 GW deck, 11 May 2026; the 2.2 GW in WEC Energy Group's 10-Q, 30 October 2026) and its "Demand Update" 2.6 GW (1 April 2026); CMS's pipeline chart (2 GW) and 660 MW (both 28 April 2026) and its ~200 MW of 2022; Sempra's request chart of 3 March 2025 (4 GW).
+  - Two rows read with care, both right as settled: DTE's 4 GW of 6 November 2026 is the top of "3-4 GW of additional pipeline opportunities", read asked under "pipeline", not the 4 GW reading "discussions" that is listed; Black Hills's "additional load requests of 2.5 GW+" (5 November 2025) is not the listed "3 GW+" of that day.
+  - Dropped, read blind: 60 of 60 as settled, all right.
+  - Settled, unchanged: 751 rows, 573 right, 131 Known limits, 47 not sure; dropped, 607 sentences in 12,856 reads.
 
 ## 01:41 UTC
 
