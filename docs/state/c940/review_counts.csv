@@ -267,6 +267,8 @@ eye203: kept rows right,43 of 60,"runs/c940/eye203/kept_60.csv, verdict == right
 eye203: dropped sentences right,57 of 60,"runs/c940/eye203/dropped_60.csv, verdict == right, of those judged"
 eye204: kept rows right,43 of 60,"runs/c940/eye204/kept_60.csv, verdict == right, of those judged"
 eye204: dropped sentences right,60 of 60,"runs/c940/eye204/dropped_60.csv, verdict == right, of those judged"
+eye205: kept rows right,49 of 60,"runs/c940/eye205/kept_60.csv, verdict == right, of those judged"
+eye205: dropped sentences right,59 of 60,"runs/c940/eye205/dropped_60.csv, verdict == right, of those judged"
 eye21: figures not taken rightly left out,58 of 60,"runs/c940/eye21/not_taken_60.csv, verdict == right, of those judged"
 eye22: kept rows right,56 of 60,"runs/c940/eye22/kept_60.csv, verdict == right, of those judged"
 eye22: dropped sentences right,59 of 60,"runs/c940/eye22/dropped_60.csv, verdict == right, of those judged"
