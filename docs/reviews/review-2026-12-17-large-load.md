@@ -37,6 +37,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 05:18 UTC
+
+- **C940-640, a digest of the listed kinds of Known limit, by company (`runs/c940/probe_ids/listed_kinds_digest.py`, `runs/c940/probe_ids/listed_kinds_digest.out`): a rule sheet for the first pass, no verdict changed.**
+  - Of the 131 settled Known limits, 76 were settled by hand as a listed kind, 50 by eye reads alone and 5 by hand for another reason. The script prints each distinct reason that follows "listed" in a basis, by company, with the number of rows it settles, and no event id: WEC Energy Group 19 (11 of them "a place named only by its city, or a slide naming no state, gives no state"), CenterPoint 12, CMS Energy 12 (10 of them "a chart's values with no label in the text are read by the words nearest them"), Oncor 11, NorthWestern 6, AES 4, Black Hills 4, FirstEnergy 3, and Alliant, Dominion, Evergy, NextEra and PPL one each.
+  - It refines C940-639's step: before a first pass, the digest is read, not the review grepped for each drawn row's figure, so the pass reads the rules and still looks up no drawn row's verdict. The 50 Known limits settled by eye reads alone carry no worded reason; the pass meets them only through the method's own lists, as before.
+
 ## 05:16 UTC
 
 - **C940-639, eye read 377, drawn with `--fewest` (table138, seed 94377; `runs/c940/eye377/`), both sides read blind (`close.out`): no change.** The 42 kept rows of companies with a listed limit were read in full first.

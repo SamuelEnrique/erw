@@ -1,0 +1,74 @@
+# Listed kinds of Known limit, by company
+
+From `docs/state/c940/settled_verdicts.csv`: 76 Known limits settled by hand as a listed kind, 55 others (by eye reads 50, by hand, not a listed kind 5).
+Each line is a rule as its basis words it, with the number of rows it settles. No row is listed; a rule names its examples as its basis does.
+
+## wec (19)
+
+- 11: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+- 4: a data-center company named without 'data center' (WEC's footnotes naming Microsoft and Oracle, WEC's Microsoft 500 MW)
+- 3: WEC's 'Demand Update Based on Microsoft's new update in January 2026: ... bringing forecasted demand in I-94 corridor to 2.6 GW' (decks of 6 February, 2 March and 1 April 2026), large load with data centers not named, as the 500 MW of the same sentence is settled (C940-288 counted the 500 MW only)
+- 1: a data-center company named without 'data center' (WEC's footnote 'Microsoft/SE WI 3,200 MW' of 6 November 2026, the same footnote whose copy of 4 December 2026 was settled so)
+
+## centerpoint (12)
+
+- 4: a place named only by its city gives no state (CenterPoint's decks naming only Houston; Alliant's 'QTS Madison site')
+- 3: CenterPoint's figures of Houston whose words, or the text read before them, name only Houston, so no state
+- 3: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+- 1: ERCOT's Batch Zero classes are read by the words nearest each figure (base load read asked): CenterPoint's 'Eligible as Base Load(2) ~10GWs' of 28 July 2026, the same figure as the 10-Q's '10 gigawatts of its previously submitted base load demand' and the slide of 27 October 2026, both settled so since C940-297
+- 1: a chart of cumulative energization by year (CenterPoint's ~13 GW of 28 July 2026)
+
+## cms (12)
+
+- 10: a chart's values with no label in the text are read by the words nearest them (CMS's pipeline and new-load charts)
+- 1: CMS's 'New & Expanding Load YTD 2022 ~200 MW >80 agreements Gotion Global EV Battery Manufacturer' (27 October 2022) reads not data centers from the next entry's label, a slide whose text runs together (C940-202 listed it among CMS's chart columns; reads 82 and 100 judged its status only)
+- 1: two items of one chart with the same value (CMS's two '100 MW signed YTD')
+
+## sempra (11)
+
+- 3: slides whose text runs together (Oncor's slides of 2 April and 6 August 2024; the 5 GW of 5 November 2026 takes the next label's 'Potential')
+- 3: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+- 3: ERCOT's Batch Zero classes are read by the words nearest each figure, and Oncor's 'base load' figures read asked
+- 2: Oncor's request chart of 3 March 2025, labels set apart from values
+
+## northwestern (6)
+
+- 6: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)
+
+## aes (4)
+
+- 3: AES Indiana's generation 'sufficient to provide 390 MW of new load', kept as load not stated, what the generation would serve (the list's own entry, three filings; read as a Known limit in C940-96's reading of the list)
+- 1: a sub-bullet whose lead-in the extract did not keep has no stage (AES's 10-Q of 1 August 2024, its 1.2 GW, not stated)
+
+## brighthorizon (4)
+
+- 2: Black Hills's 3 GW pipeline of 4 February 2026 takes WY from the tariff its 600 MW is served under (the release's 'through our innovative tariff in Wyoming', the slides' footnote 'Large Power Contract Service (LPCS) tariff in Wyoming'), as the copy of 5 November 2025 takes it from 'Ready Wyoming': neither says the pipeline is in Wyoming
+- 1: Black Hills's 2022 option to expand to 75 MW, under agreement from the agreement that holds it, the list's own entry (C940-191)
+- 1: a slide's state named anywhere on the slide (Black Hills's 3 GW+ takes WY from 'Ready Wyoming')
+
+## firstenergy (3)
+
+- 1: a figure's kind can come from the next bullet (FirstEnergy's +17,500MW)
+- 1: FirstEnergy's '~95GWs in large load studies Cumulative Data Center Demand' (30 July 2025), data centers from the next item on the slide (C940-163), as its +17,500MW is settled
+- 1: between two figures, the words up to the last comma go to the earlier one (FirstEnergy's ~4 GW, C940-280)
+
+## alliant (1)
+
+- 1: a place named only by its city gives no state (CenterPoint's decks naming only Houston; Alliant's 'QTS Madison site')
+
+## dominion (1)
+
+- 1: a slide naming no state gives no state (the merger deck's FPL 8 GW and Dominion VA's 51 GW)
+
+## evergy (1)
+
+- 1: Evergy's 'letter of intent signed with Digital Realty for a 1.4 gigawatt expansion' (5 November 2026), large load with data centers not named, named in the list's two entries on data-center companies (C940-170, C940-288)
+
+## nextera (1)
+
+- 1: a slide naming no state gives no state (the merger deck's FPL 8 GW and Dominion VA's 51 GW)
+
+## ppl (1)
+
+- 1: a sentence whose company is named only before it (PPL's 2,000 MW of 28 February 2025)
+
