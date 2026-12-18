@@ -42,7 +42,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 - **C940-488, eye read 240, drawn with `--fewest` (table138, seed 94240; `runs/c940/eye240/`), both sides read blind (`close.out`): no change.**
   - Kept, first pass: 60 of 60 as settled, no difference. After the full read: 44 right, 12 Known limits, 4 not sure (Q4 4). The 12 Known limits are each listed: WEC's copies with no state (Port Washington, 2 March 2026; Cloverleaf, 16 May 2025; Vantage and the 2.6 GW deck, 11 May 2026); CMS's "450 MW Online" (30 October 2025); Black Hills's 3 GW of 4 February 2026 (C940-454); CenterPoint's "~10GWs" eligible as base load and its Batch Zero category mix (2 GW and 5 GW, all 27 October 2026, C940-423); NorthWestern's slide with no state (3 September 2025, the kind C940-487's K17 slipped on); Sempra's 137 GW of 25 February 2025; AES Indiana's 390 MW.
   - Dropped, read blind: 60 of 60 as settled; 58 right and 2 Known limits by Q7's default, Fortis's reports of TEP's 600 MW (1 August 2025) and of ITC's 1,600 MW (7 May 2025).
-  - After five draws by `--fewest` (C940-485 to C940-488 and this one) every row has been read at least 9 times: 1 row 9 times, 12 rows 10, 183 rows 11.
+  - After four draws by `--fewest` (eye reads 237 to 240, C940-485 to C940-488) every row has been read at least 9 times: 1 row 9 times, 12 rows 10, 183 rows 11.
   - Settled, unchanged: 751 rows, 573 right, 131 Known limits, 47 not sure; dropped, 607 sentences in 12,676 reads.
 
 ## 01:38 UTC
