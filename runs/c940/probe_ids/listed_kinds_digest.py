@@ -110,6 +110,51 @@ for slug in sorted(by_slug, key=lambda s: -sum(by_slug[s].values())):
         print(covers_line(slug, rule))
     print()
 
+# Since C940-655: the Known limits settled by eye reads alone, which have no rule a basis words
+# (WEC's Cloverleaf copies among them), by company: each figure as written, its filing date and
+# the words before it in the row's text, so a first pass can know them.
+import hashlib
+import json
+
+sha_of, slug_of = {}, {}
+with open(table_path, encoding="utf-8") as fh:
+    for t in csv.DictReader(line for line in fh if not line.startswith("#")):
+        sha_of[t["event_id"]], slug_of[t["event_id"]] = t["x_sentence_sha1"], t["x_slug"]
+need = {r["event_id"] for r in rows if r["verdict"] == "known limits" and rule_of(r["basis"]) is None}
+want = {sha_of[e] for e in need if e in sha_of}
+sentence_of = {}
+for slug in sorted({slug_of[e] for e in need if e in slug_of}):
+    with open(f"runs/c925/extract/{slug}.jsonl", encoding="utf-8") as fh:
+        for line in fh:
+            d = json.loads(line)
+            h = hashlib.sha1(d["sentence"].encode("utf-8")).hexdigest()
+            if h in want:
+                sentence_of[h] = re.sub(r"\s+", " ", d["sentence"])
+texts = {e: sentence_of.get(sha_of.get(e, ""), "") for e in need}
+by_eye = collections.defaultdict(list)
+for r in rows:
+    if r["verdict"] == "known limits" and rule_of(r["basis"]) is None:
+        text = texts.get(r["event_id"], "")
+        figure = written.get(r["event_id"], r["mw"] + " MW")
+        number = figure.split(" ")[0]
+        unit = figure.split(" ")[-1][:2] if " " in figure else ""
+        m = (re.search(r"(?<![\d.,$])" + re.escape(number) + r"\s*" + re.escape(unit), text, re.I) if unit else None) \
+            or re.search(r"(?<![\d.,$])" + re.escape(number) + r"(?![\d.,])", text)
+        i = m.start() if m else -1
+        window = text[max(0, i - 90):i + len(number) + 40].strip() if i >= 0 else text[:120]
+        by_eye[r["slug"]].append((r["filed"], figure, window))
+print("# Known limits settled by eye reads alone, by company")
+print()
+print(f"{sum(len(v) for v in by_eye.values())} rows whose basis is the eye reads' agreement, with no rule "
+      "worded: each figure as written, its filing date and the words around it in its sentence (`runs/c925/extract/`).")
+print()
+for slug in sorted(by_eye, key=lambda s: -len(by_eye[s])):
+    print(f"## {slug} ({len(by_eye[slug])})")
+    print()
+    for filed, figure, window in sorted(by_eye[slug]):
+        print(f"- {figure} ({filed}): \"...{window}...\"")
+    print()
+
 dropped = list(csv.DictReader(open(dropped_path, encoding="utf-8")))
 d_by_slug = collections.defaultdict(collections.Counter)
 d_other = 0

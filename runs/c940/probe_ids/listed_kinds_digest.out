@@ -114,6 +114,87 @@ Since C940-654 each rule is followed by the figures it covers, as written, with 
 - 1: a sentence whose company is named only before it (PPL's 2,000 MW of 28 February 2025)
   - covers: 2,000 megawatts (2025-02-28)
 
+# Known limits settled by eye reads alone, by company
+
+50 rows whose basis is the eye reads' agreement, with no rule worded: each figure as written, its filing date and the words around it in its sentence (`runs/c925/extract/`).
+
+## wec (18)
+
+- 1 GW (2025-02-07): "...to develop a large data center campus in Port Washington:  Initial announcement expects 1 GW of load*  Approximately 1,700 acres..."
+- 1 GW (2025-03-03): "...develop a large data center campus in Port Washington:  Initial announcement referenced 1 GW of load  Approximately 1,700 acres..."
+- 1 GW (2025-04-04): "...develop a large data center campus in Port Washington:  Initial announcement referenced 1 GW of load  Approximately 1,700 acres..."
+- 1 GW (2025-05-16): "...develop a large data center campus in Port Washington:  Initial announcement referenced 1 GW of load  Approximately 1,700 acres..."
+- 3.5 GW (2025-08-04): "...r, plans to develop a large data center campus in Port Washington:  Site potential up to 3.5 GW over time.  Approximately 1,900 acr..."
+- 3.5 GW (2025-09-02): "...anned on 670 acres with expected investment of at least $8 billion  Site potential up to 3.5 GW over time  Approximately 1,900 acre..."
+- 3.5 GW (2025-11-07): "...Port Washington  4,000+ construction jobs  1,000+ permanent jobs  Site potential up to 3.5 GW over time  Approximately 1,900 acre..."
+- 1.3 GW (2025-12-05): "...11 Strong Regional Growth 1.3 GW of Demand Forecasted through 2030 Va..."
+- 3.5 GW (2026-02-06): "...Port Washington ▪ 4,000+ construction jobs ▪ 1,000+ permanent jobs ▪ Site potential up to 3.5 GW over time ▪ Approximately 1,900 acre..."
+- 1.3 GW (2026-03-02): "...15 Strong Regional Growth 1.3 GW of Demand Forecasted through 2030 Va..."
+- 3.5 GW (2026-03-02): "...Port Washington ▪ 4,000+ construction jobs ▪ 1,000+ permanent jobs ▪ Site potential up to 3.5 GW over time ▪ Approximately 1,900 acre..."
+- 500 MW (2026-03-02): "...12 Demand Update Based on Microsoft's new update in January 2026: ▪ Adding 500 MW of new customer demand, bringing for..."
+- 1.3 GW (2026-05-11): "...17 Strong Regional Growth 1.3 GW of Demand Forecasted through 2030 Va..."
+- 2.6 GW (2026-05-11): "...16 2.6 GW of Demand Forecasted through 2030 Ro..."
+- 3.5 GW (2026-05-11): "...Port Washington ▪ 4,000+ construction jobs ▪ 1,000+ permanent jobs ▪ Site potential up to 3.5 GW over time ▪ Approximately 1,900 acre..."
+- 2.6 GW (2026-08-03): "...16 2.6 GW of Demand Forecasted through 2030 Ro..."
+- 2.2 GWs (2026-08-04): "...This site has the potential to add an incremental 2.2 GWs, for a total of up to 3.5 GWs over..."
+- 2.6 GW (2026-09-04): "...17 2.6 GW of Demand Forecasted through 2030 Ro..."
+
+## centerpoint (11)
+
+- 7.5 GWs (2026-02-19): "...g demand across diversified industries ~5GW Firmly Committed(2) ~2.5GW Under Construction 7.5GWs 50% load growth Now expected TWO yea..."
+- 3.5 gigawatts (2026-04-23): "...w expecting to energize 8 gigawatts of projects in the Greater Houston area by 2029, with 3.5 gigawatts already under construction...."
+- 4.2 GWs (2026-04-23): "...onstruction ~3.5GWs Under construction ~5GWs Energized by 2029 ~4.5GWs Energized by 2029 ~4.2GWs Energized in 2029+ 4Q 2025 1Q 2026 F..."
+- 7.5 GWs (2026-04-23): "...Ws Energized in 2029+ 4Q 2025 1Q 2026 Firmly Committed Large Industrial Load(2) ~12.2GWs ~7.5GWs 8GWs of data center load expected to..."
+- 3 GWs (2026-07-28): "...ATION BY YEAR Batch Zero eligible submissions(1) CATEGORY MIX Share of ERCOT submissions ~3 GWs ~9 GWs ~11GWs ~13GWs ~55% Base load..."
+- 4 GWs (2026-07-28): "...of submissions. 55% 25% 20% Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~4 GWs Incremental Demand(4) ~3 GWs Increa..."
+- 11 GWs (2026-10-27): "...D CUMULATIVE ENERGIZATION BY YEAR Expected Batch Zero large load demand(1) ~3 GWs ~8 GWs ~11GWs ~12GWs Increasing and Accelerating D..."
+- 2 GWs (2026-10-27): "...Zero submissions 55% 15% 30% Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~2 GWs Incremental Demand(4) ~5 GWs +2 GWs..."
+- 3 GWs (2026-10-27): "...2030 ESTIMATED CUMULATIVE ENERGIZATION BY YEAR Expected Batch Zero large load demand(1) ~3 GWs ~8 GWs ~11GWs ~12GWs Increasing and..."
+- 5 GWs (2026-10-27): "...Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~2 GWs Incremental Demand(4) ~5 GWs +2 GWs Distribution & lower voltage..."
+- 8 GWs (2026-10-27): "...STIMATED CUMULATIVE ENERGIZATION BY YEAR Expected Batch Zero large load demand(1) ~3 GWs ~8 GWs ~11GWs ~12GWs Increasing and Accele..."
+
+## sempra (5)
+
+- 15 GW (2024-08-06): "...centers ▪ Premise growth 2% CAGR 2018 - 2023 ▪ Upstream system expansion supports growing 15 GW 25 GW interconnection and premise co..."
+- 24 GW (2024-08-06): "...63%) ▪ Includes Hyperscalers and Large C&I Permian Growth I-35 Corridor Growth ▪ Includes 24 GW demand in the Permian Basin th • Mid..."
+- 137 gigawatts (2025-02-25): "...representing 137 gigawatts of potential load active in i..."
+- 4 GW (2025-03-03): "...19 GW 228 108 77 30 14 Crypto Other Large Load3 Oil + Gas Utility / Government2 3 GW 8 GW 4 GW 3 GW Non-Data Center load in the que..."
+- 14 GW (2026-11-05): "...Load Base Load 44 GW 45 GW Batch Zero Batch Zero 1 2 Eligible Load Conditional Load 19 GW 14 GW Base Load Base Load Expected Batch Z..."
+
+## dte (4)
+
+- 4 GW (2026-03-23): "...for ~2 GW of additional load • Multiple other opportunities could provide an additional 3-4 GW of new load • Additional demand expe..."
+- 4 GW (2026-04-30): "...• Multiple other opportunities with hyperscalers and other customers for an additional 3-4 GW of new load • Additional demand expe..."
+- 4 GW (2026-05-15): "...• Multiple other opportunities with hyperscalers and other customers for an additional 3-4 GW of new load • Additional demand expe..."
+- 4 GW (2026-11-05): "...• Multiple other opportunities with hyperscalers and other customers for an additional 3-4 GW of new load • Additional demand expe..."
+
+## northwestern (4)
+
+- 50 MW (2025-06-05): "...omers ✓ Confidentially Announced: December 17, 2024 ▪ Company: Sabey Data Centers ▪ Load: 50 MW expected to grow to 250 MW ▪ Start D..."
+- 150 MW (2025-09-03): "...t ✓ Announced: December 19, 2024 ▪ Company: Atlas Power ▪ Load: 75 MW expected to grow to 150 MW ▪ Start Date: January 2026 ▪ Agreeme..."
+- 50 MW (2025-09-03): "...omers ✓ Confidentially Announced: December 17, 2024 ▪ Company: Sabey Data Centers ▪ Load: 50 MW expected to grow to 250 MW ▪ Start D..."
+- 500 MW (2025-09-03): "...r) ✓ Announced: July 30, 2025 ▪ Company: Quantica Infrastructure ▪ Load: 175MW growing to 500MW by 2030 ▪ Start Date: 2028 ▪ Agreemen..."
+
+## cms (3)
+
+- 5 GW (2025-10-30): "...lity. 9 GW Pipeline Data Centers Manufacturing Semi - conductor Advanced Final Stages 4 - 5 GW 1½ - 2 GW 1 - 2 GW Qualified Hemlock..."
+- 100 MW (2026-04-28): "...mi - conductor Switch Data Center Ford Blue Oval (2% - 3%/ yr a ) Corning Inc. ~660 MW b ~100 MW b signed in 2025 450 MW Online b ~11..."
+- 2 GW (2026-07-28): "...es numerous benefits. ~9 GW Pipeline Semi - conductor Advanced Final Stages 4 - 5 GW 1½ - 2 GW Qualified Data Centers Manufacturing..."
+
+## firstenergy (2)
+
+- 30,000 MW (2024-11-08): "...• 2024 Data Center Peak load 160MW+ • 42 large load studies >500MW in 2024 estimated at +30,000MW • Projected data center growth throug..."
+- 19 GW (2026-10-27): "...nings growth ■ Contracted data center demand nearly doubled at ~8 GW ➢ Pipeline demand at 19 GW; in active contract negotiations wit..."
+
+## nextera (2)
+
+- 130 GW (2026-05-18): "...through 2032; "+" represents additional data center opportunities materializing from the 130+ GW data center opportunity 24 NextEra..."
+- 15 GW (2026-05-18): "...l employed CAGR through 2032 Execute against the development expectations, which includes 15 GW of large load hubs by 2035 1. 2025 -..."
+
+## dominion (1)
+
+- 130 GW (2026-05-18): "...t - Level 3: Bulleted World-class supply chain with unmatched buying power paragraph text 130+ GW large load Strongest large load opp..."
+
 # The dropped side: sentences settled as Known limits
 
 From `docs/state/c940/settled_dropped.csv`: 12 dropped sentences settled by hand as Known limits, 0 others. A sentence here was rightly a row, or its figure is one the reading should have kept; a blind read marks it a Known limit.

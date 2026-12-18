@@ -37,6 +37,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 05:43 UTC
+
+- **C940-655, the digest prints the 50 Known limits settled by eye reads alone (`runs/c940/probe_ids/listed_kinds_digest.py`, `runs/c940/probe_ids/listed_kinds_digest.out`): no verdict changed.**
+  - Until now the sheet printed only the Known limits settled by hand, each with its rule (81 rows). The 50 settled by the eye reads' agreement have no rule a basis words, so a first pass had no line for them: WEC Energy Group's Cloverleaf copies ("Initial announcement referenced 1 GW of load", four decks of 2025) were known only from memory of earlier reads.
+  - A new section lists them by company, WEC Energy Group 18, CenterPoint 11, Oncor 5, DTE 4, NorthWestern 4, CMS Energy 3, FirstEnergy 2, NextEra 2 and Dominion 1: each figure as written, its filing date and the words around it in its sentence, taken from `runs/c925/extract/<slug>.jsonl` by the row's sentence hash and found by its number and unit (a first try that took the first match of the number alone landed on a slide's page number or "$24B" for six of them). Still no event id is printed.
+
 ## 05:42 UTC
 
 - **C940-654, the digest prints under each rule the figures it covers (`runs/c940/probe_ids/listed_kinds_digest.py`, `runs/c940/probe_ids/listed_kinds_digest.out`): no verdict changed.**
