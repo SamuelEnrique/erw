@@ -1,0 +1,94 @@
+verdicts read whole 64 of 64 | others []
+1 niche sharply defined {'fail': 4, 'between': 15, 'pass': 45}
+2 trends: number, chart, source {'fail': 8, 'between': 35, 'pass': 21}
+3 companies, status, round {'fail': 45, 'between': 10, 'pass': 9}
+4 last twelve months {'fail': 18, 'between': 31, 'pass': 15}
+5 open questions {'fail': 5, 'between': 19, 'pass': 40}
+6 neutral {'fail': 0, 'between': 0, 'pass': 64}
+7 no filler or banned item {'fail': 44, 'between': 6, 'pass': 14}
+curt_try1_verdict_a        fbfffpf
+curt_try1_verdict_b        fbfffpf
+curt_try2_verdict_a        fpfbbpf
+curt_try2_verdict_b        fbfpppf
+curt_try3_verdict_a        bbfbppf
+curt_try3_verdict_b        pbfbppf
+curt_try4_verdict_a        bbfbppf
+curt_try4_verdict_b        bpfbppf
+curt_try5_verdict_a        bpfbppb
+curt_try5_verdict_b        bpfbppf
+ev_try2_verdict_a          pfffppf
+ev_try2_verdict_b          pffbppf
+ev_try3_verdict_a          pbffppp
+ev_try3_verdict_b          pbfbppb
+ev_try4_verdict_a          pbffbpf
+ev_try4_verdict_b          pbffbpf
+ev_try5_verdict_a          ppfbbpf
+ev_try5_verdict_b          pbfbppp
+geo_try2_verdict_a         pbfbppp
+geo_try2_verdict_b         pbfbppf
+geo_try3_verdict_a         pbfbppf
+geo_try3_verdict_b         pbfpppf
+geo_try4_verdict_a         pbpbbpf
+geo_try4_verdict_b         pbpfbpf
+geo_try5_verdict_a         pbffbpp
+geo_try5_verdict_b         ppfffpf
+lng_try1_verdict_a         pbfffpf
+lng_try1_verdict_b         pbfbfpf
+lng_try2_verdict_a         pbbbppp
+lng_try2_verdict_b         pbbpppp
+lng_try3_verdict_a         bbbpppf
+lng_try3_verdict_b         pppbppf
+lng_try4_verdict_a         pppfppf
+lng_try4_verdict_b         pppbbpb
+lng_try5_verdict_a         ppbbbpf
+lng_try5_verdict_b         ppffppf
+pellets_try2_verdict_a     pfbfbpf
+pellets_try2_verdict_b     pffbbpf
+queue_try2_verdict_a       bffpppf
+queue_try2_verdict_b       bffpppf
+queue_try3_verdict_a       pffbppf
+queue_try3_verdict_b       bffpppp
+rng_try2_verdict_a         pbfpppp
+rng_try2_verdict_b         pbfpppp
+rng_try3_verdict_a         pbbbbpb
+rng_try3_verdict_b         pbpbbpp
+rng_try4_verdict_a         ppfbbpp
+rng_try4_verdict_b         ppfpbpp
+rng_try5_verdict_a         pbbfbpf
+rng_try5_verdict_b         ppfbppb
+tc_try1_verdict_a          bpffbpf
+tc_try1_verdict_b          bbfbbpf
+tc_try2_verdict_a          bpbfppf
+tc_try2_verdict_b          bbbfppf
+tc_try3_verdict_a          pbfpppf
+tc_try3_verdict_b          ppfpppf
+tc_try4_verdict_a          bpfpbpb
+tc_try4_verdict_b          pbfpppf
+tc_try5_verdict_a          bppbppf
+tc_try5_verdict_b          pppbppf
+uranium_try2_verdict_a     pbffppf
+uranium_try2_verdict_b     pbfbppf
+uranium_try3_verdict_a     pbbpppp
+uranium_try3_verdict_b     pppbppp
+which lines a verdict failed, how many verdicts
+14 verdicts failed 3, 7
+10 verdicts failed 3
+7 verdicts failed none
+6 verdicts failed 7
+5 verdicts failed 2, 3, 7
+5 verdicts failed 3, 4, 7
+5 verdicts failed 4, 7
+2 verdicts failed 1, 3, 4, 5, 7
+2 verdicts failed 1, 3, 7
+2 verdicts failed 3, 4
+2 verdicts failed 3, 4, 5, 7
+1 verdicts failed 2, 3, 4, 7
+1 verdicts failed 3, 5, 7
+1 verdicts failed 2, 4, 7
+1 verdicts failed 2, 3
+with lines (3,) mended, verdicts left with no failed line: 17
+with lines (7,) mended, verdicts left with no failed line: 13
+with lines (3, 7) mended, verdicts left with no failed line: 37
+with lines (3, 4) mended, verdicts left with no failed line: 19
+with lines (3, 4, 7) mended, verdicts left with no failed line: 49
+with lines (2, 3, 4, 7) mended, verdicts left with no failed line: 57
