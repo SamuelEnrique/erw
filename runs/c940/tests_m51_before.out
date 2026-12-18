@@ -1,0 +1,25 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_________ TestMendFiftyOne.test_forecast_data_submitted_to_a_planner __________
+
+self = <test_session26020_c940_mend13.TestMendFiftyOne testMethod=test_forecast_data_submitted_to_a_planner>
+
+    def test_forecast_data_submitted_to_a_planner(self):  # Sempra's 10-Q of 7 May 2026 (Oncor)
+        r, _ = read(find("sempra", "Oncor submitted 122 gigawatts of large load forecast data", filed="2026-05-07"))
+>       self.assertEqual((r["122"]["status"], r["5.2"]["status"]), ("not stated", "not stated"))
+E       AssertionError: Tuples differ: ('asked', 'not stated') != ('not stated', 'not stated')
+E       
+E       First differing element 0:
+E       'asked'
+E       'not stated'
+E       
+E       - ('asked', 'not stated')
+E       ?    ^^
+E       
+E       + ('not stated', 'not stated')
+E       ?   ++++++ ^
+
+tests\test_session26020_c940_mend13.py:529: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendFiftyOne::test_forecast_data_submitted_to_a_planner
+1 failed, 91 deselected in 0.29s

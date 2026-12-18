@@ -1,0 +1,5 @@
+2 rows, 2 groups, Counter({'under agreement': 1, 'not stated': 1})
+G1 mw=100 not stated stage=[]() st= date=[] kind=large load; the text read before it names dat x1 ['2022-05-03']
+   W: Demand from this new customer is expected to be 100 MW with a high load factor and the ability to significantly curtail the load.
+G2 mw=100 under agreement stage=[received regulatory approval in the third quarter of 2021 for the addition of a new load](the sentence before) st= date=[] kind=large load; data centers not named in the sen x1 ['2022-02-15']
+   W: Demand from this new customer is expected to be 100 MW with a high load factor and the ability to significantly curtail the load.

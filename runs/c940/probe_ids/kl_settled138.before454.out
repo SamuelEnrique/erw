@@ -1,0 +1,31 @@
+settled Known-limits rows: 129; {'figure named': 103, 'company named, figure not': 26}
+
+company named, figure not: 26
+   centerpoint  2025-09-29 57 gw  asked                | settled by hand: listed (C940-229, C940-315): CenterPoint's figures of Houston whose words, or the text read before them, name only Houston, so no sta
+   centerpoint  2026-10-27 two gw  asked            TX  | settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+   dominion     2026-05-18 130 gw  asked            VA  | 9 eye read(s) agree
+   nextera      2026-05-18 130 gw  asked                | 12 eye read(s) agree
+   northwestern 2025-06-05 150 mw  asked                | settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)
+   northwestern 2025-06-05 250 mw  asked                | settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)
+   northwestern 2025-09-03 150 mw  asked                | 9 eye read(s) agree
+   northwestern 2025-09-03 175 mw  asked                | settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)
+   northwestern 2025-09-03 250 mw  asked                | settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)
+   sempra       2026-08-06 27 gw  asked            TX  | settled by hand: listed (C940-316): ERCOT's Batch Zero classes are read by the words nearest each figure, and Oncor's 'base load' figures read asked; 
+   sempra       2026-08-06 27 gw  asked            TX  | settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+   sempra       2026-08-06 27 gw  asked            TX  | settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+   sempra       2026-11-05 14 gw  asked            TX  | 12 eye read(s) agree
+   wec          2025-02-07 1 gw  not stated           | 13 eye read(s) agree
+   wec          2025-03-03 1 gw  not stated           | 11 eye read(s) agree
+   wec          2025-04-04 1 gw  not stated           | 10 eye read(s) agree
+   wec          2025-05-16 1 gw  not stated           | 8 eye read(s) agree
+   wec          2025-11-07 1.3 gw  not stated           | settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+   wec          2025-11-07 2.1 gw  not stated           | settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+   wec          2025-12-05 1.3 gw  not stated           | 15 eye read(s) agree
+   wec          2025-12-05 2.1 gw  not stated           | settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+   wec          2026-02-06 1.3 gw  not stated           | settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+   wec          2026-03-02 1.3 gw  not stated           | 12 eye read(s) agree
+   wec          2026-04-01 1.3 gw  not stated           | settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+   wec          2026-05-11 1.3 gw  not stated           | 6 eye read(s) agree
+   wec          2026-06-01 1.3 gw  not stated           | settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+
+neither named: 0

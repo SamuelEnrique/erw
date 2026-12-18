@@ -1,0 +1,17 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+_ TestMendHundredSix.test_an_expected_figure_takes_no_stage_from_the_one_before _
+
+self = <test_session26020_c940_mend13.TestMendHundredSix testMethod=test_an_expected_figure_takes_no_stage_from_the_one_before>
+
+    def test_an_expected_figure_takes_no_stage_from_the_one_before(self):
+        r, _ = read(find("centerpoint", self.NEEDLE, filed="2026-04-23"))
+>       self.assertEqual(r["8"]["status"], "not stated")
+E       AssertionError: 'under agreement' != 'not stated'
+E       - under agreement
+E       + not stated
+
+tests\test_session26020_c940_mend13.py:1136: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredSix::test_an_expected_figure_takes_no_stage_from_the_one_before
+1 failed, 1 passed in 0.36s

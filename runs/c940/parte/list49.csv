@@ -1,0 +1,3 @@
+host_key,kind,method,url
+idgov,terms,GET,https://www.idaho.gov/about-us/legal-notices/
+utpsc,listing,GET,https://psc.utah.gov/?s=large+load

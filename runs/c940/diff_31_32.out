@@ -1,0 +1,14 @@
+gone 3 [('dte', 3)]
+  - dte 2026-03-23 1000 asked < approved and in plan Google >
+  - dte 2026-04-30 1000 asked < approved and in plan Google >
+  - dte 2026-07-28 1000 asked < approved and in plan Google >
+new 3
+  + dte 2026-03-23 1000 under agreement < construction started Executed agreement with Google to serve >
+  + dte 2026-04-30 1000 under agreement < Oracle data center approved and moving forward executed >
+  + dte 2026-07-28 1000 not stated < approved and in plan Google >
+changed 5 [(('under agreement', 'not stated'), 2), (('asked', 'not stated'), 2), (('asked', 'in service'), 1)]
+  ~ cms 2025-10-30 450 asked -> in service  a Online | the company's
+  ~ dte 2026-03-23 1000 under agreement -> not stated  | the company's
+  ~ dte 2026-04-30 1000 under agreement -> not stated  | the company's
+  ~ dte 2026-05-15 1000 asked -> not stated  | the company's
+  ~ dte 2026-09-28 1000 asked -> not stated  | the company's

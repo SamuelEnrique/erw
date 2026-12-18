@@ -1,0 +1,49 @@
+G1 ameren 3.4 gigawatts sha=dc8e9f8cb276 differ: x_load_kind
+   420234c0f5639112 2026-02-18 10-K | x_load_kind=large load; the text read before it names data cen | right
+   4e873a25e242dc41 2026-05-08 10-Q | x_load_kind=large load; the text read before it names data cen | right
+   fb60592df9b45640 2026-08-03 10-Q | x_load_kind=large load; data centers not named in the sentence | right
+G2 dominion 130 GW sha=71d6a33ebdd2 differ: parties
+   2de3dffd79daf613 2026-05-18 8-K | parties=Dominion Energy Inc | right
+   baefb1e38184d3f5 2026-05-18 8-K | parties=NextEra Energy Inc | right
+G3 mdu 50 MW sha=dbb49fc46b36 differ: status, x_stage_words, x_load_kind
+   4d5eb341dd04cfbf 2026-05-07 10-Q | status=in service | x_stage_words=currently online | x_load_kind=data centers (the words after it) | right
+   6d5a335289209aa8 2026-05-07 10-Q | status=under agreement | x_stage_words=electric service agreement | x_load_kind=data centers (the words before it) | right
+G4 ottertail 100 MW sha=899f34dea391 differ: status, x_stage_words, x_load_kind
+   fb8f0e4b0312f7b8 2022-02-15 8-K | status=under agreement | x_stage_words=received regulatory approval in the third quarter  | x_load_kind=not data centers (the text read before it: crypto) | right
+   6be4a41694441fd4 2022-05-03 8-K | status=not stated | x_stage_words= | x_load_kind=large load; the text read before it names data cen | right
+G5 sempra 4 GW sha=441dc0b8e623 differ: x_load_kind
+   2d9d4eaa1d09dbb0 2025-11-05 8-K | x_load_kind=not data centers (the label right before it: Oil + | right
+   81c11f0fb1859476 2025-11-05 8-K | x_load_kind=not data centers (the label right before it: Other | right
+G6 wec 2.6 GWs sha=159fa6d4d569 differ: parties
+   9a5eed64e664a057 2026-02-20 10-K | parties=Wisconsin Electric Power Co | right
+   c850920a057d5de6 2026-02-20 10-K | parties=WEC Energy Group Inc | right
+G7 wec 1.3 GWs sha=34009b2bc469 differ: parties
+   f6432d20204fe38c 2026-02-20 10-K | parties=Wisconsin Electric Power Co | right
+   2b3eadeb4128f269 2026-02-20 10-K | parties=WEC Energy Group Inc | right
+G8 wec 2.6 GWs sha=54b07e9fb55d differ: parties
+   9efb8643db2bb092 2026-05-07 10-Q | parties=Wisconsin Electric Power Co | right
+   9b6ef570c35d46cf 2026-05-07 10-Q | parties=WEC Energy Group Inc | right
+   685e1c28ed9aaab8 2026-08-04 10-Q | parties=Wisconsin Electric Power Co | right
+   efda27e990d9f471 2026-08-04 10-Q | parties=WEC Energy Group Inc | right
+G9 wec 1.3 GWs sha=73a4dc3232b1 differ: parties
+   62f35980a090d877 2026-10-30 10-Q | parties=Wisconsin Electric Power Co | right
+   5a14a0b87112675f 2026-10-30 10-Q | parties=WEC Energy Group Inc | right
+G10 wec 3.2 GWs sha=c18fe7a32b5e differ: parties
+   645ecd41b81f0ba3 2026-10-30 10-Q | parties=Wisconsin Electric Power Co | right
+   1905e195058b5237 2026-10-30 10-Q | parties=WEC Energy Group Inc | right
+G11 wec 1.3 GWs sha=c67658b8c043 differ: parties
+   288134f07bb70b64 2026-05-07 10-Q | parties=Wisconsin Electric Power Co | right
+   617f10cee3844f49 2026-05-07 10-Q | parties=WEC Energy Group Inc | right
+G12 wec 1.3 GWs sha=d3363b0a4e62 differ: parties
+   8bcb78542ffa2b6a 2026-08-04 10-Q | parties=Wisconsin Electric Power Co | right
+   9ef44b1103d5d678 2026-08-04 10-Q | parties=WEC Energy Group Inc | right
+G13 wec 2.2 GWs sha=fd4e38c37f7b differ: x_state, parties
+   f108430068aaf2df 2026-02-20 10-K | x_state=WI | parties=Wisconsin Electric Power Co | right
+   251f0f142d04301d 2026-02-20 10-K | x_state=WI | parties=WEC Energy Group Inc | right
+   ed9b3153543c7bdb 2026-05-07 10-Q | x_state=WI | parties=Wisconsin Electric Power Co | right
+   dece7a4c8bc529b8 2026-05-07 10-Q | x_state=WI | parties=WEC Energy Group Inc | right
+   637b3efb33981075 2026-08-04 10-Q | x_state=WI | parties=Wisconsin Electric Power Co | right
+   e04b5333fee8b1a1 2026-08-04 10-Q | x_state= | parties=WEC Energy Group Inc | known limits
+   5b32bc99ba1d35e8 2026-10-30 10-Q | x_state=WI | parties=Wisconsin Electric Power Co | right
+   82e1b66d4856273b 2026-10-30 10-Q | x_state= | parties=WEC Energy Group Inc | known limits
+groups of two rows or more: 99; with a field that differs: 13

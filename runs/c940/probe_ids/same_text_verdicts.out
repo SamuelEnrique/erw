@@ -1,0 +1,10 @@
+group 1: wec 2.2 GWs, 8 rows, verdicts ['known limits', 'right'], fields that differ: ['x_state', 'parties']
+   251f0f142d04301d 2026-02-20 10-K right        WI  WEC Energy Group Inc         3 eye read(s) agree
+   f108430068aaf2df 2026-02-20 10-K right        WI  Wisconsin Electric Power Co  6 eye read(s) agree
+   dece7a4c8bc529b8 2026-05-07 10-Q right        WI  WEC Energy Group Inc         5 eye read(s) agree
+   ed9b3153543c7bdb 2026-05-07 10-Q right        WI  Wisconsin Electric Power Co  3 eye read(s) agree
+   637b3efb33981075 2026-08-04 10-Q right        WI  Wisconsin Electric Power Co  3 eye read(s) agree
+   e04b5333fee8b1a1 2026-08-04 10-Q known limits     WEC Energy Group Inc         5 eye read(s) agree
+   5b32bc99ba1d35e8 2026-10-30 10-Q right        WI  Wisconsin Electric Power Co  4 eye read(s) agree
+   82e1b66d4856273b 2026-10-30 10-Q known limits     WEC Energy Group Inc         settled by hand: the blind second read (eye read 100, C940-301) found a listed Known limit
+groups of one sentence and figure in several rows: 95; with differing verdicts: 1

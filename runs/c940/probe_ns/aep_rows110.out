@@ -1,0 +1,55 @@
+27 rows, 27 groups, Counter({'under agreement': 19, 'asked': 6, 'not stated': 2})
+G1 mw=800 asked stage=[proposed](the sentence before) st=OH date=[] kind=large load; the text read before it names dat x1 ['2026-10-28']
+   W: The initial 800 MWs of load is expected to be served utilizing existing transmission capacity and does not require any add
+G2 mw=1000 under agreement stage=[contracted](the sentence) st=KY date=[] kind=large load; data centers not named in the sen x1 ['2026-10-28']
+   W: In October 2026, KPCo entered into an amended agreement with TeraWulf Inc., for 1 GW of contracted demand.
+G3 mw=6000 under agreement stage=[signed load agreements](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-07-30']
+   W: The company added an incremental six GW of signed load agreements during the second quarter, primarily in Texas, bringing total contracted load
+G4 mw=7000 under agreement stage=[load agreements signed](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-05-05']
+   W: Following 7 gigawatts (GW) of new load agreements signed during the first quarter, primarily in Ohio and Texas, AEP's in
+G5 mw=10400 asked stage=[proposed](the sentence) st=OH date=[] kind=data centers (the words after it) x1 ['2026-10-28']
+   W: ements related to the construction of three 765 kV transmission lines by OHTCo to support the development of a proposed 10.4 GW data center campus in Piketon, Ohio.
+G6 mw=15000 under agreement stage=[commitments from customers](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2024-07-30']
+   W: We currently have commitments from customers for more than 15 gigawatts of incremental load by the end of the decade.
+G7 mw=15000 under agreement stage=[load commitments signed](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-10-28']
+   W: With 15 gigawatts (GW) of new load commitments signed during the third quarter, AEP's incremental contracted load i
+G8 mw=20000 not stated stage=[]() st= date=[] kind=large load; data centers not named in the sen x1 ['2025-02-13']
+   W: We anticipate 8-9% annual total retail load growth from 2025-2027 and ultimately expect to serve more than 20 gigawatts of new load by the end of the decade.
+G9 mw=20000 under agreement stage=[customer contracts signed](the sentence before) st= date=[] kind=large load; data centers not named in the sen x1 ['2024-11-06']
+   W: In fact, we now have financial agreements from customers for 20 gigawatts of commercial and industrial load additions through the end of the decade, primarily in Ohio, Tex
+G10 mw=24000 under agreement stage=[Customer agreements](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-07-30']
+   W: • Customer agreements are secured for 24 gigawatts of new load by end of decade, up from 21 gigawatts.
+G11 mw=24000 under agreement stage=[customer agreements](the sentence) st= date=[by 2030] kind=large load; data centers not named in the sen x1 ['2025-07-30']
+   W: AEP has secured customer agreements with firm financial commitments to add 24 gigawatts of incremental load by 2030, primarily in its Indiana, Ohio and Texas high-growth service areas.
+G12 mw=28000 under agreement stage=[backed by Electric Service Agreements](the sentence) st= date=[by 2030] kind=large load; the text read before it names dat x1 ['2025-10-29']
+   W: The confidence in the 28 gigawatts (GW) of load additions by 2030, up 4 GW since July 2025, is backed by Electric Service Agreements
+G13 mw=28000 under agreement stage=[backed by customer agreements](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-10-29']
+   W: • Five-year, $72 billion capital plan supported by 28 GW of new load backed by customer agreements
+G14 mw=28000 under agreement stage=[signed agreements](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-02-12']
+   W: AEP continues to expand its large load customer base, with signed agreements for an additional 28 gigawatts (GW) of load since last October, bringing the incremental demand to 56 GW of new load by 2030.
+G15 mw=36000 under agreement stage=[signed Letters of Agreement](the sentence) st=TX date=[by 2030] kind=large load; data centers not named in the sen x1 ['2026-02-12']
+   W: AEP Texas has signed Letters of Agreement for an incremental 36 gigawatts of load by 2030.
+G16 mw=36000 under agreement stage=[signed letters of agreement](the sentence) st=TX date=[] kind=data centers (the words after it) x1 ['2026-02-12']
+   W: Load in AEP Texas alone has increased from 13 GW to 36 GW all backed by signed letters of agreement with well-capitalized hyperscalers and mega-sized data center 
+G17 mw=40000 asked stage=[prospective](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-07-30']
+   W: on of financial security in the form of cash collateral, corporate or parental guarantees and letters of credit for the 40 gigawatts of prospective load seeking consideration for participation in the Batch Zero process.
+G18 mw=41000 under agreement stage=[load commitments](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-05-05']
+   W: Growth in AEP Texas accounts for 41 GW of new load commitments.
+G19 mw=45000 asked stage=[prospective](the sentence) st=TX date=[through 2032] kind=large load; data centers not named in the sen x1 ['2026-10-28']
+   W: on of financial security in the form of cash collateral, corporate or parental guarantees and letters of credit for the 45 gigawatts of prospective load seeking consideration for participation in the Batch Zero process through 203
+G20 mw=45000 under agreement stage=[executed Letters of Agreement](the sentence) st=TX date=[by 2030] kind=large load; data centers not named in the sen x1 ['2026-07-30']
+   W: AEP Texas has executed Letters of Agreement for approximately 45 gigawatts of incremental load by 2030, including approximately 40 gigawatts of prospective load seeking con
+G21 mw=49000 under agreement stage=[executed Letters of Agreement](the sentence) st=TX date=[by 2031] kind=large load; data centers not named in the sen x1 ['2026-10-28']
+   W: AEP Texas has executed Letters of Agreement for approximately 49 gigawatts of incremental load by 2031, including prospective load seeking consideration under ERCOT's Batch
+G22 mw=56000 under agreement stage=[backed by signed agreements](the sentence) st= date=[by 2030] kind=large load; data centers not named in the sen x1 ['2026-02-12']
+   W: • 56 GW of incremental load by 2030, up from 28 GW in October, all backed by signed agreements
+G23 mw=63000 not stated stage=[]() st= date=[by 2030] kind=large load; data centers not named in the sen x1 ['2026-05-05']
+   W:  agreements signed during the first quarter, primarily in Ohio and Texas, AEP's incremental load is expected to grow to 63 GW by 2030.
+G24 mw=69000 under agreement stage=[contracted loa](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-07-30']
+   W: ed load agreements during the second quarter, primarily in Texas, bringing total contracted load growth through 2030 to 69 GW.
+G25 mw=84000 under agreement stage=[contracted loa](the sentence) st= date=[by 2031] kind=large load; data centers not named in the sen x1 ['2026-10-28']
+   W:  (GW) of new load commitments signed during the third quarter, AEP's incremental contracted load is expected to grow to 84 GW by 2031.
+G26 mw=190000 asked stage=[requests](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-07-30']
+   W: In addition, there are more than 190 gigawatts of load requests at various stages of development, and AEP is actively working to convert these 
+G27 mw=190000 asked stage=[requests](the sentence) st= date=[] kind=large load; the text read before it names dat x1 ['2025-10-29']
+   W:  GW since July 2025, is backed by Electric Service Agreements or Letters of Agreement and is supported by an additional 190 GW of load requests at various stages of development.

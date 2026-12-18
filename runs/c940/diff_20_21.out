@@ -1,0 +1,12 @@
+gone 0 []
+new 0
+changed 9 [(('not stated', 'under agreement'), 5), (('not stated', 'asked'), 4)]
+  ~ aep 2025-07-30 24000 not stated -> under agreement customer agreements | the company's
+  ~ aep 2025-07-30 24000 not stated -> under agreement Customer agreements | the company's
+  ~ brighthorizon 2022-08-03 45 not stated -> under agreement customer agreement | the company's
+  ~ brighthorizon 2022-08-03 75 not stated -> under agreement customer agreement | the company's
+  ~ nisource 2026-10-28 788 not stated -> under agreement (the "Microsoft Contract") | the company's
+  ~ northwestern 2025-02-13 50 not stated -> asked Letter of Intent | the company's
+  ~ northwestern 2025-03-25 50 not stated -> asked Letter of Intent | the company's
+  ~ northwestern 2025-06-05 50 not stated -> asked Letter of Intent | the company's
+  ~ northwestern 2025-09-03 50 not stated -> asked Letter of Intent | the company's

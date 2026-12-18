@@ -1,0 +1,19 @@
+9 rows, 9 groups, Counter({'asked': 4, 'under agreement': 3, 'not stated': 2})
+G1 mw=8000 not stated stage=[]() st= date=[through 2032] kind=large load; the text read before it names dat x1 ['2026-05-18']
+   W: FPL: Internal forecast, includes 8 GW of large load at FPL through 2032; Dominion Energy VA/NC: PJM Load forecast DOM zone su mme r peak; Domin
+G2 mw=10400 under agreement stage=[Electric Service Agreements](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-05-18']
+   W: Dominion VA includes 10.4 GW under Electric Service Agreements, 11.1 GW under Construction Letter of Authorization and 29.5 G W u n
+G3 mw=11100 under agreement stage=[under Construction](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-05-18']
+   W: Dominion VA includes 10.4 GW under Electric Service Agreements, 11.1 GW under Construction Letter of Authorization and 29.5 G W u nder Substation Engineering Letter of Author
+G4 mw=12000 asked stage=[discussions](the sentence) st=FL date=[] kind=large load; the text read before it names dat x1 ['2026-07-24']
+   W: Of that, FPL is in advanced discussions on 12 GW, a portion of which it believes it could begin serving as soon as 2028.
+G5 mw=15000 not stated stage=[]() st=VA date=[by 2035] kind=large load; the sentence names data centers x1 ['2026-05-18']
+   W: 40 ~11% regulatory capital employed CAGR through 2032 Execute against the development expectations, which includes 15 GW of large load hubs by 2035 1. 2025 - 2032E CAGR SaaS revenue enabled by AI partnership with Google Cloud
+G6 mw=16500 under agreement stage=[signed definitive agreements](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-10-21']
+   W:  definitive agreements for three federal hub projects with two in Texas and one in Pennsylvania, totaling approximately 16.5 GW and has secured $5.7 billion in initial funding year-to-date.
+G7 mw=21000 asked stage=[interest](the sentence) st=FL date=[] kind=large load; the text read before it names dat x1 ['2026-07-24']
+   W: FPL has roughly 21 gigawatts (GW) of large-load interest.
+G8 mw=130000 asked stage=[opportunities](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-05-18']
+   W: With growth drivers evenly balanced between regulated and long-term contracted businesses and more than 130 GW of large-load opportunities in its pipeline, the combined company will have a broader opportunity set, 
+G9 mw=130000 asked stage=[opportunity](the sentence) st= date=[] kind=data centers (the words after it) x1 ['2026-05-18']
+   W: oin cid ent demand in forecast through 2032; "+" represents additional data center opportunities materializing from the 130+ GW data center opportunity 24 NextEra Energy + Dominion Energy World leader in storage World leader in re

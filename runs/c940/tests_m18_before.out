@@ -1,0 +1,16 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_______ TestMendEighteen.test_an_economic_development_pipeline_is_load ________
+
+self = <test_session26020_c940_mend13.TestMendEighteen testMethod=test_an_economic_development_pipeline_is_load>
+
+    def test_an_economic_development_pipeline_is_load(self):  # PPL's release of 7 August 2026
+        r, _ = read(find("ppl", "service territories grew to 13.7 GW in the second quarter", filed="2026-08-07"))
+>       self.assertEqual(r["13.7"]["status"], "asked")
+                         ^^^^^^^^^
+E       KeyError: '13.7'
+
+tests\test_session26020_c940_mend13.py:139: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendEighteen::test_an_economic_development_pipeline_is_load
+1 failed, 17 deselected in 0.27s

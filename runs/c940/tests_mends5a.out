@@ -1,0 +1,63 @@
+...F..F..FF                                                              [100%]
+================================== FAILURES ===================================
+__________ TestUnderAgreement.test_expected_to_be_contracted_is_not ___________
+
+self = <test_session26008_c940_mends.TestUnderAgreement testMethod=test_expected_to_be_contracted_is_not>
+
+    def test_expected_to_be_contracted_is_not(self):  # FirstEnergy's slides of 28 July 2026 (eye3 K53)
+        r, _ = read(find("firstenergy", "expect 1.5 GW to be contracted in the next two weeks", filed="2026-07-28"))
+        self.assertNotEqual(r["1.5"]["status"], "under agreement")
+>       self.assertEqual(r["2.1"]["status"], "under agreement")
+                         ^^^^^^^^
+E       KeyError: '2.1'
+
+tests\test_session26008_c940_mends.py:55: KeyError
+____________________ TestThresholds.test_requests_of_plus _____________________
+
+self = <test_session26008_c940_mends.TestThresholds testMethod=test_requests_of_plus>
+
+    def test_requests_of_plus(self):  # FirstEnergy's slides of 8 November 2024 (eye3 K24)
+>       _, s = read(find("firstenergy", "Load study requests of 500 MW", filed="2024-11-08"))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_session26008_c940_mends.py:64: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+slug = 'firstenergy', needle = 'Load study requests of 500 MW'
+filed = '2024-11-08'
+
+    def find(slug, needle, filed=None):
+        for ln in open(os.path.join(C925, "extract", slug + ".jsonl"), encoding="utf-8"):
+            rec = json.loads(ln)
+            if needle in rec["sentence"] and (filed is None or rec["filed"] == filed):
+                return rec
+>       raise AssertionError(f"{slug}: no sentence holds {needle!r}")
+E       AssertionError: firstenergy: no sentence holds 'Load study requests of 500 MW'
+
+tests\test_session26008_c940_mends.py:24: AssertionError
+________________ TestNotLoadAndLoad.test_generation_developer _________________
+
+self = <test_session26008_c940_mends.TestNotLoadAndLoad testMethod=test_generation_developer>
+
+    def test_generation_developer(self):
+        _, s = read(find("nextera", "will have over 10.5 GW serving technology and data center customers"))  # eye3 K44
+>       self.assertIn("10.5 GW", s)
+E       AssertionError: '10.5 GW' not found in {}
+
+tests\test_session26008_c940_mends.py:71: AssertionError
+______________ TestNotLoadAndLoad.test_service_provided_from_to _______________
+
+self = <test_session26008_c940_mends.TestNotLoadAndLoad testMethod=test_service_provided_from_to>
+
+    def test_service_provided_from_to(self):  # MDU's slides of 7 November 2024 (eye3 D15)
+        r, s = read(find("mdu", "increasing the service provided from 225 MW to 350 MW", filed="2024-11-07"))
+>       self.assertIn("350", r)
+E       AssertionError: '350' not found in {}
+
+tests\test_session26008_c940_mends.py:83: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26008_c940_mends.py::TestUnderAgreement::test_expected_to_be_contracted_is_not
+FAILED tests/test_session26008_c940_mends.py::TestThresholds::test_requests_of_plus
+FAILED tests/test_session26008_c940_mends.py::TestNotLoadAndLoad::test_generation_developer
+FAILED tests/test_session26008_c940_mends.py::TestNotLoadAndLoad::test_service_provided_from_to
+4 failed, 7 passed in 0.39s

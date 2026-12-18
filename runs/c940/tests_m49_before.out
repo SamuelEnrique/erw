@@ -1,0 +1,23 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+_________ TestMendFortyNine.test_a_figure_at_another_parents_company __________
+
+self = <test_session26020_c940_mend13.TestMendFortyNine testMethod=test_a_figure_at_another_parents_company>
+
+    def test_a_figure_at_another_parents_company(self):  # Dominion's slides of 18 May 2026
+        r, _ = read(find("dominion", "includes 8 GW of large load at FPL through 2032", filed="2026-05-18"))
+        x = r["8"]
+>       self.assertEqual((x["parties"], x["x_state"], x["x_grid"]), ("Dominion Energy Inc", "FL", "FPL"))
+E       AssertionError: Tuples differ: ('Dominion Energy South Carolina, Inc', 'SC', 'SCEG') != ('Dominion Energy Inc', 'FL', 'FPL')
+E       
+E       First differing element 0:
+E       'Dominion Energy South Carolina, Inc'
+E       'Dominion Energy Inc'
+E       
+E       - ('Dominion Energy South Carolina, Inc', 'SC', 'SCEG')
+E       + ('Dominion Energy Inc', 'FL', 'FPL')
+
+tests\test_session26020_c940_mend13.py:512: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendFortyNine::test_a_figure_at_another_parents_company
+1 failed, 1 passed, 88 deselected in 0.30s

@@ -1,0 +1,87 @@
+81 rows, 43 groups, Counter({'asked': 45, 'under agreement': 36})
+G1 mw=110 under agreement stage=[approved agreement](the sentence) st=MI date=[] kind=data centers (the words after it) x2 ['2024-12-16', '2025-01-07']
+   W: ojects - Expected location will include a site currently owned by DTE • University of Michigan approved agreement for a 110 MW data center to support a high-performance computing and AI research facility; ongoing discussions with 
+G2 mw=1000 under agreement stage=[agreement recently approved](the sentence) st=MI date=[in 2028] kind=large load; the text read before it names dat x2 ['2026-11-05', '2026-11-06']
+   W:  earnings Proven execution with contracts that protect customers and drive growth 2.4 GW of executed agreements today ✓ 1.4 GW Oracle agreement approved and construction underway; expect load to ramp up in 2027 ✓ 1 GW Google agree
+G3 mw=1000 under agreement stage=[approved and in plan](the sentence) st=MI date=[] kind=large load; the sentence names data centers x2 ['2026-11-05', '2026-11-06']
+   W: s protect existing customers Data center opportunities continue to progress Oracle 1.4 GW (approved and in plan) Google 1.0 GW (approved and in plan) Additional Pipeline 5-6 GW (upside to plan) • Contracts approved by the MPSC; de
+G4 mw=1000 under agreement stage=[contracts submitted](the sentence) st=MI date=[] kind=data centers (the words after it) x1 ['2026-03-23']
+   W: r customers driven by strategic investments and process improvements ✓ Data center opportunities continue to progress • 1.4 GW Oracle data center (in plan) approved and construction started • Executed agreement with Google to serv
+G5 mw=1000 under agreement stage=[data center agreement](the sentence) st=MI date=[] kind=data centers (the words after it) x3 ['2026-04-30', '2026-07-28', '2026-11-05']
+   W: In March 2026, DTE Electric entered into a 1.0 gigawatt data center agreement.
+G6 mw=1000 under agreement stage=[executed 1 GW agreement](the sentence) st=MI date=[] kind=data centers (the words before it) x4 ['2026-04-30', '2026-05-15', '2026-07-28', '2026-09-28']
+   W:  ramp supported by existing capacity and new energy storage investments; nearly $2 billion storage investment in plan • 19-year power supply agreement with minimum monthly charges; 15-year energy storage contract covers capital in
+G7 mw=1000 under agreement stage=[submitted energy contracts](the sentence) st=MI date=[] kind=data centers (the words after it) x1 ['2026-04-30']
+   W: rch, DTE Energy submitted energy contracts to the Michigan Public Service Commission (MPSC) to support Google's planned 1 gigawatt (GW) data center in Van Buren Township.
+G8 mw=1400 asked stage=[non-binding agreement](the sentence) st=MI date=[through 2032] kind=data centers (the words before it) x1 ['2025-02-13']
+   W: h Switch to be supported by hyperscaler tenant(s) and other AI and enterprise customers; anticipate load ramping up to ~1,400 MW through 2032 − Signed a third non-binding agreement with additional party, increasing current potenti
+G9 mw=1400 asked stage=[non-binding term sheet](the sentence) st=MI date=[] kind=data centers (the words before it) x2 ['2024-12-16', '2025-01-07']
+   W: erator, to be supported by Hyperscaler tenant(s) and other AI and enterprise customers - Anticipated load ramping up to 1.4 GW from 2026 - 2032; load ramp supported by a portion of existing capacity and additional capital for rene
+G10 mw=1400 under agreement stage=[Executed 1.4 GW data center agreement](the sentence) st=MI date=[] kind=data centers (the words after it) x1 ['2025-10-30']
+   W: • Executed 1.4 GW data center agreement: The company recently finalized its first data center contract with a hyperscaler
+G11 mw=1400 under agreement stage=[Executed agreement](the sentence) st=MI date=[] kind=large load; the sentence names data centers x3 ['2025-11-07', '2025-12-05', '2026-02-17']
+   W: Recently executed agreement for ~1.4 GW of new data center load drives growth and customer affordability benefits Overview Capacity Requirement
+G12 mw=1400 under agreement stage=[agreement approved](the sentence) st=MI date=[] kind=large load; the text read before it names dat x2 ['2026-07-28', '2026-09-28']
+   W:  earnings Proven execution with contracts that protect customers and drive growth 2.4 GW of executed agreements today ✓ 1.4 GW Oracle agreement approved and in plan ✓ 1 GW Google agreement in MPSC approval process; provides upside
+G13 mw=1400 under agreement stage=[agreement approved](the sentence) st=MI date=[in 2027] kind=large load; the text read before it names dat x2 ['2026-11-05', '2026-11-06']
+   W:  earnings Proven execution with contracts that protect customers and drive growth 2.4 GW of executed agreements today ✓ 1.4 GW Oracle agreement approved and construction underway; expect load to ramp up in 2027 ✓ 1 GW Google agree
+G14 mw=1400 under agreement stage=[approved and construction started](the sentence) st=MI date=[] kind=data centers (the words after it) x2 ['2026-03-23', '2026-05-15']
+   W: r customers driven by strategic investments and process improvements ✓ Data center opportunities continue to progress • 1.4 GW Oracle data center (in plan) approved and construction started • Executed agreement with Google to serv
+G15 mw=1400 under agreement stage=[approved and in plan](the sentence) st=MI date=[] kind=data centers (the words before it) x2 ['2026-11-05', '2026-11-06']
+   W: ith credit and collateral requirements protect existing customers Data center opportunities continue to progress Oracle 1.4 GW (approved and in plan) Google 1.0 GW (approved and in plan) Additional Pipeline 5-6 GW (upside to plan)
+G16 mw=1400 under agreement stage=[approved and moving forward](the sentence) st=MI date=[] kind=data centers (the words after it) x1 ['2026-04-30']
+   W: ined with credit and collateral requirements protect existing customers Data center opportunities continue to progress; 1.4 GW Oracle data center approved and moving forward; executed 1 GW agreement with Google Oracle 1.4 GW (appr
+G17 mw=1400 under agreement stage=[data center agreement](the sentence) st=MI date=[] kind=data centers (the words after it) x2 ['2025-10-30', '2026-02-17']
+   W: In October 2025, DTE Electric entered into a 1.4 gigawatt data center agreement.
+G18 mw=1400 under agreement stage=[data center contracts](the sentence) st=MI date=[] kind=data centers (the words after it) x1 ['2026-02-17']
+   W: dmark agreement to power Oracle's new data center: DTE negotiated its first hyperscale data center contracts to provide 1.4 gigawatts of load to power Oracle's new data center in Saline Township, MI, paving the way to deliver sign
+G19 mw=1400 under agreement stage=[power supply agreement](the sentence) st=MI date=[] kind=data centers (the words after it) x1 ['2025-10-30']
+   W: Data center opportunities will drive significant incremental growth investment Executed agreement for ~1.4 GW of data center load Potential upside to plan with over 6 GW of opportunities Overview Capacity Requirem
+G20 mw=2000 asked stage=[discussions](the sentence) st=MI date=[] kind=data centers (the words after it) x3 ['2026-04-30', '2026-05-15', '2026-09-28']
+   W:  credit and collateral requirements protect existing customers • Advanced discussions with additional hyperscalers for ~2 GW of additional load • Multiple other opportunities with hyperscalers and other customers for an additional
+G21 mw=2000 asked stage=[discussions](the sentence) st=MI date=[] kind=data centers (the words before it) x2 ['2026-03-23', '2026-11-06']
+   W:  credit and collateral requirements protect existing customers • Advanced discussions with additional hyperscalers for ~2 GW of additional load • Multiple other opportunities could provide an additional 3-4 GW of new load • Additi
+G22 mw=2000 asked stage=[discussions](the sentence) st=MI date=[] kind=large load; the text read before it names dat x2 ['2026-07-28', '2026-11-05']
+   W: rating earnings (non-GAAP) to reported earnings Proven execution with contracts that protect customers and drive growth 2.4 GW of executed agreements today ✓ 1.4 GW Oracle agreement approved and in plan ✓ 1 GW Google agreement in 
+G23 mw=2100 asked stage=[discussions](the sentence) st=MI date=[] kind=data centers (the words after it) x1 ['2025-05-16']
+   W:  energy storage and new generation - Executed multiple non-binding agreements to serve significant data center load of ~2,100 MW - Ongoing discussions with multiple additional data center opportunities - Data center load ramp supp
+G24 mw=2100 asked stage=[non-binding agreements](the sentence) st=MI date=[] kind=data centers (the words before it) x1 ['2025-05-01']
+   W: ffordability • Progressing on additional data center discussions; currently have three non-binding agreements totaling ~2,100 MW DTE Gas • Ranked #1 in customer satisfaction for business natural gas service in the Midwest by J.D.
+G25 mw=2100 asked stage=[potential](the sentence) st=MI date=[] kind=data centers (the words before it) x1 ['2025-02-13']
+   W: gh 2032 − Signed a third non-binding agreement with additional party, increasing current potential data center load to ~2,100 MW2, will drive ~40% sales growth after full ramp − Actively engaged in discussions with multiple other 
+G26 mw=2400 under agreement stage=[executed agreements](the sentence) st=MI date=[] kind=large load; the text read before it names dat x4 ['2026-07-28', '2026-09-28', '2026-11-05', '2026-11-06']
+   W: rating earnings (non-GAAP) to reported earnings Proven execution with contracts that protect customers and drive growth 2.4 GW of executed agreements today ✓ 1.4 GW Oracle agreement approved and in plan ✓ 1 GW Google agreement in 
+G27 mw=3000 asked stage=[Discussions](the sentence) st=MI date=[] kind=data centers (the words before it) x1 ['2025-12-05']
+   W: 2025 2026 2027 2028 2029 2030 Additional data center opportunities provide upside to long-term plan; recent discussions provide confidenc
+G28 mw=3000 asked stage=[discussions](the sentence) st=MI date=[] kind=data centers (the words after it) x1 ['2025-07-29']
+   W: ts in renewable energy, energy storage and new generation - In advanced discussions with multiple Hyperscalers for over 3 GW of new load; ongoing discussions with multiple other data center opportunities - Targeting to close first
+G29 mw=3000 asked stage=[negotiations](the sentence) st=MI date=[] kind=data centers (the words after it) x1 ['2025-10-30']
+   W:  midpoint; well positioned to achieve high end of the range ✓ Executed 1.4 GW data center agreement with an additional ~3 GW in late-stage negotiations • Data center transaction and continued need to modernize our utility assets d
+G30 mw=3000 asked stage=[opportunities](the figure before it) st=MI date=[] kind=data centers (the words before it) x1 ['2025-11-07']
+   W: 2025 2026 2027 2028 2029 2030 Additional data center opportunities provide upside to long-term plan 7 $7.23 $7.73 ~3 GW data center oppor
+G31 mw=3000 asked stage=[opportunities](the figure before it) st=MI date=[] kind=large load; the sentence names data centers x6 ['2026-02-17', '2026-03-23', '2026-04-30', '2026-05-15', '2026-07-28', '2026-09-28']
+   W: or information regarding the reconciliation of operating earnings (non-GAAP) to reported earnings 2026 2027 2028 2029 2030 $7.73 ~3 GW data center opportunities provide upside to plan (operating EPS1 guidance) ~3 GW could drive ov
+G32 mw=4000 asked stage=[Opportunities](the sentence) st=MI date=[] kind=data centers (the words before it) x4 ['2026-04-30', '2026-05-15', '2026-09-28', '2026-11-05']
+   W: s for ~2 GW of additional load • Multiple other opportunities with hyperscalers and other customers for an additional 3-4 GW of new load • Additional demand expected longer-term from customer expansions • Opportunities would requi
+G33 mw=4000 asked stage=[Opportunities](the sentence) st=MI date=[] kind=large load; the sentence names data centers x1 ['2026-03-23']
+   W:  with additional hyperscalers for ~2 GW of additional load • Multiple other opportunities could provide an additional 3-4 GW of new load • Additional demand expected longer-term as customers expand • Opportunities would require in
+G34 mw=4000 asked stage=[opportunities](the sentence) st=MI date=[] kind=large load; the sentence names data centers x2 ['2025-12-05', '2026-02-17']
+   W: o sign an additional power supply agreement by early 2026 • Multiple other co-locator opportunities for an additional 3-4 GW of new load • Additional demand expected as customers expand • Load ramps require investments in new base
+G35 mw=4000 asked stage=[opportunity](the sentence) st=MI date=[] kind=data centers (the words after it) x1 ['2025-10-30']
+   W: Data center opportunities will drive significant incremental growth investment Executed agreement for ~1.4 GW of data center load Potential upside to plan with over 6 GW of opportunities Overview Capacity Requiremen
+G36 mw=4000 asked stage=[pipeline](the sentence) st=MI date=[] kind=large load; the text read before it names dat x2 ['2026-07-28', '2026-11-06']
+   W: ting earnings (non-GAAP) to reported earnings Proven execution with contracts that protect customers and drive growth 2.4 GW of executed agreements today ✓ 1.4 GW Oracle agreement approved and in plan ✓ 1 GW Google agreement in MP
+G37 mw=4000 asked stage=[queue](the sentence) st=MI date=[] kind=large load; the sentence names data centers x1 ['2025-11-07']
+   W: s with multiple hyperscalers for ~3 GW of additional load • Multiple other co-locator opportunities for an additional 3-4 GW of new load • Additional demand expected as customers expand • Load ramps require investments in new base
+G38 mw=5000 asked stage=[Pipeline](the figure before it) st=MI date=[] kind=large load; the sentence names data centers x3 ['2026-03-23', '2026-04-30', '2026-05-15']
+   W: vestments; nearly $2 billion storage investment in plan • 19-year power supply agreement with minimum monthly charges; 15-year energy storage contract covers capital investment; termination fees combined with credit and collateral
+G39 mw=6000 asked stage=[Pipeline](the figure before it) st=MI date=[] kind=large load; the sentence names data centers x1 ['2026-09-28']
+   W: ed 1 GW agreement with Google Oracle 1.4 GW (approved and in plan) Google 1.0 GW (upside to plan) Additional Pipeline 5-6 GW (upside to plan) • Contracts filed with MPSC for approval; demand expected to fully ramp by end of 2028 •
+G40 mw=6000 asked stage=[opportunities](the sentence) st=MI date=[] kind=data centers (the words before it) x1 ['2025-10-30']
+   W: ant incremental growth investment Executed agreement for ~1.4 GW of data center load Potential upside to plan with over 6 GW of opportunities Overview Capacity Requirements Investment Next Steps Demand Capacity Requirements Invest
+G41 mw=6000 asked stage=[opportunities](the sentence) st=MI date=[] kind=large load; the text read before it names dat x1 ['2026-07-28']
+   W: at least 2028 Provides significant affordability benefits for existing customers Strong pipeline continues to advance 5-6 GW of additional opportunities ✓ 2 GW in advanced discussions; targeting additional agreement by end of 2026
+G42 mw=6000 asked stage=[pipeline](the sentence) st=MI date=[] kind=data centers (the words before it) x2 ['2025-12-05', '2026-02-17']
+   W: 2025 2026 2027 2028 2029 2030 Additional data center opportunities provide upside to long-term plan; recent discussion
+G43 mw=6000 asked stage=[pipeline](the sentence) st=MI date=[] kind=large load; the sentence names data centers x3 ['2025-11-07', '2026-11-05', '2026-11-06']
+   W: 2025 2026 2027 2028 2029 2030 Additional data center opportunities provide upside to long-term plan 7 $7.23 $7.73 ~3 G

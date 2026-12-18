@@ -1,0 +1,3 @@
+dominion 2026-05-18 51000 asked [('parties', 'Dominion Energy Inc', 'Virginia Electric & Power Co'), ('x_utility_basis', 'the parent', 'named'), ('x_grid', '', 'PJM'), ('x_grid_basis', 'not stated', "the named company's balancing authority ")]
+dominion 2026-05-18 29500 in study [('parties', 'Dominion Energy Inc', 'Virginia Electric & Power Co'), ('x_utility_basis', 'the parent', 'named'), ('x_grid', '', 'PJM'), ('x_grid_basis', 'not stated', "the named company's balancing authority ")]
+changed 2 gone 0 new 4

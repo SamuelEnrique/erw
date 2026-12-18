@@ -1,0 +1,9 @@
+CHANGED sempra 2026-11-05 6000 asked [requests] st=TX [('x_load_kind', 'not data centers (the words before it: Non-Data Center)', 'not data centers (the label right before it: Manufacturing)')]
+   ...Sempra Sempra Sempra Parent Texas California Infrastructure 31 60 138 193 97 138 197 242 249 230 238 253 Diversified Energy Demand Across Texas A broad mix of industries beyond data centers is seeking new or expanded grid c...
+
+CHANGED sempra 2026-11-05 5000 asked [Potential] st=TX [('x_load_kind', 'not data centers (the words before it: Oil + Gas)', 'not data centers (the label right before it: Oil + Gas)')]
+   ...Sempra Sempra Sempra Parent Texas California Infrastructure 31 60 138 193 97 138 197 242 249 230 238 253 Diversified Energy Demand Across Texas A broad mix of industries beyond data centers is seeking new or expanded grid connections 4 Texas Non-Data Center Dema...
+
+CHANGED sempra 2026-11-05 4000 asked [requests] st=TX [('x_load_kind', 'data centers (the words after it)', 'not data centers (the label right before it: Utility + Government)')]
+   ...Sempra Sempra Sempra Parent Texas California Infrastructure 31 60 138 193 97 138 197 242 249 230 238 253 Diversified Energy Demand Across Texas A broad mix of industries beyond data centers is seeking new or expanded grid connections 4 Texas Non-...
+

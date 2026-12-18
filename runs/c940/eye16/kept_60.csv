@@ -1,0 +1,10 @@
+n,event_id,slug,filed,mw,status,stage_words,date_words,parties,state,load_kind,whose,verdict,note
+1,c925:0578e9c88ae18a33,ppl,2026-11-06,4000,not stated,,through 2032,PPL Corp,,large load; data centers not named in th,the company's,right,
+2,c925:162df7ded112bf91,avista,2026-06-02,500,asked,seeking,by 2032,Avista Corp,,large load; data centers not named in th,the company's,right,
+3,c925:595af63efe5aa766,firstenergy,2026-02-17,4100,under agreement,Contracted,,FirstEnergy Corp,,large load; the sentence names data cent,the company's,right,
+4,c925:f85a71c8a52e3c3a,dte,2026-11-05,1000,under agreement,approved and in plan,,DTE Energy Co,MI,large load; the sentence names data cent,the company's,right,
+5,c925:728981527ccb6d97,dte,2026-03-23,4000,asked,Opportunities,,DTE Energy Co,MI,large load; the sentence names data cent,the company's,right,
+6,c925:3cdb42d36446b667,wec,2025-08-04,3500,asked,potential,,WEC Energy Group Inc,,data centers (the words before it),the company's,right,
+7,c925:9566b258b72558aa,wec,2024-11-08,1800,not stated,,through 2029,WEC Energy Group Inc,WI,data centers (the words after it),the company's,right,
+8,c925:5a517312bed39c91,pinnacle,2022-05-09,640,not stated,,by 2035,Pinnacle West Capital Corp,AZ,data centers (the words before it),the company's,right,
+9,c925:4e873a25e242dc41,ameren,2026-05-08,3400,under agreement,executed electric service agreements,,Union Electric Co - (MO),MO,large load; the sentence names data cent,the company's,right,

@@ -1,0 +1,15 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+_________ TestMendSixtyNine.test_a_data_center_cell_of_a_queue_table __________
+
+self = <test_session26020_c940_mend13.TestMendSixtyNine testMethod=test_a_data_center_cell_of_a_queue_table>
+
+    def test_a_data_center_cell_of_a_queue_table(self):  # Sempra's deck of 5 November 2025
+        r, _ = read(find("sempra", "Active Requests Load Data Cen ter / IT 356 210 GW Oil + Gas", filed="2025-11-05"))
+>       self.assertTrue(r["210"]["x_load_kind"].startswith("data centers (the label right before it"))
+E       AssertionError: False is not true
+
+tests\test_session26020_c940_mend13.py:673: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendSixtyNine::test_a_data_center_cell_of_a_queue_table
+1 failed, 1 passed, 113 deselected in 0.30s

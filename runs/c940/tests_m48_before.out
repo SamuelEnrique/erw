@@ -1,0 +1,17 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+__________ TestMendFortyEight.test_a_new_load_the_regulator_approved __________
+
+self = <test_session26020_c940_mend13.TestMendFortyEight testMethod=test_a_new_load_the_regulator_approved>
+
+    def test_a_new_load_the_regulator_approved(self):  # Otter Tail's 10-K of 15 February 2022
+        r, _ = read(find("ottertail", "Demand from this new customer is expected to be 100 MW", filed="2022-02-15"))
+>       self.assertEqual(r["100"]["status"], "under agreement")
+E       AssertionError: 'not stated' != 'under agreement'
+E       - not stated
+E       + under agreement
+
+tests\test_session26020_c940_mend13.py:505: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendFortyEight::test_a_new_load_the_regulator_approved
+1 failed, 87 deselected in 0.28s

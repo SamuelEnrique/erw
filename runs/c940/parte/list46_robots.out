@@ -1,0 +1,4 @@
+115 None None SSLError: HTTPSConnectionPool(host='www.apscservices.info', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1 https://www.apscservices.info/robots.txt
+116 None None ConnectionError: HTTPSConnectionPool(host='psc.arkansas.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connection https://psc.arkansas.gov/robots.txt
+117 404 741 HTTP 404 https://puc.idaho.gov/robots.txt
+118 200  read https://psc.utah.gov/robots.txt

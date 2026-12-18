@@ -1,0 +1,21 @@
+10 rows, 10 groups, Counter({'asked': 5, 'in study': 2, 'under agreement': 2, 'not stated': 1})
+G1 mw=8000 not stated stage=[]() st=FL date=[through 2032] kind=large load; the text read before it names dat x1 ['2026-05-18']
+   W: FPL: Internal forecast, includes 8 GW of large load at FPL through 2032; Dominion Energy VA/NC: PJM Load forecast DOM zone summer peak; Dominio
+G2 mw=8500 in study stage=[detailed engineering](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2024-03-01']
+   W: nergy VirginiaData center contracted capacity vs. data center actual/forecast demand (July 2023) 2 ...In addition, over 8,500MW (not shown) of requests for detailed engineering (at customer expense) are underway 2017 Existing cont
+G3 mw=10400 under agreement stage=[Electric Service Agreements](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-05-18']
+   W: Dominion VA includes 10.4 GW under Electric Service Agreements, 11.1 GW under Construction Letter of Authorization and 29.5 GW unde
+G4 mw=11100 under agreement stage=[under Construction](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-05-18']
+   W: Dominion VA includes 10.4 GW under Electric Service Agreements, 11.1 GW under Construction Letter of Authorization and 29.5 GW under Substation Engineering Letter of Authoriz
+G5 mw=21000 asked stage=[Pipeline](the figure before it) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-05-18']
+   W: Level 1: Keep bold and remove bullet to make a 132 GW paragraph • Level 2: Bulleted Largest, most experienced developer 21 GW paragraph text of all-forms-of-energy in the country - Level 3: Bulleted paragraph text 51 GW ALL WHITE 
+G6 mw=29500 in study stage=[Engineering](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-05-18']
+   W: Dominion VA includes 10.4 GW under Electric Service Agreements, 11.1 GW under Construction Letter of Authorization and 29.5 GW under Substation Engineering Letter of Authorization; includes total customer interest among all large
+G7 mw=51000 asked stage=[Pipeline](the figure before it) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-05-18']
+   W: ost experienced developer 21 GW paragraph text of all-forms-of-energy in the country - Level 3: Bulleted paragraph text 51 GW ALL WHITE BACKGROUND To change the background to all …with leading large load markets white, right-click
+G8 mw=130000 asked stage=[opportunities](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-05-18']
+   W: With growth drivers evenly balanced between regulated and long-term contracted businesses and more than 130 GW of large-load opportunities in its pipeline, the combined company will have a broader opportunity set, 
+G9 mw=130000 asked stage=[opportunity](the sentence) st=VA date=[] kind=large load; data centers not named in the sen x1 ['2026-05-18']
+   W: evel 2: Bulleted paragraph text - Level 3: Bulleted World-class supply chain with unmatched buying power paragraph text 130+ GW large load Strongest large load opportunity set in the country (FL, VA, NC, SC - and across America) 4
+G10 mw=132000 asked stage=[Pipeline](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-05-18']
+   W: Large Load Pipeline GW Level 1: Keep bold and remove bullet to make a 132 GW paragraph • Level 2: Bulleted Largest, most experienced developer 21 GW paragraph text of all-forms-of-

@@ -1,0 +1,3 @@
+verdicts not counted: {'row changed since': 58, 'row no longer in the table': 9}
+rows of the table drawn with a counting verdict: 706 agree: 598 by hand: 108 unsettled: 0
+settled verdicts of 706 rows of table131: {'right': 566, 'known limits': 94, 'not sure': 46} right 80.2% -> docs/state/c940/settled_verdicts.csv

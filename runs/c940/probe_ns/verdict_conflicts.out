@@ -1,0 +1,511 @@
+c925:cf737b8673b881e5 wec 2026-02-06 1300 not stated
+     eye56: right ''
+     eye69: known limits "known limits: WEC's Port Washington copy, no state"
+     eye85: known limits "known limits: WEC's Port Washington copy, no state"
+     eye97: known limits "WEC's copy of Vantage's campus, no state"
+c925:01c607a4766476ef cms 2026-10-27 450 in service
+     eye56: right ''
+     eye75: known limits "known limits: CMS's chart, '450 MW Online' (C940-236)"
+     eye97: known limits "CMS's chart: '450 MW Online', project not said"
+c925:51f28cb907cb442e sempra 2026-08-06 27000 asked
+     eye56: known limits "Oncor's Batch Zero 27 GW of base load, stage from the figure before it (Known limits, mend 104)"
+     eye59: right ''
+     eye66: known limits "known limits: ERCOT's Batch Zero classes read by the nearest words (Oncor's 27 GW of base load)"
+     eye76: right ''
+     eye82: right ''
+     eye92: right "Oncor's 27 GW of requests expected to be eligible as base load"
+c925:4f56664e592513cb wec 2025-12-05 2100 not stated
+     eye56: right ''
+     eye80: known limits "known limits: WEC's I-94 copy, no state"
+     eye85: known limits "known limits: WEC's deck, 'Demand Forecasted through 2030' on the I-94 slide, no state"
+     eye91: known limits "WEC's I-94 corridor forecast, no state (C940-224)"
+c925:8775dcfd2d9fa2cd sempra 2024-04-02 2600 asked
+     eye56: known limits "Oncor's 2.6 GW 'in 2023' (Known limits, C940-72)"
+     eye83: known limits "known limits: Oncor's 'in 2023' of 2 April 2024 (C940-54)"
+     eye91: right ''
+     eye97: known limits "Oncor's slide of 2 April 2024: interleaved columns (eye read 14 K6)"
+c925:c46f11852f8a828a northwestern 2026-09-09 25 under agreement
+     eye56: right ''
+     eye77: right ''
+     eye89: not sure "Q4: NorthWestern's development agreements"
+     eye92: not sure "Q4: NorthWestern's development agreements"
+c925:63bf604b4c0ed497 wec 2026-04-01 3500 asked
+     eye56: right ''
+     eye69: known limits "known limits: WEC's Port Washington copy, no state"
+     eye73: known limits "known limits: WEC's Port Washington copy, no state"
+     eye88: known limits "WEC's copy of Vantage's Port Washington site, no state"
+c925:e2c10734d1891564 wec 2025-06-25 3500 asked
+     eye56: right ''
+     eye60: known limits 'Port Washington named by its city, no state (Known limits)'
+     eye74: known limits "known limits: WEC's Port Washington copy, no state"
+     eye81: known limits "known limits: WEC's Port Washington copy, no state"
+     eye89: known limits "WEC's copy of Vantage's Port Washington site, no state"
+     eye97: known limits "WEC's copy of Vantage's Port Washington site, no state"
+c925:1098a08dd24f92ae wec 2026-04-01 2600 not stated
+     eye56: right ''
+     eye68: right ''
+     eye77: known limits "known limits: WEC's I-94 copy, no state"
+     eye84: known limits "known limits: WEC's Port Washington copy, no state"
+c925:cd7d33558cc26036 northwestern 2025-09-03 175 asked
+     eye56: known limits 'NorthWestern slide: the state not read, a South Dakota heading between (Known limits)'
+     eye71: known limits "known limits: NorthWestern's slide with no state named"
+     eye76: known limits "known limits: NorthWestern's slide names no state"
+     eye85: known limits "known limits: NorthWestern's slide names no state"
+     eye92: right ''
+     eye95: right ''
+c925:84074f33c0dd38bf dominion 2026-05-18 21000 asked
+     eye56: known limits "the merger deck's template text, 21 GW (Known limits)"
+     eye57: known limits "the merger deck's template text (Known limits)"
+     eye65: right "the merger slide's 21 GW, another body's (mend 116)"
+     eye76: known limits "known limits: the merger deck's template text"
+c925:08315d66248ced86 centerpoint 2026-10-27 10000 asked
+     eye56: right ''
+     eye81: known limits "known limits: CenterPoint's Batch Zero slide, no state"
+c925:bcbc14df4c4433ec dte 2025-11-07 4000 asked
+     eye56: right ''
+     eye88: known limits "DTE's 3-4 GW: asked is right; 'queue' is from a bullet three on, after mend 129 its own 'opportunities' (C940-277)"
+c925:2193db32e7c413d3 wec 2025-12-05 3500 asked
+     eye57: right ''
+     eye67: known limits "known limits: WEC's Port Washington copy, no state"
+     eye79: known limits "known limits: WEC's Port Washington copy, no state"
+     eye83: known limits "known limits: WEC's Port Washington copy, no state"
+     eye85: known limits "known limits: WEC's Port Washington copy, no state"
+     eye94: known limits "WEC's copy of Vantage's Port Washington site, no state"
+c925:08943f5500b648ec northwestern 2025-06-05 150 asked
+     eye57: known limits 'NorthWestern slide: the state not read (Known limits)'
+     eye80: known limits "known limits: NorthWestern's slide of 5 June 2025 names no state"
+     eye88: known limits "NorthWestern's slide naming no state (K29 kind)"
+     eye92: right ''
+c925:4500a5972f6cb5fd northwestern 2025-06-05 250 asked
+     eye57: known limits 'NorthWestern slide: the state not read (Known limits)'
+     eye61: known limits 'NorthWestern slide of 5 June 2025: the state not read (Known limits)'
+     eye65: known limits "known limits: NorthWestern's slide names no state"
+     eye68: right ''
+     eye69: right ''
+     eye75: known limits "known limits: NorthWestern's slide names no state"
+c925:52d45fa460ee384e wec 2026-06-01 2600 not stated
+     eye57: right ''
+     eye66: known limits "known limits: WEC's I-94 corridor, no state"
+     eye89: known limits "WEC's I-94 corridor forecast, no state (C940-224)"
+c925:0ccda00ba64636fd northwestern 2026-04-30 150 under agreement
+     eye57: right ''
+     eye62: right ''
+     eye75: right ''
+     eye82: right ''
+     eye90: not sure "Q4: NorthWestern's development agreements"
+c925:a9e50cfe2d073608 sempra 2025-03-03 8000 asked
+     eye57: known limits "Oncor's request chart of 3 March 2025: labels before values, the 8 GW is 'Other Large Load' by position; its kind reads "
+     eye72: known limits "known limits: Oncor's chart of 3 March 2025"
+     eye89: right ''
+     eye98: known limits "Oncor's request chart of 3 March 2025: labels before values"
+c925:c93cfec2e64c4914 wec 2026-11-06 1300 not stated
+     eye57: known limits "WEC's 'Oracle 1,300 MW': a data-center company's name is not a data-center word (Known limits)"
+     eye71: known limits "known limits: WEC's Oracle footnote, a company name not a data-center word"
+     eye94: right "WEC's footnote: Oracle 1,300 MW"
+c925:306d1f2561ca7086 wec 2026-06-01 3500 asked
+     eye57: right ''
+     eye62: right ''
+     eye81: known limits "known limits: WEC's Port Washington copy, no state"
+     eye83: known limits "known limits: WEC's Port Washington copy, no state"
+     eye90: known limits "WEC's copy of Vantage's Port Washington site, no state"
+     eye91: known limits "WEC's copy of Vantage's Port Washington site, no state"
+c925:4e70c6c6650f942b firstenergy 2026-10-27 4000 asked
+     eye57: right ''
+     eye65: right ''
+     eye91: known limits "FirstEnergy's ~4 GW: asked is right; its 'negotiations' went to the 19 GW, and 'Pipeline' is the next bullet's (C940-280"
+c925:e0362dff6c1d474a ppl 2025-02-28 2000 not stated
+     eye57: right ''
+     eye69: right ''
+     eye73: right ''
+     eye76: right "PPL's 2,000 MW, the companies' (LG&E and KU) not named in the sentence"
+     eye86: known limits "known limits: PPL's 'the companies', named only before the sentence, which the extract did not keep (new)"
+c925:6482459e2b3e026b wec 2026-02-06 2600 not stated
+     eye59: right ''
+     eye63: known limits "WEC's I-94 corridor named by its cities: no state (Known limits)"
+     eye66: known limits "known limits: WEC's I-94 corridor, no state"
+c925:d22cfd6cafb7595b wec 2025-11-07 1300 not stated
+     eye59: right ''
+     eye69: known limits "known limits: WEC's Port Washington copy, no state"
+     eye82: known limits "known limits: WEC's Port Washington copy, no state"
+     eye85: known limits "known limits: WEC's Port Washington copy, no state"
+     eye88: known limits "WEC's copy of Vantage's Port Washington campus, no state"
+     eye92: known limits "WEC's copy of Vantage's campus, no state"
+     eye98: known limits "WEC's copy of Vantage's campus, no state"
+c925:1ad54a986f4bbaf5 dte 2026-07-28 6000 asked
+     eye59: right ''
+     eye93: known limits "DTE's 5-6 GW range kept at its top"
+     eye96: known limits "DTE's 5-6 GW range kept at its top"
+c925:1fa4d4b24071626e cms 2025-10-30 2000 asked
+     eye59: known limits 'CMS ~9 GW pipeline split values (Known limits)'
+     eye84: right ''
+     eye90: known limits "CMS's pipeline chart: the 2 GW is manufacturing's, read with the data-center kind (listed)"
+     eye93: known limits "CMS's 1½-2 GW range kept at its top"
+     eye95: known limits "CMS's 1½-2 GW range kept at its top"
+     eye97: known limits "CMS's 1½-2 GW range kept at its top"
+c925:88c0eabb66e630e1 northwestern 2026-05-27 1100 under agreement
+     eye59: right ''
+     eye89: not sure "Q4: NorthWestern's development agreements"
+     eye96: not sure "Q4: NorthWestern's development agreements"
+c925:915f3203b5c3df5f cms 2026-04-28 660 not stated
+     eye59: right ''
+     eye62: known limits "CMS's chart column ~660 MW (Known limits)"
+     eye64: known limits "known limits: CMS's slide columns, ~660 MW (Known limits, a chart's values read by the nearest words)"
+     eye67: known limits "known limits: CMS's ~660 MW unlabelled in a chart"
+     eye86: known limits "known limits: CMS's chart, '~660 MW' unlabelled (C940-225's list)"
+     eye89: known limits "CMS's chart: Corning's ~660 MW read with the data-center kind of the words before it (listed)"
+     eye90: known limits "CMS's chart: Corning's ~660 MW (listed)"
+c925:83ac84fbb24b2f52 centerpoint 2026-07-28 13000 asked
+     eye59: right ''
+     eye62: known limits "CenterPoint's cumulative energization chart (Known limits)"
+     eye79: known limits "known limits: CenterPoint's cumulative energization chart (~13GWs by 2031)"
+c925:c60a86fa91c1b62f northwestern 2025-12-09 50 under agreement
+     eye59: right ''
+     eye80: right ''
+     eye95: not sure "Q4: NorthWestern's development agreements"
+     eye98: not sure "Q4: NorthWestern's development agreements"
+c925:6891c526972fdb23 northwestern 2025-12-09 250 under agreement
+     eye60: right ''
+     eye63: right ''
+     eye65: right ''
+     eye72: right ''
+     eye79: right ''
+     eye89: not sure "Q4: NorthWestern's development agreements"
+     eye91: not sure "Q4: NorthWestern's development agreements"
+c925:1177fa7f3ab54ae6 dte 2025-12-05 4000 asked
+     eye60: right ''
+     eye67: right ''
+     eye70: right ''
+     eye71: right ''
+     eye81: right ''
+     eye89: right ''
+     eye97: known limits "DTE's 3-4 GW: the upper figure takes the bullet's stage (listed)"
+c925:b7b79290d268903b northwestern 2025-09-03 250 asked
+     eye60: known limits 'NorthWestern slide of 3 September 2025: the state not read (Known limits)'
+     eye78: known limits "known limits: NorthWestern's slide names no state"
+     eye82: known limits "known limits: NorthWestern's slide names no state"
+     eye84: right ''
+     eye93: right ''
+c925:31ec9a59a25c436b centerpoint 2026-04-23 12200 under agreement
+     eye60: right ''
+     eye64: right ''
+     eye79: known limits "known limits: CenterPoint's slide, 'Firmly Committed Large Industrial Load', no state"
+c925:061335308c48a9f6 sempra 2026-05-07 5200 not stated
+     eye60: right ''
+     eye64: right "Oncor's medium load forecast, not stated (C940 mend)"
+     eye76: known limits "known limits: Oncor's medium load forecast, kept as before"
+     eye90: known limits "Oncor's medium load forecast (listed)"
+     eye96: known limits "Oncor's medium load forecast (listed)"
+c925:af3736c8adb46426 wec 2026-04-01 1300 not stated
+     eye60: right ''
+     eye72: known limits "known limits: WEC's Port Washington copy, no state"
+     eye84: known limits "known limits: WEC's Port Washington copy, no state"
+     eye86: known limits "known limits: WEC's Port Washington copy, no state"
+     eye95: known limits "WEC's copy of Vantage's campus, no state"
+     eye97: known limits "WEC's copy of Vantage's campus, no state"
+c925:ec2b21392c9441fc northwestern 2026-06-02 75 under agreement
+     eye60: right ''
+     eye63: right ''
+     eye64: right ''
+     eye69: right ''
+     eye79: right ''
+     eye81: right ''
+     eye89: not sure "Q4: NorthWestern's development agreements"
+     eye97: not sure "Q4: NorthWestern's development agreements"
+c925:de716dd18ddcb361 northwestern 2025-06-05 75 asked
+     eye61: known limits 'NorthWestern slide of 5 June 2025: the state not read (Known limits)'
+     eye65: known limits "known limits: NorthWestern's slide names no state"
+     eye74: known limits "known limits: NorthWestern's slide names no state"
+     eye75: known limits "known limits: NorthWestern's slide names no state"
+     eye80: known limits "known limits: NorthWestern's slide of 5 June 2025 names no state"
+     eye84: right ''
+     eye86: known limits "known limits: NorthWestern's slide names no state"
+     eye94: right ''
+c925:19ce3c03e20c36fb centerpoint 2026-10-27 2000 asked
+     eye61: known limits "ERCOT's Batch Zero classes by nearest words: CenterPoint's studied load reads asked (Known limits)"
+     eye75: right ''
+     eye76: right ''
+     eye90: known limits "CenterPoint's previously submitted studied load read asked by its nearest words (listed)"
+     eye94: right ''
+c925:2d6e758ed5b921bc cms 2026-04-28 2000 asked
+     eye61: known limits 'CMS ~9 GW pipeline split values (Known limits)'
+     eye77: known limits "known limits: CMS's pipeline chart"
+     eye84: right ''
+c925:a491675d393746b4 centerpoint 2026-10-27 10000 asked
+     eye61: right ''
+     eye72: known limits "known limits: Batch Zero base load read asked (CenterPoint's 10 GW)"
+     eye79: right ''
+     eye83: right ''
+c925:ed1b292daada57fe cms 2025-10-30 900 asked
+     eye61: known limits "CMS's (In Plan) 900 MW chart column (Known limits)"
+     eye86: right ''
+     eye90: known limits "CMS's pipeline chart columns (listed)"
+     eye98: known limits "CMS's pipeline chart columns: '(In Plan) 900 MW'"
+c925:d3ffd0f851a59063 northwestern 2026-05-27 25 under agreement
+     eye61: right ''
+     eye73: right ''
+     eye76: right ''
+     eye79: right ''
+     eye86: right ''
+     eye91: not sure "Q4: NorthWestern's development agreements"
+     eye92: not sure "Q4: NorthWestern's development agreements"
+c925:51da5f3b49efb148 wec 2025-11-07 2100 not stated
+     eye61: right ''
+     eye75: known limits "known limits: WEC's I-94 corridor copy, no state"
+     eye81: known limits "known limits: WEC's I-94 copy, no state"
+c925:b88fd445144ea358 wec 2026-06-01 1300 not stated
+     eye62: right ''
+     eye66: known limits "known limits: WEC's Vantage copy, no state"
+     eye74: known limits "known limits: WEC's Port Washington copy, no state"
+     eye76: known limits "known limits: WEC's Port Washington copy, no state"
+     eye80: known limits "known limits: WEC's Port Washington copy, no state"
+     eye83: known limits "known limits: WEC's Port Washington copy, no state"
+c925:3f0f8f49d15903f0 brighthorizon 2025-11-05 3000 asked
+     eye62: right ''
+     eye75: known limits "known limits: Black Hills's 3 GW+ takes WY from a project's name"
+     eye88: right ''
+c925:09e2fe4b43b18d54 centerpoint 2026-02-19 2500 under agreement
+     eye62: right ''
+     eye90: known limits "CenterPoint's deck naming only Houston, no state (C940-229)"
+c925:5fab78783f76a641 dte 2026-09-28 6000 asked
+     eye62: right ''
+     eye93: known limits "DTE's 5-6 GW range kept at its top"
+     eye96: known limits "DTE's 5-6 GW range kept at its top"
+c925:532cb8f5a27a2b8d firstenergy 2024-11-08 17500 in study
+     eye62: known limits "FirstEnergy's 17,500 MW reads data centers from the next bullet (Known limits)"
+     eye81: right "FirstEnergy's WV/MD panel: two states, none"
+c925:37d26d964bcdf242 northwestern 2026-05-18 75 under agreement
+     eye62: right ''
+     eye81: right ''
+     eye95: not sure "Q4: NorthWestern's development agreements"
+     eye97: not sure "Q4: NorthWestern's development agreements"
+c925:dd91eda334db438f dominion 2026-05-18 132000 asked
+     eye62: not right "the merger slide's combined 132 GW read as Dominion's own; mended (mend 116, C940-205)"
+     eye75: known limits "known limits: the merger deck's template text"
+     eye76: known limits "known limits: the merger deck's template text"
+     eye92: right "the merger slide's 132 GW, another body's (mend 116)"
+     eye96: right ''
+c925:689f5a13880c171a sempra 2026-11-05 24000 asked
+     eye63: right ''
+     eye74: known limits "known limits: Batch Zero base load read asked (Oncor's 24 GW)"
+     eye86: right ''
+     eye88: right ''
+c925:f46a56b5a237ecaa centerpoint 2026-04-23 8000 not stated
+     eye63: right ''
+     eye69: known limits "known limits: CenterPoint's 8 GW expected to be energized (mend 106)"
+c925:a4d3c561a9a6aa57 centerpoint 2026-02-19 5000 under agreement
+     eye63: right ''
+     eye82: known limits "known limits: CenterPoint's slide segment, no state"
+     eye88: known limits "CenterPoint's deck naming only Houston, no state (C940-229)"
+     eye95: right ''
+c925:51be7fc19f9f0b46 northwestern 2026-11-06 75 under agreement
+     eye64: right ''
+     eye85: right ''
+     eye91: not sure "Q4: NorthWestern's development agreements"
+c925:a323b6dd9fd365da wec 2026-12-04 1300 not stated
+     eye64: right ''
+     eye67: known limits "known limits: WEC's footnote, Oracle 1,300 MW"
+     eye73: known limits "known limits: WEC's footnote naming Oracle, not a data-center word"
+     eye79: right ''
+     eye80: right ''
+     eye96: known limits "WEC's 'Oracle 1,300 MW': a data-center company named without 'data center' (C940-288)"
+c925:a3155b4e6b76dd93 nextera 2026-05-18 8000 not stated
+     eye64: right ''
+     eye73: known limits "known limits: a state taken from a company's name (FPL's 8 GW, C940-159)"
+     eye80: known limits "known limits: FPL's 8 GW with no state (C940-159)"
+     eye87: known limits "known limits: the merger deck's FPL 8 GW, no state (C940-159)"
+     eye88: known limits "the merger deck's FPL 8 GW, no state (C940-159)"
+c925:0e1abceef420dc94 northwestern 2026-09-09 150 under agreement
+     eye65: right ''
+     eye75: right ''
+     eye84: right ''
+     eye94: not sure "Q4: NorthWestern's development agreements"
+c925:4ebdf7e95c712f94 northwestern 2026-05-18 200 under agreement
+     eye65: right ''
+     eye67: right ''
+     eye72: right ''
+     eye75: right ''
+     eye90: not sure "Q4: NorthWestern's development agreements"
+c925:598cc43caccb17fb northwestern 2026-11-05 1250 under agreement
+     eye65: right "NorthWestern's 1,250 MW or more by 2030, development agreements"
+     eye70: right "NorthWestern's 10-Q of 5 November 2026 names no state; added to the Known limit"
+     eye76: right "NorthWestern's 10-Q names no state for its remaining agreements"
+     eye91: not sure "Q4: NorthWestern's development agreements"
+c925:2da893f7b8f7064d northwestern 2026-05-18 50 under agreement
+     eye65: right ''
+     eye78: right ''
+     eye80: right ''
+     eye82: right ''
+     eye94: not sure "Q4: NorthWestern's development agreements"
+     eye96: not sure "Q4: NorthWestern's development agreements"
+     eye97: not sure "Q4: NorthWestern's development agreements"
+c925:10160fa8a8ef6122 cms 2025-10-30 100 under agreement
+     eye65: known limits "known limits: CMS's two 100 MW signed YTD"
+     eye66: known limits "known limits: CMS's two 100 MW signed YTD"
+     eye70: right ''
+     eye87: right ''
+c925:1c8dbee76c17b2c4 northwestern 2025-11-10 250 under agreement
+     eye66: right ''
+     eye93: not sure "Q4: NorthWestern's development agreements"
+c925:fa82749364d9f2f7 dte 2026-05-15 4000 asked
+     eye66: right ''
+     eye70: right ''
+     eye75: right ''
+     eye88: known limits "DTE's 3-4 GW: the class asked is right; its stage words come from a neighbouring bullet (C940-277)"
+c925:0e6101760b6da2ab northwestern 2026-09-09 75 under agreement
+     eye67: right ''
+     eye68: right ''
+     eye77: right ''
+     eye78: right ''
+     eye84: right ''
+     eye92: not sure "Q4: NorthWestern's development agreements"
+     eye94: not sure "Q4: NorthWestern's development agreements"
+c925:7c1b4406453d34d8 sempra 2024-04-02 26000 not stated
+     eye67: known limits "known limits: Oncor's slide of 2 April 2024, the Permian's 26 GW forecast for 2040"
+     eye71: known limits "known limits: Oncor's slide of 2 April 2024 (the Permian's 26 GW for 2040)"
+     eye85: right ''
+     eye94: right ''
+     eye96: right ''
+     eye97: right ''
+c925:673e79cb737ae032 sempra 2024-08-06 25000 asked
+     eye67: known limits "known limits: Oncor's slide of 6 August 2024 (15 GW 25 GW interconnection and premise count)"
+     eye83: right ''
+     eye95: known limits "Oncor's slide of 6 August 2024 (15 GW 25 GW interconnection and premise count)"
+c925:d36410c80e4f7fcf sempra 2026-08-06 27000 asked
+     eye67: known limits "known limits: Oncor's Batch Zero base load read asked"
+     eye69: known limits "known limits: Oncor's Batch Zero base load read asked"
+     eye90: right ''
+c925:5a95dfbc2a3978d2 firstenergy 2025-07-30 14365 not stated
+     eye67: right "FirstEnergy's 14,365 MW, not stated by the method's rule"
+     eye73: known limits "known limits: FirstEnergy's 14,365 MW (C940-72)"
+     eye94: known limits "FirstEnergy's 14,365 MW (C940-72)"
+     eye96: known limits "FirstEnergy's 14,365 MW (C940-72)"
+     eye97: known limits "FirstEnergy's 14,365 MW (C940-72)"
+c925:aa82285eab035df0 aes 2025-03-11 310 under agreement
+     eye68: right ''
+     eye79: not sure "not sure: Q6, AES's 310 MW of retail supply in Ohio"
+     eye80: not sure "not sure: Q6, AES's 310 MW"
+     eye96: not sure "Q6: AES's 310 MW"
+c925:dccae3bfbf9d36f9 northwestern 2025-11-10 50 under agreement
+     eye68: right ''
+     eye73: right ''
+     eye75: right ''
+     eye86: right ''
+     eye93: not sure "Q4: NorthWestern's development agreements"
+c925:b75d4629ca58c44b northwestern 2026-02-12 50 under agreement
+     eye68: right ''
+     eye88: not sure "Q4: NorthWestern's development agreements"
+c925:4838de7a6f89377d cms 2026-04-28 450 in service
+     eye69: known limits "known limits: CMS's 450 MW Online, whose project the chart does not say"
+     eye86: right ''
+c925:6ec899da31accfc9 northwestern 2026-02-12 150 under agreement
+     eye69: right ''
+     eye98: not sure "Q4: NorthWestern's development agreements"
+c925:b95f35869f67adb3 nextera 2026-10-21 16500 under agreement
+     eye70: not sure "not sure: NextEra's 16.5 GW of federal hub projects (Q5)"
+     eye85: known limits "known limits: Q5, NextEra's 16.5 GW"
+     eye88: not sure "Q5: NextEra's 16.5 GW"
+c925:c05a473eb9d3d4fc northwestern 2026-11-06 150 under agreement
+     eye70: right ''
+     eye77: right ''
+     eye82: right ''
+     eye83: right ''
+     eye91: not sure "Q4: NorthWestern's development agreements"
+     eye92: not sure "Q4: NorthWestern's development agreements"
+c925:618240a76382e99f cms 2026-10-27 100 under agreement
+     eye70: right ''
+     eye91: known limits "CMS's chart: '~100 MWb signed in 2025' after 'Corning Inc.', read with the data-center kind (listed)"
+c925:5e1b03dcf751576f northwestern 2026-09-09 200 under agreement
+     eye70: right ''
+     eye90: not sure "Q4: NorthWestern's development agreements"
+     eye91: not sure "Q4: NorthWestern's development agreements"
+c925:4bfff75ba588c936 ppl 2026-11-06 2300 under agreement
+     eye70: right "PPL's 2.3 GW named to KU, as before"
+     eye74: not right "not right, mended (mend 123): PPL's 2.3 GW named to Kentucky Utilities; the sentence before names LG&E and KU together"
+     eye83: right ''
+     eye84: right ''
+c925:c3817ca7fcdeb59d dte 2026-04-30 4000 asked
+     eye71: right ''
+     eye90: known limits "DTE's 3-4 GW: asked is right, the words the bullet before's (C940-277, C940-279)"
+c925:3a8ccd88571c5b1f aes 2025-02-28 310 under agreement
+     eye71: right ''
+     eye74: not sure "not sure: AES's 310 MW of retail supply (Q6)"
+c925:49673432cd109f4f centerpoint 2026-04-23 8000 not stated
+     eye72: known limits "known limits: CenterPoint's 8 GW expected to be energized (mend 106)"
+     eye83: right "CenterPoint Houston Electric's 8 GW expected to be energized, not stated"
+     eye86: right ''
+     eye96: right ''
+c925:50298c1c2edae985 wec 2026-12-04 3200 not stated
+     eye72: known limits "known limits: WEC's footnote, Microsoft named, not a data-center word"
+     eye80: right ''
+     eye83: right ''
+     eye98: known limits "WEC's footnote 'Microsoft/SE WI 3,200 MW': a data-center company named without 'data center' (C940-288)"
+c925:387fd48660a51d6a northwestern 2026-04-30 1500 under agreement
+     eye72: right ''
+     eye98: not sure "Q4: NorthWestern's development agreements"
+c925:e6fbbd170ceab320 northwestern 2026-05-27 75 under agreement
+     eye73: right ''
+     eye82: right ''
+     eye97: not sure "Q4: NorthWestern's development agreements"
+c925:13f971882cf9aa32 northwestern 2026-11-05 75 under agreement
+     eye73: known limits "known limits: NorthWestern's 10-Q with no state (C940-234)"
+     eye96: not sure "Q4: NorthWestern's development agreements"
+c925:089e485fe4c30257 northwestern 2026-06-02 50 under agreement
+     eye74: right ''
+     eye75: right ''
+     eye90: not sure "Q4: NorthWestern's development agreements"
+     eye92: not sure "Q4: NorthWestern's development agreements"
+     eye97: not sure "Q4: NorthWestern's development agreements"
+c925:410807efaf450ba5 sempra 2025-03-03 3000 asked
+     eye74: known limits "known limits: Oncor's chart of 3 March 2025"
+     eye78: right ''
+     eye84: right ''
+c925:c38ace06bf67cae4 alliant 2025-11-07 900 under agreement
+     eye75: right "Alliant's 900 MW for the QTS Madison site falls to Alliant (C940-211)"
+     eye78: right ''
+     eye85: right ''
+     eye91: known limits "Alliant's 900 MW ESA for 'the QTS Madison site': a city only, and the sentence names IPL and WPL, so no state (listed ki"
+c925:421996eb4e6a12e1 cms 2026-04-28 5000 asked
+     eye78: known limits "known limits: CMS's pipeline chart"
+     eye87: right ''
+c925:6a3c912b0c7e0ff0 sempra 2026-11-05 5000 asked
+     eye80: right ''
+     eye89: known limits "Oncor's chart of non-data-center requests: asked is right; 'Potential' is the next label's word"
+     eye97: right ''
+     eye98: right ''
+c925:92fff75e8f4cf644 dominion 2026-05-18 51000 asked
+     eye80: right "Dominion VA's 51 GW, named to Virginia Electric, as decided"
+     eye81: right "Dominion VA's 51 GW, as decided"
+     eye89: known limits "the merger deck's chart: Dominion VA's 51 GW pipeline by position, no state"
+c925:adfe9fd87a8aec2c dte 2026-02-17 4000 asked
+     eye80: right ''
+     eye97: known limits "DTE's 3-4 GW: the upper figure takes the bullet's stage (listed)"
+c925:e1547e266e439326 northwestern 2026-05-27 150 under agreement
+     eye81: right ''
+     eye88: not sure "Q4: NorthWestern's development agreements"
+c925:2c5a47c8abeec348 northwestern 2026-11-06 1100 under agreement
+     eye83: right ''
+     eye90: not sure "Q4: NorthWestern's development agreements"
+c925:8549a14bae1df509 cms 2025-10-30 450 in service
+     eye85: right ''
+     eye86: right ''
+     eye92: known limits "CMS's chart: '~450 MW Online', project not said"
+c925:fbb93210e8b36599 cms 2026-07-28 5000 asked
+     eye85: right ''
+     eye92: known limits "CMS's 4-5 GW range kept at its top"
+     eye96: known limits "CMS's 4-5 GW range kept at its top"
+     eye97: known limits "CMS's 4-5 GW range kept at its top"
+c925:d00f8604b3d2868b northwestern 2025-09-03 75 asked
+     eye89: known limits 'a NorthWestern slide naming no state'
+     eye90: known limits 'a NorthWestern slide naming no state'
+     eye92: right ''
+     eye93: right ''
+     eye95: right ''
+     eye98: known limits 'a NorthWestern slide naming no state'
+c925:cc4557e862fe9c14 wec 2026-08-03 1300 not stated
+     eye89: right ''
+     eye93: known limits "WEC's copy of Vantage's campus, no state"
+c925:5f4f0e4b4c694811 wec 2026-04-01 500 not stated
+     eye90: right ''
+     eye94: right ''
+     eye97: known limits "WEC's Microsoft 500 MW: a data-center company named without 'data center' (C940-288)"
+rows drawn: 724 rows judged differently: 101 {('known limits', 'right'): 70, ('not sure', 'right'): 27, ('known limits', 'not right', 'right'): 1, ('known limits', 'not sure'): 2, ('not right', 'right'): 1}

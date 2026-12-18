@@ -1,0 +1,31 @@
+50 rows, 15 groups, Counter({'under agreement': 40, 'in service': 10})
+G1 mw=50 in service stage=[currently online](the sentence) st=ND date=[] kind=data centers (the words after it) x1 ['2026-05-07']
+   W: Approximately 50 MW of the incremental data center load is currently online with an additional 50 MW expected to be fully on
+G2 mw=50 under agreement stage=[electric service agreement](the sentence before) st=ND date=[by the end of the second quarter of 2026] kind=data centers (the words before it) x1 ['2026-05-07']
+   W: Approximately 50 MW of the incremental data center load is currently online with an additional 50 MW expected to be fully on
+G3 mw=50 under agreement stage=[electric service agreement](the sentence) st=SD date=[] kind=data centers (the words after it) x12 ['2024-08-08', '2024-11-07', '2025-02-20', '2025-05-08', '2025-08-07', '2025-11-10', '2026-02-20', '2026-05-07', '2026-08-06', '2026-11-06']
+   W: st with the South Dakota Public Utilities Commission seeking approval on an electric service agreement to provide up to 50 MW of service to a data center to be located near Leola, SD.
+G4 mw=60 in service stage=[currently online](the sentence) st=ND date=[] kind=data centers (the words after it) x1 ['2026-08-06']
+   W: Approximately 60 MW of the incremental data center load is currently online, with the remaining capacity available and await
+G5 mw=100 under agreement stage=[electric service agreement](the figure before it) st=ND date=[online in the fourth quarter of 2025] kind=data centers (the words after it) x1 ['2025-08-07']
+   W: n additional 350 MW data center load with Applied Digital in the Company's service territory was approved by the NDPSC. 100 MW of the additional data center load is expected to be online in the fourth quarter of 2025.
+G6 mw=100 under agreement stage=[electric service agreement](the figure before it) st=ND date=[online in the second quarter of 2026] kind=data centers (the words after it) x2 ['2025-11-10', '2026-02-20']
+   W: n additional 350 MW data center load with Applied Digital in the Company's service territory was approved by the NDPSC. 100 MW of the additional data center load is expected to be fully online in the second quarter of 2026.
+G7 mw=180 in service stage=[began to provide power](the sentence before) st=ND date=[] kind=data centers (the words before it) x7 ['2025-05-08', '2025-08-07', '2025-11-10', '2026-02-20', '2026-05-07', '2026-08-06', '2026-11-06']
+   W: At full capacity, the data center requires 180 MW of electricity, which is the equivalent of about 28 percent of the Company's generation portfolio.
+G8 mw=180 under agreement stage=[electric service agreement](the sentence before) st=ND date=[] kind=data centers (the words before it) x7 ['2023-08-03', '2023-11-02', '2024-02-22', '2024-05-02', '2024-08-08', '2024-11-07', '2025-02-20']
+   W: At full capacity, the data center requires 180 megawatts of electricity, which is the equivalent of about 28 percent of the Company's generation portfoli
+G9 mw=225 under agreement stage=[electric service agreement](the sentence) st=ND date=[] kind=data centers (the words after it) x4 ['2024-08-08', '2024-11-07', '2025-02-20']
+   W: lity filed with the North Dakota Public Service Commission an electric service agreement request to serve an additional 225 MW data center load.
+G10 mw=280 in service stage=[currently online](the sentence) st=ND date=[] kind=data centers (the words after it) x1 ['2026-11-06']
+   W: A total of 280 MW of Applied Digital's data center load is currently online.
+G11 mw=350 under agreement stage=[electric service agreement](the sentence) st=ND date=[] kind=data centers (the words after it) x7 ['2025-05-08', '2025-08-07', '2025-11-10', '2026-02-20', '2026-05-07', '2026-08-06', '2026-11-06']
+   W: An electric service agreement to serve an additional 350 MW data center load with Applied Digital in the Company's service territory was approved by the NDPSC.
+G12 mw=350 under agreement stage=[electric service agreement](the sentence) st=ND date=[] kind=large load; data centers not named in the sen x1 ['2024-11-07']
+   W: ement previously approved by the North Dakota Public Service Commission, increasing the service provided from 225 MW to 350 MW.
+G13 mw=350 under agreement stage=[electric service agreement](the sentence) st=ND date=[] kind=large load; the text read before it names dat x2 ['2024-11-07', '2025-02-20']
+   W:  the electric service agreement previously approved by the NDPSC, increasing the service provided from 225 megawatts to 350 megawatts.
+G14 mw=430 under agreement stage=[ESA](the sentence before) st=ND date=[] kind=large load; the text read before it names dat x1 ['2026-08-06']
+   W: At full capacity, the campus would require 430 megawatts of electricity.
+G15 mw=430 under agreement stage=[electric service agreement](the sentence) st=ND date=[online in the third quarter of 2027] kind=large load; the text read before it names dat x2 ['2026-08-06', '2026-11-06']
+   W: The electric service agreement supports 430 MWs of HPC load and is currently scheduled to come online in the third quarter of 2027, pending various ap

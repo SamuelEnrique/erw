@@ -1,0 +1,15 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+_______ TestMendEightyTwo.test_what_substations_accommodate_is_not_load _______
+
+self = <test_session26020_c940_mend13.TestMendEightyTwo testMethod=test_what_substations_accommodate_is_not_load>
+
+    def test_what_substations_accommodate_is_not_load(self):  # Exelon's slides of 1 August 2024
+        r, skipped = read(find("exelon", "substations accommodating 100 MWs", filed="2024-08-01"))
+>       self.assertNotIn("100", r)
+E       AssertionError: '100' unexpectedly found in {'100': {'event_id': 'c925:2855fb5988f9447b', 'event_date': '2024-08-01', 'event_type': 'filing', 'parties': 'Exelon Corp', 'entity_ids': '', 'mw': '100', 'status': 'not stated', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/1109357/000110935724000154/exc-20240801ex992.htm', 'x_parent': 'Exelon Corp', 'x_parent_cik': '1109357', 'x_slug': 'exelon', 'x_utility_basis': 'the parent', 'x_state': '', 'x_state_basis': 'several named: IL;MD', 'x_grid': 'PJM', 'x_grid_basis': "the parent's one balancing authority in EIA-861", 'x_value_as_written': '100', 'x_unit_as_written': 'MWs', 'x_qualifier': '', 'x_measure_words': 'new and existing customer load Interconnection of distributed', 'x_stage_words': '', 'x_stage_basis': '', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0001109357-24-000154', 'x_period': '2024-08-01', 'x_text': 'prose', 'x_load_kind': 'large load; the sentence names data centers', 'x_whose': "the company's", 'x_sentence_sha1': 'f816be29bfe8c5aeccc8b9e46c90069d9dbb9451', 'x_found_again': 'yes'}, '6': {'event_id': 'c925:4b6f9e5286ad2bf4', 'event_date': '2024-08-01', 'event_type': 'filing', 'parties': 'Commonwealth Edison Co', 'entity_ids': '', 'mw': '6000', 'status': 'in study', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/1109357/000110935724000154/exc-20240801ex992.htm', 'x_parent': 'Exelon Corp', 'x_parent_cik': '1109357', 'x_slug': 'exelon', 'x_utility_basis': 'named', 'x_state': 'IL', 'x_state_basis': "the named company's one state in EIA-861", 'x_grid': 'PJM', 'x_grid_basis': "the named company's balancing authority in EIA-861", 'x_value_as_written': '6', 'x_unit_as_written': 'GWs', 'x_qualifier': 'over', 'x_measure_words': 'eventual demand in ComEd engineering queue', 'x_stage_words': 'engineering', 'x_stage_basis': 'the sentence', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0001109357-24-000154', 'x_period': '2024-08-01', 'x_text': 'prose', 'x_load_kind': 'large load; the sentence names data centers', 'x_whose': "the company's", 'x_sentence_sha1': 'f816be29bfe8c5aeccc8b9e46c90069d9dbb9451', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:804: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendEightyTwo::test_what_substations_accommodate_is_not_load
+1 failed, 1 passed, 135 deselected in 0.31s

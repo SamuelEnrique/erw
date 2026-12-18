@@ -1,0 +1,5 @@
+n,event_id,slug,filed,mw,status,stage_words,date_words,parties,state,load_kind,whose,verdict,note
+1,c925:aefe02aba0e7d12b,nextera,2026-07-24,12000,asked,discussions,,Florida Power & Light Co,FL,large load; the sentence names data cent,the company's,right,right
+2,c925:d24f139ae2a43628,dominion,2026-05-18,11100,under agreement,under Construction,,Virginia Electric & Power Co,,large load; data centers not named in th,the company's,right,right; the state is left blank: Virginia Electric serves two states in EIA-861 and the slide names Virginia only in 'Dominion VA'
+3,c925:ba5e69d8970d3d14,nextera,2026-05-18,11100,under agreement,under Construction,,NextEra Energy Inc,,large load; data centers not named in th,"another company's, by the word",right,"right; another company's, by the words before it"
+4,c925:c1bc3c648757eb58,nextera,2026-05-18,10400,under agreement,Electric Service Agreements,,NextEra Energy Inc,,large load; data centers not named in th,"another company's, by the word",right,"right; another company's, by the words before it"

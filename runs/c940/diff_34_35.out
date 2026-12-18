@@ -1,0 +1,6 @@
+gone 0 []
+new 0
+changed 3 [(('not stated', 'asked'), 2), (('asked', 'not stated'), 1)]
+  ~ coned 2026-11-05 47 asked -> not stated  | the company's
+  ~ dte 2024-12-16 1400 not stated -> asked non-binding term sheet | the company's
+  ~ dte 2025-01-07 1400 not stated -> asked non-binding term sheet | the company's

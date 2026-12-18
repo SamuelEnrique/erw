@@ -1,0 +1,35 @@
+637f5f12e4777512 2025-05-07 known limits names=[] figs=['800 MW', '800 MW']
+      S: The first phase of the project requires transmission upgrades to support 800 MW of new load with a targeted in-service date of 2027, and phase two requires an additional 800 MW with an expected in-service date of 2028.
+63b63d428b0a33eb 2025-05-07 known limits names=['Big Cedar'] figs=['1,600 MW']
+      S: The project will consist of two phases and includes transmission upgrades to serve up to 1,600 MW of new data center load at the Big Cedar Industrial Center.
+041491acdf7d497e 2025-08-01 right        names=['TEP', 'Tucson'] figs=['300 MW']
+      S: • Load growth opportunities at Tucson Electric Power ("TEP") advanced with an agreement to provide ~300 MW to a data center
+09cc8106480ea2df 2025-08-01 right        names=['ACC'] figs=['300 MW']
+      S: The agreement, requiring potential power demand of approximately 300 MW, is subject to approval by the Arizona Corporation Commission ("ACC") and other contractual contingencies.
+244b47b76e526db9 2025-08-01 known limits names=[] figs=['600 MW']
+      S: In addition to the agreement signed subsequent to the end of the second quarter of 2025 to serve a data center (see "Contractual Obligations" on page 13), further negotiations are ongoing with the developer for additional capacity to support a full build at the initial site for a total of 600 MW.
+a0f7d2dde571fcee 2025-08-01 right        names=['ACC'] figs=['300 MW']
+      S: The agreement, requiring potential power demand of approximately 300 MW, is subject to approval by the ACC and other contractual contingencies.
+c25ec62a47fe3f60 2025-08-01 known limits names=[] figs=['500 MW', '700 MW']
+      S: The developer has also indicated that additional capacity may be required for 500 MW to 700 MW at a second site.
+e4131abcb1922f88 2025-08-01 known limits names=[] figs=['600 MW']
+      S: Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW.
+f9c71f844631c95f 2025-11-04 known limits names=['Big Cedar'] figs=['1,600 MW']
+      S: The project consists of two phases and includes transmission upgrades to serve up to 1,600 MW of new data center load at the Big Cedar Industrial Center.
+92fed4792aebdabf 2026-02-12 right        names=['TEP', 'Tucson', 'ACC'] figs=['300 megawatts']
+      S: In December 2025, the Arizona Corporation Commission ("ACC") approved an Energy Supply Agreement for approximately 300 megawatts associated with a planned data center located in Tucson Electric Power's ("TEP") service territory.
+1764582dc573365b 2026-05-06 known limits names=['ITC', 'Big Cedar'] figs=['300 megawatts']
+      S: At ITC, a significant milestone was achieved in March 2026 when the substation was completed to support 300 megawatts ("MW") of load growth for the first data center at the Big Cedar Industrial Center.
+823d5d2dae4b3585 2026-05-06 known limits names=['Big Cedar'] figs=['1,600 MW']
+      S: Additional transmission upgrade work for the Big Cedar Load Expansion project is also underway at this location to serve another 1,600 MW of new data center load which is expected to be completed by 2028.
+d0f5314a9cf5818e 2026-05-06 right        names=['TEP'] figs=['300 MW']
+      S: In April 2026, credit support was obtained for the energy supply agreement signed in 2025 to serve a planned data center in TEP's service territory with initial potential power demand of approximately 300 MW.
+b59f42d80b6d2ccb 2026-11-03 known limits names=[] figs=['800 MW', '800 MW']
+      S: The first phase of the project requires transmission upgrades to support 800 MW of new load with a targeted in-service date of 2027, and phase two requires an additional 800 MW with an expected in-service date of 2029.
+
+14 settled dropped sentences of Fortis's reports
+   ACC                            right        2
+   Big Cedar                      known limits 3
+   ITC,Big Cedar                  known limits 1
+   TEP ~300 MW                    right        3
+   none named                     known limits 5

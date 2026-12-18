@@ -1,0 +1,16 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+_____ TestMendSeventyNine.test_tsas_of_a_figure_are_load_under_agreement ______
+
+self = <test_session26020_c940_mend13.TestMendSeventyNine testMethod=test_tsas_of_a_figure_are_load_under_agreement>
+
+    def test_tsas_of_a_figure_are_load_under_agreement(self):  # Exelon's deck of 12 February 2026, a dated headline
+        r, _ = read(find("exelon", "ComEd Announces New TSAs of 6.5+ GW", filed="2026-02-12"))
+>       self.assertEqual(r["6.5"]["status"], "under agreement")
+                         ^^^^^^^^
+E       KeyError: '6.5'
+
+tests\test_session26020_c940_mend13.py:769: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendSeventyNine::test_tsas_of_a_figure_are_load_under_agreement
+1 failed, 1 passed, 129 deselected in 0.29s

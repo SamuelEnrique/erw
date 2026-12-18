@@ -1,0 +1,15 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_______ TestMendSixtyFive.test_a_system_load_forecast_by_its_ev_legend ________
+
+self = <test_session26020_c940_mend13.TestMendSixtyFive testMethod=test_a_system_load_forecast_by_its_ev_legend>
+
+    def test_a_system_load_forecast_by_its_ev_legend(self):  # Edison's slides of 28 February 2025
+        r, skipped = read(find("edison", "+4.2 GW +5.6 GW EV Load Non-EV Load", filed="2025-02-28"))
+>       self.assertNotIn("5.6", r)
+E       AssertionError: '5.6' unexpectedly found in {'5.6': {'event_id': 'c925:6bcad438bb29c010', 'event_date': '2025-02-28', 'event_type': 'filing', 'parties': 'Southern California Edison Co', 'entity_ids': '', 'mw': '5600', 'status': 'not stated', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/827052/000082705225000024/exhibit991businessupdate.htm', 'x_parent': 'Edison International', 'x_parent_cik': '827052', 'x_slug': 'edison', 'x_utility_basis': 'named', 'x_state': 'CA', 'x_state_basis': "the named company's one state in EIA-861", 'x_grid': 'CISO', 'x_grid_basis': "the named company's balancing authority in EIA-861", 'x_value_as_written': '5.6', 'x_unit_as_written': 'GW', 'x_qualifier': '', 'x_measure_words': 'EV Load Non-EV Load Now expect higher -year', 'x_stage_words': '', 'x_stage_basis': '', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0000827052-25-000024', 'x_period': '2025-02-27', 'x_text': 'table or slide', 'x_load_kind': 'large load; data centers not named in the sentence or the text read before it', 'x_whose': "the company's", 'x_sentence_sha1': '4aefe797e4d266335c5674b2910747362d2ca85f', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:645: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendSixtyFive::test_a_system_load_forecast_by_its_ev_legend
+1 failed, 109 deselected in 0.30s

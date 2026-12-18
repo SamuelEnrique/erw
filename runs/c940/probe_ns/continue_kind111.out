@@ -1,0 +1,6 @@
+brighthorizon 2022-08-03 75 kind=large load; data centers not named in the sen | others=[('45', 'not data centers (the words before it: c')]
+brighthorizon 2026-02-04 600 kind=data centers (the words after it) | others=[('3000', 'large load; the sentence names data cent')]
+brighthorizon 2026-05-06 600 kind=large load; the sentence names data centers | others=[('3000', 'data centers (the words before it)')]
+firstenergy 2024-11-08 1100 kind=large load; the sentence names data centers | others=[('4000', 'data centers (the words before it)'), ('160', 'data centers (the words before it)'), ('30000', 'data centers (the words after it)')]
+wec 2026-12-04 3500 kind=large load; the sentence names data centers | others=[('1300', 'data centers (the words after it)')]
+rows 5
