@@ -169,7 +169,8 @@ def groups_of(ts):
         short, long_ = (ta, tb) if len(ta) <= len(tb) else (tb, ta)
         if short and long_[:len(short)] == short and all(w in _COMMON or w in ("jv", "sustainable") for w in long_[len(short):]):
             return True      # the longer name adds only words of the trade: Golden Pass LNG Terminal, not Urenco USA
-        return any(cl.norm(x) and cl.norm(x) in (a, b) for n in (name_a, name_b) for x in re.findall(r"\(([^)]*)\)", n))
+        plain = {re.sub(r"\s*\([^)]*\)", "", n).strip().lower() for n in (name_a, name_b)}      # the short name in brackets is the other row's whole name: CalBio, and not PG&E for PG&E Corporation
+        return any(x.strip().lower() in plain for n in (name_a, name_b) for x in re.findall(r"\(([^)]*)\)", n))
 
     groups = []      # each: {"norms": {norm: name}, "rows": [(path, rep, text, row)]}
     for path, rep, text in ts:

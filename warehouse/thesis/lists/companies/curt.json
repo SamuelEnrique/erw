@@ -156,31 +156,23 @@
     "from": "docs/state/c930/reports/curt_try4.md",
     "said": "| Pacific Gas and Electric Company | | Subsidiary |"
    },
-   "owner": null,
+   "owner": {
+    "value": "PG&E Corporation",
+    "pages": [
+     "https://finance.yahoo.com/energy/articles/avantus-deliver-reliable-affordable-clean-130300149.html",
+     "https://arevonenergy.com/news/releases/arevon-closes-920-million-in-financing-for-its-1200-megawatt-hour-nighthawk-energy-storage-project-in-california/",
+     "https://www.weavegrid.com/news/new-pg-e-and-gm-energy-bundle-makes-home-ev-charging-easier-and-more-affordable",
+     "https://investor.pgecorp.com/"
+    ],
+    "from": "docs/state/c930/reports/curt_try4.md",
+    "said": "A subsidiary of PG&E Corporation"
+   },
    "round": {
     "applies": false,
     "why": "subsidiary"
    },
-   "gaps": [
-    "owner: no try's row names the owner in a form the list reads"
-   ],
-   "leads": [
-    {
-     "cell": "status or owner",
-     "reader": "curt_try1 a",
-     "says": "Status blank for CAISO, PacifiCorp, PG&E, Clean Power Alliance, Avantus, Arevon, MN8 and Google"
-    },
-    {
-     "cell": "status or owner",
-     "reader": "curt_try1 b",
-     "says": "Status blank for PG&E, Google, PacifiCorp, CAISO, Clean Power Alliance, Avantus, Arevon and MN8"
-    },
-    {
-     "cell": "status or owner",
-     "reader": "curt_try2 a",
-     "says": "PG&E's parent ticker is missing"
-    }
-   ]
+   "gaps": [],
+   "leads": []
   },
   {
    "name": "Clean Power Alliance",
@@ -514,6 +506,47 @@
    "leads": []
   },
   {
+   "name": "PG&E Corporation",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://investor.pgecorp.com/",
+     "https://www.sec.gov/Archives/edgar/data/75488/000100498026000009/pcg-20251231.htm",
+     "https://arevonenergy.com/news/releases/arevon-closes-920-million-in-financing-for-its-1200-megawatt-hour-nighthawk-energy-storage-project-in-california/",
+     "https://arevonenergy.com/news/releases/arevons-300-megawatt-nighthawk-energy-storage-project-is-operational-in-poway-california/"
+    ],
+    "from": "docs/state/c930/reports/curt_try3.md",
+    "said": "| PG&E Corporation | NYSE: PCG | Public |",
+    "ticker": "NYSE: PCG"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 a",
+     "says": "Status blank for CAISO, PacifiCorp, PG&E, Clean Power Alliance, Avantus, Arevon, MN8 and Google"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 b",
+     "says": "Status blank for PG&E, Google, PacifiCorp, CAISO, Clean Power Alliance, Avantus, Arevon and MN8"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try2 a",
+     "says": "PG&E's parent ticker is missing"
+    }
+   ]
+  },
+  {
    "name": "NV Energy",
    "status": {
     "value": "Subsidiary",
@@ -710,7 +743,6 @@
   }
  ],
  "gaps": [
-  "Pacific Gas and Electric Company: owner: no try's row names the owner in a form the list reads",
   "Arevon Energy: status: no try states it",
   "Google: status: no try states it",
   "Google: round: no try states the status, so whether a round applies is not known",

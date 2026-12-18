@@ -306,9 +306,11 @@ class ReadingARow(unittest.TestCase):
 
         self.assertEqual(names(a_try("t1", "Golden Pass LNG Terminal"), a_try("t2", "Golden Pass LNG")), [["Golden Pass LNG", "Golden Pass LNG Terminal"]])
         self.assertEqual(names(a_try("t1", "California Bioenergy LLC (CalBio)"), a_try("t2", "CalBio")), [["CalBio", "California Bioenergy LLC (CalBio)"]])
+        self.assertEqual(len(names(a_try("t1", "ERCOT (Electric Reliability Council of Texas)"), a_try("t2", "Electric Reliability Council of Texas, Inc. (ERCOT)"))), 1)
         self.assertEqual(len(names(a_try("t1", "Urenco USA"), a_try("t2", "Urenco"))), 2)      # a subsidiary is not its parent
         self.assertEqual(len(names(a_try("t1", "Cheniere Energy, Inc.", "Cheniere Energy Partners, L.P."))), 2)
         self.assertEqual(len(names(a_try("t1", "Sempra", "Sempra Infrastructure Partners, LP"), a_try("t2", "Sempra"))), 2)
+        self.assertEqual(len(names(a_try("t1", "Pacific Gas and Electric Company (PG&E)"), a_try("t2", "PG&E Corporation"))), 2)      # nor is a parent its subsidiary
 
 
 class TheNineLists(unittest.TestCase):
@@ -346,7 +348,7 @@ class TheNineLists(unittest.TestCase):
             n += 1
             self.assertRegex(c["from"], rf"^docs/state/c930/reports/{k}_try\d\.md$", (k, who, name))
             self.assertTrue(c["pages"], (k, who, name))
-        self.assertEqual(n, 135 + 33 + 23 + 46)
+        self.assertEqual(n, 136 + 34 + 23 + 46)
 
     def test_what_the_lists_hold_and_what_they_lack(self):
         tot = {}
@@ -354,11 +356,11 @@ class TheNineLists(unittest.TestCase):
             for a, b in CL.counts(lst).items():
                 tot[a] = tot.get(a, 0) + b
         self.assertEqual({a: tot[a] for a in ("companies", "status", "owner", "owner_na", "round", "round_na", "plants", "plants_owned", "plants_named")},
-                         {"companies": 150, "status": 135, "owner": 33, "owner_na": 57, "round": 23, "round_na": 87, "plants": 48, "plants_owned": 26, "plants_named": 20})
+                         {"companies": 151, "status": 136, "owner": 34, "owner_na": 58, "round": 23, "round_na": 88, "plants": 48, "plants_owned": 26, "plants_named": 20})
         self.assertEqual({a: tot[a] for a in ("gap_status", "gap_owner", "gap_round", "gap_plant", "missing")},
-                         {"gap_status": 15, "gap_owner": 37, "gap_round": 40, "gap_plant": 22, "missing": 30})
+                         {"gap_status": 15, "gap_owner": 36, "gap_round": 40, "gap_plant": 22, "missing": 30})
         self.assertEqual({k: CL.counts(lst)["companies"] for k, lst in self.lists.items()},
-                         {"lng": 24, "queue": 12, "ev": 15, "rng": 19, "geo": 21, "tc": 19, "curt": 18, "pellets": 3, "uranium": 19})
+                         {"lng": 24, "queue": 12, "ev": 15, "rng": 19, "geo": 21, "tc": 19, "curt": 19, "pellets": 3, "uranium": 19})
 
     def test_not_stated_and_not_disclosed_fill_no_cell(self):
         for k, who, name, c in self.cells():

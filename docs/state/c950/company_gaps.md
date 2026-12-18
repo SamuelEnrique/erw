@@ -12,10 +12,10 @@ line is a lead, a thing to look for on 1 January, and fills nothing.
 | 04 Renewable natural gas for transport (D3 RINs) | 19 | 17 | 5 | 10 | 1 | 12 | 3 (3, 0) | 2 | 3 | 6 | 0 | 2 | 41 |
 | 05 Geothermal power in the US | 21 | 21 | 5 | 7 | 5 | 13 | 6 (2, 4) | 0 | 4 | 3 | 4 | 5 | 38 |
 | 06 Time to connect new power plants to the grid | 19 | 16 | 2 | 4 | 4 | 6 | 0 (0, 0) | 3 | 9 | 9 | 0 | 2 | 39 |
-| 07 Curtailed wind and solar power and where the surplus goes | 18 | 14 | 2 | 6 | 5 | 10 | 3 (3, 0) | 4 | 5 | 3 | 0 | 5 | 47 |
+| 07 Curtailed wind and solar power and where the surplus goes | 19 | 15 | 3 | 7 | 5 | 11 | 3 (3, 0) | 4 | 4 | 3 | 0 | 5 | 47 |
 | 08 US wood pellet production for export | 3 | 2 | 0 | 1 | 1 | 1 | 3 (1, 1) | 1 | 1 | 1 | 2 | 4 | 4 |
 | 09 Uranium and enrichment for US reactors | 19 | 19 | 5 | 11 | 1 | 15 | 14 (6, 8) | 0 | 2 | 3 | 8 | 4 | 11 |
-| **All nine** | **150** | **135** | **33** | **57** | **23** | **87** | **48 (26, 20)** | **15** | **37** | **40** | **22** | **30** | **277** |
+| **All nine** | **151** | **136** | **34** | **58** | **23** | **88** | **48 (26, 20)** | **15** | **36** | **40** | **22** | **30** | **277** |
 
 ## 01 US LNG export terminals (`lng.json`)
 
@@ -220,9 +220,8 @@ No plant is counted by name in this niche's stored reports.
 - BHE Montana: status: no try states it
 - Black Hills Corp.: status: curt_try4 says Public, and its reader writes: Black Hills Corp. (BKH) row is wrong: renamed and now trading as HZN
 
-**Owner not held (5).**
+**Owner not held (4).**
 
-- Pacific Gas and Electric Company: owner: no try's row names the owner in a form the list reads
 - Google: owner: no try's row names the owner in a form the list reads
 - NV Energy: owner: no try's row names the owner in a form the list reads
 - BHE Montana: owner: no try's row names the owner in a form the list reads
