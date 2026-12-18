@@ -2,7 +2,7 @@
 // (warehouse/analysis/findings/<name>.py, card["chart"]) to an ECharts option. Pure: no fs, no fetch, so the card page,
 // the render page and the tests share it. Every chart answers the mouse: the tooltip names every series at the point.
 
-import { discoveryOption } from "./discoverychart";   // session 181
+import { discoveryOption, labelInterval } from "./discoverychart";   // session 181; labelInterval: chain 900, row AF4
 
 export type ChartSeries = {
   name: string; type: "line" | "bar"; unit: string; axis?: string; values: (number | null)[];
@@ -32,7 +32,7 @@ const base = (xLabel: string, x: string[]) => ({
   textStyle: { fontFamily: "Inter, system-ui, sans-serif", color: INK },
   grid: { left: 56, right: 64, top: 36, bottom: 56, containLabel: false },
   xAxis: { type: "category" as const, data: x, name: xLabel, nameLocation: "middle" as const, nameGap: 34,
-    axisLabel: { color: MUTED, fontSize: 11 }, axisLine: { lineStyle: { color: RULE } }, nameTextStyle: { color: MUTED, fontSize: 11 } },
+    axisLabel: { color: MUTED, fontSize: 11, interval: labelInterval(x.length), hideOverlap: true }, axisLine: { lineStyle: { color: RULE } }, nameTextStyle: { color: MUTED, fontSize: 11 } },
   legend: { top: 0, textStyle: { color: MUTED, fontSize: 11 } },
 });
 
