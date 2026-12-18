@@ -1,0 +1,33 @@
+
+settled dropped sentences: 607; text not found in the extract: 0; groups of copies (2 or more): 30, holding 72 sentences; verdicts differ: 0
+near pair 1: aes, ratio 0.86
+   471a078768dd49bc 2024-10-31 a row now    | the newest read (eye57), right on an earlier table; the sentence gives a row on table138, read with the kept rows
+      S: ◦ 900 MW of new data center load growth at AES Ohio
+   2ce216725c8e1f93 2025-02-28 right        | the newest read (eye180)
+      S: ◦ 2.1 GW of data center growth at AES Ohio
+near pair 2: brighthorizon, ratio 0.95
+   3641553996f352f0 2026-05-06 a row now    | the newest read (eye39), right on an earlier table; the sentence gives a row on table138, read with the kept rows
+      S: • On April 22, Wyoming Electric entered into an agreement to procure long lead-time generation equipment with a prospective data center customer seeking to construct a 1.8 GW data center to be served under Wyoming Electric's Large Power Contract Service Tariff
+   86561f3b29f3b69b 2026-08-05 right        | the newest read (eye179)
+      S: • On April 22, Wyoming Electric entered into an agreement to procure long lead-time generation equipment with a prospective data center customer seeking to construct a 1.8 GW data center to be served under Wyoming Electric's LPCS tariff.
+near pair 3: cms, ratio 1.00
+   737011a60a57cb6f 2025-02-06 mended       | the newest read (eye3), wrong; the sentence gives a row on table138
+      S: Military & civil security $75M investment ~70 jobs Northland Corporation High - end appliance products $21M investment ~200 jobs Hemlock Semiconductor ~$375M investment ~175 jobs Ford Blue Oval Battery Park ~$2,600M investment ~1,700 jobs Benteler Automotive B
+   bfe25f89b2f95372 2025-04-24 a row now    | the newest read (eye36), right on an earlier table; the sentence gives a row on table138, read with the kept rows
+      S: Military & civil security $75M investment ~70 jobs Northland Corporation High - end appliance products $21M investment ~200 jobs Hemlock Semiconductor ~$375M investment ~175 jobs Ford Blue Oval Battery Park ~$2,600M investment ~1,700 jobs Benteler Automotive B
+near pair 4: coned, ratio 0.94
+   43f912e7cf206c51 2026-05-07 right        | the newest read (eye187)
+      S: 6 Electrification is driving durable, visible load growth that requires early, disciplined infrastructure investment to preserve reliability in a uniquely complex, high-density urban grid 6 • Broad electric growth across our service territory ◦ As new building
+   015f48a7653b27b4 2026-11-05 known limits | settled by hand: listed: ConEd's list of commercial customers, Etihad Park's 6 to 50 MW left out for no load word (the sentence's other figure, 20 MW of fast-charging cap
+      S: 6 Electrification is fueling durable load growth and driving the need for early, disciplined infrastructure investments to preserve reliability across a complex, high-density urban network. 6 • Broad electric growth across our service territory ◦ As new buildi
+near pair 5: coned, ratio 0.94
+   02198fb91b3fe6e4 2026-08-06 right        | the newest read (eye173)
+      S: 6 Electrification is driving durable, visible load growth that requires early, disciplined infrastructure investment to preserve reliability in a uniquely complex, high-density urban grid 6 • Broad electric growth across our service territory ◦ As new building
+   015f48a7653b27b4 2026-11-05 known limits | settled by hand: listed: ConEd's list of commercial customers, Etihad Park's 6 to 50 MW left out for no load word (the sentence's other figure, 20 MW of fast-charging cap
+      S: 6 Electrification is fueling durable load growth and driving the need for early, disciplined infrastructure investments to preserve reliability across a complex, high-density urban network. 6 • Broad electric growth across our service territory ◦ As new buildi
+near pair 6: exelon, ratio 0.87
+   b1fdaa3cc216fe59 2026-02-12 a row now    | the newest read (eye), right on an earlier table; the sentence gives a row on table138, read with the kept rows
+      S: Validated by PJM, Proven by Execution 18 GW Commitments with Customer Protections 1 6 16 18 13 11 0 2 4 6 8 12 14 16 18 22 24 26 28 30 32 34 36 38 40 42 44 Q4 '25 2 Q4 '23 7+ Q4 '22 Q4 '24 12+ Future Potential Additions ~43 High Probablity Pipeline Future Mid-
+   01aa63c27c8c9442 2026-05-06 right        | the newest read (eye171)
+      S: Validated by PJM, Proven by Execution 18 GW Commitments with Customer Protections 1 6 16 18 11 10 3 4 0 2 4 6 8 10 12 14 16 18 20 22 24 26 28 30 32 34 36 38 40 42 44 Q4 '22 Q4 '23 Q4 '24 Q4 '25 ~6 9+ Future Potential Additions ~43 High Probablity Pipeline Futu
+near pairs (85% alike or more) whose verdicts differ: 6
