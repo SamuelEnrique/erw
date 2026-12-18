@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 13:14 UTC: C940-856: the 15 run-folder copies untracked too; held_public nothing new at the merged head; landing row C940-103 requested (replaces C940-102). If this window stops here: C940-103 stands for chain 900; next `bash runs/c940/eye_draw.sh 563 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts letters `qa`, the next quote probe from C940-854.
 - 13:03 UTC: C940-855: Part E's commission facts out of git (now `runs/c940/held/`, untracked) at chain 900's held_public find; held_public says nothing new. If this window stops here: request C940-103 replacing C940-102 (chain 900 asked for it), after origin/main merged and the chain's and landing tests.
 - 08:59 UTC: C940-854: quote probe over C940-852 to 853, 9 of 9 found; the 24 hours end at 09:02 UTC. If this window stops here: C940-102's row in docs/state/landing_request_window1.md stands, nothing else waits to land; the next window starts with `bash runs/c940/eye_draw.sh 563 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `qa`, the next quote probe from C940-854, and the method draft's counter at 463.
 - 08:58 UTC: C940-853: eye read 562 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-102's row stands; next `bash runs/c940/eye_draw.sh 563 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `qa` next; the next quote probe starts at C940-852 (`review_quotes.py --first 852`).
