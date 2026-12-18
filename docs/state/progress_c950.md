@@ -10,8 +10,8 @@ API called, no paid report run). Stop: 13:30 PST (21:30 UTC) on 18 December 2026
 (mend 5, the rule for the money section), Part C (mend 1, the company list of each niche) and Part D (mend 3, the year's
 events and laws of each niche, LNG first, with each list's gaps as a leads file). Rows C950-1 to C950-4 of
 `docs/state/landing_request_window1.md` on this branch, their records in `docs/state/c950/mends.md`, the gaps by niche in
-`docs/state/c950/company_gaps.md` and `docs/state/c950/year_gaps.md`. Still to write: the page for Samuel,
-`docs/reviews/review-2026-12-18-thesis-mends.md`. No run reads the company lists or the year lists yet (the first point
+`docs/state/c950/company_gaps.md` and `docs/state/c950/year_gaps.md`. The page for Samuel is written:
+`docs/reviews/review-2026-12-18-thesis-mends.md` (LNG first on 1 January). No run reads the company lists or the year lists yet (the first point
 for Samuel under Parts C and D).
 
 | UTC | Session | Step |
@@ -24,3 +24,4 @@ for Samuel under Parts C and D).
 | 12:40 | 28002 | Part C, mend 1. `warehouse/thesis/company_list.py` (schema and validator: a cell is filled with its page, its held document and that document's words, or it is empty and listed as a gap), `warehouse/thesis/eval/company_lists.py` (the builder, from chain 930's stored reports only), the nine lists under `warehouse/thesis/lists/companies/` with `plants.json` by hand: 151 companies, 136 statuses, 34 owners, 23 rounds, 48 plants; 113 cells empty and listed. `tests/test_session28002_company_list.py` 49 pass; thesis tests 896 pass, 9 skipped. Record in `docs/state/c950/mends.md` (six points for Samuel's ruling); row C950-3 |
 | 13:02 | 28003 | Part D, mend 3. `warehouse/thesis/year_list.py` (schema and validator: an event in the events store's own form, with the held document it was read in, that document's words and its present state: final, followed, open or not known; an open or not known event is a gap), `warehouse/thesis/eval/year_lists.py` (the builder, from chain 930's stored reports and the three final packets only), the nine lists under `warehouse/thesis/lists/events/` with a leads file each: 194 events, 87 laws, rules or orders, 38 gaps, 110 readers' leads, 60 lines left out with their reason; no held grid's figure written down. `tests/test_session28003_year_list.py` 43 pass; thesis tests 939 pass, 9 skipped. Pushed at d14df17bf |
 | 13:05 | 28003 | Part D's record in `docs/state/c950/mends.md` (seven points for Samuel's ruling); row C950-4 |
+| 13:10 | 28003 | `docs/reviews/review-2026-12-18-thesis-mends.md`: what each mend changes, its test counts (29, 37, 49, 43; thesis tests 939 pass, 9 skipped), the gaps still open by niche, and LNG as the niche to run first on 1 January |
