@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 08:02 UTC: C940-784: eye read 499 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-102's row stands; next `bash runs/c940/eye_draw.sh 500 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `np` next.
 - 08:02 UTC: C940-783: eye read 498 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-102's row stands; next `bash runs/c940/eye_draw.sh 499 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `no` next.
 - 08:01 UTC: landing row C940-102 requested (reviews C940-720 to 782; replaces C940-101): origin/main merged (up to date), 363 chain tests pass (`runs/c940/tests_c782.out`), landing tests pass with the row (`runs/c940/tests_landing_c782.out`), 0 files under site/ and 0 em dashes (`runs/c940/branch_files_c782.txt`). If this window stops here: C940-102's row stands; next `bash runs/c940/eye_draw.sh 498 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `nn` next.
 - 07:53 UTC: C940-782: quote probe over C940-767 to 781, 244 of 246 found, the 2 others the list name; nothing to mend. If this window stops here: C940-101's row stands; next `bash runs/c940/eye_draw.sh 498 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `nn` next.
