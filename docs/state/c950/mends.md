@@ -167,3 +167,104 @@ and every one in 16. "Answers" is no promise of a score: the row is still in the
   was found. Whether the tool should read one is a question of sources, not of this rule.
 - **The reading of a row's cited passages for a refinancing has run only on passages written for its test.** A stored
   report does not hold its pages' passages; the first run with the key shows whether Montauk's facility is caught.
+
+## Part C, mend 1: the company list of each niche, in the store (session 28002)
+
+**Seen.** The diagnosis's first mend: a company the niche turns on is missing from the table (named in 62 of the 64
+verdicts, holding the score down in 32), an owner or a status is blank or wrong (58, 44), a latest round is missing or
+wrong (54, 33); at least one of the three held the score down in 50 of the 64. Chain 945 coded 324 such faults (OWNER
+119, ROUND 114, PLAYERS 91; `docs/state/c950/company_faults_c945.json`). Each try found its companies again from
+nothing, so a company one try had was gone from the next: the nine last tries' tables hold 90 rows, and 61 companies an
+earlier try of the same niche named are absent from them.
+
+**Already on main, not done twice.** Chain 930 mended the table's cells one case at a time, among them C54 (Sage
+Geosystems' status and round, Zanskar's round written as a credit facility), C78 (Black Hills under its old name and
+ticker) and C98 (the companies read named in a "none found" sentence), and chain 905 gave three niches an events store.
+No niche had a list of its companies that outlives a run. That is what this part adds.
+
+**Change.**
+
+- `warehouse/thesis/company_list.py`: the schema (version 1, in its docstring) and the validator. A list is one JSON
+  file a niche, `warehouse/thesis/lists/companies/<key>.json`. A company has three cells: `status` (Public with its
+  ticker, Private, Subsidiary, Nonprofit, State-owned, Government), `owner`, and `round` (the latest: its date, kind,
+  amount and the class the money rule gives its kind). A filled cell carries its value, the pages it rests on, the held
+  document it was read in (`from`) and that document's words (`said`). "No round applies" is written for a listed
+  company, a subsidiary, a nonprofit, a state-owned company and a government body, and "no owner applies" for a listed
+  company, a nonprofit and a government body. An empty cell is `null` and must be in the company's `gaps` with its
+  reason, or the list does not validate. A reader's line is a `lead`: it fills nothing. A plant has the company whose it
+  is and a `role`: owner, developer or operator, by the document's own verb; with a role other than owner the plant's
+  owner stays a gap. With `held`, the validator opens the document each cell names and refuses a cell whose words do not
+  stand there or whose page the document does not cite. No pitchbook.com page is accepted.
+- `warehouse/thesis/eval/company_lists.py`: the builder. It reads every stored try of a niche
+  (`docs/state/c930/reports/<key>_try<N>.md`) and nothing else: the newest try that states a cell fills it ("Not stated"
+  and "not disclosed" fill nothing); an owner is read only from a form that says it ("a subsidiary of", "owned by",
+  "Joint venture of", "its owners are", "its sole member is", or shares given by percentages), in the row's own words;
+  a round only from a cell with a date, its day and pages from the Capital row of the same company and month. Rows that
+  name one company under two names are one company (Golden Pass LNG and Golden Pass LNG Terminal), unless one try lists
+  both (Cheniere Energy and Cheniere Energy Partners) or the longer name adds more than a word of the trade (Urenco USA
+  is not Urenco). A cell is emptied, and the reader's words kept as its gap and a lead, when a reader of the very try
+  the cell comes from wrote that it is wrong or blank: 11 cells. A reader's own correction is never written into a cell,
+  because no held page gives it.
+- `warehouse/thesis/lists/companies/plants.json`, written by hand: the 48 plants the stored reports count by name, each
+  with the words of a held report that say whose it is. LNG's 19 terminals first.
+- `company_list.lines_for_writer` (the list as notes for the writer's call) and `company_list.check_report` (a finished
+  report against the list: the companies its table lacks, the blank cells the list fills, the plants whose owner its
+  table lacks). Both are pure and tested. **Neither is called by a run yet**: see the first point for Samuel below.
+
+**What the nine lists hold** (`python warehouse/thesis/eval/company_lists.py`; the gaps line by line, by niche, in
+`docs/state/c950/company_gaps.md`):
+
+| Niche | Companies | Status | Owner | Round | No round applies | Plants (owner, developer or operator) | Gaps: status | owner | round | plant | Missing (leads) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 01 LNG export terminals | 24 | 23 | 10 | 2 | 14 | 19 (11, 7) | 1 | 4 | 8 | 8 | 4 |
+| 02 Leaving the queue | 12 | 9 | 2 | 3 | 6 | 0 | 3 | 3 | 3 | 0 | 2 |
+| 03 EV fast charging | 15 | 14 | 2 | 1 | 10 | 0 | 1 | 6 | 4 | 0 | 2 |
+| 04 Renewable natural gas | 19 | 17 | 5 | 1 | 12 | 3 (3, 0) | 2 | 3 | 6 | 0 | 2 |
+| 05 Geothermal | 21 | 21 | 5 | 5 | 13 | 6 (2, 4) | 0 | 4 | 3 | 4 | 5 |
+| 06 Time to connect | 19 | 16 | 2 | 4 | 6 | 0 | 3 | 9 | 9 | 0 | 2 |
+| 07 Curtailment | 19 | 15 | 3 | 5 | 11 | 3 (3, 0) | 4 | 4 | 3 | 0 | 5 |
+| 08 Wood pellets | 3 | 2 | 0 | 1 | 1 | 3 (1, 1) | 1 | 1 | 1 | 2 | 4 |
+| 09 Uranium and enrichment | 19 | 19 | 5 | 1 | 15 | 14 (6, 8) | 0 | 2 | 3 | 8 | 4 |
+| **All nine** | **151** | **136** | **34** | **23** | **88** | **48 (26, 20)** | **15** | **36** | **40** | **22** | **30** |
+
+Every one of the 239 filled cells (136, 34, 23 and 46 plants) was read in a stored report and cites a page that report
+cites; the validator, run against the reports themselves, finds nothing wrong (`--check`, exit 0). 113 cells are empty
+and listed (15 statuses, 36 owners, 40 rounds, 22 plants' owners). Of chain 945's 233 faults on an owner, a status or a
+round, 216 are kept as a lead on the company they name; the 30 companies readers of the nine last tries named as missing
+are gaps of their niche.
+
+**Against the last tries.** Read against its niche's list (`check_report`), a last try's table lacks 61 companies in
+all that an earlier try had (LNG 8, among them Sempra Infrastructure Partners, which both readers of LNG try 5 named as
+missing; geothermal 11, time to connect 11, curtailment 15) and 3 plants' owners, and leaves blank 4 cells the list
+fills. The lists do not make a table right by themselves: they are what a run would start from.
+
+**Tests.** `tests/test_session28002_company_list.py`, 49: the schema (21: each rule of a cell, a gap, a round, a plant),
+the validator against a held document (5), what the builder reads off a row and what it leaves alone (6), the nine lists
+(14: each is sound against the reports it names, is what the builder builds today, holds the counts above, holds no
+"Not stated", no cell from a reader's verdict; the LNG terminals; the emptied cells) and the two helpers (3). With the
+28 thesis test files and sessions 28000 and 28001: 896 passed, 9 skipped, exit 0, on the portable laptop. The whole
+suite was not run (the chain's rule).
+
+**For Samuel's ruling.**
+
+- **No run reads the lists yet.** The prompt asked for the list, its schema, its validator and its tests. The step that
+  makes 1 January's run use it is small and is not taken here: a `--companies-from` beside `--events-from` in `run.py`
+  that puts `lines_for_writer` into the writer's notes, and `check_report` in the run's log. It changes what the writer
+  is told, so it should be a decision, not a side effect of this row.
+- **The lists live in git, not in the evidence bucket.** The events stores of chain 905 are on the desktop only
+  (`runs/c905/events/`), which is why this laptop could not read them. A list in the repository is read by every
+  machine and its history is the commit log. If the store should be the bucket `erw-thesis`, `company_list.load` and
+  `save` are the two functions to point there.
+- **A held page here is a stored report.** The laptop holds no fetched page of chain 930 (they are in the bucket and in
+  `runs/`). A cell therefore rests on the report that read the page, cites the page's address, and quotes the report's
+  words, not the page's. The first run with the bucket can check each cell's page against the stored passage.
+- **Readers' corrections are leads, never cells.** Where a reader wrote the right owner or round (Kimmeridge for
+  Caturus, USD 5 billion for Delfin), the list keeps the sentence as a lead and the cell empty, because a verdict is a
+  reader's word and cites no held page. 11 cells were emptied this way.
+- **A developer or an operator is not written as an owner.** For 20 plants the held words say who develops or runs
+  the plant (NextDecade and Rio Grande LNG, Calpine and The Geysers, Centrus and the American Centrifuge Plant). The
+  list holds that with its role and still lists the plant's owner as a gap. Counting those as owned would close 20 gaps
+  on a verb.
+- **One row is a project, not a company** (Plaquemines Expansion in LNG), because an early try's table listed it. It is
+  kept, with every cell a gap, so that nothing a try named is dropped silently; a person may strike it. 14 companies in
+  all have all three cells empty.

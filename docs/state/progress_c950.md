@@ -6,12 +6,13 @@ The goal: the Thesis Builder mends for the paid run of 1 January 2027, from
 `docs/state/landing_request_window1.md` on this branch. No file under `site/` is changed. Model spend: USD 0 (no model
 API called, no paid report run). Stop: 13:30 PST (21:30 UTC) on 18 December 2026, or the weekly limit.
 
-**If this window stops here:** Part A (mend 2, the empty lines) and Part B (mend 5, the rule for the money section) are
-finished, tested and pushed: rows C950-1 and C950-2 of `docs/state/landing_request_window1.md` on this branch, their
-records in `docs/state/c950/mends.md`. Not begun: Part C (mend 1, the company list for each niche in the store: schema,
-validator, tests, filled only from held pages and the pages chain 930's reports cite) and Part D (mend 3, the year's
-events and laws for the six niches without a list, LNG first). The page for Samuel,
-`docs/reviews/review-2026-12-18-thesis-mends.md`, is not yet written.
+**If this window stops here:** Part A (mend 2, the empty lines), Part B (mend 5, the rule for the money section) and
+Part C (mend 1, the company list of each niche: schema, validator, the nine lists filled from chain 930's stored reports,
+their gaps in `docs/state/c950/company_gaps.md`) are finished, tested and pushed: rows C950-1 to C950-3 of
+`docs/state/landing_request_window1.md` on this branch, their records in `docs/state/c950/mends.md`. Not begun: Part D
+(mend 3, the year's events and laws for the six niches without a list, LNG first). The page for Samuel,
+`docs/reviews/review-2026-12-18-thesis-mends.md`, is not yet written. No run reads the company lists yet (Part C's
+first point for Samuel).
 
 | UTC | Session | Step |
 |---|---|---|
@@ -20,3 +21,4 @@ events and laws for the six niches without a list, LNG first). The page for Samu
 | 12:02 | 28000 | Part A's record `docs/state/c950/mends.md`; row C950-1 in `docs/state/landing_request_window1.md` (not requested of any window: for Samuel's reading) |
 | 12:18 | 28001 | Part B, mend 5. `warehouse/thesis/money.py` (every Capital row classed from its own words; new money of the twelve months leads the table and the lead; a refinancing, a grant or a project's cost labelled; with rows and no venture round, "none was found" and where the tool looked, in the report's own sources; nothing taken out) called in `run.market_report`; `eval/money_on_stored.py` measures it on the 32 stored money sections (189 rows, 57 actions, 0 rows and 0 sentences lost) and on chain 945's 95 coded money faults (25 answered, 31 said, 4 rows whose words do not say, 35 not a rule's). `tests/test_session28001_money_section.py` 37 pass; with the 28 thesis test files and session 28000's 847 pass, 9 skipped. Pushed at dfcabea37 |
 | 12:20 | 28001 | Part B's record in `docs/state/c950/mends.md` (five points for Samuel's ruling); row C950-2 |
+| 12:40 | 28002 | Part C, mend 1. `warehouse/thesis/company_list.py` (schema and validator: a cell is filled with its page, its held document and that document's words, or it is empty and listed as a gap), `warehouse/thesis/eval/company_lists.py` (the builder, from chain 930's stored reports only), the nine lists under `warehouse/thesis/lists/companies/` with `plants.json` by hand: 151 companies, 136 statuses, 34 owners, 23 rounds, 48 plants; 113 cells empty and listed. `tests/test_session28002_company_list.py` 49 pass; thesis tests 896 pass, 9 skipped. Record in `docs/state/c950/mends.md` (six points for Samuel's ruling); row C950-3 |
