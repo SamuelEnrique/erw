@@ -9,3 +9,4 @@ tests/test_session26010_c940_mends.py
 tests/test_session26011_c940_fetch_event.py
 tests/test_session26020_c940_mend13.py
 tests/test_session26023_c940_settle_dropped.py
+tests/test_session26023_c940_sample_fewest.py

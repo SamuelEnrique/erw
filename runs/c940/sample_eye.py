@@ -1,7 +1,9 @@
 """Chain 940 (session 26001): the eye-read samples of Part A. 60 kept rows of the generic reader and 60 dropped
 sentences (a sentence of the extract from which the reader took no row), drawn with a fixed seed; each printed with
 its sentence so it can be read by eye. No request, no model.
-    python -I runs/c940/sample_eye.py TABLE_DIR OUT_DIR [--seed N] [--exclude EARLIER_OUT_DIR] [--exclude-settled SETTLED_CSV] [--reads-once SETTLED_CSV] [--n N]
+    python -I runs/c940/sample_eye.py TABLE_DIR OUT_DIR [--seed N] [--exclude EARLIER_OUT_DIR] [--exclude-settled SETTLED_CSV] [--reads-once SETTLED_CSV] [--fewest SETTLED_CSV] [--n N]
+--fewest (session 26023, C940-484) draws the N rows the fewest eye reads have judged (by settled_verdicts.csv's eye_reads),
+ties broken by the seed, so that a read goes where a verdict rests on the fewest reads; without it the draw is as before.
 A second draw (session 26006, seed 9402) leaves out the rows and sentences of the first, whose read led the mends.
 """
 import csv
@@ -35,7 +37,11 @@ if "--reads-once" in a:  # session 26023: only the rows one eye read alone has j
     gen = [r for r in gen if r["event_id"] in once]
 NK = int(a[a.index("--n") + 1]) if "--n" in a else 60
 rnd = random.Random(seed)
-kept = rnd.sample(gen, min(NK, len(gen)))  # session 26023: by the sixteenth draw only 9 were left unread
+if "--fewest" in a:  # session 26023 (C940-484): the NK rows with the fewest eye reads; a stable sort keeps the seed's order in a tie
+    nreads = {r["event_id"]: len(re.findall(r"eye\d+:", r["eye_reads"])) for r in csv.DictReader(open(a[a.index("--fewest") + 1], encoding="utf-8"))}
+    kept = sorted(rnd.sample(gen, len(gen)), key=lambda r: nreads.get(r["event_id"], 0))[:NK]
+else:
+    kept = rnd.sample(gen, min(NK, len(gen)))  # session 26023: by the sixteenth draw only 9 were left unread
 pool = sorted(h for h in sent if h not in used and h not in ex_sha)
 dropped = rnd.sample(pool, min(60, len(pool)))  # session 26023: by the twelfth draw only 10 were left unread
 with open(os.path.join(out, "kept_60.csv"), "w", newline="", encoding="utf-8") as f:
