@@ -1,0 +1,202 @@
+group 1: aes 1.2 GW, 2 rows, words after: ' gw of new data center lo'; fields that differ: ['status', 'x_stage_words']
+   36d2d1449b5c6602 2024-08-01 8-K   right         status=under agreement | x_stage_words=Signed agreements
+      B: 4 eye read(s) agree
+   750d846f538f4b1b 2024-08-01 10-Q  known limits  status=not stated | x_stage_words=
+      B: settled by hand: listed: a sub-bullet whose lead-in the extract did not keep has no stage (AES's 10-Q of 1 August 2024, its 1.2 GW, not stated); eye r
+group 2: dte 4 GW, 8 rows, words after: ' gw of new load • additio'; fields that differ: ['x_stage_words', 'x_load_kind']
+   bcbc14df4c4433ec 2025-11-07 8-K   right         x_stage_words=opportunities | x_load_kind=large load; the sentence names
+      B: 5 eye read(s) agree
+   1177fa7f3ab54ae6 2025-12-05 8-K   right         x_stage_words=opportunities | x_load_kind=large load; the sentence names
+      B: settled by hand: C940-316: the 4 GW of DTE's '3-4 GW' reads its own 'opportunities' (decks of 5 December 2025 and 17 February 2026), as the deck of 7 
+   adfe9fd87a8aec2c 2026-02-17 8-K   right         x_stage_words=opportunities | x_load_kind=large load; the sentence names
+      B: settled by hand: C940-316: the 4 GW of DTE's '3-4 GW' reads its own 'opportunities' (decks of 5 December 2025 and 17 February 2026), as the deck of 7 
+   728981527ccb6d97 2026-03-23 8-K   known limits  x_stage_words=discussions | x_load_kind=large load; the sentence names
+      B: 6 eye read(s) agree
+   c3817ca7fcdeb59d 2026-04-30 8-K   known limits  x_stage_words=discussions | x_load_kind=data centers (the words before
+      B: 6 eye read(s) agree
+   fa82749364d9f2f7 2026-05-15 8-K   known limits  x_stage_words=discussions | x_load_kind=data centers (the words before
+      B: 8 eye read(s) agree
+   3a059894b872af7c 2026-09-28 8-K   known limits  x_stage_words=discussions | x_load_kind=data centers (the words before
+      B: settled by hand: the blind second read (eye read 100, C940-301) found a listed Known limit the one earlier read had called right: WEC's Microsoft 500 
+   a1c2761928ee921e 2026-11-05 8-K   known limits  x_stage_words=discussions | x_load_kind=data centers (the words before
+      B: 8 eye read(s) agree
+group 3: dte 4 GW, 2 rows, words before: ' provide an additional #-'; fields that differ: ['x_stage_words']
+   adfe9fd87a8aec2c 2026-02-17 8-K   right         x_stage_words=opportunities
+      B: settled by hand: C940-316: the 4 GW of DTE's '3-4 GW' reads its own 'opportunities' (decks of 5 December 2025 and 17 February 2026), as the deck of 7 
+   728981527ccb6d97 2026-03-23 8-K   known limits  x_stage_words=discussions
+      B: 6 eye read(s) agree
+group 4: northwestern 150 MW, 6 rows, words after: ' mw ▪ start date: january'; fields that differ: ['x_state']
+   cfea3c7c9dedf772 2025-02-13 8-K   right         x_state=MT
+      B: 15 eye read(s) agree
+   0496c41a0cc59e8c 2025-03-25 8-K   right         x_state=MT
+      B: 5 eye read(s) agree
+   08943f5500b648ec 2025-06-05 8-K   known limits  x_state=
+      B: settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)
+   a090279ba336645c 2025-09-03 8-K   known limits  x_state=
+      B: 7 eye read(s) agree
+   86270fc4e034de39 2025-11-10 8-K   right         x_state=MT
+      B: 13 eye read(s) agree
+   cc1959fcf114bd2c 2025-12-09 8-K   right         x_state=MT
+      B: 8 eye read(s) agree
+group 5: northwestern 150 MW, 7 rows, words before: '# mw expected to grow to '; fields that differ: ['status', 'x_stage_words', 'x_state']
+   cfea3c7c9dedf772 2025-02-13 8-K   right         status=asked | x_stage_words=Letter of Intent | x_state=MT
+      B: 15 eye read(s) agree
+   0496c41a0cc59e8c 2025-03-25 8-K   right         status=asked | x_stage_words=Letter of Intent | x_state=MT
+      B: 5 eye read(s) agree
+   08943f5500b648ec 2025-06-05 8-K   known limits  status=asked | x_stage_words=Letter of Intent | x_state=
+      B: settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)
+   a090279ba336645c 2025-09-03 8-K   known limits  status=asked | x_stage_words=Letter of Intent | x_state=
+      B: 7 eye read(s) agree
+   86270fc4e034de39 2025-11-10 8-K   right         status=asked | x_stage_words=Letter of Intent | x_state=MT
+      B: 13 eye read(s) agree
+   cc1959fcf114bd2c 2025-12-09 8-K   right         status=asked | x_stage_words=Letter of Intent | x_state=MT
+      B: 8 eye read(s) agree
+   6ec899da31accfc9 2026-02-12 8-K   not sure      status=under agreement | x_stage_words=Development Agreement | x_state=MT
+      B: settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)
+group 6: northwestern 175 MW, 3 rows, words after: 'mw growing to ###mw by ##'; fields that differ: ['x_state']
+   cd7d33558cc26036 2025-09-03 8-K   known limits  x_state=
+      B: settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)
+   e4b2abb18b2a1a8d 2025-11-10 8-K   right         x_state=MT
+      B: 14 eye read(s) agree
+   b002921fa7ac18fc 2025-12-09 8-K   right         x_state=MT
+      B: 11 eye read(s) agree
+group 7: northwestern 175 MW, 4 rows, words before: 'a infrastructure ▪ load: '; fields that differ: ['x_state']
+   cd7d33558cc26036 2025-09-03 8-K   known limits  x_state=
+      B: settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)
+   e4b2abb18b2a1a8d 2025-11-10 8-K   right         x_state=MT
+      B: 14 eye read(s) agree
+   b002921fa7ac18fc 2025-12-09 8-K   right         x_state=MT
+      B: 11 eye read(s) agree
+   b35a24485b640463 2026-02-12 8-K   right         x_state=MT
+      B: 11 eye read(s) agree
+group 8: northwestern 250 MW, 6 rows, words after: ' mw ▪ start date: mid-###'; fields that differ: ['status', 'x_stage_words', 'x_state']
+   e6e64c20c471bd02 2025-02-13 8-K   right         status=asked | x_stage_words=Letter of Intent | x_state=MT
+      B: 14 eye read(s) agree
+   f5af5a3f722a2f14 2025-03-25 8-K   right         status=asked | x_stage_words=Letter of Intent | x_state=MT
+      B: 9 eye read(s) agree
+   4500a5972f6cb5fd 2025-06-05 8-K   known limits  status=asked | x_stage_words=Letter of Intent | x_state=
+      B: settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)
+   b7b79290d268903b 2025-09-03 8-K   known limits  status=asked | x_stage_words=Letter of Intent | x_state=
+      B: settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)
+   1c8dbee76c17b2c4 2025-11-10 8-K   not sure      status=under agreement | x_stage_words=Development Agreement | x_state=MT
+      B: settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)
+   6891c526972fdb23 2025-12-09 8-K   not sure      status=under agreement | x_stage_words=Development Agreement | x_state=MT
+      B: settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)
+group 9: northwestern 50 MW, 7 rows, words after: ' mw expected to grow to #'; fields that differ: ['status', 'x_stage_words', 'x_state']
+   851cd41c536dbf7f 2025-02-13 8-K   right         status=asked | x_stage_words=Letter of Intent | x_state=MT
+      B: 5 eye read(s) agree
+   1e00698e7bd0e7d3 2025-03-25 8-K   right         status=asked | x_stage_words=Letter of Intent | x_state=MT
+      B: 11 eye read(s) agree
+   8ba2d27ae5b4ece6 2025-06-05 8-K   known limits  status=asked | x_stage_words=Letter of Intent | x_state=
+      B: 9 eye read(s) agree
+   e2a76702643cb044 2025-09-03 8-K   known limits  status=asked | x_stage_words=Letter of Intent | x_state=
+      B: 6 eye read(s) agree
+   dccae3bfbf9d36f9 2025-11-10 8-K   not sure      status=under agreement | x_stage_words=Development Agreement | x_state=MT
+      B: settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)
+   c60a86fa91c1b62f 2025-12-09 8-K   not sure      status=under agreement | x_stage_words=Development Agreement | x_state=MT
+      B: settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)
+   b75d4629ca58c44b 2026-02-12 8-K   not sure      status=under agreement | x_stage_words=Development Agreement | x_state=MT
+      B: settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)
+group 10: northwestern 50 MW, 5 rows, words before: 'bey data centers ▪ load: '; fields that differ: ['status', 'x_stage_words', 'x_state']
+   8ba2d27ae5b4ece6 2025-06-05 8-K   known limits  status=asked | x_stage_words=Letter of Intent | x_state=
+      B: 9 eye read(s) agree
+   e2a76702643cb044 2025-09-03 8-K   known limits  status=asked | x_stage_words=Letter of Intent | x_state=
+      B: 6 eye read(s) agree
+   dccae3bfbf9d36f9 2025-11-10 8-K   not sure      status=under agreement | x_stage_words=Development Agreement | x_state=MT
+      B: settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)
+   c60a86fa91c1b62f 2025-12-09 8-K   not sure      status=under agreement | x_stage_words=Development Agreement | x_state=MT
+      B: settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)
+   b75d4629ca58c44b 2026-02-12 8-K   not sure      status=under agreement | x_stage_words=Development Agreement | x_state=MT
+      B: settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)
+group 11: northwestern 500 MW, 3 rows, words after: 'mw by #### ▪ start date: '; fields that differ: ['x_state']
+   3847773d60910931 2025-09-03 8-K   known limits  x_state=
+      B: 7 eye read(s) agree
+   70387346a2525dac 2025-11-10 8-K   right         x_state=MT
+      B: 6 eye read(s) agree
+   7458e5120843091f 2025-12-09 8-K   right         x_state=MT
+      B: 6 eye read(s) agree
+group 12: northwestern 500 MW, 4 rows, words before: '▪ load: ###mw growing to '; fields that differ: ['x_state']
+   3847773d60910931 2025-09-03 8-K   known limits  x_state=
+      B: 7 eye read(s) agree
+   70387346a2525dac 2025-11-10 8-K   right         x_state=MT
+      B: 6 eye read(s) agree
+   7458e5120843091f 2025-12-09 8-K   right         x_state=MT
+      B: 6 eye read(s) agree
+   4e92c33d1ddec1da 2026-02-12 8-K   right         x_state=MT
+      B: 9 eye read(s) agree
+group 13: northwestern 75 MW, 7 rows, words after: ' mw expected to grow to #'; fields that differ: ['status', 'x_stage_words', 'x_state', 'x_service_year']
+   31bb683c82145ecc 2025-02-13 8-K   right         status=asked | x_stage_words=Letter of Intent | x_state=MT | x_service_year=2026
+      B: 13 eye read(s) agree
+   65ea67c7aedc75d7 2025-03-25 8-K   right         status=asked | x_stage_words=Letter of Intent | x_state=MT | x_service_year=2026
+      B: 9 eye read(s) agree
+   de716dd18ddcb361 2025-06-05 8-K   known limits  status=asked | x_stage_words=Letter of Intent | x_state= | x_service_year=2026
+      B: settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)
+   d00f8604b3d2868b 2025-09-03 8-K   known limits  status=asked | x_stage_words=Letter of Intent | x_state= | x_service_year=2026
+      B: settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWestern's slides of announced customers)
+   b26949e6e7e1f8ee 2025-11-10 8-K   right         status=asked | x_stage_words=Letter of Intent | x_state=MT | x_service_year=2026
+      B: 12 eye read(s) agree
+   683443c8316ca15a 2025-12-09 8-K   right         status=asked | x_stage_words=Letter of Intent | x_state=MT | x_service_year=2026
+      B: 12 eye read(s) agree
+   52645c5832062f81 2026-02-12 8-K   not sure      status=under agreement | x_stage_words=Development Agreement | x_state=MT | x_service_year=2027
+      B: settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)
+group 14: wec 1.3 GW, 11 rows, words after: ' gw of demand forecasted '; fields that differ: ['x_state', 'x_service_year']
+   d22cfd6cafb7595b 2025-11-07 8-K   known limits  x_state= | x_service_year=2030
+      B: settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+   fbcf8a8cad66586b 2025-12-05 8-K   known limits  x_state= | x_service_year=2030
+      B: 13 eye read(s) agree
+   cf737b8673b881e5 2026-02-06 8-K   known limits  x_state= | x_service_year=2030
+      B: settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+   219f094e4c863390 2026-03-02 8-K   known limits  x_state= | x_service_year=2030
+      B: 12 eye read(s) agree
+   af3736c8adb46426 2026-04-01 8-K   known limits  x_state= | x_service_year=2030
+      B: settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+   825a8b2be8c75fff 2026-05-11 8-K   known limits  x_state= | x_service_year=2030
+      B: 6 eye read(s) agree
+   b88fd445144ea358 2026-06-01 8-K   known limits  x_state= | x_service_year=2030
+      B: settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+   cc4557e862fe9c14 2026-08-03 8-K   right         x_state=WI | x_service_year=2030
+      B: settled by hand: Wisconsin Electric's copy takes WI as the filer; eye read 93's 'no state' does not fit the row
+   c7d8629f7e3814f3 2026-09-04 8-K   right         x_state=WI | x_service_year=2030
+      B: 9 eye read(s) agree
+   8e982bd1f5804eb5 2026-11-06 8-K   right         x_state=WI | x_service_year=2031
+      B: 8 eye read(s) agree
+   f4c5cf7ee2cc2ac2 2026-12-04 8-K   right         x_state=WI | x_service_year=2031
+      B: 8 eye read(s) agree
+group 15: wec 2.2 GWs, 8 rows, words after: ' gws, for a total of up t'; fields that differ: ['x_state']
+   251f0f142d04301d 2026-02-20 10-K  right         x_state=WI
+      B: 8 eye read(s) agree
+   f108430068aaf2df 2026-02-20 10-K  right         x_state=WI
+      B: 14 eye read(s) agree
+   dece7a4c8bc529b8 2026-05-07 10-Q  right         x_state=WI
+      B: 9 eye read(s) agree
+   ed9b3153543c7bdb 2026-05-07 10-Q  right         x_state=WI
+      B: 8 eye read(s) agree
+   637b3efb33981075 2026-08-04 10-Q  right         x_state=WI
+      B: 8 eye read(s) agree
+   e04b5333fee8b1a1 2026-08-04 10-Q  known limits  x_state=
+      B: 8 eye read(s) agree
+   5b32bc99ba1d35e8 2026-10-30 10-Q  right         x_state=WI
+      B: 16 eye read(s) agree
+   82e1b66d4856273b 2026-10-30 10-Q  known limits  x_state=
+      B: settled by hand: the blind second read (eye read 100, C940-301) found a listed Known limit the one earlier read had called right: WEC's Microsoft 500 
+group 16: wec 3.5 GW, 9 rows, words after: ' gw over time ▪ approxima'; fields that differ: ['x_state', 'x_load_kind']
+   a1168b8d54f595de 2026-02-06 8-K   known limits  x_state= | x_load_kind=data centers (the words after 
+      B: 12 eye read(s) agree
+   4a28a1722385282e 2026-03-02 8-K   known limits  x_state= | x_load_kind=data centers (the words after 
+      B: 5 eye read(s) agree
+   63bf604b4c0ed497 2026-04-01 8-K   known limits  x_state= | x_load_kind=data centers (the words after 
+      B: settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+   b6ac60403aa0e414 2026-05-11 8-K   known limits  x_state= | x_load_kind=data centers (the words after 
+      B: 8 eye read(s) agree
+   306d1f2561ca7086 2026-06-01 8-K   known limits  x_state= | x_load_kind=data centers (the words after 
+      B: settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
+   64aa4868754c08d3 2026-08-03 8-K   right         x_state=WI | x_load_kind=data centers (the words after 
+      B: 7 eye read(s) agree
+   83566f376c0d1633 2026-09-04 8-K   right         x_state=WI | x_load_kind=data centers (the words after 
+      B: 9 eye read(s) agree
+   1a658f926022791b 2026-11-06 8-K   right         x_state=WI | x_load_kind=data centers (the words after 
+      B: 7 eye read(s) agree
+   e8be160b7996f971 2026-12-04 8-K   right         x_state=WI | x_load_kind=large load; the sentence names
+      B: 10 eye read(s) agree
+
+groups whose verdicts differ: 16
