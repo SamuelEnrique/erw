@@ -37,6 +37,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 04:45 UTC
+
+- **C940-616, the quote probe run over items C940-598 to C940-615 (`runs/c940/probe_ids/review_quotes.py --first 598 --last 615`, `runs/c940/probe_ids/review_quotes_598_615.out`): 208 quotes, 205 found in the extract; nothing to mend.** The 3 not found are CMS Energy's deck words with the footnote mark left out, as this page's rule for quotations has it: "~100 MW signed in 2025" (C940-612 and C940-615), which the extract holds as "~100 MW b signed in 2025" and "~100 MWb signed in 2025", and "~195 MW signed YTD" (C940-612), held as "~195 MWb signed YTD".
+
 ## 04:44 UTC
 
 - **C940-615, eye read 356, drawn with `--fewest` (table138, seed 94356; `runs/c940/eye356/`), both sides read blind (`close.out`): no change; one first-pass slip, a listed Known limit.**
