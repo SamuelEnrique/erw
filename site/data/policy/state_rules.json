@@ -1,9 +1,9 @@
 {
- "built_at_utc": "2026-12-17T16:45:01Z",
- "as_of": "2026-12-17",
+ "built_at_utc": "2026-12-18T16:43:20Z",
+ "as_of": "2026-12-18",
  "tables": {
   "large_load_rules": 44,
-  "large_load_rules_internal": 77
+  "large_load_rules_internal": 79
  },
  "topics": [
   "large-load interconnection",
@@ -12,6 +12,81 @@
   "interconnection reform"
  ],
  "rows": [
+  {
+   "id": "txpuc:60332:order:41e826ec40",
+   "date": "2026-12-17",
+   "regulator": "Public Utility Commission of Texas",
+   "jurisdiction": "state",
+   "state": "TX",
+   "docket": "60332",
+   "title": "",
+   "row_kind": "order",
+   "status_as_worded": null,
+   "status_class": "decided",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=60332&itemNumber=59",
+   "page": null,
+   "sentence": null,
+   "sentence_withheld": "The Public Utility Commission of Texas's terms ask permission to copy its text; open the document",
+   "sentence_from": "Interchange filing list",
+   "sentence_kind": "docket list",
+   "flags": [
+    "cut from the docket list: the list's own title line, not the document's text"
+   ],
+   "terms_class": "restricted",
+   "read": null,
+   "read_by": null,
+   "read_model": null,
+   "read_from": null,
+   "regulator_key": "txpuc",
+   "topics": [
+    "large-load tariff"
+   ],
+   "large_load": true,
+   "grids": [
+    "spp"
+   ],
+   "all_grids": false,
+   "why_here": "A case of Southwestern Public Service Company: a transmission owner of SPP, by the caption of FERC's order in EL26-68.",
+   "in_motion": true
+  },
+  {
+   "id": "txpuc:58000:order:3504d971aa",
+   "date": "2026-12-17",
+   "regulator": "Public Utility Commission of Texas",
+   "jurisdiction": "state",
+   "state": "TX",
+   "docket": "58000",
+   "title": "",
+   "row_kind": "order",
+   "status_as_worded": null,
+   "status_class": "decided",
+   "url": "https://interchange.puc.texas.gov/search/documents/?controlNumber=58000&itemNumber=89",
+   "page": null,
+   "sentence": null,
+   "sentence_withheld": "The Public Utility Commission of Texas's terms ask permission to copy its text; open the document",
+   "sentence_from": "Interchange filing list",
+   "sentence_kind": "docket list",
+   "flags": [
+    "cut from the docket list: the list's own title line, not the document's text"
+   ],
+   "terms_class": "restricted",
+   "read": null,
+   "read_by": null,
+   "read_model": null,
+   "read_from": null,
+   "regulator_key": "txpuc",
+   "topics": [
+    "transmission cost allocation",
+    "large-load tariff"
+   ],
+   "large_load": true,
+   "grids": [
+    "ercot"
+   ],
+   "all_grids": false,
+   "why_here": "A statewide rule; the document's own words name ERCOT.",
+   "in_motion": true
+  },
   {
    "id": "txpuc:60332:order:933ff70949",
    "date": "2026-12-15",
