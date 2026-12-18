@@ -82,3 +82,88 @@ the tool builds; no line of the 38 is left unplaced.
 - **The call that writes the Companies lead still asks for it** ("who the companies are and what kinds they fall into",
   `docs/state/c930/report_format.md`). The check takes the sentence out when it is only that. Changing the instruction
   so the writer says what the companies did in the year is a writer's-instruction change, to be tried with the key.
+
+## Part B, mend 5: the rule for the money section (session 28001)
+
+**Seen.** The money section was named thin or holding the wrong things in 57 of the 64 verdicts and held the score down
+in 29 (chain 945 coded 95 such faults, 46 of them holding a score down). The diagnosis's two examples: renewable gas
+try 4, reader b, "Montauk's facility is a refinancing presented as the largest sum"; EV charging try 4, reader b, "No
+equity in the window and the report does not say so".
+
+**Already on main, not done twice.** Chain 930 told the writer most of this and mended single cases: C18 (a refinancing
+said in its kind), C27 and C43 (a decision's or a construction start's sum is a "(project cost)"), C33 (a sale of tax
+credits is its own kind), C45 (a project-cost row leaves the table for the twelve months), C53 (a public offering is not
+private money), C62 and C83 ("among the sums found", the year's capital), C98 (a "none found" sentence names the
+companies read). Each is an instruction to the writer or a mend of one wording. What was missing is the rule itself, kept
+by the assembly whatever the writer wrote.
+
+**Change.** `warehouse/thesis/money.py`, called by `run.market_report` after the empty lines are out and before the
+references are read. Nothing is taken out: every row and every sentence of the section is still in it.
+
+| Rule | What the code does |
+|---|---|
+| 1. Every row has a class | Read from the first clause of the row's own kind: new money (an equity round, a public offering, an investment, debt) or not new money (a refinancing, a part refinancing, a grant or award, a project's cost, a sale of tax credits, a change of owner, a guarantee). The whole kind says whether the proceeds repaid earlier debt; "may include repaying" is not a refinancing. In a run, a debt row whose kind does not say is checked against its own cited passages: a sentence that holds the row's amount and says the proceeds repay, refinance or redeem earlier debt makes it a refinancing |
+| 2. New money leads | The rows of new money of the twelve months come first in the table, in the order they stood. The lead's first sentence is one whose first-named row is new money of the twelve months: the lead's own sentence is moved, never rewritten. When none of its sentences can open it (the one on new money leans on the sentence before it), one is written from the largest such row, in chain 930's "Among the ... found" form. When no row is new money of the twelve months the lead opens by saying so, and what the sums are |
+| 3. Labelled as such | A row that is a refinancing, a grant or a project's cost and whose kind does not say the word gains it before its own words ("Part refinancing: senior secured notes ..."). A lead that names such a row without the word gains one sentence that says it |
+| 4. Where the tool looked | With rows and no venture or growth round of the twelve months among them or told in the lead, the lead says none was found, then where the tool looked: how many sources the report cites, which private companies' own pages and how many SEC filings are among them, and whether any is a venture database. A lead that already says none was found gains only the second sentence, and not even that when it names where it looked |
+
+The rule's own sentences are of the money and the sources, never of the rows or of the tool's reading: chain 905's reader
+called "The rows hold no public money" a machine's sentence, and C56 keeps a report to "the sources cited". A test runs
+each through `no_rows_talk` and `no_search_talk` and both leave it as written.
+
+**Test.** `tests/test_session28001_money_section.py`, 37 tests. With the 28 thesis test files and session 28000's:
+847 pass, 9 skipped, at dfcabea37 on the portable laptop.
+
+**On the stored reports** (`python warehouse/thesis/eval/money_on_stored.py --lines`; the table, every action and every
+fault: `docs/state/c950/money_on_stored.md`). 32 of the 38 stored reports have a money section (the six first tries have
+none).
+
+| | Count |
+|---|---:|
+| Rows in the 32 sections | 189 |
+| of them: new money of the twelve months / not new money / older than the twelve months | 90 / 64 / 35 |
+| Rows that gain their label (6 part refinancings and 1 project's cost the kind did not name, 1 grant) | 8 |
+| Tables put in order (new money above the rest) | 13 |
+| Leads whose own sentence on new money is moved to the front | 7 |
+| Lead sentences written (7 "No ... money of the twelve months was found", 2 "Among the new money found", 1 on a project's cost) | 10 |
+| "No venture or growth round of the twelve months was found", with where the tool looked | 17 |
+| Where the tool looked, added to a lead that already said none was found | 2 |
+| Reports the rule leaves as they are (curtailment try 5, time to connect tries 2, 3 and 5) | 4 |
+| Rows lost / sentences lost | 0 / 0 |
+| Reports a second pass of the rule changes | 0 |
+
+Against the readers, fault by fault (the family of each fault is this chain's reading of chain 945's line, kept in
+`docs/state/c950/money_faults_c945.json`):
+
+| Family | Faults | Held a score down | What the rule does on the stored reports |
+|---|---:|---:|---|
+| Not new money shown as money raised (a refinancing, grant, project's cost, sale of tax credits, change of owner) | 29 | 11 | 25: the row is classed not new money and neither the table nor the lead opens with it. 4 not seen: the row's own words do not say it (Montauk's facility in renewable gas try 4, NextDecade's and Cheniere Partners' notes in LNG try 1, Ormat's notes in geothermal try 2) |
+| No round: no venture or equity money, only debt, only old rows, thin | 40 | 25 | 31: the lead now says none was found or that no sum is new, and where the tool looked. A rule cannot add money. 9 are reports whose rows do hold a round of the twelve months and are called thin: the store's to fill |
+| A row or a sum is missing | 23 | 10 | None: the company list of mend 1 |
+| Other (a public offering called private, underwriters as investors) | 3 | 0 | None (C53 covers the first) |
+
+Of the 29 verdicts in which a money fault held the score down, the rule answers or says at least one such fault in 23,
+and every one in 16. "Answers" is no promise of a score: the row is still in the table, under the new money.
+
+- **Nothing a reader called useful is gone.** 26 lines of the readers' "What is strong" in 23 verdicts speak of the money
+  section. They praise rows that match their filings and rows that say which money refinances (LNG tries 2, 4 and 5,
+  wood pellets try 2, renewable gas try 3); none praises an order. Every such row and sentence stands, and the rows of
+  LNG try 5 are word for word as they were.
+- **Uranium try 3, the report that cleared:** its six rows as they stood; its lead's two sentences change places, so
+  that Centrus's offering and the one seed round come before DOE's task orders.
+
+**For Samuel's ruling.**
+- **What is not new money stays in the table, under the new money.** Readers called a table "padded" with sales of tax
+  credits, an acquisition, old debt (renewable gas tries 3 and 4, LNG try 4). The mend's words are "labelled as such and
+  never leads", so the rule labels and orders and takes nothing out. Taking the classes out of the table as C45 took the
+  project's cost (to the twelve months) is a small change to `by_rule`, and yours to order.
+- **Debt is new money.** A federal loan or one project's financing may open the lead (time to connect try 4, reader a:
+  "Capital leads with transmission loans"; curtailment try 3: "all money is one battery project's financing"). The rule
+  does not judge whether the money is the niche's; it says no venture round was found.
+- **A section with no row at all is left as the writer wrote it.** `tests/test_session169.py` (line 420) holds such a
+  lead to the writer's exact words, and that file is outside this chain's. Extending rule 4 to an empty table is one
+  condition in `by_rule` and that test's line.
+- **No venture database is among the sources of any of the 32 reports**, and the lead now says so each time no round
+  was found. Whether the tool should read one is a question of sources, not of this rule.
+- **The reading of a row's cited passages for a refinancing has run only on passages written for its test.** A stored
+  report does not hold its pages' passages; the first run with the key shows whether Montauk's facility is caught.
