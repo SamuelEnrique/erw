@@ -37,6 +37,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 04:37 UTC
+
+- **C940-609, the first-pass probe run again, to eye read 350 (`runs/c940/probe_ids/firstpass_misses.py`, `runs/c940/probe_ids/firstpass_misses138f.out`): no settled verdict to change.**
+  - 239 eye reads with a first pass (eye107 to eye350), 14,311 row reads: 14,076 as settled (98.4%), 235 differing; against the verdicts as they stood at each read, 224 of 14,310 differing (98.4% as settled then). By settled verdict: Known limits 168 of 2,520 row reads differing (6.7%), not sure 6 of 889 (0.7%), right 61 of 10,902 (0.6%).
+  - The 16 reads since the last run (eye335 to eye350, C940-591) add 960 row reads and one difference, eye read 341's K28 (C940-599), Oncor's 24 GW of base load read asked (c925:0135840eb8d18ca2), which is the one new row among the 56 now read differently at least twice (55 at the last run). The 27 row reads whose settled verdict changed after the read are the same as before.
+  - Rows read differently at least once: 125 of 751, unchanged.
+
 ## 04:36 UTC
 
 - **C940-608, eye read 350, drawn with `--fewest` (table138, seed 94350; `runs/c940/eye350/`), both sides read blind (`close.out`): no change.**
