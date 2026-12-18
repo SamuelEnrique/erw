@@ -379,6 +379,7 @@ His words: "We were not selected to SCV. We do not need the freeze anymore. We c
 - 13:44 **Landing 2 landed** (both freezes end): merge `452b861b2` at 13:40 (run 50302191633: checks and merge success), Vercel success 13:44, `c900-after-land43` against `c900-before-land43`: 29 pages, **0 differences**. AF4's gate launched 13:44 (port 4915, lock c900-l46, runs/c900/gate46.log, WT erw-land7 put on task/c900-land-46; the node_modules junction removed first).
 - 14:06 **C945-1's gate passed** every step on `c0517ed2e` (suite 14,471 OK, 673 skipped; build; check_values with the 7 floors; routes, cross-checks, CSP, reviewer payload), hand checks routes, cross-checks and CSP 0, lock released 14:04; its gate worktree removed (C: 22.5 GB free). AF4's gate took the lock at 14:04 (merge=0); C940-104's waits. Push order after 16:15: C940-104 (task/c900-land-44 from 695957bb4), then C945-1 (task/c900-land-45), then AF4.
 - 14:36 AF4's gate is in its suite on `f9561a59f` (task/c900-land-46 with main 452b861b2 merged; worktree erw-land-f9561a59). C940-104's gate waits for the lock.
+- 14:54 **AF4's gate passed** every step on `f9561a59f` (task/c900-land-46 + main 452b861b2; suite 14,476 OK, 675 skipped; check_values with the 7 floors; hand checks routes, cross-checks, CSP 0; lock released 14:53); its worktree removed. C940-104's gate took the lock at 14:53 (merged main into the squash; no chain 940 history enters). The Thesis Builder branch took AF4's gated head (`2011349dd`, wip/c900-land47) and its gate is queued (14:53, port 4916, lock c900-l47, runs/c900/gate47.log, WT erw-land7 on task/c900-land-47).
 
 ## If this window stops here (kept current)
 
@@ -386,8 +387,8 @@ Samuel's word of 18 December 2026, 02:42 PST governs (links end, freezes end, la
 1. Landing 2 landed (452b861b2, 0 differences). Write it on the review page in the next landing that carries the page.
 2. C945-1: gate passed on c0517ed2e. Push task/c900-land-45 only after 16:15 UTC (no deploy 14:00 to 16:15), after C940-104.
 3. C940-104: gate on 695957bb4 (runs/c900/gate44.log, worktree erw-land5 on task/c900-land-44s). Push as task/c900-land-44. Never push the history branch task/c900-land-44 (it carries the internal file).
-4. AF4: wip/c900-land46 at 0f114ccb9 (erw-land7 on task/c900-land-46): gate launched 13:44, runs/c900/gate46.log. Keep erw-land7 on that branch until the gate has merged main.
-5. AF1+AF2+AF3+AF6: wip/c900-land47 at df4b591fd (on AF4). After it deploys: apply.py --only 043 (window 1 applies migrations, as 042 says).
+4. AF4: gate passed on f9561a59f (wip/c900-land46). Push task/c900-land-46 after C945-1.
+5. AF1+AF2+AF3+AF6: wip/c900-land47 at 2011349dd (on AF4's gated head), gate queued (runs/c900/gate47.log); keep erw-land7 on task/c900-land-47 until its gate has merged main. After it deploys: apply.py --only 043 (window 1 applies migrations, as 042 says).
 6. AF12 wip/c900-land48 at be1a46350, then AF5 wip/c900-land49 at 8ac5ea3eb (each on the one before). Held: AF14, AF10, AF11, AF13, AF15 (Part 2, 21 December); AF7, AF8 (Samuel's yes); Part 1's six questions; chain 940's Q1 to Q7.
 7. IEA prune after the data machine's 18 December run (17:00 UTC): rerun runs/c900/sources_diff.py first.
 8. End: docs/reviews/review-2026-12-18-landed.md in full, land it, stop.
