@@ -288,6 +288,8 @@ eye213: kept rows right,44 of 60,"runs/c940/eye213/kept_60.csv, verdict == right
 eye213: dropped sentences right,57 of 60,"runs/c940/eye213/dropped_60.csv, verdict == right, of those judged"
 eye214: kept rows right,38 of 60,"runs/c940/eye214/kept_60.csv, verdict == right, of those judged"
 eye214: dropped sentences right,59 of 60,"runs/c940/eye214/dropped_60.csv, verdict == right, of those judged"
+eye215: kept rows right,47 of 60,"runs/c940/eye215/kept_60.csv, verdict == right, of those judged"
+eye215: dropped sentences right,60 of 60,"runs/c940/eye215/dropped_60.csv, verdict == right, of those judged"
 eye22: kept rows right,56 of 60,"runs/c940/eye22/kept_60.csv, verdict == right, of those judged"
 eye22: dropped sentences right,59 of 60,"runs/c940/eye22/dropped_60.csv, verdict == right, of those judged"
 eye23: kept rows right,4 of 4,"runs/c940/eye23/kept_60.csv, verdict == right, of those judged"
