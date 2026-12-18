@@ -13,6 +13,10 @@ Since C940-643 it adds the dropped side: each distinct reason after "listed" amo
 sentences settled as Known limits in docs/state/c940/settled_dropped.csv, by company, after a blind
 read of eye read 379 marked one right from its head (PG&E's deck of 24 April 2025).
 
+Since C940-649 it ends with the rules of the kept rows settled right or not sure by hand, by verdict
+and company: eye read 382's first pass marked the merger slide's 132 GW a Known limit, a row settled
+right by hand (C940-299), and the sheet held only the rules of Known limits.
+
 Usage: python -I runs/c940/probe_ids/listed_kinds_digest.py [settled_verdicts.csv [settled_dropped.csv]] > out.md
 """
 import collections
@@ -107,4 +111,25 @@ for slug in sorted(d_by_slug, key=lambda s: -sum(d_by_slug[s].values())):
     print()
     for rule, k in c.most_common():
         print(f"- {k}: {rule}")
+    print()
+
+by_verdict = {"right": collections.defaultdict(collections.Counter),
+              "not sure": collections.defaultdict(collections.Counter)}
+for r in rows:
+    basis = re.sub(r"\s+", " ", r["basis"]).strip()
+    if r["verdict"] in by_verdict and basis.startswith("settled by hand: "):
+        by_verdict[r["verdict"]][r["slug"]][first_clause(basis[len("settled by hand: "):])] += 1
+
+print("# Kept rows settled right or not sure by hand")
+print()
+print("A first pass that would mark one of these a Known limit, or right while a question is open, "
+      "reads its rule here. Rows settled right or not sure by eye reads alone are not listed.")
+print()
+for verdict in ("right", "not sure"):
+    groups = by_verdict[verdict]
+    print(f"## {verdict} ({sum(sum(c.values()) for c in groups.values())})")
+    print()
+    for slug in sorted(groups, key=lambda s: -sum(groups[s].values())):
+        for rule, k in groups[slug].most_common():
+            print(f"- {slug}, {k}: {rule}")
     print()

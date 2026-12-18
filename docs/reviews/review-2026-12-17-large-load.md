@@ -37,6 +37,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 05:36 UTC
+
+- **C940-649, the digest ends with the rules of kept rows settled right or not sure by hand (`runs/c940/probe_ids/listed_kinds_digest.py`, `runs/c940/probe_ids/listed_kinds_digest.out`): no verdict changed.**
+  - Eye read 382's first pass marked the merger slide's 132 GW a Known limit, a row settled right by hand (C940-648). The sheet now also prints, by verdict and company, the first clause of each basis settled by hand as right (9 rows) or not sure (45), with no row named: right, DTE 4 (its "3-4 GW" reading its own "opportunities", C940-316, and "a range keeps its upper figure and says so", DTE's 5-6 GW), Dominion 2 ("the merger slide's 132 GW and 21 GW read another body's, asked, since mend 116"), CenterPoint, Oncor and WEC Energy Group one each; not sure, NorthWestern 41 (Q4), AES 3 (Q6) and NextEra 1 (Q5).
+  - The first patch of this change, typed into a shell heredoc, failed and emptied the script; it was restored from its committed copy (C940-647) before the change was made with the editor, and the output above is the restored script's.
+
 ## 05:35 UTC
 
 - **C940-648, eye read 382, drawn with `--fewest` (table138, seed 94382; `runs/c940/eye382/`), both sides read blind (`close.out`): no change.** The digest was read, then all 60 kept rows in full (43 of companies with a listed limit) and the 7 dropped sentences of Central Hudson (Fortis), Con Edison, PSEG and PG&E in full.

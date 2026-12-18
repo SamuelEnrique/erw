@@ -99,3 +99,22 @@ From `docs/state/c940/settled_dropped.csv`: 12 dropped sentences settled by hand
 
 - 1: PSE&G's slides of 5 August 2025 run two columns together, so the 9,400 MW is dropped there
 
+# Kept rows settled right or not sure by hand
+
+A first pass that would mark one of these a Known limit, or right while a question is open, reads its rule here. Rows settled right or not sure by eye reads alone are not listed.
+
+## right (9)
+
+- dte, 2: C940-316: the 4 GW of DTE's '3-4 GW' reads its own 'opportunities' (decks of 5 December 2025 and 17 February 2026), as the deck of 7 November 2025 settled right does
+- dte, 2: the method's rule, not a limit: a range keeps its upper figure and says so (DTE's 5-6 GW)
+- dominion, 2: the merger slide's 132 GW and 21 GW read another body's, asked, since mend 116
+- centerpoint, 1: not stated, as the release's 'expecting' gives (mend 52, mend 106)
+- sempra, 1: not stated by the method (mend 52, C940-72): Oncor's 5.2 GW of medium load forecast data
+- wec, 1: Wisconsin Electric's copy takes WI as the filer
+
+## not sure (45)
+
+- northwestern, 41: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before Q4 was raised, said right)
+- aes, 3: Q6 is open: AES's 310 MW (earlier reads, before Q6 was raised, said right)
+- nextera, 1: Q5 is open: NextEra's 16.5 GW
+
