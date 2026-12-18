@@ -37,6 +37,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 03:55 UTC
+
+- **C940-585, C940-575's probe of the quotations run again over items C940-576 to C940-584 (`runs/c940/probe_ids/review_quotes_576_584.out`): no misquote; nothing mended; no verdict, row or table changed.**
+  - 91 quotations, 87 found as written in the extract. The 4 others: C940-576 quotes this page's own Known limits list ("decks and releases of 29 September 2025 to 23 April 2026 (12 rows, C940-229, C940-315)", found there word for word); C940-579, C940-583 and C940-584 quote CMS's Corning line "~100 MW signed in 2025" without its footnote mark, as the page's rule says (the decks read "~100 MW b signed in 2025" or "~100 MWb signed in 2025").
+  - Settled, unchanged: 751 rows, 573 right, 131 Known limits, 47 not sure.
+
 ## 03:54 UTC
 
 - **C940-584, eye read 329, drawn with `--fewest` (table138, seed 94329; `runs/c940/eye329/`), both sides read blind (`close.out`): no change.**
