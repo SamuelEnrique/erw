@@ -1,10 +1,10 @@
-dropped sentences drawn and read: 607; reads 31096; settled {'right': 568, 'mended': 17, 'a row now': 10, 'known limits': 12}
+dropped sentences drawn and read: 607; reads 31156; settled {'right': 568, 'mended': 17, 'a row now': 10, 'known limits': 12}
   131cff06d546b8d2 aes 2024-08-01 -> mended | the newest read (eye), wrong; the sentence gives a row on table138 | eye:wrong
   471a078768dd49bc aes 2024-10-31 -> a row now | the newest read (eye57), right on an earlier table; the sentence gives a row on table138, read with the kept r | eye57:right
   ce8b5ac6e36494b6 alliant 2025-05-09 -> mended | the newest read (eye3), wrong; the sentence gives a row on table138 | eye3:wrong
   f6f95ae93110fa33 alliant 2026-05-01 -> mended | the newest read (eye6), wrong; the sentence gives a row on table138 | eye6:wrong
   a7570eb9df35cd7c ameren 2026-11-06 -> mended | the newest read (eye), wrong; the sentence gives a row on table138 | eye:wrong
-  1c6dc4683618783d brighthorizon 2025-02-05 -> right | the newest read (eye540) | eye5:wrong; eye75:right; eye106:right; eye153:right; eye166:right; eye181:right; eye193:right; eye198:right; eye199:right; eye206:right; eye207:right; eye209:ri
+  1c6dc4683618783d brighthorizon 2025-02-05 -> right | the newest read (eye548) | eye5:wrong; eye75:right; eye106:right; eye153:right; eye166:right; eye181:right; eye193:right; eye198:right; eye199:right; eye206:right; eye207:right; eye209:ri
   bc9c8d25bbb057d5 brighthorizon 2025-02-05 -> mended | the newest read (eye6), wrong; the sentence gives a row on table138 | eye6:wrong
   3641553996f352f0 brighthorizon 2026-05-06 -> a row now | the newest read (eye39), right on an earlier table; the sentence gives a row on table138, read with the kept r | eye9:right; eye26:right; eye38:right; eye39:right
   d3ec59548c12a0e2 brighthorizon 2026-08-05 -> mended | the newest read (eye6), wrong; the sentence gives a row on table138 | eye6:wrong
