@@ -44,6 +44,10 @@ GROUPS = [
     ("known limits", "listed: a slide's state named anywhere on the slide (Black Hills's 3 GW+ takes WY from 'Ready Wyoming')", "3f0f8f49d15903f0"),
     ("known limits", "listed since C940-297: a figure after a legend of two stage labels is not stated (FirstEnergy's 14,365 MW, C940-72; the deck's bars say pipeline)",
      "5a95dfbc2a3978d2"),
+    ("known limits", "listed (C940-153, C940-188; C940-454): Black Hills's 3 GW pipeline of 4 February 2026 takes WY from the tariff its "
+     "600 MW is served under (the release's 'through our innovative tariff in Wyoming', the slides' footnote 'Large Power Contract "
+     "Service (LPCS) tariff in Wyoming'), as the copy of 5 November 2025 takes it from 'Ready Wyoming': neither says the pipeline is "
+     "in Wyoming; reads before C940-454 called both right", "4fdaeaf4c6b74d9a 9679ae354683e1c9"),
     ("right", "the method's rule, not a limit: a range keeps its upper figure and says so (DTE's 5-6 GW); eye reads 93 and 96 called it a Known limit, which the list does not hold",
      "1ad54a986f4bbaf5 5fab78783f76a641"),
     ("right", "not stated by the method (mend 52, C940-72): Oncor's 5.2 GW of medium load forecast data; eye reads 76, 90 and 96 called it a listed Known limit, which the list does not hold",
