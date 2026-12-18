@@ -111,6 +111,9 @@ class TheSchema(unittest.TestCase):
         self.wrong(a_list(event(sources=[dict(event()["sources"][0], url="https://pitchbook.com/profiles/company/1")])), "a source the tool does not read")
         self.wrong(a_list(event(sources=[dict(event()["sources"][0], primary="")])), "its kind of primary page")
         self.wrong(a_list(event(sources=[{"url": PAGE, "primary": "agency or regulator", "read": "x"}])), "its passages")
+        for bad in ("15 December 2026", "2026-12-19"):      # not a day, or a day after the list was built
+            self.wrong(a_list(event(sources=[dict(event()["sources"][0], retrieved=bad)])), "the day a page was read")
+        self.assertEqual(YL.validate(a_list(event(sources=[dict(event()["sources"][0], retrieved="2026-12-15")]))), [])
 
     def test_an_event_names_the_document_it_was_read_in(self):
         self.wrong(a_list(event(said="")), "the held document it was read in")
@@ -280,15 +283,16 @@ class TheNineLists(unittest.TestCase):
             self.assertEqual(self.lists[k], json.loads(json.dumps(self.built[k])), k)
 
     def test_the_counts(self):
-        want = {"lng": (40, 20, 27, 2, 11, 0), "queue": (9, 4, 7, 1, 1, 0), "ev": (20, 8, 14, 0, 5, 1), "rng": (21, 9, 15, 0, 4, 2), "geo": (24, 8, 24, 0, 0, 0),
-                "pellets": (4, 0, 3, 0, 1, 0), "uranium": (18, 10, 12, 2, 3, 1), "tc": (26, 15, 21, 1, 4, 0), "curt": (32, 13, 26, 1, 5, 0)}
+        want = {"lng": (40, 20, 27, 1, 12, 0), "queue": (9, 4, 7, 0, 2, 0), "ev": (19, 7, 13, 0, 5, 1), "rng": (18, 6, 15, 0, 3, 0), "geo": (22, 8, 22, 0, 0, 0),
+                "pellets": (4, 0, 3, 0, 1, 0), "uranium": (18, 10, 12, 1, 4, 1), "tc": (25, 14, 20, 1, 4, 0), "curt": (32, 13, 26, 0, 6, 0)}
         got = {}
         for k, lst in self.lists.items():
             c = YL.counts(lst)
             got[k] = (c["events"], c["laws"], c["final"], c["followed"], c["open"], c["not_known"])
         self.assertEqual(got, want)
-        self.assertEqual(sum(v[0] for v in got.values()), 194)
-        self.assertEqual(sum(v[4] + v[5] for v in got.values()), 38)
+        self.assertEqual(sum(v[0] for v in got.values()), 187)
+        self.assertEqual(sum(v[4] + v[5] for v in got.values()), 39)
+        self.assertEqual(sum(got[k][0] for k in SIX), 90)
 
     def test_the_stage_reads_each_list_and_keeps_every_event(self):
         for k, lst in self.lists.items():
@@ -328,14 +332,15 @@ class TheNineLists(unittest.TestCase):
                     yield from walk(v)
             elif isinstance(x, str):
                 yield x
-        # the name of the try a line came from is no figure, and neither is the date a line opens with or the date of its later line
-        tag = re.compile(r"\s*\([a-z]+_try\d(?: [ab])?\)$|^(?:- )?\d{4}-\d{2}(?:-\d{2})?:? | -> \d{4}-\d{2}(?:-\d{2})? ")
+        # the frame this session puts around a held sentence is no figure: the name of the try a line came from, an event's
+        # date as YYYY-MM-DD (a held sentence writes its days in words), and the year a lead searches
+        tag = re.compile(r"\s*\([a-z]+_try\d(?: [ab])?\)$|\b\d{4}-\d{2}(?:-\d{2})?\b|\b\d{4} latest$")
         for k, lst in self.lists.items():
             for text in walk(lst):
                 self.assertFalse(BL.held_figure(tag.sub("", text)), (k, text[:40]))
         for path in glob.glob(os.path.join(YL.LISTS, "*_leads.txt")):
             for line in open(path, encoding="utf-8"):
-                self.assertFalse(BL.held_figure(line), (os.path.basename(path), line[:40]))
+                self.assertFalse(BL.held_figure(tag.sub("", line.rstrip())), (os.path.basename(path), line[:40]))
         for line in open(os.path.join(ROOT, "docs", "state", "c950", "year_gaps.md"), encoding="utf-8"):
             self.assertFalse(BL.held_figure(tag.sub("", line.rstrip())), line[:40])
 
@@ -358,6 +363,64 @@ class TheNineLists(unittest.TestCase):
                     self.assertEqual(later["date"], e["state"]["date"])
                     self.assertTrue(BL.later(later["date"], e["date"]))
                     self.assertTrue(BL.can_follow(e["kind"], later["kind"]))
+
+    def test_a_readers_pass_by_hand_is_named_entry_by_entry(self):
+        hand = json.load(open(BL.HAND, encoding="utf-8"))
+        self.assertEqual((len(hand["same"]), len(hand["not_one_matter"])), (7, 5))
+        for x in hand["same"] + hand["not_one_matter"]:
+            self.assertIn(x["key"], BL.KEYS)
+            self.assertGreater(len(x["why"].split()), 6)
+        for k, lst in self.lists.items():
+            same, apart = BL.by_hand(k)
+            self.assertEqual(len(lst["by_hand"]), len(same) + len(apart), k)
+            whats = [(e["date"], e["what"]) for e in lst["events"]]
+            for x in same:      # the sentence kept is in the list once, the sentence joined is gone, and its documents stand with the kept one
+                self.assertEqual(sum(1 for d, w in whats if d == x["keep"][0] and w.startswith(x["keep"][1])), 1, x["keep"])
+                self.assertEqual(sum(1 for d, w in whats if d == x["join"][0] and w.startswith(x["join"][1])), 0, x["join"])
+            for x in apart:     # the pair is undone: the event's state is not that later line
+                e = BL.the_one(lst["events"], x["event"], "test")
+                self.assertFalse(e["state"]["is"] == "followed" and e["state"]["what"].startswith(x["later"][1]), x["event"])
+                self.assertIn(e["state"]["is"], ("open", "final", "not known", "followed"))
+        self.assertEqual(sum(len(lst["by_hand"]) for lst in self.lists.values()), 12)
+
+    def test_a_hand_entry_that_names_no_event_stops_the_build(self):
+        faults = json.load(open(os.path.join(ROOT, "docs", "state", "c950", "event_faults_c945.json"), encoding="utf-8"))
+        with self.assertRaises(ValueError):
+            BL.build("pellets", faults, hand=([{"key": "pellets", "keep": ["2026-01-01", "No such event"], "join": ["2026-01-02", "Nor this"], "why": "x"}], []))
+        with self.assertRaises(ValueError):
+            BL.the_one(self.lists["pellets"]["events"], ["2026", "Drax"], "test")
+        # without the pass, the rule's own list: three more events in renewable gas, and the rule's pairs
+        plain = BL.build("rng", faults, hand=([], []))
+        self.assertEqual(len(plain["events"]), 21)
+        self.assertEqual(plain["by_hand"], [])
+
+    def test_the_day_a_page_was_read_is_one_a_held_document_gives(self):
+        self.assertEqual(BL.read_days("- S101 (web, read 15 December 2026): A title https://www.epa.gov/a\n- E1 (erw): a table\n- S2 (web, read 3 May 2026): B https://b.example/x\n"),
+                         {"https://www.epa.gov/a": "2026-12-15", "https://b.example/x": "2026-05-03"})
+        texts, n, none = {}, 0, 0
+        for k, e in self.all_events():
+            for s in e["sources"]:
+                if not s["retrieved"]:
+                    none += 1
+                    continue
+                n += 1
+                self.assertNotEqual(s["retrieved"], self.lists[k]["built"])
+                given = set()
+                for path in e["told_in"]:
+                    text = texts.setdefault(path, open(os.path.join(ROOT, path), encoding="utf-8").read())
+                    if "/packets/" in path:
+                        given |= set(re.findall(r"found by the events stage on (\d{4}-\d\d-\d\d)", text))
+                    else:
+                        given.add(BL.read_days(text).get(s["url"]))
+                self.assertIn(s["retrieved"], given, (k, s["url"]))
+        self.assertEqual((n, none), (self.pages_with_a_day(), self.pages_without()))
+        self.assertGreater(n, 8 * none)
+
+    def pages_with_a_day(self):
+        return sum(1 for _, e in self.all_events() for s in e["sources"] if s["retrieved"])
+
+    def pages_without(self):
+        return sum(1 for _, e in self.all_events() for s in e["sources"] if not s["retrieved"])
 
     def test_lng_first(self):
         lng = self.lists["lng"]
@@ -414,13 +477,18 @@ class ForTheRun(unittest.TestCase):
                 self.sources, self.erw, self.cost, self.calls, self.searches, self.model = {}, [], 0.0, 0, 0, "writer"
                 self.log = lambda *_: None
 
-        for k, least in (("lng", 35), ("rng", 20), ("uranium", 16)):
+        for k, least in (("lng", 35), ("rng", 17), ("uranium", 16)):
             r = Stand()
             st = EV.load_store(YL.path_of(k))
             got = EV.register(r, st, dt.date(2027, 1, 1))
             self.assertGreaterEqual(len(got), least, k)
             self.assertEqual((r.cost, r.calls, r.searches), (0.0, 0, 0))
             self.assertTrue(all(e["ids"] for e in got), k)
+            # a page the list gives a read day keeps that day: the run's own day is not put on a page it did not fetch
+            days = {s["url"]: s["retrieved"] for e in st["events"] for s in e["sources"] if s["retrieved"]}
+            for url, src in r.sources.items():
+                if url in days:
+                    self.assertEqual(src["retrieved"], days[url], (k, url))
 
     def test_save_and_load_keep_a_list(self):
         with tempfile.TemporaryDirectory() as d:
@@ -432,7 +500,7 @@ class ForTheRun(unittest.TestCase):
     def test_no_long_dash_in_what_this_session_wrote(self):
         paths = [YL.__file__, BL.__file__, __file__, os.path.join(ROOT, "docs", "state", "c950", "year_gaps.md"),
                  os.path.join(ROOT, "docs", "state", "c950", "event_faults_c945.json")] + glob.glob(os.path.join(YL.LISTS, "*"))
-        self.assertEqual(len(paths), 5 + 18)
+        self.assertEqual(len(paths), 5 + 19)
         for p in paths:
             self.assertNotIn(chr(0x2014), open(p, encoding="utf-8").read(), p)
 

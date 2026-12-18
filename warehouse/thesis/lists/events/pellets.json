@@ -23,7 +23,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/pellets_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     }
    ],
@@ -54,7 +54,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/pellets_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     }
    ],
@@ -85,7 +85,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/pellets_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     }
    ],
@@ -116,7 +116,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/pellets_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     }
    ],
@@ -191,5 +191,6 @@
   "missing or stale (a reader's lead): Export price is stale; EIA's September 2026 figure reverses the title (pellets_try2 b)",
   "missing or stale (a reader's lead): EUDR risk rests on an outdated Enviva filing (pellets_try2 b)",
   "missing or stale (a reader's lead): Enviva's 2023 output and customers stand in for 2026 (pellets_try2 b)"
- ]
+ ],
+ "by_hand": []
 }

@@ -7,20 +7,20 @@ or it was told once. A reader's line is a lead. Each niche's gaps are also `ware
 
 | Niche | Events | of them laws, rules, orders | With the page's passages | State: final | followed | Gaps: open | not known | Readers' leads | Left out |
 |---|---|---|---|---|---|---|---|---|---|
-| 01 US LNG export terminals (has an events store) | 40 | 20 | 28 | 27 | 2 | 11 | 0 | 11 | 6 |
-| 02 Projects that leave the interconnection queue | 9 | 4 | 0 | 7 | 1 | 1 | 0 | 5 | 7 |
-| 03 Public EV fast charging in the US | 20 | 8 | 0 | 14 | 0 | 5 | 1 | 19 | 9 |
-| 04 Renewable natural gas for transport (D3 RINs) | 21 | 9 | 0 | 15 | 0 | 4 | 2 | 10 | 5 |
-| 05 Geothermal power in the US | 24 | 8 | 0 | 24 | 0 | 0 | 0 | 20 | 7 |
+| 01 US LNG export terminals (has an events store) | 40 | 20 | 28 | 27 | 1 | 12 | 0 | 11 | 6 |
+| 02 Projects that leave the interconnection queue | 9 | 4 | 0 | 7 | 0 | 2 | 0 | 5 | 7 |
+| 03 Public EV fast charging in the US | 19 | 7 | 0 | 13 | 0 | 5 | 1 | 19 | 9 |
+| 04 Renewable natural gas for transport (D3 RINs) | 18 | 6 | 0 | 15 | 0 | 3 | 0 | 10 | 5 |
+| 05 Geothermal power in the US | 22 | 8 | 0 | 22 | 0 | 0 | 0 | 20 | 7 |
 | 08 US wood pellet production for export | 4 | 0 | 0 | 3 | 0 | 1 | 0 | 16 | 3 |
-| 09 Uranium and enrichment for US reactors | 18 | 10 | 0 | 12 | 2 | 3 | 1 | 11 | 7 |
-| 06 Time to connect new power plants to the grid (has an events store) | 26 | 15 | 16 | 21 | 1 | 4 | 0 | 4 | 12 |
-| 07 Curtailed wind and solar power and where the surplus goes (has an events store) | 32 | 13 | 18 | 26 | 1 | 5 | 0 | 14 | 4 |
-| **All nine** | **194** | **87** | **62** | **149** | **7** | **34** | **4** | **110** | **60** |
+| 09 Uranium and enrichment for US reactors | 18 | 10 | 0 | 12 | 1 | 4 | 1 | 11 | 7 |
+| 06 Time to connect new power plants to the grid (has an events store) | 25 | 14 | 16 | 20 | 1 | 4 | 0 | 4 | 12 |
+| 07 Curtailed wind and solar power and where the surplus goes (has an events store) | 32 | 13 | 18 | 26 | 0 | 6 | 0 | 14 | 4 |
+| **All nine** | **187** | **82** | **62** | **145** | **3** | **37** | **2** | **110** | **60** |
 
 ## 01 US LNG export terminals (`lng.json`)
 
-**Left open by its own words, nothing held after it (11).**
+**Left open by its own words, nothing held after it (12).**
 
 - 2026-11-30 Cheniere Energy announced a positive final investment decision on: left open by its own words (final investment decision), and no later held line says what became of it
 - 2026-10-20 The Federal Energy Regulatory Commission voted unanimously to propose: left open by its own words (to propose), and no later held line says what became of it
@@ -30,14 +30,19 @@ or it was told once. A reader's line is a lead. Each niche's gaps are also `ware
 - 2026-03-04 QatarEnergy declared force majeure, forcing Asian buyers that import: left open by its own words (force majeure), and no later held line says what became of it
 - 2026-02-03 Delfin pipeline ruptured about 650 feet north of the: left open by its own words (ruptured), and no later held line says what became of it
 - 2026-01-27 XRG, owned by the Abu Dhabi National Oil Company: left open by its own words (will acquire), and no later held line says what became of it
+- 2026-08-17 Venture Global CP2 LNG, LLC, Venture Global CP Express: left open by its own words (Scoping Period), and no later held line says what became of it
 - 2026-08-03 Rio Grande LNG Train 6, LLC; Notice of Intent: left open by its own words (Notice of Intent), and no later held line says what became of it
 - 2026-06-26 Rio Grande LNG Train 6, LLC; Application for Long-Term: left open by its own words (Application), and no later held line says what became of it
 - 2026-03-18 An attack on the Ras Laffan LNG export facility: left open by its own words (attack), and no later held line says what became of it
 
-**Followed by a later held line on the same matter, paired by rule: a reader confirms the pair (not counted as a gap) (2).**
+**Followed by a later held line on the same matter, paired by rule and kept by a reader's pass of 18 December (not counted as a gap) (1).**
 
-- 2026-08-17 Venture Global CP2 LNG, LLC, Venture Global CP Express -> 2026-08-25 The D.C. Circuit Court of Appeals rejected environmental groups'
-- 2026-08-03 Venture Global CP2 LNG, LLC; Application for Long-Term Authorization -> 2026-08-25 The D.C. Circuit Court of Appeals rejected environmental groups'
+- 2026-08-03 Venture Global CP2 LNG, LLC; Application for Long-Term Authorization -> 2026-08-17 Venture Global CP2 LNG, LLC, Venture Global CP Express
+
+**By hand, a reader's pass of 18 December (`by_hand.json`) (2).**
+
+- not one matter: 2026-08-17 Venture Global CP2 LNG, LLC, Venture Global CP Express, LLC; Notice of Scoping Period -/-> 2026-08-25 The D.C. Circuit Court of Appeals rejected environmental groups' challenge (the notice opens the review of the proposed CP2 expansion; the court ruled on the authorization of the first CP2 terminal)
+- not one matter: 2026-08-03 Venture Global CP2 LNG, LLC; Application for Long-Term Authorization -/-> 2026-08-25 The D.C. Circuit Court of Appeals rejected environmental groups' challenge (the application asks the Department of Energy for exports from the proposed expansion; the court ruled on the Commission's authorization of the first CP2 terminal)
 
 **What a reader of the last judged try named as missing or told only to its start (leads) (11).**
 
@@ -64,13 +69,14 @@ or it was told once. A reader's line is a lead. Each niche's gaps are also `ware
 
 ## 02 Projects that leave the interconnection queue (`queue.json`)
 
-**Left open by its own words, nothing held after it (1).**
+**Left open by its own words, nothing held after it (2).**
 
+- 2026-05 CAISO held the 2025 Reassessment and Cluster 15 restudy: left open by its own words (anticipated), and no later held line says what became of it
 - 2026-04-15 The U.S. Department of Energy sent Congress a list: left open by its own words (plans to), and no later held line says what became of it
 
-**Followed by a later held line on the same matter, paired by rule: a reader confirms the pair (not counted as a gap) (1).**
+**By hand, a reader's pass of 18 December (`by_hand.json`) (1).**
 
-- 2026-05 CAISO held the 2025 Reassessment and Cluster 15 restudy -> 2026-10-01 CAISO began accepting completed applications for Cluster 16, its
+- not one matter: 2026-05 CAISO held the 2025 Reassessment and Cluster 15 restudy report meetings -/-> 2026-10-01 CAISO began accepting completed applications for Cluster 16 (the later line is about Cluster 16; it does not say whether Cluster 15's facilities studies began)
 
 **What a reader of the last judged try named as missing or told only to its start (leads) (5).**
 
@@ -103,6 +109,10 @@ or it was told once. A reader's line is a lead. Each niche's gaps are also `ware
 **Told once, nothing held after it (1).**
 
 - 2026-06-30 The last day on which a charging port could: told once, and no later held line says where it stands
+
+**By hand, a reader's pass of 18 December (`by_hand.json`) (1).**
+
+- one event: 2026-01-23 A federal court in Seattle entered judgment for 20 states = 2026-01-23 Order on Motion for Summary Judgement, State of Washington (one judgment of 23 January 2026 on the states' NEVI plans, told by a sentence and by the order's title)
 
 **What a reader of the last judged try named as missing or told only to its start (leads) (19).**
 
@@ -140,17 +150,17 @@ or it was told once. A reader's line is a lead. Each niche's gaps are also `ware
 
 ## 04 Renewable natural gas for transport (D3 RINs) (`rng.json`)
 
-**Left open by its own words, nothing held after it (4).**
+**Left open by its own words, nothing held after it (3).**
 
 - 2026-11-16 Montauk Renewables lowered its 2026 RNG revenue guidance to: left open by its own words (lowered its), and no later held line says what became of it
 - 2026-10-20 OPAL Fuels said co-chief executive Jonathan Maurer will retire: left open by its own words (will retire), and no later held line says what became of it
-- 2026-02-04 Proposed regulations for the 45Z credit were published: left open by its own words (Proposed regulations), and no later held line says what became of it
 - 2026-02-03 The Treasury Department and the IRS proposed regulations on: left open by its own words (proposed regulations), and no later held line says what became of it
 
-**Told once, nothing held after it (2).**
+**By hand, a reader's pass of 18 December (`by_hand.json`) (3).**
 
-- 2026-06 45ZCF-GREET (Rev. June 2026) (DOE): Retires the generic animal: told once, and no later held line says where it stands
-- 2026-04-01 Renewable Fuel Standard (RFS) Program: Standards for 2026 and: told once, and no later held line says where it stands
+- one event: 2026-02-03 The Treasury Department and the IRS proposed regulations = 2026-02-04 Proposed regulations for the 45Z credit were published (one proposal of rules for the clean fuel production credit, told by the day it was proposed and by the day it was published)
+- one event: 2026-06-12 DOE released the first version of 45ZCF-GREET = 2026-06 45ZCF-GREET (Rev. June 2026) (DOE) (one release of the 45ZCF-GREET model in June 2026, told by a sentence and by the model's title)
+- one event: 2026-03-27 EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027 = 2026-04-01 Renewable Fuel Standard (RFS) Program: Standards for 2026 and 2027 (one final rule, told by the day EPA announced it and by its title on the day the Federal Register published it; the sentence kept names both days)
 
 **What a reader of the last judged try named as missing or told only to its start (leads) (10).**
 
@@ -174,6 +184,11 @@ or it was told once. A reader's line is a lead. Each niche's gaps are also `ware
 - 2026-05-29 The American Fuel & Petrochemical Manufacturers petitioned the U.S. Court of Appeals: no primary page among nationalaglawcenter.org (rng_try3)
 
 ## 05 Geothermal power in the US (`geo.json`)
+
+**By hand, a reader's pass of 18 December (`by_hand.json`) (2).**
+
+- one event: 2026-08-19 Utah's geothermal lease sale took = 2026-08-19 Record USD 24M in Winning Bids for Utah Geothermal Leases (one lease sale in Utah on 19 August 2026, told by a sentence and by a release's title)
+- one event: 2026-09-21 The Department of Energy chose 21 projects for award negotiations = 2026-09-21 The Department of Energy announced more than USD 99 million for 21 geothermal projects (one selection of 21 geothermal projects on 21 September 2026, told in two sentences)
 
 **What a reader of the last judged try named as missing or told only to its start (leads) (20).**
 
@@ -241,20 +256,24 @@ or it was told once. A reader's line is a lead. Each niche's gaps are also `ware
 
 ## 09 Uranium and enrichment for US reactors (`uranium.json`)
 
-**Left open by its own words, nothing held after it (3).**
+**Left open by its own words, nothing held after it (4).**
 
 - 2026-12-10 The NRC staff's draft environmental impact statement for Orano's: left open by its own words (draft), and no later held line says what became of it
 - 2026-09-28 General Matter filed its first NRC licence application, for: left open by its own words (filed), and no later held line says what became of it
 - 2026-09-10 In Situ Recovery Monitoring and Decommissioning Timeliness (proposed rule): left open by its own words ((proposed rule)), and no later held line says what became of it
+- 2026-07 Urenco USA added a fifth cascade of enrichment capacity: left open by its own words (plan to), and no later held line says what became of it
 
 **Told once, nothing held after it (1).**
 
 - 2026-07-30 Crow Butte Resources, Inc.; Crow Butte Project and Marsland: told once, and no later held line says where it stands
 
-**Followed by a later held line on the same matter, paired by rule: a reader confirms the pair (not counted as a gap) (2).**
+**Followed by a later held line on the same matter, paired by rule and kept by a reader's pass of 18 December (not counted as a gap) (1).**
 
 - 2026-08-12 Orano Enrichment USA LLC; (Project Ike Enrichment Facility); Notice -> 2026-12-10 The NRC staff's draft environmental impact statement for Orano's
-- 2026-07 Urenco USA added a fifth cascade of enrichment capacity -> 2026-11-02 Urenco USA produced its first commercial cylinder of LEU+
+
+**By hand, a reader's pass of 18 December (`by_hand.json`) (1).**
+
+- not one matter: 2026-07 Urenco USA added a fifth cascade of enrichment capacity -/-> 2026-11-02 Urenco USA produced its first commercial cylinder of LEU+ (the later line is about LEU+ and a new plant from 2029; it does not say whether the three more cascades were installed)
 
 **What a reader of the last judged try named as missing or told only to its start (leads) (11).**
 
@@ -289,9 +308,13 @@ or it was told once. A reader's line is a lead. Each niche's gaps are also `ware
 - 2026-01 Avangrid began operations scheduled on the New England Clean: left open by its own words (scheduled), and no later held line says what became of it
 - 2026-06 ERCOT told its Board of Directors, meeting on 1: left open by its own words (proposed), and no later held line says what became of it
 
-**Followed by a later held line on the same matter, paired by rule: a reader confirms the pair (not counted as a gap) (1).**
+**Followed by a later held line on the same matter, paired by rule and kept by a reader's pass of 18 December (not counted as a gap) (1).**
 
 - 2026-06-05 Pattern Energy's SunZia wind and transmission projects, combined the -> 2026-06-18 Pattern Energy announced that SunZia, an approximately 3,650 MW
+
+**By hand, a reader's pass of 18 December (`by_hand.json`) (1).**
+
+- one event: 2025-12-18 The Federal Energy Regulatory Commission issued an order on a show cause proceeding on co-location arrangements = 2025-12-18 FERC found (one order of 18 December 2025 on co-located load, told by the events store and by a stored report)
 
 **What a reader of the last judged try named as missing or told only to its start (leads) (4).**
 
@@ -317,17 +340,18 @@ or it was told once. A reader's line is a lead. Each niche's gaps are also `ware
 
 ## 07 Curtailed wind and solar power and where the surplus goes (`curt.json`)
 
-**Left open by its own words, nothing held after it (5).**
+**Left open by its own words, nothing held after it (6).**
 
 - 2026-10-01 Portland General Electric will officially join the Extended Day-Ahead: left open by its own words (will officially join), and no later held line says what became of it
 - 2026-09-08 United States Environmental Protection Agency announced the start of: left open by its own words (expected to), and no later held line says what became of it
 - 2026-05-13 Interior Secretary Doug Burgum said the administration will appeal: left open by its own words (will appeal), and no later held line says what became of it
 - 2026-01-23 The U.S. Department of Energy announced it will restructure: left open by its own words (conditional commitment), and no later held line says what became of it
+- 2026-10-01 CAISO and SPP filed a joint report with the: left open by its own words (filed), and no later held line says what became of it
 - 2026-03-24 Arevon began construction of its USD 600 million, 250: left open by its own words (began construction), and no later held line says what became of it
 
-**Followed by a later held line on the same matter, paired by rule: a reader confirms the pair (not counted as a gap) (1).**
+**By hand, a reader's pass of 18 December (`by_hand.json`) (1).**
 
-- 2026-10-01 CAISO and SPP filed a joint report with the -> 2026-12-01 The Regional Organization for Western Energy and CAISO announced
+- not one matter: 2026-10-01 CAISO and SPP filed a joint report with the Federal Energy Regulatory Commission -/-> 2026-12-01 The Regional Organization for Western Energy and CAISO announced a framework (the report is on the seams between CAISO's and SPP's markets; the later line is on who governs CAISO's markets)
 
 **What a reader of the last judged try named as missing or told only to its start (leads) (14).**
 

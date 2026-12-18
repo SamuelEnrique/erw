@@ -26,7 +26,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try5.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     },
     {
@@ -35,7 +35,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try5.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -66,7 +66,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try5.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     },
     {
@@ -75,7 +75,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try5.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     },
     {
@@ -84,7 +84,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     },
     {
@@ -93,7 +93,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -125,7 +125,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try4.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     },
     {
@@ -134,7 +134,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try4.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -165,7 +165,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try5.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -196,7 +196,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -228,7 +228,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try4.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -261,7 +261,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try5.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -293,7 +293,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try5.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -324,7 +324,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try5.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -355,7 +355,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try5.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     },
     {
@@ -364,7 +364,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try4.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     },
     {
@@ -373,7 +373,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     },
     {
@@ -382,7 +382,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     }
    ],
@@ -404,36 +404,6 @@
    }
   },
   {
-   "date": "2026-06",
-   "what": "45ZCF-GREET (Rev. June 2026) (DOE): Retires the generic animal manure RNG pathway; each species now needs its own pathway.",
-   "kind": "order or decision of a regulator, a commission, a governor or a court",
-   "rank": 3,
-   "parties": "DOE",
-   "sources": [
-    {
-     "url": "https://www.energy.gov/documents/45zcf-greet-changelog-september-2026",
-     "title": "45ZCF-GREET (Rev. June 2026)",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/rng_try3.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
-    }
-   ],
-   "found_by": "chain 950, from the documents chain 930 stored",
-   "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/reports/rng_try3.md",
-   "said": "2026-06 DOE: 45ZCF-GREET (Rev. June 2026) | why: Retires the generic animal manure RNG pathway; each species now needs its own pathway",
-   "told_in": [
-    "docs/state/c930/reports/rng_try3.md"
-   ],
-   "state": {
-    "is": "not known"
-   }
-  },
-  {
    "date": "2026-06-12",
    "what": "DOE released the first version of 45ZCF-GREET under Public Law 119-21, and its change log says the generic animal manure RNG pathway may no longer be used and pathways for specific species must be established.",
    "kind": "law, tax guidance or tariff",
@@ -446,7 +416,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try4.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     },
     {
@@ -455,7 +425,16 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try4.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.energy.gov/documents/45zcf-greet-changelog-september-2026",
+     "title": "45ZCF-GREET (Rev. June 2026)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/rng_try3.md; its passage is not held here",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     }
    ],
@@ -466,7 +445,8 @@
    "from": "docs/state/c930/reports/rng_try4.md",
    "said": "DOE released the first version of 45ZCF-GREET under Public Law 119-21, and its change log says the generic animal manure RNG pathway may no longer be used and pathways for specific species must be established.",
    "told_in": [
-    "docs/state/c930/reports/rng_try4.md"
+    "docs/state/c930/reports/rng_try4.md",
+    "docs/state/c930/reports/rng_try3.md"
    ],
    "state": {
     "is": "final",
@@ -486,7 +466,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try4.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -517,7 +497,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try5.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -536,12 +516,39 @@
    }
   },
   {
-   "date": "2026-04-01",
-   "what": "Renewable Fuel Standard (RFS) Program: Standards for 2026 and 2027, Partial Waiver of 2025 Cellulosic Biofuel Volume Requirement, and Other Changes (EPA): sets the 2026 and 2027 RFS volumes and percentage standards, cellulosic biofuel among them.",
+   "date": "2026-03-27",
+   "what": "EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027, which the Federal Register published on 1 April 2026.",
    "kind": "law, tax guidance or tariff",
    "rank": 3,
    "parties": "EPA",
    "sources": [
+    {
+     "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
+     "title": "Final Renewable Fuel Standards for 2026 and 2027",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/rng_try5.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.epa.gov/system/files/documents/2026-03/set-2-detailed-fact-sheet.pdf",
+     "title": "Detailed Fact Sheet: EPA's Final \"Set 2\" Rule Under the Renewable Fuel Standard (RFS) Program",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/rng_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.epa.gov/renewable-fuel-standard-program/cellulosic-waiver-credits-under-renewable-fuel-standard-program",
+     "title": "Cellulosic Waiver Credits under the Renewable Fuel Standard Program",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/rng_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
     {
      "url": "https://www.federalregister.gov/documents/2026/04/01/2026-06275/renewable-fuel-standard-rfs-program-standards-for-2026-and-2027-partial-waiver-of-2025-cellulosic",
      "title": "Renewable Fuel Standard (RFS) Program: Standards for 2026 and 2027, Partial Waiver of 2025 Cellulosic Biofuel Volume Requirement, and Other Changes",
@@ -557,67 +564,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try3.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
-    },
-    {
-     "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
-     "title": "Final Renewable Fuel Standards for 2026 and 2027 (EPA)",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/rng_try2.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
-    }
-   ],
-   "found_by": "chain 950, from the documents chain 930 stored",
-   "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/reports/rng_try5.md",
-   "said": "2026-04-01 EPA: Renewable Fuel Standard (RFS) Program: Standards for 2026 and 2027, Partial Waiver of 2025 Cellulosic Biofuel Volume Requirement, and Other Changes | why: sets the 2026 and 2027 RFS volumes and percentage standards, cellulosic biofuel among them",
-   "told_in": [
-    "docs/state/c930/reports/rng_try5.md",
-    "docs/state/c930/reports/rng_try4.md",
-    "docs/state/c930/reports/rng_try3.md",
-    "docs/state/c930/reports/rng_try2.md"
-   ],
-   "state": {
-    "is": "not known"
-   }
-  },
-  {
-   "date": "2026-03-27",
-   "what": "EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027, which the Federal Register published on 1 April 2026.",
-   "kind": "law, tax guidance or tariff",
-   "rank": 3,
-   "parties": "EPA",
-   "sources": [
-    {
-     "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
-     "title": "Final Renewable Fuel Standards for 2026 and 2027",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/rng_try5.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
-    },
-    {
-     "url": "https://www.epa.gov/system/files/documents/2026-03/set-2-detailed-fact-sheet.pdf",
-     "title": "Detailed Fact Sheet: EPA's Final \"Set 2\" Rule Under the Renewable Fuel Standard (RFS) Program",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/rng_try4.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
-    },
-    {
-     "url": "https://www.epa.gov/renewable-fuel-standard-program/cellulosic-waiver-credits-under-renewable-fuel-standard-program",
-     "title": "Cellulosic Waiver Credits under the Renewable Fuel Standard Program",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/rng_try4.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     }
    ],
@@ -629,7 +576,9 @@
    "said": "EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027, which the Federal Register published on 1 April 2026.",
    "told_in": [
     "docs/state/c930/reports/rng_try5.md",
-    "docs/state/c930/reports/rng_try4.md"
+    "docs/state/c930/reports/rng_try4.md",
+    "docs/state/c930/reports/rng_try3.md",
+    "docs/state/c930/reports/rng_try2.md"
    ],
    "state": {
     "is": "final",
@@ -649,7 +598,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     },
     {
@@ -658,7 +607,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -689,7 +638,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -709,37 +658,6 @@
    }
   },
   {
-   "date": "2026-02-04",
-   "what": "Proposed regulations for the 45Z credit were published.",
-   "kind": "law, tax guidance or tariff",
-   "rank": 3,
-   "parties": "",
-   "sources": [
-    {
-     "url": "https://www.irs.gov/pub/irs-drop/n-26-53.pdf",
-     "title": "Section 45Z Clean Fuel Production Credit; Emissions Rates (Notice 2026-53)",
-     "page_age": "",
-     "passages": [],
-     "read": "cited by docs/state/c930/reports/rng_try4.md; its passage is not held here",
-     "retrieved": "",
-     "primary": "agency or regulator"
-    }
-   ],
-   "found_by": "chain 950, from the documents chain 930 stored",
-   "lead": "",
-   "day": "2026-12-18",
-   "law": true,
-   "from": "docs/state/c930/reports/rng_try4.md",
-   "said": "Proposed regulations for the 45Z credit were published.",
-   "told_in": [
-    "docs/state/c930/reports/rng_try4.md"
-   ],
-   "state": {
-    "is": "open",
-    "by": "Proposed regulations"
-   }
-  },
-  {
    "date": "2026-02-03",
    "what": "The Treasury Department and the IRS proposed regulations on eligibility, emissions rates, certification and registration for the clean fuel production credit.",
    "kind": "law, tax guidance or tariff",
@@ -752,7 +670,16 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
+     "primary": "agency or regulator"
+    },
+    {
+     "url": "https://www.irs.gov/pub/irs-drop/n-26-53.pdf",
+     "title": "Section 45Z Clean Fuel Production Credit; Emissions Rates (Notice 2026-53)",
+     "page_age": "",
+     "passages": [],
+     "read": "cited by docs/state/c930/reports/rng_try4.md; its passage is not held here",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     }
    ],
@@ -763,7 +690,8 @@
    "from": "docs/state/c930/reports/rng_try2.md",
    "said": "The Treasury Department and the IRS proposed regulations on eligibility, emissions rates, certification and registration for the clean fuel production credit.",
    "told_in": [
-    "docs/state/c930/reports/rng_try2.md"
+    "docs/state/c930/reports/rng_try2.md",
+    "docs/state/c930/reports/rng_try4.md"
    ],
    "state": {
     "is": "open",
@@ -783,7 +711,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/rng_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     }
    ],
@@ -864,9 +792,6 @@
  "gaps": [
   "2026-11-16 Montauk Renewables lowered its 2026 RNG revenue guidance to: left open by its own words (lowered its), and no later held line says what became of it",
   "2026-10-20 OPAL Fuels said co-chief executive Jonathan Maurer will retire: left open by its own words (will retire), and no later held line says what became of it",
-  "2026-06 45ZCF-GREET (Rev. June 2026) (DOE): Retires the generic animal: told once, and no later held line says where it stands",
-  "2026-04-01 Renewable Fuel Standard (RFS) Program: Standards for 2026 and: told once, and no later held line says where it stands",
-  "2026-02-04 Proposed regulations for the 45Z credit were published: left open by its own words (Proposed regulations), and no later held line says what became of it",
   "2026-02-03 The Treasury Department and the IRS proposed regulations on: left open by its own words (proposed regulations), and no later held line says what became of it",
   "missing or stale (a reader's lead): BerQ's PSI Fuels partnership of November 2026 is missing (rng_try5 a)",
   "missing or stale (a reader's lead): Montauk's late filing and going concern warning are missing (rng_try5 a)",
@@ -878,5 +803,40 @@
   "missing or stale (a reader's lead): Clean Energy's raised outlook is missing (rng_try5 b)",
   "missing or stale (a reader's lead): OPAL's undrawn preferred amount is out of date (rng_try5 b)",
   "missing or stale (a reader's lead): CARB's August average quoted when later months were likely published (rng_try5 b)"
+ ],
+ "by_hand": [
+  {
+   "same": [
+    "2026-02-03",
+    "The Treasury Department and the IRS proposed regulations"
+   ],
+   "joined": [
+    "2026-02-04",
+    "Proposed regulations for the 45Z credit were published"
+   ],
+   "why": "one proposal of rules for the clean fuel production credit, told by the day it was proposed and by the day it was published"
+  },
+  {
+   "same": [
+    "2026-06-12",
+    "DOE released the first version of 45ZCF-GREET"
+   ],
+   "joined": [
+    "2026-06",
+    "45ZCF-GREET (Rev. June 2026) (DOE)"
+   ],
+   "why": "one release of the 45ZCF-GREET model in June 2026, told by a sentence and by the model's title"
+  },
+  {
+   "same": [
+    "2026-03-27",
+    "EPA announced its final Renewable Fuel Standard volumes for 2026 and 2027"
+   ],
+   "joined": [
+    "2026-04-01",
+    "Renewable Fuel Standard (RFS) Program: Standards for 2026 and 2027"
+   ],
+   "why": "one final rule, told by the day EPA announced it and by its title on the day the Federal Register published it; the sentence kept names both days"
+  }
  ]
 }

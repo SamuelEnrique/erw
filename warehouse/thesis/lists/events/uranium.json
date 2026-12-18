@@ -24,7 +24,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     },
     {
@@ -33,7 +33,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     },
     {
@@ -42,7 +42,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     }
    ],
@@ -73,7 +73,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     }
    ],
@@ -104,7 +104,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     }
    ],
@@ -135,7 +135,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     },
     {
@@ -144,7 +144,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     },
     {
@@ -153,7 +153,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     },
     {
@@ -162,7 +162,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     },
     {
@@ -171,7 +171,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -203,7 +203,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     }
    ],
@@ -234,7 +234,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     }
    ],
@@ -266,7 +266,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -297,7 +297,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     }
    ],
@@ -328,7 +328,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "SEC filing"
     }
    ],
@@ -359,7 +359,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     }
    ],
@@ -484,7 +484,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "trade or business press"
     }
    ],
@@ -498,18 +498,8 @@
     "docs/state/c930/reports/uranium_try2.md"
    ],
    "state": {
-    "is": "followed",
-    "date": "2026-11-02",
-    "what": "Urenco USA produced its first commercial cylinder of LEU+ at Eunice, New Mexico, and Urenco said it will begin building a new enrichment plant at the facility in 2029, adding 2.1 million SWU with initial cascades producing from 2032.",
-    "from": "docs/state/c930/reports/uranium_try3.md",
-    "said": "Urenco USA produced its first commercial cylinder of LEU+ at Eunice, New Mexico, and Urenco said it will begin building a new enrichment plant at the facility in 2029, adding 2.1 million SWU with initial cascades producing from 2032.",
-    "told_in": [
-     "docs/state/c930/reports/uranium_try3.md",
-     "docs/state/c930/reports/uranium_try2.md"
-    ],
-    "pages": [
-     "https://www.urenco.com/news/uusa/2026/urenco-usa-produces-first-commercial-cylinder-of-leu-plus"
-    ]
+    "is": "open",
+    "by": "plan to"
    }
   },
   {
@@ -555,7 +545,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     }
    ],
@@ -627,7 +617,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "company release"
     }
    ],
@@ -658,7 +648,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/uranium_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     }
    ],
@@ -758,6 +748,7 @@
   "2026-12-10 The NRC staff's draft environmental impact statement for Orano's: left open by its own words (draft), and no later held line says what became of it",
   "2026-09-28 General Matter filed its first NRC licence application, for: left open by its own words (filed), and no later held line says what became of it",
   "2026-09-10 In Situ Recovery Monitoring and Decommissioning Timeliness (proposed rule): left open by its own words ((proposed rule)), and no later held line says what became of it",
+  "2026-07 Urenco USA added a fifth cascade of enrichment capacity: left open by its own words (plan to), and no later held line says what became of it",
   "2026-07-30 Crow Butte Resources, Inc.; Crow Butte Project and Marsland: told once, and no later held line says where it stands",
   "missing or stale (a reader's lead): Orano's licence steps missing from the timeline (uranium_try3 a)",
   "missing or stale (a reader's lead): DOE's USD 2.7 billion awards missing from the timeline (uranium_try3 a)",
@@ -770,5 +761,18 @@
   "missing or stale (a reader's lead): Oklo's HALEU deal told without Meta's money (uranium_try3 b)",
   "missing or stale (a reader's lead): Section 232 proclamation of 14 January 2026 missing (uranium_try3 b)",
   "missing or stale (a reader's lead): Opening of Utah uranium lands to claims missing (uranium_try3 b)"
+ ],
+ "by_hand": [
+  {
+   "not_one_matter": [
+    "2026-07",
+    "Urenco USA added a fifth cascade of enrichment capacity"
+   ],
+   "later": [
+    "2026-11-02",
+    "Urenco USA produced its first commercial cylinder of LEU+"
+   ],
+   "why": "the later line is about LEU+ and a new plant from 2029; it does not say whether the three more cascades were installed"
+  }
  ]
 }

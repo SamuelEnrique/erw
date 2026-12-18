@@ -28,7 +28,10 @@ THE PRESENT STATE of each event is then read off held words only (year_list.py s
               nothing held follows it: a gap
   not known   neither: a gap
 A kind and a state read off words are this chain's reading by rule, not a reader's judgment; the words they were read
-off are kept beside them. The events and laws a reader of the last judged try named as missing, or as told only to
+off are kept beside them. One reader's pass was then made by hand (lists/events/by_hand.json, each entry with its
+reason): two held lines no rule is sure of are one event, and a pair the rule of one matter made does not hold. The
+day a page was read is the day a held document gives (a report's "read 15 December 2026", the day a packet says the
+stage found its events), or empty: nothing was fetched to build a list. The events and laws a reader of the last judged try named as missing, or as told only to
 their start, are gaps of the niche and leads for the events stage (chain 945's codes EVENT, LAW and STALE, in
 docs/state/c950/event_faults_c945.json). Each list's gaps are also written as a leads file the stage reads.
 
@@ -129,6 +132,19 @@ LAW_PROPOSED = (r"\bto propose\b|\bproposes\b|[Nn]otice of [Pp]roposed|\(propose
 LAW_MADE = (r"\bissued\b|\bgranted\b|\bauthorized\b|\bapproved\b|\baccepted\b|\badopted\b|\bextended\b|Order Granting|Order Amending|\bOrder No\.|\bOrder on\b|[Ff]inal rule|\bset the\b|"
             r"\breleased\b|\bDecision\b|\bruled\b|\bawarded\b|\bPublic Law\b|\bAmendment to\b")
 LAW_ASKED = r"\b[Aa]pplications?\b|Notice of Intent|Scoping Period|Request(?:ing)? (?:for )?Comments|\bfiled\b"
+
+
+_MONTHS = {m: i + 1 for i, m in enumerate("January February March April May June July August September October November December".split())}
+
+
+def read_days(text):
+    """The day a stored report says it read each page, {address: YYYY-MM-DD}, from its numbered sources
+    ("- S101 (web, read 15 December 2026): title address")."""
+    out = {}
+    for m in re.finditer(r"^- S\d+ \(web, read (\d{1,2}) ([A-Z][a-z]+) (\d{4})\): .*?(https?://\S+)\s*$", text, re.M):
+        if m.group(2) in _MONTHS:
+            out.setdefault(m.group(4), f"{m.group(3)}-{_MONTHS[m.group(2)]:02d}-{int(m.group(1)):02d}")
+    return out
 
 
 def packet_of(key):
@@ -306,15 +322,18 @@ def candidates(key, ts, companies):
     """Every held line of the niche's year, newest telling first, each as an event in the store's form with what this list adds."""
     out = []
     rows, pages, ppath = packet_of(key)
+    # the day the stage read its pages, as the packet says it ("found by the events stage on 2026-12-14. Each line was read on the primary page it cites")
+    stage = re.search(r"found by the events stage on (\d{4}-\d\d-\d\d)\)?\. Each line was read on the primary page it cites", open(os.path.join(REPO, ppath), encoding="utf-8").read()) if ppath else None
     for row in rows:
-        srcs = [dict(pages[i], read=f"the events store's passages, as {ppath} prints them") for i in row["ids"] if i in pages]
+        srcs = [dict(pages[i], read=f"the events store's passages, as {ppath} prints them", retrieved=stage.group(1) if stage else "") for i in row["ids"] if i in pages]
         out.append({"date": row["date"], "what": row["what"], "kind": row["kind"] if row["kind"] in K else "other", "rank": row["rank"], "law": row["kind"] in LAW_KINDS,
                     "agency": "", "srcs": srcs, "from": ppath, "said": row["what"]})
     for path, rep, _ in reversed(ts):
         by = {s["id"]: s for s in rep.get("sources") or []}
+        days = read_days(open(os.path.join(REPO, path), encoding="utf-8").read())      # the day the report says it read each page
         for c in rep["timing"]["changed"]:
             what = re.sub(r"\s+", " ", c["text"]["text"]).strip()
-            srcs = [{"title": by[i].get("title") or "", "url": by[i]["url"], "passages": [], "read": f"cited by {path}; its passage is not held here"}
+            srcs = [{"title": by[i].get("title") or "", "url": by[i]["url"], "passages": [], "read": f"cited by {path}; its passage is not held here", "retrieved": days.get(by[i]["url"], "")}
                     for i in c["text"].get("sources") or [] if i in by and by[i].get("url")]
             kind = kind_of(what) or "other"
             out.append({"date": c["date"], "what": what, "kind": kind, "rank": 3, "law": kind in LAW_KINDS, "agency": "", "srcs": srcs, "from": path, "said": what})
@@ -327,14 +346,35 @@ def candidates(key, ts, companies):
             ids = list(a.get("sources") or []) + re.findall(r"\b[SE]\d+\b", str(a.get("url") or "")[own.end():] if own else "")
             urls = ([own.group(0)] if own else []) + [by[i]["url"] for i in ids if i in by and by[i].get("url")]
             srcs = [{"title": title if own and u == own.group(0) else (next((x.get("title") or "" for x in by.values() if x.get("url") == u), "")), "url": u, "passages": [],
-                     "read": f"cited by {path}; its passage is not held here"} for u in dict.fromkeys(urls)]
+                     "read": f"cited by {path}; its passage is not held here", "retrieved": days.get(u, "")} for u in dict.fromkeys(urls)]
             said = f"{a.get('date')} {agency}: {title}" + (f" | why: {why}" if why else "")
             out.append({"date": str(a.get("date") or ""), "what": what if what.endswith(".") else what + ".", "kind": kind_of(f"{agency} {title} {why}", POLICY_KINDS) or K[5], "rank": 3,
                         "law": True, "agency": agency, "srcs": srcs, "from": path, "said": said})
     return out
 
 
-def build(key, faults):
+HAND = os.path.join(yl.LISTS, "by_hand.json")      # a reader's pass, written by hand: which held lines are one event, which pairs are not one matter
+
+
+def by_hand(key, path=None):
+    """The entries of the hand-written file for one niche: (same, not_one_matter)."""
+    path = path or HAND
+    if not os.path.exists(path):
+        return [], []
+    d = json.load(open(path, encoding="utf-8"))
+    return [x for x in d.get("same") or [] if x["key"] == key], [x for x in d.get("not_one_matter") or [] if x["key"] == key]
+
+
+def the_one(events, name, what):
+    """The one event a hand-written entry names by its date and the words it opens with; an entry that names none or two
+    stops the build, so that an entry never outlives the list it was written for."""
+    got = [e for e in events if e["date"] == name[0] and e["what"].startswith(name[1])]
+    if len(got) != 1:
+        raise ValueError(f"by_hand.json, {what}: {name[0]} {name[1]!r} names {len(got)} events, not one")
+    return got[0]
+
+
+def build(key, faults, hand=None):
     ts = bl.tries(key)
     clist = bl.cl.load(key) or {"companies": []}
     companies = [c["name"] for c in clist["companies"]]
@@ -368,7 +408,7 @@ def build(key, faults):
         # a title or a passage that names a held grid beside a figure is not copied into the list (the stage's rule for a sentence, kept here for every string)
         srcs = [{"url": s["url"], "title": "" if held_figure(s["title"]) else s["title"], "page_age": "", "passages": [x for x in s["passages"] if not held_figure(x)],
                  "read": s["read"] if not s["passages"] or any(not held_figure(x) for x in s["passages"]) else f"cited by {c['from']}; its passage names a held grid beside a figure and is not held here",
-                 "retrieved": "", "primary": ev.primary_kind(s["url"], parties)} for s in c["srcs"]]
+                 "retrieved": s.get("retrieved") or "", "primary": ev.primary_kind(s["url"], parties)} for s in c["srcs"]]
         srcs = [s for s in srcs if s["primary"]]
         if not srcs:
             no("no primary page among " + ", ".join(sorted({ev.host_of(s["url"]) for s in c["srcs"]})[:4]))
@@ -387,11 +427,28 @@ def build(key, faults):
         old["law"] = old["law"] or e["law"]
         if e["from"] not in old["told_in"]:
             old["told_in"].append(e["from"])
+    # a reader's pass, by hand: two tellings no rule is sure of are one event (the first sentence and its date stand)
+    same, apart = by_hand(key) if hand is None else hand
+    applied, joined = [], []
+    for x in same:
+        keep, join = the_one(events, x["keep"], "same"), the_one(events, x["join"], "same")
+        have = {s["url"] for s in keep["sources"]}
+        keep["sources"] += [s for s in join["sources"] if s["url"] not in have]
+        keep["rank"], keep["law"] = min(keep["rank"], join["rank"]), keep["law"] or join["law"]
+        keep["told_in"] += [t for t in join["told_in"] if t not in keep["told_in"]]
+        events.remove(join)
+        joined.append(join)
+        applied.append({"same": x["keep"], "joined": x["join"], "why": x["why"]})
+    undone = set()
+    for x in apart:
+        undone.add((id(the_one(events, x["event"], "not_one_matter")), id(the_one(events, x["later"], "not_one_matter"))))
+        applied.append({"not_one_matter": x["event"], "later": x["later"], "why": x["why"]})
     # the present state of each: its own words, else the latest later held line on the same matter
     names = [names_in(e["what"], companies, shared, "" if e["law"] else actor_of(e["what"])) for e in events]
     for i, e in enumerate(events):
         own = own_state(e["what"], e["law"])
-        after = [(o["date"], j) for j, o in enumerate(events) if j != i and later(o["date"], e["date"]) and can_follow(e["kind"], o["kind"]) and same_matter(names[i], names[j])]
+        after = [(o["date"], j) for j, o in enumerate(events) if j != i and later(o["date"], e["date"]) and can_follow(e["kind"], o["kind"]) and same_matter(names[i], names[j])
+                 and (id(e), id(o)) not in undone]
         if own and own[0] == "final":
             e["state"] = {"is": "final", "by": own[1]}
         elif after:
@@ -403,7 +460,7 @@ def build(key, faults):
             e["state"] = {"is": "not known"}
     # a line left out once is listed once, and not at all where the list holds the same event from another document
     head = lambda d, w: (d, " ".join(re.findall(r"[a-z0-9]+", w.lower())[:8]))
-    seen, once = {head(e["date"], e["what"]) for e in events} | {head(e["date"], e["said"].split(": ", 1)[-1]) for e in events}, []
+    seen, once = {head(e["date"], e["what"]) for e in events + joined} | {head(e["date"], e["said"].split(": ", 1)[-1]) for e in events + joined}, []
     for x in left:
         h = head(x["date"], x["what"])
         if h not in seen:
@@ -419,7 +476,7 @@ def build(key, faults):
     packet = packet_of(key)[2]
     return {"version": yl.VERSION, "key": key, "niche": ts[-1][1]["niche"], "geography": "United States", "built": BUILT,
             "built_from": ([packet] if packet and packet_of(key)[0] else []) + [t[0] for t in ts] + ["docs/state/c950/event_faults_c945.json"],
-            "events": events, "leads": [], "left_out": left, "passes": [], "gaps": gaps}
+            "events": events, "leads": [], "left_out": left, "passes": [], "gaps": gaps, "by_hand": applied}
 
 
 def build_all():
@@ -454,8 +511,11 @@ def gaps_doc(lists):
         unknown = [yl.gap_of(e) for e in lst["events"] if e["state"]["is"] == "not known"]
         leads = [g[len(yl.LEAD):] for g in lst["gaps"] if g.startswith(yl.LEAD)]
         followed = [f"{yl.head_of(e)} -> {yl.head_of(e['state'])}" for e in lst["events"] if e["state"]["is"] == "followed"]
+        hand = [(f"one event: {x['same'][0]} {x['same'][1]} = {x['joined'][0]} {x['joined'][1]} ({x['why']})" if "same" in x else
+                 f"not one matter: {x['not_one_matter'][0]} {x['not_one_matter'][1]} -/-> {x['later'][0]} {x['later'][1]} ({x['why']})") for x in lst.get("by_hand") or []]
         for title, rows in (("Left open by its own words, nothing held after it", opens), ("Told once, nothing held after it", unknown),
-                            ("Followed by a later held line on the same matter, paired by rule: a reader confirms the pair (not counted as a gap)", followed),
+                            ("Followed by a later held line on the same matter, paired by rule and kept by a reader's pass of 18 December (not counted as a gap)", followed),
+                            ("By hand, a reader's pass of 18 December (`by_hand.json`)", hand),
                             ("What a reader of the last judged try named as missing or told only to its start (leads)", leads)):
             if rows:
                 out += [f"**{title} ({len(rows)}).**", ""] + [f"- {g}" for g in rows] + [""]

@@ -24,7 +24,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "grid operator"
     }
    ],
@@ -55,7 +55,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "grid operator"
     }
    ],
@@ -87,7 +87,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     }
    ],
@@ -119,7 +119,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     }
    ],
@@ -150,7 +150,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     }
    ],
@@ -182,7 +182,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/queue_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "grid operator"
     }
    ],
@@ -196,17 +196,8 @@
     "docs/state/c930/reports/queue_try2.md"
    ],
    "state": {
-    "is": "followed",
-    "date": "2026-10-01",
-    "what": "CAISO began accepting completed applications for Cluster 16, its next cluster of interconnection requests.",
-    "from": "docs/state/c930/reports/queue_try3.md",
-    "said": "CAISO began accepting completed applications for Cluster 16, its next cluster of interconnection requests.",
-    "told_in": [
-     "docs/state/c930/reports/queue_try3.md"
-    ],
-    "pages": [
-     "https://www.caiso.com/notices/grip-portal-now-available-for-interconnection-customers-to-apply-for-cluster-16-user-guide-updated"
-    ]
+    "is": "open",
+    "by": "anticipated"
    }
   },
   {
@@ -222,7 +213,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/queue_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "agency or regulator"
     }
    ],
@@ -253,7 +244,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "trade or business press"
     },
     {
@@ -262,7 +253,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/queue_try3.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "trade or business press"
     }
    ],
@@ -293,7 +284,7 @@
      "page_age": "",
      "passages": [],
      "read": "cited by docs/state/c930/reports/queue_try2.md; its passage is not held here",
-     "retrieved": "",
+     "retrieved": "2026-12-15",
      "primary": "grid operator"
     }
    ],
@@ -385,11 +376,25 @@
  ],
  "passes": [],
  "gaps": [
+  "2026-05 CAISO held the 2025 Reassessment and Cluster 15 restudy: left open by its own words (anticipated), and no later held line says what became of it",
   "2026-04-15 The U.S. Department of Energy sent Congress a list: left open by its own words (plans to), and no later held line says what became of it",
   "missing or stale (a reader's lead): PJM's Cycle 01 removals are told as a mailing date, not as removals FERC upheld. (queue_try3 a)",
   "missing or stale (a reader's lead): PJM's removals and FERC's Oklo ruling are told only as a notice date. (queue_try3 b)",
   "missing or stale (a reader's lead): FERC's 2026 action on large-load interconnection is missing. (queue_try3 b)",
   "missing or stale (a reader's lead): DOE's change of the grant program funding GridUnity is missing, though in source S110. (queue_try3 b)",
   "missing or stale (a reader's lead): Trend 2 carries CAISO's June 2025 Cluster 15 fact. (queue_try3 b)"
+ ],
+ "by_hand": [
+  {
+   "not_one_matter": [
+    "2026-05",
+    "CAISO held the 2025 Reassessment and Cluster 15 restudy report meetings"
+   ],
+   "later": [
+    "2026-10-01",
+    "CAISO began accepting completed applications for Cluster 16"
+   ],
+   "why": "the later line is about Cluster 16; it does not say whether Cluster 15's facilities studies began"
+  }
  ]
 }

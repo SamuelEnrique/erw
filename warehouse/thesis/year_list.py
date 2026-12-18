@@ -41,6 +41,13 @@ the keys this list adds are marked +.
   gaps also holds the events and laws a reader of the niche's last try named as missing or as told only to their
   start, each as "missing or stale (a reader's lead): ...". A lead is a thing to look for, never a fact.
 
+  A page's "retrieved" is the day a held document says the page was read (a stored report's "read 15 December 2026",
+  the day a packet says the stage found its events), or "" where no held document gives one. It is never the day the
+  list was built: nothing was fetched to build it.
+
+  by_hand (optional) names what a reader's pass changed in the list, each entry with its reason: two held lines
+  that are one event, or a pair the rule of one matter made that does not hold (lists/events/by_hand.json).
+
 validate(lst) returns what is wrong, as lines; with `held` it opens each held document and checks that the words
 stand there and that the document cites each page. No PitchBook page is accepted.
 """
@@ -176,6 +183,8 @@ def validate(lst, held=None):
             _page(s.get("url") if isinstance(s, dict) else s, w, errors)
             if isinstance(s, dict) and (not s.get("primary") or not isinstance(s.get("passages"), list) or not s.get("read")):
                 errors.append(f"{w}: a page needs its kind of primary page, its passages (a list, empty where none is held) and where its address was read")
+            if isinstance(s, dict) and s.get("retrieved") and (not re.fullmatch(r"\d{4}-\d\d-\d\d", str(s["retrieved"])) or str(s["retrieved"]) > str(lst.get("built"))):
+                errors.append(f"{w}: the day a page was read ({s['retrieved']!r}) is a day, YYYY-MM-DD, not after the list was built; empty where no held document gives it")
         if not e.get("from") or not e.get("said") or not isinstance(e.get("told_in"), list) or e.get("from") not in (e.get("told_in") or []):
             errors.append(f"{w}: it needs the held document it was read in, that document's words, and every document that tells it")
         st = e.get("state")
