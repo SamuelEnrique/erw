@@ -400,6 +400,7 @@ His words: "We were not selected to SCV. We do not need the freeze anymore. We c
 - 20:49 The review page's gate in its suite (lock since 20:23). The data machine's run still holds the data lock (since 17:44).
 - 21:16 **The review page's gate passed** on `0297165bf` (suite 14,841 OK, 675 skipped; check_values with the 7 floors, cv_diff 0; routes, cross-checks, CSP 0; released 21:14); its worktree removed (C 23.0 GB free). Main merged again (no change), the diff its 2 files; before snapshot `c900-before-land50`; **pushed 21:15** as task/c900-land-50.
 - 21:45 **The review page landed**: merge `eba7779ce` at 21:42 (run 50389907657), Vercel success 21:45, `c900-after-land50` against `c900-before-land50`: **0 differences**. Samuel's list of 18 December is done. Left: the IEA prune of his word of 17 December, after the data machine's run (in dm_predict since 20:13, lock held since 17:44).
+- 22:13 Waiting for the data lock: the data machine's run is in its prediction step (`warehouse/predict/run.py`, since 20:13, 481 MB, alive).
 
 ## If this window stops here (kept current)
 
