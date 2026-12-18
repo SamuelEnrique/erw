@@ -340,7 +340,7 @@ right, then mended (two companies named together in the sentence before give the
 were rightly left out. 4 hold figures of one PG&E deck that the slide reader does not read, and 1 was a figure then
 mended (PG&E's 10 GW of interest before application).
 
-Every kept row those and the later draws took (17 December 2026, 43 draws to 20:06 UTC, the last of the 45 rows no draw had taken, and 381 more to 07:39 UTC), given one verdict on the table
+Every kept row those and the later draws took (17 December 2026, 43 draws to 20:06 UTC, the last of the 45 rows no draw had taken, and 382 more to 07:39 UTC), given one verdict on the table
 written (mends 85 to 138), each read's verdict checked against that table's fields: all 751 of the generic reader's rows. A verdict counts only for a row whose fields have not changed
 since it was given; since a blind second read of the rows one draw alone had taken (eye reads 100 and 102, which agreed on 117 of 121; the
 4 others were each a kind the readers are told of), every row has at least two (the 751st, a row since mend 131, has eye read 110's and the one of
