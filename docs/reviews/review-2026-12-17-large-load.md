@@ -37,6 +37,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 06:01 UTC
+
+- **C940-672, the quote probe over C940-659 to C940-671 (`runs/c940/probe_ids/review_quotes.py --first 659 --last 671`, `runs/c940/probe_ids/review_quotes_659_671.out`): no misquote.** 139 quoted strings of 8 characters or more, 133 found in the extract's sentences. The other 6 are no document's words: four entries of the digest as it prints them ("1.2 GW (2024-08-01)" in C940-662, three entries with form, filer and state in C940-663, C940-665 and C940-666 whose lines stand in `runs/c940/probe_ids/listed_kinds_digest.out`) and two lines of the key lookup ("on no list" and the eye read 394 line in C940-666, the eye read 398 line in C940-670), each checked against its file when the item was written.
+
 ## 06:00 UTC
 
 - **C940-671, eye read 399, drawn with `--fewest` (table138, seed 94399; `runs/c940/eye399/`), both sides read blind (`close.out`): no change.** The first eye read after C940-670. Read in full first: the digest's five parts, all 60 kept rows (43 of companies with a listed limit) and the 8 dropped sentences of Central Hudson (Fortis), PG&E and PSEG. Then the key lookup (`keys.out`), then the first pass.
