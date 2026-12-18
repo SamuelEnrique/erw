@@ -374,115 +374,16 @@ His words: "We were not selected to SCV. We do not need the freeze anymore. We c
 - 12:56 **Landing 1 landed (the reviewer links end):** merge `7c2a00f40` (run 50295066002, checks passed 12:50, merged 12:52), Vercel success 12:55:52; after snapshot c900-after-land42 against c900-before-land42: 29 pages, 0 differences (expected: no live page reads the reviewer code). Reviewer-2's link on production after the deploy (`runs/c900/reviewer2_after.out`, no token printed): /r/<token> answers HTTP 200 with the in-review page (title "In review | ERW", heading "In review"), sets no cookie; /start then answers the in-review page. Before the deploy it answered 303 to /start and set the reviewer cookie. The cookie it set (reviewer-2's digest) now opens nothing: /start and /grid answer "In review", /api/reviewer answers {"reviewer":false} (`runs/c900/reviewer2_cookie_after.out`).
 - 13:11 **Landing 2's gate passed** (`c40cd7672`): suite 14,472 OK (675 skipped), build, check_values (the 7 license floors), routes, cross-checks, CSP, reviewer payload. Main (landing 1) merged into it: `2b2a673a0`, the same tree as gated. Before snapshot c900-before-land43 (29 pages, 0 failed); pushed `task/c900-land-43` at 13:11, run 50302191633. **Chain 940's row C940-102 not landed:** held_public over its paths (`runs/c900/l44_held.out`, 2,149 public files, 23 finds) found 1 new: `docs/state/c940/part_e_commission_facts.csv`, 78 rows of `large_load_statements` (internal); the large-load table stays internal (Samuel's word). Asked chain 940 at 13:01 to take it out of the published paths and request C940-103. Its superseded marks (C940-1 to C940-101) wait on `erw-land5`. **C945-1 ready:** `wip/c900-land45` at `c0517ed2e` (the row's merge with both parents, its own section kept whole in the landing file, plus today's review page `docs/reviews/review-2026-12-18-landed.md`, section 1); 14 new files and the landing file, all under docs/; 0 em dashes; held_public nothing new; reader and tree tests 1,122 passed. Its gate launched at 13:11 (port 4913, lock c900-l45), waiting for the build lock.
 - 13:16 Landing 2's hand checks passed (routes, cross-checks, CSP; lock released 13:14). **AF4 written** on `wip/c900-land46` at `0f114ccb9`: both category axes (`site/lib/findingchart.ts`, `site/lib/discoverychart.ts`, the flag-line cards) print one label in every few past 60 categories, about 12 in all (`labelInterval`, defined once in discoverychart.ts), with ECharts' `hideOverlap` (as `lib/chartforms.ts` uses it; ECharts 5.6.0 from the CDN); up to 60 categories 'auto' as before; new `tests/test_session21037_af4_labels.py`; tests 174, 181, 182, 238, 318, 147, 78, 103 and the new one: 222 passed, 9 skipped; AF4's state in after_freeze.md marked made. **Chain 940:** C940-103 requested (fcbc55803c, the Part E file and 15 copies untracked). `held_public` walks only site/public, site/data, docs, package and exports, but the repository also publishes runs/: `runs/c900/held_public_runs.py` runs its same check over runs/c940 and runs/c925 (3,142 files, 6 finds, 3 new: runs/c940/parte/held_rows.csv, held_rows_next.csv, new_facts.csv, all large_load_statements, internal). Not landed; asked chain 940 for C940-104. It will land as one squash commit so main's history never holds the internal file. For Samuel: no landing before today scanned runs/ for held tables.
+- 13:32 **C940-104** requested (175f4117f7: the three Part E files untracked). Merged into `task/c900-land-44` (erw-land5) and C940-1 to C940-103 marked superseded by C940-104 (1d978b5a5). Both checks on the clean worktree: nothing new. Made **one commit on origin/main from that tree**: `695957bb4` (`wip/c900-land44s`, branch `task/c900-land-44s`; it lands as `task/c900-land-44`), so main's history never holds the internal file. Gate launched 13:31 (port 4914, lock c900-l44, runs/c900/gate44.log); the first launch at 13:31:18 was stopped while it waited: WT pointed at the history branch, which gate_held.sh would have pushed over the squash. **Thesis Builder (AF1, AF2, AF3, AF6)** on `task/c900-land-47` (erw-land7, stacked on AF4's 0f114ccb9), commit 276da5a49 (in progress): AF1 SHOWCASE empty; AF2 the PitchBook column out, the count from migration 043 (thesis_list counts report.incumbents.players; read only on 18 Dec: 63 finished runs, 55 counted 0, 62 hold players, 0 PitchBook answers) with its rollback; AF3 `; license: X` after a drawn series' source line when the run recorded it (no stored run has it yet); AF6 an empty round cell for a listed company or a subsidiary, "none in a cited source" otherwise. Tests 12405, 13501, 14100, 14500, 14502, 16002 and 51 files naming these: all pass but the freeze test (cured by landing 2). test-ask-speed (test 143) fails on main too (f7c5a673e), so it was failing before. A slip: a `git stash` in erw-land7 took the work; popped at once (top entry was mine; the data machine's dm_commit stashes untouched).
 
 ## If this window stops here (kept current)
 
-- (13:11) Landing 1 landed (7c2a00f40). Landing 2 (`2b2a673a0`) is in GitHub's run 50302191633 on `task/c900-land-43`: at merge and Vercel success, take `c900-after-land43` and compare with `c900-before-land43`. C945-1 (`wip/c900-land45`) is in its gate (runs/c900/gate45.log): when it passes, push `task/c900-land-45` after 16:15 UTC (no deploy 14:00 to 16:15), with snapshots. Chain 940's row waits for C940-103 (held_public find). Then AF4, AF1+2+3+6, AF12, AF5 (each written on its own branch, gated). At the end docs/reviews/review-2026-12-18-landed.md (started on wip/c900-land45).
-
-## To finish (15 December, 19:55 UTC, if this window stops)
-
-Done today: landings K (`d97b685b5`), L (`d2af46e6c`) and M (`190f8c3d1`), each 0 differences. Left, in this order:
-
-1. (16 December 09:03: landings N to W landed, each 0 differences; the next landing is cut from the newest `wip/c900-landNN` (now 40) in a fresh worktree, removed after for disk.) **Landing N**, `task/c900-land-18` in `erw-land3` (saved `wip/c900-land18`), cut from M's head: C910-47 (`51fd05056`), C930-4 and C930-5 (`a737cd1f5`, branch head `e2b54f464`), C920-5 (`02a144b49`), window 910's documents, M's marks. Before its push: window 910's full list (`pytest tests -k research`, RESEARCH_GENERAL=off, OPENBLAS_NUM_THREADS=1) once the 17:00 data machine run's `dm_predict` has ended (it began 18:44; status `runs/data_machine_status.txt` shows `dm_predict ok`), the 66 tree-walking files (five fail on main here: 161, 8410 twice, 8430 twice), merge origin/main and these notes, scv_freeze, em dashes, freeze status, snapshots. Rows: new heads come as new rows on `wip/c910-notes`, `wip/c920-yearend`, `wip/c930-thesis`, `wip/c925-large-load` (three-dot diff of the landing file against main).
-2. (16 December 06:24: not dispatched, see the line of that time; the 14:00 run refreshes.) **GitHub's daily run**: it did not refresh today (it took the lock at 15:57 and skipped). When the 17:00 data machine run releases the lock (its forecast steps take about 7 hours, so after midnight UTC), start it by hand: `workflow_dispatch` of the daily prices workflow with GH_TOKEN. Do not land between its checkout and its push.
-3. **C925-2** (chain 925's table under the lock) when chain 925 says it has read `wip/c925-extract`: its raw text is in `erw-c925f/runs/c925/raw/`, keep that worktree.
-4. **The data machine's push** stays red (5 tests, `wip/red-dm-2026-12-15`, no page files on main since 29 November): for Samuel; the 17:00 run will likely end the same way. After its end, if it pushed to main, take `c900-after-dm3` at Vercel success and compare with the newest after snapshot.
-
-## To finish (15 December, 12:20 UTC; superseded by the section above)
-
-Done since 09:04: landing K (`d97b685b5`: C910-44, C910-45, C930-1, C920-1), 0 differences; the three Part E internal tables written. Left, in this order:
-
-1. **The data machine's run, resumed at 10:24 UTC** (`runs/c900/dm_resume.sh` under the lock, log `runs/data_machine_daily.out`, status `runs/data_machine_status.txt`). Its last step commits the page files, pulls with a rebase, runs the push guard (a whole suite: no full list beside it) and pushes to main, which deploys. At Vercel's success for its sha: `take c900-after-dm2`, compare with `c900-after-land15` (the newest after snapshot), list every difference. If it dies again with the lock released: read the status file's last row and resume from the next step the same way (`build_dm_resume.py`, change its start line). GitHub's daily run at 14:00 UTC waits 60 minutes for the lock.
-2. **Landing L**, `task/c900-land-16` in `erw-land3` (saved `wip/c900-land16`), cut from `d97b685b5`: the marks of K's four rows; next rows of windows 910, 2 (chain 930), 3 (chain 920) and chain 925 (`wip/c925-large-load`) as they come. At each landing: window 910's full list here (`pytest tests -k research`, RESEARCH_GENERAL=off, OPENBLAS_NUM_THREADS=1), never beside `dm_predict` or another full list; the tree-walking tests (66 files: five fail on main here, 161, 8410 twice, 8430 twice); `held_public --tables <main>/warehouse/output --only <changed folders>`; scv_freeze; em dashes; snapshots. No landing merged between GitHub's daily run's checkout (14:00) and its push.
-3. **Chain 925's internal tables** under the lock when it asks.
-
-## To finish (15 December, 09:04 UTC; superseded by the section above)
-
-Done: landings A (`b35346485`), B (`d4daecf48`), C (`0c0a2aa62`), D (`d4a2956fb`), E (`51ca0892b`), F (`64d821eff`), G (`09b953623`), H (`14b58e9c8`), I (`a525e5422`) and J (`9587fa216`),
-each 0 differences on the 29 live pages; AVERT's two tables archived. Left, in this order:
-
-1. **Landing K**, `task/c900-land-15` in `erw-c900c` (saved `wip/c900-land15`), cut from J's head `34ffbcb07`: window 910's next
-   row and notes, copied as before; then the checks, before snapshot `c900-before-land15`, push, watch, after, compare. Not
-   between the data machine's commit and its push.
-2. **The data machine's daily run**, started by hand at 03:28 (`Start-ScheduledTask -TaskName 'ERW data machine daily'`; log
-   `runs/data_machine_daily.out`, step rows in Supabase `erw_health`, workflow `local:SU-4QC3QR3`). At 06:10 it was at EIA-930's region
-   rebuild; its forecast step began at 06:52:40 (about 3 hours on 13 December). It works in the main checkout: do not pull or change that checkout
-   until it ends. Its live-set steps were skipped by the loader's guard (Supabase's extra IEA source row; only a person prunes). Its
-   last step commits the page files, `git pull --rebase`, runs the push guard and pushes to main, which deploys. Push no landing
-   while it is between its commit and its push. At Vercel's success for its sha: `take c900-after-dm` and compare it with the last
-   landing's after snapshot; list every difference. If its push is refused, its commit is on `wip/red-dm-2026-12-15`: read the
-   failing names in `runs/suite_gate/<sha>.out`.
-3. **Window 910's next rows** as they come: merge the newer `wip/c910-research-land-no8` head into a branch cut from the last
-   landing, copy its `wip/c910-notes` documents as before (never the six held files: `docs/reviews/extraction-read-2026-12-14/`
-   deals_106, facilities_60 and policy_60 CSVs, and `runs/c910/` facilities_wordrules.out, facilities_supplement_32.csv,
-   policy_counts.out), every Research test with 15804, 78 and 103 (`RESEARCH_GENERAL=off`), `scv_freeze.py check`, the em dash
-   count, before snapshot, push, watcher, after snapshot, compare.
-4. **The three internal tables**, after the data machine's run has released the lock, from the main checkout:
-   `.venv/Scripts/python.exe warehouse/lock.py run --task "c900 utility pipelines" -- bash runs/c900/sec_pipe/write_internal.sh`
-   (copy the script and the three readers in from `wip/c900-notes2` first if main lacks them).
-5. **Part E** goes on: leads in `docs/reviews/ercot-large-load-history-2026-12-14.md` ("Leads not read, and why").
-
-## To finish (written 14 December; superseded by the section above)
-
-Part C (`wip/c900-C`, head `5497c5364`, merged with main 6173ffb67 at 13:38 UTC; scv_freeze check exit 0) lands only after 22:30 UTC on 14 December (after
-the demo window of 21:00 to 22:30 UTC, and outside 14:00 to 16:15 UTC). From the data machine's main checkout:
-
-```
-cd C:/Users/Shared/Documents/erw && git pull --ff-only origin main
-.venv/Scripts/python.exe scripts/freeze.py status            # exit 0: no REVIEW_FREEZE
-cd C:/Users/Shared/Documents/erw-c900c && git fetch origin && git merge --no-edit origin/main
-C:/Users/Shared/Documents/erw/.venv/Scripts/python.exe scripts/scv_freeze.py check > ../erw/runs/c900/c_scv.out 2>&1; echo "exit=$?"   # 0
-C:/Users/Shared/Documents/erw/.venv/Scripts/python.exe -m pytest tests/test_c900_as_bounds.py -q > ../erw/runs/c900/c_own.out 2>&1; echo "exit=$?"
-cd site && node scripts/check-reviewer-links.mjs --port 4943 > ../../erw/runs/c900/c_links.out 2>&1; echo "exit=$?"   # needs a build: npm run build first if site/ changed
-cd C:/Users/Shared/Documents/erw && node site/scripts/snapshot-live.mjs take c900-before-C
-cd C:/Users/Shared/Documents/erw-c900c && git push origin HEAD:task/c900-as-bounds
-# when the merge's Vercel status is success:
-cd C:/Users/Shared/Documents/erw && node site/scripts/snapshot-live.mjs take c900-after-C && node site/scripts/snapshot-live.mjs compare c900-before-C c900-after-C
-```
-
-Expected: 0 differences on the 29 live pages (the block is internal only; /cost-of-power/battery shows a visitor the
-in-review page). The block reads `site/data/battery_as_bounds.json`; rebuild it with
-`.venv/Scripts/python.exe warehouse/derived/battery_as_bounds.py` only if battery_stack_monthly or
-ercot_storage_dam_awards_monthly changed.
-
-### The other landings still queued (written 13:31 UTC)
-
-- **Land3 waits for GitHub's daily run (49303406502) to end, as well as for 16:15:** a landing merged while it runs makes its commit step's push fail (it checked out main at 14:00).
-- **At 22:30 UTC, in this order:** (1) `erw-c900c` at `c24e46f6f` (saved `wip/c900-land4`; merged with main 20:26,
-  scv_freeze 0, build 0, reviewer links 599 pages 0 faults, tests 294 passed 1 skipped): `git fetch` and merge
-  origin/main if it moved (rebuild and links if `site/` or `docs/methods/` changed), before snapshot
-  `c900-before-land4`, `git push origin HEAD:task/c900-land-4`; (2) at the merge's Vercel success, after snapshot and
-  compare; mark C910-1, -2, -4, -5, -6, -7 and Part C landed, C910-8 to -16 not (C910-8 left out, the rest stand on it);
-  (3) on the data machine, `RESEARCH_GENERAL=off run_twenty.py --questions warehouse/analysis/research/thirty_c910.json`
-  (expected 24 answered, 6 refused); (4) then the data machine's run, below.
-- **The data machine's daily run, by hand, after land4 (after 22:30 UTC):** today's scheduled run waited 60 min for the lock and stopped at 18:00 UTC ("not taken", task result 1); GitHub's run held the lock to 18:30. Not started before the showing, so no live figure moves between 21:00 and 22:30. Then: `Start-ScheduledTask -TaskName 'ERW data machine daily'` (it runs as the machine's own task, not under this shell), and read `runs/data_machine_daily.out` and its health rows.
-- **The waits tables' metadata moves to land4** (decided 16:03): the data machine's run holds the lock from 17:00 in the main checkout, so `build_coverage.py --only '^large_load_wait'` and the manifest rows are done after it ends, into `erw-c900c`. Neither table is in the live set, so the loader's coverage check does not read them meanwhile.
-- **(Superseded, kept:) After 16:15 UTC, first, in the main checkout:** `git pull --ff-only origin main` (GitHub's daily metadata), then
-  under the lock `build_coverage.py --only '^large_load_wait'` (exit read), and carry the two rows of
-  `runs/c900/meta_stores_1354.patch` for `archive_manifest.csv` by hand (the archive itself was written at 13:54); copy
-  the five changed metadata files into `erw-land3`, commit them there, then `git checkout --` them in main before the
-  landing's pull.
-- **After 16:15 UTC (outside the deploy cutoff), one combined `task/` branch from main:** C915-1
-  (`wip/c915-private-data`, its head when landed; prepared at f5e4b2835 as local `task/c900-land-3` in `erw-land3`; a new address `/data/methods/private_data` that no page links to:
-  prove it with `check-reviewer-links.mjs` on a local build, which the method notes need), and `wip/c900-notes2`'s documents since the second landing (among them row AF9's one changed line
-  in `docs/methods/curtailment.md`, whose page a reviewer cannot open). Snapshots before and after; 0 differences
-  expected on the 29 pages.
-- **After 22:30 UTC (Monday's path, /internal/research):** one branch, prepared and checked at 13:50:
-  `task/c900-land-4` in `erw-c900c` (saved as `wip/c900-land4` at `a6aabbb30`): Part C, C910-1, C910-4, C910-5
-  and C910-2, with `docs/methods/research_typed_questions.md` at main's text (row AF14). To land: in `erw-c900c`,
-  `git fetch origin && git merge --no-edit origin/main`, then `scripts/scv_freeze.py check` (exit 0), then rebuild and
-  `check-reviewer-links.mjs --port 4952` if main changed `site/` or `docs/methods/`, then the before snapshot
-  `c900-before-land4`, `git push origin HEAD:task/c900-land-4`, the after snapshot at the merge's Vercel success, and
-  compare (0 differences expected). After landing, on the data machine, row C910-1's check:
-  `set RESEARCH_GENERAL=off`, `run_twenty.py --questions warehouse/analysis/research/thirty_c910.json` (expected, with
-  C910-6 merged at 14:23 (`a19c02c96`) and C910-7 at 14:53 (`b553a0d88`, saved `wip/c900-land4`): 24 answered, 6 refused, as rows C910-6 and C910-7 state). **C910-8 is left out** (merged at 15:15 as `4be94e61f`, tests 305 passed, 1
-  skipped, then reverted by `69f957f41`; its row allows it): with the general path on, it sends questions with five
-  kinds of condition to the planner, a model call, and the key is at its limit until 1 January 2027. To land it later,
-  revert `69f957f41` (a plain merge of `wip/c910-research-land` will not bring its changes back); its method-note lines
-  are in `runs/c900/af14_research_note_c910_8.diff`. C910-6's
-  two method-note paragraphs wait with AF14 (`runs/c900/af14_research_note_c910_6.diff`).
-- **Not requested:** C910-3 (waits on Samuel's ruling, question 4 of window 910's review page).
-- **20:30 to 20:50 UTC, before Samuel's 21:00 showing:** walk the deployed site once more in the internal view
-  (`node runs/c900/walk_monday.mjs https://erw-flame.vercel.app runs/c900/walk_pre`), load the Grid tab twice, read
-  `/internal/ask` Today and This month, and write the hour shown and the spend into the demo sheet's "Before the
-  meeting". No landing touches the path from 21:00 to 22:30 UTC.
+Samuel's word of 18 December 2026, 02:42 PST governs (links end, freezes end, land everything that waited, one landing at a time). Done: landing 1 (links end, 7c2a00f40, 0 differences, reviewer-2 answers in-review). In flight, in order:
+1. Landing 2 (both freezes end): task/c900-land-43, run 50302191633; at merge and Vercel success take c900-after-land43, compare with c900-before-land43.
+2. C945-1: gate on c0517ed2e (runs/c900/gate45.log). Push task/c900-land-45 only after 16:15 UTC (no deploy 14:00 to 16:15).
+3. C940-104: gate on 695957bb4 (runs/c900/gate44.log, worktree erw-land5 on task/c900-land-44s). Push as task/c900-land-44. Never push the history branch task/c900-land-44 (it carries the internal file).
+4. AF4: wip/c900-land46 at 0f114ccb9 (erw-land7). Gate only after landing 2 is on main (the SCV freeze test).
+5. AF1+AF2+AF3+AF6: task/c900-land-47 (erw-land7, on AF4). After it deploys: apply.py --only 043 (window 1 applies migrations, as 042 says).
+6. AF12, then AF5. Held: AF14, AF10, AF11, AF13, AF15 (Part 2, 21 December); AF7, AF8 (Samuel's yes); Part 1's six questions; chain 940's Q1 to Q7.
+7. IEA prune after the data machine's 18 December run (17:00 UTC): rerun runs/c900/sources_diff.py first.
+8. End: docs/reviews/review-2026-12-18-landed.md in full, land it, stop.
