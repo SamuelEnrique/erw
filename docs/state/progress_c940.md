@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 08:54 UTC: C940-847: quote probe over C940-840 to 846, 115 of 116 found in the extract; the other is a line of close_slip.out, found there. If this window stops here: C940-102's row stands; next `bash runs/c940/eye_draw.sh 558 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `pv` next.
 - 08:54 UTC: C940-846: eye read 557 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-102's row stands; next `bash runs/c940/eye_draw.sh 558 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `pv` next; then a quote probe from C940-840 (`review_quotes.py --first 840`).
 - 08:53 UTC: C940-845: eye read 556 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-102's row stands; next `bash runs/c940/eye_draw.sh 557 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `pu` next.
 - 08:52 UTC: C940-844: eye read 555 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: C940-102's row stands; next `bash runs/c940/eye_draw.sh 556 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `pt` next.
