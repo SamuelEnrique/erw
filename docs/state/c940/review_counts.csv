@@ -400,6 +400,8 @@ eye264: kept rows right,44 of 60,"runs/c940/eye264/kept_60.csv, verdict == right
 eye264: dropped sentences right,57 of 60,"runs/c940/eye264/dropped_60.csv, verdict == right, of those judged"
 eye265: kept rows right,50 of 60,"runs/c940/eye265/kept_60.csv, verdict == right, of those judged"
 eye265: dropped sentences right,60 of 60,"runs/c940/eye265/dropped_60.csv, verdict == right, of those judged"
+eye266: kept rows right,43 of 60,"runs/c940/eye266/kept_60.csv, verdict == right, of those judged"
+eye266: dropped sentences right,57 of 60,"runs/c940/eye266/dropped_60.csv, verdict == right, of those judged"
 eye27: kept rows right,57 of 60,"runs/c940/eye27/kept_60.csv, verdict == right, of those judged"
 eye27: dropped sentences right,60 of 60,"runs/c940/eye27/dropped_60.csv, verdict == right, of those judged"
 eye28: kept rows right,58 of 60,"runs/c940/eye28/kept_60.csv, verdict == right, of those judged"
