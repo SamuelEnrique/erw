@@ -37,6 +37,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 04:18 UTC
+
+- **C940-597, the quote probe run over items C940-586 to C940-596 (`runs/c940/probe_ids/review_quotes.py --first 586 --last 596`, `runs/c940/probe_ids/review_quotes_586_596.out`): 123 quotes, 121 found in the extract; nothing to mend.** The 2 not found are quotes of settled bases, not of filings, and each is in `docs/state/c940/settled_verdicts.csv` as quoted: "the 5 GW of 5 November 2026 takes the next label's 'Potential'" (C940-586) and "FirstEnergy's ~4 GW, C940-280" (C940-590).
+
 ## 04:17 UTC
 
 - **C940-596, eye read 339, drawn with `--fewest` (table138, seed 94339; `runs/c940/eye339/`), both sides read blind (`close.out`): no change.**
