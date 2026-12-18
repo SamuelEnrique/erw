@@ -484,6 +484,8 @@ eye301: kept rows right,47 of 60,"runs/c940/eye301/kept_60.csv, verdict == right
 eye301: dropped sentences right,59 of 60,"runs/c940/eye301/dropped_60.csv, verdict == right, of those judged"
 eye302: kept rows right,50 of 60,"runs/c940/eye302/kept_60.csv, verdict == right, of those judged"
 eye302: dropped sentences right,60 of 60,"runs/c940/eye302/dropped_60.csv, verdict == right, of those judged"
+eye303: kept rows right,48 of 60,"runs/c940/eye303/kept_60.csv, verdict == right, of those judged"
+eye303: dropped sentences right,57 of 60,"runs/c940/eye303/dropped_60.csv, verdict == right, of those judged"
 eye31: kept rows right,58 of 60,"runs/c940/eye31/kept_60.csv, verdict == right, of those judged"
 eye31: dropped sentences right,60 of 60,"runs/c940/eye31/dropped_60.csv, verdict == right, of those judged"
 eye32: kept rows right,58 of 60,"runs/c940/eye32/kept_60.csv, verdict == right, of those judged"
