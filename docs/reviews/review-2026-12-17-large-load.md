@@ -39,7 +39,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 ## 06:01 UTC
 
-- **C940-672, the quote probe over C940-659 to C940-671 (`runs/c940/probe_ids/review_quotes.py --first 659 --last 671`, `runs/c940/probe_ids/review_quotes_659_671.out`): no misquote.** 139 quoted strings of 8 characters or more, 133 found in the extract's sentences. The other 6 are no document's words: four entries of the digest as it prints them ("1.2 GW (2024-08-01)" in C940-662, three entries with form, filer and state in C940-663, C940-665 and C940-666 whose lines stand in `runs/c940/probe_ids/listed_kinds_digest.out`) and two lines of the key lookup ("on no list" and the eye read 394 line in C940-666, the eye read 398 line in C940-670), each checked against its file when the item was written.
+- **C940-672, the quote probe over C940-659 to C940-671 (`runs/c940/probe_ids/review_quotes.py --first 659 --last 671`, `runs/c940/probe_ids/review_quotes_659_671.out`): no misquote.** 139 quoted strings of 8 characters or more, 133 found in the extract's sentences. The other 6 are no document's words: three entries of the digest as it prints them ("1.2 GW (2024-08-01)" in C940-662, and with form, filer and state "1.2 GW (2024-08-01 10-Q, AES Corp, no state)" in C940-663 and "19 GW (2026-11-05 8-K, Oncor Electric Delivery, TX)" in C940-665, whose lines stand in `runs/c940/probe_ids/listed_kinds_digest.out`) and three of the key lookup ("on no list" and the eye read 394 line in C940-666, the eye read 398 line in C940-670), each checked against its file when the item was written.
 
 ## 06:00 UTC
 
