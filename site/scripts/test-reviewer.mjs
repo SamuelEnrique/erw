@@ -15,6 +15,12 @@ const route = await import("../app/api/reviewer/route.ts");
 let n = 0;
 const test = async (name, f) => { await f(); n += 1; console.log(`ok   ${name}`); };
 
+// Chain 900 (session 21037): the links ended on Samuel's word of 18 December 2026 (EXPIRES is past). The tests of what
+// a link did while it worked run on a clock set one day before EXPIRES; the last test reads the real clock.
+const RealClock = globalThis.Date;
+const OPEN = RealClock.parse(rv.EXPIRES) - 86_400_000;
+globalThis.Date = class extends RealClock { constructor(...a) { super(...(a.length ? a : [OPEN])); } static now() { return OPEN; } };
+
 // the answers of next/server the proxy gives, stood in for (the alias loader's stub has json alone)
 const { NextResponse } = await import("next/server");
 const headers = () => { const m = new Map(); return { set: (k, v) => m.set(k, v), get: (k) => m.get(k) }; };
@@ -196,6 +202,18 @@ await test("/api/reviewer says whether the browser is a reviewer's, and names no
   assert.equal(JSON.stringify(yes).includes("reviewer-3"), false);
   env(false);
   assert.deepEqual(await ask(`${rv.REVIEWER_COOKIE}=${DIGESTS["reviewer-3"]}`), { reviewer: false });
+});
+
+await test("today the links have ended (Samuel's word of 18 December 2026): /r/<token> answers the in-review page, the cookie opens nothing", async () => {
+  globalThis.Date = RealClock;
+  env(true);
+  assert.equal(rv.expired(new Date()), true);
+  assert.equal(rv.secondsLeft(new Date()), 0);
+  for (const label of Object.keys(TOKENS)) {
+    assert.equal(await rv.reviewerOf(DIGESTS[label], process.env, new Date()), null, label);
+    assert.equal((await proxy.proxy(req(`/r/${TOKENS[label]}`))).kind, "rewrite", label);
+  }
+  for (const p of LISTED) assert.equal((await proxy.proxy(req(p, asReviewer()))).kind, "rewrite", p);
 });
 
 console.log(`\n${n} tests passed`);

@@ -120,7 +120,7 @@ class TheNodeTests(unittest.TestCase):
         r = subprocess.run([n, "--no-warnings", "--import", "./scripts/alias-register.mjs", "scripts/test-reviewer.mjs"],
                            cwd=SITE, capture_output=True, text=True, timeout=180)
         self.assertEqual(r.returncode, 0, (r.stdout + r.stderr)[-4000:])
-        self.assertIn("10 tests passed", r.stdout)   # session 12205: the held grids by query
+        self.assertIn("11 tests passed", r.stdout)   # session 12205: the held grids by query; chain 900: the links ended
 
     def test_the_caps_tests_pass(self):
         # session 12205 (chain 800, part B 6): lib/reviewercap.ts, with a stand-in for the database's counter

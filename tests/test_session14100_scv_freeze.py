@@ -62,8 +62,11 @@ class Freeze(unittest.TestCase):
         self.assertFalse(any(f.endswith((".json", ".csv", ".md")) for f in files))
 
     def test_the_last_day_is_the_reviewer_links_last_day(self):
+        # Chain 900 (session 21037), Samuel's word of 18 December 2026, 02:42 PST: "The links that we sent to the review
+        # committee should become obsolete (stop working)." The links end at a moment already past (the end of 17
+        # December); docs/reviews/scv-freeze-waivers.md holds his words for site/lib/reviewer.ts.
         with open(os.path.join(ROOT, "site", "lib", "reviewer.ts"), encoding="utf-8") as f:
-            self.assertIn('export const EXPIRES = "2026-12-20T23:59:59Z";', f.read())
+            self.assertIn('export const EXPIRES = "2026-12-17T23:59:59Z";', f.read())
         self.assertTrue(in_force(datetime.date(2026, 12, 20)))
         self.assertFalse(in_force(datetime.date(2026, 12, 21)))
 

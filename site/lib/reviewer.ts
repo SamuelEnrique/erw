@@ -18,8 +18,11 @@
 
 export const REVIEWER_COOKIE = "erw_reviewer";
 
-/** The last moment a reviewer link opens anything (UTC). After it every reviewer is shown the in-review page. */
-export const EXPIRES = "2026-12-20T23:59:59Z";
+/** The last moment a reviewer link opens anything (UTC). After it every reviewer is shown the in-review page.
+ * Chain 900 (session 21037), Samuel's word of 18 December 2026, 02:42 PST: "We were not selected to SCV. [...] The links
+ * that we sent to the review committee should become obsolete (stop working)." Until then the end of 20 December; now
+ * the end of 17 December, a moment already past when the change landed, so every link ends with the deploy. */
+export const EXPIRES = "2026-12-17T23:59:59Z";
 
 /** Limits other pages enforce for a reviewer (chain 805 enforces them on Thesis Builder and Ask). */
 export const THESIS_RUNS_PER_TOKEN = 2;
