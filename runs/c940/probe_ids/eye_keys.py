@@ -28,6 +28,47 @@ rows = {
 sentences = {}
 
 
+def sentence_of(t):
+    """The row's sentence from the extract, by its sha1, whitespace made single."""
+    slug = t["x_slug"]
+    if slug not in sentences:
+        sentences[slug] = {}
+        for line in open(f"runs/c925/extract/{slug}.jsonl", encoding="utf-8"):
+            rec = json.loads(line)
+            sentences[slug][hashlib.sha1(rec["sentence"].encode("utf-8")).hexdigest()] = rec["sentence"]
+    return re.sub(r"\s+", " ", sentences[slug].get(t["x_sentence_sha1"], ""))
+
+
+def figure_places(t, s):
+    """Each place the row's figure as written stands in s, not inside a longer number."""
+    # The figure as written may stand with or without a space before its unit ("500MW", C940-680's test),
+    # with a "+" after its value ("17+ GW", "130+ GW") and a footnote mark after its unit ("~2,100 MW2"),
+    # as C940-687's test found in 23 rows of eye reads 380 to 409.
+    fig = re.escape(t["x_value_as_written"].strip()) + r"\+? ?" + re.escape(t["x_unit_as_written"].strip())
+    return list(re.finditer(r"(?<![\d.,])" + fig, s))
+
+
+def words_at(t):
+    """Since C940-687: the words around each place the row's figure stands, up to three places.
+
+    Eye read 409's item first described Oncor's 24 GW of 6 August 2024 by the slide's "Current $24B
+    capital plan", the end of the printed line cut at 230 characters; the figure's own words,
+    "Includes 24 GW demand in the Permian Basin", came after the cut (C940-686). Eye read 404's slip
+    had the same cause (C940-679). This prints 90 characters before and 50 after each place, so a
+    row is read and described by its own figure's words whatever the cut.
+    """
+    s = sentence_of(t)
+    places = figure_places(t, s)
+    if not places:
+        return "   at: the figure as written is not in the sentence"
+    out = []
+    for m in places[:3]:
+        a, b = max(0, m.start() - 90), min(len(s), m.end() + 50)
+        out.append(("..." if a else "") + s[a:b] + ("..." if b < len(s) else ""))
+    more = f" (and {len(places) - 3} more places)" if len(places) > 3 else ""
+    return "   at: " + " || ".join(out) + more
+
+
 def own_status(t, written):
     """Since C940-680: on a slide that lists companies, the status the row's own figure carries.
 
@@ -38,19 +79,11 @@ def own_status(t, written):
     gives the first status after each place the figure as written stands, so the row's own status
     is printed whatever the cut. Other rows print nothing more.
     """
-    slug = t["x_slug"]
-    if slug not in sentences:
-        sentences[slug] = {}
-        for line in open(f"runs/c925/extract/{slug}.jsonl", encoding="utf-8"):
-            rec = json.loads(line)
-            sentences[slug][hashlib.sha1(rec["sentence"].encode("utf-8")).hexdigest()] = rec["sentence"]
-    s = re.sub(r"\s+", " ", sentences[slug].get(t["x_sentence_sha1"], ""))
+    s = sentence_of(t)
     if "Agreement Status:" not in s or not written:
         return ""
     found = []
-    # The figure as written may stand with or without a space before its unit ("500MW", C940-680's test).
-    fig = re.escape(t["x_value_as_written"].strip()) + r" ?" + re.escape(t["x_unit_as_written"].strip())
-    for m in re.finditer(r"(?<![\d.,])" + fig + r"(?![\d])", s):
+    for m in figure_places(t, s):
         st = re.search(r"Agreement Status: (.*?)(?= ✓| ▪|$)", s[m.end():])
         if st and st.group(1) not in found:
             found.append(st.group(1))
@@ -67,3 +100,4 @@ for n, k in enumerate(csv.DictReader(open(f"{eye}/kept_60_sample.csv", encoding=
     pattern = re.compile(r"(?:^- |^- [a-z]+: |covers: |; )" + re.escape(key), re.M)
     where = [p.split("\n", 1)[0] for p in parts if pattern.search(p)]
     print(f"K{n} {key} -> {'; '.join(where) if where else 'on no list'}{own_status(t, written)}")
+    print(words_at(t))

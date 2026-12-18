@@ -37,6 +37,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 06:21 UTC
+
+- **C940-687, mend: the key lookup prints the words around each kept row's figure (`runs/c940/probe_ids/eye_keys.py`; before: `eye_keys_before_c687.py`), tested: no verdict changed.** Twice in two hours a row was read or described by the end of its printed line, cut at 230 characters, and not by its own figure. Eye read 404's slip was one (C940-679). The other was C940-686's first description of Oncor's 24 GW of 6 August 2024, by the slide's "Current $24B capital plan", where the figure's own words, after the cut, are "Includes 24 GW demand in the Permian Basin". Under each row's line the lookup now prints "at:", 90 characters before and 50 after each place (up to three) where the row's figure as written stands in its sentence.
+  - Test, before and after over eye reads 380 to 409 (`keys_before_c687/`, `keys_after_c687/`, `keys_c687_check.out`): 30 files, 1,800 rows, one "at:" line each, and no row's key, list or own status line changed.
+  - The first after-run (`keys_c687_check_first.out`) found no figure for 23 rows: the sentence puts a "+" after the value ("17+ GW", "6.5+ GW", "130+ GW", "11+ GWs", "6+ GWs", "10+ GWs") or a footnote mark after the unit ("~2,100 MW2"). The mend allows both; the rerun finds every figure, and C940-680's statuses are the same.
+  - The words are a reading aid. They do not change the first pass's rule: a Known limit only where the key stands on a list.
+
 ## 06:19 UTC
 
 - **C940-686, eye read 409, drawn with `--fewest` (table138, seed 94409; `runs/c940/eye409/`), both sides read blind (`close.out`): no change.** Read in full first: the digest's five parts, all 60 kept rows (42 of companies with a listed limit) and the 4 dropped sentences of PSEG and Fortis, each with its date and document. Then the key lookup (`keys.out`), then the first pass.
