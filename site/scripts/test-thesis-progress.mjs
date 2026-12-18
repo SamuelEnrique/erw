@@ -121,16 +121,16 @@ await test("the showcase's runs are named once each, with their minutes, dollars
 
 // session 14000 (Samuel's word of 5 December 17:47 PST): transmission and interconnection software leaves a reviewer's
 // showcase and stays in the internal view; a reviewer cannot open it by its address either (isShowcase is false)
-await test("a reviewer's showcase leaves out transmission and interconnection software, the internal one keeps it", () => {
-  const T = "Transmission and interconnection software", id = "20261205T100847Z-aaea5a";
-  assert.ok(sc.showcaseFor(false).some((s) => s.niche === T && s.run_id === id));
+// chain 900 (session 21037), row AF1 of docs/state/after_freeze.md: the three reports kept for the internal view leave it
+// too (none cleared the bar), so both lists are empty and no reader opens any of the three as a finished report
+await test("no reader's showcase lists the three reports under the bar, the internal view's included", () => {
+  const ids = ["20261206T234951Z-b8277f", "20261206T235016Z-0dab26", "20261205T100847Z-aaea5a"];
   assert.deepEqual(sc.showcaseFor(false), sc.SHOWCASE);
+  assert.deepEqual(sc.SHOWCASE, []);
   const rev = sc.showcaseFor(true);
-  assert.ok(!rev.some((s) => s.niche === T || s.run_id === id));
   // session 14500 (the owner's word of 6 December: "three strong ones or fewer, never a weak third"): the list may be empty
   assert.ok(rev.length <= 3 && rev.every((s) => !s.internalOnly), "a reviewer sees three finished reports or fewer, none kept for the internal view");
-  assert.equal(sc.isShowcase(id, true), false);
-  assert.equal(sc.isShowcase(id, false), true);
+  for (const id of ids) for (const reviewer of [true, false]) assert.equal(sc.isShowcase(id, reviewer), false, id);
   const page = read("app", "thesis", "page.tsx");
   assert.match(page, /const showcase = showcaseFor\(viewer\.kind === "reviewer"\);/);
   assert.match(page, /<Cards selected=\{choice\.run\} list=\{showcase\} facts=\{facts\} reviewer=\{!internal\} \/>/);   // session 14502: each card's finding beside the list

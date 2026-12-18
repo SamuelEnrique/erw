@@ -72,7 +72,7 @@ export function marketReport() {
 export const MARKET_NEW = "fixture-market-new";
 export function marketReportNew() {
   const base = marketReport();
-  const drawn = base.trends.filter((t) => t.series).concat([{ ...base.trends[0], n: 5, title: "Fixture market trend 5", series: { ...base.trends[0].series, id: "eia:fixture:5" } }]).map((t, i) => ({ ...t, n: i + 1 }));
+  const drawn = base.trends.filter((t) => t.series).concat([{ ...base.trends[0], n: 5, title: "Fixture market trend 5", series: { ...base.trends[0].series, id: "eia:fixture:5", license: "public" } }])   // chain 900 (row AF3): a run that recorded its table's license.map((t, i) => ({ ...t, n: i + 1 }));
   return {
     ...base, niche: "fixture: a market run with the fields of 6 December", built: "2026-12-06T21:00:00Z",
     trends: drawn,

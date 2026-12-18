@@ -38,7 +38,6 @@ export const metadata: Metadata = { title: "Thesis Builder", robots: { index: fa
 export const dynamic = "force-dynamic";
 
 const STATUS: Record<string, string> = { queued: "Queued", running: "Running", done: "Done", failed: "Failed" };
-const PB: Record<string, string> = { received: "received", pending: "pending", none: "not asked" };
 const GAP = "cursor-help whitespace-nowrap border-b border-dotted border-muted text-[11px] italic text-muted";
 // session 14000 (look B, the mockup "Thesis"): the seven parts were a Fold under the title ("What a report covers",
 // HowItWorks); the mockup draws them as a table at the right, "What a report holds": the tab, its line and the kind of
@@ -79,7 +78,7 @@ function Runs({ runs, selected }: { runs: RunRow[]; selected: string | null }) {
         <thead>
           <tr className="sticky top-0 border-b border-rule bg-panel text-xs text-muted">
             <th className="py-1 pl-2 pr-3 text-left font-normal">Niche</th><th className="pr-3 text-left font-normal">Stage</th><th className="pr-3 text-left font-normal">Geography</th>
-            <th className="pr-3 text-left font-normal">Status</th><th className="pr-3 text-left font-normal">Requested</th><th className="pr-3 text-right font-normal">Companies</th><th className="pr-2 text-left font-normal">PitchBook</th>
+            <th className="pr-3 text-left font-normal">Status</th><th className="pr-3 text-left font-normal">Requested</th><th className="pr-2 text-right font-normal">Companies</th>
           </tr>
         </thead>
         <tbody>
@@ -93,8 +92,10 @@ function Runs({ runs, selected }: { runs: RunRow[]; selected: string | null }) {
                 <td className="pr-3 text-xs">{str(r?.geography)}</td>
                 <td className="whitespace-nowrap pr-3" title={status === "failed" ? str(r?.note) : undefined}>{STATUS[status] ?? status}</td>
                 <td className="whitespace-nowrap pr-3 text-xs tabular-nums text-muted">{whenWords(str(r?.requested_at))}</td>
-                <td className="pr-3 text-right tabular-nums">{status === "done" && typeof r?.companies === "number" ? r.companies : <span className={GAP} title={status === "failed" ? "The run failed." : "The run has not finished."} data-missing="not_held">{status === "failed" ? "none" : "not yet"}</span>}</td>
-                <td className="whitespace-nowrap pr-2 text-xs">{PB[str(r?.pitchbook)] ?? ""}</td>
+                {/* chain 900 (session 21037), row AF2 of docs/state/after_freeze.md: the count is the report's own Companies tab
+                    (migration 043, thesis_list); the PitchBook column is out of the table until a run holds an answer a
+                    reader may see (on 18 December none of 63 finished runs did, and 55 read "Companies 0") */}
+                <td className="pr-2 text-right tabular-nums">{status === "done" && typeof r?.companies === "number" ? r.companies : <span className={GAP} title={status === "failed" ? "The run failed." : "The run has not finished."} data-missing="not_held">{status === "failed" ? "none" : "not yet"}</span>}</td>
               </tr>
             ); })}
         </tbody>
