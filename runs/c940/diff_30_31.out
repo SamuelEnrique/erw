@@ -1,0 +1,13 @@
+gone 2 [('dte', 2)]
+  - dte 2025-11-07 2800 asked < new load >
+  - dte 2025-12-05 2800 asked < new load >
+new 1
+  + firstenergy 2024-11-08 2700 in study < large load studies estimated at >
+changed 7 [(('asked', 'in study'), 2), (('asked', 'in service'), 2), (('not stated', 'in service'), 2), (('asked', 'under agreement'), 1)]
+  ~ dominion 2024-03-01 8500 asked -> in study detailed engineering | the company's
+  ~ dte 2026-04-30 1000 asked -> under agreement submitted energy contracts | the company's
+  ~ firstenergy 2024-11-08 8800 asked -> in study large load studies | the company's
+  ~ firstenergy 2024-11-08 160 asked -> in service Data Center Peak load | the company's
+  ~ firstenergy 2024-11-08 160 not stated -> in service Data Center Peak load | the company's
+  ~ firstenergy 2024-11-08 70 not stated -> in service Data Center Peak load | the company's
+  ~ firstenergy 2024-11-08 30 asked -> in service Data Center Peak load | the company's

@@ -1,0 +1,103 @@
+34 Counter({'under agreement': 14, 'asked': 11, 'not stated': 6, 'in service': 3})
+C1 2022-10-27 200 [200] not stated stage=[]() kind=not data centers (the words after it: Ma | 11755/tm2229022d1_ex99-2.htm
+   W: Hemlock Semiconductor Electric Gas Combined 2022 New Load Gotion New & Expanding Load YTD 2022 ~200 MW >80 agreements Gotion Global EV Battery Manufacturer ~ $2,400M investment >2,000 jo
+
+C2 2023-02-02 230 [230] not stated stage=[]() kind=large load; data centers not named in th | 009563/tm235219d1_ex99-2.htm
+   W: MISO market • 230 MW of incremental load, adding ~6.3K jobs and >$8B of investment in MI • 5 - yr goal t
+
+C3 2024-02-01 360 [360] not stated stage=[]() kind=large load; data centers not named in th | 009113/tm244795d1_ex99-2.htm
+   W: MISO market • ~360 MW of incremental load, adding ~5K jobs and $6B of investment in MI • Ensured resource
+
+C4 2024-10-31 230 [230] under agreement stage=[contracted](the sentence) kind=data centers (the words before it) | 12839/tm2427163d1_ex99-2.htm
+   W: nvestment ~175 jobs Ford Blue Oval Battery Park ~ $2,600M investment ~1,700 jobs Large Data Center Expansion ~230 MW contracted Gotion $2,400M investment >2,000 jobs Benteler Automotiv e Battery compo
+
+C5 2024-10-31 1350 [1,350] under agreement stage=[contracted loa](the sentence) kind=data centers and other load (the words b | 12839/tm2427163d1_ex99-2.htm
+   W: Military & civil security $75M investment ~70 jobs a Contracted Load (MW) Data Center Manufacturing All Other 1,350 MW cumulative contracted load since 2015 a 126 75 105 45 101 69 359 127 343 Presenta
+
+C6 2025-02-06 360 [360] not stated stage=[]() kind=large load; data centers not named in th | 009870/tm255658d1_ex99-1.htm
+   W: We also landed over 360 megawatts of new load through our economic development efforts, bringing jobs, and inv
+
+C7 2025-02-06 230 [230] under agreement stage=[contracted](the sentence) kind=large load; the sentence names data cent | 009870/tm255658d1_ex99-2.htm
+   W: Battery component production $105M investment ~170 jobs Corewell Health ~$ 80 M investment ~ 240 jobs Switch ~230 MW contracted Economic Development (MW) Historical Contracted Load '16 - '24 5-year Pl
+
+C8 2025-02-06 360 [360] not stated stage=[]() kind=large load; data centers not named in th | 009870/tm255658d1_ex99-2.htm
+   W: MISO market • >360 MW of incremental load, adding ~4K jobs and $5.3B of investment in MI - Top Utility fo
+
+C9 2025-04-24 230 [230] under agreement stage=[contracted](the sentence) kind=large load; the sentence names data cent | 38300/tm2513034d1_ex99-2.htm
+   W: Battery component production $105M investment ~170 jobs Corewell Health ~$ 80 M investment ~ 240 jobs Switch ~230 MW contracted Economic Development (MW) Historical Contracted Load '16 - '24 5-year Pl
+
+C10 2025-07-31 1000 [1] under agreement stage=[reached an agreement](the sentence) kind=data centers (the words before it) | 72445/tm2522139d1_ex99-1.htm
+   W:  also pleased to announce we have reached an agreement with a new data center, which is expected to add up to 1 gigawatt of load growth in our service territory, along with additional economic benefit
+
+C11 2025-07-31 230 [230] under agreement stage=[contracted](the sentence) kind=large load; the sentence names data cent | 72445/tm2522139d1_ex99-2.htm
+   W: ve Battery component production $105M investment ~170 jobs Corewell Health ~$80M investment ~240 jobs Switch ~230 MW contracted Economic Development (MW) Historical Contracted Load '16 - '24 5-year Pl
+
+C12 2025-07-31 1000 [1] under agreement stage=[Reached agreement](the sentence) kind=data centers (the words before it, neare | 72445/tm2522139d1_ex99-2.htm
+   W: Military & civil security $75M investment ~70 jobs Northland Corporation High - end appliance products $21M investment ~200 jobs Hemlock Semiconductor ~$375M investment ~175 jobs Ford Blue Oval B
+
+C13 2025-07-31 9000 [9] asked stage=[pipeline](the sentence) kind=data centers (the words after it) | 72445/tm2522139d1_ex99-2.htm
+   W: x Economic development • 2% to 3% long - term annual sales growth with upward pressure from growing demand • ~9 GW pipeline opportunity, including data centers x and episodic cost savings • ~$70M savi
+
+C14 2025-10-30 1000 [1] under agreement stage=[reached an agreement](the sentence) kind=data centers (the words before it) | 15625000077/cms-20250930.htm
+   W: • reached an agreement with a new data center expected to add up to 1 GW of incremental load growth in our service territory, supporting long-term sales growt
+
+C15 2025-10-30 100 [100] under agreement stage=[signed ](the sentence) kind=large load; the sentence names data cent | 03975/tm2529773d1_ex99-2.htm
+   W: ied Hemlock Semi - conductor Switch Data Center Ford Blue Oval (In Plan) 900 MW Corning Inc. ~450 MW a Online 100 MW signed YTD 100 MW signed YTD Announced on Q2 Call Presentation endnotes are include
+
+C16 2025-10-30 450 [450] in service stage=[ a Online](the sentence) kind=large load; the sentence names data cent | 03975/tm2529773d1_ex99-2.htm
+   W:  1 - 2 GW Qualified Hemlock Semi - conductor Switch Data Center Ford Blue Oval (In Plan) 900 MW Corning Inc. ~450 MW a Online 100 MW signed YTD 100 MW signed YTD Announced on Q2 Call Presentation endn
+
+C17 2025-10-30 900 [900] asked stage=[Pipeline](the figure before it) kind=data centers (the words before it) | 03975/tm2529773d1_ex99-2.htm
+   W: es 4 - 5 GW 1½ - 2 GW 1 - 2 GW Qualified Hemlock Semi - conductor Switch Data Center Ford Blue Oval (In Plan) 900 MW Corning Inc. ~450 MW a Online 100 MW signed YTD 100 MW signed YTD Announced on Q2 C
+
+C18 2025-10-30 2000 [2] asked stage=[Pipeline](the figure before it) kind=data centers (the words after it) | 03975/tm2529773d1_ex99-2.htm
+   W:  affordability. 9 GW Pipeline Data Centers Manufacturing Semi - conductor Advanced Final Stages 4 - 5 GW 1½ - 2 GW 1 - 2 GW Qualified Hemlock Semi - conductor Switch Data Center Ford Blue Oval (In Pla
+
+C19 2025-10-30 5000 [5] asked stage=[Pipeline](the figure before it) kind=data centers and other load (the words b | 03975/tm2529773d1_ex99-2.htm
+   W: 5 Expansive Economic Development Efforts . . . . . . drive diversified growth across Michi
+
+C20 2025-10-30 9000 [9] asked stage=[Pipeline](the sentence) kind=data centers and other load (the words a | 03975/tm2529773d1_ex99-2.htm
+   W: mic Development Efforts . . . . . . drive diversified growth across Michigan while maintaining affordability. 9 GW Pipeline Data Centers Manufacturing Semi - conductor Advanced Final Stages 4 - 5 GW 1
+
+C21 2026-02-10 1000 [1] under agreement stage=[reached an agreement](the sentence) kind=data centers (the words before it) | 15626000004/cms-20251231.htm
+   W: • reached an agreement with a new data center expected to add more than 1 GW of incremental load growth in our service territory, supporting long-term sales growt
+
+C22 2026-04-28 1000 [1] under agreement stage=[reached an agreement](the sentence) kind=data centers (the words before it) | 15626000024/cms-20260331.htm
+   W: • reached an agreement with a new data center expected to add more than 1 GW of incremental load growth in our service territory, supporting long-term sales growt
+
+C23 2026-04-28 100 [100] under agreement stage=[signed ](the sentence) kind=large load; the sentence names data cent | 49718/tm2612873d1_ex99-2.htm
+   W: Hemlock Semi - conductor Switch Data Center Ford Blue Oval (2% - 3%/ yr a ) Corning Inc. ~660 MW b ~100 MW b signed in 2025 450 MW Online b ~110 MW b signed YTD Sales Growth Cities on the Ri
+
+C24 2026-04-28 110 [110] under agreement stage=[signed ](the sentence) kind=large load; the sentence names data cent | 49718/tm2612873d1_ex99-2.htm
+   W:  Data Center Ford Blue Oval (2% - 3%/ yr a ) Corning Inc. ~660 MW b ~100 MW b signed in 2025 450 MW Online b ~110 MW b signed YTD Sales Growth Cities on the Rise : #1 Grand Rapids, MI - as ranked by L
+
+C25 2026-04-28 450 [450] in service stage=[ Online](the sentence) kind=large load; the sentence names data cent | 49718/tm2612873d1_ex99-2.htm
+   W:  conductor Switch Data Center Ford Blue Oval (2% - 3%/ yr a ) Corning Inc. ~660 MW b ~100 MW b signed in 2025 450 MW Online b ~110 MW b signed YTD Sales Growth Cities on the Rise : #1 Grand Rapids, MI
+
+C26 2026-04-28 660 [660] not stated stage=[]() kind=data centers (the words before it) | 49718/tm2612873d1_ex99-2.htm
+   W: Hemlock Semi - conductor Switch Data Center Ford Blue Oval (2% - 3%/ yr a ) Corning Inc. ~660 MW b ~100 MW b signed in 2025 450 MW Online b ~110 MW b signed YTD Sales Growth Cities
+
+C27 2026-04-28 2000 [2] asked stage=[Pipeline](the figure before it) kind=data centers and other load (the words b | 49718/tm2612873d1_ex99-2.htm
+   W: ine . . . . . . drives numerous benefits. ~9 GW Pipeline Semi - conductor Advanced Final Stages 4 - 5 GW 1½ - 2 GW Qualified Data Centers Manufacturing ~1 - 2 GW • +1 GW of new load reduces the averag
+
+C28 2026-04-28 5000 [5] asked stage=[Pipeline](the figure before it) kind=large load; the sentence names data cent | 49718/tm2612873d1_ex99-2.htm
+   W: ment Pipeline . . . . . . drives numerous benefits. ~9 GW Pipeline Semi - conductor Advanced Final Stages 4 - 5 GW 1½ - 2 GW Qualified Data Centers Manufacturing ~1 - 2 GW • +1 GW of new load reduces 
+
+C29 2026-04-28 9000 [9] asked stage=[Pipeline](the sentence) kind=large load; the sentence names data cent | 49718/tm2612873d1_ex99-2.htm
+   W: 8 Economic Development Pipeline . . . . . . drives numerous benefits. ~9 GW Pipeline Semi - conductor Advanced Final Stages 4 - 5 GW 1½ - 2 GW Qualified Data Cen
+
+C30 2026-07-28 1000 [1] under agreement stage=[reached an agreement](the sentence) kind=data centers (the words before it) | 15626000028/cms-20260630.htm
+   W: • reached an agreement under Consumers' large-load tariff with a new data center expected to add more than 1 GW of incremental load growth in our service territory, supporting long-term sales growt
+
+C31 2026-07-28 2000 [2] asked stage=[Pipeline](the figure before it) kind=data centers and other load (the words b | 87288/tm2621427d1_ex99-2.htm
+   W: ine . . . . . . drives numerous benefits. ~9 GW Pipeline Semi - conductor Advanced Final Stages 4 - 5 GW 1½ - 2 GW Qualified Data Centers Manufacturing ~1 - 2 GW • +1 GW of new load reduces the averag
+
+C32 2026-07-28 5000 [5] asked stage=[Pipeline](the figure before it) kind=large load; the sentence names data cent | 87288/tm2621427d1_ex99-2.htm
+   W: 5 Economic Development Pipeline . . . . . . drives numerous benefits. ~9 GW Pipeline Semi 
+
+C33 2026-07-28 9000 [9] asked stage=[Pipeline](the sentence) kind=large load; the sentence names data cent | 87288/tm2621427d1_ex99-2.htm
+   W: 5 Economic Development Pipeline . . . . . . drives numerous benefits. ~9 GW Pipeline Semi - conductor Advanced Final Stages 4 - 5 GW 1½ - 2 GW Qualified Data Cen
+
+C34 2026-10-27 450 [450] in service stage=[ Onlineb](the sentence) kind=data centers (the words before it) | 18972/tm2628313d1_ex99-2.htm
+   W:  Hemlock Semi-conductor Switch Data Center Ford Blue Oval (2% - 3%/yra ) Corning Inc. ~100 MWb signed in 2025 450 MW Onlineb ~195 MWb signed YTD Sales Growth U.S.
+

@@ -1,0 +1,55 @@
+# Chain 925: every figure of docs/reviews/review-2026-12-15-large-load.md, counted again by runs/c925/review_counts.py from the files named in 'how'.
+figure,value,how
+parents in the list,52,rows of docs/state/c925/utility_list.csv
+investor-owned operating companies in EIA-861 2025,144,rows of docs/state/c925/operating_companies.csv
+operating companies with an SEC-filing parent,119,operating_companies.csv rows whose utility number has a slug in runs/c925/parents.csv
+operating companies with no SEC-filing parent known,25,the rest
+their retail MWh 2025,27151411,"sum of mwh of those rows (a count for the list, not a figure of the dataset)"
+parents already read in part by chain 900,33,utility_list.csv rows with chain900_read
+filings in the work list,1575,rows of runs/c925/filings_worklist.csv
+"filings in the work list, form 10-K",169,by form
+"filings in the work list, form 10-Q",509,by form
+"filings in the work list, form 20-F",3,by form
+"filings in the work list, form 40-F",3,by form
+"filings in the work list, form 8-K",891,by form
+operating companies that file apart from their parent,12,rows of runs/c925/registrants.csv
+filings of those operating companies in the work list,134,work list rows whose cik is in registrants.csv
+"filings in the work list, kind earnings",513,by kind (periodic; earnings: 8-K Item 2.02; fd: 8-K Item 7.01)
+"filings in the work list, kind fd",378,by kind (periodic; earnings: 8-K Item 2.02; fd: 8-K Item 7.01)
+"filings in the work list, kind periodic",684,by kind (periodic; earnings: 8-K Item 2.02; fd: 8-K Item 7.01)
+parents with nothing in the work list,2,parents of the list with no row in the work list
+parents with no earnings 8-K since 2024,11,parents of the list with no earnings row in the work list
+CIKs whose SEC name differed from the name written (removed),1,"Central Hudson's 17797 named DUKE ENERGY PROGRESS (runs/c925/check_ciks.out of the first run, commit 074773aa4)"
+table rows,179,rows of runs\c925\table_c900only/large_load_utility_filings.csv
+"table rows, status asked",71,by status
+"table rows, status in study",12,by status
+"table rows, status not stated",12,by status
+"table rows, status under agreement",84,by status
+"table rows, reader runs/c900/sec_pipe/exelon_pipeline.py",29,by x_reader's first word
+"table rows, reader runs/c900/sec_pipe/fe_pipeline.py",134,by x_reader's first word
+"table rows, reader runs/c900/sec_pipe/nwe_requests.py's",16,by x_reader's first word
+table rows found again: yes,179,x_found_again == yes
+table rows found again: no,0,x_found_again starts with no
+"parents, coverage state not read",49,coverage.csv by state
+"parents, coverage state rows",3,coverage.csv by state
+figures not taken,78,rows of not_taken.csv
+figures not taken: a total of two stages (the deck's),72,"by reason, the words before the colon"
+figures not taken: not MW (chain 900's reader),6,"by reason, the words before the colon"
+development sentences (chain 900's printed passages and the research pass's quotes),155,lines of runs/c925/dev/*.jsonl
+development parents,20,slugs in runs/c925/dev/
+development rows,219,rows of runs/c925/dev_rows.csv
+development rows' parents,16,x_slug values of dev_rows.csv
+development rows found again,219,x_found_again == yes
+utilities whose 10-Q or release passages the research pass quoted with a figure,14,utility values of docs/research/large_load/utilities_2026-11-26.csv with an SEC passage naming MW or GW
+tests passed,26,runs/c925/test_rows.out (pytest of the two c925 test files)
+interim table rows,203,rows of runs/c925/table_interim/large_load_utility_filings.csv
+interim rows from quoted passages,24,x_reader names the passages
+interim rows from quoted passages: parents,10,their x_slug values
+"interim rows from quoted passages, status asked",8,by status
+"interim rows from quoted passages, status in service",2,by status
+"interim rows from quoted passages, status in study",1,by status
+"interim rows from quoted passages, status not stated",2,by status
+"interim rows from quoted passages, status under agreement",11,by status
+state commissions with a docket source held,10,"warehouse/metadata/sources.csv rows ending ':dockets', FERC's left out"
+of them paused,1,publisher in paused_sources.csv
+of them not paused whose verdict is 'needs written permission',3,license_verdicts.csv verdict by publisher

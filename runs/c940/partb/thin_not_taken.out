@@ -1,0 +1,7 @@
+['slug', 'filed', 'doc_url', 'figure', 'why']
+== bhe 10 [('not load: solar', 3), ('not load: renewable', 2), ('not load: battery', 2), ('not load: generation', 2), ('a threshold, not load', 1)]
+== oge 22 [('a threshold, not load', 22)]
+== xcel 89 [('an earlier value the filing compares with', 24), ('no load word beside the figure', 18), ('a threshold, not load', 17), ('not load: resources', 12), ('not load: nameplate', 6), ('not load: RFP', 6), ('not load: renewable', 3), ('not load: resource', 3)]
+== entergy 10 [('not load: resources', 10)]
+== duke 1 [('not load: storage', 1)]
+== cleco 0 []

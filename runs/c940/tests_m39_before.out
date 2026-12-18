@@ -1,0 +1,22 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_ TestMendThirtyNine.test_a_panels_state_overrides_a_company_named_elsewhere __
+
+self = <test_session26020_c940_mend13.TestMendThirtyNine testMethod=test_a_panels_state_overrides_a_company_named_elsewhere>
+
+    def test_a_panels_state_overrides_a_company_named_elsewhere(self):  # Exelon's slides of 1 August 2024
+        r, _ = read(find("exelon", "Three 115/13kV substations accommodating 100 MWs", filed="2024-08-01"))
+>       self.assertEqual((r["100"]["parties"], r["100"]["x_utility_basis"]), ("Exelon Corp", "the parent"))
+E       AssertionError: Tuples differ: ('Commonwealth Edison Co', 'named') != ('Exelon Corp', 'the parent')
+E       
+E       First differing element 0:
+E       'Commonwealth Edison Co'
+E       'Exelon Corp'
+E       
+E       - ('Commonwealth Edison Co', 'named')
+E       + ('Exelon Corp', 'the parent')
+
+tests\test_session26020_c940_mend13.py:430: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtyNine::test_a_panels_state_overrides_a_company_named_elsewhere
+1 failed, 72 deselected in 0.29s

@@ -1,0 +1,21 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_________ TestMendFiftyNine.test_beyond_a_forecast_year_names_no_year _________
+
+self = <test_session26020_c940_mend13.TestMendFiftyNine testMethod=test_beyond_a_forecast_year_names_no_year>
+
+    def test_beyond_a_forecast_year_names_no_year(self):  # FirstEnergy's deck of 30 July 2025
+        import importlib.util
+        root = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+        spec = importlib.util.spec_from_file_location("c925_build_table_m59", os.path.join(root, "runs", "c925", "build_table.py"))
+        m = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(m)
+        rows, _ = m.fe_rows({})
+        got = {(r["mw"], r["x_service_year"], r["x_service_date_words"]) for r in rows if r["event_date"] == "2025-07-30"}
+>       self.assertIn(("11130", "", "beyond 2029F"), got)
+E       AssertionError: ('11130', '', 'beyond 2029F') not found in {('2695', '2029', '2029F'), ('6115', '2029', '2029F'), ('11130', '2029', '2029F'), ('2190', '2029', '2029F')}
+
+tests\test_session26020_c940_mend13.py:601: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendFiftyNine::test_beyond_a_forecast_year_names_no_year
+1 failed, 103 deselected in 0.28s

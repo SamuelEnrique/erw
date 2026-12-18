@@ -1,0 +1,69 @@
+34 rows, 34 groups, Counter({'asked': 17, 'under agreement': 9, 'not stated': 8})
+G1 mw=2000 asked stage=[eligible](the figure before it) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-10-27']
+   W: Amount of load allocated to studied load projects is expected to be determined by ERCOT in April 2027 and may be less than the load amounts eligible (2) Submitted projects eligible for base load in Batch Zer
+G2 mw=2000 asked stage=[submitted](the sentence) st=TX date=[] kind=large load; the text read before it names dat x1 ['2026-10-27']
+   W: Houston Electric estimates that 10 gigawatts of its previously submitted base load demand and approximately two gigawatts of its previously submitted studied load demand remain as part of ERCOT's Batch Zero process.
+G3 mw=2500 under agreement stage=[Under Construction](the sentence) st= date=[] kind=large load; the sentence names data centers x1 ['2026-02-19']
+   W: s Diverse Economic Growth(1) Accelerating and increasing demand across diversified industries ~5GW Firmly Committed(2) ~2.5GW Under Construction 7.5GWs 50% load growth Now expected TWO years faster than initial forecast Data cente
+G4 mw=3000 asked stage=[eligible](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-07-28']
+   W: | CenterPoint Energy | 4 2027 2028 2029 2030 2031 ESTIMATED CUMULATIVE ENERGIZATION BY YEAR Batch Zero eligible submissions(1) CATEGORY MIX Share of ERC
+G5 mw=3000 not stated stage=[]() st= date=[] kind=large load; data centers not named in the sen x1 ['2026-10-27']
+   W: | CenterPoint Energy | 12 2027 2028 2029 2030 ESTIMATED CUMULATIVE ENERGIZATION BY YEAR Expected Batch Zero large load demand(1) ~3 GWs ~8 GWs ~11GWs ~12
+G6 mw=3500 under agreement stage=[under construction](the sentence) st= date=[] kind=large load; the sentence names data centers x1 ['2026-04-23']
+   W:  data center load forecast, now expecting to energize 8 gigawatts of projects in the Greater Houston area by 2029, with 3.5 gigawatts already under construction.
+G7 mw=4000 asked stage=[Eligible](the figure before it) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-07-28']
+   W: | CenterPoint Energy | 4 2027 2028 2029 2030 2031 ESTIMATED CUMULATIVE ENERGIZATION BY YEAR Batch Zero eligible submissions(1) CATEGO
+G8 mw=4200 under agreement stage=[Committed](the sentence) st= date=[in 2029] kind=large load; the sentence names data centers x1 ['2026-04-23']
+   W:  Manufacturing ~2.5GWs Under construction ~3.5GWs Under construction ~5GWs Energized by 2029 ~4.5GWs Energized by 2029 ~4.2GWs Energized in 2029+ 4Q 2025 1Q 2026 Firmly Committed Large Industrial Load(2) ~12.2GWs ~7.5GWs 8GWs of d
+G9 mw=5000 asked stage=[Eligible](the figure before it) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-10-27']
+   W: CATEGORY MIX Share of Batch Zero submissions 55% 15% 30% Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~2 GWs Incremental Demand(4) ~5 GWs +2
+G10 mw=5000 under agreement stage=[Committed](the sentence) st= date=[] kind=large load; the sentence names data centers x1 ['2026-02-19']
+   W: ergy | 6 Serving Houston's Diverse Economic Growth(1) Accelerating and increasing demand across diversified industries ~5GW Firmly Committed(2) ~2.5GW Under Construction 7.5GWs 50% load growth Now expected TWO years faster than in
+G11 mw=7500 under agreement stage=[Committed](the figure before it) st= date=[] kind=large load; the sentence names data centers x1 ['2026-04-23']
+   W: 4.5GWs Energized by 2029 ~4.2GWs Energized in 2029+ 4Q 2025 1Q 2026 Firmly Committed Large Industrial Load(2) ~12.2GWs ~7.5GWs 8GWs of data center load expected to be energized by 2029
+G12 mw=7500 under agreement stage=[Under Construction](the figure before it) st= date=[] kind=data centers (the words after it) x1 ['2026-02-19']
+   W: (1) Accelerating and increasing demand across diversified industries ~5GW Firmly Committed(2) ~2.5GW Under Construction 7.5GWs 50% load growth Now expected TWO years faster than initial forecast Data center load expected to be ene
+G13 mw=8000 not stated stage=[]() st= date=[] kind=large load; data centers not named in the sen x1 ['2026-10-27']
+   W: | CenterPoint Energy | 12 2027 2028 2029 2030 ESTIMATED CUMULATIVE ENERGIZATION BY YEAR Expected Batch Zero large load demand(1) ~3 GWs ~8 GWs ~
+G14 mw=8000 not stated stage=[]() st= date=[by 2029] kind=data centers (the words after it) x1 ['2026-04-23']
+   W: Energized by 2029 ~4.2GWs Energized in 2029+ 4Q 2025 1Q 2026 Firmly Committed Large Industrial Load(2) ~12.2GWs ~7.5GWs 8GWs of data center load expected to be energized by 2029
+G15 mw=8000 not stated stage=[]() st=TX date=[by 2029] kind=data centers (the words after it) x1 ['2026-04-23']
+   W: | · | Announces 12.2 gigawatts of firmly committed industrial load at Houston Electric, expecting 8 gigawatts of data center load to be energized by 2029 |
+G16 mw=10000 asked stage=[Eligible](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-10-27']
+   W: CATEGORY MIX Share of Batch Zero submissions 55% 15% 30% Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~2 GWs Incremental Demand(4) ~5 GWs +2 GWs Distribution & lower voltage tran
+G17 mw=10000 asked stage=[Eligible](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-07-28']
+   W:  ~9 GWs ~11GWs ~13GWs ~55% Base load represents the largest share of submissions. 55% 25% 20% Eligible as Base Load(2) ~10GWs Eligible as Studied Load(3) ~4 GWs Incremental Demand(4) ~3 GWs Increasing and Accelerating Demand Batch
+G18 mw=10000 asked stage=[submitted](the sentence) st=TX date=[] kind=large load; the text read before it names dat x1 ['2026-10-27']
+   W: Houston Electric estimates that 10 gigawatts of its previously submitted base load demand and approximately two gigawatts of its previously su
+G19 mw=10000 not stated stage=[]() st= date=[by the end of 2029] kind=large load; data centers not named in the sen x1 ['2026-02-19']
+   W: Today, we're updating our projections that we will deliver 10 gigawatts of new load by the end of 2029, two full years ahead of our previous forecasts.
+G20 mw=10000 not stated stage=[]() st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-04-23']
+   W:  Sustained growth in Houston and cost discipline has kept rate increases below peers and inflation for over a decade(4) 10 gigawatts of new industrial load will provide ~$4 billion in anticipated savings for Texas residential & co
+G21 mw=11000 not stated stage=[]() st= date=[] kind=large load; data centers not named in the sen x1 ['2026-10-27']
+   W: 2 2027 2028 2029 2030 ESTIMATED CUMULATIVE ENERGIZATION BY YEAR Expected Batch Zero large load demand(1) ~3 GWs ~8 GWs ~11GWs ~12GWs Increasing and Accelerating Demand Expected Batch Zero demand would represent more than a 55% inc
+G22 mw=12000 asked stage=[eligible](the figure before it) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-10-27']
+   W: or base load or studied load but could be considered in future batches (5) 2030E load growth totals 14 GWs comprised of 12 GWs of Batch Zero demand plus 2 GWs of distribution-level and lower (<75MW) transmission demand growth
+G23 mw=12000 under agreement stage=[committed](the sentence) st= date=[] kind=data centers and other load (the words after  x1 ['2026-04-23']
+   W: CenterPoint announced more than 12 gigawatts of firmly committed industrial load and increased its data center load forecast, now expecting to
+G24 mw=12200 under agreement stage=[Committed](the figure before it) st= date=[] kind=large load; the sentence names data centers x1 ['2026-04-23']
+   W: by 2029 ~4.5GWs Energized by 2029 ~4.2GWs Energized in 2029+ 4Q 2025 1Q 2026 Firmly Committed Large Industrial Load(2) ~12.2GWs ~7.5GWs 8GWs of data center load expected to be energized by 2029
+G25 mw=12200 under agreement stage=[committed](the sentence) st=TX date=[] kind=large load; the sentence names data centers x1 ['2026-04-23']
+   W: | · | Announces 12.2 gigawatts of firmly committed industrial load at Houston Electric, expecting 8 gigawatts of data center l
+G26 mw=13000 asked stage=[Eligible](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-07-28']
+   W: E ENERGIZATION BY YEAR Batch Zero eligible submissions(1) CATEGORY MIX Share of ERCOT submissions ~3 GWs ~9 GWs ~11GWs ~13GWs ~55% Base load represents the largest share of submissions. 55% 25% 20% Eligible as Base Load(2) ~10GWs 
+G27 mw=14000 asked stage=[eligible](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-07-28']
+   W: d that it submitted over 17 gigawatts of large load projects through ERCOT's Batch Zero process, of which approximately 14 gigawatts are expected to be eligible as base load or studied load.
+G28 mw=14000 asked stage=[potential](the sentence) st=TX date=[] kind=large load; the text read before it names dat x1 ['2026-07-28']
+   W: Houston Electric estimates that approximately 14 gigawatts of its potential large-load customers are eligible to be considered part of ERCOT's Batch Zero pr
+G29 mw=14000 asked stage=[requests](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-07-28']
+   W: efers to capital investment opportunities through 2035 outside of 10-year capital plan from 2026-2035 4 (1) Represents ~14 GWs of new large load requests expected to be eligible for base load or studied load compared to Houston El
+G30 mw=14000 asked stage=[submitted](the sentence) st=TX date=[] kind=large load; the text read before it names dat x1 ['2026-10-27']
+   W: Houston Electric originally submitted approximately 14 gigawatts of demand related to its potential large-load customers as part of ERCOT's Batch Zero process, wh
+G31 mw=14000 not stated stage=[]() st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-10-27']
+   W: ted to be eligible for base load or studied load but could be considered in future batches (5) 2030E load growth totals 14 GWs comprised of 12 GWs of Batch Zero demand plus 2 GWs of distribution-level and lower (<75MW) transmissio
+G32 mw=17000 asked stage=[submitted](the sentence) st=TX date=[] kind=large load; data centers not named in the sen x1 ['2026-07-28']
+   W: The company also announced that it submitted over 17 gigawatts of large load projects through ERCOT's Batch Zero process, of which approximately 14 gigawatts ar
+G33 mw=57000 asked stage=[requests](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-09-29']
+   W: W ~31GW ~42GW - 10 20 30 40 50 60 Current Peak Load '31E Peak Load '35E Peak Load Interconnection requests now stand at 57GWs and increased over 40% in 2025 alone (2) ~50% increase Doubling by mid-2030s
+G34 mw=60000 asked stage=[requests](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-10-23']
+   W: Refining & Exports ~21GW ~31GW ~42GW Current Peak Load '31E Peak Load '35E Peak Load Interconnection requests of nearly 60GWs and increased by ~50% in 2025 alone (2) ~50% increase Doubling by mid-2030s

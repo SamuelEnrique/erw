@@ -1,0 +1,60 @@
+...............F......FF................................................ [100%]
+================================== FAILURES ===================================
+_______________ TestRows.test_ppl_three_stages_in_one_sentence ________________
+
+self = <test_session24105_c925_rows.TestRows testMethod=test_ppl_three_stages_in_one_sentence>
+
+    def test_ppl_three_stages_in_one_sentence(self):
+        r, _ = rows("ppl", "Pennsylvania In Pennsylvania, PPL Electric Utilities' data center pipeline grew for the 11 th consecutive quarter to "
+                           "approximately 35.3 GW in advanced stages of planning, including 11.4 GW under signed electric service agreements "
+                           "and 8.5 GW under construction.")
+>       self.assertEqual((r["35.3"]["mw"], r["35.3"]["status"], r["35.3"]["x_qualifier"]), ("35300", "asked", "approximately"))
+                          ^^^^^^^^^
+E       KeyError: '35.3'
+
+tests\test_session24105_c925_rows.py:29: KeyError
+_________________ TestRows.test_uncommitted_is_not_committed __________________
+
+self = <test_session24105_c925_rows.TestRows testMethod=test_uncommitted_is_not_committed>
+
+    def test_uncommitted_is_not_committed(self):
+        r, _ = rows("pinnacle", "System Peak ~20GW Uncommitted Load Opportunity")
+>       self.assertEqual(r["20"]["status"], "asked")
+                         ^^^^^^^
+E       KeyError: '20'
+
+tests\test_session24105_c925_rows.py:67: KeyError
+_______________________ TestTable.test_readers_together _______________________
+
+self = <test_session24115_c925_table.TestTable testMethod=test_readers_together>
+
+    def test_readers_together(self):
+        t, cov, nt = self.run_main("--pge", self.pge)
+        by = lambda s: [r for r in t if r["x_slug"] == s]
+        # chain 900's three readers: 179 rows as on 15 December (FirstEnergy's totals and Exelon's percent left out)
+        self.assertEqual(len(by("exelon")) + len(by("firstenergy")) + len(by("northwestern")), 179)
+        # the generic reader: PPL's three stages, one row each, never a sum
+>       self.assertEqual(sorted((r["mw"], r["status"]) for r in by("ppl")),
+                         [("11400", "under agreement"), ("35300", "asked"), ("8500", "under agreement")])
+E       AssertionError: Lists differ: [('11400', 'under agreement'), ('8500', 'under agreement')] != [('11400', 'under agreement'), ('35300', 'asked'), ('8500', 'under agreement')]
+E       
+E       First differing element 1:
+E       ('8500', 'under agreement')
+E       ('35300', 'asked')
+E       
+E       Second list contains 1 additional elements.
+E       First extra element 2:
+E       ('8500', 'under agreement')
+E       
+E       - [('11400', 'under agreement'), ('8500', 'under agreement')]
+E       + [('11400', 'under agreement'), ('35300', 'asked'), ('8500', 'under agreement')]
+E       ?                                ++++++++++++++++++++
+
+tests\test_session24115_c925_table.py:87: AssertionError
+---------------------------- Captured stdout call -----------------------------
+C:\Users\Shared\AppData\Local\Temp\tmpntup_3lv\out\large_load_utility_filings.csv: 186 rows (1 'none named'); 80 figures not taken; coverage: 5 parents with rows, 1 none named, 0 with rows from passages only, 46 not read
+=========================== short test summary info ===========================
+FAILED tests/test_session24105_c925_rows.py::TestRows::test_ppl_three_stages_in_one_sentence
+FAILED tests/test_session24105_c925_rows.py::TestRows::test_uncommitted_is_not_committed
+FAILED tests/test_session24115_c925_table.py::TestTable::test_readers_together
+3 failed, 69 passed in 1.86s

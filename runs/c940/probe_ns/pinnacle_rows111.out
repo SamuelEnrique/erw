@@ -1,0 +1,11 @@
+19 rows, 5 groups, Counter({'not stated': 13, 'under agreement': 4, 'in service': 2})
+G1 mw=640 not stated stage=[]() st=AZ date=[by 2035] kind=data centers (the words before it) x10 ['2022-05-04', '2022-05-09', '2022-06-13', '2022-08-03', '2022-08-09', '2022-09-12', '2022-11-03', '2022-11-10', '2022-12-02', '2023-01-11']
+   W: Building 1M sq ft facility Data centers are projected to create up to 640 MW of capacity needs by 2035 First Quarter 2022
+G2 mw=640 not stated stage=[]() st=AZ date=[by 2035] kind=data centers (the words before it, nearest) x3 ['2022-01-12', '2022-02-25', '2022-02-28']
+   W: Building 1M sq ft manufacturing facility in Casa Grande Data centers are projected to create up to 640 MW of capacity needs by 2035
+G3 mw=900 in service stage=[Currently Served](the sentence) st=AZ date=[] kind=large load; the sentence names data centers x2 ['2026-11-03', '2026-11-06']
+   W: ufacturing Data Centers Residential Other >90% in different phases of construction GW Committed Load Growth by Segment ~0.9 GW Currently Served ~4.9GW Not Yet Served 0 1 2 3 4 5 6 5.8 GW of Committed Load • More than 84% of commit
+G4 mw=4900 under agreement stage=[Not Yet Served](the sentence) st=AZ date=[] kind=large load; the sentence names data centers x2 ['2026-11-03', '2026-11-06']
+   W: esidential Other >90% in different phases of construction GW Committed Load Growth by Segment ~0.9 GW Currently Served ~4.9GW Not Yet Served 0 1 2 3 4 5 6 5.8 GW of Committed Load • More than 84% of committed load is yet to be ser
+G5 mw=5800 under agreement stage=[committed](the sentence) st=AZ date=[] kind=large load; the sentence names data centers x2 ['2026-11-03', '2026-11-06']
+   W: 20 Our committed load has increased to 5.8 GW and is heavily de- risked 9.2GW 2026 System Peak 9.2GW 2026 System Peak Manufacturing Data Centers Resi

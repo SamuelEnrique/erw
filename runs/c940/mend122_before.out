@@ -1,0 +1,26 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+_______________ TestMendHundredTwentyTwo.test_comed_stays_named _______________
+
+self = <test_session26020_c940_mend13.TestMendHundredTwentyTwo testMethod=test_comed_stays_named>
+
+    def test_comed_stays_named(self):  # guard
+>       self.assertEqual(self.B.exelon_party("ComEd"), ("Commonwealth Edison Co", "named"))
+                         ^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'c925_build_c940m122' has no attribute 'exelon_party'
+
+tests\test_session26020_c940_mend13.py:1368: AttributeError
+_ TestMendHundredTwentyTwo.test_the_parent_and_a_segment_are_written_as_the_parent _
+
+self = <test_session26020_c940_mend13.TestMendHundredTwentyTwo testMethod=test_the_parent_and_a_segment_are_written_as_the_parent>
+
+    def test_the_parent_and_a_segment_are_written_as_the_parent(self):  # the decks of 30 July and 30 October 2026
+>       self.assertEqual(self.B.exelon_party("Exelon"), ("Exelon Corp", "the parent"))
+                         ^^^^^^^^^^^^^^^^^^^
+E       AttributeError: module 'c925_build_c940m122' has no attribute 'exelon_party'
+
+tests\test_session26020_c940_mend13.py:1364: AttributeError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredTwentyTwo::test_comed_stays_named
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredTwentyTwo::test_the_parent_and_a_segment_are_written_as_the_parent
+2 failed, 224 deselected in 0.36s

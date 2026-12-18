@@ -1,0 +1,60 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+____________ TestMendNinetyEight.test_a_restated_figure_is_one_row ____________
+
+self = <test_session26020_c940_mend13.TestMendNinetyEight testMethod=test_a_restated_figure_is_one_row>
+
+    def test_a_restated_figure_is_one_row(self):  # guard: "Utility: 73 Requests totaling 3 GW" and the chart's "Utility / Government 3 GW"
+        out, _ = R.rows_of(find("sempra", "Utility: 73 Requests totaling 3 GW", filed="2025-03-03"), OPS, UL, PAR)
+>       kept = drop_repeats()(out, [])
+               ^^^^^^^^^^^^^^
+
+tests\test_session26020_c940_mend13.py:1019: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    def drop_repeats():
+        spec_b = importlib.util.spec_from_file_location("c925_build_c940m98", os.path.join(C925, "build_table.py"))
+        B = importlib.util.module_from_spec(spec_b)
+        spec_b.loader.exec_module(B)
+>       return B.drop_repeats
+               ^^^^^^^^^^^^^^
+E       AttributeError: module 'c925_build_c940m98' has no attribute 'drop_repeats'
+
+tests\test_session26020_c940_mend13.py:1001: AttributeError
+_____________ TestMendNinetyEight.test_other_is_the_tables_label ______________
+
+self = <test_session26020_c940_mend13.TestMendNinetyEight testMethod=test_other_is_the_tables_label>
+
+    def test_other_is_the_tables_label(self):  # Oncor's "Active Requests Load" table, 5 November 2025
+        out, _ = R.rows_of(find("sempra", self.NEEDLE, filed="2025-11-05"), OPS, UL, PAR)
+        kinds = sorted(x["x_load_kind"] for x in out if x["x_value_as_written"] == "4")
+>       self.assertIn("not data centers (the label right before it: Other)", kinds)
+E       AssertionError: 'not data centers (the label right before it: Other)' not found in ['large load; data centers not named in the sentence or the text read before it', 'not data centers (the label right before it: Oil + Gas)']
+
+tests\test_session26020_c940_mend13.py:1010: AssertionError
+______________ TestMendNinetyEight.test_two_labels_are_two_rows _______________
+
+self = <test_session26020_c940_mend13.TestMendNinetyEight testMethod=test_two_labels_are_two_rows>
+
+    def test_two_labels_are_two_rows(self):  # "Oil + Gas 101 4 GW" and "Other 27 4 GW"
+        out, _ = R.rows_of(find("sempra", self.NEEDLE, filed="2025-11-05"), OPS, UL, PAR)
+>       kept = drop_repeats()(out, [])
+               ^^^^^^^^^^^^^^
+
+tests\test_session26020_c940_mend13.py:1014: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+    def drop_repeats():
+        spec_b = importlib.util.spec_from_file_location("c925_build_c940m98", os.path.join(C925, "build_table.py"))
+        B = importlib.util.module_from_spec(spec_b)
+        spec_b.loader.exec_module(B)
+>       return B.drop_repeats
+               ^^^^^^^^^^^^^^
+E       AttributeError: module 'c925_build_c940m98' has no attribute 'drop_repeats'
+
+tests\test_session26020_c940_mend13.py:1001: AttributeError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendNinetyEight::test_a_restated_figure_is_one_row
+FAILED tests/test_session26020_c940_mend13.py::TestMendNinetyEight::test_other_is_the_tables_label
+FAILED tests/test_session26020_c940_mend13.py::TestMendNinetyEight::test_two_labels_are_two_rows
+3 failed, 171 deselected in 0.50s

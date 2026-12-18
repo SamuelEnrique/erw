@@ -1,0 +1,33 @@
+16 rows, 16 groups, Counter({'asked': 8, 'under agreement': 6, 'not stated': 2})
+G1 mw=1300 under agreement stage=[signed agreements](the sentence) st=KY date=[] kind=data centers (the words before it) x1 ['2026-08-07']
+   W: service territories grew to 13.7 GW in the second quarter, of which 11.6 GW are tied to data center opportunities, with 1.3 GW under signed agreements.
+G2 mw=2000 not stated stage=[]() st= date=[between now and 2032] kind=large load; data centers not named in the sen x1 ['2025-02-28']
+   W: Additionally, given the anticipated economic load growth increases by 2,000 megawatts between now and 2032, the companies plan to install 400 megawatts of battery energy storage at
+G3 mw=2300 under agreement stage=[signed reimbursement agreements](the sentence) st=KY date=[] kind=large load; the text read before it names dat x1 ['2026-11-06']
+   W: Approximately 2.3 GW of this load is now under signed reimbursement agreements, an increase of 1 GW from the prior quarter.
+G4 mw=4000 not stated stage=[]() st= date=[through 2032] kind=large load; data centers not named in the sen x1 ['2026-11-06']
+   W: The company estimates that projects with a probability of success of 50% or greater represent approximately 4 GW of additional peak demand through 2032, with generation additions in the updated capital plan capable of 
+G5 mw=6500 under agreement stage=[under construction](the sentence) st=PA date=[] kind=large load; the sentence names data centers x1 ['2026-08-07']
+   W: vanced stages of planning in the second quarter, with over 11 GW under signed electric service agreements and more than 6.5 GW under construction.
+G6 mw=8500 under agreement stage=[under construction](the sentence) st=PA date=[] kind=large load; the sentence names data centers x1 ['2026-11-06']
+   W: to approximately 35.3 GW in advanced stages of planning, including 11.4 GW under signed electric service agreements and 8.5 GW under construction.
+G7 mw=11000 under agreement stage=[signed electric service agreements](the sentence) st=PA date=[] kind=large load; the sentence names data centers x1 ['2026-08-07']
+   W: ities' data center pipeline grew to 31.8 gigawatts (GW) in advanced stages of planning in the second quarter, with over 11 GW under signed electric service agreements and more than 6.5 GW under construction.
+G8 mw=11400 under agreement stage=[signed electric service agreements](the sentence) st=PA date=[] kind=large load; the sentence names data centers x1 ['2026-11-06']
+   W: nter pipeline grew for the 11 th consecutive quarter to approximately 35.3 GW in advanced stages of planning, including 11.4 GW under signed electric service agreements and 8.5 GW under construction.
+G9 mw=11600 asked stage=[opportunities](the sentence) st=KY date=[] kind=data centers (the words after it) x1 ['2026-08-07']
+   W:  Company (LG&E) and Kentucky Utilities Company (KU) service territories grew to 13.7 GW in the second quarter, of which 11.6 GW are tied to data center opportunities, with 1.3 GW under signed agreements.
+G10 mw=12800 asked stage=[opportunities](the sentence) st=KY date=[] kind=data centers (the words after it) x1 ['2026-11-06']
+   W: ky Utilities' service territories grew to approximately 14.7 GW through 2032 at the end of the third quarter, including 12.8 GW associated with data center opportunities.
+G11 mw=13000 asked stage=[advanced stages of planning](the sentence) st=PA date=[] kind=large load; the sentence names data centers x1 ['2025-07-17']
+   W: rritory in Pennsylvania alone, data center interest has reached over 60 gigawatts (GW) of potential projects, with over 13 GW in advanced stages of planning.
+G12 mw=13700 asked stage=[pipeline](the sentence) st=KY date=[] kind=large load; the sentence names data centers x1 ['2026-08-07']
+   W: eline in the Louisville Gas and Electric Company (LG&E) and Kentucky Utilities Company (KU) service territories grew to 13.7 GW in the second quarter, of which 11.6 GW are tied to data center opportunities, with 1.3 GW under signe
+G13 mw=14700 asked stage=[pipeline](the sentence) st=KY date=[through 2032] kind=large load; the sentence names data centers x1 ['2026-11-06']
+   W: c development pipeline in Louisville Gas and Electric and Kentucky Utilities' service territories grew to approximately 14.7 GW through 2032 at the end of the third quarter, including 12.8 GW associated with data center opportunit
+G14 mw=31800 asked stage=[advanced stages of planning](the sentence) st=PA date=[] kind=data centers (the words before it) x1 ['2026-08-07']
+   W: PPL Electric Utilities' data center pipeline grew to 31.8 gigawatts (GW) in advanced stages of planning in the second quarter, with over 11 GW under signed electri
+G15 mw=35300 asked stage=[advanced stages of planning](the sentence) st=PA date=[] kind=data centers (the words before it) x1 ['2026-11-06']
+   W: In Pennsylvania, PPL Electric Utilities' data center pipeline grew for the 11 th consecutive quarter to approximately 35.3 GW in advanced stages of planning, including 11.4 GW under signed electric service agreements and 8.5 GW 
+G16 mw=60000 asked stage=[potential](the sentence) st=PA date=[] kind=data centers (the words before it) x1 ['2025-07-17']
+   W: Within PPL Electric Utilities' service territory in Pennsylvania alone, data center interest has reached over 60 gigawatts (GW) of potential projects, with over 13 GW in advanced stages of planning.

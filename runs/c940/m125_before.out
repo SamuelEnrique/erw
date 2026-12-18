@@ -1,0 +1,18 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+__ TestMendHundredTwentyFive.test_new_customer_demand_with_a_figure_is_kept ___
+
+self = <test_session26020_c940_mend13.TestMendHundredTwentyFive testMethod=test_new_customer_demand_with_a_figure_is_kept>
+
+    def test_new_customer_demand_with_a_figure_is_kept(self):  # WEC's deck of 6 February 2026, slide 12 (its text as saved)
+        text = ("12 Demand Update Based on Microsoft's new update in January 2026: \u25aa Adding 500 MW of new customer demand, "
+                "bringing forecasted demand in I-94 corridor to 2.6 GW through 2030 \u25aa Estimated $1 billion of incremental "
+                "investment, bringing 5-year capital plan total to $37.5 billion Wisconsin Segment")
+        figs, named = self.T.large_load_sentences(text)
+>       self.assertEqual(len(figs), 1)
+E       AssertionError: 0 != 1
+
+tests\test_session26020_c940_mend13.py:1430: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredTwentyFive::test_new_customer_demand_with_a_figure_is_kept
+1 failed, 1 passed, 230 deselected in 0.36s

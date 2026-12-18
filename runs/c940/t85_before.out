@@ -1,0 +1,40 @@
+F.F                                                                      [100%]
+================================== FAILURES ===================================
+_____ TestMendEightyFive.test_a_commission_named_in_full_gives_its_state ______
+
+self = <test_session26020_c940_mend13.TestMendEightyFive testMethod=test_a_commission_named_in_full_gives_its_state>
+
+    def test_a_commission_named_in_full_gives_its_state(self):  # MDU's release of 8 August 2024
+        r, _ = read(find("mdu", "filed with the North Dakota Public Service Commission an electric service agreement", filed="2024-08-08"))
+>       self.assertEqual((r["225"]["x_state"], r["225"]["x_state_basis"]), ("ND", "the state commission the sentence names"))
+E       AssertionError: Tuples differ: ('', 'not stated') != ('ND', 'the state commission the sentence names')
+E       
+E       First differing element 0:
+E       ''
+E       'ND'
+E       
+E       - ('', 'not stated')
+E       + ('ND', 'the state commission the sentence names')
+
+tests\test_session26020_c940_mend13.py:849: AssertionError
+____ TestMendEightyFive.test_a_place_with_its_postal_code_gives_its_state _____
+
+self = <test_session26020_c940_mend13.TestMendEightyFive testMethod=test_a_place_with_its_postal_code_gives_its_state>
+
+    def test_a_place_with_its_postal_code_gives_its_state(self):  # DTE's deck of 17 February 2026
+        r, _ = read(find("dte", "Oracle's new data center in Saline Township, MI", filed="2026-02-17"))
+>       self.assertEqual((r["1.4"]["x_state"], r["1.4"]["x_state_basis"]), ("MI", "the place the sentence names, with its state"))
+E       AssertionError: Tuples differ: ('MI', "the parent's one state in EIA-861") != ('MI', 'the place the sentence names, with its state')
+E       
+E       First differing element 1:
+E       "the parent's one state in EIA-861"
+E       'the place the sentence names, with its state'
+E       
+E       - ('MI', "the parent's one state in EIA-861")
+E       + ('MI', 'the place the sentence names, with its state')
+
+tests\test_session26020_c940_mend13.py:853: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendEightyFive::test_a_commission_named_in_full_gives_its_state
+FAILED tests/test_session26020_c940_mend13.py::TestMendEightyFive::test_a_place_with_its_postal_code_gives_its_state
+2 failed, 1 passed, 141 deselected in 0.31s

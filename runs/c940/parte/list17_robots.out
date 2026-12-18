@@ -1,0 +1,8 @@
+43 200  read https://iuc.iowa.gov/robots.txt
+44 200 36 read https://efs.iowa.gov/robots.txt
+45 404  HTTP 404 https://psc.wyo.gov/robots.txt
+46 404 1245 HTTP 404 https://dms.wyo.gov/robots.txt
+47 200  read https://iurc.portal.in.gov/robots.txt
+48 200 57 read https://www.in.gov/robots.txt
+49 200 43 read https://apps.puc.state.or.us/robots.txt
+50 200 1678 read https://www.oregon.gov/robots.txt

@@ -1,0 +1,146 @@
+144 2541960342.0
+    x_utility_number                                      node          mwh             states              ba
+128             6452                  Florida Power & Light Co  129983672.0                 FL             FPL
+81             19876              Virginia Electric & Power Co  104551992.0              NC;VA             PJM
+132             7140                          Georgia Power Co   89298710.0                 GA            SOCO
+106             4110                    Commonwealth Edison Co   86791667.0                 IL             PJM
+116             5416                Duke Energy Carolinas, LLC   81397950.0              NC;SC             DUK
+62             17609             Southern California Edison Co   78271473.0                 CA            CISO
+40             14328                Pacific Gas & Electric Co.   71760462.0                 CA            CISO
+5              11241                     Entergy Louisiana LLC   62178357.0                 LA            MISO
+41             14354                                PacifiCorp   59623514.0  CA;ID;OR;UT;WA;WY       PACE;PACW
+35             14006                             Ohio Power Co   55525629.0                 OH             PJM
+108             4226             Consolidated Edison Co-NY Inc   53798135.0                 NY            NYIS
+76               195                          Alabama Power Co   52177426.0                 AL            SOCO
+131            66101      FirstEnergy Pennsylvania Electric Co   51274802.0              NY;PA             PJM
+115             5109                      DTE Electric Company   44578632.0                 MI            MISO
+96              3046               Duke Energy Progress - (NC)   44407482.0              NC;SC            CPLE
+129             6455                  Duke Energy Florida, LLC   41139849.0                 FL             FPC
+54             15477              Public Service Elec & Gas Co   40578221.0                 NJ             PJM
+110             4254                Consumers Energy Co - (MI)   37421697.0                 MI            MISO
+42             14715               PPL Electric Utilities Corp   37177053.0                 PA             PJM
+43             14940                            PECO Energy Co   36208376.0                 PA             PJM
+135              803                 Arizona Public Service Co   34197800.0                 AZ            AZPS
+121            56697                   Ameren Illinois Company   33673169.0                 IL            MISO
+37             14063                Oklahoma Gas & Electric Co   33544594.0              AR;OK            SWPP
+27             13573                Niagara Mohawk Power Corp.   33411996.0                 NY            NYIS
+13             12341                     MidAmerican Energy Co   32925089.0           IA;IL;SD            MISO
+31             13781      Northern States Power Co - Minnesota   32715709.0           MN;ND;SD            MISO
+73             19436                  Union Electric Co - (MO)   31738926.0                 MO            MISO
+8               1167               Baltimore Gas & Electric Co   28872036.0                 MD             PJM
+49             15466             Public Service Co of Colorado   28263197.0                 CO            PSCO
+50             15470                  Duke Energy Indiana, LLC   27498071.0                 IN            MISO
+67             17718            Southwestern Public Service Co   26326417.0              NM;TX            SWPP
+133              733                      Appalachian Power Co   26277026.0              VA;WV             PJM
+136              814                      Entergy Arkansas LLC   25862910.0              AR;TN            MISO
+34             13998                            Ohio Edison Co   24560919.0                 OH             PJM
+24             13407                           Nevada Power Co   24193261.0                 NV            NEVP
+48             15270                 Potomac Electric Power Co   23843669.0              DC;MD             PJM
+85             20847               Wisconsin Electric Power Co   23579454.0                 WI            MISO
+55             15500                    Puget Sound Energy Inc   23472996.0                 WA            PSEI
+118            54913                    NSTAR Electric Company   23410577.0                 MA            ISNE
+119            55937                        Entergy Texas Inc.   22023350.0                 TX            MISO
+60             17539       Dominion Energy South Carolina, Inc   21771302.0                 SC            SCEG
+46             15248              Portland General Electric Co   21106658.0                 OR             PGE
+69             18454                         Tampa Electric Co   20943274.0                 FL             TEC
+107             4176              Connecticut Light & Power Co   20350866.0                 CT            ISNE
+143             9726              Jersey Central Power & Lt Co   20010683.0                 NJ             PJM
+101             3542                      Duke Energy Ohio Inc   19724674.0                 OH             PJM
+10             11804                 Massachusetts Electric Co   19365375.0                 MA            ISNE
+140             9324                 Indiana Michigan Power Co   19307411.0              IN;MI             PJM
+53             15474             Public Service Co of Oklahoma   19257109.0                 OK            SWPP
+2              10171                     Kentucky Utilities Co   18780027.0              KY;VA            LGEE
+103             3755               Cleveland Electric Illum Co   17276020.0                 OH             PJM
+66             17698            Southwestern Electric Power Co   17159584.0           AR;LA;TX            SWPP
+58             16609               San Diego Gas & Electric Co   16788460.0                 CA            CISO
+138             9191                            Idaho Power Co   16179760.0              ID;OR            IPCO
+29             13756              Northern Indiana Pub Serv Co   15663885.0                 IN            MISO
+26             13511            New York State Elec & Gas Corp   15642487.0                 NY            NYIS
+0              10000                              Evergy Metro   14811492.0              KS;MO            SWPP
+113             4922                   Dayton Power & Light Co   14177717.0                 OH             PJM
+141             9417             Interstate Power and Light Co   13913310.0                 IA            MISO
+139             9273                               AES Indiana   13241700.0                 IN            MISO
+15             12685                   Entergy Mississippi LLC   13210986.0                 MS            MISO
+18             12796                      Monongahela Power Co   12911309.0                 WV             PJM
+117             5487                         Duquesne Light Co   12200899.0                 PA             PJM
+114             5027                            Delmarva Power   12025289.0              DE;MD             PJM
+70             18997                      The Toledo Edison Co   11643782.0                 OH             PJM
+59             17166                   Sierra Pacific Power Co   11639393.0                 NV            NEVP
+6              11249              Louisville Gas & Electric Co   11381361.0                 KY            LGEE
+86             20856                Wisconsin Power & Light Co   11264418.0                 WI            MISO
+87             20860             Wisconsin Public Service Corp   11080845.0                 WI            MISO
+47             15263                The Potomac Edison Company   10789300.0              MD;WV             PJM
+52             15473                   Public Service Co of NM   10045453.0                 NM             PNM
+16             12686                      Mississippi Power Co    9859048.0                 MS            SOCO
+82             20169                               Avista Corp    9756846.0           ID;MT;WA             AVA
+91             22500                Evergy Kansas Central, Inc    9748876.0                 KS            SWPP
+1              10005                  Evergy Kansas South, Inc    9592292.0                 KS            SWPP
+19             12825            NorthWestern Energy LLC - (MT)    9100512.0              MT;WY            NWMT
+92             24211                  Tucson Electric Power Co    8933413.0                 AZ            TEPC
+98              3265                           Cleco Power LLC    8914076.0                 LA            MISO
+17             12698                      Evergy Missouri West    8766142.0                 MO            SWPP
+99              3266                    Central Maine Power Co    8707025.0                 ME            ISNE
+122             5701                       El Paso Electric Co    8641908.0              NM;TX             EPE
+142              963                 Atlantic City Electric Co    8481978.0                 NJ             PJM
+51             15472                   Public Service Co of NH    7906561.0                 NH            ISNE
+14             12647                              ALLETE, Inc.    7596286.0                 MN            MISO
+23             13214              The Narragansett Electric Co    7261564.0                 RI            ISNE
+56             16183             Rochester Gas & Electric Corp    7116845.0                 NY            NYIS
+30             13780                  Northern States Power Co    6871927.0              MI;WI            MISO
+78             19547                  Hawaiian Electric Co Inc    6258258.0                 HI            HECO
+39             14232                       Otter Tail Power Co    5917736.0           MN;ND;SD            MISO
+25             13478                  Entergy New Orleans, LLC    5575178.0                 LA            MISO
+90             22053                         Kentucky Power Co    5277604.0                 KY             PJM
+97              3249            Central Hudson Gas & Elec Corp    5049181.0                 NY            NYIS
+64             17633            Southern Indiana Gas & Elec Co    4992042.0                 IN            MISO
+75             19497                    United Illuminating Co    4875249.0                 CT            ISNE
+124             5860               Empire District Electric Co    4865701.0        AR;KS;MO;OK            SWPP
+84             20521                         Wheeling Power Co    4849758.0                 WV             PJM
+12             12199               Montana-Dakota Utilities Co    4579094.0        MT;ND;SD;WY  MISO;SWPP;WACM
+38             14154               Orange & Rockland Utils Inc    4237070.0                 NY            NYIS
+134             7601                 Green Mountain Power Corp    4144584.0                 VT            ISNE
+74             19446                      Duke Energy Kentucky    4085158.0                 KY             PJM
+7              11479                 Madison Gas & Electric Co    3220706.0                 WI            MISO
+20             12919                Morenci Water and Electric    2935735.0                 AZ            WALC
+100             3461               Cheyenne Light Fuel & Power    2674936.0                 WY            WACM
+94               261                  AGC Division of APGI Inc    2597631.0                 IN            MISO
+125            60631     Upper Michigan Energy Resources Corp.    1977824.0                 MI            MISO
+9               1179                             Versant Power    1905474.0                 ME       ISNE;NBSO
+77             19545                   Black Hills Power, Inc.    1857970.0           MT;SD;WY            WACM
+3              10331                        Kingsport Power Co    1831201.0                 TN             PJM
+80             19728                         UNS Electric, Inc    1800937.0                 AZ            TEPC
+120            56146        Black Hills Colorado Electric, LLC    1754156.0                 CO            PSCO
+32             13809                NorthWestern Energy - (SD)    1656248.0                 SD            SWPP
+57             16213                      Rockland Electric Co    1539705.0                 NJ        NYIS;PJM
+93             24590                     Unitil Energy Systems    1175858.0                 NH            ISNE
+11             11843                      Maui Electric Co Ltd    1102336.0                 HI                
+68             18336               Superior Water and Light Co    1075786.0                 WI            MISO
+137             8287              Hawaii Electric Light Co Inc    1062790.0                 HI                
+72             19390                        UGI Utilities, Inc     996852.0                 PA             PJM
+95             26510  Liberty Utilities (Granite State Electri     922274.0                 NH            ISNE
+79             19578             Upper Peninsula Power Company     783777.0                 MI            MISO
+4              11118                         Lockhart Power Co     717423.0                 SC             DUK
+130             6457               Florida Public Utilities Co     686006.0                 FL             JEA
+123            57483                         Liberty Utilities     527772.0                 CA            CISO
+109             4247               Consolidated Water Power Co     433410.0                 WI            MISO
+88               213         Alaska Electric Light & Power Co.     401143.0                 AK                
+127             6374             Fitchburg Gas & Elec Light Co     398372.0                 MA            ISNE
+104              392                           Alpena Power Co     266670.0                 MI            MISO
+22             13206                     Nantucket Electric Co     191810.0                 MA            ISNE
+33             13815            Northwestern Wisconsin Elec Co     187726.0              MN;WI            MISO
+102             3597               Citizens Electric Co - (PA)     158506.0                 PA             PJM
+63             17612              Bear Valley Electric Service     136726.0                 CA            CISO
+36             14015                 Ohio Valley Electric Corp     112277.0                 OH             PJM
+112             4715                 Dahlberg Light & Power Co     111754.0                 WI            MISO
+83             20334                  Wellsborough Electric Co     100181.0                 PA             PJM
+21             13032               Mt Carmel Public Utility Co      85206.0                 IL            MISO
+44             15045              Pike County Light & Power Co      83625.0                 PA            NYIS
+89               219             Alaska Power and Telephone Co      78783.0                 AK                
+111              471                  Amana Society Service Co      62435.0                 IA            MISO
+71             19277             TDX North Slope Generating Co      51610.0                 AK                
+65              1764                    Black Diamond Power Co      47764.0                 WV             PJM
+28             13697                North Central Power Co Inc      39212.0                 WI            MISO
+45             15086                Pioneer Power and Light Co      18796.0                 WI            MISO
+105            40036                Westfield Electric Company      12444.0                 WI            MISO
+61               176                        Ajo Improvement Co       8096.0                 AZ            AZPS
+126             6369             Fishers Island Utility Co Inc       7393.0                 NY            ISNE

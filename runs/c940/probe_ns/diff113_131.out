@@ -1,0 +1,37 @@
+gone 5 [('wec', 3), ('aes', 1), ('centerpoint', 1)]
+  - aes 2024-10-31 900 under agreement < new load growth at AES Ohio >
+  - centerpoint 2026-10-27 2000 asked < distribution-level and lower >
+  - wec 2026-02-06 2600 not stated < Demand Forecasted through 2030 Robust demand along I-94 >
+  - wec 2026-03-02 2600 not stated < Demand Forecasted through 2030 Robust demand along I-94 >
+  - wec 2026-04-01 2600 not stated < Demand Forecasted through 2030 Robust demand along I-94 >
+new 22
+  + aep 2025-05-06 20000 not stated < new power demand we expect by the end >
+  + aep 2025-06-09 20000 not stated < new power demand is expected across AEP's footprint >
+  + aep 2025-06-09 180000 asked < energy demand looking to connect to AEP's transmission >
+  + aes 2024-10-31 900 under agreement < new data center load growth at AES Ohio >
+  + centerpoint 2026-10-27 2000 asked < Eligible as Studied Load >
+  + cms 2022-02-03 105 not stated < new or expanding load - estimated to create >
+  + cms 2024-07-25 1300 not stated < new or expanding load since 2015 b x >
+  + firstenergy 2026-10-27 6000 asked < WV Pipeline demand increased x to >
+  + pge 2026-02-12 40 in service < Doubled Final Engineering and Construction MWs Energized first >
+  + pge 2026-04-23 4600 in study < process Data center projects in final engineering now >
+  + pge 2026-04-23 10000 asked < pre-application interest Next Steps >
+  + pge 2026-10-22 1800 not stated < generation projects Technology upgrades Large load beyond initial >
+  + sempra 2025-02-25 137000 asked < potential load active in its interconnection queue >
+  + wec 2025-04-04 1800 not stated < Additional Demand through 2029 >
+  + wec 2025-05-16 1800 not stated < Additional Demand through 2029 >
+  + wec 2025-06-25 1800 not stated < Additional Demand through 2029 >
+  + wec 2026-02-06 500 not stated < new customer demand >
+  + wec 2026-02-06 2600 not stated < demand bringing forecasted demand in I- corridor to >
+  + wec 2026-03-02 2600 not stated < demand bringing forecasted demand in I- corridor to >
+  + wec 2026-03-02 500 not stated < new customer demand >
+  + wec 2026-04-01 2600 not stated < demand bringing forecasted demand in I- corridor to >
+  + wec 2026-04-01 500 not stated < new customer demand >
+changed 7 [(('not stated', 'under agreement'), 3), (('asked', 'asked'), 2), (('not stated', 'asked'), 1), (('asked', 'not stated'), 1)]
+  ~ aes 2025-02-28 310 not stated -> under agreement Signed or awarded 6.8 GW of new contract | the company's
+  ~ aes 2025-03-11 2100 not stated -> under agreement signed 6.8 GW of new contracts | the company's
+  ~ aes 2025-03-11 310 not stated -> under agreement signed 6.8 GW of new contracts | the company's
+  ~ dominion 2026-05-18 21000 asked -> asked Pipeline | another body's, by the sentenc
+  ~ dominion 2026-05-18 132000 asked -> asked Pipeline | another body's, by the sentenc
+  ~ exelon 2025-02-12 17000 not stated -> asked pipeline | the company's (its own deck)
+  ~ sempra 2024-04-02 26000 asked -> not stated  | the company's

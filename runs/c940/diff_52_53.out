@@ -1,0 +1,6 @@
+brighthorizon 2026-05-06 1800 asked [('x_stage_words', 'pipeline', 'progress toward definitive agreements'), ('x_stage_basis', 'the sentence before', 'the sentence')]
+brighthorizon 2026-08-05 1800 not stated [('status', 'not stated', 'asked'), ('x_stage_words', '', 'Progressing toward completion of multipl'), ('x_stage_basis', '', 'the sentence')]
+nextera 2026-05-18 8000 not stated [('x_state', 'FL', ''), ('x_state_basis', "the named company's one state in EIA-861", 'several named: NC;SC;VA')]
+nextera 2026-05-18 15000 not stated [('x_grid', 'FPL', ''), ('x_grid_basis', "the parent's one balancing authority in ", 'not stated')]
+nextera 2026-10-21 16500 under agreement [('x_state', 'FL', ''), ('x_state_basis', "the parent's one state in EIA-861", 'several named: PA;TX'), ('x_grid', 'FPL', ''), ('x_grid_basis', "the parent's one balancing authority in ", 'not stated')]
+changed 5 gone 0 new 0

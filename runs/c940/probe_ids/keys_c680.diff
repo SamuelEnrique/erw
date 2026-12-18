@@ -1,0 +1,513 @@
+diff -r runs/c940/probe_ids/keys_before_c680/eye380.out runs/c940/probe_ids/keys_after_c680/eye380.out
+8c8
+< K8 150 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K8 150 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+25c25
+< K25 200 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> Kept rows settled not sure by eye reads alone (2)
+---
+> K25 200 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> Kept rows settled not sure by eye reads alone (2) | own status: Development Agreement
+34c34
+< K34 150 MW (2025-02-13 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K34 150 MW (2025-02-13 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+37c37
+< K37 50 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company
+---
+> K37 50 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company | own status: Letter of Intent
+41c41
+< K41 150 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K41 150 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+47c47
+< K47 50 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K47 50 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+50c50
+< K50 50 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K50 50 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+54c54
+< K54 250 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K54 250 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+56c56
+< K56 50 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K56 50 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+diff -r runs/c940/probe_ids/keys_before_c680/eye381.out runs/c940/probe_ids/keys_after_c680/eye381.out
+15c15
+< K15 250 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K15 250 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+31c31
+< K31 1,100 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K31 1,100 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+45c45
+< K45 75 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K45 75 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+diff -r runs/c940/probe_ids/keys_before_c680/eye382.out runs/c940/probe_ids/keys_after_c680/eye382.out
+50c50
+< K50 75 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K50 75 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+diff -r runs/c940/probe_ids/keys_before_c680/eye383.out runs/c940/probe_ids/keys_after_c680/eye383.out
+23c23
+< K23 75 MW (2025-02-13 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K23 75 MW (2025-02-13 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+28c28
+< K28 150 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K28 150 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+33c33
+< K33 150 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K33 150 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+35c35
+< K35 500 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K35 500 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+48c48
+< K48 250 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K48 250 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+50c50
+< K50 150 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company
+---
+> K50 150 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company | own status: Letter of Intent (Existing transmission customer)
+55,56c55,56
+< K55 200 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+< K56 1,100 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K55 200 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+> K56 1,100 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement Filed
+diff -r runs/c940/probe_ids/keys_before_c680/eye384.out runs/c940/probe_ids/keys_after_c680/eye384.out
+13c13
+< K13 50 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company
+---
+> K13 50 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company | own status: Letter of Intent
+22c22
+< K22 250 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company
+---
+> K22 250 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company | own status: Letter of Intent
+46c46
+< K46 150 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company
+---
+> K46 150 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company | own status: Letter of Intent (Existing transmission customer)
+diff -r runs/c940/probe_ids/keys_before_c680/eye385.out runs/c940/probe_ids/keys_after_c680/eye385.out
+10c10
+< K10 75 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company
+---
+> K10 75 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company | own status: Letter of Intent (Existing transmission customer)
+24c24
+< K24 200 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K24 200 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+47c47
+< K47 75 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K47 75 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+diff -r runs/c940/probe_ids/keys_before_c680/eye386.out runs/c940/probe_ids/keys_after_c680/eye386.out
+38c38
+< K38 175 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K38 175 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+47c47
+< K47 175 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company
+---
+> K47 175 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company | own status: Letter of Intent
+54c54
+< K54 1,100 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K54 1,100 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement Filed
+diff -r runs/c940/probe_ids/keys_before_c680/eye387.out runs/c940/probe_ids/keys_after_c680/eye387.out
+5c5
+< K5 1,100 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K5 1,100 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+18,19c18,19
+< K18 50 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+< K19 75 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K18 50 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+> K19 75 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+32c32
+< K32 1,100 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K32 1,100 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement Filed
+41c41
+< K41 25 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K41 25 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+47c47
+< K47 25 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K47 25 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement Filed
+50c50
+< K50 150 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K50 150 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+diff -r runs/c940/probe_ids/keys_before_c680/eye388.out runs/c940/probe_ids/keys_after_c680/eye388.out
+1c1
+< K1 250 MW (2025-02-13 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K1 250 MW (2025-02-13 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+20c20
+< K20 50 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K20 50 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+22c22
+< K22 75 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company
+---
+> K22 75 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company | own status: Letter of Intent (Existing transmission customer)
+24c24
+< K24 75 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K24 75 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+31c31
+< K31 150 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K31 150 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+37c37
+< K37 175 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K37 175 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+53c53
+< K53 250 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company
+---
+> K53 250 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company | own status: Letter of Intent
+diff -r runs/c940/probe_ids/keys_before_c680/eye389.out runs/c940/probe_ids/keys_after_c680/eye389.out
+15c15
+< K15 75 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K15 75 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+32c32
+< K32 25 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K32 25 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement Filed
+diff -r runs/c940/probe_ids/keys_before_c680/eye390.out runs/c940/probe_ids/keys_after_c680/eye390.out
+4c4
+< K4 250 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K4 250 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+14c14
+< K14 500 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K14 500 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+38c38
+< K38 50 MW (2025-02-13 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K38 50 MW (2025-02-13 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+41c41
+< K41 175 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company
+---
+> K41 175 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company | own status: Letter of Intent
+54c54
+< K54 25 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K54 25 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement Filed
+56c56
+< K56 150 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K56 150 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+60c60
+< K60 1,100 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K60 1,100 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+diff -r runs/c940/probe_ids/keys_before_c680/eye391.out runs/c940/probe_ids/keys_after_c680/eye391.out
+4c4
+< K4 200 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> Kept rows settled not sure by eye reads alone (2)
+---
+> K4 200 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> Kept rows settled not sure by eye reads alone (2) | own status: Development Agreement
+6c6
+< K6 75 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company
+---
+> K6 75 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company | own status: Letter of Intent (Existing transmission customer)
+28c28
+< K28 250 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K28 250 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+31c31
+< K31 75 MW (2025-02-13 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K31 75 MW (2025-02-13 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+39c39
+< K39 75 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K39 75 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+47c47
+< K47 500 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K47 500 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+50c50
+< K50 500 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K50 500 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+diff -r runs/c940/probe_ids/keys_before_c680/eye392.out runs/c940/probe_ids/keys_after_c680/eye392.out
+2c2
+< K2 175 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K2 175 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+19c19
+< K19 25 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K19 25 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement Filed
+24c24
+< K24 150 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K24 150 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+48c48
+< K48 150 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K48 150 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+diff -r runs/c940/probe_ids/keys_before_c680/eye393.out runs/c940/probe_ids/keys_after_c680/eye393.out
+3,4c3,4
+< K3 50 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+< K4 1,100 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K3 50 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+> K4 1,100 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+21c21
+< K21 150 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K21 150 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+24c24
+< K24 75 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K24 75 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+28c28
+< K28 75 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company
+---
+> K28 75 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company | own status: Letter of Intent (Existing transmission customer)
+36c36
+< K36 50 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company
+---
+> K36 50 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company | own status: Letter of Intent
+diff -r runs/c940/probe_ids/keys_before_c680/eye394.out runs/c940/probe_ids/keys_after_c680/eye394.out
+12c12
+< K12 500 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company
+---
+> K12 500 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company | own status: Letter of Intent
+18,19c18,19
+< K18 150 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+< K19 150 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K18 150 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+> K19 150 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+24c24
+< K24 25 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K24 25 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+36c36
+< K36 1,100 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K36 1,100 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement Filed
+41c41
+< K41 150 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K41 150 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+diff -r runs/c940/probe_ids/keys_before_c680/eye395.out runs/c940/probe_ids/keys_after_c680/eye395.out
+1c1
+< K1 75 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K1 75 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+56c56
+< K56 150 MW (2025-02-13 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K56 150 MW (2025-02-13 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+59c59
+< K59 200 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K59 200 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+diff -r runs/c940/probe_ids/keys_before_c680/eye396.out runs/c940/probe_ids/keys_after_c680/eye396.out
+23c23
+< K23 1,100 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K23 1,100 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement Filed
+41c41
+< K41 75 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K41 75 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+diff -r runs/c940/probe_ids/keys_before_c680/eye397.out runs/c940/probe_ids/keys_after_c680/eye397.out
+4c4
+< K4 75 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K4 75 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+15c15
+< K15 50 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K15 50 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+27c27
+< K27 50 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K27 50 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+37c37
+< K37 25 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K37 25 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+57c57
+< K57 150 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K57 150 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+diff -r runs/c940/probe_ids/keys_before_c680/eye398.out runs/c940/probe_ids/keys_after_c680/eye398.out
+5c5
+< K5 75 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K5 75 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+14c14
+< K14 1,100 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K14 1,100 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement Filed
+17c17
+< K17 50 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K17 50 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+25c25
+< K25 250 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K25 250 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+28c28
+< K28 50 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K28 50 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+32c32
+< K32 25 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K32 25 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement Filed
+49c49
+< K49 250 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company
+---
+> K49 250 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company | own status: Letter of Intent
+diff -r runs/c940/probe_ids/keys_before_c680/eye399.out runs/c940/probe_ids/keys_after_c680/eye399.out
+19c19
+< K19 250 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company
+---
+> K19 250 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company | own status: Letter of Intent
+23c23
+< K23 150 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company
+---
+> K23 150 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company | own status: Letter of Intent (Existing transmission customer)
+32c32
+< K32 200 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K32 200 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+34c34
+< K34 250 MW (2025-02-13 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K34 250 MW (2025-02-13 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+46c46
+< K46 75 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K46 75 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+51c51
+< K51 150 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K51 150 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+53c53
+< K53 75 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K53 75 MW (2026-05-27 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+diff -r runs/c940/probe_ids/keys_before_c680/eye400.out runs/c940/probe_ids/keys_after_c680/eye400.out
+10c10
+< K10 175 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K10 175 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+24c24
+< K24 50 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company
+---
+> K24 50 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company | own status: Letter of Intent
+27c27
+< K27 200 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K27 200 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+46c46
+< K46 50 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K46 50 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+diff -r runs/c940/probe_ids/keys_before_c680/eye401.out runs/c940/probe_ids/keys_after_c680/eye401.out
+5c5
+< K5 50 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K5 50 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+11c11
+< K11 200 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K11 200 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+26c26
+< K26 175 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K26 175 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+50c50
+< K50 150 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company
+---
+> K50 150 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company | own status: Letter of Intent (Existing transmission customer)
+diff -r runs/c940/probe_ids/keys_before_c680/eye402.out runs/c940/probe_ids/keys_after_c680/eye402.out
+8c8
+< K8 50 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K8 50 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+16c16
+< K16 75 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K16 75 MW (2026-09-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+22c22
+< K22 150 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K22 150 MW (2026-11-06 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+35c35
+< K35 1,100 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K35 1,100 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement Filed
+53c53
+< K53 50 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K53 50 MW (2026-05-18 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+60c60
+< K60 500 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K60 500 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+diff -r runs/c940/probe_ids/keys_before_c680/eye403.out runs/c940/probe_ids/keys_after_c680/eye403.out
+4c4
+< K4 75 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K4 75 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+7c7
+< K7 75 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company
+---
+> K7 75 MW (2025-06-05 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company | own status: Letter of Intent (Existing transmission customer)
+17c17
+< K17 50 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K17 50 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent
+32c32
+< K32 50 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K32 50 MW (2026-02-12 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent + Development Agreement
+42c42
+< K42 150 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K42 150 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+diff -r runs/c940/probe_ids/keys_before_c680/eye404.out runs/c940/probe_ids/keys_after_c680/eye404.out
+2c2
+< K2 150 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K2 150 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+28c28
+< K28 75 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K28 75 MW (2025-03-25 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+46c46
+< K46 75 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K46 75 MW (2025-11-10 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent (Existing transmission customer)
+49c49
+< K49 50 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K49 50 MW (2026-06-02 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Development Agreement
+57c57
+< K57 500 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list
+---
+> K57 500 MW (2025-12-09 8-K, NorthWestern Energy Group Inc, MT) -> on no list | own status: Letter of Intent

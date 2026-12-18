@@ -1,0 +1,29 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+___________ TestMendThirtySix.test_a_ten_year_load_growth_forecast ____________
+
+self = <test_session26020_c940_mend13.TestMendThirtySix testMethod=test_a_ten_year_load_growth_forecast>
+
+    def test_a_ten_year_load_growth_forecast(self):  # Edison International's slides of 25 July 2024 (F106)
+        r, _ = read(find("edison", "2024 Distribution System Plan +4.2 GW +5.6 GW", filed="2024-07-25"))
+>       self.assertEqual(r["5.6"]["status"], "not stated")
+E       AssertionError: 'asked' != 'not stated'
+E       - asked
+E       + not stated
+
+tests\test_session26020_c940_mend13.py:403: AssertionError
+_________ TestMendThirtySix.test_storage_on_a_plan_slide_is_not_load __________
+
+self = <test_session26020_c940_mend13.TestMendThirtySix testMethod=test_storage_on_a_plan_slide_is_not_load>
+
+    def test_storage_on_a_plan_slide_is_not_load(self):  # Exelon's slides of 30 October 2026 (F14, F52)
+        _, s = read(find("exelon", "Forecast ~$1B 500 MW Not included in plan", filed="2026-10-30"))
+>       self.assertEqual(s["3.5 GW"], "storage capacity, not load")
+                         ^^^^^^^^^^^
+E       KeyError: '3.5 GW'
+
+tests\test_session26020_c940_mend13.py:407: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtySix::test_a_ten_year_load_growth_forecast
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtySix::test_storage_on_a_plan_slide_is_not_load
+2 failed, 67 deselected in 0.30s

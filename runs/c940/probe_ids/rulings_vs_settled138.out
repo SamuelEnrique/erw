@@ -1,0 +1,218 @@
+rows: {'rows looked at': 751}
+hits (a row and a sentence): 72 {'right': 45, 'known limits': 27}
+
+c925:750d846f538f4b1b aes 2024-08-01 1.2 GW settled known limits (settled by hand: listed: a sub-bullet whose lead-in the extract did not keep has no stage )
+   C940-438: AES's "Signed agreements to support 1.2 GW of new data center load at US utilities" (1 August 2024), under agreement, is right.
+
+c925:750d846f538f4b1b aes 2024-08-01 1.2 GW settled known limits (settled by hand: listed: a sub-bullet whose lead-in the extract did not keep has no stage )
+   C940-207:   - Not right: AES's 1.2 GW sub-bullet of 1 August 2024.
+
+c925:c38ace06bf67cae4 alliant 2025-11-07 900 megawatts settled known limits (settled by hand: listed: a place named only by its city gives no state (CenterPoint's deck)
+   C940-344: Alliant's 900 MW electric service agreement (7 November 2025), written right, has no state, from "QTS Madison site", a listed kind the pass missed.
+
+c925:e3953af2d1e8c75c brighthorizon 2022-08-03 75 megawatts settled known limits (settled by hand: listed (C940-318): Black Hills's 2022 option to expand to 75 MW, under ag)
+   C940-191:   - Not right, mended: K49, Black Hills's 8-K of 3 August 2022, "Black Hills will deliver to the crypto mining customer in Cheyenne, Wyoming, up to 45 megawatts of electric service with an option to expand service to up to 75 megawatts".
+
+c925:3f0f8f49d15903f0 brighthorizon 2025-11-05 3 GW settled known limits (settled by hand: listed: a slide's state named anywhere on the slide (Black Hills's 3 GW+ )
+   C940-454: Its other two rows of 3 GW (5 November 2025 and 6 May 2026) name no state and are right.
+
+c925:c70ab2788f2a3d78 centerpoint 2025-10-23 60 GWs settled known limits (settled by hand: the blind second read (eye read 100, C940-301) found a listed Known limit)
+   C940-315: NextEra's 130+ GW called not sure, and CenterPoint's "Interconnection requests of nearly 60GWs" (23 October 2025) called right, both listed limits.
+
+c925:31ec9a59a25c436b centerpoint 2026-04-23 12.2 GWs settled known limits (settled by hand: listed: a place named only by its city gives no state (CenterPoint's deck)
+   C940-104:     - K31 and K26 not right, mended: CenterPoint's "12.2 gigawatts of firmly committed industrial load ..., expecting 8 gigawatts of data center load" (23 April 2026) and a segment of its chart read not data centers.
+
+c925:f46a56b5a237ecaa centerpoint 2026-04-23 8 GWs settled known limits (settled by hand: listed: a place named only by its city gives no state (CenterPoint's deck)
+   C940-104:     - K31 and K26 not right, mended: CenterPoint's "12.2 gigawatts of firmly committed industrial load ..., expecting 8 gigawatts of data center load" (23 April 2026) and a segment of its chart read not data centers.
+
+c925:41a549f2fbebc447 centerpoint 2026-07-28 10 GWs settled known limits (settled by hand: listed (C940-423): ERCOT's Batch Zero classes are read by the words neare)
+   C940-423: The slide of 28 July 2026 ("Eligible as Base Load(2) ~10GWs", asked, TX) was settled right by its 18 reads, all right, so no hand group took it.
+
+c925:41a549f2fbebc447 centerpoint 2026-07-28 10 GWs settled known limits (settled by hand: listed (C940-423): ERCOT's Batch Zero classes are read by the words neare)
+   C940-412: CenterPoint's "~10GWs" of 28 July 2026 carries its own label, "Eligible as Base Load", in the category mix beside the chart: right, as 17 reads found.
+
+c925:41a549f2fbebc447 centerpoint 2026-07-28 10 GWs settled known limits (settled by hand: listed (C940-423): ERCOT's Batch Zero classes are read by the words neare)
+   C940-389:     - CenterPoint's "Eligible as Base Load(2) ~10GWs" (28 July 2026) is right, as 14 eye reads found;
+
+c925:4953bd10f9a459bb centerpoint 2026-10-27 3 GWs settled known limits (13 eye read(s) agree)
+   C940-147:     - Read in full and right: FirstEnergy's "Advancing discussions with 3 GW of potential load" in West Virginia (27 October 2026; the RFP "for 3 GW of turbines" beside it is left out);
+
+c925:01c607a4766476ef cms 2026-10-27 450 MW settled known limits (settled by hand: listed: a chart's values with no label in the text are read by the words )
+   C940-165:   - 1 not right, mended: CMS's slide of 27 October 2026, "Corning Inc. ~100 MWb signed in 2025 450 MW Onlineb ~195 MWb signed YTD".
+
+c925:c92b949c9ff3cba0 dominion 2026-05-18 130 GW settled known limits (10 eye read(s) agree)
+   C940-424: The merger deck's sentence "more than 130 GW of large-load opportunities in its pipeline" (18 May 2026) is right, as 16 reads found: it is another row than the template's 130+ GW (C940-396);
+
+c925:c92b949c9ff3cba0 dominion 2026-05-18 130 GW settled known limits (10 eye read(s) agree)
+   C940-75:   - Not right, 2: the merger slides of 18 May 2026 ("130+ GW large load", "15 GW of large load hubs by 2035"), VA from "Dominion Energy Virginia" in another clause.
+
+c925:3a059894b872af7c dte 2026-09-28 4 GW settled known limits (settled by hand: the blind second read (eye read 100, C940-301) found a listed Known limit)
+   C940-389:     - DTE's "an additional 3-4 GW of new load" (decks of 15 May and 28 September 2026) takes "discussions" from the bullet before it: the listed limit of C940-334, which I read right twice.
+
+c925:a1c2761928ee921e dte 2026-11-05 4 GW settled known limits (9 eye read(s) agree)
+   C940-440: DTE's "additional 3-4 GW of new load" read "opportunities" in its deck of 7 November 2025 is right: the listed limit is the 4 GW that reads "discussions" (five decks, 23 March to 5 November 2026), and C940-316 settled those reading "opportunities" right (to 17 February 2026).
+
+c925:a1c2761928ee921e dte 2026-11-05 4 GW settled known limits (9 eye read(s) agree)
+   C940-99:     - K16 not right, mended: Oncor's "Utility + Government 4 GW" on the non-data-center slide (Sempra, 5 November 2026) read as data centers, from the next cell.
+
+c925:4e70c6c6650f942b firstenergy 2026-10-27 4 GW settled known limits (settled by hand: listed: between two figures, the words up to the last comma go to the ear)
+   C940-411: FirstEnergy's release of 27 October 2026, "is in active negotiations for approximately 4 gigawatts of additional load", is read asked from its own sentence: right, as 9 reads found.
+
+c925:9dd1f7df559aa0d3 nextera 2026-05-18 130 GW settled known limits (12 eye read(s) agree)
+   C940-424: The merger deck's sentence "more than 130 GW of large-load opportunities in its pipeline" (18 May 2026) is right, as 16 reads found: it is another row than the template's 130+ GW (C940-396);
+
+c925:9dd1f7df559aa0d3 nextera 2026-05-18 130 GW settled known limits (12 eye read(s) agree)
+   C940-75:   - Not right, 2: the merger slides of 18 May 2026 ("130+ GW large load", "15 GW of large load hubs by 2035"), VA from "Dominion Energy Virginia" in another clause.
+
+c925:e6e5abf981a7033d nextera 2026-05-18 15 GW settled known limits (12 eye read(s) agree)
+   C940-75:   - Not right, 2: the merger slides of 18 May 2026 ("130+ GW large load", "15 GW of large load hubs by 2035"), VA from "Dominion Energy Virginia" in another clause.
+
+c925:6a3c912b0c7e0ff0 sempra 2026-11-05 5 GW settled known limits (settled by hand: listed: slides whose text runs together (Oncor's slides of 2 April and 6 )
+   C940-345: The other was the reader's of this pass: Oncor's 5 GW of 5 November 2026 ("Diversified Energy Demand Across Texas"), written right, takes "Potential" from the next label, settled by hand as the listed kind of slides whose text runs together.
+
+c925:6a3c912b0c7e0ff0 sempra 2026-11-05 5 GW settled known limits (settled by hand: listed: slides whose text runs together (Oncor's slides of 2 April and 6 )
+   C940-324: Oncor's "Oil + Gas 5 GW Potential increase to current ... peak load" (5 November 2026), called right, takes the next label's "Potential", the listed kind (settled by hand).
+
+c925:92d359aea0da837d sempra 2026-11-05 14 GW settled known limits (13 eye read(s) agree)
+   C940-88:   - Not right: K18, Oncor's 14 GW of Conditional Load (5 November 2026) takes "Eligible" from the figure before it.
+
+c925:50298c1c2edae985 wec 2026-12-04 3,200 MW settled known limits (settled by hand: listed: a data-center company named without 'data center' (WEC's footnote)
+   C940-414:     - WEC's footnote of 4 December 2026, "*Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth": the 400 MW is right, as 11 reads found; the listed limits are the footnote's 3,200 MW and 1,300 MW.
+
+c925:a323b6dd9fd365da wec 2026-12-04 1,300 MW settled known limits (settled by hand: listed: a data-center company named without 'data center' (WEC's footnote)
+   C940-414:     - WEC's footnote of 4 December 2026, "*Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth": the 400 MW is right, as 11 reads found; the listed limits are the footnote's 3,200 MW and 1,300 MW.
+
+c925:36d2d1449b5c6602 aes 2024-08-01 1.2 GW settled right (7 eye read(s) agree)
+   C940-315:     - AES's 1.2 GW of the 10-Q of 1 August 2024, not stated (K30, the ninth difference, called not sure), is the listed sub-bullet whose lead-in was not kept, word for word, but two reads had settled it right; now a Known limit by hand.
+
+c925:99a362c2ead24e8e brighthorizon 2026-02-04 600 MW settled right (16 eye read(s) agree)
+   C940-144:     - Not right, Known limits (1): Black Hills's "Battery storage for Colorado emission reduction requirements (50 MW in 2027) Minimal investment to serve 600 MW of data center demand" (4 February 2026) gives the 600 MW CO, and now PSCO; the load is Wyoming's.
+
+c925:ea3cc4a022f31f6c brighthorizon 2026-02-04 600 MW settled right (11 eye read(s) agree)
+   C940-144:     - Not right, Known limits (1): Black Hills's "Battery storage for Colorado emission reduction requirements (50 MW in 2027) Minimal investment to serve 600 MW of data center demand" (4 February 2026) gives the 600 MW CO, and now PSCO; the load is Wyoming's.
+
+c925:39e09fcd47bc67a3 brighthorizon 2026-05-06 600 MW settled right (14 eye read(s) agree)
+   C940-447:   - Dropped, read blind: 60 of 60 as settled; 57 right and 3 Known limits by Q7's default: TEP's "total of 600 MW" (1 August 2025), and ITC's "800 MW ... an additional 800 MW" (3 November 2026) and "another 1,600 MW" (6 May 2026) in Fortis's reports.
+
+c925:db2c83878b47129c brighthorizon 2026-08-05 600 MW settled right (7 eye read(s) agree)
+   C940-347:   - The one difference was this pass's: Black Hills's "Our current financial plan includes 600 MW by 2030" (5 August 2026) takes its stage, asked, from "pipeline" in the sentence before, which the reader is meant to do (Known limits: "A figure with no stage of its own can take one from the sentence before, and its row says so"); the first pass marked it a Known limit, and it is right.
+
+c925:3b44876e6595de50 centerpoint 2026-04-23 10 gigawatts settled right (12 eye read(s) agree)
+   C940-315: Of CenterPoint's 18 rows with no state, 12 are figures of Houston whose words, or the text read before them, name only Houston, or whose Houston chart names no place; 9 were settled Known limits and 3 right: the 57 GW, the 10 GW of the release of 19 February 2026 ("we will deliver 10 gigawatts of new load by the end of 2029", after a sentence naming Houston), and the 12 GW of the release of 23 April 2026, whose sente
+
+c925:7bfdda030cce3e12 centerpoint 2026-04-23 12.2 gigawatts settled right (12 eye read(s) agree)
+   C940-72:   - Not mended: CenterPoint's slide of 23 April 2026 gives 7.5 GW firmly committed for 4Q 2025 beside 12.2 GW for 1Q 2026; the 7.5 GW row carries the filing's date, one more chart repeat under another quarter (Known limits).
+
+c925:09e1086f582592d1 cms 2026-04-28 110 MW settled right (10 eye read(s) agree)
+   C940-341: CMS's "~110 MW signed YTD" (28 April 2026), written a Known limit as a chart value, has its own words after it (right, as three reads had it).
+
+c925:391e4cffa06a1ff2 cms 2026-07-28 9 GW settled right (8 eye read(s) agree)
+   C940-338:   - 3 Known limits, each listed: CenterPoint's chart of cumulative energization, 9 GW and 11 GW (28 July 2026), and NextEra's copy of the merger slide, its combined 132 GW (C940-337).
+
+c925:84074f33c0dd38bf dominion 2026-05-18 21 GW settled right (settled by hand: the merger slide's 132 GW and 21 GW read another body's, asked, since men)
+   C940-453: The merger slide's 21 GW ("Largest, most experienced developer 21 GW", 18 May 2026) reads another body's, asked, since mend 116 and is right; the slide's template text runs through it, which the list does not hold as a Known limit (C940-299).
+
+c925:84074f33c0dd38bf dominion 2026-05-18 21 GW settled right (settled by hand: the merger slide's 132 GW and 21 GW read another body's, asked, since men)
+   C940-337:   - 2 Known limits: NextEra's copy of the merger slide (18 May 2026) prints its values before its labels ("60 GW 51 GW 21 GW 132 GW NextEra Energy Resources Dominion VA FPL Large Load Pipeline"), so Dominion VA's 51 GW and FPL's 21 GW give no row there (and its 132 GW is left out as NextEra Energy Resources');
+
+c925:dd91eda334db438f dominion 2026-05-18 132 GW settled right (settled by hand: the merger slide's 132 GW and 21 GW read another body's, asked, since men)
+   C940-348:   - Two the first pass called Known limits are right as settled: the merger slide's 132 GW of 18 May 2026, read as another body's since mend 116, whose template text the Known limits list does not hold; and Oncor's 17 GW of 6 August 2026, which reads in study from "studied", while the Batch Zero entry is of base and studied load read as asked.
+
+c925:dd91eda334db438f dominion 2026-05-18 132 GW settled right (settled by hand: the merger slide's 132 GW and 21 GW read another body's, asked, since men)
+   C940-337:   - 2 Known limits: NextEra's copy of the merger slide (18 May 2026) prints its values before its labels ("60 GW 51 GW 21 GW 132 GW NextEra Energy Resources Dominion VA FPL Large Load Pipeline"), so Dominion VA's 51 GW and FPL's 21 GW give no row there (and its 132 GW is left out as NextEra Energy Resources');
+
+c925:ecfc96b6c4c0263d dominion 2026-05-18 8 GW settled right (9 eye read(s) agree)
+   C940-227: NorthWestern's 26 (C940-224's Known limit); the merger deck of 18 May 2026 (Dominion's 8 GW at FPL in FL, NextEra's 15 GW of large load hubs named Virginia, FPL's own 8 GW with three states named, all Known limits);
+
+c925:bcbc14df4c4433ec dte 2025-11-07 4 GW settled right (8 eye read(s) agree)
+   C940-277: DTE's "3-4 GW" of 7 November 2025 (K31) now reads "opportunities", its own word, through the figure before it; the five of 2026 take "discussions" from the bullet before in the same way, still not their own "opportunities"; the class stays asked (Known limits).
+
+c925:adfe9fd87a8aec2c dte 2026-02-17 4 GW settled right (settled by hand: C940-316: the 4 GW of DTE's '3-4 GW' reads its own 'opportunities' (decks)
+   C940-344: DTE's 4 GW of "an additional 3-4 GW" (17 February 2026), written a Known limit, reads its own "opportunities" (settled by hand, C940-316).
+
+c925:a27e1be4c6d74a18 dte 2026-07-28 4 GW settled right (21 eye read(s) agree)
+   C940-447: The 11 Known limits are each listed: CenterPoint's "~4 GWs" of studied load read asked (28 July 2026) and its 10-Q's "10 gigawatts of its previously submitted base load demand" (C940-297);
+
+c925:a27e1be4c6d74a18 dte 2026-07-28 4 GW settled right (21 eye read(s) agree)
+   C940-344: CenterPoint's "Eligible as Base Load(2) ~10GWs" (28 July 2026), written a Known limit, reads asked as base-load submissions are (the listed limit is the studied load's ~4 GWs read asked; ten reads had it right).
+
+c925:bf7205d97bd8c3b1 exelon 2026-02-12 18 GW settled right (12 eye read(s) agree)
+   C940-51: Exelon's "18 GW Commitments" (12 February 2026), a Known limit named to ComEd, also falls to Exelon now.
+
+c925:11d6f5c9a77746bc firstenergy 2026-10-27 4 gigawatts settled right (12 eye read(s) agree)
+   C940-280:   - New Known limit (K4): FirstEnergy's "Pipeline demand at 19 GW; in active contract negotiations with ~4 GW" (27 October 2026).
+
+c925:f1c2d619838b39b4 nisource 2026-05-06 300 MW settled right (13 eye read(s) agree)
+   C940-454: After the full read: 57 right and 3 Known limits, the third and fourth Fortis reports of ITC (the 1,600 MW and the substation of 300 MW, 6 May 2026, Q7's default).
+
+c925:f1c2d619838b39b4 nisource 2026-05-06 300 MW settled right (13 eye read(s) agree)
+   C940-436: Fortis's report of 6 May 2026 that at ITC "the substation was completed to support 300 megawatts ("MW") of load growth" is ITC's, a sister company that files its own reports: Q7's default, a Known limit, settled so by hand with ITC's other figures ("substation of 300 MW";
+
+c925:3f05b17722340fa7 pge 2026-04-23 10 GWs settled right (15 eye read(s) agree)
+   C940-315: Of CenterPoint's 18 rows with no state, 12 are figures of Houston whose words, or the text read before them, name only Houston, or whose Houston chart names no place; 9 were settled Known limits and 3 right: the 57 GW, the 10 GW of the release of 19 February 2026 ("we will deliver 10 gigawatts of new load by the end of 2029", after a sentence naming Houston), and the 12 GW of the release of 23 April 2026, whose sente
+
+c925:74a4c96f79842985 portland 2026-05-12 1.7 GW settled right (8 eye read(s) agree)
+   C940-163:   - Rows whose kind is data centers from words after the figure, where those words lie past another figure or more than 60 characters on: 9 of 323. 6 right. 2 not right, mended: PGE's "1.7 GW of additional incremental large load requests through 2028 and 2032 Oregon's data center legislation" (12 May 2026) and NextEra's "15 GW of large load hubs by 2035 1. 2025 - 2032E CAGR SaaS revenue enabled by AI partnership" (18
+
+c925:d3f5e4b14bf1d66d pseg 2025-08-05 9,400 megawatts settled right (17 eye read(s) agree)
+   C940-433:   - Dropped, read blind: 60 of 60 as settled; 59 right and 1 listed Known limit, PSE&G's slide of 5 August 2025 whose two columns run together (9,400 MW, C940-291).
+
+c925:d3f5e4b14bf1d66d pseg 2025-08-05 9,400 megawatts settled right (17 eye read(s) agree)
+   C940-426:   - Dropped, read blind: 60 of 60 as settled; 59 right and 1 listed Known limit, PSE&G's slide of 5 August 2025 whose two columns run together (9,400 MW, C940-291).
+
+c925:d3f5e4b14bf1d66d pseg 2025-08-05 9,400 megawatts settled right (17 eye read(s) agree)
+   C940-424:   - Dropped, read blind: 60 of 60 as settled; 59 right and 1 listed Known limit, PSE&G's slide of 5 August 2025 whose two columns run together (9,400 MW, C940-291).
+
+c925:d3f5e4b14bf1d66d pseg 2025-08-05 9,400 megawatts settled right (17 eye read(s) agree)
+   C940-358: PSE&G's 9,400 MW of 5 August 2025 is a listed Known limit (C940-291).
+
+c925:d3f5e4b14bf1d66d pseg 2025-08-05 9,400 megawatts settled right (17 eye read(s) agree)
+   C940-291:   - Dropped sentences: 59 of 60 right, 1 Known limit: PSE&G's slides of 5 August 2025 run two columns together ("PSE&G large load inquires for new service connections rose to more than • CIP minimizes margin volatility ... regardless of the 9,400 megawatts as of June 30, 2025"), so the slides' 9,400 MW has no load word beside it and is dropped; the release of the same day gives it as a row (D2).
+
+c925:7c1b4406453d34d8 sempra 2024-04-02 26 GW settled right (15 eye read(s) agree)
+   C940-171:   - 4 groups are Known limits already listed: the slide of 2 April 2024 (one facility's 2.6 GW with "pipeline" and "in 2023" from other columns; the Permian's 26 GW forecast for 2040) and of 6 August 2024 (24 GW of Permian demand read as data centers;
+
+c925:ac041ab52820381c sempra 2025-02-25 137 gigawatts settled right (11 eye read(s) agree)
+   C940-448: Oncor's own line of 25 February 2025 ("its LC&I interconnection queue of customer requests ... exceeded 137 gigawatts") gives the row in TX and is right; the Known limit is Sempra's line of the same figure (C940-276).
+
+c925:ac041ab52820381c sempra 2025-02-25 137 gigawatts settled right (11 eye read(s) agree)
+   C940-310:   - Sempra's copy of Oncor's 137 GW (25 February 2025) is a line of Sempra's own, the Known limit of a sentence cut at a line in lower case (C940-276).
+
+c925:3433f3fffc11bf3b sempra 2026-08-06 17 GW settled right (10 eye read(s) agree)
+   C940-348:   - Two the first pass called Known limits are right as settled: the merger slide's 132 GW of 18 May 2026, read as another body's since mend 116, whose template text the Known limits list does not hold; and Oncor's 17 GW of 6 August 2026, which reads in study from "studied", while the Batch Zero entry is of base and studied load read as asked.
+
+c925:3433f3fffc11bf3b sempra 2026-08-06 17 GW settled right (10 eye read(s) agree)
+   C940-316:     - Oncor's "base load", which the Batch Zero limit names ("Oncor's 'base load' figures read asked"): of six such rows, three were settled Known limits and three right, among them the two copies of the 27 GW of 6 August 2026 ("approximately 27 GW of base load and 17 GW of studied load") and of the 24 GW of 5 November 2026 ("approximately 24 GW of large load has been classified as base load"), one each way.
+
+c925:959f2c226451e8a8 sempra 2026-08-06 17 gigawatts settled right (12 eye read(s) agree)
+   C940-348:   - Two the first pass called Known limits are right as settled: the merger slide's 132 GW of 18 May 2026, read as another body's since mend 116, whose template text the Known limits list does not hold; and Oncor's 17 GW of 6 August 2026, which reads in study from "studied", while the Batch Zero entry is of base and studied load read as asked.
+
+c925:959f2c226451e8a8 sempra 2026-08-06 17 gigawatts settled right (12 eye read(s) agree)
+   C940-316:     - Oncor's "base load", which the Batch Zero limit names ("Oncor's 'base load' figures read asked"): of six such rows, three were settled Known limits and three right, among them the two copies of the 27 GW of 6 August 2026 ("approximately 27 GW of base load and 17 GW of studied load") and of the 24 GW of 5 November 2026 ("approximately 24 GW of large load has been classified as base load"), one each way.
+
+c925:e71ae51044b90827 sempra 2026-08-06 17 GW settled right (7 eye read(s) agree)
+   C940-348:   - Two the first pass called Known limits are right as settled: the merger slide's 132 GW of 18 May 2026, read as another body's since mend 116, whose template text the Known limits list does not hold; and Oncor's 17 GW of 6 August 2026, which reads in study from "studied", while the Batch Zero entry is of base and studied load read as asked.
+
+c925:e71ae51044b90827 sempra 2026-08-06 17 GW settled right (7 eye read(s) agree)
+   C940-316:     - Oncor's "base load", which the Batch Zero limit names ("Oncor's 'base load' figures read asked"): of six such rows, three were settled Known limits and three right, among them the two copies of the 27 GW of 6 August 2026 ("approximately 27 GW of base load and 17 GW of studied load") and of the 24 GW of 5 November 2026 ("approximately 24 GW of large load has been classified as base load"), one each way.
+
+c925:3bc60560af8658ee sempra 2026-11-05 4 gigawatts settled right (10 eye read(s) agree)
+   C940-150:   - Still joined, Known limits (charts): on Oncor's slide of 5 November 2026, "Utility + Government 4 GW" and the "Other" 4 GW, a chart with no table heading.
+
+c925:92f755adb10d8a0e sempra 2026-11-05 4 GW settled right (8 eye read(s) agree)
+   C940-150:   - Still joined, Known limits (charts): on Oncor's slide of 5 November 2026, "Utility + Government 4 GW" and the "Other" 4 GW, a chart with no table heading.
+
+c925:a6c85c93aa2633b5 sempra 2026-11-05 19 gigawatts settled right (12 eye read(s) agree)
+   C940-416: The Known limits are each listed: WEC's copies with no state (Vantage, Port Washington, Cloverleaf, the I-94 corridor), CenterPoint's two charts and its 12 GW naming no state (3), Oncor's 19 GW of Batch Zero eligible load (5 November 2026), AES Indiana's 390 MW, and CMS's pipeline chart.
+
+c925:35b473eef2067e69 tep 2026-05-06 300 MW settled right (16 eye read(s) agree)
+   C940-454: After the full read: 57 right and 3 Known limits, the third and fourth Fortis reports of ITC (the 1,600 MW and the substation of 300 MW, 6 May 2026, Q7's default).
+
+c925:35b473eef2067e69 tep 2026-05-06 300 MW settled right (16 eye read(s) agree)
+   C940-436: Fortis's report of 6 May 2026 that at ITC "the substation was completed to support 300 megawatts ("MW") of load growth" is ITC's, a sister company that files its own reports: Q7's default, a Known limit, settled so by hand with ITC's other figures ("substation of 300 MW";
+
+c925:5b32bc99ba1d35e8 wec 2026-10-30 2.2 GWs settled right (16 eye read(s) agree)
+   C940-375: WEC's "This site has the potential to add an incremental 2.2 GWs" (30 October 2026) is drawn twice: Wisconsin Electric's copy (WI, from the filer) right, WEC Energy Group's (no state) a Known limit, as C940-372 counted.
+
+c925:5b32bc99ba1d35e8 wec 2026-10-30 2.2 GWs settled right (16 eye read(s) agree)
+   C940-329:   - 1 is WEC's "potential to add an incremental 2.2 GWs" (8 rows): WI on six, no state on WEC Energy Group's rows of 4 August and 30 October 2026, which are in the Known limit for WEC's rows with no state.

@@ -1,0 +1,4 @@
+17 200 19536 read https://www.pa.gov/privacy-policy/
+18 200  read https://dps.ny.gov/disclaimer
+19 403 380 HTTP 403 https://www.michigan.gov/robots.txt
+20 200 239 read https://mi-psc.my.site.com/robots.txt

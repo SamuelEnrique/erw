@@ -1,0 +1,50 @@
+FFFF                                                                     [100%]
+================================== FAILURES ===================================
+____________ TestMendNineteen.test_a_peak_demand_record_is_no_load ____________
+
+self = <test_session26020_c940_mend13.TestMendNineteen testMethod=test_a_peak_demand_record_is_no_load>
+
+    def test_a_peak_demand_record_is_no_load(self):  # Sempra, 7 May 2024 (I44)
+        r, _ = read(find("sempra", "All-time peak demand record of 85 GW", filed="2024-05-07"))
+>       self.assertNotIn("85", r)
+E       AssertionError: '85' unexpectedly found in {'85': {'event_id': 'c925:7b748ec5998c74cf', 'event_date': '2024-05-07', 'event_type': 'filing', 'parties': 'Oncor Electric Delivery', 'entity_ids': '', 'mw': '85000', 'status': 'asked', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/1193311/000119312524132611/d821116dex992.htm', 'x_parent': 'Sempra', 'x_parent_cik': '1032208', 'x_slug': 'sempra', 'x_utility_basis': 'named', 'x_state': 'TX', 'x_state_basis': "the named company's one state in EIA-861", 'x_grid': 'ERCOT', 'x_grid_basis': 'named in the sentence', 'x_value_as_written': '85', 'x_unit_as_written': 'GW', 'x_qualifier': '', 'x_measure_words': 'All-time peak demand record of', 'x_stage_words': 'prospective', 'x_stage_basis': 'the sentence before', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0001193125-24-132611', 'x_period': '2024-05-06', 'x_text': 'table or slide', 'x_load_kind': 'large load; the sentence names data centers', 'x_whose': "the company's", 'x_sentence_sha1': '75f9c4960cf411e7e3fb20cf127ecd5da7917d2a', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:150: AssertionError
+__________ TestMendNineteen.test_an_agreement_request_is_no_request ___________
+
+self = <test_session26020_c940_mend13.TestMendNineteen testMethod=test_an_agreement_request_is_no_request>
+
+    def test_an_agreement_request_is_no_request(self):  # MDU's 10-K of 22 February 2024 (inherit_read I25)
+        r, _ = read(find("mdu", "the data center requires 180 megawatts", filed="2024-02-22"))
+>       self.assertEqual(r["180"]["status"], "under agreement")
+E       AssertionError: 'asked' != 'under agreement'
+E       - asked
+E       + under agreement
+
+tests\test_session26020_c940_mend13.py:146: AssertionError
+_________ TestMendNineteen.test_temporary_emergency_units_are_no_load _________
+
+self = <test_session26020_c940_mend13.TestMendNineteen testMethod=test_temporary_emergency_units_are_no_load>
+
+    def test_temporary_emergency_units_are_no_load(self):  # CenterPoint, 27 October 2026 (I14 to I17)
+        r, _ = read(find("centerpoint", "temporary emergency electric energy", filed="2026-10-27"))
+>       self.assertNotIn("27", r)
+E       AssertionError: '27' unexpectedly found in {'27': {'event_id': 'c925:0fdac4ae9769148a', 'event_date': '2026-10-27', 'event_type': 'filing', 'parties': 'CenterPoint Houston Electric', 'entity_ids': '', 'mw': '27', 'status': 'asked', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/1130310/000110465926118963/tm2628051d1_ex99-1.htm', 'x_parent': 'CenterPoint Energy Inc', 'x_parent_cik': '1130310', 'x_slug': 'centerpoint', 'x_utility_basis': 'named', 'x_state': 'OH', 'x_state_basis': 'named in the sentence', 'x_grid': 'ERCOT', 'x_grid_basis': 'named in the sentence', 'x_value_as_written': '27', 'x_unit_as_written': 'megawatt', 'x_qualifier': '', 'x_measure_words': "customer experiences Houston Electric's release of its large", 'x_stage_words': 'opportunities', 'x_stage_basis': 'the sentence before', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0001104659-26-118963', 'x_period': '2026-10-27', 'x_text': 'prose', 'x_load_kind': 'large load; data centers not named in the sentence or the text read before it', 'x_whose': "the company's", 'x_sentence_sha1': '921d717c50bfeeee4e2f8da5fc34eb1e86bca23e', 'x_found_again': 'yes'}, '32': {'event_id': 'c925:0faf83b296428ab3', 'event_date': '2026-10-27', 'event_type': 'filing', 'parties': 'CenterPoint Houston Electric', 'entity_ids': '', 'mw': '32', 'status': 'asked', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/1130310/000110465926118963/tm2628051d1_ex99-1.htm', 'x_parent': 'CenterPoint Energy Inc', 'x_parent_cik': '1130310', 'x_slug': 'centerpoint', 'x_utility_basis': 'named', 'x_state': 'OH', 'x_state_basis': 'named in the sentence', 'x_grid': 'ERCOT', 'x_grid_basis': 'named in the sentence', 'x_value_as_written': '32', 'x_unit_as_written': 'MW', 'x_qualifier': '', 'x_measure_words': '(continues the figure before it) MW to', 'x_stage_words': 'opportunities', 'x_stage_basis': 'the sentence before', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0001104659-26-118963', 'x_period': '2026-10-27', 'x_text': 'prose', 'x_load_kind': 'large load; data centers not named in the sentence or the text read before it', 'x_whose': "the company's", 'x_sentence_sha1': '921d717c50bfeeee4e2f8da5fc34eb1e86bca23e', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:158: AssertionError
+________ TestMendNineteen.test_what_transmission_can_carry_is_no_load _________
+
+self = <test_session26020_c940_mend13.TestMendNineteen testMethod=test_what_transmission_can_carry_is_no_load>
+
+    def test_what_transmission_can_carry_is_no_load(self):  # Sempra, 7 May 2026 (I49)
+        r, _ = read(find("sempra", "to enable approximately 4 gigawatts of new load", filed="2026-05-07"))
+>       self.assertNotIn("4", r)
+E       AssertionError: '4' unexpectedly found in {'4': {'event_id': 'c925:6743974412c07de8', 'event_date': '2026-05-07', 'event_type': 'filing', 'parties': 'Oncor Electric Delivery', 'entity_ids': '', 'mw': '4000', 'status': 'in study', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/1193311/000119312526210424/d21793dex991.htm', 'x_parent': 'Sempra', 'x_parent_cik': '1032208', 'x_slug': 'sempra', 'x_utility_basis': 'the filer (it files apart from its parent)', 'x_state': 'TX', 'x_state_basis': "the filer's: the named company's one state in EIA-861", 'x_grid': 'ERCOT', 'x_grid_basis': 'named in the sentence', 'x_value_as_written': '4', 'x_unit_as_written': 'gigawatts', 'x_qualifier': 'approximately', 'x_measure_words': 'new load and address other reliability issues', 'x_stage_words': 'study', 'x_stage_basis': 'the sentence before', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0001193125-26-210424', 'x_period': '2026-05-04', 'x_text': 'prose', 'x_load_kind': 'large load; data centers not named in the sentence or the text read before it', 'x_whose': "the company's", 'x_sentence_sha1': 'fab095a0c8bb13a985146c98b01df6c0336e7744', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:154: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendNineteen::test_a_peak_demand_record_is_no_load
+FAILED tests/test_session26020_c940_mend13.py::TestMendNineteen::test_an_agreement_request_is_no_request
+FAILED tests/test_session26020_c940_mend13.py::TestMendNineteen::test_temporary_emergency_units_are_no_load
+FAILED tests/test_session26020_c940_mend13.py::TestMendNineteen::test_what_transmission_can_carry_is_no_load
+4 failed, 18 deselected in 0.28s

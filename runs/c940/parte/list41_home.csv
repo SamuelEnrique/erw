@@ -1,0 +1,6 @@
+host_key,kind,method,url
+wautc,home,GET,https://www.utc.wa.gov/
+mspsc,home,GET,https://www.psc.ms.gov/
+nmprc,home,GET,https://www.prc.nm.gov/
+okocc,home,GET,https://oklahoma.gov/occ.html
+madpu,home,GET,https://www.mass.gov/orgs/department-of-public-utilities

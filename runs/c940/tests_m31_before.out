@@ -1,0 +1,59 @@
+FFFF                                                                     [100%]
+================================== FAILURES ===================================
+________ TestMendThirtyOne.test_contracts_submitted_to_the_commission _________
+
+self = <test_session26020_c940_mend13.TestMendThirtyOne testMethod=test_contracts_submitted_to_the_commission>
+
+    def test_contracts_submitted_to_the_commission(self):  # DTE, 30 April 2026 (S45)
+        r, _ = read(find("dte", "submitted energy contracts", filed="2026-04-30"))
+>       self.assertEqual(r["1"]["status"], "under agreement")
+E       AssertionError: 'asked' != 'under agreement'
+E       - asked
+E       + under agreement
+
+tests\test_session26020_c940_mend13.py:339: AssertionError
+____________ TestMendThirtyOne.test_detailed_engineering_underway _____________
+
+self = <test_session26020_c940_mend13.TestMendThirtyOne testMethod=test_detailed_engineering_underway>
+
+    def test_detailed_engineering_underway(self):  # Dominion, 1 March 2024 (S52)
+        r, _ = read(find("dominion", "of requests for detailed engineering", filed="2024-03-01"))
+>       self.assertEqual(r["8,500"]["status"], "in study")
+E       AssertionError: 'asked' != 'in study'
+E       - asked
+E       + in study
+
+tests\test_session26020_c940_mend13.py:343: AssertionError
+___________ TestMendThirtyOne.test_firstenergy_state_slides_of_2024 ___________
+
+self = <test_session26020_c940_mend13.TestMendThirtyOne testMethod=test_firstenergy_state_slides_of_2024>
+
+    def test_firstenergy_state_slides_of_2024(self):  # FirstEnergy, 8 November 2024 (S60 to S62; mend 18's 2,700 MW)
+        r, _ = read(find("firstenergy", "estimated at +8,800MW", filed="2024-11-08"))
+>       self.assertEqual((r["160"]["status"], r["8,800"]["status"]), ("in service", "in study"))
+E       AssertionError: Tuples differ: ('asked', 'asked') != ('in service', 'in study')
+E       
+E       First differing element 0:
+E       'asked'
+E       'in service'
+E       
+E       - ('asked', 'asked')
+E       + ('in service', 'in study')
+
+tests\test_session26020_c940_mend13.py:347: AssertionError
+__________ TestMendThirtyOne.test_generation_that_could_support_load __________
+
+self = <test_session26020_c940_mend13.TestMendThirtyOne testMethod=test_generation_that_could_support_load>
+
+    def test_generation_that_could_support_load(self):  # DTE's slides of 7 November 2025 (S40)
+        r, sk = read(find("dte", "could support up to ~2.8 GW", filed="2025-11-07"))
+>       self.assertNotIn("2.8", r)
+E       AssertionError: '2.8' unexpectedly found in {'3': {'event_id': 'c925:f064d53d3a3fc095', 'event_date': '2025-11-07', 'event_type': 'filing', 'parties': 'DTE Energy Co', 'entity_ids': '', 'mw': '3000', 'status': 'asked', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/936340/000093634025000231/a2025eeipresentationfina.htm', 'x_parent': 'DTE Energy Co', 'x_parent_cik': '936340', 'x_slug': 'dte', 'x_utility_basis': 'the parent', 'x_state': 'MI', 'x_state_basis': "the parent's one state in EIA-861", 'x_grid': 'MISO', 'x_grid_basis': 'named in the sentence', 'x_value_as_written': '3', 'x_unit_as_written': 'GW', 'x_qualifier': '~', 'x_measure_words': 'data center opportunities provide upside to long-term plan', 'x_stage_words': 'opportunities', 'x_stage_basis': 'the sentence', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0000936340-25-000231', 'x_period': '2025-11-07', 'x_text': 'prose', 'x_load_kind': 'data centers (the words after it)', 'x_whose': "the company's", 'x_sentence_sha1': 'f3f7a4dbe0f587b146b6ce50d24a792b225c7c74', 'x_found_again': 'yes'}, '6': {'event_id': 'c925:aa8d25bdb90a1999', 'event_date': '2025-11-07', 'event_type': 'filing', 'parties': 'DTE Energy Co', 'entity_ids': '', 'mw': '6000', 'status': 'asked', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/936340/000093634025000231/a2025eeipresentationfina.htm', 'x_parent': 'DTE Energy Co', 'x_parent_cik': '936340', 'x_slug': 'dte', 'x_utility_basis': 'the parent', 'x_state': 'MI', 'x_state_basis': "the parent's one state in EIA-861", 'x_grid': 'MISO', 'x_grid_basis': 'named in the sentence', 'x_value_as_written': '6', 'x_unit_as_written': 'GW', 'x_qualifier': '', 'x_measure_words': 'could drive over operating EPS CAGR from -', 'x_stage_words': 'pipeline', 'x_stage_basis': 'the sentence', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0000936340-25-000231', 'x_period': '2025-11-07', 'x_text': 'prose', 'x_load_kind': 'large load; the sentence names data centers', 'x_whose': "the company's", 'x_sentence_sha1': 'f3f7a4dbe0f587b146b6ce50d24a792b225c7c74', 'x_found_again': 'yes'}, '4': {'event_id': 'c925:bcbc14df4c4433ec', 'event_date': '2025-11-07', 'event_type': 'filing', 'parties': 'DTE Energy Co', 'entity_ids': '', 'mw': '4000', 'status': 'asked', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/936340/000093634025000231/a2025eeipresentationfina.htm', 'x_parent': 'DTE Energy Co', 'x_parent_cik': '936340', 'x_slug': 'dte', 'x_utility_basis': 'the parent', 'x_state': 'MI', 'x_state_basis': "the parent's one state in EIA-861", 'x_grid': 'MISO', 'x_grid_basis': 'named in the sentence', 'x_value_as_written': '4', 'x_unit_as_written': 'GW', 'x_qualifier': 'range from 3 (the upper figure taken)', 'x_measure_words': 'new load', 'x_stage_words': 'queue', 'x_stage_basis': 'the sentence', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0000936340-25-000231', 'x_period': '2025-11-07', 'x_text': 'prose', 'x_load_kind': 'large load; the sentence names data centers', 'x_whose': "the company's", 'x_sentence_sha1': 'f3f7a4dbe0f587b146b6ce50d24a792b225c7c74', 'x_found_again': 'yes'}, '2.8': {'event_id': 'c925:d86d9313d128c7ec', 'event_date': '2025-11-07', 'event_type': 'filing', 'parties': 'DTE Energy Co', 'entity_ids': '', 'mw': '2800', 'status': 'asked', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/936340/000093634025000231/a2025eeipresentationfina.htm', 'x_parent': 'DTE Energy Co', 'x_parent_cik': '936340', 'x_slug': 'dte', 'x_utility_basis': 'the parent', 'x_state': 'MI', 'x_state_basis': "the parent's one state in EIA-861", 'x_grid': 'MISO', 'x_grid_basis': 'named in the sentence', 'x_value_as_written': '2.8', 'x_unit_as_written': 'GW', 'x_qualifier': '~', 'x_measure_words': 'new load', 'x_stage_words': 'queue', 'x_stage_basis': 'the sentence', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0000936340-25-000231', 'x_period': '2025-11-07', 'x_text': 'prose', 'x_load_kind': 'large load; the sentence names data centers', 'x_whose': "the company's", 'x_sentence_sha1': 'f3f7a4dbe0f587b146b6ce50d24a792b225c7c74', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:335: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtyOne::test_contracts_submitted_to_the_commission
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtyOne::test_detailed_engineering_underway
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtyOne::test_firstenergy_state_slides_of_2024
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtyOne::test_generation_that_could_support_load
+4 failed, 53 deselected in 0.31s

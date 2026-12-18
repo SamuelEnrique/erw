@@ -1,0 +1,544 @@
+rows in both: 969 rows with a column changed: 239 {'x_accession': 221, 'parties': 23, 'x_utility_basis': 23, 'x_stage_words': 12, 'x_stage_basis': 12, 'status': 5, 'x_state_basis': 1, 'x_grid_basis': 1, 'x_whose': 2, 'x_qualifier': 3, 'x_load_kind': 1}
+firstenergy 2026-10-27 175 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-07-28 80 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-04-28 1530 asked (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+firstenergy 2026-07-28 275 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-02-17 1480 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+firstenergy 2026-07-28 1480 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+northwestern 2026-02-12 175 asked (ex991pressreleaseq42025.htm)
+     x_accession: '' -> '0001993004-26-000008'
+pge 2025-02-13 4050 asked (q424earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000008'
+exelon 2025-05-01 16000 in study (exc-20250501ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-25-000110'
+pge 2026-07-23 140 under agreement (q226earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000047'
+pge 2026-04-23 140 under agreement (q126earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000032'
+pge 2025-07-31 1400 in study (q225earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000131'
+exelon 2024-02-21 6000 not stated (exc-20240221ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-24-000050'
+pge 2026-04-23 650 asked (q126earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000032'
+firstenergy 2026-07-28 990 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-07-28 2845 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-07-28 770 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-04-28 1480 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+firstenergy 2026-02-17 4085 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+northwestern 2026-02-12 1100 asked (ex991pressreleaseq42025.htm)
+     x_accession: '' -> '0001993004-26-000008'
+firstenergy 2026-04-28 1965 asked (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+exelon 2025-05-01 12000 in study (exc-20250501ex992.htm)
+     x_accession: '' -> '0001109357-25-000110'
+northwestern 2025-02-13 75 asked (ex991pressreleaseq42024.htm)
+     x_accession: '' -> '0001993004-25-000023'
+pge 2026-04-23 3550 in study (q126earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000032'
+firstenergy 2026-07-28 4775 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-04-28 80 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+firstenergy 2026-07-28 7510 asked (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-04-28 1350 asked (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+pge 2026-07-23 3880 in study (q226earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000047'
+firstenergy 2026-10-27 3045 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-02-17 1110 asked (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+exelon 2026-10-30 9000 asked (exc-20261030ex992.htm)
+     parties: 'Mid-Atlantic' -> 'Exelon Corp (Mid-Atlantic)'
+     x_utility_basis: 'as the deck names it' -> "the parent (the deck's Mid-Atlantic column)"
+     x_accession: '' -> '0001109357-26-000092'
+firstenergy 2026-07-28 4085 asked (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-04-28 190 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+pge 2025-10-23 1600 in study (q325earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000147'
+firstenergy 2026-10-27 1425 asked (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+pge 2026-02-12 1600 in study (q425earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000008'
+firstenergy 2026-10-27 7880 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2025-04-23 80000 in study (ex9921q25festrategicfina.htm)
+     x_accession: '' -> '0001031296-25-000014'
+firstenergy 2026-04-28 14865 asked (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+northwestern 2025-07-31 75 asked (ex991pressreleaseq22025.htm)
+     x_accession: '' -> '0001993004-25-000122'
+firstenergy 2026-04-28 1675 asked (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+firstenergy 2026-07-28 625 asked (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-07-28 2115 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-04-28 2010 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+exelon 2025-11-04 19000 asked (exc-20251104ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-25-000179'
+firstenergy 2026-02-17 12900 asked (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+northwestern 2026-11-05 1250 under agreement (ex991pressreleaseq32026.htm)
+     x_accession: '' -> '0001993004-26-000060'
+firstenergy 2026-02-17 6540 asked (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+firstenergy 2026-04-28 1480 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+firstenergy 2026-07-28 175 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-04-28 4255 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+exelon 2026-10-30 2000 not stated (exc-20261030ex992.htm)
+     parties: 'Mid-Atlantic' -> 'Exelon Corp (Mid-Atlantic)'
+     x_utility_basis: 'as the deck names it' -> "the parent (the deck's Mid-Atlantic column)"
+     x_accession: '' -> '0001109357-26-000092'
+dte 2026-09-28 4000 asked (dtebusinessupdate92826fi.htm)
+     x_stage_words: 'Opportunities' -> 'discussions'
+     x_stage_basis: 'the sentence' -> 'the figure before it'
+firstenergy 2026-04-28 95000 in study (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+firstenergy 2026-07-28 101000 in study (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+aes 2025-02-28 310 under agreement (q42024earningsreleaseexs.htm)
+     status: 'not stated' -> 'under agreement'
+     x_stage_words: '' -> 'Signed or awarded 6.8 GW of new contracts'
+     x_stage_basis: '' -> 'the sentence before'
+northwestern 2025-07-31 400 asked (ex991pressreleaseq22025.htm)
+     x_accession: '' -> '0001993004-25-000122'
+exelon 2026-10-30 23000 asked (exc-20261030ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-26-000092'
+firstenergy 2025-07-30 2695 under agreement (ex9922q25strategicandfin.htm)
+     x_accession: '' -> '0001031296-25-000039'
+pge 2026-07-23 490 under agreement (q226earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000047'
+firstenergy 2026-02-17 260 asked (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+firstenergy 2026-02-17 1930 asked (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+firstenergy 2025-04-23 70000 in study (ex9921q25festrategicfina.htm)
+     x_accession: '' -> '0001031296-25-000014'
+firstenergy 2026-02-17 1010 asked (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+pge 2026-02-12 3600 asked (q425earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000008'
+firstenergy 2026-04-28 190 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+northwestern 2026-07-30 1500 under agreement (ex991pressreleaseq22026.htm)
+     x_accession: '' -> '0001993004-26-000052'
+firstenergy 2026-02-17 3685 asked (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+pge 2026-07-23 1700 asked (q226earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000047'
+pge 2025-02-13 50 under agreement (q424earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000008'
+northwestern 2026-04-30 150 under agreement (ex991pressreleaseq12026.htm)
+     x_accession: '' -> '0001993004-26-000031'
+firstenergy 2026-04-28 5000 asked (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+ppl 2026-11-06 2300 under agreement (ppl-9302026exhibit991.htm)
+     parties: 'Kentucky Utilities Co' -> 'PPL Corp'
+     x_utility_basis: 'named' -> 'the parent'
+     x_state_basis: 'the text read before it names the state' -> 'the companies named together, their one shared state in EIA-861'
+     x_grid_basis: "the named company's balancing authority in EIA-861" -> 'the companies named together, their one balancing authority in EIA-861'
+firstenergy 2026-07-28 1430 asked (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-10-27 930 asked (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-10-27 117000 in study (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+exelon 2026-10-30 14000 asked (exc-20261030ex992.htm)
+     x_accession: '' -> '0001109357-26-000092'
+firstenergy 2026-02-17 275 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+firstenergy 2025-07-30 2190 under agreement (ex9922q25strategicandfin.htm)
+     x_accession: '' -> '0001031296-25-000039'
+firstenergy 2026-07-28 4400 asked (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-10-27 2190 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+exelon 2025-07-31 11000 in study (exc-20250731ex992.htm)
+     x_accession: '' -> '0001109357-25-000167'
+northwestern 2025-10-30 1100 asked (ex991pressreleaseq32025.htm)
+     x_accession: '' -> '0001993004-25-000186'
+firstenergy 2026-02-17 1840 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+exelon 2026-07-30 8000 asked (exc-20260730ex992.htm)
+     parties: 'Mid-Atlantic' -> 'Exelon Corp (Mid-Atlantic)'
+     x_utility_basis: 'as the deck names it' -> "the parent (the deck's Mid-Atlantic column)"
+     x_accession: '' -> '0001109357-26-000077'
+firstenergy 2026-04-28 2205 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+pge 2025-02-13 1400 in study (q424earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000008'
+exelon 2024-08-01 6000 not stated (exc-20240801ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-24-000154'
+firstenergy 2025-10-22 11700 asked (ex9923q25highlights_vfin.htm)
+     x_accession: '' -> '0001031296-25-000080'
+firstenergy 2026-04-28 7430 asked (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+firstenergy 2026-10-27 900 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-04-28 275 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+pge 2025-07-31 50 under agreement (q225earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000131'
+firstenergy 2025-10-22 3800 under agreement (ex9923q25highlights_vfin.htm)
+     x_accession: '' -> '0001031296-25-000080'
+exelon 2026-07-30 11000 not stated (exc-20260730ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-26-000077'
+firstenergy 2026-10-27 825 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-02-17 15 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+pge 2026-10-22 140 under agreement (q326earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000056'
+firstenergy 2026-02-17 495 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+firstenergy 2026-10-27 6390 asked (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-02-17 2930 asked (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+firstenergy 2026-04-28 4255 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+exelon 2025-11-04 18000 asked (exc-20251104ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-25-000179'
+exelon 2026-02-12 19000 under agreement (exc-20260212ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-26-000014'
+pge 2025-10-23 50 under agreement (q325earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000147'
+pge 2025-10-23 1500 in study (q325earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000147'
+aes 2025-03-11 2100 under agreement (aes-20241231.htm)
+     status: 'not stated' -> 'under agreement'
+     x_stage_words: '' -> 'signed 6.8 GW of new contracts'
+     x_stage_basis: '' -> 'the sentence before'
+dte 2026-03-23 4000 asked (presentationfinal8k32326.htm)
+     x_stage_words: 'Opportunities' -> 'discussions'
+     x_stage_basis: 'the sentence' -> 'the figure before it'
+firstenergy 2026-10-27 3400 asked (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-10-27 80 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-10-27 5870 asked (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+pge 2026-10-22 400 under agreement (q326earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000056'
+exelon 2025-05-01 17000 asked (exc-20250501ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-25-000110'
+firstenergy 2026-10-27 80 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+exelon 2026-10-30 11000 not stated (exc-20261030ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-26-000092'
+sempra 2024-04-02 26000 not stated (d819603dex991.htm)
+     status: 'asked' -> 'not stated'
+     x_stage_words: 'pipeline' -> ''
+     x_stage_basis: 'the sentence' -> ''
+firstenergy 2026-10-27 2420 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-07-28 15 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-07-28 1670 asked (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+exelon 2026-05-06 18000 under agreement (exc-20260506ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-26-000061'
+firstenergy 2026-10-27 6730 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+exelon 2026-07-30 2000 not stated (exc-20260730ex992.htm)
+     parties: 'Mid-Atlantic' -> 'Exelon Corp (Mid-Atlantic)'
+     x_utility_basis: 'as the deck names it' -> "the parent (the deck's Mid-Atlantic column)"
+     x_accession: '' -> '0001109357-26-000077'
+pge 2026-04-23 100 under agreement (q126earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000032'
+firstenergy 2026-07-28 2270 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-10-27 175 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+dominion 2026-05-18 21000 asked (d158175dex992.htm)
+     x_whose: "the company's" -> "another body's, by the sentence: a chart of the combined companies (NextEra Energy Resourc"
+pge 2025-07-31 7250 asked (q225earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000131'
+firstenergy 2026-04-28 630 asked (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+sempra 2024-04-02 2600 asked (d819603dex991.htm)
+     x_stage_words: 'pipeline' -> 'queue'
+     x_stage_basis: 'the figure before it' -> 'the sentence'
+ameren 2026-09-28 3900 not stated (tm2626189d1_8k.htm)
+     x_qualifier: '' -> 'range from 2.9 (the upper figure taken)'
+firstenergy 2026-07-28 175 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-07-28 1120 asked (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-02-17 1480 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+firstenergy 2026-02-17 1040 asked (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+exelon 2024-08-01 6000 in study (exc-20240801ex992.htm)
+     x_accession: '' -> '0001109357-24-000154'
+firstenergy 2025-04-23 2600 under agreement (ex9921q25festrategicfina.htm)
+     x_accession: '' -> '0001031296-25-000014'
+northwestern 2025-10-30 175 asked (ex991pressreleaseq32025.htm)
+     x_accession: '' -> '0001993004-25-000186'
+pge 2026-02-12 50 under agreement (q425earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000008'
+firstenergy 2026-10-27 2045 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-04-28 495 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+firstenergy 2026-04-28 190 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+firstenergy 2026-04-28 1955 asked (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+firstenergy 2026-07-28 18425 asked (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-02-17 4085 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+firstenergy 2026-04-28 2700 asked (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+dte 2026-11-05 4000 asked (q326presentationfinal8k.htm)
+     x_stage_words: 'Opportunities' -> 'discussions'
+     x_stage_basis: 'the sentence' -> 'the figure before it'
+exelon 2026-07-30 9000 not stated (exc-20260730ex992.htm)
+     x_accession: '' -> '0001109357-26-000077'
+firstenergy 2026-07-28 6360 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+pge 2025-10-23 8450 asked (q325earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000147'
+aes 2025-03-11 310 under agreement (aes-20241231.htm)
+     status: 'not stated' -> 'under agreement'
+     x_stage_words: '' -> 'signed 6.8 GW of new contracts'
+     x_stage_basis: '' -> 'the sentence before'
+firstenergy 2026-10-27 1515 asked (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-02-17 825 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+firstenergy 2026-04-28 3885 asked (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+firstenergy 2026-10-27 175 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-07-28 1675 asked (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+pge 2025-10-23 7950 asked (q325earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000147'
+pge 2026-04-23 3550 in study (q126earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000032'
+pge 2025-07-31 8450 asked (q225earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000131'
+firstenergy 2026-02-17 80 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+firstenergy 2026-04-28 495 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+firstenergy 2026-10-27 670 asked (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+pge 2026-07-23 8200 asked (q226earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000047'
+firstenergy 2026-10-27 1605 asked (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+dte 2025-11-07 4000 asked (a2025eeipresentationfina.htm)
+     x_stage_words: 'queue' -> 'opportunities'
+     x_stage_basis: 'the sentence' -> 'the figure before it'
+northwestern 2025-07-31 5 asked (ex991pressreleaseq22025.htm)
+     x_accession: '' -> '0001993004-25-000122'
+firstenergy 2026-04-28 825 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+firstenergy 2026-04-28 1610 asked (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+pge 2026-10-22 490 under agreement (q326earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000056'
+firstenergy 2026-07-28 825 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-07-28 825 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-07-28 175 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+pge 2026-02-12 100 under agreement (q425earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000008'
+dte 2026-04-30 4000 asked (q126presentationfinal8k.htm)
+     x_stage_words: 'Opportunities' -> 'discussions'
+     x_stage_basis: 'the sentence' -> 'the figure before it'
+firstenergy 2025-10-22 38000 in study (ex9923q25highlights_vfin.htm)
+     x_accession: '' -> '0001031296-25-000080'
+pge 2026-10-22 3880 in study (q326earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000056'
+firstenergy 2026-10-27 15 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-04-28 80 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+northwestern 2026-07-30 150 under agreement (ex991pressreleaseq22026.htm)
+     x_accession: '' -> '0001993004-26-000052'
+firstenergy 2026-02-17 825 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+firstenergy 2025-07-30 6115 asked (ex9922q25strategicandfin.htm)
+     x_accession: '' -> '0001031296-25-000039'
+firstenergy 2026-07-28 1975 asked (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-04-28 2010 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+firstenergy 2026-02-17 80 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+pge 2025-07-31 1500 in study (q225earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000131'
+firstenergy 2026-02-17 550 asked (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+exelon 2026-05-06 1000 not stated (exc-20260506ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-26-000061'
+northwestern 2025-07-31 500 asked (ex991pressreleaseq22025.htm)
+     x_accession: '' -> '0001993004-25-000122'
+exelon 2026-07-30 17000 asked (exc-20260730ex992.htm)
+     x_accession: '' -> '0001109357-26-000077'
+ameren 2026-09-28 6000 not stated (tm2626189d1_8k.htm)
+     x_qualifier: '' -> 'range from 5 (the upper figure taken)'
+firstenergy 2026-02-17 2130 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+exelon 2025-07-31 5000 in study (exc-20250731ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-25-000167'
+firstenergy 2026-02-17 1840 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+firstenergy 2026-10-27 2570 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+pge 2026-10-22 8200 asked (q326earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000056'
+firstenergy 2026-07-28 6290 asked (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+pge 2025-10-23 50 under agreement (q325earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000147'
+firstenergy 2026-02-17 190 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+firstenergy 2026-10-27 1670 asked (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-10-27 275 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+dominion 2026-05-18 132000 asked (d158175dex992.htm)
+     x_whose: "the company's" -> "another body's, by the sentence: a chart of the combined companies (NextEra Energy Resourc"
+firstenergy 2026-02-17 5165 asked (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+exelon 2026-07-30 25000 asked (exc-20260730ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-26-000077'
+firstenergy 2025-07-30 11130 asked (ex9922q25strategicandfin.htm)
+     x_accession: '' -> '0001031296-25-000039'
+brighthorizon 2022-08-03 75 under agreement (ex-99q22022earningsrelease.htm)
+     x_load_kind: 'large load; data centers not named in the sentence or the text read before it' -> 'not data centers (the figure it continues)'
+exelon 2024-10-30 11000 asked (exc-20241030ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-24-000183'
+firstenergy 2026-02-17 65000 in study (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+exelon 2025-05-01 4000 in study (exc-20250501ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-25-000110'
+exelon 2025-02-12 17000 asked (exc-20250212ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     status: 'not stated' -> 'asked'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_stage_words: '' -> 'pipeline'
+     x_stage_basis: "the reader's measure" -> 'another sentence of the same document, as the generic reader reads it'
+     x_accession: '' -> '0001109357-25-000041'
+pge 2026-02-12 3550 in study (q425earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000008'
+pge 2026-10-22 3880 in study (q326earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000056'
+firstenergy 2026-10-27 19070 asked (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-07-28 2665 asked (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-02-17 495 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+northwestern 2025-02-13 400 asked (ex991pressreleaseq42024.htm)
+     x_accession: '' -> '0001993004-25-000023'
+pge 2026-02-12 7950 asked (q425earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000008'
+firstenergy 2026-10-27 1585 asked (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+pge 2026-10-22 240 under agreement (q326earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000056'
+firstenergy 2026-10-27 6790 asked (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-07-28 2270 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+firstenergy 2026-02-17 190 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+pge 2026-07-23 140 under agreement (q226earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000047'
+ameren 2026-09-28 9000 not stated (tm2626189d1_8k.htm)
+     x_qualifier: '' -> 'range from 6 (the upper figure taken)'
+northwestern 2026-04-30 1500 under agreement (ex991pressreleaseq12026.htm)
+     x_accession: '' -> '0001993004-26-000031'
+firstenergy 2026-04-28 900 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+pge 2026-07-23 3110 in study (q226earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000047'
+pge 2026-04-23 3600 asked (q126earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000032'
+firstenergy 2026-10-27 2010 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-02-17 1760 asked (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+exelon 2025-07-31 16000 in study (exc-20250731ex992.htm)
+     parties: 'Exelon' -> 'Exelon Corp'
+     x_utility_basis: 'as the deck names it' -> 'the parent'
+     x_accession: '' -> '0001109357-25-000167'
+firstenergy 2026-07-28 80 under agreement (ex9922q26strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000122'
+dte 2026-05-15 4000 asked (a2026agapresentationfina.htm)
+     x_stage_words: 'Opportunities' -> 'discussions'
+     x_stage_basis: 'the sentence' -> 'the figure before it'
+firstenergy 2026-04-28 15 under agreement (ex9921q26strategicandfin.htm)
+     x_accession: '' -> '0001031296-26-000084'
+pge 2026-10-22 8350 asked (q326earningspresentation.htm)
+     x_accession: '' -> '0001004980-26-000056'
+northwestern 2026-11-05 75 under agreement (ex991pressreleaseq32026.htm)
+     x_accession: '' -> '0001993004-26-000060'
+firstenergy 2026-10-27 2010 under agreement (ex992-3q26festrategicand.htm)
+     x_accession: '' -> '0001031296-26-000142'
+firstenergy 2026-02-17 190 under agreement (ex9924q25strategicfinanc.htm)
+     x_accession: '' -> '0001031296-26-000041'
+pge 2025-07-31 50 under agreement (q225earningspresentation.htm)
+     x_accession: '' -> '0001004980-25-000131'
+exelon 2026-10-30 9000 not stated (exc-20261030ex992.htm)
+     x_accession: '' -> '0001109357-26-000092'

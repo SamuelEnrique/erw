@@ -1,0 +1,41 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+__ TestMendTwentySeven.test_a_forecast_takes_no_stage_from_the_figure_before __
+
+self = <test_session26020_c940_mend13.TestMendTwentySeven testMethod=test_a_forecast_takes_no_stage_from_the_figure_before>
+
+    def test_a_forecast_takes_no_stage_from_the_figure_before(self):  # CenterPoint, 23 April 2026 (eye10 K7)
+        r, _ = read(find("centerpoint", "now expecting to energize 8 gigawatts", filed="2026-04-23"))
+>       self.assertEqual(r["8"]["status"], "not stated")
+E       AssertionError: 'under agreement' != 'not stated'
+E       - under agreement
+E       + not stated
+
+tests\test_session26020_c940_mend13.py:291: AssertionError
+_______________ TestMendTwentySeven.test_an_added_peak_is_load ________________
+
+self = <test_session26020_c940_mend13.TestMendTwentySeven testMethod=test_an_added_peak_is_load>
+
+    def test_an_added_peak_is_load(self):  # PPL's release of 6 November 2026 (eye10 D38)
+        r, sk = read(find("ppl", "probability of success of 50%", filed="2026-11-06"))
+>       self.assertEqual(r["4"]["status"], "not stated")
+                         ^^^^^^
+E       KeyError: '4'
+
+tests\test_session26020_c940_mend13.py:286: KeyError
+___________ TestMendTwentySeven.test_new_and_expanding_load_is_load ___________
+
+self = <test_session26020_c940_mend13.TestMendTwentySeven testMethod=test_new_and_expanding_load_is_load>
+
+    def test_new_and_expanding_load_is_load(self):  # CMS's slides of 27 October 2022 (eye10 D41)
+        r, _ = read(find("cms", "New & Expanding Load YTD", filed="2022-10-27"))
+>       self.assertEqual(r["200"]["status"], "not stated")
+                         ^^^^^^^^
+E       KeyError: '200'
+
+tests\test_session26020_c940_mend13.py:282: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentySeven::test_a_forecast_takes_no_stage_from_the_figure_before
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentySeven::test_an_added_peak_is_load
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentySeven::test_new_and_expanding_load_is_load
+3 failed, 44 deselected in 0.30s
