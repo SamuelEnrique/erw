@@ -1,0 +1,731 @@
+{
+ "version": 1,
+ "key": "curt",
+ "niche": "Curtailed wind and solar power and where the surplus goes",
+ "geography": "United States",
+ "built": "2026-12-18",
+ "built_from": [
+  "docs/state/c930/reports/curt_try1.md",
+  "docs/state/c930/reports/curt_try2.md",
+  "docs/state/c930/reports/curt_try3.md",
+  "docs/state/c930/reports/curt_try4.md",
+  "docs/state/c930/reports/curt_try5.md",
+  "docs/state/c950/company_faults_c945.json"
+ ],
+ "companies": [
+  {
+   "name": "California Independent System Operator (CAISO)",
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://www.caiso.com/about/news/news-releases/extended-day-ahead-market-expanded-to-include-portland-general-electric",
+     "https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q3-2026.pdf"
+    ],
+    "from": "docs/state/c930/reports/curt_try5.md",
+    "said": "| California Independent System Operator (CAISO) | | Nonprofit |"
+   },
+   "owner": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 a",
+     "says": "Status blank for CAISO, PacifiCorp, PG&E, Clean Power Alliance, Avantus, Arevon, MN8 and Google"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 b",
+     "says": "Status blank for PG&E, Google, PacifiCorp, CAISO, Clean Power Alliance, Avantus, Arevon and MN8"
+    },
+    {
+     "cell": "round",
+     "reader": "curt_try1 b",
+     "says": "CAISO and Clean Power Alliance rounds say not disclosed where none applies"
+    },
+    {
+     "cell": "round",
+     "reader": "curt_try5 a",
+     "says": "Report says no California venture round was found; Antora Energy's is public"
+    },
+    {
+     "cell": "round",
+     "reader": "curt_try5 b",
+     "says": "False none-found claim on California venture rounds; Antora Energy's is public"
+    }
+   ]
+  },
+  {
+   "name": "PacifiCorp",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.caiso.com/about/news/news-releases/edam-is-live-pacificorp-and-caiso-successfully-launch-new-market-may-1",
+     "https://www.sec.gov/Archives/edgar/data/75594/000108131626000003/bhe123125ex211.htm"
+    ],
+    "from": "docs/state/c930/reports/curt_try4.md",
+    "said": "| PacifiCorp | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Berkshire Hathaway Energy Company",
+    "pages": [
+     "https://www.caiso.com/about/news/news-releases/edam-is-live-pacificorp-and-caiso-successfully-launch-new-market-may-1",
+     "https://www.sec.gov/Archives/edgar/data/75594/000108131626000003/bhe123125ex211.htm"
+    ],
+    "from": "docs/state/c930/reports/curt_try4.md",
+    "said": "A subsidiary of Berkshire Hathaway Energy Company"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 a",
+     "says": "Status blank for CAISO, PacifiCorp, PG&E, Clean Power Alliance, Avantus, Arevon, MN8 and Google"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 b",
+     "says": "Status blank for PG&E, Google, PacifiCorp, CAISO, Clean Power Alliance, Avantus, Arevon and MN8"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try2 a",
+     "says": "PacifiCorp's status is blank though it is a subsidiary"
+    },
+    {
+     "cell": "round",
+     "reader": "curt_try2 a",
+     "says": "PacifiCorp's round should read not applicable"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try2 b",
+     "says": "PacifiCorp's status is blank"
+    },
+    {
+     "cell": "round",
+     "reader": "curt_try2 b",
+     "says": "PacifiCorp's round should read not applicable"
+    }
+   ]
+  },
+  {
+   "name": "Portland General Electric",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.caiso.com/about/news/energy-matters-blog/caiso-and-portland-general-electric-prepare-for-edam-go-live",
+     "https://www.caiso.com/about/news/news-releases/extended-day-ahead-market-expanded-to-include-portland-general-electric",
+     "https://data.sec.gov/submissions/CIK0000784977.json"
+    ],
+    "from": "docs/state/c930/reports/curt_try4.md",
+    "said": "| Portland General Electric | NYSE: POR | Public |",
+    "ticker": "NYSE: POR"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Pacific Gas and Electric Company",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://finance.yahoo.com/energy/articles/avantus-deliver-reliable-affordable-clean-130300149.html",
+     "https://arevonenergy.com/news/releases/arevon-closes-920-million-in-financing-for-its-1200-megawatt-hour-nighthawk-energy-storage-project-in-california/",
+     "https://www.weavegrid.com/news/new-pg-e-and-gm-energy-bundle-makes-home-ev-charging-easier-and-more-affordable",
+     "https://investor.pgecorp.com/"
+    ],
+    "from": "docs/state/c930/reports/curt_try4.md",
+    "said": "| Pacific Gas and Electric Company | | Subsidiary |"
+   },
+   "owner": null,
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 a",
+     "says": "Status blank for CAISO, PacifiCorp, PG&E, Clean Power Alliance, Avantus, Arevon, MN8 and Google"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 b",
+     "says": "Status blank for PG&E, Google, PacifiCorp, CAISO, Clean Power Alliance, Avantus, Arevon and MN8"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try2 a",
+     "says": "PG&E's parent ticker is missing"
+    }
+   ]
+  },
+  {
+   "name": "Clean Power Alliance",
+   "status": {
+    "value": "Nonprofit",
+    "pages": [
+     "https://pv-magazine-usa.com/2026/07/14/avantus-signs-20-year-solar-plus-storage-ppa-with-clean-power-alliance/",
+     "https://cleanpoweralliance.org/about/"
+    ],
+    "from": "docs/state/c930/reports/curt_try4.md",
+    "said": "| Clean Power Alliance | | Nonprofit |"
+   },
+   "owner": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "round": {
+    "applies": false,
+    "why": "nonprofit"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 a",
+     "says": "Status blank for CAISO, PacifiCorp, PG&E, Clean Power Alliance, Avantus, Arevon, MN8 and Google"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 b",
+     "says": "Status blank for PG&E, Google, PacifiCorp, CAISO, Clean Power Alliance, Avantus, Arevon and MN8"
+    },
+    {
+     "cell": "round",
+     "reader": "curt_try1 b",
+     "says": "CAISO and Clean Power Alliance rounds say not disclosed where none applies"
+    }
+   ]
+  },
+  {
+   "name": "Avantus",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://finance.yahoo.com/energy/articles/avantus-deliver-reliable-affordable-clean-130300149.html",
+     "https://pv-magazine-usa.com/2026/07/14/avantus-signs-20-year-solar-plus-storage-ppa-with-clean-power-alliance/"
+    ],
+    "from": "docs/state/c930/reports/curt_try5.md",
+    "said": "| Avantus | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Corporate credit facility, USD 1.28 billion, November 2026, SMBC administrative agent and lead arranger",
+    "date": "2026-11-04",
+    "kind": "Corporate credit facility",
+    "amount": "USD 1.28 billion",
+    "class": "debt",
+    "pages": [
+     "https://avantus.com/news/avantus-increases-corporate-credit-facility"
+    ],
+    "from": "docs/state/c930/reports/curt_try2.md",
+    "said": "Corporate credit facility, USD 1.28 billion, November 2026, SMBC administrative agent and lead arranger"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 a",
+     "says": "Status blank for CAISO, PacifiCorp, PG&E, Clean Power Alliance, Avantus, Arevon, MN8 and Google"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 b",
+     "says": "Status blank for PG&E, Google, PacifiCorp, CAISO, Clean Power Alliance, Avantus, Arevon and MN8"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try5 a",
+     "says": "Avantus's ownership is understated as strategic investment"
+    },
+    {
+     "cell": "round",
+     "reader": "curt_try5 a",
+     "says": "Avantus's latest round given as not disclosed though public"
+    },
+    {
+     "cell": "round",
+     "reader": "curt_try5 a",
+     "says": "Avantus's Aratina 2 debt and tax equity are missing from Capital"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try5 b",
+     "says": "Avantus is majority owned by KKR, not merely backed by it"
+    },
+    {
+     "cell": "round",
+     "reader": "curt_try5 b",
+     "says": "Avantus's latest round given as not disclosed though KKR's purchase is public"
+    }
+   ]
+  },
+  {
+   "name": "Arevon Energy",
+   "status": null,
+   "owner": null,
+   "round": {
+    "value": "Financing package, USD 920 million, March 2026, Nighthawk Energy Storage Project, CIBC left lead arranger",
+    "date": "2026-03-11",
+    "kind": "Financing package",
+    "amount": "USD 920 million",
+    "class": "debt",
+    "pages": [
+     "https://arevonenergy.com/news/releases/arevon-closes-920-million-in-financing-for-its-1200-megawatt-hour-nighthawk-energy-storage-project-in-california/",
+     "https://www.energy-storage.news/us-roundup-over-us2-billion-of-financing-updates-from-arevon-primergy-and-gridstor/"
+    ],
+    "from": "docs/state/c930/reports/curt_try2.md",
+    "said": "Financing package, USD 920 million, March 2026, Nighthawk Energy Storage Project, CIBC left lead arranger"
+   },
+   "gaps": [
+    "status: no try states it"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 a",
+     "says": "Status blank for CAISO, PacifiCorp, PG&E, Clean Power Alliance, Avantus, Arevon, MN8 and Google"
+    },
+    {
+     "cell": "round",
+     "reader": "curt_try1 a",
+     "says": "Arevon Nighthawk investors (CIBC, ING, Goldman Sachs Alternatives and others) given as not disclosed though public"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 b",
+     "says": "Status blank for PG&E, Google, PacifiCorp, CAISO, Clean Power Alliance, Avantus, Arevon and MN8"
+    },
+    {
+     "cell": "round",
+     "reader": "curt_try1 b",
+     "says": "Arevon Nighthawk investors given as not disclosed though public"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try2 a",
+     "says": "Arevon's status is blank though it is private"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try2 b",
+     "says": "Arevon's status is blank though it is private"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try3 a",
+     "says": "Arevon's status is Not stated though private, owned by APG, CalSTRS and ADIA"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try3 b",
+     "says": "Arevon's status is Not stated though it is private"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try4 b",
+     "says": "Arevon, MN8 and BHE Montana have no status"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try5 b",
+     "says": "Arevon has no company row and no status"
+    }
+   ]
+  },
+  {
+   "name": "MN8 Energy (MN8 Energy Holdings LLC)",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.ess-news.com/2026/05/20/mn8-energy-brings-400-mwh-tolled-standalone-battery-online-in-southern-california/",
+     "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/mn8-20261124.htm",
+     "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/exhibit991.htm"
+    ],
+    "from": "docs/state/c930/reports/curt_try5.md",
+    "said": "| MN8 Energy (MN8 Energy Holdings LLC) | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Corporate credit facility, USD 650 million, May 2026, J.P. Morgan lead arranger and bookrunner",
+    "date": "2026-05-13",
+    "kind": "Corporate credit facility",
+    "amount": "USD 650 million",
+    "class": "debt",
+    "pages": [
+     "https://mn8.com/mn8-energy-closes-upsize-and-extension-of-corporate-credit-facility-to-650-million/"
+    ],
+    "from": "docs/state/c930/reports/curt_try2.md",
+    "said": "Corporate credit facility, USD 650 million, May 2026, J.P. Morgan lead arranger and bookrunner"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 a",
+     "says": "Status blank for CAISO, PacifiCorp, PG&E, Clean Power Alliance, Avantus, Arevon, MN8 and Google"
+    },
+    {
+     "cell": "round",
+     "reader": "curt_try1 a",
+     "says": "MN8's latest round given as not disclosed though public"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 b",
+     "says": "Status blank for PG&E, Google, PacifiCorp, CAISO, Clean Power Alliance, Avantus, Arevon and MN8"
+    },
+    {
+     "cell": "round",
+     "reader": "curt_try1 b",
+     "says": "MN8's December 2026 Greenbacker acquisition and 2025 notes are missing from its row"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try4 b",
+     "says": "Arevon, MN8 and BHE Montana have no status"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try5 a",
+     "says": "MN8's status is incomplete: it files with the SEC"
+    },
+    {
+     "cell": "round",
+     "reader": "curt_try5 b",
+     "says": "MN8's latest round given as not disclosed though public"
+    }
+   ]
+  },
+  {
+   "name": "Ormat Technologies",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.energy-storage.news/ormat-technologies-begins-commercial-operations-at-320mwh-california-bess/",
+     "https://investor.ormat.com/news-events/press-releases"
+    ],
+    "from": "docs/state/c930/reports/curt_try4.md",
+    "said": "| Ormat Technologies | NYSE: ORA | Public |",
+    "ticker": "NYSE: ORA"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Intersect Power",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.energy-storage.news/google-completes-us4-75-billion-intersect-power-acquisition-initial-focus-on-california-texas-solar-plus-storage/"
+    ],
+    "from": "docs/state/c930/reports/curt_try1.md",
+    "said": "| Intersect Power | | Subsidiary |"
+   },
+   "owner": {
+    "value": "Google since March 2026",
+    "pages": [
+     "https://www.energy-storage.news/google-completes-us4-75-billion-intersect-power-acquisition-initial-focus-on-california-texas-solar-plus-storage/"
+    ],
+    "from": "docs/state/c930/reports/curt_try1.md",
+    "said": "Owned by Google since March 2026"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Google",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: no try states it",
+    "round: no try states the status, so whether a round applies is not known",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 a",
+     "says": "Status blank for CAISO, PacifiCorp, PG&E, Clean Power Alliance, Avantus, Arevon, MN8 and Google"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try1 b",
+     "says": "Status blank for PG&E, Google, PacifiCorp, CAISO, Clean Power Alliance, Avantus, Arevon and MN8"
+    }
+   ]
+  },
+  {
+   "name": "Vistra",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.epa.gov/newsreleases/epa-begins-final-phase-post-fire-battery-cleanup-moss-landing"
+    ],
+    "from": "docs/state/c930/reports/curt_try1.md",
+    "said": "| Vistra | VST | Public |",
+    "ticker": "VST"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "NV Energy",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.caiso.com/about/news/news-releases/nv-energy-signs-agreement-to-join-extended-day-ahead-market",
+     "https://www.sec.gov/Archives/edgar/data/75594/000108131626000003/bhe123125ex211.htm"
+    ],
+    "from": "docs/state/c930/reports/curt_try4.md",
+    "said": "| NV Energy | | Subsidiary |"
+   },
+   "owner": null,
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": []
+  },
+  {
+   "name": "BHE Montana",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: no try states it",
+    "round: no try states the status, so whether a round applies is not known",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "curt_try4 b",
+     "says": "Arevon, MN8 and BHE Montana have no status"
+    }
+   ]
+  },
+  {
+   "name": "Black Hills Corp.",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: curt_try4 says Public, and its reader writes: Black Hills Corp. (BKH) row is wrong: renamed and now trading as HZN",
+    "round: no try states the status, so whether a round applies is not known",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "curt_try4 a",
+     "says": "Black Hills Corp. (BKH) row is wrong: renamed and now trading as HZN"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "curt_try4 b",
+     "says": "Black Hills row has a wrong name and ticker"
+    }
+   ]
+  },
+  {
+   "name": "WeaveGrid",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.weavegrid.com/news/weavegrid-raises-strategic-investment-led-by-woven-capital",
+     "https://www.weavegrid.com/news/weavegrid-announces-strategic-investment-from-lg-technology-ventures",
+     "https://www.weavegrid.com/news/new-pg-e-and-gm-energy-bundle-makes-home-ev-charging-easier-and-more-affordable",
+     "https://www.weavegrid.com/news/weavegrid-launches-charge-smart-socal-initiative-with-southern-california-edison",
+     "https://www.weavegrid.com/"
+    ],
+    "from": "docs/state/c930/reports/curt_try4.md",
+    "said": "| WeaveGrid | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Strategic investment, September 2025, LG Technology Ventures",
+    "date": "2025-09-18",
+    "kind": "Strategic investment",
+    "amount": "not disclosed",
+    "class": "equity round",
+    "pages": [
+     "https://www.weavegrid.com/news/weavegrid-announces-strategic-investment-from-lg-technology-ventures"
+    ],
+    "from": "docs/state/c930/reports/curt_try4.md",
+    "said": "Strategic investment, September 2025, LG Technology Ventures"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "curt_try5 b",
+     "says": "WeaveGrid's September 2025 round may contradict the none since December 2024 claim"
+    }
+   ]
+  },
+  {
+   "name": "Leap",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.leap.energy/news/leap-opens-new-grid-revenue-opportunity-for-california-batteries",
+     "https://www.sec.gov/Archives/edgar/data/1797100/000179710023000002/primary_doc.xml",
+     "https://www.leap.energy/about"
+    ],
+    "from": "docs/state/c930/reports/curt_try4.md",
+    "said": "| Leap | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Equity, USD 16,312,814 sold from June 2023 (Form D)",
+    "date": "2023-06",
+    "kind": "Equity",
+    "amount": "USD 16,312,814 sold from June 2023 (Form D)",
+    "class": "investment",
+    "pages": [
+     "https://www.leap.energy/news/leap-opens-new-grid-revenue-opportunity-for-california-batteries",
+     "https://www.sec.gov/Archives/edgar/data/1797100/000179710023000002/primary_doc.xml",
+     "https://www.leap.energy/about"
+    ],
+    "from": "docs/state/c930/reports/curt_try4.md",
+    "said": "Equity, USD 16,312,814 sold from June 2023 (Form D)"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Bright Horizon Energy Corporation (formerly Black Hills Corporation; EDGAR CIK 1130464)",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1130464/000110465926127601/tm2629827d1_8k.htm",
+     "https://www.caiso.com/about/news/news-releases/black-hills-corp-s-south-dakota-and-wyoming-electric-utility-subsidiaries-join-western-energy-imbalance-market",
+     "https://www.westernenergymarkets.com/documents/western-energy-markets-quarterly-benefits-report-q3-2026.pdf"
+    ],
+    "from": "docs/state/c930/reports/curt_try5.md",
+    "said": "| Bright Horizon Energy Corporation (formerly Black Hills Corporation; EDGAR CIK 1130464) | NYSE: HZN | Public |",
+    "ticker": "NYSE: HZN"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Nighthawk battery project",
+   "counted": "curt_try5, the money section",
+   "owner": {
+    "value": "Arevon Energy",
+    "role": "owner",
+    "pages": [
+     "https://arevonenergy.com/news/releases/arevon-closes-920-million-in-financing-for-its-1200-megawatt-hour-nighthawk-energy-storage-project-in-california/"
+    ],
+    "from": "docs/state/c930/reports/curt_try5.md",
+    "said": "Arevon Energy's USD 920 million for its Nighthawk battery project in Poway in March 2026 and USD 566 million for its Cormorant battery project in Daly City in December 2026"
+   }
+  },
+  {
+   "plant": "Cormorant battery project",
+   "counted": "curt_try5, the money section",
+   "owner": {
+    "value": "Arevon Energy",
+    "role": "owner",
+    "pages": [
+     "https://arevonenergy.com/news/releases/arevon-closes-566-million-in-financing-for-its-1000-megawatt-hour-cormorant-energy-storage-project-in-california/"
+    ],
+    "from": "docs/state/c930/reports/curt_try5.md",
+    "said": "Arevon Energy's USD 920 million for its Nighthawk battery project in Poway in March 2026 and USD 566 million for its Cormorant battery project in Daly City in December 2026"
+   }
+  },
+  {
+   "plant": "Pome battery",
+   "counted": "curt_try5, the Companies table",
+   "owner": {
+    "value": "MN8 Energy (MN8 Energy Holdings LLC)",
+    "role": "owner",
+    "pages": [
+     "https://www.ess-news.com/2026/05/20/mn8-energy-brings-400-mwh-tolled-standalone-battery-online-in-southern-california/",
+     "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/mn8-20261124.htm",
+     "https://www.sec.gov/Archives/edgar/data/2136853/000213685326000005/exhibit991.htm"
+    ],
+    "from": "docs/state/c930/reports/curt_try5.md",
+    "said": "Brought its 100 MW / 400 MWh Pome battery in Poway into commercial operation in May 2026"
+   }
+  }
+ ],
+ "gaps": [
+  "Pacific Gas and Electric Company: owner: no try's row names the owner in a form the list reads",
+  "Arevon Energy: status: no try states it",
+  "Google: status: no try states it",
+  "Google: round: no try states the status, so whether a round applies is not known",
+  "Google: owner: no try's row names the owner in a form the list reads",
+  "NV Energy: owner: no try's row names the owner in a form the list reads",
+  "BHE Montana: status: no try states it",
+  "BHE Montana: round: no try states the status, so whether a round applies is not known",
+  "BHE Montana: owner: no try's row names the owner in a form the list reads",
+  "Black Hills Corp.: status: curt_try4 says Public, and its reader writes: Black Hills Corp. (BKH) row is wrong: renamed and now trading as HZN",
+  "Black Hills Corp.: round: no try states the status, so whether a round applies is not known",
+  "Black Hills Corp.: owner: no try's row names the owner in a form the list reads",
+  "missing company (a reader's lead): PacifiCorp and Portland General Electric have no rows (curt_try5 a)",
+  "missing company (a reader's lead): PG&E, MCE, Clean Power Alliance, Sonoma Clean Power and Arevon have no rows (curt_try5 a)",
+  "missing company (a reader's lead): No venture-backable company in the table (curt_try5 a)",
+  "missing company (a reader's lead): Antora, Rondo, WeaveGrid and Leap have no rows (curt_try5 b)",
+  "missing company (a reader's lead): Portland General Electric and PG&E Corporation are missing while Bright Horizon is listed (curt_try5 b)"
+ ]
+}

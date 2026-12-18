@@ -1,0 +1,148 @@
+{
+ "version": 1,
+ "key": "pellets",
+ "niche": "US wood pellet production for export",
+ "geography": "United States",
+ "built": "2026-12-18",
+ "built_from": [
+  "docs/state/c930/reports/pellets_try1.md",
+  "docs/state/c930/reports/pellets_try2.md",
+  "docs/state/c950/company_faults_c945.json"
+ ],
+ "companies": [
+  {
+   "name": "Drax Group plc",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.drax.com/about-us/where-we-operate/",
+     "https://www.drax.com/what-we-do/pellet-sales/",
+     "https://www.drax.com/investors/shareholder-information/equity-investors-faqs/"
+    ],
+    "from": "docs/state/c930/reports/pellets_try2.md",
+    "said": "| Drax Group plc | LSE: DRX | Public |",
+    "ticker": "LSE: DRX"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": []
+  },
+  {
+   "name": "Enviva, LLC",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.envivabiomass.com/our-process/locations/plants/",
+     "https://www.envivabiomass.com/our-process/locations/ports/",
+     "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0001592057&type=&dateb=&owner=include&count=40",
+     "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm"
+    ],
+    "from": "docs/state/c930/reports/pellets_try2.md",
+    "said": "| Enviva, LLC | | Private |"
+   },
+   "owner": null,
+   "round": {
+    "value": "Rights offering, USD 92.3 million, December 2024, Lightship Capital III LP (American Industrial Partners)",
+    "date": "2024-12-06",
+    "kind": "Rights offering",
+    "amount": "USD 92.3 million",
+    "class": "public offering",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1592057/000110465924128584/tm2430857d1_sc13d.htm"
+    ],
+    "from": "docs/state/c930/reports/pellets_try2.md",
+    "said": "Rights offering, USD 92.3 million, December 2024, Lightship Capital III LP (American Industrial Partners)"
+   },
+   "gaps": [],
+   "leads": [
+    {
+     "cell": "round",
+     "reader": "pellets_try2 a",
+     "says": "Enviva's latest round is labelled with one holder's share"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "pellets_try2 b",
+     "says": "Enviva's 43 percent holder, an American Industrial Partners fund, is not named"
+    }
+   ]
+  },
+  {
+   "name": "Fram Renewable Fuels, LLC",
+   "status": null,
+   "owner": null,
+   "round": null,
+   "gaps": [
+    "status: no try states it",
+    "round: no try states the status, so whether a round applies is not known",
+    "owner: no try's row names the owner in a form the list reads"
+   ],
+   "leads": [
+    {
+     "cell": "status or owner",
+     "reader": "pellets_try2 a",
+     "says": "Fram Renewable Fuels is given as Not stated"
+    },
+    {
+     "cell": "status or owner",
+     "reader": "pellets_try2 b",
+     "says": "Fram Renewable Fuels has no status"
+    }
+   ]
+  }
+ ],
+ "plants": [
+  {
+   "plant": "LaSalle BioEnergy, Amite, Morehouse, Aliceville and Demopolis pellet plants",
+   "counted": "pellets_try2, the Companies table",
+   "owner": {
+    "value": "Drax Group plc",
+    "role": "owner",
+    "pages": [
+     "https://www.drax.com/about-us/where-we-operate/",
+     "https://www.drax.com/what-we-do/pellet-sales/",
+     "https://www.drax.com/investors/shareholder-information/equity-investors-faqs/"
+    ],
+    "from": "docs/state/c930/reports/pellets_try2.md",
+    "said": "Owns US pellet plants including LaSalle BioEnergy in Louisiana, commissioned in 2017, and plants at Amite, Morehouse, Aliceville and Demopolis"
+   }
+  },
+  {
+   "plant": "Appling County Pellets and Hazlehurst Wood Pellets",
+   "counted": "pellets_try2, the Companies table",
+   "owner": {
+    "value": "Fram Renewable Fuels, LLC",
+    "role": "operator",
+    "pages": [
+     "https://www.framfuels.com/",
+     "https://www.framfuels.com/about"
+    ],
+    "from": "docs/state/c930/reports/pellets_try2.md",
+    "said": "Produces about 120,000 metric tons of EN Plus A1 wood pellets at two mills, Appling County Pellets and Hazlehurst Wood Pellets"
+   }
+  },
+  {
+   "plant": "Enviva's ten plants",
+   "counted": "pellets_try2, the Companies table",
+   "owner": null
+  }
+ ],
+ "gaps": [
+  "Fram Renewable Fuels, LLC: status: no try states it",
+  "Fram Renewable Fuels, LLC: round: no try states the status, so whether a round applies is not known",
+  "Fram Renewable Fuels, LLC: owner: no try's row names the owner in a form the list reads",
+  "plant Appling County Pellets and Hazlehurst Wood Pellets: pellets_try2 says Fram Renewable Fuels, LLC runs it; who owns it is not held",
+  "plant Enviva's ten plants: pellets_try2's row of Enviva, LLC counts ten plants, from Southampton County, Virginia to Epes, Alabama, names none of them and does not say in words who owns them",
+  "missing company (a reader's lead): Fram, about one percent of exports, is listed over larger makers (pellets_try2 a)",
+  "missing company (a reader's lead): Foreign buyers and Highland Pellets have no rows (pellets_try2 a)",
+  "missing company (a reader's lead): Other US makers such as Highland Pellets are missing (pellets_try2 b)",
+  "missing company (a reader's lead): Foreign buyers (EPH, MGT Teesside, RWE, Orsted, Japanese traders) have no rows (pellets_try2 b)"
+ ]
+}
