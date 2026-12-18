@@ -1,0 +1,39 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+_____ TestMendFifteen.test_capacity_requests_over_a_size_are_a_threshold ______
+
+self = <test_session26020_c940_mend13.TestMendFifteen testMethod=test_capacity_requests_over_a_size_are_a_threshold>
+
+    def test_capacity_requests_over_a_size_are_a_threshold(self):  # Portland's 10-K of 14 February 2025 (eye7 K53)
+        _, s = read(find("portland", "managing capacity requests over one MW", filed="2025-02-14"))
+>       self.assertEqual(s["one MW"], "a threshold, not load")
+                         ^^^^^^^^^^^
+E       KeyError: 'one MW'
+
+tests\test_session26020_c940_mend13.py:111: KeyError
+______ TestMendFifteen.test_new_power_agreements_including_are_not_load _______
+
+self = <test_session26020_c940_mend13.TestMendFifteen testMethod=test_new_power_agreements_including_are_not_load>
+
+    def test_new_power_agreements_including_are_not_load(self):  # AES's release of 1 August 2024 (eye7 K2)
+        r, s = read(find("aes", "Signed 2.5 GW of new agreements, including 2.2 GW directly", filed="2024-08-01"))
+>       self.assertEqual(s["2.2 GW"], "not load: part of a generation backlog")
+                         ^^^^^^^^^^^
+E       KeyError: '2.2 GW'
+
+tests\test_session26020_c940_mend13.py:115: KeyError
+_______ TestMendFifteen.test_progress_toward_agreements_is_no_agreement _______
+
+self = <test_session26020_c940_mend13.TestMendFifteen testMethod=test_progress_toward_agreements_is_no_agreement>
+
+    def test_progress_toward_agreements_is_no_agreement(self):
+        r, _ = read(find("brighthorizon", "Progressing toward completion of multiple definitive agreements", filed="2026-08-05"))  # eye7 K41
+>       self.assertNotEqual(r["1.8"]["status"], "under agreement")
+E       AssertionError: 'under agreement' == 'under agreement'
+
+tests\test_session26020_c940_mend13.py:105: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendFifteen::test_capacity_requests_over_a_size_are_a_threshold
+FAILED tests/test_session26020_c940_mend13.py::TestMendFifteen::test_new_power_agreements_including_are_not_load
+FAILED tests/test_session26020_c940_mend13.py::TestMendFifteen::test_progress_toward_agreements_is_no_agreement
+3 failed, 11 deselected in 0.27s

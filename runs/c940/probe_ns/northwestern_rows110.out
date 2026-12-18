@@ -1,0 +1,93 @@
+94 rows, 46 groups, Counter({'under agreement': 48, 'asked': 46})
+G1 mw=5 asked stage=[letter of intent](chain 900's reader, its stage column (the words are outside the part of the sentence it kept)) st= date=[in 2026] kind=large load; data centers not named in the sen x1 ['2025-07-31']
+   W: 
+G2 mw=25 under agreement stage=[Development Agreement](the sentence) st=MT date=[Targeted Start Date: Early 2029] kind=large load; data centers not named in the sen x1 ['2026-11-06']
+   W: rs requiring new generation in Montana or South Dakota would be expected to provide credit support during construction. 25 Large-Load Customers Montana Large-Load Opportunities ✓ Announced: December 19, 2024 ▪ Company: Atlas Power
+G3 mw=25 under agreement stage=[Development Agreement](the sentence) st=MT date=[Targeted Start Date: Early 2029] kind=large load; the sentence names data centers x4 ['2026-05-18', '2026-05-27', '2026-06-02', '2026-09-09']
+   W: MW ramping to 150 MW ▪ Targeted Start Date: Late 2027 ▪ Agreement Status: Development Agreement ✓ Announced: July 30, 2025 ▪ Company: Quantica Infrastructure ▪ Study Load: 25 MW ramping to 1,100 MW ▪ Targeted Start Date: Early 202
+G4 mw=50 asked stage=[Letter of Intent](the sentence) st= date=[Start Date: Mid-2027] kind=data centers (the words before it) x2 ['2025-06-05', '2025-09-03']
+   W: rate tariff 25 Large Load Customers ✓ Confidentially Announced: December 17, 2024 ▪ Company: Sabey Data Centers ▪ Load: 50 MW expected to grow to 250 MW ▪ Start Date: Mid-2027 ▪ Agreement Status: Letter of Intent ✓ Announced: Dece
+G5 mw=50 asked stage=[Letter of Intent](the sentence) st=MT date=[Start Date: Mid-2027] kind=data centers (the words before it) x2 ['2025-02-13', '2025-03-25']
+   W: stabilize rates for all customers. ✓ Announced: December 17, 2024 ▪ Company: Confidential Data Center Developer ▪ Load: 50 MW expected to grow to 250 MW ▪ Start Date: Mid-2027 ▪ Agreement Status: Letter of Intent ✓ Announced: Dece
+G6 mw=50 under agreement stage=[Development Agreement](the sentence) st=MT date=[Start Date: Late-2027] kind=data centers (the words before it) x1 ['2026-02-12']
+   W: rs Montana Large-Load Opportunities ✓ Confidentially Announced: December 17, 2024 ▪ Company: Sabey Data Centers ▪ Load: 50 MW expected to grow to 200 MW ▪ Start Date: Late-2027 ▪ Agreement Status: Letter of Intent + Development Ag
+G7 mw=50 under agreement stage=[Development Agreement](the sentence) st=MT date=[Start Date: Mid-2027] kind=data centers (the words before it) x2 ['2025-11-10', '2025-12-09']
+   W: rs Montana Large-Load Opportunities ✓ Confidentially Announced: December 17, 2024 ▪ Company: Sabey Data Centers ▪ Load: 50 MW expected to grow to 250 MW ▪ Start Date: Mid-2027 ▪ Agreement Status: Letter of Intent + Development Agr
+G8 mw=50 under agreement stage=[Development Agreement](the sentence) st=MT date=[Targeted Start Date: Mid-2028] kind=data centers (the words before it) x4 ['2026-05-18', '2026-05-27', '2026-06-02', '2026-09-09']
+   W: tana Large-Load Opportunities ✓ Confidentially Announced: December 17, 2024 ▪ Company: Sabey Data Centers ▪ Study Load: 50 MW ramping to 200 MW ▪ Targeted Start Date: Mid-2028 ▪ Agreement Status: Development Agreement ✓ Announced:
+G9 mw=75 asked stage=[Letter of Intent](the sentence) st= date=[Start Date: January 2026] kind=large load; the sentence names data centers x2 ['2025-06-05', '2025-09-03']
+   W: Start Date: Mid-2027 ▪ Agreement Status: Letter of Intent ✓ Announced: December 19, 2024 ▪ Company: Atlas Power ▪ Load: 75 MW expected to grow to 150 MW ▪ Start Date: January 2026 ▪ Agreement Status: Letter of Intent (Existing tra
+G10 mw=75 asked stage=[Letter of Intent](the sentence) st=MT date=[Start Date: January 2026] kind=large load; the sentence names data centers x4 ['2025-02-13', '2025-03-25', '2025-11-10', '2025-12-09']
+   W: Start Date: Mid-2027 ▪ Agreement Status: Letter of Intent ✓ Announced: December 19, 2024 ▪ Company: Atlas Power ▪ Load: 75 MW expected to grow to 150 MW ▪ Start Date: January 2026 ▪ Agreement Status: Letter of Intent (Existing tra
+G11 mw=75 asked stage=[letter of intent](chain 900's reader, its stage column (the words are outside the part of the sentence it kept)) st= date=[beginning in early 2026] kind=large load; data centers not named in the sen x1 ['2025-02-13']
+   W: 
+G12 mw=75 asked stage=[letters of intent](the sentence) st=MT date=[beginning in early 2026] kind=data centers (the words before it) x2 ['2025-07-31']
+   W: c supply services for data centers being developed in Montana with a combined energy service requirement expected to be 75 megawatts beginning in early 2026 with growth of up to 400 megawatts or more by 2030.
+G13 mw=75 asked stage=[letters of intent](the sentence before) st=MT date=[beginning in early 2026] kind=large load; the text read before it names dat x1 ['2025-02-13']
+   W: The combined energy service requirement is expected to be 75 megawatts beginning in early 2026 with growth of up to 400 megawatts or more by 2030.
+G14 mw=75 under agreement stage=[Development Agreement](the sentence) st=MT date=[Start Date: Mid-2027] kind=large load; the sentence names data centers x1 ['2026-02-12']
+   W: greement Status: Letter of Intent + Development Agreement ✓ Announced: December 19, 2024 ▪ Company: Atlas Power ▪ Load: 75 MW expected to grow to 150 MW ▪ Start Date: Mid-2027 ▪ Agreement Status: Letter of Intent + Development Agr
+G15 mw=75 under agreement stage=[Development Agreement](the sentence) st=MT date=[Targeted Start Date: Late 2027] kind=large load; data centers not named in the sen x1 ['2026-11-06']
+   W: rge-Load Customers Montana Large-Load Opportunities ✓ Announced: December 19, 2024 ▪ Company: Atlas Power ▪ Study Load: 75 MW ramping to 150 MW ▪ Targeted Start Date: Late 2027 ▪ Agreement Status: Development Agreement ✓ Announced
+G16 mw=75 under agreement stage=[Development Agreement](the sentence) st=MT date=[Targeted Start Date: Late 2027] kind=large load; the sentence names data centers x4 ['2026-05-18', '2026-05-27', '2026-06-02', '2026-09-09']
+   W:  Mid-2028 ▪ Agreement Status: Development Agreement ✓ Announced: December 19, 2024 ▪ Company: Atlas Power ▪ Study Load: 75 MW ramping to 150 MW ▪ Targeted Start Date: Late 2027 ▪ Agreement Status: Development Agreement ✓ Announced
+G17 mw=75 under agreement stage=[development agreements](the sentence) st= date=[beginning in late 2027] kind=large load; data centers not named in the sen x1 ['2026-11-05']
+   W: 
+G18 mw=75 under agreement stage=[development agreements](the sentence) st= date=[beginning in late 2027] kind=large load; the text read before it names dat x1 ['2026-11-05']
+   W: he combined energy service requirement associated with our remaining development agreements is currently expected to be 75 megawatts beginning in late 2027, with growth of up to approximately 1,250 megawatts or more by 2030.
+G19 mw=150 asked stage=[Letter of Intent](the sentence) st= date=[] kind=large load; the sentence names data centers x2 ['2025-06-05', '2025-09-03']
+   W: eement Status: Letter of Intent ✓ Announced: December 19, 2024 ▪ Company: Atlas Power ▪ Load: 75 MW expected to grow to 150 MW ▪ Start Date: January 2026 ▪ Agreement Status: Letter of Intent (Existing transmission customer) ✓ Expe
+G20 mw=150 asked stage=[Letter of Intent](the sentence) st=MT date=[] kind=large load; the sentence names data centers x4 ['2025-02-13', '2025-03-25', '2025-11-10', '2025-12-09']
+   W: eement Status: Letter of Intent ✓ Announced: December 19, 2024 ▪ Company: Atlas Power ▪ Load: 75 MW expected to grow to 150 MW ▪ Start Date: January 2026 ▪ Agreement Status: Letter of Intent (Existing transmission customer) ✓ Expe
+G21 mw=150 under agreement stage=[Development Agreement](the sentence) st=MT date=[] kind=large load; data centers not named in the sen x1 ['2026-11-06']
+   W: s Montana Large-Load Opportunities ✓ Announced: December 19, 2024 ▪ Company: Atlas Power ▪ Study Load: 75 MW ramping to 150 MW ▪ Targeted Start Date: Late 2027 ▪ Agreement Status: Development Agreement ✓ Announced: July 30, 2025 ▪
+G22 mw=150 under agreement stage=[Development Agreement](the sentence) st=MT date=[] kind=large load; the sentence names data centers x5 ['2026-02-12', '2026-05-18', '2026-05-27', '2026-06-02', '2026-09-09']
+   W:  Intent + Development Agreement ✓ Announced: December 19, 2024 ▪ Company: Atlas Power ▪ Load: 75 MW expected to grow to 150 MW ▪ Start Date: Mid-2027 ▪ Agreement Status: Letter of Intent + Development Agreement ✓ Announced: July 3
+G23 mw=150 under agreement stage=[development agreements](the sentence) st= date=[beginning in late 2027] kind=large load; data centers not named in the sen x2 ['2026-04-30', '2026-07-30']
+   W: 
+G24 mw=150 under agreement stage=[development agreements](the sentence) st=MT date=[beginning in late 2027] kind=large load; the text read before it names dat x2 ['2026-04-30', '2026-07-30']
+   W: The combined energy service requirement associated with these development agreements is currently expected to be 150 megawatts beginning in late 2027, with growth of up to approximately 1,500 megawatts or more by 2030.
+G25 mw=175 asked stage=[Letter of Intent](the sentence) st= date=[Start Date: 2028] kind=large load; the sentence names data centers x1 ['2025-09-03']
+   W: Letter of Intent (Existing transmission customer) ✓ Announced: July 30, 2025 ▪ Company: Quantica Infrastructure ▪ Load: 175MW growing to 500MW by 2030 ▪ Start Date: 2028 ▪ Agreement Status: Letter of Intent
+G26 mw=175 asked stage=[Letter of Intent](the sentence) st=MT date=[Start Date: 2028] kind=large load; the sentence names data centers x3 ['2025-11-10', '2025-12-09', '2026-02-12']
+   W: Letter of Intent (Existing transmission customer) ✓ Announced: July 30, 2025 ▪ Company: Quantica Infrastructure ▪ Load: 175MW growing to 500MW by 2030 ▪ Start Date: 2028 ▪ Agreement Status: Letter of Intent
+G27 mw=175 asked stage=[letters of intent](the sentence) st= date=[beginning in late 2027] kind=large load; data centers not named in the sen x2 ['2025-10-30', '2026-02-12']
+   W: 
+G28 mw=175 asked stage=[letters of intent](the sentence) st=MT date=[beginning in late 2027] kind=large load; the text read before it names dat x2 ['2025-10-30', '2026-02-12']
+   W: The combined energy service requirement associated with these letters of intent is currently expected to be 175 megawatts beginning in late 2027, or earlier, with growth of up to 1,100 megawatts or more by 2030.
+G29 mw=200 under agreement stage=[Development Agreement](the sentence) st=MT date=[] kind=large load; the sentence names data centers x5 ['2026-02-12', '2026-05-18', '2026-05-27', '2026-06-02', '2026-09-09']
+   W: rtunities ✓ Confidentially Announced: December 17, 2024 ▪ Company: Sabey Data Centers ▪ Load: 50 MW expected to grow to 200 MW ▪ Start Date: Late-2027 ▪ Agreement Status: Letter of Intent + Development Agreement ✓ Announced: Decem
+G30 mw=250 asked stage=[Letter of Intent](the sentence) st= date=[] kind=large load; the sentence names data centers x2 ['2025-06-05', '2025-09-03']
+   W: Customers ✓ Confidentially Announced: December 17, 2024 ▪ Company: Sabey Data Centers ▪ Load: 50 MW expected to grow to 250 MW ▪ Start Date: Mid-2027 ▪ Agreement Status: Letter of Intent ✓ Announced: December 19, 2024 ▪ Company: A
+G31 mw=250 asked stage=[Letter of Intent](the sentence) st=MT date=[] kind=large load; the sentence names data centers x2 ['2025-02-13', '2025-03-25']
+   W: stomers. ✓ Announced: December 17, 2024 ▪ Company: Confidential Data Center Developer ▪ Load: 50 MW expected to grow to 250 MW ▪ Start Date: Mid-2027 ▪ Agreement Status: Letter of Intent ✓ Announced: December 19, 2024 ▪ Company: A
+G32 mw=250 under agreement stage=[Development Agreement](the sentence) st=MT date=[] kind=large load; the sentence names data centers x2 ['2025-11-10', '2025-12-09']
+   W: rtunities ✓ Confidentially Announced: December 17, 2024 ▪ Company: Sabey Data Centers ▪ Load: 50 MW expected to grow to 250 MW ▪ Start Date: Mid-2027 ▪ Agreement Status: Letter of Intent + Development Agreement ✓ Announced: Decemb
+G33 mw=400 asked stage=[letter of intent](chain 900's reader, its stage column (the words are outside the part of the sentence it kept)) st= date=[by 2030] kind=large load; data centers not named in the sen x1 ['2025-02-13']
+   W: 
+G34 mw=400 asked stage=[letters of intent](the figure before it) st=MT date=[by 2030] kind=large load; the sentence names data centers x2 ['2025-07-31']
+   W: ana with a combined energy service requirement expected to be 75 megawatts beginning in early 2026 with growth of up to 400 megawatts or more by 2030.
+G35 mw=400 asked stage=[letters of intent](the sentence before) st=MT date=[by 2030] kind=large load; the text read before it names dat x1 ['2025-02-13']
+   W: The combined energy service requirement is expected to be 75 megawatts beginning in early 2026 with growth of up to 400 megawatts or more by 2030.
+G36 mw=500 asked stage=[Letter of Intent](the sentence) st= date=[by 2030] kind=large load; the sentence names data centers x1 ['2025-09-03']
+   W: (Existing transmission customer) ✓ Announced: July 30, 2025 ▪ Company: Quantica Infrastructure ▪ Load: 175MW growing to 500MW by 2030 ▪ Start Date: 2028 ▪ Agreement Status: Letter of Intent
+G37 mw=500 asked stage=[Letter of Intent](the sentence) st=MT date=[by 2030] kind=large load; the sentence names data centers x3 ['2025-11-10', '2025-12-09', '2026-02-12']
+   W: (Existing transmission customer) ✓ Announced: July 30, 2025 ▪ Company: Quantica Infrastructure ▪ Load: 175MW growing to 500MW by 2030 ▪ Start Date: 2028 ▪ Agreement Status: Letter of Intent
+G38 mw=500 asked stage=[letter of intent](chain 900's reader, its stage column (the words are outside the part of the sentence it kept)) st= date=[by 2030] kind=large load; data centers not named in the sen x1 ['2025-07-31']
+   W: 
+G39 mw=1100 asked stage=[letters of intent](the figure before it) st= date=[by 2030] kind=large load; data centers not named in the sen x2 ['2025-10-30', '2026-02-12']
+   W: 
+G40 mw=1100 asked stage=[letters of intent](the figure before it) st=MT date=[by 2030] kind=large load; the text read before it names dat x2 ['2025-10-30', '2026-02-12']
+   W: se letters of intent is currently expected to be 175 megawatts beginning in late 2027, or earlier, with growth of up to 1,100 megawatts or more by 2030.
+G41 mw=1100 under agreement stage=[Development Agreement](the sentence) st=MT date=[] kind=large load; data centers not named in the sen x1 ['2026-11-06']
+   W: tus: Development Agreement ✓ Announced: July 30, 2025 ▪ Company: Quantica Infrastructure ▪ Study Load: 25 MW ramping to 1,100 MW ▪ Targeted Start Date: Early 2029 ▪ Agreement Status: Development Agreement
+G42 mw=1100 under agreement stage=[Development Agreement](the sentence) st=MT date=[] kind=large load; the sentence names data centers x4 ['2026-05-18', '2026-05-27', '2026-06-02', '2026-09-09']
+   W: tus: Development Agreement ✓ Announced: July 30, 2025 ▪ Company: Quantica Infrastructure ▪ Study Load: 25 MW ramping to 1,100 MW ▪ Targeted Start Date: Early 2029 ▪ Agreement Status: Development Agreement Filed
+G43 mw=1250 under agreement stage=[development agreements](the figure before it) st= date=[by 2030] kind=large load; data centers not named in the sen x1 ['2026-11-05']
+   W: 
+G44 mw=1250 under agreement stage=[development agreements](the figure before it) st= date=[by 2030] kind=large load; the text read before it names dat x1 ['2026-11-05']
+   W: elopment agreements is currently expected to be 75 megawatts beginning in late 2027, with growth of up to approximately 1,250 megawatts or more by 2030.
+G45 mw=1500 under agreement stage=[development agreements](the figure before it) st= date=[by 2030] kind=large load; data centers not named in the sen x2 ['2026-04-30', '2026-07-30']
+   W: 
+G46 mw=1500 under agreement stage=[development agreements](the figure before it) st=MT date=[by 2030] kind=large load; the text read before it names dat x2 ['2026-04-30', '2026-07-30']
+   W: lopment agreements is currently expected to be 150 megawatts beginning in late 2027, with growth of up to approximately 1,500 megawatts or more by 2030.

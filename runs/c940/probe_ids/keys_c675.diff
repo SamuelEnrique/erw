@@ -1,0 +1,14 @@
+diff -r runs/c940/probe_ids/keys_before_c675/eye400.out runs/c940/probe_ids/keys_after_c675/eye400.out
+24c24
+< K24 50 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Listed kinds of Known limit, by company; Known limits settled by eye reads alone, by company
+---
+> K24 50 MW (2025-09-03 8-K, NorthWestern Energy Group Inc, no state) -> Known limits settled by eye reads alone, by company
+diff -r runs/c940/probe_ids/keys_before_c675/eye401.out runs/c940/probe_ids/keys_after_c675/eye401.out
+8c8
+< K8 3 GWs (2026-07-28 8-K, CenterPoint Energy Inc, TX) -> Listed kinds of Known limit, by company; Known limits settled by eye reads alone, by company
+---
+> K8 3 GWs (2026-07-28 8-K, CenterPoint Energy Inc, TX) -> Known limits settled by eye reads alone, by company
+59c59
+< K59 4 GW (2026-11-05 8-K, Oncor Electric Delivery, TX) -> Listed kinds of Known limit, by company; Known limits settled by eye reads alone, by company
+---
+> K59 4 GW (2026-11-05 8-K, Oncor Electric Delivery, TX) -> on no list

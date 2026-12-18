@@ -1,0 +1,71 @@
+S1 dominion 2024-03-01 8500 Dominion Energy Inc stage=[detailed engineering] basis=[the sentence]
+    truction Letters of Authorization Contracted capacity¹ Data center actual/forecast demand Dominion Energy VirginiaData center contracted capacity vs. data center actual/forecast demand (July 2023) 2 ...In addition, over 8,500MW (not shown) of requests for detailed engineering (at customer expense) are underway 2017 Existing contracted capacity fulfills projected deman
+S2 dominion 2026-05-18 29500 Dominion Energy Inc stage=[Engineering] basis=[the sentence]
+    Dominion VA includes 10.4 GW under Electric Service Agreements, 11.1 GW under Construction Letter of Authorization and 29.5 GW under Substation Engineering Letter of Authorization; includes total customer interest among all large load customers at FPL NextEra Energy + 
+S3 exelon 2024-08-01 6000 Commonwealth Edison Co stage=[engineering] basis=[the reader's measure]
+    (reader: runs/c900/sec_pipe/exelon_pipeline.py (c) high-density load projects in the engineering queue (over 30 projects, eventual 
+S4 exelon 2025-05-01 16000 Exelon stage=[analysis and design] basis=[the reader's measure]
+    (reader: runs/c900/sec_pipe/exelon_pipeline.py (c) additional load undergoing analysis and design
+S5 exelon 2025-05-01 12000 Commonwealth Edison Co stage=[cluster] basis=[the reader's measure]
+    (reader: runs/c900/sec_pipe/exelon_pipeline.py (c) of which phase 1 load in a cluster study
+S6 exelon 2025-07-31 11000 Commonwealth Edison Co stage=[cluster] basis=[the reader's measure]
+    (reader: runs/c900/sec_pipe/exelon_pipeline.py (c) of which phase 1 load in a cluster study
+S7 firstenergy 2024-11-08 8800 FirstEnergy Corp stage=[large load studies] basis=[the sentence]
+     FE Settled Rates remain 2% < peer avg * Effective date of 1/1/25, subject to PAPUC approval +33% Increase 2028F vs. 2023 Rate Base • 2024 Data Center Peak load 160MW+ • 9 large load studies >500MW in 2024 estimated at +8,800MW Affordability Average Customer Bills, as of 1/1/24, except where noted 1.7% 1.6% 2.0% 1.5% 5.6% 3.8% 1.4% 3.2% 0.0% 4.0% 8.0% 3Q23 4Q23 1Q24 2
+S8 firstenergy 2024-11-08 2700 FirstEnergy Corp stage=[large load studies] basis=[the sentence]
+    2025F 2026F 2027F 2028F Affordability Average Customer Bills, as of 1/1/24, except where noted +86% Increase 2028F vs. 2023 Rate Base • 2024 Data Center Peak load 30MW • 4 large load studies >500MW in 2024 estimated at +2,700MW 9.6% 10.2% Dx Tx Allowed ROEs
+S9 firstenergy 2024-11-08 17500 FirstEnergy Corp stage=[studies] basis=[the sentence]
+    6 $4.9 $0.9 $0.9 $1.0 $1.2 $1.5 $1.8 2023A 2024F 2025F 2026F 2027F 2028F WV MD Affordability +49% Increase 2028F vs. 2023 Rate Base • 2024 Data Center Peak load 70MW+ • 22 large load studies >500MW in 2024 estimated at +17,500MW • Projected data center growth through 2033 of +3,000MW, with +1,200MW under agreement MD Average Customer Bills, as of 1/1/24 except where n
+S10 firstenergy 2024-11-08 30000 FirstEnergy Corp stage=[studies] basis=[the sentence]
+    aps $3.1B Total Investments ('24-28) ~+5% Rate Base Growth (Avg Annual) +28% Increase 2028F vs. 2023 Rate Base 2.1M Ohio customers • 2024 Data Center Peak load 160MW+ • 42 large load studies >500MW in 2024 estimated at +30,000MW • Projected data center growth through 2033 of +4,000MW, with +1,100MW under agreement $4.3 $4.5 $4.6 $4.9 $5.1 $5.5 2023A 2024F 2025F 2026F 
+S11 firstenergy 2025-04-23 80000 FirstEnergy Corp stage=[studies] basis=[the reader's measure]
+    (reader: runs/c900/sec_pipe/fe_pipeline.py (chain) large load studies since January 2024 (over 100 studies), at 31 March 2025
+S12 firstenergy 2025-04-23 70000 FirstEnergy Corp stage=[studies] basis=[the reader's measure]
+    (reader: runs/c900/sec_pipe/fe_pipeline.py (chain) large load studies since January 2024, at 31 December 2024 (as the deck of April
+S13 firstenergy 2025-07-30 95000 FirstEnergy Corp stage=[studies] basis=[the sentence]
+    plans, and public disclosure of a project. ■ Long-term pipeline demand (beyond 2029F) increased by 80%+ since February 2025 (11,130 MW vs. 6,115 MW) ■ Contracted demand in 2029F increased by ~25% since February 2025 (2,695 MW vs. 2,190 MW) ■ In 2025, received over 40 new large load studies, primarily in PA and OH - Since January 2024, received over ~95GWs in large loa
+S14 firstenergy 2025-10-22 38000 FirstEnergy Corp stage=[studies] basis=[the reader's measure]
+    (reader: runs/c900/sec_pipe/fe_pipeline.py (chain) large load studies received in 2025, not in the pipeline
+S15 firstenergy 2026-02-17 65000 FirstEnergy Corp stage=[studies] basis=[the reader's measure]
+    (reader: runs/c900/sec_pipe/fe_pipeline.py (chain) load studies over 500 MW, not contracted or in the pipeline (potential additions
+S16 firstenergy 2026-04-28 95000 FirstEnergy Corp stage=[studies] basis=[the reader's measure]
+    (reader: runs/c900/sec_pipe/fe_pipeline.py (chain) load studies over 500 MW, not contracted or in the pipeline (potential additions
+S17 firstenergy 2026-07-28 101000 FirstEnergy Corp stage=[studies] basis=[the reader's measure]
+    (reader: runs/c900/sec_pipe/fe_pipeline.py (chain) load studies over 500 MW, not contracted or in the pipeline (potential additions
+S18 firstenergy 2026-10-27 117000 FirstEnergy Corp stage=[studies] basis=[the reader's measure]
+    (reader: runs/c900/sec_pipe/fe_pipeline.py (chain) load studies over 500 MW, not contracted or in the pipeline (potential additions
+S19 pge 2025-02-13 1400 Pacific Gas & Electric Co. stage=[Final Engineering] basis=[the deck's stage label]
+    (reader: runs/c900/pge_slides.py (chain 900), war) Data Center Pipeline, Final Engineering
+S20 pge 2025-07-31 1500 Pacific Gas & Electric Co. stage=[Final Engineering] basis=[the deck's stage label]
+    (reader: runs/c900/pge_slides.py (chain 900), war) Data Center Pipeline, Final Engineering
+S21 pge 2025-10-23 1600 Pacific Gas & Electric Co. stage=[Final Engineering] basis=[the deck's stage label]
+    (reader: runs/c900/pge_slides.py (chain 900), war) Data Center Pipeline, Final Engineering
+S22 pge 2026-02-12 3600 PG&E Corp stage=[engineering] basis=[the sentence]
+    • Advanced 2 gigawatts (GW) of data center projects into final engineering since third quarter update, with approximately 3.6 GW now in final engineering.
+S23 pge 2026-02-12 2000 PG&E Corp stage=[engineering] basis=[the sentence]
+    • Advanced 2 gigawatts (GW) of data center projects into final engineering since third quarter update, with approximately 3.6 GW now in final engineering.
+S24 pge 2026-02-12 3550 Pacific Gas & Electric Co. stage=[Final Engineering] basis=[the deck's stage label]
+    (reader: runs/c900/pge_slides.py (chain 900), war) Data Center Pipeline, Final Engineering
+S25 pge 2026-04-23 4600 Pacific Gas & Electric Co. stage=[engineering] basis=[the sentence]
+    • Advanced customer data center projects in PG&E's service area, with approximately 4.6 gigawatts (GW) now in final engineering.
+S26 pge 2026-07-23 3880 Pacific Gas & Electric Co. stage=[Final Engineering] basis=[the deck's stage label]
+    (reader: runs/c900/pge_slides.py (chain 900), war) Data Center Pipeline, Final Engineering
+S27 pge 2026-07-23 3110 Pacific Gas & Electric Co. stage=[Final Engineering] basis=[the deck's stage label]
+    (reader: runs/c900/pge_slides.py (chain 900), war) Data Center Pipeline, Final Engineering
+S28 sempra 2026-08-06 17000 Oncor Electric Delivery stage=[studied] basis=[the sentence]
+    atch Zero process remains to be determined, approximately 44 GW of large-load requests in Oncor's service territory are expected to be eligible as base or studied load, consisting of approximately 27 GW of base load and 17 GW of studied load.
+S29 sempra 2026-08-06 17000 Oncor Electric Delivery stage=[studied] basis=[the sentence]
+    proximately 44 gigawatts of large-load requests are expected to be eligible as base or studied load to be connected to Oncor's transmission system, consisting of approximately 27 gigawatts of base load and approximately 17 gigawatts of studied load.
+S30 sempra 2026-08-06 17000 Oncor Electric Delivery stage=[Studied] basis=[the sentence]
+    e under ERCOT evaluation in Batch Zero, representing potential 140%+ increase over Oncor's 31 GW peak demand. * Batch Zero Applicable Load 2 ▪ Initial submission of 44 GW collateralized by $2B+ from large load customers 17 GW Studied Load ▪ Applicable PUCT requirements include: ▪ Technical studies approved by ERCOT ✓ 44 GW ▪ Post financial security ✓ Batch Zero 4 Elig
+S31 sempra 2026-08-06 10000 Oncor Electric Delivery stage=[studies] basis=[the sentence]
+    Includes: ~8 GW already energized and continuing to ramp, ~9 GW with technical studies validated by ERCOT, and ~10 GW with technical studies awaiting ERCOT validation that will become studied load if not validated.
+S32 sempra 2026-11-05 21000 Oncor Electric Delivery stage=[studied] basis=[the sentence]
+    Within Oncor's footprint, approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW as studied load.
+S33 sempra 2026-11-05 21000 Oncor Electric Delivery stage=[studied] basis=[the sentence]
+     conditional classification from ERCOT of customer loads submitted as part of ERCOT's Batch Zero process; approximately 24 GW of large load has been classified as base load including 10 GW of already energized load, and 21 GW has been classified as studied load where Oncor is the transmission service provider.
+S34 sempra 2026-11-05 10000 Oncor Electric Delivery stage=[Studied] basis=[the sentence]
+    Batch Zero submissions represent potential incremental load of 45 GW, an increase of ~135% over Oncor's system peak load of 33 GW, supporting robust upside capital opportunities at Oncor Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW Studied Load Energized Studied Load Energized Base Load Base Load 44 GW 45 GW Batch Zero Batch Zero 1 2 Eligible Load Conditional Load 19 GW 14 
+S35 sempra 2026-11-05 44000 Oncor Electric Delivery stage=[Studied] basis=[the figure before it]
+     increase of ~135% over Oncor's system peak load of 33 GW, supporting robust upside capital opportunities at Oncor Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW Studied Load Energized Studied Load Energized Base Load Base Load 44 GW 45 GW Batch Zero Batch Zero 1 2 Eligible Load Conditional Load 19 GW 14 GW Base Load Base Load Expected Batch Zero Interconnection Process 3 7/2
+distinct 35

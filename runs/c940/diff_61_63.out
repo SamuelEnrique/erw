@@ -1,0 +1,7 @@
+dte 2025-10-30 4000 asked [('x_stage_words', 'opportunity', 'opportunities')]
+dte 2025-11-07 4000 asked [('x_stage_words', 'queue', 'opportunities')]
+dte 2026-03-23 4000 asked [('x_stage_words', 'Opportunities', 'opportunities')]
+firstenergy 2026-10-27 6000 under agreement [('status', 'under agreement', 'asked'), ('x_stage_words', 'Signed reservation agreement', 'Pipeline')]
+firstenergy 2026-10-27 19000 asked [('x_stage_words', 'negotiations', 'Pipeline')]
+sempra 2026-08-06 27000 asked [('status', 'asked', 'in study'), ('x_stage_words', 'Eligible', 'studies')]
+changed 6 gone 0 new 1

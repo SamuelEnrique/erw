@@ -1,0 +1,58 @@
+G1 dte 4000 <new load>
+   2025-10-30 asked           st=MI  [opportunity](the sentence) kind=data centers (the words after it)
+   2025-11-07 asked           st=MI  [queue](the sentence) kind=large load; the sentence names data centers
+   2025-12-05 asked           st=MI  [opportunities](the sentence) kind=large load; the sentence names data centers
+   2026-02-17 asked           st=MI  [opportunities](the sentence) kind=large load; the sentence names data centers
+   2026-03-23 asked           st=MI  [Opportunities](the sentence) kind=large load; the sentence names data centers
+   2026-04-30 asked           st=MI  [Opportunities](the sentence) kind=data centers (the words before it)
+   2026-05-15 asked           st=MI  [Opportunities](the sentence) kind=data centers (the words before it)
+   2026-09-28 asked           st=MI  [Opportunities](the sentence) kind=data centers (the words before it)
+   2026-11-05 asked           st=MI  [Opportunities](the sentence) kind=data centers (the words before it)
+G2 mdu 180 <electricity>
+   2023-08-03 under agreement st=ND  [electric service agreement](the sentence before) kind=data centers (the words before it)
+   2023-11-02 under agreement st=ND  [electric service agreement](the sentence before) kind=data centers (the words before it)
+   2024-02-22 under agreement st=ND  [electric service agreement](the sentence before) kind=data centers (the words before it)
+   2024-05-02 under agreement st=ND  [electric service agreement](the sentence before) kind=data centers (the words before it)
+   2024-08-08 under agreement st=ND  [electric service agreement](the sentence before) kind=data centers (the words before it)
+   2024-11-07 under agreement st=ND  [electric service agreement](the sentence before) kind=data centers (the words before it)
+   2025-02-20 under agreement st=ND  [electric service agreement](the sentence before) kind=data centers (the words before it)
+   2025-05-08 in service      st=ND  [began to provide power](the sentence before) kind=data centers (the words before it)
+   2025-08-07 in service      st=ND  [began to provide power](the sentence before) kind=data centers (the words before it)
+   2025-11-10 in service      st=ND  [began to provide power](the sentence before) kind=data centers (the words before it)
+   2026-02-20 in service      st=ND  [began to provide power](the sentence before) kind=data centers (the words before it)
+   2026-05-07 in service      st=ND  [began to provide power](the sentence before) kind=data centers (the words before it)
+   2026-08-06 in service      st=ND  [began to provide power](the sentence before) kind=data centers (the words before it)
+   2026-11-06 in service      st=ND  [began to provide power](the sentence before) kind=data centers (the words before it)
+G3 northwestern 150 <before it expected to grow to>
+   2025-02-13 asked           st=MT  [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2025-03-25 asked           st=MT  [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2025-06-05 asked           st=    [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2025-09-03 asked           st=    [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2025-11-10 asked           st=MT  [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2025-12-09 asked           st=MT  [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2026-02-12 under agreement st=MT  [Development Agreement](the sentence) kind=large load; the sentence names data centers
+G4 northwestern 250 <before it expected to grow to>
+   2025-02-13 asked           st=MT  [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2025-03-25 asked           st=MT  [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2025-06-05 asked           st=    [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2025-09-03 asked           st=    [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2025-11-10 under agreement st=MT  [Development Agreement](the sentence) kind=large load; the sentence names data centers
+   2025-12-09 under agreement st=MT  [Development Agreement](the sentence) kind=large load; the sentence names data centers
+G5 northwestern 50 <december company sabey data centers load>
+   2025-06-05 asked           st=    [Letter of Intent](the sentence) kind=data centers (the words before it)
+   2025-09-03 asked           st=    [Letter of Intent](the sentence) kind=data centers (the words before it)
+   2025-11-10 under agreement st=MT  [Development Agreement](the sentence) kind=data centers (the words before it)
+   2025-12-09 under agreement st=MT  [Development Agreement](the sentence) kind=data centers (the words before it)
+   2026-02-12 under agreement st=MT  [Development Agreement](the sentence) kind=data centers (the words before it)
+G6 northwestern 75 <announced december company atlas power load>
+   2025-02-13 asked           st=MT  [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2025-03-25 asked           st=MT  [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2025-06-05 asked           st=    [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2025-09-03 asked           st=    [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2025-11-10 asked           st=MT  [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2025-12-09 asked           st=MT  [Letter of Intent](the sentence) kind=large load; the sentence names data centers
+   2026-02-12 under agreement st=MT  [Development Agreement](the sentence) kind=large load; the sentence names data centers
+G7 ottertail 100 <new customer is expected to be>
+   2022-02-15 under agreement st=    [received regulatory approval i](the sentence before) kind=not data centers (the text read before it: cr
+   2022-05-03 not stated      st=    []() kind=large load; the text read before it names dat
+groups 7

@@ -1,0 +1,19 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+__ TestMendEightyNine.test_the_label_says_the_text_before_names_data_centers __
+
+self = <test_session26020_c940_mend13.TestMendEightyNine testMethod=test_the_label_says_the_text_before_names_data_centers>
+
+    def test_the_label_says_the_text_before_names_data_centers(self):  # Ameren's 10-Q of 8 May 2026
+        r, _ = read(find("ameren", "Construction agreements have been signed with developers representing 3.4 gigawatts", filed="2026-05-08"))
+>       self.assertEqual(r["3.4"]["x_load_kind"], "large load; the text read before it names data centers")
+E       AssertionError: 'large load; the sentence names data centers' != 'large load; the text read before it names data centers'
+E       - large load; the sentence names data centers
+E       ?                 ---  ^^
+E       + large load; the text read before it names data centers
+E       ?                   ^^^^ ++++++++++++
+
+tests\test_session26020_c940_mend13.py:896: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendEightyNine::test_the_label_says_the_text_before_names_data_centers
+1 failed, 1 passed, 150 deselected in 0.32s

@@ -1,0 +1,28 @@
+.FF                                                                      [100%]
+================================== FAILURES ===================================
+__________ TestMendFortyFive.test_another_bodys_words_a_bullet_away ___________
+
+self = <test_session26020_c940_mend13.TestMendFortyFive testMethod=test_another_bodys_words_a_bullet_away>
+
+    def test_another_bodys_words_a_bullet_away(self):  # Sempra's slides of 6 August 2024 (Oncor)
+        r, _ = read(find("sempra", "Upstream system expansion supports growing 15 GW 25 GW", filed="2024-08-06"))
+>       self.assertEqual(r["25"]["x_whose"], "the company's")
+E       AssertionError: "another body's, by the sentence: ERCOT forecasts" != "the company's"
+E       - another body's, by the sentence: ERCOT forecasts
+E       + the company's
+
+tests\test_session26020_c940_mend13.py:486: AssertionError
+________ TestMendFortyFive.test_another_bodys_words_in_the_next_clause ________
+
+self = <test_session26020_c940_mend13.TestMendFortyFive testMethod=test_another_bodys_words_in_the_next_clause>
+
+    def test_another_bodys_words_in_the_next_clause(self):
+>       self.assertEqual(R.whose_of("FPL: Internal forecast, includes 8 GW of large load at FPL through 2032; Dominion Energy VA/NC: PJM Load forecast DOM zone", 34, 38), "the company's")
+                         ^^^^^^^^^^
+E       AttributeError: module 'c925_rows_c940m13' has no attribute 'whose_of'
+
+tests\test_session26020_c940_mend13.py:493: AttributeError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendFortyFive::test_another_bodys_words_a_bullet_away
+FAILED tests/test_session26020_c940_mend13.py::TestMendFortyFive::test_another_bodys_words_in_the_next_clause
+2 failed, 1 passed, 83 deselected in 0.31s

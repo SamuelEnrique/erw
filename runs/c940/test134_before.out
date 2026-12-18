@@ -1,0 +1,33 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_________________ TestTable.test_index_not_answered_is_failed _________________
+
+self = <test_session24115_c925_table.TestTable testMethod=test_index_not_answered_is_failed>
+
+    def test_index_not_answered_is_failed(self):
+        # session 26023 (mend 134, C940-314): Tampa Electric's 8-K of 1 February 2024, whose index answered 502, was counted
+        # as no failed document; an index not answered is a filing none of whose documents was read
+        man = os.path.join(self.ext, "manifest.csv")
+        with open(man, "a", newline="", encoding="utf-8") as f:
+            f.write("mge,8-K,index,0000000000-99-000004,2099-08-04,2099-08-04,https://example.invalid/mge/index.json,502,232,,,,\n")
+        t, cov, nt = self.run_main("--pge", self.pge)
+        c = {r["slug"]: r for r in cov}
+>       self.assertEqual((c["mge"]["documents_read"], c["mge"]["documents_failed"]), ("1", "1"))
+E       AssertionError: Tuples differ: ('1', '0') != ('1', '1')
+E       
+E       First differing element 1:
+E       '0'
+E       '1'
+E       
+E       - ('1', '0')
+E       ?        ^
+E       
+E       + ('1', '1')
+E       ?        ^
+
+tests\test_session24115_c925_table.py:118: AssertionError
+---------------------------- Captured stdout call -----------------------------
+C:\Users\Shared\AppData\Local\Temp\tmpnegg61du\out\large_load_utility_filings.csv: 185 rows (1 'none named'); 82 figures not taken; coverage: 5 parents with rows, 1 none named, 0 with rows from passages only, 46 not read
+=========================== short test summary info ===========================
+FAILED tests/test_session24115_c925_table.py::TestTable::test_index_not_answered_is_failed
+1 failed, 3 deselected in 0.61s

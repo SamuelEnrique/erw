@@ -1,0 +1,53 @@
+n,event_id,slug,filed,mw,status,stage_words,verdict,note
+1,c925:03f9907de2b84bf1,aep,2024-11-06,20000,under agreement,customer contracts signed,right,
+2,c925:d8521aab13e23121,aep,2026-10-28,800,asked,proposed,right,
+3,c925:ec11020d044834d2,allete,2022-02-16,10,under agreement,entered into an electric service agreement with,right,
+4,c925:dcbc93d49e62ebba,allete,2022-05-05,10,under agreement,electric service agreement,right,
+5,c925:3e0413b244824ec4,allete,2022-08-03,10,under agreement,electric service agreement,right,
+6,c925:bd1192c880defa5e,allete,2022-11-09,10,under agreement,electric service agreement,right,
+7,c925:2367353c5dc950cf,allete,2023-02-16,10,under agreement,electric service agreement,right,
+8,c925:ccc4d1c924b39b28,alliant,2025-02-21,1900,under agreement,entered into electric service agreements with,right,
+9,c925:978622b9edcef19f,brighthorizon,2025-02-05,500,asked,pipeline,right,
+10,c925:55551d442f1bf069,brighthorizon,2026-05-06,1800,asked,pipeline,right,
+11,c925:db2c83878b47129c,brighthorizon,2026-08-05,600,asked,pipeline,right,
+12,c925:0f77f09f8006b01b,centerpoint,2026-04-23,10000,in study,study,not right,"a footnote's hypothetical (10 GW connected), not filed load; not mended"
+13,c925:3d0f90829103cb26,centerpoint,2026-07-28,14000,in study,studied,right,
+14,c925:0faf83b296428ab3,centerpoint,2026-10-27,32,asked,opportunities,not right,temporary emergency generation units: mend 19
+15,c925:0fdac4ae9769148a,centerpoint,2026-10-27,27,asked,opportunities,not right,temporary emergency generation units: mend 19
+16,c925:1b6ed70303d1ce68,centerpoint,2026-10-27,32,asked,opportunities,not right,temporary emergency generation units: mend 19
+17,c925:e4d0277bd1bc75ec,centerpoint,2026-10-27,27,asked,opportunities,not right,temporary emergency generation units: mend 19
+18,c925:63c3c28112147df3,cleco,2026-11-06,430,under agreement,executed an electric service agreement,right,
+19,c925:4356a4fa5810041d,coned,2026-11-05,47,asked,requests,right,
+20,c925:0cdbc8a20eee0bda,firstenergy,2024-11-08,8800,asked,request,not right,"load studies: in study, not asked; not mended"
+21,c925:31150546f2de59c1,firstenergy,2024-11-08,160,asked,request,not right,"a data center peak load: in service, not asked; not mended"
+22,c925:cc19c859a06c0064,firstenergy,2024-11-08,30,asked,negotiations,not right,"a data center peak load: in service, not asked; not mended"
+23,c925:c0782567ed05cde5,mdu,2023-08-03,180,under agreement,electric service agreement,right,
+24,c925:2c4d19221be50653,mdu,2023-11-02,180,under agreement,electric service agreement,right,
+25,c925:865c5137496c22ca,mdu,2024-02-22,180,asked,request,not right,"an agreement approved: under agreement (""agreement request""): mend 19"
+26,c925:74193055e2316d1c,mdu,2024-05-02,180,asked,request,not right,same: mend 19
+27,c925:f4786ddc70ea480a,mdu,2024-08-08,180,asked,request,not right,same: mend 19
+28,c925:7c91e433a80625e3,mdu,2024-11-07,180,asked,request,not right,same: mend 19
+29,c925:33978c0e20222c0a,mdu,2025-02-20,180,asked,request,not right,same: mend 19
+30,c925:e95cec30f25f855a,mdu,2025-05-08,180,in service,began to provide power,right,
+31,c925:02ab9b99ac745c89,mdu,2025-08-07,180,in service,began to provide power,right,
+32,c925:661d7abad664ee5c,mdu,2025-11-10,180,in service,began to provide power,right,
+33,c925:eb86822a4f30fc82,mdu,2026-02-20,180,in service,began to provide power,right,
+34,c925:506f26a259e47d5e,mdu,2026-05-07,180,in service,began to provide power,right,
+35,c925:6d5a335289209aa8,mdu,2026-05-07,50,under agreement,electric service agreement,right,
+36,c925:2ba8a7a1262f1eb0,mdu,2026-08-06,430,under agreement,ESA,right,
+37,c925:8e2217b7e5af5118,mdu,2026-08-06,180,in service,began to provide power,right,
+38,c925:9d1317af981583b3,mdu,2026-11-06,180,in service,began to provide power,right,
+39,c925:f1c2d619838b39b4,nisource,2026-05-06,300,under agreement,entered into an agreement with,right,
+40,c925:48d708b02218ae08,northwestern,2025-02-13,75,asked,letters of intent,right,
+41,c925:e1cccbab68dad517,northwestern,2025-02-13,400,asked,letters of intent,right,
+42,c925:2a7599beb3547645,northwestern,2025-09-03,370,asked,request,not right,"generation ownership (Avista and Puget shares), not load; not mended"
+43,c925:4c2af443a331aea0,northwestern,2025-09-03,222,asked,request,not right,"Montana average load, not large load; not mended"
+44,c925:7b748ec5998c74cf,sempra,2024-05-07,85000,asked,prospective,not right,a peak demand record: mend 19
+45,c925:9db0f9c17b437a7d,sempra,2025-11-05,16000,asked,requests,right,
+46,c925:9efcf749ade40a31,sempra,2025-11-05,210000,asked,requests,right,
+47,c925:b9af5e16ceb34323,sempra,2026-02-26,14000,in study,study,not right,what transmission projects support: mend 19
+48,c925:25acad11569e9f68,sempra,2026-02-26,85508,asked,interest,not right,a peak demand record: mend 19
+49,c925:6743974412c07de8,sempra,2026-05-07,4000,in study,study,not right,what transmission upgrades enable: mend 19
+50,c925:689f5a13880c171a,sempra,2026-11-05,24000,asked,submitted,right,
+51,c925:7b61948faef927e6,southern,2026-07-30,5000,under agreement,have contracts with,right,
+52,c925:32805a6d74fd55aa,southern,2026-11-05,4000,under agreement,have contracts with,right,

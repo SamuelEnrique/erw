@@ -1,0 +1,23 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+___________ TestMendEightySix.test_an_iso_named_takes_eia_861s_code ___________
+
+self = <test_session26020_c940_mend13.TestMendEightySix testMethod=test_an_iso_named_takes_eia_861s_code>
+
+    def test_an_iso_named_takes_eia_861s_code(self):  # Evergy's release of 5 November 2026 ("the Southwest Power Pool")
+        r, _ = read(find("evergy", "expected to drive ~250 megawatts of incremental load", filed="2026-11-05"))
+>       self.assertEqual((r["250"]["x_grid"], r["250"]["x_grid_basis"]), ("SWPP", "named in the sentence"))
+E       AssertionError: Tuples differ: ('SPP', 'named in the sentence') != ('SWPP', 'named in the sentence')
+E       
+E       First differing element 0:
+E       'SPP'
+E       'SWPP'
+E       
+E       - ('SPP', 'named in the sentence')
+E       + ('SWPP', 'named in the sentence')
+E       ?    +
+
+tests\test_session26020_c940_mend13.py:865: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendEightySix::test_an_iso_named_takes_eia_861s_code
+1 failed, 1 passed, 144 deselected in 0.34s

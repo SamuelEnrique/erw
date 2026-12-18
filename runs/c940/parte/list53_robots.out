@@ -1,0 +1,12 @@
+130 200  read https://www.maine.gov/robots.txt
+131 404  HTTP 404 https://mpuc-cms.maine.gov/robots.txt
+132 403 386 HTTP 403 https://www.puc.nh.gov/robots.txt
+133 200  read https://ripuc.ri.gov/robots.txt
+134 200  read https://puc.hawaii.gov/robots.txt
+135 None None ConnectTimeout: HTTPSConnectionPool(host='dms.puc.hawaii.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by ConnectTimeoutError(<urllib3.connectio https://dms.puc.hawaii.gov/robots.txt
+136 200 33 read https://depsc.delaware.gov/robots.txt
+137 200 380 read https://delafile.delaware.gov/robots.txt
+138 404  HTTP 404 https://dcpsc.org/robots.txt
+139 200  read https://edocket.dcpsc.org/robots.txt
+140 None None ConnectionError: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)) https://www.tn.gov/robots.txt
+141 403 770 HTTP 403 https://rca.alaska.gov/robots.txt

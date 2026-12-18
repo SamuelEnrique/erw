@@ -1,0 +1,58 @@
+N1 cms 2025-02-06 230 under agreement names=['Switch'] kind=large load; the sentence names data centers
+   W:  jobs Corewell Health ~$ 80 M investment ~ 240 jobs Switch ~230 MW contracted Economic Development (MW) Historical Contracted 
+
+N2 cms 2025-07-31 230 under agreement names=['Switch'] kind=large load; the sentence names data centers
+   W: 170 jobs Corewell Health ~$80M investment ~240 jobs Switch ~230 MW contracted Economic Development (MW) Historical Contracted 
+
+N3 dte 2026-02-17 1400 under agreement names=['Oracle'] kind=large load; the sentence names data centers
+   W: ing forward; advancing agreements with additional customer ~1.4 GW data center agreement with Oracle (in plan) Demand Capacity
+
+N4 dte 2026-03-23 5000 asked names=['Google'] kind=large load; the sentence names data centers
+   W: n plan) Google 1.0 GW (upside to plan) Additional Pipeline ~5 GW (upside to plan) • Contracts filed with MPSC for approval; 
+
+N5 dte 2026-07-28 1400 under agreement names=['Google', 'Oracle'] kind=large load; the text read before it names data cen
+   W: mers and drive growth 2.4 GW of executed agreements today ✓ 1.4 GW Oracle agreement approved and in plan ✓ 1 GW Google agreeme
+
+N6 dte 2026-07-28 2400 under agreement names=['Oracle'] kind=large load; the text read before it names data cen
+   W: tion with contracts that protect customers and drive growth 2.4 GW of executed agreements today ✓ 1.4 GW Oracle agreement appr
+
+N7 dte 2026-07-28 4000 asked names=['Oracle'] kind=large load; the text read before it names data cen
+   W: on with contracts that protect customers and drive growth 2.4 GW of executed agreements today ✓ 1.4 GW Oracle agreement appr
+
+N8 dte 2026-09-28 6000 asked names=['Google'] kind=large load; the sentence names data centers
+   W:  plan) Google 1.0 GW (upside to plan) Additional Pipeline 5-6 GW (upside to plan) • Contracts filed with MPSC for approval; 
+
+N9 dte 2026-11-05 1000 under agreement names=['Google'] kind=large load; the text read before it names data cen
+   W: and construction underway; expect load to ramp up in 2027 ✓ 1 GW Google agreement recently approved by MPSC; expect load to 
+
+N10 dte 2026-11-05 1000 under agreement names=['Google', 'Oracle'] kind=large load; the sentence names data centers
+   W: nue to progress Oracle 1.4 GW (approved and in plan) Google 1.0 GW (approved and in plan) Additional Pipeline 5-6 GW (upside t
+
+N11 evergy 2026-11-05 1400 asked names=['Digital Realty'] kind=large load; data centers not named in the sentence
+   W: em with a letter of intent signed with Digital Realty for a 1.4 gigawatt expansion demonstrate the sustained interest from large cus
+
+N12 nisource 2026-10-28 788 under agreement names=['Microsoft'] kind=large load; the sentence names data centers
+   W: to a capacity commitment beginning in 2028 and increases to 788 MW commencing in 2031 (the "Microsoft Contract").
+
+N13 northwestern 2025-06-05 250 asked names=['Sabey'] kind=large load; the sentence names data centers
+   W: mpany: Sabey Data Centers ▪ Load: 50 MW expected to grow to 250 MW ▪ Start Date: Mid-2027 ▪ Agreement Status: Letter of Intent
+
+N14 northwestern 2026-02-12 200 under agreement names=['Sabey'] kind=large load; the sentence names data centers
+   W: mpany: Sabey Data Centers ▪ Load: 50 MW expected to grow to 200 MW ▪ Start Date: Late-2027 ▪ Agreement Status: Letter of Inten
+
+N15 northwestern 2026-05-18 200 under agreement names=['Sabey'] kind=large load; the sentence names data centers
+   W:  Company: Sabey Data Centers ▪ Study Load: 50 MW ramping to 200 MW ▪ Targeted Start Date: Mid-2028 ▪ Agreement Status: Develop
+
+N16 wec 2026-11-06 400 not stated names=['Microsoft', 'Oracle'] kind=large load; data centers not named in the sentence
+   W: and *Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth.
+
+N17 wec 2026-11-06 3200 not stated names=['Microsoft', 'Oracle'] kind=large load; data centers not named in the sentence
+   W: 4.9 GW* (~60%) of electric demand *Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth.
+
+N18 wec 2026-11-06 4900 not stated names=['Microsoft'] kind=large load; data centers not named in the sentence
+   W: th Forecast (weather-normalized) 2026-2031 expecting to add 4.9 GW* (~60%) of electric demand *Includes Microsoft/SE WI 3,200 
+
+N19 wec 2026-11-06 1300 not stated names=['Microsoft', 'Oracle'] kind=large load; data centers not named in the sentence
+   W:  electric demand *Includes Microsoft/SE WI 3,200 MW, Oracle 1,300 MW and 400 MW of additional growth.
+
+rows 19

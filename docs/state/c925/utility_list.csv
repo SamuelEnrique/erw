@@ -1,0 +1,55 @@
+# Chain 925, Part A: investor-owned electric utility parents that file with the SEC, largest retail sales first (EIA-861, data year 2025, as the ERW holds it: eia861_utility_sales, Redivis draft, Bundled and Delivery total_sales, MWh). Written before any filing was read.
+# retail_mwh_2025 is the sum of the parent's operating companies' sales: a ranking for the order of reading, not a figure of the dataset. Texas's wires utilities report no retail sales to EIA-861. Parent of each operating company: runs/c925/parents.csv (CIK checked against data.sec.gov's name).
+rank,slug,parent,cik,forms,retail_mwh_2025,n_ops,states,balancing_authorities,operating_companies,chain900_read,note
+1,duke,Duke Energy Corp,1326160,10-Q;10-K;8-K,218253184,6,FL;IN;KY;NC;OH;SC,CPLE;DUK;FPC;MISO;PJM,"Duke Energy Indiana, LLC; Duke Energy Kentucky; Duke Energy Progress - (NC); Duke Energy Ohio Inc; Duke Energy Carolinas, LLC; Duke Energy Florida, LLC",newest earnings release only,
+2,exelon,Exelon Corp,1109357,10-Q;10-K;8-K,196223015,6,DC;DE;IL;MD;NJ;PA,PJM,Baltimore Gas & Electric Co; PECO Energy Co; Potomac Electric Power Co; Commonwealth Edison Co; Delmarva Power; Atlantic City Electric Co,"earnings slides, all 12 decks Feb 2024 to Oct 2026 (exelon_pipeline.csv, 35 rows)",
+3,southern,Southern Co,92122,10-Q;10-K;8-K,151335184,3,AL;GA;MS,SOCO,Mississippi Power Co; Alabama Power Co; Georgia Power Co,"earnings exhibits, 12 from 2024 (none stated); newest release read again",
+4,aep,American Electric Power Co Inc,4904,10-Q;10-K;8-K,149485322,8,AR;IN;KY;LA;MI;OH;OK;TN;TX;VA;WV,PJM;SWPP,Kingsport Power Co; Ohio Power Co; Public Service Co of Oklahoma; Southwestern Electric Power Co; Wheeling Power Co; Kentucky Power Co; Appalachian Power Co; Indiana Michigan Power Co,"earnings exhibits, 12 from 2024 (two dated statements); 10-Qs of Jul and Oct 2026 (Batch Zero, Piketon)",
+5,firstenergy,FirstEnergy Corp,1031296,10-Q;10-K;8-K,148466815,7,MD;NJ;NY;OH;PA;WV,PJM,Monongahela Power Co; Ohio Edison Co; The Potomac Edison Company; The Toledo Edison Co; Cleveland Electric Illum Co; FirstEnergy Pennsylvania Electric Co; Jersey Central Power & Lt Co,"earnings decks, all 10 filed Feb 2024 to Oct 2026 (fe_pipeline.csv, 236 rows)",
+6,nextera,NextEra Energy Inc,753308,10-Q;10-K;8-K,129983672,1,FL,FPL,Florida Power & Light Co,newest earnings release only,
+7,entergy,Entergy Corp,65984,10-Q;10-K;8-K,128850781,5,AR;LA;MS;TN;TX,MISO,"Entergy Louisiana LLC; Entergy Mississippi LLC; Entergy New Orleans, LLC; Entergy Texas Inc.; Entergy Arkansas LLC","earnings exhibits, 12 from 2024 (none stated)",
+8,bhe,Berkshire Hathaway Energy Co,1081316,10-Q;10-K;8-K,128381257,4,CA;IA;ID;IL;NV;OR;SD;UT;WA;WY,MISO;NEVP;PACE;PACW,MidAmerican Energy Co; Nevada Power Co; PacifiCorp; Sierra Pacific Power Co,,
+9,dominion,Dominion Energy Inc,715957,10-Q;10-K;8-K,126323294,2,NC;SC;VA,PJM;SCEG,"Dominion Energy South Carolina, Inc; Virginia Electric & Power Co","earnings exhibits, 12 Feb 2024 to Oct 2026 (data centers in risk factors only)",
+10,xcel,Xcel Energy Inc,72903,10-Q;10-K;8-K,94177250,4,CO;MI;MN;ND;NM;SD;TX;WI,MISO;PSCO;SWPP,Northern States Power Co; Northern States Power Co - Minnesota; Public Service Co of Colorado; Southwestern Public Service Co,earnings exhibits from 2024 (no exhibit the pattern finds); newest release read,
+11,edison,Edison International,827052,10-Q;10-K;8-K,78271473,1,CA,CISO,Southern California Edison Co,,
+12,ppl,PPL Corp,922224,10-Q;10-K;8-K,74600005,4,KY;PA;RI;VA,ISNE;LGEE;PJM,Kentucky Utilities Co; Louisville Gas & Electric Co; The Narragansett Electric Co; PPL Electric Utilities Corp,"earnings releases, all 12 Feb 2024 to Nov 2026 (pipeline stated in the last two)",
+13,pge,PG&E Corp,1004980,10-Q;10-K;8-K,71760462,1,CA,CISO,Pacific Gas & Electric Co.,"earnings slides, about 11 decks Feb 2025 to Oct 2026 (pipeline by stage, 56 rows)",
+14,ameren,Ameren Corp,1002910,10-Q;10-K;8-K,65412095,2,IL;MO,MISO,Union Electric Co - (MO); Ameren Illinois Company,newest earnings release only,
+15,coned,Consolidated Edison Inc,1047862,10-Q;10-K;8-K,59574910,3,NJ;NY,NYIS;PJM,Orange & Rockland Utils Inc; Rockland Electric Co; Consolidated Edison Co-NY Inc,,
+16,nationalgrid,National Grid plc,1004315,20-F;6-K,52969181,3,MA;NY,ISNE;NYIS,Massachusetts Electric Co; Nantucket Electric Co; Niagara Mohawk Power Corp.,,a foreign private issuer: files 20-F and 6-K in place of 10-K and 8-K
+17,eversource,Eversource Energy,72741,10-Q;10-K;8-K,51668004,3,CT;MA;NH,ISNE,Public Service Co of NH; Connecticut Light & Power Co; NSTAR Electric Company,,
+18,dte,DTE Energy Co,936340,10-Q;10-K;8-K,44578632,1,MI,MISO,DTE Electric Company,newest earnings release only,
+19,evergy,Evergy Inc,1711269,10-Q;10-K;8-K,42918802,4,KS;MO,SWPP,"Evergy Metro; Evergy Kansas South, Inc; Evergy Missouri West; Evergy Kansas Central, Inc",newest earnings release only,
+20,pseg,Public Service Enterprise Group Inc,788784,10-Q;10-K;8-K,40578221,1,NJ,PJM,Public Service Elec & Gas Co,,
+21,cms,CMS Energy Corp,811156,10-Q;10-K;8-K,37421697,1,MI,MISO,Consumers Energy Co - (MI),newest earnings release only,
+22,wec,WEC Energy Group Inc,783325,10-Q;10-K;8-K,36638123,3,MI;WI,MISO,Wisconsin Electric Power Co; Wisconsin Public Service Corp; Upper Michigan Energy Resources Corp.,newest earnings release only,
+23,avangrid,Avangrid Inc,1634997,10-Q;10-K;8-K,36341606,4,CT;ME;NY,ISNE;NYIS,New York State Elec & Gas Corp; Rochester Gas & Electric Corp; United Illuminating Co; Central Maine Power Co,,
+24,pinnacle,Pinnacle West Capital Corp,764622,10-Q;10-K;8-K,34197800,1,AZ,AZPS,Arizona Public Service Co,"earnings slides, 11 decks from Feb 2024 (committed load from Nov 2025)",
+25,oge,OGE Energy Corp,1021635,10-Q;10-K;8-K,33544594,1,AR;OK,SWPP,Oklahoma Gas & Electric Co,newest earnings release only,
+26,aes,AES Corp,874761,10-Q;10-K;8-K,27419417,2,IN;OH,MISO;PJM,Dayton Power & Light Co; AES Indiana,,
+27,alliant,Alliant Energy Corp,352541,10-Q;10-K;8-K,25177728,2,IA;WI,MISO,Wisconsin Power & Light Co; Interstate Power and Light Co,newest earnings release only,
+28,puget,Puget Energy Inc,1085392,10-Q;10-K;8-K,23472996,1,WA,PSEI,Puget Sound Energy Inc,10-Qs Jul to Nov 2026,Puget Sound Energy also files (CIK 81100)
+29,portland,Portland General Electric Co,784977,10-Q;10-K;8-K,21106658,1,OR,PGE,Portland General Electric Co,newest earnings release only,
+30,tampa,Tampa Electric Co,96271,10-Q;10-K;8-K,20943274,1,FL,TEC,Tampa Electric Co,,parent Emera Inc (CIK 1127248; 40-F and 6-K filer); Tampa Electric's own filings are read
+31,sempra,Sempra,1032208,10-Q;10-K;8-K,16788460,1,CA,CISO,San Diego Gas & Electric Co,"Oncor's releases and 10-Q/10-K, 2022 to 2026 (LC&I queue, Batch Zero); Sempra's own filings not read",Oncor Electric Delivery has no retail sales in EIA-861 (Texas's competitive area); Oncor files with the SEC itself (read by chain 900)
+32,idacorp,IDACORP Inc,1057877,10-Q;10-K;8-K,16179760,1,ID;OR,IPCO,Idaho Power Co,newest earnings release; 10-Qs Jul to Nov 2026,
+33,nisource,NiSource Inc,1111711,10-Q;10-K;8-K,15663885,1,IN,MISO,Northern Indiana Pub Serv Co,newest earnings release only,
+34,northwestern,NorthWestern Energy Group Inc,1993004,10-Q;10-K;8-K,10756760,2,MT;SD;WY,NWMT;SWPP,NorthWestern Energy LLC - (MT); NorthWestern Energy - (SD),"earnings releases, all 12 Feb 2024 to Nov 2026, and the slides of 5 Nov 2026 (nwe_requests.csv, 21 rows)",
+35,tep,Tucson Electric Power Co,100122,10-Q;10-K;8-K,10734350,2,AZ,TEPC,"UNS Electric, Inc; Tucson Electric Power Co",10-Qs Jul to Nov 2026,UNS Electric is TEP's sister under UNS Energy; read in TEP's filings only if named parent Fortis Inc (40-F filer); TEP's own filings are read
+36,avista,Avista Corp,104918,10-Q;10-K;8-K,10157989,2,AK;ID;MT;WA,AVA,Avista Corp; Alaska Electric Light & Power Co.,10-Qs Jul to Nov 2026,
+37,txnm,TXNM Energy Inc,1108426,10-Q;10-K;8-K,10045453,1,NM,PNM,Public Service Co of NM,10-Qs of Jul and Oct 2026 (Batch Zero deposits); newest release,
+38,cleco,Cleco Corporate Holdings LLC,1089819,10-Q;10-K;8-K,8914076,1,LA,MISO,Cleco Power LLC,,
+39,allete,ALLETE Inc,66756,10-Q;10-K;8-K,8672072,2,MN;WI,MISO,"ALLETE, Inc.; Superior Water and Light Co",10-Qs from Jul 2026 (none filed),
+40,epe,El Paso Electric Co,31978,10-Q;10-K;8-K,8641908,1,NM;TX,EPE,El Paso Electric Co,10-Qs from Jul 2026 (none filed),
+41,hei,Hawaiian Electric Industries Inc,354707,10-Q;10-K;8-K,8423384,3,HI,HECO,Maui Electric Co Ltd; Hawaiian Electric Co Inc; Hawaii Electric Light Co Inc,,
+42,algonquin,Algonquin Power & Utilities Corp,1174169,40-F;6-K,6315747,3,AR;CA;KS;MO;NH;OK,CISO;ISNE;SWPP,Liberty Utilities (Granite State Electri; Liberty Utilities; Empire District Electric Co,,
+43,brighthorizon,Bright Horizon Energy Corp (Black Hills Corp's CIK),1130464,10-Q;10-K;8-K,6287062,3,CO;MT;SD;WY,PSCO;WACM,"Black Hills Power, Inc.; Cheyenne Light Fuel & Power; Black Hills Colorado Electric, LLC",newest earnings release only (as Black Hills),
+44,ottertail,Otter Tail Corp,1466593,10-Q;10-K;8-K,5917736,1,MN;ND;SD,MISO,Otter Tail Power Co,10-Qs Jul to Nov 2026,
+45,cenhud,Central Hudson Gas & Electric Corp,,10-Q;10-K;8-K,5049181,1,NY,NYIS,Central Hudson Gas & Elec Corp,,parent Fortis Inc (40-F filer); the CIK first written here (17797) is Duke Energy Progress by data.sec.gov and was removed; Central Hudson's own CIK is not known to this laptop
+46,centerpoint,CenterPoint Energy Inc,1130310,10-Q;10-K;8-K,4992042,1,IN,MISO,Southern Indiana Gas & Elec Co,"10-Qs and 10-Ks, 12 since 2024 (Batch Zero only); releases of 2023 to 2026 (no queue figure)",CenterPoint Houston Electric has no retail sales in EIA-861 (Texas's competitive area)
+47,mdu,MDU Resources Group Inc,67716,10-Q;10-K;8-K,4579094,1,MT;ND;SD;WY,MISO;SWPP;WACM,Montana-Dakota Utilities Co,,
+48,mge,MGE Energy Inc,1161728,10-Q;10-K;8-K,3220706,1,WI,MISO,Madison Gas & Electric Co,,
+49,unitil,Unitil Corp,755001,10-Q;10-K;8-K,1574230,2,MA;NH,ISNE,Unitil Energy Systems; Fitchburg Gas & Elec Light Co,,
+50,ugi,UGI Corp,884614,10-Q;10-K;8-K,996852,1,PA,PJM,"UGI Utilities, Inc",,
+51,chesapeake,Chesapeake Utilities Corp,19745,10-Q;10-K;8-K,686006,1,FL,JEA,Florida Public Utilities Co,,
+52,awr,American States Water Co,1056903,10-Q;10-K;8-K,136726,1,CA,CISO,Bear Valley Electric Service,,

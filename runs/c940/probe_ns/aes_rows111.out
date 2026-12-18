@@ -1,0 +1,19 @@
+14 rows, 9 groups, Counter({'not stated': 7, 'under agreement': 6, 'asked': 1})
+G1 mw=310 not stated stage=[]() st=OH date=[] kind=data centers (the words after it) x2 ['2025-02-28', '2025-03-11']
+   W: ◦ 310 MW of retail supply to support data centers throughout Ohio
+G2 mw=310 under agreement stage=[retail supply agreement](the sentence) st=OH date=[] kind=data centers (the words after it) x2 ['2024-08-01']
+   W: ◦ A 310 MW retail supply agreement to support data centers throughout Ohio, which is not included in the Company's
+G3 mw=390 not stated stage=[]() st=IN date=[by the end of 2029] kind=large load; data centers not named in the sen x3 ['2026-05-05', '2026-08-04', '2026-11-03']
+   W:  and development of additional generation resources, including solar and energy storage projects, sufficient to provide 390 MW of new load by the end of 2029.
+G4 mw=900 under agreement stage=[signed agreements](the sentence) st=OH date=[] kind=data centers (the words before it) x2 ['2024-10-31']
+   W: d quarter 2024 earnings call in August 2024, the Company signed agreements with data center customers for an additional 900 MW of new load growth at AES Ohio, for a total of 2.1 GW in year-to-date 2024.
+G5 mw=1200 not stated stage=[]() st= date=[] kind=data centers (the words after it) x1 ['2024-08-01']
+   W: ◦ 1.2 GW of new data center load at U.S. utilities, which should benefit rate base growth, but is not included i
+G6 mw=1200 under agreement stage=[Signed agreements](the sentence) st= date=[] kind=data centers (the words after it) x1 ['2024-08-01']
+   W: ◦ Signed agreements to support 1.2 GW of new data center load at US utilities; in advanced negotiations for up to another 3 GW over the next 
+G7 mw=2100 not stated stage=[]() st=OH date=[] kind=data centers (the words after it) x1 ['2025-03-11']
+   W: ◦ 2.1 GW of data center growth at AES Ohio; and
+G8 mw=2100 under agreement stage=[signed agreements](the sentence) st=OH date=[] kind=data centers (the words before it) x1 ['2025-02-28']
+   W: • In 2024, the Company signed agreements with data center customers for 2.1 GW of new load growth at AES Ohio.
+G9 mw=3000 asked stage=[negotiations](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2024-08-01']
+   W: Signed agreements to support 1.2 GW of new data center load at US utilities; in advanced negotiations for up to another 3 GW over the next 12 months

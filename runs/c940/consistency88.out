@@ -1,0 +1,119 @@
+I1 aep mw=190000 <load requests at various stages of development> field=x_load_kind
+     2025-07-30 'large load; data centers not named in the sentence or the te' | 
+     2025-10-29 'large load; the sentence names data centers' | 
+I2 ameren mw=2800 <demand from large load customers under electric service> field=parties
+     2026-11-06 'Union Electric Co - (MO)' | named
+     2026-11-06 'Ameren Corp' | the parent
+I3 ameren mw=3400 <demand> field=x_load_kind
+     2026-02-18 'large load; the sentence names data centers' | 
+     2026-05-08 'large load; the sentence names data centers' | 
+     2026-08-03 'large load; data centers not named in the sentence or the te' | 
+I4 avista mw=500 <(continues the figure before it) starting in with a pathway > field=x_load_kind
+     2026-06-02 'large load; data centers not named in the sentence or the te' | 
+     2026-08-03 'large load; the sentence names data centers' | 
+     2026-11-04 'large load; the sentence names data centers' | 
+I5 cms mw=1000 <incremental load growth in our service territory> field=parties
+     2025-10-30 'CMS Energy Corp' | the parent
+     2026-02-10 'CMS Energy Corp' | the parent
+     2026-04-28 'CMS Energy Corp' | the parent
+     2026-07-28 'Consumers Energy Co - (MI)' | named
+I6 dte mw=1000 <approved and in plan google> field=x_load_kind
+     2026-03-23 'data centers (the words after it)' | 
+     2026-04-30 'data centers (the words after it)' | 
+     2026-05-15 'large load; the sentence names data centers' | 
+     2026-07-28 'data centers (the words after it)' | 
+     2026-09-28 'large load; the sentence names data centers' | 
+     2026-11-05 'large load; the sentence names data centers' | 
+     2026-11-06 'large load; the sentence names data centers' | 
+I7 dte mw=2000 <additional load> field=x_load_kind
+     2026-03-23 'data centers (the words before it)' | 
+     2026-04-30 'data centers (the words after it)' | 
+     2026-05-15 'data centers (the words after it)' | 
+     2026-09-28 'data centers (the words after it)' | 
+     2026-11-06 'data centers (the words before it)' | 
+I8 dte mw=2000 <of additional opportunities> field=parties
+     2026-07-28 'DTE Energy Co' | the parent
+     2026-11-05 'DTE Electric Company' | named
+I9 dte mw=2400 <executed agreements today> field=parties
+     2026-07-28 'DTE Energy Co' | the parent
+     2026-09-28 'DTE Energy Co' | the parent
+     2026-11-05 'DTE Electric Company' | named
+     2026-11-06 'DTE Electric Company' | named
+I10 dte mw=4000 <additional pipeline opportunities> field=parties
+     2026-07-28 'DTE Energy Co' | the parent
+     2026-11-06 'DTE Electric Company' | named
+I11 dte mw=4000 <new load> field=x_load_kind
+     2025-10-30 'data centers (the words after it)' | 
+     2025-11-07 'large load; the sentence names data centers' | 
+     2025-12-05 'large load; the sentence names data centers' | 
+     2026-02-17 'large load; the sentence names data centers' | 
+     2026-03-23 'large load; the sentence names data centers' | 
+     2026-04-30 'data centers (the words before it)' | 
+     2026-05-15 'data centers (the words before it)' | 
+     2026-09-28 'data centers (the words before it)' | 
+     2026-11-05 'data centers (the words before it)' | 
+I12 firstenergy mw=4000 <additional load> field=x_load_kind
+     2026-10-27 'large load; data centers not named in the sentence or the te' | 
+     2026-10-28 'large load; the sentence names data centers' | 
+I13 northwestern mw=1100 <(continues the figure before it) ramping to> field=x_load_kind
+     2026-05-18 'large load; the sentence names data centers' | 
+     2026-05-27 'large load; the sentence names data centers' | 
+     2026-06-02 'large load; the sentence names data centers' | 
+     2026-09-09 'large load; the sentence names data centers' | 
+     2026-11-06 'large load; data centers not named in the sentence or the te' | 
+I14 northwestern mw=150 <(continues the figure before it) ramping to> field=x_load_kind
+     2026-05-18 'large load; the sentence names data centers' | 
+     2026-05-27 'large load; the sentence names data centers' | 
+     2026-06-02 'large load; the sentence names data centers' | 
+     2026-09-09 'large load; the sentence names data centers' | 
+     2026-11-06 'large load; data centers not named in the sentence or the te' | 
+I15 northwestern mw=25 <agreement announced july company quantica infrastructure stu> field=x_load_kind
+     2026-05-18 'large load; the sentence names data centers' | 
+     2026-05-27 'large load; the sentence names data centers' | 
+     2026-06-02 'large load; the sentence names data centers' | 
+     2026-09-09 'large load; the sentence names data centers' | 
+     2026-11-06 'large load; data centers not named in the sentence or the te' | 
+I16 ottertail mw=100 <from this new customer is expected to be> field=x_load_kind
+     2022-02-15 'large load; data centers not named in the sentence or the te' | 
+     2022-05-03 'large load; the sentence names data centers' | 
+I17 pinnacle mw=640 <capacity needs by 2035> field=x_load_kind
+     2022-01-12 'data centers (the words before it, nearest)' | 
+     2022-02-28 'data centers (the words before it, nearest)' | 
+     2022-12-02 'data centers (the words before it)' | 
+     2023-01-11 'data centers (the words before it)' | 
+I18 portland mw=1700 <additional incremental large load requests through 2028 and> field=x_load_kind
+     2026-02-17 'large load; the sentence names data centers' | 
+     2026-05-12 'data centers (the words after it)' | 
+I19 sempra mw=8000 <(continues the figure before it)> field=x_load_kind
+     2025-03-03 'large load; the sentence names data centers' | 
+     2026-11-05 'large load; data centers not named in the sentence or the te' | 
+I20 wec mw=1300 <demand through 2030> field=parties
+     2026-02-20 'Wisconsin Electric Power Co' | the filer (it files apart from its paren
+     2026-02-20 'WEC Energy Group Inc' | the parent
+     2026-05-07 'Wisconsin Electric Power Co' | the filer (it files apart from its paren
+     2026-05-07 'WEC Energy Group Inc' | the parent
+     2026-08-04 'Wisconsin Electric Power Co' | the filer (it files apart from its paren
+     2026-08-04 'WEC Energy Group Inc' | the parent
+I21 wec mw=1300 <demand through 2031> field=parties
+     2026-10-30 'Wisconsin Electric Power Co' | the filer (it files apart from its paren
+     2026-10-30 'WEC Energy Group Inc' | the parent
+I22 wec mw=2200 <site has the potential to add an incremental> field=parties
+     2026-02-20 'Wisconsin Electric Power Co' | the filer (it files apart from its paren
+     2026-02-20 'WEC Energy Group Inc' | the parent
+     2026-05-07 'Wisconsin Electric Power Co' | the filer (it files apart from its paren
+     2026-05-07 'WEC Energy Group Inc' | the parent
+     2026-08-04 'Wisconsin Electric Power Co' | the filer (it files apart from its paren
+     2026-08-04 'WEC Energy Group Inc' | the parent
+     2026-10-30 'Wisconsin Electric Power Co' | the filer (it files apart from its paren
+     2026-10-30 'WEC Energy Group Inc' | the parent
+I23 wec mw=2600 <load growth in the milwaukee-to-chicago corridor through 203> field=parties
+     2026-02-20 'Wisconsin Electric Power Co' | the filer (it files apart from its paren
+     2026-02-20 'WEC Energy Group Inc' | the parent
+     2026-05-07 'Wisconsin Electric Power Co' | the filer (it files apart from its paren
+     2026-05-07 'WEC Energy Group Inc' | the parent
+     2026-08-04 'Wisconsin Electric Power Co' | the filer (it files apart from its paren
+     2026-08-04 'WEC Energy Group Inc' | the parent
+I24 wec mw=3200 <load growth in the milwaukee-to-chicago corridor through 203> field=parties
+     2026-10-30 'Wisconsin Electric Power Co' | the filer (it files apart from its paren
+     2026-10-30 'WEC Energy Group Inc' | the parent
+groups 24

@@ -1,0 +1,22 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+_ TestMendNinetyNine.test_two_companies_named_together_give_their_shared_state _
+
+self = <test_session26020_c940_mend13.TestMendNinetyNine testMethod=test_two_companies_named_together_give_their_shared_state>
+
+    def test_two_companies_named_together_give_their_shared_state(self):  # PPL, LG&E and KU, 7 August 2026
+        r, _ = read(find("ppl", "of which 11.6 GW are tied to data center opportunities", filed="2026-08-07"))
+>       self.assertEqual((r["11.6"]["x_state"], r["11.6"]["x_grid"]), ("KY", "LGEE"))
+E       AssertionError: Tuples differ: ('', '') != ('KY', 'LGEE')
+E       
+E       First differing element 0:
+E       ''
+E       'KY'
+E       
+E       - ('', '')
+E       + ('KY', 'LGEE')
+
+tests\test_session26020_c940_mend13.py:1026: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendNinetyNine::test_two_companies_named_together_give_their_shared_state
+1 failed, 1 passed, 174 deselected in 0.33s

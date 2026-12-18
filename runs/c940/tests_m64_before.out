@@ -1,0 +1,28 @@
+F.F.                                                                     [100%]
+================================== FAILURES ===================================
+___ TestMendSixtyFour.test_agreements_and_letters_of_authorization_are_load ___
+
+self = <test_session26020_c940_mend13.TestMendSixtyFour testMethod=test_agreements_and_letters_of_authorization_are_load>
+
+    def test_agreements_and_letters_of_authorization_are_load(self):  # Dominion's slides of 18 May 2026
+        r, skipped = read(find("dominion", "Dominion VA includes 10.4 GW under Electric Service Agreements", filed="2026-05-18"))
+>       self.assertEqual(r["10.4"]["status"], "under agreement")
+                         ^^^^^^^^^
+E       KeyError: '10.4'
+
+tests\test_session26020_c940_mend13.py:623: KeyError
+___ TestMendSixtyFour.test_another_parents_company_named_before_the_figure ____
+
+self = <test_session26020_c940_mend13.TestMendSixtyFour testMethod=test_another_parents_company_named_before_the_figure>
+
+    def test_another_parents_company_named_before_the_figure(self):  # NextEra's copy of the same slide
+        r, skipped = read(find("nextera", "Dominion VA includes 10.4 GW under Electric Service Agreements", filed="2026-05-18"))
+>       self.assertEqual(r["10.4"]["x_state"], "")  # not FPL's Florida
+                         ^^^^^^^^^
+E       KeyError: '10.4'
+
+tests\test_session26020_c940_mend13.py:629: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendSixtyFour::test_agreements_and_letters_of_authorization_are_load
+FAILED tests/test_session26020_c940_mend13.py::TestMendSixtyFour::test_another_parents_company_named_before_the_figure
+2 failed, 2 passed, 105 deselected in 0.30s

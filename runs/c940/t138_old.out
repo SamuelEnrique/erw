@@ -1,0 +1,16 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+____ TestMendHundredThirtyEight.test_value_between_values_takes_its_label _____
+
+self = <test_session26020_c940_mend13.TestMendHundredThirtyEight testMethod=test_value_between_values_takes_its_label>
+
+    def test_value_between_values_takes_its_label(self):  # Oncor's "Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW Studied Load Energized ..."
+        r, _ = read(find("sempra", "Batch Zero Update Oncor's Batch Zero submissions represent potential incremental load of 45 GW", filed="2026-11-05"))
+>       self.assertEqual(r["21"]["x_measure_words"], "(the chart's label in its place) Studied Load")
+E       AssertionError: '' != "(the chart's label in its place) Studied Load"
+E       + (the chart's label in its place) Studied Load
+
+tests\test_session26020_c940_mend13.py:1589: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredThirtyEight::test_value_between_values_takes_its_label
+1 failed, 1 passed, 252 deselected in 0.42s

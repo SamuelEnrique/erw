@@ -1,0 +1,22 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+_ TestMendHundredTwentyThree.test_two_companies_named_together_in_the_sentence_before_give_the_parent _
+
+self = <test_session26020_c940_mend13.TestMendHundredTwentyThree testMethod=test_two_companies_named_together_in_the_sentence_before_give_the_parent>
+
+    def test_two_companies_named_together_in_the_sentence_before_give_the_parent(self):  # PPL's release of 6 November 2026
+        r, _ = read(find("ppl", "2.3 GW of this load is now under signed reimbursement agreements", filed="2026-11-06"))
+>       self.assertEqual((r["2.3"]["parties"], r["2.3"]["x_state"], r["2.3"]["x_grid"]), ("PPL Corp", "KY", "LGEE"))
+E       AssertionError: Tuples differ: ('Kentucky Utilities Co', 'KY', 'LGEE') != ('PPL Corp', 'KY', 'LGEE')
+E       
+E       First differing element 0:
+E       'Kentucky Utilities Co'
+E       'PPL Corp'
+E       
+E       - ('Kentucky Utilities Co', 'KY', 'LGEE')
+E       + ('PPL Corp', 'KY', 'LGEE')
+
+tests\test_session26020_c940_mend13.py:1375: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredTwentyThree::test_two_companies_named_together_in_the_sentence_before_give_the_parent
+1 failed, 1 passed, 226 deselected in 0.41s

@@ -1,0 +1,22 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+__________ TestMendNinetyFour.test_the_lists_heading_names_the_state __________
+
+self = <test_session26020_c940_mend13.TestMendNinetyFour testMethod=test_the_lists_heading_names_the_state>
+
+    def test_the_lists_heading_names_the_state(self):  # NorthWestern's slides of 18 May 2026
+        r, _ = read(find("northwestern", "Company: Atlas Power ▪ Study Load: 75 MW ramping to 150 MW", filed="2026-05-18"))
+>       self.assertEqual((r["75"]["x_state"], r["75"]["x_state_basis"]), ("MT", "the list's heading names the state"))
+E       AssertionError: Tuples differ: ('', 'several named: MT;SD') != ('MT', "the list's heading names the state")
+E       
+E       First differing element 0:
+E       ''
+E       'MT'
+E       
+E       - ('', 'several named: MT;SD')
+E       + ('MT', "the list's heading names the state")
+
+tests\test_session26020_c940_mend13.py:950: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendNinetyFour::test_the_lists_heading_names_the_state
+1 failed, 1 passed, 161 deselected in 0.36s

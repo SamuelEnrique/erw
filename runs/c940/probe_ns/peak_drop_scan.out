@@ -1,0 +1,103 @@
+P1 aep 2025-07-30 60 gigawatts | a peak, not large load
+   ... This will bring AEP's peak load to more than 60 gigawatts, which is among the fastest-growing in the industry.
+P2 alliant 2025-11-07 3 GW | not load: peak
+   ... • Increased contracted data center demand to 3 GW, representing a 50% increase in peak load demand by 2030
+P3 brighthorizon 2026-08-05 439 MW | not load: peak
+   ... The most recent peak of 439 MW on July 20, 2026, represents an increase of 16% over the peak of 379 MW on June 20, 2025.
+P4 brighthorizon 2026-08-05 379 MW | not load: peak
+   ... The most recent peak of 439 MW on July 20, 2026, represents an increase of 16% over the peak of 379 MW on June 20, 2025.
+P5 brighthorizon 2026-11-04 439 MW | not load: peak
+   ... The most recent peak of 439 MW on July 20, 2026, represents an increase of 16% over the 2025 peak of 379 MW on June 20, 2025.
+P6 brighthorizon 2026-11-04 379 MW | not load: peak
+   ... The most recent peak of 439 MW on July 20, 2026, represents an increase of 16% over the 2025 peak of 379 MW on June 20, 2025.
+P7 brighthorizon 2026-11-05 439 MW | a peak, not large load
+   ... The most recent all-time peak of 439 MW was set on July 20, 2026.
+P8 brighthorizon 2026-11-05 379 MW | a peak, not large load
+   ... Prior to 2026, the previous all-time peak was 379 MW set on June 20, 2025.
+P9 centerpoint 2025-02-20 21GW | a peak, not large load
+   ... dium duty vehicle fleet conversion • Port of Houston Electrification Commercial • Continued expansion of Texas Medical Center • Data Centers Current Peak Load ~21GW 2024 2031E ~31GW Energy Refining and Energy Exports • Continued expansion and electrification of Petrochemica
+P10 centerpoint 2025-02-20 31GW | a peak, not large load
+   ...  fleet conversion • Port of Houston Electrification Commercial • Continued expansion of Texas Medical Center • Data Centers Current Peak Load ~21GW 2024 2031E ~31GW Energy Refining and Energy Exports • Continued expansion and electrification of Petrochemical Complex • Refin
+P11 centerpoint 2025-04-24 21GW | a peak, not large load
+   ... dium duty vehicle fleet conversion • Port of Houston Electrification Commercial • Continued expansion of Texas Medical Center • Data Centers Current Peak Load ~21GW 2024 2031E ~31GW Energy Refining and Energy Exports • Continued expansion and electrification of Petrochemica
+P12 centerpoint 2025-04-24 31GW | a peak, not large load
+   ...  fleet conversion • Port of Houston Electrification Commercial • Continued expansion of Texas Medical Center • Data Centers Current Peak Load ~21GW 2024 2031E ~31GW Energy Refining and Energy Exports • Continued expansion and electrification of Petrochemical Complex • Refin
+P13 centerpoint 2025-07-24 21GW | a peak, not large load
+   ... dium duty vehicle fleet conversion • Port of Houston Electrification Commercial • Continued expansion of Texas Medical Center • Data Centers Current Peak Load ~21GW 2024 2031E ~31GW Energy Refining and Energy Exports • Continued expansion and electrification of Petrochemica
+P14 centerpoint 2025-07-24 31GW | a peak, not large load
+   ...  fleet conversion • Port of Houston Electrification Commercial • Continued expansion of Texas Medical Center • Data Centers Current Peak Load ~21GW 2024 2031E ~31GW Energy Refining and Energy Exports • Continued expansion and electrification of Petrochemical Complex • Refin
+P15 centerpoint 2025-09-29 21GW | a peak, not large load
+   ... ed growth from energy refining and exports, commercial activity, and logistics and transport demand Logistics & Transport Commercial Energy Refining & Exports ~21GW ~31GW ~42GW - 10 20 30 40 50 60 Current Peak Load '31E Peak Load '35E Peak Load Interconnection requests now 
+P16 centerpoint 2025-09-29 31GW | a peak, not large load
+   ... wth from energy refining and exports, commercial activity, and logistics and transport demand Logistics & Transport Commercial Energy Refining & Exports ~21GW ~31GW ~42GW - 10 20 30 40 50 60 Current Peak Load '31E Peak Load '35E Peak Load Interconnection requests now stand 
+P17 centerpoint 2025-09-29 42GW | a peak, not large load
+   ... om energy refining and exports, commercial activity, and logistics and transport demand Logistics & Transport Commercial Energy Refining & Exports ~21GW ~31GW ~42GW - 10 20 30 40 50 60 Current Peak Load '31E Peak Load '35E Peak Load Interconnection requests now stand at 57G
+P18 centerpoint 2025-09-29 74GW | a peak, not large load
+   ... 2025 Investor Update CenterPoint Energy | 42 Growth ~74GW Logistics and Transport • Large and medium duty vehicle fleet conversion • Port of Houston Electrification Co
+P19 centerpoint 2025-10-23 21GW | a peak, not large load
+   ... ed growth from energy refining and exports, commercial activity, and logistics and transport demand Logistics & Transport Commercial Energy Refining & Exports ~21GW ~31GW ~42GW Current Peak Load '31E Peak Load '35E Peak Load Interconnection requests of nearly 60GWs and incr
+P20 centerpoint 2025-10-23 31GW | a peak, not large load
+   ... wth from energy refining and exports, commercial activity, and logistics and transport demand Logistics & Transport Commercial Energy Refining & Exports ~21GW ~31GW ~42GW Current Peak Load '31E Peak Load '35E Peak Load Interconnection requests of nearly 60GWs and increased 
+P21 centerpoint 2025-10-23 42GW | a peak, not large load
+   ... om energy refining and exports, commercial activity, and logistics and transport demand Logistics & Transport Commercial Energy Refining & Exports ~21GW ~31GW ~42GW Current Peak Load '31E Peak Load '35E Peak Load Interconnection requests of nearly 60GWs and increased by ~50
+P22 centerpoint 2026-07-28 21 gigawatts | a peak, not large load
+   ... In the aggregate, these approximately 14 gigawatts of projects would represent more than a 65% increase from our current Houston Electric peak system demand of 21 gigawatts.
+P23 centerpoint 2026-07-28 21 GWs | a peak, not large load
+   ... epresents ~14 GWs of new large load requests expected to be eligible for base load or studied load compared to Houston Electric's current system peak demand of 21 GWs.
+P24 centerpoint 2026-10-27 21 GWs | a peak, not large load
+   ...  Represents approximately 12 GWs of new large load requests eligible for base load or studied load compared to Houston Electric's current system peak demand of 21 GWs.
+P25 coned 2025-02-20 12,610 MW | a peak, not large load
+   ... of DG Projects CECONY 1,085 75,845 O&R 358 15,849 Electric Projected Hourly Peak Demand Gas Projected Peak Day Demand Steam Projected Hourly Peak Demand CECONY 12,610 MW 1,650 MDt 7.6 MMlb O&R 1,600 MW 235 MDt Electric Gas Steam CECONY 1 percent 0.1 percent (0.4) percent O&R 3.6
+P26 northwestern 2025-02-13 1400 MW | a peak, not large load
+   ... reading fixed costs over more kilowatt-hours, lowering and stabilizing the cost per unit for all our customers 222 MW 222 MW 370 MW Avista & Puget Sound Energy 1400 MW Montana Peak Load + Planning Reserve
+P27 northwestern 2025-03-25 1400 MW | a peak, not large load
+   ... reading fixed costs over more kilowatt-hours, lowering and stabilizing the cost per unit for all our customers 222 MW 222 MW 370 MW Avista & Puget Sound Energy 1400 MW Montana Peak Load + Planning Reserve
+P28 northwestern 2025-06-05 1400 MW | a peak, not large load
+   ... reading fixed costs over more kilowatt-hours, lowering and stabilizing the cost per unit for all our customers 222 MW 222 MW 370 MW Avista & Puget Sound Energy 1400 MW Montana Peak Load + Planning Reserve
+P29 northwestern 2025-09-03 1400 MW | a peak, not large load
+   ... get portion of fuel and O&M costs through FERC regulated rates. 760 MW Existing Ownership Montana Average Load 222 MW 222 MW 370 MW Avista & Puget Sound Energy 1400 MW Montana Peak Load + Planning Reserve 1.) Fuel costs are expected to be recovered through our Power Cost and C
+P30 sempra 2024-05-07 152 gigawatts | a peak, not large load
+   ... As part of the new planning processes, ERCOT announced last month that it is studying load growth that could result in a peak demand of approximately 152 gigawatts in 2030.
+P31 sempra 2024-05-07 111 gigawatts | a peak, not large load
+   ... Previously, ERCOT had projected a peak demand of approximately 111 gigawatts by 2029.
+P32 sempra 2024-05-07 85 GW | a peak, not large load
+   ... All-time peak demand record of 85 GW on August 10, 2023.
+P33 sempra 2024-08-06 152 GW | not load: peak
+   ... eam system expansion supports growing 15 GW 25 GW interconnection and premise count High Other Additional Growth Opportunities 5 Confidence 3 • ERCOT forecasts 152 GW of peak load by 2030 (63%) ▪ Includes Hyperscalers and Large C&I Permian Growth I-35 Corridor Growth ▪ Includ
+P34 sempra 2024-11-06 26.4 GW | a peak, not large load
+   ... 1 Sempra Texas | Permian Basin Reliability Plan Key Highlights High Growth in Permian Basin ▪ ERCOT forecasts Permian Basin peak load to quadruple to 26.4 GW by 2038 • Significant demand growth from large C&I, technical manufacturing, data centers, and cryptomining ▪
+P35 sempra 2025-02-25 150,000 MW | not load: peak
+   ... In December 2024, ERCOT released a study forecasting over 150,000 MW of peak summer demand for 2030, compared to the current record of 85,508 MW set in the summer of 2023, and no
+P36 sempra 2025-02-25 85,508 MW | a peak, not large load
+   ... In December 2024, ERCOT released a study forecasting over 150,000 MW of peak summer demand for 2030, compared to the current record of 85,508 MW set in the summer of 2023, and noted an expected supply deficit to meet this demand under current planning as
+P37 sempra 2025-03-03 26.4 GW | a peak, not large load
+   ...  Significant demand growth from Oil & Gas, Large C&I, technical manufacturing, data centers, and crypto mining ERCOT forecasts Permian Basin peak load to reach 26.4 GW by 2038, a 4X surge from the current peak demand1 PUCT will decide import path voltage by May 1, 2025 (345-kV
+P38 sempra 2025-03-03 119 GW | a peak, not large load
+   ... W Other Large Loads refers to requests over 100MW excluding large load customers in Data Center/ IT above Peak load based on Oncor's share of ERCOT peak demand 119 GW 228 108 77 30 14 Crypto Other Large Load3 Oil + Gas Utility / Government2 3 GW 8 GW 4 GW 3 GW Non-Data Center
+P39 sempra 2025-03-03 137 GW | not load: peak
+   ... e would represent a ~60% increase in Oncor's current peak demand Data Center / IT REQUEST BREAKDOWN LOAD BREAKDOWN Oncor received 457 LC&I requests totaling to 137 GW 4 Oncor's current peak demand is 31 GW 1
+P40 sempra 2025-03-03 31 GW | a peak, not large load
+   ... or's current peak demand Data Center / IT REQUEST BREAKDOWN LOAD BREAKDOWN Oncor received 457 LC&I requests totaling to 137 GW 4 Oncor's current peak demand is 31 GW 1
+P41 sempra 2025-11-05 31 GW | a peak, not large load
+   ... cing robust LC&I demand growth, with 606 active requests totaling 226 GW and 1 projects its peak demand to more than double by 2031 from current peak demand of 31 GW Q3­2025 Active Requests Load Data Cen ter / IT 356 210 GW Oil + Gas 101 4 GW Utility + Government 93 3 GW Man
+P42 sempra 2026-02-26 31 GW | a peak, not large load
+   ... t 94 3 GW 3 Non-Data Center Load Manufacturing 32 6 GW ▪ Non-data-center load in queue Other 26 5 GW represents ~60% increase in Oncor's current peak demand of 31 GW Total 650 273 GW 23
+P43 sempra 2026-02-26 000 MW | not load: peak
+   ... ERCOT's December 2025 regional transmission plan forecasts 159 ,000 MW of peak demand for 2031, compared to the current peak hourly demand record of 85,508 MW set in the summer of 
+P44 sempra 2026-02-26 85,508 MW | a peak, not large load
+   ... ERCOT's December 2025 regional transmission plan forecasts 159 ,000 MW of peak demand for 2031, compared to the current peak hourly demand record of 85,508 MW set in the summer of 2023.
+P45 sempra 2026-02-26 159,000 MW | not load: peak
+   ... ERCOT's December 2025 regional transmission plan forecasts 159,000 MW of peak demand for 2031, compared to the current peak hourly demand record of 85,508 MW set in the summer of 
+P46 sempra 2026-08-06 31 GW | a peak, not large load
+   ... For context, if fully realized, these requests would represent over 140% growth relative to Oncor's current system peak load of 31 GW.
+P47 sempra 2026-08-06 31 GW | not load: peak
+   ... erconnection queue increases to 298 GW. 44 GW of customer requests are under ERCOT evaluation in Batch Zero, representing potential 140%+ increase over Oncor's 31 GW peak demand. * Batch Zero Applicable Load 2 ▪ Initial submission of 44 GW collateralized by $2B+ from large l
+P48 sempra 2026-11-05 33.3 GW | a peak, not large load
+   ... Also, Oncor reached a new record peak of 33.3 GW on its system on August 24, 2026, an increase from Oncor's prior system peak of 31.4 GW set in 2025, reflecti
+P49 sempra 2026-11-05 31.4 GW | a peak, not large load
+   ... Also, Oncor reached a new record peak of 33.3 GW on its system on August 24, 2026, an increase from Oncor's prior system peak of 31.4 GW set in 2025, reflecting continued load growth across its footprint.
+P50 sempra 2026-11-05 33 GW | a peak, not large load
+   ... 0 238 253 Batch Zero Update Oncor's Batch Zero submissions represent potential incremental load of 45 GW, an increase of ~135% over Oncor's system peak load of 33 GW, supporting robust upside capital opportunities at Oncor Q2-2026 Q3-2026 17 GW 8 GW 21 GW 10 GW Studied Load 
+P51 sempra 2026-11-05 33.3 GW | a peak, not large load
+   ... Calculated as a percentage of Oncor's record system peak load of 33.3 GW.
+peak drops: 51

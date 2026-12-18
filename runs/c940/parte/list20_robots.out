@@ -1,0 +1,10 @@
+54 200  read https://puc.colorado.gov/robots.txt
+55 200 929 read https://www.dora.state.co.us/robots.txt
+56 404  HTTP 404 https://lpsc.louisiana.gov/robots.txt
+57 200  read https://lpscpubvalence.lpsc.louisiana.gov/robots.txt
+58 200 2141 read https://www.psc.nd.gov/robots.txt
+59 None None SSLError: HTTPSConnectionPool(host='psc.mt.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CE https://psc.mt.gov/robots.txt
+60 404 501 HTTP 404 https://reddi.mt.gov/robots.txt
+ceiling reached; not asked: https://puc.sd.gov/robots.txt
+ceiling reached; not asked: https://mn.gov/robots.txt
+ceiling reached; not asked: https://www.edockets.state.mn.us/robots.txt

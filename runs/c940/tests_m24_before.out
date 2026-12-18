@@ -1,0 +1,15 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+____ TestMendTwentyFour.test_a_benefit_of_connecting_load_is_a_sensitivity ____
+
+self = <test_session26020_c940_mend13.TestMendTwentyFour testMethod=test_a_benefit_of_connecting_load_is_a_sensitivity>
+
+    def test_a_benefit_of_connecting_load_is_a_sensitivity(self):  # CenterPoint's slides of 23 April 2026 (S1)
+        r, sk = read(find("centerpoint", "associated with connecting 10 gigawatts of new industrial load", filed="2026-04-23"))
+>       self.assertNotIn("10", r)
+E       AssertionError: '10' unexpectedly found in {'10': {'event_id': 'c925:4546d27243905e50', 'event_date': '2026-04-23', 'event_type': 'filing', 'parties': 'CenterPoint Energy Inc', 'entity_ids': '', 'mw': '10000', 'status': 'not stated', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/1130310/000110465926047123/tm2612248d1_ex99-2.htm', 'x_parent': 'CenterPoint Energy Inc', 'x_parent_cik': '1130310', 'x_slug': 'centerpoint', 'x_utility_basis': 'the parent', 'x_state': '', 'x_state_basis': 'not stated', 'x_grid': 'ERCOT', 'x_grid_basis': 'named in the sentence', 'x_value_as_written': '10', 'x_unit_as_written': 'gigawatts', 'x_qualifier': '', 'x_measure_words': 'new industrial load to the existing ERCOT system', 'x_stage_words': '', 'x_stage_basis': '', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '8-K', 'x_accession': '0001104659-26-047123', 'x_period': '2026-04-23', 'x_text': 'table or slide', 'x_load_kind': 'not data centers (the words after it: industrial load)', 'x_whose': "the company's", 'x_sentence_sha1': 'b08d1bcff9791ce6f6c167979819fdbcdad77605', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:229: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyFour::test_a_benefit_of_connecting_load_is_a_sensitivity
+1 failed, 35 deselected in 0.26s

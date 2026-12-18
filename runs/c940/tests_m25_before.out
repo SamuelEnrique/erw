@@ -1,0 +1,38 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+________ TestMendTwentyFive.test_a_peak_load_to_quadruple_to_is_a_peak ________
+
+self = <test_session26020_c940_mend13.TestMendTwentyFive testMethod=test_a_peak_load_to_quadruple_to_is_a_peak>
+
+    def test_a_peak_load_to_quadruple_to_is_a_peak(self):  # Sempra's slides of 6 November 2024 (W21)
+        r, _ = read(find("sempra", "Permian Basin peak load to quadruple to 26.4 GW", filed="2024-11-06"))
+>       self.assertNotIn("26.4", r)
+E       AssertionError: '26.4' unexpectedly found in {'26.4': {'event_id': 'c925:ce2e8c58cddb6588', 'event_date': '2024-11-06', 'event_type': 'filing', 'parties': 'Oncor Electric Delivery', 'entity_ids': '', 'mw': '26400', 'status': 'not stated', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/1193311/000119312524251731/d897483dex992.htm', 'x_parent': 'Sempra', 'x_parent_cik': '1032208', 'x_slug': 'sempra', 'x_utility_basis': 'the filer (it files apart from its parent)', 'x_state': 'TX', 'x_state_basis': 'named in the sentence', 'x_grid': 'ERCOT', 'x_grid_basis': 'named in the sentence', 'x_value_as_written': '26.4', 'x_unit_as_written': 'GW', 'x_qualifier': '', 'x_measure_words': 'forecasts Permian Basin peak load to quadruple to', 'x_stage_words': '', 'x_stage_basis': '', 'x_service_date_words': 'by 2038', 'x_service_year': '2038', 'x_form': '8-K', 'x_accession': '0001193125-24-251731', 'x_period': '2024-11-06', 'x_text': 'table or slide', 'x_load_kind': 'data centers and other load (the words after it)', 'x_whose': "another body's, by the sentence: ERCOT forecasts", 'x_sentence_sha1': 'a4633e43a0e91637ce41f89a79d685e4af41cc51', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:240: AssertionError
+_________________ TestMendTwentyFive.test_a_record_is_a_peak __________________
+
+self = <test_session26020_c940_mend13.TestMendTwentyFive testMethod=test_a_record_is_a_peak>
+
+    def test_a_record_is_a_peak(self):  # Sempra's 10-K of 25 February 2025 (W22)
+        r, _ = read(find("sempra", "compared to the current record of 85,508 MW", filed="2025-02-25"))
+>       self.assertNotIn("85,508", r)
+E       AssertionError: '85,508' unexpectedly found in {'85,508': {'event_id': 'c925:3ae94c9e40b75b91', 'event_date': '2025-02-25', 'event_type': 'filing', 'parties': 'Oncor Electric Delivery', 'entity_ids': '', 'mw': '85508', 'status': 'in study', 'source': 'sec:edgar', 'source_url': 'https://www.sec.gov/Archives/edgar/data/1193311/000119331125000006/c311-20241231x10k.htm', 'x_parent': 'Sempra', 'x_parent_cik': '1032208', 'x_slug': 'sempra', 'x_utility_basis': 'the filer (it files apart from its parent)', 'x_state': 'TX', 'x_state_basis': "the filer's: the named company's one state in EIA-861", 'x_grid': 'ERCOT', 'x_grid_basis': 'named in the sentence', 'x_value_as_written': '85,508', 'x_unit_as_written': 'MW', 'x_qualifier': '', 'x_measure_words': 'demand for compared to the current record of', 'x_stage_words': 'study', 'x_stage_basis': 'the sentence', 'x_service_date_words': '', 'x_service_year': '', 'x_form': '10-K', 'x_accession': '0001193311-25-000006', 'x_period': '2024-12-31', 'x_text': 'prose', 'x_load_kind': 'large load; data centers not named in the sentence or the text read before it', 'x_whose': "another body's, by the sentence: ERCOT released a study forecasting", 'x_sentence_sha1': 'e6432643593708733a54e89e63f7c78ffe5eced4', 'x_found_again': 'yes'}}
+
+tests\test_session26020_c940_mend13.py:236: AssertionError
+__ TestMendTwentyFive.test_a_slide_of_ercots_forecast_holds_no_company_load ___
+
+self = <test_session26020_c940_mend13.TestMendTwentyFive testMethod=test_a_slide_of_ercots_forecast_holds_no_company_load>
+
+    def test_a_slide_of_ercots_forecast_holds_no_company_load(self):  # Sempra's slides of 7 May 2024 (W13 to W17)
+        r, sk = read(find("sempra", "Update to ERCOT Load Forecast", filed="2024-05-07"))
+>       self.assertEqual(r, {})
+E       AssertionError: {'152': {'event_id': 'c925:e0b964f2f9d9f49[4492 chars]es'}} != {}
+E       Diff is 5933 characters long. Set self.maxDiff to None to see it.
+
+tests\test_session26020_c940_mend13.py:244: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyFive::test_a_peak_load_to_quadruple_to_is_a_peak
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyFive::test_a_record_is_a_peak
+FAILED tests/test_session26020_c940_mend13.py::TestMendTwentyFive::test_a_slide_of_ercots_forecast_holds_no_company_load
+3 failed, 36 deselected in 0.30s

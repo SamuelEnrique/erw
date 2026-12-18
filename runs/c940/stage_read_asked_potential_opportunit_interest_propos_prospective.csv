@@ -1,0 +1,91 @@
+n,event_id,parent,status,filed,mw,parties,stage_words,stage_basis,reader,verdict,note
+1,c925:56d2cecd7c7257f4,American Electric Power Co Inc,asked,2026-07-30,40000,AEP Texas,prospective,the sentence,runs/c925/large_load_rows.py,right,
+2,c925:d8521aab13e23121,American Electric Power Co Inc,asked,2026-10-28,800,Ohio Power Co,proposed,the sentence before,runs/c925/large_load_rows.py,right,
+3,c925:a414b7cb99a004b9,American Electric Power Co Inc,asked,2026-10-28,10400,Ohio Power Co,proposed,the sentence,runs/c925/large_load_rows.py,right,
+4,c925:bfa68e2a93403130,American Electric Power Co Inc,asked,2026-10-28,45000,AEP Texas,prospective,the sentence,runs/c925/large_load_rows.py,right,
+5,c925:bbc98cb8185ef81e,Bright Horizon Energy Corp (Black Hills Corp's CIK),asked,2025-11-05,500,Bright Horizon Energy Corp (Black Hills Corp's CIK),Opportunities,the sentence,runs/c925/large_load_rows.py,not right,the load in Black Hills's current plan read as an opportunity (mend 29: not stated)
+6,c925:65d541bc24b428d7,Bright Horizon Energy Corp (Black Hills Corp's CIK),asked,2026-02-04,600,Bright Horizon Energy Corp (Black Hills Corp's CIK),opportunities,the sentence,runs/c925/large_load_rows.py,not right,as S5 (mend 29)
+7,c925:f6e7bb3f89fae9ee,Bright Horizon Energy Corp (Black Hills Corp's CIK),asked,2026-05-06,1800,Bright Horizon Energy Corp (Black Hills Corp's CIK),prospective,the sentence,runs/c925/large_load_rows.py,right,
+8,c925:25dacf5e21bf9467,CenterPoint Energy Inc,asked,2026-07-28,14000,CenterPoint Houston Electric,potential,the sentence,runs/c925/large_load_rows.py,right,
+9,c925:8dc37a1dc29a648c,DTE Energy Co,asked,2025-10-30,4000,DTE Energy Co,opportunity,the sentence,runs/c925/large_load_rows.py,right,
+10,c925:d628772a23684e1f,DTE Energy Co,asked,2025-10-30,6000,DTE Energy Co,opportunities,the sentence,runs/c925/large_load_rows.py,right,
+11,c925:7b78c867f452ca04,DTE Energy Co,asked,2025-11-07,3000,DTE Energy Co,opportunities,the figure before it,runs/c925/large_load_rows.py,right,
+12,c925:1177fa7f3ab54ae6,DTE Energy Co,asked,2025-12-05,4000,DTE Energy Co,opportunities,the sentence,runs/c925/large_load_rows.py,right,
+13,c925:1a3c1a02e7ce99c6,DTE Energy Co,asked,2026-02-17,3000,DTE Energy Co,opportunities,the figure before it,runs/c925/large_load_rows.py,right,
+14,c925:adfe9fd87a8aec2c,DTE Energy Co,asked,2026-02-17,4000,DTE Energy Co,opportunities,the sentence,runs/c925/large_load_rows.py,right,
+15,c925:13116ed7a64f0202,DTE Energy Co,asked,2026-03-23,3000,DTE Energy Co,opportunities,the figure before it,runs/c925/large_load_rows.py,right,
+16,c925:728981527ccb6d97,DTE Energy Co,asked,2026-03-23,4000,DTE Energy Co,Opportunities,the sentence,runs/c925/large_load_rows.py,right,
+17,c925:4da33dfa8998d8e7,DTE Energy Co,asked,2026-04-30,3000,DTE Energy Co,opportunities,the figure before it,runs/c925/large_load_rows.py,right,
+18,c925:c3817ca7fcdeb59d,DTE Energy Co,asked,2026-04-30,4000,DTE Energy Co,Opportunities,the sentence,runs/c925/large_load_rows.py,right,
+19,c925:602b3e4e162a7666,DTE Energy Co,asked,2026-05-15,3000,DTE Energy Co,opportunities,the figure before it,runs/c925/large_load_rows.py,right,
+20,c925:fa82749364d9f2f7,DTE Energy Co,asked,2026-05-15,4000,DTE Energy Co,Opportunities,the sentence,runs/c925/large_load_rows.py,right,
+21,c925:b4c1bab08195398c,DTE Energy Co,asked,2026-07-28,3000,DTE Energy Co,opportunities,the figure before it,runs/c925/large_load_rows.py,right,
+22,c925:1ad54a986f4bbaf5,DTE Energy Co,asked,2026-07-28,6000,DTE Energy Co,opportunities,the sentence,runs/c925/large_load_rows.py,right,
+23,c925:a550e87bef1340f7,DTE Energy Co,asked,2026-09-28,3000,DTE Energy Co,opportunities,the figure before it,runs/c925/large_load_rows.py,right,
+24,c925:3a059894b872af7c,DTE Energy Co,asked,2026-09-28,4000,DTE Energy Co,Opportunities,the sentence,runs/c925/large_load_rows.py,right,
+25,c925:a1c2761928ee921e,DTE Energy Co,asked,2026-11-05,4000,DTE Energy Co,Opportunities,the sentence,runs/c925/large_load_rows.py,right,
+26,c925:2de3dffd79daf613,Dominion Energy Inc,asked,2026-05-18,130000,Dominion Energy Inc,opportunities,the sentence,runs/c925/large_load_rows.py,right,
+27,c925:08547b1bc9ef1129,Dominion Energy Inc,asked,2026-05-18,130000,Dominion Energy Inc,opportunity,the sentence,runs/c925/large_load_rows.py,right,
+28,c925:c92b949c9ff3cba0,Dominion Energy Inc,asked,2026-05-18,130000,Dominion Energy Inc,opportunity,the sentence,runs/c925/large_load_rows.py,right,
+29,c925:e433cd6bdf3e41d6,Exelon Corp,asked,2024-10-30,11000,Exelon,potential,the reader's measure,runs/c900/sec_pipe/exelon_pipeline.py (c,right,
+30,c925:bf7205d97bd8c3b1,Exelon Corp,asked,2026-02-12,18000,Commonwealth Edison Co,Potential,the sentence,runs/c925/large_load_rows.py (a figure o,not right,Exelon's 18 GW of commitments read as potential (mend 29: under agreement); named to ComEd (Known limits)
+31,c925:645d22dfa952b8b5,Exelon Corp,asked,2026-10-30,500,Atlantic City Electric Co,OPPORTUNITY,the sentence,runs/c925/large_load_rows.py (a figure o,not right,"Exelon's storage opportunity beside the plan, not load (Known limits)"
+32,c925:0b568bac9b65c04e,Exelon Corp,asked,2026-10-30,3500,Exelon Corp,opportunity,the sentence,runs/c925/large_load_rows.py (a figure o,not right,as S31 (Known limits)
+33,c925:e0716d33e20c9f37,FirstEnergy Corp,asked,2026-02-17,13000,FirstEnergy Corp,opportunity,the sentence,runs/c925/large_load_rows.py (a figure o,right,
+34,c925:1379256c9179a169,FirstEnergy Corp,asked,2026-02-17,13000,FirstEnergy Corp,opportunity,the sentence,runs/c925/large_load_rows.py,right,
+35,c925:dcb2e93f0402d2b7,FirstEnergy Corp,asked,2026-06-01,6000,FirstEnergy Corp,interest,the sentence,runs/c925/large_load_rows.py,right,
+36,c925:3754b2d2a3aab6b4,FirstEnergy Corp,asked,2026-07-28,1500,FirstEnergy Corp,opportunities,the sentence,runs/c925/large_load_rows.py (a figure o,right,
+37,c925:c4484d1e8c4feb5a,FirstEnergy Corp,asked,2026-07-28,1500,FirstEnergy Corp,opportunities,the sentence,runs/c925/large_load_rows.py (a figure o,right,
+38,c925:e5e13fe1475a567a,FirstEnergy Corp,asked,2026-07-28,2500,FirstEnergy Corp,interest,the sentence,runs/c925/large_load_rows.py (a figure o,not right,FirstEnergy's WV increase of contracted plus pipeline (Known limits)
+39,c925:d8f1cd284347b57d,FirstEnergy Corp,asked,2026-10-27,3000,FirstEnergy Corp,potential,the sentence,runs/c925/large_load_rows.py (a figure o,right,
+40,c925:b5b5924aa9afc00f,IDACORP Inc,asked,2022-02-17,2000,Idaho Power Co,potential,the sentence,runs/c925/large_load_rows.py,right,
+41,c925:491b380521dd208a,IDACORP Inc,asked,2022-08-04,2000,Idaho Power Co,potential,the sentence,runs/c925/large_load_rows.py,right,
+42,c925:556867354426cea0,IDACORP Inc,asked,2022-11-03,2000,Idaho Power Co,potential,the sentence,runs/c925/large_load_rows.py,right,
+43,c925:d7d21f301a21e18c,IDACORP Inc,asked,2023-02-16,2000,Idaho Power Co,potential,the sentence,runs/c925/large_load_rows.py,right,
+44,c925:baefb1e38184d3f5,NextEra Energy Inc,asked,2026-05-18,130000,NextEra Energy Inc,opportunities,the sentence,runs/c925/large_load_rows.py,right,
+45,c925:9dd1f7df559aa0d3,NextEra Energy Inc,asked,2026-05-18,130000,Florida Power & Light Co,opportunity,the sentence,runs/c925/large_load_rows.py,right,
+46,c925:6012ad543a89e358,NextEra Energy Inc,asked,2026-07-24,21000,Florida Power & Light Co,interest,the sentence,runs/c925/large_load_rows.py,right,
+47,c925:cd45068ec47cc510,NorthWestern Energy Group Inc,asked,2025-02-13,222,NorthWestern Energy Group Inc,opportunity,the sentence,runs/c925/large_load_rows.py,not right,"NorthWestern's Colstrip slide: 222 and 370 MW of Avista's and Puget's shares, not load (Known limits)"
+48,c925:ee13168b2f02f25a,NorthWestern Energy Group Inc,asked,2025-02-13,370,NorthWestern Energy Group Inc,opportunity,the figure before it,runs/c925/large_load_rows.py,not right,"NorthWestern's Colstrip slide: 222 and 370 MW of Avista's and Puget's shares, not load (Known limits)"
+49,c925:9883995ba6c3eee2,NorthWestern Energy Group Inc,asked,2025-03-25,222,NorthWestern Energy Group Inc,opportunity,the figure before it,runs/c925/large_load_rows.py,not right,"NorthWestern's Colstrip slide: 222 and 370 MW of Avista's and Puget's shares, not load (Known limits)"
+50,c925:1034acfe62b277c6,NorthWestern Energy Group Inc,asked,2025-03-25,370,NorthWestern Energy Group Inc,opportunity,the figure before it,runs/c925/large_load_rows.py,not right,"NorthWestern's Colstrip slide: 222 and 370 MW of Avista's and Puget's shares, not load (Known limits)"
+51,c925:19a24ebd586344c4,NorthWestern Energy Group Inc,asked,2025-06-05,222,NorthWestern Energy Group Inc,opportunity,the figure before it,runs/c925/large_load_rows.py,not right,"NorthWestern's Colstrip slide: 222 and 370 MW of Avista's and Puget's shares, not load (Known limits)"
+52,c925:fb05c82c24a2d09a,NorthWestern Energy Group Inc,asked,2025-06-05,370,NorthWestern Energy Group Inc,opportunity,the figure before it,runs/c925/large_load_rows.py,not right,"NorthWestern's Colstrip slide: 222 and 370 MW of Avista's and Puget's shares, not load (Known limits)"
+53,c925:068aea437d2e1d9e,PPL Corp,asked,2025-07-17,60000,PPL Electric Utilities Corp,potential,the sentence,runs/c925/large_load_rows.py,right,
+54,c925:ff003728c55bae72,PPL Corp,asked,2026-08-07,11600,Kentucky Utilities Co,opportunities,the sentence,runs/c925/large_load_rows.py,right,
+55,c925:9c31904451c573e2,PPL Corp,asked,2026-11-06,12800,Kentucky Utilities Co,opportunities,the sentence,runs/c925/large_load_rows.py,right,
+56,c925:4bdaf2ecb0e39f75,Sempra,asked,2024-05-07,40000,Oncor Electric Delivery,potential,the sentence,runs/c925/large_load_rows.py,right,
+57,c925:9d747473def2447d,Sempra,asked,2024-08-06,24000,Oncor Electric Delivery,Opportunities,the figure before it,runs/c925/large_load_rows.py,not right,a chart value on Oncor's August 2024 slide (Known limits)
+58,c925:673e79cb737ae032,Sempra,asked,2024-08-06,25000,Oncor Electric Delivery,Opportunities,the sentence,runs/c925/large_load_rows.py,not right,as S57 (Known limits)
+59,c925:976089ae9b3198ea,Sempra,asked,2024-08-06,40000,Oncor Electric Delivery,potential,the sentence,runs/c925/large_load_rows.py,right,
+60,c925:853ef40d4ce931c1,Sempra,asked,2024-11-06,82000,Oncor Electric Delivery,potential,the sentence,runs/c925/large_load_rows.py,right,
+61,c925:6c1dac89528d74f0,Sempra,asked,2024-11-06,103000,Oncor Electric Delivery,potential,the sentence,runs/c925/large_load_rows.py,right,
+62,c925:d7e05578dba589c9,Sempra,asked,2025-03-03,300,Oncor Electric Delivery,proposed,the sentence,runs/c925/large_load_rows.py,right,
+63,c925:16e87c506260bd2e,Sempra,asked,2025-03-03,137000,Oncor Electric Delivery,potential,the sentence,runs/c925/large_load_rows.py,right,
+64,c925:6a3c912b0c7e0ff0,Sempra,asked,2026-11-05,5000,Oncor Electric Delivery,Potential,the sentence,runs/c925/large_load_rows.py,right,
+65,c925:747588800edb16d9,Sempra,asked,2026-11-05,8000,Oncor Electric Delivery,opportunities,the figure before it,runs/c925/large_load_rows.py,not right,Oncor's quarter grid: Q2's 8 GW energized (Known limits)
+66,c925:0768a52a91b5034f,Sempra,asked,2026-11-05,17000,Oncor Electric Delivery,opportunities,the sentence,runs/c925/large_load_rows.py,not right,Oncor's quarter grid: Q2's 17 GW studied (Known limits)
+67,c925:232c58fc495db4cf,Sempra,asked,2026-11-05,21000,Oncor Electric Delivery,opportunities,the figure before it,runs/c925/large_load_rows.py,not right,Oncor's quarter grid: Q3's 21 GW studied (Known limits)
+68,c925:c111ae864fe49d02,Sempra,asked,2026-11-05,45000,Oncor Electric Delivery,potential,the sentence,runs/c925/large_load_rows.py,right,
+69,c925:e2c10734d1891564,WEC Energy Group Inc,asked,2025-06-25,3500,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+70,c925:3cdb42d36446b667,WEC Energy Group Inc,asked,2025-08-04,3500,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+71,c925:4dd8d34f4d3f6a2b,WEC Energy Group Inc,asked,2025-09-02,3500,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+72,c925:b6b399aef5bb20e8,WEC Energy Group Inc,asked,2025-11-07,3500,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+73,c925:2193db32e7c413d3,WEC Energy Group Inc,asked,2025-12-05,3500,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+74,c925:a1168b8d54f595de,WEC Energy Group Inc,asked,2026-02-06,3500,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+75,c925:f108430068aaf2df,WEC Energy Group Inc,asked,2026-02-20,2200,Wisconsin Electric Power Co,potential,the sentence,runs/c925/large_load_rows.py,right,
+76,c925:251f0f142d04301d,WEC Energy Group Inc,asked,2026-02-20,2200,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+77,c925:4a28a1722385282e,WEC Energy Group Inc,asked,2026-03-02,3500,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+78,c925:63bf604b4c0ed497,WEC Energy Group Inc,asked,2026-04-01,3500,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+79,c925:ed9b3153543c7bdb,WEC Energy Group Inc,asked,2026-05-07,2200,Wisconsin Electric Power Co,potential,the sentence,runs/c925/large_load_rows.py,right,
+80,c925:dece7a4c8bc529b8,WEC Energy Group Inc,asked,2026-05-07,2200,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+81,c925:b6ac60403aa0e414,WEC Energy Group Inc,asked,2026-05-11,3500,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+82,c925:306d1f2561ca7086,WEC Energy Group Inc,asked,2026-06-01,3500,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+83,c925:64aa4868754c08d3,WEC Energy Group Inc,asked,2026-08-03,3500,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+84,c925:637b3efb33981075,WEC Energy Group Inc,asked,2026-08-04,2200,Wisconsin Electric Power Co,potential,the sentence,runs/c925/large_load_rows.py,right,
+85,c925:e04b5333fee8b1a1,WEC Energy Group Inc,asked,2026-08-04,2200,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+86,c925:83566f376c0d1633,WEC Energy Group Inc,asked,2026-09-04,3500,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+87,c925:5b32bc99ba1d35e8,WEC Energy Group Inc,asked,2026-10-30,2200,Wisconsin Electric Power Co,potential,the sentence,runs/c925/large_load_rows.py,right,
+88,c925:82e1b66d4856273b,WEC Energy Group Inc,asked,2026-10-30,2200,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+89,c925:1a658f926022791b,WEC Energy Group Inc,asked,2026-11-06,3500,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,
+90,c925:e8be160b7996f971,WEC Energy Group Inc,asked,2026-12-04,3500,WEC Energy Group Inc,potential,the sentence,runs/c925/large_load_rows.py,right,

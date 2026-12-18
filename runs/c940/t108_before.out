@@ -1,0 +1,26 @@
+FF.                                                                      [100%]
+================================== FAILURES ===================================
+__________ TestMendHundredEight.test_large_load_hubs_before_ai_words __________
+
+self = <test_session26020_c940_mend13.TestMendHundredEight testMethod=test_large_load_hubs_before_ai_words>
+
+    def test_large_load_hubs_before_ai_words(self):  # NextEra and Dominion's deck, 18 May 2026
+        r, _ = read(find("nextera", "15 GW of large load hubs by 2035", filed="2026-05-18"))
+>       self.assertTrue(r["15"]["x_load_kind"].startswith("large load"), r["15"]["x_load_kind"])
+E       AssertionError: False is not true : data centers (the words after it)
+
+tests\test_session26020_c940_mend13.py:1161: AssertionError
+_ TestMendHundredEight.test_large_load_requests_before_another_items_data_center_words _
+
+self = <test_session26020_c940_mend13.TestMendHundredEight testMethod=test_large_load_requests_before_another_items_data_center_words>
+
+    def test_large_load_requests_before_another_items_data_center_words(self):  # PGE, 12 May 2026
+        r, _ = read(find("portland", "1.7 GW of additional incremental large load requests", filed="2026-05-12"))
+>       self.assertTrue(r["1.7"]["x_load_kind"].startswith("large load"), r["1.7"]["x_load_kind"])
+E       AssertionError: False is not true : data centers (the words after it)
+
+tests\test_session26020_c940_mend13.py:1157: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredEight::test_large_load_hubs_before_ai_words
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredEight::test_large_load_requests_before_another_items_data_center_words
+2 failed, 1 passed in 0.35s

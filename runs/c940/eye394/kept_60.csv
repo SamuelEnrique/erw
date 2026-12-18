@@ -1,0 +1,61 @@
+n,verdict,note
+1,right,
+2,known limits,WEC 1.3 GW no state covers
+3,right,
+4,right,
+5,right,
+6,right,
+7,right,
+8,right,
+9,right,
+10,right,
+11,right,
+12,known limits,NW 500 MW 2025-09-03 eye list
+13,right,
+14,right,
+15,right,
+16,right,
+17,right,
+18,not sure,Q4
+19,right,
+20,right,
+21,right,
+22,right,
+23,known limits,WEC 2.6 GW I-94 covers
+24,not sure,Q4
+25,right,
+26,right,
+27,right,
+28,known limits,WEC 2.6 GW 2026-06-01 no state
+29,right,
+30,right,
+31,known limits,CMS 660 MW covers
+32,right,
+33,right,
+34,right,
+35,known limits,WEC 1 GW 2025-02-07 eye list
+36,not sure,Q4
+37,known limits,AES Indiana 390 MW covers
+38,known limits,CMS 900 MW covers
+39,known limits,WEC 3.5 GW 2026-02-06 eye list
+40,right,
+41,not sure,Q4
+42,right,
+43,known limits,WEC 2.2 GWs 10-Q covers
+44,right,
+45,known limits,WEC 3.5 GW 2026-04-01 covers
+46,right,
+47,right,
+48,right,
+49,right,
+50,right,
+51,right,
+52,known limits,Oncor 24 GW covers
+53,right,
+54,right,
+55,right,
+56,right,
+57,right,
+58,right,"right: first pass slip, Oncor's '19 gigawatts of load from various other industrial sectors' (5 November 2026) taken for the covers entry '19 GW' of the same filing, which is the Batch Zero slide's 'Eligible Load ... 19 GW' base load; the figure as written differs (history eye80 to eye378, right each time) (first pass: known limits)"
+59,right,
+60,right,

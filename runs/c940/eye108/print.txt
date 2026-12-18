@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\Shared\Documents\erw-c940\runs\c940\eye_c900.py", line 24, in <module>
+    seen |= {r["event_id"] for r in csv.DictReader(open(p, encoding="utf-8"))}
+             ~^^^^^^^^^^^^
+KeyError: 'event_id'
