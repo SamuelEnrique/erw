@@ -3,7 +3,7 @@
 1. **Rows:** 988 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 969 figures: asked 358, in study 45, under agreement 369, in service 27, not stated 170; and 19 "none named".
    - Written internal under the data lock at 21:44 UTC (table138, mend 138). Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
-   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 573 right, 131 of a kind the Known limits list holds, 47 not sure (Q4 42, Q5 1, Q6 4; C940-377), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-563). Every sentence of the extract that gave no row has been read too, every figure left out of a sentence that gave a row (166: 159 rightly, 7 of listed kinds, C940-337 to C940-339), and every row of chain 900's readers at least once (C940-312, C940-313).
+   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 573 right, 131 of a kind the Known limits list holds, 47 not sure (Q4 42, Q5 1, Q6 4; C940-377), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-564). Every sentence of the extract that gave no row has been read too, every figure left out of a sentence that gave a row (166: 159 rightly, 7 of listed kinds, C940-337 to C940-339), and every row of chain 900's readers at least once (C940-312, C940-313).
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -36,6 +36,16 @@
    - (Q7) Fortis's 6-K of 1 August 2025 says of TEP's data-center customer: "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW". TEP's own filings give its ~300 MW agreement but not the 600 MW. Fortis's filings are read for Central Hudson only. In all, 23 figures are left out on this ground (C940-215): for TEP also "500 MW to 700 MW at a second site"; for ITC, a transmission company, Big Cedar's 1,600 MW in two phases of 800 MW, "another 1,600 MW" for the Big Cedar Load Expansion (6 May 2026) and a substation "to support 300 megawatts" (March 2026). Big Cedar's load is that of IPL's customers there, which Alliant's own filings report (1.9 GW of agreements). Should a parent's figure for a company that files its own reports be taken, named to that company? Default: no; it is a Known limit (C940-194).
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
+
+## 03:24 UTC
+
+- **C940-564, the first-pass probe run again to eye read 310 (`runs/c940/probe_ids/firstpass_misses.py`, `firstpass_misses138d.out`): no change.**
+  - 199 eye reads with a first pass (eye107 to eye310), 11,911 row reads: 11,682 as settled today (98.1%), and 98.2% as the verdicts stood at each read. C940-549's run, to eye296, gave 98.0% and 98.1%.
+  - The 14 reads since (eye297 to eye310, 840 row reads) differ from the settled verdict in 3 row reads at close (99.6% as settled), each named in its item and each a listed Known limit the first pass took as right: Black Hills's 3 GW release of 4 February 2026 (eye305 K22, C940-558), CMS's Corning "~100 MW signed in 2025" of 28 April 2026 (eye306 K26, C940-559), Oncor's 27 GW of base load of 6 August 2026 (eye308 K15, C940-561).
+  - By settled verdict: Known limits 163 differing of 2,103 row reads (7.8%), right 60 of 9,055 (0.7%), not sure 6 of 753 (0.8%). As in C940-549, the first pass misses on Known limits, not on right rows.
+  - The rows a first pass missed most often are still each a listed Known limit, and the three slips since add to the same ones: Black Hills's 3 GW of 4 February 2026, release and slides (9 of 17 reads and 6 of 17); Oncor's request chart row of 3 March 2025, 3 GW (6 of 16); CenterPoint's "Eligible as Base Load(2) ~10GWs" of 28 July 2026 (5 of 11, C940-423); Oncor's 27 GW of 6 August 2026 read asked (5 of 16, C940-316) and its 5 GW of 5 November 2026 that takes the next label's "Potential" (5 of 16). Of the 751 rows, 125 were read differently by a first pass at least once and 53 at least twice.
+  - Settled verdicts that changed after a read are the same 27 row reads as in C940-502's and C940-549's runs (right to Known limits: 7 first passes as now, 18 as then, 2 other): no verdict has changed since.
+  - Settled, unchanged: 751 rows, 573 right, 131 Known limits, 47 not sure.
 
 ## 03:22 UTC
 
