@@ -44,6 +44,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
   - 16 groups; the CenterPoint pair is no longer among them. Groups 4 to 16 are NorthWestern's slides of announced customers and WEC Energy Group's copies of Vantage's 1.3 GW, its 2.2 GW site and its 3.5 GW: their 63 rows were checked by script against the two rules that split them, and all 63 hold. Each of the 30 with no state is a Known limit (listed), and every row with a state (MT or WI) is right, or not sure where it reads under agreement from "Development Agreement" (Q4).
   - Groups 1 to 3 are listed entries. AES's 1.2 GW of 1 August 2024 is under agreement in the release ("Signed agreements") and not stated in the 10-Q, whose sub-bullet's lead-in the extract did not keep (C940-315). DTE's 4 GW of "3-4 GW" reads its own "opportunities" in the decks of 7 November 2025 to 17 February 2026, and "discussions" from the bullet before in the five of 2026 after it (C940-316).
   - Settled, unchanged: 751 rows, 575 right, 129 Known limits, 47 not sure.
+  - Landing row C940-84 requested at 80d9e606b or later. It replaces C940-83 and covers C940-415 to C940-425, the settled verdict of C940-423 included. Chain 925's and 940's 359 tests pass (`runs/c940/tests_c425.out`); the nine landing-file tests pass with the row, 137 passed and 2 skipped (`runs/c940/tests_landing_c425.out`). No file the branch changes holds an em dash, and none is under `site/` (3,727 files).
 
 ## 00:05 UTC
 
