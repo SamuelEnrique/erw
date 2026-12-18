@@ -1,0 +1,66 @@
+group 1: aes 2024-08-01 mw=1200, 2 rows, verdicts ['known limits', 'right'], fields that differ: ['status', 'x_stage_words', 'x_form']
+   36d2d1449b5c6602 8-K   q22024earningsreleaseexs.htm right        st=-   under agreement data centers (the words after  18 eye read(s) agree
+      text: prose
+   750d846f538f4b1b 10-Q  aes-20240630.htm             known limits st=-   not stated      data centers (the words after  settled by hand: listed: a sub-bullet whose lead-in the extract did not keep has no stage (AES's 10-Q of 1 Aug
+      text: prose
+group 2: brighthorizon 2025-11-05 mw=3000, 2 rows, verdicts ['known limits', 'right'], fields that differ: ['x_stage_words', 'x_state', 'x_grid', 'x_load_kind']
+   123ad5d30cb16d43 8-K   bkh-ex99_1.htm               right        st=-   asked           data centers (the words before 17 eye read(s) agree
+      text: prose
+   3f0f8f49d15903f0 8-K   bkh-ex99_2.htm               known limits st=WY  asked           data centers (the words after  settled by hand: listed: a slide's state named anywhere on the slide (Black Hills's 3 GW+ takes WY from 'Ready
+      text: table or slide
+group 3: centerpoint 2026-04-23 mw=12200, 2 rows, verdicts ['known limits', 'right'], fields that differ: ['x_stage_words', 'x_state', 'x_grid', 'parties']
+   31ec9a59a25c436b 8-K   tm2612248d1_ex99-2.htm       known limits st=-   under agreement large load; the sentence names settled by hand: listed: a place named only by its city gives no state (CenterPoint's decks naming only Housto
+      text: table or slide
+   7bfdda030cce3e12 8-K   tm2612248d1_ex99-1.htm       right        st=TX  under agreement large load; the sentence names 17 eye read(s) agree
+      text: table or slide
+group 4: centerpoint 2026-04-23 mw=8000, 2 rows, verdicts ['known limits', 'right'], fields that differ: ['x_state', 'x_grid', 'parties']
+   49673432cd109f4f 8-K   tm2612248d1_ex99-1.htm       right        st=TX  not stated      data centers (the words after  settled by hand: not stated, as the release's 'expecting' gives (mend 52, mend 106); TX from the filer
+      text: table or slide
+   f46a56b5a237ecaa 8-K   tm2612248d1_ex99-2.htm       known limits st=-   not stated      data centers (the words after  settled by hand: listed: a place named only by its city gives no state (CenterPoint's decks naming only Housto
+      text: table or slide
+group 5: dominion 2026-05-18 mw=130000, 2 rows, verdicts ['known limits', 'right'], fields that differ: ['x_stage_words', 'x_state', 'x_whose']
+   2de3dffd79daf613 8-K   d158175dex991.htm            right        st=-   asked           large load; data centers not n 22 eye read(s) agree
+      text: prose
+   c92b949c9ff3cba0 8-K   d158175dex992.htm            known limits st=VA  asked           large load; data centers not n 17 eye read(s) agree
+      text: prose
+group 6: firstenergy 2026-10-27 mw=4000, 2 rows, verdicts ['known limits', 'right'], fields that differ: ['x_stage_words', 'x_load_kind']
+   11d6f5c9a77746bc 8-K   ex991-q32026newsrelease.htm  right        st=-   asked           large load; data centers not n 17 eye read(s) agree
+      text: prose
+   4e70c6c6650f942b 8-K   ex992-3q26festrategicand.htm known limits st=-   asked           large load; the sentence names settled by hand: listed: between two figures, the words up to the last comma go to the earlier one (FirstEnerg
+      text: prose
+group 7: nextera 2026-05-18 mw=130000, 2 rows, verdicts ['known limits', 'right'], fields that differ: ['x_stage_words', 'x_load_kind', 'x_whose', 'parties']
+   9dd1f7df559aa0d3 8-K   tm2614888d1_ex99-2.htm       known limits st=-   asked           data centers (the words after  18 eye read(s) agree
+      text: table or slide
+   baefb1e38184d3f5 8-K   tm2614888d1_ex99-1.htm       right        st=-   asked           large load; data centers not n 17 eye read(s) agree
+      text: prose
+group 8: sempra 2025-02-25 mw=137000, 2 rows, verdicts ['known limits', 'right'], fields that differ: ['x_stage_words', 'x_state', 'x_grid', 'parties']
+   37938ae9e555944c 8-K   ex99_1x20241231xearningsta.h known limits st=-   asked           large load; data centers not n 17 eye read(s) agree
+      text: table or slide
+   ac041ab52820381c 8-K   d936476dex991.htm            right        st=TX  asked           large load; data centers not n 17 eye read(s) agree
+      text: prose
+group 9: sempra 2026-11-05 mw=19000, 2 rows, verdicts ['known limits', 'right'], fields that differ: ['x_stage_words', 'x_load_kind']
+   9b8e89a6173dc62f 8-K   d159004dex992.htm            known limits st=TX  asked           large load; data centers not n settled by hand: listed (C940-316): ERCOT's Batch Zero classes are read by the words nearest each figure, and 
+      text: table or slide
+   a6c85c93aa2633b5 8-K   d159004dex991.htm            right        st=TX  asked           not data centers (the words af 17 eye read(s) agree
+      text: prose
+group 10: wec 2026-08-04 mw=2200, 2 rows, verdicts ['known limits', 'right'], fields that differ: ['x_state', 'parties']
+   637b3efb33981075 10-Q  wep-20260630.htm             right        st=WI  asked           large load; the text read befo 17 eye read(s) agree
+      text: prose
+   e04b5333fee8b1a1 10-Q  wec-20260630.htm             known limits st=-   asked           large load; the text read befo 17 eye read(s) agree
+      text: prose
+group 11: wec 2026-10-30 mw=2200, 2 rows, verdicts ['known limits', 'right'], fields that differ: ['x_state', 'parties']
+   5b32bc99ba1d35e8 10-Q  wep-20260930.htm             right        st=WI  asked           large load; the text read befo 19 eye read(s) agree
+      text: prose
+   82e1b66d4856273b 10-Q  wec-20260930.htm             known limits st=-   asked           large load; the text read befo settled by hand: the blind second read (eye read 100, C940-301) found a listed Known limit the one earlier rea
+      text: prose
+group 12: wec 2026-11-06 mw=1300, 2 rows, verdicts ['known limits', 'right'], fields that differ: ['x_load_kind']
+   8e982bd1f5804eb5 8-K   a112026november.htm          right        st=WI  not stated      data centers (the words after  18 eye read(s) agree
+      text: prose
+   c93cfec2e64c4914 8-K   a112026november.htm          known limits st=WI  not stated      large load; data centers not n settled by hand: listed: a data-center company named without 'data center' (WEC's footnotes naming Microsoft a
+      text: table or slide
+group 13: wec 2026-12-04 mw=1300, 2 rows, verdicts ['known limits', 'right'], fields that differ: ['x_load_kind']
+   a323b6dd9fd365da 8-K   a122026decemberupdatedfi.htm known limits st=WI  not stated      large load; data centers not n settled by hand: listed: a data-center company named without 'data center' (WEC's footnotes naming Microsoft a
+      text: table or slide
+   f4c5cf7ee2cc2ac2 8-K   a122026decemberupdatedfi.htm right        st=WI  not stated      data centers (the words after  17 eye read(s) agree
+      text: prose
+groups of one company, day and figure in several rows: 88; with differing verdicts: 13
