@@ -1,20 +1,22 @@
 # Listed kinds of Known limit, by company
 
-From `docs/state/c940/settled_verdicts.csv`: 76 Known limits settled by hand as a listed kind, 55 others (by eye reads 50, by hand, not a listed kind 5).
+From `docs/state/c940/settled_verdicts.csv`: 81 Known limits settled by hand, each with the rule its basis words, 50 others (by eye reads 50).
 Each line is a rule as its basis words it, with the number of rows it settles. No row is listed; a rule names its examples as its basis does.
 
-## wec (19)
+## wec (21)
 
 - 11: a place named only by its city, or a slide naming no state, gives no state (WEC's Port Washington and I-94 copies)
 - 4: a data-center company named without 'data center' (WEC's footnotes naming Microsoft and Oracle, WEC's Microsoft 500 MW)
 - 3: WEC's 'Demand Update Based on Microsoft's new update in January 2026: ... bringing forecasted demand in I-94 corridor to 2.6 GW' (decks of 6 February, 2 March and 1 April 2026), large load with data centers not named, as the 500 MW of the same sentence is settled (C940-288 counted the 500 MW only)
+- 2: WEC's Microsoft 500 MW, DTE's 3-4 GW, WEC Energy Group's Port Washington copy with no state, CenterPoint's deck naming no state
 - 1: a data-center company named without 'data center' (WEC's footnote 'Microsoft/SE WI 3,200 MW' of 6 November 2026, the same footnote whose copy of 4 December 2026 was settled so)
 
-## centerpoint (12)
+## centerpoint (13)
 
 - 4: a place named only by its city gives no state (CenterPoint's decks naming only Houston; Alliant's 'QTS Madison site')
 - 3: CenterPoint's figures of Houston whose words, or the text read before them, name only Houston, so no state
 - 3: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+- 1: WEC's Microsoft 500 MW, DTE's 3-4 GW, WEC Energy Group's Port Washington copy with no state, CenterPoint's deck naming no state
 - 1: ERCOT's Batch Zero classes are read by the words nearest each figure (base load read asked): CenterPoint's 'Eligible as Base Load(2) ~10GWs' of 28 July 2026, the same figure as the 10-Q's '10 gigawatts of its previously submitted base load demand' and the slide of 27 October 2026, both settled so since C940-297
 - 1: a chart of cumulative energization by year (CenterPoint's ~13 GW of 28 July 2026)
 
@@ -46,9 +48,10 @@ Each line is a rule as its basis words it, with the number of rows it settles. N
 - 1: Black Hills's 2022 option to expand to 75 MW, under agreement from the agreement that holds it, the list's own entry (C940-191)
 - 1: a slide's state named anywhere on the slide (Black Hills's 3 GW+ takes WY from 'Ready Wyoming')
 
-## firstenergy (3)
+## firstenergy (4)
 
 - 1: a figure's kind can come from the next bullet (FirstEnergy's +17,500MW)
+- 1: a figure after a legend of two stage labels is not stated (FirstEnergy's 14,365 MW, C940-72; the deck's bars say pipeline)
 - 1: FirstEnergy's '~95GWs in large load studies Cumulative Data Center Demand' (30 July 2025), data centers from the next item on the slide (C940-163), as its +17,500MW is settled
 - 1: between two figures, the words up to the last comma go to the earlier one (FirstEnergy's ~4 GW, C940-280)
 
@@ -59,6 +62,10 @@ Each line is a rule as its basis words it, with the number of rows it settles. N
 ## dominion (1)
 
 - 1: a slide naming no state gives no state (the merger deck's FPL 8 GW and Dominion VA's 51 GW)
+
+## dte (1)
+
+- 1: WEC's Microsoft 500 MW, DTE's 3-4 GW, WEC Energy Group's Port Washington copy with no state, CenterPoint's deck naming no state
 
 ## evergy (1)
 
@@ -74,7 +81,7 @@ Each line is a rule as its basis words it, with the number of rows it settles. N
 
 # The dropped side: sentences settled as Known limits
 
-From `docs/state/c940/settled_dropped.csv`: 12 dropped sentences settled by hand as a listed kind, 0 others. A sentence here was rightly a row, or its figure is one the reading should have kept; a blind read marks it a Known limit.
+From `docs/state/c940/settled_dropped.csv`: 12 dropped sentences settled by hand as Known limits, 0 others. A sentence here was rightly a row, or its figure is one the reading should have kept; a blind read marks it a Known limit.
 
 ## cenhud (9)
 

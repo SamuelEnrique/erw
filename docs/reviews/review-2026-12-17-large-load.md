@@ -37,6 +37,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 05:33 UTC
+
+- **C940-647, the listed-kinds digest mended to read every hand-settled basis (`runs/c940/probe_ids/listed_kinds_digest.py`, `runs/c940/probe_ids/listed_kinds_digest.out`): no verdict changed.**
+  - Eye read 381's first pass missed FirstEnergy's 14,365 MW (C940-646), whose basis begins "listed since C940-297:", a form the digest's match ("listed:" or "listed (...):") left out. Four other hand-settled Known limits were left out the same way: the blind second read of eye read 100 (C940-301), whose basis names its rule after its first colon without the word "listed" ("WEC's Microsoft 500 MW, DTE's 3-4 GW, WEC Energy Group's Port Washington copy with no state, CenterPoint's deck naming no state").
+  - The digest now takes the rule from any basis settled by hand, after "listed" in any of its forms or after the first colon: 81 of 81 hand-settled Known limits on the kept side (76 before), and 12 of 12 on the dropped side, as before. The new lines: FirstEnergy, "a figure after a legend of two stage labels is not stated (FirstEnergy's 14,365 MW, C940-72; the deck's bars say pipeline)"; WEC Energy Group 2, CenterPoint 1 and DTE 1, the rule of eye read 100. The 50 Known limits settled by eye reads alone are still only counted.
+
 ## 05:32 UTC
 
 - **C940-646, eye read 381, drawn with `--fewest` (table138, seed 94381; `runs/c940/eye381/`), both sides read blind (`close.out`): no change.** The digest was read, then all 60 kept rows in full (46 of companies with a listed limit; three DTE rows the print cut short read from the extract) and the 4 dropped sentences of PSEG and PG&E in full.

@@ -40,22 +40,38 @@ def first_clause(rule):
     return rule[:cut].rstrip(" ,.")
 
 
+def rule_of(basis):
+    """The rule a hand-settled basis words, or None for a basis not settled by hand.
+
+    Since C940-647 every form is read: "listed: ...", "listed (C940-316): ...", "listed since
+    C940-297: ...", "listed, and Q7's default (a Known limit): ..." and a basis that names the rule
+    after its first colon without the word "listed" (the blind second read of eye read 100).
+    Before, only the first two forms were matched, and FirstEnergy's 14,365 MW, listed since
+    C940-297, was left off the sheet (eye read 381, C940-646).
+    """
+    basis = re.sub(r"\s+", " ", basis).strip()
+    if not basis.startswith("settled by hand: "):
+        return None
+    text = basis[len("settled by hand: "):]
+    m = re.match(r"listed(?: \([^)]*\))?: (.*)", text) or re.match(r"[^:]*?: (.*)", text)
+    return first_clause(m.group(1) if m else text)
+
+
 by_slug = collections.defaultdict(collections.Counter)
 other = collections.Counter()
 for r in rows:
     if r["verdict"] != "known limits":
         continue
-    basis = re.sub(r"\s+", " ", r["basis"]).strip()
-    m = re.match(r"settled by hand: listed(?: \([^)]*\))?: (.*)", basis)
-    if not m:
-        other["by eye reads" if not basis.startswith("settled by hand") else "by hand, not a listed kind"] += 1
+    rule = rule_of(r["basis"])
+    if rule is None:
+        other["by eye reads"] += 1
         continue
-    by_slug[r["slug"]][first_clause(m.group(1))] += 1
+    by_slug[r["slug"]][rule] += 1
 
 total_listed = sum(sum(c.values()) for c in by_slug.values())
 print("# Listed kinds of Known limit, by company")
 print()
-print(f"From `{path}`: {total_listed} Known limits settled by hand as a listed kind, "
+print(f"From `{path}`: {total_listed} Known limits settled by hand, each with the rule its basis words, "
       f"{sum(other.values())} others ({', '.join(f'{k} {v}' for k, v in sorted(other.items()))}).")
 print("Each line is a rule as its basis words it, with the number of rows it settles. No row is listed; a rule names its examples as its basis does.")
 print()
@@ -73,16 +89,16 @@ d_other = 0
 for r in dropped:
     if r["verdict"] != "known limits":
         continue
-    m = re.match(r"settled by hand: listed(?: \([^)]*\))?(?:, and [^:]*)?: (.*)", re.sub(r"\s+", " ", r["basis"]).strip())
-    if not m:
+    rule = rule_of(r["basis"])
+    if rule is None:
         d_other += 1
         continue
-    d_by_slug[r["slug"]][first_clause(m.group(1))] += 1
+    d_by_slug[r["slug"]][rule] += 1
 
 print("# The dropped side: sentences settled as Known limits")
 print()
 print(f"From `{dropped_path}`: {sum(sum(c.values()) for c in d_by_slug.values())} dropped sentences settled "
-      f"by hand as a listed kind, {d_other} others. A sentence here was rightly a row, or its figure is "
+      f"by hand as Known limits, {d_other} others. A sentence here was rightly a row, or its figure is "
       "one the reading should have kept; a blind read marks it a Known limit.")
 print()
 for slug in sorted(d_by_slug, key=lambda s: -sum(d_by_slug[s].values())):
