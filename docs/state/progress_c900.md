@@ -393,6 +393,7 @@ His words: "We were not selected to SCV. We do not need the freeze anymore. We c
 - 18:32 The Thesis Builder's checks passed (run 50355919553, 18:25); its merge job reruns the suite since GitHub's daily pushed to main at 18:20 (8c87f0873, 0c836f204). **AF12's second gate passed** on `49b2aeaf9` (suite 14,839 OK, 675 skipped; check_values with the 7 floors, cv_diff 0; routes, cross-checks so far). The data machine's daily took the data lock at 17:44.
 - 18:58 **The Thesis Builder landed** (AF1, AF2, AF3, AF6): merge `02ad7fd77` at 18:53 (run 50355919553; its merge job reran the suite after GitHub's daily push), Vercel success 18:57, `c900-after-land47` against `c900-before-land47`: 29 pages, **0 differences**. **Migration 043 applied** (`apply.py --only 043`, Postgres connection): thesis_list now counts the Companies tab; of 63 finished runs 1 counts 0 (55 before). **AF12 pushed** 18:57 as task/c900-land-48 (erw-land8 on the gated head 49b2aeaf9 with main merged: its 3 files only; before snapshot `c900-before-land48`). AF5's second gate in its suite since 18:34.
 - 19:23 **AF5's second gate passed** every step on `c14e2fbd` (task/c900-land-49 with main merged; suite 14,841 OK, 675 skipped; check_values with the 7 floors, cv_diff 0; hand checks routes, cross-checks, CSP 0; lock released 19:22); its worktree removed. Push after AF12 deploys. AF12 in GitHub's checks (run 50366132139).
+- 19:30 **AF12 landed**: merge `7d15909fa` at 19:26 (run 50366132139), Vercel success 19:29, `c900-after-land48` against `c900-before-land48`: **0 differences**. **AF5 pushed** 19:30 as task/c900-land-49 (erw-land7 on the gated head c14e2fbd with main merged: its 8 files only; check_spec current; tests 59 pass; before snapshot `c900-before-land49`). Then the last landing: the review page, from main.
 
 ## If this window stops here (kept current)
 
@@ -402,6 +403,6 @@ Samuel's word of 18 December 2026, 02:42 PST governs (links end, freezes end, la
 3. C940-104 landed (7056f6d9b, 0 differences). Tell chain 940. Never push the history branch task/c900-land-44 (it carries the internal file).
 4. AF4 landed (e5c15fea0, 0 differences).
 5. AF1+AF2+AF3+AF6 landed (02ad7fd77, 0 differences); migration 043 applied. After it deploys: apply.py --only 043 (window 1 applies migrations, as 042 says).
-6. AF12: pushed 18:57 as task/c900-land-48; at merge and Vercel success take c900-after-land48, compare. AF5: gate passed on c14e2fbd (erw-land7 on task/c900-land-49); push after AF12 deploys. Held: AF14, AF10, AF11, AF13, AF15 (Part 2, 21 December); AF7, AF8 (Samuel's yes); Part 1's six questions; chain 940's Q1 to Q7.
+6. AF12 landed (7d15909fa, 0 differences). AF5 pushed 19:30 as task/c900-land-49; at merge and Vercel success take c900-after-land49, compare. AF5: gate passed on c14e2fbd (erw-land7 on task/c900-land-49); push after AF12 deploys. Held: AF14, AF10, AF11, AF13, AF15 (Part 2, 21 December); AF7, AF8 (Samuel's yes); Part 1's six questions; chain 940's Q1 to Q7.
 7. IEA prune after the data machine's 18 December run (17:00 UTC): rerun runs/c900/sources_diff.py first.
 8. End: docs/reviews/review-2026-12-18-landed.md in full, land it, stop.
