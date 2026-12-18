@@ -37,6 +37,10 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 05:00 UTC
+
+- **C940-630, quote probe over C940-617 to C940-629 (`runs/c940/probe_ids/review_quotes.py --first 617 --last 629`, `runs/c940/probe_ids/review_quotes_617_629.out`): nothing to mend.** Of the 155 double-quoted strings of 8 characters or more in these items, all 155 are found in the extract's sentences and contexts. Two quotes were mended before their items were committed, each found missing by a check against the eye read's print: C940-621's Oncor quote ("approximately 27 GW of base load") and C940-622's ITC quote ("completed to support 300 megawatts", where a typed escape had landed as text); C940-625's and C940-629's quotes of slide text were rewritten with "..." where the slide's words are interleaved.
+
 ## 04:59 UTC
 
 - **C940-629, eye read 369, drawn with `--fewest` (table138, seed 94369; `runs/c940/eye369/`), both sides read blind (`close.out`): no change; one first-pass slip.**
