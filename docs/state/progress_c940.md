@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 06:30 UTC: landing row C940-100 requested (C940-685 to C940-696, at 645c71f76 or later): merge up to date, 363 chain tests, 137 landing tests with the row, 6,561 branch files with no em dash and none under site/. If this window stops here: the row stands; next `bash runs/c940/eye_draw.sh 418 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `kl` next.
 - 06:29 UTC: C940-696: quote probe over C940-685 to 695, 164 quotes, 161 found, the 3 others document names; no change. If this window stops here: as at C940-99's row; next `bash runs/c940/eye_draw.sh 418 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `kl` next; then landing row C940-100 for C940-685 to the last item.
 - 06:28 UTC: C940-695: eye read 417 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: as at C940-99's row; next `bash runs/c940/eye_draw.sh 418 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `kl` next.
 - 06:28 UTC: C940-694: eye read 416 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: as at C940-99's row; next `bash runs/c940/eye_draw.sh 417 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `kk` next.
