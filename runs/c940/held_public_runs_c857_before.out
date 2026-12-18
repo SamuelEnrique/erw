@@ -1,0 +1,25 @@
+held_public: the public files read (3590)
+held_public: 3590 public files read; 167 tables held or internal, 146 read here, 21 not read (too large, or public by another table); 22 finds
+NEW   runs/c940/parte/held_rows.csv | large_load_statements (internal) | named 1 | # Chain 940, Part E: load figures in the commission documents the ERW holds (warehouse/raw/large_load_statements/W3/text on the data machine), read by runs/c925
+NEW   runs/c940/parte/held_rows_next.csv | large_load_statements (internal) | named 1 | # Chain 940, Part E: load figures in the commission documents the ERW holds (warehouse/raw/large_load_statements/W3/text on the data machine), read by runs/c925
+NEW   runs/c940/parte/new_facts.csv | large_load_statements (internal) | named 1 | # Chain 940, Part E (session 26017): load figures read by eye from the Pennsylvania PUC's docket M-2025-3054271 documents the ERW holds (warehouse/raw/large_loa
+NEW   runs/c940/preview119/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/preview124/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/preview115/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/preview116/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/preview125/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/preview128/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/preview123/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/preview121/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/preview117/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/preview114/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/preview113/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/held/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/preview122/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/preview120/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/preview138/part_e_commission_facts.csv | large_load_statements (internal) | rows 78 | llstmt:0470dd02c2c3c88a
+NEW   runs/c940/parte/commission_facts_table10.csv | large_load_statements (internal) | rows 39 | llstmt:0470dd02c2c3c88a
+known the live set | api_cost_ledger (internal) | loaded 1 | warehouse/supabase/live_set.yaml
+known the live set | ferc_eqr_contracts (internal) | loaded 1 | warehouse/supabase/live_set.yaml
+known the live set | price_board_carbon (internal) | loaded 1 | warehouse/supabase/live_set.yaml
+held_public: 19 new: a held, internal or paused table's figures in a public place; nothing may be published until they are out
