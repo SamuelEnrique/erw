@@ -82,6 +82,7 @@ pv = _load("erw_thesis_providers", os.path.join(HERE, "providers.py"))   # sessi
 sr = _load("erw_thesis_series", os.path.join(HERE, "series.py"))     # session 169: the real series a trend is drawn with
 ev = _load("erw_thesis_events", os.path.join(HERE, "events.py"))     # chain 845: the year's events, found before the writer
 ft = _load("erw_thesis_fit", os.path.join(HERE, "fit.py"))          # chain 905: the niche's own series, checked before the writer
+el = _load("erw_thesis_empty_lines", os.path.join(HERE, "empty_lines.py"))   # chain 950: the lines that say nothing, taken out in code
 import iso_prices as ip  # noqa: E402
 
 TABLE_DIR = None                # --in-dir: read the warehouse's tables from another folder (a working copy has few of them)
@@ -5454,6 +5455,10 @@ def market_report(niche, stage, geography, r, m1, m2, series, series_ids, facts,
               "incumbents": {"fact": gone_from_lead(named_have_rows(F(T(w.get("incumbents", "") or m2["incumbents"]["fact"], inc_ids or m2["incumbents"]["fact_sources"], "incumbents fact")), players, log), players, log), "players": players},
               "risks": risks, "policy": policy, "timing": timing, "open_questions": questions,
               "connector_tabs": {"note": CONNECTOR_NOTE, "columns": CONNECTOR_TABS}}
+    # chain 950 (mend 2 of docs/reviews/thesis-diagnosis-2026-12-17.md: a line that says nothing was named in 62 of chain
+    # 930's 64 verdicts and held the score down in 46): a lead that only counts its table, a Policy line with no link to
+    # the niche and a second telling of one act are taken out here, before the references are read off the report
+    report, _, _ = el.take_out(report, {s["id"]: s["url"] for s in r.sources.values()}, log)
     by_id = {s["id"]: s for s in r.sources.values()}
     erw = {e["id"]: e for e in r.erw}
     # chain 845 (both readers of nuclear try 5: "64 sources cited" over eleven references no line cites, three of them
