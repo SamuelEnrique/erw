@@ -41,7 +41,7 @@ Every figure here is counted again from CSV files by `runs/c940/review_counts.py
 
 - **C940-436, eye read 194 (table138, seed 94194; `runs/c940/eye194/`), both sides read blind (`close.out`): no change.**
   - Kept, first pass: 60 of 60 as settled, no difference. After the full read: 48 right, 6 Known limits, 6 not sure (Q4 6). The 6 Known limits are each listed: WEC's copies with no state (Port Washington, Cloverleaf, the 2.6 GW of 1 June 2026); a NorthWestern slide with no state; Oncor's slide of 6 August 2024 (its 25 GW); Oncor's "approximately 27 gigawatts of base load" read asked (6 August 2026).
-  - Dropped, read blind: 59 of 60 as settled; the difference mine. Fortis's report of 6 May 2026 that at ITC "the substation was completed to support 300 megawatts ("MW") of load growth" is ITC's, a sister company that files its own reports: Q7's default, a Known limit, settled so since C940-215 ("substation of 300 MW"). I took it for TEP's ~300 MW agreement, the settled exception, which it is not. After the full read: 59 right and 1 Known limit, this one.
+  - Dropped, read blind: 59 of 60 as settled; the difference mine. Fortis's report of 6 May 2026 that at ITC "the substation was completed to support 300 megawatts ("MW") of load growth" is ITC's, a sister company that files its own reports: Q7's default, a Known limit, settled so by hand with ITC's other figures ("substation of 300 MW"; C940-194, C940-215). I took it for TEP's ~300 MW agreement, the settled exception, which it is not. After the full read: 59 right and 1 Known limit, this one.
   - Settled, unchanged: 751 rows, 575 right, 129 Known limits, 47 not sure; dropped, 607 sentences in 9,916 reads.
 
 ## 00:21 UTC
