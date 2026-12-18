@@ -940,6 +940,8 @@ eye509: kept rows right,44 of 60,"runs/c940/eye509/kept_60.csv, verdict == right
 eye509: dropped sentences right,60 of 60,"runs/c940/eye509/dropped_60.csv, verdict == right, of those judged"
 eye51: kept rows right,55 of 60,"runs/c940/eye51/kept_60.csv, verdict == right, of those judged"
 eye51: dropped sentences right,60 of 60,"runs/c940/eye51/dropped_60.csv, verdict == right, of those judged"
+eye510: kept rows right,41 of 60,"runs/c940/eye510/kept_60.csv, verdict == right, of those judged"
+eye510: dropped sentences right,60 of 60,"runs/c940/eye510/dropped_60.csv, verdict == right, of those judged"
 eye52: kept rows right,49 of 60,"runs/c940/eye52/kept_60.csv, verdict == right, of those judged"
 eye52: dropped sentences right,60 of 60,"runs/c940/eye52/dropped_60.csv, verdict == right, of those judged"
 eye53: kept rows right,56 of 60,"runs/c940/eye53/kept_60.csv, verdict == right, of those judged"
