@@ -343,6 +343,7 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
 - 01:22 No row to land; waiting.
 - 01:53 **The IEA row, read only again** (`runs/c900/sources_diff.py` against main's sources.csv of 0ea22b88e, GitHub's daily of 17 December): Supabase 777 rows, the CSV 776; the one difference is the IEA row; rows whose values differ: **0** (the ~20 `last_seen` differences are gone: GitHub's daily load of 17 December wrote them); `--prune` would delete nothing else (0 rows, 0 headers of the 599 tables outside the live set). So Samuel's condition (3)(a) holds. But `load.py --prune --dry-run` from the main checkout refuses (exit 1, `runs/c900/load_dry_1218.out`): main's coverage.csv now describes the runner's tables of 17 December, and this machine's tables are of 16 December (its run of 17 December missed the lock), 72 tables differ in rows or run. The prune deletes the source only inside a full load (not with `--only`), and a full load from here would put older copies over the runner's newer ones, so nothing was run. Plan unchanged: right after the data machine's run of 18 December (its coverage then describes its tables), rerun the comparison, and if it still shows only the IEA row, `load.py --prune` under the data lock with snapshots.
 - 02:23 No row to land; waiting.
+- 02:53 No row to land; waiting.
 
 ## To finish (15 December, 19:55 UTC, if this window stops)
 
