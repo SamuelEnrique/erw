@@ -37,6 +37,16 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 05:52 UTC
+
+- **C940-663, each entry of the digest's lists names its form, filer and state as read (`runs/c940/probe_ids/listed_kinds_digest.py`, `runs/c940/probe_ids/listed_kinds_digest.out`): no verdict changed.**
+  - Eye read 392 found that a figure and a filing date do not part two filings of one day (C940-662). A count over the 751 settled rows, grouped by company, figure as written, date and form, found six groups that hold rows settled differently, and the filer and the state as read part every one:
+    - Black Hills's 3 GW of 5 November 2025: with WY a Known limit, with no state right;
+    - the merger deck's "130+ GW" of 18 May 2026: Dominion's copy with VA a Known limit, its copy with no state right; NextEra's copy filed for Florida Power & Light a Known limit, NextEra Energy's own right;
+    - Sempra's 137 gigawatts of 25 February 2025: Sempra's filing with no state a Known limit, Oncor's with TX right;
+    - the 2.2 GWs of WEC's 10-Qs of 4 August and 30 October 2026: WEC Energy Group's with no state a Known limit, Wisconsin Electric's with WI right.
+  - So each covers entry and each entry of the eye reads' list now reads, for instance, "1.2 GW (2024-08-01 10-Q, AES Corp, no state)", which leaves out AES's 8-K of that day. Still no event id is printed.
+
 ## 05:51 UTC
 
 - **C940-662, eye read 392, drawn with `--fewest` (table138, seed 94392; `runs/c940/eye392/`), both sides read blind (`close.out`): no change.** The digest's four parts were read, then all 60 kept rows in full (48 of companies with a listed limit) and the 3 dropped sentences of Central Hudson (Fortis) and PG&E in full.

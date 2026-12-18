@@ -62,16 +62,19 @@ def rule_of(basis):
 
 
 table_path = "runs/c940/table138/large_load_utility_filings.csv"
-written = {}
+written, form_of = {}, {}
 with open(table_path, encoding="utf-8") as fh:
     for t in csv.DictReader(line for line in fh if not line.startswith("#")):
         written[t["event_id"]] = (t["x_value_as_written"] + " " + t["x_unit_as_written"]).strip()
+        # since C940-663: the form, the filer and the state as read part the rows of one day that share
+        # a figure (AES's 8-K and 10-Q of 1 August 2024; WEC Energy Group's and Wisconsin Electric's 10-Qs)
+        form_of[t["event_id"]] = f"{t['x_form']}, {t['parties']}, {t['x_state'] or 'no state'}"
 covers = collections.defaultdict(list)
 
 
 def cover(slug, rule, r):
     """Since C940-654: the figure as written and the filing date of each row a rule settles."""
-    covers[(slug, rule)].append(f"{written.get(r['event_id'], r['mw'] + ' MW')} ({r['filed']})")
+    covers[(slug, rule)].append(f"{written.get(r['event_id'], r['mw'] + ' MW')} ({r['filed']} {form_of.get(r['event_id'], '')})")
 
 
 def covers_line(slug, rule):
@@ -142,7 +145,7 @@ for r in rows:
             or re.search(r"(?<![\d.,$])" + re.escape(number) + r"(?![\d.,])", text)
         i = m.start() if m else -1
         window = text[max(0, i - 90):i + len(number) + 40].strip() if i >= 0 else text[:120]
-        by_eye[r["slug"]].append((r["filed"], figure, window))
+        by_eye[r["slug"]].append((r["filed"] + " " + form_of.get(r["event_id"], ""), figure, window))
 print("# Known limits settled by eye reads alone, by company")
 print()
 print(f"{sum(len(v) for v in by_eye.values())} rows whose basis is the eye reads' agreement, with no rule "
