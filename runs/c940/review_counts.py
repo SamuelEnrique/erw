@@ -115,8 +115,9 @@ def main():
     sites = rows(os.path.join(STATE, "part_e_sites.csv"))
     for k, v in sorted(collections.Counter(s["decision"].split(";")[0] for s in sites).items()):
         add(f"Part E: commissions, {k}", v, "docs/state/c940/part_e_sites.csv decision")
-    cf = rows(os.path.join(STATE, "part_e_commission_facts.csv"))
-    add("Part E: commission figures", len(cf), "rows of docs/state/c940/part_e_commission_facts.csv")
+    # moved out of git on 18 December (chain 900's held_public find): it quotes the internal large-load table
+    cf = rows(os.path.join(os.path.dirname(os.path.abspath(__file__)), "held", "part_e_commission_facts.csv"))
+    add("Part E: commission figures", len(cf), "rows of runs/c940/held/part_e_commission_facts.csv (untracked)")
     for k, v in sorted(collections.Counter(c["state"] for c in cf).items()):
         add(f"Part E: commission figures, {k}", v, "by state")
     for k, v in sorted(collections.Counter(c["result"] for c in cf).items()):

@@ -1172,7 +1172,7 @@ Part D: parents whose first figure is of 2026,6,docs/state/c940/part_d_first.csv
 "Part E: commissions, read",13,docs/state/c940/part_e_sites.csv decision
 "Part E: commissions, read from held documents",5,docs/state/c940/part_e_sites.csv decision
 "Part E: commissions, read from held rows",1,docs/state/c940/part_e_sites.csv decision
-Part E: commission figures,93,rows of docs/state/c940/part_e_commission_facts.csv
+Part E: commission figures,93,rows of runs/c940/held/part_e_commission_facts.csv (untracked)
 "Part E: commission figures, CA",1,by state
 "Part E: commission figures, CO",1,by state
 "Part E: commission figures, GA",16,by state
