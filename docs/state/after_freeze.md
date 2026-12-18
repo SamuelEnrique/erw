@@ -5,6 +5,8 @@ The freeze of chain 825's file stands until the end of 20 December 2026 (UTC): n
 or `site/lib/chat/`. What needs one of them is written here, one row each, and made after the freeze ends. No machine
 writes a waiver. Started by lab-desktop window 2 (chain 825), 10 December 2026.
 
+**The freeze ended on Samuel's word of 18 December 2026, 02:42 PST:** "We were not selected to SCV. We do not need the freeze anymore. We can land everything we've built. The links that we sent to the review committee should become obsolete (stop working)." From 18 December the files above may change. The rows below are made one landing at a time, in the order of `docs/reviews/after-freeze-plan-2026-12-17.md` (chain 945); AF7 and AF8 still wait for his yes, as that plan says.
+
 | # | Frozen file | The change | Why | From | State |
 |---|---|---|---|---|---|
 | AF1 | `site/lib/thesis/showcase.ts` | `SHOWCASE` loses its three `internalOnly` entries (`20261206T234951Z-b8277f`, `20261206T235016Z-0dab26`, `20261205T100847Z-aaea5a`), so the internal view's "Finished reports" lists none; a report is added back only when it clears the bar (7 of 10 from two fresh readers, twice) | No report has cleared the bar (best 6 of 10); the first of the three stands on the reactor table row 57 corrects. A reviewer already sees none (`showcaseFor(true)` is empty); this is the internal view, which Samuel uses on 11 December | the laptop's row FV1 for window 2 | waits for 21 December; until then `docs/reviews/accelerator-2026-12-10/friday.md` tells Samuel not to open them |
