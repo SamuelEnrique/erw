@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 06:08 UTC: C940-678: eye read 403 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: as at C940-676; next `bash runs/c940/eye_draw.sh 404 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `jx` next.
 - 06:07 UTC: C940-677: eye read 402 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: as at C940-676; next `bash runs/c940/eye_draw.sh 403 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `jw` next.
 - 06:06 UTC: C940-676: the digest's dropped list names dates and documents. If this window stops here: as at the C940-98 row; next `bash runs/c940/eye_draw.sh 402 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `jv` next; read all five parts of the digest, then every kept row and listed dropped sentence in full, then `eye_keys.py`, then both first passes; never look up a settled verdict before the blind file is written.
 - 06:05 UTC: C940-674: eye read 401, kept 59/60 (the lookup's substring match), dropped 60/60 with D44 not blind; C940-675: the lookup matches keys at entry starts. If this window stops here: as at the C940-98 row; next C940-676 gives the digest's dropped list its dates and documents; then `bash runs/c940/eye_draw.sh 402 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `jv` next; never look up a settled verdict before the blind file is written.
