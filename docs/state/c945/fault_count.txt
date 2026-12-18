@@ -1,0 +1,73 @@
+verdicts in the folder 64 | coded 64 | faults 1894 | quotes not found 0
+verdicts with no fault coded: []
+tries with verdicts 32
+verdicts with two scores coded: {}
+code | verdicts of 64 | verdicts where it held the score down | tries | faults in all
+OTHER      63  25  32  241
+FILLER     62  46  31  134
+PLAYERS    62  32  32   91
+EVENT      61  32  32  224
+WORDS      61   8  32  146
+MISREAD    60  22  32  160
+OWNER      58  44  30  119
+CAPITAL    57  29  29   95
+LAW        57  16  31  114
+MEASURE    55  28  30   66
+ROUND      54  33  30  114
+BASE       53  15  28   93
+NOTABLE    45  27  24   64
+ANSWERED   43  16  25   59
+SCOPE      40   8  22   68
+REPEAT     40   4  25   49
+STALE      35  12  21   57
+share of verdicts naming each code: uranium try 3 | all other verdicts
+OTHER     2 of 2 | 98%
+FILLER    0 of 2 | 100%
+PLAYERS   2 of 2 | 97%
+EVENT     2 of 2 | 95%
+WORDS     2 of 2 | 95%
+MISREAD   2 of 2 | 94%
+OWNER     2 of 2 | 90%
+CAPITAL   2 of 2 | 89%
+LAW       2 of 2 | 89%
+MEASURE   1 of 2 | 87%
+ROUND     2 of 2 | 84%
+BASE      2 of 2 | 82%
+NOTABLE   2 of 2 | 69%
+ANSWERED  1 of 2 | 68%
+SCOPE     2 of 2 | 61%
+REPEAT    1 of 2 | 63%
+STALE     0 of 2 | 56%
+scores by try
+curt_try1        3 and 3    faults  65 held down by ANSWERED, EVENT, FILLER, LAW, MEASURE, MISREAD, OTHER, OWNER, PLAYERS, ROUND, SCOPE
+curt_try2        5 and 5    faults  66 held down by CAPITAL, FILLER, MEASURE, MISREAD, NOTABLE, OTHER, OWNER, PLAYERS, ROUND, SCOPE
+curt_try3        4 and 4    faults  55 held down by BASE, CAPITAL, EVENT, FILLER, MEASURE, NOTABLE, OTHER, OWNER, PLAYERS
+curt_try4        5 and 5    faults  67 held down by CAPITAL, EVENT, FILLER, MEASURE, NOTABLE, OTHER, OWNER, PLAYERS
+curt_try5        4 and 4    faults  64 held down by CAPITAL, FILLER, MEASURE, NOTABLE, OTHER, OWNER, PLAYERS, ROUND
+ev_try2          5 and 5    faults  60 held down by CAPITAL, EVENT, FILLER, MEASURE, NOTABLE, OTHER, OWNER, PLAYERS, ROUND, STALE
+ev_try3          5 and 5    faults  56 held down by CAPITAL, EVENT, LAW, NOTABLE, OWNER, PLAYERS, ROUND, STALE
+ev_try4          5 and 5    faults  58 held down by ANSWERED, BASE, CAPITAL, EVENT, FILLER, LAW, MEASURE, MISREAD, NOTABLE, OTHER, OWNER, PLAYERS, ROUND, STALE
+ev_try5          5 and 5    faults  65 held down by ANSWERED, CAPITAL, EVENT, MEASURE, MISREAD, NOTABLE, OTHER, OWNER, PLAYERS, ROUND, WORDS
+geo_try2         6 and 6    faults  65 held down by ANSWERED, EVENT, FILLER, MEASURE, OWNER, ROUND
+geo_try3         6 and 6    faults  57 held down by BASE, EVENT, FILLER, MEASURE, OTHER, OWNER, PLAYERS, ROUND, WORDS
+geo_try4         6 and 6    faults  63 held down by EVENT, FILLER, REPEAT
+geo_try5         4 and 4    faults  66 held down by ANSWERED, EVENT, FILLER, LAW, OTHER, OWNER, PLAYERS, ROUND
+lng_try1         4 and 4    faults  81 held down by ANSWERED, EVENT, FILLER, LAW, MEASURE, MISREAD, OTHER, OWNER, PLAYERS, ROUND, WORDS
+lng_try2         6 and 7    faults  65 held down by BASE, EVENT, FILLER, MEASURE, MISREAD, NOTABLE, OWNER
+lng_try3         6 and 6    faults  75 held down by CAPITAL, FILLER, MISREAD, PLAYERS, WORDS
+lng_try4         6 and 6    faults  74 held down by BASE, CAPITAL, EVENT, FILLER, LAW, MEASURE, OTHER
+lng_try5         6 and 6    faults  61 held down by ANSWERED, BASE, EVENT, FILLER, PLAYERS, ROUND, STALE, WORDS
+pellets_try2     5 and 4    faults  66 held down by ANSWERED, BASE, CAPITAL, EVENT, FILLER, LAW, MEASURE, MISREAD, NOTABLE, OTHER, OWNER, PLAYERS, REPEAT, STALE
+queue_try2       4 and 4    faults  41 held down by BASE, FILLER, MEASURE, MISREAD, OTHER, OWNER, PLAYERS, SCOPE, STALE
+queue_try3       5 and 5    faults  36 held down by FILLER, MEASURE, MISREAD, OWNER, ROUND
+rng_try2         6 and 6    faults  45 held down by CAPITAL, NOTABLE, OWNER, ROUND
+rng_try3         5 and 6    faults  49 held down by ANSWERED, LAW, MISREAD, NOTABLE
+rng_try4         6 and 6    faults  62 held down by CAPITAL, MISREAD, OWNER, ROUND, STALE
+rng_try5         5 and 6    faults  64 held down by ANSWERED, BASE, CAPITAL, EVENT, FILLER, LAW, MEASURE, MISREAD, NOTABLE, OTHER, OWNER, ROUND, WORDS
+tc_try1          3 and 4    faults  52 held down by CAPITAL, EVENT, FILLER, MISREAD, OWNER, PLAYERS, ROUND
+tc_try2          5 and 5    faults  50 held down by EVENT, FILLER, LAW, OTHER
+tc_try3          5 and 5    faults  48 held down by CAPITAL, FILLER, OTHER, OWNER, PLAYERS, ROUND
+tc_try4          6 and 6    faults  39 held down by CAPITAL, FILLER, OWNER, REPEAT, ROUND, SCOPE, WORDS
+tc_try5          6 and 6    faults  44 held down by BASE, CAPITAL, FILLER, MISREAD
+uranium_try2     5 and 6    faults  74 held down by ANSWERED, BASE, CAPITAL, EVENT, FILLER, MEASURE, MISREAD, NOTABLE, OWNER, PLAYERS, ROUND, STALE
+uranium_try3     7 and 7    faults  61 held down by CAPITAL, EVENT, MISREAD, NOTABLE, OTHER, PLAYERS, ROUND
