@@ -61,6 +61,25 @@ def rule_of(basis):
     return first_clause(m.group(1) if m else text)
 
 
+table_path = "runs/c940/table138/large_load_utility_filings.csv"
+written = {}
+with open(table_path, encoding="utf-8") as fh:
+    for t in csv.DictReader(line for line in fh if not line.startswith("#")):
+        written[t["event_id"]] = (t["x_value_as_written"] + " " + t["x_unit_as_written"]).strip()
+covers = collections.defaultdict(list)
+
+
+def cover(slug, rule, r):
+    """Since C940-654: the figure as written and the filing date of each row a rule settles."""
+    covers[(slug, rule)].append(f"{written.get(r['event_id'], r['mw'] + ' MW')} ({r['filed']})")
+
+
+def covers_line(slug, rule):
+    c = collections.Counter(covers[(slug, rule)])
+    items = sorted(c, key=lambda s: (s.split(" (")[-1], s))
+    return "  - covers: " + "; ".join(f"{s} x{c[s]}" if c[s] > 1 else s for s in items)
+
+
 by_slug = collections.defaultdict(collections.Counter)
 other = collections.Counter()
 for r in rows:
@@ -71,6 +90,7 @@ for r in rows:
         other["by eye reads"] += 1
         continue
     by_slug[r["slug"]][rule] += 1
+    cover(r["slug"], rule, r)
 
 total_listed = sum(sum(c.values()) for c in by_slug.values())
 print("# Listed kinds of Known limit, by company")
@@ -78,6 +98,8 @@ print()
 print(f"From `{path}`: {total_listed} Known limits settled by hand, each with the rule its basis words, "
       f"{sum(other.values())} others ({', '.join(f'{k} {v}' for k, v in sorted(other.items()))}).")
 print("Each line is a rule as its basis words it, with the number of rows it settles. No row is listed; a rule names its examples as its basis does.")
+print("Since C940-654 each rule is followed by the figures it covers, as written, with the filing date: "
+      "a figure of the same deck that is not among them is read for itself (eye read 386 stretched two rules).")
 print()
 for slug in sorted(by_slug, key=lambda s: -sum(by_slug[s].values())):
     c = by_slug[slug]
@@ -85,6 +107,7 @@ for slug in sorted(by_slug, key=lambda s: -sum(by_slug[s].values())):
     print()
     for rule, k in c.most_common():
         print(f"- {k}: {rule}")
+        print(covers_line(slug, rule))
     print()
 
 dropped = list(csv.DictReader(open(dropped_path, encoding="utf-8")))
@@ -118,7 +141,9 @@ by_verdict = {"right": collections.defaultdict(collections.Counter),
 for r in rows:
     basis = re.sub(r"\s+", " ", r["basis"]).strip()
     if r["verdict"] in by_verdict and basis.startswith("settled by hand: "):
-        by_verdict[r["verdict"]][r["slug"]][first_clause(basis[len("settled by hand: "):])] += 1
+        rule = first_clause(basis[len("settled by hand: "):])
+        by_verdict[r["verdict"]][r["slug"]][rule] += 1
+        cover(r["slug"], ("v", r["verdict"], rule), r)
 
 print("# Kept rows settled right or not sure by hand")
 print()
@@ -132,4 +157,6 @@ for verdict in ("right", "not sure"):
     for slug in sorted(groups, key=lambda s: -sum(groups[s].values())):
         for rule, k in groups[slug].most_common():
             print(f"- {slug}, {k}: {rule}")
+            if k <= 12:
+                print(covers_line(slug, ("v", verdict, rule)))
     print()

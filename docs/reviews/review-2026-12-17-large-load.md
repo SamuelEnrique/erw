@@ -37,6 +37,12 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 05:42 UTC
+
+- **C940-654, the digest prints under each rule the figures it covers (`runs/c940/probe_ids/listed_kinds_digest.py`, `runs/c940/probe_ids/listed_kinds_digest.out`): no verdict changed.**
+  - Eye read 386's first pass stretched two rules past the figures they settle (C940-653): WEC Energy Group's footnote rule, which covers "500 MW (2026-04-01); 1,300 MW (2026-11-06); 1,300 MW (2026-12-04); 3,200 MW (2026-12-04)" and not the same footnote's 400 MW, and Oncor's slide rule, which covers "2.6 GW (2024-04-02); 25 GW (2024-08-06); 5 GW (2026-11-05)" and not the 2 April 2024 slide's 26 GW. Each rule of the kept side, Known limit, right or not sure, is now followed by a line of the figures its rows give, as written with their unit, and the filing date (42 lines; a not sure rule of more than 12 rows, NorthWestern's Q4, keeps its count alone). Still no event id is printed.
+  - The first passes from eye read 387 read these lines: a figure of the same deck that is not on its rule's line is read for itself.
+
 ## 05:41 UTC
 
 - **C940-653, eye read 386, drawn with `--fewest` (table138, seed 94386; `runs/c940/eye386/`), both sides read blind (`close.out`): no change.** The digest was read, then all 60 kept rows in full (46 of companies with a listed limit) and the 3 dropped sentences of Central Hudson (Fortis) and PG&E in full.
