@@ -37,6 +37,13 @@
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
 
+## 06:06 UTC
+
+- **C940-676, the digest's dropped list names each sentence's filing date and document (`runs/c940/probe_ids/listed_kinds_digest.py`, `runs/c940/probe_ids/listed_kinds_digest.out`; before: `runs/c940/probe_ids/listed_kinds_digest_before_c676.out`): no verdict changed.**
+  - Each rule of the dropped side's list now carries a line "sentences in:" with the filing date and the document's file name of every sentence it covers: the 9 of Fortis (Central Hudson's CIK) in its MD&A exhibits and releases of 7 May 2025 to 3 November 2026; Con Edison's one, "2026-11-05 a3q2026earningsreleasepr.htm"; PG&E's one, "2025-04-24 q125earningspresentation.htm"; PSEG's one, "2025-08-05 d206274dex991.htm". The diff against the digest before adds these four lines and changes nothing else.
+  - The test is eye read 401's case (C940-674): its D44 is in Con Edison's release of 5 November 2026, the listed document, and its D8, the same bullets in the release of 6 August 2026 ("a2q2026earningsreleasepr.htm"), is in none. With the line, a blind read tells the two apart without a settled verdict.
+  - The 9 of Fortis read as Q7 gives: ITC's "up to 1,600 MW", its two phases of 800 MW, "another 1,600 MW" and the substation's 300 MW, and TEP's "full build at the initial site for a total of 600 MW" (in the release and in the MD&A of 1 August 2025) and its "500 MW to 700 MW at a second site".
+
 ## 06:05 UTC
 
 - **C940-675, the key lookup matches a key only where a list's entry starts (`runs/c940/probe_ids/eye_keys.py`): no verdict changed.** The lookup of C940-666 found a key anywhere in a part of the digest, so a key could stand inside a longer figure's entry: eye read 401's "4 GW (2026-11-05 8-K, Oncor Electric Delivery, TX)" was found inside "24 GW (2026-11-05 8-K, ...)" and "14 GW (2026-11-05 8-K, ...)" (C940-674). A key now matches only after "covers: ", after "; " in a covers list, or at the start of a list line.

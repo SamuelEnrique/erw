@@ -160,6 +160,7 @@ for slug in sorted(by_eye, key=lambda s: -len(by_eye[s])):
 
 dropped = list(csv.DictReader(open(dropped_path, encoding="utf-8")))
 d_by_slug = collections.defaultdict(collections.Counter)
+d_cover = collections.defaultdict(list)
 d_other = 0
 for r in dropped:
     if r["verdict"] != "known limits":
@@ -169,6 +170,9 @@ for r in dropped:
         d_other += 1
         continue
     d_by_slug[r["slug"]][rule] += 1
+    # since C940-676: each sentence's filing date and document, so a blind read of a dropped
+    # sentence can tell a listed copy from another copy of the same words (eye read 401's D8 and D44)
+    d_cover[(r["slug"], rule)].append(f"{r['filed']} {r['doc_url'].rsplit('/', 1)[-1]}")
 
 print("# The dropped side: sentences settled as Known limits")
 print()
@@ -182,6 +186,7 @@ for slug in sorted(d_by_slug, key=lambda s: -sum(d_by_slug[s].values())):
     print()
     for rule, k in c.most_common():
         print(f"- {k}: {rule}")
+        print("  - sentences in: " + "; ".join(sorted(d_cover[(slug, rule)])))
     print()
 
 by_verdict = {"right": collections.defaultdict(collections.Counter),
