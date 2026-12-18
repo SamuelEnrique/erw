@@ -3,7 +3,7 @@
 1. **Rows:** 988 in `large_load_utility_filings`, from SEC filings of 2022 to 2026.
    - 969 figures: asked 358, in study 45, under agreement 369, in service 27, not stated 170; and 19 "none named".
    - Written internal under the data lock at 21:44 UTC (table138, mend 138). Validator PASS. All 751 of the generic reader's rows found again in the filing's text.
-   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 573 right, 131 of a kind the Known limits list holds, 47 not sure (Q4 42, Q5 1, Q6 4; C940-377), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-665). Every sentence of the extract that gave no row has been read too, every figure left out of a sentence that gave a row (166: 159 rightly, 7 of listed kinds, C940-337 to C940-339), and every row of chain 900's readers at least once (C940-312, C940-313).
+   - Read by eye: all 751 of the generic reader's rows, 750 of them at least twice (the 751st, FirstEnergy's WV 6 GW, a row since mend 131, in eye reads 108 and 110): 573 right, 131 of a kind the Known limits list holds, 47 not sure (Q4 42, Q5 1, Q6 4; C940-377), none not right (`docs/state/c940/settled_verdicts.csv`, C940-297 to C940-666). Every sentence of the extract that gave no row has been read too, every figure left out of a sentence that gave a row (166: 159 rightly, 7 of listed kinds, C940-337 to C940-339), and every row of chain 900's readers at least once (C940-312, C940-313).
 2. **Utilities:** 52 parents on the list. 32 have rows (57 companies named); 19 name no large load with a figure; 1 not read.
 3. **MW by stage, three largest utilities** (by 2025 retail sales; each stage's latest filing, its largest single figure, never added):
    - **Duke:** under agreement 7,600 (5 May 2026: "economic development projects secured under Electric Service Agreements"); no other stage in its SEC filings.
@@ -36,6 +36,18 @@
    - (Q7) Fortis's 6-K of 1 August 2025 says of TEP's data-center customer: "Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW". TEP's own filings give its ~300 MW agreement but not the 600 MW. Fortis's filings are read for Central Hudson only. In all, 23 figures are left out on this ground (C940-215): for TEP also "500 MW to 700 MW at a second site"; for ITC, a transmission company, Big Cedar's 1,600 MW in two phases of 800 MW, "another 1,600 MW" for the Big Cedar Load Expansion (6 May 2026) and a substation "to support 300 megawatts" (March 2026). Big Cedar's load is that of IPL's customers there, which Alliant's own filings report (1.9 GW of agreements). Should a parent's figure for a company that files its own reports be taken, named to that company? Default: no; it is a Known limit (C940-194).
 
 Every figure here is counted again from CSV files by `runs/c940/review_counts.py`, into `docs/state/c940/review_counts.csv`. Internal only; nothing under `site/` changed; model spend USD 0. Quotations are the documents' words: footnote marks and bullet characters are left out, "..." marks words left out, and words in square brackets are the review's. Newest first.
+
+## 05:56 UTC
+
+- **C940-666, eye read 395, drawn with `--fewest` (table138, seed 94395; `runs/c940/eye395/`), both sides read blind (`close.out`): no change; and a lookup of each kept row's key on the digest's lists (`runs/c940/probe_ids/eye_keys.py`, `runs/c940/eye395/keys.out`).**
+  - The lookup prints each kept row's key, the same the digest prints since C940-663 (figure as written, filing date, form, filer, state as read), and the digest parts that hold it, or "on no list". It says where a key is listed, not the row's verdict. Run on eye read 394, it gives "K58 19 gigawatts (2026-11-05 8-K, Oncor Electric Delivery, TX) -> on no list", the row C940-665 marked a Known limit in error.
+  - Eye read 395 was read in full first: the digest's four parts, all 60 kept rows (45 of companies with a listed limit) and the 3 dropped sentences of Central Hudson (Fortis), PG&E and PSEG. The lookup was then run, and the first pass written.
+  - Kept, first pass: 60 of 60 as settled. 11 keys stand on a list:
+    - 9 Known limits: WEC Energy Group's footnote "Microsoft/SE WI 3,200 MW" (6 November and 4 December 2026), its "Adding 500 MW of new customer demand" (6 February 2026), and its Port Washington copies with no state, 3.5 GW (4 August 2025) and 1 GW (4 April 2025); CenterPoint's Batch Zero values "~4 GWs" (28 July 2026) and "~5 GWs" (27 October 2026); Oncor's 24 GW of base load (5 November 2026) and its slide's 25 GW (6 August 2024).
+    - 2 on the hand-settled list: CenterPoint Houston Electric's "expecting 8 gigawatts of data center load to be energized by 2029" (23 April 2026), right; AES's "310 MW of retail supply to support data centers throughout Ohio" (28 February 2025), not sure under Q6.
+  - After the full read: 49 right, 9 Known limits, 2 not sure (Q6 that row; Q4 NorthWestern's Sabey "Development Agreement" row of 9 September 2026).
+  - Dropped, read blind: 60 of 60 as settled; 59 right and 1 Known limit by Q7's default, Fortis's report of ITC's two phases of 800 MW (3 November 2026, the second now "an expected in-service date of 2029").
+  - Settled, unchanged: 751 rows, 573 right, 131 Known limits, 47 not sure; dropped, 607 sentences in 21,976 reads.
 
 ## 05:54 UTC
 
