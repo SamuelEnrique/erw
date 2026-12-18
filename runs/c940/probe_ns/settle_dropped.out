@@ -1,4 +1,4 @@
-dropped sentences drawn and read: 607; reads 11056; settled {'right': 568, 'mended': 17, 'a row now': 10, 'known limits': 12}
+dropped sentences drawn and read: 607; reads 11116; settled {'right': 568, 'mended': 17, 'a row now': 10, 'known limits': 12}
   131cff06d546b8d2 aes 2024-08-01 -> mended | the newest read (eye), wrong; the sentence gives a row on table138 | eye:wrong
   471a078768dd49bc aes 2024-10-31 -> a row now | the newest read (eye57), right on an earlier table; the sentence gives a row on table138, read with the kept r | eye57:right
   ce8b5ac6e36494b6 alliant 2025-05-09 -> mended | the newest read (eye3), wrong; the sentence gives a row on table138 | eye3:wrong
@@ -26,9 +26,9 @@ dropped sentences drawn and read: 607; reads 11056; settled {'right': 568, 'mend
   c40636665cf874a5 firstenergy 2025-07-30 -> a row now | the newest read (eye), right on an earlier table; the sentence gives a row on table138, read with the kept row | eye:right
   c5e51589915c6f8b firstenergy 2025-07-30 -> a row now | the newest read (eye), right on an earlier table; the sentence gives a row on table138, read with the kept row | eye:right
   c2d567fffb75c3ad firstenergy 2026-10-27 -> mended | the newest read (eye), wrong; the sentence gives a row on table138 | eye:wrong
-  fdf51cbbabfe5de3 idacorp 2024-02-15 -> right | the newest read (eye208) | eye11:not sure; eye45:not sure; eye59:right; eye63:right; eye84:right; eye85:right; eye89:right; eye90:right; eye93:right; eye95:right; eye104:right; eye110:rig
+  fdf51cbbabfe5de3 idacorp 2024-02-15 -> right | the newest read (eye214) | eye11:not sure; eye45:not sure; eye59:right; eye63:right; eye84:right; eye85:right; eye89:right; eye90:right; eye93:right; eye95:right; eye104:right; eye110:rig
   14429267a4670d33 mdu 2024-11-07 -> mended | the newest read (eye3), wrong; the sentence gives a row on table138 | eye3:wrong
-  db354644809861f8 nextera 2026-05-18 -> right | the newest read (eye206) | eye2:right; eye24:right; eye25:right; eye32:not sure; eye44:right; eye45:right; eye62:right; eye67:right; eye70:right; eye71:right; eye79:right; eye83:right; ey
+  db354644809861f8 nextera 2026-05-18 -> right | the newest read (eye214) | eye2:right; eye24:right; eye25:right; eye32:not sure; eye44:right; eye45:right; eye62:right; eye67:right; eye70:right; eye71:right; eye79:right; eye83:right; ey
   ac3ab926a3192b31 nextera 2026-07-24 -> mended | the newest read (eye22), not right; the sentence gives a row on table138 | eye8:wrong; eye22:not right
   97c5c1ef86b604b4 nisource 2026-05-06 -> mended | the newest read (eye3), wrong; the sentence gives a row on table138 | eye3:wrong
   c9203ba60dfac3ff pge 2025-04-24 -> known limits | settled by hand: listed: PG&E's deck of 24 April 2025, outside chain 900's table; its March 2025 figures stand | eye:right; eye22:right; eye29:right; eye30:right; eye47:right; eye60:right; eye65:known limits; eye66:known limits; eye71:known limits; eye81:known limits; eye1
