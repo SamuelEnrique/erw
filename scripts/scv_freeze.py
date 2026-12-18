@@ -18,6 +18,10 @@ and the date he said them; tests/test_session14100_scv_freeze.py then passes tha
 the other way, and only on his word too.
 
 Exit codes: 0 done (or no change), 1 a covered file changed without a waiver, 2 bad input.
+
+The freeze ended early, on Samuel's word of 18 December 2026, 02:42 PST (chain 900, session 21037): "We were not selected to SCV. We do not need the freeze anymore. We can land everything we've built. The links that we sent to the review committee should become obsolete (stop working)."
+Its last day is 17 December (END below). `check` still compares files with the manifest, as a record; no landing runs
+it any more, and tests/test_session14100_scv_freeze.py no longer refuses a change.
 """
 
 import hashlib
@@ -31,7 +35,7 @@ SITE = os.path.join(ROOT, "site")
 MANIFEST = os.path.join(ROOT, "docs", "reviews", "scv-freeze-manifest.json")
 WAIVERS = os.path.join(ROOT, "docs", "reviews", "scv-freeze-waivers.md")
 START = "2026-12-07T05:00:00Z"   # 6 December 2026, 21:00 PST
-END = "2026-12-20"               # the last day of the freeze, UTC, included (site/lib/reviewer.ts EXPIRES)
+END = "2026-12-17"               # the last day of the freeze, UTC, included: ended on Samuel's word of 18 December 2026
 CODE = (".ts", ".tsx", ".js", ".mjs", ".css")
 
 # The reviewer pages' own folders under site/app (REVIEWER_PAGES), the in-review page every other address answers, and
