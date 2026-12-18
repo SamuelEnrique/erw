@@ -1,0 +1,25 @@
+..F                                                                      [100%]
+================================== FAILURES ===================================
+_ TestMendNinetySix.test_the_states_one_company_gives_its_balancing_authority _
+
+self = <test_session26020_c940_mend13.TestMendNinetySix testMethod=test_the_states_one_company_gives_its_balancing_authority>
+
+    def test_the_states_one_company_gives_its_balancing_authority(self):  # NorthWestern's slides of 18 May 2026
+        r, _ = read(find("northwestern", "Company: Atlas Power ▪ Study Load: 75 MW ramping to 150 MW", filed="2026-05-18"))
+>       self.assertEqual((r["75"]["x_grid"], r["75"]["x_grid_basis"]),
+                         ("NWMT", "the parent's companies in the state, their one balancing authority in EIA-861"))
+E       AssertionError: Tuples differ: ('', 'not stated') != ('NWMT', "the parent's companies in the sta[41 chars]861")
+E       
+E       First differing element 0:
+E       ''
+E       'NWMT'
+E       
+E       - ('', 'not stated')
+E       + ('NWMT',
+E       +  "the parent's companies in the state, their one balancing authority in "
+E       +  'EIA-861')
+
+tests\test_session26020_c940_mend13.py:975: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendNinetySix::test_the_states_one_company_gives_its_balancing_authority
+1 failed, 2 passed, 166 deselected in 0.35s

@@ -1,0 +1,24 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+________ TestMendFortyTwo.test_a_states_demand_clause_keeps_its_state _________
+
+self = <test_session26020_c940_mend13.TestMendFortyTwo testMethod=test_a_states_demand_clause_keeps_its_state>
+
+    def test_a_states_demand_clause_keeps_its_state(self):  # FirstEnergy's release of 28 July 2026
+        r, _ = read(find("firstenergy", "with contracted demand at 6.4 GW; West Virginia demand up 137%", filed="2026-07-28"))
+>       self.assertEqual((r["6.4"]["x_state"], r["4.3"]["x_state"]), ("", "WV"))
+E       AssertionError: Tuples differ: ('WV', 'WV') != ('', 'WV')
+E       
+E       First differing element 0:
+E       'WV'
+E       ''
+E       
+E       - ('WV', 'WV')
+E       ?   --
+E       
+E       + ('', 'WV')
+
+tests\test_session26020_c940_mend13.py:456: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendFortyTwo::test_a_states_demand_clause_keeps_its_state
+1 failed, 77 deselected in 0.28s

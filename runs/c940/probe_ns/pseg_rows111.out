@@ -1,0 +1,9 @@
+4 rows, 4 groups, Counter({'asked': 4})
+G1 mw=6400 asked stage=[inquires](the sentence) st=NJ date=[] kind=large load; data centers not named in the sen x1 ['2025-04-30']
+   W:  since 2018 through GSMP six-year period • PSE&G large load inquires for new service connections increased to more than 6,400 megawatts as of March 31, 2025 • In March, PSE&G issued $400 million of 5.05% Secured Medium-Term Notes 
+G2 mw=6400 asked stage=[request](the sentence) st=NJ date=[] kind=large load; data centers not named in the sen x1 ['2025-04-30']
+   W: This pipeline totaled over 6,400 MW of capacity requested as of March 31, and our engineers have been responding to these inquiries on a 
+G3 mw=9400 asked stage=[inquiries](the sentence) st=NJ date=[] kind=large load; the sentence names data centers x1 ['2025-08-05']
+   W: These inquiries grew to over 9,400 megawatts as of June 30, 2025, up from 6,400 MW reported at the end of March, driven largely by existing
+G4 mw=11800 asked stage=[inquiries](the sentence) st=NJ date=[] kind=large load; data centers not named in the sen x1 ['2026-02-26']
+   W:  Electric sales were flat - Gas sales decreased by 1% • PSE&G large load inquiries for new service connections rose to ~11,800 megawatts as of December 31, 2025 • PSE&G replaced ~209 miles of gas main and ~33,000 associated gas se

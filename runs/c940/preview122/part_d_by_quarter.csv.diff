@@ -1,0 +1,38 @@
+117c117
+< exelon,Exelon Corp,2024Q1,not stated,6000,Exelon,2024-02-21,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935724000050/exc-20240221ex992.htm,expected data center growth
+---
+> exelon,Exelon Corp,2024Q1,not stated,6000,Exelon Corp,2024-02-21,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935724000050/exc-20240221ex992.htm,expected data center growth
+119,123c119,123
+< exelon,Exelon Corp,2024Q3,not stated,6000,Exelon,2024-08-01,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935724000154/exc-20240801ex992.htm,expected data center growth
+< exelon,Exelon Corp,2024Q4,asked,11000,Exelon,2024-10-30,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935724000183/exc-20241030ex992.htm,identified potential data center growth
+< exelon,Exelon Corp,2025Q1,asked,17000,Exelon,2025-02-12,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935725000041/exc-20250212ex992.htm,anticipated large load customer growth
+< exelon,Exelon Corp,2025Q2,asked,17000,Exelon,2025-05-01,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935725000110/exc-20250501ex992.htm,"large load pipeline, as of Q4 2024"
+< exelon,Exelon Corp,2025Q2,in study,16000,Exelon,2025-05-01,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935725000110/exc-20250501ex992.htm,additional load undergoing analysis and design
+---
+> exelon,Exelon Corp,2024Q3,not stated,6000,Exelon Corp,2024-08-01,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935724000154/exc-20240801ex992.htm,expected data center growth
+> exelon,Exelon Corp,2024Q4,asked,11000,Exelon Corp,2024-10-30,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935724000183/exc-20241030ex992.htm,identified potential data center growth
+> exelon,Exelon Corp,2025Q1,asked,17000,Exelon Corp,2025-02-12,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935725000041/exc-20250212ex992.htm,anticipated large load customer growth
+> exelon,Exelon Corp,2025Q2,asked,17000,Exelon Corp,2025-05-01,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935725000110/exc-20250501ex992.htm,"large load pipeline, as of Q4 2024"
+> exelon,Exelon Corp,2025Q2,in study,16000,Exelon Corp,2025-05-01,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935725000110/exc-20250501ex992.htm,additional load undergoing analysis and design
+125,127c125,127
+< exelon,Exelon Corp,2025Q3,in study,16000,Exelon,2025-07-31,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935725000167/exc-20250731ex992.htm,additional load undergoing analysis and design
+< exelon,Exelon Corp,2025Q4,asked,19000,Exelon,2025-11-04,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935725000179/exc-20251104ex992.htm,large load pipeline
+< exelon,Exelon Corp,2026Q1,under agreement,19000,Exelon,2026-02-12,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935726000014/exc-20260212ex992.htm,committed large load pipeline
+---
+> exelon,Exelon Corp,2025Q3,in study,16000,Exelon Corp,2025-07-31,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935725000167/exc-20250731ex992.htm,additional load undergoing analysis and design
+> exelon,Exelon Corp,2025Q4,asked,19000,Exelon Corp,2025-11-04,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935725000179/exc-20251104ex992.htm,large load pipeline
+> exelon,Exelon Corp,2026Q1,under agreement,19000,Exelon Corp,2026-02-12,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935726000014/exc-20260212ex992.htm,committed large load pipeline
+129,130c129,130
+< exelon,Exelon Corp,2026Q2,under agreement,18000,Exelon,2026-05-06,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935726000061/exc-20260506ex992.htm,"committed data center pipeline, as of Q4 2025 (excludes other large load project"
+< exelon,Exelon Corp,2026Q3,asked,25000,Exelon,2026-07-30,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935726000077/exc-20260730ex992.htm,future pipeline
+---
+> exelon,Exelon Corp,2026Q2,under agreement,18000,Exelon Corp,2026-05-06,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935726000061/exc-20260506ex992.htm,"committed data center pipeline, as of Q4 2025 (excludes other large load project"
+> exelon,Exelon Corp,2026Q3,asked,25000,Exelon Corp,2026-07-30,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935726000077/exc-20260730ex992.htm,future pipeline
+132,134c132,134
+< exelon,Exelon Corp,2026Q3,not stated,11000,Exelon,2026-07-30,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935726000077/exc-20260730ex992.htm,high probability load
+< exelon,Exelon Corp,2026Q4,asked,23000,Exelon,2026-10-30,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935726000092/exc-20261030ex992.htm,future pipeline
+< exelon,Exelon Corp,2026Q4,not stated,11000,Exelon,2026-10-30,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935726000092/exc-20261030ex992.htm,high probability load
+---
+> exelon,Exelon Corp,2026Q3,not stated,11000,Exelon Corp,2026-07-30,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935726000077/exc-20260730ex992.htm,high probability load
+> exelon,Exelon Corp,2026Q4,asked,23000,Exelon Corp,2026-10-30,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935726000092/exc-20261030ex992.htm,future pipeline
+> exelon,Exelon Corp,2026Q4,not stated,11000,Exelon Corp,2026-10-30,8-K,https://www.sec.gov/Archives/edgar/data/1109357/000110935726000092/exc-20261030ex992.htm,high probability load

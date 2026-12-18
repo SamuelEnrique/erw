@@ -1,0 +1,18 @@
+gone 6 [('dte', 2), ('portland', 2), ('aep', 1), ('southern', 1)]
+  - aep 2026-05-05 63000 not stated < New load additions expand to >
+  - dte 2026-07-28 1000 asked < (continues the figure before it) Oracle agreement approved and in plan >
+  - dte 2026-09-28 1000 asked < (continues the figure before it) Oracle agreement approved and in plan >
+  - portland 2024-06-17 208 asked < the project >
+  - portland 2024-11-08 208 asked < the project >
+  - southern 2026-11-05 16000 not stated < electric load >
+new 3
+  + dte 2026-07-28 1000 asked < approved and in plan Google >
+  + dte 2026-09-28 1000 asked < approved and in plan Google >
+  + sempra 2026-02-26 3000 not stated < Oncor's RTP filing Utility Government >
+changed 6 [(('not stated', 'under agreement'), 4), (('under agreement', 'not stated'), 1), (('asked', 'not stated'), 1)]
+  ~ aep 2026-05-05 63000 under agreement -> not stated  | the company's
+  ~ sempra 2026-02-26 4000 asked -> not stated  | the company's
+  ~ southern 2025-10-30 8000 not stated -> under agreement have contracts with | the company's
+  ~ southern 2026-07-30 11000 not stated -> under agreement have contracts with | the company's
+  ~ southern 2026-07-30 5000 not stated -> under agreement have contracts with | the company's
+  ~ southern 2026-11-05 4000 not stated -> under agreement have contracts with | the company's

@@ -1,0 +1,234 @@
+D1 edison 2024-07-25 8-K figs=['4.2 GW', '5.6 GW']
+     4.2 GW -> no load word beside the figure
+     5.6 GW -> not load: a system load forecast (EV and non-EV load)
+   W: rnational | Second-Quarter 2024 Earnings Call 3 Customer demand is accelerating - 10-year load growth forecast has increased significantly over last two years 2022 Distribution System Plan 2024 Distribution System Plan +4.2 GW +5.6 GW EV Load Non-EV Load …Now expect 35% higher 10-year load growth SCE Projected Load Growth, Total New Gigawatts Load growth trends underscore sustained need for distribution grid investme
+D2 firstenergy 2025-04-23 8-K figs=['2.6GW', '80+ GW', '70+ GW']
+     2.6GW -> a figure chain 900's reader of this deck takes (its row)
+     80+ GW -> a figure chain 900's reader of this deck takes (its row)
+     70+ GW -> an earlier value the filing compares with
+   W: y framework, we would be prepared to add incremental dispatchable generation to meet WV's economic development aspirations ■ We remain excited about data center development across our footprint - 2025-2029 plan includes 2.6GW of active or contracted demand, with more in the pipeline that would be incremental to our base investment plan - In April, Meta announced a new Bowling Green data center in our Toledo Edison te
+   w:  Bowling Green data center in our Toledo Edison territory (included in our base investment plan) - Over 100 large load studies since January 2024; representing 80+ GW at 3/31/25 vs. 70+ GW at 12/31/24 ■ We continue to expect o
+   w: nter in our Toledo Edison territory (included in our base investment plan) - Over 100 large load studies since January 2024; representing 80+ GW at 3/31/25 vs. 70+ GW at 12/31/24 ■ We continue to expect opportunities for trans
+D3 exelon 2025-11-04 8-K figs=['18+ GW']
+     18+ GW -> a figure chain 900's reader of this deck takes (its row)
+   W: A proven leader in the data center market... …with an 18+ GW(2) and growing data center pipeline YTD(1) 1 6 11 16 5 15 25 30 35 40 45 50 0 Q4 '22 Q4 '23 Q3 '24 Q4 '24 Q3 '25 ~20 11+ 10+ ~6 Future Potential Additions 18+ 47+Phase 3 Phase 2 Phase 1 Awaitin
+D4 txnm 2026-02-27 10-K figs=['285 MW']
+     285 MW -> not load: Solar
+   W: This includes approximately 285 MW of additional capacity under the Community Solar Act which will provide customers an additional option of accessing solar energy.
+D5 aep 2025-02-13 8-K figs=['1 gigawatt']
+     1 gigawatt -> not load: fuel cell
+   W: Late last year, AEP announced an agreement with Bloom Energy to acquire up to 1 gigawatt of fuel cells to enable data center customers to continue to expand their operations while transmission infrastructure is built.
+D6 txnm 2023-08-04 10-Q figs=['190 MW', '50 MW', '50 MW']
+     190 MW -> not load: solar
+     50 MW -> not load: a facility's commercial operation; not load: battery; not load: solar
+   W: In addition, PNM has authorization to service the Meta data center for an additional 190 MW of solar PPA combined with 50 MW of battery storage and a 50 MW solar PPA.
+D7 aep 2025-07-30 10-Q figs=['150 MW', '70 MW']
+     150 MW -> a threshold, not load
+     70 MW -> no load word beside the figure
+   W: Indiana | Industrial Power | Approved | New load of 150 MW or more/70 MW for individual site |
+D8 txnm 2022-03-01 10-K figs=['190 MW', '50 MW', '50 MW']
+     190 MW -> not load: solar
+     50 MW -> not load: a facility's commercial operation; not load: battery; not load: solar; not load: wind
+   W: In addition, the NMPRC issued an order that will allow PNM to service a data center for an additional 190 MW of solar PPA combined with 50 MW of battery storage and a 50 MW solar PPA expected to be operational in 2023.
+D9 firstenergy 2026-10-28 10-Q figs=['3 GWs']
+     3 GWs -> not load: combined-cycle
+   W: Separately from the Maidsville Energy Center, FirstEnergy has issued a request for proposals for an initial 3 GWs of additional combined-cycle turbines to support potential large-load customers in West Virginia and expects to provide an update in early 2027.
+D10 aes 2024-02-26 10-K figs=['697 MW', '668 MW']
+     697 MW -> no load word beside the figure
+     668 MW -> not load: a resource project
+   W: With a total of 697 MW of installed capacity, AES provides 12% of the country's capacity and supplies approximately 16% of the country's energy demand via these generation facilities. 668 MW was predominantly contrac
+D11 centerpoint 2025-04-24 8-K figs=['27 MW', '32 MW']
+     27 MW -> no load word beside the figure
+     32 MW -> not load: TEEEF
+   W: Electric's GHRI and SRP; (4) the ability to timely execute Houston Electric's GHRI and SRP; (5) the ability to obtain approval for Houston Electric's proposal to release its 15 large 27 MW to 32 MW TEEEF units to the San Antonio area, reduce its TEEEF fleet capacity and reduce rates to reflect the removal of the 15 large TEEEF units from Houston Electric's TEEEF fleet, as well as 
+D12 alliant 2025-05-09 10-Q figs=['1,500 MW', '1,200 MW', '800 MW', '500 MW', '280 MW']
+     1,500 MW -> not load: natural gas
+     1,200 MW -> not load: wind
+     800 MW -> not load: storage
+     500 MW -> not load: wind
+     280 MW -> not load: natural gas
+   W: • Over the next six years, Alliant Energy currently plans to develop and/or acquire new generation investments to add flexibility with evolving load growth, including approximately 1,500 MW of new natural gas resources, approximately 1,200 MW of new wind generation, approximately 800 MW of new energy storage, refurbishments at approximately 500 MW of existing wind farms, improve
+   w: f new wind generation, approximately 800 MW of new energy storage, refurbishments at approximately 500 MW of existing wind farms, improvements of approximately 280 MW at existing natural gas-fired EGUs, and the conversion of e
+D13 idacorp 2022-08-04 10-Q figs=['20 MW']
+     20 MW -> a threshold, not load
+   W: approved Idaho Power's application to create a new customer class that would be applicable to commercial and industrial cryptocurrency mining operations, or any other speculative high-density load customers of less than 20 MW.
+D14 dominion 2026-05-18 8-K figs=['8 GW', '1.9 GW', '10.4 GW', '6 GW', '130+ GW']
+     8 GW -> no load word beside the figure
+     1.9 GW -> a figure the filing subtracts
+     10.4 GW -> no load word beside the figure
+     6 GW -> a figure the filing subtracts
+     130+ GW -> a repeat of the same figure in the same document
+   W: Includes 8 GW at FPL less 1.9 GW from TYSP through 2032; Dominion Energy ESA of 10.4 GW as of March 31, 2026, less ~6 GW coincident demand in forecast through 2032; "+" represents additional data center opport
+   w: 10.4 GW as of March 31, 2026, less ~6 GW coincident demand in forecast through 2032; "+" represents additional data center opportunities materializing from the 130+ GW data center opportunity NextEra Energy + Dominion Energy 24
+D15 oge 2024-02-21 10-K figs=['one megawatt']
+     one megawatt -> a threshold, not load
+   W: OG&E believes it is lawfully serving customers under specific exemptions under this act that allow it to serve customers having a load of one megawatt or greater.
+D16 nextera 2025-10-28 10-Q figs=['50 MW']
+     50 MW -> a threshold, not load
+   W: • FPL would be permitted to implement tariffs for large load customers with new or incremental load of 50 MW or greater and with a load factor of at least 85 %.
+D17 centerpoint 2026-07-28 8-K figs=['27 megawatt', '32 MW']
+     27 megawatt -> no load word beside the figure
+     32 MW -> not load: temporary emergency
+   W: its 15 large 27 megawatt ("MW") to 32 MW temporary emergency electric energy facilities ("TEEEF") units to the San Antonio area and its ability to complete one or more other future transactions involving various s
+D18 nextera 2026-10-21 8-K figs=['2 GW', '2.6 GW']
+     2 GW -> not load: natural gas
+     2.6 GW -> not load: battery
+   W: NextEra Energy expects to build and own dedicated generation resources to power the campus, including up to 2 GW of natural gas and up to 2.6 GW of battery storage systems.
+D19 wec 2023-02-23 10-K figs=['150 MW']
+     150 MW -> not load: renewable
+   W: In December 2018, we received approval from the PSCW for the DRER pilot program, a program for large commercial and industrial customers who wish to access renewable resources that we operate, adding up to 150 MW of renewables to our portfolio.
+D20 idacorp 2025-10-30 10-Q figs=['100 MW', '100 MW']
+     100 MW -> not load: Solar; not load: storage
+   W: In March 2025, Idaho Power filed an application with the IPUC for an order (1) approving the 20-year PPA with Crimson Orchard Solar LLC supplying 100 MW of output to Idaho Power, (2) approving the 20-year energy storage agreement (ESA) with Crimson Orchard Solar for 100 MW of dispatchable energy storage capacity, and (3) acknowledging the lease
+D21 idacorp 2022-02-17 10-K figs=['20 MW']
+     20 MW -> a threshold, not load
+   W: Idaho regulations require any utility customer with an average load exceeding 20 MW to enter into a special contract with Idaho Power.
+D22 brighthorizon 2026-02-04 8-K figs=['99 MW', '50 MW', '3 GW', '1 GW']
+     99 MW -> not load: generation
+     50 MW -> not load: battery; not load: storage
+     3 GW -> a repeat of the same figure in the same document
+     1 GW -> an earlier value the filing compares with
+   W: iquidity Increased dividend, completing 55 consecutive years of increase Completed rate reviews in Colorado, Kansas and Nebraska Energized Ready Wyoming 260-mile transmission expansion Commenced construction on Lange II 99 MW generation project Obtained approval for 50 MW battery project in 2027 for Colorado Increased data center pipeline to 3 GW+ of load requests from 1 GW+ Delivered industry-leading reliability Est
+D23 northwestern 2026-05-18 8-K figs=['592 MW']
+     592 MW -> no load word beside the figure
+   W: NorthWestern's acquisition of Avista and Puget's 592 MW of additional Colstrip capacity: • Avista interests advance our regulated portfolio to resource adequacy and increase facility ownership from 15% to 30% • Puget interests move ownership from 30
+D24 wec 2026-02-06 8-K figs=['500 MW']
+     500 MW -> a threshold, not load
+   W: 16 Wisconsin Very Large Customer (VLC) Tariff Meets the unique needs of very large customers while protecting other customers and shareholders ▪ Applies to customers with 500 MW or more of forecasted new load ▪ Customer subscribes to a portion of one or more dedicated new generation resources ▪ Terms: ▪ Wind and solar: 20 years ▪ Depreciable life for natural gas and ba
+D25 txnm 2023-08-04 10-Q figs=['658 MW', '230 MW', '11 MW']
+     658 MW -> not load: wind
+     230 MW -> no load word beside the figure
+     11 MW -> no load word beside the figure
+   W: At June 30, 2023, renewable energy procured under these agreements from wind, solar-PV, and geothermal facilities aggregated to 658 MW, 230 MW, and 11 MW.
+D26 edison 2025-04-30 8-K figs=['8.7 GW', '3.7 GW', '310 MW', '225 MW', '30+ GW']
+     8.7 GW -> not load: storage
+     3.7 GW -> not load: storage
+     310 MW -> no load word beside the figure
+     225 MW -> not load: storage
+     30+ GW -> not load: storage
+   W: current deployment gap Target to have 27 million residential heat pumps in California by 2045 Represents ~4.3 million MWh of incremental load in SCE's area by 2035 ~7.9 million MWh by 2045 SCE has installed or procured ~8.7 GW of storage capacity; ~3.7 GW currently online SCE commissioned ~310 MW and commissioning additional ~225 MW of utility-owned storage to support reliability Project 30+ GW of utility-scale stora
+D27 pge 2025-07-31 8-K figs=['1 GW']
+     1 GW -> a sensitivity (what a quantity of load would do), not load stated
+   W: 7…And Economic Prosperity For Customers And California Enabling Affordable Load Growth… Data Center Pipeline1 Estimated Long-Term Customer Savings2: 1 GW = 1%-2% Electric Bill Reduction MWs March 2025 June 2025 Total 8,700 10,000 Application & Preliminary Engineering 7,250 8,450 Final Engineering 1,400 1,500 Construction 50 50 Endnotes are include
+D28 xcel 2026-10-29 10-Q figs=['75 MW']
+     75 MW -> a threshold, not load
+   W: Large Load/Data Center Tariffs - In the third quarter of 2026, SPS filed proposed tariff modifications in Texas to address new and certain existing loads over 75 MW.
+D29 txnm 2023-10-27 10-Q figs=['658 MW', '280 MW', '11 MW', '170 MW']
+     658 MW -> not load: solar
+     280 MW -> no load word beside the figure
+     11 MW -> no load word beside the figure
+     170 MW -> no load word beside the figure
+   W: At September 30, 2023, renewable energy procured under these agreements from wind, solar-PV, geothermal facilities and battery storage facilities aggregated to 658 MW, 280 MW, 11 MW, and 170 MW.
+D30 alliant 2026-02-20 10-K figs=['1,600 MW', '1,000 MW', '1,300 MW', '410 MW', '450 MW']
+     1,600 MW -> not load: natural gas
+     1,000 MW -> not load: storage
+     1,300 MW -> not load: renewable
+     410 MW -> not load: natural gas
+     450 MW -> not load: wind
+   W: • Over the next five years, Alliant Energy currently plans to develop and/or acquire new generation investments to add flexibility with evolving load growth, including approximately 1,600 MW of new natural gas resources, approximately 1,000 MW of new energy storage, approximately 1,300 MW of new renewable generation, improvements of approximately 410 MW at existing natural gas-fi
+   w: pproximately 1,300 MW of new renewable generation, improvements of approximately 410 MW at existing natural gas-fired EGUs, and refurbishments at approximately 450 MW of existing wind farms.
+D31 alliant 2026-07-31 10-Q figs=['100 MW']
+     100 MW -> a threshold, not load
+   W: The tariff must be filed before or concurrently with any future request for approval of an electric service agreement with a customer of 100 MW or greater of demand requirements.
+D32 idacorp 2025-07-31 10-Q figs=['100 MW', '100 MW']
+     100 MW -> not load: Solar; not load: storage
+   W: In March 2025, Idaho Power filed an application with the IPUC for an order (1) approving the 20-year PPA with Crimson Orchard Solar LLC supplying 100 MW of output to Idaho Power, (2) approving the 20-year energy storage agreement (ESA) with Crimson Orchard Solar for 100 MW of dispatchable energy storage capacity, and (3) acknowledging the lease
+D33 tep 2026-02-12 10-K figs=['300 MW']
+     300 MW -> a repeat of the same figure in the same document
+   W: In 2025, we reached an agreement, subject to contractual contingencies, to serve a data center campus expected to be located in our service territory, requiring potential power demand of approximately 300 MW.
+D34 sempra 2024-05-07 8-K figs=['85 GW']
+     85 GW -> a peak, not large load; another body's forecast, not the company's load
+   W: All-time peak demand record of 85 GW on August 10, 2023.
+D35 firstenergy 2026-07-28 8-K figs=['4.3 GW']
+     4.3 GW -> a total of two stages (the filing's)
+   W: Strategic Updates Strategic & Financial Highlights - July 28, 20266 ■ Our WV data center demand (contracted + pipeline) increased to 4.3 GW in July ■ Uniquely positioned to provide new generation, creating opportunities for additional investment ■ Evaluating the right structure, focused on these key principles Bring new generation 
+D36 pinnacle 2024-02-27 10-K figs=['25 MW']
+     25 MW -> a threshold, not load
+   W: In April 2023, APS notified prospective extra-large customers without existing commitments from APS that it is not able to commit at this time to future extra-large projects of over 25 MW.
+D37 txnm 2023-10-27 10-Q figs=['190 MW', '50 MW']
+     190 MW -> not load: solar
+     50 MW -> not load: battery; not load: solar
+   W: In addition, the NMPRC issued an order that will allow PNM to service the Meta data center for an additional 190 MW of solar PPA combined with 50 MW of battery storage with an operational date in 2024.
+D38 idacorp 2026-10-29 10-Q figs=['20 MW']
+     20 MW -> a threshold, not load
+   W: 2026 ATM | - | ATM established in May 2026 | Large contract customer | - | Industrial customers demanding over 20 MW of load, served under individual, commission-approved energy service agreements |
+D39 sempra 2026-02-26 10-K figs=['159,000 MW', '85,508 MW']
+     159,000 MW -> not load: peak
+     85,508 MW -> a peak, not large load
+   W: ERCOT's December 2025 regional transmission plan forecasts 159,000 MW of peak demand for 2031, compared to the current peak hourly demand record of 85,508 MW set in the summer of 2023.
+D40 pseg 2025-08-05 8-K figs=['9,400 megawatts']
+     9,400 megawatts -> no load word beside the figure
+   W: ective May 1, 2025 for the trailing 12 months ended June 30, 2025 • PSE&G large load inquires for new service connections rose to more than • CIP minimizes margin volatility due to variations in sales, regardless of the 9,400 megawatts as of June 30, 2025 sales driver (weather, energy efficiency, net-metered solar, economy) • July 2025 PJM capacity auction results of $329 per megawatt-day for the • Weather-normalized
+D41 oge 2024-11-05 10-Q figs=['one MW']
+     one MW -> a threshold, not load
+   W: OG&E believes it is lawfully serving customers under specific exemptions under this act that allow it to serve customers having a load of one MW or greater.
+D42 cenhud 2025-05-07 6-K figs=['1,600 MW']
+     1,600 MW -> Fortis's filing: another Fortis company's (Central Hudson not named)
+   W: The project will consist of two phases and includes transmission upgrades to serve up to 1,600 MW of new data center load at the Big Cedar Industrial Center.
+D43 sempra 2026-11-05 8-K figs=['33.3 GW', '31.4 GW']
+     33.3 GW -> a peak, not large load
+     31.4 GW -> a peak, not large load
+   W: Also, Oncor reached a new record peak of 33.3 GW on its system on August 24, 2026, an increase from Oncor's prior system peak of 31.4 GW set in 2025, reflecting continued load growth across its footprint.
+D44 pge 2025-07-31 8-K figs=['10 GW']
+     10 GW -> a PG&E deck figure chain 900's table gives, or one continuing the figu
+   W: tes are included in the Appendix 2026 - 2028 Guidance On Track ► On Track for 2025 core EPS guidance (+10%) ► Reaffirming 2026 - 2028 core EPS guidance ► Targeting 20% dividend payout by 2028 ► Flat to Down 2027 bills ► 10 GW data center pipeline Key Takeaways $1.48 - $1.52 2025 Mid-Point up 10% 2024 - 2028 Equity Need Derisked At Least 9%64¢ First Half
+D45 ameren 2026-02-18 10-K figs=['2.2 gigawatts']
+     2.2 gigawatts -> a repeat of the same figure in the same document
+   W: Additionally, in February 2026, Ameren Missouri executed electric service agreements with large load customers under the large load customer rate plan, representing 2.2 gigawatts of demand.
+D46 aep 2026-02-12 10-K figs=['98 MWs']
+     98 MWs -> not load: fuel cell
+   W: By the end of the first quarter of 2025, OPCo had signed two contracts totaling approximately 98 MWs for electricity service from fuel cells.
+D47 exelon 2026-07-30 8-K figs=['9 GW', '2 GW', '11 GW', '17 GW', '8 GW', '25 GW']
+     9 GW -> a figure chain 900's reader of this deck takes (its row)
+     2 GW -> a figure chain 900's reader of this deck takes (its row)
+     11 GW -> a figure chain 900's reader of this deck takes (its row)
+     17 GW -> a figure chain 900's reader of this deck takes (its row)
+     8 GW -> a figure chain 900's reader of this deck takes (its row)
+     25 GW -> a figure chain 900's reader of this deck takes (its row)
+   W: Validated by PJM, Proven by Execution Exelon's Projected Data Center Growth ComEd ~9 GW Advanced phases of design or backed by FERC-approved TSAs (~40% with TSAs, backed by ~$1B in collateral)MidAtlantic ~2 GW ~11 GW High Probability Load ComEd ~17 GW Within current or future cluste
+   w:  ~$1B in collateral)MidAtlantic ~2 GW ~11 GW High Probability Load ComEd ~17 GW Within current or future cluster studies (2026 and 2027 conclusion)MidAtlantic ~8 GW Future Pipeline ~25 GW Large Load Adjustments (LLA) submitt
+   w: dAtlantic ~2 GW ~11 GW High Probability Load ComEd ~17 GW Within current or future cluster studies (2026 and 2027 conclusion)MidAtlantic ~8 GW Future Pipeline ~25 GW Large Load Adjustments (LLA) submitted in 2025 were fully a
+D48 aep 2025-02-13 10-K figs=['150 MW']
+     150 MW -> a threshold, not load
+   W: mitted an application to the IURC to modify its Industrial Power Tariff to incorporate terms and conditions of service that would apply to large load customers with a load, individually or in the aggregate, greater than 150 MW.
+D49 wec 2026-05-11 8-K figs=['100 MW']
+     100 MW -> a threshold, not load
+   W: 9 Wisconsin Very Large Customer (VLC) Tariff Meets the unique needs of very large customers while protecting other customers and shareholders ▪ Applies to customers with 100 MW or more of forecasted new load ▪ Customer subscribes to a portion of one or more dedicated new generation resources ▪ Terms: ▪ Wind and solar: 20 years ▪ Depreciable life for natural gas and ba
+D50 cenhud 2025-08-01 6-K figs=['600 MW']
+     600 MW -> Fortis's filing: another Fortis company's (Central Hudson not named)
+   W: Further negotiations are ongoing for additional capacity to support a full build at the initial site for a total of 600 MW.
+D51 brighthorizon 2025-02-12 10-K figs=['13 MW']
+     13 MW -> a threshold, not load
+   W: The LPSC is applicable to Wyoming Electric retail customers with new loads of 13 MW or greater who agree to Black Hills Energy-dispatched, customer-owned generation, on-site for the purpose of providing backup service for the customer's load and maintaining reliability.
+D52 aep 2025-10-29 10-Q figs=['150 MWs', '70 MWs']
+     150 MWs -> a threshold, not load
+     70 MWs -> no load word beside the figure
+   W: I&M | Indiana | Industrial Power | Approved | New load of 150 MWs or more/70 MWs for individual site |
+D53 coned 2023-11-02 8-K figs=['50 MW']
+     50 MW -> a margin over a capability, not load
+   W: le Clean City - Idlewild Project) • $1.2 billion project required due to increased load forecast driven by vehicle electrification and projected economic growth in the area which will exceed current capabilities by over 50 MW by 2032 • Cost recovery through surcharge or base rates • Projected in-service date is May of 2028 • CECONY's petition is subject to approval by the NYSPSC • Idlewild will increase the network r
+D54 edison 2025-02-28 8-K figs=['4.2 GW', '5.6 GW']
+     4.2 GW -> no load word beside the figure
+     5.6 GW -> not load: a system load forecast (EV and non-EV load)
+   W: Energy Transition LeadershipWildfire Mitigation Customer demand is accelerating - 10-year load growth forecast has increased significantly over last two years 2022 Distribution System Plan 2024 Distribution System Plan +4.2 GW +5.6 GW EV Load Non-EV Load …Now expect 35% higher 10-year load growth SCE Projected Load Growth, Total New Gigawatts Load growth trends underscore sustained need for distribution grid investme
+D55 xcel 2024-10-31 8-K figs=['5,300 MW', '10,200 MW']
+     5,300 MW -> an earlier value the filing compares with
+     10,200 MW -> no load word beside the figure
+   W: SPS' projected resource needs ranging from approximately 5,300 MW to 10,200 MW by 2030.
+D56 portland 2026-05-12 8-K figs=['311 MW', '75 MW', '200 MW']
+     311 MW -> not load: wind
+     75 MW -> not load: Storage
+     200 MW -> not load: Storage
+   W: Clean energy and transmission investment Renewable Projects New resources that provide emissions-free energy for PGE customers Clearwater Wind Facility 311 MW of wind generation, located in Eastern Montana Constable Battery Energy Storage System 75 MW of non-emitting capacity, located in Hillsboro, Oregon Seaside Battery Energy Storage System 200 MW 
+D57 portland 2024-07-26 8-K figs=['109 MW']
+     109 MW -> a change from an earlier figure
+   W: ther adjusted basis, driven by data center growth 6.2% Pacific subsea cables land in Oregon, supporting data center expansion Source: TeleGeography During July heat event, customer actions reduced electricity demand by ~109 MW Data above is for July 8, 2024 PGE is increasingly well positioned to achieve our 5% to 7% long term earnings growth rate We remained focused on customer growth, capital investments and operati
+D58 cenhud 2026-11-03 6-K figs=['800 MW', '800 MW']
+     800 MW -> Fortis's filing: another Fortis company's (Central Hudson not named)
+   W: The first phase of the project requires transmission upgrades to support 800 MW of new load with a targeted in-service date of 2027, and phase two requires an additional 800 MW with an expected in-service date of 2029.
+D59 aep 2026-10-28 10-Q figs=['25 MW']
+     25 MW -> a threshold, not load
+   W: In August 2026, the Governor of Texas directed the PUCT and ERCOT to conduct a comprehensive verification of all Batch Zero loads and an audit of data center projects 25 MW and above advancing through ERCOT's interconnection process before any additional projects move forward.
+D60 xcel 2026-10-29 10-Q figs=['100 MW']
+     100 MW -> a threshold, not load
+   W: NSP-Wisconsin - NSP-Wisconsin filed a proposed tariff in the second quarter of 2026, which would be mandatory for new loads over 100 MW and requires the customer pay for generation and other infrastructure costs needed to serve the load.

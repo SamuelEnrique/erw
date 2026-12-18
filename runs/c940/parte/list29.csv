@@ -1,0 +1,3 @@
+host_key,kind,method,url
+apsc,listing,GET,https://psc.alabama.gov/featured-dockets/
+apsc,listing,GET,https://psc.alabama.gov/2026-news-releases/

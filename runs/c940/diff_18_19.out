@@ -1,0 +1,19 @@
+gone 8 [('centerpoint', 4), ('sempra', 4)]
+  - centerpoint 2026-10-27 32 asked < (continues the figure before it) MW to >
+  - centerpoint 2026-10-27 27 asked < customer experiences Houston Electric's release of its large >
+  - centerpoint 2026-10-27 32 asked < (continues the figure before it) MW to >
+  - centerpoint 2026-10-27 27 asked < customer experiences Houston Electric's release of its large >
+  - sempra 2024-05-07 85000 asked < All-time peak demand record of >
+  - sempra 2026-02-26 14000 in study < new large load >
+  - sempra 2026-02-26 85508 asked < to the current peak hourly demand record of >
+  - sempra 2026-05-07 4000 in study < new load and address other reliability issues >
+new 0
+changed 8 [(('asked', 'under agreement'), 8)]
+  ~ mdu 2024-02-22 180 asked -> under agreement electric service agreement | the company's
+  ~ mdu 2024-05-02 180 asked -> under agreement electric service agreement | the company's
+  ~ mdu 2024-08-08 225 asked -> under agreement electric service agreement | the company's
+  ~ mdu 2024-08-08 225 asked -> under agreement electric service agreement | the company's
+  ~ mdu 2024-08-08 180 asked -> under agreement electric service agreement | the company's
+  ~ mdu 2024-11-07 225 asked -> under agreement electric service agreement | the company's
+  ~ mdu 2024-11-07 180 asked -> under agreement electric service agreement | the company's
+  ~ mdu 2025-02-20 180 asked -> under agreement electric service agreement | the company's

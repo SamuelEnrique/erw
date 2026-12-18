@@ -1,0 +1,3 @@
+c925:e0716d33e20c9f37 13000 13 asked opportunity | data center demand in the pipeline
+   Pipeline - 2,930 5,165 Total 825 4,770 7,005 PA Contracted 275 495 495 Pipeline - 550 1,930 Total 275 1,045 2,425 MD Contracted 825 1,480 1,480 Pipeline - 1,760 3,685 Total 825 3,240 5,165 WV Contracted 190 190 190 Pipeline - 260 1,010 Total 190 450 1,200 NJ Contracted 15 80 80 Pipeline - 1,040 1,110 Total 15 1,120 1,190 FE Contracted 2,130 4,085 4,085 Pipeline - 6,540 12,900 Total 2,130 10,625 16,985 1 49 15 Requested In-Process Completed Potential Additions (Not in Pipeline) Load Studies (GW) (2) 65 Potential incremental Transmission investment opportunity of ~$250M/GW(1) for ~13GWs of data center demand in the pipeline
+

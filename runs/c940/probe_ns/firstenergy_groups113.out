@@ -1,0 +1,295 @@
+177 rows, 147 groups, Counter({'under agreement': 91, 'asked': 64, 'in study': 12, 'not stated': 6, 'in service': 4})
+G1 mw=15 under agreement stage=[Contracted](the reader's measure) st=NJ date=[2026F] kind=data centers (the words after it), the reader x4 ['2026-02-17', '2026-04-28', '2026-07-28', '2026-10-27']
+   W: 
+G2 mw=30 in service stage=[Data Center Peak load](the sentence) st=NJ date=[] kind=data centers (the words before it) x1 ['2024-11-08']
+   W: ge Customer Bills, as of 1/1/24, except where noted +86% Increase 2028F vs. 2023 Rate Base • 2024 Data Center Peak load 30MW • 4 large load studies >500MW in 2024 estimated at +2,700MW 9.6% 10.2% Dx Tx Allowed ROEs
+G3 mw=70 in service stage=[Data Center Peak load](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2024-11-08']
+   W: A 2024F 2025F 2026F 2027F 2028F WV MD Affordability +49% Increase 2028F vs. 2023 Rate Base • 2024 Data Center Peak load 70MW+ • 22 large load studies >500MW in 2024 estimated at +17,500MW • Projected data center growth through 203
+G4 mw=80 under agreement stage=[Contracted](the reader's measure) st=NJ date=[2031F] kind=data centers (the words after it), the reader x4 ['2026-02-17', '2026-04-28', '2026-07-28', '2026-10-27']
+   W: 
+G5 mw=80 under agreement stage=[Contracted](the reader's measure) st=NJ date=[2035F] kind=data centers (the words after it), the reader x3 ['2026-02-17', '2026-04-28', '2026-07-28']
+   W: 
+G6 mw=80 under agreement stage=[Contracted](the reader's measure) st=NJ date=[2036F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G7 mw=160 in service stage=[Data Center Peak load](the sentence) st=OH date=[] kind=data centers (the words before it) x1 ['2024-11-08']
+   W: % Rate Base Growth (Avg Annual) +28% Increase 2028F vs. 2023 Rate Base 2.1M Ohio customers • 2024 Data Center Peak load 160MW+ • 42 large load studies >500MW in 2024 estimated at +30,000MW • Projected data center growth through 20
+G8 mw=160 in service stage=[Data Center Peak load](the sentence) st=PA date=[] kind=data centers (the words before it) x1 ['2024-11-08']
+   W: Effective date of 1/1/25, subject to PAPUC approval +33% Increase 2028F vs. 2023 Rate Base • 2024 Data Center Peak load 160MW+ • 9 large load studies >500MW in 2024 estimated at +8,800MW Affordability Average Customer Bills, as of
+G9 mw=175 under agreement stage=[Contracted](the reader's measure) st=WV date=[2026F] kind=data centers (the words after it), the reader x2 ['2026-07-28', '2026-10-27']
+   W: 
+G10 mw=175 under agreement stage=[Contracted](the reader's measure) st=WV date=[2031F] kind=data centers (the words after it), the reader x2 ['2026-07-28', '2026-10-27']
+   W: 
+G11 mw=175 under agreement stage=[Contracted](the reader's measure) st=WV date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G12 mw=175 under agreement stage=[Contracted](the reader's measure) st=WV date=[2036F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G13 mw=190 under agreement stage=[Contracted](the reader's measure) st=WV date=[2026F] kind=data centers (the words after it), the reader x2 ['2026-02-17', '2026-04-28']
+   W: 
+G14 mw=190 under agreement stage=[Contracted](the reader's measure) st=WV date=[2031F] kind=data centers (the words after it), the reader x2 ['2026-02-17', '2026-04-28']
+   W: 
+G15 mw=190 under agreement stage=[Contracted](the reader's measure) st=WV date=[2035F] kind=data centers (the words after it), the reader x2 ['2026-02-17', '2026-04-28']
+   W: 
+G16 mw=260 asked stage=[Pipeline](the reader's measure) st=WV date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G17 mw=275 under agreement stage=[Contracted](the reader's measure) st=PA date=[2026F] kind=data centers (the words after it), the reader x4 ['2026-02-17', '2026-04-28', '2026-07-28', '2026-10-27']
+   W: 
+G18 mw=495 under agreement stage=[Contracted](the reader's measure) st=PA date=[2031F] kind=data centers (the words after it), the reader x2 ['2026-02-17', '2026-04-28']
+   W: 
+G19 mw=495 under agreement stage=[Contracted](the reader's measure) st=PA date=[2035F] kind=data centers (the words after it), the reader x2 ['2026-02-17', '2026-04-28']
+   W: 
+G20 mw=550 asked stage=[Pipeline](the reader's measure) st=PA date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G21 mw=625 asked stage=[Pipeline](the reader's measure) st=WV date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G22 mw=630 asked stage=[Pipeline](the reader's measure) st=WV date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G23 mw=670 asked stage=[Pipeline](the reader's measure) st=MD date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G24 mw=770 under agreement stage=[Contracted](the reader's measure) st=PA date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G25 mw=825 under agreement stage=[Contracted](the reader's measure) st=MD date=[2026F] kind=data centers (the words after it), the reader x4 ['2026-02-17', '2026-04-28', '2026-07-28', '2026-10-27']
+   W: 
+G26 mw=825 under agreement stage=[Contracted](the reader's measure) st=OH date=[2026F] kind=data centers (the words after it), the reader x2 ['2026-02-17', '2026-07-28']
+   W: 
+G27 mw=900 under agreement stage=[Contracted](the reader's measure) st=OH date=[2026F] kind=data centers (the words after it), the reader x2 ['2026-04-28', '2026-10-27']
+   W: 
+G28 mw=930 asked stage=[Pipeline](the reader's measure) st=NJ date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G29 mw=990 under agreement stage=[Contracted](the reader's measure) st=PA date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G30 mw=1010 asked stage=[Pipeline](the reader's measure) st=WV date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G31 mw=1040 asked stage=[Pipeline](the reader's measure) st=NJ date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G32 mw=1100 under agreement stage=[under agreement](the sentence) st=OH date=[] kind=large load; the sentence names data centers x1 ['2024-11-08']
+   W: large load studies >500MW in 2024 estimated at +30,000MW • Projected data center growth through 2033 of +4,000MW, with +1,100MW under agreement $4.3 $4.5 $4.6 $4.9 $5.1 $5.5 2023A 2024F 2025F 2026F 2027F 2028F Affordability Averag
+G33 mw=1110 asked stage=[Pipeline](the reader's measure) st=NJ date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G34 mw=1120 asked stage=[Pipeline](the reader's measure) st=MD date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G35 mw=1200 under agreement stage=[under agreement](the sentence) st= date=[] kind=large load; the sentence names data centers x1 ['2024-11-08']
+   W: large load studies >500MW in 2024 estimated at +17,500MW • Projected data center growth through 2033 of +3,000MW, with +1,200MW under agreement MD Average Customer Bills, as of 1/1/24 except where noted (3/27/24) Key Formula Inves
+G36 mw=1350 asked stage=[Pipeline](the reader's measure) st=PA date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G37 mw=1350 under agreement stage=[Contracted](the sentence) st= date=[by 2035] kind=data centers (the words before it) x1 ['2026-06-01']
+   W: positioned to take advantage of data center growth, both in our service territory and across the region (MW) Additional 1.35 GWs of Contracted demand by 2035 up 32% since 1Q26 (4.3 GW) and nearly doubled since Feb. 2025 (2.9 GW) -
+G38 mw=1425 asked stage=[Pipeline](the reader's measure) st=NJ date=[2036F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G39 mw=1430 asked stage=[Pipeline](the reader's measure) st=NJ date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G40 mw=1480 under agreement stage=[Contracted](the reader's measure) st=MD date=[2031F] kind=data centers (the words after it), the reader x3 ['2026-02-17', '2026-04-28', '2026-07-28']
+   W: 
+G41 mw=1480 under agreement stage=[Contracted](the reader's measure) st=MD date=[2035F] kind=data centers (the words after it), the reader x2 ['2026-02-17', '2026-04-28']
+   W: 
+G42 mw=1500 asked stage=[opportunities](the sentence) st= date=[] kind=large load; the sentence names data centers x1 ['2026-07-28']
+   W:  within PJM - to compete for opportunities Data Center Demand • Since April, contracted 2.1 GW of new demand and expect 1.5 GW to be contracted in the next two weeks • Continue to see incremental investment opportunities from cont
+G43 mw=1515 asked stage=[Pipeline](the reader's measure) st=OH date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G44 mw=1530 asked stage=[Pipeline](the reader's measure) st=NJ date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G45 mw=1585 asked stage=[Pipeline](the reader's measure) st=MD date=[2036F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G46 mw=1605 asked stage=[Pipeline](the reader's measure) st=WV date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G47 mw=1610 asked stage=[Pipeline](the reader's measure) st=WV date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G48 mw=1670 asked stage=[Pipeline](the reader's measure) st=PA date=[2031F] kind=data centers (the words after it), the reader x2 ['2026-07-28', '2026-10-27']
+   W: 
+G49 mw=1675 asked stage=[Pipeline](the reader's measure) st=NJ date=[2035F] kind=data centers (the words after it), the reader x2 ['2026-04-28', '2026-07-28']
+   W: 
+G50 mw=1760 asked stage=[Pipeline](the reader's measure) st=MD date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G51 mw=1840 under agreement stage=[Contracted](the reader's measure) st=OH date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G52 mw=1840 under agreement stage=[Contracted](the reader's measure) st=OH date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G53 mw=1930 asked stage=[Pipeline](the reader's measure) st=PA date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G54 mw=1955 asked stage=[Pipeline](the reader's measure) st=MD date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G55 mw=1965 asked stage=[Pipeline](the reader's measure) st=OH date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G56 mw=1975 asked stage=[Pipeline](the reader's measure) st=MD date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G57 mw=2000 under agreement stage=[under agreement](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2024-11-08']
+   W: Data Center Growth EEI - Published November 8, 20248 380 1,800 1,800 2,000 2,400 2,400 2,400 2,400 2,400 220 150 500 1,500 2,800 4,100 4,700 4,800 600 1,800 
+G58 mw=2010 under agreement stage=[Contracted](the reader's measure) st=OH date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G59 mw=2010 under agreement stage=[Contracted](the reader's measure) st=OH date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G60 mw=2010 under agreement stage=[Contracted](the reader's measure) st=PA date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G61 mw=2010 under agreement stage=[Contracted](the reader's measure) st=PA date=[2036F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G62 mw=2045 under agreement stage=[Contracted](the reader's measure) st=MD date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G63 mw=2100 under agreement stage=[contracted](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2026-07-28']
+   W: expertise and strategic location within PJM - to compete for opportunities Data Center Demand • Since April, contracted 2.1 GW of new demand and expect 1.5 GW to be contracted in the next two weeks • Continue to see incremental in
+G64 mw=2115 under agreement stage=[Contracted](the reader's measure) st= date=[2026F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G65 mw=2130 under agreement stage=[Contracted](the reader's measure) st= date=[2026F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G66 mw=2190 under agreement stage=[Contracted](the reader's measure) st= date=[2026F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G67 mw=2190 under agreement stage=[contracted](the reader's measure) st= date=[2029F] kind=large load; data centers not named in the sen x1 ['2025-07-30']
+   W: 
+G68 mw=2205 under agreement stage=[Contracted](the reader's measure) st= date=[2026F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G69 mw=2270 under agreement stage=[Contracted](the reader's measure) st=OH date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G70 mw=2270 under agreement stage=[Contracted](the reader's measure) st=OH date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G71 mw=2420 under agreement stage=[Contracted](the reader's measure) st=OH date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G72 mw=2570 under agreement stage=[Contracted](the reader's measure) st=OH date=[2036F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G73 mw=2600 under agreement stage=[contracted](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-04-23']
+   W: 
+G74 mw=2665 asked stage=[Pipeline](the reader's measure) st=OH date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G75 mw=2695 under agreement stage=[contracted](the reader's measure) st= date=[2029F] kind=large load; data centers not named in the sen x1 ['2025-07-30']
+   W: 
+G76 mw=2700 asked stage=[Pipeline](the reader's measure) st=PA date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G77 mw=2700 in study stage=[large load studies](the sentence) st=NJ date=[] kind=large load; the sentence names data centers x1 ['2024-11-08']
+   W: Increase 2028F vs. 2023 Rate Base • 2024 Data Center Peak load 30MW • 4 large load studies >500MW in 2024 estimated at +2,700MW 9.6% 10.2% Dx Tx Allowed ROEs
+G78 mw=2845 under agreement stage=[Contracted](the reader's measure) st=MD date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G79 mw=2930 asked stage=[Pipeline](the reader's measure) st=OH date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G80 mw=3000 asked stage=[potential](the sentence) st=WV date=[] kind=large load; the sentence names data centers x1 ['2026-10-27']
+   W:  ~6x to ~6 GW since beginning of the year ■ Plan to provide additional updates in early 2027 Advancing discussions with 3 GW of potential load Issued initial RFP for 3 GW of turbines and major equipment Exploring bridge power opti
+G81 mw=3000 not stated stage=[]() st= date=[through 2033] kind=data centers (the words before it) x1 ['2024-11-08']
+   W: oad 70MW+ • 22 large load studies >500MW in 2024 estimated at +17,500MW • Projected data center growth through 2033 of +3,000MW, with +1,200MW under agreement MD Average Customer Bills, as of 1/1/24 except where noted (3/27/24) Ke
+G82 mw=3045 under agreement stage=[Contracted](the reader's measure) st=MD date=[2036F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G83 mw=3400 asked stage=[Pipeline](the reader's measure) st=PA date=[2036F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G84 mw=3685 asked stage=[Pipeline](the reader's measure) st=MD date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G85 mw=3800 under agreement stage=[contracted](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-10-22']
+   W: 
+G86 mw=3885 asked stage=[Pipeline](the reader's measure) st=MD date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G87 mw=4000 asked stage=[Pipeline](the sentence) st= date=[] kind=large load; the sentence names data centers x1 ['2026-10-27']
+   W: Contracted data center demand nearly doubled at ~8 GW ➢ Pipeline demand at 19 GW; in active contract negotiations with ~4 GW ➢ WV Pipeline demand increased ~6x to ~6 GW ■ Expect order for WV Maidsville CCGT facility in 4Q26 ➢ Sign
+G88 mw=4000 asked stage=[negotiations](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-10-27']
+   W: om large-load customers, nearly double since the beginning of the year, and is in active negotiations for approximately 4 gigawatts of additional load.
+G89 mw=4000 asked stage=[negotiations](the sentence) st= date=[] kind=large load; the text read before it names dat x1 ['2026-10-28']
+   W: 026, FirstEnergy has contracted approximately 8 GWs of capacity and was in active negotiations concerning approximately 4 GWs of additional load.
+G90 mw=4000 not stated stage=[]() st=OH date=[through 2033] kind=data centers (the words before it) x1 ['2024-11-08']
+   W: ad 160MW+ • 42 large load studies >500MW in 2024 estimated at +30,000MW • Projected data center growth through 2033 of +4,000MW, with +1,100MW under agreement $4.3 $4.5 $4.6 $4.9 $5.1 $5.5 2023A 2024F 2025F 2026F 2027F 2028F Affor
+G91 mw=4085 asked stage=[Pipeline](the reader's measure) st=WV date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G92 mw=4085 under agreement stage=[Contracted](the reader's measure) st= date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G93 mw=4085 under agreement stage=[Contracted](the reader's measure) st= date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G94 mw=4100 under agreement stage=[Contracted](the sentence) st= date=[] kind=large load; the sentence names data centers x2 ['2026-02-17']
+   W: control of property, permitting, development plans, public disclosure of project, etc. ■ Long-term Contracted demand of 4.1 GW increased over 40% since Feb. 2025 (2.9 GW) and increased 8% since Nov. 2025 (3.8 GW) - Contracted repr
+G95 mw=4255 under agreement stage=[Contracted](the reader's measure) st= date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G96 mw=4255 under agreement stage=[Contracted](the reader's measure) st= date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G97 mw=4300 not stated stage=[]() st=WV date=[] kind=large load; the sentence names data centers x1 ['2026-07-28']
+   W: cted and pipeline) increased 30% since first quarter, with contracted demand at 6.4 GW; West Virginia demand up 137% to 4.3 GW
+G98 mw=4300 under agreement stage=[Contracted](the sentence) st= date=[2035F] kind=large load; the sentence names data centers x1 ['2026-04-28']
+   W:  as control of property, permitting, development plans, public disclosure of project, etc. ■ 2035F Contracted demand of 4.3 GW is up 4% since Feb. 2026 (4.1 GW) and increased 47% since Feb. 2025 (2.9 GW) - Contracted represents a 
+G99 mw=4400 asked stage=[Pipeline](the reader's measure) st=PA date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G100 mw=4775 under agreement stage=[Contracted](the reader's measure) st= date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G101 mw=5000 asked stage=[Pipeline](the reader's measure) st=OH date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G102 mw=5165 asked stage=[Pipeline](the reader's measure) st=OH date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G103 mw=5575 not stated stage=[]() st= date=[through 2029] kind=data centers (the words before it) x1 ['2025-02-27']
+   W: A need to serve the load obligations of these data centers, which could be up to 5,575 MWs through 2029, has the potential to adversely impact our business, results of operations, financial c
+G104 mw=5600 under agreement stage=[contracted](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2026-06-01']
+   W: ly 2027-June 2030 period; Proposed 15% increase in investments ➢ Data Centers: 32% increase in contracted demand; Up to 5.6 GW, with additional contracts near completion ■ Diverse jurisdictions / regulatory frameworks provide flex
+G105 mw=5870 asked stage=[Pipeline](the reader's measure) st=WV date=[2036F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G106 mw=6000 asked stage=[interest](the sentence) st= date=[] kind=large load; the sentence names data centers x1 ['2026-06-01']
+   W: m data center developers and hyperscalers • Total contracted and pipeline demand of 1.8 GW, with additional interest of 6+ GWs not yet in pipeline
+G107 mw=6115 asked stage=[pipeline](the reader's measure) st= date=[beyond 2029F] kind=large load; data centers not named in the sen x1 ['2025-07-30']
+   W: 
+G108 mw=6290 asked stage=[Pipeline](the reader's measure) st=OH date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G109 mw=6360 under agreement stage=[Contracted](the reader's measure) st= date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G110 mw=6390 asked stage=[Pipeline](the reader's measure) st= date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G111 mw=6400 under agreement stage=[Contracted](the sentence) st= date=[] kind=large load; the text read before it names dat x1 ['2026-07-28']
+   W: Additions (Not in Pipeline) Load Studies (1) 101 GW OH PA MD WV NJ Total Demand 24.8 GW +30% vs. 1Q26 Contracted Demand 6.4 GW +50% vs. 1Q26 OH Total +1,550 MW
+G112 mw=6400 under agreement stage=[contracted](the sentence) st= date=[] kind=large load; the sentence names data centers x1 ['2026-07-28']
+   W: Data center demand (contracted and pipeline) increased 30% since first quarter, with contracted demand at 6.4 GW; West Virginia demand up 137% to 4.3 GW
+G113 mw=6540 asked stage=[Pipeline](the reader's measure) st= date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G114 mw=6730 under agreement stage=[Contracted](the reader's measure) st= date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G115 mw=6790 asked stage=[Pipeline](the reader's measure) st=OH date=[2036F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G116 mw=7000 asked stage=[pipeline](the sentence) st= date=[through 2033] kind=data centers (the words after it) x1 ['2024-11-08']
+   W: h EEI - Published November 8, 20248 380 1,800 1,800 2,000 2,400 2,400 2,400 2,400 2,400 220 150 500 1,500 2,800 4,100 4,700 4,800 600 1,800 1,950 2,500 3,900 5,200 6,500 7,100 7,200 2025F 2026F 2027F 2028F 2029F 2030F 2031F 2032F 
+G117 mw=7430 asked stage=[Pipeline](the reader's measure) st= date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G118 mw=7510 asked stage=[Pipeline](the reader's measure) st= date=[2031F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G119 mw=7880 under agreement stage=[Contracted](the reader's measure) st= date=[2036F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G120 mw=7900 under agreement stage=[Contracted](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-10-27']
+   W:  (Not in Pipeline) Load Studies (1) 117 GW OH PA MD WV NJ Total Demand 27 GW ~60% increase since YE25 Contracted Demand 7.9 GW Nearly doubled since YE25
+G121 mw=7900 under agreement stage=[contracted](the sentence) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-10-27']
+   W: Across its service territory, FirstEnergy has 7.9 gigawatts of contracted demand from large-load customers, nearly double since the beginning of the year, a
+G122 mw=8000 under agreement stage=[Contracted](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2026-10-27']
+   W: f $2.20 - 9% above 2025 ➢ Advancing key regulatory strategies ■ Reaffirming 2026 Core EPS(1) Guidance range of $2.62-$2.82, at or slightly above midpoint ■ Reaffirming Long-Term Core EPS(1) CAGR near the top end of 6-8% (2026-2030
+G123 mw=8000 under agreement stage=[contracted](the sentence) st= date=[] kind=large load; the text read before it names dat x1 ['2026-10-28']
+   W: As of October 27, 2026, FirstEnergy has contracted approximately 8 GWs of capacity and was in active negotiations concerning approximately 4 GWs of additional load.
+G124 mw=8800 in study stage=[large load studies](the sentence) st=PA date=[] kind=large load; the sentence names data centers x1 ['2024-11-08']
+   W: crease 2028F vs. 2023 Rate Base • 2024 Data Center Peak load 160MW+ • 9 large load studies >500MW in 2024 estimated at +8,800MW Affordability Average Customer Bills, as of 1/1/24, except where noted 1.7% 1.6% 2.0% 1.5% 5.6% 3.8% 1
+G125 mw=11000 asked stage=[pipeline](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2025-07-30']
+   W: n Window 1 and expect project award announcement in 1Q 2026 ➢ Data Center demand in the pipeline continues to increase; 11+ GWs beyond 2029, 80%+ increase vs.
+G126 mw=11130 asked stage=[pipeline](the reader's measure) st= date=[beyond 2029F] kind=large load; data centers not named in the sen x1 ['2025-07-30']
+   W: 
+G127 mw=11700 asked stage=[pipeline](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-10-22']
+   W: 
+G128 mw=12900 asked stage=[Pipeline](the sentence) st= date=[] kind=large load; the sentence names data centers x1 ['2026-02-17']
+   W: dvantage of data center growth, both in our service territory and across the region (MW) ■ Long-term Pipeline demand of 12.9 GW more than doubled since Feb. 2025 (6.1 GW) and increased 10% since Nov. 2025 (11.7 GW) - Pipeline incl
+G129 mw=12900 asked stage=[Pipeline](the reader's measure) st= date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-02-17']
+   W: 
+G130 mw=13000 asked stage=[opportunity](the sentence) st= date=[] kind=data centers (the words after it) x2 ['2026-02-17']
+   W: line - 260 1,010 Total 190 450 1,200 NJ Contracted 15 80 80 Pipeline - 1,040 1,110 Total 15 1,120 1,190 FE Contracted 2,130 4,085 4,085 Pipeline - 6,540 12,900 Total 2,130 10,625 16,985 1 49 15 Requested In-Process Completed Poten
+G131 mw=14365 not stated stage=[]() st= date=[] kind=large load; the sentence names data centers x1 ['2025-07-30']
+   W:  Published July 30, 20257 2,695 3,235 2,955 11,130 2025F 2026F 2027F 2028F 2029F Beyond 2029F Pipeline Contracted 5,650 14,365 MW Contracted represents a contract to construct facilities as outlined in the construction agreement s
+G132 mw=14865 asked stage=[Pipeline](the reader's measure) st= date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-04-28']
+   W: 
+G133 mw=14900 asked stage=[Pipeline](the sentence) st= date=[2035F] kind=large load; the sentence names data centers x1 ['2026-04-28']
+   W: ke advantage of data center growth, both in our service territory and across the region (MW) ■ 2035F Pipeline demand of 14.9 GW is up 15% since Feb. 2026 (12.9 GW) and has more than doubled since Feb. 2025 (6.1 GW) - Pipeline incl
+G134 mw=16985 not stated stage=[]() st= date=[through 2035] kind=data centers (the words before it) x1 ['2026-02-18']
+   W: A need to serve the load obligations of these data centers, which could be up to 16,985 MWs through 2035, has the potential to adversely impact our business, results of operations, financial 
+G135 mw=17500 in study stage=[studies](the sentence) st= date=[] kind=data centers (the words after it) x1 ['2024-11-08']
+   W: crease 2028F vs. 2023 Rate Base • 2024 Data Center Peak load 70MW+ • 22 large load studies >500MW in 2024 estimated at +17,500MW • Projected data center growth through 2033 of +3,000MW, with +1,200MW under agreement MD Average Cus
+G136 mw=18425 asked stage=[Pipeline](the reader's measure) st= date=[2035F] kind=data centers (the words after it), the reader x1 ['2026-07-28']
+   W: 
+G137 mw=19000 asked stage=[negotiations](the sentence) st= date=[] kind=large load; the sentence names data centers x1 ['2026-10-27']
+   W: ties to increase long-term earnings growth ■ Contracted data center demand nearly doubled at ~8 GW ➢ Pipeline demand at 19 GW; in active contract negotiations with ~4 GW ➢ WV Pipeline demand increased ~6x to ~6 GW ■ Expect order f
+G138 mw=19070 asked stage=[Pipeline](the reader's measure) st= date=[2036F] kind=data centers (the words after it), the reader x1 ['2026-10-27']
+   W: 
+G139 mw=30000 in study stage=[studies](the sentence) st=OH date=[] kind=data centers (the words after it) x1 ['2024-11-08']
+   W:  Rate Base 2.1M Ohio customers • 2024 Data Center Peak load 160MW+ • 42 large load studies >500MW in 2024 estimated at +30,000MW • Projected data center growth through 2033 of +4,000MW, with +1,100MW under agreement $4.3 $4.5 $4.6
+G140 mw=38000 in study stage=[studies](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-10-22']
+   W: 
+G141 mw=65000 in study stage=[studies](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-02-17']
+   W: 
+G142 mw=70000 in study stage=[studies](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-04-23']
+   W: 
+G143 mw=80000 in study stage=[studies](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2025-04-23']
+   W: 
+G144 mw=95000 in study stage=[studies](the sentence) st= date=[] kind=data centers (the words after it) x1 ['2025-07-30']
+   W: 0%+ since February 2025 (11,130 MW vs. 6,115 MW) ■ Contracted demand in 2029F increased by ~25% since February 2025 (2,695 MW vs. 2,190 MW) ■ In 2025, received over 40 new large load studies, primarily in PA and OH - Since January
+G145 mw=95000 in study stage=[studies](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-04-28']
+   W: 
+G146 mw=101000 in study stage=[studies](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-07-28']
+   W: 
+G147 mw=117000 in study stage=[studies](the reader's measure) st= date=[] kind=large load; data centers not named in the sen x1 ['2026-10-27']
+   W: 

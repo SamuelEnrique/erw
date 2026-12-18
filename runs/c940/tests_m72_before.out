@@ -1,0 +1,15 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+________ TestMendSeventyTwo.test_industrial_load_holding_data_centers _________
+
+self = <test_session26020_c940_mend13.TestMendSeventyTwo testMethod=test_industrial_load_holding_data_centers>
+
+    def test_industrial_load_holding_data_centers(self):  # CenterPoint's release of 23 April 2026
+        r, _ = read(find("centerpoint", "Announces 12.2 gigawatts of firmly committed industrial load at Houston Electric", filed="2026-04-23"))
+>       self.assertFalse(r["12.2"]["x_load_kind"].startswith("not data centers"))
+E       AssertionError: True is not false
+
+tests\test_session26020_c940_mend13.py:697: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendSeventyTwo::test_industrial_load_holding_data_centers
+1 failed, 1 passed, 117 deselected in 0.32s

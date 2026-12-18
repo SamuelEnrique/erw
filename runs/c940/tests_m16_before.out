@@ -1,0 +1,17 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_____ TestMendSixteen.test_commitments_from_customers_are_under_agreement _____
+
+self = <test_session26020_c940_mend13.TestMendSixteen testMethod=test_commitments_from_customers_are_under_agreement>
+
+    def test_commitments_from_customers_are_under_agreement(self):  # AEP's release of 30 July 2024
+        r, _ = read(find("aep", "commitments from customers for more than 15 gigawatts", filed="2024-07-30"))
+>       self.assertEqual(r["15"]["status"], "under agreement")
+E       AssertionError: 'in service' != 'under agreement'
+E       - in service
+E       + under agreement
+
+tests\test_session26020_c940_mend13.py:122: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendSixteen::test_commitments_from_customers_are_under_agreement
+1 failed, 14 deselected in 0.26s

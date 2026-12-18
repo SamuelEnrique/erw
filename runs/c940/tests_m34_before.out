@@ -1,0 +1,16 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_ TestMendThirtyFour.test_new_agreements_with_hyperscalers_beside_a_ppa_backlog _
+
+self = <test_session26020_c940_mend13.TestMendThirtyFour testMethod=test_new_agreements_with_hyperscalers_beside_a_ppa_backlog>
+
+    def test_new_agreements_with_hyperscalers_beside_a_ppa_backlog(self):  # AES's release of 1 August 2024
+        r, s = read(find("aes", "we signed 2.2 GW of new agreements with data center hyperscalers", filed="2024-08-01"))
+>       self.assertEqual((s["2.2 GW"], "2.2" in r), ("a power sale, not load", False))
+                          ^^^^^^^^^^^
+E       KeyError: '2.2 GW'
+
+tests\test_session26020_c940_mend13.py:387: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtyFour::test_new_agreements_with_hyperscalers_beside_a_ppa_backlog
+1 failed, 64 deselected in 0.28s

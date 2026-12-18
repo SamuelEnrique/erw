@@ -1,0 +1,16 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+__ TestMendSeventyEight.test_additional_load_names_the_figure_before_it_load __
+
+self = <test_session26020_c940_mend13.TestMendSeventyEight testMethod=test_additional_load_names_the_figure_before_it_load>
+
+    def test_additional_load_names_the_figure_before_it_load(self):  # FirstEnergy's 10-Q of 28 October 2026
+        r, _ = read(find("firstenergy", "has contracted approximately 8 GWs of capacity", filed="2026-10-28"))
+>       self.assertEqual(r["8"]["status"], "under agreement")
+                         ^^^^^^
+E       KeyError: '8'
+
+tests\test_session26020_c940_mend13.py:756: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendSeventyEight::test_additional_load_names_the_figure_before_it_load
+1 failed, 1 passed, 127 deselected in 0.29s

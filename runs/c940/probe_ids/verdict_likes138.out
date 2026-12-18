@@ -1,0 +1,67 @@
+group 1: northwestern 150 MW | ## ▪ company: atlas power ▪ load: ## mw expected to grow to  <>  mw ▪ start date: january #### ▪ agreement status: letter of
+   6 rows, verdicts ['known limits', 'right'], fields that differ: ['x_state', 'x_grid']
+   cfea3c7c9dedf772 2025-02-13 8-K   right        asked            MT  NorthWestern Energy Group  7 eye read(s) agree
+   0496c41a0cc59e8c 2025-03-25 8-K   right        asked            MT  NorthWestern Energy Group  4 eye read(s) agree
+   08943f5500b648ec 2025-06-05 8-K   known limits asked                NorthWestern Energy Group  settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWest
+   a090279ba336645c 2025-09-03 8-K   known limits asked                NorthWestern Energy Group  4 eye read(s) agree
+   86270fc4e034de39 2025-11-10 8-K   right        asked            MT  NorthWestern Energy Group  5 eye read(s) agree
+   cc1959fcf114bd2c 2025-12-09 8-K   right        asked            MT  NorthWestern Energy Group  5 eye read(s) agree
+group 2: northwestern 175 MW | d: july ##, #### ▪ company: quantica infrastructure ▪ load:  <> mw growing to ###mw by #### ▪ start date: #### ▪ agreement s
+   3 rows, verdicts ['known limits', 'right'], fields that differ: ['x_state', 'x_grid']
+   cd7d33558cc26036 2025-09-03 8-K   known limits asked                NorthWestern Energy Group  settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWest
+   e4b2abb18b2a1a8d 2025-11-10 8-K   right        asked            MT  NorthWestern Energy Group  9 eye read(s) agree
+   b002921fa7ac18fc 2025-12-09 8-K   right        asked            MT  NorthWestern Energy Group  6 eye read(s) agree
+group 3: northwestern 250 MW | mpany: sabey data centers ▪ load: ## mw expected to grow to  <>  mw ▪ start date: mid-#### ▪ agreement status: letter of int
+   4 rows, verdicts ['known limits', 'not sure'], fields that differ: ['status', 'x_stage_words', 'x_state', 'x_grid']
+   4500a5972f6cb5fd 2025-06-05 8-K   known limits asked                NorthWestern Energy Group  settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWest
+   b7b79290d268903b 2025-09-03 8-K   known limits asked                NorthWestern Energy Group  settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWest
+   1c8dbee76c17b2c4 2025-11-10 8-K   not sure     under agreement  MT  NorthWestern Energy Group  settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before
+   6891c526972fdb23 2025-12-09 8-K   not sure     under agreement  MT  NorthWestern Energy Group  settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before
+group 4: northwestern 50 MW | ed: december ##, #### ▪ company: sabey data centers ▪ load:  <>  mw expected to grow to ### mw ▪ start date: mid-#### ▪ agre
+   4 rows, verdicts ['known limits', 'not sure'], fields that differ: ['status', 'x_stage_words', 'x_state', 'x_grid']
+   8ba2d27ae5b4ece6 2025-06-05 8-K   known limits asked                NorthWestern Energy Group  6 eye read(s) agree
+   e2a76702643cb044 2025-09-03 8-K   known limits asked                NorthWestern Energy Group  2 eye read(s) agree
+   dccae3bfbf9d36f9 2025-11-10 8-K   not sure     under agreement  MT  NorthWestern Energy Group  settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before
+   c60a86fa91c1b62f 2025-12-09 8-K   not sure     under agreement  MT  NorthWestern Energy Group  settled by hand: Q4 is open: NorthWestern's development agreements read under agreement (earlier reads, before
+group 5: northwestern 500 MW | ▪ company: quantica infrastructure ▪ load: ###mw growing to  <> mw by #### ▪ start date: #### ▪ agreement status: letter of 
+   3 rows, verdicts ['known limits', 'right'], fields that differ: ['x_state', 'x_grid']
+   3847773d60910931 2025-09-03 8-K   known limits asked                NorthWestern Energy Group  4 eye read(s) agree
+   70387346a2525dac 2025-11-10 8-K   right        asked            MT  NorthWestern Energy Group  4 eye read(s) agree
+   7458e5120843091f 2025-12-09 8-K   right        asked            MT  NorthWestern Energy Group  3 eye read(s) agree
+group 6: northwestern 75 MW | announced: december ##, #### ▪ company: atlas power ▪ load:  <>  mw expected to grow to ### mw ▪ start date: january #### ▪ 
+   6 rows, verdicts ['known limits', 'right'], fields that differ: ['x_state', 'x_grid']
+   31bb683c82145ecc 2025-02-13 8-K   right        asked            MT  NorthWestern Energy Group  7 eye read(s) agree
+   65ea67c7aedc75d7 2025-03-25 8-K   right        asked            MT  NorthWestern Energy Group  7 eye read(s) agree
+   de716dd18ddcb361 2025-06-05 8-K   known limits asked                NorthWestern Energy Group  settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWest
+   d00f8604b3d2868b 2025-09-03 8-K   known limits asked                NorthWestern Energy Group  settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (NorthWest
+   b26949e6e7e1f8ee 2025-11-10 8-K   right        asked            MT  NorthWestern Energy Group  8 eye read(s) agree
+   683443c8316ca15a 2025-12-09 8-K   right        asked            MT  NorthWestern Energy Group  8 eye read(s) agree
+group 7: wec 1.3 GW | ## strong regional growth  <>  gw of demand forecasted through #### vantage data centers i
+   6 rows, verdicts ['known limits', 'right'], fields that differ: ['x_state', 'x_service_year']
+   825a8b2be8c75fff 2026-05-11 8-K   known limits not stated           WEC Energy Group Inc       3 eye read(s) agree
+   b88fd445144ea358 2026-06-01 8-K   known limits not stated           WEC Energy Group Inc       settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Por
+   cc4557e862fe9c14 2026-08-03 8-K   right        not stated       WI  WEC Energy Group Inc       settled by hand: Wisconsin Electric's copy takes WI as the filer; eye read 93's 'no state' does not fit the ro
+   c7d8629f7e3814f3 2026-09-04 8-K   right        not stated       WI  WEC Energy Group Inc       5 eye read(s) agree
+   8e982bd1f5804eb5 2026-11-06 8-K   right        not stated       WI  WEC Energy Group Inc       4 eye read(s) agree
+   f4c5cf7ee2cc2ac2 2026-12-04 8-K   right        not stated       WI  WEC Energy Group Inc       6 eye read(s) agree
+group 8: wec 2.2 GWs | this site has the potential to add an incremental  <>  gws, for a total of up to #.# gws over time.
+   8 rows, verdicts ['known limits', 'right'], fields that differ: ['x_state', 'parties']
+   251f0f142d04301d 2026-02-20 10-K  right        asked            WI  WEC Energy Group Inc       5 eye read(s) agree
+   f108430068aaf2df 2026-02-20 10-K  right        asked            WI  Wisconsin Electric Power C 9 eye read(s) agree
+   dece7a4c8bc529b8 2026-05-07 10-Q  right        asked            WI  WEC Energy Group Inc       5 eye read(s) agree
+   ed9b3153543c7bdb 2026-05-07 10-Q  right        asked            WI  Wisconsin Electric Power C 4 eye read(s) agree
+   637b3efb33981075 2026-08-04 10-Q  right        asked            WI  Wisconsin Electric Power C 5 eye read(s) agree
+   e04b5333fee8b1a1 2026-08-04 10-Q  known limits asked                WEC Energy Group Inc       6 eye read(s) agree
+   5b32bc99ba1d35e8 2026-10-30 10-Q  right        asked            WI  Wisconsin Electric Power C 6 eye read(s) agree
+   82e1b66d4856273b 2026-10-30 10-Q  known limits asked                WEC Energy Group Inc       settled by hand: the blind second read (eye read 100, C940-301) found a listed Known limit the one earlier rea
+group 9: wec 3.5 GW | ruction jobs ▪ #,###+ permanent jobs ▪ site potential up to  <>  gw over time ▪ approximately #,### acres © vantage data cen
+   8 rows, verdicts ['known limits', 'right'], fields that differ: ['x_state']
+   a1168b8d54f595de 2026-02-06 8-K   known limits asked                WEC Energy Group Inc       7 eye read(s) agree
+   4a28a1722385282e 2026-03-02 8-K   known limits asked                WEC Energy Group Inc       3 eye read(s) agree
+   63bf604b4c0ed497 2026-04-01 8-K   known limits asked                WEC Energy Group Inc       settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Por
+   b6ac60403aa0e414 2026-05-11 8-K   known limits asked                WEC Energy Group Inc       6 eye read(s) agree
+   306d1f2561ca7086 2026-06-01 8-K   known limits asked                WEC Energy Group Inc       settled by hand: listed: a place named only by its city, or a slide naming no state, gives no state (WEC's Por
+   64aa4868754c08d3 2026-08-03 8-K   right        asked            WI  WEC Energy Group Inc       4 eye read(s) agree
+   83566f376c0d1633 2026-09-04 8-K   right        asked            WI  WEC Energy Group Inc       5 eye read(s) agree
+   1a658f926022791b 2026-11-06 8-K   right        asked            WI  WEC Energy Group Inc       3 eye read(s) agree
+settled rows grouped: 751; whose figure is not found in its text: 0; groups of several rows: 111; with differing verdicts: 9

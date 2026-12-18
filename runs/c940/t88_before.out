@@ -1,0 +1,22 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+_ TestMendEightyEight.test_black_hills_wyoming_electric_is_its_cheyenne_utility _
+
+self = <test_session26020_c940_mend13.TestMendEightyEight testMethod=test_black_hills_wyoming_electric_is_its_cheyenne_utility>
+
+    def test_black_hills_wyoming_electric_is_its_cheyenne_utility(self):  # Black Hills's 10-Q of 6 August 2026
+        r, _ = read(find("brighthorizon", "a 1.8 GW data center under Wyoming Electric's LPCS Tariff", filed="2026-08-06"))
+>       self.assertEqual((r["1.8"]["parties"], r["1.8"]["x_state"]), ("Cheyenne Light Fuel & Power", "WY"))
+E       AssertionError: Tuples differ: ("Bright Horizon Energy Corp (Black Hills Corp's CIK)", '') != ('Cheyenne Light Fuel & Power', 'WY')
+E       
+E       First differing element 0:
+E       "Bright Horizon Energy Corp (Black Hills Corp's CIK)"
+E       'Cheyenne Light Fuel & Power'
+E       
+E       - ("Bright Horizon Energy Corp (Black Hills Corp's CIK)", '')
+E       + ('Cheyenne Light Fuel & Power', 'WY')
+
+tests\test_session26020_c940_mend13.py:885: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendEightyEight::test_black_hills_wyoming_electric_is_its_cheyenne_utility
+1 failed, 1 passed, 148 deselected in 0.33s

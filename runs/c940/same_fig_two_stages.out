@@ -1,0 +1,48 @@
+aep 2026-07-30 69000 under agreement  st=    | stage=[contracted loa](the sentence) | Texas bringing total contracted load growth through to
+aep 2026-07-30 69000 not stated       st=    | stage=[]() | Expands new load additions to
+
+aes 2024-08-01 1200 under agreement  st=    | stage=[Signed agreements](the sentence) | new data center load at US utilities
+aes 2024-08-01 1200 not stated       st=    | stage=[]() | new data center load at US utilities
+
+aes 2024-10-31 900 not stated       st=OH  | stage=[]() | new data center load growth at AES Ohio
+aes 2024-10-31 900 under agreement  st=OH  | stage=[signed agreements](the sentence) | new load growth at AES Ohio
+
+aes 2025-02-28 2100 under agreement  st=OH  | stage=[signed agreements](the sentence) | new load growth at AES Ohio
+aes 2025-02-28 2100 not stated       st=OH  | stage=[]() | data center growth at AES Ohio
+
+brighthorizon 2025-02-05 1000 asked            st=    | stage=[pipeline](the sentence) | have a pipeline of data center demand exceeding
+brighthorizon 2025-02-05 1000 not stated       st=    | stage=[]() | Projecting total data center load exceeding
+
+brighthorizon 2026-02-04 600 not stated       st=CO  | stage=[]() | data center demand BKH
+brighthorizon 2026-02-04 600 not stated       st=WY  | stage=[]() | Feb Current plan includes Data center load of
+brighthorizon 2026-02-04 600 asked            st=    | stage=[pipeline](the sentence) | data center pipeline with minimal capital investment Long-term
+
+centerpoint 2026-10-27 12000 not stated       st=    | stage=[]() | Increasing and Accelerating Demand Expected Batch Zero demand
+centerpoint 2026-10-27 12000 asked            st=TX  | stage=[eligible](the figure before it) | Batch Zero demand plus
+
+dte 2026-03-23 1000 not stated       st=MI  | stage=[]() | approved and in plan Google
+dte 2026-03-23 1000 under agreement  st=MI  | stage=[contracts submitted](the sentence) | construction started Executed agreement with Google to serve
+
+dte 2026-04-30 1000 not stated       st=MI  | stage=[]() | approved and in plan Google
+dte 2026-04-30 1000 under agreement  st=MI  | stage=[executed 1 GW agreement](the sentence) | Oracle data center approved and moving forward executed
+
+dte 2026-05-15 1000 under agreement  st=MI  | stage=[executed 1 GW agreement](the sentence) | Oracle data center approved and moving forward executed
+dte 2026-05-15 1000 not stated       st=MI  | stage=[]() | approved and in plan Google
+
+dte 2026-07-28 1000 under agreement  st=MI  | stage=[executed 1 GW agreement](the sentence) | Oracle data center approved and moving forward executed
+dte 2026-07-28 1000 not stated       st=MI  | stage=[]() | approved and in plan Google
+
+dte 2026-09-28 1000 under agreement  st=MI  | stage=[executed 1 GW agreement](the sentence) | Oracle data center approved and moving forward executed
+dte 2026-09-28 1000 not stated       st=MI  | stage=[]() | approved and in plan Google
+
+exelon 2024-08-01 6000 not stated       st=    | stage=[](the reader's measure) | expected data center growth
+exelon 2024-08-01 6000 in study         st=IL  | stage=[engineering](the reader's measure) | high-density load projects in the engineering queue (over 30 projects, eventual 
+
+exelon 2026-10-30 9000 asked            st=    | stage=[pipeline](the reader's measure) | future pipeline
+exelon 2026-10-30 9000 not stated       st=IL  | stage=[](the reader's measure) | high probability load: advanced phases of design or backed by FERC-approved TSAs
+
+mdu 2026-05-07 50 in service       st=ND  | stage=[currently online](the sentence) | the incremental data center load is currently online
+mdu 2026-05-07 50 under agreement  st=ND  | stage=[electric service agreement](the sentence before) | center load is currently online with an additional
+mdu 2026-05-07 50 under agreement  st=SD  | stage=[electric service agreement](the sentence) | electricity to a data center near Leola
+
+groups 15

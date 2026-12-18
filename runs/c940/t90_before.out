@@ -1,0 +1,22 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+________ TestMendNinety.test_an_items_start_date_dates_its_first_load _________
+
+self = <test_session26020_c940_mend13.TestMendNinety testMethod=test_an_items_start_date_dates_its_first_load>
+
+    def test_an_items_start_date_dates_its_first_load(self):  # NorthWestern's slides of 13 February 2025
+        r, _ = read(find("northwestern", "Company: Confidential Data Center Developer", filed="2025-02-13"))
+>       self.assertEqual((r["50"]["x_service_date_words"], r["50"]["x_service_year"]), ("Start Date: Mid-2027", "2027"))
+E       AssertionError: Tuples differ: ('', '') != ('Start Date: Mid-2027', '2027')
+E       
+E       First differing element 0:
+E       ''
+E       'Start Date: Mid-2027'
+E       
+E       - ('', '')
+E       + ('Start Date: Mid-2027', '2027')
+
+tests\test_session26020_c940_mend13.py:906: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendNinety::test_an_items_start_date_dates_its_first_load
+1 failed, 1 passed, 152 deselected in 0.35s

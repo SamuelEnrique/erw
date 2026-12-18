@@ -1,0 +1,4 @@
+host_key,kind,method,url
+cpuc,robots,GET,https://www.cpuc.ca.gov/robots.txt
+cpuc,robots,GET,https://docs.cpuc.ca.gov/robots.txt
+cpuc,robots,GET,https://apps.cpuc.ca.gov/robots.txt

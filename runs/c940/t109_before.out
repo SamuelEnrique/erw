@@ -1,0 +1,33 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+___________ TestMendHundredNine.test_a_footnote_letter_on_the_unit ____________
+
+self = <test_session26020_c940_mend13.TestMendHundredNine testMethod=test_a_footnote_letter_on_the_unit>
+
+    def test_a_footnote_letter_on_the_unit(self):
+        r, _ = read(find("cms", "~195 MWb signed YTD", filed="2026-10-27"))
+>       self.assertEqual((r["195"]["status"], r["100"]["status"]), ("under agreement", "under agreement"))
+                          ^^^^^^^^
+E       KeyError: '195'
+
+tests\test_session26020_c940_mend13.py:1170: KeyError
+________ TestMendHundredNine.test_energy_and_ac_units_are_not_figures _________
+
+self = <test_session26020_c940_mend13.TestMendHundredNine testMethod=test_energy_and_ac_units_are_not_figures>
+
+    def test_energy_and_ac_units_are_not_figures(self):  # guard
+>       self.assertEqual([m.group(0) for m in R.FIG.finditer("450 MWh of energy, 100 MWac solar, 75 MWb signed")], ["75 MW"])
+E       AssertionError: Lists differ: [] != ['75 MW']
+E       
+E       Second list contains 1 additional elements.
+E       First extra element 0:
+E       '75 MW'
+E       
+E       - []
+E       + ['75 MW']
+
+tests\test_session26020_c940_mend13.py:1173: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredNine::test_a_footnote_letter_on_the_unit
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredNine::test_energy_and_ac_units_are_not_figures
+2 failed in 0.32s

@@ -1,0 +1,36 @@
+gone 5 [('coned', 2), ('centerpoint', 1), ('evergy', 1), ('pseg', 1)]
+  - centerpoint 2026-10-27 14000 in study < considered in future batches E load growth totals >
+  - coned 2025-02-20 1600 not stated < (continues the figure before it) MDt MMlb O&R >
+  - coned 2025-02-20 12610 not stated < Day Demand Steam Projected Hourly Peak Demand CECONY >
+  - evergy 2026-02-19 75 not stated < or existing customers adding load in excess of >
+  - pseg 2026-11-06 3500 not stated < Creek by years to and respectively - MW-Day >
+new 0
+changed 28 [(('in study', 'under agreement'), 14), (('asked', 'under agreement'), 11), (('under agreement', 'in service'), 2), (('asked', 'not stated'), 1)]
+  ~ ameren 2026-11-06 2800 asked -> under agreement electric service agreements | the company's
+  ~ ameren 2026-11-06 2800 asked -> under agreement electric service agreements | the company's
+  ~ centerpoint 2026-10-27 14000 asked -> not stated  | the company's
+  ~ cms 2026-04-28 450 under agreement -> in service  Online | the company's
+  ~ cms 2026-10-27 450 under agreement -> in service  Onlineb | the company's
+  ~ duke 2026-05-05 7600 asked -> under agreement Electric Service Agreements | the company's
+  ~ northwestern 2025-11-10 250 asked -> under agreement Development Agreement | the company's
+  ~ northwestern 2025-11-10 50 asked -> under agreement Development Agreement | the company's
+  ~ northwestern 2025-12-09 250 asked -> under agreement Development Agreement | the company's
+  ~ northwestern 2025-12-09 50 asked -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-02-12 75 asked -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-02-12 150 asked -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-02-12 50 asked -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-02-12 200 asked -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-05-18 50 in study -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-05-18 75 in study -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-05-18 25 in study -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-05-27 25 in study -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-05-27 50 in study -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-05-27 75 in study -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-06-02 50 in study -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-06-02 25 in study -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-06-02 75 in study -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-09-09 75 in study -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-09-09 25 in study -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-09-09 50 in study -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-11-06 25 in study -> under agreement Development Agreement | the company's
+  ~ northwestern 2026-11-06 75 in study -> under agreement Development Agreement | the company's

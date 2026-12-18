@@ -1,0 +1,21 @@
+14 rows, 10 groups, Counter({'under agreement': 14})
+G1 mw=370 under agreement stage=[contracted](the sentence) st=IA date=[] kind=large load; the sentence names data centers x1 ['2026-05-01']
+   W: ued momentum in data center growth, including the signing of a new electric service agreement in Iowa for approximately 370 megawatts of contracted demand.
+G2 mw=370 under agreement stage=[contracted](the sentence) st=IA date=[] kind=large load; the text read before it names dat x3 ['2026-05-01', '2026-07-31', '2026-10-30']
+   W: This electric service agreement includes contracted peak demand of approximately 370 MW.
+G3 mw=900 under agreement stage=[ESA](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2025-11-07']
+   W: of contracted demand from data centers with the inclusion of the recently executed electric service agreement (ESA) for 900 megawatts for the QTS Madison site.
+G4 mw=1900 under agreement stage=[entered into electric service agreements with](the sentence before) st=IA date=[] kind=large load; the text read before it names dat x1 ['2025-02-21']
+   W: These agreements include aggregate, maximum demands of approximately 1.9 gigawatts.
+G5 mw=2100 under agreement stage=[contracted](the sentence) st= date=[] kind=data centers (the words after it) x1 ['2025-05-09']
+   W: Our plans now include energy resources to serve approximately 2.1 gigawatts of contracted peak data center demand."
+G6 mw=2100 under agreement stage=[executed electric service agreements](the sentence) st= date=[] kind=large load; the text read before it names dat x2 ['2025-05-09', '2025-08-08']
+   W: IPL's and WPL's currently executed electric service agreements include aggregate, maximum demands of approximately 2.1 gigawatts.
+G7 mw=3000 under agreement stage=[contracted](the sentence) st= date=[] kind=data centers (the words after it) x1 ['2025-11-07']
+   W: lliant Energy's utilities Interstate Power and Light Company (IPL) and Wisconsin Power and Light Company (WPL) now have 3 gigawatts of contracted demand from data centers with the inclusion of the recently executed electric servic
+G8 mw=3000 under agreement stage=[executed electric service agreements](the sentence) st= date=[] kind=large load; the text read before it names dat x2 ['2025-11-07', '2026-02-20']
+   W: IPL's and WPL's currently executed electric service agreements include aggregate, peak demands of approximately 3 gigawatts.
+G9 mw=3400 under agreement stage=[contracted](the sentence) st= date=[] kind=data centers (the words after it) x1 ['2026-10-30']
+   W: Alliant Energy's utilities Interstate Power and Light Company (IPL) and Wisconsin Power and Light Company (WPL) have 3.4 gigawatts of contracted demand from data centers.
+G10 mw=3400 under agreement stage=[contracted](the sentence) st= date=[] kind=data centers (the words before it) x1 ['2026-05-01']
+   W: ed an approximately 370 MW electric service agreement in Iowa, total contracted data center demand is now approximately 3.4 GW

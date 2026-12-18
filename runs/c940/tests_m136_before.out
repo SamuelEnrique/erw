@@ -1,0 +1,16 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+_________________ TestMendHundredThirtySix.test_up_to_another _________________
+
+self = <test_session26020_c940_mend13.TestMendHundredThirtySix testMethod=test_up_to_another>
+
+    def test_up_to_another(self):  # AES's release of 1 August 2024: the 3 GW is "up to"
+        r, _ = read(find("aes", "in advanced negotiations for up to another 3 GW", filed="2024-08-01"))
+>       self.assertEqual(r["3"]["x_qualifier"], "up to")
+E       AssertionError: '' != 'up to'
+E       + up to
+
+tests\test_session26020_c940_mend13.py:1567: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendHundredThirtySix::test_up_to_another
+1 failed, 1 passed, 248 deselected in 0.39s

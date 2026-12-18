@@ -1,0 +1,13 @@
+87 200 26 read https://puc.nv.gov/robots.txt
+88 404 1245 HTTP 404 https://pucweb1.state.nv.us/robots.txt
+89 200 2027 read https://www.utc.wa.gov/robots.txt
+90 200  read https://apiproxy.utc.wa.gov/robots.txt
+91 200 685 read https://www.mass.gov/robots.txt
+92 404 1245 HTTP 404 https://eeaonline.eea.state.ma.us/robots.txt
+93 200 470 read https://portal.ct.gov/robots.txt
+94 200  read https://www.dpuc.state.ct.us/robots.txt
+95 200 64 read https://oklahoma.gov/robots.txt
+96 None None ConnectionError: HTTPSConnectionPool(host='imaging.occ.ok.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError("<urllib3.connecti https://imaging.occ.ok.gov/robots.txt
+97 200 761 read https://www.psc.ms.gov/robots.txt
+98 200 125 read https://www.prc.nm.gov/robots.txt
+99 None None ConnectionError: HTTPSConnectionPool(host='edocket.prc.nm.gov', port=443): Max retries exceeded with url: /robots.txt (Caused by NewConnectionError('<urllib3.connectio https://edocket.prc.nm.gov/robots.txt

@@ -1,0 +1,211 @@
+distinct figure sentences outside the extract with load or demand within five words of a figure: 105 ; of them naming a peak, record or system demand: 22
+aep x1 <gigawatts of new power demand>
+   Our capital investments are key to enhancing reliability and customer service and meeting the over 20 gigawatts of new power demand we expect by the end of the decade.
+aep x1 <gigawatts of new power demand>
+   More than 20 gigawatts of new power demand is expected across AEP's footprint by the end of the decade.
+aep x1 <gigawatts of energy demand>
+   In addition, AEP continues to see further interest from almost 600 new and existing customers representing nearly 180 gigawatts of energy demand looking to connect to AEP's transmission system.
+aep x1 <GW of load>
+   The investments needed to serve the additional 28 GW of load in the updated demand forecast are not included in the current capital plan or the $5 billion to $8 billion of additional investment.
+allete x3 <MW or more of customer load>
+   Minnesota Power had eight Large Power Customer contracts as of December 31, 2021, each serving requirements of 10 MW or more of customer load; however, Minnesota Power and Verso Corporation mutually agreed to resolve the outstanding commitments under the contract in January 2022.
+allete x3 <MW of load>
+   Silver Bay Power supplies approximately 90 MW of load to Northshore Mining, an affiliate of Silver Bay Power, which had previously been served predominately through self-generation by Silver Bay Power.
+allete x6 <MW of average monthly demand>
+   Under normal operating conditions, SWL&P provides approximately 14 MW of average monthly demand to the refinery in addition to water service.
+allete x1 <MW and 50 MW of load>
+   Minnesota Power could supply between 45 MW and 50 MW of load under a 10-year power supply contract with PolyMet that would begin upon start-up of operations.
+allete x3 <MW or more of customer load>
+   Within industrial revenue, Minnesota Power had eight Large Power Customer contracts, each serving requirements of 10 MW or more of customer load as of December 31, 2021.
+allete x1 <MW of load>
+   (c) Silver Bay Power supplies approximately 90 MW of load to Northshore Mining, an affiliate of Silver Bay Power, which had previously been served predominately through self-generation by Silver Bay Power.
+allete x1 <MW or more of customer load>
+   Minnesota Power had seven Large Power Customer contracts as of December 31, 2022, each serving requirements of 10 MW or more of customer load.
+allete x3 <MW of load>
+   Silver Bay Power supplies approximately 90 MW of load to Northshore Mining, an affiliate of Silver Bay Power.
+allete x1 <MW or more of customer load>
+   Within industrial revenue, Minnesota Power had seven Large Power Customer contracts, each serving requirements of 10 MW or more of customer load as of December 31, 2022.
+allete x3 <MW of load>
+   (c) Silver Bay Power supplies approximately 90 MW of load to Northshore Mining, an affiliate of Silver Bay Power.
+alliant x1 <MW of load>
+   • WPL entered into a new wholesale power supply agreement, which was effective January 1, 2021 and brought approximately 55 MW of load to WPL's electric system in 2021.
+ameren x2 <MW or more of demand>
+   In May 2025, Ameren Missouri filed a request with the MoPSC to modify its existing large primary service tariff to require customers requesting 100 MW or more of demand and who are served at transmission level voltage to comply with additional tariff terms.
+ameren x1 <MW or more of demand>
+   • In May 2025, Ameren Missouri filed a request with the MoPSC to modify its existing large primary service tariff to require customers requesting 100 MW or more of demand and who are served at transmission level voltage to comply with additional tariff terms.
+ameren x2 <MWs or more of demand>
+   The law also requires an electric utility to develop and submit to the MoPSC schedules that include its service tariff applicable to customers projected to have 100 MWs or more of demand.
+ameren x2 <MWs or more of demand>
+   In November 2025, Ameren Missouri updated its May 2025 request with the MoPSC to modify its existing large primary service tariff to require customers requesting 75 MWs or more of demand and who are served at transmission level voltage to comply with additional tariff terms.
+ameren x1 <MWs or more of demand>
+   • In November 2025, Ameren Missouri updated its May 2025 request with the MoPSC to modify its existing large primary service tariff to require customers requesting 75 MWs or more of demand and who are served at transmission level voltage to comply with additional tariff terms.
+ameren x1 <MWs or more of demand>
+   In November 2025, the MoPSC approved Ameren Missouri's request to modify its existing large primary service tariff to require customers requesting 75 MWs or more of demand and who are served at transmission level voltage to comply with additional tariff terms.
+ameren x1 <MWs or more of demand>
+   In November 2025, the MoPSC approved Ameren Missouri's request to modify its existing large primary service tariff, pursuant to the PPRA, to require customers requesting 75 MWs or more of demand and who are served at transmission level voltage to comply with additional tariff ter
+avista x1 <MW of Demand>
+   • the addition of approximately 40 MW of Demand Response Programs that will recruit residential, commercial and industrial customers within our service territory, beginning in 2026.
+avista x1 <MW of demand>
+   Continued utility strength driven by focused strategic execution, constructive regulatory outcomes and cost management Projects selected from 2025 include self-build upgrades of 14 MW to existing gas turbines, build-transfer of a 100 MW battery energy storage system, a 200 MW win
+bhe x5 [peak] <MWs of peak load>
+   During 2021, PacifiCorp spent $154 million on these DSM programs, resulting in an estimated 500,000 MWhs of first-year energy savings and an estimated 284 MWs of peak load management.
+bhe x5 <MWs of load>
+   In addition to these DSM programs, PacifiCorp has load curtailment contracts with a number of large industrial customers that deliver up to 372 MWs of load reduction when needed, depending on the customers' actual operations.
+bhe x2 [peak] <MWs compared to a peak demand>
+   MidAmerican Energy's owned and contracted capacity accredited for the 2021-2022 MISO capacity auction was 5,704 MWs compared to a peak demand obligation of 4,938 MWs, or a reserve margin of 15.5%.
+bhe x5 [peak] <MWs of electric peak load>
+   During 2021, Nevada Power spent $35 million on energy efficiency programs, resulting in an estimated 224,000 MWhs of electric energy savings and an estimated 173 MWs of electric peak load management.
+bhe x4 [peak] <MWs of electric peak load>
+   During 2021, Sierra Pacific spent $10 million on energy efficiency programs, resulting in an estimated 65,000 MWhs of electric energy savings and an estimated 18 MWs of electric peak load management.
+bhe x1 [peak] <MWs of electric peak load>
+   During 2022, Sierra Pacific spent $8 million on energy efficiency programs, resulting in an estimated 40,539 MWhs of electric energy savings and an estimated 23 MWs of electric peak load management.
+bhe x3 [peak] <MWs compared to a peak demand>
+   For the summer peak demand season, MidAmerican Energy's owned and contracted capacity accredited for the 2023-2024 MISO capacity auction was 5,984 MWs compared to a peak demand obligation of 5,332 MWs, or a reserve margin of 12.2%.
+centerpoint x5 [peak] <MW during peak load>
+   As of December 31, 2021, Indiana Electric had interconnections with Louisville Gas and Electric Company, Duke Energy Shared Services, Inc., Indianapolis Power & Light Company, Hoosier Energy Rural Electric Cooperative, Inc. and Big Rivers Electric Corporation providing the abilit
+centerpoint x1 [peak] <GW by 2029 and the demand>
+   Management anticipates significant growth in electric demand over the next decade, especially in our Houston Electric territory where we forecast a nearly 50% increase in peak electric load demand to over 30 GW by 2029 and the demand nearly doubling by the mid 2030s, as compared 
+cleco x2 <MW of load>
+   Cleco Power shed approximately 102 MW of load for around two hours.
+cleco x1 <MW of load>
+   Cleco Power shed approximately 102 MW of load for approximately two hours.
+cleco x1 <MW of load>
+   commence in 2027 and increase over time as the project progresses, subject to certain conditions, including required regulatory approvals, and is expected to support approximately 430 MW of load.
+cms x1 <MW of new or expanding load>
+   MISO market • 105 MW of new or expanding load - estimated to create ~4,000 jobs and bring >$1B of investment to Michigan • Transformational Clean Energy Plan (IRP) filed - exit coal & achieve ~60% carbon emissions reduction by 2025 • >445 metric tons reduction of fugitive methane
+cms x1 <GW of demand>
+   Zero coal Zero coal ~60% carbon emissions reduction a Net zero methane emissions for our gas delivery system and 20% gas customer emissions reduction b Accelerating vintage main and service replacements Renewable natural gas Net zero carbon emissions for our electric business (in
+cms x2 [peak] <GW Demand>
+   16 Renewables & Storage Solar 4.5 GW by 2030, ~8.0 GW by 2040 Battery >0.5 GW by 2040 (75 MW beginning in 2024) Wind ~0.8 GW pre - 2025 (approved via RPS) Customer Programs By 2030 Energy Efficiency ~1.1 GW Demand Response >0.7 GW Conservation Voltage Reduction >0.1 GW Coal Karn 
+cms x1 <GW of demand>
+   Presentation endnotes are included after the appendix. 2030 2040 2050 Net zero methane emissions for our gas delivery system Net zero carbon emissions for our electric business (includes PPAs and market purchases) Net zero GHG emissions for our entire business Today 2025 • R etir
+cms x1 <MW of new or expanding load>
+   Customer Investments Key Affordability Drivers x CE Way cost savings • ~$220M since 2020 x Large episodic savings (PPAs/coal exit) • >$200M savings through 2025 x Economic development • >1,300 MW of new or expanding load since 2015 b x Energy Waste Reduction programs • >$6B in cu
+dte x1 [peak] <MW by 2042 • Demand>
+   Year-end generation mix represents one potential pathway and is subject to change 14 77% 45% 32% 17% 19% 20% 21% 14% 12% 2% 19% 24% 28% 29% 20% 1% 14% 21% 31% 51% 62% 3% 3% 3% 5% 6% 6% 2005 2023 2027 2029 2036 2042 Coal Nuclear Natural gas Renewables Storage Generation mix1 (MWh 
+edison x2 <GW of available DR load>
+   | 17 Introduction Clean Energy Transition Leadership Wildfire Mitigation Financial Information Appendix SCE is actively strengthening grid reliability to prepare for summer 2023 and beyond February 24, 2023 Energy Storage ~2 GW currently online Installed or procured ~5.5 GW of st
+edison x1 [peak] <MW of demand>
+   | Edison International | Second Quarter 2023 Earnings Call 8 Edison's 2022 sustainability achievements advanced our clean energy strategy and enhanced value to our stakeholders Climate Change Leadership in physical risk assessments, with SCE publishing one of the first climate ad
+edison x2 <MW utility-owned storage under construction Demand>
+   | Edison International | July 2023 Business Update 17 Introduction Clean Energy Transition Leadership Wildfire Mitigation Financial Information Appendix SCE is actively strengthening grid reliability to prepare for summer 2023 and beyond Energy Storage ~2 GW currently online Inst
+edison x1 <MW utility-owned storage under construction Demand>
+   | Edison International | November 2023 Business Update 16 Introduction Clean Energy Transition Leadership Wildfire Mitigation Financial Information Appendix SCE is actively strengthening grid reliability Energy Storage ~2.3 GW currently online Installed or procured ~6.1 GW of sto
+edison x1 <MW utility-owned storage under construction Demand>
+   | Edison International | February 2024 Business Update 16 Introduction Clean Energy Transition Leadership Wildfire Mitigation Financial Information Appendix SCE is actively strengthening grid reliability Energy Storage ~2.4 GW currently online Installed or procured ~7.3 GW of sto
+edison x1 <MW utility-owned storage in commissioning Demand>
+   | Edison International | April 2024 Business Update 15 Introduction Clean Energy Transition Leadership Wildfire Mitigation Financial Information Appendix SCE is actively strengthening grid reliability Energy Storage ~2.4 GW currently online Installed or procured ~7.8 GW of storag
+edison x1 [peak] <MW of demand>
+   Operational Excellence SCE's operational excellence efforts are producing operational and maintenance savings for its customers: $160 million annually through the Wildfire Self-Insurance Program, $55 million cumulatively over GRC cycle by transforming the inspection process and $
+entergy x2 <MW of load>
+   Entergy New Orleans was required to shed load of at least 26 MW, but due to certain complications with its automated load shed program and certain load measurement issues, it inadvertently shed approximately 105 MW of load in its service area.
+entergy x1 <MW of load>
+   In November 2021 the City Council's Advisors issued a report that criticized Entergy's response to the winter storm, including the inadvertent shedding of 105 MW of load and communications with customers.
+exelon x1 [peak] <GW of peak load>
+   PJM forecasted 150.2 GW of peak load in the 2022/2023 delivery year with a minimum reserve margin of 14.50%.
+exelon x1 [peak] <GW of projected peak demand>
+   NYISO is projected to have 41.1 GW of capacity available to meet 32.3 GW of projected peak demand in 2021, resulting in a reserve margin of 27.0%.
+exelon x1 <GW of Phase 1 load>
+   (3) Includes 12 GW of Phase 1 load being studied as a part of a batch process ("cluster study") along with 4 GW of other additions that entered phase 1 in 2025.
+exelon x1 <GW of phase 1 load>
+   (4) Includes 11 GW of phase 1 load being studied as a part of a cluster study at ComEd along with 5 GW of other phase 1 additions in 2025.
+idacorp x2 <MW of capacity from demand>
+   Including the resources noted above, over the next 20 years the IRP plans for the addition of 1,685 MW of storage capacity, 1,405 MW of solar capacity, 700 MW of wind capacity, 500 MW of transmission capacity, and 400 MW of capacity from demand response.
+idacorp x1 <MW of capacity from demand>
+   Including the resources noted above, over the next 20 years the 2021 IRP planned for the addition of 1,685 MW of storage capacity, 1,405 MW of solar capacity, 700 MW of wind capacity, 500 MW of transmission capacity, and 400 MW of capacity from demand response.
+idacorp x1 [peak] <MW of demand>
+   • Idaho Power set a new winter system peak demand of 2,574 megawatts (MW) on December 19, 2022, and agai n on December 22, 2022, with 2,604 MW of demand, exceeding the previous winter high of 2,527 MW set on January 6, 2017;
+idacorp x1 <MW of capacity from demand>
+   Including the resources noted above, over the next 20 years the 2021 IRP plans for the addition of 1,685 MW of storage capacity, 1,405 MW of solar capacity, 700 MW of wind capacity, 500 MW of transmission capacity, and 400 MW of capacity from demand response.
+idacorp x1 <MW from demand>
+   The 2023 IRP preferred resource portfolio and action plan adds 6,888 MW of resource capacity over the next 20 years to meet energy and capacity needs, including the addition of 3,325 MW of solar, 1,800 MW of wind, 1,453 MW of storage, 360 MW of additional energy efficiency, 340 M
+idacorp x1 <MW from demand>
+   The additions to resource capacity include 3,325 MW of solar, 1,800 MW of wind, 1,453 MW of storage, 360 MW of additional energy efficiency, 340 MW of hydrogen, 160 MW from demand response, and 30 MW of geothermal.
+idacorp x1 <MW from demand>
+   The additions to resource capacity included 3,325 MW of solar, 1,800 MW of wind, 1,453 MW of storage, 360 MW of additional energy efficiency, 340 MW of hydrogen, 160 MW from demand response, and 30 MW of geothermal.
+idacorp x1 [peak] <MW and summer peak demand>
+   Idaho Power's new winter peak demand of 2,719 MW and summer peak demand of 3,793 MW were reached on January 16, 2024 and July 22, 2024, respectively.
+idacorp x1 <MW from demand>
+   The additions to resource capacity also included 1,445 MW of solar, 700 MW of wind, 885 MW of storage, 344 MW of additional energy efficiency, and 20 MW from demand response.
+nationalgrid x1 <GW of demand>
+   During RIIO-ED1 we transformed our network to accommodate a significant growth of distributed generation, with the capability to connect 53 GW of generation on a network originally designed for 14 GW of demand.
+oge x1 <MW Competitive Load>
+   The Stipulating Parties represent to the Commission that this Joint Stipulation represents a fair, just and reasonable settlement of all issues (except the 1 MW Competitive Load Issue described in Paragraph II.13 below), that they believe the terms and conditions of the Joint Sti
+oge x1 <MW competitive load>
+   The Stipulating Parties acknowledge and agree that Commission resolution of the 1 MW competitive load issue could impact the cost of service study, revenue allocation and OG&E's tariffs and that any final order issued in this case may adjust the Company's cost of service, revenue
+oge x1 <MW competitive load>
+   • The one MW competitive load issues were litigated before the OCC, and the resolution of the one MW competitive load issue could impact the cost of service study, revenue allocation and OG&E's tariffs.
+pge x2 <MWs by all load>
+   The decision required incremental procurement of system-level qualifying RA capacity of 3,300 MWs by all load-serving entities ("LSEs") operating within the CAISO's balancing area for the period from 2021 to 2023, of which the Utility is responsible for 716.9 MWs for its bundled 
+pinnacle x1 <MW under 5-year load>
+   Clean Energy Commitment - 1,384MW in development since 2020 Fourth Quarter 202119 Robust, Diverse Procurement Activity Energy Storage • 201 MW APS-owned resources to retrofit entire fleet of AZ Sun facilities • 300 MW under two long-term PPAs • All resources to be in service betw
+pinnacle x2 <MW under 5-year load>
+   Clean Energy Commitment - ~1,600MW in development since 2020 First Quarter 202216 Robust, Diverse Procurement Activity Energy Storage • 201 MW APS-owned resources to retrofit entire fleet of AZ Sun facilities • 300 MW under two long-term PPAs • All resources to be in service betw
+pinnacle x1 <MW under 5-year load>
+   Clean Energy Commitment - ~1,600MW in development since 2020 Second Quarter 202217 Robust, Diverse Procurement Activity Energy Storage • 201 MW APS-owned resources to retrofit entire fleet of AZ Sun facilities • 300 MW under two long-term PPAs • All resources to be in service bet
+pinnacle x1 <MW under 5-year load>
+   Clean Energy Commitment - ~1,600MW in development since 2020 Third Quarter 202219 Robust, Diverse Procurement Activity Energy Storage • 201 MW APS-owned resources to retrofit entire fleet of AZ Sun facilities • 300 MW under two long-term PPAs • All resources to be in service betw
+pinnacle x1 <MW under 5-year load>
+   Clean Energy Commitment - ~2,100MW in development since 2020 Fourth Quarter 202218 Robust, Diverse Procurement Activity Energy Storage • 201 MW APS-owned resources to retrofit entire fleet of AZ Sun facilities • 300 MW under two long-term PPAs • All resources to be in service bet
+pinnacle x1 <MW under 5-year load>
+   Clean Energy Commitment - Over 4,300MW in development since 2020 Second Quarter 202315 Robust, Diverse Procurement Activity Energy Storage • 201 MW APS owned resources to retrofit entire fleet of AZ Sun facilities − In service in 2023 • 1,842 MW under long-term PPAs • All resourc
+pinnacle x1 <MW under 5-year load>
+   Clean Energy Commitment - Over 4,500MW in development since 2020 Third Quarter 202315 Robust, Diverse Procurement Activity Energy Storage • 201 MW APS owned resources to retrofit entire fleet of AZ Sun facilities − Service began in 2023 • 1,842 MW under long-term PPAs • All resou
+pinnacle x1 [peak] <MW above today's peak demand>
+   Customers' annual electricity needs are projected to more than double by 2041, while peak demand is expected to rise more than 5,000 MW above today's peak demand.
+ppl x1 <GW of demand>
+   The company estimates that additional generation to serve the remaining 1.6 GW of demand represents $6.0 billion to $7.0 billion of incremental investment need between 2027 and 2032.
+pseg x1 <MW carbon-free, base load>
+   Power in 2022* Robust pipeline of regulated investment opportunities Affordability through lowest residential gas customer bills in region and below average residential electric bills in the region EEI Edison Award for our industry-leading efforts to protect New Jersey communitie
+pseg x1 <MW carbon-free, base load>
+   PSEG Investor Update October 2023 PSEG 2023: Key Assets and Leadership PSEG Power & Other PSE&G - Best-in-Class Regulated Electric & Gas T&D Utility • Solid nuclear operations with exemplary ratings on all units, gas • Top decile safety performance operations benefiting PSE&G cus
+pseg x1 <MW carbon-free, base load>
+   PSEG Investor Update January 2024 PSEG: Key Assets and Leadership PSEG Power & Other PSE&G - Best-in-Class Regulated Electric & Gas T&D Utility • Solid nuclear operations with exemplary ratings on all units, gas supply • Top quartile safety performance operations benefiting PSE&G
+pseg x1 <MW carbon-free, base load>
+   PSEG Investor Update March 2024 PSEG: Key Assets and Leadership PSE&G - Best-in-Class Regulated Electric & Gas T&D Utility PSEG Power & Other Focused on Affordability, Reliability and Customer Satisfaction • Solid nuclear operations with exemplary ratings on all units, gas supply
+puget x3 <MW of total transmission demand>
+   In 2021, PSE had 4,897 MW and 595 MW of total transmission demand contracted with the BPA and other utilities, respectively.
+puget x2 <MW of total transmission demand>
+   In 2024, PSE had 5,721 MW and 1,553 MW of total transmission demand contracted with the BPA and other utilities, respectively.
+puget x1 <MW demand>
+   Site TBD • Evaluating need for new transmission to • Acquired ~2.6 GW of new wind, solar, • 730 MW of contracted utility-scale battery meet region's long-term energy needs storage and hydro: ~1.1 GW wind, ~0.8 GW storage coming online by 2030 • Monetize future ITCs for customer b
+sempra x1 <gigawatts of potential load>
+   representing 137 gigawatts of potential load active in its interconnection queue, representing an approximate 250% increase from 2023.
+sempra x1 <GW of new electric demand>
+   Earlier this year, ERCOT endorsed a series of high-voltage transmission projects expected to require more than $7 billion of incremental investment, supporting approximately 16 GW of new electric demand with anticipated in-service dates between 2026 and 2034.
+sempra x1 [peak] <GW 2030 peak load>
+   Based on Oncor estimates of ERCOT's projected 152 GW 2030 peak load that would be served by Oncor.
+sempra x1 <megawatts of expected new demand>
+   Work continues on a project to support 18 megawatts of expected new demand load related to terminal expansions at DFW Airport, helping to accommodate continued growth in one of the region's most important transportation hubs.
+sempra x1 [peak] <MW of peak summer demand>
+   In December 2024, ERCOT released its 2024 regional transmission plan, forecasting in excess of 150,000 MW of peak summer demand for 2030.
+southern x1 <MWs of cost-effective demand>
+   In August 2020, the Alabama PSC issued its order regarding Alabama Power's 2019 petition for a CCN, which authorized Alabama Power to (i) construct an approximately 720 -MW combined cycle facility at Alabama Power's Plant Barry (Plant Barry Unit 8) that is expected to be placed i
+southern x2 <MWs of Cooperative Energy's annual demand>
+   At June 30, 2022, Mississippi Power is serving approximately 400 MWs of Cooperative Energy's annual demand.
+southern x2 <MWs of Cooperative Energy's annual demand>
+   At September 30, 2022, Mississippi Power is serving approximately 400 MWs of Cooperative Energy's annual demand.
+southern x5 <MWs of Cooperative Energy's annual demand>
+   At December 31, 2022, Mississippi Power is serving approximately 400 MWs of Cooperative Energy's annual demand.
+southern x1 <MWs of cost-effective demand>
+   In 2020, the Alabama PSC issued its order regarding Alabama Power's 2019 petition for a CCN, which authorized Alabama Power to (i) construct an approximately 720 -MW combined cycle facility at Alabama Power's Plant Barry (Plant Barry Unit 8) that is expected to be placed in servi
+tampa x3 [peak] <MWs and the winter peak demand>
+   Since their inception to January 1, 2021, Tampa Electric's conservation programs have contributed to reducing the summer peak demand by 779 MWs and the winter peak demand by 1,288 MWs.
+tep x4 [peak] <MW compared with actual peak demand>
+   Forecasted retail peak demand for 2022 is 2,269 MW compared with actual peak demand of 2,427 MW in 2021.
+tep x1 [peak] <MW compared with actual peak demand>
+   Forecasted retail peak demand for 2024 is 2,411 MW compared with actual peak demand of 2,393 MW in 2023 .
+wec x3 <MW supercritical pulverized coal base load>
+   We filed for PSCW approval to purchase a 30 % ownership interest in Weston Generating Station Unit 4, an approximately 500 MW supercritical pulverized coal base load electric generating facility located in the Villages of Kronenwetter and Rothschild, Wisconsin and the Town of Kno
+wec x3 <MW of Additional Demand>
+   11 1,800 MW of Additional Demand through 2029 "The most important thing for people in Wisconsin to know is that we're fully on track with construction on our datacenter in Mt.
+wec x1 <MW supercritical pulverized coal base load>
+   WE filed for PSCW approval to purchase a 30 % ownership interest in Weston Unit 4, an approximately 500 MW supercritical pulverized coal base load electric generating facility located in the Villages of Kronenwetter and Rothschild, Wisconsin and the Town of Knowlton, Wisconsin.
+xcel x1 <MW of customer load>
+   Xcel Energy owns more than 111,000 conductor miles of transmission lines, serving 22,000 MW of customer load, across its service territory.
+xcel x2 <MW of customer load>
+   Xcel Energy owns approximately 110,000 conductor miles of transmission lines, serving 22,000 MW of customer load, across its service territory.
+xcel x2 <megawatts (MW) of wholesale load>
+   • Planned roll-off of 100 megawatts (MW) of wholesale load in 2026.
+xcel x3 <MW of wholesale load>
+   • Planned roll-off of 100 MW of wholesale load in 2026.

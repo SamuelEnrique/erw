@@ -1,0 +1,14 @@
+gone 1 [('firstenergy', 1)]
+  - firstenergy 2026-07-28 50000 not stated < exempt from local zoning and other restrictions - >
+new 8
+  + ameren 2026-09-28 3900 not stated < high load growth scenarios ranging from approximately to >
+  + ameren 2026-09-28 6000 not stated < (continues the figure before it) GW by to >
+  + ameren 2026-09-28 9000 not stated < (continues the figure before it) by and to >
+  + avista 2026-06-02 500 asked < (continues the figure before it) starting in with a pathway to expand  >
+  + avista 2026-06-02 125 asked < Customer is seeking an initial load demand of >
+  + avista 2026-06-12 500 asked < announced Memorandum of Understanding MOU with the new >
+  + cenhud 2026-11-03  none named < no MW or GW figure of data-center or large load in 44 documents filed  >
+  + ppl 2025-02-28 2000 not stated < given the anticipated economic load growth increases by >
+changed 2 [(('not stated', 'in study'), 2)]
+  ~ firstenergy 2024-11-08 17500 not stated -> in study studies | the company's
+  ~ firstenergy 2024-11-08 30000 not stated -> in study studies | the company's

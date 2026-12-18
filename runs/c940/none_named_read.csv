@@ -1,0 +1,19 @@
+n,parent,filed_last,slug,documents,figures_near_words,verdict,note
+N1,Algonquin Power & Utilities Corp,2026-03-06,algonquin,5,0,right,
+N2,Avangrid Inc,2024-10-24,avangrid,36,0,right,
+N3,American States Water Co,2026-11-04,awr,55,0,right,
+N4,Berkshire Hathaway Energy Co,2026-11-09,bhe,23,0,right,
+N5,Central Hudson Gas & Electric Corp,2026-11-03,cenhud,67,16,right,"the 16 are Fortis's figures for ITC (Big Cedar, up to 1,600 MW of new data center load in Iowa, transmission) and TEP (300 MW, TEP's own rows); none names Central Hudson"
+N6,Chesapeake Utilities Corp,2026-12-14,chesapeake,72,0,right,
+N7,Entergy Corp,2026-11-02,entergy,65,3,right,"generation for data center customers (power island equipment 4.5 GW), renewables and distributed generation; no load figure"
+N8,Eversource Energy,2026-11-06,eversource,98,0,right,
+N9,Hawaiian Electric Industries Inc,2026-12-07,hei,117,0,right,
+N10,MGE Energy Inc,2026-11-05,mge,68,0,right,
+N11,National Grid plc,2026-06-03,nationalgrid,5,2,right,the UK: a 420 GW connections pipeline and 'demand for data centre connections now totals 13.5 MW' (as written); no US figure
+N12,OGE Energy Corp,2026-10-28,oge,61,0,right,
+N13,Puget Energy Inc,2026-11-06,puget,28,0,right,
+N14,Tampa Electric Co,2026-11-06,tampa,24,0,right,
+N15,TXNM Energy Inc,2026-10-30,txnm,87,281,right,"PNM's renewable and storage purchases to serve the Meta data center (2022), and the PUCT's 75 MW threshold; no load figure"
+N16,UGI Corp,2026-11-19,ugi,95,0,right,
+N17,Unitil Corp,2026-11-02,unitil,60,0,right,
+N18,Xcel Energy Inc,2026-11-03,xcel,209,10,right,"1,900 MW of renewable generation and an RFP of 500 MW for a data center's ESA, and tariff thresholds of 50, 75 and 100 MW; no load figure"

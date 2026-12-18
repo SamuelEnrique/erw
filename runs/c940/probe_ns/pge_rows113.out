@@ -1,0 +1,57 @@
+48 rows, 28 groups, Counter({'under agreement': 16, 'in study': 16, 'asked': 15, 'in service': 1})
+G1 mw=50 under agreement stage=[Construction](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x6 ['2025-02-13', '2025-07-31', '2025-10-23', '2026-02-12']
+   W: 
+G2 mw=100 under agreement stage=[Construction](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x2 ['2026-02-12', '2026-04-23']
+   W: 
+G3 mw=140 under agreement stage=[Construction](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x3 ['2026-04-23', '2026-07-23', '2026-10-22']
+   W: 
+G4 mw=140 under agreement stage=[Interconnection Construction Agreement](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x1 ['2026-07-23']
+   W: 
+G5 mw=174 in service stage=[Energized](the sentence) st=CA date=[] kind=data centers (the words after it) x1 ['2026-10-22']
+   W: • Energized 174 megawatts of new data center projects since 2024.
+G6 mw=240 under agreement stage=[Construction](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x1 ['2026-10-22']
+   W: 
+G7 mw=400 under agreement stage=[Interconnection Construction Agreement](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x1 ['2026-10-22']
+   W: 
+G8 mw=490 under agreement stage=[Interconnection Construction Agreement](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x2 ['2026-07-23', '2026-10-22']
+   W: 
+G9 mw=650 asked stage=[Application & Preliminary Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x1 ['2026-04-23']
+   W: 
+G10 mw=1400 in study stage=[Final Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x2 ['2025-02-13', '2025-07-31']
+   W: 
+G11 mw=1500 in study stage=[Final Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x2 ['2025-07-31', '2025-10-23']
+   W: 
+G12 mw=1600 in study stage=[Final Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x2 ['2025-10-23', '2026-02-12']
+   W: 
+G13 mw=1700 asked stage=[Application & Preliminary Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x1 ['2026-07-23']
+   W: 
+G14 mw=2000 in study stage=[engineering](the sentence) st=CA date=[] kind=data centers (the words after it) x1 ['2026-02-12']
+   W: • Advanced 2 gigawatts (GW) of data center projects into final engineering since third quarter update, with approximately
+G15 mw=3110 in study stage=[Final Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x1 ['2026-07-23']
+   W: 
+G16 mw=3550 in study stage=[Final Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x3 ['2026-02-12', '2026-04-23']
+   W: 
+G17 mw=3600 asked stage=[Application & Preliminary Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x2 ['2026-02-12', '2026-04-23']
+   W: 
+G18 mw=3600 in study stage=[engineering](the sentence) st=CA date=[] kind=data centers (the words before it) x1 ['2026-02-12']
+   W: Advanced 2 gigawatts (GW) of data center projects into final engineering since third quarter update, with approximately 3.6 GW now in final engineering.
+G19 mw=3880 in study stage=[Final Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x3 ['2026-07-23', '2026-10-22']
+   W: 
+G20 mw=4050 asked stage=[Intake & Preliminary Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x1 ['2025-02-13']
+   W: 
+G21 mw=4600 in study stage=[engineering](the sentence) st=CA date=[] kind=data centers (the words before it) x1 ['2026-04-23']
+   W: • Advanced customer data center projects in PG&E's service area, with approximately 4.6 gigawatts (GW) now in final engineering.
+G22 mw=7250 asked stage=[Application & Preliminary Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x1 ['2025-07-31']
+   W: 
+G23 mw=7950 asked stage=[Application & Preliminary Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x2 ['2025-10-23', '2026-02-12']
+   W: 
+G24 mw=8200 asked stage=[Application & Preliminary Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x2 ['2026-07-23', '2026-10-22']
+   W: 
+G25 mw=8350 asked stage=[Application & Preliminary Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x1 ['2026-10-22']
+   W: 
+G26 mw=8450 asked stage=[Application & Preliminary Engineering](the deck's stage label) st=CA date=[] kind=data centers (the words after it), the reader x2 ['2025-07-31', '2025-10-23']
+   W: 
+G27 mw=10000 asked stage=[pipeline](the sentence) st=CA date=[] kind=data centers (the words before it) x1 ['2025-07-31']
+   W: • Data center pipeline increases to 10 gigawatts.
+G28 mw=12000 asked stage=[pipeline](the sentence) st=CA date=[] kind=data centers (the words before it) x1 ['2026-07-23']
+   W: • Advanced new data center projects in PG&E's service area with an overall pipeline of over 12 gigawatts (GWs).

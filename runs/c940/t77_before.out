@@ -1,0 +1,16 @@
+F.                                                                       [100%]
+================================== FAILURES ===================================
+___ TestMendSeventySeven.test_every_item_of_a_list_whose_last_item_is_load ____
+
+self = <test_session26020_c940_mend13.TestMendSeventySeven testMethod=test_every_item_of_a_list_whose_last_item_is_load>
+
+    def test_every_item_of_a_list_whose_last_item_is_load(self):  # Oncor, 6 August 2026
+        r, skipped = read(find("sempra", "~9 GW with technical studies validated by ERCOT", filed="2026-08-06"))
+>       self.assertEqual(r["9"]["status"], "in study")
+                         ^^^^^^
+E       KeyError: '9'
+
+tests\test_session26020_c940_mend13.py:741: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendSeventySeven::test_every_item_of_a_list_whose_last_item_is_load
+1 failed, 1 passed, 125 deselected in 0.29s

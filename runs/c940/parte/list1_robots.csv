@@ -1,0 +1,8 @@
+host_key,kind,method,url
+puct,robots,GET,https://www.puc.texas.gov/robots.txt
+puct,robots,GET,https://interchange.puc.texas.gov/robots.txt
+papuc,robots,GET,https://www.puc.pa.gov/robots.txt
+puco,robots,GET,https://dis.puc.state.oh.us/robots.txt
+puco,robots,GET,https://puco.ohio.gov/robots.txt
+flpsc,robots,GET,https://www.floridapsc.com/robots.txt
+icc,robots,GET,https://www.icc.illinois.gov/robots.txt

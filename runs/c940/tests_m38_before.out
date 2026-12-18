@@ -1,0 +1,16 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_________ TestMendThirtyEight.test_a_solar_energy_center_is_not_load __________
+
+self = <test_session26020_c940_mend13.TestMendThirtyEight testMethod=test_a_solar_energy_center_is_not_load>
+
+    def test_a_solar_energy_center_is_not_load(self):  # Sempra's slides of 2 April 2024 (Oncor)
+        _, s = read(find("sempra", "Home to the 1,310 MW Samson", filed="2024-04-02"))
+>       self.assertEqual(s["1,310 MW"], "a generation project, not load")
+                         ^^^^^^^^^^^^^
+E       KeyError: '1,310 MW'
+
+tests\test_session26020_c940_mend13.py:424: KeyError
+=========================== short test summary info ===========================
+FAILED tests/test_session26020_c940_mend13.py::TestMendThirtyEight::test_a_solar_energy_center_is_not_load
+1 failed, 71 deselected in 0.29s

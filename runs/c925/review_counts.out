@@ -1,0 +1,53 @@
+          52  parents in the list
+         144  investor-owned operating companies in EIA-861 2025
+         119  operating companies with an SEC-filing parent
+          25  operating companies with no SEC-filing parent known
+    27151411  their retail MWh 2025
+          33  parents already read in part by chain 900
+        1575  filings in the work list
+         169  filings in the work list, form 10-K
+         509  filings in the work list, form 10-Q
+           3  filings in the work list, form 20-F
+           3  filings in the work list, form 40-F
+         891  filings in the work list, form 8-K
+          12  operating companies that file apart from their parent
+         134  filings of those operating companies in the work list
+         513  filings in the work list, kind earnings
+         378  filings in the work list, kind fd
+         684  filings in the work list, kind periodic
+           2  parents with nothing in the work list
+          11  parents with no earnings 8-K since 2024
+           1  CIKs whose SEC name differed from the name written (removed)
+         179  table rows
+          71  table rows, status asked
+          12  table rows, status in study
+          12  table rows, status not stated
+          84  table rows, status under agreement
+          29  table rows, reader runs/c900/sec_pipe/exelon_pipeline.py
+         134  table rows, reader runs/c900/sec_pipe/fe_pipeline.py
+          16  table rows, reader runs/c900/sec_pipe/nwe_requests.py's
+         179  table rows found again: yes
+           0  table rows found again: no
+          49  parents, coverage state not read
+           3  parents, coverage state rows
+          78  figures not taken
+          72  figures not taken: a total of two stages (the deck's)
+           6  figures not taken: not MW (chain 900's reader)
+         155  development sentences (chain 900's printed passages and the research pass's quotes)
+          20  development parents
+         219  development rows
+          16  development rows' parents
+         219  development rows found again
+          14  utilities whose 10-Q or release passages the research pass quoted with a figure
+          26  tests passed
+         203  interim table rows
+          24  interim rows from quoted passages
+          10  interim rows from quoted passages: parents
+           8  interim rows from quoted passages, status asked
+           2  interim rows from quoted passages, status in service
+           1  interim rows from quoted passages, status in study
+           2  interim rows from quoted passages, status not stated
+          11  interim rows from quoted passages, status under agreement
+          10  state commissions with a docket source held
+           1  of them paused
+           3  of them not paused whose verdict is 'needs written permission'
