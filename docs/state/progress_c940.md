@@ -18,6 +18,7 @@ build is `runs/c940/table138/` (written) (not in git; `runs/c940/table125.build.
 
 ## State, newest first
 
+- 06:00 UTC: C940-671: eye read 399 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: as at C940-670; next `bash runs/c940/eye_draw.sh 400 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `jt` next, `eye_keys.py` after the full read.
 - 05:59 UTC: C940-670: the digest's fifth part lists the 2 rows settled not sure by eye reads alone. If this window stops here: as at C940-666 (read all five parts of the digest); next `bash runs/c940/eye_draw.sh 399 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `js` next, `eye_keys.py` after the full read.
 - 05:59 UTC: C940-669: eye read 398 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: as at C940-666; next C940-670 lists the two rows settled not sure by eye reads alone in the digest; then `bash runs/c940/eye_draw.sh 399 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `js` next, `eye_keys.py` after the full read.
 - 05:58 UTC: C940-668: eye read 397 (`--fewest`), kept 60/60, dropped 60/60; no change. If this window stops here: as at C940-666; next `bash runs/c940/eye_draw.sh 398 --fewest docs/state/c940/settled_verdicts.csv`, settle_verdicts out letters `jr` next, `eye_keys.py` after the full read.
