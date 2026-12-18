@@ -1,0 +1,160 @@
+eye reads with a first pass: 185 (eye107 to eye296)
+rows drawn no longer in the settled file: 0
+sample sizes: {31: 1, 60: 184}
+row reads: 11,071; first pass as settled: 10,845 (98.0%); differing: 226
+
+by settled verdict: rows, row reads, first pass differing, share
+  known limits   131 rows  1,953 reads  160 differing   8.2%
+  not sure        47 rows    708 reads    6 differing   0.8%
+  right          573 rows  8,410 reads   60 differing   0.7%
+
+by settled basis: settled by hand or by eye reads
+  known limits  by hand    81 rows  1,187 reads  119 differing  10.0%
+  known limits  by reads   50 rows    766 reads   41 differing   5.4%
+  not sure      by hand    45 rows    678 reads    4 differing   0.6%
+  not sure      by reads    2 rows     30 reads    2 differing   6.7%
+  right         by hand     9 rows    128 reads    6 differing   4.7%
+  right         by reads  564 rows  8,282 reads   54 differing   0.7%
+
+by company: rows, row reads, first pass differing, share
+  sempra           81 rows 1,184 reads  52 differing   4.4%
+  brighthorizon    22 rows   322 reads  24 differing   7.5%
+  firstenergy      44 rows   652 reads  24 differing   3.7%
+  cms              38 rows   566 reads  21 differing   3.7%
+  centerpoint      34 rows   509 reads  20 differing   3.9%
+  wec             105 rows 1,540 reads  17 differing   1.1%
+  northwestern     78 rows 1,139 reads  13 differing   1.1%
+  dte              81 rows 1,206 reads  12 differing   1.0%
+  dominion         10 rows   151 reads  12 differing   7.9%
+  nextera           9 rows   128 reads   9 differing   7.0%
+  aes              14 rows   208 reads   8 differing   3.8%
+  alliant          14 rows   205 reads   4 differing   2.0%
+  evergy            6 rows    92 reads   3 differing   3.3%
+  exelon            8 rows   124 reads   2 differing   1.6%
+  coned             1 rows    15 reads   2 differing  13.3%
+  ppl              16 rows   236 reads   1 differing   0.4%
+  mdu              50 rows   737 reads   1 differing   0.1%
+  ameren           30 rows   441 reads   1 differing   0.2%
+
+rows a first pass read differently at least twice (misses/reads, settled, slug, filed, MW, first-pass verdicts; basis)
+  8/15 known limits brighthorizon 2026-02-04    3000 [right 8] c925:4fdaeaf4c6b74d9a
+      settled by hand: listed (C940-153, C940-188; C940-454): Black Hills's 3 GW pipeline of 4 February 2026 takes WY from the tariff its 600 MW is served under (the release's 'through our innovative tariff in Wyoming', the slides' foot
+  5/11 known limits centerpoint  2026-07-28   10000 [right 5] c925:41a549f2fbebc447
+      settled by hand: listed (C940-423): ERCOT's Batch Zero classes are read by the words nearest each figure (base load read asked): CenterPoint's 'Eligible as Base Load(2) ~10GWs' of 28 July 2026, the same figure as the 10-Q's '10 gi
+  6/15 known limits sempra       2025-03-03    3000 [right 6] c925:410807efaf450ba5
+      settled by hand: listed: Oncor's request chart of 3 March 2025, labels set apart from values
+  5/14 known limits sempra       2026-11-05    5000 [right 5] c925:6a3c912b0c7e0ff0
+      settled by hand: listed: slides whose text runs together (Oncor's slides of 2 April and 6 August 2024; the 5 GW of 5 November 2026 takes the next label's 'Potential')
+  6/17 known limits brighthorizon 2026-02-04    3000 [right 6] c925:9679ae354683e1c9
+      settled by hand: listed (C940-153, C940-188; C940-454): Black Hills's 3 GW pipeline of 4 February 2026 takes WY from the tariff its 600 MW is served under (the release's 'through our innovative tariff in Wyoming', the slides' foot
+  4/14 known limits sempra       2026-08-06   27000 [right 4] c925:7a400d07db283ebf
+      settled by hand: listed (C940-316): ERCOT's Batch Zero classes are read by the words nearest each figure, and Oncor's 'base load' figures read asked; the other copy of each figure (27 GW of 6 August 2026, 24 GW of 5 November 2026)
+  4/14 known limits alliant      2025-11-07     900 [right 4] c925:c38ace06bf67cae4
+      settled by hand: listed: a place named only by its city gives no state (CenterPoint's decks naming only Houston; Alliant's 'QTS Madison site')
+  4/15 known limits nextera      2026-05-18  130000 [not sure 1, right 3] c925:9dd1f7df559aa0d3
+      18 eye read(s) agree
+  4/16 known limits firstenergy  2024-11-08   17500 [not sure 1, right 3] c925:532cb8f5a27a2b8d
+      settled by hand: listed: a figure's kind can come from the next bullet (FirstEnergy's +17,500MW)
+  4/16 known limits firstenergy  2024-11-08   30000 [not sure 1, right 3] c925:b460a058bcd72d5d
+      18 eye read(s) agree
+  4/16 known limits sempra       2024-08-06   15000 [right 4] c925:e1c843455283c2c0
+      18 eye read(s) agree
+  4/16 known limits cms          2026-10-27     100 [right 4] c925:618240a76382e99f
+      settled by hand: listed: a chart's values with no label in the text are read by the words nearest them (CMS's pipeline and new-load charts)
+  4/16 known limits brighthorizon 2025-11-05    3000 [right 4] c925:3f0f8f49d15903f0
+      settled by hand: listed: a slide's state named anywhere on the slide (Black Hills's 3 GW+ takes WY from 'Ready Wyoming')
+  3/12 known limits nextera      2026-05-18    8000 [right 3] c925:a3155b4e6b76dd93
+      settled by hand: listed: a slide naming no state gives no state (the merger deck's FPL 8 GW and Dominion VA's 51 GW)
+  4/17 known limits sempra       2026-11-05   19000 [right 4] c925:9b8e89a6173dc62f
+      settled by hand: listed (C940-316): ERCOT's Batch Zero classes are read by the words nearest each figure, and Oncor's 'base load' figures read asked; the other copy of each figure (27 GW of 6 August 2026, 24 GW of 5 November 2026)
+  3/14 known limits sempra       2025-03-03    4000 [right 3] c925:67a886441e16d392
+      18 eye read(s) agree
+  3/15 known limits sempra       2024-04-02    2600 [right 3] c925:8775dcfd2d9fa2cd
+      settled by hand: listed: slides whose text runs together (Oncor's slides of 2 April and 6 August 2024; the 5 GW of 5 November 2026 takes the next label's 'Potential')
+  3/15 known limits brighthorizon 2022-08-03      75 [right 3] c925:e3953af2d1e8c75c
+      settled by hand: listed (C940-318): Black Hills's 2022 option to expand to 75 MW, under agreement from the agreement that holds it, the list's own entry (C940-191); reads before C940-318 called it right
+  3/15 known limits firstenergy  2026-10-27    4000 [right 3] c925:4e70c6c6650f942b
+      settled by hand: listed: between two figures, the words up to the last comma go to the earlier one (FirstEnergy's ~4 GW, C940-280)
+  3/16 right        sempra       2024-04-02   26000 [known limits 3] c925:7c1b4406453d34d8
+      19 eye read(s) agree
+  3/16 right        cms          2026-04-28     110 [known limits 3] c925:09e1086f582592d1
+      18 eye read(s) agree
+  3/16 known limits evergy       2026-11-05    1400 [right 3] c925:fa79d60566023f46
+      settled by hand: listed (C940-318): Evergy's 'letter of intent signed with Digital Realty for a 1.4 gigawatt expansion' (5 November 2026), large load with data centers not named, named in the list's two entries on data-center comp
+  3/17 known limits aes          2024-08-01    1200 [not sure 1, right 2] c925:750d846f538f4b1b
+      settled by hand: listed: a sub-bullet whose lead-in the extract did not keep has no stage (AES's 10-Q of 1 August 2024, its 1.2 GW, not stated); eye reads 56 and 61 called it right (C940-315)
+  3/17 known limits cms          2022-10-27     200 [not sure 1, right 2] c925:e0824b74f4f00119
+      settled by hand: listed (C940-326): CMS's 'New & Expanding Load YTD 2022 ~200 MW >80 agreements Gotion Global EV Battery Manufacturer' (27 October 2022) reads not data centers from the next entry's label, a slide whose text runs t
+  3/17 known limits firstenergy  2026-10-27   19000 [right 3] c925:b5ecbd16c92ff2bf
+      19 eye read(s) agree
+  2/12 right        dominion     2026-05-18  132000 [known limits 2] c925:dd91eda334db438f
+      settled by hand: the merger slide's 132 GW and 21 GW read another body's, asked, since mend 116; the slide's template text runs through it, but eye reads 56, 57, 75 and 76 called that a Known limit, which the list does not hold (C
+  2/13 known limits firstenergy  2025-07-30   14365 [right 2] c925:5a95dfbc2a3978d2
+      settled by hand: listed since C940-297: a figure after a legend of two stage labels is not stated (FirstEnergy's 14,365 MW, C940-72; the deck's bars say pipeline)
+  2/13 known limits cms          2026-07-28    5000 [right 2] c925:fbb93210e8b36599
+      settled by hand: listed: a chart's values with no label in the text are read by the words nearest them (CMS's pipeline and new-load charts)
+  2/14 not sure     aes          2024-08-01     310 [right 2] c925:f544b6b629307408
+      21 eye read(s) agree
+  2/14 known limits sempra       2024-08-06   25000 [right 2] c925:673e79cb737ae032
+      settled by hand: listed: slides whose text runs together (Oncor's slides of 2 April and 6 August 2024; the 5 GW of 5 November 2026 takes the next label's 'Potential')
+  2/14 right        sempra       2025-03-03      14 [known limits 2] c925:9baf397a4d0f1561
+      18 eye read(s) agree
+  2/14 known limits centerpoint  2026-02-19   10000 [right 2] c925:238fcf0eb13eb412
+      settled by hand: listed (C940-229, C940-315): CenterPoint's figures of Houston whose words, or the text read before them, name only Houston, so no state; the same sentence's 3.5 GW and the same chart's 60 GW were already settled s
+  2/14 known limits centerpoint  2026-10-27   10000 [right 2] c925:a491675d393746b4
+      settled by hand: listed: ERCOT's Batch Zero classes are read by the words nearest each figure (base load and studied load read asked)
+  2/15 known limits wec          2026-12-04    3200 [not sure 1, right 1] c925:50298c1c2edae985
+      settled by hand: listed: a data-center company named without 'data center' (WEC's footnotes naming Microsoft and Oracle, WEC's Microsoft 500 MW)
+  2/15 right        exelon       2026-07-30    1000 [not sure 2] c925:0e19ed874dddddce
+      19 eye read(s) agree
+  2/15 known limits cms          2025-10-30     100 [right 2] c925:10160fa8a8ef6122
+      settled by hand: listed: two items of one chart with the same value (CMS's two '100 MW signed YTD')
+  2/15 known limits dominion     2026-05-18  130000 [right 2] c925:c92b949c9ff3cba0
+      18 eye read(s) agree
+  2/15 known limits sempra       2024-08-06   24000 [right 2] c925:9d747473def2447d
+      18 eye read(s) agree
+  2/15 right        coned        2026-11-05      47 [known limits 2] c925:4356a4fa5810041d
+      18 eye read(s) agree
+  2/16 known limits wec          2026-02-06    2600 [right 2] c925:ec85228fb344a21e
+      settled by hand: listed (C940-323): WEC's 'Demand Update Based on Microsoft's new update in January 2026: ... bringing forecasted demand in I-94 corridor to 2.6 GW' (decks of 6 February, 2 March and 1 April 2026), large load with 
+  2/16 known limits firstenergy  2025-07-30   95000 [right 2] c925:b2d117115e748df2
+      settled by hand: listed (C940-318): FirstEnergy's '~95GWs in large load studies Cumulative Data Center Demand' (30 July 2025), data centers from the next item on the slide (C940-163), as its +17,500MW is settled; reads before C940
+  2/16 known limits nextera      2026-05-18   15000 [right 2] c925:e6e5abf981a7033d
+      18 eye read(s) agree
+  2/16 right        cms          2026-10-27     195 [known limits 2] c925:70e448a5b1c9df75
+      19 eye read(s) agree
+  2/16 right        dominion     2026-05-18   29500 [known limits 2] c925:e82074f5032ee03c
+      18 eye read(s) agree
+  2/16 known limits dominion     2026-05-18   51000 [not sure 1, right 1] c925:92fff75e8f4cf644
+      settled by hand: listed: a slide naming no state gives no state (the merger deck's FPL 8 GW and Dominion VA's 51 GW)
+  2/16 known limits wec          2026-03-02    2600 [right 2] c925:27afc3bd13e4c35b
+      settled by hand: listed (C940-323): WEC's 'Demand Update Based on Microsoft's new update in January 2026: ... bringing forecasted demand in I-94 corridor to 2.6 GW' (decks of 6 February, 2 March and 1 April 2026), large load with 
+  2/16 known limits centerpoint  2026-04-23   12000 [right 2] c925:d95f081d3a5aaf02
+      settled by hand: listed (C940-229, C940-315): CenterPoint's figures of Houston whose words, or the text read before them, name only Houston, so no state; the same sentence's 3.5 GW and the same chart's 60 GW were already settled s
+  2/16 known limits sempra       2025-02-25  137000 [right 2] c925:37938ae9e555944c
+      18 eye read(s) agree
+  2/17 known limits dte          2026-11-05    4000 [right 2] c925:a1c2761928ee921e
+      19 eye read(s) agree
+  2/17 right        sempra       2026-11-05    6000 [not sure 1, known limits 1] c925:1a906fd49ef82211
+      19 eye read(s) agree
+  2/17 right        northwestern 2025-12-09     150 [not sure 2] c925:cc1959fcf114bd2c
+      19 eye read(s) agree
+  2/17 known limits dte          2026-05-15    4000 [right 2] c925:fa82749364d9f2f7
+      19 eye read(s) agree
+  2/17 known limits centerpoint  2026-07-28    3000 [right 2] c925:cf88540d4aa50cb2
+      19 eye read(s) agree
+
+rows read by a first pass: 751; read differently at least once: 124; at least twice: 53
+
+== against the settled verdicts as they stood at each read ==
+  differing then: 215
+  differing then, settled now known limits: 149
+  differing then, settled now not sure: 6
+  differing then, settled now right: 60
+  not in the file then: 1
+  reads: 11,070
+  first pass as settled then: 98.1%
+  row reads whose settled verdict changed after the read (then, now, the first pass):
+    right -> known limits, first pass as now: 7
+    right -> known limits, first pass as then: 18
+    right -> known limits, first pass other: 2
