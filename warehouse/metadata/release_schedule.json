@@ -1,5 +1,5 @@
 {
- "retrieved_at": "2026-12-05T15:32:01Z",
+ "retrieved_at": "2026-12-19T15:34:57Z",
  "timezone": "America/New_York",
  "reports": [
   {
@@ -169,6 +169,12 @@
      "holiday": "Thanksgiving Day"
     },
     {
+     "date": "2026-12-23",
+     "day": "Wednesday",
+     "time": "12:00",
+     "holiday": "Christmas Eve and Christmas Day"
+    },
+    {
      "date": "2027-11-10",
      "day": "Wednesday",
      "time": "12:00",
@@ -181,7 +187,7 @@
      "holiday": "Thanksgiving Day"
     }
    ],
-   "read": "the page's holiday table, 11 alternate dates"
+   "read": "the page's holiday table, 12 alternate dates"
   },
   {
    "id": "cot",
