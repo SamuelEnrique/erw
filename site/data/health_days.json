@@ -1,8 +1,8 @@
 {
  "about": "Written by warehouse/health.py from the table erw_health: per UTC day, each scheduled job's steps by outcome, and the failures that count. green_days is the number of days in a row, back from counted_to, without a failed step.",
- "written": "2026-12-19T17:57Z",
+ "written": "2026-12-20T17:22Z",
  "green_days": 0,
- "counted_to": "2026-12-18",
+ "counted_to": "2026-12-19",
  "days": {
   "2026-10-02": {
    "rows": 91,
@@ -7450,6 +7450,101 @@
      "workflow": "local:SU-4QC3QR3",
      "step": "dm_carb_lcfs",
      "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 95 days old (limit 28)"
+    }
+   ]
+  },
+  "2026-12-19": {
+   "rows": 808,
+   "failed": 6,
+   "missing": [],
+   "short": [],
+   "jobs": {
+    "chain watch": {
+     "ok": 485,
+     "skipped": 5,
+     "retried": 0,
+     "failed": 0,
+     "runs": 102
+    },
+    "daily prices": {
+     "ok": 34,
+     "skipped": 12,
+     "retried": 1,
+     "failed": 2,
+     "runs": 2
+    },
+    "hourly network": {
+     "ok": 19,
+     "skipped": 9,
+     "retried": 0,
+     "failed": 0,
+     "runs": 28
+    },
+    "latest prices": {
+     "ok": 97,
+     "skipped": 5,
+     "retried": 0,
+     "failed": 0,
+     "runs": 102
+    },
+    "local:SU-4QC3QR3": {
+     "ok": 133,
+     "skipped": 2,
+     "retried": 0,
+     "failed": 4,
+     "runs": 139
+    }
+   },
+   "failures": [
+    {
+     "at": "2026-12-19T07:39",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_commit",
+     "reason": "git pull --rebase exit 1: committed here, not pushed"
+    },
+    {
+     "at": "2026-12-19T15:19",
+     "workflow": "daily prices",
+     "step": "eia860",
+     "reason": "all: eia860 all FAILED, no output file written: RuntimeError: EIA-860M page HTTP 403"
+    },
+    {
+     "at": "2026-12-19T15:37",
+     "workflow": "daily prices",
+     "step": "supply_page",
+     "reason": "FileNotFoundError: caiso_fuel_supply_history is not in /home/runner/work/erw/erw/warehouse/output: California's gas burn on CAISO's own supply throughout needs it"
+    },
+    {
+     "at": "2026-12-19T17:55",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_sync",
+     "reason": "RuntimeError: git merge origin/main stopped on 65 conflicted files (docs/coverage.md, package/llms.txt, site/data/board.json, site/data/datacenter/caiso_2026.json, site/data/datacenter/ercot_2026.json"
+    },
+    {
+     "at": "2026-12-19T19:15",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_interchange_download",
+     "reason": "eia930_ba_interchange_hourly FAILED: requests.exceptions.ChunkedEncodingError: peer closed connection without sending complete message body (incomplete chunked read)"
+    },
+    {
+     "at": "2026-12-19T20:15",
+     "workflow": "local:SU-4QC3QR3",
+     "step": "dm_subba",
+     "reason": "eia930_subba FAILED, no output file written: RuntimeError: 2026-09-20T01 to 2026-12-19T00: 126,040 rows read of the 188,317 EIA counts"
+    }
+   ],
+   "stale": [
+    {
+     "at": "2026-12-19T15:44",
+     "workflow": "daily prices",
+     "step": "ercot_as_prices",
+     "reason": "ercot_as_prices SKIPPED: stale at source (no request: ruling 2 of 6 November 2026 (docs/state/rulings_2026-11-06.md): ERCOT's /misapp and /misdownload paths, which its robots file disallows, are not a"
+    },
+    {
+     "at": "2026-12-19T15:47",
+     "workflow": "daily prices",
+     "step": "carb_lcfs",
+     "reason": "carb_lcfs SKIPPED: stale at source: RuntimeError: the newest week CARB holds is 2026-09-14, 96 days old (limit 28)"
     }
    ]
   }
