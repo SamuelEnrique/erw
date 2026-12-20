@@ -1,6 +1,6 @@
 {
  "_about": "Research (/research): the figures the page prints, each with its check key (a callout's Num key; the weekly chart's finding sentence has none), the text the page shows, the number in it, its decimals and the tolerance to which the replication must meet it (half of the last shown digit), the figure of the card's numbers it is, and the download it is rebuilt from. Written by figures_of_the_page.py from the cards' own files (site/data/findings/<card>.json, which site/scripts/check-values.mjs holds the page to) and the newest Roundup's chart. A figure the page prints as \"license needed\" has no number here.",
- "written_for_day": "2026-12-19",
+ "written_for_day": "2026-12-20",
  "held_grids": [
   "isone",
   "miso",
@@ -11,18 +11,18 @@
   "peak_hour_moved": "peak_hour_grids"
  },
  "cards_computed_at": {
-  "batteries_lunch_grids": "2026-12-19T06:50:37Z",
-  "batteries_curtailment": "2026-12-19T06:50:07Z",
-  "batteries_curtailment_hourly": "2026-12-19T06:51:02Z",
-  "gas_sets_price": "2026-12-19T06:49:10Z",
-  "impact_study": "2026-12-19T06:51:06Z",
-  "negative_prices_west": "2026-12-19T06:50:04Z",
-  "peak_hour_grids": "2026-12-19T06:50:54Z",
-  "queue_divorce": "2026-12-19T06:49:11Z",
-  "who_rescues_whom": "2026-12-19T06:49:31Z",
-  "siting_battery_swing": "2026-12-19T06:51:26Z",
-  "siting_flexible": "2026-12-19T06:51:26Z",
-  "siting_gigawatt": "2026-12-19T06:51:26Z"
+  "batteries_lunch_grids": "2026-12-20T03:41:24Z",
+  "batteries_curtailment": "2026-12-20T03:40:56Z",
+  "batteries_curtailment_hourly": "2026-12-20T03:41:49Z",
+  "gas_sets_price": "2026-12-20T03:40:04Z",
+  "impact_study": "2026-12-20T03:41:53Z",
+  "negative_prices_west": "2026-12-20T03:40:52Z",
+  "peak_hour_grids": "2026-12-20T03:41:42Z",
+  "queue_divorce": "2026-12-20T03:40:04Z",
+  "who_rescues_whom": "2026-12-20T03:40:19Z",
+  "siting_battery_swing": "2026-12-20T03:42:13Z",
+  "siting_flexible": "2026-12-20T03:42:13Z",
+  "siting_gigawatt": "2026-12-20T03:42:13Z"
  },
  "week": "2026-W45",
  "week_card": "",

@@ -21,11 +21,11 @@
   "ercot_hub_prices_daily",
   "iso_zone_prices_history"
  ],
- "computed_at": "2026-12-19T06:51:06Z",
+ "computed_at": "2026-12-20T03:41:53Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/automated_analysis_findings.md",
  "csv_header": [
   "Energy Research Warehouse (ERW): analysis impact_study: IMPACT OF AN EVENT ON A SERIES",
-  "Computed 2026-12-19T06:51:06Z by warehouse/analysis/findings/impact_study.py; method /data/methods/automated_analysis_findings on the ERW site",
+  "Computed 2026-12-20T03:41:53Z by warehouse/analysis/findings/impact_study.py; method /data/methods/automated_analysis_findings on the ERW site",
   "Rows: one per day from 3 windows before the date to the window's last day: t (days from the date); period (lead or before or after); after; in_window; series_value; control_value; diff (series minus control)",
   "Series: ERCOT North Hub real-time price (ercot_hub_prices_daily); control: SPP South Hub day-ahead price (iso_zone_prices_history); date 2021-02-07; window 14 days"
  ],
@@ -969,11 +969,11 @@
   "python": "impact_study.py",
   "stata": "impact_study.do"
  },
- "csv_sha256": "4bc47faed8a80b4853c07a794cb18e4510a9aab6a6218f18008a1bd468b08d92",
+ "csv_sha256": "24c9535398d4193587d1dc2f9741663acd69b0643a08935900c305799a265868",
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-12-19",
+   "name": "the findings library's cards as computed by 2026-12-20",
    "claims_tested": 20,
    "claims_passing": 13,
    "alpha": 0.05,

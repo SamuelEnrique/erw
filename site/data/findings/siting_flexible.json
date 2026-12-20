@@ -150,7 +150,7 @@
   "ercot_4cp_intervals",
   "texas_transmission_matrix"
  ],
- "computed_at": "2026-12-19T06:51:26Z",
+ "computed_at": "2026-12-20T03:42:13Z",
  "method": "https://github.com/SamuelEnrique/erw/blob/main/docs/methods/siting.md",
  "downloads": {
   "csv": "siting_flexible.csv",
@@ -166,7 +166,7 @@
  "statistics": {
   "session": 361,
   "round": {
-   "name": "the findings library's cards as computed by 2026-12-19",
+   "name": "the findings library's cards as computed by 2026-12-20",
    "claims_tested": 20,
    "claims_passing": 13,
    "alpha": 0.05,

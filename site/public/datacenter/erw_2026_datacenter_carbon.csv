@@ -1,8 +1,8 @@
 # Energy Research Warehouse (ERW): the carbon behind What a datacenter pays; the default case's grid (session 228)
 # Balancing authority: eia930:ERCO (ERCOT). Variable intensity_demand: kg CO2 per MWh of consumed electricity (generation plus imports less exports), the ERW's from EIA-930's hourly CO2 estimates (docs/methods/emissions.md)
-# Rows: kind month, one per month held of carbon_intensity_monthly (89 rows, 2018-08 to 2026-11); kind hour, one per hour of carbon_intensity_hourly the live set holds up to the last price hour of erw_2026_datacenter_hourly.csv (10092 rows, 2025-10-14T18 to 2026-12-13T05 UTC, its rolling window of 430 days (session 245; 35 until then)). ts_utc is the month's or the hour's start
+# Rows: kind month, one per month held of carbon_intensity_monthly (89 rows, 2018-08 to 2026-11); kind hour, one per hour of carbon_intensity_hourly the live set holds up to the last price hour of erw_2026_datacenter_hourly.csv (10069 rows, 2025-10-15T17 to 2026-12-13T05 UTC, its rolling window of 430 days (session 245; 35 until then)). ts_utc is the month's or the hour's start
 # A month or an hour not in the table is not a row: nothing is filled
-# Source tables (ERW, the live set in Supabase, read with the public key at 2026-12-19T06:51:25Z): carbon_intensity_monthly, carbon_intensity_hourly (warehouse/derived/carbon_intensity.py on eia930_all_emissions)
+# Source tables (ERW, the live set in Supabase, read with the public key at 2026-12-20T03:42:12Z): carbon_intensity_monthly, carbon_intensity_hourly (warehouse/derived/carbon_intensity.py on eia930_all_emissions)
 # The page's arithmetic (method: /data/methods/cost_of_power): the load's carbon over the last twelve months is each month's energy times the month's intensity, over the months whose intensity is held; its own hours' intensity over the hourly window is the sum of weight x intensity over the sum of weights, over the hours the price and the intensity are both held
 # Written by site/scripts/write-datacenter-carbon.py; read by erw_2026_datacenter_replication.do and erw_2026_datacenter_replication.py beside erw_2026_datacenter_hourly.csv
 kind,ts_utc,kg_co2_per_mwh
@@ -95,29 +95,6 @@ month,2026-08-01T00:00:00Z,327.1712
 month,2026-09-01T00:00:00Z,340.6904
 month,2026-10-01T00:00:00Z,315.9090
 month,2026-11-01T00:00:00Z,327.3366
-hour,2025-10-14T18:00:00Z,252.2983
-hour,2025-10-14T19:00:00Z,264.9986
-hour,2025-10-14T20:00:00Z,272.7477
-hour,2025-10-14T21:00:00Z,287.0930
-hour,2025-10-14T22:00:00Z,321.6249
-hour,2025-10-14T23:00:00Z,361.9833
-hour,2025-10-15T00:00:00Z,382.2674
-hour,2025-10-15T01:00:00Z,395.0901
-hour,2025-10-15T02:00:00Z,386.6414
-hour,2025-10-15T03:00:00Z,378.1521
-hour,2025-10-15T04:00:00Z,371.9883
-hour,2025-10-15T05:00:00Z,369.4401
-hour,2025-10-15T06:00:00Z,357.7121
-hour,2025-10-15T07:00:00Z,355.9740
-hour,2025-10-15T08:00:00Z,352.8981
-hour,2025-10-15T09:00:00Z,355.7052
-hour,2025-10-15T10:00:00Z,373.3745
-hour,2025-10-15T11:00:00Z,398.3579
-hour,2025-10-15T12:00:00Z,410.2688
-hour,2025-10-15T13:00:00Z,374.3735
-hour,2025-10-15T14:00:00Z,293.8319
-hour,2025-10-15T15:00:00Z,271.8181
-hour,2025-10-15T16:00:00Z,248.6437
 hour,2025-10-15T17:00:00Z,257.7018
 hour,2025-10-15T18:00:00Z,269.4150
 hour,2025-10-15T19:00:00Z,278.7718
@@ -10115,30 +10092,30 @@ hour,2026-12-10T02:00:00Z,397.6201
 hour,2026-12-10T03:00:00Z,401.6907
 hour,2026-12-10T04:00:00Z,391.4519
 hour,2026-12-10T05:00:00Z,372.7786
-hour,2026-12-10T06:00:00Z,353.6701
-hour,2026-12-10T07:00:00Z,349.8250
-hour,2026-12-10T08:00:00Z,336.2004
-hour,2026-12-10T09:00:00Z,321.5459
-hour,2026-12-10T10:00:00Z,313.2453
-hour,2026-12-10T11:00:00Z,325.0379
-hour,2026-12-10T12:00:00Z,314.3662
-hour,2026-12-10T13:00:00Z,302.6184
-hour,2026-12-10T14:00:00Z,266.8458
-hour,2026-12-10T15:00:00Z,210.1454
-hour,2026-12-10T16:00:00Z,210.7945
-hour,2026-12-10T17:00:00Z,214.3860
-hour,2026-12-10T18:00:00Z,216.2058
-hour,2026-12-10T19:00:00Z,215.9204
-hour,2026-12-10T20:00:00Z,213.8337
-hour,2026-12-10T21:00:00Z,209.6427
-hour,2026-12-10T22:00:00Z,284.4218
-hour,2026-12-10T23:00:00Z,345.6004
-hour,2026-12-11T00:00:00Z,363.2430
-hour,2026-12-11T01:00:00Z,371.4142
-hour,2026-12-11T02:00:00Z,374.3140
-hour,2026-12-11T03:00:00Z,367.8757
-hour,2026-12-11T04:00:00Z,339.7390
-hour,2026-12-11T05:00:00Z,310.8091
+hour,2026-12-10T06:00:00Z,353.6711
+hour,2026-12-10T07:00:00Z,349.8261
+hour,2026-12-10T08:00:00Z,336.2015
+hour,2026-12-10T09:00:00Z,321.5470
+hour,2026-12-10T10:00:00Z,313.2463
+hour,2026-12-10T11:00:00Z,325.0393
+hour,2026-12-10T12:00:00Z,314.3681
+hour,2026-12-10T13:00:00Z,302.6203
+hour,2026-12-10T14:00:00Z,266.8473
+hour,2026-12-10T15:00:00Z,210.1463
+hour,2026-12-10T16:00:00Z,210.7955
+hour,2026-12-10T17:00:00Z,214.3867
+hour,2026-12-10T18:00:00Z,216.2062
+hour,2026-12-10T19:00:00Z,215.9207
+hour,2026-12-10T20:00:00Z,213.8340
+hour,2026-12-10T21:00:00Z,209.6431
+hour,2026-12-10T22:00:00Z,284.4231
+hour,2026-12-10T23:00:00Z,345.6025
+hour,2026-12-11T00:00:00Z,363.2451
+hour,2026-12-11T01:00:00Z,371.4159
+hour,2026-12-11T02:00:00Z,374.3156
+hour,2026-12-11T03:00:00Z,367.8778
+hour,2026-12-11T04:00:00Z,339.7406
+hour,2026-12-11T05:00:00Z,310.8108
 hour,2026-12-11T06:00:00Z,294.6392
 hour,2026-12-11T07:00:00Z,284.7774
 hour,2026-12-11T08:00:00Z,282.7475
@@ -10162,16 +10139,16 @@ hour,2026-12-12T01:00:00Z,219.8631
 hour,2026-12-12T02:00:00Z,225.8302
 hour,2026-12-12T03:00:00Z,222.8587
 hour,2026-12-12T04:00:00Z,219.8008
-hour,2026-12-12T05:00:00Z,215.8460
-hour,2026-12-12T06:00:00Z,209.9570
-hour,2026-12-12T07:00:00Z,203.8000
-hour,2026-12-12T08:00:00Z,205.2003
-hour,2026-12-12T09:00:00Z,202.4190
-hour,2026-12-12T10:00:00Z,203.3590
-hour,2026-12-12T11:00:00Z,211.2384
-hour,2026-12-12T12:00:00Z,222.4565
-hour,2026-12-12T13:00:00Z,232.9834
-hour,2026-12-12T14:00:00Z,217.5565
+hour,2026-12-12T05:00:00Z,215.8463
+hour,2026-12-12T06:00:00Z,209.9573
+hour,2026-12-12T07:00:00Z,203.8002
+hour,2026-12-12T08:00:00Z,205.2006
+hour,2026-12-12T09:00:00Z,202.4192
+hour,2026-12-12T10:00:00Z,203.3593
+hour,2026-12-12T11:00:00Z,211.2388
+hour,2026-12-12T12:00:00Z,222.4568
+hour,2026-12-12T13:00:00Z,232.9838
+hour,2026-12-12T14:00:00Z,217.5567
 hour,2026-12-12T15:00:00Z,200.9699
 hour,2026-12-12T16:00:00Z,197.0124
 hour,2026-12-12T17:00:00Z,183.3321
