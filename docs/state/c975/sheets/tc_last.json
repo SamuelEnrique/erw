@@ -1,0 +1,43 @@
+{
+ "key": "tc",
+ "niche": "Time to connect new power plants to the grid",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1.state",
+   "claim": "the event \"The President signed the Bipartisan American Affordability and Jobs Act of 2026, which reforms Federal permitting and expands Federal authority over interstate electricity transmission.\" is still open as of 2026-12-03: Its work at the Federal Energy Regulatory Commission is still to come: among other duties, the Act gives it 18 months from enactment to issue a rule requiring each Transmission Organization to file one consolidated process for interconnection and regional transmission planning.",
+   "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm",
+   "said": "Not later than 18 months after the date of enactment of the Bipartisan American Affordability and Jobs Act of 2026, the Federal Energy Regulatory Commission (referred to in this section as the `Commission') shall issue a rule requiring each Transmission Organization to file a consolidated interconnection and regional transmission planning process"
+  },
+  {
+   "id": "e2",
+   "claim": "on 2026-11-10: Tapestry published the final results of the first live use of HyperQ, its artificial intelligence tool, which PJM Interconnection used to review site control papers in the first cycle of its reformed interconnection process.",
+   "url": "https://www.tapestryenergy.com/en/projects/field-notes-hyperq-deployment-in-pjm-s-cycle-1",
+   "said": "used HyperQ, one of Tapestry's AI-powered interconnection acceleration solutions, in the Application Review phase of its reformed Cycle 1. This series has now wrapped up. ... November 10, 2026 HyperQ final scorecard: PJM Cycle 1 Site Control 11/10: Final results ... In its first live deployment"
+  },
+  {
+   "id": "e2.state",
+   "claim": "the event \"Tapestry published the final results of the first live use of HyperQ, its artificial intelligence tool, which PJM Interconnection used to review site control papers in the first cycle of its reformed interconnection process.\" is still open as of 2026-11-10: Tapestry says it is now applying the same method to checking technical data and to screening developers' applications before they are sent in.",
+   "url": "https://www.tapestryenergy.com/en/projects/field-notes-hyperq-deployment-in-pjm-s-cycle-1",
+   "said": "November 10, 2026 ... Tapestry is now applying this same rigorous, AI-assisted, human-in-control framework to solve the next set of systemic interconnection challenges: Technical data validation: ... Developer prescreening: A pre-submission workflow where developers use AI to find compliance gaps in their applications"
+  },
+  {
+   "id": "e3.state",
+   "claim": "the event \"ERCOT reported tracking 438 GW of Large Load Interconnection requests and 452 GW of Generation Interconnection requests.\" was followed on 2026-12-16: ERCOT told the Public Utility Commission of Texas that 344 large loads asking for 180,072 MW had qualified for its first batch study, Batch Zero, that 18 asking for 11,237 MW had been disqualified, and that 406 asking for 321.2 GW stood outside it.",
+   "url": "https://interchange.puc.texas.gov/Documents/59142_108_1710810.PDF",
+   "said": "December 16, 2026 ... Total qualified (including energized Large Loads): 344 Large Loads, 180,072 Peak MW Disqualified following verification: 18 Large Loads, 11,237 Peak MW (12 Base, 6 Studied) ... This chart omits Excluded Load (321.2 GW, 406 projects)."
+  },
+  {
+   "id": "e4.state",
+   "claim": "the event \"ERCOT told its Board of Directors, meeting on 1 and 2 June 2026, that all new generators must be assessed in its Quarterly Stability Assessment five to eight months before initial synchronization, and that changes are proposed to give the assessment a four-month cycle.\" is still open as of 2026-08-20: The assessment still ran on its quarterly calendar, with deadlines on 1 August, 1 November, 1 February and 1 May; no page read shows the four-month cycle in force.",
+   "url": "https://interchange.puc.texas.gov/Documents/59142_52_1675838.PDF",
+   "said": "August 20,2026 ... A large load must be in the applicable QSA before it ... can energize. QSAs run on a fixed ... calendar, with prerequisite deadlines of ... August 1, November 1, February 1, and May 1"
+  },
+  {
+   "id": "e5.state",
+   "claim": "the event \"Connecticut's Attorney General announced that the U.S. District Court for the District of Columbia had granted a preliminary injunction against the federal government's latest effort to suspend work on the Revolution Wind offshore wind project.\" was followed on 2026-11-05: Connecticut announced that Revolution Wind had reached commercial operation, its construction complete.",
+   "url": "https://portal.ct.gov/deep/news-releases/news-releases---2026/governor-lamont-and-acting-commissioner-cimino-applaud-announcement-on-revolution-wind-reaching",
+   "said": "11/05/2026 ... today's announcement that the Revolution Wind offshore wind project has reached its commercial operation date, marking the project's official completion of construction and the start of it generating commercial power under a power purchase agreement."
+  }
+ ]
+}

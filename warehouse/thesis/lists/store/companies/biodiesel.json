@@ -1,0 +1,1905 @@
+{
+ "version": 1,
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "built": "2026-12-21",
+ "built_from": [
+  "primary pages, each named in its cell"
+ ],
+ "companies": [
+  {
+   "name": "Diamond Green Diesel",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.darlingii.com/solutions/fuel/diamond-green-diesel"
+    ],
+    "said": "Diamond Green Diesel is a 50/50 joint venture between Darling Ingredients and Valero Energy and one of the world's largest producers of renewable diesel and sustainable aviation fuel, with 1.2 billion gallons annual production capacity",
+    "publisher": "Darling Ingredients",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Darling Ingredients and Valero Energy, half each",
+    "pages": [
+     "https://www.darlingii.com/solutions/fuel/diamond-green-diesel"
+    ],
+    "said": "Diamond Green Diesel is a 50/50 joint venture between Darling Ingredients and Valero Energy and one of the world's largest producers of renewable diesel and sustainable aviation fuel, with 1.2 billion gallons annual production capacity",
+    "publisher": "Darling Ingredients",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns two renewable diesel plants, beside Valero's refineries at St. Charles, Louisiana, and Port Arthur, Texas, with about 1.2 billion gallons a year of capacity; the Port Arthur plant can also make aviation fuel",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm"
+    ],
+    "said": "DGD owns two renewable diesel plants. The first DGD plant began operations in 2013 and is located next to our St. Charles Refinery (the DGD St. Charles Plant). The second DGD plant began operations in 2022 and is located next to our Port Arthur Refinery ... DGD’s combined renewable diesel and renewable naphtha production capacities are approximately 1.2 billion gallons and 50 million gallons, respectively, per year. ... The project provides the plant the optionality to upgrade approximately 50 percent of its renewable diesel annual production capacity to neat SAF.",
+    "publisher": "Valero Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "Valero Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026068387/a10302026exh9901pressrelea.htm"
+    ],
+    "said": "Valero Energy Corporation (NYSE: VLO, “Valero”)",
+    "publisher": "Valero Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: VLO"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Refiner with half of the Diamond Green Diesel venture; its Renewable Diesel segment, which counts the whole venture and not only Valero's half, earned USD 353 million of operating income in the third quarter of 2026",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026066795/a9302026exh9901earningsrel.htm"
+    ],
+    "said": "The Renewable Diesel segment, which consists of the Diamond Green Diesel joint venture (DGD), reported operating income of $353 million for the third quarter of 2026 ... We are a 50 percent joint venture member in DGD and we consolidate DGD’s financial statements.",
+    "publisher": "Valero Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "Darling Ingredients",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/916540/000091654026000025/exh991-pressrelease102226.htm"
+    ],
+    "said": "Darling Ingredients Inc. (NYSE: DAR)",
+    "publisher": "Darling Ingredients",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: DAR"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Collects and renders animal by-products and fats, and owns half of Diamond Green Diesel, which sold 314.9 million gallons in the third quarter of 2026",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/916540/000091654026000025/exh991-pressrelease102226.htm"
+    ],
+    "said": "DGD sold/shipped 314.9 million gallons ... Diamond Green Diesel (DGD) is a 50/50 joint venture between Darling Ingredients Inc. and Valero Energy Corporation. ... takes material from the animal agriculture and food industries, and transforms them into valuable ingredients that nourish people, feed animals and crops, and fuel the world with renewable energy",
+    "publisher": "Darling Ingredients",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-10-22",
+    "part": "feedstock and oilseed crushing"
+   }
+  },
+  {
+   "name": "Phillips 66",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534701/000153470126000037/psx-20260930.htm"
+    ],
+    "said": "Our common stock trades on the New York Stock Exchange under the symbol PSX",
+    "publisher": "Phillips 66",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: PSX"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Refiner that makes about 50,000 barrels a day of renewable fuels at its Rodeo complex in California",
+    "pages": [
+     "https://www.phillips66.com/renewable-fuels/"
+    ],
+    "said": "Currently we are producing ~50,000 BPD of renewable fuels at our Rodeo Renewable Energy Complex",
+    "publisher": "Phillips 66",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "Marathon Petroleum",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000069/mpcq32026earningsrelease.htm"
+    ],
+    "said": "Marathon Petroleum Corp. (NYSE: MPC)",
+    "publisher": "Marathon Petroleum",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: MPC"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Refiner that owns the Dickinson, North Dakota, renewable diesel plant, able to make 184 million gallons a year, and half of the Martinez Renewables venture, able to make 730 million",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm"
+    ],
+    "said": "The Dickinson, North Dakota renewables facility has the capacity to produce 184 million gallons per year of renewable diesel from corn oil, soybean oil, fats and greases. ... is a partnership structured as a 50/50 joint venture with Neste Corporation to refine renewable feedstocks into renewable diesel. The Martinez Renewables facility, which has the capacity to produce 730 million gallons per year including pretreatment capabilities, reached full capacity in late 2024.",
+    "publisher": "Marathon Petroleum",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "Martinez Renewables",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.marathonmartinezrenewables.com/"
+    ],
+    "said": "Martinez Renewables is a 50/50 joint venture partnership between Marathon Petroleum and Neste.",
+    "publisher": "Martinez Renewables",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Marathon Petroleum and Neste, half each",
+    "pages": [
+     "https://www.marathonmartinezrenewables.com/"
+    ],
+    "said": "Martinez Renewables is a 50/50 joint venture partnership between Marathon Petroleum and Neste.",
+    "publisher": "Martinez Renewables",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Venture of Marathon Petroleum and Neste whose plant at Martinez, California, can make 730 million gallons of renewable diesel a year and reached full capacity in late 2024",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm"
+    ],
+    "said": "is a partnership structured as a 50/50 joint venture with Neste Corporation to refine renewable feedstocks into renewable diesel. The Martinez Renewables facility, which has the capacity to produce 730 million gallons per year including pretreatment capabilities, reached full capacity in late 2024. ... The Martinez, California renewable diesel facility has the capacity to produce 730 million gallons per year.",
+    "publisher": "Marathon Petroleum",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2025-12-31",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "HF Sinclair",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm"
+    ],
+    "said": "HF Sinclair Corporation (NYSE and NYSE Texas, Inc.: DINO)",
+    "publisher": "HF Sinclair",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: DINO"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Refiner with renewable diesel units at three sites, 380 million gallons a year of capacity together",
+    "pages": [
+     "https://www.hfsinclair.com/operations/facilities/default.aspx"
+    ],
+    "said": "Three of these refineries also produce renewable diesel, with a capacity of 380 million gallons annually.",
+    "publisher": "HF Sinclair",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "Chevron Renewable Energy Group",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.regi.com/about/our-company"
+    ],
+    "said": "Chevron Completes Acquisition of Renewable Energy Group",
+    "publisher": "Chevron Renewable Energy Group",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Chevron",
+    "pages": [
+     "https://www.regi.com/about/our-company"
+    ],
+    "said": "2022 Chevron Announces Agreement to Acquire Renewable Energy Group ... Chevron Completes Acquisition of Renewable Energy Group",
+    "publisher": "Chevron Renewable Energy Group",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes biodiesel and renewable diesel; it produced 408 million gallons of the two in 2023",
+    "pages": [
+     "https://www.regi.com/"
+    ],
+    "said": "408 million gallons biodiesel and renewable diesel produced in 2023",
+    "publisher": "Chevron Renewable Energy Group",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2023",
+    "part": "biodiesel plants"
+   }
+  },
+  {
+   "name": "Calumet",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000032/clmt-20260930xex991.htm"
+    ],
+    "said": "Calumet, Inc. (NASDAQ: CLMT)",
+    "publisher": "Calumet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NASDAQ: CLMT"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Specialty products maker that controls Montana Renewables, whose adjusted EBITDA with tax credits was USD 80.4 million in the third quarter of 2026",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000032/clmt-20260930xex991.htm"
+    ],
+    "said": "Montana Renewables delivers record earnings in first full quarter of operations since SET2 RVO; Adjusted EBITDA with Tax Attributes of $80.4 million ($1.86 per gallon)",
+    "publisher": "Calumet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-11-06",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "Montana Renewables",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm"
+    ],
+    "said": "Montana Renewables, LLC (“Montana Renewables” or “MRL”), an unrestricted subsidiary of Calumet",
+    "publisher": "Calumet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Calumet",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm"
+    ],
+    "said": "Montana Renewables, LLC (“Montana Renewables” or “MRL”), an unrestricted subsidiary of Calumet",
+    "publisher": "Calumet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes sustainable aviation fuel and renewable diesel at Great Falls, Montana, and plans to sell 17,000 barrels a day of products by the end of 2028",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm"
+    ],
+    "said": "Montana Renewables expects to reach approximately 200 million gallons of annual Sustainable Aviation Fuel (“SAF”) production and 17,000 barrels per day of total product sales by year-end 2028",
+    "publisher": "Calumet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-01",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "St. Bernard Renewables",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000041/pbf-20260930.htm"
+    ],
+    "said": "our 50-50 equity method investment, St. Bernard Renewables LLC (“SBR”), which owns the biorefinery co-located with our Chalmette refinery in Louisiana (the “Renewable Diesel Facility”), together with our partner, Enilive US Inc., a subsidiary of Eni SpA",
+    "publisher": "PBF Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "PBF Energy and Enilive US, a subsidiary of Eni, half each",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000041/pbf-20260930.htm"
+    ],
+    "said": "our 50-50 equity method investment, St. Bernard Renewables LLC (“SBR”), which owns the biorefinery co-located with our Chalmette refinery in Louisiana (the “Renewable Diesel Facility”), together with our partner, Enilive US Inc., a subsidiary of Eni SpA",
+    "publisher": "PBF Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Owns the renewable diesel plant beside the Chalmette refinery in Louisiana, which averaged 19,156 barrels a day in the third quarter of 2026",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000039/a991pressreleaseq3-26.htm"
+    ],
+    "said": "averaged approximately 19,156 barrels per day of renewable diesel production in the third quarter",
+    "publisher": "PBF Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-10-29",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "PBF Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000039/a991pressreleaseq3-26.htm"
+    ],
+    "said": "PBF Energy Inc. (NYSE:PBF)",
+    "publisher": "PBF Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: PBF"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Refiner that owns half of St. Bernard Renewables beside its Chalmette refinery",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000041/pbf-20260930.htm"
+    ],
+    "said": "our 50-50 equity method investment, St. Bernard Renewables LLC (“SBR”), which owns the biorefinery co-located with our Chalmette refinery in Louisiana (the “Renewable Diesel Facility”), together with our partner, Enilive US Inc., a subsidiary of Eni SpA",
+    "publisher": "PBF Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-10-29",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "Hawaii Renewables",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/821483/000082148326000022/parr-20260930.htm"
+    ],
+    "said": "Hawaii Renewables, LLC (“Hawaii Renewables”), our joint venture with Alohi Renewable Energy LLC (“Alohi”), an entity owned by Mitsubishi Corporation and ENEOS Corporation",
+    "publisher": "Par Pacific",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Par Pacific 63.5 percent, and Alohi Renewable Energy, owned by Mitsubishi and ENEOS, 36.5 percent",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/821483/000082148326000022/parr-20260930.htm"
+    ],
+    "said": "Hawaii Renewables, LLC (“Hawaii Renewables”), our joint venture with Alohi Renewable Energy LLC (“Alohi”), an entity owned by Mitsubishi Corporation and ENEOS Corporation ... we held a 63.5% ownership interest in Hawaii Renewables, and Alohi held the remaining 36.5% ownership interest",
+    "publisher": "Par Pacific",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Runs a new renewable fuels plant beside Par Pacific's Hawaii refinery, designed for about 61 million gallons a year",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/821483/000082148326000022/parr-20260930.htm"
+    ],
+    "said": "commenced operations at the new renewable fuels facility co-located with our Hawaii refinery (“Renewable Fuels Facility”). The Renewable Fuels Facility is designed to produce approximately 61 million gallons annually of renewable diesel, sustainable aviation fuel, renewable naphtha, and low-carbon liquefied petroleum gas",
+    "publisher": "Par Pacific",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "Par Pacific",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/821483/000143774926037538/ex_1047964.htm"
+    ],
+    "said": "Par Pacific Holdings, Inc. (NYSE and NYSE Texas: PARR)",
+    "publisher": "Par Pacific",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: PARR"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Refiner that holds 63.5 percent of Hawaii Renewables",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/821483/000082148326000022/parr-20260930.htm"
+    ],
+    "said": "we held a 63.5% ownership interest in Hawaii Renewables",
+    "publisher": "Par Pacific",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "CVR Energy",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000043/cvi-20260930.htm"
+    ],
+    "said": "CVR’s common stock is listed on the New York Stock Exchange (“NYSE”) under the symbol “CVI”",
+    "publisher": "CVR Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: CVI"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Refiner that took its Wynnewood, Oklahoma, unit out of renewable diesel in December 2025 and keeps the option to switch back",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000043/cvi-20260930.htm"
+    ],
+    "said": "In December 2025, the Company reverted the renewable diesel unit at the refinery located in Wynnewood, Oklahoma (the “Wynnewood Refinery”) back to hydrocarbon processing service ... While the Company maintains the option to switch back to renewable diesel service if incentivized to do so, it no longer refines renewable feedstocks",
+    "publisher": "CVR Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "XCF Global",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm"
+    ],
+    "said": "The Class A Common Stock is currently quoted on the Pink Limited Market operated by OTC Markets Group Inc. under the symbol “SAFX.”",
+    "publisher": "XCF Global",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "OTC: SAFX"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes renewable diesel at New Rise Reno, Nevada, permitted for up to 40 million gallons a year, and is buying an idle plant in Paramount, California",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/ex99-1.htm"
+    ],
+    "said": "The Company’s flagship facility, New Rise Renewables Reno, produces renewable diesel, sustainable aviation fuel and renewable Naptha, and has a permitted nameplate production capacity of up to 40 million gallons per year. XCF is also seeking to complete the acquisition of the recently announced Paramount",
+    "publisher": "XCF Global",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-14",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "Grapevine Energy Holdings (was Global Clean Energy Holdings)",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/748790/000121390025074670/ea0251950-8k_global.htm"
+    ],
+    "said": "GCEH converted into a limited liability company, Grapevine Energy Holdings, LLC ... at which time GCEH will cease to be a publicly traded company",
+    "publisher": "Global Clean Energy Holdings",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Its former term loan lenders, who took all the common units, and CTCI Americas, which took 55.6 percent of the preferred units",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/748790/000121390025074670/ea0251950-8k_global.htm"
+    ],
+    "said": "(a) 4/9ths (44.4%) to Holders of Allowed Term Loan Claims; and (b) 5/9ths (55.6%) to CTCI; and (ii) 100% of common units (the “New Common Equity,” and together with the New Preferred Equity, the “New Equity”) to Holders of Allowed Term Loan Claims",
+    "publisher": "Global Clean Energy Holdings",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes renewable diesel at Bakersfield, California, partly from its own camelina varieties",
+    "pages": [
+     "https://www.grapevineenergy.com/en-us/"
+    ],
+    "said": "Our downstream business operations consist of a renewable fuels facility in Bakersfield, California that converts our proprietary feedstock and other fats, oils and greases into drop-in renewable diesel and other ultra-low carbon renewable fuels.",
+    "publisher": "Grapevine Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "FutureFuel",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1337298/000143774926012837/ex_947771.htm"
+    ],
+    "said": "FutureFuel Corp. (NYSE: FF)",
+    "publisher": "FutureFuel",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: FF"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes biodiesel beside its chemicals at Batesville, Arkansas; it sold 12.5 million gallons in the third quarter of 2026",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1337298/000143774926035902/ff20260930_10q.htm"
+    ],
+    "said": "sales volume increased by 11.3 million gallons to 12.5 million gallons in the third quarter of 2026",
+    "publisher": "FutureFuel",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30",
+    "part": "biodiesel plants"
+   }
+  },
+  {
+   "name": "Seaboard Energy",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://seaboardenergy.com/"
+    ],
+    "said": "Seaboard Energy is part of the Seaboard Corporation’s diverse family of businesses",
+    "publisher": "Seaboard Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Seaboard Corporation",
+    "pages": [
+     "https://seaboardenergy.com/"
+    ],
+    "said": "Seaboard Energy is part of the Seaboard Corporation’s diverse family of businesses",
+    "publisher": "Seaboard Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Makes renewable diesel and biodiesel, partly from the pork fat of Seaboard's own plants",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/88121/000008812126000067/seb-20261003x10q.htm"
+    ],
+    "said": "The Pork segment’s intersegment sales consist primarily of pork fat sold to the Liquid Fuels segment, which uses the pork fat as a feedstock in its renewable diesel and biodiesel production processes.",
+    "publisher": "Seaboard Corporation",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-10-03",
+    "part": "biodiesel plants"
+   }
+  },
+  {
+   "name": "Ag Processing (AGP)",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.agp.com/press_release/agp-to-expand-and-modernize-biodiesel-facilities-amid-strong-renewable-fuels-demand/"
+    ],
+    "said": "AGP is owned by local and regional cooperatives representing farmer-producers across the United States.",
+    "publisher": "AGP",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Local and regional farm cooperatives",
+    "pages": [
+     "https://www.agp.com/press_release/agp-to-expand-and-modernize-biodiesel-facilities-amid-strong-renewable-fuels-demand/"
+    ],
+    "said": "AGP is owned by local and regional cooperatives representing farmer-producers across the United States.",
+    "publisher": "AGP",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Soybean crusher owned by farm cooperatives, with 11 soybean processing plants, five soybean oil refineries and three biodiesel plants",
+    "pages": [
+     "https://www.agp.com/about/"
+    ],
+    "said": "our owners include local and regional cooperatives representing approximately 200,000 farmers throughout the U.S. We operate 11 soybean processing plants in Iowa, Minnesota, Missouri, Nebraska, and South Dakota, as well as five soybean oil refineries, and three biodiesel production facilities.",
+    "publisher": "AGP",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "biodiesel plants"
+   }
+  },
+  {
+   "name": "Western Dubuque Biodiesel",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.wdbiodiesel.net/"
+    ],
+    "said": "Western Dubuque Biodiesel LLC. was formed by a group of eastern Iowa farmers and business people.",
+    "publisher": "Western Dubuque Biodiesel",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Its unit holders, whom the page does not name; units change hands through a matching service, and the board must approve each transfer",
+    "pages": [
+     "https://www.wdbiodiesel.net/investor-materials/"
+    ],
+    "said": "Since the nature of the material is confidential to Western Dubuque Biodiesel LLC., and its Unit Holders, the quarterly letters and financials will not be posted for public view. ... has implemented a Qualified Matching Service or trading platform to assist investors in buying or selling WDB Units ... The Board of Directors will need to approve the transfer consistent with the operating agreement before any transfer is allowed.",
+    "publisher": "Western Dubuque Biodiesel",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "value": "Equity raised in one day to build the plant, the only raise its pages tell of, USD 19.2 million",
+    "pages": [
+     "https://www.wdbiodiesel.net/about-us/"
+    ],
+    "said": "On June 6, 2006 Western Dubuque Biodiesel, LLC set a record by raising the $19.2 Million of equity needed in one day.",
+    "publisher": "Western Dubuque Biodiesel",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "date": "2006-06-06",
+    "kind": "Equity raised in one day to build the plant, the only raise its pages tell of",
+    "amount": "USD 19.2 million",
+    "investors": "",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Iowa biodiesel maker set up by local farmers and business people",
+    "pages": [
+     "https://www.wdbiodiesel.net/"
+    ],
+    "said": "Western Dubuque Biodiesel LLC. was formed by a group of eastern Iowa farmers and business people.We produce a clean burning alternative fuel",
+    "publisher": "Western Dubuque Biodiesel",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "biodiesel plants"
+   }
+  },
+  {
+   "name": "Heartwell Renewables",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.loves.com/heartwell-renewables/heartwell-renewables-news/2025/october/heartwell-renewables-expected-to-open-next-year"
+    ],
+    "said": "The Love’s Family of Companies has taken full ownership of the Heartwell Renewables project",
+    "publisher": "Love's Travel Stops",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "The Love's Family of Companies, which took full ownership; Cargill, once its partner, now only supplies the tallow",
+    "pages": [
+     "https://www.loves.com/heartwell-renewables/heartwell-renewables-news/2025/october/heartwell-renewables-expected-to-open-next-year"
+    ],
+    "said": "The Love’s Family of Companies has taken full ownership of the Heartwell Renewables project ... Originally part of a joint venture, Cargill remains part of the project as the provider of the primary feedstock, tallow.",
+    "publisher": "Love's Travel Stops",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Building a renewable diesel plant at Hastings, Nebraska, for up to 80 million gallons a year, expected to start in the second half of 2026",
+    "pages": [
+     "https://www.loves.com/heartwell-renewables"
+    ],
+    "said": "is constructing a renewable diesel (RD) production facility in Hastings, NE to produce low-carbon intensity RD and distribute to the retail pump. Once operational, the facility will produce up to 80 MM gallons of RD annually. Commissioning and production are anticipated for the second half of 2026.",
+    "publisher": "Love's Travel Stops",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "renewable diesel plants"
+   }
+  },
+  {
+   "name": "Bunge",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1996862/000162828026068130/bg-20260930.htm"
+    ],
+    "said": "Registered Shares, $0.01 par value per share BG New York Stock Exchange",
+    "publisher": "Bunge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: BG"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Processor of soybeans and softseeds that makes the day-to-day operating decisions of Bunge Chevron Ag Renewables and markets the soybean meal and oil the venture makes",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1996862/000162828026068130/bg-20260930.htm"
+    ],
+    "said": "Bunge Chevron Ag Renewables LLC (\"BCAR\") is a VIE in which Bunge is considered to be the primary beneficiary because it is responsible for the day-to-day operating decisions of BCAR as well as the marketing of the principal products, primarily soybean meal and oil produced and sold by BCAR ... The Soybean Processing and Refining segment is a globally integrated business ... The Softseed Processing and Refining segment is a globally integrated business",
+    "publisher": "Bunge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-09-30",
+    "part": "feedstock and oilseed crushing"
+   }
+  },
+  {
+   "name": "Bunge Chevron Ag Renewables",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1996862/000162828026009842/bg-20251231.htm"
+    ],
+    "said": "including the profitability of our Bunge Chevron Ag Renewables joint venture (\"Bunge Chevron JV\")",
+    "publisher": "Bunge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Chevron, with a 50 percent interest, and Bunge",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm"
+    ],
+    "said": "Chevron holds a 50 percent working interest in Bunge Chevron Ag Renewables LLC, which produces soybean oil from processing facilities in Destrehan, Louisiana, and Cairo, Illinois.",
+    "publisher": "Chevron",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Crushes oilseeds at Destrehan, Louisiana, to supply feedstock for transport fuels",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm"
+    ],
+    "said": "Started production at the new Bunge Chevron Ag Renewables LLC oilseed-processing facility in Destrehan, Louisiana, supplying additional feedstocks for transportation fuels.",
+    "publisher": "Chevron",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-10-30",
+    "part": "feedstock and oilseed crushing"
+   }
+  },
+  {
+   "name": "Archer-Daniels-Midland (ADM)",
+   "status": {
+    "value": "Public",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/7084/000000708426000057/adm-20260930.htm"
+    ],
+    "said": "Common Stock, no par value ADM NYSE",
+    "publisher": "ADM",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "ticker": "NYSE: ADM"
+   },
+   "owner": {
+    "applies": false,
+    "why": "listed"
+   },
+   "round": {
+    "applies": false,
+    "why": "listed"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Oilseed crusher whose crushing profit rose by USD 298 million in the third quarter of 2026 on biofuel margins in North America",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/7084/000000708426000054/adm-ex991_20260930xq3.htm"
+    ],
+    "said": "Crushing operating profit increased by $298 million compared to the prior year quarter as the business performed well in a constructive North American biofuels margin",
+    "publisher": "ADM",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-11-03",
+    "part": "feedstock and oilseed crushing"
+   }
+  },
+  {
+   "name": "Topsoe",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.topsoe.com/about/corporate-governance"
+    ],
+    "said": "Topsoe A/S is an unlisted, privately-owned company",
+    "publisher": "Topsoe",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Topsøe Holding, owned by the Topsøe family, about 68 percent, and Dahlia Investment about 29 percent",
+    "pages": [
+     "https://www.topsoe.com/about/corporate-governance"
+    ],
+    "said": "Topsoe A/S is owned by Topsøe Holding A/S (~68%), Dahlia Investment Pte. Ltd. (~29%), and company employees through the Employee Share Program (~2%). ... Topsøe Holding A/S is wholly owned by the Topsøe family.",
+    "publisher": "Topsoe",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "closely held"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Licenses HydroFlex, a hydrotreating process for renewable diesel and aviation fuel, and says over a third of the world's operating capacity uses its technology",
+    "pages": [
+     "https://www.topsoe.com/solutions/outputs/renewable-fuels"
+    ],
+    "said": "With HydroFlex™, you can turn nearly any renewable feedstock into on-spec renewable fuel like renewable diesel, sustainable aviation fuel (SAF) and marine fuel. ... More than 1/3 of the world’s renewable diesel and SAF operating capacity is based on Topsoe technology.",
+    "publisher": "Topsoe",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "process technology and catalysts"
+   }
+  },
+  {
+   "name": "Honeywell UOP",
+   "status": {
+    "value": "Subsidiary",
+    "pages": [
+     "https://www.honeywell.com/us/en/process-automation-technology/solutions/refining/renewable-fuels"
+    ],
+    "said": "Expert solutions powering the future of energy (includes UOP).",
+    "publisher": "Honeywell",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Honeywell Technologies",
+    "pages": [
+     "https://www.honeywell.com/us/en/process-automation-technology/solutions/refining/renewable-fuels"
+    ],
+    "said": "Honeywell Technologies delivers mission-critical, innovative solutions for buildings, industrial and process sectors worldwide. ... Expert solutions powering the future of energy (includes UOP).",
+    "publisher": "Honeywell",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "subsidiary"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Licenses the Ecofining process, whose single-stage version makes renewable diesel in a reused hydrotreater",
+    "pages": [
+     "https://www.honeywell.com/us/en/process-automation-technology/solutions/refining/renewable-fuels"
+    ],
+    "said": "Honeywell announces a new single-stage version of the UOP Ecofining™ technology for the production of renewable diesel fuel.",
+    "publisher": "Honeywell",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "process technology and catalysts"
+   }
+  },
+  {
+   "name": "LanzaJet",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.lanzajet.com/news-insights/lanzajet-announces-47m-in-new-capital-and-first-close-of-equity-round-at-650m-pre-money-valuation"
+    ],
+    "said": "all existing shareholders who are expanding their investment in LanzaJet’s growth and operations",
+    "publisher": "LanzaJet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "IAG, Shell, Groupe ADP, LanzaTech and Mitsui, all shareholders",
+    "pages": [
+     "https://www.lanzajet.com/news-insights/lanzajet-announces-47m-in-new-capital-and-first-close-of-equity-round-at-650m-pre-money-valuation"
+    ],
+    "said": "The round is co-led by IAG and Shell, with participation from Groupe ADP, LanzaTech, and Mitsui - all existing shareholders",
+    "publisher": "LanzaJet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Series A preferred stock, a later closing of the round first closed on 11 February 2026, about USD 1.0 million from LanzaTech; what others paid is not disclosed",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1843724/000162828026074002/lnza-20260930.htm"
+    ],
+    "said": "including an initial closing that occurred effective February 11, 2026 (the “Initial Closing”). ... On June 23, 2026, the Company purchased 227,761 additional shares of LanzaJet Series A Preferred Stock for aggregate consideration of approximately $1.0 million pursuant to the LanzaJet Series A Stock Purchase Agreement. ... During the second quarter of 2026, LanzaJet completed additional equity transactions ... LanzaJet issued $10.0 million aggregate principal amount of senior secured notes",
+    "publisher": "LanzaTech",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "date": "2026-06-23",
+    "kind": "Series A preferred stock, a later closing of the round first closed on 11 February 2026",
+    "amount": "about USD 1.0 million from LanzaTech; what others paid is not disclosed",
+    "investors": "LanzaTech",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Turns ethanol into aviation fuel and renewable diesel at Freedom Pines in Soperton, Georgia, a plant of 10 million gallons a year",
+    "pages": [
+     "https://www.lanzajet.com/news-insights/lanzajet-secures-financing-to-scale-saf-production-and-supply-global-customers-from-first-of-a-kind-to-commercial-growth"
+    ],
+    "said": "Freedom Pines Fuels is the world’s first commercial-scale alcohol-to-jet production facility, with a production capacity of 10 million gallons per year and has already produced SAF and Renewable Diesel that meet ASTM specifications.",
+    "publisher": "LanzaJet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-10-15",
+    "part": "new crops and new routes to feedstock"
+   }
+  },
+  {
+   "name": "Terviva",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.terviva.com/news"
+    ],
+    "said": "8/5/25 Nomura announces investment in Terviva",
+    "publisher": "Terviva",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 3",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Nomura among its investors",
+    "pages": [
+     "https://www.terviva.com/news"
+    ],
+    "said": "8/5/25 Nomura announces investment in Terviva",
+    "publisher": "Terviva",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 3",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Direct investment by Nomura (the page does not say in what form), not disclosed",
+    "pages": [
+     "https://www.terviva.com/news/xwff5k6ikrnk17bghup036q56p4yev"
+    ],
+    "said": "Tokyo, August 4, 2025-Nomura Holdings, Inc. today announced that it has invested in Terviva, Inc., an agricultural and food innovation company based in Alameda, California. This is Nomura’s first investment under its sustainable innovation investment scheme",
+    "publisher": "Terviva",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 3",
+     "day": "2026-12-21"
+    },
+    "date": "2025-08-04",
+    "kind": "Direct investment by Nomura (the page does not say in what form)",
+    "amount": "not disclosed",
+    "investors": "Nomura Holdings",
+    "class": "investment"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Grows high-yield pongamia trees, whose oil can be made into renewable diesel and aviation fuel; today it sells certified feedstock from wild-harvested pongamia beans while its planted orchards mature",
+    "pages": [
+     "https://www.terviva.com/energy"
+    ],
+    "said": "Our high-yield pongamia trees produce substantially more oil per acre than soy, with a low carbon intensity near that of used cooking oil. ... Pongamia is a reliable, drop-in feedstock for both renewable diesel (“RD”) and Sustainable Aviation Fuel (“SAF”). ... Terviva is currently selling ISCC EU and ISCC+ certified feedstock from wild-harvested pongamia beans, while our planted orchards reach maturity.",
+    "publisher": "Terviva",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 3",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "new crops and new routes to feedstock"
+   }
+  },
+  {
+   "name": "Etlas",
+   "status": {
+    "value": "Private",
+    "pages": [
+     "https://www.vylor.com/en/our-business/collaborations/etlas"
+    ],
+    "said": "Etlas™ is a bioenergy company formed in 2025 as a 50:50 joint venture between Vylor and bp.",
+    "publisher": "Etlas",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    }
+   },
+   "owner": {
+    "value": "Vylor and bp, half each",
+    "pages": [
+     "https://www.vylor.com/en/our-business/collaborations/etlas"
+    ],
+    "said": "Etlas™ is a bioenergy company formed in 2025 as a 50:50 joint venture between Vylor and bp.",
+    "publisher": "Etlas",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as": "owner"
+   },
+   "round": {
+    "applies": false,
+    "why": "joint venture"
+   },
+   "gaps": [],
+   "leads": [],
+   "role": {
+    "value": "Venture set up in 2025 to turn cover crops such as canola, mustard and sunflower into feedstock for renewable diesel and aviation fuel; it supplies none yet, its first supply being scheduled for 2027",
+    "pages": [
+     "https://www.vylor.com/en/our-business/collaborations/etlas"
+    ],
+    "said": "Etlas™ is a bioenergy company formed in 2025 as a 50:50 joint venture between Vylor and bp. Etlas connects farming with sustainable energy production by converting cover crops - such as canola, mustard, and sunflower - into feedstock for the production of sustainable aviation fuel and renewable diesel. ... Initial supply is scheduled to begin in 2027",
+    "publisher": "Etlas",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "new crops and new routes to feedstock"
+   }
+  },
+  {
+   "name": "NXTClean Fuels (was NEXT Renewable Fuels)",
+   "status": null,
+   "owner": {
+    "value": "Sojitz and United Airlines",
+    "pages": [
+     "https://nxtclean.com/news-3/"
+    ],
+    "said": "Sojitz has made a strategic investment in NEXT. ... United Airlines, an existing shareholder and strategic partner",
+    "publisher": "NXTClean Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 3",
+     "day": "2026-12-21"
+    },
+    "as": "investors"
+   },
+   "round": {
+    "value": "Strategic investment by Sojitz, the latest its pages tell of, not disclosed",
+    "pages": [
+     "https://nxtclean.com/news-3/"
+    ],
+    "said": "HOUSTON, May 30, 2023 - Sojitz Corporation and its subsidiary, Sojitz Corporation of America (“Sojitz”), and NEXT Renewable Fuels, Inc. (“NEXT”) are pleased to announce that Sojitz and NEXT have entered into a strategic relationship whereby Sojitz has made a strategic investment in NEXT.",
+    "publisher": "NXTClean Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 3",
+     "day": "2026-12-21"
+    },
+    "date": "2023-05-30",
+    "kind": "Strategic investment by Sojitz, the latest its pages tell of",
+    "amount": "not disclosed",
+    "investors": "Sojitz",
+    "class": "equity round"
+   },
+   "gaps": [
+    "status: the second reader marked what was found wrong: The page is of 31 October 2023 and says only that the merger with ITAQ was ended; a later page (columbiariverkeeper.org, 5 October 2026, citing Delaware's corporate record) says NEXT Renewable Fuels, Inc. has been void in Delaware since 1 March 2024, with its Port Westward land in foreclosure and lenders and a contractor suing it, so a plain 'Private, today' leaves out its true state; no page shows it listed on an exchange."
+   ],
+   "leads": [],
+   "role": {
+    "value": "Plans a renewable diesel and aviation fuel plant of up to 50,000 barrels a day at Port Westward, Oregon; its federal permit is pending and it makes no fuel yet",
+    "pages": [
+     "https://nxtclean.com/projects-facilities/port-westward/"
+    ],
+    "said": "Our original development project is proposed for Port Westward near Clatskanie, Oregon and adjacent to the Columbia River maritime channel. If all permitting approvals are granted, this site will be the home to a renewable diesel and sustainable aviation fuel hub with production capacity of up to 50,000 barrels of clean fuel per day. ... Federal Facility Permit Pending",
+    "publisher": "NXTClean Fuels",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "as_of": "2026-12-21",
+    "part": "renewable diesel plants"
+   }
+  }
+ ],
+ "plants": [
+  {
+   "plant": "Diamond Green Diesel, St. Charles Parish, Louisiana",
+   "counted": "one of the two plants in the 1.2 billion gallons a year",
+   "owner": {
+    "value": "Diamond Green Diesel, a joint venture of Valero Energy, with 50 percent, and a subsidiary of Darling Ingredients",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm"
+    ],
+    "said": "We are a 50 percent joint venture member in DGD and consolidate its financial statements ... DGD is a joint venture with a subsidiary of Darling that owns and operates two plants ... One plant is located next to our St. Charles Refinery (the DGD St. Charles Plant)",
+    "publisher": "Valero Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Diamond Green Diesel, Port Arthur, Texas",
+   "counted": "one of the two plants in the 1.2 billion gallons a year",
+   "owner": {
+    "value": "Diamond Green Diesel, a joint venture of Valero Energy, with 50 percent, and a subsidiary of Darling Ingredients",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1035002/000162828026011499/vlo-20251231.htm"
+    ],
+    "said": "We are a 50 percent joint venture member in DGD and consolidate its financial statements ... DGD is a joint venture with a subsidiary of Darling that owns and operates two plants ... next to our Port Arthur Refinery (the DGD Port Arthur Plant)",
+    "publisher": "Valero Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Rodeo Renewable Energy Complex, California",
+   "counted": "about 50,000 barrels a day of renewable fuels",
+   "owner": {
+    "value": "Phillips 66",
+    "pages": [
+     "https://www.phillips66.com/renewable-fuels/"
+    ],
+    "said": "Currently we are producing ~50,000 BPD of renewable fuels at our Rodeo Renewable Energy Complex",
+    "publisher": "Phillips 66",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Martinez, California",
+   "counted": "about 730 million gallons a year",
+   "owner": {
+    "value": "Martinez Renewables, half Marathon Petroleum and half Neste",
+    "pages": [
+     "https://www.marathonmartinezrenewables.com/"
+    ],
+    "said": "Martinez Renewables is a 50/50 joint venture partnership between Marathon Petroleum and Neste. ... The facility has a production capacity of approximately 730 million gallons",
+    "publisher": "Martinez Renewables",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Dickinson renewable diesel facility",
+   "counted": "part of the Renewable Diesel segment's result",
+   "owner": {
+    "value": "Marathon Petroleum, in full",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1510295/000151029526000009/mpc-20251231.htm"
+    ],
+    "said": "Our Renewable Diesel segment includes a wholly owned facility that processes renewable feedstocks into renewable diesel ... Wholly Owned Renewable Processing Facilities The Dickinson, North Dakota renewables facility",
+    "publisher": "Marathon Petroleum",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Cheyenne renewable diesel unit",
+   "counted": "one of three units in the 380 million gallons a year",
+   "owner": {
+    "value": "HF Sinclair",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm"
+    ],
+    "said": "The Renewables segment represents the operations of our Cheyenne renewable diesel unit (“RDU”), Artesia RDU, Sinclair RDU and the pre-treatment unit at our Artesia, New Mexico facility.",
+    "publisher": "HF Sinclair",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Artesia renewable diesel unit",
+   "counted": "one of three units in the 380 million gallons a year",
+   "owner": {
+    "value": "HF Sinclair",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm"
+    ],
+    "said": "The Renewables segment represents the operations of our Cheyenne renewable diesel unit (“RDU”), Artesia RDU, Sinclair RDU and the pre-treatment unit at our Artesia, New Mexico facility.",
+    "publisher": "HF Sinclair",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Sinclair renewable diesel unit",
+   "counted": "one of three units in the 380 million gallons a year",
+   "owner": {
+    "value": "HF Sinclair",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1915657/000191565726000071/dinoex99109-30x2026.htm"
+    ],
+    "said": "The Renewables segment represents the operations of our Cheyenne renewable diesel unit (“RDU”), Artesia RDU, Sinclair RDU and the pre-treatment unit at our Artesia, New Mexico facility.",
+    "publisher": "HF Sinclair",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Great Falls, Montana",
+   "counted": "17,000 barrels a day of product sales planned by the end of 2028",
+   "owner": {
+    "value": "Montana Renewables, controlled by Calumet",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000029/montanarenewablesannounces.htm"
+    ],
+    "said": "preserving all Great Falls jobs ... Montana Renewables, LLC (“Montana Renewables” or “MRL”), an unrestricted subsidiary of Calumet",
+    "publisher": "Calumet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Chalmette renewable diesel facility, Louisiana",
+   "counted": "19,156 barrels a day in the third quarter of 2026",
+   "owner": {
+    "value": "St. Bernard Renewables, half PBF Energy and half Enilive US",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1534504/000153450426000041/pbf-20260930.htm"
+    ],
+    "said": "our 50-50 equity method investment, St. Bernard Renewables LLC (“SBR”), which owns the biorefinery co-located with our Chalmette refinery in Louisiana (the “Renewable Diesel Facility”), together with our partner, Enilive US Inc., a subsidiary of Eni SpA",
+    "publisher": "PBF Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Hawaii renewable fuels facility",
+   "counted": "about 61 million gallons a year",
+   "owner": {
+    "value": "Hawaii Renewables, 63.5 percent Par Pacific and 36.5 percent Alohi Renewable Energy",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/821483/000082148326000022/parr-20260930.htm"
+    ],
+    "said": "we held a 63.5% ownership interest in Hawaii Renewables, and Alohi held the remaining 36.5% ownership interest",
+    "publisher": "Par Pacific",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "New Rise Reno, Nevada",
+   "counted": "up to 40 million gallons a year permitted",
+   "owner": {
+    "value": "XCF Global, through New Rise Renewables Reno; the land under it belongs to Twain GL XXVIII",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm"
+    ],
+    "said": "100% of the equity interests in Twain GL XXVIII, LLC (the “Landlord Entity”), the owner of the land underlying the Reno Facility and the landlord under the Ground Lease dated as of March 29, 2022 with the Company’s subsidiary New Rise Renewables Reno, LLC",
+    "publisher": "XCF Global",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Paramount, California",
+   "counted": "about 50 million gallons a year after a restart",
+   "owner": {
+    "value": "Air Products Manufacturing and World Energy hold interests; a trustee's sale of World Energy's is to come before XCF Global buys",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm"
+    ],
+    "said": "completion of the trustee’s sale of World Energy, LLC’s interest in the Paramount Facility with fee title vested in Air Products Manufacturing LLC, satisfaction of the closing conditions under the Air Products Purchase Agreement",
+    "publisher": "XCF Global",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Bakersfield, California",
+   "counted": "no figure given on a page read",
+   "owner": {
+    "value": "Grapevine Energy Holdings",
+    "pages": [
+     "https://www.grapevineenergy.com/en-us/"
+    ],
+    "said": "Our downstream business operations consist of a renewable fuels facility in Bakersfield, California",
+    "publisher": "Grapevine Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Wynnewood renewable diesel unit, Oklahoma",
+   "counted": "out of renewable diesel since December 2025",
+   "owner": {
+    "value": "CVR Energy",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000043/cvi-20260930.htm"
+    ],
+    "said": "In December 2025, the Company reverted the renewable diesel unit at the refinery located in Wynnewood, Oklahoma (the “Wynnewood Refinery”) back to hydrocarbon processing service",
+    "publisher": "CVR Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Batesville, Arkansas",
+   "counted": "12.5 million gallons sold in the third quarter of 2026",
+   "owner": {
+    "value": "FutureFuel, through its subsidiary FutureFuel Chemical Company",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1337298/000143774926008411/ff20251231_10k.htm"
+    ],
+    "said": "is a Delaware corporation operating primarily through our subsidiary, FutureFuel Chemical Company. We manufacture a diverse portfolio of inorganic chemicals, bio-based specialty chemicals, and biofuels in our integrated facility in Batesville, Arkansas. ... Our Batesville plant features a continuous production line with a demonstrated capacity of 59 MMgy.",
+    "publisher": "FutureFuel",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "AGP biodiesel plant, Algona, Iowa",
+   "counted": "one of the two sharing 20 million gallons a year of new capacity",
+   "owner": {
+    "value": "Ag Processing (AGP)",
+    "pages": [
+     "https://www.agp.com/press_release/agp-to-expand-and-modernize-biodiesel-facilities-amid-strong-renewable-fuels-demand/"
+    ],
+    "said": "expand biodiesel production and modernize its facilities in Algona, Iowa, and St. Joseph, Missouri",
+    "publisher": "AGP",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "AGP biodiesel plant, St. Joseph, Missouri",
+   "counted": "one of the two sharing 20 million gallons a year of new capacity",
+   "owner": {
+    "value": "Ag Processing (AGP)",
+    "pages": [
+     "https://www.agp.com/press_release/agp-to-expand-and-modernize-biodiesel-facilities-amid-strong-renewable-fuels-demand/"
+    ],
+    "said": "expand biodiesel production and modernize its facilities in Algona, Iowa, and St. Joseph, Missouri",
+    "publisher": "AGP",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Hastings, Nebraska",
+   "counted": "up to 80 million gallons a year",
+   "owner": {
+    "value": "Heartwell Renewables, an affiliate of Love's Travel Stops",
+    "pages": [
+     "https://www.loves.com/heartwell-renewables"
+    ],
+    "said": "Heartwell Renewables, a Love’s Travel Stop affiliate company, is constructing a renewable diesel (RD) production facility in Hastings, NE",
+    "publisher": "Love's Travel Stops",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Freedom Pines Fuels, Soperton, Georgia",
+   "counted": "10 million gallons a year",
+   "owner": {
+    "value": "LanzaJet",
+    "pages": [
+     "https://www.lanzajet.com/news-insights/lanzajet-announces-47m-in-new-capital-and-first-close-of-equity-round-at-650m-pre-money-valuation"
+    ],
+    "said": "operations at LanzaJet Freedom Pines Fuels in Soperton, Georgia, USA",
+    "publisher": "LanzaJet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  },
+  {
+   "plant": "Destrehan oilseed plant, Louisiana",
+   "counted": "no figure given on a page read",
+   "owner": {
+    "value": "Bunge Chevron Ag Renewables",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm"
+    ],
+    "said": "Started production at the new Bunge Chevron Ag Renewables LLC oilseed-processing facility in Destrehan, Louisiana, supplying additional feedstocks for transportation fuels.",
+    "publisher": "Chevron",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    },
+    "role": "owner"
+   }
+  }
+ ],
+ "gaps": [
+  "NXTClean Fuels (was NEXT Renewable Fuels): status: the second reader marked what was found wrong: The page is of 31 October 2023 and says only that the merger with ITAQ was ended; a later page (columbiariverkeeper.org, 5 October 2026, citing Delaware's corporate record) says NEXT Renewable Fuels, Inc. has been void in Delaware since 1 March 2024, with its Port Westward land in foreclosure and lenders and a contractor suing it, so a plain 'Private, today' leaves out its true state; no page shows it listed on an exchange."
+ ]
+}

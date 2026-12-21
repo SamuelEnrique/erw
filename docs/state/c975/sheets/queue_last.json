@@ -1,0 +1,13 @@
+{
+ "key": "queue",
+ "niche": "Projects that leave the interconnection queue",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "e1.state",
+   "claim": "the event \"The U.S. Department of Energy sent Congress a list of awards it plans to retain or modify, with GridUnity's DIGITAL award on it.\" is still open as of 2026-10-13: GridUnity still counts on the department's money: it says a matching grant of USD 45 million supports its spending on the platform, and does not call the grant DIGITAL.",
+   "url": "https://www.gridunity.com/resources/gridunity-is-named-clean-energy-company-of-the-year-by-the-alliance-for-climate-transition",
+   "said": "October 13, 2026 ... GridUnity is investing an additional $100 million to accelerate development of the platform, supported by a $45 million matching grant from the U.S. Department of Energy."
+  }
+ ]
+}

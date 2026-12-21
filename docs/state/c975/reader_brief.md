@@ -66,4 +66,4 @@ source one a careful investor would not trust?
 - Never request misoenergy.org or scc.virginia.gov: their publishers are paused.
 - A share by the year a request entered a queue, or a table that ends some years back by its publisher's design, is not
   stale for that reason alone; say so only if the report hides it.
-- Never use rm with a wildcard. No commit, no push.
+- Name any scratch file after your own report and letter ("KEY_a_"), outside the repository's tracked folders. Never use rm with a wildcard. No commit, no push.

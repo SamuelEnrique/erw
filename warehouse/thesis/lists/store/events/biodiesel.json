@@ -1,0 +1,1045 @@
+{
+ "version": 1,
+ "key": "biodiesel",
+ "niche": "Renewable diesel and biodiesel made in the US",
+ "geography": "United States",
+ "built": "2026-12-21",
+ "built_from": [
+  "primary pages, each named in its line"
+ ],
+ "events": [
+  {
+   "date": "2026-12-14",
+   "what": "XCF Global announced letters for up to USD 301 million of financing for its Reno and Paramount plants.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "XCF Global; EEME Energy; lenders arranged by CFDD",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/ex99-1.htm",
+     "title": "XCF Global release of December 14, 2026",
+     "page_age": "",
+     "passages": [
+      "today announced that two commitment letters addressed to EEME Energy SPV I LLC, XCF’s largest shareholder, outline up to $301 million in proposed financing"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "today announced that two commitment letters addressed to EEME Energy SPV I LLC, XCF’s largest shareholder, outline up to $301 million in proposed financing",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The financing is proposed and has not closed.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/ex99-1.htm"
+    ],
+    "said": "outline up to $301 million in proposed financing to support continued operations at New Rise Reno in Nevada and advance the acquisition and restart of the Paramount renewable fuels facility in California",
+    "publisher": "XCF Global",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-12-07",
+   "what": "AGP said it will spend USD 48 million to add 20 million gallons a year of biodiesel capacity in Iowa and Missouri.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Ag Processing (AGP)",
+   "sources": [
+    {
+     "url": "https://www.agp.com/press_release/agp-to-expand-and-modernize-biodiesel-facilities-amid-strong-renewable-fuels-demand/",
+     "title": "AGP to Expand and Modernize Biodiesel Facilities Amid Strong Renewable Fuels Demand",
+     "page_age": "",
+     "passages": [
+      "today announced a $48 million investment to expand biodiesel production and modernize its facilities in Algona, Iowa, and St. Joseph, Missouri. The projects will add a combined 20 million gallons of annual biodiesel production capacity"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "today announced a $48 million investment to expand biodiesel production and modernize its facilities in Algona, Iowa, and St. Joseph, Missouri. The projects will add a combined 20 million gallons of annual biodiesel production capacity",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-07",
+    "what": "AGP expects the new capacity in early 2028.",
+    "pages": [
+     "https://www.agp.com/press_release/agp-to-expand-and-modernize-biodiesel-facilities-amid-strong-renewable-fuels-demand/"
+    ],
+    "said": "AGP expects the additional capacity to come online in early 2028.",
+    "publisher": "AGP",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "what": "US biodiesel output for October passed 154 million gallons, the producers' association said from EPA's data.",
+   "kind": "record or published count",
+   "rank": 2,
+   "parties": "Clean Fuels Alliance America; EPA",
+   "sources": [
+    {
+     "url": "https://cleanfuels.org/clean-fuels-celebrates-u-s-biodiesel-production-rebound/",
+     "title": "Clean Fuels Celebrates U.S. Biodiesel Production Rebound",
+     "page_age": "",
+     "passages": [
+      "U.S. companies produced more than 154 million gallons of biodiesel in October, generating 231.5 million RINs - the most in a single month since December 2024"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "U.S. companies produced more than 154 million gallons of biodiesel in October, generating 231.5 million RINs - the most in a single month since December 2024",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-23",
+    "what": "US biodiesel output for October passed 154 million gallons, the producers' association said from EPA's data.",
+    "pages": [
+     "https://cleanfuels.org/clean-fuels-celebrates-u-s-biodiesel-production-rebound/"
+    ],
+    "said": "U.S. companies produced more than 154 million gallons of biodiesel in October, generating 231.5 million RINs - the most in a single month since December 2024",
+    "publisher": "Clean Fuels Alliance America",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "what": "Nasdaq decided to delist XCF Global, and its shares now trade over the counter.",
+   "kind": "listing or filing to list",
+   "rank": 2,
+   "parties": "Nasdaq; XCF Global",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm",
+     "title": "XCF Global Form 8-K of December 2026",
+     "page_age": "",
+     "passages": [
+      "On November 18, 2026, the Company received a letter from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) notifying it that Nasdaq had determined to delist the Company’s Class A Common Stock"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "On November 18, 2026, the Company received a letter from the Listing Qualifications Department of The Nasdaq Stock Market LLC (“Nasdaq”) notifying it that Nasdaq had determined to delist the Company’s Class A Common Stock",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "Trading on Nasdaq stopped on 25 November 2026, and Nasdaq has not yet filed the form that ends the listing.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/form8-k.htm"
+    ],
+    "said": "Trading in the Class A Common Stock on Nasdaq was suspended at the opening of business on November 25, 2026. ... As of the date of this report, Nasdaq has not filed a Form 25 with the Securities and Exchange Commission",
+    "publisher": "XCF Global",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "what": "Calumet and Warburg Pincus rewrote Warburg's stake in Montana Renewables, raising its preferred return from 8.0 to 11.5 percent.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "Calumet; Montana Renewables; Warburg Pincus",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
+     "title": "Calumet Form 10-Q for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "On November 4, 2026, the Company entered into agreements with Warburg Pincus, LLC to amend certain terms of its investment in MRHL. ... replaced the existing preferred units with new preferred units and warrants for Warburg Pincus to acquire up to 8.0% ownership interest in MRHL ... an increase in the preferred return from 8.0% to 11.5%"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "On November 4, 2026, the Company entered into agreements with Warburg Pincus, LLC to amend certain terms of its investment in MRHL. ... replaced the existing preferred units with new preferred units and warrants for Warburg Pincus to acquire up to 8.0% ownership interest in MRHL ... an increase in the preferred return from 8.0% to 11.5%",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-11-04",
+    "what": "Calumet and Warburg Pincus rewrote Warburg's stake in Montana Renewables, raising its preferred return from 8.0 to 11.5 percent.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm"
+    ],
+    "said": "On November 4, 2026, the Company entered into agreements with Warburg Pincus, LLC to amend certain terms of its investment in MRHL. ... replaced the existing preferred units with new preferred units and warrants for Warburg Pincus to acquire up to 8.0% ownership interest in MRHL ... an increase in the preferred return from 8.0% to 11.5%",
+    "publisher": "Calumet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-20",
+   "what": "XCF Global agreed to buy the idle Paramount, California, plant from Air Products for USD 10 million at closing and more within three years.",
+   "kind": "acquisition or merger",
+   "rank": 1,
+   "parties": "XCF Global; Air Products",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226052518/form10-q.htm",
+     "title": "XCF Global Form 10-Q for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "On October 20, 2026, New Rise Renewables Paramount, LLC (the “Buyer”), a wholly owned indirect subsidiary of the Company, entered into an Asset Purchase and Sale Agreement ... The purchase price consists of (i) $10,000,000 in cash payable at closing, subject to customary prorations and adjustments, and (ii) an additional payment with a base amount of $50,000,000 ... final payment is due thirty-six months after closing"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "On October 20, 2026, New Rise Renewables Paramount, LLC (the “Buyer”), a wholly owned indirect subsidiary of the Company, entered into an Asset Purchase and Sale Agreement ... The purchase price consists of (i) $10,000,000 in cash payable at closing, subject to customary prorations and adjustments, and (ii) an additional payment with a base amount of $50,000,000 ... final payment is due thirty-six months after closing",
+   "checked": {
+    "by": "second reader, biodiesel 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-21",
+    "what": "The purchase had not closed: on 15 December 2026 buyer and seller moved the date after which either may walk away to 31 December 2026.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226057657/form8-k.htm"
+    ],
+    "said": "The Purchase Agreement provided that either party may terminate the Purchase Agreement if closing has not occurred by 5:00 p.m. (Central Time) on December 15, 2026 (the “Outside Date”) ... On December 15, 2026, the Buyer and the Seller entered into an amendment to the Purchase Agreement ... extends the Outside Date to December 31, 2026. ... Dated: December 21, 2026",
+    "publisher": "XCF Global",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-16",
+   "what": "XCF Global closed its all-stock merger with Southern Energy Renewables and DevvStream.",
+   "kind": "acquisition or merger",
+   "rank": 3,
+   "parties": "XCF Global; Southern Energy Renewables; DevvStream",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000121390026111746/ea030926501ex99-1.htm",
+     "title": "XCF Global Completes Business Combination with Southern Energy Renewables and DevvStream",
+     "page_age": "",
+     "passages": [
+      "today announced the completion of its previously announced all-stock business combination with Southern Energy Renewables Inc. (“Southern”) and DevvStream Corp. (“DevvStream”)"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "today announced the completion of its previously announced all-stock business combination with Southern Energy Renewables Inc. (“Southern”) and DevvStream Corp. (“DevvStream”)",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10-16",
+    "what": "XCF Global closed its all-stock merger with Southern Energy Renewables and DevvStream.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000121390026111746/ea030926501ex99-1.htm"
+    ],
+    "said": "today announced the completion of its previously announced all-stock business combination with Southern Energy Renewables Inc. (“Southern”) and DevvStream Corp. (“DevvStream”)",
+    "publisher": "XCF Global",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-15",
+   "what": "LanzaJet secured at least USD 20 million of new financing, and LanzaTech is raising its ownership.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "LanzaJet; LanzaTech; Vinod Khosla",
+   "sources": [
+    {
+     "url": "https://www.lanzajet.com/news-insights/lanzajet-secures-financing-to-scale-saf-production-and-supply-global-customers-from-first-of-a-kind-to-commercial-growth",
+     "title": "LanzaJet Secures Financing to Scale SAF Production and Supply Global Customers",
+     "page_age": "",
+     "passages": [
+      "fully committed new financing of at least $20 million ... LanzaTech will significantly increase its ownership of LanzaJet"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "fully committed new financing of at least $20 million ... LanzaTech will significantly increase its ownership of LanzaJet",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-10-15",
+    "what": "The first close was on 14 October 2026, and the full close was expected by December 2026.",
+    "pages": [
+     "https://www.lanzajet.com/news-insights/lanzajet-secures-financing-to-scale-saf-production-and-supply-global-customers-from-first-of-a-kind-to-commercial-growth"
+    ],
+    "said": "The first close occurred on October 14, and the financing is expected to close in full by December 2026.",
+    "publisher": "LanzaJet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10-13",
+   "what": "EPA proposed two ways to put back the 770 million RINs exempted beyond its forecast: half in 2026 and half in 2027, or all of it in 2027.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/node/301440",
+     "title": "While in Iowa, Administrator Zeldin proposes 100% reallocation of additional 2025 small refinery exemptions",
+     "page_age": "",
+     "passages": [
+      "an additional 770 million renewable identification numbers (RINs) worth of renewable fuels were exempted from RFS obligations. EPA is now proposing to fully reallocate this volume ... Proposed approach one: EPA would divide the additional 2025 SRE volume equally between the 2026 and 2027 compliance years. ... Proposed approach two: EPA would reallocate all the additional 2025 SRE volume to the 2027 compliance year"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "an additional 770 million renewable identification numbers (RINs) worth of renewable fuels were exempted from RFS obligations. EPA is now proposing to fully reallocate this volume ... Proposed approach one: EPA would divide the additional 2025 SRE volume equally between the 2026 and 2027 compliance years. ... Proposed approach two: EPA would reallocate all the additional 2025 SRE volume to the 2027 compliance year",
+   "checked": {
+    "by": "second reader, biodiesel 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-08",
+    "what": "The rule was not final: the governors of Iowa, Nebraska and South Dakota had asked EPA on 7 December 2026 to finish it without delay.",
+    "pages": [
+     "https://ethanolrfa.org/media-and-news/category/news-releases/article/2026/12/rfa-thanks-iowa-nebraska-and-south-dakota-governors-for-defending-rfs"
+    ],
+    "said": "December 8, 2026 ... Govs. Jim Pillen (NE), Kim Reynolds (IA), and Larry Rhoden (SD) wrote in a Dec. 7 letter to Zeldin. ... We strongly urge EPA to deny the unsupported waiver request, finalize full reallocation without delay",
+    "publisher": "Renewable Fuels Association",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-10",
+   "what": "Bunge Chevron Ag Renewables started its new oilseed line at Destrehan, Louisiana.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Bunge; Chevron",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/1996862/000162828026068051/epr09302026.htm",
+     "title": "Bunge third quarter 2026 results",
+     "page_age": "",
+     "passages": [
+      "following quarter-end, started production at Bunge Chevron Ag Renewables' new oilseed processing line in Destrehan, La."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "following quarter-end, started production at Bunge Chevron Ag Renewables' new oilseed processing line in Destrehan, La.",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-10",
+    "what": "Bunge Chevron Ag Renewables started its new oilseed line at Destrehan, Louisiana.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1996862/000162828026068051/epr09302026.htm"
+    ],
+    "said": "following quarter-end, started production at Bunge Chevron Ag Renewables' new oilseed processing line in Destrehan, La.",
+    "publisher": "Bunge",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-09-08",
+   "what": "The IRS published the 2026 emissions rate table for the 45Z credit, with a safe harbor for fuel made in 2025.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "IRS; Treasury",
+   "sources": [
+    {
+     "url": "https://www.irs.gov/newsroom/irs-issues-notice-on-45z-clean-fuel-production-tax-credit-to-support-domestic-biofuel-production-and-american-agriculture",
+     "title": "IRS issues notice on 45Z Clean Fuel Production Tax Credit",
+     "page_age": "",
+     "passages": [
+      "provides the 2026 emissions rate table used to calculate the clean fuel production credit ... The section 45Z proposed regulations ... This notice provides a safe harbor that will be available for 2025 clean fuel production."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "provides the 2026 emissions rate table used to calculate the clean fuel production credit ... The section 45Z proposed regulations ... This notice provides a safe harbor that will be available for 2025 clean fuel production.",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-08",
+    "what": "The Department of Energy is still updating the emissions model that the credit uses.",
+    "pages": [
+     "https://www.irs.gov/newsroom/irs-issues-notice-on-45z-clean-fuel-production-tax-credit-to-support-domestic-biofuel-production-and-american-agriculture"
+    ],
+    "said": "The DOE is developing corresponding updates to the 45ZCF-GREET model.",
+    "publisher": "IRS",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-31",
+   "what": "EPA exempted 29 small refineries from 1.76 billion RINs of their 2025 duty.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 1,
+   "parties": "EPA; 34 small refineries",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/newsreleases/epa-announces-action-2025-small-refinery-exemptions-and-related-actions",
+     "title": "EPA Announces Action on 2025 Small Refinery Exemptions and Related Actions",
+     "page_age": "",
+     "passages": [
+      "EPA is exempting 1.76 billion RFS compliance credits, known as Renewable Identification Numbers (RINs), for 29 small refineries."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "EPA is exempting 1.76 billion RFS compliance credits, known as Renewable Identification Numbers (RINs), for 29 small refineries.",
+   "checked": {
+    "by": "second reader, biodiesel 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-13",
+    "what": "EPA proposed to put back the 770 million RINs exempted beyond its forecast, and asked which of two ways: half in 2026 and half in 2027, or all of it in 2027.",
+    "pages": [
+     "https://www.epa.gov/node/301440"
+    ],
+    "said": "an additional 770 million renewable identification numbers (RINs) worth of renewable fuels were exempted from RFS obligations. EPA is now proposing to fully reallocate this volume ... Proposed approach one: EPA would divide the additional 2025 SRE volume equally between the 2026 and 2027 compliance years. ... Proposed approach two: EPA would reallocate all the additional 2025 SRE volume to the 2027 compliance year",
+    "publisher": "EPA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-28",
+   "what": "Montana Renewables and the Department of Energy cut the second part of their loan from USD 658.0 million to USD 34.0 million.",
+   "kind": "loan, guarantee, award or programme",
+   "rank": 1,
+   "parties": "Montana Renewables; US Department of Energy; Calumet",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm",
+     "title": "Calumet Form 10-Q for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "On August 28, 2026, MRL and the DOE entered into the First Amendment to the DOE Loan (the \"First Amendment to DOE Loan\"), which reduced the amount available under the second tranche from $658.0 million to $34.0 million"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "On August 28, 2026, MRL and the DOE entered into the First Amendment to the DOE Loan (the \"First Amendment to DOE Loan\"), which reduced the amount available under the second tranche from $658.0 million to $34.0 million",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-08-28",
+    "what": "The change is done and the last USD 34.0 million was paid out.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2013745/000201374526000036/clmt-20260930.htm"
+    ],
+    "said": "The Company received proceeds of $34.0 million upon completion of the First Amendment to DOE Loan.",
+    "publisher": "Calumet",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-08-03",
+   "what": "EPA decided six small refinery petitions for 2023 and 2024, with one full and two half exemptions.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "EPA; four small refineries",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/renewable-fuel-standard/august-3-2026-decisions-petitions-rfs-small-refinery-exemptions",
+     "title": "August 3, 2026 Decisions on Petitions for RFS Small Refinery Exemptions",
+     "page_age": "",
+     "passages": [
+      "On August 3, 2026, EPA announced its decisions on six individual small refinery exemption petitions from four refineries ... for the 2023 and 2024 compliance years. ... granting full (100 percent) exemptions to one petition, granting partial (50 percent) exemptions to two petitions"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "On August 3, 2026, EPA announced its decisions on six individual small refinery exemption petitions from four refineries ... for the 2023 and 2024 compliance years. ... granting full (100 percent) exemptions to one petition, granting partial (50 percent) exemptions to two petitions",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-08-31",
+    "what": "EPA reissued one of the partial exemptions for 2024.",
+    "pages": [
+     "https://www.epa.gov/renewable-fuel-standard/august-31-2026-decisions-petitions-rfs-small-refinery-exemptions"
+    ],
+    "said": "EPA is also reissuing a partial exemption for one petition for the 2024 compliance year that was originally issued in the August 3, 2026 SRE Decisions Action.",
+    "publisher": "EPA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07-14",
+   "what": "EPA let Chevron's Geismar plant earn D4 and D5 credits on renewable diesel made from CoverCress oil.",
+   "kind": "order or decision of a regulator, a commission, a governor or a court",
+   "rank": 2,
+   "parties": "EPA; Chevron; CoverCress",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/renewable-fuel-standard/approved-pathways-renewable-fuel",
+     "title": "Approved Pathways for Renewable Fuel",
+     "page_age": "",
+     "passages": [
+      "Chevron Geismar (pdf) (870.27 KB, July 14, 2026) Renewable Diesel, Jet Fuel, Naphtha, LPG CoverCress Oil 4/5 7/14/2026"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "Chevron Geismar (pdf) (870.27 KB, July 14, 2026) Renewable Diesel, Jet Fuel, Naphtha, LPG CoverCress Oil 4/5 7/14/2026",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-07-14",
+    "what": "EPA let Chevron's Geismar plant earn D4 and D5 credits on renewable diesel made from CoverCress oil.",
+    "pages": [
+     "https://www.epa.gov/renewable-fuel-standard/approved-pathways-renewable-fuel"
+    ],
+    "said": "Chevron Geismar (pdf) (870.27 KB, July 14, 2026) Renewable Diesel, Jet Fuel, Naphtha, LPG CoverCress Oil 4/5 7/14/2026",
+    "publisher": "EPA",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-07",
+   "what": "XCF Global restarted its New Rise Reno plant in Nevada after a stop.",
+   "kind": "construction, first operation or restart step",
+   "rank": 2,
+   "parties": "XCF Global",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226053814/ex99-1.htm",
+     "title": "XCF Global Advances Renewable Fuels Growth Strategy and Plans OTC Transition Following Nasdaq Delisting Notice",
+     "page_age": "",
+     "passages": [
+      "Following the July restart at New Rise Renewables Reno, monthly renewable diesel production increased from approximately 0.55 million gallons in July to 1.01 million gallons in August and 1.35 million gallons in September."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Following the July restart at New Rise Renewables Reno, monthly renewable diesel production increased from approximately 0.55 million gallons in July to 1.01 million gallons in August and 1.35 million gallons in September.",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-12-14",
+    "what": "The plant is running and had made more than 4.4 million gallons since the restart.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056611/ex99-1.htm"
+    ],
+    "said": "Since restarting Reno in July, our team has produced more than 4.4 million gallons of renewable fuel.",
+    "publisher": "XCF Global",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-04",
+   "what": "Hawaii Renewables began commercial operations at its new plant beside Par Pacific's Hawaii refinery.",
+   "kind": "construction, first operation or restart step",
+   "rank": 1,
+   "parties": "Par Pacific; Mitsubishi; ENEOS",
+   "sources": [
+    {
+     "url": "https://www.sec.gov/Archives/edgar/data/821483/000082148326000022/parr-20260930.htm",
+     "title": "Par Pacific Form 10-Q for the third quarter of 2026",
+     "page_age": "",
+     "passages": [
+      "In April 2026, Hawaii Renewables, LLC (“Hawaii Renewables”), our joint venture with Alohi Renewable Energy LLC (“Alohi”), an entity owned by Mitsubishi Corporation and ENEOS Corporation, commenced operations at the new renewable fuels facility co-located with our Hawaii refinery (“Renewable Fuels Facility”). The Renewable Fuels Facility is designed to produce approximately 61 million gallons annually of renewable diesel, sustainable aviation fuel, renewable naphtha, and low-carbon liquefied petroleum gas"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "In April 2026, Hawaii Renewables, LLC (“Hawaii Renewables”), our joint venture with Alohi Renewable Energy LLC (“Alohi”), an entity owned by Mitsubishi Corporation and ENEOS Corporation, commenced operations at the new renewable fuels facility co-located with our Hawaii refinery (“Renewable Fuels Facility”). The Renewable Fuels Facility is designed to produce approximately 61 million gallons annually of renewable diesel, sustainable aviation fuel, renewable naphtha, and low-carbon liquefied petroleum gas",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-04",
+    "what": "Hawaii Renewables began commercial operations at its new plant beside Par Pacific's Hawaii refinery.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/821483/000082148326000022/parr-20260930.htm"
+    ],
+    "said": "In April 2026, Hawaii Renewables, LLC (“Hawaii Renewables”), our joint venture with Alohi Renewable Energy LLC (“Alohi”), an entity owned by Mitsubishi Corporation and ENEOS Corporation, commenced operations at the new renewable fuels facility co-located with our Hawaii refinery (“Renewable Fuels Facility”). The Renewable Fuels Facility is designed to produce approximately 61 million gallons annually of renewable diesel, sustainable aviation fuel, renewable naphtha, and low-carbon liquefied petroleum gas",
+    "publisher": "Par Pacific",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-03-27",
+   "what": "EPA set the 2026 and 2027 fuel volumes in a final rule and put back 70 percent of the 2023 to 2025 small refinery exemptions.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "EPA",
+   "sources": [
+    {
+     "url": "https://www.epa.gov/renewable-fuel-standard/final-renewable-fuel-standards-2026-and-2027",
+     "title": "Final Renewable Fuel Standards for 2026 and 2027",
+     "page_age": "",
+     "passages": [
+      "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027, which include 70 percent reallocation of small refinery exemptions granted for 2023-2025."
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "On March 27, 2026, EPA announces a final rule to establish required Renewable Fuel Standard volumes and percentage standards for 2026 and 2027, which include 70 percent reallocation of small refinery exemptions granted for 2023-2025.",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-11-03",
+    "what": "Refiners and biofuel groups are challenging the rule in the D.C. Circuit, where their petitions remain pending.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000043/cvi-20260930.htm"
+    ],
+    "said": "Numerous refiners, including Coffeyville Resources Refining & Marketing, LLC and WRC, biofuels groups and others filed petitions for review of the 2026/2027 RFS Final Rule in the D.C. Circuit, which petitions remain pending and in their early stages.",
+    "publisher": "CVR Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-19",
+   "what": "Montana Renewables and World Energy signed an agreement on aviation fuel deliveries.",
+   "kind": "agreement with a buyer or a supplier",
+   "rank": 3,
+   "parties": "Montana Renewables; World Energy",
+   "sources": [
+    {
+     "url": "https://worldenergy.net/news-events/",
+     "title": "Montana Renewables and World Energy Join Forces to Drive Efficiency and Scale in Sustainable Aviation Fuel (SAF) Deliveries",
+     "page_age": "",
+     "passages": [
+      "Montana Renewables, LLC (MRL) and World Energy Clean Fuels LLC (World Energy) today announced a Sustainable Aviation Fuel (SAF) agreement"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "Montana Renewables, LLC (MRL) and World Energy Clean Fuels LLC (World Energy) today announced a Sustainable Aviation Fuel (SAF) agreement",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "final",
+    "date": "2026-02-19",
+    "what": "Montana Renewables and World Energy signed an agreement on aviation fuel deliveries.",
+    "pages": [
+     "https://worldenergy.net/news-events/"
+    ],
+    "said": "Montana Renewables, LLC (MRL) and World Energy Clean Fuels LLC (World Energy) today announced a Sustainable Aviation Fuel (SAF) agreement",
+    "publisher": "World Energy",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-19",
+   "what": "LanzaJet announced the first close of an equity round with a USD 135 million target, at USD 650 million before the money.",
+   "kind": "private round or project finance",
+   "rank": 2,
+   "parties": "LanzaJet; IAG; Shell; Groupe ADP; LanzaTech; Mitsui",
+   "sources": [
+    {
+     "url": "https://www.lanzajet.com/news-insights/lanzajet-announces-47m-in-new-capital-and-first-close-of-equity-round-at-650m-pre-money-valuation",
+     "title": "LanzaJet Announces $47M in New Capital and First Close of Equity Round at $650M Pre-Money Valuation",
+     "page_age": "",
+     "passages": [
+      "today announced the first close of an overall $135 million target equity investment round, at a $650 million pre-money enterprise valuation. The round is co-led by IAG and Shell, with participation from Groupe ADP, LanzaTech, and Mitsui"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 2",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": false,
+   "read": "2026-12-21",
+   "said": "today announced the first close of an overall $135 million target equity investment round, at a $650 million pre-money enterprise valuation. The round is co-led by IAG and Shell, with participation from Groupe ADP, LanzaTech, and Mitsui",
+   "checked": {
+    "by": "second reader, biodiesel 2",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "followed",
+    "date": "2026-10-14",
+    "what": "LanzaJet issued USD 10 million of senior secured notes, with another USD 10 million committed on conditions, as its investors swapped part of their loans and preferred stock for warrants.",
+    "pages": [
+     "https://www.sec.gov/Archives/edgar/data/1843724/000162828026066526/amci-20261014.htm"
+    ],
+    "said": "the Investors exchanged portions of their existing FPF indebtedness, convertible notes and preferred stock of LanzaJet and certain offtake rights for warrants of LanzaJet ... LanzaJet issued $10,000,000 aggregate principal amount of Senior Secured Notes to FSI on the Tranche 1 Closing Date; (ii) FSI has committed, subject to certain conditions, to purchase an additional $10,000,000 aggregate principal amount",
+    "publisher": "LanzaTech",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 2",
+     "day": "2026-12-21"
+    }
+   }
+  },
+  {
+   "date": "2026-02-03",
+   "what": "Treasury and the IRS proposed rules for the 45Z clean fuel credit that limit feedstock to the US, Mexico and Canada.",
+   "kind": "law, tax guidance or tariff",
+   "rank": 1,
+   "parties": "Treasury; IRS",
+   "sources": [
+    {
+     "url": "https://www.irs.gov/newsroom/treasury-irs-issue-proposed-regulations-on-the-clean-fuel-production-credit-under-the-one-big-beautiful-bill",
+     "title": "Treasury, IRS issue proposed regulations on the Clean Fuel Production Credit",
+     "page_age": "",
+     "passages": [
+      "The new law made important changes to what is often referred to as the 45Z credit. ... Extend the credit to Dec. 31, 2029; Limit feedstocks to those grown or produced in the US, Mexico, or Canada;"
+     ],
+     "read": "read_page.py",
+     "retrieved": "2026-12-21",
+     "primary": "primary page",
+     "checked": {
+      "by": "second reader, biodiesel 1",
+      "day": "2026-12-21"
+     }
+    }
+   ],
+   "found_by": "chain 975",
+   "lead": "",
+   "day": "2026-12-21",
+   "law": true,
+   "read": "2026-12-21",
+   "said": "The new law made important changes to what is often referred to as the 45Z credit. ... Extend the credit to Dec. 31, 2029; Limit feedstocks to those grown or produced in the US, Mexico, or Canada;",
+   "checked": {
+    "by": "second reader, biodiesel 1",
+    "day": "2026-12-21"
+   },
+   "state": {
+    "is": "still open",
+    "date": "2026-09-08",
+    "what": "The proposed rules are under final consideration at the IRS and Treasury.",
+    "pages": [
+     "https://www.irs.gov/newsroom/irs-issues-notice-on-45z-clean-fuel-production-tax-credit-to-support-domestic-biofuel-production-and-american-agriculture"
+    ],
+    "said": "were issued February 4, 2026 and are under final consideration by the IRS and Treasury Department",
+    "publisher": "IRS",
+    "read": "2026-12-21",
+    "checked": {
+     "by": "second reader, biodiesel 1",
+     "day": "2026-12-21"
+    }
+   }
+  }
+ ],
+ "leads": [],
+ "left_out": [],
+ "passes": [],
+ "gaps": []
+}

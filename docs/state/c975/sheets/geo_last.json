@@ -1,0 +1,25 @@
+{
+ "key": "geo",
+ "niche": "Geothermal power in the US",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.round",
+   "claim": "XGS Energy: its latest funding round is additional financing; the page does not say whether it is equity, USD 13 million, 2025-03, from ClimateIC, whose portfolio news this is; the page names no other",
+   "url": "https://www.climateic.com/news",
+   "said": "Learn about what is happening at ClimateIC, our portfolio companies, and the industry here. ... March 25, 2025 XGS Energy Secures Additional $13 Million to Accelerate Advanced Geothermal Deployment XGS Energy"
+  },
+  {
+   "id": "c2.owner",
+   "claim": "Controlled Thermal Resources: its named investors include General Motors (strategic investment, 2021) and Stellantis (more than USD 100 million, 2023), the investors its own page names",
+   "url": "https://www.cthermal.com/ctr",
+   "said": "2021 General Motors Strategic Investment and Collaboration Agreement 2022 Strategic Agreement executed with Stellantis 2023 Stellantis invests $100+MM in CTR"
+  },
+  {
+   "id": "c2.round",
+   "claim": "Controlled Thermal Resources: its latest funding round is equity sold, Form D (day of first sale; amount as amended in December 2023), its last equity sale on file: its later money is convertible notes, USD 13,098,634 sold of USD 20,000,000 offered, 2023-03-01, from not named on the form",
+   "url": "https://www.sec.gov/Archives/edgar/data/1968931/000196893123000002/xslFormDX01/primary_doc.xml",
+   "said": "Name of Issuer CONTROLLED THERMAL RESOURCES HOLDINGS INC. ... Date of First Sale 2023-03-01 ... X Equity ... Total Offering Amount $20,000,000 USD or Indefinite Total Amount Sold $13,098,634 USD"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "key": "rng",
+ "niche": "Renewable natural gas for transport (D3 RINs)",
+ "geography": "United States",
+ "cells": [
+  {
+   "id": "c1.status",
+   "claim": "Maas Energy Works: is Private, today",
+   "url": "https://www.maasenergy.com/press-kit",
+   "said": "Maas Energy Works is a family-owned renewable energy business with headquarters in Redding, California."
+  },
+  {
+   "id": "c1.owner",
+   "claim": "Maas Energy Works: is owned by Family-owned; its founders are Daryl and Christianna Maas",
+   "url": "https://www.maasenergy.com/press-kit",
+   "said": "Maas Energy Works is a family-owned renewable energy business with headquarters in Redding, California. ... Our founders Daryl and Christianna Maas"
+  }
+ ]
+}
