@@ -54,8 +54,8 @@ class TheRetries(unittest.TestCase):
 
     def test_a_quota_that_stays_spent_still_fails_loudly(self):
         with self.assertRaises(RuntimeError) as e:
-            self.run_with([QUOTA] * 6)
-        self.assertIn("quota was spent on 6 tries", str(e.exception))
+            self.run_with([QUOTA] * 5)
+        self.assertIn("quota was spent on 5 tries", str(e.exception))
         self.assertIn("429", str(e.exception))
 
     def test_the_wait_is_the_connectors_own(self):

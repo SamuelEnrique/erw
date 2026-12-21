@@ -23,8 +23,12 @@ Each can be undone with one commit, or as said.
 
 1. **EIA is asked without a browser's name.** Its site began to refuse the name our connector sent. It allows the page to
    automated readers and answers a client that says what it is. (`warehouse/connectors/eia860.py`)
-2. **PortWatch is asked three times a day, not nine,** and waits as long as its server asks. (`warehouse/connectors/portwatch.py`)
+2. **PortWatch is read from the file it keeps ready for download.** Its query service was over its shared quota for as long
+   as I watched, and waiting did not help. The file gives the same rows; 145 of 121,968 values differ by one unit of
+   rounding. (`warehouse/connectors/portwatch.py`)
 3. **When both daily runs built the same page files, the later build is kept whole.** Sessions did this by hand before.
    (`scripts/resolve_metadata.py`)
-4. **Five finished landing folders of chain 900 were thinned** on the data machine: 13 GB freed, nothing lost, each can
+4. **The gate may run its tests in several parts at once.** A part that fails beside others is run again alone, and that
+   run counts and is named. GitHub still runs the whole suite in one piece before anything lands.
+5. **Five finished landing folders of chain 900 were thinned** on the data machine: 13 GB freed, nothing lost, each can
    be brought back with one command (ruling 23).

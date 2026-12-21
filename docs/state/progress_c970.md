@@ -34,9 +34,14 @@ One line a step, newest last. Times UTC. Model spend: USD 0 (no model API called
   27 GB free. Nothing git does not hold was removed; `git -C ../<name> sparse-checkout disable` brings one back.
 - 21:50 **Part B, the four tables.** EIA: since 19 December www.eia.gov answers 403 on every address to the name the
   connector sent ("Mozilla/5.0 (ERW research warehouse)"), from here and from GitHub; its robots file allows the page, and
-  it answers a client that says what it is. The name is taken out. PortWatch: ArcGIS's shared quota (6,000 units a
-  minute) was spent, and the tries came 20 and 40 seconds apart where it asks for 60; now one request a chokepoint
-  instead of three, and waits of 65 to 185 seconds.
+  it answers a client that says what it is. The name is taken out. PortWatch: ArcGIS's quota (6,000 units a
+  minute) is shared by every reader. My first mend, longer waits, failed its live try: six tries over ten minutes, all
+  refused, at 6,469 to 8,227 units, while one of our requests costs 3. So waiting does not mend it.
+- 22:02 **PortWatch mended by its other door:** the CSV file it keeps ready for download (hub.arcgis.com; robots file
+  read, a minute between the two requests). Against the held table: 121,968 of 121,968 rows, 145 values one unit apart in
+  rounding. The query service is asked only when no file is ready. A newest day over 10 days old now reads as the
+  publisher's lag, a skip, by the rule of session 271 (the IMF may rest over the holidays).
+- 22:02 The gate's suite can run several batches at once (`--suite-jobs`): it was 33 of a gate's 46 minutes.
 - 21:52 **The nightly page files.** The commits of 18, 19 and 20 December never reached main: both daily runs build the
   board and the data center years, and the resolver knew only the metadata. It now takes each of those builds whole from
   the side that built it later, and is asked again at each stop. The limit of the task is 20 hours in the script

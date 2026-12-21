@@ -619,6 +619,25 @@ else
 fi
 soft_step dm_seller_hybrid "$PYTHON" warehouse/scheduled.py seller_hybrid
 
+# Session 30001 (chain 970): the page files both daily runs build (the board, the data center years) are resolved by the
+# same script, and commits left here by earlier nights are replayed one after another, each with conflicts of its own, so
+# the resolver is asked again at each stop (it was asked once, and three nights' commits stayed here from 18 December).
+resolve_stops() {
+  local n
+  for n in $(seq 1 20); do
+    [ -n "$(git diff --name-only --diff-filter=U)" ] && [ -f scripts/resolve_metadata.py ] || return 1
+    mkdir -p runs
+    if ! "$PYTHON" scripts/resolve_metadata.py > runs/data_machine_resolve_metadata.out 2>&1; then
+      echo "a conflict outside the generated files: $(tail -1 runs/data_machine_resolve_metadata.out | cut -c1-400)"
+      return 1
+    fi
+    if GIT_EDITOR=true git rebase --continue > /dev/null 2>&1; then
+      echo "the generated files' conflicts resolved (scripts/resolve_metadata.py), $n stops: rebase exit=0"
+      return 0
+    fi
+  done
+  return 1
+}
 # Each group's own tests, on the files as they now stand and the tables on this machine. A group one of whose steps
 # did not finish, or one of whose tests fails, is put back whole as the last commit has it: main never gets a file
 # its own tests refuse, or half of a group. (The table merchant_revenue_monthly is not in git and stays as written.)
@@ -769,25 +788,6 @@ if [ "$rc" -ne 0 ] && [ "$(git diff --name-only --diff-filter=U)" = "package/llm
   rc=$?
   echo "the catalogue's conflict written again from the merged metadata (scripts/build_llms.py): rebase exit=$rc"
 fi
-# Session 30001 (chain 970): the page files both daily runs build (the board, the data center years) are resolved by the
-# same script, and commits left here by earlier nights are replayed one after another, each with conflicts of its own, so
-# the resolver is asked again at each stop (it was asked once, and three nights' commits stayed here from 18 December).
-resolve_stops() {
-  local n
-  for n in $(seq 1 20); do
-    [ -n "$(git diff --name-only --diff-filter=U)" ] && [ -f scripts/resolve_metadata.py ] || return 1
-    mkdir -p runs
-    if ! "$PYTHON" scripts/resolve_metadata.py > runs/data_machine_resolve_metadata.out 2>&1; then
-      echo "a conflict outside the generated files: $(tail -1 runs/data_machine_resolve_metadata.out | cut -c1-400)"
-      return 1
-    fi
-    if GIT_EDITOR=true git rebase --continue > /dev/null 2>&1; then
-      echo "the generated files' conflicts resolved (scripts/resolve_metadata.py), $n stops: rebase exit=0"
-      return 0
-    fi
-  done
-  return 1
-}
 if [ "$rc" -ne 0 ]; then
   resolve_stops && rc=0
 fi

@@ -45,7 +45,7 @@ class Quota(unittest.TestCase):
         self.assertEqual((got, slept), ("rows", list(pw.QUOTA_WAITS[:2])))
 
     def test_a_quota_that_never_frees_fails_loudly(self):
-        with self.assertRaisesRegex(RuntimeError, "shared quota was spent on 6 tries"):
+        with self.assertRaisesRegex(RuntimeError, "shared quota was spent on 5 tries"):
             self.waits(mock.Mock(side_effect=pw.QuotaExceeded("a")))
 
     def test_no_wait_past_the_budget(self):
@@ -61,6 +61,39 @@ class Quota(unittest.TestCase):
                     mock.patch.object(pw.time, "sleep", slept.append):
                 self.assertEqual(len(pw.fetch("chokepoint6", lambda *_: None)), 1)
             self.assertEqual((got.call_count, slept), (2, [pw.QUOTA_WAITS[0]]))
+
+
+class ReadyFile(unittest.TestCase):
+    CSV = ("\ufeffdate,portid,portname,n_total\n2026/01/01,chokepoint1,Suez Canal,5\n2026/01/01,chokepoint9,Elsewhere,7\n").encode("utf-8")
+    AT = "https://hub.arcgis.com/api/v3/datasets/x/downloads/data?format=csv"
+
+    def read(self, first, second=None):
+        slept, answers = [], [first] + ([second] if second else [])
+        with mock.patch.object(pw.requests, "get", side_effect=answers) as got, mock.patch.object(pw.time, "sleep", slept.append):
+            return pw.whole_layer(lambda *_: None), slept, got.call_count
+
+    def file(self, kind="text/csv"):
+        a = Answer(None)
+        a.content, a.headers = self.CSV, {"content-type": kind}
+        return a
+
+    def test_the_file_is_read_a_minute_after_the_question(self):
+        d, slept, _ = self.read(Answer({"status": "Completed", "resultUrl": self.AT}), self.file())
+        self.assertEqual(d[["portid", "date", "n_total"]].values.tolist(), [["chokepoint1", "2026-01-01", 5]])
+        self.assertEqual(slept, [pw.CRAWL_DELAY])
+        self.assertGreaterEqual(pw.CRAWL_DELAY, 60)
+
+    def test_no_file_another_host_or_a_page_falls_back_to_the_query(self):
+        for answers in ([Answer({"status": "Pending"})], [Answer({"status": "Completed", "resultUrl": "https://elsewhere.test/x"})],
+                        [Answer({}, 503)], [Answer({"status": "Completed", "resultUrl": self.AT}), self.file("text/html")]):
+            d, _, asked = self.read(*answers)
+            self.assertIsNone(d)
+            self.assertEqual(asked, len(answers))
+
+    def test_an_old_newest_day_reads_as_the_publishers_lag(self):
+        with open(pw.__file__, encoding="utf-8") as f:
+            self.assertIn("days old (limit {STALE_DAYS})", f.read())
+        self.assertTrue(pw.ip.PUBLISHER_LAG.search("newest date 2026-12-13 is 15 days old (limit 10)"))
 
 
 if __name__ == "__main__":
