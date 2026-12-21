@@ -75,7 +75,7 @@ def stands(e):
     if s.get("is") not in ("followed", "still open") or not t:
         return ""
     if not re.search(r"\b(?:19|20)\d\d\b|\b(?:" + "|".join(MONTHS) + r")\b", t) and in_words(s.get("date")) and s["date"] != e.get("date"):
-        t = f"As of {in_words(s['date'])}, " + (t[:1].lower() + t[1:] if re.match(r"(?:The|A|An|Its|It|No|Both|This|That|They|Their|Two|Three|Over|About|Nearly|More|Most|All|Some|Comments|Work|Construction|Only|One)\b", t) else t)
+        t = t.rstrip(".") + f" (as of {in_words(s['date'])})."
     return t if t.endswith((".", "!", "?")) else t + "."
 
 
@@ -107,6 +107,12 @@ def lines(events, checked_ids, since, most_rank=2):
         s = y.get("state") or {}
         add = bool(now) and not told(what, now)
         out.append({"date": y["date"], "what": what + (" " + now if add else ""), "sources": list(dict.fromkeys(list(y["ids"]) + (list(s.get("ids") or []) if add else []))), "ev": y})
+    # a present state that is itself an event of the list is told there (LanzaJet's notes, on their own line and on February's)
+    for z in out:
+        s, now = z["ev"].get("state") or {}, stands(z["ev"])
+        if now and z["what"].endswith(now) and any(y is not z and y["date"] == s.get("date") and share(y["what"], s.get("what")) >= 0.6 for y in out):
+            z["what"] = z["what"][:-len(now)].rstrip()
+            z["sources"] = list(z["ev"]["ids"])
     return out
 
 
@@ -179,6 +185,8 @@ def policy(changed, actions, fact, by_src, log, most=14):
             continue
         out.append(a)
     if told_:
+        if len(out) >= 4:      # biodiesel: four laws of the store, each told again under its Federal Register title
+            actions = [a for a in actions if "federalregister.gov" not in str(a.get("url"))]
         rest = [a for a in actions if not any(len(a["date"]) >= 7 and abs((_day(a["date"]) - _day(b["date"])).days) <= 45 and share(b["title"], a["title"]) >= 0.4 for b in out)]
         log(f"    policy: {len(out)} law(s), order(s) and rule(s) of the checked store told under Policy, once, and not in the year's list")
         return sorted(rest + out, key=lambda a: a["date"], reverse=True), keep

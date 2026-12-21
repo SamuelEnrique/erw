@@ -184,6 +184,7 @@ def owner_words(row):
         return ""
     head = "Backed by " if row["owner_as"] == "investors" else "Owned by "
     who = re.sub(r"^(?:owned|backed) by ", "", row["owner"].strip(), flags=re.I).rstrip(".")
+    who = re.sub(r"^(Local|Regional|Private|Funds|Members|Former|Individual|Farmers?|Employees|Several|Other|Most|All|Unit holders|Shareholders)\b(?= [a-z])", lambda m: m.group(1)[:1].lower() + m.group(1)[1:], who)
     return head + re.sub(r"^(The|An?|Its|Their)(?= [a-z]| [A-Z][A-Za-z]* (?:government|state|family|public)\b| State of)", lambda m: m.group(1).lower(), who) + "."
 
 

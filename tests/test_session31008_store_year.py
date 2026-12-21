@@ -24,7 +24,7 @@ class TheList(unittest.TestCase):
         a = event("2026-09-30", "IONNA said it had passed 180 live sites.", 11, **{"is": "followed", "date": "2026-11-18", "what": "IONNA had grown to over 220 locations.", "ids": ["S2"]})
         b = event("2026-07-01", "The loan of USD 5 million was signed and is not closed yet.", 2, pages=("S3",), **{"is": "still open", "date": "2026-07-01", "what": "The loan was signed and is not closed yet.", "ids": ["S3"]})
         got = SY.lines([a, b], {"S1", "S2", "S3"}, SINCE)
-        self.assertEqual(got[0]["what"], "IONNA said it had passed 180 live sites. As of 18 November 2026, IONNA had grown to over 220 locations.")
+        self.assertEqual(got[0]["what"], "IONNA said it had passed 180 live sites. IONNA had grown to over 220 locations (as of 18 November 2026).")
         self.assertEqual(got[0]["sources"], ["S1", "S2"])
         self.assertEqual(got[1]["what"], b["what"])      # told already
 
@@ -57,7 +57,7 @@ class ThePolicy(unittest.TestCase):
         deal = event("2026-08-01", "Alpha bought Beta for USD 5 million.", 4, pages=("S3",))
         acts, rest = self.run_(law, deal, actions=[{"date": "2026-10-03", "agency": "USDA", "title": "Chargers ineligible for Department of Agriculture energy grants", "why": "", "url": "u", "read": ""}])
         self.assertEqual([(a["agency"], a["title"], a["why"], a["sources"]) for a in acts],
-                         [("Department of Agriculture", law["what"], "As of 16 October 2026, the rule took effect.", ["S1", "S2"])])
+                         [("Department of Agriculture", law["what"], "The rule took effect (as of 16 October 2026).", ["S1", "S2"])])
         self.assertEqual([x["ev"]["what"] for x in rest], [deal["what"]])
 
     def test_the_body_an_act_is_by(self):
@@ -90,6 +90,17 @@ class AfterTheReaders(unittest.TestCase):
         self.assertEqual(SY.still_worth("It is a proposed rule, with comments due by 13 January 2027.", "The agency proposed a rule on wells.", day),
                          "It is a proposed rule, with comments due by 13 January 2027.")
         self.assertEqual(SY.plain("Blackstone, CDPQ and its management, as Invenergy stated it in June 2023"), "Blackstone, CDPQ and its management (June 2023)")
+
+    def test_a_state_that_is_an_event_of_the_list_is_told_once(self):
+        feb = event("2026-02-19", "LanzaJet held the first close of its round.", 4, **{"is": "followed", "date": "2026-10-15", "what": "LanzaJet sold USD 20 million of notes.", "ids": ["S2"]})
+        octo = event("2026-10-15", "LanzaJet sold USD 20 million of notes to its holders.", 4, pages=("S2",))
+        self.assertEqual([x["what"] for x in SY.lines([feb, octo], {"S1", "S2"}, SINCE)], [octo["what"], feb["what"]])
+
+    def test_a_figure_of_millions_written_out_in_full(self):
+        import run as R
+        self.assertTrue(R.in_full("50", "a payment of USD 50 million", ["a base price of $50,000,000 in cash"]))
+        self.assertFalse(R.in_full("60", "a payment of USD 60 million", ["a base price of $50,000,000 in cash"]))
+        self.assertFalse(R.in_full("50", "50 plants", ["$50,000,000"]))
 
     def test_a_listed_company_of_the_same_name_is_not_it(self):
         base = {"ticker": "", "owner": "", "owner_as": "", "round": None, "role": "Makes chargers and runs sites in two states.", "as_of": "2026-12-21", "kind": "", "ids": {"role": ["S1"]}, "read": "2026-12-21"}

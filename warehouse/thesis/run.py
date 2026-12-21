@@ -1780,7 +1780,7 @@ def lead_of_rows(rounds, log):
         who = x["investors"] if isinstance(x["investors"], str) and not re.search(r"not (?:named|disclosed|stated)|none named", x["investors"]) else ""
         who = f", from {who}" if who and len(who) <= 90 else ""
         kind = re.sub(r"\s*\(.*?\)", "", str(x["kind"])).split(":")[0].split(",")[0].strip()
-        return (f"The largest {name.split(',')[0]} below{', w' + name.split(', w', 1)[1] if ', w' in name else ''} is {x['company']}'s: {kind if kind[:6] in ('Series',) or kind.isupper() else kind[:1].lower() + kind[1:]}, "
+        return (f"The largest {name.split(',')[0]} below{', w' + name.split(', w', 1)[1] if ', w' in name else ''} is {x['company']}{"'" if x['company'].endswith('s') else "'s"}: {kind if kind[:6] in ('Series',) or kind.isupper() else kind[:1].lower() + kind[1:]}, "
                 f"{amount} in {when}{who}.", x)
     dated = [x for x in rounds if isinstance(x.get("amount"), str) and isinstance(x.get("date"), str)]
     not_yet = re.compile(r"\b(?:letters? of (?:interest|intent)|no loan signed|conditional|proposed|potential|not closed|offer to)\b", re.I)
@@ -2646,7 +2646,7 @@ def execute_market(r, run_id, niche, stage, geography, log, series_count=None, r
     # said "is growing" over a series that stood still, and "datacenter waits" over a series of generation projects)
     for x in w.get("trends") or []:
         n, new = x.get("n"), clean(x.get("title") or "").rstrip(".")
-        if isinstance(n, int) and n in series and 1 <= n <= len(m1["trends"]) and 12 <= len(new) <= 110 and not re.search(r"\d", new) \
+        if isinstance(n, int) and n in series and 1 <= n <= len(m1["trends"]) and 12 <= len(new) <= 110 and not re.search(r"\d", re.sub(r"\b(?:19|20)\d\d\b", "", new)) \
                 and not NOT_SHOWN_SUBJECT.search(new) and new != m1["trends"][n - 1]["title"]:
             log(f"  trend {n}: titled again beside its series: {m1['trends'][n - 1]['title']!r} -> {new!r}")
             m1["trends"][n - 1]["title"] = new
@@ -2815,6 +2815,19 @@ def days_old(source, today=None):
     return None
 
 
+def in_full(number, line, texts):
+    """Chain 975 (biodiesel try 1: "USD 50 million" cut beside a page's "$50,000,000"): is a figure of millions, billions or
+    thousands written out in full in a cited passage?"""
+    m = re.search(rf"(?<![\d.,]){re.escape(number)}\s+(thousand|million|billion)\b", line, re.I)
+    if not m:
+        return False
+    try:
+        whole = float(number.replace(",", "")) * {"thousand": 1e3, "million": 1e6, "billion": 1e9}[m.group(1).lower()]
+    except ValueError:
+        return False
+    return whole == int(whole) and any(re.search(rf"(?<![\d,]){int(whole):,}(?![\d,]*\d)", t) for t in texts or [])
+
+
 def only_confirmed(r, t, ids, log, where):
     """(the text without the sentences that hold a number no cited source holds, how many were cut). `ids` is the row's
     own list of sources: a source added because it holds a sentence's figures is appended to it."""
@@ -2897,7 +2910,7 @@ def only_confirmed(r, t, ids, log, where):
             q = re.sub(r"\b20[2-5]\d\b(?!\s*(?:MW|GW|MWh|million|billion|percent|%))", lambda m: "a year" if int(m.group(0)) >= now_.year else m.group(0), q)
         elif where.startswith("timing"):
             q = re.sub(rf"\b((?:{'|'.join(MONTHS)}) ){now_.year}\b", r"\1", q)
-        check = lambda texts: [b for b in (chat_ask.unverified(q, texts) if texts else re.findall(r"\d[\d,.]*", q)) if b.replace(",", "") not in ident]      # noqa: E731
+        check = lambda texts: [b for b in (chat_ask.unverified(q, texts) if texts else re.findall(r"\d[\d,.]*", q)) if b.replace(",", "") not in ident and not in_full(b, q, texts)]      # noqa: E731
         bad = check(pool)
         if bad:
             # a figure the row's own sources do not hold may stand in a passage another source of the run gives: that
