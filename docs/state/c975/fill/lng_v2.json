@@ -496,7 +496,7 @@
   {
    "gap": "Delfin Midstream took a USD 5 billion",
    "date": "2026-06-03",
-   "what": "Delfin Midstream took a USD 5 billion final investment decision on its first floating LNG vessel, off Louisiana. A joint venture led by Global Infrastructure Partners now owns the vessel, with about USD 1.41 billion of equity commitments and about USD 3.55 billion of project debt.",
+   "what": "Delfin Midstream took a USD 5 billion final investment decision on its first floating LNG vessel, off Louisiana. A joint venture whose largest holder is Global Infrastructure Partners now owns the vessel, with about USD 1.41 billion of equity commitments and about USD 3.55 billion of project debt.",
    "kind": "construction, first operation or restart step",
    "parties": "Delfin Midstream Inc.; Global Infrastructure Partners; Mitsui O.S.K. Lines; Vitol",
    "law": false,
@@ -753,7 +753,7 @@
    "state": {
     "is": "final",
     "date": "2026-09-30",
-    "what": "Both are drawn, and the preferred units are fully redeemed.",
+    "what": "The preferred units are fully redeemed with the money of the term loan.",
     "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
     "said": "In April 2026, Calcasieu Funding fully redeemed the CP Funding Redeemable Preferred Units for $1.6 billion with proceeds from the issuance of the Calcasieu Funding TLB Facility.",
     "publisher": "Venture Global, Inc. (Form 10-Q)"
@@ -783,15 +783,15 @@
   {
    "gap": "",
    "date": "2026-09-03",
-   "what": "Venture Global LNG closed a USD 3 billion senior secured revolving credit facility that runs for 364 days, for general corporate purposes.",
+   "what": "Venture Global LNG closed a USD 3 billion senior secured revolving credit facility that runs for 364 days, for general corporate purposes, arranged by Bank of America.",
    "kind": "private round or project finance",
    "parties": "Venture Global LNG, Inc.; Bank of America",
    "law": false,
    "rank": 1,
-   "url": "https://www.sec.gov/Archives/edgar/data/2007855/000200785526000088/vg-20260930.htm",
-   "title": "Venture Global Form 10-Q for the quarter ended 30 September 2026",
-   "said": "In September 2026, VGLNG, a wholly owned direct subsidiary of the Company, entered into a $3.0 billion 364-day senior secured credit facility ... are available to be used for general corporate purposes of VGLNG and its subsidiaries.",
-   "publisher": "Venture Global, Inc. (Form 10-Q)",
+   "url": "https://ventureglobal.com/2026/09/03/venture-global-announces-closing-of-3000000000-364-day-senior-secured-revolving-credit-facility/",
+   "title": "Venture Global announces closing of $3,000,000,000 364-day senior secured revolving credit facility",
+   "said": "September 3, 2026 ... Venture Global Announces Closing of $3,000,000,000 364-Day Senior Secured Revolving Credit Facility ... for general corporate purposes of VGLNG and its subsidiaries ... Bank of America, N.A. served as Coordinating Lead Arranger and Sole Bookrunner",
+   "publisher": "Venture Global, Inc.",
    "state": {
     "is": "final",
     "date": "2026-09-30",
